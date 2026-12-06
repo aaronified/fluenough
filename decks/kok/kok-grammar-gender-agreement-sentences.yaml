@@ -1,0 +1,131 @@
+# Konkani grammar unit gender-agreement, sentences. Derived by the builder from course words and the forms of kok-grammar-gender-agreement, not taken from a source. Readings and IPA come from tools/transcribe.py kok.
+schema: 1
+id: "kok-grammar-gender-agreement-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "kok", iso639_3: "kok", name: "Konkani", script: "devanagari", tts: "kok-IN", icon: "को" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "kok-3200"
+    target: "तो कुत्रो बरो आसा।"
+    reading: "tō kutrō barō āsā."
+    ipa: "t̪o kut̪ɾo bɵɾo asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "तो", "ref": "kok-0105" }
+      - { "word": "कुत्रो", "ref": "kok-2183" }
+      - { "word": "बरो", "ref": "kok-0131" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "बरी", "reading": "barī", "kind": "form" }
+      - { "id": "c2", "word": "तें", "reading": "tēṁ", "kind": "form" }
+  - id: "kok-3201"
+    target: "ती गाय बरी आसा।"
+    reading: "tī gāy barī āsā."
+    ipa: "t̪i ɡaj bɵɾi asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "ती", "ref": "kok-0106" }
+      - { "word": "गाय", "ref": "kok-2189" }
+      - { "word": "बरी", "ref": "kok-0131" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "बरो", "reading": "barō", "kind": "form" }
+      - { "id": "c2", "word": "तो", "reading": "tō", "kind": "form" }
+  - id: "kok-3202"
+    target: "तें घर नवें आसा।"
+    reading: "tēṁ ghar navēṁ āsā."
+    ipa: "t̪ẽ ɡʱɵɾ nɵʋẽ asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "तें", "ref": "kok-0163" }
+      - { "word": "घर", "ref": "kok-0129" }
+      - { "word": "नवें", "ref": "kok-1102" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "नवो", "reading": "navō", "kind": "form" }
+      - { "id": "c2", "word": "ती", "reading": "tī", "kind": "form" }
+  - id: "kok-3203"
+    target: "हें पुस्तक नवें आसा।"
+    reading: "hēṁ pustak navēṁ āsā."
+    ipa: "hẽ pust̪ɵk nɵʋẽ asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "हें", "ref": "kok-0161" }
+      - { "word": "पुस्तक", "ref": "kok-2107" }
+      - { "word": "नवें", "ref": "kok-1102" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "हो", "reading": "hō", "kind": "form" }
+      - { "id": "c2", "word": "नवो", "reading": "navō", "kind": "form" }
+  - id: "kok-3204"
+    target: "हे कपडे नवे आसात।"
+    reading: "hē kapḍē navē āsāt."
+    ipa: "he kɵpɖe nɵʋe asat̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "हे", "ref": "kok-0162" }
+      - { "word": "कपडे", "ref": "kok-2170" }
+      - { "word": "नवे", "ref": "kok-1102" }
+      - { "word": "आसात", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "नवें", "reading": "navēṁ", "kind": "form" }
+      - { "id": "c2", "word": "आसा", "reading": "āsā", "kind": "form" }
+  - id: "kok-3205"
+    target: "म्हजो भाव बरो आसा।"
+    reading: "mhajō bhāv barō āsā."
+    ipa: "mʱɵd͡ʑo bʱaʋ bɵɾo asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "म्हजो", "base": "म्हजो", "reading": "mhajō" }
+      - { "word": "भाव", "ref": "kok-0121" }
+      - { "word": "बरो", "ref": "kok-0131" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "म्हजी", "reading": "mhajī", "kind": "form" }
+      - { "id": "c2", "word": "बरी", "reading": "barī", "kind": "form" }
+  - id: "kok-3206"
+    target: "म्हजी गाय बरी आसा।"
+    reading: "mhajī gāy barī āsā."
+    ipa: "mʱɵd͡ʑi ɡaj bɵɾi asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "म्हजी", "base": "म्हजो", "reading": "mhajō" }
+      - { "word": "गाय", "ref": "kok-2189" }
+      - { "word": "बरी", "ref": "kok-0131" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "म्हजो", "reading": "mhajō", "kind": "form" }
+      - { "id": "c2", "word": "बरो", "reading": "barō", "kind": "form" }
+  - id: "kok-3207"
+    target: "म्हजें घर काळें आसा।"
+    reading: "mhajēṁ ghar kāḷēṁ āsā."
+    ipa: "mʱɵd͡ʑẽ ɡʱɵɾ kaɭẽ asa"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { "word": "म्हजें", "base": "म्हजो", "reading": "mhajō" }
+      - { "word": "घर", "ref": "kok-0129" }
+      - { "word": "काळें", "ref": "kok-1113" }
+      - { "word": "आसा", "base": "आसप", "reading": "āsap" }
+    confusables:
+      - { "id": "c1", "word": "म्हजो", "reading": "mhajō", "kind": "form" }
+      - { "id": "c2", "word": "काळी", "reading": "kāḷī", "kind": "form" }

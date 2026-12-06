@@ -1,0 +1,85 @@
+schema: 1
+id: "kok-en-grammar-gender-agreement-sentences"
+kind: "layer"
+core: "kok-grammar-gender-agreement-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Masculine, feminine, neuter: sentences"
+license: "CC-BY-SA-4.0"
+description: "Short Konkani sentences in which the describing word matches the noun. Written by the deck builder from course words, not taken from a source. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "kok-3200":
+    native: "That dog is good."
+    notes:
+      "n1": "कुत्रो (kutrō) is a masculine noun, so तो (to) and बरो (barō) are masculine too."
+    bases:
+      "आसा": "to be (the present: am, is)"
+    confusables:
+      "c1": { why: "बरी (barī) is the feminine form, but the dog is a masculine noun." }
+      "c2": { why: "तें (tēṁ) is the neuter that, but the dog is a masculine noun." }
+  "kok-3201":
+    native: "That cow is good."
+    notes:
+      "n1": "गाय (gāy), cow, is a feminine noun, so ती (tī) and बरी (barī) are feminine."
+    bases:
+      "आसा": "to be (the present: am, is)"
+    confusables:
+      "c1": { why: "बरो (barō) is the masculine form, but the cow is a feminine noun." }
+      "c2": { why: "तो (to) is the masculine that, but the cow is a feminine noun." }
+  "kok-3202":
+    native: "That house is new."
+    notes:
+      "n1": "घर (ghar), house, is a neuter noun, so तें (tēṁ) and नवें (navēṁ) are neuter."
+    bases:
+      "आसा": "to be (the present: am, is)"
+    confusables:
+      "c1": { why: "नवो (navō) is the masculine form, but the house is a neuter noun." }
+      "c2": { why: "ती (tī) is the feminine that, but the house is a neuter noun." }
+  "kok-3203":
+    native: "This book is new."
+    notes:
+      "n1": "पुस्तक (pustak), book, is a neuter noun, so हें (hēṁ) and नवें (navēṁ) are neuter."
+    bases:
+      "आसा": "to be (the present: am, is)"
+    confusables:
+      "c1": { why: "हो (hō) is the masculine this, but the book is a neuter noun." }
+      "c2": { why: "नवो (navō) is the masculine form, but the book is a neuter noun." }
+  "kok-3204":
+    native: "These clothes are new."
+    notes:
+      "n1": "कपडे (kapḍē), clothes, is a masculine noun for more than one, so हे (hē) and नवे (navē) end in -ē and the verb is आसात (āsāt)."
+    bases:
+      "आसात": "to be (the present for more than one: are)"
+    confusables:
+      "c1": { why: "नवें (navēṁ) is the neuter form for one thing, but the clothes are more than one." }
+      "c2": { why: "आसा (āsā) is the form for one thing, but the clothes are more than one." }
+  "kok-3205":
+    native: "My brother is well."
+    notes:
+      "n1": "म्हजो (mhajō) is masculine, like भाव (bhāv), brother, and बरो (barō)."
+    bases:
+      "म्हजो": "my"
+      "आसा": "to be (the present: am, is)"
+    confusables:
+      "c1": { why: "म्हजी (mhajī) is the feminine my, but the brother is a masculine noun." }
+      "c2": { why: "बरी (barī) is the feminine form, but the brother is a masculine noun." }
+  "kok-3206":
+    native: "My cow is good."
+    notes:
+      "n1": "म्हजी (mhajī) is the feminine my, like गाय (gāy), cow, and बरी (barī)."
+    bases:
+      "म्हजी": "my"
+      "आसा": "to be (the present: am, is)"
+    confusables:
+      "c1": { why: "म्हजो (mhajō) is the masculine my, but the cow is a feminine noun." }
+      "c2": { why: "बरो (barō) is the masculine form, but the cow is a feminine noun." }
+  "kok-3207":
+    native: "My house is black."
+    notes:
+      "n1": "म्हजें (mhajēṁ) and काळें (kāḷēṁ) are neuter, like घर (ghar), house."
+    bases:
+      "म्हजें": "my"
+      "आसा": "to be (the present: am, is)"
+    confusables:
+      "c1": { why: "म्हजो (mhajō) is the masculine my, but the house is a neuter noun." }
+      "c2": { why: "काळी (kāḷī) is the feminine form, but the house is a neuter noun." }

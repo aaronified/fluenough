@@ -1,0 +1,28 @@
+schema: 1
+id: "kok-en-grammar-postpositions"
+kind: "layer"
+core: "kok-grammar-postpositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Endings after a noun: to, on, with, from"
+license: "CC-BY-SA-4.0"
+description: "The Konkani endings that follow a noun, for to or for, on, with or by, and from, on eight taught nouns. From the dictionary pack's form tables and the English Wikipedia page for the Konkani language. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Endings after a noun: to, on, with, from"
+  slot_name: "ending"
+  slots:
+    "k": "to, for (one)"
+    "kpl": "to, for (more than one)"
+    "r": "on (one)"
+    "ni": "with, by (one)"
+    "tlyan": "from (one)"
+  entries:
+    "bhav": "brother"
+    "calo": "son"
+    "dadlo": "man"
+    "ghodo": "horse"
+    "kutro": "dog"
+    "rasto": "road"
+    "pav": "bread"
+    "ajo": "grandfather"
+  notes: "Konkani joins a small ending to the noun and the noun changes its stem first. A noun that ends in -ō, such as चलो (calō), son, takes -yā: चल्या (calyā); a noun that ends in a consonant, such as भाव (bhāv), brother, takes -ā: भावा (bhāvā). Then the ending follows: -k for to or for, भावाक (bhāvāk), to the brother, and -āṁk for more than one, चल्यांक (calyāṁk), to the sons; -r for on, रस्त्यार (rastyār), on the road; -ni for with or by, भावानि (bhāvāni); -tlyān for from, भावात्ल्यान (bhāvātlyān). The -k ending also says who has something: भावाक काम आसा (bhāvāk kām āsā), the brother has work. The forms are the dictionary pack's tables. The pack also has -cēr for on, which the table leaves out for the shorter -r, and -n for the one who does an action in the past, which a later unit teaches. The ending -āṁt for in, as in घरांत (gharāṁt), at home, is in the English Wikipedia page but not in the pack's tables, so it is not taught here."

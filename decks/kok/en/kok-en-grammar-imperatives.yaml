@@ -1,0 +1,20 @@
+schema: 1
+id: "kok-en-grammar-imperatives"
+kind: "layer"
+core: "kok-grammar-imperatives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Commands"
+license: "CC-BY-SA-4.0"
+description: "The Konkani command to one person and to more than one person, on three verbs. From the phrasebook and the dictionary pack. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Commands"
+  slot_name: "form"
+  slots:
+    "sg": "a command to one person"
+    "pl": "a command to more than one person"
+  entries:
+    "karap": "to do, make"
+    "cadce": "to climb, mount"
+    "nhidap": "to sleep"
+  notes: "A command to one person is the bare stem of the verb: कर (kar), do, from करप (karap); चड (caḍ), climb, from चड्चे (caḍcē); न्हीद (nhīd), sleep, from न्हिदप (nhidap). The base word changes its stem: the ending -p or -ccē is dropped, and न्हिदप (nhidap) writes its stem with a long vowel, न्हीद (nhīd). A command to more than one person ends in -āt: करात (karāt). Only करात (karāt) is in a source, the phrasebook's हांवाक माफ करात (hāṁvāk māph karāt), excuse me; no source gives the plural of चड्चे (caḍcē) or न्हिदप (nhidap), so those cells are empty. The commands are from the dictionary pack and the phrasebook. The respectful command is not taught because no source was reached."
