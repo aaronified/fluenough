@@ -1,0 +1,167 @@
+schema: 1
+id: "ks-location"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "location"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-2061"
+    target: "اَنٛدَر"
+    reading: "am̐dar"
+    ipa: "ãd̪ar"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2062"
+    target: "مَنٛز"
+    target_scripts: { devanagari: "मंज़" }
+    reading: "mam̐z"
+    ipa: "mãz"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "شُرؠ چھِ مٲدانَس مَنٛز فُٹ بال گِنٛدان۔"
+        reading: "śur' chi mạ̄dānas mam̐z fuṭ bāl gim̐dān."
+        ipa: "ʃurʲ t͡ʃʰi məːd̪aːnas mãz fuʈ baːl ɡĩd̪aːn"
+        source: "Wiktionary"
+        bases:
+          - { word: "شُرؠ", ref: "ks-0014" }
+          - { word: "چھِ", base: "آسُن", reading: "āsun" }
+          - { word: "مٲدانَس", base: "مٲدان", reading: "mạ̄dān" }
+          - { word: "فُٹ", base: "فُٹ", reading: "fuṭ" }
+          - { word: "بال", base: "بال", reading: "bāl" }
+          - { word: "گِنٛدان", base: "گِنٛدان", reading: "gim̐dān" }
+  - id: "ks-2063"
+    target: "مَنٛزٕ"
+    target_scripts: { devanagari: "मंज़ॖ" }
+    reading: "mam̐zụ"
+    ipa: "mãzɨ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یِہ کَڈ سورُے کُٹھِ مَنٛزٕ۔"
+        reading: "yih kaḍ sōruy kuṭhi mam̐zụ."
+        ipa: "jih kaɖ soːruj kuʈʰi mãzɨ"
+        source: "Wiktionary"
+        bases:
+          - { word: "یِہ", base: "یہِ", reading: "yi" }
+          - { word: "کَڈ", ref: "ks-2097" }
+          - { word: "سورُے", base: "سورُے", reading: "sōruy" }
+          - { word: "کُٹھِ", base: "کُٹھ", reading: "kuṭh" }
+  - id: "ks-2064"
+    target: "تھِے"
+    reading: "thiy"
+    ipa: "t̪ʰij"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "میٚے تھِے چھُکھ نہٕ ژٕ رُت نَفَر"
+        reading: "mey thiy chukh nụ ċụ rut nafar"
+        ipa: "mej t̪ʰij t͡ʃʰukʰ nɨ t͡sɨ rut̪ nafar"
+        source: "Wiktionary"
+        bases:
+          - { word: "میٚے", ref: "ks-0001" }
+          - { word: "چھُکھ", base: "آسُن", reading: "āsun" }
+          - { word: "نہٕ", base: "نہٕ", reading: "nụ" }
+          - { word: "ژٕ", ref: "ks-0002" }
+          - { word: "رُت", base: "رُت", reading: "rut" }
+          - { word: "نَفَر", base: "نَفَر", reading: "nafar" }
+  - id: "ks-2065"
+    target: "أنٛدؠ أنٛدؠ"
+    reading: "ạm̐d' ạm̐d'"
+    ipa: "ə̃d̪ʲ ə̃d̪ʲ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "أنٛدؠ", base: "أنٛدؠ", reading: "ạm̐d'" }
+    examples:
+      - target: "زٔمیٖن چھَ سِرِیَس أنٛدؠ أنٛدؠ پھیران۔"
+        reading: "zạmīn cha siriyas ạm̐d' ạm̐d' phērān."
+        ipa: "zəmiːn t͡ʃʰa sirijas ə̃d̪ʲ ə̃d̪ʲ pʰeːraːn"
+        source: "Wiktionary"
+        bases:
+          - { word: "زٔمیٖن", base: "زٔمیٖن", reading: "zạmīn" }
+          - { word: "چھَ", base: "آسُن", reading: "āsun" }
+          - { word: "سِرِیَس", base: "سِرِیَس", reading: "siriyas" }
+          - { word: "أنٛدؠ", base: "أنٛدؠ", reading: "ạm̐d'" }
+          - { word: "پھیران", ref: "ks-2087" }
+  - id: "ks-2066"
+    target: "مَنٛزباگ"
+    reading: "mam̐zbāg"
+    ipa: "mãzbaːɡ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2067"
+    target: "سٟتؠ"
+    reading: "sụ̄t'"
+    ipa: "sɨːt̪ʲ"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "مےٚ سٟتؠ"
+        reading: "me sụ̄t'"
+        ipa: "me sɨːt̪ʲ"
+        source: "Wiktionary"
+        bases:
+          - { word: "مےٚ", ref: "ks-0001" }
+      - target: "اَتھٕ سٟتؠ"
+        reading: "athụ sụ̄t'"
+        ipa: "at̪ʰɨ sɨːt̪ʲ"
+        source: "Wiktionary"
+        bases:
+          - { word: "اَتھٕ", base: "اَتھٕ", reading: "athụ" }
+  - id: "ks-2068"
+    target: "تھَل"
+    reading: "thal"
+    ipa: "t̪ʰal"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2069"
+    target: "جاے"
+    reading: "jāy"
+    ipa: "d͡ʒaːj"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2070"
+    target: "کوٗن"
+    reading: "kūn"
+    ipa: "kuːn"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ کوٗن"
+        reading: "yi chu kūn"
+        ipa: "ji t͡ʃʰu kuːn"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون کوٗن"
+        reading: "yi chu myōn kūn"
+        ipa: "ji t͡ʃʰu mʲoːn kuːn"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
