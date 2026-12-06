@@ -1,0 +1,187 @@
+# Kashmiri wave 1 (unit sound-differences). Words from the dictionary pack; readings and IPA come from tools/transcribe.py (the ks engine), never by hand.
+# 17 words in 7 contrasts. Contrasts the pack has no free minimal pair for (u and ụ, o and ọ and ō, dental and curled-back t and d, k and kh, ċ and c, nasal vowels) are in the script decks and the word units, not here.
+schema: 1
+id: "ks-sound-differences"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "sound-differences"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-0100"
+    target: "تاپھ"
+    reading: "tāph"
+    ipa: "t̪aːpʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0101" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0101"
+    target: "تَپھ"
+    reading: "taph"
+    ipa: "t̪apʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0100" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0102"
+    target: "تھَپھ"
+    reading: "thaph"
+    ipa: "t̪ʰapʰ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0101" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0103"
+    target: "داتھ"
+    target_scripts: { devanagari: "दाथ" }
+    reading: "dāth"
+    ipa: "d̪aːt̪ʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0104" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0104"
+    target: "دَتھ"
+    reading: "dath"
+    ipa: "d̪at̪ʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0103" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0105"
+    target: "ژاس"
+    target_scripts: { devanagari: "च़ास" }
+    reading: "ċās"
+    ipa: "t͡saːs"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0106" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0106"
+    target: "ژَس"
+    reading: "ċas"
+    ipa: "t͡sas"
+    pos: "noun"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0105" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0107"
+    target: "دَے"
+    target_scripts: { devanagari: "दय" }
+    reading: "day"
+    ipa: "d̪aj"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0108" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0108"
+    target: "دٔے"
+    target_scripts: { devanagari: "दॅय" }
+    reading: "dạy"
+    ipa: "d̪əj"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0107" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0109"
+    target: "نار"
+    target_scripts: { devanagari: "नार" }
+    reading: "nār"
+    ipa: "naːr"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0110" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0110"
+    target: "نٲر"
+    reading: "nạ̄r"
+    ipa: "nəːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0109" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0111"
+    target: "پَکھ"
+    target_scripts: { devanagari: "पख" }
+    reading: "pakh"
+    ipa: "pakʰ"
+    pos: "noun"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0112" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0112"
+    target: "پھَکھ"
+    target_scripts: { devanagari: "फख" }
+    reading: "phakh"
+    ipa: "pʰakʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0111" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0113"
+    target: "یَژھ"
+    reading: "yaċh"
+    ipa: "jat͡sʰ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0114" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0114"
+    target: "یَچھ"
+    target_scripts: { devanagari: "यछ्" }
+    reading: "yach"
+    ipa: "jat͡ʃʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0113" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0115"
+    target: "سوٗر"
+    target_scripts: { devanagari: "सूर्" }
+    reading: "sūr"
+    ipa: "suːr"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0116" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-0116"
+    target: "سوٗرؠ"
+    reading: "sūr'"
+    ipa: "suːrʲ"
+    pos: "adj"
+    notes:
+      - { id: "pair", kind: "pair", ref: "ks-0115" }
+      - { id: "n1", kind: "note" }
+    bases: "self"

@@ -1,0 +1,149 @@
+# Kashmiri A1 wave 1 (unit about-me). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
+# 8 of 8 planned words. The pack has no word for name-sentence verbs (say, call), age or married.
+schema: 1
+id: "ks-about-me"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "about-me"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-1300"
+    target: "کٲشُر"
+    target_scripts: { devanagari: "कॉशुर" }
+    reading: "kạ̄śur"
+    ipa: "kəːʃur"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "بہٕ چھُس کٲشُر"
+        reading: "bụ chus kạ̄śur"
+        ipa: "bɨ t͡ʃʰus kəːʃur"
+        bases:
+          - { word: "بہٕ", ref: "ks-0001" }
+          - { word: "چھُس", ref: "ks-1350" }
+      - target: "ژٕ چھُکھ کٲشُر"
+        reading: "ċụ chukh kạ̄śur"
+        ipa: "t͡sɨ t͡ʃʰukʰ kəːʃur"
+        bases:
+          - { word: "ژٕ", ref: "ks-0002" }
+          - { word: "چھُکھ", ref: "ks-1350" }
+  - id: "ks-1301"
+    target: "اَنٛگریٖزی"
+    target_scripts: { devanagari: "अंग्रीज़ी" }
+    reading: "am̐grīzī"
+    ipa: "ãɡriːziː"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-1302"
+    target: "ہِندوستٲنؠ"
+    target_scripts: { devanagari: "हिन्दोस्तऻन्य" }
+    reading: "hindōstạ̄n'"
+    ipa: "hind̪oːst̪əːnʲ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-1303"
+    target: "ہِندی"
+    target_scripts: { devanagari: "हिन्दी" }
+    reading: "hindī"
+    ipa: "hind̪iː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ ہِندی"
+        reading: "yi chu hindī"
+        ipa: "ji t͡ʃʰu hind̪iː"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1304"
+    target: "زَبان"
+    target_scripts: { devanagari: "ज़बान" }
+    reading: "zabān"
+    ipa: "zabaːn"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ زَبان"
+        reading: "yi chu zabān"
+        ipa: "ji t͡ʃʰu zabaːn"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1305"
+    target: "زادۄہ"
+    reading: "zādọh"
+    ipa: "zaːd̪ɔh"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ زادۄہ"
+        reading: "yi chu zādọh"
+        ipa: "ji t͡ʃʰu zaːd̪ɔh"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
+  - id: "ks-1306"
+    target: "ؤری"
+    target_scripts: { devanagari: "वऺरी" }
+    reading: "vạrī"
+    ipa: "ʋəriː"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "زٕ ؤری گٔیہِ"
+        reading: "zụ vạrī gạyi"
+        ipa: "zɨ ʋəriː ɡəji"
+        source: "Wiktionary"
+        bases:
+          - { word: "زٕ", ref: "ks-0008" }
+          - { word: "گٔیہِ", ref: "ks-1352" }
+  - id: "ks-1307"
+    target: "گام"
+    target_scripts: { devanagari: "गाम" }
+    reading: "gām"
+    ipa: "ɡaːm"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "سُہ گَو گام روزنہِ"
+        reading: "suh gav gām rōzni"
+        ipa: "suh ɡaʋ ɡaːm roːzni"
+        source: "Wiktionary"
+        bases:
+          - { word: "سُہ", ref: "ks-1050" }
+          - { word: "گَو", ref: "ks-1352" }
+          - { word: "روزنہِ", ref: "ks-1362" }
+      - target: "یہِ چھُ گام"
+        reading: "yi chu gām"
+        ipa: "ji t͡ʃʰu ɡaːm"
+        bases:
+          - { word: "یہِ", ref: "ks-1052" }
+          - { word: "چھُ", ref: "ks-1350" }
