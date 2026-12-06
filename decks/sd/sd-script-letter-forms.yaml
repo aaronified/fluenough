@@ -1,0 +1,184 @@
+# Sindhi wave 1 (script deck: how the letters join). Readings and IPA come from tools/transcribe.py (the sd engine), never by hand.
+schema: 1
+id: "sd-script-letter-forms"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "س" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+cards:
+  - id: "sd-0200"
+    target: "ب بـ ـبـ ـب"
+    target_scripts: { devanagari: "ब" }
+    reading: "ba"
+    ipa: "bə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look", kind: "lookalike", ref: "sd-0143" }
+  - id: "sd-0201"
+    target: "ج جـ ـجـ ـج"
+    target_scripts: { devanagari: "ज" }
+    reading: "ja"
+    ipa: "d͡ʑə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look", kind: "lookalike", ref: "sd-0153" }
+  - id: "sd-0202"
+    target: "س سـ ـسـ ـس"
+    target_scripts: { devanagari: "स" }
+    reading: "sa"
+    ipa: "sə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0203"
+    target: "ص صـ ـصـ ـص"
+    target_scripts: { devanagari: "स" }
+    reading: "sa"
+    ipa: "sə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0204"
+    target: "ط طـ ـطـ ـط"
+    target_scripts: { devanagari: "त" }
+    reading: "ta"
+    ipa: "t̪ə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0205"
+    target: "ع عـ ـعـ ـع"
+    target_scripts: { devanagari: "अ" }
+    reading: "'a"
+    ipa: "ʔə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0206"
+    target: "ف فـ ـفـ ـف"
+    target_scripts: { devanagari: "फ़" }
+    reading: "fa"
+    ipa: "fə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look", kind: "lookalike", ref: "sd-0178" }
+  - id: "sd-0207"
+    target: "ڪ ڪـ ـڪـ ـڪ"
+    target_scripts: { devanagari: "क" }
+    reading: "ka"
+    ipa: "kə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0208"
+    target: "ک کـ ـکـ ـک"
+    target_scripts: { devanagari: "ख" }
+    reading: "kha"
+    ipa: "kʰə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0209"
+    target: "گ گـ ـگـ ـگ"
+    target_scripts: { devanagari: "ग" }
+    reading: "ga"
+    ipa: "ɡə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look", kind: "lookalike", ref: "sd-0183" }
+  - id: "sd-0210"
+    target: "ل لـ ـلـ ـل"
+    target_scripts: { devanagari: "ल" }
+    reading: "la"
+    ipa: "lə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0211"
+    target: "م مـ ـمـ ـم"
+    target_scripts: { devanagari: "म" }
+    reading: "ma"
+    ipa: "mə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0212"
+    target: "ن نـ ـنـ ـن"
+    target_scripts: { devanagari: "न" }
+    reading: "na"
+    ipa: "nə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look", kind: "lookalike", ref: "sd-0189" }
+  - id: "sd-0213"
+    target: "ه هـ ـهـ ـه"
+    target_scripts: { devanagari: "ह" }
+    reading: "ha"
+    ipa: "hə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0214"
+    target: "ھ ھـ ـھـ ـھ"
+    target_scripts: { devanagari: "ह" }
+    reading: "ha"
+    ipa: "hə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0215"
+    target: "ي يـ ـيـ ـي"
+    target_scripts: { devanagari: "य" }
+    reading: "ya"
+    ipa: "jə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0216"
+    target: "ا ـا"
+    target_scripts: { devanagari: "आ" }
+    reading: "ā"
+    ipa: "ɑː"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0217"
+    target: "د ـد"
+    target_scripts: { devanagari: "द" }
+    reading: "da"
+    ipa: "d̪ə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look", kind: "lookalike", ref: "sd-0162" }
+  - id: "sd-0218"
+    target: "ر ـر"
+    target_scripts: { devanagari: "र" }
+    reading: "ra"
+    ipa: "rə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "look", kind: "lookalike", ref: "sd-0167" }
+  - id: "sd-0219"
+    target: "و ـو"
+    target_scripts: { devanagari: "व" }
+    reading: "va"
+    ipa: "ʋə"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "sd-0220"
+    target: "لا ـلا"
+    target_scripts: { devanagari: "ला" }
+    reading: "lā"
+    ipa: "lɑː"
+    pos: "letter"
+    notes:
+      - { id: "n1", kind: "note" }

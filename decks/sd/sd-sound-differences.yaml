@@ -1,0 +1,471 @@
+# Sindhi wave 1 (unit sound-differences). Readings and IPA come from tools/transcribe.py (the sd engine) from the sourced Devanagari spelling, never by hand.
+schema: 1
+id: "sd-sound-differences"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, scripts: ["perso_arabic", "devanagari"], icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "sound-differences"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "sd-0100"
+    target: "ٻيٽ"
+    target_scripts: { devanagari: "ॿेटु" }
+    reading: "b̄eṭu"
+    ipa: "ɓeːʈʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["implosive"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0101" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0101"
+    target: "پيٽ"
+    target_scripts: { devanagari: "पेटु" }
+    reading: "peṭu"
+    ipa: "peːʈʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["implosive"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0100" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0102"
+    target: "ڄار"
+    target_scripts: { devanagari: "ॼारु" }
+    reading: "j̄āru"
+    ipa: "ʄɑːrʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["implosive"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0023" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0103"
+    target: "ڏاڏو"
+    target_scripts: { devanagari: "ॾाॾो" }
+    reading: "d̄ād̄o"
+    ipa: "ɗɑːɗoː"
+    pos: "noun"
+    gender: "m"
+    tags: ["implosive"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0104" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0104"
+    target: "ڏاڍو"
+    target_scripts: { devanagari: "ॾाढो" }
+    reading: "d̄āḍho"
+    ipa: "ɗɑːɖʱoː"
+    pos: "adj"
+    tags: ["implosive"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0103" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0105"
+    target: "اڳي"
+    target_scripts: { devanagari: "अॻी" }
+    reading: "aḡī"
+    ipa: "əɠiː"
+    pos: "adv"
+    tags: ["implosive"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0106" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0106"
+    target: "اسي"
+    target_scripts: { devanagari: "असी" }
+    reading: "asī"
+    ipa: "əsiː"
+    pos: "other"
+    tags: ["implosive"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0105" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0107"
+    target: "ڪپڻ"
+    target_scripts: { devanagari: "कपणु" }
+    reading: "kapaṇu"
+    ipa: "kəpəɳʊ"
+    pos: "verb"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0108" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0108"
+    target: "کپڻ"
+    target_scripts: { devanagari: "खपणु" }
+    reading: "khapaṇu"
+    ipa: "kʰəpəɳʊ"
+    pos: "verb"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0107" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0109"
+    target: "سڀ"
+    target_scripts: { devanagari: "सभु" }
+    reading: "sabhu"
+    ipa: "səbʱʊ"
+    pos: "adj"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0110" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0110"
+    target: "سپ"
+    target_scripts: { devanagari: "सपु" }
+    reading: "sapu"
+    ipa: "səpʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0109" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0111"
+    target: "ڌيءُ"
+    target_scripts: { devanagari: "धीउ" }
+    reading: "dhīu"
+    ipa: "d̪ʱiːʊ"
+    pos: "noun"
+    gender: "f"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0020" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0112"
+    target: "جھلڻ"
+    target_scripts: { devanagari: "झलणु" }
+    reading: "jhalaṇu"
+    ipa: "d͡ʑʱələɳʊ"
+    pos: "verb"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0113" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0113"
+    target: "هلڻ"
+    target_scripts: { devanagari: "हलणु" }
+    reading: "halaṇu"
+    ipa: "hələɳʊ"
+    pos: "verb"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0112" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0114"
+    target: "گھر"
+    target_scripts: { devanagari: "घरु" }
+    reading: "gharu"
+    ipa: "ɡʱərʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0115" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0115"
+    target: "در"
+    target_scripts: { devanagari: "दरु" }
+    reading: "daru"
+    ipa: "d̪ərʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0114" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0116"
+    target: "ڇڪڻ"
+    target_scripts: { devanagari: "छिकणु" }
+    reading: "chikaṇu"
+    ipa: "t͡ɕʰɪkəɳʊ"
+    pos: "verb"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0117" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0117"
+    target: "ڌڪڻ"
+    target_scripts: { devanagari: "धिकणु" }
+    reading: "dhikaṇu"
+    ipa: "d̪ʱɪkəɳʊ"
+    pos: "verb"
+    tags: ["aspirate"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0116" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0118"
+    target: "هٿ"
+    target_scripts: { devanagari: "हथु" }
+    reading: "hathu"
+    ipa: "hət̪ʰʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["retroflex"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0119" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0119"
+    target: "هٽ"
+    target_scripts: { devanagari: "हटु" }
+    reading: "haṭu"
+    ipa: "həʈʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["retroflex"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0118" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0120"
+    target: "مٿ"
+    target_scripts: { devanagari: "मथु" }
+    reading: "mathu"
+    ipa: "mət̪ʰʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["retroflex"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0121" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0121"
+    target: "مٽ"
+    target_scripts: { devanagari: "मटु" }
+    reading: "maṭu"
+    ipa: "məʈʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["retroflex"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0120" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0122"
+    target: "وڃڻ"
+    target_scripts: { devanagari: "वञणु" }
+    reading: "vañaṇu"
+    ipa: "ʋəɲəɳʊ"
+    pos: "verb"
+    tags: ["nasal"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0123" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0123"
+    target: "وهڻ"
+    target_scripts: { devanagari: "वहणु" }
+    reading: "vahaṇu"
+    ipa: "ʋəhəɳʊ"
+    pos: "verb"
+    tags: ["nasal"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0122" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0124"
+    target: "سڱ"
+    target_scripts: { devanagari: "सिङु" }
+    reading: "siṅu"
+    ipa: "sɪŋʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["nasal"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0125" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0125"
+    target: "سر"
+    target_scripts: { devanagari: "सिरु" }
+    reading: "siru"
+    ipa: "sɪrʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["nasal"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0124" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0126"
+    target: "پاڻ"
+    target_scripts: { devanagari: "पाण" }
+    reading: "pāṇ"
+    ipa: "pɑːɳ"
+    pos: "pronoun"
+    tags: ["nasal"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0127" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0127"
+    target: "پاڙ"
+    target_scripts: { devanagari: "पाड़" }
+    reading: "pāṛ"
+    ipa: "pɑːɽ"
+    pos: "noun"
+    tags: ["nasal"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0126" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0128"
+    target: "اڱڻ"
+    target_scripts: { devanagari: "अङणु" }
+    reading: "aṅaṇu"
+    ipa: "əŋəɳʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["nasal"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0129" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0129"
+    target: "اچڻ"
+    target_scripts: { devanagari: "अचणु" }
+    reading: "acaṇu"
+    ipa: "ət͡ɕəɳʊ"
+    pos: "verb"
+    tags: ["nasal"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0128" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0130"
+    target: "ڪن"
+    target_scripts: { devanagari: "कनु" }
+    reading: "kanu"
+    ipa: "kənʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["vowel-length"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0131" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0131"
+    target: "ڪان"
+    target_scripts: { devanagari: "कानु" }
+    reading: "kānu"
+    ipa: "kɑːnʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["vowel-length"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0130" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0132"
+    target: "وري"
+    target_scripts: { devanagari: "वरी" }
+    reading: "varī"
+    ipa: "ʋəriː"
+    pos: "adv"
+    tags: ["vowel-length"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0133" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0133"
+    target: "واري"
+    target_scripts: { devanagari: "वारी" }
+    reading: "vārī"
+    ipa: "ʋɑːriː"
+    pos: "noun"
+    tags: ["vowel-length"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0132" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0134"
+    target: "پر"
+    target_scripts: { devanagari: "परु" }
+    reading: "paru"
+    ipa: "pərʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["vowel-length"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0135" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0135"
+    target: "پير"
+    target_scripts: { devanagari: "पेरु" }
+    reading: "peru"
+    ipa: "peːrʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["vowel-length"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0134" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0136"
+    target: "سال"
+    target_scripts: { devanagari: "सालु" }
+    reading: "sālu"
+    ipa: "sɑːlʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["final-vowel"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0137" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0137"
+    target: "سالو"
+    target_scripts: { devanagari: "सालो" }
+    reading: "sālo"
+    ipa: "sɑːloː"
+    pos: "noun"
+    gender: "m"
+    tags: ["final-vowel"]
+    notes:
+      - { id: "pair", kind: "pair", ref: "sd-0136" }
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0138"
+    target: "رات"
+    target_scripts: { devanagari: "राति" }
+    reading: "rāti"
+    ipa: "rɑːt̪ɪ"
+    pos: "noun"
+    gender: "f"
+    tags: ["final-vowel"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-0139"
+    target: "ڪم"
+    target_scripts: { devanagari: "कमु" }
+    reading: "kamu"
+    ipa: "kəmʊ"
+    pos: "noun"
+    gender: "m"
+    tags: ["final-vowel"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
