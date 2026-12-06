@@ -1,0 +1,201 @@
+# Punjabi batch 5B3 (unit body). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-body-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-8013"
+    target: "ਮੇਰੇ ਵਾਲ ਕਾਲ਼ੇ ਹਨ।"
+    reading: "mere vāl kāḷe han."
+    ipa: "meːɾeː ʋaːl kaːɭeː ɦən"
+    phonetic: "[meːɾeː ʋäːl käːɭeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਾਲ਼ੇ", ref: "pa-0044" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8014"
+    target: "ਉਸ ਦਾ ਚਿਹਰਾ ਸੋਹਣਾ ਹੈ।"
+    reading: "us dā cihrā sohṇā hai."
+    ipa: "ʊs d̪aː tʃeː˥ɾaː soː˥ɳaː ɦɛː"
+    phonetic: "[ʊs d̪äː tʃeː˥ɾäː soː˥ɳäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8015"
+    target: "ਮੇਰੀਆਂ ਅੱਖਾਂ ਭੂਰੀਆਂ ਹਨ।"
+    reading: "merīāṁ akkhāṁ bhūrīāṁ han."
+    ipa: "meːɾiːãː əkʰːãː puː˥˩ɾiːãː ɦən"
+    phonetic: "[meːɾiːä̃ː əkʰːä̃ː puː˥˩ɾiːä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural", "pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੇਰੀਆਂ", ref: "pa-0084" }, { word: "ਅੱਖਾਂ", ref: "pa-5103" }, { word: "ਭੂਰੀਆਂ", ref: "pa-0052" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8016"
+    target: "ਮੈਂ ਅੱਖਾਂ ਨਾਲ ਦੇਖਦਾ ਹਾਂ ਅਤੇ ਕੰਨਾਂ ਨਾਲ ਸੁਣਦਾ ਹਾਂ।"
+    reading: "maiṁ akkhāṁ nāl dekhdā hāṁ ate kannāṁ nāl suṇdā hāṁ."
+    ipa: "mɛ̃ː əkʰːãː naːl d̪eːkʰd̪aː ɦãː ət̪eː kənːãː naːl sʊɳd̪aː ɦãː"
+    phonetic: "[mɛ̃ː əkʰːä̃ː näːl d̪eːkʰd̪äː ɦä̃ː ət̪eː kənːä̃ː näːl sʊɳd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first", "pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅੱਖਾਂ", ref: "pa-5103" }, { word: "ਨਾਲ", base: "ਨਾਲ", reading: "nāl" }, { word: "ਦੇਖਦਾ", ref: "pa-1023" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਕੰਨਾਂ", ref: "pa-0038" }, { word: "ਸੁਣਦਾ", ref: "pa-1024" }]
+  - id: "pa-8017"
+    target: "ਨੱਕ ਮੂੰਹ ਦੇ ਉੱਪਰ ਹੈ ਅਤੇ ਠੋਡੀ ਹੇਠਾਂ ਹੈ।"
+    reading: "nakk mūṁh de uppar hai ate ṭhoḍī heṭhāṁ hai."
+    ipa: "nəkː mũː˥ d̪eː ʊpːəɾ ɦɛː ət̪eː ʈʰoːɖiː ɦeːʈʰãː ɦɛː"
+    phonetic: "[nəkː mũː˥ d̪eː ʊpːəɾ ɦɛː ət̪eː ʈʰoːɖiː ɦeːʈʰä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }]
+  - id: "pa-8018"
+    target: "ਮੂੰਹ ਵਿੱਚ ਜੀਭ ਅਤੇ ਦੰਦ ਹਨ।"
+    reading: "mūṁh vicc jībh ate dand han."
+    ipa: "mũː˥ ʋɪtʃː dʒiː˥b ət̪eː d̪ənd̪ ɦən"
+    phonetic: "[mũː˥ ʋɪtʃː dʒiː˥b ət̪eː d̪ən̪d̪ ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8019"
+    target: "ਉਸ ਦਾ ਮੱਥਾ ਚੌੜਾ ਹੈ ਅਤੇ ਭਰਵੱਟੇ ਮੋਟੇ ਹਨ।"
+    reading: "us dā matthā cauṛā hai ate bharvaṭṭe moṭe han."
+    ipa: "ʊs d̪aː mət̪ʰːaː tʃɔːɽaː ɦɛː ət̪eː pə˥˩ɾʋəʈːeː moːʈeː ɦən"
+    phonetic: "[ʊs d̪äː mət̪ʰːäː tʃɔːɽäː ɦɛː ət̪eː pə˥˩ɾʋəʈːeː moːʈeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਭਰਵੱਟੇ", ref: "pa-5138" }, { word: "ਮੋਟੇ", ref: "pa-1108" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8020"
+    target: "ਉਸ ਦੀ ਦਾੜ੍ਹੀ ਲੰਮੀ ਹੈ ਅਤੇ ਮੁੱਛ ਛੋਟੀ ਹੈ।"
+    reading: "us dī dāṛhī lammī hai ate mucch choṭī hai."
+    ipa: "ʊs d̪iː d̪aː˥ɽiː ləmːiː ɦɛː ət̪eː mʊtʃʰː tʃʰoːʈiː ɦɛː"
+    phonetic: "[ʊs d̪iː d̪äː˥ɽiː ləmːiː ɦɛː ət̪eː mʊtʃʰː tʃʰoːʈiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੀ", base: "ਦਾ", reading: "dā" }, { word: "ਲੰਮੀ", ref: "pa-1105" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਛੋਟੀ", ref: "pa-0043" }]
+  - id: "pa-8021"
+    target: "ਮੇਰੀ ਗਰਦਨ ਲੰਮੀ ਹੈ ਅਤੇ ਮੋਢੇ ਚੌੜੇ ਹਨ।"
+    reading: "merī gardan lammī hai ate moḍhe cauṛe han."
+    ipa: "meːɾiː ɡəɾd̪ən ləmːiː ɦɛː ət̪eː moː˥ɖeː tʃɔːɽeː ɦən"
+    phonetic: "[meːɾiː ɡəɾd̪ən ləmːiː ɦɛː ət̪eː moː˥ɖeː tʃɔːɽeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement", "pa-rule-adjectives", "pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਲੰਮੀ", ref: "pa-1105" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਮੋਢੇ", ref: "pa-5110" }, { word: "ਚੌੜੇ", ref: "pa-1136" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8022"
+    target: "ਬੱਚੇ ਦੀਆਂ ਬਾਂਹਾਂ ਛੋਟੀਆਂ ਹਨ।"
+    reading: "bacce dīāṁ bāṁhāṁ choṭīāṁ han."
+    ipa: "bətʃːeː d̪iːãː bãːɦãː tʃʰoːʈiːãː ɦən"
+    phonetic: "[bətʃːeː d̪iːä̃ː bä̃ːɦä̃ː tʃʰoːʈiːä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural", "pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਦੀਆਂ", base: "ਦਾ", reading: "dā" }, { word: "ਬਾਂਹਾਂ", ref: "pa-5111" }, { word: "ਛੋਟੀਆਂ", ref: "pa-0043" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8023"
+    target: "ਕੂਹਣੀ ਬਾਂਹ ਦੇ ਵਿਚਕਾਰ ਹੈ ਅਤੇ ਗਿੱਟਾ ਪੈਰ ਦੇ ਉੱਪਰ ਹੈ।"
+    reading: "kūhṇī bāṁh de vickār hai ate giṭṭā pair de uppar hai."
+    ipa: "kuː˥ɳiː bãː˥ d̪eː ʋɪtʃkaːɾ ɦɛː ət̪eː ɡɪʈːaː pɛːɾ d̪eː ʊpːəɾ ɦɛː"
+    phonetic: "[kuː˥ɳiː bä̃ː˥ d̪eː ʋɪtʃkäːɾ ɦɛː ət̪eː ɡɪʈːäː pɛːɾ d̪eː ʊpːəɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }]
+  - id: "pa-8024"
+    target: "ਹੱਥ ਵਿੱਚ ਪੰਜ ਉਂਗਲਾਂ ਹਨ।"
+    reading: "hatth vicc pañj uṁglāṁ han."
+    ipa: "ɦət̪ʰː ʋɪtʃː pəɲdʒ ʊŋɡlãː ɦən"
+    phonetic: "[ɦət̪ʰː ʋɪtʃː pəɲdʒ ʊŋɡlä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਉਂਗਲਾਂ", ref: "pa-5113" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8025"
+    target: "ਅੰਗੂਠਾ ਉਂਗਲ ਤੋਂ ਮੋਟਾ ਹੈ।"
+    reading: "aṅgūṭhā uṁgal toṁ moṭā hai."
+    ipa: "əŋɡuːʈʰaː ʊŋɡəl t̪õː moːʈaː ɦɛː"
+    phonetic: "[əŋɡuːʈʰäː ʊŋɡəl t̪õː moːʈäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੋਂ", base: "ਤੋਂ", reading: "toṁ" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8026"
+    target: "ਮੇਰੇ ਨਹੁੰ ਸਾਫ਼ ਹਨ।"
+    reading: "mere nahuṁ sāf han."
+    ipa: "meːɾeː nɔ̃ː˥ saːf ɦən"
+    phonetic: "[meːɾeː nɔ̃ː˥ säːf ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8027"
+    target: "ਪੇਟ ਛਾਤੀ ਦੇ ਹੇਠਾਂ ਹੈ।"
+    reading: "peṭ chātī de heṭhāṁ hai."
+    ipa: "peːʈ tʃʰaːt̪iː d̪eː ɦeːʈʰãː ɦɛː"
+    phonetic: "[peːʈ tʃʰäːt̪iː d̪eː ɦeːʈʰä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8028"
+    target: "ਮੇਰੀ ਪਿੱਠ ਮਜ਼ਬੂਤ ਹੈ ਅਤੇ ਕਮਰ ਪਤਲੀ ਹੈ।"
+    reading: "merī piṭṭh mazbūt hai ate kamar patlī hai."
+    ipa: "meːɾiː pɪʈʰː məzbuːt̪ ɦɛː ət̪eː kəməɾ pət̪liː ɦɛː"
+    phonetic: "[meːɾiː pɪʈʰː məzbuːt̪ ɦɛː ət̪eː kəməɾ pət̪liː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਪਤਲੀ", ref: "pa-1109" }]
+  - id: "pa-8029"
+    target: "ਮੇਰੀ ਲੱਤ ਠੀਕ ਹੈ, ਪਰ ਗੋਡਾ ਠੀਕ ਨਹੀਂ ਹੈ।"
+    reading: "merī latt ṭhīk hai, par goḍā ṭhīk nahīṁ hai."
+    ipa: "meːɾiː lət̪ː ʈʰiːk ɦɛː pəɾ ɡoːɖaː ʈʰiːk nəɦĩː ɦɛː"
+    phonetic: "[meːɾiː lət̪ː ʈʰiːk ɦɛː pəɾ ɡoːɖäː ʈʰiːk nəɦĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }]
+  - id: "pa-8030"
+    target: "ਦਿਲ ਛਾਤੀ ਵਿੱਚ ਹੈ ਅਤੇ ਦਿਮਾਗ਼ ਸਿਰ ਵਿੱਚ ਹੈ।"
+    reading: "dil chātī vicc hai ate dimāġ sir vicc hai."
+    ipa: "d̪ɪl tʃʰaːt̪iː ʋɪtʃː ɦɛː ət̪eː d̪ɪmaːɣ sɪɾ ʋɪtʃː ɦɛː"
+    phonetic: "[d̪ɪl tʃʰäːt̪iː ʋɪtʃː ɦɛː ət̪eː d̪ɪmäːɣ sɪɾ ʋɪtʃː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }]
+  - id: "pa-8031"
+    target: "ਡਾਕਟਰ ਮੇਰਾ ਖ਼ੂਨ ਦੇਖਦਾ ਹੈ।"
+    reading: "ḍākṭar merā k͟hūn dekhdā hai."
+    ipa: "ɖaːkʈəɾ meːɾaː xuːn d̪eːkʰd̪aː ɦɛː"
+    phonetic: "[ɖäːkʈəɾ meːɾäː xuːn d̪eːkʰd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇਖਦਾ", ref: "pa-1023" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8032"
+    target: "ਮੇਰੀਆਂ ਹੱਡੀਆਂ ਮਜ਼ਬੂਤ ਹਨ ਅਤੇ ਚਮੜੀ ਸੁੱਕੀ ਹੈ।"
+    reading: "merīāṁ haḍḍīāṁ mazbūt han ate camṛī sukkī hai."
+    ipa: "meːɾiːãː ɦəɖːiːãː məzbuːt̪ ɦən ət̪eː tʃəmɽiː sʊkːiː ɦɛː"
+    phonetic: "[meːɾiːä̃ː ɦəɖːiːä̃ː məzbuːt̪ ɦən ət̪eː tʃəmɽiː sʊkːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural", "pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੇਰੀਆਂ", ref: "pa-0084" }, { word: "ਹੱਡੀਆਂ", ref: "pa-5126" }, { word: "ਹਨ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਸੁੱਕੀ", ref: "pa-1134" }, { word: "ਹੈ", ref: "pa-1016" }]

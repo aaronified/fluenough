@@ -1,0 +1,152 @@
+# Punjabi batch 5B3 (unit clothes). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-clothes-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-8076"
+    target: "ਮੈਂ ਕੁੜਤਾ ਅਤੇ ਪਜਾਮਾ ਪਹਿਨਦਾ ਹਾਂ।"
+    reading: "maiṁ kuṛtā ate pajāmā pahindā hāṁ."
+    ipa: "mɛ̃ː kʊɽt̪aː ət̪eː pədʒaːmaː pɛː˥nd̪aː ɦãː"
+    phonetic: "[mɛ̃ː kʊɽt̪äː ət̪eː pədʒäːmäː pɛː˥n̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਪਹਿਨਦਾ", ref: "pa-1177" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-8077"
+    target: "ਉਹ ਸਲਵਾਰ ਅਤੇ ਕਮੀਜ਼ ਪਹਿਨਦੀ ਹੈ।"
+    reading: "uh salvār ate kamīz pahindī hai."
+    ipa: "oː˥ səlʋaːɾ ət̪eː kəmiːz pɛː˥nd̪iː ɦɛː"
+    phonetic: "[oː˥ səlʋäːɾ ət̪eː kəmiːz pɛː˥n̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਪਹਿਨਦੀ", ref: "pa-1177" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8078"
+    target: "ਮੇਰੀ ਭੈਣ ਦਾ ਸੂਟ ਗੁਲਾਬੀ ਹੈ।"
+    reading: "merī bhaiṇ dā sūṭ gulābī hai."
+    ipa: "meːɾiː pɛː˥˩ɳ d̪aː suːʈ ɡʊlaːbiː ɦɛː"
+    phonetic: "[meːɾiː pɛː˥˩ɳ d̪äː suːʈ ɡʊläːbiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8079"
+    target: "ਇਹ ਚੁੰਨੀ ਨੀਲੀ ਹੈ ਅਤੇ ਉਹ ਦੁਪੱਟਾ ਪੀਲ਼ਾ ਹੈ।"
+    reading: "ih cunnī nīlī hai ate uh dupaṭṭā pīḷā hai."
+    ipa: "eː˥ tʃʊnːiː niːliː ɦɛː ət̪eː oː˥ d̪ʊpəʈːaː piːɭaː ɦɛː"
+    phonetic: "[eː˥ tʃʊnːiː niːliː ɦɛː ət̪eː oː˥ d̪ʊpəʈːäː piːɭäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨੀਲੀ", ref: "pa-5523" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }]
+  - id: "pa-8080"
+    target: "ਮੇਰੇ ਪਿਤਾ ਦੀ ਪੱਗ ਚਿੱਟੀ ਹੈ।"
+    reading: "mere pitā dī pagg ciṭṭī hai."
+    ipa: "meːɾeː pɪt̪aː d̪iː pəɡː tʃɪʈːiː ɦɛː"
+    phonetic: "[meːɾeː pɪt̪äː d̪iː pəɡː tʃɪʈːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੀ", base: "ਦਾ", reading: "dā" }, { word: "ਚਿੱਟੀ", ref: "pa-5525" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8081"
+    target: "ਮੇਰੀਆਂ ਜੁੱਤੀਆਂ ਕਾਲ਼ੀਆਂ ਹਨ ਅਤੇ ਚੱਪਲਾਂ ਭੂਰੀਆਂ ਹਨ।"
+    reading: "merīāṁ juttīāṁ kāḷīāṁ han ate cappalāṁ bhūrīāṁ han."
+    ipa: "meːɾiːãː dʒʊt̪ːiːãː kaːɭiːãː ɦən ət̪eː tʃəpːəlãː puː˥˩ɾiːãː ɦən"
+    phonetic: "[meːɾiːä̃ː dʒʊt̪ːiːä̃ː käːɭiːä̃ː ɦən ət̪eː tʃəpːəlä̃ː puː˥˩ɾiːä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural", "pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮੇਰੀਆਂ", ref: "pa-0084" }, { word: "ਜੁੱਤੀਆਂ", ref: "pa-5509" }, { word: "ਕਾਲ਼ੀਆਂ", ref: "pa-0044" }, { word: "ਹਨ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਚੱਪਲਾਂ", ref: "pa-5510" }, { word: "ਭੂਰੀਆਂ", ref: "pa-0052" }]
+  - id: "pa-8082"
+    target: "ਬੱਚੇ ਦੀ ਟੋਪੀ ਛੋਟੀ ਹੈ।"
+    reading: "bacce dī ṭopī choṭī hai."
+    ipa: "bətʃːeː d̪iː ʈoːpiː tʃʰoːʈiː ɦɛː"
+    phonetic: "[bətʃːeː d̪iː ʈoːpiː tʃʰoːʈiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਦੀ", base: "ਦਾ", reading: "dā" }, { word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8083"
+    target: "ਮੇਰਾ ਰੁਮਾਲ ਜੇਬ ਵਿੱਚ ਹੈ।"
+    reading: "merā rumāl jeb vicc hai."
+    ipa: "meːɾaː ɾʊmaːl dʒeːb ʋɪtʃː ɦɛː"
+    phonetic: "[meːɾäː ɾʊmäːl dʒeːb ʋɪtʃː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8084"
+    target: "ਮੇਰਾ ਦਾਦਾ ਲੁੰਗੀ ਪਹਿਨਦਾ ਹੈ।"
+    reading: "merā dādā luṅgī pahindā hai."
+    ipa: "meːɾaː d̪aːd̪aː lʊŋɡiː pɛː˥nd̪aː ɦɛː"
+    phonetic: "[meːɾäː d̪äːd̪äː lʊŋɡiː pɛː˥n̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪਹਿਨਦਾ", ref: "pa-1177" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8085"
+    target: "ਇਹ ਲਹਿੰਗਾ ਲਾਲ ਹੈ ਅਤੇ ਚੂੜੀਆਂ ਹਰੀਆਂ ਹਨ।"
+    reading: "ih lahiṅgā lāl hai ate cūṛīāṁ harīāṁ han."
+    ipa: "eː˥ lɛː˥ŋɡaː laːl ɦɛː ət̪eː tʃuːɽiːãː ɦəɾiːãː ɦən"
+    phonetic: "[eː˥ lɛː˥ŋɡäː läːl ɦɛː ət̪eː tʃuːɽiːä̃ː ɦəɾiːä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural", "pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਚੂੜੀਆਂ", ref: "pa-5514" }, { word: "ਹਰੀਆਂ", ref: "pa-5522" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8086"
+    target: "ਮੈਂ ਹੱਥ ਵਿੱਚ ਕੜਾ ਪਹਿਨਦਾ ਹਾਂ।"
+    reading: "maiṁ hatth vicc kaṛā pahindā hāṁ."
+    ipa: "mɛ̃ː ɦət̪ʰː ʋɪtʃː kəɽaː pɛː˥nd̪aː ɦãː"
+    phonetic: "[mɛ̃ː ɦət̪ʰː ʋɪtʃː kəɽäː pɛː˥n̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਪਹਿਨਦਾ", ref: "pa-1177" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-8087"
+    target: "ਮੈਨੂੰ ਇੱਕ ਪੇਟੀ ਚਾਹੀਦੀ ਹੈ।"
+    reading: "mainūṁ ikk peṭī cāhīdī hai."
+    ipa: "mɛːnũː ɪkː peːʈiː tʃaːɦiːd̪iː ɦɛː"
+    phonetic: "[mɛːnũː ɪkː peːʈiː tʃäːɦiːd̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚਾਹੀਦੀ", ref: "pa-1030" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8088"
+    target: "ਇਹ ਕੱਪੜਾ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ।"
+    reading: "ih kappaṛā bahut mahiṅgā hai."
+    ipa: "eː˥ kəpːəɽaː bɔː˥t̪ mɛː˥ŋɡaː ɦɛː"
+    phonetic: "[eː˥ kəpːəɽäː bɔː˥t̪ mɛː˥ŋɡäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8089"
+    target: "ਤੁਹਾਨੂੰ ਕਿਹੜਾ ਰੰਗ ਪਸੰਦ ਹੈ?"
+    reading: "tuhānūṁ kihṛā raṅg pasand hai?"
+    ipa: "t̪ʊaː˥˩nũː keː˥ɽaː ɾəŋɡ pəsənd̪ ɦɛː"
+    phonetic: "[t̪ʊäː˥˩nũː keː˥ɽäː ɾəŋɡ pəsən̪d̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੁਹਾਨੂੰ", ref: "pa-0004" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8090"
+    target: "ਮੈਨੂੰ ਲਾਲ ਰੰਗ ਪਸੰਦ ਹੈ।"
+    reading: "mainūṁ lāl raṅg pasand hai."
+    ipa: "mɛːnũː laːl ɾəŋɡ pəsənd̪ ɦɛː"
+    phonetic: "[mɛːnũː läːl ɾəŋɡ pəsən̪d̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]

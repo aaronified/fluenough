@@ -1,0 +1,219 @@
+schema: 1
+id: "kok-en-quantities"
+kind: "layer"
+core: "kok-quantities"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "How much and how many"
+license: "CC-BY-SA-4.0"
+description: "Amount words: a little, a lot, too much, enough, full and whole, with weight, a pinch and a piece. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "kok-1049":
+    native: "little (amount of)"
+    notes:
+      "n1": "A little, a small amount. It is for amounts, as in \"a little water\"."
+      "n2": "Also written in Kannada script: ಥೊಡೆಂ (thōḍēṁ)."
+    examples:
+      "थोडें पाणी आसा।":
+        native: "There is a little water."
+        bases:
+          "आसा": "is"
+      "थोडें जेवण आसा।":
+        native: "There is a little food."
+        bases:
+          "आसा": "is"
+  "kok-1050":
+    native: "few, little, some"
+    notes:
+      "n1": "Some, a few or a little. It is the soft amount word beside खूब (khūb, a lot)."
+      "n2": "Also written in Kannada script: ಕಾಂಯ್ (kāṁy)."
+    examples:
+      "कांय पाणी आसा।":
+        native: "There is some water."
+        bases:
+          "आसा": "is"
+      "कांय जेवण आसा।":
+        native: "There is some food."
+        bases:
+          "आसा": "is"
+  "kok-1051":
+    native: "much, many, very, a lot"
+    notes:
+      "n1": "A lot, much or many. The dictionary also lists it as an adverb meaning often."
+      "n2": "Also written in Kannada script: ಖೂಬ (khūb)."
+    examples:
+      "खूब पाणी आसा।":
+        native: "There is a lot of water."
+        bases:
+          "आसा": "is"
+      "खूब जेवण आसा।":
+        native: "There is a lot of food."
+        bases:
+          "आसा": "is"
+  "kok-1052":
+    native: "too much, too many, excess"
+    notes:
+      "n1": "Too much, more than enough. The dictionary also lists it as an adverb, more."
+    examples:
+      "चड पाणी आसा।":
+        native: "There is too much water."
+        bases:
+          "आसा": "is"
+      "चड जेवण आसा।":
+        native: "There is too much food."
+        bases:
+          "आसा": "is"
+  "kok-1053":
+    native: "less, short (of the right number)"
+    notes:
+      "n1": "Less, short of the right amount."
+      "n2": "Also written in Kannada script: ಉಣೆ (uṇē)."
+    examples:
+      "उणे पाणी आसा।":
+        native: "There is less water."
+        bases:
+          "आसा": "is"
+      "उणे जेवण आसा।":
+        native: "There is less food."
+        bases:
+          "आसा": "is"
+  "kok-1054":
+    native: "enough"
+    notes:
+      "n1": "Enough. The dictionary lists it as a particle. It stands after the thing that is enough."
+      "n2": "Also written in Kannada script: ಪುರೊ (purō)."
+    examples:
+      "पाणी पुरो।":
+        native: "The water is enough."
+      "जेवण पुरो।":
+        native: "The food is enough."
+  "kok-1055":
+    native: "full"
+    notes:
+      "n1": "Full. पूर्ण (pūrṇa) is glossed full, entire."
+      "n2": "Also written in Kannada script: ಪುರಾಯ್ (purāy)."
+    examples:
+      "गिलास पुराय आसा।":
+        native: "The glass is full."
+        bases:
+          "गिलास": "glass"
+          "आसा": "is"
+      "कप पुराय आसा।":
+        native: "The cup is full."
+        bases:
+          "कप": "cup"
+          "आसा": "is"
+  "kok-1056":
+    native: "full, entire"
+    notes:
+      "n1": "Full, complete. A word from Sanskrit; पुराय (purāy) is the everyday full."
+      "n2": "Also written in Kannada script: ಪೂರ್ಣ (pūrṇa)."
+    examples:
+      "गिलास पूर्ण आसा।":
+        native: "The glass is full."
+        bases:
+          "गिलास": "glass"
+          "आसा": "is"
+      "कप पूर्ण आसा।":
+        native: "The cup is full."
+        bases:
+          "कप": "cup"
+          "आसा": "is"
+  "kok-1057":
+    native: "whole, entire"
+    notes:
+      "n1": "Whole, all of it. This is the masculine form; it goes before a masculine noun such as दीस (dīs, day)."
+      "n2": "Also written in Kannada script: ಅಕ್ಖೊ (akkhō)."
+    examples:
+      "तो अक्खो दीस घरांत आसा।":
+        native: "He is at home all day."
+        bases:
+          "आसा": "is"
+      "ती अक्खो दीस घरांत आसा।":
+        native: "She is at home all day."
+        bases:
+          "आसा": "is"
+  "kok-1058":
+    native: "crowd, crowdedness"
+    notes:
+      "n1": "A crowd, or the state of being crowded. A feminine noun."
+      "n2": "Also written in Kannada script: ಗರ್ದೀ (gardī)."
+    examples:
+      "ही गर्दी आसा।":
+        native: "This is a crowd."
+        bases:
+          "आसा": "is"
+      "गर्दी हांगा आसा।":
+        native: "The crowd is here."
+        bases:
+          "आसा": "is"
+  "kok-1059":
+    native: "weight"
+    notes:
+      "n1": "Weight. The dictionary also lists वजन (vajan) for weight."
+      "n2": "Also written in Kannada script: ತೂಕ್ (tūk)."
+    examples:
+      "तूक हांगा आसा।":
+        native: "The weight is here."
+        bases:
+          "आसा": "is"
+      "तूक खंय आसा?":
+        native: "Where is the weight?"
+        bases:
+          "आसा": "is"
+  "kok-1060":
+    native: "weight"
+    notes:
+      "n1": "Weight, a word shared with Marathi and Hindi; तूक (tūk) is the other word listed. A neuter noun."
+      "n2": "Also written in Kannada script: ವಜನ್ (vajan)."
+    examples:
+      "हें वजन आसा।":
+        native: "This is a weight."
+        bases:
+          "आसा": "is"
+      "वजन हांगा आसा।":
+        native: "The weight is here."
+        bases:
+          "आसा": "is"
+  "kok-1061":
+    native: "a pinch"
+    notes:
+      "n1": "A pinch: as much as two fingers hold, of salt for example. A masculine noun."
+      "n2": "Also written in Kannada script: ಚಿಮ್ಟೊ (cimṭō)."
+    examples:
+      "हो चिमटो आसा।":
+        native: "This is a pinch."
+        bases:
+          "आसा": "is"
+      "चिमटो हांगा आसा।":
+        native: "The pinch is here."
+        bases:
+          "आसा": "is"
+  "kok-1062":
+    native: "piece, small bit of something"
+    notes:
+      "n1": "A piece or small bit broken off something. A masculine noun."
+      "n2": "Also written in Kannada script: ಕುಡ್ಕೊ (kuḍkō)."
+    examples:
+      "हो कुड्को आसा।":
+        native: "This is a piece."
+        bases:
+          "आसा": "is"
+      "कुड्को हांगा आसा।":
+        native: "The piece is here."
+        bases:
+          "आसा": "is"
+  "kok-1063":
+    native: "part, portion"
+    notes:
+      "n1": "A part or portion of a whole."
+      "n2": "Also written in Kannada script: ಭಾಗ್ (bhāg)."
+    examples:
+      "भाग हांगा आसा।":
+        native: "The part is here."
+        bases:
+          "आसा": "is"
+      "भाग खंय आसा?":
+        native: "Where is the part?"
+        bases:
+          "आसा": "is"

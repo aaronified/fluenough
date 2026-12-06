@@ -1,0 +1,171 @@
+# Punjabi batch 5B3 (unit animals). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-animals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-8091"
+    target: "ਮੇਰਾ ਕੁੱਤਾ ਘਰ ਵਿੱਚ ਹੈ।"
+    reading: "merā kuttā ghar vicc hai."
+    ipa: "meːɾaː kʊt̪ːaː kə˥˩ɾ ʋɪtʃː ɦɛː"
+    phonetic: "[meːɾäː kʊt̪ːäː kə˥˩ɾ ʋɪtʃː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8092"
+    target: "ਬਿੱਲੀ ਮੇਜ਼ ਦੇ ਹੇਠਾਂ ਹੈ।"
+    reading: "billī mez de heṭhāṁ hai."
+    ipa: "bɪlːiː meːz d̪eː ɦeːʈʰãː ɦɛː"
+    phonetic: "[bɪlːiː meːz d̪eː ɦeːʈʰä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8093"
+    target: "ਗਾਂ ਅਤੇ ਮੱਝ ਦੁੱਧ ਦਿੰਦੀਆਂ ਹਨ।"
+    reading: "gāṁ ate majjh duddh dindīāṁ han."
+    ipa: "ɡãː ət̪eː mə˥dʒː d̪ʊ˥d̪ː d̪ɪnd̪iːãː ɦən"
+    phonetic: "[ɡä̃ː ət̪eː mə˥dʒː d̪ʊ˥d̪ː d̪ɪn̪d̪iːä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਦਿੰਦੀਆਂ", ref: "pa-1021" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8094"
+    target: "ਖੇਤ ਵਿੱਚ ਊਠ ਅਤੇ ਘੋੜਾ ਹਨ।"
+    reading: "khet vicc ūṭh ate ghoṛā han."
+    ipa: "kʰeːt̪ ʋɪtʃː uːʈʰ ət̪eː koː˥˩ɽaː ɦən"
+    phonetic: "[kʰeːt̪ ʋɪtʃː uːʈʰ ət̪eː koː˥˩ɽäː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8095"
+    target: "ਮੇਰੇ ਕੋਲ ਦੋ ਬੱਕਰੀਆਂ ਅਤੇ ਤਿੰਨ ਭੇਡਾਂ ਹਨ।"
+    reading: "mere kol do bakkarīāṁ ate tinn bheḍāṁ han."
+    ipa: "meːɾeː koːl d̪oː bəkːəɾiːãː ət̪eː t̪ɪnː peː˥˩ɖãː ɦən"
+    phonetic: "[meːɾeː koːl d̪oː bəkːəɾiːä̃ː ət̪eː t̪ɪnː peː˥˩ɖä̃ː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੋਲ", base: "ਕੋਲ", reading: "kol" }, { word: "ਬੱਕਰੀਆਂ", ref: "pa-5605" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਭੇਡਾਂ", ref: "pa-5606" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8096"
+    target: "ਛੱਪੜ ਦੇ ਕੋਲ ਇੱਕ ਸੂਰ ਹੈ।"
+    reading: "chappaṛ de kol ikk sūr hai."
+    ipa: "tʃʰəpːəɽ d̪eː koːl ɪkː suːɾ ɦɛː"
+    phonetic: "[tʃʰəpːəɽ d̪eː koːl ɪkː suːɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਕੋਲ", base: "ਕੋਲ", reading: "kol" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8097"
+    target: "ਛੱਤ ਉੱਤੇ ਕਬੂਤਰ ਹਨ।"
+    reading: "chatt utte kabūtar han."
+    ipa: "tʃʰət̪ː ʊt̪ːeː kəbuːt̪əɾ ɦən"
+    phonetic: "[tʃʰət̪ː ʊt̪ːeː kəbuːt̪əɾ ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉੱਤੇ", base: "ਉੱਤੇ", reading: "utte" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8098"
+    target: "ਮੇਰਾ ਤੋਤਾ ਹਰਾ ਹੈ ਅਤੇ ਚਿੜੀ ਭੂਰੀ ਹੈ।"
+    reading: "merā totā harā hai ate ciṛī bhūrī hai."
+    ipa: "meːɾaː t̪oːt̪aː ɦəɾaː ɦɛː ət̪eː tʃɪɽiː puː˥˩ɾiː ɦɛː"
+    phonetic: "[meːɾäː t̪oːt̪äː ɦəɾäː ɦɛː ət̪eː tʃɪɽiː puː˥˩ɾiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਭੂਰੀ", ref: "pa-0052" }]
+  - id: "pa-8099"
+    target: "ਮੋਰ ਇੱਕ ਸੋਹਣਾ ਪੰਛੀ ਹੈ।"
+    reading: "mor ikk sohṇā pañchī hai."
+    ipa: "moːɾ ɪkː soː˥ɳaː pəɲtʃʰiː ɦɛː"
+    phonetic: "[moːɾ ɪkː soː˥ɳäː pəɲtʃʰiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8100"
+    target: "ਸ਼ੇਰ ਅਤੇ ਬਾਘ ਵੱਡੇ ਜਾਨਵਰ ਹਨ।"
+    reading: "śer ate bāgh vaḍḍe jānvar han."
+    ipa: "ʃeːɾ ət̪eː baː˥ɡ ʋəɖːeː dʒaːnʋəɾ ɦən"
+    phonetic: "[ʃeːɾ ət̪eː bäː˥ɡ ʋəɖːeː dʒäːnʋəɾ ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਵੱਡੇ", ref: "pa-0008" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8101"
+    target: "ਹਾਥੀ ਬਹੁਤ ਵੱਡਾ ਹੈ ਅਤੇ ਚੂਹਾ ਬਹੁਤ ਛੋਟਾ ਹੈ।"
+    reading: "hāthī bahut vaḍḍā hai ate cūhā bahut choṭā hai."
+    ipa: "ɦaːt̪ʰiː bɔː˥t̪ ʋəɖːaː ɦɛː ət̪eː tʃuːɦaː bɔː˥t̪ tʃʰoːʈaː ɦɛː"
+    phonetic: "[ɦäːt̪ʰiː bɔː˥t̪ ʋəɖːäː ɦɛː ət̪eː tʃuːɦäː bɔː˥t̪ tʃʰoːʈäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }]
+  - id: "pa-8102"
+    target: "ਬਾਂਦਰ, ਹਿਰਨ, ਲੂੰਬੜੀ ਅਤੇ ਖ਼ਰਗੋਸ਼ ਜੰਗਲ ਵਿੱਚ ਹਨ।"
+    reading: "bāṁdar, hiran, lūmbṛī ate k͟hargoś jaṅgal vicc han."
+    ipa: "baːnd̪əɾ ɦɪɾən luːmbɽiː ət̪eː xəɾɡoːʃ dʒəŋɡəl ʋɪtʃː ɦən"
+    phonetic: "[bäːn̪d̪əɾ ɦɪɾən luːmbɽiː ət̪eː xəɾɡoːʃ dʒəŋɡəl ʋɪtʃː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8103"
+    target: "ਸੱਪ ਲੰਮਾ ਹੈ, ਪਰ ਡੱਡੂ ਛੋਟਾ ਹੈ।"
+    reading: "sapp lammā hai, par ḍaḍḍū choṭā hai."
+    ipa: "səpː ləmːaː ɦɛː pəɾ ɖəɖːuː tʃʰoːʈaː ɦɛː"
+    phonetic: "[səpː ləmːäː ɦɛː pəɾ ɖəɖːuː tʃʰoːʈäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }]
+  - id: "pa-8104"
+    target: "ਮੱਛੀ ਪਾਣੀ ਵਿੱਚ ਹੈ।"
+    reading: "macchī pāṇī vicc hai."
+    ipa: "mətʃʰːiː paːɳiː ʋɪtʃː ɦɛː"
+    phonetic: "[mətʃʰːiː päːɳiː ʋɪtʃː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8105"
+    target: "ਤਿਤਲੀ ਸੋਹਣੀ ਹੈ।"
+    reading: "titlī sohṇī hai."
+    ipa: "t̪ɪt̪liː soː˥ɳiː ɦɛː"
+    phonetic: "[t̪ɪt̪liː soː˥ɳiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸੋਹਣੀ", ref: "pa-1114" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8106"
+    target: "ਮੱਖੀ ਅਤੇ ਮੱਛਰ ਬਹੁਤ ਛੋਟੇ ਹਨ।"
+    reading: "makkhī ate macchar bahut choṭe han."
+    ipa: "məkʰːiː ət̪eː mətʃʰːəɾ bɔː˥t̪ tʃʰoːʈeː ɦən"
+    phonetic: "[məkʰːiː ət̪eː mətʃʰːəɾ bɔː˥t̪ tʃʰoːʈeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਛੋਟੇ", ref: "pa-0043" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8107"
+    target: "ਕੁੱਤਾ ਅਤੇ ਗਾਂ ਜਾਨਵਰ ਹਨ, ਪਰ ਕਬੂਤਰ ਪੰਛੀ ਹੈ।"
+    reading: "kuttā ate gāṁ jānvar han, par kabūtar pañchī hai."
+    ipa: "kʊt̪ːaː ət̪eː ɡãː dʒaːnʋəɾ ɦən pəɾ kəbuːt̪əɾ pəɲtʃʰiː ɦɛː"
+    phonetic: "[kʊt̪ːäː ət̪eː ɡä̃ː dʒäːnʋəɾ ɦən pəɾ kəbuːt̪əɾ pəɲtʃʰiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹਨ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8108"
+    target: "ਘੋੜਾ ਤੇਜ਼ ਦੌੜਦਾ ਹੈ।"
+    reading: "ghoṛā tez dauṛdā hai."
+    ipa: "koː˥˩ɽaː t̪eːz d̪ɔːɽd̪aː ɦɛː"
+    phonetic: "[koː˥˩ɽäː t̪eːz d̪ɔːɽd̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੌੜਦਾ", ref: "pa-1047" }, { word: "ਹੈ", ref: "pa-1016" }]

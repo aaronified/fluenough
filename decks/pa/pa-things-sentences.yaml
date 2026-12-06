@@ -1,0 +1,162 @@
+# Punjabi batch 5B3 (unit things). Sentences composed by the builder from words the path teaches. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-things-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-8049"
+    target: "ਮੇਜ਼ ਉੱਤੇ ਕਿਤਾਬ ਅਤੇ ਕਲਮ ਹਨ।"
+    reading: "mez utte kitāb ate kalam han."
+    ipa: "meːz ʊt̪ːeː kɪt̪aːb ət̪eː kələm ɦən"
+    phonetic: "[meːz ʊt̪ːeː kɪt̪äːb ət̪eː kələm ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਉੱਤੇ", base: "ਉੱਤੇ", reading: "utte" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8050"
+    target: "ਮੇਰੀ ਕਾਪੀ ਅਤੇ ਪੈਨਸਿਲ ਕੁਰਸੀ ਉੱਤੇ ਹਨ।"
+    reading: "merī kāpī ate painsil kursī utte han."
+    ipa: "meːɾiː kaːpiː ət̪eː pɛːnsɪl kʊɾsiː ʊt̪ːeː ɦən"
+    phonetic: "[meːɾiː käːpiː ət̪eː pɛːnsɪl kʊɾsiː ʊt̪ːeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਉੱਤੇ", base: "ਉੱਤੇ", reading: "utte" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-8051"
+    target: "ਮੈਂ ਕਾਗ਼ਜ਼ ਉੱਤੇ ਚਿੱਠੀ ਲਿਖਦਾ ਹਾਂ।"
+    reading: "maiṁ kāġaz utte ciṭṭhī likhdā hāṁ."
+    ipa: "mɛ̃ː kaːɣəz ʊt̪ːeː tʃɪʈʰːiː lɪkʰd̪aː ɦãː"
+    phonetic: "[mɛ̃ː käːɣəz ʊt̪ːeː tʃɪʈʰːiː lɪkʰd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    bases: [{ word: "ਉੱਤੇ", base: "ਉੱਤੇ", reading: "utte" }, { word: "ਲਿਖਦਾ", ref: "pa-1036" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-8052"
+    target: "ਇਹ ਕੰਪਿਊਟਰ ਨਵਾਂ ਹੈ, ਪਰ ਟੈਲੀਵਿਜ਼ਨ ਪੁਰਾਣਾ ਹੈ।"
+    reading: "ih kampiūṭar navāṁ hai, par ṭailīvizan purāṇā hai."
+    ipa: "eː˥ kəmpɪuːʈəɾ nəʋãː ɦɛː pəɾ ʈɛːliːʋɪzən pʊɾaːɳaː ɦɛː"
+    phonetic: "[eː˥ kəmpɪuːʈəɾ nəʋä̃ː ɦɛː pəɾ ʈɛːliːʋɪzən pʊɾäːɳäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }]
+  - id: "pa-8053"
+    target: "ਮੇਰਾ ਟੈਲੀਫ਼ੋਨ ਕਿੱਥੇ ਹੈ?"
+    reading: "merā ṭailīfon kitthe hai?"
+    ipa: "meːɾaː ʈɛːliːfoːn kɪt̪ʰːeː ɦɛː"
+    phonetic: "[meːɾäː ʈɛːliːfoːn kɪt̪ʰːeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8054"
+    target: "ਮੈਂ ਆਪਣੀ ਚਾਬੀ ਲੱਭ ਰਿਹਾ ਹਾਂ।"
+    reading: "maiṁ āpṇī cābī labbh rihā hāṁ."
+    ipa: "mɛ̃ː aːpɳiː tʃaːbiː lə˥bː ɾɪaː˥˩ ɦãː"
+    phonetic: "[mɛ̃ː äːpɳiː tʃäːbiː lə˥bː ɾɪäː˥˩ ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-continuous"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਆਪਣੀ", ref: "pa-0083" }, { word: "ਲੱਭ", ref: "pa-1189" }, { word: "ਰਿਹਾ", ref: "pa-1031" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-8055"
+    target: "ਮੇਰੇ ਕੋਲ ਛਤਰੀ ਹੈ, ਪਰ ਐਨਕ ਨਹੀਂ ਹੈ।"
+    reading: "mere kol chatrī hai, par ainak nahīṁ hai."
+    ipa: "meːɾeː koːl tʃʰət̪ɾiː ɦɛː pəɾ ɛːnək nəɦĩː ɦɛː"
+    phonetic: "[meːɾeː koːl tʃʰət̪ɾiː ɦɛː pəɾ ɛːnək nəɦĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੋਲ", base: "ਕੋਲ", reading: "kol" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }]
+  - id: "pa-8056"
+    target: "ਮੇਰਾ ਕੰਘਾ ਸ਼ੀਸ਼ੇ ਕੋਲ ਹੈ।"
+    reading: "merā kaṅghā śīśe kol hai."
+    ipa: "meːɾaː kə˥ŋɡaː ʃiːʃeː koːl ɦɛː"
+    phonetic: "[meːɾäː kə˥ŋɡäː ʃiːʃeː koːl ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸ਼ੀਸ਼ੇ", ref: "pa-5312" }, { word: "ਕੋਲ", base: "ਕੋਲ", reading: "kol" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8057"
+    target: "ਮੈਂ ਸਾਬਣ ਨਾਲ ਹੱਥ ਧੋਂਦਾ ਹਾਂ, ਪਰ ਤੌਲੀਆ ਗਿੱਲਾ ਹੈ।"
+    reading: "maiṁ sābaṇ nāl hatth dhoṁdā hāṁ, par taulīā gillā hai."
+    ipa: "mɛ̃ː saːbəɳ naːl ɦət̪ʰː t̪oː˥˩nd̪aː ɦãː pəɾ t̪ɔːliːaː ɡɪlːaː ɦɛː"
+    phonetic: "[mɛ̃ː säːbəɳ näːl ɦət̪ʰː t̪oː˥˩n̪d̪äː ɦä̃ː pəɾ t̪ɔːliːäː ɡɪlːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨਾਲ", base: "ਨਾਲ", reading: "nāl" }, { word: "ਧੋਂਦਾ", ref: "pa-1176" }, { word: "ਹਾਂ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8058"
+    target: "ਇਹ ਤਸਵੀਰ ਬਹੁਤ ਸੋਹਣੀ ਹੈ।"
+    reading: "ih tasvīr bahut sohṇī hai."
+    ipa: "eː˥ t̪əsʋiːɾ bɔː˥t̪ soː˥ɳiː ɦɛː"
+    phonetic: "[eː˥ t̪əsʋiːɾ bɔː˥t̪ soː˥ɳiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸੋਹਣੀ", ref: "pa-1114" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8059"
+    target: "ਗੇਂਦ ਬੱਚੇ ਦਾ ਖਿਡੌਣਾ ਹੈ।"
+    reading: "geṁd bacce dā khiḍauṇā hai."
+    ipa: "ɡeːnd̪ bətʃːeː d̪aː kʰɪɖɔːɳaː ɦɛː"
+    phonetic: "[ɡeːn̪d̪ bətʃːeː d̪äː kʰɪɖɔːɳäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਬੱਚੇ", ref: "pa-0132" }, { word: "ਦਾ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8060"
+    target: "ਮੈਂ ਕੈਂਚੀ ਨਾਲ ਕਾਗ਼ਜ਼ ਕੱਟਦਾ ਹਾਂ।"
+    reading: "maiṁ kaiṁcī nāl kāġaz kaṭṭdā hāṁ."
+    ipa: "mɛ̃ː kɛːɲtʃiː naːl kaːɣəz kəʈːd̪aː ɦãː"
+    phonetic: "[mɛ̃ː kɛːɲtʃiː näːl käːɣəz kəʈːd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨਾਲ", base: "ਨਾਲ", reading: "nāl" }, { word: "ਕੱਟਦਾ", ref: "pa-1186" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-8061"
+    target: "ਸੂਈ ਛੋਟੀ ਹੈ ਅਤੇ ਰੱਸੀ ਲੰਮੀ ਹੈ।"
+    reading: "sūī choṭī hai ate rassī lammī hai."
+    ipa: "suːiː tʃʰoːʈiː ɦɛː ət̪eː ɾəsːiː ləmːiː ɦɛː"
+    phonetic: "[suːiː tʃʰoːʈiː ɦɛː ət̪eː ɾəsːiː ləmːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਲੰਮੀ", ref: "pa-1105" }]
+  - id: "pa-8062"
+    target: "ਘਰ ਵਿੱਚ ਬਿਜਲੀ ਨਹੀਂ ਹੈ, ਪਰ ਇੱਕ ਦੀਵਾ ਹੈ।"
+    reading: "ghar vicc bijlī nahīṁ hai, par ikk dīvā hai."
+    ipa: "kə˥˩ɾ ʋɪtʃː bɪdʒliː nəɦĩː ɦɛː pəɾ ɪkː d̪iːʋaː ɦɛː"
+    phonetic: "[kə˥˩ɾ ʋɪtʃː bɪdʒliː nəɦĩː ɦɛː pəɾ ɪkː d̪iːʋäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਪਰ", base: "ਪਰ", reading: "par" }]
+  - id: "pa-8063"
+    target: "ਝਾੜੂ ਪੱਖੇ ਦੇ ਹੇਠਾਂ ਹੈ।"
+    reading: "jhāṛū pakkhe de heṭhāṁ hai."
+    ipa: "tʃaː˥˩ɽuː pəkʰːeː d̪eː ɦeːʈʰãː ɦɛː"
+    phonetic: "[tʃäː˥˩ɽuː pəkʰːeː d̪eː ɦeːʈʰä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੱਖੇ", ref: "pa-5323" }, { word: "ਦੇ", base: "ਦਾ", reading: "dā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-8064"
+    target: "ਮਾਂ ਤਵੇ ਉੱਤੇ ਰੋਟੀ ਪਕਾਉਂਦੀ ਹੈ ਅਤੇ ਕੜਾਹੀ ਵਿੱਚ ਸਬਜ਼ੀ ਬਣਾਉਂਦੀ ਹੈ।"
+    reading: "māṁ tave utte roṭī pakāuṁdī hai ate kaṛāhī vicc sabzī baṇāuṁdī hai."
+    ipa: "mãː t̪əʋeː ʊt̪ːeː ɾoːʈiː pəkaːʊnd̪iː ɦɛː ət̪eː kəɽaːɦiː ʋɪtʃː səbziː bəɳaːʊnd̪iː ɦɛː"
+    phonetic: "[mä̃ː t̪əʋeː ʊt̪ːeː ɾoːʈiː pəkäːʊn̪d̪iː ɦɛː ət̪eː kəɽäːɦiː ʋɪtʃː səbziː bəɳäːʊn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third", "pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤਵੇ", ref: "pa-5328" }, { word: "ਉੱਤੇ", base: "ਉੱਤੇ", reading: "utte" }, { word: "ਪਕਾਉਂਦੀ", ref: "pa-1175" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਅਤੇ", base: "ਅਤੇ", reading: "ate" }, { word: "ਵਿੱਚ", base: "ਵਿੱਚ", reading: "vicc" }, { word: "ਬਣਾਉਂਦੀ", ref: "pa-1188" }]

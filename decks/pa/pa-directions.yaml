@@ -208,3 +208,41 @@ cards:
         reading: "ih imārat purāṇī hai."
         ipa: "eː˥ ɪmaːɾət̪ pʊɾaːɳiː ɦɛː"
         bases: [{ word: "ਪੁਰਾਣੀ", ref: "pa-1112" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-9000"
+    target: "ਮੁੜਣਾ"
+    alt_target: ["ਮੁੜਨਾ"]
+    reading: "muṛṇā"
+    ipa: "mʊɽɳaː"
+    phonetic: "[mʊɽɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਬੱਸ ਖੱਬੇ ਮੁੜਦੀ ਹੈ।"
+        reading: "bass khabbe muṛdī hai."
+        ipa: "bəsː kʰəbːeː mʊɽd̪iː ɦɛː"
+        bases: [{ word: "ਖੱਬੇ", ref: "pa-1162" }, { word: "ਮੁੜਦੀ", base: "ਮੁੜਣਾ", reading: "muṛṇā" }, { word: "ਹੈ", ref: "pa-1016" }]
+      - target: "ਮੈਂ ਸ਼ਾਮ ਨੂੰ ਘਰ ਮੁੜਦਾ ਹਾਂ।"
+        reading: "maiṁ śām nūṁ ghar muṛdā hāṁ."
+        ipa: "mɛ̃ː ʃaːm nũː kə˥˩ɾ mʊɽd̪aː ɦãː"
+        bases: [{ word: "ਮੁੜਦਾ", base: "ਮੁੜਣਾ", reading: "muṛṇā" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-9001"
+    target: "ਤੁਰਨਾ"
+    target_scripts: { shahmukhi: "تُرنا" }
+    reading: "turnā"
+    ipa: "t̪ʊɾnaː"
+    phonetic: "[t̪ʊɾnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - target: "ਮੈਂ ਪਿੰਡ ਵਿੱਚ ਤੁਰਦਾ ਹਾਂ।"
+        reading: "maiṁ piṇḍ vicc turdā hāṁ."
+        ipa: "mɛ̃ː pɪɳɖ ʋɪtʃː t̪ʊɾd̪aː ɦãː"
+        bases: [{ word: "ਤੁਰਦਾ", base: "ਤੁਰਨਾ", reading: "turnā" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+      - target: "ਉਹ ਹੌਲ਼ੀ ਤੁਰਦੀ ਹੈ।"
+        reading: "uh hauḷī turdī hai."
+        ipa: "oː˥ ɦɔːɭiː t̪ʊɾd̪iː ɦɛː"
+        bases: [{ word: "ਤੁਰਦੀ", base: "ਤੁਰਨਾ", reading: "turnā" }, { word: "ਹੈ", ref: "pa-1016" }]
