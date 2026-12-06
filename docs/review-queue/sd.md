@@ -94,3 +94,21 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | family | word | held back: daughter, son and child (ٻال) are core family words that sit outside the first 27 in pack order: the architect may swap one in for a less common kinship word | deck builder, wave 2a | 2026-12-06 |
 | unit-level | family | word | two words for elder brother (ادو, دادو) and for each paternal and maternal kinship gloss are separate pack words; each card notes the others, confirm they should all be taught | deck builder, wave 2a | 2026-12-06 |
 | sd-1043 | family | meaning | the pack glosses it woman, wife and says to check its usage: confirm the wife sense | deck builder, wave 2a | 2026-12-06 |
+| sd-1046 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1047 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1048 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1049 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1050 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1051 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1052 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1053 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1054 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1055 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| sd-1056 | numbers-1-20 | example | no example sentence: a pronoun, adverb or number has no frame here, so none is written; add natural examples | deck builder, wave 2a | 2026-12-06 |
+| unit-level | numbers-1-20 | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2a | 2026-12-06 |
+| skipped | numbers-1-20 | word | skipped: gloss zero, outside 1 to 20; pack entry 172, gloss 'zero' | deck builder, wave 2a | 2026-12-06 |
+| skipped | numbers-1-20 | word | skipped: variant spelling of ٻه (two), already in first-words; pack entry 191, gloss 'two' | deck builder, wave 2a | 2026-12-06 |
+| skipped | numbers-1-20 | word | skipped: variant spelling of ڇهه (six), already in first-words; pack entry 452, gloss 'six, 6' | deck builder, wave 2a | 2026-12-06 |
+| skipped | numbers-1-20 | word | skipped: variant spelling of ڏهه (ten), already in first-words; pack entry 496, gloss 'ten' | deck builder, wave 2a | 2026-12-06 |
+| unit-level | numbers-1-20 | word | eleven has two words here (ڪارهن, يارهن); the pack lists both, each notes the other: confirm both are taught or drop one | deck builder, wave 2a | 2026-12-06 |
+| unit-level | numbers-1-20 | word | numbers 3 to 9 are not in the candidates: the 1 to 10 set uses first-words cards, so no number above ten is missing from the unit's own words | deck builder, wave 2a | 2026-12-06 |
