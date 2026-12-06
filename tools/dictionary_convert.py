@@ -150,11 +150,14 @@ def is_bare_pointer(gloss: str) -> bool:
 
 
 def clean_etymology(text: str | None, word: str, lang_name: str, limit: int,
-                    skips: "Skips | None" = None) -> str | None:
+                    skips: "Skips | None" = None, subs: list | None = None) -> str | None:
     """The etymology's own sentences. Wiktionary's extract starts many with an
     "Etymology tree" outline (one line per ancestor, ending with the word
     itself); that outline is removed, the sentences after it kept, cut at a
-    sentence end under [limit] characters."""
+    sentence end under [limit] characters. [subs] (`filters.etymology_sub`:
+    compiled (pattern, replacement) pairs, none by default) are applied after
+    the cleaning above and before the cut; the spaces are then collapsed and
+    a space before `, ; : .` removed."""
     if not text:
         return None
     lines = [ln.strip() for ln in text.split("\n")]
@@ -196,6 +199,14 @@ def clean_etymology(text: str | None, word: str, lang_name: str, limit: int,
         out = re.sub(r"\s+", " ", out).strip()
         if out != before and skips is not None:
             skips.add("etymology cleaned: [[...]] links reduced to their text", word)
+    if subs:
+        before = out
+        for rx, repl in subs:
+            out = rx.sub(repl, out)
+        if out != before:
+            out = re.sub(r"\s+([,;:.])", r"\1", re.sub(r"\s+", " ", out)).strip()
+            if skips is not None:
+                skips.add("etymology cleaned: filters.etymology_sub", word)
     if len(out) < 3:
         return None
     if len(out) > limit:
@@ -218,6 +229,30 @@ def word_list(items: object, skips: "Skips | None", where: str) -> list[str]:
             out.append(w)
         elif skips is not None:
             skips.add("related word dropped: no usable word", where)
+    return out
+
+
+def latin_only(text: str) -> bool:
+    """Whether [text] has a letter and every letter is Latin (a romanisation)."""
+    letters = [c for c in text if unicodedata.category(c).startswith("L")]
+    return bool(letters) and all(unicodedata.name(c, "").startswith("LATIN ") for c in letters)
+
+
+def filter_synonyms(words: list[str], cfg: dict, skips: "Skips | None", where: str) -> list[str]:
+    """`filters.synonyms_script_only` (default false): a synonym written only in
+    Latin letters is dropped and counted when the config's `scripts` do not
+    include LATIN (a romanisation of a Han or Indic word). Off, or a Latin-script
+    language: [words] unchanged."""
+    if not cfg["filters"].get("synonyms_script_only") or "LATIN" in cfg["scripts"]:
+        return words
+    out = []
+    for w in words:
+        if latin_only(w):
+            if skips is not None:
+                skips.add("synonym dropped: Latin-script romanisation (filters.synonyms_script_only)",
+                          f"{where}: {w}")
+        else:
+            out.append(w)
     return out
 
 
@@ -504,6 +539,7 @@ def convert_script_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" 
     out: list[str] = []
     if not rules:
         return out
+    drop = [re.compile(p) for p in cfg["filters"].get("script_form_drop") or []]
     for f in rec.get("forms") or []:
         tags = {t.lower() for t in f.get("tags") or [] if isinstance(t, str)}
         form = dl.nfc(f.get("form", "")).strip()
@@ -514,13 +550,29 @@ def convert_script_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" 
                 # `exact_tags`: a row with other tags too (alternative, a dialect)
                 # is a variant, as for `headword_form`; it is neither used nor counted.
                 break
-            if form and _in_scripts(form, scripts):
+            if form and drop and any(p.search(form) for p in drop):
+                # `filters.script_form_drop`: this spelling is not shipped; the entry stays.
+                if skips is not None:
+                    skips.add("script form dropped: matches filters.script_form_drop", f"{word}: {form}")
+            elif form and _in_scripts(form, scripts):
                 if form != word and form not in out:
                     out.append(form)
             elif skips is not None:
                 skips.add(f"script form dropped: not in the scripts listed for tag {tag}", form or "?")
             break
     return out
+
+
+def _form_row_dropped(rules: list, form: str, word: str, tags: list[str]) -> bool:
+    """`filters.form_drop_rows`: a row is dropped when, for some rule, its tags
+    hold every rule tag (exactly the rule's tags with `exact_tags`, as for
+    `script_forms`) and, with `single_char`, its text is one character that is
+    not the headword."""
+    have = {t.lower() for t in tags}
+    for want, exact, single in rules:
+        if (have == want if exact else want <= have) and (not single or (len(form) == 1 and form != word)):
+            return True
+    return False
 
 
 def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None) -> list[list]:
@@ -537,6 +589,9 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
     # `filters.form_split` (optional): a row that joins alternates (`a - b`,
     # `a، b`) is several rows with the same tags.
     seps = _form_split(cfg)
+    # `filters.form_drop_rows` (optional): [{tags, exact_tags, single_char}] rules.
+    drop_rows = [(frozenset(t.lower() for t in r["tags"]), bool(r.get("exact_tags")),
+                  bool(r.get("single_char"))) for r in cfg["filters"].get("form_drop_rows") or []]
     routed = {tag for tag, _, _ in _script_rules(cfg)}
     if cfg["filters"].get("headword_form"):
         routed.add(cfg["filters"]["headword_form"]["tag"].strip().lower())
@@ -574,6 +629,10 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
             if not piece or piece == "-" or piece == word and not tags:
                 continue
             if drop & {t.lower() for t in tags}:
+                continue
+            if drop_rows and _form_row_dropped(drop_rows, piece, word, tags):
+                if skips is not None:
+                    skips.add("form dropped: matches filters.form_drop_rows", f"{word}: {piece}")
                 continue
             key = (piece, tuple(tags))
             if key in seen:
@@ -861,7 +920,7 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                     skips.add("example text cut to its first line (romaji and English lines dropped)", word)
             if exs:
                 sense["ex"] = exs[:flt["max_examples_per_sense"]]
-            syn = word_list(s.get("synonyms"), skips, word)[:5]
+            syn = filter_synonyms(word_list(s.get("synonyms"), skips, word), cfg, skips, word)[:5]
             if syn:
                 sense["syn"] = syn
             senses.append(sense)
@@ -879,6 +938,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
     blocker = dl.Blocker(cfg)
     share = (cfg.get("examples") or {}).get("sensitive_share", 0.5)
     hw_drop = [re.compile(p) for p in flt.get("headword_drop", [])]
+    ety_sub = [(re.compile(r["pattern"]), r.get("repl", "")) for r in flt.get("etymology_sub") or []]
     dedupe_tr = bool((cfg.get("examples") or {}).get("dedupe_by_translation"))
     no_forms = set(flt.get("no_forms_pos", []))
     hform = flt.get("headword_form")
@@ -959,14 +1019,15 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             if (row[0], tuple(row[1])) not in have:
                 e["fm"].append(row)
                 have.add((row[0], tuple(row[1])))
-        ety = clean_etymology(rec.get("etymology_text"), word, lang_name, flt["etymology_max_chars"], skips)
+        ety = clean_etymology(rec.get("etymology_text"), word, lang_name, flt["etymology_max_chars"], skips,
+                              ety_sub)
         if ety and ety not in e["ety"]:
             e["ety"].append(ety)
         for src, dst in (("derived", "_der"), ("related", "_rel"), ("antonyms", "_ant")):
             for w in word_list(rec.get(src), skips, word):
                 if w not in e[dst] and w != word:
                     e[dst].append(dl.nfc(w))
-        for w in word_list(rec.get("synonyms"), skips, word):
+        for w in filter_synonyms(word_list(rec.get("synonyms"), skips, word), cfg, skips, word):
             if w not in e["_rel"] and w != word:
                 e["_rel"].append(dl.nfc(w))
     used: set[str] = set()

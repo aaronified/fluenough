@@ -211,7 +211,7 @@ def check_config(cfg: object, where: object = "config") -> None:
 
 def _check_filter_options(flt: dict, where: object, need) -> None:
     """The optional `filters.*` keys of the batch of 2026-12 (all absent by default)."""
-    for key in ("headword_drop", "drop_gloss_patterns"):
+    for key in ("headword_drop", "drop_gloss_patterns", "script_form_drop"):
         pats = flt.get(key, [])
         need(isinstance(pats, list) and all(isinstance(x, str) for x in pats),
              f"filters.{key} must be a list of regular expressions")
@@ -220,17 +220,29 @@ def _check_filter_options(flt: dict, where: object, need) -> None:
                 re.compile(pat)
             except re.error as e:
                 raise ConfigError(f"{where}: filters.{key}[{i}] {pat!r}: {e}") from e
-    gsub = flt.get("gloss_sub")
-    if gsub is not None:
-        need(isinstance(gsub, list), "filters.gloss_sub must be a list")
-        for i, item in enumerate(gsub):
-            need(isinstance(item, dict) and isinstance(item.get("pattern"), str)
-                 and isinstance(item.get("repl"), str),
-                 f"filters.gloss_sub[{i}] must be {{pattern: <regular expression>, repl: <text>}}")
-            try:
-                re.compile(item["pattern"])
-            except re.error as e:
-                raise ConfigError(f"{where}: filters.gloss_sub[{i}] {item['pattern']!r}: {e}") from e
+    for key in ("gloss_sub", "etymology_sub"):
+        gsub = flt.get(key)
+        if gsub is not None:
+            need(isinstance(gsub, list), f"filters.{key} must be a list")
+            for i, item in enumerate(gsub):
+                need(isinstance(item, dict) and isinstance(item.get("pattern"), str)
+                     and isinstance(item.get("repl"), str),
+                     f"filters.{key}[{i}] must be {{pattern: <regular expression>, repl: <text>}}")
+                try:
+                    re.compile(item["pattern"])
+                except re.error as e:
+                    raise ConfigError(f"{where}: filters.{key}[{i}] {item['pattern']!r}: {e}") from e
+    need(isinstance(flt.get("synonyms_script_only", False), bool),
+         "filters.synonyms_script_only must be true or false")
+    fdr = flt.get("form_drop_rows")
+    if fdr is not None:
+        need(isinstance(fdr, list), "filters.form_drop_rows must be a list")
+        for i, item in enumerate(fdr):
+            need(isinstance(item, dict) and isinstance(item.get("tags"), list) and item["tags"]
+                 and all(isinstance(x, str) and x for x in item["tags"])
+                 and isinstance(item.get("exact_tags", False), bool)
+                 and isinstance(item.get("single_char", False), bool),
+                 f"filters.form_drop_rows[{i}] must be {{tags: [<tag>, ...], exact_tags: <bool>, single_char: <bool>}}")
     need(isinstance(flt.get("target_hyphen", False), bool), "filters.target_hyphen must be true or false")
     fdm = flt.get("forms_dedupe_marks", False)
     need(isinstance(fdm, bool) or (isinstance(fdm, list) and fdm and all(
