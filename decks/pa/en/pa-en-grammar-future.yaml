@@ -1,0 +1,28 @@
+schema: 1
+id: "pa-en-grammar-future"
+kind: "layer"
+core: "pa-grammar-future"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs: the future, for every person"
+description: "Every verb the course teaches, in the future, for each person and for a man or a woman. The stem of the verb takes an ending that shows the person, and then ਗਾ (gā), ਗੀ (gī), ਗੇ (ge) or ਗੀਆਂ (gīāṁ), which agree with the one who acts. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "person"
+  slots:
+    "main-m": "I, a man, will"
+    "main-f": "I, a woman, will"
+    "tu-m": "you (to a man, intimate) will"
+    "tu-f": "you (to a woman, intimate) will"
+    "oh-m": "he will"
+    "oh-f": "she will"
+    "asi-m": "we (men or a mixed group) will"
+    "asi-f": "we (women) will"
+    "tusi-m": "you (polite or many; men or a mixed group) will"
+    "tusi-f": "you (polite or many; women) will"
+    "ohpl-m": "they (men or a mixed group) will"
+    "ohpl-f": "they (women) will"
+rules:
+  "pa-rule-future":
+    name: "stem + a sound + -ਗਾ (-gā), -ਗੀ (-gī), -ਗੇ (-ge), -ਗੀਆਂ (-gīāṁ): will"
+    explanation: "The future is made from the stem of the verb, a sound that depends on the person, and an ending that agrees with the one who acts: {16} for a man who is one person, {17} for a woman who is one person, {18} for more than one man or a mixed group, and {19} for more than one woman. With I, {1}, to go, gives {2} for a man and {3} for a woman, and a stem that ends in a consonant, such as {4}, to do, gives {5} and {6}. With the intimate you the sound is different: {7}. With the polite or plural you it is {8} after a consonant and {13} after a vowel. For he and she it is {9}, or {14} after a vowel. For more than one person the form is built on the infinitive: {10} or {15}. With we, men or a mixed group say {11}. The future says what will happen."
