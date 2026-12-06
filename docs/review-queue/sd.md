@@ -375,3 +375,36 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | more-verbs | word | skipped: beyond the planned 35 words of the unit (cut in candidate-list order); pack entry 213, gloss 'to wear' | deck builder, wave 2b | 2026-12-06 |
 | skipped | more-verbs | word | skipped: beyond the planned 35 words of the unit (cut in candidate-list order); pack entry 698, gloss 'to clean' | deck builder, wave 2b | 2026-12-06 |
 | skipped | more-verbs | word | skipped: beyond the planned 35 words of the unit (cut in candidate-list order); pack entry 53, gloss 'to wipe' | deck builder, wave 2b | 2026-12-06 |
+| sd-2172 | work | example | derived sentence هي ڪم آهي (hī kamu āhe), 'this is a work, business, affair, act': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2173 | work | example | derived sentence هي نوڪري آهي (hī nokirī āhe), 'this is a job': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2174 | work | example | derived sentence هي وڪيل آهي (hī vakīlu āhe), 'this is an agent, ambassador, delegate': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2175 | work | example | derived sentence هي ڊاڪٽر آهي (hī ḍākṭaru āhe), 'this is a doctor': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2176 | work | example | derived sentence هي ويڄ آهي (hī vej̄u āhe), 'this is a physician, doctor': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2177 | work | example | derived sentence هي طبيب آهي (hī tabību āhe), 'this is a doctor, physician': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2178 | work | example | derived sentence هي ماستر آهي (hī māstaru āhe), 'this is a schoolmaster, teacher': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2179 | work | example | derived sentence هي استاد آهي (hī ustādu āhe), 'this is a teacher, schoolmaster': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2180 | work | example | derived sentence هي ٽپالي آهي (hī ṭapālī āhe), 'this is a postman, mailman': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2181 | work | example | derived sentence هي هاري آهي (hī hārī āhe), 'this is a farmer': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2182 | work | example | derived sentence هي ڪنڀر آهي (hī kumbharu āhe), 'this is a potter': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2183 | work | example | derived sentence هي مالي آهي (hī mālī āhe), 'this is a gardener': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2184 | work | example | derived sentence هي بورچي آهي (hī borcī āhe), 'this is a cook, chef': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2185 | work | example | derived sentence هي حجام آهي (hī hajāmu āhe), 'this is a barber': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2186 | work | example | derived sentence هي دلال آهي (hī dalālu āhe), 'this is a broker': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2187 | work | example | derived sentence هي ڊکڻ آهي (hī ḍakhaṇu āhe), 'this is a carpenter': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2188 | work | example | derived sentence هي واڍو آهي (hī vāḍho āhe), 'this is a carpenter': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2189 | work | example | derived sentence هي صراف آهي (hī sarāfu āhe), 'this is a banker': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2190 | work | example | derived sentence هي صلاحڪار آهي (hī salāhakāru āhe), 'this is an adviser': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2191 | work | example | derived sentence هي سيٺ آهي (hī seṭhi āhe), 'this is a merchant': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2192 | work | example | derived sentence هي قاضي آهي (hī qāzī āhe), 'this is a qadi': confirm it is natural and that the frame suits this word | deck builder, wave 2b | 2026-12-06 |
+| sd-2174 | work | gloss | pack's first gloss is 'agent, ambassador, delegate' and its other sense is lawyer: confirm the first sense | deck builder, wave 2b | 2026-12-06 |
+| sd-2178 | work | gender | pack marks it f, which is left out: the pack's gender marks look inverted on some words: the architect is checking | deck builder, wave 2b | 2026-12-06 |
+| sd-2184 | work | gender | pack marks it f, which is left out: the pack's gender marks look inverted on some words: the architect is checking | deck builder, wave 2b | 2026-12-06 |
+| unit-level | work | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| unit-level | work | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
+| unit-level | work | count | planned at 21 words in decks/sd/sd-path.yaml; 21 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
+| skipped | work | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 680, gloss 'poet' | deck builder, wave 2b | 2026-12-06 |
+| skipped | work | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 352, gloss 'surgeon' | deck builder, wave 2b | 2026-12-06 |
+| skipped | work | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 273, gloss 'profession' | deck builder, wave 2b | 2026-12-06 |
+| skipped | work | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 986, gloss 'labor' | deck builder, wave 2b | 2026-12-06 |
+| skipped | work | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 117, gloss 'gardener' | deck builder, wave 2b | 2026-12-06 |
+| skipped | work | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 960, gloss 'gardener' | deck builder, wave 2b | 2026-12-06 |
