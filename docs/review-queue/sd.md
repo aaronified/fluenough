@@ -801,3 +801,64 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | clothes | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
 | unit-level | clothes | gender | 17 nouns: 3 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 14 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
 | unit-level | clothes | count | planned at 28 words in decks/sd/sd-path.yaml; 17 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 692, gloss 'tiger' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 265, gloss 'kitten' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 170, gloss 'bull' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 550, gloss 'cow' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 533, gloss 'wasp' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: DOUBTFUL: gloss babul is a tree; weaverbird is the only animal sense, and it is secondary; pack entry 164, gloss 'babul' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 714, gloss 'bird' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: beyond the planned 32 words of the unit (cut in candidate-list order); pack entry 1143, gloss 'elephant' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: beyond the planned 32 words of the unit (cut in candidate-list order); pack entry 178, gloss 'Indus River dolphin; porpoise' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: beyond the planned 32 words of the unit (cut in candidate-list order); pack entry 29, gloss 'white ant' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: beyond the planned 32 words of the unit (cut in candidate-list order); pack entry 871, gloss 'prawn, shrimp' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: beyond the planned 32 words of the unit (cut in candidate-list order); pack entry 455, gloss 'kid' | deck builder, wave 2c | 2026-12-06 |
+| skipped | animals | word | skipped: beyond the planned 32 words of the unit (cut in candidate-list order); pack entry 175, gloss 'a female goat' | deck builder, wave 2c | 2026-12-06 |
+| sd-3223 | animals | example | derived sentence هي بدڪ آهي (hī badak āhe), 'This is a duck': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3224 | animals | example | derived sentence هي باندر آهي (hī bāṁdaru āhe), 'This is a monkey': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3225 | animals | example | derived sentence هي باز آهي (hī bāzu āhe), 'This is a hawk, falcon': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3226 | animals | example | derived sentence هي اسد آهي (hī asadu āhe), 'This is a lion': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3227 | animals | example | derived sentence هي شينهن آهي (hī śīṁhuṁ āhe), 'This is a lion': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3228 | animals | example | derived sentence هي ٻلو آهي (hī b̄ilo āhe), 'This is a tomcat, male cat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3228 | animals | example | derived sentence هي منهنجو ٻلو آهي (hī muṁhiñjo b̄ilo āhe), 'This is my tomcat, male cat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3229 | animals | example | derived sentence هي ٻلي آهي (hī b̄ilī āhe), 'This is a cat, she-cat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3229 | animals | example | derived sentence هي منهنجي ٻلي آهي (hī muṁhiñjī b̄ilī āhe), 'This is my cat, she-cat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3230 | animals | example | derived sentence هي مني آهي (hī manī āhe), 'This is a cat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3231 | animals | example | derived sentence هي پکي آهي (hī pakhī āhe), 'This is a bird': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3232 | animals | example | derived sentence هي ڄاهو آهي (hī j̄āho āhe), 'This is a hedgehog': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3232 | animals | example | derived sentence هي منهنجو ڄاهو آهي (hī muṁhiñjo j̄āho āhe), 'This is my hedgehog': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3233 | animals | example | derived sentence هي ٻڪر آهي (hī b̄akaru āhe), 'This is a male goat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3233 | animals | example | derived sentence هي منهنجو ٻڪر آهي (hī muṁhiñjo b̄akaru āhe), 'This is my male goat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3234 | animals | example | derived sentence هي ڍڳو آهي (hī ḍhaḡo āhe), 'This is a bull, bullock, ox': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3234 | animals | example | derived sentence هي منهنجو ڍڳو آهي (hī muṁhiñjo ḍhaḡo āhe), 'This is my bull, bullock, ox': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3235 | animals | example | derived sentence هي ڳئون آهي (hī ḡaūṁ āhe), 'This is a cow': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3236 | animals | example | derived sentence هي جانور آهي (hī jānivaru āhe), 'This is an animal': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3237 | animals | example | derived sentence هي چمڙو آهي (hī camiṛo āhe), 'This is a bat': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3238 | animals | example | derived sentence هي خچر آهي (hī k͟hacaru āhe), 'This is a mule': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3239 | animals | example | derived sentence هي ڏيڏر آهي (hī d̄ed̄aru āhe), 'This is a frog': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3240 | animals | example | derived sentence هي ڏيڏري آهي (hī d̄ed̄irī āhe), 'This is a tadpole': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3241 | animals | example | derived sentence هي سپ آهي (hī sapu āhe), 'This is a snake, serpent': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3241 | animals | example | derived sentence هي منهنجو سپ آهي (hī muṁhiñjo sapu āhe), 'This is my snake, serpent': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3242 | animals | example | derived sentence هي ڪتو آهي (hī kuto āhe), 'This is a dog': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3243 | animals | example | derived sentence هي ڪڪڙ آهي (hī kukuṛu āhe), 'This is a rooster, cock': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3244 | animals | example | derived sentence هي ڪوريئڙو آهي (hī koriaṛo āhe), 'This is a spider': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3245 | animals | example | derived sentence هي ڪيڙو آهي (hī kīṛo āhe), 'This is a worm': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3246 | animals | example | derived sentence هي گڏهه آهي (hī gad̄ahu āhe), 'This is a donkey, ass': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3247 | animals | example | derived sentence هي گهوڙو آهي (hī ghoṛo āhe), 'This is a horse': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3247 | animals | example | derived sentence هي منهنجو گهوڙو آهي (hī muṁhiñjo ghoṛo āhe), 'This is my horse': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3248 | animals | example | derived sentence هي گهوڙي آهي (hī ghoṛī āhe), 'This is a mare, female horse': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3248 | animals | example | derived sentence هي منهنجي گهوڙي آهي (hī muṁhiñjī ghoṛī āhe), 'This is my mare, female horse': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3249 | animals | example | derived sentence هي ماڪوڙو آهي (hī mākoṛo āhe), 'This is a black ant': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3249 | animals | example | derived sentence هي منهنجو ماڪوڙو آهي (hī muṁhiñjo mākoṛo āhe), 'This is my black ant': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3250 | animals | example | derived sentence هي مور آهي (hī moru āhe), 'This is a peacock': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3251 | animals | example | derived sentence هي مڇر آهي (hī macharu āhe), 'This is a mosquito': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3252 | animals | example | derived sentence هي نانگ آهي (hī nāṁgu āhe), 'This is a snake': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3252 | animals | example | derived sentence هي منهنجو نانگ آهي (hī muṁhiñjo nāṁgu āhe), 'This is my snake': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3253 | animals | example | derived sentence هي نانگڻ آهي (hī nāṁgiṇi āhe), 'This is a female snake': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3253 | animals | example | derived sentence هي منهنجي نانگڻ آهي (hī muṁhiñjī nāṁgiṇi āhe), 'This is my female snake': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| sd-3254 | animals | example | derived sentence هي هرڻ آهي (hī haraṇu āhe), 'This is a deer, stag': confirm it is natural and that the frame suits this word | deck builder, wave 2c | 2026-12-06 |
+| unit-level | animals | example | the possessive base reading comes from tools/transcribe.py sd (muṁhiñjo, muṁhiñjī); the phrasebook gives the base منهنجو as manhanjo: the course must pick one spelling of the possessive | deck builder, wave 2c | 2026-12-06 |
+| unit-level | animals | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2c | 2026-12-06 |
+| unit-level | animals | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2c | 2026-12-06 |
+| unit-level | animals | gender | 32 nouns: 11 given a gender from the dictionary (its g field, or its form tables: a feminine form makes the headword m, a masculine form makes it f); 21 left out for lack of a mark: confirm the marks | deck builder, wave 2c | 2026-12-06 |
+| unit-level | animals | count | planned at 32 words in decks/sd/sd-path.yaml; 32 cards written, the path keeps the planned figure | deck builder, wave 2c | 2026-12-06 |
