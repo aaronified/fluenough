@@ -112,3 +112,15 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | skipped | numbers-1-20 | word | skipped: variant spelling of ڏهه (ten), already in first-words; pack entry 496, gloss 'ten' | deck builder, wave 2a | 2026-12-06 |
 | unit-level | numbers-1-20 | word | eleven has two words here (ڪارهن, يارهن); the pack lists both, each notes the other: confirm both are taught or drop one | deck builder, wave 2a | 2026-12-06 |
 | unit-level | numbers-1-20 | word | numbers 3 to 9 are not in the candidates: the 1 to 10 set uses first-words cards, so no number above ten is missing from the unit's own words | deck builder, wave 2a | 2026-12-06 |
+| sd-1058 | about-me | example | derived sentence هي سنڌي آهي (hī sindhī āhe), 'this is a Sindhi': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1059 | about-me | example | derived sentence هي پنجابي آهي (hī pañjābī āhe), 'this is a Punjabi': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1060 | about-me | example | derived sentence هي مسلمان آهي (hī musilamānu āhe), 'this is a Muslim': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1061 | about-me | example | derived sentence هي مسيحي آهي (hī masīhī āhe), 'this is a Christian': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1062 | about-me | example | derived sentence هي ھندو آهي (hī hindū āhe), 'this is a Hindu': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1063 | about-me | example | derived sentence هي جنم آهي (hī janamu āhe), 'this is a birth': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1064 | about-me | example | derived sentence هي تولد آهي (hī tavalludu āhe), 'this is a birth': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| sd-1065 | about-me | example | derived sentence هي شاگرد آهي (hī śāgirdu āhe), 'this is a student, pupil': confirm it is natural and that the frame suits this word | deck builder, wave 2a | 2026-12-06 |
+| unit-level | about-me | example | each noun and adjective here has one example, not two, because no gender is written; add the second frame once the gender is checked | deck builder, wave 2a | 2026-12-06 |
+| unit-level | about-me | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2a | 2026-12-06 |
+| unit-level | about-me | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2a | 2026-12-06 |
+| unit-level | about-me | meaning | birth has two words (جنم, تولد), each notes the other: confirm both are taught | deck builder, wave 2a | 2026-12-06 |

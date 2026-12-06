@@ -60,11 +60,8 @@ units:
       - { id: "script-vowel-marks-heard", text: { "en": "A short spoken passage in Sindhi showing vowel marks" } }
     reading_passages:
       - { id: "script-vowel-marks-text", text: { "en": "A short written text in Sindhi showing vowel marks" } }
-  - planned: { id: "sd-about-me", theme: "about-me", words: 8 }
-    listening_passages:
-      - { id: "about-me-heard", text: { "en": "A short spoken passage in Sindhi on the theme talking about yourself" } }
-    reading_passages:
-      - { id: "about-me-text", text: { "en": "A short written text in Sindhi on the theme talking about yourself" } }
+  - decks: ["sd-about-me", "*"]
+    words: 8
   - planned: { id: "sd-everyday-verbs", theme: "everyday-verbs", words: 36 }
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Sindhi on the theme everyday verbs" } }
