@@ -18,8 +18,7 @@
 #
 # From the scheme, for this language: Perso-Arabic script (RTL) with extra letters; the standard written in Pakistan.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks (letters, letter forms, vowel marks).
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -28,11 +27,15 @@ id: "sd-path"
 language: "sd"
 description: "Sindhi: the planned path to B1. Only the phrasebook and the first words are written."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "sd-script-letters"
+  - "sd-script-letter-forms"
+  - "sd-script-vowel-marks"
 units:
   - decks: ["sd-phrasebook", "sd-first-words", "*"]
     words: 36
-  - planned: { id: "sd-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["sd-sound-differences"]
+    words: 40
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Sindhi showing sound differences" } }
     reading_passages:
@@ -57,17 +60,20 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Sindhi on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Sindhi on the theme numbers 1 to 20" } }
-  - planned: { id: "sd-script-letters", grammar: ["perso-arabic-letters"] }
+  - decks: ["sd-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Sindhi showing perso arabic letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Sindhi showing perso arabic letters" } }
-  - planned: { id: "sd-script-letter-forms", grammar: ["letter-forms"] }
+  - decks: ["sd-script-letter-forms"]
+    words: 0
     listening_passages:
       - { id: "script-letter-forms-heard", text: { "en": "A short spoken passage in Sindhi showing letter forms" } }
     reading_passages:
       - { id: "script-letter-forms-text", text: { "en": "A short written text in Sindhi showing letter forms" } }
-  - planned: { id: "sd-script-vowel-marks", grammar: ["vowel-marks"] }
+  - decks: ["sd-script-vowel-marks"]
+    words: 0
     listening_passages:
       - { id: "script-vowel-marks-heard", text: { "en": "A short spoken passage in Sindhi showing vowel marks" } }
     reading_passages:
