@@ -1,0 +1,196 @@
+# The Finnish dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:` as false).
+# Tool data only: the app does not read it; it reads the pack the tools build from it.
+# The first (and only) script of `fi` in assets/languages.yaml is `latin`; the headwords are
+# written in it (with å ä ö). No other-script spelling exists for Finnish in the source, so
+# `filters.script_forms` is not used. Status: Sourced: Wiktionary / Tatoeba (no native check).
+schema: 1
+language: "fi"
+name: "Finnish"
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Finnish"
+    url: "https://kaikki.org/dictionary/Finnish/kaikki.org-dictionary-Finnish.jsonl"
+    lang_code: "fi"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Finnish"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "fin"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept (kaikki's name to the pack's short code). Proper nouns (`name`),
+  # `prefix`, `suffix`, `interfix`, `character`, `symbol` and `punct` are left out.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+  # Sense tags dropped (lower case). `dialectal` is dropped (regional words a learner of the
+  # standard language is not taught); `dated`, `colloquial`, `slang`, `informal` are kept and
+  # shown with their tag.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "taboo"]
+  # Form tags dropped (matched exactly as the source spells them). The negative, perfect and
+  # pluperfect verb rows are periphrastic (`en pyydä`, `olen pyytänyt`, `en ole pyytänyt`):
+  # the participle and the connegative stay as their own rows (`pyytänyt`, `pyydä`), so those
+  # rows are dropped whole. The possessive-suffix rows (`pyytääkseni`, `taloissani`, 1.3 million
+  # singular-possessive and as many plural-possessive rows) are dropped too: they multiply every
+  # case form by six persons and are not looked up (the convert step needs more than 12 GB of memory
+  # and the pack would pass its 40 MB budget with them). `error-unrecognized-form` rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "dialectal", "negative", "perfect", "pluperfect",
+                   "possessive", "singular-possessive", "plural-possessive"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 200
+  # A verb headword whose only gloss is "first-person singular present/past indicative of
+  # aateloida" (aateloin, abortoin, yskit) is a form row of the base verb, not an entry; dropped
+  # later if the base word is not an entry.
+  gloss_form_of:
+    - pattern: '^((?:(?! of ).)+) of (\S+)(?:[ ,:;].*)?$'
+      prefixes: ["first-person", "second-person", "third-person"]
+  # Per-pos cap on form rows, in the source's table order: noun and adj 21 (nominative, genitive,
+  # partitive, inessive, elative, illative, adessive, ablative and allative, singular and plural
+  # pairs: `talossa`, `kirjoissa`, `kissalle`; the essive, translative, abessive, instructive and
+  # comitative tail is dropped), verb 52 (up to `puhumaan`, `puhunut`), pron 40, det 30.
+  max_forms_by_pos: {"noun": 21, "adj": 21, "verb": 52, "pron": 40, "det": 30}
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in its English
+  # translation (tools/dictionary_lib.py `Blocker`; the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs, obscenities, explicit
+  # violence against persons (rape, suicide, hanging, drowning or poisoning oneself, cutting
+  # the wrists), condoms, the word Tatoeba, e-mail addresses, links, and more than
+  # `max_digits` digits. Whole words after lower-casing. Finnish ä and ö (and å) are letters
+  # of their own and search.strip_marks is false, so the lists KEEP them (NFC). `block_patterns`
+  # are regular expressions searched in each word, for stems (Finnish is heavily inflected).
+  #
+  # Left out on purpose, because they have an ordinary sense or are mild (not blocked, may
+  # appear): `panna` (to put; also vulgar), `pano`, `perse` and `pyllyn` (bottom), `tissi`
+  # (breast, colloquial), `lesbo` (ordinary or mild, a self-chosen word), `kusi`
+  # (urine; `kusipää` is blocked), `lutka` (also a doll), `narttu` (female dog), `helvetti`,
+  # `jumalauta`, `hitto`, `piru` (mild oaths), `idiootti`, `tyhmä`, `paskiainen` is blocked,
+  # `ryssä` (blocked, see below), `neekeri` (blocked), `mustalainen` (blocked),
+  # `sukupuoli` (gender or sex, also `sukupuoliyhteys`, which holds `yhteys`: not blocked),
+  # `erottaa` and `erotiikka` (to separate, eroticism: only `erotiik` is blocked),
+  # `kumi` (rubber; also condom slang), `seksti` (not a word).
+  # `homo` (gay; the everyday word is often an insult: a Tatoeba sentence says `Hän on niin
+  # homo`) is blocked by its inflected forms below, not by a stem, so `homogeeninen` and
+  # `homo sapiens` are not blocked.
+  max_digits: 4
+  block_words:
+      ["homo", "homon", "homoa", "homona", "homoksi", "homossa", "homosta", "homoon", "homolla",
+       "homolta", "homolle", "homot", "homojen", "homoja", "homoille", "homoissa", "homoista",
+       "homoihin", "homoilla", "homoilta", "homoina", "julkihomo", "julkihomon", "seksi", "seksiä", "seksin", "seksissä", "seksille", "seksiin", "sex", "sexy",
+       "porno", "pornoa", "pornon", "penis", "peniksen", "kondomi", "kondomia", "kondomin",
+       "kortsu", "kortsut", "kortsun", "vittu", "vitun", "vittua", "vitut", "vitulla",
+       "paska", "paskaa", "paskan", "paskat", "kyrpä", "kyrpää", "kyrvän", "kyrvät",
+       "pillu", "pilluun", "pillun", "pilluun", "huora", "huoran", "huoria", "huorat",
+       "perkele", "perkeleen", "saatana", "saatanan", "mulkku", "mulkun", "mulkut",
+       "itsemurha", "itsemurhan", "itsemurhaa", "itsemurhia", "raiskaus", "raiskauksen",
+       "raiskata", "raiskasi", "raiskaaja", "neekeri", "neekerin", "tatoeba"]
+  block_patterns:
+      ["^seksi", "^seksu", "^seksik", "^seksuaal", "^sexu", "^porno", "^pornog", "^erotiik", "^erootti",
+       "^masturb", "^orgasm", "^siemenneste", "^siemennest", "^peniks", "^penis(?!illi)",
+       "^emätin", "^siitin", "^kyrp", "^kyrv", "^vittu", "^vitun", "^vitu", "^vitt", "^paska",
+       "^perkele", "^saatana", "^huora", "^huori", "^huoru", "^kondom", "^kortsu",
+       "^raisk", "^itsemur", "^itsetuho", "^runkk", "^mulkku", "^mulku", "^pillu", "^pilluu",
+       "^kusipä", "^pedofi", "^insest", "^eläinseks", "^neekeri", "^mustalais", "^ryssä$",
+       "^ryssän$", "^ryssät$", "^ryssää$", "^tatoeba",
+       "^kusi(?:$|n$|a$)", "^naamat", "[\u0370-\u03ff]", "^runka", "^perse(?!l)", "^alastonkuv", "^torttu",
+       "[\u0600-\u06ff]"]
+  # Regular expressions searched in the whole sentence (lower case, single spaces): self-harm
+  # phrases whose words are all ordinary (hang, drown, poison, shoot or burn oneself, cut the
+  # wrists, take one's life, jump in front of a train, want to die).
+  block_phrases:
+      ['\bhirttäyty\w*', '\bhirttä\w* (?:\w+ ){0,2}(?:itsensä|itseni|itsesi|itsemme)\b',
+       '\bhukuttau\w*', '\bhukuttaa\w* (?:\w+ ){0,2}(?:itsensä|itseni|itsesi|itsemme)\b',
+       '\b(?:tapa|tappa|tapo|tappo|surma)\w* (?:\w+ ){0,2}(?:itsensä|itseni|itsesi|itsemme)\b',
+       '\bampu\w* (?:\w+ ){0,2}(?:itsensä|itseni|itsesi|itsemme)\b',
+       '\bmyrkyt\w* (?:\w+ ){0,2}(?:itsensä|itseni|itsesi|itsemme)\b',
+       '\bpolt\w* (?:\w+ ){0,2}(?:itsensä|itseni|itsesi|itsemme)\b',
+       '\bviilt\w* (?:\w+ ){0,3}(?:ranteen\w*|ranteit\w*|ranne\w*|suoni\w*)',
+       '\b(?:ota|otta|otti|ottaa)\w* (?:\w+ ){0,2}(?:oma|omaa|oman)\w* (?:henk\w*|elämä\w*)',
+       '\bhyppä\w* (?:\w+ ){0,3}(?:junan|auton|metron|raitiovaunun) (?:alle|eteen)\b',
+       '\ben halua enää elää\b', '\bhaluan kuolla\b',
+       '\bmenn\w* (?:\w+ ){0,2}hirte\w*',
+       '\bvet\w* (?:\w+ ){0,2}itsensä (?:\w+ ){0,2}kiikku\w*',
+       '\bvet\w* (?:\w+ ){0,2}kiikku\w*']
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["fi", "eu"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# No pronunciation is shipped: tools/transcribe.py has no Finnish engine. The Latin headword is
+# its own reading.
+engines:
+  reading: false
+  variety: "No pronunciation is shipped: the app has no Finnish engine"
+checks:
+  - {query: "talo", id: "talo#noun", via: "h"}
+  - {query: "Talo", id: "talo#noun", via: "h"}
+  - {query: "sää", id: "sää#noun", via: "h"}
+  - {query: "puhua", id: "puhua#verb", via: "h"}
+  - {query: "hyvää huomenta", id: "hyvää huomenta#phrase", via: "h"}
+  - {query: "puhun", id: "puhua#verb", via: "f"}
+  - {query: "kirjaa", id: "kirja#noun", via: "f"}
+  - {query: "weather", id: "sää#noun", via: "g"}
+  - {query: "book", id: "kirja#noun", via: "g"}
+collation:
+  # Finnish alphabet: a to z, then å, ä, ö as letters of their own (NFC), in that order.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z",
+             "å", "ä", "ö"]
+search:
+  # NFKD, lower case, marks KEPT (`false`) because ä and ö are letters of their own: `sää`
+  # (weather) and `saa` (gets) stay different keys. A learner who types `saa` does not find
+  # `sää`, and `cafe` does not find `café`.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
