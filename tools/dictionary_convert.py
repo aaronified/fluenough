@@ -579,6 +579,55 @@ def convert_forms(rec: dict, cfg: dict, word: str, skips: "Skips | None" = None)
     return rows
 
 
+DEDUPE_MARKS_DEFAULT = ("\u0301", "\u0300")     # acute and grave: Russian stress, accents
+
+
+def dedupe_form_marks(rows: list[list], marks) -> tuple[list[list], int]:
+    """`filters.forms_dedupe_marks`: a row whose text differs from another's only
+    by the [marks] (an iterable of combining characters) is merged into the row
+    that has the marks (the first such one), which takes the position of the
+    group's first row; the tag sets are united (sorted). Rows with no marked twin stay as they are. Returns
+    (rows, number of rows dropped). Any other mark (ё, й) is never ignored."""
+    drop = set(marks)
+
+    def key(text: str) -> str:
+        return unicodedata.normalize("NFC", "".join(
+            c for c in unicodedata.normalize("NFD", text) if c not in drop))
+
+    groups: dict[str, list[int]] = {}
+    for i, (text, _) in enumerate(rows):
+        groups.setdefault(key(text), []).append(i)
+
+    def marked(text: str) -> bool:
+        return any(c in drop for c in unicodedata.normalize("NFD", text))
+
+    gone: set[int] = set()                # rows merged into another or moved
+    placed: dict[int, list] = {}          # first index of a group -> its merged row
+    n_dropped = 0
+    for idxs in groups.values():
+        keep = next((i for i in idxs if marked(rows[i][0])), None)
+        if len(idxs) < 2 or keep is None:
+            continue
+        tags: set = set(rows[keep][1])
+        gone.add(keep)
+        for i in idxs:
+            if not marked(rows[i][0]):
+                tags |= set(rows[i][1])
+                gone.add(i)
+                n_dropped += 1
+        # The marked row takes the group's first position; other marked rows stay.
+        first = idxs[0]
+        gone.discard(first)
+        placed[first] = [rows[keep][0], sorted(tags)]
+    out = []
+    for i, (t, tg) in enumerate(rows):
+        if i in placed:
+            out.append(placed[i])
+        elif i not in gone:
+            out.append([t, tg])
+    return out, n_dropped
+
+
 def first_alternative(base: str, cfg: dict) -> str:
     """`filters.target_first_alternative`: a form-of target that lists
     alternatives (`a\\b`) is its first alternative; no key, no change."""
@@ -642,6 +691,18 @@ def translation_key(tr: str) -> str:
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", tr).strip().lower())
 
 
+def has_headword(text: str, head: str) -> bool:
+    """Whether [text] contains [head] (exact, both NFC)."""
+    return bool(head) and unicodedata.normalize("NFC", head) in unicodedata.normalize("NFC", text)
+
+
+def _replace_by_identity(lst: list, old: dict, new: dict) -> None:
+    for i, x in enumerate(lst):
+        if x is old:
+            lst[i] = new
+            return
+
+
 def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
     """(senses, redirects, gender set, (senses seen, senses dropped for a
     sensitive tag)) of one record. A sense that is a form of another word is a
@@ -657,7 +718,10 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 for r in flt.get("gloss_form_of") or []]
     gloss_sub = [(re.compile(r["pattern"]), r.get("repl", "")) for r in flt.get("gloss_sub") or []]
     dedupe = bool((cfg.get("examples") or {}).get("dedupe_by_translation"))
-    kept_tr: set[str] = set()      # translations of the examples kept so far in this record
+    # translations of the examples kept so far in this record: the kept example
+    # and the lists it is in (`dedupe_by_translation` prefers the copy that
+    # contains the headword)
+    kept_tr: dict[str, tuple[dict, list, dict]] = {}
     multi_line = (cfg.get("engines") or {}).get("reading_source") == "head_template"
     n_seen = n_sensitive = 0
     senses: list[dict] = []
@@ -776,11 +840,19 @@ def convert_senses(rec: dict, cfg: dict, skips: Skips, word: str, blocker=None):
                 if dedupe:
                     key = translation_key(tr)
                     if key in kept_tr:
+                        old, old_sense, old_exs = kept_tr[key]
+                        if not has_headword(old["t"], word) and has_headword(text, word):
+                            new = {"t": text, "tr": tr, "s": "w"}
+                            _replace_by_identity(old_exs, old, new)
+                            _replace_by_identity(old_sense.get("ex") or [], old, new)
+                            kept_tr[key] = (new, old_sense, old_exs)
                         skips.add("example dropped: same translation as a kept example "
                                   "(examples.dedupe_by_translation)", word)
                         continue
-                    kept_tr.add(key)
-                exs.append({"t": text, "tr": tr, "s": "w"})
+                new_ex = {"t": text, "tr": tr, "s": "w"}
+                if dedupe:
+                    kept_tr[key] = (new_ex, sense, exs)
+                exs.append(new_ex)
                 if cut:
                     skips.add("example text cut to its first line (romaji and English lines dropped)", word)
             if exs:
@@ -941,12 +1013,14 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             by_key.setdefault(tf.key(w), {})[w] = lst
     by_fold = 0
 
-    def find(base: str) -> list[dict]:
+    by_hyphen = 0
+
+    def find(base: str, pos: str | None = None) -> list[dict]:
         """The entries a base word names: exactly as written, then with the
         source's own notes cut (`filters.form_strip`), then, when the config
         asks (`filters.target_fold`), by the folded key, taken only when that
         key is one headword's."""
-        nonlocal by_fold
+        nonlocal by_fold, by_hyphen
         cands = [base]
         cut = base
         for pat in strips:
@@ -963,6 +1037,17 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
                 if heads and len(heads) == 1:
                     by_fold += 1
                     return next(iter(heads.values()))
+        if pos is not None and flt.get("target_hyphen"):
+            # `filters.target_hyphen`: a bound stem (`-taka`) names the headword
+            # without the hyphen, taken only when its part of speech is the
+            # form record's.
+            for b in cands:
+                bare = b.lstrip("-")
+                if bare != b and bare:
+                    same = [e for e in by_word.get(bare, []) if e["p"] == pos]
+                    if same:
+                        by_hyphen += 1
+                        return same
         return []
 
     n_soft = 0
@@ -987,7 +1072,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             skips.add("soft redirect not kept: its target is not an entry", f"{sword} -> {', '.join(targets[:3])}")
     added = unresolved = already = 0
     for form, pos, base, kind, tags in redirects:
-        found = find(base)
+        found = find(base, pos)
         targets = [e for e in found if e["p"] == pos] or found
         if not targets:
             unresolved += 1
@@ -1018,6 +1103,9 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         added += 1
     out: list[dict] = []
     n_hf_entries = n_hf = n_hf_marks = 0
+    dd = flt.get("forms_dedupe_marks")
+    dd_marks = (DEDUPE_MARKS_DEFAULT if dd is True else dd) if dd else None
+    dd_entries = dd_rows = 0
     for key, e in entries.items():
         # Sensitive: mostly vulgar, slur or derogatory senses, or a headword the
         # blocker would refuse. It keeps its Wiktionary content, no Tatoeba.
@@ -1031,6 +1119,10 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         g = e.pop("_gender")
         if g:
             e["g"] = "".join(sorted(g, key="mfn".index))
+        if dd_marks:
+            e["fm"], n_dd = dedupe_form_marks(e["fm"], dd_marks)
+            dd_entries += 1 if n_dd else 0
+            dd_rows += n_dd
         e["fm"] = e["fm"][:(flt.get("max_forms_by_pos") or {}).get(e["p"], flt["max_forms"])]
         if not e["fm"]:
             del e["fm"]
@@ -1052,7 +1144,7 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             e["rel"] = rel
         # Examples: at most max_examples_per_entry across the senses.
         left = flt["max_examples_per_entry"]
-        seen_tr: set[str] = set()
+        seen_tr: dict[str, tuple[dict, dict, list]] = {}
         for s in e["s"]:
             if dedupe_tr and "ex" in s:
                 # Homograph records merged into one entry: the same rule across them.
@@ -1060,10 +1152,15 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
                 for x in s["ex"]:
                     k = translation_key(x["tr"])
                     if k in seen_tr:
+                        old, old_sense, old_list = seen_tr[k]
+                        if not has_headword(old["t"], e["h"]) and has_headword(x["t"], e["h"]):
+                            _replace_by_identity(old_list, old, x)
+                            _replace_by_identity(old_sense.get("ex") or [], old, x)
+                            seen_tr[k] = (x, old_sense, old_list)
                         skips.add("example dropped: same translation as a kept example "
                                   "(examples.dedupe_by_translation)", e["h"])
                         continue
-                    seen_tr.add(k)
+                    seen_tr[k] = (x, s, kept)
                     kept.append(x)
                 s["ex"] = kept
             if "ex" in s:
@@ -1079,6 +1176,11 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
              "senses_bare_form_pointer": skips.bare_pointers}
     if tf:
         stats["form_records_resolved_by_folded_key"] = by_fold
+    if flt.get("target_hyphen"):
+        stats["form_records_resolved_by_hyphen_stripped_target"] = by_hyphen
+    if dd_marks:
+        stats["form_rows_merged_by_marks"] = dd_rows
+        stats["entries_with_form_rows_merged_by_marks"] = dd_entries
     if hform:
         stats["headwords_replaced_by_the_tagged_form"] = n_swapped
         stats["soft_redirect_spellings_added"] = n_soft

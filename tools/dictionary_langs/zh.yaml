@@ -80,7 +80,18 @@ filters:
   # 睇视 (a Mandarin literary word). Kept on purpose: 揾 (Mandarin wèn, "wipe"), 嬲
   # (Mandarin niǎo, "tease"), 咩 (Mandarin's sheep bleat), and 係 咪 喇 嘛 啦, which
   # Mandarin writes too.
-  headword_drop: ["^[⿰-⿿]", "[嘅啱咗嚿嚟喺冇嘢哋咁噉佢嗰嘥啲]", "睇(?!视)"]
+  #
+  # CJK Extension I (U+2EBF0..U+2EE5F, Unicode 15.1, 622 characters, all rare): CI's
+  # Python (setup-python 3.12, Unicode 15.0) does not know them, so there they have
+  # no name and no letter category, a headword made of them is "not in the script"
+  # and one that merely contains one sorts differently than on a newer Python
+  # (batch 5 CI failure, 2026-12-05). A headword containing one is dropped, and so is
+  # a form row (`form_strip` below cuts the whole row, the empty form is skipped).
+  # CJK Extension J (U+323B0..U+3347F, Unicode 17) is cut the same way: no Python CI
+  # can use today knows it, and a newer one would sort those headwords differently.
+  headword_drop: ["^[⿰-⿿]", "[嘅啱咗嚿嚟喺冇嘢哋咁噉佢嗰嘥啲]", "睇(?!视)",
+                  "[\U0002EBF0-\U0002EE5F\U000323B0-\U0003347F]"]
+  form_strip: ["^.*[\U0002EBF0-\U0002EE5F\U000323B0-\U0003347F].*$"]
   # Wiktionary's measure-word lists carry the dialects that use each classifier as
   # codes (`Classifier: 條／条 m c`: m Mandarin, c Cantonese, mn Min Nan, h Hakka,
   # mn-t Taiwanese Hokkien, ...). They are source markup, not English: removed after
