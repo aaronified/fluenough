@@ -11,15 +11,15 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
+# Units 1 to 10 are written: the phrasebook and the first words, the sound
+# differences, questions, pronouns, family, numbers, the three script decks and
+# about me. Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Konkani.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks (letters, conjuncts, accent marks).
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -28,51 +28,63 @@ id: "kok-path"
 language: "kok"
 description: "Konkani: the planned path to B1. Only the phrasebook and the first words are written."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "kok-script-letters"
+  - "kok-script-conjuncts"
+  - "kok-script-accent-marks"
 units:
   - decks: ["kok-phrasebook", "kok-first-words", "*"]
     words: 40
-  - planned: { id: "kok-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["kok-sound-differences"]
+    words: 12
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Konkani showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Konkani showing sound differences" } }
-  - planned: { id: "kok-questions", theme: "questions", words: 12 }
+  - decks: ["kok-questions", "*"]
+    words: 5
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Konkani on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Konkani on the theme yes, no and questions" } }
-  - planned: { id: "kok-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["kok-pronouns", "*"]
+    words: 7
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Konkani on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Konkani on the theme pronouns and people words" } }
-  - planned: { id: "kok-family", theme: "family", words: 27 }
+  - decks: ["kok-family", "*"]
+    words: 26
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Konkani on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Konkani on the theme family" } }
-  - planned: { id: "kok-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["kok-numbers-1-20", "*"]
+    words: 6
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Konkani on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Konkani on the theme numbers 1 to 20" } }
-  - planned: { id: "kok-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["kok-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Konkani showing devanagari letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Konkani showing devanagari letters" } }
-  - planned: { id: "kok-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["kok-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Konkani showing conjunct letters" } }
     reading_passages:
       - { id: "script-conjuncts-text", text: { "en": "A short written text in Konkani showing conjunct letters" } }
-  - planned: { id: "kok-script-accent-marks", grammar: ["accent-marks"] }
+  - decks: ["kok-script-accent-marks"]
+    words: 0
     listening_passages:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Konkani showing accent marks" } }
     reading_passages:
       - { id: "script-accent-marks-text", text: { "en": "A short written text in Konkani showing accent marks" } }
-  - planned: { id: "kok-about-me", theme: "about-me", words: 8 }
+  - decks: ["kok-about-me", "*"]
+    words: 7
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Konkani on the theme talking about yourself" } }
     reading_passages:
