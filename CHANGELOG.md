@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-- **The Words tab no longer freezes on big dictionaries.** Opening Words for a language with many words in your decks, such as Hindustani, now loads quickly instead of hanging the app.
+- **Words tab no longer hangs when you jump to a far letter.** Dragging the letter strip to a letter deep in a big dictionary, such as Hindustani, now stays responsive; lookups of your deck words are also faster.
 
 ## [0.15.0] - 2026-12-05
 
