@@ -1,0 +1,174 @@
+schema: 1
+id: "ks-time"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "time"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-2046"
+    target: "دۄہ"
+    target_scripts: { devanagari: "दॊह" }
+    reading: "dọh"
+    ipa: "d̪ɔh"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ دۄہ"
+        reading: "yi chu dọh"
+        ipa: "ji t͡ʃʰu d̪ɔh"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2047"
+    target: "ہَفتہٕ"
+    target_scripts: { devanagari: "हफ़तॖ" }
+    reading: "haftụ"
+    ipa: "haft̪ɨ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ ہَفتہٕ"
+        reading: "yi chu haftụ"
+        ipa: "ji t͡ʃʰu haft̪ɨ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2048"
+    target: "وَقٕت"
+    target_scripts: { devanagari: "वकॖत" }
+    reading: "vaqụt"
+    ipa: "ʋaqɨt̪"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2050"
+    target: "پَہَر"
+    target_scripts: { devanagari: "पहर" }
+    reading: "pahar"
+    ipa: "pahar"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ پَہَر"
+        reading: "yi chu pahar"
+        ipa: "ji t͡ʃʰu pahar"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2051"
+    target: "روتُل"
+    reading: "rōtul"
+    ipa: "roːt̪ul"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2052"
+    target: "موٗسِم"
+    target_scripts: { devanagari: "मूसिम" }
+    reading: "mūsim"
+    ipa: "muːsim"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ موٗسِم"
+        reading: "yi chu mūsim"
+        ipa: "ji t͡ʃʰu muːsim"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2053"
+    target: "آتھوار"
+    target_scripts: { devanagari: "आथवार" }
+    reading: "āthvār"
+    ipa: "aːt̪ʰʋaːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2054"
+    target: "ژٔنٛدرٕوار"
+    reading: "ċạm̐drụvār"
+    ipa: "t͡sə̃d̪rɨʋaːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2055"
+    target: "بۄنٛوار"
+    reading: "bọm̐vār"
+    ipa: "bɔ̃ʋaːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-2056"
+    target: "بۄدوار"
+    reading: "bọdvār"
+    ipa: "bɔd̪ʋaːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-2057"
+    target: "برَٛسوار"
+    reading: "brasvār"
+    ipa: "brasʋaːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-2058"
+    target: "جُمعہ"
+    reading: "juma"
+    ipa: "d͡ʒuma"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ جُمعہ"
+        reading: "yi chu juma"
+        ipa: "ji t͡ʃʰu d͡ʒuma"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2059"
+    target: "بَٹہٕ وار"
+    reading: "baṭụ vār"
+    ipa: "baʈɨ ʋaːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "بَٹہٕ", base: "بَٹہٕ", reading: "baṭụ" }
+      - { word: "وار", base: "وار", reading: "vār" }
+  - id: "ks-2060"
+    kind: "set"
+    members: [{ ref: "ks-2053" }, { ref: "ks-2054" }, { ref: "ks-2055" }, { ref: "ks-2056" }, { ref: "ks-2057" }, { ref: "ks-2058" }, { ref: "ks-2059" }]

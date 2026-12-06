@@ -1,0 +1,92 @@
+schema: 1
+id: "ks-en-market"
+kind: "layer"
+core: "ks-market"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Market"
+description: "Market words: shop, money, small change, cost, cheap and costly. Sourced: Wiktionary / Tatoeba, not checked by a Kashmiri speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ks-2189":
+    native: "shop, store"
+    notes:
+      "n1": "دُکان (dukān) is 'shop, store' in the dictionary pack (Wiktionary via kaikki.org). Devanagari spelling: दुकान (dukān). The pack marks it masculine. Its example sentences are derived from the frames 'this is a shop' and 'this is my shop', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ دُکان":
+        native: "This is a shop."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون دُکان":
+        native: "This is my shop."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2190":
+    native: "paisa, money"
+    notes:
+      "n1": "پونٛسٕہ (pōm̐sụh) is 'paisa, money' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. Its example sentences are derived from the frames 'this is money' and 'this is my money', using the masculine present چھُ (chu), and are not taken from a source."
+    examples:
+      "یہِ چھُ پونٛسٕہ":
+        native: "This is money."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "یہِ چھُ میٛون پونٛسٕہ":
+        native: "This is my money."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+          "میٛون": "my (before a masculine noun)"
+  "ks-2191":
+    native: "small change"
+    notes:
+      "n1": "پھُٹہٕ ووٹ (phuṭụ vōṭ) is 'small change' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it masculine. No example sentence is written: no frame fits this word with the forms the pack gives."
+    bases:
+      "پھُٹہٕ": "first word of the two-word term for small change"
+      "ووٹ": "second word of the two-word term for small change"
+  "ks-2192":
+    native: "cost, expense"
+    notes:
+      "n1": "لاگَتھ (lāgath) is 'cost, expense' in the dictionary pack (Wiktionary via kaikki.org). The pack marks it feminine. Its example sentence is from Wiktionary."
+    examples:
+      "اَتھ مَکانَس کٟژا لاگَتھ؟":
+        native: "What is the cost of that house?"
+        bases:
+          "اَتھ": "that (before a noun)"
+          "مَکانَس": "house"
+          "کٟژا": "how much"
+  "ks-2193":
+    native: "cheap, inexpensive"
+    notes:
+      "n1": "سرٛۆگ (srog) is 'cheap, inexpensive' in the dictionary pack (Wiktionary via kaikki.org). Its example sentences are derived from the frames 'this is cheap' and 'that is cheap', using the masculine present چھُ (chu), and are not taken from a source."
+      "n2": "The pack gives these other forms: سرٛۆج (sroj), the feminine (the stem changes)."
+    examples:
+      "یہِ چھُ سرٛۆگ":
+        native: "This is cheap."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "سُہ چھُ سرٛۆگ":
+        native: "That is cheap."
+        bases:
+          "سُہ": "he, that one"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+  "ks-2194":
+    native: "costly, expensive"
+    notes:
+      "n1": "درٛۆگ (drog) is 'costly, expensive' in the dictionary pack (Wiktionary via kaikki.org). Its example sentences are derived from the frames 'this is costly' and 'that is costly', using the masculine present چھُ (chu), and are not taken from a source."
+      "n2": "The pack gives these other forms: درٛۆج (droj), the feminine (the stem changes)."
+    examples:
+      "یہِ چھُ درٛۆگ":
+        native: "This is costly."
+        bases:
+          "یہِ": "this"
+          "چھُ": "to be (present tense; here masculine singular, is)"
+      "سُہ چھُ درٛۆگ":
+        native: "That is costly."
+        bases:
+          "سُہ": "he, that one"
+          "چھُ": "to be (present tense; here masculine singular, is)"

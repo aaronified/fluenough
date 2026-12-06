@@ -1,0 +1,129 @@
+schema: 1
+id: "ks-market"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-2189"
+    target: "دُکان"
+    target_scripts: { devanagari: "दुकान" }
+    reading: "dukān"
+    ipa: "d̪ukaːn"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ دُکان"
+        reading: "yi chu dukān"
+        ipa: "ji t͡ʃʰu d̪ukaːn"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون دُکان"
+        reading: "yi chu myōn dukān"
+        ipa: "ji t͡ʃʰu mʲoːn d̪ukaːn"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-2190"
+    target: "پونٛسٕہ"
+    reading: "pōm̐sụh"
+    ipa: "põːsɨh"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ پونٛسٕہ"
+        reading: "yi chu pōm̐sụh"
+        ipa: "ji t͡ʃʰu põːsɨh"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "یہِ چھُ میٛون پونٛسٕہ"
+        reading: "yi chu myōn pōm̐sụh"
+        ipa: "ji t͡ʃʰu mʲoːn põːsɨh"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+          - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-2191"
+    target: "پھُٹہٕ ووٹ"
+    reading: "phuṭụ vōṭ"
+    ipa: "pʰuʈɨ ʋoːʈ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "پھُٹہٕ", base: "پھُٹہٕ", reading: "phuṭụ" }
+      - { word: "ووٹ", base: "ووٹ", reading: "vōṭ" }
+  - id: "ks-2192"
+    target: "لاگَتھ"
+    reading: "lāgath"
+    ipa: "laːɡat̪ʰ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "اَتھ مَکانَس کٟژا لاگَتھ؟"
+        reading: "ath makānas kụ̄ċā lāgath?"
+        ipa: "at̪ʰ makaːnas kɨːt͡saː laːɡat̪ʰ"
+        source: "Wiktionary"
+        bases:
+          - { word: "اَتھ", base: "اَتھ", reading: "ath" }
+          - { word: "مَکانَس", base: "مَکان", reading: "makān" }
+          - { word: "کٟژا", base: "کٟژا", reading: "kụ̄ċā" }
+  - id: "ks-2193"
+    target: "سرٛۆگ"
+    reading: "srog"
+    ipa: "sroɡ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ سرٛۆگ"
+        reading: "yi chu srog"
+        ipa: "ji t͡ʃʰu sroɡ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ سرٛۆگ"
+        reading: "suh chu srog"
+        ipa: "suh t͡ʃʰu sroɡ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+  - id: "ks-2194"
+    target: "درٛۆگ"
+    reading: "drog"
+    ipa: "d̪roɡ"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+    examples:
+      - target: "یہِ چھُ درٛۆگ"
+        reading: "yi chu drog"
+        ipa: "ji t͡ʃʰu d̪roɡ"
+        bases:
+          - { word: "یہِ", base: "یہِ", reading: "yi" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
+      - target: "سُہ چھُ درٛۆگ"
+        reading: "suh chu drog"
+        ipa: "suh t͡ʃʰu d̪roɡ"
+        bases:
+          - { word: "سُہ", base: "سُہ", reading: "suh" }
+          - { word: "چھُ", base: "آسُن", reading: "āsun" }
