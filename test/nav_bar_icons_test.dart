@@ -20,8 +20,10 @@ void main() {
       (l10n.navProgress, Icons.insert_chart_outlined, Icons.insert_chart),
       (l10n.navSettings, Icons.settings_outlined, Icons.settings),
     ];
-    Finder inBar(IconData icon) =>
-        find.descendant(of: find.byType(NavigationBar), matching: find.byIcon(icon));
+    Finder inBar(IconData icon) => find.descendant(
+      of: find.byType(NavigationBar),
+      matching: find.byIcon(icon),
+    );
     for (final (label, outlined, filled) in tabs) {
       expect(outlined, isNot(filled), reason: '$label: icons must differ');
     }
