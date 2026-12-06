@@ -1,0 +1,614 @@
+schema: 1
+id: "kok-en-time"
+kind: "layer"
+core: "kok-time"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Time and days"
+license: "CC-BY-SA-4.0"
+description: "Today, tomorrow and yesterday, the parts of the day, the units of time, the days of the week and the months. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "kok-1124":
+    native: "tomorrow"
+    notes:
+      "n1": "Tomorrow. The dictionary also lists it as a noun."
+      "n2": "Also written in Kannada script: ಫಾಲ್ಯಾಂ (phālyāṁ)."
+    examples:
+      "हांव फाल्यां येतां।":
+        native: "I come tomorrow."
+      "ते फाल्यां येतात।":
+        native: "They come tomorrow."
+  "kok-1125":
+    native: "on the day after tomorrow, overmorrow"
+    notes:
+      "n1": "The day after tomorrow."
+      "n2": "Also written in Kannada script: ಪರಾಂ (parāṁ)."
+    examples:
+      "हांव परां येतां।":
+        native: "I come the day after tomorrow."
+      "ते परां येतात।":
+        native: "They come the day after tomorrow."
+  "kok-1126":
+    native: "now"
+    notes:
+      "n1": "Now, at this moment."
+      "n2": "Also written in Kannada script: ಆತಾ (ātā)."
+    examples:
+      "हांव आता येतां।":
+        native: "I come now."
+      "ते आता येतात।":
+        native: "They come now."
+  "kok-1127":
+    native: "nowadays"
+    notes:
+      "n1": "Nowadays, these days."
+      "n2": "Also written in Kannada script: ಹಾಲೀಂ (hālīṁ)."
+    examples:
+      "हांव हालीं येतां।":
+        native: "I come nowadays."
+      "ते हालीं येतात।":
+        native: "They come nowadays."
+  "kok-1128":
+    native: "this year"
+    notes:
+      "n1": "This year."
+      "n2": "Also written in Kannada script: ಒನು (ōnu)."
+    examples:
+      "हांव ओनु येतां।":
+        native: "I come this year."
+      "ते ओनु येतात।":
+        native: "They come this year."
+  "kok-1129":
+    native: "every day"
+    notes:
+      "n1": "Every day, always."
+      "n2": "Also written in Kannada script: ಸದ್ದಾ (saddā)."
+    examples:
+      "हांव सद्दा येतां।":
+        native: "I come every day."
+      "ते सद्दा येतात।":
+        native: "They come every day."
+  "kok-1130":
+    native: "yesterday"
+    notes:
+      "n1": "Yesterday. It goes with a past verb such as गेलो (gēlō, he went)."
+      "n2": "Also written in Kannada script: ಕಾಲ್ (kāl)."
+    examples:
+      "तो काल गेलो।":
+        native: "He went yesterday."
+      "ते काल गेले।":
+        native: "They went yesterday."
+  "kok-1131":
+    native: "three days ago"
+    notes:
+      "n1": "Three days ago. The dictionary lists it as a noun."
+      "n2": "Also written in Kannada script: ತೆರ್ವಾಂ (tērvāṁ)."
+    examples:
+      "तो तेरवां गेलो।":
+        native: "He went three days ago."
+      "ते तेरवां गेले।":
+        native: "They went three days ago."
+  "kok-1132":
+    native: "day"
+    notes:
+      "n1": "A day. Compare अक्खो दीस (akkhō dīs), the whole day."
+      "n2": "Also written in Kannada script: ದೀಸ್ (dīs)."
+    examples:
+      "दीस हांगा आसा।":
+        native: "The day is here."
+        bases:
+          "आसा": "is"
+      "दीस खंय आसा?":
+        native: "Where is the day?"
+        bases:
+          "आसा": "is"
+  "kok-1133":
+    native: "a year"
+    notes:
+      "n1": "A year."
+      "n2": "Also written in Kannada script: ವರ್ಸ್ (varsa)."
+    examples:
+      "वर्स हांगा आसा।":
+        native: "The year is here."
+        bases:
+          "आसा": "is"
+      "वर्स खंय आसा?":
+        native: "Where is the year?"
+        bases:
+          "आसा": "is"
+  "kok-1134":
+    native: "month"
+    notes:
+      "n1": "A month. The months are named below. A masculine noun."
+      "n2": "Also written in Kannada script: ಮ್ಹಯ್ನೊ (mhaynō)."
+    examples:
+      "हो म्हयनो आसा।":
+        native: "This is a month."
+        bases:
+          "आसा": "is"
+      "म्हयनो हांगा आसा।":
+        native: "The month is here."
+        bases:
+          "आसा": "is"
+  "kok-1135":
+    native: "week"
+    notes:
+      "n1": "A week. The dictionary also lists हप्तो (haptō), सप्तक (saptak) for week. A masculine noun."
+      "n2": "Also written in Kannada script: ಆಠವ್ಡೊ (āṭhavḍō)."
+    examples:
+      "हो आठवडो आसा।":
+        native: "This is a week."
+        bases:
+          "आसा": "is"
+      "आठवडो हांगा आसा।":
+        native: "The week is here."
+        bases:
+          "आसा": "is"
+  "kok-1136":
+    native: "week"
+    notes:
+      "n1": "A week, another word beside आठवडो (āṭhavḍō). A masculine noun."
+      "n2": "Also written in Kannada script: ಹಫ್ತೊ (haptō)."
+    examples:
+      "हो हप्तो आसा।":
+        native: "This is a week."
+        bases:
+          "आसा": "is"
+      "हप्तो हांगा आसा।":
+        native: "The week is here."
+        bases:
+          "आसा": "is"
+  "kok-1137":
+    native: "morning"
+    notes:
+      "n1": "The morning."
+      "n2": "Also written in Kannada script: ಸಕಾಳ್ (sakāḷ)."
+    examples:
+      "आता सकाळ आसा।":
+        native: "It is morning now."
+        bases:
+          "आसा": "is"
+      "सकाळ हांगा आसा।":
+        native: "The morning is here."
+        bases:
+          "आसा": "is"
+  "kok-1138":
+    native: "afternoon"
+    notes:
+      "n1": "The afternoon."
+      "n2": "Also written in Kannada script: ಆಮೊರೀ (āmōrī)."
+    examples:
+      "आता आमोरी आसा।":
+        native: "It is afternoon now."
+        bases:
+          "आसा": "is"
+      "आमोरी हांगा आसा।":
+        native: "The afternoon is here."
+        bases:
+          "आसा": "is"
+  "kok-1139":
+    native: "evening"
+    notes:
+      "n1": "The evening. The dictionary also lists सांचो (sāṁcō) for evening."
+      "n2": "Also written in Kannada script: ಸಾಂಜ (sāṁj)."
+    examples:
+      "आता सांज आसा।":
+        native: "It is evening now."
+        bases:
+          "आसा": "is"
+      "सांज हांगा आसा।":
+        native: "The evening is here."
+        bases:
+          "आसा": "is"
+  "kok-1140":
+    native: "night"
+    notes:
+      "n1": "The night. A feminine noun."
+      "n2": "Also written in Kannada script: ರಾತ್ (rāt)."
+    examples:
+      "ही रात आसा।":
+        native: "This is a night."
+        bases:
+          "आसा": "is"
+      "रात हांगा आसा।":
+        native: "The night is here."
+        bases:
+          "आसा": "is"
+  "kok-1141":
+    native: "minute"
+    notes:
+      "n1": "A minute."
+      "n2": "Also written in Kannada script: ಮಿನೀಟ್ (minīṭ)."
+    examples:
+      "मिनीट हांगा आसा।":
+        native: "The minute is here."
+        bases:
+          "आसा": "is"
+      "मिनीट खंय आसा?":
+        native: "Where is the minute?"
+        bases:
+          "आसा": "is"
+  "kok-1142":
+    native: "second"
+    notes:
+      "n1": "A second, the unit of time."
+      "n2": "Also written in Kannada script: ಸೆಕಂಡ್ (sēkaṁḍ)."
+    examples:
+      "सेकंड हांगा आसा।":
+        native: "The second is here."
+        bases:
+          "आसा": "is"
+      "सेकंड खंय आसा?":
+        native: "Where is the second?"
+        bases:
+          "आसा": "is"
+  "kok-1143":
+    native: "hour"
+    notes:
+      "n1": "An hour. The dictionary also lists वर (var) for hour."
+    examples:
+      "तास हांगा आसा।":
+        native: "The hour is here."
+        bases:
+          "आसा": "is"
+      "तास खंय आसा?":
+        native: "Where is the hour?"
+        bases:
+          "आसा": "is"
+  "kok-1144":
+    native: "time"
+    notes:
+      "n1": "Time. The dictionary also lists समय (samay), and वेळ (vēḷ) for a stretch of time."
+      "n2": "Also written in Kannada script: ವಗತ್ (vagat)."
+    examples:
+      "वगत हांगा आसा।":
+        native: "The time is here."
+        bases:
+          "आसा": "is"
+      "वगत खंय आसा?":
+        native: "Where is the time?"
+        bases:
+          "आसा": "is"
+  "kok-1145":
+    native: "time (duration)"
+    notes:
+      "n1": "Time, a stretch of it, as in a long time. A masculine noun."
+      "n2": "Also written in Kannada script: ವೆಳ್ (vēḷ)."
+    examples:
+      "हो वेळ आसा।":
+        native: "This is a time."
+        bases:
+          "आसा": "is"
+      "वेळ हांगा आसा।":
+        native: "The time is here."
+        bases:
+          "आसा": "is"
+  "kok-1146":
+    native: "century (period of 100 years)"
+    notes:
+      "n1": "A century, a hundred years."
+      "n2": "Also written in Kannada script: ಶತಕ್ (śatak)."
+    examples:
+      "शतक हांगा आसा।":
+        native: "The century is here."
+        bases:
+          "आसा": "is"
+      "शतक खंय आसा?":
+        native: "Where is the century?"
+        bases:
+          "आसा": "is"
+  "kok-1147":
+    native: "decade (period of ten years)"
+    notes:
+      "n1": "A decade, ten years."
+      "n2": "Also written in Kannada script: ದಶಕ್ (daśak)."
+    examples:
+      "दशक हांगा आसा।":
+        native: "The decade is here."
+        bases:
+          "आसा": "is"
+      "दशक खंय आसा?":
+        native: "Where is the decade?"
+        bases:
+          "आसा": "is"
+  "kok-1148":
+    native: "moment, bit"
+    notes:
+      "n1": "A moment, a short while."
+      "n2": "Also written in Kannada script: ಖೀಣ್ (khīṇ)."
+    examples:
+      "खीण हांगा आसा।":
+        native: "The moment is here."
+        bases:
+          "आसा": "is"
+      "खीण खंय आसा?":
+        native: "Where is the moment?"
+        bases:
+          "आसा": "is"
+  "kok-1149":
+    native: "birthday"
+    notes:
+      "n1": "A birthday. The word has दीस (dīs, day) in it."
+      "n2": "Also written in Kannada script: ವಾಡ್ದೀಸ್ (vāḍdīs)."
+    examples:
+      "आयज म्हजो वाडदीस आसा।":
+        native: "Today is my birthday."
+        bases:
+          "म्हजो": "my"
+          "आसा": "is"
+      "फाल्यां म्हजो वाडदीस आसा।":
+        native: "Tomorrow is my birthday."
+        bases:
+          "म्हजो": "my"
+          "आसा": "is"
+  "kok-1150":
+    native: "the night or day of the full moon"
+    notes:
+      "n1": "The full moon, the day or night of it."
+      "n2": "Also written in Kannada script: ಪುನವ್ (punav)."
+    examples:
+      "आयज पुनव आसा।":
+        native: "Today is the full moon."
+        bases:
+          "आसा": "is"
+      "फाल्यां पुनव आसा।":
+        native: "Tomorrow is the full moon."
+        bases:
+          "आसा": "is"
+  "kok-1151":
+    native: "a calendar"
+    notes:
+      "n1": "A calendar, the Hindu almanac."
+      "n2": "Also written in Kannada script: ಪಾಂಚಾಂಗ್ (paṁcāṁg)."
+    examples:
+      "पंचांग हांगा आसा।":
+        native: "The calendar is here."
+        bases:
+          "आसा": "is"
+      "पंचांग खंय आसा?":
+        native: "Where is the calendar?"
+        bases:
+          "आसा": "is"
+  "kok-1152":
+    native: "Sunday"
+    notes:
+      "n1": "Sunday."
+      "n2": "Also written in Kannada script: ಆಯ್ತಾರ್ (āytār)."
+    examples:
+      "आयज आयतार आसा।":
+        native: "Today is Sunday."
+        bases:
+          "आसा": "is"
+      "फाल्यां आयतार आसा।":
+        native: "Tomorrow is Sunday."
+        bases:
+          "आसा": "is"
+  "kok-1153":
+    native: "Monday"
+    notes:
+      "n1": "Monday."
+      "n2": "Also written in Kannada script: ಸೋಮಾರ್ (sōmār)."
+    examples:
+      "आयज सोमार आसा।":
+        native: "Today is Monday."
+        bases:
+          "आसा": "is"
+      "फाल्यां सोमार आसा।":
+        native: "Tomorrow is Monday."
+        bases:
+          "आसा": "is"
+  "kok-1154":
+    native: "Tuesday"
+    notes:
+      "n1": "Tuesday."
+      "n2": "Also written in Kannada script: ಮಂಗ್ಳಾರ್ (maṁgḷār)."
+    examples:
+      "आयज मंगळार आसा।":
+        native: "Today is Tuesday."
+        bases:
+          "आसा": "is"
+      "फाल्यां मंगळार आसा।":
+        native: "Tomorrow is Tuesday."
+        bases:
+          "आसा": "is"
+  "kok-1155":
+    native: "Wednesday"
+    notes:
+      "n1": "Wednesday."
+      "n2": "Also written in Kannada script: ಬುಧ್ವಾರ್ (budhvār)."
+    examples:
+      "आयज बुधवार आसा।":
+        native: "Today is Wednesday."
+        bases:
+          "आसा": "is"
+      "फाल्यां बुधवार आसा।":
+        native: "Tomorrow is Wednesday."
+        bases:
+          "आसा": "is"
+  "kok-1156":
+    native: "Thursday"
+    notes:
+      "n1": "Thursday."
+      "n2": "Also written in Kannada script: ಬಿರೆಸ್ತಾರ್ (birēstār)."
+    examples:
+      "आयज बिरेस्तार आसा।":
+        native: "Today is Thursday."
+        bases:
+          "आसा": "is"
+      "फाल्यां बिरेस्तार आसा।":
+        native: "Tomorrow is Thursday."
+        bases:
+          "आसा": "is"
+  "kok-1157":
+    native: "Friday"
+    notes:
+      "n1": "Friday."
+      "n2": "Also written in Kannada script: ಶುಕ್ರಾರ್ (śukrār)."
+    examples:
+      "आयज शुक्रार आसा।":
+        native: "Today is Friday."
+        bases:
+          "आसा": "is"
+      "फाल्यां शुक्रार आसा।":
+        native: "Tomorrow is Friday."
+        bases:
+          "आसा": "is"
+  "kok-1158":
+    native: "January (first month in Gregorian calendar)"
+    notes:
+      "n1": "January."
+      "n2": "Also written in Kannada script: ಜಾನೆವಾರೀ (jānēvārī)."
+    examples:
+      "हो जानेवारी म्हयनो आसा।":
+        native: "This is the month of January."
+        bases:
+          "आसा": "is"
+      "आता जानेवारी म्हयनो आसा।":
+        native: "It is the month of January now."
+        bases:
+          "आसा": "is"
+  "kok-1159":
+    native: "February (second month in Gregorian calendar)"
+    notes:
+      "n1": "February."
+      "n2": "Also written in Kannada script: ಫೆಬ್ರುವಾರೀ (phēbruvārī)."
+    examples:
+      "हो फेब्रुवारी म्हयनो आसा।":
+        native: "This is the month of February."
+        bases:
+          "आसा": "is"
+      "आता फेब्रुवारी म्हयनो आसा।":
+        native: "It is the month of February now."
+        bases:
+          "आसा": "is"
+  "kok-1160":
+    native: "March (third month in Gregorian calendar)"
+    notes:
+      "n1": "March."
+      "n2": "Also written in Kannada script: ಮಾರ್ಚ್ (mārca)."
+    examples:
+      "हो मार्च म्हयनो आसा।":
+        native: "This is the month of March."
+        bases:
+          "आसा": "is"
+      "आता मार्च म्हयनो आसा।":
+        native: "It is the month of March now."
+        bases:
+          "आसा": "is"
+  "kok-1161":
+    native: "April (fourth month in Gregorian calendar)"
+    notes:
+      "n1": "April."
+      "n2": "Also written in Kannada script: ಆಬ್ರೀಲ್ (ābrīl)."
+    examples:
+      "हो आब्रील म्हयनो आसा।":
+        native: "This is the month of April."
+        bases:
+          "आसा": "is"
+      "आता आब्रील म्हयनो आसा।":
+        native: "It is the month of April now."
+        bases:
+          "आसा": "is"
+  "kok-1162":
+    native: "June (sixth month in Gregorian calendar)"
+    notes:
+      "n1": "June."
+      "n2": "Also written in Kannada script: ಜೂನ್ (jūn)."
+    examples:
+      "हो जून म्हयनो आसा।":
+        native: "This is the month of June."
+        bases:
+          "आसा": "is"
+      "आता जून म्हयनो आसा।":
+        native: "It is the month of June now."
+        bases:
+          "आसा": "is"
+  "kok-1163":
+    native: "July (seventh month in Gregorian calendar)"
+    notes:
+      "n1": "July."
+      "n2": "Also written in Kannada script: ಜುಲಯ್ (julay)."
+    examples:
+      "हो जुलय म्हयनो आसा।":
+        native: "This is the month of July."
+        bases:
+          "आसा": "is"
+      "आता जुलय म्हयनो आसा।":
+        native: "It is the month of July now."
+        bases:
+          "आसा": "is"
+  "kok-1164":
+    native: "August (eighth month in Gregorian calendar)"
+    notes:
+      "n1": "August."
+    examples:
+      "हो ऑगस्ट म्हयनो आसा।":
+        native: "This is the month of August."
+        bases:
+          "आसा": "is"
+      "आता ऑगस्ट म्हयनो आसा।":
+        native: "It is the month of August now."
+        bases:
+          "आसा": "is"
+  "kok-1165":
+    native: "September (ninth month in Gregorian calendar)"
+    notes:
+      "n1": "September."
+      "n2": "Also written in Kannada script: ಸಪ್ಟೆಂಬರ್ (sapṭēṁbar)."
+    examples:
+      "हो सप्टेंबर म्हयनो आसा।":
+        native: "This is the month of September."
+        bases:
+          "आसा": "is"
+      "आता सप्टेंबर म्हयनो आसा।":
+        native: "It is the month of September now."
+        bases:
+          "आसा": "is"
+  "kok-1166":
+    native: "October (tenth month in Gregorian calendar)"
+    notes:
+      "n1": "October."
+      "n2": "Also written in Kannada script: ಒತುಬ್ರ (ōtubra)."
+    examples:
+      "हो ओतुब्र म्हयनो आसा।":
+        native: "This is the month of October."
+        bases:
+          "आसा": "is"
+      "आता ओतुब्र म्हयनो आसा।":
+        native: "It is the month of October now."
+        bases:
+          "आसा": "is"
+  "kok-1167":
+    native: "November (eleventh month in Gregorian calendar)"
+    notes:
+      "n1": "November."
+      "n2": "Also written in Kannada script: ನೊವ್ಹೆಂಬರ್ (nōvhēṁbar)."
+    examples:
+      "हो नोव्हेंबर म्हयनो आसा।":
+        native: "This is the month of November."
+        bases:
+          "आसा": "is"
+      "आता नोव्हेंबर म्हयनो आसा।":
+        native: "It is the month of November now."
+        bases:
+          "आसा": "is"
+  "kok-1168":
+    native: "December (twelfth month in Gregorian calendar)"
+    notes:
+      "n1": "December."
+      "n2": "Also written in Kannada script: ಡಿಸೆಂಬರ್ (ḍisēṁbar)."
+    examples:
+      "हो डिसेंबर म्हयनो आसा।":
+        native: "This is the month of December."
+        bases:
+          "आसा": "is"
+      "आता डिसेंबर म्हयनो आसा।":
+        native: "It is the month of December now."
+        bases:
+          "आसा": "is"
+  "kok-1169":
+    native: "Days of the week: six"
+    explanation: "Six of the seven days: आयतार (āytār, Sunday), सोमार (sōmār, Monday), मंगळार (maṁgḷār, Tuesday), बुधवार (budhvār, Wednesday), बिरेस्तार (birēstār, Thursday) and शुक्रार (śukrār, Friday). The dictionary gives no clear word for Saturday."
+  "kok-1170":
+    native: "Months: eleven"
+    explanation: "Eleven of the twelve months: जानेवारी (jānēvārī, January), फेब्रुवारी (phēbruvārī, February), मार्च (mārca, March), आब्रील (ābrīl, April), जून (jūn, June), जुलय (julay, July), ऑगस्ट (ôgasṭa, August), सप्टेंबर (sapṭēṁbar, September), ओतुब्र (ōtubra, October), नोव्हेंबर (nōvhēṁbar, November) and डिसेंबर (ḍisēṁbar, December). The dictionary has no word for May."
