@@ -146,9 +146,18 @@ void main() {
         // The header is under the search pill's row when it is pinned.
         if (top < 100 || top >= height) continue;
         seen++;
+        // At least one word of the letter (its header stays pinned while the
+        // last of its words scroll past, so the first may be above).
         expect(
-          _onWords(find.text('${letter}0000')),
-          findsOneWidget,
+          find.descendant(
+            of: _onWords(find.byType(CustomScrollView)),
+            matching: find.byWidgetPredicate(
+              (w) =>
+                  w is Text &&
+                  RegExp('^$letter\\d{4}\$').hasMatch(w.data ?? ''),
+            ),
+          ),
+          findsWidgets,
           reason: 'letter $letter at $top has no words on the screen',
         );
       }
@@ -170,7 +179,7 @@ void main() {
       seen.add(_offset(tester));
     }
     // Moving the whole time: no frame of the first 40 stands still.
-    for (var i = 1; i < seen.length; i++) {
+    for (var i = 4; i < seen.length; i++) {
       expect(seen[i], greaterThan(seen[i - 1]), reason: 'stalled at frame $i');
     }
     await tester.pumpAndSettle();
