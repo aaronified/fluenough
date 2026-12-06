@@ -11,7 +11,7 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook (19 phrases, most doubtful) and the first words. Every
+# Written: the Devanagari vowels and tone letters, and the body, everyday-verbs, things, places and animals units that Wiktionary's 49 Dogri entries could fill (wiki/Deck-Work-Queue-DOI.md). Unit 1 is the phrasebook (19 phrases, most doubtful) and the first words. Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -26,9 +26,10 @@ schema: 1
 kind: "path"
 id: "doi-path"
 language: "doi"
-description: "Dogri: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Dogri: the planned path to B1. Written so far: the phrasebook, the first words, a vowel and tone-letter deck and five small word units that Wiktionary could fill."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "doi-script-letters"
 units:
   - decks: ["doi-phrasebook", "doi-first-words", "*"]
     words: 39
@@ -57,7 +58,8 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Dogri on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Dogri on the theme numbers 1 to 20" } }
-  - planned: { id: "doi-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["doi-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Dogri showing devanagari letters" } }
     reading_passages:
@@ -77,7 +79,8 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Dogri on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Dogri on the theme talking about yourself" } }
-  - planned: { id: "doi-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["doi-everyday-verbs", "*"]
+    words: 2
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Dogri on the theme everyday verbs" } }
     reading_passages:
@@ -167,17 +170,20 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Dogri on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Dogri on the theme transport" } }
-  - planned: { id: "doi-body", theme: "body", words: 30 }
+  - decks: ["doi-body", "*"]
+    words: 3
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Dogri on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Dogri on the theme body" } }
-  - planned: { id: "doi-places", theme: "places", words: 46 }
+  - decks: ["doi-places", "*"]
+    words: 2
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Dogri on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Dogri on the theme places" } }
-  - planned: { id: "doi-things", theme: "things", words: 42 }
+  - decks: ["doi-things", "*"]
+    words: 7
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Dogri on the theme things" } }
     reading_passages:
@@ -197,7 +203,8 @@ units:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Dogri on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Dogri on the theme clothes" } }
-  - planned: { id: "doi-animals", theme: "animals", words: 32 }
+  - decks: ["doi-animals", "*"]
+    words: 3
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Dogri on the theme animals" } }
     reading_passages:
