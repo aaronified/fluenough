@@ -123,3 +123,51 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | about-me | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2a | 2026-12-06 |
 | unit-level | about-me | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2a | 2026-12-06 |
 | unit-level | about-me | meaning | birth has two words (sd-1063, sd-1064), each notes the other: confirm both are taught | deck builder, wave 2a | 2026-12-06 |
+| sd-2000 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2001 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2002 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2003 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2004 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2005 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2006 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2007 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2008 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2009 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2010 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2011 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2012 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2013 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2014 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2015 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2016 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2017 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2018 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2019 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2020 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2021 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2022 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2023 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2024 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2025 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2026 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2027 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2028 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2029 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2030 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2031 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2032 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2033 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2034 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2035 | everyday-verbs | example | no example sentence: a verb here has no frame, so none is written; add natural examples | deck builder, wave 2b | 2026-12-06 |
+| sd-2017 | everyday-verbs | gloss | pack gloss is 'to buy' while the word is usually 'to take': confirm the gloss | deck builder, wave 2b | 2026-12-06 |
+| unit-level | everyday-verbs | ipa | every reading and ipa comes from tools/transcribe.py sd on the Devanagari spelling: check the vowels of the Sindhi words | deck builder, wave 2b | 2026-12-06 |
+| unit-level | everyday-verbs | example | the frame word آهي (āhe) has no base entry: the pack has no headword for it, so no base is written; the examples need a base before they are checked | deck builder, wave 2b | 2026-12-06 |
+| unit-level | everyday-verbs | count | planned at 36 words in decks/sd/sd-path.yaml; 36 cards written, the path keeps the planned figure | deck builder, wave 2b | 2026-12-06 |
+| skipped | everyday-verbs | word | skipped: duplicate of pack entry 277 (gloss 'to drink'), which is kept; pack entry 279, gloss 'to drink' | deck builder, wave 2b | 2026-12-06 |
+| skipped | everyday-verbs | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 909, gloss 'to sing' | deck builder, wave 2b | 2026-12-06 |
+| skipped | everyday-verbs | word | skipped: no Devanagari spelling in the pack, so no reading can be made; pack entry 145, gloss 'to close' | deck builder, wave 2b | 2026-12-06 |
+| skipped | everyday-verbs | word | skipped: beyond the planned 36 words of the unit (cut in candidate-list order); pack entry 502, gloss 'to push, shove, jostle' | deck builder, wave 2b | 2026-12-06 |
+| skipped | everyday-verbs | word | skipped: beyond the planned 36 words of the unit (cut in candidate-list order); pack entry 443, gloss 'to pull' | deck builder, wave 2b | 2026-12-06 |
+| skipped | everyday-verbs | word | skipped: beyond the planned 36 words of the unit (cut in candidate-list order); pack entry 453, gloss 'to touch' | deck builder, wave 2b | 2026-12-06 |
+| skipped | everyday-verbs | word | skipped: beyond the planned 36 words of the unit (cut in candidate-list order); pack entry 949, gloss 'to hit' | deck builder, wave 2b | 2026-12-06 |
+| skipped | everyday-verbs | word | skipped: beyond the planned 36 words of the unit (cut in candidate-list order); pack entry 17, gloss 'to throw' | deck builder, wave 2b | 2026-12-06 |
