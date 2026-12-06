@@ -1011,3 +1011,7 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | grammar-gender-agreement | word | only the pack's table for وڏو shows a describing word in full; the same pattern for ڪارو, ننڍو and others is not taught: confirm it and add them | SD-grammar | 2026-12-06 |
 | unit-level | grammar-gender-agreement | example | sd-4203 glosses وڏيون as big for sisters; confirm whether elder is the natural sense and add it to the gloss of وڏو | SD-grammar | 2026-12-06 |
 | unit-level | grammar-gender-agreement | word | ڀيڻ has a second plural ڀيڻان in the pack, not taught beside ڀيڻون: confirm which is common | SD-grammar | 2026-12-06 |
+| unit-level | grammar-present | word | only masculine participles are taught; the feminine -andī and plural -andiyūṁ had no source: supply and confirm them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-present | word | participles of transitive verbs (ڏسڻ, لکڻ, پڙهڻ, ڪرڻ) had no source for -ando or -īndo and are not taught; only کائڻ and ڏئڻ are: supply them | SD-grammar | 2026-12-06 |
+| unit-level | grammar-present | note | the present with ٿو and ٿي (مان ڪريان ٿو) is not taught, no source was reached: confirm and add | SD-grammar | 2026-12-06 |
+| unit-level | grammar-present | example | sentences sd-4300 to sd-4315 are derived from course words, not taken from a source; confirm each is natural | SD-grammar | 2026-12-06 |
