@@ -11,6 +11,7 @@ import '../core/models/drill_mode.dart';
 import '../core/models/leech_action.dart';
 import '../core/models/review_event.dart';
 import '../core/progress/progress_index.dart';
+import '../core/progress/streak.dart';
 import '../core/scheduling/ask.dart';
 import '../core/scheduling/placement_withdrawal.dart';
 import '../core/scheduling/replay.dart';
@@ -23,6 +24,7 @@ export '../core/data/restore_record.dart' show RestoreRecord;
 export '../core/data/review_erasure.dart' show ReviewErasure;
 export '../core/models/leech_action.dart';
 export '../core/models/review_event.dart';
+export '../core/progress/streak.dart' show addDays, dateOnly, isSameDay;
 export '../core/scheduling/placement_withdrawal.dart'
     show PlacementWithdrawal, hasCreditShape, isWithdrawnCredit;
 export '../core/progress/progress_index.dart';
@@ -801,27 +803,5 @@ extension ProgressQueries on ProgressStore {
 
 /// [ProgressQueries.streakAt] over [log], which may be part of a store's:
 /// Progress counts one language's streak this way.
-int streakIn(Iterable<ReviewEvent> log, DateTime now) {
-  final days = <DateTime>{for (final e in log) dateOnly(e.at)};
-  var day = dateOnly(now);
-  if (!days.contains(day)) day = addDays(day, -1);
-  var streak = 0;
-  while (days.contains(day)) {
-    streak++;
-    day = addDays(day, -1);
-  }
-  return streak;
-}
-
-/// Midnight at the start of [time]'s calendar day, in its time zone.
-DateTime dateOnly(DateTime time) => time.isUtc
-    ? DateTime.utc(time.year, time.month, time.day)
-    : DateTime(time.year, time.month, time.day);
-
-/// [day] moved by whole calendar days, safe across daylight saving changes.
-DateTime addDays(DateTime day, int days) => day.isUtc
-    ? DateTime.utc(day.year, day.month, day.day + days)
-    : DateTime(day.year, day.month, day.day + days);
-
-bool isSameDay(DateTime a, DateTime b) =>
-    a.year == b.year && a.month == b.month && a.day == b.day;
+int streakIn(Iterable<ReviewEvent> log, DateTime now) =>
+    streakOfTimes(<DateTime>[for (final e in log) e.at], now);

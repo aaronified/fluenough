@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Achievements are easier to find and read.** Progress now has an "Achievements" heading with how many you have unlocked, the latest one says what it was for, the level card is labelled "Course level", and a streak you have not kept up now goes back to 0 instead of staying at 6 of 7.
+
 ## [0.15.0] - 2026-12-05
 
 - **A bigger home-screen widget.** On Android you can add a 2 by 2 widget that lists the languages with the most cards due and has a Start button that opens Today.

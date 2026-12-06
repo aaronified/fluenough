@@ -16,6 +16,7 @@ import '../models/drill_mode.dart';
 import '../models/review_event.dart';
 import '../private/private_ids.dart';
 import '../progress/recent_answers.dart' show ParametersOfReview;
+import '../progress/streak.dart';
 import '../scheduling/fsrs.dart';
 import 'achievement.dart';
 import 'achievement_catalogue.dart';
@@ -40,11 +41,17 @@ List<double> _defaultParameters(ReviewEvent event) => Fsrs.w;
 /// a previous report's [AchievementReport.earnedDates]: they stay earned,
 /// at that date or the earlier one the log gives, even if a deck has grown
 /// since and the rule no longer holds.
+///
+/// A streak badge in progress shows the CURRENT streak at [now] (the rule of
+/// Today's streak: today or yesterday ends it, a missed day resets it to 0),
+/// not the longest run ever; an earned one stays earned. With no [now] the
+/// longest run is shown.
 AchievementReport evaluateAchievements({
   required Iterable<ReviewEvent> log,
   AchievementFacts? facts,
   ParametersOfReview parametersOf = _defaultParameters,
   Map<String, DateTime> earnedBefore = const <String, DateTime>{},
+  DateTime? now,
 }) {
   final answered = log.answered.toList();
   final language = facts?.language;
@@ -58,6 +65,7 @@ AchievementReport evaluateAchievements({
     history: KnownHistory.of(courseLog, parametersOf: parametersOf),
     courseLog: courseLog,
     answered: answered,
+    now: now,
   );
   final defs = <AchievementDef>[
     if (facts != null) ...courseAchievementDefs(facts),
@@ -74,8 +82,10 @@ class _Evaluator {
     required this.history,
     required this.courseLog,
     required List<ReviewEvent> answered,
+    DateTime? now,
   }) {
     _countAnswers(answered);
+    _currentStreak = now == null ? null : streakOfTimes(_answerTimes, now);
   }
 
   final AchievementFacts? facts;
@@ -92,6 +102,9 @@ class _Evaluator {
   /// The first moment a run of consecutive days reached each length.
   final Map<int, DateTime> _streakReached = <int, DateTime>{};
   int _longestStreak = 0;
+
+  /// The streak at the given moment, or null when none was given.
+  int? _currentStreak;
 
   Set<String>? _wordIds;
 
@@ -388,11 +401,16 @@ class _Evaluator {
         }
         return _result(def, first == null ? 0 : 1, 1, first);
       case AchievementOther.streak:
+        final reached = _streakReached[def.target];
+        // Earned stays earned; in progress, the live streak, not the best.
+        final shown = reached != null
+            ? _longestStreak
+            : (_currentStreak ?? _longestStreak);
         return _result(
           def,
-          _longestStreak < def.target ? _longestStreak : def.target,
+          shown < def.target ? shown : def.target,
           def.target,
-          _streakReached[def.target],
+          reached,
         );
       case AchievementOther.answers:
         final have = _answerTimes.length;
