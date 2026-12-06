@@ -1,0 +1,166 @@
+# Punjabi A1 batch 5B2 (unit numbers-big). Sentences composed by the builder from words the path teaches up to this unit. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-numbers-big-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-7064"
+    target: "ਮੇਰੀ ਉਮਰ ਪੱਚੀ ਸਾਲ ਹੈ।"
+    reading: "merī umar paccī sāl hai."
+    ipa: "meːɾiː ʊməɾ pətʃːiː saːl ɦɛː"
+    phonetic: "[meːɾiː ʊməɾ pətʃːiː säːl ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7065"
+    target: "ਤੁਹਾਡੀ ਉਮਰ ਕਿੰਨੀ ਹੈ?"
+    reading: "tuhāḍī umar kinnī hai?"
+    ipa: "t̪ʊaː˥˩ɖiː ʊməɾ kɪnːiː ɦɛː"
+    phonetic: "[t̪ʊäː˥˩ɖiː ʊməɾ kɪnːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੁਹਾਡੀ", ref: "pa-0088" }, { word: "ਕਿੰਨੀ", ref: "pa-0073" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7066"
+    target: "ਮੇਰੇ ਪਿਤਾ ਪੰਜਾਹ ਸਾਲ ਦੇ ਹਨ।"
+    reading: "mere pitā pañjāh sāl de han."
+    ipa: "meːɾeː pɪt̪aː pəɲdʒaː˥ saːl d̪eː ɦən"
+    phonetic: "[meːɾeː pɪt̪äː pəɲdʒäː˥ säːl d̪eː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7067"
+    target: "ਮੇਰੇ ਦਾਦਾ ਨੱਬੇ ਸਾਲ ਦੇ ਹਨ।"
+    reading: "mere dādā nabbe sāl de han."
+    ipa: "meːɾeː d̪aːd̪aː nəbːeː saːl d̪eː ɦən"
+    phonetic: "[meːɾeː d̪äːd̪äː nəbːeː säːl d̪eː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਦੇ", ref: "pa-3006" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7068"
+    target: "ਇੱਕ ਹਫ਼ਤੇ ਵਿੱਚ ਸੱਤ ਦਿਨ ਹਨ।"
+    reading: "ikk hafte vicc satt din han."
+    ipa: "ɪkː ɦəft̪eː ʋɪtʃː sət̪ː d̪ɪn ɦən"
+    phonetic: "[ɪkː ɦəft̪eː ʋɪtʃː sət̪ː d̪ɪn ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਫ਼ਤੇ", ref: "pa-1150" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7069"
+    target: "ਇੱਕ ਦਿਨ ਵਿੱਚ ਚੌਵੀ ਘੰਟੇ ਹਨ।"
+    reading: "ikk din vicc cauvī ghaṇṭe han."
+    ipa: "ɪkː d̪ɪn ʋɪtʃː tʃɔːʋiː kə˥˩ɳʈeː ɦən"
+    phonetic: "[ɪkː d̪ɪn ʋɪtʃː tʃɔːʋiː kə˥˩ɳʈeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਘੰਟੇ", ref: "pa-1145" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7070"
+    target: "ਇੱਕ ਸਾਲ ਵਿੱਚ ਬਾਰਾਂ ਮਹੀਨੇ ਹਨ।"
+    reading: "ikk sāl vicc bārāṁ mahīne han."
+    ipa: "ɪkː saːl ʋɪtʃː baːɾãː məɦiːneː ɦən"
+    phonetic: "[ɪkː säːl ʋɪtʃː bäːɾä̃ː məɦiːneː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਮਹੀਨੇ", ref: "pa-1151" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7071"
+    target: "ਸਾਡੇ ਪਿੰਡ ਵਿੱਚ ਅੱਸੀ ਘਰ ਹਨ।"
+    reading: "sāḍe piṇḍ vicc assī ghar han."
+    ipa: "saːɖeː pɪɳɖ ʋɪtʃː əsːiː kə˥˩ɾ ɦən"
+    phonetic: "[säːɖeː pɪɳɖ ʋɪtʃː əsːiː kə˥˩ɾ ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਸਾਡੇ", ref: "pa-0089" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7072"
+    target: "ਇਹ ਪੱਚੀ ਦਾ ਹੈ।"
+    reading: "ih paccī dā hai."
+    ipa: "eː˥ pətʃːiː d̪aː ɦɛː"
+    phonetic: "[eː˥ pətʃːiː d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7073"
+    target: "ਇਹ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ, ਸੌ ਦਾ ਹੈ।"
+    reading: "ih bahut mahiṅgā hai, sau dā hai."
+    ipa: "eː˥ bɔː˥t̪ mɛː˥ŋɡaː ɦɛː sɔː d̪aː ɦɛː"
+    phonetic: "[eː˥ bɔː˥t̪ mɛː˥ŋɡäː ɦɛː sɔː d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7074"
+    target: "ਪੰਜਾਹ ਤੀਹ ਤੋਂ ਵੱਡਾ ਹੈ।"
+    reading: "pañjāh tīh toṁ vaḍḍā hai."
+    ipa: "pəɲdʒaː˥ t̪iː˥ t̪õː ʋəɖːaː ɦɛː"
+    phonetic: "[pəɲdʒäː˥ t̪iː˥ t̪õː ʋəɖːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7075"
+    target: "ਇਹ ਮੇਰਾ ਪਹਿਲਾ ਦਿਨ ਹੈ।"
+    reading: "ih merā pahilā din hai."
+    ipa: "eː˥ meːɾaː pɛː˥laː d̪ɪn ɦɛː"
+    phonetic: "[eː˥ meːɾäː pɛː˥läː d̪ɪn ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7076"
+    target: "ਦੂਜਾ ਘਰ ਮੇਰਾ ਹੈ।"
+    reading: "dūjā ghar merā hai."
+    ipa: "d̪uːdʒaː kə˥˩ɾ meːɾaː ɦɛː"
+    phonetic: "[d̪uːdʒäː kə˥˩ɾ meːɾäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7077"
+    target: "ਇਹ ਤੀਜੀ ਵਾਰ ਹੈ।"
+    reading: "ih tījī vār hai."
+    ipa: "eː˥ t̪iːdʒiː ʋaːɾ ɦɛː"
+    phonetic: "[eː˥ t̪iːdʒiː ʋäːɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੀਜੀ", ref: "pa-4080" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7078"
+    target: "ਮੇਰਾ ਘਰ ਚੌਥਾ ਹੈ।"
+    reading: "merā ghar cauthā hai."
+    ipa: "meːɾaː kə˥˩ɾ tʃɔːt̪ʰaː ɦɛː"
+    phonetic: "[meːɾäː kə˥˩ɾ tʃɔːt̪ʰäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7079"
+    target: "ਅੱਜ ਪੰਜਵਾਂ ਦਿਨ ਹੈ।"
+    reading: "ajj pañjvāṁ din hai."
+    ipa: "ədʒː pəɲdʒʋãː d̪ɪn ɦɛː"
+    phonetic: "[ədʒː pəɲdʒʋä̃ː d̪ɪn ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7080"
+    target: "ਦਸ, ਵੀਹ, ਤੀਹ, ਚਾਲ਼ੀ, ਪੰਜਾਹ।"
+    reading: "das, vīh, tīh, cāḷī, pañjāh."
+    ipa: "d̪əs ʋiː˥ t̪iː˥ tʃaːɭiː pəɲdʒaː˥"
+    phonetic: "[d̪əs ʋiː˥ t̪iː˥ tʃäːɭiː pəɲdʒäː˥]"
+    phonetic_source: "rules"
+    pos: "phrase"
+  - id: "pa-7081"
+    target: "ਸੱਠ, ਸੱਤਰ, ਅੱਸੀ, ਨੱਬੇ, ਸੌ।"
+    reading: "saṭṭh, sattar, assī, nabbe, sau."
+    ipa: "səʈʰː sət̪ːəɾ əsːiː nəbːeː sɔː"
+    phonetic: "[səʈʰː sət̪ːəɾ əsːiː nəbːeː sɔː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]

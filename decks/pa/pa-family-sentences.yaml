@@ -1,0 +1,159 @@
+# Punjabi A1 batch 5B2 (unit family). Sentences composed by the builder from words the path teaches up to this unit. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-family-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-7031"
+    target: "ਇਹ ਮੇਰੀ ਮਾਂ ਹੈ।"
+    reading: "ih merī māṁ hai."
+    ipa: "eː˥ meːɾiː mãː ɦɛː"
+    phonetic: "[eː˥ meːɾiː mä̃ː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7032"
+    target: "ਇਹ ਮੇਰੇ ਪਿਤਾ ਹਨ।"
+    reading: "ih mere pitā han."
+    ipa: "eː˥ meːɾeː pɪt̪aː ɦən"
+    phonetic: "[eː˥ meːɾeː pɪt̪äː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7033"
+    target: "ਮੇਰੀ ਭੈਣ ਚੰਗੀ ਹੈ।"
+    reading: "merī bhaiṇ caṅgī hai."
+    ipa: "meːɾiː pɛː˥˩ɳ tʃəŋɡiː ɦɛː"
+    phonetic: "[meːɾiː pɛː˥˩ɳ tʃəŋɡiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੰਗੀ", ref: "pa-0006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7034"
+    target: "ਮੇਰਾ ਵੱਡਾ ਭਰਾ ਚੰਗਾ ਹੈ।"
+    reading: "merā vaḍḍā bharā caṅgā hai."
+    ipa: "meːɾaː ʋəɖːaː pə˥˩ɾaː tʃəŋɡaː ɦɛː"
+    phonetic: "[meːɾäː ʋəɖːäː pə˥˩ɾäː tʃəŋɡäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7035"
+    target: "ਮੇਰੀ ਛੋਟੀ ਭੈਣ ਚੰਗੀ ਹੈ।"
+    reading: "merī choṭī bhaiṇ caṅgī hai."
+    ipa: "meːɾiː tʃʰoːʈiː pɛː˥˩ɳ tʃəŋɡiː ɦɛː"
+    phonetic: "[meːɾiː tʃʰoːʈiː pɛː˥˩ɳ tʃəŋɡiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    bases: [{ word: "ਛੋਟੀ", ref: "pa-0043" }, { word: "ਚੰਗੀ", ref: "pa-0006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7036"
+    target: "ਮੇਰੀ ਇੱਕ ਭੈਣ ਹੈ।"
+    reading: "merī ikk bhaiṇ hai."
+    ipa: "meːɾiː ɪkː pɛː˥˩ɳ ɦɛː"
+    phonetic: "[meːɾiː ɪkː pɛː˥˩ɳ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7037"
+    target: "ਮੇਰਾ ਇੱਕ ਭਰਾ ਹੈ।"
+    reading: "merā ikk bharā hai."
+    ipa: "meːɾaː ɪkː pə˥˩ɾaː ɦɛː"
+    phonetic: "[meːɾäː ɪkː pə˥˩ɾäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7038"
+    target: "ਇਹ ਮੇਰਾ ਦੋਸਤ ਹੈ।"
+    reading: "ih merā dost hai."
+    ipa: "eː˥ meːɾaː d̪oːst̪ ɦɛː"
+    phonetic: "[eː˥ meːɾäː d̪oːst̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7039"
+    target: "ਇਹ ਮੇਰੀ ਦਾਦੀ ਹੈ।"
+    reading: "ih merī dādī hai."
+    ipa: "eː˥ meːɾiː d̪aːd̪iː ɦɛː"
+    phonetic: "[eː˥ meːɾiː d̪äːd̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7040"
+    target: "ਉਹ ਮੇਰੀ ਨਾਨੀ ਹੈ।"
+    reading: "uh merī nānī hai."
+    ipa: "oː˥ meːɾiː naːniː ɦɛː"
+    phonetic: "[oː˥ meːɾiː näːniː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7041"
+    target: "ਸਾਡਾ ਟੱਬਰ ਵੱਡਾ ਹੈ।"
+    reading: "sāḍā ṭabbar vaḍḍā hai."
+    ipa: "saːɖaː ʈəbːəɾ ʋəɖːaː ɦɛː"
+    phonetic: "[säːɖäː ʈəbːəɾ ʋəɖːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7042"
+    target: "ਮੇਰੇ ਮਾਪੇ ਚੰਗੇ ਹਨ।"
+    reading: "mere māpe caṅge han."
+    ipa: "meːɾeː maːpeː tʃəŋɡeː ɦən"
+    phonetic: "[meːɾeː mäːpeː tʃəŋɡeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੰਗੇ", ref: "pa-0006" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7043"
+    target: "ਇਹ ਮੇਰੀ ਪਤਨੀ ਹੈ।"
+    reading: "ih merī patnī hai."
+    ipa: "eː˥ meːɾiː pət̪niː ɦɛː"
+    phonetic: "[eː˥ meːɾiː pət̪niː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7044"
+    target: "ਇਹ ਮੇਰੇ ਪਤੀ ਹਨ।"
+    reading: "ih mere patī han."
+    ipa: "eː˥ meːɾeː pət̪iː ɦən"
+    phonetic: "[eː˥ meːɾeː pət̪iː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7045"
+    target: "ਇਹ ਮੇਰਾ ਪੁੱਤਰ ਹੈ।"
+    reading: "ih merā puttar hai."
+    ipa: "eː˥ meːɾaː pʊt̪ːəɾ ɦɛː"
+    phonetic: "[eː˥ meːɾäː pʊt̪ːəɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7046"
+    target: "ਤੁਹਾਡੇ ਮਾਪੇ ਕਿੱਥੇ ਹਨ?"
+    reading: "tuhāḍe māpe kitthe han?"
+    ipa: "t̪ʊaː˥˩ɖeː maːpeː kɪt̪ʰːeː ɦən"
+    phonetic: "[t̪ʊäː˥˩ɖeː mäːpeː kɪt̪ʰːeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੁਹਾਡੇ", ref: "pa-0088" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7047"
+    target: "ਭਾਈ, ਪਾਣੀ ਕਿੱਥੇ ਹੈ?"
+    reading: "bhāī, pāṇī kitthe hai?"
+    ipa: "paː˥˩iː paːɳiː kɪt̪ʰːeː ɦɛː"
+    phonetic: "[päː˥˩iː päːɳiː kɪt̪ʰːeː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]

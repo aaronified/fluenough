@@ -1,0 +1,161 @@
+# Punjabi A1 batch 5B2 (unit pronouns). Sentences composed by the builder from words the path teaches up to this unit. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-pronouns-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-7014"
+    target: "ਮੈਂ ਚੰਗਾ ਹਾਂ।"
+    reading: "maiṁ caṅgā hāṁ."
+    ipa: "mɛ̃ː tʃəŋɡaː ɦãː"
+    phonetic: "[mɛ̃ː tʃəŋɡäː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7015"
+    target: "ਮੈਂ ਚੰਗੀ ਹਾਂ।"
+    reading: "maiṁ caṅgī hāṁ."
+    ipa: "mɛ̃ː tʃəŋɡiː ɦãː"
+    phonetic: "[mɛ̃ː tʃəŋɡiː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੰਗੀ", ref: "pa-0006" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7016"
+    target: "ਅਸੀਂ ਚੰਗੇ ਹਾਂ।"
+    reading: "asīṁ caṅge hāṁ."
+    ipa: "əsĩː tʃəŋɡeː ɦãː"
+    phonetic: "[əsĩː tʃəŋɡeː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੰਗੇ", ref: "pa-0006" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7017"
+    target: "ਤੂੰ ਚੰਗਾ ਹੈਂ।"
+    reading: "tūṁ caṅgā haiṁ."
+    ipa: "t̪ũː tʃəŋɡaː ɦɛ̃ː"
+    phonetic: "[t̪ũː tʃəŋɡäː ɦɛ̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈਂ", ref: "pa-1016" }]
+  - id: "pa-7018"
+    target: "ਆਪ ਕਿਵੇਂ ਹੋ?"
+    reading: "āp kiveṁ ho?"
+    ipa: "aːp kɪʋẽː ɦoː"
+    phonetic: "[äːp kɪʋẽː ɦoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੋ", ref: "pa-1016" }]
+  - id: "pa-7019"
+    target: "ਇਹ ਮੇਰਾ ਆਪਣਾ ਘਰ ਹੈ।"
+    reading: "ih merā āpṇā ghar hai."
+    ipa: "eː˥ meːɾaː aːpɳaː kə˥˩ɾ ɦɛː"
+    phonetic: "[eː˥ meːɾäː äːpɳäː kə˥˩ɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7020"
+    target: "ਇਹ ਤੁਹਾਡਾ ਘਰ ਹੈ।"
+    reading: "ih tuhāḍā ghar hai."
+    ipa: "eː˥ t̪ʊaː˥˩ɖaː kə˥˩ɾ ɦɛː"
+    phonetic: "[eː˥ t̪ʊäː˥˩ɖäː kə˥˩ɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7021"
+    target: "ਉਹ ਘਰ ਸਾਡਾ ਹੈ।"
+    reading: "uh ghar sāḍā hai."
+    ipa: "oː˥ kə˥˩ɾ saːɖaː ɦɛː"
+    phonetic: "[oː˥ kə˥˩ɾ säːɖäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7022"
+    target: "ਉਹ ਮੇਰੀ ਧੀ ਹੈ।"
+    reading: "uh merī dhī hai."
+    ipa: "oː˥ meːɾiː t̪iː˥˩ ɦɛː"
+    phonetic: "[oː˥ meːɾiː t̪iː˥˩ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7023"
+    target: "ਮੈਨੂੰ ਪਤਾ ਹੈ।"
+    reading: "mainūṁ patā hai."
+    ipa: "mɛːnũː pət̪aː ɦɛː"
+    phonetic: "[mɛːnũː pət̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7024"
+    target: "ਸਾਨੂੰ ਪਤਾ ਨਹੀਂ ਹੈ।"
+    reading: "sānūṁ patā nahīṁ hai."
+    ipa: "saːnũː pət̪aː nəɦĩː ɦɛː"
+    phonetic: "[säːnũː pət̪äː nəɦĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7025"
+    target: "ਉਹਨੂੰ ਪਤਾ ਹੈ।"
+    reading: "uhnūṁ patā hai."
+    ipa: "oː˥nũː pət̪aː ɦɛː"
+    phonetic: "[oː˥nũː pət̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7026"
+    target: "ਉਹਨਾਂ ਦਾ ਘਰ ਛੋਟਾ ਹੈ।"
+    reading: "uhnāṁ dā ghar choṭā hai."
+    ipa: "oː˥nãː d̪aː kə˥˩ɾ tʃʰoːʈaː ɦɛː"
+    phonetic: "[oː˥nä̃ː d̪äː kə˥˩ɾ tʃʰoːʈäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7027"
+    target: "ਤੇਰਾ ਘਰ ਵੱਡਾ ਹੈ।"
+    reading: "terā ghar vaḍḍā hai."
+    ipa: "t̪eːɾaː kə˥˩ɾ ʋəɖːaː ɦɛː"
+    phonetic: "[t̪eːɾäː kə˥˩ɾ ʋəɖːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7028"
+    target: "ਮੈਂ ਇਕੱਲਾ ਹਾਂ।"
+    reading: "maiṁ ikallā hāṁ."
+    ipa: "mɛ̃ː ɪkəlːaː ɦãː"
+    phonetic: "[mɛ̃ː ɪkəlːäː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7029"
+    target: "ਹੋਰ ਕੋਈ ਹੈ?"
+    reading: "hor koī hai?"
+    ipa: "ɦoːɾ koːiː ɦɛː"
+    phonetic: "[ɦoːɾ koːiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7030"
+    target: "ਹਰ ਦਿਨ ਚੰਗਾ ਹੈ।"
+    reading: "har din caṅgā hai."
+    ipa: "ɦəɾ d̪ɪn tʃəŋɡaː ɦɛː"
+    phonetic: "[ɦəɾ d̪ɪn tʃəŋɡäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]

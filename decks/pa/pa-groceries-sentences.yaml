@@ -1,0 +1,154 @@
+# Punjabi A1 batch 5B2 (unit groceries). Sentences composed by the builder from words the path teaches up to this unit. Readings and IPA come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-groceries-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-7098"
+    target: "ਮੈਂ ਬਾਜ਼ਾਰ ਜਾਂਦਾ ਹਾਂ।"
+    reading: "maiṁ bāzār jāṁdā hāṁ."
+    ipa: "mɛ̃ː baːzaːɾ dʒaːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː bäːzäːɾ dʒäːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਜਾਂਦਾ", ref: "pa-1017" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7099"
+    target: "ਮੈਂ ਬਾਜ਼ਾਰ ਤੋਂ ਸਾਮਾਨ ਲੈਂਦਾ ਹਾਂ।"
+    reading: "maiṁ bāzār toṁ sāmān laiṁdā hāṁ."
+    ipa: "mɛ̃ː baːzaːɾ t̪õː saːmaːn lɛːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː bäːzäːɾ t̪õː säːmäːn lɛːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਲੈਂਦਾ", ref: "pa-1022" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7100"
+    target: "ਮਾਂ ਥੈਲੇ ਵਿੱਚ ਸਬਜ਼ੀ ਰੱਖਦੀ ਹੈ।"
+    reading: "māṁ thaile vicc sabzī rakkhdī hai."
+    ipa: "mãː t̪ʰɛːleː ʋɪtʃː səbziː ɾəkʰːd̪iː ɦɛː"
+    phonetic: "[mä̃ː t̪ʰɛːleː ʋɪtʃː səbziː ɾəkʰːd̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique", "pa-rule-present-third"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਥੈਲੇ", ref: "pa-4201" }, { word: "ਰੱਖਦੀ", ref: "pa-1039" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7101"
+    target: "ਇਹ ਥੈਲਾ ਵੱਡਾ ਹੈ।"
+    reading: "ih thailā vaḍḍā hai."
+    ipa: "eː˥ t̪ʰɛːlaː ʋəɖːaː ɦɛː"
+    phonetic: "[eː˥ t̪ʰɛːläː ʋəɖːäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7102"
+    target: "ਡੱਬੇ ਵਿੱਚ ਬਿਸਕੁਟ ਹਨ।"
+    reading: "ḍabbe vicc biskuṭ han."
+    ipa: "ɖəbːeː ʋɪtʃː bɪskʊʈ ɦən"
+    phonetic: "[ɖəbːeː ʋɪtʃː bɪskʊʈ ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-oblique"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਡੱਬੇ", ref: "pa-4202" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7103"
+    target: "ਬੋਤਲ ਵਿੱਚ ਤੇਲ ਹੈ।"
+    reading: "botal vicc tel hai."
+    ipa: "boːt̪əl ʋɪtʃː t̪eːl ɦɛː"
+    phonetic: "[boːt̪əl ʋɪtʃː t̪eːl ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7104"
+    target: "ਇਹ ਚੀਜ਼ ਚੰਗੀ ਹੈ।"
+    reading: "ih cīz caṅgī hai."
+    ipa: "eː˥ tʃiːz tʃəŋɡiː ɦɛː"
+    phonetic: "[eː˥ tʃiːz tʃəŋɡiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-gender-agreement"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਚੰਗੀ", ref: "pa-0006" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7105"
+    target: "ਸੂਚੀ ਮੇਰੇ ਹੱਥ ਵਿੱਚ ਹੈ।"
+    reading: "sūcī mere hatth vicc hai."
+    ipa: "suːtʃiː meːɾeː ɦət̪ʰː ʋɪtʃː ɦɛː"
+    phonetic: "[suːtʃiː meːɾeː ɦət̪ʰː ʋɪtʃː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7106"
+    target: "ਮੇਰਾ ਬਟੂਆ ਖ਼ਾਲੀ ਹੈ।"
+    reading: "merā baṭūā k͟hālī hai."
+    ipa: "meːɾaː bəʈuːaː xaːliː ɦɛː"
+    phonetic: "[meːɾäː bəʈuːäː xäːliː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7107"
+    target: "ਹਲਵਾਈ ਲੱਡੂ ਬਣਾਉਂਦਾ ਹੈ।"
+    reading: "halvāī laḍḍū baṇāuṁdā hai."
+    ipa: "ɦəlʋaːiː ləɖːuː bəɳaːʊnd̪aː ɦɛː"
+    phonetic: "[ɦəlʋäːiː ləɖːuː bəɳäːʊn̪d̪äː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-third"]
+    bases: [{ word: "ਬਣਾਉਂਦਾ", ref: "pa-1188" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7108"
+    target: "ਭਾਂਡੇ ਗੰਦੇ ਹਨ।"
+    reading: "bhāṁḍe gande han."
+    ipa: "paː˥˩ɳɖeː ɡənd̪eː ɦən"
+    phonetic: "[päː˥˩ɳɖeː ɡən̪d̪eː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-plural", "pa-rule-adjectives"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਭਾਂਡੇ", ref: "pa-4209" }, { word: "ਗੰਦੇ", ref: "pa-1120" }, { word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-7109"
+    target: "ਸੌਦਾ ਭਾਰਾ ਹੈ।"
+    reading: "saudā bhārā hai."
+    ipa: "sɔːd̪aː paː˥˩ɾaː ɦɛː"
+    phonetic: "[sɔːd̪äː päː˥˩ɾäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7110"
+    target: "ਸਾਮਾਨ ਬਹੁਤ ਹੈ।"
+    reading: "sāmān bahut hai."
+    ipa: "saːmaːn bɔː˥t̪ ɦɛː"
+    phonetic: "[säːmäːn bɔː˥t̪ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7111"
+    target: "ਮੈਂ ਇੱਕ ਡੱਬਾ ਬਿਸਕੁਟ ਲੈਂਦਾ ਹਾਂ।"
+    reading: "maiṁ ikk ḍabbā biskuṭ laiṁdā hāṁ."
+    ipa: "mɛ̃ː ɪkː ɖəbːaː bɪskʊʈ lɛːnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː ɪkː ɖəbːäː bɪskʊʈ lɛːn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    rules: ["pa-rule-present-first"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਲੈਂਦਾ", ref: "pa-1022" }, { word: "ਹਾਂ", ref: "pa-1016" }]
+  - id: "pa-7112"
+    target: "ਬਾਜ਼ਾਰ ਦੂਰ ਹੈ।"
+    reading: "bāzār dūr hai."
+    ipa: "baːzaːɾ d̪uːɾ ɦɛː"
+    phonetic: "[bäːzäːɾ d̪uːɾ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-7113"
+    target: "ਇਹ ਚੀਜ਼ ਕਿੰਨੇ ਦੀ ਹੈ?"
+    reading: "ih cīz kinne dī hai?"
+    ipa: "eː˥ tʃiːz kɪnːeː d̪iː ɦɛː"
+    phonetic: "[eː˥ tʃiːz kɪnːeː d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕਿੰਨੇ", ref: "pa-0073" }, { word: "ਦੀ", ref: "pa-3006" }, { word: "ਹੈ", ref: "pa-1016" }]
