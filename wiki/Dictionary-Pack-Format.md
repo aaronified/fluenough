@@ -53,7 +53,7 @@ One JSON object per line. Short keys; a field that is empty is absent.
 
 The **key** of a text is made in these steps, in this order. A reader folds the learner's text the same way, and the validator computes the same keys as the build.
 
-1. Unicode **NFKD**.
+1. Unicode **NFKD**. **Step 1b, ignore star** (only if `manifest.search.ignore_star` is true): leading `*` characters are removed, so a reconstructed word (Proto-Indo-European `*h₂éws-`) is found by `h₂éws-` or `*h₂éws-`, and an index key never starts with `*`. Only leading stars go (`a*b` is unchanged). It is opt-in because existing packs have headwords that start with `*` (Old English, Middle English, German, Sanskrit, Greek).
 2. **lower map** (only if `manifest.search.lower_map` exists, an object text to text): applied exactly like the fold map of step 5 (keys are NFKD, so the Turkish `İ` is the key `I` plus U+0307; scan from the left, longest key first, one pass), but **before** lower case, for the letters whose lower case is not the language's (Turkish, Azeri, Crimean Tatar: `{"I": "ı", "İ": "i"}`, so `ISPARTA` is `ısparta` and `Işık` is `ışık`, where Python and Dart would give `isparta` and `i̇`...). It applies whether or not `lowercase` is true.
 3. **Lower case** (only if `manifest.search.lowercase`).
 4. **** **kana fold** (only if `manifest.search.kana_fold` is true): every character from U+30A1 to U+30F6 (katakana) becomes the character 0x60 lower (hiragana). Half-width katakana were made full-width by step 1.
@@ -84,7 +84,7 @@ The **key** of a text is made in these steps, in this order. A reader folds the 
 | `licence`, `licence_url`, `min_app` | The pack's licence and the oldest app that reads it |
 | `sources` | Source table by code: `w` Wiktionary (name, via kaikki.org, licence and its link, the extract's URL, `page_url` template with `{title}`, `dump` date, `adapted: true`), `e` the app's engines; stage 2 adds `t` Tatoeba (`page_url` template with `{id}`) (Wikidata `d` is reserved: measured and not used for Spanish, see the build report) |
 | `field_sources` | Entry field to source code: where each field comes from (`s.ex` is a sense's examples, `ex` the entry's). An example names its own `s`. This is the per-field attribution the entry screen's footer prints |
-| `search` | `strip_marks`, `lowercase`, and, only when the config has them : `kana_fold`, `fold_map`, `drop_chars` (see Search keys); `lower_map` (Search keys, step 2) and `forms_info_only_tags` (Forms row) |
+| `search` | `strip_marks`, `lowercase`, and, only when the config has them : `kana_fold`, `ignore_star`, `fold_map`, `drop_chars` (see Search keys); `lower_map` (Search keys, step 2) and `forms_info_only_tags` (Forms row) |
 | `alphabet`, `jump` | The language's letters in order, and `[{l, n}]`: the first entry of each letter (`#` for others), so the app needs no collation of its own |
 | `sort` | Only when the config's `collation.sort` is not `alphabet`: `codepoint-nfc`, `nfd` or `vi`. It is the key the entries are in order by, and the validator's order check uses it. Absent means `alphabet`, so existing packs do not change |
 | `counts` | `entries`, `forms`, `index_keys`, `gloss_words` |
@@ -120,6 +120,8 @@ The only input an agent supplies for a language; Spanish is `es.yaml`. Blocks: `
 
 **Optional config keys.** All optional; absent, output is byte-identical (the Spanish, Bengali, Tamil and Hindustani fixture builds are unchanged).
 
+* `search.ignore_star: true`: fold step 1b (above), in `fold()`, the manifest, the validator and the builder (one function, so keys and typed queries agree).
+* `filters.forms_dedupe_marks: [...]` for Serbo-Croatian (`hbs`), whose forms keep tone and length marks (`rúka`, `rȕka`, `rūka`): list the combining marks (precomposed letters such as `ȁ ȅ ȉ ȍ ȕ ȃ ȇ ȋ ȏ ȗ` are decomposed by NFD first, so the combining marks cover them): `forms_dedupe_marks: ["\u0304", "\u030F", "\u0311", "\u0301", "\u0300", "\u0303"]` (macron, double grave, inverted breve, acute, grave, tilde), with `search.strip_marks: true` so the plain `ruka` is the search key. A form differing from another only by those marks merges into the marked row; a pair that differs by stress placement (`rúka`, `rukȁ`) stays. No tool change was needed.
 * `search.lower_map: {"I": "ı", "İ": "i"}`: fold step 2 (above), in `fold()`, in the word splitter (`dictionary_lib.words`, so example linking and block-list matching see `ısparta`), in the block matcher, in the collator (the headword is mapped before lower case, so `Işık` sorts under `ı`), in the manifest, in the validator and in `dictionary_pack.py`.
 * `search.word_joiners: ["׳", "״", "־", "'", "\""]`: characters the word splitter keeps **inside** a word when a letter (or a mark that follows one) is before and a letter after, as it does for U+200C with `drop_chars`: Hebrew geresh U+05F3, gershayim U+05F4, maqaf U+05BE, apostrophes. `צה"ל` and `ג'ינס` are one word each for example linking and for block-list matching, so the block word `אנס` does not hit `צ'אנס`. Elsewhere the character is a separator as before. Tool-side only: not in the manifest and not part of the search key (a reader needs nothing).
 * `filters.target_first_alternative: "\\"` (YAML double-quoted: one backslash): a form-of or alt-of target that lists alternatives (`a\b`) is its first alternative; counted in the convert report.

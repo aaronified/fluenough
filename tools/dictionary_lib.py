@@ -186,6 +186,7 @@ def check_config(cfg: object, where: object = "config") -> None:
     need(dc is None or (isinstance(dc, list) and all(isinstance(x, str) and x for x in dc)),
          "search.drop_chars must be a list of text")
     need(isinstance(sr.get("kana_fold", False), bool), "search.kana_fold must be true or false")
+    need(isinstance(sr.get("ignore_star", False), bool), "search.ignore_star must be true or false")
     lm = sr.get("lower_map")
     need(lm is None or (isinstance(lm, dict) and all(
         isinstance(k, str) and k and isinstance(v, str) for k, v in lm.items())),
@@ -329,7 +330,8 @@ def fold(text: str, cfg: dict) -> str:
     """The search key of [text]: what a learner's typing is reduced to, and
     what the index's keys are reduced to (Dictionary-Pack-Format.md,
     "Search keys"). The app must do the same. The steps, in this order:
-    1. NFKD; 2. `search.lower_map` (like the fold map of step 5, but before
+    1. NFKD (and, with `search.ignore_star`, leading `*` characters removed);
+    2. `search.lower_map` (like the fold map of step 5, but before
     lower case: Turkish `I` to `\u0131`, `\u0130` to `i`); 3. lower case
     (`search.lowercase`); 4. `search.kana_fold` (katakana U+30A1..U+30F6 to
     hiragana, code point minus 0x60); 5. `search.fold_map` (keys matched in the
@@ -340,6 +342,9 @@ def fold(text: str, cfg: dict) -> str:
     before they existed."""
     sr = cfg["search"]
     s = unicodedata.normalize("NFKD", text)
+    if sr.get("ignore_star"):
+        # Step 1b: leading `*` (reconstructed words, `*h\u2082\u00e9ws-`) is optional on both sides.
+        s = s.lstrip("*")
     lm = sr.get("lower_map")
     if lm:
         s = _apply_fold_map(s, _fold_map(lm)[1])
