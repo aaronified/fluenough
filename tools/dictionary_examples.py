@@ -180,6 +180,16 @@ class Linker:
         lst = exact.setdefault(key, [])
         if i not in lst:
             lst.append(i)
+        if exact is self.form and (self.cfg.get("search") or {}).get("strip_marks"):
+            # forms_dedupe_marks keeps only the stressed twin of a form: index it
+            # without its stress (acute, grave) too, so an unmarked sentence word
+            # still finds it. Headwords are left as they are.
+            bare = unicodedata.normalize("NFC", "".join(
+                c for c in unicodedata.normalize("NFD", key) if c not in "\u0301\u0300"))
+            if bare != key:
+                lst = exact.setdefault(bare, [])
+                if i not in lst:
+                    lst.append(i)
         lst = folded.setdefault(dl.fold(key, self.cfg), [])
         if i not in lst:
             lst.append(i)

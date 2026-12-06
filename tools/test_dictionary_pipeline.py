@@ -3041,5 +3041,42 @@ class DedupePrefersHeadwordCopyTest(_Batch7Base):
         self.assertEqual(self.texts([r]), ["la casa", "mi perro"])
 
 
+class LinkerStressMarksTest(unittest.TestCase):
+    ACUTE = "\u0301"
+
+    def linker(self, strip_marks):
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": strip_marks})
+        entries = [fake("он", "pron", forms=["ему" + self.ACUTE])]
+        return dx.Linker(cfg, entries)
+
+    def linked(self, lk, sentence):
+        ws, _ = lk.tokens(sentence)
+        return set(lk.hits(ws))
+
+    def test_a_stressed_form_links_an_unmarked_sentence_word(self):
+        lk = self.linker(True)
+        self.assertEqual(self.linked(lk, "Я дал ему книгу"), {0})
+        self.assertIn("ему" + self.ACUTE, lk.form)
+
+    def test_without_strip_marks_the_unmarked_word_does_not_link(self):
+        lk = self.linker(False)
+        self.assertEqual(self.linked(lk, "Я дал ему книгу"), set())
+        self.assertNotIn("ему", lk.form)
+
+    def test_headword_keys_are_unchanged(self):
+        cfg = batch_cfg(scripts=["CYRILLIC", "LATIN"], search={"strip_marks": True})
+        lk = dx.Linker(cfg, [fake("за" + self.ACUTE + "мок", "noun")])
+        self.assertEqual(list(lk.head), ["за" + self.ACUTE + "мок"])
+        self.assertEqual(lk.form, {})
+
+
+class BlockListRetardTest(unittest.TestCase):
+    def test_retard_and_retards_are_blocked(self):
+        b = dl.Blocker(dl.load_config("es"))
+        for text in ("He is a retard.", "Two retards.", "He is retarded."):
+            self.assertIsNotNone(b.reason(text, "tr"), text)
+        self.assertIsNone(b.reason("Fire retardant paint.", "tr"))
+
+
 if __name__ == "__main__":
     unittest.main()
