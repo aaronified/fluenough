@@ -7,7 +7,7 @@ Source page: https://en.wiktionary.org/wiki/amili#Swahili
 IPA /aˈmili/ [aˈmili]
 1. to work
 2. to manage
-Forms (110): kuamili (infinitive); kutoamili (infinitive negative); amili (imperative singular); amilini (imperative plural); huamili (habitual); -liamili (past) ...
+Forms (111): kuamili (infinitive); kutoamili (infinitive negative); amili (imperative singular); amilini (imperative plural); huamili (habitual); -liamili (past) ...
 
 ## 2. asante kabisa (intj)
 Source page: https://en.wiktionary.org/wiki/asante_kabisa#Swahili
@@ -39,7 +39,7 @@ Forms (1): madimbwi (class-vi plural)
 Source page: https://en.wiktionary.org/wiki/fatiisha#Swahili
 IPA /fatiˈiʃa/ [fatiˈiʃa]
 1. to search, to probe, to pry into, to be inquisitive
-Forms (110): kufatiisha (infinitive); kutofatiisha (infinitive negative); fatiisha (imperative singular); fatiisheni (imperative plural); hufatiisha (habitual); -lifatiisha (past) ...
+Forms (111): kufatiisha (infinitive); kutofatiisha (infinitive negative); fatiisha (imperative singular); fatiisheni (imperative plural); hufatiisha (habitual); -lifatiisha (past) ...
 
 ## 7. gimba (noun)
 Source page: https://en.wiktionary.org/wiki/gimba#Swahili
@@ -246,7 +246,7 @@ Source page: https://en.wiktionary.org/wiki/pokea#Swahili
 IPA /poˈkea/ [poˈkea]
 1. to receive, welcome, get
    - [Tatoeba #10818734, ecorralest101] Tunatazamia kupokea nukuu yako kwa barua ya kurudi. / We look forward to receiving your quote by return mail.
-Forms (110): kupokea (infinitive); kutopokea (infinitive negative); pokea (imperative singular); pokeeni (imperative plural); hupokea (habitual); -lipokea (past) ...
+Forms (115): kupokea (infinitive); kutopokea (infinitive negative); pokea (imperative singular); pokeeni (imperative plural); hupokea (habitual); -lipokea (past) ...
 
 ## 41. potelea (intj)
 Source page: https://en.wiktionary.org/wiki/potelea#Swahili
