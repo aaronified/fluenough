@@ -226,4 +226,58 @@ void main() {
       expect(seen, greaterThan(3));
     },
   );
+
+  testWidgets('scrolling away and back draws the rows already read at once, '
+      'with no blank frames', (tester) async {
+    await _open(tester, _letters);
+    final words = find.descendant(
+      of: _onWords(find.byType(CustomScrollView)),
+      matching: find.byWidgetPredicate(
+        (w) => w is Text && RegExp(r'^[a-z]\d{4}$').hasMatch(w.data ?? ''),
+      ),
+    );
+    tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(3);
+    await tester.pumpAndSettle();
+    expect(words, findsWidgets);
+    await tester.drag(_listScrollable, const Offset(0, -900));
+    await tester.pumpAndSettle();
+    final away = _offset(tester);
+    expect(away, greaterThan(0));
+    // Back to where it was: the rows there were read before.
+    await tester.drag(_listScrollable, const Offset(0, 900));
+    for (var i = 0; i < 20; i++) {
+      await tester.pump(const Duration(milliseconds: 16));
+      expect(words, findsWidgets, reason: 'blank frame $i going back');
+    }
+    await tester.pumpAndSettle();
+    // And forth again to the same place: the same rows, at once.
+    await tester.drag(_listScrollable, const Offset(0, -900));
+    for (var i = 0; i < 20; i++) {
+      await tester.pump(const Duration(milliseconds: 16));
+      expect(words, findsWidgets, reason: 'blank frame $i going forth');
+    }
+  });
+
+  testWidgets('a rail jump to a late letter before any row loaded does not '
+      'move the list when rows fill in', (tester) async {
+    await _open(tester, _letters);
+    tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(20);
+    await tester.pumpAndSettle();
+    final header = find.descendant(
+      of: _onWords(find.byType(CustomScrollView)),
+      matching: find.text('U'),
+    );
+    expect(header, findsWidgets);
+    final before = tester.getTopLeft(header.first).dy;
+    final offset = _offset(tester);
+    for (var i = 0; i < 6; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 30)),
+      );
+      await tester.pump(const Duration(milliseconds: 50));
+    }
+    await tester.pumpAndSettle();
+    expect(_offset(tester), closeTo(offset, 2));
+    expect(tester.getTopLeft(header.first).dy, closeTo(before, 2));
+  });
 }

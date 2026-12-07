@@ -34,6 +34,42 @@ Future<List<String>> _ids(
 
 void main() {
   group('reading shards', () {
+    test(
+      'a supplied decoder reads the shards, and gives the same words',
+      () async {
+        final decoded = <int>[];
+        final plain = await _open('es');
+        final reader = await DictionaryPackReader.open(
+          _fixture('es'),
+          decoder: (bytes) async {
+            decoded.add(bytes.length);
+            return decodeShardLines(bytes);
+          },
+        );
+        final a = await plain.entry(0);
+        final b = await reader.entry(0);
+        expect(b.id, a.id);
+        expect(decoded, isNotEmpty);
+      },
+    );
+
+    test('a decoder that fails is a format error, then tried again', () async {
+      var failing = true;
+      final reader = await DictionaryPackReader.open(
+        _fixture('es'),
+        decoder: (bytes) async {
+          if (failing) throw StateError('no isolate');
+          return decodeShardLines(bytes);
+        },
+      );
+      await expectLater(
+        reader.entry(0),
+        throwsA(isA<DictionaryFormatException>()),
+      );
+      failing = false;
+      expect((await reader.entry(0)).id, isNotEmpty);
+    });
+
     test('many entries asked at once on a cold shard read it once', () async {
       final reads = <String>[];
       Future<Uint8List?> read(String file) {

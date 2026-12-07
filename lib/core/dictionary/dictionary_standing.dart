@@ -243,7 +243,7 @@ class DictionaryStanding {
       for (final (word, _) in keyed) {
         // Hand the thread back now and then: a language's decks hold
         // thousands of words.
-        if (++looked % 200 == 0) await Future<void>.delayed(Duration.zero);
+        if (++looked % 50 == 0) await Future<void>.delayed(Duration.zero);
         final numbers = await reader.headwordNumbers(spelled(word));
         if (numbers.isEmpty) missed.add(word);
         for (final n in numbers) {
@@ -273,7 +273,7 @@ class DictionaryStanding {
     var read = 0;
     for (final n in numbers) {
       // Hand the thread back now and then, so that frames are drawn.
-      if (++read % 200 == 0) await Future<void>.delayed(Duration.zero);
+      if (++read % 50 == 0) await Future<void>.delayed(Duration.zero);
       final entry = await reader.entry(n);
       final spellings = <String>{
         _key(entry.headword),

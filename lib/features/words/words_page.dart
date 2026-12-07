@@ -3,7 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart'
-    show RenderAbstractViewport, RenderSliver;
+    show RenderAbstractViewport, RenderBox, RenderSliver;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
@@ -373,6 +373,8 @@ class _DictionaryViewState extends State<_DictionaryView> {
 
   Future<void> _open() async {
     final state = AppScope.read(context);
+    // Frames that take long while the tab is used show in the app log.
+    state.marks?.watchFrames('words tab', window: const Duration(seconds: 60));
     // The decks of the language are read lazily: the standing needs them.
     unawaited(state.ensureLoaded(widget.language));
     DictionaryPackReader? reader;
@@ -723,8 +725,14 @@ class _DictionaryViewState extends State<_DictionaryView> {
     return built;
   }
 
+  /// Where the letters were last looked at on a scroll: a few pixels of
+  /// scrolling change nothing, so a frame of a fling costs next to nothing.
+  double _checkedAt = -1e9;
+
   void _onScroll() {
     if (_jumping || _sections.isEmpty || !_scroll.hasClients) return;
+    if ((_scroll.offset - _checkedAt).abs() < 32) return;
+    _checkedAt = _scroll.offset;
     final built = _builtOffsets();
     if (built.isEmpty) return;
     final y = _scroll.offset + 4;
@@ -874,14 +882,49 @@ class _DictionaryViewState extends State<_DictionaryView> {
   /// group is drawn once, from the first.
   Future<List<DictionaryEntry>?> _group(DictionaryPackReader reader, int n) {
     if (_groups.length > 600) _groups.clear();
-    return _groups.putIfAbsent(
-      n,
-      () => headwordGroup(
+    return _groups.putIfAbsent(n, () {
+      final group = headwordGroup(
         n,
         reader.manifest.entryCount,
         (k) => _entry(reader, k),
-      ),
-    );
+      );
+      // Keep the answer, so that a row that comes back into view is drawn at
+      // once, with its words, not as a blank block that fills in a moment
+      // later (and changes height as it does).
+      unawaited(
+        group.then<void>((entries) {
+          if (_resolved.length > 4000) _resolved.clear();
+          _resolved[n] = entries;
+        }, onError: (Object _) {}),
+      );
+      return group;
+    });
+  }
+
+  /// The groups read so far, by the number of their first entry (null for an
+  /// entry that an earlier group draws).
+  final Map<int, List<DictionaryEntry>?> _resolved =
+      <int, List<DictionaryEntry>?>{};
+
+  /// Whether the row of entry [n] has been read, and what it holds.
+  ({bool hit, List<DictionaryEntry>? entries}) _peek(int n) =>
+      _resolved.containsKey(n)
+      ? (hit: true, entries: _resolved[n])
+      : (hit: false, entries: null);
+
+  /// The height of a loaded row of one meaning, taken once, and the text
+  /// scale (as the estimate) it was taken at. Only the placeholder of a row
+  /// uses it.
+  double? _learnedHeight;
+  double _learnedScale = 0;
+
+  /// A row of one meaning that has been drawn is [height] tall: that is what
+  /// a row not read yet is made to be from now on, so that a row filling in
+  /// changes nothing. Taken once; nothing is rebuilt for it.
+  void _learnRowHeight(double height) {
+    if (_learnedHeight != null || height < 40) return;
+    _learnedHeight = height;
+    _learnedScale = _rowHeight;
   }
 
   /// The height of a row that is not read yet ([_rowEstimate]).
@@ -889,8 +932,15 @@ class _DictionaryViewState extends State<_DictionaryView> {
 
   Widget _row(DictionaryPackReader reader, int n) => _WordRow(
     key: ValueKey<int>(n),
-    placeholder: _rowHeight,
+    // Only a row's own placeholder takes the learned height; the blank
+    // blocks of letters (and so the list's extent) keep the estimate, so
+    // that nothing above the viewport changes size.
+    placeholder: _learnedHeight != null && _learnedScale == _rowHeight
+        ? _learnedHeight!
+        : _rowHeight,
     group: () => _group(reader, n),
+    peek: () => _peek(n),
+    onHeight: _learnRowHeight,
     levels: _levels,
     standing: _standing,
     onTap: _openEntry,
@@ -1314,6 +1364,8 @@ class _WordRow extends StatefulWidget {
     super.key,
     required this.placeholder,
     required this.group,
+    required this.peek,
+    required this.onHeight,
     required this.levels,
     required this.standing,
     required this.onTap,
@@ -1322,6 +1374,12 @@ class _WordRow extends StatefulWidget {
   /// The height of the row until its words are read.
   final double placeholder;
   final Future<List<DictionaryEntry>?> Function() group;
+
+  /// What has been read for this row already, if anything.
+  final ({bool hit, List<DictionaryEntry>? entries}) Function() peek;
+
+  /// Tells the list how tall a row of one meaning came out.
+  final void Function(double height) onHeight;
   final Map<int, MasteryLevel>? levels;
   final DictionaryStanding? standing;
   final void Function(int number, {String? form}) onTap;
@@ -1332,48 +1390,69 @@ class _WordRow extends StatefulWidget {
 
 class _WordRowState extends State<_WordRow> {
   bool _reading = false;
+  bool _reported = false;
 
   @override
   void initState() {
     super.initState();
+    // A row that was read before needs no read: it is drawn at once.
+    if (widget.peek().hit) {
+      _reading = true;
+      return;
+    }
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) setState(() => _reading = true);
     });
   }
 
-  @override
-  Widget build(BuildContext context) {
-    if (!_reading) return SizedBox(height: widget.placeholder);
+  Widget _card(List<DictionaryEntry>? entries) {
+    if (entries == null) return const SizedBox.shrink();
     final levels = widget.levels;
     final standing = widget.standing;
+    MasteryLevel? level;
+    for (final e in entries) {
+      final at = levels?[e.number];
+      if (at != null && (level == null || at.index > level.index)) {
+        level = at;
+      }
+    }
+    if (entries.length == 1 && !_reported) {
+      _reported = true;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted) return;
+        final box = context.findRenderObject();
+        if (box is RenderBox && box.hasSize) {
+          widget.onHeight(box.size.height);
+        }
+      });
+    }
+    return WordCard(
+      entries: entries,
+      level: level,
+      standingKnown: levels != null,
+      onlyInside:
+          level == MasteryLevel.fresh &&
+          standing != null &&
+          !entries.any(standing.hasWordCard),
+      onTap: (n) => widget.onTap(n),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final peeked = widget.peek();
+    if (peeked.hit) return _card(peeked.entries);
+    if (!_reading) return SizedBox(height: widget.placeholder);
     return FutureBuilder<List<DictionaryEntry>?>(
       future: widget.group(),
       builder: (context, snapshot) {
         final entries = snapshot.data;
         if (entries == null) {
-          return SizedBox(
-            height: snapshot.connectionState == ConnectionState.done
-                ? 0
-                : widget.placeholder,
-          );
+          return snapshot.connectionState == ConnectionState.done
+              ? const SizedBox.shrink()
+              : SizedBox(height: widget.placeholder);
         }
-        MasteryLevel? level;
-        for (final e in entries) {
-          final at = levels?[e.number];
-          if (at != null && (level == null || at.index > level.index)) {
-            level = at;
-          }
-        }
-        return WordCard(
-          entries: entries,
-          level: level,
-          standingKnown: levels != null,
-          onlyInside:
-              level == MasteryLevel.fresh &&
-              standing != null &&
-              !entries.any(standing.hasWordCard),
-          onTap: (n) => widget.onTap(n),
-        );
+        return _card(entries);
       },
     );
   }
