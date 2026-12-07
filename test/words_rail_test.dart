@@ -118,8 +118,14 @@ void main() {
         // A rebuild of the rail's parent in the middle of the drag.
         tester.element(find.byType(AlphabetRail)).markNeedsBuild();
       }
-      expect(picked.toSet().length, greaterThanOrEqualTo(3));
       expect(picked.last, 3);
+      for (var i = 0; i < 24; i++) {
+        await gesture.moveBy(const Offset(0, -40));
+        await tester.pump(const Duration(milliseconds: 16));
+      }
+      // Down to the last letter and all the way up to the first: the
+      // detector under the finger lived through every rebuild.
+      expect(picked.toSet(), containsAll(<int>[0, 3]));
       await gesture.up();
       await tester.pumpAndSettle();
     });
