@@ -1,0 +1,229 @@
+// The Words tab over a pack of 5,000 entries in ten letters
+// (test/fixtures/dictionary_big): a rapid run of rail picks lands on the
+// last letter, the list then scrolls and a word opens, and the rail lets go
+// of the finger when it lifts or the touch is cancelled.
+
+import 'dart:io';
+
+import 'package:fluenough/app/app_state.dart';
+import 'package:fluenough/app/dictionary_service.dart';
+import 'package:fluenough/app/shell_tab.dart';
+import 'package:fluenough/core/decks/deck_fetch.dart';
+import 'package:fluenough/core/dictionary/dictionary_packs.dart';
+import 'package:fluenough/core/dictionary/dictionary_store.dart';
+import 'package:fluenough/features/words/alphabet_rail.dart';
+import 'package:fluenough/features/words/dictionary_entry_page.dart';
+import 'package:fluenough/features/words/words_page.dart';
+import 'package:flutter/material.dart' hide Card;
+import 'package:flutter_test/flutter_test.dart';
+
+import 'support/harness.dart';
+
+const String _big = 'test/fixtures/dictionary_big';
+const String _letters = 'test/fixtures/dictionary_letters';
+
+class _BigFetcher implements DeckFetcher {
+  const _BigFetcher([this.folder = _big]);
+
+  final String folder;
+
+  @override
+  Future<Fetched> fetch(String path, {bool fresh = false}) async {
+    final file = File('$folder/${path.substring('dictionaries/'.length)}');
+    if (!file.existsSync()) return const Fetched.failed(FetchFailure.notFound);
+    return Fetched(file.readAsBytesSync());
+  }
+}
+
+Finder _onWords(Finder finder) =>
+    find.descendant(of: find.byType(WordsPage), matching: finder);
+
+Finder get _listScrollable => find
+    .descendant(
+      of: _onWords(find.byType(CustomScrollView)),
+      matching: find.byType(Scrollable),
+    )
+    .first;
+
+double _offset(WidgetTester tester) =>
+    tester.state<ScrollableState>(_listScrollable).position.pixels;
+
+Finder get _bubble =>
+    find.byWidgetPredicate((w) => w is Text && w.style?.fontSize == 34);
+
+Future<void> _open(
+  WidgetTester tester, [
+  String folder = _big,
+  double height = 760,
+]) async {
+  usePhone(tester, textScale: 1.4);
+  tester.view.physicalSize = Size(390 * 3, height * 3);
+  final service = DictionaryService(
+    packs: DictionaryPacks(
+      fetcher: _BigFetcher(folder),
+      store: MemoryDictionaryStore(),
+      appVersion: '0.14.0',
+    ),
+  );
+  await service.load();
+  await service.download('es');
+  final state = AppState.test(dictionaries: service);
+  await pumpApp(tester, state: state);
+  state.showLanguage('es');
+  state.shellTab.value = ShellTab.words;
+  await tester.pumpAndSettle();
+}
+
+void main() {
+  testWidgets('a rapid run of rail picks lands on the last letter, and the '
+      'list then scrolls and a word opens', (tester) async {
+    await _open(tester);
+    final rail = tester.widget<AlphabetRail>(find.byType(AlphabetRail));
+    expect(rail.sections, hasLength(10));
+    // Letters picked one after another with no frame between, as a finger
+    // dragging along the rail does.
+    for (final i in <int>[2, 5, 8, 9, 4, 6]) {
+      rail.onPick(i);
+    }
+    await tester.pumpAndSettle();
+    final header = find.descendant(
+      of: _onWords(find.byType(CustomScrollView)),
+      matching: find.text('G'),
+    );
+    expect(header, findsWidgets);
+    expect(tester.getTopLeft(header.first).dy, lessThan(300));
+    expect(_onWords(find.text('g0000')), findsOneWidget);
+
+    final before = _offset(tester);
+    await tester.drag(_listScrollable, const Offset(0, -300));
+    await tester.pumpAndSettle();
+    expect(_offset(tester), greaterThan(before));
+    await tester.drag(_listScrollable, const Offset(0, 300));
+    await tester.pumpAndSettle();
+
+    await tester.tap(_onWords(find.text('g0000')));
+    await tester.pumpAndSettle();
+    expect(find.byType(DictionaryEntryPage), findsOneWidget);
+  });
+
+  testWidgets('the rail lets go when the finger lifts and when the touch is '
+      'cancelled', (tester) async {
+    await _open(tester);
+    final box = tester.getRect(find.byType(AlphabetRail));
+    final at = Offset(box.right - 10, box.center.dy);
+    for (final cancel in <bool>[false, true]) {
+      final finger = await tester.startGesture(at);
+      await finger.moveBy(const Offset(0, 30));
+      await tester.pump();
+      await finger.moveBy(const Offset(0, 30));
+      await tester.pump();
+      expect(_bubble, findsOneWidget);
+      if (cancel) {
+        await finger.cancel();
+      } else {
+        await finger.up();
+      }
+      await tester.pumpAndSettle();
+      expect(_bubble, findsNothing);
+    }
+  });
+
+  testWidgets('after a rail jump every letter on the screen shows its words', (
+    tester,
+  ) async {
+    await _open(tester, _letters);
+    final rail = tester.widget<AlphabetRail>(find.byType(AlphabetRail));
+    expect(rail.sections, hasLength(26));
+    final height =
+        tester.view.physicalSize.height / tester.view.devicePixelRatio;
+    for (final pick in <int>[10, 3, 20]) {
+      rail.onPick(pick);
+      await tester.pumpAndSettle();
+      var seen = 0;
+      for (final letter in 'abcdefghijklmnopqrstuvwxyz'.split('')) {
+        final header = find.descendant(
+          of: _onWords(find.byType(CustomScrollView)),
+          matching: find.text(letter.toUpperCase()),
+        );
+        if (header.evaluate().isEmpty) continue;
+        final top = tester.getTopLeft(header.first).dy;
+        // The header is under the search pill's row when it is pinned.
+        if (top < 100 || top >= height) continue;
+        seen++;
+        // At least one word of the letter (its header stays pinned while the
+        // last of its words scroll past, so the first may be above).
+        expect(
+          find.descendant(
+            of: _onWords(find.byType(CustomScrollView)),
+            matching: find.byWidgetPredicate(
+              (w) =>
+                  w is Text &&
+                  RegExp('^$letter\\d{4}\$').hasMatch(w.data ?? ''),
+            ),
+          ),
+          findsWidgets,
+          reason: 'letter $letter at $top has no words on the screen',
+        );
+      }
+      expect(seen, greaterThan(0));
+    }
+  });
+
+  testWidgets('a fling across letters keeps moving over their borders', (
+    tester,
+  ) async {
+    await _open(tester, _letters);
+    tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(1);
+    await tester.pumpAndSettle();
+    final start = _offset(tester);
+    await tester.fling(_listScrollable, const Offset(0, -300), 8000);
+    final seen = <double>[_offset(tester)];
+    for (var i = 0; i < 40; i++) {
+      await tester.pump(const Duration(milliseconds: 16));
+      seen.add(_offset(tester));
+    }
+    // Moving the whole time: no frame of the first 40 stands still.
+    for (var i = 4; i < seen.length; i++) {
+      expect(seen[i], greaterThan(seen[i - 1]), reason: 'stalled at frame $i');
+    }
+    await tester.pumpAndSettle();
+    // Far enough to have crossed at least two letters (each one 3 to 14
+    // words of about 100 px).
+    expect(_offset(tester) - start, greaterThan(2200));
+  });
+
+  testWidgets(
+    'on a tall screen every letter on it is drawn at first, with no scroll '
+    'event',
+    (tester) async {
+      await _open(tester, _letters, 6000);
+      await tester.pumpAndSettle();
+      final height =
+          tester.view.physicalSize.height / tester.view.devicePixelRatio;
+      var seen = 0;
+      for (final letter in 'abcdefghijklmnopqrstuvwxyz'.split('')) {
+        final header = find.descendant(
+          of: _onWords(find.byType(CustomScrollView)),
+          matching: find.text(letter.toUpperCase()),
+        );
+        if (header.evaluate().isEmpty) continue;
+        final top = tester.getTopLeft(header.first).dy;
+        if (top < 100 || top >= height) continue;
+        seen++;
+        expect(
+          find.descendant(
+            of: _onWords(find.byType(CustomScrollView)),
+            matching: find.byWidgetPredicate(
+              (w) =>
+                  w is Text &&
+                  RegExp('^$letter\\d{4}\$').hasMatch(w.data ?? ''),
+            ),
+          ),
+          findsWidgets,
+          reason: 'letter $letter at $top has no words on the screen',
+        );
+      }
+      expect(seen, greaterThan(3));
+    },
+  );
+}

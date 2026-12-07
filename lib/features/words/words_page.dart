@@ -2,7 +2,8 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart' show RenderAbstractViewport;
+import 'package:flutter/rendering.dart'
+    show RenderAbstractViewport, RenderSliver;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
@@ -691,7 +692,6 @@ class _DictionaryViewState extends State<_DictionaryView> {
   /// The section the list is at, an index into [_sections].
   int _active = 0;
   bool _jumping = false;
-  int _jumpRun = 0;
   final Map<int, GlobalKey> _headerKeys = <int, GlobalKey>{};
   final Map<int, Future<List<DictionaryEntry>?>> _groups =
       <int, Future<List<DictionaryEntry>?>>{};
@@ -700,15 +700,25 @@ class _DictionaryViewState extends State<_DictionaryView> {
   late final ScrollController _scroll = ScrollController()
     ..addListener(_onScroll);
 
-  /// The scroll offset of each letter header that is built now.
+  /// The scroll offset at which each letter starts, for each header that is
+  /// built now: where its group begins in the scrollable's content, the same
+  /// whether the header is pinned at the top or not (the viewport's
+  /// `getOffsetToReveal` is not, for a pinned header).
   Map<int, double> _builtOffsets() {
     final built = <int, double>{};
     for (final MapEntry(key: i, value: key) in _headerKeys.entries) {
-      final box = key.currentContext?.findRenderObject();
-      if (box == null || !box.attached) continue;
-      final viewport = RenderAbstractViewport.maybeOf(box);
-      if (viewport == null) continue;
-      built[i] = viewport.getOffsetToReveal(box, 0).offset;
+      RenderObject? node = key.currentContext?.findRenderObject();
+      if (node == null || !node.attached) continue;
+      // The letter's group is the sliver the scrollable itself holds, and its
+      // header is the group's first child: the group's start is the header's.
+      RenderSliver? group;
+      while (node != null && node is! RenderAbstractViewport) {
+        if (node is RenderSliver) group = node;
+        node = node.parent;
+      }
+      if (group != null && group.attached) {
+        built[i] = group.constraints.precedingScrollExtent;
+      }
     }
     return built;
   }
@@ -726,57 +736,136 @@ class _DictionaryViewState extends State<_DictionaryView> {
       final first = built.keys.reduce(math.min);
       best = first == 0 ? 0 : first - 1;
     }
-    if (best != _active && mounted) setState(() => _active = best);
+    final moved = _updateRange(built);
+    if ((best != _active || moved) && mounted) {
+      // Only a rebuild: the list is never moved from here, so a fling goes on.
+      setState(() => _active = best);
+    }
   }
 
-  /// How tall a letter's words are, about, for a jump to a letter that is
-  /// not built yet: the jump lands near it, then the real header is found.
+  /// How tall a letter's words are, about, for a letter that is not drawn as
+  /// rows, and the height of a row that is not read yet: the same number, so
+  /// that a letter changing between the two keeps its height.
   double _rowEstimate(BuildContext context) =>
       88 * MediaQuery.textScalerOf(context).scale(16) / 16;
 
-  double _between(BuildContext context, int from, int to) {
-    final row = _rowEstimate(context);
-    var rows = 0;
-    final lo = math.min(from, to);
-    final hi = math.max(from, to);
-    for (var i = lo; i < hi; i++) {
-      rows += _sections[i].count;
-    }
-    final extent = (hi - lo) * 48.0;
-    final distance = rows * row + extent;
-    return to >= from ? distance : -distance;
+  /// The letters drawn as rows: the first and last whose words overlap the
+  /// screen, a screen above and a screen below (see [_updateRange]). Every
+  /// other letter is one blank block, so that a jump over thousands of words
+  /// lays out only a few hundred rows, never all of those between.
+  int _lo = 0;
+  int _hi = 1;
+
+  bool _drawn(int i) => i >= _lo && i <= _hi;
+
+  bool _syncQueued = false;
+
+  /// After a build that shows the letters, looks again at which of them are
+  /// on the screen: the list can change under the same scroll offset with no
+  /// scroll event (a pill and back, a cleared search, a rotation, another text
+  /// size), and a letter that is on the screen must not be blank. It builds
+  /// again only if the range changed, so it settles.
+  void _queueRangeSync() {
+    if (_syncQueued) return;
+    _syncQueued = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _syncQueued = false;
+      if (!mounted || _jumping) return;
+      if (_updateRange(_builtOffsets())) setState(() {});
+    });
   }
 
-  /// Takes the list to the first word of section [target].
-  Future<void> _jump(int target) async {
-    final run = ++_jumpRun;
-    _jumping = true;
-    setState(() => _active = target);
-    try {
-      for (var i = 0; i < 12; i++) {
-        if (!mounted || run != _jumpRun || !_scroll.hasClients) return;
-        final position = _scroll.position;
-        double clamp(double v) => math.max(
-          position.minScrollExtent,
-          math.min(v, position.maxScrollExtent),
-        );
-        final built = _builtOffsets();
-        if (built.containsKey(target)) {
-          _scroll.jumpTo(clamp(built[target]!));
-          return;
-        }
-        if (built.isEmpty) {
-          _scroll.jumpTo(clamp(_between(context, 0, target)));
-        } else {
-          final near = built.keys.reduce(
-            (a, b) => (a - target).abs() <= (b - target).abs() ? a : b,
-          );
-          _scroll.jumpTo(clamp(built[near]! + _between(context, near, target)));
-        }
-        await WidgetsBinding.instance.endOfFrame;
+  /// The height each letter's words were last seen to have, for the block
+  /// that stands in for them: a letter that is no longer drawn keeps it, so
+  /// that nothing above the screen changes height when it goes.
+  final Map<int, double> _measured = <int, double>{};
+
+  /// Works out which letters overlap the screen, with a screen of room each
+  /// way, from the places of the letters [built]. True when that changed.
+  bool _updateRange(Map<int, double> built) {
+    if (!_scroll.hasClients || built.isEmpty || _sections.isEmpty) return false;
+    final position = _scroll.position;
+    final room = position.viewportDimension;
+    final top = position.pixels - room;
+    final bottom = position.pixels + position.viewportDimension + room;
+    var lo = _sections.length;
+    var hi = -1;
+    for (var i = 0; i < _sections.length; i++) {
+      final start = built[i];
+      if (start == null) continue;
+      final end = built[i + 1] ?? double.infinity;
+      if (end >= top && start <= bottom) {
+        lo = math.min(lo, i);
+        hi = math.max(hi, i);
       }
+    }
+    if (hi < 0) return false;
+    if (lo == _lo && hi == _hi) return false;
+    _lo = lo;
+    _hi = hi;
+    return true;
+  }
+
+  /// The letter the list was last asked to take to.
+  int? _wanted;
+  bool _jumpBusy = false;
+  int _settled = 0;
+  int _steps = 0;
+  int? _lastWanted;
+
+  /// Takes the list to the first word of section [target]. Picks that come
+  /// while a jump runs (a finger dragging along the rail) only change the
+  /// target: one loop, a step a frame, moves the list until its header has
+  /// stayed at the top for two frames (the height of rows above it changes as
+  /// they are read), and it ends, whatever happens, with the flags reset.
+  void _jump(int target) {
+    _wanted = target;
+    _settled = 0;
+    _steps = 0;
+    if (mounted) {
+      setState(() {
+        _active = target;
+        _lo = target;
+        _hi = math.min(target + 1, _sections.length - 1);
+      });
+    }
+    if (_jumpBusy) return;
+    _jumpBusy = true;
+    _jumping = true;
+    _settleStep();
+  }
+
+  void _settleStep() {
+    var again = false;
+    try {
+      if (!mounted || !_scroll.hasClients) return;
+      final want = _wanted!;
+      final at = _builtOffsets()[want];
+      if (at != null) {
+        final position = _scroll.position;
+        final to = math.max(
+          position.minScrollExtent,
+          math.min(at, position.maxScrollExtent),
+        );
+        if (want == _lastWanted && (to - position.pixels).abs() < 1) {
+          _settled++;
+        } else {
+          _settled = 0;
+          _scroll.jumpTo(to);
+        }
+      }
+      _lastWanted = want;
+      if (_updateRange(_builtOffsets())) setState(() {});
+      again = _settled < 2 && ++_steps < 40;
     } finally {
-      if (run == _jumpRun) _jumping = false;
+      if (again) {
+        WidgetsBinding.instance
+          ..addPostFrameCallback((_) => _settleStep())
+          ..scheduleFrame();
+      } else {
+        _jumpBusy = false;
+        _jumping = false;
+      }
     }
   }
 
@@ -795,8 +884,12 @@ class _DictionaryViewState extends State<_DictionaryView> {
     );
   }
 
+  /// The height of a row that is not read yet ([_rowEstimate]).
+  double _rowHeight = 88;
+
   Widget _row(DictionaryPackReader reader, int n) => _WordRow(
     key: ValueKey<int>(n),
+    placeholder: _rowHeight,
     group: () => _group(reader, n),
     levels: _levels,
     standing: _standing,
@@ -841,6 +934,8 @@ class _DictionaryViewState extends State<_DictionaryView> {
       0,
     );
     if (_view.pill != _Pill.all) {
+      _lo = 0;
+      _hi = 1;
       final numbers = _numbersFor(_view.pill) ?? const <int>[];
       if (_levels == null) {
         return const <Widget>[
@@ -864,6 +959,8 @@ class _DictionaryViewState extends State<_DictionaryView> {
       ];
     }
     if (_sections.isEmpty) {
+      _lo = 0;
+      _hi = 1;
       if (manifest.entryCount == 0) return <Widget>[_emptyList(l10n, theme)];
       return <Widget>[
         SliverPadding(
@@ -875,37 +972,58 @@ class _DictionaryViewState extends State<_DictionaryView> {
         ),
       ];
     }
+    _rowHeight = _rowEstimate(context);
+    _queueRangeSync();
     final scaler = MediaQuery.textScalerOf(context);
     final headerExtent =
         (scaler.scale((theme.textTheme.titleMedium?.fontSize ?? 16) * 1.3) + 18)
             .ceilToDouble();
+    final places = _builtOffsets();
+    for (var i = 0; i + 1 < _sections.length; i++) {
+      final start = places[i];
+      final next = places[i + 1];
+      if (_drawn(i) && start != null && next != null) {
+        _measured[i] = math.max(0.0, next - start - headerExtent);
+      }
+    }
     return <Widget>[
-      for (final (i, section) in _sections.indexed) ...<Widget>[
-        // Pinned headers stack at the top; the latest paints over the one
-        // before, so each letter takes the place of the last as it arrives.
-        SliverPersistentHeader(
-          pinned: true,
-          delegate: _LetterHeader(
-            extent: headerExtent,
-            background: scheme.surface,
-            child: KeyedSubtree(
-              key: _headerKeys.putIfAbsent(i, GlobalKey.new),
-              child: _LetterHeaderText(
-                letter: section.letter,
-                words: letterWords(l10n, section.count),
+      for (final (i, section) in _sections.indexed)
+        // One group for a letter: its header pins only while its words are
+        // on screen. Pinned headers of separate slivers stack instead, and
+        // after a few letters they cover the whole list.
+        SliverMainAxisGroup(
+          slivers: <Widget>[
+            SliverPersistentHeader(
+              pinned: true,
+              delegate: _LetterHeader(
+                extent: headerExtent,
+                background: scheme.surface,
+                child: KeyedSubtree(
+                  key: _headerKeys.putIfAbsent(i, GlobalKey.new),
+                  child: _LetterHeaderText(
+                    letter: section.letter,
+                    words: letterWords(l10n, section.count),
+                  ),
+                ),
+                signature: '${section.letter}/${section.count}/$headerExtent',
               ),
             ),
-            signature: '${section.letter}/${section.count}/$headerExtent',
-          ),
+            if (_drawn(i))
+              SliverPadding(
+                padding: padding,
+                sliver: SliverList.builder(
+                  itemCount: section.count,
+                  itemBuilder: (context, k) => _row(reader, section.start + k),
+                ),
+              )
+            else
+              SliverToBoxAdapter(
+                child: SizedBox(
+                  height: _measured[i] ?? section.count * _rowHeight,
+                ),
+              ),
+          ],
         ),
-        SliverPadding(
-          padding: padding,
-          sliver: SliverList.builder(
-            itemCount: section.count,
-            itemBuilder: (context, k) => _row(reader, section.start + k),
-          ),
-        ),
-      ],
     ];
   }
 
@@ -962,6 +1080,11 @@ class _DictionaryViewState extends State<_DictionaryView> {
     final theme = Theme.of(context);
     final service = state.dictionaries;
     final searching = _view.query.trim().isNotEmpty;
+    // A list that is not the lettered one has no letters to draw: start over.
+    if (searching) {
+      _lo = 0;
+      _hi = 1;
+    }
     final listing = service.listingOf(widget.language);
     final updateReady =
         service.stateOf(widget.language) == DictionaryPackState.updateReady;
@@ -1189,12 +1312,15 @@ class _DictionaryViewState extends State<_DictionaryView> {
 class _WordRow extends StatefulWidget {
   const _WordRow({
     super.key,
+    required this.placeholder,
     required this.group,
     required this.levels,
     required this.standing,
     required this.onTap,
   });
 
+  /// The height of the row until its words are read.
+  final double placeholder;
   final Future<List<DictionaryEntry>?> Function() group;
   final Map<int, MasteryLevel>? levels;
   final DictionaryStanding? standing;
@@ -1217,7 +1343,7 @@ class _WordRowState extends State<_WordRow> {
 
   @override
   Widget build(BuildContext context) {
-    if (!_reading) return const SizedBox(height: 72);
+    if (!_reading) return SizedBox(height: widget.placeholder);
     final levels = widget.levels;
     final standing = widget.standing;
     return FutureBuilder<List<DictionaryEntry>?>(
@@ -1226,7 +1352,9 @@ class _WordRowState extends State<_WordRow> {
         final entries = snapshot.data;
         if (entries == null) {
           return SizedBox(
-            height: snapshot.connectionState == ConnectionState.done ? 0 : 72,
+            height: snapshot.connectionState == ConnectionState.done
+                ? 0
+                : widget.placeholder,
           );
         }
         MasteryLevel? level;
