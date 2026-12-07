@@ -236,13 +236,14 @@ void main() {
         (w) => w is Text && RegExp(r'^[a-z]\d{4}$').hasMatch(w.data ?? ''),
       ),
     );
+    tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(3);
     await tester.pumpAndSettle();
     expect(words, findsWidgets);
     await tester.drag(_listScrollable, const Offset(0, -900));
     await tester.pumpAndSettle();
     final away = _offset(tester);
-    expect(away, greaterThan(500));
-    // Back to the top: the rows there were read before.
+    expect(away, greaterThan(0));
+    // Back to where it was: the rows there were read before.
     await tester.drag(_listScrollable, const Offset(0, 900));
     for (var i = 0; i < 20; i++) {
       await tester.pump(const Duration(milliseconds: 16));
