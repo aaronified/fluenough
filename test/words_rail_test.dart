@@ -103,5 +103,53 @@ void main() {
       expect(picked, isNotEmpty);
       expect(picked.last, 3);
     });
+
+    testWidgets('a drag from the edge handle keeps picking letters all the way '
+        'down, through rebuilds', (tester) async {
+      final picked = await pump(tester);
+      final size = tester.view.physicalSize / tester.view.devicePixelRatio;
+      final gesture = await tester.startGesture(
+        Offset(size.width - 20, size.height / 2),
+      );
+      await tester.pump();
+      for (var i = 0; i < 12; i++) {
+        await gesture.moveBy(const Offset(0, 40));
+        await tester.pump(const Duration(milliseconds: 16));
+        // A rebuild of the rail's parent in the middle of the drag.
+        tester.element(find.byType(AlphabetRail)).markNeedsBuild();
+      }
+      expect(picked.last, 3);
+      for (var i = 0; i < 24; i++) {
+        await gesture.moveBy(const Offset(0, -40));
+        await tester.pump(const Duration(milliseconds: 16));
+      }
+      // Down to the last letter and all the way up to the first: the
+      // detector under the finger lived through every rebuild.
+      expect(picked.toSet(), containsAll(<int>[0, 3]));
+      await gesture.up();
+      await tester.pumpAndSettle();
+    });
+
+    testWidgets('a drag on the awake rail itself keeps picking letters', (
+      tester,
+    ) async {
+      final picked = await pump(tester);
+      final size = tester.view.physicalSize / tester.view.devicePixelRatio;
+      // Wake it with a touch on the edge, then lift.
+      final wake = await tester.startGesture(
+        Offset(size.width - 20, size.height / 2),
+      );
+      await wake.up();
+      await tester.pump();
+      picked.clear();
+      final gesture = await tester.startGesture(Offset(size.width - 17, 40));
+      for (var i = 0; i < 14; i++) {
+        await gesture.moveBy(const Offset(0, 40));
+        await tester.pump(const Duration(milliseconds: 16));
+      }
+      expect(picked.toSet().length, greaterThanOrEqualTo(3));
+      await gesture.up();
+      await tester.pumpAndSettle();
+    });
   });
 }
