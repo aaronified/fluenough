@@ -257,4 +257,27 @@ void main() {
       expect(words, findsWidgets, reason: 'blank frame $i going forth');
     }
   });
+
+  testWidgets('a rail jump to a late letter before any row loaded does not '
+      'move the list when rows fill in', (tester) async {
+    await _open(tester, _letters);
+    tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(20);
+    await tester.pumpAndSettle();
+    final header = find.descendant(
+      of: _onWords(find.byType(CustomScrollView)),
+      matching: find.text('U'),
+    );
+    expect(header, findsWidgets);
+    final before = tester.getTopLeft(header.first).dy;
+    final offset = _offset(tester);
+    for (var i = 0; i < 6; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 30)),
+      );
+      await tester.pump(const Duration(milliseconds: 50));
+    }
+    await tester.pumpAndSettle();
+    expect(_offset(tester), closeTo(offset, 2));
+    expect(tester.getTopLeft(header.first).dy, closeTo(before, 2));
+  });
 }

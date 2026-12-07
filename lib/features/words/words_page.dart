@@ -912,17 +912,19 @@ class _DictionaryViewState extends State<_DictionaryView> {
       ? (hit: true, entries: _resolved[n])
       : (hit: false, entries: null);
 
-  /// Whether a loaded row's height has been taken as the height of a row not
-  /// read yet.
-  bool _learned = false;
+  /// The height of a loaded row of one meaning, taken once, and the text
+  /// scale (as the estimate) it was taken at. Only the placeholder of a row
+  /// uses it.
+  double? _learnedHeight;
+  double _learnedScale = 0;
 
   /// A row of one meaning that has been drawn is [height] tall: that is what
   /// a row not read yet is made to be from now on, so that a row filling in
   /// changes nothing. Taken once; nothing is rebuilt for it.
   void _learnRowHeight(double height) {
-    if (_learned || height < 40) return;
-    _learned = true;
-    _rowHeight = height;
+    if (_learnedHeight != null || height < 40) return;
+    _learnedHeight = height;
+    _learnedScale = _rowHeight;
   }
 
   /// The height of a row that is not read yet ([_rowEstimate]).
@@ -930,7 +932,12 @@ class _DictionaryViewState extends State<_DictionaryView> {
 
   Widget _row(DictionaryPackReader reader, int n) => _WordRow(
     key: ValueKey<int>(n),
-    placeholder: _rowHeight,
+    // Only a row's own placeholder takes the learned height; the blank
+    // blocks of letters (and so the list's extent) keep the estimate, so
+    // that nothing above the viewport changes size.
+    placeholder: _learnedHeight != null && _learnedScale == _rowHeight
+        ? _learnedHeight!
+        : _rowHeight,
     group: () => _group(reader, n),
     peek: () => _peek(n),
     onHeight: _learnRowHeight,
@@ -1015,7 +1022,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
         ),
       ];
     }
-    if (!_learned) _rowHeight = _rowEstimate(context);
+    _rowHeight = _rowEstimate(context);
     _queueRangeSync();
     final scaler = MediaQuery.textScalerOf(context);
     final headerExtent =
