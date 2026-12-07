@@ -1383,6 +1383,7 @@ class _WordRow extends StatefulWidget {
 
 class _WordRowState extends State<_WordRow> {
   bool _reading = false;
+  bool _reported = false;
 
   @override
   void initState() {
@@ -1408,10 +1409,12 @@ class _WordRowState extends State<_WordRow> {
         level = at;
       }
     }
-    if (entries.length == 1) {
+    if (entries.length == 1 && !_reported) {
+      _reported = true;
       WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted) return;
         final box = context.findRenderObject();
-        if (mounted && box is RenderBox && box.hasSize) {
+        if (box is RenderBox && box.hasSize) {
           widget.onHeight(box.size.height);
         }
       });
