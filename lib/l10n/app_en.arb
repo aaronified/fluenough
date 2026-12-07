@@ -19363,9 +19363,9 @@
       "total": {"type": "int", "example": "27"}
     }
   },
-  "wordsLetterWords": "{count, plural, =1{1 entry} other{{formatted} entries}}",
+  "wordsLetterWords": "{count, plural, =1{1 word} other{{formatted} words}}",
   "@wordsLetterWords": {
-    "description": "Sticky letter header on the Words tab: how many dictionary entries start with the letter.",
+    "description": "Sticky letter header on the Words tab: how many words (one card each, however many parts of speech) start with the letter.",
     "placeholders": {
       "count": {"type": "int", "example": "5"},
       "formatted": {"type": "String", "example": "1,205"}
