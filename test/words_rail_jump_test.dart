@@ -337,6 +337,11 @@ void main() {
   testWidgets('a letter header counts words, one per headword, not entries, '
       'and every card is drawn, jumps and scrolls', (tester) async {
     await _open(tester, _dupes);
+    tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(0);
+    await tester.pumpAndSettle();
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    );
     await tester.pumpAndSettle();
     final counts = find.descendant(
       of: _onWords(find.byType(CustomScrollView)),
