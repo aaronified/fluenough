@@ -20,8 +20,9 @@ Future<List<DictionaryEntry>?> headwordGroup(
   if (first == null) return null;
   if (n > 0) {
     final before = await load(n - 1);
-    if (before != null && sharesCard(before.headword, first.headword))
+    if (before != null && sharesCard(before.headword, first.headword)) {
       return null;
+    }
   }
   final group = <DictionaryEntry>[first];
   for (var k = n + 1; k < entryCount; k++) {
