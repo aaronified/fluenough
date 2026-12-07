@@ -178,9 +178,14 @@ class _AlphabetRailState extends State<AlphabetRail> {
             child: Stack(
               alignment: AlignmentDirectional.centerEnd,
               children: <Widget>[
-                // The bubble, left of the rail, at the finger.
+                // The bubble, left of the rail, at the finger. Every child
+                // is keyed: the bubble comes and goes as the finger touches,
+                // and without keys the children after it would be matched to
+                // the wrong elements, and the detector holding the finger
+                // would be torn down the moment the bubble appeared.
                 if (_dragging)
                   PositionedDirectional(
+                    key: const ValueKey<String>('rail-bubble'),
                     end: AlphabetRail.width + 12,
                     top: math.max(0.0, math.min(_fingerY - 32, height - 64)),
                     child: ExcludeSemantics(
@@ -207,9 +212,10 @@ class _AlphabetRailState extends State<AlphabetRail> {
                 // tree while the rail shows, under it, so that a drag that
                 // began on it goes on.
                 PositionedDirectional(
+                  key: const ValueKey<String>('rail-handle'),
                   end: 0,
                   top: math.max(0.0, (height - 64) / 2),
-                  width: 36,
+                  width: AlphabetRail.width,
                   height: 64,
                   child: GestureDetector(
                     behavior: HitTestBehavior.translucent,
@@ -241,6 +247,7 @@ class _AlphabetRailState extends State<AlphabetRail> {
                 ),
                 // The rail itself: the full height, 48 px wide.
                 PositionedDirectional(
+                  key: const ValueKey<String>('rail-column'),
                   end: 0,
                   top: 0,
                   bottom: 0,

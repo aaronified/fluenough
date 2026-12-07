@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **The letter strip in Words can be dragged again.** Put a finger on the strip at the edge of the list and slide it: the list now follows letter by letter for as long as you hold on.
+
 ## [0.15.3] - 2026-12-07
 
 - **Smoother Words tab.** Scrolling a big dictionary, such as Hindustani, no longer stutters: words you have already passed come back at once, and the rows stop changing height as they fill in.

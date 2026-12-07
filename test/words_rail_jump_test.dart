@@ -280,4 +280,56 @@ void main() {
     expect(_offset(tester), closeTo(offset, 2));
     expect(tester.getTopLeft(header.first).dy, closeTo(before, 2));
   });
+
+  for (final folder in <String>[_big, _letters]) {
+    testWidgets('a finger dragged down the rail from the edge handle takes '
+        'the list along letter by letter ($folder)', (tester) async {
+      await _open(tester, folder);
+      final box = tester.getRect(find.byType(AlphabetRail));
+      final finger = await tester.startGesture(
+        Offset(box.right - 20, box.center.dy),
+      );
+      await tester.pump();
+      var last = _offset(tester);
+      var moved = 0;
+      for (var i = 0; i < 16; i++) {
+        await finger.moveBy(const Offset(0, 24));
+        await tester.pump(const Duration(milliseconds: 16));
+        expect(_bubble, findsOneWidget, reason: 'drag lost at step $i');
+        if (_offset(tester) != last) moved++;
+        last = _offset(tester);
+      }
+      expect(moved, greaterThan(4));
+      final bottom = last;
+      // And back up: the list follows the other way, the same gesture.
+      for (var i = 0; i < 16; i++) {
+        await finger.moveBy(const Offset(0, -24));
+        await tester.pump(const Duration(milliseconds: 16));
+        expect(_bubble, findsOneWidget, reason: 'drag lost going up at $i');
+      }
+      expect(_offset(tester), lessThan(bottom));
+      await finger.up();
+      await tester.pumpAndSettle();
+      expect(_bubble, findsNothing);
+    });
+  }
+
+  testWidgets('a drag on the awake rail beats the list under it', (
+    tester,
+  ) async {
+    await _open(tester, _letters);
+    await tester.fling(_listScrollable, const Offset(0, -200), 600);
+    await tester.pump(const Duration(milliseconds: 100));
+    final box = tester.getRect(find.byType(AlphabetRail));
+    final finger = await tester.startGesture(Offset(box.right - 17, 150));
+    var seen = 0;
+    for (var i = 0; i < 20; i++) {
+      await finger.moveBy(const Offset(0, 20));
+      await tester.pump(const Duration(milliseconds: 16));
+      if (_bubble.evaluate().isNotEmpty) seen++;
+    }
+    expect(seen, greaterThan(15));
+    await finger.up();
+    await tester.pumpAndSettle();
+  });
 }
