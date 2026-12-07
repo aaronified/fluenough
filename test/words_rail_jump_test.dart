@@ -226,4 +226,34 @@ void main() {
       expect(seen, greaterThan(3));
     },
   );
+
+  testWidgets('scrolling away and back draws the rows already read at once, '
+      'with no blank frames', (tester) async {
+    await _open(tester, _letters);
+    final words = find.descendant(
+      of: _onWords(find.byType(CustomScrollView)),
+      matching: find.byWidgetPredicate(
+        (w) => w is Text && RegExp(r'^[a-z]\d{4}$').hasMatch(w.data ?? ''),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(words, findsWidgets);
+    await tester.drag(_listScrollable, const Offset(0, -900));
+    await tester.pumpAndSettle();
+    final away = _offset(tester);
+    expect(away, greaterThan(500));
+    // Back to the top: the rows there were read before.
+    await tester.drag(_listScrollable, const Offset(0, 900));
+    for (var i = 0; i < 20; i++) {
+      await tester.pump(const Duration(milliseconds: 16));
+      expect(words, findsWidgets, reason: 'blank frame $i going back');
+    }
+    await tester.pumpAndSettle();
+    // And forth again to the same place: the same rows, at once.
+    await tester.drag(_listScrollable, const Offset(0, -900));
+    for (var i = 0; i < 20; i++) {
+      await tester.pump(const Duration(milliseconds: 16));
+      expect(words, findsWidgets, reason: 'blank frame $i going forth');
+    }
+  });
 }

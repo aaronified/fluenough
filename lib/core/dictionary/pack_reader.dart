@@ -11,6 +11,18 @@ import 'pack_manifest.dart';
 /// (`manifest.json`, `e0000.jsonl.gz`); null when it is not there.
 typedef PackFileRead = Future<Uint8List?> Function(String file);
 
+/// Unzips and splits one shard into its lines. Pure, so that a screen can run
+/// it on an isolate ([ShardDecoder]) and the UI thread never pays for it.
+List<String> decodeShardLines(Uint8List bytes) {
+  final lines = utf8.decode(gzip.decode(bytes)).split('\n');
+  if (lines.isNotEmpty && lines.last.isEmpty) lines.removeLast();
+  return lines;
+}
+
+/// Turns the bytes of a gzip shard into its lines, somewhere: in place (the
+/// default, [decodeShardLines]) or on an isolate.
+typedef ShardDecoder = Future<List<String>> Function(Uint8List bytes);
+
 /// How a search result was found, best first.
 enum DictionaryMatch {
   /// The query is the headword (or its other script, or its reading).
@@ -44,7 +56,12 @@ class DictionaryHit {
 /// the one shard; an entry is read from its own shard. Pure Dart, written
 /// against the format page and `tools/dictionary_pack.py`, not the builder.
 class DictionaryPackReader {
-  DictionaryPackReader._(this.manifest, this._read, this._cacheShards);
+  DictionaryPackReader._(
+    this.manifest,
+    this._read,
+    this._cacheShards,
+    this._decoder,
+  );
 
   /// Reads the manifest and returns a reader over the pack [read] gives.
   /// Throws a [DictionaryFormatException] when the manifest is missing,
@@ -52,6 +69,7 @@ class DictionaryPackReader {
   static Future<DictionaryPackReader> open(
     PackFileRead read, {
     int cacheShards = 12,
+    ShardDecoder? decoder,
   }) async {
     final bytes = await read('manifest.json');
     if (bytes == null) {
@@ -67,6 +85,7 @@ class DictionaryPackReader {
       PackManifest.parse(text),
       read,
       cacheShards < 1 ? 1 : cacheShards,
+      decoder,
     );
   }
 
@@ -78,6 +97,7 @@ class DictionaryPackReader {
   final Map<String, Future<List<String>>> _cache =
       <String, Future<List<String>>>{};
   final int _cacheShards;
+  final ShardDecoder? _decoder;
 
   /// [text] as the pack's keys are folded.
   String fold(String text) => foldKey(
@@ -378,13 +398,11 @@ class DictionaryPackReader {
   Future<List<String>> _decode(String file) async {
     final bytes = await _read(file);
     if (bytes == null) throw DictionaryFormatException('$file is missing');
-    final List<String> lines;
     try {
-      lines = utf8.decode(gzip.decode(bytes)).split('\n');
+      final decoder = _decoder;
+      return decoder == null ? decodeShardLines(bytes) : await decoder(bytes);
     } on Object {
       throw DictionaryFormatException('$file cannot be read');
     }
-    if (lines.isNotEmpty && lines.last.isEmpty) lines.removeLast();
-    return lines;
   }
 }

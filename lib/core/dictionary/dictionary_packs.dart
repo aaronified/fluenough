@@ -95,6 +95,7 @@ class DictionaryPacks {
     required this.store,
     required this.appVersion,
     Future<String> Function(List<int> bytes)? hash,
+    this.shardDecoder,
   }) : _hash = hash ?? ((bytes) async => sha256Hex(bytes));
 
   /// Where the index is, under the branch the decks come from.
@@ -107,6 +108,10 @@ class DictionaryPacks {
   final String appVersion;
 
   final Future<String> Function(List<int> bytes) _hash;
+
+  /// Where a shard is unzipped and split: null in place, or an isolate, so
+  /// that scrolling the Words tab never waits for it.
+  final ShardDecoder? shardDecoder;
 
   /// Downloads and reads the index of dictionaries on offer. With [fresh] a
   /// cache between GitHub and the phone is bypassed, for a check the learner
@@ -207,6 +212,7 @@ class DictionaryPacks {
     if (pack == null) return null;
     return DictionaryPackReader.open(
       (file) => store.read(language, pack.version, file),
+      decoder: shardDecoder,
     );
   }
 

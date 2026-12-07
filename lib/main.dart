@@ -16,6 +16,7 @@ import 'app/catalog_set.dart';
 import 'app/deck_catalog.dart';
 import 'app/blob_dictionary_store.dart';
 import 'app/deck_downloads.dart';
+import 'app/dictionary_decode.dart';
 import 'app/dictionary_service.dart';
 import 'app/downloaded_decks.dart';
 import 'app/file_blob_store.dart';
@@ -144,6 +145,7 @@ Future<void> main() async {
       ),
       appVersion: AppInfo.version,
       hash: (bytes) => sha256InIsolate(bytes, onFallback: log.warning),
+      shardDecoder: (bytes) => shardInIsolate(bytes, onFallback: log.warning),
     ),
     log: log.warning,
   );
