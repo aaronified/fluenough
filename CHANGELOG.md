@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.2] - 2026-12-07
+
 - **Words tab keeps working after you use the letter strip.** Dragging the strip to a far letter in a big dictionary, such as Hindustani, now takes you there and the list still scrolls and opens words afterwards.
 
 ## [0.15.1] - 2026-12-06
