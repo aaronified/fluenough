@@ -10,6 +10,7 @@ import 'package:fluenough/core/dictionary/dictionary_entry.dart';
 import 'package:fluenough/core/dictionary/dictionary_key.dart';
 import 'package:fluenough/core/dictionary/dictionary_standing.dart';
 import 'package:fluenough/core/dictionary/pack_reader.dart';
+import 'package:fluenough/core/dictionary/rail_letters.dart';
 import 'package:fluenough/core/models/card.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/progress/recent_answers.dart';
@@ -33,6 +34,24 @@ Future<List<String>> _ids(
 ];
 
 void main() {
+  group('words per letter', () {
+    test('an entry that shares its headword with the one before joins its '
+        'card, and a letter counts cards', () async {
+      final reader = await DictionaryPackReader.open((file) async {
+        final f = File('test/fixtures/dictionary_dupes/es/$file');
+        return f.existsSync() ? f.readAsBytesSync() : null;
+      });
+      final starts = await reader.cardStarts();
+      expect(starts, hasLength(25));
+      expect(starts.fold<int>(0, (a, b) => a + b), 17);
+      // a0000 is two entries (0, 1): the second joins the first.
+      expect(starts.sublist(0, 3), <int>[1, 0, 1]);
+      final sections = railSections(reader.manifest, railSets['es']);
+      expect(<int>[for (final s in sections) s.count], <int>[3, 3, 7, 1, 9, 2]);
+      expect(sectionWords(sections, starts), <int>[2, 3, 4, 1, 5, 2]);
+    });
+  });
+
   group('reading shards', () {
     test(
       'a supplied decoder reads the shards, and gives the same words',

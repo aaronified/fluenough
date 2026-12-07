@@ -137,3 +137,17 @@ List<RailSection> railSections(PackManifest manifest, RailSet? given) {
       ),
   ];
 }
+
+/// How many cards (distinct headwords, as the list draws them) each of
+/// [sections] holds, from [starts] ([DictionaryPackReader.cardStarts]).
+List<int> sectionWords(List<RailSection> sections, List<int> starts) => <int>[
+  for (final s in sections) _sum(starts, s.start, s.start + s.count),
+];
+
+int _sum(List<int> starts, int from, int to) {
+  var total = 0;
+  for (var i = from; i < to && i < starts.length; i++) {
+    total += starts[i];
+  }
+  return total;
+}

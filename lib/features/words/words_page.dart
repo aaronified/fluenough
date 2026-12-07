@@ -392,8 +392,33 @@ class _DictionaryViewState extends State<_DictionaryView> {
           : railSections(reader.manifest, railSets[widget.language]);
       _opened = true;
     });
+    if (reader != null) unawaited(_countWords(reader, widget.language));
     if (reader != null && _view.query.trim().isNotEmpty) {
       unawaited(_search(_view.query));
+    }
+  }
+
+  /// How many words (cards) each letter holds, once counted; null until then
+  /// (the header shows no count rather than a count of entries that the list
+  /// does not draw as such), and their total.
+  List<int>? _words;
+  int? _totalWords;
+
+  Future<void> _countWords(DictionaryPackReader reader, String language) async {
+    final state = AppScope.read(context);
+    try {
+      final starts = await reader.cardStarts(
+        yieldNow: () => Future<void>.delayed(Duration.zero),
+      );
+      if (!mounted || !identical(reader, _reader)) return;
+      final words = sectionWords(_sections, starts);
+      setState(() {
+        _words = words;
+        _totalWords = starts.fold<int>(0, (a, b) => a + b);
+      });
+    } on Object catch (e) {
+      // The headers stay without a count; the list itself is unaffected.
+      state.log.warning('Dictionary $language: cannot count words: $e');
     }
   }
 
@@ -561,7 +586,9 @@ class _DictionaryViewState extends State<_DictionaryView> {
 
   int _count(_Pill pill, DictionaryPackReader reader) {
     final levels = _levels;
-    if (pill == _Pill.all) return reader.manifest.entryCount;
+    if (pill == _Pill.all) {
+      return _totalWords ?? reader.manifest.entryCount;
+    }
     if (levels == null) return 0;
     if (!identical(levels, _countsOf)) {
       _counts.clear();
@@ -1052,10 +1079,12 @@ class _DictionaryViewState extends State<_DictionaryView> {
                   key: _headerKeys.putIfAbsent(i, GlobalKey.new),
                   child: _LetterHeaderText(
                     letter: section.letter,
-                    words: letterWords(l10n, section.count),
+                    words: _words == null ? '' : letterWords(l10n, _words![i]),
                   ),
                 ),
-                signature: '${section.letter}/${section.count}/$headerExtent',
+                signature:
+                    '${section.letter}/${section.count}/${_words?[i]}/'
+                    '$headerExtent',
               ),
             ),
             if (_drawn(i))
@@ -1192,7 +1221,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
                           glyph: info == null ? '' : languageGlyph(info, state),
                           language: info,
                           languageName: widget.languageName,
-                          headwords: manifest.entryCount,
+                          headwords: _totalWords ?? manifest.entryCount,
                           standing: _standingCounts(),
                           sources: manifest.sources,
                           onInfo: _showInfo,

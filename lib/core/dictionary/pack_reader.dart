@@ -5,6 +5,7 @@ import 'dart:typed_data';
 import '../review/fix_text.dart' show nfc;
 import 'dictionary_entry.dart';
 import 'dictionary_key.dart';
+import 'headword_group.dart' show sharesCard;
 import 'pack_manifest.dart';
 
 /// Reads one file of an installed pack by its name in the pack folder
@@ -164,6 +165,42 @@ class DictionaryPackReader {
     return <DictionaryEntry>[
       for (var n = start < 0 ? 0 : start; n < end; n++) await entry(n),
     ];
+  }
+
+  /// For each entry, 1 when it opens a card of the list (the first entry of
+  /// its headword, [sharesCard]) and 0 when it joins the one before. Reads
+  /// every entry shard once, one after the other and not into the shard
+  /// cache (the shards near the screen stay in it), and takes only each
+  /// line's headword. [yieldNow] is awaited now and then, to hand the thread
+  /// back. A shard that cannot be read throws.
+  Future<Uint8List> cardStarts({Future<void> Function()? yieldNow}) async {
+    final starts = Uint8List(manifest.entryCount);
+    String? before;
+    for (final shard in manifest.entries) {
+      final lines = await _decode(shard.file);
+      for (var i = 0; i < shard.count && i < lines.length; i++) {
+        if (i % 1000 == 999 && yieldNow != null) await yieldNow();
+        final headword = _headwordOf(lines[i]);
+        final n = shard.start + i;
+        if (n >= starts.length) break;
+        if (before == null || !sharesCard(before, headword)) starts[n] = 1;
+        before = headword;
+      }
+    }
+    return starts;
+  }
+
+  static final RegExp _firstField = RegExp(r'^\{"h":("(?:[^"\\]|\\.)*")');
+
+  /// The headword of a shard line: read from the start of the line when it
+  /// opens with it (the pack builder writes it first), else the whole line is
+  /// parsed.
+  static String _headwordOf(String line) {
+    final quick = _firstField.firstMatch(line)?.group(1);
+    final Object? value = quick != null
+        ? jsonDecode(quick)
+        : (jsonDecode(line) as Map<String, Object?>)['h'];
+    return value is String ? value : '';
   }
 
   // --- lookups ---

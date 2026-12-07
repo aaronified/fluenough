@@ -21,6 +21,7 @@ import 'support/harness.dart';
 
 const String _big = 'test/fixtures/dictionary_big';
 const String _letters = 'test/fixtures/dictionary_letters';
+const String _dupes = 'test/fixtures/dictionary_dupes';
 
 class _BigFetcher implements DeckFetcher {
   const _BigFetcher([this.folder = _big]);
@@ -331,5 +332,63 @@ void main() {
     expect(seen, greaterThan(15));
     await finger.up();
     await tester.pumpAndSettle();
+  });
+
+  testWidgets('a letter header counts words, one per headword, not entries, '
+      'and every card is drawn, jumps and scrolls', (tester) async {
+    await _open(tester, _dupes);
+    await tester.pumpAndSettle();
+    final counts = find.descendant(
+      of: _onWords(find.byType(CustomScrollView)),
+      matching: find.byWidgetPredicate(
+        (w) => w is Text && RegExp(r'^\d+ words?$').hasMatch(w.data ?? ''),
+      ),
+    );
+    final shown = <String>[
+      for (final t in tester.widgetList<Text>(counts)) t.data!,
+    ];
+    // A: a0000 (noun, verb) and a0001 are 2 words in 3 entries.
+    expect(shown, contains('2 words'));
+    expect(shown, isNot(contains('7 words')));
+    final cards = find.descendant(
+      of: _onWords(find.byType(CustomScrollView)),
+      matching: find.text('a0000'),
+    );
+    expect(cards, findsWidgets);
+    expect(
+      find.descendant(
+        of: _onWords(find.byType(CustomScrollView)),
+        matching: find.text('a0001'),
+      ),
+      findsWidgets,
+    );
+    final rail = tester.widget<AlphabetRail>(find.byType(AlphabetRail));
+    expect(rail.sections, hasLength(6));
+    // The totals: 25 entries, 17 words.
+    expect(find.textContaining('17'), findsWidgets);
+    for (final pick in <int>[5, 2, 4, 0]) {
+      tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(pick);
+      await tester.pumpAndSettle();
+      final letter = 'abcdef'[pick];
+      if (pick == 2) {
+        // C: 4 words in 7 entries.
+        final now = <String>[
+          for (final t in tester.widgetList<Text>(counts)) t.data!,
+        ];
+        expect(now, contains('4 words'));
+        expect(now, isNot(contains('7 words')));
+      }
+      expect(
+        find.descendant(
+          of: _onWords(find.byType(CustomScrollView)),
+          matching: find.byWidgetPredicate(
+            (w) =>
+                w is Text && RegExp('^${letter}0000\$').hasMatch(w.data ?? ''),
+          ),
+        ),
+        findsWidgets,
+        reason: 'letter $letter drawn after a jump',
+      );
+    }
   });
 }
