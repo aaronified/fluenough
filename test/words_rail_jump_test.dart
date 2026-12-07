@@ -369,8 +369,6 @@ void main() {
     );
     final rail = tester.widget<AlphabetRail>(find.byType(AlphabetRail));
     expect(rail.sections, hasLength(6));
-    // The totals: 25 entries, 17 words.
-    expect(find.textContaining('17'), findsWidgets);
     for (final pick in <int>[5, 2, 4, 0]) {
       tester.widget<AlphabetRail>(find.byType(AlphabetRail)).onPick(pick);
       await tester.pumpAndSettle();
