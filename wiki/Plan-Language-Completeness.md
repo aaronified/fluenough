@@ -173,7 +173,7 @@ Owner (2026-11-13): "Deck work issues to be updated with the full deck format as
 | Tulu | tcy | #1181 | third list and others (first words only) | no ranked priority | A1 thin, sourced-only: path, first words, phrasebook, 9 small word units (92 cards) from Wiktionary (PR #2006); see [Deck-Work-Queue-TCY](Deck-Work-Queue-TCY.md) |
 | Rajasthani | raj | #1182 | third list and others (first words only) | no ranked priority | A1 thin: phrasebook, first words and ten Wiktionary (Marwari) word units, PR #2007; see [Deck-Work-Queue-RAJ](Deck-Work-Queue-RAJ.md) |
 | Magahi | mag | #1183 | third list and others (first words only) | no ranked priority | A1 thin wave 1: 9 Wiktionary cards in 3 units (PR #2008); only 20 Devanagari lemmas exist ([Deck-Work-Queue-MAG](Deck-Work-Queue-MAG.md)) |
-| Chhattisgarhi | hne | #1184 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
+| Chhattisgarhi | hne | #1184 | third list and others (first words only) | no ranked priority | A1 thin wave 1 (2026-12-08, a language session; decks-live #2010, [Deck-Work-Queue-HNE](Deck-Work-Queue-HNE.md)): phrasebook, first words and 5 Wiktionary word units (13 cards, all the A1-usable entries of the 16 in Category:Chhattisgarhi lemmas); no engine, no examples, IPA on 4 cards only |
 | Awadhi | awa | #1185 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
 | Haryanvi | bgc | #1186 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
 | Kumaoni | kfy | #1187 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |

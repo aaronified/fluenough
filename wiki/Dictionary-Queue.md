@@ -80,7 +80,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Bhojpuri (`bho`) | Bhojpuri | no page (404) | devanagari | probe: no extract | no kaikki extract; 433 members of Category:Bhojpuri lemmas on en.wiktionary (about 300 in Devanagari, the rest Kaithi); no pack: the repo has no importer for raw Wiktionary wikitext, and the entries carry no readings or examples |
 | Tulu (`tcy`) | Tulu | no page (404) | kannada | probe: no extract | no kaikki extract; 383 lemmas on en.wiktionary (276 Kannada-script); no pack: the repo has no importer for raw Wiktionary wikitext (2026-12-08) |
 | Rajasthani (`raj`) | Rajasthani | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
-| Chhattisgarhi (`hne`) | Chhattisgarhi | no page (404) | devanagari | probe: no extract | no kaikki extract; 16 (count as probed) |
+| Chhattisgarhi (`hne`) | Chhattisgarhi | no page (404) | devanagari | probe: no extract | no kaikki extract; 16 members of Category:Chhattisgarhi lemmas on en.wiktionary (checked 2026-12-08, all read); no pack: too few entries and no raw-wikitext importer; the 13 usable words went into decks (see [Deck-Work-Queue-HNE](Deck-Work-Queue-HNE.md)) |
 | Awadhi (`awa`) | Awadhi | no page (404) | devanagari | probe: no extract | no kaikki extract; 94 (count as probed) |
 | Haryanvi (`bgc`) | Haryanvi | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
 | Kumaoni (`kfy`) | Kumaoni | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
