@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook (19 phrases, most doubtful) and the first words. Every
+# Unit 1 is written: the phrasebook (19 phrases, most doubtful) and the first words; ten small word units that
+# Wiktionary's Marwari entries could fill are written too. Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -26,7 +27,7 @@ schema: 1
 kind: "path"
 id: "raj-path"
 language: "raj"
-description: "Rajasthani: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Rajasthani: the planned path to B1. Written so far: the phrasebook, the first words and ten small word units from Wiktionary's Marwari entries."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -47,7 +48,8 @@ units:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Rajasthani on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Rajasthani on the theme pronouns and people words" } }
-  - planned: { id: "raj-family", theme: "family", words: 27 }
+  - decks: ["raj-family", "*"]
+    words: 7
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Rajasthani on the theme family" } }
     reading_passages:
@@ -77,7 +79,8 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Rajasthani on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Rajasthani on the theme talking about yourself" } }
-  - planned: { id: "raj-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["raj-everyday-verbs", "*"]
+    words: 10
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Rajasthani on the theme everyday verbs" } }
     reading_passages:
@@ -97,12 +100,14 @@ units:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Rajasthani showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Rajasthani showing be verb" } }
-  - planned: { id: "raj-describing", theme: "describing", words: 43 }
+  - decks: ["raj-describing", "*"]
+    words: 5
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Rajasthani on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Rajasthani on the theme describing things and feelings" } }
-  - planned: { id: "raj-time", theme: "time", words: 19 }
+  - decks: ["raj-time", "*"]
+    words: 4
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Rajasthani on the theme time" } }
     reading_passages:
@@ -132,7 +137,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Rajasthani on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Rajasthani on the theme tens and big numbers" } }
-  - planned: { id: "raj-food", theme: "food", words: 69 }
+  - decks: ["raj-food", "*"]
+    words: 12
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Rajasthani on the theme food" } }
     reading_passages:
@@ -167,17 +173,20 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Rajasthani on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Rajasthani on the theme transport" } }
-  - planned: { id: "raj-body", theme: "body", words: 30 }
+  - decks: ["raj-body", "*"]
+    words: 10
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Rajasthani on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Rajasthani on the theme body" } }
-  - planned: { id: "raj-places", theme: "places", words: 46 }
+  - decks: ["raj-places", "*"]
+    words: 7
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Rajasthani on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Rajasthani on the theme places" } }
-  - planned: { id: "raj-things", theme: "things", words: 42 }
+  - decks: ["raj-things", "*"]
+    words: 14
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Rajasthani on the theme things" } }
     reading_passages:
@@ -197,7 +206,8 @@ units:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Rajasthani on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Rajasthani on the theme clothes" } }
-  - planned: { id: "raj-animals", theme: "animals", words: 32 }
+  - decks: ["raj-animals", "*"]
+    words: 9
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Rajasthani on the theme animals" } }
     reading_passages:
@@ -303,7 +313,8 @@ units:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Rajasthani on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Rajasthani on the theme journey" } }
-  - planned: { id: "raj-nature", theme: "nature", words: 56 }
+  - decks: ["raj-nature", "*"]
+    words: 10
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Rajasthani on the theme nature" } }
     reading_passages:
