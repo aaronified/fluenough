@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook (19 phrases, most doubtful) and the first words. Every
+# Unit 1 is written: the phrasebook (19 phrases, most doubtful) and the first words; five small word units that
+# Wiktionary's Chhattisgarhi entries could fill are written too. Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -26,7 +27,7 @@ schema: 1
 kind: "path"
 id: "hne-path"
 language: "hne"
-description: "Chhattisgarhi: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Chhattisgarhi: the planned path to B1. Written so far: the phrasebook, the first words and five small word units from Wiktionary's Chhattisgarhi entries."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -77,12 +78,14 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Chhattisgarhi on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Chhattisgarhi on the theme talking about yourself" } }
-  - planned: { id: "hne-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["hne-everyday-verbs", "*"]
+    words: 3
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Chhattisgarhi on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Chhattisgarhi on the theme everyday verbs" } }
-  - planned: { id: "hne-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["hne-adverbs", "*"]
+    words: 2
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Chhattisgarhi on the theme adverbs" } }
     reading_passages:
@@ -127,7 +130,8 @@ units:
       - { id: "work-heard", text: { "en": "A short spoken passage in Chhattisgarhi on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Chhattisgarhi on the theme work" } }
-  - planned: { id: "hne-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["hne-numbers-big", "*"]
+    words: 1
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Chhattisgarhi on the theme tens and big numbers" } }
     reading_passages:
@@ -172,12 +176,14 @@ units:
       - { id: "body-heard", text: { "en": "A short spoken passage in Chhattisgarhi on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Chhattisgarhi on the theme body" } }
-  - planned: { id: "hne-places", theme: "places", words: 46 }
+  - decks: ["hne-places", "*"]
+    words: 3
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Chhattisgarhi on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Chhattisgarhi on the theme places" } }
-  - planned: { id: "hne-things", theme: "things", words: 42 }
+  - decks: ["hne-things", "*"]
+    words: 4
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Chhattisgarhi on the theme things" } }
     reading_passages:
