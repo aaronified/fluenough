@@ -171,7 +171,7 @@ Owner (2026-11-13): "Deck work issues to be updated with the full deck format as
 | Telugu | te | #419 | first list (to B1) | deck priority 1 of the first list, culture priority 4 of 8 | path of 121 units, 120 built; 154 core files (closest to complete, not complete) |
 | Bhojpuri | bho | #1180 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
 | Tulu | tcy | #1181 | third list and others (first words only) | no ranked priority | A1 thin, sourced-only: path, first words, phrasebook, 9 small word units (92 cards) from Wiktionary (PR #2006); see [Deck-Work-Queue-TCY](Deck-Work-Queue-TCY.md) |
-| Rajasthani | raj | #1182 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
+| Rajasthani | raj | #1182 | third list and others (first words only) | no ranked priority | A1 thin: phrasebook, first words and ten Wiktionary (Marwari) word units, PR #2007; see [Deck-Work-Queue-RAJ](Deck-Work-Queue-RAJ.md) |
 | Magahi | mag | #1183 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
 | Chhattisgarhi | hne | #1184 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
 | Awadhi | awa | #1185 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
