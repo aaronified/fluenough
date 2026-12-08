@@ -170,7 +170,7 @@ Owner (2026-11-13): "Deck work issues to be updated with the full deck format as
 | Tamil | ta | #354 | second list (to A1; Classical Sanskrit to B1) | second-list position 1 | complete on the B1 measure, verified 2026-11-23 on decks-live: path 114 of 114 units built to the B1 mark, 2,394 of 2,394 planned words, culture 72 of 72, 3,271 cards with `phonetic` on every card that has a broad `ipa`; audit and queue in [Deck-Work-Queue-TA](Deck-Work-Queue-TA.md) |
 | Telugu | te | #419 | first list (to B1) | deck priority 1 of the first list, culture priority 4 of 8 | path of 121 units, 120 built; 154 core files (closest to complete, not complete) |
 | Bhojpuri | bho | #1180 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
-| Tulu | tcy | #1181 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
+| Tulu | tcy | #1181 | third list and others (first words only) | no ranked priority | A1 thin, sourced-only: path, first words, phrasebook, 9 small word units (92 cards) from Wiktionary (PR #2006); see [Deck-Work-Queue-TCY](Deck-Work-Queue-TCY.md) |
 | Rajasthani | raj | #1182 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
 | Magahi | mag | #1183 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
 | Chhattisgarhi | hne | #1184 | third list and others (first words only) | no ranked priority | no path or decks yet (language entry only) |
