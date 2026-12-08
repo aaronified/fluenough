@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the first words (24 words). Every
+# Unit 1 is written: the first words (24 words), and nine small units that
+# Wiktionary could fill are written. Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -26,7 +27,7 @@ schema: 1
 kind: "path"
 id: "tcy-path"
 language: "tcy"
-description: "Tulu: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Tulu: the planned path to B1. Written so far: the phrasebook, the first words and nine small word units that Wiktionary could fill."
 genders: ["m", "f", "n"]
 alphabet: []
 units:
@@ -52,7 +53,8 @@ units:
       - { id: "family-heard", text: { "en": "A short spoken passage in Tulu on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Tulu on the theme family" } }
-  - planned: { id: "tcy-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["tcy-numbers-1-20", "*"]
+    words: 7
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Tulu on the theme numbers 1 to 20" } }
     reading_passages:
@@ -72,7 +74,8 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Tulu on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Tulu on the theme talking about yourself" } }
-  - planned: { id: "tcy-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["tcy-everyday-verbs", "*"]
+    words: 6
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Tulu on the theme everyday verbs" } }
     reading_passages:
@@ -87,7 +90,8 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Tulu on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Tulu on the theme quantities" } }
-  - planned: { id: "tcy-describing", theme: "describing", words: 43 }
+  - decks: ["tcy-describing", "*"]
+    words: 6
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Tulu on the theme describing things and feelings" } }
     reading_passages:
@@ -127,7 +131,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Tulu on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Tulu on the theme tens and big numbers" } }
-  - planned: { id: "tcy-food", theme: "food", words: 69 }
+  - decks: ["tcy-food", "*"]
+    words: 16
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Tulu on the theme food" } }
     reading_passages:
@@ -157,12 +162,14 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Tulu on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Tulu on the theme transport" } }
-  - planned: { id: "tcy-body", theme: "body", words: 30 }
+  - decks: ["tcy-body", "*"]
+    words: 10
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Tulu on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Tulu on the theme body" } }
-  - planned: { id: "tcy-places", theme: "places", words: 46 }
+  - decks: ["tcy-places", "*"]
+    words: 6
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Tulu on the theme places" } }
     reading_passages:
@@ -172,7 +179,8 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Tulu showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Tulu showing present tense" } }
-  - planned: { id: "tcy-things", theme: "things", words: 42 }
+  - decks: ["tcy-things", "*"]
+    words: 12
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Tulu on the theme things" } }
     reading_passages:
@@ -187,7 +195,8 @@ units:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Tulu on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Tulu on the theme clothes" } }
-  - planned: { id: "tcy-animals", theme: "animals", words: 32 }
+  - decks: ["tcy-animals", "*"]
+    words: 15
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Tulu on the theme animals" } }
     reading_passages:
@@ -293,7 +302,8 @@ units:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Tulu on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Tulu on the theme journey" } }
-  - planned: { id: "tcy-nature", theme: "nature", words: 56 }
+  - decks: ["tcy-nature", "*"]
+    words: 14
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Tulu on the theme nature" } }
     reading_passages:
