@@ -9,5 +9,5 @@ Facets a deck builder doubts, for a Chhattisgarhi reviewer. See [README](README.
 | course-wide | all new units | ipa: only the four words whose Wiktionary entry has an IPA line carry one; examples: none, because Wiktionary gives no usable Chhattisgarhi sentences and none were composed | Sonnet builder (hne a1 wave 1) | 2026-12-08 |
 | course-wide | hne-everyday-verbs | form: Wiktionary lemmatises verbs in the -ना form (जरना, फिरना, बिसरना); confirm that is the form to teach as the citation form | Sonnet builder (hne a1 wave 1) | 2026-12-08 |
 | hne-1102 | hne-things | scope: जस (fame, glory, praise) is a literary word; confirm it belongs at A1 | Sonnet builder (hne a1 wave 1) | 2026-12-08 |
-| hne-1112 | hne-numbers-big | meaning: सहस is glossed "thousand" with हजार as a synonym; confirm which is the everyday form | Sonnet builder (hne a1 wave 1) | 2026-12-08 |
+| hne-1112 | hne-numbers-big | meaning: सहस is glossed "thousand" with हजार (hajār) as a synonym; confirm which is the everyday form | Sonnet builder (hne a1 wave 1) | 2026-12-08 |
 | course-wide | all units | older cards: the first words and phrasebook were Claude-written (marked doubtful); confirm their spellings against these Wiktionary entries | Sonnet builder (hne a1 wave 1) | 2026-12-08 |
