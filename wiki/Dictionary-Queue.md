@@ -82,7 +82,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Rajasthani (`raj`) | Rajasthani | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
 | Chhattisgarhi (`hne`) | Chhattisgarhi | no page (404) | devanagari | probe: no extract | no kaikki extract; 16 members of Category:Chhattisgarhi lemmas on en.wiktionary (checked 2026-12-08, all read); no pack: too few entries and no raw-wikitext importer; the 13 usable words went into decks (see [Deck-Work-Queue-HNE](Deck-Work-Queue-HNE.md)) |
 | Awadhi (`awa`) | Awadhi | no page (404) | devanagari | probe: no extract | no kaikki extract; 94 (count as probed) |
-| Haryanvi (`bgc`) | Haryanvi | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
+| Haryanvi (`bgc`) | Haryanvi | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05); 215 members of Category:Haryanvi lemmas on en.wiktionary (checked 2026-12-10, all read); no pack: no raw-wikitext importer; the 45 usable words went into decks (see [Deck-Work-Queue-BGC](Deck-Work-Queue-BGC.md)) |
 | Kumaoni (`kfy`) | Kumaoni | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
 | Garhwali (`gbm`) | Garhwali | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
 | Khasi (`kha`) | Khasi | no page (404) | latin | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
