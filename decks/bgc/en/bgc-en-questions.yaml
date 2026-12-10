@@ -1,0 +1,15 @@
+schema: 1
+id: "bgc-en-questions"
+kind: "layer"
+core: "bgc-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Yes, no and questions"
+license: "CC-BY-SA-4.0"
+description: "Yes, no and questions from Wiktionary. Not yet checked by a Haryanvi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "bgc-1144":
+    native: "what"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Haryanvi entry (read 2026-12-10), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not Wiktionary's; not checked by a native speaker."
