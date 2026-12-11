@@ -45,3 +45,13 @@ Left for the owner:
 - Branches to delete after merge: `tools/kok-transcribe`, `phonetics/kok-registry`, `decks/kok-a1-wave1`, `decks/kok-a1-wave2`, `decks/kok-a1-wave3`, `decks/kok-a1-wave4`, `phonetics/kok-wave1`.
 
 Lessons: the validator needs a path grammar topic equal to the deck name (`present` and `imperatives`, not `present-tense` and `imperative`); prose readings must sit straight after the phrase, before a danda; use a gloss frame for two-sense glosses (मोल "cost, value"); drop a card whose pack gloss lists several senses when the sense is uncertain; derive candidate lists from the pack's own fields.
+
+## 4. Goan Konkani (`gom`) check, 2026-12-11
+
+Owner asked for a thin Wiktionary-only A1 of Goan Konkani. Nothing built; the gap cannot be sourced.
+
+- `gom` is its own entry (Latin script) with `gom-first-words` (27 cards), `gom-phrasebook` (19 cards, marked doubtful) and a path on decks-live, built before the `kok` work (#1538, #1646).
+- Wiktionary has no Goan Konkani language: one code, `kok`, Devanagari and Kannada headwords. Its Latin-script headwords number 4 (kaikki extract, fetched 2026-12-04); the Roman spellings in `kok` form rows are Wiktionary's transliterations, not Goan Roman orthography, so writing them as `gom` words would be invention.
+- Kannada-script Konkani is a script of `kok`, not `gom`: 1,004 pack entries carry a Kannada spelling, kept only as typed notes in the `kok` decks. A Kannada-script `kok` deck set would be a separate owner decision (needs a reading engine; none exists).
+- No source gives Goan Roman sentences, so no sentence decks either.
+

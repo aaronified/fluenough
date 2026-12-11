@@ -86,7 +86,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Kumaoni (`kfy`) | Kumaoni | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05); 11 members of Category:Kumaoni lemmas on en.wiktionary (read 2026-12-11), too few for a pack; 9 usable words went into decks (see [Deck-Work-Queue-KFY](Deck-Work-Queue-KFY.md)) |
 | Garhwali (`gbm`) | Garhwali | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05); only 54 lemmas in Category:Garhwali lemmas on en.wiktionary (2026-12-11): too few for a pack; 42 usable words went into decks (see [Deck-Work-Queue-GBM](Deck-Work-Queue-GBM.md)) |
 | Khasi (`kha`) | Khasi | no page (404) | latin | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
-| Goan Konkani (`gom`) | Konkani | 3.0 MB | latin | skipped: kok has its pack | 4 Latin entries; kok (Konkani) has its pack |
+| Goan Konkani (`gom`) | Konkani | 3.0 MB | latin | skipped: kok has its pack | 4 Latin entries; kok (Konkani) has its pack; thin A1 re-checked 2026-12-11, nothing sourceable (see [Deck-Work-Queue-KOK](Deck-Work-Queue-KOK.md)) |
 | Toki Pona (`tok`) | Toki Pona | no page (404) | latin | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
 | Lojban (`jbo`) | Lojban | no page (404) | latin | probe: no extract | no kaikki extract; 2,260 (count as probed) |
 | Interslavic (`isv`) | Interslavic | no page (404) | latin | probe: no extract | no kaikki extract; 70 (count as probed) |
