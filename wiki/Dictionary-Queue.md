@@ -29,7 +29,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Afrikaans (`af`) | Afrikaans | 13.8 MB | latin | merged in integration PR #1930 | 5,169 entries |
 | Nepali (`ne`) | Nepali | 18.4 MB | devanagari | merged in integration PR #1930 | 1,753 entries; pronoun table defect noted |
 | Arabic (`ar`) | Arabic | 868.1 MB | arabic | merged in integration 2 #1932 | 21,246 entries |
-| Portuguese (`pt`) | Portuguese | 610.1 MB | latin | merged 2026-12-05/06 (live on decks-live); block-list rebuild #1950 merged (audit hits 66 → 0) | 67,151 entries; used for the Portuguese A1 thin wave 1 (2026-12-11, decks-live #2019, [Deck-Work-Queue-PT](Deck-Work-Queue-PT.md)): lemmas, glosses and Tatoeba sentences, with sense categories and Brazilian IPA from the kaikki dump |
+| Portuguese (`pt`) | Portuguese | 610.1 MB | latin | merged 2026-12-05/06 (live on decks-live); block-list rebuild #1950 merged (audit hits 66 → 0) | 67,151 entries; used for the Portuguese A1 thin wave 1 (2026-12-11, decks-live #2019, [Deck-Work-Queue-PT](Deck-Work-Queue-PT.md)): lemmas and glosses, with sense categories and Brazilian IPA from the kaikki dump and Tatoeba token counts for ranking |
 | Odia (`or`) | Odia | 4.6 MB | odia | merged 2026-12-05/06 (live on decks-live) | 1,960 entries |
 | Punjabi (`pa`) | Punjabi | 38.1 MB | gurmukhi | merged 2026-12-05/06 (live on decks-live) | 5,303 entries |
 | Sindhi (`sd`) | Sindhi | 4.5 MB | perso_arabic | merged 2026-12-05/06 (live on decks-live) | 1,183 entries |
