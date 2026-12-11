@@ -57,7 +57,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Hausa (`ha`) | Hausa | 2.9 MB | latin | merged 2026-12-05/06 (live on decks-live) | 1,686 entries |
 | Somali (`so`) | Somali | 1.7 MB | latin | merged 2026-12-05/06 (live on decks-live) | 966 entries |
 | Quechua (`qu`) | Quechua | 32.0 MB | latin | merged 2026-12-05/06 (live on decks-live) | 2,231 entries |
-| Esperanto (`eo`) | Esperanto | 173.6 MB | latin | merged 2026-12-05/06 (live on decks-live) | 17,889 entries |
+| Esperanto (`eo`) | Esperanto | 173.6 MB | latin | merged 2026-12-05/06 (live on decks-live) | 17,889 entries; used for the Esperanto A1 thin wave 1 (2026-12-11, decks-live #2018, [Deck-Work-Queue-EO](Deck-Work-Queue-EO.md)): lemmas, glosses and Tatoeba sentences, with IPA and basic-word categories from the kaikki dump |
 | **Ancient languages (own script versus transliteration: the extract decides)** | | | | | |
 | Latin (`la`) | Latin | 1250.2 MB | latin | merged 2026-12-05/06 (live on decks-live) | 32,929 entries (the 37,735-entry build was held for drop_gloss_patterns, tool PR 1: 11.5% junk entries) |
 | Old English (`ang`) | Old English | 140.6 MB | latin | merged 2026-12-05/06 (live on decks-live) | 13,626 entries |
