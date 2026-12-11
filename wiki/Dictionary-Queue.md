@@ -51,7 +51,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Irish (`ga`) | Irish | 112.2 MB | latin | merged in integration 2 #1932 | 19,988 entries |
 | Cantonese (`yue`) | Cantonese | 9.5 MB | han_traditional | merged 2026-12-05/06 (live on decks-live) | 8,205 entries; Traditional headwords, Simplified as sourced forms. Earlier build: 1 entry, blocked on tool PR 2 (keep_sense_tags): kaikki Cantonese page nearly empty; the Chinese dump has ~10k Cantonese entries |
 | Thai (`th`) | Thai | 51.1 MB | thai | merged in integration 2 #1932 | 17,110 entries; no Tatoeba (no word spaces) |
-| Vietnamese (`vi`) | Vietnamese | 83.4 MB | latin | merged 2026-12-05/06 (live on decks-live) | 28,596 entries, Latin only; Nôm build restorable at dict/vi-pack-withscript |
+| Vietnamese (`vi`) | Vietnamese | 83.4 MB | latin | merged 2026-12-05/06 (live on decks-live) | 28,596 entries, Latin only; Nôm build restorable at dict/vi-pack-withscript. Used for the Vietnamese A1 thin wave 1 (2026-12-11, decks-live #2023, [Deck-Work-Queue-VI](Deck-Work-Queue-VI.md)): the pack carries no IPA or categories, so the full kaikki dump supplied the Hà Nội IPA and classifiers, with Tatoeba `vie` token counts as a check |
 | Filipino (`fil`) | Tagalog | 153.4 MB | latin | merged 2026-12-05/06 (live on decks-live) | 25,956 entries, Latin only; Baybayin build at dict/fil-pack-withscript |
 | Malay (`ms`) | Malay | 28.9 MB | latin | merged 2026-12-05/06 (live on decks-live) | 10,129 entries, Latin only; Jawi build at dict/ms-pack-withscript |
 | Hausa (`ha`) | Hausa | 2.9 MB | latin | merged 2026-12-05/06 (live on decks-live) | 1,686 entries |
