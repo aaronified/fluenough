@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook (19 phrases, most doubtful) and the first words. Every
+# Unit 1 is written: the phrasebook (19 phrases, most doubtful) and the first words; nine small word units that
+# Wiktionary's Haryanvi entries could fill are written too. Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -26,7 +27,7 @@ schema: 1
 kind: "path"
 id: "bgc-path"
 language: "bgc"
-description: "Haryanvi: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Haryanvi: the planned path to B1. Written so far: the phrasebook, the first words and nine small word units from Wiktionary's Haryanvi entries."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -37,7 +38,8 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Haryanvi showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Haryanvi showing sound differences" } }
-  - planned: { id: "bgc-questions", theme: "questions", words: 12 }
+  - decks: ["bgc-questions", "*"]
+    words: 1
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Haryanvi on the theme yes, no and questions" } }
     reading_passages:
@@ -47,7 +49,8 @@ units:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Haryanvi on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Haryanvi on the theme pronouns and people words" } }
-  - planned: { id: "bgc-family", theme: "family", words: 27 }
+  - decks: ["bgc-family", "*"]
+    words: 10
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Haryanvi on the theme family" } }
     reading_passages:
@@ -77,12 +80,14 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Haryanvi on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Haryanvi on the theme talking about yourself" } }
-  - planned: { id: "bgc-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["bgc-everyday-verbs", "*"]
+    words: 3
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Haryanvi on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Haryanvi on the theme everyday verbs" } }
-  - planned: { id: "bgc-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["bgc-adverbs", "*"]
+    words: 2
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Haryanvi on the theme adverbs" } }
     reading_passages:
@@ -97,7 +102,8 @@ units:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Haryanvi showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Haryanvi showing be verb" } }
-  - planned: { id: "bgc-describing", theme: "describing", words: 43 }
+  - decks: ["bgc-describing", "*"]
+    words: 5
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Haryanvi on the theme describing things and feelings" } }
     reading_passages:
@@ -167,7 +173,8 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Haryanvi on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Haryanvi on the theme transport" } }
-  - planned: { id: "bgc-body", theme: "body", words: 30 }
+  - decks: ["bgc-body", "*"]
+    words: 7
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Haryanvi on the theme body" } }
     reading_passages:
@@ -177,7 +184,8 @@ units:
       - { id: "places-heard", text: { "en": "A short spoken passage in Haryanvi on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Haryanvi on the theme places" } }
-  - planned: { id: "bgc-things", theme: "things", words: 42 }
+  - decks: ["bgc-things", "*"]
+    words: 8
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Haryanvi on the theme things" } }
     reading_passages:
@@ -197,7 +205,8 @@ units:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Haryanvi on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Haryanvi on the theme clothes" } }
-  - planned: { id: "bgc-animals", theme: "animals", words: 32 }
+  - decks: ["bgc-animals", "*"]
+    words: 7
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Haryanvi on the theme animals" } }
     reading_passages:
@@ -208,7 +217,8 @@ units:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Haryanvi on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Haryanvi on the theme a day" } }
-  - planned: { id: "bgc-weather", theme: "weather", words: 46 }
+  - decks: ["bgc-weather", "*"]
+    words: 2
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Haryanvi on the theme weather" } }
     reading_passages:
