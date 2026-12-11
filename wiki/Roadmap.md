@@ -6,6 +6,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 
 ## Released
 
+- **v0.15.5**
 - **v0.15.4**
 - **v0.15.3**
 - **v0.15.2**
