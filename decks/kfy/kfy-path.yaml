@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook (19 phrases, most doubtful) and the first words. Every
+# Unit 1 is written: the phrasebook (19 phrases, most doubtful) and the first words. Three small
+# word units that Wiktionary's Kumaoni entries could fill are written too (9 cards). Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -26,7 +27,7 @@ schema: 1
 kind: "path"
 id: "kfy-path"
 language: "kfy"
-description: "Kumaoni: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Kumaoni: the planned path to B1. Written so far: the phrasebook, the first words and three small word units from Wiktionary's Kumaoni entries."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -77,7 +78,8 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Kumaoni on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Kumaoni on the theme talking about yourself" } }
-  - planned: { id: "kfy-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["kfy-everyday-verbs", "*"]
+    words: 2
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Kumaoni on the theme everyday verbs" } }
     reading_passages:
@@ -132,7 +134,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Kumaoni on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Kumaoni on the theme tens and big numbers" } }
-  - planned: { id: "kfy-food", theme: "food", words: 69 }
+  - decks: ["kfy-food", "*"]
+    words: 4
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Kumaoni on the theme food" } }
     reading_passages:
@@ -177,7 +180,8 @@ units:
       - { id: "places-heard", text: { "en": "A short spoken passage in Kumaoni on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Kumaoni on the theme places" } }
-  - planned: { id: "kfy-things", theme: "things", words: 42 }
+  - decks: ["kfy-things", "*"]
+    words: 3
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Kumaoni on the theme things" } }
     reading_passages:
