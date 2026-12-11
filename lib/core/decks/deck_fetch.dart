@@ -156,10 +156,12 @@ class GitHubDeckFetcher implements DeckFetcher {
     // The bytes that arrived before a connection dropped, kept across the
     // tries so that the next asks only for the rest.
     final got = BytesBuilder(copy: false);
+    // One address for every try, so that a cache buster is not new each time.
+    final uri = uriFor(path, fresh: fresh);
     // Only a dropped connection or a server error is worth another try: a
     // 404, a rate limit or a file too large would answer the same.
     return _retry.run<Fetched>(
-      (_) => _fetchOnce(path, fresh, got),
+      (_) => _fetchOnce(uri, got),
       retryResult: (f) =>
           f.failure == FetchFailure.offline || f.cause == _server,
     );
@@ -185,17 +187,15 @@ class GitHubDeckFetcher implements DeckFetcher {
     },
   );
 
-  Future<Fetched> _fetchOnce(String path, bool fresh, BytesBuilder got) async {
+  Future<Fetched> _fetchOnce(Uri uri, BytesBuilder got) async {
     final client = _client ??= HttpClient()..connectionTimeout = timeout;
+    final attempt = _Attempt();
     try {
-      return await _get(
-        client,
-        uriFor(path, fresh: fresh),
-        got,
-      ).timeout(timeout);
+      return await _get(client, uri, got, attempt).timeout(timeout);
     } on _TooLarge {
       return const Fetched.failed(FetchFailure.badReply);
     } catch (e) {
+      attempt.over = true;
       // No network, no DNS, a refused connection, a failed TLS handshake,
       // the connection closing part-way, or the timeout: GitHub was not
       // reached, or not all the way.
@@ -206,7 +206,12 @@ class GitHubDeckFetcher implements DeckFetcher {
     }
   }
 
-  Future<Fetched> _get(HttpClient client, Uri uri, BytesBuilder bytes) async {
+  Future<Fetched> _get(
+    HttpClient client,
+    Uri uri,
+    BytesBuilder bytes,
+    _Attempt attempt,
+  ) async {
     final request = await client.getUrl(uri);
     request.headers.set(HttpHeaders.userAgentHeader, userAgent);
     var resumed = bytes.length;
@@ -217,6 +222,9 @@ class GitHubDeckFetcher implements DeckFetcher {
       request.headers.set(HttpHeaders.acceptEncodingHeader, 'identity');
     }
     final response = await request.close();
+    // A try that timed out is over: it must not touch the bytes a later one
+    // is building.
+    if (attempt.over) throw const _Superseded();
     final status = response.statusCode;
     if (status == HttpStatus.ok) {
       // The whole file, whether or not a Range was asked: start again.
@@ -235,6 +243,7 @@ class GitHubDeckFetcher implements DeckFetcher {
       return Fetched.failed(failureFor(status));
     }
     await for (final chunk in response) {
+      if (attempt.over) throw const _Superseded();
       bytes.add(chunk);
       if (bytes.length > maxBytes) throw const _TooLarge();
     }
@@ -260,6 +269,16 @@ class GitHubDeckFetcher implements DeckFetcher {
     HttpStatus.forbidden => FetchFailure.rateLimited,
     _ => FetchFailure.badReply,
   };
+}
+
+/// One try at a file, marked over once it failed or timed out, so that its
+/// stream, which may still be running, stops writing into the shared bytes.
+class _Attempt {
+  bool over = false;
+}
+
+class _Superseded implements Exception {
+  const _Superseded();
 }
 
 class _TooLarge implements Exception {

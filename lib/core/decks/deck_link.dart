@@ -111,7 +111,7 @@ class NullDeckLinkFetcher implements DeckLinkFetcher {
 ///
 /// A deck is untrusted input: only `https` is fetched, every redirect is
 /// followed by hand and must stay on `https`, the reply is cut off at
-/// [maxBytes], the whole request ends at [timeout], and the reply is decoded
+/// [maxBytes], each try ends at [timeout], and the reply is decoded
 /// as text and never run. A dropped connection or a server error is retried
 /// by [retry] before it is reported.
 class HttpDeckLinkFetcher implements DeckLinkFetcher {

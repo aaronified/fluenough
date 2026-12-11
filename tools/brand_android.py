@@ -1118,6 +1118,12 @@ class DownloadService : Service() {
         return START_NOT_STICKY
     }
 
+    // Swiping the app away destroys the engine and with it the downloads:
+    // the service must not outlive them.
+    override fun onTaskRemoved(rootIntent: Intent?) {
+        stopSelf()
+    }
+
     private fun notification(): Notification {
         val builder = if (Build.VERSION.SDK_INT >= 26) {
             val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager

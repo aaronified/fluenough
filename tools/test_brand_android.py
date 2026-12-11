@@ -573,6 +573,7 @@ class ApplyTest(unittest.TestCase):
         self.assertIn('"start" ->', service)
         self.assertIn('"stop" ->', service)
         self.assertIn("START_NOT_STICKY", service)
+        self.assertIn("override fun onTaskRemoved", service)
         self.activity.write_text(self.earlier_activity(), encoding="utf-8")
         brand_android.apply(self.root)
         brand_android.apply(self.root)

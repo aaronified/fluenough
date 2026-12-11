@@ -37,7 +37,8 @@ class DownloadHold {
     _active++;
     if (!_held) {
       _held = true;
-      await _guard('start', _work.start);
+      // A start that failed is tried again by the next download.
+      if (!await _guard('start', _work.start)) _held = false;
     }
     try {
       return await body();
@@ -54,11 +55,13 @@ class DownloadHold {
     await _guard('stop', _work.stop);
   }
 
-  Future<void> _guard(String what, Future<void> Function() call) async {
+  Future<bool> _guard(String what, Future<void> Function() call) async {
     try {
       await call();
+      return true;
     } catch (e) {
       log?.call('DownloadHold: $what failed: $e');
+      return false;
     }
   }
 }
