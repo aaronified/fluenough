@@ -17,14 +17,13 @@ Decisions made by the builder:
 - **IPA** only on cards whose entry gives a broad /IPA/ (the first one listed); entries whose IPA has combining marks were left without.
 - **Left out:** religious and rare words (blei, Kotbah, balang), bamboo species, prefixes (jing-, pyn-), entries without a gloss (khatduh, pyniap), words the first words already teach, and the numbers (nothing new to add).
 - **No examples, no `bases`, no gender field, no grammar:** Wiktionary's example sentences use words these units do not teach, and nothing was composed. Wiktionary's gender label is quoted in each noun note.
-- **Conjunctions** (bad, hynrei) are held as `pos: other`, since the validator has no conjunction.
+- **Linking words** bad, hynrei, jong and ïa were built as a unit, but CI rejected the new theme `linking-words` (not in `decks/themes.yaml`), so the unit was dropped; add a theme to place them.
 
 ## 2. Built
 
 | Unit | Cards |
 |---|---|
 | questions | 3 |
-| linking-words (new unit) | 4 |
 | pronouns | 2 |
 | family | 5 |
 | body | 10 |
@@ -36,13 +35,13 @@ Decisions made by the builder:
 | describing | 16 |
 | everyday-verbs | 20 |
 
-106 cards (`kha-0140` to `kha-0245`).
+102 cards (`kha-0140` to `kha-0241`).
 
 ## 3. Final state
 
 | PR | Base | What |
 |---|---|---|
-| #2016 | decks-live | 12 word units, the path, `docs/review-queue/kha.md` |
+| #2016 | decks-live | 11 word units, the path, `docs/review-queue/kha.md` |
 
 Left for the owner: a Khasi speaker's review of `docs/review-queue/kha.md`. Branch to delete after merge: `decks/kha-a1-wave1`.
 
