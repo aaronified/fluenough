@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
+# Unit 1 is written: the phrasebook and the first words (10 words), and the
+# word units up to the A1 mark that Wiktionary could fill (A1 wave 1). Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -26,7 +27,7 @@ schema: 1
 kind: "path"
 id: "yi-path"
 language: "yi"
-description: "Yiddish: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Yiddish: the planned path to B1. Written so far: the phrasebook, the first words and 24 word units taken from Wiktionary."
 genders: ["m", "f", "n"]
 alphabet: []
 units:
@@ -37,22 +38,26 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Yiddish showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Yiddish showing sound differences" } }
-  - planned: { id: "yi-questions", theme: "questions", words: 12 }
+  - decks: ["yi-questions", "*"]
+    words: 13
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Yiddish on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Yiddish on the theme yes, no and questions" } }
-  - planned: { id: "yi-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["yi-pronouns", "*"]
+    words: 39
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Yiddish on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Yiddish on the theme pronouns and people words" } }
-  - planned: { id: "yi-family", theme: "family", words: 27 }
+  - decks: ["yi-family", "*"]
+    words: 26
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Yiddish on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Yiddish on the theme family" } }
-  - planned: { id: "yi-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["yi-numbers-1-20", "*"]
+    words: 21
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Yiddish on the theme numbers 1 to 20" } }
     reading_passages:
@@ -67,27 +72,32 @@ units:
       - { id: "script-spelling-heard", text: { "en": "A short spoken passage in Yiddish showing yiddish spelling" } }
     reading_passages:
       - { id: "script-spelling-text", text: { "en": "A short written text in Yiddish showing yiddish spelling" } }
-  - planned: { id: "yi-about-me", theme: "about-me", words: 8 }
+  - decks: ["yi-about-me", "*"]
+    words: 10
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Yiddish on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Yiddish on the theme talking about yourself" } }
-  - planned: { id: "yi-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["yi-everyday-verbs", "*"]
+    words: 36
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Yiddish on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Yiddish on the theme everyday verbs" } }
-  - planned: { id: "yi-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["yi-adverbs", "*"]
+    words: 45
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Yiddish on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Yiddish on the theme adverbs" } }
-  - planned: { id: "yi-quantities", theme: "quantities", words: 33 }
+  - decks: ["yi-quantities", "*"]
+    words: 15
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Yiddish on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Yiddish on the theme quantities" } }
-  - planned: { id: "yi-describing", theme: "describing", words: 43 }
+  - decks: ["yi-describing", "*"]
+    words: 76
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Yiddish on the theme describing things and feelings" } }
     reading_passages:
@@ -97,22 +107,26 @@ units:
       - { id: "grammar-articles-gender-heard", text: { "en": "A short spoken passage in Yiddish showing articles, gender number" } }
     reading_passages:
       - { id: "grammar-articles-gender-text", text: { "en": "A short written text in Yiddish showing articles, gender number" } }
-  - planned: { id: "yi-time", theme: "time", words: 19 }
+  - decks: ["yi-time", "*"]
+    words: 18
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Yiddish on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Yiddish on the theme time" } }
-  - planned: { id: "yi-location", theme: "location", words: 15 }
+  - decks: ["yi-location", "*"]
+    words: 22
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Yiddish on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Yiddish on the theme location" } }
-  - planned: { id: "yi-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["yi-more-verbs", "*"]
+    words: 66
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Yiddish on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Yiddish on the theme more verbs" } }
-  - planned: { id: "yi-work", theme: "work", words: 21 }
+  - decks: ["yi-work", "*"]
+    words: 28
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Yiddish on the theme work" } }
     reading_passages:
@@ -122,12 +136,14 @@ units:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Yiddish showing v2 word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Yiddish showing v2 word order" } }
-  - planned: { id: "yi-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["yi-numbers-big", "*"]
+    words: 11
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Yiddish on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Yiddish on the theme tens and big numbers" } }
-  - planned: { id: "yi-food", theme: "food", words: 69 }
+  - decks: ["yi-food", "*"]
+    words: 52
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Yiddish on the theme food" } }
     reading_passages:
@@ -137,7 +153,8 @@ units:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Yiddish on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Yiddish on the theme groceries" } }
-  - planned: { id: "yi-market", theme: "market", words: 8 }
+  - decks: ["yi-market", "*"]
+    words: 13
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Yiddish on the theme market" } }
     reading_passages:
@@ -147,22 +164,26 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Yiddish showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Yiddish showing present tense" } }
-  - planned: { id: "yi-directions", theme: "directions", words: 13 }
+  - decks: ["yi-directions", "*"]
+    words: 11
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Yiddish on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Yiddish on the theme directions" } }
-  - planned: { id: "yi-transport", theme: "transport", words: 9 }
+  - decks: ["yi-transport", "*"]
+    words: 16
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Yiddish on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Yiddish on the theme transport" } }
-  - planned: { id: "yi-body", theme: "body", words: 30 }
+  - decks: ["yi-body", "*"]
+    words: 33
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Yiddish on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Yiddish on the theme body" } }
-  - planned: { id: "yi-places", theme: "places", words: 46 }
+  - decks: ["yi-places", "*"]
+    words: 42
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Yiddish on the theme places" } }
     reading_passages:
@@ -172,22 +193,26 @@ units:
       - { id: "grammar-be-and-have-heard", text: { "en": "A short spoken passage in Yiddish showing be and have" } }
     reading_passages:
       - { id: "grammar-be-and-have-text", text: { "en": "A short written text in Yiddish showing be and have" } }
-  - planned: { id: "yi-things", theme: "things", words: 42 }
+  - decks: ["yi-things", "*"]
+    words: 34
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Yiddish on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Yiddish on the theme things" } }
-  - planned: { id: "yi-home", theme: "home", words: 21 }
+  - decks: ["yi-home", "*"]
+    words: 22
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Yiddish on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Yiddish on the theme home" } }
-  - planned: { id: "yi-clothes", theme: "clothes", words: 28 }
+  - decks: ["yi-clothes", "*"]
+    words: 19
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Yiddish on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Yiddish on the theme clothes" } }
-  - planned: { id: "yi-animals", theme: "animals", words: 32 }
+  - decks: ["yi-animals", "*"]
+    words: 38
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Yiddish on the theme animals" } }
     reading_passages:
