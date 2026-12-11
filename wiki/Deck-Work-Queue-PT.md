@@ -1,0 +1,39 @@
+# Deck work queue: Portuguese A1 plan
+
+Status (2026-12-11): owner order: Portuguese (`pt`, tracker #357) to A1 wave 1, thin, everything from Wiktionary, nothing composed ("Thin is fine. Just complete all to the best of your ability (and without any made up content, as everything shall be from wiktionary)."). Sentences from Tatoeba with attribution. Shape follows [Deck-Work-Queue-EO](Deck-Work-Queue-EO.md): one deck PR to decks-live, no engine. Deck PR: #2019 (`decks/pt-a1-wave1` to `decks-live`).
+
+## 1. Audit and decisions
+
+| What | State |
+|---|---|
+| Language entry | `assets/languages.yaml`: `pt`, Latin script, `tts` pt-BR. No change |
+| Before | decks-live: `pt-phrasebook` (21 cards), `pt-first-words` (10 cards), English layers, `pt-path.yaml` of 87 units with unit 1 built. (The Plan-Language-Completeness row for `pt` had been copied from Italian and claimed an A1 build; corrected on 2026-12-11) |
+| Sources | The Portuguese pack on decks-live (67,151 lemmas, Tatoeba-linked examples); the kaikki.org Wiktionary dump of 2026-10-30 (610 MB, read whole) for sense categories, head templates, forms and IPA; Tatoeba `por` sentences (2026-12-11) for token counts |
+| Engine | None for Portuguese in `tools/`; no `phonetic` written |
+| Variety | Brazilian Portuguese (matches the existing `tts: pt-BR`); IPA is the transcription Wiktionary tags Brazil |
+
+Decisions made by the builder:
+
+- **Which words:** Wiktionary has no basic-word category for Portuguese. For each planned A1 unit up to the A1 mark (`pt-animals`), candidates were the lemmas whose first sense carries a matching Wiktionary category (Family, Foods, Fruits, Clothing, Anatomy, Time, Occupations and so on) or part of speech (verbs, adverbs, adjectives, pronouns, interrogatives), minus names, forms, obsolete, vulgar, dialect and Portugal-only entries. Candidates were ranked by Tatoeba token count (lemma plus forms, forms that are another lemma left out; floor 20 tokens, lemma 12 or 30 for verbs). This is a frequency proxy, not a graded A1 list. A hand-named list per unit (INCLUDE) was added first where categories were thin, and a short stop list removed misfits; every word is a Wiktionary lemma with a gloss, none was written by hand.
+- **Gloss:** the first Wiktionary sense (or the sense a hint picks where the first is wrong for the unit, for example carro: car), parentheses removed, cut to about 45 characters at a comma or semicolon.
+- **No readings:** Portuguese is written as read.
+- **IPA** only where the entry gives a Brazil-tagged transcription (411 of 621 cards), with its syllable dots; none otherwise.
+- **Gender** from the entry's head template (357 cards); omitted for words with two genders.
+- **Examples:** up to two Tatoeba sentences per card from the pack (shortest first, 14 to 70 characters, English translation from Tatoeba, sensitive words blocked), each with its Tatoeba page in `source` (CC BY 2.0 FR); 584 of 621 cards have them. No `bases`.
+- **Not built:** grammar units (no table or rule source in Wiktionary's Portuguese entries beyond forms), the groceries unit (no clean category), sound and script decks, units after the A1 mark (A2 and B1 are outside the owner ceiling).
+
+## 2. Built
+
+621 cards (`pt-0032` to `pt-0652`), 24 word decks in 24 units: questions 12, pronouns 26, family 27, numbers 1 20 18, about me 8, everyday verbs 36, adverbs 54, quantities 23, describing 43, time 19, location 6, more verbs 35, work 21, numbers big 12, food 66, market 8, directions 9, transport 9, body 30, places 46, things 41, home 21, clothes 21, animals 32.
+
+Unfilled slots against the plan (source ran out): pronouns 26 of 36, numbers 1-20 18 of 22, quantities 23 of 33, location 6 of 15, numbers-big 12 of 14, food 66 of 69, directions 9 of 13, clothes 21 of 28, groceries 0 of 17. The 690 planned words were not reached (621 built): Wiktionary's categories are thin for these units and nothing was composed.
+
+## 3. Final state
+
+| PR | Base | What |
+|---|---|---|
+| #2019 | decks-live | 24 word decks and English layers, the path, `docs/review-queue/pt.md` |
+
+Left for the owner: a Portuguese speaker's review of `docs/review-queue/pt.md` (especially whether the frequency-ranked words are A1 level, and the pronoun glosses); the 69 planned words the sources did not give. Branch to delete after merge: `decks/pt-a1-wave1`.
+
+Lesson: the kaikki dump's sense categories are sparse for Portuguese (Family has 58 entries), so a frequency rank plus a short hand-named list is needed; the pack's Tatoeba links give examples with their ids for free.
