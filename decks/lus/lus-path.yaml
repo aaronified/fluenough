@@ -11,8 +11,9 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the first words (29 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
+# Unit 1 is written: the first words (29 words). Thirteen word units that
+# Wiktionary's Mizo entries could fill are written too (247 cards, thin wave 1,
+# 2026-12-11). Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
@@ -24,7 +25,7 @@ schema: 1
 kind: "path"
 id: "lus-path"
 language: "lus"
-description: "Mizo: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Mizo: the planned path to B1. Written so far: the phrasebook, the first words and thirteen word units from Wiktionary's Mizo entries."
 genders: []
 alphabet: []
 units:
@@ -40,7 +41,8 @@ units:
       - { id: "tones-heard", text: { "en": "A short spoken passage in Mizo showing tones" } }
     reading_passages:
       - { id: "tones-text", text: { "en": "A short written text in Mizo showing tones" } }
-  - planned: { id: "lus-questions", theme: "questions", words: 12 }
+  - decks: ["lus-questions", "*"]
+    words: 16
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Mizo on the theme yes, no and questions" } }
     reading_passages:
@@ -50,7 +52,8 @@ units:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Mizo on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Mizo on the theme pronouns and people words" } }
-  - planned: { id: "lus-family", theme: "family", words: 27 }
+  - decks: ["lus-family", "*"]
+    words: 20
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Mizo on the theme family" } }
     reading_passages:
@@ -65,7 +68,8 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Mizo on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Mizo on the theme talking about yourself" } }
-  - planned: { id: "lus-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["lus-everyday-verbs", "*"]
+    words: 33
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Mizo on the theme everyday verbs" } }
     reading_passages:
@@ -80,7 +84,8 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Mizo on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Mizo on the theme quantities" } }
-  - planned: { id: "lus-describing", theme: "describing", words: 43 }
+  - decks: ["lus-describing", "*"]
+    words: 36
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Mizo on the theme describing things and feelings" } }
     reading_passages:
@@ -90,7 +95,8 @@ units:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Mizo showing word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Mizo showing word order" } }
-  - planned: { id: "lus-time", theme: "time", words: 19 }
+  - decks: ["lus-time", "*"]
+    words: 13
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Mizo on the theme time" } }
     reading_passages:
@@ -100,7 +106,8 @@ units:
       - { id: "location-heard", text: { "en": "A short spoken passage in Mizo on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Mizo on the theme location" } }
-  - planned: { id: "lus-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["lus-more-verbs", "*"]
+    words: 19
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Mizo on the theme more verbs" } }
     reading_passages:
@@ -115,12 +122,14 @@ units:
       - { id: "grammar-pronouns-heard", text: { "en": "A short spoken passage in Mizo showing pronouns, number" } }
     reading_passages:
       - { id: "grammar-pronouns-text", text: { "en": "A short written text in Mizo showing pronouns, number" } }
-  - planned: { id: "lus-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["lus-numbers-big", "*"]
+    words: 10
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Mizo on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Mizo on the theme tens and big numbers" } }
-  - planned: { id: "lus-food", theme: "food", words: 69 }
+  - decks: ["lus-food", "*"]
+    words: 19
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Mizo on the theme food" } }
     reading_passages:
@@ -150,12 +159,14 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Mizo on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Mizo on the theme transport" } }
-  - planned: { id: "lus-body", theme: "body", words: 30 }
+  - decks: ["lus-body", "*"]
+    words: 14
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Mizo on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Mizo on the theme body" } }
-  - planned: { id: "lus-places", theme: "places", words: 46 }
+  - decks: ["lus-places", "*"]
+    words: 18
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Mizo on the theme places" } }
     reading_passages:
@@ -165,7 +176,8 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Mizo showing present tense, verb markers" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Mizo showing present tense, verb markers" } }
-  - planned: { id: "lus-things", theme: "things", words: 42 }
+  - decks: ["lus-things", "*"]
+    words: 20
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Mizo on the theme things" } }
     reading_passages:
@@ -180,7 +192,8 @@ units:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Mizo on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Mizo on the theme clothes" } }
-  - planned: { id: "lus-animals", theme: "animals", words: 32 }
+  - decks: ["lus-animals", "*"]
+    words: 21
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Mizo on the theme animals" } }
     reading_passages:
@@ -196,7 +209,8 @@ units:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Mizo on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Mizo on the theme weather" } }
-  - planned: { id: "lus-calendar", theme: "calendar", words: 15 }
+  - decks: ["lus-calendar", "*"]
+    words: 8
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Mizo on the theme calendar" } }
     reading_passages:
