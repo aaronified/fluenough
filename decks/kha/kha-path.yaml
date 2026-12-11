@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the first words (29 words). Every
+# Unit 1 is written: the first words (29 words). Twelve small word units
+# that Wiktionary's Khasi entries could fill are written too (106 cards). Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -24,7 +25,7 @@ schema: 1
 kind: "path"
 id: "kha-path"
 language: "kha"
-description: "Khasi: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Khasi: the planned path to B1. Written so far: the phrasebook, the first words and twelve small word units from Wiktionary's Khasi entries."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -35,17 +36,22 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Khasi showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Khasi showing sound differences" } }
-  - planned: { id: "kha-questions", theme: "questions", words: 12 }
+  - decks: ["kha-questions", "*"]
+    words: 3
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Khasi on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Khasi on the theme yes, no and questions" } }
-  - planned: { id: "kha-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["kha-linking-words", "*"]
+    words: 4
+  - decks: ["kha-pronouns", "*"]
+    words: 2
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Khasi on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Khasi on the theme pronouns and people words" } }
-  - planned: { id: "kha-family", theme: "family", words: 27 }
+  - decks: ["kha-family", "*"]
+    words: 5
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Khasi on the theme family" } }
     reading_passages:
@@ -60,7 +66,8 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Khasi on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Khasi on the theme talking about yourself" } }
-  - planned: { id: "kha-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["kha-everyday-verbs", "*"]
+    words: 20
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Khasi on the theme everyday verbs" } }
     reading_passages:
@@ -75,7 +82,8 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Khasi on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Khasi on the theme quantities" } }
-  - planned: { id: "kha-describing", theme: "describing", words: 43 }
+  - decks: ["kha-describing", "*"]
+    words: 16
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Khasi on the theme describing things and feelings" } }
     reading_passages:
@@ -85,7 +93,8 @@ units:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Khasi showing word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Khasi showing word order" } }
-  - planned: { id: "kha-time", theme: "time", words: 19 }
+  - decks: ["kha-time", "*"]
+    words: 3
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Khasi on the theme time" } }
     reading_passages:
@@ -115,7 +124,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Khasi on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Khasi on the theme tens and big numbers" } }
-  - planned: { id: "kha-food", theme: "food", words: 69 }
+  - decks: ["kha-food", "*"]
+    words: 5
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Khasi on the theme food" } }
     reading_passages:
@@ -145,7 +155,8 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Khasi on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Khasi on the theme transport" } }
-  - planned: { id: "kha-body", theme: "body", words: 30 }
+  - decks: ["kha-body", "*"]
+    words: 10
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Khasi on the theme body" } }
     reading_passages:
@@ -160,7 +171,8 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Khasi showing present tense, verb particles" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Khasi showing present tense, verb particles" } }
-  - planned: { id: "kha-things", theme: "things", words: 42 }
+  - decks: ["kha-things", "*"]
+    words: 12
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Khasi on the theme things" } }
     reading_passages:
@@ -175,7 +187,8 @@ units:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Khasi on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Khasi on the theme clothes" } }
-  - planned: { id: "kha-animals", theme: "animals", words: 32 }
+  - decks: ["kha-animals", "*"]
+    words: 11
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Khasi on the theme animals" } }
     reading_passages:
@@ -281,7 +294,8 @@ units:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Khasi on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Khasi on the theme journey" } }
-  - planned: { id: "kha-nature", theme: "nature", words: 56 }
+  - decks: ["kha-nature", "*"]
+    words: 15
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Khasi on the theme nature" } }
     reading_passages:
