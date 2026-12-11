@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.5] - 2026-12-11
+
 - **Words tab counts words, not entries.** A letter's heading now says how many words it holds, the same as the cards you see, so a word with two meanings counts once.
 
 ## [0.15.4] - 2026-12-07
