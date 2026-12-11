@@ -34,34 +34,40 @@ void main() {
       policy = RetryPolicy(sleep: (d) async => waits.add(d));
     });
 
-    test('tries again after 1, 2 and 4 seconds, four attempts in all', () async {
-      var attempts = 0;
-      await expectLater(
-        policy.run<int>((_) async {
-          attempts++;
-          throw const SocketException('Connection reset by peer');
-        }),
-        throwsA(isA<SocketException>()),
-      );
-      expect(attempts, 4);
-      expect(waits, const <Duration>[
-        Duration(seconds: 1),
-        Duration(seconds: 2),
-        Duration(seconds: 4),
-      ]);
-    });
+    test(
+      'tries again after 1, 2 and 4 seconds, four attempts in all',
+      () async {
+        var attempts = 0;
+        await expectLater(
+          policy.run<int>((_) async {
+            attempts++;
+            throw const SocketException('Connection reset by peer');
+          }),
+          throwsA(isA<SocketException>()),
+        );
+        expect(attempts, 4);
+        expect(waits, const <Duration>[
+          Duration(seconds: 1),
+          Duration(seconds: 2),
+          Duration(seconds: 4),
+        ]);
+      },
+    );
 
-    test('answers as soon as a try gets through, telling it which try', () async {
-      final seen = <int>[];
-      final result = await policy.run<String>((attempt) async {
-        seen.add(attempt);
-        if (attempt < 2) throw TimeoutException('stalled');
-        return 'done';
-      });
-      expect(result, 'done');
-      expect(seen, <int>[0, 1, 2]);
-      expect(waits.length, 2);
-    });
+    test(
+      'answers as soon as a try gets through, telling it which try',
+      () async {
+        final seen = <int>[];
+        final result = await policy.run<String>((attempt) async {
+          seen.add(attempt);
+          if (attempt < 2) throw TimeoutException('stalled');
+          return 'done';
+        });
+        expect(result, 'done');
+        expect(seen, <int>[0, 1, 2]);
+        expect(waits.length, 2);
+      },
+    );
 
     test('retries a dropped connection and a server error, never a 4xx', () {
       for (final e in <Object>[
@@ -149,14 +155,17 @@ void main() {
       expect(hold.holding, isFalse);
     });
 
-    test('a download that begins within the linger keeps the same hold', () async {
-      final work = _Work();
-      final hold = DownloadHold(work, linger: linger);
-      await hold.during(() async {});
-      await hold.during(() async {});
-      await Future<void>.delayed(past);
-      expect(work.calls, <String>['start', 'stop']);
-    });
+    test(
+      'a download that begins within the linger keeps the same hold',
+      () async {
+        final work = _Work();
+        final hold = DownloadHold(work, linger: linger);
+        await hold.during(() async {});
+        await hold.during(() async {});
+        await Future<void>.delayed(past);
+        expect(work.calls, <String>['start', 'stop']);
+      },
+    );
 
     test('a failing start is logged and the download goes on', () async {
       final work = _Work()..failStart = true;

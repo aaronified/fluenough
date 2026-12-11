@@ -97,7 +97,9 @@ class _Server {
       if (name == dropOnce) {
         dropOnce = null;
         final socket = await res.detachSocket(writeHeaders: false);
-        socket.write('HTTP/1.1 200 OK\r\ncontent-length: ${body.length}\r\n\r\n');
+        socket.write(
+          'HTTP/1.1 200 OK\r\ncontent-length: ${body.length}\r\n\r\n',
+        );
         socket.add(body.sublist(0, 100));
         await socket.flush();
         await Future<void>.delayed(const Duration(milliseconds: 30));
@@ -255,7 +257,9 @@ void main() {
     expect(downloader.stateOf('te').phase, AsrInstallPhase.installed);
     final asked = server.ranges.whereType<String>().toList();
     expect(asked, isNotEmpty);
-    final from = int.parse(asked.single.substring('bytes='.length).split('-').first);
+    final from = int.parse(
+      asked.single.substring('bytes='.length).split('-').first,
+    );
     expect(from, greaterThan(0));
     expect(from, lessThanOrEqualTo(100));
   });

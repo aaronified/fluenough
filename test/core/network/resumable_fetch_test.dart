@@ -47,9 +47,7 @@ void main() {
   /// Says it will send the whole file, sends [sent] bytes and hangs up.
   Future<void> dropAfter(HttpRequest request, int sent) async {
     final socket = await request.response.detachSocket(writeHeaders: false);
-    socket.write(
-      'HTTP/1.1 200 OK\r\ncontent-length: ${_data.length}\r\n\r\n',
-    );
+    socket.write('HTTP/1.1 200 OK\r\ncontent-length: ${_data.length}\r\n\r\n');
     socket.add(_data.sublist(0, sent));
     await socket.flush();
     // Let the bytes reach the client before the hang-up.
@@ -87,19 +85,22 @@ void main() {
     expect(from, lessThanOrEqualTo(1500));
   });
 
-  test('starts again when the server ignores the Range and sends all', () async {
-    serve = (request, n) async {
-      if (n == 1) return dropAfter(request, 1500);
-      final res = request.response;
-      res.contentLength = _data.length;
-      res.add(_data);
-      await res.close();
-    };
-    final fetched = await fetcher().fetch('decks/x.yaml');
-    expect(fetched.bytes, _data);
-    expect(ranges.length, 2);
-    expect(ranges.last, isNotNull);
-  });
+  test(
+    'starts again when the server ignores the Range and sends all',
+    () async {
+      serve = (request, n) async {
+        if (n == 1) return dropAfter(request, 1500);
+        final res = request.response;
+        res.contentLength = _data.length;
+        res.add(_data);
+        await res.close();
+      };
+      final fetched = await fetcher().fetch('decks/x.yaml');
+      expect(fetched.bytes, _data);
+      expect(ranges.length, 2);
+      expect(ranges.last, isNotNull);
+    },
+  );
 
   test('gives up after four attempts, waiting 1, 2 and 4 seconds, and says '
       'offline', () async {

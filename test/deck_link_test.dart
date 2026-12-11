@@ -266,7 +266,10 @@ void main() {
       final got = await fetcher.fetch(Uri.parse('https://a.org/d.yaml'));
       expect(got.failure, isNull);
       expect(asked.length, 3);
-      expect(waits, const <Duration>[Duration(seconds: 1), Duration(seconds: 2)]);
+      expect(waits, const <Duration>[
+        Duration(seconds: 1),
+        Duration(seconds: 2),
+      ]);
 
       asked.clear();
       final down = _fetcher(

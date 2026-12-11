@@ -36,8 +36,7 @@ class RetryPolicy {
   static Future<void> _sleep(Duration wait) => Future<void>.delayed(wait);
 
   /// Whether [e] is a connection that dropped, reset or timed out.
-  static bool isTransientError(Object e) =>
-      e is HttpStatusException
+  static bool isTransientError(Object e) => e is HttpStatusException
       ? isTransientStatus(e.status)
       : e is SocketException ||
             e is TimeoutException ||

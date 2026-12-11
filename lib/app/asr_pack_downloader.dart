@@ -101,19 +101,17 @@ class AsrPackDownloader implements AsrPackInstaller {
   Future<AsrManifest> _loadManifest() async {
     final kept = _manifest;
     if (kept != null) return kept;
-    final response = await retry.run<http.Response>(
-      (_) async {
-        final r = await _client.get(manifestUrl).timeout(stallTimeout);
-        if (RetryPolicy.isTransientStatus(r.statusCode)) {
-          throw HttpStatusException(
-            r.statusCode,
-            'manifest answered ${r.statusCode}',
-            uri: manifestUrl,
-          );
-        }
-        return r;
-      },
-    );
+    final response = await retry.run<http.Response>((_) async {
+      final r = await _client.get(manifestUrl).timeout(stallTimeout);
+      if (RetryPolicy.isTransientStatus(r.statusCode)) {
+        throw HttpStatusException(
+          r.statusCode,
+          'manifest answered ${r.statusCode}',
+          uri: manifestUrl,
+        );
+      }
+      return r;
+    });
     if (response.statusCode != 200) {
       throw HttpException(
         'manifest answered ${response.statusCode}',
