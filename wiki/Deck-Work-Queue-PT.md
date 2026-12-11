@@ -24,9 +24,9 @@ Decisions made by the builder:
 
 ## 2. Built
 
-613 cards (`pt-0032` to `pt-0652`), 24 word decks in 24 units: questions 12, pronouns 26, family 27, numbers 1 20 18, about me 8, everyday verbs 36, adverbs 54, quantities 23, describing 43, time 19, location 6, more verbs 35, work 21, numbers big 12, food 66, market 8, directions 9, transport 9, body 30, places 46, things 41, home 21, clothes 21, animals 32.
+613 cards (`pt-0032` to `pt-0652`), 24 word decks in 24 units: about me 8, adverbs 51, animals 32, body 30, clothes 21, describing 43, directions 9, everyday verbs 36, family 25, food 66, home 21, location 6, market 8, more verbs 35, numbers 1 20 18, numbers big 12, places 46, pronouns 23, quantities 23, questions 10, things 41, time 19, transport 9, work 21.
 
-Unfilled slots against the plan (source ran out): pronouns 26 of 36, numbers 1-20 18 of 22, quantities 23 of 33, location 6 of 15, numbers-big 12 of 14, food 66 of 69, directions 9 of 13, clothes 21 of 28, groceries 0 of 17. The 690 planned words were not reached (621 built): Wiktionary's categories are thin for these units and nothing was composed.
+Unfilled slots against the plan (source ran out): pronouns 23 of 36, numbers 1-20 18 of 22, quantities 23 of 33, location 6 of 15, numbers-big 12 of 14, food 66 of 69, directions 9 of 13, clothes 21 of 28, groceries 0 of 17. The 690 planned words were not reached (621 built): Wiktionary's categories are thin for these units and nothing was composed.
 
 ## 3. Final state
 
