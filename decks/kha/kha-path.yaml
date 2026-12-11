@@ -11,8 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the first words (29 words). Twelve small word units
-# that Wiktionary's Khasi entries could fill are written too (106 cards). Every
+# Unit 1 is written: the first words (29 words). Eleven small word units
+# that Wiktionary's Khasi entries could fill are written too (102 cards). Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -25,7 +25,7 @@ schema: 1
 kind: "path"
 id: "kha-path"
 language: "kha"
-description: "Khasi: the planned path to B1. Written so far: the phrasebook, the first words and twelve small word units from Wiktionary's Khasi entries."
+description: "Khasi: the planned path to B1. Written so far: the phrasebook, the first words and eleven small word units from Wiktionary's Khasi entries."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -42,8 +42,6 @@ units:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Khasi on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Khasi on the theme yes, no and questions" } }
-  - decks: ["kha-linking-words", "*"]
-    words: 4
   - decks: ["kha-pronouns", "*"]
     words: 2
     listening_passages:
