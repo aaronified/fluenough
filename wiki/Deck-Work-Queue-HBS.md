@@ -25,9 +25,9 @@ Decisions made by the builder:
 
 ## 2. Built
 
-742 cards (`hbs-0031` to `hbs-0772`), 24 word decks in 24 units: questions 13, pronouns 46, about me 13, family 27, numbers 1 20 21, numbers big 17, everyday verbs 35, adverbs 46, quantities 21, describing 66, time 33, location 27, more verbs 51, work 35, food 72, market 14, directions 16, transport 15, body 29, places 32, home 26, things 22, clothes 29, animals 36.
+733 cards (`hbs-0031` to `hbs-0763`), 24 word decks in 24 units: questions 12, pronouns 44, about me 13, family 24, numbers 1 20 21, numbers big 17, everyday verbs 35, adverbs 45, quantities 21, describing 65, time 33, location 27, more verbs 51, work 35, food 71, market 14, directions 16, transport 15, body 29, places 32, home 26, things 22, clothes 29, animals 36.
 
-The planned count of about 690 was exceeded.
+The planned count of about 690 was exceeded. One Sonnet review: kamo, svekar, tast and dever (archaic or rare) and ja, ti, vrlo, dobar, voda (already in the first words) were dropped; eleven glosses were corrected (nijedan, zar, nositi, sat, težak, gotovo, zemlja, pismo, jelo, kartica).
 
 ## 3. Final state
 
