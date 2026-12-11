@@ -32,9 +32,9 @@ Decisions made by the builder:
 | body | 14 |
 | things | 20 |
 | places | 18 |
-| describing (with colours) | 32 |
+| describing (with colours) | 36 |
 | everyday-verbs | 33 |
-| more-verbs | 18 |
+| more-verbs | 19 |
 | questions | 16 |
 
 247 cards (`lus-1100` to `lus-1346`).
