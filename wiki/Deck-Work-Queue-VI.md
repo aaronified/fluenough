@@ -26,7 +26,7 @@ Decisions made by the builder:
 
 ## 2. Built
 
-1,133 cards (`vi-0032` to `vi-1164`) in 24 word decks: questions 15, pronouns 37, family 42, numbers 1-20 24, about me 16, everyday verbs 53, adverbs 72, quantities 30, describing 108, time 51, location 26, more verbs 98, work 54, numbers big 8, food 100, market 20, directions 14, transport 30, body 61, places 60, things 79, home 32, clothes 36, animals 67.
+1,108 cards (`vi-0032` to `vi-1139`) in 24 word decks: questions 14, pronouns 35, family 42, numbers 1 20 22, about me 16, everyday verbs 53, adverbs 69, quantities 28, describing 105, time 49, location 26, more verbs 96, work 54, numbers big 8, food 98, market 20, directions 14, transport 29, body 61, places 60, things 77, home 31, clothes 36, animals 65.
 
 Against the plan (about +690 words) the build is well over, because the hand-named lists were generous; several units run over plan. Where the source ran out: numbers-big 8 of 14 (Wiktionary has no entries for ba mươi, bốn mươi and the like, which are compositions), groceries 0 of 17, directions 14 of 13 (met).
 
@@ -35,6 +35,8 @@ Against the plan (about +690 words) the build is well over, because the hand-nam
 | PR | Base | What |
 |---|---|---|
 | #2023 | decks-live | 24 word decks and English layers, the path, `docs/review-queue/vi.md` |
+
+The one Sonnet review found blocking defects (wrong-sense and definition glosses, duplicates of first-words cards); glosses were replaced by other verbatim Wiktionary senses where one existed and the card dropped where none did (bút, thước, bận, khóa, hết and others). Two IPA values the reviewer doubted (cừu, cà rốt) are Wiktionary's own and left as given.
 
 Left for the owner: a Vietnamese speaker's review of `docs/review-queue/vi.md` (especially whether the words are A1 level, the kinship-pronoun glosses, regional tags, and the sense picked for polysemous words). Branch to delete after merge: `decks/vi-a1-wave1`.
 
