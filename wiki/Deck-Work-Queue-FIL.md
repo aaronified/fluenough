@@ -20,13 +20,14 @@ Decisions made by the builder:
 - **Aspect and stem notes (owner: say when a word changes its stem):** verbs carry the complete, progressive and contemplative forms from the head line (kumain, kumakain, kakain) and Wiktionary's verb type; adjectives carry the plural and the root (maganda: plural magaganda, root ganda); an affix breakdown is given only where Wiktionary's etymology gives one.
 - **Examples:** none. The validator wants a `bases` entry for every word of an example; Tatoeba sentences come without them and composing lemma data is not allowed.
 - **Hyphenated words dropped:** the validator splits a word at the hyphen and wants each part as a card, so kamag-anak, mag-asawa, labing-isa, labing-apat, labing-anim, mag-aral, mag-isip, mag-alala, madaling-araw and kulay-abo were left out (the teens 11, 14 and 16 are therefore missing; the other teens are single words).
+- **Dropped after the review:** kanina and kailanman (Wiktionary's only sense is wrong or vague: "recently", "whenever"), rito and roon (allomorphs of dito and doon), lamang, kaagad, sumulat, tiyo, salapi, trabahador, suweldo, pamasahe (near-duplicates), panulat and gamit (rare or not the everyday sense). Colour words use the colour sense (kahel, lila); inclusive and exclusive "we" are marked on the glosses.
 - **Not built:** examples, grammar units, sound and script decks (Baybayin is not in the language entry), units after the A1 mark (A2 and B1 are outside the owner ceiling).
 
 ## 2. Built
 
-705 cards (`fil-0032` to `fil-0736`) in 25 word decks: questions 18, pronouns 38, family 31, numbers 1-20 23, about me 9, everyday verbs 38, adverbs 48, quantities 17, describing 59, time 18, location 18, more verbs 36, work 22, numbers big 13, food 69, groceries 12, market 11, directions 12, transport 17, body 34, places 35, things 47, home 16, clothes 26, animals 38.
+691 cards (`fil-0032` to `fil-0722`) in 25 word decks: questions 18, pronouns 38, family 30, numbers 1-20 23, about me 9, everyday verbs 38, adverbs 42, quantities 17, describing 59, time 18, location 18, more verbs 35, work 20, numbers big 13, food 69, groceries 12, market 10, directions 12, transport 16, body 34, places 35, things 45, home 16, clothes 26, animals 38.
 
-Where the source ran out against the plan: pronouns and people words run over (38 of 36), the rest are at or under their plan; the plan's 690 words are exceeded (705 built).
+Where the source ran out against the plan: pronouns and people words run over (38 of 36), the rest are at or under their plan; the plan's 690 words are exceeded (691 built).
 
 ## 3. Final state
 
