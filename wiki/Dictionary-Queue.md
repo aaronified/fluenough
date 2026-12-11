@@ -36,7 +36,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Kashmiri (`ks`) | Kashmiri | 4.7 MB | perso_arabic | merged 2026-12-05/06 (live on decks-live) | 1,487 entries; Devanagari forms carried |
 | Konkani (`kok`) | Konkani | 3.0 MB | devanagari | merged 2026-12-05/06 (live on decks-live) | 1,135 entries; Kannada forms carried |
 | Manipuri (`mni`) | Manipuri | 1.0 MB | meitei_mayek (entry reordered, #1992) | skipped: waits on the owner decision, see [Deck-Work-Queue-MNI](Deck-Work-Queue-MNI.md) | Bengali 0 entries; Meitei Mayek would give 611 |
-| Mizo (`lus`) | Mizo | 0.8 MB | latin | merged 2026-12-05/06 (live on decks-live) | 742 entries |
+| Mizo (`lus`) | Mizo | 0.8 MB | latin | merged 2026-12-05/06 (live on decks-live) | 742 entries; its Wiktionary entries also fed 13 word units in the decks (see [Deck-Work-Queue-LUS](Deck-Work-Queue-LUS.md)) |
 | Magahi (`mag`) | Magahi | 1.2 MB | devanagari | merged 2026-12-05/06 (live on decks-live) | 803/821 records are Kaithi, not a listed script (owner decision: Kaithi headwords); extract is 805 Kaithi, 18 Devanagari |
 | Catalan (`ca`) | Catalan | 247.2 MB | latin | merged 2026-12-05/06 (live on decks-live); block-list rebuild #1950 merged (audit hits 5 → 0) | 31,590 entries |
 | Swedish (`sv`) | Swedish | 360.0 MB | latin | merged in integration 2 #1932 | 55,195 entries |
