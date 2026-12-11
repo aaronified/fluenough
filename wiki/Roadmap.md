@@ -263,26 +263,10 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#959](https://github.com/aaronified/fluenough/issues/959) Paths and starter decks (first words and phrases) for every planned language
 - [#1103](https://github.com/aaronified/fluenough/issues/1103) Play Store release: paid colour themes, pure black and wallpaper colours (free on GitHub)
 - [#1132](https://github.com/aaronified/fluenough/issues/1132) Placement: make the sentence fill-in (F28) pass the audit so it can be asked
-- [#1169](https://github.com/aaronified/fluenough/issues/1169) Language: Bodo: full deck format
-- [#1170](https://github.com/aaronified/fluenough/issues/1170) Language: Dogri: full deck format
-- [#1173](https://github.com/aaronified/fluenough/issues/1173) Language: Kashmiri: full deck format
 - [#1174](https://github.com/aaronified/fluenough/issues/1174) Language: Konkani: full deck format
-- [#1175](https://github.com/aaronified/fluenough/issues/1175) Language: Maithili: full deck format
 - [#1176](https://github.com/aaronified/fluenough/issues/1176) Language: Manipuri: full deck format
-- [#1179](https://github.com/aaronified/fluenough/issues/1179) Language: Sindhi: full deck format
-- [#1180](https://github.com/aaronified/fluenough/issues/1180) Language: Bhojpuri: full deck format
-- [#1181](https://github.com/aaronified/fluenough/issues/1181) Language: Tulu: full deck format
-- [#1182](https://github.com/aaronified/fluenough/issues/1182) Language: Rajasthani: full deck format
 - [#1183](https://github.com/aaronified/fluenough/issues/1183) Language: Magahi: full deck format
-- [#1184](https://github.com/aaronified/fluenough/issues/1184) Language: Chhattisgarhi: full deck format
-- [#1185](https://github.com/aaronified/fluenough/issues/1185) Language: Awadhi: full deck format
-- [#1186](https://github.com/aaronified/fluenough/issues/1186) Language: Haryanvi: full deck format
-- [#1187](https://github.com/aaronified/fluenough/issues/1187) Language: Kumaoni: full deck format
-- [#1188](https://github.com/aaronified/fluenough/issues/1188) Language: Garhwali: full deck format
 - [#1189](https://github.com/aaronified/fluenough/issues/1189) Language: Mizo: full deck format
-- [#1190](https://github.com/aaronified/fluenough/issues/1190) Language: Khasi: full deck format
-- [#1191](https://github.com/aaronified/fluenough/issues/1191) Language: Goan Konkani: full deck format
-- [#1193](https://github.com/aaronified/fluenough/issues/1193) Language: Toki Pona: full deck format
 - [#1194](https://github.com/aaronified/fluenough/issues/1194) Language: Lojban: full deck format
 - [#1195](https://github.com/aaronified/fluenough/issues/1195) Language: Interslavic: full deck format
 - [#1196](https://github.com/aaronified/fluenough/issues/1196) Language: Afrikaans: full deck format
@@ -290,7 +274,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1198](https://github.com/aaronified/fluenough/issues/1198) Language: Ukrainian: full deck format
 - [#1199](https://github.com/aaronified/fluenough/issues/1199) Language: Indonesian: full deck format
 - [#1200](https://github.com/aaronified/fluenough/issues/1200) Language: Persian: full deck format
-- [#1201](https://github.com/aaronified/fluenough/issues/1201) Language: Pashto: full deck format
 - [#1202](https://github.com/aaronified/fluenough/issues/1202) Language: Mycenaean Greek: full deck format
 - [#1203](https://github.com/aaronified/fluenough/issues/1203) Language: Sumerian: full deck format
 - [#1204](https://github.com/aaronified/fluenough/issues/1204) Language: Egyptian: full deck format
@@ -304,6 +287,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1213](https://github.com/aaronified/fluenough/issues/1213) Language: Pali: full deck format
 - [#1214](https://github.com/aaronified/fluenough/issues/1214) Language: Aramaic (Imperial): full deck format
 - [#1215](https://github.com/aaronified/fluenough/issues/1215) Language: Ashokan Prakrit: full deck format
+- [#2017](https://github.com/aaronified/fluenough/issues/2017) Languages complete: resource-limited or at B1 (nothing more to add)
 
 ## Plans
 
