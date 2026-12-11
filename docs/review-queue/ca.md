@@ -1,5 +1,7 @@
 # Review queue: Catalan (ca)
+
 Facets a deck builder doubts, for a Catalan reviewer. See [README](README.md). Rows are removed when a reviewer settles the card.
+
 | card id | unit | question for the reviewer | raised by | date |
 |---|---|---|---|---|
 | course-wide | all new units (ca-0032 to ca-0791) | meaning: every gloss is Wiktionary's sense of the word (parenthetical notes shortened, long glosses cut), not checked by a Catalan speaker; confirm each is the everyday meaning | Sonnet builder (ca A1 wave 1) | 2026-12-11 |
