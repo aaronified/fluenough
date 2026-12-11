@@ -11,8 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
+# Unit 1 is written: the phrasebook and the first words (10 words), and so are
+# 24 word units up to the A1 mark (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
@@ -24,7 +24,7 @@ schema: 1
 kind: "path"
 id: "vi-path"
 language: "vi"
-description: "Vietnamese: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Vietnamese: the planned path to B1. Written so far: the phrasebook, the first words and 24 word units that Wiktionary could fill."
 genders: []
 alphabet: []
 units:
@@ -40,47 +40,56 @@ units:
       - { id: "tones-heard", text: { "en": "A short spoken passage in Vietnamese showing tones" } }
     reading_passages:
       - { id: "tones-text", text: { "en": "A short written text in Vietnamese showing tones" } }
-  - planned: { id: "vi-questions", theme: "questions", words: 12 }
+  - decks: ["vi-questions", "*"]
+    words: 15
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Vietnamese on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Vietnamese on the theme yes, no and questions" } }
-  - planned: { id: "vi-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["vi-pronouns", "*"]
+    words: 37
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Vietnamese on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Vietnamese on the theme pronouns and people words" } }
-  - planned: { id: "vi-family", theme: "family", words: 27 }
+  - decks: ["vi-family", "*"]
+    words: 42
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Vietnamese on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Vietnamese on the theme family" } }
-  - planned: { id: "vi-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["vi-numbers-1-20", "*"]
+    words: 24
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Vietnamese on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Vietnamese on the theme numbers 1 to 20" } }
-  - planned: { id: "vi-about-me", theme: "about-me", words: 8 }
+  - decks: ["vi-about-me", "*"]
+    words: 16
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Vietnamese on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Vietnamese on the theme talking about yourself" } }
-  - planned: { id: "vi-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["vi-everyday-verbs", "*"]
+    words: 53
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Vietnamese on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Vietnamese on the theme everyday verbs" } }
-  - planned: { id: "vi-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["vi-adverbs", "*"]
+    words: 72
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Vietnamese on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Vietnamese on the theme adverbs" } }
-  - planned: { id: "vi-quantities", theme: "quantities", words: 33 }
+  - decks: ["vi-quantities", "*"]
+    words: 30
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Vietnamese on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Vietnamese on the theme quantities" } }
-  - planned: { id: "vi-describing", theme: "describing", words: 43 }
+  - decks: ["vi-describing", "*"]
+    words: 108
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Vietnamese on the theme describing things and feelings" } }
     reading_passages:
@@ -90,22 +99,26 @@ units:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Vietnamese showing word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Vietnamese showing word order" } }
-  - planned: { id: "vi-time", theme: "time", words: 19 }
+  - decks: ["vi-time", "*"]
+    words: 51
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Vietnamese on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Vietnamese on the theme time" } }
-  - planned: { id: "vi-location", theme: "location", words: 15 }
+  - decks: ["vi-location", "*"]
+    words: 26
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Vietnamese on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Vietnamese on the theme location" } }
-  - planned: { id: "vi-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["vi-more-verbs", "*"]
+    words: 98
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Vietnamese on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Vietnamese on the theme more verbs" } }
-  - planned: { id: "vi-work", theme: "work", words: 21 }
+  - decks: ["vi-work", "*"]
+    words: 54
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Vietnamese on the theme work" } }
     reading_passages:
@@ -115,12 +128,14 @@ units:
       - { id: "grammar-kinship-pronouns-heard", text: { "en": "A short spoken passage in Vietnamese showing kinship pronouns" } }
     reading_passages:
       - { id: "grammar-kinship-pronouns-text", text: { "en": "A short written text in Vietnamese showing kinship pronouns" } }
-  - planned: { id: "vi-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["vi-numbers-big", "*"]
+    words: 8
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Vietnamese on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Vietnamese on the theme tens and big numbers" } }
-  - planned: { id: "vi-food", theme: "food", words: 69 }
+  - decks: ["vi-food", "*"]
+    words: 100
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Vietnamese on the theme food" } }
     reading_passages:
@@ -130,7 +145,8 @@ units:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Vietnamese on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Vietnamese on the theme groceries" } }
-  - planned: { id: "vi-market", theme: "market", words: 8 }
+  - decks: ["vi-market", "*"]
+    words: 20
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Vietnamese on the theme market" } }
     reading_passages:
@@ -140,22 +156,26 @@ units:
       - { id: "grammar-classifiers-heard", text: { "en": "A short spoken passage in Vietnamese showing classifiers" } }
     reading_passages:
       - { id: "grammar-classifiers-text", text: { "en": "A short written text in Vietnamese showing classifiers" } }
-  - planned: { id: "vi-directions", theme: "directions", words: 13 }
+  - decks: ["vi-directions", "*"]
+    words: 14
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Vietnamese on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Vietnamese on the theme directions" } }
-  - planned: { id: "vi-transport", theme: "transport", words: 9 }
+  - decks: ["vi-transport", "*"]
+    words: 30
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Vietnamese on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Vietnamese on the theme transport" } }
-  - planned: { id: "vi-body", theme: "body", words: 30 }
+  - decks: ["vi-body", "*"]
+    words: 61
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Vietnamese on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Vietnamese on the theme body" } }
-  - planned: { id: "vi-places", theme: "places", words: 46 }
+  - decks: ["vi-places", "*"]
+    words: 60
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Vietnamese on the theme places" } }
     reading_passages:
@@ -165,22 +185,26 @@ units:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Vietnamese showing negation" } }
     reading_passages:
       - { id: "grammar-negation-text", text: { "en": "A short written text in Vietnamese showing negation" } }
-  - planned: { id: "vi-things", theme: "things", words: 42 }
+  - decks: ["vi-things", "*"]
+    words: 79
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Vietnamese on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Vietnamese on the theme things" } }
-  - planned: { id: "vi-home", theme: "home", words: 21 }
+  - decks: ["vi-home", "*"]
+    words: 32
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Vietnamese on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Vietnamese on the theme home" } }
-  - planned: { id: "vi-clothes", theme: "clothes", words: 28 }
+  - decks: ["vi-clothes", "*"]
+    words: 36
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Vietnamese on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Vietnamese on the theme clothes" } }
-  - planned: { id: "vi-animals", theme: "animals", words: 32 }
+  - decks: ["vi-animals", "*"]
+    words: 67
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Vietnamese on the theme animals" } }
     reading_passages:
