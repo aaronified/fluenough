@@ -167,7 +167,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "đôi", base: "đôi" }, { word: "khi", base: "khi" }]
   - id: "vi-0239"
     target: "ít khi"
     ipa: "ʔit̚˧˦ xi˧˧"
@@ -175,7 +175,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "ít", base: "ít" }, { word: "khi", base: "khi" }]
   - id: "vi-0240"
     target: "lại"
     ipa: "laːj˧˨ʔ"
@@ -295,7 +295,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "thực", base: "thực" }, { word: "sự", base: "sự" }]
   - id: "vi-0255"
     target: "hoàn toàn"
     ipa: "hwaːn˨˩ twaːn˨˩"
@@ -303,7 +303,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "hoàn", base: "hoàn" }, { word: "toàn", base: "toàn" }]
   - id: "vi-0256"
     target: "nhiều"
     ipa: "ɲiəw˨˩"
@@ -439,7 +439,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "bởi", base: "bởi" }, { word: "vì", base: "vì" }]
   - id: "vi-0273"
     target: "cho nên"
     ipa: "t͡ɕɔ˧˧ nen˧˧"
@@ -447,7 +447,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "cho", base: "cho" }, { word: "nên", base: "nên" }]
   - id: "vi-0274"
     target: "tuy"
     ipa: "twi˧˧"
@@ -463,7 +463,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "mặc", base: "mặc" }, { word: "dù", base: "dù" }]
   - id: "vi-0276"
     target: "đúng"
     ipa: "ʔɗʊwŋ͡m˧˦"
@@ -487,7 +487,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "chắc", base: "chắc" }, { word: "chắn", base: "chắn" }]
   - id: "vi-0279"
     target: "có lẽ"
     ipa: "kɔ˧˦ lɛ˦ˀ˥"
@@ -495,7 +495,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "có", base: "có" }, { word: "lẽ", base: "lẽ" }]
   - id: "vi-0280"
     target: "có thể"
     ipa: "kɔ˧˦ tʰe˧˩"
@@ -503,7 +503,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "có", base: "có" }, { word: "thể", base: "thể" }]
   - id: "vi-0281"
     target: "phải"
     ipa: "faːj˧˩"
@@ -519,7 +519,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "đầu", base: "đầu" }, { word: "tiên", base: "tiên" }]
   - id: "vi-0283"
     target: "cuối cùng"
     ipa: "kuəj˧˦ kʊwŋ͡m˨˩"
@@ -527,7 +527,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "cuối", base: "cuối" }, { word: "cùng", base: "cùng" }]
   - id: "vi-0284"
     target: "trước tiên"
     ipa: "t͡ɕɨək̚˧˦ tiən˧˧"
@@ -535,7 +535,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "trước", base: "trước" }, { word: "tiên", base: "tiên" }]
   - id: "vi-0285"
     target: "sau đó"
     ipa: "saw˧˧ ʔɗɔ˧˦"
@@ -543,7 +543,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "sau", base: "sau" }, { word: "đó", base: "đó" }]
   - id: "vi-0286"
     target: "lúc đó"
     ipa: "lʊwk͡p̚˧˦ ʔɗɔ˧˦"
@@ -551,7 +551,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "lúc", base: "lúc" }, { word: "đó", base: "đó" }]
   - id: "vi-0287"
     target: "bây giờ"
     ipa: "ʔɓəj˧˧ zəː˨˩"
@@ -559,7 +559,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "bây", base: "bây" }, { word: "giờ", base: "giờ" }]
   - id: "vi-0288"
     target: "ngay lập tức"
     ipa: "ŋaj˧˧ ləp̚˧˨ʔ tɨk̚˧˦"
@@ -567,7 +567,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "ngay", base: "ngay" }, { word: "lập", base: "lập" }, { word: "tức", base: "tức" }]
   - id: "vi-0289"
     target: "liên tục"
     ipa: "liən˧˧ tʊwk͡p̚˧˨ʔ"
@@ -575,7 +575,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "liên", base: "liên" }, { word: "tục", base: "tục" }]
   - id: "vi-0290"
     target: "thỉnh thoảng"
     ipa: "tʰïŋ˧˩ tʰwaːŋ˧˩"
@@ -583,4 +583,4 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "thỉnh", base: "thỉnh" }, { word: "thoảng", base: "thoảng" }]

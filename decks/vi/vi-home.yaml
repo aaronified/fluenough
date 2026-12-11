@@ -15,7 +15,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "phòng", base: "phòng" }, { word: "khách", base: "khách" }]
   - id: "vi-1031"
     target: "nhà bếp"
     ipa: "ɲaː˨˩ ʔɓep̚˧˦"
@@ -23,7 +23,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "nhà", base: "nhà" }, { word: "bếp", base: "bếp" }]
   - id: "vi-1032"
     target: "phòng tắm"
     ipa: "fawŋ͡m˨˩ tam˧˦"
@@ -31,7 +31,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "phòng", base: "phòng" }, { word: "tắm", base: "tắm" }]
   - id: "vi-1033"
     target: "cửa"
     ipa: "kɨə˧˩"
@@ -47,7 +47,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "cửa", base: "cửa" }, { word: "sổ", base: "sổ" }]
   - id: "vi-1035"
     target: "tường"
     ipa: "tɨəŋ˨˩"
@@ -71,7 +71,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "sàn", base: "sàn" }, { word: "nhà", base: "nhà" }]
   - id: "vi-1038"
     target: "mái"
     ipa: "maːj˧˦"
@@ -95,7 +95,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "cầu", base: "cầu" }, { word: "thang", base: "thang" }]
   - id: "vi-1041"
     target: "giường"
     ipa: "zɨəŋ˨˩"
@@ -175,7 +175,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "hàng", base: "hàng" }, { word: "rào", base: "rào" }]
   - id: "vi-1051"
     target: "khóa"
     ipa: "xwaː˧˦"
@@ -191,7 +191,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "căn", base: "căn" }, { word: "hộ", base: "hộ" }]
   - id: "vi-1053"
     target: "ban công"
     ipa: "ʔɓaːn˧˧ kəwŋ͡m˧˧"
@@ -199,7 +199,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "ban", base: "ban" }, { word: "công", base: "công" }]
   - id: "vi-1054"
     target: "hành lang"
     ipa: "hajŋ̟˨˩ laːŋ˧˧"
@@ -207,7 +207,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "hành", base: "hành" }, { word: "lang", base: "lang" }]
   - id: "vi-1055"
     target: "điện"
     ipa: "ʔɗiən˧˨ʔ"
@@ -231,7 +231,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "bàn", base: "bàn" }, { word: "ăn", base: "ăn" }]
   - id: "vi-1058"
     target: "chậu"
     ipa: "t͡ɕəw˧˨ʔ"
@@ -247,7 +247,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "thùng", base: "thùng" }, { word: "rác", base: "rác" }]
   - id: "vi-1060"
     target: "chổi"
     ipa: "t͡ɕoj˧˩"

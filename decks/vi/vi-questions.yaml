@@ -55,7 +55,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "tại", base: "tại" }, { word: "sao", base: "sao" }]
   - id: "vi-0038"
     target: "bao giờ"
     ipa: "ʔɓaːw˧˧ zəː˨˩"
@@ -63,7 +63,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "bao", base: "bao" }, { word: "giờ", base: "giờ" }]
   - id: "vi-0039"
     target: "khi nào"
     ipa: "xi˧˧ naːw˨˩"
@@ -71,7 +71,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "khi", base: "khi" }, { word: "nào", base: "nào" }]
   - id: "vi-0040"
     target: "bao nhiêu"
     ipa: "ʔɓaːw˧˧ ɲiəw˧˧"
@@ -79,7 +79,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }]
   - id: "vi-0041"
     target: "mấy"
     ipa: "məj˧˦"
@@ -95,7 +95,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "ở", base: "ở" }, { word: "đâu", base: "đâu" }]
   - id: "vi-0043"
     target: "vì sao"
     ipa: "vi˨˩ saːw˧˧"
@@ -103,7 +103,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "vì", base: "vì" }, { word: "sao", base: "sao" }]
   - id: "vi-0044"
     target: "bao lâu"
     ipa: "ʔɓaːw˧˧ ləw˧˧"
@@ -111,7 +111,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "bao", base: "bao" }, { word: "lâu", base: "lâu" }]
   - id: "vi-0045"
     target: "hả"
     ipa: "haː˧˩"

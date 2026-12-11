@@ -47,7 +47,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "chúng", base: "chúng" }, { word: "tôi", base: "tôi" }]
   - id: "vi-0052"
     target: "chúng ta"
     ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧"
@@ -55,7 +55,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "chúng", base: "chúng" }, { word: "ta", base: "ta" }]
   - id: "vi-0053"
     target: "chúng mình"
     ipa: "t͡ɕʊwŋ͡m˧˦ mïŋ˨˩"
@@ -63,7 +63,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "chúng", base: "chúng" }, { word: "mình", base: "mình" }]
   - id: "vi-0054"
     target: "bạn"
     ipa: "ʔɓaːn˧˨ʔ"
@@ -159,7 +159,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "người", base: "người" }, { word: "ta", base: "ta" }]
   - id: "vi-0066"
     target: "các"
     ipa: "kaːk̚˧˦"
@@ -239,7 +239,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "tất", base: "tất" }, { word: "cả", base: "cả" }]
   - id: "vi-0076"
     target: "mọi người"
     ipa: "mɔj˧˨ʔ ŋɨəj˨˩"
@@ -247,7 +247,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "mọi", base: "mọi" }, { word: "người", base: "người" }]
   - id: "vi-0077"
     target: "nhau"
     ipa: "ɲaw˧˧"
@@ -271,7 +271,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "đàn", base: "đàn" }, { word: "ông", base: "ông" }]
   - id: "vi-0080"
     target: "đàn bà"
     ipa: "ʔɗaːn˨˩ ʔɓaː˨˩"
@@ -279,7 +279,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "đàn", base: "đàn" }, { word: "bà", base: "bà" }]
   - id: "vi-0081"
     target: "phụ nữ"
     ipa: "fu˧˨ʔ nɨ˦ˀ˥"
@@ -287,7 +287,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "phụ", base: "phụ" }, { word: "nữ", base: "nữ" }]
   - id: "vi-0082"
     target: "cô gái"
     ipa: "ko˧˧ ɣaːj˧˦"
@@ -295,7 +295,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "cô", base: "cô" }, { word: "gái", base: "gái" }]
   - id: "vi-0083"
     target: "chàng trai"
     ipa: "t͡ɕaːŋ˨˩ t͡ɕaːj˧˧"
@@ -303,4 +303,4 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "chàng", base: "chàng" }, { word: "trai", base: "trai" }]

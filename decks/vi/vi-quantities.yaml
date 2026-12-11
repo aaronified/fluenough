@@ -31,7 +31,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "một", base: "một" }, { word: "vài", base: "vài" }]
   - id: "vi-0294"
     target: "một số"
     ipa: "mot̚˧˨ʔ so˧˦"
@@ -39,7 +39,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "một", base: "một" }, { word: "số", base: "số" }]
   - id: "vi-0295"
     target: "một ít"
     ipa: "mot̚˧˨ʔ ʔit̚˧˦"
@@ -47,7 +47,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "một", base: "một" }, { word: "ít", base: "ít" }]
   - id: "vi-0296"
     target: "đủ"
     ipa: "ʔɗu˧˩"
@@ -103,7 +103,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "toàn", base: "toàn" }, { word: "bộ", base: "bộ" }]
   - id: "vi-0303"
     target: "tổng"
     ipa: "təwŋ͡m˧˩"
@@ -143,7 +143,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "một", base: "một" }, { word: "chút", base: "chút" }]
   - id: "vi-0308"
     target: "vô số"
     ipa: "vo˧˧ so˧˦"
@@ -151,7 +151,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "vô", base: "vô" }, { word: "số", base: "số" }]
   - id: "vi-0309"
     target: "kém"
     ipa: "kɛm˧˦"
@@ -199,7 +199,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "gần", base: "gần" }, { word: "như", base: "như" }]
   - id: "vi-0315"
     target: "hầu hết"
     ipa: "həw˨˩ het̚˧˦"
@@ -207,7 +207,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "hầu", base: "hầu" }, { word: "hết", base: "hết" }]
   - id: "vi-0316"
     target: "phần lớn"
     ipa: "fən˨˩ ləːn˧˦"
@@ -215,7 +215,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "phần", base: "phần" }, { word: "lớn", base: "lớn" }]
   - id: "vi-0317"
     target: "phần trăm"
     ipa: "fən˨˩ t͡ɕam˧˧"
@@ -223,7 +223,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "phần", base: "phần" }, { word: "trăm", base: "trăm" }]
   - id: "vi-0318"
     target: "đầy"
     ipa: "ʔɗəj˨˩"

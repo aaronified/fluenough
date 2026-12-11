@@ -31,7 +31,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "quốc", base: "quốc" }, { word: "tịch", base: "tịch" }]
   - id: "vi-0153"
     target: "nghề nghiệp"
     ipa: "ŋe˨˩ ŋiəp̚˧˨ʔ"
@@ -39,7 +39,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "nghề", base: "nghề" }, { word: "nghiệp", base: "nghiệp" }]
   - id: "vi-0154"
     target: "địa chỉ"
     ipa: "ʔɗiə˧˨ʔ t͡ɕi˧˩"
@@ -47,7 +47,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "địa", base: "địa" }, { word: "chỉ", base: "chỉ" }]
   - id: "vi-0155"
     target: "số điện thoại"
     ipa: "so˧˦ ʔɗiən˧˨ʔ tʰwaːj˧˨ʔ"
@@ -55,7 +55,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "số", base: "số" }, { word: "điện", base: "điện" }, { word: "thoại", base: "thoại" }]
   - id: "vi-0156"
     target: "sinh"
     ipa: "sïŋ˧˧"
@@ -87,7 +87,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "độc", base: "độc" }, { word: "thân", base: "thân" }]
   - id: "vi-0160"
     target: "quê"
     ipa: "kwe˧˧"
@@ -103,7 +103,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "ngôn", base: "ngôn" }, { word: "ngữ", base: "ngữ" }]
   - id: "vi-0162"
     target: "tiếng"
     ipa: "tiəŋ˧˦"

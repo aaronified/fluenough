@@ -23,7 +23,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "xe", base: "xe" }, { word: "đạp", base: "đạp" }]
   - id: "vi-0802"
     target: "ô tô"
     ipa: "ʔo˧˧ to˧˧"
@@ -31,7 +31,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "ô", base: "ô" }, { word: "tô", base: "tô" }]
   - id: "vi-0803"
     target: "xe hơi"
     ipa: "sɛ˧˧ həːj˧˧"
@@ -39,7 +39,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "xe", base: "xe" }, { word: "hơi", base: "hơi" }]
   - id: "vi-0804"
     target: "xe buýt"
     ipa: "sɛ˧˧ ʔɓwit̚˧˦"
@@ -47,7 +47,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "xe", base: "xe" }, { word: "buýt", base: "buýt" }]
   - id: "vi-0805"
     target: "xe lửa"
     ipa: "sɛ˧˧ lɨə˧˩"
@@ -55,7 +55,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "xe", base: "xe" }, { word: "lửa", base: "lửa" }]
   - id: "vi-0806"
     target: "tàu điện"
     ipa: "taw˨˩ ʔɗiən˧˨ʔ"
@@ -63,7 +63,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "tàu", base: "tàu" }, { word: "điện", base: "điện" }]
   - id: "vi-0807"
     target: "máy bay"
     ipa: "maj˧˦ ʔɓaj˧˧"
@@ -71,7 +71,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "máy", base: "máy" }, { word: "bay", base: "bay" }]
   - id: "vi-0808"
     target: "thuyền"
     ipa: "tʰwiən˨˩"
@@ -87,7 +87,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "sân", base: "sân" }, { word: "bay", base: "bay" }]
   - id: "vi-0810"
     target: "ga"
     ipa: "ɣaː˧˧"
@@ -119,7 +119,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "hành", base: "hành" }, { word: "lý", base: "lý" }]
   - id: "vi-0814"
     target: "cảng"
     ipa: "kaːŋ˧˩"
@@ -135,7 +135,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "hành", base: "hành" }, { word: "khách", base: "khách" }]
   - id: "vi-0816"
     target: "chuyến"
     ipa: "t͡ɕwiən˧˦"
@@ -151,7 +151,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "chuyến", base: "chuyến" }, { word: "đi", base: "đi" }]
   - id: "vi-0818"
     target: "du lịch"
     ipa: "zu˧˧ lïk̟̚˧˨ʔ"
@@ -159,7 +159,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "du", base: "du" }, { word: "lịch", base: "lịch" }]
   - id: "vi-0819"
     target: "đi bộ"
     ipa: "ʔɗi˧˧ ʔɓo˧˨ʔ"
@@ -167,7 +167,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "đi", base: "đi" }, { word: "bộ", base: "bộ" }]
   - id: "vi-0820"
     target: "xích lô"
     ipa: "sïk̟̚˧˦ lo˧˧"
@@ -175,7 +175,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "xích", base: "xích" }, { word: "lô", base: "lô" }]
   - id: "vi-0821"
     target: "xe tải"
     ipa: "sɛ˧˧ taːj˧˩"
@@ -183,7 +183,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "xe", base: "xe" }, { word: "tải", base: "tải" }]
   - id: "vi-0822"
     target: "tàu điện ngầm"
     ipa: "taw˨˩ ʔɗiən˧˨ʔ ŋəm˨˩"
@@ -191,7 +191,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "tàu", base: "tàu" }, { word: "điện", base: "điện" }, { word: "ngầm", base: "ngầm" }]
   - id: "vi-0823"
     target: "trạm"
     ipa: "t͡ɕaːm˧˨ʔ"
@@ -207,7 +207,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "trạm", base: "trạm" }, { word: "xe", base: "xe" }, { word: "buýt", base: "buýt" }]
   - id: "vi-0825"
     target: "thuyền buồm"
     ipa: "tʰwiən˨˩ ʔɓuəm˨˩"
@@ -215,7 +215,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "thuyền", base: "thuyền" }, { word: "buồm", base: "buồm" }]
   - id: "vi-0826"
     target: "bánh xe"
     ipa: "ʔɓajŋ̟˧˦ sɛ˧˧"
@@ -223,7 +223,7 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "bánh", base: "bánh" }, { word: "xe", base: "xe" }]
   - id: "vi-0827"
     target: "xăng"
     ipa: "saŋ˧˧"
