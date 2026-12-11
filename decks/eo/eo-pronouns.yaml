@@ -30,8 +30,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu tiu homo estas en ordo?", source: "Tatoeba sentence #8738430 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8738430)" }
-      - { target: "Tom estas tiu, kiun mi serĉadis.", source: "Tatoeba sentence #8345819 by riveranino, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8345819)" }
+      - { target: "Ĉu tiu homo estas en ordo?", bases: [{ word: "tiu", base: "tiu" }, { word: "estas", ref: "eo-0127" }], source: "Tatoeba sentence #8738430 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8738430)" }
+      - { target: "Ĉu vi scias, kiu estas tiu persono?", bases: [{ word: "scias", ref: "eo-0153" }, { word: "estas", ref: "eo-0127" }, { word: "tiu", base: "tiu" }], source: "Tatoeba sentence #1512646 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1512646)" }
   - id: "eo-0034"
     target: "ĝi"
     ipa: "d͡ʒi"
@@ -75,8 +75,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Kiel ĉiu scias, li estas geniulo.", source: "Tatoeba sentence #547563 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/547563)" }
-      - { target: "Kaj ĉiu havas la eblon kontribui.", source: "Tatoeba sentence #1051258 by alekso, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1051258)" }
+      - { target: "Kiel ĉiu scias, li estas geniulo.", bases: [{ word: "ĉiu", base: "ĉiu" }, { word: "scias", ref: "eo-0153" }, { word: "estas", ref: "eo-0127" }, { word: "geniulo", base: "geniulo" }], source: "Tatoeba sentence #547563 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/547563)" }
+      - { target: "Kaj ĉiu havas la eblon kontribui.", bases: [{ word: "ĉiu", base: "ĉiu" }, { word: "havas", ref: "eo-0128" }, { word: "la", base: "la" }, { word: "eblon", base: "eblo" }, { word: "kontribui", base: "kontribui" }], source: "Tatoeba sentence #1051258 by alekso, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1051258)" }
   - id: "eo-0040"
     target: "kio"
     ipa: "ˈkio"
@@ -99,8 +99,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li ne estas si mem hodiaŭ.", source: "Tatoeba sentence #483161 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/483161)" }
-      - { target: "Ŝi vidis sin en la spegulo.", source: "Tatoeba sentence #428646 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428646)" }
+      - { target: "Li ne estas si mem hodiaŭ.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "si", base: "si" }], source: "Tatoeba sentence #483161 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/483161)" }
+      - { target: "Ŝi vidis sin en la spegulo.", bases: [{ word: "vidis", ref: "eo-0136" }, { word: "sin", base: "si" }, { word: "la", base: "la" }, { word: "spegulo", base: "spegulo" }], source: "Tatoeba sentence #428646 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428646)" }
   - id: "eo-0043"
     target: "iu"
     ipa: "ˈiu"
@@ -116,8 +116,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La arbo falis de si mem.", source: "Tatoeba sentence #599965 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/599965)" }
-      - { target: "La lumo malaperis de si mem.", source: "Tatoeba sentence #1400538 by vlado, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1400538)" }
+      - { target: "La arbo falis de si mem.", bases: [{ word: "La", base: "la" }, { word: "falis", ref: "eo-0328" }, { word: "mem", base: "mem" }], source: "Tatoeba sentence #599965 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/599965)" }
+      - { target: "La lumo malaperis de si mem.", bases: [{ word: "La", base: "la" }, { word: "lumo", base: "lumo" }, { word: "malaperis", base: "malaperi" }, { word: "mem", base: "mem" }], source: "Tatoeba sentence #1400538 by vlado, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1400538)" }
   - id: "eo-0045"
     target: "kies"
     ipa: "ˈkies"
@@ -147,8 +147,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ni ne naskiĝis pro ni mem.", source: "Tatoeba sentence #534363 by sencay, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/534363)" }
-      - { target: "Ni amuzis nin ĉe la pikniko.", source: "Tatoeba sentence #602704 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/602704)" }
+      - { target: "Ni ne naskiĝis pro ni mem.", bases: [{ word: "Ni", base: "ni" }, { word: "naskiĝis", base: "naskiĝi" }], source: "Tatoeba sentence #534363 by sencay, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/534363)" }
+      - { target: "Ni amuzis nin ĉe la pikniko.", bases: [{ word: "Ni", base: "ni" }, { word: "amuzis", base: "amuzi" }, { word: "nin", base: "ni" }, { word: "la", base: "la" }, { word: "pikniko", base: "pikniko" }], source: "Tatoeba sentence #602704 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/602704)" }
   - id: "eo-0049"
     target: "ambaŭ"
     ipa: "ˈambau̯"
@@ -171,8 +171,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li diris, ke neniu estas ene.", source: "Tatoeba sentence #1740876 by etala, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1740876)" }
-      - { target: "Estas strange, ke neniu konas nin.", source: "Tatoeba sentence #528797 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/528797)" }
+      - { target: "Li diris, ke neniu estas ene.", bases: [{ word: "diris", ref: "eo-0143" }, { word: "neniu", base: "neniu" }, { word: "estas", ref: "eo-0127" }, { word: "ene", base: "ene" }], source: "Tatoeba sentence #1740876 by etala, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1740876)" }
+      - { target: "Estas strange, ke neniu konas nin.", bases: [{ word: "Estas", ref: "eo-0127" }, { word: "strange", base: "strange" }, { word: "neniu", base: "neniu" }, { word: "konas", ref: "eo-0331" }, { word: "nin", ref: "eo-0048" }], source: "Tatoeba sentence #528797 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/528797)" }
   - id: "eo-0052"
     target: "ĉio"
     ipa: "ˈt͡ʃio"
@@ -181,8 +181,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉi tie ĉio estas en ordo.", source: "Tatoeba sentence #382647 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382647)" }
-      - { target: "Ŝi parolas kvazaŭ ŝi ĉion scius.", source: "Tatoeba sentence #512519 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/512519)" }
+      - { target: "Ĉi tie ĉio estas en ordo.", bases: [{ word: "ĉio", base: "ĉio" }, { word: "estas", ref: "eo-0127" }], source: "Tatoeba sentence #382647 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382647)" }
+      - { target: "Ŝi parolas kvazaŭ ŝi ĉion scius.", bases: [{ word: "parolas", ref: "eo-0146" }, { word: "ĉion", base: "ĉio" }, { word: "scius", ref: "eo-0153" }], source: "Tatoeba sentence #512519 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/512519)" }
   - id: "eo-0053"
     target: "io"
     ipa: "ˈio"
@@ -205,8 +205,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi scias, ke mi nenion scias.", source: "Tatoeba sentence #428143 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428143)" }
-      - { target: "Ŝi agis kvazaŭ ŝi sciis nenion.", source: "Tatoeba sentence #450869 by franzmimm, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/450869)" }
+      - { target: "Mi scias, ke mi nenion scias.", bases: [{ word: "scias", ref: "eo-0153" }, { word: "nenion", base: "nenio" }], source: "Tatoeba sentence #428143 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428143)" }
+      - { target: "Ŝi agis kvazaŭ ŝi sciis nenion.", bases: [{ word: "agis", base: "agi" }, { word: "sciis", ref: "eo-0153" }, { word: "nenion", base: "nenio" }], source: "Tatoeba sentence #450869 by franzmimm, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/450869)" }
   - id: "eo-0056"
     target: "ĉia"
     ipa: "ˈt͡ʃia"

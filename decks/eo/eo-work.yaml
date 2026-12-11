@@ -16,8 +16,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li parolas ankaŭ en la franca.", source: "Tatoeba sentence #382543 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382543)" }
-      - { target: "La franca estas ŝia gepatra lingvo.", source: "Tatoeba sentence #437255 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/437255)" }
+      - { target: "Li parolas ankaŭ en la franca.", bases: [{ word: "parolas", ref: "eo-0146" }, { word: "la", base: "la" }, { word: "franca", base: "franca" }], source: "Tatoeba sentence #382543 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382543)" }
+      - { target: "La franca estas ŝia gepatra lingvo.", bases: [{ word: "La", base: "la" }, { word: "franca", base: "franca" }, { word: "estas", ref: "eo-0127" }, { word: "ŝia", ref: "eo-0037" }, { word: "gepatra", base: "gepatra" }], source: "Tatoeba sentence #437255 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/437255)" }
   - id: "eo-0408"
     target: "germana"
     ipa: "ɡerˈmana"
@@ -26,8 +26,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi tute ne komprenas la germanan.", source: "Tatoeba sentence #440693 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/440693)" }
-      - { target: "La germana ne estas facila lingvo.", source: "Tatoeba sentence #440690 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/440690)" }
+      - { target: "Mi tute ne komprenas la germanan.", bases: [{ word: "tute", base: "tute" }, { word: "komprenas", ref: "eo-0336" }, { word: "la", base: "la" }, { word: "germanan", base: "germana" }], source: "Tatoeba sentence #440693 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/440693)" }
+      - { target: "La germana ne estas facila lingvo.", bases: [{ word: "La", base: "la" }, { word: "germana", base: "germana" }, { word: "estas", ref: "eo-0127" }], source: "Tatoeba sentence #440690 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/440690)" }
   - id: "eo-0409"
     target: "universitato"
     ipa: "universiˈtato"
@@ -36,8 +36,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ili studas cele aliri la universitaton.", source: "Tatoeba sentence #637980 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/637980)" }
-      - { target: "Mi studas ekonomikon je la universitato.", source: "Tatoeba sentence #744980 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/744980)" }
+      - { target: "Mi studas ekonomikon je la universitato.", bases: [{ word: "studas", base: "studi" }, { word: "ekonomikon", base: "ekonomiko" }, { word: "la", base: "la" }, { word: "universitato", base: "universitato" }], source: "Tatoeba sentence #744980 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/744980)" }
   - id: "eo-0410"
     target: "angla"
     ipa: "ˈanɡla"
@@ -46,8 +45,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi lernas la anglan ĉiutage?", source: "Tatoeba sentence #382598 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382598)" }
-      - { target: "Li estas instruisto pri la angla.", source: "Tatoeba sentence #425977 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425977)" }
+      - { target: "Ĉu vi lernas la anglan ĉiutage?", bases: [{ word: "lernas", ref: "eo-0415" }, { word: "la", base: "la" }, { word: "anglan", base: "angla" }, { word: "ĉiutage", base: "ĉiutage" }], source: "Tatoeba sentence #382598 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382598)" }
+      - { target: "Li estas instruisto pri la angla.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "instruisto", base: "instruisto" }, { word: "la", base: "la" }, { word: "angla", base: "angla" }], source: "Tatoeba sentence #425977 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425977)" }
   - id: "eo-0411"
     target: "lernejo"
     ipa: "lerˈnejo"
@@ -56,8 +55,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Kiam vi revenos al la lernejo?", source: "Tatoeba sentence #435940 by slavneui, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/435940)" }
-      - { target: "Bob estas ŝatata en la lernejo.", source: "Tatoeba sentence #395822 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/395822)" }
+      - { target: "Kiam vi revenos al la lernejo?", bases: [{ word: "revenos", base: "reveni" }, { word: "la", base: "la" }, { word: "lernejo", base: "lernejo" }], source: "Tatoeba sentence #435940 by slavneui, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/435940)" }
+      - { target: "Li ĉiam malfruas en la lernejo.", bases: [{ word: "malfruas", base: "malfrui" }, { word: "la", base: "la" }, { word: "lernejo", base: "lernejo" }], source: "Tatoeba sentence #430780 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430780)" }
   - id: "eo-0412"
     target: "problemo"
     ipa: "proˈblemo"
@@ -66,8 +65,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Lia vivo estas plena de problemoj.", source: "Tatoeba sentence #444873 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/444873)" }
-      - { target: "Vi scias, kie troviĝas la problemo.", source: "Tatoeba sentence #428169 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428169)" }
+      - { target: "Lia vivo estas plena de problemoj.", bases: [{ word: "Lia", ref: "eo-0032" }, { word: "vivo", base: "vivo" }, { word: "estas", ref: "eo-0127" }, { word: "problemoj", base: "problemo" }], source: "Tatoeba sentence #444873 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/444873)" }
+      - { target: "Vi scias, kie troviĝas la problemo.", bases: [{ word: "scias", ref: "eo-0153" }, { word: "troviĝas", base: "troviĝi" }, { word: "la", base: "la" }, { word: "problemo", base: "problemo" }], source: "Tatoeba sentence #428169 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428169)" }
   - id: "eo-0413"
     target: "skribi"
     ipa: "ˈskribi"
@@ -76,8 +75,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li malofte skribas al sia patro.", source: "Tatoeba sentence #481299 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/481299)" }
-      - { target: "Li povas skribi per ambaŭ manoj.", source: "Tatoeba sentence #482718 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/482718)" }
+      - { target: "Li malofte skribas al sia patro.", bases: [{ word: "malofte", base: "malofte" }, { word: "skribas", base: "skribi" }, { word: "sia", ref: "eo-0042" }], source: "Tatoeba sentence #481299 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/481299)" }
+      - { target: "Li povas skribi per ambaŭ manoj.", bases: [{ word: "povas", ref: "eo-0129" }, { word: "skribi", base: "skribi" }, { word: "manoj", ref: "eo-0538" }], source: "Tatoeba sentence #482718 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/482718)" }
   - id: "eo-0414"
     target: "verki"
     ipa: "ˈverki"
@@ -86,8 +85,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu tiun ĉi libron verkis vi?", source: "Tatoeba sentence #720003 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/720003)" }
-      - { target: "Sinjoro Robinson ne verkis la romanon.", source: "Tatoeba sentence #1291931 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1291931)" }
+      - { target: "Ĉu tiun ĉi libron verkis vi?", bases: [{ word: "tiun", ref: "eo-0033" }, { word: "libron", ref: "eo-0704" }, { word: "verkis", base: "verki" }], source: "Tatoeba sentence #720003 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/720003)" }
+      - { target: "Mi estas nuntempe okupata, verkante libron.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "nuntempe", base: "nuntempe" }, { word: "okupata", ref: "eo-0164" }, { word: "verkante", base: "verki" }, { word: "libron", ref: "eo-0704" }], source: "Tatoeba sentence #688750 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/688750)" }
   - id: "eo-0415"
     target: "lerni"
     ipa: "ˈlerni"
@@ -96,8 +95,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi lernas la anglan ĉiutage?", source: "Tatoeba sentence #382598 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382598)" }
-      - { target: "Kiam vi komencis lerni la germanan?", source: "Tatoeba sentence #382849 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382849)" }
+      - { target: "Ĉu vi lernas la anglan ĉiutage?", bases: [{ word: "lernas", base: "lerni" }, { word: "la", base: "la" }, { word: "anglan", ref: "eo-0410" }, { word: "ĉiutage", base: "ĉiutage" }], source: "Tatoeba sentence #382598 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382598)" }
+      - { target: "Kiam vi komencis lerni la germanan?", bases: [{ word: "komencis", ref: "eo-0139" }, { word: "lerni", base: "lerni" }, { word: "la", base: "la" }, { word: "germanan", ref: "eo-0408" }], source: "Tatoeba sentence #382849 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382849)" }
   - id: "eo-0416"
     target: "ekzemplo"
     ipa: "ekˈzemplo"
@@ -106,8 +105,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Bonvolu doni kelkajn ekzemplojn al ni.", source: "Tatoeba sentence #446394 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/446394)" }
-      - { target: "Bonvolu doni al ni kelkajn ekzemplojn.", source: "Tatoeba sentence #512790 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/512790)" }
+      - { target: "Bonvolu doni kelkajn ekzemplojn al ni.", bases: [{ word: "Bonvolu", base: "bonvoli" }, { word: "kelkajn", ref: "eo-0041" }, { word: "ekzemplojn", base: "ekzemplo" }], source: "Tatoeba sentence #446394 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/446394)" }
+      - { target: "Bonvolu doni al ni kelkajn ekzemplojn.", bases: [{ word: "Bonvolu", base: "bonvoli" }, { word: "kelkajn", ref: "eo-0041" }, { word: "ekzemplojn", base: "ekzemplo" }], source: "Tatoeba sentence #512790 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/512790)" }
   - id: "eo-0417"
     target: "hispana"
     ipa: "hisˈpana"
@@ -116,8 +115,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi studas la ĉinan kaj hispanan.", source: "Tatoeba sentence #474524 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/474524)" }
-      - { target: "La hispana estas ŝia gepatra lingvo.", source: "Tatoeba sentence #473827 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/473827)" }
+      - { target: "Mi studas la ĉinan kaj hispanan.", bases: [{ word: "studas", base: "studi" }, { word: "la", base: "la" }, { word: "ĉinan", base: "ĉina" }, { word: "hispanan", base: "hispana" }], source: "Tatoeba sentence #474524 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/474524)" }
+      - { target: "La hispana estas ŝia gepatra lingvo.", bases: [{ word: "La", base: "la" }, { word: "hispana", base: "hispana" }, { word: "estas", ref: "eo-0127" }, { word: "ŝia", ref: "eo-0037" }, { word: "gepatra", base: "gepatra" }], source: "Tatoeba sentence #473827 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/473827)" }
   - id: "eo-0418"
     target: "arto"
     ipa: "ˈarto"
@@ -126,8 +125,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li tute ne interesiĝas pri arto.", source: "Tatoeba sentence #430821 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430821)" }
-      - { target: "Mia onklo tre interesiĝas pri arto.", source: "Tatoeba sentence #636721 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/636721)" }
+      - { target: "Li tute ne interesiĝas pri arto.", bases: [{ word: "tute", base: "tute" }, { word: "interesiĝas", base: "interesiĝi" }, { word: "arto", base: "arto" }], source: "Tatoeba sentence #430821 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430821)" }
+      - { target: "Mia onklo tre interesiĝas pri arto.", bases: [{ word: "Mia", ref: "eo-0003" }, { word: "interesiĝas", base: "interesiĝi" }, { word: "arto", base: "arto" }], source: "Tatoeba sentence #636721 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/636721)" }
   - id: "eo-0419"
     target: "greka"
     ipa: "ˈɡreka"
@@ -136,8 +135,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Tiu vorto devenas de la greka.", source: "Tatoeba sentence #582177 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/582177)" }
-      - { target: "Mi lernis pri la greka kulturo.", source: "Tatoeba sentence #1195266 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1195266)" }
+      - { target: "Tiu vorto devenas de la greka.", bases: [{ word: "devenas", base: "deveni" }, { word: "la", base: "la" }, { word: "greka", base: "greka" }], source: "Tatoeba sentence #582177 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/582177)" }
+      - { target: "Mi lernis pri la greka kulturo.", bases: [{ word: "lernis", ref: "eo-0415" }, { word: "la", base: "la" }, { word: "greka", base: "greka" }, { word: "kulturo", base: "kulturo" }], source: "Tatoeba sentence #1195266 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1195266)" }
   - id: "eo-0420"
     target: "rakonti"
     ipa: "raˈkonti"
@@ -146,8 +145,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Kial li ne rakontas la veron?", source: "Tatoeba sentence #1183740 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1183740)" }
-      - { target: "Mi devas multe rakonti al vi.", source: "Tatoeba sentence #1503152 by zalaim, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1503152)" }
+      - { target: "Kial li ne rakontas la veron?", bases: [{ word: "rakontas", base: "rakonti" }, { word: "la", base: "la" }, { word: "veron", base: "vero" }], source: "Tatoeba sentence #1183740 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1183740)" }
+      - { target: "Mi devas multe rakonti al vi.", bases: [{ word: "devas", ref: "eo-0133" }, { word: "multe", base: "multe" }, { word: "rakonti", base: "rakonti" }], source: "Tatoeba sentence #1503152 by zalaim, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1503152)" }
   - id: "eo-0421"
     target: "biblioteko"
     ipa: "biblioˈteko"
@@ -156,8 +155,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li ofte veturas al la biblioteko.", source: "Tatoeba sentence #526403 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/526403)" }
-      - { target: "Morgaŭ mi studos en la biblioteko.", source: "Tatoeba sentence #430547 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430547)" }
+      - { target: "Li ofte veturas al la biblioteko.", bases: [{ word: "ofte", base: "ofte" }, { word: "veturas", ref: "eo-0354" }, { word: "la", base: "la" }, { word: "biblioteko", base: "biblioteko" }], source: "Tatoeba sentence #526403 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/526403)" }
+      - { target: "Morgaŭ mi studos en la biblioteko.", bases: [{ word: "studos", base: "studi" }, { word: "la", base: "la" }, { word: "biblioteko", base: "biblioteko" }], source: "Tatoeba sentence #430547 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430547)" }
   - id: "eo-0422"
     target: "fremda"
     ipa: "ˈfremda"
@@ -166,8 +165,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi estas lernanta du fremdajn lingvojn.", source: "Tatoeba sentence #739372 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/739372)" }
-      - { target: "Estas plezuro lerni pri fremdaj kulturoj.", source: "Tatoeba sentence #659960 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/659960)" }
+      - { target: "Mi estas lernanta du fremdajn lingvojn.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "lernanta", ref: "eo-0415" }, { word: "fremdajn", base: "fremda" }, { word: "lingvojn", ref: "eo-0672" }], source: "Tatoeba sentence #739372 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/739372)" }
+      - { target: "Estas plezuro lerni pri fremdaj kulturoj.", bases: [{ word: "Estas", ref: "eo-0127" }, { word: "fremdaj", base: "fremda" }, { word: "kulturoj", base: "kulturo" }], source: "Tatoeba sentence #659960 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/659960)" }
   - id: "eo-0423"
     target: "lernolibro"
     ipa: "lernoˈlibro"
@@ -176,8 +175,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Tio estas la plej bona lernolibro.", source: "Tatoeba sentence #6313306 by Pfirsichbaeumchen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6313306)" }
-      - { target: "Tiu lernolibro ne plu estas aktuala.", source: "Tatoeba sentence #627611 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/627611)" }
+      - { target: "Tio estas la plej bona lernolibro.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "lernolibro", base: "lernolibro" }], source: "Tatoeba sentence #6313306 by Pfirsichbaeumchen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6313306)" }
+      - { target: "Tiu lernolibro ne plu estas aktuala.", bases: [{ word: "lernolibro", base: "lernolibro" }, { word: "estas", ref: "eo-0127" }, { word: "aktuala", base: "aktuala" }], source: "Tatoeba sentence #627611 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/627611)" }
   - id: "eo-0424"
     target: "papero"
     ipa: "paˈpero"
@@ -186,8 +185,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Faldu la paperon en la mezo.", source: "Tatoeba sentence #751974 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/751974)" }
-      - { target: "La tablo estis kovrita per papero.", source: "Tatoeba sentence #650318 by qdii, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/650318)" }
+      - { target: "Faldu la paperon en la mezo.", bases: [{ word: "Faldu", base: "faldi" }, { word: "la", base: "la" }, { word: "paperon", base: "papero" }], source: "Tatoeba sentence #751974 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/751974)" }
+      - { target: "La tablo estis kovrita per papero.", bases: [{ word: "La", base: "la" }, { word: "estis", ref: "eo-0127" }, { word: "kovrita", ref: "eo-0346" }, { word: "papero", base: "papero" }], source: "Tatoeba sentence #650318 by qdii, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/650318)" }
   - id: "eo-0425"
     target: "gimnazio"
     ipa: "ɡimnaˈzio"
@@ -196,8 +195,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu via gimnazio estis bona lernejo?", source: "Tatoeba sentence #7063301 by Babilfrenzo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7063301)" }
-      - { target: "Ĉu via gimnazio estis granda lernejo?", source: "Tatoeba sentence #7063302 by Babilfrenzo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7063302)" }
+      - { target: "Ĉu via gimnazio estis bona lernejo?", bases: [{ word: "via", ref: "eo-0004" }, { word: "gimnazio", base: "gimnazio" }, { word: "estis", ref: "eo-0127" }], source: "Tatoeba sentence #7063301 by Babilfrenzo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7063301)" }
+      - { target: "Ĉu via gimnazio estis granda lernejo?", bases: [{ word: "via", ref: "eo-0004" }, { word: "gimnazio", base: "gimnazio" }, { word: "estis", ref: "eo-0127" }], source: "Tatoeba sentence #7063302 by Babilfrenzo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7063302)" }
   - id: "eo-0426"
     target: "kolegio"
     ipa: "koleˈɡio"
@@ -206,8 +205,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi konis lin ekde la kolegio.", source: "Tatoeba sentence #5959956 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5959956)" }
-      - { target: "La kolegio akceptis lin kiel studenton.", source: "Tatoeba sentence #817583 by ondo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/817583)" }
+      - { target: "Mi konis lin ekde la kolegio.", bases: [{ word: "konis", ref: "eo-0331" }, { word: "lin", ref: "eo-0032" }, { word: "ekde", base: "ekde" }, { word: "la", base: "la" }, { word: "kolegio", base: "kolegio" }], source: "Tatoeba sentence #5959956 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5959956)" }
+      - { target: "La kolegio akceptis lin kiel studenton.", bases: [{ word: "La", base: "la" }, { word: "kolegio", base: "kolegio" }, { word: "akceptis", ref: "eo-0156" }, { word: "lin", ref: "eo-0032" }, { word: "studenton", base: "studento" }], source: "Tatoeba sentence #817583 by ondo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/817583)" }
   - id: "eo-0427"
     target: "altlernejo"
     ipa: "altlerˈnejo"
@@ -216,8 +215,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Tomo ne kapablis iri al la altlernejo.", source: "Tatoeba sentence #5622732 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5622732)" }
-      - { target: "Mi studas voĉon en altlernejo por muziko.", source: "Tatoeba sentence #1959342 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1959342)" }
+      - { target: "Mi studas voĉon en altlernejo por muziko.", bases: [{ word: "studas", base: "studi" }, { word: "voĉon", base: "voĉo" }, { word: "altlernejo", base: "altlernejo" }, { word: "muziko", base: "muziko" }], source: "Tatoeba sentence #1959342 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1959342)" }
   - id: "eo-0428"
     target: "mezlernejo"
     ipa: "mezlerˈnejo"
@@ -226,8 +224,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi estis elĵetita el la mezlernejo.", source: "Tatoeba sentence #985570 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/985570)" }
-      - { target: "Kiam vi diplomitiĝis en la mezlernejo?", source: "Tatoeba sentence #1784274 by aquatius, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1784274)" }
+      - { target: "Mi estis elĵetita el la mezlernejo.", bases: [{ word: "estis", ref: "eo-0127" }, { word: "elĵetita", base: "elĵeti" }, { word: "la", base: "la" }, { word: "mezlernejo", base: "mezlernejo" }], source: "Tatoeba sentence #985570 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/985570)" }
   - id: "eo-0429"
     target: "fiziko"
     ipa: "fiˈziko"
@@ -236,8 +233,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi tute ne interesiĝas pri fiziko.", source: "Tatoeba sentence #4657335 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4657335)" }
-      - { target: "Ŝi havas malmultan konon pri fiziko.", source: "Tatoeba sentence #1144201 by vekiano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1144201)" }
+      - { target: "Mi tute ne interesiĝas pri fiziko.", bases: [{ word: "tute", base: "tute" }, { word: "interesiĝas", base: "interesiĝi" }, { word: "fiziko", base: "fiziko" }], source: "Tatoeba sentence #4657335 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4657335)" }
+      - { target: "Ŝi havas malmultan konon pri fiziko.", bases: [{ word: "havas", ref: "eo-0128" }, { word: "malmultan", base: "malmulta" }, { word: "konon", base: "kono" }, { word: "fiziko", base: "fiziko" }], source: "Tatoeba sentence #1144201 by vekiano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1144201)" }
   - id: "eo-0430"
     target: "policisto"
     ipa: "poliˈt͡sisto"
@@ -246,8 +243,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La policisto signalis al mi halti.", source: "Tatoeba sentence #607072 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/607072)" }
-      - { target: "Vidante la policiston la viro forkuris.", source: "Tatoeba sentence #758719 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/758719)" }
+      - { target: "Vidante la policiston la viro forkuris.", bases: [{ word: "Vidante", ref: "eo-0136" }, { word: "la", base: "la" }, { word: "policiston", base: "policisto" }, { word: "forkuris", base: "forkuri" }], source: "Tatoeba sentence #758719 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/758719)" }
+      - { target: "La policisto promesis esplori la aferon.", bases: [{ word: "La", base: "la" }, { word: "policisto", base: "policisto" }, { word: "promesis", base: "promesi" }, { word: "esplori", base: "esplori" }, { word: "aferon", ref: "eo-0635" }], source: "Tatoeba sentence #492430 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/492430)" }
   - id: "eo-0431"
     target: "liceo"
     ipa: "liˈt͡seo"
@@ -256,8 +253,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi ĵus finis la liceon.", source: "Tatoeba sentence #2363327 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2363327)" }
-      - { target: "Mi sentas nostalgion pri la liceo.", source: "Tatoeba sentence #3686329 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3686329)" }
+      - { target: "Mi ĵus finis la liceon.", bases: [{ word: "finis", ref: "eo-0337" }, { word: "la", base: "la" }, { word: "liceon", base: "liceo" }], source: "Tatoeba sentence #2363327 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2363327)" }
+      - { target: "Mi sentas nostalgion pri la liceo.", bases: [{ word: "sentas", ref: "eo-0350" }, { word: "nostalgion", base: "nostalgio" }, { word: "la", base: "la" }, { word: "liceo", base: "liceo" }], source: "Tatoeba sentence #3686329 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3686329)" }
   - id: "eo-0432"
     target: "ĉilia"
     ipa: "t͡ʃiˈlia"
@@ -266,8 +263,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi havas ĉilian pasporton.", source: "Tatoeba sentence #12161061 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12161061)" }
-      - { target: "La filino de ĉilia diplomato estis mortigita en Venezuelo.", source: "Tatoeba sentence #3686103 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3686103)" }
+      - { target: "Mi havas ĉilian pasporton.", bases: [{ word: "havas", ref: "eo-0128" }, { word: "ĉilian", base: "ĉilia" }, { word: "pasporton", base: "pasporto" }], source: "Tatoeba sentence #12161061 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12161061)" }
+      - { target: "Atenton: la ĉilia hispana povas soni stranga en ĉiu alia loko.", bases: [{ word: "Atenton", base: "atento" }, { word: "la", base: "la" }, { word: "ĉilia", base: "ĉilia" }, { word: "povas", ref: "eo-0129" }, { word: "stranga", base: "stranga" }], source: "Tatoeba sentence #1371596 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1371596)" }
   - id: "eo-0433"
     target: "lernejestro"
     ipa: "lerneˈjestro"
@@ -276,8 +273,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li ne ŝatas la lernejestron.", source: "Tatoeba sentence #577629 by martinod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/577629)" }
-      - { target: "Li devas esti la lernejestro.", source: "Tatoeba sentence #552112 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/552112)" }
+      - { target: "Li ne ŝatas la lernejestron.", bases: [{ word: "ŝatas", base: "ŝati" }, { word: "la", base: "la" }, { word: "lernejestron", base: "lernejestro" }], source: "Tatoeba sentence #577629 by martinod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/577629)" }
+      - { target: "Li devas esti la lernejestro.", bases: [{ word: "devas", ref: "eo-0133" }, { word: "la", base: "la" }, { word: "lernejestro", base: "lernejestro" }], source: "Tatoeba sentence #552112 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/552112)" }
   - id: "eo-0434"
     target: "buŝa"
     ipa: "ˈbuʃa"
@@ -286,8 +283,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Tomo havas buŝan kandidozon.", source: "Tatoeba sentence #14038099 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14038099)" }
-      - { target: "Havi bonan buŝan higienon estas grave.", source: "Tatoeba sentence #9980035 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9980035)" }
+      - { target: "Havi bonan buŝan higienon estas grave.", bases: [{ word: "bonan", ref: "eo-0006" }, { word: "buŝan", base: "buŝa" }, { word: "higienon", base: "higieno" }, { word: "estas", ref: "eo-0127" }, { word: "grave", base: "grave" }], source: "Tatoeba sentence #9980035 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9980035)" }
   - id: "eo-0435"
     target: "krajono"
     ipa: "kraˈjono"
@@ -296,8 +292,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi havas krajonon kun vi?", source: "Tatoeba sentence #491267 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/491267)" }
-      - { target: "Skribu per plumo, ne per krajono.", source: "Tatoeba sentence #465231 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/465231)" }
+      - { target: "Ĉu vi havas krajonon kun vi?", bases: [{ word: "havas", ref: "eo-0128" }, { word: "krajonon", base: "krajono" }], source: "Tatoeba sentence #491267 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/491267)" }
+      - { target: "Skribu per plumo, ne per krajono.", bases: [{ word: "Skribu", ref: "eo-0413" }, { word: "krajono", base: "krajono" }], source: "Tatoeba sentence #465231 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/465231)" }
   - id: "eo-0436"
     target: "feltkrajono"
     ipa: "feltkraˈjono"
@@ -313,8 +309,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi skribos per globkrajono?", source: "Tatoeba sentence #707962 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/707962)" }
-      - { target: "Li tenis globkrajonon en la manoj.", source: "Tatoeba sentence #5477004 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5477004)" }
+      - { target: "Ĉu vi skribos per globkrajono?", bases: [{ word: "skribos", ref: "eo-0413" }, { word: "globkrajono", base: "globkrajono" }], source: "Tatoeba sentence #707962 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/707962)" }
+      - { target: "Li tenis globkrajonon en la manoj.", bases: [{ word: "tenis", ref: "eo-0339" }, { word: "globkrajonon", base: "globkrajono" }, { word: "la", base: "la" }, { word: "manoj", ref: "eo-0538" }], source: "Tatoeba sentence #5477004 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5477004)" }
   - id: "eo-0438"
     target: "kreto"
     ipa: "ˈkreto"
@@ -323,8 +319,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Donu al mi pecon de kreto.", source: "Tatoeba sentence #522021 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/522021)" }
-      - { target: "Portu al mi pecon de kreto.", source: "Tatoeba sentence #599374 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/599374)" }
+      - { target: "Donu al mi pecon de kreto.", bases: [{ word: "Donu", ref: "eo-0141" }, { word: "pecon", ref: "eo-0686" }, { word: "kreto", base: "kreto" }], source: "Tatoeba sentence #522021 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/522021)" }
+      - { target: "Portu al mi pecon de kreto.", bases: [{ word: "Portu", ref: "eo-0598" }, { word: "pecon", ref: "eo-0686" }, { word: "kreto", base: "kreto" }], source: "Tatoeba sentence #599374 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/599374)" }
   - id: "eo-0439"
     target: "lernobjekto"
     ipa: "lernobˈjekto"
@@ -333,7 +329,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La angla estas deviga lernobjekto.", source: "Tatoeba sentence #8916125 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8916125)" }
+      - { target: "La angla estas deviga lernobjekto.", bases: [{ word: "La", base: "la" }, { word: "estas", ref: "eo-0127" }, { word: "deviga", base: "deviga" }, { word: "lernobjekto", base: "lernobjekto" }], source: "Tatoeba sentence #8916125 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8916125)" }
   - id: "eo-0440"
     target: "skribilo"
     ipa: "skriˈbilo"
@@ -342,5 +338,5 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi skribas per la ruĝa skribilo.", source: "Tatoeba sentence #11769121 by Fenrir, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11769121)" }
-      - { target: "Ĉi tiu skribilo ne bone funkcias.", source: "Tatoeba sentence #5174528 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5174528)" }
+      - { target: "Mi skribas per la ruĝa skribilo.", bases: [{ word: "skribas", ref: "eo-0413" }, { word: "la", base: "la" }, { word: "skribilo", base: "skribilo" }], source: "Tatoeba sentence #11769121 by Fenrir, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11769121)" }
+      - { target: "Ĉi tiu skribilo ne bone funkcias.", bases: [{ word: "skribilo", base: "skribilo" }, { word: "bone", base: "bone" }, { word: "funkcias", base: "funkcii" }], source: "Tatoeba sentence #5174528 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5174528)" }

@@ -31,8 +31,12 @@ cards:
     examples:
       "La bambuo cedis sed ne rompiĝis.":
         native: "The bamboo gave but did not break."
-      "Li ne estas poeto, sed romanverkisto.":
-        native: "He is not a poet but a novelist."
+        bases:
+          "La": "the"
+          "bambuo": "bamboo"
+          "cedis": "to accommodate"
+          "sed": "but"
+          "rompiĝis": "to break (become broken)"
   "eo-0176":
     native: "or"
     wiktionary: true
@@ -46,8 +50,13 @@ cards:
     examples:
       "Se li venos, ankaŭ mi iros.":
         native: "If he comes, I'll go, too."
+        bases:
+          "ankaŭ": "also, too"
       "Se ne pluvos, ankaŭ mi iros.":
         native: "Unless it rains, I will go, too."
+        bases:
+          "pluvos": "to rain"
+          "ankaŭ": "also, too"
   "eo-0178":
     native: "most"
     wiktionary: true
@@ -61,8 +70,15 @@ cards:
     examples:
       "Ŝi laboris nur pro la mono.":
         native: "She only worked for the sake of money."
+        bases:
+          "nur": "only, just"
+          "la": "the"
       "Vi devas nur premi la butonon.":
         native: "You have only to push the button."
+        bases:
+          "nur": "only, just"
+          "la": "the"
+          "butonon": "button"
   "eo-0180":
     native: "here (adverbial particle of proximity)"
     wiktionary: true
@@ -86,8 +102,15 @@ cards:
     examples:
       "Mi ne restis hejme ĉar pluvis.":
         native: "I didn't stay home because it was raining."
+        bases:
+          "hejme": "at home"
+          "ĉar": "because"
+          "pluvis": "to rain"
       "Tio estas, ĉar vi estas knabino.":
         native: "That's because you're a girl."
+        bases:
+          "ĉar": "because"
+          "knabino": "girl"
   "eo-0184":
     native: "already, prior to some time"
     wiktionary: true
@@ -96,8 +119,15 @@ cards:
     examples:
       "Ĉu vi jam finis vian laboron?":
         native: "Have you already finished your work?"
+        bases:
+          "jam": "already, prior to some time"
+          "vian": "your, yours"
+          "laboron": "job, work"
       "Eble vi jam legis tiun libron.":
         native: "You may have read this book already."
+        bases:
+          "Eble": "possibly"
+          "jam": "already, prior to some time"
   "eo-0185":
     native: "very"
     wiktionary: true
@@ -121,8 +151,17 @@ cards:
     examples:
       "Mi tamen estas ege fiera.":
         native: "Nevertheless, I'm extremely proud."
+        bases:
+          "tamen": "however, nevertheless"
+          "ege": "extremely, immensely, greatly"
+          "fiera": "proud"
       "La vero tamen estas iom malsama.":
         native: "The truth, however, is a bit different."
+        bases:
+          "La": "the"
+          "vero": "truth"
+          "tamen": "however, nevertheless"
+          "malsama": "different"
   "eo-0189":
     native: "so"
     wiktionary: true
@@ -131,8 +170,14 @@ cards:
     examples:
       "Mi ne kredis vin tiel maljuna.":
         native: "I didn't think you were so old."
+        bases:
+          "tiel": "so"
+          "maljuna": "old (of a living being)"
       "Vi estas tiel senpacienca je mi.":
         native: "You're so impatient with me."
+        bases:
+          "tiel": "so"
+          "senpacienca": "impatient, without patience"
   "eo-0190":
     native: "therefore, then, so (with conclusion), indeed, however"
     wiktionary: true
@@ -146,8 +191,14 @@ cards:
     examples:
       "Tio igas vin eĉ pli alloga.":
         native: "That makes you even more attractive."
+        bases:
+          "igas": "to cause to be, to cause to do, to make"
+          "eĉ": "even (used to emphasize or stress an idea)"
+          "alloga": "attractive, appealing, alluring"
       "Ŝi havas eĉ pli multajn librojn.":
         native: "She has even more books."
+        bases:
+          "eĉ": "even (used to emphasize or stress an idea)"
   "eo-0192":
     native: "if"
     wiktionary: true
@@ -156,18 +207,33 @@ cards:
     examples:
       "Ĉu ĝenas vin se mi fumas?":
         native: "Do you mind if I smoke?"
+        bases:
+          "ĝenas": "to bother, trouble"
+          "se": "if"
+          "fumas": "to smoke (to give off smoke)"
       "Mi restos hejme se pluvos morgaŭ.":
         native: "I will stay home if it rains tomorrow."
+        bases:
+          "hejme": "at home"
+          "se": "if"
+          "pluvos": "to rain"
   "eo-0193":
     native: "now"
     wiktionary: true
     notes:
       "n1": "Sourced: Wiktionary Esperanto entry \"nun\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
     examples:
-      "Ŝia edzo vivas nun en Tokio.":
-        native: "Her husband is now living in Tokyo."
       "Mi estas en la flughaveno nun.":
         native: "I'm at the airport now."
+        bases:
+          "la": "the"
+          "nun": "now"
+      "Ĝinzoj estas nun laŭmodaj ĉe knabinoj.":
+        native: "Jeans are now in fashion among girls."
+        bases:
+          "nun": "now"
+          "laŭmodaj": "fashionable, trendy, cool"
+          "knabinoj": "girl"
   "eo-0194":
     native: "then, at that time (demonstrative correlative of time)"
     wiktionary: true
@@ -176,8 +242,14 @@ cards:
     examples:
       "Ekde tiam ni ne vidis lin.":
         native: "Since that time we have not seen him."
+        bases:
+          "Ekde": "since"
+          "tiam": "then, at that time (demonstrative correlative of time)"
       "Ŝi ne kuraĝis diri ion tiam.":
         native: "She didn't dare to say anything at that time."
+        bases:
+          "kuraĝis": "to dare"
+          "tiam": "then, at that time (demonstrative correlative of time)"
   "eo-0195":
     native: "still"
     wiktionary: true
@@ -186,18 +258,25 @@ cards:
     examples:
       "Ĉu li ankoraŭ estas ĉi tie?":
         native: "Is he still here?"
+        bases:
+          "ankoraŭ": "still"
       "Mi ankoraŭ devas preni miajn pilolojn.":
         native: "I've still got to take my pills."
+        bases:
+          "ankoraŭ": "still"
+          "miajn": "my, mine"
+          "pilolojn": "pill"
   "eo-0196":
     native: "although"
     wiktionary: true
     notes:
       "n1": "Sourced: Wiktionary Esperanto entry \"kvankam\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
     examples:
-      "Jack aspektis bona, kvankam laca.":
-        native: "Jack was looking well, although tired."
-      "Jack aspektis bona, kvankam li estis laca.":
-        native: "Jack was looking well, although tired."
+      "Ŝi estas kontenta, kvankam ŝi estas malriĉa.":
+        native: "Although she is poor, she is satisfied."
+        bases:
+          "kvankam": "although"
+          "malriĉa": "poor (not rich)"
   "eo-0197":
     native: "for example"
     wiktionary: true
@@ -206,8 +285,12 @@ cards:
     examples:
       "Prenu tiun ĉi, ekzemple.":
         native: "Take this one, for example."
+        bases:
+          "ekzemple": "for example"
       "Ni lernu ion, ekzemple, novan lingvon!":
         native: "Let's learn something, for example, a new language!"
+        bases:
+          "ekzemple": "for example"
   "eo-0198":
     native: "almost, nearly"
     wiktionary: true
@@ -216,8 +299,13 @@ cards:
     examples:
       "Li estas preskaŭ ses futojn alta.":
         native: "He is almost six feet tall."
+        bases:
+          "preskaŭ": "almost, nearly"
+          "futojn": "foot (unit of measure equal to 12 inches)"
       "Tiu hundo manĝas preskaŭ ĉion ajn.":
         native: "This dog eats almost anything."
+        bases:
+          "preskaŭ": "almost, nearly"
   "eo-0199":
     native: "introduces a yes-no question"
     wiktionary: true
@@ -236,8 +324,12 @@ cards:
     examples:
       "Mi plu ne kredas je tio.":
         native: "I no longer believe it."
+        bases:
+          "plu": "further, longer, more"
       "Mi plu ne laboras ĉi tie.":
         native: "I no longer work here."
+        bases:
+          "plu": "further, longer, more"
   "eo-0202":
     native: "at all times, always"
     wiktionary: true
@@ -246,8 +338,14 @@ cards:
     examples:
       "Li ĉiam estis afabla kun mi.":
         native: "He's always been kind to me."
+        bases:
+          "ĉiam": "at all times, always"
       "Li ĉiam malfruas en la lernejo.":
         native: "He is always late for school."
+        bases:
+          "ĉiam": "at all times, always"
+          "malfruas": "to be late"
+          "la": "the"
   "eo-0203":
     native: "for that reason (demonstrative correlative of reason)"
     wiktionary: true
@@ -256,5 +354,429 @@ cards:
     examples:
       "Ne tial mi venis ĉi tien.":
         native: "That isn't the reason that I came here."
+        bases:
+          "tial": "for that reason (demonstrative correlative of reason)"
       "Interalie tial mi verkas kantojn.":
         native: "That's one of the reasons that I write songs."
+        bases:
+          "Interalie": "among other things"
+          "tial": "for that reason (demonstrative correlative of reason)"
+          "kantojn": "song"
+  "eo-0204":
+    native: "immediately"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"tuj\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Ni devus tuj trakti tiun aferon.":
+        native: "We'd better take up this issue immediately."
+        bases:
+          "tuj": "immediately"
+          "trakti": "to negotiate"
+  "eo-0205":
+    native: "today"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"hodiaŭ\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Mi sciis, ke hodiaŭ estos amuze.":
+        native: "I knew that today would be fun."
+        bases:
+          "hodiaŭ": "today"
+          "amuze": "amusingly"
+      "La trajno hodiaŭ malfruas dek minutojn.":
+        native: "The train is ten minutes behind today."
+        bases:
+          "La": "the"
+          "hodiaŭ": "today"
+          "malfruas": "to be late"
+  "eo-0206":
+    native: "never"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"neniam\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "eo-0207":
+    native: "sometime, ever (indeterminate correlative of time)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"iam\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Li estas pli forta ol iam.":
+        native: "He is stronger than ever."
+        bases:
+          "iam": "sometime, ever (indeterminate correlative of time)"
+      "Ĉu vi iam flugis per balono?":
+        native: "Have you ever ridden in a hot air balloon?"
+        bases:
+          "iam": "sometime, ever (indeterminate correlative of time)"
+          "balono": "balloon"
+  "eo-0208":
+    native: "emphatic particle; indeed, certainly, surely, after all"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"ja\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Ni ja ĉiuj eraras, ĉu ne?":
+        native: "All of us surely make mistakes, don't we?"
+        bases:
+          "ja": "emphatic particle; indeed, certainly, surely, after all"
+      "La ŝrankon mi ja fermita tenas.":
+        native: "Indeed, I keep the closet closed."
+        bases:
+          "La": "the"
+          "ŝrankon": "cupboard"
+          "ja": "emphatic particle; indeed, certainly, surely, after all"
+  "eo-0209":
+    native: "that much, so much (demonstrative correlative of quantity)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"tiom\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Li amas vin tiom, kiom mi.":
+        native: "He loves you as much as I do."
+        bases:
+          "tiom": "that much, so much (demonstrative correlative of quantity)"
+      "Ne estu tiom bruaj, mi petas.":
+        native: "Please don't make so much noise."
+        bases:
+          "tiom": "that much, so much (demonstrative correlative of quantity)"
+          "bruaj": "noisy"
+  "eo-0210":
+    native: "neither, nor"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"nek\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Mi ne aŭdis, nek vidis ion.":
+        native: "I neither heard nor saw anything."
+        bases:
+          "nek": "neither, nor"
+      "Nek ĝojo nek malĝojo daŭras eterne.":
+        native: "Neither joy nor sadness lasts forever."
+        bases:
+          "Nek": "neither, nor"
+          "ĝojo": "joy"
+          "malĝojo": "sorrow, sadness"
+          "daŭras": "to endure"
+          "eterne": "forever, eternally"
+  "eo-0211":
+    native: "used with ki- and i- correlatives to generalize them"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"ajn\" (read 2026-12-11), CC BY-SA; not checked by a native speaker."
+  "eo-0212":
+    native: "too much"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"tro\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Mi estas tro okupita por iri.":
+        native: "I am too busy to go."
+        bases:
+          "tro": "too much"
+      "Neniam estas tro malfrue por lerni.":
+        native: "It is never too late to learn."
+        bases:
+          "tro": "too much"
+          "malfrue": "late"
+  "eo-0213":
+    native: "at least"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"almenaŭ\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Ni amikiĝis kun almenaŭ dek usonanoj.":
+        native: "We made friends with at least ten Americans."
+        bases:
+          "amikiĝis": "to become friends; to make friends"
+          "almenaŭ": "at least"
+      "Li almenaŭ sukcesis fini tiun laboron.":
+        native: "At least he finished the job."
+        bases:
+          "almenaŭ": "at least"
+          "sukcesis": "to succeed (be successful)"
+          "laboron": "job, work"
+  "eo-0214":
+    native: "soon (in a short period of time)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"baldaŭ\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Mi certas, ke ŝi baldaŭ revenos.":
+        native: "I'm sure that she will come back soon."
+        bases:
+          "certas": "to be certain"
+          "baldaŭ": "soon (in a short period of time)"
+          "revenos": "to come back, return"
+      "Mi pensas, ke mi baldaŭ revenos.":
+        native: "I think I'll come back soon."
+        bases:
+          "baldaŭ": "soon (in a short period of time)"
+          "revenos": "to come back, return"
+  "eo-0215":
+    native: "away, far, gone"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"for\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Li estas for de sia hejmo.":
+        native: "He is away from home."
+        bases:
+          "for": "away, far, gone"
+      "La stacio estas du mejlojn for.":
+        native: "The station is two miles away."
+        bases:
+          "La": "the"
+          "mejlojn": "mile"
+          "for": "away, far, gone"
+  "eo-0216":
+    native: "as if, as though"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"kvazaŭ\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Ŝi agis kvazaŭ ŝi sciis nenion.":
+        native: "She acted as if she knew nothing about it."
+        bases:
+          "agis": "to act, do something"
+          "kvazaŭ": "as if, as though"
+      "Li parolas kvazaŭ li estus riĉa.":
+        native: "He speaks as if he were rich."
+        bases:
+          "kvazaŭ": "as if, as though"
+  "eo-0217":
+    native: "at last, finally (after an exceptionally long time)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"finfine\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Nu, finfine ni estas ĉi tie!":
+        native: "Well, here we are at last!"
+        bases:
+          "finfine": "at last, finally (after an exceptionally long time)"
+      "Antaŭ vesperiĝo la pluvo finfine ĉesis.":
+        native: "It finally stopped raining towards evening."
+        bases:
+          "vesperiĝo": "sunset, dusk, sundown, nightfall"
+          "la": "the"
+          "finfine": "at last, finally (after an exceptionally long time)"
+          "ĉesis": "to cease, desist, stop (not to continue)"
+  "eo-0218":
+    native: "how much (interrogative and relative correlative of quantity)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"kiom\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Li amas vin tiom, kiom mi.":
+        native: "He loves you as much as I do."
+        bases:
+          "kiom": "how much (interrogative and relative correlative of quantity)"
+      "Dum kiom da tempo jam neĝas?":
+        native: "How long has it been snowing?"
+        bases:
+          "kiom": "how much (interrogative and relative correlative of quantity)"
+          "neĝas": "to snow"
+  "eo-0219":
+    native: "scarcely; barely; hardly"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"apenaŭ\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Li apenaŭ sukcesis en la ekzameno.":
+        native: "He barely passed the examination."
+        bases:
+          "apenaŭ": "scarcely; barely; hardly"
+          "sukcesis": "to succeed (be successful)"
+          "la": "the"
+          "ekzameno": "examination, test"
+      "Mi apenaŭ povas kredi lian historion.":
+        native: "I can hardly believe his story."
+        bases:
+          "apenaŭ": "scarcely; barely; hardly"
+          "lian": "his"
+  "eo-0220":
+    native: "just (recently)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"ĵus\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Mi ĵus legis ĉi tiun libron.":
+        native: "I have just read this book."
+        bases:
+          "ĵus": "just (recently)"
+      "Mi ĵus pensis pri nova posteno.":
+        native: "I was just thinking of a new job."
+        bases:
+          "ĵus": "just (recently)"
+          "posteno": "job, position (post of employment)"
+  "eo-0221":
+    native: "why"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"kial\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Diru al mi, kial ŝi ploras.":
+        native: "Tell me why she is crying."
+        bases:
+          "kial": "why"
+      "Estas evidente kial doloras lia stomako.":
+        native: "It's obvious why his stomach hurts."
+        bases:
+          "evidente": "obviously"
+          "kial": "why"
+          "doloras": "to be hurting; to be sore"
+          "stomako": "stomach"
+  "eo-0222":
+    native: "everywhere (universal correlative of place)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"ĉie\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Ion tian oni ne trovas ĉie.":
+        native: "Such a thing cannot be found everywhere."
+        bases:
+          "trovas": "to find, to retrieve"
+          "ĉie": "everywhere (universal correlative of place)"
+      "Ni trovas fontojn kaj ĝojon ĉie.":
+        native: "We find springs and joy everywhere."
+        bases:
+          "trovas": "to find, to retrieve"
+          "fontojn": "spring, well (water source), fount, fountain"
+          "ĝojon": "joy"
+          "ĉie": "everywhere (universal correlative of place)"
+  "eo-0223":
+    native: "ah"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"ha\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "eo-0224":
+    native: "somehow, in some way"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"iel\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Li iel aspektas al mi konata.":
+        native: "He somehow looks familiar to me."
+        bases:
+          "iel": "somehow, in some way"
+          "aspektas": "to appear; to look like"
+  "eo-0225":
+    native: "oh"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"ho\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "eo-0226":
+    native: "somewhere (indeterminate correlative of place)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"ie\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Lia domo estas ie ĉi tie.":
+        native: "His house is somewhere around here."
+        bases:
+          "ie": "somewhere (indeterminate correlative of place)"
+      "Mi memoras esti vidinta vin ie.":
+        native: "I remember seeing you somewhere."
+        bases:
+          "ie": "somewhere (indeterminate correlative of place)"
+  "eo-0227":
+    native: "nowhere (negative correlative of place)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"nenie\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Subite ili aperis de nenie.":
+        native: "They suddenly appeared from nowhere."
+        bases:
+          "Subite": "suddenly"
+          "nenie": "nowhere (negative correlative of place)"
+      "Ni estas perditaj meze de nenie.":
+        native: "We are lost in the middle of nowhere."
+        bases:
+          "meze": "in the middle of, amid"
+          "nenie": "nowhere (negative correlative of place)"
+  "eo-0228":
+    native: "tomorrow"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"morgaŭ\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Mi ne kredas, ke pluvos morgaŭ.":
+        native: "I don't think that it will rain tomorrow."
+        bases:
+          "pluvos": "to rain"
+          "morgaŭ": "tomorrow"
+      "Mi ŝatus vidi lin morgaŭ posttagmeze.":
+        native: "I'd like to see him tomorrow afternoon."
+        bases:
+          "ŝatus": "to like, appreciate"
+          "morgaŭ": "tomorrow"
+          "posttagmeze": "post meridiem (p.m.), in the afternoon, after noon"
+  "eo-0229":
+    native: "on the day before yesterday"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"antaŭhieraŭ\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "\"Kiam vi revenis?\" \"Mi revenis antaŭhieraŭ.\"":
+        native: "\"When did you return?\" \"I came back the day before yesterday.\""
+        bases:
+          "revenis": "to come back, return"
+          "antaŭhieraŭ": "on the day before yesterday"
+  "eo-0230":
+    native: "yesterday"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"hieraŭ\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Ĉu vi partoprenis la diskutojn hieraŭ?":
+        native: "Did you take part in the discussion yesterday?"
+        bases:
+          "partoprenis": "to take part, participate"
+          "la": "the"
+          "diskutojn": "description, reference"
+          "hieraŭ": "yesterday"
+  "eo-0231":
+    native: "for some reason (indeterminate correlative of reason)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"ial\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Ni ja ial evoluis senti malamon.":
+        native: "We evolved to feel hate for a reason."
+        bases:
+          "ial": "for some reason (indeterminate correlative of reason)"
+          "evoluis": "to evolve"
+          "malamon": "hatred"
+      "Ĝi ial aspektas malsama ĉi-foje.":
+        native: "It looks different this time for some reason."
+        bases:
+          "ial": "for some reason (indeterminate correlative of reason)"
+          "aspektas": "to appear; to look like"
+          "malsama": "different"
+          "foje": "once, one time, on one occasion"
+  "eo-0232":
+    native: "well"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"nu\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "eo-0233":
+    native: "on the day after tomorrow"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"postmorgaŭ\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Mi restos ĉi tie ĝis postmorgaŭ.":
+        native: "I'm going to stay here until the day after tomorrow."
+        bases:
+          "postmorgaŭ": "on the day after tomorrow"
+      "\"Kiam vi ekiros?\" - \"Ni ekiros postmorgaŭ.\"":
+        native: "\"When are you going?\" \"We're going the day after tomorrow.\""
+        bases:
+          "ekiros": "to start to go"
+          "postmorgaŭ": "on the day after tomorrow"
+  "eo-0234":
+    native: "up, upwards (direction away from the center of the Earth)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"supren\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."

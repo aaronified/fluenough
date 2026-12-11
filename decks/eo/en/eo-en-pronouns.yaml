@@ -26,8 +26,12 @@ cards:
     examples:
       "Ĉu tiu homo estas en ordo?":
         native: "Is that person okay?"
-      "Tom estas tiu, kiun mi serĉadis.":
-        native: "Tom is the person I've been looking for."
+        bases:
+          "tiu": "that person"
+      "Ĉu vi scias, kiu estas tiu persono?":
+        native: "Do you know who that person is?"
+        bases:
+          "tiu": "that person"
   "eo-0034":
     native: "it (inanimate object, animal or young child)"
     wiktionary: true
@@ -61,8 +65,16 @@ cards:
     examples:
       "Kiel ĉiu scias, li estas geniulo.":
         native: "As everyone knows, he is a genius."
+        bases:
+          "ĉiu": "each one, everyone, each person"
+          "geniulo": "genius (extremely intelligent person)"
       "Kaj ĉiu havas la eblon kontribui.":
         native: "And everyone has the ability to contribute."
+        bases:
+          "ĉiu": "each one, everyone, each person"
+          "la": "the"
+          "eblon": "possibility"
+          "kontribui": "to contribute"
   "eo-0040":
     native: "what (the interrogative and relative correlative of objects)"
     wiktionary: true
@@ -81,8 +93,14 @@ cards:
     examples:
       "Li ne estas si mem hodiaŭ.":
         native: "He is not himself today."
+        bases:
+          "si": "himself, herself, itself, themselves, oneself"
       "Ŝi vidis sin en la spegulo.":
         native: "She saw herself in the mirror."
+        bases:
+          "sin": "himself, herself, itself, themselves, oneself"
+          "la": "the"
+          "spegulo": "mirror, looking glass"
   "eo-0043":
     native: "someone, somebody"
     wiktionary: true
@@ -96,8 +114,16 @@ cards:
     examples:
       "La arbo falis de si mem.":
         native: "The tree fell down by itself."
+        bases:
+          "La": "the"
+          "mem": "itself"
       "La lumo malaperis de si mem.":
         native: "The light went out by itself."
+        bases:
+          "La": "the"
+          "lumo": "light"
+          "malaperis": "to disappear"
+          "mem": "itself"
   "eo-0045":
     native: "whose, of whom, of which"
     wiktionary: true
@@ -121,8 +147,17 @@ cards:
     examples:
       "Ni ne naskiĝis pro ni mem.":
         native: "We are not born for ourselves."
+        bases:
+          "Ni": "we (first-person plural personal pronoun)"
+          "naskiĝis": "to be born"
       "Ni amuzis nin ĉe la pikniko.":
         native: "We enjoyed ourselves at the picnic."
+        bases:
+          "Ni": "we (first-person plural personal pronoun)"
+          "amuzis": "to amuse, entertain, divert"
+          "nin": "we (first-person plural personal pronoun)"
+          "la": "the"
+          "pikniko": "picnic"
   "eo-0049":
     native: "both"
     wiktionary: true
@@ -141,8 +176,14 @@ cards:
     examples:
       "Li diris, ke neniu estas ene.":
         native: "He said there was nobody in here."
+        bases:
+          "neniu": "nobody, no one"
+          "ene": "within, used with \"de\""
       "Estas strange, ke neniu konas nin.":
         native: "It's strange that nobody knows us."
+        bases:
+          "strange": "strangely"
+          "neniu": "nobody, no one"
   "eo-0052":
     native: "everything (The universal correlative of objects.)"
     wiktionary: true
@@ -151,8 +192,12 @@ cards:
     examples:
       "Ĉi tie ĉio estas en ordo.":
         native: "Everything's in order here."
+        bases:
+          "ĉio": "everything (The universal correlative of objects.)"
       "Ŝi parolas kvazaŭ ŝi ĉion scius.":
         native: "She talks as if she knew everything."
+        bases:
+          "ĉion": "everything (The universal correlative of objects.)"
   "eo-0053":
     native: "something (indeterminate correlative of objects)"
     wiktionary: true
@@ -171,8 +216,13 @@ cards:
     examples:
       "Mi scias, ke mi nenion scias.":
         native: "I know that I know nothing."
+        bases:
+          "nenion": "nothing"
       "Ŝi agis kvazaŭ ŝi sciis nenion.":
         native: "She acted as if she knew nothing about it."
+        bases:
+          "agis": "to act, do something"
+          "nenion": "nothing"
   "eo-0056":
     native: "every"
     wiktionary: true

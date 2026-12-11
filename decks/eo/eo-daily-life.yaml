@@ -16,8 +16,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi deziras esti pli bona homo.", source: "Tatoeba sentence #1441218 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1441218)" }
-      - { target: "Nia grupo konsistis el kvin homoj.", source: "Tatoeba sentence #545623 by Leono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/545623)" }
+      - { target: "Mi deziras esti pli bona homo.", bases: [{ word: "deziras", ref: "eo-0349" }, { word: "homo", base: "homo" }], source: "Tatoeba sentence #1441218 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1441218)" }
+      - { target: "Nia grupo konsistis el kvin homoj.", bases: [{ word: "Nia", ref: "eo-0048" }, { word: "grupo", base: "grupo" }, { word: "konsistis", base: "konsisti" }, { word: "homoj", base: "homo" }], source: "Tatoeba sentence #545623 by Leono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/545623)" }
   - id: "eo-0597"
     target: "infano"
     ipa: "inˈfano"
@@ -26,8 +26,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ŝi estas ne pli ol infano.", source: "Tatoeba sentence #540728 by autuno, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/540728)" }
-      - { target: "Mi vartos vian infanon ĉi-vespere.", source: "Tatoeba sentence #386368 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/386368)" }
+      - { target: "Ŝi estas ne pli ol infano.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "infano", base: "infano" }], source: "Tatoeba sentence #540728 by autuno, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/540728)" }
+      - { target: "Mi vartos vian infanon ĉi-vespere.", bases: [{ word: "vartos", base: "varti" }, { word: "vian", base: "via" }, { word: "infanon", base: "infano" }, { word: "vespere", base: "vespere" }], source: "Tatoeba sentence #386368 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/386368)" }
   - id: "eo-0598"
     target: "porti"
     ipa: "ˈporti"
@@ -36,8 +36,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi devigis lin porti la valizon.", source: "Tatoeba sentence #581045 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/581045)" }
-      - { target: "En nia lernejo ni portas uniformojn.", source: "Tatoeba sentence #563434 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/563434)" }
+      - { target: "Mi devigis lin porti la valizon.", bases: [{ word: "devigis", base: "devigi" }, { word: "lin", ref: "eo-0032" }, { word: "porti", base: "porti" }, { word: "la", base: "la" }, { word: "valizon", base: "valizo" }], source: "Tatoeba sentence #581045 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/581045)" }
+      - { target: "En nia lernejo ni portas uniformojn.", bases: [{ word: "nia", ref: "eo-0048" }, { word: "portas", base: "porti" }, { word: "uniformojn", base: "uniformo" }], source: "Tatoeba sentence #563434 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/563434)" }
   - id: "eo-0599"
     target: "hundo"
     ipa: "ˈhundo"
@@ -46,8 +46,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu tio estas kato aŭ hundo?", source: "Tatoeba sentence #425807 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425807)" }
-      - { target: "Mi amas kaj katojn kaj hundojn.", source: "Tatoeba sentence #425987 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425987)" }
+      - { target: "Ĉu tio estas kato aŭ hundo?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "hundo", base: "hundo" }], source: "Tatoeba sentence #425807 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425807)" }
+      - { target: "Mi amas kaj katojn kaj hundojn.", bases: [{ word: "amas", ref: "eo-0361" }, { word: "katojn", ref: "eo-0600" }, { word: "hundojn", base: "hundo" }], source: "Tatoeba sentence #425987 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425987)" }
   - id: "eo-0600"
     target: "kato"
     ipa: "ˈkato"
@@ -56,8 +56,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu tio estas kato aŭ hundo?", source: "Tatoeba sentence #425807 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425807)" }
-      - { target: "Mi amas kaj katojn kaj hundojn.", source: "Tatoeba sentence #425987 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425987)" }
+      - { target: "Ĉu tio estas kato aŭ hundo?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "kato", base: "kato" }], source: "Tatoeba sentence #425807 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425807)" }
+      - { target: "Mi amas kaj katojn kaj hundojn.", bases: [{ word: "amas", ref: "eo-0361" }, { word: "katojn", base: "kato" }, { word: "hundojn", ref: "eo-0599" }], source: "Tatoeba sentence #425987 by linkmauve, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/425987)" }
   - id: "eo-0601"
     target: "ripozi"
     ipa: "riˈpozi"
@@ -66,8 +66,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ni ripozis tie dum unu horo.", source: "Tatoeba sentence #499930 by tiguliano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/499930)" }
-      - { target: "Vi estas malsana. Vi devas ripozi.", source: "Tatoeba sentence #431705 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/431705)" }
+      - { target: "Ni ripozis tie dum unu horo.", bases: [{ word: "ripozis", base: "ripozi" }], source: "Tatoeba sentence #499930 by tiguliano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/499930)" }
+      - { target: "Vi estas malsana. Vi devas ripozi.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "malsana", base: "malsana" }, { word: "devas", ref: "eo-0133" }, { word: "ripozi", base: "ripozi" }], source: "Tatoeba sentence #431705 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/431705)" }
   - id: "eo-0602"
     target: "dormi"
     ipa: "ˈdormi"
@@ -76,8 +76,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi pensas, ke mi iros dormi.", source: "Tatoeba sentence #433805 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/433805)" }
-      - { target: "Virino vizitis nin dum vi dormis.", source: "Tatoeba sentence #429314 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429314)" }
+      - { target: "Mi pensas, ke mi iros dormi.", bases: [{ word: "pensas", ref: "eo-0347" }, { word: "iros", ref: "eo-0148" }, { word: "dormi", base: "dormi" }], source: "Tatoeba sentence #433805 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/433805)" }
+      - { target: "Virino vizitis nin dum vi dormis.", bases: [{ word: "Virino", base: "virino" }, { word: "vizitis", base: "viziti" }, { word: "nin", ref: "eo-0048" }, { word: "dormis", base: "dormi" }], source: "Tatoeba sentence #429314 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429314)" }
   - id: "eo-0603"
     target: "lavi"
     ipa: "ˈlavi"
@@ -86,8 +86,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ili lavas siajn manojn per sapo.", source: "Tatoeba sentence #542740 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/542740)" }
-      - { target: "Li lavas la biciklon ĉiun semajnon.", source: "Tatoeba sentence #448108 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/448108)" }
+      - { target: "Ili lavas siajn manojn per sapo.", bases: [{ word: "lavas", base: "lavi" }, { word: "siajn", base: "sia" }, { word: "manojn", ref: "eo-0538" }, { word: "sapo", base: "sapo" }], source: "Tatoeba sentence #542740 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/542740)" }
+      - { target: "Li lavas la biciklon ĉiun semajnon.", bases: [{ word: "lavas", base: "lavi" }, { word: "la", base: "la" }, { word: "biciklon", ref: "eo-0710" }, { word: "ĉiun", ref: "eo-0039" }, { word: "semajnon", ref: "eo-0583" }], source: "Tatoeba sentence #448108 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/448108)" }
   - id: "eo-0604"
     target: "duŝi"
     ipa: "ˈduʃi"
@@ -96,8 +96,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi ne povas duŝi min vespere.", source: "Tatoeba sentence #1822217 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1822217)" }
-      - { target: "Li duŝis sin antaŭ la matenmanĝo.", source: "Tatoeba sentence #562133 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/562133)" }
+      - { target: "Mi ne povas duŝi min vespere.", bases: [{ word: "povas", ref: "eo-0129" }, { word: "duŝi", base: "duŝi" }, { word: "min", ref: "eo-0003" }, { word: "vespere", base: "vespere" }], source: "Tatoeba sentence #1822217 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1822217)" }
+      - { target: "Li duŝis sin antaŭ la matenmanĝo.", bases: [{ word: "duŝis", base: "duŝi" }, { word: "sin", ref: "eo-0042" }, { word: "la", base: "la" }, { word: "matenmanĝo", base: "matenmanĝo" }], source: "Tatoeba sentence #562133 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/562133)" }
   - id: "eo-0605"
     target: "memfarado"
     ipa: "memfaˈrado"

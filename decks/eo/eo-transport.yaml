@@ -16,8 +16,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li povas paroli ankaŭ la rusan.", source: "Tatoeba sentence #555082 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/555082)" }
-      - { target: "Li aldonas ekzemplojn en la rusa.", source: "Tatoeba sentence #1934414 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1934414)" }
+      - { target: "Li povas paroli ankaŭ la rusan.", bases: [{ word: "povas", ref: "eo-0129" }, { word: "la", base: "la" }, { word: "rusan", base: "rusa" }], source: "Tatoeba sentence #555082 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/555082)" }
+      - { target: "Li aldonas ekzemplojn en la rusa.", bases: [{ word: "aldonas", base: "aldoni" }, { word: "ekzemplojn", ref: "eo-0416" }, { word: "la", base: "la" }, { word: "rusa", base: "rusa" }], source: "Tatoeba sentence #1934414 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1934414)" }
   - id: "eo-0486"
     target: "informo"
     ipa: "inˈformo"
@@ -26,8 +26,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li trovis tiun informon en Interreto.", source: "Tatoeba sentence #872071 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/872071)" }
-      - { target: "Optimismo estas sole manko de informoj.", source: "Tatoeba sentence #719471 by Esperantostern, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/719471)" }
+      - { target: "Optimismo estas sole manko de informoj.", bases: [{ word: "Optimismo", base: "optimismo" }, { word: "estas", ref: "eo-0127" }, { word: "sole", base: "sole" }, { word: "manko", base: "manko" }, { word: "informoj", base: "informo" }], source: "Tatoeba sentence #719471 by Esperantostern, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/719471)" }
+      - { target: "Ni akiru laŭeble plej multajn informojn.", bases: [{ word: "akiru", base: "akiri" }, { word: "laŭeble", base: "laŭeble" }, { word: "multajn", ref: "eo-0238" }, { word: "informojn", base: "informo" }], source: "Tatoeba sentence #767674 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/767674)" }
   - id: "eo-0487"
     target: "japana"
     ipa: "jaˈpana"
@@ -36,8 +36,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ŝi ne parolas la japanan hejme.", source: "Tatoeba sentence #382804 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382804)" }
-      - { target: "Vi baldaŭ alkutimiĝos al japana manĝo.", source: "Tatoeba sentence #428596 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428596)" }
+      - { target: "Ŝi ne parolas la japanan hejme.", bases: [{ word: "parolas", ref: "eo-0146" }, { word: "la", base: "la" }, { word: "japanan", base: "japana" }, { word: "hejme", base: "hejme" }], source: "Tatoeba sentence #382804 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382804)" }
+      - { target: "Vi baldaŭ alkutimiĝos al japana manĝo.", bases: [{ word: "alkutimiĝos", base: "alkutimiĝi" }, { word: "japana", base: "japana" }, { word: "manĝo", base: "manĝo" }], source: "Tatoeba sentence #428596 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428596)" }
   - id: "eo-0488"
     target: "brita"
     ipa: "ˈbrita"
@@ -46,8 +46,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi ne komprenas la britan humuron.", source: "Tatoeba sentence #5449862 by Muelisto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5449862)" }
-      - { target: "La brita reĝa familio estas germanoj.", source: "Tatoeba sentence #11937132 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11937132)" }
+      - { target: "Mi ne komprenas la britan humuron.", bases: [{ word: "komprenas", ref: "eo-0336" }, { word: "la", base: "la" }, { word: "britan", base: "brita" }, { word: "humuron", base: "humuro" }], source: "Tatoeba sentence #5449862 by Muelisto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5449862)" }
+      - { target: "La brita reĝa familio estas germanoj.", bases: [{ word: "La", base: "la" }, { word: "brita", base: "brita" }, { word: "reĝa", base: "reĝa" }, { word: "estas", ref: "eo-0127" }, { word: "germanoj", base: "germano" }], source: "Tatoeba sentence #11937132 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11937132)" }
   - id: "eo-0489"
     target: "itala"
     ipa: "iˈtala"
@@ -56,8 +56,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li estas instruisto de la itala.", source: "Tatoeba sentence #1128369 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1128369)" }
-      - { target: "La itala estas mia gepatra lingvo.", source: "Tatoeba sentence #556191 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/556191)" }
+      - { target: "Li estas instruisto de la itala.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "instruisto", base: "instruisto" }, { word: "la", base: "la" }, { word: "itala", base: "itala" }], source: "Tatoeba sentence #1128369 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1128369)" }
+      - { target: "La itala estas mia gepatra lingvo.", bases: [{ word: "La", base: "la" }, { word: "itala", base: "itala" }, { word: "estas", ref: "eo-0127" }, { word: "mia", ref: "eo-0003" }, { word: "gepatra", base: "gepatra" }], source: "Tatoeba sentence #556191 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/556191)" }
   - id: "eo-0490"
     target: "ŝipo"
     ipa: "ˈʃipo"
@@ -66,8 +66,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La ŝipo veturos morgaŭ al Honoluluo.", source: "Tatoeba sentence #428356 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428356)" }
-      - { target: "Nia ŝipo alproksimiĝis al la haveno.", source: "Tatoeba sentence #525619 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/525619)" }
+      - { target: "Nia ŝipo alproksimiĝis al la haveno.", bases: [{ word: "Nia", ref: "eo-0048" }, { word: "ŝipo", base: "ŝipo" }, { word: "alproksimiĝis", base: "alproksimiĝi" }, { word: "la", base: "la" }, { word: "haveno", base: "haveno" }], source: "Tatoeba sentence #525619 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/525619)" }
+      - { target: "Subite la kapitano forlasis la ŝipon.", bases: [{ word: "Subite", base: "subite" }, { word: "la", base: "la" }, { word: "kapitano", base: "kapitano" }, { word: "forlasis", base: "forlasi" }, { word: "ŝipon", base: "ŝipo" }], source: "Tatoeba sentence #524100 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/524100)" }
   - id: "eo-0491"
     target: "foto"
     ipa: "ˈfoto"
@@ -76,8 +76,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ŝi montris la foton al li.", source: "Tatoeba sentence #428208 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428208)" }
-      - { target: "Bonvolu ne fari fotojn ĉi tie.", source: "Tatoeba sentence #428716 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428716)" }
+      - { target: "Ŝi montris la foton al li.", bases: [{ word: "montris", ref: "eo-0144" }, { word: "la", base: "la" }, { word: "foton", base: "foto" }], source: "Tatoeba sentence #428208 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428208)" }
+      - { target: "Bonvolu ne fari fotojn ĉi tie.", bases: [{ word: "Bonvolu", base: "bonvoli" }, { word: "fotojn", base: "foto" }], source: "Tatoeba sentence #428716 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428716)" }
   - id: "eo-0492"
     target: "aŭto"
     ipa: "ˈau̯to"
@@ -86,8 +86,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi iras por preni la aŭton.", source: "Tatoeba sentence #412487 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/412487)" }
-      - { target: "Neniu el la aŭtoj estas mia.", source: "Tatoeba sentence #447073 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/447073)" }
+      - { target: "Mi iras por preni la aŭton.", bases: [{ word: "iras", ref: "eo-0148" }, { word: "la", base: "la" }, { word: "aŭton", base: "aŭto" }], source: "Tatoeba sentence #412487 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/412487)" }
+      - { target: "Neniu el la aŭtoj estas mia.", bases: [{ word: "la", base: "la" }, { word: "aŭtoj", base: "aŭto" }, { word: "estas", ref: "eo-0127" }, { word: "mia", ref: "eo-0003" }], source: "Tatoeba sentence #447073 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/447073)" }
   - id: "eo-0493"
     target: "trajno"
     ipa: "ˈtrai̯no"
@@ -96,8 +96,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Kiam lia trajno alvenos en Kioto?", source: "Tatoeba sentence #444220 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/444220)" }
-      - { target: "La trajno ĝustatempe alvenis en Kioto.", source: "Tatoeba sentence #442770 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/442770)" }
+      - { target: "La trajno hodiaŭ malfruas dek minutojn.", bases: [{ word: "La", base: "la" }, { word: "trajno", base: "trajno" }, { word: "malfruas", base: "malfrui" }, { word: "minutojn", ref: "eo-0586" }], source: "Tatoeba sentence #428575 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428575)" }
   - id: "eo-0494"
     target: "aviadilo"
     ipa: "aviaˈdilo"
@@ -106,8 +105,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi stiras aviadilojn?", source: "Tatoeba sentence #13366634 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13366634)" }
-      - { target: "Tom faligis la malamikajn aviadilojn.", source: "Tatoeba sentence #3639648 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3639648)" }
+      - { target: "Ĉu vi stiras aviadilojn?", bases: [{ word: "stiras", base: "stiri" }, { word: "aviadilojn", base: "aviadilo" }], source: "Tatoeba sentence #13366634 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13366634)" }
   - id: "eo-0495"
     target: "danĝero"
     ipa: "danˈd͡ʒero"
@@ -116,8 +114,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ni ĉiam estas en iu danĝero.", source: "Tatoeba sentence #530994 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/530994)" }
-      - { target: "Mi avertis lin pri la danĝero.", source: "Tatoeba sentence #633324 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/633324)" }
+      - { target: "Ni ĉiam estas en iu danĝero.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "danĝero", base: "danĝero" }], source: "Tatoeba sentence #530994 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/530994)" }
+      - { target: "Mi avertis lin pri la danĝero.", bases: [{ word: "avertis", base: "averti" }, { word: "lin", ref: "eo-0032" }, { word: "la", base: "la" }, { word: "danĝero", base: "danĝero" }], source: "Tatoeba sentence #633324 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/633324)" }
   - id: "eo-0496"
     target: "fervojo"
     ipa: "ferˈvojo"
@@ -126,8 +124,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ni ĉiumatene transiras la fervojon.", source: "Tatoeba sentence #1171881 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1171881)" }
-      - { target: "Tiutempe ne estis fervojoj en Japanujo.", source: "Tatoeba sentence #962880 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/962880)" }
+      - { target: "Ni ĉiumatene transiras la fervojon.", bases: [{ word: "ĉiumatene", base: "ĉiumatene" }, { word: "transiras", base: "transiri" }, { word: "la", base: "la" }, { word: "fervojon", base: "fervojo" }], source: "Tatoeba sentence #1171881 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1171881)" }
+      - { target: "Ili planas konekti la urbojn per fervojo.", bases: [{ word: "planas", base: "plani" }, { word: "konekti", base: "konekti" }, { word: "la", base: "la" }, { word: "urbojn", ref: "eo-0551" }, { word: "fervojo", base: "fervojo" }], source: "Tatoeba sentence #1204652 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1204652)" }
   - id: "eo-0497"
     target: "flughaveno"
     ipa: "fluɡhaˈveno"
@@ -136,8 +134,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi estas en la flughaveno nun.", source: "Tatoeba sentence #338754 by Sprachprofi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/338754)" }
-      - { target: "Mi veturigos vin al la flughaveno.", source: "Tatoeba sentence #338396 by Sprachprofi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/338396)" }
+      - { target: "Mi estas en la flughaveno nun.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "flughaveno", base: "flughaveno" }], source: "Tatoeba sentence #338754 by Sprachprofi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/338754)" }
+      - { target: "Kiom kostos veturi ĝis la flughaveno?", bases: [{ word: "kostos", ref: "eo-0453" }, { word: "la", base: "la" }, { word: "flughaveno", base: "flughaveno" }], source: "Tatoeba sentence #522165 by pjer, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/522165)" }
   - id: "eo-0498"
     target: "usonano"
     ipa: "usoˈnano"
@@ -146,8 +144,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi estas usonano aŭ franco?", source: "Tatoeba sentence #553365 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/553365)" }
-      - { target: "Multaj usonanoj estas interesataj de ĵazo.", source: "Tatoeba sentence #463448 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/463448)" }
+      - { target: "Ĉu vi estas usonano aŭ franco?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "usonano", base: "usonano" }], source: "Tatoeba sentence #553365 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/553365)" }
+      - { target: "Multaj usonanoj estas interesataj de ĵazo.", bases: [{ word: "usonanoj", base: "usonano" }, { word: "estas", ref: "eo-0127" }, { word: "interesataj", ref: "eo-0387" }, { word: "ĵazo", base: "ĵazo" }], source: "Tatoeba sentence #463448 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/463448)" }
   - id: "eo-0499"
     target: "turisto"
     ipa: "tuˈristo"
@@ -156,8 +154,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "En Venecio ĉiam estas multaj turistoj.", source: "Tatoeba sentence #523057 by Andranik, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/523057)" }
-      - { target: "Kioto estas vizitata de multaj turistoj.", source: "Tatoeba sentence #535725 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/535725)" }
+      - { target: "La vundita virino estis brazila turisto.", bases: [{ word: "La", base: "la" }, { word: "vundita", base: "vundi" }, { word: "virino", base: "virino" }, { word: "estis", ref: "eo-0127" }, { word: "brazila", base: "brazila" }, { word: "turisto", base: "turisto" }], source: "Tatoeba sentence #1909939 by danepo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1909939)" }
   - id: "eo-0500"
     target: "ruso"
     ipa: "ˈruso"
@@ -166,8 +163,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La rusoj gajnis laŭ ĉies atendo.", source: "Tatoeba sentence #660815 by jxan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/660815)" }
-      - { target: "Demandu, ĉu la rusoj jam alflugis.", source: "Tatoeba sentence #1736281 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1736281)" }
+      - { target: "Demandu, ĉu la rusoj jam alflugis.", bases: [{ word: "Demandu", ref: "eo-0366" }, { word: "la", base: "la" }, { word: "rusoj", base: "ruso" }, { word: "alflugis", base: "alflugi" }], source: "Tatoeba sentence #1736281 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1736281)" }
+      - { target: "Venkis la rusoj, kiel ĉiuj atendis.", bases: [{ word: "Venkis", base: "venki" }, { word: "la", base: "la" }, { word: "rusoj", base: "ruso" }, { word: "ĉiuj", ref: "eo-0039" }, { word: "atendis", ref: "eo-0356" }], source: "Tatoeba sentence #551259 by Andranik, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/551259)" }
   - id: "eo-0501"
     target: "greko"
     ipa: "ˈɡreko"
@@ -176,8 +173,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ankaŭ la grekoj ofte manĝas fiŝon.", source: "Tatoeba sentence #486863 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/486863)" }
-      - { target: "La grekoj ofte manĝas fiŝaĵon ankaŭ.", source: "Tatoeba sentence #1187509 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1187509)" }
+      - { target: "Ankaŭ la grekoj ofte manĝas fiŝon.", bases: [{ word: "la", base: "la" }, { word: "grekoj", base: "greko" }, { word: "ofte", base: "ofte" }, { word: "manĝas", ref: "eo-0166" }, { word: "fiŝon", ref: "eo-0467" }], source: "Tatoeba sentence #486863 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/486863)" }
+      - { target: "La grekoj ofte manĝas fiŝaĵon ankaŭ.", bases: [{ word: "La", base: "la" }, { word: "grekoj", base: "greko" }, { word: "ofte", base: "ofte" }, { word: "manĝas", ref: "eo-0166" }, { word: "fiŝaĵon", base: "fiŝaĵo" }], source: "Tatoeba sentence #1187509 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1187509)" }
   - id: "eo-0502"
     target: "polo"
     ipa: "ˈpolo"
@@ -186,8 +183,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu estas poloj?", source: "Tatoeba sentence #13837910 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13837910)" }
-      - { target: "La rusojn en ĉi tiu filmo ludas poloj.", source: "Tatoeba sentence #12371189 by Pfirsichbaeumchen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12371189)" }
+      - { target: "Ĉu estas poloj?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "poloj", base: "polo" }], source: "Tatoeba sentence #13837910 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13837910)" }
+      - { target: "La rusojn en ĉi tiu filmo ludas poloj.", bases: [{ word: "La", base: "la" }, { word: "rusojn", ref: "eo-0500" }, { word: "filmo", base: "filmo" }, { word: "ludas", ref: "eo-0154" }, { word: "poloj", base: "polo" }], source: "Tatoeba sentence #12371189 by Pfirsichbaeumchen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12371189)" }
   - id: "eo-0503"
     target: "boato"
     ipa: "boˈato"
@@ -196,8 +193,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li ĉion ĵetis el la boato.", source: "Tatoeba sentence #570337 by jakov, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/570337)" }
-      - { target: "Ni sidas en la sama boato.", source: "Tatoeba sentence #585637 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/585637)" }
+      - { target: "Li ĉion ĵetis el la boato.", bases: [{ word: "ĉion", ref: "eo-0052" }, { word: "ĵetis", ref: "eo-0372" }, { word: "la", base: "la" }, { word: "boato", base: "boato" }], source: "Tatoeba sentence #570337 by jakov, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/570337)" }
+      - { target: "Ni sidas en la sama boato.", bases: [{ word: "sidas", ref: "eo-0363" }, { word: "la", base: "la" }, { word: "boato", base: "boato" }], source: "Tatoeba sentence #585637 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/585637)" }
   - id: "eo-0504"
     target: "motoro"
     ipa: "moˈtoro"
@@ -206,8 +203,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La problemo estas en la motoro.", source: "Tatoeba sentence #461752 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/461752)" }
-      - { target: "En la motoro estas io malĝusta.", source: "Tatoeba sentence #1689232 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1689232)" }
+      - { target: "La problemo estas en la motoro.", bases: [{ word: "La", base: "la" }, { word: "estas", ref: "eo-0127" }, { word: "motoro", base: "motoro" }], source: "Tatoeba sentence #461752 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/461752)" }
+      - { target: "En la motoro estas io malĝusta.", bases: [{ word: "la", base: "la" }, { word: "motoro", base: "motoro" }, { word: "estas", ref: "eo-0127" }, { word: "malĝusta", base: "malĝusta" }], source: "Tatoeba sentence #1689232 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1689232)" }
   - id: "eo-0505"
     target: "aŭtomobilo"
     ipa: "au̯tomoˈbilo"
@@ -216,8 +213,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La aŭtomobilo puŝis kontraŭ la arbo.", source: "Tatoeba sentence #461770 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/461770)" }
-      - { target: "Ĉu mi rajtas pruntepreni vian aŭtomobilon?", source: "Tatoeba sentence #483084 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/483084)" }
+      - { target: "La aŭtomobilo puŝis kontraŭ la arbo.", bases: [{ word: "La", base: "la" }, { word: "aŭtomobilo", base: "aŭtomobilo" }, { word: "puŝis", base: "puŝi" }], source: "Tatoeba sentence #461770 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/461770)" }
+      - { target: "Ĉu mi rajtas pruntepreni vian aŭtomobilon?", bases: [{ word: "rajtas", base: "rajti" }, { word: "pruntepreni", base: "pruntepreni" }, { word: "vian", base: "via" }, { word: "aŭtomobilon", base: "aŭtomobilo" }], source: "Tatoeba sentence #483084 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/483084)" }
   - id: "eo-0506"
     target: "japano"
     ipa: "jaˈpano"
@@ -226,8 +223,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi estas ĉino aŭ japano?", source: "Tatoeba sentence #537863 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/537863)" }
-      - { target: "Unu estas japano, la alia italo.", source: "Tatoeba sentence #601457 by martinod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/601457)" }
+      - { target: "Ĉu vi estas ĉino aŭ japano?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "ĉino", base: "ĉino" }, { word: "japano", base: "japano" }], source: "Tatoeba sentence #537863 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/537863)" }
+      - { target: "Unu estas japano, la alia italo.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "japano", base: "japano" }, { word: "la", base: "la" }], source: "Tatoeba sentence #601457 by martinod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/601457)" }
   - id: "eo-0507"
     target: "anglo"
     ipa: "ˈanɡlo"
@@ -236,8 +233,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li pensis, ke mi estas anglo.", source: "Tatoeba sentence #581145 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/581145)" }
-      - { target: "Li ne estas usonano, sed anglo.", source: "Tatoeba sentence #615133 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/615133)" }
+      - { target: "Li pensis, ke mi estas anglo.", bases: [{ word: "pensis", ref: "eo-0347" }, { word: "estas", ref: "eo-0127" }, { word: "anglo", base: "anglo" }], source: "Tatoeba sentence #581145 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/581145)" }
+      - { target: "Li ne estas usonano, sed anglo.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "anglo", base: "anglo" }], source: "Tatoeba sentence #615133 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/615133)" }
   - id: "eo-0508"
     target: "italo"
     ipa: "iˈtalo"
@@ -246,8 +243,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Unu estas japano, la alia italo.", source: "Tatoeba sentence #601457 by martinod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/601457)" }
-      - { target: "Ĉu la mezuma italo vere ekzistas?", source: "Tatoeba sentence #979706 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/979706)" }
+      - { target: "Unu estas japano, la alia italo.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "italo", base: "italo" }], source: "Tatoeba sentence #601457 by martinod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/601457)" }
+      - { target: "Tradukistoj estas perfiduloj, diras la italoj.", bases: [{ word: "Tradukistoj", base: "tradukisto" }, { word: "estas", ref: "eo-0127" }, { word: "perfiduloj", base: "perfidulo" }, { word: "diras", ref: "eo-0143" }, { word: "la", base: "la" }, { word: "italoj", base: "italo" }], source: "Tatoeba sentence #732797 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/732797)" }
   - id: "eo-0509"
     target: "hispano"
     ipa: "hisˈpano"
@@ -256,8 +253,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li estas vera hispano.", source: "Tatoeba sentence #3699431 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3699431)" }
-      - { target: "Ĉu via patro estas hispano?", source: "Tatoeba sentence #7767230 by RobinvanderVliet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7767230)" }
+      - { target: "Li estas vera hispano.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "hispano", base: "hispano" }], source: "Tatoeba sentence #3699431 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3699431)" }
+      - { target: "Ĉu via patro estas hispano?", bases: [{ word: "via", ref: "eo-0004" }, { word: "estas", ref: "eo-0127" }, { word: "hispano", base: "hispano" }], source: "Tatoeba sentence #7767230 by RobinvanderVliet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7767230)" }
   - id: "eo-0510"
     target: "vagono"
     ipa: "vaˈɡono"
@@ -266,8 +263,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La trajno konsistas el 7 vagonoj.", source: "Tatoeba sentence #599921 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/599921)" }
-      - { target: "La trajno konsistas el 15 vagonoj.", source: "Tatoeba sentence #443331 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/443331)" }
+      - { target: "La trajno konsistas el 7 vagonoj.", bases: [{ word: "La", base: "la" }, { word: "konsistas", base: "konsisti" }, { word: "vagonoj", base: "vagono" }], source: "Tatoeba sentence #599921 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/599921)" }
+      - { target: "La trajno konsistas el 15 vagonoj.", bases: [{ word: "La", base: "la" }, { word: "konsistas", base: "konsisti" }, { word: "vagonoj", base: "vagono" }], source: "Tatoeba sentence #443331 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/443331)" }
   - id: "eo-0511"
     target: "aŭtobuso"
     ipa: "au̯toˈbuso"
@@ -276,8 +273,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Kiom longe vi atendis la aŭtobuson?", source: "Tatoeba sentence #893487 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/893487)" }
-      - { target: "En la aŭtobuso estis kvindek pasaĝeroj.", source: "Tatoeba sentence #601048 by Aleksej, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/601048)" }
+      - { target: "Kiom longe vi atendis la aŭtobuson?", bases: [{ word: "longe", base: "longe" }, { word: "atendis", ref: "eo-0356" }, { word: "la", base: "la" }, { word: "aŭtobuson", base: "aŭtobuso" }], source: "Tatoeba sentence #893487 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/893487)" }
+      - { target: "En la aŭtobuso estis kvindek pasaĝeroj.", bases: [{ word: "la", base: "la" }, { word: "aŭtobuso", base: "aŭtobuso" }, { word: "estis", ref: "eo-0127" }, { word: "kvindek", base: "kvindek" }, { word: "pasaĝeroj", base: "pasaĝero" }], source: "Tatoeba sentence #601048 by Aleksej, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/601048)" }
   - id: "eo-0512"
     target: "plaĝo"
     ipa: "ˈplad͡ʒo"
@@ -286,8 +283,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ni ludis ĉe tiu ĉi plaĝo.", source: "Tatoeba sentence #566246 by jxan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/566246)" }
-      - { target: "Ili loĝas proksime de la plaĝo.", source: "Tatoeba sentence #783200 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/783200)" }
+      - { target: "Ni ludis ĉe tiu ĉi plaĝo.", bases: [{ word: "ludis", ref: "eo-0154" }, { word: "plaĝo", base: "plaĝo" }], source: "Tatoeba sentence #566246 by jxan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/566246)" }
+      - { target: "Ili loĝas proksime de la plaĝo.", bases: [{ word: "loĝas", ref: "eo-0149" }, { word: "proksime", base: "proksime" }, { word: "la", base: "la" }, { word: "plaĝo", base: "plaĝo" }], source: "Tatoeba sentence #783200 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/783200)" }
   - id: "eo-0513"
     target: "ferio"
     ipa: "feˈrio"
@@ -296,8 +293,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi ĝuis viajn vintrajn feriojn?", source: "Tatoeba sentence #489643 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/489643)" }
-      - { target: "Ni pasigis belegajn feriojn en Svedujo.", source: "Tatoeba sentence #520586 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/520586)" }
+      - { target: "Ĉu vi ĝuis viajn vintrajn feriojn?", bases: [{ word: "ĝuis", base: "ĝui" }, { word: "viajn", base: "via" }, { word: "vintrajn", base: "vintra" }, { word: "feriojn", base: "ferio" }], source: "Tatoeba sentence #489643 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/489643)" }
+      - { target: "La someraj ferioj daŭras kelkajn semajnojn.", bases: [{ word: "La", base: "la" }, { word: "someraj", base: "somera" }, { word: "ferioj", base: "ferio" }, { word: "daŭras", base: "daŭri" }, { word: "kelkajn", ref: "eo-0041" }, { word: "semajnojn", ref: "eo-0583" }], source: "Tatoeba sentence #460075 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/460075)" }
   - id: "eo-0514"
     target: "kimra"
     ipa: "ˈkimra"
@@ -306,8 +303,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi scipovas la kimran?", source: "Tatoeba sentence #8335373 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8335373)" }
-      - { target: "La kimra estas bela lingvo.", source: "Tatoeba sentence #9726079 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9726079)" }
+      - { target: "Ĉu vi scipovas la kimran?", bases: [{ word: "scipovas", base: "scipovi" }, { word: "la", base: "la" }, { word: "kimran", base: "kimra" }], source: "Tatoeba sentence #8335373 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8335373)" }
+      - { target: "La kimra estas bela lingvo.", bases: [{ word: "La", base: "la" }, { word: "kimra", base: "kimra" }, { word: "estas", ref: "eo-0127" }], source: "Tatoeba sentence #9726079 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9726079)" }
   - id: "eo-0515"
     target: "kamiono"
     ipa: "kamiˈono"
@@ -316,8 +313,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li estas en la alia kamiono.", source: "Tatoeba sentence #1359358 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1359358)" }
-      - { target: "La aŭto koliziis kontraŭ la kamionon.", source: "Tatoeba sentence #602780 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/602780)" }
+      - { target: "Li estas en la alia kamiono.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "kamiono", base: "kamiono" }], source: "Tatoeba sentence #1359358 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1359358)" }
+      - { target: "La aŭto koliziis kontraŭ la kamionon.", bases: [{ word: "La", base: "la" }, { word: "koliziis", base: "kolizii" }, { word: "kamionon", base: "kamiono" }], source: "Tatoeba sentence #602780 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/602780)" }
   - id: "eo-0516"
     target: "ukraino"
     ipa: "ukraˈino"
@@ -326,8 +323,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi estas ukraino?", source: "Tatoeba sentence #5299112 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5299112)" }
-      - { target: "Ĉu vi estas ukrainoj?", source: "Tatoeba sentence #13347696 by Waldelfe, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13347696)" }
+      - { target: "Ĉu vi estas ukraino?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "ukraino", base: "ukraino" }], source: "Tatoeba sentence #5299112 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5299112)" }
+      - { target: "Ĉu vi estas ukrainoj?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "ukrainoj", base: "ukraino" }], source: "Tatoeba sentence #13347696 by Waldelfe, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13347696)" }
   - id: "eo-0517"
     target: "taksio"
     ipa: "takˈsio"
@@ -336,8 +333,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ni iru per taksio, ĉu ne?", source: "Tatoeba sentence #433311 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/433311)" }
-      - { target: "Li prenis taksion tien kaj reen.", source: "Tatoeba sentence #594822 by juwu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/594822)" }
+      - { target: "Ni iru per taksio, ĉu ne?", bases: [{ word: "iru", ref: "eo-0148" }, { word: "taksio", base: "taksio" }], source: "Tatoeba sentence #433311 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/433311)" }
+      - { target: "Li prenis taksion tien kaj reen.", bases: [{ word: "prenis", ref: "eo-0159" }, { word: "taksion", base: "taksio" }, { word: "tien", ref: "eo-0186" }, { word: "reen", base: "reen" }], source: "Tatoeba sentence #594822 by juwu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/594822)" }
   - id: "eo-0518"
     target: "benzino"
     ipa: "benˈzino"
@@ -346,8 +343,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La prezo de benzino daŭre altiĝas.", source: "Tatoeba sentence #785020 by ondo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/785020)" }
-      - { target: "La benzino estas uzata kiel karburaĵo.", source: "Tatoeba sentence #1971011 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1971011)" }
+      - { target: "La prezo de benzino daŭre altiĝas.", bases: [{ word: "La", base: "la" }, { word: "prezo", base: "prezo" }, { word: "benzino", base: "benzino" }, { word: "daŭre", base: "daŭre" }, { word: "altiĝas", base: "altiĝi" }], source: "Tatoeba sentence #785020 by ondo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/785020)" }
   - id: "eo-0519"
     target: "irlandano"
     ipa: "irlanˈdano"
@@ -356,8 +352,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi ne estas irlandano.", source: "Tatoeba sentence #5008466 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5008466)" }
-      - { target: "La knabino estas irlandano.", source: "Tatoeba sentence #6452963 by RobinvanderVliet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6452963)" }
+      - { target: "Mi ne estas irlandano.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "irlandano", base: "irlandano" }], source: "Tatoeba sentence #5008466 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5008466)" }
+      - { target: "La knabino estas irlandano.", bases: [{ word: "La", base: "la" }, { word: "knabino", base: "knabino" }, { word: "estas", ref: "eo-0127" }, { word: "irlandano", base: "irlandano" }], source: "Tatoeba sentence #6452963 by RobinvanderVliet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6452963)" }
   - id: "eo-0520"
     target: "flugmaŝino"
     ipa: "fluɡmaˈʃino"
@@ -366,8 +362,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Rigardu! Telerforma flugmaŝino!", source: "Tatoeba sentence #10528961 by Objectivesea, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10528961)" }
-      - { target: "La flugmaŝino flugis kontraŭ monton.", source: "Tatoeba sentence #4332137 by Tlustulimu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4332137)" }
+      - { target: "La flugmaŝino flugis kontraŭ monton.", bases: [{ word: "La", base: "la" }, { word: "flugmaŝino", base: "flugmaŝino" }, { word: "flugis", ref: "eo-0369" }, { word: "monton", ref: "eo-0720" }], source: "Tatoeba sentence #4332137 by Tlustulimu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4332137)" }
   - id: "eo-0521"
     target: "atendejo"
     ipa: "atenˈdejo"
@@ -376,8 +371,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu iu atendas en la atendejo?", source: "Tatoeba sentence #5628413 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5628413)" }
-      - { target: "Estas multaj homoj en la atendejo.", source: "Tatoeba sentence #5563531 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5563531)" }
+      - { target: "Ĉu iu atendas en la atendejo?", bases: [{ word: "atendas", ref: "eo-0356" }, { word: "la", base: "la" }, { word: "atendejo", base: "atendejo" }], source: "Tatoeba sentence #5628413 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5628413)" }
+      - { target: "Estas multaj homoj en la atendejo.", bases: [{ word: "Estas", ref: "eo-0127" }, { word: "homoj", ref: "eo-0596" }, { word: "la", base: "la" }, { word: "atendejo", base: "atendejo" }], source: "Tatoeba sentence #5563531 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5563531)" }
   - id: "eo-0522"
     target: "bikola"
     ipa: "biˈkola"
@@ -400,8 +395,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Io ne ĝustas kun la bremsoj.", source: "Tatoeba sentence #582504 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/582504)" }
-      - { target: "Mi ne povas halti. La bremsoj ...", source: "Tatoeba sentence #4148894 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4148894)" }
+      - { target: "Io ne ĝustas kun la bremsoj.", bases: [{ word: "ĝustas", base: "ĝusti" }, { word: "la", base: "la" }, { word: "bremsoj", base: "bremso" }], source: "Tatoeba sentence #582504 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/582504)" }
+      - { target: "Mi ne povas halti. La bremsoj ...", bases: [{ word: "povas", ref: "eo-0129" }, { word: "La", base: "la" }, { word: "bremsoj", base: "bremso" }], source: "Tatoeba sentence #4148894 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4148894)" }
   - id: "eo-0525"
     target: "franco"
     ipa: "ˈfrant͡so"
@@ -410,8 +405,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi estas franco aŭ anglo?", source: "Tatoeba sentence #1146573 by tulio, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1146573)" }
-      - { target: "Ĉu vi estas usonano aŭ franco?", source: "Tatoeba sentence #553365 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/553365)" }
+      - { target: "Ĉu vi estas franco aŭ anglo?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "franco", base: "franco" }], source: "Tatoeba sentence #1146573 by tulio, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1146573)" }
+      - { target: "Ĉu vi estas usonano aŭ franco?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "franco", base: "franco" }], source: "Tatoeba sentence #553365 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/553365)" }
   - id: "eo-0526"
     target: "hortabelo"
     ipa: "hortaˈbelo"
@@ -427,8 +422,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La jeto alteriĝis ĉe Tokio.", source: "Tatoeba sentence #585693 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/585693)" }
-      - { target: "La jeto surteriĝis en Tokio.", source: "Tatoeba sentence #8538021 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8538021)" }
+      - { target: "Li malfermis la kranon, kaj jeto de akvo eliris.", bases: [{ word: "malfermis", base: "malfermi" }, { word: "la", base: "la" }, { word: "kranon", base: "krano" }, { word: "jeto", base: "jeto" }, { word: "eliris", base: "eliri" }], source: "Tatoeba sentence #3689047 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3689047)" }
   - id: "eo-0528"
     target: "kimro"
     ipa: "ˈkimro"
@@ -443,9 +437,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    examples:
-      - { target: "Li premis la bremsan pedalon.", source: "Tatoeba sentence #11364012 by soweli_Elepanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11364012)" }
-      - { target: "Tomo prudente deprenis sian piedon de la pedalo.", source: "Tatoeba sentence #12742985 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12742985)" }
   - id: "eo-0530"
     target: "skoto"
     ipa: "ˈskoto"
@@ -454,8 +445,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu skotoj vere estas avaraj?", source: "Tatoeba sentence #4809631 by soweli_Elepanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4809631)" }
-      - { target: "Ni ne estas angloj, sed skotoj.", source: "Tatoeba sentence #12883436 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12883436)" }
+      - { target: "Ĉu skotoj vere estas avaraj?", bases: [{ word: "skotoj", base: "skoto" }, { word: "vere", base: "vere" }, { word: "estas", ref: "eo-0127" }, { word: "avaraj", base: "avara" }], source: "Tatoeba sentence #4809631 by soweli_Elepanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4809631)" }
+      - { target: "Ni ne estas angloj, sed skotoj.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "angloj", ref: "eo-0507" }, { word: "skotoj", base: "skoto" }], source: "Tatoeba sentence #12883436 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12883436)" }
   - id: "eo-0531"
     target: "subterfervojo"
     ipa: "subterferˈvojo"
@@ -471,8 +462,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ne eblas tendumi sur la luno.", source: "Tatoeba sentence #9741678 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9741678)" }
-      - { target: "Tom ŝatas tendumi sur la plaĝo.", source: "Tatoeba sentence #1338190 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1338190)" }
+      - { target: "Ne eblas tendumi sur la luno.", bases: [{ word: "eblas", base: "ebli" }, { word: "tendumi", base: "tendumi" }, { word: "la", base: "la" }, { word: "luno", base: "luno" }], source: "Tatoeba sentence #9741678 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9741678)" }
+      - { target: "Mi iris tendumi kun mia familio.", bases: [{ word: "iris", ref: "eo-0148" }, { word: "tendumi", base: "tendumi" }, { word: "mia", ref: "eo-0003" }], source: "Tatoeba sentence #596314 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/596314)" }
   - id: "eo-0533"
     target: "ukrainiano"
     ipa: "ukrainiˈano"
@@ -495,5 +486,4 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Vicente venas de Ĉilio. Li estas ĉiliano.", source: "Tatoeba sentence #1440314 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1440314)" }
-      - { target: "Mi konfesas, ke la mezuma ĉiliano ofte estas trompisto.", source: "Tatoeba sentence #1934221 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1934221)" }
+      - { target: "Mi estas denaska ĉiliano kaj fiera parolanto de la hispana.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "denaska", base: "denaska" }, { word: "ĉiliano", base: "ĉiliano" }, { word: "fiera", base: "fiera" }, { word: "parolanto", ref: "eo-0146" }, { word: "la", base: "la" }], source: "Tatoeba sentence #2081674 by marcelostockle, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2081674)" }

@@ -16,8 +16,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ŝi vivis tie ĉirkaŭ kvin jarojn.", source: "Tatoeba sentence #450866 by franzmimm, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/450866)" }
-      - { target: "La akcidento okazis antaŭ du jaroj.", source: "Tatoeba sentence #429359 by manuk7, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429359)" }
+      - { target: "Ŝi vivis tie ĉirkaŭ kvin jarojn.", bases: [{ word: "vivis", ref: "eo-0137" }, { word: "jarojn", base: "jaro" }], source: "Tatoeba sentence #450866 by franzmimm, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/450866)" }
+      - { target: "La akcidento okazis antaŭ du jaroj.", bases: [{ word: "La", base: "la" }, { word: "akcidento", base: "akcidento" }, { word: "okazis", ref: "eo-0130" }, { word: "jaroj", base: "jaro" }], source: "Tatoeba sentence #429359 by manuk7, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429359)" }
   - id: "eo-0579"
     target: "tempo"
     ipa: "ˈtempo"
@@ -26,8 +26,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi ne havas tempon por legi.", source: "Tatoeba sentence #383445 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/383445)" }
-      - { target: "La steloj la tutan tempon brilis.", source: "Tatoeba sentence #443442 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/443442)" }
+      - { target: "Mi ne havas tempon por legi.", bases: [{ word: "havas", ref: "eo-0128" }, { word: "tempon", base: "tempo" }], source: "Tatoeba sentence #383445 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/383445)" }
+      - { target: "La steloj la tutan tempon brilis.", bases: [{ word: "La", base: "la" }, { word: "steloj", base: "stelo" }, { word: "tutan", ref: "eo-0239" }, { word: "tempon", base: "tempo" }, { word: "brilis", ref: "eo-0391" }], source: "Tatoeba sentence #443442 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/443442)" }
   - id: "eo-0580"
     target: "tago"
     ipa: "ˈtaɡo"
@@ -36,8 +36,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi vizitas lin ĉiun duan tagon.", source: "Tatoeba sentence #518249 by sencay, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/518249)" }
-      - { target: "Romo ne konstruiĝis dum unu tago.", source: "Tatoeba sentence #453510 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/453510)" }
+      - { target: "Mi vizitas lin ĉiun duan tagon.", bases: [{ word: "vizitas", base: "viziti" }, { word: "lin", ref: "eo-0032" }, { word: "ĉiun", ref: "eo-0039" }, { word: "duan", base: "dua" }, { word: "tagon", base: "tago" }], source: "Tatoeba sentence #518249 by sencay, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/518249)" }
+      - { target: "Estas same varmega tago kiel hieraŭ.", bases: [{ word: "Estas", ref: "eo-0127" }, { word: "same", base: "same" }, { word: "varmega", base: "varmega" }, { word: "tago", base: "tago" }], source: "Tatoeba sentence #475304 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/475304)" }
   - id: "eo-0581"
     target: "monato"
     ipa: "moˈnato"
@@ -46,8 +46,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Unu jaro havas dek du monatojn.", source: "Tatoeba sentence #467087 by Namikaze, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/467087)" }
-      - { target: "Pluvis multe en la pasinta monato.", source: "Tatoeba sentence #428612 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428612)" }
+      - { target: "Unu jaro havas dek du monatojn.", bases: [{ word: "havas", ref: "eo-0128" }, { word: "monatojn", base: "monato" }], source: "Tatoeba sentence #467087 by Namikaze, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/467087)" }
+      - { target: "Pluvis multe en la pasinta monato.", bases: [{ word: "Pluvis", base: "pluvi" }, { word: "multe", base: "multe" }, { word: "la", base: "la" }, { word: "pasinta", ref: "eo-0168" }, { word: "monato", base: "monato" }], source: "Tatoeba sentence #428612 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428612)" }
   - id: "eo-0582"
     target: "horo"
     ipa: "ˈhoro"
@@ -56,8 +56,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Je la kioma horo vi fermas?", source: "Tatoeba sentence #428226 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428226)" }
-      - { target: "Mi atendis lin dum unu horo.", source: "Tatoeba sentence #432206 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/432206)" }
+      - { target: "Je la kioma horo vi fermas?", bases: [{ word: "la", base: "la" }, { word: "kioma", base: "kioma" }, { word: "horo", base: "horo" }, { word: "fermas", ref: "eo-0373" }], source: "Tatoeba sentence #428226 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428226)" }
+      - { target: "Mi atendis lin dum unu horo.", bases: [{ word: "atendis", ref: "eo-0356" }, { word: "lin", ref: "eo-0032" }, { word: "horo", base: "horo" }], source: "Tatoeba sentence #432206 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/432206)" }
   - id: "eo-0583"
     target: "semajno"
     ipa: "seˈmai̯no"
@@ -66,8 +66,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li lavas la biciklon ĉiun semajnon.", source: "Tatoeba sentence #448108 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/448108)" }
-      - { target: "Antaŭ unu semajno ŝi naskis ĝemelojn.", source: "Tatoeba sentence #439572 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/439572)" }
+      - { target: "Li lavas la biciklon ĉiun semajnon.", bases: [{ word: "lavas", ref: "eo-0603" }, { word: "la", base: "la" }, { word: "biciklon", ref: "eo-0710" }, { word: "ĉiun", ref: "eo-0039" }, { word: "semajnon", base: "semajno" }], source: "Tatoeba sentence #448108 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/448108)" }
+      - { target: "Antaŭ unu semajno ŝi naskis ĝemelojn.", bases: [{ word: "semajno", base: "semajno" }, { word: "naskis", ref: "eo-0355" }, { word: "ĝemelojn", base: "ĝemelo" }], source: "Tatoeba sentence #439572 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/439572)" }
   - id: "eo-0584"
     target: "momento"
     ipa: "moˈmento"
@@ -76,8 +76,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Tio estis kriza momento por mi.", source: "Tatoeba sentence #968774 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/968774)" }
-      - { target: "Dum momento mi forgesis ŝian nomon.", source: "Tatoeba sentence #586814 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/586814)" }
+      - { target: "Dum momento mi forgesis ŝian nomon.", bases: [{ word: "momento", base: "momento" }, { word: "forgesis", ref: "eo-0377" }, { word: "ŝian", base: "ŝia" }, { word: "nomon", ref: "eo-0082" }], source: "Tatoeba sentence #586814 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/586814)" }
   - id: "eo-0585"
     target: "nokto"
     ipa: "ˈnokto"
@@ -86,8 +85,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi neniam forgesos ĉi tiun nokton!", source: "Tatoeba sentence #528404 by pliiganto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/528404)" }
-      - { target: "La ĉambro kostas 100 dolarojn por nokto.", source: "Tatoeba sentence #450807 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/450807)" }
+      - { target: "Mi neniam forgesos ĉi tiun nokton!", bases: [{ word: "forgesos", ref: "eo-0377" }, { word: "tiun", ref: "eo-0033" }, { word: "nokton", base: "nokto" }], source: "Tatoeba sentence #528404 by pliiganto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/528404)" }
+      - { target: "La ĉambro kostas 100 dolarojn por nokto.", bases: [{ word: "La", base: "la" }, { word: "kostas", ref: "eo-0453" }, { word: "dolarojn", ref: "eo-0447" }, { word: "nokto", base: "nokto" }], source: "Tatoeba sentence #450807 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/450807)" }
   - id: "eo-0586"
     target: "minuto"
     ipa: "miˈnuto"
@@ -96,8 +95,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ŝi ŝminkis sian vizaĝon en 20 minutoj.", source: "Tatoeba sentence #445169 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/445169)" }
-      - { target: "La trajno hodiaŭ malfruas dek minutojn.", source: "Tatoeba sentence #428575 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428575)" }
+      - { target: "La trajno hodiaŭ malfruas dek minutojn.", bases: [{ word: "La", base: "la" }, { word: "malfruas", base: "malfrui" }, { word: "minutojn", base: "minuto" }], source: "Tatoeba sentence #428575 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428575)" }
   - id: "eo-0587"
     target: "vespero"
     ipa: "vesˈpero"
@@ -106,8 +104,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Jes, la vespero estas tiom bela.", source: "Tatoeba sentence #606895 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/606895)" }
-      - { target: "Li rehejmiĝis malfrue en la vespero.", source: "Tatoeba sentence #430738 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430738)" }
+      - { target: "Jes, la vespero estas tiom bela.", bases: [{ word: "la", base: "la" }, { word: "vespero", base: "vespero" }, { word: "estas", ref: "eo-0127" }], source: "Tatoeba sentence #606895 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/606895)" }
+      - { target: "Li pasigis la vesperon legante libron.", bases: [{ word: "pasigis", base: "pasigi" }, { word: "la", base: "la" }, { word: "vesperon", base: "vespero" }, { word: "legante", ref: "eo-0329" }, { word: "libron", ref: "eo-0704" }], source: "Tatoeba sentence #602647 by pjer, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/602647)" }
   - id: "eo-0588"
     target: "mateno"
     ipa: "maˈteno"
@@ -116,8 +114,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li laboris de mateno ĝis nokto.", source: "Tatoeba sentence #581051 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/581051)" }
-      - { target: "Mi renkontis lin je vintra mateno.", source: "Tatoeba sentence #496757 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/496757)" }
+      - { target: "Li laboris de mateno ĝis nokto.", bases: [{ word: "laboris", ref: "eo-0145" }, { word: "mateno", base: "mateno" }], source: "Tatoeba sentence #581051 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/581051)" }
+      - { target: "Mi renkontis lin je vintra mateno.", bases: [{ word: "renkontis", ref: "eo-0348" }, { word: "lin", ref: "eo-0032" }, { word: "vintra", base: "vintra" }, { word: "mateno", base: "mateno" }], source: "Tatoeba sentence #496757 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/496757)" }
   - id: "eo-0589"
     target: "dimanĉo"
     ipa: "diˈmant͡ʃo"
@@ -126,8 +124,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Kion vi faris la pasintan dimanĉon?", source: "Tatoeba sentence #557784 by Ignatius881, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/557784)" }
-      - { target: "Ĉu vi estos okupita dimanĉon posttagmeze?", source: "Tatoeba sentence #574689 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/574689)" }
+      - { target: "Kion vi faris la pasintan dimanĉon?", bases: [{ word: "Kion", ref: "eo-0040" }, { word: "faris", ref: "eo-0131" }, { word: "la", base: "la" }, { word: "pasintan", ref: "eo-0168" }, { word: "dimanĉon", base: "dimanĉo" }], source: "Tatoeba sentence #557784 by Ignatius881, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/557784)" }
+      - { target: "Ĉu vi estos okupita dimanĉon posttagmeze?", bases: [{ word: "estos", ref: "eo-0127" }, { word: "okupita", ref: "eo-0164" }, { word: "dimanĉon", base: "dimanĉo" }, { word: "posttagmeze", base: "posttagmeze" }], source: "Tatoeba sentence #574689 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/574689)" }
   - id: "eo-0590"
     target: "sabato"
     ipa: "saˈbato"
@@ -136,8 +134,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi havas planojn por sabato?", source: "Tatoeba sentence #606146 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/606146)" }
-      - { target: "Mi estos libera la venontan sabaton.", source: "Tatoeba sentence #620526 by pjer, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/620526)" }
+      - { target: "Ĉu vi havas planojn por sabato?", bases: [{ word: "havas", ref: "eo-0128" }, { word: "planojn", base: "plano" }, { word: "sabato", base: "sabato" }], source: "Tatoeba sentence #606146 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/606146)" }
+      - { target: "Mi estos libera la venontan sabaton.", bases: [{ word: "estos", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "venontan", ref: "eo-0140" }, { word: "sabaton", base: "sabato" }], source: "Tatoeba sentence #620526 by pjer, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/620526)" }
   - id: "eo-0591"
     target: "vendredo"
     ipa: "venˈdredo"
@@ -146,8 +144,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li laboras de lundo ĝis vendredo.", source: "Tatoeba sentence #431850 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/431850)" }
-      - { target: "Vi donu viajn hejmtaskojn ĝis vendredo.", source: "Tatoeba sentence #645342 by Esperantostern, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/645342)" }
+      - { target: "Li laboras de lundo ĝis vendredo.", bases: [{ word: "laboras", ref: "eo-0145" }, { word: "vendredo", base: "vendredo" }], source: "Tatoeba sentence #431850 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/431850)" }
+      - { target: "Vi donu viajn hejmtaskojn ĝis vendredo.", bases: [{ word: "donu", ref: "eo-0141" }, { word: "viajn", base: "via" }, { word: "hejmtaskojn", base: "hejmtasko" }, { word: "vendredo", base: "vendredo" }], source: "Tatoeba sentence #645342 by Esperantostern, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/645342)" }
   - id: "eo-0592"
     target: "lundo"
     ipa: "ˈlundo"
@@ -156,8 +154,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li laboras de lundo ĝis vendredo.", source: "Tatoeba sentence #431850 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/431850)" }
-      - { target: "La someraj ferioj komenciĝos venontan lundon.", source: "Tatoeba sentence #568333 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/568333)" }
+      - { target: "Li laboras de lundo ĝis vendredo.", bases: [{ word: "laboras", ref: "eo-0145" }, { word: "lundo", base: "lundo" }], source: "Tatoeba sentence #431850 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/431850)" }
+      - { target: "La someraj ferioj komenciĝos venontan lundon.", bases: [{ word: "La", base: "la" }, { word: "someraj", base: "somera" }, { word: "ferioj", ref: "eo-0513" }, { word: "komenciĝos", base: "komenciĝi" }, { word: "venontan", ref: "eo-0140" }, { word: "lundon", base: "lundo" }], source: "Tatoeba sentence #568333 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/568333)" }
   - id: "eo-0593"
     target: "ĵaŭdo"
     ipa: "ˈʒau̯do"
@@ -166,8 +164,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Pluvas de la lasta ĵaŭdo.", source: "Tatoeba sentence #5060626 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5060626)" }
-      - { target: "Ni ĵaŭdon renkontis unu la alian.", source: "Tatoeba sentence #2275490 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2275490)" }
+      - { target: "Pluvas de la lasta ĵaŭdo.", bases: [{ word: "Pluvas", base: "pluvi" }, { word: "la", base: "la" }, { word: "ĵaŭdo", base: "ĵaŭdo" }], source: "Tatoeba sentence #5060626 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5060626)" }
+      - { target: "Ni ĵaŭdon renkontis unu la alian.", bases: [{ word: "ĵaŭdon", base: "ĵaŭdo" }, { word: "renkontis", ref: "eo-0348" }, { word: "la", base: "la" }, { word: "alian", ref: "eo-0235" }], source: "Tatoeba sentence #2275490 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2275490)" }
   - id: "eo-0594"
     target: "merkredo"
     ipa: "merˈkredo"
@@ -176,8 +174,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ŝi malsanas ekde la lasta merkredo.", source: "Tatoeba sentence #1413621 by ismael_avila, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1413621)" }
-      - { target: "Mi vidos vin la venontan merkredon.", source: "Tatoeba sentence #5985161 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5985161)" }
+      - { target: "Ŝi malsanas ekde la lasta merkredo.", bases: [{ word: "malsanas", base: "malsani" }, { word: "ekde", base: "ekde" }, { word: "la", base: "la" }, { word: "merkredo", base: "merkredo" }], source: "Tatoeba sentence #1413621 by ismael_avila, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1413621)" }
+      - { target: "Mi vidos vin la venontan merkredon.", bases: [{ word: "vidos", ref: "eo-0136" }, { word: "vin", ref: "eo-0004" }, { word: "la", base: "la" }, { word: "venontan", ref: "eo-0140" }, { word: "merkredon", base: "merkredo" }], source: "Tatoeba sentence #5985161 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5985161)" }
   - id: "eo-0595"
     target: "mardo"
     ipa: "ˈmardo"
@@ -186,5 +184,5 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Facilos fini tiun laboron ĝis mardo.", source: "Tatoeba sentence #1999436 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1999436)" }
-      - { target: "Mi finos miajn hejmtaskojn ĝis mardo.", source: "Tatoeba sentence #2778384 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2778384)" }
+      - { target: "Facilos fini tiun laboron ĝis mardo.", bases: [{ word: "Facilos", base: "facili" }, { word: "tiun", ref: "eo-0033" }, { word: "laboron", base: "laboro" }, { word: "mardo", base: "mardo" }], source: "Tatoeba sentence #1999436 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1999436)" }
+      - { target: "Mi finos miajn hejmtaskojn ĝis mardo.", bases: [{ word: "finos", ref: "eo-0337" }, { word: "miajn", base: "mia" }, { word: "hejmtaskojn", base: "hejmtasko" }, { word: "mardo", base: "mardo" }], source: "Tatoeba sentence #2778384 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2778384)" }

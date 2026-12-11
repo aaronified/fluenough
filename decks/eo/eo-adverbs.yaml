@@ -37,8 +37,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La bambuo cedis sed ne rompiĝis.", source: "Tatoeba sentence #439211 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/439211)" }
-      - { target: "Li ne estas poeto, sed romanverkisto.", source: "Tatoeba sentence #428721 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428721)" }
+      - { target: "La bambuo cedis sed ne rompiĝis.", bases: [{ word: "La", base: "la" }, { word: "bambuo", base: "bambuo" }, { word: "cedis", base: "cedi" }, { word: "sed", base: "sed" }, { word: "rompiĝis", base: "rompiĝi" }], source: "Tatoeba sentence #439211 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/439211)" }
   - id: "eo-0176"
     target: "aŭ"
     ipa: "au̯"
@@ -54,8 +53,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Se li venos, ankaŭ mi iros.", source: "Tatoeba sentence #530229 by fs, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/530229)" }
-      - { target: "Se ne pluvos, ankaŭ mi iros.", source: "Tatoeba sentence #482772 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/482772)" }
+      - { target: "Se li venos, ankaŭ mi iros.", bases: [{ word: "venos", ref: "eo-0140" }, { word: "ankaŭ", base: "ankaŭ" }, { word: "iros", ref: "eo-0148" }], source: "Tatoeba sentence #530229 by fs, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/530229)" }
+      - { target: "Se ne pluvos, ankaŭ mi iros.", bases: [{ word: "pluvos", base: "pluvi" }, { word: "ankaŭ", base: "ankaŭ" }, { word: "iros", ref: "eo-0148" }], source: "Tatoeba sentence #482772 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/482772)" }
   - id: "eo-0178"
     target: "plej"
     ipa: "plei̯"
@@ -71,8 +70,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ŝi laboris nur pro la mono.", source: "Tatoeba sentence #430669 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430669)" }
-      - { target: "Vi devas nur premi la butonon.", source: "Tatoeba sentence #428245 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428245)" }
+      - { target: "Ŝi laboris nur pro la mono.", bases: [{ word: "laboris", ref: "eo-0145" }, { word: "nur", base: "nur" }, { word: "la", base: "la" }], source: "Tatoeba sentence #430669 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430669)" }
+      - { target: "Vi devas nur premi la butonon.", bases: [{ word: "devas", ref: "eo-0133" }, { word: "nur", base: "nur" }, { word: "la", base: "la" }, { word: "butonon", base: "butono" }], source: "Tatoeba sentence #428245 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428245)" }
   - id: "eo-0180"
     target: "ĉi"
     pos: "particle"
@@ -101,8 +100,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi ne restis hejme ĉar pluvis.", source: "Tatoeba sentence #451696 by arono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/451696)" }
-      - { target: "Tio estas, ĉar vi estas knabino.", source: "Tatoeba sentence #437190 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/437190)" }
+      - { target: "Mi ne restis hejme ĉar pluvis.", bases: [{ word: "restis", ref: "eo-0135" }, { word: "hejme", base: "hejme" }, { word: "ĉar", base: "ĉar" }, { word: "pluvis", base: "pluvi" }], source: "Tatoeba sentence #451696 by arono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/451696)" }
+      - { target: "Tio estas, ĉar vi estas knabino.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "ĉar", base: "ĉar" }, { word: "knabino", base: "knabino" }], source: "Tatoeba sentence #437190 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/437190)" }
   - id: "eo-0184"
     target: "jam"
     ipa: "jam"
@@ -111,8 +110,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi jam finis vian laboron?", source: "Tatoeba sentence #466754 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/466754)" }
-      - { target: "Eble vi jam legis tiun libron.", source: "Tatoeba sentence #444896 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/444896)" }
+      - { target: "Ĉu vi jam finis vian laboron?", bases: [{ word: "jam", base: "jam" }, { word: "finis", ref: "eo-0337" }, { word: "vian", base: "via" }, { word: "laboron", base: "laboro" }], source: "Tatoeba sentence #466754 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/466754)" }
+      - { target: "Eble vi jam legis tiun libron.", bases: [{ word: "Eble", base: "eble" }, { word: "jam", base: "jam" }, { word: "legis", ref: "eo-0329" }, { word: "tiun", ref: "eo-0033" }, { word: "libron", ref: "eo-0704" }], source: "Tatoeba sentence #444896 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/444896)" }
   - id: "eo-0185"
     target: "tre"
     ipa: "tre"
@@ -142,8 +141,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi tamen estas ege fiera.", source: "Tatoeba sentence #2056889 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2056889)" }
-      - { target: "La vero tamen estas iom malsama.", source: "Tatoeba sentence #12769161 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12769161)" }
+      - { target: "Mi tamen estas ege fiera.", bases: [{ word: "tamen", base: "tamen" }, { word: "estas", ref: "eo-0127" }, { word: "ege", base: "ege" }, { word: "fiera", base: "fiera" }], source: "Tatoeba sentence #2056889 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2056889)" }
+      - { target: "La vero tamen estas iom malsama.", bases: [{ word: "La", base: "la" }, { word: "vero", base: "vero" }, { word: "tamen", base: "tamen" }, { word: "estas", ref: "eo-0127" }, { word: "malsama", base: "malsama" }], source: "Tatoeba sentence #12769161 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12769161)" }
   - id: "eo-0189"
     target: "tiel"
     ipa: "ˈtiel"
@@ -152,8 +151,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi ne kredis vin tiel maljuna.", source: "Tatoeba sentence #442629 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/442629)" }
-      - { target: "Vi estas tiel senpacienca je mi.", source: "Tatoeba sentence #437169 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/437169)" }
+      - { target: "Mi ne kredis vin tiel maljuna.", bases: [{ word: "kredis", ref: "eo-0170" }, { word: "vin", ref: "eo-0004" }, { word: "tiel", base: "tiel" }, { word: "maljuna", base: "maljuna" }], source: "Tatoeba sentence #442629 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/442629)" }
+      - { target: "Vi estas tiel senpacienca je mi.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "tiel", base: "tiel" }, { word: "senpacienca", base: "senpacienca" }], source: "Tatoeba sentence #437169 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/437169)" }
   - id: "eo-0190"
     target: "do"
     ipa: "do"
@@ -169,8 +168,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Tio igas vin eĉ pli alloga.", source: "Tatoeba sentence #534945 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/534945)" }
-      - { target: "Ŝi havas eĉ pli multajn librojn.", source: "Tatoeba sentence #456889 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/456889)" }
+      - { target: "Tio igas vin eĉ pli alloga.", bases: [{ word: "igas", base: "igi" }, { word: "vin", ref: "eo-0004" }, { word: "eĉ", base: "eĉ" }, { word: "alloga", base: "alloga" }], source: "Tatoeba sentence #534945 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/534945)" }
+      - { target: "Ŝi havas eĉ pli multajn librojn.", bases: [{ word: "havas", ref: "eo-0128" }, { word: "eĉ", base: "eĉ" }, { word: "multajn", ref: "eo-0238" }, { word: "librojn", ref: "eo-0704" }], source: "Tatoeba sentence #456889 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/456889)" }
   - id: "eo-0192"
     target: "se"
     ipa: "se"
@@ -179,8 +178,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu ĝenas vin se mi fumas?", source: "Tatoeba sentence #524295 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/524295)" }
-      - { target: "Mi restos hejme se pluvos morgaŭ.", source: "Tatoeba sentence #511997 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/511997)" }
+      - { target: "Ĉu ĝenas vin se mi fumas?", bases: [{ word: "ĝenas", base: "ĝeni" }, { word: "vin", ref: "eo-0004" }, { word: "se", base: "se" }, { word: "fumas", base: "fumi" }], source: "Tatoeba sentence #524295 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/524295)" }
+      - { target: "Mi restos hejme se pluvos morgaŭ.", bases: [{ word: "restos", ref: "eo-0135" }, { word: "hejme", base: "hejme" }, { word: "se", base: "se" }, { word: "pluvos", base: "pluvi" }], source: "Tatoeba sentence #511997 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/511997)" }
   - id: "eo-0193"
     target: "nun"
     ipa: "nun"
@@ -189,8 +188,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ŝia edzo vivas nun en Tokio.", source: "Tatoeba sentence #432169 by Gyuri, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/432169)" }
-      - { target: "Mi estas en la flughaveno nun.", source: "Tatoeba sentence #338754 by Sprachprofi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/338754)" }
+      - { target: "Mi estas en la flughaveno nun.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "nun", base: "nun" }], source: "Tatoeba sentence #338754 by Sprachprofi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/338754)" }
+      - { target: "Ĝinzoj estas nun laŭmodaj ĉe knabinoj.", bases: [{ word: "Ĝinzoj", ref: "eo-0126" }, { word: "estas", ref: "eo-0127" }, { word: "nun", base: "nun" }, { word: "laŭmodaj", base: "laŭmoda" }, { word: "knabinoj", base: "knabino" }], source: "Tatoeba sentence #428610 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428610)" }
   - id: "eo-0194"
     target: "tiam"
     ipa: "ˈtiam"
@@ -199,8 +198,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ekde tiam ni ne vidis lin.", source: "Tatoeba sentence #711121 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/711121)" }
-      - { target: "Ŝi ne kuraĝis diri ion tiam.", source: "Tatoeba sentence #720856 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/720856)" }
+      - { target: "Ekde tiam ni ne vidis lin.", bases: [{ word: "Ekde", base: "ekde" }, { word: "tiam", base: "tiam" }, { word: "vidis", ref: "eo-0136" }, { word: "lin", ref: "eo-0032" }], source: "Tatoeba sentence #711121 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/711121)" }
+      - { target: "Ŝi ne kuraĝis diri ion tiam.", bases: [{ word: "kuraĝis", base: "kuraĝi" }, { word: "ion", ref: "eo-0053" }, { word: "tiam", base: "tiam" }], source: "Tatoeba sentence #720856 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/720856)" }
   - id: "eo-0195"
     target: "ankoraŭ"
     ipa: "anˈkorau̯"
@@ -209,8 +208,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu li ankoraŭ estas ĉi tie?", source: "Tatoeba sentence #489588 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/489588)" }
-      - { target: "Mi ankoraŭ devas preni miajn pilolojn.", source: "Tatoeba sentence #464767 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/464767)" }
+      - { target: "Ĉu li ankoraŭ estas ĉi tie?", bases: [{ word: "ankoraŭ", base: "ankoraŭ" }, { word: "estas", ref: "eo-0127" }], source: "Tatoeba sentence #489588 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/489588)" }
+      - { target: "Mi ankoraŭ devas preni miajn pilolojn.", bases: [{ word: "ankoraŭ", base: "ankoraŭ" }, { word: "devas", ref: "eo-0133" }, { word: "miajn", base: "mia" }, { word: "pilolojn", base: "pilolo" }], source: "Tatoeba sentence #464767 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/464767)" }
   - id: "eo-0196"
     target: "kvankam"
     ipa: "ˈkvankam"
@@ -219,8 +218,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Jack aspektis bona, kvankam laca.", source: "Tatoeba sentence #1413839 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1413839)" }
-      - { target: "Jack aspektis bona, kvankam li estis laca.", source: "Tatoeba sentence #1413840 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1413840)" }
+      - { target: "Ŝi estas kontenta, kvankam ŝi estas malriĉa.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "kvankam", base: "kvankam" }, { word: "malriĉa", base: "malriĉa" }], source: "Tatoeba sentence #645721 by Manfredo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/645721)" }
   - id: "eo-0197"
     target: "ekzemple"
     ipa: "ekˈzemple"
@@ -229,8 +227,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Prenu tiun ĉi, ekzemple.", source: "Tatoeba sentence #6975850 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6975850)" }
-      - { target: "Ni lernu ion, ekzemple, novan lingvon!", source: "Tatoeba sentence #8742028 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8742028)" }
+      - { target: "Prenu tiun ĉi, ekzemple.", bases: [{ word: "Prenu", ref: "eo-0159" }, { word: "tiun", ref: "eo-0033" }, { word: "ekzemple", base: "ekzemple" }], source: "Tatoeba sentence #6975850 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6975850)" }
+      - { target: "Ni lernu ion, ekzemple, novan lingvon!", bases: [{ word: "lernu", ref: "eo-0415" }, { word: "ion", ref: "eo-0053" }, { word: "ekzemple", base: "ekzemple" }, { word: "novan", ref: "eo-0237" }, { word: "lingvon", ref: "eo-0672" }], source: "Tatoeba sentence #8742028 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8742028)" }
   - id: "eo-0198"
     target: "preskaŭ"
     ipa: "ˈpreskau̯"
@@ -239,8 +237,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li estas preskaŭ ses futojn alta.", source: "Tatoeba sentence #453539 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/453539)" }
-      - { target: "Tiu hundo manĝas preskaŭ ĉion ajn.", source: "Tatoeba sentence #510592 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/510592)" }
+      - { target: "Li estas preskaŭ ses futojn alta.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "preskaŭ", base: "preskaŭ" }, { word: "futojn", base: "futo" }], source: "Tatoeba sentence #453539 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/453539)" }
+      - { target: "Tiu hundo manĝas preskaŭ ĉion ajn.", bases: [{ word: "manĝas", ref: "eo-0166" }, { word: "preskaŭ", base: "preskaŭ" }, { word: "ĉion", ref: "eo-0052" }], source: "Tatoeba sentence #510592 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/510592)" }
   - id: "eo-0199"
     target: "ĉu"
     pos: "particle"
@@ -261,8 +259,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi plu ne kredas je tio.", source: "Tatoeba sentence #2389375 by soweli_Elepanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2389375)" }
-      - { target: "Mi plu ne laboras ĉi tie.", source: "Tatoeba sentence #2389367 by soweli_Elepanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2389367)" }
+      - { target: "Mi plu ne kredas je tio.", bases: [{ word: "plu", base: "plu" }, { word: "kredas", ref: "eo-0170" }], source: "Tatoeba sentence #2389375 by soweli_Elepanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2389375)" }
+      - { target: "Mi plu ne laboras ĉi tie.", bases: [{ word: "plu", base: "plu" }, { word: "laboras", ref: "eo-0145" }], source: "Tatoeba sentence #2389367 by soweli_Elepanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2389367)" }
   - id: "eo-0202"
     target: "ĉiam"
     ipa: "ˈt͡ʃiam"
@@ -271,8 +269,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li ĉiam estis afabla kun mi.", source: "Tatoeba sentence #428691 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428691)" }
-      - { target: "Li ĉiam malfruas en la lernejo.", source: "Tatoeba sentence #430780 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430780)" }
+      - { target: "Li ĉiam estis afabla kun mi.", bases: [{ word: "ĉiam", base: "ĉiam" }, { word: "estis", ref: "eo-0127" }], source: "Tatoeba sentence #428691 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428691)" }
+      - { target: "Li ĉiam malfruas en la lernejo.", bases: [{ word: "ĉiam", base: "ĉiam" }, { word: "malfruas", base: "malfrui" }, { word: "la", base: "la" }], source: "Tatoeba sentence #430780 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430780)" }
   - id: "eo-0203"
     target: "tial"
     ipa: "ˈtial"
@@ -281,5 +279,292 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ne tial mi venis ĉi tien.", source: "Tatoeba sentence #12024582 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12024582)" }
-      - { target: "Interalie tial mi verkas kantojn.", source: "Tatoeba sentence #13306795 by Waldelfe, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13306795)" }
+      - { target: "Ne tial mi venis ĉi tien.", bases: [{ word: "tial", base: "tial" }, { word: "venis", ref: "eo-0140" }, { word: "tien", ref: "eo-0186" }], source: "Tatoeba sentence #12024582 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12024582)" }
+      - { target: "Interalie tial mi verkas kantojn.", bases: [{ word: "Interalie", base: "interalie" }, { word: "tial", base: "tial" }, { word: "verkas", ref: "eo-0414" }, { word: "kantojn", base: "kanto" }], source: "Tatoeba sentence #13306795 by Waldelfe, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13306795)" }
+  - id: "eo-0204"
+    target: "tuj"
+    ipa: "tui̯"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ni devus tuj trakti tiun aferon.", bases: [{ word: "devus", ref: "eo-0133" }, { word: "tuj", base: "tuj" }, { word: "trakti", base: "trakti" }, { word: "tiun", ref: "eo-0033" }, { word: "aferon", ref: "eo-0635" }], source: "Tatoeba sentence #524499 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/524499)" }
+  - id: "eo-0205"
+    target: "hodiaŭ"
+    ipa: "hoˈdiau̯"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi sciis, ke hodiaŭ estos amuze.", bases: [{ word: "sciis", ref: "eo-0153" }, { word: "hodiaŭ", base: "hodiaŭ" }, { word: "estos", ref: "eo-0127" }, { word: "amuze", base: "amuze" }], source: "Tatoeba sentence #435315 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/435315)" }
+      - { target: "La trajno hodiaŭ malfruas dek minutojn.", bases: [{ word: "La", base: "la" }, { word: "hodiaŭ", base: "hodiaŭ" }, { word: "malfruas", base: "malfrui" }, { word: "minutojn", ref: "eo-0586" }], source: "Tatoeba sentence #428575 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428575)" }
+  - id: "eo-0206"
+    target: "neniam"
+    ipa: "neˈniam"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-0207"
+    target: "iam"
+    ipa: "ˈiam"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Li estas pli forta ol iam.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "iam", base: "iam" }], source: "Tatoeba sentence #509921 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/509921)" }
+      - { target: "Ĉu vi iam flugis per balono?", bases: [{ word: "iam", base: "iam" }, { word: "flugis", ref: "eo-0369" }, { word: "balono", base: "balono" }], source: "Tatoeba sentence #449261 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/449261)" }
+  - id: "eo-0208"
+    target: "ja"
+    ipa: "ja"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ni ja ĉiuj eraras, ĉu ne?", bases: [{ word: "ja", base: "ja" }, { word: "ĉiuj", ref: "eo-0039" }, { word: "eraras", ref: "eo-0401" }], source: "Tatoeba sentence #3876971 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3876971)" }
+      - { target: "La ŝrankon mi ja fermita tenas.", bases: [{ word: "La", base: "la" }, { word: "ŝrankon", base: "ŝranko" }, { word: "ja", base: "ja" }, { word: "fermita", ref: "eo-0373" }, { word: "tenas", ref: "eo-0339" }], source: "Tatoeba sentence #1222090 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1222090)" }
+  - id: "eo-0209"
+    target: "tiom"
+    ipa: "ˈtiom"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Li amas vin tiom, kiom mi.", bases: [{ word: "amas", ref: "eo-0361" }, { word: "vin", ref: "eo-0004" }, { word: "tiom", base: "tiom" }], source: "Tatoeba sentence #433093 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/433093)" }
+      - { target: "Ne estu tiom bruaj, mi petas.", bases: [{ word: "estu", ref: "eo-0127" }, { word: "tiom", base: "tiom" }, { word: "bruaj", base: "brua" }, { word: "petas", ref: "eo-0333" }], source: "Tatoeba sentence #447428 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/447428)" }
+  - id: "eo-0210"
+    target: "nek"
+    ipa: "nek"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi ne aŭdis, nek vidis ion.", bases: [{ word: "aŭdis", ref: "eo-0359" }, { word: "nek", base: "nek" }, { word: "vidis", ref: "eo-0136" }, { word: "ion", ref: "eo-0053" }], source: "Tatoeba sentence #557226 by pliiganto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/557226)" }
+      - { target: "Nek ĝojo nek malĝojo daŭras eterne.", bases: [{ word: "Nek", base: "nek" }, { word: "ĝojo", base: "ĝojo" }, { word: "malĝojo", base: "malĝojo" }, { word: "daŭras", base: "daŭri" }, { word: "eterne", base: "eterne" }], source: "Tatoeba sentence #740514 by Muelisto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/740514)" }
+  - id: "eo-0211"
+    target: "ajn"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-0212"
+    target: "tro"
+    ipa: "tro"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi estas tro okupita por iri.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "tro", base: "tro" }, { word: "okupita", ref: "eo-0164" }], source: "Tatoeba sentence #433304 by tiguliano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/433304)" }
+      - { target: "Neniam estas tro malfrue por lerni.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "tro", base: "tro" }, { word: "malfrue", base: "malfrue" }], source: "Tatoeba sentence #431653 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/431653)" }
+  - id: "eo-0213"
+    target: "almenaŭ"
+    ipa: "alˈmenau̯"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ni amikiĝis kun almenaŭ dek usonanoj.", bases: [{ word: "amikiĝis", base: "amikiĝi" }, { word: "almenaŭ", base: "almenaŭ" }, { word: "usonanoj", ref: "eo-0498" }], source: "Tatoeba sentence #628416 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/628416)" }
+      - { target: "Li almenaŭ sukcesis fini tiun laboron.", bases: [{ word: "almenaŭ", base: "almenaŭ" }, { word: "sukcesis", base: "sukcesi" }, { word: "tiun", ref: "eo-0033" }, { word: "laboron", base: "laboro" }], source: "Tatoeba sentence #517526 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/517526)" }
+  - id: "eo-0214"
+    target: "baldaŭ"
+    ipa: "ˈbaldau̯"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi certas, ke ŝi baldaŭ revenos.", bases: [{ word: "certas", base: "certi" }, { word: "baldaŭ", base: "baldaŭ" }, { word: "revenos", base: "reveni" }], source: "Tatoeba sentence #448276 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/448276)" }
+      - { target: "Mi pensas, ke mi baldaŭ revenos.", bases: [{ word: "pensas", ref: "eo-0347" }, { word: "baldaŭ", base: "baldaŭ" }, { word: "revenos", base: "reveni" }], source: "Tatoeba sentence #478494 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/478494)" }
+  - id: "eo-0215"
+    target: "for"
+    ipa: "for"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Li estas for de sia hejmo.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "for", base: "for" }, { word: "sia", ref: "eo-0042" }], source: "Tatoeba sentence #532829 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/532829)" }
+      - { target: "La stacio estas du mejlojn for.", bases: [{ word: "La", base: "la" }, { word: "estas", ref: "eo-0127" }, { word: "mejlojn", base: "mejlo" }, { word: "for", base: "for" }], source: "Tatoeba sentence #579339 by vastalto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/579339)" }
+  - id: "eo-0216"
+    target: "kvazaŭ"
+    ipa: "ˈkvazau̯"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ŝi agis kvazaŭ ŝi sciis nenion.", bases: [{ word: "agis", base: "agi" }, { word: "kvazaŭ", base: "kvazaŭ" }, { word: "sciis", ref: "eo-0153" }, { word: "nenion", ref: "eo-0055" }], source: "Tatoeba sentence #450869 by franzmimm, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/450869)" }
+      - { target: "Li parolas kvazaŭ li estus riĉa.", bases: [{ word: "parolas", ref: "eo-0146" }, { word: "kvazaŭ", base: "kvazaŭ" }, { word: "estus", ref: "eo-0127" }], source: "Tatoeba sentence #428591 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428591)" }
+  - id: "eo-0217"
+    target: "finfine"
+    ipa: "finˈfine"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Nu, finfine ni estas ĉi tie!", bases: [{ word: "finfine", base: "finfine" }, { word: "estas", ref: "eo-0127" }], source: "Tatoeba sentence #821172 by Cindrogriza, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/821172)" }
+      - { target: "Antaŭ vesperiĝo la pluvo finfine ĉesis.", bases: [{ word: "vesperiĝo", base: "vesperiĝo" }, { word: "la", base: "la" }, { word: "finfine", base: "finfine" }, { word: "ĉesis", base: "ĉesi" }], source: "Tatoeba sentence #790261 by ondo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/790261)" }
+  - id: "eo-0218"
+    target: "kiom"
+    ipa: "ˈkiom"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Li amas vin tiom, kiom mi.", bases: [{ word: "amas", ref: "eo-0361" }, { word: "vin", ref: "eo-0004" }, { word: "kiom", base: "kiom" }], source: "Tatoeba sentence #433093 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/433093)" }
+      - { target: "Dum kiom da tempo jam neĝas?", bases: [{ word: "kiom", base: "kiom" }, { word: "neĝas", base: "neĝi" }], source: "Tatoeba sentence #573220 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/573220)" }
+  - id: "eo-0219"
+    target: "apenaŭ"
+    ipa: "aˈpenau̯"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Li apenaŭ sukcesis en la ekzameno.", bases: [{ word: "apenaŭ", base: "apenaŭ" }, { word: "sukcesis", base: "sukcesi" }, { word: "la", base: "la" }, { word: "ekzameno", base: "ekzameno" }], source: "Tatoeba sentence #555897 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/555897)" }
+      - { target: "Mi apenaŭ povas kredi lian historion.", bases: [{ word: "apenaŭ", base: "apenaŭ" }, { word: "povas", ref: "eo-0129" }, { word: "lian", base: "lia" }, { word: "historion", ref: "eo-0658" }], source: "Tatoeba sentence #525908 by jxan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/525908)" }
+  - id: "eo-0220"
+    target: "ĵus"
+    ipa: "ʒus"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi ĵus legis ĉi tiun libron.", bases: [{ word: "ĵus", base: "ĵus" }, { word: "legis", ref: "eo-0329" }, { word: "tiun", ref: "eo-0033" }, { word: "libron", ref: "eo-0704" }], source: "Tatoeba sentence #496098 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/496098)" }
+      - { target: "Mi ĵus pensis pri nova posteno.", bases: [{ word: "ĵus", base: "ĵus" }, { word: "pensis", ref: "eo-0347" }, { word: "posteno", base: "posteno" }], source: "Tatoeba sentence #431974 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/431974)" }
+  - id: "eo-0221"
+    target: "kial"
+    ipa: "ˈkial"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Diru al mi, kial ŝi ploras.", bases: [{ word: "Diru", ref: "eo-0143" }, { word: "kial", base: "kial" }, { word: "ploras", ref: "eo-0399" }], source: "Tatoeba sentence #474568 by landano, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/474568)" }
+      - { target: "Estas evidente kial doloras lia stomako.", bases: [{ word: "Estas", ref: "eo-0127" }, { word: "evidente", base: "evidente" }, { word: "kial", base: "kial" }, { word: "doloras", base: "dolori" }, { word: "lia", ref: "eo-0032" }, { word: "stomako", base: "stomako" }], source: "Tatoeba sentence #596328 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/596328)" }
+  - id: "eo-0222"
+    target: "ĉie"
+    ipa: "ˈt͡ʃie"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ion tian oni ne trovas ĉie.", bases: [{ word: "Ion", ref: "eo-0053" }, { word: "tian", ref: "eo-0047" }, { word: "trovas", base: "trovi" }, { word: "ĉie", base: "ĉie" }], source: "Tatoeba sentence #721453 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/721453)" }
+      - { target: "Ni trovas fontojn kaj ĝojon ĉie.", bases: [{ word: "trovas", base: "trovi" }, { word: "fontojn", base: "fonto" }, { word: "ĝojon", base: "ĝojo" }, { word: "ĉie", base: "ĉie" }], source: "Tatoeba sentence #6372675 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6372675)" }
+  - id: "eo-0223"
+    target: "ha"
+    ipa: "ha"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-0224"
+    target: "iel"
+    ipa: "ˈiel"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Li iel aspektas al mi konata.", bases: [{ word: "iel", base: "iel" }, { word: "aspektas", base: "aspekti" }, { word: "konata", ref: "eo-0331" }], source: "Tatoeba sentence #3340342 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3340342)" }
+  - id: "eo-0225"
+    target: "ho"
+    ipa: "ho"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-0226"
+    target: "ie"
+    ipa: "ˈie"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Lia domo estas ie ĉi tie.", bases: [{ word: "Lia", ref: "eo-0032" }, { word: "estas", ref: "eo-0127" }, { word: "ie", base: "ie" }], source: "Tatoeba sentence #527966 by Maksimo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/527966)" }
+      - { target: "Mi memoras esti vidinta vin ie.", bases: [{ word: "memoras", ref: "eo-0370" }, { word: "vidinta", ref: "eo-0136" }, { word: "vin", ref: "eo-0004" }, { word: "ie", base: "ie" }], source: "Tatoeba sentence #523974 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/523974)" }
+  - id: "eo-0227"
+    target: "nenie"
+    ipa: "neˈnie"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Subite ili aperis de nenie.", bases: [{ word: "Subite", base: "subite" }, { word: "aperis", ref: "eo-0134" }, { word: "nenie", base: "nenie" }], source: "Tatoeba sentence #512150 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/512150)" }
+      - { target: "Ni estas perditaj meze de nenie.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "perditaj", ref: "eo-0555" }, { word: "meze", base: "meze" }, { word: "nenie", base: "nenie" }], source: "Tatoeba sentence #2432141 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2432141)" }
+  - id: "eo-0228"
+    target: "morgaŭ"
+    ipa: "ˈmorɡau̯"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi ne kredas, ke pluvos morgaŭ.", bases: [{ word: "kredas", ref: "eo-0170" }, { word: "pluvos", base: "pluvi" }, { word: "morgaŭ", base: "morgaŭ" }], source: "Tatoeba sentence #451638 by arono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/451638)" }
+      - { target: "Mi ŝatus vidi lin morgaŭ posttagmeze.", bases: [{ word: "ŝatus", base: "ŝati" }, { word: "lin", ref: "eo-0032" }, { word: "morgaŭ", base: "morgaŭ" }, { word: "posttagmeze", base: "posttagmeze" }], source: "Tatoeba sentence #429923 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429923)" }
+  - id: "eo-0229"
+    target: "antaŭhieraŭ"
+    ipa: "antau̯hiˈerau̯"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "\"Kiam vi revenis?\" \"Mi revenis antaŭhieraŭ.\"", bases: [{ word: "revenis", base: "reveni" }, { word: "antaŭhieraŭ", base: "antaŭhieraŭ" }], source: "Tatoeba sentence #1863725 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1863725)" }
+  - id: "eo-0230"
+    target: "hieraŭ"
+    ipa: "hiˈerau̯"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĉu vi partoprenis la diskutojn hieraŭ?", bases: [{ word: "partoprenis", base: "partopreni" }, { word: "la", base: "la" }, { word: "diskutojn", base: "diskuto" }, { word: "hieraŭ", base: "hieraŭ" }], source: "Tatoeba sentence #429915 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429915)" }
+  - id: "eo-0231"
+    target: "ial"
+    ipa: "ˈial"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ni ja ial evoluis senti malamon.", bases: [{ word: "ial", base: "ial" }, { word: "evoluis", base: "evolui" }, { word: "malamon", base: "malamo" }], source: "Tatoeba sentence #13093640 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13093640)" }
+      - { target: "Ĝi ial aspektas malsama ĉi-foje.", bases: [{ word: "ial", base: "ial" }, { word: "aspektas", base: "aspekti" }, { word: "malsama", base: "malsama" }, { word: "foje", base: "foje" }], source: "Tatoeba sentence #13768066 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13768066)" }
+  - id: "eo-0232"
+    target: "nu"
+    ipa: "nu"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-0233"
+    target: "postmorgaŭ"
+    ipa: "postˈmorɡau̯"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi restos ĉi tie ĝis postmorgaŭ.", bases: [{ word: "restos", ref: "eo-0135" }, { word: "postmorgaŭ", base: "postmorgaŭ" }], source: "Tatoeba sentence #766686 by Manfredo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/766686)" }
+      - { target: "\"Kiam vi ekiros?\" - \"Ni ekiros postmorgaŭ.\"", bases: [{ word: "ekiros", base: "ekiri" }, { word: "postmorgaŭ", base: "postmorgaŭ" }], source: "Tatoeba sentence #13118223 by soweli_Elepanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13118223)" }
+  - id: "eo-0234"
+    target: "supren"
+    ipa: "ˈsupren"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }

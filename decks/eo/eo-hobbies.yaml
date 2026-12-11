@@ -16,8 +16,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Dum la manĝo mi legis libron.", source: "Tatoeba sentence #428583 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428583)" }
-      - { target: "Metu la libron sur la skribtablon.", source: "Tatoeba sentence #428191 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428191)" }
+      - { target: "Dum la manĝo mi legis libron.", bases: [{ word: "la", base: "la" }, { word: "manĝo", base: "manĝo" }, { word: "legis", ref: "eo-0329" }, { word: "libron", base: "libro" }], source: "Tatoeba sentence #428583 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/428583)" }
+      - { target: "Ekde mateno mi tralegis tri librojn.", bases: [{ word: "Ekde", base: "ekde" }, { word: "tralegis", base: "tralegi" }, { word: "librojn", base: "libro" }], source: "Tatoeba sentence #382666 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382666)" }
   - id: "eo-0705"
     target: "teatro"
     ipa: "teˈatro"
@@ -26,8 +26,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Silentu. Ne parolu en la teatro.", source: "Tatoeba sentence #1371429 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1371429)" }
-      - { target: "Estis vasta spektantaro en la teatro.", source: "Tatoeba sentence #1208156 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1208156)" }
+      - { target: "Silentu. Ne parolu en la teatro.", bases: [{ word: "Silentu", base: "silenti" }, { word: "parolu", ref: "eo-0146" }, { word: "la", base: "la" }, { word: "teatro", base: "teatro" }], source: "Tatoeba sentence #1371429 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1371429)" }
+      - { target: "Mi ŝatas rigardi komediojn en teatro.", bases: [{ word: "ŝatas", base: "ŝati" }, { word: "komediojn", base: "komedio" }, { word: "teatro", base: "teatro" }], source: "Tatoeba sentence #1310284 by Kvantumo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1310284)" }
   - id: "eo-0706"
     target: "kanti"
     ipa: "ˈkanti"
@@ -36,8 +36,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi povas kanti tiun kanton?", source: "Tatoeba sentence #429962 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429962)" }
-      - { target: "Kiel infano ŝi povis bone kanti.", source: "Tatoeba sentence #561544 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/561544)" }
+      - { target: "Ĉu vi povas kanti tiun kanton?", bases: [{ word: "povas", ref: "eo-0129" }, { word: "kanti", base: "kanti" }, { word: "tiun", ref: "eo-0033" }, { word: "kanton", base: "kanto" }], source: "Tatoeba sentence #429962 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429962)" }
+      - { target: "Kiel infano ŝi povis bone kanti.", bases: [{ word: "povis", ref: "eo-0129" }, { word: "bone", base: "bone" }, { word: "kanti", base: "kanti" }], source: "Tatoeba sentence #561544 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/561544)" }
   - id: "eo-0707"
     target: "danci"
     ipa: "ˈdant͡si"
@@ -46,8 +46,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi volas danci kun mi?", source: "Tatoeba sentence #338809 by Sprachprofi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/338809)" }
-      - { target: "Ĉu mi povas danci ĉi tie?", source: "Tatoeba sentence #595953 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/595953)" }
+      - { target: "Ĉu vi volas danci kun mi?", bases: [{ word: "volas", ref: "eo-0150" }, { word: "danci", base: "danci" }], source: "Tatoeba sentence #338809 by Sprachprofi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/338809)" }
+      - { target: "Ĉu mi povas danci ĉi tie?", bases: [{ word: "povas", ref: "eo-0129" }, { word: "danci", base: "danci" }], source: "Tatoeba sentence #595953 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/595953)" }
   - id: "eo-0708"
     target: "bileto"
     ipa: "biˈleto"
@@ -56,8 +56,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Donu al mi bileton, mi petas.", source: "Tatoeba sentence #556261 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/556261)" }
-      - { target: "Ĝi estis bileto de cent dolaroj.", source: "Tatoeba sentence #627822 by martinod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/627822)" }
+      - { target: "Donu al mi bileton, mi petas.", bases: [{ word: "Donu", ref: "eo-0141" }, { word: "bileton", base: "bileto" }, { word: "petas", ref: "eo-0333" }], source: "Tatoeba sentence #556261 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/556261)" }
+      - { target: "Ĝi estis bileto de cent dolaroj.", bases: [{ word: "estis", ref: "eo-0127" }, { word: "bileto", base: "bileto" }, { word: "dolaroj", ref: "eo-0447" }], source: "Tatoeba sentence #627822 by martinod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/627822)" }
   - id: "eo-0709"
     target: "naĝi"
     ipa: "ˈnad͡ʒi"
@@ -66,8 +66,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Vi ne povas naĝi ĉi tie.", source: "Tatoeba sentence #466499 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/466499)" }
-      - { target: "Ĉu vi jam vidis lin naĝi?", source: "Tatoeba sentence #429316 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429316)" }
+      - { target: "Vi ne povas naĝi ĉi tie.", bases: [{ word: "povas", ref: "eo-0129" }, { word: "naĝi", base: "naĝi" }], source: "Tatoeba sentence #466499 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/466499)" }
+      - { target: "Ĉu vi jam vidis lin naĝi?", bases: [{ word: "vidis", ref: "eo-0136" }, { word: "lin", ref: "eo-0032" }, { word: "naĝi", base: "naĝi" }], source: "Tatoeba sentence #429316 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429316)" }
   - id: "eo-0710"
     target: "biciklo"
     ipa: "biˈt͡siklo"
@@ -76,8 +76,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Tiu estas la biciklo de Mike.", source: "Tatoeba sentence #548472 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/548472)" }
-      - { target: "Ĉi tiu biciklo apartenas al mi.", source: "Tatoeba sentence #454690 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/454690)" }
+      - { target: "Ĉi tiu biciklo apartenas al mi.", bases: [{ word: "biciklo", base: "biciklo" }, { word: "apartenas", base: "aparteni" }], source: "Tatoeba sentence #454690 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/454690)" }
+      - { target: "Li lavas la biciklon ĉiun semajnon.", bases: [{ word: "lavas", ref: "eo-0603" }, { word: "la", base: "la" }, { word: "biciklon", base: "biciklo" }, { word: "ĉiun", ref: "eo-0039" }, { word: "semajnon", ref: "eo-0583" }], source: "Tatoeba sentence #448108 by muzikanta_hipopotamo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/448108)" }
   - id: "eo-0711"
     target: "foti"
     ipa: "ˈfoti"
@@ -86,8 +86,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu ni rajtas foti ĉi tie?", source: "Tatoeba sentence #13083407 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13083407)" }
-      - { target: "Hieraŭ mi petis lin foti min.", source: "Tatoeba sentence #1454633 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1454633)" }
+      - { target: "Ĉu ni rajtas foti ĉi tie?", bases: [{ word: "rajtas", base: "rajti" }, { word: "foti", base: "foti" }], source: "Tatoeba sentence #13083407 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13083407)" }
+      - { target: "Hieraŭ mi petis lin foti min.", bases: [{ word: "petis", ref: "eo-0333" }, { word: "lin", ref: "eo-0032" }, { word: "foti", base: "foti" }, { word: "min", ref: "eo-0003" }], source: "Tatoeba sentence #1454633 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1454633)" }
   - id: "eo-0712"
     target: "elefanto"
     ipa: "eleˈfanto"
@@ -96,8 +96,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi iam vidis elefanton flugi?", source: "Tatoeba sentence #1646118 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1646118)" }
-      - { target: "Bedaŭrinde elefantoj ne povas bone kanti.", source: "Tatoeba sentence #1848338 by Tlustulimu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1848338)" }
+      - { target: "Ĉu vi iam vidis elefanton flugi?", bases: [{ word: "vidis", ref: "eo-0136" }, { word: "elefanton", base: "elefanto" }], source: "Tatoeba sentence #1646118 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1646118)" }
+      - { target: "Bedaŭrinde elefantoj ne povas bone kanti.", bases: [{ word: "Bedaŭrinde", base: "bedaŭrinde" }, { word: "elefantoj", base: "elefanto" }, { word: "povas", ref: "eo-0129" }, { word: "bone", base: "bone" }], source: "Tatoeba sentence #1848338 by Tlustulimu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1848338)" }
   - id: "eo-0713"
     target: "tigro"
     ipa: "ˈtiɡro"
@@ -106,8 +106,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li atakis pli sovaĝe ol tigro.", source: "Tatoeba sentence #557245 by pliiganto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/557245)" }
-      - { target: "Kie estas la leonoj kaj tigroj?", source: "Tatoeba sentence #1015539 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1015539)" }
+      - { target: "Li atakis pli sovaĝe ol tigro.", bases: [{ word: "atakis", base: "ataki" }, { word: "sovaĝe", base: "sovaĝe" }, { word: "tigro", base: "tigro" }], source: "Tatoeba sentence #557245 by pliiganto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/557245)" }
+      - { target: "Kie estas la leonoj kaj tigroj?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "leonoj", base: "leono" }, { word: "tigroj", base: "tigro" }], source: "Tatoeba sentence #1015539 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1015539)" }
   - id: "eo-0714"
     target: "aplaŭdi"
     ipa: "aˈplau̯di"
@@ -116,8 +116,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La homoj entuziasme aplaŭdis la urbestron.", source: "Tatoeba sentence #5095704 by ianna, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5095704)" }
-      - { target: "La aŭskultantoj ĉiuj ekstaris kaj aplaŭdis.", source: "Tatoeba sentence #1509391 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1509391)" }
+      - { target: "La aŭskultantoj ĉiuj ekstaris kaj aplaŭdis.", bases: [{ word: "La", base: "la" }, { word: "aŭskultantoj", ref: "eo-0375" }, { word: "ĉiuj", ref: "eo-0039" }, { word: "ekstaris", base: "ekstari" }, { word: "aplaŭdis", base: "aplaŭdi" }], source: "Tatoeba sentence #1509391 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1509391)" }
   - id: "eo-0715"
     target: "basbalo"
     ipa: "basˈbalo"
@@ -126,8 +125,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ne ludu basbalon en la parko.", source: "Tatoeba sentence #713641 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/713641)" }
-      - { target: "Ni ludu basbalon post la lecionoj.", source: "Tatoeba sentence #560767 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/560767)" }
+      - { target: "Ne ludu basbalon en la parko.", bases: [{ word: "ludu", ref: "eo-0154" }, { word: "basbalon", base: "basbalo" }, { word: "la", base: "la" }, { word: "parko", base: "parko" }], source: "Tatoeba sentence #713641 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/713641)" }
+      - { target: "Ni ludu basbalon post la lecionoj.", bases: [{ word: "ludu", ref: "eo-0154" }, { word: "basbalon", base: "basbalo" }, { word: "la", base: "la" }, { word: "lecionoj", base: "leciono" }], source: "Tatoeba sentence #560767 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/560767)" }
   - id: "eo-0716"
     target: "klarneto"
     ipa: "klarˈneto"
@@ -136,8 +135,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Redonu al mi mian klarneton!", source: "Tatoeba sentence #12512264 by Waldelfe, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12512264)" }
-      - { target: "Nek Tomo nek Manjo ludas klarneton.", source: "Tatoeba sentence #7822276 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7822276)" }
+      - { target: "Redonu al mi mian klarneton!", bases: [{ word: "Redonu", base: "redoni" }, { word: "mian", base: "mia" }, { word: "klarneton", base: "klarneto" }], source: "Tatoeba sentence #12512264 by Waldelfe, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12512264)" }
   - id: "eo-0717"
     target: "ĉimpanzo"
     ipa: "t͡ʃimˈpanzo"
@@ -146,5 +144,5 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu ĉimpanzoj povas naĝi?", source: "Tatoeba sentence #12945124 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12945124)" }
-      - { target: "La sorĉistino ŝanĝis Tomon al ĉimpanzo.", source: "Tatoeba sentence #14101747 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14101747)" }
+      - { target: "Ĉu ĉimpanzoj povas naĝi?", bases: [{ word: "ĉimpanzoj", base: "ĉimpanzo" }, { word: "povas", ref: "eo-0129" }], source: "Tatoeba sentence #12945124 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12945124)" }
+      - { target: "Ŝajnas, ke la ĉimpanzoj estas kapablaj solvi problemojn.", bases: [{ word: "Ŝajnas", ref: "eo-0169" }, { word: "la", base: "la" }, { word: "ĉimpanzoj", base: "ĉimpanzo" }, { word: "estas", ref: "eo-0127" }, { word: "kapablaj", base: "kapabla" }, { word: "solvi", base: "solvi" }, { word: "problemojn", ref: "eo-0412" }], source: "Tatoeba sentence #4443852 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4443852)" }

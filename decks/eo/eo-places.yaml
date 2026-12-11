@@ -16,8 +16,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ni ekzilis lin el la lando.", source: "Tatoeba sentence #553565 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/553565)" }
-      - { target: "Ni definitive forlasas ĉi tiun landon.", source: "Tatoeba sentence #452375 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/452375)" }
+      - { target: "Ni ekzilis lin el la lando.", bases: [{ word: "ekzilis", base: "ekzili" }, { word: "lin", ref: "eo-0032" }, { word: "la", base: "la" }, { word: "lando", base: "lando" }], source: "Tatoeba sentence #553565 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/553565)" }
+      - { target: "Ni definitive forlasas ĉi tiun landon.", bases: [{ word: "definitive", base: "definitive" }, { word: "forlasas", base: "forlasi" }, { word: "tiun", ref: "eo-0033" }, { word: "landon", base: "lando" }], source: "Tatoeba sentence #452375 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/452375)" }
   - id: "eo-0551"
     target: "urbo"
     ipa: "ˈurbo"
@@ -26,8 +26,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mi montros la urbon al vi.", source: "Tatoeba sentence #338741 by Sprachprofi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/338741)" }
-      - { target: "La urbo troviĝas okcidente de Londono.", source: "Tatoeba sentence #382887 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382887)" }
+      - { target: "Mi montros la urbon al vi.", bases: [{ word: "montros", ref: "eo-0144" }, { word: "la", base: "la" }, { word: "urbon", base: "urbo" }], source: "Tatoeba sentence #338741 by Sprachprofi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/338741)" }
   - id: "eo-0552"
     target: "mondo"
     ipa: "ˈmondo"
@@ -36,8 +35,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Kio estus la mondo sen virinoj?", source: "Tatoeba sentence #430251 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430251)" }
-      - { target: "La mondo ne turniĝas ĉirkaŭ vi.", source: "Tatoeba sentence #435458 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/435458)" }
+      - { target: "Kio estus la mondo sen virinoj?", bases: [{ word: "estus", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "mondo", base: "mondo" }, { word: "virinoj", base: "virino" }], source: "Tatoeba sentence #430251 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/430251)" }
+      - { target: "La mondo ne turniĝas ĉirkaŭ vi.", bases: [{ word: "La", base: "la" }, { word: "mondo", base: "mondo" }, { word: "turniĝas", base: "turniĝi" }], source: "Tatoeba sentence #435458 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/435458)" }
   - id: "eo-0553"
     target: "vojo"
     ipa: "ˈvojo"
@@ -53,8 +52,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉiu en la vilaĝo konis lin.", source: "Tatoeba sentence #544388 by slavneui, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/544388)" }
-      - { target: "Li loĝas en vilaĝo apud Osako.", source: "Tatoeba sentence #442597 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/442597)" }
+      - { target: "Ĉiu en la vilaĝo konis lin.", bases: [{ word: "la", base: "la" }, { word: "vilaĝo", base: "vilaĝo" }, { word: "konis", ref: "eo-0331" }, { word: "lin", ref: "eo-0032" }], source: "Tatoeba sentence #544388 by slavneui, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/544388)" }
   - id: "eo-0555"
     target: "perdi"
     ipa: "ˈperdi"
@@ -63,8 +61,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi perdis ion ĉi tie?", source: "Tatoeba sentence #600892 by Leono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/600892)" }
-      - { target: "Vi ne perdu la kuraĝon, junulo!", source: "Tatoeba sentence #649387 by salikh, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/649387)" }
+      - { target: "Ĉu vi perdis ion ĉi tie?", bases: [{ word: "perdis", base: "perdi" }, { word: "ion", ref: "eo-0053" }], source: "Tatoeba sentence #600892 by Leono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/600892)" }
+      - { target: "Vi ne perdu la kuraĝon, junulo!", bases: [{ word: "perdu", base: "perdi" }, { word: "la", base: "la" }, { word: "kuraĝon", base: "kuraĝo" }, { word: "junulo", base: "junulo" }], source: "Tatoeba sentence #649387 by salikh, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/649387)" }
   - id: "eo-0556"
     target: "kampo"
     ipa: "ˈkampo"
@@ -73,8 +71,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li estis pioniro en tiu kampo.", source: "Tatoeba sentence #594245 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/594245)" }
-      - { target: "Li laboras en la biologia kampo.", source: "Tatoeba sentence #642651 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/642651)" }
+      - { target: "Li estis pioniro en tiu kampo.", bases: [{ word: "estis", ref: "eo-0127" }, { word: "pioniro", base: "pioniro" }, { word: "kampo", base: "kampo" }], source: "Tatoeba sentence #594245 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/594245)" }
+      - { target: "Li laboras en la biologia kampo.", bases: [{ word: "laboras", ref: "eo-0145" }, { word: "la", base: "la" }, { word: "biologia", base: "biologia" }, { word: "kampo", base: "kampo" }], source: "Tatoeba sentence #642651 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/642651)" }
   - id: "eo-0557"
     target: "strato"
     ipa: "ˈstrato"
@@ -83,8 +81,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Iru rekten laŭ ĉi tiu strato.", source: "Tatoeba sentence #443318 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/443318)" }
-      - { target: "Lia domo estas trans la strato.", source: "Tatoeba sentence #579027 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/579027)" }
+      - { target: "Lia domo estas trans la strato.", bases: [{ word: "Lia", ref: "eo-0032" }, { word: "estas", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "strato", base: "strato" }], source: "Tatoeba sentence #579027 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/579027)" }
+      - { target: "La strato serpentumas sur la monton.", bases: [{ word: "La", base: "la" }, { word: "strato", base: "strato" }, { word: "serpentumas", base: "serpentumi" }, { word: "monton", ref: "eo-0720" }], source: "Tatoeba sentence #536009 by WhiteKnight, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/536009)" }
   - id: "eo-0558"
     target: "bordo"
     ipa: "ˈbordo"
@@ -93,8 +91,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "La boato ankrumis apud la bordo.", source: "Tatoeba sentence #1055278 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1055278)" }
-      - { target: "Viro fiŝkaptis sur la transa bordo.", source: "Tatoeba sentence #898116 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/898116)" }
+      - { target: "Sur la bordo de granda lago staras belega templo.", bases: [{ word: "la", base: "la" }, { word: "bordo", base: "bordo" }, { word: "lago", base: "lago" }, { word: "staras", ref: "eo-0158" }, { word: "belega", base: "belega" }, { word: "templo", base: "templo" }], source: "Tatoeba sentence #10858020 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10858020)" }
   - id: "eo-0559"
     target: "banko"
     ipa: "ˈbanko"
@@ -103,8 +100,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Estas banko fronte al la hotelo.", source: "Tatoeba sentence #530148 by Andranik, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/530148)" }
-      - { target: "Kie estas la plej proksima banko?", source: "Tatoeba sentence #520692 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/520692)" }
+      - { target: "Kie estas la plej proksima banko?", bases: [{ word: "estas", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "banko", base: "banko" }], source: "Tatoeba sentence #520692 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/520692)" }
+      - { target: "Mia fratino estas sekretariino en banko.", bases: [{ word: "Mia", ref: "eo-0003" }, { word: "fratino", base: "fratino" }, { word: "estas", ref: "eo-0127" }, { word: "sekretariino", base: "sekretariino" }, { word: "banko", base: "banko" }], source: "Tatoeba sentence #504787 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/504787)" }
   - id: "eo-0560"
     target: "stacio"
     ipa: "staˈt͡sio"
@@ -113,8 +110,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Li renkontis ŝin en la stacio.", source: "Tatoeba sentence #511939 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/511939)" }
-      - { target: "La trajno haltas en ĉiu stacio.", source: "Tatoeba sentence #459946 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/459946)" }
+      - { target: "Li renkontis ŝin en la stacio.", bases: [{ word: "renkontis", ref: "eo-0348" }, { word: "ŝin", ref: "eo-0037" }, { word: "la", base: "la" }, { word: "stacio", base: "stacio" }], source: "Tatoeba sentence #511939 by esocom, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/511939)" }
+      - { target: "La trajno haltas en ĉiu stacio.", bases: [{ word: "La", base: "la" }, { word: "haltas", ref: "eo-0371" }, { word: "stacio", base: "stacio" }], source: "Tatoeba sentence #459946 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/459946)" }
   - id: "eo-0561"
     target: "enirejo"
     ipa: "eniˈrejo"
@@ -123,8 +120,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉi tio ne estas la enirejo.", source: "Tatoeba sentence #3463545 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3463545)" }
-      - { target: "Mi ne povas trovi la enirejon.", source: "Tatoeba sentence #11762273 by Fenrir, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11762273)" }
+      - { target: "Ĉi tio ne estas la enirejo.", bases: [{ word: "estas", ref: "eo-0127" }, { word: "la", base: "la" }, { word: "enirejo", base: "enirejo" }], source: "Tatoeba sentence #3463545 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3463545)" }
+      - { target: "Mi ne povas trovi la enirejon.", bases: [{ word: "povas", ref: "eo-0129" }, { word: "trovi", base: "trovi" }, { word: "la", base: "la" }, { word: "enirejon", base: "enirejo" }], source: "Tatoeba sentence #11762273 by Fenrir, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11762273)" }
   - id: "eo-0562"
     target: "alilande"
     ipa: "aliˈlande"
@@ -133,8 +130,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Mia revo estas studi alilande.", source: "Tatoeba sentence #1193142 by ismael_avila, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1193142)" }
-      - { target: "Bedaŭrinde, ŝi loĝas alilande.", source: "Tatoeba sentence #1739145 by belgavox, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1739145)" }
+      - { target: "Mia revo estas studi alilande.", bases: [{ word: "Mia", ref: "eo-0003" }, { word: "revo", base: "revo" }, { word: "estas", ref: "eo-0127" }, { word: "studi", base: "studi" }, { word: "alilande", base: "alilande" }], source: "Tatoeba sentence #1193142 by ismael_avila, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1193142)" }
+      - { target: "Bedaŭrinde, ŝi loĝas alilande.", bases: [{ word: "Bedaŭrinde", base: "bedaŭrinde" }, { word: "loĝas", ref: "eo-0149" }, { word: "alilande", base: "alilande" }], source: "Tatoeba sentence #1739145 by belgavox, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1739145)" }
   - id: "eo-0563"
     target: "monujo"
     ipa: "moˈnujo"
@@ -143,8 +140,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Simple donu al li la monujon.", source: "Tatoeba sentence #543822 by jxan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/543822)" }
-      - { target: "Li ŝtelis monon el ŝia monujo.", source: "Tatoeba sentence #581163 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/581163)" }
+      - { target: "Simple donu al li la monujon.", bases: [{ word: "Simple", base: "simple" }, { word: "donu", ref: "eo-0141" }, { word: "la", base: "la" }, { word: "monujon", base: "monujo" }], source: "Tatoeba sentence #543822 by jxan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/543822)" }
+      - { target: "Li ŝtelis monon el ŝia monujo.", bases: [{ word: "ŝtelis", base: "ŝteli" }, { word: "monon", ref: "eo-0441" }, { word: "ŝia", ref: "eo-0037" }, { word: "monujo", base: "monujo" }], source: "Tatoeba sentence #581163 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/581163)" }
   - id: "eo-0564"
     target: "pneŭmatiko"
     ipa: "pneu̯maˈtiko"
@@ -153,8 +150,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu iu povas ripari platan pneŭmatikon?", source: "Tatoeba sentence #6534648 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6534648)" }
-      - { target: "Mia biciklo havas truitan pneŭmatikon.", source: "Tatoeba sentence #448357 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/448357)" }
+      - { target: "Ĉu iu povas ripari platan pneŭmatikon?", bases: [{ word: "povas", ref: "eo-0129" }, { word: "ripari", base: "ripari" }, { word: "platan", base: "plata" }, { word: "pneŭmatikon", base: "pneŭmatiko" }], source: "Tatoeba sentence #6534648 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6534648)" }
+      - { target: "Mia biciklo havas truitan pneŭmatikon.", bases: [{ word: "Mia", ref: "eo-0003" }, { word: "havas", ref: "eo-0128" }, { word: "truitan", base: "trui" }, { word: "pneŭmatikon", base: "pneŭmatiko" }], source: "Tatoeba sentence #448357 by koosscharroo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/448357)" }
   - id: "eo-0565"
     target: "pneŭo"
     ipa: "ˈpneu̯o"
@@ -163,5 +160,5 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ĉu vi jam kontrolis la pneŭojn?", source: "Tatoeba sentence #7218859 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7218859)" }
-      - { target: "En la kofrujo estas rezerva pneŭo.", source: "Tatoeba sentence #6567669 by Esperantostern, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6567669)" }
+      - { target: "Ĉu vi jam kontrolis la pneŭojn?", bases: [{ word: "kontrolis", base: "kontroli" }, { word: "la", base: "la" }, { word: "pneŭojn", base: "pneŭo" }], source: "Tatoeba sentence #7218859 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7218859)" }
+      - { target: "Ĉi tiu aŭto bezonas novajn pneŭojn.", bases: [{ word: "bezonas", ref: "eo-0335" }, { word: "novajn", ref: "eo-0237" }, { word: "pneŭojn", base: "pneŭo" }], source: "Tatoeba sentence #2523403 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2523403)" }
