@@ -17,14 +17,14 @@ Decisions made by the builder:
 - **Which words:** Wiktionary has no basic-word category for Portuguese. For each planned A1 unit up to the A1 mark (`pt-animals`), candidates were the lemmas whose first sense carries a matching Wiktionary category (Family, Foods, Fruits, Clothing, Anatomy, Time, Occupations and so on) or part of speech (verbs, adverbs, adjectives, pronouns, interrogatives), minus names, forms, obsolete, vulgar, dialect and Portugal-only entries. Candidates were ranked by Tatoeba token count (lemma plus forms, forms that are another lemma left out; floor 20 tokens, lemma 12 or 30 for verbs). This is a frequency proxy, not a graded A1 list. A hand-named list per unit (INCLUDE) was added first where categories were thin, and a short stop list removed misfits; every word is a Wiktionary lemma with a gloss, none was written by hand.
 - **Gloss:** the first Wiktionary sense (or the sense a hint picks where the first is wrong for the unit, for example carro: car), parentheses removed, cut to about 45 characters at a comma or semicolon.
 - **No readings:** Portuguese is written as read.
-- **IPA** only where the entry gives a Brazil-tagged transcription (411 of 621 cards), with its syllable dots; none otherwise.
+- **IPA** only where the entry gives a Brazil-tagged transcription (about 405 of 613 cards), with its syllable dots; none otherwise.
 - **Gender** from the entry's head template (357 cards); omitted for words with two genders.
 - **Examples:** none in the PR. A first build gave 584 cards up to two Tatoeba sentences each, but the validator wants a `bases` entry for every word of an example, which cannot be filled without composing lemma data; CI failed on 8,126 such errors and the examples were dropped (as for Tulu).
 - **Not built:** grammar units (no table or rule source in Wiktionary's Portuguese entries beyond forms), the groceries unit (no clean category), sound and script decks, units after the A1 mark (A2 and B1 are outside the owner ceiling).
 
 ## 2. Built
 
-621 cards (`pt-0032` to `pt-0652`), 24 word decks in 24 units: questions 12, pronouns 26, family 27, numbers 1 20 18, about me 8, everyday verbs 36, adverbs 54, quantities 23, describing 43, time 19, location 6, more verbs 35, work 21, numbers big 12, food 66, market 8, directions 9, transport 9, body 30, places 46, things 41, home 21, clothes 21, animals 32.
+613 cards (`pt-0032` to `pt-0652`), 24 word decks in 24 units: questions 12, pronouns 26, family 27, numbers 1 20 18, about me 8, everyday verbs 36, adverbs 54, quantities 23, describing 43, time 19, location 6, more verbs 35, work 21, numbers big 12, food 66, market 8, directions 9, transport 9, body 30, places 46, things 41, home 21, clothes 21, animals 32.
 
 Unfilled slots against the plan (source ran out): pronouns 26 of 36, numbers 1-20 18 of 22, quantities 23 of 33, location 6 of 15, numbers-big 12 of 14, food 66 of 69, directions 9 of 13, clothes 21 of 28, groceries 0 of 17. The 690 planned words were not reached (621 built): Wiktionary's categories are thin for these units and nothing was composed.
 
