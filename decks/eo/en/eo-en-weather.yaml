@@ -1,0 +1,114 @@
+schema: 1
+id: "eo-en-weather"
+kind: "layer"
+core: "eo-weather"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Weather"
+license: "CC-BY-SA-4.0"
+description: "Weather: vento, pluvo, vetero, neĝo, nubo, veterprognozo. Words from Wiktionary Esperanto entries and example sentences from Tatoeba. Not yet checked by an Esperanto speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "eo-0624":
+    native: "wind"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"vento\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Iam mi kuros kiel la vento.":
+        native: "Someday I'll run like the wind."
+        bases:
+          "la": "the"
+          "vento": "wind"
+      "La vento ĉesis iom post iom.":
+        native: "The wind gradually died down."
+        bases:
+          "La": "the"
+          "vento": "wind"
+          "ĉesis": "to cease, desist, stop (not to continue)"
+  "eo-0625":
+    native: "rain"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"pluvo\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Tiuj malhelaj nuboj supozeble alportos pluvon.":
+        native: "Those dark clouds will probably bring rain."
+        bases:
+          "malhelaj": "dark"
+          "supozeble": "supposedly"
+          "alportos": "to bring, fetch"
+          "pluvon": "rain"
+  "eo-0626":
+    native: "weather"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"vetero\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Li venis malgraŭ la malbona vetero.":
+        native: "He came in spite of bad weather."
+        bases:
+          "malgraŭ": "notwithstanding"
+          "la": "the"
+          "malbona": "bad"
+          "vetero": "weather"
+      "La vetero estas ideala por pikniko.":
+        native: "It's ideal weather for a picnic."
+        bases:
+          "La": "the"
+          "vetero": "weather"
+          "ideala": "ideal"
+          "pikniko": "picnic"
+  "eo-0627":
+    native: "snow"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"neĝo\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Ĉi tie ni ne havas neĝon.":
+        native: "We do not have snow here."
+        bases:
+          "neĝon": "snow"
+      "La densa neĝo malhelpis nin eliri.":
+        native: "The heavy snow kept us from going out."
+        bases:
+          "La": "the"
+          "densa": "dense"
+          "neĝo": "snow"
+          "malhelpis": "to hinder, to counteract"
+          "eliri": "to go out, exit"
+  "eo-0628":
+    native: "cloud"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"nubo\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Ne estas nubo en la ĉielo.":
+        native: "There is no cloud in the sky."
+        bases:
+          "nubo": "cloud"
+          "la": "the"
+      "Nia aviadilo flugis super la nuboj.":
+        native: "Our plane was flying above the clouds."
+        bases:
+          "la": "the"
+          "nuboj": "cloud"
+  "eo-0629":
+    native: "weather forecast"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Esperanto entry \"veterprognozo\" (read 2026-12-11), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "Laŭ la veterprognozoj neĝos ĉi-vespere.":
+        native: "According to the weather report, it will snow tonight."
+        bases:
+          "la": "the"
+          "veterprognozoj": "weather forecast"
+          "neĝos": "to snow"
+          "vespere": "in the evening"
+      "La veterprognozo ne nepre estas fidinda.":
+        native: "The weather forecast is not necessarily reliable."
+        bases:
+          "La": "the"
+          "veterprognozo": "weather forecast"
+          "nepre": "definitely, without fail"
+          "fidinda": "trustworthy, reliable"

@@ -1,0 +1,40 @@
+schema: 1
+id: "eo-animals"
+part: "core"
+kind: "vocab"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Esperanto entries (CC BY-SA), read 2026-12-11; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "eo-0621"
+    target: "birdo"
+    ipa: "ˈbirdo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "La birdo estas en sia nesto.", bases: [{ word: "La", base: "la" }, { word: "birdo", base: "birdo" }, { word: "estas", ref: "eo-0126" }, { word: "sia", ref: "eo-0042" }, { word: "nesto", base: "nesto" }], source: "Tatoeba sentence #437558 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/437558)" }
+      - { target: "La birdoj flugas per siaj flugiloj.", bases: [{ word: "La", base: "la" }, { word: "birdoj", base: "birdo" }, { word: "flugas", ref: "eo-0368" }, { word: "siaj", base: "sia" }, { word: "flugiloj", base: "flugilo" }], source: "Tatoeba sentence #429949 by dominiko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/429949)" }
+  - id: "eo-0622"
+    target: "besto"
+    ipa: "ˈbesto"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĉe ni ne vivas venenaj bestoj.", bases: [{ word: "vivas", ref: "eo-0136" }, { word: "venenaj", base: "venena" }, { word: "bestoj", base: "besto" }], source: "Tatoeba sentence #548195 by pliiganto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/548195)" }
+      - { target: "Granda besto fuĝis el la bestoĝardeno.", bases: [{ word: "besto", base: "besto" }, { word: "fuĝis", base: "fuĝi" }, { word: "la", base: "la" }, { word: "bestoĝardeno", base: "bestoĝardeno" }], source: "Tatoeba sentence #382656 by esperanto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/382656)" }
+  - id: "eo-0623"
+    target: "ĉevalo"
+    ipa: "t͡ʃeˈvalo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Lia ĉevalo saltis trans la barilon.", bases: [{ word: "Lia", ref: "eo-0032" }, { word: "ĉevalo", base: "ĉevalo" }, { word: "saltis", base: "salti" }, { word: "la", base: "la" }, { word: "barilon", base: "barilo" }], source: "Tatoeba sentence #528478 by jxan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/528478)" }
+      - { target: "Tiu ĉevalo havas belajn grandajn okulojn.", bases: [{ word: "ĉevalo", base: "ĉevalo" }, { word: "havas", ref: "eo-0127" }, { word: "belajn", ref: "eo-0258" }, { word: "grandajn", ref: "eo-0235" }, { word: "okulojn", ref: "eo-0088" }], source: "Tatoeba sentence #546372 by pliiganto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/546372)" }
