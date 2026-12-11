@@ -11,8 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
+# Unit 1 is written: the phrasebook and the first words (10 words), and so are
+# 24 word units up to the A1 mark (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
@@ -24,7 +24,7 @@ schema: 1
 kind: "path"
 id: "hu-path"
 language: "hu"
-description: "Hungarian: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Hungarian: the planned path to B1. Written so far: the phrasebook, the first words and 24 word units that Wiktionary could fill."
 genders: []
 alphabet: []
 units:
@@ -35,47 +35,56 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Hungarian showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Hungarian showing sound differences" } }
-  - planned: { id: "hu-questions", theme: "questions", words: 12 }
+  - decks: ["hu-questions", "*"]
+    words: 18
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Hungarian on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Hungarian on the theme yes, no and questions" } }
-  - planned: { id: "hu-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["hu-pronouns", "*"]
+    words: 44
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Hungarian on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Hungarian on the theme pronouns and people words" } }
-  - planned: { id: "hu-family", theme: "family", words: 27 }
+  - decks: ["hu-family", "*"]
+    words: 34
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Hungarian on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Hungarian on the theme family" } }
-  - planned: { id: "hu-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["hu-numbers-1-20", "*"]
+    words: 23
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Hungarian on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Hungarian on the theme numbers 1 to 20" } }
-  - planned: { id: "hu-about-me", theme: "about-me", words: 8 }
+  - decks: ["hu-about-me", "*"]
+    words: 7
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Hungarian on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Hungarian on the theme talking about yourself" } }
-  - planned: { id: "hu-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["hu-everyday-verbs", "*"]
+    words: 36
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Hungarian on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Hungarian on the theme everyday verbs" } }
-  - planned: { id: "hu-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["hu-adverbs", "*"]
+    words: 60
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Hungarian on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Hungarian on the theme adverbs" } }
-  - planned: { id: "hu-quantities", theme: "quantities", words: 33 }
+  - decks: ["hu-quantities", "*"]
+    words: 13
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Hungarian on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Hungarian on the theme quantities" } }
-  - planned: { id: "hu-describing", theme: "describing", words: 43 }
+  - decks: ["hu-describing", "*"]
+    words: 50
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Hungarian on the theme describing things and feelings" } }
     reading_passages:
@@ -85,22 +94,26 @@ units:
       - { id: "grammar-suffix-logic-heard", text: { "en": "A short spoken passage in Hungarian showing suffix logic" } }
     reading_passages:
       - { id: "grammar-suffix-logic-text", text: { "en": "A short written text in Hungarian showing suffix logic" } }
-  - planned: { id: "hu-time", theme: "time", words: 19 }
+  - decks: ["hu-time", "*"]
+    words: 32
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Hungarian on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Hungarian on the theme time" } }
-  - planned: { id: "hu-location", theme: "location", words: 15 }
+  - decks: ["hu-location", "*"]
+    words: 20
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Hungarian on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Hungarian on the theme location" } }
-  - planned: { id: "hu-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["hu-more-verbs", "*"]
+    words: 40
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Hungarian on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Hungarian on the theme more verbs" } }
-  - planned: { id: "hu-work", theme: "work", words: 21 }
+  - decks: ["hu-work", "*"]
+    words: 28
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Hungarian on the theme work" } }
     reading_passages:
@@ -110,12 +123,14 @@ units:
       - { id: "grammar-vowel-harmony-heard", text: { "en": "A short spoken passage in Hungarian showing vowel harmony" } }
     reading_passages:
       - { id: "grammar-vowel-harmony-text", text: { "en": "A short written text in Hungarian showing vowel harmony" } }
-  - planned: { id: "hu-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["hu-numbers-big", "*"]
+    words: 11
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Hungarian on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Hungarian on the theme tens and big numbers" } }
-  - planned: { id: "hu-food", theme: "food", words: 69 }
+  - decks: ["hu-food", "*"]
+    words: 75
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Hungarian on the theme food" } }
     reading_passages:
@@ -125,7 +140,8 @@ units:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Hungarian on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Hungarian on the theme groceries" } }
-  - planned: { id: "hu-market", theme: "market", words: 8 }
+  - decks: ["hu-market", "*"]
+    words: 11
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Hungarian on the theme market" } }
     reading_passages:
@@ -135,22 +151,26 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Hungarian showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Hungarian showing present tense" } }
-  - planned: { id: "hu-directions", theme: "directions", words: 13 }
+  - decks: ["hu-directions", "*"]
+    words: 10
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Hungarian on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Hungarian on the theme directions" } }
-  - planned: { id: "hu-transport", theme: "transport", words: 9 }
+  - decks: ["hu-transport", "*"]
+    words: 14
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Hungarian on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Hungarian on the theme transport" } }
-  - planned: { id: "hu-body", theme: "body", words: 30 }
+  - decks: ["hu-body", "*"]
+    words: 32
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Hungarian on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Hungarian on the theme body" } }
-  - planned: { id: "hu-places", theme: "places", words: 46 }
+  - decks: ["hu-places", "*"]
+    words: 52
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Hungarian on the theme places" } }
     reading_passages:
@@ -160,22 +180,26 @@ units:
       - { id: "grammar-possessive-heard", text: { "en": "A short spoken passage in Hungarian showing possessive suffixes" } }
     reading_passages:
       - { id: "grammar-possessive-text", text: { "en": "A short written text in Hungarian showing possessive suffixes" } }
-  - planned: { id: "hu-things", theme: "things", words: 42 }
+  - decks: ["hu-things", "*"]
+    words: 48
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Hungarian on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Hungarian on the theme things" } }
-  - planned: { id: "hu-home", theme: "home", words: 21 }
+  - decks: ["hu-home", "*"]
+    words: 26
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Hungarian on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Hungarian on the theme home" } }
-  - planned: { id: "hu-clothes", theme: "clothes", words: 28 }
+  - decks: ["hu-clothes", "*"]
+    words: 30
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Hungarian on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Hungarian on the theme clothes" } }
-  - planned: { id: "hu-animals", theme: "animals", words: 32 }
+  - decks: ["hu-animals", "*"]
+    words: 39
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Hungarian on the theme animals" } }
     reading_passages:
