@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 
+import '../network/retry_policy.dart';
+
 /// Why a deck link could not be turned into the deck's text (#22).
 enum LinkFailure {
   /// What was typed is not a web address.
@@ -110,13 +112,15 @@ class NullDeckLinkFetcher implements DeckLinkFetcher {
 /// A deck is untrusted input: only `https` is fetched, every redirect is
 /// followed by hand and must stay on `https`, the reply is cut off at
 /// [maxBytes], the whole request ends at [timeout], and the reply is decoded
-/// as text and never run.
+/// as text and never run. A dropped connection or a server error is retried
+/// by [retry] before it is reported.
 class HttpDeckLinkFetcher implements DeckLinkFetcher {
   HttpDeckLinkFetcher({
     http.Client? client,
     this.timeout = const Duration(seconds: 30),
     this.maxBytes = 2 * 1024 * 1024,
     this.maxRedirects = 5,
+    this.retry = RetryPolicy.standard,
   }) : _client = client ?? http.Client();
 
   final http.Client _client;
@@ -130,13 +134,20 @@ class HttpDeckLinkFetcher implements DeckLinkFetcher {
   /// How many redirects are followed before giving up.
   final int maxRedirects;
 
+  /// How a dropped connection or a server error is retried before it is
+  /// reported.
+  final RetryPolicy retry;
+
   @override
   Future<LinkFetched> fetch(Uri uri) async {
     if (uri.scheme.toLowerCase() != 'https') {
       return const LinkFetched.failed(LinkFailure.notHttps);
     }
     try {
-      return await _get(uri).timeout(timeout);
+      return await retry.run<LinkFetched>((_) => _get(uri).timeout(timeout));
+    } on HttpStatusException catch (e) {
+      // A server error that did not pass: as any other bad answer.
+      return LinkFetched.failed(failureFor(e.status));
     } catch (e) {
       // No network, no DNS, a failed TLS handshake, the connection closing
       // part-way, or the timeout.
@@ -166,6 +177,10 @@ class HttpDeckLinkFetcher implements DeckLinkFetcher {
           return const LinkFetched.failed(LinkFailure.notHttps);
         }
         continue;
+      }
+      if (RetryPolicy.isTransientStatus(status)) {
+        await response.stream.drain<void>().catchError((_) {});
+        throw HttpStatusException(status, 'answered $status', uri: uri);
       }
       if (status != 200) {
         await response.stream.drain<void>().catchError((_) {});

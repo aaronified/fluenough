@@ -152,6 +152,8 @@ STORAGE = (
     "android.permission.READ_EXTERNAL_STORAGE",
 )
 POST_NOTIFICATIONS = "android.permission.POST_NOTIFICATIONS"
+FOREGROUND_SERVICE = "android.permission.FOREGROUND_SERVICE"
+FOREGROUND_SERVICE_DATA_SYNC = "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
 RECEIVE_BOOT_COMPLETED = "android.permission.RECEIVE_BOOT_COMPLETED"
 TOOLS = 'xmlns:tools="http://schemas.android.com/tools"'
 
@@ -1067,10 +1069,139 @@ def asr(text: str) -> str:
     )
 
 
+# Downloads that go on when the app is left. Android freezes or kills a
+# process that has no foreground service once its last screen is gone, which
+# is what cut every download short. DownloadService is that service and does
+# nothing else: the downloads stay in Dart, which keeps its process alive for
+# as long as the service runs. lib/app/channel_download_hold.dart starts it
+# when a download begins and stops it a little after the last one ends, on the
+# channel app.fluenough/downloads.
+DOWNLOAD_CHANNEL = "app.fluenough/downloads"
+DOWNLOAD_SERVICE_CLASS = "app.fluenough.DownloadService"
+DOWNLOAD_FILE = Path("android/app/src/main/kotlin/app/fluenough/DownloadService.kt")
+DOWNLOAD_REGISTER = (
+    "DownloadChannel.register(flutterEngine.dartExecutor.binaryMessenger, "
+    "applicationContext)"
+)
+DOWNLOAD_SERVICE_XML = f'''        <service
+            android:name="{DOWNLOAD_SERVICE_CLASS}"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"/>
+'''
+DOWNLOAD_KOTLIN = """package app.fluenough
+
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.Service
+import android.content.Context
+import android.content.Intent
+import android.content.pm.ServiceInfo
+import android.os.Build
+import android.os.IBinder
+import io.flutter.plugin.common.BinaryMessenger
+import io.flutter.plugin.common.MethodChannel
+
+// Written by tools/brand_android.py: a foreground service that only keeps the
+// app's process alive while Dart downloads decks, dictionaries, fonts,
+// pictures and speech packs, so that leaving the app does not cut them off.
+class DownloadService : Service() {
+    override fun onBind(intent: Intent?): IBinder? = null
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        val notification = notification()
+        if (Build.VERSION.SDK_INT >= 29) {
+            startForeground(ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC)
+        } else {
+            startForeground(ID, notification)
+        }
+        return START_NOT_STICKY
+    }
+
+    private fun notification(): Notification {
+        val builder = if (Build.VERSION.SDK_INT >= 26) {
+            val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+            manager.createNotificationChannel(
+                NotificationChannel(CHANNEL, "Downloads", NotificationManager.IMPORTANCE_LOW)
+            )
+            Notification.Builder(this, CHANNEL)
+        } else {
+            @Suppress("DEPRECATION")
+            Notification.Builder(this)
+        }
+        return builder
+            .setSmallIcon(applicationInfo.icon)
+            .setContentTitle("Downloading")
+            .setOngoing(true)
+            .build()
+    }
+
+    companion object {
+        private const val ID = 4201
+        private const val CHANNEL = "downloads"
+    }
+}
+
+object DownloadChannel {
+    // Called from MainActivity.configureFlutterEngine: start and stop.
+    fun register(messenger: BinaryMessenger, context: Context) {
+        MethodChannel(messenger, "app.fluenough/downloads").setMethodCallHandler { call, result ->
+            try {
+                val intent = Intent(context, DownloadService::class.java)
+                when (call.method) {
+                    "start" -> {
+                        if (Build.VERSION.SDK_INT >= 26) {
+                            context.startForegroundService(intent)
+                        } else {
+                            context.startService(intent)
+                        }
+                        result.success(null)
+                    }
+                    "stop" -> {
+                        context.stopService(intent)
+                        result.success(null)
+                    }
+                    else -> result.notImplemented()
+                }
+            } catch (e: Exception) {
+                result.error("download_service", e.toString(), null)
+            }
+        }
+    }
+}
+"""
+
+
+def download(text: str) -> str:
+    """[text], MainActivity.kt or the members written into it, with the line
+    that registers DownloadChannel, unless it has it. Fails if there is no
+    configureFlutterEngine of the shape this wrote."""
+    if DOWNLOAD_REGISTER in text:
+        return text
+    if text.count(ASR_REGISTER_AFTER) != 1:
+        raise BrandError(
+            f"{ACTIVITY} has the {CHANNEL} channel, but not as this writes "
+            f"it; register {DOWNLOAD_CHANNEL} in it by hand, or run flutter create again"
+        )
+    return text.replace(
+        ASR_REGISTER_AFTER, ASR_REGISTER_AFTER + f"        {DOWNLOAD_REGISTER}\n"
+    )
+
+
+def download_service(text: str) -> str:
+    """[text], a manifest, with DownloadService last in its <application>,
+    unless it has it."""
+    if f'android:name="{DOWNLOAD_SERVICE_CLASS}"' not in text:
+        text = text.replace(
+            "    </application>", f"{DOWNLOAD_SERVICE_XML}    </application>", 1
+        )
+    return text
+
+
 # What goes in MainActivity: the channel, with openVoiceSettings, shareFiles,
 # installApk, wallpaperColour and listenWithAudio, and the
 # registering of the app.fluenough/asr channel.
-CHANNEL_MEMBERS = asr(listen(wallpaper(install(share(VOICE_MEMBERS)))))
+CHANNEL_MEMBERS = download(asr(listen(wallpaper(install(share(VOICE_MEMBERS))))))
 
 # The home-screen widget (#108): a provider class and resources kept as
 # files under tools/android_templates/widget/, the way a deck is a file, not
@@ -1275,7 +1406,7 @@ def channel(text: str) -> str:
     else in the file is kept. One with the channel from before shareFiles
     gets shareFiles."""
     if CHANNEL in text:
-        shared = asr(listen(wallpaper(install(share(text)))))
+        shared = download(asr(listen(wallpaper(install(share(text))))))
         return text if shared == text else imported(shared)
     if len(ACTIVITY_CLASS.findall(text)) != 1:
         raise BrandError(
@@ -1382,12 +1513,15 @@ def declare(text: str) -> str:
         INTERNET,
         POST_NOTIFICATIONS,
         RECEIVE_BOOT_COMPLETED,
+        FOREGROUND_SERVICE,
+        FOREGROUND_SERVICE_DATA_SYNC,
     ):
         text = permit(text, permission)
     for permission in STORAGE:
         text = refuse(text, permission)
     text = provide(text)
     text = notify(text)
+    text = download_service(text)
     text = widget(text)
     text = backup(text)
     for action in (RECOGNITION_SERVICE, TTS_SERVICE, TTS_SETTINGS, INSTALL_TTS_DATA):
@@ -1482,6 +1616,7 @@ def apply(root: Path) -> str:
         encoding="utf-8",
     )
     (root / ASR_FILE).write_text(ASR_KOTLIN, encoding="utf-8")
+    (root / DOWNLOAD_FILE).write_text(DOWNLOAD_KOTLIN, encoding="utf-8")
     shutil.copytree(templates / "res", root / RES, dirs_exist_ok=True)
     shutil.copyfile(templates / WIDGET_PROVIDER_FILE.name, root / WIDGET_PROVIDER_FILE)
     shutil.copyfile(
