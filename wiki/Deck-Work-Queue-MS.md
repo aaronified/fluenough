@@ -26,9 +26,11 @@ Decisions made by the builder:
 
 ## 2. Built
 
-858 cards (`ms-0031` to `ms-0888`) in 25 word decks: questions 14, pronouns 39, family 34, numbers 1-20 29, about me 16, everyday verbs 70, adverbs 84, quantities 29, describing 87, time 32, location 15, more verbs 36, work 35, numbers big 8, food 85, groceries 16, market 12, directions 8, transport 14, body 37, places 45, things 36, home 19, clothes 18, animals 40.
+786 cards (`ms-0031` to `ms-0816`, 72 ids dropped after the review) in 25 word decks: questions 14, pronouns 37, family 26, numbers 1-20 19, about me 16, everyday verbs 67, adverbs 82, quantities 29, describing 82, time 29, location 13, more verbs 28, work 34, numbers big 6, food 84, groceries 15, market 10, directions 7, transport 13, body 36, places 45, things 29, home 18, clothes 15, animals 32.
 
 Where the source ran out against the plan: numbers-big 8 of 14 (no category and few numerals; ratusan, ribuan, jutaan have no entry), directions 8 of 13, groceries 16 of 17. Several units run over their plan (everyday verbs, adverbs, describing, food) because the hand-named lists gave more usable words; the plan's 690 words are exceeded.
+
+The one Sonnet review found about 90 blocking defects (wrong-sense glosses, wrong pos, false register, plural and stem notes, inflected-form and synonym duplicates, rare and off-theme words); all were fixed on the branch: 72 cards dropped, glosses set to the everyday sense, the notes removed. CI green on the final head.
 
 ## 3. Final state
 
