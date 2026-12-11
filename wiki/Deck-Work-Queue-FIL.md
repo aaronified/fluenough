@@ -19,13 +19,14 @@ Decisions made by the builder:
 - **IPA:** the Standard Tagalog phonemic IPA the entry gives, slashes removed.
 - **Aspect and stem notes (owner: say when a word changes its stem):** verbs carry the complete, progressive and contemplative forms from the head line (kumain, kumakain, kakain) and Wiktionary's verb type; adjectives carry the plural and the root (maganda: plural magaganda, root ganda); an affix breakdown is given only where Wiktionary's etymology gives one.
 - **Examples:** none. The validator wants a `bases` entry for every word of an example; Tatoeba sentences come without them and composing lemma data is not allowed.
+- **Hyphenated words dropped:** the validator splits a word at the hyphen and wants each part as a card, so kamag-anak, mag-asawa, labing-isa, labing-apat, labing-anim, mag-aral, mag-isip, mag-alala, madaling-araw and kulay-abo were left out (labing-isa to labing-anim are the teens 11, 14 and 16; the other teens are single words).
 - **Not built:** examples, grammar units, sound and script decks (Baybayin is not in the language entry), units after the A1 mark (A2 and B1 are outside the owner ceiling).
 
 ## 2. Built
 
-716 cards (`fil-0032` to `fil-0747`) in 25 word decks: questions 18, pronouns 38, family 33, numbers 1-20 26, about me 9, everyday verbs 40, adverbs 49, quantities 17, describing 59, time 19, location 18, more verbs 37, work 22, numbers big 13, food 69, groceries 12, market 11, directions 12, transport 17, body 34, places 35, things 47, home 16, clothes 27, animals 38.
+705 cards (`fil-0032` to `fil-0736`) in 25 word decks: questions 18, pronouns 38, family 31, numbers 1-20 23, about me 9, everyday verbs 39, adverbs 49, quantities 17, describing 59, time 18, location 18, more verbs 36, work 22, numbers big 13, food 69, groceries 12, market 11, directions 12, transport 17, body 34, places 35, things 47, home 16, clothes 26, animals 38.
 
-Where the source ran out against the plan: pronouns and people words run over (38 of 36), the rest are at or under their plan; the plan's 690 words are exceeded (716 built).
+Where the source ran out against the plan: pronouns and people words run over (38 of 36), the rest are at or under their plan; the plan's 690 words are exceeded (705 built).
 
 ## 3. Final state
 
