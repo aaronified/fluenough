@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
+# Unit 1 is written: the phrasebook and the first words (10 words), and 24
+# word units that Wiktionary could fill (742 cards, A1 wave 1). Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -26,7 +27,7 @@ schema: 1
 kind: "path"
 id: "hbs-path"
 language: "hbs"
-description: "Serbo-Croatian: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Serbo-Croatian: the planned path to B1. Written so far: the phrasebook, the first words and 24 word units that Wiktionary could fill (Latin headwords, Ekavian, with Cyrillic)."
 genders: ["m", "f", "n"]
 alphabet: []
 units:
@@ -37,22 +38,26 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Serbo-Croatian showing sound differences" } }
-  - planned: { id: "hbs-questions", theme: "questions", words: 12 }
+  - decks: ["hbs-questions", "*"]
+    words: 13
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Serbo-Croatian on the theme yes, no and questions" } }
-  - planned: { id: "hbs-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["hbs-pronouns", "*"]
+    words: 46
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Serbo-Croatian on the theme pronouns and people words" } }
-  - planned: { id: "hbs-family", theme: "family", words: 27 }
+  - decks: ["hbs-family", "*"]
+    words: 27
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Serbo-Croatian on the theme family" } }
-  - planned: { id: "hbs-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["hbs-numbers-1-20", "*"]
+    words: 21
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme numbers 1 to 20" } }
     reading_passages:
@@ -67,27 +72,32 @@ units:
       - { id: "script-both-scripts-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing latin and cyrillic" } }
     reading_passages:
       - { id: "script-both-scripts-text", text: { "en": "A short written text in Serbo-Croatian showing latin and cyrillic" } }
-  - planned: { id: "hbs-about-me", theme: "about-me", words: 8 }
+  - decks: ["hbs-about-me", "*"]
+    words: 13
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Serbo-Croatian on the theme talking about yourself" } }
-  - planned: { id: "hbs-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["hbs-everyday-verbs", "*"]
+    words: 35
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Serbo-Croatian on the theme everyday verbs" } }
-  - planned: { id: "hbs-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["hbs-adverbs", "*"]
+    words: 46
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Serbo-Croatian on the theme adverbs" } }
-  - planned: { id: "hbs-quantities", theme: "quantities", words: 33 }
+  - decks: ["hbs-quantities", "*"]
+    words: 21
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Serbo-Croatian on the theme quantities" } }
-  - planned: { id: "hbs-describing", theme: "describing", words: 43 }
+  - decks: ["hbs-describing", "*"]
+    words: 66
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme describing things and feelings" } }
     reading_passages:
@@ -97,22 +107,26 @@ units:
       - { id: "grammar-gender-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing grammatical gender" } }
     reading_passages:
       - { id: "grammar-gender-text", text: { "en": "A short written text in Serbo-Croatian showing grammatical gender" } }
-  - planned: { id: "hbs-time", theme: "time", words: 19 }
+  - decks: ["hbs-time", "*"]
+    words: 33
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Serbo-Croatian on the theme time" } }
-  - planned: { id: "hbs-location", theme: "location", words: 15 }
+  - decks: ["hbs-location", "*"]
+    words: 27
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Serbo-Croatian on the theme location" } }
-  - planned: { id: "hbs-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["hbs-more-verbs", "*"]
+    words: 51
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Serbo-Croatian on the theme more verbs" } }
-  - planned: { id: "hbs-work", theme: "work", words: 21 }
+  - decks: ["hbs-work", "*"]
+    words: 35
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme work" } }
     reading_passages:
@@ -122,12 +136,14 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Serbo-Croatian showing present tense" } }
-  - planned: { id: "hbs-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["hbs-numbers-big", "*"]
+    words: 17
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Serbo-Croatian on the theme tens and big numbers" } }
-  - planned: { id: "hbs-food", theme: "food", words: 69 }
+  - decks: ["hbs-food", "*"]
+    words: 72
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme food" } }
     reading_passages:
@@ -137,7 +153,8 @@ units:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Serbo-Croatian on the theme groceries" } }
-  - planned: { id: "hbs-market", theme: "market", words: 8 }
+  - decks: ["hbs-market", "*"]
+    words: 14
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme market" } }
     reading_passages:
@@ -147,22 +164,26 @@ units:
       - { id: "grammar-cases-1-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing nominative, accusative, prepositional locative" } }
     reading_passages:
       - { id: "grammar-cases-1-text", text: { "en": "A short written text in Serbo-Croatian showing nominative, accusative, prepositional locative" } }
-  - planned: { id: "hbs-directions", theme: "directions", words: 13 }
+  - decks: ["hbs-directions", "*"]
+    words: 16
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Serbo-Croatian on the theme directions" } }
-  - planned: { id: "hbs-transport", theme: "transport", words: 9 }
+  - decks: ["hbs-transport", "*"]
+    words: 15
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Serbo-Croatian on the theme transport" } }
-  - planned: { id: "hbs-body", theme: "body", words: 30 }
+  - decks: ["hbs-body", "*"]
+    words: 29
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Serbo-Croatian on the theme body" } }
-  - planned: { id: "hbs-places", theme: "places", words: 46 }
+  - decks: ["hbs-places", "*"]
+    words: 32
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme places" } }
     reading_passages:
@@ -172,22 +193,26 @@ units:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Serbo-Croatian showing be verb" } }
-  - planned: { id: "hbs-things", theme: "things", words: 42 }
+  - decks: ["hbs-things", "*"]
+    words: 22
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Serbo-Croatian on the theme things" } }
-  - planned: { id: "hbs-home", theme: "home", words: 21 }
+  - decks: ["hbs-home", "*"]
+    words: 26
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Serbo-Croatian on the theme home" } }
-  - planned: { id: "hbs-clothes", theme: "clothes", words: 28 }
+  - decks: ["hbs-clothes", "*"]
+    words: 29
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Serbo-Croatian on the theme clothes" } }
-  - planned: { id: "hbs-animals", theme: "animals", words: 32 }
+  - decks: ["hbs-animals", "*"]
+    words: 36
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme animals" } }
     reading_passages:
