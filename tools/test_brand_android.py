@@ -143,6 +143,8 @@ class ApplyTest(unittest.TestCase):
                 "android.permission.INTERNET",
                 "android.permission.POST_NOTIFICATIONS",
                 "android.permission.RECEIVE_BOOT_COMPLETED",
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
             ],
         )
         actions = [e.get(NAME) for e in root.findall("queries/intent/action")]
@@ -539,6 +541,48 @@ class ApplyTest(unittest.TestCase):
         self.assertEqual(files[2].read_text(encoding="utf-8"), once[2])
         self.assertEqual(files[3].read_text(encoding="utf-8"), once[3])
 
+    def _downloads_go_on_in_a_foreground_service(self) -> None:
+        # Leaving the app must not cut a download off: a data-sync foreground
+        # service, its two permissions, its one registering line, in a new and
+        # an earlier activity; running again changes nothing.
+        brand_android.apply(self.root)
+        manifest = self.manifest.read_text(encoding="utf-8")
+        root = ET.fromstring(manifest)
+        permissions = {p.get(NAME) for p in root.iter("uses-permission")}
+        self.assertIn("android.permission.FOREGROUND_SERVICE", permissions)
+        self.assertIn("android.permission.FOREGROUND_SERVICE_DATA_SYNC", permissions)
+        services = [
+            s for s in root.iter("service") if s.get(NAME) == "app.fluenough.DownloadService"
+        ]
+        self.assertEqual(len(services), 1)
+        self.assertEqual(services[0].get(f"{ANDROID}foregroundServiceType"), "dataSync")
+        self.assertEqual(services[0].get(f"{ANDROID}exported"), "false")
+        k = self.kotlin()
+        register = (
+            "DownloadChannel.register(flutterEngine.dartExecutor.binaryMessenger, "
+            "applicationContext)"
+        )
+        self.assertEqual(k.count(register), 1)
+        self.assertLess(
+            k.index("super.configureFlutterEngine(flutterEngine)"), k.index(register)
+        )
+        service = (self.root / brand_android.DOWNLOAD_FILE).read_text(encoding="utf-8")
+        self.assertIn("class DownloadService : Service()", service)
+        self.assertIn("FOREGROUND_SERVICE_TYPE_DATA_SYNC", service)
+        self.assertIn('MethodChannel(messenger, "app.fluenough/downloads")', service)
+        self.assertIn('"start" ->', service)
+        self.assertIn('"stop" ->', service)
+        self.assertIn("START_NOT_STICKY", service)
+        self.assertIn("override fun onTaskRemoved", service)
+        self.activity.write_text(self.earlier_activity(), encoding="utf-8")
+        brand_android.apply(self.root)
+        brand_android.apply(self.root)
+        self.assertEqual(self.kotlin().count(register), 1)
+        again = self.kotlin()
+        brand_android.apply(self.root)
+        self.assertEqual(self.kotlin(), again)
+        self.assertEqual(self.manifest.read_text(encoding="utf-8").count("DownloadService"), 1)
+
     def _the_minimum_sdk_is_raised_only_when_below_what_onnx_runtime_needs(self) -> None:
         raised = brand_android.min_sdk
         flutter = "        minSdk = flutter.minSdkVersion\n"
@@ -631,6 +675,7 @@ class ApplyTest(unittest.TestCase):
             self._say_can_listen_and_keep_the_voice_through_the_audio_source_extra,
             self._the_installer_is_visible_and_not_gated_on_resolve_activity,
             self._the_on_device_listener_runtime_is_added_once,
+            self._downloads_go_on_in_a_foreground_service,
             self._the_minimum_sdk_is_raised_only_when_below_what_onnx_runtime_needs,
             self._an_activity_without_the_engine_hook_is_an_error,
         )

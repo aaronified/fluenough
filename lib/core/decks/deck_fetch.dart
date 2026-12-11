@@ -3,6 +3,9 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
+import '../network/download_hold.dart';
+import '../network/retry_policy.dart';
+
 /// Why a file could not be downloaded (ADR-0037).
 enum FetchFailure {
   /// GitHub could not be reached, or the connection broke part-way: no
@@ -87,12 +90,14 @@ class GitHubDeckFetcher implements DeckFetcher {
     Uri? base,
     this.timeout = const Duration(minutes: 2),
     this.maxBytes = 32 * 1024 * 1024,
-    this.retryDelays = const <Duration>[
-      Duration(seconds: 1),
-      Duration(seconds: 3),
-      Duration(seconds: 9),
-    ],
-  }) : base = base ?? defaultBase;
+    this.retryDelays = RetryPolicy.standardDelays,
+    this.hold,
+    Future<void> Function(Duration)? sleep,
+  }) : base = base ?? defaultBase,
+       _retry = RetryPolicy(
+         delays: retryDelays,
+         sleep: sleep ?? RetryPolicy.standard.sleep,
+       );
 
   /// The repository's `decks-live` branch, which the app downloads its decks
   /// from: the latest decks, not those of the app's release (ADR-0037). Before
@@ -117,9 +122,16 @@ class GitHubDeckFetcher implements DeckFetcher {
   final int maxBytes;
 
   /// The waits before each retry of a file that failed as
-  /// [FetchFailure.offline]: a dropped connection is tried again after each,
-  /// then reported. Empty for no retries.
+  /// [FetchFailure.offline] or with a server error: a dropped connection is
+  /// tried again after each, from the byte it reached where the server
+  /// allows it, then reported. Empty for no retries.
   final List<Duration> retryDelays;
+
+  /// Keeps the app running while a file downloads, so that leaving the app
+  /// does not cut it off. Null where nothing needs holding.
+  final DownloadHold? hold;
+
+  final RetryPolicy _retry;
 
   /// One client for every file, so that the connection to GitHub is kept
   /// alive between them. Made on the first download.
@@ -133,17 +145,31 @@ class GitHubDeckFetcher implements DeckFetcher {
   }
 
   @override
-  Future<Fetched> fetch(String path, {bool fresh = false}) async {
-    var fetched = await _fetchOnce(path, fresh);
-    for (final wait in retryDelays) {
-      // Only a dropped connection is worth another try: a 404, a rate
-      // limit or a file too large would answer the same.
-      if (fetched.failure != FetchFailure.offline) break;
-      await Future<void>.delayed(wait);
-      fetched = await _fetchOnce(path, fresh);
-    }
-    return fetched;
+  Future<Fetched> fetch(String path, {bool fresh = false}) {
+    final hold = this.hold;
+    return hold == null
+        ? _fetchRetrying(path, fresh)
+        : hold.during(() => _fetchRetrying(path, fresh));
   }
+
+  Future<Fetched> _fetchRetrying(String path, bool fresh) {
+    // The bytes that arrived before a connection dropped, kept across the
+    // tries so that the next asks only for the rest.
+    final got = BytesBuilder(copy: false);
+    // One address for every try, so that a cache buster is not new each time.
+    final uri = uriFor(path, fresh: fresh);
+    // Only a dropped connection or a server error is worth another try: a
+    // 404, a rate limit or a file too large would answer the same.
+    return _retry.run<Fetched>(
+      (_) => _fetchOnce(uri, got),
+      retryResult: (f) =>
+          f.failure == FetchFailure.offline || f.cause == _server,
+    );
+  }
+
+  /// The [Fetched.cause] of a server error, which is a
+  /// [FetchFailure.badReply] unless it passes on a retry.
+  static const String _server = 'ServerError';
 
   /// The address of [path]. [fresh] adds a query nothing has cached, so that
   /// `raw.githubusercontent.com` answers from the branch as it is now: its
@@ -161,13 +187,15 @@ class GitHubDeckFetcher implements DeckFetcher {
     },
   );
 
-  Future<Fetched> _fetchOnce(String path, bool fresh) async {
+  Future<Fetched> _fetchOnce(Uri uri, BytesBuilder got) async {
     final client = _client ??= HttpClient()..connectionTimeout = timeout;
+    final attempt = _Attempt();
     try {
-      return await _get(client, uriFor(path, fresh: fresh)).timeout(timeout);
+      return await _get(client, uri, got, attempt).timeout(timeout);
     } on _TooLarge {
       return const Fetched.failed(FetchFailure.badReply);
     } catch (e) {
+      attempt.over = true;
       // No network, no DNS, a refused connection, a failed TLS handshake,
       // the connection closing part-way, or the timeout: GitHub was not
       // reached, or not all the way.
@@ -178,18 +206,44 @@ class GitHubDeckFetcher implements DeckFetcher {
     }
   }
 
-  Future<Fetched> _get(HttpClient client, Uri uri) async {
+  Future<Fetched> _get(
+    HttpClient client,
+    Uri uri,
+    BytesBuilder bytes,
+    _Attempt attempt,
+  ) async {
     final request = await client.getUrl(uri);
     request.headers.set(HttpHeaders.userAgentHeader, userAgent);
+    var resumed = bytes.length;
+    if (resumed > 0) {
+      // Resuming: the offset counts the file's own bytes, not a gzipped
+      // copy of them.
+      request.headers.set(HttpHeaders.rangeHeader, 'bytes=$resumed-');
+      request.headers.set(HttpHeaders.acceptEncodingHeader, 'identity');
+    }
     final response = await request.close();
+    // A try that timed out is over: it must not touch the bytes a later one
+    // is building.
+    if (attempt.over) throw const _Superseded();
     final status = response.statusCode;
-    if (status != HttpStatus.ok) {
+    if (status == HttpStatus.ok) {
+      // The whole file, whether or not a Range was asked: start again.
+      bytes.clear();
+      resumed = 0;
+    } else if (status != HttpStatus.partialContent || resumed == 0) {
       // Drain, so the connection closes cleanly.
       await response.drain<void>().catchError((_) {});
+      if (status == HttpStatus.requestedRangeNotSatisfiable) {
+        bytes.clear();
+        return const Fetched.failed(FetchFailure.offline, cause: 'BadRange');
+      }
+      if (RetryPolicy.isTransientStatus(status)) {
+        return const Fetched.failed(FetchFailure.badReply, cause: _server);
+      }
       return Fetched.failed(failureFor(status));
     }
-    final bytes = BytesBuilder(copy: false);
     await for (final chunk in response) {
+      if (attempt.over) throw const _Superseded();
       bytes.add(chunk);
       if (bytes.length > maxBytes) throw const _TooLarge();
     }
@@ -201,7 +255,7 @@ class GitHubDeckFetcher implements DeckFetcher {
     if (response.compressionState ==
             HttpClientResponseCompressionState.notCompressed &&
         expected >= 0 &&
-        bytes.length != expected) {
+        bytes.length - resumed != expected) {
       return const Fetched.failed(FetchFailure.offline, cause: 'ShortBody');
     }
     return Fetched(bytes.takeBytes());
@@ -215,6 +269,16 @@ class GitHubDeckFetcher implements DeckFetcher {
     HttpStatus.forbidden => FetchFailure.rateLimited,
     _ => FetchFailure.badReply,
   };
+}
+
+/// One try at a file, marked over once it failed or timed out, so that its
+/// stream, which may still be running, stops writing into the shared bytes.
+class _Attempt {
+  bool over = false;
+}
+
+class _Superseded implements Exception {
+  const _Superseded();
 }
 
 class _TooLarge implements Exception {

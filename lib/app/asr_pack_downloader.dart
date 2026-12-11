@@ -5,6 +5,8 @@ import 'dart:io';
 import 'package:crypto/crypto.dart';
 import 'package:http/http.dart' as http;
 
+import '../core/network/download_hold.dart';
+import '../core/network/retry_policy.dart';
 import '../core/speech/asr/asr_manifest.dart';
 import '../core/speech/asr/asr_pack_installer.dart';
 import 'file_asr_pack_store.dart';
@@ -26,6 +28,8 @@ class AsrPackDownloader implements AsrPackInstaller {
     http.Client? client,
     this.stallTimeout = const Duration(seconds: 30),
     this.progressStep = 256 * 1024,
+    this.retry = RetryPolicy.standard,
+    this.hold,
   }) : _client = client ?? http.Client();
 
   final Uri manifestUrl;
@@ -42,6 +46,14 @@ class AsrPackDownloader implements AsrPackInstaller {
 
   /// Bytes between progress announcements.
   final int progressStep;
+
+  /// How a dropped connection is retried: the file goes on from the bytes
+  /// already on disk.
+  final RetryPolicy retry;
+
+  /// Keeps the app running while a pack downloads, so that leaving the app
+  /// does not cut it off.
+  final DownloadHold? hold;
 
   final http.Client _client;
   final Map<String, AsrInstallState> _states = <String, AsrInstallState>{};
@@ -89,7 +101,17 @@ class AsrPackDownloader implements AsrPackInstaller {
   Future<AsrManifest> _loadManifest() async {
     final kept = _manifest;
     if (kept != null) return kept;
-    final response = await _client.get(manifestUrl).timeout(stallTimeout);
+    final response = await retry.run<http.Response>((_) async {
+      final r = await _client.get(manifestUrl).timeout(stallTimeout);
+      if (RetryPolicy.isTransientStatus(r.statusCode)) {
+        throw HttpStatusException(
+          r.statusCode,
+          'manifest answered ${r.statusCode}',
+          uri: manifestUrl,
+        );
+      }
+      return r;
+    });
     if (response.statusCode != 200) {
       throw HttpException(
         'manifest answered ${response.statusCode}',
@@ -138,7 +160,12 @@ class AsrPackDownloader implements AsrPackInstaller {
   }
 
   @override
-  Future<void> install(String code) async {
+  Future<void> install(String code) {
+    final hold = this.hold;
+    return hold == null ? _install(code) : hold.during(() => _install(code));
+  }
+
+  Future<void> _install(String code) async {
     if (!_running.add(code)) return;
     _cancelled.remove(code);
     try {
@@ -240,7 +267,14 @@ class AsrPackDownloader implements AsrPackInstaller {
       have = 0;
     }
     if (have < spec.bytes) {
-      have = await _download(code, spec, part, have, onBytes);
+      // A dropped connection goes on from what is on disk, as a part left
+      // by an earlier try does.
+      have = await retry.run<int>((attempt) async {
+        final onDisk = attempt == 0
+            ? have
+            : (await part.exists() ? await part.length() : 0);
+        return _download(code, spec, part, onDisk, onBytes);
+      });
     }
     if (have != spec.bytes || await _sha256Of(part) != spec.sha256) {
       // Never resume a part that failed its check.
@@ -271,7 +305,8 @@ class AsrPackDownloader implements AsrPackInstaller {
       have = 0;
     } else if (response.statusCode != 206) {
       await response.stream.drain<void>();
-      throw HttpException(
+      throw HttpStatusException(
+        response.statusCode,
         '${spec.name} answered ${response.statusCode}',
         uri: Uri.parse(spec.url),
       );

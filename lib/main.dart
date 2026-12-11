@@ -15,6 +15,7 @@ import 'app/backup_store.dart';
 import 'app/catalog_set.dart';
 import 'app/deck_catalog.dart';
 import 'app/blob_dictionary_store.dart';
+import 'app/channel_download_hold.dart';
 import 'app/deck_downloads.dart';
 import 'app/dictionary_decode.dart';
 import 'app/dictionary_service.dart';
@@ -46,6 +47,7 @@ import 'core/review/review_problems.dart';
 import 'core/decks/deck_fetch.dart';
 import 'core/decks/deck_link.dart';
 import 'core/dictionary/dictionary_packs.dart';
+import 'core/network/download_hold.dart';
 import 'core/network/network_probe.dart';
 import 'core/sound/system_sound_check.dart';
 import 'core/speech/asr/on_device_speech_engine.dart';
@@ -110,8 +112,16 @@ Future<void> main() async {
     parseOffUi: true,
     onFallback: log.warning,
   );
+  // Keeps the app running while a download goes on, so that leaving the app
+  // does not cut it off (Android: a foreground service).
+  final DownloadHold? downloadHold = Platform.isAndroid
+      ? DownloadHold(ChannelBackgroundWork(), log: log.warning)
+      : null;
   final deckDownloads = DeckDownloads(
-    fetcher: GitHubDeckFetcher(userAgent: 'fluenough/${AppInfo.version}'),
+    fetcher: GitHubDeckFetcher(
+      userAgent: 'fluenough/${AppInfo.version}',
+      hold: downloadHold,
+    ),
     files: downloaded,
     clock: DateTime.now,
     log: log,
@@ -139,7 +149,10 @@ Future<void> main() async {
   // are checked on an isolate, as the decks' are.
   final dictionaries = DictionaryService(
     packs: DictionaryPacks(
-      fetcher: GitHubDeckFetcher(userAgent: 'fluenough/${AppInfo.version}'),
+      fetcher: GitHubDeckFetcher(
+        userAgent: 'fluenough/${AppInfo.version}',
+        hold: downloadHold,
+      ),
       store: BlobDictionaryStore(
         FileBlobStore(Directory('${files.path}/dictionaries')),
       ),
@@ -190,6 +203,7 @@ Future<void> main() async {
     store: FileAsrPackStore(Directory('${files.path}/asr'), log: log.warning),
     log: log.warning,
     supported: const <String>{'te'},
+    hold: downloadHold,
   );
   // The SHA-256 of each file the downloads hold, from their manifest, so
   // that no file is hashed to be checked against a snapshot.

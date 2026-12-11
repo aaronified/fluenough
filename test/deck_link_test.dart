@@ -4,6 +4,7 @@
 import 'dart:async';
 
 import 'package:fluenough/core/decks/deck_link.dart';
+import 'package:fluenough/core/network/retry_policy.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -34,6 +35,7 @@ HttpDeckLinkFetcher _fetcher(
   Duration timeout = const Duration(seconds: 5),
   int maxBytes = 1024,
   int maxRedirects = 5,
+  RetryPolicy retry = RetryPolicy.none,
 }) {
   final client = MockClient.streaming((request, body) {
     asked.add(request.url);
@@ -44,6 +46,7 @@ HttpDeckLinkFetcher _fetcher(
     timeout: timeout,
     maxBytes: maxBytes,
     maxRedirects: maxRedirects,
+    retry: retry,
   );
 }
 
@@ -248,6 +251,57 @@ void main() {
       final got = await fetcher.fetch(Uri.parse('https://a.org/d.yaml'));
       expect(got.failure, LinkFailure.offline);
       expect(got.cause, 'TimeoutException');
+    });
+
+    test('a dropped connection is tried again, four attempts in all', () async {
+      final asked = <Uri>[];
+      final waits = <Duration>[];
+      final fetcher = _fetcher(
+        asked,
+        (request) async => asked.length < 3
+            ? throw http.ClientException('reset')
+            : _reply(200, 'kind: path\n'.codeUnits),
+        retry: RetryPolicy(sleep: (d) async => waits.add(d)),
+      );
+      final got = await fetcher.fetch(Uri.parse('https://a.org/d.yaml'));
+      expect(got.failure, isNull);
+      expect(asked.length, 3);
+      expect(waits, const <Duration>[
+        Duration(seconds: 1),
+        Duration(seconds: 2),
+      ]);
+
+      asked.clear();
+      final down = _fetcher(
+        asked,
+        (request) async => throw http.ClientException('down'),
+        retry: RetryPolicy(sleep: (_) async {}),
+      );
+      final failed = await down.fetch(Uri.parse('https://a.org/d.yaml'));
+      expect(failed.failure, LinkFailure.offline);
+      expect(asked.length, 4);
+    });
+
+    test('a server error is tried again, a 404 is not', () async {
+      final asked = <Uri>[];
+      final broken = _fetcher(
+        asked,
+        (request) async => _reply(503, const <int>[]),
+        retry: RetryPolicy(sleep: (_) async {}),
+      );
+      final got = await broken.fetch(Uri.parse('https://a.org/d.yaml'));
+      expect(got.failure, LinkFailure.badReply);
+      expect(asked.length, 4);
+
+      asked.clear();
+      final gone = _fetcher(
+        asked,
+        (request) async => _reply(404, const <int>[]),
+        retry: RetryPolicy(sleep: (_) async {}),
+      );
+      final missing = await gone.fetch(Uri.parse('https://a.org/d.yaml'));
+      expect(missing.failure, LinkFailure.notFound);
+      expect(asked.length, 1);
     });
   });
 }

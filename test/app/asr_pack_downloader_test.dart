@@ -10,6 +10,7 @@ import 'package:crypto/crypto.dart';
 import 'package:fluenough/app/asr_pack_downloader.dart';
 import 'package:fluenough/app/file_asr_pack_locator.dart';
 import 'package:fluenough/app/file_asr_pack_store.dart';
+import 'package:fluenough/core/network/retry_policy.dart';
 import 'package:fluenough/core/speech/asr/asr_manifest.dart';
 import 'package:fluenough/core/speech/asr/asr_pack_installer.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -31,6 +32,10 @@ class _Server {
   final Map<String, List<int>> served = <String, List<int>>{};
   final List<String?> ranges = <String?>[];
   bool ignoreRange = false;
+
+  /// A file whose first answer is cut after a few bytes: the connection
+  /// drops. Cleared once it has.
+  String? dropOnce;
   bool missingManifest = false;
 
   /// When set, a file's body stops after this many bytes and waits for the
@@ -89,6 +94,18 @@ class _Server {
         res.statusCode = 206;
       }
       final body = data.sublist(from);
+      if (name == dropOnce) {
+        dropOnce = null;
+        final socket = await res.detachSocket(writeHeaders: false);
+        socket.write(
+          'HTTP/1.1 200 OK\r\ncontent-length: ${body.length}\r\n\r\n',
+        );
+        socket.add(body.sublist(0, 100));
+        await socket.flush();
+        await Future<void>.delayed(const Duration(milliseconds: 30));
+        socket.destroy();
+        return;
+      }
       res.contentLength = body.length;
       if (name == slowFile) {
         final cut = body.length ~/ 2;
@@ -125,6 +142,7 @@ void main() {
         supported: supported,
         stallTimeout: const Duration(seconds: 5),
         progressStep: 1,
+        retry: RetryPolicy(sleep: (_) async {}),
       );
 
   setUp(() async {
@@ -230,6 +248,20 @@ void main() {
     server.served['encoder.int8.onnx'] = _bytes(4000, 1);
     await downloader.install('te');
     expect(downloader.stateOf('te').failure, AsrInstallFailure.checksum);
+  });
+
+  test('a dropped connection goes on from the bytes on disk, by Range, '
+      'and the pack installs', () async {
+    server.dropOnce = 'encoder.int8.onnx';
+    await downloader.install('te');
+    expect(downloader.stateOf('te').phase, AsrInstallPhase.installed);
+    final asked = server.ranges.whereType<String>().toList();
+    expect(asked, isNotEmpty);
+    final from = int.parse(
+      asked.single.substring('bytes='.length).split('-').first,
+    );
+    expect(from, greaterThan(0));
+    expect(from, lessThanOrEqualTo(100));
   });
 
   test('a part is resumed with a Range request', () async {
