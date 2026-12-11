@@ -9755,8 +9755,8 @@
       "script": "devanagari",
       "script_decks": false,
       "natives": [{"code": "en", "name": "English"}],
-      "size": 96810,
-      "path": ["kfy-phrasebook", "kfy-first-words"],
+      "size": 103680,
+      "path": ["kfy-phrasebook", "kfy-first-words", "kfy-everyday-verbs", "kfy-food", "kfy-things"],
       "units": [
         {"decks": ["kfy-phrasebook", "kfy-first-words"], "has": {"en": 39}, "words": 39},
         {"decks": [], "grammar": ["sound-differences"], "planned": true},
@@ -9768,7 +9768,7 @@
         {"decks": [], "grammar": ["conjunct-letters"], "planned": true},
         {"decks": [], "grammar": ["accent-marks"], "planned": true},
         {"decks": [], "planned": true, "words": 8},
-        {"decks": [], "planned": true, "words": 36},
+        {"decks": ["kfy-everyday-verbs"], "has": {"en": 2}, "words": 2},
         {"decks": [], "planned": true, "words": 54},
         {"decks": [], "planned": true, "words": 33},
         {"decks": [], "grammar": ["be-verb"], "planned": true},
@@ -9779,7 +9779,7 @@
         {"decks": [], "planned": true, "words": 35},
         {"decks": [], "planned": true, "words": 21},
         {"decks": [], "planned": true, "words": 14},
-        {"decks": [], "planned": true, "words": 69},
+        {"decks": ["kfy-food"], "has": {"en": 4}, "words": 4},
         {"decks": [], "grammar": ["gender-agreement"], "planned": true},
         {"decks": [], "planned": true, "words": 17},
         {"decks": [], "planned": true, "words": 8},
@@ -9788,7 +9788,7 @@
         {"decks": [], "planned": true, "words": 9},
         {"decks": [], "planned": true, "words": 30},
         {"decks": [], "planned": true, "words": 46},
-        {"decks": [], "planned": true, "words": 42},
+        {"decks": ["kfy-things"], "has": {"en": 3}, "words": 3},
         {"decks": [], "grammar": ["imperative"], "planned": true},
         {"decks": [], "planned": true, "words": 21},
         {"decks": [], "planned": true, "words": 28},
@@ -9848,11 +9848,17 @@
         {"decks": []}
       ],
       "files": [
+        {"content_sha256": "51228e91080339004f2ea0f8cb8b8abcc30f0118c9fddf84f1f1026e0d68b4a6", "deck": "kfy-everyday-verbs", "kind": "vocab", "part": "core", "path": "decks/kfy/kfy-everyday-verbs.yaml", "schema": 1, "sha256": "51228e91080339004f2ea0f8cb8b8abcc30f0118c9fddf84f1f1026e0d68b4a6", "size": 659},
         {"content_sha256": "1b655059511ec6d7b48068bcf6d665e865ffe410fe5da7f95ee2a886309e03a0", "deck": "kfy-first-words", "kind": "vocab", "part": "core", "path": "decks/kfy/kfy-first-words.yaml", "schema": 1, "sha256": "1b655059511ec6d7b48068bcf6d665e865ffe410fe5da7f95ee2a886309e03a0", "size": 36214},
-        {"content_sha256": "4cb4b320a09ff4683e913cb41de981cc465b788df12f9f2b198f558dee24feef", "kind": "path", "path": "decks/kfy/kfy-path.yaml", "schema": 1, "sha256": "4cb4b320a09ff4683e913cb41de981cc465b788df12f9f2b198f558dee24feef", "size": 30423},
+        {"content_sha256": "5080cc6b4166823d1c8e010b7cea4f3a2961f7e0d18caa65669143db229b22c3", "deck": "kfy-food", "kind": "vocab", "part": "core", "path": "decks/kfy/kfy-food.yaml", "schema": 1, "sha256": "5080cc6b4166823d1c8e010b7cea4f3a2961f7e0d18caa65669143db229b22c3", "size": 1038},
+        {"content_sha256": "59ce00060bd7393a5e094f92550835d54dea33593ac5710813074ac352a07112", "kind": "path", "path": "decks/kfy/kfy-path.yaml", "schema": 1, "sha256": "59ce00060bd7393a5e094f92550835d54dea33593ac5710813074ac352a07112", "size": 30517},
         {"content_sha256": "dfa1e722b4b79b0f4da62a0b2eeb13a91aed2461931ff148922320c2916d0bed", "deck": "kfy-phrasebook", "kind": "vocab", "part": "core", "path": "decks/kfy/kfy-phrasebook.yaml", "schema": 1, "sha256": "dfa1e722b4b79b0f4da62a0b2eeb13a91aed2461931ff148922320c2916d0bed", "size": 6288},
+        {"content_sha256": "c146cb6b9bd588bb458c7717092b4a4b8031f67987c3c45015cfbe5c4536f56f", "deck": "kfy-things", "kind": "vocab", "part": "core", "path": "decks/kfy/kfy-things.yaml", "schema": 1, "sha256": "c146cb6b9bd588bb458c7717092b4a4b8031f67987c3c45015cfbe5c4536f56f", "size": 783},
+        {"content_sha256": "4a683e21ecd8371d43a5f52348ed01b951436c20a2af7a38cb486431ca56e8d3", "deck": "kfy-everyday-verbs", "kind": "layer", "native": "en", "path": "decks/kfy/en/kfy-en-everyday-verbs.yaml", "schema": 1, "sha256": "4a683e21ecd8371d43a5f52348ed01b951436c20a2af7a38cb486431ca56e8d3", "size": 1110},
         {"content_sha256": "a265f9014972d7bbfc54e7c888a04014e8f825a5cae7bf89b227c7479fdc229c", "deck": "kfy-first-words", "kind": "layer", "native": "en", "path": "decks/kfy/en/kfy-en-first-words.yaml", "schema": 1, "sha256": "a265f9014972d7bbfc54e7c888a04014e8f825a5cae7bf89b227c7479fdc229c", "size": 21370},
-        {"content_sha256": "c538f58838292703294054bc6bafe019cb8fbc00fadec0efd4257e4399eb60ce", "deck": "kfy-phrasebook", "kind": "layer", "native": "en", "path": "decks/kfy/en/kfy-en-phrasebook.yaml", "schema": 1, "sha256": "c538f58838292703294054bc6bafe019cb8fbc00fadec0efd4257e4399eb60ce", "size": 2515}
+        {"content_sha256": "f4aa06348ee726bf567cb79e199658a0785473f18bfd216400e407617a1cfaa7", "deck": "kfy-food", "kind": "layer", "native": "en", "path": "decks/kfy/en/kfy-en-food.yaml", "schema": 1, "sha256": "f4aa06348ee726bf567cb79e199658a0785473f18bfd216400e407617a1cfaa7", "size": 1786},
+        {"content_sha256": "c538f58838292703294054bc6bafe019cb8fbc00fadec0efd4257e4399eb60ce", "deck": "kfy-phrasebook", "kind": "layer", "native": "en", "path": "decks/kfy/en/kfy-en-phrasebook.yaml", "schema": 1, "sha256": "c538f58838292703294054bc6bafe019cb8fbc00fadec0efd4257e4399eb60ce", "size": 2515},
+        {"content_sha256": "8e4756078d1052c7db04ef791341eb8d98e090c785e2ccf39054b1682f665bb4", "deck": "kfy-things", "kind": "layer", "native": "en", "path": "decks/kfy/en/kfy-en-things.yaml", "schema": 1, "sha256": "8e4756078d1052c7db04ef791341eb8d98e090c785e2ccf39054b1682f665bb4", "size": 1400}
       ],
       "fonts": [
         {"family": "Noto Sans Devanagari", "path": "decks/fonts/devanagari/NotoSansDevanagari.ttf", "script": "devanagari", "sha256": "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e", "size": 641944},
