@@ -4,7 +4,7 @@ Facets a deck builder doubts, for a Vietnamese reviewer. See [README](README.md)
 
 | card id | unit | question for the reviewer | raised by | date |
 |---|---|---|---|---|
-| course-wide | all new units (vi-0032 to vi-1164) | meaning: every gloss is Wiktionary's own wording of one sense of the word (parenthetical notes removed, long glosses cut at a comma or a semicolon, or a phrase copied whole from the sense the unit needs); not checked by a Vietnamese speaker; confirm each is the everyday meaning | Sonnet builder (vi A1 wave 1) | 2026-12-11 |
+| course-wide | all new units (vi-0032 to vi-1139) | meaning: every gloss is Wiktionary's own wording of one sense of the word (parenthetical notes removed, long glosses cut at a comma or a semicolon, or a phrase copied whole from the sense the unit needs); not checked by a Vietnamese speaker; confirm each is the everyday meaning | Sonnet builder (vi A1 wave 1) | 2026-12-11 |
 | course-wide | all new units | selection: words are lemmas named by hand per unit and kept only if Wiktionary has an entry with a usable sense and the word occurs at least once in Tatoeba `vie` sentences (a frequency check, not a graded A1 list); confirm each is A1 level and say what is missing | Sonnet builder (vi A1 wave 1) | 2026-12-11 |
 | course-wide | all new units | IPA: only the Hà Nội pronunciation the Wiktionary entry gives (tones as tone letters, brackets removed); a word whose entry has none has none; Huế and Saigon readings are not shown; confirm the transcriptions | Sonnet builder (vi A1 wave 1) | 2026-12-11 |
 | course-wide | all new units | classifiers: nouns carry the classifiers Wiktionary's head template lists; confirm they are right and that the wording helps | Sonnet builder (vi A1 wave 1) | 2026-12-11 |
