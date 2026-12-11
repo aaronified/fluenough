@@ -3,7 +3,6 @@
 // four times at most with 1, 2 and 4 seconds between, and never retries a
 // 404.
 
-import 'dart:async';
 import 'dart:io';
 
 import 'package:fluenough/core/decks/deck_fetch.dart';

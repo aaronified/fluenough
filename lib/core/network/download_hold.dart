@@ -16,12 +16,12 @@ class DownloadHold {
   DownloadHold(
     this._work, {
     this.linger = const Duration(seconds: 20),
-    void Function(String message)? log,
-  }) : _log = log;
+    this.log,
+  });
 
   final BackgroundWork _work;
   final Duration linger;
-  final void Function(String message)? _log;
+  final void Function(String message)? log;
 
   int _active = 0;
   bool _held = false;
@@ -58,7 +58,7 @@ class DownloadHold {
     try {
       await call();
     } catch (e) {
-      _log?.call('DownloadHold: $what failed: $e');
+      log?.call('DownloadHold: $what failed: $e');
     }
   }
 }

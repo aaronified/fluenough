@@ -143,6 +143,8 @@ class ApplyTest(unittest.TestCase):
                 "android.permission.INTERNET",
                 "android.permission.POST_NOTIFICATIONS",
                 "android.permission.RECEIVE_BOOT_COMPLETED",
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
             ],
         )
         actions = [e.get(NAME) for e in root.findall("queries/intent/action")]
