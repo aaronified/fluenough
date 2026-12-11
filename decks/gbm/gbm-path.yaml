@@ -11,8 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words. Eleven small word units
-# that Wiktionary's Garhwali entries could fill are written too (45 cards). Every
+# Unit 1 is written: the phrasebook and the first words. Ten small word units
+# that Wiktionary's Garhwali entries could fill are written too (42 cards). Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -27,7 +27,7 @@ schema: 1
 kind: "path"
 id: "gbm-path"
 language: "gbm"
-description: "Garhwali: the planned path to B1. Written so far: the phrasebook, the first words and eleven small word units from Wiktionary's Garhwali entries."
+description: "Garhwali: the planned path to B1. Written so far: the phrasebook, the first words and ten small word units from Wiktionary's Garhwali entries."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -38,8 +38,7 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Garhwali showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Garhwali showing sound differences" } }
-  - decks: ["gbm-questions", "*"]
-    words: 3
+  - planned: { id: "gbm-questions", theme: "questions", words: 12 }
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Garhwali on the theme yes, no and questions" } }
     reading_passages:
