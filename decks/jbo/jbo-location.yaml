@@ -15,8 +15,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "vi ma", bases: [{ word: "vi", ref: "jbo-0192" }, { word: "ma", ref: "jbo-0031" }], source: "Tatoeba sentence #1098480 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098480)" }
-      - { target: "vi djacu", bases: [{ word: "vi", ref: "jbo-0192" }, { word: "djacu", ref: "jbo-0005" }], source: "Tatoeba sentence #674521 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/674521)" }
+      - { target: "vi ma", bases: [{ word: "vi", base: "vi" }, { word: "ma", ref: "jbo-0031" }], source: "Tatoeba sentence #1098480 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098480)" }
+      - { target: "vi djacu", bases: [{ word: "vi", base: "vi" }, { word: "djacu", ref: "jbo-0005" }], source: "Tatoeba sentence #674521 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/674521)" }
   - id: "jbo-0193"
     target: "va"
     pos: "particle"
@@ -24,8 +24,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "va lenku", bases: [{ word: "va", ref: "jbo-0193" }, { word: "lenku", ref: "jbo-0420" }], source: "Tatoeba sentence #1963380 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1963380)" }
-      - { target: "ma va zvati", bases: [{ word: "ma", ref: "jbo-0031" }, { word: "va", ref: "jbo-0193" }, { word: "zvati", ref: "jbo-0071" }], source: "Tatoeba sentence #1510435 by zalaim, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1510435)" }
+      - { target: "va lenku", bases: [{ word: "va", base: "va" }, { word: "lenku", ref: "jbo-0420" }], source: "Tatoeba sentence #1963380 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1963380)" }
+      - { target: "ma va zvati", bases: [{ word: "ma", ref: "jbo-0031" }, { word: "va", base: "va" }, { word: "zvati", ref: "jbo-0071" }], source: "Tatoeba sentence #1510435 by zalaim, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1510435)" }
   - id: "jbo-0194"
     target: "ni'a"
     pos: "particle"
@@ -33,8 +33,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: ".e'o ko ni'a tcidu", bases: [{ word: ".e'o", ref: "jbo-0015" }, { word: "ko", ref: "jbo-0040" }, { word: "ni'a", ref: "jbo-0194" }, { word: "tcidu", ref: "jbo-0501" }], source: "Tatoeba sentence #1857317 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1857317)" }
-      - { target: "mi vo'a mipri ni'a lo jubme", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "vo'a", base: "vo'a" }, { word: "mipri", ref: "jbo-0225" }, { word: "ni'a", ref: "jbo-0194" }, { word: "lo", ref: "jbo-0695" }, { word: "jubme", ref: "jbo-0348" }], source: "Tatoeba sentence #663935 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/663935)" }
+      - { target: "mi vo'a mipri ni'a lo jubme", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "vo'a", base: "vo'a" }, { word: "mipri", ref: "jbo-0225" }, { word: "ni'a", base: "ni'a" }, { word: "lo", ref: "jbo-0695" }, { word: "jubme", ref: "jbo-0348" }], source: "Tatoeba sentence #663935 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/663935)" }
   - id: "jbo-0195"
     target: "fa'a"
     pos: "particle"
@@ -48,5 +47,5 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "vu mi plipe", bases: [{ word: "vu", ref: "jbo-0196" }, { word: "mi", ref: "jbo-0003" }, { word: "plipe", ref: "jbo-0248" }], source: "Tatoeba sentence #1098501 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098501)" }
-      - { target: "vu bu'u do mi sipna", bases: [{ word: "vu", ref: "jbo-0196" }, { word: "bu'u", base: "bu'u" }, { word: "do", ref: "jbo-0004" }, { word: "mi", ref: "jbo-0003" }, { word: "sipna", ref: "jbo-0126" }], source: "Tatoeba sentence #1098504 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098504)" }
+      - { target: "vu mi plipe", bases: [{ word: "vu", base: "vu" }, { word: "mi", ref: "jbo-0003" }, { word: "plipe", ref: "jbo-0248" }], source: "Tatoeba sentence #1098501 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098501)" }
+      - { target: "vu bu'u do mi sipna", bases: [{ word: "vu", base: "vu" }, { word: "bu'u", base: "bu'u" }, { word: "do", ref: "jbo-0004" }, { word: "mi", ref: "jbo-0003" }, { word: "sipna", ref: "jbo-0126" }], source: "Tatoeba sentence #1098504 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098504)" }

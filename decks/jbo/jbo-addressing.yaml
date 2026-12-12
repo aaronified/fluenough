@@ -16,8 +16,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "mi'e mi", bases: [{ word: "mi'e", ref: "jbo-0036" }, { word: "mi", ref: "jbo-0003" }], source: "Tatoeba sentence #667109 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/667109)" }
-      - { target: "mi'e ma", bases: [{ word: "mi'e", ref: "jbo-0036" }, { word: "ma", ref: "jbo-0031" }], source: "Tatoeba sentence #862295 by User4473, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/862295)" }
+      - { target: "mi'e mi", bases: [{ word: "mi'e", base: "mi'e" }, { word: "mi", ref: "jbo-0003" }], source: "Tatoeba sentence #667109 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/667109)" }
+      - { target: "mi'e ma", bases: [{ word: "mi'e", base: "mi'e" }, { word: "ma", ref: "jbo-0031" }], source: "Tatoeba sentence #862295 by User4473, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/862295)" }
   - id: "jbo-0037"
     target: "pe'u"
     ipa: "ˈpe.hu"
@@ -26,8 +26,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "janta pe'u", bases: [{ word: "janta", base: "janta" }, { word: "pe'u", ref: "jbo-0037" }], source: "Tatoeba sentence #2611027 by temlat, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2611027)" }
-      - { target: "pe'u do sanga", bases: [{ word: "pe'u", ref: "jbo-0037" }, { word: "do", ref: "jbo-0004" }, { word: "sanga", ref: "jbo-0271" }], source: "Tatoeba sentence #1119383 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1119383)" }
+      - { target: "janta pe'u", bases: [{ word: "janta", base: "janta" }, { word: "pe'u", base: "pe'u" }], source: "Tatoeba sentence #2611027 by temlat, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2611027)" }
+      - { target: "pe'u do sanga", bases: [{ word: "pe'u", base: "pe'u" }, { word: "do", ref: "jbo-0004" }, { word: "sanga", ref: "jbo-0271" }], source: "Tatoeba sentence #1119383 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1119383)" }
   - id: "jbo-0038"
     target: "ju'i"
     pos: "particle"
@@ -35,8 +35,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "ju'i nai", bases: [{ word: "ju'i", ref: "jbo-0038" }, { word: "nai", ref: "jbo-0002" }], source: "Tatoeba sentence #13156998 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13156998)" }
-      - { target: "ju'i cu'i sonci", bases: [{ word: "ju'i", ref: "jbo-0038" }, { word: "cu'i", base: "cu'i" }, { word: "sonci", ref: "jbo-0690" }], source: "Tatoeba sentence #2098909 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2098909)" }
+      - { target: "ju'i nai", bases: [{ word: "ju'i", base: "ju'i" }, { word: "nai", ref: "jbo-0002" }], source: "Tatoeba sentence #13156998 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13156998)" }
+      - { target: "ju'i cu'i sonci", bases: [{ word: "ju'i", base: "ju'i" }, { word: "cu'i", base: "cu'i" }, { word: "sonci", ref: "jbo-0690" }], source: "Tatoeba sentence #2098909 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2098909)" }
   - id: "jbo-0039"
     target: "fi'i"
     ipa: "ˈfi.hi"
@@ -45,4 +45,4 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "zdani mi'a vau fi'i", bases: [{ word: "zdani", ref: "jbo-0009" }, { word: "mi'a", ref: "jbo-0044" }, { word: "vau", base: "vau" }, { word: "fi'i", ref: "jbo-0039" }], source: "Tatoeba sentence #1948209 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1948209)" }
+      - { target: "zdani mi'a vau fi'i", bases: [{ word: "zdani", ref: "jbo-0009" }, { word: "mi'a", ref: "jbo-0044" }, { word: "vau", base: "vau" }, { word: "fi'i", base: "fi'i" }], source: "Tatoeba sentence #1948209 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1948209)" }

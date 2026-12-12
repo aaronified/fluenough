@@ -17,12 +17,10 @@ cards:
       "ti gerku":
         native: "This is a dog."
         bases:
-          "ti": "this, these"
           "gerku": "dog/canine"
       "mi gerku":
         native: "I'm a dog."
         bases:
-          "mi": "I; me (the speaker)"
           "gerku": "dog/canine"
   "jbo-0405":
     native: "cat/feline"
@@ -33,12 +31,10 @@ cards:
       "xekri mlatu":
         native: "It's a black cat."
         bases:
-          "xekri": "black"
           "mlatu": "cat/feline"
       "mi mlatu":
         native: "I'm a cat."
         bases:
-          "mi": "I; me (the speaker)"
           "mlatu": "cat/feline"
   "jbo-0406":
     native: "fish"
@@ -49,13 +45,10 @@ cards:
       "mi finpe":
         native: "I'm a fish."
         bases:
-          "mi": "I; me (the speaker)"
           "finpe": "fish"
       "ti mo finpe":
         native: "What kind of fish is this?"
         bases:
-          "ti": "this, these"
-          "mo": "used as the selbri, the word indicates asking for the selbri."
           "finpe": "fish"
   "jbo-0407":
     native: "bird"
@@ -66,14 +59,11 @@ cards:
       "ti cipni":
         native: "These are birds."
         bases:
-          "ti": "this, these"
           "cipni": "bird"
       "ti cipni ma":
         native: "What kind of bird is this?"
         bases:
-          "ti": "this, these"
           "cipni": "bird"
-          "ma": "used as a sumti, the word indicates asking for that sumti"
   "jbo-0408":
     native: "horse"
     wiktionary: true
@@ -83,13 +73,10 @@ cards:
       "ti xirma":
         native: "This is a horse."
         bases:
-          "ti": "this, these"
           "xirma": "horse"
       "ti melbi xirma":
         native: "These are beautiful horses."
         bases:
-          "ti": "this, these"
-          "melbi": "beautiful"
           "xirma": "horse"
   "jbo-0409":
     native: "animal"
@@ -97,19 +84,14 @@ cards:
     notes:
       "n1": "Places (Wiktionary): x1 is an animal/creature of species x2; x1 is biologically animate. Sourced: Wiktionary Lojban entry \"danlu\" (Appendix:Lojban/danlu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
     examples:
-      ".u'e melbi danlu":
-        native: "What a lovely creature!"
-        bases:
-          ".u'e": "expresses wonder or amazement on the part of the speaker"
-          "melbi": "beautiful"
-          "danlu": "animal"
       "le danlu cu barda":
         native: "The animal is big."
         bases:
-          "le": "the one(s) described as (returns a definite instance of the following sumti)"
           "danlu": "animal"
-          "cu": "indicates that the next word or phrase functions as a predicate"
-          "barda": "big (x1 is big)"
+      "ra nelci lo danlu":
+        native: "He likes animals."
+        bases:
+          "danlu": "animal"
   "jbo-0410":
     native: "bovine"
     wiktionary: true
@@ -119,19 +101,11 @@ cards:
       "ro ra bakni cu plana":
         native: "Their cattle are all fat."
         bases:
-          "ro": "all"
-          "ra": "repeats the second-to-last completed sumti"
           "bakni": "bovine"
-          "cu": "indicates that the next word or phrase functions as a predicate"
-          "plana": "plump, fat, obese"
       "lo bakni cu citka lo srasu":
         native: "Cows eat grass."
         bases:
-          "lo": "a, some"
           "bakni": "bovine"
-          "cu": "indicates that the next word or phrase functions as a predicate"
-          "citka": "to eat"
-          "srasu": "grass"
   "jbo-0411":
     native: "lion, lioness"
     wiktionary: true
@@ -141,15 +115,10 @@ cards:
       "ti cinfo":
         native: "This is a lion."
         bases:
-          "ti": "this, these"
           "cinfo": "lion, lioness"
       "mi tavla fi lo cinfo":
         native: "I talked about lions."
         bases:
-          "mi": "I; me (the speaker)"
-          "tavla": "to talk/speak about subject"
-          "fi": "indicates that the following word or phrase is the x3 sumti"
-          "lo": "a, some"
           "cinfo": "lion, lioness"
   "jbo-0412":
     native: "bear/ursine"
@@ -160,20 +129,12 @@ cards:
       "le cribe cu batci vo'a":
         native: "The bear bites itself."
         bases:
-          "le": "the one(s) described as (returns a definite instance of the following sumti)"
           "cribe": "bear/ursine"
-          "cu": "indicates that the next word or phrase functions as a predicate"
-          "batci": "bite/pinch"
           "vo'a": "repeats the x1 sumti of the main bridi of the current sentence."
       "lo cribe pu finti le lisri":
         native: "A bear wrote the story."
         bases:
-          "lo": "a, some"
           "cribe": "bear/ursine"
-          "pu": "before"
-          "finti": "invent/create"
-          "le": "the one(s) described as (returns a definite instance of the following sumti)"
-          "lisri": "a story"
   "jbo-0413":
     native: "elephant"
     wiktionary: true
@@ -183,13 +144,8 @@ cards:
       "lo xanto cu se ke clani nazbi":
         native: "An elephant has a long nose."
         bases:
-          "lo": "a, some"
           "xanto": "elephant"
-          "cu": "indicates that the next word or phrase functions as a predicate"
-          "se": "exchanges the x1 and x2 sumti of the following brivla"
           "ke": "start grouping in a tanru (compound word)"
-          "clani": "long"
-          "nazbi": "nose"
   "jbo-0414":
     native: "rabbit"
     wiktionary: true
@@ -199,17 +155,10 @@ cards:
       "ta pu palci ractu":
         native: "That was an evil bunny."
         bases:
-          "ta": "that there"
-          "pu": "before"
-          "palci": "evil"
           "ractu": "rabbit"
       "ko pu catra lo ractu":
         native: "Kill the bunnies first."
         bases:
-          "ko": "you (imperative: the one told to do it)"
-          "pu": "before"
-          "catra": "kills, murders"
-          "lo": "a, some"
           "ractu": "rabbit"
   "jbo-0415":
     native: "monkey"
@@ -220,15 +169,11 @@ cards:
       "rectu lo smani":
         native: "It's monkey meat."
         bases:
-          "rectu": "meat"
-          "lo": "a, some"
           "smani": "monkey"
       "ti smani ma":
         native: "What kind of monkeys are those?"
         bases:
-          "ti": "this, these"
           "smani": "monkey"
-          "ma": "used as a sumti, the word indicates asking for that sumti"
   "jbo-0416":
     native: "deer"
     wiktionary: true
@@ -239,11 +184,9 @@ cards:
         native: "What species of elk is it?"
         bases:
           "mirli": "deer"
-          "ma": "used as a sumti, the word indicates asking for that sumti"
       "xu mirli":
         native: "Is it an elk?"
         bases:
-          "xu": "indicates a yes-no question"
           "mirli": "deer"
   "jbo-0417":
     native: "tiger, leopard, jaguar"
@@ -254,11 +197,7 @@ cards:
       "lo tirxu cu prami lo djacu":
         native: "Tigers love water."
         bases:
-          "lo": "a, some"
           "tirxu": "tiger, leopard, jaguar"
-          "cu": "indicates that the next word or phrase functions as a predicate"
-          "prami": "love, have strong affectionate devotion"
-          "djacu": "water (x1 is water)"
   "jbo-0418":
     native: "donkey"
     wiktionary: true
@@ -268,8 +207,4 @@ cards:
       "lo xirma cu drata lo xasli":
         native: "Horses and donkeys are different."
         bases:
-          "lo": "a, some"
-          "xirma": "horse"
-          "cu": "indicates that the next word or phrase functions as a predicate"
-          "drata": "other"
           "xasli": "donkey"
