@@ -1,0 +1,19 @@
+# Review queue: Proto-Indo-European (ine)
+
+Facets a deck builder doubts, for an Indo-Europeanist reviewer. See [README](README.md). Rows are removed when a reviewer settles the card.
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| course-wide | all new units (ine-0031 onwards) | meaning: every gloss is a sense Wiktionary gives for the reconstruction, shortened by hand to the everyday sense and not checked by an Indo-Europeanist; confirm each, and say which glosses are too narrow or too wide | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | reconstruction: every form is Wiktionary's own reconstruction, with its asterisk, laryngeal subscripts and accent as Wiktionary writes them; Wiktionary's notation differs from Fortson's in places (the path plan names Fortson as the reference); confirm which cards a handbook would write differently | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | certainty: Wiktionary marks no reconstruction as doubtful here; confirm which forms exist only in one or two branches and so do not belong at A1 | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | reading: the reading is the reconstruction itself (as in the first-words deck); no IPA is given, because the sounds of the laryngeals and the aspirates are hypotheses and no engine exists for `ine` | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | reflexes: no daughter-language forms are given on the cards; the dictionary pack carries none and none were composed; a reviewer may supply sourced cognates | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | selection: words were named by hand per planned A1 unit from Wiktionary's Reconstruction namespace and kept only as a lemma with a usable everyday sense; roots (hyphenated entries), forms-of and entries written with parentheses were left out; confirm each is A1 level and say what is missing | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | font: the notation uses subscript three (h₃), an acute on r, l and m with a ring below for the syllabic resonants (ŕ̥ ĺ̥ ḿ̥); not checked against the app's font on a device | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | example: none; a reconstructed sentence is not attested and the validator wants a base word for every word of an example, so none was composed | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | scripts: PIE has no script; the notation unit of the path (asterisk, laryngeals, dorsals) is not built in this wave | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| unit-level | ine-everyday-verbs | forms: a verb card is the Wiktionary lemma, a third person singular of the present stem (imperfective) or the aorist (perfective) or perfect (stative), not the root; the English gloss drops Wiktionary's aspect wording (to be carrying becomes to carry); confirm | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| unit-level | ine-numbers-1-20 | meaning: ordinals (first, third to eighth) and the adverbs twice and three times sit here as in other courses; confirm *sḗm and *h₁óynos as the two words for one (only *h₁óynos is built) | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| unit-level | ine-gods | meaning: only eight words are sourceable; *dʰéh₁s is glossed deity; confirm *soytós as magic and *némos as worship, sacrifice | Sonnet builder (ine A1 wave 1) | 2026-12-12 |
+| unit-level | ine-family | meaning: *pótis and *pótnih₂ are husband and wife as well as master and mistress; the in-law terms are glossed by the relation Wiktionary names; confirm *swēḱurós against *dayh₂wḗr | Sonnet builder (ine A1 wave 1) | 2026-12-12 |

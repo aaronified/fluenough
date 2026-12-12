@@ -6,8 +6,10 @@
 # This is also Proto-Indo-European's plan to its last level
 # (docs/DECK-FORMAT.md, "The B1 plan"): every unit to the last milestone,
 # with its size in words, its grammar topics, the three milestones, and each
-# unit's listening and reading passages. No deck is written yet, so every
-# unit is planned: the course teaches each as "Coming" until its deck is
+# unit's listening and reading passages. Unit 1 is written (the first
+# thirty words), and so are 13 A1 word units taken from Wiktionary's
+# Reconstruction namespace (278 words, nothing composed); every other unit
+# is planned, so the course teaches each as "Coming" until its deck is
 # written.
 #
 # The code. ISO 639-3 has no code for Proto-Indo-European: it leaves out
@@ -187,7 +189,8 @@ units:
   # 3. Family: *ph₂tḗr, *méh₂tēr, *bʰréh₂tēr, *swésōr, *suHnús, *dʰugh₂tḗr,
   # *népōts, *h₂éwh₂os, *snusós, *ǵénh₁os. Brother: भाई (bhāī), ভাই (bhāi),
   # frère, Bruder.
-  - planned: { id: "ine-family", theme: "family", words: 35 }
+  - decks: ["ine-family", "*"]
+    words: 18
     listening_passages:
       - { id: "kin-terms-heard", text: { "en": "The kin terms read aloud, each after its Sanskrit, Greek and Latin cognates" } }
     reading_passages:
@@ -195,7 +198,8 @@ units:
   # 4. The body: *ḱérd (heart), *h₃ókʷs (eye), *h₃dónts (tooth), *pṓds
   # (foot), *ǵénu (knee), *dn̥ǵʰwéh₂s (tongue), *h₁ésh₂r̥ (blood). Tooth:
   # दाँत (dā̃t), দাঁত (dā̃t), diente, dent, Zahn, δόντι (dónti).
-  - planned: { id: "ine-body", theme: "body", words: 35 }
+  - decks: ["ine-body", "*"]
+    words: 30
     listening_passages:
       - { id: "tooth-and-foot", text: { "en": "Tooth and foot heard in six living languages and then reconstructed, a lesson in the lengthened grade" } }
     reading_passages:
@@ -204,7 +208,8 @@ units:
   # *septḿ̥, *h₁oḱtṓw, *h₁néwn̥, *déḱm̥t, *wídḱm̥ti (twenty). The teens are
   # not securely reconstructed, so the unit is smaller than its theme.
   # Seven: सात (sāt), সাত (sāt), siete, sept, sieben, επτά (eptá).
-  - planned: { id: "ine-numbers-1-20", theme: "numbers-1-20", words: 15 }
+  - decks: ["ine-numbers-1-20", "*"]
+    words: 15
     listening_passages:
       - { id: "counting-to-ten", text: { "en": "Counting from one to ten in a reconstructed pronunciation, each number after its Hindi and Spanish descendant" } }
     reading_passages:
@@ -212,7 +217,8 @@ units:
   # 6. Animals: *h₂ówis (sheep), *h₁éḱwos (horse), *gʷṓws (cow), *ḱwṓ
   # (dog), *wĺ̥kʷos (wolf), *h₂ŕ̥tḱos (bear), *súHs (pig), *mūs (mouse).
   # Cow: गाय (gāy), Kuh, βους (vous).
-  - planned: { id: "ine-animals", theme: "animals", words: 35 }
+  - decks: ["ine-animals", "*"]
+    words: 29
     listening_passages:
       - { id: "flock-and-herd", text: { "en": "Animals named in short sentences composed for the course: the sheep, the horse, the cow, the dog (a modern composition)" } }
     reading_passages:
@@ -237,7 +243,8 @@ units:
   # 9 to 15. The core: about 200 common words, the securest first.
   # Pronouns: *h₁eǵ (I), *tuH (you), *wéy (we), *yūs (you all), *só, *séh₂,
   # *tód (that), *kʷís, *kʷíd (who, what). Who: Spanish quién, French qui.
-  - planned: { id: "ine-pronouns", theme: "pronouns", words: 15 }
+  - decks: ["ine-pronouns", "*"]
+    words: 11
     listening_passages:
       - { id: "i-and-you", text: { "en": "I and you in short sentences composed for the course, each after its Sanskrit and Latin cognate (a modern composition)" } }
     reading_passages:
@@ -246,7 +253,8 @@ units:
   # *bʰer- (carry), *h₁ed- (eat), *peh₃- (drink), *steh₂- (stand), *sed-
   # (sit), *deh₃- (give), *dʰeh₁- (put), *ǵneh₃- (know), *weyd- (see).
   # Know: जानना (jānnā), জানা (jānā), conocer, connaître, kennen.
-  - planned: { id: "ine-everyday-verbs", theme: "everyday-verbs", words: 40 }
+  - decks: ["ine-everyday-verbs", "*"]
+    words: 38
     listening_passages:
       - { id: "roots-in-use", text: { "en": "Everyday roots heard in third-person forms in short sentences composed for the course: he carries, she gives, they eat (a modern composition)" } }
     reading_passages:
@@ -254,7 +262,8 @@ units:
   # Describing: *néwos (new), *h₁rudʰrós (red), *meǵh₂- (great), *h₁su-
   # (good), *sénos (old), *h₂yuh₁n̥ḱós (young), *swéh₂dus (sweet), *gʷréh₂us
   # (heavy). New: नया (nayā), nuevo, neuf, neu, νέος (néos).
-  - planned: { id: "ine-describing", theme: "describing", words: 35 }
+  - decks: ["ine-describing", "*"]
+    words: 35
     listening_passages:
       - { id: "new-and-old", text: { "en": "Describing words heard in short phrases composed for the course: a new house, an old man, a sweet honey (a modern composition)" } }
     reading_passages:
@@ -263,21 +272,24 @@ units:
   # *h₂stḗr (star), *nébʰos (cloud), *wódr̥ (water), *h₁ógʷnis (fire),
   # *dʰéǵʰōm (earth), *snóygʷʰos (snow), *h₂éwsōs (dawn). Water: Greek
   # νερό (neró) is not its descendant, but ύδωρ (ýdor) is.
-  - planned: { id: "ine-nature", theme: "nature", words: 40 }
+  - decks: ["ine-nature", "*"]
+    words: 29
     listening_passages:
       - { id: "sky-and-earth", text: { "en": "Sky, earth, sun and moon heard in short sentences composed for the course (a modern composition)" } }
     reading_passages:
       - { id: "dawn-goddess", text: { "en": "Dawn as word and goddess: Vedic Uṣás, Greek Ēṓs, Latin Aurōra, and the reconstruction *h₂éwsōs" } }
   # Time: *nókʷts (night), *h₁yeh₁r (year), *wétos (year), *nu (now),
   # *h₂eyw- (life, age). Night: noche, nuit, Nacht, νύχτα (nýchta).
-  - planned: { id: "ine-time", theme: "time", words: 20 }
+  - decks: ["ine-time", "*"]
+    words: 11
     listening_passages:
       - { id: "day-and-night", text: { "en": "Day and night, now and then, heard in short sentences composed for the course (a modern composition)" } }
     reading_passages:
       - { id: "night-cognates", text: { "en": "Night in Sanskrit nákt-, Greek núx, Latin nox, Gothic nahts and Hittite nekuz, and the reconstruction *nókʷts" } }
   # Things: *wĺ̥h₂neh₂ (wool), *néh₂us (ship), *dóru (tree, wood), *h₂éyos
   # (copper, ore; again in metals), *h₂éḱmō (stone).
-  - planned: { id: "ine-things", theme: "things", words: 30 }
+  - decks: ["ine-things", "*"]
+    words: 25
     listening_passages:
       - { id: "wool-and-wood", text: { "en": "Things named in short sentences composed for the course: wool, wood, a ship, copper (a modern composition)" } }
     reading_passages:
@@ -334,21 +346,24 @@ units:
   # 23 to 26. The other A1 themes, each its words, then its sentences.
   # Gods: *déywos (god: देव (dev), দেব (deb), Spanish dios, French dieu),
   # *dyḗws ph₂tḗr, *h₂éwsōs, *h₁yaǵ- (worship).
-  - planned: { id: "ine-gods", theme: "gods", words: 25 }
+  - decks: ["ine-gods", "*"]
+    words: 8
     listening_passages:
       - { id: "father-sky", text: { "en": "Father sky in four traditions, Dyaúṣ pitā́, Zeû páter, Iuppiter and the reconstruction *dyḗws ph₂tḗr" } }
     reading_passages:
       - { id: "god-cognates", text: { "en": "The cognates of *déywos: Sanskrit devá-, Latin deus, Lithuanian diẽvas, Old Norse tívar, and the Hindi and Spanish words for god" } }
   # Home: *dṓm (house), *dʰwór (door), *wíḱs (settlement), *pótis (master),
   # *h₂éǵros (field). Door: द्वार (dvār), Tür, θύρα (thýra).
-  - planned: { id: "ine-home", theme: "home", words: 30 }
+  - decks: ["ine-home", "*"]
+    words: 11
     listening_passages:
       - { id: "the-house", text: { "en": "House, door and hearth in short sentences composed for the course (a modern composition)" } }
     reading_passages:
       - { id: "master-of-the-house", text: { "en": "The master of the house: Sanskrit dámpati-, Greek despótēs, and the reconstruction *dems pótis" } }
   # Food: *médʰu (mead, honey: मधु (madhu), মধু (madhu), Met), *mélit
   # (honey), *mélǵ- (milk), *séh₂ls (salt), *ǵr̥h₂nóm (grain), *h₁ed- (eat).
-  - planned: { id: "ine-food", theme: "food", words: 30 }
+  - decks: ["ine-food", "*"]
+    words: 18
     listening_passages:
       - { id: "milk-and-honey", text: { "en": "Milk, honey, salt and grain in short sentences composed for the course (a modern composition)" } }
     reading_passages:
