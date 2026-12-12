@@ -62,7 +62,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Latin (`la`) | Latin | 1250.2 MB | latin | merged 2026-12-05/06 (live on decks-live) | 32,929 entries (the 37,735-entry build was held for drop_gloss_patterns, tool PR 1: 11.5% junk entries); used for the Latin A1 thin wave 1 (2026-12-12, decks-live #2036, [Deck-Work-Queue-LA](Deck-Work-Queue-LA.md)): the pack has no IPA or head lines, so the full kaikki dump supplied the Classical IPA, principal parts, genitives and genders |
 | Old English (`ang`) | Old English | 140.6 MB | latin | merged 2026-12-05/06 (live on decks-live) | 13,626 entries |
 | Middle English (`enm`) | Middle English | 72.2 MB | latin | merged 2026-12-05/06 (live on decks-live) | 8,695 entries |
-| Classical Greek (`grc`) | Ancient Greek | 409.1 MB | greek | merged 2026-12-05/06 (live on decks-live) | 16,616 entries; qgh/qgk not cut |
+| Classical Greek (`grc`) | Ancient Greek | 409.1 MB | greek | merged 2026-12-05/06 (live on decks-live) | 16,616 entries; qgh/qgk not cut; used for the Classical Greek A1 thin wave 1 (2026-12-12, decks-live #2042, [Deck-Work-Queue-GRC](Deck-Work-Queue-GRC.md)): the pack has no IPA or head lines, so the full kaikki dump supplied the Classical Attic IPA, romanisation, genitives, genders and verb forms |
 | Archaic Greek (`qgh`) | Ancient Greek | 409.1 MB | greek | skipped: slice of grc | ~660 entries; grc covers them |
 | Koine Greek (`qgk`) | Ancient Greek | 409.1 MB | greek | skipped: slice of grc | ~504 entries; grc covers them |
 | Pali (`pli`) | Pali | 36.8 MB | devanagari | skipped: owner decision (headword script) | Devanagari gives 96 entries (59 junk); Latin would give 2,744 |

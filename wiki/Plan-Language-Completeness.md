@@ -231,7 +231,7 @@ Owner (2026-11-13): "Deck work issues to be updated with the full deck format as
 | Latin | la | #1207 | third list and others (first words only) | no ranked priority | A1 thin wave 1 (2026-12-12, a language session; decks-live #2036, [Deck-Work-Queue-LA](Deck-Work-Queue-LA.md)): 704 Wiktionary word cards in 22 units (la-0031 to la-0734), Classical Latin IPA, macron readings, principal parts and genitive notes, no examples; ancient language, A1 plus scripts only; path of 60 units |
 | Old English | ang | #1208 | third list and others (first words only) | no ranked priority | path of 59 units, 1 built; 3 core files |
 | Middle English | enm | #1209 | third list and others (first words only) | no ranked priority | path of 57 units, 1 built; 3 core files |
-| Classical Greek | grc | #1210 | third list and others (first words only) | no ranked priority | path of 63 units, 1 built; 3 core files |
+| Classical Greek | grc | #1210 | third list and others (first words only) | no ranked priority | A1 thin wave 1 (2026-12-12, a language session; decks-live #2042, [Deck-Work-Queue-GRC](Deck-Work-Queue-GRC.md)): 789 Wiktionary word cards in 22 units (grc-0026 to grc-0814), Classical Attic IPA, romanisation readings, genitive and gender head lines, verb forms, no examples; ancient language, A1 plus scripts only; path of 63 units |
 | Archaic Greek | qgh | #1211 | third list and others (first words only) | no ranked priority | path of 60 units, 1 built; 3 core files |
 | Koine Greek | qgk | #1212 | third list and others (first words only) | no ranked priority | path of 64 units, 1 built; 3 core files |
 | Pali | pli | #1213 | third list and others (first words only) | no ranked priority | path of 61 units, 1 built; 3 core files |
