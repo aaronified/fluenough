@@ -1,0 +1,18 @@
+# Review queue: Sumerian (sux)
+
+Facets a deck builder doubts, for an Assyriologist reviewer. See [README](README.md). Rows are removed when a reviewer settles the card.
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| course-wide | all new units (sux-0035 to sux-0298) | meaning: every gloss is a sense Wiktionary gives for the entry, taken from its Sumerian entry through the kaikki.org dump; none was checked by an Assyriologist; confirm each is the everyday sense | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | selection: words were named per planned A1 unit from everyday concepts and matched to Wiktionary's Sumerian entries; entries tagged as alternative forms, rare forms or "a kind of" were left out; not a graded A1 list, and Sumerian is a reading course (royal inscriptions), so say which words a reader of dedications meets first | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | transliteration: the reading is the transliteration Wiktionary gives (first value where it lists several, g̃ written ĝ, determinatives kept as small raised ᵈ and ᵏⁱ); one sign writes many words, so several cards share a sign and differ in reading; confirm the readings chosen | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | pronunciation: the IPA is Wiktionary's phonemic transcription of the entry (its `ts` field), with š as ʃ, ĝ as ŋ, ḫ as x and y as j; a word with none on Wiktionary has none here (99 of 264 cards); some transcriptions carry a final consonant Wiktionary writes for a name or an auslaut (inanak, urnammak, zig); confirm | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | example: none; the validator wants a base word for every word of an example and composing sentences is not allowed, so none was composed; the formulae of royal dedications are not in Wiktionary as phrases | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| course-wide | scripts | scripts: no sign deck was built; Wiktionary's cuneiform sign entries are Translingual and not in the Sumerian dump, so no sign values or sign shapes were sourceable here; the Noto Sans Cuneiform font is bundled and draws the targets | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| course-wide | pronouns | the possessive suffix zu (your) and me (our) share a sign and reading with the verbs zu (to know) and me (to be), and bi (its) with bi (this); only the verbs and "this" were carded; confirm whether the suffixes should be taught as separate cards | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| course-wide | time | the year word mu shares its sign and reading with the first-words card mu (name); no second card was made; confirm whether "year" should be a separate card | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| sux-0099 | sux-everyday-verbs | meaning: du₁₁ is glossed "to do; to say, speak" following Wiktionary's order (do, use; act; speak, say); confirm the speech sense is the common one for a reader of inscriptions | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| sux-0208 | sux-things | meaning: Wiktionary's first sense of alan is "figure, form, image"; the taught gloss is "statue", its next sense; confirm it is the common meaning | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| sux-0262 | sux-building | meaning: sur₃ is glossed "foundation pit; ditch"; Wiktionary's first sense is "ditch, canal" and the foundation pit follows; confirm it belongs under building | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
+| sux-0269 | sux-offerings | meaning: lal₃ is glossed "honey, syrup"; Wiktionary's first sense is "syrup"; confirm | Sonnet builder (sux A1 wave 1) | 2026-12-12 |
