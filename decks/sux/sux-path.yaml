@@ -5,7 +5,10 @@
 # This is also Sumerian's plan to its last level (docs/DECK-FORMAT.md, "The
 # B1 plan"): every unit to the last milestone, with its size in words, its
 # grammar topics, the three milestones, and each unit's listening and
-# reading passages. No Sumerian deck is written yet, so every unit is
+# reading passages. The first words and the A1 word units up to the A1
+# mark (gods, kingship, family, numbers, verbs, describing words, places,
+# things, time, body, pronouns, building, offerings, names) are written,
+# from Wiktionary; the transliteration, sign and grammar units are still
 # planned: the course teaches each as "Coming" until its deck is written.
 #
 # A reading course, not a speaking one (#583). Sumerian has had no speakers
@@ -139,27 +142,31 @@ units:
       - { id: "one-line-three-ways", text: { "en": "One line of an inscription in transliteration, in normalised transcription and in translation, side by side (ORACC)" } }
   # 3. The gods: an, ᵈen-lil₂, ᵈinana, ᵈnanna, ᵈutu, ᵈen-ki, ᵈnin-ĝir₂-su;
   # dingir, god; their epithets.
-  - planned: { id: "sux-gods", theme: "gods", words: 40 }
+  - decks: ["sux-gods", "*"]
+    words: 18
     listening_passages:
       - { id: "divine-names", text: { "en": "The gods named in the openings of royal dedications, each with its epithet (ORACC)" } }
     reading_passages:
       - { id: "god-list-excerpt", text: { "en": "Ten lines of a god list, each god's name with the determinative ᵈ (ORACC)" } }
   # 4. Kingship: lugal, ensi₂, nam-lugal, kalam, ki-en-gi (Sumer), ki-uri
   # (Akkad), sipa (shepherd), the royal titles.
-  - planned: { id: "sux-kingship", theme: "kingship", words: 40 }
+  - decks: ["sux-kingship", "*"]
+    words: 23
     listening_passages:
       - { id: "royal-titles", text: { "en": "Šulgi's titles read aloud: mighty man, king of Ur, king of Sumer and Akkad (ORACC)" } }
     reading_passages:
       - { id: "royal-seal", text: { "en": "A seal inscription naming a king and the servant who owned the seal (ORACC)" } }
   # 5. Family: dumu, ama, a-a, šeš, nin₉, dam, dumu-munus.
-  - planned: { id: "sux-family", theme: "family", words: 30 }
+  - decks: ["sux-family", "*"]
+    words: 16
     listening_passages:
       - { id: "son-of", text: { "en": "Who is whose son: the genealogies in the royal titles of Lagash's rulers (ORACC)" } }
     reading_passages:
       - { id: "personal-names", text: { "en": "Personal names that are sentences, from Ur III tablets: the god is my father, the son of the king (ORACC)" } }
   # 6. Numbers 1 to 20: aš/diš, min, eš₅, limmu, ia₂, aš₃, imin, ussu,
   # ilimmu, u; the wedges for units and tens, counting by sixty.
-  - planned: { id: "sux-numbers-1-20", theme: "numbers-1-20", words: 20 }
+  - decks: ["sux-numbers-1-20", "*"]
+    words: 6
     listening_passages:
       - { id: "counting-sheep", text: { "en": "Sheep and goats counted aloud from a delivery tablet (ORACC)" } }
     reading_passages:
@@ -183,37 +190,44 @@ units:
   # judgement (the ePSD2's corpus counts may order it again).
   # Everyday verbs: du₃ (build), dug₄/e (say), ĝen (go), šum₂ (give), gub
   # (stand), tuš (sit), ak (do), ĝar (place), de₆ (bring), gu₇ (eat).
-  - planned: { id: "sux-everyday-verbs", theme: "everyday-verbs", words: 40 }
+  - decks: ["sux-everyday-verbs", "*"]
+    words: 42
     listening_passages:
       - { id: "what-the-king-did", text: { "en": "The verbs of royal deeds, read from inscriptions: he built, he dug, he brought, he set up (ORACC)" } }
     reading_passages:
       - { id: "building-lines", text: { "en": "Lines from Ur III inscriptions, each telling one thing the king did (ORACC)" } }
-  - planned: { id: "sux-describing", theme: "describing", words: 30 }
+  - decks: ["sux-describing", "*"]
+    words: 25
     listening_passages:
       - { id: "mighty-and-holy", text: { "en": "Epithets heard: gal (great), kalag (mighty), kug (holy), maḫ (lofty), dug₃ (good) (ORACC)" } }
     reading_passages:
       - { id: "epithet-chains", text: { "en": "The chains of epithets before a god's or a king's name in dedications (ORACC)" } }
-  - planned: { id: "sux-places", theme: "places", words: 35 }
+  - decks: ["sux-places", "*"]
+    words: 24
     listening_passages:
       - { id: "cities-of-sumer", text: { "en": "The cities a king ruled, read aloud: Ur, Uruk, Nippur, Eridu, Lagash (ORACC)" } }
     reading_passages:
       - { id: "temple-and-city", text: { "en": "Lines naming a temple and its city, uru, e₂-gal, kalam, kur (ORACC)" } }
-  - planned: { id: "sux-things", theme: "things", words: 35 }
+  - decks: ["sux-things", "*"]
+    words: 24
     listening_passages:
       - { id: "precious-materials", text: { "en": "The materials of dedicated objects: silver, gold, copper, stone, cedar (ORACC)" } }
     reading_passages:
       - { id: "votive-bowl", text: { "en": "The inscription on a stone bowl dedicated to a goddess (ORACC)" } }
-  - planned: { id: "sux-time", theme: "time", words: 25 }
+  - decks: ["sux-time", "*"]
+    words: 8
     listening_passages:
       - { id: "day-month-year", text: { "en": "Dates heard at the end of tablets: u₄ (day), iti (month), mu (year) (ORACC)" } }
     reading_passages:
       - { id: "dated-tablet", text: { "en": "The date lines of three Ur III tablets: month, day and year name (ORACC)" } }
-  - planned: { id: "sux-body", theme: "body", words: 30 }
+  - decks: ["sux-body", "*"]
+    words: 26
     listening_passages:
       - { id: "body-in-epithets", text: { "en": "Body words in royal phrases: chosen by the god's heart, looked on by the god's eye (ORACC)" } }
     reading_passages:
       - { id: "faithful-shepherd", text: { "en": "A king's epithets that use the body: šu (hand), igi (eye), ša₃ (heart), saĝ (head) (ORACC)" } }
-  - planned: { id: "sux-pronouns", theme: "pronouns", words: 10 }
+  - decks: ["sux-pronouns", "*"]
+    words: 7
     listening_passages:
       - { id: "i-am-the-king", text: { "en": "A king speaks of himself, ĝe₂₆-e (I), in lines of a royal hymn (ETCSL)" } }
     reading_passages:
@@ -258,19 +272,22 @@ units:
     reading_passages:
       - { id: "verb-slots", text: { "en": "The finite verbs of five dedications, each split into its prefix, infix, stem and suffix (ORACC)" } }
   # 23 to 25. The other A1 themes, each its words, then its sentences.
-  - planned: { id: "sux-building", theme: "building", words: 35 }
+  - decks: ["sux-building", "*"]
+    words: 10
     listening_passages:
       - { id: "temple-building", text: { "en": "A king's account of building: the brick, the foundation, the temple raised high (ORACC)" } }
     reading_passages:
       - { id: "foundation-cone", text: { "en": "A complete clay foundation cone of Lagash: whose temple, built by whom (ORACC)" } }
-  - planned: { id: "sux-offerings", theme: "offerings", words: 35 }
+  - decks: ["sux-offerings", "*"]
+    words: 15
     listening_passages:
       - { id: "dedicated-mace", text: { "en": "The dedication on a stone mace head, read aloud (ORACC)" } }
     reading_passages:
       - { id: "dedicated-objects", text: { "en": "Inscriptions on dedicated objects: a bowl, a statue, a mace, a bead (ORACC)" } }
   # The cities and kings the inscriptions name: urim₅ᵏⁱ, unug ᵏⁱ, nibru ᵏⁱ,
   # lagaš ᵏⁱ, ur-ᵈnamma, ᵈšul-gi, gu₃-de₂-a.
-  - planned: { id: "sux-names", theme: "names", words: 30 }
+  - decks: ["sux-names", "*"]
+    words: 20
     listening_passages:
       - { id: "whole-dedication", text: { "en": "A whole Ur III dedication read aloud, from the god's name to the verb (ORACC)" } }
     reading_passages:
