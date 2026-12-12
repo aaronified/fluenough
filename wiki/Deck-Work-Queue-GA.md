@@ -1,0 +1,36 @@
+# Deck work queue: Irish A1 plan
+
+Status (2026-12-12): owner order: Irish (`ga`, tracker #373) to A1 wave 1, thin, everything from Wiktionary, nothing composed ("Thin is fine. Just complete all to the best of your ability (and without any made up content, as everything shall be from wiktionary)."). Shape follows [Deck-Work-Queue-EU](Deck-Work-Queue-EU.md) and [Deck-Work-Queue-CA](Deck-Work-Queue-CA.md): one deck PR to decks-live, no engine. Deck PR: #2038 (`decks/ga-a1-wave1` to `decks-live`).
+
+## 1. Audit and decisions
+
+| What | State |
+|---|---|
+| Language entry | `assets/languages.yaml`: `ga`, Latin script, `tts` ga-IE. No change |
+| Before | decks-live: `ga-phrasebook` (20 cards), `ga-first-words` (10 cards), English layers, `ga-path.yaml` of 85 units with unit 1 built |
+| Source | The kaikki.org Wiktionary dump of Irish, fetched 2026-12-12 (33,909 headwords); read for lemma entries, senses, head templates, genitive and plural forms, mutation tables and IPA |
+| Engine | None for Irish in `tools/`; no `phonetic` written |
+
+Decisions made by the builder:
+
+- **Which words:** per planned A1 unit up to the A1 mark (`ga-animals`), a hand-named list of everyday Irish lemmas; each was kept only if Wiktionary has a lemma entry (not a form-of entry) with a usable sense. Not a graded A1 list and no frequency ranking: Tatoeba was not used.
+- **Dropped:** inflected-form-only entries (verbal nouns, vocative or genitive forms such as Dé, Domhnaigh), the dated, rare and vulgar senses, multi-word and hyphenated entries (the validator cannot split them: a haon, aon déag, Dé Luain, ar ais and the like), names other than countries and languages, and entries whose first sense is not the everyday one when no better sense is listed (deas, post, dearmad, bain).
+- **Gloss:** the first acceptable Wiktionary sense (parentheses removed, cut at a comma); for tóg, caith, tabhair, roinnt, leath, ríomhaire, bialann, gúna and a few others the sense a learner needs, taken from the entry's other listed senses.
+- **IPA:** only where the entry gives one, broad, slashes removed, the Connacht transcription where Wiktionary lists it and otherwise the first listed; the note names the dialect. An entry whose only transcriptions have optional sounds in brackets, or none, has no `ipa` (651 of 741 cards have one).
+- **Mutations and forms (owner: say when a headword changes its initial):** nouns carry gender (the `gender` field: 296 masculine, 143 feminine), genitive singular and nominative plural from Wiktionary's head line, and the lenition and eclipsis forms from its mutation table, said only where the initial really changes (bó: bhó, mbó). Adjectives carry the genitive, plural and comparative forms. Verbs carry Wiktionary's head line (present, future, verbal noun and past participle) and the conjugation where Wiktionary names it. Prepositions and numerals note the mutation Wiktionary says they trigger.
+- **Examples:** none. The validator wants a `bases` entry for every word of an example; composing lemma data is not allowed.
+- **Not built:** grammar units (mutations, copula, prepositional pronouns), sound and script decks, units after the A1 mark (A2 and B1 are outside the owner ceiling).
+
+## 2. Built
+
+741 cards (`ga-0032` to `ga-0772`) in 25 word decks: questions 9 of the plan's 12, pronouns 21 of 36, family 25 of 27, numbers 1-20 11 of 22, about me 31 of 8, everyday verbs 47 of 36, adverbs 45 of 54, quantities 17 of 33, describing 99 of 43, time 22 of 19, location 25 of 15, more verbs 35 of 35, work 30 of 21, numbers big 10 of 14, food 50 of 69, groceries 11 of 17, market 11 of 8, directions 23 of 13, transport 17 of 9, body 36 of 30, places 40 of 46, things 41 of 42, home 18 of 21, clothes 23 of 28, animals 44 of 32. Total over the plan's A1 words: 741 against about 690.
+
+Where the source ran out: pronouns 21 of 36 (the emphatic and prepositional pronouns, possessives and reflexives are forms or multi-word), numbers 1-20 11 of 22 (counting forms and teens are multi-word), quantities 17 of 33, food 50 of 69, groceries 11 of 17, questions 9 of 12 (most question words are forms or phrases), clothes 23 of 28. Sé (six) is the pronoun card sé (he). Wiktionary has about 20,000 Irish lemmas; the words an A1 list needs but Wiktionary has only as forms, phrases or compounds were not built.
+
+## 3. Final state
+
+| PR | Base | What |
+|---|---|---|
+| #2038 | decks-live | 25 word decks and English layers, the path, `docs/review-queue/ga.md` |
+
+Left for the owner: an Irish speaker's review of `docs/review-queue/ga.md` (whether the hand-named words are A1 level, the glosses, the dialect of each IPA and the mutation notes). Branch to delete after merge: `decks/ga-a1-wave1`.
