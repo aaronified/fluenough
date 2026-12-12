@@ -1,0 +1,298 @@
+schema: 1
+id: "jbo-en-home"
+kind: "layer"
+core: "jbo-home"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Home and neighbourhood"
+license: "CC-BY-SA-4.0"
+description: "Home and neighbourhood: kumfa, dinju, jubme, vorme, canko, ckiku, kabri, briju. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0346":
+    native: "room"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a room of/in structure x2 surrounded by partitions/walls/ceiling/floor x3 (mass/). Sourced: Wiktionary Lojban entry \"kumfa\" (Appendix:Lojban/kumfa, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko lumci lo kumfa":
+        native: "Clean up the room."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "lumci": "to wash"
+          "lo": "a, some"
+          "kumfa": "room"
+      "le kumfa pu glare":
+        native: "The room was hot."
+        bases:
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "kumfa": "room"
+          "pu": "before"
+          "glare": "hot"
+  "jbo-0347":
+    native: "building, edifice"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a building and/or edifice for purpose x2. Sourced: Wiktionary Lojban entry \"dinju\" (Appendix:Lojban/dinju, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "melbi dinju":
+        native: "It's a pretty house."
+        bases:
+          "melbi": "beautiful"
+          "dinju": "building, edifice"
+      "mi bu'u lo dinju":
+        native: "I'm at the house."
+        bases:
+          "mi": "I; me (the speaker)"
+          "bu'u": "at or in the (very) same location and/or spot as"
+          "lo": "a, some"
+          "dinju": "building, edifice"
+  "jbo-0348":
+    native: "table"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a table/flat solid upper surface of material x2, supported by legs/base/pedestal x3. Sourced: Wiktionary Lojban entry \"jubme\" (Appendix:Lojban/jubme, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ti mudri jubme":
+        native: "This is a wooden table."
+        bases:
+          "ti": "this, these"
+          "mudri": "wood"
+          "jubme": "table"
+      "ma noi jubme":
+        native: "Which table?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "noi": "introduces a non-restrictive relative clause: which, who"
+          "jubme": "table"
+  "jbo-0349":
+    native: "door"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a doorway/gateway/access way between x2 and x3 of structure x4. Sourced: Wiktionary Lojban entry \"vorme\" (Appendix:Lojban/vorme, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko jundi lo vorme":
+        native: "Watch the door."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "jundi": "to be attentive, attend, tend"
+          "lo": "a, some"
+          "vorme": "door"
+      "lo vorme pu ganlo":
+        native: "The door was closed."
+        bases:
+          "lo": "a, some"
+          "vorme": "door"
+          "pu": "before"
+          "ganlo": "closed"
+  "jbo-0350":
+    native: "window"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a window, opening and/or portal in wall, building and/or structure x2. Sourced: Wiktionary Lojban entry \"canko\" (Appendix:Lojban/canko, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo canko ku kalri":
+        native: "The window is open."
+        bases:
+          "lo": "a, some"
+          "canko": "window"
+          "ku": "terminates a description, modal or negator sumti"
+          "kalri": "open"
+      "pu plipe jo'u cu pagre lo canko":
+        native: "He jumped out the window."
+        bases:
+          "pu": "before"
+          "plipe": "to jump, leap, spring"
+          "jo'u": "\"in common with\", non-logical \"and\""
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "pagre": "to pass through"
+          "lo": "a, some"
+          "canko": "window"
+  "jbo-0351":
+    native: "key"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a key fitting/releasing/opening/unlocking lock x2, and having relevant properties x3. Sourced: Wiktionary Lojban entry \"ckiku\" (Appendix:Lojban/ckiku, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko ralte lo ckiku":
+        native: "Keep the keys!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "ralte": "keep/hold"
+          "lo": "a, some"
+          "ckiku": "key"
+      "lo do ckiku ma zvati":
+        native: "Where are your keys?"
+        bases:
+          "lo": "a, some"
+          "do": "you (the listener)"
+          "ckiku": "key"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "zvati": "be present at"
+  "jbo-0352":
+    native: "cup, glass"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a cup, glass, tumbler, mug and/or vessel containing contents x2, of material x3. Sourced: Wiktionary Lojban entry \"kabri\" (Appendix:Lojban/kabri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo kabri cu kunti":
+        native: "The glass is empty."
+        bases:
+          "lo": "a, some"
+          "kabri": "cup, glass"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "kunti": "empty"
+      "pei kabri lo ckafi":
+        native: "How about a cup of coffee?"
+        bases:
+          "pei": "attitudinal question"
+          "kabri": "cup, glass"
+          "lo": "a, some"
+          "ckafi": "coffee"
+  "jbo-0353":
+    native: "office"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is an office/bureau/work-place of worker x2 at location x3. Sourced: Wiktionary Lojban entry \"briju\" (Appendix:Lojban/briju, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi klama lo briju":
+        native: "I go to work."
+        bases:
+          "mi": "I; me (the speaker)"
+          "klama": "goes to; comes to (x1 goes to x2)"
+          "lo": "a, some"
+          "briju": "office"
+      "do se briju fi ma":
+        native: "Where do you work?"
+        bases:
+          "do": "you (the listener)"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "briju": "office"
+          "fi": "indicates that the following word or phrase is the x3 sumti"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+  "jbo-0354":
+    native: "bed"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a bed/pallet of material x2 for holding/supporting x3 (person/object/event). Sourced: Wiktionary Lojban entry \"ckana\" (Appendix:Lojban/ckana, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi klama lo ckana":
+        native: "I'm going to bed."
+        bases:
+          "mi": "I; me (the speaker)"
+          "klama": "goes to; comes to (x1 goes to x2)"
+          "lo": "a, some"
+          "ckana": "bed"
+      "plipe fi lo ckana":
+        native: "He jumped out of bed."
+        bases:
+          "plipe": "to jump, leap, spring"
+          "fi": "indicates that the following word or phrase is the x3 sumti"
+          "lo": "a, some"
+          "ckana": "bed"
+  "jbo-0355":
+    native: "floor"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a floor/bottom/ground of x2. Sourced: Wiktionary Lojban entry \"loldi\" (Appendix:Lojban/loldi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo loldi pu lenku":
+        native: "The ground was cold."
+        bases:
+          "lo": "a, some"
+          "loldi": "floor"
+          "pu": "before"
+          "lenku": "cold"
+      ".o'i lo loldi cu se sakli":
+        native: "Careful! The floor is slippery."
+        bases:
+          ".o'i": "beware, watch out (expresses caution or carefulness on the part of the speaker)"
+          "lo": "a, some"
+          "loldi": "floor"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "sakli": "slide"
+  "jbo-0356":
+    native: "a box, carton, trunk"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a box/carton/trunk/crate for contents x2, and made of material x3. Sourced: Wiktionary Lojban entry \"tanxe\" (Appendix:Lojban/tanxe, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "tanxe so'i sovda":
+        native: "There are a lot of eggs in the box."
+        bases:
+          "tanxe": "a box, carton, trunk"
+          "so'i": "many"
+          "sovda": "egg"
+      "lo tanxe pu culno lo cukta":
+        native: "The box was full of books."
+        bases:
+          "lo": "a, some"
+          "tanxe": "a box, carton, trunk"
+          "pu": "before"
+          "culno": "full"
+          "cukta": "book"
+  "jbo-0357":
+    native: "chair"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a chair/stool/seat/bench, a piece or portion of a piece of furniture intended for sitting. Sourced: Wiktionary Lojban entry \"stizu\" (Appendix:Lojban/stizu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ra zutse lo stizu":
+        native: "She is sitting on the bench."
+        bases:
+          "ra": "repeats the second-to-last completed sumti"
+          "zutse": "to sit"
+          "lo": "a, some"
+          "stizu": "chair"
+      "ra cnita lo stizu":
+        native: "It's under the chair."
+        bases:
+          "ra": "repeats the second-to-last completed sumti"
+          "cnita": "beneath"
+          "lo": "a, some"
+          "stizu": "chair"
+  "jbo-0358":
+    native: "glass"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a quantity of/is made of/contains glass of composition including x2. Sourced: Wiktionary Lojban entry \"blaci\" (Appendix:Lojban/blaci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo minra blaci cu minra lo gusni":
+        native: "A mirror reflects light."
+        bases:
+          "lo": "a, some"
+          "minra": "to reflect"
+          "blaci": "glass"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "gusni": "light/illumine"
+      "mi zbasu lo botpi se pu'e lo blaci grana":
+        native: "I make bottles starting with glass rods."
+        bases:
+          "mi": "I; me (the speaker)"
+          "zbasu": "makes/assembles/builds/manufactures/creates"
+          "lo": "a, some"
+          "botpi": "bottle"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "pu'e": "by process ..."
+          "blaci": "glass"
+          "grana": "rod"
+  "jbo-0359":
+    native: "wall"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a wall/fence separating x2 and x3 (unordered) of/in structure x4. Sourced: Wiktionary Lojban entry \"bitmu\" (Appendix:Lojban/bitmu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma trixe lo bitmu":
+        native: "What's behind the wall?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "trixe": "behind"
+          "lo": "a, some"
+          "bitmu": "wall"
+      "le bitmu cu blabi":
+        native: "The wall is white."
+        bases:
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "bitmu": "wall"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "blabi": "white/very-light/pale"

@@ -1,0 +1,809 @@
+schema: 1
+id: "jbo-en-everyday-verbs"
+kind: "layer"
+core: "jbo-everyday-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Everyday verbs"
+license: "CC-BY-SA-4.0"
+description: "Everyday verbs: nelci, zvati, djuno, cusku, viska, tavla, nitcu, cliva. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0070":
+    native: "like, fond of, has a taste for"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is fond of, like and/or has a taste for x2. Sourced: Wiktionary Lojban entry \"nelci\" (Appendix:Lojban/nelci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "nelci lo tcati":
+        native: "He likes tea."
+        bases:
+          "nelci": "like, fond of, has a taste for"
+          "lo": "a, some"
+          "tcati": "tea"
+      "mi tcati nelci":
+        native: "I like tea."
+        bases:
+          "mi": "I; me (the speaker)"
+          "tcati": "tea"
+          "nelci": "like, fond of, has a taste for"
+  "jbo-0071":
+    native: "be present at"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is at, attending and/or present at x2. Sourced: Wiktionary Lojban entry \"zvati\" (Appendix:Lojban/zvati, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "zvati ta":
+        native: "There it is."
+        bases:
+          "zvati": "be present at"
+          "ta": "that there"
+      "zvati ma":
+        native: "Where is he?"
+        bases:
+          "zvati": "be present at"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+  "jbo-0072":
+    native: "to know"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 knows fact(s) x2 (du'u) about subject x3 by epistemology x4. Sourced: Wiktionary Lojban entry \"djuno\" (Appendix:Lojban/djuno, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi djuno":
+        native: "I know."
+        bases:
+          "mi": "I; me (the speaker)"
+          "djuno": "to know"
+      ".ei do djuno":
+        native: "You ought to know."
+        bases:
+          ".ei": "expressing obligation: \"must\", \"should\""
+          "do": "you (the listener)"
+          "djuno": "to know"
+  "jbo-0073":
+    native: "says/expresses"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (agent) expresses/says x2 (sedu'u/text/lu'e concept) for audience x3 via expressive medium x4. Sourced: Wiktionary Lojban entry \"cusku\" (Appendix:Lojban/cusku, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "na cusku":
+        native: "He does not say."
+        bases:
+          "na": "it is false that, not"
+          "cusku": "says/expresses"
+      "ma cusku":
+        native: "Who said that?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "cusku": "says/expresses"
+  "jbo-0074":
+    native: "to see"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 sees, views and/or perceives visually x2 under conditions x3; x1 is visual. Sourced: Wiktionary Lojban entry \"viska\" (Appendix:Lojban/viska, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko viska":
+        native: "Look at that!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "viska": "to see"
+      "mi viska":
+        native: "I see."
+        bases:
+          "mi": "I; me (the speaker)"
+          "viska": "to see"
+  "jbo-0075":
+    native: "to talk/speak about subject"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 talks and/or speaks to x2 about subject x3 in language x4. Sourced: Wiktionary Lojban entry \"tavla\" (Appendix:Lojban/tavla, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko tavla":
+        native: "Speak!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "tavla": "to talk/speak about subject"
+      "mi tavla do":
+        native: "I talk to you."
+        bases:
+          "mi": "I; me (the speaker)"
+          "tavla": "to talk/speak about subject"
+          "do": "you (the listener)"
+  "jbo-0076":
+    native: "to need"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 needs/requires/is dependent on/[wants] necessity x2 for purpose/action/stage of process x3. Sourced: Wiktionary Lojban entry \"nitcu\" (Appendix:Lojban/nitcu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma nitcu ta":
+        native: "Who needs that?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "nitcu": "to need"
+          "ta": "that there"
+      "mi ba'o nitcu":
+        native: "I don't need this anymore."
+        bases:
+          "mi": "I; me (the speaker)"
+          "ba'o": "to be no longer (doing something)"
+          "nitcu": "to need"
+  "jbo-0077":
+    native: "to leave, go away, depart"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 leaves, goes away, departs, parts and/or separates from x2 via route x3; x1 leaves behind and/or takes leave of x2. Sourced: Wiktionary Lojban entry \"cliva\" (Appendix:Lojban/cliva, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko cliva":
+        native: "Get out."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "cliva": "to leave, go away, depart"
+      "mi cliva":
+        native: "I'm going to go."
+        bases:
+          "mi": "I; me (the speaker)"
+          "cliva": "to leave, go away, depart"
+  "jbo-0078":
+    native: "keep/hold"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 retains/keeps/holds x2 in its possession. Sourced: Wiktionary Lojban entry \"ralte\" (Appendix:Lojban/ralte, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ralte du'e cukta":
+        native: "He has too many books."
+        bases:
+          "ralte": "keep/hold"
+          "du'e": "too many"
+          "cukta": "book"
+      "ko ralte lo ckiku":
+        native: "Keep the keys!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "ralte": "keep/hold"
+          "lo": "a, some"
+          "ckiku": "key"
+  "jbo-0079":
+    native: "to opine"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 thinks/opines x2 [opinion] () is true about subject/issue x3 on grounds x4. Sourced: Wiktionary Lojban entry \"jinvi\" (Appendix:Lojban/jinvi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "do jinvi ma":
+        native: "What do you think?"
+        bases:
+          "do": "you (the listener)"
+          "jinvi": "to opine"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+      "do jinvi ma le cukta":
+        native: "What do you think of the book?"
+        bases:
+          "do": "you (the listener)"
+          "jinvi": "to opine"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "cukta": "book"
+  "jbo-0080":
+    native: "to dwell, live, reside"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 dwells, lives, resides, inhabits, abides at, is a resident of location, habitat, nest, home or abode x2. Sourced: Wiktionary Lojban entry \"xabju\" (Appendix:Lojban/xabju, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "do xabju ma":
+        native: "Where do you live?"
+        bases:
+          "do": "you (the listener)"
+          "xabju": "to dwell, live, reside"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+      "mi'a xabju lo cmana":
+        native: "We live in the mountains."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "xabju": "to dwell, live, reside"
+          "lo": "a, some"
+          "cmana": "mountain, hill, mound"
+  "jbo-0081":
+    native: "helps, assists, aids object"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 helps, assists and/or aids object or person x2 do, achieve or maintain event or activity x3. Sourced: Wiktionary Lojban entry \"sidju\" (Appendix:Lojban/sidju, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "sidju mi":
+        native: "Help me."
+        bases:
+          "sidju": "helps, assists, aids object"
+          "mi": "I; me (the speaker)"
+      "ko sidju":
+        native: "Help!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "sidju": "helps, assists, aids object"
+  "jbo-0082":
+    native: "to seem"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 seems/appears to have property(ies) x2 to observer x3 under conditions x4. Sourced: Wiktionary Lojban entry \"simlu\" (Appendix:Lojban/simlu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "frili sei simlu":
+        native: "It sounds easy."
+        bases:
+          "frili": "easy"
+          "sei": "inserts a metalinguistic clause into a sentence"
+          "simlu": "to seem"
+      "frili sei pu simlu":
+        native: "It sounded easy."
+        bases:
+          "frili": "easy"
+          "sei": "inserts a metalinguistic clause into a sentence"
+          "pu": "before"
+          "simlu": "to seem"
+  "jbo-0083":
+    native: "to try, attempt, experiment at"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 tries, attempts, experiments at or makes an effort to do or attain x2 by actions or method x3. Sourced: Wiktionary Lojban entry \"troci\" (Appendix:Lojban/troci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko troci":
+        native: "Try!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "troci": "to try, attempt, experiment at"
+      "mi'a troci":
+        native: "We'll try."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "troci": "to try, attempt, experiment at"
+  "jbo-0084":
+    native: "gives, donates, grants gift"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 gives, donates or grants gift or present x2 to recipient or beneficiary x3 without payment or exchange. Sourced: Wiktionary Lojban entry \"dunda\" (Appendix:Lojban/dunda, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ti se dunda":
+        native: "This is a gift."
+        bases:
+          "ti": "this, these"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "dunda": "gives, donates, grants gift"
+      "ko ti mi dunda":
+        native: "Can you give me that?"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "ti": "this, these"
+          "mi": "I; me (the speaker)"
+          "dunda": "gives, donates, grants gift"
+  "jbo-0085":
+    native: "possess"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 possesses/owns/has x2 under law/custom x3; x1 is owner/proprietor of x2 under x3. Sourced: Wiktionary Lojban entry \"ponse\" (Appendix:Lojban/ponse, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi'a ponse":
+        native: "We're the owners."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "ponse": "possess"
+      "ma ponse ta":
+        native: "Who owns it?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "ponse": "possess"
+          "ta": "that there"
+  "jbo-0086":
+    native: "to more"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 exceeds/is more than x2 in property/quantity x3 (/) by amount/excess x4. Sourced: Wiktionary Lojban entry \"zmadu\" (Appendix:Lojban/zmadu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "cladu ke cmalu zmadu":
+        native: "A little louder."
+        bases:
+          "cladu": "loud"
+          "ke": "start grouping in a tanru (compound word)"
+          "cmalu": "small"
+          "zmadu": "to more"
+      "do co'i clani zmadu":
+        native: "You got taller."
+        bases:
+          "do": "you (the listener)"
+          "co'i": "at the instantaneous point of"
+          "clani": "long"
+          "zmadu": "to more"
+  "jbo-0087":
+    native: "to understand"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 understands and/or comprehends fact and/or truth x2 about subject x3; x1 understands x3. Sourced: Wiktionary Lojban entry \"jimpe\" (Appendix:Lojban/jimpe, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi jimpe":
+        native: "I understand."
+        bases:
+          "mi": "I; me (the speaker)"
+          "jimpe": "to understand"
+      "mi'a jimpe":
+        native: "We understand."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "jimpe": "to understand"
+  "jbo-0088":
+    native: "to with"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is with, accompanies, is together with and/or is a companion of x2; in state, condition and/or enterprise x3. Sourced: Wiktionary Lojban entry \"kansa\" (Appendix:Lojban/kansa, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "kansa mi":
+        native: "Someone's with me."
+        bases:
+          "kansa": "to with"
+          "mi": "I; me (the speaker)"
+      "zo'e kansa mi":
+        native: "Someone accompanied me."
+        bases:
+          "zo'e": "something, someone (fills sumti place denoting it as unspecified, but obvious)"
+          "kansa": "to with"
+          "mi": "I; me (the speaker)"
+  "jbo-0089":
+    native: "to meet"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 meets/encounters x2 at/in location x3. Sourced: Wiktionary Lojban entry \"penmi\" (Appendix:Lojban/penmi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi penmi .ui do":
+        native: "I'm glad to have met you."
+        bases:
+          "mi": "I; me (the speaker)"
+          "penmi": "to meet"
+          ".ui": "happy; glad"
+          "do": "you (the listener)"
+      "ze'u pu na penmi":
+        native: "Long time, no see."
+        bases:
+          "ze'u": "for a long duration"
+          "pu": "before"
+          "na": "it is false that, not"
+          "penmi": "to meet"
+  "jbo-0090":
+    native: "to wait"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 awaits/waits/pauses for/until x2 at state x3 before starting/continuing x4 (activity/process). Sourced: Wiktionary Lojban entry \"denpa\" (Appendix:Lojban/denpa, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko denpa":
+        native: "Wait!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "denpa": "to wait"
+      "mi'a pu denpa":
+        native: "We waited."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "pu": "before"
+          "denpa": "to wait"
+  "jbo-0091":
+    native: "to live"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 lives/is alive by standard x2; x1 is an organism/living thing. Sourced: Wiktionary Lojban entry \"jmive\" (Appendix:Lojban/jmive, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko jmive":
+        native: "Live."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "jmive": "to live"
+      "ra jmive":
+        native: "It's alive."
+        bases:
+          "ra": "repeats the second-to-last completed sumti"
+          "jmive": "to live"
+  "jbo-0092":
+    native: "kills, murders"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 kills/murders x2 by method/action x3. Sourced: Wiktionary Lojban entry \"catra\" (Appendix:Lojban/catra, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko catra":
+        native: "Kill!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "catra": "kills, murders"
+      "mi catra":
+        native: "I'm the killer."
+        bases:
+          "mi": "I; me (the speaker)"
+          "catra": "kills, murders"
+  "jbo-0093":
+    native: "to use"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 uses, utilizes and/or employs x2 for purpose x3. Sourced: Wiktionary Lojban entry \"pilno\" (Appendix:Lojban/pilno, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko ti pilno":
+        native: "Use this."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "ti": "this, these"
+          "pilno": "to use"
+      "ko pilno lo fonxa":
+        native: "Use the telephone."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "pilno": "to use"
+          "lo": "a, some"
+          "fonxa": "telephone transceiver"
+  "jbo-0094":
+    native: "to look (at)"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 looks at, watches, inspects, examines, views, regards and/or gazes at x2. Sourced: Wiktionary Lojban entry \"catlu\" (Appendix:Lojban/catlu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "catlu mi":
+        native: "They're watching me."
+        bases:
+          "catlu": "to look (at)"
+          "mi": "I; me (the speaker)"
+      "catlu do":
+        native: "They're watching you."
+        bases:
+          "catlu": "to look (at)"
+          "do": "you (the listener)"
+  "jbo-0095":
+    native: "to remain"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 remains/stays at/abides/lasts with x2. Sourced: Wiktionary Lojban entry \"stali\" (Appendix:Lojban/stali, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko stali":
+        native: "Stay!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "stali": "to remain"
+      "ko stali ti":
+        native: "Stay here!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "stali": "to remain"
+          "ti": "this, these"
+  "jbo-0096":
+    native: "to in"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is in/inside/within x2. Sourced: Wiktionary Lojban entry \"nenri\" (Appendix:Lojban/nenri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ta na nenri":
+        native: "He is not in."
+        bases:
+          "ta": "that there"
+          "na": "it is false that, not"
+          "nenri": "to in"
+      "ra nenri lo trene":
+        native: "He's on the train."
+        bases:
+          "ra": "repeats the second-to-last completed sumti"
+          "nenri": "to in"
+          "lo": "a, some"
+          "trene": "train"
+  "jbo-0097":
+    native: "to please, seem pleasant"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 seems pleasant to and/or pleases x2 under conditions x3. Sourced: Wiktionary Lojban entry \"pluka\" (Appendix:Lojban/pluka, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ti cu pluka mi":
+        native: "This pleases me."
+        bases:
+          "ti": "this, these"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "pluka": "to please, seem pleasant"
+          "mi": "I; me (the speaker)"
+      "pluka ke clite pastu":
+        native: "Nice suit."
+        bases:
+          "pluka": "to please, seem pleasant"
+          "ke": "start grouping in a tanru (compound word)"
+          "clite": "polite"
+          "pastu": "robe"
+  "jbo-0098":
+    native: "to exist"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 exists/is real/actual/reality for observer x2 under metaphysics x3. Sourced: Wiktionary Lojban entry \"zasti\" (Appendix:Lojban/zasti, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "na se zasti":
+        native: "He's out of touch with reality."
+        bases:
+          "na": "it is false that, not"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "zasti": "to exist"
+      "mi zasti xu":
+        native: "Do I exist?"
+        bases:
+          "mi": "I; me (the speaker)"
+          "zasti": "to exist"
+          "xu": "indicates a yes-no question"
+  "jbo-0099":
+    native: "to let"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (agent) lets/permits/allows x2 (event) under conditions x3; x1 grants privilege x2. Sourced: Wiktionary Lojban entry \"curmi\" (Appendix:Lojban/curmi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      ".ei mi na curmi":
+        native: "I can't permit this."
+        bases:
+          ".ei": "expressing obligation: \"must\", \"should\""
+          "mi": "I; me (the speaker)"
+          "na": "it is false that, not"
+          "curmi": "to let"
+      "ko curmi lo nu mi viska":
+        native: "Let me see."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "curmi": "to let"
+          "lo": "a, some"
+          "nu": "denotes the following bridi as an event"
+          "mi": "I; me (the speaker)"
+          "viska": "to see"
+  "jbo-0100":
+    native: "to hear"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 hears x2 against background/noise x3; x2 is audible; (adjective:) x1 is aural. Sourced: Wiktionary Lojban entry \"tirna\" (Appendix:Lojban/tirna, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "tirna do":
+        native: "I can hear you."
+        bases:
+          "tirna": "to hear"
+          "do": "you (the listener)"
+      "ma se tirna":
+        native: "What is that sound?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "tirna": "to hear"
+  "jbo-0101":
+    native: "to remember, recall, recollect"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 remembers/recalls/recollects fact(s)/memory x2 (du'u) about subject x3. Sourced: Wiktionary Lojban entry \"morji\" (Appendix:Lojban/morji, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma morji":
+        native: "Who can remember?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "morji": "to remember, recall, recollect"
+      "xu do morji":
+        native: "Do you remember?"
+        bases:
+          "xu": "indicates a yes-no question"
+          "do": "you (the listener)"
+          "morji": "to remember, recall, recollect"
+  "jbo-0102":
+    native: "to succeed"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 [agent] succeeds in/achieves/completes/accomplishes x2 as a result of effort/attempt/try x3. Sourced: Wiktionary Lojban entry \"snada\" (Appendix:Lojban/snada, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi snada":
+        native: "I have succeeded in doing it."
+        bases:
+          "mi": "I; me (the speaker)"
+          "snada": "to succeed"
+      "do pu snada":
+        native: "You made it!"
+        bases:
+          "do": "you (the listener)"
+          "pu": "before"
+          "snada": "to succeed"
+  "jbo-0103":
+    native: "to observe"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 observes, notices, watches and/or beholds x2 using senses and/or means x3 under conditions x4. Sourced: Wiktionary Lojban entry \"zgana\" (Appendix:Lojban/zgana, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko zgana":
+        native: "Watch."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "zgana": "to observe"
+      "ko mi zgana":
+        native: "Watch me."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "mi": "I; me (the speaker)"
+          "zgana": "to observe"
+  "jbo-0104":
+    native: "to become"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 becomes/changes/converts/transforms into x2 under conditions x3. Sourced: Wiktionary Lojban entry \"binxo\" (Appendix:Lojban/binxo, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "manku binxo":
+        native: "It's getting dark."
+        bases:
+          "manku": "dark, lacking illumination"
+          "binxo": "to become"
+      "ra binxo lo pulji":
+        native: "She became a police officer."
+        bases:
+          "ra": "repeats the second-to-last completed sumti"
+          "binxo": "to become"
+          "lo": "a, some"
+          "pulji": "police"
+  "jbo-0105":
+    native: "to ask/request"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 requests/asks/petitions/solicits for x2 of/from x3 in manner/form x4. Sourced: Wiktionary Lojban entry \"cpedu\" (Appendix:Lojban/cpedu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko cpedu":
+        native: "Ask!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "cpedu": "to ask/request"
+      "mi cpedu":
+        native: "I request."
+        bases:
+          "mi": "I; me (the speaker)"
+          "cpedu": "to ask/request"
+  "jbo-0106":
+    native: "to be attentive, attend, tend"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is attentive towards, attends, tends and/or pays attention to object or affair x2. Sourced: Wiktionary Lojban entry \"jundi\" (Appendix:Lojban/jundi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko jundi":
+        native: "Be attentive."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "jundi": "to be attentive, attend, tend"
+      "ko na jundi ra":
+        native: "Don't pay attention to him."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "na": "it is false that, not"
+          "jundi": "to be attentive, attend, tend"
+          "ra": "repeats the second-to-last completed sumti"
+  "jbo-0107":
+    native: "makes/assembles/builds/manufactures/creates"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 makes/assembles/builds/manufactures/creates x2 out of materials/parts x3. Sourced: Wiktionary Lojban entry \"zbasu\" (Appendix:Lojban/zbasu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma zbasu ti":
+        native: "Who built it?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "zbasu": "makes/assembles/builds/manufactures/creates"
+          "ti": "this, these"
+      "ma pu zbasu ta":
+        native: "Who made it?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "pu": "before"
+          "zbasu": "makes/assembles/builds/manufactures/creates"
+          "ta": "that there"
+  "jbo-0108":
+    native: "to cease"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (agent) cease/stops/halts/ends activity/process/state x2. Sourced: Wiktionary Lojban entry \"sisti\" (Appendix:Lojban/sisti, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi sisti":
+        native: "I quit."
+        bases:
+          "mi": "I; me (the speaker)"
+          "sisti": "to cease"
+      "ko sisti":
+        native: "Stop!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "sisti": "to cease"
+  "jbo-0109":
+    native: "to discover"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 discovers/finds out x2 (du'u) about subject/object x3;. Sourced: Wiktionary Lojban entry \"facki\" (Appendix:Lojban/facki, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi ba'o facki ki'e nai":
+        native: "I've found it myself, no thanks to you!"
+        bases:
+          "mi": "I; me (the speaker)"
+          "ba'o": "to be no longer (doing something)"
+          "facki": "to discover"
+          "ki'e": "thank you; thanks"
+          "nai": "not; no (negates the word before it)"
+      "mi pu facki lo jetnu":
+        native: "I discovered the truth."
+        bases:
+          "mi": "I; me (the speaker)"
+          "pu": "before"
+          "facki": "to discover"
+          "lo": "a, some"
+          "jetnu": "true"
+  "jbo-0110":
+    native: "invent/create"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 invents/creates/composes/authors x2 for function/purpose x3 from existing elements/ideas x4. Sourced: Wiktionary Lojban entry \"finti\" (Appendix:Lojban/finti, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "le finti cu brazo":
+        native: "The author is Brazilian."
+        bases:
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "finti": "invent/create"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "brazo": "brazilian"
+      "ma pu finti loi lenjo":
+        native: "Who invented glasses?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "pu": "before"
+          "finti": "invent/create"
+          "loi": "short for «lu'o lo»"
+          "lenjo": "lens"
+  "jbo-0111":
+    native: "to err"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 errs in doing/being/making mistake x2 (event), an error under conditions x3 by standard x4. Sourced: Wiktionary Lojban entry \"srera\" (Appendix:Lojban/srera, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      ".i srera":
+        native: "Wrong!"
+        bases:
+          ".i": "links two sentences on the same topic"
+          "srera": "to err"
+      ".u'u srera":
+        native: "Sorry for any mistakes."
+        bases:
+          ".u'u": "sorry; I regret it"
+          "srera": "to err"
+  "jbo-0112":
+    native: "to win"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (person/team) wins/gains prize x2 from/over x3 (competitors/losers) in competition x4. Sourced: Wiktionary Lojban entry \"jinga\" (Appendix:Lojban/jinga, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi'a pu jinga":
+        native: "We won."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "pu": "before"
+          "jinga": "to win"
+      ".i'i mi ba jinga":
+        native: "Yay! We're gonna win!"
+        bases:
+          ".i'i": "expresses togetherness or solidarity on the part of the speaker"
+          "mi": "I; me (the speaker)"
+          "ba": "after"
+          "jinga": "to win"
+  "jbo-0113":
+    native: "to suffice"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (object) suffices/is enough/sufficient for purpose x2 under conditions x3. Sourced: Wiktionary Lojban entry \"banzu\" (Appendix:Lojban/banzu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "banzu cnano":
+        native: "That's pretty normal."
+        bases:
+          "banzu": "to suffice"
+          "cnano": "norm"
+      "banzu cilmo":
+        native: "It's quite humid."
+        bases:
+          "banzu": "to suffice"
+          "cilmo": "wet"
+  "jbo-0114":
+    native: "to lose"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 loses person/thing x2 at/near x3. Sourced: Wiktionary Lojban entry \"cirko\" (Appendix:Lojban/cirko, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi'a pu cirko":
+        native: "We lost."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "pu": "before"
+          "cirko": "to lose"
+      "mi mo'u cirko":
+        native: "I've lost it."
+        bases:
+          "mi": "I; me (the speaker)"
+          "mo'u": "to finish, to complete (to be at the natural ending point of)"
+          "cirko": "to lose"

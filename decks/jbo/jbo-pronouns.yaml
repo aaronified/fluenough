@@ -1,0 +1,93 @@
+schema: 1
+id: "jbo-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "jbo", iso639_3: "jbo", name: "Lojban", script: "latin", icon: "Lo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Lojban entries (Appendix:Lojban namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "pronouns"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "jbo-0040"
+    target: "ko"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ko mo", bases: [{ word: "ko", ref: "jbo-0040" }, { word: "mo", ref: "jbo-0033" }], source: "Tatoeba sentence #1097927 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1097927)" }
+      - { target: "ko klama", bases: [{ word: "ko", ref: "jbo-0040" }, { word: "klama", ref: "jbo-0010" }], source: "Tatoeba sentence #11998878 by Theocracy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11998878)" }
+  - id: "jbo-0041"
+    target: "ra"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ra xriso", bases: [{ word: "ra", ref: "jbo-0041" }, { word: "xriso", ref: "jbo-0573" }], source: "Tatoeba sentence #1341783 by nonong, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1341783)" }
+      - { target: "ra zabna", bases: [{ word: "ra", ref: "jbo-0041" }, { word: "zabna", ref: "jbo-0448" }], source: "Tatoeba sentence #13893275 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13893275)" }
+  - id: "jbo-0042"
+    target: "ti"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ti rutni", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "rutni", base: "rutni" }], source: "Tatoeba sentence #13902541 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13902541)" }
+      - { target: "ti racli", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "racli", ref: "jbo-0597" }], source: "Tatoeba sentence #1522273 by zalaim, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1522273)" }
+  - id: "jbo-0043"
+    target: "ta"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ta bloti", bases: [{ word: "ta", ref: "jbo-0043" }, { word: "bloti", ref: "jbo-0318" }], source: "Tatoeba sentence #1097993 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1097993)" }
+      - { target: "zvati ta", bases: [{ word: "zvati", ref: "jbo-0071" }, { word: "ta", ref: "jbo-0043" }], source: "Tatoeba sentence #1098327 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098327)" }
+  - id: "jbo-0044"
+    target: "mi'a"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mi'a ninmu", bases: [{ word: "mi'a", ref: "jbo-0044" }, { word: "ninmu", ref: "jbo-0434" }], source: "Tatoeba sentence #11987300 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11987300)" }
+      - { target: "mi'a prenu", bases: [{ word: "mi'a", ref: "jbo-0044" }, { word: "prenu", ref: "jbo-0428" }], source: "Tatoeba sentence #12007004 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12007004)" }
+  - id: "jbo-0045"
+    target: "ri"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ri zabna", bases: [{ word: "ri", ref: "jbo-0045" }, { word: "zabna", ref: "jbo-0448" }], source: "Tatoeba sentence #13893277 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13893277)" }
+      - { target: "ri klama le zarci", bases: [{ word: "ri", ref: "jbo-0045" }, { word: "klama", ref: "jbo-0010" }, { word: "le", ref: "jbo-0700" }, { word: "zarci", ref: "jbo-0340" }], source: "Tatoeba sentence #1816798 by pne, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1816798)" }
+  - id: "jbo-0046"
+    target: "ma'a"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ma'a cevni", bases: [{ word: "ma'a", ref: "jbo-0046" }, { word: "cevni", ref: "jbo-0441" }], source: "Tatoeba sentence #13157051 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13157051)" }
+      - { target: "ma'a cizra", bases: [{ word: "ma'a", ref: "jbo-0046" }, { word: "cizra", ref: "jbo-0139" }], source: "Tatoeba sentence #14060810 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14060810)" }
+  - id: "jbo-0047"
+    target: "zo'e"
+    ipa: "ˈzo.he"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "zo'e mucti", bases: [{ word: "zo'e", ref: "jbo-0047" }, { word: "mucti", base: "mucti" }], source: "Tatoeba sentence #8368082 by Teashrock, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8368082)" }
+      - { target: "zo'e kansa mi", bases: [{ word: "zo'e", ref: "jbo-0047" }, { word: "kansa", ref: "jbo-0088" }, { word: "mi", ref: "jbo-0003" }], source: "Tatoeba sentence #12490535 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12490535)" }
+  - id: "jbo-0048"
+    target: "tu"
+    ipa: "tu"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "tu cladu tavla", bases: [{ word: "tu", ref: "jbo-0048" }, { word: "cladu", ref: "jbo-0189" }, { word: "tavla", ref: "jbo-0075" }], source: "Tatoeba sentence #11957884 by Theocracy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11957884)" }
+      - { target: "tu na muzga", bases: [{ word: "tu", ref: "jbo-0048" }, { word: "na", ref: "jbo-0701" }, { word: "muzga", base: "muzga" }], source: "Tatoeba sentence #13506254 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13506254)" }

@@ -1,0 +1,261 @@
+schema: 1
+id: "jbo-en-opinions"
+kind: "layer"
+core: "jbo-opinions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Opinions: agree, disagree, praise and criticize"
+license: "CC-BY-SA-4.0"
+description: "Opinions: agree, disagree, praise and criticize: jetnu, drani, pensi, vajni, krici, sarcu, stace, cumki. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0670":
+    native: "true"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (du'u) is true/truth by standard/epistemology/metaphysics x2. Sourced: Wiktionary Lojban entry \"jetnu\" (Appendix:Lojban/jetnu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "na jetnu":
+        native: "That is not true."
+        bases:
+          "na": "it is false that, not"
+          "jetnu": "true"
+      "pei na jetnu":
+        native: "Isn't it true?"
+        bases:
+          "pei": "attitudinal question"
+          "na": "it is false that, not"
+          "jetnu": "true"
+  "jbo-0671":
+    native: "correct"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is correct/proper/right/perfect in property/aspect x2 (ka) in situation x3 by standard x4. Sourced: Wiktionary Lojban entry \"drani\" (Appendix:Lojban/drani, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      ".i drani":
+        native: "Right!"
+        bases:
+          ".i": "links two sentences on the same topic"
+          "drani": "correct"
+      "drani danfu":
+        native: "The answer is right."
+        bases:
+          "drani": "correct"
+          "danfu": "answer"
+  "jbo-0672":
+    native: "to think"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 thinks/considers/cogitates/reasons/is pensive about/reflects upon subject/concept x2. Sourced: Wiktionary Lojban entry \"pensi\" (Appendix:Lojban/pensi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko pensi":
+        native: "Think about it."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "pensi": "to think"
+      "do pensi ma":
+        native: "What are you thinking of?"
+        bases:
+          "do": "you (the listener)"
+          "pensi": "to think"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+  "jbo-0673":
+    native: "important"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (object/event) is important/significant to x2 (person/event) in aspect/for reason x3 (/). Sourced: Wiktionary Lojban entry \"vajni\" (Appendix:Lojban/vajni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "do vajni":
+        native: "You're important."
+        bases:
+          "do": "you (the listener)"
+          "vajni": "important"
+      "ti mutce vajni":
+        native: "This is very important."
+        bases:
+          "ti": "this, these"
+          "mutce": "much"
+          "vajni": "important"
+  "jbo-0674":
+    native: "to believe"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 believes [regardless of evidence/proof] belief/creed x2 (du'u) is true/assumed about subject x3. Sourced: Wiktionary Lojban entry \"krici\" (Appendix:Lojban/krici, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "na krici kakne":
+        native: "It's unbelievable."
+        bases:
+          "na": "it is false that, not"
+          "krici": "to believe"
+          "kakne": "able/capable"
+      "pei do krici":
+        native: "Can you believe it?"
+        bases:
+          "pei": "attitudinal question"
+          "do": "you (the listener)"
+          "krici": "to believe"
+  "jbo-0675":
+    native: "necessary"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (abstract) is necessary/required for continuing state/process x2 under conditions x3. Sourced: Wiktionary Lojban entry \"sarcu\" (Appendix:Lojban/sarcu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "pu na sarcu":
+        native: "That was not necessary."
+        bases:
+          "pu": "before"
+          "na": "it is false that, not"
+          "sarcu": "necessary"
+      "do pu jai sarcu lo nu cumki":
+        native: "You made it possible."
+        bases:
+          "do": "you (the listener)"
+          "pu": "before"
+          "jai": "replaces x1 with a raised sumti: to be associated with"
+          "sarcu": "necessary"
+          "lo": "a, some"
+          "nu": "denotes the following bridi as an event"
+          "cumki": "possible"
+  "jbo-0676":
+    native: "honest"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is honest/open/truthfully revealing to/candid/frank with x2 about matter/fact x3. Sourced: Wiktionary Lojban entry \"stace\" (Appendix:Lojban/stace, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko stace":
+        native: "Be honest."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "stace": "honest"
+      "mi ca stace":
+        native: "I'm being honest."
+        bases:
+          "mi": "I; me (the speaker)"
+          "ca": "during, while"
+          "stace": "honest"
+  "jbo-0677":
+    native: "possible"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is possible under conditions x2; x1 may or might occur; x1 is a maybe or possibility. Sourced: Wiktionary Lojban entry \"cumki\" (Appendix:Lojban/cumki, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "sei cumki ra pu drani":
+        native: "He may have been right."
+        bases:
+          "sei": "inserts a metalinguistic clause into a sentence"
+          "cumki": "possible"
+          "ra": "repeats the second-to-last completed sumti"
+          "pu": "before"
+          "drani": "correct"
+      "lo ka panpi ku cu cumki":
+        native: "Peace is possible."
+        bases:
+          "lo": "a, some"
+          "ka": "-ness, -ity, -hood (denotes the following clause as a quality or property)"
+          "panpi": "to peace"
+          "ku": "terminates a description, modal or negator sumti"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "cumki": "possible"
+  "jbo-0678":
+    native: "false"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (du'u) is false/is an untruth by standard/epistemology/metaphysics x2. Sourced: Wiktionary Lojban entry \"jitfa\" (Appendix:Lojban/jitfa, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      ".i jitfa":
+        native: "Wrong."
+        bases:
+          ".i": "links two sentences on the same topic"
+          "jitfa": "false"
+      "do xusra lo jitfa":
+        native: "You are wrong."
+        bases:
+          "do": "you (the listener)"
+          "xusra": "to assert"
+          "lo": "a, some"
+          "jitfa": "false"
+  "jbo-0679":
+    native: "to agree"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (person) agrees with person(s)/position/side x2 that x3 (du'u) is true about matter x4. Sourced: Wiktionary Lojban entry \"tugni\" (Appendix:Lojban/tugni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      ".i tugni":
+        native: "Agreed."
+        bases:
+          ".i": "links two sentences on the same topic"
+          "tugni": "to agree"
+      "ma'a tugni":
+        native: "We agree."
+        bases:
+          "ma'a": "we (you and I and some other(s))"
+          "tugni": "to agree"
+  "jbo-0680":
+    native: "idea"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (idea abstract) is an idea/concept/thought about x2 (object/abstract) by thinker x3. Sourced: Wiktionary Lojban entry \"sidbo\" (Appendix:Lojban/sidbo, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "pu xlali sidbo":
+        native: "It was a bad idea."
+        bases:
+          "pu": "before"
+          "xlali": "bad"
+          "sidbo": "idea"
+      "mi nelci le sidbo":
+        native: "I love the idea."
+        bases:
+          "mi": "I; me (the speaker)"
+          "nelci": "like, fond of, has a taste for"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "sidbo": "idea"
+  "jbo-0681":
+    native: "it is true that"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: it is true that, indeed. Selma'o NA. Sourced: Wiktionary Lojban entry \"ja'a\" (Appendix:Lojban/ja'a, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi ja'a bajra":
+        native: "I do run."
+        bases:
+          "mi": "I; me (the speaker)"
+          "ja'a": "it is true that"
+          "bajra": "to run"
+      "mi ja'a fengu ca":
+        native: "I'm really angry right now."
+        bases:
+          "mi": "I; me (the speaker)"
+          "ja'a": "it is true that"
+          "fengu": "angry"
+          "ca": "during, while"
+  "jbo-0682":
+    native: "by the way"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"ta'o\" (Appendix:Lojban/ta'o, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ta'o do ma nanca":
+        native: "By the way, how old are you?"
+        bases:
+          "ta'o": "by the way"
+          "do": "you (the listener)"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "nanca": "year"
+      "ta'o do xabju ma":
+        native: "By the way, where do you live?"
+        bases:
+          "ta'o": "by the way"
+          "do": "you (the listener)"
+          "xabju": "to dwell, live, reside"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+  "jbo-0683":
+    native: "for example"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"mu'a\" (Appendix:Lojban/mu'a, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mu'a ti penbi":
+        native: "For example, this is a pen."
+        bases:
+          "mu'a": "for example"
+          "ti": "this, these"
+          "penbi": "pen"

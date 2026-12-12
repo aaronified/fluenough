@@ -164,21 +164,24 @@ units:
     reading_passages:
       - { id: "place-chart", text: { "en": "A chart of klama's five places, x1 to x5, with a word in each" } }
   # xu, ma, mo, xo and the answers go'i and na go'i.
-  - planned: { id: "jbo-questions", theme: "questions", words: 12 }
+  - decks: ["jbo-questions", "*"]
+    words: 5
     listening_passages:
       - { id: "asking-around", text: { "en": "Asking who, what and how many with ma, mo and xo, and answering go'i" } }
     reading_passages:
       - { id: "question-card", text: { "en": "A card of short questions a newcomer asks, each with its answer" } }
   # COI and DOI, the vocatives: coi, co'o, doi, fi'i, re'i, mu'o, be'e,
   # ju'i, je'e, ki'e, ta'a, nu'e; and the names that follow la and doi.
-  - planned: { id: "jbo-addressing", theme: "addressing", words: 15 }
+  - decks: ["jbo-addressing", "*"]
+    words: 4
     listening_passages:
       - { id: "meeting-a-speaker", text: { "en": "Greeting a new speaker, giving your name with mi'e and asking theirs" } }
     reading_passages:
       - { id: "name-badges", text: { "en": "Name badges at a meeting, each a name in Lojban spelling with its pauses" } }
   # KOhA: mi, do, mi'o, mi'a, ma'a, do'o, ti, ta, tu, ko'a to ko'u, ri, ra,
   # ru; and prenu, nanmu, ninmu, verba, nakni, fetsi.
-  - planned: { id: "jbo-pronouns", theme: "pronouns", words: 25 }
+  - decks: ["jbo-pronouns", "*"]
+    words: 9
     listening_passages:
       - { id: "who-is-who", text: { "en": "Pointing out who is who at a family gathering: ti, ta and tu, mi and do" } }
     reading_passages:
@@ -186,14 +189,16 @@ units:
   # The family's gismu: mamta, patfu, bersa, tixnu, bruna, mensi, tamne,
   # rirni, speni, famti, dzena. Their lujvo (e.g. for grandparents) are
   # built in A2's lujvo rules and counted there as forms.
-  - planned: { id: "jbo-family", theme: "family", words: 25 }
+  - decks: ["jbo-family", "*"]
+    words: 13
     listening_passages:
       - { id: "my-family", text: { "en": "Someone describes the people in a family photo, each with its place: x1 is the mother of x2" } }
     reading_passages:
       - { id: "family-tree", text: { "en": "A small family tree with names and relations" } }
   # PA: no, pa, re, ci, vo, mu, xa, ze, bi, so; bigger numbers are digit
   # strings (pano is ten, pare twelve, reno twenty).
-  - planned: { id: "jbo-numbers-1-20", theme: "numbers-1-20", words: 12 }
+  - decks: ["jbo-numbers-1-20", "*"]
+    words: 8
     listening_passages:
       - { id: "counting-aloud", text: { "en": "Counting objects aloud, from one to twenty, digit by digit" } }
     reading_passages:
@@ -209,7 +214,8 @@ units:
   # The commonest gismu, each with its places: klama, citka, pinxe,
   # viska, tirna, tavla, cusku, djuno, jimpe, djica, nelci, gasnu, zbasu,
   # dunda, lebna, ponse, sipna, tadni, ctuca, gunka.
-  - planned: { id: "jbo-everyday-verbs", theme: "everyday-verbs", words: 45 }
+  - decks: ["jbo-everyday-verbs", "*"]
+    words: 45
     listening_passages:
       - { id: "morning-routine", text: { "en": "A mother says what each person in the house does in the morning" } }
     reading_passages:
@@ -225,26 +231,30 @@ units:
       - { id: "habit-survey", text: { "en": "A short survey about everyday habits" } }
   # The quantifiers of PA: ro, su'o, so'i, so'u, so'a, piro, pisu'o, du'e,
   # mo'a, rau; and klani, mutce, cmalu.
-  - planned: { id: "jbo-quantities", theme: "quantities", words: 25 }
+  - decks: ["jbo-quantities", "*"]
+    words: 7
     listening_passages:
       - { id: "at-the-grocers", text: { "en": "Asking how much and how many at a grocer's" } }
     reading_passages:
       - { id: "recipe-amounts", text: { "en": "A recipe card with amounts" } }
   # Property gismu: barda, cmalu, melbi, xamgu, xlali, glare, lenku,
   # clani, tordu, sutra, masno, nandu, frili, cnino, slabu, gleki, badri.
-  - planned: { id: "jbo-describing", theme: "describing", words: 45 }
+  - decks: ["jbo-describing", "*"]
+    words: 70
     listening_passages:
       - { id: "how-are-you-feeling", text: { "en": "A friend asks how you feel today, and you answer" } }
     reading_passages:
       - { id: "postcard-from-the-coast", text: { "en": "A short postcard: the weather and the food" } }
   # FAhA and VA: zu'a, ri'u, ga'u, ni'a, ne'a, ne'i, be'a, ca'u, ti'a, vi,
   # va, vu; and nenri, sruri, crane, trixe.
-  - planned: { id: "jbo-location", theme: "location", words: 25 }
+  - decks: ["jbo-location", "*"]
+    words: 5
     listening_passages:
       - { id: "where-are-my-keys", text: { "en": "Looking for keys: here, there, in, on, under, beside" } }
     reading_passages:
       - { id: "room-description", text: { "en": "A short description of a room and where its furniture is" } }
-  - planned: { id: "jbo-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["jbo-more-verbs", "*"]
+    words: 70
     listening_passages:
       - { id: "after-work", text: { "en": "Two friends say what they do after work" } }
     reading_passages:
@@ -295,7 +305,8 @@ units:
       - { id: "status-messages", text: { "en": "Short status messages: who is where, doing what, and when" } }
   # 6. Then the other A1 themes, each its words, its rules, then its
   # sentences.
-  - planned: { id: "jbo-work", theme: "work", words: 30 }
+  - decks: ["jbo-work", "*"]
+    words: 18
     listening_passages:
       - { id: "what-do-you-do", text: { "en": "Two people ask each other what they do for a living" } }
     reading_passages:
@@ -325,7 +336,8 @@ units:
       - { id: "shopping-list", text: { "en": "A handwritten shopping list" } }
   # The food gismu (cidja, rectu, nanba, ladru, djacu, tcati, ckafi,
   # grute, plise, badna) and the fu'ivla for foods no gismu names.
-  - planned: { id: "jbo-food", theme: "food", words: 40 }
+  - decks: ["jbo-food", "*"]
+    words: 27
     listening_passages:
       - { id: "ordering-a-meal", text: { "en": "Choosing dishes from a menu" } }
     reading_passages:
@@ -337,7 +349,8 @@ units:
       - { id: "a-dog-called-bear", text: { "en": "A child introduces a dog named la cribe, and says lo cribe means any bear" } }
     reading_passages:
       - { id: "guest-list", text: { "en": "A guest list of names in Lojban spelling, each after la" } }
-  - planned: { id: "jbo-transport", theme: "transport", words: 25 }
+  - decks: ["jbo-transport", "*"]
+    words: 15
     listening_passages:
       - { id: "bus-stop", text: { "en": "Asking which bus goes to the centre: the fifth place of klama" } }
     reading_passages:
@@ -353,12 +366,14 @@ units:
       - { id: "where-it-is", text: { "en": "Saying where things happen: vi, va, vu, ne'i, zu'a" } }
     reading_passages:
       - { id: "museum-plan", text: { "en": "A museum plan: what is beside, above and behind what" } }
-  - planned: { id: "jbo-body", theme: "body", words: 35 }
+  - decks: ["jbo-body", "*"]
+    words: 13
     listening_passages:
       - { id: "at-the-doctors", text: { "en": "Telling a doctor where it hurts" } }
     reading_passages:
       - { id: "stretching-chart", text: { "en": "A chart of simple morning stretches" } }
-  - planned: { id: "jbo-places", theme: "places", words: 35 }
+  - decks: ["jbo-places", "*"]
+    words: 6
     listening_passages:
       - { id: "walk-to-the-market", text: { "en": "A neighbour names the places you pass on the way to the market" } }
     reading_passages:
@@ -370,7 +385,8 @@ units:
       - { id: "pretty-house", text: { "en": "A child builds two-word tanru from known gismu: barda zdani, sutra karce" } }
     reading_passages:
       - { id: "tanru-labels", text: { "en": "Shop signs that are two-word tanru, each with what it means" } }
-  - planned: { id: "jbo-home", theme: "home", words: 35 }
+  - decks: ["jbo-home", "*"]
+    words: 14
     listening_passages:
       - { id: "a-flat-tour", text: { "en": "A tour of a flat, room by room" } }
     reading_passages:
@@ -381,7 +397,8 @@ units:
       - { id: "the-one-who", text: { "en": "Describing people by what they do: lo prenu poi klama, the person who goes" } }
     reading_passages:
       - { id: "lost-cat-notice", text: { "en": "A notice about a lost cat that lives in a red house" } }
-  - planned: { id: "jbo-time", theme: "time", words: 25 }
+  - decks: ["jbo-time", "*"]
+    words: 27
     listening_passages:
       - { id: "what-time-is-it", text: { "en": "Asking and telling the time" } }
     reading_passages:
@@ -425,7 +442,8 @@ units:
       - { id: "short-forms", text: { "en": "A teacher gives a gismu and the class gives its short rafsi: bangu, bau; zdani, zda" } }
     reading_passages:
       - { id: "rafsi-chart", text: { "en": "A chart of known gismu and their rafsi" } }
-  - planned: { id: "jbo-clothes", theme: "clothes", words: 30 }
+  - decks: ["jbo-clothes", "*"]
+    words: 17
     listening_passages:
       - { id: "choosing-a-shirt", text: { "en": "Choosing a colour and a size in a clothes shop" } }
     reading_passages:
@@ -438,12 +456,14 @@ units:
     reading_passages:
       - { id: "truth-table-card", text: { "en": "A card showing .e, .a, .o and .u, each with a short example" } }
   # Animals: gismu, and fu'ivla for animals no gismu names.
-  - planned: { id: "jbo-animals", theme: "animals", words: 35 }
+  - decks: ["jbo-animals", "*"]
+    words: 15
     listening_passages:
       - { id: "a-farm-visit", text: { "en": "A child names the animals seen on a visit to a farm" } }
     reading_passages:
       - { id: "zoo-board", text: { "en": "A zoo board with each animal and what it eats" } }
-  - planned: { id: "jbo-weather", theme: "weather", words: 30 }
+  - decks: ["jbo-weather", "*"]
+    words: 9
     listening_passages:
       - { id: "weather-forecast", text: { "en": "A forecast: sun, rain and wind" } }
     reading_passages:
@@ -455,7 +475,8 @@ units:
       - { id: "building-words", text: { "en": "Two speakers build new lujvo from known gismu and say where the r, n or y goes" } }
     reading_passages:
       - { id: "new-words-list", text: { "en": "A list of lujvo built from known gismu, each split into its rafsi" } }
-  - planned: { id: "jbo-things", theme: "things", words: 40 }
+  - decks: ["jbo-things", "*"]
+    words: 70
     listening_passages:
       - { id: "packing-for-a-trip", text: { "en": "Two people pack a bag for a trip" } }
     reading_passages:
@@ -503,7 +524,8 @@ units:
       - { id: "happy-or-not", text: { "en": "One attitudinal said with sai, ru'e, cu'i and nai, and how each changes it" } }
     reading_passages:
       - { id: "feelings-scale", text: { "en": "A chart of attitudinals from nai through cu'i to cai" } }
-  - planned: { id: "jbo-school", theme: "school", words: 35 }
+  - decks: ["jbo-school", "*"]
+    words: 18
     listening_passages:
       - { id: "school-day", text: { "en": "A child describes the school day" } }
     reading_passages:
@@ -515,7 +537,8 @@ units:
       - { id: "i-like-swimming", text: { "en": "Saying what you like doing and what you know: mi nelci lo nu limna, mi djuno lo du'u" } }
     reading_passages:
       - { id: "wish-list", text: { "en": "A wish list, each line mi djica lo nu" } }
-  - planned: { id: "jbo-hobbies", theme: "hobbies", words: 35 }
+  - decks: ["jbo-hobbies", "*"]
+    words: 10
     listening_passages:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they do at weekends" } }
     reading_passages:
@@ -555,12 +578,14 @@ units:
       - { id: "it-starts", text: { "en": "A concert: the music co'a starts, ca'o goes on and co'u stops" } }
     reading_passages:
       - { id: "progress-board", text: { "en": "A project board: not started, in progress, finished" } }
-  - planned: { id: "jbo-verbs-3", theme: "verbs-3", words: 45 }
+  - decks: ["jbo-verbs-3", "*"]
+    words: 49
     listening_passages:
       - { id: "a-busy-day", text: { "en": "Someone lists everything they did in a day" } }
     reading_passages:
       - { id: "diary-entry", text: { "en": "A short diary entry" } }
-  - planned: { id: "jbo-phone", theme: "phone", words: 25 }
+  - decks: ["jbo-phone", "*"]
+    words: 3
     listening_passages:
       - { id: "phone-call", text: { "en": "A phone call to arrange a meeting" } }
     reading_passages:
@@ -577,12 +602,14 @@ units:
       - { id: "because-and-but", text: { "en": "Saying what you did and what you did not: mi citka gi'e pinxe" } }
     reading_passages:
       - { id: "excuse-note", text: { "en": "A short note explaining why someone could not come" } }
-  - planned: { id: "jbo-nature", theme: "nature", words: 40 }
+  - decks: ["jbo-nature", "*"]
+    words: 18
     listening_passages:
       - { id: "walk-by-the-river", text: { "en": "Two people describe a walk by the river at dusk" } }
     reading_passages:
       - { id: "park-signs", text: { "en": "Signs in a park" } }
-  - planned: { id: "jbo-adjectives-2", theme: "adjectives-2", words: 35 }
+  - decks: ["jbo-adjectives-2", "*"]
+    words: 29
     listening_passages:
       - { id: "describing-a-room", text: { "en": "Describing a rented room" } }
     reading_passages:
@@ -594,14 +621,16 @@ units:
       - { id: "office-notice", text: { "en": "An office notice about a meeting" } }
   # Countries, peoples and languages: the gismu that name cultures (merko,
   # glico, xispo, jungo, xindo), lujvo with gugde and bangu, and names.
-  - planned: { id: "jbo-geography", theme: "geography", words: 30 }
+  - decks: ["jbo-geography", "*"]
+    words: 11
     listening_passages:
       - { id: "where-speakers-live", text: { "en": "Speakers on a call say which countries and cities they come from" } }
     reading_passages:
       - { id: "world-map-caption", text: { "en": "A map caption naming countries, their peoples and their languages" } }
     milestone: "A2"
   # B1: the themes and grammar of the CEFR's B1.
-  - planned: { id: "jbo-health", theme: "health", words: 40 }
+  - decks: ["jbo-health", "*"]
+    words: 5
     listening_passages:
       - { id: "doctor-call", text: { "en": "Booking a doctor's appointment by phone" } }
     reading_passages:
@@ -613,7 +642,8 @@ units:
       - { id: "how-tall", text: { "en": "Comparing people by a property and an amount: lo ka clani, lo ni clani" } }
     reading_passages:
       - { id: "quality-poster", text: { "en": "A school poster on kindness and honesty, each a ka abstraction" } }
-  - planned: { id: "jbo-feelings", theme: "feelings", words: 40 }
+  - decks: ["jbo-feelings", "*"]
+    words: 29
     listening_passages:
       - { id: "a-hard-week", text: { "en": "A friend says how the week made them feel" } }
     reading_passages:
@@ -630,7 +660,8 @@ units:
       - { id: "radio-news", text: { "en": "A short news bulletin" } }
     reading_passages:
       - { id: "headline-list", text: { "en": "A list of headlines" } }
-  - planned: { id: "jbo-opinions", theme: "opinions", words: 40 }
+  - decks: ["jbo-opinions", "*"]
+    words: 14
     listening_passages:
       - { id: "agreeing-and-disagreeing", text: { "en": "Two friends agree and disagree politely over coffee" } }
     reading_passages:
@@ -665,7 +696,8 @@ units:
       - { id: "i-dont-know-who", text: { "en": "Saying what you do not know: who came, where and when" } }
     reading_passages:
       - { id: "faq-page", text: { "en": "A short page of questions a newcomer asks" } }
-  - planned: { id: "jbo-government", theme: "government", words: 30 }
+  - decks: ["jbo-government", "*"]
+    words: 11
     listening_passages:
       - { id: "at-the-office", text: { "en": "Asking an officer which document is needed" } }
     reading_passages:
@@ -791,7 +823,8 @@ units:
       - { id: "a-long-story", text: { "en": "A story told in a sequence of events" } }
     reading_passages:
       - { id: "short-story", text: { "en": "A short story with a turn" } }
-  - planned: { id: "jbo-abstract-words", theme: "abstract-words", words: 40 }
+  - decks: ["jbo-abstract-words", "*"]
+    words: 56
     listening_passages:
       - { id: "a-discussion", text: { "en": "A short discussion of an idea" } }
     reading_passages:

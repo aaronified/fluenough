@@ -1,0 +1,60 @@
+schema: 1
+id: "jbo-health"
+part: "core"
+kind: "vocab"
+language: { code: "jbo", iso639_3: "jbo", name: "Lojban", script: "latin", icon: "Lo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Lojban entries (Appendix:Lojban namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "health"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "jbo-0636"
+    target: "bilma"
+    ipa: "ˈbilma"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ra bilma", bases: [{ word: "ra", ref: "jbo-0041" }, { word: "bilma", ref: "jbo-0636" }], source: "Tatoeba sentence #692876 by arihato, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/692876)" }
+      - { target: "mi bilma", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "bilma", ref: "jbo-0636" }], source: "Tatoeba sentence #795342 by kuroshahshu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/795342)" }
+  - id: "jbo-0637"
+    target: "xrani"
+    ipa: "ˈxra.ni"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "so'i prenu mi jai xrani", bases: [{ word: "so'i", ref: "jbo-0118" }, { word: "prenu", ref: "jbo-0428" }, { word: "mi", ref: "jbo-0003" }, { word: "jai", base: "jai" }, { word: "xrani", ref: "jbo-0637" }], source: "Tatoeba sentence #701802 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/701802)" }
+      - { target: "su'o prenu cu se xrani", bases: [{ word: "su'o", ref: "jbo-0117" }, { word: "prenu", ref: "jbo-0428" }, { word: "cu", ref: "jbo-0696" }, { word: "se", ref: "jbo-0699" }, { word: "xrani", ref: "jbo-0637" }], source: "Tatoeba sentence #8723424 by shou, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8723424)" }
+  - id: "jbo-0638"
+    target: "spita"
+    ipa: "ˈspita"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ti spita", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "spita", ref: "jbo-0638" }], source: "Tatoeba sentence #2611034 by temlat, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2611034)" }
+      - { target: "ti mo spita", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "mo", ref: "jbo-0033" }, { word: "spita", ref: "jbo-0638" }], source: "Tatoeba sentence #4187407 by Wuzzy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4187407)" }
+  - id: "jbo-0639"
+    target: "vasxu"
+    ipa: "ˈvas.xu"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ko vasxu", bases: [{ word: "ko", ref: "jbo-0040" }, { word: "vasxu", ref: "jbo-0639" }], source: "Tatoeba sentence #11999628 by Theocracy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11999628)" }
+      - { target: "ko vasxu cnano", bases: [{ word: "ko", ref: "jbo-0040" }, { word: "vasxu", ref: "jbo-0639" }, { word: "cnano", ref: "jbo-0743" }], source: "Tatoeba sentence #2577918 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2577918)" }
+  - id: "jbo-0640"
+    target: "vindu"
+    ipa: "ˈvin.du"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "morsi vindu", bases: [{ word: "morsi", ref: "jbo-0128" }, { word: "vindu", ref: "jbo-0640" }], source: "Tatoeba sentence #1929175 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1929175)" }
+      - { target: "lo nu jamna cu vindu le terdi", bases: [{ word: "lo", ref: "jbo-0695" }, { word: "nu", ref: "jbo-0698" }, { word: "jamna", ref: "jbo-0687" }, { word: "cu", ref: "jbo-0696" }, { word: "vindu", ref: "jbo-0640" }, { word: "le", ref: "jbo-0700" }, { word: "terdi", ref: "jbo-0581" }], source: "Tatoeba sentence #1932280 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1932280)" }

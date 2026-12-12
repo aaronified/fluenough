@@ -1,0 +1,462 @@
+schema: 1
+id: "jbo-en-time"
+kind: "layer"
+core: "jbo-time"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Time and days"
+license: "CC-BY-SA-4.0"
+description: "Time and days: pu, ca, ba, ca'o, ba'o, mo'u, co'u, nanca. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0360":
+    native: "before"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: indicates past tense. Selma'o PU. Sourced: Wiktionary Lojban entry \"pu\" (Appendix:Lojban/pu, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "pu snuti":
+        native: "There has been an accident."
+        bases:
+          "pu": "before"
+          "snuti": "accident"
+      "pu cmalu":
+        native: "It was small."
+        bases:
+          "pu": "before"
+          "cmalu": "small"
+  "jbo-0361":
+    native: "during, while"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: indicates present tense. Selma'o PU. Sourced: Wiktionary Lojban entry \"ca\" (Appendix:Lojban/ca, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ca jalge":
+        native: "There are consequences."
+        bases:
+          "ca": "during, while"
+          "jalge": "result"
+      "critu ca":
+        native: "It's fall now."
+        bases:
+          "critu": "autumn"
+          "ca": "during, while"
+  "jbo-0362":
+    native: "after"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: indicates future tense. Selma'o PU. Sourced: Wiktionary Lojban entry \"ba\" (Appendix:Lojban/ba, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ba banli":
+        native: "This'll be great."
+        bases:
+          "ba": "after"
+          "banli": "great"
+      "ba cinri":
+        native: "This'll be interesting."
+        bases:
+          "ba": "after"
+          "cinri": "to interest, be interesting"
+  "jbo-0363":
+    native: "to continue"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: to continue (to be in the process of). Selma'o ZAhO. Sourced: Wiktionary Lojban entry \"ca'o\" (Appendix:Lojban/ca'o, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ca'o banro":
+        native: "It's getting larger."
+        bases:
+          "ca'o": "to continue"
+          "banro": "to grow"
+      "ca'o carvi":
+        native: "It is raining."
+        bases:
+          "ca'o": "to continue"
+          "carvi": "to rain"
+  "jbo-0364":
+    native: "to be no longer (doing something)"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: to be no longer . Selma'o ZAhO. Sourced: Wiktionary Lojban entry \"ba'o\" (Appendix:Lojban/ba'o, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ba'o co'a":
+        native: "It has begun."
+        bases:
+          "ba'o": "to be no longer (doing something)"
+          "co'a": "to begin"
+      "mi ba'o klama":
+        native: "I have gone."
+        bases:
+          "mi": "I; me (the speaker)"
+          "ba'o": "to be no longer (doing something)"
+          "klama": "goes to; comes to (x1 goes to x2)"
+  "jbo-0365":
+    native: "to finish, to complete (to be at the natural ending point of)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"mo'u\" (Appendix:Lojban/mo'u, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi mo'u ctuca":
+        native: "I am done teaching."
+        bases:
+          "mi": "I; me (the speaker)"
+          "mo'u": "to finish, to complete (to be at the natural ending point of)"
+          "ctuca": "to teach"
+      ".i mo'u vecnu":
+        native: "Sold!"
+        bases:
+          ".i": "links two sentences on the same topic"
+          "mo'u": "to finish, to complete (to be at the natural ending point of)"
+          "vecnu": "to sell, vend"
+  "jbo-0366":
+    native: "ceased"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"co'u\" (Appendix:Lojban/co'u, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "co'u za'o carvi":
+        native: "The rain stopped at last."
+        bases:
+          "co'u": "ceased"
+          "za'o": "still"
+          "carvi": "to rain"
+      "ko co'u sipna":
+        native: "Get up."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "co'u": "ceased"
+          "sipna": "asleep"
+  "jbo-0367":
+    native: "year"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"nanca\" (Appendix:Lojban/nanca, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "cnino nanca":
+        native: "It's a new year."
+        bases:
+          "cnino": "new"
+          "nanca": "year"
+      "do ma nanca":
+        native: "How old are you?"
+        bases:
+          "do": "you (the listener)"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "nanca": "year"
+  "jbo-0368":
+    native: "day"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is x2 full days in duration (default is 1 day) by standard x3;. Sourced: Wiktionary Lojban entry \"djedi\" (Appendix:Lojban/djedi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "tatpi le nu djedi":
+        native: "The day was exhausting."
+        bases:
+          "tatpi": "tired"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "nu": "denotes the following bridi as an event"
+          "djedi": "day"
+      "ca le djedi pu glare":
+        native: "The day was hot."
+        bases:
+          "ca": "during, while"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "djedi": "day"
+          "pu": "before"
+          "glare": "hot"
+  "jbo-0369":
+    native: "instantaneous-to-short distance in time"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"zi\" (Appendix:Lojban/zi, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "zi vensa":
+        native: "Spring will be here soon."
+        bases:
+          "zi": "instantaneous-to-short distance in time"
+          "vensa": "spring"
+      "xu do zi cliva":
+        native: "Are you leaving soon?"
+        bases:
+          "xu": "indicates a yes-no question"
+          "do": "you (the listener)"
+          "zi": "instantaneous-to-short distance in time"
+          "cliva": "to leave, go away, depart"
+  "jbo-0370":
+    native: "late"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (event) is late by standard x2. Sourced: Wiktionary Lojban entry \"lerci\" (Appendix:Lojban/lerci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "dukse lerci":
+        native: "It is too late."
+        bases:
+          "dukse": "excess"
+          "lerci": "late"
+      "mi milxe lerci":
+        native: "I'm a bit late."
+        bases:
+          "mi": "I; me (the speaker)"
+          "milxe": "mild, non-extreme, gentle"
+          "lerci": "late"
+  "jbo-0371":
+    native: "nighttime"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a nighttime of day x2 at location x3; x1 is at night or nocturnal. Sourced: Wiktionary Lojban entry \"nicte\" (Appendix:Lojban/nicte, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "pu nicte":
+        native: "It was night."
+        bases:
+          "pu": "before"
+          "nicte": "nighttime"
+      "pei ca lo ca nicte":
+        native: "How about tonight?"
+        bases:
+          "pei": "attitudinal question"
+          "ca": "during, while"
+          "lo": "a, some"
+          "nicte": "nighttime"
+  "jbo-0372":
+    native: "hour"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is x2 hours in duration (default: 1 hour) by standard x3. Sourced: Wiktionary Lojban entry \"cacra\" (Appendix:Lojban/cacra, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo jipci pu se cacra lo lorxu":
+        native: "The chickens were killed by a fox."
+        bases:
+          "lo": "a, some"
+          "jipci": "chicken"
+          "pu": "before"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "cacra": "hour"
+          "lorxu": "fox"
+  "jbo-0373":
+    native: "morning"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a morning of day x2 at location x3. Sourced: Wiktionary Lojban entry \"cerni\" (Appendix:Lojban/cerni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "cerni coi":
+        native: "Good morning!"
+        bases:
+          "cerni": "morning"
+          "coi": "hello"
+      "xa'o cerni":
+        native: "It is already morning."
+        bases:
+          "xa'o": "to start prematurely, to begin earlier than expected"
+          "cerni": "morning"
+  "jbo-0374":
+    native: "clock"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is clock/watch/timer measuring time units x2 to precision x3 with timing mechanism/method x4. Sourced: Wiktionary Lojban entry \"junla\" (Appendix:Lojban/junla, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "cikre lo junla":
+        native: "Fix the clock."
+        bases:
+          "cikre": "to fix"
+          "lo": "a, some"
+          "junla": "clock"
+      "ma jdima lo vi junla":
+        native: "What is the price of this watch?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "jdima": "price"
+          "lo": "a, some"
+          "vi": "here at"
+          "junla": "clock"
+  "jbo-0375":
+    native: "time of day"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 [hours, minutes, seconds] is the time/hour of state/event x2 on day x3 at location x4, by calendar x5. Sourced: Wiktionary Lojban entry \"tcika\" (Appendix:Lojban/tcika, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma tcika":
+        native: "What time is it please?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "tcika": "time of day"
+      "ma ti tcika":
+        native: "What time is it?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "ti": "this, these"
+          "tcika": "time of day"
+  "jbo-0376":
+    native: "early"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (event) is early by standard x2. Sourced: Wiktionary Lojban entry \"clira\" (Appendix:Lojban/clira, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko clira klama lo zdani":
+        native: "Come home early."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "clira": "early"
+          "klama": "goes to; comes to (x1 goes to x2)"
+          "lo": "a, some"
+          "zdani": "house; building (x1 is a house for x2)"
+      "mi pu co'a clira cikna":
+        native: "I got up early."
+        bases:
+          "mi": "I; me (the speaker)"
+          "pu": "before"
+          "co'a": "to begin"
+          "clira": "early"
+          "cikna": "awake, alert, conscious"
+  "jbo-0377":
+    native: "minute"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is x2 minutes in duration (default is 1 minute) by standard x3. Sourced: Wiktionary Lojban entry \"mentu\" (Appendix:Lojban/mentu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0378":
+    native: "time"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is the time-duration/interval/period/[elapsed time] from time/event x2 to time/event x3. Sourced: Wiktionary Lojban entry \"temci\" (Appendix:Lojban/temci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo jai temci cu jdini":
+        native: "Time is money."
+        bases:
+          "lo": "a, some"
+          "jai": "replaces x1 with a raised sumti: to be associated with"
+          "temci": "time"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "jdini": "money"
+      "mi ti co'e ca lo mi zifre temci":
+        native: "This is what I do in my spare time."
+        bases:
+          "mi": "I; me (the speaker)"
+          "ti": "this, these"
+          "co'e": "unspecified bridi relationship"
+          "ca": "during, while"
+          "lo": "a, some"
+          "zifre": "free"
+          "temci": "time"
+  "jbo-0379":
+    native: "week"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is x2 weeks in duration (default is 1 week) by standard x3. Sourced: Wiktionary Lojban entry \"jeftu\" (Appendix:Lojban/jeftu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "do ma zukte ca lo pu zi jeftu":
+        native: "What have you been doing this week?"
+        bases:
+          "do": "you (the listener)"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "zukte": "act for purpose/goal/end"
+          "ca": "during, while"
+          "lo": "a, some"
+          "pu": "before"
+          "zi": "instantaneous-to-short distance in time"
+          "jeftu": "week"
+  "jbo-0380":
+    native: "often"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 often/frequently occurs by standard x2. Sourced: Wiktionary Lojban entry \"cafne\" (Appendix:Lojban/cafne, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ca banzu cafne":
+        native: "It's now fairly common."
+        bases:
+          "ca": "during, while"
+          "banzu": "to suffice"
+          "cafne": "often"
+      "xu do cafne klaku":
+        native: "Do you cry often?"
+        bases:
+          "xu": "indicates a yes-no question"
+          "do": "you (the listener)"
+          "cafne": "often"
+          "klaku": "to weep"
+  "jbo-0381":
+    native: "month"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"masti\" (Appendix:Lojban/masti, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0382":
+    native: "space-time object/thing"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a material object enduring in space-time; x1 is a thing. Sourced: Wiktionary Lojban entry \"dacti\" (Appendix:Lojban/dacti, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo vi dacti ku xamgu":
+        native: "This thing is good."
+        bases:
+          "lo": "a, some"
+          "vi": "here at"
+          "dacti": "space-time object/thing"
+          "ku": "terminates a description, modal or negator sumti"
+          "xamgu": "good (x1 is good)"
+      "ko dunda lei dacti mi":
+        native: "Give me those things."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "dunda": "gives, donates, grants gift"
+          "lei": "the mass of individuals described as"
+          "dacti": "space-time object/thing"
+          "mi": "I; me (the speaker)"
+  "jbo-0383":
+    native: "to future"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is in the future of, later than and/or after x2; x1 is latter and x2 is former. Sourced: Wiktionary Lojban entry \"balvi\" (Appendix:Lojban/balvi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi balvi ckire":
+        native: "Thank you in advance."
+        bases:
+          "mi": "I; me (the speaker)"
+          "balvi": "to future"
+          "ckire": "grateful, thankful, appreciative"
+      "mi ckire fi lo balvi":
+        native: "Thanks in advance."
+        bases:
+          "mi": "I; me (the speaker)"
+          "ckire": "grateful, thankful, appreciative"
+          "fi": "indicates that the following word or phrase is the x3 sumti"
+          "lo": "a, some"
+          "balvi": "to future"
+  "jbo-0384":
+    native: "date"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is the date (day,week,month,year) of event/state x2, at location x3, by calendar x4. Sourced: Wiktionary Lojban entry \"detri\" (Appendix:Lojban/detri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0385":
+    native: "present"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is current at, in the present of, during, concurrent and/or simultaneous with x2 in time; x1 is occurring and/or existing at the same time as x2; x1 is occurring now. Sourced: Wiktionary Lojban entry \"cabna\" (Appendix:Lojban/cabna, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma cabna lo se srera":
+        native: "When did the error occur?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "cabna": "present"
+          "lo": "a, some"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "srera": "to err"
+  "jbo-0386":
+    native: "evening"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is an evening of day x2 at location x3. Sourced: Wiktionary Lojban entry \"vanci\" (Appendix:Lojban/vanci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "vanci coi .i pei":
+        native: "Good evening, how are you?"
+        bases:
+          "vanci": "evening"
+          "coi": "hello"
+          ".i": "links two sentences on the same topic"
+          "pei": "attitudinal question"
+      "xu do mo'u citka lo vanci sanmi":
+        native: "Have you finished dinner?"
+        bases:
+          "xu": "indicates a yes-no question"
+          "do": "you (the listener)"
+          "mo'u": "to finish, to complete (to be at the natural ending point of)"
+          "citka": "to eat"
+          "lo": "a, some"
+          "vanci": "evening"
+          "sanmi": "meal"

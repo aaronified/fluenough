@@ -1,0 +1,103 @@
+schema: 1
+id: "jbo-en-health"
+kind: "layer"
+core: "jbo-health"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Health and fitness"
+license: "CC-BY-SA-4.0"
+description: "Health and fitness: bilma, xrani, spita, vasxu, vindu. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0636":
+    native: "ill"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is ill, sick and/or diseased with symptoms x2 from disease x3. Sourced: Wiktionary Lojban entry \"bilma\" (Appendix:Lojban/bilma, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ra bilma":
+        native: "It's sick."
+        bases:
+          "ra": "repeats the second-to-last completed sumti"
+          "bilma": "ill"
+      "mi bilma":
+        native: "I am sick."
+        bases:
+          "mi": "I; me (the speaker)"
+          "bilma": "ill"
+  "jbo-0637":
+    native: "to injure"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (event) injures/harms/damages victim x2 in property x3 (ka) resulting in injury x4 (state). Sourced: Wiktionary Lojban entry \"xrani\" (Appendix:Lojban/xrani, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "so'i prenu mi jai xrani":
+        native: "I was hurt by many people."
+        bases:
+          "so'i": "many"
+          "prenu": "person"
+          "mi": "I; me (the speaker)"
+          "jai": "replaces x1 with a raised sumti: to be associated with"
+          "xrani": "to injure"
+      "su'o prenu cu se xrani":
+        native: "There were people with injuries."
+        bases:
+          "su'o": "at least"
+          "prenu": "person"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "xrani": "to injure"
+  "jbo-0638":
+    native: "a hospital"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a hospital treating patient(s) x2 for condition/injuries/disease/illness x3. Sourced: Wiktionary Lojban entry \"spita\" (Appendix:Lojban/spita, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ti spita":
+        native: "This is a hospital."
+        bases:
+          "ti": "this, these"
+          "spita": "a hospital"
+      "ti mo spita":
+        native: "What kind of hospital is this?"
+        bases:
+          "ti": "this, these"
+          "mo": "used as the selbri, the word indicates asking for the selbri."
+          "spita": "a hospital"
+  "jbo-0639":
+    native: "to breathe"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 breathes/respires x2 [gas]. Sourced: Wiktionary Lojban entry \"vasxu\" (Appendix:Lojban/vasxu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko vasxu":
+        native: "Breathe."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "vasxu": "to breathe"
+      "ko vasxu cnano":
+        native: "Breathe normally."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "vasxu": "to breathe"
+          "cnano": "norm"
+  "jbo-0640":
+    native: "poison"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is poisonous/venomous/toxic/a toxin to x2. Sourced: Wiktionary Lojban entry \"vindu\" (Appendix:Lojban/vindu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "morsi vindu":
+        native: "It's a deadly poison!"
+        bases:
+          "morsi": "dead"
+          "vindu": "poison"
+      "lo nu jamna cu vindu le terdi":
+        native: "War is the poison of the world."
+        bases:
+          "lo": "a, some"
+          "nu": "denotes the following bridi as an event"
+          "jamna": "to war"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "vindu": "poison"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "terdi": "earth"

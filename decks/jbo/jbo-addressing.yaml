@@ -1,0 +1,48 @@
+schema: 1
+id: "jbo-addressing"
+part: "core"
+kind: "vocab"
+language: { code: "jbo", iso639_3: "jbo", name: "Lojban", script: "latin", icon: "Lo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Lojban entries (Appendix:Lojban namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "addressing"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "jbo-0036"
+    target: "mi'e"
+    ipa: "ˈmi.he"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mi'e mi", bases: [{ word: "mi'e", ref: "jbo-0036" }, { word: "mi", ref: "jbo-0003" }], source: "Tatoeba sentence #667109 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/667109)" }
+      - { target: "mi'e ma", bases: [{ word: "mi'e", ref: "jbo-0036" }, { word: "ma", ref: "jbo-0031" }], source: "Tatoeba sentence #862295 by User4473, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/862295)" }
+  - id: "jbo-0037"
+    target: "pe'u"
+    ipa: "ˈpe.hu"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "janta pe'u", bases: [{ word: "janta", base: "janta" }, { word: "pe'u", ref: "jbo-0037" }], source: "Tatoeba sentence #2611027 by temlat, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2611027)" }
+      - { target: "pe'u do sanga", bases: [{ word: "pe'u", ref: "jbo-0037" }, { word: "do", ref: "jbo-0004" }, { word: "sanga", ref: "jbo-0271" }], source: "Tatoeba sentence #1119383 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1119383)" }
+  - id: "jbo-0038"
+    target: "ju'i"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ju'i nai", bases: [{ word: "ju'i", ref: "jbo-0038" }, { word: "nai", ref: "jbo-0002" }], source: "Tatoeba sentence #13156998 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13156998)" }
+      - { target: "ju'i cu'i sonci", bases: [{ word: "ju'i", ref: "jbo-0038" }, { word: "cu'i", base: "cu'i" }, { word: "sonci", ref: "jbo-0690" }], source: "Tatoeba sentence #2098909 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2098909)" }
+  - id: "jbo-0039"
+    target: "fi'i"
+    ipa: "ˈfi.hi"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "zdani mi'a vau fi'i", bases: [{ word: "zdani", ref: "jbo-0009" }, { word: "mi'a", ref: "jbo-0044" }, { word: "vau", base: "vau" }, { word: "fi'i", ref: "jbo-0039" }], source: "Tatoeba sentence #1948209 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1948209)" }

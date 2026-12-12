@@ -1,0 +1,56 @@
+schema: 1
+id: "jbo-questions"
+part: "core"
+kind: "vocab"
+language: { code: "jbo", iso639_3: "jbo", name: "Lojban", script: "latin", icon: "Lo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Lojban entries (Appendix:Lojban namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "jbo-0031"
+    target: "ma"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mirli ma", bases: [{ word: "mirli", ref: "jbo-0416" }, { word: "ma", ref: "jbo-0031" }], source: "Tatoeba sentence #1098477 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098477)" }
+      - { target: "vi ma", bases: [{ word: "vi", ref: "jbo-0192" }, { word: "ma", ref: "jbo-0031" }], source: "Tatoeba sentence #1098480 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098480)" }
+  - id: "jbo-0032"
+    target: "xu"
+    ipa: "xu"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "xu meljo", bases: [{ word: "xu", ref: "jbo-0032" }, { word: "meljo", base: "meljo" }], source: "Tatoeba sentence #1098182 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098182)" }
+      - { target: "xu ctuca", bases: [{ word: "xu", ref: "jbo-0032" }, { word: "ctuca", ref: "jbo-0269" }], source: "Tatoeba sentence #1098221 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098221)" }
+  - id: "jbo-0033"
+    target: "mo"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ko mo", bases: [{ word: "ko", ref: "jbo-0040" }, { word: "mo", ref: "jbo-0033" }], source: "Tatoeba sentence #1097927 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1097927)" }
+      - { target: ".oi mo", bases: [{ word: ".oi", ref: "jbo-0659" }, { word: "mo", ref: "jbo-0033" }], source: "Tatoeba sentence #1937473 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1937473)" }
+  - id: "jbo-0034"
+    target: "pei"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "pei citka", bases: [{ word: "pei", ref: "jbo-0034" }, { word: "citka", ref: "jbo-0285" }], source: "Tatoeba sentence #3721676 by ravas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3721676)" }
+      - { target: ".ui pei", bases: [{ word: ".ui", ref: "jbo-0021" }, { word: "pei", ref: "jbo-0034" }], source: "Tatoeba sentence #3766072 by Wuzzy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3766072)" }
+  - id: "jbo-0035"
+    target: "xo"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "xo prenu", bases: [{ word: "xo", ref: "jbo-0035" }, { word: "prenu", ref: "jbo-0428" }], source: "Tatoeba sentence #4702955 by selpahi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4702955)" }
+      - { target: "xo plise", bases: [{ word: "xo", ref: "jbo-0035" }, { word: "plise", ref: "jbo-0288" }], source: "Tatoeba sentence #607477 by remod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/607477)" }

@@ -1,0 +1,62 @@
+schema: 1
+id: "jbo-en-phone"
+kind: "layer"
+core: "jbo-phone"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Phone"
+license: "CC-BY-SA-4.0"
+description: "Phone: fonxa, nuzba, mrilu. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0575":
+    native: "telephone transceiver"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a telephone transceiver and/or modem attached to system and/or network x2. Sourced: Wiktionary Lojban entry \"fonxa\" (Appendix:Lojban/fonxa, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko pilno lo fonxa":
+        native: "Use the telephone."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "pilno": "to use"
+          "lo": "a, some"
+          "fonxa": "telephone transceiver"
+      "lo fonxa cu spofu":
+        native: "The phone is out of order."
+        bases:
+          "lo": "a, some"
+          "fonxa": "telephone transceiver"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "spofu": "broken"
+  "jbo-0576":
+    native: "news"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (du'u) is news/tidings/new information about subject x2 from source x3, to observer x4. Sourced: Wiktionary Lojban entry \"nuzba\" (Appendix:Lojban/nuzba, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "laldo nuzba":
+        native: "That is old news."
+        bases:
+          "laldo": "old, aged"
+          "nuzba": "news"
+      "ma nuzba":
+        native: "What's new?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "nuzba": "news"
+  "jbo-0577":
+    native: "to mail"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 mails/posts [transfer via intermediary service] x2 to recipient address x3 from mailbox/post office/sender address x4 by carrier/network/system x5. Sourced: Wiktionary Lojban entry \"mrilu\" (Appendix:Lojban/mrilu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi ba zi ciska mrilu fi do":
+        native: "I'll write to you soon."
+        bases:
+          "mi": "I; me (the speaker)"
+          "ba": "after"
+          "zi": "instantaneous-to-short distance in time"
+          "ciska": "to write"
+          "mrilu": "to mail"
+          "fi": "indicates that the following word or phrase is the x3 sumti"
+          "do": "you (the listener)"

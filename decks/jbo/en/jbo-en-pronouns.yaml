@@ -1,0 +1,159 @@
+schema: 1
+id: "jbo-en-pronouns"
+kind: "layer"
+core: "jbo-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns and people words"
+license: "CC-BY-SA-4.0"
+description: "Pronouns and people words: ko, ra, ti, ta, mi'a, ri, ma'a, zo'e. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0040":
+    native: "you (imperative: the one told to do it)"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: you. Sourced: Wiktionary Lojban entry \"ko\" (Appendix:Lojban/ko, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko mo":
+        native: "What I am commanding you to do?"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "mo": "used as the selbri, the word indicates asking for the selbri."
+      "ko klama":
+        native: "Come!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "klama": "goes to; comes to (x1 goes to x2)"
+  "jbo-0041":
+    native: "repeats the second-to-last completed sumti"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"ra\" (Appendix:Lojban/ra, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ra xriso":
+        native: "She is a Christian."
+        bases:
+          "ra": "repeats the second-to-last completed sumti"
+          "xriso": "Christian"
+      "ra zabna":
+        native: "Wicked."
+        bases:
+          "ra": "repeats the second-to-last completed sumti"
+          "zabna": "favorable"
+  "jbo-0042":
+    native: "this, these"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"ti\" (Appendix:Lojban/ti, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ti rutni":
+        native: "This is artificial."
+        bases:
+          "ti": "this, these"
+          "rutni": "artifact"
+      "ti racli":
+        native: "It makes sense."
+        bases:
+          "ti": "this, these"
+          "racli": "sane"
+  "jbo-0043":
+    native: "that there"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: that, those. Selma'o KOhA. Sourced: Wiktionary Lojban entry \"ta\" (Appendix:Lojban/ta, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ta bloti":
+        native: "That is a boat."
+        bases:
+          "ta": "that there"
+          "bloti": "boat"
+      "zvati ta":
+        native: "There it is."
+        bases:
+          "zvati": "be present at"
+          "ta": "that there"
+  "jbo-0044":
+    native: "we (me and some other(s) but not you)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"mi'a\" (Appendix:Lojban/mi'a, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi'a ninmu":
+        native: "We are women."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "ninmu": "woman"
+      "mi'a prenu":
+        native: "We're people."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "prenu": "person"
+  "jbo-0045":
+    native: "repeats the most recently completed sumti"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"ri\" (Appendix:Lojban/ri, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ri zabna":
+        native: "Wicked."
+        bases:
+          "ri": "repeats the most recently completed sumti"
+          "zabna": "favorable"
+      "ri klama le zarci":
+        native: "He went to the shop."
+        bases:
+          "ri": "repeats the most recently completed sumti"
+          "klama": "goes to; comes to (x1 goes to x2)"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "zarci": "market"
+  "jbo-0046":
+    native: "we (you and I and some other(s))"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"ma'a\" (Appendix:Lojban/ma'a, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma'a cevni":
+        native: "We're gods."
+        bases:
+          "ma'a": "we (you and I and some other(s))"
+          "cevni": "god"
+      "ma'a cizra":
+        native: "We're strange."
+        bases:
+          "ma'a": "we (you and I and some other(s))"
+          "cizra": "strange"
+  "jbo-0047":
+    native: "something, someone (fills sumti place denoting it as unspecified, but obvious)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"zo'e\" (Appendix:Lojban/zo'e, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "zo'e mucti":
+        native: "This is intangible."
+        bases:
+          "zo'e": "something, someone (fills sumti place denoting it as unspecified, but obvious)"
+          "mucti": "immaterial/nonphysical"
+      "zo'e kansa mi":
+        native: "Someone accompanied me."
+        bases:
+          "zo'e": "something, someone (fills sumti place denoting it as unspecified, but obvious)"
+          "kansa": "to with"
+          "mi": "I; me (the speaker)"
+  "jbo-0048":
+    native: "that yonder"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: that over there. Selma'o KOhA. Sourced: Wiktionary Lojban entry \"tu\" (Appendix:Lojban/tu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "tu cladu tavla":
+        native: "They speak loudly."
+        bases:
+          "tu": "that yonder"
+          "cladu": "loud"
+          "tavla": "to talk/speak about subject"
+      "tu na muzga":
+        native: "That's not a museum."
+        bases:
+          "tu": "that yonder"
+          "na": "it is false that, not"
+          "muzga": "museum"

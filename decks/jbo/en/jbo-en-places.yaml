@@ -1,0 +1,131 @@
+schema: 1
+id: "jbo-en-places"
+kind: "layer"
+core: "jbo-places"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Places"
+license: "CC-BY-SA-4.0"
+description: "Places: zarci, tcadu, gugde, stuzi, panka, xotli. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0340":
+    native: "market"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a market, store, exchange and/or shop selling or trading (for) x2, operated by and/or with participants x3. Sourced: Wiktionary Lojban entry \"zarci\" (Appendix:Lojban/zarci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "le zarci cu barda":
+        native: "The market is big."
+        bases:
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "zarci": "market"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "barda": "big (x1 is big)"
+      "ko klama le zarci":
+        native: "Go to the store!"
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "klama": "goes to; comes to (x1 goes to x2)"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "zarci": "market"
+  "jbo-0341":
+    native: "city"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a town and/or city of metropolitan area x2, in political unit x3, serving hinterland or region x4; x1 is urban. Sourced: Wiktionary Lojban entry \"tcadu\" (Appendix:Lojban/tcadu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma pluta lo tcadu":
+        native: "How do I get to the city?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "pluta": "route/path"
+          "lo": "a, some"
+          "tcadu": "city"
+      "mi xabju lo tcadu":
+        native: "I live in a city."
+        bases:
+          "mi": "I; me (the speaker)"
+          "xabju": "to dwell, live, reside"
+          "lo": "a, some"
+          "tcadu": "city"
+  "jbo-0342":
+    native: "country"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is the country of peoples x2 with land/territory x3; (people/territory relationship). Sourced: Wiktionary Lojban entry \"gugde\" (Appendix:Lojban/gugde, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma gugde do":
+        native: "Which country are you from?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "gugde": "country"
+          "do": "you (the listener)"
+      "ti gugde mi'a ji'e":
+        native: "It's our country, too."
+        bases:
+          "ti": "this, these"
+          "gugde": "country"
+          "mi'a": "we (me and some other(s) but not you)"
+          "ji'e": "up to limit"
+  "jbo-0343":
+    native: "site"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is an inherent/inalienable site/place/position/situation/spot/location of x2 (object/event). Sourced: Wiktionary Lojban entry \"stuzi\" (Appendix:Lojban/stuzi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mo stuzi":
+        native: "What kind of place is it?"
+        bases:
+          "mo": "used as the selbri, the word indicates asking for the selbri."
+          "stuzi": "site"
+      "ti mo stuzi":
+        native: "What kind of place is this?"
+        bases:
+          "ti": "this, these"
+          "mo": "used as the selbri, the word indicates asking for the selbri."
+          "stuzi": "site"
+  "jbo-0344":
+    native: "park"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a park or land reserve managed by community, polity, company x2 for purpose x3. Sourced: Wiktionary Lojban entry \"panka\" (Appendix:Lojban/panka, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "le mi patfu ca'o cadzu le panka":
+        native: "My father is taking a walk in the park."
+        bases:
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "mi": "I; me (the speaker)"
+          "patfu": "father"
+          "ca'o": "to continue"
+          "cadzu": "to walk, stride, pace"
+          "panka": "park"
+      "mi nelci lo nu cadzu lo panka":
+        native: "I like going for a walk in the park."
+        bases:
+          "mi": "I; me (the speaker)"
+          "nelci": "like, fond of, has a taste for"
+          "lo": "a, some"
+          "nu": "denotes the following bridi as an event"
+          "cadzu": "to walk, stride, pace"
+          "panka": "park"
+  "jbo-0345":
+    native: "hotel"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a hotel/inn/hostel at location x2 operated by x3. Sourced: Wiktionary Lojban entry \"xotli\" (Appendix:Lojban/xotli, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi bu'u lo xotli":
+        native: "I'm at the hotel."
+        bases:
+          "mi": "I; me (the speaker)"
+          "bu'u": "at or in the (very) same location and/or spot as"
+          "lo": "a, some"
+          "xotli": "hotel"
+      "mi stali lo ta xotli":
+        native: "I'm staying at that hotel."
+        bases:
+          "mi": "I; me (the speaker)"
+          "stali": "to remain"
+          "lo": "a, some"
+          "ta": "that there"
+          "xotli": "hotel"

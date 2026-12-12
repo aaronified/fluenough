@@ -1,0 +1,367 @@
+schema: 1
+id: "jbo-en-nature"
+kind: "layer"
+core: "jbo-nature"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Nature: trees, land and water"
+license: "CC-BY-SA-4.0"
+description: "Nature: trees, land and water: tricu, xrula, tsani, terdi, xamsi, cmana, rirxe, fagri. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0578":
+    native: "tree"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a tree of species or cultivar x2. Sourced: Wiktionary Lojban entry \"tricu\" (Appendix:Lojban/tricu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ta tricu":
+        native: "That's a tree."
+        bases:
+          "ta": "that there"
+          "tricu": "tree"
+      "ti tricu ma":
+        native: "What kind of trees are those?"
+        bases:
+          "ti": "this, these"
+          "tricu": "tree"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+  "jbo-0579":
+    native: "flower"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a/the flower/blossom/bloom [body-part] of plant/species x2; (adjective:) x1 is floral. Sourced: Wiktionary Lojban entry \"xrula\" (Appendix:Lojban/xrula, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      ".ue melbi xrula":
+        native: "Ah! What a beautiful flower!"
+        bases:
+          ".ue": "whoa, holy moley!, wow (expresses surprise on the part of the speaker)"
+          "melbi": "beautiful"
+          "xrula": "flower"
+      ".i ti melbi xrula":
+        native: "This is a beautiful flower."
+        bases:
+          ".i": "links two sentences on the same topic"
+          "ti": "this, these"
+          "melbi": "beautiful"
+          "xrula": "flower"
+  "jbo-0580":
+    native: "sky"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is an expanse of sky and/or the heavens at place x2. Sourced: Wiktionary Lojban entry \"tsani\" (Appendix:Lojban/tsani, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "barda tsani":
+        native: "The sky is big."
+        bases:
+          "barda": "big (x1 is big)"
+          "tsani": "sky"
+      "lo tsani ku barda":
+        native: "The sky is big."
+        bases:
+          "lo": "a, some"
+          "tsani": "sky"
+          "ku": "terminates a description, modal or negator sumti"
+          "barda": "big (x1 is big)"
+  "jbo-0581":
+    native: "earth"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is the Earth/the home planet of race x2. Sourced: Wiktionary Lojban entry \"terdi\" (Appendix:Lojban/terdi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "coi terdi":
+        native: "Hello, world!"
+        bases:
+          "coi": "hello"
+          "terdi": "earth"
+      "coi se terdi":
+        native: "Hello, world!"
+        bases:
+          "coi": "hello"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "terdi": "earth"
+  "jbo-0582":
+    native: "sea, ocean, gulf"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a sea/ocean/gulf/[atmosphere] of planet x2, of fluid x3; (adjective:) x1 is marine. Sourced: Wiktionary Lojban entry \"xamsi\" (Appendix:Lojban/xamsi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo xamsi ku blanu":
+        native: "The sea is blue."
+        bases:
+          "lo": "a, some"
+          "xamsi": "sea, ocean, gulf"
+          "ku": "terminates a description, modal or negator sumti"
+          "blanu": "blue"
+      "mi pu limna lo xamsi":
+        native: "I swam in the sea."
+        bases:
+          "mi": "I; me (the speaker)"
+          "pu": "before"
+          "limna": "to swim"
+          "lo": "a, some"
+          "xamsi": "sea, ocean, gulf"
+  "jbo-0583":
+    native: "mountain, hill, mound"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a mountain, hill, mound, rise, peak, summit and/or highlands projecting from land mass x2. Sourced: Wiktionary Lojban entry \"cmana\" (Appendix:Lojban/cmana, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi'a xabju lo cmana":
+        native: "We live in the mountains."
+        bases:
+          "mi'a": "we (me and some other(s) but not you)"
+          "xabju": "to dwell, live, reside"
+          "lo": "a, some"
+          "cmana": "mountain, hill, mound"
+      "ma'a xabju lo cmana":
+        native: "We live in the mountains."
+        bases:
+          "ma'a": "we (you and I and some other(s))"
+          "xabju": "to dwell, live, reside"
+          "lo": "a, some"
+          "cmana": "mountain, hill, mound"
+  "jbo-0584":
+    native: "river"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a river of land mass x2, draining watershed x3 into x4/terminating at x4. Sourced: Wiktionary Lojban entry \"rirxe\" (Appendix:Lojban/rirxe, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "xu ti rirxe":
+        native: "Is this a river?"
+        bases:
+          "xu": "indicates a yes-no question"
+          "ti": "this, these"
+          "rirxe": "river"
+      "rirxe va le zdani":
+        native: "There is a river beside the house."
+        bases:
+          "rirxe": "river"
+          "va": "there at"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "zdani": "house; building (x1 is a house for x2)"
+  "jbo-0585":
+    native: "fire"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a fire and/or flame in fuel x2 burning in and/or reacting with oxidizer x3. Sourced: Wiktionary Lojban entry \"fagri\" (Appendix:Lojban/fagri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo fagri cu glare":
+        native: "Fire is hot."
+        bases:
+          "lo": "a, some"
+          "fagri": "fire"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "glare": "hot"
+      "zvati ma fa lo fagri dicra tutci":
+        native: "Where is the fire extinguisher?"
+        bases:
+          "zvati": "be present at"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "fa": "indicates that the following word or phrase is the x1 sumti."
+          "lo": "a, some"
+          "fagri": "fire"
+          "dicra": "interrupt"
+          "tutci": "tool"
+  "jbo-0586":
+    native: "star"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a star/sun with stellar properties x2. Sourced: Wiktionary Lojban entry \"tarci\" (Appendix:Lojban/tarci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko catlu lo carmi tarci":
+        native: "Look at that brilliant star."
+        bases:
+          "ko": "you (imperative: the one told to do it)"
+          "catlu": "to look (at)"
+          "lo": "a, some"
+          "carmi": "intense, bright, saturated"
+          "tarci": "star"
+      "lo tsani ku culno lo tarci":
+        native: "The sky is full of stars."
+        bases:
+          "lo": "a, some"
+          "tsani": "sky"
+          "ku": "terminates a description, modal or negator sumti"
+          "culno": "full"
+          "tarci": "star"
+  "jbo-0587":
+    native: "moon"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is Earth's moon. Sourced: Wiktionary Lojban entry \"lunra\" (Appendix:Lojban/lunra, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ki'u ma ma'a klama le lunra":
+        native: "Why should we go to the moon?"
+        bases:
+          "ki'u": "because of"
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+          "ma'a": "we (you and I and some other(s))"
+          "klama": "goes to; comes to (x1 goes to x2)"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "lunra": "moon"
+      "lo lunra cu darno lo terdi":
+        native: "The moon is distant from the earth."
+        bases:
+          "lo": "a, some"
+          "lunra": "moon"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "darno": "far, distant"
+          "terdi": "earth"
+  "jbo-0588":
+    native: "rock"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a quantity of/is made of/contains rock/stone of type/composition x2 from location x3. Sourced: Wiktionary Lojban entry \"rokci\" (Appendix:Lojban/rokci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ti mo rokci":
+        native: "What kind of stone is this?"
+        bases:
+          "ti": "this, these"
+          "mo": "used as the selbri, the word indicates asking for the selbri."
+          "rokci": "rock"
+      "ra lafti lo xunre rokci":
+        native: "He picked up a red stone."
+        bases:
+          "ra": "repeats the second-to-last completed sumti"
+          "lafti": "to lift"
+          "lo": "a, some"
+          "xunre": "red"
+          "rokci": "rock"
+  "jbo-0589":
+    native: "wood"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a quantity of/is made of/contains wood/lumber from tree(s) of type/species x2. Sourced: Wiktionary Lojban entry \"mudri\" (Appendix:Lojban/mudri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ti mudri jubme":
+        native: "This is a wooden table."
+        bases:
+          "ti": "this, these"
+          "mudri": "wood"
+          "jubme": "table"
+      "lo mudri cu fulta":
+        native: "Wood floats."
+        bases:
+          "lo": "a, some"
+          "mudri": "wood"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "fulta": "float"
+  "jbo-0590":
+    native: "planet"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a planet revolving around x2 with planetary characteristics x3, orbital parameters x4. Sourced: Wiktionary Lojban entry \"plini\" (Appendix:Lojban/plini, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "le ma'a plini cu bilma":
+        native: "Our planet is sick."
+        bases:
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "ma'a": "we (you and I and some other(s))"
+          "plini": "planet"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "bilma": "ill"
+      "le plini ca se ckape":
+        native: "The world is in danger."
+        bases:
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "plini": "planet"
+          "ca": "during, while"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "ckape": "peril"
+  "jbo-0591":
+    native: "air"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a quantity of air/normally-gaseous atmosphere of planet x2, of composition including x3. Sourced: Wiktionary Lojban entry \"vacri\" (Appendix:Lojban/vacri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi nitcu so'u vacri":
+        native: "I just need a little air."
+        bases:
+          "mi": "I; me (the speaker)"
+          "nitcu": "to need"
+          "so'u": "few"
+          "vacri": "air"
+      "lo vacri cu mixre so'o gapci":
+        native: "Air is a mixture of several gases."
+        bases:
+          "lo": "a, some"
+          "vacri": "air"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "mixre": "mixture"
+          "so'o": "several"
+          "gapci": "gas"
+  "jbo-0592":
+    native: "metal"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is metallic. Sourced: Wiktionary Lojban entry \"jinme\" (Appendix:Lojban/jinme, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "loi tunka .e loi rijno cu jinme":
+        native: "Copper and silver are both metals."
+        bases:
+          "loi": "short for «lu'o lo»"
+          "tunka": "copper"
+          ".e": "and (joins two sumti)"
+          "rijno": "silver"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "jinme": "metal"
+  "jbo-0593":
+    native: "plant"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a plant of order/family/genus/species x2. Sourced: Wiktionary Lojban entry \"spati\" (Appendix:Lojban/spati, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mo spati":
+        native: "What kind of plant is it?"
+        bases:
+          "mo": "used as the selbri, the word indicates asking for the selbri."
+          "spati": "plant"
+      "ti mo spati":
+        native: "What kind of plants are these?"
+        bases:
+          "ti": "this, these"
+          "mo": "used as the selbri, the word indicates asking for the selbri."
+          "spati": "plant"
+  "jbo-0594":
+    native: "grass"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a blade/expanse of grass of species x2. Sourced: Wiktionary Lojban entry \"srasu\" (Appendix:Lojban/srasu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo srasu cu crino":
+        native: "The grass is green."
+        bases:
+          "lo": "a, some"
+          "srasu": "grass"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "crino": "green"
+      "mi vreta lo srasu":
+        native: "I lie on the grass."
+        bases:
+          "mi": "I; me (the speaker)"
+          "vreta": "reclining"
+          "lo": "a, some"
+          "srasu": "grass"
+  "jbo-0595":
+    native: "iron"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a quantity of/contains/is made of iron (Fe). Sourced: Wiktionary Lojban entry \"tirse\" (Appendix:Lojban/tirse, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "le vi kabri cu tirse":
+        native: "This mug is made of iron."
+        bases:
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "vi": "here at"
+          "kabri": "cup, glass"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "tirse": "iron"
+      "lo solji cu tilju semau lo tirse":
+        native: "Gold is heavier than iron."
+        bases:
+          "lo": "a, some"
+          "solji": "gold"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "tilju": "heavy, weighty"
+          "semau": "more than"
+          "tirse": "iron"

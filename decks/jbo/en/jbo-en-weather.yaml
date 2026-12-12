@@ -1,0 +1,186 @@
+schema: 1
+id: "jbo-en-weather"
+kind: "layer"
+core: "jbo-weather"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Weather"
+license: "CC-BY-SA-4.0"
+description: "Weather: carvi, lenku, glare, snime, solri, tcima, bisli, brife. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0419":
+    native: "to rain"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 rains, showers and/or precipitate to x2 from x3; x1 is precipitation. Sourced: Wiktionary Lojban entry \"carvi\" (Appendix:Lojban/carvi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mutce carvi":
+        native: "It's raining cats and dogs."
+        bases:
+          "mutce": "much"
+          "carvi": "to rain"
+      "pu carvi":
+        native: "It was raining."
+        bases:
+          "pu": "before"
+          "carvi": "to rain"
+  "jbo-0420":
+    native: "cold"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is cold/cool by standard x2. Sourced: Wiktionary Lojban entry \"lenku\" (Appendix:Lojban/lenku, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "va lenku":
+        native: "It's cold out there."
+        bases:
+          "va": "there at"
+          "lenku": "cold"
+      "ne'i lenku":
+        native: "It's cold in here."
+        bases:
+          "ne'i": "inside, within"
+          "lenku": "cold"
+  "jbo-0421":
+    native: "hot"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is hot/[warm] by standard x2. Sourced: Wiktionary Lojban entry \"glare\" (Appendix:Lojban/glare, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo fagri cu glare":
+        native: "Fire is hot."
+        bases:
+          "lo": "a, some"
+          "fagri": "fire"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "glare": "hot"
+      ".oi nai glare cakla":
+        native: "Mmm, hot chocolate!"
+        bases:
+          ".oi": "expresses complaint, dissatisfaction or pain"
+          "nai": "not; no (negates the word before it)"
+          "glare": "hot"
+          "cakla": "chocolate, cocoa"
+  "jbo-0422":
+    native: "snow"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is made of/contains/is a quantity/expanse of snow. Sourced: Wiktionary Lojban entry \"snime\" (Appendix:Lojban/snime, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo snime ba carvi":
+        native: "It is going to snow."
+        bases:
+          "lo": "a, some"
+          "snime": "snow"
+          "ba": "after"
+          "carvi": "to rain"
+      "mi prami lo snime":
+        native: "I love snow."
+        bases:
+          "mi": "I; me (the speaker)"
+          "prami": "love, have strong affectionate devotion"
+          "lo": "a, some"
+          "snime": "snow"
+  "jbo-0423":
+    native: "sun"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is the sun of home planet x2 (default Earth) of race x3. Sourced: Wiktionary Lojban entry \"solri\" (Appendix:Lojban/solri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi nelci le solri":
+        native: "I love the sun."
+        bases:
+          "mi": "I; me (the speaker)"
+          "nelci": "like, fond of, has a taste for"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "solri": "sun"
+      "mi mutce nelci lo solri":
+        native: "I like the sun a lot."
+        bases:
+          "mi": "I; me (the speaker)"
+          "mutce": "much"
+          "nelci": "like, fond of, has a taste for"
+          "lo": "a, some"
+          "solri": "sun"
+  "jbo-0424":
+    native: "weather"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is weather at place/region x2; (adjective:) x1 is meteorological. Sourced: Wiktionary Lojban entry \"tcima\" (Appendix:Lojban/tcima, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      ".i xu dilnu tcima":
+        native: "Is it cloudy?"
+        bases:
+          ".i": "links two sentences on the same topic"
+          "xu": "indicates a yes-no question"
+          "dilnu": "cloud"
+          "tcima": "weather"
+      "lo carvi ku tcima":
+        native: "The weather is rainy."
+        bases:
+          "lo": "a, some"
+          "carvi": "to rain"
+          "ku": "terminates a description, modal or negator sumti"
+          "tcima": "weather"
+  "jbo-0425":
+    native: "ice"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a quantity of/is made of/contains ice [frozen crystal] of composition/material x2. Sourced: Wiktionary Lojban entry \"bisli\" (Appendix:Lojban/bisli, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "do cadzu le bisli":
+        native: "You walk on the ice."
+        bases:
+          "do": "you (the listener)"
+          "cadzu": "to walk, stride, pace"
+          "le": "the one(s) described as (returns a definite instance of the following sumti)"
+          "bisli": "ice"
+      "loi spati cu se xrani lo bisli":
+        native: "The plants were damaged by the frost."
+        bases:
+          "loi": "short for «lu'o lo»"
+          "spati": "plant"
+          "cu": "indicates that the next word or phrase functions as a predicate"
+          "se": "exchanges the x1 and x2 sumti of the following brivla"
+          "xrani": "to injure"
+          "lo": "a, some"
+          "bisli": "ice"
+  "jbo-0426":
+    native: "breeze"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a breeze/wind/gale from direction x2 with speed x3; x1 blows from x2. Sourced: Wiktionary Lojban entry \"brife\" (Appendix:Lojban/brife, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      ".i berti brife":
+        native: "A north wind is blowing."
+        bases:
+          ".i": "links two sentences on the same topic"
+          "berti": "north"
+          "brife": "breeze"
+      "na'e vi brife":
+        native: "There is no breeze here."
+        bases:
+          "na'e": "non-"
+          "vi": "here at"
+          "brife": "breeze"
+  "jbo-0427":
+    native: "cloud"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a cloud/mass of clouds of material x2 in air mass x3 at floor/base elevation x4. Sourced: Wiktionary Lojban entry \"dilnu\" (Appendix:Lojban/dilnu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      ".i xu dilnu tcima":
+        native: "Is it cloudy?"
+        bases:
+          ".i": "links two sentences on the same topic"
+          "xu": "indicates a yes-no question"
+          "dilnu": "cloud"
+          "tcima": "weather"
+      "no dilnu pu zvati lo tsani":
+        native: "No clouds were in the sky."
+        bases:
+          "no": "zero"
+          "dilnu": "cloud"
+          "pu": "before"
+          "zvati": "be present at"
+          "lo": "a, some"
+          "tsani": "sky"
