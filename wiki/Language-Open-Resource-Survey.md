@@ -101,7 +101,7 @@ Stage is the app measure (`B1Progress`, replicated, see Method). Built cards are
 | `qu` | Quechua | alpha | 30 | 1/82 | 2,231 | 2,255 | 644 | CAN ADD (A1 gap) | +690 A1 words (est.) |
 | `gmy` | Mycenaean Greek | alpha | 33 | 1/58 | 329 | 809 | not listed | CAN ADD (A1 gap) | +231 A1 words (est.) |
 | `sux` | Sumerian | alpha | 34 | 1/79 | 792 | 892 | 193 | CAN ADD (A1 gap) | +412 A1 words (est.) |
-| `egy` | Egyptian | alpha | 34 | 1/81 | - | 3,435 | not listed | OWNER DECISION | owner: headword script: hieroglyphs (listed) vs Latin transliteration (where Wiktionary has the data) |
+| `egy` | Egyptian | alpha | 34 | 1/81 | - | 3,435 | not listed | A1 wave 1 built (PR #2056) | owner (2026-12-12): hieroglyph headword with Wiktionary transliteration as reading; thin, Wiktionary-only |
 | `ine` | Proto-Indo-European | alpha | 30 | 1/77 | 1,675 | 1,801 | not listed | CAN ADD (A1 gap) | +385 A1 words (est.) |
 | `vsn` | Vedic Sanskrit | beta | 626 | 33/63 | - | 244 | 167 | COMPLETE | none at the A1+scripts ceiling; A2/B1 lift potential Low |
 | `la` | Latin | alpha | 30 | 1/60 | 32,929 | 46,283 | 57,185 | CAN ADD (A1 gap) | +590 A1 words (est.), sentences from Tatoeba (57,185) |
@@ -451,7 +451,7 @@ Cards by kind are items in the core decks: first-words/phrasebook cards, word ca
 | `qu` | CAN ADD (A1 gap) | A1 words built 10 of est. sourceable 700 (R1=2255) | wiktionary category page (fetched 2026-12-11) |
 | `gmy` | CAN ADD (A1 gap) | A1 words built 33 of est. sourceable 264 (R1=809) | wiktionary category page (fetched 2026-12-11) |
 | `sux` | CAN ADD (A1 gap) | A1 words built 34 of est. sourceable 446 (R1=892) | wiktionary category page (fetched 2026-12-11) |
-| `egy` | OWNER DECISION | headword script: hieroglyphs (listed) vs Latin transliteration (where Wiktionary has the data) | wiktionary category page (fetched 2026-12-11) |
+| `egy` | DECIDED (owner, 2026-12-12) | headword script: hieroglyphs as Wiktionary lists them, Latin transliteration as the reading; built as A1 wave 1 (PR #2056) | wiktionary category page (fetched 2026-12-11) |
 | `ine` | CAN ADD (A1 gap) | A1 words built 30 of est. sourceable 415 (R1=1801) | wiktionary category page (fetched 2026-12-11) |
 | `vsn` | COMPLETE | owner ceiling (A1+scripts): A1 words built 341 >= 80% of est. sourceable 122 | repo: wiki/Dictionary-Queue.md '~244 tagged entries' inside Sanskrit (no Wiktionary Vedic Sanskrit lemma category, 404) |
 | `la` | CAN ADD (A1 gap) | A1 words built 10 of est. sourceable 600 (R1=46283) | wiktionary category page (fetched 2026-12-11) |
