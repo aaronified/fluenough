@@ -1,0 +1,42 @@
+# Deck work queue: Hebrew A1 plan
+
+Status (2026-12-12): owner order: Hebrew (`he`, tracker #375) to A1 wave 1, thin, everything from Wiktionary, nothing composed ("Thin is fine. Just complete all to the best of your ability (and without any made up content, as everything shall be from wiktionary)."). Shape follows [Deck-Work-Queue-YI](Deck-Work-Queue-YI.md): one deck PR to decks-live, no engine. Deck PR: #2037 (`decks/he-a1-wave1` to `decks-live`). Modern Hebrew only.
+
+## 1. Audit and decisions
+
+| What | State |
+|---|---|
+| Language entry | `assets/languages.yaml`: `he`, Hebrew script, right to left. No change |
+| Before | decks-live: `he-phrasebook` (20 cards), `he-first-words` (10 cards), English layers, `he-path.yaml` of 90 units with unit 1 built, a Wiktionary dictionary pack (11,757 entries) |
+| Source | The kaikki.org Wiktionary dump of 2026-10-30 (60 MB, read whole) for lemmas, pointed spelling (`wv`), romanisation (`tr`), gender, plural, binyan, forms and Modern Israeli IPA |
+| Engine | None for Hebrew in `tools/`. The reading is Wiktionary's own romanisation, not made by an engine |
+
+Decisions made by the builder:
+
+- **Which words:** about 725 Modern Hebrew words are named by hand for each planned A1 unit up to the A1 mark (`he-animals`) and each is checked to be a Wiktionary lemma with a usable sense. Every word, gloss, spelling, reading and form is Wiktionary's; none was written by hand.
+- **Dropped:** names, forms-of and misspellings, archaic, biblical, rare, slang and vulgar senses, multi-word and hyphenated entries (the validator cannot split them), words that share a pointed spelling with a card already built, and words whose entry gives no usable romanisation.
+- **Spelling:** the entry's pointed spelling (niqqud), as the older cards use. Everyday Hebrew is unpointed; the unpointed spelling is not taught here (the planned `he-script-unpointed` unit is not built).
+- **Verbs:** the lemma is the third person masculine singular past tense, as Wiktionary and Hebrew dictionaries list it. The infinitive and the present masculine singular are in the note where Wiktionary gives them with a romanisation, with the binyan.
+- **Gloss:** the first Wiktionary sense (parentheses removed, cut after two comma parts); a later sense or a shortened one where the first is rare or a definition (for example `ba'al`, `kartis`, `kneset` sense choices); every part of a hand-shortened gloss occurs in the entry's glosses.
+- **Readings:** Wiktionary's own romanisation, copied as it stands; `ch`, `tz` and `ḥ` are written `kh`, `ts` and `kh` as elsewhere in the course (a small normalisation, said in the note), and a leading silent apostrophe is dropped. A word whose romanisation is in another style (`tišʻīm`, ninety) is left out.
+- **IPA** only where the entry gives a Modern Israeli pronunciation without optional sounds, slashes removed: 337 of the 691 new cards carry one.
+- **Notes (owner: say when a word changes its stem):** nouns carry gender (card field and note), the plural with its romanisation and a "changes its stem in the plural" line where the plural is not built on the dictionary form; verbs carry binyan, infinitive and present; adjectives carry feminine and plural forms. A form is shown only where its own Wiktionary entry gives a romanisation, so many adjective and verb forms are missing from notes.
+- **Root (shoresh):** not given. The dump carries no root field.
+- **Examples:** none. The validator wants a `bases` entry for every word of an example; composing lemma data is not allowed.
+- **Not built:** grammar and script units (niqqud, unpointed text, binyanim), units after the A1 mark, passages.
+
+## 2. Built
+
+691 cards (`he-0031` to `he-0721`) in 25 word decks, with English layers and the path marked written: questions 12, pronouns 32, family 30, numbers 1-20 26, about me 15, everyday verbs 42, adverbs 57, quantities 20, describing 58, time 18, location 15, more verbs 42, work 22, numbers big 9, food 76, groceries 13, market 4, directions 14, transport 11, body 27, places 34, things 34, home 15, clothes 31, animals 34.
+
+Where the source ran out against the plan: pronouns 32 of 36, quantities 20 of 33, numbers-big 9 of 14, groceries 13 of 17, market 4 of 8, body 27 of 30, places 34 of 46, things 34 of 42, home 15 of 21, time 18 of 19. Several units run over their plan (family, numbers 1-20, about me, describing, more verbs, food) because the word lists gave more usable words; the plan's 690 words are met (691 built).
+
+## 3. Final state
+
+| PR | Base | What |
+|---|---|---|
+| #2037 | decks-live | 25 word decks and English layers, the path, `docs/review-queue/he.md` |
+
+Left for the owner: a Hebrew speaker's review of `docs/review-queue/he.md` (the pointed-spelling choice, whether the frequency-guided words are A1 level, the glosses and the feminine numerals); the quantities, places, things and home words the source did not give. Branch to delete after merge: `decks/he-a1-wave1`.
+
+Lesson: Wiktionary's Hebrew head lines give the pointed spelling, romanisation, gender and plural for nearly every lemma, but forms (feminine, infinitive, present) carry a romanisation only where a form has its own entry; the dump files plural and infinitive forms as separate entries keyed by the unpointed spelling, so a form's romanisation can be found by its pointed spelling. Homographs are common in unpointed Hebrew (`gan` garden and gene, `melon` hotel and melon, `mar'e` sight and mirror): duplicates and senses must be checked on the pointed spelling, and the sense picked by hand.
