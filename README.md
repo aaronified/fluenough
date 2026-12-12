@@ -220,7 +220,7 @@ below is written from `decks/index.json` each time the decks change.
 | Kumaoni | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Latin | Indo-European | Italic | Latin | in progress |
 | Lojban | Constructed | None | Latin | in progress |
-| Magahi | Indo-European | Indo-Aryan | Devanagari | in progress |
+| Magahi | Indo-European | Indo-Aryan | Devanagari, Kaithi | in progress |
 | Maithili | Indo-European | Indo-Aryan | Devanagari | A1 |
 | Malay | Austronesian | Malayo-Polynesian | Latin | in progress |
 | Malayalam | Dravidian | South | Malayalam | A1 |
