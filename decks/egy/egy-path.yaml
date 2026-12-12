@@ -5,8 +5,11 @@
 # This is also Egyptian's plan to its last level (docs/DECK-FORMAT.md, "The
 # B1 plan"): every unit to the last milestone, with its size in words, its
 # grammar topics, the three milestones, and each unit's listening and
-# reading passages. No Egyptian deck is written yet, so every unit is
-# planned: the course teaches each as "Coming" until its deck is written.
+# reading passages. The first words and the A1 word units up to the A1
+# mark (gods, kingship, family, numbers, verbs, describing words, places,
+# things, time, body, pronouns) are written, from Wiktionary; the
+# transliteration, sign and grammar units are still planned: the course
+# teaches each as "Coming" until its deck is written.
 #
 # The language code is ISO 639-3 `egy`, Egyptian (Ancient), which covers
 # every stage of the language before Coptic (`cop`).
@@ -156,28 +159,32 @@ units:
   # 3. The gods: nṯr, nṯrt, Wsjr (Osiris), Jnpw (Anubis), Rꜥ, Ḥr (Horus),
   # Ptḥ, Jmn (Amun), Ḥwt-Ḥr (Hathor), Ꜣst (Isis), Mntw (Montu); their
   # epithets: ḫntj-jmntjw (foremost of the westerners).
-  - planned: { id: "egy-gods", theme: "gods", words: 40 }
+  - decks: ["egy-gods", "*"]
+    words: 14
     listening_passages:
       - { id: "gods-of-the-offering", text: { "en": "The gods named in offering formulae, each with its epithet: Osiris, Anubis, Ptah-Sokar (TLA)" } }
     reading_passages:
       - { id: "anubis-on-his-hill", text: { "en": "The offering formula to Anubis, he who is on his hill, lord of the sacred land (TLA)" } }
   # 4. Kingship: nswt, bjtj, ḥm (majesty), nb tꜣwj (lord of the Two Lands),
   # sꜣ Rꜥ (son of Re), ḥqꜣ, ṯꜣtj (vizier), the five royal names.
-  - planned: { id: "egy-kingship", theme: "kingship", words: 35 }
+  - decks: ["egy-kingship", "*"]
+    words: 15
     listening_passages:
       - { id: "royal-titulary", text: { "en": "The titulary of Senusret I read aloud, from the Horus name to the son of Re (TLA)" } }
     reading_passages:
       - { id: "cartouche-and-titles", text: { "en": "A king's two cartouches with the titles before them, from a temple doorway of the Twelfth Dynasty (TLA)" } }
   # 5. Family: jt, mwt, sꜣ, sꜣt, sn, snt, ḥmt, hj, ms (child); the
   # filiation of stelae (ms n, born of).
-  - planned: { id: "egy-family", theme: "family", words: 30 }
+  - decks: ["egy-family", "*"]
+    words: 10
     listening_passages:
       - { id: "born-of", text: { "en": "A family listed on a stela: his son, his daughter, his wife, born of the lady of the house (TLA)" } }
     reading_passages:
       - { id: "family-register", text: { "en": "The lower register of a Middle Kingdom stela, each relative with name and filiation (TLA)" } }
   # 6. Numbers 1 to 20: wꜥ, snwj, ḫmtw, fdw, djw, sjsw, sfḫw, ḫmnw, psḏw,
   # mḏw; the strokes and the sign for ten.
-  - planned: { id: "egy-numbers-1-20", theme: "numbers-1-20", words: 20 }
+  - decks: ["egy-numbers-1-20", "*"]
+    words: 7
     listening_passages:
       - { id: "counting-offerings", text: { "en": "Offerings counted aloud from an offering list: ten loaves, two jars (TLA)" } }
     reading_passages:
@@ -205,37 +212,44 @@ units:
   # judgement (the TLA's corpus counts may order it again).
   # Everyday verbs: jr (do), ḏd (say), rḫ (know), mꜣꜣ (see), rdj (give), jj
   # (come), šm (go), sḏm (hear), wnm (eat), swr (drink).
-  - planned: { id: "egy-everyday-verbs", theme: "everyday-verbs", words: 40 }
+  - decks: ["egy-everyday-verbs", "*"]
+    words: 26
     listening_passages:
       - { id: "i-did", text: { "en": "The verbs of an official's deeds heard: I did, I said, I gave, I came (TLA)" } }
     reading_passages:
       - { id: "deed-lines", text: { "en": "Lines from Middle Kingdom stelae, each telling one thing the owner did (TLA)" } }
-  - planned: { id: "egy-describing", theme: "describing", words: 30 }
+  - decks: ["egy-describing", "*"]
+    words: 12
     listening_passages:
       - { id: "good-and-great", text: { "en": "Adjectives heard: nfr (good), ꜥꜣ (great), wr (great), nḏs (small), mꜣw (new), ḏsr (holy) (TLA)" } }
     reading_passages:
       - { id: "epithet-strings", text: { "en": "Strings of epithets after a god's or a king's name in Middle Kingdom inscriptions (TLA)" } }
-  - planned: { id: "egy-places", theme: "places", words: 35 }
+  - decks: ["egy-places", "*"]
+    words: 16
     listening_passages:
       - { id: "towns-of-egypt", text: { "en": "Places read aloud: Kmt (Egypt), Ꜣbḏw (Abydos), Wꜣst (Thebes), Mn-nfr (Memphis), the West (TLA)" } }
     reading_passages:
       - { id: "lord-of-abydos", text: { "en": "Lines naming a god and the town he is lord of, from stelae of Abydos (TLA)" } }
-  - planned: { id: "egy-things", theme: "things", words: 35 }
+  - decks: ["egy-things", "*"]
+    words: 18
     listening_passages:
       - { id: "good-things", text: { "en": "The things of the offering formula: alabaster, linen, incense, oil, every good and pure thing (TLA)" } }
     reading_passages:
       - { id: "every-good-thing", text: { "en": "The end of the offering formula: every good and pure thing on which a god lives (TLA)" } }
-  - planned: { id: "egy-time", theme: "time", words: 25 }
+  - decks: ["egy-time", "*"]
+    words: 9
     listening_passages:
       - { id: "day-and-eternity", text: { "en": "Time heard: hrw (day), grḥ (night), rnpt (year), ḏt and nḥḥ (eternity) (TLA)" } }
     reading_passages:
       - { id: "for-ever-and-ever", text: { "en": "Lines that end with for ever and ever, ḏt nḥḥ, from stelae and temple walls (TLA)" } }
-  - planned: { id: "egy-body", theme: "body", words: 30 }
+  - decks: ["egy-body", "*"]
+    words: 12
     listening_passages:
       - { id: "body-in-epithets", text: { "en": "Body words in epithets: one whom his lord loves in his heart, with skilled fingers (TLA)" } }
     reading_passages:
       - { id: "heart-and-hand", text: { "en": "Lines of autobiographies using jb (heart), ḥꜣtj (heart), ꜥ (arm), rmn (shoulder), ḥr (face) (TLA)" } }
-  - planned: { id: "egy-pronouns", theme: "pronouns", words: 10 }
+  - decks: ["egy-pronouns", "*"]
+    words: 10
     listening_passages:
       - { id: "i-am", text: { "en": "An official speaks of himself, jnk (I), in the opening of an autobiography (TLA)" } }
     reading_passages:
