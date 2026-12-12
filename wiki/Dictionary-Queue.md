@@ -71,7 +71,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Mycenaean Greek (`gmy`) | Mycenaean Greek | 0.8 MB | linear_b | merged 2026-12-05/06 (live on decks-live) | 329 entries, Linear B |
 | Sumerian (`sux`) | Sumerian | 2.3 MB | cuneiform | merged 2026-12-05/06 (live on decks-live) | 792 entries, cuneiform |
 | Egyptian (`egy`) | Egyptian | 17.6 MB | egyptian_hieroglyphs | skipped: hieroglyph-only rule gives 1 entry | Latin transliteration would give 3,693 entries |
-| Proto-Indo-European (`ine`) | Proto-Indo-European | see note | latin | merged 2026-12-05/06 (live on decks-live) | 1,675 entries. Correction (2026-12-06): a kaikki extract exists (file names drop the hyphen), so this is no longer a probe miss |
+| Proto-Indo-European (`ine`) | Proto-Indo-European | see note | latin | merged 2026-12-05/06 (live on decks-live) | 1,675 entries. Correction (2026-12-06): a kaikki extract exists (file names drop the hyphen), so this is no longer a probe miss. Used for the Proto-Indo-European A1 thin wave 1 (2026-12-12, decks-live #2046, [Deck-Work-Queue-INE](Deck-Work-Queue-INE.md)): the pack's lemmas, glosses, genders and etymology lines supplied the 278 cards; no descendants are in the pack |
 | Vedic Sanskrit (`vsn`) | Vedic Sanskrit | no page (404) | devanagari | skipped: sa covers it | ~244 tagged entries; sa covers them |
 | **No Wiktionary extract found at the probed name (one alternate-name probe done 2026-12-04; a main-Wiktionary category is the next and last attempt)** | | | | | |
 | Bodo (`brx`) | Bodo (India) | no page (404) | devanagari | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
