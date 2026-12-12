@@ -11,7 +11,9 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
+# Unit 1 is written: the phrasebook and the first words (10 words). A1 wave 1
+# (thin, Wiktionary only) then wrote 12 word units of words that Wiktionary
+# labels Koine only and that are not Classical or Archaic Greek cards; every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -32,7 +34,7 @@ schema: 1
 kind: "path"
 id: "qgk-path"
 language: "qgk"
-description: "Koine Greek, a stage of Ancient Greek: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Koine Greek, a stage of Ancient Greek: the planned path to B1. Written so far: the phrasebook, the first words and 12 word units of Koine-only words that Wiktionary could fill (84 words)."
 genders: ["m", "f", "n"]
 levels: { A1: 400, A2: 700, B1: 1000 }
 alphabet: []
@@ -54,7 +56,8 @@ units:
       - { id: "pronouns-heard", text: { "en": "A short passage in Koine Greek on the theme pronouns and people words, read aloud" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Koine Greek on the theme pronouns and people words" } }
-  - planned: { id: "qgk-family", theme: "family", words: 16 }
+  - decks: ["qgk-family", "*"]
+    words: 3
     listening_passages:
       - { id: "family-heard", text: { "en": "A short passage in Koine Greek on the theme family, read aloud" } }
     reading_passages:
@@ -79,7 +82,8 @@ units:
       - { id: "about-me-heard", text: { "en": "A short passage in Koine Greek on the theme talking about yourself, read aloud" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Koine Greek on the theme talking about yourself" } }
-  - planned: { id: "qgk-everyday-verbs", theme: "everyday-verbs", words: 21 }
+  - decks: ["qgk-everyday-verbs", "*"]
+    words: 8
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short passage in Koine Greek on the theme everyday verbs, read aloud" } }
     reading_passages:
@@ -99,7 +103,8 @@ units:
       - { id: "quantities-heard", text: { "en": "A short passage in Koine Greek on the theme quantities, read aloud" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Koine Greek on the theme quantities" } }
-  - planned: { id: "qgk-describing", theme: "describing", words: 26 }
+  - decks: ["qgk-describing", "*"]
+    words: 15
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short passage in Koine Greek on the theme describing things and feelings, read aloud" } }
     reading_passages:
@@ -119,7 +124,8 @@ units:
       - { id: "location-heard", text: { "en": "A short passage in Koine Greek on the theme location, read aloud" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Koine Greek on the theme location" } }
-  - planned: { id: "qgk-more-verbs", theme: "more-verbs", words: 21 }
+  - decks: ["qgk-more-verbs", "*"]
+    words: 3
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Koine Greek on the theme more verbs, read aloud" } }
     reading_passages:
@@ -139,7 +145,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short passage in Koine Greek on the theme tens and big numbers, read aloud" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Koine Greek on the theme tens and big numbers" } }
-  - planned: { id: "qgk-food", theme: "food", words: 41 }
+  - decks: ["qgk-food", "*"]
+    words: 5
     listening_passages:
       - { id: "food-heard", text: { "en": "A short passage in Koine Greek on the theme food, read aloud" } }
     reading_passages:
@@ -159,22 +166,37 @@ units:
       - { id: "body-heard", text: { "en": "A short passage in Koine Greek on the theme body, read aloud" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Koine Greek on the theme body" } }
-  - planned: { id: "qgk-places", theme: "places", words: 27 }
+  - decks: ["qgk-places", "*"]
+    words: 9
     listening_passages:
       - { id: "places-heard", text: { "en": "A short passage in Koine Greek on the theme places, read aloud" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Koine Greek on the theme places" } }
-  - planned: { id: "qgk-things", theme: "things", words: 25 }
+  - decks: ["qgk-things", "*"]
+    words: 6
     listening_passages:
       - { id: "things-heard", text: { "en": "A short passage in Koine Greek on the theme things, read aloud" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Koine Greek on the theme things" } }
+  - decks: ["qgk-people", "*"]
+    words: 7
+    listening_passages:
+      - { id: "people-heard", text: { "en": "A short passage in Koine Greek on the theme people and roles, read aloud" } }
+    reading_passages:
+      - { id: "people-text", text: { "en": "A short written text in Koine Greek on the theme people and roles" } }
+  - decks: ["qgk-gods", "*"]
+    words: 6
+    listening_passages:
+      - { id: "gods-heard", text: { "en": "A short passage in Koine Greek on the theme divine words, read aloud" } }
+    reading_passages:
+      - { id: "gods-text", text: { "en": "A short written text in Koine Greek on the theme divine words" } }
   - planned: { id: "qgk-grammar-be-verb", grammar: ["be-verb"] }
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short passage in Koine Greek showing be verb, read aloud" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Koine Greek showing be verb" } }
-  - planned: { id: "qgk-home", theme: "home", words: 12 }
+  - decks: ["qgk-home", "*"]
+    words: 7
     listening_passages:
       - { id: "home-heard", text: { "en": "A short passage in Koine Greek on the theme home, read aloud" } }
     reading_passages:
@@ -250,7 +272,8 @@ units:
       - { id: "grammar-perfect-heard", text: { "en": "A short passage in Koine Greek showing perfect tense, read aloud" } }
     reading_passages:
       - { id: "grammar-perfect-text", text: { "en": "A short written text in Koine Greek showing perfect tense" } }
-  - planned: { id: "qgk-nature", theme: "nature", words: 122 }
+  - decks: ["qgk-nature", "*"]
+    words: 4
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short passage in Koine Greek on the theme nature, read aloud" } }
     reading_passages:
@@ -346,7 +369,8 @@ units:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short passage in Koine Greek showing conditional clauses, read aloud" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Koine Greek showing conditional clauses" } }
-  - planned: { id: "qgk-abstract-words", theme: "abstract-words", words: 85 }
+  - decks: ["qgk-abstract-words", "*"]
+    words: 11
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short passage in Koine Greek on the theme ideas and values, read aloud" } }
     reading_passages:
