@@ -544,6 +544,10 @@ PHRASEBOOK_PENDING = {
     # No attested phrases exist for these, and constructed ones were
     # ungrammatical on review: no phrasebook until a sourced one can be written.
     "gmy", "sux", "egy", "ine",
+    # Manipuri: the only phrases written were recalled usage and Bengali or
+    # Hindi loans with transliterated spellings, none attested in Wiktionary
+    # (owner 2026-12-12: everything from Wiktionary, nothing made up).
+    "mni",
 }
 # Parts of speech whose several-word cards still count as one word.
 LEXICAL_POS = {"noun", "verb", "adj", "adv", "pronoun"}
