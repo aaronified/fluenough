@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
+# Unit 1 is written: the phrasebook and the first words (10 words), and so are
+# the word units up to the A1 mark (Wiktionary only). Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -24,7 +25,7 @@ schema: 1
 kind: "path"
 id: "ga-path"
 language: "ga"
-description: "Irish: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Irish: the planned path to B1. Written so far: the phrasebook, the first words and the word units that Wiktionary could fill."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -35,47 +36,56 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Irish showing sound differences, broad and slender" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Irish showing sound differences, broad and slender" } }
-  - planned: { id: "ga-questions", theme: "questions", words: 12 }
+  - decks: ["ga-questions", "*"]
+    words: 9
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Irish on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Irish on the theme yes, no and questions" } }
-  - planned: { id: "ga-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["ga-pronouns", "*"]
+    words: 21
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Irish on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Irish on the theme pronouns and people words" } }
-  - planned: { id: "ga-family", theme: "family", words: 27 }
+  - decks: ["ga-family", "*"]
+    words: 25
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Irish on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Irish on the theme family" } }
-  - planned: { id: "ga-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["ga-numbers-1-20", "*"]
+    words: 11
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Irish on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Irish on the theme numbers 1 to 20" } }
-  - planned: { id: "ga-about-me", theme: "about-me", words: 8 }
+  - decks: ["ga-about-me", "*"]
+    words: 31
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Irish on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Irish on the theme talking about yourself" } }
-  - planned: { id: "ga-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["ga-everyday-verbs", "*"]
+    words: 47
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Irish on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Irish on the theme everyday verbs" } }
-  - planned: { id: "ga-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["ga-adverbs", "*"]
+    words: 45
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Irish on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Irish on the theme adverbs" } }
-  - planned: { id: "ga-quantities", theme: "quantities", words: 33 }
+  - decks: ["ga-quantities", "*"]
+    words: 17
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Irish on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Irish on the theme quantities" } }
-  - planned: { id: "ga-describing", theme: "describing", words: 43 }
+  - decks: ["ga-describing", "*"]
+    words: 99
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Irish on the theme describing things and feelings" } }
     reading_passages:
@@ -85,22 +95,26 @@ units:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Irish showing vso word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Irish showing vso word order" } }
-  - planned: { id: "ga-time", theme: "time", words: 19 }
+  - decks: ["ga-time", "*"]
+    words: 22
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Irish on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Irish on the theme time" } }
-  - planned: { id: "ga-location", theme: "location", words: 15 }
+  - decks: ["ga-location", "*"]
+    words: 25
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Irish on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Irish on the theme location" } }
-  - planned: { id: "ga-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["ga-more-verbs", "*"]
+    words: 35
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Irish on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Irish on the theme more verbs" } }
-  - planned: { id: "ga-work", theme: "work", words: 21 }
+  - decks: ["ga-work", "*"]
+    words: 30
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Irish on the theme work" } }
     reading_passages:
@@ -110,22 +124,26 @@ units:
       - { id: "grammar-be-verbs-heard", text: { "en": "A short spoken passage in Irish showing two be verbs" } }
     reading_passages:
       - { id: "grammar-be-verbs-text", text: { "en": "A short written text in Irish showing two be verbs" } }
-  - planned: { id: "ga-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["ga-numbers-big", "*"]
+    words: 10
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Irish on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Irish on the theme tens and big numbers" } }
-  - planned: { id: "ga-food", theme: "food", words: 69 }
+  - decks: ["ga-food", "*"]
+    words: 50
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Irish on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Irish on the theme food" } }
-  - planned: { id: "ga-groceries", theme: "groceries", words: 17 }
+  - decks: ["ga-groceries", "*"]
+    words: 11
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Irish on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Irish on the theme groceries" } }
-  - planned: { id: "ga-market", theme: "market", words: 8 }
+  - decks: ["ga-market", "*"]
+    words: 11
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Irish on the theme market" } }
     reading_passages:
@@ -135,22 +153,26 @@ units:
       - { id: "grammar-mutations-heard", text: { "en": "A short spoken passage in Irish showing lenition, eclipsis" } }
     reading_passages:
       - { id: "grammar-mutations-text", text: { "en": "A short written text in Irish showing lenition, eclipsis" } }
-  - planned: { id: "ga-directions", theme: "directions", words: 13 }
+  - decks: ["ga-directions", "*"]
+    words: 23
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Irish on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Irish on the theme directions" } }
-  - planned: { id: "ga-transport", theme: "transport", words: 9 }
+  - decks: ["ga-transport", "*"]
+    words: 17
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Irish on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Irish on the theme transport" } }
-  - planned: { id: "ga-body", theme: "body", words: 30 }
+  - decks: ["ga-body", "*"]
+    words: 36
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Irish on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Irish on the theme body" } }
-  - planned: { id: "ga-places", theme: "places", words: 46 }
+  - decks: ["ga-places", "*"]
+    words: 40
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Irish on the theme places" } }
     reading_passages:
@@ -160,22 +182,26 @@ units:
       - { id: "grammar-prepositional-pronouns-heard", text: { "en": "A short spoken passage in Irish showing prepositional pronouns" } }
     reading_passages:
       - { id: "grammar-prepositional-pronouns-text", text: { "en": "A short written text in Irish showing prepositional pronouns" } }
-  - planned: { id: "ga-things", theme: "things", words: 42 }
+  - decks: ["ga-things", "*"]
+    words: 41
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Irish on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Irish on the theme things" } }
-  - planned: { id: "ga-home", theme: "home", words: 21 }
+  - decks: ["ga-home", "*"]
+    words: 18
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Irish on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Irish on the theme home" } }
-  - planned: { id: "ga-clothes", theme: "clothes", words: 28 }
+  - decks: ["ga-clothes", "*"]
+    words: 23
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Irish on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Irish on the theme clothes" } }
-  - planned: { id: "ga-animals", theme: "animals", words: 32 }
+  - decks: ["ga-animals", "*"]
+    words: 44
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Irish on the theme animals" } }
     reading_passages:

@@ -1,0 +1,17 @@
+# Review queue: Irish (ga)
+
+Facets a deck builder doubts, for an Irish reviewer. See [README](README.md). Rows are removed when a reviewer settles the card.
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| course-wide | all new units (ga-0032 to ga-0772) | meaning: every gloss is a Wiktionary sense of the word (parenthetical notes removed, long glosses cut at a comma, or the everyday sense where the first sense is rare); not checked by an Irish speaker; confirm each is the everyday meaning | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | selection: words were named per unit from everyday Irish and kept only if Wiktionary has a lemma entry (not a form) with a usable gloss; not a graded A1 list; confirm each is A1 level and say what is missing | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | IPA: only the broad transcription Wiktionary gives, shown without the slashes; the Connacht one where Wiktionary lists it, otherwise the first it lists (the note names the dialect); a word whose entry has none, or only a form with optional sounds in brackets, has none; confirm the transcriptions | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | grammar notes: gender, genitive singular and nominative plural of nouns, the lenition and eclipsis forms Wiktionary's mutation table gives, adjective forms and a verb's head line (present, future, verbal noun, past participle) are copied from Wiktionary; confirm them and that the wording helps | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| course-wide | all new units | example: none; the validator wants a base word for every word of an example sentence, and no lemma source is attached, so none was composed | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| unit-level | ga-pronouns | meaning: sé is taught as he (Wiktionary also lists it as the numeral six); mise, tusa and the other emphatic forms, and the possessives, are not lemmas in Wiktionary and are left out; confirm | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| unit-level | ga-numbers-1-20 | meaning: only the single-word numerals are cards (aon, dó to deich, náid, fiche); the counting forms (a haon) and the teens (aon déag) are multi-word and were left out; sé (six) is the pronoun card; confirm | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| unit-level | ga-time | meaning: the weekday names are Wiktionary's headwords (Luan, Máirt and so on); in use they follow Dé or Dé hAoine and similar, which are not cards; confirm | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| unit-level | ga-directions | meaning: deas (right, south) was dropped because Wiktionary lists it first as south; confirm whether it should be taught; thuaidh, theas, soir and siar are glossed as the compass points | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| unit-level | ga-everyday-verbs, ga-more-verbs | meaning: bí and tá, the copula is and the irregular verbs have their own forms; a verb card shows Wiktionary's head line only; confirm the glosses (for example gabh, caith, tóg) | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
+| unit-level | ga-adverbs, ga-location | meaning: small words such as ar, ag, le, de and do are prepositions that also fuse with pronouns (orm, agam, liom); Wiktionary lists one gloss per entry; confirm | Sonnet builder (ga A1 wave 1) | 2026-12-12 |
