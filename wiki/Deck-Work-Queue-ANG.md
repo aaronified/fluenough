@@ -15,7 +15,7 @@ Status (2026-12-12): owner order: Old English (`ang`, tracker #1208) to A1 wave 
 Decisions made by the builder:
 
 - **Which words:** the survey's estimate (+390) came from the Wiktionary category page, which has no ranking, so each planned A1 unit up to the A1 mark (`ang-animals`) has a hand-named list of everyday West Saxon lemmas (a selection of which words to teach, nothing else); each was kept only if the dump has a lemma entry with a usable sense. A word repeated across units is one card. This is not a graded A1 list. The 506 cards exceed the survey estimate because the hand-named lists gave more usable words.
-- **Dropped:** inflected-form and alternative-form entries, senses Wiktionary tags poetic, rare, Anglian, Mercian, Northumbrian, Kentish or late (so ġē, in, ānes and cald-for-Kentish went; the West Saxon forms were used), poetic words (wiga, ræced, cempa kept as prose-attested soldier), words whose first sense is a definition, and duplicates of meaning (growan beside weaxan, þwēan beside wascan, swefan beside slǣpan, snaca beside nǣdre, cnapa beside cniht, bearn beside cild).
+- **Dropped:** inflected-form and alternative-form entries, senses Wiktionary tags poetic, rare, Anglian, Mercian, Northumbrian, Kentish or late (so ġē, in, ānes and the Kentish-tagged ċeald "cold" went, with no West Saxon replacement found), words whose first sense is a definition, and duplicates of meaning (growan beside weaxan, þwēan beside wascan, swefan beside slǣpan, snaca beside nǣdre, cnapa beside cniht, bearn beside cild).
 - **Gloss:** the Wiktionary sense that matches the everyday meaning (parentheses removed, cut at a semicolon, about 30 characters); for a few words the first Wiktionary sense is rare or a definition (tūn, eorþe, ċeorl, ċēap, hwīl, listed in `docs/review-queue/ang.md`) and another Wiktionary sense for the same entry is taught.
 - **Spelling:** the card target is the Wiktionary page name (West Saxon, no macrons and no dots over c and g); the `reading` is Wiktionary's head word with macrons and dots (ġ, ċ), as the first-words deck prints them.
 - **Head lines and forms (owner: say when a word changes its stem):** every card's note carries Wiktionary's head line (nouns: gender and the genitive singular from its declension table; adjectives: comparative and superlative; verbs: Wiktionary's class, such as strong class 3 or weak class 1, and the past singular and plural for strong, preterite-present and irregular verbs, the past for weak verbs). The card's `gender` is set where Wiktionary gives one gender (not for "n or m").
@@ -26,9 +26,9 @@ Decisions made by the builder:
 
 ## 2. Built
 
-506 cards (`ang-0031` to `ang-0536`) in 22 word decks: questions 7, pronouns 19, family 19, numbers 1 20 19, about me 10, everyday verbs 40, adverbs 32, quantities 7, describing 41, time 27, location 17, more verbs 42, work 25, numbers big 18, food 26, directions 11, body 35, places 26, things 27, home 12, clothes 17, animals 34.
+506 cards (`ang-0031` to `ang-0536`) in 22 word decks: questions 7, pronouns 19, family 19, numbers 1 20 19, about me 10, everyday verbs 40, adverbs 32, quantities 7, describing 38, time 27, location 17, more verbs 40, work 25, numbers big 18, food 26, directions 11, body 35, places 26, things 27, home 12, clothes 17, animals 34.
 
-Where the source ran out against the plan: the plan's word counts are small (animals 19, clothes 17) and every unit meets or beats its plan; questions (7 of 7) is the only exact match. Words Wiktionary has only as a form of another entry (twā, þrēo, mǣst, fēawe) were left out.
+Where the source ran out against the plan: the plan's word counts are small (animals 19, clothes 17) and every unit meets or beats its plan except quantities (7 of 19: determiners are few, and mǣst and fēawe have no usable lemma entry) and questions (7 of 7, exact). Words Wiktionary has only as a form of another entry (twā, þrēo, mǣst, fēawe) were left out.
 
 ## 3. Final state
 
