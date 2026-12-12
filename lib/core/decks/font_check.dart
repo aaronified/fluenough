@@ -88,6 +88,7 @@ const Map<String, ScriptSample> scriptSamples = <String, ScriptSample>{
   'thai': ScriptSample('ขอบคุณ', 'khòp khun', 'thanks'),
   'meitei_mayek': ScriptSample('ꯈꯨꯔꯨꯝꯖꯔꯤ', 'khurumjari', 'thanks'),
   'brahmi': ScriptSample('𑀅𑀇𑀉', 'a i u', 'vowels'),
+  'kaithi': ScriptSample('𑂃𑂅𑂇', 'a i u', 'vowels'),
   'sitelen_pona': ScriptSample('\u{F196C}', 'toki', 'hello'),
   'signwriting': ScriptSample('\u{1D85A}\u{1DA9C}', 'SignWriting', 'hand'),
 };
