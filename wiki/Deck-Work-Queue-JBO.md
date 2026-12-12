@@ -15,7 +15,7 @@ Decisions made by the builder:
 
 - **Which words:** Wiktionary has no basic-word category for Lojban, so the cut is a usage count: a gismu or cmavo that occurs in at least 6 Tatoeba sentences (counted once per sentence). That gives about 650 gismu and cmavo with a Wiktionary page, IPA and a gloss; cmavo with no Wiktionary IPA were kept only from a hand-picked list of 60 everyday particles (la, pu, ba, ca, na, ti, ta, vi, and so on). Letterals (by, cy, ...), chemical-style and attitudinal-scale words were left out, as were cards the validator cannot teach alone. Already taught: the 17 words of the first-words and phrasebook decks.
 - **Units:** a word goes to the unit of its Wiktionary topic category (Anatomy, Family, Foods, Clothing, Time, Emotions, Occupations, Vehicles, ...), then of a keyword in its gloss, then of a catch-all unit by its guessed part of speech (everyday-verbs 45, more-verbs 70, verbs-3, describing, adjectives-2, things, abstract-words). Cmavo go by hand: pronouns, questions, quantities, time, location, feelings, opinions, addressing; the rest (le, la, nu, ka, se, te, fa, fe, ...) sit in abstract-words. Each unit replaced its planned entry in `jbo-path.yaml`.
-- **Gloss:** the first of: a translation gloss that Wiktionary gives for the word in another entry's list (`<t:...>` or `t=`), the entry's keyword before the first `;` of its first definition, the first words of its place structure; a cmavo takes its first definition up to `;`. Cut at three alternatives and at 80 characters; dropped when none is clean.
+- **Gloss:** the first of: the entry's own keyword before the first `;` of its first definition, a translation gloss Wiktionary gives for the word in another entry's list (`<t:...>` or `t=`; some of these are mis-keyed, so the entry's own keyword goes first), the first words of its place structure (a verb's changed to the infinitive); a handful were fixed by hand from the place structure; a cmavo takes its first definition up to `;`. Cut at three alternatives and at 80 characters; dropped when none is clean.
 - **Part of speech:** Lojban has no noun/verb split; guessed from the first place structure ("x1 is a ..." noun, "x1 is ..." adjective, "x1 verbs ..." verb) and flagged in the review queue.
 - **Place structure** goes in each gismu's English note, only as Wiktionary gives it (first definition, at most 240 characters).
 - **IPA** from the Wiktionary entry (with its stress mark and syllable dots); none for the cmavo that have none.
@@ -24,7 +24,7 @@ Decisions made by the builder:
 
 ## 2. Built
 
-720 cards (`jbo-0031` to `jbo-0750`), 33 decks in 33 units: questions 5, addressing 4, pronouns 9, family 13, numbers-1-20 8, everyday-verbs 45, quantities 7, describing 70, location 5, more-verbs 70, work 18, food 27, transport 15, body 13, places 6, home 14, time 27, clothes 17, animals 15, weather 9, things 70, school 18, hobbies 10, verbs-3 49, phone 3, nature 18, adjectives-2 29, geography 11, health 5, feelings 29, opinions 14, government 11, abstract-words 56. 673 cards have at least one example.
+690 cards (`jbo-0031` to `jbo-0720`), 33 decks in 33 units: questions 5, addressing 4, pronouns 9, family 13, numbers-1-20 8, everyday-verbs 45, quantities 9, describing 70, location 5, more-verbs 70, work 18, food 28, transport 15, body 13, places 7, home 15, time 26, clothes 16, animals 15, weather 8, things 71, school 18, hobbies 10, verbs-3 33, phone 3, nature 18, adjectives-2 21, geography 11, health 5, feelings 29, opinions 14, government 11, abstract-words 47. 645 cards have at least one example.
 
 ## 3. Final state
 
@@ -35,3 +35,5 @@ Decisions made by the builder:
 Left for the owner: a Lojban speaker's review of `docs/review-queue/jbo.md`; the gismu and cmavo below the usage cut (A2 plan). Branch to delete after merge: `decks/jbo-a1-wave1`.
 
 Lessons (2026-12-12): Wiktionary's Lojban words live in the `Appendix:` namespace, so there is no category dump; `index.php?action=raw` works at about 4 seconds a page (about 40 minutes for the 1,342 gismu with two workers; five workers got throttled). A raw wikitext definition needs its nested templates (`non-gloss`, `l`, `gloss`, `sumti`) resolved before use. CI: the validator reads a leading `.` off a word, a base given by `ref` must not be listed in the layer, a card's own word in its example takes an inline base, and a meaning may not hold separate sentences.
+
+Review (2026-12-12): one Sonnet review found wrong glosses (`to` + a noun), part-of-speech and theme misfits, mismatched examples and about 30 rare cards; all fixed or dropped. Left, as pre-existing or minor: the phrasebook and first-words IPA (written without the c=ʃ, j=ʒ mapping) is outside this PR.
