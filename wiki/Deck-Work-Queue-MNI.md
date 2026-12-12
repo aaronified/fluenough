@@ -63,7 +63,13 @@ Left for the owner:
 
 Lessons: the validator exempts Meitei Mayek from "script in prose" but the notes carry readings anyway; every deck of a language must share one `icon` (so the new decks keep মৈ until the script order is decided); decks-live and main share a working tree in a session, so build in a git worktree; a kaikki record's senses are one entry's meanings, while the same spelling in another record is a homograph; take word candidates from the extract by field and drop any word whose theme is not unique.
 
-## OPEN OWNER DECISION: Bengali-first or Meitei Mayek-first
+## DECIDED 2026-12-12: Meitei Mayek first (applied in PR #2052)
+
+Owner: "Thin is fine. Just complete all to the best of your ability (and without any made up content, as everything shall be from wiktionary)"; Meitei Mayek is the headword script, Bengali second. PR #2052 (decks-live) makes the 35 first words and 15 phrasebook cards Meitei-headed (ids unchanged), drops the tool-derived Bengali spellings (kept only for ꯏꯁꯤꯡ, tagged Bengali in Wiktionary) and sets icon ꯃꯩ on every deck. Font support exists (Noto Sans Meetei Mayek download, `font_check.dart`, validator). No new word cards: the Wiktionary extract is exhausted for safe A1 words (section 2). Open: the phrasebook is unsourced (recalled usage, Bengali/Hindi loans) and should be removed, which needs `mni` in `PHRASEBOOK_PENDING` in `tools/validate_decks.py` (a code change on main); the dictionary pack (611 Meitei Mayek entries) is now unblocked.
+
+The original question, kept for the record:
+
+### Bengali-first or Meitei Mayek-first (old)
 
 The language entry lists `bengali` first and `meitei_mayek` second. The validator's script rules, the icon, the dictionary pack and every old card follow that order today; the new decks follow the other. A choice is needed.
 

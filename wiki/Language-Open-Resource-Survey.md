@@ -40,7 +40,7 @@ Stage is the app measure (`B1Progress`, replicated, see Method). Built cards are
 | `kok` | Konkani | beta | 772 | 35/88 | 1,135 | 1,232 | not listed | COMPLETE | none at the A1 ceiling; A2/B1 lift potential Low |
 | `mai` | Maithili | beta | 773 | 46/121 | - | 228 | 8 | COMPLETE | none (source-limited); revisit only if a new open source appears |
 | `ml` | Malayalam | beta | 954 | 46/118 | 9,728 | 11,348 | 884 | COMPLETE | none at the A1 ceiling; A2/B1 lift potential High |
-| `mni` | Manipuri | alpha | 376 | 19/88 | - | 750 | 11 | OWNER DECISION | owner: first script: Bengali vs Meitei Mayek (Deck-Work-Queue-MNI; Dictionary-Queue) |
+| `mni` | Manipuri | alpha | 376 | 19/88 | - | 750 | 11 | A1 wave 1 merged (#1996); script decided: Meitei Mayek first, applied in PR #2052 | owner decided 2026-12-12 (Deck-Work-Queue-MNI) |
 | `ne` | Nepali | beta | 897 | 35/88 | 1,753 | 2,055 | 4,506 | COMPLETE | none at the A1 ceiling; A2/B1 lift potential Medium |
 | `or` | Odia | beta | 1,083 | 46/120 | 1,960 | 2,131 | 405 | COMPLETE | none at the A1 ceiling; A2/B1 lift potential Medium |
 | `pa` | Punjabi | beta | 1,685 | 47/121 | 5,303 | 7,430 | 217 | COMPLETE | none at the A1 ceiling; A2/B1 lift potential Medium |
