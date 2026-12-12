@@ -1,0 +1,168 @@
+schema: 1
+id: "tlh-phrasebook"
+part: "core"
+kind: "vocab"
+language: { code: "tlh", iso639_3: "tlh", name: "Klingon", script: "latin", icon: "Kl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Klingon entries (Appendix:Klingon namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "tlh-0011"
+    target: "nuqneH"
+    ipa: "nuqʰˈnɛx"
+    pos: "phrase"
+    tags: ["greeting", "unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0012"
+    target: "Qapla'"
+    ipa: "q͡χɑpʰˈlɑʔ"
+    pos: "phrase"
+    tags: ["greeting", "unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0013"
+    target: "qatlho'"
+    pos: "phrase"
+    tags: ["greeting", "unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0014"
+    target: "HIja'"
+    ipa: "xɪˈd͡ʒɑʔ"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0015"
+    target: "ghobe'"
+    ipa: "ɣoˈbɛʔ"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0016"
+    target: "majQa'"
+    ipa: "mɑd͡ʒ.q͡χɑʔ"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0017"
+    target: "toH"
+    ipa: "tʰox"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0018"
+    target: "jIyajbe'"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "jIyajbe'", base: "yaj" }
+  - id: "tlh-0019"
+    target: "jISovbe'"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "jISovbe'", base: "Sov" }
+  - id: "tlh-0020"
+    target: "tlhIngan Hol Dajatlh'a'"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tlhIngan", ref: "tlh-0010" }
+      - { word: "Hol", ref: "tlh-0047" }
+      - { word: "Dajatlh'a'", base: "jatlh" }
+  - id: "tlh-0021"
+    target: "tlhIngan Hol vIjatlhlaHbe'"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tlhIngan", ref: "tlh-0010" }
+      - { word: "Hol", ref: "tlh-0047" }
+      - { word: "vIjatlhlaHbe'", base: "jatlh" }
+  - id: "tlh-0022"
+    target: "DaH nuqneH"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "DaH", ref: "tlh-0093" }
+      - { word: "nuqneH", ref: "tlh-0011" }
+  - id: "tlh-0023"
+    target: "nuqneH qo'"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "nuqneH", ref: "tlh-0011" }
+      - { word: "qo'", ref: "tlh-0226" }
+  - id: "tlh-0024"
+    target: "tlhoy tuj"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tlhoy", ref: "tlh-0106" }
+      - { word: "tuj", ref: "tlh-0131" }
+  - id: "tlh-0025"
+    target: "luq"
+    ipa: "luqʰ"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0026"
+    target: "yIjatlhqa'"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "yIjatlhqa'", base: "jatlh" }
+  - id: "tlh-0027"
+    target: "jIQochbe'"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "jIQochbe'", base: "Qoch" }

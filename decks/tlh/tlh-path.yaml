@@ -1,0 +1,465 @@
+# The order Klingon is taught in, one unit per line, from every language
+# it is taught from: each deck is named by its core id, and a learner from
+# English is taught tlh-en-<name> for tlh-<name> (ADR-0013, ADR-0036).
+#
+# This is also Klingon's B1 plan (docs/DECK-FORMAT.md, "The B1 plan"): every
+# unit from the first words to B1, with its size in words, its grammar
+# topics, the three milestones, and for each planned unit its listening
+# and reading passages. The file is written by tools/gen_planned_paths.py
+# from the unit template of the language-paths scheme
+# (wiki/Plan-Language-Paths-Scheme.md) and the grammar of the language's
+# family; edit the generator's data, or take a unit over by hand once its
+# deck is written (#959).
+#
+# Unit 1 is written: the phrasebook and the first words (10 words). Of the
+# A1 themes, questions, pronouns, family, numbers, everyday verbs, adverbs,
+# quantities, describing words, time, location, more verbs, work, big
+# numbers, food, the body, places, things and animals are written, from
+# Wiktionary's Klingon entries (the Appendix:Klingon namespace) with
+# example sentences from Tatoeba; every other unit is planned, so the
+# course teaches each as "Coming" until its deck is written. The passages
+# are placeholders: each describes its unit's theme or grammar and is
+# reworded when the passage is written.
+#
+# From the scheme, for this language: Latin-letter romanisation (pIqaD, the Klingon script, is not taught); a verb takes a prefix for subject and object and suffixes in a fixed order; word order is object-subject-verb.
+#
+# `alphabet` is empty: the validator takes only written decks there. When
+# the script decks are written, they are listed in it.
+schema: 1
+kind: "path"
+id: "tlh-path"
+language: "tlh"
+description: "Klingon (tlhIngan Hol), the constructed language of the Klingons: the planned path to B1. Only the phrasebook and the first words are written."
+genders: []
+levels: { A1: 420, A2: 500, B1: 650 }
+alphabet: []
+units:
+  - decks: ["tlh-phrasebook", "tlh-first-words", "*"]
+    words: 10
+  - planned: { id: "tlh-sound-differences", grammar: ["sound-differences", "uvular-and-glottal-sounds"] }
+    listening_passages:
+      - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Klingon showing sound differences, uvular and glottal sounds" } }
+    reading_passages:
+      - { id: "sound-differences-text", text: { "en": "A short written text in Klingon showing sound differences, uvular and glottal sounds" } }
+  - decks: ["tlh-questions", "*"]
+    words: 7
+    listening_passages:
+      - { id: "questions-heard", text: { "en": "A short spoken passage in Klingon on the theme yes, no and questions" } }
+    reading_passages:
+      - { id: "questions-text", text: { "en": "A short written text in Klingon on the theme yes, no and questions" } }
+  - decks: ["tlh-pronouns", "*"]
+    words: 11
+    listening_passages:
+      - { id: "pronouns-heard", text: { "en": "A short spoken passage in Klingon on the theme pronouns and people words" } }
+    reading_passages:
+      - { id: "pronouns-text", text: { "en": "A short written text in Klingon on the theme pronouns and people words" } }
+  - decks: ["tlh-family", "*"]
+    words: 12
+    listening_passages:
+      - { id: "family-heard", text: { "en": "A short spoken passage in Klingon on the theme family" } }
+    reading_passages:
+      - { id: "family-text", text: { "en": "A short written text in Klingon on the theme family" } }
+  - decks: ["tlh-numbers-1-20", "*"]
+    words: 10
+    listening_passages:
+      - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Klingon on the theme numbers 1 to 20" } }
+    reading_passages:
+      - { id: "numbers-1-20-text", text: { "en": "A short written text in Klingon on the theme numbers 1 to 20" } }
+  - planned: { id: "tlh-about-me", theme: "about-me", words: 5 }
+    listening_passages:
+      - { id: "about-me-heard", text: { "en": "A short spoken passage in Klingon on the theme talking about yourself" } }
+    reading_passages:
+      - { id: "about-me-text", text: { "en": "A short written text in Klingon on the theme talking about yourself" } }
+  - decks: ["tlh-everyday-verbs", "*"]
+    words: 22
+    listening_passages:
+      - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Klingon on the theme everyday verbs" } }
+    reading_passages:
+      - { id: "everyday-verbs-text", text: { "en": "A short written text in Klingon on the theme everyday verbs" } }
+  - decks: ["tlh-adverbs", "*"]
+    words: 20
+    listening_passages:
+      - { id: "adverbs-heard", text: { "en": "A short spoken passage in Klingon on the theme adverbs" } }
+    reading_passages:
+      - { id: "adverbs-text", text: { "en": "A short written text in Klingon on the theme adverbs" } }
+  - decks: ["tlh-quantities", "*"]
+    words: 7
+    listening_passages:
+      - { id: "quantities-heard", text: { "en": "A short spoken passage in Klingon on the theme quantities" } }
+    reading_passages:
+      - { id: "quantities-text", text: { "en": "A short written text in Klingon on the theme quantities" } }
+  - decks: ["tlh-describing", "*"]
+    words: 22
+    listening_passages:
+      - { id: "describing-heard", text: { "en": "A short spoken passage in Klingon on the theme describing things and feelings" } }
+    reading_passages:
+      - { id: "describing-text", text: { "en": "A short written text in Klingon on the theme describing things and feelings" } }
+  - planned: { id: "tlh-grammar-word-order", grammar: ["word-order-osv"] }
+    listening_passages:
+      - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Klingon showing word order osv" } }
+    reading_passages:
+      - { id: "grammar-word-order-text", text: { "en": "A short written text in Klingon showing word order osv" } }
+  - decks: ["tlh-time", "*"]
+    words: 11
+    listening_passages:
+      - { id: "time-heard", text: { "en": "A short spoken passage in Klingon on the theme time" } }
+    reading_passages:
+      - { id: "time-text", text: { "en": "A short written text in Klingon on the theme time" } }
+  - decks: ["tlh-location", "*"]
+    words: 3
+    listening_passages:
+      - { id: "location-heard", text: { "en": "A short spoken passage in Klingon on the theme location" } }
+    reading_passages:
+      - { id: "location-text", text: { "en": "A short written text in Klingon on the theme location" } }
+  - decks: ["tlh-more-verbs", "*"]
+    words: 21
+    listening_passages:
+      - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Klingon on the theme more verbs" } }
+    reading_passages:
+      - { id: "more-verbs-text", text: { "en": "A short written text in Klingon on the theme more verbs" } }
+  - decks: ["tlh-work", "*"]
+    words: 14
+    listening_passages:
+      - { id: "work-heard", text: { "en": "A short spoken passage in Klingon on the theme work" } }
+    reading_passages:
+      - { id: "work-text", text: { "en": "A short written text in Klingon on the theme work" } }
+  - planned: { id: "tlh-grammar-verb-prefixes", grammar: ["verb-prefixes"] }
+    listening_passages:
+      - { id: "grammar-verb-prefixes-heard", text: { "en": "A short spoken passage in Klingon showing verb prefixes" } }
+    reading_passages:
+      - { id: "grammar-verb-prefixes-text", text: { "en": "A short written text in Klingon showing verb prefixes" } }
+  - decks: ["tlh-numbers-big", "*"]
+    words: 3
+    listening_passages:
+      - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Klingon on the theme tens and big numbers" } }
+    reading_passages:
+      - { id: "numbers-big-text", text: { "en": "A short written text in Klingon on the theme tens and big numbers" } }
+  - decks: ["tlh-food", "*"]
+    words: 16
+    listening_passages:
+      - { id: "food-heard", text: { "en": "A short spoken passage in Klingon on the theme food" } }
+    reading_passages:
+      - { id: "food-text", text: { "en": "A short written text in Klingon on the theme food" } }
+  - planned: { id: "tlh-groceries", theme: "groceries", words: 10 }
+    listening_passages:
+      - { id: "groceries-heard", text: { "en": "A short spoken passage in Klingon on the theme groceries" } }
+    reading_passages:
+      - { id: "groceries-text", text: { "en": "A short written text in Klingon on the theme groceries" } }
+  - planned: { id: "tlh-market", theme: "market", words: 5 }
+    listening_passages:
+      - { id: "market-heard", text: { "en": "A short spoken passage in Klingon on the theme market" } }
+    reading_passages:
+      - { id: "market-text", text: { "en": "A short written text in Klingon on the theme market" } }
+  - planned: { id: "tlh-grammar-noun-suffixes", grammar: ["noun-suffixes"] }
+    listening_passages:
+      - { id: "grammar-noun-suffixes-heard", text: { "en": "A short spoken passage in Klingon showing noun suffixes" } }
+    reading_passages:
+      - { id: "grammar-noun-suffixes-text", text: { "en": "A short written text in Klingon showing noun suffixes" } }
+  - planned: { id: "tlh-directions", theme: "directions", words: 8 }
+    listening_passages:
+      - { id: "directions-heard", text: { "en": "A short spoken passage in Klingon on the theme directions" } }
+    reading_passages:
+      - { id: "directions-text", text: { "en": "A short written text in Klingon on the theme directions" } }
+  - planned: { id: "tlh-transport", theme: "transport", words: 5 }
+    listening_passages:
+      - { id: "transport-heard", text: { "en": "A short spoken passage in Klingon on the theme transport" } }
+    reading_passages:
+      - { id: "transport-text", text: { "en": "A short written text in Klingon on the theme transport" } }
+  - decks: ["tlh-body", "*"]
+    words: 12
+    listening_passages:
+      - { id: "body-heard", text: { "en": "A short spoken passage in Klingon on the theme body" } }
+    reading_passages:
+      - { id: "body-text", text: { "en": "A short written text in Klingon on the theme body" } }
+  - decks: ["tlh-places", "*"]
+    words: 12
+    listening_passages:
+      - { id: "places-heard", text: { "en": "A short spoken passage in Klingon on the theme places" } }
+    reading_passages:
+      - { id: "places-text", text: { "en": "A short written text in Klingon on the theme places" } }
+  - planned: { id: "tlh-grammar-pronouns", grammar: ["pronouns"] }
+    listening_passages:
+      - { id: "grammar-pronouns-heard", text: { "en": "A short spoken passage in Klingon showing pronouns" } }
+    reading_passages:
+      - { id: "grammar-pronouns-text", text: { "en": "A short written text in Klingon showing pronouns" } }
+  - decks: ["tlh-things", "*"]
+    words: 24
+    listening_passages:
+      - { id: "things-heard", text: { "en": "A short spoken passage in Klingon on the theme things" } }
+    reading_passages:
+      - { id: "things-text", text: { "en": "A short written text in Klingon on the theme things" } }
+  - planned: { id: "tlh-home", theme: "home", words: 12 }
+    listening_passages:
+      - { id: "home-heard", text: { "en": "A short spoken passage in Klingon on the theme home" } }
+    reading_passages:
+      - { id: "home-text", text: { "en": "A short written text in Klingon on the theme home" } }
+  - planned: { id: "tlh-clothes", theme: "clothes", words: 17 }
+    listening_passages:
+      - { id: "clothes-heard", text: { "en": "A short spoken passage in Klingon on the theme clothes" } }
+    reading_passages:
+      - { id: "clothes-text", text: { "en": "A short written text in Klingon on the theme clothes" } }
+  - decks: ["tlh-animals", "*"]
+    words: 2
+    listening_passages:
+      - { id: "animals-heard", text: { "en": "A short spoken passage in Klingon on the theme animals" } }
+    reading_passages:
+      - { id: "animals-text", text: { "en": "A short written text in Klingon on the theme animals" } }
+    milestone: "A1"
+  - planned: { id: "tlh-daily-life", theme: "daily-life", words: 5 }
+    listening_passages:
+      - { id: "daily-life-heard", text: { "en": "A short spoken passage in Klingon on the theme a day" } }
+    reading_passages:
+      - { id: "daily-life-text", text: { "en": "A short written text in Klingon on the theme a day" } }
+  - planned: { id: "tlh-weather", theme: "weather", words: 26 }
+    listening_passages:
+      - { id: "weather-heard", text: { "en": "A short spoken passage in Klingon on the theme weather" } }
+    reading_passages:
+      - { id: "weather-text", text: { "en": "A short written text in Klingon on the theme weather" } }
+  - planned: { id: "tlh-calendar", theme: "calendar", words: 9 }
+    listening_passages:
+      - { id: "calendar-heard", text: { "en": "A short spoken passage in Klingon on the theme calendar" } }
+    reading_passages:
+      - { id: "calendar-text", text: { "en": "A short written text in Klingon on the theme calendar" } }
+  - planned: { id: "tlh-festivals", theme: "festivals", words: 23 }
+    listening_passages:
+      - { id: "festivals-heard", text: { "en": "A short spoken passage in Klingon on the theme festivals" } }
+    reading_passages:
+      - { id: "festivals-text", text: { "en": "A short written text in Klingon on the theme festivals" } }
+  - planned: { id: "tlh-grammar-verb-suffixes", grammar: ["verb-suffixes"] }
+    listening_passages:
+      - { id: "grammar-verb-suffixes-heard", text: { "en": "A short spoken passage in Klingon showing verb suffixes" } }
+    reading_passages:
+      - { id: "grammar-verb-suffixes-text", text: { "en": "A short written text in Klingon showing verb suffixes" } }
+  - planned: { id: "tlh-shopping", theme: "shopping", words: 31 }
+    listening_passages:
+      - { id: "shopping-heard", text: { "en": "A short spoken passage in Klingon on the theme shopping" } }
+    reading_passages:
+      - { id: "shopping-text", text: { "en": "A short written text in Klingon on the theme shopping" } }
+  - planned: { id: "tlh-illness", theme: "illness", words: 29 }
+    listening_passages:
+      - { id: "illness-heard", text: { "en": "A short spoken passage in Klingon on the theme illness" } }
+    reading_passages:
+      - { id: "illness-text", text: { "en": "A short written text in Klingon on the theme illness" } }
+  - planned: { id: "tlh-eating-out", theme: "eating-out", words: 5 }
+    listening_passages:
+      - { id: "eating-out-heard", text: { "en": "A short spoken passage in Klingon on the theme eating out" } }
+    reading_passages:
+      - { id: "eating-out-text", text: { "en": "A short written text in Klingon on the theme eating out" } }
+  - planned: { id: "tlh-grammar-negation", grammar: ["negation"] }
+    listening_passages:
+      - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Klingon showing negation" } }
+    reading_passages:
+      - { id: "grammar-negation-text", text: { "en": "A short written text in Klingon showing negation" } }
+  - planned: { id: "tlh-cooking", theme: "cooking", words: 29 }
+    listening_passages:
+      - { id: "cooking-heard", text: { "en": "A short spoken passage in Klingon on the theme cooking" } }
+    reading_passages:
+      - { id: "cooking-text", text: { "en": "A short written text in Klingon on the theme cooking" } }
+  - planned: { id: "tlh-help", theme: "help", words: 3 }
+    listening_passages:
+      - { id: "help-heard", text: { "en": "A short spoken passage in Klingon on the theme help" } }
+    reading_passages:
+      - { id: "help-text", text: { "en": "A short written text in Klingon on the theme help" } }
+  - planned: { id: "tlh-school", theme: "school", words: 31 }
+    listening_passages:
+      - { id: "school-heard", text: { "en": "A short spoken passage in Klingon on the theme school" } }
+    reading_passages:
+      - { id: "school-text", text: { "en": "A short written text in Klingon on the theme school" } }
+  - planned: { id: "tlh-grammar-imperatives", grammar: ["imperative"] }
+    listening_passages:
+      - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Klingon showing imperative" } }
+    reading_passages:
+      - { id: "grammar-imperatives-text", text: { "en": "A short written text in Klingon showing imperative" } }
+  - planned: { id: "tlh-hobbies", theme: "hobbies", words: 31 }
+    listening_passages:
+      - { id: "hobbies-heard", text: { "en": "A short spoken passage in Klingon on the theme hobbies" } }
+    reading_passages:
+      - { id: "hobbies-text", text: { "en": "A short written text in Klingon on the theme hobbies" } }
+  - planned: { id: "tlh-chores", theme: "chores", words: 26 }
+    listening_passages:
+      - { id: "chores-heard", text: { "en": "A short spoken passage in Klingon on the theme chores" } }
+    reading_passages:
+      - { id: "chores-text", text: { "en": "A short written text in Klingon on the theme chores" } }
+  - planned: { id: "tlh-appearance", theme: "appearance", words: 31 }
+    listening_passages:
+      - { id: "appearance-heard", text: { "en": "A short spoken passage in Klingon on the theme appearance" } }
+    reading_passages:
+      - { id: "appearance-text", text: { "en": "A short written text in Klingon on the theme appearance" } }
+  - planned: { id: "tlh-verbs-3", theme: "verbs-3", words: 40 }
+    listening_passages:
+      - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Klingon on the theme more daily actions" } }
+    reading_passages:
+      - { id: "verbs-3-text", text: { "en": "A short written text in Klingon on the theme more daily actions" } }
+  - planned: { id: "tlh-grammar-questions", grammar: ["question-words"] }
+    listening_passages:
+      - { id: "grammar-questions-heard", text: { "en": "A short spoken passage in Klingon showing question words" } }
+    reading_passages:
+      - { id: "grammar-questions-text", text: { "en": "A short written text in Klingon showing question words" } }
+  - planned: { id: "tlh-phone", theme: "phone", words: 26 }
+    listening_passages:
+      - { id: "phone-heard", text: { "en": "A short spoken passage in Klingon on the theme phone" } }
+    reading_passages:
+      - { id: "phone-text", text: { "en": "A short written text in Klingon on the theme phone" } }
+  - planned: { id: "tlh-journey", theme: "journey", words: 34 }
+    listening_passages:
+      - { id: "journey-heard", text: { "en": "A short spoken passage in Klingon on the theme journey" } }
+    reading_passages:
+      - { id: "journey-text", text: { "en": "A short written text in Klingon on the theme journey" } }
+  - planned: { id: "tlh-nature", theme: "nature", words: 31 }
+    listening_passages:
+      - { id: "nature-heard", text: { "en": "A short spoken passage in Klingon on the theme nature" } }
+    reading_passages:
+      - { id: "nature-text", text: { "en": "A short written text in Klingon on the theme nature" } }
+  - planned: { id: "tlh-grammar-numbers", grammar: ["numbers"] }
+    listening_passages:
+      - { id: "grammar-numbers-heard", text: { "en": "A short spoken passage in Klingon showing numbers" } }
+    reading_passages:
+      - { id: "grammar-numbers-text", text: { "en": "A short written text in Klingon showing numbers" } }
+  - planned: { id: "tlh-adjectives-2", theme: "adjectives-2", words: 34 }
+    listening_passages:
+      - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Klingon on the theme describing a room" } }
+    reading_passages:
+      - { id: "adjectives-2-text", text: { "en": "A short written text in Klingon on the theme describing a room" } }
+  - planned: { id: "tlh-workplace", theme: "workplace", words: 28 }
+    listening_passages:
+      - { id: "workplace-heard", text: { "en": "A short spoken passage in Klingon on the theme workplace" } }
+    reading_passages:
+      - { id: "workplace-text", text: { "en": "A short written text in Klingon on the theme workplace" } }
+  - planned: { id: "tlh-geography", theme: "geography", words: 28 }
+    listening_passages:
+      - { id: "geography-heard", text: { "en": "A short spoken passage in Klingon on the theme geography" } }
+    reading_passages:
+      - { id: "geography-text", text: { "en": "A short written text in Klingon on the theme geography" } }
+    milestone: "A2"
+  - planned: { id: "tlh-health", theme: "health", words: 33 }
+    listening_passages:
+      - { id: "health-heard", text: { "en": "A short spoken passage in Klingon on the theme health" } }
+    reading_passages:
+      - { id: "health-text", text: { "en": "A short written text in Klingon on the theme health" } }
+  - planned: { id: "tlh-feelings", theme: "feelings", words: 33 }
+    listening_passages:
+      - { id: "feelings-heard", text: { "en": "A short spoken passage in Klingon on the theme feelings" } }
+    reading_passages:
+      - { id: "feelings-text", text: { "en": "A short written text in Klingon on the theme feelings" } }
+  - planned: { id: "tlh-news", theme: "news", words: 33 }
+    listening_passages:
+      - { id: "news-heard", text: { "en": "A short spoken passage in Klingon on the theme news" } }
+    reading_passages:
+      - { id: "news-text", text: { "en": "A short written text in Klingon on the theme news" } }
+  - planned: { id: "tlh-opinions", theme: "opinions", words: 31 }
+    listening_passages:
+      - { id: "opinions-heard", text: { "en": "A short spoken passage in Klingon on the theme opinions" } }
+    reading_passages:
+      - { id: "opinions-text", text: { "en": "A short written text in Klingon on the theme opinions" } }
+  - planned: { id: "tlh-travel", theme: "travel", words: 33 }
+    listening_passages:
+      - { id: "travel-heard", text: { "en": "A short spoken passage in Klingon on the theme travel" } }
+    reading_passages:
+      - { id: "travel-text", text: { "en": "A short written text in Klingon on the theme travel" } }
+  - planned: { id: "tlh-grammar-clause-linking", grammar: ["clause-linking"] }
+    listening_passages:
+      - { id: "grammar-clause-linking-heard", text: { "en": "A short spoken passage in Klingon showing clause linking" } }
+    reading_passages:
+      - { id: "grammar-clause-linking-text", text: { "en": "A short written text in Klingon showing clause linking" } }
+  - planned: { id: "tlh-services", theme: "services", words: 28 }
+    listening_passages:
+      - { id: "services-heard", text: { "en": "A short spoken passage in Klingon on the theme services" } }
+    reading_passages:
+      - { id: "services-text", text: { "en": "A short written text in Klingon on the theme services" } }
+  - planned: { id: "tlh-government", theme: "government", words: 25 }
+    listening_passages:
+      - { id: "government-heard", text: { "en": "A short spoken passage in Klingon on the theme government" } }
+    reading_passages:
+      - { id: "government-text", text: { "en": "A short written text in Klingon on the theme government" } }
+  - planned: { id: "tlh-technology", theme: "technology", words: 31 }
+    listening_passages:
+      - { id: "technology-heard", text: { "en": "A short spoken passage in Klingon on the theme technology" } }
+    reading_passages:
+      - { id: "technology-text", text: { "en": "A short written text in Klingon on the theme technology" } }
+  - planned: { id: "tlh-careers", theme: "careers", words: 31 }
+    listening_passages:
+      - { id: "careers-heard", text: { "en": "A short spoken passage in Klingon on the theme careers" } }
+    reading_passages:
+      - { id: "careers-text", text: { "en": "A short written text in Klingon on the theme careers" } }
+  - planned: { id: "tlh-grammar-rovers", grammar: ["rovers"] }
+    listening_passages:
+      - { id: "grammar-rovers-heard", text: { "en": "A short spoken passage in Klingon showing rovers" } }
+    reading_passages:
+      - { id: "grammar-rovers-text", text: { "en": "A short written text in Klingon showing rovers" } }
+  - planned: { id: "tlh-environment", theme: "environment", words: 31 }
+    listening_passages:
+      - { id: "environment-heard", text: { "en": "A short spoken passage in Klingon on the theme environment" } }
+    reading_passages:
+      - { id: "environment-text", text: { "en": "A short written text in Klingon on the theme environment" } }
+  - planned: { id: "tlh-agriculture", theme: "agriculture", words: 30 }
+    listening_passages:
+      - { id: "agriculture-heard", text: { "en": "A short spoken passage in Klingon on the theme agriculture" } }
+    reading_passages:
+      - { id: "agriculture-text", text: { "en": "A short written text in Klingon on the theme agriculture" } }
+  - planned: { id: "tlh-cinema", theme: "cinema", words: 33 }
+    listening_passages:
+      - { id: "cinema-heard", text: { "en": "A short spoken passage in Klingon on the theme cinema" } }
+    reading_passages:
+      - { id: "cinema-text", text: { "en": "A short written text in Klingon on the theme cinema" } }
+  - planned: { id: "tlh-arts", theme: "arts", words: 28 }
+    listening_passages:
+      - { id: "arts-heard", text: { "en": "A short spoken passage in Klingon on the theme arts" } }
+    reading_passages:
+      - { id: "arts-text", text: { "en": "A short written text in Klingon on the theme arts" } }
+  - planned: { id: "tlh-history", theme: "history", words: 28 }
+    listening_passages:
+      - { id: "history-heard", text: { "en": "A short spoken passage in Klingon on the theme history" } }
+    reading_passages:
+      - { id: "history-text", text: { "en": "A short written text in Klingon on the theme history" } }
+  - planned: { id: "tlh-grammar-relative-clauses", grammar: ["relative-clauses"] }
+    listening_passages:
+      - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Klingon showing relative clauses" } }
+    reading_passages:
+      - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Klingon showing relative clauses" } }
+  - planned: { id: "tlh-weddings", theme: "weddings", words: 28 }
+    listening_passages:
+      - { id: "weddings-heard", text: { "en": "A short spoken passage in Klingon on the theme weddings" } }
+    reading_passages:
+      - { id: "weddings-text", text: { "en": "A short written text in Klingon on the theme weddings" } }
+  - planned: { id: "tlh-sports", theme: "sports", words: 25 }
+    listening_passages:
+      - { id: "sports-heard", text: { "en": "A short spoken passage in Klingon on the theme sports" } }
+    reading_passages:
+      - { id: "sports-text", text: { "en": "A short written text in Klingon on the theme sports" } }
+  - planned: { id: "tlh-relationships", theme: "relationships", words: 28 }
+    listening_passages:
+      - { id: "relationships-heard", text: { "en": "A short spoken passage in Klingon on the theme relationships" } }
+    reading_passages:
+      - { id: "relationships-text", text: { "en": "A short written text in Klingon on the theme relationships" } }
+  - planned: { id: "tlh-housing", theme: "housing", words: 25 }
+    listening_passages:
+      - { id: "housing-heard", text: { "en": "A short spoken passage in Klingon on the theme housing" } }
+    reading_passages:
+      - { id: "housing-text", text: { "en": "A short written text in Klingon on the theme housing" } }
+  - planned: { id: "tlh-grammar-reported-speech", grammar: ["reported-speech"] }
+    listening_passages:
+      - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Klingon showing reported speech" } }
+    reading_passages:
+      - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Klingon showing reported speech" } }
+  - planned: { id: "tlh-emergencies", theme: "emergencies", words: 22 }
+    listening_passages:
+      - { id: "emergencies-heard", text: { "en": "A short spoken passage in Klingon on the theme emergencies" } }
+    reading_passages:
+      - { id: "emergencies-text", text: { "en": "A short written text in Klingon on the theme emergencies" } }
+  - planned: { id: "tlh-law", theme: "law", words: 22 }
+    listening_passages:
+      - { id: "law-heard", text: { "en": "A short spoken passage in Klingon on the theme law" } }
+    reading_passages:
+      - { id: "law-text", text: { "en": "A short written text in Klingon on the theme law" } }
+  - planned: { id: "tlh-verbs-4", theme: "verbs-4", words: 39 }
+    listening_passages:
+      - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Klingon on the theme story actions" } }
+    reading_passages:
+      - { id: "verbs-4-text", text: { "en": "A short written text in Klingon on the theme story actions" } }
+  - planned: { id: "tlh-abstract-words", theme: "abstract-words", words: 33 }
+    listening_passages:
+      - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Klingon on the theme ideas and values" } }
+    reading_passages:
+      - { id: "abstract-words-text", text: { "en": "A short written text in Klingon on the theme ideas and values" } }
+    milestone: "B1"
+  - ["*"]

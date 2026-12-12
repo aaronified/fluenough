@@ -1,0 +1,130 @@
+schema: 1
+id: "tlh-places"
+part: "core"
+kind: "vocab"
+language: { code: "tlh", iso639_3: "tlh", name: "Klingon", script: "latin", icon: "Kl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Klingon entries (Appendix:Klingon namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "tlh-0222"
+    target: "veng"
+    ipa: "vɛŋ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "veng Dab.", bases: [{ word: "veng", base: "veng" }, { word: "Dab", ref: "tlh-0161" }], source: "Tatoeba sentence #13563153 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13563153)" }
+  - id: "tlh-0223"
+    target: "qach"
+    ipa: "qʰɑt͡ʃ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "juH qach!", bases: [{ word: "juH", ref: "tlh-0005" }, { word: "qach", base: "qach" }], source: "Tatoeba sentence #12795561 by IronBeagle, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12795561)" }
+      - { target: "qach tIn Dab.", bases: [{ word: "qach", base: "qach" }, { word: "tIn", ref: "tlh-0006" }, { word: "Dab", ref: "tlh-0161" }], source: "Tatoeba sentence #12722791 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12722791)" }
+  - id: "tlh-0224"
+    target: "DuSaQ"
+    ipa: "ɖuˈʂɑq͡χ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "DuSaQ ghojmoHwI' moj neH.", bases: [{ word: "DuSaQ", base: "DuSaQ" }, { word: "ghojmoHwI'", ref: "tlh-0180" }, { word: "moj", ref: "tlh-0173" }, { word: "neH", ref: "tlh-0088" }], source: "Tatoeba sentence #13391365 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13391365)" }
+      - { target: "be'Hom mach DuSaQ 'IH 'oH.", bases: [{ word: "be'Hom", ref: "tlh-0059" }, { word: "mach", ref: "tlh-0120" }, { word: "DuSaQ", base: "DuSaQ" }, { word: "'IH", ref: "tlh-0123" }, { word: "'oH", ref: "tlh-0039" }], source: "Tatoeba sentence #13764228 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13764228)" }
+  - id: "tlh-0225"
+    target: "puH"
+    ipa: "pʰux"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "puH Duj ghaj.", bases: [{ word: "puH", base: "puH" }, { word: "Duj", ref: "tlh-0235" }, { word: "ghaj", ref: "tlh-0075" }], source: "Tatoeba sentence #1384654 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1384654)" }
+      - { target: "puH Duj 'oH.", bases: [{ word: "puH", base: "puH" }, { word: "Duj", ref: "tlh-0235" }, { word: "'oH", ref: "tlh-0039" }], source: "Tatoeba sentence #12997782 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12997782)" }
+  - id: "tlh-0226"
+    target: "qo'"
+    ipa: "qʰoʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "tIn qo'.", bases: [{ word: "tIn", ref: "tlh-0006" }, { word: "qo'", base: "qo'" }], source: "Tatoeba sentence #4454780 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4454780)" }
+      - { target: "'IH qo'.", bases: [{ word: "'IH", ref: "tlh-0123" }, { word: "qo'", base: "qo'" }], source: "Tatoeba sentence #8901390 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8901390)" }
+  - id: "tlh-0227"
+    target: "tera'"
+    ipa: "tʰɛˈrɑʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "'IH tera'.", bases: [{ word: "'IH", ref: "tlh-0123" }, { word: "tera'", base: "tera'" }], source: "Tatoeba sentence #12045736 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12045736)" }
+      - { target: "tlhoy mach tera'.", bases: [{ word: "tlhoy", ref: "tlh-0106" }, { word: "mach", ref: "tlh-0120" }, { word: "tera'", base: "tera'" }], source: "Tatoeba sentence #12045739 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12045739)" }
+  - id: "tlh-0228"
+    target: "yuQ"
+    ipa: "juq͡χ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Hut yuQ ghaj jul.", bases: [{ word: "Hut", ref: "tlh-0070" }, { word: "yuQ", base: "yuQ" }, { word: "ghaj", ref: "tlh-0075" }, { word: "jul", ref: "tlh-0251" }], source: "Tatoeba sentence #2392714 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2392714)" }
+  - id: "tlh-0229"
+    target: "Qo'noS"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0230"
+    target: "vIraS"
+    ipa: "vɪˈrɑʂ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "vIraS Hol jatlh.", bases: [{ word: "vIraS", base: "vIraS" }, { word: "Hol", ref: "tlh-0047" }, { word: "jatlh", ref: "tlh-0009" }], source: "Tatoeba sentence #2193047 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2193047)" }
+      - { target: "vIraS Qel jIH.", bases: [{ word: "vIraS", base: "vIraS" }, { word: "Qel", ref: "tlh-0181" }, { word: "jIH", ref: "tlh-0001" }], source: "Tatoeba sentence #13449475 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13449475)" }
+  - id: "tlh-0231"
+    target: "nIpon"
+    ipa: "nɪˈpon"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "nIpon Hol jatlh.", bases: [{ word: "nIpon", base: "nIpon" }, { word: "Hol", ref: "tlh-0047" }, { word: "jatlh", ref: "tlh-0009" }], source: "Tatoeba sentence #10351903 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10351903)" }
+      - { target: "nIpon Hol ghojmoHwI' jIH.", bases: [{ word: "nIpon", base: "nIpon" }, { word: "Hol", ref: "tlh-0047" }, { word: "ghojmoHwI'", ref: "tlh-0180" }, { word: "jIH", ref: "tlh-0001" }], source: "Tatoeba sentence #13784724 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13784724)" }
+  - id: "tlh-0232"
+    target: "HuD"
+    ipa: "xuɖ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0233"
+    target: "bIQ'a'"
+    ipa: "bɪq͡χ.ʔɑʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

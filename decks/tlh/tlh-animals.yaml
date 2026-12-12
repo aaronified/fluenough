@@ -1,0 +1,32 @@
+schema: 1
+id: "tlh-animals"
+part: "core"
+kind: "vocab"
+language: { code: "tlh", iso639_3: "tlh", name: "Klingon", script: "latin", icon: "Kl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Klingon entries (Appendix:Klingon namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "animals"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "tlh-0258"
+    target: "Ha'DIbaH"
+    ipa: "xɑʔ.ɖɪ.bɑx"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ha'DIbaH bIH.", bases: [{ word: "Ha'DIbaH", base: "Ha'DIbaH" }, { word: "bIH", ref: "tlh-0043" }], source: "Tatoeba sentence #2199574 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2199574)" }
+      - { target: "Ha'DIbaH chaH.", bases: [{ word: "Ha'DIbaH", base: "Ha'DIbaH" }, { word: "chaH", ref: "tlh-0042" }], source: "Tatoeba sentence #2199575 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2199575)" }
+  - id: "tlh-0259"
+    target: "ghotI'"
+    ipa: "ɣoˈtʰɪʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "ghotI' je'.", bases: [{ word: "ghotI'", base: "ghotI'" }, { word: "je'", ref: "tlh-0157" }], source: "Tatoeba sentence #4686593 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4686593)" }
+      - { target: "ghotI' jIH.", bases: [{ word: "ghotI'", base: "ghotI'" }, { word: "jIH", ref: "tlh-0001" }], source: "Tatoeba sentence #9150281 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9150281)" }

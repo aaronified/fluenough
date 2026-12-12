@@ -1,0 +1,39 @@
+schema: 1
+id: "tlh-location"
+part: "core"
+kind: "vocab"
+language: { code: "tlh", iso639_3: "tlh", name: "Klingon", script: "latin", icon: "Kl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Klingon entries (Appendix:Klingon namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "tlh-0153"
+    target: "naDev"
+    ipa: "nɑˈɖɛv"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "naDev 'oy'.", bases: [{ word: "naDev", base: "naDev" }, { word: "'oy'", ref: "tlh-0221" }], source: "Tatoeba sentence #1071201 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1071201)" }
+      - { target: "tugh naDev chegh.", bases: [{ word: "tugh", ref: "tlh-0096" }, { word: "naDev", base: "naDev" }, { word: "chegh", ref: "tlh-0092" }], source: "Tatoeba sentence #2202390 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2202390)" }
+  - id: "tlh-0154"
+    target: "Daq"
+    ipa: "ɖɑqʰ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0155"
+    target: "Dop"
+    ipa: "ɖopʰ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Dop.", bases: [{ word: "Dop", base: "Dop" }], source: "Tatoeba sentence #10333745 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10333745)" }

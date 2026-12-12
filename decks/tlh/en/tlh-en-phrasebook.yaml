@@ -1,0 +1,97 @@
+schema: 1
+id: "tlh-en-phrasebook"
+kind: "layer"
+core: "tlh-phrasebook"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Phrasebook: first phrases"
+license: "CC-BY-SA-4.0"
+description: "17 Klingon phrases to say whole from the first day, each from a Wiktionary entry or a Tatoeba sentence with its translation: hello, goodbye, thanks, yes and no, saying you do not understand, and asking whether someone speaks Klingon. Not yet checked by a Klingon specialist: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "tlh-0011":
+    native: "What do you want?; hello"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Klingon entry \"nuqneH\" (Appendix:Klingon/nuqneH, read 2026-12-12), CC BY-SA (first sense: what do you want?; its second sense, hello, is marked proscribed there, and Klingon speakers do not use it as a greeting among themselves); the translation \"What do you want?\" is also from Tatoeba sentence #695416 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/695416). Not checked by a specialist."
+  "tlh-0012":
+    native: "Goodbye!; good luck!; success"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Klingon entry \"Qapla'\" (Appendix:Klingon/Qapla', read 2026-12-12), CC BY-SA (success; good luck!); \"Goodbye!\" is the translation of Tatoeba sentence #752977 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/752977). Not checked by a specialist."
+  "tlh-0013":
+    native: "Thank you!"
+    notes:
+      "n1": "Sourced: Tatoeba sentence #754469 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/754469) (translation \"Thank you!\"). Wiktionary has no entry for this word. Not checked by a specialist."
+  "tlh-0014":
+    native: "yes"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Klingon entry \"HIja'\" (Appendix:Klingon/HIja', read 2026-12-12), CC BY-SA. Not checked by a specialist."
+  "tlh-0015":
+    native: "no"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Klingon entry \"ghobe'\" (Appendix:Klingon/ghobe', read 2026-12-12), CC BY-SA; Tatoeba sentence #695924 translates it \"No.\" Not checked by a specialist."
+  "tlh-0016":
+    native: "very good"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Klingon entry \"majQa'\" (Appendix:Klingon/majQa', read 2026-12-12), CC BY-SA. Tatoeba sentence #2128039 translates \"majQa'!\" \"That's brilliant!\" Not checked by a specialist."
+  "tlh-0017":
+    native: "so...; well..."
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Klingon entry \"toH\" (Appendix:Klingon/toH, read 2026-12-12), CC BY-SA. Not checked by a specialist."
+  "tlh-0018":
+    native: "I don't understand."
+    notes:
+      "n1": "Sourced: Tatoeba sentence #660597 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/660597). Read as jI- (I) + yaj (to understand, Wiktionary entry \"yaj\") + -be' (not); the split is the builder's, from the affixes Wiktionary lists. Not checked by a specialist."
+    bases:
+      "jIyajbe'": "to understand"
+  "tlh-0019":
+    native: "I don't know."
+    notes:
+      "n1": "Sourced: Tatoeba sentence #660545 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/660545). Read as jI- (I) + Sov (to know, Wiktionary entry \"Sov\") + -be' (not); the split is the builder's, from the affixes Wiktionary lists. Not checked by a specialist."
+    bases:
+      "jISovbe'": "to know"
+  "tlh-0020":
+    native: "Do you speak Klingon?"
+    notes:
+      "n1": "Sourced: Tatoeba sentence #659302 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/659302). Read as Da- (you, it) + jatlh (to speak, Wiktionary entry \"jatlh\") + -'a' (yes-no question); the split is the builder's. Not checked by a specialist."
+    bases:
+      "Dajatlh'a'": "to speak"
+  "tlh-0021":
+    native: "I can't speak Klingon."
+    notes:
+      "n1": "Sourced: Tatoeba sentence #659305 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/659305). Read as vI- (I, it) + jatlh (to speak) + -laH (can) + -be' (not); the split is the builder's. Not checked by a specialist."
+    bases:
+      "vIjatlhlaHbe'": "to speak"
+  "tlh-0022":
+    native: "What do you want now?"
+    notes:
+      "n1": "Sourced: Tatoeba sentence #1365730 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1365730). Not checked by a specialist."
+  "tlh-0023":
+    native: "Hello, world!"
+    notes:
+      "n1": "Sourced: Tatoeba sentence #1078348 by bcmoney, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1078348). The programmers' first program, put into Klingon. Not checked by a specialist."
+  "tlh-0024":
+    native: "It is too hot."
+    notes:
+      "n1": "Sourced: Tatoeba sentence #695372 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/695372). Not checked by a specialist."
+  "tlh-0025":
+    native: "All right."
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Klingon entry \"luq\" (Appendix:Klingon/luq, read 2026-12-12), CC BY-SA (indicates acceptance of a previous request; OK!); the translation \"All right.\" is from Tatoeba sentence #752959 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/752959). Not checked by a specialist."
+  "tlh-0026":
+    native: "Would you say that again?"
+    notes:
+      "n1": "Sourced: Tatoeba sentence #5570095 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5570095). Read as yI- (command to you) + jatlh (to speak) + -qa' (again); the split is the builder's. Not checked by a specialist."
+    bases:
+      "yIjatlhqa'": "to speak"
+  "tlh-0027":
+    native: "I agree."
+    notes:
+      "n1": "Sourced: Tatoeba sentence #695418 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/695418). Read as jI- (I) + Qoch (to disagree, Wiktionary entry \"Qoch\") + -be' (not): literally \"I do not disagree\"; the split is the builder's. Not checked by a specialist."
+    bases:
+      "jIQochbe'": "to disagree"

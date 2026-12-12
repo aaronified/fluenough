@@ -1,0 +1,79 @@
+schema: 1
+id: "tlh-quantities"
+part: "core"
+kind: "vocab"
+language: { code: "tlh", iso639_3: "tlh", name: "Klingon", script: "latin", icon: "Kl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Klingon entries (Appendix:Klingon namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "quantities"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "tlh-0113"
+    target: "law'"
+    ipa: "lɑwʔ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Huch law' ghaj.", bases: [{ word: "Huch", ref: "tlh-0244" }, { word: "law'", base: "law'" }, { word: "ghaj", ref: "tlh-0075" }], source: "Tatoeba sentence #2287888 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2287888)" }
+      - { target: "tlhoy law' chaH.", bases: [{ word: "tlhoy", ref: "tlh-0106" }, { word: "law'", base: "law'" }, { word: "chaH", ref: "tlh-0042" }], source: "Tatoeba sentence #4686563 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4686563)" }
+  - id: "tlh-0114"
+    target: "puS"
+    ipa: "pʰuʂ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Huch puS ghaj.", bases: [{ word: "Huch", ref: "tlh-0244" }, { word: "puS", base: "puS" }, { word: "ghaj", ref: "tlh-0075" }], source: "Tatoeba sentence #2367162 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2367162)" }
+  - id: "tlh-0115"
+    target: "yap"
+    ipa: "jɑpʰ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "yap.", bases: [{ word: "yap", base: "yap" }], source: "Tatoeba sentence #749680 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/749680)" }
+      - { target: "DaH yap.", bases: [{ word: "DaH", ref: "tlh-0093" }, { word: "yap", base: "yap" }], source: "Tatoeba sentence #3888031 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3888031)" }
+  - id: "tlh-0116"
+    target: "'op"
+    ipa: "ʔopʰ"
+    pos: "other"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0117"
+    target: "Hoch"
+    ipa: "xot͡ʃ"
+    pos: "other"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Sov Hoch.", bases: [{ word: "Sov", ref: "tlh-0077" }, { word: "Hoch", base: "Hoch" }], source: "Tatoeba sentence #2356733 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2356733)" }
+      - { target: "chu' Hoch.", bases: [{ word: "chu'", ref: "tlh-0124" }, { word: "Hoch", base: "Hoch" }], source: "Tatoeba sentence #6937480 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6937480)" }
+  - id: "tlh-0118"
+    target: "bID"
+    ipa: "bɪɖ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0119"
+    target: "'Iq"
+    ipa: "ʔɪqʰ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "HIq 'Iq tlhutlh.", bases: [{ word: "HIq", ref: "tlh-0195" }, { word: "'Iq", base: "'Iq" }, { word: "tlhutlh", ref: "tlh-0079" }], source: "Tatoeba sentence #10678746 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10678746)" }

@@ -1,0 +1,81 @@
+schema: 1
+id: "tlh-questions"
+part: "core"
+kind: "vocab"
+language: { code: "tlh", iso639_3: "tlh", name: "Klingon", script: "latin", icon: "Kl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Klingon entries (Appendix:Klingon namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "tlh-0031"
+    target: "nuq"
+    ipa: "nuqʰ"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "nuq?", bases: [{ word: "nuq", base: "nuq" }], source: "Tatoeba sentence #752962 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/752962)" }
+      - { target: "Qun nuq?", bases: [{ word: "Qun", ref: "tlh-0190" }, { word: "nuq", base: "nuq" }], source: "Tatoeba sentence #1284784 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1284784)" }
+  - id: "tlh-0032"
+    target: "ghorgh"
+    ipa: "ɣorɣ"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "ghorgh?", bases: [{ word: "ghorgh", base: "ghorgh" }], source: "Tatoeba sentence #4738894 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4738894)" }
+      - { target: "ghorgh? not.", bases: [{ word: "ghorgh", base: "ghorgh" }, { word: "not", ref: "tlh-0095" }], source: "Tatoeba sentence #11240558 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11240558)" }
+  - id: "tlh-0033"
+    target: "qatlh"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "qatlh?", bases: [{ word: "qatlh", base: "qatlh" }], source: "Tatoeba sentence #752960 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/752960)" }
+  - id: "tlh-0034"
+    target: "'Iv"
+    ipa: "ʔɪv"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "ghaH 'Iv?", bases: [{ word: "ghaH", ref: "tlh-0038" }, { word: "'Iv", base: "'Iv" }], source: "Tatoeba sentence #746243 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/746243)" }
+      - { target: "Sov 'Iv?", bases: [{ word: "Sov", ref: "tlh-0077" }, { word: "'Iv", base: "'Iv" }], source: "Tatoeba sentence #754659 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/754659)" }
+  - id: "tlh-0035"
+    target: "chay'"
+    ipa: "t͡ʃɑjʔ"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0036"
+    target: "nuqDaq"
+    ipa: "nuqʰ.ɖɑqʰ"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "nuqDaq?", bases: [{ word: "nuqDaq", base: "nuqDaq" }], source: "Tatoeba sentence #11076959 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11076959)" }
+      - { target: "nuqDaq Dab?", bases: [{ word: "nuqDaq", base: "nuqDaq" }, { word: "Dab", ref: "tlh-0161" }], source: "Tatoeba sentence #762321 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/762321)" }
+  - id: "tlh-0037"
+    target: "'ar"
+    pos: "other"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "'ar?", bases: [{ word: "'ar", base: "'ar" }], source: "Tatoeba sentence #14017269 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14017269)" }
+      - { target: "nuv 'ar?", bases: [{ word: "nuv", ref: "tlh-0044" }, { word: "'ar", base: "'ar" }], source: "Tatoeba sentence #2339906 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2339906)" }

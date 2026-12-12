@@ -1,0 +1,108 @@
+schema: 1
+id: "tlh-numbers-1-20"
+part: "core"
+kind: "vocab"
+language: { code: "tlh", iso639_3: "tlh", name: "Klingon", script: "latin", icon: "Kl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Klingon entries (Appendix:Klingon namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "numbers-1-20"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "tlh-0061"
+    target: "pagh"
+    ipa: "pʰɑɣ"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Sov pagh.", bases: [{ word: "Sov", ref: "tlh-0077" }, { word: "pagh", base: "pagh" }], source: "Tatoeba sentence #758748 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/758748)" }
+      - { target: "parHa' pagh.", bases: [{ word: "parHa'", ref: "tlh-0159" }, { word: "pagh", base: "pagh" }], source: "Tatoeba sentence #3973179 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3973179)" }
+  - id: "tlh-0062"
+    target: "wa'"
+    ipa: "wɑʔ"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "'ugh wa'.", bases: [{ word: "'ugh", ref: "tlh-0138" }, { word: "wa'", base: "wa'" }], source: "Tatoeba sentence #13014556 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13014556)" }
+      - { target: "wa' neH.", bases: [{ word: "wa'", base: "wa'" }, { word: "neH", ref: "tlh-0088" }], source: "Tatoeba sentence #13939808 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13939808)" }
+  - id: "tlh-0063"
+    target: "cha'"
+    ipa: "t͡ʃɑʔ"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "bom cha' be'.", bases: [{ word: "bom", ref: "tlh-0256" }, { word: "cha'", base: "cha'" }, { word: "be'", ref: "tlh-0049" }], source: "Tatoeba sentence #13799721 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13799721)" }
+  - id: "tlh-0064"
+    target: "wej"
+    ipa: "wɛd͡ʒ"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "wej.", bases: [{ word: "wej", base: "wej" }], source: "Tatoeba sentence #4444499 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4444499)" }
+      - { target: "wej vem chaH.", bases: [{ word: "wej", base: "wej" }, { word: "vem", ref: "tlh-0166" }, { word: "chaH", ref: "tlh-0042" }], source: "Tatoeba sentence #724177 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/724177)" }
+  - id: "tlh-0065"
+    target: "loS"
+    ipa: "loʂ"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "loS.", bases: [{ word: "loS", base: "loS" }], source: "Tatoeba sentence #12611880 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12611880)" }
+      - { target: "loS Hoch.", bases: [{ word: "loS", base: "loS" }, { word: "Hoch", ref: "tlh-0117" }], source: "Tatoeba sentence #12611876 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12611876)" }
+  - id: "tlh-0066"
+    target: "vagh"
+    ipa: "vɑɣ"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0067"
+    target: "jav"
+    ipa: "d͡ʒɑv"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "rep jav chegh.", bases: [{ word: "rep", ref: "tlh-0148" }, { word: "jav", base: "jav" }, { word: "chegh", ref: "tlh-0092" }], source: "Tatoeba sentence #762748 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/762748)" }
+  - id: "tlh-0068"
+    target: "Soch"
+    ipa: "ʂot͡ʃ"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0069"
+    target: "chorgh"
+    ipa: "t͡ʃorɣ"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "tlh-0070"
+    target: "Hut"
+    ipa: "xutʰ"
+    pos: "digit"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Hut yuQ ghaj jul.", bases: [{ word: "Hut", base: "Hut" }, { word: "yuQ", ref: "tlh-0228" }, { word: "ghaj", ref: "tlh-0075" }, { word: "jul", ref: "tlh-0251" }], source: "Tatoeba sentence #2392714 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2392714)" }

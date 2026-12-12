@@ -1,0 +1,120 @@
+schema: 1
+id: "tlh-first-words"
+part: "core"
+kind: "vocab"
+language: { code: "tlh", iso639_3: "tlh", name: "Klingon", script: "latin", icon: "Kl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Klingon entries (Appendix:Klingon namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "first-words"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "tlh-0001"
+    target: "jIH"
+    ipa: "dʒɪx"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "jIH.", bases: [{ word: "jIH", base: "jIH" }], source: "Tatoeba sentence #12914261 by IronBeagle, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12914261)" }
+      - { target: "loD jIH.", bases: [{ word: "loD", ref: "tlh-0050" }, { word: "jIH", base: "jIH" }], source: "Tatoeba sentence #769569 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/769569)" }
+  - id: "tlh-0002"
+    target: "SoH"
+    ipa: "ʂox"
+    pos: "pronoun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "SoH 'Iv?", bases: [{ word: "SoH", base: "SoH" }, { word: "'Iv", ref: "tlh-0034" }], source: "Tatoeba sentence #2223160 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2223160)" }
+      - { target: "ghojwI' SoH.", bases: [{ word: "ghojwI'", ref: "tlh-0179" }, { word: "SoH", base: "SoH" }], source: "Tatoeba sentence #2339893 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2339893)" }
+  - id: "tlh-0003"
+    target: "bIQ"
+    ipa: "bɪq͡χ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "bIQ neH.", bases: [{ word: "bIQ", base: "bIQ" }, { word: "neH", ref: "tlh-0088" }], source: "Tatoeba sentence #11472621 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11472621)" }
+      - { target: "bIQ tlhutlh be'.", bases: [{ word: "bIQ", base: "bIQ" }, { word: "tlhutlh", ref: "tlh-0079" }, { word: "be'", ref: "tlh-0049" }], source: "Tatoeba sentence #2432252 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2432252)" }
+  - id: "tlh-0004"
+    target: "QaQ"
+    ipa: "q͡χɑq͡χ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "QaQ Hoch.", bases: [{ word: "QaQ", base: "QaQ" }, { word: "Hoch", ref: "tlh-0117" }], source: "Tatoeba sentence #12606233 by IronBeagle, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12606233)" }
+      - { target: "QaQ Qun.", bases: [{ word: "QaQ", base: "QaQ" }, { word: "Qun", ref: "tlh-0190" }], source: "Tatoeba sentence #13026284 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13026284)" }
+  - id: "tlh-0005"
+    target: "juH"
+    ipa: "d͡ʒux"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "bIr juH.", bases: [{ word: "bIr", ref: "tlh-0132" }, { word: "juH", base: "juH" }], source: "Tatoeba sentence #3939030 by chaDQI, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3939030)" }
+      - { target: "juH qach!", bases: [{ word: "juH", base: "juH" }, { word: "qach", ref: "tlh-0223" }], source: "Tatoeba sentence #12795561 by IronBeagle, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12795561)" }
+  - id: "tlh-0006"
+    target: "tIn"
+    ipa: "tʰɪn"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "tIn.", bases: [{ word: "tIn", base: "tIn" }], source: "Tatoeba sentence #13623911 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13623911)" }
+      - { target: "tIn paq.", bases: [{ word: "tIn", base: "tIn" }, { word: "paq", ref: "tlh-0242" }], source: "Tatoeba sentence #1124677 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1124677)" }
+  - id: "tlh-0007"
+    target: "legh"
+    ipa: "lɛɣ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "legh neH.", bases: [{ word: "legh", base: "legh" }, { word: "neH", ref: "tlh-0088" }], source: "Tatoeba sentence #13388654 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13388654)" }
+      - { target: "legh neH ghaH.", bases: [{ word: "legh", base: "legh" }, { word: "neH", ref: "tlh-0088" }, { word: "ghaH", ref: "tlh-0038" }], source: "Tatoeba sentence #12605976 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12605976)" }
+  - id: "tlh-0008"
+    target: "Sop"
+    ipa: "ʂopʰ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Sop.", bases: [{ word: "Sop", base: "Sop" }], source: "Tatoeba sentence #2208101 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2208101)" }
+      - { target: "Sop!", bases: [{ word: "Sop", base: "Sop" }], source: "Tatoeba sentence #13839439 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13839439)" }
+  - id: "tlh-0009"
+    target: "jatlh"
+    ipa: "d͡ʒɑt͡ɬ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "vay' jatlh.", bases: [{ word: "vay'", ref: "tlh-0045" }, { word: "jatlh", base: "jatlh" }], source: "Tatoeba sentence #3010494 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3010494)" }
+      - { target: "nom jatlh.", bases: [{ word: "nom", ref: "tlh-0102" }, { word: "jatlh", base: "jatlh" }], source: "Tatoeba sentence #3016491 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3016491)" }
+  - id: "tlh-0010"
+    target: "tlhIngan"
+    ipa: "ˈt͡ɬɪŋɑn"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "tlhIngan jIH!", bases: [{ word: "tlhIngan", base: "tlhIngan" }, { word: "jIH", ref: "tlh-0001" }], source: "Tatoeba sentence #13899004 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13899004)" }
+      - { target: "tlhIngan SuvwI' jIH.", bases: [{ word: "tlhIngan", base: "tlhIngan" }, { word: "SuvwI'", ref: "tlh-0178" }, { word: "jIH", ref: "tlh-0001" }], source: "Tatoeba sentence #2349553 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2349553)" }
