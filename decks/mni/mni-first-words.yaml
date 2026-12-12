@@ -2,357 +2,323 @@ schema: 1
 id: "mni-first-words"
 part: "core"
 kind: "vocab"
-language: { code: "mni", iso639_3: "mni", name: "Manipuri", script: "bengali", scripts: ["bengali", "meitei_mayek"], icon: "মৈ" }
+language: { code: "mni", iso639_3: "mni", name: "Manipuri", script: "meitei_mayek", scripts: ["meitei_mayek", "bengali"], icon: "ꯃꯩ" }
 license: "CC-BY-SA-4.0"
 theme: "first-words"
 tags: ["beginner", "unreviewed"]
 cards:
   - id: "mni-0001"
-    target: "নং"
+    target: "ꯅꯡ"
     reading: "nang"
     ipa: "naŋ"
     pos: "pronoun"
-    target_scripts: { meitei_mayek: "ꯅꯡ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0002"
-    target: "মহাক্"
+    target: "ꯃꯍꯥꯛ"
     reading: "mahāk"
     ipa: "mahak"
     pos: "pronoun"
-    target_scripts: { meitei_mayek: "ꯃꯍꯥꯛ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0003"
-    target: "ইমা"
+    target: "ꯏꯃꯥ"
     reading: "ʼimā"
     ipa: "ʔima"
     pos: "noun"
-    target_scripts: { meitei_mayek: "ꯏꯃꯥ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0004"
-    target: "ইপা"
+    target: "ꯏꯄꯥ"
     reading: "ʼipā"
     ipa: "ʔipa"
     pos: "noun"
-    target_scripts: { meitei_mayek: "ꯏꯄꯥ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0005"
-    target: "নুপি"
+    target: "ꯅꯨꯄꯤ"
     reading: "nupi"
     ipa: "nupi"
     pos: "noun"
-    target_scripts: { meitei_mayek: "ꯅꯨꯄꯤ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0006"
-    target: "নুপা"
+    target: "ꯅꯨꯄꯥ"
     reading: "nupā"
     ipa: "nupa"
     pos: "noun"
-    target_scripts: { meitei_mayek: "ꯅꯨꯄꯥ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0007"
-    target: "মিং"
+    target: "ꯃꯤꯡ"
     reading: "ming"
     ipa: "miŋ"
     pos: "noun"
-    target_scripts: { meitei_mayek: "ꯃꯤꯡ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0008"
-    target: "ইসিং"
+    target: "ꯏꯁꯤꯡ"
     reading: "ʼising"
     ipa: "ʔisiŋ"
     pos: "noun"
-    target_scripts: { meitei_mayek: "ꯏꯁꯤꯡ" }
+    target_scripts: { bengali: "ইসিং" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0009"
-    target: "চাক্"
+    target: "ꯆꯥꯛ"
     reading: "chāk"
     ipa: "t͡ʃak"
     pos: "noun"
-    target_scripts: { meitei_mayek: "ꯆꯥꯛ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0010"
-    target: "মসি"
+    target: "ꯃꯁꯤ"
     reading: "masi"
     ipa: "masi"
     pos: "pronoun"
-    target_scripts: { meitei_mayek: "ꯃꯁꯤ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0011"
-    target: "মদু"
+    target: "ꯃꯗꯨ"
     reading: "madu"
     ipa: "madu"
     pos: "pronoun"
-    target_scripts: { meitei_mayek: "ꯃꯗꯨ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0012"
-    target: "অসিদ"
+    target: "ꯑꯁꯤꯗ"
     reading: "ʼasida"
     ipa: "ʔasida"
     pos: "adv"
-    target_scripts: { meitei_mayek: "ꯑꯁꯤꯗ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0013"
-    target: "অদুদ"
+    target: "ꯑꯗꯨꯗ"
     reading: "ʼaduda"
     ipa: "ʔaduda"
     pos: "adv"
-    target_scripts: { meitei_mayek: "ꯑꯗꯨꯗ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0014"
-    target: "করি"
+    target: "ꯀꯔꯤ"
     reading: "kari"
     ipa: "kari"
     pos: "pronoun"
-    target_scripts: { meitei_mayek: "ꯀꯔꯤ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0015"
-    target: "কনা"
+    target: "ꯀꯅꯥ"
     reading: "kanā"
     ipa: "kana"
     pos: "pronoun"
-    target_scripts: { meitei_mayek: "ꯀꯅꯥ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0016"
-    target: "অফব"
+    target: "ꯑꯐꯕ"
     reading: "aphaba"
     ipa: "ʔapʰaba"
     pos: "adj"
-    target_scripts: { meitei_mayek: "ꯑꯐꯕ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0017"
-    target: "অপিক্প"
+    target: "ꯑꯄꯤꯛꯄ"
     reading: "apikpa"
     ipa: "ʔapikpa"
     pos: "adj"
-    target_scripts: { meitei_mayek: "ꯑꯄꯤꯛꯄ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0018"
-    target: "অচৌব"
+    target: "ꯑꯆꯧꯕ"
     reading: "acouba"
     ipa: "ʔat͡ʃouba"
     pos: "adj"
-    target_scripts: { meitei_mayek: "ꯑꯆꯧꯕ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0019"
-    target: "মখোই"
+    target: "ꯃꯈꯣꯏ"
     reading: "makhoʼi"
     ipa: "makʰoʔi"
     pos: "pronoun"
-    target_scripts: { meitei_mayek: "ꯃꯈꯣꯏ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0020"
-    target: "অঙাং"
+    target: "ꯑꯉꯥꯡ"
     reading: "ʼangāng"
     ipa: "ʔaŋaŋ"
     pos: "noun"
-    target_scripts: { meitei_mayek: "ꯑꯉꯥꯡ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0021"
-    target: "অমা"
+    target: "ꯑꯃꯥ"
     reading: "amā"
     ipa: "ama"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯑꯃꯥ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0022"
-    target: "অনি"
+    target: "ꯑꯅꯤ"
     reading: "ani"
     ipa: "ani"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯑꯅꯤ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0023"
-    target: "অহুম"
+    target: "ꯑꯍꯨꯝ"
     reading: "ahum"
     ipa: "ahum"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯑꯍꯨꯝ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0024"
-    target: "মরি"
+    target: "ꯃꯔꯤ"
     reading: "mari"
     ipa: "mari"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯃꯔꯤ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0025"
-    target: "মঙা"
+    target: "ꯃꯉꯥ"
     reading: "mangā"
     ipa: "maŋa"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯃꯉꯥ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0026"
-    target: "তরুক্"
+    target: "ꯇꯔꯨꯛ"
     reading: "taruk"
     ipa: "taruk"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯇꯔꯨꯛ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0027"
-    target: "তরেত্"
+    target: "ꯇꯔꯦꯠ"
     reading: "taret"
     ipa: "taret"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯇꯔꯦꯠ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0028"
-    target: "নিপান্"
+    target: "ꯅꯤꯄꯥꯟ"
     reading: "nipān"
     ipa: "nipan"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯅꯤꯄꯥꯟ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0029"
-    target: "মাপন্"
+    target: "ꯃꯥꯄꯟ"
     reading: "māpan"
     ipa: "mapan"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯃꯥꯄꯟ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0030"
-    target: "তরা"
+    target: "ꯇꯔꯥ"
     reading: "tarā"
     ipa: "tara"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯇꯔꯥ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0031"
-    target: "ঐ"
+    target: "ꯑꯩ"
     reading: "ei"
     ipa: "ʔəi"
     pos: "pronoun"
-    target_scripts: { meitei_mayek: "ꯑꯩ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0032"
-    target: "ঐখোই"
+    target: "ꯑꯩꯈꯣꯏ"
     reading: "eikhoi"
     ipa: "ʔəi.kʰoi"
     pos: "pronoun"
-    target_scripts: { meitei_mayek: "ꯑꯩꯈꯣꯏ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0033"
-    target: "কদাই"
+    target: "ꯀꯗꯥꯏ"
     reading: "kadāi"
     ipa: "kə.dai"
     pos: "adv"
-    target_scripts: { meitei_mayek: "ꯀꯗꯥꯏ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0034"
-    target: "হোই"
+    target: "ꯍꯣꯏ"
     reading: "hoi"
     ipa: "hói"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯍꯣꯏ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "mni-0035"
-    target: "নত্তে"
+    target: "ꯅꯠꯇꯦ"
     reading: "natte"
     ipa: "nət.te"
     pos: "other"
-    target_scripts: { meitei_mayek: "ꯅꯠꯇꯦ" }
     tags: ["doubtful"]
     notes:
       - { id: "n1", kind: "note" }
