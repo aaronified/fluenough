@@ -29,3 +29,18 @@ Status (2026-12-08): owner order: Magahi (`mag`, tracker #1183) to A1, thin, eve
 - Decide whether to add Kaithi as a supported script; that would unlock the 815 sourced headwords.
 - A Magahi speaker's review of `docs/review-queue/mag.md` and of the older Claude-written cards.
 - Branch to delete after merge: `decks/mag-a1-wave1`.
+
+## 5. Wave 2: Kaithi (2026-12-12)
+
+Owner: "Add Kaithi". Code #2057 (script support) and #2058 (Noto Sans Kaithi on decks-live) are merged. PR #2059 (`decks/mag-a1-wave2` to `decks-live`) adds 771 Kaithi cards, `mag-2001` to `mag-2772` (`mag-2319` left out as a vulgar slang sense; ids are not reused), in six decks (`mag-kaithi-nouns-1` to `-3`, `-verbs`, `-adjectives`, `-other-words`) with English layers. Kaithi target, Wiktionary's own romanisation as the reading, up to three Wiktionary glosses, Devanagari spelling in `target_scripts` only where Wiktionary gives one. Core files gated to app 0.15.6 in `decks/min_app.json`.
+
+Not built, and gaps left open:
+
+| Item | State |
+|---|---|
+| Affix titles, interpunct compounds (⸱), hyphenated reduplicatives, names, one interjection, entries whose senses are all vulgar, rare, obsolete or offensive | left out |
+| Kaithi script decks (letters, conjuncts, numerals) | no plan: `tools/gen_planned_paths.py` gives `mag` only `script="devanagari"` and has no Kaithi script plan (compare `meitei_mayek`, which has letters, lonsum, cheitap, numerals units); not a one-line change |
+| Kaithi dictionary pack | the dictionary converter drops Kaithi headwords; a pack needs a tool change that promotes the Kaithi headword (and keeps the Devanagari form as a second script) |
+| Copies on decks-live | decks-live keeps its own `lib/l10n/app_en.arb` (script names) and `lib/core/decks/font_check.dart` (font-check samples), which main's tools tests read there; a new script added on main must be copied to both, as `kaithi` was in #2059 |
+| Reviewer | a Magahi speaker: readings are Wiktionary's romanisation, not ISO 15919; `docs/review-queue/mag.md` |
+
