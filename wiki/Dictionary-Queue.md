@@ -59,7 +59,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Quechua (`qu`) | Quechua | 32.0 MB | latin | merged 2026-12-05/06 (live on decks-live) | 2,231 entries |
 | Esperanto (`eo`) | Esperanto | 173.6 MB | latin | merged 2026-12-05/06 (live on decks-live) | 17,889 entries; used for the Esperanto A1 thin wave 1 (2026-12-11, decks-live #2018, [Deck-Work-Queue-EO](Deck-Work-Queue-EO.md)): lemmas, glosses and Tatoeba sentences, with IPA and basic-word categories from the kaikki dump |
 | **Ancient languages (own script versus transliteration: the extract decides)** | | | | | |
-| Latin (`la`) | Latin | 1250.2 MB | latin | merged 2026-12-05/06 (live on decks-live) | 32,929 entries (the 37,735-entry build was held for drop_gloss_patterns, tool PR 1: 11.5% junk entries) |
+| Latin (`la`) | Latin | 1250.2 MB | latin | merged 2026-12-05/06 (live on decks-live) | 32,929 entries (the 37,735-entry build was held for drop_gloss_patterns, tool PR 1: 11.5% junk entries); used for the Latin A1 thin wave 1 (2026-12-12, decks-live #2036, [Deck-Work-Queue-LA](Deck-Work-Queue-LA.md)): the pack has no IPA or head lines, so the full kaikki dump supplied the Classical IPA, principal parts, genitives and genders |
 | Old English (`ang`) | Old English | 140.6 MB | latin | merged 2026-12-05/06 (live on decks-live) | 13,626 entries |
 | Middle English (`enm`) | Middle English | 72.2 MB | latin | merged 2026-12-05/06 (live on decks-live) | 8,695 entries |
 | Classical Greek (`grc`) | Ancient Greek | 409.1 MB | greek | merged 2026-12-05/06 (live on decks-live) | 16,616 entries; qgh/qgk not cut |

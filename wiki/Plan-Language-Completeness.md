@@ -228,7 +228,7 @@ Owner (2026-11-13): "Deck work issues to be updated with the full deck format as
 | Egyptian | egy | #1204 | third list and others (first words only) | no ranked priority | 1 deck files, no path |
 | Proto-Indo-European | ine | #1205 | third list and others (first words only) | no ranked priority | 1 deck files, no path |
 | Vedic Sanskrit | vsn | #1206 | third list and others (first words only); owner 2026-11-15: right after Classical Sanskrit, to A1 | second after Classical Sanskrit | path of 60 units, 1 built; 3 core files; audit and queue in [Deck-Work-Queue-VSA](Deck-Work-Queue-VSA.md) (2026-11-16): everything but the phrasebook and 10 first words missing, no `vsn` engine in `tools/transcribe.py` |
-| Latin | la | #1207 | third list and others (first words only) | no ranked priority | path of 60 units, 1 built; 3 core files |
+| Latin | la | #1207 | third list and others (first words only) | no ranked priority | A1 thin wave 1 (2026-12-12, a language session; decks-live #2036, [Deck-Work-Queue-LA](Deck-Work-Queue-LA.md)): 715 Wiktionary word cards in 22 units (la-0031 to la-0745), Classical Latin IPA, macron readings, principal parts and genitive notes, no examples; ancient language, A1 plus scripts only; path of 60 units |
 | Old English | ang | #1208 | third list and others (first words only) | no ranked priority | path of 59 units, 1 built; 3 core files |
 | Middle English | enm | #1209 | third list and others (first words only) | no ranked priority | path of 57 units, 1 built; 3 core files |
 | Classical Greek | grc | #1210 | third list and others (first words only) | no ranked priority | path of 63 units, 1 built; 3 core files |
