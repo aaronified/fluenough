@@ -32,7 +32,7 @@ schema: 1
 kind: "path"
 id: "ang-path"
 language: "ang"
-description: "Old English: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Old English: the planned path to B1. The phrasebook, the first words and the A1 word units are written."
 genders: ["m", "f", "n"]
 levels: { A1: 400, A2: 600, B1: 800 }
 alphabet: []
@@ -44,22 +44,26 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Old English showing sound differences, read aloud" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Old English showing sound differences" } }
-  - planned: { id: "ang-questions", theme: "questions", words: 7 }
+  - decks: ["ang-questions", "*"]
+    words: 7
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short passage in Old English on the theme yes, no and questions, read aloud" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Old English on the theme yes, no and questions" } }
-  - planned: { id: "ang-pronouns", theme: "pronouns", words: 21 }
+  - decks: ["ang-pronouns", "*"]
+    words: 19
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short passage in Old English on the theme pronouns and people words, read aloud" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Old English on the theme pronouns and people words" } }
-  - planned: { id: "ang-family", theme: "family", words: 16 }
+  - decks: ["ang-family", "*"]
+    words: 19
     listening_passages:
       - { id: "family-heard", text: { "en": "A short passage in Old English on the theme family, read aloud" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Old English on the theme family" } }
-  - planned: { id: "ang-numbers-1-20", theme: "numbers-1-20", words: 13 }
+  - decks: ["ang-numbers-1-20", "*"]
+    words: 19
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short passage in Old English on the theme numbers 1 to 20, read aloud" } }
     reading_passages:
@@ -69,22 +73,26 @@ units:
       - { id: "script-letters-heard", text: { "en": "A short passage in Old English showing old english letters, read aloud" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Old English showing old english letters" } }
-  - planned: { id: "ang-about-me", theme: "about-me", words: 5 }
+  - decks: ["ang-about-me", "*"]
+    words: 10
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short passage in Old English on the theme talking about yourself, read aloud" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Old English on the theme talking about yourself" } }
-  - planned: { id: "ang-everyday-verbs", theme: "everyday-verbs", words: 21 }
+  - decks: ["ang-everyday-verbs", "*"]
+    words: 40
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short passage in Old English on the theme everyday verbs, read aloud" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Old English on the theme everyday verbs" } }
-  - planned: { id: "ang-adverbs", theme: "adverbs", words: 32 }
+  - decks: ["ang-adverbs", "*"]
+    words: 32
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short passage in Old English on the theme adverbs, read aloud" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Old English on the theme adverbs" } }
-  - planned: { id: "ang-quantities", theme: "quantities", words: 19 }
+  - decks: ["ang-quantities", "*"]
+    words: 7
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short passage in Old English on the theme quantities, read aloud" } }
     reading_passages:
@@ -94,22 +102,26 @@ units:
       - { id: "grammar-cases-genders-heard", text: { "en": "A short passage in Old English showing noun genders, case system, read aloud" } }
     reading_passages:
       - { id: "grammar-cases-genders-text", text: { "en": "A short written text in Old English showing noun genders, case system" } }
-  - planned: { id: "ang-describing", theme: "describing", words: 26 }
+  - decks: ["ang-describing", "*"]
+    words: 38
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short passage in Old English on the theme describing things and feelings, read aloud" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Old English on the theme describing things and feelings" } }
-  - planned: { id: "ang-time", theme: "time", words: 12 }
+  - decks: ["ang-time", "*"]
+    words: 27
     listening_passages:
       - { id: "time-heard", text: { "en": "A short passage in Old English on the theme time, read aloud" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Old English on the theme time" } }
-  - planned: { id: "ang-location", theme: "location", words: 9 }
+  - decks: ["ang-location", "*"]
+    words: 17
     listening_passages:
       - { id: "location-heard", text: { "en": "A short passage in Old English on the theme location, read aloud" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Old English on the theme location" } }
-  - planned: { id: "ang-more-verbs", theme: "more-verbs", words: 21 }
+  - decks: ["ang-more-verbs", "*"]
+    words: 40
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Old English on the theme more verbs, read aloud" } }
     reading_passages:
@@ -119,17 +131,20 @@ units:
       - { id: "grammar-strong-weak-nouns-heard", text: { "en": "A short passage in Old English showing strong nouns, weak nouns, read aloud" } }
     reading_passages:
       - { id: "grammar-strong-weak-nouns-text", text: { "en": "A short written text in Old English showing strong nouns, weak nouns" } }
-  - planned: { id: "ang-work", theme: "work", words: 12 }
+  - decks: ["ang-work", "*"]
+    words: 25
     listening_passages:
       - { id: "work-heard", text: { "en": "A short passage in Old English on the theme work, read aloud" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Old English on the theme work" } }
-  - planned: { id: "ang-numbers-big", theme: "numbers-big", words: 9 }
+  - decks: ["ang-numbers-big", "*"]
+    words: 18
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short passage in Old English on the theme tens and big numbers, read aloud" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Old English on the theme tens and big numbers" } }
-  - planned: { id: "ang-food", theme: "food", words: 41 }
+  - decks: ["ang-food", "*"]
+    words: 26
     listening_passages:
       - { id: "food-heard", text: { "en": "A short passage in Old English on the theme food, read aloud" } }
     reading_passages:
@@ -139,22 +154,26 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Old English showing present tense, read aloud" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Old English showing present tense" } }
-  - planned: { id: "ang-directions", theme: "directions", words: 8 }
+  - decks: ["ang-directions", "*"]
+    words: 11
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short passage in Old English on the theme directions, read aloud" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Old English on the theme directions" } }
-  - planned: { id: "ang-body", theme: "body", words: 18 }
+  - decks: ["ang-body", "*"]
+    words: 35
     listening_passages:
       - { id: "body-heard", text: { "en": "A short passage in Old English on the theme body, read aloud" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Old English on the theme body" } }
-  - planned: { id: "ang-places", theme: "places", words: 27 }
+  - decks: ["ang-places", "*"]
+    words: 26
     listening_passages:
       - { id: "places-heard", text: { "en": "A short passage in Old English on the theme places, read aloud" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Old English on the theme places" } }
-  - planned: { id: "ang-things", theme: "things", words: 25 }
+  - decks: ["ang-things", "*"]
+    words: 27
     listening_passages:
       - { id: "things-heard", text: { "en": "A short passage in Old English on the theme things, read aloud" } }
     reading_passages:
@@ -164,17 +183,20 @@ units:
       - { id: "grammar-be-verbs-heard", text: { "en": "A short passage in Old English showing be verbs, read aloud" } }
     reading_passages:
       - { id: "grammar-be-verbs-text", text: { "en": "A short written text in Old English showing be verbs" } }
-  - planned: { id: "ang-home", theme: "home", words: 12 }
+  - decks: ["ang-home", "*"]
+    words: 12
     listening_passages:
       - { id: "home-heard", text: { "en": "A short passage in Old English on the theme home, read aloud" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Old English on the theme home" } }
-  - planned: { id: "ang-clothes", theme: "clothes", words: 17 }
+  - decks: ["ang-clothes", "*"]
+    words: 17
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short passage in Old English on the theme clothes, read aloud" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Old English on the theme clothes" } }
-  - planned: { id: "ang-animals", theme: "animals", words: 19 }
+  - decks: ["ang-animals", "*"]
+    words: 34
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short passage in Old English on the theme animals, read aloud" } }
     reading_passages:
