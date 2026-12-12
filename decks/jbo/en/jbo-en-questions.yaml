@@ -1,0 +1,81 @@
+schema: 1
+id: "jbo-en-questions"
+kind: "layer"
+core: "jbo-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Yes, no and questions"
+license: "CC-BY-SA-4.0"
+description: "Yes, no and questions: ma, xu, mo, pei, xo. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0031":
+    native: "used as a sumti, the word indicates asking for that sumti"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: Used as a sumti, the word indicates asking for that sumti. Sourced: Wiktionary Lojban entry \"ma\" (Appendix:Lojban/ma, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mirli ma":
+        native: "What species of elk is it?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+      "vi ma":
+        native: "Where is it?"
+        bases:
+          "ma": "used as a sumti, the word indicates asking for that sumti"
+  "jbo-0032":
+    native: "indicates a yes-no question"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"xu\" (Appendix:Lojban/xu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "xu meljo":
+        native: "Is he Malaysian?"
+        bases:
+          "xu": "indicates a yes-no question"
+          "meljo": "malaysian"
+      "xu ctuca":
+        native: "Is he a teacher?"
+        bases:
+          "xu": "indicates a yes-no question"
+  "jbo-0033":
+    native: "used as the selbri, the word indicates asking for the selbri."
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: used as the selbri, the word indicates asking for the selbri. Sourced: Wiktionary Lojban entry \"mo\" (Appendix:Lojban/mo, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko mo":
+        native: "What I am commanding you to do?"
+        bases:
+          "mo": "used as the selbri, the word indicates asking for the selbri."
+      "do mo":
+        native: "What's up?"
+        bases:
+          "mo": "used as the selbri, the word indicates asking for the selbri."
+  "jbo-0034":
+    native: "attitudinal question"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"pei\" (Appendix:Lojban/pei, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "pei citka":
+        native: "Do you want to eat?"
+        bases:
+          "pei": "attitudinal question"
+      "pei sidju mi":
+        native: "Can you help me?"
+        bases:
+          "pei": "attitudinal question"
+  "jbo-0035":
+    native: "how many (question)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"xo\" (Appendix:Lojban/xo, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "xo prenu":
+        native: "How many people?"
+        bases:
+          "xo": "how many (question)"
+      "xo plise":
+        native: "How many apples are there?"
+        bases:
+          "xo": "how many (question)"

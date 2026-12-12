@@ -1,0 +1,87 @@
+schema: 1
+id: "jbo-weather"
+part: "core"
+kind: "vocab"
+language: { code: "jbo", iso639_3: "jbo", name: "Lojban", script: "latin", icon: "Lo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Lojban entries (Appendix:Lojban namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "weather"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "jbo-0422"
+    target: "carvi"
+    ipa: "ˈʃarvi"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "jbo-0423"
+    target: "lenku"
+    ipa: "ˈlenku"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "va lenku", bases: [{ word: "va", ref: "jbo-0195" }, { word: "lenku", base: "lenku" }], source: "Tatoeba sentence #1963380 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1963380)" }
+      - { target: "ne'i lenku", bases: [{ word: "ne'i", base: "ne'i" }, { word: "lenku", base: "lenku" }], source: "Tatoeba sentence #1963381 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1963381)" }
+  - id: "jbo-0424"
+    target: "glare"
+    ipa: "ˈɡlare"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "lo fagri cu glare", bases: [{ word: "lo", ref: "jbo-0674" }, { word: "fagri", ref: "jbo-0572" }, { word: "cu", ref: "jbo-0675" }, { word: "glare", base: "glare" }], source: "Tatoeba sentence #12635127 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12635127)" }
+      - { target: "le kumfa pu glare", bases: [{ word: "le", ref: "jbo-0679" }, { word: "kumfa", ref: "jbo-0350" }, { word: "pu", ref: "jbo-0365" }, { word: "glare", base: "glare" }], source: "Tatoeba sentence #741484 by arihato, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/741484)" }
+  - id: "jbo-0425"
+    target: "snime"
+    ipa: "ˈsnime"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "lo snime ba carvi", bases: [{ word: "lo", ref: "jbo-0674" }, { word: "snime", base: "snime" }, { word: "ba", ref: "jbo-0367" }, { word: "carvi", ref: "jbo-0422" }], source: "Tatoeba sentence #723308 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/723308)" }
+      - { target: "mi prami lo snime", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "prami", ref: "jbo-0621" }, { word: "lo", ref: "jbo-0674" }, { word: "snime", base: "snime" }], source: "Tatoeba sentence #758153 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/758153)" }
+  - id: "jbo-0426"
+    target: "tcima"
+    ipa: "ˈt͡ʃi.ma"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "lo carvi ku tcima", bases: [{ word: "lo", ref: "jbo-0674" }, { word: "carvi", ref: "jbo-0422" }, { word: "ku", ref: "jbo-0685" }, { word: "tcima", base: "tcima" }], source: "Tatoeba sentence #2252979 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2252979)" }
+      - { target: "lo tcima na ba xamgu", bases: [{ word: "lo", ref: "jbo-0674" }, { word: "tcima", base: "tcima" }, { word: "na", ref: "jbo-0680" }, { word: "ba", ref: "jbo-0367" }, { word: "xamgu", ref: "jbo-0006" }], source: "Tatoeba sentence #2701788 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2701788)" }
+  - id: "jbo-0427"
+    target: "bisli"
+    ipa: "ˈbisli"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "do cadzu le bisli", bases: [{ word: "do", ref: "jbo-0004" }, { word: "cadzu", ref: "jbo-0317" }, { word: "le", ref: "jbo-0679" }, { word: "bisli", base: "bisli" }], source: "Tatoeba sentence #1098102 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098102)" }
+      - { target: "loi spati cu se xrani lo bisli", bases: [{ word: "loi", base: "loi" }, { word: "spati", ref: "jbo-0580" }, { word: "cu", ref: "jbo-0675" }, { word: "se", ref: "jbo-0678" }, { word: "xrani", ref: "jbo-0616" }, { word: "lo", ref: "jbo-0674" }, { word: "bisli", base: "bisli" }], source: "Tatoeba sentence #663659 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/663659)" }
+  - id: "jbo-0428"
+    target: "brife"
+    ipa: "ˈbrife"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "na'e vi brife", bases: [{ word: "na'e", ref: "jbo-0700" }, { word: "vi", ref: "jbo-0194" }, { word: "brife", base: "brife" }], source: "Tatoeba sentence #2042016 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2042016)" }
+      - { target: "mi tirna lo brife", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "tirna", ref: "jbo-0102" }, { word: "lo", ref: "jbo-0674" }, { word: "brife", base: "brife" }], source: "Tatoeba sentence #2042072 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2042072)" }
+  - id: "jbo-0429"
+    target: "dilnu"
+    ipa: "ˈdilnu"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "no dilnu pu zvati lo tsani", bases: [{ word: "no", ref: "jbo-0116" }, { word: "dilnu", base: "dilnu" }, { word: "pu", ref: "jbo-0365" }, { word: "zvati", ref: "jbo-0071" }, { word: "lo", ref: "jbo-0674" }, { word: "tsani", ref: "jbo-0567" }], source: "Tatoeba sentence #1752261 by xorxes, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1752261)" }
+      - { target: "le critu tsani cu klina secau lo dilnu", bases: [{ word: "le", ref: "jbo-0679" }, { word: "critu", base: "critu" }, { word: "tsani", ref: "jbo-0567" }, { word: "cu", ref: "jbo-0675" }, { word: "klina", ref: "jbo-0600" }, { word: "secau", base: "secau" }, { word: "lo", ref: "jbo-0674" }, { word: "dilnu", base: "dilnu" }], source: "Tatoeba sentence #1515855 by zalaim, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1515855)" }

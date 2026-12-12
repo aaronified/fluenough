@@ -1,0 +1,65 @@
+schema: 1
+id: "jbo-en-addressing"
+kind: "layer"
+core: "jbo-addressing"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Addressing people"
+license: "CC-BY-SA-4.0"
+description: "Addressing people: mi'e, pe'u, ju'i, fi'i. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0036":
+    native: "denotes the following sumti as the speaker(s) or author(s)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"mi'e\" (Appendix:Lojban/mi'e, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi'e mi":
+        native: "It's me."
+        bases:
+          "mi'e": "denotes the following sumti as the speaker(s) or author(s)"
+      "mi'e ma":
+        native: "Who am I?"
+        bases:
+          "mi'e": "denotes the following sumti as the speaker(s) or author(s)"
+  "jbo-0037":
+    native: "please"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"pe'u\" (Appendix:Lojban/pe'u, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "janta pe'u":
+        native: "Check, please."
+        bases:
+          "janta": "account"
+          "pe'u": "please"
+      "pe'u do sanga":
+        native: "Sing something, please."
+        bases:
+          "pe'u": "please"
+  "jbo-0038":
+    native: "attention; hey"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: attention! hey!. Selma'o COI. Sourced: Wiktionary Lojban entry \"ju'i\" (Appendix:Lojban/ju'i, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ju'i nai":
+        native: "Nevermind."
+        bases:
+          "ju'i": "attention; hey"
+      "ju'i cu'i sonci":
+        native: "At ease, soldiers."
+        bases:
+          "ju'i": "attention; hey"
+          "cu'i": "neutralizes the attached or preceding attitudinal"
+  "jbo-0039":
+    native: "welcome, hospitality (vocative)"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"fi'i\" (Appendix:Lojban/fi'i, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "zdani mi'a vau fi'i":
+        native: "Welcome to our home."
+        bases:
+          "vau": "end of bridi (predication)"
+          "fi'i": "welcome, hospitality (vocative)"

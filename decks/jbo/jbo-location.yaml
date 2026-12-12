@@ -1,0 +1,51 @@
+schema: 1
+id: "jbo-location"
+part: "core"
+kind: "vocab"
+language: { code: "jbo", iso639_3: "jbo", name: "Lojban", script: "latin", icon: "Lo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Lojban entries (Appendix:Lojban namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "location"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "jbo-0194"
+    target: "vi"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "vi ma", bases: [{ word: "vi", base: "vi" }, { word: "ma", ref: "jbo-0031" }], source: "Tatoeba sentence #1098480 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098480)" }
+      - { target: "vi djacu", bases: [{ word: "vi", base: "vi" }, { word: "djacu", ref: "jbo-0005" }], source: "Tatoeba sentence #674521 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/674521)" }
+  - id: "jbo-0195"
+    target: "va"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "va lenku", bases: [{ word: "va", base: "va" }, { word: "lenku", ref: "jbo-0423" }], source: "Tatoeba sentence #1963380 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1963380)" }
+      - { target: "ma va zvati", bases: [{ word: "ma", ref: "jbo-0031" }, { word: "va", base: "va" }, { word: "zvati", ref: "jbo-0071" }], source: "Tatoeba sentence #1510435 by zalaim, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1510435)" }
+  - id: "jbo-0196"
+    target: "ni'a"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mi vo'a mipri ni'a lo jubme", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "vo'a", base: "vo'a" }, { word: "mipri", ref: "jbo-0229" }, { word: "ni'a", base: "ni'a" }, { word: "lo", ref: "jbo-0674" }, { word: "jubme", ref: "jbo-0352" }], source: "Tatoeba sentence #663935 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/663935)" }
+  - id: "jbo-0197"
+    target: "fa'a"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "jbo-0198"
+    target: "vu"
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "vu mi plipe", bases: [{ word: "vu", base: "vu" }, { word: "mi", ref: "jbo-0003" }, { word: "plipe", ref: "jbo-0249" }], source: "Tatoeba sentence #1098501 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098501)" }
+      - { target: "vu bu'u do mi sipna", bases: [{ word: "vu", base: "vu" }, { word: "bu'u", base: "bu'u" }, { word: "do", ref: "jbo-0004" }, { word: "mi", ref: "jbo-0003" }, { word: "sipna", ref: "jbo-0129" }], source: "Tatoeba sentence #1098504 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098504)" }

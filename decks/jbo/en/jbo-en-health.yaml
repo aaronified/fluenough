@@ -1,0 +1,81 @@
+schema: 1
+id: "jbo-en-health"
+kind: "layer"
+core: "jbo-health"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Health and fitness"
+license: "CC-BY-SA-4.0"
+description: "Health and fitness: bilma, xrani, spita, vasxu, vindu. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0615":
+    native: "ill"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is ill, sick and/or diseased with symptoms x2 from disease x3. Sourced: Wiktionary Lojban entry \"bilma\" (Appendix:Lojban/bilma, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ra bilma":
+        native: "It's sick."
+        bases:
+          "bilma": "ill"
+      "mi bilma":
+        native: "I am sick."
+        bases:
+          "bilma": "ill"
+  "jbo-0616":
+    native: "to injure"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (event) injures/harms/damages victim x2 in property x3 (ka) resulting in injury x4 (state). Sourced: Wiktionary Lojban entry \"xrani\" (Appendix:Lojban/xrani, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "so'i prenu mi jai xrani":
+        native: "I was hurt by many people."
+        bases:
+          "jai": "replaces x1 with a raised sumti: to be associated with"
+          "xrani": "to injure"
+      "su'o prenu cu se xrani":
+        native: "There were people with injuries."
+        bases:
+          "xrani": "to injure"
+  "jbo-0617":
+    native: "hospital"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a hospital treating patient(s) x2 for condition/injuries/disease/illness x3. Sourced: Wiktionary Lojban entry \"spita\" (Appendix:Lojban/spita, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ti spita":
+        native: "This is a hospital."
+        bases:
+          "spita": "hospital"
+      "ti mo spita":
+        native: "What kind of hospital is this?"
+        bases:
+          "spita": "hospital"
+  "jbo-0618":
+    native: "to breathe"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 breathes/respires x2 [gas]. Sourced: Wiktionary Lojban entry \"vasxu\" (Appendix:Lojban/vasxu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko vasxu":
+        native: "Breathe."
+        bases:
+          "vasxu": "to breathe"
+      "ko vasxu cnano":
+        native: "Breathe normally."
+        bases:
+          "vasxu": "to breathe"
+  "jbo-0619":
+    native: "poison"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is poisonous/venomous/toxic/a toxin to x2. Sourced: Wiktionary Lojban entry \"vindu\" (Appendix:Lojban/vindu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "morsi vindu":
+        native: "It's a deadly poison!"
+        bases:
+          "vindu": "poison"
+      "lo nu jamna cu vindu le terdi":
+        native: "War is the poison of the world."
+        bases:
+          "vindu": "poison"

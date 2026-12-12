@@ -1,0 +1,39 @@
+schema: 1
+id: "jbo-phone"
+part: "core"
+kind: "vocab"
+language: { code: "jbo", iso639_3: "jbo", name: "Lojban", script: "latin", icon: "Lo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Lojban entries (Appendix:Lojban namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "phone"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "jbo-0562"
+    target: "fonxa"
+    ipa: "ˈfonxa"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ko pilno lo fonxa", bases: [{ word: "ko", ref: "jbo-0040" }, { word: "pilno", ref: "jbo-0094" }, { word: "lo", ref: "jbo-0674" }, { word: "fonxa", base: "fonxa" }], source: "Tatoeba sentence #2254006 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2254006)" }
+      - { target: "lo fonxa cu spofu", bases: [{ word: "lo", ref: "jbo-0674" }, { word: "fonxa", base: "fonxa" }, { word: "cu", ref: "jbo-0675" }, { word: "spofu", ref: "jbo-0158" }], source: "Tatoeba sentence #889025 by User4473, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/889025)" }
+  - id: "jbo-0563"
+    target: "nuzba"
+    ipa: "ˈnuzba"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "laldo nuzba", bases: [{ word: "laldo", ref: "jbo-0222" }, { word: "nuzba", base: "nuzba" }], source: "Tatoeba sentence #5181719 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5181719)" }
+      - { target: "ma nuzba", bases: [{ word: "ma", ref: "jbo-0031" }, { word: "nuzba", base: "nuzba" }], source: "Tatoeba sentence #657193 by lorx, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/657193)" }
+  - id: "jbo-0564"
+    target: "mrilu"
+    ipa: "ˈmrilu"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mi ba zi ciska mrilu fi do", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "ba", ref: "jbo-0367" }, { word: "zi", ref: "jbo-0374" }, { word: "ciska", ref: "jbo-0505" }, { word: "mrilu", base: "mrilu" }, { word: "fi", ref: "jbo-0683" }, { word: "do", ref: "jbo-0004" }], source: "Tatoeba sentence #5183632 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5183632)" }

@@ -1,0 +1,281 @@
+schema: 1
+id: "jbo-food"
+part: "core"
+kind: "vocab"
+language: { code: "jbo", iso639_3: "jbo", name: "Lojban", script: "latin", icon: "Lo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Lojban entries (Appendix:Lojban namespace, CC BY-SA), read 2026-12-12; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "food"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "jbo-0287"
+    target: "citka"
+    ipa: "ˈʃit.ka"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ko citka", bases: [{ word: "ko", ref: "jbo-0040" }, { word: "citka", base: "citka" }], source: "Tatoeba sentence #11998905 by Theocracy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11998905)" }
+      - { target: "pei citka", bases: [{ word: "pei", ref: "jbo-0034" }, { word: "citka", base: "citka" }], source: "Tatoeba sentence #3721676 by ravas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3721676)" }
+  - id: "jbo-0288"
+    target: "pinxe"
+    ipa: "ˈpinxe"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ko pinxe", bases: [{ word: "ko", ref: "jbo-0040" }, { word: "pinxe", base: "pinxe" }], source: "Tatoeba sentence #2016051 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2016051)" }
+      - { target: "mi ckafi pinxe", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "ckafi", ref: "jbo-0292" }, { word: "pinxe", base: "pinxe" }], source: "Tatoeba sentence #1974356 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1974356)" }
+  - id: "jbo-0289"
+    target: "nanba"
+    ipa: "ˈnanba"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "jbo-0290"
+    target: "plise"
+    ipa: "ˈplise"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "xo plise", bases: [{ word: "xo", ref: "jbo-0035" }, { word: "plise", base: "plise" }], source: "Tatoeba sentence #607477 by remod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/607477)" }
+      - { target: "loi plise ma zvati", bases: [{ word: "loi", base: "loi" }, { word: "plise", base: "plise" }, { word: "ma", ref: "jbo-0031" }, { word: "zvati", ref: "jbo-0071" }], source: "Tatoeba sentence #1064208 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1064208)" }
+  - id: "jbo-0291"
+    target: "jukpa"
+    ipa: "ˈʒukpa"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mutce xamgu jukpa", bases: [{ word: "mutce", ref: "jbo-0124" }, { word: "xamgu", ref: "jbo-0006" }, { word: "jukpa", base: "jukpa" }], source: "Tatoeba sentence #1691926 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1691926)" }
+      - { target: "mi ca'o jukpa lo nanba", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "ca'o", ref: "jbo-0368" }, { word: "jukpa", base: "jukpa" }, { word: "lo", ref: "jbo-0674" }, { word: "nanba", ref: "jbo-0289" }], source: "Tatoeba sentence #3583757 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3583757)" }
+  - id: "jbo-0292"
+    target: "ckafi"
+    ipa: "ˈʃkafi"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mi ckafi pinxe", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "ckafi", base: "ckafi" }, { word: "pinxe", ref: "jbo-0288" }], source: "Tatoeba sentence #1974356 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1974356)" }
+      - { target: "mi nitcu lo ckafi", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "nitcu", ref: "jbo-0077" }, { word: "lo", ref: "jbo-0674" }, { word: "ckafi", base: "ckafi" }], source: "Tatoeba sentence #1671855 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1671855)" }
+  - id: "jbo-0293"
+    target: "tcati"
+    ipa: "ˈt͡ʃa.ti"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "nelci lo tcati", bases: [{ word: "nelci", ref: "jbo-0070" }, { word: "lo", ref: "jbo-0674" }, { word: "tcati", base: "tcati" }], source: "Tatoeba sentence #1098267 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098267)" }
+      - { target: "mi tcati nelci", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "tcati", base: "tcati" }, { word: "nelci", ref: "jbo-0070" }], source: "Tatoeba sentence #2119786 by jongausib, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2119786)" }
+  - id: "jbo-0294"
+    target: "cidja"
+    ipa: "ˈʃi.dʒa"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ti na cidja", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "na", ref: "jbo-0680" }, { word: "cidja", base: "cidja" }], source: "Tatoeba sentence #2254109 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2254109)" }
+      - { target: "le cidja cu mabla", bases: [{ word: "le", ref: "jbo-0679" }, { word: "cidja", base: "cidja" }, { word: "cu", ref: "jbo-0675" }, { word: "mabla", base: "mabla" }], source: "Tatoeba sentence #5182303 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5182303)" }
+  - id: "jbo-0295"
+    target: "ladru"
+    ipa: "ˈladru"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mi ponse lo ladru", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "ponse", ref: "jbo-0086" }, { word: "lo", ref: "jbo-0674" }, { word: "ladru", base: "ladru" }], source: "Tatoeba sentence #13894229 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13894229)" }
+      - { target: "zbasu lo cirla lo ladru", bases: [{ word: "zbasu", ref: "jbo-0109" }, { word: "lo", ref: "jbo-0674" }, { word: "cirla", ref: "jbo-0313" }, { word: "ladru", base: "ladru" }], source: "Tatoeba sentence #1075136 by User4473, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1075136)" }
+  - id: "jbo-0296"
+    target: "birje"
+    ipa: "ˈbirʒe"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ma jdima lo birje", bases: [{ word: "ma", ref: "jbo-0031" }, { word: "jdima", ref: "jbo-0277" }, { word: "lo", ref: "jbo-0674" }, { word: "birje", base: "birje" }], source: "Tatoeba sentence #1535635 by zalaim, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1535635)" }
+      - { target: "mi ralte lo birje", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "ralte", ref: "jbo-0079" }, { word: "lo", ref: "jbo-0674" }, { word: "birje", base: "birje" }], source: "Tatoeba sentence #2264560 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2264560)" }
+  - id: "jbo-0297"
+    target: "gusta"
+    ipa: "ˈɡusta"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "gusta bu'u ma", bases: [{ word: "gusta", base: "gusta" }, { word: "bu'u", base: "bu'u" }, { word: "ma", ref: "jbo-0031" }], source: "Tatoeba sentence #4284765 by Spheniscine, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4284765)" }
+      - { target: "bu'u ma gusta", bases: [{ word: "bu'u", base: "bu'u" }, { word: "ma", ref: "jbo-0031" }, { word: "gusta", base: "gusta" }], source: "Tatoeba sentence #864120 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/864120)" }
+  - id: "jbo-0298"
+    target: "sakta"
+    ipa: "ˈsakta"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ti na sakta", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "na", ref: "jbo-0680" }, { word: "sakta", base: "sakta" }], source: "Tatoeba sentence #2688513 by quowah, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2688513)" }
+      - { target: "lo sakta cu titla", bases: [{ word: "lo", ref: "jbo-0674" }, { word: "sakta", base: "sakta" }, { word: "cu", ref: "jbo-0675" }, { word: "titla", ref: "jbo-0181" }], source: "Tatoeba sentence #1722255 by Betsemes, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1722255)" }
+  - id: "jbo-0299"
+    target: "sanmi"
+    ipa: "ˈsanmi"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "xu do pu citka lo cerni sanmi", bases: [{ word: "xu", ref: "jbo-0032" }, { word: "do", ref: "jbo-0004" }, { word: "pu", ref: "jbo-0365" }, { word: "citka", ref: "jbo-0287" }, { word: "lo", ref: "jbo-0674" }, { word: "cerni", ref: "jbo-0378" }, { word: "sanmi", base: "sanmi" }], source: "Tatoeba sentence #5181682 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5181682)" }
+      - { target: "xu do mo'u citka lo vanci sanmi", bases: [{ word: "xu", ref: "jbo-0032" }, { word: "do", ref: "jbo-0004" }, { word: "mo'u", ref: "jbo-0370" }, { word: "citka", ref: "jbo-0287" }, { word: "lo", ref: "jbo-0674" }, { word: "vanci", ref: "jbo-0390" }, { word: "sanmi", base: "sanmi" }], source: "Tatoeba sentence #5181683 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5181683)" }
+  - id: "jbo-0300"
+    target: "badna"
+    ipa: "ˈbadna"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "lo badna ku kukte", bases: [{ word: "lo", ref: "jbo-0674" }, { word: "badna", base: "badna" }, { word: "ku", ref: "jbo-0685" }, { word: "kukte", ref: "jbo-0152" }], source: "Tatoeba sentence #1098562 by cntrational, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1098562)" }
+      - { target: "ko citka lo badna", bases: [{ word: "ko", ref: "jbo-0040" }, { word: "citka", ref: "jbo-0287" }, { word: "lo", ref: "jbo-0674" }, { word: "badna", base: "badna" }], source: "Tatoeba sentence #11406558 by Paciente, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11406558)" }
+  - id: "jbo-0301"
+    target: "rectu"
+    ipa: "ˈreʃ.tu"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "rectu lo smani", bases: [{ word: "rectu", base: "rectu" }, { word: "lo", ref: "jbo-0674" }, { word: "smani", ref: "jbo-0418" }], source: "Tatoeba sentence #1117914 by User4473, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1117914)" }
+      - { target: "do citka lo rectu", bases: [{ word: "do", ref: "jbo-0004" }, { word: "citka", ref: "jbo-0287" }, { word: "lo", ref: "jbo-0674" }, { word: "rectu", base: "rectu" }], source: "Tatoeba sentence #13971079 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13971079)" }
+  - id: "jbo-0302"
+    target: "cakla"
+    ipa: "ˈʃakla"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mi nelci lo cakla", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "nelci", ref: "jbo-0070" }, { word: "lo", ref: "jbo-0674" }, { word: "cakla", base: "cakla" }], source: "Tatoeba sentence #743672 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/743672)" }
+      - { target: "mi mutce nelci loi cakla", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "mutce", ref: "jbo-0124" }, { word: "nelci", ref: "jbo-0070" }, { word: "loi", base: "loi" }, { word: "cakla", base: "cakla" }], source: "Tatoeba sentence #1857303 by FlamingTofu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1857303)" }
+  - id: "jbo-0303"
+    target: "stasu"
+    ipa: "ˈstasu"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ti mo stasu", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "mo", ref: "jbo-0033" }, { word: "stasu", base: "stasu" }], source: "Tatoeba sentence #4187381 by Wuzzy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4187381)" }
+      - { target: "ti noi stasu cu vasru lo du'e cpina", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "noi", ref: "jbo-0691" }, { word: "stasu", base: "stasu" }, { word: "cu", ref: "jbo-0675" }, { word: "vasru", ref: "jbo-0538" }, { word: "lo", ref: "jbo-0674" }, { word: "du'e", base: "du'e" }, { word: "cpina", base: "cpina" }], source: "Tatoeba sentence #5181471 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5181471)" }
+  - id: "jbo-0304"
+    target: "vanju"
+    ipa: "ˈvan.ʒu"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ti xunre vanju", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "xunre", ref: "jbo-0392" }, { word: "vanju", base: "vanju" }], source: "Tatoeba sentence #2803904 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2803904)" }
+      - { target: "mi pu pinxe lo vanju", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "pu", ref: "jbo-0365" }, { word: "pinxe", ref: "jbo-0288" }, { word: "lo", ref: "jbo-0674" }, { word: "vanju", base: "vanju" }], source: "Tatoeba sentence #2667647 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2667647)" }
+  - id: "jbo-0305"
+    target: "botpi"
+    ipa: "ˈbotpi"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ma nenri le botpi", bases: [{ word: "ma", ref: "jbo-0031" }, { word: "nenri", ref: "jbo-0098" }, { word: "le", ref: "jbo-0679" }, { word: "botpi", base: "botpi" }], source: "Tatoeba sentence #3014530 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3014530)" }
+      - { target: "le botpi gau ma spofu", bases: [{ word: "le", ref: "jbo-0679" }, { word: "botpi", base: "botpi" }, { word: "gau", base: "gau" }, { word: "ma", ref: "jbo-0031" }, { word: "spofu", ref: "jbo-0158" }], source: "Tatoeba sentence #5184098 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5184098)" }
+  - id: "jbo-0306"
+    target: "jisra"
+    ipa: "ˈʒisra"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "xu do nelci lo jisra", bases: [{ word: "xu", ref: "jbo-0032" }, { word: "do", ref: "jbo-0004" }, { word: "nelci", ref: "jbo-0070" }, { word: "lo", ref: "jbo-0674" }, { word: "jisra", base: "jisra" }], source: "Tatoeba sentence #5182377 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5182377)" }
+      - { target: "le vi plise jisra cu curve", bases: [{ word: "le", ref: "jbo-0679" }, { word: "vi", ref: "jbo-0194" }, { word: "plise", ref: "jbo-0290" }, { word: "jisra", base: "jisra" }, { word: "cu", ref: "jbo-0675" }, { word: "curve", base: "curve" }], source: "Tatoeba sentence #1787399 by zalaim, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1787399)" }
+  - id: "jbo-0307"
+    target: "silna"
+    ipa: "ˈsil.na"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "xu vasru su'o silna", bases: [{ word: "xu", ref: "jbo-0032" }, { word: "vasru", ref: "jbo-0538" }, { word: "su'o", ref: "jbo-0117" }, { word: "silna", base: "silna" }], source: "Tatoeba sentence #2393446 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2393446)" }
+  - id: "jbo-0308"
+    target: "sovda"
+    ipa: "ˈsov.da"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ti jipci sovda", bases: [{ word: "ti", ref: "jbo-0042" }, { word: "jipci", base: "jipci" }, { word: "sovda", base: "sovda" }], source: "Tatoeba sentence #1761906 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1761906)" }
+      - { target: "tanxe so'i sovda", bases: [{ word: "tanxe", ref: "jbo-0360" }, { word: "so'i", ref: "jbo-0118" }, { word: "sovda", base: "sovda" }], source: "Tatoeba sentence #767092 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/767092)" }
+  - id: "jbo-0309"
+    target: "rismi"
+    ipa: "ˈrismi"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mi ca ca'o citka lo rismi", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "ca", ref: "jbo-0366" }, { word: "ca'o", ref: "jbo-0368" }, { word: "citka", ref: "jbo-0287" }, { word: "lo", ref: "jbo-0674" }, { word: "rismi", base: "rismi" }], source: "Tatoeba sentence #5181832 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5181832)" }
+      - { target: "mi nelci lo rismi ne semau lo nanba", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "nelci", ref: "jbo-0070" }, { word: "lo", ref: "jbo-0674" }, { word: "rismi", base: "rismi" }, { word: "ne", base: "ne" }, { word: "semau", base: "semau" }, { word: "nanba", ref: "jbo-0289" }], source: "Tatoeba sentence #3626726 by gleki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3626726)" }
+  - id: "jbo-0310"
+    target: "snuji"
+    ipa: "ˈsnuʒi"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mo snuji", bases: [{ word: "mo", ref: "jbo-0033" }, { word: "snuji", base: "snuji" }], source: "Tatoeba sentence #4187415 by Wuzzy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4187415)" }
+      - { target: "xo snuji cu stali", bases: [{ word: "xo", ref: "jbo-0035" }, { word: "snuji", base: "snuji" }, { word: "cu", ref: "jbo-0675" }, { word: "stali", ref: "jbo-0097" }], source: "Tatoeba sentence #5180388 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5180388)" }
+  - id: "jbo-0311"
+    target: "grute"
+    ipa: "ˈɡrute"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "do nelci lo grute", bases: [{ word: "do", ref: "jbo-0004" }, { word: "nelci", ref: "jbo-0070" }, { word: "lo", ref: "jbo-0674" }, { word: "grute", base: "grute" }], source: "Tatoeba sentence #728849 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/728849)" }
+  - id: "jbo-0312"
+    target: "xalka"
+    ipa: "ˈxal.ka"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "jbo-0313"
+    target: "cirla"
+    ipa: "ˈʃirla"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "mi citka lo cirla", bases: [{ word: "mi", ref: "jbo-0003" }, { word: "citka", ref: "jbo-0287" }, { word: "lo", ref: "jbo-0674" }, { word: "cirla", base: "cirla" }], source: "Tatoeba sentence #2626126 by temlat, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2626126)" }
+      - { target: "zbasu lo cirla lo ladru", bases: [{ word: "zbasu", ref: "jbo-0109" }, { word: "lo", ref: "jbo-0674" }, { word: "cirla", base: "cirla" }, { word: "ladru", ref: "jbo-0295" }], source: "Tatoeba sentence #1075136 by User4473, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1075136)" }
+  - id: "jbo-0314"
+    target: "stagi"
+    ipa: "ˈstaɡi"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ki'u ma do na citka lo stagi", bases: [{ word: "ki'u", ref: "jbo-0698" }, { word: "ma", ref: "jbo-0031" }, { word: "do", ref: "jbo-0004" }, { word: "na", ref: "jbo-0680" }, { word: "citka", ref: "jbo-0287" }, { word: "lo", ref: "jbo-0674" }, { word: "stagi", base: "stagi" }], source: "Tatoeba sentence #5180335 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5180335)" }

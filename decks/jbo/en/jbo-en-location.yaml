@@ -1,0 +1,69 @@
+schema: 1
+id: "jbo-en-location"
+kind: "layer"
+core: "jbo-location"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Where things are"
+license: "CC-BY-SA-4.0"
+description: "Where things are: vi, va, ni'a, fa'a, vu. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0194":
+    native: "here at"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: here. Selma'o VA. Sourced: Wiktionary Lojban entry \"vi\" (Appendix:Lojban/vi, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "vi ma":
+        native: "Where is it?"
+        bases:
+          "vi": "here at"
+      "vi djacu":
+        native: "Here's some water."
+        bases:
+          "vi": "here at"
+  "jbo-0195":
+    native: "there at"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: there. Sourced: Wiktionary Lojban entry \"va\" (Appendix:Lojban/va, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "va lenku":
+        native: "It's cold out there."
+        bases:
+          "va": "there at"
+      "ma va zvati":
+        native: "Who's there?"
+        bases:
+          "va": "there at"
+  "jbo-0196":
+    native: "below"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"ni'a\" (Appendix:Lojban/ni'a, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi vo'a mipri ni'a lo jubme":
+        native: "I hid under the table."
+        bases:
+          "vo'a": "repeats the x1 sumti of the main bridi of the current sentence."
+          "ni'a": "below"
+  "jbo-0197":
+    native: "arriving at"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: facing toward. Selma'o FAhA. Sourced: Wiktionary Lojban entry \"fa'a\" (Appendix:Lojban/fa'a, read 2026-12-12), CC BY-SA; not checked by a native speaker."
+  "jbo-0198":
+    native: "far from"
+    wiktionary: true
+    notes:
+      "n1": "Wiktionary: over there, yonder. Sourced: Wiktionary Lojban entry \"vu\" (Appendix:Lojban/vu, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "vu mi plipe":
+        native: "He jumps far away from me."
+        bases:
+          "vu": "far from"
+      "vu bu'u do mi sipna":
+        native: "Far away from you, I sleep."
+        bases:
+          "vu": "far from"
+          "bu'u": "at or in the (very) same location and/or spot as"
