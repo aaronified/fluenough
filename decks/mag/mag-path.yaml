@@ -26,7 +26,7 @@ schema: 1
 kind: "path"
 id: "mag-path"
 language: "mag"
-description: "Magahi: the planned path to B1. Written so far: the phrasebook, the first words and three small word units from Wiktionary's Magahi entries."
+description: "Magahi: the planned path to B1. Written so far: the phrasebook, the first words and three small word units and the Kaithi word decks from Wiktionary's Magahi entries."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -468,4 +468,7 @@ units:
     reading_passages:
       - { id: "abstract-words-text", text: { "en": "A short written text in Magahi on the theme ideas and values" } }
     milestone: "B1"
+  # Kaithi words (owner, 2026-12-12: "Add Kaithi"): every Kaithi headword of Wiktionary's Magahi entries, grouped by part of speech.
+  - decks: ["mag-kaithi-nouns-1", "mag-kaithi-nouns-2", "mag-kaithi-nouns-3", "mag-kaithi-verbs", "mag-kaithi-adjectives", "mag-kaithi-other-words"]
+    words: 772
   - ["*"]
