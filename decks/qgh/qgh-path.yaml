@@ -12,8 +12,10 @@
 # deck is written (#959).
 #
 # Unit 1 is written: the phrasebook and the first words (10 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
-# deck is written. The passages are placeholders: each describes its unit's
+# A1 wave 1 (thin, Wiktionary only) then wrote 11 word units of words that
+# Wiktionary labels Epic (Homeric) only and that are not Classical Greek
+# cards; every other unit is planned, so the course teaches each as "Coming"
+# until its deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
 # From the scheme, for this language: A reading course in the language of the Iliad and the Odyssey.
@@ -32,7 +34,7 @@ schema: 1
 kind: "path"
 id: "qgh-path"
 language: "qgh"
-description: "Archaic Greek, a stage of Ancient Greek: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Archaic Greek, a stage of Ancient Greek: the planned path to B1. Written so far: the phrasebook, the first words and 11 word units of Epic-only words that Wiktionary could fill (103 words)."
 genders: ["m", "f", "n"]
 levels: { A1: 400, A2: 600, B1: 900 }
 alphabet: []
@@ -54,7 +56,8 @@ units:
       - { id: "pronouns-heard", text: { "en": "A short passage in Archaic Greek on the theme pronouns and people words, read aloud" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Archaic Greek on the theme pronouns and people words" } }
-  - planned: { id: "qgh-family", theme: "family", words: 16 }
+  - decks: ["qgh-family", "*"]
+    words: 4
     listening_passages:
       - { id: "family-heard", text: { "en": "A short passage in Archaic Greek on the theme family, read aloud" } }
     reading_passages:
@@ -79,12 +82,14 @@ units:
       - { id: "about-me-heard", text: { "en": "A short passage in Archaic Greek on the theme talking about yourself, read aloud" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Archaic Greek on the theme talking about yourself" } }
-  - planned: { id: "qgh-everyday-verbs", theme: "everyday-verbs", words: 21 }
+  - decks: ["qgh-everyday-verbs", "*"]
+    words: 12
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short passage in Archaic Greek on the theme everyday verbs, read aloud" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Archaic Greek on the theme everyday verbs" } }
-  - planned: { id: "qgh-adverbs", theme: "adverbs", words: 32 }
+  - decks: ["qgh-adverbs", "*"]
+    words: 14
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short passage in Archaic Greek on the theme adverbs, read aloud" } }
     reading_passages:
@@ -99,7 +104,8 @@ units:
       - { id: "grammar-case-system-heard", text: { "en": "A short passage in Archaic Greek showing case system, read aloud" } }
     reading_passages:
       - { id: "grammar-case-system-text", text: { "en": "A short written text in Archaic Greek showing case system" } }
-  - planned: { id: "qgh-describing", theme: "describing", words: 26 }
+  - decks: ["qgh-describing", "*"]
+    words: 20
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short passage in Archaic Greek on the theme describing things and feelings, read aloud" } }
     reading_passages:
@@ -109,12 +115,14 @@ units:
       - { id: "time-heard", text: { "en": "A short passage in Archaic Greek on the theme time, read aloud" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Archaic Greek on the theme time" } }
-  - planned: { id: "qgh-location", theme: "location", words: 9 }
+  - decks: ["qgh-location", "*"]
+    words: 6
     listening_passages:
       - { id: "location-heard", text: { "en": "A short passage in Archaic Greek on the theme location, read aloud" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Archaic Greek on the theme location" } }
-  - planned: { id: "qgh-more-verbs", theme: "more-verbs", words: 21 }
+  - decks: ["qgh-more-verbs", "*"]
+    words: 15
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Archaic Greek on the theme more verbs, read aloud" } }
     reading_passages:
@@ -134,7 +142,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short passage in Archaic Greek on the theme tens and big numbers, read aloud" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Archaic Greek on the theme tens and big numbers" } }
-  - planned: { id: "qgh-food", theme: "food", words: 41 }
+  - decks: ["qgh-food", "*"]
+    words: 4
     listening_passages:
       - { id: "food-heard", text: { "en": "A short passage in Archaic Greek on the theme food, read aloud" } }
     reading_passages:
@@ -159,11 +168,24 @@ units:
       - { id: "places-heard", text: { "en": "A short passage in Archaic Greek on the theme places, read aloud" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Archaic Greek on the theme places" } }
-  - planned: { id: "qgh-things", theme: "things", words: 25 }
+  - decks: ["qgh-things", "*"]
+    words: 3
     listening_passages:
       - { id: "things-heard", text: { "en": "A short passage in Archaic Greek on the theme things, read aloud" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Archaic Greek on the theme things" } }
+  - decks: ["qgh-war", "*"]
+    words: 10
+    listening_passages:
+      - { id: "war-heard", text: { "en": "A short passage in Archaic Greek on the theme battle and weapons, read aloud" } }
+    reading_passages:
+      - { id: "war-text", text: { "en": "A short written text in Archaic Greek on the theme battle and weapons" } }
+  - decks: ["qgh-people", "*"]
+    words: 7
+    listening_passages:
+      - { id: "people-heard", text: { "en": "A short passage in Archaic Greek on the theme people, read aloud" } }
+    reading_passages:
+      - { id: "people-text", text: { "en": "A short written text in Archaic Greek on the theme people" } }
   - planned: { id: "qgh-grammar-be-verb", grammar: ["be-verb"] }
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short passage in Archaic Greek showing be verb, read aloud" } }
@@ -235,7 +257,8 @@ units:
       - { id: "grammar-imperatives-infinitives-heard", text: { "en": "A short passage in Archaic Greek showing imperative, infinitive, read aloud" } }
     reading_passages:
       - { id: "grammar-imperatives-infinitives-text", text: { "en": "A short written text in Archaic Greek showing imperative, infinitive" } }
-  - planned: { id: "qgh-nature", theme: "nature", words: 105 }
+  - decks: ["qgh-nature", "*"]
+    words: 8
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short passage in Archaic Greek on the theme nature, read aloud" } }
     reading_passages:
