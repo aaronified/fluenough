@@ -24,7 +24,7 @@ Decisions made by the builder:
 
 ## 2. Built
 
-938 cards (`th-0031` to `th-0968`) in 25 word decks: questions, pronouns, family, numbers 1-20, about me, everyday verbs, adverbs, quantities, describing, time, location, more verbs, work, numbers big, food, groceries, market, directions, transport, body, places, things, home, clothes, animals. The plan's 690 words are exceeded.
+937 cards (`th-0031` to `th-0967`) in 25 word decks: questions, pronouns, family, numbers 1-20, about me, everyday verbs, adverbs, quantities, describing, time, location, more verbs, work, numbers big, food, groceries, market, directions, transport, body, places, things, home, clothes, animals. The plan's 690 words are exceeded.
 
 ## 3. Final state
 
@@ -33,3 +33,5 @@ Decisions made by the builder:
 | #2031 | decks-live | 25 word decks and English layers, the path, `docs/review-queue/th.md` |
 
 Left for the owner: a Thai speaker's review of `docs/review-queue/th.md` (which reading system to keep, whether the frequency-agnostic word list is A1). Branch to delete after merge: `decks/th-a1-wave1`.
+
+The one Sonnet review found a duplicate motorcycle card in the time unit, a wrong `pos` (สุนัข), and a few thin glosses; fixed on the branch.
