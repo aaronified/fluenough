@@ -5,10 +5,10 @@ core: "jbo-verbs-3"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "More daily actions"
 license: "CC-BY-SA-4.0"
-description: "More daily actions: damba, jgira, jitro, pencu, porpi, tarti, zanru, carna. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+description: "More daily actions: damba, jitro, pencu, porpi, tarti, carna, jersi, mansa. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
-  "jbo-0526":
+  "jbo-0529":
     native: "to fight"
     wiktionary: true
     notes:
@@ -22,12 +22,7 @@ cards:
         native: "I like fighting."
         bases:
           "damba": "to fight"
-  "jbo-0527":
-    native: "to pride"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (person) feels/has pride in/about x2 (abstraction). Sourced: Wiktionary Lojban entry \"jgira\" (Appendix:Lojban/jgira, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0528":
+  "jbo-0530":
     native: "to control"
     wiktionary: true
     notes:
@@ -37,7 +32,7 @@ cards:
         native: "This car is easy to handle."
         bases:
           "jitro": "to control"
-  "jbo-0529":
+  "jbo-0531":
     native: "to touch"
     wiktionary: true
     notes:
@@ -51,7 +46,7 @@ cards:
         native: "He touched me."
         bases:
           "pencu": "to touch"
-  "jbo-0530":
+  "jbo-0532":
     native: "to break"
     wiktionary: true
     notes:
@@ -66,7 +61,7 @@ cards:
         native: "You can't break me."
         bases:
           "porpi": "to break"
-  "jbo-0531":
+  "jbo-0533":
     native: "to behave"
     wiktionary: true
     notes:
@@ -81,12 +76,7 @@ cards:
         bases:
           "tai": "resembling, as a form of, like (can be used to create metaphors)"
           "tarti": "to behave"
-  "jbo-0532":
-    native: "to approve"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 approves of/gives favor to plan/action x2 (object/event). Sourced: Wiktionary Lojban entry \"zanru\" (Appendix:Lojban/zanru, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0533":
+  "jbo-0534":
     native: "to turn"
     wiktionary: true
     notes:
@@ -100,20 +90,6 @@ cards:
         native: "Turn left!"
         bases:
           "carna": "to turn"
-  "jbo-0534":
-    native: "to confusing"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (event/state) confuses/baffles x2 (observer) due to (confusing) property x3 (ka). Sourced: Wiktionary Lojban entry \"cfipu\" (Appendix:Lojban/cfipu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi se cfipu":
-        native: "I'm confused."
-        bases:
-          "cfipu": "to confusing"
-      "mi milxe se cfipu":
-        native: "I'm a little confused."
-        bases:
-          "cfipu": "to confusing"
   "jbo-0535":
     native: "to chase"
     wiktionary: true
@@ -247,21 +223,7 @@ cards:
         bases:
           "salci": "to celebrate"
   "jbo-0545":
-    native: "to doubt"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 doubts/is dubious/doubtful/skeptical/questions that x2 (du'u) is true. Sourced: Wiktionary Lojban entry \"senpi\" (Appendix:Lojban/senpi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi mutce lo ka senpi":
-        native: "I highly doubt that."
-        bases:
-          "senpi": "to doubt"
-      "lo jalge ca'o se senpi":
-        native: "The result is still in doubt."
-        bases:
-          "senpi": "to doubt"
-  "jbo-0546":
-    native: "guess"
+    native: "to guess"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 guesses/conjectures/surmises x2 (du'u) is true about subject x3; [epistemology]. Sourced: Wiktionary Lojban entry \"smadi\" (Appendix:Lojban/smadi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -269,28 +231,18 @@ cards:
       "ko smadi":
         native: "Guess!"
         bases:
-          "smadi": "guess"
+          "smadi": "to guess"
       "do smadi lo jetnu":
         native: "You guessed right."
         bases:
-          "smadi": "guess"
-  "jbo-0547":
+          "smadi": "to guess"
+  "jbo-0546":
     native: "to prevent"
     wiktionary: true
     notes:
-      "n1": "Places (Wiktionary): x1 prevents/keeps/stops/restrains/constrains event x2 from occurring. Sourced: Wiktionary Lojban entry \"fanta\" (Appendix:Lojban/fanta, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ma fanta":
-        native: "Why can't we do that?"
-        bases:
-          "fanta": "to prevent"
-      "do jai fanta lo nu mi ca'o klama":
-        native: "You are in my way."
-        bases:
-          "jai": "replaces x1 with a raised sumti: to be associated with"
-          "fanta": "to prevent"
-  "jbo-0548":
-    native: "to socialize (with)"
+      "n1": "Places (Wiktionary): x1 prevents/keeps/stops/restrains/constrains event x2 from occurring. Sourced: Wiktionary Lojban entry \"fanta\" (Appendix:Lojban/fanta, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0547":
+    native: "to socialize"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 interacts/behaves socially with x2; x1 socializes with/is sociable towards x2. Sourced: Wiktionary Lojban entry \"jikca\" (Appendix:Lojban/jikca, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -298,19 +250,8 @@ cards:
       "mi kufra ca lo nu mi do jikca":
         native: "I feel relaxed with you."
         bases:
-          "jikca": "to socialize (with)"
-  "jbo-0549":
-    native: "pertains"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 pertains to the internet/cyberspace in aspect x2. Sourced: Wiktionary Lojban entry \"kibro\" (Appendix:Lojban/kibro, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi ca ca'o cpacu lo za'u cukta lo kibro":
-        native: "I am downloading books."
-        bases:
-          "za'u": "more than"
-          "kibro": "pertains"
-  "jbo-0550":
+          "jikca": "to socialize"
+  "jbo-0548":
     native: "to serve"
     wiktionary: true
     notes:
@@ -324,8 +265,8 @@ cards:
         native: "The apprentice is lazy."
         bases:
           "selfu": "to serve"
-  "jbo-0551":
-    native: "to broadcast, televise"
+  "jbo-0549":
+    native: "to televise"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 broadcasts/televises programming x2 via medium/channel x3 to television receiver x4. Sourced: Wiktionary Lojban entry \"tivni\" (Appendix:Lojban/tivni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -333,12 +274,12 @@ cards:
       "mi tatpi lo tivni":
         native: "I'm tired of TV."
         bases:
-          "tivni": "to broadcast, televise"
+          "tivni": "to televise"
       "le mi mamta cu xebni lo nu tivni":
         native: "My mother hates television."
         bases:
-          "tivni": "to broadcast, televise"
-  "jbo-0552":
+          "tivni": "to televise"
+  "jbo-0550":
     native: "to vary"
     wiktionary: true
     notes:
@@ -348,12 +289,7 @@ cards:
         native: "I want to change."
         bases:
           "cenba": "to vary"
-  "jbo-0553":
-    native: "to attack"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (person/mass) attacks/invades/commits aggression upon victim x2 with goal/objective x3. Sourced: Wiktionary Lojban entry \"gunta\" (Appendix:Lojban/gunta, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0554":
+  "jbo-0551":
     native: "to warn"
     wiktionary: true
     notes:
@@ -368,22 +304,8 @@ cards:
         bases:
           "moi": "converts the immediately preceding cardinal number into an ordinal number"
           "kajde": "to warn"
-  "jbo-0555":
-    native: "to right"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is to the right side of x2 when seen from the point of view of x3. Sourced: Wiktionary Lojban entry \"pritu\" (Appendix:Lojban/pritu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "le trene zvati lo pritu":
-        native: "The metro is on the right!"
-        bases:
-          "pritu": "to right"
-      "ko carna fi lo pritu dargu":
-        native: "Take the road on the right."
-        bases:
-          "pritu": "to right"
-  "jbo-0556":
-    native: "to trouble, disturb, afflict"
+  "jbo-0552":
+    native: "to trouble"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 (object/person/event/situation) troubles/disturbs x2 (person) causing problem(s) x3. Sourced: Wiktionary Lojban entry \"raktu\" (Appendix:Lojban/raktu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -391,37 +313,13 @@ cards:
       "mi na ba raktu do":
         native: "I won't disturb you."
         bases:
-          "raktu": "to trouble, disturb, afflict"
+          "raktu": "to trouble"
       "ko sisti lo nu raktu mi":
         native: "Stop bugging me."
         bases:
-          "raktu": "to trouble, disturb, afflict"
-  "jbo-0557":
-    native: "non-serious, frivolous"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 uses levity/is non-serious/frivolous about x2 (abstraction). Sourced: Wiktionary Lojban entry \"xalbo\" (Appendix:Lojban/xalbo, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "na xalbo":
-        native: "This is no joke."
-        bases:
-          "xalbo": "non-serious, frivolous"
-      "mi pu xalbo cusku":
-        native: "I said it by way of a joke."
-        bases:
-          "xalbo": "non-serious, frivolous"
-  "jbo-0558":
-    native: "to defend"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (event) defends/protects x2 (object/state) from threat/peril/potential x3 (event). Sourced: Wiktionary Lojban entry \"bandu\" (Appendix:Lojban/bandu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi ba bandu do":
-        native: "I will protect you."
-        bases:
-          "bandu": "to defend"
-  "jbo-0559":
-    native: "to disappear, cease to be observed"
+          "raktu": "to trouble"
+  "jbo-0553":
+    native: "to vanish"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 disappears/ceases to be observed from x2 using senses/sensors x3. Sourced: Wiktionary Lojban entry \"canci\" (Appendix:Lojban/canci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -429,52 +327,18 @@ cards:
       "do canci":
         native: "You disappear."
         bases:
-          "canci": "to disappear, cease to be observed"
-  "jbo-0560":
-    native: "to moan"
+          "canci": "to vanish"
+  "jbo-0554":
+    native: "to clean"
     wiktionary: true
     notes:
-      "n1": "Places (Wiktionary): x1 utters moan/groan/howl/scream [non-linguistic utterance] x2 expressing x3 (property). Sourced: Wiktionary Lojban entry \"cmoni\" (Appendix:Lojban/cmoni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+      "n1": "Places (Wiktionary): x1 (object) is clean/pure of material/contaminant/dirt x2 by standard x3. Sourced: Wiktionary Lojban entry \"jinsa\" (Appendix:Lojban/jinsa, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
     examples:
-      "lo xirma ku cmoni":
-        native: "The horse is neighing."
+      "na jinsa":
+        native: "It's not clean."
         bases:
-          "cmoni": "to moan"
-  "jbo-0561":
-    native: "to pressure"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (force) puts pressure on/presses/applies force to x2. Sourced: Wiktionary Lojban entry \"danre\" (Appendix:Lojban/danre, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "la danre cu kansa ko":
-        native: "May the Force be with you."
-        bases:
-          "danre": "to pressure"
-      "ra pu danre lo batke gi'e pu denpa":
-        native: "He pressed the button and waited."
-        bases:
-          "danre": "to pressure"
-          "batke": "button"
-  "jbo-0562":
-    native: "to develop"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 develops/evolves towards/into x2 from x3 through stages x4. Sourced: Wiktionary Lojban entry \"farvi\" (Appendix:Lojban/farvi, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "farvi zenba":
-        native: "It gradually escalated."
-        bases:
-          "farvi": "to develop"
-      "lo ka savru cu farvi se jdika":
-        native: "The noise lessened gradually."
-        bases:
-          "farvi": "to develop"
-  "jbo-0563":
-    native: "to earn"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (agent/person) earns/[deserves/merits] wages/salary/pay x2 for work/service x3 (activity). Sourced: Wiktionary Lojban entry \"jerna\" (Appendix:Lojban/jerna, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0564":
+          "jinsa": "to clean"
+  "jbo-0555":
     native: "to hunt"
     wiktionary: true
     notes:
@@ -489,8 +353,8 @@ cards:
         bases:
           "loi": "short for «lu'o lo»"
           "kalte": "to hunt"
-  "jbo-0565":
-    native: "to marvel at"
+  "jbo-0556":
+    native: "wonder (feeling awe)"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 feels wonder/awe/marvels about x2. Sourced: Wiktionary Lojban entry \"manci\" (Appendix:Lojban/manci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -499,14 +363,14 @@ cards:
         native: "These are wonderful."
         bases:
           "za'u": "more than"
-          "manci": "to marvel at"
+          "manci": "wonder (feeling awe)"
       "mi manci lo nu do tai darsi":
         native: "I am amazed at your audacity."
         bases:
-          "manci": "to marvel at"
+          "manci": "wonder (feeling awe)"
           "tai": "resembling, as a form of, like (can be used to create metaphors)"
           "darsi": "audacity"
-  "jbo-0566":
+  "jbo-0557":
     native: "to stroke"
     wiktionary: true
     notes:
@@ -520,17 +384,7 @@ cards:
         native: "Stroke my head."
         bases:
           "satre": "to stroke"
-  "jbo-0567":
-    native: "to left"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is to the left hand side of x2 which faces/in-frame-of-reference x3 [also x3 is the standard of orientation for x2]. Sourced: Wiktionary Lojban entry \"zunle\" (Appendix:Lojban/zunle, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ko carna fi lo zunle":
-        native: "Turn left!"
-        bases:
-          "zunle": "to left"
-  "jbo-0568":
+  "jbo-0558":
     native: "to grow"
     wiktionary: true
     notes:
@@ -540,8 +394,8 @@ cards:
         native: "It's getting larger."
         bases:
           "banro": "to grow"
-  "jbo-0569":
-    native: "bite/pinch"
+  "jbo-0559":
+    native: "to bite"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 bites/pinches x2 on/at specific location x3 with x4. Sourced: Wiktionary Lojban entry \"batci\" (Appendix:Lojban/batci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -549,18 +403,13 @@ cards:
       "le cribe cu batci vo'a":
         native: "The bear bites itself."
         bases:
-          "batci": "bite/pinch"
+          "batci": "to bite"
           "vo'a": "repeats the x1 sumti of the main bridi of the current sentence."
       "ti noi gerku cu batci":
         native: "This dog bites."
         bases:
-          "batci": "bite/pinch"
-  "jbo-0570":
-    native: "to guide"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (person/object/event) guides/conducts/pilots/leads x2 (active participants) in/at x3 (event). Sourced: Wiktionary Lojban entry \"gidva\" (Appendix:Lojban/gidva, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0571":
+          "batci": "to bite"
+  "jbo-0560":
     native: "to lift"
     wiktionary: true
     notes:
@@ -570,8 +419,8 @@ cards:
         native: "He picked up a red stone."
         bases:
           "lafti": "to lift"
-  "jbo-0572":
-    native: "to smell, scent"
+  "jbo-0561":
+    native: "to smell"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 (experiencer) smells/scents (transitive verb) x2; x2 smells/has odor/scent to observer x1. Sourced: Wiktionary Lojban entry \"sumne\" (Appendix:Lojban/sumne, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -579,34 +428,4 @@ cards:
       "ti poi xrula cu xamgu se sumne":
         native: "That flower smells sweet."
         bases:
-          "sumne": "to smell, scent"
-  "jbo-0573":
-    native: "Christian"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 pertains to the Christian religion/culture/nationality in aspect x2. Sourced: Wiktionary Lojban entry \"xriso\" (Appendix:Lojban/xriso, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ra xriso":
-        native: "She is a Christian."
-        bases:
-          "xriso": "Christian"
-      "mi xriso ninmu":
-        native: "I am a Christian woman."
-        bases:
-          "xriso": "Christian"
-  "jbo-0574":
-    native: "to interfere"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (event/state) interferes with/hinders/disrupts x2 (event/state/process) due to quality x3. Sourced: Wiktionary Lojban entry \"zunti\" (Appendix:Lojban/zunti, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "lo nu zunti larcu":
-        native: "Trolling is a art."
-        bases:
-          "zunti": "to interfere"
-          "larcu": "art"
-      "lo nu zunti cu larcu":
-        native: "Trolling is an art."
-        bases:
-          "zunti": "to interfere"
-          "larcu": "art"
+          "sumne": "to smell"

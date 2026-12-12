@@ -5,11 +5,11 @@ core: "jbo-describing"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Describing things and feelings"
 license: "CC-BY-SA-4.0"
-description: "Describing things and feelings: mutce, kakne, melbi, cnino, sipna, sutra, morsi, cmalu. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+description: "Describing things and feelings: mutce, kakne, melbi, drata, cnino, sipna, sutra, morsi. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
-  "jbo-0122":
-    native: "much"
+  "jbo-0124":
+    native: "very; much"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is much, extreme, immoderate, intense in property x2, towards extreme or direction x3.<br/>x1 is very, immoderately, pretty, quite or extremely x3 in x2. Sourced: Wiktionary Lojban entry \"mutce\" (Appendix:Lojban/mutce, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -17,13 +17,13 @@ cards:
       "mutce smaji":
         native: "It's very quiet."
         bases:
-          "mutce": "much"
+          "mutce": "very; much"
       "mutce slabu":
         native: "It's as old as the hills."
         bases:
-          "mutce": "much"
-  "jbo-0123":
-    native: "able/capable"
+          "mutce": "very; much"
+  "jbo-0125":
+    native: "able, capable"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 can, is able to do or be, capable of doing or being, has talent, knows how to do or be x2 under conditions x3. Sourced: Wiktionary Lojban entry \"kakne\" (Appendix:Lojban/kakne, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -31,12 +31,12 @@ cards:
       "do kakne":
         native: "You can do it."
         bases:
-          "kakne": "able/capable"
+          "kakne": "able, capable"
       "na krici kakne":
         native: "It's unbelievable."
         bases:
-          "kakne": "able/capable"
-  "jbo-0124":
+          "kakne": "able, capable"
+  "jbo-0126":
     native: "beautiful"
     wiktionary: true
     notes:
@@ -50,7 +50,21 @@ cards:
         native: "I'm beautiful."
         bases:
           "melbi": "beautiful"
-  "jbo-0125":
+  "jbo-0127":
+    native: "other"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 isn't the-same-thing-as/is different-from/other-than x2 by standard x3. Sourced: Wiktionary Lojban entry \"drata\" (Appendix:Lojban/drata, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "na drata":
+        native: "This'll be different."
+        bases:
+          "drata": "other"
+      "ba drata":
+        native: "This'll be different."
+        bases:
+          "drata": "other"
+  "jbo-0128":
     native: "new"
     wiktionary: true
     notes:
@@ -64,7 +78,7 @@ cards:
         native: "It isn't new."
         bases:
           "cnino": "new"
-  "jbo-0126":
+  "jbo-0129":
     native: "asleep"
     wiktionary: true
     notes:
@@ -78,7 +92,7 @@ cards:
         native: "He doesn't sleep anymore."
         bases:
           "sipna": "asleep"
-  "jbo-0127":
+  "jbo-0130":
     native: "quick"
     wiktionary: true
     notes:
@@ -92,7 +106,7 @@ cards:
         native: "I run quickly."
         bases:
           "sutra": "quick"
-  "jbo-0128":
+  "jbo-0131":
     native: "dead"
     wiktionary: true
     notes:
@@ -106,7 +120,7 @@ cards:
         native: "You're dead."
         bases:
           "morsi": "dead"
-  "jbo-0129":
+  "jbo-0132":
     native: "small"
     wiktionary: true
     notes:
@@ -120,7 +134,7 @@ cards:
         native: "It was small."
         bases:
           "cmalu": "small"
-  "jbo-0130":
+  "jbo-0133":
     native: "difficult"
     wiktionary: true
     notes:
@@ -134,8 +148,8 @@ cards:
         native: "It's a hard question."
         bases:
           "nandu": "difficult"
-  "jbo-0131":
-    native: "superlative"
+  "jbo-0134":
+    native: "most (superlative)"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is superlative in property x2 (ka), the x3 extreme (ka; default ka zmadu) among set/range x4. Sourced: Wiktionary Lojban entry \"traji\" (Appendix:Lojban/traji, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -143,12 +157,12 @@ cards:
       "mi traji":
         native: "I am the best."
         bases:
-          "traji": "superlative"
+          "traji": "most (superlative)"
       "ti traji xlali":
         native: "This is the worst of all."
         bases:
-          "traji": "superlative"
-  "jbo-0132":
+          "traji": "most (superlative)"
+  "jbo-0135":
     native: "obliged"
     wiktionary: true
     notes:
@@ -162,7 +176,7 @@ cards:
         native: "I have to go to sleep."
         bases:
           "bilga": "obliged"
-  "jbo-0133":
+  "jbo-0136":
     native: "similar"
     wiktionary: true
     notes:
@@ -176,8 +190,8 @@ cards:
         native: "What are the similarities?"
         bases:
           "simsa": "similar"
-  "jbo-0134":
-    native: "old/familiar"
+  "jbo-0137":
+    native: "familiar"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is old/familiar/well-known to observer x2 in feature x3 (ka) by standard x4. Sourced: Wiktionary Lojban entry \"slabu\" (Appendix:Lojban/slabu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -185,12 +199,12 @@ cards:
       "slabu pipno":
         native: "It's an old piano."
         bases:
-          "slabu": "old/familiar"
+          "slabu": "familiar"
       "mutce slabu":
         native: "It's as old as the hills."
         bases:
-          "slabu": "old/familiar"
-  "jbo-0135":
+          "slabu": "familiar"
+  "jbo-0138":
     native: "foolish"
     wiktionary: true
     notes:
@@ -204,7 +218,7 @@ cards:
         native: "It's stupid."
         bases:
           "bebna": "foolish"
-  "jbo-0136":
+  "jbo-0139":
     native: "great"
     wiktionary: true
     notes:
@@ -218,7 +232,7 @@ cards:
         native: "This'll be great."
         bases:
           "banli": "great"
-  "jbo-0137":
+  "jbo-0140":
     native: "easy"
     wiktionary: true
     notes:
@@ -232,8 +246,8 @@ cards:
         native: "It's not going to be easy."
         bases:
           "frili": "easy"
-  "jbo-0138":
-    native: "intense, bright, saturated"
+  "jbo-0141":
+    native: "intense"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is intense/bright/saturated/brilliant in property x2 as observed/measured by observer x3. Sourced: Wiktionary Lojban entry \"carmi\" (Appendix:Lojban/carmi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -241,12 +255,12 @@ cards:
       "ko carmi tadni":
         native: "You must study hard."
         bases:
-          "carmi": "intense, bright, saturated"
+          "carmi": "intense"
       "do carmi gunka":
         native: "You work hard!"
         bases:
-          "carmi": "intense, bright, saturated"
-  "jbo-0139":
+          "carmi": "intense"
+  "jbo-0142":
     native: "strange"
     wiktionary: true
     notes:
@@ -260,7 +274,7 @@ cards:
         native: "We're strange."
         bases:
           "cizra": "strange"
-  "jbo-0140":
+  "jbo-0143":
     native: "free"
     wiktionary: true
     notes:
@@ -274,7 +288,7 @@ cards:
         native: "Freedom is not free."
         bases:
           "zifre": "free"
-  "jbo-0141":
+  "jbo-0144":
     native: "certain"
     wiktionary: true
     notes:
@@ -288,7 +302,21 @@ cards:
         native: "Are you sure?"
         bases:
           "birti": "certain"
-  "jbo-0142":
+  "jbo-0145":
+    native: "hungry"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 hungers for x2; x1 needs/wants food/fuel x2; x1 is hungry. Sourced: Wiktionary Lojban entry \"xagji\" (Appendix:Lojban/xagji, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "xu xagji":
+        native: "Hungry?"
+        bases:
+          "xagji": "hungry"
+      "mi xagji":
+        native: "I feel hungry."
+        bases:
+          "xagji": "hungry"
+  "jbo-0146":
     native: "bad"
     wiktionary: true
     notes:
@@ -302,7 +330,7 @@ cards:
         native: "This is the worst of all."
         bases:
           "xlali": "bad"
-  "jbo-0143":
+  "jbo-0147":
     native: "born"
     wiktionary: true
     notes:
@@ -316,7 +344,7 @@ cards:
         native: "When were you born?"
         bases:
           "jbena": "born"
-  "jbo-0144":
+  "jbo-0148":
     native: "healthy, fit, well"
     wiktionary: true
     notes:
@@ -330,7 +358,7 @@ cards:
         native: "I'm healthy."
         bases:
           "kanro": "healthy, fit, well"
-  "jbo-0145":
+  "jbo-0149":
     native: "long"
     wiktionary: true
     notes:
@@ -345,7 +373,7 @@ cards:
         bases:
           "ni": "x1 is quantity/amount of the following bridi, measured on scale x2."
           "clani": "long"
-  "jbo-0146":
+  "jbo-0150":
     native: "complete"
     wiktionary: true
     notes:
@@ -359,7 +387,7 @@ cards:
         native: "Have you finished?"
         bases:
           "mulno": "complete"
-  "jbo-0147":
+  "jbo-0151":
     native: "funny"
     wiktionary: true
     notes:
@@ -373,7 +401,7 @@ cards:
         native: "That was a good one."
         bases:
           "xajmi": "funny"
-  "jbo-0148":
+  "jbo-0152":
     native: "delicious"
     wiktionary: true
     notes:
@@ -387,8 +415,8 @@ cards:
         native: "Bananas are delicious."
         bases:
           "kukte": "delicious"
-  "jbo-0149":
-    native: "mild, non-extreme, gentle"
+  "jbo-0153":
+    native: "mild"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is mild/non-extreme/gentle/middling/somewhat in property x2 (ka). Sourced: Wiktionary Lojban entry \"milxe\" (Appendix:Lojban/milxe, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -396,12 +424,12 @@ cards:
       "milxe tilju":
         native: "He is on the heavy side."
         bases:
-          "milxe": "mild, non-extreme, gentle"
+          "milxe": "mild"
       "milxe drani":
         native: "This is pretty accurate."
         bases:
-          "milxe": "mild, non-extreme, gentle"
-  "jbo-0150":
+          "milxe": "mild"
+  "jbo-0154":
     native: "ready"
     wiktionary: true
     notes:
@@ -415,7 +443,7 @@ cards:
         native: "I am ready."
         bases:
           "bredi": "ready"
-  "jbo-0151":
+  "jbo-0155":
     native: "awake, alert, conscious"
     wiktionary: true
     notes:
@@ -429,8 +457,8 @@ cards:
         native: "I'm awake."
         bases:
           "cikna": "awake, alert, conscious"
-  "jbo-0152":
-    native: "young, youthful"
+  "jbo-0156":
+    native: "young"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is young/youthful [relatively short in elapsed duration] by standard x2. Sourced: Wiktionary Lojban entry \"citno\" (Appendix:Lojban/citno, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -438,27 +466,13 @@ cards:
       "mi citno":
         native: "I'm young."
         bases:
-          "citno": "young, youthful"
+          "citno": "young"
       "do za'o citno":
         native: "You're still young."
         bases:
           "za'o": "still"
-          "citno": "young, youthful"
-  "jbo-0153":
-    native: "old, aged"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is old and/or aged by standard x2. Sourced: Wiktionary Lojban entry \"laldo\" (Appendix:Lojban/laldo, read 2026-12-12), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi laldo":
-        native: "I'm old."
-        bases:
-          "laldo": "old, aged"
-      "laldo nuzba":
-        native: "That is old news."
-        bases:
-          "laldo": "old, aged"
-  "jbo-0154":
+          "citno": "young"
+  "jbo-0157":
     native: "quiet"
     wiktionary: true
     notes:
@@ -472,7 +486,7 @@ cards:
         native: "It's very quiet."
         bases:
           "smaji": "quiet"
-  "jbo-0155":
+  "jbo-0158":
     native: "broken"
     wiktionary: true
     notes:
@@ -487,7 +501,7 @@ cards:
         bases:
           "cradi": "radio"
           "spofu": "broken"
-  "jbo-0156":
+  "jbo-0159":
     native: "kind"
     wiktionary: true
     notes:
@@ -501,8 +515,8 @@ cards:
         native: "He's a kind person."
         bases:
           "xendo": "kind"
-  "jbo-0157":
-    native: "conscious/aware"
+  "jbo-0160":
+    native: "conscious"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is conscious/aware of x2 (object/abstract); x1 discerns/recognizes x2 (object/abstract). Sourced: Wiktionary Lojban entry \"sanji\" (Appendix:Lojban/sanji, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -510,12 +524,12 @@ cards:
       "mi sanji ra":
         native: "I'm aware of it."
         bases:
-          "sanji": "conscious/aware"
+          "sanji": "conscious"
       "mi pu sanji lo ka se zgana":
         native: "I was aware of being watched."
         bases:
-          "sanji": "conscious/aware"
-  "jbo-0158":
+          "sanji": "conscious"
+  "jbo-0161":
     native: "famous"
     wiktionary: true
     notes:
@@ -530,7 +544,7 @@ cards:
         bases:
           "misno": "famous"
           "bu'u": "at or in the (very) same location and/or spot as"
-  "jbo-0159":
+  "jbo-0162":
     native: "amusing"
     wiktionary: true
     notes:
@@ -545,7 +559,7 @@ cards:
         native: "It was a lot of fun."
         bases:
           "zdile": "amusing"
-  "jbo-0160":
+  "jbo-0163":
     native: "crazy"
     wiktionary: true
     notes:
@@ -559,8 +573,23 @@ cards:
         native: "You're crazy."
         bases:
           "fenki": "crazy"
-  "jbo-0161":
-    native: "peril"
+  "jbo-0164":
+    native: "mutual"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (set) has members who mutually/reciprocally/symmetrically x2 (event [x1 should be reflexive in 1+ sumti]). Sourced: Wiktionary Lojban entry \"simxu\" (Appendix:Lojban/simxu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo za'u nixli pu catlu simxu":
+        native: "The girls looked at each other."
+        bases:
+          "za'u": "more than"
+          "simxu": "mutual"
+      "re ninmu cu simxu lo ka slabu":
+        native: "The two women know each other."
+        bases:
+          "simxu": "mutual"
+  "jbo-0165":
+    native: "dangerous"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is perilous/dangerous/potentially harmful to x2 under conditions x3. Sourced: Wiktionary Lojban entry \"ckape\" (Appendix:Lojban/ckape, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -568,26 +597,12 @@ cards:
       "mutce ckape":
         native: "It's very dangerous."
         bases:
-          "ckape": "peril"
+          "ckape": "dangerous"
       "mi ckape":
         native: "I'm dangerous."
         bases:
-          "ckape": "peril"
-  "jbo-0162":
-    native: "upon"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is upon/atop/resting on/lying on (the upper surface of) x2 in frame of reference/gravity x3. Sourced: Wiktionary Lojban entry \"cpana\" (Appendix:Lojban/cpana, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "lo dinju cu cpana le cmana":
-        native: "There is a house on the hill."
-        bases:
-          "cpana": "upon"
-      "lo mlatu le jubme cu cpana":
-        native: "A cat was on the table."
-        bases:
-          "cpana": "upon"
-  "jbo-0163":
+          "ckape": "dangerous"
+  "jbo-0166":
     native: "costly"
     wiktionary: true
     notes:
@@ -601,36 +616,8 @@ cards:
         native: "It's very expensive."
         bases:
           "kargu": "costly"
-  "jbo-0164":
-    native: "light/illumine"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 [energy] is light/illumination illuminating x2 from light source x3. Sourced: Wiktionary Lojban entry \"gusni\" (Appendix:Lojban/gusni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "crino gusni":
-        native: "The light is green."
-        bases:
-          "gusni": "light/illumine"
-      "le gusni ca crino":
-        native: "The light is green."
-        bases:
-          "gusni": "light/illumine"
-  "jbo-0165":
-    native: "strong, powerful, tough"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is strong, powerful and/or tough in property and/or quality x2 by standard x3. Sourced: Wiktionary Lojban entry \"tsali\" (Appendix:Lojban/tsali, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "do tsali":
-        native: "You are strong."
-        bases:
-          "tsali": "strong, powerful, tough"
-      "ra mutce tsali":
-        native: "He's very strong."
-        bases:
-          "tsali": "strong, powerful, tough"
-  "jbo-0166":
-    native: "far, distant"
+  "jbo-0167":
+    native: "far"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is far/distant from x2 in property x3 (ka). Sourced: Wiktionary Lojban entry \"darno\" (Appendix:Lojban/darno, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -638,13 +625,13 @@ cards:
       "ko darno":
         native: "Keep your distance."
         bases:
-          "darno": "far, distant"
+          "darno": "far"
       "lo lunra cu darno lo terdi":
         native: "The moon is distant from the earth."
         bases:
-          "darno": "far, distant"
-  "jbo-0167":
-    native: "dark, lacking illumination"
+          "darno": "far"
+  "jbo-0168":
+    native: "dark"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is dark/lacking in illumination. Sourced: Wiktionary Lojban entry \"manku\" (Appendix:Lojban/manku, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -652,13 +639,13 @@ cards:
       "manku binxo":
         native: "It's getting dark."
         bases:
-          "manku": "dark, lacking illumination"
+          "manku": "dark"
       "ne'i manku":
         native: "It's dark inside."
         bases:
           "ne'i": "inside, within"
-          "manku": "dark, lacking illumination"
-  "jbo-0168":
+          "manku": "dark"
+  "jbo-0169":
     native: "perfect"
     wiktionary: true
     notes:
@@ -673,7 +660,7 @@ cards:
         native: "This is the perfect place."
         bases:
           "prane": "perfect"
-  "jbo-0169":
+  "jbo-0170":
     native: "wet"
     wiktionary: true
     notes:
@@ -687,8 +674,22 @@ cards:
         native: "He's wet."
         bases:
           "cilmo": "wet"
-  "jbo-0170":
-    native: "alien"
+  "jbo-0171":
+    native: "without"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is without/lacking/free of/lacks x2; x1 is x2-less. Sourced: Wiktionary Lojban entry \"claxu\" (Appendix:Lojban/claxu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "claxu lo gunka":
+        native: "There is a lack of workers."
+        bases:
+          "claxu": "without"
+      "ma se claxu":
+        native: "What is missing?"
+        bases:
+          "claxu": "without"
+  "jbo-0172":
+    native: "foreign"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is alien/foreign/[exotic]/unfamiliar to x2 in property x3 . Sourced: Wiktionary Lojban entry \"fange\" (Appendix:Lojban/fange, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -696,12 +697,12 @@ cards:
       "mi nelci lo nu cilre lo fange bangu":
         native: "I like to study foreign languages."
         bases:
-          "fange": "alien"
+          "fange": "foreign"
       "lo fange bangu cu mutce lo ka cinri mi":
         native: "I find foreign languages very interesting."
         bases:
-          "fange": "alien"
-  "jbo-0171":
+          "fange": "foreign"
+  "jbo-0173":
     native: "lazy"
     wiktionary: true
     notes:
@@ -715,7 +716,7 @@ cards:
         native: "Laziness is the mother of invention."
         bases:
           "lazni": "lazy"
-  "jbo-0172":
+  "jbo-0174":
     native: "evil"
     wiktionary: true
     notes:
@@ -729,7 +730,7 @@ cards:
         native: "That was an evil bunny."
         bases:
           "palci": "evil"
-  "jbo-0173":
+  "jbo-0175":
     native: "probable"
     wiktionary: true
     notes:
@@ -739,7 +740,23 @@ cards:
         native: "It will probably rain."
         bases:
           "lakne": "probable"
-  "jbo-0174":
+  "jbo-0176":
+    native: "out"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Lojban entry \"bartu\" (Appendix:Lojban/bartu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko denpa bu'u le bartu":
+        native: "Wait outside."
+        bases:
+          "bu'u": "at or in the (very) same location and/or spot as"
+          "bartu": "out"
+      "mi pu'o klama lo bartu":
+        native: "I'm about to go out."
+        bases:
+          "pu'o": "to be about to"
+          "bartu": "out"
+  "jbo-0177":
     native: "full"
     wiktionary: true
     notes:
@@ -754,12 +771,12 @@ cards:
         native: "The sky is full of stars."
         bases:
           "culno": "full"
-  "jbo-0175":
+  "jbo-0178":
     native: "equal"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is equal/congruent to/as much as x2 in property/dimension/quantity x3. Sourced: Wiktionary Lojban entry \"dunli\" (Appendix:Lojban/dunli, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0176":
+  "jbo-0179":
     native: "ordinary"
     wiktionary: true
     notes:
@@ -773,7 +790,7 @@ cards:
         native: "He has a common name."
         bases:
           "fadni": "ordinary"
-  "jbo-0177":
+  "jbo-0180":
     native: "slow"
     wiktionary: true
     notes:
@@ -788,46 +805,6 @@ cards:
         bases:
           "masno": "slow"
           "voksa": "voice"
-  "jbo-0178":
-    native: "sound"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is sound produced/emitted by x2. Sourced: Wiktionary Lojban entry \"sance\" (Appendix:Lojban/sance, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ma sance":
-        native: "What is that sound?"
-        bases:
-          "sance": "sound"
-      "le sance cu mo":
-        native: "What's that sound?"
-        bases:
-          "sance": "sound"
-  "jbo-0179":
-    native: "science"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (mass of facts) is science of/about subject matter x2 based on methodology x3. Sourced: Wiktionary Lojban entry \"saske\" (Appendix:Lojban/saske, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ko krici do'e lo saske":
-        native: "Believe in science!"
-        bases:
-          "do'e": "sumti tcita: unspecified sumti modal"
-          "saske": "science"
-  "jbo-0180":
-    native: "heavy, weighty"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is heavy and/or weighty in mass or weight by standard x2. Sourced: Wiktionary Lojban entry \"tilju\" (Appendix:Lojban/tilju, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "milxe tilju":
-        native: "He is on the heavy side."
-        bases:
-          "tilju": "heavy, weighty"
-      "lo za'u ti tilju":
-        native: "These are heavy."
-        bases:
-          "za'u": "more than"
-          "tilju": "heavy, weighty"
   "jbo-0181":
     native: "sweet"
     wiktionary: true
@@ -857,7 +834,7 @@ cards:
         bases:
           "kucli": "curious"
   "jbo-0183":
-    native: "mature, ripe, fully-grown"
+    native: "mature"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is mature/ripe/fully-grown/adult in development-quality x2 (ka). Sourced: Wiktionary Lojban entry \"makcu\" (Appendix:Lojban/makcu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -865,11 +842,11 @@ cards:
       "lo plise ku makcu":
         native: "The apples are ripe."
         bases:
-          "makcu": "mature, ripe, fully-grown"
+          "makcu": "mature"
       "lo verba ku zgana lo makcu":
         native: "Children watch adults."
         bases:
-          "makcu": "mature, ripe, fully-grown"
+          "makcu": "mature"
   "jbo-0184":
     native: "short"
     wiktionary: true
@@ -899,6 +876,20 @@ cards:
         bases:
           "trixe": "behind"
   "jbo-0186":
+    native: "confusing"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (event/state) confuses/baffles x2 (observer) due to (confusing) property x3 (ka). Sourced: Wiktionary Lojban entry \"cfipu\" (Appendix:Lojban/cfipu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi se cfipu":
+        native: "I'm confused."
+        bases:
+          "cfipu": "confusing"
+      "mi milxe se cfipu":
+        native: "I'm a little confused."
+        bases:
+          "cfipu": "confusing"
+  "jbo-0187":
     native: "beneath"
     wiktionary: true
     notes:
@@ -913,7 +904,7 @@ cards:
         native: "It's under the chair."
         bases:
           "cnita": "beneath"
-  "jbo-0187":
+  "jbo-0188":
     native: "magic"
     wiktionary: true
     notes:
@@ -927,8 +918,8 @@ cards:
         native: "I'm not a magician."
         bases:
           "makfa": "magic"
-  "jbo-0188":
-    native: "specific/particular"
+  "jbo-0189":
+    native: "specific"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 (ka) is specific/particular/specialized/[special]/a defining property of x2 among x3 (set). Sourced: Wiktionary Lojban entry \"steci\" (Appendix:Lojban/steci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -937,8 +928,8 @@ cards:
         native: "Do you have a room of your own?"
         bases:
           "jai": "replaces x1 with a raised sumti: to be associated with"
-          "steci": "specific/particular"
-  "jbo-0189":
+          "steci": "specific"
+  "jbo-0190":
     native: "loud"
     wiktionary: true
     notes:
@@ -953,7 +944,7 @@ cards:
         bases:
           "cladu": "loud"
           "ke": "start grouping in a tanru (compound word)"
-  "jbo-0190":
+  "jbo-0191":
     native: "closed"
     wiktionary: true
     notes:
@@ -967,8 +958,8 @@ cards:
         native: "The door was not closed."
         bases:
           "ganlo": "closed"
-  "jbo-0191":
-    native: "having to do with Lojban"
+  "jbo-0192":
+    native: "lojbanic"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 reflects [Loglandic]/Lojbanistani/Lojbanic language/culture/nationality/community in aspect x2. Sourced: Wiktionary Lojban entry \"lojbo\" (Appendix:Lojban/lojbo, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -976,8 +967,23 @@ cards:
       "mi djica lo nu lojbo bacru":
         native: "I want to talk in Lojban."
         bases:
-          "lojbo": "having to do with Lojban"
+          "lojbo": "lojbanic"
+          "bacru": "utter"
       "mi na tavla bau le lojbo":
         native: "I don't speak Lojban."
         bases:
-          "lojbo": "having to do with Lojban"
+          "lojbo": "lojbanic"
+  "jbo-0193":
+    native: "complicated"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is complex/complicated/involved in aspect/property x2 (ka) by standard x3. Also tangled, confused. Sourced: Wiktionary Lojban entry \"pluja\" (Appendix:Lojban/pluja, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "dukse pluja":
+        native: "That's too complex."
+        bases:
+          "pluja": "complicated"
+      "pluja lisri":
+        native: "It's a complicated story."
+        bases:
+          "pluja": "complicated"

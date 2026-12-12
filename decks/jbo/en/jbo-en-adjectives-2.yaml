@@ -5,24 +5,10 @@ core: "jbo-adjectives-2"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Describing a room"
 license: "CC-BY-SA-4.0"
-description: "Describing a room: pluja, racli, clite, junri, kalri, plana, suksa, vanbi. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+description: "Describing a room: racli, clite, junri, kalri, plana, suksa, vanbi, lamji. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
-  "jbo-0596":
-    native: "complicated"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is complex/complicated/involved in aspect/property x2 (ka) by standard x3. Also tangled, confused. Sourced: Wiktionary Lojban entry \"pluja\" (Appendix:Lojban/pluja, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "dukse pluja":
-        native: "That's too complex."
-        bases:
-          "pluja": "complicated"
-      "pluja lisri":
-        native: "It's a complicated story."
-        bases:
-          "pluja": "complicated"
-  "jbo-0597":
+  "jbo-0583":
     native: "sane"
     wiktionary: true
     notes:
@@ -38,7 +24,7 @@ cards:
           "racli": "sane"
           "fau": "in the event of ..."
           "da'i": "supposing"
-  "jbo-0598":
+  "jbo-0584":
     native: "polite"
     wiktionary: true
     notes:
@@ -53,22 +39,12 @@ cards:
         bases:
           "ke": "start grouping in a tanru (compound word)"
           "clite": "polite"
-  "jbo-0599":
+  "jbo-0585":
     native: "serious"
     wiktionary: true
     notes:
-      "n1": "Places (Wiktionary): x1 (person) is serious/earnest/has gravity about x2 (event/state/activity). Sourced: Wiktionary Lojban entry \"junri\" (Appendix:Lojban/junri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "xu do junri":
-        native: "Are you serious?"
-        bases:
-          "junri": "serious"
-      "xu do mabla junri":
-        native: "Are you fucking serious?"
-        bases:
-          "mabla": "derogative"
-          "junri": "serious"
-  "jbo-0600":
+      "n1": "Places (Wiktionary): x1 (person) is serious/earnest/has gravity about x2 (event/state/activity). Sourced: Wiktionary Lojban entry \"junri\" (Appendix:Lojban/junri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0586":
     native: "open"
     wiktionary: true
     notes:
@@ -82,8 +58,8 @@ cards:
         native: "The window is open."
         bases:
           "kalri": "open"
-  "jbo-0601":
-    native: "plump, fat, obese"
+  "jbo-0587":
+    native: "plump"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is plump/fat/obese [excessively thick/bulbous/swollen] by standard x2. Sourced: Wiktionary Lojban entry \"plana\" (Appendix:Lojban/plana, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -91,12 +67,12 @@ cards:
       "mi plana":
         native: "I'm fat."
         bases:
-          "plana": "plump, fat, obese"
+          "plana": "plump"
       "lo merko cu plana":
         native: "Americans are fat."
         bases:
-          "plana": "plump, fat, obese"
-  "jbo-0602":
+          "plana": "plump"
+  "jbo-0588":
     native: "sudden"
     wiktionary: true
     notes:
@@ -110,8 +86,8 @@ cards:
         native: "Suddenly, I saw a beautiful bird."
         bases:
           "suksa": "sudden"
-  "jbo-0603":
-    native: "part of an environment, surroundings, context"
+  "jbo-0589":
+    native: "environment"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 (ind./mass) is part of an environment/surroundings/context/ambience of x2. Sourced: Wiktionary Lojban entry \"vanbi\" (Appendix:Lojban/vanbi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -119,13 +95,13 @@ cards:
       "ti xamgu lo ka cilre vanbi":
         native: "This is a good learning environment."
         bases:
-          "vanbi": "part of an environment, surroundings, context"
+          "vanbi": "environment"
       "mi na nelci ti noi vanbi":
         native: "I don't like the looks of things here."
         bases:
-          "vanbi": "part of an environment, surroundings, context"
-  "jbo-0604":
-    native: "adjacent, beside, next to"
+          "vanbi": "environment"
+  "jbo-0590":
+    native: "adjacent"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is adjacent/beside/next to/in contact with x2 in property/sequence x3 in direction x4. Sourced: Wiktionary Lojban entry \"lamji\" (Appendix:Lojban/lamji, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -133,22 +109,26 @@ cards:
       "le gerku pe le lamji cu ckape":
         native: "The dog next door is dangerous."
         bases:
-          "lamji": "adjacent, beside, next to"
+          "lamji": "adjacent"
       "le mi tcadu cu lamji le xamsi":
         native: "My home town is adjacent to the ocean."
         bases:
-          "lamji": "adjacent, beside, next to"
-  "jbo-0605":
-    native: "wise"
+          "lamji": "adjacent"
+  "jbo-0591":
+    native: "right"
     wiktionary: true
     notes:
-      "n1": "Places (Wiktionary): x1 is wise/sage about matter x2 (abstraction) to observer x3. Sourced: Wiktionary Lojban entry \"prije\" (Appendix:Lojban/prije, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0606":
-    native: "chief/principal"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is principal/chief/leader/main/[staple], most significant among x2 (set) in property x3 (ka). Sourced: Wiktionary Lojban entry \"ralju\" (Appendix:Lojban/ralju, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0607":
+      "n1": "Places (Wiktionary): x1 is to the right side of x2 when seen from the point of view of x3. Sourced: Wiktionary Lojban entry \"pritu\" (Appendix:Lojban/pritu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "le trene zvati lo pritu":
+        native: "The metro is on the right!"
+        bases:
+          "pritu": "right"
+      "ko carna fi lo pritu dargu":
+        native: "Take the road on the right."
+        bases:
+          "pritu": "right"
+  "jbo-0592":
     native: "exact"
     wiktionary: true
     notes:
@@ -160,7 +140,7 @@ cards:
           "setca": "insert"
           "satci": "exact"
           "toknu": "oven"
-  "jbo-0608":
+  "jbo-0593":
     native: "secure"
     wiktionary: true
     notes:
@@ -174,8 +154,8 @@ cards:
         native: "You'll be safe."
         bases:
           "snura": "secure"
-  "jbo-0609":
-    native: "brave, valiant, courageous"
+  "jbo-0594":
+    native: "brave"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is brave/valiant/courageous in activity x2 (event) by standard x3. Sourced: Wiktionary Lojban entry \"virnu\" (Appendix:Lojban/virnu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -183,37 +163,12 @@ cards:
       "mi virnu":
         native: "I'm brave."
         bases:
-          "virnu": "brave, valiant, courageous"
+          "virnu": "brave"
       "do mutce virnu":
         native: "You are very brave."
         bases:
-          "virnu": "brave, valiant, courageous"
-  "jbo-0610":
-    native: "dear"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is dear/precious/darling to x2; x1 is emotionally valued by x2. Sourced: Wiktionary Lojban entry \"dirba\" (Appendix:Lojban/dirba, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0611":
-    native: "clean/purify"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (object) is clean/pure of material/contaminant/dirt x2 by standard x3. Sourced: Wiktionary Lojban entry \"jinsa\" (Appendix:Lojban/jinsa, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "na jinsa":
-        native: "It's not clean."
-        bases:
-          "jinsa": "clean/purify"
-  "jbo-0612":
-    native: "joined"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is joined to/connects to/is united with x2 at common locus x3. Sourced: Wiktionary Lojban entry \"jorne\" (Appendix:Lojban/jorne, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ko fonxa jorne lo pulji tcana":
-        native: "Call the police!"
-        bases:
-          "jorne": "joined"
-  "jbo-0613":
+          "virnu": "brave"
+  "jbo-0595":
     native: "sharp"
     wiktionary: true
     notes:
@@ -227,7 +182,7 @@ cards:
         native: "My knife is sharp."
         bases:
           "kinli": "sharp"
-  "jbo-0614":
+  "jbo-0596":
     native: "fresh"
     wiktionary: true
     notes:
@@ -242,18 +197,17 @@ cards:
         native: "The bread is fresh."
         bases:
           "vifne": "fresh"
-  "jbo-0615":
-    native: "related to / associated with"
+  "jbo-0597":
+    native: "left"
     wiktionary: true
     notes:
-      "n1": "Places (Wiktionary): x1 is related to/associated with/akin to x2 by relationship x3. Sourced: Wiktionary Lojban entry \"ckini\" (Appendix:Lojban/ckini, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+      "n1": "Places (Wiktionary): x1 is to the left hand side of x2 which faces/in-frame-of-reference x3 [also x3 is the standard of orientation for x2]. Sourced: Wiktionary Lojban entry \"zunle\" (Appendix:Lojban/zunle, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
     examples:
-      "lo va za'u kacma pixra cu ckini le fetsi":
-        native: "Those photos are hers."
+      "ko carna fi lo zunle":
+        native: "Turn left!"
         bases:
-          "za'u": "more than"
-          "ckini": "related to / associated with"
-  "jbo-0616":
+          "zunle": "left"
+  "jbo-0598":
     native: "random"
     wiktionary: true
     notes:
@@ -269,29 +223,7 @@ cards:
         bases:
           "cunso": "random"
           "ne'i": "inside, within"
-  "jbo-0617":
-    native: "smoke"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is made of/contains/is a quantity of smoke/smog/air pollution from source x2. Sourced: Wiktionary Lojban entry \"danmo\" (Appendix:Lojban/danmo, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ta'i ma do zbasu lo danmo":
-        native: "How do you make the smoke?"
-        bases:
-          "ta'i": "by means/method"
-          "danmo": "smoke"
-  "jbo-0618":
-    native: "data"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (du'u) (fact/measurement) is data/information/statistic(s) about x2 gathered by method x3. Sourced: Wiktionary Lojban entry \"datni\" (Appendix:Lojban/datni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi mipri lo za'u datni":
-        native: "I've got secrets."
-        bases:
-          "za'u": "more than"
-          "datni": "data"
-  "jbo-0619":
+  "jbo-0599":
     native: "responsible"
     wiktionary: true
     notes:
@@ -302,8 +234,8 @@ cards:
         bases:
           "fuzme": "responsible"
           "za'u": "more than"
-  "jbo-0620":
-    native: "clear, transparent, without obstacle"
+  "jbo-0600":
+    native: "clear"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 (object/medium) is clear/transparent/without obstacle to in-the-clear x2 [transmission]. Sourced: Wiktionary Lojban entry \"klina\" (Appendix:Lojban/klina, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -311,13 +243,13 @@ cards:
       "xu pu na klina":
         native: "Was that not clear?"
         bases:
-          "klina": "clear, transparent, without obstacle"
+          "klina": "clear"
       "lo tsani na ba klina":
         native: "The skies won't be clear."
         bases:
-          "klina": "clear, transparent, without obstacle"
-  "jbo-0621":
-    native: "material/stuff"
+          "klina": "clear"
+  "jbo-0601":
+    native: "material"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is material/stuff/matter of type/composition including x2 in shape/form x3. Sourced: Wiktionary Lojban entry \"marji\" (Appendix:Lojban/marji, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -325,29 +257,13 @@ cards:
       "marji lo skapi":
         native: "It's made of leather."
         bases:
-          "marji": "material/stuff"
-          "skapi": "pelt/skin"
+          "marji": "material"
+          "skapi": "pelt"
       "ti jubme gi'e marji lo mudri":
         native: "This is a wooden table."
         bases:
-          "marji": "material/stuff"
-  "jbo-0622":
-    native: "spirit"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is spiritual/pertains to the soul in nature [either energy or being]; x1 is ghostly/ethereal. Sourced: Wiktionary Lojban entry \"pruxi\" (Appendix:Lojban/pruxi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0623":
-    native: "apart"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is apart/separate from x2, separated by partition/wall/gap/interval/separating medium x3. Sourced: Wiktionary Lojban entry \"sepli\" (Appendix:Lojban/sepli, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi sepli gau ko":
-        native: "Leave me alone."
-        bases:
-          "sepli": "apart"
-          "gau": "with active agent"
-  "jbo-0624":
+          "marji": "material"
+  "jbo-0602":
     native: "vertical"
     wiktionary: true
     notes:
@@ -357,3 +273,17 @@ cards:
         native: "The tree is high."
         bases:
           "sraji": "vertical"
+  "jbo-0603":
+    native: "Christian"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 pertains to the Christian religion/culture/nationality in aspect x2. Sourced: Wiktionary Lojban entry \"xriso\" (Appendix:Lojban/xriso, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ra xriso":
+        native: "She is a Christian."
+        bases:
+          "xriso": "Christian"
+      "mi xriso ninmu":
+        native: "I am a Christian woman."
+        bases:
+          "xriso": "Christian"

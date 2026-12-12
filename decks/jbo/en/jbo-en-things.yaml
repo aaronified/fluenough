@@ -5,10 +5,10 @@ core: "jbo-things"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Things around you"
 license: "CC-BY-SA-4.0"
-description: "Things around you: prenu, zukte, nanmu, pendo, cmene, fetsi, ninmu, nakni. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+description: "Things around you: prenu, nanmu, pendo, cmene, fetsi, ninmu, nakni, fasnu. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
-  "jbo-0428":
+  "jbo-0430":
     native: "person"
     wiktionary: true
     notes:
@@ -22,21 +22,7 @@ cards:
         native: "We're people."
         bases:
           "prenu": "person"
-  "jbo-0429":
-    native: "act for purpose/goal/end"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is a volitional entity employing means/taking action x2 for purpose/goal x3 /to end x3. Sourced: Wiktionary Lojban entry \"zukte\" (Appendix:Lojban/zukte, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ko ca zukte":
-        native: "Do it now."
-        bases:
-          "zukte": "act for purpose/goal/end"
-      "ma pu zukte":
-        native: "Who did this?"
-        bases:
-          "zukte": "act for purpose/goal/end"
-  "jbo-0430":
+  "jbo-0431":
     native: "man"
     wiktionary: true
     notes:
@@ -50,7 +36,7 @@ cards:
         native: "You're a kind man."
         bases:
           "nanmu": "man"
-  "jbo-0431":
+  "jbo-0432":
     native: "friend"
     wiktionary: true
     notes:
@@ -64,8 +50,8 @@ cards:
         native: "He was a good friend."
         bases:
           "pendo": "friend"
-  "jbo-0432":
-    native: "quoted name/title/tag"
+  "jbo-0433":
+    native: "name"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is a/the name, title or tag of x2 used by or according to x3; x2 is called x1 by x3. Sourced: Wiktionary Lojban entry \"cmene\" (Appendix:Lojban/cmene, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -73,12 +59,12 @@ cards:
       "fadni se cmene":
         native: "He has a common name."
         bases:
-          "cmene": "quoted name/title/tag"
+          "cmene": "name"
       "ma do cmene":
         native: "May I have your name?"
         bases:
-          "cmene": "quoted name/title/tag"
-  "jbo-0433":
+          "cmene": "name"
+  "jbo-0434":
     native: "female"
     wiktionary: true
     notes:
@@ -93,7 +79,7 @@ cards:
         bases:
           "fetsi": "female"
           "za'o": "still"
-  "jbo-0434":
+  "jbo-0435":
     native: "woman"
     wiktionary: true
     notes:
@@ -107,7 +93,7 @@ cards:
         native: "I am a woman."
         bases:
           "ninmu": "woman"
-  "jbo-0435":
+  "jbo-0436":
     native: "male"
     wiktionary: true
     notes:
@@ -122,20 +108,6 @@ cards:
         native: "He does not know."
         bases:
           "nakni": "male"
-  "jbo-0436":
-    native: "other"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 isn't the-same-thing-as/is different-from/other-than x2 by standard x3. Sourced: Wiktionary Lojban entry \"drata\" (Appendix:Lojban/drata, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "na drata":
-        native: "This'll be different."
-        bases:
-          "drata": "other"
-      "ba drata":
-        native: "This'll be different."
-        bases:
-          "drata": "other"
   "jbo-0437":
     native: "event"
     wiktionary: true
@@ -151,20 +123,6 @@ cards:
         bases:
           "fasnu": "event"
   "jbo-0438":
-    native: "do"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 [person/agent] is an agentive cause of event x2; x1 does/brings about x2. Sourced: Wiktionary Lojban entry \"gasnu\" (Appendix:Lojban/gasnu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi gasnu ro se nupre":
-        native: "I always keep promises."
-        bases:
-          "gasnu": "do"
-      "mi pu gasnu lo drata cipra":
-        native: "I did another test."
-        bases:
-          "gasnu": "do"
-  "jbo-0439":
     native: "girl"
     wiktionary: true
     notes:
@@ -178,8 +136,8 @@ cards:
         native: "What kind of girl are you?"
         bases:
           "nixli": "girl"
-  "jbo-0440":
-    native: "excess"
+  "jbo-0439":
+    native: "too much"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is an excess of/too much of x2 by standard x3. Sourced: Wiktionary Lojban entry \"dukse\" (Appendix:Lojban/dukse, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -187,13 +145,13 @@ cards:
       "dukse lerci":
         native: "It is too late."
         bases:
-          "dukse": "excess"
+          "dukse": "too much"
       "dukse vitci":
         native: "This is highly irregular."
         bases:
-          "dukse": "excess"
+          "dukse": "too much"
           "vitci": "irregular"
-  "jbo-0441":
+  "jbo-0440":
     native: "god"
     wiktionary: true
     notes:
@@ -207,7 +165,7 @@ cards:
         native: "We're gods."
         bases:
           "cevni": "god"
-  "jbo-0442":
+  "jbo-0441":
     native: "human"
     wiktionary: true
     notes:
@@ -221,7 +179,7 @@ cards:
         native: "I'm a human."
         bases:
           "remna": "human"
-  "jbo-0443":
+  "jbo-0442":
     native: "computer"
     wiktionary: true
     notes:
@@ -235,7 +193,7 @@ cards:
         native: "I have a computer."
         bases:
           "skami": "computer"
-  "jbo-0444":
+  "jbo-0443":
     native: "universe"
     wiktionary: true
     notes:
@@ -249,7 +207,7 @@ cards:
         native: "Hello, world!"
         bases:
           "munje": "universe"
-  "jbo-0445":
+  "jbo-0444":
     native: "problem"
     wiktionary: true
     notes:
@@ -263,8 +221,8 @@ cards:
         native: "Do we have a problem?"
         bases:
           "nabmi": "problem"
-  "jbo-0446":
-    native: "a meaning/interpretation"
+  "jbo-0445":
+    native: "smuni"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is a meaning/interpretation of x2 recognized/seen/accepted by x3. Sourced: Wiktionary Lojban entry \"smuni\" (Appendix:Lojban/smuni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -272,13 +230,13 @@ cards:
       "ma smuni ti":
         native: "What does this mean?"
         bases:
-          "smuni": "a meaning/interpretation"
+          "smuni": "smuni"
       "ma smuni fi do":
         native: "What do you mean?"
         bases:
-          "smuni": "a meaning/interpretation"
-  "jbo-0447":
-    native: "guest/visitor"
+          "smuni": "smuni"
+  "jbo-0446":
+    native: "guest, visitor"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is a guest and/or visitor of x2 at place or event x3; x1 visits x2 and/or x3. Sourced: Wiktionary Lojban entry \"vitke\" (Appendix:Lojban/vitke, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -286,12 +244,12 @@ cards:
       "mi'a ba klama vitke do":
         native: "We'll come and visit you."
         bases:
-          "vitke": "guest/visitor"
+          "vitke": "guest, visitor"
       "so'e lo vitke na se gugde ti":
         native: "The greater part of the guests were foreigners."
         bases:
-          "vitke": "guest/visitor"
-  "jbo-0448":
+          "vitke": "guest, visitor"
+  "jbo-0447":
     native: "favorable"
     wiktionary: true
     notes:
@@ -305,7 +263,7 @@ cards:
         native: "Wicked."
         bases:
           "zabna": "favorable"
-  "jbo-0449":
+  "jbo-0448":
     native: "result"
     wiktionary: true
     notes:
@@ -319,7 +277,7 @@ cards:
         native: "There are consequences."
         bases:
           "jalge": "result"
-  "jbo-0450":
+  "jbo-0449":
     native: "quality"
     wiktionary: true
     notes:
@@ -335,12 +293,12 @@ cards:
         native: "That's very childish."
         bases:
           "ckaji": "quality"
-  "jbo-0451":
+  "jbo-0450":
     native: "reason"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 (event/state) is a reason/justification/explanation for/causing/permitting x2 (event/state). Sourced: Wiktionary Lojban entry \"krinu\" (Appendix:Lojban/krinu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0452":
+  "jbo-0451":
     native: "part"
     wiktionary: true
     notes:
@@ -354,7 +312,7 @@ cards:
         native: "Who's in charge of the sales section?"
         bases:
           "pagbu": "part"
-  "jbo-0453":
+  "jbo-0452":
     native: "method"
     wiktionary: true
     notes:
@@ -368,7 +326,7 @@ cards:
         native: "Every means has failed."
         bases:
           "tadji": "method"
-  "jbo-0454":
+  "jbo-0453":
     native: "answer"
     wiktionary: true
     notes:
@@ -382,6 +340,20 @@ cards:
         native: "It is not the correct solution."
         bases:
           "danfu": "answer"
+  "jbo-0454":
+    native: "solar"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is the sun of home planet x2 (default Earth) of race x3. Sourced: Wiktionary Lojban entry \"solri\" (Appendix:Lojban/solri, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi nelci le solri":
+        native: "I love the sun."
+        bases:
+          "solri": "solar"
+      "mi mutce nelci lo solri":
+        native: "I like the sun a lot."
+        bases:
+          "solri": "solar"
   "jbo-0455":
     native: "member"
     wiktionary: true
@@ -412,6 +384,20 @@ cards:
         bases:
           "tcini": "situation"
   "jbo-0457":
+    native: "on"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is upon/atop/resting on/lying on (the upper surface of) x2 in frame of reference/gravity x3. Sourced: Wiktionary Lojban entry \"cpana\" (Appendix:Lojban/cpana, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo dinju cu cpana le cmana":
+        native: "There is a house on the hill."
+        bases:
+          "cpana": "on"
+      "lo mlatu le jubme cu cpana":
+        native: "A cat was on the table."
+        bases:
+          "cpana": "on"
+  "jbo-0458":
     native: "lens"
     wiktionary: true
     notes:
@@ -427,7 +413,7 @@ cards:
         bases:
           "loi": "short for «lu'o lo»"
           "lenjo": "lens"
-  "jbo-0458":
+  "jbo-0459":
     native: "machine"
     wiktionary: true
     notes:
@@ -441,7 +427,7 @@ cards:
         native: "This machine is broken."
         bases:
           "minji": "machine"
-  "jbo-0459":
+  "jbo-0460":
     native: "sack"
     wiktionary: true
     notes:
@@ -455,7 +441,49 @@ cards:
         native: "Do you need a bag?"
         bases:
           "dakli": "sack"
-  "jbo-0460":
+  "jbo-0461":
+    native: "light/illumine"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 [energy] is light/illumination illuminating x2 from light source x3. Sourced: Wiktionary Lojban entry \"gusni\" (Appendix:Lojban/gusni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "crino gusni":
+        native: "The light is green."
+        bases:
+          "gusni": "light/illumine"
+      "le gusni ca crino":
+        native: "The light is green."
+        bases:
+          "gusni": "light/illumine"
+  "jbo-0462":
+    native: "motive"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (action/event/state) motivates/is a motive/incentive for action/event x2, per volition of x3. Sourced: Wiktionary Lojban entry \"mukti\" (Appendix:Lojban/mukti, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi te mukti":
+        native: "I'm motivated."
+        bases:
+          "mukti": "motive"
+      "mukti lo nu mi te nuzba":
+        native: "That's why I share this news."
+        bases:
+          "mukti": "motive"
+  "jbo-0463":
+    native: "peace"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is at peace with x2. Sourced: Wiktionary Lojban entry \"panpi\" (Appendix:Lojban/panpi, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo ka panpi ku cu cumki":
+        native: "Peace is possible."
+        bases:
+          "panpi": "peace"
+      "ro prenu cu djica lo nu panpi":
+        native: "There is no one who doesn't desire peace."
+        bases:
+          "panpi": "peace"
+  "jbo-0464":
     native: "garden"
     wiktionary: true
     notes:
@@ -469,7 +497,7 @@ cards:
         native: "The garden is behind the house."
         bases:
           "purdi": "garden"
-  "jbo-0461":
+  "jbo-0465":
     native: "sign"
     wiktionary: true
     notes:
@@ -483,7 +511,7 @@ cards:
         native: "This is not a good sign."
         bases:
           "sinxa": "sign"
-  "jbo-0462":
+  "jbo-0466":
     native: "source"
     wiktionary: true
     notes:
@@ -497,21 +525,7 @@ cards:
         native: "Where's that sound coming from?"
         bases:
           "krasi": "source"
-  "jbo-0463":
-    native: "vocally makes sound"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 utter verbally/says/phonates/speaks [vocally makes sound] x2. Sourced: Wiktionary Lojban entry \"bacru\" (Appendix:Lojban/bacru, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "do bacru":
-        native: "You speak."
-        bases:
-          "bacru": "vocally makes sound"
-      "mi djica lo nu lojbo bacru":
-        native: "I want to talk in Lojban."
-        bases:
-          "bacru": "vocally makes sound"
-  "jbo-0464":
+  "jbo-0467":
     native: "same"
     wiktionary: true
     notes:
@@ -526,7 +540,7 @@ cards:
         native: "I was thinking the same thing."
         bases:
           "mintu": "same"
-  "jbo-0465":
+  "jbo-0468":
     native: "value"
     wiktionary: true
     notes:
@@ -540,7 +554,7 @@ cards:
         native: "It's worth it."
         bases:
           "vamji": "value"
-  "jbo-0466":
+  "jbo-0469":
     native: "knife"
     wiktionary: true
     notes:
@@ -554,7 +568,21 @@ cards:
         native: "There is a knife."
         bases:
           "dakfu": "knife"
-  "jbo-0467":
+  "jbo-0470":
+    native: "cap"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a cap/hat/crown/helmet/piece of headgear [head-top garment] of material x2. Sourced: Wiktionary Lojban entry \"mapku\" (Appendix:Lojban/mapku, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "do ponse xo mapku":
+        native: "How many caps do you own?"
+        bases:
+          "mapku": "cap"
+      "ko cpacu lo mi mapku":
+        native: "Fetch me my hat."
+        bases:
+          "mapku": "cap"
+  "jbo-0471":
     native: "custom"
     wiktionary: true
     notes:
@@ -570,28 +598,37 @@ cards:
         bases:
           "tcaci": "custom"
           "du'e": "too many"
-  "jbo-0468":
-    native: "out"
+  "jbo-0472":
+    native: "sound"
     wiktionary: true
     notes:
-      "n1": "Sourced: Wiktionary Lojban entry \"bartu\" (Appendix:Lojban/bartu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+      "n1": "Places (Wiktionary): x1 is sound produced/emitted by x2. Sourced: Wiktionary Lojban entry \"sance\" (Appendix:Lojban/sance, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
     examples:
-      "ko denpa bu'u le bartu":
-        native: "Wait outside."
+      "ma sance":
+        native: "What is that sound?"
         bases:
-          "bu'u": "at or in the (very) same location and/or spot as"
-          "bartu": "out"
-      "mi pu'o klama lo bartu":
-        native: "I'm about to go out."
+          "sance": "sound"
+      "le sance cu mo":
+        native: "What's that sound?"
         bases:
-          "pu'o": "to be about to"
-          "bartu": "out"
-  "jbo-0469":
+          "sance": "sound"
+  "jbo-0473":
+    native: "science"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 (mass of facts) is science of/about subject matter x2 based on methodology x3. Sourced: Wiktionary Lojban entry \"saske\" (Appendix:Lojban/saske, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko krici do'e lo saske":
+        native: "Believe in science!"
+        bases:
+          "do'e": "sumti tcita: unspecified sumti modal"
+          "saske": "science"
+  "jbo-0474":
     native: "religion"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is a religion of believers including x2 sharing common beliefs/practices/tenets including x3. Sourced: Wiktionary Lojban entry \"lijda\" (Appendix:Lojban/lijda, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0470":
+  "jbo-0475":
     native: "affair"
     wiktionary: true
     notes:
@@ -602,7 +639,7 @@ cards:
         bases:
           "to'e": "changes the meaning of the selbri which follows it into its scalar opposite"
           "cuntu": "affair"
-  "jbo-0471":
+  "jbo-0476":
     native: "camera"
     wiktionary: true
     notes:
@@ -616,7 +653,7 @@ cards:
         native: "I lost my camera."
         bases:
           "kacma": "camera"
-  "jbo-0472":
+  "jbo-0477":
     native: "temple"
     wiktionary: true
     notes:
@@ -626,7 +663,22 @@ cards:
         native: "I go to church by car."
         bases:
           "malsi": "temple"
-  "jbo-0473":
+  "jbo-0478":
+    native: "object"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is a material object enduring in space-time; x1 is a thing. Sourced: Wiktionary Lojban entry \"dacti\" (Appendix:Lojban/dacti, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo vi dacti ku xamgu":
+        native: "This thing is good."
+        bases:
+          "dacti": "object"
+      "ko dunda lei dacti mi":
+        native: "Give me those things."
+        bases:
+          "lei": "the mass of individuals described as"
+          "dacti": "object"
+  "jbo-0479":
     native: "mind"
     wiktionary: true
     notes:
@@ -642,13 +694,13 @@ cards:
         bases:
           "rutni": "artifact"
           "menli": "mind"
-  "jbo-0474":
+  "jbo-0480":
     native: "meter"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is x2 meter(s) [metric unit] in length (default 1) measured in direction x3 by standard x4. Sourced: Wiktionary Lojban entry \"mitre\" (Appendix:Lojban/mitre, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0475":
-    native: "umbrella, parasol"
+  "jbo-0481":
+    native: "umbrella"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is an umbrella/parasol shielding x2 from x3, made of material x4, supported by x5. Sourced: Wiktionary Lojban entry \"santa\" (Appendix:Lojban/santa, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -657,8 +709,8 @@ cards:
         native: "Where did you lose your umbrella?"
         bases:
           "bu'u": "at or in the (very) same location and/or spot as"
-          "santa": "umbrella, parasol"
-  "jbo-0476":
+          "santa": "umbrella"
+  "jbo-0482":
     native: "accident"
     wiktionary: true
     notes:
@@ -672,7 +724,7 @@ cards:
         native: "I asked him about the accident."
         bases:
           "snuti": "accident"
-  "jbo-0477":
+  "jbo-0483":
     native: "fact"
     wiktionary: true
     notes:
@@ -686,8 +738,8 @@ cards:
         native: "Where's your proof?"
         bases:
           "fatci": "fact"
-  "jbo-0478":
-    native: "whole"
+  "jbo-0484":
+    native: "jointly"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is a mass/team/aggregate/whole, together composed of components x2, considered jointly. Sourced: Wiktionary Lojban entry \"gunma\" (Appendix:Lojban/gunma, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -695,9 +747,9 @@ cards:
       "lo bangu na gunma lo valsi":
         native: "A language isn't a collection of words."
         bases:
-          "gunma": "whole"
-  "jbo-0479":
-    native: "journal/periodical"
+          "gunma": "jointly"
+  "jbo-0485":
+    native: "journal"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is a journal/periodical/magazine/[newspaper] with content x2 published by x3 for audience x4. Sourced: Wiktionary Lojban entry \"karni\" (Appendix:Lojban/karni, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -705,12 +757,12 @@ cards:
       "ko bevri lo karni mi":
         native: "Bring me the magazines."
         bases:
-          "karni": "journal/periodical"
+          "karni": "journal"
       "xu do ralte lo ponjo karni":
         native: "Do you have a Japanese magazine?"
         bases:
-          "karni": "journal/periodical"
-  "jbo-0480":
+          "karni": "journal"
+  "jbo-0486":
     native: "list"
     wiktionary: true
     notes:
@@ -720,7 +772,7 @@ cards:
         native: "I erased my name off the list."
         bases:
           "liste": "list"
-  "jbo-0481":
+  "jbo-0487":
     native: "rose"
     wiktionary: true
     notes:
@@ -734,7 +786,7 @@ cards:
         native: "Roses are white."
         bases:
           "rozgu": "rose"
-  "jbo-0482":
+  "jbo-0488":
     native: "shape"
     wiktionary: true
     notes:
@@ -744,7 +796,7 @@ cards:
         native: "What do you look like?"
         bases:
           "tarmi": "shape"
-  "jbo-0483":
+  "jbo-0489":
     native: "end"
     wiktionary: true
     notes:
@@ -758,7 +810,7 @@ cards:
         native: "It isn't over until it's over."
         bases:
           "fanmo": "end"
-  "jbo-0484":
+  "jbo-0490":
     native: "direction"
     wiktionary: true
     notes:
@@ -770,7 +822,7 @@ cards:
           "farna": "direction"
           "bu'u": "at or in the (very) same location and/or spot as"
           "foldi": "field"
-  "jbo-0485":
+  "jbo-0491":
     native: "address"
     wiktionary: true
     notes:
@@ -784,8 +836,8 @@ cards:
         native: "Write your name and address."
         bases:
           "judri": "address"
-  "jbo-0486":
-    native: "the view/prospect"
+  "jbo-0492":
+    native: "view"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is the view/scene/panorama/sight/prospect of x2 (object/location) from point-of-view x3. Sourced: Wiktionary Lojban entry \"jvinu\" (Appendix:Lojban/jvinu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -793,13 +845,13 @@ cards:
       "ma do jvinu":
         native: "What do you look like?"
         bases:
-          "jvinu": "the view/prospect"
+          "jvinu": "view"
       "ti jvinu fi lo balni":
         native: "This is the view from the balcony."
         bases:
-          "jvinu": "the view/prospect"
+          "jvinu": "view"
           "balni": "balcony"
-  "jbo-0487":
+  "jbo-0493":
     native: "class"
     wiktionary: true
     notes:
@@ -809,7 +861,7 @@ cards:
         native: "You're my type."
         bases:
           "klesi": "class"
-  "jbo-0488":
+  "jbo-0494":
     native: "recur"
     wiktionary: true
     notes:
@@ -819,7 +871,7 @@ cards:
         native: "We will fight again!"
         bases:
           "krefu": "recur"
-  "jbo-0489":
+  "jbo-0495":
     native: "odor"
     wiktionary: true
     notes:
@@ -833,7 +885,7 @@ cards:
         native: "This smells like cheese."
         bases:
           "panci": "odor"
-  "jbo-0490":
+  "jbo-0496":
     native: "noise"
     wiktionary: true
     notes:
@@ -843,7 +895,8 @@ cards:
         native: "The noise lessened gradually."
         bases:
           "savru": "noise"
-  "jbo-0491":
+          "farvi": "develop"
+  "jbo-0497":
     native: "crew"
     wiktionary: true
     notes:
@@ -853,7 +906,7 @@ cards:
         native: "Who is the group leader?"
         bases:
           "bende": "crew"
-  "jbo-0492":
+  "jbo-0498":
     native: "flaw"
     wiktionary: true
     notes:
@@ -863,7 +916,7 @@ cards:
         native: "She has her faults, but I like her."
         bases:
           "cfila": "flaw"
-  "jbo-0493":
+  "jbo-0499":
     native: "history"
     wiktionary: true
     notes:
@@ -877,46 +930,19 @@ cards:
         native: "He has many history books."
         bases:
           "citri": "history"
-  "jbo-0494":
-    native: "math"
+  "jbo-0500":
+    native: "gold"
     wiktionary: true
     notes:
-      "n1": "Places (Wiktionary): x1 is a mathematics of type/describing x2. Sourced: Wiktionary Lojban entry \"cmaci\" (Appendix:Lojban/cmaci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+      "n1": "Places (Wiktionary): x1 is a quantity of/contains/is made of gold (Au); [metaphor: valuable, heavy, non-reactive]. Sourced: Wiktionary Lojban entry \"solji\" (Appendix:Lojban/solji, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
     examples:
-      "mi bilga lo nu tadni lo cmaci":
-        native: "I have to study mathematics."
+      "lo sicni cu solji":
+        native: "The coin is made out of gold."
         bases:
-          "cmaci": "math"
-  "jbo-0495":
-    native: "a quantity"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is a quantity quantified/measured/enumerated by x2 (quantifier) on scale x3 (si'o). Sourced: Wiktionary Lojban entry \"klani\" (Appendix:Lojban/klani, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "cmalu klani":
-        native: "Just a little bit."
+          "sicni": "coin"
+          "solji": "gold"
+      "lo solji cu tilju semau lo tirse":
+        native: "Gold is heavier than iron."
         bases:
-          "klani": "a quantity"
-      "do ma certu klani":
-        native: "What is your rating?"
-        bases:
-          "klani": "a quantity"
-  "jbo-0496":
-    native: "flag"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is a flag/banner/standard of/symbolizing x2 with pattern(s) x3 on material x4. Sourced: Wiktionary Lojban entry \"lanci\" (Appendix:Lojban/lanci, read 2026-12-12), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ti lanci":
-        native: "This is a flag."
-        bases:
-          "lanci": "flag"
-      "ti noi lanci cu mutce melbi":
-        native: "This flag is very pretty."
-        bases:
-          "lanci": "flag"
-  "jbo-0497":
-    native: "letteral"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 (la'e zo BY/word-bu) is a letter/digit/symbol in alphabet/character-set x2 representing x3. Sourced: Wiktionary Lojban entry \"lerfu\" (Appendix:Lojban/lerfu, read 2026-12-12), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+          "solji": "gold"
+          "semau": "more than"
