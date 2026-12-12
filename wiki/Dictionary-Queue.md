@@ -66,7 +66,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Archaic Greek (`qgh`) | Ancient Greek | 409.1 MB | greek | skipped: slice of grc | ~660 entries; grc covers them |
 | Koine Greek (`qgk`) | Ancient Greek | 409.1 MB | greek | skipped: slice of grc | ~504 entries; grc covers them |
 | Pali (`pli`) | Pali | 36.8 MB | devanagari | skipped: owner decision (headword script) | Devanagari gives 96 entries (59 junk); Latin would give 2,744 |
-| Aramaic (Imperial) (`arc`) | Aramaic | 4.5 MB | hebrew | merged 2026-12-05/06 (live on decks-live) | 1,874 entries; Hebrew-script Aramaic (not Imperial script) |
+| Aramaic (Imperial) (`arc`) | Aramaic | 4.5 MB | hebrew | merged 2026-12-05/06 (live on decks-live) | 1,874 entries; Hebrew-script Aramaic (not Imperial script). Used for the Imperial Aramaic A1 thin wave 1 (2026-12-12, decks-live #2044, [Deck-Work-Queue-ARC](Deck-Work-Queue-ARC.md)): the kaikki dump supplied lemmas, pointed spelling and romanisation; only about 1,030 of its 2,396 entries carry a romanisation |
 | Ashokan Prakrit (`qap`) | Prakrit | 16.6 MB | devanagari | skipped: owner decision (headword script) | Devanagari 5 entries; Brahmi would give 1,648; Wiktionary Prakrit is not Ashokan-specific |
 | Mycenaean Greek (`gmy`) | Mycenaean Greek | 0.8 MB | linear_b | merged 2026-12-05/06 (live on decks-live) | 329 entries, Linear B |
 | Sumerian (`sux`) | Sumerian | 2.3 MB | cuneiform | merged 2026-12-05/06 (live on decks-live) | 792 entries, cuneiform |
