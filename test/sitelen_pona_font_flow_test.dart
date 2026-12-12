@@ -234,6 +234,7 @@ void main() {
   test('the other font-only scripts have a sample, so the check can ask', () {
     for (final script in <String>[
       'brahmi',
+      'kaithi',
       'meitei_mayek',
       'sitelen_pona',
       'cuneiform',
