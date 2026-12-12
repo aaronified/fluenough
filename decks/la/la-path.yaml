@@ -11,7 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
+# Unit 1 is written: the phrasebook and the first words (10 words), and 22
+# word units that Wiktionary could fill (715 cards, A1 wave 1). Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -30,7 +31,7 @@ schema: 1
 kind: "path"
 id: "la-path"
 language: "la"
-description: "Latin: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Latin: the planned path to B1. Written so far: the phrasebook, the first words and 22 word units that Wiktionary could fill (Classical Latin)."
 genders: ["m", "f", "n"]
 levels: { A1: 600, A2: 800, B1: 1100 }
 alphabet: []
@@ -42,42 +43,50 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Latin showing sound differences, classical pronunciation, vowel length, read aloud" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Latin showing sound differences, classical pronunciation, vowel length" } }
-  - planned: { id: "la-questions", theme: "questions", words: 11 }
+  - decks: ["la-questions", "*"]
+    words: 14
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short passage in Latin on the theme yes, no and questions, read aloud" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Latin on the theme yes, no and questions" } }
-  - planned: { id: "la-pronouns", theme: "pronouns", words: 32 }
+  - decks: ["la-pronouns", "*"]
+    words: 31
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short passage in Latin on the theme pronouns and people words, read aloud" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Latin on the theme pronouns and people words" } }
-  - planned: { id: "la-family", theme: "family", words: 24 }
+  - decks: ["la-family", "*"]
+    words: 27
     listening_passages:
       - { id: "family-heard", text: { "en": "A short passage in Latin on the theme family, read aloud" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Latin on the theme family" } }
-  - planned: { id: "la-numbers-1-20", theme: "numbers-1-20", words: 19 }
+  - decks: ["la-numbers-1-20", "*"]
+    words: 28
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short passage in Latin on the theme numbers 1 to 20, read aloud" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Latin on the theme numbers 1 to 20" } }
-  - planned: { id: "la-about-me", theme: "about-me", words: 7 }
+  - decks: ["la-about-me", "*"]
+    words: 11
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short passage in Latin on the theme talking about yourself, read aloud" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Latin on the theme talking about yourself" } }
-  - planned: { id: "la-everyday-verbs", theme: "everyday-verbs", words: 32 }
+  - decks: ["la-everyday-verbs", "*"]
+    words: 32
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short passage in Latin on the theme everyday verbs, read aloud" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Latin on the theme everyday verbs" } }
-  - planned: { id: "la-adverbs", theme: "adverbs", words: 49 }
+  - decks: ["la-adverbs", "*"]
+    words: 82
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short passage in Latin on the theme adverbs, read aloud" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Latin on the theme adverbs" } }
-  - planned: { id: "la-quantities", theme: "quantities", words: 29 }
+  - decks: ["la-quantities", "*"]
+    words: 17
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short passage in Latin on the theme quantities, read aloud" } }
     reading_passages:
@@ -87,22 +96,26 @@ units:
       - { id: "grammar-case-system-heard", text: { "en": "A short passage in Latin showing case system, read aloud" } }
     reading_passages:
       - { id: "grammar-case-system-text", text: { "en": "A short written text in Latin showing case system" } }
-  - planned: { id: "la-describing", theme: "describing", words: 39 }
+  - decks: ["la-describing", "*"]
+    words: 55
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short passage in Latin on the theme describing things and feelings, read aloud" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Latin on the theme describing things and feelings" } }
-  - planned: { id: "la-time", theme: "time", words: 18 }
+  - decks: ["la-time", "*"]
+    words: 21
     listening_passages:
       - { id: "time-heard", text: { "en": "A short passage in Latin on the theme time, read aloud" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Latin on the theme time" } }
-  - planned: { id: "la-location", theme: "location", words: 14 }
+  - decks: ["la-location", "*"]
+    words: 28
     listening_passages:
       - { id: "location-heard", text: { "en": "A short passage in Latin on the theme location, read aloud" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Latin on the theme location" } }
-  - planned: { id: "la-more-verbs", theme: "more-verbs", words: 31 }
+  - decks: ["la-more-verbs", "*"]
+    words: 55
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Latin on the theme more verbs, read aloud" } }
     reading_passages:
@@ -112,17 +125,20 @@ units:
       - { id: "grammar-first-second-declension-heard", text: { "en": "A short passage in Latin showing first declension, second declension, read aloud" } }
     reading_passages:
       - { id: "grammar-first-second-declension-text", text: { "en": "A short written text in Latin showing first declension, second declension" } }
-  - planned: { id: "la-work", theme: "work", words: 19 }
+  - decks: ["la-work", "*"]
+    words: 31
     listening_passages:
       - { id: "work-heard", text: { "en": "A short passage in Latin on the theme work, read aloud" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Latin on the theme work" } }
-  - planned: { id: "la-numbers-big", theme: "numbers-big", words: 13 }
+  - decks: ["la-numbers-big", "*"]
+    words: 13
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short passage in Latin on the theme tens and big numbers, read aloud" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Latin on the theme tens and big numbers" } }
-  - planned: { id: "la-food", theme: "food", words: 62 }
+  - decks: ["la-food", "*"]
+    words: 48
     listening_passages:
       - { id: "food-heard", text: { "en": "A short passage in Latin on the theme food, read aloud" } }
     reading_passages:
@@ -132,22 +148,26 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Latin showing present tense, read aloud" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Latin showing present tense" } }
-  - planned: { id: "la-directions", theme: "directions", words: 12 }
+  - decks: ["la-directions", "*"]
+    words: 12
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short passage in Latin on the theme directions, read aloud" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Latin on the theme directions" } }
-  - planned: { id: "la-body", theme: "body", words: 27 }
+  - decks: ["la-body", "*"]
+    words: 43
     listening_passages:
       - { id: "body-heard", text: { "en": "A short passage in Latin on the theme body, read aloud" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Latin on the theme body" } }
-  - planned: { id: "la-places", theme: "places", words: 41 }
+  - decks: ["la-places", "*"]
+    words: 44
     listening_passages:
       - { id: "places-heard", text: { "en": "A short passage in Latin on the theme places, read aloud" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Latin on the theme places" } }
-  - planned: { id: "la-things", theme: "things", words: 38 }
+  - decks: ["la-things", "*"]
+    words: 43
     listening_passages:
       - { id: "things-heard", text: { "en": "A short passage in Latin on the theme things, read aloud" } }
     reading_passages:
@@ -157,17 +177,20 @@ units:
       - { id: "grammar-be-verb-heard", text: { "en": "A short passage in Latin showing be verb, read aloud" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Latin showing be verb" } }
-  - planned: { id: "la-home", theme: "home", words: 19 }
+  - decks: ["la-home", "*"]
+    words: 18
     listening_passages:
       - { id: "home-heard", text: { "en": "A short passage in Latin on the theme home, read aloud" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Latin on the theme home" } }
-  - planned: { id: "la-clothes", theme: "clothes", words: 25 }
+  - decks: ["la-clothes", "*"]
+    words: 16
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short passage in Latin on the theme clothes, read aloud" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Latin on the theme clothes" } }
-  - planned: { id: "la-animals", theme: "animals", words: 29 }
+  - decks: ["la-animals", "*"]
+    words: 46
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short passage in Latin on the theme animals, read aloud" } }
     reading_passages:
