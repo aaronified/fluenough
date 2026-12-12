@@ -26,7 +26,7 @@ Decisions made by the builder:
 
 278 cards (`ine-0031` to `ine-0308`) in 13 word decks: pronouns 11, family 18, body 30, numbers (6 to 10, twenty, twice, three times, first, third to eighth) 15, animals 29, everyday verbs 38, describing 35, nature 29, time 11, things 25, gods 8, home 11, food 18.
 
-Where the source ran out against the plan (385 estimated, 278 built): family 18 of 35, pronouns 11 of 15, numbers 15 of 15 (ordinals taken from the later big-numbers unit), time 11 of 20 (no word for summer, week, month other than moon, morning other than `*h₂éyeri`), gods 8 of 25 (the namespace has deity words but few epithets), home 11 of 30 (no roof, wall, bed, table), food 18 of 30 (no bread, milk, egg beyond `*h₂ōwyóm`, no fruit beyond apple and berry). Many everyday concepts are not reconstructible for the whole family and have no entry.
+Where the source ran out against the plan (385 estimated, 278 built): family 18 of 35, pronouns 11 of 15, numbers 15 of 15 (ordinals taken from the later big-numbers unit), time 11 of 20 (summer and week have no word beyond a root or nothing; month is only `*mḗh₁n̥s`, glossed moon, month), gods 8 of 25 (the namespace has deity words but few epithets), home 11 of 30 (roof, bread and milk exist only as roots, which were dropped; wall and table have no entry), food 18 of 30 (bread, milk and cheese have no non-root word; fruit only as roots). Many everyday concepts are not reconstructible for the whole family and have no entry.
 
 ## 3. Final state
 
