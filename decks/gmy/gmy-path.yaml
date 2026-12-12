@@ -8,7 +8,9 @@
 # words, its grammar topics, the three milestones, and for each unit its
 # listening and reading passages. No deck of Mycenaean Greek is written
 # yet, so every unit is planned: the course teaches it as "Coming" until a
-# deck is written. A theme named here that decks/themes.yaml does not list
+# deck is written. A1 wave 1 (thin, from Wiktionary only) wrote the word units
+# that Wiktionary's Mycenaean entries could fill, and the three script
+# decks; every other unit is still planned. A theme named here that decks/themes.yaml does not list
 # yet is added to it with its first deck.
 #
 # What survives (#584). Mycenaean Greek is known only from Linear B
@@ -103,6 +105,12 @@ language: "gmy"
 # tablets show them in agreement (ne-wo, ne-wa; ki-ti-me-na ko-to-na) and
 # in the logograms' sex marks (male and female sheep, men and women).
 genders: ["m", "f", "n"]
+# `alphabet` lists the three script decks, all written: the syllabic signs, the
+# numerals and the logograms (from Wiktionary's sign entries).
+alphabet:
+  - "gmy-script-syllabograms"
+  - "gmy-script-numerals"
+  - "gmy-script-logograms"
 # No regions. A region is where a rater speaks the language, and a card's
 # region note names one (DECK-FORMAT.md, Regions): there are no speakers to
 # place. The find sites (Knossos, Pylos, Thebes, Mycenae) differ in
@@ -111,20 +119,15 @@ genders: ["m", "f", "n"]
 # its site in a usage note instead. So the path lists none, and the app
 # asks no region question. To confirm with the reviewer.
 #
-# No alphabet list yet. The validator accepts in `alphabet` only decks on
-# the path, and a planned unit has no deck. The planned script units (the
-# syllabograms, logograms and numerals) join the list as each is written.
-#
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
 #
-# Script units not written yet. The format has no planned form for an
-# alphabet unit, which counts neither words nor grammar: a planned unit is
-# a theme, which counts words, or a grammar topic. So each planned script
-# unit is planned as a grammar unit of 0 words with a topic named
-# script-..., as Mandarin's and Japanese's paths do; when its deck is
-# written it becomes a plain list unit, its deck goes into alphabet, and
-# its topic leaves the grammar count.
+# Script units. The syllabary, the logograms and the numerals are written as
+# one deck each (A1 wave 1, from Wiktionary's sign entries), so the planned
+# script units became three plain list units, and the planned units that
+# split the syllabary in three and the logograms in two were folded into
+# them. The weights-and-measures signs are not built (Wiktionary's entries
+# give only approximate values).
 units:
   # ------------------------------------------------------------------
   # A1: read a one-line tablet entry. About 240 words.
@@ -161,12 +164,14 @@ units:
       - { id: "who-is-who-at-pylos", text: { "en": "The palace's ranks read aloud: wa-na-ka (wanax, king), ra-wa-ke-ta (lāwāgetās, leader of the people), e-qe-ta (hekwetās, follower)" } }
     reading_passages:
       - { id: "py-er-312", text: { "en": "PY Er 312: the estates (te-me-no, temenos) of the wanax and the lawagetas, with their seed grain" } }
-  - planned: { id: "gmy-family", theme: "family", words: 12 }
+  - decks: ["gmy-family", "*"]
+    words: 6
     listening_passages:
       - { id: "mothers-and-children", text: { "en": "A list of women with their girls and boys, ko-wa (korwai) and ko-wo (korwoi), read aloud" } }
     reading_passages:
       - { id: "py-aa-women", text: { "en": "PY Aa series: groups of working women with their children, by place" } }
-  - planned: { id: "gmy-animals", theme: "animals", words: 18 }
+  - decks: ["gmy-animals", "*"]
+    words: 7
     listening_passages:
       - { id: "herds-and-herders", text: { "en": "Herders and their herds read aloud: po-me (poimēn, shepherd), qo-u-ko-ro (gwoukolos, cowherd), i-qo (hikkwos, horse)" } }
     reading_passages:
@@ -175,36 +180,9 @@ units:
   # units, then the logograms, then the numerals and measures. Unicode
   # Linear B Syllabary (U+10000-1007F), Linear B Ideograms (U+10080-100FF)
   # and Aegean Numbers (U+10100-1013F), drawn in a bundled font.
-  - planned: { id: "gmy-script-syllabograms-1", grammar: ["script-vowels-and-d-to-n"] }
-    listening_passages:
-      - { id: "signs-aloud-1", text: { "en": "The five vowel signs and the d-, j-, k-, m- and n-series read aloud, sign by sign" } }
-    reading_passages:
-      - { id: "sign-chart-1", text: { "en": "A chart of the first signs with words from the earlier units spelled in them: da-mo, ko-wo, ma-te" } }
-  - planned: { id: "gmy-script-syllabograms-2", grammar: ["script-p-to-z"] }
-    listening_passages:
-      - { id: "signs-aloud-2", text: { "en": "The p-, q-, r-, s-, t-, w- and z-series read aloud, sign by sign" } }
-    reading_passages:
-      - { id: "sign-chart-2", text: { "en": "The words of the first units, wa-na-ka, po-ti-ni-ja and qo-u-ko-ro, read in Linear B signs" } }
-  - planned: { id: "gmy-script-syllabograms-3", grammar: ["script-doublets-and-unread-signs"] }
-    listening_passages:
-      - { id: "signs-aloud-3", text: { "en": "The doublets and complex signs read aloud: a2 (ha), a3 (ai), au, dwe, nwa, pte, ra2 (rya), two" } }
-    reading_passages:
-      - { id: "sign-chart-3", text: { "en": "Words spelled with doublets and complex signs, and the numbered signs whose values are not known (*18, *47, *63)" } }
-  - planned: { id: "gmy-script-logograms-1", grammar: ["script-logograms-people-animals"] }
-    listening_passages:
-      - { id: "logograms-named-1", text: { "en": "The logograms for man, woman, sheep, goat, pig, ox and horse named aloud, with their male and female marks" } }
-    reading_passages:
-      - { id: "kn-d-first-lines", text: { "en": "KN D series: first lines of the Knossos sheep tablets, a shepherd's name and his rams and ewes" } }
-  - planned: { id: "gmy-script-logograms-2", grammar: ["script-logograms-commodities", "script-ligatures-and-adjuncts"] }
-    listening_passages:
-      - { id: "logograms-named-2", text: { "en": "The logograms for grain, olives, wine, oil, figs, wool, cloth, bronze and gold named aloud" } }
-    reading_passages:
-      - { id: "py-ma-dues", text: { "en": "PY Ma series: six commodities owed by each town, written as logograms and numbers" } }
-  - planned: { id: "gmy-script-numerals-measures", grammar: ["script-numerals", "script-weights-and-measures"] }
-    listening_passages:
-      - { id: "counting-on-a-tablet", text: { "en": "Totals read aloud from tablets: units, tens, hundreds and thousands, and weights and measures" } }
-    reading_passages:
-      - { id: "kn-da-totals", text: { "en": "KN Da-Dg series: flocks of sheep, their totals and the sheep owed (o, ophelos)" } }
+  - ["gmy-script-syllabograms"]
+  - ["gmy-script-logograms"]
+  - ["gmy-script-numerals"]
   # 4. The core: about 200 words, most common on the tablets first (by
   # judgement).
   - planned: { id: "gmy-numbers", theme: "numbers-1-20", words: 10 }
@@ -217,27 +195,37 @@ units:
       - { id: "so-much-and-all", text: { "en": "to-so and to-sa (so much, so many), pa-te (pantes, all) and o-pe-ro (ophelos, owed) in tablet totals" } }
     reading_passages:
       - { id: "py-ma-owed", text: { "en": "PY Ma series: what was delivered (a-pu-do-si) and what is still owed (o-pe-ro)" } }
-  - planned: { id: "gmy-everyday-verbs", theme: "everyday-verbs", words: 15 }
+  - decks: ["gmy-everyday-verbs", "*"]
+    words: 6
     listening_passages:
       - { id: "holds-and-gives", text: { "en": "The commonest verbs in short entries: e-ke (ekhei, holds), di-do-si (didonsi, they give), de-ka-sa-to (dexato, received)" } }
     reading_passages:
       - { id: "py-eb-holdings", text: { "en": "PY Eb series: who holds which plot of land at pa-ki-ja-ne (Sphagianes)" } }
-  - planned: { id: "gmy-food", theme: "food", words: 30 }
+  - decks: ["gmy-food", "*"]
+    words: 14
     listening_passages:
       - { id: "rations-read-out", text: { "en": "Rations read out: si-to (sitos, grain), e-ra-wo (elaiwon, olive oil), wo-no (woinos, wine), me-ri (meli, honey)" } }
     reading_passages:
       - { id: "my-ge-spices", text: { "en": "MY Ge series: spices from Mycenae, ku-mi-no (kumīnon, cumin), ko-ri-ja-do-no (koriandron, coriander), sa-sa-ma (sēsama, sesame)" } }
-  - planned: { id: "gmy-clothes", theme: "clothes", words: 25 }
+  - decks: ["gmy-clothes", "*"]
+    words: 6
     listening_passages:
       - { id: "cloth-and-wool", text: { "en": "Textiles named aloud: pa-wo (pharwos, cloth), ki-to (khitōn, tunic), te-pa (a heavy cloth), we-a2-no (heanos, fine cloth)" } }
     reading_passages:
       - { id: "kn-ld-textiles", text: { "en": "KN Ld series: bundles of finished cloth, with their colours and borders" } }
+  - decks: ["gmy-nature", "*"]
+    words: 6
+    listening_passages:
+      - { id: "land-and-trees", text: { "en": "Words for the land read aloud: a-ko-ro (agros, field), a-ro-u-ra (aroura, ploughed land), e-ra-wa (elaiwā, olive tree)" } }
+    reading_passages:
+      - { id: "py-ea-fields", text: { "en": "Tablet entries of plots of land and the trees on them" } }
   - planned: { id: "gmy-places", theme: "places", words: 30 }
     listening_passages:
       - { id: "place-names", text: { "en": "The great places named aloud: pu-ro (Pulos), ko-no-so (Knōsos), a-mi-ni-so (Amnīsos), ku-do-ni-ja (Kudōniā, Chania), pa-i-to (Phaistos)" } }
     reading_passages:
       - { id: "kn-fp-1", text: { "en": "KN Fp 1: a month's olive oil sent to gods and places, among them a-mi-ni-so (Amnisos) and da-da-re-jo-de (to the Daidaleion)" } }
-  - planned: { id: "gmy-describing", theme: "describing", words: 25 }
+  - decks: ["gmy-describing", "*"]
+    words: 11
     listening_passages:
       - { id: "new-and-old", text: { "en": "Describing words in entries: ne-wo (newos, new), pa-ra-jo (palaios, old), me-zo (mezōn, larger), re-u-ko (leukos, white)" } }
     reading_passages:
@@ -247,7 +235,8 @@ units:
       - { id: "this-year-last-year", text: { "en": "Time in the tablets: za-we-te (tāwetes, this year), pe-ru-si-nu-wo (perusinwos, last year's), me-no (mēnos, of the month)" } }
     reading_passages:
       - { id: "last-years-wool", text: { "en": "Entries of wool and sheep marked as this year's or last year's" } }
-  - planned: { id: "gmy-location", theme: "location", words: 10 }
+  - decks: ["gmy-location", "*"]
+    words: 3
     listening_passages:
       - { id: "at-the-hands-of", text: { "en": "The prepositions in entries: pa-ro (paro, from, at the hands of), e-pi (epi, on), o-pi (opi, over), me-ta (meta, with)" } }
     reading_passages:
@@ -278,7 +267,8 @@ units:
   # ------------------------------------------------------------------
   # A2: read a whole tablet and a short series. About 265 words more.
   # ------------------------------------------------------------------
-  - planned: { id: "gmy-work", theme: "work", words: 40 }
+  - decks: ["gmy-work", "*"]
+    words: 7
     listening_passages:
       - { id: "trades-of-the-palace", text: { "en": "The palace's trades named aloud: ka-ke-u (khalkeus, smith), ke-ra-me-u (kerameus, potter), te-ko-to-ne (tektones, carpenters), e-re-ta (eretai, rowers)" } }
     reading_passages:
@@ -298,12 +288,14 @@ units:
       - { id: "to-and-from-places", text: { "en": "Places with their endings: pu-ro-de (Pulonde, to Pylos), and nouns in -pi (-phi, with), read aloud" } }
     reading_passages:
       - { id: "inlaid-with", text: { "en": "PY Ta entries in the instrumental: furniture inlaid with ivory and blue glass (e-re-pa-te, ku-wa-no-qe)" } }
-  - planned: { id: "gmy-gods", theme: "gods", words: 25 }
+  - decks: ["gmy-gods", "*"]
+    words: 8
     listening_passages:
       - { id: "the-gods-named", text: { "en": "The gods of the tablets named aloud: di-wo (Diwos, of Zeus), e-ra (Hērā), po-se-da-o (Poseidāōn), e-ma-a2 (Hermāhās), di-wo-nu-so (Diwonusos)" } }
     reading_passages:
       - { id: "kn-v-52", text: { "en": "KN V 52: Athana Potnia, Enyalios, Paiawon and Poseidon in one short list" } }
-  - planned: { id: "gmy-things", theme: "things", words: 25 }
+  - decks: ["gmy-things", "*"]
+    words: 12
     listening_passages:
       - { id: "vessels-named", text: { "en": "Vessels named aloud: di-pa (depas, cup), ti-ri-po (tripos, tripod), a-pi-po-re-we (amphiphorēwes, jars), pi-a2-ra (phialai, bowls)" } }
     reading_passages:
@@ -348,7 +340,8 @@ units:
       - { id: "fitted-and-bound", text: { "en": "Participles read aloud: a-ra-ru-ja (ararwia, fitted), de-de-me-no (dedemenō, bound), te-tu-ko-wo-a (tetukhwoha, finished)" } }
     reading_passages:
       - { id: "kn-so-wheels", text: { "en": "KN So series: wheels described as fitted, bound with bronze or of willow" } }
-  - planned: { id: "gmy-names", theme: "names", words: 40 }
+  - decks: ["gmy-names", "*"]
+    words: 9
     listening_passages:
       - { id: "common-names", text: { "en": "The commonest men's and women's names of the tablets, read aloud with how each is formed" } }
     reading_passages:

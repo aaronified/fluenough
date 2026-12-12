@@ -1,0 +1,18 @@
+# Review queue: Mycenaean Greek (gmy)
+
+Facets a deck builder doubts, for a Linear B specialist. See [README](README.md). Rows are removed when a reviewer settles the card.
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| course-wide | all new units (gmy-0034 to gmy-0288) | meaning: every gloss is a sense Wiktionary gives for the entry, taken from its Mycenaean Greek entry through the kaikki.org dump; none was checked by a Linear B specialist; confirm each is the everyday sense | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| course-wide | word units | selection: words were hand-picked from Wiktionary's Mycenaean entries (568 rows) for everyday senses; inflected forms, reconstructed forms (*a-to bread, *di-do-e to give), rare, uncertain and plural-only entries were left out; not a graded A1 list, and Mycenaean is a reading course, so say which words a reader of tablets meets first | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| course-wide | word units | pronunciation: the IPA is Wiktionary's normalised Greek form with accents dropped and long vowels written with a length mark; it is a reconstruction (Wiktionary's, not attested speech); 53 of 95 words have one; the rest have none because Wiktionary gives none or the form carries marks the format rejects | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| course-wide | word units | examples: none; the validator wants a base word for every word of an example and the tablets are lists of names and goods, not sentences Wiktionary quotes; none was composed | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| course-wide | gmy-script-syllabograms | script: 71 signs with a value Wiktionary states; signs it marks unknown or uncertain (ju, zu, swi, swa, ra3, and the unread signs *22, *34 and others) were left out; qe and dwo are already cards in the first words (same sign and reading) and were not repeated; confirm the values and the notes on adjuncts | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| course-wide | gmy-script-numerals | script: 37 numeral signs (units, tens, hundreds, thousands, ten thousand) read as plain numbers; confirm the order and whether 20 000 and above are needed | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| course-wide | gmy-script-logograms | script: 52 logograms with the glosses Wiktionary gives; the label is Wiktionary's Latin label (VIR, OVIS) or the sign number; sex marks (f, m) are written as plain letters where Wiktionary writes a raised letter; signs Wiktionary calls uncertain were left out; confirm the selection | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| course-wide | scripts | scripts: the weights-and-measures signs (talent, mina, and the volume signs) were not built; Wiktionary gives only approximate values | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| gmy-0106 | gmy-everyday-verbs | meaning: wi-de is given by Wiktionary as a third-person singular aorist glossed 'to see'; the card says 'he or she saw'; confirm | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| gmy-0107 | gmy-everyday-verbs | form: pe-re is glossed 'to bring' with the form pʰérei, which looks inflected, and no tense is named; confirm the gloss | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| gmy-0103 | gmy-everyday-verbs | form: a-na-ke-e, e-re-e and te-re-ja-e are present active infinitives; confirm they are the right headwords for a beginner | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| gmy-0073 | gmy-nature | meaning: ri-jo is glossed 'cape' (Wiktionary also lists it as a place name, likely the Rhium of Messenia); confirm | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
