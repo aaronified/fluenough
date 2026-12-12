@@ -270,6 +270,8 @@ every unit up to that level's milestone is written. How the levels relate to
 CEFR and to national tests is in
 [Proficiency levels](https://github.com/aaronified/fluenough/blob/main/wiki/Proficiency-Levels.md).
 
+**Where the words come from.** Words in the courses built from 2026-11 onward come from Wiktionary (CC BY-SA), and example sentences from Tatoeba (CC BY), never from invented content. Every card's note names its source. These cards are sourced, not checked by a native speaker; the cards a reader still needs to check are listed in `docs/review-queue/`. Every language is at least at A1 except where Wiktionary has too little to go further: those courses are thin and say so in their notes, and a few (for example Ashokan Prakrit, whose Wiktionary entries are Māhārāṣṭrī and Śaurasenī Prakrit, not Ashokan) stay at their first words and phrasebook. Invented languages whose vocabulary is commercially owned (Klingon, Quenya, High Valyrian) are not included. The Level reached column in the table below shows how far each course goes.
+
 **Why the courses stop at B1.** The aim is "a strong base, then real use": a
 course gives you the base, and past B1 you move on to native media, books and
 people. The Culture button on the Decks screen already lists the books, films
