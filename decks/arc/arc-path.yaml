@@ -11,8 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
+# Unit 1 is written: the phrasebook and the first words (30 words), and 21 A1 word
+# units are written from Wiktionary. Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
@@ -32,7 +32,7 @@ schema: 1
 kind: "path"
 id: "arc-path"
 language: "arc"
-description: "Aramaic (Imperial), the administrative language of the Persian empire: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Aramaic (Imperial), the administrative language of the Persian empire: the planned path to B1. Written so far: the phrasebook, the first words and 21 word units taken from Wiktionary."
 genders: ["m", "f"]
 levels: { A1: 400, A2: 600, B1: 900 }
 alphabet: []
@@ -44,22 +44,26 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Imperial Aramaic showing sound differences, vowel length, read aloud" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Imperial Aramaic showing sound differences, vowel length" } }
-  - planned: { id: "arc-questions", theme: "questions", words: 7 }
+  - decks: ["arc-questions", "*"]
+    words: 4
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short passage in Imperial Aramaic on the theme yes, no and questions, read aloud" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Imperial Aramaic on the theme yes, no and questions" } }
-  - planned: { id: "arc-pronouns", theme: "pronouns", words: 21 }
+  - decks: ["arc-pronouns", "*"]
+    words: 10
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short passage in Imperial Aramaic on the theme pronouns and people words, read aloud" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Imperial Aramaic on the theme pronouns and people words" } }
-  - planned: { id: "arc-family", theme: "family", words: 16 }
+  - decks: ["arc-family", "*"]
+    words: 16
     listening_passages:
       - { id: "family-heard", text: { "en": "A short passage in Imperial Aramaic on the theme family, read aloud" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Imperial Aramaic on the theme family" } }
-  - planned: { id: "arc-numbers-1-20", theme: "numbers-1-20", words: 13 }
+  - decks: ["arc-numbers-1-20", "*"]
+    words: 15
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short passage in Imperial Aramaic on the theme numbers 1 to 20, read aloud" } }
     reading_passages:
@@ -74,22 +78,26 @@ units:
       - { id: "script-final-forms-heard", text: { "en": "A short passage in Imperial Aramaic showing final forms, read aloud" } }
     reading_passages:
       - { id: "script-final-forms-text", text: { "en": "A short written text in Imperial Aramaic showing final forms" } }
-  - planned: { id: "arc-about-me", theme: "about-me", words: 5 }
+  - decks: ["arc-about-me", "*"]
+    words: 4
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short passage in Imperial Aramaic on the theme talking about yourself, read aloud" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Imperial Aramaic on the theme talking about yourself" } }
-  - planned: { id: "arc-everyday-verbs", theme: "everyday-verbs", words: 21 }
+  - decks: ["arc-everyday-verbs", "*"]
+    words: 22
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short passage in Imperial Aramaic on the theme everyday verbs, read aloud" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Imperial Aramaic on the theme everyday verbs" } }
-  - planned: { id: "arc-adverbs", theme: "adverbs", words: 32 }
+  - decks: ["arc-adverbs", "*"]
+    words: 28
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short passage in Imperial Aramaic on the theme adverbs, read aloud" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Imperial Aramaic on the theme adverbs" } }
-  - planned: { id: "arc-quantities", theme: "quantities", words: 19 }
+  - decks: ["arc-quantities", "*"]
+    words: 2
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short passage in Imperial Aramaic on the theme quantities, read aloud" } }
     reading_passages:
@@ -99,22 +107,26 @@ units:
       - { id: "grammar-roots-heard", text: { "en": "A short passage in Imperial Aramaic showing root and pattern, read aloud" } }
     reading_passages:
       - { id: "grammar-roots-text", text: { "en": "A short written text in Imperial Aramaic showing root and pattern" } }
-  - planned: { id: "arc-describing", theme: "describing", words: 26 }
+  - decks: ["arc-describing", "*"]
+    words: 27
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short passage in Imperial Aramaic on the theme describing things and feelings, read aloud" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Imperial Aramaic on the theme describing things and feelings" } }
-  - planned: { id: "arc-time", theme: "time", words: 12 }
+  - decks: ["arc-time", "*"]
+    words: 11
     listening_passages:
       - { id: "time-heard", text: { "en": "A short passage in Imperial Aramaic on the theme time, read aloud" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Imperial Aramaic on the theme time" } }
-  - planned: { id: "arc-location", theme: "location", words: 9 }
+  - decks: ["arc-location", "*"]
+    words: 2
     listening_passages:
       - { id: "location-heard", text: { "en": "A short passage in Imperial Aramaic on the theme location, read aloud" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Imperial Aramaic on the theme location" } }
-  - planned: { id: "arc-more-verbs", theme: "more-verbs", words: 21 }
+  - decks: ["arc-more-verbs", "*"]
+    words: 38
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Imperial Aramaic on the theme more verbs, read aloud" } }
     reading_passages:
@@ -124,17 +136,20 @@ units:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short passage in Imperial Aramaic showing gender agreement, read aloud" } }
     reading_passages:
       - { id: "grammar-gender-agreement-text", text: { "en": "A short written text in Imperial Aramaic showing gender agreement" } }
-  - planned: { id: "arc-work", theme: "work", words: 12 }
+  - decks: ["arc-work", "*"]
+    words: 13
     listening_passages:
       - { id: "work-heard", text: { "en": "A short passage in Imperial Aramaic on the theme work, read aloud" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Imperial Aramaic on the theme work" } }
-  - planned: { id: "arc-numbers-big", theme: "numbers-big", words: 9 }
+  - decks: ["arc-numbers-big", "*"]
+    words: 17
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short passage in Imperial Aramaic on the theme tens and big numbers, read aloud" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Imperial Aramaic on the theme tens and big numbers" } }
-  - planned: { id: "arc-food", theme: "food", words: 41 }
+  - decks: ["arc-food", "*"]
+    words: 26
     listening_passages:
       - { id: "food-heard", text: { "en": "A short passage in Imperial Aramaic on the theme food, read aloud" } }
     reading_passages:
@@ -149,17 +164,20 @@ units:
       - { id: "directions-heard", text: { "en": "A short passage in Imperial Aramaic on the theme directions, read aloud" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Imperial Aramaic on the theme directions" } }
-  - planned: { id: "arc-body", theme: "body", words: 18 }
+  - decks: ["arc-body", "*"]
+    words: 25
     listening_passages:
       - { id: "body-heard", text: { "en": "A short passage in Imperial Aramaic on the theme body, read aloud" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Imperial Aramaic on the theme body" } }
-  - planned: { id: "arc-places", theme: "places", words: 27 }
+  - decks: ["arc-places", "*"]
+    words: 19
     listening_passages:
       - { id: "places-heard", text: { "en": "A short passage in Imperial Aramaic on the theme places, read aloud" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Imperial Aramaic on the theme places" } }
-  - planned: { id: "arc-things", theme: "things", words: 25 }
+  - decks: ["arc-things", "*"]
+    words: 21
     listening_passages:
       - { id: "things-heard", text: { "en": "A short passage in Imperial Aramaic on the theme things, read aloud" } }
     reading_passages:
@@ -169,17 +187,20 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Imperial Aramaic showing present tense, read aloud" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Imperial Aramaic showing present tense" } }
-  - planned: { id: "arc-home", theme: "home", words: 12 }
+  - decks: ["arc-home", "*"]
+    words: 10
     listening_passages:
       - { id: "home-heard", text: { "en": "A short passage in Imperial Aramaic on the theme home, read aloud" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Imperial Aramaic on the theme home" } }
-  - planned: { id: "arc-clothes", theme: "clothes", words: 17 }
+  - decks: ["arc-clothes", "*"]
+    words: 6
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short passage in Imperial Aramaic on the theme clothes, read aloud" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Imperial Aramaic on the theme clothes" } }
-  - planned: { id: "arc-animals", theme: "animals", words: 19 }
+  - decks: ["arc-animals", "*"]
+    words: 30
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short passage in Imperial Aramaic on the theme animals, read aloud" } }
     reading_passages:
