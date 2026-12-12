@@ -19,7 +19,7 @@ Decisions made by the builder:
 - **Verbs:** the lemma is the third person masculine singular past tense, as Wiktionary and Hebrew dictionaries list it. The infinitive and the present masculine singular are in the note where Wiktionary gives them with a romanisation, with the binyan.
 - **Gloss:** the first Wiktionary sense (parentheses removed, cut after two comma parts); a later sense or a shortened one where the first is rare or a definition (for example `ba'al`, `kartis`, `kneset` sense choices); every part of a hand-shortened gloss occurs in the entry's glosses.
 - **Readings:** Wiktionary's own romanisation, copied as it stands; `ch`, `tz` and `ḥ` are written `kh`, `ts` and `kh` as elsewhere in the course (a small normalisation, said in the note), and a leading silent apostrophe is dropped. A word whose romanisation is in another style (`tišʻīm`, ninety) is left out.
-- **IPA** only where the entry gives a Modern Israeli pronunciation without optional sounds, slashes removed: 337 of the 691 new cards carry one.
+- **IPA** only where the entry gives a Modern Israeli pronunciation without optional sounds, slashes removed: about half of the 682 new cards carry one.
 - **Notes (owner: say when a word changes its stem):** nouns carry gender (card field and note), the plural with its romanisation and a "changes its stem in the plural" line where the plural is not built on the dictionary form; verbs carry binyan, infinitive and present; adjectives carry feminine and plural forms. A form is shown only where its own Wiktionary entry gives a romanisation, so many adjective and verb forms are missing from notes.
 - **Root (shoresh):** not given. The dump carries no root field.
 - **Examples:** none. The validator wants a `bases` entry for every word of an example; composing lemma data is not allowed.
@@ -27,9 +27,9 @@ Decisions made by the builder:
 
 ## 2. Built
 
-691 cards (`he-0031` to `he-0721`) in 25 word decks, with English layers and the path marked written: questions 12, pronouns 32, family 30, numbers 1-20 26, about me 15, everyday verbs 42, adverbs 57, quantities 20, describing 58, time 18, location 15, more verbs 42, work 22, numbers big 9, food 76, groceries 13, market 4, directions 14, transport 11, body 27, places 34, things 34, home 15, clothes 31, animals 34.
+682 cards (`he-0031` to `he-0712`) in 25 word decks, with English layers and the path marked written: questions 12, pronouns 32, family 26, numbers 1-20 26, about me 15, everyday verbs 42, adverbs 57, quantities 19, describing 57, time 18, location 15, more verbs 42, work 20, numbers big 9, food 76, groceries 13, market 4, directions 14, transport 11, body 27, places 33, things 34, home 15, clothes 31, animals 34.
 
-Where the source ran out against the plan: pronouns 32 of 36, quantities 20 of 33, numbers-big 9 of 14, groceries 13 of 17, market 4 of 8, body 27 of 30, places 34 of 46, things 34 of 42, home 15 of 21, time 18 of 19. Several units run over their plan (family, numbers 1-20, about me, describing, more verbs, food) because the word lists gave more usable words; the plan's 690 words are met (691 built).
+Where the source ran out against the plan: pronouns 32 of 36, quantities 19 of 33, numbers-big 9 of 14, groceries 13 of 17, market 4 of 8, body 27 of 30, places 33 of 46, things 34 of 42, home 15 of 21, time 18 of 19. Several units run over their plan (family, numbers 1-20, about me, describing, more verbs, food) because the word lists gave more usable words; the plan's 690 words are about met (682 built; the review dropped dated, poetic and duplicate entries and fixed feminine ten).
 
 ## 3. Final state
 
