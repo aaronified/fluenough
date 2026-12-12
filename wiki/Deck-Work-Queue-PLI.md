@@ -28,7 +28,7 @@ Decisions made by the builder:
 
 ## 2. Built
 
-282 cards (`pli-0026` to `pli-0307`) in 19 word decks: pronouns 22, family 12, numbers 1 20 13, everyday verbs 19, adverbs 18, quantities 9, describing 29, time 11, location 6, more verbs 14, work 12, food 17, directions 4, body 19, places 17, things 25, home 6, clothes 3, animals 26.
+281 cards (`pli-0026` to `pli-0307`, `pli-0147` dropped in review) in 19 word decks: pronouns 22, family 12, numbers 1 20 13, everyday verbs 19, adverbs 18, quantities 9, describing 28, time 11, location 6, more verbs 14, work 12, food 17, directions 4, body 19, places 17, things 25, home 6, clothes 3, animals 26.
 
 Where the source ran out against the plan: every unit is under or near its planned size except describing, things, animals and adverbs; the short ones are directions (4 of 8), clothes (3 of 17), home (6 of 12), location (6 of 9), family (12 of 16), because those words have no Devanagari page.
 
