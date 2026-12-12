@@ -88,7 +88,7 @@ States: queued, building, PR open, merged, skipped (with the reason).
 | Khasi (`kha`) | Khasi | no page (404) | latin | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05); 212 lemmas in Category:Khasi lemmas on en.wiktionary (2026-12-11): too few and too thin for a pack; 102 usable words went into decks (see [Deck-Work-Queue-KHA](Deck-Work-Queue-KHA.md)) |
 | Goan Konkani (`gom`) | Konkani | 3.0 MB | latin | skipped: kok has its pack | 4 Latin entries; kok (Konkani) has its pack; thin A1 re-checked 2026-12-11, nothing sourceable (see [Deck-Work-Queue-KOK](Deck-Work-Queue-KOK.md)) |
 | Toki Pona (`tok`) | Toki Pona | no page (404) | latin | probe: no extract | no kaikki extract (kaikki index of 473 languages, 2026-12-05) |
-| Lojban (`jbo`) | Lojban | no page (404) | latin | probe: no extract | no kaikki extract; 2,260 (count as probed) |
+| Lojban (`jbo`) | Lojban | no page (404) | latin | probe: no extract | no kaikki extract; 2,260 (count as probed). Used for the Lojban A1 thin wave 1 (2026-12-12, decks-live #2040, [Deck-Work-Queue-JBO](Deck-Work-Queue-JBO.md)) without a pack: the lemmas live in Wiktionary's `Appendix:Lojban/` namespace, read page by page (raw wikitext) |
 | Interslavic (`isv`) | Interslavic | no page (404) | latin | probe: no extract | no kaikki extract; 70 (count as probed) |
 | Indian Sign Language (`ins`) | Indian Sign Language | no dump name | - | probe: no extract | |
 | American Sign Language (`ase`) | American Sign Language | no dump name | - | probe: no extract | |
