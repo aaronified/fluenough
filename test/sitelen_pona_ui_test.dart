@@ -107,6 +107,7 @@ void main() {
     // Not loaded: the rare scripts draw a letter, others their glyph.
     expect(face('sitelen_pona', 'Sitelen pona'), (text: 'S', family: null));
     expect(face('brahmi', 'Brahmi'), (text: 'B', family: null));
+    expect(face('kaithi', 'Kaithi'), (text: 'K', family: null));
     expect(face('meitei_mayek', 'Meitei Mayek'), (text: 'M', family: null));
     expect(face('devanagari', 'Devanagari').family, isNull);
     expect(face('devanagari', 'Devanagari').text, 'न');
@@ -114,6 +115,7 @@ void main() {
     for (final script in <String>[
       'sitelen_pona',
       'brahmi',
+      'kaithi',
       'meitei_mayek',
       'perso_arabic',
     ]) {
@@ -123,6 +125,7 @@ void main() {
     expect(loaded.text, _toki);
     expect(loaded.family, 'FluenoughScript-sitelen_pona');
     expect(face('brahmi', 'Brahmi').family, 'FluenoughScript-brahmi');
+    expect(face('kaithi', 'Kaithi').family, 'FluenoughScript-kaithi');
     expect(
       face('meitei_mayek', 'Meitei Mayek').family,
       'FluenoughScript-meitei_mayek',

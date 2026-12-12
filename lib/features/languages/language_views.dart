@@ -121,13 +121,14 @@ String scriptGlyph(String script, String name) {
 }
 
 /// The scripts whose tile glyph is a character that most phones have no
-/// font for (sitelen pona's are private-use code points; Brahmi and Meitei
-/// Mayek are rare): drawn only in their downloaded font, else as the first
+/// font for (sitelen pona's are private-use code points; Brahmi, Kaithi and
+/// Meitei Mayek are rare): drawn only in their downloaded font, else as the first
 /// letter of the script's name.
 const Set<String> fontOnlyGlyphScripts = <String>{
   'sitelen_pona',
   'signwriting',
   'brahmi',
+  'kaithi',
   'meitei_mayek',
   'cuneiform',
   'egyptian_hieroglyphs',

@@ -45,6 +45,7 @@ void main() {
     (_language('th', 'thai'), 'thai'),
     (_language('mni', 'meitei_mayek'), 'meitei_mayek'),
     (_language('qap', 'brahmi'), 'brahmi'),
+    (_language('mag', 'kaithi'), 'kaithi'),
     (_language('sux', 'cuneiform'), 'cuneiform'),
     (_language('egy', 'egyptian_hieroglyphs'), 'egyptian_hieroglyphs'),
     (_language('gmy', 'linear_b'), 'linear_b'),

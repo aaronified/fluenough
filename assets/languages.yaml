@@ -194,8 +194,9 @@ languages:
       script_question: "ಈರ್ ಕನ್ನಡ ಲಿಪಿನ್ ಓದುಲೆ ಆಪುಂಡಾ?", script_can_read: "ಏನ್ ಕನ್ನಡ ಲಿಪಿನ್ ಓದುಲೆ ಆಪುಂಡು", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "raj", iso639_3: "raj", name: "Rajasthani", own_name: "राजस्थानी", scripts: ["devanagari"], family: "indo_aryan",
       script_question: "कांई आप देवनागरी लिपि पढ़ सको हो?", script_can_read: "म्हैं देवनागरी लिपि पढ़ सकूं हूं", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "mag", iso639_3: "mag", name: "Magahi", own_name: "मगही", scripts: ["devanagari"], family: "indo_aryan",
-      script_question: "की अपने देवनागरी लिपि पढ़ सकऽ हथिन?", script_can_read: "हम देवनागरी लिपि पढ़ सकऽ ही", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
+  - { code: "mag", iso639_3: "mag", name: "Magahi", own_name: "मगही", scripts: ["devanagari", "kaithi"], family: "indo_aryan",
+      scripts_question: "की अपने कउन लिपि पढ़ सकऽ हथिन?",
+      script_can_read: { devanagari: "हम देवनागरी लिपि पढ़ सकऽ ही", kaithi: "हम कैथी लिपि पढ़ सकऽ ही" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "hne", iso639_3: "hne", name: "Chhattisgarhi", own_name: "छत्तीसगढ़ी", scripts: ["devanagari"], family: "indo_aryan",
       script_question: "का आप देवनागरी लिपि पढ़ सकथौ?", script_can_read: "मैं देवनागरी लिपि पढ़ सकथौं", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "awa", iso639_3: "awa", name: "Awadhi", own_name: "अवधी", scripts: ["devanagari"], family: "indo_aryan",

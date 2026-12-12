@@ -312,6 +312,9 @@ FONTS = {
     "thai": ("Noto Sans Thai", "NotoSansThai.ttf"),
     "meitei_mayek": ("Noto Sans Meetei Mayek", "NotoSansMeeteiMayek.ttf"),
     "brahmi": ("Noto Sans Brahmi", "NotoSansBrahmi.ttf"),
+    # Magahi's second script (owner, 2026-12-12: "Add Kaithi"): Noto Sans
+    # Kaithi, SIL OFL-1.1, the whole block.
+    "kaithi": ("Noto Sans Kaithi", "NotoSansKaithi.ttf"),
     # Toki Pona's second script (owner, 2026-11-16; ADR-0055): sitelen seli
     # kiwen asuki, SIL OFL-1.1, subset to the UCSUR block U+F1900-F19FF.
     "sitelen_pona": ("sitelen seli kiwen asuki", "SitelenSeliKiwen.ttf"),

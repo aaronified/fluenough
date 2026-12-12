@@ -760,7 +760,7 @@ class ScriptFonts(unittest.TestCase):
     # The fonts added after decks/ froze on main (2026-11-06): they live on
     # decks-live only (decks/fonts/<script>/, checked by its own CI), so
     # main's frozen folder does not hold them.
-    ON_DECKS_LIVE_ONLY = {"thai", "meitei_mayek", "brahmi", "latin", "cyrillic",
+    ON_DECKS_LIVE_ONLY = {"thai", "meitei_mayek", "brahmi", "kaithi", "latin", "cyrillic",
                           "greek", "sitelen_pona", "signwriting"}
 
     def test_each_font_is_in_its_scripts_folder_with_its_licence(self) -> None:
