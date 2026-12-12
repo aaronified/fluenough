@@ -26,7 +26,7 @@ schema: 1
 kind: "path"
 id: "th-path"
 language: "th"
-description: "Thai: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Thai: the planned path to B1. Written so far: the phrasebook, the first words and 25 word units that Wiktionary could fill."
 genders: []
 alphabet: []
 units:
@@ -42,22 +42,26 @@ units:
       - { id: "tones-heard", text: { "en": "A short spoken passage in Thai showing tones" } }
     reading_passages:
       - { id: "tones-text", text: { "en": "A short written text in Thai showing tones" } }
-  - planned: { id: "th-questions", theme: "questions", words: 12 }
+  - decks: ["th-questions", "*"]
+    words: 12
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Thai on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Thai on the theme yes, no and questions" } }
-  - planned: { id: "th-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["th-pronouns", "*"]
+    words: 29
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Thai on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Thai on the theme pronouns and people words" } }
-  - planned: { id: "th-family", theme: "family", words: 27 }
+  - decks: ["th-family", "*"]
+    words: 36
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Thai on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Thai on the theme family" } }
-  - planned: { id: "th-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["th-numbers-1-20", "*"]
+    words: 27
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Thai on the theme numbers 1 to 20" } }
     reading_passages:
@@ -77,27 +81,32 @@ units:
       - { id: "script-tone-rules-heard", text: { "en": "A short spoken passage in Thai showing consonant classes, tone rules" } }
     reading_passages:
       - { id: "script-tone-rules-text", text: { "en": "A short written text in Thai showing consonant classes, tone rules" } }
-  - planned: { id: "th-about-me", theme: "about-me", words: 8 }
+  - decks: ["th-about-me", "*"]
+    words: 30
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Thai on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Thai on the theme talking about yourself" } }
-  - planned: { id: "th-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["th-everyday-verbs", "*"]
+    words: 48
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Thai on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Thai on the theme everyday verbs" } }
-  - planned: { id: "th-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["th-adverbs", "*"]
+    words: 44
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Thai on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Thai on the theme adverbs" } }
-  - planned: { id: "th-quantities", theme: "quantities", words: 33 }
+  - decks: ["th-quantities", "*"]
+    words: 33
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Thai on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Thai on the theme quantities" } }
-  - planned: { id: "th-describing", theme: "describing", words: 43 }
+  - decks: ["th-describing", "*"]
+    words: 89
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Thai on the theme describing things and feelings" } }
     reading_passages:
@@ -107,22 +116,26 @@ units:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Thai showing word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Thai showing word order" } }
-  - planned: { id: "th-time", theme: "time", words: 19 }
+  - decks: ["th-time", "*"]
+    words: 48
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Thai on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Thai on the theme time" } }
-  - planned: { id: "th-location", theme: "location", words: 15 }
+  - decks: ["th-location", "*"]
+    words: 26
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Thai on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Thai on the theme location" } }
-  - planned: { id: "th-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["th-more-verbs", "*"]
+    words: 58
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Thai on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Thai on the theme more verbs" } }
-  - planned: { id: "th-work", theme: "work", words: 21 }
+  - decks: ["th-work", "*"]
+    words: 40
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Thai on the theme work" } }
     reading_passages:
@@ -132,22 +145,26 @@ units:
       - { id: "grammar-polite-particles-heard", text: { "en": "A short spoken passage in Thai showing polite particles" } }
     reading_passages:
       - { id: "grammar-polite-particles-text", text: { "en": "A short written text in Thai showing polite particles" } }
-  - planned: { id: "th-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["th-numbers-big", "*"]
+    words: 18
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Thai on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Thai on the theme tens and big numbers" } }
-  - planned: { id: "th-food", theme: "food", words: 69 }
+  - decks: ["th-food", "*"]
+    words: 82
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Thai on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Thai on the theme food" } }
-  - planned: { id: "th-groceries", theme: "groceries", words: 17 }
+  - decks: ["th-groceries", "*"]
+    words: 19
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Thai on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Thai on the theme groceries" } }
-  - planned: { id: "th-market", theme: "market", words: 8 }
+  - decks: ["th-market", "*"]
+    words: 13
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Thai on the theme market" } }
     reading_passages:
@@ -157,22 +174,26 @@ units:
       - { id: "grammar-classifiers-heard", text: { "en": "A short spoken passage in Thai showing classifiers" } }
     reading_passages:
       - { id: "grammar-classifiers-text", text: { "en": "A short written text in Thai showing classifiers" } }
-  - planned: { id: "th-directions", theme: "directions", words: 13 }
+  - decks: ["th-directions", "*"]
+    words: 16
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Thai on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Thai on the theme directions" } }
-  - planned: { id: "th-transport", theme: "transport", words: 9 }
+  - decks: ["th-transport", "*"]
+    words: 23
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Thai on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Thai on the theme transport" } }
-  - planned: { id: "th-body", theme: "body", words: 30 }
+  - decks: ["th-body", "*"]
+    words: 45
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Thai on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Thai on the theme body" } }
-  - planned: { id: "th-places", theme: "places", words: 46 }
+  - decks: ["th-places", "*"]
+    words: 43
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Thai on the theme places" } }
     reading_passages:
@@ -182,22 +203,26 @@ units:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Thai showing negation" } }
     reading_passages:
       - { id: "grammar-negation-text", text: { "en": "A short written text in Thai showing negation" } }
-  - planned: { id: "th-things", theme: "things", words: 42 }
+  - decks: ["th-things", "*"]
+    words: 54
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Thai on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Thai on the theme things" } }
-  - planned: { id: "th-home", theme: "home", words: 21 }
+  - decks: ["th-home", "*"]
+    words: 34
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Thai on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Thai on the theme home" } }
-  - planned: { id: "th-clothes", theme: "clothes", words: 28 }
+  - decks: ["th-clothes", "*"]
+    words: 25
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Thai on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Thai on the theme clothes" } }
-  - planned: { id: "th-animals", theme: "animals", words: 32 }
+  - decks: ["th-animals", "*"]
+    words: 45
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Thai on the theme animals" } }
     reading_passages:
