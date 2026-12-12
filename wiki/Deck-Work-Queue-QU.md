@@ -26,7 +26,7 @@ Decisions made by the builder:
 
 345 cards (`qu-0031` to `qu-0375`) in 25 word decks: questions 9, pronouns 14, family 14, numbers 1-20 10, about me 4, everyday verbs 30, adverbs 20, quantities 9, describing 26, time 15, location 4, more verbs 30, work 7, numbers big 4, food 21, groceries 8, market 3, directions 7, transport 7, body 25, places 14, things 21, home 11, clothes 6, animals 26.
 
-Shortfall against the plan (about 690 words, 345 built): the Quechua Wiktionary has 2,231 lemmas, but about two thirds are verb derivations (a stem with -chiy, -kuy, -pu-, -ysiy), plants, ritual, historical and regional terms, and the everyday vocabulary is thin: it has no word for "to be tired" other than the derived sayk'uy forms, no numbers 11 to 19 as single words, almost no household and clothes words, no month names, and few question words (no imayna, ima, sa). Units well below plan: pronouns 14 of 36, adverbs 20 of 54, quantities 9 of 33, clothes 6 of 28, work 7 of 21, places 14 of 46, food 21 of 69, location 4 of 15, numbers big 4 of 14, numbers 10 of 22.
+Shortfall against the plan (about 690 words, 345 built): the Quechua Wiktionary has 2,231 lemmas, but about two thirds are verb derivations (a stem with -chiy, -kuy, -pu-, -ysiy), plants, ritual, historical and regional terms, and the everyday vocabulary is thin: it has no single-word numbers 11 to 19, no month names, almost no household and clothes words, and few question words (pi, ima, may, hayk'a, hayk'aq, imahina; no "why" or "how are you"). Units well below plan: pronouns 14 of 36, adverbs 20 of 54, quantities 9 of 33, clothes 6 of 28, work 7 of 21, places 14 of 46, food 21 of 69, location 4 of 15, numbers big 4 of 14, numbers 10 of 22.
 
 ## 3. Final state
 
