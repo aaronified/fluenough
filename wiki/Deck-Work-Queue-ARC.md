@@ -13,20 +13,21 @@ Status (2026-12-12): owner order: Imperial Aramaic (`arc`) to A1 wave 1, thin, e
 
 Decisions made by the builder:
 
-- **Which words:** about 380 words named by hand for each planned A1 unit up to the A1 mark (`arc-animals`), each checked to be a Wiktionary lemma with a romanisation and a usable sense; 346 kept.
+- **Which words:** about 380 words named by hand for each planned A1 unit up to the A1 mark (`arc-animals`), each checked to be a Wiktionary lemma with a romanisation and a usable sense; 316 kept.
 - **Dropped:** names, forms-of, entries with no romanisation (about 1,360 of the 2,396), odd romanisation styles (`sh`, `kh`, apostrophe inside a word), hyphenated and multi-word entries, Imperial-Aramaic-block headwords (the course writes the square Hebrew letters), and words sharing an unpointed spelling with a card already built.
 - **Spelling:** the card target is the unpointed page name, as the older cards and the papyri have it; the pointed spelling is in the note where the entry gives one.
 - **Readings:** Wiktionary's own transliteration, with ʕ ˁ unified to ʿ, ħ to ḥ and ʔ ˀ and a final apostrophe to ʾ. The transliteration reflects pointed (Targumic) Aramaic, not Imperial pronunciation.
 - **IPA:** none. Wiktionary's Aramaic IPA is sparse and mixes traditions.
 - **Notes:** gender and the plural (with its romanisation) only where a Wiktionary entry gives the form with a romanisation; a stem-change line where the plural is not built on the singular.
 - **Glosses:** one hand-chosen Wiktionary sense per word, every part occurring in the entry's glosses.
+- **Dropped after review:** entries that duplicate a first-words card (mother, father, son, daughter), near-duplicate glosses (door, garden, stone, but, because, then) and entries Wiktionary tags only Jewish-Babylonian, Jewish-Literary or Syriac.
 - **Not built:** directions (only one usable word), quantities is thin (2), examples, script and grammar units, units after the A1 mark.
 
 ## 2. Built
 
-346 cards (`arc-0031` to `arc-0376`) in 21 word decks: questions 4, pronouns 10, family 16, numbers 6 to 20 15, bigger numbers 17, about me 4, everyday verbs 22, adverbs 28, quantities 2, describing 27, time 11, location 2, work 13, more verbs 38, food 26, body 25, places 19, things 21, home 10, clothes 6, animals 30.
+316 cards (`arc-0031` to `arc-0346`) in 21 word decks: questions 4, pronouns 9, family 12, numbers 6 to 20 15, bigger numbers 17, about me 4, everyday verbs 22, adverbs 21, quantities 2, describing 26, time 11, location 2, work 12, more verbs 37, food 25, body 21, places 17, things 21, home 8, clothes 3, animals 27.
 
-Where the source ran out against the plan (390 estimated, 346 built): directions 0 of 8, quantities 2 of 19, location 2 of 9, clothes 6 of 17, home 10 of 12; the dump lacks words for left, right, above, below, sister, month, and most clothing and household items.
+Where the source ran out against the plan (390 estimated, 316 built): directions 0 of 8, quantities 2 of 19, location 2 of 9, clothes 3 of 17, home 8 of 12; the dump lacks words for left, right, above, below, sister, month, and most clothing and household items.
 
 ## 3. Final state
 
