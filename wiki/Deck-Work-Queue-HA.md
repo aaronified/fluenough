@@ -25,9 +25,11 @@ Decisions made by the builder:
 
 ## 2. Built
 
-452 cards (`ha-0031` to `ha-0482`) in 25 word decks: questions 6, pronouns 17, family 14, numbers 1-20 12, about me 6, everyday verbs 19, adverbs 22, quantities 5, describing 27, time 13, location 9, more verbs 18, work 24, numbers big 9, food 44, groceries 5, market 9, directions 12, transport 10, body 29, places 26, things 35, home 18, clothes 23, animals 40.
+409 cards (`ha-0031` to `ha-0439`) in 25 word decks: questions 6, pronouns 15, family 13, numbers 1-20 11, about me 6, everyday verbs 19, adverbs 21, quantities 3, describing 26, time 11, location 8, more verbs 10, work 19, numbers big 9, food 41, groceries 4, market 8, directions 10, transport 9, body 29, places 25, things 35, home 17, clothes 23, animals 31.
 
-Where the source ran out against the plan: the plan asks for about 690 words and the source gave 452. Quantities have 5 of 33 (determiners are few), groceries 5 of 17, about me 6 of 8, questions 6 of 12; the Hausa Wiktionary has about 2,000 lemmas and many are ideophones, Arabic letters, titles and religious terms. Several units run over their plan (describing, work, food, body, places, things, animals) because the lists gave more usable words.
+Where the source ran out against the plan: the plan asks for about 690 words and the source gave 409. Quantities have 3 of 33 (determiners are few), groceries 4 of 17, about me 6 of 8, questions 6 of 12; the Hausa Wiktionary has about 2,000 lemmas and many are ideophones, Arabic letters, titles and religious terms. Several units run over their plan (describing, food, body, places, things) because the lists gave more usable words.
+
+The one Sonnet review found blockers (rare or specialist words, meanings already on older cards, two parts of speech, a gloss that was a definition); 43 cards were dropped and the rest fixed on the branch. CI also rejected Wiktionary's optional (d) and (t) IPA segments, which were left out.
 
 ## 3. Final state
 
