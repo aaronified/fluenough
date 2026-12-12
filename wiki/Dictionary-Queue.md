@@ -116,6 +116,7 @@ Vietnamese, Malay and Filipino were rebuilt Latin-only (their language entries l
 ## Session 2026-12-05/06
 
 - **Merged:** integration PR 1 #1930 (19 languages); integration 2 #1932 (ar, sv, nb, yi, he, tr, eu, ga, th); index workflow #1933.
+- **Pali (`pli`, no pack):** the Pali A1 thin wave 1 (2026-12-12, decks-live #2051, [Deck-Work-Queue-PLI](Deck-Work-Queue-PLI.md)) used the kaikki Wiktionary Pali dump directly: 10,706 rows, of which 1,410 Devanagari pages are "script form of" a Latin IAST lemma that carries the sense. A Devanagari-first Pali pack (headword Devanagari, IAST as sourced form) would hold about 1,222 resolvable entries; none was built.
 - **Merged by 2026-12-06 (config first, then pack):** #1947→#1948 (vi, fil, ms, so, ha, qu, eo, lus, kok, ks, ang, enm, grc, arc, gmy, sux, mag); #1950 (block-list rebuild of nl, it, de, pt, pl, el, id, uk, fa, ko, ca, ta: audit hits 70, 73, 70, 66, 49, 25, 10, 11, 12, 9, 5, 2 → 0); #1953→#1954 (la 32,929 entries, hu 29,503); #1957→#1958 (hbs 27,842, ine 1,675, fi 162,043); #1961→#1962 (yue 8,205).
 - **Finnish:** 2.93M index rows, 31.8 MB (95%→79% of the 40 MiB budget). Shipped as is (owner decision 2026-12-06, orchestrator); caps applied as in its row; needs ~4 GB to build.
 - **Ru and sw:** owned by the first-list session and removed from #1953/#1954.
