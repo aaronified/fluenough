@@ -26,7 +26,7 @@ schema: 1
 kind: "path"
 id: "yue-path"
 language: "yue"
-description: "Cantonese: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Cantonese: the planned path to B1. Written so far: the phrasebook, the first words and 25 word units that Wiktionary could fill."
 genders: []
 alphabet: []
 units:
@@ -42,22 +42,26 @@ units:
       - { id: "tones-heard", text: { "en": "A short spoken passage in Cantonese showing tones" } }
     reading_passages:
       - { id: "tones-text", text: { "en": "A short written text in Cantonese showing tones" } }
-  - planned: { id: "yue-questions", theme: "questions", words: 12 }
+  - decks: ["yue-questions", "*"]
+    words: 18
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Cantonese on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Cantonese on the theme yes, no and questions" } }
-  - planned: { id: "yue-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["yue-pronouns", "*"]
+    words: 46
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Cantonese on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Cantonese on the theme pronouns and people words" } }
-  - planned: { id: "yue-family", theme: "family", words: 27 }
+  - decks: ["yue-family", "*"]
+    words: 46
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Cantonese on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Cantonese on the theme family" } }
-  - planned: { id: "yue-numbers-1-20", theme: "numbers-1-20", words: 22 }
+  - decks: ["yue-numbers-1-20", "*"]
+    words: 27
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Cantonese on the theme numbers 1 to 20" } }
     reading_passages:
@@ -72,27 +76,32 @@ units:
       - { id: "script-characters-2-heard", text: { "en": "A short spoken passage in Cantonese showing common characters" } }
     reading_passages:
       - { id: "script-characters-2-text", text: { "en": "A short written text in Cantonese showing common characters" } }
-  - planned: { id: "yue-about-me", theme: "about-me", words: 8 }
+  - decks: ["yue-about-me", "*"]
+    words: 21
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Cantonese on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Cantonese on the theme talking about yourself" } }
-  - planned: { id: "yue-everyday-verbs", theme: "everyday-verbs", words: 36 }
+  - decks: ["yue-everyday-verbs", "*"]
+    words: 59
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Cantonese on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Cantonese on the theme everyday verbs" } }
-  - planned: { id: "yue-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["yue-adverbs", "*"]
+    words: 51
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Cantonese on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Cantonese on the theme adverbs" } }
-  - planned: { id: "yue-quantities", theme: "quantities", words: 33 }
+  - decks: ["yue-quantities", "*"]
+    words: 21
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Cantonese on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Cantonese on the theme quantities" } }
-  - planned: { id: "yue-describing", theme: "describing", words: 43 }
+  - decks: ["yue-describing", "*"]
+    words: 84
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Cantonese on the theme describing things and feelings" } }
     reading_passages:
@@ -102,22 +111,26 @@ units:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Cantonese showing word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Cantonese showing word order" } }
-  - planned: { id: "yue-time", theme: "time", words: 19 }
+  - decks: ["yue-time", "*"]
+    words: 46
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Cantonese on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Cantonese on the theme time" } }
-  - planned: { id: "yue-location", theme: "location", words: 15 }
+  - decks: ["yue-location", "*"]
+    words: 26
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Cantonese on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Cantonese on the theme location" } }
-  - planned: { id: "yue-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["yue-more-verbs", "*"]
+    words: 65
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Cantonese on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Cantonese on the theme more verbs" } }
-  - planned: { id: "yue-work", theme: "work", words: 21 }
+  - decks: ["yue-work", "*"]
+    words: 29
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Cantonese on the theme work" } }
     reading_passages:
@@ -127,22 +140,26 @@ units:
       - { id: "grammar-classifiers-heard", text: { "en": "A short spoken passage in Cantonese showing classifiers" } }
     reading_passages:
       - { id: "grammar-classifiers-text", text: { "en": "A short written text in Cantonese showing classifiers" } }
-  - planned: { id: "yue-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["yue-numbers-big", "*"]
+    words: 18
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Cantonese on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Cantonese on the theme tens and big numbers" } }
-  - planned: { id: "yue-food", theme: "food", words: 69 }
+  - decks: ["yue-food", "*"]
+    words: 87
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Cantonese on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Cantonese on the theme food" } }
-  - planned: { id: "yue-groceries", theme: "groceries", words: 17 }
+  - decks: ["yue-groceries", "*"]
+    words: 15
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Cantonese on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Cantonese on the theme groceries" } }
-  - planned: { id: "yue-market", theme: "market", words: 8 }
+  - decks: ["yue-market", "*"]
+    words: 15
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Cantonese on the theme market" } }
     reading_passages:
@@ -152,22 +169,26 @@ units:
       - { id: "grammar-sentence-final-particles-heard", text: { "en": "A short spoken passage in Cantonese showing sentence final particles" } }
     reading_passages:
       - { id: "grammar-sentence-final-particles-text", text: { "en": "A short written text in Cantonese showing sentence final particles" } }
-  - planned: { id: "yue-directions", theme: "directions", words: 13 }
+  - decks: ["yue-directions", "*"]
+    words: 17
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Cantonese on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Cantonese on the theme directions" } }
-  - planned: { id: "yue-transport", theme: "transport", words: 9 }
+  - decks: ["yue-transport", "*"]
+    words: 21
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Cantonese on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Cantonese on the theme transport" } }
-  - planned: { id: "yue-body", theme: "body", words: 30 }
+  - decks: ["yue-body", "*"]
+    words: 33
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Cantonese on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Cantonese on the theme body" } }
-  - planned: { id: "yue-places", theme: "places", words: 46 }
+  - decks: ["yue-places", "*"]
+    words: 50
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Cantonese on the theme places" } }
     reading_passages:
@@ -177,22 +198,26 @@ units:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Cantonese showing negation" } }
     reading_passages:
       - { id: "grammar-negation-text", text: { "en": "A short written text in Cantonese showing negation" } }
-  - planned: { id: "yue-things", theme: "things", words: 42 }
+  - decks: ["yue-things", "*"]
+    words: 49
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Cantonese on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Cantonese on the theme things" } }
-  - planned: { id: "yue-home", theme: "home", words: 21 }
+  - decks: ["yue-home", "*"]
+    words: 26
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Cantonese on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Cantonese on the theme home" } }
-  - planned: { id: "yue-clothes", theme: "clothes", words: 28 }
+  - decks: ["yue-clothes", "*"]
+    words: 32
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Cantonese on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Cantonese on the theme clothes" } }
-  - planned: { id: "yue-animals", theme: "animals", words: 32 }
+  - decks: ["yue-animals", "*"]
+    words: 43
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Cantonese on the theme animals" } }
     reading_passages:
