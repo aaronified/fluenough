@@ -11,8 +11,8 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words). Every
-# other unit is planned, so the course teaches each as "Coming" until its
+# Unit 1 is written: the phrasebook and the first words (10 words), and so are
+# the A1 word units listed with `decks`. Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
@@ -32,7 +32,7 @@ schema: 1
 kind: "path"
 id: "pli-path"
 language: "pli"
-description: "Pali: the planned path to B1. Only the phrasebook and the first words are written."
+description: "Pali: the planned path to B1. The phrasebook, the first words and the A1 word units that Wiktionary can fill are written."
 genders: ["m", "f", "n"]
 levels: { A1: 400, A2: 600, B1: 900 }
 alphabet: []
@@ -49,17 +49,20 @@ units:
       - { id: "questions-heard", text: { "en": "A short passage in Pali on the theme yes, no and questions, read aloud" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Pali on the theme yes, no and questions" } }
-  - planned: { id: "pli-pronouns", theme: "pronouns", words: 21 }
+  - decks: ["pli-pronouns", "*"]
+    words: 22
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short passage in Pali on the theme pronouns and people words, read aloud" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Pali on the theme pronouns and people words" } }
-  - planned: { id: "pli-family", theme: "family", words: 16 }
+  - decks: ["pli-family", "*"]
+    words: 12
     listening_passages:
       - { id: "family-heard", text: { "en": "A short passage in Pali on the theme family, read aloud" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Pali on the theme family" } }
-  - planned: { id: "pli-numbers-1-20", theme: "numbers-1-20", words: 13 }
+  - decks: ["pli-numbers-1-20", "*"]
+    words: 13
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short passage in Pali on the theme numbers 1 to 20, read aloud" } }
     reading_passages:
@@ -79,17 +82,20 @@ units:
       - { id: "about-me-heard", text: { "en": "A short passage in Pali on the theme talking about yourself, read aloud" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Pali on the theme talking about yourself" } }
-  - planned: { id: "pli-everyday-verbs", theme: "everyday-verbs", words: 21 }
+  - decks: ["pli-everyday-verbs", "*"]
+    words: 19
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short passage in Pali on the theme everyday verbs, read aloud" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Pali on the theme everyday verbs" } }
-  - planned: { id: "pli-adverbs", theme: "adverbs", words: 32 }
+  - decks: ["pli-adverbs", "*"]
+    words: 18
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short passage in Pali on the theme adverbs, read aloud" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Pali on the theme adverbs" } }
-  - planned: { id: "pli-quantities", theme: "quantities", words: 19 }
+  - decks: ["pli-quantities", "*"]
+    words: 9
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short passage in Pali on the theme quantities, read aloud" } }
     reading_passages:
@@ -99,22 +105,26 @@ units:
       - { id: "grammar-case-system-heard", text: { "en": "A short passage in Pali showing case system, read aloud" } }
     reading_passages:
       - { id: "grammar-case-system-text", text: { "en": "A short written text in Pali showing case system" } }
-  - planned: { id: "pli-describing", theme: "describing", words: 26 }
+  - decks: ["pli-describing", "*"]
+    words: 29
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short passage in Pali on the theme describing things and feelings, read aloud" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Pali on the theme describing things and feelings" } }
-  - planned: { id: "pli-time", theme: "time", words: 12 }
+  - decks: ["pli-time", "*"]
+    words: 11
     listening_passages:
       - { id: "time-heard", text: { "en": "A short passage in Pali on the theme time, read aloud" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Pali on the theme time" } }
-  - planned: { id: "pli-location", theme: "location", words: 9 }
+  - decks: ["pli-location", "*"]
+    words: 6
     listening_passages:
       - { id: "location-heard", text: { "en": "A short passage in Pali on the theme location, read aloud" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Pali on the theme location" } }
-  - planned: { id: "pli-more-verbs", theme: "more-verbs", words: 21 }
+  - decks: ["pli-more-verbs", "*"]
+    words: 14
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Pali on the theme more verbs, read aloud" } }
     reading_passages:
@@ -124,7 +134,8 @@ units:
       - { id: "grammar-a-stems-heard", text: { "en": "A short passage in Pali showing a stem nouns, read aloud" } }
     reading_passages:
       - { id: "grammar-a-stems-text", text: { "en": "A short written text in Pali showing a stem nouns" } }
-  - planned: { id: "pli-work", theme: "work", words: 12 }
+  - decks: ["pli-work", "*"]
+    words: 12
     listening_passages:
       - { id: "work-heard", text: { "en": "A short passage in Pali on the theme work, read aloud" } }
     reading_passages:
@@ -134,7 +145,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short passage in Pali on the theme tens and big numbers, read aloud" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Pali on the theme tens and big numbers" } }
-  - planned: { id: "pli-food", theme: "food", words: 41 }
+  - decks: ["pli-food", "*"]
+    words: 17
     listening_passages:
       - { id: "food-heard", text: { "en": "A short passage in Pali on the theme food, read aloud" } }
     reading_passages:
@@ -144,22 +156,26 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Pali showing present tense, read aloud" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Pali showing present tense" } }
-  - planned: { id: "pli-directions", theme: "directions", words: 8 }
+  - decks: ["pli-directions", "*"]
+    words: 4
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short passage in Pali on the theme directions, read aloud" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Pali on the theme directions" } }
-  - planned: { id: "pli-body", theme: "body", words: 18 }
+  - decks: ["pli-body", "*"]
+    words: 19
     listening_passages:
       - { id: "body-heard", text: { "en": "A short passage in Pali on the theme body, read aloud" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Pali on the theme body" } }
-  - planned: { id: "pli-places", theme: "places", words: 27 }
+  - decks: ["pli-places", "*"]
+    words: 17
     listening_passages:
       - { id: "places-heard", text: { "en": "A short passage in Pali on the theme places, read aloud" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Pali on the theme places" } }
-  - planned: { id: "pli-things", theme: "things", words: 25 }
+  - decks: ["pli-things", "*"]
+    words: 25
     listening_passages:
       - { id: "things-heard", text: { "en": "A short passage in Pali on the theme things, read aloud" } }
     reading_passages:
@@ -169,17 +185,20 @@ units:
       - { id: "grammar-be-verb-heard", text: { "en": "A short passage in Pali showing be verb, read aloud" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Pali showing be verb" } }
-  - planned: { id: "pli-home", theme: "home", words: 12 }
+  - decks: ["pli-home", "*"]
+    words: 6
     listening_passages:
       - { id: "home-heard", text: { "en": "A short passage in Pali on the theme home, read aloud" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Pali on the theme home" } }
-  - planned: { id: "pli-clothes", theme: "clothes", words: 17 }
+  - decks: ["pli-clothes", "*"]
+    words: 3
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short passage in Pali on the theme clothes, read aloud" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Pali on the theme clothes" } }
-  - planned: { id: "pli-animals", theme: "animals", words: 19 }
+  - decks: ["pli-animals", "*"]
+    words: 26
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short passage in Pali on the theme animals, read aloud" } }
     reading_passages:
