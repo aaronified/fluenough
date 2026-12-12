@@ -14,7 +14,7 @@ Status (2026-12-12): owner order: Somali (`so`, tracker #386) to A1 wave 1, thin
 Decisions made by the builder:
 
 - **Which words:** the words per planned A1 unit up to the A1 mark (`so-animals`) were named by hand from a read of every usable lemma and each was checked by script to be a Wiktionary lemma whose senses contain the gloss. Every word, gloss, IPA and form is Wiktionary's.
-- **Dropped:** names, letters, suffixes, forms-of, hyphenated and multi-word entries, vulgar words (the Wiktionary Somali dump has several), rare, political and clan terms, definite-form lemmas (jidka, qoorta, maqsinka and the like), entries whose glosses look wrong or are definitions (cawl "beige", gadh "buy", dugsi "warm", fog "far"), spelling variants and duplicates of a meaning already built (maxaa for maxa, marka for kadib, kitaab for buug, hal and awr for geel, aar for libaax, jilb for jilib).
+- **Dropped:** names, letters, suffixes, forms-of, hyphenated and multi-word entries, vulgar words (the Wiktionary Somali dump has several), rare, political and clan terms, tumaal (caste-loaded), definite-form lemmas (jidka, qoorta, maqsinka and the like), entries whose glosses look wrong or are definitions (cawl "beige", gadh "buy", dugsi "warm", fog "far"), spelling variants and duplicates of a meaning already built (maxaa for maxa, marka for kadib, kitaab for buug, hal and awr for geel, aqal for guri, oo for iyo, ilmo for ciyaal, aar for libaax, jilb for jilib).
 - **Gloss:** Wiktionary's sense (parentheses removed, a second sense after a semicolon where the word is everyday in both); verbs are written "to ...".
 - **IPA** only where the entry gives a broad one in slashes (about one card in three). Entries that give only a narrow `[...]` transcription have none, and none was written by hand.
 - **Tone, gender, stems (owner: say when a word changes its stem):** the note quotes Wiktionary's tone-marked headword, gender, and the head line's plural, causative, passive and middle forms, and flags a plural that does not start with the singular.
@@ -23,9 +23,9 @@ Decisions made by the builder:
 
 ## 2. Built
 
-372 cards (`so-0031` to `so-0402`) in 25 word decks: questions 3, pronouns 19, family 15, numbers 1-20 9, about me 3, everyday verbs 29, adverbs 11, quantities 4, describing 50, time 14, location 5, more verbs 36, work 7, numbers big 11, food 25, groceries 8, market 3, directions 9, transport 3, body 27, places 14, things 29, home 12, clothes 4, animals 22.
+368 cards (`so-0031` to `so-0398`) in 25 word decks: questions 3, pronouns 18, family 15, numbers 1-20 9, about me 3, everyday verbs 29, adverbs 10, quantities 4, describing 50, time 14, location 5, more verbs 36, work 6, numbers big 11, food 25, groceries 8, market 3, directions 9, transport 3, body 27, places 14, things 29, home 11, clothes 4, animals 22.
 
-Shortfall against the plan (about 690 words, 372 built): the Somali Wiktionary has about 1,000 usable-looking lemmas, a large share names, forms, rare or regional political terms, and many glosses are unreliable; numbers 11 to 19, most household and clothes words, the question words ma and sidee, and the verb "to be" forms are not in it. Units well below plan: questions 3 of 12, about me 3 of 8, groceries 8 of 17, clothes 4 of 28, transport 3 of 9, market 3 of 8, quantities 4 of 33, numbers 1-20 9 of 22.
+Shortfall against the plan (about 690 words, 368 built): the Somali Wiktionary has about 1,000 usable-looking lemmas, a large share names, forms, rare or regional political terms, and many glosses are unreliable; numbers 11 to 19, most household and clothes words, the question words ma and sidee, and the verb "to be" forms are not in it. Units well below plan: questions 3 of 12, about me 3 of 8, groceries 8 of 17, clothes 4 of 28, transport 3 of 9, market 3 of 8, quantities 4 of 33, numbers 1-20 9 of 22.
 
 ## 3. Final state
 
