@@ -323,6 +323,7 @@ cards:
     modes: ["recognition", "listening"]
     register: "neutral"
     bases:
+      - { word: "i", base: "i/languages M to Z" }
       - { word: "w", ref: "pl-2008" }
       - { word: "Paryżu", base: "Paryż" }
       - { word: "zrobią", ref: "pl-2075" }
