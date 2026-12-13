@@ -234,7 +234,8 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Russian on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "ru-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["ru-daily-life", "*"]
+    words: 11
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Russian on the theme a day" } }
     reading_passages:
