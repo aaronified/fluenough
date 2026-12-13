@@ -75,7 +75,7 @@ weather 45/30, festivals 40/33, shopping 55/31, illness 50/28, cooking 50/30, sc
 | #2069 | 15 more grammar units (can-must, comparison, when, before-after, conditional, concessive, reported-speech, indefinites, emphasis, relative-participle, purpose, verbal-participle, compounds, compound-verbs, conjunct-verbs), sourced from the usage lines, suffix and particle entries and etymology lines of the Malayalam entries of English Wiktionary and the aspect table of English Wikipedia "Malayalam grammar" | validator green, one review fixed |
 | #2071 | 2 proverb decks (26 cards) from Wiktionary's Malayalam proverb entries, filed as proverbs, not culture | merged |
 
-Units still planned: while (one usable entry, its English has no "while"), passive (no source gives a construction), registers (27 planned words; no source gives register pairs with a stated meaning), pitfalls (nothing sourceable).
+Passive (unit 114) is written in #2075 from three Tatoeba sentences (720961, 759844, 759892) with their linked English. Units still planned: while (one usable entry in Wiktionary, and one Tatoeba sentence, 759849 "while playing"; fewer than the three entries a unit needs), registers (27 planned words; no source gives register pairs with a stated meaning), pitfalls (nothing sourceable).
 
 ### Culture: 0 of 72
 
@@ -91,3 +91,7 @@ The only passages with an English meaning in a source and a Wiktionary entry for
 | verbal-participle, compound-verbs, pitfalls, conjunct-verbs, when, registers, before-after, while, indefinites, emphasis, compounds | no sourced Malayalam material found (compounds: four samasam names, no examples) |
 
 The noun-forms table lists every new noun in `applies_to.except` (Wiktionary has a declension table for about 430 nouns only, so rows would have to be written by hand).
+
+### Culture decision (owner rule via the parent, 2026-12-13)
+
+Only published public-domain English renderings with their source and rights basis may be used; no renderings or glosses written by the builder. Thampi's "Omanathinkal Kidavo" (Fox Strangways, 1914) still cannot be built: every line has compounds with no Wiktionary entry, and a card's every word needs a base with a gloss. No other culture item has a published public-domain English rendering that was reachable, so culture stays 0 of 72 and the four units while, registers, pitfalls and the verse culture decks are the exact gap.
