@@ -196,9 +196,9 @@ below is written from `decks/index.json` each time the decks change.
 | Finnish | Uralic | Finnic | Latin | in progress |
 | French | Indo-European | Romance | Latin | B1 |
 | Garhwali | Indo-European | Indo-Aryan | Devanagari | in progress |
-| German | Indo-European | Germanic | Latin | A1 |
+| German | Indo-European | Germanic | Latin | B1 |
 | Goan Konkani | Indo-European | Indo-Aryan | Latin | in progress |
-| Greek (Modern) | Indo-European | Hellenic | Greek | A1 |
+| Greek (Modern) | Indo-European | Hellenic | Greek | B1 |
 | Gujarati | Indo-European | Indo-Aryan | Gujarati | B1 |
 | Haryanvi | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Hausa | Afro-Asiatic | Chadic | Latin | in progress |
@@ -209,7 +209,7 @@ below is written from `decks/index.json` each time the decks change.
 | Indonesian | Austronesian | Malayo-Polynesian | Latin | A1 |
 | Interslavic | Constructed | Slavic | Latin, Cyrillic | in progress |
 | Irish | Indo-European | Celtic | Latin | in progress |
-| Italian | Indo-European | Romance | Latin | A1 |
+| Italian | Indo-European | Romance | Latin | A2 |
 | Japanese | Japonic | — | Kana, Kanji | B1 |
 | Kannada | Dravidian | South | Kannada | B1 |
 | Kashmiri | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | A1 |
@@ -237,20 +237,20 @@ below is written from `decks/index.json` each time the decks change.
 | Pali | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Pashto | Indo-European | Iranian | Perso-Arabic | A1 |
 | Persian | Indo-European | Iranian | Perso-Arabic | A1 |
-| Polish | Indo-European | Slavic | Latin | A1 |
+| Polish | Indo-European | Slavic | Latin | A2 |
 | Portuguese | Indo-European | Romance | Latin | in progress |
 | Proto-Indo-European | Indo-European | — | Latin | in progress |
 | Punjabi | Indo-European | Indo-Aryan | Gurmukhi, Shahmukhi | A1 |
 | Quechua | Quechuan | — | Latin | in progress |
 | Rajasthani | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Russian | Indo-European | Slavic | Cyrillic | A1 |
+| Russian | Indo-European | Slavic | Cyrillic | A2 |
 | Santali | Austroasiatic | Munda | Ol Chiki, Latin, Devanagari, Eastern Nagari | in progress |
 | Serbo-Croatian | Indo-European | Slavic | Latin, Cyrillic | in progress |
 | Sindhi | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | A1 |
 | Somali | Afro-Asiatic | Cushitic | Latin | in progress |
 | Spanish | Indo-European | Romance | Latin | B1 |
 | Sumerian | Isolate | — | Cuneiform | in progress |
-| Swahili | Niger-Congo | Bantu | Latin | A1 |
+| Swahili | Niger-Congo | Bantu | Latin | B1 |
 | Swedish | Indo-European | Germanic | Latin | in progress |
 | Tamil | Dravidian | South | Tamil | B1 |
 | Telugu | Dravidian | South-Central | Telugu | B1 |
