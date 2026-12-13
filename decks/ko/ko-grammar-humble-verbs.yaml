@@ -1,0 +1,24 @@
+# Sources read: the en.wikipedia.org page 'Korean honorifics' (honorific verbs, humble forms); readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-humble-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["auxiliary", "offer"]
+  entries:
+    - lemma: "주다"
+      key: "juda"
+      reading: "juda"
+      ipa: "tɕuta"
+      forms:
+        "auxiliary": "드리다"
+        "offer": "올리다"
+      readings:
+        "auxiliary": "deurida"
+        "offer": "ollida"
+      ipas:
+        "auxiliary": "tɯɾita"
+        "offer": "ollita"

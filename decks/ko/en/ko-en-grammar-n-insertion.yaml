@@ -1,0 +1,24 @@
+schema: 1
+id: "ko-en-grammar-n-insertion"
+kind: "layer"
+core: "ko-grammar-n-insertion"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "ㄴ (n) added between a consonant and 이 (i), 여 (yeo), 요 (yo), 유 (yu)"
+description: "8 words that are said differently from how they are written, with the pronunciation respelling from the en.wiktionary.org entry of each word. Sources: en.wikipedia.org Korean phonology. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "ㄴ (n) added between a consonant and 이 (i), 여 (yeo), 요 (yo), 유 (yu)"
+  slot_name: "form"
+  slots:
+    "said": "said as"
+  entries:
+    "geumyung": "finance"
+    "damyo": "blanket"
+    "sinip": "newcomer, new recruit"
+    "hwanyul": "exchange rate (currency rate)"
+    "sigyongyu": "cooking oil"
+    "hanyeoreum": "midsummer; the middle of summer"
+    "baenangyeohaeng": "backpacking"
+    "sinhonyeohaeng": "honeymoon (trip taken by a newlywed married couple)"
+  notes: "In these words a ㄴ (n) is heard in front of an 이 (i)-type syllable that follows a consonant, although it is not written. The en.wiktionary.org pronunciation line 'Phonetic hangul' shows it: 담요 (damyo) is said 담뇨 (damnyo) and 신입 (sinip) is said 신닙 (sinnip). The spelling does not change."

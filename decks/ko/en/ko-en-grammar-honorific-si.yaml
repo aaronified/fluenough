@@ -1,0 +1,29 @@
+schema: 1
+id: "ko-en-grammar-honorific-si"
+kind: "layer"
+core: "ko-grammar-honorific-si"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The honorific suffix -시 (si)- (-si-)"
+description: "12 everyday verbs with their honorific forms, copied from their en.wiktionary.org conjugation tables. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The honorific suffix -시 (si)- (-si-)"
+  slot_name: "form"
+  slots:
+    "honorific": "the honorific dictionary form, with -시 (-si)"
+    "polite": "the polite honorific present"
+  entries:
+    "gada": "to go"
+    "oda": "to come (to move towards the speaker)"
+    "boda": "to see, to look at, to watch (to perceive with the eyes)"
+    "sada": "to buy, to purchase"
+    "ikda": "to read"
+    "anda": "to sit, to squat"
+    "chatda": "to search, to look for"
+    "ipda": "to wear, to put on (clothes)"
+    "swida": "to rest, to break, to relax, to take a rest"
+    "gidarida": "to wait for, to await"
+    "gongbuhada": "to study"
+    "ilhada": "to work, to do one's job; to labor"
+  notes: "When the subject is older or higher in rank than the speaker, the suffix -시 (si)- (-si-) or -으시 (eusi)- (-eusi-) goes into the stem: 가다 (gada) becomes 가시다 (Wikipedia, 'Korean honorifics', honorific verbs; 'Korean verbs', subject honorific). The suffix is -으시 (eusi)- (-eusi-) after a consonant and -시 (si)- (-si-) after a vowel. Both forms of every verb are copied from its Wiktionary table, where 가요 (gayo) has the honorific partner 가세요 (gaseyo). A few verbs have a separate honorific verb, taught in the next lesson."

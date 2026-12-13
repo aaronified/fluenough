@@ -1,0 +1,23 @@
+schema: 1
+id: "ko-en-grammar-l-drop"
+kind: "layer"
+core: "ko-grammar-l-drop"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The ㄹ (l) that drops before ㄴ, ㅂ and ㅅ"
+description: "6 verbs with a stem ending in ㄹ (l) and the two forms where it drops, copied from the en.wiktionary.org conjugation tables. Sources: en.wikipedia.org Korean verbs. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The ㄹ (l) that drops before ㄴ, ㅂ and ㅅ"
+  slot_name: "form"
+  slots:
+    "honorific": "the polite honorific present"
+    "formal": "the formal polite present"
+  entries:
+    "salda": "to live"
+    "mandeulda": "to make"
+    "alda": "to know, understand"
+    "nolda": "to play, to hang out"
+    "yeolda": "to open"
+    "palda": "to sell"
+  notes: "A stem that ends in ㄹ (l) loses the ㄹ (l) before an ending that begins with ㄴ (n), ㅂ (b) or ㅅ (s): 살다 (salda) becomes 사세요 (saseyo) and 삽니다 (samnida). Wikipedia's page 'Korean verbs' says that a great many verbs change the stem when a suffix is added. Every form is copied from the Wiktionary table of the word."

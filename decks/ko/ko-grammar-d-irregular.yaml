@@ -1,0 +1,50 @@
+# Sources read: the en.wikipedia.org page 'Korean verbs' (sound changes) and the conjugation tables on en.wiktionary.org; readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-d-irregular"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["polite", "past"]
+  entries:
+    - lemma: "듣다"
+      key: "deutda"
+      reading: "deutda"
+      ipa: "tɯtt͈a"
+      forms:
+        "polite": "들어요"
+        "past": "들었어요"
+      readings:
+        "polite": "deureoyo"
+        "past": "deureosseoyo"
+      ipas:
+        "polite": "tɯɾʌjo"
+        "past": "tɯɾʌs͈ʌjo"
+    - lemma: "걷다"
+      key: "geotda"
+      reading: "geotda"
+      ipa: "kʌtt͈a"
+      forms:
+        "polite": "걸어요"
+        "past": "걸었어요"
+      readings:
+        "polite": "georeoyo"
+        "past": "georeosseoyo"
+      ipas:
+        "polite": "kʌɾʌjo"
+        "past": "kʌɾʌs͈ʌjo"
+    - lemma: "묻다"
+      key: "mutda"
+      reading: "mutda"
+      ipa: "mutt͈a"
+      forms:
+        "polite": "물어요"
+        "past": "물었어요"
+      readings:
+        "polite": "mureoyo"
+        "past": "mureosseoyo"
+      ipas:
+        "polite": "muɾʌjo"
+        "past": "muɾʌs͈ʌjo"

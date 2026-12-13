@@ -1,0 +1,102 @@
+# Sources read: the en.wikipedia.org page 'Korean verbs' (sound changes) and the conjugation tables on en.wiktionary.org; readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-reu-irregular"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["polite", "past"]
+  entries:
+    - lemma: "모르다"
+      key: "moreuda"
+      reading: "moreuda"
+      ipa: "moɾɯta"
+      forms:
+        "polite": "몰라요"
+        "past": "몰랐어요"
+      readings:
+        "polite": "mollayo"
+        "past": "mollasseoyo"
+      ipas:
+        "polite": "mollajo"
+        "past": "mollas͈ʌjo"
+    - lemma: "다르다"
+      key: "dareuda"
+      reading: "dareuda"
+      ipa: "taɾɯta"
+      forms:
+        "polite": "달라요"
+        "past": "달랐어요"
+      readings:
+        "polite": "dallayo"
+        "past": "dallasseoyo"
+      ipas:
+        "polite": "tallajo"
+        "past": "tallas͈ʌjo"
+    - lemma: "빠르다"
+      key: "ppareuda"
+      reading: "ppareuda"
+      ipa: "p͈aɾɯta"
+      forms:
+        "polite": "빨라요"
+        "past": "빨랐어요"
+      readings:
+        "polite": "ppallayo"
+        "past": "ppallasseoyo"
+      ipas:
+        "polite": "p͈allajo"
+        "past": "p͈allas͈ʌjo"
+    - lemma: "부르다"
+      key: "bureuda"
+      reading: "bureuda"
+      ipa: "puɾɯta"
+      forms:
+        "polite": "불러요"
+        "past": "불렀어요"
+      readings:
+        "polite": "bulleoyo"
+        "past": "bulleosseoyo"
+      ipas:
+        "polite": "pullʌjo"
+        "past": "pullʌs͈ʌjo"
+    - lemma: "고르다"
+      key: "goreuda"
+      reading: "goreuda"
+      ipa: "koɾɯta"
+      forms:
+        "polite": "골라요"
+        "past": "골랐어요"
+      readings:
+        "polite": "gollayo"
+        "past": "gollasseoyo"
+      ipas:
+        "polite": "kollajo"
+        "past": "kollas͈ʌjo"
+    - lemma: "누르다"
+      key: "nureuda"
+      reading: "nureuda"
+      ipa: "nuɾɯta"
+      forms:
+        "polite": "눌러요"
+        "past": "눌렀어요"
+      readings:
+        "polite": "nulleoyo"
+        "past": "nulleosseoyo"
+      ipas:
+        "polite": "nullʌjo"
+        "past": "nullʌs͈ʌjo"
+    - lemma: "자르다"
+      key: "jareuda"
+      reading: "jareuda"
+      ipa: "tɕaɾɯta"
+      forms:
+        "polite": "잘라요"
+        "past": "잘랐어요"
+      readings:
+        "polite": "jallayo"
+        "past": "jallasseoyo"
+      ipas:
+        "polite": "tɕallajo"
+        "past": "tɕallas͈ʌjo"

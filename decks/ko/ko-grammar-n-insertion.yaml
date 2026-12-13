@@ -1,0 +1,91 @@
+# Sources read: en.wikipedia.org 'Korean phonology' (consonant assimilation, palatalization) and the pronunciation line 'Phonetic hangul' of each en.wiktionary.org entry; readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-n-insertion"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["said"]
+  entries:
+    - lemma: "금융"
+      key: "geumyung"
+      reading: "geumyung"
+      ipa: "kɯmjuŋ"
+      forms:
+        "said": "금늉"
+      readings:
+        "said": "geumnyung"
+      ipas:
+        "said": "kɯmnjuŋ"
+    - lemma: "담요"
+      key: "damyo"
+      reading: "damyo"
+      ipa: "tamjo"
+      forms:
+        "said": "담뇨"
+      readings:
+        "said": "damnyo"
+      ipas:
+        "said": "tamnjo"
+    - lemma: "신입"
+      key: "sinip"
+      reading: "sinip"
+      ipa: "sinip"
+      forms:
+        "said": "신닙"
+      readings:
+        "said": "sinnip"
+      ipas:
+        "said": "sinnip"
+    - lemma: "환율"
+      key: "hwanyul"
+      reading: "hwanyul"
+      ipa: "hwanjul"
+      forms:
+        "said": "환뉼"
+      readings:
+        "said": "hwannyul"
+      ipas:
+        "said": "hwannjul"
+    - lemma: "식용유"
+      key: "sigyongyu"
+      reading: "sigyongyu"
+      ipa: "sikjoŋju"
+      forms:
+        "said": "시굥뉴"
+      readings:
+        "said": "sigyongnyu"
+      ipas:
+        "said": "sikjoŋnju"
+    - lemma: "한여름"
+      key: "hanyeoreum"
+      reading: "hanyeoreum"
+      ipa: "hanjʌɾɯm"
+      forms:
+        "said": "한녀름"
+      readings:
+        "said": "hannyeoreum"
+      ipas:
+        "said": "hannjʌɾɯm"
+    - lemma: "배낭여행"
+      key: "baenangyeohaeng"
+      reading: "baenangyeohaeng"
+      ipa: "penaŋjʌheŋ"
+      forms:
+        "said": "배낭녀행"
+      readings:
+        "said": "baenangnyeohaeng"
+      ipas:
+        "said": "penaŋnjʌheŋ"
+    - lemma: "신혼여행"
+      key: "sinhonyeohaeng"
+      reading: "sinhonyeohaeng"
+      ipa: "sinhonjʌheŋ"
+      forms:
+        "said": "신혼녀행"
+      readings:
+        "said": "sinhonnyeohaeng"
+      ipas:
+        "said": "sinhonnjʌheŋ"

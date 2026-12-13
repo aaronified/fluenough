@@ -1,0 +1,61 @@
+# Sources read: the en.wikipedia.org page 'Korean honorifics' (honorific verbs); readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-honorific-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["form"]
+  entries:
+    - lemma: "있다"
+      key: "itda"
+      reading: "itda"
+      ipa: "itt͈a"
+      forms:
+        "form": "계시다"
+      readings:
+        "form": "gyesida"
+      ipas:
+        "form": "kjesita"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "form": "드시다"
+      readings:
+        "form": "deusida"
+      ipas:
+        "form": "tɯsita"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "form": "드시다"
+      readings:
+        "form": "deusida"
+      ipas:
+        "form": "tɯsita"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "form": "주무시다"
+      readings:
+        "form": "jumusida"
+      ipas:
+        "form": "tɕumusita"
+    - lemma: "배고프다"
+      key: "baegopeuda"
+      reading: "baegopeuda"
+      ipa: "pekopʰɯta"
+      forms:
+        "form": "시장하시다"
+      readings:
+        "form": "sijanghasida"
+      ipas:
+        "form": "sitɕaŋhasita"

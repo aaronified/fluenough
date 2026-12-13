@@ -1,0 +1,18 @@
+schema: 1
+id: "ko-en-grammar-humble-pronouns"
+kind: "layer"
+core: "ko-grammar-humble-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Humble pronouns: 저 (jeo) and 저희 (jeohui)"
+description: "2 word pairs, each taken from the sources: the en.wikipedia.org page 'Korean honorifics' (honorific pronouns and nouns). Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Humble pronouns: 저 (jeo) and 저희 (jeohui)"
+  slot_name: "form"
+  slots:
+    "form": "the humble first person pronoun"
+  entries:
+    "na": "I"
+    "uri": "we"
+  notes: "Korean has humble first person pronouns: 저 (jeo) replaces 나 (na), 'I', and 저희 (jeohui) replaces 우리 (uri), 'we' (Wikipedia, 'Korean honorifics', honorific pronouns and nouns)."
