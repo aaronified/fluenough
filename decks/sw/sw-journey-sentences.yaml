@@ -1,0 +1,49 @@
+schema: 1
+id: "sw-journey-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3174263, #10809269, #10833237, #10880695; English sentence ids #3174262, #35798, #687800, #5850054"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7159"
+    target: "Ninaenda katika safari."
+    ipa: "ninaˈenda kaˈtika saˈfaɾi"
+    phonetic: "[ninaˈenda kaˈtika saˈfaɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ninaenda", ref: "sw-1652" }
+      - { word: "katika", ref: "sw-1765" }
+      - { word: "safari", ref: "sw-5448" }
+  - id: "sw-7160"
+    target: "Panya alikimbia kuvuka barabara."
+    ipa: "ˈpaɲa alikiˈmbia kuˈvuka baɾaˈbaɾa"
+    phonetic: "[ˈpaɲa alikiˈmbia kuˈvuka ɓaɾaˈɓaɾa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Panya", ref: "sw-3009" }
+      - { word: "alikimbia", ref: "sw-1677" }
+      - { word: "kuvuka", ref: "sw-5454" }
+      - { word: "barabara", ref: "sw-2499" }
+  - id: "sw-7161"
+    target: "Utaangalia tairi?"
+    ipa: "utaaŋɡaˈlia taˈiɾi"
+    phonetic: "[utaaŋɡaˈlia taˈiɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Utaangalia", ref: "sw-1683" }
+      - { word: "tairi", ref: "sw-5472" }
+  - id: "sw-7162"
+    target: "Bado sijapata tiketi."
+    ipa: "ˈbado sidʒaˈpata tiˈketi"
+    phonetic: "[ˈɓaɗo siʄaˈpata tiˈketi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Bado", ref: "sw-1723" }
+      - { word: "sijapata", ref: "sw-1659" }
+      - { word: "tiketi", ref: "sw-5449" }

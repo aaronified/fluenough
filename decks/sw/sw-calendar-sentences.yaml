@@ -1,0 +1,23 @@
+schema: 1
+id: "sw-calendar-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10813665; English sentence ids #62099"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7112"
+    target: "Inachukua muda gani kutoka hapa hadi stesheni?"
+    ipa: "inatʃuˈkua ˈmuda ˈɡani kuˈtoka ˈhapa ˈhadi steˈʃeni"
+    phonetic: "[inatʃuˈkua ˈmuɗa ˈɠani kuˈtoka ˈhapa ˈhaɗi steˈʃeni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Inachukua", ref: "sw-1671" }
+      - { word: "muda", ref: "sw-5049" }
+      - { word: "gani", ref: "sw-1300" }
+      - { word: "kutoka", ref: "sw-1587" }
+      - { word: "hapa", ref: "sw-0009" }
+      - { word: "hadi", ref: "sw-1766" }
+      - { word: "stesheni", ref: "sw-2738" }

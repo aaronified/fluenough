@@ -1,0 +1,31 @@
+schema: 1
+id: "sw-body-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10845380, #10894011; English sentence ids #1959374, #7385010"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7093"
+    target: "Unapata wapi kukata nywele?"
+    ipa: "unaˈpata ˈwapi kuˈkata ˈɲwele"
+    phonetic: "[unaˈpata ˈwapi kuˈkata ˈɲʷele]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Unapata", ref: "sw-1659" }
+      - { word: "wapi", ref: "sw-1301" }
+      - { word: "kukata", ref: "sw-2101" }
+      - { word: "nywele", ref: "sw-2648" }
+  - id: "sw-7094"
+    target: "Alisahau kuosha mikono yake."
+    ipa: "alisaˈhau kuˈoʃa miˈkono ˈjake"
+    phonetic: "[alisaˈhau kuˈoʃa miˈkono ˈjake]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Alisahau", ref: "sw-2083" }
+      - { word: "kuosha", ref: "sw-2088" }
+      - { word: "mikono", ref: "sw-2641" }
+      - { word: "yake", ref: "sw-1398" }

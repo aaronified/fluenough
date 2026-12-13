@@ -1,0 +1,69 @@
+schema: 1
+id: "sw-opinions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10858955, #10866155, #10869061, #10884885, #10893655, #10894210; English sentence ids #3370721, #3821998, #4011658, #6275302, #7227611, #7395728"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7183"
+    target: "Tunamheshimu."
+    ipa: "tunamheˈʃimu"
+    phonetic: "[tunamheˈʃimu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Tunamheshimu", ref: "sw-6169" }
+  - id: "sw-7184"
+    target: "Sidhani."
+    ipa: "siˈðani"
+    phonetic: "[siˈðani]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sidhani", ref: "sw-6175" }
+  - id: "sw-7185"
+    target: "Hudhani nilifanya hivyo."
+    ipa: "huˈðani niliˈfaɲa ˈhivjo"
+    phonetic: "[huˈðani niliˈfaɲa ˈhivjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Hudhani", ref: "sw-6175" }
+      - { word: "nilifanya", ref: "sw-1658" }
+      - { word: "hivyo", ref: "sw-1747" }
+  - id: "sw-7186"
+    target: "Unadhani ataacha lini?"
+    ipa: "unaˈðani ataˈatʃa ˈlini"
+    phonetic: "[unaˈðani ataˈatʃa ˈlini]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Unadhani", ref: "sw-6175" }
+      - { word: "ataacha", ref: "sw-5366" }
+      - { word: "lini", ref: "sw-1302" }
+  - id: "sw-7187"
+    target: "Sidhani kama utanihitaji nikusaidie tena."
+    ipa: "siˈðani ˈkama utanihiˈtadʒi nikusaiˈdie ˈtena"
+    phonetic: "[siˈðani ˈkama utanihiˈtaʄi nikusaiˈɗie ˈtena]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sidhani", ref: "sw-6175" }
+      - { word: "kama", ref: "sw-1757" }
+      - { word: "utanihitaji", ref: "sw-5386" }
+      - { word: "nikusaidie", ref: "sw-2077" }
+      - { word: "tena", ref: "sw-1722" }
+  - id: "sw-7188"
+    target: "Alisema kuwa angeshinda bila shaka."
+    ipa: "aliˈsema ˈkuwa aŋɡeˈʃinda ˈbila ˈʃaka"
+    phonetic: "[aliˈsema ˈkuwa aŋɡeˈʃinda ˈɓila ˈʃaka]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Alisema", ref: "sw-1655" }
+      - { word: "kuwa", ref: "sw-1685" }
+      - { word: "angeshinda", ref: "sw-2103" }
+      - { word: "bila", ref: "sw-1764" }
+      - { word: "shaka", ref: "sw-6173" }

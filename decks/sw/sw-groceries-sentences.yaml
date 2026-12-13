@@ -1,0 +1,89 @@
+schema: 1
+id: "sw-groceries-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3085979, #3172974, #3385252, #3385253, #3385264, #3884842, #10852855, #10856022; English sentence ids #3085977, #3141156, #3385235, #3385236, #3385247, #3881827, #2652577, #3123328"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7084"
+    target: "Je, unataka mayai?"
+    ipa: "dʒe unaˈtaka maˈjai"
+    phonetic: "[ʄe unaˈtaka maˈjai]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "unataka", ref: "sw-1664" }
+      - { word: "mayai", ref: "sw-2359" }
+  - id: "sw-7085"
+    target: "Ninataka kunywa chai."
+    ipa: "ninaˈtaka ˈkuɲwa ˈtʃai"
+    phonetic: "[ninaˈtaka ˈkuɲʷa ˈtʃai]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ninataka", ref: "sw-1664" }
+      - { word: "kunywa", ref: "sw-1651" }
+      - { word: "chai", ref: "sw-2360" }
+  - id: "sw-7086"
+    target: "Rafiki yangu anataka sukari."
+    ipa: "ɾaˈfiki ˈjaŋɡu anaˈtaka suˈkaɾi"
+    phonetic: "[ɾaˈfiki ˈjaŋɡu anaˈtaka suˈkaɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Rafiki", ref: "sw-1381" }
+      - { word: "yangu", ref: "sw-1396" }
+      - { word: "anataka", ref: "sw-1664" }
+      - { word: "sukari", ref: "sw-2350" }
+  - id: "sw-7087"
+    target: "Rafiki yangu anataka maziwa."
+    ipa: "ɾaˈfiki ˈjaŋɡu anaˈtaka maˈziwa"
+    phonetic: "[ɾaˈfiki ˈjaŋɡu anaˈtaka maˈziwa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Rafiki", ref: "sw-1381" }
+      - { word: "yangu", ref: "sw-1396" }
+      - { word: "anataka", ref: "sw-1664" }
+      - { word: "maziwa", ref: "sw-2358" }
+  - id: "sw-7088"
+    target: "Rafiki yangu hapendi sukari."
+    ipa: "ɾaˈfiki ˈjaŋɡu haˈpendi suˈkaɾi"
+    phonetic: "[ɾaˈfiki ˈjaŋɡu haˈpendi suˈkaɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Rafiki", ref: "sw-1381" }
+      - { word: "yangu", ref: "sw-1396" }
+      - { word: "hapendi", ref: "sw-1663" }
+      - { word: "sukari", ref: "sw-2350" }
+  - id: "sw-7089"
+    target: "Ninataka mkate."
+    ipa: "ninaˈtaka mˈkate"
+    phonetic: "[ninaˈtaka m̩ˈkate]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ninataka", ref: "sw-1664" }
+      - { word: "mkate", ref: "sw-2357" }
+  - id: "sw-7090"
+    target: "Nilikunywa kahawa."
+    ipa: "niliˈkuɲwa kaˈhawa"
+    phonetic: "[niliˈkuɲʷa kaˈhawa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nilikunywa", ref: "sw-1651" }
+      - { word: "kahawa", ref: "sw-2361" }
+  - id: "sw-7091"
+    target: "Ungependa kahawa?"
+    ipa: "uŋɡeˈpenda kaˈhawa"
+    phonetic: "[uŋɡeˈpenda kaˈhawa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ungependa", ref: "sw-1663" }
+      - { word: "kahawa", ref: "sw-2361" }

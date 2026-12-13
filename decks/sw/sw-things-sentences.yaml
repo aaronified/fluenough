@@ -1,0 +1,63 @@
+schema: 1
+id: "sw-things-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3172881, #10858167, #10869521, #10884757, #10889596; English sentence ids #3125511, #3150482, #4308703, #6256442, #6846096"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7098"
+    target: "Wanasoma kitabu."
+    ipa: "wanaˈsoma kiˈtabu"
+    phonetic: "[wanaˈsoma kiˈtaɓu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Wanasoma", ref: "sw-1656" }
+      - { word: "kitabu", ref: "sw-2771" }
+  - id: "sw-7099"
+    target: "Ulinunua wapi vitu hivi vyote?"
+    ipa: "ulinuˈnua ˈwapi ˈvitu ˈhivi ˈvjote"
+    phonetic: "[ulinuˈnua ˈwapi ˈvitu ˈhivi ˈvjote]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ulinunua", ref: "sw-1667" }
+      - { word: "wapi", ref: "sw-1301" }
+      - { word: "vitu", ref: "sw-2770" }
+      - { word: "hivi", ref: "sw-1393" }
+      - { word: "vyote", ref: "sw-1806" }
+  - id: "sw-7100"
+    target: "Anapenda kusoma vitabu."
+    ipa: "anaˈpenda kuˈsoma viˈtabu"
+    phonetic: "[anaˈpenda kuˈsoma viˈtaɓu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Anapenda", ref: "sw-1663" }
+      - { word: "kusoma", ref: "sw-1656" }
+      - { word: "vitabu", ref: "sw-2771" }
+  - id: "sw-7101"
+    target: "Hiki kitabu ningependa kusoma."
+    ipa: "ˈhiki kiˈtabu niŋɡeˈpenda kuˈsoma"
+    phonetic: "[ˈhiki kiˈtaɓu niŋɡeˈpenda kuˈsoma]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Hiki", ref: "sw-1392" }
+      - { word: "kitabu", ref: "sw-2771" }
+      - { word: "ningependa", ref: "sw-1663" }
+      - { word: "kusoma", ref: "sw-1656" }
+  - id: "sw-7102"
+    target: "Kama kawaida, anasoma gazeti akila."
+    ipa: "ˈkama kawaˈida anaˈsoma ɡaˈzeti aˈkila"
+    phonetic: "[ˈkama kawaˈiɗa anaˈsoma ɠaˈzeti aˈkila]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Kama", ref: "sw-1757" }
+      - { word: "kawaida", ref: "sw-1768" }
+      - { word: "anasoma", ref: "sw-1656" }
+      - { word: "gazeti", ref: "sw-2776" }
+      - { word: "akila", ref: "sw-1650" }

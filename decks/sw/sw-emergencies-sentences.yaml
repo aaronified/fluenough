@@ -1,0 +1,41 @@
+schema: 1
+id: "sw-emergencies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10815707, #10833723, #10894216; English sentence ids #238213, #802204, #7395927"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7209"
+    target: "Polisi walivunja mapigano."
+    ipa: "poˈlisi waliˈvundʒa mapiˈɡano"
+    phonetic: "[poˈlisi waliˈvundʒa mapiˈɠano]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Polisi", ref: "sw-5211" }
+      - { word: "walivunja", ref: "sw-5182" }
+      - { word: "mapigano", ref: "sw-6722" }
+  - id: "sw-7210"
+    target: "Waliiba farasi na ng'ombe."
+    ipa: "waliˈiba faˈɾasi na ˈŋombe"
+    phonetic: "[waliˈiɓa faˈɾasi na ˈŋombe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Waliiba", ref: "sw-6705" }
+      - { word: "farasi", ref: "sw-2989" }
+      - { word: "na", ref: "sw-0010" }
+      - { word: "ng'ombe", ref: "sw-2981" }
+  - id: "sw-7211"
+    target: "Alisema kuwa hakuhisi salama."
+    ipa: "aliˈsema ˈkuwa hakuˈhisi saˈlama"
+    phonetic: "[aliˈsema ˈkuwa hakuˈhisi saˈlama]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Alisema", ref: "sw-1655" }
+      - { word: "kuwa", ref: "sw-1685" }
+      - { word: "hakuhisi", ref: "sw-5379" }
+      - { word: "salama", ref: "sw-6709" }

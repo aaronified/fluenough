@@ -1,0 +1,18 @@
+schema: 1
+id: "sw-market-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #9501379; English sentence ids #24426"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7092"
+    target: "Bei gani?"
+    ipa: "ˈbei ˈɡani"
+    phonetic: "[ˈɓei ˈɠani]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Bei", ref: "sw-2421" }
+      - { word: "gani", ref: "sw-1300" }

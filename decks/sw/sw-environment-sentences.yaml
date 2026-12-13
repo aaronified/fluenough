@@ -1,0 +1,48 @@
+schema: 1
+id: "sw-environment-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10833492, #10845726, #10886781, #10896640; English sentence ids #749515, #2036395, #6440093, #7813089"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7195"
+    target: "Tafadhali, usipige kelele."
+    ipa: "tafaˈðali usiˈpiɡe keˈlele"
+    phonetic: "[tafaˈðali usiˈpiɠe keˈlele]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Tafadhali", ref: "sw-5205" }
+      - { word: "usipige", ref: "sw-2100" }
+      - { word: "kelele", ref: "sw-6385" }
+  - id: "sw-7196"
+    target: "Tuhifadhi mazingira!"
+    ipa: "tuhiˈfaði maziˈŋɡiɾa"
+    phonetic: "[tuhiˈfaði maziˈŋɡiɾa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Tuhifadhi", ref: "sw-5295" }
+      - { word: "mazingira", ref: "sw-6372" }
+  - id: "sw-7197"
+    target: "Ilichafua roho."
+    ipa: "ilitʃaˈfua ˈɾoho"
+    phonetic: "[ilitʃaˈfua ˈɾoho]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ilichafua", ref: "sw-6376" }
+      - { word: "roho", ref: "sw-6075" }
+  - id: "sw-7198"
+    target: "Ulisikia kelele nyuma yako."
+    ipa: "ulisiˈkia keˈlele ˈɲuma ˈjako"
+    phonetic: "[ulisiˈkia keˈlele ˈɲuma ˈjako]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ulisikia", ref: "sw-1682" }
+      - { word: "kelele", ref: "sw-6385" }
+      - { word: "nyuma", ref: "sw-2493" }
+      - { word: "yako", ref: "sw-1397" }

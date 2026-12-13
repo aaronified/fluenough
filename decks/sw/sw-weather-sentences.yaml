@@ -1,0 +1,29 @@
+schema: 1
+id: "sw-weather-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10811149, #10896118; English sentence ids #41969, #7663869"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7110"
+    target: "Zitakusaidia kupata joto."
+    ipa: "zitakusaiˈdia kuˈpata ˈdʒoto"
+    phonetic: "[zitakusaiˈɗia kuˈpata ˈʄoto]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Zitakusaidia", ref: "sw-2077" }
+      - { word: "kupata", ref: "sw-1659" }
+      - { word: "joto", ref: "sw-5009" }
+  - id: "sw-7111"
+    target: "Tunasubiri giza liingie."
+    ipa: "tunasuˈbiɾi ˈɡiza liiˈŋɡie"
+    phonetic: "[tunasuˈɓiɾi ˈɠiza liiˈŋɡie]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Tunasubiri", ref: "sw-2076" }
+      - { word: "giza", ref: "sw-5027" }
+      - { word: "liingie", ref: "sw-1684" }

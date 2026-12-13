@@ -1,0 +1,43 @@
+schema: 1
+id: "sw-services-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #9501396, #10858185, #10891902; English sentence ids #9501393, #3152024, #7046379"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7189"
+    target: "Gari limeharibika."
+    ipa: "ˈɡaɾi limehaɾiˈbika"
+    phonetic: "[ˈɠaɾi limehaɾiˈɓika]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Gari", ref: "sw-2560" }
+      - { word: "limeharibika", ref: "sw-6207" }
+  - id: "sw-7190"
+    target: "Nyumba nyingi ziliharibika zaidi katika mafuriko."
+    ipa: "ˈɲumba ˈɲiŋɡi zilihaɾiˈbika zaˈidi kaˈtika mafuˈɾiko"
+    phonetic: "[ˈɲumba ˈɲiŋɡi zilihaɾiˈɓika zaˈiɗi kaˈtika mafuˈɾiko]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nyumba", ref: "sw-2840" }
+      - { word: "nyingi", ref: "sw-1808" }
+      - { word: "ziliharibika", ref: "sw-6207" }
+      - { word: "zaidi", ref: "sw-1794" }
+      - { word: "katika", ref: "sw-1765" }
+      - { word: "mafuriko", ref: "sw-5014" }
+  - id: "sw-7191"
+    target: "Safari hii itagharimu pesa ngapi?"
+    ipa: "saˈfaɾi ˈhii itaɣaˈɾimu ˈpesa ˈŋɡapi"
+    phonetic: "[saˈfaɾi ˈhii itaɣaˈɾimu ˈpesa ˈŋɡapi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Safari", ref: "sw-5448" }
+      - { word: "hii", ref: "sw-1386" }
+      - { word: "itagharimu", ref: "sw-6230" }
+      - { word: "pesa", ref: "sw-2420" }
+      - { word: "ngapi", ref: "sw-1304" }

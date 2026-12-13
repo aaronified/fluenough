@@ -1,0 +1,31 @@
+schema: 1
+id: "sw-relationships-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #1121736, #10889499; English sentence ids #1121735, #6806160"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7207"
+    target: "Mnajuana kutoka wapi?"
+    ipa: "mnadʒuˈana kuˈtoka ˈwapi"
+    phonetic: "[m̩naʄuˈana kuˈtoka ˈwapi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Mnajuana", ref: "sw-6683" }
+      - { word: "kutoka", ref: "sw-1587" }
+      - { word: "wapi", ref: "sw-1301" }
+  - id: "sw-7208"
+    target: "Kazi zaidi na mazungumzo kidogo!"
+    ipa: "ˈkazi zaˈidi na mazuˈŋɡumzo kiˈdoɡo"
+    phonetic: "[ˈkazi zaˈiɗi na mazuˈŋɡumzo kiˈɗoɠo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Kazi", ref: "sw-2140" }
+      - { word: "zaidi", ref: "sw-1794" }
+      - { word: "na", ref: "sw-0010" }
+      - { word: "mazungumzo", ref: "sw-6678" }
+      - { word: "kidogo", ref: "sw-1791" }

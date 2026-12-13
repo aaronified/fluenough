@@ -1,0 +1,38 @@
+schema: 1
+id: "sw-home-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10804777, #10837964, #13348458; English sentence ids #24224, #1195649, #6362528"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7103"
+    target: "Tunaenda nyumbani."
+    ipa: "tunaˈenda ɲuˈmbani"
+    phonetic: "[tunaˈenda ɲuˈmbani]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Tunaenda", ref: "sw-1652" }
+      - { word: "nyumbani", ref: "sw-2840" }
+  - id: "sw-7104"
+    target: "Aliweka kitabu mezani."
+    ipa: "aliˈweka kiˈtabu meˈzani"
+    phonetic: "[aliˈweka kiˈtaɓu meˈzani]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Aliweka", ref: "sw-1673" }
+      - { word: "kitabu", ref: "sw-2771" }
+      - { word: "mezani", ref: "sw-2849" }
+  - id: "sw-7105"
+    target: "Niliona nyumba nzuri."
+    ipa: "niliˈona ˈɲumba ˈnzuɾi"
+    phonetic: "[niliˈona ˈɲumba ˈnzuɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Niliona", ref: "sw-1654" }
+      - { word: "nyumba", ref: "sw-2840" }
+      - { word: "nzuri", ref: "sw-0006" }

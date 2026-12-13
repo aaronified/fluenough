@@ -1,0 +1,57 @@
+schema: 1
+id: "sw-food-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3085976, #3085981, #3085996, #3086003, #10804764; English sentence ids #3085975, #5152828, #3085995, #5152828, #23932"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7079"
+    target: "Je, unataka chakula?"
+    ipa: "dʒe unaˈtaka tʃaˈkula"
+    phonetic: "[ʄe unaˈtaka tʃaˈkula]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "unataka", ref: "sw-1664" }
+      - { word: "chakula", ref: "sw-2280" }
+  - id: "sw-7080"
+    target: "Je, unataka matunda?"
+    ipa: "dʒe unaˈtaka maˈtunda"
+    phonetic: "[ʄe unaˈtaka maˈtunda]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "unataka", ref: "sw-1664" }
+      - { word: "matunda", ref: "sw-2314" }
+  - id: "sw-7081"
+    target: "Je, unataka uji?"
+    ipa: "dʒe unaˈtaka ˈudʒi"
+    phonetic: "[ʄe unaˈtaka ˈuʄi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "unataka", ref: "sw-1664" }
+      - { word: "uji", ref: "sw-2317" }
+  - id: "sw-7082"
+    target: "Unataka matunda?"
+    ipa: "unaˈtaka maˈtunda"
+    phonetic: "[unaˈtaka maˈtunda]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Unataka", ref: "sw-1664" }
+      - { word: "matunda", ref: "sw-2314" }
+  - id: "sw-7083"
+    target: "Ungependa matunda?"
+    ipa: "uŋɡeˈpenda maˈtunda"
+    phonetic: "[uŋɡeˈpenda maˈtunda]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ungependa", ref: "sw-1663" }
+      - { word: "matunda", ref: "sw-2314" }

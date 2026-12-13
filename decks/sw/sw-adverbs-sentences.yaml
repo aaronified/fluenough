@@ -1,0 +1,50 @@
+schema: 1
+id: "sw-adverbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10874998, #10889098, #10894295, #13838784; English sentence ids #5137171, #6663642, #7399542, #13838769"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7037"
+    target: "Na je, ungefanya hivyo?"
+    ipa: "na dʒe uŋɡeˈfaɲa ˈhivjo"
+    phonetic: "[na ʄe uŋɡeˈfaɲa ˈhivjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Na", ref: "sw-0010" }
+      - { word: "je", ref: "sw-1305" }
+      - { word: "ungefanya", ref: "sw-1658" }
+      - { word: "hivyo", ref: "sw-1747" }
+  - id: "sw-7038"
+    target: "Sitafanya hivyo."
+    ipa: "sitaˈfaɲa ˈhivjo"
+    phonetic: "[sitaˈfaɲa ˈhivjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sitafanya", ref: "sw-1658" }
+      - { word: "hivyo", ref: "sw-1747" }
+  - id: "sw-7039"
+    target: "Alisema hatafanya hivyo."
+    ipa: "aliˈsema hataˈfaɲa ˈhivjo"
+    phonetic: "[aliˈsema hataˈfaɲa ˈhivjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Alisema", ref: "sw-1655" }
+      - { word: "hatafanya", ref: "sw-1658" }
+      - { word: "hivyo", ref: "sw-1747" }
+  - id: "sw-7040"
+    target: "Unaishi katika nchi gani?"
+    ipa: "unaˈiʃi kaˈtika ˈntʃi ˈɡani"
+    phonetic: "[unaˈiʃi kaˈtika ˈn̩tʃi ˈɠani]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Unaishi", ref: "sw-1584" }
+      - { word: "katika", ref: "sw-1765" }
+      - { word: "nchi", ref: "sw-1582" }
+      - { word: "gani", ref: "sw-1300" }

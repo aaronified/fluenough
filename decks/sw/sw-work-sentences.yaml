@@ -1,0 +1,72 @@
+schema: 1
+id: "sw-work-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10848690, #10866874, #10884749, #10891866, #10896636, #13469906; English sentence ids #2314846, #3916935, #6255434, #7037111, #7813055, #755336"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7073"
+    target: "Nilifanya kazi yangu."
+    ipa: "niliˈfaɲa ˈkazi ˈjaŋɡu"
+    phonetic: "[niliˈfaɲa ˈkazi ˈjaŋɡu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nilifanya", ref: "sw-1658" }
+      - { word: "kazi", ref: "sw-2140" }
+      - { word: "yangu", ref: "sw-1396" }
+  - id: "sw-7074"
+    target: "Siwafanyi kazi."
+    ipa: "siwaˈfaɲi ˈkazi"
+    phonetic: "[siwaˈfaɲi ˈkazi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Siwafanyi", ref: "sw-1658" }
+      - { word: "kazi", ref: "sw-2140" }
+  - id: "sw-7075"
+    target: "Sitaki kufanya kazi kama mhudumu."
+    ipa: "siˈtaki kuˈfaɲa ˈkazi ˈkama mhuˈdumu"
+    phonetic: "[siˈtaki kuˈfaɲa ˈkazi ˈkama m̩huˈɗumu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sitaki", ref: "sw-1664" }
+      - { word: "kufanya", ref: "sw-1658" }
+      - { word: "kazi", ref: "sw-2140" }
+      - { word: "kama", ref: "sw-1757" }
+      - { word: "mhudumu", ref: "sw-2159" }
+  - id: "sw-7076"
+    target: "Sipendi mwalimu huyu."
+    ipa: "siˈpendi mwaˈlimu ˈhuju"
+    phonetic: "[siˈpendi mʷaˈlimu ˈhuju]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sipendi", ref: "sw-1663" }
+      - { word: "mwalimu", ref: "sw-2148" }
+      - { word: "huyu", ref: "sw-1384" }
+  - id: "sw-7077"
+    target: "mimi bado sijafanya kazi hii."
+    ipa: "ˈmimi ˈbado sidʒaˈfaɲa ˈkazi ˈhii"
+    phonetic: "[ˈmimi ˈɓaɗo siʄaˈfaɲa ˈkazi ˈhii]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "mimi", ref: "sw-0003" }
+      - { word: "bado", ref: "sw-1723" }
+      - { word: "sijafanya", ref: "sw-1658" }
+      - { word: "kazi", ref: "sw-2140" }
+      - { word: "hii", ref: "sw-1386" }
+  - id: "sw-7078"
+    target: "Unafanya kazi gani?"
+    ipa: "unaˈfaɲa ˈkazi ˈɡani"
+    phonetic: "[unaˈfaɲa ˈkazi ˈɠani]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Unafanya", ref: "sw-1658" }
+      - { word: "kazi", ref: "sw-2140" }
+      - { word: "gani", ref: "sw-1300" }

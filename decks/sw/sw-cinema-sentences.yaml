@@ -1,0 +1,30 @@
+schema: 1
+id: "sw-cinema-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3653936, #13443982; English sentence ids #1064334, #13443976"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7199"
+    target: "Je, unajua wimbo huu?"
+    ipa: "dʒe unaˈdʒua ˈwimbo ˈhuu"
+    phonetic: "[ʄe unaˈʄua ˈwimbo ˈhuu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "unajua", ref: "sw-1665" }
+      - { word: "wimbo", ref: "sw-6488" }
+      - { word: "huu", ref: "sw-1387" }
+  - id: "sw-7200"
+    target: "Nilisoma hadithi jana."
+    ipa: "niliˈsoma haˈdiθi ˈdʒana"
+    phonetic: "[niliˈsoma haˈɗiθi ˈʄana]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nilisoma", ref: "sw-1656" }
+      - { word: "hadithi", ref: "sw-6484" }
+      - { word: "jana", ref: "sw-1932" }
