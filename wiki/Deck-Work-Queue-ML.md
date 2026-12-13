@@ -52,3 +52,28 @@ Measured on `origin/decks-live` after #1734: all 46 path units to the A1 mark ar
 | Review queue | rows await a Malayalam speaker (sandhi forms, noun-table exceptions `ml-0467`, `ml-1006`, the glosses written from standard meaning, `ml-3048` direction suffix) |
 | Narrow IPA rules | open for a phonetician: voicing of single medial stops, ɐ for every short a, no rule for final ് and ന്റ (needs an engine change); see `ml-phonetics.yaml` |
 | After A1 | not started, by the owner's order: A2 and B1, genre decks (culture, proverbs, situations, topics, facts, recommendations, readings), professional. Rerun `derive_phonetic.py ml --bracket-unchanged --write` after any later Malayalam card is added |
+
+## 4. To B1, thin and sourced (2026-12-13)
+
+Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all to the best of your ability (and without any made up content, as everything shall be from wiktionary)" (2026-12-12). Method: words and meanings only from the Malayalam entries of English Wiktionary (kaikki dump of 2026-12-13); a word is ranked by its count in Malayalam Wikipedia (tools/wikipedia_frequency.py counts, dump of 2026-12), sent to the theme whose keywords match a whole word of its Wiktionary gloss, and the list of each theme was read and cut by hand (wrong sense, proper names, rare, vulgar, inflected forms, duplicates). Reading and broad IPA from `tools/transcribe.py ml`, `phonetic` from `derive_phonetic.py`. Notes only where Wiktionary gives one (past tense, plural, etymology with transliteration). No examples or sentences (no composed text). Each unit's `words:` is the number of sourced words (the path's planned sizes are below). Ids `ml-4000` up; grammar ids `ml-0774..0999` unused.
+
+| PR | What | State |
+|---|---|---|
+| #2061 | 19 word units, units 47 to 79 (566 cards) | merged |
+| #2062 | 23 word units, units 80 to 116 (569 cards) | CI green, one review fixed |
+| #2063 | 10 grammar units (negative, sandhi, past, verb-classes, ordinals, past-more, irregular, imperatives, causative, honorifics) from English Wikipedia "Malayalam grammar" and Wiktionary | CI green, one review fixed |
+
+### Words under plan (planned size, written)
+
+weather 45/30, festivals 40/33, shopping 55/31, illness 50/28, cooking 50/30, school 55/42, hobbies 55/47, chores 45/7, appearance 55/40, phone 45/13, journey 60/32, nature 55/49, workplace 50/26, eating-out 9/1, daily-life 8/6 (A2); geography 50/27, health 60/38, feelings 60/54, news 60/26, opinions 55/23, travel 60/10, services 50/13, government 45/31, technology 55/16, careers 55/15, environment 55/16, agriculture 55/19, cinema 60/9, arts 50/8, history 50/21, weddings 50/14, sports 45/11, relationships 50/38, housing 45/33, emergencies 40/16, law 40/13, abstract-words 60/48. Why: Wiktionary has few Malayalam entries for these themes with an everyday gloss and a Wikipedia count; words with only a rare, literary or proper-name sense were left out.
+
+### Grammar units left planned, and why
+
+| Units | Reason |
+|---|---|
+| comparison, conditional, concessive, can-must, purpose, reported-speech | the sources give only romanised suffixes, no Malayalam-script forms; Wiktionary has no entries for the spelled forms |
+| passive | one romanised form, no Wiktionary entry |
+| relative-participle | the article covers only the adjectival -a |
+| verbal-participle, compound-verbs, pitfalls, conjunct-verbs, when, registers, before-after, while, indefinites, emphasis, compounds | no sourced Malayalam material found (compounds: four samasam names, no examples) |
+
+The noun-forms table lists every new noun in `applies_to.except` (Wiktionary has a declension table for about 430 nouns only, so rows would have to be written by hand).
