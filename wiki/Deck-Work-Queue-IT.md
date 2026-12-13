@@ -73,3 +73,13 @@ Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all t
 | #2084 | 3 proverb decks, 86 cards, from Wiktionary's Italian proverb entries | CI green, one review fixed |
 
 Left out and why: Machiavelli's Prince (Marriott; no translator death or publication year shown in the Gutenberg file, six cards removed); Pinocchio (the Gutenberg English names no translator); Leopardi (Townsend 1887, no death year found); Petrarch (not reached); 29 cards pairing an it.wikipedia with an en.wikipedia sentence from a different article (not translations of each other, removed). Culture shelf total with #2079: 33 culture cards plus 86 proverbs; the app measure's 72 is not reached by culture alone.
+
+### Round 3 (2026-12-13)
+
+| PR (decks-live) | What | State |
+|---|---|---|
+| #2084 | proverbs, 86 cards | CI green, one review fixed |
+| #2085 | word top-up: 629 cards in 35 units (sports, illness, weather, feelings reach plan; travel 27/62, relationships 25/51, weddings 26/51, environment 32/56, arts 28/51, health 43/62 remain short: the remaining Wiktionary pool is small and most everyday words are A1 cards) | CI green, one review fixed |
+| #2086 | 35 more Dante passages (Longfellow 1867), ids it-8200 to 8234 | CI green, one review fixed (18 base-gloss defects) |
+
+Petrarch and Leopardi: still not built; no reachable source names a translator, publication year and public-domain basis (Gutendex is blocked by the proxy). Conditional-clauses and reported-speech grammar: still no source.
