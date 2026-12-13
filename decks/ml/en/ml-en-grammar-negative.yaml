@@ -1,0 +1,20 @@
+schema: 1
+id: "ml-en-grammar-negative"
+kind: "layer"
+core: "ml-grammar-negative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam negation"
+description: "How to say no: the same sentence with -ഇല്ല (-illa) or -അല്ല (-alla), from the English Wikipedia article's examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Negating a sentence"
+  slot_name: "form"
+  slots:
+    "negative": "the negative"
+  entries:
+    "happy-is": "he is happy"
+    "happy-was": "he was happy"
+    "has-book": "she has a book"
+    "going": "is going"
+  notes: "Every tense is negated with -ഇല്ല (-illa), except that the present of the equative \"is\" takes -അല്ല (-alla), so അവൻ സന്തുഷ്ടനാണ് (avaṉ santuṣṭanāṇ) becomes അവൻ സന്തുഷ്ടനല്ല (avaṉ santuṣṭanalla), while പോകുന്നു (pōkunnu) becomes പോകുന്നില്ല (pōkunnilla) (the source gives അവൾ പോകുന്നില്ല (avaḷ pōkunnilla), she is not going); source: English Wikipedia, Malayalam grammar, Negation."

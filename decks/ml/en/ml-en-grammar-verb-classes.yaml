@@ -1,0 +1,28 @@
+schema: 1
+id: "ml-en-grammar-verb-classes"
+kind: "layer"
+core: "ml-grammar-verb-classes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam verb classes in the past"
+description: "More verb classes of the past tense, each shown by one verb, from the English Wikipedia article's rule table. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Past tense by verb class"
+  slot_name: "form"
+  slots:
+    "past": "the past tense"
+  entries:
+    "kuttuka": "to add"
+    "niruka": "to smart, to hurt"
+    "pattuka": "to get stuck"
+    "natattuka": "to conduct, to perform"
+    "urukuka": "to melt"
+    "munnuka": "to sink"
+    "ennuka": "to count"
+    "tuppuka": "to spit"
+    "tonnuka": "to feel, to seem"
+    "padaruka": "to spread"
+    "uruluka": "to roll"
+    "tanukkuka": "to get cold"
+  notes: "Most classes end the past in -ഇ (-i), as കൂട്ടുക (kūṭṭuka) gives കൂട്ടി (kūṭṭi), but the class after a short vowel in -രുക (-ruka) takes -ർന്നു (-ṟnnu), as പടരുക (paṭaruka) gives പടർന്നു (paṭarnnu); source: English Wikipedia, Malayalam grammar, Past tense (Common Past Tense Formations)."

@@ -1,0 +1,52 @@
+schema: 1
+id: "ml-grammar-ordinals"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ordinal", "ordinal-amatte"]
+  entries:
+    - lemma: "ഒന്ന്"
+      key: "onnu"
+      reading: "onn"
+      forms:
+        "ordinal": "ഒന്നാം"
+        "ordinal-amatte": "ഒന്നാമത്തെ"
+      readings:
+        "ordinal": "onnāṁ"
+        "ordinal-amatte": "onnāmatte"
+    - lemma: "രണ്ട്"
+      key: "randu"
+      reading: "raṇṭ"
+      forms:
+        "ordinal": "രണ്ടാം"
+        "ordinal-amatte": "രണ്ടാമത്തെ"
+      readings:
+        "ordinal": "raṇṭāṁ"
+        "ordinal-amatte": "raṇṭāmatte"
+    - lemma: "മൂന്ന്"
+      key: "munnu"
+      reading: "mūnn"
+      forms:
+        "ordinal": "മൂന്നാം"
+        "ordinal-amatte": null
+      readings:
+        "ordinal": "mūnnāṁ"
+    - lemma: "നാല്"
+      key: "nalu"
+      reading: "nāl"
+      forms:
+        "ordinal": "നാലാം"
+        "ordinal-amatte": null
+      readings:
+        "ordinal": "nālāṁ"
+    - lemma: "അഞ്ച്"
+      key: "anju"
+      reading: "añc"
+      forms:
+        "ordinal": "അഞ്ചാം"
+        "ordinal-amatte": null
+      readings:
+        "ordinal": "añcāṁ"

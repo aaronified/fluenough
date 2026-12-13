@@ -1,0 +1,21 @@
+schema: 1
+id: "ml-en-grammar-past-more"
+kind: "layer"
+core: "ml-grammar-past-more"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam past: more forms"
+description: "The simple, continuous, perfect, perfect continuous and habitual past of one verb, from the English Wikipedia article's aspect table. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "The past and its aspects"
+  slot_name: "form"
+  slots:
+    "simple": "the simple past"
+    "continuous": "the past continuous"
+    "perfect": "the past perfect, what had already happened"
+    "perfect-continuous": "the past perfect continuous"
+    "habitual": "the past habitual"
+  entries:
+    "poka": "to go"
+  notes: "The past of പോകുക (pōkuka) has one form for each aspect, from the simple പോയി (pōyi) to the perfect പോയിരുന്നു (pōyirunnu), which says that it had already happened; source: English Wikipedia, Malayalam grammar, Aspect (the table for പോകുക (pōkuka))."

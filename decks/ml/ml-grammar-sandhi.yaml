@@ -1,0 +1,73 @@
+schema: 1
+id: "ml-grammar-sandhi"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["joined"]
+  entries:
+    - lemma: "കണ്ട് + ഇല്ല"
+      key: "kandu-illa"
+      reading: "kaṇṭ + illa"
+      forms:
+        "joined": "കണ്ടില്ല"
+      readings:
+        "joined": "kaṇṭilla"
+    - lemma: "നായ + കുട്ടി"
+      key: "naya-kutti"
+      reading: "nāya + kuṭṭi"
+      forms:
+        "joined": "നായ്ക്കുട്ടി"
+      readings:
+        "joined": "nāykkuṭṭi"
+    - lemma: "മര + കൊമ്പ്"
+      key: "mara-kombu"
+      reading: "mara + komp"
+      forms:
+        "joined": "മരക്കൊമ്പ്"
+      readings:
+        "joined": "marakkomp"
+    - lemma: "കൈ + കൂലി"
+      key: "kai-kuli"
+      reading: "kai + kūli"
+      forms:
+        "joined": "കൈക്കൂലി"
+      readings:
+        "joined": "kaikkūli"
+    - lemma: "വഴി + അമ്പലം"
+      key: "vazhi-ampalam"
+      reading: "vaḻi + ampalaṁ"
+      forms:
+        "joined": "വഴിയമ്പലം"
+      readings:
+        "joined": "vaḻiyampalaṁ"
+    - lemma: "പൊതു + ആയി"
+      key: "potu-ayi"
+      reading: "potu + āyi"
+      forms:
+        "joined": "പൊതുവായി"
+      readings:
+        "joined": "potuvāyi"
+    - lemma: "വിൺ + തലം"
+      key: "vin-talam"
+      reading: "viṇ + talaṁ"
+      forms:
+        "joined": "വിണ്ടലം"
+      readings:
+        "joined": "viṇṭalaṁ"
+    - lemma: "വലം + കൈ"
+      key: "valam-kai"
+      reading: "valaṁ + kai"
+      forms:
+        "joined": "വലങ്കൈ"
+      readings:
+        "joined": "valaṅkai"
+    - lemma: "നൽ + -മ"
+      key: "nal-ma"
+      reading: "nal + -ma"
+      forms:
+        "joined": "നന്മ"
+      readings:
+        "joined": "nanma"

@@ -1,0 +1,27 @@
+schema: 1
+id: "ml-grammar-imperatives"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["polite", "dont-low", "dont-plain", "dont-polite", "dont-advice", "dont-forbid"]
+  entries:
+    - lemma: "ചെയ്യുക"
+      key: "ceyyuka"
+      reading: "ceyyuka"
+      forms:
+        "polite": "ചെയ്യുക"
+        "dont-low": "ചെയ്യല്ലേ"
+        "dont-plain": "ചെയ്യാൻ പാടില്ല"
+        "dont-polite": "ചെയ്യാതെ"
+        "dont-advice": "ചെയ്യരുത്"
+        "dont-forbid": "ചെയ്യണ്ട"
+      readings:
+        "polite": "ceyyuka"
+        "dont-low": "ceyyallē"
+        "dont-plain": "ceyyāṉ pāṭilla"
+        "dont-polite": "ceyyāte"
+        "dont-advice": "ceyyarut"
+        "dont-forbid": "ceyyaṇṭa"

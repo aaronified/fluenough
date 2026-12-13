@@ -1,0 +1,19 @@
+schema: 1
+id: "ml-en-grammar-honorifics"
+kind: "layer"
+core: "ml-grammar-honorifics"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam respectful forms"
+description: "The respectful way to say you, he and she, from the English Wikipedia article's section on pronouns. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Plain and respectful"
+  slot_name: "form"
+  slots:
+    "respectful": "the respectful form"
+  entries:
+    "nee": "you (informal, singular)"
+    "avan": "he"
+    "aval": "she"
+  notes: "The informal നീ (nī) has a formal നിങ്ങൾ (niṅṅaḷ) and a respectful or official താങ്കൾ (tāṅkaḷ), and the plural അവർ (avar) can name a single person to show respect; source: English Wikipedia, Malayalam grammar, Nouns (Pronouns)."

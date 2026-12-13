@@ -1,0 +1,25 @@
+schema: 1
+id: "ml-en-grammar-sandhi"
+kind: "layer"
+core: "ml-grammar-sandhi"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam sandhi: how words join"
+description: "Four ways Malayalam words join (elision, doubling, arrival and substitution), with the English Wikipedia article's examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Two words that join"
+  slot_name: "form"
+  slots:
+    "joined": "the joined word"
+  entries:
+    "kandu-illa": "elision (lōpa sandhi): the final vowel of the first word is lost"
+    "naya-kutti": "elision (lōpa sandhi): the final vowel of the first word is lost"
+    "mara-kombu": "doubling (dvitva sandhi): the first consonant of the second word is doubled"
+    "kai-kuli": "doubling (dvitva sandhi): the first consonant of the second word is doubled"
+    "vazhi-ampalam": "arrival (āgama sandhi): a y is added between two vowels"
+    "potu-ayi": "arrival (āgama sandhi): a v is added between two vowels"
+    "vin-talam": "substitution (ādēśa sandhi): t is replaced by ṭ"
+    "valam-kai": "substitution (ādēśa sandhi): m is replaced by ṅ"
+    "nal-ma": "substitution (ādēśa sandhi): l is replaced by ṉ"
+  notes: "Malayalam sandhi (junction, സന്ധി (sandhi)) has four kinds of its own, elision, doubling, arrival and substitution, as in കണ്ട് (kaṇṭ) + ഇല്ല (illa) = കണ്ടില്ല (kaṇṭilla); source: English Wikipedia, Malayalam grammar, Sandhi unique to Malayalam."
