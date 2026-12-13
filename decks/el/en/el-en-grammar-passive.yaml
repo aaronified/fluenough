@@ -1,0 +1,35 @@
+schema: 1
+id: "el-en-grammar-passive"
+kind: "layer"
+core: "el-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive voice"
+license: "CC-BY-SA-4.0"
+description: "Sixteen verbs in the first person singular of the passive (mediopassive) present, imperfect, aorist and dependent form. The endings are -ομαι (-omai), -όμουν (-ómoun), -θηκα (-thika) or -στηκα (-stika), and -θώ (-thó) or -στώ (-stó). Taken from Wikipedia's page on Modern Greek grammar and the Wiktionary entries of the words. Not yet checked by a Greek speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The passive voice"
+  slot_name: "form"
+  slots:
+    "present": "the passive present: I am done, I do it to myself"
+    "imperfect": "the passive imperfect: I was being done"
+    "aorist": "the passive aorist: I was done (once)"
+    "dependent": "the passive dependent form, after να (na) or θα (tha): to be done (once)"
+  entries:
+    "grafo": "to write"
+    "diavazo": "to read"
+    "agorazo": "to buy, to purchase"
+    "anoigo": "to open"
+    "kleino": "to close, shut"
+    "stelno": "to send"
+    "plirono": "to pay"
+    "vrisko": "to find; to locate"
+    "dyno": "to dress (someone)"
+    "pleno": "to wash"
+    "xechnao": "to forget"
+    "katharizo": "to clean"
+    "etoimazo": "to prepare"
+    "chano": "to lose"
+    "kaio": "to burn"
+    "kryvo": "to hide"
+  notes: "Greek has an active voice and a mediopassive voice, which has its own endings. The mediopassive can be passive (γράφομαι (gráfomai), I am written, something is written), reflexive (I do it to myself) or reciprocal, and some verbs have only mediopassive forms and an active meaning (they are called deponent), as κοιμάμαι (koimámai), I sleep. The first person singular endings are -ομαι (-omai) in the present, -όμουν (-ómoun) in the imperfect, -θηκα (-thika) or -στηκα (-stika) in the aorist and -θώ (-thó) or -στώ (-stó) in the dependent form. The aorist passive is built on its own stem: γράφω (gráfo), γράφτηκα (gráftika); ανοίγω (anoígo), ανοίχτηκα (anoíchtika); πληρώνω (pliróno), πληρώθηκα (pliróthika). The agent, the one who does the action, is introduced by από (apó). Verbs in -ω (-o) take -ομαι (-omai); verbs in -άω (-áo) and -ώ (-ó) take other endings, for example ξεχνάω (xechnáo), ξεχνιέμαι (xechniémai), ξεχάστηκα (xechástika). Where a table lists two forms, for example γράφτηκα (gráftika) and γράφηκα (gráfika), the first is the one taught here."

@@ -1,0 +1,331 @@
+# Unit 49 grammar topic future. Sources read: en.wikipedia.org 'Modern Greek grammar' (Periphrastic constructions: the future particle θα combined with the imperfective present form makes the imperfective future, and with the perfective form the perfective future; θα is historically a contraction of θέλει να) and the en.wiktionary.org entries and inflection tables of the twenty verbs (first person singular of the active present and of the two futures), read through the kaikki.org extract of Wiktionary on 2026-12-13. Where a table lists two forms the first is given. Every verb is one the course already teaches.
+schema: 1
+id: "el-grammar-future"
+part: "core"
+kind: "grammar"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["present", "future-imperfective", "future-perfective"]
+  entries:
+    - lemma: "γράφω"
+      key: "grafo"
+      reading: "gráfo"
+      ipa: "ˈɣɾafo"
+      forms:
+        "present": "γράφω"
+        "future-imperfective": "θα γράφω"
+        "future-perfective": "θα γράψω"
+      readings:
+        "present": "gráfo"
+        "future-imperfective": "tha gráfo"
+        "future-perfective": "tha grápso"
+      ipas:
+        "present": "ˈɣɾafo"
+        "future-imperfective": "θa ˈɣɾafo"
+        "future-perfective": "θa ˈɣɾapso"
+    - lemma: "διαβάζω"
+      key: "diavazo"
+      reading: "diavázo"
+      ipa: "ðjaˈvazo"
+      forms:
+        "present": "διαβάζω"
+        "future-imperfective": "θα διαβάζω"
+        "future-perfective": "θα διαβάσω"
+      readings:
+        "present": "diavázo"
+        "future-imperfective": "tha diavázo"
+        "future-perfective": "tha diaváso"
+      ipas:
+        "present": "ðjaˈvazo"
+        "future-imperfective": "θa ðjaˈvazo"
+        "future-perfective": "θa ðjaˈvaso"
+    - lemma: "τρώω"
+      key: "troo"
+      reading: "tróo"
+      ipa: "ˈtɾoo"
+      forms:
+        "present": "τρώω"
+        "future-imperfective": "θα τρώω"
+        "future-perfective": "θα φάω"
+      readings:
+        "present": "tróo"
+        "future-imperfective": "tha tróo"
+        "future-perfective": "tha fáo"
+      ipas:
+        "present": "ˈtɾoo"
+        "future-imperfective": "θa ˈtɾoo"
+        "future-perfective": "θa ˈfao"
+    - lemma: "πίνω"
+      key: "pino"
+      reading: "píno"
+      ipa: "ˈpino"
+      forms:
+        "present": "πίνω"
+        "future-imperfective": "θα πίνω"
+        "future-perfective": "θα πιω"
+      readings:
+        "present": "píno"
+        "future-imperfective": "tha píno"
+        "future-perfective": "tha pio"
+      ipas:
+        "present": "ˈpino"
+        "future-imperfective": "θa ˈpino"
+        "future-perfective": "θa pjo"
+    - lemma: "βλέπω"
+      key: "vlepo"
+      reading: "vlépo"
+      ipa: "ˈvlepo"
+      forms:
+        "present": "βλέπω"
+        "future-imperfective": "θα βλέπω"
+        "future-perfective": "θα δω"
+      readings:
+        "present": "vlépo"
+        "future-imperfective": "tha vlépo"
+        "future-perfective": "tha do"
+      ipas:
+        "present": "ˈvlepo"
+        "future-imperfective": "θa ˈvlepo"
+        "future-perfective": "θa ðo"
+    - lemma: "λέω"
+      key: "leo"
+      reading: "léo"
+      ipa: "ˈleo"
+      forms:
+        "present": "λέω"
+        "future-imperfective": "θα λέω"
+        "future-perfective": "θα πω"
+      readings:
+        "present": "léo"
+        "future-imperfective": "tha léo"
+        "future-perfective": "tha po"
+      ipas:
+        "present": "ˈleo"
+        "future-imperfective": "θa ˈleo"
+        "future-perfective": "θa po"
+    - lemma: "μένω"
+      key: "meno"
+      reading: "méno"
+      ipa: "ˈmeno"
+      forms:
+        "present": "μένω"
+        "future-imperfective": "θα μένω"
+        "future-perfective": "θα μείνω"
+      readings:
+        "present": "méno"
+        "future-imperfective": "tha méno"
+        "future-perfective": "tha meíno"
+      ipas:
+        "present": "ˈmeno"
+        "future-imperfective": "θa ˈmeno"
+        "future-perfective": "θa ˈmino"
+    - lemma: "δουλεύω"
+      key: "doulevo"
+      reading: "doulévo"
+      ipa: "ðuˈlevo"
+      forms:
+        "present": "δουλεύω"
+        "future-imperfective": "θα δουλεύω"
+        "future-perfective": "θα δουλέψω"
+      readings:
+        "present": "doulévo"
+        "future-imperfective": "tha doulévo"
+        "future-perfective": "tha doulépso"
+      ipas:
+        "present": "ðuˈlevo"
+        "future-imperfective": "θa ðuˈlevo"
+        "future-perfective": "θa ðuˈlepso"
+    - lemma: "μιλάω"
+      key: "milao"
+      reading: "miláo"
+      ipa: "miˈlao"
+      forms:
+        "present": "μιλάω"
+        "future-imperfective": "θα μιλάω"
+        "future-perfective": "θα μιλήσω"
+      readings:
+        "present": "miláo"
+        "future-imperfective": "tha miláo"
+        "future-perfective": "tha milíso"
+      ipas:
+        "present": "miˈlao"
+        "future-imperfective": "θa miˈlao"
+        "future-perfective": "θa miˈliso"
+    - lemma: "ανοίγω"
+      key: "anoigo"
+      reading: "anoígo"
+      ipa: "aˈniɣo"
+      forms:
+        "present": "ανοίγω"
+        "future-imperfective": "θα ανοίγω"
+        "future-perfective": "θα ανοίξω"
+      readings:
+        "present": "anoígo"
+        "future-imperfective": "tha anoígo"
+        "future-perfective": "tha anoíxo"
+      ipas:
+        "present": "aˈniɣo"
+        "future-imperfective": "θa aˈniɣo"
+        "future-perfective": "θa aˈnikso"
+    - lemma: "αγοράζω"
+      key: "agorazo"
+      reading: "agorázo"
+      ipa: "aɣoˈɾazo"
+      forms:
+        "present": "αγοράζω"
+        "future-imperfective": "θα αγοράζω"
+        "future-perfective": "θα αγοράσω"
+      readings:
+        "present": "agorázo"
+        "future-imperfective": "tha agorázo"
+        "future-perfective": "tha agoráso"
+      ipas:
+        "present": "aɣoˈɾazo"
+        "future-imperfective": "θa aɣoˈɾazo"
+        "future-perfective": "θa aɣoˈɾaso"
+    - lemma: "παίρνω"
+      key: "pairno"
+      reading: "paírno"
+      ipa: "ˈpeɾno"
+      forms:
+        "present": "παίρνω"
+        "future-imperfective": "θα παίρνω"
+        "future-perfective": "θα πάρω"
+      readings:
+        "present": "paírno"
+        "future-imperfective": "tha paírno"
+        "future-perfective": "tha páro"
+      ipas:
+        "present": "ˈpeɾno"
+        "future-imperfective": "θa ˈpeɾno"
+        "future-perfective": "θa ˈpaɾo"
+    - lemma: "φέρνω"
+      key: "ferno"
+      reading: "férno"
+      ipa: "ˈfeɾno"
+      forms:
+        "present": "φέρνω"
+        "future-imperfective": "θα φέρνω"
+        "future-perfective": "θα φέρω"
+      readings:
+        "present": "férno"
+        "future-imperfective": "tha férno"
+        "future-perfective": "tha féro"
+      ipas:
+        "present": "ˈfeɾno"
+        "future-imperfective": "θa ˈfeɾno"
+        "future-perfective": "θa ˈfeɾo"
+    - lemma: "ακούω"
+      key: "akouo"
+      reading: "akoúo"
+      ipa: "aˈkuo"
+      forms:
+        "present": "ακούω"
+        "future-imperfective": "θα ακούω"
+        "future-perfective": "θα ακούσω"
+      readings:
+        "present": "akoúo"
+        "future-imperfective": "tha akoúo"
+        "future-perfective": "tha akoúso"
+      ipas:
+        "present": "aˈkuo"
+        "future-imperfective": "θa aˈkuo"
+        "future-perfective": "θa aˈkuso"
+    - lemma: "τρέχω"
+      key: "trecho"
+      reading: "trécho"
+      ipa: "ˈtɾexo"
+      forms:
+        "present": "τρέχω"
+        "future-imperfective": "θα τρέχω"
+        "future-perfective": "θα τρέξω"
+      readings:
+        "present": "trécho"
+        "future-imperfective": "tha trécho"
+        "future-perfective": "tha tréxo"
+      ipas:
+        "present": "ˈtɾexo"
+        "future-imperfective": "θa ˈtɾexo"
+        "future-perfective": "θa ˈtɾekso"
+    - lemma: "φεύγω"
+      key: "fevgo"
+      reading: "févgo"
+      ipa: "ˈfevɣo"
+      forms:
+        "present": "φεύγω"
+        "future-imperfective": "θα φεύγω"
+        "future-perfective": "θα φύγω"
+      readings:
+        "present": "févgo"
+        "future-imperfective": "tha févgo"
+        "future-perfective": "tha fýgo"
+      ipas:
+        "present": "ˈfevɣo"
+        "future-imperfective": "θa ˈfevɣo"
+        "future-perfective": "θa ˈfiɣo"
+    - lemma: "κλείνω"
+      key: "kleino"
+      reading: "kleíno"
+      ipa: "ˈklino"
+      forms:
+        "present": "κλείνω"
+        "future-imperfective": "θα κλείνω"
+        "future-perfective": "θα κλείσω"
+      readings:
+        "present": "kleíno"
+        "future-imperfective": "tha kleíno"
+        "future-perfective": "tha kleíso"
+      ipas:
+        "present": "ˈklino"
+        "future-imperfective": "θa ˈklino"
+        "future-perfective": "θa ˈkliso"
+    - lemma: "βρίσκω"
+      key: "vrisko"
+      reading: "vrísko"
+      ipa: "ˈvɾisko"
+      forms:
+        "present": "βρίσκω"
+        "future-imperfective": "θα βρίσκω"
+        "future-perfective": "θα βρω"
+      readings:
+        "present": "vrísko"
+        "future-imperfective": "tha vrísko"
+        "future-perfective": "tha vro"
+      ipas:
+        "present": "ˈvɾisko"
+        "future-imperfective": "θa ˈvɾisko"
+        "future-perfective": "θa vɾo"
+    - lemma: "δίνω"
+      key: "dino"
+      reading: "díno"
+      ipa: "ˈðino"
+      forms:
+        "present": "δίνω"
+        "future-imperfective": "θα δίνω"
+        "future-perfective": "θα δώσω"
+      readings:
+        "present": "díno"
+        "future-imperfective": "tha díno"
+        "future-perfective": "tha dóso"
+      ipas:
+        "present": "ˈðino"
+        "future-imperfective": "θa ˈðino"
+        "future-perfective": "θa ˈðoso"
+    - lemma: "ψάχνω"
+      key: "psachno"
+      reading: "psáchno"
+      ipa: "ˈpsaxno"
+      forms:
+        "present": "ψάχνω"
+        "future-imperfective": "θα ψάχνω"
+        "future-perfective": "θα ψάξω"
+      readings:
+        "present": "psáchno"
+        "future-imperfective": "tha psáchno"
+        "future-perfective": "tha psáxo"
+      ipas:
+        "present": "ˈpsaxno"
+        "future-imperfective": "θa ˈpsaxno"
+        "future-perfective": "θa ˈpsakso"

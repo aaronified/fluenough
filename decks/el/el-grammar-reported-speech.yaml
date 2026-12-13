@@ -1,0 +1,41 @@
+# Unit 83 grammar topic reported speech. Sources read: en.wikipedia.org 'Modern Greek grammar' (Subordinating conjunctions: the complementizers ότι, πως, που, 'that', used with a meaning of factuality, against να, the generic subordinator that marks a subjunctive for events that have not happened, are expected or wished for; μας είπε να πάμε βόλτα, 'he told us to go for a walk', against μας είπε πως πήγε βόλτα, 'he told us that he went for a walk') and five Tatoeba sentences (https://tatoeba.org, CC BY 2.0 FR) that show the same contrast: 5591473 Είπε ότι πεινούσε, 5591472 Είπε πως πεινούσε, 5609564 Του είπα να έρθει, 2631886 Νομίζω ότι είναι αθώος, 5343794 Νομίζω πως είναι αθώος. Only these two verbs of the course have both a Tatoeba statement with ότι and with πως; νομίζω has no reported command, so its cell for να is empty.
+schema: 1
+id: "el-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["oti", "pos", "na"]
+  entries:
+    - lemma: "λέω"
+      key: "leo"
+      reading: "léo"
+      ipa: "ˈleo"
+      forms:
+        "oti": "Είπε ότι πεινούσε."
+        "pos": "Είπε πως πεινούσε."
+        "na": "Του είπα να έρθει."
+      readings:
+        "oti": "Eípe óti peinoúse."
+        "pos": "Eípe pos peinoúse."
+        "na": "Tou eípa na érthei."
+      ipas:
+        "oti": "ˈipe ˈoti piˈnuse"
+        "pos": "ˈipe pos piˈnuse"
+        "na": "tu ˈipa na ˈeɾθi"
+    - lemma: "νομίζω"
+      key: "nomizo"
+      reading: "nomízo"
+      ipa: "noˈmizo"
+      forms:
+        "oti": "Νομίζω ότι είναι αθώος."
+        "pos": "Νομίζω πως είναι αθώος."
+        "na": null
+      readings:
+        "oti": "Nomízo óti eínai athóos."
+        "pos": "Nomízo pos eínai athóos."
+      ipas:
+        "oti": "noˈmizo ˈoti ˈine aˈθoos"
+        "pos": "noˈmizo pos ˈine aˈθoos"
