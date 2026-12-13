@@ -1,0 +1,34 @@
+schema: 1
+id: "ko-en-grammar-speech-levels"
+kind: "layer"
+core: "ko-grammar-speech-levels"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Speech levels: choosing 하십시오체 (hasipsioche), 해요체 (haeyoche), 해체 (haeche) and 해라체 (haerache)"
+description: "15 everyday verbs in four speech levels, each form copied from the en.wiktionary.org conjugation table of the verb. Sources: en.wikipedia.org Korean speech levels. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Speech levels: choosing 하십시오체 (hasipsioche), 해요체 (haeyoche), 해체 (haeche) and 해라체 (haerache)"
+  slot_name: "form"
+  slots:
+    "hasipsio": "the formal polite level 하십시오체 (hasipsio-che)"
+    "haeyo": "the informal polite level 해요체 (haeyo-che)"
+    "hae": "the informal level 해체 (hae-che)"
+    "haera": "the formal plain level 해라체 (haera-che)"
+  entries:
+    "gada": "to go"
+    "oda": "to come (to move towards the speaker)"
+    "boda": "to see, to look at, to watch (to perceive with the eyes)"
+    "sada": "to buy, to purchase"
+    "jada": "to sleep"
+    "meokda": "to eat, drink, have, consume (food or liquid)"
+    "ikda": "to read"
+    "anda": "to sit, to squat"
+    "chatda": "to search, to look for"
+    "ipda": "to wear, to put on (clothes)"
+    "masida": "to drink"
+    "swida": "to rest, to break, to relax, to take a rest"
+    "gidarida": "to wait for, to await"
+    "gongbuhada": "to study"
+    "ilhada": "to work, to do one's job; to labor"
+  notes: "Korean has seven speech levels, each with its own verb endings that show the formality of the situation and respect toward the listener, unlike honorifics, which show respect toward someone mentioned (Wikipedia, 'Korean speech levels'). The names come from the imperative of 하다 (hada) in each level plus 체 (che), 'style'. Four are shown here: 하십시오체 (hasipsio-che), formal and polite; 해요체 (haeyo-che), the informal polite level used with strangers; 해체 (hae-che), the informal level; and 해라체 (haera-che), the formal plain level of writing. Wikipedia notes that 하소서체 (hasoseo-che), 하오체 (hao-che) and 하게체 (hage-che) are disappearing from most speech and are not taught here. Each form is copied from the verb's Wiktionary table."

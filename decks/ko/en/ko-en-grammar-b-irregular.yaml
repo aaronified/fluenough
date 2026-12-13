@@ -1,0 +1,29 @@
+schema: 1
+id: "ko-en-grammar-b-irregular"
+kind: "layer"
+core: "ko-grammar-b-irregular"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The ㅂ (b) irregular verbs"
+description: "12 verbs and adjectives with their polite present and past, copied from the en.wiktionary.org conjugation tables. Sources: the en.wikipedia.org page 'Korean verbs' (sound changes) and the conjugation tables on en.wiktionary.org. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The ㅂ (b) irregular verbs"
+  slot_name: "form"
+  slots:
+    "polite": "the polite present"
+    "past": "the polite past"
+  entries:
+    "dopda": "to help; to contribute"
+    "chupda": "cold"
+    "deopda": "to be hot (of the weather or outside temperature)"
+    "swipda": "to be easy"
+    "eoryeopda": "to be difficult, to be hard"
+    "maepda": "spicy, hot (usually of food)"
+    "mugeopda": "to be heavy"
+    "gabyeopda": "light (not heavy)"
+    "areumdapda": "beautiful"
+    "gwiyeopda": "cute; (to be) charming"
+    "gomapda": "thankful"
+    "bangapda": "to be glad, happy; pleasant; welcome"
+  notes: "Some stems that end in ㅂ (b) change it to 우 (u) or 오 (o) before a vowel: 춥다 (chupda) becomes 추워요 (chuwoyo) and 돕다 (dopda) becomes 도와요 (dowayo). Many describing words are of this kind. Wikipedia's page 'Korean verbs' says that a great many verbs change the stem when a suffix is added. Every form is copied from the Wiktionary table of the word."

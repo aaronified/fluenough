@@ -1,0 +1,41 @@
+# Sources read: en.wikipedia.org 'Korean phonology' (consonant assimilation, palatalization) and the pronunciation line 'Phonetic hangul' of each en.wiktionary.org entry; readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-palatalisation"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["said"]
+  entries:
+    - lemma: "같이"
+      key: "gati"
+      reading: "gati"
+      ipa: "katʰi"
+      forms:
+        "said": "가치"
+      readings:
+        "said": "gachi"
+      ipas:
+        "said": "katɕʰi"
+    - lemma: "붙이다"
+      key: "butida"
+      reading: "butida"
+      ipa: "putʰita"
+      forms:
+        "said": "부치다"
+      readings:
+        "said": "buchida"
+      ipas:
+        "said": "putɕʰita"
+    - lemma: "해돋이"
+      key: "haedodi"
+      reading: "haedodi"
+      ipa: "hetoti"
+      forms:
+        "said": "해도지"
+      readings:
+        "said": "haedoji"
+      ipas:
+        "said": "hetotɕi"

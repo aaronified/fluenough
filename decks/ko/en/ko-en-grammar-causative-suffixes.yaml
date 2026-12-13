@@ -1,0 +1,20 @@
+schema: 1
+id: "ko-en-grammar-causative-suffixes"
+kind: "layer"
+core: "ko-grammar-causative-suffixes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The causative suffixes -이 (i)-, -리 (ri)-, -우 (u)-"
+description: "4 word pairs, each taken from the sources: the en.wikipedia.org page 'Korean verbs' (valency) and the en.wiktionary.org entries of the causative verbs. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The causative suffixes -이 (i)-, -리 (ri)-, -우 (u)-"
+  slot_name: "form"
+  slots:
+    "form": "the causative verb"
+  entries:
+    "seoda": "causative of 서다 (seoda): to stand"
+    "deutda": "causative of 듣다 (deutda): to listen, to hear"
+    "salda": "causative of 살다 (salda): to live"
+    "meokda": "causative of 먹다 (meokda): to eat, drink, have, consume (food or liquid)"
+  notes: "Korean forms many causative verbs by adding a derivational suffix to the stem: -이 (-i), -히 (-hi), -리 (-ri), -기 (-gi), -우 (-u), -구 (-gu) or -추 (-chu), sometimes with other changes to the stem (Wikipedia, 'Korean verbs', valency). Each pair is a verb and the verb that the English Wiktionary glosses as the causative of it, such as 먹이다 (meogida), the causative of 먹다 (meokda)."

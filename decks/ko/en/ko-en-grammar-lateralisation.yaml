@@ -1,0 +1,30 @@
+schema: 1
+id: "ko-en-grammar-lateralisation"
+kind: "layer"
+core: "ko-grammar-lateralisation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Lateralisation: ㄴㄹ and ㄹㄴ said as ㄹㄹ"
+description: "14 words that are said differently from how they are written, with the pronunciation respelling from the en.wiktionary.org entry of each word. Sources: en.wikipedia.org Korean phonology. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Lateralisation: ㄴㄹ and ㄹㄴ said as ㄹㄹ"
+  slot_name: "form"
+  slots:
+    "said": "said as"
+  entries:
+    "gwallam": "viewing, watching"
+    "gwolli": "right; privilege"
+    "nolli": "logic"
+    "dallak": "paragraph"
+    "sallim": "mountains and forests"
+    "seollal": "Korean New Year; Lunar New Year celebrated in Korea"
+    "sullye": "pilgrimage"
+    "sillang": "groom, bridegroom"
+    "silloe": "trust; faith"
+    "eollon": "speech, public discourse"
+    "yeollet": "fourteen (in isolation, with a nominal sense)"
+    "jillyo": "medical examination and treatment"
+    "hullyeon": "training, drill, discipline"
+    "julleomgi": "skipping rope, jumping rope (game)"
+  notes: "The two coronal sonorants ㄴ (n) and ㄹ (l), in whichever order, assimilate to ㄹ (l), so that both orders are pronounced as a long l (Wikipedia, 'Korean phonology', consonant assimilation): 설날 (seollal) is said 설랄 (seollal). The spelling does not change. Each respelling is the pronunciation shown on the Wiktionary entry of the word."

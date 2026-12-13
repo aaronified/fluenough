@@ -1,0 +1,89 @@
+# the en.wikipedia.org page 'Korean verbs' (sound changes) and the conjugation tables on en.wiktionary.org
+schema: 1
+id: "ko-grammar-l-drop"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["honorific", "formal"]
+  entries:
+    - lemma: "살다"
+      key: "salda"
+      reading: "salda"
+      ipa: "salta"
+      forms:
+        "honorific": "사세요"
+        "formal": "삽니다"
+      readings:
+        "honorific": "saseyo"
+        "formal": "samnida"
+      ipas:
+        "honorific": "sasejo"
+        "formal": "samnita"
+    - lemma: "만들다"
+      key: "mandeulda"
+      reading: "mandeulda"
+      ipa: "mantɯlta"
+      forms:
+        "honorific": "만드세요"
+        "formal": "만듭니다"
+      readings:
+        "honorific": "mandeuseyo"
+        "formal": "mandeumnida"
+      ipas:
+        "honorific": "mantɯsejo"
+        "formal": "mantɯmnita"
+    - lemma: "알다"
+      key: "alda"
+      reading: "alda"
+      ipa: "alta"
+      forms:
+        "honorific": "아세요"
+        "formal": "압니다"
+      readings:
+        "honorific": "aseyo"
+        "formal": "amnida"
+      ipas:
+        "honorific": "asejo"
+        "formal": "amnita"
+    - lemma: "놀다"
+      key: "nolda"
+      reading: "nolda"
+      ipa: "nolta"
+      forms:
+        "honorific": "노세요"
+        "formal": "놉니다"
+      readings:
+        "honorific": "noseyo"
+        "formal": "nomnida"
+      ipas:
+        "honorific": "nosejo"
+        "formal": "nomnita"
+    - lemma: "열다"
+      key: "yeolda"
+      reading: "yeolda"
+      ipa: "jʌlta"
+      forms:
+        "honorific": "여세요"
+        "formal": "엽니다"
+      readings:
+        "honorific": "yeoseyo"
+        "formal": "yeomnida"
+      ipas:
+        "honorific": "jʌsejo"
+        "formal": "jʌmnita"
+    - lemma: "팔다"
+      key: "palda"
+      reading: "palda"
+      ipa: "pʰalta"
+      forms:
+        "honorific": "파세요"
+        "formal": "팝니다"
+      readings:
+        "honorific": "paseyo"
+        "formal": "pamnida"
+      ipas:
+        "honorific": "pʰasejo"
+        "formal": "pʰamnita"
