@@ -1,0 +1,365 @@
+# Polish B1 grammar unit pl-grammar-participles (participles). Sources read: en.wikipedia.org 'Polish grammar' (Verbs: the list of other verb forms: the present adverbial and adjectival participles, the passive participle, the past active participle and the verbal noun) and 'Polish morphology' (Verbs: how each is formed, with examples), and the conjugation table in the en.wiktionary.org entry of each verb (kaikki.org dump, 2026-12-13). Forms are copied, none is composed.
+schema: 1
+id: "pl-grammar-participles"
+part: "core"
+kind: "grammar"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["adverbial", "active", "passive", "verbal-noun", "past-adverbial"]
+  entries:
+    - lemma: "robić"
+      key: "robic"
+      ipa: "ˈrɔbitɕ"
+      forms:
+        "adverbial": "robiąc"
+        "active": "robiący"
+        "passive": "robiony"
+        "verbal-noun": "robienie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈrɔbjɔnts"
+        "active": "rɔˈbjɔntsɨ"
+        "passive": "rɔˈbjɔnɨ"
+        "verbal-noun": "rɔˈbjɛɲɛ"
+    - lemma: "czytać"
+      key: "czytac"
+      ipa: "ˈtʂɨtatɕ"
+      forms:
+        "adverbial": "czytając"
+        "active": "czytający"
+        "passive": "czytany"
+        "verbal-noun": "czytanie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "tʂɨˈtajɔnts"
+        "active": "tʂɨtaˈjɔntsɨ"
+        "passive": "tʂɨˈtanɨ"
+        "verbal-noun": "tʂɨˈtaɲɛ"
+    - lemma: "pisać"
+      key: "pisac"
+      ipa: "ˈpisatɕ"
+      forms:
+        "adverbial": "pisząc"
+        "active": "piszący"
+        "passive": "pisany"
+        "verbal-noun": "pisanie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈpiʂɔnts"
+        "active": "piˈʂɔntsɨ"
+        "passive": "piˈsanɨ"
+        "verbal-noun": "piˈsaɲɛ"
+    - lemma: "mówić"
+      key: "mowic"
+      ipa: "ˈmuvitɕ"
+      forms:
+        "adverbial": "mówiąc"
+        "active": "mówiący"
+        "passive": "mówiony"
+        "verbal-noun": "mówienie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈmuvjɔnts"
+        "active": "muˈvjɔntsɨ"
+        "passive": "muˈvjɔnɨ"
+        "verbal-noun": "muˈvjɛɲɛ"
+    - lemma: "słuchać"
+      key: "sluchac"
+      ipa: "ˈswuxatɕ"
+      forms:
+        "adverbial": "słuchając"
+        "active": "słuchający"
+        "passive": "słuchany"
+        "verbal-noun": "słuchanie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "swuˈxajɔnts"
+        "active": "swuxaˈjɔntsɨ"
+        "passive": "swuˈxanɨ"
+        "verbal-noun": "swuˈxaɲɛ"
+    - lemma: "jeść"
+      key: "jesc"
+      ipa: "jɛɕtɕ"
+      forms:
+        "adverbial": "jedząc"
+        "active": "jedzący"
+        "passive": "jedzony"
+        "verbal-noun": "jedzenie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈjɛdzɔnts"
+        "active": "jɛˈdzɔntsɨ"
+        "passive": "jɛˈdzɔnɨ"
+        "verbal-noun": "jɛˈdzɛɲɛ"
+    - lemma: "pić"
+      key: "pic"
+      ipa: "pitɕ"
+      forms:
+        "adverbial": "pijąc"
+        "active": "pijący"
+        "passive": "pity"
+        "verbal-noun": "picie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈpijɔnts"
+        "active": "piˈjɔntsɨ"
+        "passive": "ˈpitɨ"
+        "verbal-noun": "ˈpitɕɛ"
+    - lemma: "widzieć"
+      key: "widziec"
+      ipa: "ˈvidʑɛtɕ"
+      forms:
+        "adverbial": "widząc"
+        "active": "widzący"
+        "passive": "widziany"
+        "verbal-noun": "widzenie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈvidzɔnts"
+        "active": "viˈdzɔntsɨ"
+        "passive": "viˈdʑanɨ"
+        "verbal-noun": "viˈdzɛɲɛ"
+    - lemma: "kupować"
+      key: "kupowac"
+      ipa: "kuˈpɔvatɕ"
+      forms:
+        "adverbial": "kupując"
+        "active": "kupujący"
+        "passive": "kupowany"
+        "verbal-noun": "kupowanie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "kuˈpujɔnts"
+        "active": "kupuˈjɔntsɨ"
+        "passive": "kupɔˈvanɨ"
+        "verbal-noun": "kupɔˈvaɲɛ"
+    - lemma: "dawać"
+      key: "dawac"
+      ipa: "ˈdavatɕ"
+      forms:
+        "adverbial": "dając"
+        "active": "dający"
+        "passive": "dawany"
+        "verbal-noun": "dawanie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈdajɔnts"
+        "active": "daˈjɔntsɨ"
+        "passive": "daˈvanɨ"
+        "verbal-noun": "daˈvaɲɛ"
+    - lemma: "brać"
+      key: "brac"
+      ipa: "bratɕ"
+      forms:
+        "adverbial": "biorąc"
+        "active": "biorący"
+        "passive": "brany"
+        "verbal-noun": "branie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈbjɔrɔnts"
+        "active": "bjɔˈrɔntsɨ"
+        "passive": "ˈbranɨ"
+        "verbal-noun": "ˈbraɲɛ"
+    - lemma: "otwierać"
+      key: "otwierac"
+      ipa: "ɔtˈfjɛratɕ"
+      forms:
+        "adverbial": "otwierając"
+        "active": "otwierający"
+        "passive": "otwierany"
+        "verbal-noun": "otwieranie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ɔtfjɛˈrajɔnts"
+        "active": "ɔtfjɛraˈjɔntsɨ"
+        "passive": "ɔtfjɛˈranɨ"
+        "verbal-noun": "ɔtfjɛˈraɲɛ"
+    - lemma: "zamykać"
+      key: "zamykac"
+      ipa: "zaˈmɨkatɕ"
+      forms:
+        "adverbial": "zamykając"
+        "active": "zamykający"
+        "passive": "zamykany"
+        "verbal-noun": "zamykanie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "zamɨˈkajɔnts"
+        "active": "zamɨkaˈjɔntsɨ"
+        "passive": "zamɨˈkanɨ"
+        "verbal-noun": "zamɨˈkaɲɛ"
+    - lemma: "znać"
+      key: "znac"
+      ipa: "znatɕ"
+      forms:
+        "adverbial": "znając"
+        "active": "znający"
+        "passive": "znany"
+        "verbal-noun": "znanie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈznajɔnts"
+        "active": "znaˈjɔntsɨ"
+        "passive": "ˈznanɨ"
+        "verbal-noun": "ˈznaɲɛ"
+    - lemma: "mieć"
+      key: "miec"
+      ipa: "mjɛtɕ"
+      forms:
+        "adverbial": "mając"
+        "active": "mający"
+        "passive": "miany"
+        "verbal-noun": "mienie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈmajɔnts"
+        "active": "maˈjɔntsɨ"
+        "passive": "ˈmjanɨ"
+        "verbal-noun": "ˈmjɛɲɛ"
+    - lemma: "lubić"
+      key: "lubic"
+      ipa: "ˈlubitɕ"
+      forms:
+        "adverbial": "lubiąc"
+        "active": "lubiący"
+        "passive": "lubiony"
+        "verbal-noun": "lubienie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈlubjɔnts"
+        "active": "luˈbjɔntsɨ"
+        "passive": "luˈbjɔnɨ"
+        "verbal-noun": "luˈbjɛɲɛ"
+    - lemma: "jechać"
+      key: "jechac"
+      ipa: "ˈjɛxatɕ"
+      forms:
+        "adverbial": "jadąc"
+        "active": "jadący"
+        "passive": null
+        "verbal-noun": "jechanie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "ˈjadɔnts"
+        "active": "jaˈdɔntsɨ"
+        "verbal-noun": "jɛˈxaɲɛ"
+    - lemma: "pracować"
+      key: "pracowac"
+      ipa: "praˈtsɔvatɕ"
+      forms:
+        "adverbial": "pracując"
+        "active": "pracujący"
+        "passive": null
+        "verbal-noun": "pracowanie"
+        "past-adverbial": null
+      ipas:
+        "adverbial": "praˈtsujɔnts"
+        "active": "pratsuˈjɔntsɨ"
+        "verbal-noun": "pratsɔˈvaɲɛ"
+    - lemma: "zrobić"
+      key: "zrobic"
+      ipa: "ˈzrɔbitɕ"
+      forms:
+        "adverbial": null
+        "active": null
+        "passive": "zrobiony"
+        "verbal-noun": "zrobienie"
+        "past-adverbial": "zrobiwszy"
+      ipas:
+        "passive": "zrɔˈbjɔnɨ"
+        "verbal-noun": "zrɔˈbjɛɲɛ"
+        "past-adverbial": "zrɔˈbifʂɨ"
+    - lemma: "kupić"
+      key: "kupic"
+      ipa: "ˈkupitɕ"
+      forms:
+        "adverbial": null
+        "active": null
+        "passive": "kupiony"
+        "verbal-noun": "kupienie"
+        "past-adverbial": "kupiwszy"
+      ipas:
+        "passive": "kuˈpjɔnɨ"
+        "verbal-noun": "kuˈpjɛɲɛ"
+        "past-adverbial": "kuˈpifʂɨ"
+    - lemma: "dać"
+      key: "dac"
+      ipa: "datɕ"
+      forms:
+        "adverbial": null
+        "active": null
+        "passive": "dany"
+        "verbal-noun": "danie"
+        "past-adverbial": "dawszy"
+      ipas:
+        "passive": "ˈdanɨ"
+        "verbal-noun": "ˈdaɲɛ"
+        "past-adverbial": "ˈdafʂɨ"
+    - lemma: "wziąć"
+      key: "wziac"
+      ipa: "vʑɔɲtɕ"
+      forms:
+        "adverbial": null
+        "active": null
+        "passive": "wzięty"
+        "verbal-noun": "wzięcie"
+        "past-adverbial": "wziąwszy"
+      ipas:
+        "passive": "ˈvʑɛntɨ"
+        "verbal-noun": "ˈvʑɛɲtɕɛ"
+        "past-adverbial": "ˈvʑɔ̃fʂɨ"
+    - lemma: "otworzyć"
+      key: "otworzyc"
+      ipa: "ɔtˈfɔʐɨtɕ"
+      forms:
+        "adverbial": null
+        "active": null
+        "passive": "otwarty"
+        "verbal-noun": "otwarcie"
+        "past-adverbial": "otworzywszy"
+      ipas:
+        "passive": "ɔtˈfartɨ"
+        "verbal-noun": "ɔtˈfartɕɛ"
+        "past-adverbial": "ɔtfɔˈʐɨfʂɨ"
+    - lemma: "zamknąć"
+      key: "zamknac"
+      ipa: "ˈzamknɔɲtɕ"
+      forms:
+        "adverbial": null
+        "active": null
+        "passive": "zamknięty"
+        "verbal-noun": "zamknięcie"
+        "past-adverbial": "zamknąwszy"
+      ipas:
+        "passive": "zamˈkɲɛntɨ"
+        "verbal-noun": "zamˈkɲɛɲtɕɛ"
+        "past-adverbial": "zamˈknɔ̃fʂɨ"
+    - lemma: "sprzedać"
+      key: "sprzedac"
+      ipa: "ˈspʂɛdatɕ"
+      forms:
+        "adverbial": null
+        "active": null
+        "passive": "sprzedany"
+        "verbal-noun": "sprzedanie"
+        "past-adverbial": "sprzedawszy"
+      ipas:
+        "passive": "spʂɛˈdanɨ"
+        "verbal-noun": "spʂɛˈdaɲɛ"
+        "past-adverbial": "spʂɛˈdafʂɨ"
+    - lemma: "zobaczyć"
+      key: "zobaczyc"
+      ipa: "zɔˈbatʂɨtɕ"
+      forms:
+        "adverbial": null
+        "active": null
+        "passive": "zobaczony"
+        "verbal-noun": "zobaczenie"
+        "past-adverbial": "zobaczywszy"
+      ipas:
+        "passive": "zɔbaˈtʂɔnɨ"
+        "verbal-noun": "zɔbaˈtʂɛɲɛ"
+        "past-adverbial": "zɔbaˈtʂɨfʂɨ"

@@ -1,0 +1,30 @@
+schema: 1
+id: "pl-en-grammar-relative-clauses"
+kind: "layer"
+core: "pl-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Which, who: relative pronouns"
+license: "CC-BY-SA-4.0"
+description: "3 pronouns that begin a clause or ask a question and are declined like an adjective: który, which or who, jaki, what kind of, and czyj, whose, in 12 forms: nominative for each gender and number, and the genitive, dative, accusative and instrumental. Taken from the English Wiktionary entries and the English Wikipedia page on Polish grammar. Not yet checked by a Polish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Which, who: relative pronouns"
+  slot_name: "case, gender and number"
+  slots:
+    "nom-m": "nominative, masculine singular (the subject: who, which)"
+    "nom-f": "nominative, feminine singular"
+    "nom-n": "nominative, neuter singular"
+    "nom-men": "nominative plural for men or a mixed group"
+    "nom-other": "nominative plural for women and things"
+    "gen-m": "genitive, masculine and neuter singular"
+    "gen-f": "genitive, feminine singular"
+    "gen-pl": "genitive plural"
+    "dat-m": "dative, masculine and neuter singular"
+    "acc-f": "accusative, feminine singular (the object)"
+    "ins-m": "instrumental, masculine and neuter singular"
+    "ins-f": "instrumental, feminine singular"
+  entries:
+    "ktory": "which; who; that (the usual relative pronoun, declined like an adjective)"
+    "jaki": "what kind of; what... like (declined like an adjective)"
+    "czyj": "whose (declined like an adjective)"
+  notes: "The usual relative pronoun is który, declined like an adjective; it means who, which or that and also which as a question word (Wikipedia, Polish grammar). In a relative clause it agrees with the noun it refers to in gender and number, and its case is the case it has in its own clause: Kobieta, która mówi, jest wysoka: która is feminine singular nominative because the woman speaks; the woman whom I love is kobieta, którą kocham, with the accusative którą because the woman is the object of kocham. After a preposition the pronoun follows it in the case the preposition governs: dom, w którym mieszkała, the house in which she lived. The relative clause is set off by commas, as every subordinate clause is in written Polish (Wikipedia, Polish grammar). The table gives the nominative of every gender and number and some forms of the other cases; jaki, what kind of, and czyj, whose, are declined in the same way, and the English Wiktionary entry of each gives the full table. Every form here is copied from it. When the antecedent is itself a pronoun, the relative pronoun used is kto or co instead of który, as in ten kto, he who, and to co, that which; they are in the next deck."
