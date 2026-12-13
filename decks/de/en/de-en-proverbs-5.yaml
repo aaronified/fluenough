@@ -1,0 +1,159 @@
+# Layer for de-proverbs-5: each saying's English gloss from its Wiktionary entry, and Wiktionary glosses of its words.
+schema: 1
+id: "de-en-proverbs-5"
+kind: "layer"
+core: "de-proverbs-5"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 5"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "17 German sayings from English Wiktionary's proverb entries, each with the entry's own English gloss. Not yet checked by a German speaker: please report any mistake."
+
+cards:
+  "de-9900":
+    native: "better safe than sorry"
+    bases:
+      "Vorsicht": { meaning: "beware!, caution!, careful!" }
+      "ist": { meaning: "to be" }
+      "besser": { meaning: "good" }
+      "als": { meaning: "at the same moment, when, while, as" }
+      "Nachsicht": { meaning: "forgiveness, clemency" }
+  "de-9901":
+    native: "good things are worth patience"
+    bases:
+      "gut": { meaning: "good" }
+      "Ding": { meaning: "thing" }
+      "will": { meaning: "to want" }
+      "Weile": { meaning: "while" }
+      "haben": { meaning: "to have" }
+  "de-9902":
+    native: "experience is the best teacher (experimentation and hands-on experience is more valuable than theorizing)"
+    bases:
+      "Probieren": { meaning: "to try" }
+      "geht": { meaning: "to go, to walk" }
+      "über": { meaning: "over, above, about" }
+      "Studieren": { meaning: "to study at university or college level" }
+  "de-9903":
+    native: "many a mickle makes a muckle"
+    bases:
+      "Kleinvieh": { meaning: "small livestock, such as sheep, rabbits, chickens" }
+      "macht": { meaning: "to make, to produce, to create" }
+      "auch": { meaning: "also, too, as well" }
+      "Mist": { meaning: "manure" }
+  "de-9904":
+    native: "little strokes fell great oaks"
+    bases:
+      "steter": { meaning: "steady" }
+      "Tropfen": { meaning: "drop" }
+      "höhlt": { meaning: "to hollow out" }
+      "den": { meaning: "the" }
+      "Stein": { meaning: "stone, rock" }
+  "de-9905":
+    native: "nothing new under the sun"
+    bases:
+      "nichts": { meaning: "nothing" }
+      "Neues": { meaning: "nominalization of neues: something new" }
+      "unter": { meaning: "under" }
+      "der": { meaning: "the" }
+      "Sonne": { meaning: "a sun" }
+  "de-9906":
+    native: "a sorrow shared is a sorrow halved"
+    bases:
+      "geteiltes": { meaning: "shared, split" }
+      "Leid": { meaning: "woe, grief, distress, sorrow, suffering, affliction" }
+      "ist": { meaning: "to be" }
+      "halbes": { meaning: "half, halfway" }
+  "de-9907":
+    native: "clothes make the man, clothes maketh the man"
+    bases:
+      "Kleider": { meaning: "dress, gown" }
+      "machen": { meaning: "to make, to produce, to create" }
+      "Leute": { meaning: "people, folk, peeps, guys" }
+  "de-9908":
+    native: "the mills of the gods grind slowly"
+    bases:
+      "Gottes": { meaning: "god" }
+      "Mühlen": { meaning: "mill, grinder" }
+      "mahlen": { meaning: "to grind" }
+      "langsam": { meaning: "slow" }
+  "de-9909":
+    native: "brevity is the soul of wit"
+    bases:
+      "in": { meaning: "in, inside, within, at" }
+      "der": { meaning: "the" }
+      "Kürze": { meaning: "brevity" }
+      "liegt": { meaning: "to lie" }
+      "die": { meaning: "the" }
+      "Würze": { meaning: "spice, aroma" }
+  "de-9910":
+    native: "with friends like these who needs enemies"
+    bases:
+      "wer": { meaning: "who" }
+      "solche": { meaning: "such" }
+      "Freunde": { meaning: "friends" }
+      "hat": { meaning: "to have" }
+      "braucht": { meaning: "to need, to be in need of, to require" }
+      "keine": { meaning: "no" }
+      "Feinde": { meaning: "enemy, fiend, foe" }
+  "de-9911":
+    native: "every Jack has his Jill"
+    bases:
+      "auf": { meaning: "on, upon" }
+      "jeden": { meaning: "each" }
+      "Topf": { meaning: "pot, jar" }
+      "passt": { meaning: "to fit" }
+      "ein": { meaning: "a, an" }
+      "Deckel": { meaning: "lid, cap" }
+  "de-9912":
+    native: "better late than never; forbearance is not acquittance; postponed is not abandoned"
+    bases:
+      "aufgeschoben": { meaning: "to push open" }
+      "ist": { meaning: "to be" }
+      "nicht": { meaning: "not, non-" }
+      "aufgehoben": { meaning: "to pick up" }
+  "de-9913":
+    native: "never put off until tomorrow what you can do today, there's no time like the present"
+    bases:
+      "was": { meaning: "what" }
+      "du": { meaning: "you, thou" }
+      "heute": { meaning: "today" }
+      "kannst": { meaning: "to be able, to have the possibility of, can" }
+      "besorgen": { meaning: "to take care of, deal with, to manage" }
+      "das": { meaning: "the" }
+      "verschiebe": { meaning: "to move, to shift" }
+      "nicht": { meaning: "not, non-" }
+      "auf": { meaning: "on, upon" }
+      "morgen": { meaning: "tomorrow" }
+  "de-9914":
+    native: "if you lie down with dogs, you get up with fleas"
+    bases:
+      "wer": { meaning: "who" }
+      "den": { meaning: "the" }
+      "Hund": { meaning: "dog, hound" }
+      "ins": { meaning: "in, inside, within, at" }
+      "Bett": { meaning: "bed" }
+      "lässt": { meaning: "to allow" }
+      "steht": { meaning: "to stand" }
+      "mit": { meaning: "with" }
+      "Flöhen": { meaning: "flea" }
+      "auf": { meaning: "on, upon" }
+  "de-9915":
+    native: "the pot calling the kettle black"
+    bases:
+      "ein": { meaning: "a, an" }
+      "Esel": { meaning: "ass, donkey" }
+      "schimpft": { meaning: "to tell off, to scold, to yell at" }
+      "den": { meaning: "the" }
+      "andern": { meaning: "another, others" }
+      "Langohr": { meaning: "a long ear" }
+  "de-9916":
+    native: "speak of the devil"
+    bases:
+      "wenn": { meaning: "when, whenever" }
+      "man": { meaning: "one, you, they" }
+      "vom": { meaning: "from" }
+      "Teufel": { meaning: "the Devil, Satan" }
+      "spricht": { meaning: "to speak" }
+      "dann": { meaning: "then, after that" }
+      "kommt": { meaning: "to come" }
+      "er": { meaning: "he" }
