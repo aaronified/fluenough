@@ -1,0 +1,141 @@
+# Polish B1 grammar unit pl-grammar-aspect (aspect pairs). Sources read: en.wikipedia.org 'Polish grammar' (Verbs: imperfective and perfective verbs, the pairs, no present tense of a perfective verb, the simple future of a perfective verb, the imperative and politeness) and 'Polish morphology' (Verbs: the present tense, or future tense of perfective verbs, follows pattern 1 or 2), and the conjugation table and head line in the en.wiktionary.org entry of each verb (kaikki.org dump, 2026-12-13), which name the partner. Only pairs of which the course teaches both verbs are listed.
+schema: 1
+id: "pl-grammar-aspect"
+part: "core"
+kind: "grammar"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["imperfective", "perfective", "impf-ja", "pf-ja"]
+  entries:
+    - lemma: "robić"
+      key: "robic"
+      ipa: "ˈrɔbitɕ"
+      forms:
+        "imperfective": "robić"
+        "perfective": "zrobić"
+        "impf-ja": "robię"
+        "pf-ja": "zrobię"
+      ipas:
+        "imperfective": "ˈrɔbitɕ"
+        "perfective": "ˈzrɔbitɕ"
+        "impf-ja": "ˈrɔbjɛ"
+        "pf-ja": "ˈzrɔbjɛ"
+    - lemma: "widzieć"
+      key: "widziec"
+      ipa: "ˈvidʑɛtɕ"
+      forms:
+        "imperfective": "widzieć"
+        "perfective": "zobaczyć"
+        "impf-ja": "widzę"
+        "pf-ja": "zobaczę"
+      ipas:
+        "imperfective": "ˈvidʑɛtɕ"
+        "perfective": "zɔˈbatʂɨtɕ"
+        "impf-ja": "ˈvidzɛ"
+        "pf-ja": "zɔˈbatʂɛ"
+    - lemma: "kupować"
+      key: "kupowac"
+      ipa: "kuˈpɔvatɕ"
+      forms:
+        "imperfective": "kupować"
+        "perfective": "kupić"
+        "impf-ja": "kupuję"
+        "pf-ja": "kupię"
+      ipas:
+        "imperfective": "kuˈpɔvatɕ"
+        "perfective": "ˈkupitɕ"
+        "impf-ja": "kuˈpujɛ"
+        "pf-ja": "ˈkupjɛ"
+    - lemma: "sprzedawać"
+      key: "sprzedawac"
+      ipa: "spʂɛˈdavatɕ"
+      forms:
+        "imperfective": "sprzedawać"
+        "perfective": "sprzedać"
+        "impf-ja": "sprzedaję"
+        "pf-ja": "sprzedam"
+      ipas:
+        "imperfective": "spʂɛˈdavatɕ"
+        "perfective": "ˈspʂɛdatɕ"
+        "impf-ja": "spʂɛˈdajɛ"
+        "pf-ja": "ˈspʂɛdam"
+    - lemma: "dawać"
+      key: "dawac"
+      ipa: "ˈdavatɕ"
+      forms:
+        "imperfective": "dawać"
+        "perfective": "dać"
+        "impf-ja": "daję"
+        "pf-ja": "dam"
+      ipas:
+        "imperfective": "ˈdavatɕ"
+        "perfective": "datɕ"
+        "impf-ja": "ˈdajɛ"
+        "pf-ja": "dam"
+    - lemma: "brać"
+      key: "brac"
+      ipa: "bratɕ"
+      forms:
+        "imperfective": "brać"
+        "perfective": "wziąć"
+        "impf-ja": "biorę"
+        "pf-ja": "wezmę"
+      ipas:
+        "imperfective": "bratɕ"
+        "perfective": "vʑɔɲtɕ"
+        "impf-ja": "ˈbjɔrɛ"
+        "pf-ja": "ˈvɛzmɛ"
+    - lemma: "otwierać"
+      key: "otwierac"
+      ipa: "ɔtˈfjɛratɕ"
+      forms:
+        "imperfective": "otwierać"
+        "perfective": "otworzyć"
+        "impf-ja": "otwieram"
+        "pf-ja": "otworzę"
+      ipas:
+        "imperfective": "ɔtˈfjɛratɕ"
+        "perfective": "ɔtˈfɔʐɨtɕ"
+        "impf-ja": "ɔtˈfjɛram"
+        "pf-ja": "ɔtˈfɔʐɛ"
+    - lemma: "zamykać"
+      key: "zamykac"
+      ipa: "zaˈmɨkatɕ"
+      forms:
+        "imperfective": "zamykać"
+        "perfective": "zamknąć"
+        "impf-ja": "zamykam"
+        "pf-ja": "zamknę"
+      ipas:
+        "imperfective": "zaˈmɨkatɕ"
+        "perfective": "ˈzamknɔɲtɕ"
+        "impf-ja": "zaˈmɨkam"
+        "pf-ja": "ˈzamknɛ"
+    - lemma: "wracać"
+      key: "wracac"
+      ipa: "ˈvratsatɕ"
+      forms:
+        "imperfective": "wracać"
+        "perfective": "wrócić"
+        "impf-ja": "wracam"
+        "pf-ja": "wrócę"
+      ipas:
+        "imperfective": "ˈvratsatɕ"
+        "perfective": "ˈvrutɕitɕ"
+        "impf-ja": "ˈvratsam"
+        "pf-ja": "ˈvrutsɛ"
+    - lemma: "jechać"
+      key: "jechac"
+      ipa: "ˈjɛxatɕ"
+      forms:
+        "imperfective": "jechać"
+        "perfective": "pojechać"
+        "impf-ja": "jadę"
+        "pf-ja": "pojadę"
+      ipas:
+        "imperfective": "ˈjɛxatɕ"
+        "perfective": "pɔˈjɛxatɕ"
+        "impf-ja": "ˈjadɛ"
+        "pf-ja": "pɔˈjadɛ"

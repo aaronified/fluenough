@@ -1,0 +1,374 @@
+# Polish B1 grammar unit pl-grammar-comparison (comparison). Sources read: en.wikipedia.org 'Polish morphology' (Adjectives: the comparative in -szy or -iejszy, the superlative with naj-, the dropped -ki and -oki, the irregular comparatives, bardziej and najbardziej) and 'Polish grammar' (Adjectives), and the head line of the en.wiktionary.org entry of each adjective, which gives the comparative and the superlative (kaikki.org dump, 2026-12-13). Forms are copied, none is composed.
+schema: 1
+id: "pl-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["positive", "comparative", "superlative"]
+  entries:
+    - lemma: "dobry"
+      key: "dobry"
+      ipa: "ˈdɔbrɨ"
+      forms:
+        "positive": "dobry"
+        "comparative": "lepszy"
+        "superlative": "najlepszy"
+      ipas:
+        "positive": "ˈdɔbrɨ"
+        "comparative": "ˈlɛpʂɨ"
+        "superlative": "najˈlɛpʂɨ"
+    - lemma: "zły"
+      key: "zly"
+      ipa: "zwɨ"
+      forms:
+        "positive": "zły"
+        "comparative": "gorszy"
+        "superlative": "najgorszy"
+      ipas:
+        "positive": "zwɨ"
+        "comparative": "ˈɡɔrʂɨ"
+        "superlative": "najˈɡɔrʂɨ"
+    - lemma: "duży"
+      key: "duzy"
+      ipa: "ˈduʐɨ"
+      forms:
+        "positive": "duży"
+        "comparative": "większy"
+        "superlative": "największy"
+      ipas:
+        "positive": "ˈduʐɨ"
+        "comparative": "ˈvjɛŋkʂɨ"
+        "superlative": "najˈvjɛŋkʂɨ"
+    - lemma: "mały"
+      key: "maly"
+      ipa: "ˈmawɨ"
+      forms:
+        "positive": "mały"
+        "comparative": "mniejszy"
+        "superlative": "najmniejszy"
+      ipas:
+        "positive": "ˈmawɨ"
+        "comparative": "ˈmɲɛjʂɨ"
+        "superlative": "najmˈɲɛjʂɨ"
+    - lemma: "ładny"
+      key: "ladny"
+      ipa: "ˈwadnɨ"
+      forms:
+        "positive": "ładny"
+        "comparative": "ładniejszy"
+        "superlative": "najładniejszy"
+      ipas:
+        "positive": "ˈwadnɨ"
+        "comparative": "waˈdɲɛjʂɨ"
+        "superlative": "najwaˈdɲɛjʂɨ"
+    - lemma: "brzydki"
+      key: "brzydki"
+      ipa: "ˈbʐɨtki"
+      forms:
+        "positive": "brzydki"
+        "comparative": "brzydszy"
+        "superlative": "najbrzydszy"
+      ipas:
+        "positive": "ˈbʐɨtki"
+        "comparative": "ˈbʐɨtʂɨ"
+        "superlative": "najbˈʐɨtʂɨ"
+    - lemma: "nowy"
+      key: "nowy"
+      ipa: "ˈnɔvɨ"
+      forms:
+        "positive": "nowy"
+        "comparative": "nowszy"
+        "superlative": "najnowszy"
+      ipas:
+        "positive": "ˈnɔvɨ"
+        "comparative": "ˈnɔfʂɨ"
+        "superlative": "najˈnɔfʂɨ"
+    - lemma: "stary"
+      key: "stary"
+      ipa: "ˈstarɨ"
+      forms:
+        "positive": "stary"
+        "comparative": "starszy"
+        "superlative": "najstarszy"
+      ipas:
+        "positive": "ˈstarɨ"
+        "comparative": "ˈstarʂɨ"
+        "superlative": "najsˈtarʂɨ"
+    - lemma: "młody"
+      key: "mlody"
+      ipa: "ˈmwɔdɨ"
+      forms:
+        "positive": "młody"
+        "comparative": "młodszy"
+        "superlative": "najmłodszy"
+      ipas:
+        "positive": "ˈmwɔdɨ"
+        "comparative": "ˈmwɔtʂɨ"
+        "superlative": "najmˈwɔtʂɨ"
+    - lemma: "długi"
+      key: "dlugi"
+      ipa: "ˈdwuɡi"
+      forms:
+        "positive": "długi"
+        "comparative": "dłuższy"
+        "superlative": "najdłuższy"
+      ipas:
+        "positive": "ˈdwuɡi"
+        "comparative": "ˈdwuʂʂɨ"
+        "superlative": "najˈdwuʂʂɨ"
+    - lemma: "krótki"
+      key: "krotki"
+      ipa: "ˈkrutki"
+      forms:
+        "positive": "krótki"
+        "comparative": "krótszy"
+        "superlative": "najkrótszy"
+      ipas:
+        "positive": "ˈkrutki"
+        "comparative": "ˈkrutʂɨ"
+        "superlative": "najˈkrutʂɨ"
+    - lemma: "wysoki"
+      key: "wysoki"
+      ipa: "vɨˈsɔki"
+      forms:
+        "positive": "wysoki"
+        "comparative": "wyższy"
+        "superlative": "najwyższy"
+      ipas:
+        "positive": "vɨˈsɔki"
+        "comparative": "ˈvɨʂʂɨ"
+        "superlative": "najˈvɨʂʂɨ"
+    - lemma: "niski"
+      key: "niski"
+      ipa: "ˈɲiski"
+      forms:
+        "positive": "niski"
+        "comparative": "niższy"
+        "superlative": "najniższy"
+      ipas:
+        "positive": "ˈɲiski"
+        "comparative": "ˈɲiʂʂɨ"
+        "superlative": "najˈɲiʂʂɨ"
+    - lemma: "szeroki"
+      key: "szeroki"
+      ipa: "ʂɛˈrɔki"
+      forms:
+        "positive": "szeroki"
+        "comparative": "szerszy"
+        "superlative": "najszerszy"
+      ipas:
+        "positive": "ʂɛˈrɔki"
+        "comparative": "ˈʂɛrʂɨ"
+        "superlative": "najˈʂɛrʂɨ"
+    - lemma: "wąski"
+      key: "waski"
+      ipa: "ˈvɔ̃ski"
+      forms:
+        "positive": "wąski"
+        "comparative": "węższy"
+        "superlative": "najwęższy"
+      ipas:
+        "positive": "ˈvɔ̃ski"
+        "comparative": "ˈvɛ̃ʂʂɨ"
+        "superlative": "najˈvɛ̃ʂʂɨ"
+    - lemma: "szybki"
+      key: "szybki"
+      ipa: "ˈʂɨpki"
+      forms:
+        "positive": "szybki"
+        "comparative": "szybszy"
+        "superlative": "najszybszy"
+      ipas:
+        "positive": "ˈʂɨpki"
+        "comparative": "ˈʂɨpʂɨ"
+        "superlative": "najˈʂɨpʂɨ"
+    - lemma: "wolny"
+      key: "wolny"
+      ipa: "ˈvɔlnɨ"
+      forms:
+        "positive": "wolny"
+        "comparative": ["wolniejszy", "bardziej wolny"]
+        "superlative": ["najwolniejszy", "najbardziej wolny"]
+      ipas:
+        "positive": "ˈvɔlnɨ"
+        "comparative": "vɔlˈɲɛjʂɨ"
+        "superlative": "najvɔlˈɲɛjʂɨ"
+    - lemma: "drogi"
+      key: "drogi"
+      ipa: "ˈdrɔɡi"
+      forms:
+        "positive": "drogi"
+        "comparative": "droższy"
+        "superlative": "najdroższy"
+      ipas:
+        "positive": "ˈdrɔɡi"
+        "comparative": "ˈdrɔʂʂɨ"
+        "superlative": "najˈdrɔʂʂɨ"
+    - lemma: "tani"
+      key: "tani"
+      ipa: "ˈtaɲi"
+      forms:
+        "positive": "tani"
+        "comparative": "tańszy"
+        "superlative": "najtańszy"
+      ipas:
+        "positive": "ˈtaɲi"
+        "comparative": "ˈtaɲʂɨ"
+        "superlative": "najˈtaɲʂɨ"
+    - lemma: "ciężki"
+      key: "ciezki"
+      ipa: "ˈtɕɛ̃ʂki"
+      forms:
+        "positive": "ciężki"
+        "comparative": "cięższy"
+        "superlative": "najcięższy"
+      ipas:
+        "positive": "ˈtɕɛ̃ʂki"
+        "comparative": "ˈtɕɛ̃ʂʂɨ"
+        "superlative": "najˈtɕɛ̃ʂʂɨ"
+    - lemma: "łatwy"
+      key: "latwy"
+      ipa: "ˈwatfɨ"
+      forms:
+        "positive": "łatwy"
+        "comparative": "łatwiejszy"
+        "superlative": "najłatwiejszy"
+      ipas:
+        "positive": "ˈwatfɨ"
+        "comparative": "watˈfjɛjʂɨ"
+        "superlative": "najwatˈfjɛjʂɨ"
+    - lemma: "trudny"
+      key: "trudny"
+      ipa: "ˈtrudnɨ"
+      forms:
+        "positive": "trudny"
+        "comparative": "trudniejszy"
+        "superlative": "najtrudniejszy"
+      ipas:
+        "positive": "ˈtrudnɨ"
+        "comparative": "truˈdɲɛjʂɨ"
+        "superlative": "najtruˈdɲɛjʂɨ"
+    - lemma: "zimny"
+      key: "zimny"
+      ipa: "ˈʑimnɨ"
+      forms:
+        "positive": "zimny"
+        "comparative": "zimniejszy"
+        "superlative": "najzimniejszy"
+      ipas:
+        "positive": "ˈʑimnɨ"
+        "comparative": "ʑimˈɲɛjʂɨ"
+        "superlative": "najʑimˈɲɛjʂɨ"
+    - lemma: "ciepły"
+      key: "cieply"
+      ipa: "ˈtɕɛpwɨ"
+      forms:
+        "positive": "ciepły"
+        "comparative": "cieplejszy"
+        "superlative": "najcieplejszy"
+      ipas:
+        "positive": "ˈtɕɛpwɨ"
+        "comparative": "tɕɛˈplɛjʂɨ"
+        "superlative": "najtɕɛˈplɛjʂɨ"
+    - lemma: "gorący"
+      key: "goracy"
+      ipa: "ɡɔˈrɔntsɨ"
+      forms:
+        "positive": "gorący"
+        "comparative": "gorętszy"
+        "superlative": "najgorętszy"
+      ipas:
+        "positive": "ɡɔˈrɔntsɨ"
+        "comparative": "ɡɔˈrɛntʂɨ"
+        "superlative": "najɡɔˈrɛntʂɨ"
+    - lemma: "czysty"
+      key: "czysty"
+      ipa: "ˈtʂɨstɨ"
+      forms:
+        "positive": "czysty"
+        "comparative": ["czystszy", "czyściejszy"]
+        "superlative": ["najczystszy", "najczyściejszy"]
+      ipas:
+        "positive": "ˈtʂɨstɨ"
+        "comparative": "ˈtʂɨstʂɨ"
+        "superlative": "najˈtʂɨstʂɨ"
+    - lemma: "brudny"
+      key: "brudny"
+      ipa: "ˈbrudnɨ"
+      forms:
+        "positive": "brudny"
+        "comparative": "brudniejszy"
+        "superlative": "najbrudniejszy"
+      ipas:
+        "positive": "ˈbrudnɨ"
+        "comparative": "bruˈdɲɛjʂɨ"
+        "superlative": "najbruˈdɲɛjʂɨ"
+    - lemma: "ciemny"
+      key: "ciemny"
+      ipa: "ˈtɕɛmnɨ"
+      forms:
+        "positive": "ciemny"
+        "comparative": "ciemniejszy"
+        "superlative": "najciemniejszy"
+      ipas:
+        "positive": "ˈtɕɛmnɨ"
+        "comparative": "tɕɛmˈɲɛjʂɨ"
+        "superlative": "najtɕɛmˈɲɛjʂɨ"
+    - lemma: "jasny"
+      key: "jasny"
+      ipa: "ˈjasnɨ"
+      forms:
+        "positive": "jasny"
+        "comparative": "jaśniejszy"
+        "superlative": "najjaśniejszy"
+      ipas:
+        "positive": "ˈjasnɨ"
+        "comparative": "jaˈɕɲɛjʂɨ"
+        "superlative": "najjaˈɕɲɛjʂɨ"
+    - lemma: "szczęśliwy"
+      key: "szczesliwy"
+      ipa: "ʂtʂɛ̃ˈɕlivɨ"
+      forms:
+        "positive": "szczęśliwy"
+        "comparative": "szczęśliwszy"
+        "superlative": "najszczęśliwszy"
+      ipas:
+        "positive": "ʂtʂɛ̃ˈɕlivɨ"
+        "comparative": "ʂtʂɛ̃ˈɕlifʂɨ"
+        "superlative": "najʂtʂɛ̃ˈɕlifʂɨ"
+    - lemma: "zmęczony"
+      key: "zmeczony"
+      ipa: "zmɛnˈtʂɔnɨ"
+      forms:
+        "positive": "zmęczony"
+        "comparative": "bardziej zmęczony"
+        "superlative": "najbardziej zmęczony"
+      ipas:
+        "positive": "zmɛnˈtʂɔnɨ"
+        "comparative": "ˈbardʑɛj zmɛnˈtʂɔnɨ"
+        "superlative": "najˈbardʑɛj zmɛnˈtʂɔnɨ"
+    - lemma: "mokry"
+      key: "mokry"
+      ipa: "ˈmɔkrɨ"
+      forms:
+        "positive": "mokry"
+        "comparative": "bardziej mokry"
+        "superlative": "najbardziej mokry"
+      ipas:
+        "positive": "ˈmɔkrɨ"
+        "comparative": "ˈbardʑɛj ˈmɔkrɨ"
+        "superlative": "najˈbardʑɛj ˈmɔkrɨ"
+    - lemma: "pusty"
+      key: "pusty"
+      ipa: "ˈpustɨ"
+      forms:
+        "positive": "pusty"
+        "comparative": "bardziej pusty"
+        "superlative": "najbardziej pusty"
+      ipas:
+        "positive": "ˈpustɨ"
+        "comparative": "ˈbardʑɛj ˈpustɨ"
+        "superlative": "najˈbardʑɛj ˈpustɨ"
