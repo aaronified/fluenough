@@ -1,0 +1,29 @@
+schema: 1
+id: "ru-en-grammar-future"
+kind: "layer"
+core: "ru-grammar-future"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The future tense"
+license: "CC-BY-SA-4.0"
+description: "7 perfective verbs in the simple future and one imperfective verb in the compound future, from Wiktionary's conjugation tables. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Future tense"
+  slot_name: "person"
+  slots:
+    "ya": "I (я (ya))"
+    "ty": "you, one person (ты (ty))"
+    "on": "he, she or it (он (on), она (ona), оно (ono))"
+    "my": "we (мы (my))"
+    "vy": "you, more than one person or polite (вы (vy))"
+    "oni": "they (они (oni))"
+  entries:
+    "sdelat": "to make, to do"
+    "uznat": "to learn, to find out, to hear"
+    "skazat": "to say, to tell"
+    "poyti": "to go"
+    "prozhit": "to live, to outlast"
+    "porabotat": "to work for some time, to do some work, to put in some work"
+    "podumat": "to think, to have a think, to consider, to reflect, to ponder"
+    "chitat": "to read"
+  notes: "The English Wikipedia page on Russian grammar says the future has two forms. The simple future is formed by perfective verbs with the personal endings: она (ona) прочитает (prochitayet) 'she will read (it through)'. The compound future is formed by imperfective verbs: a future form of быть (byt') 'to be' and the infinitive of the imperfective verb, она (ona) будет (budet) читать (chitat') 'she will be reading', without any assurance that the action will be completed. The last row of the table shows the compound future of читать (chitat'). The other rows are perfective verbs; their forms are those of the English Wiktionary entry of each verb (the future, which for a perfective verb has the same endings as the present of an imperfective one). Sources: English Wikipedia, Russian grammar, section Present-future tense; the English Wiktionary entry of each verb."

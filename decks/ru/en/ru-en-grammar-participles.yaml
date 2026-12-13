@@ -1,0 +1,29 @@
+schema: 1
+id: "ru-en-grammar-participles"
+kind: "layer"
+core: "ru-grammar-participles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Participles"
+license: "CC-BY-SA-4.0"
+description: "Ten verbs with their participles, from Wiktionary's conjugation tables; an empty cell means Wiktionary gives none. Wiktionary lists some of these forms although they are rare in use. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Participles"
+  slot_name: "participle"
+  slots:
+    "active-present": "active present participle (who is doing)"
+    "active-past": "active past participle (who did)"
+    "passive-present": "passive present participle (being done)"
+    "passive-past": "passive past participle (done)"
+  entries:
+    "delat": "to make, to do"
+    "znat": "to know: to be familiar with or accustomed to a person, place, or thing"
+    "govorit": "to speak, to talk"
+    "idti": "to go"
+    "videt": "to see"
+    "zhit": "to live"
+    "rabotat": "to work"
+    "dumat": "to think"
+    "spat": "to sleep"
+    "zhdat": "to wait for"
+  notes: "Russian adjectival participles can be active or passive, say the English Wikipedia page on Russian grammar; imperfective ones can have present or past tense, while perfective ones in the classical language can be only past. As adjectives they are declined by case, number and gender. The table shows each participle as the English Wiktionary entry of the verb gives it; where Wiktionary gives none (shown by a dash there) the cell is empty. Sources: English Wikipedia, Russian grammar, section Adjectival participle; the English Wiktionary entry of each verb."

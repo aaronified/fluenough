@@ -1,0 +1,154 @@
+# Sources read: the English Wikipedia page "Russian grammar" and the entries of the English Wiktionary (CC BY-SA), whose tables give every form.
+schema: 1
+id: "ru-grammar-aspect"
+part: "core"
+kind: "grammar"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["imperfective", "perfective"]
+  entries:
+    - lemma: "делать"
+      key: "delat"
+      reading: "delat'"
+      ipa: "ˈdʲelətʲ"
+      forms:
+        "imperfective": "делать"
+        "perfective": "сделать"
+      readings:
+        "imperfective": "delat'"
+        "perfective": "sdelat'"
+      ipas:
+        "imperfective": "ˈdʲelətʲ"
+        "perfective": "ˈzdʲelətʲ"
+    - lemma: "знать"
+      key: "znat"
+      reading: "znat'"
+      ipa: "znatʲ"
+      forms:
+        "imperfective": "знать"
+        "perfective": "узнать"
+      readings:
+        "imperfective": "znat'"
+        "perfective": "uznat'"
+      ipas:
+        "imperfective": "znatʲ"
+        "perfective": "ʊˈznatʲ"
+    - lemma: "говорить"
+      key: "govorit"
+      reading: "govorit'"
+      ipa: "ɡəvɐˈrʲitʲ"
+      forms:
+        "imperfective": "говорить"
+        "perfective": "сказать"
+      readings:
+        "imperfective": "govorit'"
+        "perfective": "skazat'"
+      ipas:
+        "imperfective": "ɡəvɐˈrʲitʲ"
+        "perfective": "skɐˈzatʲ"
+    - lemma: "идти"
+      key: "idti"
+      reading: "idti"
+      ipa: "ɪtˈtʲi"
+      forms:
+        "imperfective": "идти"
+        "perfective": "пойти"
+      readings:
+        "imperfective": "idti"
+        "perfective": "poyti"
+      ipas:
+        "imperfective": "ɪtˈtʲi"
+        "perfective": "pɐjˈtʲi"
+    - lemma: "жить"
+      key: "zhit"
+      reading: "zhit'"
+      ipa: "ʐɨtʲ"
+      forms:
+        "imperfective": "жить"
+        "perfective": "прожить"
+      readings:
+        "imperfective": "zhit'"
+        "perfective": "prozhit'"
+      ipas:
+        "imperfective": "ʐɨtʲ"
+        "perfective": "prɐˈʐɨtʲ"
+    - lemma: "работать"
+      key: "rabotat"
+      reading: "rabotat'"
+      ipa: "rɐˈbotətʲ"
+      forms:
+        "imperfective": "работать"
+        "perfective": "поработать"
+      readings:
+        "imperfective": "rabotat'"
+        "perfective": "porabotat'"
+      ipas:
+        "imperfective": "rɐˈbotətʲ"
+        "perfective": "pərɐˈbotətʲ"
+    - lemma: "думать"
+      key: "dumat"
+      reading: "dumat'"
+      ipa: "ˈdumətʲ"
+      forms:
+        "imperfective": "думать"
+        "perfective": "подумать"
+      readings:
+        "imperfective": "dumat'"
+        "perfective": "podumat'"
+      ipas:
+        "imperfective": "ˈdumətʲ"
+        "perfective": "pɐˈdumətʲ"
+    - lemma: "спать"
+      key: "spat"
+      reading: "spat'"
+      ipa: "spatʲ"
+      forms:
+        "imperfective": "спать"
+        "perfective": "поспать"
+      readings:
+        "imperfective": "spat'"
+        "perfective": "pospat'"
+      ipas:
+        "imperfective": "spatʲ"
+        "perfective": "pɐˈspatʲ"
+    - lemma: "ждать"
+      key: "zhdat"
+      reading: "zhdat'"
+      ipa: "ʐdatʲ"
+      forms:
+        "imperfective": "ждать"
+        "perfective": "подождать"
+      readings:
+        "imperfective": "zhdat'"
+        "perfective": "podozhdat'"
+      ipas:
+        "imperfective": "ʐdatʲ"
+        "perfective": "pədɐˈʐdatʲ"
+    - lemma: "смотреть"
+      key: "smotret"
+      reading: "smotret'"
+      ipa: "smɐˈtrʲetʲ"
+      forms:
+        "imperfective": "смотреть"
+        "perfective": "посмотреть"
+      readings:
+        "imperfective": "smotret'"
+        "perfective": "posmotret'"
+      ipas:
+        "imperfective": "smɐˈtrʲetʲ"
+        "perfective": "pəsmɐˈtrʲetʲ"
+    - lemma: "играть"
+      key: "igrat"
+      reading: "igrat'"
+      ipa: "ɪˈɡratʲ"
+      forms:
+        "imperfective": "играть"
+        "perfective": "сыграть"
+      readings:
+        "imperfective": "igrat'"
+        "perfective": "sygrat'"
+      ipas:
+        "imperfective": "ɪˈɡratʲ"
+        "perfective": "sɨˈɡratʲ"

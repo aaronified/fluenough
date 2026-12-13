@@ -1,0 +1,187 @@
+# Sources read: the English Wikipedia page "Russian grammar" and the entries of the English Wiktionary (CC BY-SA), whose tables give every form.
+schema: 1
+id: "ru-grammar-cases-2"
+part: "core"
+kind: "grammar"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["genitive", "dative", "instrumental"]
+  entries:
+    - lemma: "раз"
+      key: "raz"
+      reading: "raz"
+      ipa: "ras"
+      forms:
+        "genitive": "раза"
+        "dative": "разу"
+        "instrumental": "разом"
+      readings:
+        "genitive": "raza"
+        "dative": "razu"
+        "instrumental": "razom"
+      ipas:
+        "genitive": "ˈrazə"
+        "dative": "ˈrazʊ"
+        "instrumental": "ˈrazəm"
+    - lemma: "время"
+      key: "vremya"
+      reading: "vremya"
+      ipa: "ˈvrʲemʲə"
+      forms:
+        "genitive": "времени"
+        "dative": "времени"
+        "instrumental": "временем"
+      readings:
+        "genitive": "vremeni"
+        "dative": "vremeni"
+        "instrumental": "vremenem"
+      ipas:
+        "genitive": "ˈvrʲemʲɪnʲɪ"
+        "dative": "ˈvrʲemʲɪnʲɪ"
+        "instrumental": "ˈvrʲemʲɪnʲɪm"
+    - lemma: "правда"
+      key: "pravda"
+      reading: "pravda"
+      ipa: "ˈpravdə"
+      forms:
+        "genitive": "правды"
+        "dative": "правде"
+        "instrumental": "правдой"
+      readings:
+        "genitive": "pravdy"
+        "dative": "pravde"
+        "instrumental": "pravdoy"
+      ipas:
+        "genitive": "ˈpravdɨ"
+        "dative": "ˈpravdʲɪ"
+        "instrumental": "ˈpravdəj"
+    - lemma: "день"
+      key: "den"
+      reading: "den'"
+      ipa: "dʲenʲ"
+      forms:
+        "genitive": "дня"
+        "dative": "дню"
+        "instrumental": "днём"
+      readings:
+        "genitive": "dnya"
+        "dative": "dnyu"
+        "instrumental": "dnyom"
+      ipas:
+        "genitive": "dnʲa"
+        "dative": "dnʲu"
+        "instrumental": "dnʲom"
+    - lemma: "мама"
+      key: "mama"
+      reading: "mama"
+      ipa: "ˈmamə"
+      forms:
+        "genitive": "мамы"
+        "dative": "маме"
+        "instrumental": "мамой"
+      readings:
+        "genitive": "mamy"
+        "dative": "mame"
+        "instrumental": "mamoy"
+      ipas:
+        "genitive": "ˈmamɨ"
+        "dative": "ˈmamʲɪ"
+        "instrumental": "ˈmaməj"
+    - lemma: "отец"
+      key: "otets"
+      reading: "otets"
+      ipa: "ɐˈtʲets"
+      forms:
+        "genitive": "отца"
+        "dative": "отцу"
+        "instrumental": "отцом"
+      readings:
+        "genitive": "ottsa"
+        "dative": "ottsu"
+        "instrumental": "ottsom"
+      ipas:
+        "genitive": "ɐtˈtsa"
+        "dative": "ɐtˈtsu"
+        "instrumental": "ɐtˈtsom"
+    - lemma: "друг"
+      key: "drug"
+      reading: "drug"
+      ipa: "druk"
+      forms:
+        "genitive": "друга"
+        "dative": "другу"
+        "instrumental": "другом"
+      readings:
+        "genitive": "druga"
+        "dative": "drugu"
+        "instrumental": "drugom"
+      ipas:
+        "genitive": "ˈdruɡə"
+        "dative": "ˈdruɡʊ"
+        "instrumental": "ˈdruɡəm"
+    - lemma: "имя"
+      key: "imya"
+      reading: "imya"
+      ipa: "ˈimʲə"
+      forms:
+        "genitive": "имени"
+        "dative": "имени"
+        "instrumental": "именем"
+      readings:
+        "genitive": "imeni"
+        "dative": "imeni"
+        "instrumental": "imenem"
+      ipas:
+        "genitive": "ˈimʲɪnʲɪ"
+        "dative": "ˈimʲɪnʲɪ"
+        "instrumental": "ˈimʲɪnʲɪm"
+    - lemma: "мать"
+      key: "mat"
+      reading: "mat'"
+      ipa: "matʲ"
+      forms:
+        "genitive": "матери"
+        "dative": "матери"
+        "instrumental": "матерью"
+      readings:
+        "genitive": "materi"
+        "dative": "materi"
+        "instrumental": "mater'yu"
+      ipas:
+        "genitive": "ˈmatʲɪrʲɪ"
+        "dative": "ˈmatʲɪrʲɪ"
+        "instrumental": "ˈmatʲɪrʲjʊ"
+    - lemma: "работа"
+      key: "rabota"
+      reading: "rabota"
+      ipa: "rɐˈbotə"
+      forms:
+        "genitive": "работы"
+        "dative": "работе"
+        "instrumental": "работой"
+      readings:
+        "genitive": "raboty"
+        "dative": "rabote"
+        "instrumental": "rabotoy"
+      ipas:
+        "genitive": "rɐˈbotɨ"
+        "dative": "rɐˈbotʲɪ"
+        "instrumental": "rɐˈbotəj"
+    - lemma: "сердце"
+      key: "serdtse"
+      reading: "serdtse"
+      ipa: "ˈsʲertsə"
+      forms:
+        "genitive": "сердца"
+        "dative": "сердцу"
+        "instrumental": "сердцем"
+      readings:
+        "genitive": "serdtsa"
+        "dative": "serdtsu"
+        "instrumental": "serdtsem"
+      ipas:
+        "genitive": "ˈsʲertsə"
+        "dative": "ˈsʲertsʊ"
+        "instrumental": "ˈsʲertsəm"

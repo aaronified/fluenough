@@ -1,0 +1,29 @@
+schema: 1
+id: "ru-en-grammar-cases-2"
+kind: "layer"
+core: "ru-grammar-cases-2"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The genitive, dative and instrumental cases"
+license: "CC-BY-SA-4.0"
+description: "Eleven nouns in the genitive, dative and instrumental singular, from Wiktionary's declension tables. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Three cases, singular"
+  slot_name: "case"
+  slots:
+    "genitive": "genitive (of, without, from; роди́тельный (roditelny))"
+    "dative": "dative (to, for; да́тельный (datelny))"
+    "instrumental": "instrumental (by, with; твори́тельный (tvoritelny))"
+  entries:
+    "raz": "time"
+    "vremya": "time"
+    "pravda": "truth"
+    "den": "day, daytime"
+    "mama": "mama, mummy, mommy, mum, mom"
+    "otets": "father"
+    "drug": "close friend"
+    "imya": "personal name, first name, Christian name, given name"
+    "mat": "mother"
+    "rabota": "work"
+    "serdtse": "heart"
+  notes: "Russian nouns have six cases (nominative, genitive, dative, accusative, instrumental and prepositional) in two numbers; the nominative, accusative and prepositional are in the first cases unit. This table gives the singular of the other three. Per the English Wikipedia page on Russian grammar, the genitive is used for possession ('of'), after numerals and quantifiers, with negated verbs to show total absence, and after prepositions such as без (bez) 'without', для (dlya) 'for', до (do) 'before', из (iz) 'from'; the dative marks the indirect object ('to'), is used in age statements (мне (mne) двадцать (dvadtsat') лет (let), 'I am 20') and impersonal clauses (мне (mne) холодно (kholodno), 'I am cold'), after the prepositions по (po) 'on' and к (k) 'toward', and with надо (nado) or нужно (nuzhno) 'need', можно (mozhno) 'allowed' and нельзя (nelzya) 'forbidden'; the instrumental marks the instrument or means ('by'), the logical subject of a passive clause, the complement of быть (byt') 'be', стать (stat') 'become' and остаться (ostatsya) 'remain', and follows the prepositions с (s) 'with', за (za) 'behind', перед (pered) 'in front of', над (nad) 'above', под (pod) 'below' and между (mezhdu) 'between'. Each form is the singular form of the case in the Wiktionary entry of the noun (its table of declension); where a noun has a rare variant the first table form is shown. The table shows masculine, feminine and neuter nouns. Sources: the English Wikipedia page on Russian grammar for the case functions; the forms are those of the English Wiktionary entry of each noun."
