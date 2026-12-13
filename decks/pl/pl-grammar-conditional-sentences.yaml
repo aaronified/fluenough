@@ -1,0 +1,113 @@
+# Polish B1 grammar unit pl-grammar-conditional: sentences. Every sentence is a Tatoeba sentence (CC BY 2.0 FR, by the user named on its card) in which every word is a word the Polish course teaches; the conditional forms are those of the table of pl-grammar-conditional. Nothing is composed.
+schema: 1
+id: "pl-grammar-conditional-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "pl-3700"
+    target: "Zrobiłbym to."
+    ipa: "ˈzrɔbiwbɨm tɔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10565733 by tokzyk, translation #3823427 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10565733)" }
+    bases: [{ word: "Zrobiłbym", ref: "pl-2075" }, { word: "to", base: "to" }]
+  - id: "pl-3701"
+    target: "Chciałabym kupić psa."
+    ipa: "ˈxtɕawabɨm ˈkupitɕ psa"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2859431 by aleksandraeska, translation #2854881 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2859431)" }
+    bases: [{ word: "Chciałabym", ref: "pl-2072" }, { word: "kupić", ref: "pl-2076" }, { word: "psa", ref: "pl-0427" }]
+  - id: "pl-3702"
+    target: "Czy chciałbyś psa?"
+    ipa: "tʂɨ ˈxtɕawbɨɕ psa"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10587071 by polski_ren, translation #3123322 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10587071)" }
+    bases: [{ word: "Czy", ref: "pl-1308" }, { word: "chciałbyś", ref: "pl-2072" }, { word: "psa", ref: "pl-0427" }]
+  - id: "pl-3703"
+    target: "Czy chciałabyś psa?"
+    ipa: "tʂɨ ˈxtɕawabɨɕ psa"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10587072 by polski_ren, translation #3123322 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10587072)" }
+    bases: [{ word: "Czy", ref: "pl-1308" }, { word: "chciałabyś", ref: "pl-2072" }, { word: "psa", ref: "pl-0427" }]
+  - id: "pl-3704"
+    target: "To byłoby dobre."
+    ipa: "tɔ ˈbɨwɔbɨ ˈdɔbrɛ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10571083 by tokzyk, translation #2891952 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10571083)" }
+    bases: [{ word: "To", base: "to" }, { word: "byłoby", ref: "pl-0400" }, { word: "dobre", ref: "pl-0009" }]
+  - id: "pl-3705"
+    target: "Kto chciałby tę pracę?"
+    ipa: "ktɔ ˈxtɕawbɨ tɛ ˈpratsɛ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4828141 by jeedrek, translation #4666520 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4828141)" }
+    bases: [{ word: "Kto", ref: "pl-1300" }, { word: "chciałby", ref: "pl-2072" }, { word: "tę", ref: "pl-1396" }, { word: "pracę", ref: "pl-2140" }]
+  - id: "pl-3706"
+    target: "Chcielibyśmy pojechać w góry."
+    ipa: "ˈxtɕɛlibɨɕmɨ pɔˈjɛxatɕ f ˈɡurɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11889975 by carlosalberto, translation #11889972 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11889975)" }
+    bases: [{ word: "Chcielibyśmy", ref: "pl-2072" }, { word: "pojechać", ref: "pl-2081" }, { word: "w", ref: "pl-2008" }, { word: "góry", ref: "pl-0422" }]
+  - id: "pl-3707"
+    target: "Mogłybyśmy być tu szczęśliwe."
+    ipa: "ˈmɔɡwɨbɨɕmɨ bɨtɕ tu ʂtʂɛ̃ˈɕlivɛ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6554075 by arie, translation #2044531 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6554075)" }
+    bases: [{ word: "Mogłybyśmy", ref: "pl-2070" }, { word: "być", ref: "pl-0400" }, { word: "tu", ref: "pl-1720" }, { word: "szczęśliwe", ref: "pl-1896" }]
+  - id: "pl-3708"
+    target: "Oni chcieliby zostać w domu."
+    ipa: "ˈɔɲi ˈxtɕɛlibɨ ˈzɔstatɕ f ˈdɔmu"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4454167 by rocco_granata, translation #3271986 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4454167)" }
+    bases: [{ word: "Oni", ref: "pl-1373" }, { word: "chcieliby", ref: "pl-2072" }, { word: "zostać", ref: "pl-2080" }, { word: "w", ref: "pl-2008" }, { word: "domu", ref: "pl-0460" }]
+  - id: "pl-3709"
+    target: "Pomógłbyś mi?"
+    ipa: "ˈpɔmuɡwbɨɕ mi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10571791 by tokzyk, translation #3392974 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10571791)" }
+    bases: [{ word: "Pomógłbyś", ref: "pl-2088" }, { word: "mi", ref: "pl-1378" }]
+  - id: "pl-3710"
+    target: "Mógłbyś zamknąć okno?"
+    ipa: "ˈmuɡwbɨɕ ˈzamknɔɲtɕ ˈɔknɔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1186311 by hebrajska, translation #1229299 by Scott, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1186311)" }
+    bases: [{ word: "Mógłbyś", ref: "pl-2070" }, { word: "zamknąć", ref: "pl-2102" }, { word: "okno", ref: "pl-0463" }]
+  - id: "pl-3711"
+    target: "Dałbym ci wszystko."
+    ipa: "ˈdawbɨm tɕi ˈfʂɨstkɔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13336010 by Radek, translation #10947793 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13336010)" }
+    bases: [{ word: "Dałbym", ref: "pl-2073" }, { word: "ci", ref: "pl-1380" }, { word: "wszystko", ref: "pl-1398" }]
+  - id: "pl-3712"
+    target: "Nie szedłbym tam."
+    ipa: "ɲɛ ˈʂɛdwbɨm tam"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6553779 by arie, translation #2546747 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6553779)" }
+    bases: [{ word: "Nie", ref: "pl-0002" }, { word: "szedłbym", ref: "pl-1651" }, { word: "tam", ref: "pl-1721" }]

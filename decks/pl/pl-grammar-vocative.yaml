@@ -1,0 +1,326 @@
+# Polish B1 grammar unit pl-grammar-vocative (vocative). Sources read: en.wikipedia.org 'Polish grammar' (Nouns: the vocative endings in the table of singular endings; Noun syntax: the use of the vocative, and the nominative in colloquial speech) and 'Polish morphology' (Nouns: the vocative of Bóg, ksiądz and soft feminine nouns), and the declension table in the en.wiktionary.org entry of each noun (kaikki.org dump, 2026-12-13). Forms are copied, none is composed.
+schema: 1
+id: "pl-grammar-vocative"
+part: "core"
+kind: "grammar"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nominative", "vocative"]
+  entries:
+    - lemma: "mama"
+      key: "mama"
+      ipa: "ˈmama"
+      forms:
+        "nominative": "mama"
+        "vocative": "mamo"
+      ipas:
+        "nominative": "ˈmama"
+        "vocative": "ˈmamɔ"
+    - lemma: "tata"
+      key: "tata"
+      ipa: "ˈtata"
+      forms:
+        "nominative": "tata"
+        "vocative": "tato"
+      ipas:
+        "nominative": "ˈtata"
+        "vocative": "ˈtatɔ"
+    - lemma: "matka"
+      key: "matka"
+      ipa: "ˈmatka"
+      forms:
+        "nominative": "matka"
+        "vocative": "matko"
+      ipas:
+        "nominative": "ˈmatka"
+        "vocative": "ˈmatkɔ"
+    - lemma: "ojciec"
+      key: "ojciec"
+      ipa: "ˈɔjtɕɛts"
+      forms:
+        "nominative": "ojciec"
+        "vocative": "ojcze"
+      ipas:
+        "nominative": "ˈɔjtɕɛts"
+        "vocative": "ˈɔjtʂɛ"
+    - lemma: "syn"
+      key: "syn"
+      ipa: "sɨn"
+      forms:
+        "nominative": "syn"
+        "vocative": "synu"
+      ipas:
+        "nominative": "sɨn"
+        "vocative": "ˈsɨnu"
+    - lemma: "córka"
+      key: "corka"
+      ipa: "ˈtsurka"
+      forms:
+        "nominative": "córka"
+        "vocative": "córko"
+      ipas:
+        "nominative": "ˈtsurka"
+        "vocative": "ˈtsurkɔ"
+    - lemma: "brat"
+      key: "brat"
+      ipa: "brat"
+      forms:
+        "nominative": "brat"
+        "vocative": "bracie"
+      ipas:
+        "nominative": "brat"
+        "vocative": "ˈbratɕɛ"
+    - lemma: "siostra"
+      key: "siostra"
+      ipa: "ˈɕɔstra"
+      forms:
+        "nominative": "siostra"
+        "vocative": "siostro"
+      ipas:
+        "nominative": "ˈɕɔstra"
+        "vocative": "ˈɕɔstrɔ"
+    - lemma: "dziadek"
+      key: "dziadek"
+      ipa: "ˈdʑadɛk"
+      forms:
+        "nominative": "dziadek"
+        "vocative": "dziadku"
+      ipas:
+        "nominative": "ˈdʑadɛk"
+        "vocative": "ˈdʑatku"
+    - lemma: "babcia"
+      key: "babcia"
+      ipa: "ˈbaptɕa"
+      forms:
+        "nominative": "babcia"
+        "vocative": "babciu"
+      ipas:
+        "nominative": "ˈbaptɕa"
+        "vocative": "ˈbaptɕu"
+    - lemma: "wnuk"
+      key: "wnuk"
+      ipa: "vnuk"
+      forms:
+        "nominative": "wnuk"
+        "vocative": "wnuku"
+      ipas:
+        "nominative": "vnuk"
+        "vocative": "ˈvnuku"
+    - lemma: "wnuczka"
+      key: "wnuczka"
+      ipa: "ˈvnutʂka"
+      forms:
+        "nominative": "wnuczka"
+        "vocative": "wnuczko"
+      ipas:
+        "nominative": "ˈvnutʂka"
+        "vocative": "ˈvnutʂkɔ"
+    - lemma: "mąż"
+      key: "maz"
+      ipa: "mɔ̃ʂ"
+      forms:
+        "nominative": "mąż"
+        "vocative": "mężu"
+      ipas:
+        "nominative": "mɔ̃ʂ"
+        "vocative": "ˈmɛ̃ʐu"
+    - lemma: "żona"
+      key: "zona"
+      ipa: "ˈʐɔna"
+      forms:
+        "nominative": "żona"
+        "vocative": "żono"
+      ipas:
+        "nominative": "ˈʐɔna"
+        "vocative": "ˈʐɔnɔ"
+    - lemma: "ciocia"
+      key: "ciocia"
+      ipa: "ˈtɕɔtɕa"
+      forms:
+        "nominative": "ciocia"
+        "vocative": "ciociu"
+      ipas:
+        "nominative": "ˈtɕɔtɕa"
+        "vocative": "ˈtɕɔtɕu"
+    - lemma: "wujek"
+      key: "wujek"
+      ipa: "ˈvujɛk"
+      forms:
+        "nominative": "wujek"
+        "vocative": "wujku"
+      ipas:
+        "nominative": "ˈvujɛk"
+        "vocative": "ˈvujku"
+    - lemma: "kuzyn"
+      key: "kuzyn"
+      ipa: "ˈkuzɨn"
+      forms:
+        "nominative": "kuzyn"
+        "vocative": "kuzynie"
+      ipas:
+        "nominative": "ˈkuzɨn"
+        "vocative": "kuˈzɨɲɛ"
+    - lemma: "kuzynka"
+      key: "kuzynka"
+      ipa: "kuˈzɨŋka"
+      forms:
+        "nominative": "kuzynka"
+        "vocative": "kuzynko"
+      ipas:
+        "nominative": "kuˈzɨŋka"
+        "vocative": "kuˈzɨŋkɔ"
+    - lemma: "szef"
+      key: "szef"
+      ipa: "ʂɛf"
+      forms:
+        "nominative": "szef"
+        "vocative": "szefie"
+      ipas:
+        "nominative": "ʂɛf"
+        "vocative": "ˈʂɛfjɛ"
+    - lemma: "lekarz"
+      key: "lekarz"
+      ipa: "ˈlɛkaʂ"
+      forms:
+        "nominative": "lekarz"
+        "vocative": "lekarzu"
+      ipas:
+        "nominative": "ˈlɛkaʂ"
+        "vocative": "lɛˈkaʐu"
+    - lemma: "nauczyciel"
+      key: "nauczyciel"
+      ipa: "nauˈtʂɨtɕɛl"
+      forms:
+        "nominative": "nauczyciel"
+        "vocative": "nauczycielu"
+      ipas:
+        "nominative": "nauˈtʂɨtɕɛl"
+        "vocative": "nautʂɨˈtɕɛlu"
+    - lemma: "kelner"
+      key: "kelner"
+      ipa: "ˈkɛlnɛr"
+      forms:
+        "nominative": "kelner"
+        "vocative": "kelnerze"
+      ipas:
+        "nominative": "ˈkɛlnɛr"
+        "vocative": "kɛlˈnɛʐɛ"
+    - lemma: "kasjer"
+      key: "kasjer"
+      ipa: "ˈkasjɛr"
+      forms:
+        "nominative": "kasjer"
+        "vocative": "kasjerze"
+      ipas:
+        "nominative": "ˈkasjɛr"
+        "vocative": "kaˈsjɛʐɛ"
+    - lemma: "klient"
+      key: "klient"
+      ipa: "kljɛnt"
+      forms:
+        "nominative": "klient"
+        "vocative": "kliencie"
+      ipas:
+        "nominative": "kljɛnt"
+        "vocative": "ˈkljɛntɕɛ"
+    - lemma: "policjant"
+      key: "policjant"
+      ipa: "pɔˈlitsjant"
+      forms:
+        "nominative": "policjant"
+        "vocative": "policjancie"
+      ipas:
+        "nominative": "pɔˈlitsjant"
+        "vocative": "pɔlitsˈjantɕɛ"
+    - lemma: "kierowca"
+      key: "kierowca"
+      ipa: "kjɛˈrɔftsa"
+      forms:
+        "nominative": "kierowca"
+        "vocative": "kierowco"
+      ipas:
+        "nominative": "kjɛˈrɔftsa"
+        "vocative": "kjɛˈrɔftsɔ"
+    - lemma: "pracownik"
+      key: "pracownik"
+      ipa: "praˈtsɔvɲik"
+      forms:
+        "nominative": "pracownik"
+        "vocative": "pracowniku"
+      ipas:
+        "nominative": "praˈtsɔvɲik"
+        "vocative": "pratsɔˈvɲiku"
+    - lemma: "sprzedawca"
+      key: "sprzedawca"
+      ipa: "spʂɛˈdaftsa"
+      forms:
+        "nominative": "sprzedawca"
+        "vocative": "sprzedawco"
+      ipas:
+        "nominative": "spʂɛˈdaftsa"
+        "vocative": "spʂɛˈdaftsɔ"
+    - lemma: "bóg"
+      key: "bog"
+      ipa: "buk"
+      forms:
+        "nominative": "bóg"
+        "vocative": "boże"
+      ipas:
+        "nominative": "buk"
+        "vocative": "ˈbɔʐɛ"
+    - lemma: "kobieta"
+      key: "kobieta"
+      ipa: "kɔˈbjɛta"
+      forms:
+        "nominative": "kobieta"
+        "vocative": "kobieto"
+      ipas:
+        "nominative": "kɔˈbjɛta"
+        "vocative": "kɔˈbjɛtɔ"
+    - lemma: "dyrektor"
+      key: "dyrektor"
+      ipa: "dɨˈrɛktɔr"
+      forms:
+        "nominative": "dyrektor"
+        "vocative": "dyrektorze"
+      ipas:
+        "nominative": "dɨˈrɛktɔr"
+        "vocative": "dɨrɛkˈtɔʐɛ"
+    - lemma: "pielęgniarka"
+      key: "pielegniarka"
+      ipa: "pjɛlɛŋˈɡɲarka"
+      forms:
+        "nominative": "pielęgniarka"
+        "vocative": "pielęgniarko"
+      ipas:
+        "nominative": "pjɛlɛŋˈɡɲarka"
+        "vocative": "pjɛlɛŋˈɡɲarkɔ"
+    - lemma: "kot"
+      key: "kot"
+      ipa: "kɔt"
+      forms:
+        "nominative": "kot"
+        "vocative": "kocie"
+      ipas:
+        "nominative": "kɔt"
+        "vocative": "ˈkɔtɕɛ"
+    - lemma: "pies"
+      key: "pies"
+      ipa: "pjɛs"
+      forms:
+        "nominative": "pies"
+        "vocative": "psie"
+      ipas:
+        "nominative": "pjɛs"
+        "vocative": "pɕɛ"
+    - lemma: "koń"
+      key: "kon"
+      ipa: "kɔɲ"
+      forms:
+        "nominative": "koń"
+        "vocative": "koniu"
+      ipas:
+        "nominative": "kɔɲ"
+        "vocative": "ˈkɔɲu"

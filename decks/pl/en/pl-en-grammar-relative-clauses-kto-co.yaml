@@ -1,0 +1,23 @@
+schema: 1
+id: "pl-en-grammar-relative-clauses-kto-co"
+kind: "layer"
+core: "pl-grammar-relative-clauses-kto-co"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Who and what: kto and co"
+license: "CC-BY-SA-4.0"
+description: "2 pronouns that begin a relative clause after another pronoun: kto, who, and co, what, in the nominative, genitive, dative, accusative, instrumental and locative. Taken from the English Wiktionary entries and the English Wikipedia pages on Polish grammar and morphology. Not yet checked by a Polish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Who and what: kto and co"
+  slot_name: "case"
+  slots:
+    "nominative": "nominative (the subject)"
+    "genitive": "genitive"
+    "dative": "dative"
+    "accusative": "accusative (the object)"
+    "instrumental": "instrumental"
+    "locative": "locative (after a preposition)"
+  entries:
+    "kto": "who (the relative pronoun after ten, he who)"
+    "co": "what (the relative pronoun after to, that which)"
+  notes: "When the antecedent of a relative clause is a pronoun, the relative pronoun is kto or co, not który: ten kto, he who, and to co, that which (Wikipedia, Polish grammar). Kto and co have one form for each case, with the same form for the locative and the instrumental: kto, kogo, komu, kogo, kim, kim and co, czego, czemu, co, czym, czym (Wikipedia, Polish morphology). Derived pronouns such as ktoś and coś, ktokolwiek and cokolwiek, nikt and nic are declined in the same way. The clause with kto or co is set off by commas: Ci, co go znają, lubią go. Every form is copied from the entry of the pronoun in the English Wiktionary."

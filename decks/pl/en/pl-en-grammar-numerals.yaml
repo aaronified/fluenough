@@ -1,0 +1,34 @@
+schema: 1
+id: "pl-en-grammar-numerals"
+kind: "layer"
+core: "pl-grammar-numerals"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Numbers in the cases"
+license: "CC-BY-SA-4.0"
+description: "14 numerals in the nominative, genitive, dative and instrumental, and in the nominative for a group of men. After two, three and four the noun is plural in the same case; after five and above it is genitive plural. Taken from the English Wiktionary entries of the numerals and the English Wikipedia pages on Polish grammar and morphology. Not yet checked by a Polish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Numbers in the cases"
+  slot_name: "case"
+  slots:
+    "nominative": "the number itself (nominative, and accusative)"
+    "genitive": "of, without (genitive; the locative is the same)"
+    "dative": "to, for (dative)"
+    "instrumental": "with, by (instrumental)"
+    "men": "the number for a group of men (nominative, masculine personal)"
+  entries:
+    "dwa": "two (the feminine is dwie)"
+    "trzy": "three"
+    "cztery": "four"
+    "piec": "five"
+    "szesc": "six"
+    "siedem": "seven"
+    "osiem": "eight"
+    "dziewiec": "nine"
+    "dziesiec": "ten"
+    "jedenascie": "eleven"
+    "dwanascie": "twelve"
+    "dwadziescia": "twenty"
+    "trzydziesci": "thirty"
+    "sto": "a hundred"
+  notes: "Polish numerals are inflected for case, and for some also for gender (Wikipedia, Polish grammar and Polish morphology). Two, three and four have the genitive dwóch, trzech, czterech, the dative dwóm, trzem, czterem and the instrumental dwoma, trzema, czterema; five and the higher numbers follow one pattern: pięciu in the genitive and dative, pięcioma in the instrumental, and pięciu for a group of men in the nominative. The nominative for men is also different for two, three and four (dwaj or dwóch, trzej or trzech, czterej or czterech). The locative is the same as the genitive. Which case the noun takes: when a numeral modifies a noun, the numeral takes the expected case, but the noun may not. For two, three and four (and the compound numbers ending with them, such as 22, 23 and 24, but not 12, 13 or 14) the noun is plural and takes the same case as the numeral: cztery koty. For five and the higher numbers, if the numeral is nominative or accusative, the noun takes the genitive plural and the phrase counts as neuter singular: pięć kotów. All numerals for masculine personal nouns follow the second rule (Wikipedia, Polish grammar). In the other cases the noun and the numeral agree in case. The numeral jeden, one, behaves as an ordinary adjective. Thousand, tysiąc, and million, milion, are treated as nouns. In compound numbers only the last part is inflected, except where there are both tens and units, when both are inflected (Wikipedia, Polish morphology). The table shows the numerals the course teaches, with every form copied from the English Wiktionary entry, except two, whose forms are those of Wikipedia (Polish morphology) and were checked against the Wiktionary entry."

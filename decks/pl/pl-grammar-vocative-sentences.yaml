@@ -1,0 +1,49 @@
+# Polish B1 grammar unit pl-grammar-vocative: sentences. Every sentence is a Tatoeba sentence (CC BY 2.0 FR, by the user named on its card) in which every word is a word the Polish course teaches; the vocatives are forms of the nouns of pl-grammar-vocative. Nothing is composed.
+schema: 1
+id: "pl-grammar-vocative-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "pl-3460"
+    target: "Dobry Boże."
+    ipa: "ˈdɔbrɨ ˈbɔʐɛ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12359773 by arie, translation #2614167 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12359773)" }
+    bases: [{ word: "Dobry", ref: "pl-0009" }, { word: "Boże", ref: "pl-0410" }]
+  - id: "pl-3461"
+    target: "Cześć dziadku."
+    ipa: "tʂɛɕtɕ ˈdʑatku"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1205989 by lukaszpp, translation #435078 by lukaszpp, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1205989)" }
+    bases: [{ word: "Cześć", ref: "pl-0003" }, { word: "dziadku", ref: "pl-1448" }]
+  - id: "pl-3462"
+    target: "Dobrej nocy, matko."
+    ipa: "ˈdɔbrɛj ˈnɔtsɨ ˈmatkɔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8617164 by arie, translation #869217 by ColinG, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8617164)" }
+    bases: [{ word: "Dobrej", ref: "pl-0009" }, { word: "nocy", ref: "pl-0464" }, { word: "matko", ref: "pl-1442" }]
+  - id: "pl-3463"
+    target: "Mamo, jestem głodny."
+    ipa: "ˈmamɔ ˈjɛstɛm ˈɡwɔdnɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3254864 by Ceresnya, translation #2764199 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3254864)" }
+    bases: [{ word: "Mamo", ref: "pl-1440" }, { word: "jestem", ref: "pl-0400" }, { word: "głodny", ref: "pl-1895" }]
+  - id: "pl-3464"
+    target: "Mamo, bardzo lubię to ciasto."
+    ipa: "ˈmamɔ ˈbardzɔ ˈlubjɛ tɔ ˈtɕastɔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13799196 by Just_Balls, translation #13799165 by Just_Balls, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13799196)" }
+    bases: [{ word: "Mamo", ref: "pl-1440" }, { word: "bardzo", ref: "pl-0010" }, { word: "lubię", ref: "pl-1585" }, { word: "to", base: "to" }, { word: "ciasto", ref: "pl-2327" }]
