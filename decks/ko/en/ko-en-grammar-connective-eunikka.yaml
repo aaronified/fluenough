@@ -3,15 +3,15 @@ id: "ko-en-grammar-connective-eunikka"
 kind: "layer"
 core: "ko-grammar-connective-eunikka"
 native: { code: "en", iso639_3: "eng", name: "English" }
-name: "-(으)니까 (-(eu)nikka): because, since"
+name: "-으니까 (-eunikka): because, since"
 description: "15 everyday verbs or adjectives with the form this unit teaches, each form copied from the en.wiktionary.org conjugation table of the word. Sources: those tables and the en.wiktionary.org entries of the ending. Not yet checked by a Korean speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 pattern:
-  name: "-(으)니까 (-(eu)nikka): because, since"
+  name: "-으니까 (-eunikka): because, since"
   slot_name: "form"
   slots:
-    "nikka": "the verb with -(으)니까 (-(eu)nikka)"
+    "nikka": "the verb with -으니까 (-eunikka)"
   entries:
     "gada": "to go"
     "oda": "to come (to move towards the speaker)"
@@ -28,4 +28,4 @@ pattern:
     "gidarida": "to wait for, to await"
     "gongbuhada": "to study"
     "ilhada": "to work, to do one's job; to labor"
-  notes: "Every form is copied from the en.wiktionary.org conjugation table of the word. The ending, as the English Wiktionary glosses it: -으니까: \"Emphatic form of -으니 (-euni, “since, because, as”)\"."
+  notes: "Every form is copied from the en.wiktionary.org conjugation table of the word."
