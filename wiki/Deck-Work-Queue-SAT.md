@@ -58,3 +58,16 @@ Merged, each with CI green and one Sonnet review: #1735 (SAT-110: `santali()` en
 A1 stops here by the owner's order. Left for the owner: Santali speaker review (`docs/review-queue/sat.md`, 47 rows), sources for units 8, 9 and 33, more words (a read dictionary beyond the Wiktionary extract), `#1650` (not touched). Branches `decks/sat-a1-wave1` and `decks/sat-phonetics-wave1` are left for the owner to delete.
 
 Lessons: a note's `source` naming Wiktionary must be that page only; an example's every word needs a `bases` entry (so Wiktionary example sentences were dropped from cards whose other words are not taught); a path `grammar` topic must equal a deck `sat-grammar-<topic>` (units 2 and 7 carry none).
+
+## 6. B1 session, 2026-12-13 (owner: second list to B1; "Thin is fine ... nothing made up, everything from Wiktionary")
+
+Merged or ready on decks-live, each with CI green and one Sonnet review: #2060 (9 word units: weather, illness, school, nature, geography, health, government, history, abstract-words; 85 cards `sat-2361..2445`, merged); #2064 (5 grammar units: tense-aspect, animacy, middle-voice, imperatives, clause-linking; 35 cards `sat-0620..0705`, ready to merge).
+
+| Gap | Reason |
+|---|---|
+| Word units left planned: calendar, law, technology, agriculture, festivals, arts, environment, clothes (33), digits (8), other scripts (9) and the rest of units 35 to 86 | The kaikki Santali dump has 989 headwords; about 445 were unused after A1 and only about 130 were usable (the rest are names, alternative forms, element names, multi-word headwords, grammar terms, suffixes). Calendar 3, technology 4, agriculture 4 usable words; festivals, arts and environment none |
+| Grammar units left planned: comparison, causatives, compounds, relative clauses, reported speech | No Ol Chiki spelling on a read page (Wikipedia gives these in Latin only, Wiktionary has no entry for the markers); Roman-to-Ol Chiki conversion is not done by hand |
+| Sentences, reading decks, culture decks (72 cards), creators, proverbs, topics, situations | Not built: too few taught words for every example word to have a base; no sourced Ol Chiki texts read. Culture leads noticed (all Wikipedia / Wiktionary): dual pronoun as honorific, animacy of sun, moon and star, the Santal rebellion entry, the UDHR and "Stepmother" sample texts of Santali_language |
+| Narrow IPA open items | `ᱟᱹ` is read ā by the engine where Wiktionary gives [ə]; ᱦ in ᱛᱟᱸᱦᱮᱱ is [ʔ] in Wiktionary; ᱵᱮᱡ gloss "to vomit; to be sick" (children's use); near-synonyms ᱵᱷᱟᱥᱟ, ᱵᱳᱞᱤ, ᱨᱚᱲ; duplicate targets ᱤᱯᱤᱞ, ᱥᱚᱨᱠᱟᱨ, ᱫᱟᱨᱮ, ᱵᱟᱦᱟ in animacy and nature or government (use a ref or drop) |
+
+Final state: Santali stays Alpha/Beta on `B1Progress`: planned words to the B1 mark are about 2,500, written about 600. Complete is out of reach from Wiktionary alone; more words need a read Santali dictionary (a speaker or a public-domain one such as Bodding's Santal Dictionary) and a Santali speaker for the review-queue rows. This is the accepted end state under the owner's order.
