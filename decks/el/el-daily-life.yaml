@@ -1,0 +1,170 @@
+schema: 1
+id: "el-daily-life"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "daily-life"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-3800"
+    target: "ντύνω"
+    reading: "dýno"
+    ipa: "ˈdino"
+    pos: "verb"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ντύσου.", reading: "dýsou.", ipa: "ˈdisu", source: "tatoeba:5358512", bases: [{ word: "Ντύσου", base: "ντύνω", reading: "dýno" }] }
+      - { target: "Ντύσου!", reading: "dýsou!", ipa: "ˈdisu", source: "tatoeba:7336724", bases: [{ word: "Ντύσου", base: "ντύνω", reading: "dýno" }] }
+      - { target: "Τον έντυσε.", reading: "ton éntyse.", ipa: "ton ˈendise", source: "tatoeba:5531928", bases: [{ word: "Τον", base: "ο", reading: "o" }, { word: "έντυσε", base: "ντύνω", reading: "dýno" }] }
+  - id: "el-3801"
+    target: "ροχαλίζω"
+    reading: "rochalízo"
+    ipa: "ɾoxaˈlizo"
+    pos: "verb"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ροχάλιζα;", reading: "rocháliza?", ipa: "ɾoˈxaliza", source: "tatoeba:5506891", bases: [{ word: "Ροχάλιζα", base: "ροχαλίζω", reading: "rochalízo" }] }
+      - { target: "Άκου πώς ροχαλίζει.", reading: "ákou pós rochalízei.", ipa: "ˈaku pos ɾoxaˈlizi", source: "tatoeba:5506664", bases: [{ word: "Άκου", base: "ακούω", reading: "akoúo" }, { word: "πώς", base: "πώς", reading: "pós" }, { word: "ροχαλίζει", base: "ροχαλίζω", reading: "rochalízo" }] }
+  - id: "el-3802"
+    target: "εφιάλτης"
+    reading: "efiáltis"
+    ipa: "eˈfjaltis"
+    pos: "noun"
+    gender: "m"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχω εφιάλτες.", reading: "écho efiáltes.", ipa: "ˈexo eˈfjaltes", source: "tatoeba:5516675", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "εφιάλτες", base: "εφιάλτης", reading: "efiáltis" }] }
+      - { target: "Είχα έναν εφιάλτη.", reading: "eícha énan efiálti.", ipa: "ˈixa ˈenan eˈfjalti", source: "tatoeba:5379833", bases: [{ word: "Είχα", base: "έχω", reading: "écho" }, { word: "έναν", base: "ένας", reading: "énas" }, { word: "εφιάλτη", base: "εφιάλτης", reading: "efiáltis" }] }
+      - { target: "Έχω συχνά εφιάλτες.", reading: "écho sychná efiáltes.", ipa: "ˈexo sixˈna eˈfjaltes", source: "tatoeba:1321488", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "συχνά", base: "συχνά", reading: "sychná" }, { word: "εφιάλτες", base: "εφιάλτης", reading: "efiáltis" }] }
+  - id: "el-3803"
+    target: "ζωή"
+    reading: "zoí"
+    ipa: "zoˈi"
+    pos: "noun"
+    gender: "f"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ζω τη ζωή.", reading: "zo ti zoí.", ipa: "zo ti zoˈi", source: "tatoeba:2708829", bases: [{ word: "Ζω", base: "ζω", reading: "zo" }, { word: "τη", base: "ο", reading: "o" }, { word: "ζωή", base: "ζωή", reading: "zoí" }] }
+      - { target: "Το νερό είναι ζωή.", reading: "to neró eínai zoí.", ipa: "to neˈɾo ˈine zoˈi", source: "tatoeba:5978212", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "νερό", base: "νερό", reading: "neró" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ζωή", base: "ζωή", reading: "zoí" }] }
+      - { target: "Η ζωή είναι όμορφη.", reading: "i zoí eínai ómorfi.", ipa: "i zoˈi ˈine ˈomoɾfi", source: "tatoeba:1414356", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "ζωή", base: "ζωή", reading: "zoí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "όμορφη", base: "όμορφος", reading: "ómorfos" }] }
+  - id: "el-3804"
+    target: "ξύπνιος"
+    reading: "xýpnios"
+    ipa: "ˈksipnjos"
+    pos: "adj"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είσαι ξύπνια;", reading: "eísai xýpnia?", ipa: "ˈise ˈksipnja", source: "tatoeba:5660009", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "ξύπνια", base: "ξύπνιος", reading: "xýpnios" }] }
+      - { target: "Είναι ξύπνιος.", reading: "eínai xýpnios.", ipa: "ˈine ˈksipnjos", source: "tatoeba:4828424", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "ξύπνιος", base: "ξύπνιος", reading: "xýpnios" }] }
+      - { target: "Ο καφές με κρατάει ξύπνιο.", reading: "o kafés me kratáei xýpnio.", ipa: "o kaˈfes me kɾaˈtai ˈksipnjo", source: "tatoeba:5656930", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "καφές", base: "καφές", reading: "kafés" }, { word: "με", base: "με", reading: "me" }, { word: "κρατάει", base: "κρατάω", reading: "kratáo" }, { word: "ξύπνιο", base: "ξύπνιος", reading: "xýpnios" }] }
+  - id: "el-3805"
+    target: "βόλτα"
+    reading: "vólta"
+    ipa: "ˈvolta"
+    pos: "noun"
+    gender: "f"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έκανα βόλτα.", reading: "ékana vólta.", ipa: "ˈekana ˈvolta", source: "tatoeba:5609530", bases: [{ word: "Έκανα", base: "κάνω", reading: "káno" }, { word: "βόλτα", base: "βόλτα", reading: "vólta" }] }
+      - { target: "Κάνε μία βόλτα κάθε μέρα.", reading: "káne mía vólta káthe méra.", ipa: "ˈkane ˈmia ˈvolta ˈkaθe ˈmeɾa", source: "tatoeba:999002", bases: [{ word: "Κάνε", base: "κάνω", reading: "káno" }, { word: "μία", base: "ένας", reading: "énas" }, { word: "βόλτα", base: "βόλτα", reading: "vólta" }, { word: "κάθε", base: "κάθε", reading: "káthe" }, { word: "μέρα", base: "μέρα", reading: "méra" }] }
+      - { target: "Ο παππούς μου κάνει βόλτα κάθε πρωί.", reading: "o pappoús mou kánei vólta káthe proí.", ipa: "o paˈpus mu ˈkani ˈvolta ˈkaθe pɾoˈi", source: "tatoeba:3014543", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "παππούς", base: "παππούς", reading: "pappoús" }, { word: "μου", base: "μου", reading: "mou" }, { word: "κάνει", base: "κάνω", reading: "káno" }, { word: "βόλτα", base: "βόλτα", reading: "vólta" }, { word: "κάθε", base: "κάθε", reading: "káthe" }, { word: "πρωί", base: "πρωί", reading: "proí" }] }
+  - id: "el-3806"
+    target: "αυγή"
+    reading: "avyí"
+    ipa: "avˈʝi"
+    pos: "noun"
+    gender: "f"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είδες την αυγή σήμερα το πρωί;", reading: "eídes tin avyí símera to proí?", ipa: "ˈiðes tin avˈʝi ˈsimeɾa to pɾoˈi", source: "tatoeba:7766285", bases: [{ word: "Είδες", base: "βλέπω", reading: "vlépo" }, { word: "την", base: "ο", reading: "o" }, { word: "αυγή", base: "αυγή", reading: "avyí" }, { word: "σήμερα", base: "σήμερα", reading: "símera" }, { word: "το", base: "το", reading: "to" }, { word: "πρωί", base: "πρωί", reading: "proí" }] }
+      - { target: "Πάντα η ώρα πριν την αυγή είναι η πιο σκοτεινή.", reading: "pánta i óra prin tin avyí eínai i pio skoteiní.", ipa: "ˈpanda i ˈoɾa pɾin tin avˈʝi ˈine i pjo skotiˈni", source: "tatoeba:3031549", bases: [{ word: "Πάντα", base: "πάντα", reading: "pánta" }, { word: "η", base: "η", reading: "i" }, { word: "ώρα", base: "ώρα", reading: "óra" }, { word: "πριν", base: "πριν", reading: "prin" }, { word: "την", base: "ο", reading: "o" }, { word: "αυγή", base: "αυγή", reading: "avyí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "πιο", base: "πιο", reading: "pio" }, { word: "σκοτεινή", base: "σκοτεινός", reading: "skoteinós" }] }
+  - id: "el-3807"
+    target: "ύπνος"
+    reading: "ýpnos"
+    ipa: "ˈipnos"
+    pos: "noun"
+    gender: "m"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πάω για ύπνο.", reading: "páo yia ýpno.", ipa: "ˈpao ʝa ˈipno", source: "tatoeba:1503222", bases: [{ word: "Πάω", base: "πάω", reading: "páo" }, { word: "για", base: "για", reading: "yia" }, { word: "ύπνο", base: "ύπνος", reading: "ýpnos" }] }
+      - { target: "Με παίρνει ο ύπνος.", reading: "me paírnei o ýpnos.", ipa: "me ˈpeɾni o ˈipnos", source: "tatoeba:1411018", bases: [{ word: "Με", base: "με", reading: "me" }, { word: "παίρνει", base: "παίρνω", reading: "paírno" }, { word: "ο", base: "ο", reading: "o" }, { word: "ύπνος", base: "ύπνος", reading: "ýpnos" }] }
+      - { target: "Τώρα πάμε για ύπνο.", reading: "tóra páme yia ýpno.", ipa: "ˈtoɾa ˈpame ʝa ˈipno", source: "tatoeba:5311075", bases: [{ word: "Τώρα", base: "τώρα", reading: "tóra" }, { word: "πάμε", base: "πάω", reading: "páo" }, { word: "για", base: "για", reading: "yia" }, { word: "ύπνο", base: "ύπνος", reading: "ýpnos" }] }
+  - id: "el-3808"
+    target: "καλησπέρα"
+    reading: "kalispéra"
+    ipa: "kaliˈspeɾa"
+    pos: "phrase"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Καλησπέρα.", reading: "kalispéra.", ipa: "kaliˈspeɾa", source: "tatoeba:1370117", bases: [{ word: "Καλησπέρα", base: "καλησπέρα", reading: "kalispéra" }] }
+      - { target: "Καλησπέρα!", reading: "kalispéra!", ipa: "kaliˈspeɾa", source: "tatoeba:4731998", bases: [{ word: "Καλησπέρα", base: "καλησπέρα", reading: "kalispéra" }] }
+      - { target: "Καλησπέρα, τι κάνεις;", reading: "kalispéra, ti káneis?", ipa: "kaliˈspeɾa ti ˈkanis", source: "tatoeba:1370120", bases: [{ word: "Καλησπέρα", base: "καλησπέρα", reading: "kalispéra" }, { word: "τι", base: "τι", reading: "ti" }, { word: "κάνεις", base: "κάνω", reading: "káno" }] }
+  - id: "el-3809"
+    target: "όνειρο"
+    reading: "óneiro"
+    ipa: "ˈoniɾo"
+    pos: "noun"
+    gender: "n"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχω ένα όνειρο.", reading: "écho éna óneiro.", ipa: "ˈexo ˈena ˈoniɾo", source: "tatoeba:2402774", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "όνειρο", base: "όνειρο", reading: "óneiro" }] }
+      - { target: "Έχω πολλά όνειρα.", reading: "écho pollá óneira.", ipa: "ˈexo poˈla ˈoniɾa", source: "tatoeba:999056", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "πολλά", base: "πολύ", reading: "polý" }, { word: "όνειρα", base: "όνειρο", reading: "óneiro" }] }
+      - { target: "Βλέπω όνειρα κάθε βράδυ.", reading: "vlépo óneira káthe vrády.", ipa: "ˈvlepo ˈoniɾa ˈkaθe ˈvɾaði", source: "tatoeba:5348701", bases: [{ word: "Βλέπω", base: "βλέπω", reading: "vlépo" }, { word: "όνειρα", base: "όνειρο", reading: "óneiro" }, { word: "κάθε", base: "κάθε", reading: "káthe" }, { word: "βράδυ", base: "βράδυ", reading: "vrády" }] }
+  - id: "el-3810"
+    target: "ξυπνητήρι"
+    reading: "xypnitíri"
+    ipa: "ksipniˈtiɾi"
+    pos: "noun"
+    gender: "n"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν δούλεψε το ξυπνητήρι;", reading: "den doúlepse to xypnitíri?", ipa: "ðen ˈðulepse to ksipniˈtiɾi", source: "tatoeba:9441026", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "δούλεψε", base: "δουλεύω", reading: "doulévo" }, { word: "το", base: "το", reading: "to" }, { word: "ξυπνητήρι", base: "ξυπνητήρι", reading: "xypnitíri" }] }
+      - { target: "Αυτή δεν άκουσε το ξυπνητήρι.", reading: "aftí den ákouse to xypnitíri.", ipa: "afˈti ðen ˈakuse to ksipniˈtiɾi", source: "tatoeba:3573917", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "άκουσε", base: "ακούω", reading: "akoúo" }, { word: "το", base: "το", reading: "to" }, { word: "ξυπνητήρι", base: "ξυπνητήρι", reading: "xypnitíri" }] }
+  - id: "el-3811"
+    target: "δείπνο"
+    reading: "deípno"
+    ipa: "ˈðipno"
+    pos: "noun"
+    gender: "n"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πήρε δείπνο.", reading: "píre deípno.", ipa: "ˈpiɾe ˈðipno", source: "tatoeba:7776056", bases: [{ word: "Πήρε", base: "παίρνω", reading: "paírno" }, { word: "δείπνο", base: "δείπνο", reading: "deípno" }] }
+      - { target: "Έχουμε δείπνο μαζί.", reading: "échoume deípno mazí.", ipa: "ˈexume ˈðipno maˈzi", source: "tatoeba:12123726", bases: [{ word: "Έχουμε", base: "έχω", reading: "écho" }, { word: "δείπνο", base: "δείπνο", reading: "deípno" }, { word: "μαζί", base: "μαζί", reading: "mazí" }] }
+      - { target: "Το δείπνο είναι το βράδυ.", reading: "to deípno eínai to vrády.", ipa: "to ˈðipno ˈine to ˈvɾaði", source: "tatoeba:11650041", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "δείπνο", base: "δείπνο", reading: "deípno" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "το", base: "το", reading: "to" }, { word: "βράδυ", base: "βράδυ", reading: "vrády" }] }
+  - id: "el-3812"
+    target: "απόψε"
+    reading: "apópse"
+    ipa: "aˈpopse"
+    pos: "adv"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μαγειρεύεις απόψε;", reading: "mayeiréveis apópse?", ipa: "maʝiˈɾevis aˈpopse", source: "tatoeba:5523070", bases: [{ word: "Μαγειρεύεις", base: "μαγειρεύω", reading: "mayirévo" }, { word: "απόψε", base: "απόψε", reading: "apópse" }] }
+      - { target: "Τι κάνεις απόψε το βράδυ;", reading: "ti káneis apópse to vrády?", ipa: "ti ˈkanis aˈpopse to ˈvɾaði", source: "tatoeba:7766343", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "κάνεις", base: "κάνω", reading: "káno" }, { word: "απόψε", base: "απόψε", reading: "apópse" }, { word: "το", base: "το", reading: "to" }, { word: "βράδυ", base: "βράδυ", reading: "vrády" }] }
