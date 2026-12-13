@@ -73,3 +73,11 @@ Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all t
 ### State at the end of round 1 (2026-12-13)
 
 88 path units; 87 written, 1 planned (`ru-grammar-reported-speech`, no source). 1,388 words in 41 word units to the B1 mark against 2,092 planned (37 units under their planned size; the path's `words:` keeps the planned counts so B1Progress shows the gap, restored in #2094), 11 grammar units, 82 proverbs. Culture shelf 0 of 72. Open for the owner or a later round: Russian-speaker review; a reachable, aligned public-domain English translation for culture; engine fixes (чш cluster, geminate зж, diphthongs in loanwords); branches `decks/ru-b1-words`, `decks/ru-b1-grammar`, `decks/ru-b1-culture`, `decks/ru-b1-daily` to delete.
+
+### Culture round (2026-12-13)
+
+| PR (decks-live) | What | State |
+|---|---|---|
+| #2096, #2098 | 5 culture cards: Anna Karenina part 1 ch. 1 and The Lady with the Dog ch. 1 (Russian from Russian Wikisource, English from Constance Garnett as on Project Gutenberg #1399 and #13415, cut as published), creators for Tolstoy and Chekhov | merged; one review, fixes applied. #2096 was merged with validate red (a word twice in bases by case); #2098 fixed it, CI green |
+
+Culture total: 5 of 72. Sentence-level yield from prose is low (about 6 of 16 aligned sentences): Wiktionary's dump lacks entries for many inflected forms and for names, and every word of a card needs a lemma and a sourced meaning. Not yet tried: Krylov fables (Russian from ru.wikisource, English from an existing translation), Pushkin and Lermontov with Wikisource translations, Gogol, Turgenev, Dostoevsky (Garnett), and non-text culture (films, music, art, architecture, cuisine, festivals) from Wikipedia and Wikidata.
