@@ -1,0 +1,25 @@
+schema: 1
+id: "ml-en-grammar-compounds"
+kind: "layer"
+core: "ml-grammar-compounds"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam compound nouns"
+description: "Compound nouns and the two words they are made of, from the etymology lines of English Wiktionary's entries. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Two words in one"
+  slot_name: "form"
+  slots:
+    "first": "the first word of the compound"
+    "second": "the second word of the compound"
+  entries:
+    "vazhappazham": "banana"
+    "almaram": "banyan tree"
+    "cherunaranga": "lemon (citrus fruit)"
+    "hindumatam": "Hinduism"
+    "patinayiram": "ten thousand"
+    "kutukaran": "friend (male)"
+    "kalaripayattu": "kalarippayattu, a martial art of Kerala"
+    "janadhipatyam": "democracy"
+  notes: "English Wiktionary's etymology lines name the two parts of each compound: വാഴപ്പഴം (vāḻappaḻaṁ) is വാഴ (vāḻa) (banana tree) and പഴം (paḻaṁ) (fruit), ആൽമരം (ālmaraṁ) is ആൽ (āl) (banyan) and മരം (maraṁ) (tree), ചെറുനാരങ്ങ (ceṟunāraṅṅa) is ചെറു (ceṟu) (small) and നാരങ്ങ (nāraṅṅa) (orange), ഹിന്ദുമതം (hindumataṁ) is ഹിന്ദു (hindu) and മതം (mataṁ) (religion), പതിനായിരം (patināyiraṁ) is പത്ത് (patt) (ten) and ആയിരം (āyiraṁ) (thousand), കൂട്ടുകാരൻ (kūṭṭukāraṉ) is കൂട്ട് (kūṭṭ) and കാരൻ (kāraṉ), കളരിപ്പയറ്റ് (kaḷarippayaṟṟ) is കളരി (kaḷari) and പയറ്റ് (payaṟṟ) (practice), and ജനാധിപത്യം (janādhipatyaṁ) is ജനം (janaṁ) (people) and ആധിപത്യം (ādhipatyaṁ) (dominance). In several the written compound differs from the two parts put side by side, as വാഴ (vāḻa) and പഴം (paḻaṁ) give വാഴപ്പഴം (vāḻappaḻaṁ); the sandhi unit has the rules. source: English Wiktionary, the entries listed above, each in its etymology section."

@@ -1,0 +1,24 @@
+schema: 1
+id: "ml-grammar-concessive"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["although"]
+  entries:
+    - lemma: "കുമാർ വന്നിട്ടും എന്നോട് മിണ്ടിയില്ല"
+      key: "kumar"
+      reading: "kumār vanniṭṭuṁ ennōṭ miṇṭiyilla"
+      forms:
+        "although": "വന്നിട്ടും"
+      readings:
+        "although": "vanniṭṭuṁ"
+    - lemma: "എത്ര പറഞ്ഞിട്ടും അവന് ഒരു കുലുക്കവും ഇല്ല"
+      key: "how-much"
+      reading: "etra paṟaññiṭṭuṁ avan oru kulukkavuṁ illa"
+      forms:
+        "although": "പറഞ്ഞിട്ടും"
+      readings:
+        "although": "paṟaññiṭṭuṁ"

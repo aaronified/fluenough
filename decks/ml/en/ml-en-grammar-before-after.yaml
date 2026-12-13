@@ -1,0 +1,21 @@
+schema: 1
+id: "ml-en-grammar-before-after"
+kind: "layer"
+core: "ml-grammar-before-after"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: before and after"
+description: "Before with മുൻപ് (muṉp) and മുമ്പ് (mump), after with ശേഷം (śēṣaṁ), from English Wiktionary's usage examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Saying before and after"
+  slot_name: "form"
+  slots:
+    "before": "the words that mean before the action"
+    "after": "the words that mean after the event"
+  entries:
+    "food": "heat the food before eating"
+    "exercise": "warm up the body well before exercising"
+    "hair": "son, tidy up that hair before going outside"
+    "incident": "after that incident, he kept a low profile"
+  notes: "English Wiktionary glosses മുൻപ് (muṉp) as before (and its spelling മുമ്പ് (mump) as an alternative form), and its usage lines have കഴിക്കുന്നതിന് മുൻപ് (kaḻikkunnatin muṉp) (before eating), ചെയ്യുന്നതിന് മുൻപ് (ceyyunnatin muṉp) (before doing) and പോകുന്നതിന് മുമ്പ് (pōkunnatin mump) (before going); the sources state no rule beyond these examples. The same dictionary's usage line under ഒതുങ്ങുക (otuṅṅuka) (to give way; to keep a low profile) has സംഭവത്തിന് ശേഷം (saṁbhavattin śēṣaṁ) (after the incident); its entry പിമ്പ് (pimp) glosses after and behind but gives no sentence, and the -ട്ട് (-ṭṭ) ending of പോയിട്ട് (pōyiṭṭ) (after going) is in the verbal participle unit; source: English Wiktionary, the entries മുൻപ് (muṉp), മുമ്പ് (mump), ചൂടാക്കുക (cūṭākkuka), ഒതുങ്ങുക (otuṅṅuka) and പിമ്പ് (pimp)."

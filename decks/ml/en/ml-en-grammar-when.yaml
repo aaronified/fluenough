@@ -1,0 +1,22 @@
+schema: 1
+id: "ml-en-grammar-when"
+kind: "layer"
+core: "ml-grammar-when"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: when"
+description: "Clauses that mean when something happens, with -പ്പോൾ (-ppōḷ) and -മ്പോൾ (-mpōḷ), from English Wiktionary's usage examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Saying when"
+  slot_name: "form"
+  slots:
+    "when": "the word that ends the clause and means when"
+  entries:
+    "went": "when I went there"
+    "heard": "I felt sad when I heard that"
+    "rained": "the atmosphere cooled down when it rained"
+    "sunset": "the sky reddens when the sun sets"
+    "doctor": "when the doctor pulls the tooth, you should sit without moving, okay?"
+    "water": "this water has a taste of chlorine when drinking it"
+  notes: "English Wiktionary's entry for -പ്പോൾ (-ppōḷ) calls it a suffix used to denote when something happened and gives ഞാൻ അങ്ങോട്ട് ചെന്നപ്പോൾ (ñāṉ aṅṅōṭṭ cennappōḷ), when I went there. In its other usage lines the clauses that are translated in the past end in -പ്പോൾ (-ppōḷ) after a past form, as കേട്ടപ്പോൾ (kēṭṭappōḷ) (when I heard) and പെയ്തപ്പോൾ (peytappōḷ) (when it rained), and the clauses translated in the present end in -മ്പോൾ (-mpōḷ) after a present form, as അസ്തമിക്കുമ്പോൾ (astamikkumpōḷ) (when it sets), പല്ലെടുക്കുമ്പോൾ (palleṭukkumpōḷ) (when one pulls the tooth) and കുടിക്കുമ്പോൾ (kuṭikkumpōḷ) (when drinking); the sources state no rule beyond these examples. source: English Wiktionary, the entry -പ്പോൾ (-ppōḷ) and the usage lines under വിഷമം (viṣamaṁ), കുളിർക്കുക (kuḷirkkuka), ചുവക്കുക (cuvakkuka), അനങ്ങുക (anaṅṅuka) and ചുവ (cuva)."

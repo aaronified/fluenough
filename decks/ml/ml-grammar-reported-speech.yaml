@@ -1,0 +1,31 @@
+schema: 1
+id: "ml-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["quote"]
+  entries:
+    - lemma: "\"ഞാൻ പോകുന്നു\" എന്ന് ആദിത്യൻ പറഞ്ഞു"
+      key: "adityan"
+      reading: "'ñāṉ pōkunnu' enn ādityaṉ paṟaññu"
+      forms:
+        "quote": "എന്ന്"
+      readings:
+        "quote": "enn"
+    - lemma: "അവർക്ക് അങ്ങോട്ട് പോകണം എന്ന് പറഞ്ഞു"
+      key: "want"
+      reading: "avarkk aṅṅōṭṭ pōkaṇaṁ enn paṟaññu"
+      forms:
+        "quote": "എന്ന്"
+      readings:
+        "quote": "enn"
+    - lemma: "ഞാൻ അവനോട് പച്ചമലയാളത്തിൽ പറഞ്ഞു എനിക്ക് പറ്റില്ല എന്ന്"
+      key: "plain"
+      reading: "ñāṉ avanōṭ paccamalayāḷattil paṟaññu enikk paṟṟilla enn"
+      forms:
+        "quote": "എന്ന്"
+      readings:
+        "quote": "enn"

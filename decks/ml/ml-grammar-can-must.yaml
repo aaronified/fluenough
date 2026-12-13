@@ -1,0 +1,52 @@
+schema: 1
+id: "ml-grammar-can-must"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["modal", "not-needed"]
+  entries:
+    - lemma: "നീ അങ്ങോട്ട് പോകണം"
+      key: "you-go"
+      reading: "nī aṅṅōṭṭ pōkaṇaṁ"
+      forms:
+        "modal": "പോകണം"
+        "not-needed": "നീ അങ്ങോട്ട് പോകേണ്ട"
+      readings:
+        "modal": "pōkaṇaṁ"
+        "not-needed": "nī aṅṅōṭṭ pōkēṇṭa"
+    - lemma: "എനിക്ക് അങ്ങോട്ട് പോകണം"
+      key: "i-go"
+      reading: "enikk aṅṅōṭṭ pōkaṇaṁ"
+      forms:
+        "modal": "പോകണം"
+        "not-needed": "എനിക്ക് അങ്ങോട്ട് പോകേണ്ട"
+      readings:
+        "modal": "pōkaṇaṁ"
+        "not-needed": "enikk aṅṅōṭṭ pōkēṇṭa"
+    - lemma: "എവിടെ നിന്നെങ്കിലും ഒരു തീപ്പെട്ടി ഒപ്പിക്കണം"
+      key: "matchbox"
+      reading: "eviṭe ninneṅkiluṁ oru tīppeṭṭi oppikkaṇaṁ"
+      forms:
+        "modal": "ഒപ്പിക്കണം"
+        "not-needed": null
+      readings:
+        "modal": "oppikkaṇaṁ"
+    - lemma: "എനിക്ക് അത് ചെയ്യാൻ ആകില്ല"
+      key: "cannot-do"
+      reading: "enikk at ceyyāṉ ākilla"
+      forms:
+        "modal": "ആകില്ല"
+        "not-needed": null
+      readings:
+        "modal": "ākilla"
+    - lemma: "അത് ചെയ്യാൻ എനിക്ക് ഒക്കില്ല"
+      key: "not-possible"
+      reading: "at ceyyāṉ enikk okkilla"
+      forms:
+        "modal": "ഒക്കില്ല"
+        "not-needed": null
+      readings:
+        "modal": "okkilla"

@@ -1,0 +1,20 @@
+schema: 1
+id: "ml-en-grammar-comparison"
+kind: "layer"
+core: "ml-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam comparison"
+description: "Than, with -ക്കാൾ (-kkāḷ) and -ക്കാട്ടി (-kkāṭṭi), from English Wiktionary's entries and usage examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Saying than"
+  slot_name: "form"
+  slots:
+    "kaal": "the form with -ക്കാൾ (-kkāḷ), than"
+    "kaatti": "the form with -ക്കാട്ടി (-kkāṭṭi), than"
+  entries:
+    "avan": "he"
+    "thousand-hundred": "a thousand is ten times bigger than a hundred"
+    "solution": "finding a solution is better than finding fault with the circumstances"
+  notes: "English Wiktionary has two entries that it calls comparative suffixes, -ക്കാൾ (-kkāḷ) and -ക്കാട്ടി (-kkāṭṭi), and shows both on അവൻ (avaṉ) (he): അവനെക്കാൾ (avanekkāḷ) and അവനെക്കാട്ടി (avanekkāṭṭi), which it glosses as more or less than him. The usage lines under ഇരട്ടി (iraṭṭi) (double; twice; times) and പഴിക്കുക (paḻikkuka) (to blame; to find fault with) give ആയിരം നൂറിനെക്കാൾ പത്തിരട്ടി വലുതാണ് (āyiraṁ nūṟinekkāḷ pattiraṭṭi valutāṇ), a thousand is ten times bigger than a hundred, and സാഹചര്യങ്ങളെ പഴിക്കുന്നതിനേക്കാൾ നല്ലത് പരിഹാരം കണ്ടെത്തുകയാണ് (sāhacaryaṅṅaḷe paḻikkunnatinēkkāḷ nallat parihāraṁ kaṇṭettukayāṇ), finding a solution is better than finding fault with the circumstances. The English Wikipedia article, Malayalam grammar, Comparatives, says that -kāḷ and -kāṭṭi are used interchangeably as comparatives after adding the accusative case, and that -um can be added for intensification (its example is written only in romanisation); source: English Wiktionary, the entries -ക്കാൾ (-kkāḷ), -ക്കാട്ടി (-kkāṭṭi), ഇരട്ടി (iraṭṭi) and പഴിക്കുക (paḻikkuka)."

@@ -1,0 +1,21 @@
+schema: 1
+id: "ml-en-grammar-conditional"
+kind: "layer"
+core: "ml-grammar-conditional"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: if"
+description: "If, if so and only if, with -എങ്കിൽ (-eṅkil) and its relatives, from English Wiktionary's entries. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Saying if"
+  slot_name: "form"
+  slots:
+    "if": "the word that means if"
+    "only-if": "the form with -ഏ (-ē), only if"
+  entries:
+    "correct": "it is correct"
+    "enkil": "if"
+    "ennal": "if so; if that is the case"
+    "otherwise": "fill up the petrol, otherwise you will get into trouble (the bike will stop)"
+  notes: "English Wiktionary's entry for -എങ്കിൽ (-eṅkil) calls it a conditional suffix meaning if, and shows ശരിയാണ് (śariyāṇ) (it is correct) with it as ശരിയാണെങ്കിൽ (śariyāṇeṅkil), if it is correct. It also has എങ്കിൽ (eṅkil) (if; if so) and എന്നാൽ (ennāl) (if so; if that is the case), each with a separate entry for the form that means only if, എങ്കിലേ (eṅkilē) and എന്നാലേ (ennālē), and അല്ലെങ്കിൽ (alleṅkil) (or, if not), used in പെട്രോൾ അടിച്ചുകൊള്ളൂ (peṭrōḷ aṭiccukoḷḷū), അല്ലെങ്കിൽ പണി കിട്ടും (peṭrōḷ aṭiccukoḷḷū, alleṅkil paṇi kiṭṭuṁ) under പണി കിട്ടുക (paṇi kiṭṭuka). The English Wikipedia article, Malayalam grammar, Conditional, says modern Malayalam uses the past form with -āl (dialectal -ēl), as vann-āl, if one comes, and another form with -eṅkil, as vann-eṅkil, and that old Malayalam used -il and -kil (its examples are written only in romanisation); source: English Wiktionary, the entries -എങ്കിൽ (-eṅkil), ശരിയാണെങ്കിൽ (śariyāṇeṅkil), എങ്കിൽ (eṅkil), എന്നാൽ (ennāl), എങ്കിലേ (eṅkilē), എന്നാലേ (ennālē), അല്ലെങ്കിൽ (alleṅkil) and പണി കിട്ടുക (paṇi kiṭṭuka)."

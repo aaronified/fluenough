@@ -1,0 +1,45 @@
+schema: 1
+id: "ml-grammar-indefinites"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["indefinite"]
+  entries:
+    - lemma: "അവിടെ എന്തെങ്കിലും നടന്നോ"
+      key: "anything-happen"
+      reading: "aviṭe enteṅkiluṁ naṭannō"
+      forms:
+        "indefinite": "എന്തെങ്കിലും"
+      readings:
+        "indefinite": "enteṅkiluṁ"
+    - lemma: "എവിടെ നിന്നെങ്കിലും ഒരു തീപ്പെട്ടി ഒപ്പിക്കണം"
+      key: "from-somewhere"
+      reading: "eviṭe ninneṅkiluṁ oru tīppeṭṭi oppikkaṇaṁ"
+      forms:
+        "indefinite": "എവിടെ നിന്നെങ്കിലും"
+      readings:
+        "indefinite": "eviṭe ninneṅkiluṁ"
+    - lemma: "ഈ ഗെഡീനെ എവിടെയോ കണ്ടിട്ടുണ്ടല്ലോ"
+      key: "somewhere"
+      reading: "ī geḍīne eviṭeyō kaṇṭiṭṭuṇṭallō"
+      forms:
+        "indefinite": "എവിടെയോ"
+      readings:
+        "indefinite": "eviṭeyō"
+    - lemma: "അവൻ ആരുമായും പെട്ടെന്ന് ഉടക്കും"
+      key: "anyone"
+      reading: "avaṉ ārumāyuṁ peṭṭenn uṭakkuṁ"
+      forms:
+        "indefinite": "ആരുമായും"
+      readings:
+        "indefinite": "ārumāyuṁ"
+    - lemma: "എന്നെക്കൊണ്ട് ഒന്നും പറയിക്കരുത്"
+      key: "anything-say"
+      reading: "ennekkoṇṭ onnuṁ paṟayikkarut"
+      forms:
+        "indefinite": "ഒന്നും"
+      readings:
+        "indefinite": "onnuṁ"

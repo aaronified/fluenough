@@ -1,0 +1,42 @@
+schema: 1
+id: "ml-grammar-before-after"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["before", "after"]
+  entries:
+    - lemma: "കഴിക്കുന്നതിന് മുൻപ് ഭക്ഷണം ഒന്ന് ചൂടാക്കുക"
+      key: "food"
+      reading: "kaḻikkunnatin muṉp bhakṣaṇaṁ onn cūṭākkuka"
+      forms:
+        "before": "കഴിക്കുന്നതിന് മുൻപ്"
+        "after": null
+      readings:
+        "before": "kaḻikkunnatin muṉp"
+    - lemma: "വ്യായാമം ചെയ്യുന്നതിന് മുൻപ് ശരീരം നന്നായി ചൂടാക്കുക"
+      key: "exercise"
+      reading: "vyāyāmaṁ ceyyunnatin muṉp śarīraṁ nannāyi cūṭākkuka"
+      forms:
+        "before": "ചെയ്യുന്നതിന് മുൻപ്"
+        "after": null
+      readings:
+        "before": "ceyyunnatin muṉp"
+    - lemma: "പുറത്ത് പോകുന്നതിന് മുമ്പ് ആ മുടി ഒന്ന് ഒതുക്കൂ മോനേ"
+      key: "hair"
+      reading: "puṟatt pōkunnatin mump ā muṭi onn otukkū mōnē"
+      forms:
+        "before": "പോകുന്നതിന് മുമ്പ്"
+        "after": null
+      readings:
+        "before": "pōkunnatin mump"
+    - lemma: "ആ സംഭവത്തിന് ശേഷം അവൻ ഒന്ന് ഒതുങ്ങി"
+      key: "incident"
+      reading: "ā saṁbhavattin śēṣaṁ avaṉ onn otuṅṅi"
+      forms:
+        "before": null
+        "after": "സംഭവത്തിന് ശേഷം"
+      readings:
+        "after": "saṁbhavattin śēṣaṁ"

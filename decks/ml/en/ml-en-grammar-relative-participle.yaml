@@ -1,0 +1,21 @@
+schema: 1
+id: "ml-en-grammar-relative-participle"
+kind: "layer"
+core: "ml-grammar-relative-participle"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: describing a noun with a verb"
+description: "Verb forms that stand before a noun, as in the crime I did not commit, from English Wiktionary's usage examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Verbs that describe a noun"
+  slot_name: "form"
+  slots:
+    "participle": "the verb form that describes the noun"
+  entries:
+    "not-done": "do not pin a crime I did not commit on me"
+    "non-existent": "do not make up things that do not exist"
+    "to-be-told": "what are the things to be told (that should be told) to them?"
+    "no-quality": "do not eat food lacking (without) quality"
+    "real": "why are you afraid to say the thing that is real (the truth)?"
+  notes: "English Wiktionary's entry for -ഏണ്ട (-ēṇṭa) lists a sense, used as a relative participle to modify a noun, and gives അവരോട് പറയേണ്ട കാര്യങ്ങൾ എന്തൊക്കെയാണ് (avarōṭ paṟayēṇṭa kāryaṅṅaḷ entokkeyāṇ), what are the things to be told to them. Its usage lines under തലയിൽ ഇടുക (talayil iṭuka), ഇല്ലാത്ത (illātta) and ഉള്ള (uḷḷa) have ചെയ്യാത്ത കുറ്റം (ceyyātta kuṟṟaṁ) (a crime I did not commit), ഇല്ലാത്ത കാര്യങ്ങൾ (illātta kāryaṅṅaḷ) (non-existent things), ഗുണമില്ലാത്ത ഭക്ഷണം (guṇamillātta bhakṣaṇaṁ) (food lacking quality) and ഉള്ള കാര്യം (uḷḷa kāryaṁ) (the real thing), each with the describing word right before the noun; the sources state no rule beyond these examples. source: English Wiktionary, the entries -ഏണ്ട (-ēṇṭa), തലയിൽ ഇടുക (talayil iṭuka), ഇല്ലാത്ത (illātta) and ഉള്ള (uḷḷa)."
