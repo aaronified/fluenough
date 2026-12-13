@@ -1,0 +1,103 @@
+# Layer for pl-proverbs-1.
+schema: 1
+id: "pl-en-proverbs-1"
+kind: "layer"
+core: "pl-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "25 Polish sayings from English Wiktionary's proverb entries, each with the entry's own English gloss. Not yet checked by a Polish speaker: please report any mistake."
+
+cards:
+  "pl-8500":
+    native: "hindsight is 20/20"
+    bases:
+      "mądry": { meaning: "wise" }
+  "pl-8501":
+    native: "to put a hat on a hat"
+    notes:
+      "n1": "Wiktionary's entry adds: one should be careful not to overdo things. Stems: jest is a form of być; gorsza is a form of zły."
+    bases:
+      "nadgorliwość": { meaning: "overzealousness, overeagerness" }
+      "faszyzmu": { meaning: "fascism" }
+  "pl-8502":
+    native: "one should know and value their own culture's or nation's achievements, instead of diminishing them"
+    bases:
+      "cudze": { meaning: "someone else's" }
+  "pl-8503":
+    native: "the pot is calling the kettle black"
+    notes:
+      "n1": "Wiktionary's entry adds: situation in which somebody comments on or accuses someone else of a fault which the accuser shares."
+  "pl-8504":
+    native: "too many cooks spoil the broth"
+    notes:
+      "n1": "Wiktionary's entry adds: if too many people participate in a task, especially in a leading role, the task will not be done very well."
+    bases:
+      "kucharek": { meaning: "servant" }
+  "pl-8505":
+    native: "sow the wind, reap the whirlwind"
+  "pl-8506":
+    native: "as you make your bed, so you must lie in it"
+    notes:
+      "n1": "Wiktionary's entry adds: as you sow, so shall you reap; success depends on foresight and preparation."
+    bases:
+      "wyśpisz": { meaning: "to get a good night's sleep, to sleep enough" }
+  "pl-8507":
+    native: "one swallow does not a summer make"
+  "pl-8508":
+    native: "strike while the iron is hot"
+    notes:
+      "n1": "Wiktionary's entry adds: usually in the imperative."
+  "pl-8509":
+    native: "all that glitters is not gold"
+    bases:
+      "świeci": { meaning: "to shine" }
+  "pl-8510":
+    native: "when in Rome, do as the Romans do"
+  "pl-8511":
+    native: "of a situation whereby a person pretends to participate in accomplishing an important task, which is in fact done by others"
+  "pl-8512":
+    native: "the end justifies the means"
+  "pl-8513":
+    native: "buy cheap, buy twice"
+    notes:
+      "n1": "Wiktionary's entry adds: being very stingy does not lead to the highest gains in the long run."
+  "pl-8514":
+    native: "a bird in the hand is worth two in the bush"
+    notes:
+      "n1": "Wiktionary's entry adds: sure thing is preferable to the mere chance at something more. Stems: lepszy is a form of dobry."
+    bases:
+      "gołąb": { meaning: "pigeon" }
+  "pl-8515":
+    native: "all's well that ends well"
+  "pl-8516":
+    native: "devil is in the details"
+    bases:
+      "szczegółach": { meaning: "detail" }
+  "pl-8517":
+    native: "one can get away with bad behaviour only a few times before it is noticed and punished"
+  "pl-8518":
+    native: "slow and steady wins the race"
+    notes:
+      "n1": "Wiktionary's entry adds: if you persevere in doing something long enough, the desired effect will eventually be achieved."
+    bases:
+      "kropla": { meaning: "drop" }
+  "pl-8519":
+    native: "haste makes waste"
+    notes:
+      "n1": "Wiktionary's entry adds: more haste, less speed; slow and steady wins the race."
+  "pl-8520":
+    native: "people should not complain if their bad decision resulted in an outcome they do not like"
+  "pl-8521":
+    native: "Rome wasn't built in a day"
+    notes:
+      "n1": "Wiktionary's entry adds: it takes a long time to create something complicated or impressive."
+  "pl-8522":
+    native: "walls have ears"
+  "pl-8523":
+    native: "a hit dog will holler"
+    notes:
+      "n1": "Wiktionary's entry adds: if someone loudly complains about a statement, it is because the statement applies to them."
+  "pl-8524":
+    native: "early to bed, early to rise, makes a man healthy, wealthy and wise, the early bird gets the worm"
