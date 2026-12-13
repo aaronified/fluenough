@@ -4,15 +4,15 @@ kind: "layer"
 core: "ko-grammar-humble-verbs"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Humble verbs: 드리다 (deurida) and 올리다 (ollida) for 주다 (juda)"
-description: "2 word pairs, each taken from the sources: the en.wikipedia.org page 'Korean honorifics' (honorific verbs, humble forms). Not yet checked by a Korean speaker: please report any mistake."
+description: "2 humble verbs for one verb, 주다 (juda), from en.wikipedia.org Korean honorifics. Not yet checked by a Korean speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 pattern:
   name: "Humble verbs: 드리다 (deurida) and 올리다 (ollida) for 주다 (juda)"
   slot_name: "form"
   slots:
-    "form": "the humble verb for giving"
+    "auxiliary": "the humble verb used when 주다 (juda) is an auxiliary verb"
+    "offer": "the humble verb used for \"to offer\""
   entries:
-    "juda": "to give (humble); used as the auxiliary verb after another verb"
-    "juda2": "to give (humble), in the sense \"to offer\""
+    "juda": "to give"
   notes: "A few verbs have suppletive humble forms, used when the speaker refers to themself in polite situations. 드리다 (deurida) and 올리다 (ollida) stand for 주다 (juda), 'to give': 드리다 (deurida) replaces 주다 (juda) when it is used as an auxiliary verb, while 올리다 (ollida) is used in the sense 'to offer' (Wikipedia, 'Korean honorifics', honorific verbs)."
