@@ -1,0 +1,117 @@
+schema: 1
+id: "ko-sports-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #2110898, #3677082, #3677083, #8363225, #11104716, #11105130, #11106084, #11106572, #11597203; English sentence ids #1820776, #3953987, #5099634, #8045467, #672229, #291572, #461949, #2280272, #672252"
+theme: "sports"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8257"
+    target: "이 나라에는 축구 경기장이 얼마나 있습니까?"
+    reading: "i naraeneun chukgu gyeonggijangi eolmana itseumnikka?"
+    ipa: "i naɾaenɯn tɕʰukk͈u kjʌŋkitɕaŋi ʌlmana its͈ɯmnik͈a"
+    phonetic: "[i nɐɾɐe̞nɯn tɕʰuk̚k͈u kjʌ̹ŋɡidʑɐŋi ʌ̹lmɐnɐ is͈ːɯmnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "나라에는", ref: "ko-1543" }
+      - { word: "축구", ref: "ko-5494" }
+      - { word: "경기장이", ref: "ko-5513" }
+      - { word: "얼마나", ref: "ko-0074" }
+      - { word: "있습니까", base: "있다", reading: "itda" }
+  - id: "ko-8258"
+    target: "우리 누나는 날마다 피아노를 친다."
+    reading: "uri nunaneun nalmada pianoreul chinda."
+    ipa: "uɾi nunanɯn nalmata pʰianoɾɯl tɕʰinta"
+    phonetic: "[uɾi nunɐnɯn nɐlmɐdɐ pʰiɐnoɾɯl tɕʰindɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리", ref: "ko-1300" }
+      - { word: "누나는", ref: "ko-1401" }
+      - { word: "날마다", ref: "ko-5074" }
+      - { word: "피아노를", ref: "ko-5414" }
+      - { word: "친다", base: "치다", reading: "chida" }
+  - id: "ko-8259"
+    target: "우리 여동생은 날마다 피아노를 친다."
+    reading: "uri yeodongsaengeun nalmada pianoreul chinda."
+    ipa: "uɾi jʌtoŋseŋɯn nalmata pʰianoɾɯl tɕʰinta"
+    phonetic: "[uɾi jʌ̹doŋse̞ŋɯn nɐlmɐdɐ pʰiɐnoɾɯl tɕʰindɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리", ref: "ko-1300" }
+      - { word: "여동생은", ref: "ko-1406" }
+      - { word: "날마다", ref: "ko-5074" }
+      - { word: "피아노를", ref: "ko-5414" }
+      - { word: "친다", base: "치다", reading: "chida" }
+  - id: "ko-8260"
+    target: "어떤 테니스 선수가 가장 좋아?"
+    reading: "eotteon teniseu seonsuga gajang joa?"
+    ipa: "ʌt͈ʌn tʰenisɯ sʌnsuka katɕaŋ tɕoa"
+    phonetic: "[ʌ̹t͈ʌ̹n tʰe̞nisɯ sʰʌ̹nsuɡɐ kɐdʑɐŋ tɕoɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "어떤", ref: "ko-0070" }
+      - { word: "테니스", ref: "ko-5498" }
+      - { word: "선수가", ref: "ko-5493" }
+      - { word: "가장", ref: "ko-1725" }
+      - { word: "좋아", base: "좋다", reading: "jota" }
+  - id: "ko-8261"
+    target: "그는 달렸다."
+    reading: "geuneun dallyeotda."
+    ipa: "kɯnɯn talljʌtt͈a"
+    phonetic: "[kɯnɯn tɐʎːʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "달렸다", base: "달리다", reading: "dallida" }
+  - id: "ko-8262"
+    target: "그는 달리기가 매우 빠르다."
+    reading: "geuneun dalligiga maeu ppareuda."
+    ipa: "kɯnɯn tallikika meu p͈aɾɯta"
+    phonetic: "[kɯnɯn tɐʎːiɡiɡɐ me̞u p͈ɐɾɯdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "달리기가", ref: "ko-5501" }
+      - { word: "매우", ref: "ko-1700" }
+      - { word: "빠르다", ref: "ko-1881" }
+  - id: "ko-8263"
+    target: "그는 테니스를 잘 친다."
+    reading: "geuneun teniseureul jal chinda."
+    ipa: "kɯnɯn tʰenisɯɾɯl tɕal tɕʰinta"
+    phonetic: "[kɯnɯn tʰe̞nisɯɾɯl tɕɐl tɕʰindɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "테니스를", ref: "ko-5498" }
+      - { word: "잘", ref: "ko-1722" }
+      - { word: "친다", base: "치다", reading: "chida" }
+  - id: "ko-8264"
+    target: "달리기 좋아해?"
+    reading: "dalligi joahae?"
+    ipa: "talliki tɕoahe"
+    phonetic: "[tɐʎːiɡi tɕoɐɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "달리기", ref: "ko-5501" }
+      - { word: "좋아해", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8265"
+    target: "네가 달린다."
+    reading: "nega dallinda."
+    ipa: "neka tallinta"
+    phonetic: "[ne̞ɡɐ tɐʎːindɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "네가", ref: "ko-0020" }
+      - { word: "달린다", base: "달리다", reading: "dallida" }

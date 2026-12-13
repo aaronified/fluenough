@@ -1,0 +1,43 @@
+schema: 1
+id: "ko-housing-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #5269584, #8355478, #13142384; English sentence ids #6295620, #8854203, #6588373"
+theme: "housing"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8476"
+    target: "난방이 고장났다."
+    reading: "nanbangi gojangnatda."
+    ipa: "nanpaŋi kotɕaŋnatt͈a"
+    phonetic: "[nɐnbɐŋi kodʑɐŋnɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "난방이", ref: "ko-6609" }
+      - { word: "고장났다", base: "고장나다", reading: "gojangnada" }
+  - id: "ko-8477"
+    target: "그 정원이 보여?"
+    reading: "geu jeongwoni boyeo?"
+    ipa: "kɯ tɕʌŋwʌni pojʌ"
+    phonetic: "[kɯ tɕʌ̹ŋwʌ̹ni pojʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "정원이", ref: "ko-6599" }
+      - { word: "보여", base: "보이다", reading: "boida" }
+  - id: "ko-8478"
+    target: "고양이가 정원에서 놀고 있습니다."
+    reading: "goyangiga jeongwoneseo nolgo itseumnida."
+    ipa: "kojaŋika tɕʌŋwʌnesʌ nolko its͈ɯmnita"
+    phonetic: "[kojɐŋiɡɐ tɕʌ̹ŋwʌ̹ne̞sʌ̹ nolɡo is͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "고양이가", ref: "ko-5151" }
+      - { word: "정원에서", ref: "ko-6599" }
+      - { word: "놀고", base: "놀다", reading: "nolda" }
+      - { word: "있습니다", base: "있다", reading: "itda" }

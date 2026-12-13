@@ -1,0 +1,51 @@
+schema: 1
+id: "ko-shopping-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #6304983, #8363320, #13115861, #13115862; English sentence ids #3824582, #883062, #12306558, #12306558"
+theme: "shopping"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8182"
+    target: "모두가 공짜를 좋아한다."
+    reading: "moduga gongjjareul joahanda."
+    ipa: "motuka koŋt͈ɕaɾɯl tɕoahanta"
+    phonetic: "[moduɡɐ koŋt͈ɕɐɾɯl tɕoɐɦɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "모두가", ref: "ko-1798" }
+      - { word: "공짜를", ref: "ko-5291" }
+      - { word: "좋아한다", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8183"
+    target: "하나 골라."
+    reading: "hana golla."
+    ipa: "hana kolla"
+    phonetic: "[hɐnɐ kolːɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "하나", ref: "ko-1460" }
+      - { word: "골라", base: "고르다", reading: "goreuda" }
+  - id: "ko-8184"
+    target: "싸면 사겠습니다."
+    reading: "ssamyeon sagetseumnida."
+    ipa: "s͈amjʌn sakets͈ɯmnita"
+    phonetic: "[s͈ɐmjʌ̹n sʰɐɡe̞s͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "싸면", base: "싸다", reading: "ssada" }
+      - { word: "사겠습니다", base: "사다", reading: "sada" }
+  - id: "ko-8185"
+    target: "싸면 사요."
+    reading: "ssamyeon sayo."
+    ipa: "s͈amjʌn sajo"
+    phonetic: "[s͈ɐmjʌ̹n sʰɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "싸면", base: "싸다", reading: "ssada" }
+      - { word: "사요", ref: "ko-0038" }

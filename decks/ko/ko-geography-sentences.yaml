@@ -1,0 +1,89 @@
+schema: 1
+id: "ko-geography-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #1583321, #2881445, #13112005, #13115821, #13115822, #13248456, #14039160; English sentence ids #247648, #322839, #11251600, #10209849, #10209849, #1771686, #12570426"
+theme: "geography"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8394"
+    target: "우리 마을에 도서관이 하나 있다."
+    reading: "uri maeure doseogwani hana itda."
+    ipa: "uɾi maɯɾe tosʌkwani hana itt͈a"
+    phonetic: "[uɾi mɐɯɾe̞ tosʌ̹ɡwɐni hɐnɐ it̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리", ref: "ko-1300" }
+      - { word: "마을에", ref: "ko-5921" }
+      - { word: "도서관이", ref: "ko-2904" }
+      - { word: "하나", ref: "ko-1460" }
+      - { word: "있다", ref: "ko-1548" }
+  - id: "ko-8395"
+    target: "무료로 받을 수도 있어."
+    reading: "muryoro badeul sudo isseo."
+    ipa: "muɾjoɾo patɯl suto is͈ʌ"
+    phonetic: "[muɾjoɾo pɐdɯl sʰudo is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "무료로", ref: "ko-2455" }
+      - { word: "받을", base: "받다", reading: "batda" }
+      - { word: "수도", ref: "ko-5920" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8396"
+    target: "지리는 음악을 듣고 있었다."
+    reading: "jirineun eumageul deutgo isseotda."
+    ipa: "tɕiɾinɯn ɯmakɯl tɯtk͈o is͈ʌtt͈a"
+    phonetic: "[tɕiɾinɯn ɯmɐɡɯl tɯt̚k͈o is͈ʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "지리는", ref: "ko-5917" }
+      - { word: "음악을", ref: "ko-5377" }
+      - { word: "듣고", base: "듣다", reading: "deutda" }
+      - { word: "있었다", base: "있다", reading: "itda" }
+  - id: "ko-8397"
+    target: "지리는 학생입니다."
+    reading: "jirineun haksaengimnida."
+    ipa: "tɕiɾinɯn haks͈eŋimnita"
+    phonetic: "[tɕiɾinɯn hɐk̚s͈e̞ŋimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "지리는", ref: "ko-5917" }
+      - { word: "학생입니다", ref: "ko-0029" }
+  - id: "ko-8398"
+    target: "지리는 학생이에요."
+    reading: "jirineun haksaengieyo."
+    ipa: "tɕiɾinɯn haks͈eŋiejo"
+    phonetic: "[tɕiɾinɯn hɐk̚s͈e̞ŋie̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "지리는", ref: "ko-5917" }
+      - { word: "학생이에요", ref: "ko-0029" }
+  - id: "ko-8399"
+    target: "시골에는 오락이 없다."
+    reading: "sigoreneun oragi eopda."
+    ipa: "sikoɾenɯn oɾaki ʌpt͈a"
+    phonetic: "[ɕʰiɡoɾe̞nɯn oɾɐɡi ʌ̹p̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "시골에는", ref: "ko-5919" }
+      - { word: "오락이", ref: "ko-5426" }
+      - { word: "없다", ref: "ko-1549" }
+  - id: "ko-8400"
+    target: "어제 마을에서 돌아왔어."
+    reading: "eoje maeureseo dorawasseo."
+    ipa: "ʌtɕe maɯɾesʌ toɾawas͈ʌ"
+    phonetic: "[ʌ̹dʑe̞ mɐɯɾe̞sʌ̹ toɾɐwɐs͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "어제", ref: "ko-1942" }
+      - { word: "마을에서", ref: "ko-5921" }
+      - { word: "돌아왔어", base: "돌아오다", reading: "doraoda" }

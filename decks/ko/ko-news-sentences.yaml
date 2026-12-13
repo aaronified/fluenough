@@ -1,0 +1,127 @@
+schema: 1
+id: "ko-news-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #5526774, #6304989, #6304996, #8543096, #8543099, #8543102, #11105652, #11106448, #11106646, #13153251; English sentence ids #2645999, #28722, #2011285, #8543086, #8543086, #8543086, #2360739, #2251173, #6627017, #5998346"
+theme: "news"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8413"
+    target: "경고 고마워."
+    reading: "gyeonggo gomawo."
+    ipa: "kjʌŋko komawʌ"
+    phonetic: "[kjʌ̹ŋɡo komɐwʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "경고", ref: "ko-6110" }
+      - { word: "고마워", base: "고맙다", reading: "gomapda" }
+  - id: "ko-8414"
+    target: "사랑과 평화."
+    reading: "saranggwa pyeonghwa."
+    ipa: "saɾaŋkwa pʰjʌŋhwa"
+    phonetic: "[sʰɐɾɐŋɡwɐ pʰjʌ̹ŋβʷɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "사랑과", ref: "ko-6038" }
+      - { word: "평화", ref: "ko-6107" }
+  - id: "ko-8415"
+    target: "우리는 평화를 원합니다."
+    reading: "urineun pyeonghwareul wonhamnida."
+    ipa: "uɾinɯn pʰjʌŋhwaɾɯl wʌnhamnita"
+    phonetic: "[uɾinɯn pʰjʌ̹ŋβʷɐɾɯl wʌ̹nɦɐmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "평화를", ref: "ko-6107" }
+      - { word: "원합니다", base: "원하다", reading: "wonhada" }
+  - id: "ko-8416"
+    target: "이 정보는 우리한테 많이 중요해."
+    reading: "i jeongboneun urihante mani jungyohae."
+    ipa: "i tɕʌŋponɯn uɾihantʰe mani tɕuŋjohe"
+    phonetic: "[i tɕʌ̹ŋbonɯn uɾiɦɐntʰe̞ mɐni tɕuŋjoɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "정보는", ref: "ko-6085" }
+      - { word: "우리한테", ref: "ko-1300" }
+      - { word: "많이", ref: "ko-1704" }
+      - { word: "중요해", base: "중요하다", reading: "jungyohada" }
+  - id: "ko-8417"
+    target: "이 정보는 우리한테 정말 중요해."
+    reading: "i jeongboneun urihante jeongmal jungyohae."
+    ipa: "i tɕʌŋponɯn uɾihantʰe tɕʌŋmal tɕuŋjohe"
+    phonetic: "[i tɕʌ̹ŋbonɯn uɾiɦɐntʰe̞ tɕʌ̹ŋmɐl tɕuŋjoɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "정보는", ref: "ko-6085" }
+      - { word: "우리한테", ref: "ko-1300" }
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "중요해", base: "중요하다", reading: "jungyohada" }
+  - id: "ko-8418"
+    target: "이 정보는 우리한테 있어서 정말 중요해요."
+    reading: "i jeongboneun urihante isseoseo jeongmal jungyohaeyo."
+    ipa: "i tɕʌŋponɯn uɾihantʰe is͈ʌsʌ tɕʌŋmal tɕuŋjohejo"
+    phonetic: "[i tɕʌ̹ŋbonɯn uɾiɦɐntʰe̞ is͈ʌ̹sʌ̹ tɕʌ̹ŋmɐl tɕuŋjoɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "정보는", ref: "ko-6085" }
+      - { word: "우리한테", ref: "ko-1300" }
+      - { word: "있어서", base: "있다", reading: "itda" }
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "중요해요", base: "중요하다", reading: "jungyohada" }
+  - id: "ko-8419"
+    target: "오늘 그 소식을 뉴스로 들었다."
+    reading: "oneul geu sosigeul nyuseuro deureotda."
+    ipa: "onɯl kɯ sosikɯl njusɯɾo tɯɾʌtt͈a"
+    phonetic: "[onɯl kɯ sʰoɕiɡɯl njusɯɾo tɯɾʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘", ref: "ko-1940" }
+      - { word: "그", ref: "ko-0024" }
+      - { word: "소식을", ref: "ko-6083" }
+      - { word: "뉴스로", ref: "ko-2350" }
+      - { word: "들었다", base: "듣다", reading: "deutda" }
+  - id: "ko-8420"
+    target: "그것은 오래된 소식이다."
+    reading: "geugeoseun oraedoen sosigida."
+    ipa: "kɯkʌsɯn oɾetwen sosikita"
+    phonetic: "[kɯɡʌ̹sɯn oɾe̞dwe̞n sʰoɕiɡidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그것은", ref: "ko-1303" }
+      - { word: "오래된", base: "오래되다", reading: "oraedoeda" }
+      - { word: "소식이다", ref: "ko-6083" }
+  - id: "ko-8421"
+    target: "그는 정부를 싫어한다."
+    reading: "geuneun jeongbureul sileohanda."
+    ipa: "kɯnɯn tɕʌŋpuɾɯl silʌhanta"
+    phonetic: "[kɯnɯn tɕʌ̹ŋbuɾɯl ɕʰilʌ̹ɦɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "정부를", ref: "ko-6099" }
+      - { word: "싫어한다", base: "싫어하다", reading: "sileohada" }
+  - id: "ko-8422"
+    target: "이것은 전쟁 범죄입니다."
+    reading: "igeoseun jeonjaeng beomjoeimnida."
+    ipa: "ikʌsɯn tɕʌntɕeŋ pʌmtɕweimnita"
+    phonetic: "[iɡʌ̹sɯn tɕʌ̹ndʑe̞ŋ pʌ̹mdʑwe̞imnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이것은", ref: "ko-1302" }
+      - { word: "전쟁", ref: "ko-6106" }
+      - { word: "범죄입니다", ref: "ko-6111" }

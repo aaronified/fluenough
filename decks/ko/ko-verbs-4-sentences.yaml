@@ -1,0 +1,230 @@
+schema: 1
+id: "ko-verbs-4-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #1533440, #2658156, #3684944, #8362471, #8363314, #8363459, #8363473, #8368376, #8368438, #10605415, #11105315, #11105476, #11106712, #11117930, #11156748, #13146438, #13152215, #13155896, #13250297, #13527314; English sentence ids #20533, #7999743, #273040, #3822977, #433754, #2111504, #2111554, #2111884, #2007780, #1109985, #304156, #2240605, #248978, #262459, #11165256, #13146432, #3605440, #13155888, #890402, #9194504"
+theme: "verbs-4"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8479"
+    target: "그 책상에는 먼지가 많이 쌓여 있다."
+    reading: "geu chaeksangeneun meonjiga mani ssayeo itda."
+    ipa: "kɯ tɕʰeks͈aŋenɯn mʌntɕika mani s͈ajʌ itt͈a"
+    phonetic: "[kɯ tɕʰe̞k̚s͈ɐŋe̞nɯn mʌ̹ndʑiɡɐ mɐni s͈ɐjʌ̹ it̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "책상에는", ref: "ko-2989" }
+      - { word: "먼지가", ref: "ko-5588" }
+      - { word: "많이", ref: "ko-1704" }
+      - { word: "쌓여", base: "쌓이다", reading: "ssaida" }
+      - { word: "있다", ref: "ko-1548" }
+  - id: "ko-8480"
+    target: "여름에 돈 많이 벌었어요."
+    reading: "yeoreume don mani beoreosseoyo."
+    ipa: "jʌɾɯme ton mani pʌɾʌs͈ʌjo"
+    phonetic: "[jʌ̹ɾɯme̞ ton mɐni pʌ̹ɾʌ̹s͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여름에", ref: "ko-5084" }
+      - { word: "돈", ref: "ko-2431" }
+      - { word: "많이", ref: "ko-1704" }
+      - { word: "벌었어요", base: "벌다", reading: "beolda" }
+  - id: "ko-8481"
+    target: "선생님은 숙제를 살펴봤다."
+    reading: "seonsaengnimeun sukjereul salpyeobwatda."
+    ipa: "sʌnseŋnimɯn sukt͈ɕeɾɯl salpʰjʌpwatt͈a"
+    phonetic: "[sʰʌ̹nse̞ŋnimɯn sʰuk̚t͈ɕe̞ɾɯl sʰɐlpʰjʌ̹bwɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "선생님은", ref: "ko-0030" }
+      - { word: "숙제를", ref: "ko-5358" }
+      - { word: "살펴봤다", base: "살펴보다", reading: "salpyeoboda" }
+  - id: "ko-8482"
+    target: "무엇이 외로움을 불러 일으켜?"
+    reading: "mueosi oeroumeul bulleo ireukyeo?"
+    ipa: "muʌsi weɾoumɯl pullʌ iɾɯkʰjʌ"
+    phonetic: "[muʌ̹ɕi we̞ɾoumɯl pulːʌ̹ iɾɯkʰjʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "무엇이", ref: "ko-0062" }
+      - { word: "외로움을", ref: "ko-6047" }
+      - { word: "불러", base: "부르다", reading: "bureuda" }
+      - { word: "일으켜", base: "일으키다", reading: "ireukida" }
+  - id: "ko-8483"
+    target: "저 사람을 따라가."
+    reading: "jeo sarameul ttaraga."
+    ipa: "tɕʌ saɾamɯl t͈aɾaka"
+    phonetic: "[tɕʌ̹ sʰɐɾɐmɯl t͈ɐɾɐɡɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저", ref: "ko-0022" }
+      - { word: "사람을", ref: "ko-1546" }
+      - { word: "따라가", base: "따라가다", reading: "ttaragada" }
+  - id: "ko-8484"
+    target: "그만 떠들어."
+    reading: "geuman tteodeureo."
+    ipa: "kɯman t͈ʌtɯɾʌ"
+    phonetic: "[kɯmɐn t͈ʌ̹dɯɾʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그만", ref: "ko-0024" }
+      - { word: "떠들어", base: "떠들다", reading: "tteodeulda" }
+  - id: "ko-8485"
+    target: "따라 불러."
+    reading: "ttara bulleo."
+    ipa: "t͈aɾa pullʌ"
+    phonetic: "[t͈ɐɾɐ pulːʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "따라", base: "따르다", reading: "ttareuda" }
+      - { word: "불러", base: "부르다", reading: "bureuda" }
+  - id: "ko-8486"
+    target: "모두 떠났어."
+    reading: "modu tteonasseo."
+    ipa: "motu t͈ʌnas͈ʌ"
+    phonetic: "[modu t͈ʌ̹nɐs͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "모두", ref: "ko-1798" }
+      - { word: "떠났어", base: "떠나다", reading: "tteonada" }
+  - id: "ko-8487"
+    target: "침대를 옮기자."
+    reading: "chimdaereul omgija."
+    ipa: "tɕʰimteɾɯl omkitɕa"
+    phonetic: "[tɕʰimde̞ɾɯl omɡidʑɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "침대를", ref: "ko-2987" }
+      - { word: "옮기자", base: "옮기다", reading: "omgida" }
+  - id: "ko-8488"
+    target: "시간이 흘렀다."
+    reading: "sigani heulleotda."
+    ipa: "sikani hɯllʌtt͈a"
+    phonetic: "[ɕʰiɡɐni xɯlːʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "시간이", ref: "ko-1951" }
+      - { word: "흘렀다", base: "흐르다", reading: "heureuda" }
+  - id: "ko-8489"
+    target: "그는 나무에서 떨어졌다."
+    reading: "geuneun namueseo tteoreojyeotda."
+    ipa: "kɯnɯn namuesʌ t͈ʌɾʌtɕjʌtt͈a"
+    phonetic: "[kɯnɯn nɐmue̞sʌ̹ t͈ʌ̹ɾʌ̹dʑʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "나무에서", ref: "ko-5784" }
+      - { word: "떨어졌다", base: "떨어지다", reading: "tteoreojida" }
+  - id: "ko-8490"
+    target: "우리는 지금 떠난다."
+    reading: "urineun jigeum tteonanda."
+    ipa: "uɾinɯn tɕikɯm t͈ʌnanta"
+    phonetic: "[uɾinɯn tɕiɡɯm t͈ʌ̹nɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "지금", ref: "ko-1945" }
+      - { word: "떠난다", base: "떠나다", reading: "tteonada" }
+  - id: "ko-8491"
+    target: "우리는 강으로 향했다."
+    reading: "urineun gangeuro hyanghaetda."
+    ipa: "uɾinɯn kaŋɯɾo hjaŋhett͈a"
+    phonetic: "[uɾinɯn kɐŋɯɾo çɐŋɦe̞t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "강으로", ref: "ko-2929" }
+      - { word: "향했다", base: "향하다", reading: "hyanghada" }
+  - id: "ko-8492"
+    target: "저 빼고 다 알아요."
+    reading: "jeo ppaego da arayo."
+    ipa: "tɕʌ p͈eko ta aɾajo"
+    phonetic: "[tɕʌ̹ p͈e̞ɡo tɐ ɐɾɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저", ref: "ko-0022" }
+      - { word: "빼고", base: "빼다", reading: "ppaeda" }
+      - { word: "다", ref: "ko-0132" }
+      - { word: "알아요", base: "알다", reading: "alda" }
+  - id: "ko-8493"
+    target: "아이가 침대에서 떨어졌다."
+    reading: "aiga chimdaeeseo tteoreojyeotda."
+    ipa: "aika tɕʰimteesʌ t͈ʌɾʌtɕjʌtt͈a"
+    phonetic: "[ɐiɡɐ tɕʰimde̞e̞sʌ̹ t͈ʌ̹ɾʌ̹dʑʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "아이가", ref: "ko-1409" }
+      - { word: "침대에서", ref: "ko-2987" }
+      - { word: "떨어졌다", base: "떨어지다", reading: "tteoreojida" }
+  - id: "ko-8494"
+    target: "교과서를 펴세요."
+    reading: "gyogwaseoreul pyeoseyo."
+    ipa: "kjokwasʌɾɯl pʰjʌsejo"
+    phonetic: "[kjoɡwɐsʌ̹ɾɯl pʰjʌ̹se̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "교과서를", ref: "ko-5362" }
+      - { word: "펴세요", base: "펴다", reading: "pyeoda" }
+  - id: "ko-8495"
+    target: "몇 시에 떠나요?"
+    reading: "myeot sie tteonayo?"
+    ipa: "mjʌt sie t͈ʌnajo"
+    phonetic: "[mjʌ̹t̚ ɕʰie̞ t͈ʌ̹nɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "몇", ref: "ko-0072" }
+      - { word: "시에", ref: "ko-1963" }
+      - { word: "떠나요", base: "떠나다", reading: "tteonada" }
+  - id: "ko-8496"
+    target: "왜 맡았어?"
+    reading: "wae matasseo?"
+    ipa: "we matʰas͈ʌ"
+    phonetic: "[we̞ mɐtʰɐs͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "왜", ref: "ko-0067" }
+      - { word: "맡았어", base: "맡다", reading: "matda" }
+  - id: "ko-8497"
+    target: "그는 옷을 끈으로 묶었다."
+    reading: "geuneun oseul kkeuneuro mukkeotda."
+    ipa: "kɯnɯn osɯl k͈ɯnɯɾo muk͈ʌtt͈a"
+    phonetic: "[kɯnɯn osɯl k͈ɯnɯɾo muk͈ʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "옷을", ref: "ko-5110" }
+      - { word: "끈으로", ref: "ko-5254" }
+      - { word: "묶었다", base: "묶다", reading: "mukda" }
+  - id: "ko-8498"
+    target: "그것에서 떨어져 나가."
+    reading: "geugeoseseo tteoreojyeo naga."
+    ipa: "kɯkʌsesʌ t͈ʌɾʌtɕjʌ naka"
+    phonetic: "[kɯɡʌ̹se̞sʌ̹ t͈ʌ̹ɾʌ̹dʑʌ̹ nɐɡɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그것에서", ref: "ko-1303" }
+      - { word: "떨어져", base: "떨어지다", reading: "tteoreojida" }
+      - { word: "나가", base: "나가다", reading: "nagada" }

@@ -1,0 +1,354 @@
+schema: 1
+id: "ko-adjectives-2-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #961587, #1586909, #1797735, #3681087, #5339368, #6305023, #6305260, #6305266, #6822026, #7792900, #7792928, #8363538, #8364973, #8384608, #8386262, #8533614, #11105302, #11105862, #11106014, #11106400, #11106404, #11107476, #11107534, #11110655, #11597133, #11597134, #13151245, #13187817, #13241903, #13243149, #13692054; English sentence ids #961723, #487834, #1797704, #243001, #3821547, #6728432, #248444, #2163047, #58918, #57945, #1196919, #2249276, #2030110, #6269978, #1898195, #7527072, #2233684, #2549667, #2244973, #325560, #33654, #3331149, #5403054, #50352, #3666546, #3666546, #13187818, #13187818, #1919530, #1564, #2548892"
+theme: "adjectives-2"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8360"
+    target: "우리 아파트는 조용하고 깨끗해요"
+    reading: "uri apateuneun joyonghago kkaekkeutaeyo"
+    ipa: "uɾi apʰatʰɯnɯn tɕojoŋhako k͈ek͈ɯtʰejo"
+    phonetic: "[uɾi ɐpʰɐtʰɯnɯn tɕojoŋɦɐɡo k͈e̞k͈ɯtʰe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리", ref: "ko-1300" }
+      - { word: "아파트는", ref: "ko-2999" }
+      - { word: "조용하고", base: "조용하다", reading: "joyonghada" }
+      - { word: "깨끗해요", base: "깨끗하다", reading: "kkaekkeutada" }
+  - id: "ko-8361"
+    target: "테니스는 재미있다."
+    reading: "teniseuneun jaemiitda."
+    ipa: "tʰenisɯnɯn tɕemiitt͈a"
+    phonetic: "[tʰe̞nisɯnɯn tɕe̞miit̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "테니스는", ref: "ko-5498" }
+      - { word: "재미있다", ref: "ko-5867" }
+  - id: "ko-8362"
+    target: "이 시끄러운 소리는 뭐예요?"
+    reading: "i sikkeureoun sorineun mwoyeyo?"
+    ipa: "i sik͈ɯɾʌun soɾinɯn mwʌjejo"
+    phonetic: "[i ɕʰik͈ɯɾʌ̹un sʰoɾinɯn mwʌ̹je̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "시끄러운", base: "시끄럽다", reading: "sikkeureopda" }
+      - { word: "소리는", ref: "ko-5472" }
+      - { word: "뭐예요", ref: "ko-0061" }
+  - id: "ko-8363"
+    target: "또 다른 좋은 날 같다."
+    reading: "tto dareun joeun nal gatda."
+    ipa: "t͈o taɾɯn tɕoɯn nal katt͈a"
+    phonetic: "[t͈o tɐɾɯn tɕoɯn nɐl kɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "또", ref: "ko-1714" }
+      - { word: "다른", base: "다르다", reading: "dareuda" }
+      - { word: "좋은", base: "좋다", reading: "jota" }
+      - { word: "날", ref: "ko-5074" }
+      - { word: "같다", ref: "ko-5843" }
+  - id: "ko-8364"
+    target: "저는 솔직한 사람을 좋아합니다."
+    reading: "jeoneun soljikan sarameul joahamnida."
+    ipa: "tɕʌnɯn soltɕikʰan saɾamɯl tɕoahamnita"
+    phonetic: "[tɕʌ̹nɯn sʰoldʑikʰɐn sʰɐɾɐmɯl tɕoɐɦɐmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저는", ref: "ko-0022" }
+      - { word: "솔직한", base: "솔직하다", reading: "soljikada" }
+      - { word: "사람을", ref: "ko-1546" }
+      - { word: "좋아합니다", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8365"
+    target: "이 사이트는 유용합니다."
+    reading: "i saiteuneun yuyonghamnida."
+    ipa: "i saitʰɯnɯn jujoŋhamnita"
+    phonetic: "[i sʰɐitʰɯnɯn jujoŋɦɐmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "사이트는", ref: "ko-5720" }
+      - { word: "유용합니다", base: "유용하다", reading: "yuyonghada" }
+  - id: "ko-8366"
+    target: "우리는 같은 배를 탔다."
+    reading: "urineun gateun baereul tatda."
+    ipa: "uɾinɯn katʰɯn peɾɯl tʰatt͈a"
+    phonetic: "[uɾinɯn kɐtʰɯn pe̞ɾɯl tʰɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "같은", base: "같다", reading: "gatda" }
+      - { word: "배를", ref: "ko-2847" }
+      - { word: "탔다", base: "타다", reading: "tada" }
+  - id: "ko-8367"
+    target: "우리는 모두 같은 배를 탔다."
+    reading: "urineun modu gateun baereul tatda."
+    ipa: "uɾinɯn motu katʰɯn peɾɯl tʰatt͈a"
+    phonetic: "[uɾinɯn modu kɐtʰɯn pe̞ɾɯl tʰɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "모두", ref: "ko-1798" }
+      - { word: "같은", base: "같다", reading: "gatda" }
+      - { word: "배를", ref: "ko-2847" }
+      - { word: "탔다", base: "타다", reading: "tada" }
+  - id: "ko-8368"
+    target: "이 시계는 정확하다."
+    reading: "i sigyeneun jeonghwakada."
+    ipa: "i sikjenɯn tɕʌŋhwakʰata"
+    phonetic: "[i ɕʰiɡje̞nɯn tɕʌ̹ŋβʷɐkʰɐdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "시계는", ref: "ko-5127" }
+      - { word: "정확하다", ref: "ko-5870" }
+  - id: "ko-8369"
+    target: "이 뉴스는 우리에게 중요하다."
+    reading: "i nyuseuneun uriege jungyohada."
+    ipa: "i njusɯnɯn uɾieke tɕuŋjohata"
+    phonetic: "[i njusɯnɯn uɾie̞ɡe̞ tɕuŋjoɦɐdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "뉴스는", ref: "ko-2350" }
+      - { word: "우리에게", ref: "ko-1300" }
+      - { word: "중요하다", ref: "ko-5835" }
+  - id: "ko-8370"
+    target: "도와 주셔서 아주 고맙습니다."
+    reading: "dowa jusyeoseo aju gomapseumnida."
+    ipa: "towa tɕusjʌsʌ atɕu komaps͈ɯmnita"
+    phonetic: "[towɐ tɕuɕʌ̹sʌ̹ ɐdʑu komɐp̚s͈ɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "도와", base: "돕다", reading: "dopda" }
+      - { word: "주셔서", base: "줄다", reading: "julda" }
+      - { word: "아주", ref: "ko-1701" }
+      - { word: "고맙습니다", base: "고맙다", reading: "gomapda" }
+  - id: "ko-8371"
+    target: "정말 간단해."
+    reading: "jeongmal gandanhae."
+    ipa: "tɕʌŋmal kantanhe"
+    phonetic: "[tɕʌ̹ŋmɐl kɐndɐnɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "간단해", base: "간단하다", reading: "gandanhada" }
+  - id: "ko-8372"
+    target: "고양이는 게을러."
+    reading: "goyangineun geeulleo."
+    ipa: "kojaŋinɯn keɯllʌ"
+    phonetic: "[kojɐŋinɯn ke̞ɯlːʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "고양이는", ref: "ko-5151" }
+      - { word: "게을러", base: "게으르다", reading: "geeureuda" }
+  - id: "ko-8373"
+    target: "네가 외로워 보였어."
+    reading: "nega oerowo boyeosseo."
+    ipa: "neka weɾowʌ pojʌs͈ʌ"
+    phonetic: "[ne̞ɡɐ we̞ɾowʌ̹ pojʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "네가", ref: "ko-0020" }
+      - { word: "외로워", base: "외롭다", reading: "oeropda" }
+      - { word: "보였어", base: "보이다", reading: "boida" }
+  - id: "ko-8374"
+    target: "방은 조용했어."
+    reading: "bangeun joyonghaesseo."
+    ipa: "paŋɯn tɕojoŋhes͈ʌ"
+    phonetic: "[pɐŋɯn tɕojoŋɦe̞s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "방은", ref: "ko-0040" }
+      - { word: "조용했어", base: "조용하다", reading: "joyonghada" }
+  - id: "ko-8375"
+    target: "정말 재미있었어!"
+    reading: "jeongmal jaemiisseosseo!"
+    ipa: "tɕʌŋmal tɕemiis͈ʌs͈ʌ"
+    phonetic: "[tɕʌ̹ŋmɐl tɕe̞miis͈ʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "재미있었어", base: "재미있다", reading: "jaemiitda" }
+  - id: "ko-8376"
+    target: "이것은 재미있다."
+    reading: "igeoseun jaemiitda."
+    ipa: "ikʌsɯn tɕemiitt͈a"
+    phonetic: "[iɡʌ̹sɯn tɕe̞miit̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이것은", ref: "ko-1302" }
+      - { word: "재미있다", ref: "ko-5867" }
+  - id: "ko-8377"
+    target: "춤은 재미있다."
+    reading: "chumeun jaemiitda."
+    ipa: "tɕʰumɯn tɕemiitt͈a"
+    phonetic: "[tɕʰumɯn tɕe̞miit̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "춤은", ref: "ko-5412" }
+      - { word: "재미있다", ref: "ko-5867" }
+  - id: "ko-8378"
+    target: "안 무서워?"
+    reading: "an museowo?"
+    ipa: "an musʌwʌ"
+    phonetic: "[ɐn musʌ̹wʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "안", ref: "ko-1001" }
+      - { word: "무서워", base: "무섭다", reading: "museopda" }
+  - id: "ko-8379"
+    target: "여행은 재미있다."
+    reading: "yeohaengeun jaemiitda."
+    ipa: "jʌheŋɯn tɕemiitt͈a"
+    phonetic: "[jʌ̹ɦe̞ŋɯn tɕe̞miit̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여행은", ref: "ko-5409" }
+      - { word: "재미있다", ref: "ko-5867" }
+  - id: "ko-8380"
+    target: "공은 둥글다."
+    reading: "gongeun dunggeulda."
+    ipa: "koŋɯn tuŋkɯlta"
+    phonetic: "[koŋɯn tuŋɡɯldɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "공은", ref: "ko-1498" }
+      - { word: "둥글다", ref: "ko-5832" }
+  - id: "ko-8381"
+    target: "이 게임은 정말로 재미있다."
+    reading: "i geimeun jeongmallo jaemiitda."
+    ipa: "i keimɯn tɕʌŋmallo tɕemiitt͈a"
+    phonetic: "[i ke̞imɯn tɕʌ̹ŋmɐlːo tɕe̞miit̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "게임은", ref: "ko-2351" }
+      - { word: "정말로", ref: "ko-1702" }
+      - { word: "재미있다", ref: "ko-5867" }
+  - id: "ko-8382"
+    target: "뭐가 제일 무서워?"
+    reading: "mwoga jeil museowo?"
+    ipa: "mwʌka tɕeil musʌwʌ"
+    phonetic: "[mwʌ̹ɡɐ tɕe̞il musʌ̹wʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "뭐가", ref: "ko-0061" }
+      - { word: "제일", ref: "ko-1726" }
+      - { word: "무서워", base: "무섭다", reading: "museopda" }
+  - id: "ko-8383"
+    target: "컴퓨터는 정말 유용했다."
+    reading: "keompyuteoneun jeongmal yuyonghaetda."
+    ipa: "kʰʌmpʰjutʰʌnɯn tɕʌŋmal jujoŋhett͈a"
+    phonetic: "[kʰʌ̹mpʰjutʰʌ̹nɯn tɕʌ̹ŋmɐl jujoŋɦe̞t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "컴퓨터는", ref: "ko-2340" }
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "유용했다", base: "유용하다", reading: "yuyonghada" }
+  - id: "ko-8384"
+    target: "원숭이는 똑똑하다."
+    reading: "wonsungineun ttokttokada."
+    ipa: "wʌnsuŋinɯn t͈okt͈okʰata"
+    phonetic: "[wʌ̹nsuŋinɯn t͈ok̚t͈okʰɐdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "원숭이는", ref: "ko-5162" }
+      - { word: "똑똑하다", ref: "ko-5852" }
+  - id: "ko-8385"
+    target: "원숭이는 영리하다."
+    reading: "wonsungineun yeongnihada."
+    ipa: "wʌnsuŋinɯn jʌŋnihata"
+    phonetic: "[wʌ̹nsuŋinɯn jʌ̹ŋniɦɐdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "원숭이는", ref: "ko-5162" }
+      - { word: "영리하다", ref: "ko-5853" }
+  - id: "ko-8386"
+    target: "이 책이 저 책보다 더 재미있다."
+    reading: "i chaegi jeo chaekboda deo jaemiitda."
+    ipa: "i tɕʰeki tɕʌ tɕʰekp͈ota tʌ tɕemiitt͈a"
+    phonetic: "[i tɕʰe̞ɡi tɕʌ̹ tɕʰe̞k̚p͈odɐ tʌ̹ tɕe̞miit̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "책이", ref: "ko-3020" }
+      - { word: "저", ref: "ko-0022" }
+      - { word: "책보다", ref: "ko-3020" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "재미있다", ref: "ko-5867" }
+  - id: "ko-8387"
+    target: "이 책이 저 책보다 더 재미있어요."
+    reading: "i chaegi jeo chaekboda deo jaemiisseoyo."
+    ipa: "i tɕʰeki tɕʌ tɕʰekp͈ota tʌ tɕemiis͈ʌjo"
+    phonetic: "[i tɕʰe̞ɡi tɕʌ̹ tɕʰe̞k̚p͈odɐ tʌ̹ tɕe̞miis͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "책이", ref: "ko-3020" }
+      - { word: "저", ref: "ko-0022" }
+      - { word: "책보다", ref: "ko-3020" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "재미있어요", base: "재미있다", reading: "jaemiitda" }
+  - id: "ko-8388"
+    target: "잘 지내, 고마워."
+    reading: "jal jinae, gomawo."
+    ipa: "tɕal tɕine komawʌ"
+    phonetic: "[tɕɐl tɕine̞ komɐwʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "잘", ref: "ko-1722" }
+      - { word: "지내", base: "지내다", reading: "jinaeda" }
+      - { word: "고마워", base: "고맙다", reading: "gomapda" }
+  - id: "ko-8389"
+    target: "정말 고마워!"
+    reading: "jeongmal gomawo!"
+    ipa: "tɕʌŋmal komawʌ"
+    phonetic: "[tɕʌ̹ŋmɐl komɐwʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "고마워", base: "고맙다", reading: "gomapda" }
+  - id: "ko-8390"
+    target: "아이 착하다."
+    reading: "ai chakada."
+    ipa: "ai tɕʰakʰata"
+    phonetic: "[ɐi tɕʰɐkʰɐdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "아이", ref: "ko-1409" }
+      - { word: "착하다", ref: "ko-5849" }

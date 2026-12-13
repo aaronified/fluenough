@@ -1,0 +1,431 @@
+schema: 1
+id: "ko-numbers-big-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #330716, #505456, #943268, #978601, #983696, #1007991, #1051974, #1054275, #1054278, #1209924, #1225842, #1535421, #1535550, #1587276, #2656027, #2812855, #2852412, #2998117, #2998132, #3421742, #3487223, #3647232, #3681050, #3684996, #3695243, #3695258, #4038388, #4576248, #4587813, #4708228, #4710363, #4710377, #4710381, #4950379, #4963183, #4963184, #5383158, #5383160, #5548653, #5951673; English sentence ids #438940, #5226593, #370703, #2368, #762160, #298928, #37512, #247772, #790518, #244618, #275545, #855284, #890494, #2175, #2834019, #1354298, #6822163, #3954127, #3000733, #2739813, #752469, #3647231, #3953960, #3953927, #1841545, #3953908, #30545, #24580, #24765, #1513356, #2244966, #4959789, #5099594, #240686, #2111929, #2111929, #16274, #16274, #3626661, #1766628"
+theme: "numbers-big"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8000"
+    target: "저희 행복해요."
+    reading: "jeohui haengbokaeyo."
+    ipa: "tɕʌhi heŋpokʰejo"
+    phonetic: "[tɕʌ̹ʝi he̞ŋbokʰe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저희", ref: "ko-1301" }
+      - { word: "행복해요", base: "행복하다", reading: "haengbokada" }
+  - id: "ko-8001"
+    target: "그는 의사예요."
+    reading: "geuneun uisayeyo."
+    ipa: "kɯnɯn ɰisajejo"
+    phonetic: "[kɯnɯn ɰisɐje̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "의사예요", ref: "ko-0097" }
+  - id: "ko-8002"
+    target: "어디에서 오셨습니까?"
+    reading: "eodieseo osyeotseumnikka?"
+    ipa: "ʌtiesʌ osjʌts͈ɯmnik͈a"
+    phonetic: "[ʌ̹die̞sʌ̹ oɕʌ̹s͈ːɯmnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "어디에서", ref: "ko-0063" }
+      - { word: "오셨습니까", base: "오다", reading: "oda" }
+  - id: "ko-8003"
+    target: "그는 좋은 사람이다."
+    reading: "geuneun joeun saramida."
+    ipa: "kɯnɯn tɕoɯn saɾamita"
+    phonetic: "[kɯnɯn tɕoɯn sʰɐɾɐmidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "좋은", base: "좋다", reading: "jota" }
+      - { word: "사람이다", ref: "ko-1546" }
+  - id: "ko-8004"
+    target: "아버지는 좋은 사람입니다."
+    reading: "abeojineun joeun saramimnida."
+    ipa: "apʌtɕinɯn tɕoɯn saɾamimnita"
+    phonetic: "[ɐbʌ̹dʑinɯn tɕoɯn sʰɐɾɐmimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "아버지는", ref: "ko-1381" }
+      - { word: "좋은", base: "좋다", reading: "jota" }
+      - { word: "사람입니다", ref: "ko-1546" }
+  - id: "ko-8005"
+    target: "그는 자기 일을 잃었다."
+    reading: "geuneun jagi ireul ileotda."
+    ipa: "kɯnɯn tɕaki iɾɯl ilʌtt͈a"
+    phonetic: "[kɯnɯn tɕɐɡi iɾɯl ilʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "자기", base: "자다", reading: "jada" }
+      - { word: "일을", ref: "ko-2180" }
+      - { word: "잃었다", base: "잃다", reading: "ilta" }
+  - id: "ko-8006"
+    target: "어디가 아프십니까?"
+    reading: "eodiga apeusimnikka?"
+    ipa: "ʌtika apʰɯsimnik͈a"
+    phonetic: "[ʌ̹diɡɐ ɐpʰɯɕimnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "어디가", ref: "ko-0063" }
+      - { word: "아프십니까", base: "아프다", reading: "apeuda" }
+  - id: "ko-8007"
+    target: "우리는 사람입니다."
+    reading: "urineun saramimnida."
+    ipa: "uɾinɯn saɾamimnita"
+    phonetic: "[uɾinɯn sʰɐɾɐmimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "사람입니다", ref: "ko-1546" }
+  - id: "ko-8008"
+    target: "그는 왔어!"
+    reading: "geuneun wasseo!"
+    ipa: "kɯnɯn was͈ʌ"
+    phonetic: "[kɯnɯn wɐs͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "왔어", base: "오다", reading: "oda" }
+  - id: "ko-8009"
+    target: "어제는 너무 많이 먹었어."
+    reading: "eojeneun neomu mani meogeosseo."
+    ipa: "ʌtɕenɯn nʌmu mani mʌkʌs͈ʌ"
+    phonetic: "[ʌ̹dʑe̞nɯn nʌ̹mu mɐni mʌ̹ɡʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "어제는", ref: "ko-1942" }
+      - { word: "너무", ref: "ko-1703" }
+      - { word: "많이", ref: "ko-1704" }
+      - { word: "먹었어", base: "먹다", reading: "meokda" }
+  - id: "ko-8010"
+    target: "많이 사람이 있었어."
+    reading: "mani sarami isseosseo."
+    ipa: "mani saɾami is͈ʌs͈ʌ"
+    phonetic: "[mɐni sʰɐɾɐmi is͈ʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "많이", ref: "ko-1704" }
+      - { word: "사람이", ref: "ko-1546" }
+      - { word: "있었어", base: "있다", reading: "itda" }
+  - id: "ko-8011"
+    target: "좋은 하루!"
+    reading: "joeun haru!"
+    ipa: "tɕoɯn haɾu"
+    phonetic: "[tɕoɯn hɐɾu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "좋은", base: "좋다", reading: "jota" }
+      - { word: "하루", ref: "ko-1962" }
+  - id: "ko-8012"
+    target: "와! 정말 크다."
+    reading: "wa! jeongmal keuda."
+    ipa: "wa tɕʌŋmal kʰɯta"
+    phonetic: "[wɐ tɕʌ̹ŋmɐl kʰɯdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "와", ref: "ko-0152" }
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "크다", ref: "ko-1860" }
+  - id: "ko-8013"
+    target: "절대 아니야."
+    reading: "jeoldae aniya."
+    ipa: "tɕʌlte anija"
+    phonetic: "[tɕʌ̹lde̞ ɐnijɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "절대", ref: "ko-1713" }
+      - { word: "아니야", base: "아니다", reading: "anida" }
+  - id: "ko-8014"
+    target: "우리 새벽에 일어났어요."
+    reading: "uri saebyeoge ireonasseoyo."
+    ipa: "uɾi sepjʌke iɾʌnas͈ʌjo"
+    phonetic: "[uɾi sʰe̞bjʌ̹ɡe̞ iɾʌ̹nɐs͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리", ref: "ko-1300" }
+      - { word: "새벽에", ref: "ko-1950" }
+      - { word: "일어났어요", base: "일어나다", reading: "ireonada" }
+  - id: "ko-8015"
+    target: "저는 학생이 아닙니다."
+    reading: "jeoneun haksaengi animnida."
+    ipa: "tɕʌnɯn haks͈eŋi animnita"
+    phonetic: "[tɕʌ̹nɯn hɐk̚s͈e̞ŋi ɐnimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저는", ref: "ko-0022" }
+      - { word: "학생이", ref: "ko-0029" }
+      - { word: "아닙니다", base: "아니다", reading: "anida" }
+  - id: "ko-8016"
+    target: "공부할 방이 없다."
+    reading: "gongbuhal bangi eopda."
+    ipa: "koŋpuhal paŋi ʌpt͈a"
+    phonetic: "[koŋbuɦɐl pɐŋi ʌ̹p̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "공부할", base: "공부하다", reading: "gongbuhada" }
+      - { word: "방이", ref: "ko-0040" }
+      - { word: "없다", ref: "ko-1549" }
+  - id: "ko-8017"
+    target: "한국에는 무슨 일로 오셨습니까?"
+    reading: "hangugeneun museun illo osyeotseumnikka?"
+    ipa: "hankukenɯn musɯn illo osjʌts͈ɯmnik͈a"
+    phonetic: "[hɐnɡuɡe̞nɯn musɯn ilːo oɕʌ̹s͈ːɯmnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "한국에는", ref: "ko-1544" }
+      - { word: "무슨", ref: "ko-0071" }
+      - { word: "일로", ref: "ko-2180" }
+      - { word: "오셨습니까", base: "오다", reading: "oda" }
+  - id: "ko-8018"
+    target: "한국에 처음 오셨습니까?"
+    reading: "hanguge cheoeum osyeotseumnikka?"
+    ipa: "hankuke tɕʰʌɯm osjʌts͈ɯmnik͈a"
+    phonetic: "[hɐnɡuɡe̞ tɕʰʌ̹ɯm oɕʌ̹s͈ːɯmnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "한국에", ref: "ko-1544" }
+      - { word: "처음", ref: "ko-0106" }
+      - { word: "오셨습니까", base: "오다", reading: "oda" }
+  - id: "ko-8019"
+    target: "커피 좋아해요?"
+    reading: "keopi joahaeyo?"
+    ipa: "kʰʌpʰi tɕoahejo"
+    phonetic: "[kʰʌ̹pʰi tɕoɐɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "커피", ref: "ko-0028" }
+      - { word: "좋아해요", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8020"
+    target: "여자는 아름답습니다."
+    reading: "yeojaneun areumdapseumnida."
+    ipa: "jʌtɕanɯn aɾɯmtaps͈ɯmnita"
+    phonetic: "[jʌ̹dʑɐnɯn ɐɾɯmdɐp̚s͈ɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여자는", ref: "ko-0095" }
+      - { word: "아름답습니다", base: "아름답다", reading: "areumdapda" }
+  - id: "ko-8021"
+    target: "무엇을 공부합니까?"
+    reading: "mueoseul gongbuhamnikka?"
+    ipa: "muʌsɯl koŋpuhamnik͈a"
+    phonetic: "[muʌ̹sɯl koŋbuɦɐmnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "무엇을", ref: "ko-0062" }
+      - { word: "공부합니까", base: "공부하다", reading: "gongbuhada" }
+  - id: "ko-8022"
+    target: "여기 있어서 기쁘다."
+    reading: "yeogi isseoseo gippeuda."
+    ipa: "jʌki is͈ʌsʌ kip͈ɯta"
+    phonetic: "[jʌ̹ɡi is͈ʌ̹sʌ̹ kip͈ɯdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여기", ref: "ko-2033" }
+      - { word: "있어서", base: "있다", reading: "itda" }
+      - { word: "기쁘다", ref: "ko-1889" }
+  - id: "ko-8023"
+    target: "그는 안 잔다."
+    reading: "geuneun an janda."
+    ipa: "kɯnɯn an tɕanta"
+    phonetic: "[kɯnɯn ɐn tɕɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "안", ref: "ko-1001" }
+      - { word: "잔다", base: "자다", reading: "jada" }
+  - id: "ko-8024"
+    target: "이것을 뭐라고 불러요?"
+    reading: "igeoseul mworago bulleoyo?"
+    ipa: "ikʌsɯl mwʌɾako pullʌjo"
+    phonetic: "[iɡʌ̹sɯl mwʌ̹ɾɐɡo pulːʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이것을", ref: "ko-1302" }
+      - { word: "뭐라고", ref: "ko-0061" }
+      - { word: "불러요", base: "부르다", reading: "bureuda" }
+  - id: "ko-8025"
+    target: "어떻게 말해요?"
+    reading: "eotteoke malhaeyo?"
+    ipa: "ʌt͈ʌkʰe malhejo"
+    phonetic: "[ʌ̹t͈ʌ̹kʰe̞ mɐɾɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "어떻게", ref: "ko-0065" }
+      - { word: "말해요", base: "말하다", reading: "malhada" }
+  - id: "ko-8026"
+    target: "왜 아니야?"
+    reading: "wae aniya?"
+    ipa: "we anija"
+    phonetic: "[we̞ ɐnijɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "왜", ref: "ko-0067" }
+      - { word: "아니야", base: "아니다", reading: "anida" }
+  - id: "ko-8027"
+    target: "언제 일어났어?"
+    reading: "eonje ireonasseo?"
+    ipa: "ʌntɕe iɾʌnas͈ʌ"
+    phonetic: "[ʌ̹ndʑe̞ iɾʌ̹nɐs͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "언제", ref: "ko-0064" }
+      - { word: "일어났어", base: "일어나다", reading: "ireonada" }
+  - id: "ko-8028"
+    target: "무엇을 마십니까?"
+    reading: "mueoseul masimnikka?"
+    ipa: "muʌsɯl masimnik͈a"
+    phonetic: "[muʌ̹sɯl mɐɕimnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "무엇을", ref: "ko-0062" }
+      - { word: "마십니까", base: "마시다", reading: "masida" }
+  - id: "ko-8029"
+    target: "엄마, 미안해요."
+    reading: "eomma, mianhaeyo."
+    ipa: "ʌmma mianhejo"
+    phonetic: "[ʌ̹mmɐ miɐnɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "엄마", ref: "ko-1384" }
+      - { word: "미안해요", ref: "ko-0008" }
+  - id: "ko-8030"
+    target: "자고 있어?"
+    reading: "jago isseo?"
+    ipa: "tɕako is͈ʌ"
+    phonetic: "[tɕɐɡo is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "자고", base: "자다", reading: "jada" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8031"
+    target: "지금 좋아하는 사람 있어?"
+    reading: "jigeum joahaneun saram isseo?"
+    ipa: "tɕikɯm tɕoahanɯn saɾam is͈ʌ"
+    phonetic: "[tɕiɡɯm tɕoɐɦɐnɯn sʰɐɾɐm is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "지금", ref: "ko-1945" }
+      - { word: "좋아하는", base: "좋아하다", reading: "joahada" }
+      - { word: "사람", ref: "ko-1546" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8032"
+    target: "여기 자주 와?"
+    reading: "yeogi jaju wa?"
+    ipa: "jʌki tɕatɕu wa"
+    phonetic: "[jʌ̹ɡi tɕɐdʑu wɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여기", ref: "ko-2033" }
+      - { word: "자주", ref: "ko-1709" }
+      - { word: "와", ref: "ko-0152" }
+  - id: "ko-8033"
+    target: "좋아하는 가수는 누구예요?"
+    reading: "joahaneun gasuneun nuguyeyo?"
+    ipa: "tɕoahanɯn kasunɯn nukujejo"
+    phonetic: "[tɕoɐɦɐnɯn kɐsunɯn nuɡuje̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "좋아하는", base: "좋아하다", reading: "joahada" }
+      - { word: "가수는", ref: "ko-2190" }
+      - { word: "누구예요", ref: "ko-0060" }
+  - id: "ko-8034"
+    target: "빨리 와!"
+    reading: "ppalli wa!"
+    ipa: "p͈alli wa"
+    phonetic: "[p͈ɐʎːi wɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "빨리", ref: "ko-1706" }
+      - { word: "와", ref: "ko-0152" }
+  - id: "ko-8035"
+    target: "빨리 오세요!"
+    reading: "ppalli oseyo!"
+    ipa: "p͈alli osejo"
+    phonetic: "[p͈ɐʎːi ose̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "빨리", ref: "ko-1706" }
+      - { word: "오세요", base: "오다", reading: "oda" }
+  - id: "ko-8036"
+    target: "무엇을 좋아하세요?"
+    reading: "mueoseul joahaseyo?"
+    ipa: "muʌsɯl tɕoahasejo"
+    phonetic: "[muʌ̹sɯl tɕoɐɦɐse̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "무엇을", ref: "ko-0062" }
+      - { word: "좋아하세요", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8037"
+    target: "뭐가 좋아?"
+    reading: "mwoga joa?"
+    ipa: "mwʌka tɕoa"
+    phonetic: "[mwʌ̹ɡɐ tɕoɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "뭐가", ref: "ko-0061" }
+      - { word: "좋아", base: "좋다", reading: "jota" }
+  - id: "ko-8038"
+    target: "좋은 아침 !"
+    reading: "joeun achim !"
+    ipa: "tɕoɯn atɕʰim"
+    phonetic: "[tɕoɯn ɐtɕʰim]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "좋은", base: "좋다", reading: "jota" }
+      - { word: "아침", ref: "ko-1946" }
+  - id: "ko-8039"
+    target: "얼마나 많이?"
+    reading: "eolmana mani?"
+    ipa: "ʌlmana mani"
+    phonetic: "[ʌ̹lmɐnɐ mɐni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "얼마나", ref: "ko-0074" }
+      - { word: "많이", ref: "ko-1704" }

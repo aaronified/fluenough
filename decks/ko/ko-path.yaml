@@ -315,7 +315,7 @@ units:
       - { id: "what-is-your-job", text: { "en": "Two people ask each other what they do for a living" } }
     reading_passages:
       - { id: "job-card", text: { "en": "A business card and a short job description" } }
-  - decks: ["ko-numbers-big"]
+  - decks: ["ko-numbers-big", "ko-numbers-big-sentences"]
     words: 19
     listening_passages:
       - { id: "prices-and-years", text: { "en": "Hearing prices in won, years and phone numbers, counted in ten thousands (man)" } }
@@ -420,7 +420,7 @@ units:
   # A2: the themes and grammar of the CEFR's A2, each its words, its rules,
   # then its sentences; the connective endings, the formal and casual
   # speech levels, the irregular verbs and the rest of the sound changes.
-  - decks: ["ko-daily-life", "*"]
+  - decks: ["ko-daily-life", "ko-daily-life-sentences", "*"]
     words: 42
     listening_passages:
       - { id: "a-normal-day", text: { "en": "Someone talks through an ordinary working day" } }
@@ -433,13 +433,13 @@ units:
       - { id: "and-then", text: { "en": "Telling a morning in order with go: I got up, washed and went out" } }
     reading_passages:
       - { id: "morning-steps", text: { "en": "A short text joining the steps of a morning" } }
-  - decks: ["ko-calendar", "*"]
+  - decks: ["ko-calendar", "ko-calendar-sentences", "*"]
     words: 39
     listening_passages:
       - { id: "making-a-date", text: { "en": "Fixing a day and a time with a friend" } }
     reading_passages:
       - { id: "wall-calendar", text: { "en": "A wall calendar with appointments" } }
-  - decks: ["ko-seasons", "*"]
+  - decks: ["ko-seasons", "ko-seasons-sentences", "*"]
     words: 28
     listening_passages:
       - { id: "autumn-leaves-plans", text: { "en": "Friends plan a walk to see the autumn leaves" } }
@@ -450,7 +450,7 @@ units:
       - { id: "what-are-you-doing", text: { "en": "Saying what you are doing right now" } }
     reading_passages:
       - { id: "chat-messages", text: { "en": "A few chat messages about what each person is doing" } }
-  - decks: ["ko-clothes", "*"]
+  - decks: ["ko-clothes", "ko-clothes-sentences", "*"]
     words: 36
     listening_passages:
       - { id: "choosing-a-shirt", text: { "en": "Choosing a colour and a size in a clothes shop" } }
@@ -463,13 +463,13 @@ units:
       - { id: "but-and-so", text: { "en": "Joining two sentences: but (jiman), and the softer 'and, but' of neunde" } }
     reading_passages:
       - { id: "short-blog-post", text: { "en": "A short blog post about a weekend" } }
-  - decks: ["ko-animals", "*"]
+  - decks: ["ko-animals", "ko-animals-sentences", "*"]
     words: 34
     listening_passages:
       - { id: "a-zoo-visit", text: { "en": "A child names the animals seen at a zoo" } }
     reading_passages:
       - { id: "zoo-board", text: { "en": "A zoo board with each animal and what it eats" } }
-  - decks: ["ko-weather", "*"]
+  - decks: ["ko-weather", "ko-weather-sentences", "*"]
     words: 39
     listening_passages:
       - { id: "weather-forecast", text: { "en": "A radio forecast: sun, rain, the summer monsoon, yellow dust" } }
@@ -482,7 +482,7 @@ units:
       - { id: "on-the-subway", text: { "en": "Subway and airport announcements in the formal style: this stop is, please take care" } }
     reading_passages:
       - { id: "formal-notice", text: { "en": "A formal notice in a building, written in hamnida forms" } }
-  - decks: ["ko-things", "*"]
+  - decks: ["ko-things", "ko-things-sentences", "*"]
     words: 48
     listening_passages:
       - { id: "packing-for-a-trip", text: { "en": "Two people pack a bag for a trip" } }
@@ -493,7 +493,7 @@ units:
       - { id: "hard-and-breathy", text: { "en": "Consonants said tense after a final k, t or p (hakgyo said hakkyo), and breathy beside h (joh-da said jota, chuk-ha said chuka)" } }
     reading_passages:
       - { id: "sound-change-table", text: { "en": "A table of words as spelled and as said" } }
-  - decks: ["ko-shopping", "*"]
+  - decks: ["ko-shopping", "ko-shopping-sentences", "*"]
     words: 29
     listening_passages:
       - { id: "asking-the-price", text: { "en": "Asking about price and size in a department store" } }
@@ -506,13 +506,13 @@ units:
       - { id: "why-were-you-late", text: { "en": "Giving reasons: I was late because the bus did not come, so let's go now" } }
     reading_passages:
       - { id: "apology-message", text: { "en": "A short message apologising and giving the reason" } }
-  - decks: ["ko-eating-out", "*"]
+  - decks: ["ko-eating-out", "ko-eating-out-sentences", "*"]
     words: 20
     listening_passages:
       - { id: "at-a-barbecue-restaurant", text: { "en": "Ordering at a Korean barbecue restaurant and asking for the bill" } }
     reading_passages:
       - { id: "kiosk-screen", text: { "en": "The buttons of a restaurant's ordering kiosk" } }
-  - decks: ["ko-cooking", "*"]
+  - decks: ["ko-cooking", "ko-cooking-sentences", "*"]
     words: 30
     listening_passages:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes doenjang stew" } }
@@ -528,13 +528,13 @@ units:
       - { id: "may-i-sit-here", text: { "en": "Asking whether you may sit, take photos and eat here, and being told no" } }
     reading_passages:
       - { id: "temple-rules", text: { "en": "The rules on a sign at a temple gate" } }
-  - decks: ["ko-school", "*"]
+  - decks: ["ko-school", "ko-school-sentences", "*"]
     words: 49
     listening_passages:
       - { id: "school-day", text: { "en": "A pupil describes the school day" } }
     reading_passages:
       - { id: "class-timetable", text: { "en": "A school timetable" } }
-  - decks: ["ko-hobbies", "*"]
+  - decks: ["ko-hobbies", "ko-hobbies-sentences", "*"]
     words: 46
     listening_passages:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they like doing at weekends" } }
@@ -550,13 +550,13 @@ units:
       - { id: "which-is-better", text: { "en": "Two friends compare two phones, and pick the best" } }
     reading_passages:
       - { id: "two-cities", text: { "en": "A short text comparing Seoul and Busan" } }
-  - decks: ["ko-music", "*"]
+  - decks: ["ko-music", "ko-music-sentences", "*"]
     words: 39
     listening_passages:
       - { id: "at-the-noraebang", text: { "en": "Friends choose songs at a singing room (noraebang)" } }
     reading_passages:
       - { id: "concert-flyer", text: { "en": "A flyer for a concert" } }
-  - decks: ["ko-sports", "*"]
+  - decks: ["ko-sports", "ko-sports-sentences", "*"]
     words: 44
     listening_passages:
       - { id: "baseball-talk", text: { "en": "Friends talk about a baseball game" } }
@@ -578,13 +578,13 @@ units:
       - { id: "you-should-rest", text: { "en": "A doctor says what you must do and what you had better do" } }
     reading_passages:
       - { id: "clinic-advice", text: { "en": "A clinic's advice sheet" } }
-  - decks: ["ko-chores", "*"]
+  - decks: ["ko-chores", "ko-chores-sentences", "*"]
     words: 29
     listening_passages:
       - { id: "cleaning-day", text: { "en": "Family members share the cleaning" } }
     reading_passages:
       - { id: "recycling-calendar", text: { "en": "An apartment block's calendar for sorting rubbish and recycling" } }
-  - decks: ["ko-appearance", "*"]
+  - decks: ["ko-appearance", "ko-appearance-sentences", "*"]
     words: 39
     listening_passages:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
@@ -597,7 +597,7 @@ units:
       - { id: "the-tall-man", text: { "en": "Describing people and things before the noun: the tall man, the person who is eating" } }
     reading_passages:
       - { id: "room-adverts", text: { "en": "Short adverts describing rooms: a quiet room, a room that gets the sun" } }
-  - decks: ["ko-verbs-3", "*"]
+  - decks: ["ko-verbs-3", "ko-verbs-3-sentences", "*"]
     words: 59
     listening_passages:
       - { id: "a-busy-day", text: { "en": "Someone lists everything they did in a day" } }
@@ -608,7 +608,7 @@ units:
       - { id: "have-you-ever", text: { "en": "Asking whether you have ever been to Jeju, and saying you will try it" } }
     reading_passages:
       - { id: "experience-survey", text: { "en": "A short survey about experiences" } }
-  - decks: ["ko-phone", "*"]
+  - decks: ["ko-phone", "ko-phone-sentences", "*"]
     words: 34
     listening_passages:
       - { id: "phone-call", text: { "en": "A phone call to arrange a meeting" } }
@@ -619,7 +619,7 @@ units:
       - { id: "hot-and-listen", text: { "en": "Verbs whose stems change: deowoyo from deopda, deureoyo from deutda, mollayo from moreuda" } }
     reading_passages:
       - { id: "irregular-verb-table", text: { "en": "A table of the common irregular verbs and their polite forms" } }
-  - decks: ["ko-journey", "*"]
+  - decks: ["ko-journey", "ko-journey-sentences", "*"]
     words: 41
     listening_passages:
       - { id: "ktx-ticket", text: { "en": "Buying a high-speed train ticket at the counter" } }
@@ -630,13 +630,13 @@ units:
       - { id: "if-it-rains", text: { "en": "Saying what you will do if it rains, and going somewhere to do something" } }
     reading_passages:
       - { id: "trip-plan", text: { "en": "A plan for a day out, with what to do if it rains" } }
-  - decks: ["ko-nature", "*"]
+  - decks: ["ko-nature", "ko-nature-sentences", "*"]
     words: 40
     listening_passages:
       - { id: "a-walk-in-the-hills", text: { "en": "Two people describe a hike up a mountain" } }
     reading_passages:
       - { id: "park-signs", text: { "en": "Signs in a national park" } }
-  - decks: ["ko-adjectives-2", "*"]
+  - decks: ["ko-adjectives-2", "ko-adjectives-2-sentences", "*"]
     words: 49
     listening_passages:
       - { id: "describing-a-room", text: { "en": "Describing a rented room" } }
@@ -649,7 +649,7 @@ units:
       - { id: "talking-with-friends", text: { "en": "Old friends talk casually, and agree to drop the polite yo" } }
     reading_passages:
       - { id: "casual-messages", text: { "en": "Casual messages between friends, in banmal" } }
-  - decks: ["ko-workplace", "*"]
+  - decks: ["ko-workplace", "ko-workplace-sentences", "*"]
     words: 45
     listening_passages:
       - { id: "first-day-at-work", text: { "en": "A new colleague's first day at the office" } }
@@ -665,7 +665,7 @@ units:
       - { id: "more-said-than-spelled", text: { "en": "The last sound changes: gachi spelled gat-i, Silla spelled sin-ra, and an n added in words like hannyeoreum" } }
     reading_passages:
       - { id: "place-name-signs", text: { "en": "Road signs with place names spelled one way and said another" } }
-  - decks: ["ko-geography", "*"]
+  - decks: ["ko-geography", "ko-geography-sentences", "*"]
     words: 19
     listening_passages:
       - { id: "provinces-and-cities", text: { "en": "Naming Korea's provinces, mountains, rivers and main cities" } }
@@ -686,7 +686,7 @@ units:
       - { id: "my-grandmother", text: { "en": "Speaking of a grandmother and a teacher with si, kkeseo and kke" } }
     reading_passages:
       - { id: "family-letter", text: { "en": "A letter home asking after the grandparents" } }
-  - decks: ["ko-feelings", "*"]
+  - decks: ["ko-feelings", "ko-feelings-sentences", "*"]
     words: 43
     listening_passages:
       - { id: "a-hard-week", text: { "en": "A friend says how the week made them feel" } }
@@ -697,7 +697,7 @@ units:
       - { id: "have-you-eaten", text: { "en": "Words with their own honorific form: deusida for eat, jumusida for sleep, gyesida for be, jinji for a meal" } }
     reading_passages:
       - { id: "hotel-welcome-card", text: { "en": "A hotel's welcome card to its guests" } }
-  - decks: ["ko-news", "*"]
+  - decks: ["ko-news", "ko-news-sentences", "*"]
     words: 41
     listening_passages:
       - { id: "radio-news", text: { "en": "A short radio news bulletin" } }
@@ -710,7 +710,7 @@ units:
       - { id: "read-aloud-news", text: { "en": "A newspaper paragraph read aloud, in the written plain style: handa, haetda" } }
     reading_passages:
       - { id: "news-paragraph", text: { "en": "A short newspaper item in the plain written style" } }
-  - decks: ["ko-opinions", "*"]
+  - decks: ["ko-opinions", "ko-opinions-sentences", "*"]
     words: 44
     listening_passages:
       - { id: "agreeing-and-disagreeing", text: { "en": "Two friends agree and disagree politely over coffee" } }
@@ -734,7 +734,7 @@ units:
       - { id: "the-book-i-read", text: { "en": "Describing things by what was done and what will be: the book I read, the food I will cook" } }
     reading_passages:
       - { id: "shop-reviews", text: { "en": "Short reviews of a shop and its staff" } }
-  - decks: ["ko-services", "*"]
+  - decks: ["ko-services", "ko-services-sentences", "*"]
     words: 31
     listening_passages:
       - { id: "at-the-post-office", text: { "en": "Sending a parcel at the post office counter" } }
@@ -764,7 +764,7 @@ units:
       - { id: "my-hobby-is", text: { "en": "Saying that your hobby is reading, and that you like walking" } }
     reading_passages:
       - { id: "hobby-essay", text: { "en": "A short essay about a hobby" } }
-  - decks: ["ko-careers", "*"]
+  - decks: ["ko-careers", "ko-careers-sentences", "*"]
     words: 25
     listening_passages:
       - { id: "job-interview", text: { "en": "A short job interview" } }
@@ -781,7 +781,7 @@ units:
       - { id: "may-i-ask", text: { "en": "Speaking of yourself humbly to a customer and a manager: deurida, yeojjupda, boepda, jeohui" } }
     reading_passages:
       - { id: "formal-letter", text: { "en": "A formal letter and its closing" } }
-  - decks: ["ko-manners", "*"]
+  - decks: ["ko-manners", "ko-manners-sentences", "*"]
     words: 28
     listening_passages:
       - { id: "drinking-with-elders", text: { "en": "At dinner with older colleagues: pouring with two hands, turning away to drink" } }
@@ -843,7 +843,7 @@ units:
       - { id: "saving-to-travel", text: { "en": "Saying what you do in order to travel, and so as not to forget" } }
     reading_passages:
       - { id: "study-tips", text: { "en": "A short list of study tips" } }
-  - decks: ["ko-weddings", "*"]
+  - decks: ["ko-weddings", "ko-weddings-sentences", "*"]
     words: 28
     listening_passages:
       - { id: "wedding-plans", text: { "en": "Relatives plan a wedding" } }
@@ -854,13 +854,13 @@ units:
       - { id: "let-me-do-it", text: { "en": "Saying what a parent makes or lets a child do: feed, dress, make them study" } }
     reading_passages:
       - { id: "school-memories", text: { "en": "A short memory of a strict teacher" } }
-  - decks: ["ko-relationships", "*"]
+  - decks: ["ko-relationships", "ko-relationships-sentences", "*"]
     words: 28
     listening_passages:
       - { id: "seniors-and-juniors", text: { "en": "Talking about neighbours, old friends, and seniors and juniors at work (seonbae, hubae)" } }
     reading_passages:
       - { id: "thank-you-note", text: { "en": "A thank-you note to a neighbour" } }
-  - decks: ["ko-housing", "*"]
+  - decks: ["ko-housing", "ko-housing-sentences", "*"]
     words: 19
     listening_passages:
       - { id: "renting-a-flat", text: { "en": "Asking an estate agent about a flat on a monthly rent or a large deposit (jeonse)" } }
@@ -888,7 +888,7 @@ units:
       - { id: "i-lost-my-wallet", text: { "en": "Saying what went wrong, what you got ready and what has become so" } }
     reading_passages:
       - { id: "trip-checklist", text: { "en": "A checklist of things to do before a trip" } }
-  - decks: ["ko-verbs-4", "*"]
+  - decks: ["ko-verbs-4", "ko-verbs-4-sentences", "*"]
     words: 58
     listening_passages:
       - { id: "a-long-story", text: { "en": "A story told in a sequence of events" } }
@@ -900,7 +900,7 @@ units:
       - { id: "sounds-and-feelings", text: { "en": "A friend describes rain, a racing heart and a smile with sound and shape words: jurukjuruk, dugeundugeun, singeulbeonggeul" } }
     reading_passages:
       - { id: "webtoon-panel", text: { "en": "The sound words in a few webtoon panels" } }
-  - decks: ["ko-abstract-words", "*"]
+  - decks: ["ko-abstract-words", "ko-abstract-words-sentences", "*"]
     words: 34
     listening_passages:
       - { id: "a-discussion", text: { "en": "A short discussion of an idea" } }
@@ -912,13 +912,13 @@ units:
       - { id: "at-the-bank", text: { "en": "Opening an account at a bank counter" } }
     reading_passages:
       - { id: "bill-and-receipt", text: { "en": "A utility bill and a receipt" } }
-  - decks: ["ko-society", "*"]
+  - decks: ["ko-society", "ko-society-sentences", "*"]
     words: 36
     listening_passages:
       - { id: "a-shrinking-village", text: { "en": "Residents talk about a village where few children are born" } }
     reading_passages:
       - { id: "survey-results", text: { "en": "The results of a short survey on work and life" } }
-  - decks: ["ko-university", "*"]
+  - decks: ["ko-university", "ko-university-sentences", "*"]
     words: 29
     listening_passages:
       - { id: "choosing-a-major", text: { "en": "Students talk about which course to take" } }

@@ -1,0 +1,86 @@
+schema: 1
+id: "ko-services-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #961673, #1008603, #1219183, #5269486, #9383668, #13224732, #13256502; English sentence ids #961675, #45721, #1156671, #27874, #268104, #10620722, #11640036"
+theme: "services"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8437"
+    target: "주소하고 집 전화 번호를 쓰세요."
+    reading: "jusohago jip jeonhwa beonhoreul sseuseyo."
+    ipa: "tɕusohako tɕip tɕʌnhwa pʌnhoɾɯl s͈ɯsejo"
+    phonetic: "[tɕusoɦɐɡo tɕip̚ tɕʌ̹nβʷɐ pʌ̹nβʷoɾɯl s͈ɯse̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "주소하고", ref: "ko-6196" }
+      - { word: "집", ref: "ko-2980" }
+      - { word: "전화", ref: "ko-3073" }
+      - { word: "번호를", ref: "ko-3074" }
+      - { word: "쓰세요", base: "쓰다", reading: "sseuda" }
+  - id: "ko-8438"
+    target: "세탁기가 고장났다."
+    reading: "setakgiga gojangnatda."
+    ipa: "setʰakk͈ika kotɕaŋnatt͈a"
+    phonetic: "[sʰe̞tʰɐk̚k͈iɡɐ kodʑɐŋnɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "세탁기가", ref: "ko-2993" }
+      - { word: "고장났다", base: "고장나다", reading: "gojangnada" }
+  - id: "ko-8439"
+    target: "이 시계가 고장났어요."
+    reading: "i sigyega gojangnasseoyo."
+    ipa: "i sikjeka kotɕaŋnas͈ʌjo"
+    phonetic: "[i ɕʰiɡje̞ɡɐ kodʑɐŋnɐs͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "시계가", ref: "ko-5127" }
+      - { word: "고장났어요", base: "고장나다", reading: "gojangnada" }
+  - id: "ko-8440"
+    target: "부탁이 하나 있습니다."
+    reading: "butagi hana itseumnida."
+    ipa: "putʰaki hana its͈ɯmnita"
+    phonetic: "[putʰɐɡi hɐnɐ is͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "부탁이", ref: "ko-6221" }
+      - { word: "하나", ref: "ko-1460" }
+      - { word: "있습니다", base: "있다", reading: "itda" }
+  - id: "ko-8441"
+    target: "이발소에 가거라."
+    reading: "ibalsoe gageora."
+    ipa: "ipalsoe kakʌɾa"
+    phonetic: "[ibɐlsoe̞ kɐɡʌ̹ɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이발소에", ref: "ko-6198" }
+      - { word: "가거라", base: "가다", reading: "gada" }
+  - id: "ko-8442"
+    target: "이메일 주소가 뭐예요?"
+    reading: "imeil jusoga mwoyeyo?"
+    ipa: "imeil tɕusoka mwʌjejo"
+    phonetic: "[ime̞il tɕusoɡɐ mwʌ̹je̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이메일", ref: "ko-2357" }
+      - { word: "주소가", ref: "ko-6196" }
+      - { word: "뭐예요", ref: "ko-0061" }
+  - id: "ko-8443"
+    target: "핸드폰이 고장났어."
+    reading: "haendeuponi gojangnasseo."
+    ipa: "hentɯpʰoni kotɕaŋnas͈ʌ"
+    phonetic: "[he̞ndɯpʰoni kodʑɐŋnɐs͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "핸드폰이", ref: "ko-5706" }
+      - { word: "고장났어", base: "고장나다", reading: "gojangnada" }

@@ -1,0 +1,129 @@
+schema: 1
+id: "ko-clothes-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #4960665, #6304353, #8533918, #11104649, #11104861, #11105384, #11105399, #11105816, #13121283, #13163043, #13163066; English sentence ids #436781, #3734177, #8533227, #9279748, #9445080, #18096, #456111, #61145, #436781, #288289, #288289"
+theme: "clothes"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8146"
+    target: "지갑을 잃어버렸어."
+    reading: "jigabeul ileobeoryeosseo."
+    ipa: "tɕikapɯl ilʌpʌɾjʌs͈ʌ"
+    phonetic: "[tɕiɡɐbɯl ilʌ̹bʌ̹ɾjʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "지갑을", ref: "ko-5129" }
+      - { word: "잃어버렸어", base: "잃어버리다", reading: "ileobeorida" }
+  - id: "ko-8147"
+    target: "시계를 보세요."
+    reading: "sigyereul boseyo."
+    ipa: "sikjeɾɯl posejo"
+    phonetic: "[ɕʰiɡje̞ɾɯl pose̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "시계를", ref: "ko-5127" }
+      - { word: "보세요", base: "보다", reading: "boda" }
+  - id: "ko-8148"
+    target: "코트는 의자에 있어."
+    reading: "koteuneun uijae isseo."
+    ipa: "kʰotʰɯnɯn ɰitɕae is͈ʌ"
+    phonetic: "[kʰotʰɯnɯn ɰidʑɐe̞ is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "코트는", ref: "ko-5122" }
+      - { word: "의자에", ref: "ko-2990" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8149"
+    target: "이 양말 네 꺼야?"
+    reading: "i yangmal ne kkeoya?"
+    ipa: "i jaŋmal ne k͈ʌja"
+    phonetic: "[i jɐŋmɐl ne̞ k͈ʌ̹jɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "양말", ref: "ko-5114" }
+      - { word: "네", ref: "ko-0020" }
+      - { word: "꺼야", base: "끄다", reading: "kkeuda" }
+  - id: "ko-8150"
+    target: "호수 위로 안개가 꼈다."
+    reading: "hosu wiro angaega kkyeotda."
+    ipa: "hosu wiɾo ankeka k͈jʌtt͈a"
+    phonetic: "[ɸʷosu ɥiɾo ɐnɡe̞ɡɐ k͈jʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "호수", ref: "ko-2930" }
+      - { word: "위로", ref: "ko-2846" }
+      - { word: "안개가", ref: "ko-5102" }
+      - { word: "꼈다", base: "끼다", reading: "kkida" }
+  - id: "ko-8151"
+    target: "신발을 벗어라."
+    reading: "sinbareul beoseora."
+    ipa: "sinpaɾɯl pʌsʌɾa"
+    phonetic: "[ɕʰinbɐɾɯl pʌ̹sʌ̹ɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "신발을", ref: "ko-5115" }
+      - { word: "벗어라", base: "벗다", reading: "beotda" }
+  - id: "ko-8152"
+    target: "안개가 꼈다."
+    reading: "angaega kkyeotda."
+    ipa: "ankeka k͈jʌtt͈a"
+    phonetic: "[ɐnɡe̞ɡɐ k͈jʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "안개가", ref: "ko-5102" }
+      - { word: "꼈다", base: "끼다", reading: "kkida" }
+  - id: "ko-8153"
+    target: "이 코트는 따뜻하다."
+    reading: "i koteuneun ttatteutada."
+    ipa: "i kʰotʰɯnɯn t͈at͈ɯtʰata"
+    phonetic: "[i kʰotʰɯnɯn t͈ɐt͈ɯtʰɐdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "코트는", ref: "ko-5122" }
+      - { word: "따뜻하다", ref: "ko-1869" }
+  - id: "ko-8154"
+    target: "지갑을 잃어버렸습니다."
+    reading: "jigabeul ileobeoryeotseumnida."
+    ipa: "tɕikapɯl ilʌpʌɾjʌts͈ɯmnita"
+    phonetic: "[tɕiɡɐbɯl ilʌ̹bʌ̹ɾjʌ̹s͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "지갑을", ref: "ko-5129" }
+      - { word: "잃어버렸습니다", base: "잃어버리다", reading: "ileobeorida" }
+  - id: "ko-8155"
+    target: "그는 모자를 샀다."
+    reading: "geuneun mojareul satda."
+    ipa: "kɯnɯn motɕaɾɯl satt͈a"
+    phonetic: "[kɯnɯn modʑɐɾɯl sʰɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "모자를", ref: "ko-5118" }
+      - { word: "샀다", base: "사다", reading: "sada" }
+  - id: "ko-8156"
+    target: "그 사람은 모자를 샀습니다."
+    reading: "geu sarameun mojareul satseumnida."
+    ipa: "kɯ saɾamɯn motɕaɾɯl sats͈ɯmnita"
+    phonetic: "[kɯ sʰɐɾɐmɯn modʑɐɾɯl sʰɐs͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "사람은", ref: "ko-1546" }
+      - { word: "모자를", ref: "ko-5118" }
+      - { word: "샀습니다", base: "사다", reading: "sada" }

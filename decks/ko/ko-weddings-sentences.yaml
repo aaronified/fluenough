@@ -1,0 +1,85 @@
+schema: 1
+id: "ko-weddings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #5526781, #8516992, #8516999, #11105667, #11105741, #13114035, #13165208; English sentence ids #3819223, #313424, #313424, #289596, #528870, #488178, #35835"
+theme: "weddings"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8456"
+    target: "우리의 결혼식은 내일이다."
+    reading: "uriui gyeolhonsigeun naeirida."
+    ipa: "uɾiɰi kjʌlhonsikɯn neiɾita"
+    phonetic: "[uɾiɰi kjʌ̹ɾβʷonɕiɡɯn ne̞iɾidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리의", ref: "ko-1300" }
+      - { word: "결혼식은", ref: "ko-6536" }
+      - { word: "내일이다", ref: "ko-1941" }
+  - id: "ko-8457"
+    target: "그 사람은 미혼이에요."
+    reading: "geu sarameun mihonieyo."
+    ipa: "kɯ saɾamɯn mihoniejo"
+    phonetic: "[kɯ sʰɐɾɐmɯn miβʷonie̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "사람은", ref: "ko-1546" }
+      - { word: "미혼이에요", ref: "ko-6560" }
+  - id: "ko-8458"
+    target: "그는 미혼이다."
+    reading: "geuneun mihonida."
+    ipa: "kɯnɯn mihonita"
+    phonetic: "[kɯnɯn miβʷonidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "미혼이다", ref: "ko-6560" }
+  - id: "ko-8459"
+    target: "그는 예쁜 여자와 결혼했다."
+    reading: "geuneun yeppeun yeojawa gyeolhonhaetda."
+    ipa: "kɯnɯn jep͈ɯn jʌtɕawa kjʌlhonhett͈a"
+    phonetic: "[kɯnɯn je̞p͈ɯn jʌ̹dʑɐwɐ kjʌ̹ɾβʷonɦe̞t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "예쁜", base: "예쁘다", reading: "yeppeuda" }
+      - { word: "여자와", ref: "ko-0095" }
+      - { word: "결혼했다", base: "결혼하다", reading: "gyeolhonhada" }
+  - id: "ko-8460"
+    target: "우리는 결혼했다."
+    reading: "urineun gyeolhonhaetda."
+    ipa: "uɾinɯn kjʌlhonhett͈a"
+    phonetic: "[uɾinɯn kjʌ̹ɾβʷonɦe̞t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "결혼했다", base: "결혼하다", reading: "gyeolhonhada" }
+  - id: "ko-8461"
+    target: "저는 결혼했습니다."
+    reading: "jeoneun gyeolhonhaetseumnida."
+    ipa: "tɕʌnɯn kjʌlhonhets͈ɯmnita"
+    phonetic: "[tɕʌ̹nɯn kjʌ̹ɾβʷonɦe̞s͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저는", ref: "ko-0022" }
+      - { word: "결혼했습니다", base: "결혼하다", reading: "gyeolhonhada" }
+  - id: "ko-8462"
+    target: "저랑 결혼해 주시겠어요?"
+    reading: "jeorang gyeolhonhae jusigesseoyo?"
+    ipa: "tɕʌɾaŋ kjʌlhonhe tɕusikes͈ʌjo"
+    phonetic: "[tɕʌ̹ɾɐŋ kjʌ̹ɾβʷonɦe̞ tɕuɕiɡe̞s͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저랑", ref: "ko-0022" }
+      - { word: "결혼해", base: "결혼하다", reading: "gyeolhonhada" }
+      - { word: "주시겠어요", base: "줄다", reading: "julda" }

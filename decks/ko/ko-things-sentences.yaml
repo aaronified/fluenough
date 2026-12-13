@@ -1,0 +1,114 @@
+schema: 1
+id: "ko-things-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #961695, #961716, #2658167, #3578407, #8365092, #11104682, #11105248, #11105977, #11106505; English sentence ids #961696, #961717, #4573437, #3578020, #37839, #9020701, #63765, #387502, #29830"
+theme: "things"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8173"
+    target: "이 편지를 할아버지께 보냈습니다."
+    reading: "i pyeonjireul harabeojikke bonaetseumnida."
+    ipa: "i pʰjʌntɕiɾɯl haɾapʌtɕik͈e ponets͈ɯmnita"
+    phonetic: "[i pʰjʌ̹ndʑiɾɯl hɐɾɐbʌ̹dʑik͈e̞ pone̞s͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "편지를", ref: "ko-5237" }
+      - { word: "할아버지께", ref: "ko-1388" }
+      - { word: "보냈습니다", base: "보내다", reading: "bonaeda" }
+  - id: "ko-8174"
+    target: "커피를 못 마십니다."
+    reading: "keopireul mot masimnida."
+    ipa: "kʰʌpʰiɾɯl mot masimnita"
+    phonetic: "[kʰʌ̹pʰiɾɯl mot̚ mɐɕimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "커피를", ref: "ko-0028" }
+      - { word: "못", ref: "ko-5251" }
+      - { word: "마십니다", base: "마시다", reading: "masida" }
+  - id: "ko-8175"
+    target: "지금은 바빠서 못 가."
+    reading: "jigeumeun bappaseo mot ga."
+    ipa: "tɕikɯmɯn pap͈asʌ mot ka"
+    phonetic: "[tɕiɡɯmɯn pɐp͈ɐsʌ̹ mot̚ kɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "지금은", ref: "ko-1945" }
+      - { word: "바빠서", base: "바쁘다", reading: "bappeuda" }
+      - { word: "못", ref: "ko-5251" }
+      - { word: "가", ref: "ko-0130" }
+  - id: "ko-8176"
+    target: "이것은 신문입니다."
+    reading: "igeoseun sinmunimnida."
+    ipa: "ikʌsɯn sinmunimnita"
+    phonetic: "[iɡʌ̹sɯn ɕʰinmunimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이것은", ref: "ko-1302" }
+      - { word: "신문입니다", ref: "ko-5238" }
+  - id: "ko-8177"
+    target: "너무 어두워서 못 읽겠어."
+    reading: "neomu eoduwoseo mot ikgesseo."
+    ipa: "nʌmu ʌtuwʌsʌ mot ikk͈es͈ʌ"
+    phonetic: "[nʌ̹mu ʌ̹duwʌ̹sʌ̹ mot̚ ik̚k͈e̞s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "너무", ref: "ko-1703" }
+      - { word: "어두워서", base: "어둡다", reading: "eodupda" }
+      - { word: "못", ref: "ko-5251" }
+      - { word: "읽겠어", base: "읽다", reading: "ikda" }
+  - id: "ko-8178"
+    target: "잘 못 들었어요."
+    reading: "jal mot deureosseoyo."
+    ipa: "tɕal mot tɯɾʌs͈ʌjo"
+    phonetic: "[tɕɐl mot̚ tɯɾʌ̹s͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "잘", ref: "ko-1722" }
+      - { word: "못", ref: "ko-5251" }
+      - { word: "들었어요", base: "듣다", reading: "deutda" }
+  - id: "ko-8179"
+    target: "바구니에 사과 몇 개가 있다."
+    reading: "bagunie sagwa myeot gaega itda."
+    ipa: "pakunie sakwa mjʌt keka itt͈a"
+    phonetic: "[pɐɡunie̞ sʰɐɡwɐ mjʌ̹t̚ ke̞ɡɐ it̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "바구니에", ref: "ko-5248" }
+      - { word: "사과", ref: "ko-2532" }
+      - { word: "몇", ref: "ko-0072" }
+      - { word: "개가", ref: "ko-5150" }
+      - { word: "있다", ref: "ko-1548" }
+  - id: "ko-8180"
+    target: "그는 매일 아침 신문을 본다."
+    reading: "geuneun maeil achim sinmuneul bonda."
+    ipa: "kɯnɯn meil atɕʰim sinmunɯl ponta"
+    phonetic: "[kɯnɯn me̞il ɐtɕʰim ɕʰinmunɯl pondɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "매일", ref: "ko-1959" }
+      - { word: "아침", ref: "ko-1946" }
+      - { word: "신문을", ref: "ko-5238" }
+      - { word: "본다", base: "보다", reading: "boda" }
+  - id: "ko-8181"
+    target: "라이터 있어?"
+    reading: "raiteo isseo?"
+    ipa: "ɾaitʰʌ is͈ʌ"
+    phonetic: "[ɾɐitʰʌ̹ is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "라이터", ref: "ko-5271" }
+      - { word: "있어", base: "있다", reading: "itda" }

@@ -1,0 +1,165 @@
+schema: 1
+id: "ko-opinions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #915839, #1015633, #8369706, #8384616, #8417352, #11104715, #11106220, #11106523, #11106854, #11110765, #13118590, #13231942, #13231943, #13248365; English sentence ids #2834006, #4573431, #2648550, #5291816, #8416888, #628230, #41786, #1158525, #6274103, #370573, #8865760, #762691, #762691, #9188565"
+theme: "opinions"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8423"
+    target: "증거가 있습니까?"
+    reading: "jeunggeoga itseumnikka?"
+    ipa: "tɕɯŋkʌka its͈ɯmnik͈a"
+    phonetic: "[tɕɯŋɡʌ̹ɡɐ is͈ːɯmnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "증거가", ref: "ko-6131" }
+      - { word: "있습니까", base: "있다", reading: "itda" }
+  - id: "ko-8424"
+    target: "입장은 무료입니다."
+    reading: "ipjangeun muryoimnida."
+    ipa: "ipt͈ɕaŋɯn muɾjoimnita"
+    phonetic: "[ip̚t͈ɕɐŋɯn muɾjoimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "입장은", ref: "ko-6121" }
+      - { word: "무료입니다", ref: "ko-2455" }
+  - id: "ko-8425"
+    target: "증거 있어?"
+    reading: "jeunggeo isseo?"
+    ipa: "tɕɯŋkʌ is͈ʌ"
+    phonetic: "[tɕɯŋɡʌ̹ is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "증거", ref: "ko-6131" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8426"
+    target: "가끔 너무 외로움을 느껴."
+    reading: "gakkeum neomu oeroumeul neukkyeo."
+    ipa: "kak͈ɯm nʌmu weɾoumɯl nɯk͈jʌ"
+    phonetic: "[kɐk͈ɯm nʌ̹mu we̞ɾoumɯl nɯk͈jʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "가끔", ref: "ko-1710" }
+      - { word: "너무", ref: "ko-1703" }
+      - { word: "외로움을", ref: "ko-6047" }
+      - { word: "느껴", base: "느끼다", reading: "neukkida" }
+  - id: "ko-8427"
+    target: "얼마나 더 많은 사람을 예상하고 있어?"
+    reading: "eolmana deo maneun sarameul yesanghago isseo?"
+    ipa: "ʌlmana tʌ manɯn saɾamɯl jesaŋhako is͈ʌ"
+    phonetic: "[ʌ̹lmɐnɐ tʌ̹ mɐnɯn sʰɐɾɐmɯl je̞sɐŋɦɐɡo is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "얼마나", ref: "ko-0074" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "많은", base: "많다", reading: "manta" }
+      - { word: "사람을", ref: "ko-1546" }
+      - { word: "예상하고", ref: "ko-6148" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8428"
+    target: "우리는 동의해."
+    reading: "urineun donguihae."
+    ipa: "uɾinɯn toŋɰihe"
+    phonetic: "[uɾinɯn toŋɰiɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "동의해", base: "동의하다", reading: "donguihada" }
+  - id: "ko-8429"
+    target: "그 사실을 모르는 사람은 별로 없었다."
+    reading: "geu sasireul moreuneun sarameun byeollo eopseotda."
+    ipa: "kɯ sasiɾɯl moɾɯnɯn saɾamɯn pjʌllo ʌps͈ʌtt͈a"
+    phonetic: "[kɯ sʰɐɕiɾɯl moɾɯnɯn sʰɐɾɐmɯn pjʌ̹lːo ʌ̹p̚s͈ʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "사실을", ref: "ko-6137" }
+      - { word: "모르는", base: "모르다", reading: "moreuda" }
+      - { word: "사람은", ref: "ko-1546" }
+      - { word: "별로", ref: "ko-5793" }
+      - { word: "없었다", base: "없다", reading: "eopda" }
+  - id: "ko-8430"
+    target: "사실이 아닙니까?"
+    reading: "sasiri animnikka?"
+    ipa: "sasiɾi animnik͈a"
+    phonetic: "[sʰɐɕiɾi ɐnimnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "사실이", ref: "ko-6137" }
+      - { word: "아닙니까", base: "아니다", reading: "anida" }
+  - id: "ko-8431"
+    target: "모두가 이 사실을 안다."
+    reading: "moduga i sasireul anda."
+    ipa: "motuka i sasiɾɯl anta"
+    phonetic: "[moduɡɐ i sʰɐɕiɾɯl ɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "모두가", ref: "ko-1798" }
+      - { word: "이", ref: "ko-2839" }
+      - { word: "사실을", ref: "ko-6137" }
+      - { word: "안다", base: "알다", reading: "alda" }
+  - id: "ko-8432"
+    target: "이것은 사실이 아니다."
+    reading: "igeoseun sasiri anida."
+    ipa: "ikʌsɯn sasiɾi anita"
+    phonetic: "[iɡʌ̹sɯn sʰɐɕiɾi ɐnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이것은", ref: "ko-1302" }
+      - { word: "사실이", ref: "ko-6137" }
+      - { word: "아니다", ref: "ko-1550" }
+  - id: "ko-8433"
+    target: "우리는 이유를 모른다."
+    reading: "urineun iyureul moreunda."
+    ipa: "uɾinɯn ijuɾɯl moɾɯnta"
+    phonetic: "[uɾinɯn ijuɾɯl moɾɯndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "이유를", ref: "ko-6129" }
+      - { word: "모른다", base: "모르다", reading: "moreuda" }
+  - id: "ko-8434"
+    target: "전쟁에 반대해요."
+    reading: "jeonjaenge bandaehaeyo."
+    ipa: "tɕʌntɕeŋe pantehejo"
+    phonetic: "[tɕʌ̹ndʑe̞ŋe̞ pɐnde̞ɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "전쟁에", ref: "ko-6106" }
+      - { word: "반대해요", base: "반대하다", reading: "bandaehada" }
+  - id: "ko-8435"
+    target: "전쟁에 반대합니다."
+    reading: "jeonjaenge bandaehamnida."
+    ipa: "tɕʌntɕeŋe pantehamnita"
+    phonetic: "[tɕʌ̹ndʑe̞ŋe̞ pɐnde̞ɦɐmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "전쟁에", ref: "ko-6106" }
+      - { word: "반대합니다", base: "반대하다", reading: "bandaehada" }
+  - id: "ko-8436"
+    target: "최근에 스트레스를 느낍니다."
+    reading: "choegeune seuteureseureul neukkimnida."
+    ipa: "tɕʰwekɯne sɯtʰɯɾesɯɾɯl nɯk͈imnita"
+    phonetic: "[tɕʰwe̞ɡɯne̞ sʰɯtʰɯɾe̞sɯɾɯl nɯk͈imnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "최근에", ref: "ko-5076" }
+      - { word: "스트레스를", ref: "ko-5573" }
+      - { word: "느낍니다", base: "느끼다", reading: "neukkida" }

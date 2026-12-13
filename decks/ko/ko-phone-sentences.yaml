@@ -1,0 +1,135 @@
+schema: 1
+id: "ko-phone-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #1023024, #3581302, #4960661, #8363370, #11105650, #13137725, #13137726, #13148729, #13170768, #13262886, #13262889, #13262928; English sentence ids #56278, #3581300, #463260, #1916313, #253341, #13137720, #13137720, #466624, #1489178, #1887530, #1887530, #1887530"
+theme: "phone"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8331"
+    target: "연락하고 지내요."
+    reading: "yeollakago jinaeyo."
+    ipa: "jʌllakʰako tɕinejo"
+    phonetic: "[jʌ̹lːɐkʰɐɡo tɕine̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "연락하고", base: "연락하다", reading: "yeollakada" }
+      - { word: "지내요", base: "지내다", reading: "jinaeda" }
+  - id: "ko-8332"
+    target: "이것은 핸드폰입니다."
+    reading: "igeoseun haendeuponimnida."
+    ipa: "ikʌsɯn hentɯpʰonimnita"
+    phonetic: "[iɡʌ̹sɯn he̞ndɯpʰonimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이것은", ref: "ko-1302" }
+      - { word: "핸드폰입니다", ref: "ko-5706" }
+  - id: "ko-8333"
+    target: "이 카메라는 쌉니다."
+    reading: "i kameraneun ssamnida."
+    ipa: "i kʰameɾanɯn s͈amnita"
+    phonetic: "[i kʰɐme̞ɾɐnɯn s͈ɐmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "카메라는", ref: "ko-5716" }
+      - { word: "쌉니다", base: "싸다", reading: "ssada" }
+  - id: "ko-8334"
+    target: "우리한테 연락해."
+    reading: "urihante yeollakae."
+    ipa: "uɾihantʰe jʌllakʰe"
+    phonetic: "[uɾiɦɐntʰe̞ jʌ̹lːɐkʰe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리한테", ref: "ko-1300" }
+      - { word: "연락해", base: "연락하다", reading: "yeollakada" }
+  - id: "ko-8335"
+    target: "카메라를 잃어버렸다."
+    reading: "kamerareul ileobeoryeotda."
+    ipa: "kʰameɾaɾɯl ilʌpʌɾjʌtt͈a"
+    phonetic: "[kʰɐme̞ɾɐɾɯl ilʌ̹bʌ̹ɾjʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "카메라를", ref: "ko-5716" }
+      - { word: "잃어버렸다", base: "잃어버리다", reading: "ileobeorida" }
+  - id: "ko-8336"
+    target: "아래에 댓글을 남겨 주십시오."
+    reading: "araee daetgeureul namgyeo jusipsio."
+    ipa: "aɾee tetk͈ɯɾɯl namkjʌ tɕusips͈io"
+    phonetic: "[ɐɾe̞e̞ te̞t̚k͈ɯɾɯl nɐmɡjʌ̹ tɕuɕip̚ɕ͈io]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "아래에", ref: "ko-2020" }
+      - { word: "댓글을", ref: "ko-5732" }
+      - { word: "남겨", base: "남기다", reading: "namgida" }
+      - { word: "주십시오", base: "줄다", reading: "julda" }
+  - id: "ko-8337"
+    target: "아래에 댓글을 남겨 주세요."
+    reading: "araee daetgeureul namgyeo juseyo."
+    ipa: "aɾee tetk͈ɯɾɯl namkjʌ tɕusejo"
+    phonetic: "[ɐɾe̞e̞ te̞t̚k͈ɯɾɯl nɐmɡjʌ̹ tɕuse̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "아래에", ref: "ko-2020" }
+      - { word: "댓글을", ref: "ko-5732" }
+      - { word: "남겨", base: "남기다", reading: "namgida" }
+      - { word: "주세요", base: "줄다", reading: "julda" }
+  - id: "ko-8338"
+    target: "전화번호가 뭐예요?"
+    reading: "jeonhwabeonhoga mwoyeyo?"
+    ipa: "tɕʌnhwapʌnhoka mwʌjejo"
+    phonetic: "[tɕʌ̹nβʷɐbʌ̹nβʷoɡɐ mwʌ̹je̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "전화번호가", ref: "ko-5708" }
+      - { word: "뭐예요", ref: "ko-0061" }
+  - id: "ko-8339"
+    target: "핸드폰 있어요?"
+    reading: "haendeupon isseoyo?"
+    ipa: "hentɯpʰon is͈ʌjo"
+    phonetic: "[he̞ndɯpʰon is͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "핸드폰", ref: "ko-5706" }
+      - { word: "있어요", base: "있다", reading: "itda" }
+  - id: "ko-8340"
+    target: "메시지를 남겼어요."
+    reading: "mesijireul namgyeosseoyo."
+    ipa: "mesitɕiɾɯl namkjʌs͈ʌjo"
+    phonetic: "[me̞ɕidʑiɾɯl nɐmɡjʌ̹s͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "메시지를", ref: "ko-5709" }
+      - { word: "남겼어요", base: "남기다", reading: "namgida" }
+  - id: "ko-8341"
+    target: "메시지를 남겼습니다."
+    reading: "mesijireul namgyeotseumnida."
+    ipa: "mesitɕiɾɯl namkjʌts͈ɯmnita"
+    phonetic: "[me̞ɕidʑiɾɯl nɐmɡjʌ̹s͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "메시지를", ref: "ko-5709" }
+      - { word: "남겼습니다", base: "남기다", reading: "namgida" }
+  - id: "ko-8342"
+    target: "메시지를 남겼어."
+    reading: "mesijireul namgyeosseo."
+    ipa: "mesitɕiɾɯl namkjʌs͈ʌ"
+    phonetic: "[me̞ɕidʑiɾɯl nɐmɡjʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "메시지를", ref: "ko-5709" }
+      - { word: "남겼어", base: "남기다", reading: "namgida" }

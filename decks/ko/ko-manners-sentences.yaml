@@ -1,0 +1,62 @@
+schema: 1
+id: "ko-manners-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #4960653, #5548657, #6305010, #11105819, #11105820; English sentence ids #265500, #265500, #239756, #303973, #303973"
+theme: "manners"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8451"
+    target: "운전 조심하세요."
+    reading: "unjeon josimhaseyo."
+    ipa: "untɕʌn tɕosimhasejo"
+    phonetic: "[undʑʌ̹n tɕoɕimɦɐse̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "운전", ref: "ko-2693" }
+      - { word: "조심하세요", base: "조심하다", reading: "josimhada" }
+  - id: "ko-8452"
+    target: "운전 조심해."
+    reading: "unjeon josimhae."
+    ipa: "untɕʌn tɕosimhe"
+    phonetic: "[undʑʌ̹n tɕoɕimɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "운전", ref: "ko-2693" }
+      - { word: "조심해", base: "조심하다", reading: "josimhada" }
+  - id: "ko-8453"
+    target: "입을 조심해라."
+    reading: "ibeul josimhaera."
+    ipa: "ipɯl tɕosimheɾa"
+    phonetic: "[ibɯl tɕoɕimɦe̞ɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "입을", base: "입다", reading: "ipda" }
+      - { word: "조심해라", base: "조심하다", reading: "josimhada" }
+  - id: "ko-8454"
+    target: "그는 무례한 사람이다."
+    reading: "geuneun muryehan saramida."
+    ipa: "kɯnɯn muɾjehan saɾamita"
+    phonetic: "[kɯnɯn muɾje̞ɦɐn sʰɐɾɐmidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "무례한", base: "무례하다", reading: "muryehada" }
+      - { word: "사람이다", ref: "ko-1546" }
+  - id: "ko-8455"
+    target: "그는 버릇이 없다."
+    reading: "geuneun beoreusi eopda."
+    ipa: "kɯnɯn pʌɾɯsi ʌpt͈a"
+    phonetic: "[kɯnɯn pʌ̹ɾɯɕi ʌ̹p̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "버릇이", ref: "ko-6354" }
+      - { word: "없다", ref: "ko-1549" }
