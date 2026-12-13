@@ -1,0 +1,51 @@
+# Sources read: the en.wikipedia.org page 'Korean verbs' (valency) and the en.wiktionary.org entries of the passive verbs; readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-passive"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["form"]
+  entries:
+    - lemma: "듣다"
+      key: "deutda"
+      reading: "deutda"
+      ipa: "tɯtt͈a"
+      forms:
+        "form": "들리다"
+      readings:
+        "form": "deullida"
+      ipas:
+        "form": "tɯllita"
+    - lemma: "밀다"
+      key: "milda"
+      reading: "milda"
+      ipa: "milta"
+      forms:
+        "form": "밀리다"
+      readings:
+        "form": "millida"
+      ipas:
+        "form": "millita"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "form": "먹히다"
+      readings:
+        "form": "meokida"
+      ipas:
+        "form": "mʌkʰita"
+    - lemma: "자르다"
+      key: "jareuda"
+      reading: "jareuda"
+      ipa: "tɕaɾɯta"
+      forms:
+        "form": "잘리다"
+      readings:
+        "form": "jallida"
+      ipas:
+        "form": "tɕallita"

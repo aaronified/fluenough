@@ -1,0 +1,18 @@
+schema: 1
+id: "ko-en-grammar-palatalisation"
+kind: "layer"
+core: "ko-grammar-palatalisation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Palatalisation: ㄷ and ㅌ before 이 (i)"
+description: "2 words that are said differently from how they are written, with the pronunciation respelling from the en.wiktionary.org entry of each word. Sources: en.wikipedia.org Korean phonology. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Palatalisation: ㄷ and ㅌ before 이 (i)"
+  slot_name: "form"
+  slots:
+    "said": "said as"
+  entries:
+    "gati": "together with"
+    "butida": "to affix or attach; to stick"
+  notes: "A ㄷ (d) or ㅌ (t) at the end of a morpheme becomes a palatal ㅈ (j) or ㅊ (ch) when a word or suffix beginning with 이 (i) or a y-vowel follows (Wikipedia, 'Korean phonology', palatalization): 같이 (gachi) is said 가치 (gachi), and 붙이다 (buchida) is said 부치다 (buchida). The spelling does not change. Each respelling is the pronunciation shown on the Wiktionary entry of the word."

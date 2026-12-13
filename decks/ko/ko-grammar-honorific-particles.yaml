@@ -1,0 +1,115 @@
+# the en.wikipedia.org page 'Korean honorifics' (honorific particles)
+schema: 1
+id: "ko-grammar-honorific-particles"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["subject", "dative"]
+  entries:
+    - lemma: "할아버지"
+      key: "harabeoji"
+      reading: "harabeoji"
+      ipa: "haɾapʌtɕi"
+      forms:
+        "subject": "할아버지께서"
+        "dative": "할아버지께"
+      readings:
+        "subject": "harabeojikkeseo"
+        "dative": "harabeojikke"
+      ipas:
+        "subject": "haɾapʌtɕik͈esʌ"
+        "dative": "haɾapʌtɕik͈e"
+    - lemma: "할머니"
+      key: "halmeoni"
+      reading: "halmeoni"
+      ipa: "halmʌni"
+      forms:
+        "subject": "할머니께서"
+        "dative": "할머니께"
+      readings:
+        "subject": "halmeonikkeseo"
+        "dative": "halmeonikke"
+      ipas:
+        "subject": "halmʌnik͈esʌ"
+        "dative": "halmʌnik͈e"
+    - lemma: "아버지"
+      key: "abeoji"
+      reading: "abeoji"
+      ipa: "apʌtɕi"
+      forms:
+        "subject": "아버지께서"
+        "dative": "아버지께"
+      readings:
+        "subject": "abeojikkeseo"
+        "dative": "abeojikke"
+      ipas:
+        "subject": "apʌtɕik͈esʌ"
+        "dative": "apʌtɕik͈e"
+    - lemma: "어머니"
+      key: "eomeoni"
+      reading: "eomeoni"
+      ipa: "ʌmʌni"
+      forms:
+        "subject": "어머니께서"
+        "dative": "어머니께"
+      readings:
+        "subject": "eomeonikkeseo"
+        "dative": "eomeonikke"
+      ipas:
+        "subject": "ʌmʌnik͈esʌ"
+        "dative": "ʌmʌnik͈e"
+    - lemma: "형"
+      key: "hyeong"
+      reading: "hyeong"
+      ipa: "hjʌŋ"
+      forms:
+        "subject": "형께서"
+        "dative": "형께"
+      readings:
+        "subject": "hyeongkkeseo"
+        "dative": "hyeongkke"
+      ipas:
+        "subject": "hjʌŋk͈esʌ"
+        "dative": "hjʌŋk͈e"
+    - lemma: "누나"
+      key: "nuna"
+      reading: "nuna"
+      ipa: "nuna"
+      forms:
+        "subject": "누나께서"
+        "dative": "누나께"
+      readings:
+        "subject": "nunakkeseo"
+        "dative": "nunakke"
+      ipas:
+        "subject": "nunak͈esʌ"
+        "dative": "nunak͈e"
+    - lemma: "아들"
+      key: "adeul"
+      reading: "adeul"
+      ipa: "atɯl"
+      forms:
+        "subject": "아들께서"
+        "dative": "아들께"
+      readings:
+        "subject": "adeulkkeseo"
+        "dative": "adeulkke"
+      ipas:
+        "subject": "atɯlk͈esʌ"
+        "dative": "atɯlk͈e"
+    - lemma: "딸"
+      key: "ttal"
+      reading: "ttal"
+      ipa: "t͈al"
+      forms:
+        "subject": "딸께서"
+        "dative": "딸께"
+      readings:
+        "subject": "ttalkkeseo"
+        "dative": "ttalkke"
+      ipas:
+        "subject": "t͈alk͈esʌ"
+        "dative": "t͈alk͈e"

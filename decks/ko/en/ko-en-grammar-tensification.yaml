@@ -1,0 +1,31 @@
+schema: 1
+id: "ko-en-grammar-tensification"
+kind: "layer"
+core: "ko-grammar-tensification"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Tensification: a plain consonant said tense"
+description: "15 words that are said differently from how they are written, with the pronunciation respelling from the en.wiktionary.org entry of each word. Sources: en.wikipedia.org Korean phonology. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Tensification: a plain consonant said tense"
+  slot_name: "form"
+  slots:
+    "said": "said as"
+  entries:
+    "gakgak": "each, every, respective"
+    "gatda": "the same"
+    "gapda": "to repay, to return (something loaned)"
+    "gaeksil": "guest room"
+    "gaetbeol": "tidal flat, mudflat"
+    "geokjeong": "anxiety; worry"
+    "geotgi": "walking"
+    "geotda": "to walk"
+    "gyeokju": "biweekly, every other week"
+    "gotjang": "straight away, right away"
+    "gukga": "political state, nation, country, polity"
+    "gukgi": "national flag; gonfalon"
+    "gukbang": "national defense"
+    "gukja": "ladle"
+    "gukje": "international, internationality"
+  notes: "Plain stops become tense after an obstruent: a ㄱ (k) followed by a ㄷ (t) is pronounced as k followed by a tense t, because the obstruent at the end of the syllable is reduced to k, t or p (Wikipedia, 'Korean phonology', consonant assimilation). So 먹다 (meokda) is said 먹따 (meokda with a tense d), 학교 (hakgyo) is said 학꾜 (hakgyo with a tense g), and 있다 (itda) is said 읻따 (itda with a tense d). Only the sound changes, never the spelling. Each respelling is the pronunciation shown on the Wiktionary entry of the word."

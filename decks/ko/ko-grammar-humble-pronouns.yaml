@@ -1,0 +1,31 @@
+# Sources read: the en.wikipedia.org page 'Korean honorifics' (honorific pronouns and nouns); readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-humble-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["form"]
+  entries:
+    - lemma: "나"
+      key: "na"
+      reading: "na"
+      ipa: "na"
+      forms:
+        "form": "저"
+      readings:
+        "form": "jeo"
+      ipas:
+        "form": "tɕʌ"
+    - lemma: "우리"
+      key: "uri"
+      reading: "uri"
+      ipa: "uɾi"
+      forms:
+        "form": "저희"
+      readings:
+        "form": "jeohui"
+      ipas:
+        "form": "tɕʌhi"

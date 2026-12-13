@@ -1,0 +1,24 @@
+schema: 1
+id: "ko-en-grammar-honorific-nouns"
+kind: "layer"
+core: "ko-grammar-honorific-nouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Honorific nouns for family members"
+description: "8 word pairs, each taken from the sources: the en.wikipedia.org page 'Korean honorifics' (honorific pronouns and nouns). Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Honorific nouns for family members"
+  slot_name: "form"
+  slots:
+    "form": "the honorific form of the family word"
+  entries:
+    "harabeoji": "grandfather"
+    "halmeoni": "grandmother"
+    "abeoji": "father"
+    "eomeoni": "mother"
+    "hyeong": "elder brother (of a male)"
+    "nuna": "elder sister (of a male)"
+    "adeul": "son"
+    "ttal": "daughter"
+  notes: "Some nouns have an honorific form used for another person's relatives, made with the suffix -님 (-nim) or a changed stem: 아들 (adeul) becomes 아드님 (adeunim) and 딸 (ttal) becomes 따님 (Wikipedia, 'Korean honorifics', honorific pronouns and nouns)."

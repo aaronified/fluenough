@@ -1,0 +1,91 @@
+# Sources read: the en.wikipedia.org page 'Korean honorifics' (honorific pronouns and nouns); readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-honorific-nouns"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["form"]
+  entries:
+    - lemma: "할아버지"
+      key: "harabeoji"
+      reading: "harabeoji"
+      ipa: "haɾapʌtɕi"
+      forms:
+        "form": "할아버님"
+      readings:
+        "form": "harabeonim"
+      ipas:
+        "form": "haɾapʌnim"
+    - lemma: "할머니"
+      key: "halmeoni"
+      reading: "halmeoni"
+      ipa: "halmʌni"
+      forms:
+        "form": "할머님"
+      readings:
+        "form": "halmeonim"
+      ipas:
+        "form": "halmʌnim"
+    - lemma: "아버지"
+      key: "abeoji"
+      reading: "abeoji"
+      ipa: "apʌtɕi"
+      forms:
+        "form": "아버님"
+      readings:
+        "form": "abeonim"
+      ipas:
+        "form": "apʌnim"
+    - lemma: "어머니"
+      key: "eomeoni"
+      reading: "eomeoni"
+      ipa: "ʌmʌni"
+      forms:
+        "form": "어머님"
+      readings:
+        "form": "eomeonim"
+      ipas:
+        "form": "ʌmʌnim"
+    - lemma: "형"
+      key: "hyeong"
+      reading: "hyeong"
+      ipa: "hjʌŋ"
+      forms:
+        "form": "형님"
+      readings:
+        "form": "hyeongnim"
+      ipas:
+        "form": "hjʌŋnim"
+    - lemma: "누나"
+      key: "nuna"
+      reading: "nuna"
+      ipa: "nuna"
+      forms:
+        "form": "누님"
+      readings:
+        "form": "nunim"
+      ipas:
+        "form": "nunim"
+    - lemma: "아들"
+      key: "adeul"
+      reading: "adeul"
+      ipa: "atɯl"
+      forms:
+        "form": "아드님"
+      readings:
+        "form": "adeunim"
+      ipas:
+        "form": "atɯnim"
+    - lemma: "딸"
+      key: "ttal"
+      reading: "ttal"
+      ipa: "t͈al"
+      forms:
+        "form": "따님"
+      readings:
+        "form": "ttanim"
+      ipas:
+        "form": "t͈anim"

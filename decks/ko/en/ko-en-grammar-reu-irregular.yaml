@@ -1,0 +1,24 @@
+schema: 1
+id: "ko-en-grammar-reu-irregular"
+kind: "layer"
+core: "ko-grammar-reu-irregular"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The 르 (reu) irregular verbs"
+description: "7 verbs and adjectives with their polite present and past, copied from the en.wiktionary.org conjugation tables. Sources: the en.wikipedia.org page 'Korean verbs' (sound changes) and the conjugation tables on en.wiktionary.org. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The 르 (reu) irregular verbs"
+  slot_name: "form"
+  slots:
+    "polite": "the polite present"
+    "past": "the polite past"
+  entries:
+    "moreuda": "to not know, to be ignorant of"
+    "dareuda": "to be different"
+    "ppareuda": "to be fast, quick, soon, early"
+    "bureuda": "to name, to call, to call out"
+    "goreuda": "to choose, to pick out"
+    "nureuda": "to press, to push"
+    "jareuda": "to cut"
+  notes: "Stems that end in 르 (reu) double the ㄹ (l) before -아 (-a) or -어 (-eo): 모르다 (moreuda) becomes 몰라요 (mollayo) and 빠르다 (ppareuda) becomes 빨라요 (ppallayo). Wikipedia's page 'Korean verbs' says that a great many verbs change the stem when a suffix is added. Every form is copied from the Wiktionary table of the word."

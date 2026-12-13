@@ -1,0 +1,21 @@
+schema: 1
+id: "ko-en-grammar-honorific-verbs"
+kind: "layer"
+core: "ko-grammar-honorific-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Honorific verbs: the words that replace the verb"
+description: "5 word pairs, each taken from the sources: the en.wikipedia.org page 'Korean honorifics' (honorific verbs). Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Honorific verbs: the words that replace the verb"
+  slot_name: "form"
+  slots:
+    "form": "the honorific verb that replaces it"
+  entries:
+    "itda": "to be (somewhere, at a place); to have"
+    "masida": "to drink"
+    "meokda": "to eat"
+    "jada": "to sleep"
+    "baegopeuda": "to be hungry"
+  notes: "A few verbs have their own honorific verb instead of the suffix -시 (si)- (-si-): 있다 (itda) becomes 계시다 (gyesida), 마시다 (masida) and 먹다 (meokda) become 드시다 (deusida), 자다 (jada) becomes 주무시다 (jumusida) and 배고프다 (baegopeuda) becomes 시장하시다 (Wikipedia, 'Korean honorifics', honorific verbs). For 먹다 (meokda) the table also lists 잡수시다 (japsusida), which is not taught here."

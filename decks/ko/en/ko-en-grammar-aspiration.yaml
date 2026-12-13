@@ -1,0 +1,31 @@
+schema: 1
+id: "ko-en-grammar-aspiration"
+kind: "layer"
+core: "ko-grammar-aspiration"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Aspiration: ㅎ (h) joins a stop and makes it aspirated"
+description: "15 words that are said differently from how they are written, with the pronunciation respelling from the en.wiktionary.org entry of each word. Sources: en.wikipedia.org Korean phonology. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Aspiration: ㅎ (h) joins a stop and makes it aspirated"
+  slot_name: "form"
+  slots:
+    "said": "said as"
+  entries:
+    "gukoe": "A national parliament or assembly"
+    "sikye": "sikhye"
+    "ssata": "to stack up, to pile up"
+    "yakon": "engagement (promise to marry)"
+    "ipak": "admission or entrance to a school"
+    "teukeo": "patent"
+    "hyeopoe": "association; society"
+    "hipap": "hip-hop"
+    "kkamata": "to be pitch black"
+    "baekwajeom": "department store"
+    "samakwa": "desertification"
+    "seupada": "damp, moist"
+    "yakada": "to be weak"
+    "yakonja": "fiancé or fiancée (man or woman who is engaged to be married)"
+    "japida": "to be caught"
+  notes: "After ㅎ (h), a plain stop becomes aspirated (Wikipedia, 'Korean phonology', consonant assimilation): 좋다 (jota) is said 조타 (jota with an aspirated t). The same happens when ㅎ (h) follows a stop, as in 입학 (iphak), said 이팍 (ipak). Only the sound changes, never the spelling. Each respelling is the pronunciation shown on the Wiktionary entry of the word."

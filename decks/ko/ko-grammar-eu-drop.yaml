@@ -1,0 +1,128 @@
+# Sources read: the en.wikipedia.org page 'Korean verbs' (sound changes) and the conjugation tables on en.wiktionary.org; readings and IPA from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-eu-drop"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["polite", "past"]
+  entries:
+    - lemma: "쓰다"
+      key: "sseuda"
+      reading: "sseuda"
+      ipa: "s͈ɯta"
+      forms:
+        "polite": "써요"
+        "past": "썼어요"
+      readings:
+        "polite": "sseoyo"
+        "past": "sseosseoyo"
+      ipas:
+        "polite": "s͈ʌjo"
+        "past": "s͈ʌs͈ʌjo"
+    - lemma: "크다"
+      key: "keuda"
+      reading: "keuda"
+      ipa: "kʰɯta"
+      forms:
+        "polite": "커요"
+        "past": "컸어요"
+      readings:
+        "polite": "keoyo"
+        "past": "keosseoyo"
+      ipas:
+        "polite": "kʰʌjo"
+        "past": "kʰʌs͈ʌjo"
+    - lemma: "바쁘다"
+      key: "bappeuda"
+      reading: "bappeuda"
+      ipa: "pap͈ɯta"
+      forms:
+        "polite": "바빠요"
+        "past": "바빴어요"
+      readings:
+        "polite": "bappayo"
+        "past": "bappasseoyo"
+      ipas:
+        "polite": "pap͈ajo"
+        "past": "pap͈as͈ʌjo"
+    - lemma: "아프다"
+      key: "apeuda"
+      reading: "apeuda"
+      ipa: "apʰɯta"
+      forms:
+        "polite": "아파요"
+        "past": "아팠어요"
+      readings:
+        "polite": "apayo"
+        "past": "apasseoyo"
+      ipas:
+        "polite": "apʰajo"
+        "past": "apʰas͈ʌjo"
+    - lemma: "예쁘다"
+      key: "yeppeuda"
+      reading: "yeppeuda"
+      ipa: "jep͈ɯta"
+      forms:
+        "polite": "예뻐요"
+        "past": "예뻤어요"
+      readings:
+        "polite": "yeppeoyo"
+        "past": "yeppeosseoyo"
+      ipas:
+        "polite": "jep͈ʌjo"
+        "past": "jep͈ʌs͈ʌjo"
+    - lemma: "기쁘다"
+      key: "gippeuda"
+      reading: "gippeuda"
+      ipa: "kip͈ɯta"
+      forms:
+        "polite": "기뻐요"
+        "past": "기뻤어요"
+      readings:
+        "polite": "gippeoyo"
+        "past": "gippeosseoyo"
+      ipas:
+        "polite": "kip͈ʌjo"
+        "past": "kip͈ʌs͈ʌjo"
+    - lemma: "나쁘다"
+      key: "nappeuda"
+      reading: "nappeuda"
+      ipa: "nap͈ɯta"
+      forms:
+        "polite": "나빠요"
+        "past": "나빴어요"
+      readings:
+        "polite": "nappayo"
+        "past": "nappasseoyo"
+      ipas:
+        "polite": "nap͈ajo"
+        "past": "nap͈as͈ʌjo"
+    - lemma: "끄다"
+      key: "kkeuda"
+      reading: "kkeuda"
+      ipa: "k͈ɯta"
+      forms:
+        "polite": "꺼요"
+        "past": "껐어요"
+      readings:
+        "polite": "kkeoyo"
+        "past": "kkeosseoyo"
+      ipas:
+        "polite": "k͈ʌjo"
+        "past": "k͈ʌs͈ʌjo"
+    - lemma: "슬프다"
+      key: "seulpeuda"
+      reading: "seulpeuda"
+      ipa: "sɯlpʰɯta"
+      forms:
+        "polite": "슬퍼요"
+        "past": "슬펐어요"
+      readings:
+        "polite": "seulpeoyo"
+        "past": "seulpeosseoyo"
+      ipas:
+        "polite": "sɯlpʰʌjo"
+        "past": "sɯlpʰʌs͈ʌjo"

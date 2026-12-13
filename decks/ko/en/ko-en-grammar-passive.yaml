@@ -1,0 +1,20 @@
+schema: 1
+id: "ko-en-grammar-passive"
+kind: "layer"
+core: "ko-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive suffixes -이 (i)-, -히 (hi)-, -리 (ri)-, -기 (gi)-"
+description: "4 word pairs, each taken from the sources: the en.wikipedia.org page 'Korean verbs' (valency) and the en.wiktionary.org entries of the passive verbs. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The passive suffixes -이 (i)-, -히 (hi)-, -리 (ri)-, -기 (gi)-"
+  slot_name: "form"
+  slots:
+    "form": "the passive verb"
+  entries:
+    "deutda": "to listen, to hear"
+    "milda": "to push"
+    "meokda": "to eat, drink, have, consume (food or liquid)"
+    "jareuda": "to cut"
+  notes: "Korean forms many passive verbs by adding a derivational suffix to the stem: -이 (-i), -히 (-hi), -리 (-ri), -기 (-gi), sometimes with other changes to the stem (Wikipedia, 'Korean verbs', valency). Each pair is a verb and the verb that the English Wiktionary glosses as the passive of it, such as 먹히다 (meokhida), the passive of 먹다 (meokda)."

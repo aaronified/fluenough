@@ -1,0 +1,20 @@
+schema: 1
+id: "ko-en-grammar-d-irregular"
+kind: "layer"
+core: "ko-grammar-d-irregular"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The ㄷ (d) irregular verbs"
+description: "3 verbs and adjectives with their polite present and past, copied from the en.wiktionary.org conjugation tables. Sources: the en.wikipedia.org page 'Korean verbs' (sound changes) and the conjugation tables on en.wiktionary.org. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The ㄷ (d) irregular verbs"
+  slot_name: "form"
+  slots:
+    "polite": "the polite present"
+    "past": "the polite past"
+  entries:
+    "deutda": "to listen, to hear"
+    "geotda": "to walk"
+    "mutda": "to ask; to inquire"
+  notes: "Some stems that end in ㄷ (d) change it to ㄹ (l) before a vowel: 듣다 (deutda) becomes 들어요 (deureoyo) and 걷다 (geotda) becomes 걸어요 (georeoyo). Wikipedia's page 'Korean verbs' says that a great many verbs change the stem when a suffix is added. Every form is copied from the Wiktionary table of the word. Wiktionary lists a separate regular verb 걷다 (geotda) as well; only the walking verb is irregular."
