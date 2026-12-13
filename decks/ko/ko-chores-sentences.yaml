@@ -1,0 +1,43 @@
+schema: 1
+id: "ko-chores-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #7345058, #11104698, #11105498; English sentence ids #459245, #273489, #435774"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8267"
+    target: "요리사가 너무 많으면 국물을 버린다."
+    reading: "yorisaga neomu maneumyeon gungmureul beorinda."
+    ipa: "joɾisaka nʌmu manɯmjʌn kuŋmuɾɯl pʌɾinta"
+    phonetic: "[joɾisɐɡɐ nʌ̹mu mɐnɯmjʌ̹n kuŋmuɾɯl pʌ̹ɾindɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "요리사가", ref: "ko-2629" }
+      - { word: "너무", ref: "ko-1703" }
+      - { word: "많으면", base: "많다", reading: "manta" }
+      - { word: "국물을", ref: "ko-2599" }
+      - { word: "버린다", base: "버리다", reading: "beorida" }
+  - id: "ko-8269"
+    target: "배를 버려라!"
+    reading: "baereul beoryeora!"
+    ipa: "peɾɯl pʌɾjʌɾa"
+    phonetic: "[pe̞ɾɯl pʌ̹ɾjʌ̹ɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "배를", ref: "ko-2847" }
+      - { word: "버려라", base: "버리다", reading: "beorida" }
+  - id: "ko-8271"
+    target: "네 방을 치워라."
+    reading: "ne bangeul chiwora."
+    ipa: "ne paŋɯl tɕʰiwʌɾa"
+    phonetic: "[ne̞ pɐŋɯl tɕʰiwʌ̹ɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "네", ref: "ko-0020" }
+      - { word: "방을", ref: "ko-0040" }
+      - { word: "치워라", base: "치우다", reading: "chiuda" }

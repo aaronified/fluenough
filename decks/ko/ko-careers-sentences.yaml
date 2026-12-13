@@ -1,0 +1,81 @@
+schema: 1
+id: "ko-careers-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #13117382, #13218097, #13218098, #13218100, #13218101, #13218102, #13218103; English sentence ids #1389751, #7852356, #7852356, #7852356, #7852356, #7852356, #7852356"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8444"
+    target: "통역사가 필요합니다."
+    reading: "tongyeoksaga piryohamnida."
+    ipa: "tʰoŋjʌks͈aka pʰiɾjohamnita"
+    phonetic: "[tʰoŋjʌ̹k̚s͈ɐɡɐ pʰiɾjoɦɐmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "통역사가", ref: "ko-6299" }
+      - { word: "필요합니다", base: "필요하다", reading: "piryohada" }
+  - id: "ko-8445"
+    target: "그는 프로그래머예요."
+    reading: "geuneun peurogeuraemeoyeyo."
+    ipa: "kɯnɯn pʰɯɾokɯɾemʌjejo"
+    phonetic: "[kɯnɯn pʰɯɾoɡɯɾe̞mʌ̹je̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "프로그래머예요", ref: "ko-6292" }
+  - id: "ko-8446"
+    target: "그는 프로그래머입니다."
+    reading: "geuneun peurogeuraemeoimnida."
+    ipa: "kɯnɯn pʰɯɾokɯɾemʌimnita"
+    phonetic: "[kɯnɯn pʰɯɾoɡɯɾe̞mʌ̹imnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "프로그래머입니다", ref: "ko-6292" }
+  - id: "ko-8447"
+    target: "저 사람은 프로그래머입니다."
+    reading: "jeo sarameun peurogeuraemeoimnida."
+    ipa: "tɕʌ saɾamɯn pʰɯɾokɯɾemʌimnita"
+    phonetic: "[tɕʌ̹ sʰɐɾɐmɯn pʰɯɾoɡɯɾe̞mʌ̹imnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저", ref: "ko-0022" }
+      - { word: "사람은", ref: "ko-1546" }
+      - { word: "프로그래머입니다", ref: "ko-6292" }
+  - id: "ko-8448"
+    target: "저 사람은 프로그래머예요."
+    reading: "jeo sarameun peurogeuraemeoyeyo."
+    ipa: "tɕʌ saɾamɯn pʰɯɾokɯɾemʌjejo"
+    phonetic: "[tɕʌ̹ sʰɐɾɐmɯn pʰɯɾoɡɯɾe̞mʌ̹je̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저", ref: "ko-0022" }
+      - { word: "사람은", ref: "ko-1546" }
+      - { word: "프로그래머예요", ref: "ko-6292" }
+  - id: "ko-8449"
+    target: "저분은 프로그래머입니다."
+    reading: "jeobuneun peurogeuraemeoimnida."
+    ipa: "tɕʌpunɯn pʰɯɾokɯɾemʌimnita"
+    phonetic: "[tɕʌ̹bunɯn pʰɯɾoɡɯɾe̞mʌ̹imnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저분은", ref: "ko-1312" }
+      - { word: "프로그래머입니다", ref: "ko-6292" }
+  - id: "ko-8450"
+    target: "저분은 프로그래머예요."
+    reading: "jeobuneun peurogeuraemeoyeyo."
+    ipa: "tɕʌpunɯn pʰɯɾokɯɾemʌjejo"
+    phonetic: "[tɕʌ̹bunɯn pʰɯɾoɡɯɾe̞mʌ̹je̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저분은", ref: "ko-1312" }
+      - { word: "프로그래머예요", ref: "ko-6292" }

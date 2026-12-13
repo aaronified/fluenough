@@ -1,0 +1,81 @@
+schema: 1
+id: "ko-society-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #4576246, #4960669, #5269417, #5989187, #5989189, #8360529; English sentence ids #3343239, #3082628, #7999726, #5988093, #5988094, #4487200"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8509"
+    target: "이 지역에 사세요?"
+    reading: "i jiyeoge saseyo?"
+    ipa: "i tɕijʌke sasejo"
+    phonetic: "[i tɕijʌ̹ɡe̞ sʰɐse̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "지역에", ref: "ko-6796" }
+      - { word: "사세요", base: "사다", reading: "sada" }
+  - id: "ko-8510"
+    target: "세계 여성의 날을 축하합니다."
+    reading: "segye yeoseongui nareul chukahamnida."
+    ipa: "sekje jʌsʌŋɰi naɾɯl tɕʰukʰahamnita"
+    phonetic: "[sʰe̞ɡje̞ jʌ̹sʌ̹ŋɰi nɐɾɯl tɕʰukʰɐɦɐmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "세계", ref: "ko-6105" }
+      - { word: "여성의", ref: "ko-6794" }
+      - { word: "날을", ref: "ko-5074" }
+      - { word: "축하합니다", base: "축하하다", reading: "chukahada" }
+  - id: "ko-8511"
+    target: "그는 일자리에 만족하고 있다."
+    reading: "geuneun iljarie manjokago itda."
+    ipa: "kɯnɯn iltɕaɾie mantɕokʰako itt͈a"
+    phonetic: "[kɯnɯn ildʑɐɾie̞ mɐndʑokʰɐɡo it̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "일자리에", ref: "ko-6809" }
+      - { word: "만족하고", ref: "ko-6061" }
+      - { word: "있다", ref: "ko-1548" }
+  - id: "ko-8512"
+    target: "이 나라에는 일자리가 없다."
+    reading: "i naraeneun iljariga eopda."
+    ipa: "i naɾaenɯn iltɕaɾika ʌpt͈a"
+    phonetic: "[i nɐɾɐe̞nɯn ildʑɐɾiɡɐ ʌ̹p̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "나라에는", ref: "ko-1543" }
+      - { word: "일자리가", ref: "ko-6809" }
+      - { word: "없다", ref: "ko-1549" }
+  - id: "ko-8513"
+    target: "이 나라에는 일자리가 적다."
+    reading: "i naraeneun iljariga jeokda."
+    ipa: "i naɾaenɯn iltɕaɾika tɕʌkt͈a"
+    phonetic: "[i nɐɾɐe̞nɯn ildʑɐɾiɡɐ tɕʌ̹k̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "나라에는", ref: "ko-1543" }
+      - { word: "일자리가", ref: "ko-6809" }
+      - { word: "적다", ref: "ko-1781" }
+  - id: "ko-8514"
+    target: "여성은 수염이 있는 남성을 좋아해."
+    reading: "yeoseongeun suyeomi inneun namseongeul joahae."
+    ipa: "jʌsʌŋɯn sujʌmi innɯn namsʌŋɯl tɕoahe"
+    phonetic: "[jʌ̹sʌ̹ŋɯn sʰujʌ̹mi innɯn nɐmsʌ̹ŋɯl tɕoɐɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여성은", ref: "ko-6794" }
+      - { word: "수염이", ref: "ko-5612" }
+      - { word: "있는", base: "있다", reading: "itda" }
+      - { word: "남성을", ref: "ko-6795" }
+      - { word: "좋아해", base: "좋아하다", reading: "joahada" }

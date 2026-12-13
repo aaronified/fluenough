@@ -1,0 +1,98 @@
+schema: 1
+id: "ko-animals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #4952570, #5383171, #6458288, #10576615, #11104819, #11105389, #11597137, #13198866; English sentence ids #5099502, #19349, #6475180, #8293713, #302036, #1164076, #6824170, #1195261"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8158"
+    target: "저는 강아지가 정말 좋아요."
+    reading: "jeoneun gangajiga jeongmal joayo."
+    ipa: "tɕʌnɯn kaŋatɕika tɕʌŋmal tɕoajo"
+    phonetic: "[tɕʌ̹nɯn kɐŋɐdʑiɡɐ tɕʌ̹ŋmɐl tɕoɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저는", ref: "ko-0022" }
+      - { word: "강아지가", ref: "ko-5152" }
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "좋아요", ref: "ko-0025" }
+  - id: "ko-8159"
+    target: "물고기 좋아해?"
+    reading: "mulgogi joahae?"
+    ipa: "mulkoki tɕoahe"
+    phonetic: "[mulɡoɡi tɕoɐɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "물고기", ref: "ko-5153" }
+      - { word: "좋아해", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8160"
+    target: "고양이는 빵을 먹는다."
+    reading: "goyangineun ppangeul meongneunda."
+    ipa: "kojaŋinɯn p͈aŋɯl mʌŋnɯnta"
+    phonetic: "[kojɐŋinɯn p͈ɐŋɯl mʌ̹ŋnɯndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "고양이는", ref: "ko-5151" }
+      - { word: "빵을", ref: "ko-0041" }
+      - { word: "먹는다", base: "먹다", reading: "meokda" }
+  - id: "ko-8161"
+    target: "공원에 동물이 많다."
+    reading: "gongwone dongmuri manta."
+    ipa: "koŋwʌne toŋmuɾi mantʰa"
+    phonetic: "[koŋwʌ̹ne̞ toŋmuɾi mɐntʰɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "공원에", ref: "ko-2902" }
+      - { word: "동물이", ref: "ko-5149" }
+      - { word: "많다", ref: "ko-1780" }
+  - id: "ko-8162"
+    target: "그는 동물을 사랑한다."
+    reading: "geuneun dongmureul saranghanda."
+    ipa: "kɯnɯn toŋmuɾɯl saɾaŋhanta"
+    phonetic: "[kɯnɯn toŋmuɾɯl sʰɐɾɐŋɦɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "동물을", ref: "ko-5149" }
+      - { word: "사랑한다", base: "사랑하다", reading: "saranghada" }
+  - id: "ko-8163"
+    target: "거기 사과가 몇 개 있습니까?"
+    reading: "geogi sagwaga myeot gae itseumnikka?"
+    ipa: "kʌki sakwaka mjʌt ke its͈ɯmnik͈a"
+    phonetic: "[kʌ̹ɡi sʰɐɡwɐɡɐ mjʌ̹t̚ ke̞ is͈ːɯmnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "거기", ref: "ko-2034" }
+      - { word: "사과가", ref: "ko-2532" }
+      - { word: "몇", ref: "ko-0072" }
+      - { word: "개", ref: "ko-5150" }
+      - { word: "있습니까", base: "있다", reading: "itda" }
+  - id: "ko-8164"
+    target: "원숭이는 바나나를 좋아한다."
+    reading: "wonsungineun bananareul joahanda."
+    ipa: "wʌnsuŋinɯn pananaɾɯl tɕoahanta"
+    phonetic: "[wʌ̹nsuŋinɯn pɐnɐnɐɾɯl tɕoɐɦɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "원숭이는", ref: "ko-5162" }
+      - { word: "바나나를", ref: "ko-2533" }
+      - { word: "좋아한다", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8165"
+    target: "개가 있어요?"
+    reading: "gaega isseoyo?"
+    ipa: "keka is͈ʌjo"
+    phonetic: "[ke̞ɡɐ is͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "개가", ref: "ko-5150" }
+      - { word: "있어요", base: "있다", reading: "itda" }

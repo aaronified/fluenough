@@ -1,0 +1,130 @@
+schema: 1
+id: "ko-music-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #1084668, #3450310, #8119510, #11104677, #11105843, #13111776, #13139633, #13149798, #13174724, #13174803, #13236484; English sentence ids #371443, #3954027, #516745, #11104063, #294202, #1655867, #1655633, #2638831, #65918, #516745, #1309179"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8246"
+    target: "어디에 가요?"
+    reading: "eodie gayo?"
+    ipa: "ʌtie kajo"
+    phonetic: "[ʌ̹die̞ kɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "어디에", ref: "ko-0063" }
+      - { word: "가요", ref: "ko-5481" }
+  - id: "ko-8247"
+    target: "그 남자는 작은 목소리로 말했다."
+    reading: "geu namjaneun jageun moksoriro malhaetda."
+    ipa: "kɯ namtɕanɯn tɕakɯn moks͈oɾiɾo malhett͈a"
+    phonetic: "[kɯ nɐmdʑɐnɯn tɕɐɡɯn mok̚s͈oɾiɾo mɐɾɦe̞t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "남자는", ref: "ko-0094" }
+      - { word: "작은", base: "작다", reading: "jakda" }
+      - { word: "목소리로", ref: "ko-5473" }
+      - { word: "말했다", base: "말하다", reading: "malhada" }
+  - id: "ko-8248"
+    target: "잘 가요."
+    reading: "jal gayo."
+    ipa: "tɕal kajo"
+    phonetic: "[tɕɐl kɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "잘", ref: "ko-1722" }
+      - { word: "가요", ref: "ko-5481" }
+  - id: "ko-8249"
+    target: "우리는 어떤 소리를 들었다."
+    reading: "urineun eotteon sorireul deureotda."
+    ipa: "uɾinɯn ʌt͈ʌn soɾiɾɯl tɯɾʌtt͈a"
+    phonetic: "[uɾinɯn ʌ̹t͈ʌ̹n sʰoɾiɾɯl tɯɾʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "어떤", ref: "ko-0070" }
+      - { word: "소리를", ref: "ko-5472" }
+      - { word: "들었다", base: "듣다", reading: "deutda" }
+  - id: "ko-8250"
+    target: "그는 음악을 연주하고 있다."
+    reading: "geuneun eumageul yeonjuhago itda."
+    ipa: "kɯnɯn ɯmakɯl jʌntɕuhako itt͈a"
+    phonetic: "[kɯnɯn ɯmɐɡɯl jʌ̹ndʑuɦɐɡo it̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "음악을", ref: "ko-5377" }
+      - { word: "연주하고", base: "연주하다", reading: "yeonjuhada" }
+      - { word: "있다", ref: "ko-1548" }
+  - id: "ko-8251"
+    target: "공항에 어떻게 가요?"
+    reading: "gonghange eotteoke gayo?"
+    ipa: "koŋhaŋe ʌt͈ʌkʰe kajo"
+    phonetic: "[koŋɦɐŋe̞ ʌ̹t͈ʌ̹kʰe̞ kɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "공항에", ref: "ko-2670" }
+      - { word: "어떻게", ref: "ko-0065" }
+      - { word: "가요", ref: "ko-5481" }
+  - id: "ko-8252"
+    target: "역에 어떻게 가요?"
+    reading: "yeoge eotteoke gayo?"
+    ipa: "jʌke ʌt͈ʌkʰe kajo"
+    phonetic: "[jʌ̹ɡe̞ ʌ̹t͈ʌ̹kʰe̞ kɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "역에", ref: "ko-2671" }
+      - { word: "어떻게", ref: "ko-0065" }
+      - { word: "가요", ref: "ko-5481" }
+  - id: "ko-8253"
+    target: "여기에서 시내까지 어떻게 가요?"
+    reading: "yeogieseo sinaekkaji eotteoke gayo?"
+    ipa: "jʌkiesʌ sinek͈atɕi ʌt͈ʌkʰe kajo"
+    phonetic: "[jʌ̹ɡie̞sʌ̹ ɕʰine̞k͈ɐdʑi ʌ̹t͈ʌ̹kʰe̞ kɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여기에서", ref: "ko-2033" }
+      - { word: "시내까지", ref: "ko-2933" }
+      - { word: "어떻게", ref: "ko-0065" }
+      - { word: "가요", ref: "ko-5481" }
+  - id: "ko-8254"
+    target: "지금 가요."
+    reading: "jigeum gayo."
+    ipa: "tɕikɯm kajo"
+    phonetic: "[tɕiɡɯm kɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "지금", ref: "ko-1945" }
+      - { word: "가요", ref: "ko-5481" }
+  - id: "ko-8255"
+    target: "잘 가요!"
+    reading: "jal gayo!"
+    ipa: "tɕal kajo"
+    phonetic: "[tɕɐl kɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "잘", ref: "ko-1722" }
+      - { word: "가요", ref: "ko-5481" }
+  - id: "ko-8256"
+    target: "영화관에 가요."
+    reading: "yeonghwagwane gayo."
+    ipa: "jʌŋhwakwane kajo"
+    phonetic: "[jʌ̹ŋβʷɐɡwɐne̞ kɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "영화관에", ref: "ko-2915" }
+      - { word: "가요", ref: "ko-5481" }

@@ -1,0 +1,352 @@
+schema: 1
+id: "ko-seasons-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #938500, #1199778, #2654544, #2654546, #2654548, #2655591, #5383176, #5383177, #5383178, #5383180, #5568820, #8368194, #8368195, #11106183, #11106706, #11597175, #12373689, #13105958, #13155957, #13172462, #13172463, #13172492, #13172495, #13187823, #13187824, #13252698, #13252699, #13252704, #13252717, #13252718, #13252720; English sentence ids #1689, #827704, #2654199, #2654199, #2654199, #2654199, #266339, #251229, #251229, #258495, #456237, #1435651, #1435651, #1867475, #10997006, #279603, #12373684, #12044289, #13155956, #456237, #456237, #456237, #456237, #266902, #266902, #1766684, #1766684, #1766684, #423405, #423405, #423405"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8114"
+    target: "오늘은 날씨가 매우 덥다."
+    reading: "oneureun nalssiga maeu deopda."
+    ipa: "onɯɾɯn nals͈ika meu tʌpt͈a"
+    phonetic: "[onɯɾɯn nɐlɕ͈iɡɐ me̞u tʌ̹p̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "매우", ref: "ko-1700" }
+      - { word: "덥다", ref: "ko-1871" }
+  - id: "ko-8116"
+    target: "비가 오기 시작했어."
+    reading: "biga ogi sijakaesseo."
+    ipa: "pika oki sitɕakʰes͈ʌ"
+    phonetic: "[piɡɐ oɡi ɕʰidʑɐkʰe̞s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "오기", base: "오다", reading: "oda" }
+      - { word: "시작했어", base: "시작하다", reading: "sijakada" }
+  - id: "ko-8117"
+    target: "오늘의 날씨가 어제보다 더 아름답다."
+    reading: "oneurui nalssiga eojeboda deo areumdapda."
+    ipa: "onɯɾi nals͈ika ʌtɕepota tʌ aɾɯmtapt͈a"
+    phonetic: "[onɯɾi nɐlɕ͈iɡɐ ʌ̹dʑe̞bodɐ tʌ̹ ɐɾɯmdɐp̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘의", ref: "ko-1940" }
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "어제보다", ref: "ko-1942" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "아름답다", ref: "ko-1876" }
+  - id: "ko-8118"
+    target: "오늘의 날씨가 어제보다 더 아름다워요."
+    reading: "oneurui nalssiga eojeboda deo areumdawoyo."
+    ipa: "onɯɾi nals͈ika ʌtɕepota tʌ aɾɯmtawʌjo"
+    phonetic: "[onɯɾi nɐlɕ͈iɡɐ ʌ̹dʑe̞bodɐ tʌ̹ ɐɾɯmdɐwʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘의", ref: "ko-1940" }
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "어제보다", ref: "ko-1942" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "아름다워요", base: "아름답다", reading: "areumdapda" }
+  - id: "ko-8119"
+    target: "오늘의 날씨가 어제보다 더 아름다워."
+    reading: "oneurui nalssiga eojeboda deo areumdawo."
+    ipa: "onɯɾi nals͈ika ʌtɕepota tʌ aɾɯmtawʌ"
+    phonetic: "[onɯɾi nɐlɕ͈iɡɐ ʌ̹dʑe̞bodɐ tʌ̹ ɐɾɯmdɐwʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘의", ref: "ko-1940" }
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "어제보다", ref: "ko-1942" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "아름다워", base: "아름답다", reading: "areumdapda" }
+  - id: "ko-8120"
+    target: "오늘 날씨가 어제보다 더 좋다."
+    reading: "oneul nalssiga eojeboda deo jota."
+    ipa: "onɯl nals͈ika ʌtɕepota tʌ tɕotʰa"
+    phonetic: "[onɯl nɐlɕ͈iɡɐ ʌ̹dʑe̞bodɐ tʌ̹ tɕotʰɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘", ref: "ko-1940" }
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "어제보다", ref: "ko-1942" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "좋다", ref: "ko-1862" }
+  - id: "ko-8121"
+    target: "가을이 왔어요."
+    reading: "gaeuri wasseoyo."
+    ipa: "kaɯɾi was͈ʌjo"
+    phonetic: "[kɐɯɾi wɐs͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "가을이", ref: "ko-5085" }
+      - { word: "왔어요", base: "오다", reading: "oda" }
+  - id: "ko-8122"
+    target: "가을을 제일 좋아해요."
+    reading: "gaeureul jeil joahaeyo."
+    ipa: "kaɯɾɯl tɕeil tɕoahejo"
+    phonetic: "[kɐɯɾɯl tɕe̞il tɕoɐɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "가을을", ref: "ko-5085" }
+      - { word: "제일", ref: "ko-1726" }
+      - { word: "좋아해요", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8123"
+    target: "가을이 제일 좋아."
+    reading: "gaeuri jeil joa."
+    ipa: "kaɯɾi tɕeil tɕoa"
+    phonetic: "[kɐɯɾi tɕe̞il tɕoɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "가을이", ref: "ko-5085" }
+      - { word: "제일", ref: "ko-1726" }
+      - { word: "좋아", base: "좋다", reading: "jota" }
+  - id: "ko-8124"
+    target: "가을보다 봄이 좋아요."
+    reading: "gaeulboda bomi joayo."
+    ipa: "kaɯlpota pomi tɕoajo"
+    phonetic: "[kɐɯlbodɐ pomi tɕoɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "가을보다", ref: "ko-5085" }
+      - { word: "봄이", ref: "ko-5083" }
+      - { word: "좋아요", ref: "ko-0025" }
+  - id: "ko-8125"
+    target: "비가 와요."
+    reading: "biga wayo."
+    ipa: "pika wajo"
+    phonetic: "[piɡɐ wɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "와요", base: "오다", reading: "oda" }
+  - id: "ko-8126"
+    target: "비가 왔어."
+    reading: "biga wasseo."
+    ipa: "pika was͈ʌ"
+    phonetic: "[piɡɐ wɐs͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "왔어", base: "오다", reading: "oda" }
+  - id: "ko-8127"
+    target: "비가 내렸어."
+    reading: "biga naeryeosseo."
+    ipa: "pika neɾjʌs͈ʌ"
+    phonetic: "[piɡɐ ne̞ɾjʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "내렸어", base: "내리다", reading: "naerida" }
+  - id: "ko-8128"
+    target: "오늘은 날씨가 좋다."
+    reading: "oneureun nalssiga jota."
+    ipa: "onɯɾɯn nals͈ika tɕotʰa"
+    phonetic: "[onɯɾɯn nɐlɕ͈iɡɐ tɕotʰɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "좋다", ref: "ko-1862" }
+  - id: "ko-8129"
+    target: "밖에 비가 내리고 있었다."
+    reading: "bakke biga naerigo isseotda."
+    ipa: "pak͈e pika neɾiko is͈ʌtt͈a"
+    phonetic: "[pɐk͈e̞ piɡɐ ne̞ɾiɡo is͈ʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "밖에", ref: "ko-2022" }
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "내리고", base: "내리다", reading: "naerida" }
+      - { word: "있었다", base: "있다", reading: "itda" }
+  - id: "ko-8130"
+    target: "겨울이 오고 있다."
+    reading: "gyeouri ogo itda."
+    ipa: "kjʌuɾi oko itt͈a"
+    phonetic: "[kjʌ̹uɾi oɡo it̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "겨울이", ref: "ko-5086" }
+      - { word: "오고", base: "오다", reading: "oda" }
+      - { word: "있다", ref: "ko-1548" }
+  - id: "ko-8131"
+    target: "동쪽에는 무지개가 있습니다."
+    reading: "dongjjogeneun mujigaega itseumnida."
+    ipa: "toŋt͈ɕokenɯn mutɕikeka its͈ɯmnita"
+    phonetic: "[toŋt͈ɕoɡe̞nɯn mudʑiɡe̞ɡɐ is͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "동쪽에는", ref: "ko-2742" }
+      - { word: "무지개가", ref: "ko-5104" }
+      - { word: "있습니다", base: "있다", reading: "itda" }
+  - id: "ko-8132"
+    target: "봄은 좋은 계절이에요."
+    reading: "bomeun joeun gyejeorieyo."
+    ipa: "pomɯn tɕoɯn kjetɕʌɾiejo"
+    phonetic: "[pomɯn tɕoɯn kje̞dʑʌ̹ɾie̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "봄은", ref: "ko-5083" }
+      - { word: "좋은", base: "좋다", reading: "jota" }
+      - { word: "계절이에요", ref: "ko-5082" }
+  - id: "ko-8133"
+    target: "편의점에 가는 길에 비가 내리기 시작했어요."
+    reading: "pyeonuijeome ganeun gire biga naerigi sijakaesseoyo."
+    ipa: "pʰjʌnitɕʌme kanɯn kiɾe pika neɾiki sitɕakʰes͈ʌjo"
+    phonetic: "[pʰjʌ̹nidʑʌ̹me̞ kɐnɯn kiɾe̞ piɡɐ ne̞ɾiɡi ɕʰidʑɐkʰe̞s͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "편의점에", ref: "ko-2921" }
+      - { word: "가는", base: "가다", reading: "gada" }
+      - { word: "길에", ref: "ko-2692" }
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "내리기", base: "내리다", reading: "naerida" }
+      - { word: "시작했어요", base: "시작하다", reading: "sijakada" }
+  - id: "ko-8134"
+    target: "비가 옵니다."
+    reading: "biga omnida."
+    ipa: "pika omnita"
+    phonetic: "[piɡɐ omnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "옵니다", base: "오다", reading: "oda" }
+  - id: "ko-8135"
+    target: "비가 온다."
+    reading: "biga onda."
+    ipa: "pika onta"
+    phonetic: "[piɡɐ ondɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "온다", base: "오다", reading: "oda" }
+  - id: "ko-8136"
+    target: "비가 오고 있어요."
+    reading: "biga ogo isseoyo."
+    ipa: "pika oko is͈ʌjo"
+    phonetic: "[piɡɐ oɡo is͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "오고", base: "오다", reading: "oda" }
+      - { word: "있어요", base: "있다", reading: "itda" }
+  - id: "ko-8137"
+    target: "비가 내리고 있습니다."
+    reading: "biga naerigo itseumnida."
+    ipa: "pika neɾiko its͈ɯmnita"
+    phonetic: "[piɡɐ ne̞ɾiɡo is͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "내리고", base: "내리다", reading: "naerida" }
+      - { word: "있습니다", base: "있다", reading: "itda" }
+  - id: "ko-8138"
+    target: "봄을 좋아해요, 아니면 가을을 좋아해요?"
+    reading: "bomeul joahaeyo, animyeon gaeureul joahaeyo?"
+    ipa: "pomɯl tɕoahejo animjʌn kaɯɾɯl tɕoahejo"
+    phonetic: "[pomɯl tɕoɐɦe̞jo ɐnimjʌ̹n kɐɯɾɯl tɕoɐɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "봄을", ref: "ko-5083" }
+      - { word: "좋아해요", base: "좋아하다", reading: "joahada" }
+      - { word: "아니면", base: "아니다", reading: "anida" }
+      - { word: "가을을", ref: "ko-5085" }
+  - id: "ko-8139"
+    target: "봄을 좋아해요, 가을을 좋아해요?"
+    reading: "bomeul joahaeyo, gaeureul joahaeyo?"
+    ipa: "pomɯl tɕoahejo kaɯɾɯl tɕoahejo"
+    phonetic: "[pomɯl tɕoɐɦe̞jo kɐɯɾɯl tɕoɐɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "봄을", ref: "ko-5083" }
+      - { word: "좋아해요", base: "좋아하다", reading: "joahada" }
+      - { word: "가을을", ref: "ko-5085" }
+  - id: "ko-8140"
+    target: "날씨가 춥습니다."
+    reading: "nalssiga chupseumnida."
+    ipa: "nals͈ika tɕʰups͈ɯmnita"
+    phonetic: "[nɐlɕ͈iɡɐ tɕʰup̚s͈ɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "춥습니다", base: "춥다", reading: "chupda" }
+  - id: "ko-8141"
+    target: "날씨가 추워요."
+    reading: "nalssiga chuwoyo."
+    ipa: "nals͈ika tɕʰuwʌjo"
+    phonetic: "[nɐlɕ͈iɡɐ tɕʰuwʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "추워요", base: "춥다", reading: "chupda" }
+  - id: "ko-8142"
+    target: "날씨가 추워."
+    reading: "nalssiga chuwo."
+    ipa: "nals͈ika tɕʰuwʌ"
+    phonetic: "[nɐlɕ͈iɡɐ tɕʰuwʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "추워", base: "춥다", reading: "chupda" }
+  - id: "ko-8143"
+    target: "날씨가 더워요."
+    reading: "nalssiga deowoyo."
+    ipa: "nals͈ika tʌwʌjo"
+    phonetic: "[nɐlɕ͈iɡɐ tʌ̹wʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "더워요", base: "덥다", reading: "deopda" }
+  - id: "ko-8144"
+    target: "날씨가 더워."
+    reading: "nalssiga deowo."
+    ipa: "nals͈ika tʌwʌ"
+    phonetic: "[nɐlɕ͈iɡɐ tʌ̹wʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "더워", base: "덥다", reading: "deopda" }
+  - id: "ko-8145"
+    target: "날씨가 덥습니다."
+    reading: "nalssiga deopseumnida."
+    ipa: "nals͈ika tʌps͈ɯmnita"
+    phonetic: "[nɐlɕ͈iɡɐ tʌ̹p̚s͈ɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "날씨가", ref: "ko-5090" }
+      - { word: "덥습니다", base: "덥다", reading: "deopda" }

@@ -1,0 +1,113 @@
+schema: 1
+id: "ko-nature-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #938443, #2088299, #8365766, #8365770, #11105187, #11106673, #11106954, #11597129, #11597162; English sentence ids #34867, #7999769, #1578739, #238803, #553949, #1598426, #323576, #25868, #2280426"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8351"
+    target: "바닷가로 가자."
+    reading: "badatgaro gaja."
+    ipa: "patatk͈aɾo katɕa"
+    phonetic: "[pɐdɐt̚k͈ɐɾo kɐdʑɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "바닷가로", ref: "ko-5809" }
+      - { word: "가자", base: "가다", reading: "gada" }
+  - id: "ko-8352"
+    target: "그의 이름을 아는 사람은 별로 없었다."
+    reading: "geuui ireumeul aneun sarameun byeollo eopseotda."
+    ipa: "kɯɰi iɾɯmɯl anɯn saɾamɯn pjʌllo ʌps͈ʌtt͈a"
+    phonetic: "[kɯɰi iɾɯmɯl ɐnɯn sʰɐɾɐmɯn pjʌ̹lːo ʌ̹p̚s͈ʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그의", ref: "ko-0024" }
+      - { word: "이름을", ref: "ko-0031" }
+      - { word: "아는", base: "알다", reading: "alda" }
+      - { word: "사람은", ref: "ko-1546" }
+      - { word: "별로", ref: "ko-5793" }
+      - { word: "없었다", base: "없다", reading: "eopda" }
+  - id: "ko-8353"
+    target: "달에는 공기가 없어."
+    reading: "dareneun gonggiga eopseo."
+    ipa: "taɾenɯn koŋkika ʌps͈ʌ"
+    phonetic: "[tɐɾe̞nɯn koŋɡiɡɐ ʌ̹p̚s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "달에는", ref: "ko-0032" }
+      - { word: "공기가", ref: "ko-5795" }
+      - { word: "없어", base: "없다", reading: "eopda" }
+  - id: "ko-8354"
+    target: "달에는 공기가 없으니까 소리도 전혀 없어."
+    reading: "dareneun gonggiga eopseunikka sorido jeonhyeo eopseo."
+    ipa: "taɾenɯn koŋkika ʌps͈ɯnik͈a soɾito tɕʌnhjʌ ʌps͈ʌ"
+    phonetic: "[tɐɾe̞nɯn koŋɡiɡɐ ʌ̹p̚s͈ɯnik͈ɐ sʰoɾido tɕʌ̹nʝʌ̹ ʌ̹p̚s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "달에는", ref: "ko-0032" }
+      - { word: "공기가", ref: "ko-5795" }
+      - { word: "없으니까", base: "없다", reading: "eopda" }
+      - { word: "소리도", ref: "ko-5472" }
+      - { word: "전혀", ref: "ko-1712" }
+      - { word: "없어", base: "없다", reading: "eopda" }
+  - id: "ko-8355"
+    target: "네 손이 얼음처럼 차가워."
+    reading: "ne soni eoreumcheoreom chagawo."
+    ipa: "ne soni ʌɾɯmtɕʰʌɾʌm tɕʰakawʌ"
+    phonetic: "[ne̞ sʰoni ʌ̹ɾɯmtɕʰʌ̹ɾʌ̹m tɕʰɐɡɐwʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "네", ref: "ko-0020" }
+      - { word: "손이", ref: "ko-2829" }
+      - { word: "얼음처럼", ref: "ko-5794" }
+      - { word: "차가워", base: "차갑다", reading: "chagapda" }
+  - id: "ko-8356"
+    target: "물이 별로 없다."
+    reading: "muri byeollo eopda."
+    ipa: "muɾi pjʌllo ʌpt͈a"
+    phonetic: "[muɾi pjʌ̹lːo ʌ̹p̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "물이", ref: "ko-0027" }
+      - { word: "별로", ref: "ko-5793" }
+      - { word: "없다", ref: "ko-1549" }
+  - id: "ko-8357"
+    target: "나무가 탄다."
+    reading: "namuga tanda."
+    ipa: "namuka tʰanta"
+    phonetic: "[nɐmuɡɐ tʰɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "나무가", ref: "ko-5784" }
+      - { word: "탄다", base: "타다", reading: "tada" }
+  - id: "ko-8358"
+    target: "원숭이는 나무를 탄다."
+    reading: "wonsungineun namureul tanda."
+    ipa: "wʌnsuŋinɯn namuɾɯl tʰanta"
+    phonetic: "[wʌ̹nsuŋinɯn nɐmuɾɯl tʰɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "원숭이는", ref: "ko-5162" }
+      - { word: "나무를", ref: "ko-5784" }
+      - { word: "탄다", base: "타다", reading: "tada" }
+  - id: "ko-8359"
+    target: "그는 숲으로 들어갔다."
+    reading: "geuneun supeuro deureogatda."
+    ipa: "kɯnɯn supʰɯɾo tɯɾʌkatt͈a"
+    phonetic: "[kɯnɯn sʰupʰɯɾo tɯɾʌ̹ɡɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "숲으로", ref: "ko-5783" }
+      - { word: "들어갔다", base: "들어가다", reading: "deureogada" }

@@ -1,0 +1,127 @@
+schema: 1
+id: "ko-abstract-words-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #2088319, #2656061, #2885863, #6289889, #7791974, #8361437, #8361460, #9467626, #11105888, #13039362; English sentence ids #318493, #810954, #2423889, #7999698, #7999745, #1110752, #25448, #11129732, #56680, #12255879"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8499"
+    target: "상품은 좋은 상태로 도착했다."
+    reading: "sangpumeun joeun sangtaero dochakaetda."
+    ipa: "saŋpʰumɯn tɕoɯn saŋtʰeɾo totɕʰakʰett͈a"
+    phonetic: "[sʰɐŋpʰumɯn tɕoɯn sʰɐŋtʰe̞ɾo totɕʰɐkʰe̞t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "상품은", ref: "ko-5277" }
+      - { word: "좋은", base: "좋다", reading: "jota" }
+      - { word: "상태로", ref: "ko-6746" }
+      - { word: "도착했다", base: "도착하다", reading: "dochakada" }
+  - id: "ko-8500"
+    target: "상황에 따라 달라요."
+    reading: "sanghwange ttara dallayo."
+    ipa: "saŋhwaŋe t͈aɾa tallajo"
+    phonetic: "[sʰɐŋβʷɐŋe̞ t͈ɐɾɐ tɐlːɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "상황에", ref: "ko-6745" }
+      - { word: "따라", base: "따르다", reading: "ttareuda" }
+      - { word: "달라요", base: "다르다", reading: "dareuda" }
+  - id: "ko-8501"
+    target: "사회가 변화하고 있다."
+    reading: "sahoega byeonhwahago itda."
+    ipa: "sahweka pjʌnhwahako itt͈a"
+    phonetic: "[sʰɐβʷe̞ɡɐ pjʌ̹nβʷɐɦɐɡo it̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "사회가", ref: "ko-6102" }
+      - { word: "변화하고", ref: "ko-6747" }
+      - { word: "있다", ref: "ko-1548" }
+  - id: "ko-8502"
+    target: "그것이 그의 목적이라고 생각해요."
+    reading: "geugeosi geuui mokjeogirago saenggakaeyo."
+    ipa: "kɯkʌsi kɯɰi mokt͈ɕʌkiɾako seŋkakʰejo"
+    phonetic: "[kɯɡʌ̹ɕi kɯɰi mok̚t͈ɕʌ̹ɡiɾɐɡo sʰe̞ŋɡɐkʰe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그것이", ref: "ko-1303" }
+      - { word: "그의", ref: "ko-0024" }
+      - { word: "목적이라고", ref: "ko-6738" }
+      - { word: "생각해요", base: "생각하다", reading: "saenggakada" }
+  - id: "ko-8503"
+    target: "그가 모든 책임을 맡았다."
+    reading: "geuga modeun chaegimeul matatda."
+    ipa: "kɯka motɯn tɕʰekimɯl matʰatt͈a"
+    phonetic: "[kɯɡɐ modɯn tɕʰe̞ɡimɯl mɐtʰɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그가", ref: "ko-0024" }
+      - { word: "모든", ref: "ko-1791" }
+      - { word: "책임을", ref: "ko-6758" }
+      - { word: "맡았다", base: "맡다", reading: "matda" }
+  - id: "ko-8504"
+    target: "네 인생에 여자가 있어?"
+    reading: "ne insaenge yeojaga isseo?"
+    ipa: "ne inseŋe jʌtɕaka is͈ʌ"
+    phonetic: "[ne̞ inse̞ŋe̞ jʌ̹dʑɐɡɐ is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "네", ref: "ko-0020" }
+      - { word: "인생에", ref: "ko-6764" }
+      - { word: "여자가", ref: "ko-0095" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8505"
+    target: "음악이 없으면 인생도 없어."
+    reading: "eumagi eopseumyeon insaengdo eopseo."
+    ipa: "ɯmaki ʌps͈ɯmjʌn inseŋto ʌps͈ʌ"
+    phonetic: "[ɯmɐɡi ʌ̹p̚s͈ɯmjʌ̹n inse̞ŋdo ʌ̹p̚s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "음악이", ref: "ko-5377" }
+      - { word: "없으면", base: "없다", reading: "eopda" }
+      - { word: "인생도", ref: "ko-6764" }
+      - { word: "없어", base: "없다", reading: "eopda" }
+  - id: "ko-8506"
+    target: "그는 업무에 정신이 없다."
+    reading: "geuneun eommue jeongsini eopda."
+    ipa: "kɯnɯn ʌmmue tɕʌŋsini ʌpt͈a"
+    phonetic: "[kɯnɯn ʌ̹mmue̞ tɕʌ̹ŋɕini ʌ̹p̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "업무에", ref: "ko-5879" }
+      - { word: "정신이", ref: "ko-6734" }
+      - { word: "없다", ref: "ko-1549" }
+  - id: "ko-8507"
+    target: "이 문제는 토론할 가치가 있다."
+    reading: "i munjeneun toronhal gachiga itda."
+    ipa: "i muntɕenɯn tʰoɾonhal katɕʰika itt͈a"
+    phonetic: "[i mundʑe̞nɯn tʰoɾonɦɐl kɐtɕʰiɡɐ it̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "문제는", ref: "ko-5381" }
+      - { word: "토론할", base: "토론하다", reading: "toronhada" }
+      - { word: "가치가", ref: "ko-6752" }
+      - { word: "있다", ref: "ko-1548" }
+  - id: "ko-8508"
+    target: "상황이 정말 복잡했다."
+    reading: "sanghwangi jeongmal bokjapaetda."
+    ipa: "saŋhwaŋi tɕʌŋmal pokt͈ɕapʰett͈a"
+    phonetic: "[sʰɐŋβʷɐŋi tɕʌ̹ŋmɐl pok̚t͈ɕɐpʰe̞t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "상황이", ref: "ko-6745" }
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "복잡했다", base: "복잡하다", reading: "bokjapada" }

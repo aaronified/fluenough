@@ -1,0 +1,169 @@
+schema: 1
+id: "ko-appearance-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #8364870, #8364945, #8490992, #11104784, #11104875, #11106519, #11106664, #11106729, #11106775, #11107077, #11597104, #11597105, #11597112, #11597113, #13170177; English sentence ids #272579, #5649044, #302339, #11106606, #1913102, #1216289, #1913091, #954997, #305940, #12079445, #2249330, #2249330, #8140009, #3729429, #13170189"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8275"
+    target: "눈처럼 하얘."
+    reading: "nuncheoreom hayae."
+    ipa: "nuntɕʰʌɾʌm haje"
+    phonetic: "[nuntɕʰʌ̹ɾʌ̹m hɐje̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "눈처럼", ref: "ko-2823" }
+      - { word: "하얘", base: "하얗다", reading: "hayata" }
+  - id: "ko-8276"
+    target: "고양이는 귀여워."
+    reading: "goyangineun gwiyeowo."
+    ipa: "kojaŋinɯn kwijʌwʌ"
+    phonetic: "[kojɐŋinɯn kɥijʌ̹wʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "고양이는", ref: "ko-5151" }
+      - { word: "귀여워", base: "귀엽다", reading: "gwiyeopda" }
+  - id: "ko-8277"
+    target: "그 사람은 너무 늙었어."
+    reading: "geu sarameun neomu neulgeosseo."
+    ipa: "kɯ saɾamɯn nʌmu nɯlkʌs͈ʌ"
+    phonetic: "[kɯ sʰɐɾɐmɯn nʌ̹mu nɯlɡʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "사람은", ref: "ko-1546" }
+      - { word: "너무", ref: "ko-1703" }
+      - { word: "늙었어", base: "늙다", reading: "neukda" }
+  - id: "ko-8278"
+    target: "그 검은 상자를 저와 함께 열어요."
+    reading: "geu geomeun sangjareul jeowa hamkke yeoreoyo."
+    ipa: "kɯ kʌmɯn saŋtɕaɾɯl tɕʌwa hamk͈e jʌɾʌjo"
+    phonetic: "[kɯ kʌ̹mɯn sʰɐŋdʑɐɾɯl tɕʌ̹wɐ hɐmk͈e̞ jʌ̹ɾʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "검은", base: "검다", reading: "geomda" }
+      - { word: "상자를", ref: "ko-5233" }
+      - { word: "저와", ref: "ko-0022" }
+      - { word: "함께", ref: "ko-1720" }
+      - { word: "열어요", base: "열다", reading: "yeolda" }
+  - id: "ko-8279"
+    target: "넥타이 멋있다!"
+    reading: "nektai meositda!"
+    ipa: "nektʰai mʌsitt͈a"
+    phonetic: "[ne̞k̚tʰɐi mʌ̹ɕit̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "넥타이", ref: "ko-5131" }
+      - { word: "멋있다", ref: "ko-5614" }
+  - id: "ko-8281"
+    target: "나 너무 뚱뚱해."
+    reading: "na neomu ttungttunghae."
+    ipa: "na nʌmu t͈uŋt͈uŋhe"
+    phonetic: "[nɐ nʌ̹mu t͈uŋt͈uŋɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "나", ref: "ko-0131" }
+      - { word: "너무", ref: "ko-1703" }
+      - { word: "뚱뚱해", base: "뚱뚱하다", reading: "ttungttunghada" }
+  - id: "ko-8282"
+    target: "정말 멋있다!"
+    reading: "jeongmal meositda!"
+    ipa: "tɕʌŋmal mʌsitt͈a"
+    phonetic: "[tɕʌ̹ŋmɐl mʌ̹ɕit̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "멋있다", ref: "ko-5614" }
+  - id: "ko-8283"
+    target: "책이 하얗다."
+    reading: "chaegi hayata."
+    ipa: "tɕʰeki hajatʰa"
+    phonetic: "[tɕʰe̞ɡi hɐjɐtʰɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "책이", ref: "ko-3020" }
+      - { word: "하얗다", ref: "ko-5634" }
+  - id: "ko-8284"
+    target: "둘 다 너무 귀엽다."
+    reading: "dul da neomu gwiyeopda."
+    ipa: "tul ta nʌmu kwijʌpt͈a"
+    phonetic: "[tul tɐ nʌ̹mu kɥijʌ̹p̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "둘", ref: "ko-1461" }
+      - { word: "다", ref: "ko-0132" }
+      - { word: "너무", ref: "ko-1703" }
+      - { word: "귀엽다", ref: "ko-5615" }
+  - id: "ko-8285"
+    target: "여자가 귀엽다."
+    reading: "yeojaga gwiyeopda."
+    ipa: "jʌtɕaka kwijʌpt͈a"
+    phonetic: "[jʌ̹dʑɐɡɐ kɥijʌ̹p̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여자가", ref: "ko-0095" }
+      - { word: "귀엽다", ref: "ko-5615" }
+  - id: "ko-8286"
+    target: "너무 좁다."
+    reading: "neomu jopda."
+    ipa: "nʌmu tɕopt͈a"
+    phonetic: "[nʌ̹mu tɕop̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "너무", ref: "ko-1703" }
+      - { word: "좁다", ref: "ko-5629" }
+  - id: "ko-8287"
+    target: "너무 좁아."
+    reading: "neomu joba."
+    ipa: "nʌmu tɕopa"
+    phonetic: "[nʌ̹mu tɕobɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "너무", ref: "ko-1703" }
+      - { word: "좁아", base: "좁다", reading: "jopda" }
+  - id: "ko-8288"
+    target: "이것은 좁다."
+    reading: "igeoseun jopda."
+    ipa: "ikʌsɯn tɕopt͈a"
+    phonetic: "[iɡʌ̹sɯn tɕop̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이것은", ref: "ko-1302" }
+      - { word: "좁다", ref: "ko-5629" }
+  - id: "ko-8289"
+    target: "그 길은 좁았다."
+    reading: "geu gireun jobatda."
+    ipa: "kɯ kiɾɯn tɕopatt͈a"
+    phonetic: "[kɯ kiɾɯn tɕobɐt̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "길은", ref: "ko-2692" }
+      - { word: "좁았다", base: "좁다", reading: "jopda" }
+  - id: "ko-8290"
+    target: "정말 귀여워요!"
+    reading: "jeongmal gwiyeowoyo!"
+    ipa: "tɕʌŋmal kwijʌwʌjo"
+    phonetic: "[tɕʌ̹ŋmɐl kɥijʌ̹wʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "정말", ref: "ko-1702" }
+      - { word: "귀여워요", base: "귀엽다", reading: "gwiyeopda" }

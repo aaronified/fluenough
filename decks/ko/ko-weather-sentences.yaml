@@ -1,0 +1,85 @@
+schema: 1
+id: "ko-weather-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #1004977, #8365774, #11104899, #11106196, #11107025, #11107488, #11597172; English sentence ids #26695, #275123, #55569, #433662, #1662854, #3071532, #462984"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8166"
+    target: "비가 그쳤다."
+    reading: "biga geuchyeotda."
+    ipa: "pika kɯtɕʰjʌtt͈a"
+    phonetic: "[piɡɐ kɯtɕʰʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "비가", ref: "ko-5092" }
+      - { word: "그쳤다", base: "그치다", reading: "geuchida" }
+  - id: "ko-8167"
+    target: "태양은 달보다 더 밝아."
+    reading: "taeyangeun dalboda deo balga."
+    ipa: "tʰejaŋɯn talpota tʌ palka"
+    phonetic: "[tʰe̞jɐŋɯn tɐlbodɐ tʌ̹ pɐlɡɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "태양은", ref: "ko-5186" }
+      - { word: "달보다", ref: "ko-0032" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "밝아", base: "밝다", reading: "bakda" }
+  - id: "ko-8168"
+    target: "이것은 최고의 와인이다."
+    reading: "igeoseun choegoui wainida."
+    ipa: "ikʌsɯn tɕʰwekoɰi wainita"
+    phonetic: "[iɡʌ̹sɯn tɕʰwe̞ɡoɰi wɐinidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이것은", ref: "ko-1302" }
+      - { word: "최고의", ref: "ko-5211" }
+      - { word: "와인이다", ref: "ko-2362" }
+  - id: "ko-8169"
+    target: "하늘이 맑다."
+    reading: "haneuri makda."
+    ipa: "hanɯɾi makt͈a"
+    phonetic: "[hɐnɯɾi mɐk̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "하늘이", ref: "ko-5185" }
+      - { word: "맑다", ref: "ko-5197" }
+  - id: "ko-8170"
+    target: "온도가 올라가고 있다."
+    reading: "ondoga ollagago itda."
+    ipa: "ontoka ollakako itt͈a"
+    phonetic: "[ondoɡɐ olːɐɡɐɡo it̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "온도가", ref: "ko-5194" }
+      - { word: "올라가고", base: "올라가다", reading: "ollagada" }
+      - { word: "있다", ref: "ko-1548" }
+  - id: "ko-8171"
+    target: "오늘 하늘은 구름이 꼈다."
+    reading: "oneul haneureun gureumi kkyeotda."
+    ipa: "onɯl hanɯɾɯn kuɾɯmi k͈jʌtt͈a"
+    phonetic: "[onɯl hɐnɯɾɯn kuɾɯmi k͈jʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘", ref: "ko-1940" }
+      - { word: "하늘은", ref: "ko-5185" }
+      - { word: "구름이", ref: "ko-5184" }
+      - { word: "꼈다", base: "끼다", reading: "kkida" }
+  - id: "ko-8172"
+    target: "바람이 분다."
+    reading: "barami bunda."
+    ipa: "paɾami punta"
+    phonetic: "[pɐɾɐmi pundɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "바람이", ref: "ko-5093" }
+      - { word: "분다", base: "불다", reading: "bulda" }

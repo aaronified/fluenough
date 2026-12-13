@@ -1,0 +1,192 @@
+schema: 1
+id: "ko-hobbies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #4710380, #4952537, #8119542, #8363462, #11105134, #11106040, #11106116, #11597118, #13113716, #13164771, #13164772, #13231358, #13231362, #13231366, #13231391, #13241968, #13250367; English sentence ids #1064334, #1276130, #8850115, #2111520, #248463, #325547, #294486, #34927, #13113717, #1661053, #1661053, #521657, #521657, #521657, #521657, #1276130, #2462806"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8229"
+    target: "이 노래 알아?"
+    reading: "i norae ara?"
+    ipa: "i noɾe aɾa"
+    phonetic: "[i noɾe̞ ɐɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "노래", ref: "ko-5408" }
+      - { word: "알아", base: "알다", reading: "alda" }
+  - id: "ko-8230"
+    target: "독서를 좋아합니다."
+    reading: "dokseoreul joahamnida."
+    ipa: "toks͈ʌɾɯl tɕoahamnita"
+    phonetic: "[tok̚s͈ʌ̹ɾɯl tɕoɐɦɐmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "독서를", ref: "ko-5406" }
+      - { word: "좋아합니다", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8231"
+    target: "저는 여행을 좋아해요!"
+    reading: "jeoneun yeohaengeul joahaeyo!"
+    ipa: "tɕʌnɯn jʌheŋɯl tɕoahejo"
+    phonetic: "[tɕʌ̹nɯn jʌ̹ɦe̞ŋɯl tɕoɐɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "저는", ref: "ko-0022" }
+      - { word: "여행을", ref: "ko-5409" }
+      - { word: "좋아해요", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8232"
+    target: "노래 시작해."
+    reading: "norae sijakae."
+    ipa: "noɾe sitɕakʰe"
+    phonetic: "[noɾe̞ ɕʰidʑɐkʰe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "노래", ref: "ko-5408" }
+      - { word: "시작해", base: "시작하다", reading: "sijakada" }
+  - id: "ko-8233"
+    target: "우리는 음악 감상을 즐겼다."
+    reading: "urineun eumak gamsangeul jeulgyeotda."
+    ipa: "uɾinɯn ɯmak kamsaŋɯl tɕɯlkjʌtt͈a"
+    phonetic: "[uɾinɯn ɯmɐk̚ kɐmsɐŋɯl tɕɯlɡjʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "우리는", ref: "ko-1300" }
+      - { word: "음악", ref: "ko-5377" }
+      - { word: "감상을", ref: "ko-5424" }
+      - { word: "즐겼다", base: "즐기다", reading: "jeulgida" }
+  - id: "ko-8234"
+    target: "여행 가자."
+    reading: "yeohaeng gaja."
+    ipa: "jʌheŋ katɕa"
+    phonetic: "[jʌ̹ɦe̞ŋ kɐdʑɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여행", ref: "ko-5409" }
+      - { word: "가자", base: "가다", reading: "gada" }
+  - id: "ko-8235"
+    target: "그는 노래를 부르고 또 불렀다."
+    reading: "geuneun noraereul bureugo tto bulleotda."
+    ipa: "kɯnɯn noɾeɾɯl puɾɯko t͈o pullʌtt͈a"
+    phonetic: "[kɯnɯn noɾe̞ɾɯl puɾɯɡo t͈o pulːʌ̹t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "노래를", ref: "ko-5408" }
+      - { word: "부르고", base: "부르다", reading: "bureuda" }
+      - { word: "또", ref: "ko-1714" }
+      - { word: "불렀다", base: "부르다", reading: "bureuda" }
+  - id: "ko-8236"
+    target: "빵은 밀가루로 만든다."
+    reading: "ppangeun milgaruro mandeunda."
+    ipa: "p͈aŋɯn milkaɾuɾo mantɯnta"
+    phonetic: "[p͈ɐŋɯn milɡɐɾuɾo mɐndɯndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "빵은", ref: "ko-0041" }
+      - { word: "밀가루로", ref: "ko-5327" }
+      - { word: "만든다", base: "만들다", reading: "mandeulda" }
+  - id: "ko-8237"
+    target: "친구를 만나서 영화를 봐요."
+    reading: "chingureul mannaseo yeonghwareul bwayo."
+    ipa: "tɕʰinkuɾɯl mannasʌ jʌŋhwaɾɯl pwajo"
+    phonetic: "[tɕʰinɡuɾɯl mɐnnɐsʌ̹ jʌ̹ŋβʷɐɾɯl pwɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "친구를", ref: "ko-0091" }
+      - { word: "만나서", base: "만나다", reading: "mannada" }
+      - { word: "영화를", ref: "ko-5407" }
+      - { word: "봐요", base: "보다", reading: "boda" }
+  - id: "ko-8238"
+    target: "영화를 보고 있어요."
+    reading: "yeonghwareul bogo isseoyo."
+    ipa: "jʌŋhwaɾɯl poko is͈ʌjo"
+    phonetic: "[jʌ̹ŋβʷɐɾɯl poɡo is͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "영화를", ref: "ko-5407" }
+      - { word: "보고", base: "보다", reading: "boda" }
+      - { word: "있어요", base: "있다", reading: "itda" }
+  - id: "ko-8239"
+    target: "영화를 보고 있어."
+    reading: "yeonghwareul bogo isseo."
+    ipa: "jʌŋhwaɾɯl poko is͈ʌ"
+    phonetic: "[jʌ̹ŋβʷɐɾɯl poɡo is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "영화를", ref: "ko-5407" }
+      - { word: "보고", base: "보다", reading: "boda" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8240"
+    target: "영화를 좋아해요."
+    reading: "yeonghwareul joahaeyo."
+    ipa: "jʌŋhwaɾɯl tɕoahejo"
+    phonetic: "[jʌ̹ŋβʷɐɾɯl tɕoɐɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "영화를", ref: "ko-5407" }
+      - { word: "좋아해요", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8241"
+    target: "영화를 좋아한다."
+    reading: "yeonghwareul joahanda."
+    ipa: "jʌŋhwaɾɯl tɕoahanta"
+    phonetic: "[jʌ̹ŋβʷɐɾɯl tɕoɐɦɐndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "영화를", ref: "ko-5407" }
+      - { word: "좋아한다", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8242"
+    target: "영화를 좋아합니다."
+    reading: "yeonghwareul joahamnida."
+    ipa: "jʌŋhwaɾɯl tɕoahamnita"
+    phonetic: "[jʌ̹ŋβʷɐɾɯl tɕoɐɦɐmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "영화를", ref: "ko-5407" }
+      - { word: "좋아합니다", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8243"
+    target: "영화를 좋아해."
+    reading: "yeonghwareul joahae."
+    ipa: "jʌŋhwaɾɯl tɕoahe"
+    phonetic: "[jʌ̹ŋβʷɐɾɯl tɕoɐɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "영화를", ref: "ko-5407" }
+      - { word: "좋아해", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8244"
+    target: "독서를 좋아해요."
+    reading: "dokseoreul joahaeyo."
+    ipa: "toks͈ʌɾɯl tɕoahejo"
+    phonetic: "[tok̚s͈ʌ̹ɾɯl tɕoɐɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "독서를", ref: "ko-5406" }
+      - { word: "좋아해요", base: "좋아하다", reading: "joahada" }
+  - id: "ko-8245"
+    target: "이 만화 아세요?"
+    reading: "i manhwa aseyo?"
+    ipa: "i manhwa asejo"
+    phonetic: "[i mɐnβʷɐ ɐse̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "만화", ref: "ko-5416" }
+      - { word: "아세요", base: "알다", reading: "alda" }

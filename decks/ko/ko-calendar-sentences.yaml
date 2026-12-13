@@ -1,0 +1,365 @@
+schema: 1
+id: "ko-calendar-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #943237, #961661, #3752908, #3923699, #4748078, #8119511, #8119559, #9099281, #9099283, #9099289, #11105592, #11105974, #11107499, #13140220, #13140222, #13140224, #13150750, #13174789, #13222108, #13626099, #13629284, #13629302, #13629332, #13629352, #13629354, #13629432, #13629440, #13629464, #13629467, #13629479, #13629481, #13631264, #13631267, #13658265; English sentence ids #360558, #961663, #3953848, #281873, #3722918, #1841588, #16997, #1151779, #63119, #63119, #13064242, #1351544, #6812351, #30070, #30070, #30070, #9722284, #360558, #16997, #2878461, #661572, #661572, #1151779, #516321, #516321, #3256311, #3256311, #1458036, #1458036, #1151784, #1151784, #476431, #687364, #13659584"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8080"
+    target: "나중에 보자!"
+    reading: "najunge boja!"
+    ipa: "natɕuŋe potɕa"
+    phonetic: "[nɐdʑuŋe̞ podʑɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "나중에", ref: "ko-5077" }
+      - { word: "보자", base: "보다", reading: "boda" }
+  - id: "ko-8081"
+    target: "화요일에 만나요."
+    reading: "hwayoire mannayo."
+    ipa: "hwajoiɾe mannajo"
+    phonetic: "[ɸʷɐjoiɾe̞ mɐnnɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "화요일에", ref: "ko-5048" }
+      - { word: "만나요", base: "만나다", reading: "mannada" }
+  - id: "ko-8082"
+    target: "다음 분 오세요."
+    reading: "daeum bun oseyo."
+    ipa: "taɯm pun osejo"
+    phonetic: "[tɐɯm pun ose̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "다음", ref: "ko-5055" }
+      - { word: "분", ref: "ko-1309" }
+      - { word: "오세요", base: "오다", reading: "oda" }
+  - id: "ko-8083"
+    target: "일요일은 일주일의 마지막 날이다."
+    reading: "iryoireun iljuirui majimak narida."
+    ipa: "iɾjoiɾɯn iltɕuiɾi matɕimak naɾita"
+    phonetic: "[iɾjoiɾɯn ildʑuiɾi mɐdʑimɐk̚ nɐɾidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "일요일은", ref: "ko-5053" }
+      - { word: "일주일의", ref: "ko-1953" }
+      - { word: "마지막", ref: "ko-5078" }
+      - { word: "날이다", ref: "ko-5074" }
+  - id: "ko-8084"
+    target: "다음은 없어."
+    reading: "daeumeun eopseo."
+    ipa: "taɯmɯn ʌps͈ʌ"
+    phonetic: "[tɐɯmɯn ʌ̹p̚s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "다음은", ref: "ko-5055" }
+      - { word: "없어", base: "없다", reading: "eopda" }
+  - id: "ko-8085"
+    target: "나중에 봐요."
+    reading: "najunge bwayo."
+    ipa: "natɕuŋe pwajo"
+    phonetic: "[nɐdʑuŋe̞ pwɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "나중에", ref: "ko-5077" }
+      - { word: "봐요", base: "보다", reading: "boda" }
+  - id: "ko-8086"
+    target: "생일이 언제예요?"
+    reading: "saengiri eonjeyeyo?"
+    ipa: "seŋiɾi ʌntɕejejo"
+    phonetic: "[sʰe̞ŋiɾi ʌ̹ndʑe̞je̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "생일이", ref: "ko-5059" }
+      - { word: "언제예요", ref: "ko-0064" }
+  - id: "ko-8087"
+    target: "오늘은 목요일입니다."
+    reading: "oneureun mogyoirimnida."
+    ipa: "onɯɾɯn mokjoiɾimnita"
+    phonetic: "[onɯɾɯn moɡjoiɾimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "목요일입니다", ref: "ko-5050" }
+  - id: "ko-8088"
+    target: "오늘은 일요일이다."
+    reading: "oneureun iryoirida."
+    ipa: "onɯɾɯn iɾjoiɾita"
+    phonetic: "[onɯɾɯn iɾjoiɾidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "일요일이다", ref: "ko-5053" }
+  - id: "ko-8089"
+    target: "오늘은 일요일입니다."
+    reading: "oneureun iryoirimnida."
+    ipa: "onɯɾɯn iɾjoiɾimnita"
+    phonetic: "[onɯɾɯn iɾjoiɾimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "일요일입니다", ref: "ko-5053" }
+  - id: "ko-8090"
+    target: "날이 따뜻하다."
+    reading: "nari ttatteutada."
+    ipa: "naɾi t͈at͈ɯtʰata"
+    phonetic: "[nɐɾi t͈ɐt͈ɯtʰɐdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "날이", ref: "ko-5074" }
+      - { word: "따뜻하다", ref: "ko-1869" }
+  - id: "ko-8091"
+    target: "나중에 다시 돌아오겠습니다."
+    reading: "najunge dasi doraogetseumnida."
+    ipa: "natɕuŋe tasi toɾaokets͈ɯmnita"
+    phonetic: "[nɐdʑuŋe̞ tɐɕi toɾɐoɡe̞s͈ːɯmnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "나중에", ref: "ko-5077" }
+      - { word: "다시", ref: "ko-1715" }
+      - { word: "돌아오겠습니다", base: "돌아오다", reading: "doraoda" }
+  - id: "ko-8092"
+    target: "이번 주말에 계획 있어?"
+    reading: "ibeon jumare gyehoek isseo?"
+    ipa: "ipʌn tɕumaɾe kjehwek is͈ʌ"
+    phonetic: "[ibʌ̹n tɕumɐɾe̞ kje̞βʷe̞k̚ is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이번", ref: "ko-5054" }
+      - { word: "주말에", ref: "ko-5045" }
+      - { word: "계획", ref: "ko-5034" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8093"
+    target: "좋은 주말 보내세요!"
+    reading: "joeun jumal bonaeseyo!"
+    ipa: "tɕoɯn tɕumal ponesejo"
+    phonetic: "[tɕoɯn tɕumɐl pone̞se̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "좋은", base: "좋다", reading: "jota" }
+      - { word: "주말", ref: "ko-5045" }
+      - { word: "보내세요", base: "보내다", reading: "bonaeda" }
+  - id: "ko-8094"
+    target: "주말 잘 보내세요!"
+    reading: "jumal jal bonaeseyo!"
+    ipa: "tɕumal tɕal ponesejo"
+    phonetic: "[tɕumɐl tɕɐl pone̞se̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "주말", ref: "ko-5045" }
+      - { word: "잘", ref: "ko-1722" }
+      - { word: "보내세요", base: "보내다", reading: "bonaeda" }
+  - id: "ko-8095"
+    target: "좋은 주말 보내십시오!"
+    reading: "joeun jumal bonaesipsio!"
+    ipa: "tɕoɯn tɕumal ponesips͈io"
+    phonetic: "[tɕoɯn tɕumɐl pone̞ɕip̚ɕ͈io]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "좋은", base: "좋다", reading: "jota" }
+      - { word: "주말", ref: "ko-5045" }
+      - { word: "보내십시오", base: "보내다", reading: "bonaeda" }
+  - id: "ko-8096"
+    target: "일요일에 문을 엽니까?"
+    reading: "iryoire muneul yeomnikka?"
+    ipa: "iɾjoiɾe munɯl jʌmnik͈a"
+    phonetic: "[iɾjoiɾe̞ munɯl jʌ̹mnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "일요일에", ref: "ko-5053" }
+      - { word: "문을", ref: "ko-2985" }
+      - { word: "엽니까", base: "열다", reading: "yeolda" }
+  - id: "ko-8097"
+    target: "나중에 봐요!"
+    reading: "najunge bwayo!"
+    ipa: "natɕuŋe pwajo"
+    phonetic: "[nɐdʑuŋe̞ pwɐjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "나중에", ref: "ko-5077" }
+      - { word: "봐요", base: "보다", reading: "boda" }
+  - id: "ko-8098"
+    target: "생일은 언제예요?"
+    reading: "saengireun eonjeyeyo?"
+    ipa: "seŋiɾɯn ʌntɕejejo"
+    phonetic: "[sʰe̞ŋiɾɯn ʌ̹ndʑe̞je̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "생일은", ref: "ko-5059" }
+      - { word: "언제예요", ref: "ko-0064" }
+  - id: "ko-8099"
+    target: "무슨 요일이에요?"
+    reading: "museun yoirieyo?"
+    ipa: "musɯn joiɾiejo"
+    phonetic: "[musɯn joiɾie̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "무슨", ref: "ko-0071" }
+      - { word: "요일이에요", ref: "ko-5044" }
+  - id: "ko-8100"
+    target: "오늘은 토요일입니다."
+    reading: "oneureun toyoirimnida."
+    ipa: "onɯɾɯn tʰojoiɾimnita"
+    phonetic: "[onɯɾɯn tʰojoiɾimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "토요일입니다", ref: "ko-5052" }
+  - id: "ko-8101"
+    target: "오늘은 토요일이다."
+    reading: "oneureun toyoirida."
+    ipa: "onɯɾɯn tʰojoiɾita"
+    phonetic: "[onɯɾɯn tʰojoiɾidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "토요일이다", ref: "ko-5052" }
+  - id: "ko-8102"
+    target: "오늘은 목요일이다."
+    reading: "oneureun mogyoirida."
+    ipa: "onɯɾɯn mokjoiɾita"
+    phonetic: "[onɯɾɯn moɡjoiɾidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "목요일이다", ref: "ko-5050" }
+  - id: "ko-8103"
+    target: "오늘은 월요일입니다."
+    reading: "oneureun woryoirimnida."
+    ipa: "onɯɾɯn wʌɾjoiɾimnita"
+    phonetic: "[onɯɾɯn wʌ̹ɾjoiɾimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "월요일입니다", ref: "ko-5047" }
+  - id: "ko-8104"
+    target: "오늘은 월요일이다."
+    reading: "oneureun woryoirida."
+    ipa: "onɯɾɯn wʌɾjoiɾita"
+    phonetic: "[onɯɾɯn wʌ̹ɾjoiɾidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "월요일이다", ref: "ko-5047" }
+  - id: "ko-8105"
+    target: "오늘은 화요일입니다."
+    reading: "oneureun hwayoirimnida."
+    ipa: "onɯɾɯn hwajoiɾimnita"
+    phonetic: "[onɯɾɯn ɸʷɐjoiɾimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "화요일입니다", ref: "ko-5048" }
+  - id: "ko-8106"
+    target: "오늘은 화요일이다."
+    reading: "oneureun hwayoirida."
+    ipa: "onɯɾɯn hwajoiɾita"
+    phonetic: "[onɯɾɯn ɸʷɐjoiɾidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "화요일이다", ref: "ko-5048" }
+  - id: "ko-8107"
+    target: "오늘은 수요일이다."
+    reading: "oneureun suyoirida."
+    ipa: "onɯɾɯn sujoiɾita"
+    phonetic: "[onɯɾɯn sʰujoiɾidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "수요일이다", ref: "ko-5049" }
+  - id: "ko-8108"
+    target: "오늘은 수요일입니다."
+    reading: "oneureun suyoirimnida."
+    ipa: "onɯɾɯn sujoiɾimnita"
+    phonetic: "[onɯɾɯn sʰujoiɾimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "수요일입니다", ref: "ko-5049" }
+  - id: "ko-8109"
+    target: "오늘은 금요일이다."
+    reading: "oneureun geumyoirida."
+    ipa: "onɯɾɯn kɯmjoiɾita"
+    phonetic: "[onɯɾɯn kɯmjoiɾidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "금요일이다", ref: "ko-5051" }
+  - id: "ko-8110"
+    target: "오늘은 금요일입니다."
+    reading: "oneureun geumyoirimnida."
+    ipa: "onɯɾɯn kɯmjoiɾimnita"
+    phonetic: "[onɯɾɯn kɯmjoiɾimnidɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘은", ref: "ko-1940" }
+      - { word: "금요일입니다", ref: "ko-5051" }
+  - id: "ko-8111"
+    target: "오늘 무슨 요일이에요?"
+    reading: "oneul museun yoirieyo?"
+    ipa: "onɯl musɯn joiɾiejo"
+    phonetic: "[onɯl musɯn joiɾie̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘", ref: "ko-1940" }
+      - { word: "무슨", ref: "ko-0071" }
+      - { word: "요일이에요", ref: "ko-5044" }
+  - id: "ko-8112"
+    target: "오늘 며칠이에요?"
+    reading: "oneul myeochirieyo?"
+    ipa: "onɯl mjʌtɕʰiɾiejo"
+    phonetic: "[onɯl mjʌ̹tɕʰiɾie̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "오늘", ref: "ko-1940" }
+      - { word: "며칠이에요", ref: "ko-5080" }
+  - id: "ko-8113"
+    target: "월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일."
+    reading: "woryoil, hwayoil, suyoil, mogyoil, geumyoil, toyoil, iryoil."
+    ipa: "wʌɾjoil hwajoil sujoil mokjoil kɯmjoil tʰojoil iɾjoil"
+    phonetic: "[wʌ̹ɾjoil ɸʷɐjoil sʰujoil moɡjoil kɯmjoil tʰojoil iɾjoil]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "월요일", ref: "ko-5047" }
+      - { word: "화요일", ref: "ko-5048" }
+      - { word: "수요일", ref: "ko-5049" }
+      - { word: "목요일", ref: "ko-5050" }
+      - { word: "금요일", ref: "ko-5051" }
+      - { word: "토요일", ref: "ko-5052" }
+      - { word: "일요일", ref: "ko-5053" }

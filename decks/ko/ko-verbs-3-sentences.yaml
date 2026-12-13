@@ -1,0 +1,349 @@
+schema: 1
+id: "ko-verbs-3-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #942427, #961714, #1022637, #1225874, #1531868, #1797737, #1797738, #1797739, #3520492, #3709070, #5526662, #5951773, #6305060, #7342928, #8363324, #8363374, #8363460, #8363487, #8368221, #8368388, #8368391, #8368392, #8437618, #8437643, #8437658, #8533687, #8692889, #10788987, #11104631, #11105392, #11105456, #11105848; English sentence ids #1037336, #961715, #436863, #330407, #2077, #1622, #1797707, #1797708, #2280312, #3709071, #3636338, #1582119, #436861, #290948, #954991, #1937071, #2111506, #2111799, #1512159, #2111940, #2111942, #2111942, #261585, #257622, #319756, #8530700, #8861359, #6118515, #3869718, #2387481, #2387497, #2011332"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8291"
+    target: "봉투 필요하세요?"
+    reading: "bongtu piryohaseyo?"
+    ipa: "poŋtʰu pʰiɾjohasejo"
+    phonetic: "[poŋtʰu pʰiɾjoɦɐse̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "봉투", ref: "ko-5275" }
+      - { word: "필요하세요", base: "필요하다", reading: "piryohada" }
+  - id: "ko-8292"
+    target: "차로 몇 시간이나 걸려요?"
+    reading: "charo myeot siganina geollyeoyo?"
+    ipa: "tɕʰaɾo mjʌt sikanina kʌlljʌjo"
+    phonetic: "[tɕʰɐɾo mjʌ̹t̚ ɕʰiɡɐninɐ kʌ̹ʎːʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "차로", ref: "ko-0043" }
+      - { word: "몇", ref: "ko-0072" }
+      - { word: "시간이나", ref: "ko-1951" }
+      - { word: "걸려요", base: "걸리다", reading: "geollida" }
+  - id: "ko-8293"
+    target: "더 시간이 필요해요."
+    reading: "deo sigani piryohaeyo."
+    ipa: "tʌ sikani pʰiɾjohejo"
+    phonetic: "[tʌ̹ ɕʰiɡɐni pʰiɾjoɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "더", ref: "ko-1723" }
+      - { word: "시간이", ref: "ko-1951" }
+      - { word: "필요해요", base: "필요하다", reading: "piryohada" }
+  - id: "ko-8295"
+    target: "그 전화가 필요해."
+    reading: "geu jeonhwaga piryohae."
+    ipa: "kɯ tɕʌnhwaka pʰiɾjohe"
+    phonetic: "[kɯ tɕʌ̹nβʷɐɡɐ pʰiɾjoɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "전화가", ref: "ko-3073" }
+      - { word: "필요해", base: "필요하다", reading: "piryohada" }
+  - id: "ko-8296"
+    target: "\"감사합니다.\" \"천만에요.\""
+    reading: "\"gamsahamnida.\" \"cheonmaneyo.\""
+    ipa: "kamsahamnita tɕʰʌnmanejo"
+    phonetic: "[kɐmsɐɦɐmnidɐ tɕʰʌ̹nmɐne̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "감사합니다", base: "감사하다", reading: "gamsahada" }
+      - { word: "천만에요", ref: "ko-0006" }
+  - id: "ko-8297"
+    target: "무엇을 원하세요?"
+    reading: "mueoseul wonhaseyo?"
+    ipa: "muʌsɯl wʌnhasejo"
+    phonetic: "[muʌ̹sɯl wʌ̹nɦɐse̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "무엇을", ref: "ko-0062" }
+      - { word: "원하세요", base: "원하다", reading: "wonhada" }
+  - id: "ko-8298"
+    target: "그 여자는 무엇을 원해요?"
+    reading: "geu yeojaneun mueoseul wonhaeyo?"
+    ipa: "kɯ jʌtɕanɯn muʌsɯl wʌnhejo"
+    phonetic: "[kɯ jʌ̹dʑɐnɯn muʌ̹sɯl wʌ̹nɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "여자는", ref: "ko-0095" }
+      - { word: "무엇을", ref: "ko-0062" }
+      - { word: "원해요", base: "원하다", reading: "wonhada" }
+  - id: "ko-8299"
+    target: "그 고양이는 무엇을 원해요?"
+    reading: "geu goyangineun mueoseul wonhaeyo?"
+    ipa: "kɯ kojaŋinɯn muʌsɯl wʌnhejo"
+    phonetic: "[kɯ kojɐŋinɯn muʌ̹sɯl wʌ̹nɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그", ref: "ko-0024" }
+      - { word: "고양이는", ref: "ko-5151" }
+      - { word: "무엇을", ref: "ko-0062" }
+      - { word: "원해요", base: "원하다", reading: "wonhada" }
+  - id: "ko-8300"
+    target: "의사가 필요해."
+    reading: "uisaga piryohae."
+    ipa: "ɰisaka pʰiɾjohe"
+    phonetic: "[ɰisɐɡɐ pʰiɾjoɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "의사가", ref: "ko-0097" }
+      - { word: "필요해", base: "필요하다", reading: "piryohada" }
+  - id: "ko-8301"
+    target: "못 믿어."
+    reading: "mot mideo."
+    ipa: "mot mitʌ"
+    phonetic: "[mot̚ midʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "못", ref: "ko-5251" }
+      - { word: "믿어", base: "믿다", reading: "mitda" }
+  - id: "ko-8303"
+    target: "전화 필요하니?"
+    reading: "jeonhwa piryohani?"
+    ipa: "tɕʌnhwa pʰiɾjohani"
+    phonetic: "[tɕʌ̹nβʷɐ pʰiɾjoɦɐni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "전화", ref: "ko-3073" }
+      - { word: "필요하니", base: "필요하다", reading: "piryohada" }
+  - id: "ko-8304"
+    target: "무엇을 원하십니까?"
+    reading: "mueoseul wonhasimnikka?"
+    ipa: "muʌsɯl wʌnhasimnik͈a"
+    phonetic: "[muʌ̹sɯl wʌ̹nɦɐɕimnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "무엇을", ref: "ko-0062" }
+      - { word: "원하십니까", base: "원하다", reading: "wonhada" }
+  - id: "ko-8305"
+    target: "돈이 필요해요."
+    reading: "doni piryohaeyo."
+    ipa: "toni pʰiɾjohejo"
+    phonetic: "[toni pʰiɾjoɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "돈이", ref: "ko-2431" }
+      - { word: "필요해요", base: "필요하다", reading: "piryohada" }
+  - id: "ko-8306"
+    target: "그는 사전을 사용했다."
+    reading: "geuneun sajeoneul sayonghaetda."
+    ipa: "kɯnɯn satɕʌnɯl sajoŋhett͈a"
+    phonetic: "[kɯnɯn sʰɐdʑʌ̹nɯl sʰɐjoŋɦe̞t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "사전을", ref: "ko-5390" }
+      - { word: "사용했다", base: "사용하다", reading: "sayonghada" }
+  - id: "ko-8307"
+    target: "날 믿어."
+    reading: "nal mideo."
+    ipa: "nal mitʌ"
+    phonetic: "[nɐl midʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "날", ref: "ko-5074" }
+      - { word: "믿어", base: "믿다", reading: "mitda" }
+  - id: "ko-8308"
+    target: "노래 부탁해."
+    reading: "norae butakae."
+    ipa: "noɾe putʰakʰe"
+    phonetic: "[noɾe̞ putʰɐkʰe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "노래", ref: "ko-5408" }
+      - { word: "부탁해", base: "부탁하다", reading: "butakada" }
+  - id: "ko-8309"
+    target: "그만 사과해."
+    reading: "geuman sagwahae."
+    ipa: "kɯman sakwahe"
+    phonetic: "[kɯmɐn sʰɐɡwɐɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그만", ref: "ko-0024" }
+      - { word: "사과해", base: "사과하다", reading: "sagwahada" }
+  - id: "ko-8310"
+    target: "기억하고 있어."
+    reading: "gieokago isseo."
+    ipa: "kiʌkʰako is͈ʌ"
+    phonetic: "[kiʌ̹kʰɐɡo is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "기억하고", base: "기억하다", reading: "gieokada" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8311"
+    target: "날 잊어."
+    reading: "nal ijeo."
+    ipa: "nal itɕʌ"
+    phonetic: "[nɐl idʑʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "날", ref: "ko-5074" }
+      - { word: "잊어", base: "잊다", reading: "itda" }
+  - id: "ko-8312"
+    target: "다시 확인해."
+    reading: "dasi hwaginhae."
+    ipa: "tasi hwakinhe"
+    phonetic: "[tɐɕi ɸʷɐɡinɦe̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "다시", ref: "ko-1715" }
+      - { word: "확인해", base: "확인하다", reading: "hwaginhada" }
+  - id: "ko-8313"
+    target: "와인 가져와."
+    reading: "wain gajyeowa."
+    ipa: "wain katɕjʌwa"
+    phonetic: "[wɐin kɐdʑʌ̹wɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "와인", ref: "ko-2362" }
+      - { word: "가져와", base: "가져오다", reading: "gajyeooda" }
+  - id: "ko-8314"
+    target: "와인을 가져와."
+    reading: "waineul gajyeowa."
+    ipa: "wainɯl katɕjʌwa"
+    phonetic: "[wɐinɯl kɐdʑʌ̹wɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "와인을", ref: "ko-2362" }
+      - { word: "가져와", base: "가져오다", reading: "gajyeooda" }
+  - id: "ko-8315"
+    target: "감기 걸렸어."
+    reading: "gamgi geollyeosseo."
+    ipa: "kamki kʌlljʌs͈ʌ"
+    phonetic: "[kɐmɡi kʌ̹ʎːʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "감기", ref: "ko-5537" }
+      - { word: "걸렸어", base: "걸리다", reading: "geollida" }
+  - id: "ko-8316"
+    target: "감기에 걸렸어."
+    reading: "gamgie geollyeosseo."
+    ipa: "kamkie kʌlljʌs͈ʌ"
+    phonetic: "[kɐmɡie̞ kʌ̹ʎːʌ̹s͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "감기에", ref: "ko-5537" }
+      - { word: "걸렸어", base: "걸리다", reading: "geollida" }
+  - id: "ko-8317"
+    target: "감기에 걸려서 열이 나."
+    reading: "gamgie geollyeoseo yeori na."
+    ipa: "kamkie kʌlljʌsʌ jʌɾi na"
+    phonetic: "[kɐmɡie̞ kʌ̹ʎːʌ̹sʌ̹ jʌ̹ɾi nɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "감기에", ref: "ko-5537" }
+      - { word: "걸려서", base: "걸리다", reading: "geollida" }
+      - { word: "열이", ref: "ko-1469" }
+      - { word: "나", ref: "ko-0131" }
+  - id: "ko-8318"
+    target: "이 근처에서 얼마나 자주 늑대가 보여?"
+    reading: "i geuncheoeseo eolmana jaju neukdaega boyeo?"
+    ipa: "i kɯntɕʰʌesʌ ʌlmana tɕatɕu nɯkt͈eka pojʌ"
+    phonetic: "[i kɯntɕʰʌ̹e̞sʌ̹ ʌ̹lmɐnɐ tɕɐdʑu nɯk̚t͈e̞ɡɐ pojʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이", ref: "ko-2839" }
+      - { word: "근처에서", ref: "ko-2027" }
+      - { word: "얼마나", ref: "ko-0074" }
+      - { word: "자주", ref: "ko-1709" }
+      - { word: "늑대가", ref: "ko-5164" }
+      - { word: "보여", base: "보이다", reading: "boida" }
+  - id: "ko-8319"
+    target: "감기에 걸렸어요?"
+    reading: "gamgie geollyeosseoyo?"
+    ipa: "kamkie kʌlljʌs͈ʌjo"
+    phonetic: "[kɐmɡie̞ kʌ̹ʎːʌ̹s͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "감기에", ref: "ko-5537" }
+      - { word: "걸렸어요", base: "걸리다", reading: "geollida" }
+  - id: "ko-8320"
+    target: "어려워 보인다."
+    reading: "eoryeowo boinda."
+    ipa: "ʌɾjʌwʌ pointa"
+    phonetic: "[ʌ̹ɾjʌ̹wʌ̹ poindɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "어려워", base: "어렵다", reading: "eoryeopda" }
+      - { word: "보인다", base: "보이다", reading: "boida" }
+  - id: "ko-8321"
+    target: "사 두면 좋을 지도 모른다."
+    reading: "sa dumyeon joeul jido moreunda."
+    ipa: "sa tumjʌn tɕoɯl tɕito moɾɯnta"
+    phonetic: "[sʰɐ tumjʌ̹n tɕoɯl tɕido moɾɯndɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "사", ref: "ko-0136" }
+      - { word: "두면", base: "두다", reading: "duda" }
+      - { word: "좋을", base: "좋다", reading: "jota" }
+      - { word: "지도", ref: "ko-2761" }
+      - { word: "모른다", base: "모르다", reading: "moreuda" }
+  - id: "ko-8327"
+    target: "하나가 더 필요하다."
+    reading: "hanaga deo piryohada."
+    ipa: "hanaka tʌ pʰiɾjohata"
+    phonetic: "[hɐnɐɡɐ tʌ̹ pʰiɾjoɦɐdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "하나가", ref: "ko-1460" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "필요하다", ref: "ko-5656" }
+  - id: "ko-8329"
+    target: "버터가 더 필요하다."
+    reading: "beoteoga deo piryohada."
+    ipa: "pʌtʰʌka tʌ pʰiɾjohata"
+    phonetic: "[pʌ̹tʰʌ̹ɡɐ tʌ̹ pʰiɾjoɦɐdɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "버터가", ref: "ko-5346" }
+      - { word: "더", ref: "ko-1723" }
+      - { word: "필요하다", ref: "ko-5656" }
+  - id: "ko-8330"
+    target: "이것을 원하십니까?"
+    reading: "igeoseul wonhasimnikka?"
+    ipa: "ikʌsɯl wʌnhasimnik͈a"
+    phonetic: "[iɡʌ̹sɯl wʌ̹nɦɐɕimnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "이것을", ref: "ko-1302" }
+      - { word: "원하십니까", base: "원하다", reading: "wonhada" }

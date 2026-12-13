@@ -1,0 +1,73 @@
+schema: 1
+id: "ko-journey-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #948486, #8398460, #8398461, #13152222, #13168100, #13248342; English sentence ids #923829, #35279, #35279, #3605440, #66331, #294092"
+tags: ["unreviewed"]
+cards:
+  - id: "ko-8343"
+    target: "다음 관광 여행이 언제예요?"
+    reading: "daeum gwangwang yeohaengi eonjeyeyo?"
+    ipa: "taɯm kwankwaŋ jʌheŋi ʌntɕejejo"
+    phonetic: "[tɐɯm kwɐnɡwɐŋ jʌ̹ɦe̞ŋi ʌ̹ndʑe̞je̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "다음", ref: "ko-5055" }
+      - { word: "관광", ref: "ko-5741" }
+      - { word: "여행이", ref: "ko-5409" }
+      - { word: "언제예요", ref: "ko-0064" }
+  - id: "ko-8345"
+    target: "여권 있어?"
+    reading: "yeogwon isseo?"
+    ipa: "jʌkwʌn is͈ʌ"
+    phonetic: "[jʌ̹ɡwʌ̹n is͈ʌ̹]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여권", ref: "ko-5745" }
+      - { word: "있어", base: "있다", reading: "itda" }
+  - id: "ko-8346"
+    target: "여권 있습니까?"
+    reading: "yeogwon itseumnikka?"
+    ipa: "jʌkwʌn its͈ɯmnik͈a"
+    phonetic: "[jʌ̹ɡwʌ̹n is͈ːɯmnik͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "여권", ref: "ko-5745" }
+      - { word: "있습니까", base: "있다", reading: "itda" }
+  - id: "ko-8348"
+    target: "몇 시에 출발해요?"
+    reading: "myeot sie chulbalhaeyo?"
+    ipa: "mjʌt sie tɕʰulpalhejo"
+    phonetic: "[mjʌ̹t̚ ɕʰie̞ tɕʰulbɐɾɦe̞jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "몇", ref: "ko-0072" }
+      - { word: "시에", ref: "ko-1963" }
+      - { word: "출발해요", base: "출발하다", reading: "chulbalhada" }
+  - id: "ko-8349"
+    target: "언제 도착했어요?"
+    reading: "eonje dochakaesseoyo?"
+    ipa: "ʌntɕe totɕʰakʰes͈ʌjo"
+    phonetic: "[ʌ̹ndʑe̞ totɕʰɐkʰe̞s͈ʌ̹jo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "언제", ref: "ko-0064" }
+      - { word: "도착했어요", base: "도착하다", reading: "dochakada" }
+  - id: "ko-8350"
+    target: "그는 역에 도착했다."
+    reading: "geuneun yeoge dochakaetda."
+    ipa: "kɯnɯn jʌke totɕʰakʰett͈a"
+    phonetic: "[kɯnɯn jʌ̹ɡe̞ totɕʰɐkʰe̞t̚t͈ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "그는", ref: "ko-0024" }
+      - { word: "역에", ref: "ko-2671" }
+      - { word: "도착했다", base: "도착하다", reading: "dochakada" }
