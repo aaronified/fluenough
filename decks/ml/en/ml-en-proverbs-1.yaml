@@ -1,0 +1,115 @@
+# Layer for ml-proverbs-1: each saying's English gloss from its Wiktionary entry, the entry's literal line, and Wiktionary glosses of its words.
+schema: 1
+id: "ml-en-proverbs-1"
+kind: "layer"
+core: "ml-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+description: "13 Malayalam sayings from English Wiktionary's proverb entries, each with the entry's English meaning and its literal rendering. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ml-6000":
+    native: "Procrastination should be avoided."
+    notes:
+      "literal": "Literally, \"tomorrow tomorrow longer longer\"."
+    bases:
+      "നാളെ": { meaning: "tomorrow" }
+      "നീളെ": { meaning: "along; very long" }
+  "ml-6001":
+    native: "Familiarity breeds contempt."
+    notes:
+      "literal": "Literally, \"garden's jasmine is odourless\"."
+    bases:
+      "മുറ്റത്തെ": { meaning: "courtyard; unroofed free area outside house" }
+      "മുല്ലയ്ക്ക്": { meaning: "jasmine" }
+      "മണമില്ല": { meaning: "smell" }
+  "ml-6002":
+    native: "Barking dogs seldom bite."
+    notes:
+      "literal": "Literally, \"barking dog does not bite\"."
+    bases:
+      "കുരയ്ക്കുന്ന": { meaning: "to bark" }
+      "പട്ടി": { meaning: "dog" }
+      "കടിക്കില്ല": { meaning: "to bite" }
+  "ml-6003":
+    native: "All that glitters is not gold."
+    notes:
+      "literal": "Literally, \"all that glitters is not gold\"."
+    bases:
+      "മിന്നുന്നതെല്ലാം": { meaning: "to glisten; to shine" }
+      "പൊന്നല്ല": { meaning: "gold" }
+  "ml-6004":
+    native: "Patient work can conquer any problem."
+    notes:
+      "literal": "Literally, \"if you eat slowly, you can even eat a palm tree\"."
+    bases:
+      "പയ്യെത്തിന്നാൽ": { meaning: "slowly" }
+      "പനയും": { meaning: "palm tree" }
+      "തിന്നാം": { meaning: "to eat" }
+  "ml-6005":
+    native: "The one who has a good friend doesn't need any mirror."
+    notes:
+      "literal": "Literally, \"if your friend is good, you don't need a mirror\"."
+    bases:
+      "ചങ്ങാതി": { meaning: "friend" }
+      "നന്നായാൽ": { meaning: "goodness" }
+      "കണ്ണാടി": { meaning: "mirror" }
+      "വേണ്ട": { meaning: "don't want" }
+  "ml-6006":
+    native: "In the land of the blind, the one-eyed man is king."
+    notes:
+      "literal": "Literally, \"in the land of the noseless, the broken-nosed man is king\""
+    bases:
+      "മൂക്കില്ലാ": { meaning: "nose" }
+      "രാജ്യത്ത്": { meaning: "kingdom; country" }
+      "രാജാവ്": { meaning: "king" }
+  "ml-6007":
+    native: "Old habits die hard."
+    notes:
+      "literal": "Literally, \"childhood's habits stay until death\"."
+    bases:
+      "ചൊട്ടയിലെ": { meaning: "childhood" }
+      "ശീലം": { meaning: "habit" }
+      "ചുടലവരെ": { meaning: "cremation fire; cremation" }
+  "ml-6008":
+    native: "Don't jump the gun."
+    notes:
+      "literal": "Literally, \"don't get on a gun and fire\"."
+    bases:
+      "തോക്കിൽ": { meaning: "gun; firearm" }
+      "കയറി": { meaning: "to climb; to enter" }
+      "വെടി": { meaning: "shot; shooting" }
+      "വയ്ക്കരുത്": { meaning: "to put; to cook" }
+  "ml-6009":
+    native: "The quiet ones may turn out to be the troublemaker."
+    notes:
+      "literal": "Literally, \"the mute cat will break the clay pot\"."
+    bases:
+      "മിണ്ടാപ്പൂച്ച": { meaning: "cat" }
+      "കലമുടയ്ക്കും": { meaning: "pot; vessel" }
+  "ml-6010":
+    native: "Everyone gives preferences to themselves."
+    notes:
+      "literal": "Literally, \"for a crow it's child is golden\"."
+    bases:
+      "കാക്കയ്ക്ക്": { meaning: "crow" }
+      "തൻ": { meaning: "ones own; self" }
+      "കുഞ്ഞ്": { meaning: "child" }
+      "പൊൻ": { meaning: "gold" }
+  "ml-6011":
+    native: "The ignorant will only learn through suffering."
+    bases:
+      "അറിയാത്ത": { meaning: "to know" }
+      "പിള്ള": { meaning: "child" }
+      "കൊള്ളുമ്പോൾ": { meaning: "to get hit by something" }
+  "ml-6012":
+    native: "Desperation can make a person do surprising things."
+    notes:
+      "literal": "Literally, \"in times of desperation, a tiger will eat even the grass\"."
+    bases:
+      "ഗതി": { meaning: "situation, condition; travel, movement" }
+      "കെട്ടാൽ": { meaning: "to burn out, get extinguished, stop" }
+      "പുലി": { meaning: "leopard; tiger" }
+      "പുല്ലും": { meaning: "grass" }
+      "തിന്നും": { meaning: "to eat" }
