@@ -60,6 +60,15 @@ Owner orders: German to B1 on the app's own measure (second list to B1, 2026-12-
 | #2089 | 47 A2/B1 word units (41 to 110), 1,996 cards (ids de-5000 to de-6995), `varieties` theme |
 | #2092 | 46 culture cards (Faust, Heine, Nietzsche, Grimm) and 100 proverbs (ids de-9000 to de-9171) |
 
+### Round 2 (2026-12-13, owner: "do one more round")
+
+| PR (decks-live) | What |
+|---|---|
+| #2095 | culture round 2: 104 cards in `de-culture-6` to `-15` (Faust, Heine, Nietzsche, Kant by Meiklejohn 1855, Grimm by Hunt 1884), 50 proverbs; re-adds 25 of the 26 passages removed in round 1; de-9032 gloss fixed |
+| #2097 | the planned `words:` of 17 A2/B1 word units restored to the original plan (#2089 had overwritten them with built counts), and 123 top-up words (ids de-8000 to de-8122) |
+
+Figures now: words 2,119 of 2,120 planned to B1 (only `de-money` is one short: 44 of 45); culture 150 cards (46 + 104; the app bar is 72, so it is full), plus 150 proverbs (not counted in the bar); 23 grammar units, no planned units left. Still open: Sterntaler, Wolf and the Seven Kids and Fischer und seine Frau (Wikisource rate limits, two titles not found); Schiller, Hölderlin, Hesse and Kafka (no public-domain English with a stated translator and year reached); non-text culture (no format with a checked Wikipedia or Wikidata fact); Rapunzel de-9236/9237 and Faust "Drum hab ich mich der Magie ergeben" (no single-sentence cut); 8 proverbs; two stale review-queue rows (de-8088 and de-8091 name the wrong words). The shortfalls above for words and culture are superseded by these figures; grammar and card-quality items stand.
+
 ### Shortfalls (not invented)
 
 - Words: 1,996 of 2,120 planned A2/B1 words (94 percent); 17 of 47 units are under their planned size (journey 33/50, travel 39/55, money 29/45, adjectives-2 31/45, shopping 37/50). Path `words` counts were written as the cards built, so the app measure reads them as complete; the planned figures above are the true gap.
