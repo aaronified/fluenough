@@ -360,7 +360,8 @@ units:
     milestone: "A1"
   # A2: the themes and grammar of the CEFR's A2, each its words, its rules,
   # then its sentences.
-  - planned: { id: "de-daily-life", theme: "daily-life", words: 50 }
+  - decks: ["de-daily-life", "*"]
+    words: 49
     listening_passages:
       - { id: "a-normal-day", text: { "en": "Someone talks through an ordinary day" } }
     reading_passages:
@@ -370,7 +371,8 @@ units:
       - { id: "getting-ready", text: { "en": "Saying what you do to yourself in the morning: wake up, wash, dress" } }
     reading_passages:
       - { id: "morning-checklist", text: { "en": "A checklist for getting ready in the morning" } }
-  - planned: { id: "de-calendar", theme: "calendar", words: 35 }
+  - decks: ["de-calendar", "*"]
+    words: 35
     listening_passages:
       - { id: "making-a-date", text: { "en": "Fixing a day and a time with a friend" } }
     reading_passages:
@@ -380,7 +382,8 @@ units:
       - { id: "what-i-did-yesterday", text: { "en": "Saying what you did yesterday: ich habe gekocht, gearbeitet, gespielt" } }
     reading_passages:
       - { id: "yesterday-diary", text: { "en": "A short diary entry about yesterday" } }
-  - planned: { id: "de-clothes", theme: "clothes", words: 45 }
+  - decks: ["de-clothes", "*"]
+    words: 45
     listening_passages:
       - { id: "choosing-a-shirt", text: { "en": "Choosing a colour and a size in a clothes shop" } }
     reading_passages:
@@ -390,12 +393,14 @@ units:
       - { id: "a-busy-weekend", text: { "en": "Telling where you went and what you saw last weekend" } }
     reading_passages:
       - { id: "trip-postcard", text: { "en": "A postcard about a weekend trip" } }
-  - planned: { id: "de-animals", theme: "animals", words: 35 }
+  - decks: ["de-animals", "*"]
+    words: 35
     listening_passages:
       - { id: "a-farm-visit", text: { "en": "A child names the animals seen on a visit to a farm" } }
     reading_passages:
       - { id: "zoo-board", text: { "en": "A zoo board with each animal and what it eats" } }
-  - planned: { id: "de-weather", theme: "weather", words: 45 }
+  - decks: ["de-weather", "*"]
+    words: 45
     listening_passages:
       - { id: "weather-forecast", text: { "en": "A radio forecast: sun, rain, wind and snow in the Alps" } }
     reading_passages:
@@ -405,12 +410,14 @@ units:
       - { id: "where-does-it-go", text: { "en": "Moving into a flat: where things stand and where to put them" } }
     reading_passages:
       - { id: "moving-instructions", text: { "en": "A note to the movers saying where each thing goes" } }
-  - planned: { id: "de-things", theme: "things", words: 50 }
+  - decks: ["de-things", "*"]
+    words: 45
     listening_passages:
       - { id: "packing-for-a-trip", text: { "en": "Two people pack a bag for a trip" } }
     reading_passages:
       - { id: "lost-property-list", text: { "en": "A lost-property list at a railway station" } }
-  - planned: { id: "de-shopping", theme: "shopping", words: 50 }
+  - decks: ["de-shopping", "*"]
+    words: 37
     listening_passages:
       - { id: "asking-the-price", text: { "en": "Asking about price and size at a shop" } }
     reading_passages:
@@ -420,12 +427,14 @@ units:
       - { id: "give-it-to-me", text: { "en": "Asking someone to pass, give and show things: gib es mir" } }
     reading_passages:
       - { id: "short-requests", text: { "en": "Short written requests that use mich, mir, ihn and ihm" } }
-  - planned: { id: "de-eating-out", theme: "eating-out", words: 40 }
+  - decks: ["de-eating-out", "*"]
+    words: 35
     listening_passages:
       - { id: "booking-a-table", text: { "en": "Booking a table and ordering" } }
     reading_passages:
       - { id: "restaurant-bill", text: { "en": "A restaurant bill and a tip" } }
-  - planned: { id: "de-cooking", theme: "cooking", words: 45 }
+  - decks: ["de-cooking", "*"]
+    words: 41
     listening_passages:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes a dish" } }
     reading_passages:
@@ -435,12 +444,14 @@ units:
       - { id: "class-instructions", text: { "en": "A teacher gives short instructions in class, to one pupil and to all" } }
     reading_passages:
       - { id: "signs-and-rules", text: { "en": "Signs saying what to do and what not to do" } }
-  - planned: { id: "de-school", theme: "school", words: 45 }
+  - decks: ["de-school", "*"]
+    words: 45
     listening_passages:
       - { id: "school-day", text: { "en": "A child describes the school day" } }
     reading_passages:
       - { id: "class-timetable", text: { "en": "A school timetable" } }
-  - planned: { id: "de-hobbies", theme: "hobbies", words: 50 }
+  - decks: ["de-hobbies", "*"]
+    words: 50
     listening_passages:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they do at weekends" } }
     reading_passages:
@@ -450,7 +461,8 @@ units:
       - { id: "which-is-better", text: { "en": "Two friends compare two phones" } }
     reading_passages:
       - { id: "two-cities", text: { "en": "A short text comparing two cities" } }
-  - planned: { id: "de-illness", theme: "illness", words: 40 }
+  - decks: ["de-illness", "*"]
+    words: 40
     listening_passages:
       - { id: "a-cold-and-a-fever", text: { "en": "Telling a friend you have a cold and a fever" } }
     reading_passages:
@@ -460,12 +472,14 @@ units:
       - { id: "why-i-stayed-home", text: { "en": "Saying why you stayed at home: weil, dass and wenn send the verb to the end" } }
     reading_passages:
       - { id: "excuse-note", text: { "en": "A note excusing a child from school, giving the reason" } }
-  - planned: { id: "de-chores", theme: "chores", words: 35 }
+  - decks: ["de-chores", "*"]
+    words: 35
     listening_passages:
       - { id: "cleaning-day", text: { "en": "Flatmates share the cleaning" } }
     reading_passages:
       - { id: "chore-list", text: { "en": "A weekly cleaning rota on the wall of a shared flat" } }
-  - planned: { id: "de-appearance", theme: "appearance", words: 40 }
+  - decks: ["de-appearance", "*"]
+    words: 35
     listening_passages:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
     reading_passages:
@@ -475,17 +489,20 @@ units:
       - { id: "when-i-was-small", text: { "en": "Telling where you were, what you had and what you could do as a child: war, hatte, konnte" } }
     reading_passages:
       - { id: "childhood-note", text: { "en": "A short note remembering a childhood summer" } }
-  - planned: { id: "de-verbs-3", theme: "verbs-3", words: 55 }
+  - decks: ["de-verbs-3", "*"]
+    words: 55
     listening_passages:
       - { id: "a-busy-day", text: { "en": "Someone lists everything they did in a day" } }
     reading_passages:
       - { id: "diary-entry", text: { "en": "A short diary entry" } }
-  - planned: { id: "de-phone", theme: "phone", words: 35 }
+  - decks: ["de-phone", "*"]
+    words: 35
     listening_passages:
       - { id: "phone-call", text: { "en": "A phone call to arrange a meeting" } }
     reading_passages:
       - { id: "text-messages", text: { "en": "A few text messages between friends" } }
-  - planned: { id: "de-journey", theme: "journey", words: 50 }
+  - decks: ["de-journey", "*"]
+    words: 33
     listening_passages:
       - { id: "ticket-counter", text: { "en": "Buying a train ticket at the counter" } }
     reading_passages:
@@ -495,29 +512,34 @@ units:
       - { id: "the-red-jacket", text: { "en": "Choosing between the red jacket and a blue one in a shop" } }
     reading_passages:
       - { id: "holiday-flat-ad", text: { "en": "An advert describing a flat for the holidays" } }
-  - planned: { id: "de-nature", theme: "nature", words: 40 }
+  - decks: ["de-nature", "*"]
+    words: 40
     listening_passages:
       - { id: "walk-in-the-forest", text: { "en": "Two people describe a walk in the forest by a lake" } }
     reading_passages:
       - { id: "park-signs", text: { "en": "Signs in a nature park" } }
-  - planned: { id: "de-adjectives-2", theme: "adjectives-2", words: 45 }
+  - decks: ["de-adjectives-2", "*"]
+    words: 31
     listening_passages:
       - { id: "describing-a-room", text: { "en": "Describing a rented room" } }
     reading_passages:
       - { id: "room-to-let", text: { "en": "A room-to-let advert" } }
-  - planned: { id: "de-workplace", theme: "workplace", words: 40 }
+  - decks: ["de-workplace", "*"]
+    words: 40
     listening_passages:
       - { id: "first-day-at-work", text: { "en": "A new colleague's first day" } }
     reading_passages:
       - { id: "office-notice", text: { "en": "An office notice about a meeting" } }
-  - planned: { id: "de-geography", theme: "geography", words: 35 }
+  - decks: ["de-geography", "*"]
+    words: 35
     listening_passages:
       - { id: "where-german-is-spoken", text: { "en": "Naming the countries, regions and cities where German is spoken" } }
     reading_passages:
       - { id: "german-speaking-map", text: { "en": "A map caption: Germany, Austria, Switzerland and their neighbours" } }
     milestone: "A2"
   # B1: the themes and grammar of the CEFR's B1.
-  - planned: { id: "de-health", theme: "health", words: 55 }
+  - decks: ["de-health", "*"]
+    words: 51
     listening_passages:
       - { id: "doctor-call", text: { "en": "Booking a doctor's appointment by phone" } }
     reading_passages:
@@ -527,7 +549,8 @@ units:
       - { id: "my-brothers-car", text: { "en": "Saying whose things they are, and what happened during and despite the rain" } }
     reading_passages:
       - { id: "house-history", text: { "en": "A plaque on the history of a town's oldest house" } }
-  - planned: { id: "de-feelings", theme: "feelings", words: 55 }
+  - decks: ["de-feelings", "*"]
+    words: 55
     listening_passages:
       - { id: "a-hard-week", text: { "en": "A friend says how the week made them feel" } }
     reading_passages:
@@ -537,12 +560,14 @@ units:
       - { id: "next-year", text: { "en": "Saying what will happen next year" } }
     reading_passages:
       - { id: "horoscope-column", text: { "en": "A short horoscope column" } }
-  - planned: { id: "de-news", theme: "news", words: 55 }
+  - decks: ["de-news", "*"]
+    words: 55
     listening_passages:
       - { id: "radio-news", text: { "en": "A short radio news bulletin" } }
     reading_passages:
       - { id: "headline-list", text: { "en": "A list of newspaper headlines" } }
-  - planned: { id: "de-opinions", theme: "opinions", words: 50 }
+  - decks: ["de-opinions", "*"]
+    words: 50
     listening_passages:
       - { id: "agreeing-and-disagreeing", text: { "en": "Two friends agree and disagree politely over coffee" } }
     reading_passages:
@@ -552,7 +577,8 @@ units:
       - { id: "what-would-you-do", text: { "en": "Saying what you would do and wish: ich würde, ich hätte gern, ich wäre" } }
     reading_passages:
       - { id: "polite-requests", text: { "en": "Polite requests written with könnten and würden" } }
-  - planned: { id: "de-travel", theme: "travel", words: 55 }
+  - decks: ["de-travel", "*"]
+    words: 39
     listening_passages:
       - { id: "hotel-booking", text: { "en": "Booking a hotel room over the phone" } }
     reading_passages:
@@ -562,12 +588,14 @@ units:
       - { id: "the-man-who-came", text: { "en": "Describing people by what they did: the one who came, the one we met" } }
     reading_passages:
       - { id: "shop-reviews", text: { "en": "Short reviews of a shop and its staff" } }
-  - planned: { id: "de-services", theme: "services", words: 45 }
+  - decks: ["de-services", "*"]
+    words: 45
     listening_passages:
       - { id: "at-the-post-office", text: { "en": "Sending a parcel at the post office counter" } }
     reading_passages:
       - { id: "bank-form", text: { "en": "A simple bank form" } }
-  - planned: { id: "de-government", theme: "government", words: 40 }
+  - decks: ["de-government", "*"]
+    words: 40
     listening_passages:
       - { id: "registering-an-address", text: { "en": "Registering a new address at the town office" } }
     reading_passages:
@@ -577,12 +605,14 @@ units:
       - { id: "it-was-done", text: { "en": "Saying what is done or was done, without saying by whom: wird gebaut, wurde repariert" } }
     reading_passages:
       - { id: "notice-board", text: { "en": "A notice board with announcements of works in a building" } }
-  - planned: { id: "de-technology", theme: "technology", words: 50 }
+  - decks: ["de-technology", "*"]
+    words: 50
     listening_passages:
       - { id: "fixing-a-phone", text: { "en": "Asking a shop to fix a phone" } }
     reading_passages:
       - { id: "app-instructions", text: { "en": "Instructions inside a phone app" } }
-  - planned: { id: "de-careers", theme: "careers", words: 50 }
+  - decks: ["de-careers", "*"]
+    words: 50
     listening_passages:
       - { id: "job-interview", text: { "en": "A short job interview" } }
     reading_passages:
@@ -592,12 +622,14 @@ units:
       - { id: "plans-and-purposes", text: { "en": "Saying what you plan to do and why: ich habe vor, um zu lernen" } }
     reading_passages:
       - { id: "course-advert", text: { "en": "An advert for an evening course and what it is for" } }
-  - planned: { id: "de-environment", theme: "environment", words: 50 }
+  - decks: ["de-environment", "*"]
+    words: 50
     listening_passages:
       - { id: "recycling-talk", text: { "en": "Neighbours talk about sorting rubbish and the bottle deposit" } }
     reading_passages:
       - { id: "clean-up-notice", text: { "en": "A notice for a neighbourhood clean-up" } }
-  - planned: { id: "de-cinema", theme: "cinema", words: 50 }
+  - decks: ["de-cinema", "*"]
+    words: 50
     listening_passages:
       - { id: "after-the-film", text: { "en": "Friends talk about a film they saw" } }
     reading_passages:
@@ -607,12 +639,14 @@ units:
       - { id: "a-fairy-tale", text: { "en": "A short fairy tale told in the simple past" } }
     reading_passages:
       - { id: "newspaper-report", text: { "en": "A short newspaper report of an event" } }
-  - planned: { id: "de-arts", theme: "arts", words: 45 }
+  - decks: ["de-arts", "*"]
+    words: 45
     listening_passages:
       - { id: "a-music-class", text: { "en": "A teacher explains a music class" } }
     reading_passages:
       - { id: "exhibition-notice", text: { "en": "A notice for an art exhibition" } }
-  - planned: { id: "de-history", theme: "history", words: 45 }
+  - decks: ["de-history", "*"]
+    words: 45
     listening_passages:
       - { id: "a-castle-visit", text: { "en": "A guide tells the story of an old castle on the Rhine" } }
     reading_passages:
@@ -622,12 +656,14 @@ units:
       - { id: "it-had-already-happened", text: { "en": "Saying what had already happened when something else began" } }
     reading_passages:
       - { id: "police-report", text: { "en": "A short report of what had happened before" } }
-  - planned: { id: "de-festivals", theme: "festivals", words: 40 }
+  - decks: ["de-festivals", "*"]
+    words: 40
     listening_passages:
       - { id: "christmas-market", text: { "en": "Friends plan a visit to a Christmas market and Carnival" } }
     reading_passages:
       - { id: "festival-invitation", text: { "en": "An invitation to a town festival" } }
-  - planned: { id: "de-weddings", theme: "weddings", words: 40 }
+  - decks: ["de-weddings", "*"]
+    words: 40
     listening_passages:
       - { id: "wedding-plans", text: { "en": "Relatives plan a wedding" } }
     reading_passages:
@@ -637,12 +673,14 @@ units:
       - { id: "fresh-bread", text: { "en": "A baker's advert with fresh bread and good coffee; a student and his neighbour" } }
     reading_passages:
       - { id: "small-ads", text: { "en": "Small ads in a newspaper: furnished room, cheap bicycle" } }
-  - planned: { id: "de-sports", theme: "sports", words: 40 }
+  - decks: ["de-sports", "*"]
+    words: 40
     listening_passages:
       - { id: "football-talk", text: { "en": "Friends talk about a football match" } }
     reading_passages:
       - { id: "match-report", text: { "en": "A short match report" } }
-  - planned: { id: "de-relationships", theme: "relationships", words: 45 }
+  - decks: ["de-relationships", "*"]
+    words: 41
     listening_passages:
       - { id: "neighbours-and-friends", text: { "en": "Talking about neighbours and old friends" } }
     reading_passages:
@@ -652,12 +690,14 @@ units:
       - { id: "either-or", text: { "en": "Choosing a holiday: either the sea or the mountains, neither too hot nor too cold" } }
     reading_passages:
       - { id: "holiday-brochure", text: { "en": "A holiday brochure offering both city and countryside" } }
-  - planned: { id: "de-housing", theme: "housing", words: 40 }
+  - decks: ["de-housing", "*"]
+    words: 35
     listening_passages:
       - { id: "renting-a-flat", text: { "en": "Asking a landlord about a flat to rent" } }
     reading_passages:
       - { id: "rental-terms", text: { "en": "The terms of a rental" } }
-  - planned: { id: "de-emergencies", theme: "emergencies", words: 35 }
+  - decks: ["de-emergencies", "*"]
+    words: 35
     listening_passages:
       - { id: "calling-for-help", text: { "en": "Calling for help after an accident" } }
     reading_passages:
@@ -667,12 +707,14 @@ units:
       - { id: "do-you-know-whether", text: { "en": "Asking politely: do you know whether the train is late, where the exit is" } }
     reading_passages:
       - { id: "information-desk-faq", text: { "en": "Questions and answers at an information desk" } }
-  - planned: { id: "de-law", theme: "law", words: 35 }
+  - decks: ["de-law", "*"]
+    words: 35
     listening_passages:
       - { id: "police-complaint", text: { "en": "Making a complaint at a police station" } }
     reading_passages:
       - { id: "rights-leaflet", text: { "en": "A leaflet on a tenant's rights" } }
-  - planned: { id: "de-verbs-4", theme: "verbs-4", words: 60 }
+  - decks: ["de-verbs-4", "*"]
+    words: 52
     listening_passages:
       - { id: "a-long-story", text: { "en": "A story told in a sequence of events" } }
     reading_passages:
@@ -682,12 +724,14 @@ units:
       - { id: "waiting-for", text: { "en": "Saying what you wait for, think of and are interested in: worauf, darauf" } }
     reading_passages:
       - { id: "interview-answers", text: { "en": "Short answers in an interview about what people care about" } }
-  - planned: { id: "de-abstract-words", theme: "abstract-words", words: 55 }
+  - decks: ["de-abstract-words", "*"]
+    words: 55
     listening_passages:
       - { id: "a-discussion", text: { "en": "A short discussion of an idea" } }
     reading_passages:
       - { id: "opinion-column", text: { "en": "A short opinion column" } }
-  - planned: { id: "de-money", theme: "money", words: 45 }
+  - decks: ["de-money", "*"]
+    words: 29
     listening_passages:
       - { id: "at-the-bank", text: { "en": "Opening an account at a bank counter" } }
     reading_passages:
@@ -697,19 +741,22 @@ units:
       - { id: "he-said-that", text: { "en": "A news reader passes on what a minister said" } }
     reading_passages:
       - { id: "reported-item", text: { "en": "A newspaper item reporting what someone said, with sei and habe" } }
-  - planned: { id: "de-literature", theme: "literature", words: 50 }
+  - decks: ["de-literature", "*"]
+    words: 47
     listening_passages:
       - { id: "a-poem-read-aloud", text: { "en": "A teacher reads a short poem and explains it" } }
     reading_passages:
       - { id: "book-blurb", text: { "en": "The back-cover blurb of a novel" } }
-  - planned: { id: "de-verbs-5", theme: "verbs-5", words: 45 }
+  - decks: ["de-verbs-5", "*"]
+    words: 42
     listening_passages:
       - { id: "what-happened-next", text: { "en": "Telling a long story with every step in order" } }
     reading_passages:
       - { id: "newspaper-feature", text: { "en": "A newspaper feature with a short interview" } }
   # Austrian and Swiss standard words and greetings, gathered: Jänner and
   # Januar, Paradeiser and Tomate, Velo and Fahrrad, grüß Gott and grüezi.
-  - planned: { id: "de-varieties", theme: "varieties", words: 40 }
+  - decks: ["de-varieties", "*"]
+    words: 39
     listening_passages:
       - { id: "vienna-and-zurich", text: { "en": "A shopkeeper in Vienna and one in Zurich greet a customer and sell the same things" } }
     reading_passages:

@@ -1,0 +1,525 @@
+schema: 1
+id: "de-news"
+part: "core"
+kind: "vocab"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org German entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "news"
+tags: ["unreviewed"]
+cards:
+  - id: "de-5947"
+    target: "warnen"
+    ipa: "ˈvaʁnən"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "de-5948"
+    target: "veröffentlichen"
+    ipa: "fɛɐ̯ˈœfəntliçən"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "de-5949"
+    target: "informieren"
+    ipa: "ɪnfɔʁˈmiːʁən"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "de-5950"
+    target: "berichten"
+    ipa: "bəˈʁɪçtən"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "de-5951"
+    target: "erfahren"
+    ipa: "ɛɐ̯ˈfaːʁən"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5952"
+    target: "übertragen"
+    ipa: "ˈyːbɐtʁaɡən"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5953"
+    target: "Wahl"
+    ipa: "vaːl"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Wahlen" }]
+  - id: "de-5954"
+    target: "Krieg"
+    ipa: "kʁiːk"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kriege" }]
+  - id: "de-5955"
+    target: "Politiker"
+    ipa: "poˈliːtikɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Politiker" }]
+  - id: "de-5956"
+    target: "mitteilen"
+    ipa: "ˈmɪttaɪlən"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5957"
+    target: "Regierung"
+    ipa: "ʁeˈɡiːʁʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Regierungen" }]
+  - id: "de-5958"
+    target: "Politik"
+    ipa: "poliˈtiːk"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Politiken" }]
+  - id: "de-5959"
+    target: "Gesetz"
+    ipa: "ɡəˈzɛts"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gesetze" }]
+  - id: "de-5960"
+    target: "Frieden"
+    ipa: "ˈfʁiːdən"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5961"
+    target: "Kultur"
+    ipa: "kʊlˈtuːɐ̯"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kulturen" }]
+  - id: "de-5962"
+    target: "Präsident"
+    ipa: "pʁɛziˈdɛnt"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Präsidenten" }]
+  - id: "de-5963"
+    target: "Fernsehen"
+    ipa: "ˈfɛʁnzeːən"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5964"
+    target: "Partei"
+    ipa: "paʁˈtaɪ"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Parteien" }]
+  - id: "de-5965"
+    target: "Wirtschaft"
+    ipa: "ˈvɪʁtʃaft"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Wirtschaften" }]
+  - id: "de-5966"
+    target: "Nachrichten"
+    ipa: "ˈnaːxʁɪçtən"
+    pos: "noun"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5967"
+    target: "Neuigkeit"
+    ipa: "ˈnɔɪɪçkaɪt"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Neuigkeiten" }]
+  - id: "de-5968"
+    target: "Krise"
+    ipa: "ˈkʁiːzə"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Krisen" }]
+  - id: "de-5969"
+    target: "Gerücht"
+    ipa: "ɡəˈʁʏçt"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gerüchte" }]
+  - id: "de-5970"
+    target: "Kommentar"
+    ipa: "kɔmɛnˈtaːɐ̯"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kommentare" }]
+  - id: "de-5971"
+    target: "Katastrophe"
+    ipa: "ˈkaːtastʁɔfə"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Katastrophen" }]
+  - id: "de-5972"
+    target: "Publikum"
+    ipa: "ˈpuːblikʊm"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5973"
+    target: "Sendung"
+    ipa: "ˈzɛndʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Sendungen" }]
+  - id: "de-5974"
+    target: "Programm"
+    ipa: "pʁoˈɡʁam"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Programme" }]
+  - id: "de-5975"
+    target: "Werbung"
+    ipa: "ˈvɛʁbʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Werbungen" }]
+  - id: "de-5976"
+    target: "Minister"
+    ipa: "miˈnɪstɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Minister" }]
+  - id: "de-5977"
+    target: "Warnung"
+    ipa: "ˈvaʁnʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Warnungen" }]
+  - id: "de-5978"
+    target: "Ereignis"
+    ipa: "ɛɐ̯ˈaɪknɪs"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Ereignisse" }]
+  - id: "de-5979"
+    target: "Journalist"
+    ipa: "ˈjoːʊʁnalɪst"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Journalisten" }]
+  - id: "de-5980"
+    target: "Börse"
+    ipa: "ˈbœʁzə"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Börsen" }]
+  - id: "de-5981"
+    target: "Vorfall"
+    ipa: "ˈfoːɐ̯fal"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Vorfälle" }]
+  - id: "de-5982"
+    target: "Presse"
+    ipa: "ˈpʁɛsə"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Pressen" }]
+  - id: "de-5983"
+    target: "Statistik"
+    ipa: "ˈʃtaːtɪstɪk"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Statistiken" }]
+  - id: "de-5984"
+    target: "Anzeige"
+    ipa: "ˈantsaɪɡə"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Anzeigen" }]
+  - id: "de-5985"
+    target: "Skandal"
+    ipa: "skanˈdaːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Skandale" }]
+  - id: "de-5986"
+    target: "Journalistin"
+    ipa: "ˈjoːʊʁnalɪstɪn"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Journalistinnen" }]
+  - id: "de-5987"
+    target: "Reporter"
+    ipa: "ʁeˈpɔʁtɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Reporter" }]
+  - id: "de-5988"
+    target: "Pressekonferenz"
+    ipa: "ˈpʁɛsəkɔnfəʁɛnts"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Pressekonferenzen" }]
+  - id: "de-5989"
+    target: "offiziell"
+    ipa: "ɔfiˈtsiːl"
+    pos: "adj"
+    tags: ["news"]
+    bases: "self"
+  - id: "de-5990"
+    target: "Interview"
+    ipa: "ˈɪntɐviːv"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Interviews" }]
+  - id: "de-5991"
+    target: "Wetterbericht"
+    ipa: "ˈvɛtɐbəʁɪçt"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Wetterberichte" }]
+  - id: "de-5992"
+    target: "Umfrage"
+    ipa: "ˈʊmfʁaːɡə"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Umfragen" }]
+  - id: "de-5993"
+    target: "Protest"
+    ipa: "ˈpʁoːtəst"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Proteste" }]
+  - id: "de-5994"
+    target: "Streik"
+    ipa: "ʃtʁaɪk"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Streiks" }]
+  - id: "de-5995"
+    target: "Demonstration"
+    ipa: "demɔnstʁaˈtsjoːn"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Demonstrationen" }]
+  - id: "de-5996"
+    target: "aktuell"
+    ipa: "ˈaktuəl"
+    pos: "adj"
+    tags: ["news"]
+    bases: "self"
+  - id: "de-5997"
+    target: "Magazin"
+    ipa: "maɡaˈtsiːn"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Magazine" }]
+  - id: "de-5998"
+    target: "Redaktion"
+    ipa: "ʁedakˈtsjoːn"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Redaktionen" }]
+  - id: "de-5999"
+    target: "Meldung"
+    ipa: "ˈmɛldʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Meldungen" }]
+  - id: "de-6000"
+    target: "Schlagzeile"
+    ipa: "ˈʃlaːktsaɪlə"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schlagzeilen" }]
+  - id: "de-6001"
+    target: "Überschrift"
+    ipa: "ˈyːbɐʃʁɪft"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Überschriften" }]

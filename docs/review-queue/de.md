@@ -161,3 +161,315 @@ Facets a deck builder doubts, for a German reviewer. See [README](README.md). Ro
 | de-0003 | first-words | ipa | ich [ʔɪç]: glottal stop written before every word-initial vowel, unstressed ones too | DE-160 | 2026-11-28 |
 | de-2571 | directions | ipa | folgen [ˈfɔlɡn̩]: no assimilation of n after ɡ is written, check | DE-160 | 2026-11-28 |
 | de-1671 | about-me | ipa | card has ˈʃtaːtzaŋeːœʁɪçkaɪt, garbled at tz and eːœ; the word is ˈʃtaːtsaŋəhøːʁɪçkaɪt | DE-160 | 2026-11-28 |
+| de-5030 | daily-life | ipa | engine ˈtɛːɡlɪç differs from Wiktionary ˈtɛːklɪç or ˈteːklɪç | DE-B1 words | 2026-12-13 |
+| de-5046 | daily-life | ipa | engine shamˈpoː differs from Wiktionary ʃamˈpuː | DE-B1 words | 2026-12-13 |
+| de-5083 | calendar | ipa | engine ˈfaɪɐtaːk differs from Wiktionary ˈfaɪɐ̯taːk or ˈfaɪɐ̯tax | DE-B1 words | 2026-12-13 |
+| de-5099 | clothes | ipa | engine anpʁoˈbiːʁən differs from Wiktionary ˈʔanpʁoˌbiːɐ̯n or ˈʔanpʁoˌbiːʁən | DE-B1 words | 2026-12-13 |
+| de-5106 | clothes | ipa | engine ˈzɔnɛnbʁɪlə differs from Wiktionary ˈzɔ.nənˌbʁɪ.lə | DE-B1 words | 2026-12-13 |
+| de-5111 | clothes | ipa | engine ˈjeːans differs from Wiktionary (d)ʒiːns or tʃiːns | DE-B1 words | 2026-12-13 |
+| de-5129 | animals | ipa | engine ˈmiːaʊən differs from Wiktionary ˈmi̯aʊ̯ən | DE-B1 words | 2026-12-13 |
+| de-5200 | weather | ipa | engine ˈvɛtɐvoːɐ̯heːɐ̯zaːɡə differs from Wiktionary ˈvɛtərfoːrˌheːrˌzaːɡə | DE-B1 words | 2026-12-13 |
+| de-5205 | weather | ipa | engine ˈyːbɐʃvəmʊŋ differs from Wiktionary ˌyːbərˈʃvɛmʊŋ | DE-B1 words | 2026-12-13 |
+| de-5226 | things | ipa | engine ˈblaɪstɪft differs from Wiktionary ˈblaɪ̯ʃtɪft | DE-B1 words | 2026-12-13 |
+| de-5233 | things | ipa | engine ˈkuːɡɛlʃʁaɪbɐ differs from Wiktionary ˈkuːɡəlˌʃraɪ̯bər | DE-B1 words | 2026-12-13 |
+| de-5257 | shopping | ipa | engine ˈaʊsuːxən differs from Wiktionary ˈaʊ̯s.zuː.xən | DE-B1 words | 2026-12-13 |
+| de-5259 | shopping | ipa | engine ˈɪntɐnət differs from Wiktionary ˈɪntɐnɛt | DE-B1 words | 2026-12-13 |
+| de-5270 | shopping | ipa | engine ˈbaːɐ̯ɡəlt differs from Wiktionary ˈbaːɐ̯ɡɛlt | DE-B1 words | 2026-12-13 |
+| de-5273 | shopping | ipa | engine ˈaɪnkaʊfstsəntʁʊm differs from Wiktionary ˈaɪ̯nkaʊ̯fsˌt͡sɛntʁʊm | DE-B1 words | 2026-12-13 |
+| de-5274 | shopping | ipa | engine ˈtʁɪŋkɡəlt differs from Wiktionary ˈtrɪŋkˌɡɛlt | DE-B1 words | 2026-12-13 |
+| de-5279 | shopping | ipa | engine ˈvɛksəlɡəlt differs from Wiktionary ˈvɛksl̩ˌɡɛlt | DE-B1 words | 2026-12-13 |
+| de-5282 | shopping | ipa | engine ˈboːʊtɪkvə differs from Wiktionary buˈtiːk or buˈtɪk | DE-B1 words | 2026-12-13 |
+| de-5288 | shopping | ipa | engine ˈaʊsvɐkaʊf differs from Wiktionary ˈaʊ̯sfɛɐ̯ˌkaʊ̯f | DE-B1 words | 2026-12-13 |
+| de-5292 | eating-out | ipa | engine ɛmpˈfeːlən differs from Wiktionary ʔɛmˈpfeːlən | DE-B1 words | 2026-12-13 |
+| de-5304 | eating-out | ipa | engine minəˈʁaːlvasɐ differs from Wiktionary mɪnəˈʁaːlˌvasɐ | DE-B1 words | 2026-12-13 |
+| de-5311 | eating-out | ipa | engine ˈɡaststɛtə differs from Wiktionary ˈɡastʃtɛtə | DE-B1 words | 2026-12-13 |
+| de-5313 | eating-out | ipa | engine zɛʁˈviːtə differs from Wiktionary zɛrˈvi̯ɛtə or zɛrˈviːrtə | DE-B1 words | 2026-12-13 |
+| de-5321 | eating-out | ipa | engine feːɡəˈtaːʁɪʃ differs from Wiktionary ˌveːɡeˈtaːʁɪʃ or -ɡə- | DE-B1 words | 2026-12-13 |
+| de-5322 | eating-out | ipa | engine feˈɡaːn differs from Wiktionary veˈɡaːn | DE-B1 words | 2026-12-13 |
+| de-5351 | cooking | ipa | engine ˈmiːkʁɔvələ differs from Wiktionary ˈmiːkʁoˌvɛlə | DE-B1 words | 2026-12-13 |
+| de-5368 | school | ipa | engine viːdɛʁˈhoːlən differs from Wiktionary ˌviːdɐˈhoːlən | DE-B1 words | 2026-12-13 |
+| de-5372 | school | ipa | engine buːkstaˈbiːʁən differs from Wiktionary ˌbuːx.ʃtaˈbiː.rən | DE-B1 words | 2026-12-13 |
+| de-5389 | school | ipa | engine ˈhaʊzaʊfɡaːbə differs from Wiktionary ˈhaʊ̯sʔaʊ̯fˌɡaːbə | DE-B1 words | 2026-12-13 |
+| de-5417 | hobbies | ipa | engine tʁaɪˈniːʁən differs from Wiktionary tʁɛˈniːʁən | DE-B1 words | 2026-12-13 |
+| de-5422 | hobbies | ipa | engine ˈanɡəln differs from Wiktionary ˈaŋl̩n | DE-B1 words | 2026-12-13 |
+| de-5425 | hobbies | ipa | engine ˈjɔɡən differs from Wiktionary ˈd͡ʒɔɡən | DE-B1 words | 2026-12-13 |
+| de-5442 | hobbies | ipa | engine skiː differs from Wiktionary ʃiː | DE-B1 words | 2026-12-13 |
+| de-5448 | hobbies | ipa | engine ˈzeːʁiː differs from Wiktionary ˈzeːri̯ə | DE-B1 words | 2026-12-13 |
+| de-5449 | hobbies | ipa | engine ˈaʊstəlʊŋ differs from Wiktionary ˈaʊ̯sʃtɛlʊŋ | DE-B1 words | 2026-12-13 |
+| de-5450 | hobbies | ipa | engine ˈanɡəl differs from Wiktionary ˈaŋəl | DE-B1 words | 2026-12-13 |
+| de-5464 | illness | ipa | engine ʊntɛʁˈzuːxən differs from Wiktionary ʊntərˈzuːxən or ʊntɛrˈsuːxɛn | DE-B1 words | 2026-12-13 |
+| de-5482 | illness | ipa | engine ˈpaːtiːnt differs from Wiktionary paˈt͡si̯ɛnt | DE-B1 words | 2026-12-13 |
+| de-5485 | illness | ipa | engine ˈkʁaŋkɛnʃvəstɐ differs from Wiktionary ˈkʁaŋkənˌʃvɛstɐ | DE-B1 words | 2026-12-13 |
+| de-5486 | illness | ipa | engine opəʁaˈtsjoːn differs from Wiktionary ɔˌpəʁaˈt͡sioːn | DE-B1 words | 2026-12-13 |
+| de-5489 | illness | ipa | engine ʊntɛʁˈzuːxʊŋ differs from Wiktionary ʊntɐˈzuːxʊŋ | DE-B1 words | 2026-12-13 |
+| de-5514 | chores | ipa | engine ˈɔʁtnʊŋ differs from Wiktionary ˈɔrdnʊŋ | DE-B1 words | 2026-12-13 |
+| de-5515 | chores | ipa | engine ˈvɛkvɐfən differs from Wiktionary ˈvɛkˌvɛɐ̯fn̩ | DE-B1 words | 2026-12-13 |
+| de-5530 | chores | ipa | engine ˈʊŋkʁaʊt differs from Wiktionary ˈʊnkʁaʊ̯t | DE-B1 words | 2026-12-13 |
+| de-5532 | chores | ipa | engine ˈʊnɔʁtnʊŋ differs from Wiktionary ˈʊnˌʔɔʁdnʊŋ | DE-B1 words | 2026-12-13 |
+| de-5534 | chores | ipa | engine ˈɡaʁtənaʁbaɪt differs from Wiktionary ˈɡaʁtn̩ˌʔaʁbaɪ̯t | DE-B1 words | 2026-12-13 |
+| de-5561 | appearance | ipa | engine ˈaʊɡɛnbʁaʊə differs from Wiktionary ˈaʊ̯ɡənˌbʁaʊ̯ə | DE-B1 words | 2026-12-13 |
+| de-5570 | appearance | ipa | engine ˈbʁaʊŋəbʁant differs from Wiktionary ˈbʁaʊ̯nɡəˌbʁant | DE-B1 words | 2026-12-13 |
+| de-5571 | appearance | ipa | engine ˈjuːɡəndlɪç differs from Wiktionary ˈjuːɡəntlɪç | DE-B1 words | 2026-12-13 |
+| de-5618 | verbs-3 | ipa | engine ˈʃtʏʁtsən differs from Wiktionary ˈʃtyʁtsən | DE-B1 words | 2026-12-13 |
+| de-5628 | phone | ipa | engine teləfoˈniːʁən differs from Wiktionary telefoˈniːʁən | DE-B1 words | 2026-12-13 |
+| de-5632 | phone | ipa | engine ɛmpˈfaŋən differs from Wiktionary ɛmˈ(p)faŋən | DE-B1 words | 2026-12-13 |
+| de-5641 | phone | ipa | engine fɛɐ̯ˈbɪndʊŋ differs from Wiktionary fɛɐ̯ˈbɪndʊŋ(k) | DE-B1 words | 2026-12-13 |
+| de-5648 | phone | ipa | engine ap differs from Wiktionary ɛp | DE-B1 words | 2026-12-13 |
+| de-5652 | phone | ipa | engine ɛmpˈfaŋ differs from Wiktionary ɛmˈpfaŋ | DE-B1 words | 2026-12-13 |
+| de-5654 | phone | ipa | engine ˈsmaʁtfɔnə differs from Wiktionary ˈsma(ː)ʁtˌfoːn or -ˌfɔʊ̯n | DE-B1 words | 2026-12-13 |
+| de-5656 | phone | ipa | engine ˈlaʊtʃpʁəçɐ differs from Wiktionary ˈlaʊ̯tˌʃpʁɛçɐ | DE-B1 words | 2026-12-13 |
+| de-5662 | journey | ipa | engine ˈʁaɪzən differs from Wiktionary ˈʁaɪ̯sn̩ or ˈʁaɪ̯sɛn | DE-B1 words | 2026-12-13 |
+| de-5676 | journey | ipa | engine ˈbaʊstələ differs from Wiktionary ˈbaʊ̯ʃtɛlə | DE-B1 words | 2026-12-13 |
+| de-5678 | journey | ipa | engine ˈfiːzʊm differs from Wiktionary ˈviːzʊm | DE-B1 words | 2026-12-13 |
+| de-5679 | journey | ipa | engine toˈuːɐ̯ differs from Wiktionary tuːr | DE-B1 words | 2026-12-13 |
+| de-5686 | journey | ipa | engine ˈʁoːʊtə differs from Wiktionary ˈʁuːtə | DE-B1 words | 2026-12-13 |
+| de-5724 | nature | ipa | engine ˈʊmvəlt differs from Wiktionary ˈʊmvɛlt | DE-B1 words | 2026-12-13 |
+| de-5757 | adjectives-2 | ipa | engine ˈʊnbɛkveːm differs from Wiktionary ˈʊnbəˌkveːm | DE-B1 words | 2026-12-13 |
+| de-5775 | workplace | ipa | engine ˈʊntɐʃʁaɪbən differs from Wiktionary ˌʊntəʁˈʃʁaɪ̯bən | DE-B1 words | 2026-12-13 |
+| de-5777 | workplace | ipa | engine ɛnˈtlasən differs from Wiktionary ˌɛntˈlasn̩ | DE-B1 words | 2026-12-13 |
+| de-5783 | workplace | ipa | engine kɔnfəˈʁɛnts differs from Wiktionary ˌkɔnfeˈʁɛnt͡s | DE-B1 words | 2026-12-13 |
+| de-5789 | workplace | ipa | engine ˈanɡəstəltɐ differs from Wiktionary ˈanɡəˌʃtɛltɐ | DE-B1 words | 2026-12-13 |
+| de-5800 | workplace | ipa | engine ˈɔʁtnɐ differs from Wiktionary ˈɔʁdnɐ | DE-B1 words | 2026-12-13 |
+| de-5802 | workplace | ipa | engine pʁɛzɛntaˈtsjoːn differs from Wiktionary ˌpʁɛzɛntaˈt͡si̯oːn or ˌpʁeː- | DE-B1 words | 2026-12-13 |
+| de-5805 | workplace | ipa | engine ˈkʏndiɡʊŋ differs from Wiktionary ˈkʏndɪɡʊŋ | DE-B1 words | 2026-12-13 |
+| de-5812 | geography | ipa | engine ʁeˈɡɪoːn differs from Wiktionary ʁeˈɡi̯oːn | DE-B1 words | 2026-12-13 |
+| de-5823 | geography | ipa | engine ˈhalbɪnzəl differs from Wiktionary ˈhalpʔɪnzl | DE-B1 words | 2026-12-13 |
+| de-5825 | geography | ipa | engine ɡəoɡʁaˈfiː differs from Wiktionary ˌɡe(ː).o.ɡʁaˈfiː | DE-B1 words | 2026-12-13 |
+| de-5826 | geography | ipa | engine ˈnœʁdlɪç differs from Wiktionary ˈnœʁtlɪç | DE-B1 words | 2026-12-13 |
+| de-5827 | geography | ipa | engine ˈzyːdlɪç differs from Wiktionary ˈzyːtlɪç | DE-B1 words | 2026-12-13 |
+| de-5849 | health | ipa | engine ˈalkoːoːl differs from Wiktionary ˈal.koˌhoːl or al.koˈhoːl | DE-B1 words | 2026-12-13 |
+| de-5852 | health | ipa | engine diˈɛːt differs from Wiktionary diˈeːt | DE-B1 words | 2026-12-13 |
+| de-5864 | health | ipa | engine fitaˈmiːn differs from Wiktionary (ˌ)vitaˈmiːn | DE-B1 words | 2026-12-13 |
+| de-5870 | health | ipa | engine fiːt differs from Wiktionary fɪt | DE-B1 words | 2026-12-13 |
+| de-5871 | health | ipa | engine ˈfɪtnɛsʃtuːdio differs from Wiktionary ˈfɪt.nəsˌʃtuː.di.o or -ˌʃtuː.djo | DE-B1 words | 2026-12-13 |
+| de-5872 | health | ipa | engine ˈtʁaɪnɪŋ differs from Wiktionary ˈtrɛːnɪŋ or ˈtreːnɪŋ | DE-B1 words | 2026-12-13 |
+| de-5874 | health | ipa | engine ˈʊŋəzʊnt differs from Wiktionary ˈʊnɡəˌzʊnt | DE-B1 words | 2026-12-13 |
+| de-5875 | health | ipa | engine maˈsaːɡə differs from Wiktionary maˈsaːʒə | DE-B1 words | 2026-12-13 |
+| de-5881 | health | ipa | engine ˈhaʊzaʁtst differs from Wiktionary ˈhaʊsˌaʁtst | DE-B1 words | 2026-12-13 |
+| de-5885 | health | ipa | engine ˈfɪtnəs differs from Wiktionary ˈfɪtnɛs | DE-B1 words | 2026-12-13 |
+| de-5920 | feelings | ipa | engine yːbɛˈʁaʃʊŋ differs from Wiktionary yːbɐˈʁaʃʊŋ | DE-B1 words | 2026-12-13 |
+| de-5948 | news | ipa | engine fɛɐ̯ˈœfəntliçən differs from Wiktionary fɛɐ̯ˈœfn̩tlɪçn or fɛɐ̯ˈœfən̩tlɪçən | DE-B1 words | 2026-12-13 |
+| de-5949 | news | ipa | engine ɪnfɔʁˈmiːʁən differs from Wiktionary ɪnfoʁˈmiːʁən | DE-B1 words | 2026-12-13 |
+| de-5952 | news | ipa | engine ˈyːbɐtʁaɡən differs from Wiktionary ˌyːbərˈtraːɡən | DE-B1 words | 2026-12-13 |
+| de-5978 | news | ipa | engine ɛɐ̯ˈaɪknɪs differs from Wiktionary ɛʁˈaɪ̯ɡnɪs | DE-B1 words | 2026-12-13 |
+| de-5979 | news | ipa | engine ˈjoːʊʁnalɪst differs from Wiktionary ˌʒʊʁnaˈlɪst or ˌʒɔʁnaˈlɪst | DE-B1 words | 2026-12-13 |
+| de-5986 | news | ipa | engine ˈjoːʊʁnalɪstɪn differs from Wiktionary ˌʒʊʁnaˈlɪstɪn | DE-B1 words | 2026-12-13 |
+| de-5988 | news | ipa | engine ˈpʁɛsəkɔnfəʁɛnts differs from Wiktionary ˈpʁɛsəkɔnfeˌʁɛnt͡s | DE-B1 words | 2026-12-13 |
+| de-5989 | news | ipa | engine ɔfiˈtsiːl differs from Wiktionary ˌɔfiˈtsjɛl | DE-B1 words | 2026-12-13 |
+| de-5990 | news | ipa | engine ˈɪntɐviːv differs from Wiktionary ˈɪntɐˌvjuː | DE-B1 words | 2026-12-13 |
+| de-5996 | news | ipa | engine ˈaktuəl differs from Wiktionary akˈtu̯ɛl | DE-B1 words | 2026-12-13 |
+| de-6007 | opinions | ipa | engine ˈyːbɐtsɔɪɡən differs from Wiktionary ˌyːbəʁˈtsɔʏ̯ɡən | DE-B1 words | 2026-12-13 |
+| de-6008 | opinions | ipa | engine ˈʊntɐstʏtsən differs from Wiktionary ʊntɐˈʃtʏt͡sən | DE-B1 words | 2026-12-13 |
+| de-6012 | opinions | ipa | engine yːbɛˈʁeːdən differs from Wiktionary yːbərˈreːdən | DE-B1 words | 2026-12-13 |
+| de-6014 | opinions | ipa | engine ˈbɔɪɐ̯taɪlən differs from Wiktionary beˈʊʁtaɪ̯lɛn | DE-B1 words | 2026-12-13 |
+| de-6015 | opinions | ipa | engine bəˈfɔʁtsʊɡən differs from Wiktionary ˌbəˈfoːɐ̯tsuːɡn | DE-B1 words | 2026-12-13 |
+| de-6018 | opinions | ipa | engine ˈviːdɐspʁəçən differs from Wiktionary ˌviːdɐˈʃpʁɛçn̩ | DE-B1 words | 2026-12-13 |
+| de-6027 | opinions | ipa | engine ˈfɔʁʃlaɡən differs from Wiktionary ˈfoːɐ̯ˌʃlaːɡŋ | DE-B1 words | 2026-12-13 |
+| de-6029 | opinions | ipa | engine ˈmøːɡlɪç differs from Wiktionary ˈmøːklɪç | DE-B1 words | 2026-12-13 |
+| de-6035 | opinions | ipa | engine ˈableːnən differs from Wiktionary ˈapleːnən | DE-B1 words | 2026-12-13 |
+| de-6036 | opinions | ipa | engine ʊnˈmøːɡlɪç differs from Wiktionary ʔʊn.ˈmøː.klɪç | DE-B1 words | 2026-12-13 |
+| de-6038 | opinions | ipa | engine ˈfoːɐ̯ʃlak differs from Wiktionary ˈfoːɐ̯ʃlax or ˈfoːɐ̯ʃlaːx | DE-B1 words | 2026-12-13 |
+| de-6046 | opinions | ipa | engine ˈaɪnvɐʃtandən differs from Wiktionary ˈaɪ̯nfɛʁˌʃtandn̩ | DE-B1 words | 2026-12-13 |
+| de-6049 | opinions | ipa | engine ˈyːbɐtsɔɪɡʊŋ differs from Wiktionary ˌyːbəʁˈtsɔʏ̯ɡʊŋ | DE-B1 words | 2026-12-13 |
+| de-6054 | travel | ipa | engine ˈyːbɐnaxtən differs from Wiktionary yːbəʁˈnaxtən | DE-B1 words | 2026-12-13 |
+| de-6055 | travel | ipa | engine bəˈzɪçtiɡən differs from Wiktionary bəˈzɪçtɪɡən | DE-B1 words | 2026-12-13 |
+| de-6060 | travel | ipa | engine ˈtoːʊʁɪst differs from Wiktionary tuːʁɪst | DE-B1 words | 2026-12-13 |
+| de-6063 | travel | ipa | engine ˈabʁaɪzə differs from Wiktionary ˈʔapˌʀaɪ̯zə | DE-B1 words | 2026-12-13 |
+| de-6067 | travel | ipa | engine pɛnˈzɪoːn differs from Wiktionary pãˈzi̯oːn or pãˈsi̯oːn | DE-B1 words | 2026-12-13 |
+| de-6068 | travel | ipa | engine ʁetsɛpˈtsjoːn differs from Wiktionary ˌʁet͡sɛpˈt͡si̯oːn | DE-B1 words | 2026-12-13 |
+| de-6073 | travel | ipa | engine ˈhɛʁbɐɡə differs from Wiktionary ˈhɛʁˌbɛʁɡə | DE-B1 words | 2026-12-13 |
+| de-6076 | travel | ipa | engine ˈyːbɐnaxtʊŋ differs from Wiktionary ˌʔyːbɐˈnaxtʊŋ | DE-B1 words | 2026-12-13 |
+| de-6084 | travel | ipa | engine ˈʁaɪzəvɐziçəʁʊŋ differs from Wiktionary ˈʁaɪ̯zəfɛɐ̯ˌzɪçəʁʊŋ | DE-B1 words | 2026-12-13 |
+| de-6086 | travel | ipa | engine ˈpʁɔspɛkt differs from Wiktionary pʁoˈspɛkt | DE-B1 words | 2026-12-13 |
+| de-6089 | travel | ipa | engine ˈhalppənzioːn differs from Wiktionary ˈhalppaŋzi̯oːn or ˈhalppɛnzɪ̆oːn | DE-B1 words | 2026-12-13 |
+| de-6094 | services | ipa | engine ˈyːbɐvaɪzən differs from Wiktionary ˌyːbəʁˈvaɪ̯zən | DE-B1 words | 2026-12-13 |
+| de-6110 | services | ipa | engine ˈhantvɐkɐ differs from Wiktionary ˈhantˌvɛʁkɐ | DE-B1 words | 2026-12-13 |
+| de-6113 | services | ipa | engine ˈpɔstlaɪtsaːl differs from Wiktionary ˈpɔstlaɪ̯ttsaːl | DE-B1 words | 2026-12-13 |
+| de-6118 | services | ipa | engine eˈlɛktʁikɐ differs from Wiktionary eˈlɛktʁɪkɐ | DE-B1 words | 2026-12-13 |
+| de-6122 | services | ipa | engine ˈɡɛldaʊtɔmaːt differs from Wiktionary ˈɡɛlt.(ʔ)aʊ̯.toˌmaːt or ˈɡɛl.daʊ̯.toˌmaːt | DE-B1 words | 2026-12-13 |
+| de-6123 | services | ipa | engine ˈapzəndɐ differs from Wiktionary ˈapˌzɛndɐ | DE-B1 words | 2026-12-13 |
+| de-6125 | services | ipa | engine ˈyːbɐvaɪzʊŋ differs from Wiktionary ˌyːbəʁˈvaɪ̯zʊŋ | DE-B1 words | 2026-12-13 |
+| de-6131 | services | ipa | engine ˈɡiːʁɔkɔnto differs from Wiktionary ˈʒiːʁoˌkɔnto | DE-B1 words | 2026-12-13 |
+| de-6132 | services | ipa | engine ɪnstalaˈtɔɪɐ̯ differs from Wiktionary ˌɪnstalaˈtøːɐ̯ | DE-B1 words | 2026-12-13 |
+| de-6138 | government | ipa | engine ɡəˈneːmiɡən differs from Wiktionary ɡəˈneːmɪɡən | DE-B1 words | 2026-12-13 |
+| de-6142 | government | ipa | engine ˈfʁaɪaɪt differs from Wiktionary ˈfʁaɪ̯haɪ̯t | DE-B1 words | 2026-12-13 |
+| de-6148 | government | ipa | engine ˈanməldən differs from Wiktionary ˈʔanmɛldn̩ or ˈʔanmɛldən | DE-B1 words | 2026-12-13 |
+| de-6152 | government | ipa | engine ˈapməldən differs from Wiktionary ˈapˌmɛldən | DE-B1 words | 2026-12-13 |
+| de-6171 | government | ipa | engine ˈapɡəɔʁtnətɐ differs from Wiktionary ˈapɡəˌʔɔʁdnətɐ | DE-B1 words | 2026-12-13 |
+| de-6174 | government | ipa | engine petiˈtsjoːn differs from Wiktionary petiˈt͡si̯oːn | DE-B1 words | 2026-12-13 |
+| de-6175 | government | ipa | engine koaliˈtsjoːn differs from Wiktionary koaliˈt͡si̯oːn | DE-B1 words | 2026-12-13 |
+| de-6191 | technology | ipa | engine heˈʁʊntɐlaːdən differs from Wiktionary hɛˈʁʊntɐˌlaːdən | DE-B1 words | 2026-12-13 |
+| de-6196 | technology | ipa | engine ˈfiːʁʊs differs from Wiktionary ˈviːʁʊs | DE-B1 words | 2026-12-13 |
+| de-6197 | technology | ipa | engine ˈvɛpzitə differs from Wiktionary ˈvɛpˌzaɪ̯t | DE-B1 words | 2026-12-13 |
+| de-6209 | technology | ipa | engine ˈanvəndʊŋ differs from Wiktionary ˈʔanvɛndʊŋ | DE-B1 words | 2026-12-13 |
+| de-6210 | technology | ipa | engine ˈlaptɔp differs from Wiktionary ˈlɛptɔp | DE-B1 words | 2026-12-13 |
+| de-6211 | technology | ipa | engine lɪŋk differs from Wiktionary ˈliŋk | DE-B1 words | 2026-12-13 |
+| de-6213 | technology | ipa | engine ˈɔnlinə differs from Wiktionary ˈɔnlaɪ̯n | DE-B1 words | 2026-12-13 |
+| de-6220 | technology | ipa | engine ˈbʁɔvzɐ differs from Wiktionary ˈbʁaʊ̯zɐ | DE-B1 words | 2026-12-13 |
+| de-6222 | technology | ipa | engine ˈnoːtəboːk differs from Wiktionary ˈnoːtbʊk or ˈnɔʊ̯t- | DE-B1 words | 2026-12-13 |
+| de-6223 | technology | ipa | engine ˈnɛtsvɐk differs from Wiktionary ˈnɛt͡sˌvɛʁk | DE-B1 words | 2026-12-13 |
+| de-6224 | technology | ipa | engine ˈskanɐ differs from Wiktionary ˈskɛnɐ | DE-B1 words | 2026-12-13 |
+| de-6226 | careers | ipa | engine ˈanʃtələn differs from Wiktionary ˈʔanʃtɛln̩ or ˈʔanʃtɛlən | DE-B1 words | 2026-12-13 |
+| de-6238 | careers | ipa | engine ˈyːbɐzɛtsɐ differs from Wiktionary yːbərˈzɛtsər | DE-B1 words | 2026-12-13 |
+| de-6239 | careers | ipa | engine kaˈʁiːʁə differs from Wiktionary kaˈri̯eːrə | DE-B1 words | 2026-12-13 |
+| de-6243 | careers | ipa | engine ˈmanaɡɐ differs from Wiktionary ˈmɛnɛd͡ʒɐ or -nə- | DE-B1 words | 2026-12-13 |
+| de-6244 | careers | ipa | engine ˈʁɛçtzanvalt differs from Wiktionary ˈʁɛçt͡sʔanˌvalt | DE-B1 words | 2026-12-13 |
+| de-6245 | careers | ipa | engine ɡəˈhaltzɐhøːʊŋ differs from Wiktionary ɡəˈhaltsʔɛɐ̯ˌhøːʊŋ | DE-B1 words | 2026-12-13 |
+| de-6246 | careers | ipa | engine ˈdɔlmətʃɐ differs from Wiktionary ˈdɔlmɛt͡ʃər | DE-B1 words | 2026-12-13 |
+| de-6248 | careers | ipa | engine zekʁəˈtɛːɐ̯ differs from Wiktionary zekreˈtɛːr | DE-B1 words | 2026-12-13 |
+| de-6249 | careers | ipa | engine ˈʁuːəstant differs from Wiktionary ˈʁuːəˌʃtant | DE-B1 words | 2026-12-13 |
+| de-6250 | careers | ipa | engine ˈɪŋəniːʊʁɪn differs from Wiktionary ɪnʒenˈjøːʁɪn | DE-B1 words | 2026-12-13 |
+| de-6254 | careers | ipa | engine ˈfɔɪɐveːɐ̯man differs from Wiktionary ˈfɔʏɐveːɐˌman | DE-B1 words | 2026-12-13 |
+| de-6259 | careers | ipa | engine ˈʊntɐneːmɐ differs from Wiktionary ʊntɐˈneːmɐ | DE-B1 words | 2026-12-13 |
+| de-6278 | environment | ipa | engine fɛɐ̯ˈbʁaʊxən differs from Wiktionary fɐˈbʁaʊ̯χən | DE-B1 words | 2026-12-13 |
+| de-6280 | environment | ipa | engine ʁeˈtsʏtsəln differs from Wiktionary ˌʁiˈsaɪ̯kl̩n | DE-B1 words | 2026-12-13 |
+| de-6282 | environment | ipa | engine enɛʁˈɡiː differs from Wiktionary eneʁˈɡiː | DE-B1 words | 2026-12-13 |
+| de-6289 | environment | ipa | engine bənˈtsiːn differs from Wiktionary bɛnˈt͡siːn | DE-B1 words | 2026-12-13 |
+| de-6290 | environment | ipa | engine ˈʃɛːdlɪç differs from Wiktionary ˈʃɛːtlɪç or ˈʃeːt- | DE-B1 words | 2026-12-13 |
+| de-6294 | environment | ipa | engine ˈʁɛsoʊʁtsə differs from Wiktionary reˈsʊrsə | DE-B1 words | 2026-12-13 |
+| de-6299 | environment | ipa | engine ˈʊmvəltʃʊts differs from Wiktionary ˈʊmvɛltʃʊts | DE-B1 words | 2026-12-13 |
+| de-6300 | environment | ipa | engine ˈeːɐ̯døːl differs from Wiktionary ˈeːrtˌøːl | DE-B1 words | 2026-12-13 |
+| de-6301 | environment | ipa | engine natsjoːˈnaːlpaʁk differs from Wiktionary nat͡si̯oˈnaːlpark | DE-B1 words | 2026-12-13 |
+| de-6305 | environment | ipa | engine ˈʊmvɛltfʁɔɪndlɪç differs from Wiktionary ˈʊmvɛltˌfʁɔɪ̯ntlɪç | DE-B1 words | 2026-12-13 |
+| de-6306 | environment | ipa | engine ˈʁoːstɔf differs from Wiktionary ˈʁoːʃtɔf | DE-B1 words | 2026-12-13 |
+| de-6308 | environment | ipa | engine ˈvɪndʁaːt differs from Wiktionary ˈvɪntˌʁa(ː)t | DE-B1 words | 2026-12-13 |
+| de-6311 | environment | ipa | engine ˈøːkɔzʏsteːm differs from Wiktionary ˈøːkozʏsˌteːm | DE-B1 words | 2026-12-13 |
+| de-6312 | environment | ipa | engine smoːk differs from Wiktionary smɔk | DE-B1 words | 2026-12-13 |
+| de-6317 | environment | ipa | engine ˈnaːxhaltɪç differs from Wiktionary ˈnaːxhaltɪɡ | DE-B1 words | 2026-12-13 |
+| de-6328 | cinema | ipa | engine ˈʊntɐtitəln differs from Wiktionary ˌʊntɐˈtiːtl̩n | DE-B1 words | 2026-12-13 |
+| de-6329 | cinema | ipa | engine ˈdaːɐ̯ʃtələn differs from Wiktionary ˈdaːʁˌʃtɛlən | DE-B1 words | 2026-12-13 |
+| de-6334 | cinema | ipa | engine ˈfoːɐ̯ʃtəlʊŋ differs from Wiktionary ˈfoːɐ̯ˌʃtɛlʊŋ | DE-B1 words | 2026-12-13 |
+| de-6338 | cinema | ipa | engine ˈkʁiːtikɐ differs from Wiktionary ˈkʁiːtɪkɐ or ˈkʁɪtɪkɐ | DE-B1 words | 2026-12-13 |
+| de-6340 | cinema | ipa | engine ˈkoːmœdiː differs from Wiktionary koˈmøːdi̯ə | DE-B1 words | 2026-12-13 |
+| de-6349 | cinema | ipa | engine ˈʊntɐtitəl differs from Wiktionary ˈʊntɐˌtiːtl or ˈʊntɐˌtɪtl | DE-B1 words | 2026-12-13 |
+| de-6355 | cinema | ipa | engine ˈdaːɐ̯stəlɐ differs from Wiktionary ˈdaːɐ̯ʃtɛlɐ | DE-B1 words | 2026-12-13 |
+| de-6358 | cinema | ipa | engine zʏnçʁonizaˈtsjoːn differs from Wiktionary zʏnkʁonizaˈtsi̯oːn | DE-B1 words | 2026-12-13 |
+| de-6373 | cinema | ipa | engine animaˈtsjoːn differs from Wiktionary ʔanimaˈtsi̯oːn | DE-B1 words | 2026-12-13 |
+| de-6378 | arts | ipa | engine ˈaʊstələn differs from Wiktionary ˈʔaʊ̯sʃtɛln̩ or ˈʔaʊ̯sʃtɛlən | DE-B1 words | 2026-12-13 |
+| de-6391 | arts | ipa | engine ˈtʁaːɡœdiː differs from Wiktionary tʁaˈɡøːdi̯ə | DE-B1 words | 2026-12-13 |
+| de-6403 | arts | ipa | engine ˈʁhʏtmʊs differs from Wiktionary ˈʁʏtmʊs | DE-B1 words | 2026-12-13 |
+| de-6416 | arts | ipa | engine ˈʃaʊspiːl differs from Wiktionary ˈʃaʊ̯ʃpiːl | DE-B1 words | 2026-12-13 |
+| de-6417 | arts | ipa | engine pɔʁˈtʁɛːt differs from Wiktionary pɔrˈtrɛː | DE-B1 words | 2026-12-13 |
+| de-6420 | arts | ipa | engine ˈdeːzɪkn differs from Wiktionary diˈzaɪn | DE-B1 words | 2026-12-13 |
+| de-6429 | history | ipa | engine ˈkøːniɡɪn differs from Wiktionary ˈkøːnɪɡɪn | DE-B1 words | 2026-12-13 |
+| de-6432 | history | ipa | engine ʁeːvoluˈtsjoːn differs from Wiktionary ˌʁe(ː).vo.luˈtsi̯oːn or ˌʁɛ.vo.lʊˈtsi̯oːn | DE-B1 words | 2026-12-13 |
+| de-6436 | history | ipa | engine tʁadiˈtsjoːn differs from Wiktionary tʁadiˈt͡si̯oːn | DE-B1 words | 2026-12-13 |
+| de-6454 | history | ipa | engine ˈaʊfklɛːʁʊŋ differs from Wiktionary ˈaʊ̯fˌklɛːʁuŋ or -ˌkleː- | DE-B1 words | 2026-12-13 |
+| de-6462 | history | ipa | engine ˈviːdɐvəʁaɪniɡʊŋ differs from Wiktionary ˈviːdɐfɛɐ̯ˌʔaɪ̯nɪɡʊŋ | DE-B1 words | 2026-12-13 |
+| de-6478 | festivals | ipa | engine ˈhalɔveːn differs from Wiktionary ˈhɛ.loˌwiːn or ˈhɛ.loˌviːn | DE-B1 words | 2026-12-13 |
+| de-6483 | festivals | ipa | engine ˈniːkɔlaʊs differs from Wiktionary ˈnɪkoˌlaʊ̯s or ˈniːkoˌlaʊ̯s | DE-B1 words | 2026-12-13 |
+| de-6487 | festivals | ipa | engine ˈfɔɪɐvɐk differs from Wiktionary ˈfɔʏ̯ərˌvɛrk | DE-B1 words | 2026-12-13 |
+| de-6488 | festivals | ipa | engine ˈfaləntiːnstaːk differs from Wiktionary ˈva.lɛn.tiːnsˌtaːk or -lən- | DE-B1 words | 2026-12-13 |
+| de-6494 | festivals | ipa | engine ˈlʊftbalɔn differs from Wiktionary ˈlʊftbaˌlɔŋ | DE-B1 words | 2026-12-13 |
+| de-6498 | festivals | ipa | engine ˈjuːbilɔɪm differs from Wiktionary jubiˈlɛːʊm or jubiˈleːʊm | DE-B1 words | 2026-12-13 |
+| de-6523 | weddings | ipa | engine ˈbʁɔɪtiɡam differs from Wiktionary ˈbʁɔʏtɪɡam | DE-B1 words | 2026-12-13 |
+| de-6542 | weddings | ipa | engine ɡəˈlʏpdə differs from Wiktionary ɡəˈlʏb.də or ɡəˈlʏp.tə | DE-B1 words | 2026-12-13 |
+| de-6547 | sports | ipa | engine ˈfoːʊlən differs from Wiktionary faʊ̯lən | DE-B1 words | 2026-12-13 |
+| de-6556 | sports | ipa | engine ˈbaːzəbal differs from Wiktionary ˈbɛɪ̯sbɔːl | DE-B1 words | 2026-12-13 |
+| de-6557 | sports | ipa | engine ˈtʁaɪnɐ differs from Wiktionary ˈtʁɛːnɐ or ˈtʁeːnɐ | DE-B1 words | 2026-12-13 |
+| de-6563 | sports | ipa | engine meˈdaɪlə differs from Wiktionary meˈdaljə | DE-B1 words | 2026-12-13 |
+| de-6564 | sports | ipa | engine fɛɐ̯ˈtaɪdiɡɐ differs from Wiktionary fɛɐ̯ˈtaɪ̯dɪɡɐ | DE-B1 words | 2026-12-13 |
+| de-6568 | sports | ipa | engine ˈfɔlaɪbal differs from Wiktionary ˈvɔleˌbal or ˈvɔliˌbal | DE-B1 words | 2026-12-13 |
+| de-6576 | sports | ipa | engine ˈʁʊkby differs from Wiktionary ˈʁakbi or ˈɹakbi | DE-B1 words | 2026-12-13 |
+| de-6577 | sports | ipa | engine ˈʃpiːlfəlt differs from Wiktionary ˈʃpiːlfɛlt | DE-B1 words | 2026-12-13 |
+| de-6585 | sports | ipa | engine ˈsnɔvboaʁt differs from Wiktionary ˈsnoːˌbɔɐ̯t or ˈsnɔʊ̯ˌbɔɐ̯t | DE-B1 words | 2026-12-13 |
+| de-6588 | relationships | ipa | engine ɛntˈʃʊldiɡən differs from Wiktionary ɛntˈʃʊldɪɡən | DE-B1 words | 2026-12-13 |
+| de-6589 | relationships | ipa | engine ˈuːmaʁmən differs from Wiktionary ʊmˈʔaʁmən | DE-B1 words | 2026-12-13 |
+| de-6607 | relationships | ipa | engine ˈʁɛspɛkt differs from Wiktionary ʁəˈspɛkt | DE-B1 words | 2026-12-13 |
+| de-6618 | relationships | ipa | engine ˈtsuːvɐlɛsɪç differs from Wiktionary ˈt͡suːfɛɐ̯ˌlɛsɪç or -ˌlɛsɪk | DE-B1 words | 2026-12-13 |
+| de-6619 | relationships | ipa | engine ˈuːmaʁmʊŋ differs from Wiktionary ˌʔʊmˈʔaʁmʊŋ | DE-B1 words | 2026-12-13 |
+| de-6620 | relationships | ipa | engine fɛɐ̯ˈliːptaɪt differs from Wiktionary fɛɐ̯ˈliːbthaɪ̯t | DE-B1 words | 2026-12-13 |
+| de-6626 | relationships | ipa | engine ˈvoːŋəmaɪnʃaft differs from Wiktionary ˈvoːnɡəˌmaɪ̯nʃaft | DE-B1 words | 2026-12-13 |
+| de-6630 | housing | ipa | engine bəˈvoːnən differs from Wiktionary beˈvoːnən | DE-B1 words | 2026-12-13 |
+| de-6634 | housing | ipa | engine ɡaˈʁaːɡə differs from Wiktionary ɡaˈʁaːʒə or ɡaˈʁaːʃə | DE-B1 words | 2026-12-13 |
+| de-6637 | housing | ipa | engine eˈtaːɡə differs from Wiktionary eˈtaːʒə | DE-B1 words | 2026-12-13 |
+| de-6638 | housing | ipa | engine ˈaɪɡəntʊm differs from Wiktionary ˈaɪɡəntuːm | DE-B1 words | 2026-12-13 |
+| de-6649 | housing | ipa | engine kaʊˈtsjoːn differs from Wiktionary kaʊ̯ˈt͡si̯oːn | DE-B1 words | 2026-12-13 |
+| de-6651 | housing | ipa | engine ˈɪmɔbiliː differs from Wiktionary ɪmoˈbiːli̯ə | DE-B1 words | 2026-12-13 |
+| de-6657 | housing | ipa | engine ˈmeːɐ̯familiːnhaʊs differs from Wiktionary ˈmeːɐ̯famiːli̯ənˌhaʊ̯s | DE-B1 words | 2026-12-13 |
+| de-6658 | housing | ipa | engine ˈkʏndiɡʊŋsfʁɪst differs from Wiktionary ˈkʏndɪɡʊŋsˌfʁɪst | DE-B1 words | 2026-12-13 |
+| de-6660 | housing | ipa | engine ˈaɪnfamiliːnhaʊs differs from Wiktionary ˈaɪ̯nfamiːli̯ənˌhaʊ̯s | DE-B1 words | 2026-12-13 |
+| de-6675 | emergencies | ipa | engine ˈɛksplɔziɔn differs from Wiktionary ɛks.ploˈzjoːn | DE-B1 words | 2026-12-13 |
+| de-6692 | emergencies | ipa | engine fɛɐ̯ˈbant differs from Wiktionary ferˈbant | DE-B1 words | 2026-12-13 |
+| de-6700 | law | ipa | engine fɛɐ̯ˈuːɐ̯taɪlən differs from Wiktionary fərˈu(ː)rˌtaɪ̯lən or fɛr- | DE-B1 words | 2026-12-13 |
+| de-6712 | law | ipa | engine fɛɐ̯ˈbʁɛçən differs from Wiktionary fərˈbrɛçən or fɛr- | DE-B1 words | 2026-12-13 |
+| de-6730 | law | ipa | engine ˈɪləɡaːl differs from Wiktionary ˈɪleɡaːl | DE-B1 words | 2026-12-13 |
+| de-6764 | verbs-4 | ipa | engine fɛɐ̯ˈlasən differs from Wiktionary fərˈlasən or fɛr- | DE-B1 words | 2026-12-13 |
+| de-6765 | verbs-4 | ipa | engine fɛɐ̯ˈʃpʁɛçən differs from Wiktionary fərˈʃprɛçən or fɛr- | DE-B1 words | 2026-12-13 |
+| de-6769 | verbs-4 | ipa | engine fɛɐ̯ˈɡeːbən differs from Wiktionary fərˈɡeːbən or fɛr- | DE-B1 words | 2026-12-13 |
+| de-6773 | verbs-4 | ipa | engine fɛɐ̯ˈɛndɐn differs from Wiktionary fərˈɛndərn or fɛr- | DE-B1 words | 2026-12-13 |
+| de-6775 | verbs-4 | ipa | engine fɛɐ̯ˈvandəln differs from Wiktionary fərˈvandəln or fɛr- | DE-B1 words | 2026-12-13 |
+| de-6798 | abstract-words | ipa | engine ˈmøːɡlɪçkaɪt differs from Wiktionary ˈmøːklɪçˌkaɪ̯t | DE-B1 words | 2026-12-13 |
+| de-6812 | abstract-words | ipa | engine ˈaʊfmɐkzaːmkaɪt differs from Wiktionary ˈaʊ̯fˌmɛʁkzaːmkaɪ̯t | DE-B1 words | 2026-12-13 |
+| de-6815 | abstract-words | ipa | engine ɛɐ̯ˈɪnəʁʊŋ differs from Wiktionary ɛɐˈʔɪnəʁʊŋ(k) or ɛɐˈʁɪnəʁʊŋ | DE-B1 words | 2026-12-13 |
+| de-6858 | money | ipa | engine ˈaktiː differs from Wiktionary ˈak.tsi̯ə | DE-B1 words | 2026-12-13 |
+| de-6862 | money | ipa | engine ˈklaɪnɡəlt differs from Wiktionary ˈklaɪ̯nˌɡɛlt | DE-B1 words | 2026-12-13 |
+| de-6863 | money | ipa | engine ˈtaʃənɡəlt differs from Wiktionary ˈtaʃn̩ˌɡɛlt or ˈtaʃənˌɡɛlt | DE-B1 words | 2026-12-13 |
+| de-6864 | money | ipa | engine bʊtˈɡeːt differs from Wiktionary byˈd͡ʒeː | DE-B1 words | 2026-12-13 |
+| de-6868 | literature | ipa | engine ˈyːbɐzɛtsən differs from Wiktionary ˌyːbərˈzɛtsən | DE-B1 words | 2026-12-13 |
+| de-6872 | literature | ipa | engine ˈyːbɐzɛtsʊŋ differs from Wiktionary ˌyːbɐˈzɛtsʊŋ(k) | DE-B1 words | 2026-12-13 |
+| de-6876 | literature | ipa | engine ˈʃʁɪftʃtəlɐ differs from Wiktionary ˈʃʁɪftˌʃtɛlɐ | DE-B1 words | 2026-12-13 |
+| de-6880 | literature | ipa | engine litəʁaˈtuːɐ̯ differs from Wiktionary lɪtəraˈtuːr | DE-B1 words | 2026-12-13 |
+| de-6883 | literature | ipa | engine ˈdɪçtəʁɪn differs from Wiktionary ˈdɪçtɐʁɪn | DE-B1 words | 2026-12-13 |
+| de-6919 | verbs-5 | ipa | engine bəˈʃtɛːtiɡən differs from Wiktionary bəˈʃtɛːtɪɡən or bəˈʃteːtɪɡən | DE-B1 words | 2026-12-13 |
+| de-6924 | verbs-5 | ipa | engine ɛɐ̯ˈaɪknən differs from Wiktionary ɛʁˈaɪ̯ɡnən | DE-B1 words | 2026-12-13 |
+| de-6926 | verbs-5 | ipa | engine ˈɔʁtnən differs from Wiktionary ˈɔʁdnən | DE-B1 words | 2026-12-13 |
+| de-6929 | verbs-5 | ipa | engine ˈʊntɐbʁəçən differs from Wiktionary ʊntərˈbrɛçən | DE-B1 words | 2026-12-13 |
+| de-6938 | verbs-5 | ipa | engine fɛɐ̯ˈlaʊfən differs from Wiktionary fɛɐ̯ˈlau̯fən | DE-B1 words | 2026-12-13 |
+| de-6943 | verbs-5 | ipa | engine ˈablaʊfən differs from Wiktionary ˈʔaplaʊ̯fɱ̩ or ˈʔaplaʊ̯fən | DE-B1 words | 2026-12-13 |
+| de-6948 | verbs-5 | ipa | engine ˈɛndlɪç differs from Wiktionary ˈɛntlɪç | DE-B1 words | 2026-12-13 |
+| de-6956 | verbs-5 | ipa | engine vɛːʁɛnˈdɛsən differs from Wiktionary vɛːʁəntˈdɛsn̩ or vɛːʁɛnt- | DE-B1 words | 2026-12-13 |
+| de-6958 | varieties | ipa | engine ˈaʊspʁaːxə differs from Wiktionary ˈaʊ̯sʃpʁaːxə or ˈaʊ̯sʃpʁaːxɛ | DE-B1 words | 2026-12-13 |
+| de-6970 | varieties | ipa | engine ˈʁeːdəvəndʊŋ differs from Wiktionary ˈʁeːdəˌvɛndʊŋ | DE-B1 words | 2026-12-13 |
+| de-6971 | varieties | ipa | engine ɡəˈbɛːɐ̯dɛnʃpʁaːxə differs from Wiktionary ɡəˈbɛːɐ̯dn̩ˌʃpʁaːxə or -ˈbeːɐ̯- | DE-B1 words | 2026-12-13 |
+| de-6973 | varieties | ipa | engine ˈœstɐaɪçɐ differs from Wiktionary ˈøːstəʁaɪçɐ or ˈøːstɐʁaɪçɐ | DE-B1 words | 2026-12-13 |
+| de-6979 | varieties | ipa | engine ˈeːɐ̯dapfəl differs from Wiktionary ˈeːɐ̯tˌʔa.p͡fl̩ | DE-B1 words | 2026-12-13 |
+| de-6984 | varieties | ipa | engine ˈmʊndaːɐ̯t differs from Wiktionary ˈmʊntˌʔaːɐ̯t | DE-B1 words | 2026-12-13 |
+| de-6987 | varieties | ipa | engine ˈfeːlo differs from Wiktionary ˈveːlo | DE-B1 words | 2026-12-13 |
+| de-6989 | varieties | ipa | engine ˈʃlaːɡoːbɐs differs from Wiktionary ˈʃlaːkˌʔoːbɐs | DE-B1 words | 2026-12-13 |
+| unit-level | daily-life | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | clothes | ipa | 2 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | weather | ipa | 2 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | things | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | shopping | ipa | 11 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | eating-out | ipa | 8 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | cooking | ipa | 10 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | school | ipa | 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | hobbies | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | illness | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | chores | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | appearance | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | verbs-3 | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | phone | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | journey | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | nature | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | adjectives-2 | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | workplace | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | geography | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | health | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | feelings | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | news | ipa | 9 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | opinions | ipa | 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | travel | ipa | 15 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | services | ipa | 8 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | government | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | technology | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | careers | ipa | 8 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | environment | ipa | 15 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | cinema | ipa | 19 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | arts | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | history | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | festivals | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | weddings | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | sports | ipa | 12 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | relationships | ipa | 9 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | housing | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | emergencies | ipa | 2 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | law | ipa | 9 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | verbs-4 | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | abstract-words | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | money | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | literature | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | verbs-5 | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | varieties | ipa | 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| course-wide | B1 words (de-5000 to de-6999) | method | Words, glosses, genders, plurals and notes come only from the German entries of English Wiktionary; the chosen themes and the cut to a few words per unit are the builder's; no example sentences; none checked by a German speaker | DE-B1 words | 2026-12-13 |

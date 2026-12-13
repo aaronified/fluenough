@@ -1,0 +1,461 @@
+schema: 1
+id: "de-literature"
+part: "core"
+kind: "vocab"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org German entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "literature"
+tags: ["unreviewed"]
+cards:
+  - id: "de-6868"
+    target: "übersetzen"
+    ipa: "ˈyːbɐzɛtsən"
+    pos: "verb"
+    tags: ["literature"]
+    bases: "self"
+  - id: "de-6869"
+    target: "dichten"
+    ipa: "ˈdɪçtən"
+    pos: "verb"
+    tags: ["literature"]
+    bases: "self"
+  - id: "de-6870"
+    target: "blättern"
+    ipa: "ˈblɛtɐn"
+    pos: "verb"
+    tags: ["literature"]
+    bases: "self"
+  - id: "de-6871"
+    target: "vorlesen"
+    ipa: "ˈfoːɐ̯leːzən"
+    pos: "verb"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6872"
+    target: "Übersetzung"
+    ipa: "ˈyːbɐzɛtsʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Übersetzungen" }]
+  - id: "de-6873"
+    target: "Sage"
+    ipa: "ˈzaːɡə"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Sagen" }]
+  - id: "de-6874"
+    target: "Thema"
+    ipa: "ˈteːma"
+    pos: "noun"
+    gender: "n"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Themen" }]
+  - id: "de-6875"
+    target: "Dichter"
+    ipa: "ˈdɪçtɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Dichter" }]
+  - id: "de-6876"
+    target: "Schriftsteller"
+    ipa: "ˈʃʁɪftʃtəlɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schriftsteller" }]
+  - id: "de-6877"
+    target: "Gedicht"
+    ipa: "ɡəˈdɪçt"
+    pos: "noun"
+    gender: "n"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gedichte" }]
+  - id: "de-6878"
+    target: "Titel"
+    ipa: "ˈtiːtəl"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Titel" }]
+  - id: "de-6879"
+    target: "Autor"
+    ipa: "ˈaʊtoːɐ̯"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Autoren" }]
+  - id: "de-6880"
+    target: "Literatur"
+    ipa: "litəʁaˈtuːɐ̯"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Literaturen" }]
+  - id: "de-6881"
+    target: "Märchen"
+    ipa: "ˈmɛːɐ̯çən"
+    pos: "noun"
+    gender: "n"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Märchen" }]
+  - id: "de-6882"
+    target: "Schriftstellerin"
+    ipa: "ˈʃʁɪftstələʁɪn"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schriftstellerinnen" }]
+  - id: "de-6883"
+    target: "Dichterin"
+    ipa: "ˈdɪçtəʁɪn"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Dichterinnen" }]
+  - id: "de-6884"
+    target: "Hexe"
+    ipa: "ˈhɛksə"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Hexen" }]
+  - id: "de-6885"
+    target: "Held"
+    ipa: "hɛlt"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Helden" }]
+  - id: "de-6886"
+    target: "Kapitel"
+    ipa: "kaˈpɪtəl"
+    pos: "noun"
+    gender: "n"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kapitel" }]
+  - id: "de-6887"
+    target: "Ausgabe"
+    ipa: "ˈaʊsɡaːbə"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Ausgaben" }]
+  - id: "de-6888"
+    target: "Handlung"
+    ipa: "ˈhandlʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Handlungen" }]
+  - id: "de-6889"
+    target: "Drache"
+    ipa: "ˈdʁaxə"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Drachen" }]
+  - id: "de-6890"
+    target: "Erzählung"
+    ipa: "ɛɐ̯ˈtsɛːlʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Erzählungen" }]
+  - id: "de-6891"
+    target: "Tagebuch"
+    ipa: "ˈtaːɡəbʊx"
+    pos: "noun"
+    gender: "n"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Tagebücher" }]
+  - id: "de-6892"
+    target: "Inhalt"
+    ipa: "ˈɪnhalt"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Inhalte" }]
+  - id: "de-6893"
+    target: "Heldin"
+    ipa: "ˈhɛldɪn"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Heldinnen" }]
+  - id: "de-6894"
+    target: "Zeile"
+    ipa: "ˈtsaɪlə"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Zeilen" }]
+  - id: "de-6895"
+    target: "Riese"
+    ipa: "ˈʁiːzə"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Riesen" }]
+  - id: "de-6896"
+    target: "Absatz"
+    ipa: "ˈapzats"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Absätze" }]
+  - id: "de-6897"
+    target: "Verfasser"
+    ipa: "fɛɐ̯ˈfasɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Verfasser" }]
+  - id: "de-6898"
+    target: "Auflage"
+    ipa: "ˈaʊflaːɡə"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Auflagen" }]
+  - id: "de-6899"
+    target: "Theaterstück"
+    ipa: "teˈaːtɐʃtʏk"
+    pos: "noun"
+    gender: "n"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Theaterstücke" }]
+  - id: "de-6900"
+    target: "Vers"
+    ipa: "fɛʁs"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Verse" }]
+  - id: "de-6901"
+    target: "Hauptfigur"
+    ipa: "ˈhaʊptfiɡuːɐ̯"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Hauptfiguren" }]
+  - id: "de-6902"
+    target: "Reim"
+    ipa: "ʁaɪm"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Reime" }]
+  - id: "de-6903"
+    target: "Fabel"
+    ipa: "ˈfaːbəl"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Fabeln" }]
+  - id: "de-6904"
+    target: "Biografie"
+    ipa: "bioɡʁaˈfiː"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Biografien" }]
+  - id: "de-6905"
+    target: "Verlag"
+    ipa: "fɛɐ̯ˈlaːk"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Verlage" }]
+  - id: "de-6906"
+    target: "Bestseller"
+    ipa: "bəʃtˈzɛlɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Bestseller" }]
+  - id: "de-6907"
+    target: "Lexikon"
+    ipa: "ˈlɛksikɔn"
+    pos: "noun"
+    gender: "n"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Lexika" }]
+  - id: "de-6908"
+    target: "klassisch"
+    ipa: "ˈklasɪʃ"
+    pos: "adj"
+    tags: ["literature"]
+    bases: "self"
+  - id: "de-6909"
+    target: "Strophe"
+    ipa: "ˈʃtʁoːfə"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Strophen" }]
+  - id: "de-6910"
+    target: "Lyrik"
+    ipa: "ˈlyːʁɪk"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6911"
+    target: "Schauplatz"
+    ipa: "ˈʃaʊplats"
+    pos: "noun"
+    gender: "m"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schauplätze" }]
+  - id: "de-6912"
+    target: "Autobiografie"
+    ipa: "ˈaʊtɔbiɔɡʁafiː"
+    pos: "noun"
+    gender: "f"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Autobiografien" }]
+  - id: "de-6913"
+    target: "Taschenbuch"
+    ipa: "ˈtaʃənbʊx"
+    pos: "noun"
+    gender: "n"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Taschenbücher" }]
+  - id: "de-6914"
+    target: "Märchenbuch"
+    ipa: "ˈmɛʁçənbuːx"
+    pos: "noun"
+    gender: "n"
+    tags: ["literature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Märchenbücher" }]

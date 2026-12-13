@@ -1,0 +1,269 @@
+schema: 1
+id: "de-money"
+part: "core"
+kind: "vocab"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org German entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "money"
+tags: ["unreviewed"]
+cards:
+  - id: "de-6839"
+    target: "zahlen"
+    ipa: "ˈtsaːlən"
+    pos: "verb"
+    tags: ["money"]
+    bases: "self"
+  - id: "de-6840"
+    target: "schulden"
+    ipa: "ˈʃʊldən"
+    pos: "verb"
+    tags: ["money"]
+    bases: "self"
+  - id: "de-6841"
+    target: "spenden"
+    ipa: "ˈʃpɛndən"
+    pos: "verb"
+    tags: ["money"]
+    bases: "self"
+  - id: "de-6842"
+    target: "wechseln"
+    ipa: "ˈvɛksəln"
+    pos: "verb"
+    tags: ["money"]
+    bases: "self"
+  - id: "de-6843"
+    target: "ausgeben"
+    ipa: "ˈaʊsɡeːbən"
+    pos: "verb"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6844"
+    target: "Geld"
+    ipa: "ɡɛlt"
+    pos: "noun"
+    gender: "n"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gelder" }]
+  - id: "de-6845"
+    target: "Dollar"
+    ipa: "ˈdɔlaʁ"
+    pos: "noun"
+    gender: "m"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Dollars" }]
+  - id: "de-6846"
+    target: "Schulden"
+    ipa: "ˈʃʊldən"
+    pos: "noun"
+    gender: "f"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6847"
+    target: "arm"
+    ipa: "aʁm"
+    pos: "adj"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6848"
+    target: "Armut"
+    ipa: "ˈaʁmuːt"
+    pos: "noun"
+    gender: "f"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6849"
+    target: "Vermögen"
+    ipa: "fɛɐ̯ˈmøːɡən"
+    pos: "noun"
+    gender: "n"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Vermögen" }]
+  - id: "de-6850"
+    target: "Münze"
+    ipa: "ˈmʏntsə"
+    pos: "noun"
+    gender: "f"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Münzen" }]
+  - id: "de-6851"
+    target: "Reichtum"
+    ipa: "ˈʁaɪçtuːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Reichtümer" }]
+  - id: "de-6852"
+    target: "Verlust"
+    ipa: "fɛɐ̯ˈlʊst"
+    pos: "noun"
+    gender: "m"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Verluste" }]
+  - id: "de-6853"
+    target: "Gewinn"
+    ipa: "ɡəˈvɪn"
+    pos: "noun"
+    gender: "m"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gewinne" }]
+  - id: "de-6854"
+    target: "kostenlos"
+    ipa: "ˈkɔstənloːs"
+    pos: "adj"
+    tags: ["money"]
+    bases: "self"
+  - id: "de-6855"
+    target: "Schein"
+    ipa: "ʃaɪn"
+    pos: "noun"
+    gender: "m"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Scheine" }]
+  - id: "de-6856"
+    target: "Kredit"
+    ipa: "kʁeˈdiːt"
+    pos: "noun"
+    gender: "m"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kredite" }]
+  - id: "de-6857"
+    target: "Scheck"
+    ipa: "ʃɛk"
+    pos: "noun"
+    gender: "m"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schecks" }]
+  - id: "de-6858"
+    target: "Aktie"
+    ipa: "ˈaktiː"
+    pos: "noun"
+    gender: "f"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Aktien" }]
+  - id: "de-6859"
+    target: "Spende"
+    ipa: "ˈʃpɛndə"
+    pos: "noun"
+    gender: "f"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Spenden" }]
+  - id: "de-6860"
+    target: "gratis"
+    ipa: "ˈɡʁaːtɪs"
+    pos: "adv"
+    tags: ["money"]
+    bases: "self"
+  - id: "de-6861"
+    target: "Betrag"
+    ipa: "bəˈtʁaːk"
+    pos: "noun"
+    gender: "m"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Beträge" }]
+  - id: "de-6862"
+    target: "Kleingeld"
+    ipa: "ˈklaɪnɡəlt"
+    pos: "noun"
+    gender: "n"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6863"
+    target: "Taschengeld"
+    ipa: "ˈtaʃənɡəlt"
+    pos: "noun"
+    gender: "n"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Taschengelder" }]
+  - id: "de-6864"
+    target: "Budget"
+    ipa: "bʊtˈɡeːt"
+    pos: "noun"
+    gender: "n"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Budgets" }]
+  - id: "de-6865"
+    target: "Wechselkurs"
+    ipa: "ˈvɛksəlkʊʁs"
+    pos: "noun"
+    gender: "m"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Wechselkurse" }]
+  - id: "de-6866"
+    target: "Mahnung"
+    ipa: "ˈmaːnʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Mahnungen" }]
+  - id: "de-6867"
+    target: "Banknote"
+    ipa: "ˈbaŋknoːtə"
+    pos: "noun"
+    gender: "f"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Banknoten" }]

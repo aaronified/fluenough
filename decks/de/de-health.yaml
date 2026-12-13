@@ -1,0 +1,495 @@
+schema: 1
+id: "de-health"
+part: "core"
+kind: "vocab"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org German entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "health"
+tags: ["unreviewed"]
+cards:
+  - id: "de-5841"
+    target: "rauchen"
+    ipa: "ˈʁaʊxən"
+    pos: "verb"
+    tags: ["health"]
+    bases: "self"
+  - id: "de-5842"
+    target: "atmen"
+    ipa: "ˈaːtmən"
+    pos: "verb"
+    tags: ["health"]
+    bases: "self"
+  - id: "de-5843"
+    target: "dehnen"
+    ipa: "ˈdeːnən"
+    pos: "verb"
+    tags: ["health"]
+    bases: "self"
+  - id: "de-5844"
+    target: "zunehmen"
+    ipa: "ˈtsuːneːmən"
+    pos: "verb"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5845"
+    target: "Ruhe"
+    ipa: "ˈʁuːə"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5846"
+    target: "Gesundheit"
+    ipa: "ɡəˈzʊnthaɪt"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5847"
+    target: "Schlaf"
+    ipa: "ʃlaːf"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schläfe" }]
+  - id: "de-5848"
+    target: "Bewegung"
+    ipa: "bəˈveːɡʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Bewegungen" }]
+  - id: "de-5849"
+    target: "Alkohol"
+    ipa: "ˈalkoːoːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Alkohole" }]
+  - id: "de-5850"
+    target: "Gehirn"
+    ipa: "ɡəˈhɪʁn"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gehirne" }]
+  - id: "de-5851"
+    target: "Knochen"
+    ipa: "ˈknɔxən"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Knochen" }]
+  - id: "de-5852"
+    target: "Diät"
+    ipa: "diˈɛːt"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Diäten" }]
+  - id: "de-5853"
+    target: "Nerv"
+    ipa: "nɛʁf"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Nerven" }]
+  - id: "de-5854"
+    target: "Sucht"
+    ipa: "zʊxt"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Süchte" }]
+  - id: "de-5855"
+    target: "Stress"
+    ipa: "ʃtʁɛs"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Stresse" }]
+  - id: "de-5856"
+    target: "Ernährung"
+    ipa: "ɛɐ̯ˈnɛːʁʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5857"
+    target: "Leber"
+    ipa: "ˈleːbɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Lebern" }]
+  - id: "de-5858"
+    target: "Erholung"
+    ipa: "ɛɐ̯ˈhoːlʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Erholungen" }]
+  - id: "de-5859"
+    target: "Lunge"
+    ipa: "ˈlʊŋə"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Lungen" }]
+  - id: "de-5860"
+    target: "Ausdauer"
+    ipa: "ˈaʊsdaʊɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5861"
+    target: "Therapie"
+    ipa: "teʁaˈpiː"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Therapien" }]
+  - id: "de-5862"
+    target: "Knöchel"
+    ipa: "ˈknœçəl"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Knöchel" }]
+  - id: "de-5863"
+    target: "Nacken"
+    ipa: "ˈnakən"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Nacken" }]
+  - id: "de-5864"
+    target: "Vitamin"
+    ipa: "fitaˈmiːn"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Vitamine" }]
+  - id: "de-5865"
+    target: "Muskel"
+    ipa: "ˈmʊskəl"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Muskeln" }]
+  - id: "de-5866"
+    target: "Schweiß"
+    ipa: "ʃvaɪs"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schweiße" }]
+  - id: "de-5867"
+    target: "Versicherung"
+    ipa: "fɛɐ̯ˈzɪçəʁʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Versicherungen" }]
+  - id: "de-5868"
+    target: "Puls"
+    ipa: "pʊls"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Pulse" }]
+  - id: "de-5869"
+    target: "Heilung"
+    ipa: "ˈhaɪlʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Heilungen" }]
+  - id: "de-5870"
+    target: "fit"
+    ipa: "fiːt"
+    pos: "adj"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5871"
+    target: "Fitnessstudio"
+    ipa: "ˈfɪtnɛsʃtuːdio"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Fitnessstudios" }]
+  - id: "de-5872"
+    target: "Training"
+    ipa: "ˈtʁaɪnɪŋ"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Trainings" }]
+  - id: "de-5873"
+    target: "Impfung"
+    ipa: "ˈɪmpfʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Impfungen" }]
+  - id: "de-5874"
+    target: "ungesund"
+    ipa: "ˈʊŋəzʊnt"
+    pos: "adj"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5875"
+    target: "Massage"
+    ipa: "maˈsaːɡə"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Massagen" }]
+  - id: "de-5876"
+    target: "Nichtraucher"
+    ipa: "ˈnɪçtʁaʊxɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Nichtraucher" }]
+  - id: "de-5877"
+    target: "Fett"
+    ipa: "fɛt"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Fette" }]
+  - id: "de-5878"
+    target: "Yoga"
+    ipa: "ˈjoːɡa"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5879"
+    target: "Niere"
+    ipa: "ˈniːʁə"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Nieren" }]
+  - id: "de-5880"
+    target: "Eiweiß"
+    ipa: "ˈaɪvaɪs"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Eiweiße" }]
+  - id: "de-5881"
+    target: "Hausarzt"
+    ipa: "ˈhaʊzaʁtst"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Hausärzte" }]
+  - id: "de-5882"
+    target: "Vorsorge"
+    ipa: "ˈfoːɐ̯zɔʁɡə"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Vorsorgen" }]
+  - id: "de-5883"
+    target: "Kreislauf"
+    ipa: "ˈkʁaɪslaʊf"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kreisläufe" }]
+  - id: "de-5884"
+    target: "Gelenk"
+    ipa: "ɡəˈlɛŋk"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gelenke" }]
+  - id: "de-5885"
+    target: "Fitness"
+    ipa: "ˈfɪtnəs"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5886"
+    target: "Atmung"
+    ipa: "ˈaːtmʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Atmungen" }]
+  - id: "de-5887"
+    target: "Krankenkasse"
+    ipa: "ˈkʁaŋkəŋkasə"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Krankenkassen" }]
+  - id: "de-5888"
+    target: "Cholesterin"
+    ipa: "ˈkoːləstəʁɪn"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5889"
+    target: "Facharzt"
+    ipa: "ˈfaxaʁtst"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Fachärzte" }]
+  - id: "de-5890"
+    target: "Ballaststoff"
+    ipa: "ˈbalastʃtɔf"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Ballaststoffe" }]
+  - id: "de-5891"
+    target: "Kondition"
+    ipa: "kɔndiˈtsjoːn"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Konditionen" }]

@@ -1,0 +1,292 @@
+schema: 1
+id: "de-law"
+part: "core"
+kind: "vocab"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org German entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "law"
+tags: ["unreviewed"]
+cards:
+  - id: "de-6697"
+    target: "töten"
+    ipa: "ˈtøːtən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6698"
+    target: "erlauben"
+    ipa: "ɛɐ̯ˈlaʊbən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6699"
+    target: "bestrafen"
+    ipa: "bəˈʃtʁaːfən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6700"
+    target: "verurteilen"
+    ipa: "fɛɐ̯ˈuːɐ̯taɪlən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6701"
+    target: "verhaften"
+    ipa: "fɛɐ̯ˈhaftən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6702"
+    target: "leugnen"
+    ipa: "ˈlɔɪknən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6703"
+    target: "verklagen"
+    ipa: "fɛɐ̯ˈklaːɡən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6704"
+    target: "verbieten"
+    ipa: "fɛɐ̯ˈbiːtən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6705"
+    target: "beweisen"
+    ipa: "bəˈvaɪzən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6706"
+    target: "betrügen"
+    ipa: "bəˈtʁyːɡən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6707"
+    target: "gestehen"
+    ipa: "ɡəˈʃteːən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6708"
+    target: "freisprechen"
+    ipa: "ˈfʁaɪspʁəçən"
+    pos: "verb"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6709"
+    target: "festnehmen"
+    ipa: "ˈfɛstneːmən"
+    pos: "verb"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6710"
+    target: "anzeigen"
+    ipa: "ˈantsaɪɡən"
+    pos: "verb"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6711"
+    target: "Pflicht"
+    ipa: "pflɪçt"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Pflichten" }]
+  - id: "de-6712"
+    target: "Verbrechen"
+    ipa: "fɛɐ̯ˈbʁɛçən"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Verbrechen" }]
+  - id: "de-6713"
+    target: "Gefängnis"
+    ipa: "ɡəˈfɛŋnɪs"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gefängnisse" }]
+  - id: "de-6714"
+    target: "Erlaubnis"
+    ipa: "ɛɐ̯ˈlaʊpnɪs"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Erlaubnisse" }]
+  - id: "de-6715"
+    target: "Strafe"
+    ipa: "ˈʃtʁaːfə"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Strafen" }]
+  - id: "de-6716"
+    target: "schuldig"
+    ipa: "ˈʃʊldɪç"
+    pos: "adj"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6717"
+    target: "Aussage"
+    ipa: "ˈaʊszaːɡə"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Aussagen" }]
+  - id: "de-6718"
+    target: "unschuldig"
+    ipa: "ˈʊnʃʊldɪç"
+    pos: "adj"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6719"
+    target: "Unschuld"
+    ipa: "ˈʊnʃʊlt"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6720"
+    target: "schwören"
+    ipa: "ˈʃvøːʁən"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6721"
+    target: "Mord"
+    ipa: "mɔʁt"
+    pos: "noun"
+    gender: "m"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Morde" }]
+  - id: "de-6722"
+    target: "Urteil"
+    ipa: "ˈʊʁtaɪl"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Urteile" }]
+  - id: "de-6723"
+    target: "Prozess"
+    ipa: "pʁoˈtsɛs"
+    pos: "noun"
+    gender: "m"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Prozesse" }]
+  - id: "de-6724"
+    target: "Klage"
+    ipa: "ˈklaːɡə"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Klagen" }]
+  - id: "de-6725"
+    target: "Verfahren"
+    ipa: "fɛɐ̯ˈfaːʁən"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Verfahren" }]
+  - id: "de-6726"
+    target: "Verhandlung"
+    ipa: "fɛɐ̯ˈhandlʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Verhandlungen" }]
+  - id: "de-6727"
+    target: "Staatsbürger"
+    ipa: "ˈʃtaːtsbʏʁɡɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Staatsbürger" }]
+  - id: "de-6728"
+    target: "Angeklagter"
+    ipa: "ˈanɡəklaktɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Angeklagte" }]
+  - id: "de-6729"
+    target: "Haft"
+    ipa: "haft"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6730"
+    target: "illegal"
+    ipa: "ˈɪləɡaːl"
+    pos: "adj"
+    tags: ["law"]
+    bases: "self"
+  - id: "de-6731"
+    target: "Betrug"
+    ipa: "bəˈtʁuːk"
+    pos: "noun"
+    gender: "m"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Betrüge" }]

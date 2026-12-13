@@ -1,0 +1,396 @@
+schema: 1
+id: "de-weather"
+part: "core"
+kind: "vocab"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org German entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "weather"
+tags: ["unreviewed"]
+cards:
+  - id: "de-5164"
+    target: "regnen"
+    ipa: "ˈʁeːknən"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5165"
+    target: "wehen"
+    ipa: "ˈveːən"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5166"
+    target: "schwitzen"
+    ipa: "ˈʃvɪtsən"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5167"
+    target: "donnern"
+    ipa: "ˈdɔnɐn"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5168"
+    target: "frieren"
+    ipa: "ˈfʁiːʁən"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5169"
+    target: "scheinen"
+    ipa: "ˈʃaɪnən"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5170"
+    target: "schneien"
+    ipa: "ˈʃnaɪən"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5171"
+    target: "Sonne"
+    ipa: "ˈzɔnə"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Sonnen" }]
+  - id: "de-5172"
+    target: "Himmel"
+    ipa: "ˈhɪməl"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Himmel" }]
+  - id: "de-5173"
+    target: "Wetter"
+    ipa: "ˈvɛtɐ"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Wetter" }]
+  - id: "de-5174"
+    target: "Regen"
+    ipa: "ˈʁeːɡən"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Regen" }]
+  - id: "de-5175"
+    target: "Luft"
+    ipa: "lʊft"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Lüfte" }]
+  - id: "de-5176"
+    target: "Eis"
+    ipa: "aɪs"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Eis" }]
+  - id: "de-5177"
+    target: "Wind"
+    ipa: "vɪnt"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Winde" }]
+  - id: "de-5178"
+    target: "Schnee"
+    ipa: "ʃneː"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5179"
+    target: "Schatten"
+    ipa: "ˈʃatən"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schatten" }]
+  - id: "de-5180"
+    target: "Wolke"
+    ipa: "ˈvɔlkə"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Wolken" }]
+  - id: "de-5181"
+    target: "Kälte"
+    ipa: "ˈkɛltə"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5182"
+    target: "Hitze"
+    ipa: "ˈhɪtsə"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5183"
+    target: "Temperatur"
+    ipa: "tɛmpəʁaˈtuːɐ̯"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Temperaturen" }]
+  - id: "de-5184"
+    target: "Nebel"
+    ipa: "ˈneːbəl"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Nebel" }]
+  - id: "de-5185"
+    target: "Sturm"
+    ipa: "ʃtʊʁm"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Stürme" }]
+  - id: "de-5186"
+    target: "nass"
+    ipa: "nas"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5187"
+    target: "Klima"
+    ipa: "ˈkliːma"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Klimata" }]
+  - id: "de-5188"
+    target: "Blitz"
+    ipa: "blɪts"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Blitze" }]
+  - id: "de-5189"
+    target: "Gewitter"
+    ipa: "ɡəˈvɪtɐ"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gewitter" }]
+  - id: "de-5190"
+    target: "Regenbogen"
+    ipa: "ˈʁeːɡənboːɡən"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Regenbogen" }]
+  - id: "de-5191"
+    target: "trocken"
+    ipa: "ˈtʁɔkən"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5192"
+    target: "Donner"
+    ipa: "ˈdɔnɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Donner" }]
+  - id: "de-5193"
+    target: "kühl"
+    ipa: "kyːl"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5194"
+    target: "Sonnenuntergang"
+    ipa: "ˈzɔnənʊntɐɡaŋ"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Sonnenuntergänge" }]
+  - id: "de-5195"
+    target: "Sonnenschein"
+    ipa: "ˈzɔnənʃaɪn"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5196"
+    target: "Dürre"
+    ipa: "ˈdʏʁə"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Dürren" }]
+  - id: "de-5197"
+    target: "mild"
+    ipa: "mɪlt"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5198"
+    target: "feucht"
+    ipa: "fɔɪçt"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5199"
+    target: "Sonnenaufgang"
+    ipa: "ˈzɔnənaʊfɡaŋ"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Sonnenaufgänge" }]
+  - id: "de-5200"
+    target: "Wettervorhersage"
+    ipa: "ˈvɛtɐvoːɐ̯heːɐ̯zaːɡə"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Wettervorhersagen" }]
+  - id: "de-5201"
+    target: "Frost"
+    ipa: "fʁɔst"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Fröste" }]
+  - id: "de-5202"
+    target: "windig"
+    ipa: "ˈvɪndɪç"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5203"
+    target: "sonnig"
+    ipa: "ˈzɔnɪç"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "de-5204"
+    target: "Hochwasser"
+    ipa: "ˈhoːxvasɐ"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Hochwasser" }]
+  - id: "de-5205"
+    target: "Überschwemmung"
+    ipa: "ˈyːbɐʃvəmʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Überschwemmungen" }]
+  - id: "de-5206"
+    target: "Schneemann"
+    ipa: "ˈʃneːman"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schneemänner" }]
+  - id: "de-5207"
+    target: "Schneeflocke"
+    ipa: "ˈʃneːflɔkə"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schneeflocken" }]
+  - id: "de-5208"
+    target: "heiter"
+    ipa: "ˈhaɪtɐ"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
