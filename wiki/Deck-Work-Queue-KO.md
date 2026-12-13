@@ -81,3 +81,21 @@ Card id ranges used: 5000 to 5999 (#2065), 6000 to 6999 (#2066).
 - Culture decks: not started; sourced material is needed (72 cards on the app measure).
 - No example sentences on the new word cards (Wiktionary glosses only), so no sentences decks.
 - Words are not checked by a Korean speaker.
+
+### 6b. Second pass, 2026-12-13 (after #2065 to #2068 merged)
+
+Sources used, all reachable and read: en.wikipedia.org 'Korean grammar', 'Korean verbs', 'Korean honorifics', 'Korean speech levels', 'Korean phonology'; en.wiktionary.org via the kaikki dump (conjugation tables, ending entries, "passive of"/"causative of" senses, pronunciation respelling `hangeul`); Tatoeba (downloads.tatoeba.org per-language exports, CC BY 2.0 FR). Method: a form is copied from a Wiktionary table, or an attested ending is attached to such a form; readings and IPA from `tools/transcribe.py ko`; nothing composed. Each PR got one Sonnet review and its blocking findings were fixed.
+
+| PR | What |
+|---|---|
+| #2068 | Top-up of 22 thin word units (392 cards after review drops) |
+| #2070 | Grammar units 50, 57, 62, 79, 87, 90, 92, 96, 106, 109, 114, 119, 122 and 135 (29 decks) |
+| #2072 | 37 sentences decks, 485 Tatoeba sentences whose every word maps to a card |
+
+Still planned, with the reason:
+
+- Grammar units 63, 66, 67, 70, 72, 77, 81, 86, 101, 111, 117 and 125 (the remaining 12 grammar units): at least one topic has no reachable source for its rule or ending (for example `-(으)ㄹ 수 있다`, `-(으)ㄴ 적이 있다`, `-것 같다`, `-기 전에`, `-ㄴ 후에`, `-기 위해서`, `-을게요`, `-지요`, `-아 두다`, `-(으)면 안 돼요`, the comparison particles `보다` and `제일`): Wikipedia's grammar pages do not state them and the Wiktionary pages could not be fetched at the polite rate (rate limited). The unit is left planned rather than half-built.
+- Passive and causative decks hold four pairs each, the only ones Wiktionary marks as "passive of" or "causative of" for taught verbs.
+- Culture decks (72 cards): not built. A Korean culture card is a passage with its source revision, creator record, rights basis, an English rendering and a base for each word; no public-domain English rendering of a Korean passage was found, and composing one is not allowed.
+- Sentences are only as many as Tatoeba has for taught words; no confusables were added.
+- Words, glosses and sentences are not checked by a Korean speaker.
