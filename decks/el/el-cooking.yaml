@@ -1,0 +1,45 @@
+schema: 1
+id: "el-cooking"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "cooking"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5007"
+    target: "καίω"
+    reading: "kaío"
+    ipa: "ˈkeo"
+    pos: "verb"
+    tags: ["cooking"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κάηκε.", reading: "káike.", ipa: "ˈkaike", source: "tatoeba:5358638", bases: [{ word: "Κάηκε", base: "καίω", reading: "kaío" }] }
+      - { target: "Τα έκαψα.", reading: "ta ékapsa.", ipa: "ta ˈekapsa", source: "tatoeba:5592065", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "έκαψα", base: "καίω", reading: "kaío" }] }
+      - { target: "Ο ήλιος καίει.", reading: "o ílios kaíei.", ipa: "o ˈiljos ˈkei", source: "tatoeba:2898712", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "ήλιος", base: "ήλιος", reading: "ílios" }, { word: "καίει", base: "καίω", reading: "kaío" }] }
+  - id: "el-5008"
+    target: "μαγείρισσα"
+    reading: "mayeírissa"
+    ipa: "maˈʝiɾisa"
+    pos: "noun"
+    gender: "f"
+    tags: ["cooking"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι μαγείρισσα.", reading: "eímai mayeírissa.", ipa: "ˈime maˈʝiɾisa", source: "tatoeba:5605465", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "μαγείρισσα", base: "μαγείρισσα", reading: "mayeírissa" }] }
+      - { target: "Η κόρη της δεν είναι καλή μαγείρισσα.", reading: "i kóri tis den eínai kalí mayeírissa.", ipa: "i ˈkoɾi tis ðen ˈine kaˈli maˈʝiɾisa", source: "tatoeba:4523394", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "κόρη", base: "κόρη", reading: "kóri" }, { word: "της", base: "της", reading: "tis" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "καλή", base: "καλός", reading: "kalós" }, { word: "μαγείρισσα", base: "μαγείρισσα", reading: "mayeírissa" }] }
+  - id: "el-5009"
+    target: "βράζω"
+    reading: "vrázo"
+    ipa: "ˈvɾazo"
+    pos: "verb"
+    tags: ["cooking"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Βράσε λίγο νερό.", reading: "vráse lígo neró.", ipa: "ˈvɾase ˈliɣo neˈɾo", source: "tatoeba:5548310", bases: [{ word: "Βράσε", base: "βράζω", reading: "vrázo" }, { word: "λίγο", base: "λίγο", reading: "lígo" }, { word: "νερό", base: "νερό", reading: "neró" }] }
+      - { target: "Βράστε λίγο νερό.", reading: "vráste lígo neró.", ipa: "ˈvɾaste ˈliɣo neˈɾo", source: "tatoeba:5548309", bases: [{ word: "Βράστε", base: "βράζω", reading: "vrázo" }, { word: "λίγο", base: "λίγο", reading: "lígo" }, { word: "νερό", base: "νερό", reading: "neró" }] }
