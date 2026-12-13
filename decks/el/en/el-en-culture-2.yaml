@@ -1,0 +1,48 @@
+# Layer for el-culture-2: each card's English is the published public-domain translation or the Wikipedia sentence named in its note; word meanings are Wiktionary glosses of each word's dictionary form.
+schema: 1
+id: "el-en-culture-2"
+kind: "layer"
+core: "el-culture-2"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Culture 2"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "4 items of Greek culture: lines from Greek folk sayings and from the Hymn to Liberty, each with an existing public-domain English translation, and the first sentence of English Wikipedia articles on Greek food, music, places and customs. Each card shows its source. Not yet checked by a Greek speaker: please report any mistake."
+
+cards:
+  "el-7018":
+    native: "May the earth not digest thee"
+    notes:
+      "n1": "A saying or couplet recorded in Greece, with the English wording of J. C. Lawson (1910), as published."
+    bases:
+      "η": { meaning: "the" }
+      "γη": { meaning: "earth, world" }
+      "να": { meaning: "to, so that (introduces the subjunctive)" }
+      "μη": { meaning: "not" }
+      "σε": { meaning: "to, at, in, on" }
+  "el-7019":
+    native: "May the ground reject thee"
+    notes:
+      "n1": "A saying or couplet recorded in Greece, with the English wording of J. C. Lawson (1910), as published."
+    bases:
+      "να": { meaning: "to, so that (introduces the subjunctive)" }
+      "σε": { meaning: "to, at, in, on" }
+      "το": { meaning: "the" }
+      "χώμα": { meaning: "earth, soil, dirt" }
+  "el-7020":
+    native: "an (evil) hour overtook him"
+    notes:
+      "n1": "A saying or couplet recorded in Greece, with the English wording of J. C. Lawson (1910), as published."
+    bases:
+      "ώρα": { meaning: "hour, time" }
+      "τον": { meaning: "the" }
+      "ηύρε": { meaning: "to find, discover, locate" }
+  "el-7021":
+    native: "the queen of the mountains"
+    notes:
+      "n1": "A saying or couplet recorded in Greece, with the English wording of J. C. Lawson (1910), as published."
+    bases:
+      "η": { meaning: "the" }
+      "βασίλισσα": { meaning: "queen" }
+      "των": { meaning: "the" }
+      "βουνών": { meaning: "mountain, mountainous countryside" }
