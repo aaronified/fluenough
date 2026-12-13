@@ -366,7 +366,9 @@ units:
       - { id: "a-normal-day", text: { "en": "Someone talks through an ordinary day" } }
     reading_passages:
       - { id: "daily-timetable", text: { "en": "A timetable for a day: wake, work, eat, sleep" } }
-  - planned: { id: "de-grammar-reflexives", grammar: "reflexive-verbs" }
+  - decks: ["de-grammar-reflexive-verbs"]
+    words: 0
+    grammar: ["reflexive-verbs"]
     listening_passages:
       - { id: "getting-ready", text: { "en": "Saying what you do to yourself in the morning: wake up, wash, dress" } }
     reading_passages:
@@ -377,7 +379,9 @@ units:
       - { id: "making-a-date", text: { "en": "Fixing a day and a time with a friend" } }
     reading_passages:
       - { id: "wall-calendar", text: { "en": "A wall calendar with appointments" } }
-  - planned: { id: "de-grammar-perfect-haben", grammar: ["perfect-haben", "participle-regular"] }
+  - decks: ["de-grammar-perfect-haben", "de-grammar-participle-regular"]
+    words: 0
+    grammar: ["perfect-haben", "participle-regular"]
     listening_passages:
       - { id: "what-i-did-yesterday", text: { "en": "Saying what you did yesterday: ich habe gekocht, gearbeitet, gespielt" } }
     reading_passages:
@@ -388,7 +392,9 @@ units:
       - { id: "choosing-a-shirt", text: { "en": "Choosing a colour and a size in a clothes shop" } }
     reading_passages:
       - { id: "shop-offer-sign", text: { "en": "A clothes shop's sign with its offers" } }
-  - planned: { id: "de-grammar-perfect-sein", grammar: ["perfect-sein", "participle-irregular"] }
+  - decks: ["de-grammar-perfect-sein", "de-grammar-participle-irregular"]
+    words: 0
+    grammar: ["perfect-sein", "participle-irregular"]
     listening_passages:
       - { id: "a-busy-weekend", text: { "en": "Telling where you went and what you saw last weekend" } }
     reading_passages:
@@ -405,7 +411,9 @@ units:
       - { id: "weather-forecast", text: { "en": "A radio forecast: sun, rain, wind and snow in the Alps" } }
     reading_passages:
       - { id: "weather-message", text: { "en": "A message to a friend about the weather" } }
-  - planned: { id: "de-grammar-two-way-prepositions", grammar: ["two-way-prepositions", "position-verbs"] }
+  - decks: ["de-grammar-two-way-prepositions", "de-grammar-position-verbs"]
+    words: 0
+    grammar: ["two-way-prepositions", "position-verbs"]
     listening_passages:
       - { id: "where-does-it-go", text: { "en": "Moving into a flat: where things stand and where to put them" } }
     reading_passages:
@@ -422,7 +430,9 @@ units:
       - { id: "asking-the-price", text: { "en": "Asking about price and size at a shop" } }
     reading_passages:
       - { id: "price-list", text: { "en": "A shop's price list and its offers" } }
-  - planned: { id: "de-grammar-pronoun-cases", grammar: ["pronouns-accusative", "pronouns-dative"] }
+  - decks: ["de-grammar-pronouns-accusative", "de-grammar-pronouns-dative"]
+    words: 0
+    grammar: ["pronouns-accusative", "pronouns-dative"]
     listening_passages:
       - { id: "give-it-to-me", text: { "en": "Asking someone to pass, give and show things: gib es mir" } }
     reading_passages:
@@ -439,7 +449,9 @@ units:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes a dish" } }
     reading_passages:
       - { id: "recipe-card", text: { "en": "A recipe card with its steps" } }
-  - planned: { id: "de-grammar-imperative", grammar: "imperative" }
+  - decks: ["de-grammar-imperative"]
+    words: 0
+    grammar: ["imperative"]
     listening_passages:
       - { id: "class-instructions", text: { "en": "A teacher gives short instructions in class, to one pupil and to all" } }
     reading_passages:
@@ -456,7 +468,9 @@ units:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they do at weekends" } }
     reading_passages:
       - { id: "club-poster", text: { "en": "A poster for a sports and music club" } }
-  - planned: { id: "de-grammar-comparison", grammar: "comparison" }
+  - decks: ["de-grammar-comparison"]
+    words: 0
+    grammar: ["comparison"]
     listening_passages:
       - { id: "which-is-better", text: { "en": "Two friends compare two phones" } }
     reading_passages:
@@ -467,7 +481,9 @@ units:
       - { id: "a-cold-and-a-fever", text: { "en": "Telling a friend you have a cold and a fever" } }
     reading_passages:
       - { id: "medicine-label", text: { "en": "The label on a packet of medicine" } }
-  - planned: { id: "de-grammar-subordinate-clauses", grammar: ["verb-final", "weil-dass-wenn"] }
+  - decks: ["de-grammar-verb-final", "de-grammar-weil-dass-wenn"]
+    words: 0
+    grammar: ["verb-final", "weil-dass-wenn"]
     listening_passages:
       - { id: "why-i-stayed-home", text: { "en": "Saying why you stayed at home: weil, dass and wenn send the verb to the end" } }
     reading_passages:
@@ -484,7 +500,9 @@ units:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
     reading_passages:
       - { id: "lost-and-found-notice", text: { "en": "A lost-and-found notice describing a bag" } }
-  - planned: { id: "de-grammar-past-common", grammar: "simple-past-common" }
+  - decks: ["de-grammar-simple-past-common"]
+    words: 0
+    grammar: ["simple-past-common"]
     listening_passages:
       - { id: "when-i-was-small", text: { "en": "Telling where you were, what you had and what you could do as a child: war, hatte, konnte" } }
     reading_passages:
@@ -507,7 +525,9 @@ units:
       - { id: "ticket-counter", text: { "en": "Buying a train ticket at the counter" } }
     reading_passages:
       - { id: "train-timetable", text: { "en": "A train timetable and a platform notice" } }
-  - planned: { id: "de-grammar-adjective-endings", grammar: ["adjective-endings-definite", "adjective-endings-indefinite"] }
+  - decks: ["de-grammar-adjective-endings-definite", "de-grammar-adjective-endings-indefinite"]
+    words: 0
+    grammar: ["adjective-endings-definite", "adjective-endings-indefinite"]
     listening_passages:
       - { id: "the-red-jacket", text: { "en": "Choosing between the red jacket and a blue one in a shop" } }
     reading_passages:
@@ -544,7 +564,9 @@ units:
       - { id: "doctor-call", text: { "en": "Booking a doctor's appointment by phone" } }
     reading_passages:
       - { id: "clinic-notice", text: { "en": "A notice at the clinic" } }
-  - planned: { id: "de-grammar-genitive", grammar: ["genitive", "prepositions-genitive"] }
+  - decks: ["de-grammar-genitive", "de-grammar-prepositions-genitive"]
+    words: 0
+    grammar: ["genitive", "prepositions-genitive"]
     listening_passages:
       - { id: "my-brothers-car", text: { "en": "Saying whose things they are, and what happened during and despite the rain" } }
     reading_passages:
@@ -555,7 +577,9 @@ units:
       - { id: "a-hard-week", text: { "en": "A friend says how the week made them feel" } }
     reading_passages:
       - { id: "letter-to-a-friend", text: { "en": "A letter to a friend about worries and hopes" } }
-  - planned: { id: "de-grammar-future", grammar: "future" }
+  - decks: ["de-grammar-future"]
+    words: 0
+    grammar: ["future"]
     listening_passages:
       - { id: "next-year", text: { "en": "Saying what will happen next year" } }
     reading_passages:
@@ -572,7 +596,9 @@ units:
       - { id: "agreeing-and-disagreeing", text: { "en": "Two friends agree and disagree politely over coffee" } }
     reading_passages:
       - { id: "readers-letters", text: { "en": "Two short letters to a newspaper" } }
-  - planned: { id: "de-grammar-konjunktiv-ii", grammar: ["konjunktiv-ii", "wuerde-form"] }
+  - decks: ["de-grammar-konjunktiv-ii", "de-grammar-wuerde-form"]
+    words: 0
+    grammar: ["konjunktiv-ii", "wuerde-form"]
     listening_passages:
       - { id: "what-would-you-do", text: { "en": "Saying what you would do and wish: ich würde, ich hätte gern, ich wäre" } }
     reading_passages:
@@ -583,7 +609,9 @@ units:
       - { id: "hotel-booking", text: { "en": "Booking a hotel room over the phone" } }
     reading_passages:
       - { id: "itinerary", text: { "en": "A two-day trip itinerary" } }
-  - planned: { id: "de-grammar-relative-clauses", grammar: "relative-clauses" }
+  - decks: ["de-grammar-relative-clauses"]
+    words: 0
+    grammar: ["relative-clauses"]
     listening_passages:
       - { id: "the-man-who-came", text: { "en": "Describing people by what they did: the one who came, the one we met" } }
     reading_passages:
@@ -600,7 +628,9 @@ units:
       - { id: "registering-an-address", text: { "en": "Registering a new address at the town office" } }
     reading_passages:
       - { id: "form-instructions", text: { "en": "Instructions on an application form" } }
-  - planned: { id: "de-grammar-passive", grammar: ["passive-present", "passive-past"] }
+  - decks: ["de-grammar-passive-present", "de-grammar-passive-past"]
+    words: 0
+    grammar: ["passive-present", "passive-past"]
     listening_passages:
       - { id: "it-was-done", text: { "en": "Saying what is done or was done, without saying by whom: wird gebaut, wurde repariert" } }
     reading_passages:
@@ -617,7 +647,9 @@ units:
       - { id: "job-interview", text: { "en": "A short job interview" } }
     reading_passages:
       - { id: "job-advert", text: { "en": "A job advert" } }
-  - planned: { id: "de-grammar-zu-infinitive", grammar: ["zu-infinitive", "um-zu"] }
+  - decks: ["de-grammar-zu-infinitive", "de-grammar-um-zu"]
+    words: 0
+    grammar: ["zu-infinitive", "um-zu"]
     listening_passages:
       - { id: "plans-and-purposes", text: { "en": "Saying what you plan to do and why: ich habe vor, um zu lernen" } }
     reading_passages:
@@ -634,7 +666,9 @@ units:
       - { id: "after-the-film", text: { "en": "Friends talk about a film they saw" } }
     reading_passages:
       - { id: "film-review", text: { "en": "A short film review" } }
-  - planned: { id: "de-grammar-simple-past", grammar: "simple-past" }
+  - decks: ["de-grammar-simple-past"]
+    words: 0
+    grammar: ["simple-past"]
     listening_passages:
       - { id: "a-fairy-tale", text: { "en": "A short fairy tale told in the simple past" } }
     reading_passages:
@@ -651,7 +685,9 @@ units:
       - { id: "a-castle-visit", text: { "en": "A guide tells the story of an old castle on the Rhine" } }
     reading_passages:
       - { id: "museum-card", text: { "en": "A museum card about a ruler" } }
-  - planned: { id: "de-grammar-pluperfect", grammar: "pluperfect" }
+  - decks: ["de-grammar-pluperfect"]
+    words: 0
+    grammar: ["pluperfect"]
     listening_passages:
       - { id: "it-had-already-happened", text: { "en": "Saying what had already happened when something else began" } }
     reading_passages:
@@ -668,7 +704,9 @@ units:
       - { id: "wedding-plans", text: { "en": "Relatives plan a wedding" } }
     reading_passages:
       - { id: "wedding-card", text: { "en": "A wedding invitation card" } }
-  - planned: { id: "de-grammar-adjective-endings-zero", grammar: ["adjective-endings-zero", "n-declension"] }
+  - decks: ["de-grammar-adjective-endings-zero", "de-grammar-n-declension"]
+    words: 0
+    grammar: ["adjective-endings-zero", "n-declension"]
     listening_passages:
       - { id: "fresh-bread", text: { "en": "A baker's advert with fresh bread and good coffee; a student and his neighbour" } }
     reading_passages:
@@ -685,7 +723,9 @@ units:
       - { id: "neighbours-and-friends", text: { "en": "Talking about neighbours and old friends" } }
     reading_passages:
       - { id: "thank-you-note", text: { "en": "A thank-you note to a neighbour" } }
-  - planned: { id: "de-grammar-two-part-conjunctions", grammar: "two-part-conjunctions" }
+  - decks: ["de-grammar-two-part-conjunctions"]
+    words: 0
+    grammar: ["two-part-conjunctions"]
     listening_passages:
       - { id: "either-or", text: { "en": "Choosing a holiday: either the sea or the mountains, neither too hot nor too cold" } }
     reading_passages:
@@ -702,7 +742,9 @@ units:
       - { id: "calling-for-help", text: { "en": "Calling for help after an accident" } }
     reading_passages:
       - { id: "safety-notice", text: { "en": "A safety notice in a building" } }
-  - planned: { id: "de-grammar-indirect-questions", grammar: "indirect-questions" }
+  - decks: ["de-grammar-indirect-questions"]
+    words: 0
+    grammar: ["indirect-questions"]
     listening_passages:
       - { id: "do-you-know-whether", text: { "en": "Asking politely: do you know whether the train is late, where the exit is" } }
     reading_passages:
@@ -719,7 +761,9 @@ units:
       - { id: "a-long-story", text: { "en": "A story told in a sequence of events" } }
     reading_passages:
       - { id: "short-story", text: { "en": "A short story with a turn" } }
-  - planned: { id: "de-grammar-verbs-prepositions", grammar: ["verbs-with-prepositions", "da-wo-compounds"] }
+  - decks: ["de-grammar-verbs-with-prepositions", "de-grammar-da-wo-compounds"]
+    words: 0
+    grammar: ["verbs-with-prepositions", "da-wo-compounds"]
     listening_passages:
       - { id: "waiting-for", text: { "en": "Saying what you wait for, think of and are interested in: worauf, darauf" } }
     reading_passages:
@@ -736,7 +780,9 @@ units:
       - { id: "at-the-bank", text: { "en": "Opening an account at a bank counter" } }
     reading_passages:
       - { id: "bill-and-receipt", text: { "en": "A bill and a receipt" } }
-  - planned: { id: "de-grammar-reported-speech", grammar: "konjunktiv-i" }
+  - decks: ["de-grammar-konjunktiv-i"]
+    words: 0
+    grammar: ["konjunktiv-i"]
     listening_passages:
       - { id: "he-said-that", text: { "en": "A news reader passes on what a minister said" } }
     reading_passages:

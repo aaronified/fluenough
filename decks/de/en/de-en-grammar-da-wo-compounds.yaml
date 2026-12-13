@@ -1,0 +1,33 @@
+schema: 1
+id: "de-en-grammar-da-wo-compounds"
+kind: "layer"
+core: "de-grammar-da-wo-compounds"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Da- and wo- compounds"
+license: "CC-BY-SA-4.0"
+description: "The sixteen pronominal adverbs formed from da- or wo- and a preposition (daran and woran, darauf and worauf, dafür and wofür ...), each an entry of English Wiktionary (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Da- and wo- compounds"
+  slot_name: "form"
+  slots:
+    "da": "da- + preposition (it, that)"
+    "wo": "wo- + preposition (what)"
+  entries:
+    "an": "on, upon, at, in, against"
+    "auf": "[with dative] on, upon (positioned at the top of)"
+    "aus": "out of; from"
+    "bei": "at; near; with (a person)"
+    "durch": "through; by"
+    "fuer": "for"
+    "gegen": "against"
+    "in": "[with dative] in, inside, within, at (inside a building)"
+    "mit": "with"
+    "nach": "after; to (a place name)"
+    "ueber": "[with accusative or dative] above, over (spatially)"
+    "um": "around; at (a time)"
+    "unter": "under"
+    "von": "from; of"
+    "vor": "in front of, ahead of (relative location in space)"
+    "zu": "to; towards"
+  notes: "English Wiktionary glosses dabei as a 'pronominal adverb of bei (replaces bei + demonstrative or personal pronoun)', damit as 'pronominal adverb of mit', daran 'on it, on that', daraus 'out of it', dafür 'for that, for it', dagegen 'against it', darin 'in it', davon 'from it', davor 'in front of that', womit 'with what', woran 'on what, at what', woraus 'out of what', wofür 'for what', wogegen 'against what', worin 'in what', worum 'about what', wozu 'for what reason, to what purpose'. So da- stands for a preposition with 'it' or 'that' (a thing), and wo- for the preposition with 'what': Wiktionary's etymology of worauf says wo + -r- + auf, and of darüber dar- + über. When the preposition starts with a vowel the ending of da- or wo- gets an r before it (daran, woran; darauf, worauf; darüber, worüber), and before a consonant it does not (dafür, wofür; damit, womit; davon, wovon). Some compounds have a second meaning: darauf can mean 'after', dagegen 'however, by contrast' and damit 'so that' as a conjunction. The compounds are the headwords of the Wiktionary entries, one by one; the verbs they belong to are in the previous unit. Sources: the English Wiktionary entries of the 32 compounds (kaikki.org dump, 2026-12-13)."

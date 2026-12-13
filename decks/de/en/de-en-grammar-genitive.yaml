@@ -1,0 +1,34 @@
+schema: 1
+id: "de-en-grammar-genitive"
+kind: "layer"
+core: "de-grammar-genitive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The genitive"
+license: "CC-BY-SA-4.0"
+description: "The nominative with der, die, das, and the genitive with des, der and eines, einer, of 16 nouns taught so far: noun forms from en.wiktionary's declension tables (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The genitive case"
+  slot_name: "case"
+  slots:
+    "nom-def": "the (nominative)"
+    "gen-def": "of the (genitive)"
+    "gen-indef": "of a (genitive)"
+  entries:
+    "vater": "father"
+    "bruder": "brother"
+    "hund": "dog"
+    "haus": "house"
+    "kind": "kid; child"
+    "tisch": "table"
+    "mann": "man; male human being"
+    "buch": "book"
+    "tag": "day"
+    "problem": "problem"
+    "mutter": "mother"
+    "frau": "woman"
+    "stadt": "city"
+    "familie": "family"
+    "kueche": "kitchen"
+    "schule": "school"
+  notes: "The genitive says that something belongs to someone or something: das Haus des Vaters, the house of the father. Wikipedia's page on German nouns says personal names, all neuter nouns and most masculine nouns take the genitive ending -(e)s, normally -es if one syllable long, -s if more (des Mannes, des Kindes, des Königs), and that feminine nouns usually have the same form in all four cases, so die Frau gives der Frau in the genitive (and dative). The ending is necessarily -es if the word ends in a sibilant (des Hauses), usually -es in monosyllables (des Gottes, des Mannes), and commonly -es if it ends in -d; only words of more syllables usually add simple -s (des Königs). Wiktionary's tables give both forms for some nouns (des Tisches or des Tischs, des Kindes or des Kinds); both are accepted and the first is shown. The article changes too: der and das become des, die becomes der, and ein becomes eines before a masculine or neuter noun and einer before a feminine noun. A few nouns take the genitive in -(e)ns (des Namens) or -en (des Jungen, des Menschen): see the unit on the n-declension. Sources: Wikipedia's page on German nouns, section Declension for case; en.wiktionary's declension tables (kaikki.org dump, 2026-12-13)."

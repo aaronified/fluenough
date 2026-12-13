@@ -1,0 +1,602 @@
+schema: 1
+id: "ru-health"
+part: "core"
+kind: "vocab"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Russian entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "health"
+tags: ["unreviewed"]
+cards:
+  - id: "ru-5650"
+    target: "здоровье"
+    reading: "zdorov'ye"
+    ipa: "zdɐˈrovʲjɪ"
+    phonetic: "[z̪d̪ɐˈr̠ovʲjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5651"
+    target: "здоровый"
+    reading: "zdorovy"
+    ipa: "zdɐˈrovɨj"
+    phonetic: "[z̪d̪ɐˈr̠ovɨj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5652"
+    target: "самочувствие"
+    reading: "samochuvstvie"
+    ipa: "səmɐˈtɕustvʲɪjɪ"
+    phonetic: "[s̪əmɐˈtɕus̪t̪vʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5653"
+    target: "сон"
+    reading: "son"
+    ipa: "son"
+    phonetic: "[s̪on̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5654"
+    target: "уснуть"
+    reading: "usnut'"
+    ipa: "ʊˈsnutʲ"
+    phonetic: "[ʊˈs̪n̪utʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5655"
+    target: "будить"
+    reading: "budit'"
+    ipa: "bʊˈdʲitʲ"
+    phonetic: "[bʊˈdʲi̝tʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5656"
+    target: "просыпаться"
+    reading: "prosypatsya"
+    ipa: "prəsɨˈpatsə"
+    phonetic: "[pr̠əs̪ɨˈpat̪s̪ə]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5657"
+    target: "будильник"
+    reading: "budilnik"
+    ipa: "bʊˈdʲilʲnʲɪk"
+    phonetic: "[bʊˈdʲi̝lʲnʲɪk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5658"
+    target: "постель"
+    reading: "postel'"
+    ipa: "pɐˈstʲelʲ"
+    phonetic: "[pɐˈs̪tʲelʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5659"
+    target: "бессонница"
+    reading: "bessonnitsa"
+    ipa: "bʲɪˈsːonʲːɪtsə"
+    phonetic: "[bʲɪˈs̪ːonʲːɪt̪s̪ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5660"
+    target: "сонный"
+    reading: "sonny"
+    ipa: "ˈsonːɨj"
+    phonetic: "[ˈs̪on̪ːɨj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5661"
+    target: "диета"
+    reading: "dieta"
+    ipa: "dʲɪˈjetə"
+    phonetic: "[dʲɪˈjet̪ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5662"
+    target: "упражнение"
+    reading: "uprazhnenie"
+    ipa: "ʊprɐˈʐnʲenʲɪjɪ"
+    phonetic: "[ʊpr̠ɐˈʐnʲenʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5663"
+    target: "витамин"
+    reading: "vitamin"
+    ipa: "vʲɪtɐˈmʲin"
+    phonetic: "[vʲɪt̪ɐˈmʲin̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5664"
+    target: "лечить"
+    reading: "lechit'"
+    ipa: "lʲɪˈtɕitʲ"
+    phonetic: "[lʲɪˈtɕi̝tʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5665"
+    target: "терапевт"
+    reading: "terapevt"
+    ipa: "tʲɪrɐˈpʲeft"
+    phonetic: "[tʲɪr̠ɐˈpʲeft̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5666"
+    target: "стоматолог"
+    reading: "stomatolog"
+    ipa: "stəmɐˈtolək"
+    phonetic: "[s̪t̪əmɐˈt̪oɫək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5667"
+    target: "ветеринар"
+    reading: "veterinar"
+    ipa: "vʲɪtʲɪrʲɪˈnar"
+    phonetic: "[vʲɪtʲɪr̪ʲɪˈn̪ar̠]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5668"
+    target: "акушерка"
+    reading: "akusherka"
+    ipa: "ɐkʊˈʂɛrkə"
+    phonetic: "[ɐkʊˈʂɛr̠kə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5669"
+    target: "сердечный"
+    reading: "serdechny"
+    ipa: "sʲɪrˈdʲetɕnɨj"
+    phonetic: "[s̪ʲɪr̠ˈdʲetɕn̪ɨj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5670"
+    target: "зубной"
+    reading: "zubnoy"
+    ipa: "zʊˈbnoj"
+    phonetic: "[z̪ʊˈbn̪oj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5671"
+    target: "мышца"
+    reading: "myshtsa"
+    ipa: "ˈmɨʂtsə"
+    phonetic: "[ˈmɨʂt̪s̪ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5672"
+    target: "печень"
+    reading: "pechen'"
+    ipa: "ˈpʲetɕɪnʲ"
+    phonetic: "[ˈpʲetɕɪnʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5673"
+    target: "лёгкое"
+    reading: "lyogkoye"
+    ipa: "ˈlʲoxkəjə"
+    phonetic: "[ˈlʲɵxkəjə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5674"
+    target: "череп"
+    reading: "cherep"
+    ipa: "ˈtɕerʲɪp"
+    phonetic: "[ˈtɕer̪ʲɪp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5675"
+    target: "скелет"
+    reading: "skelet"
+    ipa: "skʲɪˈlʲet"
+    phonetic: "[s̪kʲɪˈlʲet̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5676"
+    target: "позвоночник"
+    reading: "pozvonochnik"
+    ipa: "pəzvɐˈnotɕnʲɪk"
+    phonetic: "[pəz̪vɐˈn̪otɕnʲɪk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5677"
+    target: "ребро"
+    reading: "rebro"
+    ipa: "rʲɪˈbro"
+    phonetic: "[r̪ʲɪˈbr̠o]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5678"
+    target: "вена"
+    reading: "vena"
+    ipa: "ˈvʲenə"
+    phonetic: "[ˈvʲen̪ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5679"
+    target: "орган"
+    reading: "organ"
+    ipa: "ˈorɡən"
+    phonetic: "[ˈor̠ɡən̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5680"
+    target: "кишка"
+    reading: "kishka"
+    ipa: "kʲɪˈʂka"
+    phonetic: "[kʲɪˈʂka]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5681"
+    target: "внутренности"
+    reading: "vnutrennosti"
+    ipa: "ˈvnutrʲɪnːəstʲɪ"
+    phonetic: "[ˈvn̪ut̪r̪ʲɪn̪ːəs̪tʲɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5682"
+    target: "туловище"
+    reading: "tulovishche"
+    ipa: "ˈtuləvʲɪɕːɪ"
+    phonetic: "[ˈt̪uɫəvʲɪɕːɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5683"
+    target: "запястье"
+    reading: "zapyast'ye"
+    ipa: "zɐˈpʲastʲjɪ"
+    phonetic: "[z̪ɐˈpʲas̪tʲjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5684"
+    target: "лодыжка"
+    reading: "lodyzhka"
+    ipa: "lɐˈdɨʂkə"
+    phonetic: "[ɫɐˈd̪ɨʂkə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5685"
+    target: "подбородок"
+    reading: "podborodok"
+    ipa: "pədbɐˈrodək"
+    phonetic: "[pəd̪bɐˈr̠od̪ək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5686"
+    target: "кулак"
+    reading: "kulak"
+    ipa: "kʊˈlak"
+    phonetic: "[kʊˈɫak]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5687"
+    target: "мизинец"
+    reading: "mizinets"
+    ipa: "mʲɪˈzʲinʲɪts"
+    phonetic: "[mʲɪˈz̪ʲi̝nʲɪt̪s̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5688"
+    target: "ноготь"
+    reading: "nogot'"
+    ipa: "ˈnoɡətʲ"
+    phonetic: "[ˈn̪oɡətʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5689"
+    target: "затылок"
+    reading: "zatylok"
+    ipa: "zɐˈtɨlək"
+    phonetic: "[z̪ɐˈt̪ɨɫək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5690"
+    target: "глотка"
+    reading: "glotka"
+    ipa: "ˈɡlotkə"
+    phonetic: "[ˈɡɫot̪kə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5691"
+    target: "талия"
+    reading: "taliya"
+    ipa: "ˈtalʲɪjə"
+    phonetic: "[ˈt̪alʲɪjə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5692"
+    target: "бок"
+    reading: "bok"
+    ipa: "bok"
+    phonetic: "[bok]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5693"
+    target: "пот"
+    reading: "pot"
+    ipa: "pot"
+    phonetic: "[pot̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5694"
+    target: "слеза"
+    reading: "sleza"
+    ipa: "slʲɪˈza"
+    phonetic: "[s̪lʲɪˈz̪a]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5695"
+    target: "слюна"
+    reading: "slyuna"
+    ipa: "slʲʊˈna"
+    phonetic: "[s̪lʲʊˈn̪a]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5696"
+    target: "рвота"
+    reading: "rvota"
+    ipa: "ˈrvotə"
+    phonetic: "[ˈr̠vot̪ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5697"
+    target: "загар"
+    reading: "zagar"
+    ipa: "zɐˈɡar"
+    phonetic: "[z̪ɐˈɡar̠]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5698"
+    target: "родинка"
+    reading: "rodinka"
+    ipa: "ˈrodʲɪnkə"
+    phonetic: "[ˈr̠odʲɪn̪kə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5699"
+    target: "анатомия"
+    reading: "anatomiya"
+    ipa: "ɐnɐˈtomʲɪjə"
+    phonetic: "[ɐn̪ɐˈt̪omʲɪjə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

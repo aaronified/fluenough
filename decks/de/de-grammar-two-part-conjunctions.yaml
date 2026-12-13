@@ -1,0 +1,65 @@
+schema: 1
+id: "de-grammar-two-part-conjunctions"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wiktionary.org/wiki/entweder"
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "entweder ... oder"
+      key: "entweder-oder"
+      ipa: "ɛntˈveːdɐ ˈoːdɐ"
+      forms:
+        "first": "entweder"
+        "second": "oder"
+      ipas:
+        "first": "ɛntˈveːdɐ"
+        "second": "ˈoːdɐ"
+    - lemma: "sowohl ... als auch"
+      key: "sowohl-als-auch"
+      ipa: "ˈzoːvoːl als aʊx"
+      forms:
+        "first": "sowohl"
+        "second": "als auch"
+      ipas:
+        "first": "ˈzoːvoːl"
+        "second": "als aʊx"
+    - lemma: "weder ... noch"
+      key: "weder-noch"
+      ipa: "ˈveːdɐ nɔx"
+      forms:
+        "first": "weder"
+        "second": "noch"
+      ipas:
+        "first": "ˈveːdɐ"
+        "second": "nɔx"
+    - lemma: "zwar ... aber"
+      key: "zwar-aber"
+      ipa: "tsvaːɐ̯ ˈaːbɐ"
+      forms:
+        "first": "zwar"
+        "second": "aber"
+      ipas:
+        "first": "tsvaːɐ̯"
+        "second": "ˈaːbɐ"
+    - lemma: "je ... desto"
+      key: "je-desto"
+      ipa: "jeː ˈdɛsto"
+      forms:
+        "first": "je"
+        "second": "desto"
+      ipas:
+        "first": "jeː"
+        "second": "ˈdɛsto"
+    - lemma: "einerseits ... andererseits"
+      key: "einerseits-andererseits"
+      ipa: "ˈaɪnɐzaɪts ˈandəʁɐzaɪts"
+      forms:
+        "first": "einerseits"
+        "second": "andererseits"
+      ipas:
+        "first": "ˈaɪnɐzaɪts"
+        "second": "ˈandəʁɐzaɪts"

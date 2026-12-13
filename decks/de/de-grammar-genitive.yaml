@@ -1,0 +1,187 @@
+schema: 1
+id: "de-grammar-genitive"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/German_nouns"
+pattern:
+  slots: ["nom-def", "gen-def", "gen-indef"]
+  entries:
+    - lemma: "Vater"
+      key: "vater"
+      ipa: "ˈfaːtɐ"
+      forms:
+        "nom-def": "der Vater"
+        "gen-def": "des Vaters"
+        "gen-indef": "eines Vaters"
+      ipas:
+        "nom-def": "deːɐ̯ ˈfaːtɐ"
+        "gen-def": "dɛs ˈfaːtɐs"
+        "gen-indef": "ˈaɪnəs ˈfaːtɐs"
+    - lemma: "Bruder"
+      key: "bruder"
+      ipa: "ˈbʁuːdɐ"
+      forms:
+        "nom-def": "der Bruder"
+        "gen-def": "des Bruders"
+        "gen-indef": "eines Bruders"
+      ipas:
+        "nom-def": "deːɐ̯ ˈbʁuːdɐ"
+        "gen-def": "dɛs ˈbʁuːdɐs"
+        "gen-indef": "ˈaɪnəs ˈbʁuːdɐs"
+    - lemma: "Hund"
+      key: "hund"
+      ipa: "hʊnt"
+      forms:
+        "nom-def": "der Hund"
+        "gen-def": ["des Hundes", "des Hunds"]
+        "gen-indef": ["eines Hundes", "eines Hunds"]
+      ipas:
+        "nom-def": "deːɐ̯ hʊnt"
+        "gen-def": "dɛs ˈhʊndəs"
+        "gen-indef": "ˈaɪnəs ˈhʊndəs"
+    - lemma: "Haus"
+      key: "haus"
+      ipa: "haʊs"
+      forms:
+        "nom-def": "das Haus"
+        "gen-def": "des Hauses"
+        "gen-indef": "eines Hauses"
+      ipas:
+        "nom-def": "das haʊs"
+        "gen-def": "dɛs ˈhaʊzəs"
+        "gen-indef": "ˈaɪnəs ˈhaʊzəs"
+    - lemma: "Kind"
+      key: "kind"
+      ipa: "kɪnt"
+      forms:
+        "nom-def": "das Kind"
+        "gen-def": ["des Kindes", "des Kinds"]
+        "gen-indef": ["eines Kindes", "eines Kinds"]
+      ipas:
+        "nom-def": "das kɪnt"
+        "gen-def": "dɛs ˈkɪndəs"
+        "gen-indef": "ˈaɪnəs ˈkɪndəs"
+    - lemma: "Tisch"
+      key: "tisch"
+      ipa: "tɪʃ"
+      forms:
+        "nom-def": "der Tisch"
+        "gen-def": ["des Tisches", "des Tischs"]
+        "gen-indef": ["eines Tisches", "eines Tischs"]
+      ipas:
+        "nom-def": "deːɐ̯ tɪʃ"
+        "gen-def": "dɛs ˈtɪʃəs"
+        "gen-indef": "ˈaɪnəs ˈtɪʃəs"
+    - lemma: "Mann"
+      key: "mann"
+      ipa: "man"
+      forms:
+        "nom-def": "der Mann"
+        "gen-def": ["des Mannes", "des Manns"]
+        "gen-indef": ["eines Mannes", "eines Manns"]
+      ipas:
+        "nom-def": "deːɐ̯ man"
+        "gen-def": "dɛs ˈmanəs"
+        "gen-indef": "ˈaɪnəs ˈmanəs"
+    - lemma: "Buch"
+      key: "buch"
+      ipa: "buːx"
+      forms:
+        "nom-def": "das Buch"
+        "gen-def": ["des Buches", "des Buchs"]
+        "gen-indef": ["eines Buches", "eines Buchs"]
+      ipas:
+        "nom-def": "das buːx"
+        "gen-def": "dɛs ˈbuːxəs"
+        "gen-indef": "ˈaɪnəs ˈbuːxəs"
+    - lemma: "Tag"
+      key: "tag"
+      ipa: "taːk"
+      forms:
+        "nom-def": "der Tag"
+        "gen-def": ["des Tages", "des Tags"]
+        "gen-indef": ["eines Tages", "eines Tags"]
+      ipas:
+        "nom-def": "deːɐ̯ taːk"
+        "gen-def": "dɛs ˈtaːɡəs"
+        "gen-indef": "ˈaɪnəs ˈtaːɡəs"
+    - lemma: "Problem"
+      key: "problem"
+      ipa: "ˈpʁoːbləm"
+      forms:
+        "nom-def": "das Problem"
+        "gen-def": "des Problems"
+        "gen-indef": "eines Problems"
+      ipas:
+        "nom-def": "das ˈpʁoːbləm"
+        "gen-def": "dɛs ˈpʁoːbləms"
+        "gen-indef": "ˈaɪnəs ˈpʁoːbləms"
+    - lemma: "Mutter"
+      key: "mutter"
+      ipa: "ˈmʊtɐ"
+      forms:
+        "nom-def": "die Mutter"
+        "gen-def": "der Mutter"
+        "gen-indef": "einer Mutter"
+      ipas:
+        "nom-def": "diː ˈmʊtɐ"
+        "gen-def": "deːɐ̯ ˈmʊtɐ"
+        "gen-indef": "ˈaɪnɐ ˈmʊtɐ"
+    - lemma: "Frau"
+      key: "frau"
+      ipa: "fʁaʊ"
+      forms:
+        "nom-def": "die Frau"
+        "gen-def": ["der Frau", "der Frauen"]
+        "gen-indef": ["einer Frau", "einer Frauen"]
+      ipas:
+        "nom-def": "diː fʁaʊ"
+        "gen-def": "deːɐ̯ fʁaʊ"
+        "gen-indef": "ˈaɪnɐ fʁaʊ"
+    - lemma: "Stadt"
+      key: "stadt"
+      ipa: "ʃtat"
+      forms:
+        "nom-def": "die Stadt"
+        "gen-def": "der Stadt"
+        "gen-indef": "einer Stadt"
+      ipas:
+        "nom-def": "diː ʃtat"
+        "gen-def": "deːɐ̯ ʃtat"
+        "gen-indef": "ˈaɪnɐ ʃtat"
+    - lemma: "Familie"
+      key: "familie"
+      ipa: "faˈmiːliə"
+      forms:
+        "nom-def": "die Familie"
+        "gen-def": "der Familie"
+        "gen-indef": "einer Familie"
+      ipas:
+        "nom-def": "diː faˈmiːliə"
+        "gen-def": "deːɐ̯ faˈmiːliə"
+        "gen-indef": "ˈaɪnɐ faˈmiːliə"
+    - lemma: "Küche"
+      key: "kueche"
+      ipa: "ˈkʏçə"
+      forms:
+        "nom-def": "die Küche"
+        "gen-def": "der Küche"
+        "gen-indef": "einer Küche"
+      ipas:
+        "nom-def": "diː ˈkʏçə"
+        "gen-def": "deːɐ̯ ˈkʏçə"
+        "gen-indef": "ˈaɪnɐ ˈkʏçə"
+    - lemma: "Schule"
+      key: "schule"
+      ipa: "ˈʃuːlə"
+      forms:
+        "nom-def": "die Schule"
+        "gen-def": "der Schule"
+        "gen-indef": "einer Schule"
+      ipas:
+        "nom-def": "diː ˈʃuːlə"
+        "gen-def": "deːɐ̯ ˈʃuːlə"
+        "gen-indef": "ˈaɪnɐ ˈʃuːlə"
