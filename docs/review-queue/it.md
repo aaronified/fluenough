@@ -749,3 +749,20 @@ Course-wide and unit doubts (old table: read by the feed, never asked as a card 
 | it-8122, it-8123 | it-culture-3 | note | Italian from Italian Wikisource, which prints the final stressed a with an acute accent (giá); written here with the grave accent. English by John Payne (1886, died 1916) cut at the sentence end | IT-CULT-LIT | 2026-12-13 |
 | it-8133 | it-culture-5 | ipa | orïental (hiatus, apocope) is hand-set to dorjenˈtal from the engine's reading of orientale; check the hiatus | IT-CULT-LIT | 2026-12-13 |
 | unit-level | Il Principe (Marriott) | rights | Dropped before merge: the Gutenberg file gives no translator death year or publication year; re-add the six cards (it-8124 to it-8129) when a rights basis is shown | architect | 2026-12-13 |
+| it-6170 | it-festivals | ipa | no Wiktionary pronunciation for pasqua: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6178 | it-festivals | ipa | no Wiktionary pronunciation for coriandoli: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6184 | it-festivals | ipa | no Wiktionary pronunciation for cenone: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6221 | it-illness | ipa | no Wiktionary pronunciation for slogatura: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6226 | it-cooking | ipa | no Wiktionary pronunciation for tagliere: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6232 | it-cooking | ipa | no Wiktionary pronunciation for lievito: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6309 | it-phone | ipa | no Wiktionary pronunciation for suoneria: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6361 | it-workplace | ipa | no Wiktionary pronunciation for stampante: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6379 | it-geography | ipa | no Wiktionary pronunciation for equatore: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6485 | it-services | ipa | no Wiktionary pronunciation for bancomat: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6524 | it-technology | ipa | no Wiktionary pronunciation for tablet: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6528 | it-technology | ipa | no Wiktionary pronunciation for cliccare: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6540 | it-technology | ipa | no Wiktionary pronunciation for social: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6542 | it-technology | ipa | no Wiktionary pronunciation for algoritmo: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6560 | it-environment | ipa | no Wiktionary pronunciation for rifiuti: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6590 | it-agriculture | ipa | no Wiktionary pronunciation for fienile: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| it-6594 | it-agriculture | ipa | no Wiktionary pronunciation for concime: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
