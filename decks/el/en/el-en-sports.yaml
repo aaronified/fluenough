@@ -1,0 +1,231 @@
+schema: 1
+id: "el-en-sports"
+kind: "layer"
+core: "el-sports"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sports"
+license: "CC-BY-SA-4.0"
+description: "Sports: players, coaches, referees, goals, nets, golf, swimming and running. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5952":
+    native: "player"
+    notes:
+      "n1": "παίκτης (paíktis) is masculine: ο παίκτης (o paíktis)."
+    examples:
+      "Είσαι παίκτης του τένις.":
+        native: "You are a tennis player."
+        bases:
+          "Είσαι": "be"
+          "παίκτης": "player"
+          "του": "the"
+          "τένις": "tennis"
+      "Είσαι παίκτης του τένις, σωστά;":
+        native: "You're a tennis player, aren't you?"
+        bases:
+          "Είσαι": "be"
+          "παίκτης": "player"
+          "του": "the"
+          "τένις": "tennis"
+          "σωστά": "correct, right"
+      "Η ομάδα μας έχει καλούς παίκτες.":
+        native: "Our team has good players."
+        bases:
+          "Η": "the"
+          "ομάδα": "team, group"
+          "μας": "us"
+          "έχει": "have"
+          "καλούς": "good"
+          "παίκτες": "player"
+  "el-5953":
+    native: "goal"
+    notes:
+      "n1": "γκολ (gol) is neuter and does not change: το γκολ (to gol)."
+    examples:
+      "Γκολ!":
+        native: "Goal!"
+        bases:
+          "Γκολ": "goal"
+      "Έβαλα γκολ.":
+        native: "I scored a goal."
+        bases:
+          "Έβαλα": "put, place"
+          "γκολ": "goal"
+  "el-5954":
+    native: "coach"
+    notes:
+      "n1": "προπονητής (proponitís) is masculine: ο προπονητής (o proponitís)."
+    examples:
+      "Είμαι ο προπονητής.":
+        native: "I'm the coach."
+        bases:
+          "Είμαι": "be"
+          "ο": "the"
+          "προπονητής": "coach"
+      "Με βοήθησε ο προπονητής μου.":
+        native: "My coach helped me."
+        bases:
+          "Με": "me"
+          "βοήθησε": "help"
+          "ο": "the"
+          "προπονητής": "coach"
+          "μου": "my, me"
+      "Η συμβουλή του προπονητή μας έσωσε.":
+        native: "The coach's advice saved us."
+        bases:
+          "Η": "the"
+          "συμβουλή": "advice"
+          "του": "the"
+          "προπονητή": "coach"
+          "μας": "us"
+          "έσωσε": "save, rescue"
+  "el-5955":
+    native: "net"
+    notes:
+      "n1": "δίχτυ (díchty) is neuter: το δίχτυ (to díchty)."
+    examples:
+      "Και η μπάλα είναι στα δίχτυα.":
+        native: "And the ball is in the net."
+        bases:
+          "Και": "and"
+          "η": "the"
+          "μπάλα": "ball"
+          "είναι": "be"
+          "στα": "in, at, to"
+          "δίχτυα": "net"
+      "Οι ψαράδες χρησιμοποιούν δίχτυα.":
+        native: "The fishermen are using nets."
+        bases:
+          "Οι": "the"
+          "ψαράδες": "fishmonger"
+          "χρησιμοποιούν": "use"
+          "δίχτυα": "net"
+  "el-5956":
+    native: "golf"
+    notes:
+      "n1": "γκολφ (golf) is neuter and does not change: το γκολφ (to golf)."
+    examples:
+      "Παίζει γκολφ.":
+        native: "He is playing golf."
+        bases:
+          "Παίζει": "play"
+          "γκολφ": "golf"
+      "Δεν παίζω γκολφ.":
+        native: "I don't play golf."
+        bases:
+          "Δεν": "not"
+          "παίζω": "play"
+          "γκολφ": "golf"
+      "Παίζεις ακόμα γκολφ;":
+        native: "Do you still play golf?"
+        bases:
+          "Παίζεις": "play"
+          "ακόμα": "yet, still"
+          "γκολφ": "golf"
+  "el-5957":
+    native: "swimming"
+    notes:
+      "n1": "κολύμβηση (kolýmvisi) is feminine: η κολύμβηση (i kolýmvisi)."
+    examples:
+      "Δεν είμαι και πολύ καλή στην κολύμβηση.":
+        native: "I'm not very good at swimming."
+        bases:
+          "Δεν": "not"
+          "είμαι": "be"
+          "και": "and"
+          "πολύ": "very, much"
+          "καλή": "good"
+          "στην": "in, at, to"
+          "κολύμβηση": "swimming"
+      "Δεν είμαι και πολύ καλός στην κολύμβηση.":
+        native: "I'm not very good at swimming."
+        bases:
+          "Δεν": "not"
+          "είμαι": "be"
+          "και": "and"
+          "πολύ": "very, much"
+          "καλός": "good"
+          "στην": "in, at, to"
+          "κολύμβηση": "swimming"
+  "el-5958":
+    native: "running"
+    notes:
+      "n1": "τρέξιμο (tréximo) is neuter: το τρέξιμο (to tréximo)."
+    examples:
+      "Μισεί το τρέξιμο.":
+        native: "She hates running."
+        bases:
+          "Μισεί": "hate"
+          "το": "the"
+          "τρέξιμο": "running"
+      "Είναι δύσκολο να περάσεις ένα σκύλο στο τρέξιμο.":
+        native: "It's hard to outrun a dog."
+        bases:
+          "Είναι": "be"
+          "δύσκολο": "difficult, hard, tough"
+          "να": "to (particle)"
+          "περάσεις": "pass, go past"
+          "ένα": "one"
+          "σκύλο": "dog"
+          "στο": "in, at, to"
+          "τρέξιμο": "running"
+  "el-5959":
+    native: "sport"
+    notes:
+      "n1": "άθλημα (áthlima) is neuter: το άθλημα (to áthlima)."
+    examples:
+      "Μου αρέσουν τα αθλήματα.":
+        native: "I like sports."
+        bases:
+          "Μου": "my, me"
+          "αρέσουν": "be pleasing"
+          "τα": "the"
+          "αθλήματα": "sport"
+      "Δεν του αρέσουν τα αθλήματα.":
+        native: "He doesn't like sports."
+        bases:
+          "Δεν": "not"
+          "του": "the"
+          "αρέσουν": "be pleasing"
+          "τα": "the"
+          "αθλήματα": "sport"
+      "Πάρα πολύ άθλημα στην τηλεόραση.":
+        native: "There's too much sport on TV."
+        bases:
+          "Πάρα": "so, too, very"
+          "πολύ": "very, much"
+          "άθλημα": "sport"
+          "στην": "in, at, to"
+          "τηλεόραση": "television"
+  "el-5960":
+    native: "referee"
+    notes:
+      "n1": "διαιτητής (diaititís) is used for both men and women: ο διαιτητής (o diaititís) for a man, η διαιτητής (i diaititís) for a woman."
+    examples:
+      "Ο διαιτητής δεν είναι καλός.":
+        native: "The referee is not good."
+        bases:
+          "Ο": "the"
+          "διαιτητής": "referee"
+          "δεν": "not"
+          "είναι": "be"
+          "καλός": "good"
+      "Αυτός ο διαιτητής δεν είναι καλός.":
+        native: "This referee is not good."
+        bases:
+          "Αυτός": "this, he"
+          "ο": "the"
+          "διαιτητής": "referee"
+          "δεν": "not"
+          "είναι": "be"
+          "καλός": "good"
+      "Τι είδους ρούχα φοράνε οι διαιτητές;":
+        native: "What kind of clothes do referees wear?"
+        bases:
+          "Τι": "what"
+          "είδους": "kind, species"
+          "ρούχα": "garment"
+          "φοράνε": "wear"
+          "οι": "the"
+          "διαιτητές": "referee"

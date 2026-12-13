@@ -1,0 +1,575 @@
+schema: 1
+id: "el-en-government"
+kind: "layer"
+core: "el-government"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Government"
+license: "CC-BY-SA-4.0"
+description: "Voting, parties, rights, rules, courts, prisons, the army, peace and war. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5612":
+    native: "rule"
+    notes:
+      "n1": "κανόνας (kanónas) is masculine: ο κανόνας (o kanónas)."
+    examples:
+      "Έχουμε κανόνες.":
+        native: "We have rules."
+        bases:
+          "Έχουμε": "have"
+          "κανόνες": "rule"
+      "Ποιοι είναι οι κανόνες;":
+        native: "What are the rules?"
+        bases:
+          "Ποιοι": "who"
+          "είναι": "be"
+          "οι": "the"
+          "κανόνες": "rule"
+      "Έχουμε μόνο τρεις κανόνες.":
+        native: "We have only three rules."
+        bases:
+          "Έχουμε": "have"
+          "μόνο": "only"
+          "τρεις": "three"
+          "κανόνες": "rule"
+  "el-5613":
+    native: "political party"
+    notes:
+      "n1": "κόμμα (kómma) is neuter: το κόμμα (to kómma)."
+    examples:
+      "Σε ποιο κόμμα ανήκετε;":
+        native: "Which party do you belong to?"
+        bases:
+          "Σε": "in, at, to"
+          "ποιο": "which"
+          "κόμμα": "political party"
+          "ανήκετε": "belong"
+      "Είσαι μέλος του κόμματος;":
+        native: "Are you a party member?"
+        bases:
+          "Είσαι": "be"
+          "μέλος": "member"
+          "του": "the"
+          "κόμματος": "political party"
+      "Ξέρω ποιο κόμμα να ψηφίσω.":
+        native: "I know which party to vote for."
+        bases:
+          "Ξέρω": "know"
+          "ποιο": "which"
+          "κόμμα": "political party"
+          "να": "to (particle)"
+          "ψηφίσω": "vote"
+  "el-5614":
+    native: "vote"
+    notes:
+      "n1": "ψήφος (psífos) is feminine: η ψήφος (i psífos)."
+    examples:
+      "Δεν πήρα ούτε μία ψήφο.":
+        native: "I didn't get even one vote."
+        bases:
+          "Δεν": "not"
+          "πήρα": "take, to get"
+          "ούτε": "neither, nor"
+          "μία": "one"
+          "ψήφο": "vote"
+      "Πού θα δώσετε την ψήφο σας;":
+        native: "Where will you give your vote?"
+        bases:
+          "Πού": "where"
+          "θα": "will (particle)"
+          "δώσετε": "give"
+          "την": "the"
+          "ψήφο": "vote"
+          "σας": "you (plural)"
+  "el-5615":
+    native: "court"
+    notes:
+      "n1": "δικαστήριο (dikastírio) is neuter: το δικαστήριο (to dikastírio)."
+    examples:
+      "Θα σε δω στο δικαστήριο.":
+        native: "I'll see you in court."
+        bases:
+          "Θα": "will (particle)"
+          "σε": "in, at, to"
+          "δω": "see"
+          "στο": "in, at, to"
+          "δικαστήριο": "court"
+      "Ποια ήταν η απόφαση του δικαστηρίου;":
+        native: "What was the court's decision?"
+        bases:
+          "Ποια": "which"
+          "ήταν": "be"
+          "η": "the"
+          "απόφαση": "decision"
+          "του": "the"
+          "δικαστηρίου": "court"
+  "el-5616":
+    native: "international"
+    notes:
+      "n1": "διεθνής (diethnís) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Η μουσική είναι διεθνής γλώσσα.":
+        native: "Music is an international language."
+        bases:
+          "Η": "the"
+          "μουσική": "music"
+          "είναι": "be"
+          "διεθνής": "international"
+          "γλώσσα": "language"
+      "Τα αγγλικά είναι η διεθνής γλώσσα.":
+        native: "English is the international language."
+        bases:
+          "Τα": "the"
+          "αγγλικά": "English"
+          "είναι": "be"
+          "η": "the"
+          "διεθνής": "international"
+          "γλώσσα": "language"
+  "el-5617":
+    native: "people, nation"
+    notes:
+      "n1": "λαός (laós) is masculine: ο λαός (o laós)."
+    examples:
+      "Τι θέλει ο λαός;":
+        native: "What do the people want?"
+        bases:
+          "Τι": "what"
+          "θέλει": "want"
+          "ο": "the"
+          "λαός": "people, nation"
+      "Ο λαός είμαστε εμείς.":
+        native: "We are the people."
+        bases:
+          "Ο": "the"
+          "λαός": "people, nation"
+          "είμαστε": "be"
+          "εμείς": "we"
+  "el-5618":
+    native: "society"
+    notes:
+      "n1": "κοινωνία (koinonía) is feminine: η κοινωνία (i koinonía)."
+    examples:
+      "Εμείς είμαστε η κοινωνία.":
+        native: "We are the society."
+        bases:
+          "Εμείς": "we"
+          "είμαστε": "be"
+          "η": "the"
+          "κοινωνία": "society"
+      "Η κοινωνία δεν συμφωνεί με αυτόν τον νόμο.":
+        native: "Society does not agree with this law."
+        bases:
+          "Η": "the"
+          "κοινωνία": "society"
+          "δεν": "not"
+          "συμφωνεί": "agree"
+          "με": "with"
+          "αυτόν": "this, he"
+          "τον": "the"
+          "νόμο": "law"
+  "el-5619":
+    native: "president"
+    notes:
+      "n1": "πρόεδρος (próedros) is used for both men and women: ο πρόεδρος (o próedros) for a man, η πρόεδρος (i próedros) for a woman."
+    examples:
+      "Θα είμαι ο πρόεδρος της ειρήνης.":
+        native: "I will be the peace president."
+        bases:
+          "Θα": "will (particle)"
+          "είμαι": "be"
+          "ο": "the"
+          "πρόεδρος": "president"
+          "της": "her, of her"
+          "ειρήνης": "peace"
+      "Χθες γνώρισα τον πρόεδρο της δημοκρατίας.":
+        native: "I met the president of the republic yesterday."
+        bases:
+          "Χθες": "yesterday"
+          "γνώρισα": "know"
+          "τον": "the"
+          "πρόεδρο": "president"
+          "της": "her, of her"
+          "δημοκρατίας": "democracy, republic"
+  "el-5620":
+    native: "peace"
+    notes:
+      "n1": "ειρήνη (eiríni) is feminine: η ειρήνη (i eiríni)."
+    examples:
+      "Ο κόσμος θέλει ειρήνη.":
+        native: "The people want peace."
+        bases:
+          "Ο": "the"
+          "κόσμος": "world; people"
+          "θέλει": "want"
+          "ειρήνη": "peace"
+      "Θα είμαι ο πρόεδρος της ειρήνης.":
+        native: "I will be the peace president."
+        bases:
+          "Θα": "will (particle)"
+          "είμαι": "be"
+          "ο": "the"
+          "πρόεδρος": "president"
+          "της": "her, of her"
+          "ειρήνης": "peace"
+      "Αλλάζουν την ειρήνη με τον πόλεμο.":
+        native: "They exchange peace for war."
+        bases:
+          "Αλλάζουν": "change"
+          "την": "the"
+          "ειρήνη": "peace"
+          "με": "with"
+          "τον": "the"
+          "πόλεμο": "war"
+  "el-5621":
+    native: "leader"
+    notes:
+      "n1": "ηγέτης (iyétis) is masculine: ο ηγέτης (o iyétis)."
+    examples:
+      "Θέλουμε ηγέτη.":
+        native: "We want a leader."
+        bases:
+          "Θέλουμε": "want"
+          "ηγέτη": "leader"
+      "Είναι οι ηγέτες μας.":
+        native: "They're our leaders."
+        bases:
+          "Είναι": "be"
+          "οι": "the"
+          "ηγέτες": "leader"
+          "μας": "our, us (clitic)"
+      "Ένας ελεύθερος κόσμος δεν έχει ηγέτες.":
+        native: "A free world doesn't have leaders."
+        bases:
+          "Ένας": "one"
+          "ελεύθερος": "free"
+          "κόσμος": "world; people"
+          "δεν": "not"
+          "έχει": "have"
+          "ηγέτες": "leader"
+  "el-5622":
+    native: "decision"
+    notes:
+      "n1": "απόφαση (apófasi) is feminine: η απόφαση (i apófasi)."
+    examples:
+      "Το πήραν απόφαση.":
+        native: "They made up their mind."
+        bases:
+          "Το": "it"
+          "πήραν": "take, to get"
+          "απόφαση": "decision"
+      "Πάρε μια απόφαση!":
+        native: "Make a decision!"
+        bases:
+          "Πάρε": "take, to get"
+          "μια": "one"
+          "απόφαση": "decision"
+      "Πρέπει να πάρουμε μία απόφαση.":
+        native: "We have to make a decision."
+        bases:
+          "Πρέπει": "must, have to, ought"
+          "να": "to (particle)"
+          "πάρουμε": "take, to get"
+          "μία": "one"
+          "απόφαση": "decision"
+  "el-5623":
+    native: "beginning, authority"
+    notes:
+      "n1": "αρχή (archí) is feminine: η αρχή (i archí)."
+    examples:
+      "Κάθε αρχή και δύσκολη!":
+        native: "All beginnings are difficult."
+        bases:
+          "Κάθε": "every, each"
+          "αρχή": "beginning, authority"
+          "και": "and"
+          "δύσκολη": "difficult, hard, tough"
+      "Το ήξερε από την αρχή.":
+        native: "He knew it all along."
+        bases:
+          "Το": "it"
+          "ήξερε": "know"
+          "από": "from, of"
+          "την": "the"
+          "αρχή": "beginning, authority"
+      "Είναι η αρχή του τέλους.":
+        native: "This is the beginning of the end."
+        bases:
+          "Είναι": "be"
+          "η": "the"
+          "αρχή": "beginning, authority"
+          "του": "the"
+          "τέλους": "end"
+  "el-5624":
+    native: "innocent"
+    notes:
+      "n1": "αθώος (athóos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Αυτή είναι αθώα.":
+        native: "She's innocent."
+        bases:
+          "Αυτή": "she"
+          "είναι": "be"
+          "αθώα": "innocent"
+      "Μια πρόταση δεν είναι ποτέ αθώα.":
+        native: "A sentence is never innocent."
+        bases:
+          "Μια": "one"
+          "πρόταση": "sentence"
+          "δεν": "not"
+          "είναι": "be"
+          "ποτέ": "ever; at any time"
+          "αθώα": "innocent"
+  "el-5625":
+    native: "democracy, republic"
+    notes:
+      "n1": "δημοκρατία (dimokratía) is feminine: η δημοκρατία (i dimokratía)."
+    examples:
+      "Αυτό είναι δημοκρατία, νομίζω.":
+        native: "This is democracy, I think."
+        bases:
+          "Αυτό": "this"
+          "είναι": "be"
+          "δημοκρατία": "democracy, republic"
+          "νομίζω": "think, to believe"
+      "Χθες γνώρισα τον πρόεδρο της δημοκρατίας.":
+        native: "I met the president of the republic yesterday."
+        bases:
+          "Χθες": "yesterday"
+          "γνώρισα": "know"
+          "τον": "the"
+          "πρόεδρο": "president"
+          "της": "her, of her"
+          "δημοκρατίας": "democracy, republic"
+  "el-5626":
+    native: "war"
+    notes:
+      "n1": "πόλεμος (pólemos) is masculine: ο πόλεμος (o pólemos)."
+    examples:
+      "Σε ποιον αρέσει ο πόλεμος;":
+        native: "Who likes war?"
+        bases:
+          "Σε": "in, at, to"
+          "ποιον": "who"
+          "αρέσει": "be pleasing"
+          "ο": "the"
+          "πόλεμος": "war"
+      "Σε κανέναν δεν αρέσει ο πόλεμος.":
+        native: "Nobody likes war."
+        bases:
+          "Σε": "in, at, to"
+          "κανέναν": "nobody"
+          "δεν": "not"
+          "αρέσει": "be pleasing"
+          "ο": "the"
+          "πόλεμος": "war"
+      "Αλλάζουν την ειρήνη με τον πόλεμο.":
+        native: "They exchange peace for war."
+        bases:
+          "Αλλάζουν": "change"
+          "την": "the"
+          "ειρήνη": "peace"
+          "με": "with"
+          "τον": "the"
+          "πόλεμο": "war"
+  "el-5627":
+    native: "to vote"
+    notes:
+      "n1": "ψηφίζω (psifízo) is in the first person singular (the 'I' form)."
+    examples:
+      "Ψήφισαν.":
+        native: "They voted."
+        bases:
+          "Ψήφισαν": "vote"
+      "Ψήφισε με!":
+        native: "Vote for me!"
+        bases:
+          "Ψήφισε": "vote"
+          "με": "me"
+      "Δεν ψήφισα.":
+        native: "I didn't vote."
+        bases:
+          "Δεν": "not"
+          "ψήφισα": "vote"
+  "el-5628":
+    native: "guilty"
+    notes:
+      "n1": "ένοχος (énochos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είσαι ένοχη.":
+        native: "You are guilty."
+        bases:
+          "Είσαι": "be"
+          "ένοχη": "guilty"
+      "Ήσουν ένοχη.":
+        native: "You were guilty."
+        bases:
+          "Ήσουν": "be"
+          "ένοχη": "guilty"
+      "Δεν είμαστε ένοχοι.":
+        native: "We're not guilty."
+        bases:
+          "Δεν": "not"
+          "είμαστε": "be"
+          "ένοχοι": "guilty"
+  "el-5629":
+    native: "European"
+    notes:
+      "n1": "ευρωπαϊκός (evropaikós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Ζω σε μια ευρωπαϊκή χώρα.":
+        native: "I live in a European country."
+        bases:
+          "Ζω": "live"
+          "σε": "in, at, to"
+          "μια": "one"
+          "ευρωπαϊκή": "European"
+          "χώρα": "country"
+      "Θα ήθελα να μάθω όλες τις ευρωπαϊκές γλώσσες.":
+        native: "I would like to learn all the European languages."
+        bases:
+          "Θα": "will (particle)"
+          "ήθελα": "want"
+          "να": "to (particle)"
+          "μάθω": "learn"
+          "όλες": "whole, entire"
+          "τις": "the"
+          "ευρωπαϊκές": "European"
+          "γλώσσες": "language"
+  "el-5630":
+    native: "army"
+    notes:
+      "n1": "στρατός (stratós) is masculine: ο στρατός (o stratós)."
+    examples:
+      "Ήσουν στον στρατό;":
+        native: "Were you in the army?"
+        bases:
+          "Ήσουν": "be"
+          "στον": "in, at, to"
+          "στρατό": "army"
+      "Ήσασταν στον στρατό;":
+        native: "Were you in the army?"
+        bases:
+          "Ήσασταν": "be"
+          "στον": "in, at, to"
+          "στρατό": "army"
+  "el-5631":
+    native: "soldier"
+    notes:
+      "n1": "στρατιώτης (stratiótis) is masculine: ο στρατιώτης (o stratiótis)."
+    examples:
+      "Δεν είναι στρατιώτης.":
+        native: "He's not a soldier."
+        bases:
+          "Δεν": "not"
+          "είναι": "be"
+          "στρατιώτης": "soldier"
+      "Πού είναι οι στρατιώτες;":
+        native: "Where are the soldiers?"
+        bases:
+          "Πού": "where"
+          "είναι": "be"
+          "οι": "the"
+          "στρατιώτες": "soldier"
+  "el-5632":
+    native: "mayor"
+    notes:
+      "n1": "δήμαρχος (dímarchos) is used for both men and women: ο δήμαρχος (o dímarchos) for a man, η δήμαρχος (i dímarchos) for a woman."
+    examples:
+      "Γνωρίζει τον δήμαρχο.":
+        native: "He knows the mayor."
+        bases:
+          "Γνωρίζει": "know"
+          "τον": "the"
+          "δήμαρχο": "mayor"
+      "Αυτή θα είναι η επόμενη δήμαρχος.":
+        native: "She will be the next mayor."
+        bases:
+          "Αυτή": "she"
+          "θα": "will (particle)"
+          "είναι": "be"
+          "η": "the"
+          "επόμενη": "next"
+          "δήμαρχος": "mayor"
+  "el-5633":
+    native: "king"
+    notes:
+      "n1": "βασιλιάς (vasiliás) is masculine: ο βασιλιάς (o vasiliás)."
+    examples:
+      "Η Ελλάδα είχε ποτέ βασιλιά;":
+        native: "Did Greece ever have a king?"
+        bases:
+          "Η": "the"
+          "Ελλάδα": "Greece"
+          "είχε": "have"
+          "ποτέ": "ever; at any time"
+          "βασιλιά": "king"
+      "Η βασίλισσα είναι στο κάστρο της.":
+        native: "The queen is in her castle."
+        bases:
+          "Η": "the"
+          "βασίλισσα": "queen"
+          "είναι": "be"
+          "στο": "in, at, to"
+          "κάστρο": "castle"
+          "της": "her, of her"
+  "el-5634":
+    native: "prison"
+    notes:
+      "n1": "φυλακή (fylakí) is feminine: η φυλακή (i fylakí)."
+    examples:
+      "Η φυλακή είναι μικρή.":
+        native: "The prison is small."
+        bases:
+          "Η": "the"
+          "φυλακή": "prison"
+          "είναι": "be"
+          "μικρή": "small, little"
+      "Έφαγε δέκα χρόνια φυλακή.":
+        native: "He spent ten years behind bars."
+        bases:
+          "Έφαγε": "eat"
+          "δέκα": "ten"
+          "χρόνια": "years"
+          "φυλακή": "prison"
+      "Οι κακοί είναι στη φυλακή.":
+        native: "The bad people are in prison."
+        bases:
+          "Οι": "the"
+          "κακοί": "bad people"
+          "είναι": "be"
+          "στη": "in, at, to"
+          "φυλακή": "prison"
+  "el-5635":
+    native: "right"
+    notes:
+      "n1": "δικαίωμα (dikaíoma) is neuter: το δικαίωμα (to dikaíoma)."
+    examples:
+      "Έχω το δικαίωμα να γνωρίζω.":
+        native: "I have a right to know."
+        bases:
+          "Έχω": "have"
+          "το": "the"
+          "δικαίωμα": "right"
+          "να": "to (particle)"
+          "γνωρίζω": "know"
+      "Έχεις το δικαίωμα να είσαι ευτυχισμένος.":
+        native: "You have the right to be happy."
+        bases:
+          "Έχεις": "have"
+          "το": "the"
+          "δικαίωμα": "right"
+          "να": "to (particle)"
+          "είσαι": "be"
+          "ευτυχισμένος": "happy"
+      "Δεν έχεις κανένα δικαίωμα να με πετάξεις έξω.":
+        native: "You have no right to throw me out."
+        bases:
+          "Δεν": "not"
+          "έχεις": "have"
+          "κανένα": "no"
+          "δικαίωμα": "right"
+          "να": "to (particle)"
+          "με": "me"
+          "πετάξεις": "fly, to throw"
+          "έξω": "out, outside"

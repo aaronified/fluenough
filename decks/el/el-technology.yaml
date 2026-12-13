@@ -1,0 +1,140 @@
+schema: 1
+id: "el-technology"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "technology"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5636"
+    target: "κλικ"
+    reading: "klik"
+    ipa: "klik"
+    pos: "noun"
+    gender: "n"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κάνε κλικ εδώ.", reading: "káne klik edó.", ipa: "ˈkane klik eˈðo", source: "tatoeba:11549221", bases: [{ word: "Κάνε", base: "κάνω", reading: "káno" }, { word: "κλικ", base: "κλικ", reading: "klik" }, { word: "εδώ", base: "εδώ", reading: "edó" }] }
+      - { target: "Κάντε κλικ εδώ.", reading: "kánte klik edó.", ipa: "ˈkande klik eˈðo", source: "tatoeba:11549228", bases: [{ word: "Κάντε", base: "κάνω", reading: "káno" }, { word: "κλικ", base: "κλικ", reading: "klik" }, { word: "εδώ", base: "εδώ", reading: "edó" }] }
+  - id: "el-5637"
+    target: "εφευρίσκω"
+    reading: "efevrísko"
+    ipa: "efeˈvɾisko"
+    pos: "verb"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ποιος εφεύρε το πιάνο;", reading: "poios efévre to piáno?", ipa: "pjos eˈfevɾe to ˈpjano", source: "tatoeba:7765115", bases: [{ word: "Ποιος", base: "ποιος", reading: "poios" }, { word: "εφεύρε", base: "εφευρίσκω", reading: "efevrísko" }, { word: "το", base: "ο", reading: "o" }, { word: "πιάνο", base: "πιάνο", reading: "piáno" }] }
+      - { target: "Ποιος εφηύρε το τηλέφωνο;", reading: "poios efívre to tiléfono?", ipa: "pjos eˈfivɾe to tiˈlefono", source: "tatoeba:1412022", bases: [{ word: "Ποιος", base: "ποιος", reading: "poios" }, { word: "εφηύρε", base: "εφευρίσκω", reading: "efevrísko" }, { word: "το", base: "ο", reading: "o" }, { word: "τηλέφωνο", base: "τηλέφωνο", reading: "tiléfono" }] }
+  - id: "el-5638"
+    target: "κομπιούτερ"
+    reading: "kompioúter"
+    ipa: "komˈbjuteɾ"
+    pos: "noun"
+    gender: "n"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχω τρία κομπιούτερ.", reading: "écho tría kompioúter.", ipa: "ˈexo ˈtɾia komˈbjuteɾ", source: "tatoeba:5469608", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "τρία", base: "τρία", reading: "tría" }, { word: "κομπιούτερ", base: "κομπιούτερ", reading: "kompioúter" }] }
+      - { target: "Χρειάζομαι ένα κομπιούτερ.", reading: "chreiázomai éna kompioúter.", ipa: "ˈxɾjazome ˈena komˈbjuteɾ", source: "tatoeba:5480672", bases: [{ word: "Χρειάζομαι", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "κομπιούτερ", base: "κομπιούτερ", reading: "kompioúter" }] }
+  - id: "el-5639"
+    target: "εργαστήριο"
+    reading: "ergastírio"
+    ipa: "eɾɣaˈstiɾjo"
+    pos: "noun"
+    gender: "n"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η αδερφή μου δουλεύει σε εργαστήριο.", reading: "i aderfí mou doulévei se ergastírio.", ipa: "i aðeɾˈfi mu ðuˈlevi se eɾɣaˈstiɾjo", source: "tatoeba:11541886", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "αδερφή", base: "αδελφή", reading: "adelfí" }, { word: "μου", base: "μου", reading: "mou" }, { word: "δουλεύει", base: "δουλεύω", reading: "doulévo" }, { word: "σε", base: "σε", reading: "se" }, { word: "εργαστήριο", base: "εργαστήριο", reading: "ergastírio" }] }
+      - { target: "Η αδελφή μου εργάζεται σε εργαστήριο.", reading: "i adelfí mou ergázetai se ergastírio.", ipa: "i aðelˈfi mu eɾˈɣazete se eɾɣaˈstiɾjo", source: "tatoeba:11541888", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "αδελφή", base: "αδελφή", reading: "adelfí" }, { word: "μου", base: "μου", reading: "mou" }, { word: "εργάζεται", base: "εργάζομαι", reading: "ergázomai" }, { word: "σε", base: "σε", reading: "se" }, { word: "εργαστήριο", base: "εργαστήριο", reading: "ergastírio" }] }
+  - id: "el-5640"
+    target: "ήχος"
+    reading: "íchos"
+    ipa: "ˈixos"
+    pos: "noun"
+    gender: "m"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν μπορούμε να κοιμηθούμε από τον ήχο.", reading: "den boroúme na koimithoúme apó ton ícho.", ipa: "ðen boˈɾume na kimiˈθume aˈpo ton ˈixo", source: "tatoeba:10675166", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "μπορούμε", base: "μπορώ", reading: "boró" }, { word: "να", base: "να", reading: "na" }, { word: "κοιμηθούμε", base: "κοιμάμαι", reading: "koimámai" }, { word: "από", base: "από", reading: "apó" }, { word: "τον", base: "ο", reading: "o" }, { word: "ήχο", base: "ήχος", reading: "íchos" }] }
+      - { target: "Ο ήχος της βροχής είναι μουσική για μένα.", reading: "o íchos tis vrochís eínai mousikí yia ména.", ipa: "o ˈixos tis vɾoˈxis ˈine musiˈki ʝa ˈmena", source: "tatoeba:12930368", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "ήχος", base: "ήχος", reading: "íchos" }, { word: "της", base: "της", reading: "tis" }, { word: "βροχής", base: "βροχή", reading: "vrochí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "μουσική", base: "μουσική", reading: "mousikí" }, { word: "για", base: "για", reading: "yia" }, { word: "μένα", base: "εμένα", reading: "eména" }] }
+  - id: "el-5641"
+    target: "κουμπί"
+    reading: "koumpí"
+    ipa: "kumˈbi"
+    pos: "noun"
+    gender: "n"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πάτα το κουμπί εδώ.", reading: "páta to koumpí edó.", ipa: "ˈpata to kumˈbi eˈðo", source: "tatoeba:716071", bases: [{ word: "Πάτα", base: "πατάω", reading: "patáo" }, { word: "το", base: "ο", reading: "o" }, { word: "κουμπί", base: "κουμπί", reading: "koumpí" }, { word: "εδώ", base: "εδώ", reading: "edó" }] }
+      - { target: "Πατήστε το κουμπί στα δεξιά.", reading: "patíste to koumpí sta dexiá.", ipa: "paˈtiste to kumˈbi sta ðeksˈja", source: "tatoeba:11549326", bases: [{ word: "Πατήστε", base: "πατάω", reading: "patáo" }, { word: "το", base: "ο", reading: "o" }, { word: "κουμπί", base: "κουμπί", reading: "koumpí" }, { word: "στα", base: "σε", reading: "se" }, { word: "δεξιά", base: "δεξιά", reading: "dexiá" }] }
+  - id: "el-5642"
+    target: "ιός"
+    reading: "iós"
+    ipa: "jos"
+    pos: "noun"
+    gender: "m"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ο ιός μπήκε στο σώμα μέσα από τη μύτη.", reading: "o iós bíke sto sóma mésa apó ti mýti.", ipa: "o jos ˈbike sto ˈsoma ˈmesa aˈpo ti ˈmiti", source: "tatoeba:11517518", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "ιός", base: "ιός", reading: "iós" }, { word: "μπήκε", base: "μπαίνω", reading: "baíno" }, { word: "στο", base: "σε", reading: "se" }, { word: "σώμα", base: "σώμα", reading: "sóma" }, { word: "μέσα", base: "μέσα", reading: "mésa" }, { word: "από", base: "από", reading: "apó" }, { word: "τη", base: "ο", reading: "o" }, { word: "μύτη", base: "μύτη", reading: "mýti" }] }
+      - { target: "Δεν μπορούμε να βρούμε τον ιό στο αίμα σου.", reading: "den boroúme na vroúme ton ió sto aíma sou.", ipa: "ðen boˈɾume na ˈvɾume ton jo sto ˈema su", source: "tatoeba:11497304", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "μπορούμε", base: "μπορώ", reading: "boró" }, { word: "να", base: "να", reading: "na" }, { word: "βρούμε", base: "βρίσκω", reading: "vrísko" }, { word: "τον", base: "ο", reading: "o" }, { word: "ιό", base: "ιός", reading: "iós" }, { word: "στο", base: "σε", reading: "se" }, { word: "αίμα", base: "αίμα", reading: "aíma" }, { word: "σου", base: "εσύ", reading: "esí" }] }
+  - id: "el-5643"
+    target: "πατάω"
+    reading: "patáo"
+    ipa: "paˈtao"
+    pos: "verb"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πάτα το κουμπί εδώ.", reading: "páta to koumpí edó.", ipa: "ˈpata to kumˈbi eˈðo", source: "tatoeba:716071", bases: [{ word: "Πάτα", base: "πατάω", reading: "patáo" }, { word: "το", base: "ο", reading: "o" }, { word: "κουμπί", base: "κουμπί", reading: "koumpí" }, { word: "εδώ", base: "εδώ", reading: "edó" }] }
+      - { target: "Πατήστε το κουμπί στα δεξιά.", reading: "patíste to koumpí sta dexiá.", ipa: "paˈtiste to kumˈbi sta ðeksˈja", source: "tatoeba:11549326", bases: [{ word: "Πατήστε", base: "πατάω", reading: "patáo" }, { word: "το", base: "ο", reading: "o" }, { word: "κουμπί", base: "κουμπί", reading: "koumpí" }, { word: "στα", base: "σε", reading: "se" }, { word: "δεξιά", base: "δεξιά", reading: "dexiá" }] }
+      - { target: "Προσπάθησαν να τον ξεγελάσουν αλλά δεν την πάτησε.", reading: "prospáthisan na ton xeyelásoun allá den tin pátise.", ipa: "pɾoˈspaθisan na ton kseʝeˈlasun aˈla ðen tin ˈpatise", source: "tatoeba:1300909", bases: [{ word: "Προσπάθησαν", base: "προσπαθώ", reading: "prospathó" }, { word: "να", base: "να", reading: "na" }, { word: "τον", base: "ο", reading: "o" }, { word: "ξεγελάσουν", base: "ξεγελάω", reading: "xeyeláo" }, { word: "αλλά", base: "αλλά", reading: "allá" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "την", base: "ο", reading: "o" }, { word: "πάτησε", base: "πατάω", reading: "patáo" }] }
+  - id: "el-5644"
+    target: "βίντεο"
+    reading: "vínteo"
+    ipa: "ˈvindeo"
+    pos: "noun"
+    gender: "n"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τώρα βλέπω βίντεο.", reading: "tóra vlépo vínteo.", ipa: "ˈtoɾa ˈvlepo ˈvindeo", source: "tatoeba:9089066", bases: [{ word: "Τώρα", base: "τώρα", reading: "tóra" }, { word: "βλέπω", base: "βλέπω", reading: "vlépo" }, { word: "βίντεο", base: "βίντεο", reading: "vínteo" }] }
+      - { target: "Θέλω να δω το βίντεο!", reading: "thélo na do to vínteo!", ipa: "ˈθelo na ðo to ˈvindeo", source: "tatoeba:1333121", bases: [{ word: "Θέλω", base: "θέλω", reading: "thélo" }, { word: "να", base: "να", reading: "na" }, { word: "δω", base: "βλέπω", reading: "vlépo" }, { word: "το", base: "ο", reading: "o" }, { word: "βίντεο", base: "βίντεο", reading: "vínteo" }] }
+  - id: "el-5645"
+    target: "έρευνα"
+    reading: "érevna"
+    ipa: "ˈeɾevna"
+    pos: "noun"
+    gender: "f"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έκανα λίγη έρευνα.", reading: "ékana líyi érevna.", ipa: "ˈekana ˈliʝi ˈeɾevna", source: "tatoeba:2855821", bases: [{ word: "Έκανα", base: "κάνω", reading: "káno" }, { word: "λίγη", base: "λίγος", reading: "lígos" }, { word: "έρευνα", base: "έρευνα", reading: "érevna" }] }
+      - { target: "Δεν εμπιστεύομαι αυτές τις έρευνες.", reading: "den empistévomai aftés tis érevnes.", ipa: "ðen embiˈstevome afˈtes tis ˈeɾevnes", source: "tatoeba:11998689", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "εμπιστεύομαι", base: "εμπιστεύομαι", reading: "empistévomai" }, { word: "αυτές", base: "αυτός", reading: "aftós" }, { word: "τις", base: "ο", reading: "o" }, { word: "έρευνες", base: "έρευνα", reading: "érevna" }] }
+  - id: "el-5646"
+    target: "κατεβάζω"
+    reading: "katevázo"
+    ipa: "kateˈvazo"
+    pos: "verb"
+    tags: ["technology"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Το κατέβασα.", reading: "to katévasa.", ipa: "to kaˈtevasa", source: "tatoeba:5414412", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "κατέβασα", base: "κατεβάζω", reading: "katevázo" }] }
+      - { target: "Τι κατεβάζεις;", reading: "ti katevázeis?", ipa: "ti kateˈvazis", source: "tatoeba:11549258", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "κατεβάζεις", base: "κατεβάζω", reading: "katevázo" }] }

@@ -1,0 +1,19 @@
+schema: 1
+id: "el-en-grammar-relative-clauses"
+kind: "layer"
+core: "el-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Relative clauses: που (pou) and ο οποίος (o opíos)"
+license: "CC-BY-SA-4.0"
+description: "Two phrases, each in the two ways Greek makes a relative clause: with the invariable που (pou) and with the inflected ο οποίος (o opíos). The phrases are those given on Wikipedia's page on Modern Greek grammar: the woman that I saw yesterday, and the woman whose handbag I found. Not yet checked by a Greek speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Relative clauses: που (pou) and ο οποίος (o opíos)"
+  slot_name: "way"
+  slots:
+    "with-pou": "with που (pou), the usual way: the same word for every case, gender and number"
+    "with-opoios": "with ο οποίος (o opíos), the formal way: it agrees with the word it refers to"
+  entries:
+    "gynaika": "woman (feminine)"
+    "tsanta": "bag (feminine)"
+  notes: "Greek has two ways to make a relative clause. The simple and far more common one uses που (pou), which never changes: η γυναίκα που είδα χτες (i gynaíka pou eída chtes) is 'the woman that I saw yesterday'. It is the same word for people and things and for every case. When the clause needs a possessor, που (pou) is followed by a pronoun inside the clause: η γυναίκα που βρήκα την τσάντα της (i gynaíka pou vríka tin tsánta tis), literally 'the woman that I found her handbag'. The second, more formal way uses ο οποίος (o opoíos), η οποία (i opoía), το οποίο (to opoío): the article with a pronoun, both declined for gender, number and case by the role of the word in the clause: η γυναίκα την οποία είδα χτες (i gynaíka tin opoía eída chtes); for a possessor the genitive is used and no extra pronoun is needed: η γυναίκα της οποίας βρήκα την τσάντα (i gynaíka tis opoías vríka tin tsánta). Only που (pou) is taught with sentences here."

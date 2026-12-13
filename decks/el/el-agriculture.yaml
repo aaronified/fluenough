@@ -1,0 +1,67 @@
+schema: 1
+id: "el-agriculture"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "agriculture"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5673"
+    target: "σκάβω"
+    reading: "skávo"
+    ipa: "ˈskavo"
+    pos: "verb"
+    tags: ["agriculture"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Συνέχισε να σκάβεις.", reading: "synéchise na skáveis.", ipa: "siˈnexise na ˈskavis", source: "tatoeba:5611149", bases: [{ word: "Συνέχισε", base: "συνεχίζω", reading: "synechízo" }, { word: "να", base: "να", reading: "na" }, { word: "σκάβεις", base: "σκάβω", reading: "skávo" }] }
+      - { target: "Συνεχίστε να σκάβετε.", reading: "synechíste na skávete.", ipa: "sineˈxiste na ˈskavete", source: "tatoeba:5611151", bases: [{ word: "Συνεχίστε", base: "συνεχίζω", reading: "synechízo" }, { word: "να", base: "να", reading: "na" }, { word: "σκάβετε", base: "σκάβω", reading: "skávo" }] }
+  - id: "el-5674"
+    target: "καλλιεργώ"
+    reading: "kalliergó"
+    ipa: "kaljeɾˈɣo"
+    pos: "verb"
+    tags: ["agriculture"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Καλλιεργούμε ρύζι.", reading: "kalliergoúme rýzi.", ipa: "kaljeɾˈɣume ˈɾizi", source: "tatoeba:5459666", bases: [{ word: "Καλλιεργούμε", base: "καλλιεργώ", reading: "kalliergó" }, { word: "ρύζι", base: "ρύζι", reading: "rýzi" }] }
+      - { target: "Τι είδους πορτοκάλια καλλιεργείτε εδώ;", reading: "ti eídous portokália kallieryeíte edó?", ipa: "ti ˈiðus poɾtoˈkalja kaljeɾˈʝite eˈðo", source: "tatoeba:7776359", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "είδους", base: "είδος", reading: "eídos" }, { word: "πορτοκάλια", base: "πορτοκάλι", reading: "portokáli" }, { word: "καλλιεργείτε", base: "καλλιεργώ", reading: "kalliergó" }, { word: "εδώ", base: "εδώ", reading: "edó" }] }
+  - id: "el-5675"
+    target: "εργαλείο"
+    reading: "ergaleío"
+    ipa: "eɾɣaˈlio"
+    pos: "noun"
+    gender: "n"
+    tags: ["agriculture"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Χρειάζομαι τα εργαλεία μου, για να το φτιάξω.", reading: "chreiázomai ta ergaleía mou, yia na to ftiáxo.", ipa: "ˈxɾjazome ta eɾɣaˈlia mu ʝa na to ˈftjakso", source: "tatoeba:5565318", bases: [{ word: "Χρειάζομαι", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "τα", base: "ο", reading: "o" }, { word: "εργαλεία", base: "εργαλείο", reading: "ergaleío" }, { word: "μου", base: "μου", reading: "mou" }, { word: "για", base: "για", reading: "yia" }, { word: "να", base: "να", reading: "na" }, { word: "το", base: "ο", reading: "o" }, { word: "φτιάξω", base: "φτιάχνω", reading: "ftiáchno" }] }
+      - { target: "Χρειάζομαι τα εργαλεία μου, για να τη φτιάξω.", reading: "chreiázomai ta ergaleía mou, yia na ti ftiáxo.", ipa: "ˈxɾjazome ta eɾɣaˈlia mu ʝa na ti ˈftjakso", source: "tatoeba:5565324", bases: [{ word: "Χρειάζομαι", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "τα", base: "ο", reading: "o" }, { word: "εργαλεία", base: "εργαλείο", reading: "ergaleío" }, { word: "μου", base: "μου", reading: "mou" }, { word: "για", base: "για", reading: "yia" }, { word: "να", base: "να", reading: "na" }, { word: "τη", base: "ο", reading: "o" }, { word: "φτιάξω", base: "φτιάχνω", reading: "ftiáchno" }] }
+  - id: "el-5676"
+    target: "μαζεύω"
+    reading: "mazévo"
+    ipa: "maˈzevo"
+    pos: "verb"
+    tags: ["agriculture"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πήγαμε να μαζέψουμε φράουλες.", reading: "pígame na mazépsoume fráoules.", ipa: "ˈpiɣame na maˈzepsume ˈfɾaules", source: "tatoeba:1562549", bases: [{ word: "Πήγαμε", base: "πηγαίνω", reading: "pigaíno" }, { word: "να", base: "να", reading: "na" }, { word: "μαζέψουμε", base: "μαζεύω", reading: "mazévo" }, { word: "φράουλες", base: "φράουλα", reading: "fráoula" }] }
+      - { target: "Μαζέψτε τη γλώσσα σας και οι δύο.", reading: "mazépste ti glóssa sas kai oi dýo.", ipa: "maˈzepste ti ˈɣlosa sas ke i ˈðio", source: "tatoeba:9099710", bases: [{ word: "Μαζέψτε", base: "μαζεύω", reading: "mazévo" }, { word: "τη", base: "ο", reading: "o" }, { word: "γλώσσα", base: "γλώσσα", reading: "glóssa" }, { word: "σας", base: "εσείς", reading: "eseís" }, { word: "και", base: "και", reading: "kai" }, { word: "οι", base: "ο", reading: "o" }, { word: "δύο", base: "δύο", reading: "dýo" }] }
+  - id: "el-5677"
+    target: "καλαμπόκι"
+    reading: "kalampóki"
+    ipa: "kalamˈboki"
+    pos: "noun"
+    gender: "n"
+    tags: ["agriculture"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι αλλεργική στο καλαμπόκι.", reading: "eímai alleryikí sto kalampóki.", ipa: "ˈime aleɾʝiˈki sto kalamˈboki", source: "tatoeba:7854224", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "αλλεργική", base: "αλλεργικός", reading: "alleryikós" }, { word: "στο", base: "σε", reading: "se" }, { word: "καλαμπόκι", base: "καλαμπόκι", reading: "kalampóki" }] }
+      - { target: "Είμαι αλλεργικός στο καλαμπόκι.", reading: "eímai alleryikós sto kalampóki.", ipa: "ˈime aleɾʝiˈkos sto kalamˈboki", source: "tatoeba:7854222", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "αλλεργικός", base: "αλλεργικός", reading: "alleryikós" }, { word: "στο", base: "σε", reading: "se" }, { word: "καλαμπόκι", base: "καλαμπόκι", reading: "kalampóki" }] }

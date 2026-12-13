@@ -1,0 +1,304 @@
+schema: 1
+id: "el-government"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "government"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5612"
+    target: "κανόνας"
+    reading: "kanónas"
+    ipa: "kaˈnonas"
+    pos: "noun"
+    gender: "m"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχουμε κανόνες.", reading: "échoume kanónes.", ipa: "ˈexume kaˈnones", source: "tatoeba:12907711", bases: [{ word: "Έχουμε", base: "έχω", reading: "écho" }, { word: "κανόνες", base: "κανόνας", reading: "kanónas" }] }
+      - { target: "Ποιοι είναι οι κανόνες;", reading: "poioi eínai oi kanónes?", ipa: "pji ˈine i kaˈnones", source: "tatoeba:3227946", bases: [{ word: "Ποιοι", base: "ποιος", reading: "poios" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "οι", base: "ο", reading: "o" }, { word: "κανόνες", base: "κανόνας", reading: "kanónas" }] }
+      - { target: "Έχουμε μόνο τρεις κανόνες.", reading: "échoume móno treis kanónes.", ipa: "ˈexume ˈmono tɾis kaˈnones", source: "tatoeba:5631866", bases: [{ word: "Έχουμε", base: "έχω", reading: "écho" }, { word: "μόνο", base: "μόνο", reading: "móno" }, { word: "τρεις", base: "τρία", reading: "tría" }, { word: "κανόνες", base: "κανόνας", reading: "kanónas" }] }
+  - id: "el-5613"
+    target: "κόμμα"
+    reading: "kómma"
+    ipa: "ˈkoma"
+    pos: "noun"
+    gender: "n"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Σε ποιο κόμμα ανήκετε;", reading: "se poio kómma aníkete?", ipa: "se pjo ˈkoma aˈnikete", source: "tatoeba:11519712", bases: [{ word: "Σε", base: "σε", reading: "se" }, { word: "ποιο", base: "ποιος", reading: "poios" }, { word: "κόμμα", base: "κόμμα", reading: "kómma" }, { word: "ανήκετε", base: "ανήκω", reading: "aníko" }] }
+      - { target: "Είσαι μέλος του κόμματος;", reading: "eísai mélos tou kómmatos?", ipa: "ˈise ˈmelos tu ˈkomatos", source: "tatoeba:2390010", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "μέλος", base: "μέλος", reading: "mélos" }, { word: "του", base: "ο", reading: "o" }, { word: "κόμματος", base: "κόμμα", reading: "kómma" }] }
+      - { target: "Ξέρω ποιο κόμμα να ψηφίσω.", reading: "xéro poio kómma na psifíso.", ipa: "ˈkseɾo pjo ˈkoma na psiˈfiso", source: "tatoeba:11531668", bases: [{ word: "Ξέρω", base: "ξέρω", reading: "xéro" }, { word: "ποιο", base: "ποιος", reading: "poios" }, { word: "κόμμα", base: "κόμμα", reading: "kómma" }, { word: "να", base: "να", reading: "na" }, { word: "ψηφίσω", base: "ψηφίζω", reading: "psifízo" }] }
+  - id: "el-5614"
+    target: "ψήφος"
+    reading: "psífos"
+    ipa: "ˈpsifos"
+    pos: "noun"
+    gender: "f"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν πήρα ούτε μία ψήφο.", reading: "den píra oúte mía psífo.", ipa: "ðen ˈpiɾa ˈute ˈmia ˈpsifo", source: "tatoeba:11518349", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "πήρα", base: "παίρνω", reading: "paírno" }, { word: "ούτε", base: "ούτε", reading: "oúte" }, { word: "μία", base: "ένας", reading: "énas" }, { word: "ψήφο", base: "ψήφος", reading: "psífos" }] }
+      - { target: "Πού θα δώσετε την ψήφο σας;", reading: "poú tha dósete tin psífo sas?", ipa: "pu θa ˈðosete tin ˈpsifo sas", source: "tatoeba:11527838", bases: [{ word: "Πού", base: "πού", reading: "poú" }, { word: "θα", base: "θα", reading: "tha" }, { word: "δώσετε", base: "δίνω", reading: "díno" }, { word: "την", base: "ο", reading: "o" }, { word: "ψήφο", base: "ψήφος", reading: "psífos" }, { word: "σας", base: "εσείς", reading: "eseís" }] }
+  - id: "el-5615"
+    target: "δικαστήριο"
+    reading: "dikastírio"
+    ipa: "ðikaˈstiɾjo"
+    pos: "noun"
+    gender: "n"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Θα σε δω στο δικαστήριο.", reading: "tha se do sto dikastírio.", ipa: "θa se ðo sto ðikaˈstiɾjo", source: "tatoeba:11518404", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "σε", base: "σε", reading: "se" }, { word: "δω", base: "βλέπω", reading: "vlépo" }, { word: "στο", base: "σε", reading: "se" }, { word: "δικαστήριο", base: "δικαστήριο", reading: "dikastírio" }] }
+      - { target: "Ποια ήταν η απόφαση του δικαστηρίου;", reading: "poia ítan i apófasi tou dikastiríou?", ipa: "pja ˈitan i aˈpofasi tu ðikastiˈɾiu", source: "tatoeba:11518362", bases: [{ word: "Ποια", base: "ποιος", reading: "poios" }, { word: "ήταν", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "απόφαση", base: "απόφαση", reading: "apófasi" }, { word: "του", base: "ο", reading: "o" }, { word: "δικαστηρίου", base: "δικαστήριο", reading: "dikastírio" }] }
+  - id: "el-5616"
+    target: "διεθνής"
+    reading: "diethnís"
+    ipa: "ðjeθˈnis"
+    pos: "adj"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η μουσική είναι διεθνής γλώσσα.", reading: "i mousikí eínai diethnís glóssa.", ipa: "i musiˈki ˈine ðjeθˈnis ˈɣlosa", source: "tatoeba:3040378", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "μουσική", base: "μουσική", reading: "mousikí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "διεθνής", base: "διεθνής", reading: "diethnís" }, { word: "γλώσσα", base: "γλώσσα", reading: "glóssa" }] }
+      - { target: "Τα αγγλικά είναι η διεθνής γλώσσα.", reading: "ta angliká eínai i diethnís glóssa.", ipa: "ta aŋɡliˈka ˈine i ðjeθˈnis ˈɣlosa", source: "tatoeba:11491795", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "αγγλικά", base: "αγγλικός", reading: "anglikós" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "διεθνής", base: "διεθνής", reading: "diethnís" }, { word: "γλώσσα", base: "γλώσσα", reading: "glóssa" }] }
+  - id: "el-5617"
+    target: "λαός"
+    reading: "laós"
+    ipa: "laˈos"
+    pos: "noun"
+    gender: "m"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τι θέλει ο λαός;", reading: "ti thélei o laós?", ipa: "ti ˈθeli o laˈos", source: "tatoeba:11241627", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "θέλει", base: "θέλω", reading: "thélo" }, { word: "ο", base: "ο", reading: "o" }, { word: "λαός", base: "λαός", reading: "laós" }] }
+      - { target: "Ο λαός είμαστε εμείς.", reading: "o laós eímaste emeís.", ipa: "o laˈos ˈimaste eˈmis", source: "tatoeba:2412274", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "λαός", base: "λαός", reading: "laós" }, { word: "είμαστε", base: "είμαι", reading: "eímai" }, { word: "εμείς", base: "εμείς", reading: "emeís" }] }
+  - id: "el-5618"
+    target: "κοινωνία"
+    reading: "koinonía"
+    ipa: "kinoˈnia"
+    pos: "noun"
+    gender: "f"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Εμείς είμαστε η κοινωνία.", reading: "emeís eímaste i koinonía.", ipa: "eˈmis ˈimaste i kinoˈnia", source: "tatoeba:11517560", bases: [{ word: "Εμείς", base: "εμείς", reading: "emeís" }, { word: "είμαστε", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "κοινωνία", base: "κοινωνία", reading: "koinonía" }] }
+      - { target: "Η κοινωνία δεν συμφωνεί με αυτόν τον νόμο.", reading: "i koinonía den symfoneí me aftón ton nómo.", ipa: "i kinoˈnia ðen simfoˈni me afˈton ton ˈnomo", source: "tatoeba:11517664", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "κοινωνία", base: "κοινωνία", reading: "koinonía" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "συμφωνεί", base: "συμφωνώ", reading: "symfonó" }, { word: "με", base: "με", reading: "me" }, { word: "αυτόν", base: "αυτός", reading: "aftós" }, { word: "τον", base: "ο", reading: "o" }, { word: "νόμο", base: "νόμος", reading: "nómos" }] }
+  - id: "el-5619"
+    target: "πρόεδρος"
+    reading: "próedros"
+    ipa: "ˈpɾoeðɾos"
+    pos: "noun"
+    gender: "m"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Θα είμαι ο πρόεδρος της ειρήνης.", reading: "tha eímai o próedros tis eirínis.", ipa: "θa ˈime o ˈpɾoeðɾos tis iˈɾinis", source: "tatoeba:13893774", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "είμαι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "πρόεδρος", base: "πρόεδρος", reading: "próedros" }, { word: "της", base: "της", reading: "tis" }, { word: "ειρήνης", base: "ειρήνη", reading: "eiríni" }] }
+      - { target: "Χθες γνώρισα τον πρόεδρο της δημοκρατίας.", reading: "chthes gnórisa ton próedro tis dimokratías.", ipa: "xθes ˈɣnoɾisa ton ˈpɾoeðɾo tis ðimokɾaˈtias", source: "tatoeba:9939447", bases: [{ word: "Χθες", base: "χθες", reading: "chthes" }, { word: "γνώρισα", base: "γνωρίζω", reading: "gnorízo" }, { word: "τον", base: "ο", reading: "o" }, { word: "πρόεδρο", base: "πρόεδρος", reading: "próedros" }, { word: "της", base: "της", reading: "tis" }, { word: "δημοκρατίας", base: "δημοκρατία", reading: "dimokratía" }] }
+  - id: "el-5620"
+    target: "ειρήνη"
+    reading: "eiríni"
+    ipa: "iˈɾini"
+    pos: "noun"
+    gender: "f"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ο κόσμος θέλει ειρήνη.", reading: "o kósmos thélei eiríni.", ipa: "o ˈkozmos ˈθeli iˈɾini", source: "tatoeba:7776048", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "κόσμος", base: "κόσμος", reading: "kósmos" }, { word: "θέλει", base: "θέλω", reading: "thélo" }, { word: "ειρήνη", base: "ειρήνη", reading: "eiríni" }] }
+      - { target: "Θα είμαι ο πρόεδρος της ειρήνης.", reading: "tha eímai o próedros tis eirínis.", ipa: "θa ˈime o ˈpɾoeðɾos tis iˈɾinis", source: "tatoeba:13893774", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "είμαι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "πρόεδρος", base: "πρόεδρος", reading: "próedros" }, { word: "της", base: "της", reading: "tis" }, { word: "ειρήνης", base: "ειρήνη", reading: "eiríni" }] }
+      - { target: "Αλλάζουν την ειρήνη με τον πόλεμο.", reading: "allázoun tin eiríni me ton pólemo.", ipa: "aˈlazun tin iˈɾini me ton ˈpolemo", source: "tatoeba:12352637", bases: [{ word: "Αλλάζουν", base: "αλλάζω", reading: "allázo" }, { word: "την", base: "ο", reading: "o" }, { word: "ειρήνη", base: "ειρήνη", reading: "eiríni" }, { word: "με", base: "με", reading: "me" }, { word: "τον", base: "ο", reading: "o" }, { word: "πόλεμο", base: "πόλεμος", reading: "pólemos" }] }
+  - id: "el-5621"
+    target: "ηγέτης"
+    reading: "iyétis"
+    ipa: "iˈʝetis"
+    pos: "noun"
+    gender: "m"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Θέλουμε ηγέτη.", reading: "théloume iyéti.", ipa: "ˈθelume iˈʝeti", source: "tatoeba:12643201", bases: [{ word: "Θέλουμε", base: "θέλω", reading: "thélo" }, { word: "ηγέτη", base: "ηγέτης", reading: "iyétis" }] }
+      - { target: "Είναι οι ηγέτες μας.", reading: "eínai oi iyétes mas.", ipa: "ˈine i iˈʝetes mas", source: "tatoeba:5512710", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "οι", base: "ο", reading: "o" }, { word: "ηγέτες", base: "ηγέτης", reading: "iyétis" }, { word: "μας", base: "μας", reading: "mas" }] }
+      - { target: "Ένας ελεύθερος κόσμος δεν έχει ηγέτες.", reading: "énas eléftheros kósmos den échei iyétes.", ipa: "ˈenas eˈlefθeɾos ˈkozmos ðen ˈexi iˈʝetes", source: "tatoeba:13936820", bases: [{ word: "Ένας", base: "ένας", reading: "énas" }, { word: "ελεύθερος", base: "ελεύθερος", reading: "eléftheros" }, { word: "κόσμος", base: "κόσμος", reading: "kósmos" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "ηγέτες", base: "ηγέτης", reading: "iyétis" }] }
+  - id: "el-5622"
+    target: "απόφαση"
+    reading: "apófasi"
+    ipa: "aˈpofasi"
+    pos: "noun"
+    gender: "f"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Το πήραν απόφαση.", reading: "to píran apófasi.", ipa: "to ˈpiɾan aˈpofasi", source: "tatoeba:9024740", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "πήραν", base: "παίρνω", reading: "paírno" }, { word: "απόφαση", base: "απόφαση", reading: "apófasi" }] }
+      - { target: "Πάρε μια απόφαση!", reading: "páre mia apófasi!", ipa: "ˈpaɾe mja aˈpofasi", source: "tatoeba:11538957", bases: [{ word: "Πάρε", base: "παίρνω", reading: "paírno" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "απόφαση", base: "απόφαση", reading: "apófasi" }] }
+      - { target: "Πρέπει να πάρουμε μία απόφαση.", reading: "prépei na pároume mía apófasi.", ipa: "ˈpɾepi na ˈpaɾume ˈmia aˈpofasi", source: "tatoeba:5341870", bases: [{ word: "Πρέπει", base: "πρέπει", reading: "prépei" }, { word: "να", base: "να", reading: "na" }, { word: "πάρουμε", base: "παίρνω", reading: "paírno" }, { word: "μία", base: "ένας", reading: "énas" }, { word: "απόφαση", base: "απόφαση", reading: "apófasi" }] }
+  - id: "el-5623"
+    target: "αρχή"
+    reading: "archí"
+    ipa: "aɾˈxi"
+    pos: "noun"
+    gender: "f"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κάθε αρχή και δύσκολη!", reading: "káthe archí kai dýskoli!", ipa: "ˈkaθe aɾˈxi ke ˈðiskoli", source: "tatoeba:1302816", bases: [{ word: "Κάθε", base: "κάθε", reading: "káthe" }, { word: "αρχή", base: "αρχή", reading: "archí" }, { word: "και", base: "και", reading: "kai" }, { word: "δύσκολη", base: "δύσκολος", reading: "dýskolos" }] }
+      - { target: "Το ήξερε από την αρχή.", reading: "to íxere apó tin archí.", ipa: "to ˈikseɾe aˈpo tin aɾˈxi", source: "tatoeba:7807940", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "ήξερε", base: "ξέρω", reading: "xéro" }, { word: "από", base: "από", reading: "apó" }, { word: "την", base: "ο", reading: "o" }, { word: "αρχή", base: "αρχή", reading: "archí" }] }
+      - { target: "Είναι η αρχή του τέλους.", reading: "eínai i archí tou télous.", ipa: "ˈine i aɾˈxi tu ˈtelus", source: "tatoeba:11164184", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "αρχή", base: "αρχή", reading: "archí" }, { word: "του", base: "ο", reading: "o" }, { word: "τέλους", base: "τέλος", reading: "télos" }] }
+  - id: "el-5624"
+    target: "αθώος"
+    reading: "athóos"
+    ipa: "aˈθoos"
+    pos: "adj"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αυτή είναι αθώα.", reading: "aftí eínai athóa.", ipa: "afˈti ˈine aˈθoa", source: "tatoeba:2568408", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "αθώα", base: "αθώος", reading: "athóos" }] }
+      - { target: "Μια πρόταση δεν είναι ποτέ αθώα.", reading: "mia prótasi den eínai poté athóa.", ipa: "mja ˈpɾotasi ðen ˈine poˈte aˈθoa", source: "tatoeba:5517664", bases: [{ word: "Μια", base: "ένας", reading: "énas" }, { word: "πρόταση", base: "πρόταση", reading: "prótasi" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ποτέ", base: "ποτέ", reading: "poté" }, { word: "αθώα", base: "αθώος", reading: "athóos" }] }
+  - id: "el-5625"
+    target: "δημοκρατία"
+    reading: "dimokratía"
+    ipa: "ðimokɾaˈtia"
+    pos: "noun"
+    gender: "f"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αυτό είναι δημοκρατία, νομίζω.", reading: "aftó eínai dimokratía, nomízo.", ipa: "afˈto ˈine ðimokɾaˈtia noˈmizo", source: "tatoeba:9086202", bases: [{ word: "Αυτό", base: "αυτό", reading: "aftó" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "δημοκρατία", base: "δημοκρατία", reading: "dimokratía" }, { word: "νομίζω", base: "νομίζω", reading: "nomízo" }] }
+      - { target: "Χθες γνώρισα τον πρόεδρο της δημοκρατίας.", reading: "chthes gnórisa ton próedro tis dimokratías.", ipa: "xθes ˈɣnoɾisa ton ˈpɾoeðɾo tis ðimokɾaˈtias", source: "tatoeba:9939447", bases: [{ word: "Χθες", base: "χθες", reading: "chthes" }, { word: "γνώρισα", base: "γνωρίζω", reading: "gnorízo" }, { word: "τον", base: "ο", reading: "o" }, { word: "πρόεδρο", base: "πρόεδρος", reading: "próedros" }, { word: "της", base: "της", reading: "tis" }, { word: "δημοκρατίας", base: "δημοκρατία", reading: "dimokratía" }] }
+  - id: "el-5626"
+    target: "πόλεμος"
+    reading: "pólemos"
+    ipa: "ˈpolemos"
+    pos: "noun"
+    gender: "m"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Σε ποιον αρέσει ο πόλεμος;", reading: "se poion arései o pólemos?", ipa: "se pjon aˈɾesi o ˈpolemos", source: "tatoeba:5444025", bases: [{ word: "Σε", base: "σε", reading: "se" }, { word: "ποιον", base: "ποιος", reading: "poios" }, { word: "αρέσει", base: "αρέσω", reading: "aréso" }, { word: "ο", base: "ο", reading: "o" }, { word: "πόλεμος", base: "πόλεμος", reading: "pólemos" }] }
+      - { target: "Σε κανέναν δεν αρέσει ο πόλεμος.", reading: "se kanénan den arései o pólemos.", ipa: "se kaˈnenan ðen aˈɾesi o ˈpolemos", source: "tatoeba:7774590", bases: [{ word: "Σε", base: "σε", reading: "se" }, { word: "κανέναν", base: "κανένας", reading: "kanénas" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "αρέσει", base: "αρέσω", reading: "aréso" }, { word: "ο", base: "ο", reading: "o" }, { word: "πόλεμος", base: "πόλεμος", reading: "pólemos" }] }
+      - { target: "Αλλάζουν την ειρήνη με τον πόλεμο.", reading: "allázoun tin eiríni me ton pólemo.", ipa: "aˈlazun tin iˈɾini me ton ˈpolemo", source: "tatoeba:12352637", bases: [{ word: "Αλλάζουν", base: "αλλάζω", reading: "allázo" }, { word: "την", base: "ο", reading: "o" }, { word: "ειρήνη", base: "ειρήνη", reading: "eiríni" }, { word: "με", base: "με", reading: "me" }, { word: "τον", base: "ο", reading: "o" }, { word: "πόλεμο", base: "πόλεμος", reading: "pólemos" }] }
+  - id: "el-5627"
+    target: "ψηφίζω"
+    reading: "psifízo"
+    ipa: "psiˈfizo"
+    pos: "verb"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ψήφισαν.", reading: "psífisan.", ipa: "ˈpsifisan", source: "tatoeba:5590089", bases: [{ word: "Ψήφισαν", base: "ψηφίζω", reading: "psifízo" }] }
+      - { target: "Ψήφισε με!", reading: "psífise me!", ipa: "ˈpsifise me", source: "tatoeba:5444012", bases: [{ word: "Ψήφισε", base: "ψηφίζω", reading: "psifízo" }, { word: "με", base: "με", reading: "me" }] }
+      - { target: "Δεν ψήφισα.", reading: "den psífisa.", ipa: "ðen ˈpsifisa", source: "tatoeba:5506354", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "ψήφισα", base: "ψηφίζω", reading: "psifízo" }] }
+  - id: "el-5628"
+    target: "ένοχος"
+    reading: "énochos"
+    ipa: "ˈenoxos"
+    pos: "adj"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είσαι ένοχη.", reading: "eísai énochi.", ipa: "ˈise ˈenoxi", source: "tatoeba:5524102", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "ένοχη", base: "ένοχος", reading: "énochos" }] }
+      - { target: "Ήσουν ένοχη.", reading: "ísoun énochi.", ipa: "ˈisun ˈenoxi", source: "tatoeba:5602565", bases: [{ word: "Ήσουν", base: "είμαι", reading: "eímai" }, { word: "ένοχη", base: "ένοχος", reading: "énochos" }] }
+      - { target: "Δεν είμαστε ένοχοι.", reading: "den eímaste énochoi.", ipa: "ðen ˈimaste ˈenoxi", source: "tatoeba:5410040", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είμαστε", base: "είμαι", reading: "eímai" }, { word: "ένοχοι", base: "ένοχος", reading: "énochos" }] }
+  - id: "el-5629"
+    target: "ευρωπαϊκός"
+    reading: "evropaikós"
+    ipa: "evɾopaiˈkos"
+    pos: "adj"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ζω σε μια ευρωπαϊκή χώρα.", reading: "zo se mia evropaikí chóra.", ipa: "zo se mja evɾopaiˈki ˈxoɾa", source: "tatoeba:2635031", bases: [{ word: "Ζω", base: "ζω", reading: "zo" }, { word: "σε", base: "σε", reading: "se" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "ευρωπαϊκή", base: "ευρωπαϊκός", reading: "evropaikós" }, { word: "χώρα", base: "χώρα", reading: "chóra" }] }
+      - { target: "Θα ήθελα να μάθω όλες τις ευρωπαϊκές γλώσσες.", reading: "tha íthela na mátho óles tis evropaikés glósses.", ipa: "θa ˈiθela na ˈmaθo ˈoles tis evɾopaiˈkes ˈɣloses", source: "tatoeba:7789478", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "ήθελα", base: "θέλω", reading: "thélo" }, { word: "να", base: "να", reading: "na" }, { word: "μάθω", base: "μαθαίνω", reading: "mathaíno" }, { word: "όλες", base: "όλος", reading: "ólos" }, { word: "τις", base: "ο", reading: "o" }, { word: "ευρωπαϊκές", base: "ευρωπαϊκός", reading: "evropaikós" }, { word: "γλώσσες", base: "γλώσσα", reading: "glóssa" }] }
+  - id: "el-5630"
+    target: "στρατός"
+    reading: "stratós"
+    ipa: "stɾaˈtos"
+    pos: "noun"
+    gender: "m"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ήσουν στον στρατό;", reading: "ísoun ston strató?", ipa: "ˈisun ston stɾaˈto", source: "tatoeba:3006889", bases: [{ word: "Ήσουν", base: "είμαι", reading: "eímai" }, { word: "στον", base: "σε", reading: "se" }, { word: "στρατό", base: "στρατός", reading: "stratós" }] }
+      - { target: "Ήσασταν στον στρατό;", reading: "ísastan ston strató?", ipa: "ˈisastan ston stɾaˈto", source: "tatoeba:3006890", bases: [{ word: "Ήσασταν", base: "είμαι", reading: "eímai" }, { word: "στον", base: "σε", reading: "se" }, { word: "στρατό", base: "στρατός", reading: "stratós" }] }
+  - id: "el-5631"
+    target: "στρατιώτης"
+    reading: "stratiótis"
+    ipa: "stɾaˈtjotis"
+    pos: "noun"
+    gender: "m"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν είναι στρατιώτης.", reading: "den eínai stratiótis.", ipa: "ðen ˈine stɾaˈtjotis", source: "tatoeba:9089057", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "στρατιώτης", base: "στρατιώτης", reading: "stratiótis" }] }
+      - { target: "Πού είναι οι στρατιώτες;", reading: "poú eínai oi stratiótes?", ipa: "pu ˈine i stɾaˈtjotes", source: "tatoeba:2674540", bases: [{ word: "Πού", base: "πού", reading: "poú" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "οι", base: "ο", reading: "o" }, { word: "στρατιώτες", base: "στρατιώτης", reading: "stratiótis" }] }
+  - id: "el-5632"
+    target: "δήμαρχος"
+    reading: "dímarchos"
+    ipa: "ˈðimaɾxos"
+    pos: "noun"
+    gender: "m"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Γνωρίζει τον δήμαρχο.", reading: "gnorízei ton dímarcho.", ipa: "ɣnoˈɾizi ton ˈðimaɾxo", source: "tatoeba:11983237", bases: [{ word: "Γνωρίζει", base: "γνωρίζω", reading: "gnorízo" }, { word: "τον", base: "ο", reading: "o" }, { word: "δήμαρχο", base: "δήμαρχος", reading: "dímarchos" }] }
+      - { target: "Αυτή θα είναι η επόμενη δήμαρχος.", reading: "aftí tha eínai i epómeni dímarchos.", ipa: "afˈti θa ˈine i eˈpomeni ˈðimaɾxos", source: "tatoeba:11519683", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "θα", base: "θα", reading: "tha" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "επόμενη", base: "επόμενος", reading: "epómenos" }, { word: "δήμαρχος", base: "δήμαρχος", reading: "dímarchos" }] }
+  - id: "el-5633"
+    target: "βασιλιάς"
+    reading: "vasiliás"
+    ipa: "vasilˈjas"
+    pos: "noun"
+    gender: "m"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η Ελλάδα είχε ποτέ βασιλιά;", reading: "i elláda eíche poté vasiliá?", ipa: "i eˈlaða ˈixe poˈte vasilˈja", source: "tatoeba:11519375", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "Ελλάδα", base: "Ελλάδα", reading: "elláda" }, { word: "είχε", base: "έχω", reading: "écho" }, { word: "ποτέ", base: "ποτέ", reading: "poté" }, { word: "βασιλιά", base: "βασιλιάς", reading: "vasiliás" }] }
+      - { target: "Η βασίλισσα είναι στο κάστρο της.", reading: "i vasílissa eínai sto kástro tis.", ipa: "i vaˈsilisa ˈine sto ˈkastɾo tis", source: "tatoeba:11519279", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "βασίλισσα", base: "βασίλισσα", reading: "vasílissa" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "στο", base: "σε", reading: "se" }, { word: "κάστρο", base: "κάστρο", reading: "kástro" }, { word: "της", base: "της", reading: "tis" }] }
+  - id: "el-5634"
+    target: "φυλακή"
+    reading: "fylakí"
+    ipa: "filaˈki"
+    pos: "noun"
+    gender: "f"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η φυλακή είναι μικρή.", reading: "i fylakí eínai mikrí.", ipa: "i filaˈki ˈine miˈkɾi", source: "tatoeba:11223678", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "φυλακή", base: "φυλακή", reading: "fylakí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "μικρή", base: "μικρός", reading: "mikrós" }] }
+      - { target: "Έφαγε δέκα χρόνια φυλακή.", reading: "éfaye déka chrónia fylakí.", ipa: "ˈefaʝe ˈðeka ˈxɾonja filaˈki", source: "tatoeba:1286874", bases: [{ word: "Έφαγε", base: "τρώω", reading: "tróo" }, { word: "δέκα", base: "δέκα", reading: "déka" }, { word: "χρόνια", base: "χρόνια", reading: "chrónia" }, { word: "φυλακή", base: "φυλακή", reading: "fylakí" }] }
+      - { target: "Οι κακοί είναι στη φυλακή.", reading: "oi kakoí eínai sti fylakí.", ipa: "i kaˈki ˈine sti filaˈki", source: "tatoeba:11221398", bases: [{ word: "Οι", base: "ο", reading: "o" }, { word: "κακοί", base: "κακός", reading: "kakós" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "στη", base: "σε", reading: "se" }, { word: "φυλακή", base: "φυλακή", reading: "fylakí" }] }
+  - id: "el-5635"
+    target: "δικαίωμα"
+    reading: "dikaíoma"
+    ipa: "ðiˈkeoma"
+    pos: "noun"
+    gender: "n"
+    tags: ["government"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχω το δικαίωμα να γνωρίζω.", reading: "écho to dikaíoma na gnorízo.", ipa: "ˈexo to ðiˈkeoma na ɣnoˈɾizo", source: "tatoeba:2846753", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "το", base: "ο", reading: "o" }, { word: "δικαίωμα", base: "δικαίωμα", reading: "dikaíoma" }, { word: "να", base: "να", reading: "na" }, { word: "γνωρίζω", base: "γνωρίζω", reading: "gnorízo" }] }
+      - { target: "Έχεις το δικαίωμα να είσαι ευτυχισμένος.", reading: "écheis to dikaíoma na eísai eftychisménos.", ipa: "ˈexis to ðiˈkeoma na ˈise eftixizˈmenos", source: "tatoeba:3763994", bases: [{ word: "Έχεις", base: "έχω", reading: "écho" }, { word: "το", base: "ο", reading: "o" }, { word: "δικαίωμα", base: "δικαίωμα", reading: "dikaíoma" }, { word: "να", base: "να", reading: "na" }, { word: "είσαι", base: "είμαι", reading: "eímai" }, { word: "ευτυχισμένος", base: "ευτυχισμένος", reading: "eftychisménos" }] }
+      - { target: "Δεν έχεις κανένα δικαίωμα να με πετάξεις έξω.", reading: "den écheis kanéna dikaíoma na me petáxeis éxo.", ipa: "ðen ˈexis kaˈnena ðiˈkeoma na me peˈtaksis ˈekso", source: "tatoeba:7347621", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "έχεις", base: "έχω", reading: "écho" }, { word: "κανένα", base: "κανένας", reading: "kanénas" }, { word: "δικαίωμα", base: "δικαίωμα", reading: "dikaíoma" }, { word: "να", base: "να", reading: "na" }, { word: "με", base: "με", reading: "me" }, { word: "πετάξεις", base: "πετάω", reading: "petáo" }, { word: "έξω", base: "έξω", reading: "éxo" }] }

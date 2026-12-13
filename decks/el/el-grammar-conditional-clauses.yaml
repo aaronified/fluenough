@@ -1,0 +1,251 @@
+# Unit 78 grammar topic conditional clauses. Sources read: en.wikipedia.org 'Modern Greek grammar' (θα combined with the imperfective past form is used to form the conditional mood; θα combined with the perfective past form is used to form the inferential mood; the conditional conjunctions are αν, εάν, άμα, σαν, 'if') and the en.wiktionary.org entries and inflection tables of the fifteen verbs (first person singular of the active imperfect and aorist), read through the kaikki.org extract of Wiktionary on 2026-12-13. Each θα cell is the particle θα with the form of the table. The page gives no further rules for the clause with αν, which the sentences deck shows with Tatoeba sentences. Every verb is one the course already teaches.
+schema: 1
+id: "el-grammar-conditional-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["imperfect", "conditional", "inferential"]
+  entries:
+    - lemma: "γράφω"
+      key: "grafo"
+      reading: "gráfo"
+      ipa: "ˈɣɾafo"
+      forms:
+        "imperfect": "έγραφα"
+        "conditional": "θα έγραφα"
+        "inferential": "θα έγραψα"
+      readings:
+        "imperfect": "égrafa"
+        "conditional": "tha égrafa"
+        "inferential": "tha égrapsa"
+      ipas:
+        "imperfect": "ˈeɣɾafa"
+        "conditional": "θa ˈeɣɾafa"
+        "inferential": "θa ˈeɣɾapsa"
+    - lemma: "διαβάζω"
+      key: "diavazo"
+      reading: "diavázo"
+      ipa: "ðjaˈvazo"
+      forms:
+        "imperfect": "διάβαζα"
+        "conditional": "θα διάβαζα"
+        "inferential": "θα διάβασα"
+      readings:
+        "imperfect": "diávaza"
+        "conditional": "tha diávaza"
+        "inferential": "tha diávasa"
+      ipas:
+        "imperfect": "ˈðjavaza"
+        "conditional": "θa ˈðjavaza"
+        "inferential": "θa ˈðjavasa"
+    - lemma: "τρώω"
+      key: "troo"
+      reading: "tróo"
+      ipa: "ˈtɾoo"
+      forms:
+        "imperfect": "έτρωγα"
+        "conditional": "θα έτρωγα"
+        "inferential": "θα έφαγα"
+      readings:
+        "imperfect": "étroga"
+        "conditional": "tha étroga"
+        "inferential": "tha éfaga"
+      ipas:
+        "imperfect": "ˈetɾoɣa"
+        "conditional": "θa ˈetɾoɣa"
+        "inferential": "θa ˈefaɣa"
+    - lemma: "πίνω"
+      key: "pino"
+      reading: "píno"
+      ipa: "ˈpino"
+      forms:
+        "imperfect": "έπινα"
+        "conditional": "θα έπινα"
+        "inferential": "θα ήπια"
+      readings:
+        "imperfect": "épina"
+        "conditional": "tha épina"
+        "inferential": "tha ípia"
+      ipas:
+        "imperfect": "ˈepina"
+        "conditional": "θa ˈepina"
+        "inferential": "θa ˈipja"
+    - lemma: "βλέπω"
+      key: "vlepo"
+      reading: "vlépo"
+      ipa: "ˈvlepo"
+      forms:
+        "imperfect": "έβλεπα"
+        "conditional": "θα έβλεπα"
+        "inferential": "θα είδα"
+      readings:
+        "imperfect": "évlepa"
+        "conditional": "tha évlepa"
+        "inferential": "tha eída"
+      ipas:
+        "imperfect": "ˈevlepa"
+        "conditional": "θa ˈevlepa"
+        "inferential": "θa ˈiða"
+    - lemma: "λέω"
+      key: "leo"
+      reading: "léo"
+      ipa: "ˈleo"
+      forms:
+        "imperfect": "έλεγα"
+        "conditional": "θα έλεγα"
+        "inferential": "θα είπα"
+      readings:
+        "imperfect": "élega"
+        "conditional": "tha élega"
+        "inferential": "tha eípa"
+      ipas:
+        "imperfect": "ˈeleɣa"
+        "conditional": "θa ˈeleɣa"
+        "inferential": "θa ˈipa"
+    - lemma: "μένω"
+      key: "meno"
+      reading: "méno"
+      ipa: "ˈmeno"
+      forms:
+        "imperfect": "έμενα"
+        "conditional": "θα έμενα"
+        "inferential": "θα έμεινα"
+      readings:
+        "imperfect": "émena"
+        "conditional": "tha émena"
+        "inferential": "tha émeina"
+      ipas:
+        "imperfect": "ˈemena"
+        "conditional": "θa ˈemena"
+        "inferential": "θa ˈemina"
+    - lemma: "δουλεύω"
+      key: "doulevo"
+      reading: "doulévo"
+      ipa: "ðuˈlevo"
+      forms:
+        "imperfect": "δούλευα"
+        "conditional": "θα δούλευα"
+        "inferential": "θα δούλεψα"
+      readings:
+        "imperfect": "doúleva"
+        "conditional": "tha doúleva"
+        "inferential": "tha doúlepsa"
+      ipas:
+        "imperfect": "ˈðuleva"
+        "conditional": "θa ˈðuleva"
+        "inferential": "θa ˈðulepsa"
+    - lemma: "ανοίγω"
+      key: "anoigo"
+      reading: "anoígo"
+      ipa: "aˈniɣo"
+      forms:
+        "imperfect": "άνοιγα"
+        "conditional": "θα άνοιγα"
+        "inferential": "θα άνοιξα"
+      readings:
+        "imperfect": "ánoiga"
+        "conditional": "tha ánoiga"
+        "inferential": "tha ánoixa"
+      ipas:
+        "imperfect": "ˈaniɣa"
+        "conditional": "θa ˈaniɣa"
+        "inferential": "θa ˈaniksa"
+    - lemma: "αγοράζω"
+      key: "agorazo"
+      reading: "agorázo"
+      ipa: "aɣoˈɾazo"
+      forms:
+        "imperfect": "αγόραζα"
+        "conditional": "θα αγόραζα"
+        "inferential": "θα αγόρασα"
+      readings:
+        "imperfect": "agóraza"
+        "conditional": "tha agóraza"
+        "inferential": "tha agórasa"
+      ipas:
+        "imperfect": "aˈɣoɾaza"
+        "conditional": "θa aˈɣoɾaza"
+        "inferential": "θa aˈɣoɾasa"
+    - lemma: "παίρνω"
+      key: "pairno"
+      reading: "paírno"
+      ipa: "ˈpeɾno"
+      forms:
+        "imperfect": "έπαιρνα"
+        "conditional": "θα έπαιρνα"
+        "inferential": "θα πήρα"
+      readings:
+        "imperfect": "épairna"
+        "conditional": "tha épairna"
+        "inferential": "tha píra"
+      ipas:
+        "imperfect": "ˈepeɾna"
+        "conditional": "θa ˈepeɾna"
+        "inferential": "θa ˈpiɾa"
+    - lemma: "φέρνω"
+      key: "ferno"
+      reading: "férno"
+      ipa: "ˈfeɾno"
+      forms:
+        "imperfect": "έφερνα"
+        "conditional": "θα έφερνα"
+        "inferential": "θα έφερα"
+      readings:
+        "imperfect": "éferna"
+        "conditional": "tha éferna"
+        "inferential": "tha éfera"
+      ipas:
+        "imperfect": "ˈefeɾna"
+        "conditional": "θa ˈefeɾna"
+        "inferential": "θa ˈefeɾa"
+    - lemma: "ακούω"
+      key: "akouo"
+      reading: "akoúo"
+      ipa: "aˈkuo"
+      forms:
+        "imperfect": "άκουγα"
+        "conditional": "θα άκουγα"
+        "inferential": "θα άκουσα"
+      readings:
+        "imperfect": "ákouga"
+        "conditional": "tha ákouga"
+        "inferential": "tha ákousa"
+      ipas:
+        "imperfect": "ˈakuɣa"
+        "conditional": "θa ˈakuɣa"
+        "inferential": "θa ˈakusa"
+    - lemma: "τρέχω"
+      key: "trecho"
+      reading: "trécho"
+      ipa: "ˈtɾexo"
+      forms:
+        "imperfect": "έτρεχα"
+        "conditional": "θα έτρεχα"
+        "inferential": "θα έτρεξα"
+      readings:
+        "imperfect": "étrecha"
+        "conditional": "tha étrecha"
+        "inferential": "tha étrexa"
+      ipas:
+        "imperfect": "ˈetɾexa"
+        "conditional": "θa ˈetɾexa"
+        "inferential": "θa ˈetɾeksa"
+    - lemma: "μιλάω"
+      key: "milao"
+      reading: "miláo"
+      ipa: "miˈlao"
+      forms:
+        "imperfect": "μιλούσα"
+        "conditional": "θα μιλούσα"
+        "inferential": "θα μίλησα"
+      readings:
+        "imperfect": "miloúsa"
+        "conditional": "tha miloúsa"
+        "inferential": "tha mílisa"
+      ipas:
+        "imperfect": "miˈlusa"
+        "conditional": "θa miˈlusa"
+        "inferential": "θa ˈmilisa"

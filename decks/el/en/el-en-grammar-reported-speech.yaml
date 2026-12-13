@@ -1,0 +1,20 @@
+schema: 1
+id: "el-en-grammar-reported-speech"
+kind: "layer"
+core: "el-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech: ότι (óti), πως (pos) and να (na)"
+license: "CC-BY-SA-4.0"
+description: "Two verbs of speaking and thinking with the two ways Greek reports what was said: ότι (óti) or πως (pos) for a fact, να (na) for a command. The sentences are Tatoeba sentences; the contrast is the one described on Wikipedia's page on Modern Greek grammar. Not yet checked by a Greek speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reported speech: ότι (óti), πως (pos) and να (na)"
+  slot_name: "way"
+  slots:
+    "oti": "a fact with ότι (óti): that"
+    "pos": "a fact with πως (pos): that"
+    "na": "a command with να (na): to"
+  entries:
+    "leo": "to say, tell"
+    "nomizo": "to think, to believe"
+  notes: "A fact that was said or thought is reported with ότι (óti) or πως (pos), both 'that': Είπε ότι πεινούσε (Eípe óti peinoúse), Είπε πως πεινούσε (Eípe pos peinoúse). Wikipedia lists them as the words for what is factual, and the two sentences mean the same. A command or a wish is reported with να (na) and a subjunctive form: Του είπα να έρθει (Tou eípa na érthei), 'I told him to come'. να (na) is used for events that have not happened yet or are wanted; ότι (óti) and πως (pos) for what is so. Greek does not need a different word order: the reported clause follows the verb. The question that is reported with αν (an), 'whether', is in the sentences deck."

@@ -1,0 +1,143 @@
+schema: 1
+id: "el-en-workplace"
+kind: "layer"
+core: "el-workplace"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The workplace"
+license: "CC-BY-SA-4.0"
+description: "Jobs and the workplace: owners, managers, contracts, meetings, responsibility, being fired and resigning. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5300":
+    native: "owner"
+    notes:
+      "n1": "ιδιοκτήτης (idioktítis) is masculine: ο ιδιοκτήτης (o idioktítis). For a woman, ιδιοκτήτρια (idioktítria)."
+    examples:
+      "Ποιος είναι ο ιδιοκτήτης αυτού του σπιτιού;":
+        native: "Who is the owner of this house?"
+        bases:
+          "Ποιος": "who"
+          "είναι": "be"
+          "ο": "the"
+          "ιδιοκτήτης": "owner"
+          "αυτού": "this, he"
+          "του": "the"
+          "σπιτιού": "house"
+      "Ποιος είναι ο ιδιοκτήτης αυτού του αυτοκινήτου;":
+        native: "Who is the owner of this car?"
+        bases:
+          "Ποιος": "who"
+          "είναι": "be"
+          "ο": "the"
+          "ιδιοκτήτης": "owner"
+          "αυτού": "this, he"
+          "του": "the"
+          "αυτοκινήτου": "car"
+  "el-5301":
+    native: "cooperation"
+    notes:
+      "n1": "συνεργασία (synergasía) is feminine: η συνεργασία (i synergasía)."
+    examples:
+      "Έχετε την πλήρη συνεργασία μου.":
+        native: "You've got my full cooperation."
+        bases:
+          "Έχετε": "have"
+          "την": "the"
+          "πλήρη": "full, complete"
+          "συνεργασία": "cooperation"
+          "μου": "my, me"
+      "Έχεις την πλήρη συνεργασία μου.":
+        native: "You've got my full cooperation."
+        bases:
+          "Έχεις": "have"
+          "την": "the"
+          "πλήρη": "full, complete"
+          "συνεργασία": "cooperation"
+          "μου": "my, me"
+  "el-5302":
+    native: "to sell"
+    notes:
+      "n1": "πωλώ (poló) is in the first person singular (the 'I' form). It is also written πουλάω (pouláo) in everyday speech."
+    examples:
+      "Πόσο πωλούνται τα μεγάλα σπίτια;":
+        native: "How much are the large houses sold for?"
+        bases:
+          "Πόσο": "how much"
+          "πωλούνται": "sell"
+          "τα": "the"
+          "μεγάλα": "big, large, great"
+          "σπίτια": "house"
+      "Εδώ πωλούνται ρούχα και παπούτσια.":
+        native: "Clothes and footwear are sold here."
+        bases:
+          "Εδώ": "here"
+          "πωλούνται": "sell"
+          "ρούχα": "garment"
+          "και": "and"
+          "παπούτσια": "shoe"
+  "el-5303":
+    native: "product"
+    notes:
+      "n1": "προϊόν (proión) is neuter: το προϊόν (to proión)."
+    examples:
+      "Το προϊόν είναι καλό.":
+        native: "The product is good."
+        bases:
+          "Το": "the"
+          "προϊόν": "product"
+          "είναι": "be"
+          "καλό": "good"
+      "Τα προϊόντα τα στείλαμε χθες.":
+        native: "The goods were sent out yesterday."
+        bases:
+          "Τα": "the"
+          "προϊόντα": "product"
+          "στείλαμε": "send"
+          "χθες": "yesterday"
+  "el-5304":
+    native: "financial, economic"
+    notes:
+      "n1": "οικονομικός (oikonomikós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter. The neuter plural οικονομικά (oikonomiká) also means 'economics' as a subject."
+    examples:
+      "Αυτός έχει οικονομικά προβλήματα.":
+        native: "He has financial problems."
+        bases:
+          "Αυτός": "this, he"
+          "έχει": "have"
+          "οικονομικά": "financial, economic"
+          "προβλήματα": "problem"
+      "Σπουδάζω οικονομικά στο πανεπιστήμιο.":
+        native: "I'm studying economics at university."
+        bases:
+          "Σπουδάζω": "study"
+          "οικονομικά": "financial, economic"
+          "στο": "in, at, to"
+          "πανεπιστήμιο": "university"
+      "Σπουδάζει οικονομικά στο πανεπιστήμιο.":
+        native: "He studies economics at university."
+        bases:
+          "Σπουδάζει": "study"
+          "οικονομικά": "financial, economic"
+          "στο": "in, at, to"
+          "πανεπιστήμιο": "university"
+  "el-5305":
+    native: "responsible, in charge"
+    notes:
+      "n1": "υπεύθυνος (ypéfthynos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είμαι υπεύθυνος εδώ.":
+        native: "I'm in charge here."
+        bases:
+          "Είμαι": "be"
+          "υπεύθυνος": "responsible, in charge"
+          "εδώ": "here"
+      "Είμαι υπεύθυνος για αυτό το λάθος.":
+        native: "I'm responsible for this mistake."
+        bases:
+          "Είμαι": "be"
+          "υπεύθυνος": "responsible, in charge"
+          "για": "for"
+          "αυτό": "this"
+          "το": "the"
+          "λάθος": "mistake"

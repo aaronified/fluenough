@@ -1,0 +1,966 @@
+schema: 1
+id: "el-en-opinions"
+kind: "layer"
+core: "el-opinions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Opinions"
+license: "CC-BY-SA-4.0"
+description: "Giving opinions: fair and unfair, right, doubt, suggest, prefer, agree to accept or refuse. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5376":
+    native: "to appreciate"
+    notes:
+      "n1": "εκτιμώ (ektimó) is in the first person singular (the 'I' form)."
+    examples:
+      "Το εκτιμώ.":
+        native: "I appreciate it."
+        bases:
+          "Το": "it"
+          "εκτιμώ": "appreciate"
+      "Το εκτιμώ αυτό.":
+        native: "I appreciate this."
+        bases:
+          "Το": "it"
+          "εκτιμώ": "appreciate"
+          "αυτό": "this"
+  "el-5377":
+    native: "interesting"
+    notes:
+      "n1": "ενδιαφέρων (endiaféron) is an adjective; the masculine form is given, and it changes for the feminine and the neuter. The feminine is ενδιαφέρουσα (endiaférousa) and the neuter ενδιαφέρον (endiaféron)."
+    examples:
+      "Ήταν ενδιαφέρον;":
+        native: "Was it interesting?"
+        bases:
+          "Ήταν": "be"
+          "ενδιαφέρον": "interesting"
+      "Είναι ενδιαφέρον.":
+        native: "It's interesting."
+        bases:
+          "Είναι": "be"
+          "ενδιαφέρον": "interesting"
+      "Φαίνεται ενδιαφέρον.":
+        native: "It seems interesting."
+        bases:
+          "Φαίνεται": "seem, look"
+          "ενδιαφέρον": "interesting"
+  "el-5378":
+    native: "to prove"
+    notes:
+      "n1": "αποδεικνύω (apodeiknýo) is in the first person singular (the 'I' form)."
+    examples:
+      "Μπορείτε να το αποδείξετε;":
+        native: "Can you prove it?"
+        bases:
+          "Μπορείτε": "can, be able"
+          "να": "to (particle)"
+          "το": "it"
+          "αποδείξετε": "prove"
+      "Δεν μπορείτε να το αποδείξετε.":
+        native: "You can't prove it."
+        bases:
+          "Δεν": "not"
+          "μπορείτε": "can, be able"
+          "να": "to (particle)"
+          "το": "it"
+          "αποδείξετε": "prove"
+      "Τι ακριβώς προσπαθείτε να αποδείξετε;":
+        native: "What exactly are you trying to prove?"
+        bases:
+          "Τι": "what"
+          "ακριβώς": "exactly, precisely"
+          "προσπαθείτε": "try, attempt"
+          "να": "to (particle)"
+          "αποδείξετε": "prove"
+  "el-5379":
+    native: "value"
+    notes:
+      "n1": "αξία (axía) is feminine: η αξία (i axía)."
+    examples:
+      "Τι αξία έχει μια ζωή για σας;":
+        native: "What is a life worth to you?"
+        bases:
+          "Τι": "what"
+          "αξία": "value"
+          "έχει": "have"
+          "μια": "one"
+          "ζωή": "life"
+          "για": "for"
+          "σας": "you"
+      "Ποια είναι η αξία αυτού του σπιτιού;":
+        native: "What is the value of that house?"
+        bases:
+          "Ποια": "who"
+          "είναι": "be"
+          "η": "the"
+          "αξία": "value"
+          "αυτού": "this, he"
+          "του": "the"
+          "σπιτιού": "house"
+  "el-5380":
+    native: "unlikely"
+    notes:
+      "n1": "απίθανος (apíthanos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι απίθανο να έρθει σήμερα.":
+        native: "He is unlikely to come today."
+        bases:
+          "Είναι": "be"
+          "απίθανο": "unlikely"
+          "να": "to (particle)"
+          "έρθει": "come"
+          "σήμερα": "today"
+      "Είναι μάλλον απίθανο να έρθει σήμερα.":
+        native: "He is unlikely to come today."
+        bases:
+          "Είναι": "be"
+          "μάλλον": "rather, probably"
+          "απίθανο": "unlikely"
+          "να": "to (particle)"
+          "έρθει": "come"
+          "σήμερα": "today"
+  "el-5381":
+    native: "certain"
+    notes:
+      "n1": "βέβαιος (vévaios) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Δεν είμαι βέβαιη.":
+        native: "I'm not certain."
+        bases:
+          "Δεν": "not"
+          "είμαι": "be"
+          "βέβαιη": "certain"
+      "Δεν είμαι βέβαιος.":
+        native: "I'm not certain."
+        bases:
+          "Δεν": "not"
+          "είμαι": "be"
+          "βέβαιος": "certain"
+  "el-5382":
+    native: "doubt"
+    notes:
+      "n1": "αμφιβολία (amfivolía) is feminine: η αμφιβολία (i amfivolía)."
+    examples:
+      "Είχα αμφιβολίες.":
+        native: "I had doubts."
+        bases:
+          "Είχα": "have"
+          "αμφιβολίες": "doubt"
+      "Δεν υπάρχει αμφιβολία.":
+        native: "There is no doubt."
+        bases:
+          "Δεν": "not"
+          "υπάρχει": "exist, be"
+          "αμφιβολία": "doubt"
+      "Είχα τις αμφιβολίες μου.":
+        native: "I had my doubts."
+        bases:
+          "Είχα": "have"
+          "τις": "the"
+          "αμφιβολίες": "doubt"
+          "μου": "my, me"
+  "el-5383":
+    native: "importance, meaning"
+    notes:
+      "n1": "σημασία (simasía) is feminine: η σημασία (i simasía)."
+    examples:
+      "Έχει μεγάλη σημασία για μένα.":
+        native: "It's very important for me."
+        bases:
+          "Έχει": "have"
+          "μεγάλη": "big, large, great"
+          "σημασία": "importance, meaning"
+          "για": "for"
+          "μένα": "me"
+      "Δεν ξέρω γιατί δεν του αρέσω, αλλά δεν έχει σημασία.":
+        native: "I don't know why he doesn't like me, but it's not important."
+        bases:
+          "Δεν": "not"
+          "ξέρω": "know"
+          "γιατί": "why"
+          "του": "the"
+          "αρέσω": "be pleasing"
+          "αλλά": "but"
+          "έχει": "have"
+          "σημασία": "importance, meaning"
+  "el-5384":
+    native: "opinion"
+    notes:
+      "n1": "γνώμη (gnómi) is feminine: η γνώμη (i gnómi)."
+    examples:
+      "Τι σε έκανε να αλλάξεις γνώμη;":
+        native: "What made you change your mind?"
+        bases:
+          "Τι": "what"
+          "σε": "you"
+          "έκανε": "do"
+          "να": "to (particle)"
+          "αλλάξεις": "change"
+          "γνώμη": "opinion"
+      "Σε παρακαλώ, πες μου τη γνώμη σου.":
+        native: "Please tell me your opinion."
+        bases:
+          "Σε": "in, at, to"
+          "παρακαλώ": "please, you're welcome, here you are"
+          "πες": "say, tell"
+          "μου": "my, me"
+          "τη": "the"
+          "γνώμη": "opinion"
+          "σου": "you"
+  "el-5385":
+    native: "topic, matter"
+    notes:
+      "n1": "θέμα (théma) is neuter: το θέμα (to théma)."
+    examples:
+      "Έλα στο θέμα.":
+        native: "Get to the point."
+        bases:
+          "Έλα": "come"
+          "στο": "in, at, to"
+          "θέμα": "topic, matter"
+      "Το θέμα έχει κλείσει.":
+        native: "That matter is closed."
+        bases:
+          "Το": "the"
+          "θέμα": "topic, matter"
+          "έχει": "have"
+          "κλείσει": "close, shut"
+      "Το θέμα είναι η ευτυχία.":
+        native: "The topic is happiness."
+        bases:
+          "Το": "the"
+          "θέμα": "topic, matter"
+          "είναι": "be"
+          "η": "the"
+          "ευτυχία": "happiness"
+  "el-5386":
+    native: "crazy"
+    notes:
+      "n1": "τρελός (trelós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είσαι τρελή;":
+        native: "Are you mad?"
+        bases:
+          "Είσαι": "be"
+          "τρελή": "crazy"
+      "Είσαι τρελός;":
+        native: "Are you crazy?"
+        bases:
+          "Είσαι": "be"
+          "τρελός": "crazy"
+      "Είμαι τρελός.":
+        native: "I'm crazy."
+        bases:
+          "Είμαι": "be"
+          "τρελός": "crazy"
+  "el-5387":
+    native: "to prefer"
+    notes:
+      "n1": "προτιμάω (protimáo) is in the first person singular (the 'I' form). It is also written προτιμώ (protimó)."
+    examples:
+      "Προτιμώ τον καφέ.":
+        native: "I prefer coffee."
+        bases:
+          "Προτιμώ": "prefer"
+          "τον": "the"
+          "καφέ": "coffee"
+      "Ποια πρόταση προτιμάς;":
+        native: "Which sentence do you prefer?"
+        bases:
+          "Ποια": "who"
+          "πρόταση": "sentence"
+          "προτιμάς": "prefer"
+      "Ο σκύλος της προτιμά να κοιμάται στον καναπέ μου.":
+        native: "Her dog prefers to sleep on my couch."
+        bases:
+          "Ο": "the"
+          "σκύλος": "dog"
+          "της": "her, of her"
+          "προτιμά": "prefer"
+          "να": "to (particle)"
+          "κοιμάται": "sleep"
+          "στον": "in, at, to"
+          "καναπέ": "sofa"
+          "μου": "my, me"
+  "el-5388":
+    native: "obviously"
+    notes:
+      "n1": "προφανώς (profanós) is an adverb."
+    examples:
+      "Προφανώς.":
+        native: "Obviously."
+        bases:
+          "Προφανώς": "obviously"
+      "Προφανώς έκανα λάθος.":
+        native: "Obviously I made a mistake."
+        bases:
+          "Προφανώς": "obviously"
+          "έκανα": "do"
+          "λάθος": "mistake"
+      "Προφανώς, λέει ψέματα.":
+        native: "Obviously, he is lying."
+        bases:
+          "Προφανώς": "obviously"
+          "λέει": "say, tell"
+          "ψέματα": "lie"
+  "el-5389":
+    native: "likely, possible"
+    notes:
+      "n1": "πιθανός (pithanós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Υπάρχουν δύο πιθανές εξηγήσεις.":
+        native: "There are two possible explanations."
+        bases:
+          "Υπάρχουν": "exist, be"
+          "δύο": "two"
+          "πιθανές": "likely, possible"
+          "εξηγήσεις": "explain"
+      "Δεν είναι πιθανό να έρθει σήμερα.":
+        native: "He is unlikely to come today."
+        bases:
+          "Δεν": "not"
+          "είναι": "be"
+          "πιθανό": "likely, possible"
+          "να": "to (particle)"
+          "έρθει": "come"
+          "σήμερα": "today"
+      "Είναι πιθανό να έρθει στο πάρτι μας.":
+        native: "It is possible that he will come to our party."
+        bases:
+          "Είναι": "be"
+          "πιθανό": "likely, possible"
+          "να": "to (particle)"
+          "έρθει": "come"
+          "στο": "in, at, to"
+          "πάρτι": "party"
+          "μας": "our, us"
+  "el-5390":
+    native: "awful"
+    notes:
+      "n1": "απαίσιος (apaísios) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι απαίσιο .":
+        native: "It's terrible."
+        bases:
+          "Είναι": "be"
+          "απαίσιο": "awful"
+      "Η ταινία ήταν απαίσια.":
+        native: "The movie was awful."
+        bases:
+          "Η": "the"
+          "ταινία": "film"
+          "ήταν": "be"
+          "απαίσια": "awful"
+      "Αυτό το κρέας μύριζε απαίσια.":
+        native: "This meat smelled awful."
+        bases:
+          "Αυτό": "this"
+          "το": "the"
+          "κρέας": "meat"
+          "μύριζε": "smell"
+          "απαίσια": "awful"
+  "el-5391":
+    native: "to bother"
+    notes:
+      "n1": "ενοχλώ (enochló) is in the first person singular (the 'I' form)."
+    examples:
+      "Τον ενοχλήσαμε.":
+        native: "We disturbed him."
+        bases:
+          "Τον": "him"
+          "ενοχλήσαμε": "bother"
+      "Γιατί σας ενοχλεί;":
+        native: "Why's it bothering you?"
+        bases:
+          "Γιατί": "why"
+          "σας": "you"
+          "ενοχλεί": "bother"
+  "el-5392":
+    native: "thought"
+    notes:
+      "n1": "σκέψη (sképsi) is feminine: η σκέψη (i sképsi)."
+    examples:
+      "Αυτή η σκέψη δεν μου αρέσει.":
+        native: "I do not like that thought."
+        bases:
+          "Αυτή": "she"
+          "η": "the"
+          "σκέψη": "thought"
+          "δεν": "not"
+          "μου": "my, me"
+          "αρέσει": "be pleasing"
+      "Βάζει πολλή σκέψη στο πώς σκέφτεται.":
+        native: "He puts a lot of thought into how he thinks."
+        bases:
+          "Βάζει": "put, place"
+          "πολλή": "much, many, a lot of"
+          "σκέψη": "thought"
+          "στο": "in, at, to"
+          "πώς": "how"
+          "σκέφτεται": "think, ponder, consider"
+  "el-5393":
+    native: "reason, word"
+    notes:
+      "n1": "λόγος (lógos) is masculine: ο λόγος (o lógos). It means a reason, as in έχω τους λόγους μου (écho tous lógous mou) 'I have my reasons', and also a spoken word."
+    examples:
+      "Έχω τους λόγους μου.":
+        native: "I've got my reasons."
+        bases:
+          "Έχω": "have"
+          "τους": "the"
+          "λόγους": "reason, word"
+          "μου": "my, me"
+      "Σου δίνω τον λόγο μου.":
+        native: "I give you my word."
+        bases:
+          "Σου": "you"
+          "δίνω": "give"
+          "τον": "the"
+          "λόγο": "reason, word"
+          "μου": "my, me"
+      "Πρέπει να υπάρχει λόγος.":
+        native: "There has to be a reason."
+        bases:
+          "Πρέπει": "must, have to, ought"
+          "να": "to (particle)"
+          "υπάρχει": "exist, be"
+          "λόγος": "reason, word"
+  "el-5394":
+    native: "solution"
+    notes:
+      "n1": "λύση (lýsi) is feminine: η λύση (i lýsi)."
+    examples:
+      "Έχω τη λύση.":
+        native: "I have the solution."
+        bases:
+          "Έχω": "have"
+          "τη": "the"
+          "λύση": "solution"
+      "Δεν υπάρχει λύση.":
+        native: "There is no solution."
+        bases:
+          "Δεν": "not"
+          "υπάρχει": "exist, be"
+          "λύση": "solution"
+      "Αυτή είναι η λύση.":
+        native: "That is the solution."
+        bases:
+          "Αυτή": "she"
+          "είναι": "be"
+          "η": "the"
+          "λύση": "solution"
+  "el-5395":
+    native: "stupid"
+    notes:
+      "n1": "ηλίθιος (ilíthios) is an adjective; the masculine form is given, and it changes for the feminine and the neuter. It is rude when said to a person."
+    examples:
+      "Είσαι ηλίθιος;":
+        native: "Are you stupid?"
+        bases:
+          "Είσαι": "be"
+          "ηλίθιος": "stupid"
+      "Αυτή είναι μια αρκετά ηλίθια ερώτηση.":
+        native: "This is a pretty stupid question."
+        bases:
+          "Αυτή": "she"
+          "είναι": "be"
+          "μια": "one"
+          "αρκετά": "enough"
+          "ηλίθια": "stupid"
+          "ερώτηση": "question"
+      "Δεν υπάρχουν ηλίθιες ερωτήσεις, μόνο ηλίθιες απαντήσεις.":
+        native: "There are no stupid questions, only stupid answers."
+        bases:
+          "Δεν": "not"
+          "υπάρχουν": "exist, be"
+          "ηλίθιες": "stupid"
+          "ερωτήσεις": "question"
+          "μόνο": "only"
+          "απαντήσεις": "answer"
+  "el-5396":
+    native: "reasonable, logical"
+    notes:
+      "n1": "λογικός (loyikós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Οι τιμές είναι λογικές.":
+        native: "Prices are reasonable."
+        bases:
+          "Οι": "the"
+          "τιμές": "price"
+          "είναι": "be"
+          "λογικές": "reasonable, logical"
+      "Οι συμβουλές του είναι πάντα πολύ λογικές.":
+        native: "His advice is always very sensible."
+        bases:
+          "Οι": "the"
+          "συμβουλές": "advice"
+          "του": "the"
+          "είναι": "be"
+          "πάντα": "always"
+          "πολύ": "very, much"
+          "λογικές": "reasonable, logical"
+      "Τα μαθηματικά είναι η μουσική της λογικής.":
+        native: "Mathematics is the music of reason."
+        bases:
+          "Τα": "the"
+          "μαθηματικά": "mathematics"
+          "είναι": "be"
+          "η": "the"
+          "μουσική": "music"
+          "της": "her, of her"
+          "λογικής": "reasonable, logical"
+  "el-5397":
+    native: "unfair"
+    notes:
+      "n1": "άδικος (ádikos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι άδικο.":
+        native: "It is unfair."
+        bases:
+          "Είναι": "be"
+          "άδικο": "unfair"
+      "Δεν έχω άδικο.":
+        native: "I'm not wrong."
+        bases:
+          "Δεν": "not"
+          "έχω": "have"
+          "άδικο": "unfair"
+      "Ήταν πολύ άδικη.":
+        native: "She was very unfair."
+        bases:
+          "Ήταν": "be"
+          "πολύ": "very, much"
+          "άδικη": "unfair"
+  "el-5398":
+    native: "to consider"
+    notes:
+      "n1": "θεωρώ (theoró) is in the first person singular (the 'I' form)."
+    examples:
+      "Τον θεωρώ φίλο μου.":
+        native: "I consider him a friend."
+        bases:
+          "Τον": "him"
+          "θεωρώ": "consider"
+          "φίλο": "friend"
+          "μου": "my, me"
+      "Θεωρώ το βιβλίο πολύ ενδιαφέρον.":
+        native: "I find the book very interesting."
+        bases:
+          "Θεωρώ": "consider"
+          "το": "the"
+          "βιβλίο": "book"
+          "πολύ": "very, much"
+          "ενδιαφέρον": "interesting"
+  "el-5399":
+    native: "to accept"
+    notes:
+      "n1": "αποδέχομαι (apodéchomai) is the first person singular (the 'I' form); this type of verb ends in -ομαι (-omai)."
+    examples:
+      "Αποδέχομαι τους όρους σου.":
+        native: "I accept your conditions."
+        bases:
+          "Αποδέχομαι": "accept"
+          "τους": "the"
+          "όρους": "term, condition"
+          "σου": "you"
+      "Αποδέχομαι τους όρους σας.":
+        native: "I accept your conditions."
+        bases:
+          "Αποδέχομαι": "accept"
+          "τους": "the"
+          "όρους": "term, condition"
+          "σας": "you"
+  "el-5400":
+    native: "to want, to wish"
+    notes:
+      "n1": "επιθυμώ (epithymó) is in the first person singular (the 'I' form)."
+    examples:
+      "Ο κόσμος επιθυμεί ειρήνη.":
+        native: "The people want peace."
+        bases:
+          "Ο": "the"
+          "κόσμος": "world, people"
+          "επιθυμεί": "want, wish"
+          "ειρήνη": "peace"
+      "Η μητέρα μου επιθυμεί την ευτυχία μου.":
+        native: "My mother wants me to be happy."
+        bases:
+          "Η": "the"
+          "μητέρα": "mother"
+          "μου": "my, me"
+          "επιθυμεί": "want, wish"
+          "την": "the"
+          "ευτυχία": "happiness"
+  "el-5401":
+    native: "fair"
+    notes:
+      "n1": "δίκαιος (díkaios) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι δίκαιο αυτό;":
+        native: "Is that fair?"
+        bases:
+          "Είναι": "be"
+          "δίκαιο": "fair"
+          "αυτό": "this"
+      "Αυτό δεν είναι δίκαιο.":
+        native: "This is not fair."
+        bases:
+          "Αυτό": "this"
+          "δεν": "not"
+          "είναι": "be"
+          "δίκαιο": "fair"
+      "Η ζωή δεν είναι δίκαιη.":
+        native: "Life isn't fair."
+        bases:
+          "Η": "the"
+          "ζωή": "life"
+          "δεν": "not"
+          "είναι": "be"
+          "δίκαιη": "fair"
+  "el-5402":
+    native: "false, fake"
+    notes:
+      "n1": "ψεύτικος (pséftikos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Έβγαλε το ψεύτικο δόντι της.":
+        native: "She took out her false teeth."
+        bases:
+          "Έβγαλε": "take off, remove"
+          "το": "the"
+          "ψεύτικο": "false, fake"
+          "δόντι": "tooth"
+          "της": "her, of her"
+      "Δεν χρειάζομαι τους ψεύτικους φίλους.":
+        native: "I don't need false friends."
+        bases:
+          "Δεν": "not"
+          "χρειάζομαι": "need"
+          "τους": "the"
+          "ψεύτικους": "false, fake"
+          "φίλους": "friend"
+  "el-5403":
+    native: "to suggest"
+    notes:
+      "n1": "προτείνω (proteíno) is in the first person singular (the 'I' form)."
+    examples:
+      "Εσύ το πρότεινες.":
+        native: "You suggested it yourself."
+        bases:
+          "Εσύ": "you"
+          "το": "it"
+          "πρότεινες": "suggest"
+      "Προτείνω να πάμε σπίτι.":
+        native: "I suggest we go home."
+        bases:
+          "Προτείνω": "suggest"
+          "να": "to (particle)"
+          "πάμε": "go"
+          "σπίτι": "house"
+      "Προτείνω να πας σπίτι τώρα.":
+        native: "I'd suggest that you go home now."
+        bases:
+          "Προτείνω": "suggest"
+          "να": "to (particle)"
+          "πας": "go"
+          "σπίτι": "house"
+          "τώρα": "now"
+  "el-5404":
+    native: "boring"
+    notes:
+      "n1": "βαρετός (varetós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Μου είναι βαρετός.":
+        native: "He bores me."
+        bases:
+          "Μου": "my, me"
+          "είναι": "be"
+          "βαρετός": "boring"
+      "Το παιχνίδι είναι βαρετό.":
+        native: "The game is boring."
+        bases:
+          "Το": "the"
+          "παιχνίδι": "toy"
+          "είναι": "be"
+          "βαρετό": "boring"
+      "Αυτό το βίντεο είναι βαρετό.":
+        native: "This video is boring."
+        bases:
+          "Αυτό": "this"
+          "το": "the"
+          "βίντεο": "video"
+          "είναι": "be"
+          "βαρετό": "boring"
+  "el-5405":
+    native: "true, real"
+    notes:
+      "n1": "αληθινός (alithinós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είμαι αληθινός;":
+        native: "Am I real?"
+        bases:
+          "Είμαι": "be"
+          "αληθινός": "true, real"
+      "Ίσως να είναι αληθινό.":
+        native: "Perhaps it is true."
+        bases:
+          "Ίσως": "perhaps"
+          "να": "to (particle)"
+          "είναι": "be"
+          "αληθινό": "true, real"
+      "Είχα μια αληθινή φίλη.":
+        native: "I had a true friend."
+        bases:
+          "Είχα": "have"
+          "μια": "one"
+          "αληθινή": "true, real"
+          "φίλη": "female friend"
+  "el-5406":
+    native: "being right"
+    notes:
+      "n1": "δίκιο (díkio) is neuter: το δίκιο (to díkio). It is used in έχω δίκιο (écho díkio) 'I am right'; the opposite is έχω άδικο (écho ádiko) 'I am wrong'."
+    examples:
+      "Έχω δίκιο.":
+        native: "I'm right."
+        bases:
+          "Έχω": "have"
+          "δίκιο": "being right"
+      "Έχει δίκιο;":
+        native: "Is he right?"
+        bases:
+          "Έχει": "have"
+          "δίκιο": "being right"
+      "Έχεις δίκιο.":
+        native: "You're right."
+        bases:
+          "Έχεις": "have"
+          "δίκιο": "being right"
+  "el-5407":
+    native: "to refuse"
+    notes:
+      "n1": "αρνούμαι (arnoúmai) is the first person singular (the 'I' form); this type of verb ends in -μαι (-mai)."
+    examples:
+      "Αρνούμαι.":
+        native: "I refuse."
+        bases:
+          "Αρνούμαι": "refuse"
+      "Αρνήθηκαν.":
+        native: "They refused."
+        bases:
+          "Αρνήθηκαν": "refuse"
+      "Να αρνηθούμε;":
+        native: "Should we refuse?"
+        bases:
+          "Να": "to (particle)"
+          "αρνηθούμε": "refuse"
+  "el-5408":
+    native: "to support"
+    notes:
+      "n1": "υποστηρίζω (ypostirízo) is in the first person singular (the 'I' form)."
+    examples:
+      "Υποστηρίζαμε η μία την άλλη.":
+        native: "We supported each other."
+        bases:
+          "Υποστηρίζαμε": "support"
+          "η": "the"
+          "μία": "one"
+          "την": "the"
+          "άλλη": "other"
+      "Υποστηρίζαμε ο ένας τον άλλο.":
+        native: "We supported each other."
+        bases:
+          "Υποστηρίζαμε": "support"
+          "ο": "the"
+          "ένας": "one"
+          "τον": "the"
+          "άλλο": "other"
+  "el-5409":
+    native: "to accept"
+    notes:
+      "n1": "δέχομαι (déchomai) is the first person singular (the 'I' form); this type of verb ends in -ομαι (-omai)."
+    examples:
+      "Αρνούμαι να το δεχτώ.":
+        native: "I refuse to accept it."
+        bases:
+          "Αρνούμαι": "refuse"
+          "να": "to (particle)"
+          "το": "it"
+          "δεχτώ": "accept"
+      "Δέχομαι τη συγγνώμη σου.":
+        native: "I accept your apology."
+        bases:
+          "Δέχομαι": "accept"
+          "τη": "the"
+          "συγγνώμη": "sorry"
+          "σου": "you"
+      "Αρνούμαι να το δεχτώ αυτό.":
+        native: "I refuse to accept that."
+        bases:
+          "Αρνούμαι": "refuse"
+          "να": "to (particle)"
+          "το": "it"
+          "δεχτώ": "accept"
+          "αυτό": "this"
+  "el-5410":
+    native: "sincere, honest"
+    notes:
+      "n1": "ειλικρινής (eilikrinís) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είμαι ειλικρινής.":
+        native: "I'm sincere."
+        bases:
+          "Είμαι": "be"
+          "ειλικρινής": "sincere, honest"
+      "Είμαστε ειλικρινείς.":
+        native: "We're sincere."
+        bases:
+          "Είμαστε": "be"
+          "ειλικρινείς": "sincere, honest"
+      "Είναι δύσκολο να είσαι πάντα ειλικρινής.":
+        native: "It's difficult to always be honest."
+        bases:
+          "Είναι": "be"
+          "δύσκολο": "difficult, hard, tough"
+          "να": "to (particle)"
+          "είσαι": "be"
+          "πάντα": "always"
+          "ειλικρινής": "sincere, honest"
+  "el-5411":
+    native: "to admire"
+    notes:
+      "n1": "θαυμάζω (thavmázo) is in the first person singular (the 'I' form)."
+    examples:
+      "Σε θαυμάζω.":
+        native: "I admire you."
+        bases:
+          "Σε": "you"
+          "θαυμάζω": "admire"
+      "Σας θαυμάζω.":
+        native: "I admire you."
+        bases:
+          "Σας": "you"
+          "θαυμάζω": "admire"
+  "el-5412":
+    native: "better, best"
+    notes:
+      "n1": "καλύτερος (kalýteros) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Τόσο το καλύτερο!":
+        native: "That's even better."
+        bases:
+          "Τόσο": "so much"
+          "το": "the"
+          "καλύτερο": "better, best"
+      "Είμαι η καλύτερη.":
+        native: "I am the best."
+        bases:
+          "Είμαι": "be"
+          "η": "the"
+          "καλύτερη": "better, best"
+      "Είναι το καλύτερο.":
+        native: "It's the best."
+        bases:
+          "Είναι": "be"
+          "το": "the"
+          "καλύτερο": "better, best"
+  "el-5413":
+    native: "important"
+    notes:
+      "n1": "σημαντικός (simantikós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι σημαντικό;":
+        native: "Is it important?"
+        bases:
+          "Είναι": "be"
+          "σημαντικό": "important"
+      "Είσαι σημαντική.":
+        native: "You are important."
+        bases:
+          "Είσαι": "be"
+          "σημαντική": "important"
+      "Δεν ήταν σημαντικό.":
+        native: "It wasn't important."
+        bases:
+          "Δεν": "not"
+          "ήταν": "be"
+          "σημαντικό": "important"
+  "el-5414":
+    native: "rather, probably"
+    notes:
+      "n1": "μάλλον (mállon) is an adverb. It also means 'rather' before an adjective: μάλλον απίθανο (mállon apíthano) 'rather unlikely'."
+    examples:
+      "Μάλλον δεν είναι ενδιαφέρον.":
+        native: "Maybe it's not interesting."
+        bases:
+          "Μάλλον": "rather, probably"
+          "δεν": "not"
+          "είναι": "be"
+          "ενδιαφέρον": "interesting"
+      "Είναι μάλλον απίθανο να έρθει σήμερα.":
+        native: "He is unlikely to come today."
+        bases:
+          "Είναι": "be"
+          "μάλλον": "rather, probably"
+          "απίθανο": "unlikely"
+          "να": "to (particle)"
+          "έρθει": "come"
+          "σήμερα": "today"
+  "el-5415":
+    native: "to doubt"
+    notes:
+      "n1": "αμφιβάλλω (amfivállo) is in the first person singular (the 'I' form)."
+    examples:
+      "Γιατί αμφιβάλλεις;":
+        native: "Why do you doubt it?"
+        bases:
+          "Γιατί": "why"
+          "αμφιβάλλεις": "doubt"
+      "Γιατί αμφιβάλλετε;":
+        native: "Why do you doubt it?"
+        bases:
+          "Γιατί": "why"
+          "αμφιβάλλετε": "doubt"
+  "el-5416":
+    native: "to decide"
+    notes:
+      "n1": "αποφασίζω (apofasízo) is in the first person singular (the 'I' form)."
+    examples:
+      "Θα αποφασίσω.":
+        native: "I'll decide."
+        bases:
+          "Θα": "will (particle)"
+          "αποφασίσω": "decide"
+      "Θα αποφασίσουμε.":
+        native: "We'll decide."
+        bases:
+          "Θα": "will (particle)"
+          "αποφασίσουμε": "decide"
+      "Αποφάσισα να γραφτώ.":
+        native: "I decided to enroll."
+        bases:
+          "Αποφάσισα": "decide"
+          "να": "to (particle)"
+          "γραφτώ": "write"
+  "el-5417":
+    native: "idea"
+    notes:
+      "n1": "ιδέα (idéa) is feminine: η ιδέα (i idéa)."
+    examples:
+      "Καλή ιδέα.":
+        native: "Nice idea."
+        bases:
+          "Καλή": "good"
+          "ιδέα": "idea"
+      "Έχω μια ιδέα.":
+        native: "I have an idea."
+        bases:
+          "Έχω": "have"
+          "μια": "one"
+          "ιδέα": "idea"
+      "Ά, δεν έχω ιδέα!":
+        native: "Oh, I have no idea!"
+        bases:
+          "Ά": "oh"
+          "δεν": "not"
+          "έχω": "have"
+          "ιδέα": "idea"

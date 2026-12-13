@@ -1,0 +1,82 @@
+schema: 1
+id: "el-law"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "law"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5986"
+    target: "απαγορεύω"
+    reading: "apagorévo"
+    ipa: "apaɣoˈɾevo"
+    pos: "verb"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Όλα αυτά απαγορεύονται.", reading: "óla aftá apagorévontai.", ipa: "ˈola afˈta apaɣoˈɾevonde", source: "tatoeba:11247710", bases: [{ word: "Όλα", base: "όλα", reading: "óla" }, { word: "αυτά", base: "αυτά", reading: "aftá" }, { word: "απαγορεύονται", base: "απαγορεύω", reading: "apagorévo" }] }
+      - { target: "Του απαγόρευσαν να μιλήσει.", reading: "tou apagórefsan na milísei.", ipa: "tu apaˈɣoɾefsan na miˈlisi", source: "tatoeba:11357563", bases: [{ word: "Του", base: "ο", reading: "o" }, { word: "απαγόρευσαν", base: "απαγορεύω", reading: "apagorévo" }, { word: "να", base: "να", reading: "na" }, { word: "μιλήσει", base: "μιλάω", reading: "miláo" }] }
+      - { target: "Απαγορεύεται να καπνίζετε εδώ μέσα.", reading: "apagorévetai na kapnízete edó mésa.", ipa: "apaɣoˈɾevete na kapˈnizete eˈðo ˈmesa", source: "tatoeba:1044828", bases: [{ word: "Απαγορεύεται", base: "απαγορεύω", reading: "apagorévo" }, { word: "να", base: "να", reading: "na" }, { word: "καπνίζετε", base: "καπνίζω", reading: "kapnízo" }, { word: "εδώ", base: "εδώ", reading: "edó" }, { word: "μέσα", base: "μέσα", reading: "mésa" }] }
+  - id: "el-5987"
+    target: "επιτρέπω"
+    reading: "epitrépo"
+    ipa: "epiˈtɾepo"
+    pos: "verb"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αρνούμαι να το επιτρέψω.", reading: "arnoúmai na to epitrépso.", ipa: "aɾˈnume na to epiˈtɾepso", source: "tatoeba:5476187", bases: [{ word: "Αρνούμαι", base: "αρνούμαι", reading: "arnoúmai" }, { word: "να", base: "να", reading: "na" }, { word: "το", base: "ο", reading: "o" }, { word: "επιτρέψω", base: "επιτρέπω", reading: "epitrépo" }] }
+      - { target: "Δεν μας επέτρεψαν να μπούμε.", reading: "den mas epétrepsan na boúme.", ipa: "ðen mas eˈpetɾepsan na ˈbume", source: "tatoeba:12682289", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "μας", base: "μας", reading: "mas" }, { word: "επέτρεψαν", base: "επιτρέπω", reading: "epitrépo" }, { word: "να", base: "να", reading: "na" }, { word: "μπούμε", base: "μπαίνω", reading: "baíno" }] }
+      - { target: "Δεν μπορώ να το επιτρέψω αυτό.", reading: "den boró na to epitrépso aftó.", ipa: "ðen boˈɾo na to epiˈtɾepso afˈto", source: "tatoeba:5544608", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "μπορώ", base: "μπορώ", reading: "boró" }, { word: "να", base: "να", reading: "na" }, { word: "το", base: "ο", reading: "o" }, { word: "επιτρέψω", base: "επιτρέπω", reading: "epitrépo" }, { word: "αυτό", base: "αυτό", reading: "aftó" }] }
+  - id: "el-5988"
+    target: "δικαστής"
+    reading: "dikastís"
+    ipa: "ðikaˈstis"
+    pos: "noun"
+    gender: "m"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η δικαστής είναι άδικη.", reading: "i dikastís eínai ádiki.", ipa: "i ðikaˈstis ˈine ˈaðiki", source: "tatoeba:11464440", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "δικαστής", base: "δικαστής", reading: "dikastís" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "άδικη", base: "άδικος", reading: "ádikos" }] }
+      - { target: "Ο δικαστής είναι άδικος.", reading: "o dikastís eínai ádikos.", ipa: "o ðikaˈstis ˈine ˈaðikos", source: "tatoeba:11464438", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "δικαστής", base: "δικαστής", reading: "dikastís" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "άδικος", base: "άδικος", reading: "ádikos" }] }
+  - id: "el-5989"
+    target: "έγκλημα"
+    reading: "énglima"
+    ipa: "ˈeŋɡlima"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν είναι έγκλημα.", reading: "den eínai énglima.", ipa: "ðen ˈine ˈeŋɡlima", source: "tatoeba:5410011", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "έγκλημα", base: "έγκλημα", reading: "énglima" }] }
+      - { target: "Κανένας δεν έχει καταδικαστεί για το έγκλημα ακόμα.", reading: "kanénas den échei katadikasteí yia to énglima akóma.", ipa: "kaˈnenas ðen ˈexi kataðikaˈsti ʝa to ˈeŋɡlima aˈkoma", source: "tatoeba:7584749", bases: [{ word: "Κανένας", base: "κανένας", reading: "kanénas" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "καταδικαστεί", base: "καταδικάζω", reading: "katadikázo" }, { word: "για", base: "για", reading: "yia" }, { word: "το", base: "ο", reading: "o" }, { word: "έγκλημα", base: "έγκλημα", reading: "énglima" }, { word: "ακόμα", base: "ακόμα", reading: "akóma" }] }
+  - id: "el-5990"
+    target: "καταδικάζω"
+    reading: "katadikázo"
+    ipa: "kataðiˈkazo"
+    pos: "verb"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Καταδικάστηκα.", reading: "katadikástika.", ipa: "kataðiˈkastika", source: "tatoeba:5414406", bases: [{ word: "Καταδικάστηκα", base: "καταδικάζω", reading: "katadikázo" }] }
+      - { target: "Ο άνδρας καταδικάστηκε σε θάνατο.", reading: "o ándras katadikástike se thánato.", ipa: "o ˈanðɾas kataðiˈkastike se ˈθanato", source: "tatoeba:14100578", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "άνδρας", base: "άντρας", reading: "ántras" }, { word: "καταδικάστηκε", base: "καταδικάζω", reading: "katadikázo" }, { word: "σε", base: "σε", reading: "se" }, { word: "θάνατο", base: "θάνατος", reading: "thánatos" }] }
+      - { target: "Κανένας δεν έχει καταδικαστεί για το έγκλημα ακόμα.", reading: "kanénas den échei katadikasteí yia to énglima akóma.", ipa: "kaˈnenas ðen ˈexi kataðikaˈsti ʝa to ˈeŋɡlima aˈkoma", source: "tatoeba:7584749", bases: [{ word: "Κανένας", base: "κανένας", reading: "kanénas" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "καταδικαστεί", base: "καταδικάζω", reading: "katadikázo" }, { word: "για", base: "για", reading: "yia" }, { word: "το", base: "ο", reading: "o" }, { word: "έγκλημα", base: "έγκλημα", reading: "énglima" }, { word: "ακόμα", base: "ακόμα", reading: "akóma" }] }
+  - id: "el-5991"
+    target: "δικαιοσύνη"
+    reading: "dikaiosýni"
+    ipa: "ðikeoˈsini"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Θέλω δικαιοσύνη.", reading: "thélo dikaiosýni.", ipa: "ˈθelo ðikeoˈsini", source: "tatoeba:2428040", bases: [{ word: "Θέλω", base: "θέλω", reading: "thélo" }, { word: "δικαιοσύνη", base: "δικαιοσύνη", reading: "dikaiosýni" }] }
+      - { target: "Στόχος μας είναι η δικαιοσύνη.", reading: "stóchos mas eínai i dikaiosýni.", ipa: "ˈstoxos mas ˈine i ðikeoˈsini", source: "tatoeba:14000817", bases: [{ word: "Στόχος", base: "στόχος", reading: "stóchos" }, { word: "μας", base: "μας", reading: "mas" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "δικαιοσύνη", base: "δικαιοσύνη", reading: "dikaiosýni" }] }

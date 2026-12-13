@@ -1,0 +1,136 @@
+schema: 1
+id: "el-en-travel"
+kind: "layer"
+core: "el-travel"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Travel"
+license: "CC-BY-SA-4.0"
+description: "Places to stay and see on a trip: a view, a pool, an adventure and the homeland. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5600":
+    native: "view"
+    notes:
+      "n1": "θέα (théa) is feminine: η θέα (i théa)."
+    examples:
+      "Τι ωραία θέα!":
+        native: "What a beautiful view!"
+        bases:
+          "Τι": "what"
+          "ωραία": "nice, lovely, beautiful"
+          "θέα": "view"
+      "Μου αρέσει η θέα.":
+        native: "I like the view."
+        bases:
+          "Μου": "my, me (clitic, after the noun)"
+          "αρέσει": "be pleasing"
+          "η": "the"
+          "θέα": "view"
+  "el-5601":
+    native: "homeland"
+    notes:
+      "n1": "πατρίδα (patrída) is feminine: η πατρίδα (i patrída)."
+    examples:
+      "Αγαπώ την πατρίδα μου.":
+        native: "I love my country."
+        bases:
+          "Αγαπώ": "love"
+          "την": "the"
+          "πατρίδα": "homeland"
+          "μου": "my, me (clitic, after the noun)"
+      "Πατρίδα μου είναι όλη η γη.":
+        native: "My homeland is the whole earth."
+        bases:
+          "Πατρίδα": "homeland"
+          "μου": "my, me (clitic, after the noun)"
+          "είναι": "be"
+          "όλη": "whole, entire"
+          "η": "the"
+          "γη": "earth, land"
+      "Όλος ο κόσμος είναι πατρίδα μου.":
+        native: "The whole world is my fatherland."
+        bases:
+          "Όλος": "whole, entire"
+          "ο": "the"
+          "κόσμος": "world; people"
+          "είναι": "be"
+          "πατρίδα": "homeland"
+          "μου": "my, me (clitic, after the noun)"
+  "el-5602":
+    native: "place, part"
+    notes:
+      "n1": "μέρος (méros) is neuter: το μέρος (to méros)."
+    examples:
+      "Τι όμορφο μέρος!":
+        native: "What a beautiful place!"
+        bases:
+          "Τι": "what"
+          "όμορφο": "beautiful, pretty, handsome"
+          "μέρος": "place, part"
+      "Ξέρω αυτό το μέρος.":
+        native: "I know that place."
+        bases:
+          "Ξέρω": "know"
+          "αυτό": "this"
+          "το": "the"
+          "μέρος": "place, part"
+      "Από ποιο μέρος είστε;":
+        native: "Where are you from?"
+        bases:
+          "Από": "from, of"
+          "ποιο": "which"
+          "μέρος": "place, part"
+          "είστε": "be"
+  "el-5603":
+    native: "swimming pool"
+    notes:
+      "n1": "πισίνα (pisína) is feminine: η πισίνα (i pisína)."
+    examples:
+      "Στην πισίνα!":
+        native: "To the swimming pool!"
+        bases:
+          "Στην": "in, at, to"
+          "πισίνα": "swimming pool"
+      "Δεν έχουμε πισίνα.":
+        native: "We don't have a pool."
+        bases:
+          "Δεν": "not"
+          "έχουμε": "have"
+          "πισίνα": "swimming pool"
+      "Ο σκύλος μου κολυμπά στην πισίνα.":
+        native: "My dog is swimming in the pool."
+        bases:
+          "Ο": "the"
+          "σκύλος": "dog"
+          "μου": "my, me (clitic, after the noun)"
+          "κολυμπά": "swim"
+          "στην": "in, at, to"
+          "πισίνα": "swimming pool"
+  "el-5604":
+    native: "adventure"
+    notes:
+      "n1": "περιπέτεια (peripéteia) is feminine: η περιπέτεια (i peripéteia)."
+    examples:
+      "Του αρέσει η περιπέτεια.":
+        native: "He likes adventure."
+        bases:
+          "Του": "the"
+          "αρέσει": "be pleasing"
+          "η": "the"
+          "περιπέτεια": "adventure"
+      "Η περιπέτεια ξεκινά τώρα!":
+        native: "The adventure starts now!"
+        bases:
+          "Η": "the"
+          "περιπέτεια": "adventure"
+          "ξεκινά": "start; to set off"
+          "τώρα": "now"
+      "Κάθε ταξίδι είναι μια περιπέτεια.":
+        native: "Every trip is an adventure."
+        bases:
+          "Κάθε": "every, each"
+          "ταξίδι": "trip"
+          "είναι": "be"
+          "μια": "one"
+          "περιπέτεια": "adventure"

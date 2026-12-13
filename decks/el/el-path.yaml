@@ -322,7 +322,9 @@ units:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Greek (Modern) on the theme chores" } }
-  - planned: { id: "el-grammar-future", grammar: ["future"] }
+  - decks: ["el-grammar-future", "el-grammar-future-sentences"]
+    grammar: ["future"]
+    words: 0
     listening_passages:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Greek (Modern) showing future" } }
     reading_passages:
@@ -345,7 +347,9 @@ units:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Greek (Modern) on the theme phone" } }
-  - planned: { id: "el-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["el-grammar-imperatives", "el-grammar-imperatives-sentences"]
+    grammar: ["imperatives"]
+    words: 0
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Greek (Modern) showing imperative" } }
     reading_passages:
@@ -368,153 +372,189 @@ units:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Greek (Modern) on the theme describing a room" } }
-  - planned: { id: "el-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["el-grammar-comparison", "el-grammar-comparison-sentences"]
+    grammar: ["comparison"]
+    words: 0
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Greek (Modern) showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Greek (Modern) showing comparison" } }
-  - planned: { id: "el-workplace", theme: "workplace", words: 51 }
+  - decks: ["el-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Greek (Modern) on the theme workplace" } }
-  - planned: { id: "el-geography", theme: "geography", words: 51 }
+  - decks: ["el-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Greek (Modern) on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "el-health", theme: "health", words: 62 }
+  - decks: ["el-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Greek (Modern) on the theme health" } }
-  - planned: { id: "el-feelings", theme: "feelings", words: 62 }
+  - decks: ["el-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Greek (Modern) on the theme feelings" } }
-  - planned: { id: "el-news", theme: "news", words: 62 }
+  - decks: ["el-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Greek (Modern) on the theme news" } }
-  - planned: { id: "el-opinions", theme: "opinions", words: 57 }
+  - decks: ["el-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Greek (Modern) on the theme opinions" } }
-  - planned: { id: "el-grammar-subjunctive", grammar: ["subjunctive-particle"] }
+  - decks: ["el-grammar-subjunctive", "el-grammar-subjunctive-sentences"]
+    grammar: ["subjunctive"]
+    words: 0
     listening_passages:
       - { id: "grammar-subjunctive-heard", text: { "en": "A short spoken passage in Greek (Modern) showing subjunctive particle" } }
     reading_passages:
       - { id: "grammar-subjunctive-text", text: { "en": "A short written text in Greek (Modern) showing subjunctive particle" } }
-  - planned: { id: "el-travel", theme: "travel", words: 62 }
+  - decks: ["el-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Greek (Modern) on the theme travel" } }
-  - planned: { id: "el-services", theme: "services", words: 51 }
+  - decks: ["el-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Greek (Modern) on the theme services" } }
-  - planned: { id: "el-government", theme: "government", words: 46 }
+  - decks: ["el-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Greek (Modern) on the theme government" } }
-  - planned: { id: "el-technology", theme: "technology", words: 56 }
+  - decks: ["el-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Greek (Modern) on the theme technology" } }
-  - planned: { id: "el-grammar-passive", grammar: ["passive-voice"] }
+  - decks: ["el-grammar-passive", "el-grammar-passive-sentences"]
+    grammar: ["passive"]
+    words: 0
     listening_passages:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Greek (Modern) showing passive voice" } }
     reading_passages:
       - { id: "grammar-passive-text", text: { "en": "A short written text in Greek (Modern) showing passive voice" } }
-  - planned: { id: "el-careers", theme: "careers", words: 56 }
+  - decks: ["el-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Greek (Modern) on the theme careers" } }
-  - planned: { id: "el-environment", theme: "environment", words: 56 }
+  - decks: ["el-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Greek (Modern) on the theme environment" } }
-  - planned: { id: "el-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["el-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Greek (Modern) on the theme agriculture" } }
-  - planned: { id: "el-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["el-grammar-relative-clauses", "el-grammar-relative-clauses-sentences"]
+    grammar: ["relative-clauses"]
+    words: 0
     listening_passages:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Greek (Modern) showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Greek (Modern) showing relative clauses" } }
-  - planned: { id: "el-cinema", theme: "cinema", words: 62 }
+  - decks: ["el-cinema", "*"]
+    words: 62
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Greek (Modern) on the theme cinema" } }
-  - planned: { id: "el-arts", theme: "arts", words: 51 }
+  - decks: ["el-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Greek (Modern) on the theme arts" } }
-  - planned: { id: "el-history", theme: "history", words: 51 }
+  - decks: ["el-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Greek (Modern) on the theme history" } }
-  - planned: { id: "el-weddings", theme: "weddings", words: 51 }
+  - decks: ["el-weddings", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Greek (Modern) on the theme weddings" } }
-  - planned: { id: "el-grammar-conditional-clauses", grammar: ["conditional-clauses"] }
+  - decks: ["el-grammar-conditional-clauses", "el-grammar-conditional-clauses-sentences"]
+    grammar: ["conditional-clauses"]
+    words: 0
     listening_passages:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Greek (Modern) showing conditional clauses" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Greek (Modern) showing conditional clauses" } }
-  - planned: { id: "el-sports", theme: "sports", words: 46 }
+  - decks: ["el-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Greek (Modern) on the theme sports" } }
-  - planned: { id: "el-relationships", theme: "relationships", words: 51 }
+  - decks: ["el-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Greek (Modern) on the theme relationships" } }
-  - planned: { id: "el-housing", theme: "housing", words: 46 }
+  - decks: ["el-housing", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Greek (Modern) on the theme housing" } }
-  - planned: { id: "el-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["el-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Greek (Modern) on the theme emergencies" } }
-  - planned: { id: "el-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["el-grammar-reported-speech", "el-grammar-reported-speech-sentences"]
+    grammar: ["reported-speech"]
+    words: 0
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Greek (Modern) showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Greek (Modern) showing reported speech" } }
-  - planned: { id: "el-law", theme: "law", words: 41 }
+  - decks: ["el-law", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Greek (Modern) on the theme law" } }
-  - planned: { id: "el-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["el-verbs-4", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Greek (Modern) on the theme story actions" } }
-  - planned: { id: "el-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["el-abstract-words", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme ideas and values" } }
     reading_passages:

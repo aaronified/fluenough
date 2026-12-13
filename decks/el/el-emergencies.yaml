@@ -1,0 +1,47 @@
+schema: 1
+id: "el-emergencies"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "emergencies"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5983"
+    target: "αμέσως"
+    reading: "amésos"
+    ipa: "aˈmesos"
+    pos: "adv"
+    tags: ["emergencies"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Σταμάτα αμέσως.", reading: "stamáta amésos.", ipa: "staˈmata aˈmesos", source: "tatoeba:5443975", bases: [{ word: "Σταμάτα", base: "σταματάω", reading: "stamatáo" }, { word: "αμέσως", base: "αμέσως", reading: "amésos" }] }
+      - { target: "Θα φύγω αμέσως.", reading: "tha fýgo amésos.", ipa: "θa ˈfiɣo aˈmesos", source: "tatoeba:7590262", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "φύγω", base: "φεύγω", reading: "févgo" }, { word: "αμέσως", base: "αμέσως", reading: "amésos" }] }
+      - { target: "Δέχτηκα αμέσως.", reading: "déchtika amésos.", ipa: "ˈðextika aˈmesos", source: "tatoeba:9445227", bases: [{ word: "Δέχτηκα", base: "δέχομαι", reading: "déchomai" }, { word: "αμέσως", base: "αμέσως", reading: "amésos" }] }
+  - id: "el-5984"
+    target: "ασφάλεια"
+    reading: "asfáleia"
+    ipa: "asˈfalja"
+    pos: "noun"
+    gender: "f"
+    tags: ["emergencies"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κάηκε η ασφάλεια.", reading: "káike i asfáleia.", ipa: "ˈkaike i asˈfalja", source: "tatoeba:1390735", bases: [{ word: "Κάηκε", base: "καίω", reading: "kaío" }, { word: "η", base: "η", reading: "i" }, { word: "ασφάλεια", base: "ασφάλεια", reading: "asfáleia" }] }
+      - { target: "Οδήγα με ασφάλεια.", reading: "odíga me asfáleia.", ipa: "oˈðiɣa me asˈfalja", source: "tatoeba:5451067", bases: [{ word: "Οδήγα", base: "οδηγώ", reading: "odigó" }, { word: "με", base: "με", reading: "me" }, { word: "ασφάλεια", base: "ασφάλεια", reading: "asfáleia" }] }
+  - id: "el-5985"
+    target: "έξοδος"
+    reading: "éxodos"
+    ipa: "ˈeksoðos"
+    pos: "noun"
+    gender: "f"
+    tags: ["emergencies"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πού είναι η έξοδος;", reading: "poú eínai i éxodos?", ipa: "pu ˈine i ˈeksoðos", source: "tatoeba:1407440", bases: [{ word: "Πού", base: "πού", reading: "poú" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "έξοδος", base: "έξοδος", reading: "éxodos" }] }
+      - { target: "Πού είναι η έξοδος κινδύνου;", reading: "poú eínai i éxodos kindýnou?", ipa: "pu ˈine i ˈeksoðos kinˈðinu", source: "tatoeba:1407447", bases: [{ word: "Πού", base: "πού", reading: "poú" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "έξοδος", base: "έξοδος", reading: "éxodos" }, { word: "κινδύνου", base: "κίνδυνος", reading: "kíndynos" }] }
+      - { target: "Η έξοδος είναι στα αριστερά.", reading: "i éxodos eínai sta aristerá.", ipa: "i ˈeksoðos ˈine sta aɾisteˈɾa", source: "tatoeba:11487906", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "έξοδος", base: "έξοδος", reading: "éxodos" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "στα", base: "σε", reading: "se" }, { word: "αριστερά", base: "αριστερά", reading: "aristerá" }] }

@@ -1,0 +1,235 @@
+schema: 1
+id: "el-en-housing"
+kind: "layer"
+core: "el-housing"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Housing"
+license: "CC-BY-SA-4.0"
+description: "Housing: flats, ground floors, basements, lifts, curtains, rent and room to live. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5974":
+    native: "space, room"
+    notes:
+      "n1": "χώρος (chóros) is masculine: ο χώρος (o chóros)."
+    examples:
+      "Υπάρχει χώρος μέσα.":
+        native: "There's room inside."
+        bases:
+          "Υπάρχει": "exist, be"
+          "χώρος": "space, room"
+          "μέσα": "inside"
+      "Υπάρχει πολύς χώρος εδώ μέσα.":
+        native: "There's a lot of room in here."
+        bases:
+          "Υπάρχει": "exist, be"
+          "πολύς": "much, many, a lot of"
+          "χώρος": "space, room"
+          "εδώ": "here"
+          "μέσα": "inside"
+      "Όχι, δεν υπάρχει χώρος στο ξενοδοχείο.":
+        native: "No, there is no room in the hotel."
+        bases:
+          "Όχι": "no, not"
+          "δεν": "not"
+          "υπάρχει": "exist, be"
+          "χώρος": "space, room"
+          "στο": "in, at, to"
+          "ξενοδοχείο": "hotel"
+  "el-5975":
+    native: "noisy"
+    notes:
+      "n1": "θορυβώδης (thoryvódis) is an adjective; the masculine and the feminine are the same, and the neuter is θορυβώδες (thoryvódes)."
+    examples:
+      "Οι γείτονες είναι θορυβώδεις.":
+        native: "The neighbors are noisy."
+        bases:
+          "Οι": "the"
+          "γείτονες": "neighbour"
+          "είναι": "be"
+          "θορυβώδεις": "noisy"
+      "Οι πρωτεύουσες είναι μεγάλες και θορυβώδεις.":
+        native: "Capital cities are big and noisy."
+        bases:
+          "Οι": "the"
+          "πρωτεύουσες": "capital city"
+          "είναι": "be"
+          "μεγάλες": "big, large, great"
+          "και": "and"
+          "θορυβώδεις": "noisy"
+  "el-5976":
+    native: "rent"
+    notes:
+      "n1": "ενοίκιο (enoíkio) is neuter: το ενοίκιο (to enoíkio)."
+    examples:
+      "Το ενοίκιο είναι ακριβό.":
+        native: "The rent is expensive."
+        bases:
+          "Το": "the"
+          "ενοίκιο": "rent"
+          "είναι": "be"
+          "ακριβό": "expensive, dear"
+      "Έχω να πληρώσω το νοίκι.":
+        native: "I need to pay the rent."
+        bases:
+          "Έχω": "have"
+          "να": "to (particle)"
+          "πληρώσω": "pay"
+          "το": "the"
+          "νοίκι": "rent"
+  "el-5977":
+    native: "lift"
+    notes:
+      "n1": "ασανσέρ (asansér) is neuter and does not change: το ασανσέρ (to asansér)."
+    examples:
+      "Κάλεσα ήδη το ασανσέρ, θα έρθει.":
+        native: "I already called the elevator, it's on its way."
+        bases:
+          "Κάλεσα": "call, invite"
+          "ήδη": "already"
+          "το": "the"
+          "ασανσέρ": "lift"
+          "θα": "will (particle)"
+          "έρθει": "come"
+      "Το ασανσέρ έχει πράσινους τοίχους.":
+        native: "The elevator has green walls."
+        bases:
+          "Το": "the"
+          "ασανσέρ": "lift"
+          "έχει": "have"
+          "πράσινους": "green"
+          "τοίχους": "wall"
+      "Πήρα το ασανσέρ για τον τρίτο όροφο.":
+        native: "I took the lift to the third floor."
+        bases:
+          "Πήρα": "take, get"
+          "το": "the"
+          "ασανσέρ": "lift"
+          "για": "for"
+          "τον": "the"
+          "τρίτο": "third"
+          "όροφο": "floor, storey"
+  "el-5978":
+    native: "ground floor"
+    notes:
+      "n1": "ισόγειο (isóyeio) is neuter: το ισόγειο (to isóyeio)."
+    examples:
+      "Μένω στο ισόγειο.":
+        native: "I live on the bottom floor."
+        bases:
+          "Μένω": "live, stay"
+          "στο": "in, at, to"
+          "ισόγειο": "ground floor"
+      "Μένει στο ισόγειο.":
+        native: "She lives on the ground floor."
+        bases:
+          "Μένει": "live, stay"
+          "στο": "in, at, to"
+          "ισόγειο": "ground floor"
+  "el-5979":
+    native: "basement"
+    notes:
+      "n1": "υπόγειο (ypóyeio) is neuter: το υπόγειο (to ypóyeio)."
+    examples:
+      "Είναι στο υπόγειο.":
+        native: "It's in the basement."
+        bases:
+          "Είναι": "be"
+          "στο": "in, at, to"
+          "υπόγειο": "basement"
+      "Θα είμαι στο υπόγειο.":
+        native: "I'll be in the basement."
+        bases:
+          "Θα": "will (particle)"
+          "είμαι": "be"
+          "στο": "in, at, to"
+          "υπόγειο": "basement"
+  "el-5980":
+    native: "flat, apartment"
+    notes:
+      "n1": "διαμέρισμα (diamérisma) is neuter: το διαμέρισμα (to diamérisma)."
+    examples:
+      "Μένει σε διαμέρισμα.":
+        native: "He lives in an apartment."
+        bases:
+          "Μένει": "live, stay"
+          "σε": "in, at, to"
+          "διαμέρισμα": "flat, apartment"
+      "Αυτό το διαμέρισμα δεν πωλείται.":
+        native: "This apartment is not for sale."
+        bases:
+          "Αυτό": "this"
+          "το": "the"
+          "διαμέρισμα": "flat, apartment"
+          "δεν": "not"
+          "πωλείται": "sell"
+      "Αυτό το διαμέρισμα είναι πολύ ακριβό.":
+        native: "This flat is very expensive."
+        bases:
+          "Αυτό": "this"
+          "το": "the"
+          "διαμέρισμα": "flat, apartment"
+          "είναι": "be"
+          "πολύ": "very, much"
+          "ακριβό": "expensive, dear"
+  "el-5981":
+    native: "curtain"
+    notes:
+      "n1": "κουρτίνα (kourtína) is feminine: η κουρτίνα (i kourtína)."
+    examples:
+      "Αλλάζαμε τις κουρτίνες.":
+        native: "We were changing the curtains."
+        bases:
+          "Αλλάζαμε": "change"
+          "τις": "the"
+          "κουρτίνες": "curtain"
+      "Ξέχασα να κλείσω τις κουρτίνες.":
+        native: "I forgot to close the curtains."
+        bases:
+          "Ξέχασα": "forget"
+          "να": "to (particle)"
+          "κλείσω": "close, shut"
+          "τις": "the"
+          "κουρτίνες": "curtain"
+      "Η γάτα είναι πίσω από την κουρτίνα.":
+        native: "The cat is behind the curtain."
+        bases:
+          "Η": "the"
+          "γάτα": "cat"
+          "είναι": "be"
+          "πίσω": "behind, back"
+          "από": "from, of"
+          "την": "the"
+          "κουρτίνα": "curtain"
+  "el-5982":
+    native: "home, residence"
+    notes:
+      "n1": "κατοικία (katoikía) is feminine: η κατοικία (i katoikía)."
+    examples:
+      "Πρέπει να ψάξω για κατοικία.":
+        native: "I need to find accommodation."
+        bases:
+          "Πρέπει": "must, have to, ought"
+          "να": "to (particle)"
+          "ψάξω": "look for, hunt for, search, rummage"
+          "για": "for"
+          "κατοικία": "home, residence"
+      "Ποια είναι η διεύθυνση κατοικίας σου;":
+        native: "What's your home address?"
+        bases:
+          "Ποια": "who"
+          "είναι": "be"
+          "η": "the"
+          "διεύθυνση": "address"
+          "κατοικίας": "home, residence"
+          "σου": "you"
+      "Για πόσο πωλούνται οι μεγάλες κατοικίες;":
+        native: "How much are the large houses sold for?"
+        bases:
+          "Για": "for"
+          "πόσο": "how much"
+          "πωλούνται": "sell"
+          "οι": "the"
+          "μεγάλες": "big, large, great"
+          "κατοικίες": "home, residence"

@@ -1,0 +1,37 @@
+# Unit 73 grammar topic relative clauses. Source read: en.wikipedia.org 'Modern Greek grammar', section Relative clauses: the invariable relativizer που, η γυναίκα που είδα χτες, 'the woman that I saw yesterday'; a possessor is repeated by a resumptive pronoun, η γυναίκα που βρήκα την τσάντα της; the second, more formal way uses the inflected relative pronoun ο οποίος, η οποία, το οποίο, η γυναίκα την οποία είδα χτες, η γυναίκα της οποίας βρήκα την τσάντα. The four phrases are those of the page, copied; no other source gives a table of the construction. The relative pronoun ο οποίος is not yet a card of the course: it is shown here only inside these phrases.
+schema: 1
+id: "el-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["with-pou", "with-opoios"]
+  entries:
+    - lemma: "γυναίκα"
+      key: "gynaika"
+      reading: "gynaíka"
+      ipa: "ʝiˈneka"
+      forms:
+        "with-pou": "η γυναίκα που είδα χτες"
+        "with-opoios": "η γυναίκα την οποία είδα χτες"
+      readings:
+        "with-pou": "i gynaíka pou eída chtes"
+        "with-opoios": "i gynaíka tin opoía eída chtes"
+      ipas:
+        "with-pou": "i ʝiˈneka pu ˈiða xtes"
+        "with-opoios": "i ʝiˈneka tin oˈpia ˈiða xtes"
+    - lemma: "τσάντα"
+      key: "tsanta"
+      reading: "tsánta"
+      ipa: "ˈtsanda"
+      forms:
+        "with-pou": "η γυναίκα που βρήκα την τσάντα της"
+        "with-opoios": "η γυναίκα της οποίας βρήκα την τσάντα"
+      readings:
+        "with-pou": "i gynaíka pou vríka tin tsánta tis"
+        "with-opoios": "i gynaíka tis opoías vríka tin tsánta"
+      ipas:
+        "with-pou": "i ʝiˈneka pu ˈvɾika tin ˈtsanda tis"
+        "with-opoios": "i ʝiˈneka tis oˈpias ˈvɾika tin ˈtsanda"
