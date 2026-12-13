@@ -1,0 +1,142 @@
+# Layer for ml-culture-2: each saying's English gloss from its Wiktionary entry, the entry's literal line, and Wiktionary glosses of its words.
+schema: 1
+id: "ml-en-culture-2"
+kind: "layer"
+core: "ml-culture-2"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Culture: sayings 2"
+description: "13 Malayalam sayings from English Wiktionary's proverb entries, each with the entry's English meaning and its literal rendering. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ml-6013":
+    native: "You might need to do many things to be successful."
+    notes:
+      "literal": "Literally, \"to see success you may even need to hold a donkey's legs\"."
+    bases:
+      "കാര്യം": { meaning: "crux; the thing; main point" }
+      "കാണാൻ": { meaning: "to see" }
+      "കഴുതക്കാലും": { meaning: "donkey" }
+      "പിടിക്കണം": { meaning: "catch; grip, hold; capture, seize" }
+  "ml-6014":
+    native: "Don't over-act for silly problems."
+    notes:
+      "literal": "Literally, \"burn down a house in fear of a mouse\"."
+    bases:
+      "എലിയെ": { meaning: "rat" }
+      "പേടിച്ചു": { meaning: "to fear; to be frightened" }
+      "ഇല്ലം": { meaning: "house (of Nambudiri Brahmins)" }
+      "ചുടുക": { meaning: "to bake" }
+  "ml-6015":
+    native: "There will always be supporters for some people in spite of whatever they do."
+    notes:
+      "literal": "Literally, \"there is a musang for the pangolin's company\"."
+    bases:
+      "ഈനാമ്പേച്ചിക്ക്": { meaning: "Indian pangolin; scaly anteater" }
+      "മരപ്പട്ടി": { meaning: "Asian palm civet; toddy cat" }
+      "കൂട്ട്": { meaning: "friendship; companionship" }
+  "ml-6016":
+    native: "Too much of anything is hazardous."
+    notes:
+      "literal": "Literally, \"if excessive, even amrita is poison\"."
+    bases:
+      "അമിതമായാൽ": { meaning: "excess" }
+      "അമൃതും": { meaning: "a substance that gives immortality to the user" }
+      "വിഷം": { meaning: "poison" }
+  "ml-6017":
+    native: "Save up when you can."
+    notes:
+      "literal": "Literally, \"if you plant 10 plants in your working years, in years of crisis you can eat 10 fruits\"."
+    bases:
+      "സമ്പത്ത്": { meaning: "wealth" }
+      "കാലത്ത്": { meaning: "time" }
+      "തൈ": { meaning: "small plant, shoot" }
+      "പത്ത്": { meaning: "ten" }
+      "വച്ചാൽ": { meaning: "to put (alternative form of വെക്കുക)" }
+      "ആപത്ത്": { meaning: "danger; hazard; disaster" }
+      "കാ": { meaning: "unripe fruit; fruit" }
+      "തിന്നാം": { meaning: "to eat" }
+  "ml-6018":
+    native: "If someone helps you, you should help him too."
+    notes:
+      "literal": "Literally, \"if you build a bridge, it should go both ways\"."
+    bases:
+      "ഒരു": { meaning: "one" }
+      "പാലം": { meaning: "bridge" }
+      "ഇട്ടാൽ": { meaning: "to drop something down, to put; to wear, apply" }
+      "അങ്ങോട്ടും": { meaning: "to there, at that place" }
+      "ഇങ്ങോട്ടും": { meaning: "to here, at this place" }
+      "വേണം": { meaning: "wanted, needed" }
+  "ml-6019":
+    native: "Learn to adapt."
+    notes:
+      "literal": "Literally, \"if you went to a land where they eat rat snakes, eat the middle part\"."
+    bases:
+      "ചേരയെ": { meaning: "rat snake; a non-venomous snake" }
+      "തിന്നുന്ന": { meaning: "to eat" }
+      "നാട്ടിൽ": { meaning: "state, country, nation, kingdom; homeland" }
+      "ചെന്നാൽ": { meaning: "to go somewhere" }
+      "നടു": { meaning: "middle" }
+      "കഷണം": { meaning: "piece" }
+  "ml-6020":
+    native: "Some people never change no matter what you do for them."
+    notes:
+      "literal": "Literally, \"if you place a leech on a bed, it wont sleep\"."
+    bases:
+      "അട്ടയെ": { meaning: "leech" }
+      "പിടിച്ച്": { meaning: "catch; grip, hold; capture, seize" }
+      "മെത്തയിൽ": { meaning: "bed" }
+      "കിടത്തിയാൽ": { meaning: "to make someone or something lay, sleep" }
+      "അത്": { meaning: "that" }
+      "കിടക്കില്ല": { meaning: "to lie down" }
+  "ml-6021":
+    native: "He who digs a pit for others falls in himself."
+    notes:
+      "literal": "Literally, \"One will fall into the pit that one has dug\"."
+    bases:
+      "താൻ": { meaning: "oneself" }
+      "കുഴിച്ച": { meaning: "to dig" }
+      "കുഴിയിൽ": { meaning: "pit" }
+      "തന്നെ": { meaning: "by itself, oneself" }
+      "വീഴും": { meaning: "to fall" }
+  "ml-6022":
+    native: "Education is more important than all other wealth."
+    notes:
+      "literal": "Literally, \"education is more important than all other wealth\"."
+    bases:
+      "വിദ്യാ": { meaning: "knowledge; learning" }
+      "ധനം": { meaning: "wealth" }
+      "സർവ്വ": { meaning: "all" }
+      "പ്രധാനം": { meaning: "important, foremost; main" }
+  "ml-6023":
+    native: "Some people won't let others live in peace."
+    notes:
+      "literal": "Literally, \"a dog won't eat grass and won't let the cow eat grass\"."
+    bases:
+      "പട്ടി": { meaning: "dog" }
+      "പുല്ലു": { meaning: "grass" }
+      "തിന്നുകയുമില്ല": { meaning: "to eat" }
+      "പശുവിനെക്കൊണ്ടു": { meaning: "cow; An adult female of the species Bos taurus." }
+      "തീറ്റിക്കുകയുമില്ല": { meaning: "to feed (often meant forcefully)" }
+  "ml-6024":
+    native: "Beware of the people you mingle with."
+    notes:
+      "literal": "Literally, \"whether a leaf falls on a thorn or a thorn falls on a leaf, the damage is to the leaf\"."
+    bases:
+      "ഇല": { meaning: "leaf" }
+      "മുള്ളിൽ": { meaning: "thorn" }
+      "വീണാലും": { meaning: "to fall" }
+      "കേട്": { meaning: "defect" }
+  "ml-6025":
+    native: "Good work might be hard but it will pay off."
+    notes:
+      "literal": "Literally, \"elders will say, a ripe gooseberry will first be bitter, then sweeten\"."
+    bases:
+      "മൂത്തവർ": { meaning: "elder; ripe, mature (fruit, vegetable, etc)" }
+      "ചൊല്ലും": { meaning: "to tell, pronounce" }
+      "മുതു": { meaning: "older" }
+      "നെല്ലിക്ക": { meaning: "gooseberry" }
+      "ആദ്യം": { meaning: "first, firstly" }
+      "കയ്ക്കും": { meaning: "to taste bitter" }
+      "പിന്നെ": { meaning: "afterward in time; then" }
+      "മധുരിക്കും": { meaning: "to sweeten" }
