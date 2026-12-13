@@ -1,0 +1,26 @@
+schema: 1
+id: "it-en-grammar-reflexives"
+kind: "layer"
+core: "it-grammar-reflexives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reflexive verbs"
+license: "CC-BY-SA-4.0"
+description: "The present of six reflexive verbs, each the reflexive form of a verb taught on the path, for six persons, copied from Wiktionary's conjugation tables with their pronoun. Not yet checked by an Italian speaker: please report any mistake."
+pattern:
+  name: "The present of reflexive verbs"
+  slot_name: "person"
+  slots:
+    "io": "I (io)"
+    "tu": "you, one person (tu)"
+    "lui-lei": "he, she, it (lui, lei)"
+    "noi": "we (noi)"
+    "voi": "you, more than one (voi)"
+    "loro": "they (loro)"
+  entries:
+    "lavarsi": "to wash (oneself)"
+    "chiamarsi": "to be called or named"
+    "sentirsi": "to feel; to be"
+    "trovarsi": "to be; to be situated; to lie"
+    "mettersi": "to put oneself; to put on, wear"
+    "incontrarsi": "to meet"
+  notes: "A reflexive verb has its pronoun in front of the verb and changes it with the person: mi lavo, ti lavi, si lava, ci laviamo, vi lavate, si lavano (Wiktionary's table for lavarsi). The infinitive ends in -si, 'oneself': lavarsi, chiamarsi, sentirsi. The pronoun forms mi, ti, si, ci, vi are the clitic pronouns of Wikipedia's page on Italian grammar; si is the reflexive of the third person, singular and plural, and goes before the verb. In the passato prossimo reflexive verbs always use essere, and the past participle agrees with the subject or with a third person object pronoun that comes before the verb: mi sono lavato or mi sono lavata, I washed myself; ci siamo visti or ci siamo viste, we saw each other; si è lavato le gambe, he washed his legs; se le è lavate, le gambe, he washed them, his legs; ci siamo parlati, we talked to each other (Wikipedia's page on Italian conjugation). The same pronoun can mean 'each other' (incontrarsi, sentirsi: 'to hear from each other, be in touch' in Wiktionary). The six verbs are the reflexive forms of lavare, chiamare, sentire, trovare, mettere and incontrare, which are taught as plain verbs. Sources: Wiktionary's conjugation table of each reflexive verb (kaikki.org extract, 2026-12-13), and Wikipedia's pages on Italian grammar and Italian conjugation for the use."

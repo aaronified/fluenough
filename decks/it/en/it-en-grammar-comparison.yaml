@@ -1,0 +1,32 @@
+schema: 1
+id: "it-en-grammar-comparison"
+kind: "layer"
+core: "it-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Comparing: more, less, as and very"
+license: "CC-BY-SA-4.0"
+description: "Twelve adjectives with più, meno, come and the absolute superlative in -issimo, and the irregular comparatives of four of them, as given on Wikipedia's page on Italian grammar and checked as entries of English Wiktionary. Not yet checked by an Italian speaker: please report any mistake."
+pattern:
+  name: "Degrees of comparison"
+  slot_name: "form"
+  slots:
+    "piu": "more (più)"
+    "meno": "less (meno)"
+    "come": "as ... as (come)"
+    "issimo": "very, with -issimo"
+    "irregular-comparative": "better, worse, bigger, smaller (irregular)"
+    "irregular-superlative": "the very best, worst, biggest, smallest (irregular)"
+  entries:
+    "alto": "high; tall"
+    "bello": "beautiful; nice; handsome"
+    "caldo": "warm; hot"
+    "freddo": "cold"
+    "facile": "easy"
+    "importante": "important"
+    "interessante": "interesting"
+    "sporco": "dirty"
+    "buono": "good"
+    "cattivo": "bad; wicked"
+    "grande": "big; large"
+    "piccolo": "small; little"
+  notes: "Italian has three degrees of comparison: the comparative, the relative superlative and the absolute superlative (Wikipedia's page on Italian grammar). The comparative is formed with più, 'more': sono più alto di te, I am taller than you. For less, meno is used: tu sei meno alto di me, you are less tall than me. Another comparative is formed with come, 'as': sono alto come te, I am as tall as you. The relative superlative adds the article: sono il più alto fra gli uomini, I am the tallest of men; sono il meno forte del campionato, I am the least strong of the championship. The absolute superlative, 'very', adds -issimo to the adjective: intelligente gives intelligentissimo and sporco gives sporchissimo; molto or assai before the adjective means the same (molto sporco), though the form in -issimo is felt as more emphatic. Wiktionary's entries give altissimo, bellissimo, facilissimo and the other forms in the table. If the two letters before the last vowel are pr or br, the r is removed and -errimo is used: aspro gives asperrimo. Some adjectives have irregular comparatives, with the regular form also in common use: buono has migliore or più buono, ottimo or buonissimo; cattivo has peggiore or più cattivo, pessimo or cattivissimo; grande has maggiore or più grande, massimo or grandissimo; piccolo has minore or più piccolo, minimo or piccolissimo. The two irregular columns are empty for the other adjectives. Only the masculine singular is shown; the adjective agrees with its noun as usual. Sources: Wikipedia's page on Italian grammar, section Degrees of comparison, for the rule and the irregular pairs; the forms of each adjective and superlative are the entries of English Wiktionary (each exists there with its pronunciation)."

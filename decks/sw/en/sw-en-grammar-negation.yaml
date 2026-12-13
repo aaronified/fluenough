@@ -1,0 +1,32 @@
+schema: 1
+id: "sw-en-grammar-negation"
+kind: "layer"
+core: "sw-grammar-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The negative present"
+description: "10 entries, each taken from the English Wiktionary conjugation tables of the verbs (kaikki.org dump of 2026-12-13) and the en.wikipedia.org page 'Swahili grammar'. Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The negative present"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "i": "I"
+    "you": "you (one person)"
+    "he-she": "he or she"
+    "we": "we"
+    "you-pl": "you (more than one)"
+    "they": "they"
+  entries:
+    "la-neg-present": "to eat; negative present: negative subject + stem ending in -i"
+    "nywa-neg-present": "to drink; negative present: negative subject + stem ending in -i"
+    "enda-neg-present": "to go; negative present: negative subject + stem ending in -i"
+    "soma-neg-present": "to read; negative present: negative subject + stem ending in -i"
+    "andika-neg-present": "to write; negative present: negative subject + stem ending in -i"
+    "lala-neg-present": "to sleep; negative present: negative subject + stem ending in -i"
+    "ona-neg-present": "to see, to find; negative present: negative subject + stem ending in -i"
+    "kaa-neg-present": "to sit; negative present: negative subject + stem ending in -i"
+    "sema-neg-present": "to say, speak; negative present: negative subject + stem ending in -i"
+    "penda-neg-present": "to love, like; negative present: negative subject + stem ending in -i"
+  notes: "Swahili negates a verb with a negative subject prefix in place of the positive one: si- (I), hu- (you), ha- (he or she), hatu- (we), ham- (you, many), hawa- (they). In the present the final -a of the verb becomes -i and there is no tense marker: si-somi, I do not read; ha-somi, he or she does not read. Each form is copied from the negative present row of the verb's Wiktionary table."

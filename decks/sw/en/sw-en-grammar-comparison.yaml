@@ -1,0 +1,21 @@
+schema: 1
+id: "sw-en-grammar-comparison"
+kind: "layer"
+core: "sw-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Comparing: kuliko, than"
+description: "4 phrases, each an example of the English Wiktionary entry for kuliko (kaikki.org dump of 2026-12-13) Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Comparing: kuliko, than"
+  slot_name: "than"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "than": "with kuliko (than)"
+  entries:
+    "bora-kuliko": "fine, excellent, splendid; bora kuliko, better than"
+    "kidogo-kuliko": "a little, a bit, slightly, little; kidogo kuliko, less than"
+    "kubwa-kuliko": "big; large; loud; kubwa kuliko, bigger than"
+    "zaidi-kuliko": "increase; zaidi kuliko, more than"
+  notes: "Swahili has no -er ending. To compare two things it puts the word kuliko (than) after the adjective or the word for more or less: bora kuliko, better than; kubwa kuliko, bigger than; kidogo kuliko, less than; zaidi kuliko, more than. The thing compared with follows: this deck gives the four phrases the English Wiktionary entry for kuliko lists as its examples."

@@ -1,0 +1,32 @@
+schema: 1
+id: "sw-en-grammar-negative-future"
+kind: "layer"
+core: "sw-grammar-negative-future"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The negative future: -ta-"
+description: "10 entries, each taken from the English Wiktionary conjugation tables of the verbs (kaikki.org dump of 2026-12-13) and the en.wikipedia.org page 'Swahili grammar'. Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The negative future: -ta-"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "i": "I"
+    "you": "you (one person)"
+    "he-she": "he or she"
+    "we": "we"
+    "you-pl": "you (more than one)"
+    "they": "they"
+  entries:
+    "la-neg-future": "to eat; negative future: negative subject + ta + stem"
+    "nywa-neg-future": "to drink; negative future: negative subject + ta + stem"
+    "enda-neg-future": "to go; negative future: negative subject + ta + stem"
+    "soma-neg-future": "to read; negative future: negative subject + ta + stem"
+    "andika-neg-future": "to write; negative future: negative subject + ta + stem"
+    "lala-neg-future": "to sleep; negative future: negative subject + ta + stem"
+    "ona-neg-future": "to see, to find; negative future: negative subject + ta + stem"
+    "kaa-neg-future": "to sit; negative future: negative subject + ta + stem"
+    "sema-neg-future": "to say, speak; negative future: negative subject + ta + stem"
+    "penda-neg-future": "to love, like; negative future: negative subject + ta + stem"
+  notes: "Swahili negates a verb with a negative subject prefix in place of the positive one: si- (I), hu- (you), ha- (he or she), hatu- (we), ham- (you, many), hawa- (they). The negative future keeps -ta-: ha-ta-soma, he or she will not read. Each form is the negative subject and the string the verb's Wiktionary table gives (negative subject concord + -takula)."

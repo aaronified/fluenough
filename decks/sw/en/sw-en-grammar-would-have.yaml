@@ -1,0 +1,32 @@
+schema: 1
+id: "sw-en-grammar-would-have"
+kind: "layer"
+core: "sw-grammar-would-have"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Would have: -ngali-"
+description: "10 entries, each taken from the English Wiktionary conjugation tables of the verbs (kaikki.org dump of 2026-12-13) and the en.wikipedia.org page 'Swahili grammar'. Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Would have: -ngali-"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "i": "I"
+    "you": "you (one person)"
+    "he-she": "he or she"
+    "we": "we"
+    "you-pl": "you (more than one)"
+    "they": "they"
+  entries:
+    "la-ngali": "to eat; would have (if): subject + ngali + stem"
+    "nywa-ngali": "to drink; would have (if): subject + ngali + stem"
+    "enda-ngali": "to go; would have (if): subject + ngali + stem"
+    "soma-ngali": "to read; would have (if): subject + ngali + stem"
+    "andika-ngali": "to write; would have (if): subject + ngali + stem"
+    "lala-ngali": "to sleep; would have (if): subject + ngali + stem"
+    "ona-ngali": "to see, to find; would have (if): subject + ngali + stem"
+    "kaa-ngali": "to sit; would have (if): subject + ngali + stem"
+    "sema-ngali": "to say, speak; would have (if): subject + ngali + stem"
+    "penda-ngali": "to love, like; would have (if): subject + ngali + stem"
+  notes: "A clause of condition or time takes a marker in place of the tense. The past irrealis, with -ngali-, says what would have happened and did not: a-ngali-soma, he or she would have read. A one-syllable stem keeps its ku (angalikula). The negative uses -singali-. Each form is the subject and the string the verb's Wiktionary table gives (positive subject concord + -ngalikula)."
