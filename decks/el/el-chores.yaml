@@ -1,0 +1,93 @@
+schema: 1
+id: "el-chores"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "chores"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5057"
+    target: "τακτοποιώ"
+    reading: "taktopoió"
+    ipa: "taktoˈpjo"
+    pos: "verb"
+    tags: ["chores"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τα τακτοποίησες ήδη όλα;", reading: "ta taktopoíises ídi óla?", ipa: "ta taktoˈpiises ˈiði ˈola", source: "tatoeba:7792919", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "τακτοποίησες", base: "τακτοποιώ", reading: "taktopoió" }, { word: "ήδη", base: "ήδη", reading: "ídi" }, { word: "όλα", base: "όλα", reading: "óla" }] }
+      - { target: "Ήδη τα έχεις τακτοποιήσει όλα;", reading: "ídi ta écheis taktopoiísei óla?", ipa: "ˈiði ta ˈexis taktoˈpjisi ˈola", source: "tatoeba:7792920", bases: [{ word: "Ήδη", base: "ήδη", reading: "ídi" }, { word: "τα", base: "ο", reading: "o" }, { word: "έχεις", base: "έχω", reading: "écho" }, { word: "τακτοποιήσει", base: "τακτοποιώ", reading: "taktopoió" }, { word: "όλα", base: "όλα", reading: "óla" }] }
+  - id: "el-5058"
+    target: "σκόνη"
+    reading: "skóni"
+    ipa: "ˈskoni"
+    pos: "noun"
+    gender: "f"
+    tags: ["chores"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν πίνω γάλα σε σκόνη.", reading: "den píno gála se skóni.", ipa: "ðen ˈpino ˈɣala se ˈskoni", source: "tatoeba:11594443", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "πίνω", base: "πίνω", reading: "píno" }, { word: "γάλα", base: "γάλα", reading: "gála" }, { word: "σε", base: "σε", reading: "se" }, { word: "σκόνη", base: "σκόνη", reading: "skóni" }] }
+      - { target: "Το τραπέζι είναι γεμάτο σκόνη.", reading: "to trapézi eínai yemáto skóni.", ipa: "to tɾaˈpezi ˈine ʝeˈmato ˈskoni", source: "tatoeba:7789438", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "τραπέζι", base: "τραπέζι", reading: "trapézi" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "γεμάτο", base: "γεμάτος", reading: "yemátos" }, { word: "σκόνη", base: "σκόνη", reading: "skóni" }] }
+  - id: "el-5059"
+    target: "χαλί"
+    reading: "chalí"
+    ipa: "xaˈli"
+    pos: "noun"
+    gender: "n"
+    tags: ["chores"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έπλυνε ένα χαλί.", reading: "éplyne éna chalí.", ipa: "ˈepline ˈena xaˈli", source: "tatoeba:3209760", bases: [{ word: "Έπλυνε", base: "πλένω", reading: "pléno" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "χαλί", base: "χαλί", reading: "chalí" }] }
+      - { target: "Υπήρχε αίμα στο χαλί.", reading: "ypírche aíma sto chalí.", ipa: "iˈpiɾxe ˈema sto xaˈli", source: "tatoeba:14080426", bases: [{ word: "Υπήρχε", base: "υπάρχω", reading: "ypárcho" }, { word: "αίμα", base: "αίμα", reading: "aíma" }, { word: "στο", base: "σε", reading: "se" }, { word: "χαλί", base: "χαλί", reading: "chalí" }] }
+      - { target: "Η πολυθρόνα βρίσκεται στο χαλί.", reading: "i polythróna vrísketai sto chalí.", ipa: "i poliˈθɾona ˈvɾiskete sto xaˈli", source: "tatoeba:11175192", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "πολυθρόνα", base: "πολυθρόνα", reading: "polythróna" }, { word: "βρίσκεται", base: "βρίσκω", reading: "vrísko" }, { word: "στο", base: "σε", reading: "se" }, { word: "χαλί", base: "χαλί", reading: "chalí" }] }
+  - id: "el-5060"
+    target: "ποτίζω"
+    reading: "potízo"
+    ipa: "poˈtizo"
+    pos: "verb"
+    tags: ["chores"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πότισε ένα δέντρο.", reading: "pótise éna déntro.", ipa: "ˈpotise ˈena ˈðendɾo", source: "tatoeba:3209758", bases: [{ word: "Πότισε", base: "ποτίζω", reading: "potízo" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "δέντρο", base: "δέντρο", reading: "déntro" }] }
+      - { target: "Σε παρακαλώ, πότισε τα λουλούδια.", reading: "se parakaló, pótise ta louloúdia.", ipa: "se paɾakaˈlo ˈpotise ta luˈluðja", source: "tatoeba:5483269", bases: [{ word: "Σε", base: "σε", reading: "se" }, { word: "παρακαλώ", base: "παρακαλώ", reading: "parakaló" }, { word: "πότισε", base: "ποτίζω", reading: "potízo" }, { word: "τα", base: "ο", reading: "o" }, { word: "λουλούδια", base: "λουλούδι", reading: "louloúdi" }] }
+  - id: "el-5061"
+    target: "πετάω"
+    reading: "petáo"
+    ipa: "peˈtao"
+    pos: "verb"
+    tags: ["chores"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πέτα την έξω.", reading: "péta tin éxo.", ipa: "ˈpeta tin ˈekso", source: "tatoeba:5573190", bases: [{ word: "Πέτα", base: "πετάω", reading: "petáo" }, { word: "την", base: "ο", reading: "o" }, { word: "έξω", base: "έξω", reading: "éxo" }] }
+      - { target: "Πέτα τον έξω.", reading: "péta ton éxo.", ipa: "ˈpeta ton ˈekso", source: "tatoeba:5573193", bases: [{ word: "Πέτα", base: "πετάω", reading: "petáo" }, { word: "τον", base: "ο", reading: "o" }, { word: "έξω", base: "έξω", reading: "éxo" }] }
+      - { target: "Τα πουλιά πετούν.", reading: "ta pouliá petoún.", ipa: "ta pulˈja peˈtun", source: "tatoeba:2807817", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "πουλιά", base: "πουλί", reading: "poulí" }, { word: "πετούν", base: "πετάω", reading: "petáo" }] }
+  - id: "el-5062"
+    target: "συρτάρι"
+    reading: "syrtári"
+    ipa: "siɾˈtaɾi"
+    pos: "noun"
+    gender: "n"
+    tags: ["chores"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κλείσε εκείνο το συρτάρι.", reading: "kleíse ekeíno to syrtári.", ipa: "ˈklise eˈkino to siɾˈtaɾi", source: "tatoeba:6787936", bases: [{ word: "Κλείσε", base: "κλείνω", reading: "kleíno" }, { word: "εκείνο", base: "εκείνο", reading: "ekeíno" }, { word: "το", base: "το", reading: "to" }, { word: "συρτάρι", base: "συρτάρι", reading: "syrtári" }] }
+      - { target: "Τα μαχαίρια είναι στο συρτάρι.", reading: "ta machaíria eínai sto syrtári.", ipa: "ta maˈxeɾja ˈine sto siɾˈtaɾi", source: "tatoeba:11171942", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "μαχαίρια", base: "μαχαίρι", reading: "machaíri" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "στο", base: "σε", reading: "se" }, { word: "συρτάρι", base: "συρτάρι", reading: "syrtári" }] }
+  - id: "el-5063"
+    target: "ταΐζω"
+    reading: "taízo"
+    ipa: "taˈizo"
+    pos: "verb"
+    tags: ["chores"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πού τα ταΐζεις;", reading: "poú ta taízeis?", ipa: "pu ta taˈizis", source: "tatoeba:5530496", bases: [{ word: "Πού", base: "πού", reading: "poú" }, { word: "τα", base: "ο", reading: "o" }, { word: "ταΐζεις", base: "ταΐζω", reading: "taízo" }] }
+      - { target: "Έχεις ταΐσει το άλογο;", reading: "écheis taísei to álogo?", ipa: "ˈexis taˈisi to ˈaloɣo", source: "tatoeba:5433502", bases: [{ word: "Έχεις", base: "έχω", reading: "écho" }, { word: "ταΐσει", base: "ταΐζω", reading: "taízo" }, { word: "το", base: "το", reading: "to" }, { word: "άλογο", base: "άλογο", reading: "álogo" }] }
+      - { target: "Ο άντρας ταΐζει τη γάτα;", reading: "o ántras taízei ti gáta?", ipa: "o ˈandɾas taˈizi ti ˈɣata", source: "tatoeba:2670416", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "άντρας", base: "άντρας", reading: "ántras" }, { word: "ταΐζει", base: "ταΐζω", reading: "taízo" }, { word: "τη", base: "ο", reading: "o" }, { word: "γάτα", base: "γάτα", reading: "gáta" }] }

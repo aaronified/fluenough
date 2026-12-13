@@ -1,0 +1,33 @@
+schema: 1
+id: "el-en-grammar-genitive"
+kind: "layer"
+core: "el-grammar-genitive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The genitive: whose it is"
+license: "CC-BY-SA-4.0"
+description: "Fourteen nouns in the nominative (the subject) and the genitive (belonging), with the article: singular, plural and the genitive of a. Masculine nouns in -ος (-os) end in -ου (-ou), those in -ας (-as) lose the -ς (-s); feminine nouns in -α (-a) and -η (-i) add -ς (-s); neuter nouns end in -ου (-ou) or -ιού (-iou). Taken from Wikipedia's page on Modern Greek grammar and the Wiktionary entries of the words. Not yet checked by a Greek speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The genitive: whose it is"
+  slot_name: "form"
+  slots:
+    "nominative": "the nominative, the subject: ο (o), η (i), το (to)"
+    "genitive": "the genitive singular, whose it is: του (tou), της (tis), του (tou)"
+    "plural": "the genitive plural, whose they are: των (ton) for all three genders"
+    "indefinite": "the genitive with a (of a): ενός (enós), μιας (mias), ενός (enós)"
+  entries:
+    "pateras": "father (masculine)"
+    "adelfos": "brother (masculine)"
+    "filos": "friend (masculine)"
+    "yios": "son (masculine)"
+    "yiatros": "doctor (masculine)"
+    "daskalos": "teacher (masculine)"
+    "mitera": "mother (feminine)"
+    "adelfi": "sister (feminine)"
+    "kori": "daughter (feminine)"
+    "gynaika": "woman (feminine)"
+    "yaya": "grandmother (feminine)"
+    "paidi": "child (neuter)"
+    "moro": "baby (neuter)"
+    "agori": "boy (neuter)"
+  notes: "The genitive is the case of belonging: it says whose something is, or what it is of. Greek puts it after the noun it belongs to: το σπίτι του πατέρα (to spíti tou patéra) means 'the father's house'. The article shows the genitive first: ο (o) becomes του (tou), η (i) becomes της (tis) and το (to) becomes του (tou); in the plural all three genders have των (ton). The noun changes as well. A masculine noun in -ος (-os) ends in -ου (-ou) (ο αδελφός (o adelfós), του αδελφού (tou adelfoú)); one in -ας (-as) loses the final -ς (-s) (ο πατέρας (o patéras), του πατέρα (tou patéra)). A feminine noun in -α (-a) ends in -ας (-as) (η μητέρα (i mitéra), της μητέρας (tis mitéras)) and one in -η (-i) ends in -ης (-is) (η κόρη (i kóri), της κόρης (tis kóris)). A neuter noun in -ο (-o) ends in -ου (-ou) (το μωρό (to moró), του μωρού (tou moroú)) and one in -ι (-i) ends in -ιού (-ioú) (το παιδί (to paidí), του παιδιού (tou paidioú)). The genitive plural of most nouns ends in -ων (-on) (των φίλων (ton fílon)); for some nouns the stress moves to the ending (η γυναίκα (i gynaíka), των γυναικών (ton gynaikón)). The indefinite article has a genitive too: ενός (enós) for a masculine or a neuter noun and μιας (mias) for a feminine one (ενός πατέρα (enós patéra), μιας μητέρας (mias mitéras)). Two plural forms exist for ο πατέρας (o patéras): των πατέρων (ton patéron) and των πατεράδων (ton paterádon); the first is the one taught here."

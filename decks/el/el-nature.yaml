@@ -1,0 +1,171 @@
+schema: 1
+id: "el-nature"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "nature"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5170"
+    target: "ζώο"
+    reading: "zóo"
+    ipa: "ˈzoo"
+    pos: "noun"
+    gender: "n"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τα ζώα τρέχουν.", reading: "ta zóa tréchoun.", ipa: "ta ˈzoa ˈtɾexun", source: "tatoeba:3100657", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "ζώα", base: "ζώο", reading: "zóo" }, { word: "τρέχουν", base: "τρέχω", reading: "trécho" }] }
+      - { target: "Αγαπάει τα ζώα.", reading: "agapáei ta zóa.", ipa: "aɣaˈpai ta ˈzoa", source: "tatoeba:5451604", bases: [{ word: "Αγαπάει", base: "αγαπάω", reading: "agapáo" }, { word: "τα", base: "ο", reading: "o" }, { word: "ζώα", base: "ζώο", reading: "zóo" }] }
+      - { target: "Πόσα ζώα έχετε;", reading: "pósa zóa échete?", ipa: "ˈposa ˈzoa ˈexete", source: "tatoeba:11134520", bases: [{ word: "Πόσα", base: "πόσος", reading: "pósos" }, { word: "ζώα", base: "ζώο", reading: "zóo" }, { word: "έχετε", base: "έχω", reading: "écho" }] }
+  - id: "el-5171"
+    target: "φύλλο"
+    reading: "fýllo"
+    ipa: "ˈfilo"
+    pos: "noun"
+    gender: "n"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τα φύλλα έπεσαν.", reading: "ta fýlla épesan.", ipa: "ta ˈfila ˈepesan", source: "tatoeba:5634191", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "φύλλα", base: "φύλλο", reading: "fýllo" }, { word: "έπεσαν", base: "πέφτω", reading: "péfto" }] }
+      - { target: "Τα φύλλα είναι κίτρινα!", reading: "ta fýlla eínai kítrina!", ipa: "ta ˈfila ˈine ˈkitɾina", source: "tatoeba:1118340", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "φύλλα", base: "φύλλο", reading: "fýllo" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "κίτρινα", base: "κίτρινος", reading: "kítrinos" }] }
+      - { target: "Το φθινόπωρο τα φύλλα γίνονται κίτρινα.", reading: "to fthinóporo ta fýlla yínontai kítrina.", ipa: "to fθiˈnopoɾo ta ˈfila ˈʝinonde ˈkitɾina", source: "tatoeba:1184113", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "φθινόπωρο", base: "φθινόπωρο", reading: "fthinóporo" }, { word: "τα", base: "ο", reading: "o" }, { word: "φύλλα", base: "φύλλο", reading: "fýllo" }, { word: "γίνονται", base: "γίνομαι", reading: "yínomai" }, { word: "κίτρινα", base: "κίτρινος", reading: "kítrinos" }] }
+  - id: "el-5172"
+    target: "πέτρα"
+    reading: "pétra"
+    ipa: "ˈpetɾa"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Βλέπω μία πέτρα.", reading: "vlépo mía pétra.", ipa: "ˈvlepo ˈmia ˈpetɾa", source: "tatoeba:5391465", bases: [{ word: "Βλέπω", base: "βλέπω", reading: "vlépo" }, { word: "μία", base: "ένας", reading: "énas" }, { word: "πέτρα", base: "πέτρα", reading: "pétra" }] }
+      - { target: "Η πέτρα είναι βαριά.", reading: "i pétra eínai variá.", ipa: "i ˈpetɾa ˈine vaɾˈja", source: "tatoeba:3743212", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "πέτρα", base: "πέτρα", reading: "pétra" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "βαριά", base: "βαρύς", reading: "varýs" }] }
+      - { target: "Το αγόρι πετά μια πέτρα.", reading: "to agóri petá mia pétra.", ipa: "to aˈɣoɾi peˈta mja ˈpetɾa", source: "tatoeba:1562508", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "αγόρι", base: "αγόρι", reading: "agóri" }, { word: "πετά", base: "πετάω", reading: "petáo" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "πέτρα", base: "πέτρα", reading: "pétra" }] }
+  - id: "el-5173"
+    target: "ανθίζω"
+    reading: "anthízo"
+    ipa: "anˈθizo"
+    pos: "verb"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τα λουλούδια ανθίζουν.", reading: "ta louloúdia anthízoun.", ipa: "ta luˈluðja anˈθizun", source: "tatoeba:5304348", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "λουλούδια", base: "λουλούδι", reading: "louloúdi" }, { word: "ανθίζουν", base: "ανθίζω", reading: "anthízo" }] }
+      - { target: "Τα μπλε λουλούδια ανθίζουν καλύτερα.", reading: "ta ble louloúdia anthízoun kalýtera.", ipa: "ta ble luˈluðja anˈθizun kaˈliteɾa", source: "tatoeba:12953747", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "μπλε", base: "μπλε", reading: "ble" }, { word: "λουλούδια", base: "λουλούδι", reading: "louloúdi" }, { word: "ανθίζουν", base: "ανθίζω", reading: "anthízo" }, { word: "καλύτερα", base: "καλά", reading: "kalá" }] }
+  - id: "el-5174"
+    target: "σεισμός"
+    reading: "seismós"
+    ipa: "sizˈmos"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πόσο δυνατός ήταν ο σεισμός;", reading: "póso dynatós ítan o seismós?", ipa: "ˈposo ðinaˈtos ˈitan o sizˈmos", source: "tatoeba:11451244", bases: [{ word: "Πόσο", base: "πόσο", reading: "póso" }, { word: "δυνατός", base: "δυνατός", reading: "dynatós" }, { word: "ήταν", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "σεισμός", base: "σεισμός", reading: "seismós" }] }
+      - { target: "Πολλοί έχασαν τα σπίτια τους μετά τον σεισμό.", reading: "polloí échasan ta spítia tous metá ton seismó.", ipa: "poˈli ˈexasan ta ˈspitja tus meˈta ton sizˈmo", source: "tatoeba:1068659", bases: [{ word: "Πολλοί", base: "πολύς", reading: "polýs" }, { word: "έχασαν", base: "χάνω", reading: "cháno" }, { word: "τα", base: "ο", reading: "o" }, { word: "σπίτια", base: "σπίτι", reading: "spíti" }, { word: "τους", base: "ο", reading: "o" }, { word: "μετά", base: "μετά", reading: "metá" }, { word: "τον", base: "ο", reading: "o" }, { word: "σεισμό", base: "σεισμός", reading: "seismós" }] }
+  - id: "el-5175"
+    target: "άμμος"
+    reading: "ámmos"
+    ipa: "ˈamos"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η άμμος στην παραλία είναι λευκή.", reading: "i ámmos stin paralía eínai lefkí.", ipa: "i ˈamos stin paɾaˈlia ˈine lefˈki", source: "tatoeba:11945170", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "άμμος", base: "άμμος", reading: "ámmos" }, { word: "στην", base: "σε", reading: "se" }, { word: "παραλία", base: "παραλία", reading: "paralía" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "λευκή", base: "λευκός", reading: "lefkós" }] }
+      - { target: "Η άμμος της παραλίας είναι λευκή.", reading: "i ámmos tis paralías eínai lefkí.", ipa: "i ˈamos tis paɾaˈlias ˈine lefˈki", source: "tatoeba:11945178", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "άμμος", base: "άμμος", reading: "ámmos" }, { word: "της", base: "της", reading: "tis" }, { word: "παραλίας", base: "παραλία", reading: "paralía" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "λευκή", base: "λευκός", reading: "lefkós" }] }
+  - id: "el-5176"
+    target: "ωκεανός"
+    reading: "okeanós"
+    ipa: "okeaˈnos"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κολυμπάω στον ωκεανό.", reading: "kolympáo ston okeanó.", ipa: "kolimˈbao ston okeaˈno", source: "tatoeba:2708814", bases: [{ word: "Κολυμπάω", base: "κολυμπάω", reading: "kolympáo" }, { word: "στον", base: "σε", reading: "se" }, { word: "ωκεανό", base: "ωκεανός", reading: "okeanós" }] }
+      - { target: "Ο ωκεανός έχει το χρώμα του ουρανού.", reading: "o okeanós échei to chróma tou ouranoú.", ipa: "o okeaˈnos ˈexi to ˈxɾoma tu uɾaˈnu", source: "tatoeba:11383282", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "ωκεανός", base: "ωκεανός", reading: "okeanós" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "το", base: "το", reading: "to" }, { word: "χρώμα", base: "χρώμα", reading: "chróma" }, { word: "του", base: "του", reading: "tou" }, { word: "ουρανού", base: "ουρανός", reading: "ouranós" }] }
+  - id: "el-5177"
+    target: "κεραυνός"
+    reading: "keravnós"
+    ipa: "keɾavˈnos"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έκαναν την νύχτα μέρα οι κεραυνοί.", reading: "ékanan tin nýchta méra oi keravnoí.", ipa: "ˈekanan tin ˈnixta ˈmeɾa i keɾavˈni", source: "tatoeba:9099762", bases: [{ word: "Έκαναν", base: "κάνω", reading: "káno" }, { word: "την", base: "ο", reading: "o" }, { word: "νύχτα", base: "νύχτα", reading: "nýchta" }, { word: "μέρα", base: "μέρα", reading: "méra" }, { word: "οι", base: "ο", reading: "o" }, { word: "κεραυνοί", base: "κεραυνός", reading: "keravnós" }] }
+      - { target: "Είμαι στο νοσοκομείο. Με χτύπησε κεραυνός.", reading: "eímai sto nosokomeío. me chtýpise keravnós.", ipa: "ˈime sto nosokoˈmio me ˈxtipise keɾavˈnos", source: "tatoeba:7796317", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "στο", base: "σε", reading: "se" }, { word: "νοσοκομείο", base: "νοσοκομείο", reading: "nosokomeío" }, { word: "Με", base: "με", reading: "me" }, { word: "χτύπησε", base: "χτυπάω", reading: "chtypáo" }, { word: "κεραυνός", base: "κεραυνός", reading: "keravnós" }] }
+  - id: "el-5178"
+    target: "τριαντάφυλλο"
+    reading: "triantáfyllo"
+    ipa: "tɾjanˈdafilo"
+    pos: "noun"
+    gender: "n"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τα τριαντάφυλλα μυρίζουν ωραία.", reading: "ta triantáfylla myrízoun oraía.", ipa: "ta tɾjanˈdafila miˈɾizun oˈɾea", source: "tatoeba:3365011", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "τριαντάφυλλα", base: "τριαντάφυλλο", reading: "triantáfyllo" }, { word: "μυρίζουν", base: "μυρίζω", reading: "myrízo" }, { word: "ωραία", base: "ωραίος", reading: "oraíos" }] }
+      - { target: "Είναι ωραία τα ροζ τριαντάφυλλα.", reading: "eínai oraía ta roz triantáfylla.", ipa: "ˈine oˈɾea ta ɾoz tɾjanˈdafila", source: "tatoeba:5591892", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "ωραία", base: "ωραίος", reading: "oraíos" }, { word: "τα", base: "ο", reading: "o" }, { word: "ροζ", base: "ροζ", reading: "roz" }, { word: "τριαντάφυλλα", base: "τριαντάφυλλο", reading: "triantáfyllo" }] }
+      - { target: "Σου αγόρασα κόκκινα τριαντάφυλλα.", reading: "sou agórasa kókkina triantáfylla.", ipa: "su aˈɣoɾasa ˈkokina tɾjanˈdafila", source: "tatoeba:5591728", bases: [{ word: "Σου", base: "εσύ", reading: "esí" }, { word: "αγόρασα", base: "αγοράζω", reading: "agorázo" }, { word: "κόκκινα", base: "κόκκινος", reading: "kókkinos" }, { word: "τριαντάφυλλα", base: "τριαντάφυλλο", reading: "triantáfyllo" }] }
+  - id: "el-5179"
+    target: "γη"
+    reading: "yi"
+    ipa: "ʝi"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ζούμε στη Γη.", reading: "zoúme sti yi.", ipa: "ˈzume sti ʝi", source: "tatoeba:3450847", bases: [{ word: "Ζούμε", base: "ζω", reading: "zo" }, { word: "στη", base: "σε", reading: "se" }, { word: "Γη", base: "γη", reading: "yi" }] }
+      - { target: "Υπάρχει ζωή στη Γη;", reading: "ypárchei zoí sti yi?", ipa: "iˈpaɾxi zoˈi sti ʝi", source: "tatoeba:13444519", bases: [{ word: "Υπάρχει", base: "υπάρχω", reading: "ypárcho" }, { word: "ζωή", base: "ζωή", reading: "zoí" }, { word: "στη", base: "σε", reading: "se" }, { word: "Γη", base: "γη", reading: "yi" }] }
+      - { target: "Αυτή η γη μου ανήκει.", reading: "aftí i yi mou aníkei.", ipa: "afˈti i ʝi mu aˈniki", source: "tatoeba:8878615", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "η", base: "η", reading: "i" }, { word: "γη", base: "γη", reading: "yi" }, { word: "μου", base: "μου", reading: "mou" }, { word: "ανήκει", base: "ανήκω", reading: "aníko" }] }
+  - id: "el-5180"
+    target: "φύση"
+    reading: "fýsi"
+    ipa: "ˈfisi"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αγαπώ τη φύση.", reading: "agapó ti fýsi.", ipa: "aɣaˈpo ti ˈfisi", source: "tatoeba:5460386", bases: [{ word: "Αγαπώ", base: "αγαπάω", reading: "agapáo" }, { word: "τη", base: "ο", reading: "o" }, { word: "φύση", base: "φύση", reading: "fýsi" }] }
+      - { target: "Η φύση είναι πράσινη.", reading: "i fýsi eínai prásini.", ipa: "i ˈfisi ˈine ˈpɾasini", source: "tatoeba:11844120", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "φύση", base: "φύση", reading: "fýsi" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "πράσινη", base: "πράσινος", reading: "prásinos" }] }
+  - id: "el-5181"
+    target: "χωράφι"
+    reading: "choráfi"
+    ipa: "xoˈɾafi"
+    pos: "noun"
+    gender: "n"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Χόρευα στο χωράφι.", reading: "chóreva sto choráfi.", ipa: "ˈxoɾeva sto xoˈɾafi", source: "tatoeba:2823505", bases: [{ word: "Χόρευα", base: "χορεύω", reading: "chorévo" }, { word: "στο", base: "σε", reading: "se" }, { word: "χωράφι", base: "χωράφι", reading: "choráfi" }] }
+      - { target: "Τα χωράφια χρειάζονται βροχή.", reading: "ta choráfia chreiázontai vrochí.", ipa: "ta xoˈɾafja ˈxɾjazonde vɾoˈxi", source: "tatoeba:11401388", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "χωράφια", base: "χωράφι", reading: "choráfi" }, { word: "χρειάζονται", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "βροχή", base: "βροχή", reading: "vrochí" }] }
+  - id: "el-5182"
+    target: "έντομο"
+    reading: "éntomo"
+    ipa: "ˈendomo"
+    pos: "noun"
+    gender: "n"
+    tags: ["nature"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η κότα τρώει το έντομο.", reading: "i kóta tróei to éntomo.", ipa: "i ˈkota ˈtɾoi to ˈendomo", source: "tatoeba:11152135", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "κότα", base: "κότα", reading: "kóta" }, { word: "τρώει", base: "τρώω", reading: "tróo" }, { word: "το", base: "το", reading: "to" }, { word: "έντομο", base: "έντομο", reading: "éntomo" }] }
+      - { target: "Οι αράχνες τρώνε έντομα.", reading: "oi aráchnes tróne éntoma.", ipa: "i aˈɾaxnes ˈtɾone ˈendoma", source: "tatoeba:11674400", bases: [{ word: "Οι", base: "ο", reading: "o" }, { word: "αράχνες", base: "αράχνη", reading: "aráchni" }, { word: "τρώνε", base: "τρώω", reading: "tróo" }, { word: "έντομα", base: "έντομο", reading: "éntomo" }] }
+      - { target: "Οι αράχνες δεν είναι έντομα.", reading: "oi aráchnes den eínai éntoma.", ipa: "i aˈɾaxnes ðen ˈine ˈendoma", source: "tatoeba:5593269", bases: [{ word: "Οι", base: "ο", reading: "o" }, { word: "αράχνες", base: "αράχνη", reading: "aráchni" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "έντομα", base: "έντομο", reading: "éntomo" }] }
