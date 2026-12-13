@@ -688,6 +688,30 @@ Facets a deck builder doubts, for an Italian reviewer. See [README](README.md). 
 | it-3009 | it-animals | example | composed examples: check frame and agreement | Sonnet architect | 2026-11-28 |
 | it-3010 | it-animals | example | composed examples: check frame and agreement | Sonnet architect | 2026-11-28 |
 | it-3011 | it-animals | example | composed examples: check frame and agreement | Sonnet architect | 2026-11-28 |
+| it-5010 | it-daily-life | ipa | no Wiktionary pronunciation for dopodomani: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5040 | it-weather | ipa | no Wiktionary pronunciation for gelata: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5045 | it-weather | ipa | no Wiktionary pronunciation for soleggiato: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5100 | it-festivals | ipa | no Wiktionary pronunciation for rinfresco: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5118 | it-shopping | ipa | no Wiktionary pronunciation for lavanderia: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5161 | it-illness | ipa | no Wiktionary pronunciation for starnuto: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5176 | it-eating-out | ipa | no Wiktionary pronunciation for apparecchiare: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5177 | it-eating-out | ipa | no Wiktionary pronunciation for sparecchiare: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5178 | it-eating-out | ipa | no Wiktionary pronunciation for centrotavola: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5196 | it-cooking | ipa | no Wiktionary pronunciation for lavello: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5203 | it-cooking | ipa | no Wiktionary pronunciation for grigliata: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5261 | it-hobbies | ipa | no Wiktionary pronunciation for peluche: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5262 | it-hobbies | ipa | no Wiktionary pronunciation for fischietto: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5267 | it-chores | ipa | no Wiktionary pronunciation for bucato: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5278 | it-chores | ipa | no Wiktionary pronunciation for pattumiera: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5280 | it-chores | ipa | no Wiktionary pronunciation for stoviglie: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5284 | it-chores | ipa | no Wiktionary pronunciation for autolavaggio: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5393 | it-phone | ipa | no Wiktionary pronunciation for email: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5400 | it-phone | ipa | no Wiktionary pronunciation for app: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5417 | it-journey | ipa | no Wiktionary pronunciation for bus: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5433 | it-journey | ipa | no Wiktionary pronunciation for jet: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5574 | it-geography | ipa | no Wiktionary pronunciation for nordest: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5575 | it-geography | ipa | no Wiktionary pronunciation for nordovest: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5576 | it-geography | ipa | no Wiktionary pronunciation for sudest: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
 
 Course-wide and unit doubts (old table: read by the feed, never asked as a card question).
 
