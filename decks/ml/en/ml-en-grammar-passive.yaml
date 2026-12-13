@@ -1,0 +1,19 @@
+schema: 1
+id: "ml-en-grammar-passive"
+kind: "layer"
+core: "ml-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: -പ്പെടുക (-ppeṭuka), what happens to someone"
+description: "Three sentences with a verb in -പ്പെടുക (-ppeṭuka), from the Malayalam sentences of Tatoeba (CC BY 2.0 FR) with the English translations linked there. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "A verb in -പ്പെടുക (-ppeṭuka)"
+  slot_name: "form"
+  slots:
+    "passive": "the verb ending in -പ്പെട്ടു or -പ്പെടുന്നു"
+  entries:
+    "killed": "Many people were killed in the accident"
+    "said": "It is said that he has a lot of old coins"
+    "surprised": "She was very surprised at the sight"
+  notes: "The three Tatoeba sentences (numbers 720961, 759844 and 759892) each have a verb ending in -പ്പെടുക (-ppeṭuka), the ending of കൊല്ലപ്പെട്ടു (kollappeṭṭu), പറയപ്പെടുന്നു (paṟayappeṭunnu) and അത്ഭുതപ്പെട്ടു (atbhutappeṭṭu), and the English translations given with them are in the passive or say what happened to the person; English Wikipedia, Malayalam grammar, also lists the form kāṇappeṭuka (written only in romanisation); source: Tatoeba, sentences 720961, 759844 and 759892, and English Wikipedia, Malayalam grammar."
