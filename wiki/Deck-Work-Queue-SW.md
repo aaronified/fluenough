@@ -61,14 +61,14 @@ Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all t
 | #2076 | the ten A2/B1 grammar units (29 decks: tenses, negation, object markers, imperatives, relatives, comparison, passive, applicative and causative, if and when, reported speech) |
 | #2080 | 224 Tatoeba sentences in 41 sentences decks |
 | #2081 | top-up of thin units with about 180 common words (Tatoeba frequency) |
-| #2082 | `sw-proverbs-1`, 13 proverbs from Wiktionary (genre proverbs, not counted in the culture bar) |
+| #2082 | `sw-proverbs-1`, 11 proverbs from Wiktionary (genre proverbs, not counted in the culture bar) |
 
 Card id ranges: 5000 to 6999 words, 7000 to 7999 sentences, 8000 to 8999 top-up, 9000 proverbs.
 
 ### Shortfalls (not invented)
 
-- Words: about 82 percent of the 2,800 planned words to B1 (planned counts left unchanged so the app measure shows the gap). Where the first Wiktionary sense was not the everyday sense and no other sense fitted, the word was dropped (kutupa, kutua, kuhara and others); proper-noun entries (months, Krismasi) are not cards; plural-only and derived-verb entries without a gloss of their own were left out.
+- Words: 2,305 of the 2,816 planned words to B1 (82 percent; A1 100, A2 76, B1 75) (planned counts left unchanged so the app measure shows the gap). Where the first Wiktionary sense was not the everyday sense and no other sense fitted, the word was dropped (kutupa, kutua, kuhara and others); proper-noun entries (months, Krismasi) are not cards; plural-only and derived-verb entries without a gloss of their own were left out.
 - Grammar: the object-marker, relative-forms and imperative decks cover the verbs whose Wiktionary table is complete; the relative forms before the stem (aliye-soma) and the negative relative are not built. Comparison has the four examples Wiktionary gives for `kuliko`.
 - Sentences: only those whose every word maps to a card; the resolver was checked by the reviewer, and about 30 mis-mapped or unnatural ones were dropped.
-- Culture (72 cards): not built. The only reachable Swahili passages with an English translation are Steere's public-domain "Swahili Tales" (1870), available here only as archive.org OCR text with errors that cannot be repaired from a second source; no page scan or other edition was reachable. Nothing was composed or repaired by guess. The Wiktionary proverbs (13 with a short gloss) are in `sw-proverbs-1`.
+- Culture (72 cards): not built. The only reachable Swahili passages with an English translation are Steere's public-domain "Swahili Tales" (1870), available here only as archive.org OCR text with errors that cannot be repaired from a second source; no page scan or other edition was reachable. Nothing was composed or repaired by guess. The Wiktionary proverbs (11 with a gloss that translates them) are in `sw-proverbs-1`.
 - Nothing is checked by a Swahili speaker.
