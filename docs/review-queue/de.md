@@ -473,3 +473,4 @@ Facets a deck builder doubts, for a German reviewer. See [README](README.md). Ro
 | unit-level | verbs-5 | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
 | unit-level | varieties | ipa | 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
 | course-wide | B1 words (de-5000 to de-6999) | method | Words, glosses, genders, plurals and notes come only from the German entries of English Wiktionary; the chosen themes and the cut to a few words per unit are the builder's; no example sentences; none checked by a German speaker | DE-B1 words | 2026-12-13 |
+| de-6342 | cinema | ipa | Star (celebrity) engine gives ʃtaːɐ̯ (the reading of the other Star); Wiktionary gives staːr | DE-B1 words | 2026-12-13 |
