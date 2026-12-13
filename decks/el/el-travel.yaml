@@ -1,0 +1,74 @@
+schema: 1
+id: "el-travel"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "travel"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5600"
+    target: "θέα"
+    reading: "théa"
+    ipa: "ˈθea"
+    pos: "noun"
+    gender: "f"
+    tags: ["travel"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τι ωραία θέα!", reading: "ti oraía théa!", ipa: "ti oˈɾea ˈθea", source: "tatoeba:2398806", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "ωραία", base: "ωραίος", reading: "oraíos" }, { word: "θέα", base: "θέα", reading: "théa" }] }
+      - { target: "Μου αρέσει η θέα.", reading: "mou arései i théa.", ipa: "mu aˈɾesi i ˈθea", source: "tatoeba:5413387", bases: [{ word: "Μου", base: "μου", reading: "mou" }, { word: "αρέσει", base: "αρέσω", reading: "aréso" }, { word: "η", base: "η", reading: "i" }, { word: "θέα", base: "θέα", reading: "théa" }] }
+  - id: "el-5601"
+    target: "πατρίδα"
+    reading: "patrída"
+    ipa: "paˈtɾiða"
+    pos: "noun"
+    gender: "f"
+    tags: ["travel"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αγαπώ την πατρίδα μου.", reading: "agapó tin patrída mou.", ipa: "aɣaˈpo tin paˈtɾiða mu", source: "tatoeba:1503799", bases: [{ word: "Αγαπώ", base: "αγαπάω", reading: "agapáo" }, { word: "την", base: "ο", reading: "o" }, { word: "πατρίδα", base: "πατρίδα", reading: "patrída" }, { word: "μου", base: "μου", reading: "mou" }] }
+      - { target: "Πατρίδα μου είναι όλη η γη.", reading: "patrída mou eínai óli i yi.", ipa: "paˈtɾiða mu ˈine ˈoli i ʝi", source: "tatoeba:7790840", bases: [{ word: "Πατρίδα", base: "πατρίδα", reading: "patrída" }, { word: "μου", base: "μου", reading: "mou" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "όλη", base: "όλος", reading: "ólos" }, { word: "η", base: "η", reading: "i" }, { word: "γη", base: "γη", reading: "yi" }] }
+      - { target: "Όλος ο κόσμος είναι πατρίδα μου.", reading: "ólos o kósmos eínai patrída mou.", ipa: "ˈolos o ˈkozmos ˈine paˈtɾiða mu", source: "tatoeba:7790822", bases: [{ word: "Όλος", base: "όλος", reading: "ólos" }, { word: "ο", base: "ο", reading: "o" }, { word: "κόσμος", base: "κόσμος", reading: "kósmos" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "πατρίδα", base: "πατρίδα", reading: "patrída" }, { word: "μου", base: "μου", reading: "mou" }] }
+  - id: "el-5602"
+    target: "μέρος"
+    reading: "méros"
+    ipa: "ˈmeɾos"
+    pos: "noun"
+    gender: "n"
+    tags: ["travel"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τι όμορφο μέρος!", reading: "ti ómorfo méros!", ipa: "ti ˈomoɾfo ˈmeɾos", source: "tatoeba:11220273", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "όμορφο", base: "όμορφος", reading: "ómorfos" }, { word: "μέρος", base: "μέρος", reading: "méros" }] }
+      - { target: "Ξέρω αυτό το μέρος.", reading: "xéro aftó to méros.", ipa: "ˈkseɾo afˈto to ˈmeɾos", source: "tatoeba:11217663", bases: [{ word: "Ξέρω", base: "ξέρω", reading: "xéro" }, { word: "αυτό", base: "αυτό", reading: "aftó" }, { word: "το", base: "ο", reading: "o" }, { word: "μέρος", base: "μέρος", reading: "méros" }] }
+      - { target: "Από ποιο μέρος είστε;", reading: "apó poio méros eíste?", ipa: "aˈpo pjo ˈmeɾos ˈiste", source: "tatoeba:9946550", bases: [{ word: "Από", base: "από", reading: "apó" }, { word: "ποιο", base: "ποιος", reading: "poios" }, { word: "μέρος", base: "μέρος", reading: "méros" }, { word: "είστε", base: "είμαι", reading: "eímai" }] }
+  - id: "el-5603"
+    target: "πισίνα"
+    reading: "pisína"
+    ipa: "piˈsina"
+    pos: "noun"
+    gender: "f"
+    tags: ["travel"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Στην πισίνα!", reading: "stin pisína!", ipa: "stin piˈsina", source: "tatoeba:4772781", bases: [{ word: "Στην", base: "σε", reading: "se" }, { word: "πισίνα", base: "πισίνα", reading: "pisína" }] }
+      - { target: "Δεν έχουμε πισίνα.", reading: "den échoume pisína.", ipa: "ðen ˈexume piˈsina", source: "tatoeba:5522303", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "έχουμε", base: "έχω", reading: "écho" }, { word: "πισίνα", base: "πισίνα", reading: "pisína" }] }
+      - { target: "Ο σκύλος μου κολυμπά στην πισίνα.", reading: "o skýlos mou kolympá stin pisína.", ipa: "o ˈskilos mu kolimˈba stin piˈsina", source: "tatoeba:11174725", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "σκύλος", base: "σκύλος", reading: "skýlos" }, { word: "μου", base: "μου", reading: "mou" }, { word: "κολυμπά", base: "κολυμπάω", reading: "kolympáo" }, { word: "στην", base: "σε", reading: "se" }, { word: "πισίνα", base: "πισίνα", reading: "pisína" }] }
+  - id: "el-5604"
+    target: "περιπέτεια"
+    reading: "peripéteia"
+    ipa: "peɾiˈpetja"
+    pos: "noun"
+    gender: "f"
+    tags: ["travel"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Του αρέσει η περιπέτεια.", reading: "tou arései i peripéteia.", ipa: "tu aˈɾesi i peɾiˈpetja", source: "tatoeba:7774582", bases: [{ word: "Του", base: "ο", reading: "o" }, { word: "αρέσει", base: "αρέσω", reading: "aréso" }, { word: "η", base: "η", reading: "i" }, { word: "περιπέτεια", base: "περιπέτεια", reading: "peripéteia" }] }
+      - { target: "Η περιπέτεια ξεκινά τώρα!", reading: "i peripéteia xekiná tóra!", ipa: "i peɾiˈpetja ksekiˈna ˈtoɾa", source: "tatoeba:11348562", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "περιπέτεια", base: "περιπέτεια", reading: "peripéteia" }, { word: "ξεκινά", base: "ξεκινάω", reading: "xekináo" }, { word: "τώρα", base: "τώρα", reading: "tóra" }] }
+      - { target: "Κάθε ταξίδι είναι μια περιπέτεια.", reading: "káthe taxídi eínai mia peripéteia.", ipa: "ˈkaθe taˈksiði ˈine mja peɾiˈpetja", source: "tatoeba:11373253", bases: [{ word: "Κάθε", base: "κάθε", reading: "káthe" }, { word: "ταξίδι", base: "ταξίδι", reading: "taxídi" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "περιπέτεια", base: "περιπέτεια", reading: "peripéteia" }] }
