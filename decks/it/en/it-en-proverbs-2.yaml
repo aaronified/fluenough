@@ -1,0 +1,279 @@
+# Layer for it-proverbs-2: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "it-en-proverbs-2"
+kind: "layer"
+core: "it-proverbs-2"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 2"
+description: "30 Italian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by an Italian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "it-8530":
+    native: "speak of the devil and he appears, speak of the devil"
+    bases:
+      "parli": { meaning: "to talk, to speak" }
+      "del": { meaning: "some, of the, from the" }
+      "diavolo": { meaning: "devil, demon, fiend, Satan" }
+      "e": { meaning: "and" }
+      "spuntano": { meaning: "to break (the point of a pencil, etc.)" }
+      "le": { meaning: "the" }
+      "corna": { meaning: "horn, antler (of an animal)" }
+  "it-8531":
+    native: "all that glitters is not gold"
+    notes:
+      "literal": "Literally, “it is not all gold that which glimmers”."
+    bases:
+      "non": { meaning: "not" }
+      "è": { meaning: "to be" }
+      "tutto": { meaning: "all" }
+      "oro": { meaning: "gold" }
+      "quello": { meaning: "that, those" }
+      "che": { meaning: "who, whom, which, that" }
+      "luccica": { meaning: "to sparkle, to twinkle" }
+  "it-8532":
+    native: "the early bird gets the worm"
+    notes:
+      "literal": "Literally, “the morning has (the) gold in (the) mouth”."
+    bases:
+      "il": { meaning: "the" }
+      "mattino": { meaning: "morning" }
+      "ha": { meaning: "to have" }
+      "l'oro": { meaning: "gold" }
+      "in": { meaning: "in" }
+      "bocca": { meaning: "mouth (all senses)" }
+  "it-8533":
+    native: "ignorance is bliss, what you don't know can't hurt you"
+    notes:
+      "literal": "Literally, “eye doesn't see, heart doesn't ache”."
+    bases:
+      "occhio": { meaning: "eye" }
+      "non": { meaning: "not" }
+      "vede": { meaning: "to see" }
+      "cuore": { meaning: "heart" }
+      "duole": { meaning: "to hurt, to ache (of a body part)" }
+  "it-8534":
+    native: "ignorance is bliss"
+    bases:
+      "l'ignoranza": { meaning: "ignorance" }
+      "è": { meaning: "to be" }
+      "una": { meaning: "an; a" }
+      "benedizione": { meaning: "blessing (pronouncement invoking divine aid)" }
+  "it-8535":
+    native: "a picture is worth a thousand words"
+    bases:
+      "un'immagine": { meaning: "image" }
+      "vale": { meaning: "to be worth" }
+      "più": { meaning: "more" }
+      "di": { meaning: "by, of, ’s" }
+      "mille": { meaning: "thousand, one thousand" }
+      "parole": { meaning: "word (distinct unit of language)" }
+  "it-8536":
+    native: "a bad penny always turns up"
+    notes:
+      "literal": "Literally, “bad grass never dies”."
+    bases:
+      "l'erba": { meaning: "grass" }
+      "cattiva": { meaning: "bad" }
+      "non": { meaning: "not" }
+      "muore": { meaning: "to die" }
+      "mai": { meaning: "never" }
+  "it-8537":
+    native: "a business thrives when the owner keeps his eye on it"
+    notes:
+      "literal": "Literally, “the eye of the owner fattens the horse”."
+    bases:
+      "l'occhio": { meaning: "eye" }
+      "del": { meaning: "some, of the, from the" }
+      "padrone": { meaning: "master" }
+      "ingrassa": { meaning: "to fatten, to lard" }
+      "il": { meaning: "the" }
+      "cavallo": { meaning: "horse" }
+  "it-8538":
+    native: "a little is better than none"
+    bases:
+      "meglio": { meaning: "better" }
+      "poco": { meaning: "little, not much" }
+      "che": { meaning: "who, whom, which, that" }
+      "niente": { meaning: "nothing" }
+  "it-8539":
+    native: "familiarity breeds contempt"
+    bases:
+      "confidenza": { meaning: "intimacy, familiarity" }
+      "toglie": { meaning: "to take off, take away" }
+      "riverenza": { meaning: "reverence, respect" }
+  "it-8540":
+    native: "good things come to those who wait"
+    bases:
+      "la": { meaning: "the" }
+      "pazienza": { meaning: "patience, endurance, forbearance" }
+      "è": { meaning: "to be" }
+      "virtù": { meaning: "virtue" }
+      "dei": { meaning: "of the, from the" }
+      "forti": { meaning: "strong" }
+  "it-8541":
+    native: "a good friend is worth his weight in gold"
+    bases:
+      "chi": { meaning: "who, whom; whoever" }
+      "trova": { meaning: "to find" }
+      "un": { meaning: "an; a" }
+      "amico": { meaning: "friend, companion, partner" }
+      "tesoro": { meaning: "valuable things, treasure" }
+  "it-8542":
+    native: "two wrongs don't make a right"
+    bases:
+      "due": { meaning: "two" }
+      "torti": { meaning: "wrong, injustice" }
+      "non": { meaning: "not" }
+      "fanno": { meaning: "to do" }
+      "una": { meaning: "an; a" }
+      "ragione": { meaning: "reason, intellect" }
+  "it-8543":
+    native: "make one's bed and lie in it"
+    bases:
+      "hai": { meaning: "to have" }
+      "voluto": { meaning: "to want" }
+      "la": { meaning: "the" }
+      "bicicletta": { meaning: "bicycle" }
+      "e": { meaning: "and" }
+      "adesso": { meaning: "now" }
+      "pedala": { meaning: "to pedal" }
+  "it-8544":
+    native: "necessity is the mother of invention"
+    bases:
+      "il": { meaning: "the" }
+      "bisogno": { meaning: "need" }
+      "aguzza": { meaning: "to sharpen" }
+      "l'ingegno": { meaning: "intelligence, mind, brains" }
+  "it-8545":
+    native: "waste not, want not"
+    bases:
+      "il": { meaning: "the" }
+      "risparmio": { meaning: "saving, thrift, economy" }
+      "è": { meaning: "to be" }
+      "miglior": { meaning: "better" }
+      "guadagno": { meaning: "earnings" }
+  "it-8546":
+    native: "there's many a good tune played on an old fiddle"
+    notes:
+      "literal": "Literally, “old hen makes good broth”."
+    bases:
+      "gallina": { meaning: "hen" }
+      "vecchia": { meaning: "old, outworn" }
+      "fa": { meaning: "to do" }
+      "buon": { meaning: "good, nice (in general)" }
+      "brodo": { meaning: "broth; clear soup" }
+  "it-8547":
+    native: "you learn by your mistakes"
+    notes:
+      "literal": "Literally, “(by) mistaking one learns”."
+    bases:
+      "sbagliando": { meaning: "to make a mistake, be wrong" }
+      "s'impara": { meaning: "to learn" }
+  "it-8548":
+    native: "desperate times call for desperate measures"
+    notes:
+      "literal": "Literally, “to extreme bads, extreme remedies”."
+    bases:
+      "a": { meaning: "to" }
+      "mali": { meaning: "evil, harm" }
+      "estremi": { meaning: "extreme, (the) utmost, (the) farthest" }
+      "rimedi": { meaning: "remedy; cure" }
+  "it-8549":
+    native: "well-defined agreements avoid possible misunderstandings and argument"
+    notes:
+      "literal": "Literally, “clear agreements, dear friends”."
+    bases:
+      "patti": { meaning: "pact, agreement" }
+      "chiari": { meaning: "bright, shiny" }
+      "amici": { meaning: "friend, companion, partner" }
+      "cari": { meaning: "dear (beloved, or in the salutation of a letter), sweetheart" }
+  "it-8550":
+    native: "time will tell"
+    notes:
+      "literal": "Literally, “who will live will see”."
+    bases:
+      "chi": { meaning: "who, whom; whoever" }
+      "vivrà": { meaning: "to live; to be alive" }
+      "vedrà": { meaning: "to see" }
+  "it-8551":
+    native: "sleep on it! (it's better to examine things in the cold light of day)"
+    notes:
+      "literal": "Literally, “the night carries advice”."
+    bases:
+      "la": { meaning: "the" }
+      "notte": { meaning: "night" }
+      "porta": { meaning: "to bring, fetch, take, carry" }
+      "consiglio": { meaning: "advice, counsel" }
+  "it-8552":
+    native: "you live and learn"
+    notes:
+      "literal": "Literally, “(by) living, one learns”."
+    bases:
+      "vivendo": { meaning: "to live; to be alive" }
+      "s'impara": { meaning: "to learn" }
+  "it-8553":
+    native: "live and let live"
+    notes:
+      "literal": "Literally, “live and let live”."
+    bases:
+      "vivi": { meaning: "to live; to be alive" }
+      "e": { meaning: "and" }
+      "lascia": { meaning: "to leave (to leave something behind)" }
+      "vivere": { meaning: "to live; to be alive" }
+  "it-8554":
+    native: "what's done is done"
+    notes:
+      "literal": "Literally, “that which is done is done”."
+    bases:
+      "quel": { meaning: "that, those" }
+      "che": { meaning: "who, whom, which, that" }
+      "è": { meaning: "to be" }
+      "fatto": { meaning: "done, made" }
+  "it-8555":
+    native: "perfect is the enemy of good"
+    notes:
+      "literal": "Literally, “the best is (the) enemy of the good”."
+    bases:
+      "il": { meaning: "the" }
+      "meglio": { meaning: "the best thing, the best part" }
+      "è": { meaning: "to be" }
+      "nemico": { meaning: "enemy, foe" }
+      "del": { meaning: "some, of the, from the" }
+      "bene": { meaning: "good" }
+  "it-8556":
+    native: "appearances are deceptive"
+    notes:
+      "literal": "Literally, “[the] appearance deceives”."
+    bases:
+      "l'apparenza": { meaning: "appearance, look" }
+      "inganna": { meaning: "to deceive, take in, mislead, hoodwink" }
+  "it-8557":
+    native: "unity is strength; many hands make light work; united we stand, divided we fall; there is strength in numbers"
+    notes:
+      "literal": "Literally, “(the) union makes (the) strength”."
+    bases:
+      "l'unione": { meaning: "union (all senses)" }
+      "fa": { meaning: "to do" }
+      "la": { meaning: "the" }
+      "forza": { meaning: "force" }
+  "it-8558":
+    native: "the game is not worth the candle"
+    bases:
+      "il": { meaning: "the" }
+      "gioco": { meaning: "game" }
+      "non": { meaning: "not" }
+      "vale": { meaning: "to be worth" }
+      "la": { meaning: "the" }
+      "candela": { meaning: "candle" }
+  "it-8559":
+    native: "it is most efficient to work by oneself without asking for help from others"
+    notes:
+      "literal": "Literally, “(who) does by himself does for three”."
+    bases:
+      "chi": { meaning: "who, whom; whoever" }
+      "fa": { meaning: "to do" }
+      "da": { meaning: "from (all senses)" }
+      "sé": { meaning: "oneself, himself, herself" }
+      "per": { meaning: "for" }
+      "tre": { meaning: "three" }

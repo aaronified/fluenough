@@ -1,0 +1,292 @@
+# Layer for it-proverbs-1: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "it-en-proverbs-1"
+kind: "layer"
+core: "it-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+description: "30 Italian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by an Italian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "it-8500":
+    native: "Rome wasn't built in a day"
+    notes:
+      "literal": "Literally, “Rome was not made in a day”."
+    bases:
+      "Roma": { meaning: "Rome (a major city, the capital of Italy and the Italian region of Lazio, located on the Tiber River" }
+      "non": { meaning: "not" }
+      "fu": { meaning: "to be" }
+      "fatta": { meaning: "done, made" }
+      "in": { meaning: "in" }
+      "un": { meaning: "an; a" }
+      "giorno": { meaning: "day" }
+  "it-8501":
+    native: "he who seeks shall find"
+    bases:
+      "chi": { meaning: "who, whom; whoever" }
+      "cerca": { meaning: "to look for" }
+      "trova": { meaning: "to find" }
+  "it-8502":
+    native: "the wolf may lose his teeth but never his nature; a leopard cannot change its spots; the fox may grow grey but never good"
+    notes:
+      "literal": "Literally, “the wolf can lose its fur but not its bad habits”."
+    bases:
+      "il": { meaning: "the" }
+      "lupo": { meaning: "wolf" }
+      "perde": { meaning: "to lose" }
+      "pelo": { meaning: "hair (on the body)" }
+      "ma": { meaning: "but, however" }
+      "non": { meaning: "not" }
+      "vizio": { meaning: "vice" }
+  "it-8503":
+    native: "the grass is always greener on the other side (the others' circumstances seem more desirable)"
+    notes:
+      "literal": "Literally, “the neighbor's grass is always greener”."
+    bases:
+      "l'erba": { meaning: "grass" }
+      "del": { meaning: "some, of the, from the" }
+      "vicino": { meaning: "neighbour/neighbor" }
+      "è": { meaning: "to be" }
+      "sempre": { meaning: "always" }
+      "più": { meaning: "more" }
+      "verde": { meaning: "green (color/colour)" }
+  "it-8504":
+    native: "you can't judge a book by its cover; clothes don't make the man, the cowl does not make the monk"
+    notes:
+      "literal": "Literally, “the habit [religious garment] does not make the monk”."
+    bases:
+      "l'abito": { meaning: "garment" }
+      "non": { meaning: "not" }
+      "fa": { meaning: "to do" }
+      "il": { meaning: "the" }
+      "monaco": { meaning: "monk" }
+  "it-8505":
+    native: "the early bird catches the worm"
+    notes:
+      "literal": "Literally, “he who sleeps doesn't catch any fish”."
+    bases:
+      "chi": { meaning: "who, whom; whoever" }
+      "dorme": { meaning: "to sleep" }
+      "non": { meaning: "not" }
+      "piglia": { meaning: "to grab" }
+      "pesci": { meaning: "fish" }
+  "it-8506":
+    native: "a bird in the hand is worth two in the bush; better an egg today than a hen tomorrow"
+    notes:
+      "literal": "Literally, “Better an egg today than a hen tomorrow”."
+    bases:
+      "meglio": { meaning: "better" }
+      "un": { meaning: "an; a" }
+      "uovo": { meaning: "egg" }
+      "oggi": { meaning: "today" }
+      "che": { meaning: "than" }
+      "una": { meaning: "an; a" }
+      "gallina": { meaning: "hen" }
+      "domani": { meaning: "tomorrow" }
+  "it-8507":
+    native: "sow the wind, reap the whirlwind"
+    notes:
+      "literal": "Literally, “(he) who sows wind gathers tempest”."
+    bases:
+      "chi": { meaning: "who, whom; whoever" }
+      "semina": { meaning: "to sow; to seed" }
+      "vento": { meaning: "wind (movement of air caused by differences in atmospheric pressure)" }
+      "raccoglie": { meaning: "to pick up, glean" }
+      "tempesta": { meaning: "storm, tempest" }
+  "it-8508":
+    native: "revenge is a dish best served cold"
+    bases:
+      "la": { meaning: "the" }
+      "vendetta": { meaning: "revenge, vengeance" }
+      "è": { meaning: "to be" }
+      "un": { meaning: "an; a" }
+      "piatto": { meaning: "plate" }
+      "che": { meaning: "who, whom, which, that" }
+      "va": { meaning: "to go" }
+      "servito": { meaning: "to serve (in all senses)" }
+      "freddo": { meaning: "cold" }
+  "it-8509":
+    native: "better late than never"
+    notes:
+      "literal": "Literally, “better late than never”."
+    bases:
+      "meglio": { meaning: "better" }
+      "tardi": { meaning: "late" }
+      "che": { meaning: "than" }
+      "mai": { meaning: "never" }
+  "it-8510":
+    native: "forewarned is forearmed"
+    notes:
+      "literal": "Literally, “warned man, half saved”."
+    bases:
+      "uomo": { meaning: "person, man (human being)" }
+      "avvisato": { meaning: "alerted, informed" }
+      "mezzo": { meaning: "half, middle" }
+      "salvato": { meaning: "to save, rescue, retrieve, deliver" }
+  "it-8511":
+    native: "promise is debt"
+    bases:
+      "ogni": { meaning: "each, every" }
+      "promessa": { meaning: "promise" }
+      "è": { meaning: "to be" }
+      "debito": { meaning: "debt" }
+  "it-8512":
+    native: "live by the sword, die by the sword (one who uses violence can expect a violent response)"
+    bases:
+      "chi": { meaning: "who, whom; whoever" }
+      "di": { meaning: "by, of, ’s" }
+      "spada": { meaning: "sword" }
+      "ferisce": { meaning: "to wound, to injure, to hurt" }
+      "perisce": { meaning: "to die, perish" }
+  "it-8513":
+    native: "all's well that ends well"
+    bases:
+      "tutto": { meaning: "all" }
+      "è": { meaning: "to be" }
+      "bene": { meaning: "well, nicely, OK, right" }
+      "quel": { meaning: "that, those" }
+      "che": { meaning: "who, whom, which, that" }
+      "finisce": { meaning: "to finish" }
+  "it-8514":
+    native: "all's fair in love and war"
+    notes:
+      "literal": "Literally, “in love and in war everything is permitted.”."
+    bases:
+      "in": { meaning: "in" }
+      "amore": { meaning: "love" }
+      "e": { meaning: "and" }
+      "guerra": { meaning: "war, warfare" }
+      "tutto": { meaning: "all" }
+      "è": { meaning: "to be" }
+      "lecito": { meaning: "allowed" }
+  "it-8515":
+    native: "where there's a will, there's a way"
+    notes:
+      "literal": "Literally, “wanting is being able to”."
+    bases:
+      "volere": { meaning: "to want" }
+      "è": { meaning: "to be" }
+      "potere": { meaning: "can, could; to be able to" }
+  "it-8516":
+    native: "nothing ventured, nothing gained; no pain, no gain; faint heart never won fair lady (to achieve a goal, you have to take risks)"
+    notes:
+      "literal": "Literally, “who doesn't risk doesn't gnaw”."
+    bases:
+      "chi": { meaning: "who, whom; whoever" }
+      "non": { meaning: "not" }
+      "risica": { meaning: "to risk, to jeopardize" }
+      "rosica": { meaning: "to gnaw, nibble" }
+  "it-8517":
+    native: "he who laughs last laughs best"
+    notes:
+      "literal": "Literally, “(he) laughs well who laughs last.”."
+    bases:
+      "ride": { meaning: "to laugh" }
+      "bene": { meaning: "well, nicely, OK, right" }
+      "chi": { meaning: "who, whom; whoever" }
+      "ultimo": { meaning: "last" }
+  "it-8518":
+    native: "see Naples and die (nothing compares to the beauty of Naples, so you can die after you've seen it)"
+    bases:
+      "vedi": { meaning: "to see" }
+      "Napoli": { meaning: "Naples (a port city and comune, the capital of the Metropolitan City of Naples and the region of Campania, Italy)" }
+      "e": { meaning: "and" }
+      "poi": { meaning: "then" }
+      "muori": { meaning: "to die" }
+  "it-8519":
+    native: "time is money"
+    bases:
+      "il": { meaning: "the" }
+      "tempo": { meaning: "time" }
+      "è": { meaning: "to be" }
+      "moneta": { meaning: "coin" }
+  "it-8520":
+    native: "all roads lead to Rome (different paths can take to the same goal)"
+    bases:
+      "tutte": { meaning: "all" }
+      "le": { meaning: "the" }
+      "strade": { meaning: "road, way, street" }
+      "portano": { meaning: "to bring, fetch, take, carry" }
+      "a": { meaning: "to" }
+      "Roma": { meaning: "Rome (a major city, the capital of Italy and the Italian region of Lazio, located on the Tiber River" }
+  "it-8521":
+    native: "one should not be surprised by how different someone else's culture and traditions might be, and should therefore accept them"
+    notes:
+      "literal": "Literally, “country you go (to), customs you find”."
+    bases:
+      "paese": { meaning: "country (nation)" }
+      "che": { meaning: "who, whom, which, that" }
+      "vai": { meaning: "to go" }
+      "usanze": { meaning: "custom, tradition, (plural) ways" }
+      "trovi": { meaning: "to find" }
+  "it-8522":
+    native: "like father, like son, chip off the old block (a son will have traits similar to his father)"
+    notes:
+      "literal": "Literally, “such a father, such a son”."
+    bases:
+      "tale": { meaning: "such" }
+      "padre": { meaning: "father" }
+      "figlio": { meaning: "son" }
+  "it-8523":
+    native: "man shall not live by bread alone"
+    bases:
+      "non": { meaning: "not" }
+      "di": { meaning: "by, of, ’s" }
+      "solo": { meaning: "alone, by oneself, unattended" }
+      "pane": { meaning: "bread" }
+      "vive": { meaning: "to live; to be alive" }
+      "l'uomo": { meaning: "person, man (human being)" }
+  "it-8524":
+    native: "the apple doesn't fall far from the tree"
+    bases:
+      "la": { meaning: "the" }
+      "mela": { meaning: "apple (fruit)" }
+      "non": { meaning: "not" }
+      "cade": { meaning: "to fall" }
+      "lontano": { meaning: "distant" }
+      "dall'albero": { meaning: "tree (all senses)" }
+  "it-8525":
+    native: "bad things come in threes"
+    notes:
+      "literal": "Literally, “there is no two without three”."
+    bases:
+      "non": { meaning: "not" }
+      "c'è": { meaning: "to be at a place, to be there" }
+      "due": { meaning: "two" }
+      "senza": { meaning: "without, -less" }
+      "tre": { meaning: "three" }
+  "it-8526":
+    native: "one swallow does not a summer make"
+    notes:
+      "literal": "Literally, “one swallow doesn't make a spring”."
+    bases:
+      "una": { meaning: "an; a" }
+      "rondine": { meaning: "swallow" }
+      "non": { meaning: "not" }
+      "fa": { meaning: "to do" }
+      "primavera": { meaning: "spring (season)" }
+  "it-8527":
+    native: "sometimes there's a blessing in disguise or silver lining"
+    notes:
+      "literal": "Literally, “not all the evil comes to harm”."
+    bases:
+      "non": { meaning: "not" }
+      "tutto": { meaning: "all" }
+      "il": { meaning: "the" }
+      "male": { meaning: "evil, harm" }
+      "viene": { meaning: "to come" }
+      "per": { meaning: "for" }
+      "nuocere": { meaning: "to harm, injure or damage" }
+  "it-8528":
+    native: "empty vessels make the most sound"
+    bases:
+      "zucca": { meaning: "pumpkin" }
+      "vuota": { meaning: "empty, vacant" }
+      "fa": { meaning: "to do" }
+      "rumore": { meaning: "noise, sound" }
+  "it-8529":
+    native: "translators are traitors; a text can never be translated without some loss of nuance"
+    bases:
+      "traduttori": { meaning: "interpreter, translator" }
+      "traditori": { meaning: "traitor" }
