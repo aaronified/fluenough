@@ -1,0 +1,74 @@
+# Sources read: 9 phrases, each taken from a Swahili sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-13) with its English translation
+schema: 1
+id: "sw-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["that"]
+  entries:
+    - lemma: "kusema"
+      key: "sema-kwamba"
+      ipa: "kuˈsema"
+      forms:
+        "that": "alisema kwamba"
+      ipas:
+        "that": "aliˈsema ˈkwamba"
+    - lemma: "kujua"
+      key: "jua-kwamba"
+      ipa: "kuˈdʒua"
+      forms:
+        "that": "najua kwamba"
+      ipas:
+        "that": "naˈdʒua ˈkwamba"
+    - lemma: "kukumbuka"
+      key: "kumbuka-kwamba"
+      ipa: "kukuˈmbuka"
+      forms:
+        "that": "kumbuka kwamba"
+      ipas:
+        "that": "kuˈmbuka ˈkwamba"
+    - lemma: "kusikia"
+      key: "sikia-kwamba"
+      ipa: "kusiˈkia"
+      forms:
+        "that": "kusikia kwamba"
+      ipas:
+        "that": "kusiˈkia ˈkwamba"
+    - lemma: "kudhani"
+      key: "dhani-kwamba"
+      ipa: "kuˈðani"
+      forms:
+        "that": "nilidhani kwamba"
+      ipas:
+        "that": "niliˈðani ˈkwamba"
+    - lemma: "kuahidi"
+      key: "ahidi-kwamba"
+      ipa: "kuaˈhidi"
+      forms:
+        "that": "ninaahidi kwamba"
+      ipas:
+        "that": "ninaaˈhidi ˈkwamba"
+    - lemma: "kuapa"
+      key: "apa-kwamba"
+      ipa: "kuˈapa"
+      forms:
+        "that": "kuapa kwamba"
+      ipas:
+        "that": "kuˈapa ˈkwamba"
+    - lemma: "kutangaza"
+      key: "tangaza-kwamba"
+      ipa: "kutaˈŋɡaza"
+      forms:
+        "that": "ilitangaza kwamba"
+      ipas:
+        "that": "ilitaˈŋɡaza ˈkwamba"
+    - lemma: "kuona"
+      key: "ona-kwamba"
+      ipa: "kuˈona"
+      forms:
+        "that": "niliona kwamba"
+      ipas:
+        "that": "niliˈona ˈkwamba"

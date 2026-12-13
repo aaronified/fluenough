@@ -1,0 +1,32 @@
+schema: 1
+id: "sw-en-grammar-negative-past"
+kind: "layer"
+core: "sw-grammar-negative-past"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The negative past: -ku-"
+description: "10 entries, each taken from the English Wiktionary conjugation tables of the verbs (kaikki.org dump of 2026-12-13) and the en.wikipedia.org page 'Swahili grammar'. Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The negative past: -ku-"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "i": "I"
+    "you": "you (one person)"
+    "he-she": "he or she"
+    "we": "we"
+    "you-pl": "you (more than one)"
+    "they": "they"
+  entries:
+    "la-neg-past": "to eat; negative past: negative subject + ku + stem"
+    "nywa-neg-past": "to drink; negative past: negative subject + ku + stem"
+    "enda-neg-past": "to go; negative past: negative subject + ku + stem"
+    "soma-neg-past": "to read; negative past: negative subject + ku + stem"
+    "andika-neg-past": "to write; negative past: negative subject + ku + stem"
+    "lala-neg-past": "to sleep; negative past: negative subject + ku + stem"
+    "ona-neg-past": "to see, to find; negative past: negative subject + ku + stem"
+    "kaa-neg-past": "to sit; negative past: negative subject + ku + stem"
+    "sema-neg-past": "to say, speak; negative past: negative subject + ku + stem"
+    "penda-neg-past": "to love, like; negative past: negative subject + ku + stem"
+  notes: "Swahili negates a verb with a negative subject prefix in place of the positive one: si- (I), hu- (you), ha- (he or she), hatu- (we), ham- (you, many), hawa- (they). The negative past adds -ku- after it: ha-ku-soma, he or she did not read. A one-syllable stem has its ku already (hakula). Each form is the negative subject and the string the verb's Wiktionary table gives (negative subject concord + -kula)."
