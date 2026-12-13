@@ -1,0 +1,63 @@
+# The people behind the German culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
+# Dates are the years of birth and death. The eras follow the usual German literary periods.
+# No pictures: none has a licence checked yet.
+schema: 1
+kind: "creators"
+id: "creators-de"
+language: "de"
+license: "CC-BY-SA-4.0"
+eras:
+  - id: "klassik-romantik"
+    name: { de: "Klassik und Romantik", en: "Classicism and Romanticism" }
+    from: 1750
+    to: 1850
+  - id: "spaetes-neunzehntes-jahrhundert"
+    name: { de: "Spätes neunzehntes Jahrhundert", en: "Late nineteenth century" }
+    from: 1850
+    to: 1914
+creators:
+  - id: "de-johann-wolfgang-von-goethe"
+    name:
+      de: { text: "Johann Wolfgang von Goethe", ipa: "joˈhan ˈvɔlfɡaŋ fɔn ˈɡøːtə" }
+      en: { text: "Johann Wolfgang von Goethe" }
+    born: 1749
+    died: 1832
+    era: "klassik-romantik"
+    bio:
+      en: "Johann Wolfgang von Goethe was a poet, playwright and scientist, born in Frankfurt. He wrote Faust, a play in two parts, and lived much of his life in Weimar, where he died in 1832."
+  - id: "de-heinrich-heine"
+    name:
+      de: { text: "Heinrich Heine", ipa: "ˈhaɪnʁɪç ˈhaɪnə" }
+      en: { text: "Heinrich Heine" }
+    born: 1797
+    died: 1856
+    era: "klassik-romantik"
+    bio:
+      en: "Heinrich Heine was a poet and writer, born in Düsseldorf. His Buch der Lieder appeared in 1827. He lived his last years in Paris, where he died in 1856."
+  - id: "de-friedrich-nietzsche"
+    name:
+      de: { text: "Friedrich Nietzsche", ipa: "ˈfʁiːdʁɪç ˈniːtʃə" }
+      en: { text: "Friedrich Nietzsche" }
+    born: 1844
+    died: 1900
+    era: "spaetes-neunzehntes-jahrhundert"
+    bio:
+      en: "Friedrich Nietzsche was a philosopher and writer, born in Röcken. He wrote Also sprach Zarathustra between 1883 and 1885. He died in Weimar in 1900."
+  - id: "de-jacob-grimm"
+    name:
+      de: { text: "Jacob Grimm", ipa: "ˈjaːkɔp ˈɡʁɪm" }
+      en: { text: "Jacob Grimm" }
+    born: 1785
+    died: 1863
+    era: "klassik-romantik"
+    bio:
+      en: "Jacob Grimm was a scholar of language, born in Hanau. With his brother Wilhelm he collected the Kinder- und Hausmärchen, first published in 1812 and 1815. He died in Berlin in 1863."
+  - id: "de-wilhelm-grimm"
+    name:
+      de: { text: "Wilhelm Grimm", ipa: "ˈvɪlhɛlm ˈɡʁɪm" }
+      en: { text: "Wilhelm Grimm" }
+    born: 1786
+    died: 1859
+    era: "klassik-romantik"
+    bio:
+      en: "Wilhelm Grimm was a scholar and writer, born in Hanau. With his brother Jacob he collected the Kinder- und Hausmärchen and prepared its later editions. He died in Berlin in 1859."
