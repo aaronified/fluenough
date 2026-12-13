@@ -420,7 +420,8 @@ units:
   # A2: the themes and grammar of the CEFR's A2, each its words, its rules,
   # then its sentences; the connective endings, the formal and casual
   # speech levels, the irregular verbs and the rest of the sound changes.
-  - planned: { id: "ko-daily-life", theme: "daily-life", words: 45 }
+  - decks: ["ko-daily-life", "*"]
+    words: 42
     listening_passages:
       - { id: "a-normal-day", text: { "en": "Someone talks through an ordinary working day" } }
     reading_passages:
@@ -430,12 +431,14 @@ units:
       - { id: "and-then", text: { "en": "Telling a morning in order with go: I got up, washed and went out" } }
     reading_passages:
       - { id: "morning-steps", text: { "en": "A short text joining the steps of a morning" } }
-  - planned: { id: "ko-calendar", theme: "calendar", words: 40 }
+  - decks: ["ko-calendar", "*"]
+    words: 39
     listening_passages:
       - { id: "making-a-date", text: { "en": "Fixing a day and a time with a friend" } }
     reading_passages:
       - { id: "wall-calendar", text: { "en": "A wall calendar with appointments" } }
-  - planned: { id: "ko-seasons", theme: "seasons", words: 40 }
+  - decks: ["ko-seasons", "*"]
+    words: 28
     listening_passages:
       - { id: "autumn-leaves-plans", text: { "en": "Friends plan a walk to see the autumn leaves" } }
     reading_passages:
@@ -445,7 +448,8 @@ units:
       - { id: "what-are-you-doing", text: { "en": "Saying what you are doing right now" } }
     reading_passages:
       - { id: "chat-messages", text: { "en": "A few chat messages about what each person is doing" } }
-  - planned: { id: "ko-clothes", theme: "clothes", words: 40 }
+  - decks: ["ko-clothes", "*"]
+    words: 36
     listening_passages:
       - { id: "choosing-a-shirt", text: { "en": "Choosing a colour and a size in a clothes shop" } }
     reading_passages:
@@ -455,12 +459,14 @@ units:
       - { id: "but-and-so", text: { "en": "Joining two sentences: but (jiman), and the softer 'and, but' of neunde" } }
     reading_passages:
       - { id: "short-blog-post", text: { "en": "A short blog post about a weekend" } }
-  - planned: { id: "ko-animals", theme: "animals", words: 35 }
+  - decks: ["ko-animals", "*"]
+    words: 34
     listening_passages:
       - { id: "a-zoo-visit", text: { "en": "A child names the animals seen at a zoo" } }
     reading_passages:
       - { id: "zoo-board", text: { "en": "A zoo board with each animal and what it eats" } }
-  - planned: { id: "ko-weather", theme: "weather", words: 40 }
+  - decks: ["ko-weather", "*"]
+    words: 39
     listening_passages:
       - { id: "weather-forecast", text: { "en": "A radio forecast: sun, rain, the summer monsoon, yellow dust" } }
     reading_passages:
@@ -470,7 +476,8 @@ units:
       - { id: "on-the-subway", text: { "en": "Subway and airport announcements in the formal style: this stop is, please take care" } }
     reading_passages:
       - { id: "formal-notice", text: { "en": "A formal notice in a building, written in hamnida forms" } }
-  - planned: { id: "ko-things", theme: "things", words: 50 }
+  - decks: ["ko-things", "*"]
+    words: 48
     listening_passages:
       - { id: "packing-for-a-trip", text: { "en": "Two people pack a bag for a trip" } }
     reading_passages:
@@ -480,7 +487,8 @@ units:
       - { id: "hard-and-breathy", text: { "en": "Consonants said tense after a final k, t or p (hakgyo said hakkyo), and breathy beside h (joh-da said jota, chuk-ha said chuka)" } }
     reading_passages:
       - { id: "sound-change-table", text: { "en": "A table of words as spelled and as said" } }
-  - planned: { id: "ko-shopping", theme: "shopping", words: 50 }
+  - decks: ["ko-shopping", "*"]
+    words: 29
     listening_passages:
       - { id: "asking-the-price", text: { "en": "Asking about price and size in a department store" } }
     reading_passages:
@@ -490,12 +498,14 @@ units:
       - { id: "why-were-you-late", text: { "en": "Giving reasons: I was late because the bus did not come, so let's go now" } }
     reading_passages:
       - { id: "apology-message", text: { "en": "A short message apologising and giving the reason" } }
-  - planned: { id: "ko-eating-out", theme: "eating-out", words: 50 }
+  - decks: ["ko-eating-out", "*"]
+    words: 20
     listening_passages:
       - { id: "at-a-barbecue-restaurant", text: { "en": "Ordering at a Korean barbecue restaurant and asking for the bill" } }
     reading_passages:
       - { id: "kiosk-screen", text: { "en": "The buttons of a restaurant's ordering kiosk" } }
-  - planned: { id: "ko-cooking", theme: "cooking", words: 45 }
+  - decks: ["ko-cooking", "*"]
+    words: 30
     listening_passages:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes doenjang stew" } }
     reading_passages:
@@ -510,12 +520,14 @@ units:
       - { id: "may-i-sit-here", text: { "en": "Asking whether you may sit, take photos and eat here, and being told no" } }
     reading_passages:
       - { id: "temple-rules", text: { "en": "The rules on a sign at a temple gate" } }
-  - planned: { id: "ko-school", theme: "school", words: 50 }
+  - decks: ["ko-school", "*"]
+    words: 49
     listening_passages:
       - { id: "school-day", text: { "en": "A pupil describes the school day" } }
     reading_passages:
       - { id: "class-timetable", text: { "en": "A school timetable" } }
-  - planned: { id: "ko-hobbies", theme: "hobbies", words: 50 }
+  - decks: ["ko-hobbies", "*"]
+    words: 46
     listening_passages:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they like doing at weekends" } }
     reading_passages:
@@ -530,12 +542,14 @@ units:
       - { id: "which-is-better", text: { "en": "Two friends compare two phones, and pick the best" } }
     reading_passages:
       - { id: "two-cities", text: { "en": "A short text comparing Seoul and Busan" } }
-  - planned: { id: "ko-music", theme: "music", words: 40 }
+  - decks: ["ko-music", "*"]
+    words: 39
     listening_passages:
       - { id: "at-the-noraebang", text: { "en": "Friends choose songs at a singing room (noraebang)" } }
     reading_passages:
       - { id: "concert-flyer", text: { "en": "A flyer for a concert" } }
-  - planned: { id: "ko-sports", theme: "sports", words: 45 }
+  - decks: ["ko-sports", "*"]
+    words: 44
     listening_passages:
       - { id: "baseball-talk", text: { "en": "Friends talk about a baseball game" } }
     reading_passages:
@@ -545,7 +559,8 @@ units:
       - { id: "oh-its-cold", text: { "en": "Noticing (it's cold, isn't it), checking (you're a student, right?) and promising (I'll call you)" } }
     reading_passages:
       - { id: "group-chat", text: { "en": "A group chat planning a dinner, with its small sentence endings" } }
-  - planned: { id: "ko-illness", theme: "illness", words: 40 }
+  - decks: ["ko-illness", "*"]
+    words: 38
     listening_passages:
       - { id: "a-cold-and-a-fever", text: { "en": "Telling a friend you have a cold and a fever" } }
     reading_passages:
@@ -555,12 +570,14 @@ units:
       - { id: "you-should-rest", text: { "en": "A doctor says what you must do and what you had better do" } }
     reading_passages:
       - { id: "clinic-advice", text: { "en": "A clinic's advice sheet" } }
-  - planned: { id: "ko-chores", theme: "chores", words: 35 }
+  - decks: ["ko-chores", "*"]
+    words: 29
     listening_passages:
       - { id: "cleaning-day", text: { "en": "Family members share the cleaning" } }
     reading_passages:
       - { id: "recycling-calendar", text: { "en": "An apartment block's calendar for sorting rubbish and recycling" } }
-  - planned: { id: "ko-appearance", theme: "appearance", words: 40 }
+  - decks: ["ko-appearance", "*"]
+    words: 39
     listening_passages:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
     reading_passages:
@@ -570,7 +587,8 @@ units:
       - { id: "the-tall-man", text: { "en": "Describing people and things before the noun: the tall man, the person who is eating" } }
     reading_passages:
       - { id: "room-adverts", text: { "en": "Short adverts describing rooms: a quiet room, a room that gets the sun" } }
-  - planned: { id: "ko-verbs-3", theme: "verbs-3", words: 60 }
+  - decks: ["ko-verbs-3", "*"]
+    words: 59
     listening_passages:
       - { id: "a-busy-day", text: { "en": "Someone lists everything they did in a day" } }
     reading_passages:
@@ -580,7 +598,8 @@ units:
       - { id: "have-you-ever", text: { "en": "Asking whether you have ever been to Jeju, and saying you will try it" } }
     reading_passages:
       - { id: "experience-survey", text: { "en": "A short survey about experiences" } }
-  - planned: { id: "ko-phone", theme: "phone", words: 35 }
+  - decks: ["ko-phone", "*"]
+    words: 34
     listening_passages:
       - { id: "phone-call", text: { "en": "A phone call to arrange a meeting" } }
     reading_passages:
@@ -590,7 +609,8 @@ units:
       - { id: "hot-and-listen", text: { "en": "Verbs whose stems change: deowoyo from deopda, deureoyo from deutda, mollayo from moreuda" } }
     reading_passages:
       - { id: "irregular-verb-table", text: { "en": "A table of the common irregular verbs and their polite forms" } }
-  - planned: { id: "ko-journey", theme: "journey", words: 55 }
+  - decks: ["ko-journey", "*"]
+    words: 41
     listening_passages:
       - { id: "ktx-ticket", text: { "en": "Buying a high-speed train ticket at the counter" } }
     reading_passages:
@@ -600,12 +620,14 @@ units:
       - { id: "if-it-rains", text: { "en": "Saying what you will do if it rains, and going somewhere to do something" } }
     reading_passages:
       - { id: "trip-plan", text: { "en": "A plan for a day out, with what to do if it rains" } }
-  - planned: { id: "ko-nature", theme: "nature", words: 40 }
+  - decks: ["ko-nature", "*"]
+    words: 40
     listening_passages:
       - { id: "a-walk-in-the-hills", text: { "en": "Two people describe a hike up a mountain" } }
     reading_passages:
       - { id: "park-signs", text: { "en": "Signs in a national park" } }
-  - planned: { id: "ko-adjectives-2", theme: "adjectives-2", words: 50 }
+  - decks: ["ko-adjectives-2", "*"]
+    words: 49
     listening_passages:
       - { id: "describing-a-room", text: { "en": "Describing a rented room" } }
     reading_passages:
@@ -615,7 +637,8 @@ units:
       - { id: "talking-with-friends", text: { "en": "Old friends talk casually, and agree to drop the polite yo" } }
     reading_passages:
       - { id: "casual-messages", text: { "en": "Casual messages between friends, in banmal" } }
-  - planned: { id: "ko-workplace", theme: "workplace", words: 45 }
+  - decks: ["ko-workplace", "*"]
+    words: 45
     listening_passages:
       - { id: "first-day-at-work", text: { "en": "A new colleague's first day at the office" } }
     reading_passages:
@@ -630,7 +653,8 @@ units:
       - { id: "more-said-than-spelled", text: { "en": "The last sound changes: gachi spelled gat-i, Silla spelled sin-ra, and an n added in words like hannyeoreum" } }
     reading_passages:
       - { id: "place-name-signs", text: { "en": "Road signs with place names spelled one way and said another" } }
-  - planned: { id: "ko-geography", theme: "geography", words: 40 }
+  - decks: ["ko-geography", "*"]
+    words: 19
     listening_passages:
       - { id: "provinces-and-cities", text: { "en": "Naming Korea's provinces, mountains, rivers and main cities" } }
     reading_passages:
