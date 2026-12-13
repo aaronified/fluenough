@@ -1,0 +1,181 @@
+schema: 1
+id: "el-health"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "health"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5315"
+    target: "πόνος"
+    reading: "pónos"
+    ipa: "ˈponos"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Σήκωσα το βαρύ τραπέζι και τώρα έχω πόνους στη μέση.", reading: "síkosa to varý trapézi kai tóra écho pónous sti mési.", ipa: "ˈsikosa to vaˈɾi tɾaˈpezi ke ˈtoɾa ˈexo ˈponus sti ˈmesi", source: "tatoeba:11498325", bases: [{ word: "Σήκωσα", base: "σηκώνω", reading: "sikóno" }, { word: "το", base: "ο", reading: "o" }, { word: "βαρύ", base: "βαρύς", reading: "varýs" }, { word: "τραπέζι", base: "τραπέζι", reading: "trapézi" }, { word: "και", base: "και", reading: "kai" }, { word: "τώρα", base: "τώρα", reading: "tóra" }, { word: "έχω", base: "έχω", reading: "écho" }, { word: "πόνους", base: "πόνος", reading: "pónos" }, { word: "στη", base: "σε", reading: "se" }, { word: "μέση", base: "μέση", reading: "mési" }] }
+      - { target: "Σήκωσα το βαρύ τραπέζι, και τώρα έχω πόνο στην πλάτη.", reading: "síkosa to varý trapézi, kai tóra écho póno stin pláti.", ipa: "ˈsikosa to vaˈɾi tɾaˈpezi ke ˈtoɾa ˈexo ˈpono stin ˈplati", source: "tatoeba:11498286", bases: [{ word: "Σήκωσα", base: "σηκώνω", reading: "sikóno" }, { word: "το", base: "ο", reading: "o" }, { word: "βαρύ", base: "βαρύς", reading: "varýs" }, { word: "τραπέζι", base: "τραπέζι", reading: "trapézi" }, { word: "και", base: "και", reading: "kai" }, { word: "τώρα", base: "τώρα", reading: "tóra" }, { word: "έχω", base: "έχω", reading: "écho" }, { word: "πόνο", base: "πόνος", reading: "pónos" }, { word: "στην", base: "σε", reading: "se" }, { word: "πλάτη", base: "πλάτη", reading: "pláti" }] }
+  - id: "el-5316"
+    target: "καρκίνος"
+    reading: "karkínos"
+    ipa: "kaɾˈkinos"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είναι καρκίνος;", reading: "eínai karkínos?", ipa: "ˈine kaɾˈkinos", source: "tatoeba:5413578", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "καρκίνος", base: "καρκίνος", reading: "karkínos" }] }
+      - { target: "Η θεία μου πέθανε από καρκίνο του πνεύμονα.", reading: "i theía mou péthane apó karkíno tou pnévmona.", ipa: "i ˈθia mu ˈpeθane aˈpo kaɾˈkino tu ˈpnevmona", source: "tatoeba:2405284", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "θεία", base: "θεία", reading: "theía" }, { word: "μου", base: "μου", reading: "mou" }, { word: "πέθανε", base: "πεθαίνω", reading: "pethaíno" }, { word: "από", base: "από", reading: "apó" }, { word: "καρκίνο", base: "καρκίνος", reading: "karkínos" }, { word: "του", base: "ο", reading: "o" }, { word: "πνεύμονα", base: "πνεύμονας", reading: "pnévmonas" }] }
+  - id: "el-5317"
+    target: "ζωντανός"
+    reading: "zontanós"
+    ipa: "zondaˈnos"
+    pos: "adj"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είσαι ζωντανή;", reading: "eísai zontaní?", ipa: "ˈise zondaˈni", source: "tatoeba:5592296", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "ζωντανή", base: "ζωντανός", reading: "zontanós" }] }
+      - { target: "Δεν είναι ζωντανά.", reading: "den eínai zontaná.", ipa: "ðen ˈine zondaˈna", source: "tatoeba:5564529", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ζωντανά", base: "ζωντανός", reading: "zontanós" }] }
+      - { target: "Είσαι ακόμα ζωντανή.", reading: "eísai akóma zontaní.", ipa: "ˈise aˈkoma zondaˈni", source: "tatoeba:5593098", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "ακόμα", base: "ακόμα", reading: "akóma" }, { word: "ζωντανή", base: "ζωντανός", reading: "zontanós" }] }
+  - id: "el-5318"
+    target: "δίαιτα"
+    reading: "díaita"
+    ipa: "ˈðieta"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κάνω δίαιτα.", reading: "káno díaita.", ipa: "ˈkano ˈðieta", source: "tatoeba:1319398", bases: [{ word: "Κάνω", base: "κάνω", reading: "káno" }, { word: "δίαιτα", base: "δίαιτα", reading: "díaita" }] }
+      - { target: "Κάνει δίαιτα.", reading: "kánei díaita.", ipa: "ˈkani ˈðieta", source: "tatoeba:1320845", bases: [{ word: "Κάνει", base: "κάνω", reading: "káno" }, { word: "δίαιτα", base: "δίαιτα", reading: "díaita" }] }
+      - { target: "Κάνουμε δίαιτα.", reading: "kánoume díaita.", ipa: "ˈkanume ˈðieta", source: "tatoeba:5633491", bases: [{ word: "Κάνουμε", base: "κάνω", reading: "káno" }, { word: "δίαιτα", base: "δίαιτα", reading: "díaita" }] }
+  - id: "el-5319"
+    target: "ατύχημα"
+    reading: "atýchima"
+    ipa: "aˈtixima"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ήταν ατύχημα.", reading: "ítan atýchima.", ipa: "ˈitan aˈtixima", source: "tatoeba:3365174", bases: [{ word: "Ήταν", base: "είμαι", reading: "eímai" }, { word: "ατύχημα", base: "ατύχημα", reading: "atýchima" }] }
+      - { target: "Είχε ένα ατύχημα.", reading: "eíche éna atýchima.", ipa: "ˈixe ˈena aˈtixima", source: "tatoeba:5520535", bases: [{ word: "Είχε", base: "έχω", reading: "écho" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "ατύχημα", base: "ατύχημα", reading: "atýchima" }] }
+      - { target: "Αυτό δεν ήταν ατύχημα.", reading: "aftó den ítan atýchima.", ipa: "afˈto ðen ˈitan aˈtixima", source: "tatoeba:5398474", bases: [{ word: "Αυτό", base: "αυτό", reading: "aftó" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "ήταν", base: "είμαι", reading: "eímai" }, { word: "ατύχημα", base: "ατύχημα", reading: "atýchima" }] }
+  - id: "el-5320"
+    target: "ασθενοφόρο"
+    reading: "asthenofóro"
+    ipa: "asθenoˈfoɾo"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Το ασθενοφόρο ήρθε γρήγορα.", reading: "to asthenofóro írthe grígora.", ipa: "to asθenoˈfoɾo ˈiɾθe ˈɣɾiɣoɾa", source: "tatoeba:11497237", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "ασθενοφόρο", base: "ασθενοφόρο", reading: "asthenofóro" }, { word: "ήρθε", base: "έρχομαι", reading: "érchomai" }, { word: "γρήγορα", base: "γρήγορα", reading: "grígora" }] }
+      - { target: "Το ασθενοφόρο έφτασε γρήγορα.", reading: "to asthenofóro éftase grígora.", ipa: "to asθenoˈfoɾo ˈeftase ˈɣɾiɣoɾa", source: "tatoeba:11497238", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "ασθενοφόρο", base: "ασθενοφόρο", reading: "asthenofóro" }, { word: "έφτασε", base: "φτάνω", reading: "ftáno" }, { word: "γρήγορα", base: "γρήγορα", reading: "grígora" }] }
+  - id: "el-5321"
+    target: "ανάρρωση"
+    reading: "anárrosi"
+    ipa: "aˈnaɾosi"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Καλή ανάρρωση!", reading: "kalí anárrosi!", ipa: "kaˈli aˈnaɾosi", source: "tatoeba:1340960", bases: [{ word: "Καλή", base: "καλός", reading: "kalós" }, { word: "ανάρρωση", base: "ανάρρωση", reading: "anárrosi" }] }
+      - { target: "Δυστυχώς δεν γνωρίζουμε τον αριθμό αναρρώσεων.", reading: "dystychós den gnorízoume ton arithmó anarróseon.", ipa: "ðistiˈxos ðen ɣnoˈɾizume ton aɾiθˈmo anaˈɾoseon", source: "tatoeba:9621238", bases: [{ word: "Δυστυχώς", base: "δυστυχώς", reading: "dystychós" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "γνωρίζουμε", base: "γνωρίζω", reading: "gnorízo" }, { word: "τον", base: "ο", reading: "o" }, { word: "αριθμό", base: "αριθμός", reading: "arithmós" }, { word: "αναρρώσεων", base: "ανάρρωση", reading: "anárrosi" }] }
+  - id: "el-5322"
+    target: "τσιγάρο"
+    reading: "tsigáro"
+    ipa: "tsiˈɣaɾo"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μυρίζεις καπνό τσιγάρου.", reading: "myrízeis kapnó tsigárou.", ipa: "miˈɾizis kapˈno tsiˈɣaɾu", source: "tatoeba:12299121", bases: [{ word: "Μυρίζεις", base: "μυρίζω", reading: "myrízo" }, { word: "καπνό", base: "καπνός", reading: "kapnós" }, { word: "τσιγάρου", base: "τσιγάρο", reading: "tsigáro" }] }
+      - { target: "Έλα να πιούμε ένα τσιγάρο.", reading: "éla na pioúme éna tsigáro.", ipa: "ˈela na ˈpjume ˈena tsiˈɣaɾo", source: "tatoeba:1289958", bases: [{ word: "Έλα", base: "έρχομαι", reading: "érchomai" }, { word: "να", base: "να", reading: "na" }, { word: "πιούμε", base: "πίνω", reading: "píno" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "τσιγάρο", base: "τσιγάρο", reading: "tsigáro" }] }
+      - { target: "Καπνίζει είκοσι τσιγάρα την ημέρα.", reading: "kapnízei eíkosi tsigára tin iméra.", ipa: "kapˈnizi ˈikosi tsiˈɣaɾa tin iˈmeɾa", source: "tatoeba:3741352", bases: [{ word: "Καπνίζει", base: "καπνίζω", reading: "kapnízo" }, { word: "είκοσι", base: "είκοσι", reading: "eíkosi" }, { word: "τσιγάρα", base: "τσιγάρο", reading: "tsigáro" }, { word: "την", base: "ο", reading: "o" }, { word: "ημέρα", base: "ημέρα", reading: "iméra" }] }
+  - id: "el-5323"
+    target: "φάρμακο"
+    reading: "fármako"
+    ipa: "ˈfaɾmako"
+    pos: "noun"
+    gender: "n"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είσαι σε κανένα φάρμακο αλλεργικός;", reading: "eísai se kanéna fármako alleryikós?", ipa: "ˈise se kaˈnena ˈfaɾmako aleɾʝiˈkos", source: "tatoeba:2411433", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "σε", base: "σε", reading: "se" }, { word: "κανένα", base: "κανένας", reading: "kanénas" }, { word: "φάρμακο", base: "φάρμακο", reading: "fármako" }, { word: "αλλεργικός", base: "αλλεργικός", reading: "alleryikós" }] }
+      - { target: "Τον συμβούλεψε να πάρει το φάρμακο.", reading: "ton symvoúlepse na párei to fármako.", ipa: "ton simˈvulepse na ˈpaɾi to ˈfaɾmako", source: "tatoeba:5466162", bases: [{ word: "Τον", base: "ο", reading: "o" }, { word: "συμβούλεψε", base: "συμβουλεύω", reading: "symvoulévo" }, { word: "να", base: "να", reading: "na" }, { word: "πάρει", base: "παίρνω", reading: "paírno" }, { word: "το", base: "ο", reading: "o" }, { word: "φάρμακο", base: "φάρμακο", reading: "fármako" }] }
+  - id: "el-5324"
+    target: "καπνός"
+    reading: "kapnós"
+    ipa: "kapˈnos"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μυρίζεις καπνό τσιγάρου.", reading: "myrízeis kapnó tsigárou.", ipa: "miˈɾizis kapˈno tsiˈɣaɾu", source: "tatoeba:12299121", bases: [{ word: "Μυρίζεις", base: "μυρίζω", reading: "myrízo" }, { word: "καπνό", base: "καπνός", reading: "kapnós" }, { word: "τσιγάρου", base: "τσιγάρο", reading: "tsigáro" }] }
+      - { target: "Βλέπεις τον μαύρο καπνό εκεί πέρα;", reading: "vlépeis ton mávro kapnó ekeí péra?", ipa: "ˈvlepis ton ˈmavɾo kapˈno eˈki ˈpeɾa", source: "tatoeba:12129961", bases: [{ word: "Βλέπεις", base: "βλέπω", reading: "vlépo" }, { word: "τον", base: "ο", reading: "o" }, { word: "μαύρο", base: "μαύρος", reading: "mávros" }, { word: "καπνό", base: "καπνός", reading: "kapnós" }, { word: "εκεί", base: "εκεί", reading: "ekeí" }, { word: "πέρα", base: "πέρα", reading: "péra" }] }
+  - id: "el-5325"
+    target: "συνταγή"
+    reading: "syntayí"
+    ipa: "sindaˈʝi"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν ξέρουν τη συνταγή εκείνου του γεύματος;", reading: "den xéroun ti syntayí ekeínou tou yévmatos?", ipa: "ðen ˈkseɾun ti sindaˈʝi eˈkinu tu ˈʝevmatos", source: "tatoeba:11154438", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "ξέρουν", base: "ξέρω", reading: "xéro" }, { word: "τη", base: "ο", reading: "o" }, { word: "συνταγή", base: "συνταγή", reading: "syntayí" }, { word: "εκείνου", base: "εκείνος", reading: "ekeínos" }, { word: "του", base: "ο", reading: "o" }, { word: "γεύματος", base: "γεύμα", reading: "yévma" }] }
+      - { target: "Δεν γνωρίζουν τη συνταγή για εκείνο το γεύμα;", reading: "den gnorízoun ti syntayí yia ekeíno to yévma?", ipa: "ðen ɣnoˈɾizun ti sindaˈʝi ʝa eˈkino to ˈʝevma", source: "tatoeba:11154425", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "γνωρίζουν", base: "γνωρίζω", reading: "gnorízo" }, { word: "τη", base: "ο", reading: "o" }, { word: "συνταγή", base: "συνταγή", reading: "syntayí" }, { word: "για", base: "για", reading: "yia" }, { word: "εκείνο", base: "εκείνο", reading: "ekeíno" }, { word: "το", base: "ο", reading: "o" }, { word: "γεύμα", base: "γεύμα", reading: "yévma" }] }
+  - id: "el-5326"
+    target: "νεκρός"
+    reading: "nekrós"
+    ipa: "neˈkɾos"
+    pos: "adj"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Νεκρός;", reading: "nekrós?", ipa: "neˈkɾos", source: "tatoeba:7767482", bases: [{ word: "Νεκρός", base: "νεκρός", reading: "nekrós" }] }
+      - { target: "Το σκυλί είναι νεκρό.", reading: "to skylí eínai nekró.", ipa: "to skiˈli ˈine neˈkɾo", source: "tatoeba:5593080", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "σκυλί", base: "σκύλος", reading: "skýlos" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "νεκρό", base: "νεκρός", reading: "nekrós" }] }
+      - { target: "Μόνο οι νεκροί έχουν δει το τέλος του πολέμου.", reading: "móno oi nekroí échoun dei to télos tou polémou.", ipa: "ˈmono i neˈkɾi ˈexun ði to ˈtelos tu poˈlemu", source: "tatoeba:12868018", bases: [{ word: "Μόνο", base: "μόνο", reading: "móno" }, { word: "οι", base: "ο", reading: "o" }, { word: "νεκροί", base: "νεκρός", reading: "nekrós" }, { word: "έχουν", base: "έχω", reading: "écho" }, { word: "δει", base: "βλέπω", reading: "vlépo" }, { word: "το", base: "ο", reading: "o" }, { word: "τέλος", base: "τέλος", reading: "télos" }, { word: "του", base: "ο", reading: "o" }, { word: "πολέμου", base: "πόλεμος", reading: "pólemos" }] }
+  - id: "el-5327"
+    target: "άσκηση"
+    reading: "áskisi"
+    ipa: "ˈaskisi"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Υπάρχουν δέκα ασκήσεις στο βιβλίο.", reading: "ypárchoun déka askíseis sto vivlío.", ipa: "iˈpaɾxun ˈðeka aˈskisis sto viˈvlio", source: "tatoeba:3701358", bases: [{ word: "Υπάρχουν", base: "υπάρχω", reading: "ypárcho" }, { word: "δέκα", base: "δέκα", reading: "déka" }, { word: "ασκήσεις", base: "άσκηση", reading: "áskisi" }, { word: "στο", base: "σε", reading: "se" }, { word: "βιβλίο", base: "βιβλίο", reading: "vivlío" }] }
+      - { target: "Ο γιατρός με συμβούλεψε να κάνω περισσότερη άσκηση.", reading: "o yiatrós me symvoúlepse na káno perissóteri áskisi.", ipa: "o ʝaˈtɾos me simˈvulepse na ˈkano peɾiˈsoteɾi ˈaskisi", source: "tatoeba:12340098", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "γιατρός", base: "γιατρός", reading: "yiatrós" }, { word: "με", base: "με", reading: "me" }, { word: "συμβούλεψε", base: "συμβουλεύω", reading: "symvoulévo" }, { word: "να", base: "να", reading: "na" }, { word: "κάνω", base: "κάνω", reading: "káno" }, { word: "περισσότερη", base: "πολύς", reading: "polýs" }, { word: "άσκηση", base: "άσκηση", reading: "áskisi" }] }
+  - id: "el-5328"
+    target: "πεθαίνω"
+    reading: "pethaíno"
+    ipa: "peˈθeno"
+    pos: "verb"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πέθανε.", reading: "péthane.", ipa: "ˈpeθane", source: "tatoeba:5564528", bases: [{ word: "Πέθανε", base: "πεθαίνω", reading: "pethaíno" }] }
+      - { target: "Πέθανε!", reading: "péthane!", ipa: "ˈpeθane", source: "tatoeba:7767490", bases: [{ word: "Πέθανε", base: "πεθαίνω", reading: "pethaíno" }] }
+      - { target: "Πεθαίνω.", reading: "pethaíno.", ipa: "peˈθeno", source: "tatoeba:5592040", bases: [{ word: "Πεθαίνω", base: "πεθαίνω", reading: "pethaíno" }] }

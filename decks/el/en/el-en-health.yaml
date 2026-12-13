@@ -1,0 +1,330 @@
+schema: 1
+id: "el-en-health"
+kind: "layer"
+core: "el-health"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Health"
+license: "CC-BY-SA-4.0"
+description: "Health and illness: medicine, pain, accidents, diets, exercise, ambulances and recovery. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5315":
+    native: "pain"
+    notes:
+      "n1": "πόνος (pónos) is masculine: ο πόνος (o pónos)."
+    examples:
+      "Σήκωσα το βαρύ τραπέζι και τώρα έχω πόνους στη μέση.":
+        native: "I lifted the heavy table, and now I have back pain."
+        bases:
+          "Σήκωσα": "raise, lift"
+          "το": "the"
+          "βαρύ": "heavy"
+          "τραπέζι": "table"
+          "και": "and"
+          "τώρα": "now"
+          "έχω": "have"
+          "πόνους": "pain"
+          "στη": "in, at, to"
+          "μέση": "waist"
+      "Σήκωσα το βαρύ τραπέζι, και τώρα έχω πόνο στην πλάτη.":
+        native: "I lifted the heavy table, and now I have back pain."
+        bases:
+          "Σήκωσα": "raise, lift"
+          "το": "the"
+          "βαρύ": "heavy"
+          "τραπέζι": "table"
+          "και": "and"
+          "τώρα": "now"
+          "έχω": "have"
+          "πόνο": "pain"
+          "στην": "in, at, to"
+          "πλάτη": "back"
+  "el-5316":
+    native: "cancer"
+    notes:
+      "n1": "καρκίνος (karkínos) is masculine: ο καρκίνος (o karkínos)."
+    examples:
+      "Είναι καρκίνος;":
+        native: "Is it cancer?"
+        bases:
+          "Είναι": "be"
+          "καρκίνος": "cancer"
+      "Η θεία μου πέθανε από καρκίνο του πνεύμονα.":
+        native: "My aunt died of lung cancer."
+        bases:
+          "Η": "the"
+          "θεία": "aunt"
+          "μου": "my, me"
+          "πέθανε": "die"
+          "από": "from, of"
+          "καρκίνο": "cancer"
+          "του": "the"
+          "πνεύμονα": "lung"
+  "el-5317":
+    native: "alive"
+    notes:
+      "n1": "ζωντανός (zontanós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είσαι ζωντανή;":
+        native: "Are you alive?"
+        bases:
+          "Είσαι": "be"
+          "ζωντανή": "alive"
+      "Δεν είναι ζωντανά.":
+        native: "They are not alive."
+        bases:
+          "Δεν": "not"
+          "είναι": "be"
+          "ζωντανά": "alive"
+      "Είσαι ακόμα ζωντανή.":
+        native: "You're still alive."
+        bases:
+          "Είσαι": "be"
+          "ακόμα": "yet, still"
+          "ζωντανή": "alive"
+  "el-5318":
+    native: "diet"
+    notes:
+      "n1": "δίαιτα (díaita) is feminine: η δίαιτα (i díaita). It is used in κάνω δίαιτα (káno díaita) 'I am on a diet'."
+    examples:
+      "Κάνω δίαιτα.":
+        native: "I'm on a diet."
+        bases:
+          "Κάνω": "do"
+          "δίαιτα": "diet"
+      "Κάνει δίαιτα.":
+        native: "She is on a diet."
+        bases:
+          "Κάνει": "do"
+          "δίαιτα": "diet"
+      "Κάνουμε δίαιτα.":
+        native: "We're dieting."
+        bases:
+          "Κάνουμε": "do"
+          "δίαιτα": "diet"
+  "el-5319":
+    native: "accident"
+    notes:
+      "n1": "ατύχημα (atýchima) is neuter: το ατύχημα (to atýchima)."
+    examples:
+      "Ήταν ατύχημα.":
+        native: "It was an accident."
+        bases:
+          "Ήταν": "be"
+          "ατύχημα": "accident"
+      "Είχε ένα ατύχημα.":
+        native: "He had an accident."
+        bases:
+          "Είχε": "have"
+          "ένα": "one"
+          "ατύχημα": "accident"
+      "Αυτό δεν ήταν ατύχημα.":
+        native: "This was no accident."
+        bases:
+          "Αυτό": "this"
+          "δεν": "not"
+          "ήταν": "be"
+          "ατύχημα": "accident"
+  "el-5320":
+    native: "ambulance"
+    notes:
+      "n1": "ασθενοφόρο (asthenofóro) is neuter: το ασθενοφόρο (to asthenofóro)."
+    examples:
+      "Το ασθενοφόρο ήρθε γρήγορα.":
+        native: "The ambulance arrived quickly."
+        bases:
+          "Το": "the"
+          "ασθενοφόρο": "ambulance"
+          "ήρθε": "come"
+          "γρήγορα": "quickly, fast"
+      "Το ασθενοφόρο έφτασε γρήγορα.":
+        native: "The ambulance arrived quickly."
+        bases:
+          "Το": "the"
+          "ασθενοφόρο": "ambulance"
+          "έφτασε": "arrive"
+          "γρήγορα": "quickly, fast"
+  "el-5321":
+    native: "recovery"
+    notes:
+      "n1": "ανάρρωση (anárrosi) is feminine: η ανάρρωση (i anárrosi). It is used for the wish καλή ανάρρωση! (kalí anárrosi!) 'get well soon!'."
+    examples:
+      "Καλή ανάρρωση!":
+        native: "Get well soon!"
+        bases:
+          "Καλή": "good"
+          "ανάρρωση": "recovery"
+      "Δυστυχώς δεν γνωρίζουμε τον αριθμό αναρρώσεων.":
+        native: "Unfortunately we don't know the number of recoveries."
+        bases:
+          "Δυστυχώς": "unfortunately"
+          "δεν": "not"
+          "γνωρίζουμε": "know"
+          "τον": "the"
+          "αριθμό": "number"
+          "αναρρώσεων": "recovery"
+  "el-5322":
+    native: "cigarette"
+    notes:
+      "n1": "τσιγάρο (tsigáro) is neuter: το τσιγάρο (to tsigáro)."
+    examples:
+      "Μυρίζεις καπνό τσιγάρου.":
+        native: "You reek of cigarette smoke."
+        bases:
+          "Μυρίζεις": "smell"
+          "καπνό": "smoke"
+          "τσιγάρου": "cigarette"
+      "Έλα να πιούμε ένα τσιγάρο.":
+        native: "Let's have a cigarette."
+        bases:
+          "Έλα": "come"
+          "να": "to (particle)"
+          "πιούμε": "drink"
+          "ένα": "one"
+          "τσιγάρο": "cigarette"
+      "Καπνίζει είκοσι τσιγάρα την ημέρα.":
+        native: "She smokes 20 cigarettes a day."
+        bases:
+          "Καπνίζει": "smoke"
+          "είκοσι": "twenty"
+          "τσιγάρα": "cigarette"
+          "την": "the"
+          "ημέρα": "day"
+  "el-5323":
+    native: "medicine"
+    notes:
+      "n1": "φάρμακο (fármako) is neuter: το φάρμακο (to fármako)."
+    examples:
+      "Είσαι σε κανένα φάρμακο αλλεργικός;":
+        native: "Are you allergic to any medication?"
+        bases:
+          "Είσαι": "be"
+          "σε": "in, at, to"
+          "κανένα": "nobody"
+          "φάρμακο": "medicine"
+          "αλλεργικός": "allergic"
+      "Τον συμβούλεψε να πάρει το φάρμακο.":
+        native: "She advised him to take the medicine."
+        bases:
+          "Τον": "him"
+          "συμβούλεψε": "advise"
+          "να": "to (particle)"
+          "πάρει": "take, get"
+          "το": "the"
+          "φάρμακο": "medicine"
+  "el-5324":
+    native: "smoke"
+    notes:
+      "n1": "καπνός (kapnós) is masculine: ο καπνός (o kapnós)."
+    examples:
+      "Μυρίζεις καπνό τσιγάρου.":
+        native: "You reek of cigarette smoke."
+        bases:
+          "Μυρίζεις": "smell"
+          "καπνό": "smoke"
+          "τσιγάρου": "cigarette"
+      "Βλέπεις τον μαύρο καπνό εκεί πέρα;":
+        native: "Do you see the black smoke over there?"
+        bases:
+          "Βλέπεις": "see, watch, look at"
+          "τον": "the"
+          "μαύρο": "black"
+          "καπνό": "smoke"
+          "εκεί": "there"
+          "πέρα": "beyond"
+  "el-5325":
+    native: "recipe, prescription"
+    notes:
+      "n1": "συνταγή (syntayí) is feminine: η συνταγή (i syntayí). It means a cooking recipe and a doctor's prescription."
+    examples:
+      "Δεν ξέρουν τη συνταγή εκείνου του γεύματος;":
+        native: "Don't they know the recipe for that meal?"
+        bases:
+          "Δεν": "not"
+          "ξέρουν": "know"
+          "τη": "the"
+          "συνταγή": "recipe, prescription"
+          "εκείνου": "that"
+          "του": "the"
+          "γεύματος": "meal"
+      "Δεν γνωρίζουν τη συνταγή για εκείνο το γεύμα;":
+        native: "Don't they know the recipe for that meal?"
+        bases:
+          "Δεν": "not"
+          "γνωρίζουν": "know"
+          "τη": "the"
+          "συνταγή": "recipe, prescription"
+          "για": "for"
+          "εκείνο": "that one"
+          "το": "the"
+          "γεύμα": "meal"
+  "el-5326":
+    native: "dead"
+    notes:
+      "n1": "νεκρός (nekrós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Νεκρός;":
+        native: "Dead?"
+        bases:
+          "Νεκρός": "dead"
+      "Το σκυλί είναι νεκρό.":
+        native: "The dog is dead."
+        bases:
+          "Το": "the"
+          "σκυλί": "dog"
+          "είναι": "be"
+          "νεκρό": "dead"
+      "Μόνο οι νεκροί έχουν δει το τέλος του πολέμου.":
+        native: "Only the dead have seen the end of war."
+        bases:
+          "Μόνο": "only"
+          "οι": "the"
+          "νεκροί": "dead"
+          "έχουν": "have"
+          "δει": "see, watch, look at"
+          "το": "the"
+          "τέλος": "end"
+          "του": "the"
+          "πολέμου": "war"
+  "el-5327":
+    native: "exercise"
+    notes:
+      "n1": "άσκηση (áskisi) is feminine: η άσκηση (i áskisi)."
+    examples:
+      "Υπάρχουν δέκα ασκήσεις στο βιβλίο.":
+        native: "There are ten exercises in the book."
+        bases:
+          "Υπάρχουν": "exist, be"
+          "δέκα": "ten"
+          "ασκήσεις": "exercise"
+          "στο": "in, at, to"
+          "βιβλίο": "book"
+      "Ο γιατρός με συμβούλεψε να κάνω περισσότερη άσκηση.":
+        native: "The doctor advised me to exercise more."
+        bases:
+          "Ο": "the"
+          "γιατρός": "doctor"
+          "με": "me"
+          "συμβούλεψε": "advise"
+          "να": "to (particle)"
+          "κάνω": "do"
+          "περισσότερη": "much, many, a lot of"
+          "άσκηση": "exercise"
+  "el-5328":
+    native: "to die"
+    notes:
+      "n1": "πεθαίνω (pethaíno) is in the first person singular (the 'I' form)."
+    examples:
+      "Πέθανε.":
+        native: "He died."
+        bases:
+          "Πέθανε": "die"
+      "Πέθανε!":
+        native: "Die!"
+        bases:
+          "Πέθανε": "die"
+      "Πεθαίνω.":
+        native: "I'm dying."
+        bases:
+          "Πεθαίνω": "die"

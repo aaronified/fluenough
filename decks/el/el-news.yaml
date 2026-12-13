@@ -1,0 +1,170 @@
+schema: 1
+id: "el-news"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "news"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5363"
+    target: "κρίση"
+    reading: "krísi"
+    ipa: "ˈkɾisi"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Εμπιστευόμαστε την κρίση σας.", reading: "empistevómaste tin krísi sas.", ipa: "embisteˈvomaste tin ˈkɾisi sas", source: "tatoeba:5512987", bases: [{ word: "Εμπιστευόμαστε", base: "εμπιστεύομαι", reading: "empistévomai" }, { word: "την", base: "ο", reading: "o" }, { word: "κρίση", base: "κρίση", reading: "krísi" }, { word: "σας", base: "εσείς", reading: "eseís" }] }
+      - { target: "Αναφέρομαι στο πρόβλημα της κρίσης.", reading: "anaféromai sto próvlima tis krísis.", ipa: "anaˈfeɾome sto ˈpɾovlima tis ˈkɾisis", source: "tatoeba:8395011", bases: [{ word: "Αναφέρομαι", base: "αναφέρω", reading: "anaféro" }, { word: "στο", base: "σε", reading: "se" }, { word: "πρόβλημα", base: "πρόβλημα", reading: "próvlima" }, { word: "της", base: "της", reading: "tis" }, { word: "κρίσης", base: "κρίση", reading: "krísi" }] }
+  - id: "el-5364"
+    target: "ανακαλύπτω"
+    reading: "anakalýpto"
+    ipa: "anakaˈlipto"
+    pos: "verb"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ποιος ανακάλυψε το τηλέφωνο;", reading: "poios anakálypse to tiléfono?", ipa: "pjos anaˈkalipse to tiˈlefono", source: "tatoeba:1412019", bases: [{ word: "Ποιος", base: "ποιος", reading: "poios" }, { word: "ανακάλυψε", base: "ανακαλύπτω", reading: "anakalýpto" }, { word: "το", base: "ο", reading: "o" }, { word: "τηλέφωνο", base: "τηλέφωνο", reading: "tiléfono" }] }
+      - { target: "Ποιος ανακάλυψε αυτό το φάρμακο;", reading: "poios anakálypse aftó to fármako?", ipa: "pjos anaˈkalipse afˈto to ˈfaɾmako", source: "tatoeba:11543453", bases: [{ word: "Ποιος", base: "ποιος", reading: "poios" }, { word: "ανακάλυψε", base: "ανακαλύπτω", reading: "anakalýpto" }, { word: "αυτό", base: "αυτό", reading: "aftó" }, { word: "το", base: "ο", reading: "o" }, { word: "φάρμακο", base: "φάρμακο", reading: "fármako" }] }
+  - id: "el-5365"
+    target: "τίτλος"
+    reading: "títlos"
+    ipa: "ˈtitlos"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ποιος είναι ο τίτλος της ταινίας;", reading: "poios eínai o títlos tis tainías?", ipa: "pjos ˈine o ˈtitlos tis teˈnias", source: "tatoeba:5095936", bases: [{ word: "Ποιος", base: "ποιος", reading: "poios" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "τίτλος", base: "τίτλος", reading: "títlos" }, { word: "της", base: "της", reading: "tis" }, { word: "ταινίας", base: "ταινία", reading: "tainía" }] }
+      - { target: "Ποιος είναι ο τίτλος του νέου σου βιβλίου;", reading: "poios eínai o títlos tou néou sou vivlíou?", ipa: "pjos ˈine o ˈtitlos tu ˈneu su viˈvliu", source: "tatoeba:5512744", bases: [{ word: "Ποιος", base: "ποιος", reading: "poios" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "τίτλος", base: "τίτλος", reading: "títlos" }, { word: "του", base: "ο", reading: "o" }, { word: "νέου", base: "νέος", reading: "néos" }, { word: "σου", base: "εσύ", reading: "esí" }, { word: "βιβλίου", base: "βιβλίο", reading: "vivlío" }] }
+  - id: "el-5366"
+    target: "σκοτώνω"
+    reading: "skotóno"
+    ipa: "skoˈtono"
+    pos: "verb"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τα σκότωσα.", reading: "ta skótosa.", ipa: "ta ˈskotosa", source: "tatoeba:5574989", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "σκότωσα", base: "σκοτώνω", reading: "skotóno" }] }
+      - { target: "Τη σκότωσες.", reading: "ti skótoses.", ipa: "ti ˈskotoses", source: "tatoeba:5574969", bases: [{ word: "Τη", base: "ο", reading: "o" }, { word: "σκότωσες", base: "σκοτώνω", reading: "skotóno" }] }
+      - { target: "Τη σκότωσαν.", reading: "ti skótosan.", ipa: "ti ˈskotosan", source: "tatoeba:5574970", bases: [{ word: "Τη", base: "ο", reading: "o" }, { word: "σκότωσαν", base: "σκοτώνω", reading: "skotóno" }] }
+  - id: "el-5367"
+    target: "περιοδικό"
+    reading: "periodikó"
+    ipa: "peɾjoðiˈko"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Γιατί δε διάβαζες το περιοδικό;", reading: "yiatí de diávazes to periodikó?", ipa: "ʝaˈti ðe ˈðjavazes to peɾjoðiˈko", source: "tatoeba:12642904", bases: [{ word: "Γιατί", base: "γιατί", reading: "yatí" }, { word: "δε", base: "δεν", reading: "den" }, { word: "διάβαζες", base: "διαβάζω", reading: "diavázo" }, { word: "το", base: "ο", reading: "o" }, { word: "περιοδικό", base: "περιοδικό", reading: "periodikó" }] }
+      - { target: "Της αρέσει να διαβάζει περιοδικά.", reading: "tis arései na diavázei periodiká.", ipa: "tis aˈɾesi na ðjaˈvazi peɾjoðiˈka", source: "tatoeba:5512527", bases: [{ word: "Της", base: "της", reading: "tis" }, { word: "αρέσει", base: "αρέσω", reading: "aréso" }, { word: "να", base: "να", reading: "na" }, { word: "διαβάζει", base: "διαβάζω", reading: "diavázo" }, { word: "περιοδικά", base: "περιοδικό", reading: "periodikó" }] }
+  - id: "el-5368"
+    target: "όπλο"
+    reading: "óplo"
+    ipa: "ˈoplo"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ποιος έχει το όπλο;", reading: "poios échei to óplo?", ipa: "pjos ˈexi to ˈoplo", source: "tatoeba:5509090", bases: [{ word: "Ποιος", base: "ποιος", reading: "poios" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "το", base: "ο", reading: "o" }, { word: "όπλο", base: "όπλο", reading: "óplo" }] }
+      - { target: "Χρειάζομαι ένα όπλο.", reading: "chreiázomai éna óplo.", ipa: "ˈxɾjazome ˈena ˈoplo", source: "tatoeba:5413422", bases: [{ word: "Χρειάζομαι", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "όπλο", base: "όπλο", reading: "óplo" }] }
+  - id: "el-5369"
+    target: "πληροφορία"
+    reading: "pliroforía"
+    ipa: "pliɾofoˈɾia"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ευχαριστώ για την πληροφορία.", reading: "efcharistó yia tin pliroforía.", ipa: "efxaɾiˈsto ʝa tin pliɾofoˈɾia", source: "tatoeba:3464330", bases: [{ word: "Ευχαριστώ", base: "ευχαριστώ", reading: "efcharistó" }, { word: "για", base: "για", reading: "yia" }, { word: "την", base: "ο", reading: "o" }, { word: "πληροφορία", base: "πληροφορία", reading: "pliroforía" }] }
+      - { target: "Είμαι το αφεντικό του γραφείου πληροφοριών.", reading: "eímai to afentikó tou grafeíou pliroforión.", ipa: "ˈime to afendiˈko tu ɣɾaˈfiu pliɾofoɾˈjon", source: "tatoeba:12020019", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "το", base: "ο", reading: "o" }, { word: "αφεντικό", base: "αφεντικό", reading: "afentikó" }, { word: "του", base: "ο", reading: "o" }, { word: "γραφείου", base: "γραφείο", reading: "grafeío" }, { word: "πληροφοριών", base: "πληροφορία", reading: "pliroforía" }] }
+      - { target: "Για περισσότερες πληροφορίες καλέστε αυτόν τον αριθμό.", reading: "yia perissóteres pliroforíes kaléste aftón ton arithmó.", ipa: "ʝa peɾiˈsoteɾes pliɾofoˈɾies kaˈleste afˈton ton aɾiθˈmo", source: "tatoeba:11475312", bases: [{ word: "Για", base: "για", reading: "yia" }, { word: "περισσότερες", base: "πολύς", reading: "polýs" }, { word: "πληροφορίες", base: "πληροφορία", reading: "pliroforía" }, { word: "καλέστε", base: "καλώ", reading: "kaló" }, { word: "αυτόν", base: "αυτός", reading: "aftós" }, { word: "τον", base: "ο", reading: "o" }, { word: "αριθμό", base: "αριθμός", reading: "arithmós" }] }
+  - id: "el-5370"
+    target: "αναφέρω"
+    reading: "anaféro"
+    ipa: "anaˈfeɾo"
+    pos: "verb"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αναφέρεσαι σε μένα;", reading: "anaféresai se ména?", ipa: "anaˈfeɾese se ˈmena", source: "tatoeba:5518954", bases: [{ word: "Αναφέρεσαι", base: "αναφέρω", reading: "anaféro" }, { word: "σε", base: "σε", reading: "se" }, { word: "μένα", base: "εμένα", reading: "eména" }] }
+      - { target: "Σε ποιον αναφέρεσαι;", reading: "se poion anaféresai?", ipa: "se pjon anaˈfeɾese", source: "tatoeba:5496613", bases: [{ word: "Σε", base: "σε", reading: "se" }, { word: "ποιον", base: "ποιος", reading: "poios" }, { word: "αναφέρεσαι", base: "αναφέρω", reading: "anaféro" }] }
+      - { target: "Ναι, σε σένα αναφέρομαι.", reading: "nai, se séna anaféromai.", ipa: "ne se ˈsena anaˈfeɾome", source: "tatoeba:11247728", bases: [{ word: "Ναι", base: "ναι", reading: "naí" }, { word: "σε", base: "σε", reading: "se" }, { word: "σένα", base: "εσένα", reading: "eséna" }, { word: "αναφέρομαι", base: "αναφέρω", reading: "anaféro" }] }
+  - id: "el-5371"
+    target: "είδηση"
+    reading: "eídisi"
+    ipa: "ˈiðisi"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Βλέπεις ειδήσεις;", reading: "vlépeis eidíseis?", ipa: "ˈvlepis iˈðisis", source: "tatoeba:11475890", bases: [{ word: "Βλέπεις", base: "βλέπω", reading: "vlépo" }, { word: "ειδήσεις", base: "είδηση", reading: "eídisi" }] }
+      - { target: "Ήταν στις ειδήσεις.", reading: "ítan stis eidíseis.", ipa: "ˈitan stis iˈðisis", source: "tatoeba:8079413", bases: [{ word: "Ήταν", base: "είμαι", reading: "eímai" }, { word: "στις", base: "σε", reading: "se" }, { word: "ειδήσεις", base: "είδηση", reading: "eídisi" }] }
+      - { target: "Η κακή είδηση δεν αργεί να έρθει.", reading: "i kakí eídisi den aryeí na érthei.", ipa: "i kaˈki ˈiðisi ðen aɾˈʝi na ˈeɾθi", source: "tatoeba:1303455", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "κακή", base: "κακός", reading: "kakós" }, { word: "είδηση", base: "είδηση", reading: "eídisi" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "αργεί", base: "αργώ", reading: "argó" }, { word: "να", base: "να", reading: "na" }, { word: "έρθει", base: "έρχομαι", reading: "érchomai" }] }
+  - id: "el-5372"
+    target: "βόμβα"
+    reading: "vómva"
+    ipa: "ˈvomva"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν είναι βόμβα.", reading: "den eínai vómva.", ipa: "ðen ˈine ˈvomva", source: "tatoeba:5410009", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "βόμβα", base: "βόμβα", reading: "vómva" }] }
+      - { target: "Υπάρχει βόμβα στο αεροπλάνο.", reading: "ypárchei vómva sto aeropláno.", ipa: "iˈpaɾxi ˈvomva sto aeɾoˈplano", source: "tatoeba:5441017", bases: [{ word: "Υπάρχει", base: "υπάρχω", reading: "ypárcho" }, { word: "βόμβα", base: "βόμβα", reading: "vómva" }, { word: "στο", base: "σε", reading: "se" }, { word: "αεροπλάνο", base: "αεροπλάνο", reading: "aeropláno" }] }
+      - { target: "Κανείς δεν τραυματίστηκε από τη βόμβα.", reading: "kaneís den travmatístike apó ti vómva.", ipa: "kaˈnis ðen tɾavmaˈtistike aˈpo ti ˈvomva", source: "tatoeba:11568071", bases: [{ word: "Κανείς", base: "κανένας", reading: "kanénas" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "τραυματίστηκε", base: "τραυματίζω", reading: "travmatízo" }, { word: "από", base: "από", reading: "apó" }, { word: "τη", base: "ο", reading: "o" }, { word: "βόμβα", base: "βόμβα", reading: "vómva" }] }
+  - id: "el-5373"
+    target: "θύμα"
+    reading: "thýma"
+    ipa: "ˈθima"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν υπάρχουν θύματα.", reading: "den ypárchoun thýmata.", ipa: "ðen iˈpaɾxun ˈθimata", source: "tatoeba:5523345", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "υπάρχουν", base: "υπάρχω", reading: "ypárcho" }, { word: "θύματα", base: "θύμα", reading: "thýma" }] }
+      - { target: "Ήμουν θύμα του έρωτα.", reading: "ímoun thýma tou érota.", ipa: "ˈimun ˈθima tu ˈeɾota", source: "tatoeba:11360810", bases: [{ word: "Ήμουν", base: "είμαι", reading: "eímai" }, { word: "θύμα", base: "θύμα", reading: "thýma" }, { word: "του", base: "ο", reading: "o" }, { word: "έρωτα", base: "έρωτας", reading: "érotas" }] }
+  - id: "el-5374"
+    target: "ψέμα"
+    reading: "pséma"
+    ipa: "ˈpsema"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Λες ψέματα.", reading: "les psémata.", ipa: "les ˈpsemata", source: "tatoeba:1334815", bases: [{ word: "Λες", base: "λέω", reading: "léo" }, { word: "ψέματα", base: "ψέμα", reading: "pséma" }] }
+      - { target: "Λέει ψέματα.", reading: "léei psémata.", ipa: "ˈlei ˈpsemata", source: "tatoeba:939752", bases: [{ word: "Λέει", base: "λέω", reading: "léo" }, { word: "ψέματα", base: "ψέμα", reading: "pséma" }] }
+      - { target: "Είπα ψέματα.", reading: "eípa psémata.", ipa: "ˈipa ˈpsemata", source: "tatoeba:5358466", bases: [{ word: "Είπα", base: "λέω", reading: "léo" }, { word: "ψέματα", base: "ψέμα", reading: "pséma" }] }
+  - id: "el-5375"
+    target: "απεργία"
+    reading: "aperyía"
+    ipa: "apeɾˈʝia"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαστε σε απεργία!", reading: "eímaste se aperyía!", ipa: "ˈimaste se apeɾˈʝia", source: "tatoeba:11521442", bases: [{ word: "Είμαστε", base: "είμαι", reading: "eímai" }, { word: "σε", base: "σε", reading: "se" }, { word: "απεργία", base: "απεργία", reading: "aperyía" }] }
+      - { target: "Έχουμε δικαίωμα στην απεργία.", reading: "échoume dikaíoma stin aperyía.", ipa: "ˈexume ðiˈkeoma stin apeɾˈʝia", source: "tatoeba:11632638", bases: [{ word: "Έχουμε", base: "έχω", reading: "écho" }, { word: "δικαίωμα", base: "δικαίωμα", reading: "dikaíoma" }, { word: "στην", base: "σε", reading: "se" }, { word: "απεργία", base: "απεργία", reading: "aperyía" }] }
+      - { target: "Η απεργία κράτησε σαράντα δύο μέρες.", reading: "i aperyía krátise saránta dýo méres.", ipa: "i apeɾˈʝia ˈkɾatise saˈɾanda ˈðio ˈmeɾes", source: "tatoeba:11521484", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "απεργία", base: "απεργία", reading: "aperyía" }, { word: "κράτησε", base: "κρατάω", reading: "kratáo" }, { word: "σαράντα", base: "σαράντα", reading: "saránta" }, { word: "δύο", base: "δύο", reading: "dýo" }, { word: "μέρες", base: "μέρα", reading: "méra" }] }

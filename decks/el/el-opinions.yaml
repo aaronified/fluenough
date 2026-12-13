@@ -1,0 +1,508 @@
+schema: 1
+id: "el-opinions"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "opinions"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5376"
+    target: "εκτιμώ"
+    reading: "ektimó"
+    ipa: "ektiˈmo"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Το εκτιμώ.", reading: "to ektimó.", ipa: "to ektiˈmo", source: "tatoeba:2993300", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "εκτιμώ", base: "εκτιμώ", reading: "ektimó" }] }
+      - { target: "Το εκτιμώ αυτό.", reading: "to ektimó aftó.", ipa: "to ektiˈmo afˈto", source: "tatoeba:5592359", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "εκτιμώ", base: "εκτιμώ", reading: "ektimó" }, { word: "αυτό", base: "αυτό", reading: "aftó" }] }
+  - id: "el-5377"
+    target: "ενδιαφέρων"
+    reading: "endiaféron"
+    ipa: "enðjaˈfeɾon"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ήταν ενδιαφέρον;", reading: "ítan endiaféron?", ipa: "ˈitan enðjaˈfeɾon", source: "tatoeba:5451610", bases: [{ word: "Ήταν", base: "είμαι", reading: "eímai" }, { word: "ενδιαφέρον", base: "ενδιαφέρων", reading: "endiaféron" }] }
+      - { target: "Είναι ενδιαφέρον.", reading: "eínai endiaféron.", ipa: "ˈine enðjaˈfeɾon", source: "tatoeba:5452332", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "ενδιαφέρον", base: "ενδιαφέρων", reading: "endiaféron" }] }
+      - { target: "Φαίνεται ενδιαφέρον.", reading: "faínetai endiaféron.", ipa: "ˈfenete enðjaˈfeɾon", source: "tatoeba:5458037", bases: [{ word: "Φαίνεται", base: "φαίνομαι", reading: "faínomai" }, { word: "ενδιαφέρον", base: "ενδιαφέρων", reading: "endiaféron" }] }
+  - id: "el-5378"
+    target: "αποδεικνύω"
+    reading: "apodeiknýo"
+    ipa: "apoðikˈnio"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μπορείτε να το αποδείξετε;", reading: "boreíte na to apodeíxete?", ipa: "boˈɾite na to apoˈðiksete", source: "tatoeba:5379771", bases: [{ word: "Μπορείτε", base: "μπορώ", reading: "boró" }, { word: "να", base: "να", reading: "na" }, { word: "το", base: "ο", reading: "o" }, { word: "αποδείξετε", base: "αποδεικνύω", reading: "apodeiknýo" }] }
+      - { target: "Δεν μπορείτε να το αποδείξετε.", reading: "den boreíte na to apodeíxete.", ipa: "ðen boˈɾite na to apoˈðiksete", source: "tatoeba:5418491", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "μπορείτε", base: "μπορώ", reading: "boró" }, { word: "να", base: "να", reading: "na" }, { word: "το", base: "ο", reading: "o" }, { word: "αποδείξετε", base: "αποδεικνύω", reading: "apodeiknýo" }] }
+      - { target: "Τι ακριβώς προσπαθείτε να αποδείξετε;", reading: "ti akrivós prospatheíte na apodeíxete?", ipa: "ti akɾiˈvos pɾospaˈθite na apoˈðiksete", source: "tatoeba:5529011", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "ακριβώς", base: "ακριβώς", reading: "akrivós" }, { word: "προσπαθείτε", base: "προσπαθώ", reading: "prospathó" }, { word: "να", base: "να", reading: "na" }, { word: "αποδείξετε", base: "αποδεικνύω", reading: "apodeiknýo" }] }
+  - id: "el-5379"
+    target: "αξία"
+    reading: "axía"
+    ipa: "aˈksia"
+    pos: "noun"
+    gender: "f"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τι αξία έχει μια ζωή για σας;", reading: "ti axía échei mia zoí yia sas?", ipa: "ti aˈksia ˈexi mja zoˈi ʝa sas", source: "tatoeba:9022532", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "αξία", base: "αξία", reading: "axía" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "ζωή", base: "ζωή", reading: "zoí" }, { word: "για", base: "για", reading: "yia" }, { word: "σας", base: "εσείς", reading: "eseís" }] }
+      - { target: "Ποια είναι η αξία αυτού του σπιτιού;", reading: "poia eínai i axía aftoú tou spitioú?", ipa: "pja ˈine i aˈksia afˈtu tu spiˈtju", source: "tatoeba:11561129", bases: [{ word: "Ποια", base: "ποιος", reading: "poios" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "αξία", base: "αξία", reading: "axía" }, { word: "αυτού", base: "αυτός", reading: "aftós" }, { word: "του", base: "ο", reading: "o" }, { word: "σπιτιού", base: "σπίτι", reading: "spíti" }] }
+  - id: "el-5380"
+    target: "απίθανος"
+    reading: "apíthanos"
+    ipa: "aˈpiθanos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είναι απίθανο να έρθει σήμερα.", reading: "eínai apíthano na érthei símera.", ipa: "ˈine aˈpiθano na ˈeɾθi ˈsimeɾa", source: "tatoeba:7798633", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "απίθανο", base: "απίθανος", reading: "apíthanos" }, { word: "να", base: "να", reading: "na" }, { word: "έρθει", base: "έρχομαι", reading: "érchomai" }, { word: "σήμερα", base: "σήμερα", reading: "símera" }] }
+      - { target: "Είναι μάλλον απίθανο να έρθει σήμερα.", reading: "eínai mállon apíthano na érthei símera.", ipa: "ˈine ˈmalon aˈpiθano na ˈeɾθi ˈsimeɾa", source: "tatoeba:7798634", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "μάλλον", base: "μάλλον", reading: "mállon" }, { word: "απίθανο", base: "απίθανος", reading: "apíthanos" }, { word: "να", base: "να", reading: "na" }, { word: "έρθει", base: "έρχομαι", reading: "érchomai" }, { word: "σήμερα", base: "σήμερα", reading: "símera" }] }
+  - id: "el-5381"
+    target: "βέβαιος"
+    reading: "vévaios"
+    ipa: "ˈveveos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν είμαι βέβαιη.", reading: "den eímai vévaii.", ipa: "ðen ˈime ˈvevei", source: "tatoeba:5413092", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είμαι", base: "είμαι", reading: "eímai" }, { word: "βέβαιη", base: "βέβαιος", reading: "vévaios" }] }
+      - { target: "Δεν είμαι βέβαιος.", reading: "den eímai vévaios.", ipa: "ðen ˈime ˈveveos", source: "tatoeba:5413089", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είμαι", base: "είμαι", reading: "eímai" }, { word: "βέβαιος", base: "βέβαιος", reading: "vévaios" }] }
+  - id: "el-5382"
+    target: "αμφιβολία"
+    reading: "amfivolía"
+    ipa: "amfivoˈlia"
+    pos: "noun"
+    gender: "f"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είχα αμφιβολίες.", reading: "eícha amfivolíes.", ipa: "ˈixa amfivoˈlies", source: "tatoeba:5430464", bases: [{ word: "Είχα", base: "έχω", reading: "écho" }, { word: "αμφιβολίες", base: "αμφιβολία", reading: "amfivolía" }] }
+      - { target: "Δεν υπάρχει αμφιβολία.", reading: "den ypárchei amfivolía.", ipa: "ðen iˈpaɾxi amfivoˈlia", source: "tatoeba:11496663", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "υπάρχει", base: "υπάρχω", reading: "ypárcho" }, { word: "αμφιβολία", base: "αμφιβολία", reading: "amfivolía" }] }
+      - { target: "Είχα τις αμφιβολίες μου.", reading: "eícha tis amfivolíes mou.", ipa: "ˈixa tis amfivoˈlies mu", source: "tatoeba:4709262", bases: [{ word: "Είχα", base: "έχω", reading: "écho" }, { word: "τις", base: "ο", reading: "o" }, { word: "αμφιβολίες", base: "αμφιβολία", reading: "amfivolía" }, { word: "μου", base: "μου", reading: "mou" }] }
+  - id: "el-5383"
+    target: "σημασία"
+    reading: "simasía"
+    ipa: "simaˈsia"
+    pos: "noun"
+    gender: "f"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχει μεγάλη σημασία για μένα.", reading: "échei megáli simasía yia ména.", ipa: "ˈexi meˈɣali simaˈsia ʝa ˈmena", source: "tatoeba:1402597", bases: [{ word: "Έχει", base: "έχω", reading: "écho" }, { word: "μεγάλη", base: "μεγάλος", reading: "megálos" }, { word: "σημασία", base: "σημασία", reading: "simasía" }, { word: "για", base: "για", reading: "yia" }, { word: "μένα", base: "εμένα", reading: "eména" }] }
+      - { target: "Δεν ξέρω γιατί δεν του αρέσω, αλλά δεν έχει σημασία.", reading: "den xéro yiatí den tou aréso, allá den échei simasía.", ipa: "ðen ˈkseɾo ʝaˈti ðen tu aˈɾeso aˈla ðen ˈexi simaˈsia", source: "tatoeba:9391928", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "ξέρω", base: "ξέρω", reading: "xéro" }, { word: "γιατί", base: "γιατί", reading: "yatí" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "του", base: "ο", reading: "o" }, { word: "αρέσω", base: "αρέσω", reading: "aréso" }, { word: "αλλά", base: "αλλά", reading: "allá" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "σημασία", base: "σημασία", reading: "simasía" }] }
+  - id: "el-5384"
+    target: "γνώμη"
+    reading: "gnómi"
+    ipa: "ˈɣnomi"
+    pos: "noun"
+    gender: "f"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τι σε έκανε να αλλάξεις γνώμη;", reading: "ti se ékane na alláxeis gnómi?", ipa: "ti se ˈekane na aˈlaksis ˈɣnomi", source: "tatoeba:5514522", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "σε", base: "σε", reading: "se" }, { word: "έκανε", base: "κάνω", reading: "káno" }, { word: "να", base: "να", reading: "na" }, { word: "αλλάξεις", base: "αλλάζω", reading: "allázo" }, { word: "γνώμη", base: "γνώμη", reading: "gnómi" }] }
+      - { target: "Σε παρακαλώ, πες μου τη γνώμη σου.", reading: "se parakaló, pes mou ti gnómi sou.", ipa: "se paɾakaˈlo pes mu ti ˈɣnomi su", source: "tatoeba:5341411", bases: [{ word: "Σε", base: "σε", reading: "se" }, { word: "παρακαλώ", base: "παρακαλώ", reading: "parakaló" }, { word: "πες", base: "λέω", reading: "léo" }, { word: "μου", base: "μου", reading: "mou" }, { word: "τη", base: "ο", reading: "o" }, { word: "γνώμη", base: "γνώμη", reading: "gnómi" }, { word: "σου", base: "εσύ", reading: "esí" }] }
+  - id: "el-5385"
+    target: "θέμα"
+    reading: "théma"
+    ipa: "ˈθema"
+    pos: "noun"
+    gender: "n"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έλα στο θέμα.", reading: "éla sto théma.", ipa: "ˈela sto ˈθema", source: "tatoeba:3004588", bases: [{ word: "Έλα", base: "έρχομαι", reading: "érchomai" }, { word: "στο", base: "σε", reading: "se" }, { word: "θέμα", base: "θέμα", reading: "théma" }] }
+      - { target: "Το θέμα έχει κλείσει.", reading: "to théma échei kleísei.", ipa: "to ˈθema ˈexi ˈklisi", source: "tatoeba:13764677", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "θέμα", base: "θέμα", reading: "théma" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "κλείσει", base: "κλείνω", reading: "kleíno" }] }
+      - { target: "Το θέμα είναι η ευτυχία.", reading: "to théma eínai i eftychía.", ipa: "to ˈθema ˈine i eftiˈxia", source: "tatoeba:2464464", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "θέμα", base: "θέμα", reading: "théma" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "ευτυχία", base: "ευτυχία", reading: "eftychía" }] }
+  - id: "el-5386"
+    target: "τρελός"
+    reading: "trelós"
+    ipa: "tɾeˈlos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είσαι τρελή;", reading: "eísai trelí?", ipa: "ˈise tɾeˈli", source: "tatoeba:1387871", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "τρελή", base: "τρελός", reading: "trelós" }] }
+      - { target: "Είσαι τρελός;", reading: "eísai trelós?", ipa: "ˈise tɾeˈlos", source: "tatoeba:1387870", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "τρελός", base: "τρελός", reading: "trelós" }] }
+      - { target: "Είμαι τρελός.", reading: "eímai trelós.", ipa: "ˈime tɾeˈlos", source: "tatoeba:7795266", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "τρελός", base: "τρελός", reading: "trelós" }] }
+  - id: "el-5387"
+    target: "προτιμάω"
+    reading: "protimáo"
+    ipa: "pɾotiˈmao"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Προτιμώ τον καφέ.", reading: "protimó ton kafé.", ipa: "pɾotiˈmo ton kaˈfe", source: "tatoeba:2854634", bases: [{ word: "Προτιμώ", base: "προτιμάω", reading: "protimáo" }, { word: "τον", base: "ο", reading: "o" }, { word: "καφέ", base: "καφές", reading: "kafés" }] }
+      - { target: "Ποια πρόταση προτιμάς;", reading: "poia prótasi protimás?", ipa: "pja ˈpɾotasi pɾotiˈmas", source: "tatoeba:3837014", bases: [{ word: "Ποια", base: "ποιος", reading: "poios" }, { word: "πρόταση", base: "πρόταση", reading: "prótasi" }, { word: "προτιμάς", base: "προτιμάω", reading: "protimáo" }] }
+      - { target: "Ο σκύλος της προτιμά να κοιμάται στον καναπέ μου.", reading: "o skýlos tis protimá na koimátai ston kanapé mou.", ipa: "o ˈskilos tis pɾotiˈma na kiˈmate ston kanaˈpe mu", source: "tatoeba:2414331", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "σκύλος", base: "σκύλος", reading: "skýlos" }, { word: "της", base: "της", reading: "tis" }, { word: "προτιμά", base: "προτιμάω", reading: "protimáo" }, { word: "να", base: "να", reading: "na" }, { word: "κοιμάται", base: "κοιμάμαι", reading: "koimámai" }, { word: "στον", base: "σε", reading: "se" }, { word: "καναπέ", base: "καναπές", reading: "kanapés" }, { word: "μου", base: "μου", reading: "mou" }] }
+  - id: "el-5388"
+    target: "προφανώς"
+    reading: "profanós"
+    ipa: "pɾofaˈnos"
+    pos: "adv"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Προφανώς.", reading: "profanós.", ipa: "pɾofaˈnos", source: "tatoeba:5531981", bases: [{ word: "Προφανώς", base: "προφανώς", reading: "profanós" }] }
+      - { target: "Προφανώς έκανα λάθος.", reading: "profanós ékana láthos.", ipa: "pɾofaˈnos ˈekana ˈlaθos", source: "tatoeba:5105109", bases: [{ word: "Προφανώς", base: "προφανώς", reading: "profanós" }, { word: "έκανα", base: "κάνω", reading: "káno" }, { word: "λάθος", base: "λάθος", reading: "láthos" }] }
+      - { target: "Προφανώς, λέει ψέματα.", reading: "profanós, léei psémata.", ipa: "pɾofaˈnos ˈlei ˈpsemata", source: "tatoeba:5605474", bases: [{ word: "Προφανώς", base: "προφανώς", reading: "profanós" }, { word: "λέει", base: "λέω", reading: "léo" }, { word: "ψέματα", base: "ψέμα", reading: "pséma" }] }
+  - id: "el-5389"
+    target: "πιθανός"
+    reading: "pithanós"
+    ipa: "piθaˈnos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Υπάρχουν δύο πιθανές εξηγήσεις.", reading: "ypárchoun dýo pithanés exiyíseis.", ipa: "iˈpaɾxun ˈðio piθaˈnes eksiˈʝisis", source: "tatoeba:5429425", bases: [{ word: "Υπάρχουν", base: "υπάρχω", reading: "ypárcho" }, { word: "δύο", base: "δύο", reading: "dýo" }, { word: "πιθανές", base: "πιθανός", reading: "pithanós" }, { word: "εξηγήσεις", base: "εξηγώ", reading: "exigó" }] }
+      - { target: "Δεν είναι πιθανό να έρθει σήμερα.", reading: "den eínai pithanó na érthei símera.", ipa: "ðen ˈine piθaˈno na ˈeɾθi ˈsimeɾa", source: "tatoeba:11644916", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "πιθανό", base: "πιθανός", reading: "pithanós" }, { word: "να", base: "να", reading: "na" }, { word: "έρθει", base: "έρχομαι", reading: "érchomai" }, { word: "σήμερα", base: "σήμερα", reading: "símera" }] }
+      - { target: "Είναι πιθανό να έρθει στο πάρτι μας.", reading: "eínai pithanó na érthei sto párti mas.", ipa: "ˈine piθaˈno na ˈeɾθi sto ˈpaɾti mas", source: "tatoeba:12578073", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "πιθανό", base: "πιθανός", reading: "pithanós" }, { word: "να", base: "να", reading: "na" }, { word: "έρθει", base: "έρχομαι", reading: "érchomai" }, { word: "στο", base: "σε", reading: "se" }, { word: "πάρτι", base: "πάρτι", reading: "párti" }, { word: "μας", base: "μας", reading: "mas" }] }
+  - id: "el-5390"
+    target: "απαίσιος"
+    reading: "apaísios"
+    ipa: "aˈpesjos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είναι απαίσιο .", reading: "eínai apaísio .", ipa: "ˈine aˈpesjo", source: "tatoeba:4363373", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "απαίσιο", base: "απαίσιος", reading: "apaísios" }] }
+      - { target: "Η ταινία ήταν απαίσια.", reading: "i tainía ítan apaísia.", ipa: "i teˈnia ˈitan aˈpesja", source: "tatoeba:5523279", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "ταινία", base: "ταινία", reading: "tainía" }, { word: "ήταν", base: "είμαι", reading: "eímai" }, { word: "απαίσια", base: "απαίσιος", reading: "apaísios" }] }
+      - { target: "Αυτό το κρέας μύριζε απαίσια.", reading: "aftó to kréas mýrize apaísia.", ipa: "afˈto to ˈkɾeas ˈmiɾize aˈpesja", source: "tatoeba:2915421", bases: [{ word: "Αυτό", base: "αυτό", reading: "aftó" }, { word: "το", base: "ο", reading: "o" }, { word: "κρέας", base: "κρέας", reading: "kréas" }, { word: "μύριζε", base: "μυρίζω", reading: "myrízo" }, { word: "απαίσια", base: "απαίσιος", reading: "apaísios" }] }
+  - id: "el-5391"
+    target: "ενοχλώ"
+    reading: "enochló"
+    ipa: "enoˈxlo"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τον ενοχλήσαμε.", reading: "ton enochlísame.", ipa: "ton enoˈxlisame", source: "tatoeba:5442406", bases: [{ word: "Τον", base: "ο", reading: "o" }, { word: "ενοχλήσαμε", base: "ενοχλώ", reading: "enochló" }] }
+      - { target: "Γιατί σας ενοχλεί;", reading: "yiatí sas enochleí?", ipa: "ʝaˈti sas enoˈxli", source: "tatoeba:11257708", bases: [{ word: "Γιατί", base: "γιατί", reading: "yatí" }, { word: "σας", base: "εσείς", reading: "eseís" }, { word: "ενοχλεί", base: "ενοχλώ", reading: "enochló" }] }
+  - id: "el-5392"
+    target: "σκέψη"
+    reading: "sképsi"
+    ipa: "ˈskepsi"
+    pos: "noun"
+    gender: "f"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αυτή η σκέψη δεν μου αρέσει.", reading: "aftí i sképsi den mou arései.", ipa: "afˈti i ˈskepsi ðen mu aˈɾesi", source: "tatoeba:3074809", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "η", base: "η", reading: "i" }, { word: "σκέψη", base: "σκέψη", reading: "sképsi" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "μου", base: "μου", reading: "mou" }, { word: "αρέσει", base: "αρέσω", reading: "aréso" }] }
+      - { target: "Βάζει πολλή σκέψη στο πώς σκέφτεται.", reading: "vázei pollí sképsi sto pós skéftetai.", ipa: "ˈvazi poˈli ˈskepsi sto pos ˈskeftete", source: "tatoeba:7796673", bases: [{ word: "Βάζει", base: "βάζω", reading: "vázo" }, { word: "πολλή", base: "πολύς", reading: "polýs" }, { word: "σκέψη", base: "σκέψη", reading: "sképsi" }, { word: "στο", base: "σε", reading: "se" }, { word: "πώς", base: "πώς", reading: "pós" }, { word: "σκέφτεται", base: "σκέφτομαι", reading: "skéftomai" }] }
+  - id: "el-5393"
+    target: "λόγος"
+    reading: "lógos"
+    ipa: "ˈloɣos"
+    pos: "noun"
+    gender: "m"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχω τους λόγους μου.", reading: "écho tous lógous mou.", ipa: "ˈexo tus ˈloɣus mu", source: "tatoeba:5360130", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "τους", base: "ο", reading: "o" }, { word: "λόγους", base: "λόγος", reading: "lógos" }, { word: "μου", base: "μου", reading: "mou" }] }
+      - { target: "Σου δίνω τον λόγο μου.", reading: "sou díno ton lógo mou.", ipa: "su ˈðino ton ˈloɣo mu", source: "tatoeba:5518967", bases: [{ word: "Σου", base: "εσύ", reading: "esí" }, { word: "δίνω", base: "δίνω", reading: "díno" }, { word: "τον", base: "ο", reading: "o" }, { word: "λόγο", base: "λόγος", reading: "lógos" }, { word: "μου", base: "μου", reading: "mou" }] }
+      - { target: "Πρέπει να υπάρχει λόγος.", reading: "prépei na ypárchei lógos.", ipa: "ˈpɾepi na iˈpaɾxi ˈloɣos", source: "tatoeba:7583427", bases: [{ word: "Πρέπει", base: "πρέπει", reading: "prépei" }, { word: "να", base: "να", reading: "na" }, { word: "υπάρχει", base: "υπάρχω", reading: "ypárcho" }, { word: "λόγος", base: "λόγος", reading: "lógos" }] }
+  - id: "el-5394"
+    target: "λύση"
+    reading: "lýsi"
+    ipa: "ˈlisi"
+    pos: "noun"
+    gender: "f"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχω τη λύση.", reading: "écho ti lýsi.", ipa: "ˈexo ti ˈlisi", source: "tatoeba:12044465", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "τη", base: "ο", reading: "o" }, { word: "λύση", base: "λύση", reading: "lýsi" }] }
+      - { target: "Δεν υπάρχει λύση.", reading: "den ypárchei lýsi.", ipa: "ðen iˈpaɾxi ˈlisi", source: "tatoeba:6157452", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "υπάρχει", base: "υπάρχω", reading: "ypárcho" }, { word: "λύση", base: "λύση", reading: "lýsi" }] }
+      - { target: "Αυτή είναι η λύση.", reading: "aftí eínai i lýsi.", ipa: "afˈti ˈine i ˈlisi", source: "tatoeba:5538378", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "λύση", base: "λύση", reading: "lýsi" }] }
+  - id: "el-5395"
+    target: "ηλίθιος"
+    reading: "ilíthios"
+    ipa: "iˈliθjos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είσαι ηλίθιος;", reading: "eísai ilíthios?", ipa: "ˈise iˈliθjos", source: "tatoeba:6862096", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "ηλίθιος", base: "ηλίθιος", reading: "ilíthios" }] }
+      - { target: "Αυτή είναι μια αρκετά ηλίθια ερώτηση.", reading: "aftí eínai mia arketá ilíthia erótisi.", ipa: "afˈti ˈine mja aɾkeˈta iˈliθja eˈɾotisi", source: "tatoeba:3225390", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "αρκετά", base: "αρκετά", reading: "arketá" }, { word: "ηλίθια", base: "ηλίθιος", reading: "ilíthios" }, { word: "ερώτηση", base: "ερώτηση", reading: "erótisi" }] }
+      - { target: "Δεν υπάρχουν ηλίθιες ερωτήσεις, μόνο ηλίθιες απαντήσεις.", reading: "den ypárchoun ilíthies erotíseis, móno ilíthies apantíseis.", ipa: "ðen iˈpaɾxun iˈliθjes eɾoˈtisis ˈmono iˈliθjes apanˈdisis", source: "tatoeba:3228286", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "υπάρχουν", base: "υπάρχω", reading: "ypárcho" }, { word: "ηλίθιες", base: "ηλίθιος", reading: "ilíthios" }, { word: "ερωτήσεις", base: "ερώτηση", reading: "erótisi" }, { word: "μόνο", base: "μόνο", reading: "móno" }, { word: "ηλίθιες", base: "ηλίθιος", reading: "ilíthios" }, { word: "απαντήσεις", base: "απάντηση", reading: "apántisi" }] }
+  - id: "el-5396"
+    target: "λογικός"
+    reading: "loyikós"
+    ipa: "loʝiˈkos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Οι τιμές είναι λογικές.", reading: "oi timés eínai loyikés.", ipa: "i tiˈmes ˈine loʝiˈkes", source: "tatoeba:5470678", bases: [{ word: "Οι", base: "ο", reading: "o" }, { word: "τιμές", base: "τιμή", reading: "timí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "λογικές", base: "λογικός", reading: "loyikós" }] }
+      - { target: "Οι συμβουλές του είναι πάντα πολύ λογικές.", reading: "oi symvoulés tou eínai pánta polý loyikés.", ipa: "i simvuˈles tu ˈine ˈpanda poˈli loʝiˈkes", source: "tatoeba:2898627", bases: [{ word: "Οι", base: "ο", reading: "o" }, { word: "συμβουλές", base: "συμβουλή", reading: "symvoulí" }, { word: "του", base: "ο", reading: "o" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "πάντα", base: "πάντα", reading: "pánta" }, { word: "πολύ", base: "πολύ", reading: "polý" }, { word: "λογικές", base: "λογικός", reading: "loyikós" }] }
+      - { target: "Τα μαθηματικά είναι η μουσική της λογικής.", reading: "ta mathimatiká eínai i mousikí tis loyikís.", ipa: "ta maθimatiˈka ˈine i musiˈki tis loʝiˈkis", source: "tatoeba:5398706", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "μαθηματικά", base: "μαθηματικά", reading: "mathimatiká" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "μουσική", base: "μουσική", reading: "mousikí" }, { word: "της", base: "της", reading: "tis" }, { word: "λογικής", base: "λογικός", reading: "loyikós" }] }
+  - id: "el-5397"
+    target: "άδικος"
+    reading: "ádikos"
+    ipa: "ˈaðikos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είναι άδικο.", reading: "eínai ádiko.", ipa: "ˈine ˈaðiko", source: "tatoeba:5459880", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "άδικο", base: "άδικος", reading: "ádikos" }] }
+      - { target: "Δεν έχω άδικο.", reading: "den écho ádiko.", ipa: "ðen ˈexo ˈaðiko", source: "tatoeba:5482663", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "έχω", base: "έχω", reading: "écho" }, { word: "άδικο", base: "άδικος", reading: "ádikos" }] }
+      - { target: "Ήταν πολύ άδικη.", reading: "ítan polý ádiki.", ipa: "ˈitan poˈli ˈaðiki", source: "tatoeba:5524130", bases: [{ word: "Ήταν", base: "είμαι", reading: "eímai" }, { word: "πολύ", base: "πολύ", reading: "polý" }, { word: "άδικη", base: "άδικος", reading: "ádikos" }] }
+  - id: "el-5398"
+    target: "θεωρώ"
+    reading: "theoró"
+    ipa: "θeoˈɾo"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τον θεωρώ φίλο μου.", reading: "ton theoró fílo mou.", ipa: "ton θeoˈɾo ˈfilo mu", source: "tatoeba:4706959", bases: [{ word: "Τον", base: "ο", reading: "o" }, { word: "θεωρώ", base: "θεωρώ", reading: "theoró" }, { word: "φίλο", base: "φίλος", reading: "fílos" }, { word: "μου", base: "μου", reading: "mou" }] }
+      - { target: "Θεωρώ το βιβλίο πολύ ενδιαφέρον.", reading: "theoró to vivlío polý endiaféron.", ipa: "θeoˈɾo to viˈvlio poˈli enðjaˈfeɾon", source: "tatoeba:11304055", bases: [{ word: "Θεωρώ", base: "θεωρώ", reading: "theoró" }, { word: "το", base: "ο", reading: "o" }, { word: "βιβλίο", base: "βιβλίο", reading: "vivlío" }, { word: "πολύ", base: "πολύ", reading: "polý" }, { word: "ενδιαφέρον", base: "ενδιαφέρων", reading: "endiaféron" }] }
+  - id: "el-5399"
+    target: "αποδέχομαι"
+    reading: "apodéchomai"
+    ipa: "apoˈðexome"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αποδέχομαι τους όρους σου.", reading: "apodéchomai tous órous sou.", ipa: "apoˈðexome tus ˈoɾus su", source: "tatoeba:4772777", bases: [{ word: "Αποδέχομαι", base: "αποδέχομαι", reading: "apodéchomai" }, { word: "τους", base: "ο", reading: "o" }, { word: "όρους", base: "όρος", reading: "óros" }, { word: "σου", base: "εσύ", reading: "esí" }] }
+      - { target: "Αποδέχομαι τους όρους σας.", reading: "apodéchomai tous órous sas.", ipa: "apoˈðexome tus ˈoɾus sas", source: "tatoeba:4772779", bases: [{ word: "Αποδέχομαι", base: "αποδέχομαι", reading: "apodéchomai" }, { word: "τους", base: "ο", reading: "o" }, { word: "όρους", base: "όρος", reading: "óros" }, { word: "σας", base: "εσείς", reading: "eseís" }] }
+  - id: "el-5400"
+    target: "επιθυμώ"
+    reading: "epithymó"
+    ipa: "epiθiˈmo"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ο κόσμος επιθυμεί ειρήνη.", reading: "o kósmos epithymeí eiríni.", ipa: "o ˈkozmos epiθiˈmi iˈɾini", source: "tatoeba:7776051", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "κόσμος", base: "κόσμος", reading: "kósmos" }, { word: "επιθυμεί", base: "επιθυμώ", reading: "epithymó" }, { word: "ειρήνη", base: "ειρήνη", reading: "eiríni" }] }
+      - { target: "Η μητέρα μου επιθυμεί την ευτυχία μου.", reading: "i mitéra mou epithymeí tin eftychía mou.", ipa: "i miˈteɾa mu epiθiˈmi tin eftiˈxia mu", source: "tatoeba:1503709", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "μητέρα", base: "μητέρα", reading: "mitéra" }, { word: "μου", base: "μου", reading: "mou" }, { word: "επιθυμεί", base: "επιθυμώ", reading: "epithymó" }, { word: "την", base: "ο", reading: "o" }, { word: "ευτυχία", base: "ευτυχία", reading: "eftychía" }, { word: "μου", base: "μου", reading: "mou" }] }
+  - id: "el-5401"
+    target: "δίκαιος"
+    reading: "díkaios"
+    ipa: "ˈðikeos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είναι δίκαιο αυτό;", reading: "eínai díkaio aftó?", ipa: "ˈine ˈðikeo afˈto", source: "tatoeba:5413580", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "δίκαιο", base: "δίκαιος", reading: "díkaios" }, { word: "αυτό", base: "αυτό", reading: "aftó" }] }
+      - { target: "Αυτό δεν είναι δίκαιο.", reading: "aftó den eínai díkaio.", ipa: "afˈto ðen ˈine ˈðikeo", source: "tatoeba:1561078", bases: [{ word: "Αυτό", base: "αυτό", reading: "aftó" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "δίκαιο", base: "δίκαιος", reading: "díkaios" }] }
+      - { target: "Η ζωή δεν είναι δίκαιη.", reading: "i zoí den eínai díkaii.", ipa: "i zoˈi ðen ˈine ˈðikei", source: "tatoeba:5605483", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "ζωή", base: "ζωή", reading: "zoí" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "δίκαιη", base: "δίκαιος", reading: "díkaios" }] }
+  - id: "el-5402"
+    target: "ψεύτικος"
+    reading: "pséftikos"
+    ipa: "ˈpseftikos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έβγαλε το ψεύτικο δόντι της.", reading: "évgale to pséftiko dónti tis.", ipa: "ˈevɣale to ˈpseftiko ˈðondi tis", source: "tatoeba:7766430", bases: [{ word: "Έβγαλε", base: "βγάζω", reading: "vgázo" }, { word: "το", base: "ο", reading: "o" }, { word: "ψεύτικο", base: "ψεύτικος", reading: "pséftikos" }, { word: "δόντι", base: "δόντι", reading: "dónti" }, { word: "της", base: "της", reading: "tis" }] }
+      - { target: "Δεν χρειάζομαι τους ψεύτικους φίλους.", reading: "den chreiázomai tous pséftikous fílous.", ipa: "ðen ˈxɾjazome tus ˈpseftikus ˈfilus", source: "tatoeba:8450241", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "χρειάζομαι", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "τους", base: "ο", reading: "o" }, { word: "ψεύτικους", base: "ψεύτικος", reading: "pséftikos" }, { word: "φίλους", base: "φίλος", reading: "fílos" }] }
+  - id: "el-5403"
+    target: "προτείνω"
+    reading: "proteíno"
+    ipa: "pɾoˈtino"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Εσύ το πρότεινες.", reading: "esý to próteines.", ipa: "eˈsi to ˈpɾotines", source: "tatoeba:6157454", bases: [{ word: "Εσύ", base: "εσύ", reading: "esí" }, { word: "το", base: "ο", reading: "o" }, { word: "πρότεινες", base: "προτείνω", reading: "proteíno" }] }
+      - { target: "Προτείνω να πάμε σπίτι.", reading: "proteíno na páme spíti.", ipa: "pɾoˈtino na ˈpame ˈspiti", source: "tatoeba:5468870", bases: [{ word: "Προτείνω", base: "προτείνω", reading: "proteíno" }, { word: "να", base: "να", reading: "na" }, { word: "πάμε", base: "πάω", reading: "páo" }, { word: "σπίτι", base: "σπίτι", reading: "spíti" }] }
+      - { target: "Προτείνω να πας σπίτι τώρα.", reading: "proteíno na pas spíti tóra.", ipa: "pɾoˈtino na pas ˈspiti ˈtoɾa", source: "tatoeba:10678020", bases: [{ word: "Προτείνω", base: "προτείνω", reading: "proteíno" }, { word: "να", base: "να", reading: "na" }, { word: "πας", base: "πάω", reading: "páo" }, { word: "σπίτι", base: "σπίτι", reading: "spíti" }, { word: "τώρα", base: "τώρα", reading: "tóra" }] }
+  - id: "el-5404"
+    target: "βαρετός"
+    reading: "varetós"
+    ipa: "vaɾeˈtos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μου είναι βαρετός.", reading: "mou eínai varetós.", ipa: "mu ˈine vaɾeˈtos", source: "tatoeba:5346474", bases: [{ word: "Μου", base: "μου", reading: "mou" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "βαρετός", base: "βαρετός", reading: "varetós" }] }
+      - { target: "Το παιχνίδι είναι βαρετό.", reading: "to paichnídi eínai varetó.", ipa: "to pexˈniði ˈine vaɾeˈto", source: "tatoeba:3228867", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "παιχνίδι", base: "παιχνίδι", reading: "paichnídi" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "βαρετό", base: "βαρετός", reading: "varetós" }] }
+      - { target: "Αυτό το βίντεο είναι βαρετό.", reading: "aftó to vínteo eínai varetó.", ipa: "afˈto to ˈvindeo ˈine vaɾeˈto", source: "tatoeba:5429849", bases: [{ word: "Αυτό", base: "αυτό", reading: "aftó" }, { word: "το", base: "ο", reading: "o" }, { word: "βίντεο", base: "βίντεο", reading: "vínteo" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "βαρετό", base: "βαρετός", reading: "varetós" }] }
+  - id: "el-5405"
+    target: "αληθινός"
+    reading: "alithinós"
+    ipa: "aliθiˈnos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι αληθινός;", reading: "eímai alithinós?", ipa: "ˈime aliθiˈnos", source: "tatoeba:11289426", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "αληθινός", base: "αληθινός", reading: "alithinós" }] }
+      - { target: "Ίσως να είναι αληθινό.", reading: "ísos na eínai alithinó.", ipa: "ˈisos na ˈine aliθiˈno", source: "tatoeba:3781243", bases: [{ word: "Ίσως", base: "ίσως", reading: "ísos" }, { word: "να", base: "να", reading: "na" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "αληθινό", base: "αληθινός", reading: "alithinós" }] }
+      - { target: "Είχα μια αληθινή φίλη.", reading: "eícha mia alithiní fíli.", ipa: "ˈixa mja aliθiˈni ˈfili", source: "tatoeba:11242810", bases: [{ word: "Είχα", base: "έχω", reading: "écho" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "αληθινή", base: "αληθινός", reading: "alithinós" }, { word: "φίλη", base: "φίλη", reading: "fíli" }] }
+  - id: "el-5406"
+    target: "δίκιο"
+    reading: "díkio"
+    ipa: "ˈðikjo"
+    pos: "noun"
+    gender: "n"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχω δίκιο.", reading: "écho díkio.", ipa: "ˈexo ˈðikjo", source: "tatoeba:3765718", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "δίκιο", base: "δίκιο", reading: "díkio" }] }
+      - { target: "Έχει δίκιο;", reading: "échei díkio?", ipa: "ˈexi ˈðikjo", source: "tatoeba:5452314", bases: [{ word: "Έχει", base: "έχω", reading: "écho" }, { word: "δίκιο", base: "δίκιο", reading: "díkio" }] }
+      - { target: "Έχεις δίκιο.", reading: "écheis díkio.", ipa: "ˈexis ˈðikjo", source: "tatoeba:1313914", bases: [{ word: "Έχεις", base: "έχω", reading: "écho" }, { word: "δίκιο", base: "δίκιο", reading: "díkio" }] }
+  - id: "el-5407"
+    target: "αρνούμαι"
+    reading: "arnoúmai"
+    ipa: "aɾˈnume"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αρνούμαι.", reading: "arnoúmai.", ipa: "aɾˈnume", source: "tatoeba:5358465", bases: [{ word: "Αρνούμαι", base: "αρνούμαι", reading: "arnoúmai" }] }
+      - { target: "Αρνήθηκαν.", reading: "arníthikan.", ipa: "aɾˈniθikan", source: "tatoeba:5450411", bases: [{ word: "Αρνήθηκαν", base: "αρνούμαι", reading: "arnoúmai" }] }
+      - { target: "Να αρνηθούμε;", reading: "na arnithoúme?", ipa: "na aɾniˈθume", source: "tatoeba:11539907", bases: [{ word: "Να", base: "να", reading: "na" }, { word: "αρνηθούμε", base: "αρνούμαι", reading: "arnoúmai" }] }
+  - id: "el-5408"
+    target: "υποστηρίζω"
+    reading: "ypostirízo"
+    ipa: "ipostiˈɾizo"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Υποστηρίζαμε η μία την άλλη.", reading: "ypostirízame i mía tin álli.", ipa: "ipostiˈɾizame i ˈmia tin ˈali", source: "tatoeba:5517403", bases: [{ word: "Υποστηρίζαμε", base: "υποστηρίζω", reading: "ypostirízo" }, { word: "η", base: "η", reading: "i" }, { word: "μία", base: "ένας", reading: "énas" }, { word: "την", base: "ο", reading: "o" }, { word: "άλλη", base: "άλλος", reading: "állos" }] }
+      - { target: "Υποστηρίζαμε ο ένας τον άλλο.", reading: "ypostirízame o énas ton állo.", ipa: "ipostiˈɾizame o ˈenas ton ˈalo", source: "tatoeba:5517402", bases: [{ word: "Υποστηρίζαμε", base: "υποστηρίζω", reading: "ypostirízo" }, { word: "ο", base: "ο", reading: "o" }, { word: "ένας", base: "ένας", reading: "énas" }, { word: "τον", base: "ο", reading: "o" }, { word: "άλλο", base: "άλλος", reading: "állos" }] }
+  - id: "el-5409"
+    target: "δέχομαι"
+    reading: "déchomai"
+    ipa: "ˈðexome"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αρνούμαι να το δεχτώ.", reading: "arnoúmai na to dechtó.", ipa: "aɾˈnume na to ðexˈto", source: "tatoeba:5476188", bases: [{ word: "Αρνούμαι", base: "αρνούμαι", reading: "arnoúmai" }, { word: "να", base: "να", reading: "na" }, { word: "το", base: "ο", reading: "o" }, { word: "δεχτώ", base: "δέχομαι", reading: "déchomai" }] }
+      - { target: "Δέχομαι τη συγγνώμη σου.", reading: "déchomai ti syngnómi sou.", ipa: "ˈðexome ti siŋˈɣnomi su", source: "tatoeba:11187834", bases: [{ word: "Δέχομαι", base: "δέχομαι", reading: "déchomai" }, { word: "τη", base: "ο", reading: "o" }, { word: "συγγνώμη", base: "συγγνώμη", reading: "syngnómi" }, { word: "σου", base: "εσύ", reading: "esí" }] }
+      - { target: "Αρνούμαι να το δεχτώ αυτό.", reading: "arnoúmai na to dechtó aftó.", ipa: "aɾˈnume na to ðexˈto afˈto", source: "tatoeba:2854852", bases: [{ word: "Αρνούμαι", base: "αρνούμαι", reading: "arnoúmai" }, { word: "να", base: "να", reading: "na" }, { word: "το", base: "ο", reading: "o" }, { word: "δεχτώ", base: "δέχομαι", reading: "déchomai" }, { word: "αυτό", base: "αυτό", reading: "aftó" }] }
+  - id: "el-5410"
+    target: "ειλικρινής"
+    reading: "eilikrinís"
+    ipa: "ilikɾiˈnis"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι ειλικρινής.", reading: "eímai eilikrinís.", ipa: "ˈime ilikɾiˈnis", source: "tatoeba:5579250", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "ειλικρινής", base: "ειλικρινής", reading: "eilikrinís" }] }
+      - { target: "Είμαστε ειλικρινείς.", reading: "eímaste eilikrineís.", ipa: "ˈimaste ilikɾiˈnis", source: "tatoeba:5592388", bases: [{ word: "Είμαστε", base: "είμαι", reading: "eímai" }, { word: "ειλικρινείς", base: "ειλικρινής", reading: "eilikrinís" }] }
+      - { target: "Είναι δύσκολο να είσαι πάντα ειλικρινής.", reading: "eínai dýskolo na eísai pánta eilikrinís.", ipa: "ˈine ˈðiskolo na ˈise ˈpanda ilikɾiˈnis", source: "tatoeba:1870135", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "δύσκολο", base: "δύσκολος", reading: "dýskolos" }, { word: "να", base: "να", reading: "na" }, { word: "είσαι", base: "είμαι", reading: "eímai" }, { word: "πάντα", base: "πάντα", reading: "pánta" }, { word: "ειλικρινής", base: "ειλικρινής", reading: "eilikrinís" }] }
+  - id: "el-5411"
+    target: "θαυμάζω"
+    reading: "thavmázo"
+    ipa: "θavˈmazo"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Σε θαυμάζω.", reading: "se thavmázo.", ipa: "se θavˈmazo", source: "tatoeba:5548303", bases: [{ word: "Σε", base: "σε", reading: "se" }, { word: "θαυμάζω", base: "θαυμάζω", reading: "thavmázo" }] }
+      - { target: "Σας θαυμάζω.", reading: "sas thavmázo.", ipa: "sas θavˈmazo", source: "tatoeba:5548304", bases: [{ word: "Σας", base: "εσείς", reading: "eseís" }, { word: "θαυμάζω", base: "θαυμάζω", reading: "thavmázo" }] }
+  - id: "el-5412"
+    target: "καλύτερος"
+    reading: "kalýteros"
+    ipa: "kaˈliteɾos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τόσο το καλύτερο!", reading: "tóso to kalýtero!", ipa: "ˈtoso to kaˈliteɾo", source: "tatoeba:2363082", bases: [{ word: "Τόσο", base: "τόσος", reading: "tósos" }, { word: "το", base: "ο", reading: "o" }, { word: "καλύτερο", base: "καλύτερος", reading: "kalýteros" }] }
+      - { target: "Είμαι η καλύτερη.", reading: "eímai i kalýteri.", ipa: "ˈime i kaˈliteɾi", source: "tatoeba:5523635", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "καλύτερη", base: "καλύτερος", reading: "kalýteros" }] }
+      - { target: "Είναι το καλύτερο.", reading: "eínai to kalýtero.", ipa: "ˈine to kaˈliteɾo", source: "tatoeba:5422707", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "το", base: "ο", reading: "o" }, { word: "καλύτερο", base: "καλύτερος", reading: "kalýteros" }] }
+  - id: "el-5413"
+    target: "σημαντικός"
+    reading: "simantikós"
+    ipa: "simandiˈkos"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είναι σημαντικό;", reading: "eínai simantikó?", ipa: "ˈine simandiˈko", source: "tatoeba:3365148", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "σημαντικό", base: "σημαντικός", reading: "simantikós" }] }
+      - { target: "Είσαι σημαντική.", reading: "eísai simantikí.", ipa: "ˈise simandiˈki", source: "tatoeba:5451639", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "σημαντική", base: "σημαντικός", reading: "simantikós" }] }
+      - { target: "Δεν ήταν σημαντικό.", reading: "den ítan simantikó.", ipa: "ðen ˈitan simandiˈko", source: "tatoeba:5496277", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "ήταν", base: "είμαι", reading: "eímai" }, { word: "σημαντικό", base: "σημαντικός", reading: "simantikós" }] }
+  - id: "el-5414"
+    target: "μάλλον"
+    reading: "mállon"
+    ipa: "ˈmalon"
+    pos: "adv"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μάλλον δεν είναι ενδιαφέρον.", reading: "mállon den eínai endiaféron.", ipa: "ˈmalon ðen ˈine enðjaˈfeɾon", source: "tatoeba:5358352", bases: [{ word: "Μάλλον", base: "μάλλον", reading: "mállon" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ενδιαφέρον", base: "ενδιαφέρων", reading: "endiaféron" }] }
+      - { target: "Είναι μάλλον απίθανο να έρθει σήμερα.", reading: "eínai mállon apíthano na érthei símera.", ipa: "ˈine ˈmalon aˈpiθano na ˈeɾθi ˈsimeɾa", source: "tatoeba:7798634", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "μάλλον", base: "μάλλον", reading: "mállon" }, { word: "απίθανο", base: "απίθανος", reading: "apíthanos" }, { word: "να", base: "να", reading: "na" }, { word: "έρθει", base: "έρχομαι", reading: "érchomai" }, { word: "σήμερα", base: "σήμερα", reading: "símera" }] }
+  - id: "el-5415"
+    target: "αμφιβάλλω"
+    reading: "amfivállo"
+    ipa: "amfiˈvalo"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Γιατί αμφιβάλλεις;", reading: "yiatí amfiválleis?", ipa: "ʝaˈti amfiˈvalis", source: "tatoeba:11177369", bases: [{ word: "Γιατί", base: "γιατί", reading: "yatí" }, { word: "αμφιβάλλεις", base: "αμφιβάλλω", reading: "amfivállo" }] }
+      - { target: "Γιατί αμφιβάλλετε;", reading: "yiatí amfivállete?", ipa: "ʝaˈti amfiˈvalete", source: "tatoeba:11177370", bases: [{ word: "Γιατί", base: "γιατί", reading: "yatí" }, { word: "αμφιβάλλετε", base: "αμφιβάλλω", reading: "amfivállo" }] }
+  - id: "el-5416"
+    target: "αποφασίζω"
+    reading: "apofasízo"
+    ipa: "apofaˈsizo"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Θα αποφασίσω.", reading: "tha apofasíso.", ipa: "θa apofaˈsiso", source: "tatoeba:5460469", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "αποφασίσω", base: "αποφασίζω", reading: "apofasízo" }] }
+      - { target: "Θα αποφασίσουμε.", reading: "tha apofasísoume.", ipa: "θa apofaˈsisume", source: "tatoeba:5606919", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "αποφασίσουμε", base: "αποφασίζω", reading: "apofasízo" }] }
+      - { target: "Αποφάσισα να γραφτώ.", reading: "apofásisa na graftó.", ipa: "apoˈfasisa na ɣɾafˈto", source: "tatoeba:2915682", bases: [{ word: "Αποφάσισα", base: "αποφασίζω", reading: "apofasízo" }, { word: "να", base: "να", reading: "na" }, { word: "γραφτώ", base: "γράφω", reading: "gráfo" }] }
+  - id: "el-5417"
+    target: "ιδέα"
+    reading: "idéa"
+    ipa: "iˈðea"
+    pos: "noun"
+    gender: "f"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Καλή ιδέα.", reading: "kalí idéa.", ipa: "kaˈli iˈðea", source: "tatoeba:11418688", bases: [{ word: "Καλή", base: "καλός", reading: "kalós" }, { word: "ιδέα", base: "ιδέα", reading: "idéa" }] }
+      - { target: "Έχω μια ιδέα.", reading: "écho mia idéa.", ipa: "ˈexo mja iˈðea", source: "tatoeba:1320836", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "ιδέα", base: "ιδέα", reading: "idéa" }] }
+      - { target: "Ά, δεν έχω ιδέα!", reading: "á, den écho idéa!", ipa: "a ðen ˈexo iˈðea", source: "tatoeba:2387060", bases: [{ word: "Ά", base: "ά", reading: "á" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "έχω", base: "έχω", reading: "écho" }, { word: "ιδέα", base: "ιδέα", reading: "idéa" }] }

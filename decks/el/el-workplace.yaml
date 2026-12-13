@@ -1,0 +1,80 @@
+schema: 1
+id: "el-workplace"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "workplace"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5300"
+    target: "ιδιοκτήτης"
+    reading: "idioktítis"
+    ipa: "iðjokˈtitis"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ποιος είναι ο ιδιοκτήτης αυτού του σπιτιού;", reading: "poios eínai o idioktítis aftoú tou spitioú?", ipa: "pjos ˈine o iðjokˈtitis afˈtu tu spiˈtju", source: "tatoeba:5379022", bases: [{ word: "Ποιος", base: "ποιος", reading: "poios" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "ιδιοκτήτης", base: "ιδιοκτήτης", reading: "idioktítis" }, { word: "αυτού", base: "αυτός", reading: "aftós" }, { word: "του", base: "ο", reading: "o" }, { word: "σπιτιού", base: "σπίτι", reading: "spíti" }] }
+      - { target: "Ποιος είναι ο ιδιοκτήτης αυτού του αυτοκινήτου;", reading: "poios eínai o idioktítis aftoú tou aftokinítou?", ipa: "pjos ˈine o iðjokˈtitis afˈtu tu aftokiˈnitu", source: "tatoeba:7590542", bases: [{ word: "Ποιος", base: "ποιος", reading: "poios" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "ιδιοκτήτης", base: "ιδιοκτήτης", reading: "idioktítis" }, { word: "αυτού", base: "αυτός", reading: "aftós" }, { word: "του", base: "ο", reading: "o" }, { word: "αυτοκινήτου", base: "αυτοκίνητο", reading: "aftokínito" }] }
+  - id: "el-5301"
+    target: "συνεργασία"
+    reading: "synergasía"
+    ipa: "sineɾɣaˈsia"
+    pos: "noun"
+    gender: "f"
+    tags: ["workplace"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχετε την πλήρη συνεργασία μου.", reading: "échete tin plíri synergasía mou.", ipa: "ˈexete tin ˈpliɾi sineɾɣaˈsia mu", source: "tatoeba:5434103", bases: [{ word: "Έχετε", base: "έχω", reading: "écho" }, { word: "την", base: "ο", reading: "o" }, { word: "πλήρη", base: "πλήρης", reading: "plíris" }, { word: "συνεργασία", base: "συνεργασία", reading: "synergasía" }, { word: "μου", base: "μου", reading: "mou" }] }
+      - { target: "Έχεις την πλήρη συνεργασία μου.", reading: "écheis tin plíri synergasía mou.", ipa: "ˈexis tin ˈpliɾi sineɾɣaˈsia mu", source: "tatoeba:5434104", bases: [{ word: "Έχεις", base: "έχω", reading: "écho" }, { word: "την", base: "ο", reading: "o" }, { word: "πλήρη", base: "πλήρης", reading: "plíris" }, { word: "συνεργασία", base: "συνεργασία", reading: "synergasía" }, { word: "μου", base: "μου", reading: "mou" }] }
+  - id: "el-5302"
+    target: "πωλώ"
+    reading: "poló"
+    ipa: "poˈlo"
+    pos: "verb"
+    tags: ["workplace"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πόσο πωλούνται τα μεγάλα σπίτια;", reading: "póso poloúntai ta megála spítia?", ipa: "ˈposo poˈlunde ta meˈɣala ˈspitja", source: "tatoeba:11250678", bases: [{ word: "Πόσο", base: "πόσο", reading: "póso" }, { word: "πωλούνται", base: "πωλώ", reading: "poló" }, { word: "τα", base: "ο", reading: "o" }, { word: "μεγάλα", base: "μεγάλος", reading: "megálos" }, { word: "σπίτια", base: "σπίτι", reading: "spíti" }] }
+      - { target: "Εδώ πωλούνται ρούχα και παπούτσια.", reading: "edó poloúntai roúcha kai papoútsia.", ipa: "eˈðo poˈlunde ˈɾuxa ke paˈputsja", source: "tatoeba:12139478", bases: [{ word: "Εδώ", base: "εδώ", reading: "edó" }, { word: "πωλούνται", base: "πωλώ", reading: "poló" }, { word: "ρούχα", base: "ρούχο", reading: "roúcho" }, { word: "και", base: "και", reading: "kai" }, { word: "παπούτσια", base: "παπούτσι", reading: "papoútsi" }] }
+  - id: "el-5303"
+    target: "προϊόν"
+    reading: "proión"
+    ipa: "pɾoiˈon"
+    pos: "noun"
+    gender: "n"
+    tags: ["workplace"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Το προϊόν είναι καλό.", reading: "to proión eínai kaló.", ipa: "to pɾoiˈon ˈine kaˈlo", source: "tatoeba:11902764", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "προϊόν", base: "προϊόν", reading: "proión" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "καλό", base: "καλός", reading: "kalós" }] }
+      - { target: "Τα προϊόντα τα στείλαμε χθες.", reading: "ta proiónta ta steílame chthes.", ipa: "ta pɾoiˈonda ta ˈstilame xθes", source: "tatoeba:1547611", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "προϊόντα", base: "προϊόν", reading: "proión" }, { word: "τα", base: "ο", reading: "o" }, { word: "στείλαμε", base: "στέλνω", reading: "stélno" }, { word: "χθες", base: "χθες", reading: "chthes" }] }
+  - id: "el-5304"
+    target: "οικονομικός"
+    reading: "oikonomikós"
+    ipa: "ikonomiˈkos"
+    pos: "adj"
+    tags: ["workplace"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αυτός έχει οικονομικά προβλήματα.", reading: "aftós échei oikonomiká provlímata.", ipa: "afˈtos ˈexi ikonomiˈka pɾoˈvlimata", source: "tatoeba:2350301", bases: [{ word: "Αυτός", base: "αυτός", reading: "aftós" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "οικονομικά", base: "οικονομικός", reading: "oikonomikós" }, { word: "προβλήματα", base: "πρόβλημα", reading: "próvlima" }] }
+      - { target: "Σπουδάζω οικονομικά στο πανεπιστήμιο.", reading: "spoudázo oikonomiká sto panepistímio.", ipa: "spuˈðazo ikonomiˈka sto panepiˈstimjo", source: "tatoeba:5514050", bases: [{ word: "Σπουδάζω", base: "σπουδάζω", reading: "spoudázo" }, { word: "οικονομικά", base: "οικονομικός", reading: "oikonomikós" }, { word: "στο", base: "σε", reading: "se" }, { word: "πανεπιστήμιο", base: "πανεπιστήμιο", reading: "panepistímio" }] }
+      - { target: "Σπουδάζει οικονομικά στο πανεπιστήμιο.", reading: "spoudázei oikonomiká sto panepistímio.", ipa: "spuˈðazi ikonomiˈka sto panepiˈstimjo", source: "tatoeba:5538364", bases: [{ word: "Σπουδάζει", base: "σπουδάζω", reading: "spoudázo" }, { word: "οικονομικά", base: "οικονομικός", reading: "oikonomikós" }, { word: "στο", base: "σε", reading: "se" }, { word: "πανεπιστήμιο", base: "πανεπιστήμιο", reading: "panepistímio" }] }
+  - id: "el-5305"
+    target: "υπεύθυνος"
+    reading: "ypéfthynos"
+    ipa: "iˈpefθinos"
+    pos: "adj"
+    tags: ["workplace"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι υπεύθυνος εδώ.", reading: "eímai ypéfthynos edó.", ipa: "ˈime iˈpefθinos eˈðo", source: "tatoeba:3679944", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "υπεύθυνος", base: "υπεύθυνος", reading: "ypéfthynos" }, { word: "εδώ", base: "εδώ", reading: "edó" }] }
+      - { target: "Είμαι υπεύθυνος για αυτό το λάθος.", reading: "eímai ypéfthynos yia aftó to láthos.", ipa: "ˈime iˈpefθinos ʝa afˈto to ˈlaθos", source: "tatoeba:2466628", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "υπεύθυνος", base: "υπεύθυνος", reading: "ypéfthynos" }, { word: "για", base: "για", reading: "yia" }, { word: "αυτό", base: "αυτό", reading: "aftó" }, { word: "το", base: "ο", reading: "o" }, { word: "λάθος", base: "λάθος", reading: "láthos" }] }
