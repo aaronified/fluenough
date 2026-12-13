@@ -1,0 +1,47 @@
+schema: 1
+id: "sw-help-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3175815, #10804553, #10845619, #13838933; English sentence ids #2247806, #19342, #2016585, #13838928"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7116"
+    target: "Nitakuokoa."
+    ipa: "nitakuoˈkoa"
+    phonetic: "[nitakuoˈkoa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nitakuokoa", ref: "sw-5212" }
+  - id: "sw-7117"
+    target: "Samaki, tafadhali"
+    ipa: "saˈmaki tafaˈðali"
+    phonetic: "[saˈmaki tafaˈðali]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Samaki", ref: "sw-2285" }
+      - { word: "tafadhali", ref: "sw-5205" }
+  - id: "sw-7118"
+    target: "Je, ungependa niwaeleze polisi?"
+    ipa: "dʒe uŋɡeˈpenda niwaeˈleze poˈlisi"
+    phonetic: "[ʄe uŋɡeˈpenda niwaeˈleze poˈlisi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "ungependa", ref: "sw-1663" }
+      - { word: "niwaeleze", ref: "sw-2080" }
+      - { word: "polisi", ref: "sw-5211" }
+  - id: "sw-7119"
+    target: "Nani ataokoa dunia?"
+    ipa: "ˈnani ataoˈkoa duˈnia"
+    phonetic: "[ˈnani ataoˈkoa ɗuˈnia]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nani", ref: "sw-1374" }
+      - { word: "ataokoa", ref: "sw-5212" }
+      - { word: "dunia", ref: "sw-2743" }

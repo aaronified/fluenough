@@ -1,0 +1,40 @@
+schema: 1
+id: "sw-places-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3633481, #10850401, #13874990; English sentence ids #1860, #2422986, #13874987"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7095"
+    target: "Sitaki kwenda shule."
+    ipa: "siˈtaki ˈkwenda ˈʃule"
+    phonetic: "[siˈtaki ˈkʷenda ˈʃule]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sitaki", ref: "sw-1664" }
+      - { word: "kwenda", ref: "sw-1652" }
+      - { word: "shule", ref: "sw-2707" }
+  - id: "sw-7096"
+    target: "Baba yake anafanya kazi benki."
+    ipa: "ˈbaba ˈjake anaˈfaɲa ˈkazi ˈbenki"
+    phonetic: "[ˈɓaɓa ˈjake anaˈfaɲa ˈkazi ˈɓenki]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Baba", ref: "sw-1440" }
+      - { word: "yake", ref: "sw-1398" }
+      - { word: "anafanya", ref: "sw-1658" }
+      - { word: "kazi", ref: "sw-2140" }
+      - { word: "benki", ref: "sw-2711" }
+  - id: "sw-7097"
+    target: "Sitaenda mjini."
+    ipa: "sitaˈenda mˈdʒini"
+    phonetic: "[sitaˈenda m̩ˈʄini]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sitaenda", ref: "sw-1652" }
+      - { word: "mjini", ref: "sw-2700" }

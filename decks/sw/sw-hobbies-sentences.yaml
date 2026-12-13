@@ -1,0 +1,62 @@
+schema: 1
+id: "sw-hobbies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3207990, #10855237, #10856121, #10875123, #10891476; English sentence ids #3198629, #2886471, #3147937, #5170743, #6947027"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7126"
+    target: "Ninataka kwenda uvuvi."
+    ipa: "ninaˈtaka ˈkwenda uˈvuvi"
+    phonetic: "[ninaˈtaka ˈkʷenda uˈvuvi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ninataka", ref: "sw-1664" }
+      - { word: "kwenda", ref: "sw-1652" }
+      - { word: "uvuvi", ref: "sw-5285" }
+  - id: "sw-7127"
+    target: "Baba alienda kuvua samaki"
+    ipa: "ˈbaba aliˈenda kuˈvua saˈmaki"
+    phonetic: "[ˈɓaɓa aliˈenda kuˈvua saˈmaki]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Baba", ref: "sw-1440" }
+      - { word: "alienda", ref: "sw-1652" }
+      - { word: "kuvua", ref: "sw-5259" }
+      - { word: "samaki", ref: "sw-2285" }
+  - id: "sw-7128"
+    target: "Bei zimepanda."
+    ipa: "ˈbei zimeˈpanda"
+    phonetic: "[ˈɓei zimeˈpanda]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Bei", ref: "sw-2421" }
+      - { word: "zimepanda", ref: "sw-5260" }
+  - id: "sw-7129"
+    target: "Je, unachukua filamu?"
+    ipa: "dʒe unatʃuˈkua fiˈlamu"
+    phonetic: "[ʄe unatʃuˈkua fiˈlamu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "unachukua", ref: "sw-1671" }
+      - { word: "filamu", ref: "sw-5261" }
+  - id: "sw-7130"
+    target: "Sipendi uvuvi, lakini baba yangu anapenda."
+    ipa: "siˈpendi uˈvuvi laˈkini ˈbaba ˈjaŋɡu anaˈpenda"
+    phonetic: "[siˈpendi uˈvuvi laˈkini ˈɓaɓa ˈjaŋɡu anaˈpenda]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sipendi", ref: "sw-1663" }
+      - { word: "uvuvi", ref: "sw-5285" }
+      - { word: "lakini", ref: "sw-1752" }
+      - { word: "baba", ref: "sw-1440" }
+      - { word: "yangu", ref: "sw-1396" }
+      - { word: "anapenda", ref: "sw-1663" }

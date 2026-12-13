@@ -1,0 +1,69 @@
+schema: 1
+id: "sw-school-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #369343, #10804636, #10812126, #10863791, #13835708, #13874998; English sentence ids #2485268, #21479, #56968, #3636775, #2498606, #12250414"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7120"
+    target: "Swali nzuri."
+    ipa: "ˈswali ˈnzuɾi"
+    phonetic: "[ˈsʷali ˈnzuɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Swali", ref: "sw-5216" }
+      - { word: "nzuri", ref: "sw-0006" }
+  - id: "sw-7121"
+    target: "Nilihitimu kutoka shule."
+    ipa: "nilihiˈtimu kuˈtoka ˈʃule"
+    phonetic: "[nilihiˈtimu kuˈtoka ˈʃule]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nilihitimu", ref: "sw-5236" }
+      - { word: "kutoka", ref: "sw-1587" }
+      - { word: "shule", ref: "sw-2707" }
+  - id: "sw-7122"
+    target: "Kitabu hiki kitasaidia katika masomo yako."
+    ipa: "kiˈtabu ˈhiki kitasaiˈdia kaˈtika maˈsomo ˈjako"
+    phonetic: "[kiˈtaɓu ˈhiki kitasaiˈɗia kaˈtika maˈsomo ˈjako]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Kitabu", ref: "sw-2771" }
+      - { word: "hiki", ref: "sw-1392" }
+      - { word: "kitasaidia", ref: "sw-2077" }
+      - { word: "katika", ref: "sw-1765" }
+      - { word: "masomo", ref: "sw-5220" }
+      - { word: "yako", ref: "sw-1397" }
+  - id: "sw-7123"
+    target: "Anazungumza Kiingereza."
+    ipa: "anazuˈŋɡumza kiiŋɡeˈɾeza"
+    phonetic: "[anazuˈŋɡumza kiiŋɡeˈɾeza]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Anazungumza", ref: "sw-2099" }
+      - { word: "Kiingereza", ref: "sw-5231" }
+  - id: "sw-7124"
+    target: "Saa nusu imepita."
+    ipa: "ˈsaa ˈnusu imeˈpita"
+    phonetic: "[ˈsaa ˈnusu imeˈpita]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Saa", ref: "sw-1939" }
+      - { word: "nusu", ref: "sw-1792" }
+      - { word: "imepita", ref: "sw-5232" }
+  - id: "sw-7125"
+    target: "Hatusomi Kiingereza."
+    ipa: "hatuˈsomi kiiŋɡeˈɾeza"
+    phonetic: "[hatuˈsomi kiiŋɡeˈɾeza]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Hatusomi", ref: "sw-1656" }
+      - { word: "Kiingereza", ref: "sw-5231" }

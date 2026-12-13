@@ -1,0 +1,53 @@
+schema: 1
+id: "sw-abstract-words-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10847847, #10866037, #10877623, #10881077; English sentence ids #2130696, #3765021, #5488296, #5971855"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7220"
+    target: "Anapenda tambiko."
+    ipa: "anaˈpenda taˈmbiko"
+    phonetic: "[anaˈpenda taˈmbiko]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Anapenda", ref: "sw-1663" }
+      - { word: "tambiko", ref: "sw-6853" }
+  - id: "sw-7221"
+    target: "Nafasi bora ikija, siiachilii ipite."
+    ipa: "naˈfasi ˈboɾa iˈkidʒa siiatʃiˈlii iˈpite"
+    phonetic: "[naˈfasi ˈɓoɾa iˈkiʄa siiatʃiˈlii iˈpite]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nafasi", ref: "sw-6831" }
+      - { word: "bora", ref: "sw-6163" }
+      - { word: "ikija", ref: "sw-1653" }
+      - { word: "siiachilii", ref: "sw-6753" }
+      - { word: "ipite", ref: "sw-5232" }
+  - id: "sw-7222"
+    target: "Hekima hutoka moyoni."
+    ipa: "heˈkima huˈtoka moˈjoni"
+    phonetic: "[heˈkima huˈtoka moˈjoni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Hekima", ref: "sw-6815" }
+      - { word: "hutoka", ref: "sw-1587" }
+      - { word: "moyoni", ref: "sw-2650" }
+  - id: "sw-7223"
+    target: "Nafasi hii inanifanya nihisi hatari zaidi."
+    ipa: "naˈfasi ˈhii inaniˈfaɲa niˈhisi haˈtaɾi zaˈidi"
+    phonetic: "[naˈfasi ˈhii inaniˈfaɲa niˈhisi haˈtaɾi zaˈiɗi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nafasi", ref: "sw-6831" }
+      - { word: "hii", ref: "sw-1386" }
+      - { word: "inanifanya", ref: "sw-1658" }
+      - { word: "nihisi", ref: "sw-5379" }
+      - { word: "hatari", ref: "sw-5210" }
+      - { word: "zaidi", ref: "sw-1794" }

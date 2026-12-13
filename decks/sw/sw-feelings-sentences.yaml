@@ -1,0 +1,61 @@
+schema: 1
+id: "sw-feelings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3173516, #3176600, #9630797, #9630819, #10820704, #10824934; English sentence ids #388371, #2897826, #1872056, #1891049, #281008, #314995"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7167"
+    target: "Alimchukia."
+    ipa: "alimtʃuˈkia"
+    phonetic: "[alimtʃuˈkia]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Alimchukia", ref: "sw-6070" }
+  - id: "sw-7168"
+    target: "Ninachukia hesabu."
+    ipa: "ninatʃuˈkia heˈsabu"
+    phonetic: "[ninatʃuˈkia heˈsaɓu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ninachukia", ref: "sw-6070" }
+      - { word: "hesabu", ref: "sw-5227" }
+  - id: "sw-7169"
+    target: "Ninafurahi."
+    ipa: "ninafuˈɾahi"
+    phonetic: "[ninafuˈɾahi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ninafurahi", ref: "sw-6072" }
+  - id: "sw-7170"
+    target: "Sifurahi."
+    ipa: "sifuˈɾahi"
+    phonetic: "[sifuˈɾahi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sifurahi", ref: "sw-6072" }
+  - id: "sw-7171"
+    target: "Mwili huzaa mwili, Roho huzaa Roho."
+    ipa: "ˈmwili huˈzaa ˈmwili ˈɾoho huˈzaa ˈɾoho"
+    phonetic: "[ˈmʷili huˈzaa ˈmʷili ˈɾoho huˈzaa ˈɾoho]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Mwili", ref: "sw-2630" }
+      - { word: "huzaa", ref: "sw-6037" }
+      - { word: "Roho", ref: "sw-6075" }
+  - id: "sw-7172"
+    target: "Polepole akanichukia."
+    ipa: "poleˈpole akanitʃuˈkia"
+    phonetic: "[poleˈpole akanitʃuˈkia]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Polepole", ref: "sw-1726" }
+      - { word: "akanichukia", ref: "sw-6070" }

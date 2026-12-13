@@ -1,0 +1,19 @@
+schema: 1
+id: "sw-chores-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10884870; English sentence ids #6272655"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7131"
+    target: "Ninapanga kuwa daktari."
+    ipa: "ninaˈpaŋɡa ˈkuwa daˈktaɾi"
+    phonetic: "[ninaˈpaŋɡa ˈkuwa ɗaˈktaɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ninapanga", ref: "sw-5294" }
+      - { word: "kuwa", ref: "sw-1685" }
+      - { word: "daktari", ref: "sw-2149" }

@@ -1,0 +1,30 @@
+schema: 1
+id: "sw-government-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #3077624, #10816235; English sentence ids #2713454, #249314"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7192"
+    target: "Nini uraia wako?"
+    ipa: "ˈnini uɾaˈia ˈwako"
+    phonetic: "[ˈnini uɾaˈia ˈwako]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nini", ref: "sw-1375" }
+      - { word: "uraia", ref: "sw-6245" }
+      - { word: "wako", ref: "sw-1403" }
+  - id: "sw-7193"
+    target: "Tulimchagua kuwa meya wetu."
+    ipa: "tulimtʃaˈɡua ˈkuwa ˈmeja ˈwetu"
+    phonetic: "[tulimtʃaˈɠua ˈkuwa ˈmeja ˈwetu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Tulimchagua", ref: "sw-5094" }
+      - { word: "kuwa", ref: "sw-1685" }
+      - { word: "meya", ref: "sw-6251" }
+      - { word: "wetu", ref: "sw-1405" }
