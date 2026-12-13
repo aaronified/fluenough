@@ -50,3 +50,25 @@ A1 stops here by the owner's order. Merged, each with CI green and one Sonnet re
 Left for the owner: Swahili speaker review of `docs/review-queue/sw.md` (composed examples throughout, slot-rule verb forms, class and plural ambiguities, the animate agreement of kin nouns, the implosive and syllabic-nasal choices of the narrow IPA); the prenasal `ᵐ ᵑ` decision (the validator's `IPA_RE` rejects them, so prenasals stay as nasal plus stop); sentences decks for the word units (not built: no read source of Swahili sentences); `picture_ask` on question words (the released app rejects it); units 32 to 84 (A2 and B1) and every genre deck, out of scope. Branches `decks/sw-a1-wave1`, `decks/sw-phonetics-wave1`, `tools/sw-transcribe` and `tools/sw-phonetic-registry` are left for the owner to delete.
 
 Lessons: push the shared branch after every worker commit; the dump has translated examples for only a few dozen words, so word-unit examples are composed from verified frames and every one is queued; days of the week are proper-noun entries in the Wiktionary extract; keyword-ranked candidate lists must be curated before building; a path `grammar` topic must equal the deck id suffix; table decks with several rows per verb need distinct lemma keys.
+
+## 6. B1 push, 2026-12-13
+
+Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all to the best of your ability (and without any made up content, as everything shall be from wiktionary)" (2026-12-12). Method: words and meanings only from English Wiktionary (kaikki Swahili dump of 2026-12-13), chosen per theme from curated headword lists (plus words frequent in Tatoeba's Swahili sentences), each checked in the dump for a clean everyday first sense; reading and IPA from `tools/transcribe.py sw`, narrow `phonetic` from `tools/derive_phonetic.py`. Grammar tables are the subject or negative-subject concord plus the marker string of the verb's Wiktionary conjugation table (the negative present is copied whole); derived-verb pairs are the verbs Wiktionary marks as passive, applicative or causative of a verb on the path; comparison and reported speech use the Wiktionary entry for `kuliko` and phrases attested in Tatoeba sentences. Sentences are Tatoeba swh-eng pairs whose every word maps to a card. Each PR got one Sonnet review whose blocking findings were fixed.
+
+| PR | What |
+|---|---|
+| #2073, #2074 | A2/B1 word units 32 to 83 (42 themes, about 1,270 cards) |
+| #2076 | the ten A2/B1 grammar units (29 decks: tenses, negation, object markers, imperatives, relatives, comparison, passive, applicative and causative, if and when, reported speech) |
+| #2080 | 224 Tatoeba sentences in 41 sentences decks |
+| #2081 | top-up of thin units with about 180 common words (Tatoeba frequency) |
+| #2082 | `sw-proverbs-1`, 13 proverbs from Wiktionary (genre proverbs, not counted in the culture bar) |
+
+Card id ranges: 5000 to 6999 words, 7000 to 7999 sentences, 8000 to 8999 top-up, 9000 proverbs.
+
+### Shortfalls (not invented)
+
+- Words: about 82 percent of the 2,800 planned words to B1 (planned counts left unchanged so the app measure shows the gap). Where the first Wiktionary sense was not the everyday sense and no other sense fitted, the word was dropped (kutupa, kutua, kuhara and others); proper-noun entries (months, Krismasi) are not cards; plural-only and derived-verb entries without a gloss of their own were left out.
+- Grammar: the object-marker, relative-forms and imperative decks cover the verbs whose Wiktionary table is complete; the relative forms before the stem (aliye-soma) and the negative relative are not built. Comparison has the four examples Wiktionary gives for `kuliko`.
+- Sentences: only those whose every word maps to a card; the resolver was checked by the reviewer, and about 30 mis-mapped or unnatural ones were dropped.
+- Culture (72 cards): not built. The only reachable Swahili passages with an English translation are Steere's public-domain "Swahili Tales" (1870), available here only as archive.org OCR text with errors that cannot be repaired from a second source; no page scan or other edition was reachable. Nothing was composed or repaired by guess. The Wiktionary proverbs (13 with a short gloss) are in `sw-proverbs-1`.
+- Nothing is checked by a Swahili speaker.
