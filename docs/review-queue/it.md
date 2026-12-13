@@ -700,3 +700,5 @@ Course-wide and unit doubts (old table: read by the feed, never asked as a card 
 | unit-level | it-sound-differences | Cards carry no example sentences: no read sentence uses only taught words. | IT-100 | 2026-11-28 |
 | unit-level | it-grammar-articles-gender-sentences | Sentences use fixed frames (Questo è, Ho, X è qui); no Wiktionary sentence has only taught words. | IT-100 | 2026-11-28 |
 | unit-level | it-grammar-be-verbs | The table gives siete as the marked siéte; Wiktionary also gives sjete and sjɛte. | IT-100 | 2026-11-28 |
+| unit-level | it-culture-1 | The engine reads Dante's facieno as faˈtʃeno; the stress and openness are not given by any source read. | IT-GRAM | 2026-12-13 |
+| unit-level | it-culture-1 | English Wikipedia dates the Longfellow line All hope abandon, ye who enter in! as 1882; the translation was first published in 1867. The card gives both. | IT-GRAM | 2026-12-13 |

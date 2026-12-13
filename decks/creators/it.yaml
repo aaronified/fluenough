@@ -1,0 +1,53 @@
+# The people behind the Italian culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
+# Dates are the years of birth and death. The eras follow the usual Italian periods.
+# No pictures: none has a licence checked yet.
+schema: 1
+kind: "creators"
+id: "creators-it"
+language: "it"
+license: "CC-BY-SA-4.0"
+eras:
+  - id: "medioevo"
+    name: { it: "Medioevo", en: "Middle Ages" }
+    from: 1000
+    to: 1492
+  - id: "rinascimento"
+    name: { it: "Rinascimento", en: "Renaissance" }
+    from: 1492
+    to: 1600
+  - id: "seicento-settecento"
+    name: { it: "Seicento e Settecento", en: "Seventeenth and eighteenth centuries" }
+    from: 1600
+    to: 1800
+  - id: "ottocento"
+    name: { it: "Ottocento", en: "Nineteenth century" }
+    from: 1800
+    to: 1900
+  - id: "novecento"
+    name: { it: "Novecento", en: "Twentieth century" }
+    from: 1900
+    to: 2000
+  - id: "duemila"
+    name: { it: "Duemila", en: "Twenty-first century" }
+    from: 2000
+    to: null
+creators:
+  - id: "it-dante-alighieri"
+    name:
+      it: { text: "Dante Alighieri", ipa: "ˈdante aliˈɡjɛri" }
+      en: { text: "Dante Alighieri" }
+    born: 1265
+    died: 1321
+    era: "medioevo"
+    bio:
+      en: "Dante Alighieri was a poet from Florence. He wrote the Divine Comedy, a long poem in three parts, Inferno, Purgatorio and Paradiso. He died in Ravenna in 1321."
+    legacy:
+      text:
+        en: "The Divine Comedy is widely considered the pre-eminent work of Italian literature."
+      items:
+        - kind: "other"
+          text:
+            en: "English Wikipedia says the Divine Comedy is widely considered the pre-eminent work in Italian literature."
+          source:
+            url: "https://en.wikipedia.org/wiki/Divine_Comedy"
+            accessed: "2026-12-13"
