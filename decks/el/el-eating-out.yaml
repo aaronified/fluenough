@@ -1,0 +1,97 @@
+schema: 1
+id: "el-eating-out"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "eating-out"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5000"
+    target: "διψάω"
+    reading: "dipsáo"
+    ipa: "ðiˈpsao"
+    pos: "verb"
+    tags: ["eating-out"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Διψάω.", reading: "dipsáo.", ipa: "ðiˈpsao", source: "tatoeba:5379604", bases: [{ word: "Διψάω", base: "διψάω", reading: "dipsáo" }] }
+      - { target: "Διψάς;", reading: "dipsás?", ipa: "ðiˈpsas", source: "tatoeba:5619149", bases: [{ word: "Διψάς", base: "διψάω", reading: "dipsáo" }] }
+      - { target: "Δίψασα.", reading: "dípsasa.", ipa: "ˈðipsasa", source: "tatoeba:7970850", bases: [{ word: "Δίψασα", base: "διψάω", reading: "dipsáo" }] }
+  - id: "el-5001"
+    target: "πίτσα"
+    reading: "pítsa"
+    ipa: "ˈpitsa"
+    pos: "noun"
+    gender: "f"
+    tags: ["eating-out"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η πίτσα έχει τυρί.", reading: "i pítsa échei tyrí.", ipa: "i ˈpitsa ˈexi tiˈɾi", source: "tatoeba:11158481", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "πίτσα", base: "πίτσα", reading: "pítsa" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "τυρί", base: "τυρί", reading: "tyrí" }] }
+      - { target: "Το μεσημεριανό είναι πίτσα.", reading: "to mesimerianó eínai pítsa.", ipa: "to mesimeɾjaˈno ˈine ˈpitsa", source: "tatoeba:11142604", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "μεσημεριανό", base: "μεσημεριανό", reading: "mesimerianó" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "πίτσα", base: "πίτσα", reading: "pítsa" }] }
+  - id: "el-5002"
+    target: "χορτοφάγος"
+    reading: "chortofágos"
+    ipa: "xoɾtoˈfaɣos"
+    pos: "noun"
+    gender: "m"
+    tags: ["eating-out"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι χορτοφάγος.", reading: "eímai chortofágos.", ipa: "ˈime xoɾtoˈfaɣos", source: "tatoeba:1307901", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "χορτοφάγος", base: "χορτοφάγος", reading: "chortofágos" }] }
+      - { target: "Είμαι χορτοφάγος!", reading: "eímai chortofágos!", ipa: "ˈime xoɾtoˈfaɣos", source: "tatoeba:1559336", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "χορτοφάγος", base: "χορτοφάγος", reading: "chortofágos" }] }
+      - { target: "Είσαι χορτοφάγος;", reading: "eísai chortofágos?", ipa: "ˈise xoɾtoˈfaɣos", source: "tatoeba:2466001", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "χορτοφάγος", base: "χορτοφάγος", reading: "chortofágos" }] }
+  - id: "el-5003"
+    target: "ποτό"
+    reading: "potó"
+    ipa: "poˈto"
+    pos: "noun"
+    gender: "n"
+    tags: ["eating-out"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Θέλω ένα ποτό.", reading: "thélo éna potó.", ipa: "ˈθelo ˈena poˈto", source: "tatoeba:5414300", bases: [{ word: "Θέλω", base: "θέλω", reading: "thélo" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "ποτό", base: "ποτό", reading: "potó" }] }
+      - { target: "Πάμε για ένα ποτό;", reading: "páme yia éna potó?", ipa: "ˈpame ʝa ˈena poˈto", source: "tatoeba:1413526", bases: [{ word: "Πάμε", base: "πάω", reading: "páo" }, { word: "για", base: "για", reading: "yia" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "ποτό", base: "ποτό", reading: "potó" }] }
+      - { target: "Αυτός πουλάει ποτά.", reading: "aftós pouláei potá.", ipa: "afˈtos puˈlai poˈta", source: "tatoeba:3611264", bases: [{ word: "Αυτός", base: "αυτός", reading: "aftós" }, { word: "πουλάει", base: "πουλάω", reading: "pouláo" }, { word: "ποτά", base: "ποτό", reading: "potó" }] }
+  - id: "el-5004"
+    target: "μπύρα"
+    reading: "býra"
+    ipa: "ˈbiɾa"
+    pos: "noun"
+    gender: "f"
+    tags: ["eating-out"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πίνει μπύρα.", reading: "pínei býra.", ipa: "ˈpini ˈbiɾa", source: "tatoeba:4750998", bases: [{ word: "Πίνει", base: "πίνω", reading: "píno" }, { word: "μπύρα", base: "μπύρα", reading: "býra" }] }
+      - { target: "Πίνεις μπύρα;", reading: "píneis býra?", ipa: "ˈpinis ˈbiɾa", source: "tatoeba:3743013", bases: [{ word: "Πίνεις", base: "πίνω", reading: "píno" }, { word: "μπύρα", base: "μπύρα", reading: "býra" }] }
+      - { target: "Πίνω μπύρα τώρα.", reading: "píno býra tóra.", ipa: "ˈpino ˈbiɾa ˈtoɾa", source: "tatoeba:8948121", bases: [{ word: "Πίνω", base: "πίνω", reading: "píno" }, { word: "μπύρα", base: "μπύρα", reading: "býra" }, { word: "τώρα", base: "τώρα", reading: "tóra" }] }
+  - id: "el-5005"
+    target: "μενού"
+    reading: "menoú"
+    ipa: "meˈnu"
+    pos: "noun"
+    gender: "n"
+    tags: ["eating-out"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν είναι στο μενού.", reading: "den eínai sto menoú.", ipa: "ðen ˈine sto meˈnu", source: "tatoeba:7766608", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "στο", base: "σε", reading: "se" }, { word: "μενού", base: "μενού", reading: "menoú" }] }
+      - { target: "Αυτό είναι ένα μενού.", reading: "aftó eínai éna menoú.", ipa: "afˈto ˈine ˈena meˈnu", source: "tatoeba:3740464", bases: [{ word: "Αυτό", base: "αυτό", reading: "aftó" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "μενού", base: "μενού", reading: "menoú" }] }
+  - id: "el-5006"
+    target: "πεινάω"
+    reading: "peináo"
+    ipa: "piˈnao"
+    pos: "verb"
+    tags: ["eating-out"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πεινάω.", reading: "peináo.", ipa: "piˈnao", source: "tatoeba:1333185", bases: [{ word: "Πεινάω", base: "πεινάω", reading: "peináo" }] }
+      - { target: "Πεινάς;", reading: "peinás?", ipa: "piˈnas", source: "tatoeba:5619147", bases: [{ word: "Πεινάς", base: "πεινάω", reading: "peináo" }] }
+      - { target: "Πεινάμε.", reading: "peináme.", ipa: "piˈname", source: "tatoeba:5459660", bases: [{ word: "Πεινάμε", base: "πεινάω", reading: "peináo" }] }

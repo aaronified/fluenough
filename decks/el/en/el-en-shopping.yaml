@@ -1,0 +1,301 @@
+schema: 1
+id: "el-en-shopping"
+kind: "layer"
+core: "el-shopping"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Shopping"
+license: "CC-BY-SA-4.0"
+description: "Shops, prices, selling, owing and costing. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-3849":
+    native: "to cost"
+    notes:
+      "n1": "κοστίζω (kostízo) is in the first person singular (the 'I' form)."
+    examples:
+      "Πόσο κοστίζουν τα μήλα;":
+        native: "How much do the apples cost?"
+        bases:
+          "Πόσο": "how much"
+          "κοστίζουν": "cost"
+          "τα": "the"
+          "μήλα": "apple"
+      "Πόσο κοστίζει αυτό το καπέλο;":
+        native: "How much is this hat?"
+        bases:
+          "Πόσο": "how much"
+          "κοστίζει": "cost"
+          "αυτό": "this"
+          "το": "the"
+          "καπέλο": "hat"
+      "Πόσο κοστίζει αυτή η μπανάνα;":
+        native: "How much does this banana cost?"
+        bases:
+          "Πόσο": "how much"
+          "κοστίζει": "cost"
+          "αυτή": "she"
+          "η": "the"
+          "μπανάνα": "banana"
+  "el-3850":
+    native: "to be worth, to deserve"
+    notes:
+      "n1": "αξίζω (axízo) is in the first person singular (the 'I' form)."
+    examples:
+      "Το αξίζω.":
+        native: "I deserve it."
+        bases:
+          "Το": "the"
+          "αξίζω": "be worth, to deserve"
+      "Το αξίζουν.":
+        native: "They deserve it."
+        bases:
+          "Το": "the"
+          "αξίζουν": "be worth, to deserve"
+      "Αυτό δεν αξίζει πολλά.":
+        native: "This is not worth much."
+        bases:
+          "Αυτό": "this"
+          "δεν": "not"
+          "αξίζει": "be worth, to deserve"
+          "πολλά": "very; much"
+  "el-3851":
+    native: "to owe"
+    notes:
+      "n1": "οφείλω (ofeílo) is in the first person singular (the 'I' form). It means the same as χρωστάω (chrostáo), the everyday word."
+    examples:
+      "Πόσα μου οφείλεις;":
+        native: "How much do you owe me?"
+        bases:
+          "Πόσα": "how much, how many"
+          "μου": "my, me (clitic, after the noun)"
+          "οφείλεις": "owe"
+      "Πόσα μου οφείλετε;":
+        native: "How much do you owe me?"
+        bases:
+          "Πόσα": "how much, how many"
+          "μου": "my, me (clitic, after the noun)"
+          "οφείλετε": "owe"
+  "el-3852":
+    native: "free of charge"
+    notes:
+      "n1": "δωρεάν (doreán) is an adverb."
+    examples:
+      "Αυτό είναι δωρεάν.":
+        native: "This is for free."
+        bases:
+          "Αυτό": "this"
+          "είναι": "be"
+          "δωρεάν": "free of charge"
+      "Αυτή εδώ είναι δωρεάν.":
+        native: "This one is free."
+        bases:
+          "Αυτή": "she"
+          "εδώ": "here"
+          "είναι": "be"
+          "δωρεάν": "free of charge"
+  "el-3853":
+    native: "expensive, at a high price"
+    notes:
+      "n1": "ακριβά (akrivá) is an adverb."
+    examples:
+      "Τα ταξί είναι ακριβά.":
+        native: "Taxis are expensive."
+        bases:
+          "Τα": "the"
+          "ταξί": "taxi"
+          "είναι": "be"
+          "ακριβά": "expensive, at a high price"
+      "Όλα είναι ακριβά εδώ.":
+        native: "Everything is expensive here."
+        bases:
+          "Όλα": "everything"
+          "είναι": "be"
+          "ακριβά": "expensive, at a high price"
+          "εδώ": "here"
+      "Αυτά τα βιβλία ήταν ακριβά.":
+        native: "These books were expensive."
+        bases:
+          "Αυτά": "they (neuter plural)"
+          "τα": "the"
+          "βιβλία": "book"
+          "ήταν": "be"
+          "ακριβά": "expensive, at a high price"
+  "el-3854":
+    native: "to owe"
+    notes:
+      "n1": "χρωστάω (chrostáo) is in the first person singular (the 'I' form). It means the same as οφείλω (ofeílo), which is the more formal word."
+    examples:
+      "Πόσα χρωστάς;":
+        native: "How much do you owe?"
+        bases:
+          "Πόσα": "how much, how many"
+          "χρωστάς": "owe"
+      "Πόσα μου χρωστάς;":
+        native: "How much do you owe me?"
+        bases:
+          "Πόσα": "how much, how many"
+          "μου": "my, me (clitic, after the noun)"
+          "χρωστάς": "owe"
+      "Σου χρωστάω πολλά.":
+        native: "I owe you a lot."
+        bases:
+          "Σου": "you (informal)"
+          "χρωστάω": "owe"
+          "πολλά": "very; much"
+  "el-3855":
+    native: "to sell"
+    notes:
+      "n1": "πουλάω (pouláo) is in the first person singular (the 'I' form)."
+    examples:
+      "Τι πουλάνε;":
+        native: "What are they selling?"
+        bases:
+          "Τι": "what"
+          "πουλάνε": "sell"
+      "Πουλάω ομπρέλες.":
+        native: "I sell umbrellas."
+        bases:
+          "Πουλάω": "sell"
+          "ομπρέλες": "umbrella"
+      "Πουλάει λαχανικά.":
+        native: "She sells vegetables."
+        bases:
+          "Πουλάει": "sell"
+          "λαχανικά": "vegetable"
+  "el-3856":
+    native: "bakery"
+    notes:
+      "n1": "αρτοποιείο (artopoieío) is neuter: το αρτοποιείο (to artopoieío)."
+    examples:
+      "Πήγα στο αρτοποιείο.":
+        native: "I went to the bakery."
+        bases:
+          "Πήγα": "go"
+          "στο": "in, at, to"
+          "αρτοποιείο": "bakery"
+      "Πού είναι το αρτοποιείο;":
+        native: "Where's the bakery?"
+        bases:
+          "Πού": "where"
+          "είναι": "be"
+          "το": "the"
+          "αρτοποιείο": "bakery"
+      "Πού είναι ένα αρτοποιείο;":
+        native: "Where is a bakery?"
+        bases:
+          "Πού": "where"
+          "είναι": "be"
+          "ένα": "one"
+          "αρτοποιείο": "bakery"
+  "el-3857":
+    native: "to spend (money)"
+    notes:
+      "n1": "ξοδεύω (xodévo) is in the first person singular (the 'I' form)."
+    examples:
+      "Ξοδεύει πολλά χρήματα.":
+        native: "He spends too much money."
+        bases:
+          "Ξοδεύει": "spend (money)"
+          "πολλά": "very; much"
+          "χρήματα": "money"
+      "Ξοδεύει πολλά χρήματα για βιβλία.":
+        native: "She spends a lot of money on books."
+        bases:
+          "Ξοδεύει": "spend (money)"
+          "πολλά": "very; much"
+          "χρήματα": "money"
+          "για": "for"
+          "βιβλία": "book"
+      "Ξοδεύει πολλά χρήματα ταξιδεύοντας.":
+        native: "He spends a lot of money travelling."
+        bases:
+          "Ξοδεύει": "spend (money)"
+          "πολλά": "very; much"
+          "χρήματα": "money"
+          "ταξιδεύοντας": "travel"
+  "el-3858":
+    native: "customer"
+    notes:
+      "n1": "πελάτης (pelátis) is masculine: ο πελάτης (o pelátis)."
+    examples:
+      "Πόσους πελάτες έχετε;":
+        native: "How many clients do you have?"
+        bases:
+          "Πόσους": "how much, how many"
+          "πελάτες": "customer"
+          "έχετε": "have"
+      "Πόσους πελάτες έχεις;":
+        native: "How many clients do you have?"
+        bases:
+          "Πόσους": "how much, how many"
+          "πελάτες": "customer"
+          "έχεις": "have"
+  "el-3859":
+    native: "free, for nothing"
+    notes:
+      "n1": "τζάμπα (tzámpa) is an adverb."
+    examples:
+      "Αυτή εδώ είναι τζάμπα.":
+        native: "This one is free."
+        bases:
+          "Αυτή": "she"
+          "εδώ": "here"
+          "είναι": "be"
+          "τζάμπα": "free, for nothing"
+      "Αυτό εδώ είναι τζάμπα.":
+        native: "This one is free."
+        bases:
+          "Αυτό": "this"
+          "εδώ": "here"
+          "είναι": "be"
+          "τζάμπα": "free, for nothing"
+  "el-3860":
+    native: "shop"
+    notes:
+      "n1": "μαγαζί (magazí) is neuter: το μαγαζί (to magazí)."
+    examples:
+      "Το μαγαζί μας δεν είναι ανοιχτό.":
+        native: "Our store isn't open."
+        bases:
+          "Το": "the"
+          "μαγαζί": "shop"
+          "μας": "our, us (clitic)"
+          "δεν": "not"
+          "είναι": "be"
+          "ανοιχτό": "open"
+      "Πουλάνε τετράδια σε αυτό το μαγαζί;":
+        native: "Do they sell notebooks at that store?"
+        bases:
+          "Πουλάνε": "sell"
+          "τετράδια": "notebook"
+          "σε": "in, at, to"
+          "αυτό": "this"
+          "το": "the"
+          "μαγαζί": "shop"
+      "Σε αυτό το μαγαζί πουλάνε λουλούδια.":
+        native: "In that kiosk they sell flowers."
+        bases:
+          "Σε": "in, at, to"
+          "αυτό": "this"
+          "το": "the"
+          "μαγαζί": "shop"
+          "πουλάνε": "sell"
+          "λουλούδια": "flower"
+  "el-3861":
+    native: "to win, to earn"
+    notes:
+      "n1": "κερδίζω (kerdízo) is in the first person singular (the 'I' form)."
+    examples:
+      "Κέρδισα!":
+        native: "I won!"
+        bases:
+          "Κέρδισα": "win, to earn"
+      "Κέρδισαν.":
+        native: "They won."
+        bases:
+          "Κέρδισαν": "win, to earn"
+      "Κέρδισες.":
+        native: "You won."
+        bases:
+          "Κέρδισες": "win, to earn"
