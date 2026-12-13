@@ -1,0 +1,35 @@
+# The people behind the Russian culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
+# Dates are the years of birth and death. No pictures: none has a licence checked yet.
+schema: 1
+kind: "creators"
+id: "creators-ru"
+language: "ru"
+license: "CC-BY-SA-4.0"
+eras:
+  - id: "xix"
+    name: { ru: "XIX век", en: "Nineteenth century" }
+    from: 1800
+    to: 1900
+  - id: "xx"
+    name: { ru: "XX век", en: "Twentieth century" }
+    from: 1900
+    to: 2000
+creators:
+  - id: "ru-lev-tolstoy"
+    name:
+      ru: { text: "Лев Толстой", ipa: "lʲef tɐlˈstoj" }
+      en: { text: "Leo Tolstoy" }
+    born: 1828
+    died: 1910
+    era: "xix"
+    bio:
+      en: "Leo Tolstoy was a Russian writer, born at Yasnaya Polyana. He wrote the novels War and Peace and Anna Karenina. He died in 1910 at Astapovo."
+  - id: "ru-anton-chekhov"
+    name:
+      ru: { text: "Антон Чехов", ipa: "ɐnˈton ˈtɕexəf" }
+      en: { text: "Anton Chekhov" }
+    born: 1860
+    died: 1904
+    era: "xix"
+    bio:
+      en: "Anton Chekhov was a Russian writer, born in Taganrog. He wrote short stories such as The Lady with the Dog, and plays such as The Seagull. He died in 1904 in Badenweiler."

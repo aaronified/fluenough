@@ -1,0 +1,264 @@
+# Russian culture 1: sentences from Russian prose in the public domain. The Russian is from Russian Wikisource; the English is Constance Garnett's published translation (she died in 1946), cut exactly as in the Project Gutenberg text. No English here is written by the builder.
+schema: 1
+id: "ru-culture-1"
+part: "core"
+kind: "vocab"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+genre: "culture"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "ru-9000"
+    target: "Жена не выходила из своих комнат, мужа третий день не было дома."
+    words: ["Жена", "не", "выходила", "из", "своих", "комнат", "мужа", "третий", "день", "не", "было", "дома"]
+    reading: "Zhena ne vykhodila iz svoikh komnat, muzha tretiy den' ne bylo doma."
+    ipa: "ʐɨˈna nʲɪ vɨxɐˈdʲilə ɪs svɐˈix ˈkomnət ˈmuʐə ˈtrʲetʲɪj dʲenʲ nʲɪ ˈbɨlə ˈdomə"
+    phonetic: "[ʐɨˈn̪a nʲɪ vɨxɐˈdʲiɫə ɪs̪ s̪vɐˈix ˈkomn̪ət̪ ˈmuʐə ˈt̪r̪ʲetʲɪj dʲenʲ nʲɪ ˈbɨɫə ˈd̪omə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "ru-lev-tolstoy"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "Жена", base: "жена", reading: "zhena" }
+      - { word: "не", base: "не", reading: "ne" }
+      - { word: "выходила", base: "выходить", reading: "vykhodit'" }
+      - { word: "из", base: "из", reading: "iz" }
+      - { word: "своих", base: "свой", reading: "svoy" }
+      - { word: "комнат", base: "комната", reading: "komnata" }
+      - { word: "мужа", base: "муж", reading: "muzh" }
+      - { word: "третий", base: "третий", reading: "tretiy" }
+      - { word: "день", base: "день", reading: "den'" }
+      - { word: "было", base: "быть", reading: "byt'" }
+      - { word: "дома", base: "дома", reading: "doma" }
+    source:
+      author: "Leo Tolstoy"
+      work: "Anna Karenina, Part 1, chapter 1"
+      date: "1875-1877"
+      edition: "Russian text: Russian Wikisource. English: Constance Garnett's translation, Project Gutenberg eBook #1399; cut exactly as in that text (the print has capitals and italics markers that are left out here)."
+      url: "https://ru.wikisource.org/wiki/Анна_Каренина_(Толстой)/Часть_I/Глава_I"
+      basis: "public-domain"
+      author_died: 1910
+      jurisdiction: "RU"
+      rights_checked: "2026-12-13"
+  - id: "ru-9001"
+    target: "Говорили, что на набережной появилось новое лицо: дама с собачкой."
+    words: ["Говорили", "что", "на", "набережной", "появилось", "новое", "лицо", "дама", "с", "собачкой"]
+    reading: "Govorili, chto na naberezhnoy poyavilos' novoye litso: dama s sobachkoy."
+    ipa: "ɡəvɐˈrʲilʲɪ ʂto nə ˈnabʲɪrʲɪʐnəj pəjɪˈvʲiləsʲ ˈnovəjə lʲɪˈtso ˈdamə s sɐˈbatɕkəj"
+    phonetic: "[ɡəvɐˈr̪ʲi̝lʲɪ ʂt̪o n̪ə ˈn̪abʲɪr̪ʲɪʐn̪əj pəjɪˈvʲiɫəs̪ʲ ˈn̪ovəjə lʲɪˈt̪s̪o ˈd̪amə s̪ s̪ɐˈbatɕkəj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "ru-anton-chekhov"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "Говорили", base: "говорить", reading: "govorit'" }
+      - { word: "что", base: "что", reading: "chto" }
+      - { word: "на", base: "на", reading: "na" }
+      - { word: "набережной", base: "набережная", reading: "naberezhnaya" }
+      - { word: "появилось", base: "появиться", reading: "poyavitsya" }
+      - { word: "новое", base: "новый", reading: "novy" }
+      - { word: "лицо", base: "лицо", reading: "litso" }
+      - { word: "дама", base: "дама", reading: "dama" }
+      - { word: "с", base: "с", reading: "s" }
+      - { word: "собачкой", base: "собачка", reading: "sobachka" }
+    source:
+      author: "Anton Chekhov"
+      work: "The Lady with the Dog (Дама с собачкой), chapter 1"
+      date: "1899"
+      edition: "Russian text: Russian Wikisource. English: Constance Garnett's translation, Project Gutenberg eBook #13415, The Lady with the Dog and Other Stories; cut exactly as in that text (the print has capitals and italics markers that are left out here)."
+      url: "https://ru.wikisource.org/wiki/Дама_с_собачкой_(Чехов)"
+      basis: "public-domain"
+      author_died: 1904
+      jurisdiction: "RU"
+      rights_checked: "2026-12-13"
+  - id: "ru-9002"
+    target: "Она гуляла одна, всё в том же берете, с белым шпицем; никто не знал, кто она, и называли ее просто так: дама с собачкой."
+    words: ["Она", "гуляла", "одна", "всё", "в", "том", "же", "берете", "с", "белым", "шпицем", "никто", "не", "знал", "кто", "она", "и", "называли", "ее", "просто", "так", "дама", "с", "собачкой"]
+    reading: "Ona gulyala odna, vsyo v tom zhe berete, s belym shpitsem; nikto ne znal, kto ona, i nazyvali yee prosto tak: dama s sobachkoy."
+    ipa: "ɐˈna ɡʊˈlʲalə ɐˈdna fsʲo f tom ʐə bʲɪˈrʲetʲɪ s ˈbʲelɨm ˈʂpʲitsəm nʲɪkˈto nʲɪ znal kto ɐˈna ɪ nəzɨˈvalʲɪ ˈjejə ˈprostə tak ˈdamə s sɐˈbatɕkəj"
+    phonetic: "[ɐˈn̪a ɡʊˈlʲaɫə ɐˈd̪n̪a fs̪ʲɵ f t̪om ʐə bʲɪˈr̪ʲetʲɪ s̪ ˈbʲeɫɨm ˈʂpʲit̪s̪əm nʲɪkˈt̪o nʲɪ z̪n̪ɑ̟ɫ kt̪o ɐˈn̪a ɪ n̪əz̪ɨˈvalʲɪ ˈjejə ˈpr̠os̪t̪ə t̪ak ˈd̪amə s̪ s̪ɐˈbatɕkəj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "ru-anton-chekhov"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "Она", base: "она", reading: "ona" }
+      - { word: "гуляла", base: "гулять", reading: "gulyat'" }
+      - { word: "одна", base: "один", reading: "odin" }
+      - { word: "всё", base: "весь", reading: "ves'" }
+      - { word: "в", base: "в", reading: "v" }
+      - { word: "том", base: "том", reading: "tom" }
+      - { word: "же", base: "же", reading: "zhe" }
+      - { word: "берете", base: "берет", reading: "beret" }
+      - { word: "с", base: "с", reading: "s" }
+      - { word: "белым", base: "белый", reading: "bely" }
+      - { word: "шпицем", base: "шпиц", reading: "shpits" }
+      - { word: "никто", base: "никто", reading: "nikto" }
+      - { word: "не", base: "не", reading: "ne" }
+      - { word: "знал", base: "знать", reading: "znat'" }
+      - { word: "кто", base: "кто", reading: "kto" }
+      - { word: "она", base: "она", reading: "ona" }
+      - { word: "и", base: "и", reading: "i" }
+      - { word: "называли", base: "называть", reading: "nazyvat'" }
+      - { word: "ее", base: "ее", reading: "yee" }
+      - { word: "просто", base: "просто", reading: "prosto" }
+      - { word: "так", base: "так", reading: "tak" }
+      - { word: "дама", base: "дама", reading: "dama" }
+      - { word: "собачкой", base: "собачка", reading: "sobachka" }
+    source:
+      author: "Anton Chekhov"
+      work: "The Lady with the Dog (Дама с собачкой), chapter 1"
+      date: "1899"
+      edition: "Russian text: Russian Wikisource. English: Constance Garnett's translation, Project Gutenberg eBook #13415, The Lady with the Dog and Other Stories; cut exactly as in that text (the print has capitals and italics markers that are left out here)."
+      url: "https://ru.wikisource.org/wiki/Дама_с_собачкой_(Чехов)"
+      basis: "public-domain"
+      author_died: 1904
+      jurisdiction: "RU"
+      rights_checked: "2026-12-13"
+  - id: "ru-9003"
+    target: "Его женили рано, когда он был еще студентом второго курса, и теперь жена казалась в полтора раза старше его."
+    words: ["Его", "женили", "рано", "когда", "он", "был", "еще", "студентом", "второго", "курса", "и", "теперь", "жена", "казалась", "в", "полтора", "раза", "старше", "его"]
+    reading: "Yego zhenili rano, kogda on byl yeshche studentom vtorogo kursa, i teper' zhena kazalas' v poltora raza starshe yego."
+    ipa: "jɪˈvo ʐɨˈnʲilʲɪ ˈranə kɐɡˈda on bɨl ˈjeɕːɪ stʊˈdʲentəm ftɐˈrovə kʊrˈsa ɪ tʲɪˈpʲerʲ ʐɨˈna kɐˈzaləsʲ f pəltɐˈra ˈrazə ˈstarʂə jɪˈvo"
+    phonetic: "[jɪˈvo ʐɨˈnʲi̝lʲɪ ˈr̠an̪ə kɐɡˈd̪a on̪ bɨɫ ˈjeɕːɪ s̪t̪ʊˈdʲen̪t̪əm ft̪ɐˈr̠ovə kʊr̠ˈs̪a ɪ tʲɪˈpʲer̪ʲ ʐɨˈn̪a kɐˈz̪ɑ̟ɫəs̪ʲ f pəɫt̪ɐˈr̠a ˈr̠az̪ə ˈs̪t̪ar̠ʂə jɪˈvo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "ru-anton-chekhov"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "Его", base: "его", reading: "yego" }
+      - { word: "женили", base: "женить", reading: "zhenit'" }
+      - { word: "рано", base: "рано", reading: "rano" }
+      - { word: "когда", base: "когда", reading: "kogda" }
+      - { word: "он", base: "он", reading: "on" }
+      - { word: "был", base: "быть", reading: "byt'" }
+      - { word: "еще", base: "еще", reading: "yeshche" }
+      - { word: "студентом", base: "студент", reading: "student" }
+      - { word: "второго", base: "второй", reading: "vtoroy" }
+      - { word: "курса", base: "курса", reading: "kursa" }
+      - { word: "и", base: "и", reading: "i" }
+      - { word: "теперь", base: "теперь", reading: "teper'" }
+      - { word: "жена", base: "жена", reading: "zhena" }
+      - { word: "казалась", base: "казаться", reading: "kazatsya" }
+      - { word: "в", base: "в", reading: "v" }
+      - { word: "полтора", base: "полтора", reading: "poltora" }
+      - { word: "раза", base: "раз", reading: "raz" }
+      - { word: "старше", base: "старый", reading: "stary" }
+      - { word: "его", base: "его", reading: "yego" }
+    source:
+      author: "Anton Chekhov"
+      work: "The Lady with the Dog (Дама с собачкой), chapter 1"
+      date: "1899"
+      edition: "Russian text: Russian Wikisource. English: Constance Garnett's translation, Project Gutenberg eBook #13415, The Lady with the Dog and Other Stories; cut exactly as in that text (the print has capitals and italics markers that are left out here)."
+      url: "https://ru.wikisource.org/wiki/Дама_с_собачкой_(Чехов)"
+      basis: "public-domain"
+      author_died: 1904
+      jurisdiction: "RU"
+      rights_checked: "2026-12-13"
+  - id: "ru-9004"
+    target: "Это была женщина высокая, с темными бровями, прямая, важная, солидная и, как она сама себя называла, мыслящая."
+    words: ["Это", "была", "женщина", "высокая", "с", "темными", "бровями", "прямая", "важная", "солидная", "и", "как", "она", "сама", "себя", "называла", "мыслящая"]
+    reading: "Eto byla zhenshchina vysokaya, s temnymi brovyami, pryamaya, vazhnaya, solidnaya i, kak ona sama sebya nazyvala, myslyashchaya."
+    ipa: "ˈɛtə bɨˈla ˈʐɛnɕːɪnə vɨˈsokəjə s tʲɪmˈnɨmʲɪ brɐˈvʲamʲɪ prʲɪˈmajə ˈvaʐnəjə sɐˈlʲidnəjə ɪ kak ɐˈna sɐˈma sʲɪˈbʲa nəzɨˈvalə ˈmɨslʲɪɕːɪjə"
+    phonetic: "[ˈɛt̪ə bɨˈɫa ˈʐɛn̪ɕːɪn̪ə vɨˈs̪okəjə s̪ tʲɪmˈn̪ɨmʲɪ br̠ɐˈvʲæmʲɪ pr̪ʲɪˈmajə ˈvaʐn̪əjə s̪ɐˈlʲid̪n̪əjə ɪ kak ɐˈn̪a s̪ɐˈma s̪ʲɪˈbʲa n̪əz̪ɨˈvɑ̟ɫə ˈmɨs̪lʲɪɕːɪjə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "ru-anton-chekhov"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "Это", base: "этот", reading: "etot" }
+      - { word: "была", base: "быть", reading: "byt'" }
+      - { word: "женщина", base: "женщина", reading: "zhenshchina" }
+      - { word: "высокая", base: "высокий", reading: "vysokiy" }
+      - { word: "с", base: "с", reading: "s" }
+      - { word: "темными", base: "тёмный", reading: "tyomny" }
+      - { word: "бровями", base: "бровь", reading: "brov'" }
+      - { word: "прямая", base: "прямая", reading: "pryamaya" }
+      - { word: "важная", base: "важный", reading: "vazhny" }
+      - { word: "солидная", base: "солидный", reading: "solidny" }
+      - { word: "и", base: "и", reading: "i" }
+      - { word: "как", base: "как", reading: "kak" }
+      - { word: "она", base: "она", reading: "ona" }
+      - { word: "сама", base: "сам", reading: "sam" }
+      - { word: "себя", base: "себя", reading: "sebya" }
+      - { word: "называла", base: "называть", reading: "nazyvat'" }
+      - { word: "мыслящая", base: "мыслящий", reading: "myslyashchiy" }
+    source:
+      author: "Anton Chekhov"
+      work: "The Lady with the Dog (Дама с собачкой), chapter 1"
+      date: "1899"
+      edition: "Russian text: Russian Wikisource. English: Constance Garnett's translation, Project Gutenberg eBook #13415, The Lady with the Dog and Other Stories; cut exactly as in that text (the print has capitals and italics markers that are left out here)."
+      url: "https://ru.wikisource.org/wiki/Дама_с_собачкой_(Чехов)"
+      basis: "public-domain"
+      author_died: 1904
+      jurisdiction: "RU"
+      rights_checked: "2026-12-13"
+  - id: "ru-9005"
+    target: "Изменять ей он начал уже давно, изменял часто и, вероятно, поэтому о женщинах отзывался почти всегда дурно, и когда в его присутствии говорили о них, то он называл их так: — Низшая раса!"
+    words: ["Изменять", "ей", "он", "начал", "уже", "давно", "изменял", "часто", "и", "вероятно", "поэтому", "о", "женщинах", "отзывался", "почти", "всегда", "дурно", "и", "когда", "в", "его", "присутствии", "говорили", "о", "них", "то", "он", "называл", "их", "так", "Низшая", "раса"]
+    reading: "Izmenyat' yey on nachal uzhe davno, izmenyal chasto i, veroyatno, poetomu o zhenshchinakh otzyvalsya pochti vsegda durno, i kogda v yego prisutstvii govorili o nikh, to on nazyval ikh tak: — Nizshaya rasa!"
+    ipa: "ɪzmʲɪˈnʲatʲ jej on ˈnatɕəl ʊˈʐɛ dɐˈvno ɪzmʲɪˈnʲal ˈtɕastə ɪ vʲɪrɐˈjatnə pɐˈɛtəmʊ ɐ ˈʐɛnɕːɪnəx ɐdzɨˈvalsʲə pɐtɕˈtʲi fsʲɪɡˈda ˈdurnə ɪ kɐɡˈda f jɪˈvo prʲɪˈsutstvʲɪɪ ɡəvɐˈrʲilʲɪ ɐ nʲix tə on nəzɨˈval ix tak ˈnʲisʂəjə ˈrasə"
+    phonetic: "[ɪz̪mʲɪˈnʲætʲ jej on̪ ˈn̪atɕəɫ ʊˈʐɛ d̪ɐˈvn̪o ɪz̪mʲɪˈnʲaɫ ˈtɕas̪t̪ə ɪ vʲɪr̠ɐˈjat̪n̪ə pɐˈɛt̪əmʊ ɐ ˈʐɛn̪ɕːɪn̪əx ɐd̪z̪ɨˈvɑ̟ɫs̪ʲə pɐtɕˈtʲi fs̪ʲɪɡˈd̪a ˈd̪ur̠n̪ə ɪ kɐɡˈd̪a f jɪˈvo pr̪ʲɪˈs̪ut̪s̪t̪vʲɪɪ ɡəvɐˈr̪ʲi̝lʲɪ ɐ nʲix t̪ə on̪ n̪əz̪ɨˈvɑ̟ɫ ix t̪ak ˈnʲis̪ʂəjə ˈr̠as̪ə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "ru-anton-chekhov"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "Изменять", base: "изменять", reading: "izmenyat'" }
+      - { word: "ей", base: "она", reading: "ona" }
+      - { word: "он", base: "он", reading: "on" }
+      - { word: "начал", base: "начать", reading: "nachat'" }
+      - { word: "уже", base: "уже", reading: "uzhe" }
+      - { word: "давно", base: "давно", reading: "davno" }
+      - { word: "изменял", base: "изменять", reading: "izmenyat'" }
+      - { word: "часто", base: "часто", reading: "chasto" }
+      - { word: "и", base: "и", reading: "i" }
+      - { word: "вероятно", base: "вероятно", reading: "veroyatno" }
+      - { word: "поэтому", base: "поэтому", reading: "poetomu" }
+      - { word: "о", base: "о", reading: "o" }
+      - { word: "женщинах", base: "женщина", reading: "zhenshchina" }
+      - { word: "отзывался", base: "отзываться", reading: "otzyvatsya" }
+      - { word: "почти", base: "почти", reading: "pochti" }
+      - { word: "всегда", base: "всегда", reading: "vsegda" }
+      - { word: "дурно", base: "дурно", reading: "durno" }
+      - { word: "когда", base: "когда", reading: "kogda" }
+      - { word: "в", base: "в", reading: "v" }
+      - { word: "его", base: "его", reading: "yego" }
+      - { word: "присутствии", base: "присутствие", reading: "prisutstvie" }
+      - { word: "говорили", base: "говорить", reading: "govorit'" }
+      - { word: "них", base: "они", reading: "oni" }
+      - { word: "то", base: "тот", reading: "tot" }
+      - { word: "называл", base: "называть", reading: "nazyvat'" }
+      - { word: "их", base: "их", reading: "ikh" }
+      - { word: "так", base: "так", reading: "tak" }
+      - { word: "Низшая", base: "низший", reading: "nizshiy" }
+      - { word: "раса", base: "раса", reading: "rasa" }
+    source:
+      author: "Anton Chekhov"
+      work: "The Lady with the Dog (Дама с собачкой), chapter 1"
+      date: "1899"
+      edition: "Russian text: Russian Wikisource. English: Constance Garnett's translation, Project Gutenberg eBook #13415, The Lady with the Dog and Other Stories; cut exactly as in that text (the print has capitals and italics markers that are left out here)."
+      url: "https://ru.wikisource.org/wiki/Дама_с_собачкой_(Чехов)"
+      basis: "public-domain"
+      author_died: 1904
+      jurisdiction: "RU"
+      rights_checked: "2026-12-13"
