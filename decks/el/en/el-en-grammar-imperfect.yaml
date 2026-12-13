@@ -1,0 +1,37 @@
+schema: 1
+id: "el-en-grammar-imperfect"
+kind: "layer"
+core: "el-grammar-imperfect"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The imperfect: was doing, used to do"
+license: "CC-BY-SA-4.0"
+description: "Sixteen verbs in the imperfect, the past tense of an action that was going on or that happened again and again, for all six persons. The endings are -α (-a), -ες (-es), -ε (-e), -αμε (-ame), -ατε (-ate), -αν (-an), added to the present stem; verbs in -άω (-áo) use -ούσα (-oúsa). Taken from Wikipedia's page on Modern Greek grammar and the Wiktionary entries of the words. Not yet checked by a Greek speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The imperfect: was doing, used to do"
+  slot_name: "person"
+  slots:
+    "1sg": "I (εγώ (egó))"
+    "2sg": "you, one person (εσύ (esí))"
+    "3sg": "he, she, it (αυτός (aftós), αυτή (aftí))"
+    "1pl": "we (εμείς (emeís))"
+    "2pl": "you, many people or polite (εσείς (eseís))"
+    "3pl": "they (αυτοί (aftoí))"
+  entries:
+    "eimai": "to be"
+    "echo": "to have"
+    "zo": "to live"
+    "doulevo": "to work"
+    "pleno": "to wash"
+    "pino": "to drink"
+    "milao": "to speak"
+    "anoigo": "to open"
+    "leo": "to say, tell"
+    "diavazo": "to read"
+    "tragoudao": "to sing"
+    "perimeno": "wait, wait for, expect"
+    "boro": "can, be able"
+    "thelo": "to want"
+    "xero": "to know"
+    "grafo": "to write"
+  notes: "The imperfect is the past tense of an action that was going on, that lasted or that happened again and again: έγραφα (égrafa) means 'I was writing' or 'I used to write'. It is built on the present (imperfective) stem, so γράφω (gráfo) gives έγραφα (égrafa) with the same stem γράφ- (gráf-). The endings are -α (-a), -ες (-es), -ε (-e), -αμε (-ame), -ατε (-ate), -αν (-an). The augment έ- (é-) is added only when the form would otherwise have fewer than three syllables: έγραφα (égrafa) has it, while γράφαμε (gráfame), δούλευα (doúleva) and διάβαζα (diávaza) do not need it. Verbs in -άω (-áo) and -ώ (-ó) usually take -ούσα (-oúsa) instead: μιλάω (miláo), μιλούσα (miloúsa); τραγουδάω (tragoudáo), τραγουδούσα (tragoudoúsa); ζω (zo), ζούσα (zoúsa). A few verbs have an irregular augment: είμαι (eímai), ήμουν (ímoun); έχω (écho), είχα (eícha); θέλω (thélo), ήθελα (íthela); ξέρω (xéro), ήξερα (íxera). είμαι (eímai) and έχω (écho) have no aorist, so the imperfect is their only past tense. The plural forms ήμασταν (ímastan) and ήσασταν (ísastan) also have the forms ήμαστε (ímaste) and ήσαστε (ísaste), which are rare in speech."

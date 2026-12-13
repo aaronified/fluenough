@@ -1,0 +1,192 @@
+schema: 1
+id: "el-help"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "help"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5010"
+    target: "σώζω"
+    reading: "sózo"
+    ipa: "ˈsozo"
+    pos: "verb"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Με έσωσε.", reading: "me ésose.", ipa: "me ˈesose", source: "tatoeba:5518099", bases: [{ word: "Με", base: "με", reading: "me" }, { word: "έσωσε", base: "σώζω", reading: "sózo" }] }
+      - { target: "Σώστε τα.", reading: "sóste ta.", ipa: "ˈsoste ta", source: "tatoeba:5573887", bases: [{ word: "Σώστε", base: "σώζω", reading: "sózo" }, { word: "τα", base: "ο", reading: "o" }] }
+      - { target: "Σώστε με.", reading: "sóste me.", ipa: "ˈsoste me", source: "tatoeba:5573921", bases: [{ word: "Σώστε", base: "σώζω", reading: "sózo" }, { word: "με", base: "με", reading: "me" }] }
+  - id: "el-5011"
+    target: "συμβουλεύω"
+    reading: "symvoulévo"
+    ipa: "simvuˈlevo"
+    pos: "verb"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Συμβουλέψου τον.", reading: "symvoulépsou ton.", ipa: "simvuˈlepsu ton", source: "tatoeba:5443951", bases: [{ word: "Συμβουλέψου", base: "συμβουλεύω", reading: "symvoulévo" }, { word: "τον", base: "ο", reading: "o" }] }
+      - { target: "Τι με συμβουλεύεις;", reading: "ti me symvouléveis?", ipa: "ti me simvuˈlevis", source: "tatoeba:2834320", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "με", base: "με", reading: "me" }, { word: "συμβουλεύεις", base: "συμβουλεύω", reading: "symvoulévo" }] }
+  - id: "el-5012"
+    target: "επικίνδυνος"
+    reading: "epikíndynos"
+    ipa: "epiˈkinðinos"
+    pos: "adj"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είναι επικίνδυνη.", reading: "eínai epikíndyni.", ipa: "ˈine epiˈkinðini", source: "tatoeba:3742530", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "επικίνδυνη", base: "επικίνδυνος", reading: "epikíndynos" }] }
+      - { target: "Είμαι επικίνδυνη.", reading: "eímai epikíndyni.", ipa: "ˈime epiˈkinðini", source: "tatoeba:3865762", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "επικίνδυνη", base: "επικίνδυνος", reading: "epikíndynos" }] }
+      - { target: "Είναι επικίνδυνο;", reading: "eínai epikíndyno?", ipa: "ˈine epiˈkinðino", source: "tatoeba:5413495", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "επικίνδυνο", base: "επικίνδυνος", reading: "epikíndynos" }] }
+  - id: "el-5013"
+    target: "βοηθάω"
+    reading: "voitháo"
+    ipa: "voiˈθao"
+    pos: "verb"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Βοηθάει.", reading: "voitháei.", ipa: "voiˈθai", source: "tatoeba:5459574", bases: [{ word: "Βοηθάει", base: "βοηθάω", reading: "voitháo" }] }
+      - { target: "Τον βοηθώ.", reading: "ton voithó.", ipa: "ton voiˈθo", source: "tatoeba:5459694", bases: [{ word: "Τον", base: "ο", reading: "o" }, { word: "βοηθώ", base: "βοηθάω", reading: "voitháo" }] }
+      - { target: "Τη βοηθάει.", reading: "ti voitháei.", ipa: "ti voiˈθai", source: "tatoeba:5459713", bases: [{ word: "Τη", base: "ο", reading: "o" }, { word: "βοηθάει", base: "βοηθάω", reading: "voitháo" }] }
+  - id: "el-5014"
+    target: "κίνδυνος"
+    reading: "kíndynos"
+    ipa: "ˈkinðinos"
+    pos: "noun"
+    gender: "m"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αυτός είναι ο κίνδυνος.", reading: "aftós eínai o kíndynos.", ipa: "afˈtos ˈine o ˈkinðinos", source: "tatoeba:5538380", bases: [{ word: "Αυτός", base: "αυτός", reading: "aftós" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "κίνδυνος", base: "κίνδυνος", reading: "kíndynos" }] }
+      - { target: "Η ζωή είναι γεμάτη κινδύνους.", reading: "i zoí eínai yemáti kindýnous.", ipa: "i zoˈi ˈine ʝeˈmati kinˈðinus", source: "tatoeba:12349312", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "ζωή", base: "ζωή", reading: "zoí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "γεμάτη", base: "γεμάτος", reading: "yemátos" }, { word: "κινδύνους", base: "κίνδυνος", reading: "kíndynos" }] }
+      - { target: "Ο κίνδυνος είναι πάρα πολύ μεγάλος.", reading: "o kíndynos eínai pára polý megálos.", ipa: "o ˈkinðinos ˈine ˈpaɾa poˈli meˈɣalos", source: "tatoeba:12001430", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "κίνδυνος", base: "κίνδυνος", reading: "kíndynos" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "πάρα", base: "πάρα", reading: "pára" }, { word: "πολύ", base: "πολύ", reading: "polý" }, { word: "μεγάλος", base: "μεγάλος", reading: "megálos" }] }
+  - id: "el-5015"
+    target: "κλέφτης"
+    reading: "kléftis"
+    ipa: "ˈkleftis"
+    pos: "noun"
+    gender: "m"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κλέφτης!", reading: "kléftis!", ipa: "ˈkleftis", source: "tatoeba:13833982", bases: [{ word: "Κλέφτης", base: "κλέφτης", reading: "kléftis" }] }
+      - { target: "Δεν είναι κλέφτης.", reading: "den eínai kléftis.", ipa: "ðen ˈine ˈkleftis", source: "tatoeba:10165157", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "κλέφτης", base: "κλέφτης", reading: "kléftis" }] }
+      - { target: "Ξέρω ποιος είναι ο κλέφτης.", reading: "xéro poios eínai o kléftis.", ipa: "ˈkseɾo pjos ˈine o ˈkleftis", source: "tatoeba:4707001", bases: [{ word: "Ξέρω", base: "ξέρω", reading: "xéro" }, { word: "ποιος", base: "ποιος", reading: "poios" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "κλέφτης", base: "κλέφτης", reading: "kléftis" }] }
+  - id: "el-5016"
+    target: "κλειδώνω"
+    reading: "kleidóno"
+    ipa: "kliˈðono"
+    pos: "verb"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κλείδωσε την πόρτα.", reading: "kleídose tin pórta.", ipa: "ˈkliðose tin ˈpoɾta", source: "tatoeba:5358634", bases: [{ word: "Κλείδωσε", base: "κλειδώνω", reading: "kleidóno" }, { word: "την", base: "ο", reading: "o" }, { word: "πόρτα", base: "πόρτα", reading: "pórta" }] }
+      - { target: "Κλειδώθηκα έξω από το σπίτι μου.", reading: "kleidóthika éxo apó to spíti mou.", ipa: "kliˈðoθika ˈekso aˈpo to ˈspiti mu", source: "tatoeba:5506352", bases: [{ word: "Κλειδώθηκα", base: "κλειδώνω", reading: "kleidóno" }, { word: "έξω", base: "έξω", reading: "éxo" }, { word: "από", base: "από", reading: "apó" }, { word: "το", base: "το", reading: "to" }, { word: "σπίτι", base: "σπίτι", reading: "spíti" }, { word: "μου", base: "μου", reading: "mou" }] }
+  - id: "el-5017"
+    target: "φωτιά"
+    reading: "fotiá"
+    ipa: "foˈtja"
+    pos: "noun"
+    gender: "f"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχεις φωτιά;", reading: "écheis fotiá?", ipa: "ˈexis foˈtja", source: "tatoeba:1383653", bases: [{ word: "Έχεις", base: "έχω", reading: "écho" }, { word: "φωτιά", base: "φωτιά", reading: "fotiá" }] }
+      - { target: "Είδες τη φωτιά;", reading: "eídes ti fotiá?", ipa: "ˈiðes ti foˈtja", source: "tatoeba:11404945", bases: [{ word: "Είδες", base: "βλέπω", reading: "vlépo" }, { word: "τη", base: "ο", reading: "o" }, { word: "φωτιά", base: "φωτιά", reading: "fotiá" }] }
+      - { target: "\"Φωτιά!\", φώναξε.", reading: "\"fotiá!\", fónaxe.", ipa: "foˈtja ˈfonakse", source: "tatoeba:1543829", bases: [{ word: "Φωτιά", base: "φωτιά", reading: "fotiá" }, { word: "φώναξε", base: "φωνάζω", reading: "fonázo" }] }
+  - id: "el-5018"
+    target: "φωνάζω"
+    reading: "fonázo"
+    ipa: "foˈnazo"
+    pos: "verb"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κάποιος φωνάζει.", reading: "kápoios fonázei.", ipa: "ˈkapjos foˈnazi", source: "tatoeba:3743009", bases: [{ word: "Κάποιος", base: "κάποιος", reading: "kápoios" }, { word: "φωνάζει", base: "φωνάζω", reading: "fonázo" }] }
+      - { target: "\"Φωτιά!\", φώναξε.", reading: "\"fotiá!\", fónaxe.", ipa: "foˈtja ˈfonakse", source: "tatoeba:1543829", bases: [{ word: "Φωτιά", base: "φωτιά", reading: "fotiá" }, { word: "φώναξε", base: "φωνάζω", reading: "fonázo" }] }
+      - { target: "Πώς σε φωνάζουν οι φίλοι σου;", reading: "pós se fonázoun oi fíloi sou?", ipa: "pos se foˈnazun i ˈfili su", source: "tatoeba:4381974", bases: [{ word: "Πώς", base: "πώς", reading: "pós" }, { word: "σε", base: "σε", reading: "se" }, { word: "φωνάζουν", base: "φωνάζω", reading: "fonázo" }, { word: "οι", base: "ο", reading: "o" }, { word: "φίλοι", base: "φίλος", reading: "fílos" }, { word: "σου", base: "εσύ", reading: "esí" }] }
+  - id: "el-5019"
+    target: "προσοχή"
+    reading: "prosochí"
+    ipa: "pɾosoˈxi"
+    pos: "noun"
+    gender: "f"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Προσοχή!", reading: "prosochí!", ipa: "pɾosoˈxi", source: "tatoeba:2679228", bases: [{ word: "Προσοχή", base: "προσοχή", reading: "prosochí" }] }
+      - { target: "Έδωσα προσοχή.", reading: "édosa prosochí.", ipa: "ˈeðosa pɾosoˈxi", source: "tatoeba:3800001", bases: [{ word: "Έδωσα", base: "δίνω", reading: "díno" }, { word: "προσοχή", base: "προσοχή", reading: "prosochí" }] }
+      - { target: "Προσοχή, παρακαλώ!", reading: "prosochí, parakaló!", ipa: "pɾosoˈxi paɾakaˈlo", source: "tatoeba:5479658", bases: [{ word: "Προσοχή", base: "προσοχή", reading: "prosochí" }, { word: "παρακαλώ", base: "παρακαλώ", reading: "parakaló" }] }
+  - id: "el-5020"
+    target: "συμβουλή"
+    reading: "symvoulí"
+    ipa: "simvuˈli"
+    pos: "noun"
+    gender: "f"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι καλή στις συμβουλές.", reading: "eímai kalí stis symvoulés.", ipa: "ˈime kaˈli stis simvuˈles", source: "tatoeba:7832841", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "καλή", base: "καλός", reading: "kalós" }, { word: "στις", base: "σε", reading: "se" }, { word: "συμβουλές", base: "συμβουλή", reading: "symvoulí" }] }
+      - { target: "Χρειάζομαι λίγες συμβουλές.", reading: "chreiázomai líyes symvoulés.", ipa: "ˈxɾjazome ˈliʝes simvuˈles", source: "tatoeba:2632640", bases: [{ word: "Χρειάζομαι", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "λίγες", base: "λίγος", reading: "lígos" }, { word: "συμβουλές", base: "συμβουλή", reading: "symvoulí" }] }
+      - { target: "Χρειάζομαι τη συμβουλή σου.", reading: "chreiázomai ti symvoulí sou.", ipa: "ˈxɾjazome ti simvuˈli su", source: "tatoeba:5518974", bases: [{ word: "Χρειάζομαι", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "τη", base: "ο", reading: "o" }, { word: "συμβουλή", base: "συμβουλή", reading: "symvoulí" }, { word: "σου", base: "εσύ", reading: "esí" }] }
+  - id: "el-5021"
+    target: "προειδοποιώ"
+    reading: "proeidopoió"
+    ipa: "pɾoiðoˈpjo"
+    pos: "verb"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Την προειδοποίησα.", reading: "tin proeidopoíisa.", ipa: "tin pɾoiðoˈpiisa", source: "tatoeba:5573927", bases: [{ word: "Την", base: "ο", reading: "o" }, { word: "προειδοποίησα", base: "προειδοποιώ", reading: "proeidopoió" }] }
+      - { target: "Τον προειδοποίησες;", reading: "ton proeidopoíises?", ipa: "ton pɾoiðoˈpiises", source: "tatoeba:5530513", bases: [{ word: "Τον", base: "ο", reading: "o" }, { word: "προειδοποίησες", base: "προειδοποιώ", reading: "proeidopoió" }] }
+      - { target: "Μας έχουν προειδοποιήσει.", reading: "mas échoun proeidopoiísei.", ipa: "mas ˈexun pɾoiðoˈpjisi", source: "tatoeba:5518931", bases: [{ word: "Μας", base: "μας", reading: "mas" }, { word: "έχουν", base: "έχω", reading: "écho" }, { word: "προειδοποιήσει", base: "προειδοποιώ", reading: "proeidopoió" }] }
+  - id: "el-5022"
+    target: "χαμένος"
+    reading: "chaménos"
+    ipa: "xaˈmenos"
+    pos: "adj"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι χαμένος.", reading: "eímai chaménos.", ipa: "ˈime xaˈmenos", source: "tatoeba:11502102", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "χαμένος", base: "χαμένος", reading: "chaménos" }] }
+      - { target: "Βρήκα το χαμένο μου πορτοφόλι.", reading: "vríka to chaméno mou portofóli.", ipa: "ˈvɾika to xaˈmeno mu poɾtoˈfoli", source: "tatoeba:5523612", bases: [{ word: "Βρήκα", base: "βρίσκω", reading: "vrísko" }, { word: "το", base: "το", reading: "to" }, { word: "χαμένο", base: "χαμένος", reading: "chaménos" }, { word: "μου", base: "μου", reading: "mou" }, { word: "πορτοφόλι", base: "πορτοφόλι", reading: "portofóli" }] }
+  - id: "el-5023"
+    target: "τηλεφωνώ"
+    reading: "tilefonó"
+    ipa: "tilefoˈno"
+    pos: "verb"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τηλεφώνησα.", reading: "tilefónisa.", ipa: "tileˈfonisa", source: "tatoeba:1192007", bases: [{ word: "Τηλεφώνησα", base: "τηλεφωνώ", reading: "tilefonó" }] }
+      - { target: "Του τηλεφώνησα.", reading: "tou tilefónisa.", ipa: "tu tileˈfonisa", source: "tatoeba:5480301", bases: [{ word: "Του", base: "του", reading: "tou" }, { word: "τηλεφώνησα", base: "τηλεφωνώ", reading: "tilefonó" }] }
+      - { target: "Μου τηλεφώνησες;", reading: "mou tilefónises?", ipa: "mu tileˈfonises", source: "tatoeba:5565126", bases: [{ word: "Μου", base: "μου", reading: "mou" }, { word: "τηλεφώνησες", base: "τηλεφωνώ", reading: "tilefonó" }] }
+  - id: "el-5024"
+    target: "ασφαλής"
+    reading: "asfalís"
+    ipa: "asfaˈlis"
+    pos: "adj"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν είσαι ασφαλής.", reading: "den eísai asfalís.", ipa: "ðen ˈise asfaˈlis", source: "tatoeba:5506698", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είσαι", base: "είμαι", reading: "eímai" }, { word: "ασφαλής", base: "ασφαλής", reading: "asfalís" }] }
+      - { target: "Όλοι ήταν ασφαλείς.", reading: "óloi ítan asfaleís.", ipa: "ˈoli ˈitan asfaˈlis", source: "tatoeba:5523239", bases: [{ word: "Όλοι", base: "όλος", reading: "ólos" }, { word: "ήταν", base: "είμαι", reading: "eímai" }, { word: "ασφαλείς", base: "ασφαλής", reading: "asfalís" }] }
+      - { target: "Είμαστε ασφαλείς εδώ;", reading: "eímaste asfaleís edó?", ipa: "ˈimaste asfaˈlis eˈðo", source: "tatoeba:5409995", bases: [{ word: "Είμαστε", base: "είμαι", reading: "eímai" }, { word: "ασφαλείς", base: "ασφαλής", reading: "asfalís" }, { word: "εδώ", base: "εδώ", reading: "edó" }] }

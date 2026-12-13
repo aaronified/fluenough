@@ -1,0 +1,204 @@
+schema: 1
+id: "el-school"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "school"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5025"
+    target: "μαθητής"
+    reading: "mathitís"
+    ipa: "maθiˈtis"
+    pos: "noun"
+    gender: "m"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι μαθητής.", reading: "eímai mathitís.", ipa: "ˈime maθiˈtis", source: "tatoeba:2656241", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "μαθητής", base: "μαθητής", reading: "mathitís" }] }
+      - { target: "Είστε μαθητές;", reading: "eíste mathités?", ipa: "ˈiste maθiˈtes", source: "tatoeba:5548295", bases: [{ word: "Είστε", base: "είμαι", reading: "eímai" }, { word: "μαθητές", base: "μαθητής", reading: "mathitís" }] }
+      - { target: "Είμαστε μαθητές.", reading: "eímaste mathités.", ipa: "ˈimaste maθiˈtes", source: "tatoeba:2781298", bases: [{ word: "Είμαστε", base: "είμαι", reading: "eímai" }, { word: "μαθητές", base: "μαθητής", reading: "mathitís" }] }
+  - id: "el-5026"
+    target: "φοιτητής"
+    reading: "foititís"
+    ipa: "fitiˈtis"
+    pos: "noun"
+    gender: "m"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι φοιτητής.", reading: "eímai foititís.", ipa: "ˈime fitiˈtis", source: "tatoeba:1307280", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "φοιτητής", base: "φοιτητής", reading: "foititís" }] }
+      - { target: "Είστε φοιτητές;", reading: "eíste foitités?", ipa: "ˈiste fitiˈtes", source: "tatoeba:5548299", bases: [{ word: "Είστε", base: "είμαι", reading: "eímai" }, { word: "φοιτητές", base: "φοιτητής", reading: "foititís" }] }
+      - { target: "Είμαστε φοιτητές.", reading: "eímaste foitités.", ipa: "ˈimaste fitiˈtes", source: "tatoeba:2781299", bases: [{ word: "Είμαστε", base: "είμαι", reading: "eímai" }, { word: "φοιτητές", base: "φοιτητής", reading: "foititís" }] }
+  - id: "el-5027"
+    target: "εξέταση"
+    reading: "exétasi"
+    ipa: "eˈksetasi"
+    pos: "noun"
+    gender: "f"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η εξέταση είναι εύκολη.", reading: "i exétasi eínai éfkoli.", ipa: "i eˈksetasi ˈine ˈefkoli", source: "tatoeba:3228896", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "εξέταση", base: "εξέταση", reading: "exétasi" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "εύκολη", base: "εύκολος", reading: "éfkolos" }] }
+      - { target: "Η εξέταση είναι δύσκολη.", reading: "i exétasi eínai dýskoli.", ipa: "i eˈksetasi ˈine ˈðiskoli", source: "tatoeba:3228899", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "εξέταση", base: "εξέταση", reading: "exétasi" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "δύσκολη", base: "δύσκολος", reading: "dýskolos" }] }
+      - { target: "Νομίζω, πέρασα τις εξετάσεις.", reading: "nomízo, pérasa tis exetáseis.", ipa: "noˈmizo ˈpeɾasa tis ekseˈtasis", source: "tatoeba:9933168", bases: [{ word: "Νομίζω", base: "νομίζω", reading: "nomízo" }, { word: "πέρασα", base: "περνάω", reading: "pernáo" }, { word: "τις", base: "ο", reading: "o" }, { word: "εξετάσεις", base: "εξέταση", reading: "exétasi" }] }
+  - id: "el-5028"
+    target: "ερώτηση"
+    reading: "erótisi"
+    ipa: "eˈɾotisi"
+    pos: "noun"
+    gender: "f"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Καλή ερώτηση.", reading: "kalí erótisi.", ipa: "kaˈli eˈɾotisi", source: "tatoeba:338393", bases: [{ word: "Καλή", base: "καλός", reading: "kalós" }, { word: "ερώτηση", base: "ερώτηση", reading: "erótisi" }] }
+      - { target: "Έχω ερωτήσεις.", reading: "écho erotíseis.", ipa: "ˈexo eɾoˈtisis", source: "tatoeba:5605451", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "ερωτήσεις", base: "ερώτηση", reading: "erótisi" }] }
+      - { target: "Απάντησε στην ερώτηση.", reading: "apántise stin erótisi.", ipa: "aˈpandise stin eˈɾotisi", source: "tatoeba:5451596", bases: [{ word: "Απάντησε", base: "απαντάω", reading: "apantáo" }, { word: "στην", base: "σε", reading: "se" }, { word: "ερώτηση", base: "ερώτηση", reading: "erótisi" }] }
+  - id: "el-5029"
+    target: "υπολογιστής"
+    reading: "ypoloyistís"
+    ipa: "ipoloʝiˈstis"
+    pos: "noun"
+    gender: "m"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχεις υπολογιστή;", reading: "écheis ypoloyistí?", ipa: "ˈexis ipoloʝiˈsti", source: "tatoeba:1413569", bases: [{ word: "Έχεις", base: "έχω", reading: "écho" }, { word: "υπολογιστή", base: "υπολογιστής", reading: "ypoloyistís" }] }
+      - { target: "Εγώ έχω υπολογιστή.", reading: "egó écho ypoloyistí.", ipa: "eˈɣo ˈexo ipoloʝiˈsti", source: "tatoeba:4223742", bases: [{ word: "Εγώ", base: "εγώ", reading: "egó" }, { word: "έχω", base: "έχω", reading: "écho" }, { word: "υπολογιστή", base: "υπολογιστής", reading: "ypoloyistís" }] }
+      - { target: "Αγοράζει τον υπολογιστή.", reading: "agorázei ton ypoloyistí.", ipa: "aɣoˈɾazi ton ipoloʝiˈsti", source: "tatoeba:3770058", bases: [{ word: "Αγοράζει", base: "αγοράζω", reading: "agorázo" }, { word: "τον", base: "ο", reading: "o" }, { word: "υπολογιστή", base: "υπολογιστής", reading: "ypoloyistís" }] }
+  - id: "el-5030"
+    target: "μαθηματικά"
+    reading: "mathimatiká"
+    ipa: "maθimatiˈka"
+    pos: "noun"
+    gender: "n"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι καλός στα μαθηματικά.", reading: "eímai kalós sta mathimatiká.", ipa: "ˈime kaˈlos sta maθimatiˈka", source: "tatoeba:2365032", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "καλός", base: "καλός", reading: "kalós" }, { word: "στα", base: "σε", reading: "se" }, { word: "μαθηματικά", base: "μαθηματικά", reading: "mathimatiká" }] }
+      - { target: "Αύριο έχουμε εξετάσεις μαθηματικών.", reading: "ávrio échoume exetáseis mathimatikón.", ipa: "ˈavɾjo ˈexume ekseˈtasis maθimatiˈkon", source: "tatoeba:14135146", bases: [{ word: "Αύριο", base: "αύριο", reading: "ávrio" }, { word: "έχουμε", base: "έχω", reading: "écho" }, { word: "εξετάσεις", base: "εξέταση", reading: "exétasi" }, { word: "μαθηματικών", base: "μαθηματικά", reading: "mathimatiká" }] }
+      - { target: "Αυτός δεν είναι καλός στα μαθηματικά.", reading: "aftós den eínai kalós sta mathimatiká.", ipa: "afˈtos ðen ˈine kaˈlos sta maθimatiˈka", source: "tatoeba:3018695", bases: [{ word: "Αυτός", base: "αυτός", reading: "aftós" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "καλός", base: "καλός", reading: "kalós" }, { word: "στα", base: "σε", reading: "se" }, { word: "μαθηματικά", base: "μαθηματικά", reading: "mathimatiká" }] }
+  - id: "el-5031"
+    target: "μαθήτρια"
+    reading: "mathítria"
+    ipa: "maˈθitɾja"
+    pos: "noun"
+    gender: "f"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι μαθήτρια.", reading: "eímai mathítria.", ipa: "ˈime maˈθitɾja", source: "tatoeba:2656242", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "μαθήτρια", base: "μαθήτρια", reading: "mathítria" }] }
+      - { target: "Είστε μαθήτριες;", reading: "eíste mathítries?", ipa: "ˈiste maˈθitɾjes", source: "tatoeba:5548297", bases: [{ word: "Είστε", base: "είμαι", reading: "eímai" }, { word: "μαθήτριες", base: "μαθήτρια", reading: "mathítria" }] }
+      - { target: "Είμαστε μαθήτριες.", reading: "eímaste mathítries.", ipa: "ˈimaste maˈθitɾjes", source: "tatoeba:2781301", bases: [{ word: "Είμαστε", base: "είμαι", reading: "eímai" }, { word: "μαθήτριες", base: "μαθήτρια", reading: "mathítria" }] }
+  - id: "el-5032"
+    target: "λεξικό"
+    reading: "lexikó"
+    ipa: "leksiˈko"
+    pos: "noun"
+    gender: "n"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχεις ένα λεξικό;", reading: "écheis éna lexikó?", ipa: "ˈexis ˈena leksiˈko", source: "tatoeba:2654813", bases: [{ word: "Έχεις", base: "έχω", reading: "écho" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "λεξικό", base: "λεξικό", reading: "lexikó" }] }
+      - { target: "Έχετε μαζί σας λεξικό;", reading: "échete mazí sas lexikó?", ipa: "ˈexete maˈzi sas leksiˈko", source: "tatoeba:2996988", bases: [{ word: "Έχετε", base: "έχω", reading: "écho" }, { word: "μαζί", base: "μαζί", reading: "mazí" }, { word: "σας", base: "εσείς", reading: "eseís" }, { word: "λεξικό", base: "λεξικό", reading: "lexikó" }] }
+      - { target: "Χρειάζομαι καλό λεξικό.", reading: "chreiázomai kaló lexikó.", ipa: "ˈxɾjazome kaˈlo leksiˈko", source: "tatoeba:5611295", bases: [{ word: "Χρειάζομαι", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "καλό", base: "καλός", reading: "kalós" }, { word: "λεξικό", base: "λεξικό", reading: "lexikó" }] }
+  - id: "el-5033"
+    target: "πρόταση"
+    reading: "prótasi"
+    ipa: "ˈpɾotasi"
+    pos: "noun"
+    gender: "f"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κατάλαβε μια πρόταση.", reading: "katálave mia prótasi.", ipa: "kaˈtalave mja ˈpɾotasi", source: "tatoeba:3209825", bases: [{ word: "Κατάλαβε", base: "καταλαβαίνω", reading: "katalavaíno" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "πρόταση", base: "πρόταση", reading: "prótasi" }] }
+      - { target: "Αυτή είναι μια πρόταση.", reading: "aftí eínai mia prótasi.", ipa: "afˈti ˈine mja ˈpɾotasi", source: "tatoeba:3837013", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "πρόταση", base: "πρόταση", reading: "prótasi" }] }
+      - { target: "Διαβάζω αυτή την πρόταση.", reading: "diavázo aftí tin prótasi.", ipa: "ðjaˈvazo afˈti tin ˈpɾotasi", source: "tatoeba:2907608", bases: [{ word: "Διαβάζω", base: "διαβάζω", reading: "diavázo" }, { word: "αυτή", base: "αυτή", reading: "aftí" }, { word: "την", base: "ο", reading: "o" }, { word: "πρόταση", base: "πρόταση", reading: "prótasi" }] }
+  - id: "el-5034"
+    target: "λέξη"
+    reading: "léxi"
+    ipa: "ˈleksi"
+    pos: "noun"
+    gender: "f"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν κατάλαβα λέξη.", reading: "den katálava léxi.", ipa: "ðen kaˈtalava ˈleksi", source: "tatoeba:11442468", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "κατάλαβα", base: "καταλαβαίνω", reading: "katalavaíno" }, { word: "λέξη", base: "λέξη", reading: "léxi" }] }
+      - { target: "Θυμάμαι αυτή τη λέξη.", reading: "thymámai aftí ti léxi.", ipa: "θiˈmame afˈti ti ˈleksi", source: "tatoeba:1518181", bases: [{ word: "Θυμάμαι", base: "θυμάμαι", reading: "thymámai" }, { word: "αυτή", base: "αυτή", reading: "aftí" }, { word: "τη", base: "ο", reading: "o" }, { word: "λέξη", base: "λέξη", reading: "léxi" }] }
+      - { target: "Μια λέξη ήταν αρκετή.", reading: "mia léxi ítan arketí.", ipa: "mja ˈleksi ˈitan aɾkeˈti", source: "tatoeba:11380271", bases: [{ word: "Μια", base: "ένας", reading: "énas" }, { word: "λέξη", base: "λέξη", reading: "léxi" }, { word: "ήταν", base: "είμαι", reading: "eímai" }, { word: "αρκετή", base: "αρκετός", reading: "arketós" }] }
+  - id: "el-5035"
+    target: "μάθημα"
+    reading: "máthima"
+    ipa: "ˈmaθima"
+    pos: "noun"
+    gender: "n"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχω μάθημα αύριο.", reading: "écho máthima ávrio.", ipa: "ˈexo ˈmaθima ˈavɾjo", source: "tatoeba:1321461", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "μάθημα", base: "μάθημα", reading: "máthima" }, { word: "αύριο", base: "αύριο", reading: "ávrio" }] }
+      - { target: "Το πρώτο μάθημα είναι εύκολο.", reading: "to próto máthima eínai éfkolo.", ipa: "to ˈpɾoto ˈmaθima ˈine ˈefkolo", source: "tatoeba:5523481", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "πρώτο", base: "πρώτος", reading: "prótos" }, { word: "μάθημα", base: "μάθημα", reading: "máthima" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "εύκολο", base: "εύκολος", reading: "éfkolos" }] }
+      - { target: "Τα μαθήματα ξεκινάνε πάλι σύντομα.", reading: "ta mathímata xekináne páli sýntoma.", ipa: "ta maˈθimata ksekiˈnane ˈpali ˈsindoma", source: "tatoeba:7796320", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "μαθήματα", base: "μάθημα", reading: "máthima" }, { word: "ξεκινάνε", base: "ξεκινάω", reading: "xekináo" }, { word: "πάλι", base: "πάλι", reading: "páli" }, { word: "σύντομα", base: "σύντομα", reading: "sýntoma" }] }
+  - id: "el-5036"
+    target: "πρόβλημα"
+    reading: "próvlima"
+    ipa: "ˈpɾovlima"
+    pos: "noun"
+    gender: "n"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχεις τρία προβλήματα.", reading: "écheis tría provlímata.", ipa: "ˈexis ˈtɾia pɾoˈvlimata", source: "tatoeba:5631817", bases: [{ word: "Έχεις", base: "έχω", reading: "écho" }, { word: "τρία", base: "τρία", reading: "tría" }, { word: "προβλήματα", base: "πρόβλημα", reading: "próvlima" }] }
+      - { target: "Υπάρχει κανένα πρόβλημα;", reading: "ypárchei kanéna próvlima?", ipa: "iˈpaɾxi kaˈnena ˈpɾovlima", source: "tatoeba:2390760", bases: [{ word: "Υπάρχει", base: "υπάρχω", reading: "ypárcho" }, { word: "κανένα", base: "κανένας", reading: "kanénas" }, { word: "πρόβλημα", base: "πρόβλημα", reading: "próvlima" }] }
+      - { target: "Έχω ένα μεγάλο πρόβλημα.", reading: "écho éna megálo próvlima.", ipa: "ˈexo ˈena meˈɣalo ˈpɾovlima", source: "tatoeba:2396416", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "μεγάλο", base: "μεγάλος", reading: "megálos" }, { word: "πρόβλημα", base: "πρόβλημα", reading: "próvlima" }] }
+  - id: "el-5037"
+    target: "τάξη"
+    reading: "táxi"
+    ipa: "ˈtaksi"
+    pos: "noun"
+    gender: "f"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ήρθα εδώ στην τρίτη τάξη.", reading: "írtha edó stin tríti táxi.", ipa: "ˈiɾθa eˈðo stin ˈtɾiti ˈtaksi", source: "tatoeba:7776449", bases: [{ word: "Ήρθα", base: "έρχομαι", reading: "érchomai" }, { word: "εδώ", base: "εδώ", reading: "edó" }, { word: "στην", base: "σε", reading: "se" }, { word: "τρίτη", base: "Τρίτη", reading: "tríti" }, { word: "τάξη", base: "τάξη", reading: "táxi" }] }
+      - { target: "Δεν υπάρχει κανείς στην τάξη.", reading: "den ypárchei kaneís stin táxi.", ipa: "ðen iˈpaɾxi kaˈnis stin ˈtaksi", source: "tatoeba:14012112", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "υπάρχει", base: "υπάρχω", reading: "ypárcho" }, { word: "κανείς", base: "κανένας", reading: "kanénas" }, { word: "στην", base: "σε", reading: "se" }, { word: "τάξη", base: "τάξη", reading: "táxi" }] }
+      - { target: "Το σχολείο μας έχει εννιά τάξεις.", reading: "to scholeío mas échei enniá táxeis.", ipa: "to sxoˈlio mas ˈexi enˈja ˈtaksis", source: "tatoeba:5480926", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "σχολείο", base: "σχολείο", reading: "scholeío" }, { word: "μας", base: "μας", reading: "mas" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "εννιά", base: "εννιά", reading: "enniá" }, { word: "τάξεις", base: "τάξη", reading: "táxi" }] }
+  - id: "el-5038"
+    target: "ιστορία"
+    reading: "istoría"
+    ipa: "istoˈɾia"
+    pos: "noun"
+    gender: "f"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πώς τελειώνει η ιστορία αυτή;", reading: "pós teleiónei i istoría aftí?", ipa: "pos telˈjoni i istoˈɾia afˈti", source: "tatoeba:12361317", bases: [{ word: "Πώς", base: "πώς", reading: "pós" }, { word: "τελειώνει", base: "τελειώνω", reading: "teleióno" }, { word: "η", base: "η", reading: "i" }, { word: "ιστορία", base: "ιστορία", reading: "istoría" }, { word: "αυτή", base: "αυτή", reading: "aftí" }] }
+      - { target: "Αυτή είναι η ιστορία μιας γάτας.", reading: "aftí eínai i istoría mias gátas.", ipa: "afˈti ˈine i istoˈɾia mjas ˈɣatas", source: "tatoeba:1562541", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "ιστορία", base: "ιστορία", reading: "istoría" }, { word: "μιας", base: "ένας", reading: "énas" }, { word: "γάτας", base: "γάτα", reading: "gáta" }] }
+  - id: "el-5039"
+    target: "απάντηση"
+    reading: "apántisi"
+    ipa: "aˈpandisi"
+    pos: "noun"
+    gender: "f"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχω την απάντηση.", reading: "écho tin apántisi.", ipa: "ˈexo tin aˈpandisi", source: "tatoeba:5523093", bases: [{ word: "Έχω", base: "έχω", reading: "écho" }, { word: "την", base: "ο", reading: "o" }, { word: "απάντηση", base: "απάντηση", reading: "apántisi" }] }
+      - { target: "Θέλω μια απάντηση.", reading: "thélo mia apántisi.", ipa: "ˈθelo mja aˈpandisi", source: "tatoeba:5418499", bases: [{ word: "Θέλω", base: "θέλω", reading: "thélo" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "απάντηση", base: "απάντηση", reading: "apántisi" }] }
+      - { target: "Ξέρεις την απάντηση;", reading: "xéreis tin apántisi?", ipa: "ˈkseɾis tin aˈpandisi", source: "tatoeba:1322543", bases: [{ word: "Ξέρεις", base: "ξέρω", reading: "xéro" }, { word: "την", base: "ο", reading: "o" }, { word: "απάντηση", base: "απάντηση", reading: "apántisi" }] }

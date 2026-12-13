@@ -1,0 +1,170 @@
+schema: 1
+id: "el-weather"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "weather"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-3813"
+    target: "σύννεφο"
+    reading: "sýnnefo"
+    ipa: "ˈsinefo"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Τα σύννεφα φέρνουν βροχή.", reading: "ta sýnnefa férnoun vrochí.", ipa: "ta ˈsinefa ˈfeɾnun vɾoˈxi", source: "tatoeba:11383297", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "σύννεφα", base: "σύννεφο", reading: "sýnnefo" }, { word: "φέρνουν", base: "φέρνω", reading: "férno" }, { word: "βροχή", base: "βροχή", reading: "vrochí" }] }
+      - { target: "Ο ουρανός έχει πολλά σύννεφα.", reading: "o ouranós échei pollá sýnnefa.", ipa: "o uɾaˈnos ˈexi poˈla ˈsinefa", source: "tatoeba:11401142", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "ουρανός", base: "ουρανός", reading: "ouranós" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "πολλά", base: "πολύ", reading: "polý" }, { word: "σύννεφα", base: "σύννεφο", reading: "sýnnefo" }] }
+      - { target: "Σήμερα έχει πιο πολλά σύννεφα από χτες.", reading: "símera échei pio pollá sýnnefa apó chtes.", ipa: "ˈsimeɾa ˈexi pjo poˈla ˈsinefa aˈpo xtes", source: "tatoeba:939806", bases: [{ word: "Σήμερα", base: "σήμερα", reading: "símera" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "πιο", base: "πιο", reading: "pio" }, { word: "πολλά", base: "πολύ", reading: "polý" }, { word: "σύννεφα", base: "σύννεφο", reading: "sýnnefo" }, { word: "από", base: "από", reading: "apó" }, { word: "χτες", base: "χθες", reading: "chthes" }] }
+  - id: "el-3814"
+    target: "φεγγάρι"
+    reading: "fengári"
+    ipa: "feŋˈɡaɾi"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μιλούσα στο φεγγάρι.", reading: "miloúsa sto fengári.", ipa: "miˈlusa sto feŋˈɡaɾi", source: "tatoeba:11388857", bases: [{ word: "Μιλούσα", base: "μιλάω", reading: "miláo" }, { word: "στο", base: "σε", reading: "se" }, { word: "φεγγάρι", base: "φεγγάρι", reading: "fengári" }] }
+      - { target: "Μιλούσα με το φεγγάρι.", reading: "miloúsa me to fengári.", ipa: "miˈlusa me to feŋˈɡaɾi", source: "tatoeba:11388858", bases: [{ word: "Μιλούσα", base: "μιλάω", reading: "miláo" }, { word: "με", base: "με", reading: "me" }, { word: "το", base: "το", reading: "to" }, { word: "φεγγάρι", base: "φεγγάρι", reading: "fengári" }] }
+  - id: "el-3815"
+    target: "βρέχω"
+    reading: "vrécho"
+    ipa: "ˈvɾexo"
+    pos: "verb"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Βρέχει.", reading: "vréchei.", ipa: "ˈvɾexi", source: "tatoeba:1286073", bases: [{ word: "Βρέχει", base: "βρέχω", reading: "vrécho" }] }
+      - { target: "Βρέχει;", reading: "vréchei?", ipa: "ˈvɾexi", source: "tatoeba:5591395", bases: [{ word: "Βρέχει", base: "βρέχω", reading: "vrécho" }] }
+      - { target: "Βρέχει έξω.", reading: "vréchei éxo.", ipa: "ˈvɾexi ˈekso", source: "tatoeba:13969095", bases: [{ word: "Βρέχει", base: "βρέχω", reading: "vrécho" }, { word: "έξω", base: "έξω", reading: "éxo" }] }
+  - id: "el-3816"
+    target: "καταιγίδα"
+    reading: "kataiyída"
+    ipa: "kateˈʝiða"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έρχεται καταιγίδα.", reading: "érchetai kataiyída.", ipa: "ˈeɾxete kateˈʝiða", source: "tatoeba:11559011", bases: [{ word: "Έρχεται", base: "έρχομαι", reading: "érchomai" }, { word: "καταιγίδα", base: "καταιγίδα", reading: "kataiyída" }] }
+      - { target: "Υπάρχουν πολλά σύννεφα στον ουρανό γιατί έρχεται η καταιγίδα.", reading: "ypárchoun pollá sýnnefa ston ouranó yiatí érchetai i kataiyída.", ipa: "iˈpaɾxun poˈla ˈsinefa ston uɾaˈno ʝaˈti ˈeɾxete i kateˈʝiða", source: "tatoeba:11833836", bases: [{ word: "Υπάρχουν", base: "υπάρχω", reading: "ypárcho" }, { word: "πολλά", base: "πολύ", reading: "polý" }, { word: "σύννεφα", base: "σύννεφο", reading: "sýnnefo" }, { word: "στον", base: "σε", reading: "se" }, { word: "ουρανό", base: "ουρανός", reading: "ouranós" }, { word: "γιατί", base: "γιατί", reading: "yatí" }, { word: "έρχεται", base: "έρχομαι", reading: "érchomai" }, { word: "η", base: "η", reading: "i" }, { word: "καταιγίδα", base: "καταιγίδα", reading: "kataiyída" }] }
+  - id: "el-3817"
+    target: "αστέρι"
+    reading: "astéri"
+    ipa: "aˈsteɾi"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν βλέπω το αστέρι.", reading: "den vlépo to astéri.", ipa: "ðen ˈvlepo to aˈsteɾi", source: "tatoeba:11277493", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "βλέπω", base: "βλέπω", reading: "vlépo" }, { word: "το", base: "το", reading: "to" }, { word: "αστέρι", base: "αστέρι", reading: "astéri" }] }
+      - { target: "Βλέπεις αυτό το αστέρι;", reading: "vlépeis aftó to astéri?", ipa: "ˈvlepis afˈto to aˈsteɾi", source: "tatoeba:12058718", bases: [{ word: "Βλέπεις", base: "βλέπω", reading: "vlépo" }, { word: "αυτό", base: "αυτό", reading: "aftó" }, { word: "το", base: "το", reading: "to" }, { word: "αστέρι", base: "αστέρι", reading: "astéri" }] }
+      - { target: "Αυτό το βιβλίο είναι για τα αστέρια.", reading: "aftó to vivlío eínai yia ta astéria.", ipa: "afˈto to viˈvlio ˈine ʝa ta aˈsteɾja", source: "tatoeba:3491094", bases: [{ word: "Αυτό", base: "αυτό", reading: "aftó" }, { word: "το", base: "το", reading: "to" }, { word: "βιβλίο", base: "βιβλίο", reading: "vivlío" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "για", base: "για", reading: "yia" }, { word: "τα", base: "ο", reading: "o" }, { word: "αστέρια", base: "αστέρι", reading: "astéri" }] }
+  - id: "el-3818"
+    target: "λιακάδα"
+    reading: "liakáda"
+    ipa: "ljaˈkaða"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Έχει λιακάδα.", reading: "échei liakáda.", ipa: "ˈexi ljaˈkaða", source: "tatoeba:5522315", bases: [{ word: "Έχει", base: "έχω", reading: "écho" }, { word: "λιακάδα", base: "λιακάδα", reading: "liakáda" }] }
+      - { target: "Έχει λιακάδα σήμερα.", reading: "échei liakáda símera.", ipa: "ˈexi ljaˈkaða ˈsimeɾa", source: "tatoeba:5517623", bases: [{ word: "Έχει", base: "έχω", reading: "écho" }, { word: "λιακάδα", base: "λιακάδα", reading: "liakáda" }, { word: "σήμερα", base: "σήμερα", reading: "símera" }] }
+  - id: "el-3819"
+    target: "φυσάω"
+    reading: "fysáo"
+    ipa: "fiˈsao"
+    pos: "verb"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Φυσάει ο άνεμος.", reading: "fysáei o ánemos.", ipa: "fiˈsai o ˈanemos", source: "tatoeba:1390501", bases: [{ word: "Φυσάει", base: "φυσάω", reading: "fysáo" }, { word: "ο", base: "ο", reading: "o" }, { word: "άνεμος", base: "άνεμος", reading: "ánemos" }] }
+      - { target: "Φυσάει πολύ σήμερα.", reading: "fysáei polý símera.", ipa: "fiˈsai poˈli ˈsimeɾa", source: "tatoeba:11559974", bases: [{ word: "Φυσάει", base: "φυσάω", reading: "fysáo" }, { word: "πολύ", base: "πολύ", reading: "polý" }, { word: "σήμερα", base: "σήμερα", reading: "símera" }] }
+      - { target: "Φυσάει πολύ στο χωριό σας το φθινόπωρο;", reading: "fysáei polý sto chorió sas to fthinóporo?", ipa: "fiˈsai poˈli sto xoɾˈjo sas to fθiˈnopoɾo", source: "tatoeba:11560006", bases: [{ word: "Φυσάει", base: "φυσάω", reading: "fysáo" }, { word: "πολύ", base: "πολύ", reading: "polý" }, { word: "στο", base: "σε", reading: "se" }, { word: "χωριό", base: "χωριό", reading: "chorió" }, { word: "σας", base: "εσείς", reading: "eseís" }, { word: "το", base: "το", reading: "to" }, { word: "φθινόπωρο", base: "φθινόπωρο", reading: "fthinóporo" }] }
+  - id: "el-3820"
+    target: "αέρας"
+    reading: "aéras"
+    ipa: "aˈeɾas"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Χρειάζομαι λίγο αέρα.", reading: "chreiázomai lígo aéra.", ipa: "ˈxɾjazome ˈliɣo aˈeɾa", source: "tatoeba:5413408", bases: [{ word: "Χρειάζομαι", base: "χρειάζομαι", reading: "chreiázomai" }, { word: "λίγο", base: "λίγο", reading: "lígo" }, { word: "αέρα", base: "αέρας", reading: "aéras" }] }
+      - { target: "Ο αέρας είναι πιο καθαρός μετά τη βροχή.", reading: "o aéras eínai pio katharós metá ti vrochí.", ipa: "o aˈeɾas ˈine pjo kaθaˈɾos meˈta ti vɾoˈxi", source: "tatoeba:12017557", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "αέρας", base: "αέρας", reading: "aéras" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "πιο", base: "πιο", reading: "pio" }, { word: "καθαρός", base: "καθαρός", reading: "katharós" }, { word: "μετά", base: "μετά", reading: "metá" }, { word: "τη", base: "ο", reading: "o" }, { word: "βροχή", base: "βροχή", reading: "vrochí" }] }
+  - id: "el-3821"
+    target: "βαθμός"
+    reading: "vathmós"
+    ipa: "vaθˈmos"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η θερμοκρασία έπεσε μερικούς βαθμούς.", reading: "i thermokrasía épese merikoús vathmoús.", ipa: "i θeɾmokɾaˈsia ˈepese meɾiˈkus vaθˈmus", source: "tatoeba:2936160", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "θερμοκρασία", base: "θερμοκρασία", reading: "thermokrasía" }, { word: "έπεσε", base: "πέφτω", reading: "péfto" }, { word: "μερικούς", base: "μερικοί", reading: "merikoí" }, { word: "βαθμούς", base: "βαθμός", reading: "vathmós" }] }
+      - { target: "Το βράδυ η θερμοκρασία έπεσε στους δέκα βαθμούς.", reading: "to vrády i thermokrasía épese stous déka vathmoús.", ipa: "to ˈvɾaði i θeɾmokɾaˈsia ˈepese stus ˈðeka vaθˈmus", source: "tatoeba:11562161", bases: [{ word: "Το", base: "το", reading: "to" }, { word: "βράδυ", base: "βράδυ", reading: "vrády" }, { word: "η", base: "η", reading: "i" }, { word: "θερμοκρασία", base: "θερμοκρασία", reading: "thermokrasía" }, { word: "έπεσε", base: "πέφτω", reading: "péfto" }, { word: "στους", base: "σε", reading: "se" }, { word: "δέκα", base: "δέκα", reading: "déka" }, { word: "βαθμούς", base: "βαθμός", reading: "vathmós" }] }
+  - id: "el-3822"
+    target: "κρυώνω"
+    reading: "kryóno"
+    ipa: "ˈkɾjono"
+    pos: "verb"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Κρυώνω.", reading: "kryóno.", ipa: "ˈkɾjono", source: "tatoeba:1342605", bases: [{ word: "Κρυώνω", base: "κρυώνω", reading: "kryóno" }] }
+      - { target: "Κρυώνεις;", reading: "kryóneis?", ipa: "ˈkɾjonis", source: "tatoeba:12416683", bases: [{ word: "Κρυώνεις", base: "κρυώνω", reading: "kryóno" }] }
+      - { target: "Δεν κρυώνεις;", reading: "den kryóneis?", ipa: "ðen ˈkɾjonis", source: "tatoeba:7887948", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "κρυώνεις", base: "κρυώνω", reading: "kryóno" }] }
+  - id: "el-3823"
+    target: "άνεμος"
+    reading: "ánemos"
+    ipa: "ˈanemos"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Φυσάει ο άνεμος.", reading: "fysáei o ánemos.", ipa: "fiˈsai o ˈanemos", source: "tatoeba:1390501", bases: [{ word: "Φυσάει", base: "φυσάω", reading: "fysáo" }, { word: "ο", base: "ο", reading: "o" }, { word: "άνεμος", base: "άνεμος", reading: "ánemos" }] }
+      - { target: "Ποια είναι η κατεύθυνση του ανέμου;", reading: "poia eínai i katéfthynsi tou anémou?", ipa: "pja ˈine i kaˈtefθinsi tu aˈnemu", source: "tatoeba:11565845", bases: [{ word: "Ποια", base: "ποιος", reading: "poios" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "η", base: "η", reading: "i" }, { word: "κατεύθυνση", base: "κατεύθυνση", reading: "katéfthynsi" }, { word: "του", base: "του", reading: "tou" }, { word: "ανέμου", base: "άνεμος", reading: "ánemos" }] }
+  - id: "el-3824"
+    target: "βροχή"
+    reading: "vrochí"
+    ipa: "vɾoˈxi"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Άκου τη βροχή.", reading: "ákou ti vrochí.", ipa: "ˈaku ti vɾoˈxi", source: "tatoeba:5507001", bases: [{ word: "Άκου", base: "ακούω", reading: "akoúo" }, { word: "τη", base: "ο", reading: "o" }, { word: "βροχή", base: "βροχή", reading: "vrochí" }] }
+      - { target: "Σταμάτησε η βροχή;", reading: "stamátise i vrochí?", ipa: "staˈmatise i vɾoˈxi", source: "tatoeba:5518323", bases: [{ word: "Σταμάτησε", base: "σταματάω", reading: "stamatáo" }, { word: "η", base: "η", reading: "i" }, { word: "βροχή", base: "βροχή", reading: "vrochí" }] }
+      - { target: "Τα σύννεφα φέρνουν βροχή.", reading: "ta sýnnefa férnoun vrochí.", ipa: "ta ˈsinefa ˈfeɾnun vɾoˈxi", source: "tatoeba:11383297", bases: [{ word: "Τα", base: "ο", reading: "o" }, { word: "σύννεφα", base: "σύννεφο", reading: "sýnnefo" }, { word: "φέρνουν", base: "φέρνω", reading: "férno" }, { word: "βροχή", base: "βροχή", reading: "vrochí" }] }
+  - id: "el-3825"
+    target: "θερμοκρασία"
+    reading: "thermokrasía"
+    ipa: "θeɾmokɾaˈsia"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Η θερμοκρασία έπεσε.", reading: "i thermokrasía épese.", ipa: "i θeɾmokɾaˈsia ˈepese", source: "tatoeba:5460519", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "θερμοκρασία", base: "θερμοκρασία", reading: "thermokrasía" }, { word: "έπεσε", base: "πέφτω", reading: "péfto" }] }
+      - { target: "Η θερμοκρασία έπεσε μερικούς βαθμούς.", reading: "i thermokrasía épese merikoús vathmoús.", ipa: "i θeɾmokɾaˈsia ˈepese meɾiˈkus vaθˈmus", source: "tatoeba:2936160", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "θερμοκρασία", base: "θερμοκρασία", reading: "thermokrasía" }, { word: "έπεσε", base: "πέφτω", reading: "péfto" }, { word: "μερικούς", base: "μερικοί", reading: "merikoí" }, { word: "βαθμούς", base: "βαθμός", reading: "vathmós" }] }
+      - { target: "Οι θερμοκρασίες έπεσαν χθες το βράδυ.", reading: "oi thermokrasíes épesan chthes to vrády.", ipa: "i θeɾmokɾaˈsies ˈepesan xθes to ˈvɾaði", source: "tatoeba:11988035", bases: [{ word: "Οι", base: "ο", reading: "o" }, { word: "θερμοκρασίες", base: "θερμοκρασία", reading: "thermokrasía" }, { word: "έπεσαν", base: "πέφτω", reading: "péfto" }, { word: "χθες", base: "χθες", reading: "chthes" }, { word: "το", base: "το", reading: "to" }, { word: "βράδυ", base: "βράδυ", reading: "vrády" }] }

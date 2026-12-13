@@ -1,0 +1,307 @@
+schema: 1
+id: "el-en-weather"
+kind: "layer"
+core: "el-weather"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Weather"
+license: "CC-BY-SA-4.0"
+description: "Rain, wind, clouds, sun and the temperature. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-3813":
+    native: "cloud"
+    notes:
+      "n1": "σύννεφο (sýnnefo) is neuter: το σύννεφο (to sýnnefo)."
+    examples:
+      "Τα σύννεφα φέρνουν βροχή.":
+        native: "The clouds bring rain."
+        bases:
+          "Τα": "the"
+          "σύννεφα": "cloud"
+          "φέρνουν": "bring"
+          "βροχή": "rain"
+      "Ο ουρανός έχει πολλά σύννεφα.":
+        native: "The sky has a lot of clouds."
+        bases:
+          "Ο": "the"
+          "ουρανός": "sky"
+          "έχει": "have"
+          "πολλά": "very; much"
+          "σύννεφα": "cloud"
+      "Σήμερα έχει πιο πολλά σύννεφα από χτες.":
+        native: "There's more cloud today than yesterday."
+        bases:
+          "Σήμερα": "today"
+          "έχει": "have"
+          "πιο": "more"
+          "πολλά": "very; much"
+          "σύννεφα": "cloud"
+          "από": "from, of"
+          "χτες": "yesterday"
+  "el-3814":
+    native: "moon"
+    notes:
+      "n1": "φεγγάρι (fengári) is neuter: το φεγγάρι (to fengári)."
+    examples:
+      "Μιλούσα στο φεγγάρι.":
+        native: "I was talking to the moon."
+        bases:
+          "Μιλούσα": "speak"
+          "στο": "in, at, to"
+          "φεγγάρι": "moon"
+      "Μιλούσα με το φεγγάρι.":
+        native: "I was talking to the moon."
+        bases:
+          "Μιλούσα": "speak"
+          "με": "with"
+          "το": "the"
+          "φεγγάρι": "moon"
+  "el-3815":
+    native: "to rain"
+    notes:
+      "n1": "βρέχω (vrécho) is in the first person singular (the 'I' form). In the weather it is used in the third person: βρέχει (vréchei) 'it rains'."
+    examples:
+      "Βρέχει.":
+        native: "It is raining."
+        bases:
+          "Βρέχει": "rain"
+      "Βρέχει;":
+        native: "Is it raining?"
+        bases:
+          "Βρέχει": "rain"
+      "Βρέχει έξω.":
+        native: "It's raining outside."
+        bases:
+          "Βρέχει": "rain"
+          "έξω": "out, outside"
+  "el-3816":
+    native: "storm"
+    notes:
+      "n1": "καταιγίδα (kataiyída) is feminine: η καταιγίδα (i kataiyída)."
+    examples:
+      "Έρχεται καταιγίδα.":
+        native: "A storm is coming."
+        bases:
+          "Έρχεται": "come"
+          "καταιγίδα": "storm"
+      "Υπάρχουν πολλά σύννεφα στον ουρανό γιατί έρχεται η καταιγίδα.":
+        native: "There are many clouds in the sky because the storm is coming."
+        bases:
+          "Υπάρχουν": "exist; to be"
+          "πολλά": "very; much"
+          "σύννεφα": "cloud"
+          "στον": "in, at, to"
+          "ουρανό": "sky"
+          "γιατί": "why"
+          "έρχεται": "come"
+          "η": "the"
+          "καταιγίδα": "storm"
+  "el-3817":
+    native: "star"
+    notes:
+      "n1": "αστέρι (astéri) is neuter: το αστέρι (to astéri)."
+    examples:
+      "Δεν βλέπω το αστέρι.":
+        native: "I don't see the star."
+        bases:
+          "Δεν": "not"
+          "βλέπω": "see, watch, look at"
+          "το": "the"
+          "αστέρι": "star"
+      "Βλέπεις αυτό το αστέρι;":
+        native: "Do you see that star?"
+        bases:
+          "Βλέπεις": "see, watch, look at"
+          "αυτό": "this"
+          "το": "the"
+          "αστέρι": "star"
+      "Αυτό το βιβλίο είναι για τα αστέρια.":
+        native: "This book is about stars."
+        bases:
+          "Αυτό": "this"
+          "το": "the"
+          "βιβλίο": "book"
+          "είναι": "be"
+          "για": "for"
+          "τα": "the"
+          "αστέρια": "star"
+  "el-3818":
+    native: "sunshine"
+    notes:
+      "n1": "λιακάδα (liakáda) is feminine: η λιακάδα (i liakáda)."
+    examples:
+      "Έχει λιακάδα.":
+        native: "It is sunny."
+        bases:
+          "Έχει": "have"
+          "λιακάδα": "sunshine"
+      "Έχει λιακάδα σήμερα.":
+        native: "It's sunny today."
+        bases:
+          "Έχει": "have"
+          "λιακάδα": "sunshine"
+          "σήμερα": "today"
+  "el-3819":
+    native: "to blow"
+    notes:
+      "n1": "φυσάω (fysáo) is in the first person singular (the 'I' form). In the weather it is used in the third person: φυσάει (fysái) 'it is windy'."
+    examples:
+      "Φυσάει ο άνεμος.":
+        native: "The wind blows."
+        bases:
+          "Φυσάει": "blow"
+          "ο": "the"
+          "άνεμος": "wind"
+      "Φυσάει πολύ σήμερα.":
+        native: "It is very windy today."
+        bases:
+          "Φυσάει": "blow"
+          "πολύ": "very; much"
+          "σήμερα": "today"
+      "Φυσάει πολύ στο χωριό σας το φθινόπωρο;":
+        native: "Is it very windy in your village in the fall?"
+        bases:
+          "Φυσάει": "blow"
+          "πολύ": "very; much"
+          "στο": "in, at, to"
+          "χωριό": "village"
+          "σας": "you (plural)"
+          "το": "the"
+          "φθινόπωρο": "autumn"
+  "el-3820":
+    native: "wind, air"
+    notes:
+      "n1": "αέρας (aéras) is masculine: ο αέρας (o aéras)."
+    examples:
+      "Χρειάζομαι λίγο αέρα.":
+        native: "I need some air."
+        bases:
+          "Χρειάζομαι": "need"
+          "λίγο": "a little"
+          "αέρα": "wind, air"
+      "Ο αέρας είναι πιο καθαρός μετά τη βροχή.":
+        native: "The air is cleaner after rain."
+        bases:
+          "Ο": "the"
+          "αέρας": "wind, air"
+          "είναι": "be"
+          "πιο": "more"
+          "καθαρός": "clean, clear"
+          "μετά": "afterwards, later"
+          "τη": "the"
+          "βροχή": "rain"
+  "el-3821":
+    native: "degree"
+    notes:
+      "n1": "βαθμός (vathmós) is masculine: ο βαθμός (o vathmós)."
+    examples:
+      "Η θερμοκρασία έπεσε μερικούς βαθμούς.":
+        native: "The temperature fell several degrees."
+        bases:
+          "Η": "the"
+          "θερμοκρασία": "temperature"
+          "έπεσε": "fall; to drop"
+          "μερικούς": "some"
+          "βαθμούς": "degree"
+      "Το βράδυ η θερμοκρασία έπεσε στους δέκα βαθμούς.":
+        native: "At night, the temperature fell to ten degrees."
+        bases:
+          "Το": "the"
+          "βράδυ": "evening"
+          "η": "the"
+          "θερμοκρασία": "temperature"
+          "έπεσε": "fall; to drop"
+          "στους": "in, at, to"
+          "δέκα": "ten"
+          "βαθμούς": "degree"
+  "el-3822":
+    native: "to feel cold"
+    notes:
+      "n1": "κρυώνω (kryóno) is in the first person singular (the 'I' form)."
+    examples:
+      "Κρυώνω.":
+        native: "I feel cold."
+        bases:
+          "Κρυώνω": "feel cold"
+      "Κρυώνεις;":
+        native: "Are you cold?"
+        bases:
+          "Κρυώνεις": "feel cold"
+      "Δεν κρυώνεις;":
+        native: "Aren't you cold?"
+        bases:
+          "Δεν": "not"
+          "κρυώνεις": "feel cold"
+  "el-3823":
+    native: "wind"
+    notes:
+      "n1": "άνεμος (ánemos) is masculine: ο άνεμος (o ánemos)."
+    examples:
+      "Φυσάει ο άνεμος.":
+        native: "The wind blows."
+        bases:
+          "Φυσάει": "blow"
+          "ο": "the"
+          "άνεμος": "wind"
+      "Ποια είναι η κατεύθυνση του ανέμου;":
+        native: "What is the direction of the wind?"
+        bases:
+          "Ποια": "who"
+          "είναι": "be"
+          "η": "the"
+          "κατεύθυνση": "direction"
+          "του": "his, of him"
+          "ανέμου": "wind"
+  "el-3824":
+    native: "rain"
+    notes:
+      "n1": "βροχή (vrochí) is feminine: η βροχή (i vrochí)."
+    examples:
+      "Άκου τη βροχή.":
+        native: "Listen to the rain."
+        bases:
+          "Άκου": "hear"
+          "τη": "the"
+          "βροχή": "rain"
+      "Σταμάτησε η βροχή;":
+        native: "Did the rain stop?"
+        bases:
+          "Σταμάτησε": "stop; to halt"
+          "η": "the"
+          "βροχή": "rain"
+      "Τα σύννεφα φέρνουν βροχή.":
+        native: "The clouds bring rain."
+        bases:
+          "Τα": "the"
+          "σύννεφα": "cloud"
+          "φέρνουν": "bring"
+          "βροχή": "rain"
+  "el-3825":
+    native: "temperature"
+    notes:
+      "n1": "θερμοκρασία (thermokrasía) is feminine: η θερμοκρασία (i thermokrasía)."
+    examples:
+      "Η θερμοκρασία έπεσε.":
+        native: "The temperature fell."
+        bases:
+          "Η": "the"
+          "θερμοκρασία": "temperature"
+          "έπεσε": "fall; to drop"
+      "Η θερμοκρασία έπεσε μερικούς βαθμούς.":
+        native: "The temperature fell several degrees."
+        bases:
+          "Η": "the"
+          "θερμοκρασία": "temperature"
+          "έπεσε": "fall; to drop"
+          "μερικούς": "some"
+          "βαθμούς": "degree"
+      "Οι θερμοκρασίες έπεσαν χθες το βράδυ.":
+        native: "The temperatures fell last night."
+        bases:
+          "Οι": "the"
+          "θερμοκρασίες": "temperature"
+          "έπεσαν": "fall; to drop"
+          "χθες": "yesterday"
+          "το": "the"
+          "βράδυ": "evening"
