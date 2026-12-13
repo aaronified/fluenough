@@ -1,0 +1,111 @@
+schema: 1
+id: "sw-news-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #700389, #1120820, #3172742, #3172743, #3172745, #3172746, #10811117, #10821531, #10866558, #11490948; English sentence ids #25029, #569283, #3172728, #3172725, #3172726, #3172727, #41181, #303653, #3904803, #11475869"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7173"
+    target: "Habari gani?"
+    ipa: "haˈbaɾi ˈɡani"
+    phonetic: "[haˈɓaɾi ˈɠani]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Habari", ref: "sw-6109" }
+      - { word: "gani", ref: "sw-1300" }
+  - id: "sw-7174"
+    target: "Habari?"
+    ipa: "haˈbaɾi"
+    phonetic: "[haˈɓaɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Habari", ref: "sw-6109" }
+  - id: "sw-7175"
+    target: "Msichana anataka kujua ukweli."
+    ipa: "msiˈtʃana anaˈtaka kuˈdʒua uˈkweli"
+    phonetic: "[m̩siˈtʃana anaˈtaka kuˈʄua uˈkʷeli]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Msichana", ref: "sw-1380" }
+      - { word: "anataka", ref: "sw-1664" }
+      - { word: "kujua", ref: "sw-1665" }
+      - { word: "ukweli", ref: "sw-6130" }
+  - id: "sw-7176"
+    target: "Mtu anataka kujua ukweli."
+    ipa: "ˈmtu anaˈtaka kuˈdʒua uˈkweli"
+    phonetic: "[ˈm̩tu anaˈtaka kuˈʄua uˈkʷeli]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Mtu", ref: "sw-1376" }
+      - { word: "anataka", ref: "sw-1664" }
+      - { word: "kujua", ref: "sw-1665" }
+      - { word: "ukweli", ref: "sw-6130" }
+  - id: "sw-7177"
+    target: "Mwanamke anataka kujua ukweli."
+    ipa: "mwaˈnamke anaˈtaka kuˈdʒua uˈkweli"
+    phonetic: "[mʷaˈnamke anaˈtaka kuˈʄua uˈkʷeli]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Mwanamke", ref: "sw-1377" }
+      - { word: "anataka", ref: "sw-1664" }
+      - { word: "kujua", ref: "sw-1665" }
+      - { word: "ukweli", ref: "sw-6130" }
+  - id: "sw-7178"
+    target: "Mvulana anataka kujua ukweli."
+    ipa: "mvuˈlana anaˈtaka kuˈdʒua uˈkweli"
+    phonetic: "[m̩vuˈlana anaˈtaka kuˈʄua uˈkʷeli]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Mvulana", ref: "sw-1379" }
+      - { word: "anataka", ref: "sw-1664" }
+      - { word: "kujua", ref: "sw-1665" }
+      - { word: "ukweli", ref: "sw-6130" }
+  - id: "sw-7179"
+    target: "Watu wengi wanapenda kutazama runinga."
+    ipa: "ˈwatu ˈweŋɡi wanaˈpenda kutaˈzama ɾuˈniŋɡa"
+    phonetic: "[ˈwatu ˈweŋɡi wanaˈpenda kutaˈzama ɾuˈniŋɡa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Watu", ref: "sw-1376" }
+      - { word: "wengi", ref: "sw-1807" }
+      - { word: "wanapenda", ref: "sw-1663" }
+      - { word: "kutazama", ref: "sw-2072" }
+      - { word: "runinga", ref: "sw-6146" }
+  - id: "sw-7180"
+    target: "Alivunja sheria"
+    ipa: "aliˈvundʒa ʃeˈɾia"
+    phonetic: "[aliˈvundʒa ʃeˈɾia]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Alivunja", ref: "sw-5182" }
+      - { word: "sheria", ref: "sw-6117" }
+  - id: "sw-7181"
+    target: "Ninataka wapate haki."
+    ipa: "ninaˈtaka waˈpate ˈhaki"
+    phonetic: "[ninaˈtaka waˈpate ˈhaki]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ninataka", ref: "sw-1664" }
+      - { word: "wapate", ref: "sw-1659" }
+      - { word: "haki", ref: "sw-6133" }
+  - id: "sw-7182"
+    target: "Je, unatazama habari?"
+    ipa: "dʒe unataˈzama haˈbaɾi"
+    phonetic: "[ʄe unataˈzama haˈɓaɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "unatazama", ref: "sw-2072" }
+      - { word: "habari", ref: "sw-6109" }

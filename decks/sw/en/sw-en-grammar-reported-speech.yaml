@@ -1,0 +1,26 @@
+schema: 1
+id: "sw-en-grammar-reported-speech"
+kind: "layer"
+core: "sw-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying what someone said: kwamba, that"
+description: "9 phrases, each taken from a Swahili sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-13) with its English translation Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Saying what someone said: kwamba, that"
+  slot_name: "that"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "that": "with kwamba (that)"
+  entries:
+    "sema-kwamba": "to say, speak; Tatoeba sentence 10807529: Mr White said that because of the convention, there were no rooms available."
+    "jua-kwamba": "to know; Tatoeba sentence 9630851: I know that I know."
+    "kumbuka-kwamba": "to remember, recall; Tatoeba sentence 10811661: Bear in mind that, under such circumstances, we have no alternative but to find another buyer."
+    "sikia-kwamba": "to hear; Tatoeba sentence 10813796: It took me by surprise to hear that Carl was moving to Germany."
+    "dhani-kwamba": "to think, surmise, guess; Tatoeba sentence 10892391: I thought that my head was going to explode."
+    "ahidi-kwamba": "to promise, pledge, commit; Tatoeba sentence 10893601: I promise that I won't be late."
+    "apa-kwamba": "to take an oath, to swear; Tatoeba sentence 10842517: You must kneel at my feet, kiss my hand and swear that I am an angel."
+    "tangaza-kwamba": "to announce, advertise, proclaim; Tatoeba sentence 10818662: The government made an announcement to the effect that taxes would be raised."
+    "ona-kwamba": "to see, to find; Tatoeba sentence 10898384: Even if he hadn't given a cent I'd always feel that we had done a truly Christian act in helping him."
+  notes: "To report what someone says, thinks or knows, Swahili puts the word kwamba (that) after the verb, and then the clause: alisema kwamba, he said that. The verb can be in any tense and is followed by the clause in its own tense. Each phrase here is a verb form followed by kwamba in a Swahili sentence of Tatoeba; the number of the sentence and its English are in the entry's text."

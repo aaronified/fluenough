@@ -1,0 +1,33 @@
+schema: 1
+id: "sw-weddings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10874973, #10893881; English sentence ids #5130915, #7355897"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7202"
+    target: "Je, utapata divai, bwana?"
+    ipa: "dʒe utaˈpata diˈvai ˈbwana"
+    phonetic: "[ʄe utaˈpata ɗiˈvai ˈɓʷana]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "utapata", ref: "sw-1659" }
+      - { word: "divai", ref: "sw-2328" }
+      - { word: "bwana", ref: "sw-6602" }
+  - id: "sw-7203"
+    target: "Walifunga ndoa na kuwa na watoto wengi."
+    ipa: "waliˈfuŋɡa ˈndoa na ˈkuwa na waˈtoto ˈweŋɡi"
+    phonetic: "[waliˈfuŋɡa ˈndoa na ˈkuwa na waˈtoto ˈweŋɡi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Walifunga", ref: "sw-1675" }
+      - { word: "ndoa", ref: "sw-6598" }
+      - { word: "na", ref: "sw-0010" }
+      - { word: "kuwa", ref: "sw-1685" }
+      - { word: "watoto", ref: "sw-1466" }
+      - { word: "wengi", ref: "sw-1807" }

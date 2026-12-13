@@ -1,0 +1,32 @@
+schema: 1
+id: "sw-en-grammar-if-not"
+kind: "layer"
+core: "sw-grammar-if-not"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "If not: -sipo-"
+description: "10 entries, each taken from the English Wiktionary conjugation tables of the verbs (kaikki.org dump of 2026-12-13) and the en.wikipedia.org page 'Swahili grammar'. Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "If not: -sipo-"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "i": "I"
+    "you": "you (one person)"
+    "he-she": "he or she"
+    "we": "we"
+    "you-pl": "you (more than one)"
+    "they": "they"
+  entries:
+    "la-if-not": "to eat; if not: subject + sipo + stem"
+    "nywa-if-not": "to drink; if not: subject + sipo + stem"
+    "enda-if-not": "to go; if not: subject + sipo + stem"
+    "soma-if-not": "to read; if not: subject + sipo + stem"
+    "andika-if-not": "to write; if not: subject + sipo + stem"
+    "lala-if-not": "to sleep; if not: subject + sipo + stem"
+    "ona-if-not": "to see, to find; if not: subject + sipo + stem"
+    "kaa-if-not": "to sit; if not: subject + sipo + stem"
+    "sema-if-not": "to say, speak; if not: subject + sipo + stem"
+    "penda-if-not": "to love, like; if not: subject + sipo + stem"
+  notes: "A clause of condition or time takes a marker in place of the tense. The marker -sipo- is close in meaning to a negative of -ki-: a-sipo-soma, if he or she does not read (Wikipedia, 'Swahili grammar'). Unlike -ki- it keeps the ku of a one-syllable stem (asipokula). Each form is the subject and the string the verb's Wiktionary table gives (positive subject concord + -sipokula)."

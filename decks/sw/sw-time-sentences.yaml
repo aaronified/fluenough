@@ -1,0 +1,66 @@
+schema: 1
+id: "sw-time-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #1184115, #3173991, #3173994, #10884850, #10886776, #13913769; English sentence ids #30085, #3128103, #3128104, #6270524, #6437501, #13913690"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7042"
+    target: "Siku nzuri."
+    ipa: "ˈsiku ˈnzuɾi"
+    phonetic: "[ˈsiku ˈnzuɾi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Siku", ref: "sw-1935" }
+      - { word: "nzuri", ref: "sw-0006" }
+  - id: "sw-7043"
+    target: "Anapika sasa."
+    ipa: "anaˈpika ˈsasa"
+    phonetic: "[anaˈpika ˈsasa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Anapika", ref: "sw-1666" }
+      - { word: "sasa", ref: "sw-1934" }
+  - id: "sw-7044"
+    target: "Tunapika sasa."
+    ipa: "tunaˈpika ˈsasa"
+    phonetic: "[tunaˈpika ˈsasa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Tunapika", ref: "sw-1666" }
+      - { word: "sasa", ref: "sw-1934" }
+  - id: "sw-7045"
+    target: "Mimi hutembea kila siku."
+    ipa: "ˈmimi huteˈmbea ˈkila ˈsiku"
+    phonetic: "[ˈmimi huteˈmbea ˈkila ˈsiku]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Mimi", ref: "sw-0003" }
+      - { word: "hutembea", ref: "sw-1678" }
+      - { word: "kila", ref: "sw-1790" }
+      - { word: "siku", ref: "sw-1935" }
+  - id: "sw-7046"
+    target: "Itachukua tu sekunde."
+    ipa: "itatʃuˈkua tu seˈkunde"
+    phonetic: "[itatʃuˈkua tu seˈkunde]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Itachukua", ref: "sw-1671" }
+      - { word: "tu", ref: "sw-1732" }
+      - { word: "sekunde", ref: "sw-1941" }
+  - id: "sw-7047"
+    target: "Wataenda kesho."
+    ipa: "wataˈenda ˈkeʃo"
+    phonetic: "[wataˈenda ˈkeʃo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Wataenda", ref: "sw-1652" }
+      - { word: "kesho", ref: "sw-1931" }

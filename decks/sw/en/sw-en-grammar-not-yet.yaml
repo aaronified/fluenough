@@ -1,0 +1,32 @@
+schema: 1
+id: "sw-en-grammar-not-yet"
+kind: "layer"
+core: "sw-grammar-not-yet"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Not yet: -ja-"
+description: "10 entries, each taken from the English Wiktionary conjugation tables of the verbs (kaikki.org dump of 2026-12-13) and the en.wikipedia.org page 'Swahili grammar'. Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Not yet: -ja-"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "i": "I"
+    "you": "you (one person)"
+    "he-she": "he or she"
+    "we": "we"
+    "you-pl": "you (more than one)"
+    "they": "they"
+  entries:
+    "la-neg-notyet": "to eat; not yet: negative subject + ja + stem"
+    "nywa-neg-notyet": "to drink; not yet: negative subject + ja + stem"
+    "enda-neg-notyet": "to go; not yet: negative subject + ja + stem"
+    "soma-neg-notyet": "to read; not yet: negative subject + ja + stem"
+    "andika-neg-notyet": "to write; not yet: negative subject + ja + stem"
+    "lala-neg-notyet": "to sleep; not yet: negative subject + ja + stem"
+    "ona-neg-notyet": "to see, to find; not yet: negative subject + ja + stem"
+    "kaa-neg-notyet": "to sit; not yet: negative subject + ja + stem"
+    "sema-neg-notyet": "to say, speak; not yet: negative subject + ja + stem"
+    "penda-neg-notyet": "to love, like; not yet: negative subject + ja + stem"
+  notes: "Swahili negates a verb with a negative subject prefix in place of the positive one: si- (I), hu- (you), ha- (he or she), hatu- (we), ham- (you, many), hawa- (they). With -ja- it means has not (yet) done: ha-ja-soma, he or she has not read yet; it is the negative of the perfect with -me-. Each form is the negative subject and the string the verb's Wiktionary table gives (negative subject concord + -jasoma). A speaker may add ku after -ja-; kwenda is also written hakwenda (Wikipedia, 'Swahili grammar')."

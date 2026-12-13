@@ -1,0 +1,19 @@
+schema: 1
+id: "sw-history-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10865945; English sentence ids #3737875"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7201"
+    target: "Nani kiongozi hapa?"
+    ipa: "ˈnani kioˈŋɡozi ˈhapa"
+    phonetic: "[ˈnani kioˈŋɡozi ˈhapa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Nani", ref: "sw-1374" }
+      - { word: "kiongozi", ref: "sw-6550" }
+      - { word: "hapa", ref: "sw-0009" }

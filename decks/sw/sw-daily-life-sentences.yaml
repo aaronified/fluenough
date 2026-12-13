@@ -1,0 +1,31 @@
+schema: 1
+id: "sw-daily-life-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10866116, #10884746; English sentence ids #3818852, #6255258"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7108"
+    target: "Je, ulituwahi vipi?"
+    ipa: "dʒe ulituˈwahi ˈvipi"
+    phonetic: "[ʄe ulituˈwahi ˈvipi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "ulituwahi", ref: "sw-5002" }
+      - { word: "vipi", ref: "sw-1303" }
+  - id: "sw-7109"
+    target: "Sijawahi kusema kuwa ninataka kwenda."
+    ipa: "sidʒaˈwahi kuˈsema ˈkuwa ninaˈtaka ˈkwenda"
+    phonetic: "[siʄaˈwahi kuˈsema ˈkuwa ninaˈtaka ˈkʷenda]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sijawahi", ref: "sw-5002" }
+      - { word: "kusema", ref: "sw-1655" }
+      - { word: "kuwa", ref: "sw-1685" }
+      - { word: "ninataka", ref: "sw-1664" }
+      - { word: "kwenda", ref: "sw-1652" }

@@ -1,0 +1,29 @@
+schema: 1
+id: "sw-en-grammar-object-markers"
+kind: "layer"
+core: "sw-grammar-object-markers"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The object marker: me, you, him, us, them"
+description: "7 entries, each copied from the indicative object-concord rows of the verb's Wiktionary conjugation table (the English Wiktionary conjugation tables of the verbs (kaikki.org dump of 2026-12-13) and the en.wikipedia.org page 'Swahili grammar'.) Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The object marker: me, you, him, us, them"
+  slot_name: "object"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "i": "me"
+    "you": "you (one person)"
+    "he-she": "him or her"
+    "we": "us"
+    "you-pl": "you (more than one)"
+    "they": "them"
+  entries:
+    "la-object": "to eat; object marker + stem"
+    "nywa-object": "to drink; object marker + stem"
+    "soma-object": "to read; object marker + stem"
+    "andika-object": "to write; object marker + stem"
+    "ona-object": "to see, to find; object marker + stem"
+    "sema-object": "to say, speak; object marker + stem"
+    "penda-object": "to love, like; object marker + stem"
+  notes: "Swahili puts the object into the verb, between the tense and the stem: a-na-ni-soma, he is reading me. The markers for a person are -ni- (me), -ku- (you), -m- (him or her), -tu- (us), and -wa- (you, many, and them). Each form here is the marker and the stem exactly as the verb's Wiktionary table gives them under the object concord; a one-syllable stem drops its ku after an object marker (ni-la, tu-la, m-la), and for you the marker -ku- is followed by -la, which gives kula. The marker -wa- serves both for you (many) and for them, so those two columns are the same."

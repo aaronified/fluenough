@@ -1,0 +1,29 @@
+schema: 1
+id: "sw-shopping-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10878369, #10891427; English sentence ids #5746826, #6929344"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7114"
+    target: "Sikujaribu kujibu."
+    ipa: "sikudʒaˈɾibu kuˈdʒibu"
+    phonetic: "[sikuʄaˈɾiɓu kuˈʄiɓu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Sikujaribu", ref: "sw-5093" }
+      - { word: "kujibu", ref: "sw-2078" }
+  - id: "sw-7115"
+    target: "Kuhesabu kondoo hukusaidia kulala."
+    ipa: "kuheˈsabu koˈndoo hukusaiˈdia kuˈlala"
+    phonetic: "[kuheˈsaɓu koˈndoo hukusaiˈɗia kuˈlala]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Kuhesabu", ref: "sw-5100" }
+      - { word: "kondoo", ref: "sw-2985" }
+      - { word: "hukusaidia", ref: "sw-2077" }
+      - { word: "kulala", ref: "sw-1661" }

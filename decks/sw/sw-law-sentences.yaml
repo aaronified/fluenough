@@ -1,0 +1,39 @@
+schema: 1
+id: "sw-law-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #879801, #10887181, #10894386; English sentence ids #879800, #6588645, #7404711"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7212"
+    target: "Wewe mwenyewe utashuhudia."
+    ipa: "ˈwewe mweˈɲewe utaʃuhuˈdia"
+    phonetic: "[ˈwewe mʷeˈɲewe utaʃuhuˈɗia]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Wewe", ref: "sw-0004" }
+      - { word: "mwenyewe", ref: "sw-1822" }
+      - { word: "utashuhudia", ref: "sw-6781" }
+  - id: "sw-7213"
+    target: "Je, unaripoti uhalifu?"
+    ipa: "dʒe unaɾiˈpoti uhaˈlifu"
+    phonetic: "[ʄe unaɾiˈpoti uhaˈlifu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Je", ref: "sw-1305" }
+      - { word: "unaripoti", ref: "sw-6135" }
+      - { word: "uhalifu", ref: "sw-6748" }
+  - id: "sw-7214"
+    target: "Alisema angekata rufaa"
+    ipa: "aliˈsema aŋɡeˈkata ɾuˈfaa"
+    phonetic: "[aliˈsema aŋɡeˈkata ɾuˈfaa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Alisema", ref: "sw-1655" }
+      - { word: "angekata", ref: "sw-2101" }
+      - { word: "rufaa", ref: "sw-6754" }

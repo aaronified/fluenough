@@ -1,0 +1,28 @@
+schema: 1
+id: "sw-animals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #869021, #10840320; English sentence ids #868994, #1442237"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7106"
+    target: "Farasi anaruka."
+    ipa: "faˈɾasi anaˈɾuka"
+    phonetic: "[faˈɾasi anaˈɾuka]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Farasi", ref: "sw-2989" }
+      - { word: "anaruka", ref: "sw-2086" }
+  - id: "sw-7107"
+    target: "Anaogopa sana mbwa."
+    ipa: "anaoˈɡopa ˈsana mbwa"
+    phonetic: "[anaoˈɠopa ˈsana mbʷa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Anaogopa", ref: "sw-2102" }
+      - { word: "sana", ref: "sw-1720" }
+      - { word: "mbwa", ref: "sw-2982" }

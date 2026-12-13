@@ -1,0 +1,42 @@
+schema: 1
+id: "sw-workplace-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10852802, #10889455, #10892050; English sentence ids #2645686, #6793220, #7113810"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7163"
+    target: "Tunahitaji wakati zaidi."
+    ipa: "tunahiˈtadʒi waˈkati zaˈidi"
+    phonetic: "[tunahiˈtaʄi waˈkati zaˈiɗi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Tunahitaji", ref: "sw-5386" }
+      - { word: "wakati", ref: "sw-5582" }
+      - { word: "zaidi", ref: "sw-1794" }
+  - id: "sw-7164"
+    target: "Mkutano ulichukua muda gani?"
+    ipa: "mkuˈtano ulitʃuˈkua ˈmuda ˈɡani"
+    phonetic: "[m̩kuˈtano ulitʃuˈkua ˈmuɗa ˈɠani]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Mkutano", ref: "sw-5576" }
+      - { word: "ulichukua", ref: "sw-1671" }
+      - { word: "muda", ref: "sw-5049" }
+      - { word: "gani", ref: "sw-1300" }
+  - id: "sw-7165"
+    target: "Wakati mwingine pia mimi, huogelea."
+    ipa: "waˈkati mwiˈŋɡine ˈpia ˈmimi huoɡeˈlea"
+    phonetic: "[waˈkati mʷiˈŋɡine ˈpia ˈmimi huoɠeˈlea]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Wakati", ref: "sw-5582" }
+      - { word: "mwingine", ref: "sw-1815" }
+      - { word: "pia", ref: "sw-1721" }
+      - { word: "mimi", ref: "sw-0003" }
+      - { word: "huogelea", ref: "sw-5256" }

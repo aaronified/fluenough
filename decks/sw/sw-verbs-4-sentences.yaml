@@ -1,0 +1,59 @@
+schema: 1
+id: "sw-verbs-4-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sw", iso639_3: "swh", name: "Swahili", script: "latin", tts: "sw-KE", icon: "Sw" }
+license: "CC-BY-SA-4.0"
+source: "Swahili sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Swahili sentence ids #10811442, #10842253, #10845123, #10847892, #10893601; English sentence ids #46474, #1572984, #1888605, #2145521, #7199864"
+tags: ["unreviewed"]
+cards:
+  - id: "sw-7215"
+    target: "Msichana alichana nguo."
+    ipa: "msiˈtʃana aliˈtʃana ˈŋɡuo"
+    phonetic: "[m̩siˈtʃana aliˈtʃana ˈŋɡuo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Msichana", ref: "sw-1380" }
+      - { word: "alichana", ref: "sw-6794" }
+      - { word: "nguo", ref: "sw-2910" }
+  - id: "sw-7216"
+    target: "Anatuficha ukweli."
+    ipa: "anatuˈfitʃa uˈkweli"
+    phonetic: "[anatuˈfitʃa uˈkʷeli]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Anatuficha", ref: "sw-6788" }
+      - { word: "ukweli", ref: "sw-6130" }
+  - id: "sw-7217"
+    target: "Alinidanganya."
+    ipa: "alinidaˈŋɡaɲa"
+    phonetic: "[aliniɗaˈŋɡaɲa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Alinidanganya", ref: "sw-6789" }
+  - id: "sw-7218"
+    target: "Miili inakua polepole na kufa haraka."
+    ipa: "miˈili inaˈkua poleˈpole na ˈkufa haˈɾaka"
+    phonetic: "[miˈili inaˈkua poleˈpole na ˈkufa haˈɾaka]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Miili", ref: "sw-2630" }
+      - { word: "inakua", ref: "sw-6786" }
+      - { word: "polepole", ref: "sw-1726" }
+      - { word: "na", ref: "sw-0010" }
+      - { word: "kufa", ref: "sw-2104" }
+      - { word: "haraka", ref: "sw-1727" }
+  - id: "sw-7219"
+    target: "Ninaahidi kwamba sitachelewa."
+    ipa: "ninaaˈhidi ˈkwamba sitatʃeˈlewa"
+    phonetic: "[ninaaˈhiɗi ˈkʷamba sitatʃeˈlewa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "Ninaahidi", ref: "sw-6791" }
+      - { word: "kwamba", ref: "sw-1758" }
+      - { word: "sitachelewa", ref: "sw-5388" }
