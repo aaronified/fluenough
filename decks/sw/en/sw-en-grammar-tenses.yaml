@@ -1,0 +1,32 @@
+schema: 1
+id: "sw-en-grammar-tenses"
+kind: "layer"
+core: "sw-grammar-tenses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The past tense: -li-"
+description: "10 entries, each taken from the English Wiktionary conjugation tables of the verbs (kaikki.org dump of 2026-12-13) and the en.wikipedia.org page 'Swahili grammar'. Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The past tense: -li-"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "i": "I"
+    "you": "you (one person)"
+    "he-she": "he or she"
+    "we": "we"
+    "you-pl": "you (more than one)"
+    "they": "they"
+  entries:
+    "la-past": "to eat; past: subject + li + stem"
+    "nywa-past": "to drink; past: subject + li + stem"
+    "enda-past": "to go; past: subject + li + stem"
+    "soma-past": "to read; past: subject + li + stem"
+    "andika-past": "to write; past: subject + li + stem"
+    "lala-past": "to sleep; past: subject + li + stem"
+    "ona-past": "to see, to find; past: subject + li + stem"
+    "kaa-past": "to sit; past: subject + li + stem"
+    "sema-past": "to say, speak; past: subject + li + stem"
+    "penda-past": "to love, like; past: subject + li + stem"
+  notes: "The present tense is built from the subject, -na- and the verb. The past replaces -na- with -li-: ni-li-soma, I read; a-li-soma, he or she read. The subjects are ni- (I), u- (you), a- (he or she), tu- (we), m- (you, many) and wa- (they). A one-syllable stem keeps its ku after -li- (alikula, he ate); ku before e becomes kw (alikwenda). Each form is the subject and the string the verb's Wiktionary table gives (positive subject concord + -likula)."

@@ -1,0 +1,32 @@
+schema: 1
+id: "sw-en-grammar-would"
+kind: "layer"
+core: "sw-grammar-would"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Would: -nge-"
+description: "10 entries, each taken from the English Wiktionary conjugation tables of the verbs (kaikki.org dump of 2026-12-13) and the en.wikipedia.org page 'Swahili grammar'. Not yet checked by a Swahili speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Would: -nge-"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "i": "I"
+    "you": "you (one person)"
+    "he-she": "he or she"
+    "we": "we"
+    "you-pl": "you (more than one)"
+    "they": "they"
+  entries:
+    "la-nge": "to eat; would (if): subject + nge + stem"
+    "nywa-nge": "to drink; would (if): subject + nge + stem"
+    "enda-nge": "to go; would (if): subject + nge + stem"
+    "soma-nge": "to read; would (if): subject + nge + stem"
+    "andika-nge": "to write; would (if): subject + nge + stem"
+    "lala-nge": "to sleep; would (if): subject + nge + stem"
+    "ona-nge": "to see, to find; would (if): subject + nge + stem"
+    "kaa-nge": "to sit; would (if): subject + nge + stem"
+    "sema-nge": "to say, speak; would (if): subject + nge + stem"
+    "penda-nge": "to love, like; would (if): subject + nge + stem"
+  notes: "A clause of condition or time takes a marker in place of the tense. The present irrealis, with -nge-, says what would happen, for something unlikely or not true now: a-nge-soma, he or she would read. A one-syllable stem keeps its ku (angekula). The negative uses -singe-. Each form is the subject and the string the verb's Wiktionary table gives (positive subject concord + -ngekula)."

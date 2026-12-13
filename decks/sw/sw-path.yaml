@@ -240,7 +240,9 @@ units:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Swahili on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Swahili on the theme festivals" } }
-  - planned: { id: "sw-grammar-tenses", grammar: ["tenses"] }
+  - decks: ["sw-grammar-tenses", "sw-grammar-future", "sw-grammar-perfect"]
+    words: 0
+    grammar: ["tenses", "future", "perfect"]
     listening_passages:
       - { id: "grammar-tenses-heard", text: { "en": "A short spoken passage in Swahili showing tenses" } }
     reading_passages:
@@ -263,7 +265,9 @@ units:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Swahili on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Swahili on the theme eating out" } }
-  - planned: { id: "sw-grammar-negation", grammar: ["negation"] }
+  - decks: ["sw-grammar-negation", "sw-grammar-negative-past", "sw-grammar-negative-future", "sw-grammar-not-yet"]
+    words: 0
+    grammar: ["negation", "negative-past", "negative-future", "not-yet"]
     listening_passages:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Swahili showing negation" } }
     reading_passages:
@@ -286,7 +290,9 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Swahili on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Swahili on the theme school" } }
-  - planned: { id: "sw-grammar-object-markers", grammar: ["object-markers"] }
+  - decks: ["sw-grammar-object-markers"]
+    words: 0
+    grammar: ["object-markers"]
     listening_passages:
       - { id: "grammar-object-markers-heard", text: { "en": "A short spoken passage in Swahili showing object markers" } }
     reading_passages:
@@ -315,7 +321,9 @@ units:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Swahili on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Swahili on the theme more daily actions" } }
-  - planned: { id: "sw-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["sw-grammar-imperative"]
+    words: 0
+    grammar: ["imperative"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Swahili showing imperative" } }
     reading_passages:
@@ -338,7 +346,9 @@ units:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Swahili on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Swahili on the theme nature" } }
-  - planned: { id: "sw-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["sw-grammar-comparison"]
+    words: 0
+    grammar: ["comparison"]
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Swahili showing comparison" } }
     reading_passages:
@@ -386,7 +396,9 @@ units:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Swahili on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Swahili on the theme opinions" } }
-  - planned: { id: "sw-grammar-relatives", grammar: ["relative-forms"] }
+  - decks: ["sw-grammar-relative-forms"]
+    words: 0
+    grammar: ["relative-forms"]
     listening_passages:
       - { id: "grammar-relatives-heard", text: { "en": "A short spoken passage in Swahili showing relative forms" } }
     reading_passages:
@@ -415,7 +427,9 @@ units:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Swahili on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Swahili on the theme technology" } }
-  - planned: { id: "sw-grammar-applicative-causative", grammar: ["applicative", "causative"] }
+  - decks: ["sw-grammar-applicative", "sw-grammar-causative"]
+    words: 0
+    grammar: ["applicative", "causative"]
     listening_passages:
       - { id: "grammar-applicative-causative-heard", text: { "en": "A short spoken passage in Swahili showing applicative, causative" } }
     reading_passages:
@@ -438,7 +452,9 @@ units:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Swahili on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Swahili on the theme agriculture" } }
-  - planned: { id: "sw-grammar-passive", grammar: ["passive"] }
+  - decks: ["sw-grammar-passive"]
+    words: 0
+    grammar: ["passive"]
     listening_passages:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Swahili showing passive" } }
     reading_passages:
@@ -467,7 +483,9 @@ units:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Swahili on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Swahili on the theme weddings" } }
-  - planned: { id: "sw-grammar-subordinate-clauses", grammar: ["subordinate-clauses"] }
+  - decks: ["sw-grammar-subordinate-clauses", "sw-grammar-if-not", "sw-grammar-would", "sw-grammar-would-have"]
+    words: 0
+    grammar: ["subordinate-clauses", "if-not", "would", "would-have"]
     listening_passages:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Swahili showing subordinate clauses" } }
     reading_passages:
@@ -496,7 +514,9 @@ units:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Swahili on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Swahili on the theme emergencies" } }
-  - planned: { id: "sw-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["sw-grammar-reported-speech"]
+    words: 0
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Swahili showing reported speech" } }
     reading_passages:
