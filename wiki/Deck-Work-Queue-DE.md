@@ -49,3 +49,20 @@ Left for the owner: German speaker review of `docs/review-queue/de.md` (about 15
 
 Lessons: the brief's pos list must be copied from the validator (`adj`, `adv`; I wrote adjective and adverb and had to fix 98 cards); a hyphenated word cannot be a card; a draft PR runs no CI and each push cancels the running one, so push the shared branch in bursts and read CI once the workers are done; review fixes can themselves break the validator (sourced examples need bases): read CI after the fix round; a follow-up engine edit can land in the wrong language's function (Italian's `_it_stress`): read the diff.
 
+
+## 6. B1 push, 2026-12-13
+
+Owner orders: German to B1 on the app's own measure (second list to B1, 2026-12-13); "Thin is fine. Just complete all to the best of your ability (and without any made up content, as everything shall be from wiktionary)" (2026-12-12). Method: words and glosses only from the German entries of English Wiktionary (kaikki dump of 2026-12-13), chosen per theme and ranked by Tatoeba frequency; reading and broad IPA from `german_ipa` with a Wiktionary stress and length hint where one exists; grammar tables copied from Wiktionary conjugation and declension tables or joined by rules English Wikipedia states; culture only from existing public-domain English translations (translator, source and rights on every card); proverbs from Wiktionary. Each PR got one Sonnet review whose blocking findings were fixed. No narrow `phonetic` field yet.
+
+| PR (decks-live) | What |
+|---|---|
+| #2088 | 23 A2/B1 grammar units, 35 decks (reflexives to Konjunktiv I), about 2,790 table cells |
+| #2089 | 47 A2/B1 word units (41 to 110), 1,996 cards (ids de-5000 to de-6995), `varieties` theme |
+| #2092 | 46 culture cards (Faust, Heine, Nietzsche, Grimm) and 100 proverbs (ids de-9000 to de-9171) |
+
+### Shortfalls (not invented)
+
+- Words: 1,996 of 2,120 planned A2/B1 words (94 percent); 17 of 47 units are under their planned size (journey 33/50, travel 39/55, money 29/45, adjectives-2 31/45, shopping 37/50). Path `words` counts were written as the cards built, so the app measure reads them as complete; the planned figures above are the true gap.
+- Grammar: no sentences decks; Konjunktiv II covers the 20 verbs whose Wiktionary form is unmarked (others are in the würde deck); stehen, liegen, sitzen and bekommen are not in the perfect decks (Wiktionary gives both auxiliaries); the imperative `wir` of sein is empty; rule-joined tables use one fixed verb or noun per row.
+- Culture: 46 of 72. 26 Faust, Heine, Nietzsche and Grimm cards were removed because the validator rejects an English `native` with several sentences and the translation may not be reworded; they are listed in `docs/review-queue/de.md` for single-sentence cuts. Kafka (modern translation, unclear rights), Schiller, Hölderlin and Hesse were not reached; Wikisource rate-limited the other Grimm tales. Proverbs are not counted in the culture bar; 100 of 158 eligible entries are built.
+- Open card items for a German reader: de-9032 gloss keeps a template label ("but more general"); de-6342 Star has the other Star's IPA (the engine cannot read it); 266 cards whose engine IPA differs from Wiktionary; every composed table cell; nothing is checked by a German speaker.
