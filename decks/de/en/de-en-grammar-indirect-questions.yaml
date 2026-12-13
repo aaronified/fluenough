@@ -1,0 +1,26 @@
+schema: 1
+id: "de-en-grammar-indirect-questions"
+kind: "layer"
+core: "de-grammar-indirect-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Indirect questions"
+license: "CC-BY-SA-4.0"
+description: "Eight question words and ob, each as a direct question and as an indirect question with the verb at the end: forms from en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13), put in order by the rules of Wikipedia's page on German sentence structure. Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Direct and indirect questions"
+  slot_name: "kind"
+  slots:
+    "direct": "direct question"
+    "indirect": "indirect question (after ich weiß nicht, ...)"
+  entries:
+    "wo": "where"
+    "wohin": "where to"
+    "woher": "where from"
+    "wann": "when"
+    "warum": "why"
+    "wie": "how"
+    "was": "what"
+    "wer": "who"
+    "ob": "if, whether (a yes-no question)"
+  notes: "Wikipedia's page on German sentence structure says a question with a question word begins with that word, followed by the conjugated verb, then the subject if there is one and the rest of the sentence: Was machst du jetzt?, 'What are you doing now?'; Wer geht ins Kino?, 'Who is going to the cinema?' (wer is the subject); Wohin gehen wir?, 'Where are we going?'. A yes-no question has the verb in first position: Siehst du den Baum?, 'Do you see the tree?'. The same page says dependent clauses follow the verb-final scheme. An indirect question is a dependent clause, so it is introduced by the question word and the finite verb moves to the end: Wo wohnt er? becomes (ich weiß nicht,) wo er wohnt. For a yes-no question the clause is introduced by ob, which Wiktionary says introduces an indirect question, 'if, whether': Kommt er? becomes (ich weiß nicht,) ob er kommt. The table gives the question and its clause, one verb for each question word; the clauses are joined by the rule, and are not copied from sentences. When the question word is the subject, the order does not change (wer kommt). Sources: Wikipedia's page on German sentence structure, sections Interrogative sentences and Dependent clauses; the English Wiktionary entry for ob; en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13)."

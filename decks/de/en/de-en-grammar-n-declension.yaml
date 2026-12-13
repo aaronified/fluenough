@@ -1,0 +1,30 @@
+schema: 1
+id: "de-en-grammar-n-declension"
+kind: "layer"
+core: "de-grammar-n-declension"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The n-declension (weak nouns)"
+license: "CC-BY-SA-4.0"
+description: "Ten nouns taught so far that take -n or -en in every case but the nominative singular, with the article in each case: copied from en.wiktionary's declension tables (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The n-declension"
+  slot_name: "case"
+  slots:
+    "nom-sg": "nominative singular (the subject)"
+    "acc-sg": "accusative singular (the direct object)"
+    "dat-sg": "dative singular (the indirect object)"
+    "gen-sg": "genitive singular (possession)"
+    "nom-pl": "nominative plural"
+  entries:
+    "junge": "boy"
+    "kollege": "colleague; coworker"
+    "kunde": "customer"
+    "neffe": "nephew"
+    "student": "student"
+    "mensch": "human; human being; person"
+    "herr": "man; gentleman"
+    "nachbar": "neighbour"
+    "name": "name"
+    "herz": "heart"
+  notes: "Wikipedia's page on German nouns says a masculine or neuter noun whose genitive singular and nominative plural end in -(e)n is called an n-noun or weak noun, and that a class of masculine nouns, the weak nouns, takes -n or -en in all cases except the nominative: der Drache, den Drachen, dem Drachen, des Drachen. It is used for masculine nouns ending in -e that denote people and animals (der Junge, der Kollege, der Kunde, der Neffe), for those ending in -and, -ant, -ent and -ist, which mostly denote people (der Student), and for a few others, mostly animate (der Mensch, der Herr, der Nachbar). A few masculine nouns take -(e)n in the accusative and dative and -(e)ns in the genitive (der Buchstabe, des Buchstabens; here der Name, des Namens). Herz is a neuter noun that Wiktionary also lists as weak: das Herz, dem Herzen, des Herzens. In colloquial German the weak inflection may be limited to nouns ending in -e (der Name, dem Namen), and nouns of this class are sometimes not inflected (dem Spatz instead of dem Spatzen). The forms are those of Wiktionary's declension tables; Herr has the genitive Herrn (Wiktionary marks Herren as archaic) and Nachbar the genitive Nachbarn (the more informal Nachbars is not shown). Sources: Wikipedia's page on German nouns, section Declension for case; en.wiktionary's declension tables (kaikki.org dump, 2026-12-13)."

@@ -1,0 +1,29 @@
+schema: 1
+id: "de-en-grammar-reflexive-verbs"
+kind: "layer"
+core: "de-grammar-reflexive-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reflexive verbs"
+license: "CC-BY-SA-4.0"
+description: "Eight verbs taught so far that English Wiktionary gives a reflexive sense, in the present with the accusative reflexive pronoun: the verb forms are en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13); the pronoun joins them by the rule in Wikipedia's page on pronouns in German. Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The present of reflexive verbs"
+  slot_name: "person"
+  slots:
+    "ich": "I (ich)"
+    "du": "you, one person you know (du)"
+    "er-sie-es": "he, she, it (er, sie, es)"
+    "wir": "we (wir)"
+    "ihr": "you, more than one person (ihr)"
+    "sie": "they (sie); you, formal (Sie)"
+  entries:
+    "waschen": "to wash (oneself)"
+    "treffen": "to meet; to encounter"
+    "fragen": "to wonder (literally \"to ask oneself\")"
+    "verstehen": "to understand each other; to get on"
+    "schreiben": "to write to each other"
+    "oeffnen": "to open (to become open)"
+    "verlieren": "to get lost"
+    "zeigen": "to appear; to become apparent"
+  notes: "A reflexive verb is used with a reflexive pronoun that refers back to the subject: Wikipedia's page on German verbs says some verbs require a reflexive pronoun, in English often a slightly changed verb such as 'to sit oneself down'. Wikipedia's page on pronouns in German says that in the first and second person the reflexive pronouns are the same as the ordinary personal pronouns (mich, dich, uns, euch), and only the third person, singular and plural, shows a separate form, sich. Wiktionary's declension table of ich gives mich, dich, uns and euch as the accusative forms. Each verb here has a reflexive sense in its English Wiktionary entry (waschen to wash, treffen to meet, fragen to wonder, verstehen to understand each other, schreiben to write to each other, öffnen to open, verlieren to get lost, zeigen to appear), and the glosses follow those entries; the same verbs also have plain, non-reflexive uses taught elsewhere. The verb forms are Wiktionary's present-tense table; where the table gives two forms for du (wäschst, wäscht) both are accepted. The table shows the accusative reflexive pronoun. Sources: Wikipedia's page on pronouns in German (section Reflexive pronouns), Wikipedia's page on German verbs (section Reflexive verbs) and the English Wiktionary entries for the eight verbs and for ich."

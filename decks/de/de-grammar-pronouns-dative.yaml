@@ -1,0 +1,74 @@
+schema: 1
+id: "de-grammar-pronouns-dative"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/Pronouns_in_German"
+pattern:
+  slots: ["form"]
+  entries:
+    - lemma: "ich"
+      key: "ich"
+      ipa: "ɪç"
+      forms:
+        "form": "mir"
+      ipas:
+        "form": "miːɐ̯"
+    - lemma: "du"
+      key: "du"
+      ipa: "duː"
+      forms:
+        "form": "dir"
+      ipas:
+        "form": "diːɐ̯"
+    - lemma: "er"
+      key: "er"
+      ipa: "eːɐ̯"
+      forms:
+        "form": "ihm"
+      ipas:
+        "form": "iːm"
+    - lemma: "sie (she)"
+      key: "sie-sg"
+      ipa: "ziː"
+      forms:
+        "form": "ihr"
+      ipas:
+        "form": "iːɐ̯"
+    - lemma: "es"
+      key: "es"
+      ipa: "ɛs"
+      forms:
+        "form": "ihm"
+      ipas:
+        "form": "iːm"
+    - lemma: "wir"
+      key: "wir"
+      ipa: "viːɐ̯"
+      forms:
+        "form": "uns"
+      ipas:
+        "form": "ʊns"
+    - lemma: "ihr"
+      key: "ihr"
+      ipa: "iːɐ̯"
+      forms:
+        "form": "euch"
+      ipas:
+        "form": "ɔɪç"
+    - lemma: "sie (they)"
+      key: "sie-pl"
+      ipa: "ziː"
+      forms:
+        "form": "ihnen"
+      ipas:
+        "form": "ˈiːnən"
+    - lemma: "Sie (formal you)"
+      key: "sie-formal"
+      ipa: "ziː"
+      forms:
+        "form": "Ihnen"
+      ipas:
+        "form": "ˈiːnən"

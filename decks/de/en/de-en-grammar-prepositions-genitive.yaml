@@ -1,0 +1,24 @@
+schema: 1
+id: "de-en-grammar-prepositions-genitive"
+kind: "layer"
+core: "de-grammar-prepositions-genitive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Prepositions with the genitive"
+license: "CC-BY-SA-4.0"
+description: "Seven prepositions that take the genitive (wegen, während, trotz, statt, anstatt, innerhalb, außerhalb), each with a feminine and a masculine or neuter noun taught so far: glosses and the genitive from the English Wiktionary entries and en.wiktionary's declension tables (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Prepositions with the genitive"
+  slot_name: "noun gender"
+  slots:
+    "gen-f": "with a feminine noun (der)"
+    "gen-mn": "with a masculine or neuter noun (des)"
+  entries:
+    "wegen": "for, because of"
+    "waehrend": "during, at the time of"
+    "trotz": "in spite of, despite"
+    "statt": "instead of, in one's stead"
+    "anstatt": "instead of"
+    "innerhalb": "within, inside (of)"
+    "ausserhalb": "outside (of), beyond"
+  notes: "English Wiktionary files wegen, während, trotz and statt under prepositions governing the genitive and also under prepositions governing the dative, and anstatt, innerhalb and außerhalb under prepositions governing the genitive only; the table shows the genitive, which Wiktionary's examples use: Wegen des schlechten Wetters werden wir zu Hause bleiben, 'Because of the bad weather, we will stay at home.'; Man darf nicht während des Unterrichts essen, 'One must not eat during class.'; Trotz aller Bemühungen ist es uns nicht gelungen, die Ziele des Projekts zu erreichen, \"Despite our best efforts, we were unable to succeed in achieving the project's objectives.\"; innerhalb der Grenzen, 'within the borders'; innerhalb des Hauses, 'inside of the house'; außerhalb der Stadt, 'outside of the city' (all with their Wiktionary translations). Wiktionary glosses: wegen 'for, because of', während 'during, at the time of', trotz 'in spite of, despite', statt and anstatt 'instead of', innerhalb 'within, inside (of)', außerhalb 'outside (of), beyond'. After such a preposition the noun is in the genitive: feminine nouns take der (der Arbeit, der Stadt) and masculine and neuter nouns take des and add -(e)s (des Problems, des Tages, des Hauses); the rules are in the unit on the genitive. The phrases in the table are joined from the preposition and the genitive forms of Wiktionary's declension tables; they are not copied from sentences. Where Wiktionary lists two genitive forms (des Brotes, des Brots), both are accepted. Sources: the English Wiktionary entries of the seven prepositions (kaikki.org dump, 2026-12-13); en.wiktionary's declension tables (kaikki.org dump, 2026-12-13)."

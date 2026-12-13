@@ -1,0 +1,25 @@
+schema: 1
+id: "de-en-grammar-pronouns-accusative"
+kind: "layer"
+core: "de-grammar-pronouns-accusative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Personal pronouns in the accusative"
+license: "CC-BY-SA-4.0"
+description: "The nine personal pronouns and their accusative forms (mich, dich, ihn, sie, es, uns, euch, sie, Sie), from the declension table of ich in English Wiktionary (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Personal pronouns in the accusative"
+  slot_name: "case"
+  slots:
+    "form": "accusative (the direct object)"
+  entries:
+    "ich": "I"
+    "du": "you (one person you know)"
+    "er": "he"
+    "sie-sg": "she"
+    "es": "it"
+    "wir": "we"
+    "ihr": "you (more than one person you know)"
+    "sie-pl": "they"
+    "sie-formal": "you (formal)"
+  notes: "The personal pronouns change with the case, as nouns and articles do. In the accusative, the pronoun of the direct object, only the masculine singular changes in the third person (er becomes ihn); sie and es are the same as in the nominative, and the plural sie, the formal Sie, and the first and second persons have their own forms (ich becomes mich, du dich, wir uns, ihr euch). The forms are those of Wiktionary's declension table of ich; Wiktionary also lists a capitalised Euch, used in letters. The two sie rows are the singular she and the plural they; Sie (capital) is the formal you. Wikipedia's page on pronouns in German treats the personal pronouns, with their nominative, accusative, dative and genitive forms, in its section Personal pronouns. Verbs and prepositions that take the accusative are in the earlier units. Sources: the English Wiktionary entry for ich (declension table); Wikipedia's page on pronouns in German."

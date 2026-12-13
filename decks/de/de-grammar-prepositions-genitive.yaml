@@ -1,0 +1,74 @@
+schema: 1
+id: "de-grammar-prepositions-genitive"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wiktionary.org/wiki/wegen"
+pattern:
+  slots: ["gen-f", "gen-mn"]
+  entries:
+    - lemma: "wegen"
+      key: "wegen"
+      ipa: "ˈveːɡən"
+      forms:
+        "gen-f": "wegen der Arbeit"
+        "gen-mn": "wegen des Problems"
+      ipas:
+        "gen-f": "ˈveːɡən deːɐ̯ ˈaʁbaɪt"
+        "gen-mn": "ˈveːɡən dɛs ˈpʁoːbləms"
+    - lemma: "während"
+      key: "waehrend"
+      ipa: "ˈvɛːʁənt"
+      forms:
+        "gen-f": "während der Arbeit"
+        "gen-mn": ["während des Tages", "während des Tags"]
+      ipas:
+        "gen-f": "ˈvɛːʁənt deːɐ̯ ˈaʁbaɪt"
+        "gen-mn": "ˈvɛːʁənt dɛs ˈtaːɡəs"
+    - lemma: "trotz"
+      key: "trotz"
+      ipa: "tʁɔts"
+      forms:
+        "gen-f": "trotz der Arbeit"
+        "gen-mn": "trotz des Problems"
+      ipas:
+        "gen-f": "tʁɔts deːɐ̯ ˈaʁbaɪt"
+        "gen-mn": "tʁɔts dɛs ˈpʁoːbləms"
+    - lemma: "statt"
+      key: "statt"
+      ipa: "ʃtat"
+      forms:
+        "gen-f": "statt der Suppe"
+        "gen-mn": ["statt des Fleisches", "statt des Fleischs"]
+      ipas:
+        "gen-f": "ʃtat deːɐ̯ ˈzʊpə"
+        "gen-mn": "ʃtat dɛs ˈflaɪʃəs"
+    - lemma: "anstatt"
+      key: "anstatt"
+      ipa: "ˈanʃtat"
+      forms:
+        "gen-f": "anstatt der Suppe"
+        "gen-mn": ["anstatt des Brotes", "anstatt des Brots"]
+      ipas:
+        "gen-f": "ˈanʃtat deːɐ̯ ˈzʊpə"
+        "gen-mn": "ˈanʃtat dɛs ˈbʁoːtəs"
+    - lemma: "innerhalb"
+      key: "innerhalb"
+      ipa: "ˈɪnɐhalp"
+      forms:
+        "gen-f": "innerhalb der Stadt"
+        "gen-mn": "innerhalb des Hauses"
+      ipas:
+        "gen-f": "ˈɪnɐhalp deːɐ̯ ʃtat"
+        "gen-mn": "ˈɪnɐhalp dɛs ˈhaʊzəs"
+    - lemma: "außerhalb"
+      key: "ausserhalb"
+      ipa: "ˈaʊsɐhalp"
+      forms:
+        "gen-f": "außerhalb der Stadt"
+        "gen-mn": "außerhalb des Hauses"
+      ipas:
+        "gen-f": "ˈaʊsɐhalp deːɐ̯ ʃtat"
+        "gen-mn": "ˈaʊsɐhalp dɛs ˈhaʊzəs"

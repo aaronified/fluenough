@@ -1,0 +1,24 @@
+schema: 1
+id: "de-en-grammar-position-verbs"
+kind: "layer"
+core: "de-grammar-position-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Position verbs: stehen and stellen, liegen and legen, sitzen and setzen"
+license: "CC-BY-SA-4.0"
+description: "Three verbs of position and the three verbs that put things in that position, with the er form, the past participle and the question that goes with each: forms from en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13), the pairing from the English Wiktionary entries. Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Position verbs"
+  slot_name: "form"
+  slots:
+    "er-sie-es": "present, he, she, it (er, sie, es)"
+    "partizip-ii": "past participle (Partizip II)"
+    "frage": "the question that goes with it: wo or wohin"
+  entries:
+    "stehen": "to stand"
+    "stellen": "to put upright; to stand something"
+    "liegen": "to lie (be in a horizontal position)"
+    "legen": "to lay; to put down flat"
+    "sitzen": "to sit"
+    "setzen": "to set; to put; to seat"
+  notes: "English Wiktionary marks stellen as the causative of stehen ('to put, place, position someone or something such that it stands upright', as in Stell die Flasche auf den Boden!, 'Put the bottle on the floor!'), legen as the causative of liegen ('to lay; to put, place, position such that it afterwards lies') and setzen as the causative of sitzen ('to set; to put'). Stehen, liegen and sitzen are intransitive and strong (stehen, stand, gestanden; liegen, lag, gelegen; sitzen, saß, gesessen) and describe where something is, so they go with wo? and the dative (Die Waschmaschine steht im Bad, 'The washing machine is in the bathroom', Wiktionary); stellen, legen and setzen are weak (stellt, gestellt; legt, gelegt; setzt, gesetzt) and transitive, and say that someone puts something there, so they go with wohin? and the accusative (Ich lege das Buch auf den Tisch, \"I'm putting the book on the table\", Wiktionary's entry for auf; against Das Buch liegt auf dem Tisch, 'The book is lying on the table'). Wiktionary also gives legen and setzen reflexive senses, 'to lie down' (Ich lege mich auf das Bett) and 'to sit down' (sich setzen). Wiktionary lists both haben and sein as the perfect auxiliary of stehen, liegen and sitzen, so no perfect is shown. Sources: the English Wiktionary entries for the six verbs and for auf; en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13)."

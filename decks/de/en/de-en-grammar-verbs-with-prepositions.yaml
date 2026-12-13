@@ -1,0 +1,35 @@
+schema: 1
+id: "de-en-grammar-verbs-with-prepositions"
+kind: "layer"
+core: "de-grammar-verbs-with-prepositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs with a fixed preposition"
+license: "CC-BY-SA-4.0"
+description: "Eighteen verbs taught so far with the preposition and the case that go with one of their senses, as the English Wiktionary entries mark them (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Verbs and their prepositions"
+  slot_name: "part"
+  slots:
+    "preposition": "the preposition"
+    "case": "the case it takes (accusative or dative)"
+  entries:
+    "warten-auf": "to wait (for)"
+    "sprechen-ueber": "to speak (about something)"
+    "hoeren-auf": "to listen (to someone)"
+    "zeigen-auf": "to point (at someone or something)"
+    "antworten-auf": "to answer (a letter, a question)"
+    "bezahlen-fuer": "to pay (for an item)"
+    "einsteigen-in": "to get in or on (a vehicle)"
+    "ankommen-auf": "to depend (on something)"
+    "spielen-mit": "to play (with someone or something)"
+    "anfangen-mit": "to begin (with something)"
+    "erzaehlen-von": "to talk (about something)"
+    "arbeiten-an": "to work (on something)"
+    "helfen-bei": "to help (with something)"
+    "suchen-nach": "to search (for something or someone)"
+    "kommen-aus": "to come from (a social or geographic background)"
+    "bleiben-bei": "to stick (with something)"
+    "rufen-nach": "to call for (someone or something)"
+    "verstehen-mit": "to get along (with someone)"
+  notes: "Many German verbs take an object with a fixed preposition, and the preposition decides the case of the noun after it. English Wiktionary marks the construction in the gloss of each sense, in the form [with auf (+ accusative)], and the table is copied from those marks: warten [with auf (+ accusative)] 'to wait (for)'; sprechen [with über (+ accusative) 'about something']; hören [with auf (+ accusative) 'to someone']; zeigen [with auf (+ accusative) 'at someone/something']; antworten [with auf (+ accusative) 'to a letter, question, etc.']; bezahlen [with für (+ accusative) 'for an item']; einsteigen [with in (+ accusative) 'a vehicle']; ankommen [with auf (+ accusative)] 'to depend'; spielen [with mit (+ dative) 'with someone/something']; anfangen [with mit (+ dative) 'something']; erzählen [with von (+ dative) 'about something']; arbeiten [with an (+ dative)]; helfen [with dative 'someone' and bei (+ dative) 'with']; suchen [with accusative or nach (+ dative)]; kommen [with aus (+ dative)] 'to come from'; bleiben [with bei (+ dative) 'with something, e.g. an opinion']; rufen [with nach (+ dative) 'someone/something']; verstehen [with mit (+ dative) 'with someone'] 'to get along'. Each verb has other senses and constructions that are not shown (kommen, for example, has many more); only the senses quoted above are meant. The glosses give the sense of the construction, not the general meaning of the verb. Sources: the English Wiktionary entries of the eighteen verbs (kaikki.org dump, 2026-12-13)."

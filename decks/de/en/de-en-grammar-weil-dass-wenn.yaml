@@ -1,0 +1,28 @@
+schema: 1
+id: "de-en-grammar-weil-dass-wenn"
+kind: "layer"
+core: "de-grammar-weil-dass-wenn"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Subordinating conjunctions"
+license: "CC-BY-SA-4.0"
+description: "Eleven subordinating conjunctions (weil, dass, wenn, ob, als, obwohl, damit, bevor, nachdem, während, falls), each with the clause order it causes, shown with one verb: glosses from the English Wiktionary entries, the order from Wikipedia's page on German sentence structure. Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Subordinating conjunctions"
+  slot_name: "tense"
+  slots:
+    "present": "present"
+    "perfect": "perfect"
+  entries:
+    "weil": "because, given that"
+    "dass": "that"
+    "wenn": "when, whenever"
+    "ob": "if, whether (an indirect question)"
+    "als": "when, while, as (at the same moment)"
+    "obwohl": "although, though"
+    "damit": "so that, in order that"
+    "bevor": "before"
+    "nachdem": "after"
+    "waehrend": "while (at the same time as)"
+    "falls": "if, in the event that"
+  notes: "Wikipedia's page on German sentence structure says dependent clauses follow the verb-final scheme: with dass 'that' (Ich weiß, dass Erna hier ist), with a subordinator such as weil 'because' (Ich helfe dir, weil ich dich mag), damit 'so that' (Wir sollten uns beeilen, damit wir rechtzeitig ankommen), and in adverbial clauses, which begin with a conjunction defining their relation to the verb: als ('when, as'), während ('while'), bevor ('before'), nachdem ('after'), obwohl ('although'), wenn and falls ('if'). Wiktionary glosses weil 'because, given that', dass 'that', wenn 'when, whenever', ob 'if, whether' (it introduces an indirect question), als 'when, while, as', obwohl 'although, though', damit (conjunction) 'so that, in order that', bevor 'before', nachdem 'after (that)', während 'while (at the same time as)', falls 'if, in the event that'. Wiktionary and Wikipedia both show that the conjugated verb goes to the end: weil er arbeitet; with the perfect the auxiliary goes last: weil er gearbeitet hat. The page also says that V2 order occurs when dass is dropped after a bridge verb (Wir glauben, Kaffeehäuser bilden noch). All dependent clauses are marked with commas. Als is used for one event in the past ('when'), and wenn for repeated or future events and for conditions ('if', 'whenever'); that distinction is not in the sources read, so it is not drilled here. The clauses are joined by the rule, with the verb arbeiten for every row; they are not copied from sentences. Sources: Wikipedia's page on German sentence structure, section Dependent clauses; the English Wiktionary entries of the conjunctions (kaikki.org dump, 2026-12-13); en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13)."
