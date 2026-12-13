@@ -1,0 +1,401 @@
+schema: 1
+id: "ru-weather"
+part: "core"
+kind: "vocab"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Russian entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "weather"
+tags: ["unreviewed"]
+cards:
+  - id: "ru-5000"
+    target: "ветер"
+    reading: "veter"
+    ipa: "ˈvʲetʲɪr"
+    phonetic: "[ˈvʲetʲɪr̠]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5001"
+    target: "снег"
+    reading: "sneg"
+    ipa: "snʲek"
+    phonetic: "[s̪nʲek]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5002"
+    target: "погода"
+    reading: "pogoda"
+    ipa: "pɐˈɡodə"
+    phonetic: "[pɐˈɡod̪ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5003"
+    target: "дождь"
+    reading: "dozhd'"
+    ipa: "doʂtʲ"
+    phonetic: "[d̪oʂtʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5004"
+    target: "температура"
+    reading: "temperatura"
+    ipa: "tʲɪmpʲɪrɐˈturə"
+    phonetic: "[tʲɪmpʲɪr̠ɐˈt̪ur̠ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5005"
+    target: "солнечный"
+    reading: "solnechny"
+    ipa: "ˈsolnʲɪtɕnɨj"
+    phonetic: "[ˈs̪oɫnʲɪtɕn̪ɨj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5006"
+    target: "шторм"
+    reading: "shtorm"
+    ipa: "ʂtorm"
+    phonetic: "[ʂt̪or̠m]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5007"
+    target: "буря"
+    reading: "burya"
+    ipa: "ˈburʲə"
+    phonetic: "[ˈbur̪ʲə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5008"
+    target: "туман"
+    reading: "tuman"
+    ipa: "tʊˈman"
+    phonetic: "[t̪ʊˈman̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5009"
+    target: "жара"
+    reading: "zhara"
+    ipa: "ʐɐˈra"
+    phonetic: "[ʐɐˈr̠a]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5010"
+    target: "холод"
+    reading: "kholod"
+    ipa: "ˈxolət"
+    phonetic: "[ˈxoɫət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5011"
+    target: "мороз"
+    reading: "moroz"
+    ipa: "mɐˈros"
+    phonetic: "[mɐˈr̠os̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5012"
+    target: "гром"
+    reading: "grom"
+    ipa: "ɡrom"
+    phonetic: "[ɡr̠om]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5013"
+    target: "гроза"
+    reading: "groza"
+    ipa: "ɡrɐˈza"
+    phonetic: "[ɡr̠ɐˈz̪a]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5014"
+    target: "ураган"
+    reading: "uragan"
+    ipa: "ʊrɐˈɡan"
+    phonetic: "[ʊr̠ɐˈɡan̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5015"
+    target: "торнадо"
+    reading: "tornado"
+    ipa: "tɐrˈnadə"
+    phonetic: "[t̪ɐr̠ˈn̪ad̪ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5016"
+    target: "облако"
+    reading: "oblako"
+    ipa: "ˈobləkə"
+    phonetic: "[ˈobɫəkə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5017"
+    target: "туча"
+    reading: "tucha"
+    ipa: "ˈtutɕə"
+    phonetic: "[ˈt̪utɕə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5018"
+    target: "радуга"
+    reading: "raduga"
+    ipa: "ˈradʊɡə"
+    phonetic: "[ˈr̠ad̪ʊɡə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5019"
+    target: "бриз"
+    reading: "briz"
+    ipa: "brʲis"
+    phonetic: "[br̪ʲis̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5020"
+    target: "град"
+    reading: "grad"
+    ipa: "ɡrat"
+    phonetic: "[ɡr̠at̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5021"
+    target: "метель"
+    reading: "metel'"
+    ipa: "mʲɪˈtʲelʲ"
+    phonetic: "[mʲɪˈtʲelʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5022"
+    target: "снегопад"
+    reading: "snegopad"
+    ipa: "snʲɪɡɐˈpat"
+    phonetic: "[s̪nʲɪɡɐˈpat̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5023"
+    target: "снежный"
+    reading: "snezhny"
+    ipa: "ˈsnʲeʐnɨj"
+    phonetic: "[ˈs̪nʲeʐn̪ɨj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5024"
+    target: "сухой"
+    reading: "sukhoy"
+    ipa: "sʊˈxoj"
+    phonetic: "[s̪ʊˈxoj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5025"
+    target: "влажный"
+    reading: "vlazhny"
+    ipa: "ˈvlaʐnɨj"
+    phonetic: "[ˈvɫaʐn̪ɨj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5026"
+    target: "сырой"
+    reading: "syroy"
+    ipa: "sɨˈroj"
+    phonetic: "[s̪ɨˈr̠oj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5027"
+    target: "тепло"
+    reading: "teplo"
+    ipa: "tʲɪˈplo"
+    phonetic: "[tʲɪˈpɫo]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5028"
+    target: "климат"
+    reading: "klimat"
+    ipa: "ˈklʲimət"
+    phonetic: "[ˈklʲimət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5029"
+    target: "наводнение"
+    reading: "navodnenie"
+    ipa: "nəvɐˈdnʲenʲɪjɪ"
+    phonetic: "[n̪əvɐˈd̪nʲenʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5030"
+    target: "засуха"
+    reading: "zasukha"
+    ipa: "ˈzasʊxə"
+    phonetic: "[ˈz̪as̪ʊxə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5031"
+    target: "вихрь"
+    reading: "vikhr'"
+    ipa: "vʲixrʲ"
+    phonetic: "[vʲixr̪ʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5032"
+    target: "градус"
+    reading: "gradus"
+    ipa: "ˈɡradʊs"
+    phonetic: "[ˈɡr̠ad̪ʊs̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
