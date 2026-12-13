@@ -1,0 +1,28 @@
+schema: 1
+id: "it-en-grammar-object-pronouns-indirect"
+kind: "layer"
+core: "it-grammar-object-pronouns-indirect"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Indirect object pronouns"
+license: "CC-BY-SA-4.0"
+description: "Six indirect object clitics (mi, ti, gli, le, ci, vi) with eight verbs. The clitics come from the table of personal pronouns on Wikipedia's page on Italian grammar and the verb forms from Wiktionary's tables. Not yet checked by an Italian speaker: please report any mistake."
+pattern:
+  name: "Indirect object pronouns before the verb"
+  slot_name: "pronoun"
+  slots:
+    "mi": "to me (mi)"
+    "ti": "to you, one person (ti)"
+    "gli": "to him (gli)"
+    "le": "to her (le)"
+    "ci": "to us (ci)"
+    "vi": "to you, more than one (vi)"
+  entries:
+    "dare": "to give"
+    "dire": "to say; to tell"
+    "parlare": "to talk; to speak"
+    "spiegare": "to explain"
+    "scrivere": "to write"
+    "insegnare": "to teach"
+    "portare": "to bring; to carry"
+    "comprare": "to buy"
+  notes: "The indirect object, the person something is given, said or shown to, has its own clitic: Gli parlai per un'ora intera, I spoke to him for a whole hour (Wikipedia's page on Italian grammar). The dative clitics, form I, are mi, ti, gli (masculine), le (feminine), ci and vi. The stressed forms are a me, a te, a lui, a lei, a noi, a voi, a loro, used for emphasis: John le diede un libro with the clitic, John diede un libro a lei with the stressed form. For they, the clitic is not used: loro follows the verb like an ordinary noun: Dico loro, with loro after the verb, against Gli dico with the clitic (Wikipedia). When two clitics come together, the indirect one comes first and takes form II: me, te, glie-, se, ce, ve, before lo, la, li, le or ne: Davide me la lascia, David leaves it to me; Te lo do; Ve lo dico già da ora, I already told you (plural) it; Ce li ha già dati, he gave them to us already; with the third person, glie- joins the pronoun that follows into one word: glielo, gliela, glieli, gliele, gliene (Wikipedia's page on Italian grammar, section Combinations of clitics). In the table, with mi and ci the verb is in the third person (mi dice, he or she tells me), with the others in the first (gli dico, I tell him). The verb forms are Wiktionary's present tense forms. Sources: Wikipedia's page on Italian grammar (the forms and the examples) and Wiktionary's conjugation tables."

@@ -1,0 +1,199 @@
+schema: 1
+id: "it-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "it", iso639_3: "ita", name: "Italian", script: "latin", tts: "it-IT", icon: "It" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/Italian_grammar"
+pattern:
+  slots: ["piu", "meno", "come", "issimo", "irregular-comparative", "irregular-superlative"]
+  entries:
+    - lemma: "alto"
+      key: "alto"
+      ipa: "ˈalto"
+      forms:
+        "piu": "più alto"
+        "meno": "meno alto"
+        "come": "alto come"
+        "issimo": "altissimo"
+        "irregular-comparative": null
+        "irregular-superlative": null
+      ipas:
+        "piu": "ˈpju ˈalto"
+        "meno": "ˈmeno ˈalto"
+        "come": "ˈalto ˈkome"
+        "issimo": "alˈtissimo"
+    - lemma: "bello"
+      key: "bello"
+      ipa: "ˈbɛllo"
+      forms:
+        "piu": "più bello"
+        "meno": "meno bello"
+        "come": "bello come"
+        "issimo": "bellissimo"
+        "irregular-comparative": null
+        "irregular-superlative": null
+      ipas:
+        "piu": "ˈpju ˈbɛllo"
+        "meno": "ˈmeno ˈbɛllo"
+        "come": "ˈbɛllo ˈkome"
+        "issimo": "belˈlissimo"
+    - lemma: "caldo"
+      key: "caldo"
+      ipa: "ˈkaldo"
+      forms:
+        "piu": "più caldo"
+        "meno": "meno caldo"
+        "come": "caldo come"
+        "issimo": "caldissimo"
+        "irregular-comparative": null
+        "irregular-superlative": null
+      ipas:
+        "piu": "ˈpju ˈkaldo"
+        "meno": "ˈmeno ˈkaldo"
+        "come": "ˈkaldo ˈkome"
+        "issimo": "kalˈdissimo"
+    - lemma: "freddo"
+      key: "freddo"
+      ipa: "ˈfreddo"
+      forms:
+        "piu": "più freddo"
+        "meno": "meno freddo"
+        "come": "freddo come"
+        "issimo": "freddissimo"
+        "irregular-comparative": null
+        "irregular-superlative": null
+      ipas:
+        "piu": "ˈpju ˈfreddo"
+        "meno": "ˈmeno ˈfreddo"
+        "come": "ˈfreddo ˈkome"
+        "issimo": "fredˈdissimo"
+    - lemma: "facile"
+      key: "facile"
+      ipa: "ˈfatʃile"
+      forms:
+        "piu": "più facile"
+        "meno": "meno facile"
+        "come": "facile come"
+        "issimo": "facilissimo"
+        "irregular-comparative": null
+        "irregular-superlative": null
+      ipas:
+        "piu": "ˈpju ˈfatʃile"
+        "meno": "ˈmeno ˈfatʃile"
+        "come": "ˈfatʃile ˈkome"
+        "issimo": "fatʃiˈlissimo"
+    - lemma: "importante"
+      key: "importante"
+      ipa: "imporˈtante"
+      forms:
+        "piu": "più importante"
+        "meno": "meno importante"
+        "come": "importante come"
+        "issimo": "importantissimo"
+        "irregular-comparative": null
+        "irregular-superlative": null
+      ipas:
+        "piu": "ˈpju imporˈtante"
+        "meno": "ˈmeno imporˈtante"
+        "come": "imporˈtante ˈkome"
+        "issimo": "importanˈtissimo"
+    - lemma: "interessante"
+      key: "interessante"
+      ipa: "interesˈsante"
+      forms:
+        "piu": "più interessante"
+        "meno": "meno interessante"
+        "come": "interessante come"
+        "issimo": "interessantissimo"
+        "irregular-comparative": null
+        "irregular-superlative": null
+      ipas:
+        "piu": "ˈpju interesˈsante"
+        "meno": "ˈmeno interesˈsante"
+        "come": "interesˈsante ˈkome"
+        "issimo": "interessanˈtissimo"
+    - lemma: "sporco"
+      key: "sporco"
+      ipa: "ˈspɔrko"
+      forms:
+        "piu": "più sporco"
+        "meno": "meno sporco"
+        "come": "sporco come"
+        "issimo": "sporchissimo"
+        "irregular-comparative": null
+        "irregular-superlative": null
+      ipas:
+        "piu": "ˈpju ˈspɔrko"
+        "meno": "ˈmeno ˈspɔrko"
+        "come": "ˈspɔrko ˈkome"
+        "issimo": "sporˈkissimo"
+    - lemma: "buono"
+      key: "buono"
+      ipa: "ˈbwɔno"
+      forms:
+        "piu": "più buono"
+        "meno": "meno buono"
+        "come": "buono come"
+        "issimo": "buonissimo"
+        "irregular-comparative": "migliore"
+        "irregular-superlative": "ottimo"
+      ipas:
+        "piu": "ˈpju ˈbwɔno"
+        "meno": "ˈmeno ˈbwɔno"
+        "come": "ˈbwɔno ˈkome"
+        "issimo": "bwoˈnissimo"
+        "irregular-comparative": "miʎˈʎore"
+        "irregular-superlative": "ˈɔttimo"
+    - lemma: "cattivo"
+      key: "cattivo"
+      ipa: "katˈtivo"
+      forms:
+        "piu": "più cattivo"
+        "meno": "meno cattivo"
+        "come": "cattivo come"
+        "issimo": "cattivissimo"
+        "irregular-comparative": "peggiore"
+        "irregular-superlative": "pessimo"
+      ipas:
+        "piu": "ˈpju katˈtivo"
+        "meno": "ˈmeno katˈtivo"
+        "come": "katˈtivo ˈkome"
+        "issimo": "kattiˈvissimo"
+        "irregular-comparative": "pedˈdʒore"
+        "irregular-superlative": "ˈpɛssimo"
+    - lemma: "grande"
+      key: "grande"
+      ipa: "ˈɡrande"
+      forms:
+        "piu": "più grande"
+        "meno": "meno grande"
+        "come": "grande come"
+        "issimo": "grandissimo"
+        "irregular-comparative": "maggiore"
+        "irregular-superlative": "massimo"
+      ipas:
+        "piu": "ˈpju ˈɡrande"
+        "meno": "ˈmeno ˈɡrande"
+        "come": "ˈɡrande ˈkome"
+        "issimo": "ɡranˈdissimo"
+        "irregular-comparative": "madˈdʒore"
+        "irregular-superlative": "ˈmassimo"
+    - lemma: "piccolo"
+      key: "piccolo"
+      ipa: "ˈpikkolo"
+      forms:
+        "piu": "più piccolo"
+        "meno": "meno piccolo"
+        "come": "piccolo come"
+        "issimo": "piccolissimo"
+        "irregular-comparative": "minore"
+        "irregular-superlative": "minimo"
+      ipas:
+        "piu": "ˈpju ˈpikkolo"
+        "meno": "ˈmeno ˈpikkolo"
+        "come": "ˈpikkolo ˈkome"
+        "issimo": "pikkoˈlissimo"
+        "irregular-comparative": "miˈnore"
+        "irregular-superlative": "ˈminimo"

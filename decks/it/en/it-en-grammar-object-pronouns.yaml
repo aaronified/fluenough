@@ -1,0 +1,32 @@
+schema: 1
+id: "it-en-grammar-object-pronouns"
+kind: "layer"
+core: "it-grammar-object-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Direct object pronouns"
+license: "CC-BY-SA-4.0"
+description: "Eight direct object clitics (mi, ti, lo, la, ci, vi, li, le) with ten verbs. The clitics come from the table of personal pronouns on Wikipedia's page on Italian grammar and the verb forms from Wiktionary's tables. Not yet checked by an Italian speaker: please report any mistake."
+pattern:
+  name: "Direct object pronouns before the verb"
+  slot_name: "pronoun"
+  slots:
+    "mi": "me (mi)"
+    "ti": "you, one person (ti)"
+    "lo": "him, it (lo)"
+    "la": "her, it (la)"
+    "ci": "us (ci)"
+    "vi": "you, more than one (vi)"
+    "li": "them, masculine (li)"
+    "le": "them, feminine (le)"
+  entries:
+    "guardare": "to look at; to watch"
+    "vedere": "to see"
+    "chiamare": "to call"
+    "aiutare": "to help"
+    "ascoltare": "to listen to"
+    "aspettare": "to wait for"
+    "capire": "to understand"
+    "conoscere": "to know; to meet"
+    "cercare": "to look for"
+    "amare": "to love; to like"
+  notes: "The direct object, the thing or person the verb acts on, has an unstressed clitic form that goes before the verb: La vedo, I see her; Lo conosco, I know him; Davide la lascia in ufficio, David leaves it in the office (Wikipedia's page on Italian grammar). The accusative clitics are mi, ti, lo, la, ci, vi, li and le. With the infinitive, the gerund and the imperative the clitic is attached to the end of the verb: mangiarlo; Lasciala in ufficio!, Leave it in the office! When the clitic is stressed for emphasis, the stressed form is used instead: uccidi me, non lui, kill me, not him. In a compound tense with avere, the past participle agrees in gender and number with a third person clitic that comes before it: Hai comprato i cocomeri e le mele? Li ho comprati ma non le ho comprate; l'ho vista, I saw her (Wikipedia's pages on Italian grammar and conjugation). In the table, the person of the verb changes so that a verb never acts on its own subject: with mi and ci the verb is in the third person (mi guarda, he or she looks at me), with the others in the first (lo guardo, I look at him). The verb forms are Wiktionary's present tense forms. Sources: Wikipedia's page on Italian grammar, section Pronouns and Clitic pronouns (the forms and the examples) and Wiktionary's conjugation tables."
