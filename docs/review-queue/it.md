@@ -712,6 +712,18 @@ Facets a deck builder doubts, for an Italian reviewer. See [README](README.md). 
 | it-5574 | it-geography | ipa | no Wiktionary pronunciation for nordest: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
 | it-5575 | it-geography | ipa | no Wiktionary pronunciation for nordovest: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
 | it-5576 | it-geography | ipa | no Wiktionary pronunciation for sudest: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5629 | it-feelings | ipa | no Wiktionary pronunciation for rilassato: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5752 | it-technology | ipa | no Wiktionary pronunciation for online: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5763 | it-technology | ipa | no Wiktionary pronunciation for fotocamera: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5764 | it-technology | ipa | no Wiktionary pronunciation for timer: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5792 | it-careers | ipa | no Wiktionary pronunciation for tatuatore: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5824 | it-agriculture | ipa | no Wiktionary pronunciation for mietitura: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5828 | it-agriculture | ipa | no Wiktionary pronunciation for masseria: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5830 | it-agriculture | ipa | no Wiktionary pronunciation for ranch: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5908 | it-sports | ipa | no Wiktionary pronunciation for football: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5914 | it-sports | ipa | no Wiktionary pronunciation for nuotata: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5925 | it-relationships | ipa | no Wiktionary pronunciation for flirt: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
+| it-5951 | it-housing | ipa | no Wiktionary pronunciation for monolocale: engine reading, stress and open or closed e and o unchecked | Sonnet architect | 2026-12-13 |
 
 Course-wide and unit doubts (old table: read by the feed, never asked as a card question).
 
