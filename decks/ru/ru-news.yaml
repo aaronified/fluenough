@@ -1,0 +1,447 @@
+schema: 1
+id: "ru-news"
+part: "core"
+kind: "vocab"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Russian entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "news"
+tags: ["unreviewed"]
+cards:
+  - id: "ru-5779"
+    target: "новости"
+    reading: "novosti"
+    ipa: "ˈnovəstʲɪ"
+    phonetic: "[ˈn̪ovəs̪tʲɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5780"
+    target: "весть"
+    reading: "vest'"
+    ipa: "vʲestʲ"
+    phonetic: "[vʲes̪tʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5781"
+    target: "известие"
+    reading: "izvestie"
+    ipa: "ɪˈzvʲestʲɪjɪ"
+    phonetic: "[ɪˈz̪vʲes̪tʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5782"
+    target: "событие"
+    reading: "sobytie"
+    ipa: "sɐˈbɨtʲɪjɪ"
+    phonetic: "[s̪ɐˈbɨtʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5783"
+    target: "происшествие"
+    reading: "proisshestvie"
+    ipa: "prəɪˈsʂɛstvʲɪjɪ"
+    phonetic: "[pr̠əɪˈs̪ʂɛs̪t̪vʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5784"
+    target: "инцидент"
+    reading: "intsident"
+    ipa: "ɪntsɨˈdʲent"
+    phonetic: "[ɪn̪t̪s̪ɨˈdʲen̪t̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5785"
+    target: "статья"
+    reading: "stat'ya"
+    ipa: "stɐˈtʲja"
+    phonetic: "[s̪t̪ɐˈtʲja]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5786"
+    target: "интервью"
+    reading: "interv'yu"
+    ipa: "ɪntʲɪrˈvʲju"
+    phonetic: "[ɪn̪tʲɪr̠ˈvʲju]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5787"
+    target: "собеседование"
+    reading: "sobesedovanie"
+    ipa: "səbʲɪˈsʲedəvənʲɪjɪ"
+    phonetic: "[s̪əbʲɪˈs̪ʲed̪əvənʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5788"
+    target: "репортаж"
+    reading: "reportazh"
+    ipa: "rʲɪpɐrˈtaʂ"
+    phonetic: "[r̪ʲɪpɐr̠ˈt̪aʂ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5789"
+    target: "пресса"
+    reading: "pressa"
+    ipa: "ˈprʲesːə"
+    phonetic: "[ˈpr̪ʲes̪ːə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5790"
+    target: "медиа"
+    reading: "media"
+    ipa: "ˈmʲedʲɪə"
+    phonetic: "[ˈmʲedʲɪə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5791"
+    target: "телевидение"
+    reading: "televidenie"
+    ipa: "tʲɪlʲɪˈvʲidʲɪnʲɪjɪ"
+    phonetic: "[tʲɪlʲɪˈvʲi̝dʲɪnʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5792"
+    target: "телевизор"
+    reading: "televizor"
+    ipa: "tʲɪlʲɪˈvʲizər"
+    phonetic: "[tʲɪlʲɪˈvʲiz̪ər̠]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5793"
+    target: "телешоу"
+    reading: "teleshou"
+    ipa: "tʲɪlʲɪˈʂoʊ"
+    phonetic: "[tʲɪlʲɪˈʂoʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5794"
+    target: "трансляция"
+    reading: "translyatsiya"
+    ipa: "trɐnˈslʲatsɨjə"
+    phonetic: "[t̪r̠ɐn̪ˈs̪lʲat̪s̪ɨjə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5795"
+    target: "микрофон"
+    reading: "mikrofon"
+    ipa: "mʲɪkrɐˈfon"
+    phonetic: "[mʲɪkr̠ɐˈfon̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5796"
+    target: "диктор"
+    reading: "diktor"
+    ipa: "ˈdʲiktər"
+    phonetic: "[ˈdʲikt̪ər̠]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5797"
+    target: "ведущий"
+    reading: "vedushchiy"
+    ipa: "vʲɪˈduɕːɪj"
+    phonetic: "[vʲɪˈd̪uɕːɪj]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5798"
+    target: "аналитик"
+    reading: "analitik"
+    ipa: "ɐnɐˈlʲitʲɪk"
+    phonetic: "[ɐn̪ɐˈlʲi̝tʲɪk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5799"
+    target: "публиковать"
+    reading: "publikovat'"
+    ipa: "pʊblʲɪkɐˈvatʲ"
+    phonetic: "[pʊblʲɪkɐˈvatʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5800"
+    target: "издавать"
+    reading: "izdavat'"
+    ipa: "ɪzdɐˈvatʲ"
+    phonetic: "[ɪz̪d̪ɐˈvatʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5801"
+    target: "издательство"
+    reading: "izdatelstvo"
+    ipa: "ɪˈzdatʲɪlʲstvə"
+    phonetic: "[ɪˈz̪d̪atʲɪlʲs̪t̪və]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5802"
+    target: "сообщать"
+    reading: "soobshchat'"
+    ipa: "səɐpˈɕːatʲ"
+    phonetic: "[s̪əɐpˈɕːætʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5803"
+    target: "обсуждать"
+    reading: "obsuzhdat'"
+    ipa: "ɐpsʊˈʐdatʲ"
+    phonetic: "[ɐps̪ʊˈʐd̪atʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5804"
+    target: "обсуждение"
+    reading: "obsuzhdenie"
+    ipa: "ɐpsʊˈʐdʲenʲɪjɪ"
+    phonetic: "[ɐps̪ʊˈʐdʲenʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5805"
+    target: "дискуссия"
+    reading: "diskussiya"
+    ipa: "dʲɪˈskusʲːɪjə"
+    phonetic: "[dʲɪˈs̪kus̪ʲːɪjə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5806"
+    target: "переговоры"
+    reading: "peregovory"
+    ipa: "pʲɪrʲɪɡɐˈvorɨ"
+    phonetic: "[pʲɪr̪ʲɪɡɐˈvor̠ɨ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5807"
+    target: "спор"
+    reading: "spor"
+    ipa: "spor"
+    phonetic: "[s̪por̠]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5808"
+    target: "спорить"
+    reading: "sporit'"
+    ipa: "ˈsporʲɪtʲ"
+    phonetic: "[ˈs̪por̪ʲɪtʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5809"
+    target: "разговор"
+    reading: "razgovor"
+    ipa: "rəzɡɐˈvor"
+    phonetic: "[r̠əz̪ɡɐˈvor̠]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5810"
+    target: "разговаривать"
+    reading: "razgovarivat'"
+    ipa: "rəzɡɐˈvarʲɪvətʲ"
+    phonetic: "[r̠əz̪ɡɐˈvar̪ʲɪvətʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5811"
+    target: "беседа"
+    reading: "beseda"
+    ipa: "bʲɪˈsʲedə"
+    phonetic: "[bʲɪˈs̪ʲed̪ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5812"
+    target: "диалог"
+    reading: "dialog"
+    ipa: "dʲɪɐˈlok"
+    phonetic: "[dʲɪɐˈɫok]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5813"
+    target: "речь"
+    reading: "rech'"
+    ipa: "rʲetɕ"
+    phonetic: "[r̪ʲetɕ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5814"
+    target: "общение"
+    reading: "obshchenie"
+    ipa: "ɐpˈɕːenʲɪjɪ"
+    phonetic: "[ɐpˈɕːenʲɪjɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ru-5815"
+    target: "сплетничать"
+    reading: "spletnichat'"
+    ipa: "ˈsplʲetnʲɪtɕətʲ"
+    phonetic: "[ˈs̪plʲet̪nʲɪtɕətʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

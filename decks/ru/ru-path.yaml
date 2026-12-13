@@ -239,12 +239,14 @@ units:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Russian on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Russian on the theme a day" } }
-  - planned: { id: "ru-weather", theme: "weather", words: 46 }
+  - decks: ["ru-weather", "*"]
+    words: 33
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Russian on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Russian on the theme weather" } }
-  - planned: { id: "ru-calendar", theme: "calendar", words: 15 }
+  - decks: ["ru-calendar", "*"]
+    words: 12
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Russian on the theme calendar" } }
     reading_passages:
@@ -254,17 +256,20 @@ units:
       - { id: "grammar-cases-2-heard", text: { "en": "A short spoken passage in Russian showing genitive, dative, instrumental" } }
     reading_passages:
       - { id: "grammar-cases-2-text", text: { "en": "A short written text in Russian showing genitive, dative, instrumental" } }
-  - planned: { id: "ru-festivals", theme: "festivals", words: 41 }
+  - decks: ["ru-festivals", "*"]
+    words: 13
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Russian on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Russian on the theme festivals" } }
-  - planned: { id: "ru-shopping", theme: "shopping", words: 57 }
+  - decks: ["ru-shopping", "*"]
+    words: 21
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Russian on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Russian on the theme shopping" } }
-  - planned: { id: "ru-illness", theme: "illness", words: 51 }
+  - decks: ["ru-illness", "*"]
+    words: 44
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Russian on the theme illness" } }
     reading_passages:
@@ -274,17 +279,20 @@ units:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Russian showing past tense" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Russian showing past tense" } }
-  - planned: { id: "ru-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["ru-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Russian on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Russian on the theme eating out" } }
-  - planned: { id: "ru-cooking", theme: "cooking", words: 51 }
+  - decks: ["ru-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Russian on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Russian on the theme cooking" } }
-  - planned: { id: "ru-help", theme: "help", words: 6 }
+  - decks: ["ru-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Russian on the theme help" } }
     reading_passages:
@@ -294,17 +302,20 @@ units:
       - { id: "grammar-aspect-heard", text: { "en": "A short spoken passage in Russian showing aspect pairs" } }
     reading_passages:
       - { id: "grammar-aspect-text", text: { "en": "A short written text in Russian showing aspect pairs" } }
-  - planned: { id: "ru-school", theme: "school", words: 57 }
+  - decks: ["ru-school", "*"]
+    words: 24
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Russian on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Russian on the theme school" } }
-  - planned: { id: "ru-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["ru-hobbies", "*"]
+    words: 39
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Russian on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Russian on the theme hobbies" } }
-  - planned: { id: "ru-chores", theme: "chores", words: 46 }
+  - decks: ["ru-chores", "*"]
+    words: 27
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Russian on the theme chores" } }
     reading_passages:
@@ -314,17 +325,20 @@ units:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Russian showing future" } }
     reading_passages:
       - { id: "grammar-future-text", text: { "en": "A short written text in Russian showing future" } }
-  - planned: { id: "ru-appearance", theme: "appearance", words: 56 }
+  - decks: ["ru-appearance", "*"]
+    words: 52
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Russian on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Russian on the theme appearance" } }
-  - planned: { id: "ru-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["ru-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Russian on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Russian on the theme more daily actions" } }
-  - planned: { id: "ru-phone", theme: "phone", words: 46 }
+  - decks: ["ru-phone", "*"]
+    words: 24
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Russian on the theme phone" } }
     reading_passages:
@@ -334,17 +348,20 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Russian showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Russian showing imperative" } }
-  - planned: { id: "ru-journey", theme: "journey", words: 62 }
+  - decks: ["ru-journey", "*"]
+    words: 54
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Russian on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Russian on the theme journey" } }
-  - planned: { id: "ru-nature", theme: "nature", words: 56 }
+  - decks: ["ru-nature", "*"]
+    words: 58
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Russian on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Russian on the theme nature" } }
-  - planned: { id: "ru-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["ru-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Russian on the theme describing a room" } }
     reading_passages:
@@ -354,33 +371,39 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Russian showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Russian showing comparison" } }
-  - planned: { id: "ru-workplace", theme: "workplace", words: 51 }
+  - decks: ["ru-workplace", "*"]
+    words: 42
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Russian on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Russian on the theme workplace" } }
-  - planned: { id: "ru-geography", theme: "geography", words: 51 }
+  - decks: ["ru-geography", "*"]
+    words: 28
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Russian on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Russian on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "ru-health", theme: "health", words: 62 }
+  - decks: ["ru-health", "*"]
+    words: 50
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Russian on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Russian on the theme health" } }
-  - planned: { id: "ru-feelings", theme: "feelings", words: 62 }
+  - decks: ["ru-feelings", "*"]
+    words: 58
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Russian on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Russian on the theme feelings" } }
-  - planned: { id: "ru-news", theme: "news", words: 62 }
+  - decks: ["ru-news", "*"]
+    words: 37
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Russian on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Russian on the theme news" } }
-  - planned: { id: "ru-opinions", theme: "opinions", words: 57 }
+  - decks: ["ru-opinions", "*"]
+    words: 56
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Russian on the theme opinions" } }
     reading_passages:
@@ -390,17 +413,20 @@ units:
       - { id: "grammar-verbs-of-motion-heard", text: { "en": "A short spoken passage in Russian showing verbs of motion" } }
     reading_passages:
       - { id: "grammar-verbs-of-motion-text", text: { "en": "A short written text in Russian showing verbs of motion" } }
-  - planned: { id: "ru-travel", theme: "travel", words: 62 }
+  - decks: ["ru-travel", "*"]
+    words: 17
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Russian on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Russian on the theme travel" } }
-  - planned: { id: "ru-services", theme: "services", words: 51 }
+  - decks: ["ru-services", "*"]
+    words: 19
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Russian on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Russian on the theme services" } }
-  - planned: { id: "ru-government", theme: "government", words: 46 }
+  - decks: ["ru-government", "*"]
+    words: 28
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Russian on the theme government" } }
     reading_passages:
@@ -410,17 +436,20 @@ units:
       - { id: "grammar-numerals-heard", text: { "en": "A short spoken passage in Russian showing numerals with cases" } }
     reading_passages:
       - { id: "grammar-numerals-text", text: { "en": "A short written text in Russian showing numerals with cases" } }
-  - planned: { id: "ru-technology", theme: "technology", words: 56 }
+  - decks: ["ru-technology", "*"]
+    words: 36
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Russian on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Russian on the theme technology" } }
-  - planned: { id: "ru-careers", theme: "careers", words: 56 }
+  - decks: ["ru-careers", "*"]
+    words: 9
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Russian on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Russian on the theme careers" } }
-  - planned: { id: "ru-environment", theme: "environment", words: 56 }
+  - decks: ["ru-environment", "*"]
+    words: 13
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Russian on the theme environment" } }
     reading_passages:
@@ -430,17 +459,20 @@ units:
       - { id: "grammar-participles-heard", text: { "en": "A short spoken passage in Russian showing participles" } }
     reading_passages:
       - { id: "grammar-participles-text", text: { "en": "A short written text in Russian showing participles" } }
-  - planned: { id: "ru-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["ru-agriculture", "*"]
+    words: 23
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Russian on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Russian on the theme agriculture" } }
-  - planned: { id: "ru-cinema", theme: "cinema", words: 62 }
+  - decks: ["ru-cinema", "*"]
+    words: 22
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Russian on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Russian on the theme cinema" } }
-  - planned: { id: "ru-arts", theme: "arts", words: 51 }
+  - decks: ["ru-arts", "*"]
+    words: 40
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Russian on the theme arts" } }
     reading_passages:
@@ -450,17 +482,20 @@ units:
       - { id: "grammar-conditional-heard", text: { "en": "A short spoken passage in Russian showing conditional" } }
     reading_passages:
       - { id: "grammar-conditional-text", text: { "en": "A short written text in Russian showing conditional" } }
-  - planned: { id: "ru-history", theme: "history", words: 51 }
+  - decks: ["ru-history", "*"]
+    words: 27
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Russian on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Russian on the theme history" } }
-  - planned: { id: "ru-weddings", theme: "weddings", words: 51 }
+  - decks: ["ru-weddings", "*"]
+    words: 17
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Russian on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Russian on the theme weddings" } }
-  - planned: { id: "ru-sports", theme: "sports", words: 46 }
+  - decks: ["ru-sports", "*"]
+    words: 44
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Russian on the theme sports" } }
     reading_passages:
@@ -470,17 +505,20 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Russian showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Russian showing relative clauses" } }
-  - planned: { id: "ru-relationships", theme: "relationships", words: 51 }
+  - decks: ["ru-relationships", "*"]
+    words: 35
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Russian on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Russian on the theme relationships" } }
-  - planned: { id: "ru-housing", theme: "housing", words: 46 }
+  - decks: ["ru-housing", "*"]
+    words: 35
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Russian on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Russian on the theme housing" } }
-  - planned: { id: "ru-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["ru-emergencies", "*"]
+    words: 17
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Russian on the theme emergencies" } }
     reading_passages:
@@ -490,17 +528,20 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Russian showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Russian showing reported speech" } }
-  - planned: { id: "ru-law", theme: "law", words: 41 }
+  - decks: ["ru-law", "*"]
+    words: 40
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Russian on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Russian on the theme law" } }
-  - planned: { id: "ru-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["ru-verbs-4", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Russian on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Russian on the theme story actions" } }
-  - planned: { id: "ru-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["ru-abstract-words", "*"]
+    words: 57
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Russian on the theme ideas and values" } }
     reading_passages:
