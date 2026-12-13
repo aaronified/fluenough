@@ -1,0 +1,23 @@
+schema: 1
+id: "de-en-grammar-relative-clauses"
+kind: "layer"
+core: "de-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Relative pronouns"
+license: "CC-BY-SA-4.0"
+description: "The relative pronouns der, die, das in the four cases (masculine, feminine, neuter, plural), from the table of relative pronouns on Wikipedia's page on pronouns in German and the declension table of der as a relative pronoun in English Wiktionary (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The relative pronoun"
+  slot_name: "gender and number"
+  slots:
+    "m": "masculine singular antecedent"
+    "f": "feminine singular antecedent"
+    "n": "neuter singular antecedent"
+    "pl": "plural antecedent"
+  entries:
+    "nominativ": "the subject of the relative clause (nominative)"
+    "akkusativ": "the direct object (accusative)"
+    "dativ": "the indirect object (dative)"
+    "genitiv": "whose (genitive)"
+  notes: "Wikipedia's page on pronouns in German says a relative clause contains a relative pronoun and is used when there is further information to express. The common relative pronouns are those of the definite article der, die, das, with distinctive forms in the genitive (dessen, deren) and in the dative plural (denen): nominative der, die, das, die; accusative den, die, das, die; dative dem, der, dem, denen; genitive dessen, deren, dessen, deren (the table above lists them as masculine, feminine, neuter, plural). The gender and number of the pronoun are those of the noun it refers to; its case is the one the pronoun has inside its own clause. Wikipedia's page on German sentence structure says the relative pronoun stands after a preposition in its own clause in the case the preposition requires: Das Landhaus, in dem ich auf der Alm wohne, ist alt (dem is neuter singular for Landhaus and dative after in). The more formal and literary welcher, welche, welches may be used in place of the pronoun, and German uses was after alles, etwas or nichts. The relative pronoun is never omitted in German, and the conjugated verb is placed at the end of the relative clause; all relative clauses are separated with commas. Wiktionary's table also gives derer as an alternative genitive form, which is not shown. The table gives only the pronouns, not sentences. Sources: Wikipedia's page on pronouns in German, section Relative pronouns; Wikipedia's page on German sentence structure, section Relative clauses; the English Wiktionary entry for der (relative pronoun table)."

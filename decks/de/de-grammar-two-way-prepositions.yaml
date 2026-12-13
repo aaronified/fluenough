@@ -1,0 +1,92 @@
+schema: 1
+id: "de-grammar-two-way-prepositions"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wiktionary.org/wiki/in"
+pattern:
+  slots: ["wohin", "wo"]
+  entries:
+    - lemma: "an"
+      key: "an"
+      ipa: "an"
+      forms:
+        "wohin": "an die Wand"
+        "wo": "an der Wand"
+      ipas:
+        "wohin": "an diː vant"
+        "wo": "an deːɐ̯ vant"
+    - lemma: "auf"
+      key: "auf"
+      ipa: "aʊf"
+      forms:
+        "wohin": "auf den Tisch"
+        "wo": "auf dem Tisch"
+      ipas:
+        "wohin": "aʊf deːn tɪʃ"
+        "wo": "aʊf deːm tɪʃ"
+    - lemma: "hinter"
+      key: "hinter"
+      ipa: "ˈhɪntɐ"
+      forms:
+        "wohin": "hinter das Haus"
+        "wo": "hinter dem Haus"
+      ipas:
+        "wohin": "ˈhɪntɐ das haʊs"
+        "wo": "ˈhɪntɐ deːm haʊs"
+    - lemma: "in"
+      key: "in"
+      ipa: "ɪn"
+      forms:
+        "wohin": "in die Schule"
+        "wo": "in der Schule"
+      ipas:
+        "wohin": "ɪn diː ˈʃuːlə"
+        "wo": "ɪn deːɐ̯ ˈʃuːlə"
+    - lemma: "neben"
+      key: "neben"
+      ipa: "ˈneːbən"
+      forms:
+        "wohin": "neben den Tisch"
+        "wo": "neben dem Tisch"
+      ipas:
+        "wohin": "ˈneːbən deːn tɪʃ"
+        "wo": "ˈneːbən deːm tɪʃ"
+    - lemma: "über"
+      key: "ueber"
+      ipa: "ˈyːbɐ"
+      forms:
+        "wohin": "über das Haus"
+        "wo": "über dem Haus"
+      ipas:
+        "wohin": "ˈyːbɐ das haʊs"
+        "wo": "ˈyːbɐ deːm haʊs"
+    - lemma: "unter"
+      key: "unter"
+      ipa: "ˈʊntɐ"
+      forms:
+        "wohin": "unter den Tisch"
+        "wo": "unter dem Tisch"
+      ipas:
+        "wohin": "ˈʊntɐ deːn tɪʃ"
+        "wo": "ˈʊntɐ deːm tɪʃ"
+    - lemma: "vor"
+      key: "vor"
+      ipa: "foːɐ̯"
+      forms:
+        "wohin": "vor die Tür"
+        "wo": "vor der Tür"
+      ipas:
+        "wohin": "foːɐ̯ diː tyːɐ̯"
+        "wo": "foːɐ̯ deːɐ̯ tyːɐ̯"
+    - lemma: "zwischen"
+      key: "zwischen"
+      ipa: "ˈtsvɪʃən"
+      forms:
+        "wohin": "zwischen die Stühle"
+        "wo": "zwischen den Stühlen"
+      ipas:
+        "wohin": "ˈtsvɪʃən diː ˈʃtyːlə"
+        "wo": "ˈtsvɪʃən deːn ˈʃtyːlən"

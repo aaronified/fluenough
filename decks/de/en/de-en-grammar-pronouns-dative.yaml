@@ -1,0 +1,25 @@
+schema: 1
+id: "de-en-grammar-pronouns-dative"
+kind: "layer"
+core: "de-grammar-pronouns-dative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Personal pronouns in the dative"
+license: "CC-BY-SA-4.0"
+description: "The nine personal pronouns and their dative forms (mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen), from the declension table of ich in English Wiktionary (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Personal pronouns in the dative"
+  slot_name: "case"
+  slots:
+    "form": "dative (the indirect object)"
+  entries:
+    "ich": "I"
+    "du": "you (one person you know)"
+    "er": "he"
+    "sie-sg": "she"
+    "es": "it"
+    "wir": "we"
+    "ihr": "you (more than one person you know)"
+    "sie-pl": "they"
+    "sie-formal": "you (formal)"
+  notes: "In the dative, the case of the person who receives or is helped, every pronoun has its own form: ich becomes mir, du dir, er and es ihm, sie (she) ihr, wir uns, ihr euch, sie (they) ihnen, and the formal Sie Ihnen. Note that the dative ihr (to her) is spelt like the nominative ihr (you, plural), and that uns and euch are the same in the accusative and the dative. Wikipedia's page on German verbs lists the verbs that take only a dative object (antworten, danken, folgen, gefallen, gehören, glauben, gratulieren, helfen, passen, passieren in the sense of 'to happen', vertrauen, verzeihen, zuhören), and geben takes a dative of the person and an accusative of the thing. The forms are those of Wiktionary's declension table of ich; Wiktionary also lists a capitalised Euch, used in letters. Sources: the English Wiktionary entry for ich (declension table); Wikipedia's page on pronouns in German; Wikipedia's page on German verbs (section Dative verbs)."

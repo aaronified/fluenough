@@ -1,0 +1,35 @@
+schema: 1
+id: "de-en-grammar-simple-past-common"
+kind: "layer"
+core: "de-grammar-simple-past-common"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The simple past of the most common verbs"
+license: "CC-BY-SA-4.0"
+description: "The simple past (Präteritum) of 14 verbs taught so far that are common in speech, copied from en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The simple past of common verbs"
+  slot_name: "person"
+  slots:
+    "ich": "I (ich)"
+    "du": "you, one person you know (du)"
+    "er-sie-es": "he, she, it (er, sie, es)"
+    "wir": "we (wir)"
+    "ihr": "you, more than one person (ihr)"
+    "sie": "they (sie); you, formal (Sie)"
+  entries:
+    "sein": "his; its"
+    "haben": "to have"
+    "kommen": "to come; to arrive"
+    "gehen": "to go; to walk"
+    "geben": "to give"
+    "wissen": "to know; to be aware of"
+    "koennen": "can; to be able to"
+    "muessen": "must; to have to"
+    "wollen": "to want to"
+    "duerfen": "may; to be allowed to"
+    "sollen": "should; to be supposed to"
+    "werden": "will, to be going to, forms the future tense"
+    "sehen": "to see"
+    "bleiben": "to remain; to stay"
+  notes: "Wikipedia's page on German verbs says the preterite (Präteritum) is mainly used in written German and formal speech, except for some frequent verbs whose preterite forms are common colloquially, such as ich war, ich hatte, ich kam; otherwise the perfect is much preferred in colloquial language, although in northern regions of Germany the preterite is more frequent. The table gives those three verbs and, as further frequent verbs of the course, the modal verbs (konnte, musste, wollte, durfte, sollte), werden (wurde), and a few strong verbs; the source names only war, hatte and kam as spoken examples, so the others are listed because they are common, not because the source says they are used in speech. The forms are those of Wiktionary's conjugation tables. Note that the first and third person singular are the same in the preterite (ich war, er war), and that the modal verbs lose their umlaut in the preterite (können, konnte; müssen, musste; dürfen, durfte). Sources: Wikipedia's page on German verbs, section Tenses; en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13)."

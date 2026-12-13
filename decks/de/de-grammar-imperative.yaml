@@ -1,0 +1,374 @@
+schema: 1
+id: "de-grammar-imperative"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/German_verbs"
+pattern:
+  slots: ["du", "ihr", "wir", "sie-formal"]
+  entries:
+    - lemma: "gehen"
+      key: "gehen"
+      ipa: "ˈɡeːən"
+      forms:
+        "du": ["geh", "gehe"]
+        "ihr": "geht"
+        "wir": "gehen wir"
+        "sie-formal": "gehen Sie"
+      ipas:
+        "du": "ɡeː"
+        "ihr": "ɡeːt"
+        "wir": "ˈɡeːən viːɐ̯"
+        "sie-formal": "ˈɡeːən ziː"
+    - lemma: "kommen"
+      key: "kommen"
+      ipa: "ˈkɔmən"
+      forms:
+        "du": ["komm", "komme"]
+        "ihr": "kommt"
+        "wir": "kommen wir"
+        "sie-formal": "kommen Sie"
+      ipas:
+        "du": "kɔm"
+        "ihr": "kɔmt"
+        "wir": "ˈkɔmən viːɐ̯"
+        "sie-formal": "ˈkɔmən ziː"
+    - lemma: "warten"
+      key: "warten"
+      ipa: "ˈvaʁtən"
+      forms:
+        "du": ["wart", "warte"]
+        "ihr": "wartet"
+        "wir": "warten wir"
+        "sie-formal": "warten Sie"
+      ipas:
+        "du": "vaʁt"
+        "ihr": "ˈvaʁtət"
+        "wir": "ˈvaʁtən viːɐ̯"
+        "sie-formal": "ˈvaʁtən ziː"
+    - lemma: "sprechen"
+      key: "sprechen"
+      ipa: "ˈʃpʁɛçən"
+      forms:
+        "du": "sprich"
+        "ihr": "sprecht"
+        "wir": "sprechen wir"
+        "sie-formal": "sprechen Sie"
+      ipas:
+        "du": "ʃpʁɪç"
+        "ihr": "ʃpʁɛçt"
+        "wir": "ˈʃpʁɛçən viːɐ̯"
+        "sie-formal": "ˈʃpʁɛçən ziː"
+    - lemma: "sehen"
+      key: "sehen"
+      ipa: "ˈzeːən"
+      forms:
+        "du": ["sieh", "siehe"]
+        "ihr": "seht"
+        "wir": "sehen wir"
+        "sie-formal": "sehen Sie"
+      ipas:
+        "du": "ziː"
+        "ihr": "zeːt"
+        "wir": "ˈzeːən viːɐ̯"
+        "sie-formal": "ˈzeːən ziː"
+    - lemma: "lesen"
+      key: "lesen"
+      ipa: "ˈleːzən"
+      forms:
+        "du": "lies"
+        "ihr": "lest"
+        "wir": "lesen wir"
+        "sie-formal": "lesen Sie"
+      ipas:
+        "du": "liːs"
+        "ihr": "lɛst"
+        "wir": "ˈleːzən viːɐ̯"
+        "sie-formal": "ˈleːzən ziː"
+    - lemma: "nehmen"
+      key: "nehmen"
+      ipa: "ˈneːmən"
+      forms:
+        "du": "nimm"
+        "ihr": "nehmt"
+        "wir": "nehmen wir"
+        "sie-formal": "nehmen Sie"
+      ipas:
+        "du": "nɪm"
+        "ihr": "neːmt"
+        "wir": "ˈneːmən viːɐ̯"
+        "sie-formal": "ˈneːmən ziː"
+    - lemma: "geben"
+      key: "geben"
+      ipa: "ˈɡeːbən"
+      forms:
+        "du": "gib"
+        "ihr": "gebt"
+        "wir": "geben wir"
+        "sie-formal": "geben Sie"
+      ipas:
+        "du": "ɡiːp"
+        "ihr": "ɡɛpt"
+        "wir": "ˈɡeːbən viːɐ̯"
+        "sie-formal": "ˈɡeːbən ziː"
+    - lemma: "helfen"
+      key: "helfen"
+      ipa: "ˈhɛlfən"
+      forms:
+        "du": "hilf"
+        "ihr": "helft"
+        "wir": "helfen wir"
+        "sie-formal": "helfen Sie"
+      ipas:
+        "du": "hɪlf"
+        "ihr": "hɛlft"
+        "wir": "ˈhɛlfən viːɐ̯"
+        "sie-formal": "ˈhɛlfən ziː"
+    - lemma: "essen"
+      key: "essen"
+      ipa: "ˈɛsən"
+      forms:
+        "du": "iss"
+        "ihr": "esst"
+        "wir": "essen wir"
+        "sie-formal": "essen Sie"
+      ipas:
+        "du": "ɪs"
+        "ihr": "ɛst"
+        "wir": "ˈɛsən viːɐ̯"
+        "sie-formal": "ˈɛsən ziː"
+    - lemma: "fahren"
+      key: "fahren"
+      ipa: "ˈfaːʁən"
+      forms:
+        "du": ["fahr", "fahre"]
+        "ihr": "fahrt"
+        "wir": "fahren wir"
+        "sie-formal": "fahren Sie"
+      ipas:
+        "du": "faːɐ̯"
+        "ihr": "faːɐ̯t"
+        "wir": "ˈfaːʁən viːɐ̯"
+        "sie-formal": "ˈfaːʁən ziː"
+    - lemma: "schlafen"
+      key: "schlafen"
+      ipa: "ˈʃlaːfən"
+      forms:
+        "du": ["schlaf", "schlafe"]
+        "ihr": "schlaft"
+        "wir": "schlafen wir"
+        "sie-formal": "schlafen Sie"
+      ipas:
+        "du": "ʃlaːf"
+        "ihr": "ʃlaft"
+        "wir": "ˈʃlaːfən viːɐ̯"
+        "sie-formal": "ˈʃlaːfən ziː"
+    - lemma: "laufen"
+      key: "laufen"
+      ipa: "ˈlaʊfən"
+      forms:
+        "du": ["lauf", "laufe"]
+        "ihr": "lauft"
+        "wir": "laufen wir"
+        "sie-formal": "laufen Sie"
+      ipas:
+        "du": "laʊf"
+        "ihr": "laʊft"
+        "wir": "ˈlaʊfən viːɐ̯"
+        "sie-formal": "ˈlaʊfən ziː"
+    - lemma: "bringen"
+      key: "bringen"
+      ipa: "ˈbʁɪŋən"
+      forms:
+        "du": ["bring", "bringe"]
+        "ihr": "bringt"
+        "wir": "bringen wir"
+        "sie-formal": "bringen Sie"
+      ipas:
+        "du": "bʁɪŋ"
+        "ihr": "bʁɪŋt"
+        "wir": "ˈbʁɪŋən viːɐ̯"
+        "sie-formal": "ˈbʁɪŋən ziː"
+    - lemma: "öffnen"
+      key: "oeffnen"
+      ipa: "ˈœfnən"
+      forms:
+        "du": "öffne"
+        "ihr": "öffnet"
+        "wir": "öffnen wir"
+        "sie-formal": "öffnen Sie"
+      ipas:
+        "du": "ˈœfnə"
+        "ihr": "ˈœfnət"
+        "wir": "ˈœfnən viːɐ̯"
+        "sie-formal": "ˈœfnən ziː"
+    - lemma: "schließen"
+      key: "schliessen"
+      ipa: "ˈʃliːsən"
+      forms:
+        "du": ["schließ", "schließe"]
+        "ihr": "schließt"
+        "wir": "schließen wir"
+        "sie-formal": "schließen Sie"
+      ipas:
+        "du": "ʃliːs"
+        "ihr": "ʃliːst"
+        "wir": "ˈʃliːsən viːɐ̯"
+        "sie-formal": "ˈʃliːsən ziː"
+    - lemma: "aufstehen"
+      key: "aufstehen"
+      ipa: "ˈaʊfʃteːən"
+      forms:
+        "du": ["steh auf", "stehe auf"]
+        "ihr": "steht auf"
+        "wir": "stehen wir auf"
+        "sie-formal": "stehen Sie auf"
+      ipas:
+        "du": "ʃteː aʊf"
+        "ihr": "ʃteːt aʊf"
+        "wir": "ˈʃteːən viːɐ̯ aʊf"
+        "sie-formal": "ˈʃteːən ziː aʊf"
+    - lemma: "einsteigen"
+      key: "einsteigen"
+      ipa: "ˈaɪnʃtaɪɡən"
+      forms:
+        "du": ["steig ein", "steige ein"]
+        "ihr": "steigt ein"
+        "wir": "steigen wir ein"
+        "sie-formal": "steigen Sie ein"
+      ipas:
+        "du": "ʃtaɪk aɪn"
+        "ihr": "ʃtaɪkt aɪn"
+        "wir": "ˈʃtaɪɡən viːɐ̯ aɪn"
+        "sie-formal": "ˈʃtaɪɡən ziː aɪn"
+    - lemma: "anrufen"
+      key: "anrufen"
+      ipa: "ˈanʁʊfən"
+      forms:
+        "du": ["ruf an", "rufe an"]
+        "ihr": "ruft an"
+        "wir": "rufen wir an"
+        "sie-formal": "rufen Sie an"
+      ipas:
+        "du": "ʁuːf an"
+        "ihr": "ʁʊft an"
+        "wir": "ˈʁuːfən viːɐ̯ an"
+        "sie-formal": "ˈʁuːfən ziː an"
+    - lemma: "mitkommen"
+      key: "mitkommen"
+      ipa: "ˈmɪtkɔmən"
+      forms:
+        "du": ["komm mit", "komme mit"]
+        "ihr": "kommt mit"
+        "wir": "kommen wir mit"
+        "sie-formal": "kommen Sie mit"
+      ipas:
+        "du": "kɔm mɪt"
+        "ihr": "kɔmt mɪt"
+        "wir": "ˈkɔmən viːɐ̯ mɪt"
+        "sie-formal": "ˈkɔmən ziː mɪt"
+    - lemma: "kaufen"
+      key: "kaufen"
+      ipa: "ˈkaʊfən"
+      forms:
+        "du": ["kauf", "kaufe"]
+        "ihr": "kauft"
+        "wir": "kaufen wir"
+        "sie-formal": "kaufen Sie"
+      ipas:
+        "du": "kaʊf"
+        "ihr": "kaʊft"
+        "wir": "ˈkaʊfən viːɐ̯"
+        "sie-formal": "ˈkaʊfən ziː"
+    - lemma: "machen"
+      key: "machen"
+      ipa: "ˈmaxən"
+      forms:
+        "du": ["mach", "mache"]
+        "ihr": "macht"
+        "wir": "machen wir"
+        "sie-formal": "machen Sie"
+      ipas:
+        "du": "max"
+        "ihr": "maxt"
+        "wir": "ˈmaxən viːɐ̯"
+        "sie-formal": "ˈmaxən ziː"
+    - lemma: "sagen"
+      key: "sagen"
+      ipa: "ˈzaːɡən"
+      forms:
+        "du": ["sag", "sage"]
+        "ihr": "sagt"
+        "wir": "sagen wir"
+        "sie-formal": "sagen Sie"
+      ipas:
+        "du": "zaːk"
+        "ihr": "zakt"
+        "wir": "ˈzaːɡən viːɐ̯"
+        "sie-formal": "ˈzaːɡən ziː"
+    - lemma: "fragen"
+      key: "fragen"
+      ipa: "ˈfʁaːɡən"
+      forms:
+        "du": ["frag", "frage"]
+        "ihr": "fragt"
+        "wir": "fragen wir"
+        "sie-formal": "fragen Sie"
+      ipas:
+        "du": "fʁaːk"
+        "ihr": "fʁakt"
+        "wir": "ˈfʁaːɡən viːɐ̯"
+        "sie-formal": "ˈfʁaːɡən ziː"
+    - lemma: "bleiben"
+      key: "bleiben"
+      ipa: "ˈblaɪbən"
+      forms:
+        "du": ["bleib", "bleibe"]
+        "ihr": "bleibt"
+        "wir": "bleiben wir"
+        "sie-formal": "bleiben Sie"
+      ipas:
+        "du": "blaɪp"
+        "ihr": "blaɪpt"
+        "wir": "ˈblaɪbən viːɐ̯"
+        "sie-formal": "ˈblaɪbən ziː"
+    - lemma: "vergessen"
+      key: "vergessen"
+      ipa: "fɛɐ̯ˈɡɛsən"
+      forms:
+        "du": "vergiss"
+        "ihr": "vergesst"
+        "wir": "vergessen wir"
+        "sie-formal": "vergessen Sie"
+      ipas:
+        "du": "fɛɐ̯ˈɡɪs"
+        "ihr": "fɛɐ̯ˈɡɛst"
+        "wir": "fɛɐ̯ˈɡɛsən viːɐ̯"
+        "sie-formal": "fɛɐ̯ˈɡɛsən ziː"
+    - lemma: "zeigen"
+      key: "zeigen"
+      ipa: "ˈtsaɪɡən"
+      forms:
+        "du": ["zeig", "zeige"]
+        "ihr": "zeigt"
+        "wir": "zeigen wir"
+        "sie-formal": "zeigen Sie"
+      ipas:
+        "du": "tsaɪk"
+        "ihr": "tsaɪkt"
+        "wir": "ˈtsaɪɡən viːɐ̯"
+        "sie-formal": "ˈtsaɪɡən ziː"
+    - lemma: "sein"
+      key: "sein"
+      ipa: "zaɪn"
+      forms:
+        "du": "sei"
+        "ihr": "seid"
+        "wir": null
+        "sie-formal": "seien Sie"
+      ipas:
+        "du": "zaɪ"
+        "ihr": "zaɪt"
+        "sie-formal": "ˈzaɪən ziː"
