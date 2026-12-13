@@ -1,0 +1,86 @@
+schema: 1
+id: "sat-grammar-animacy"
+part: "core"
+kind: "vocab"
+language: { code: "sat", iso639_3: "sat", name: "Santali", script: "ol_chiki", icon: "ᱥ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "sat-0640"
+    target: "ᱨᱮᱱ"
+    reading: "ren"
+    ipa: "ren"
+    phonetic: "[ren]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A8%E1%B1%AE%E1%B1%B1" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: "self"
+  - id: "sat-0641"
+    target: "ᱨᱮᱭᱟᱜ"
+    reading: "reyak'"
+    ipa: "rejak"
+    phonetic: "[rejak]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A8%E1%B1%AE%E1%B1%AD%E1%B1%9F%E1%B1%9C" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: "self"
+  - id: "sat-0642"
+    target: "ᱤᱯᱤᱞ"
+    reading: "ipil"
+    ipa: "ipil"
+    phonetic: "[ipil]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A4%E1%B1%AF%E1%B1%A4%E1%B1%9E" }
+    bases: "self"
+  - id: "sat-0643"
+    target: "ᱥᱚᱨᱠᱟᱨ"
+    reading: "so̠rkar"
+    ipa: "sɔrkar"
+    phonetic: "[sɔrkar]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A5%E1%B1%9A%E1%B1%A8%E1%B1%A0%E1%B1%9F%E1%B1%A8" }
+    bases: "self"
+  - id: "sat-0644"
+    target: "ᱫᱟᱨᱮ"
+    reading: "dare"
+    ipa: "dare"
+    phonetic: "[dare]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%AB%E1%B1%9F%E1%B1%A8%E1%B1%AE" }
+    bases: "self"
+  - id: "sat-0645"
+    target: "ᱵᱟᱦᱟ"
+    reading: "baha"
+    ipa: "baha"
+    phonetic: "[baha]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%B5%E1%B1%9F%E1%B1%A6%E1%B1%9F" }
+    bases: "self"
+  - id: "sat-0646"
+    target: "ᱤᱧ ᱨᱮᱱ ᱵᱟᱨᱭᱟ ᱵᱚᱭᱦᱟ ᱢᱮᱱᱟᱜ ᱠᱚᱣᱟ"
+    reading: "iñ ren barya bo̠yha menak' ko̠wa"
+    ipa: "iɲ ren barja bɔjha menak kɔwa"
+    phonetic: "[iɲ ren barja bɔjha menak kɔwa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A2%E1%B1%AE%E1%B1%B1%E1%B1%9F%E1%B1%9C" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: [{ word: "ᱤᱧ", base: "ᱤᱧ", reading: "iñ" }, { word: "ᱨᱮᱱ", base: "ᱨᱮᱱ", reading: "ren" }, { word: "ᱵᱟᱨᱭᱟ", base: "ᱵᱟᱨᱭᱟ", reading: "barya" }, { word: "ᱵᱚᱭᱦᱟ", base: "ᱵᱚᱭᱦᱟ", reading: "bo̠yha" }, { word: "ᱢᱮᱱᱟᱜ", base: "ᱢᱮᱱᱟᱜ", reading: "menak'" }, { word: "ᱠᱚᱣᱟ", base: "ᱠᱚ", reading: "ko̠" }]

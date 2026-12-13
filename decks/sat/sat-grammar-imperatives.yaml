@@ -1,0 +1,100 @@
+schema: 1
+id: "sat-grammar-imperatives"
+part: "core"
+kind: "vocab"
+language: { code: "sat", iso639_3: "sat", name: "Santali", script: "ol_chiki", icon: "ᱥ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "sat-0680"
+    target: "ᱢᱮ"
+    reading: "me"
+    ipa: "me"
+    phonetic: "[me]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A2%E1%B1%AE" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: "self"
+  - id: "sat-0681"
+    target: "ᱦᱟᱹᱡᱩᱜ ᱢᱮ ᱟᱨ ᱧᱮᱞ ᱢᱮ"
+    reading: "hājuk' me ar ñel me"
+    ipa: "haːdʒuk me ar ɲel me"
+    phonetic: "[həɟuk me ar ɲel me]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A2%E1%B1%AE" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A6%E1%B1%9F%E1%B1%B9%E1%B1%A1%E1%B1%A9%E1%B1%9C%E1%B1%BC%E1%B1%9F" }
+    bases: [{ word: "ᱦᱟᱹᱡᱩᱜ", base: "ᱦᱟᱹᱡᱩᱜᱼᱟ", reading: "hājuk'a" }, { word: "ᱢᱮ", base: "ᱢᱮ", reading: "me" }, { word: "ᱟᱨ", base: "ᱟᱨ", reading: "ar" }, { word: "ᱧᱮᱞ", base: "ᱧᱮᱞ", reading: "ñel" }]
+  - id: "sat-0682"
+    target: "ᱯᱩᱨᱟᱹᱣ ᱢᱮ"
+    reading: "purāw me"
+    ipa: "puraːw me"
+    phonetic: "[purəw me]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%AF%E1%B1%A9%E1%B1%A8%E1%B1%9F%E1%B1%B9" }
+    bases: [{ word: "ᱯᱩᱨᱟᱹᱣ", base: "ᱯᱩᱨᱟᱹ", reading: "purā" }, { word: "ᱢᱮ", base: "ᱢᱮ", reading: "me" }]
+  - id: "sat-0683"
+    target: "ᱦᱤᱥᱟᱹᱵ ᱮᱛᱦᱚᱵ ᱢᱮ"
+    reading: "hisāp' etho̠p' me"
+    ipa: "hisaːp ethɔp me"
+    phonetic: "[hisəp ethɔp me]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A6%E1%B1%A4%E1%B1%A5%E1%B1%9F%E1%B1%B9%E1%B1%B5" }
+    bases: [{ word: "ᱦᱤᱥᱟᱹᱵ", base: "ᱦᱤᱥᱟᱹᱵ", reading: "hisāp'" }, { word: "ᱮᱛᱦᱚᱵ", base: "ᱮᱛᱦᱚᱵ", reading: "etho̠p'" }, { word: "ᱢᱮ", base: "ᱢᱮ", reading: "me" }]
+  - id: "sat-0684"
+    target: "ᱱᱚᱰᱮ ᱛᱟᱹᱝᱜᱤ ᱢᱮ"
+    reading: "no̠ḍe tāṅgi me"
+    ipa: "nɔɖe taːŋɡi me"
+    phonetic: "[nɔɖe təŋɡi me]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%9B%E1%B1%9F%E1%B1%B9%E1%B1%9D%E1%B1%9C%E1%B1%A4" }
+    bases: [{ word: "ᱱᱚᱰᱮ", base: "ᱱᱚᱰᱮ", reading: "no̠ḍe" }, { word: "ᱛᱟᱹᱝᱜᱤ", base: "ᱛᱟᱹᱝᱜᱤ", reading: "tāṅgi" }, { word: "ᱢᱮ", base: "ᱢᱮ", reading: "me" }]
+  - id: "sat-0685"
+    target: "ᱯᱚᱞᱟ ᱮᱯ ᱧᱟᱢ ᱢᱮ"
+    reading: "po̠la ep ñam me"
+    ipa: "pɔla ep ɲam me"
+    phonetic: "[pɔla ep ɲam me]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%AF%E1%B1%9A%E1%B1%9E%E1%B1%9F" }
+    bases: [{ word: "ᱯᱚᱞᱟ", base: "ᱯᱚᱞᱟ", reading: "po̠la" }, { word: "ᱮᱯ", base: "ᱮᱯ", reading: "ep" }, { word: "ᱧᱟᱢ", base: "ᱧᱟᱢ", reading: "ñam" }, { word: "ᱢᱮ", base: "ᱢᱮ", reading: "me" }]
+  - id: "sat-0686"
+    target: "ᱜᱤᱫᱽᱨᱟᱹ ᱟᱧᱡᱚᱢ ᱯᱮ"
+    reading: "gidrā añjo̠m pe"
+    ipa: "ɡidraː aɲdʒɔm pe"
+    phonetic: "[ɡidrə aɲɟɔm pe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%9C%E1%B1%A4%E1%B1%AB%E1%B1%BD%E1%B1%A8%E1%B1%9F%E1%B1%B9" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%AF%E1%B1%AE" }
+    bases: [{ word: "ᱜᱤᱫᱽᱨᱟᱹ", base: "ᱜᱤᱫᱽᱨᱟᱹ", reading: "gidrā" }, { word: "ᱟᱧᱡᱚᱢ", base: "ᱟᱧᱡᱚᱢ", reading: "añjo̠m" }, { word: "ᱯᱮ", base: "ᱯᱮ", reading: "pe" }]
+  - id: "sat-0687"
+    target: "ᱛᱮᱦᱮᱧᱟᱜ ᱠᱟᱹᱢᱤ ᱜᱟᱯᱟ ᱟᱞᱚᱢ ᱫᱚᱦᱚᱭᱟ"
+    reading: "teheñak' kāmi gapa alo̠m do̠ho̠ya"
+    ipa: "teheɲak kaːmi ɡapa alɔm dɔhɔja"
+    phonetic: "[teheɲak kəmi ɡapa alɔm dɔhɔja]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%9C%E1%B1%9F%E1%B1%AF%E1%B1%9F" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+      - { id: "n3", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A0%E1%B1%9F%E1%B1%B9%E1%B1%A2%E1%B1%A4" }
+    bases: [{ word: "ᱛᱮᱦᱮᱧᱟᱜ", base: "ᱛᱮᱦᱮᱧᱟᱜ", reading: "teheñak'" }, { word: "ᱠᱟᱹᱢᱤ", base: "ᱠᱟᱹᱢᱤ", reading: "kāmi" }, { word: "ᱜᱟᱯᱟ", base: "ᱜᱟᱯᱟ", reading: "gapa" }, { word: "ᱟᱞᱚᱢ", base: "ᱟᱞᱚᱢ", reading: "alo̠m" }, { word: "ᱫᱚᱦᱚᱭᱟ", base: "ᱫᱚᱦᱚᱭᱟ", reading: "do̠ho̠ya" }]
