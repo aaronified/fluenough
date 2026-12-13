@@ -1,0 +1,31 @@
+schema: 1
+id: "ml-grammar-passive"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["passive"]
+  entries:
+    - lemma: "ആ അപകടത്തിൻ നിരവധി പേർ കൊല്ലപ്പെട്ടു"
+      key: "killed"
+      reading: "ā apakaṭattiṉ niravadhi pēr kollappeṭṭu"
+      forms:
+        "passive": "കൊല്ലപ്പെട്ടു"
+      readings:
+        "passive": "kollappeṭṭu"
+    - lemma: "അവന്റെ കൈയ്യിൽ വളരെയധികം പഴയ നാണയങ്ങൾ ഉള്ളതായി പറയപ്പെടുന്നു"
+      key: "said"
+      reading: "avanṟe kaiyyil vaḷareyadhikaṁ paḻaya nāṇayaṅṅaḷ uḷḷatāyi paṟayappeṭunnu"
+      forms:
+        "passive": "പറയപ്പെടുന്നു"
+      readings:
+        "passive": "paṟayappeṭunnu"
+    - lemma: "അവൾ ആ കാഴ്ച കണ്ട് വളരെയധികം അത്ഭുതപ്പെട്ടു"
+      key: "surprised"
+      reading: "avaḷ ā kāḻca kaṇṭ vaḷareyadhikaṁ atbhutappeṭṭu"
+      forms:
+        "passive": "അത്ഭുതപ്പെട്ടു"
+      readings:
+        "passive": "atbhutappeṭṭu"
