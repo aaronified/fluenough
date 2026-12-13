@@ -1,0 +1,19 @@
+schema: 1
+id: "ml-en-grammar-causative"
+kind: "layer"
+core: "ml-grammar-causative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam causatives"
+description: "Verbs and the form that means making someone do it, from the English Wikipedia article's examples and English Wiktionary's entries. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "From a verb to its causative"
+  slot_name: "form"
+  slots:
+    "causing": "the causative, making someone do it"
+  entries:
+    "oduka": "to run"
+    "kanuka": "to see"
+    "akaluka": "to create distance"
+  notes: "The second level of the causative, one person making another do it, doubles the last consonant or adds -ക്ക് (-kku) or -ത്ത് (-ttu), so ഓടുക (ōṭuka) gives ഓടിക്കുക (ōṭikkuka) or ഓട്ടുക (ōṭṭuka) and കാണുക (kāṇuka) gives കാട്ടുക (kāṭṭuka); source: English Wikipedia, Malayalam grammar, Causatives, with the forms spelled as in English Wiktionary."

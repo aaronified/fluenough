@@ -1,0 +1,27 @@
+schema: 1
+id: "ml-en-grammar-irregular"
+kind: "layer"
+core: "ml-grammar-irregular"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam irregular past tenses"
+description: "Verbs whose past tense does not follow the rule for their class, from the English Wikipedia article. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Irregular pasts"
+  slot_name: "form"
+  slots:
+    "past": "the past tense"
+  entries:
+    "irikkuka": "to sit"
+    "paniyuka": "to build"
+    "nilkkuka": "to stand"
+    "tinnuka": "to eat"
+    "peruka": "to give birth"
+    "aruka": "to be severed"
+    "vevuka": "to cook"
+    "novuka": "to pain"
+    "cakuka": "to die"
+    "akuka": "to become"
+    "kanuka": "to see"
+  notes: "These verbs break the rule for their class, so ഇരിക്കുക (irikkuka) gives ഇരുന്നു (irunnu) and കാണുക (kāṇuka) gives കണ്ടു (kaṇṭu); source: English Wikipedia, Malayalam grammar, Past tense (Exceptions and Irregulars)."

@@ -1,0 +1,25 @@
+schema: 1
+id: "ml-grammar-past-more"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["simple", "continuous", "perfect", "perfect-continuous", "habitual"]
+  entries:
+    - lemma: "പോകുക"
+      key: "poka"
+      reading: "pōkuka"
+      forms:
+        "simple": "പോയി"
+        "continuous": "പോകുകയായിരുന്നു"
+        "perfect": ["പോയിട്ടുണ്ടായിരുന്നു", "പോയിരുന്നു"]
+        "perfect-continuous": "പോയിക്കൊണ്ടിരിക്കുകയായിരുന്നു"
+        "habitual": "പോകാറുണ്ടായിരുന്നു"
+      readings:
+        "simple": "pōyi"
+        "continuous": "pōkukayāyirunnu"
+        "perfect": ["pōyiṭṭuṇṭāyirunnu", "pōyirunnu"]
+        "perfect-continuous": "pōyikkoṇṭirikkukayāyirunnu"
+        "habitual": "pōkāṟuṇṭāyirunnu"

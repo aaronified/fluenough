@@ -1,0 +1,22 @@
+schema: 1
+id: "ml-en-grammar-ordinals"
+kind: "layer"
+core: "ml-grammar-ordinals"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam ordinals"
+description: "First, second, third, fourth and fifth, as English Wiktionary lists them. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "From a number to its ordinal"
+  slot_name: "form"
+  slots:
+    "ordinal": "the ordinal, in -ാം (-ām)"
+    "ordinal-amatte": "the ordinal, in -ാമത്തെ (-āmatte)"
+  entries:
+    "onnu": "one"
+    "randu": "two"
+    "munnu": "three"
+    "nalu": "four"
+    "anju": "five"
+  notes: "The ordinal ends in -ാം (-ām), as ഒന്ന് (onn) gives ഒന്നാം (onnāṁ), first, and the entries for first and second also list a form in -ാമത്തെ (-āmatte), ഒന്നാമത്തെ (onnāmatte) and രണ്ടാമത്തെ (raṇṭāmatte); source: English Wiktionary, the entries for the ordinals ഒന്നാം (onnāṁ), രണ്ടാം (raṇṭāṁ), മൂന്നാം (mūnnāṁ), നാലാം (nālāṁ), അഞ്ചാം (añcāṁ), ഒന്നാമത്തെ (onnāmatte) and രണ്ടാമത്തെ (raṇṭāmatte)."

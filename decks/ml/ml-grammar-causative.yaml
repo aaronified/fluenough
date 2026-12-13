@@ -1,0 +1,31 @@
+schema: 1
+id: "ml-grammar-causative"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["causing"]
+  entries:
+    - lemma: "ഓടുക"
+      key: "oduka"
+      reading: "ōṭuka"
+      forms:
+        "causing": ["ഓടിക്കുക", "ഓട്ടുക"]
+      readings:
+        "causing": ["ōṭikkuka", "ōṭṭuka"]
+    - lemma: "കാണുക"
+      key: "kanuka"
+      reading: "kāṇuka"
+      forms:
+        "causing": "കാട്ടുക"
+      readings:
+        "causing": "kāṭṭuka"
+    - lemma: "അകലുക"
+      key: "akaluka"
+      reading: "akaluka"
+      forms:
+        "causing": "അകറ്റുക"
+      readings:
+        "causing": "akaṟṟuka"

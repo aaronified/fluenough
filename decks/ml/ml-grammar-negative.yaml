@@ -1,0 +1,38 @@
+schema: 1
+id: "ml-grammar-negative"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["negative"]
+  entries:
+    - lemma: "അവൻ സന്തുഷ്ടനാണ്"
+      key: "happy-is"
+      reading: "avaṉ santuṣṭanāṇ"
+      forms:
+        "negative": "അവൻ സന്തുഷ്ടനല്ല"
+      readings:
+        "negative": "avaṉ santuṣṭanalla"
+    - lemma: "അവൻ സന്തുഷ്ടനായിരുന്നു"
+      key: "happy-was"
+      reading: "avaṉ santuṣṭanāyirunnu"
+      forms:
+        "negative": "അവൻ സന്തുഷ്ടനായിരുന്നില്ല"
+      readings:
+        "negative": "avaṉ santuṣṭanāyirunnilla"
+    - lemma: "അവൾക്ക് ഒരു പുസ്തകമുണ്ട്"
+      key: "has-book"
+      reading: "avaḷkk oru pustakamuṇṭ"
+      forms:
+        "negative": "അവൾക്ക് ഒരു പുസ്തകമില്ല"
+      readings:
+        "negative": "avaḷkk oru pustakamilla"
+    - lemma: "പോകുന്നു"
+      key: "going"
+      reading: "pōkunnu"
+      forms:
+        "negative": "പോകുന്നില്ല"
+      readings:
+        "negative": "pōkunnilla"

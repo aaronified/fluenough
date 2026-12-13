@@ -1,0 +1,22 @@
+schema: 1
+id: "ml-en-grammar-imperatives"
+kind: "layer"
+core: "ml-grammar-imperatives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam polite command and prohibitives"
+description: "The polite command and five ways to say don't, for one verb, from the English Wikipedia article. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Commands and don'ts"
+  slot_name: "form"
+  slots:
+    "polite": "a polite command, \"do!\""
+    "dont-low": "don't, dismissive, insistent or low"
+    "dont-plain": "don't, not polite"
+    "dont-polite": "please don't"
+    "dont-advice": "you shouldn't, recommending"
+    "dont-forbid": "you mustn't, forbidding"
+  entries:
+    "ceyyuka": "to do"
+  notes: "A polite command is made with -ക (-ka), as ചെയ്യുക (ceyyuka), and the five prohibitives differ in tone, from the dismissive ചെയ്യല്ലേ (ceyyallē) to the forbidding ചെയ്യണ്ട (ceyyaṇṭa); source: English Wikipedia, Malayalam grammar, Mood (Imperative) and Negation (Prohibitive)."
