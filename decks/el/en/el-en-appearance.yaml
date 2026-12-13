@@ -1,0 +1,603 @@
+schema: 1
+id: "el-en-appearance"
+kind: "layer"
+core: "el-appearance"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Appearance"
+license: "CC-BY-SA-4.0"
+description: "Colours, hair, age, height and weight, and how people look and are dressed. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5064":
+    native: "to look at"
+    notes:
+      "n1": "κοιτάζω (koitázo) is in the first person singular (the 'I' form)."
+    examples:
+      "Κοίταξε!":
+        native: "Look!"
+        bases:
+          "Κοίταξε": "look at"
+      "Με κοίταξε.":
+        native: "She looked at me."
+        bases:
+          "Με": "me"
+          "κοίταξε": "look at"
+      "Με κοιτάζει.":
+        native: "She's looking at me."
+        bases:
+          "Με": "me"
+          "κοιτάζει": "look at"
+  "el-5065":
+    native: "pink"
+    notes:
+      "n1": "ροζ (roz) is an adjective that does not change."
+    examples:
+      "Το γουρούνι είναι ροζ.":
+        native: "The pig is pink."
+        bases:
+          "Το": "the"
+          "γουρούνι": "pig"
+          "είναι": "be"
+          "ροζ": "pink"
+      "Ο νεροχύτης είναι ροζ.":
+        native: "The sink is pink."
+        bases:
+          "Ο": "the"
+          "νεροχύτης": "sink"
+          "είναι": "be"
+          "ροζ": "pink"
+  "el-5066":
+    native: "yellow"
+    notes:
+      "n1": "κίτρινος (kítrinos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Το τυρί είναι κίτρινο.":
+        native: "The cheese is yellow."
+        bases:
+          "Το": "the"
+          "τυρί": "cheese"
+          "είναι": "be"
+          "κίτρινο": "yellow"
+      "Το λεμόνι είναι κίτρινο.":
+        native: "The lemon is yellow."
+        bases:
+          "Το": "the"
+          "λεμόνι": "lemon"
+          "είναι": "be"
+          "κίτρινο": "yellow"
+      "Τα λεμόνια είναι κίτρινα.":
+        native: "Lemons are yellow."
+        bases:
+          "Τα": "the"
+          "λεμόνια": "lemon"
+          "είναι": "be"
+          "κίτρινα": "yellow"
+  "el-5067":
+    native: "red"
+    notes:
+      "n1": "κόκκινος (kókkinos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι κόκκινο.":
+        native: "It's red."
+        bases:
+          "Είναι": "be"
+          "κόκκινο": "red"
+      "Είναι κόκκινα.":
+        native: "They're red."
+        bases:
+          "Είναι": "be"
+          "κόκκινα": "red"
+      "Έχω κόκκινο ποδήλατο.":
+        native: "I have a red bicycle."
+        bases:
+          "Έχω": "have"
+          "κόκκινο": "red"
+          "ποδήλατο": "bicycle"
+  "el-5068":
+    native: "black"
+    notes:
+      "n1": "μαύρος (mávros) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Ήταν μαύρο.":
+        native: "It was black."
+        bases:
+          "Ήταν": "be"
+          "μαύρο": "black"
+      "Η γάτα είναι μαύρη.":
+        native: "The cat is black."
+        bases:
+          "Η": "the"
+          "γάτα": "cat"
+          "είναι": "be"
+          "μαύρη": "black"
+      "Το βιβλίο είναι μαύρο.":
+        native: "The book is black."
+        bases:
+          "Το": "the"
+          "βιβλίο": "book"
+          "είναι": "be"
+          "μαύρο": "black"
+  "el-5069":
+    native: "white"
+    notes:
+      "n1": "άσπρος (áspros) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Ήταν άσπρο.":
+        native: "It was white."
+        bases:
+          "Ήταν": "be"
+          "άσπρο": "white"
+      "Είναι άσπρο;":
+        native: "Is it white?"
+        bases:
+          "Είναι": "be"
+          "άσπρο": "white"
+      "Είναι άσπρο.":
+        native: "It's white."
+        bases:
+          "Είναι": "be"
+          "άσπρο": "white"
+  "el-5070":
+    native: "colour"
+    notes:
+      "n1": "χρώμα (chróma) is neuter: το χρώμα (to chróma)."
+    examples:
+      "Τι χρώμα είναι εκείνα;":
+        native: "What color are those?"
+        bases:
+          "Τι": "what"
+          "χρώμα": "colour"
+          "είναι": "be"
+          "εκείνα": "that"
+      "Τι χρώμα είναι οι μπότες;":
+        native: "What color are the boots?"
+        bases:
+          "Τι": "what"
+          "χρώμα": "colour"
+          "είναι": "be"
+          "οι": "the"
+          "μπότες": "boot"
+      "Αυτό το χρώμα είναι καφέ;":
+        native: "Is this color brown?"
+        bases:
+          "Αυτό": "this"
+          "το": "the"
+          "χρώμα": "colour"
+          "είναι": "be"
+          "καφέ": "coffee"
+  "el-5071":
+    native: "young"
+    notes:
+      "n1": "νεαρός (nearós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι τόσο νεαρός.":
+        native: "He's so young."
+        bases:
+          "Είναι": "be"
+          "τόσο": "so much"
+          "νεαρός": "young"
+      "Τι κάνεις εδώ νεαρέ;":
+        native: "What are you doing here, young man?"
+        bases:
+          "Τι": "what"
+          "κάνεις": "do"
+          "εδώ": "here"
+          "νεαρέ": "young"
+      "Τι έξυπνη νεαρή γυναίκα!":
+        native: "What an intelligent young woman!"
+        bases:
+          "Τι": "what"
+          "έξυπνη": "clever, intelligent, sharp"
+          "νεαρή": "young"
+          "γυναίκα": "woman"
+  "el-5072":
+    native: "cute, charming"
+    notes:
+      "n1": "χαριτωμένος (charitoménos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Οι αράχνες είναι χαριτωμένες.":
+        native: "Spiders are cute."
+        bases:
+          "Οι": "the"
+          "αράχνες": "spider"
+          "είναι": "be"
+          "χαριτωμένες": "cute, charming"
+      "Τα πρόβατα είναι πολύ χαριτωμένα.":
+        native: "Lambs are very cute."
+        bases:
+          "Τα": "the"
+          "πρόβατα": "sheep"
+          "είναι": "be"
+          "πολύ": "very; much"
+          "χαριτωμένα": "cute, charming"
+      "Τα νέα ελληνικά είναι μια χαριτωμένη γλώσσα.":
+        native: "Modern Greek is a charming language."
+        bases:
+          "Τα": "the"
+          "νέα": "young, youthful"
+          "ελληνικά": "Greek"
+          "είναι": "be"
+          "μια": "one"
+          "χαριτωμένη": "cute, charming"
+          "γλώσσα": "tongue"
+  "el-5073":
+    native: "blond"
+    notes:
+      "n1": "ξανθός (xanthós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Έχει ξανθιά μαλλιά.":
+        native: "He has blond hair."
+        bases:
+          "Έχει": "have"
+          "ξανθιά": "blond"
+          "μαλλιά": "hair"
+      "Είχε μακριά ξανθά μαλλιά.":
+        native: "She had long blond hair."
+        bases:
+          "Είχε": "have"
+          "μακριά": "far"
+          "ξανθά": "blond"
+          "μαλλιά": "hair"
+  "el-5074":
+    native: "long"
+    notes:
+      "n1": "μακρύς (makrýs) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Ο δρόμος είναι μακρύς.":
+        native: "The road is long."
+        bases:
+          "Ο": "the"
+          "δρόμος": "road; street"
+          "είναι": "be"
+          "μακρύς": "long"
+      "Είναι μακρύ το μολύβι;":
+        native: "Is the pencil long?"
+        bases:
+          "Είναι": "be"
+          "μακρύ": "long"
+          "το": "the"
+          "μολύβι": "pencil"
+      "Το μολύβι δεν είναι μακρύ.":
+        native: "The pencil is not long."
+        bases:
+          "Το": "the"
+          "μολύβι": "pencil"
+          "δεν": "not"
+          "είναι": "be"
+          "μακρύ": "long"
+  "el-5075":
+    native: "to comb"
+    notes:
+      "n1": "χτενίζω (chtenízo) is in the first person singular (the 'I' form)."
+    examples:
+      "Χτενίζομαι.":
+        native: "I am brushing my hair."
+        bases:
+          "Χτενίζομαι": "comb"
+      "Χτενίζω τα μαλλιά μου.":
+        native: "I am brushing my hair."
+        bases:
+          "Χτενίζω": "comb"
+          "τα": "the"
+          "μαλλιά": "hair"
+          "μου": "my, me (clitic, after the noun)"
+  "el-5076":
+    native: "light blue"
+    notes:
+      "n1": "γαλάζιος (galázios) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Έχω γαλάζια μάτια.":
+        native: "I have blue eyes."
+        bases:
+          "Έχω": "have"
+          "γαλάζια": "light blue"
+          "μάτια": "eye"
+      "Έχει γαλάζια μάτια.":
+        native: "She has blue eyes."
+        bases:
+          "Έχει": "have"
+          "γαλάζια": "light blue"
+          "μάτια": "eye"
+      "Η θάλασσα είναι γαλάζια.":
+        native: "The sea is blue."
+        bases:
+          "Η": "the"
+          "θάλασσα": "sea"
+          "είναι": "be"
+          "γαλάζια": "light blue"
+  "el-5077":
+    native: "dressed"
+    notes:
+      "n1": "ντυμένος (dyménos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι ντυμένη στα λευκά.":
+        native: "She is dressed in white."
+        bases:
+          "Είναι": "be"
+          "ντυμένη": "dressed"
+          "στα": "in, at, to"
+          "λευκά": "white"
+      "Ήταν ντυμένη στα κόκκινα.":
+        native: "She was dressed in red."
+        bases:
+          "Ήταν": "be"
+          "ντυμένη": "dressed"
+          "στα": "in, at, to"
+          "κόκκινα": "red"
+      "Αυτή είναι πάντα ντυμένη στα μαύρα.":
+        native: "She always wears black."
+        bases:
+          "Αυτή": "she"
+          "είναι": "be"
+          "πάντα": "always"
+          "ντυμένη": "dressed"
+          "στα": "in, at, to"
+          "μαύρα": "black"
+  "el-5078":
+    native: "grey"
+    notes:
+      "n1": "γκρίζος (grízos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Έχω γκρίζα μαλλιά.":
+        native: "I have gray hair."
+        bases:
+          "Έχω": "have"
+          "γκρίζα": "grey"
+          "μαλλιά": "hair"
+      "Ο ελέφαντας είναι γκρίζος.":
+        native: "The elephant is gray."
+        bases:
+          "Ο": "the"
+          "ελέφαντας": "elephant"
+          "είναι": "be"
+          "γκρίζος": "grey"
+  "el-5079":
+    native: "to seem, to look"
+    notes:
+      "n1": "φαίνομαι (faínomai) is the first person singular (the 'I' form); this type of verb ends in -ομαι. It is often used in the third person: φαίνεται (faínetai) 'it seems, he looks'."
+    examples:
+      "Φαινόταν καλά.":
+        native: "He looked well."
+        bases:
+          "Φαινόταν": "seem, to look"
+          "καλά": "well"
+      "Φαίνεσαι υγιής.":
+        native: "You look healthy."
+        bases:
+          "Φαίνεσαι": "seem, to look"
+          "υγιής": "healthy"
+      "Φαίνεται υγιής.":
+        native: "He looks healthy."
+        bases:
+          "Φαίνεται": "seem, to look"
+          "υγιής": "healthy"
+  "el-5080":
+    native: "height"
+    notes:
+      "n1": "ύψος (ýpsos) is neuter: το ύψος (to ýpsos)."
+    examples:
+      "Τι ύψος έχεις;":
+        native: "How tall are you?"
+        bases:
+          "Τι": "what"
+          "ύψος": "height"
+          "έχεις": "have"
+      "Φοβάμαι τα ύψη.":
+        native: "I'm afraid of heights."
+        bases:
+          "Φοβάμαι": "fear; to be afraid"
+          "τα": "the"
+          "ύψη": "height"
+      "Το αεροπλάνο χάνει ύψος.":
+        native: "The plane is losing height."
+        bases:
+          "Το": "the"
+          "αεροπλάνο": "aeroplane"
+          "χάνει": "lose"
+          "ύψος": "height"
+  "el-5081":
+    native: "white"
+    notes:
+      "n1": "λευκός (lefkós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Ήταν λευκό.":
+        native: "It was white."
+        bases:
+          "Ήταν": "be"
+          "λευκό": "white"
+      "Το χαρτί είναι λευκό.":
+        native: "Paper is white."
+        bases:
+          "Το": "the"
+          "χαρτί": "paper"
+          "είναι": "be"
+          "λευκό": "white"
+      "Είναι ντυμένη στα λευκά.":
+        native: "She is dressed in white."
+        bases:
+          "Είναι": "be"
+          "ντυμένη": "dressed"
+          "στα": "in, at, to"
+          "λευκά": "white"
+  "el-5082":
+    native: "to look like, to resemble"
+    notes:
+      "n1": "μοιάζω (moiázo) is in the first person singular (the 'I' form)."
+    examples:
+      "Σας μοιάζω.":
+        native: "I look like y'all."
+        bases:
+          "Σας": "you"
+          "μοιάζω": "look like, to resemble"
+      "Μοιάζει με μήλο.":
+        native: "It looks like an apple."
+        bases:
+          "Μοιάζει": "look like, to resemble"
+          "με": "with"
+          "μήλο": "apple"
+      "Μοιάζει στη θεία της.":
+        native: "She looks like her aunt."
+        bases:
+          "Μοιάζει": "look like, to resemble"
+          "στη": "in, at, to"
+          "θεία": "aunt"
+          "της": "her, of her"
+  "el-5083":
+    native: "weight"
+    notes:
+      "n1": "βάρος (város) is neuter: το βάρος (to város)."
+    examples:
+      "Χάσαμε βάρος.":
+        native: "We lost weight."
+        bases:
+          "Χάσαμε": "lose"
+          "βάρος": "weight"
+      "Αυτή έχασε βάρος.":
+        native: "She has lost weight."
+        bases:
+          "Αυτή": "she"
+          "έχασε": "lose"
+          "βάρος": "weight"
+      "Μου έφυγε ένα βάρος από την καρδιά.":
+        native: "It's a weight off my shoulders."
+        bases:
+          "Μου": "my, me (clitic, after the noun)"
+          "έφυγε": "leave, depart, go"
+          "ένα": "one"
+          "βάρος": "weight"
+          "από": "from, of"
+          "την": "the"
+          "καρδιά": "heart"
+  "el-5084":
+    native: "green"
+    notes:
+      "n1": "πράσινος (prásinos) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι πράσινο.":
+        native: "It's green."
+        bases:
+          "Είναι": "be"
+          "πράσινο": "green"
+      "Είναι πράσινα.":
+        native: "They're green."
+        bases:
+          "Είναι": "be"
+          "πράσινα": "green"
+      "Θέλω μια πράσινη.":
+        native: "I want a green one."
+        bases:
+          "Θέλω": "want"
+          "μια": "one"
+          "πράσινη": "green"
+  "el-5085":
+    native: "orange"
+    notes:
+      "n1": "πορτοκαλί (portokalí) is an adjective that does not change."
+    examples:
+      "Έχω πορτοκαλί παπούτσια.":
+        native: "I have orange shoes."
+        bases:
+          "Έχω": "have"
+          "πορτοκαλί": "orange"
+          "παπούτσια": "shoe"
+      "Το βιβλίο είναι πορτοκαλί.":
+        native: "The book is orange."
+        bases:
+          "Το": "the"
+          "βιβλίο": "book"
+          "είναι": "be"
+          "πορτοκαλί": "orange"
+      "Η γραβάτα μου είναι πορτοκαλιά.":
+        native: "My tie is orange."
+        bases:
+          "Η": "the"
+          "γραβάτα": "tie"
+          "μου": "my, me (clitic, after the noun)"
+          "είναι": "be"
+          "πορτοκαλιά": "orange"
+  "el-5086":
+    native: "brown"
+    notes:
+      "n1": "καστανός (kastanós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Δεν έχεις καστανά μάτια.":
+        native: "You don't have brown eyes."
+        bases:
+          "Δεν": "not"
+          "έχεις": "have"
+          "καστανά": "brown"
+          "μάτια": "eye"
+      "Τα μαλλιά του ήταν καστανά.":
+        native: "His hair was brown."
+        bases:
+          "Τα": "the"
+          "μαλλιά": "hair"
+          "του": "his, of him"
+          "ήταν": "be"
+          "καστανά": "brown"
+  "el-5087":
+    native: "attractive"
+    notes:
+      "n1": "ελκυστικός (elkystikós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter."
+    examples:
+      "Είναι ελκυστική.":
+        native: "She is attractive."
+        bases:
+          "Είναι": "be"
+          "ελκυστική": "attractive"
+      "Είσαι πολύ ελκυστική.":
+        native: "You're very attractive."
+        bases:
+          "Είσαι": "be"
+          "πολύ": "very; much"
+          "ελκυστική": "attractive"
+      "Είσαι μια ελκυστική γυναίκα.":
+        native: "You're an attractive woman."
+        bases:
+          "Είσαι": "be"
+          "μια": "one"
+          "ελκυστική": "attractive"
+          "γυναίκα": "woman"
+  "el-5088":
+    native: "to be born"
+    notes:
+      "n1": "γεννιέμαι (yenniémai) is in the first person singular (the 'I' form)."
+    examples:
+      "Πού γεννήθηκε;":
+        native: "Where was he born?"
+        bases:
+          "Πού": "where"
+          "γεννήθηκε": "be born"
+      "Εδώ γεννήθηκα.":
+        native: "I was born here."
+        bases:
+          "Εδώ": "here"
+          "γεννήθηκα": "be born"
+      "Πότε γεννήθηκε;":
+        native: "When was she born?"
+        bases:
+          "Πότε": "when"
+          "γεννήθηκε": "be born"
+  "el-5089":
+    native: "blue"
+    notes:
+      "n1": "μπλε (ble) is an adjective that does not change."
+    examples:
+      "Είναι μπλε;":
+        native: "Is it blue?"
+        bases:
+          "Είναι": "be"
+          "μπλε": "blue"
+      "Είναι μπλε.":
+        native: "They're blue."
+        bases:
+          "Είναι": "be"
+          "μπλε": "blue"
+      "Υπάρχει αυτό σε μπλε;":
+        native: "Do you have this in blue?"
+        bases:
+          "Υπάρχει": "exist; to be"
+          "αυτό": "this"
+          "σε": "in, at, to"
+          "μπλε": "blue"
