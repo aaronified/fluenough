@@ -66,3 +66,19 @@ Grammar: aorist, imperfect, aspect, genitive and vocative tables (wave 1) and fu
 Validator lessons from this push: a sentences deck takes a deck-level `source` string, never a card-level one; the same base word twice in one example (also by case) is an error; Greek in layer notes and bases needs a reading in parentheses, including endings like -ομαι; base words with an apostrophe are written without it; a path unit that is built keeps its planned `words:`; a wave branch must be merged with the previous one before CI so card ids and lemmas do not collide.
 
 Open for later: `phonetic` (a tool pass, `el-phonetics.yaml` exists); a Greek speaker's review of `docs/review-queue/el.md`; more words if more Tatoeba sentences appear or if the owner lets proper names (Τομ, Μαίρη) count as known; cards for the function words, which would let many more sentences qualify; sentences decks for the word units. Branches `decks/el-b1-wave1`, `decks/el-b1-wave2`, `decks/el-b1-wave3` and `decks/el-b1-culture` are left for the owner to delete after merge.
+
+## 7. Top-up batches (2026-12-13)
+
+Owner instruction (relayed): do not change how the measure counts (no proper names as known words, planned `words:` unchanged); add sourced cards for the missing planned lemmas, function words included, from Wiktionary lemma pages and frequency lists, real everyday sense only; several batches until sources run dry. A sentences deck does not raise the word count, so none was written for this.
+
+| Batch | PR | New cards | Ids | Written B1 plan words after (of 2,941) |
+|---|---|---|---|---|
+| 1 | #2107 (merged) | 214: article, clitics, και, να, θα, δεν, prepositions, conjunctions, particles, then frequent lemmas | el-8000..8213 | 1,642 (55.8%) |
+| 2 | #2108 (merged) | 409 (el-8404 μακεδονικός removed before publication as politically sensitive) | el-8300..8709 | 2,051 (69.7%) |
+| 3 | #2109 | 26 (δεκατέσσερις dropped in review: duplicates the numbers unit) | el-8800..8826 | 2,077 (70.6%) |
+
+Before the top-ups: 1,428 (48.6%). Counted as `B1Progress` does, summed over the units up to the B1 mark: min(cards in the unit's first deck, planned words). Each card has 2 to 3 Tatoeba examples whose words are all cards on the path; each batch had one Sonnet review. Culture stays at 72/72.
+
+The pool is dry: after batch 2's 409 cards, only 27 further lemmas had two qualifying Tatoeba sentences, and 863 planned slots stay empty. More words need either new Tatoeba sentences or another sourced example source; the Wiktionary 5K frequency list (Wiktionary:Frequency lists/Modern Greek/5K Wordlist) was reached and confirmed the limit is sentence coverage, not lemmas. Mistakes the reviews caught, for the next language: medial γκ is `ng`, a variant headword must be the standard form the examples use, `pos` must match the gloss and examples, an example must show the card's sense and its Tatoeba English must match, a glottonym or ideology word is not a card, and a squash merge of an earlier batch makes the next branch conflict in every file that both touched (the squash side equals the earlier branch, so keep the later branch's side).
+
+Left for the owner: `κομμουνισμός` (el-8422) is borderline; `πλάκα` (el-8814) has collocation-only examples; Greek speaker review of `docs/review-queue/el.md`; `phonetic` for the new cards; branches `decks/el-b1-topup1`, `decks/el-b1-topup2`, `decks/el-b1-topup3` for deletion after merge.
