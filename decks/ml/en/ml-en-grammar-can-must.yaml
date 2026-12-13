@@ -1,0 +1,22 @@
+schema: 1
+id: "ml-en-grammar-can-must"
+kind: "layer"
+core: "ml-grammar-can-must"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: must, want and cannot"
+description: "Sentences with -ണം (-ṇaṁ) and its negative -ഏണ്ട (-ēṇṭa), and two ways of saying cannot, from English Wiktionary's usage examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Must, want and cannot"
+  slot_name: "form"
+  slots:
+    "modal": "the verb with the ending that means must, want or cannot"
+    "not-needed": "the same sentence with -ഏണ്ട (-ēṇṭa), the negative"
+  entries:
+    "you-go": "you must (or should) go there"
+    "i-go": "I want to go there"
+    "matchbox": "must procure a matchbox from somewhere"
+    "cannot-do": "I cannot do that; it is not possible for me to do that"
+    "not-possible": "it is not possible for me to do that; I cannot do it"
+  notes: "English Wiktionary lists -ണം (-ṇaṁ) as a suffix meaning must or should and, with a dative subject, want to: നീ അങ്ങോട്ട് പോകണം (nī aṅṅōṭṭ pōkaṇaṁ) is \"you must (or should) go there\" and എനിക്ക് അങ്ങോട്ട് പോകണം (enikk aṅṅōṭṭ pōkaṇaṁ) is \"I want to go there\". Its entry for -ഏണ്ട (-ēṇṭa) gives should not or must not and, with a dative subject, do not want to, so നീ അങ്ങോട്ട് പോകേണ്ട (nī aṅṅōṭṭ pōkēṇṭa) is \"you should not go there\" and എനിക്ക് അങ്ങോട്ട് പോകേണ്ട (enikk aṅṅōṭṭ pōkēṇṭa) is \"I do not want to go there\". The entries for ആകുക (ākuka) (to be; to become, and also to be possible; to be able) and ഒക്കുക (okkuka) (also to be possible; to be able to) give the cannot sentences with ആകില്ല (ākilla) and ഒക്കില്ല (okkilla); the entry for ഒപ്പിക്കുക (oppikkuka) (to procure or obtain something through effort) gives the matchbox sentence with ഒപ്പിക്കണം (oppikkaṇaṁ); source: English Wiktionary, the entries -ണം (-ṇaṁ), -ഏണ്ട (-ēṇṭa), ആകുക (ākuka), ഒക്കുക (okkuka) and ഒപ്പിക്കുക (oppikkuka)."

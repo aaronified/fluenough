@@ -1,0 +1,19 @@
+schema: 1
+id: "ml-en-grammar-concessive"
+kind: "layer"
+core: "ml-grammar-concessive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: although and but"
+description: "Although, no matter how much and but, from English Wiktionary's entries and usage examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Saying although and but"
+  slot_name: "form"
+  slots:
+    "although": "the word that marks the contrast"
+  entries:
+    "kumar": "although Kumar came, he did not talk to me"
+    "how-much": "no matter how much was said, he showed no hesitation at all"
+    "hindi": "I do not know Hindi, but I managed somehow"
+  notes: "English Wiktionary's entry for -ഉം (-uṁ) has a concessive sense, shown with കുമാർ വന്നിട്ടും എന്നോട് മിണ്ടിയില്ല (kumār vanniṭṭuṁ ennōṭ miṇṭiyilla), although Kumar came, he did not talk to me, where വന്നിട്ടും (vanniṭṭuṁ) ends in -ഉം (-uṁ); the usage line under കുലുക്കം (kulukkaṁ) adds എത്ര പറഞ്ഞിട്ടും (etra paṟaññiṭṭuṁ) (no matter how much was said). പക്ഷേ (pakṣē) (but) is a separate entry, used in the line under ഒപ്പിക്കുക (oppikkuka), and എങ്കിലും (eṅkiluṁ) is listed as nevertheless (and, in another entry, as at least). The English Wikipedia article, Malayalam grammar, Conditional, says the concessive is made by adding -um to the conditional form, as vann-āl-um (written only in romanisation); source: English Wiktionary, the entries -ഉം (-uṁ), കുലുക്കം (kulukkaṁ), ഒപ്പിക്കുക (oppikkuka), പക്ഷേ (pakṣē) and എങ്കിലും (eṅkiluṁ)."

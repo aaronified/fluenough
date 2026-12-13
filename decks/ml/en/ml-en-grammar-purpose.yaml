@@ -1,0 +1,22 @@
+schema: 1
+id: "ml-en-grammar-purpose"
+kind: "layer"
+core: "ml-grammar-purpose"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: to do it and for it"
+description: "Doing something in order to do something else, with -ആൻ (-āṉ), and for, with വേണ്ടി (vēṇṭi), from English Wiktionary's usage examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Saying why"
+  slot_name: "form"
+  slots:
+    "purpose": "the word that gives the purpose"
+  entries:
+    "strike": "he raised his hand to strike him"
+    "hide": "they created a smokescreen to hide the corruption"
+    "trouble": "don't come here to cause trouble"
+    "fee": "please remind me to pay the fee"
+    "paddy": "paddy is kept gathered in a heap on the floor for drying"
+    "toy": "the children fought with each other for the toy"
+  notes: "English Wiktionary's usage lines translate a verb ending in -ാൻ (-āṉ) with to: അടിക്കാൻ (aṭikkāṉ) (to strike), മറച്ചുപിടിക്കാൻ (maṟaccupiṭikkāṉ) (to hide), ഉണ്ടാക്കാൻ (uṇṭākkāṉ) (to cause) and അടക്കാൻ (aṭakkāṉ) (to pay); ഉണക്കാനായി (uṇakkānāyi) is translated for drying and കളിപ്പാട്ടത്തിന് വേണ്ടി (kaḷippāṭṭattin vēṇṭi) for the toy. The English Wikipedia article, Malayalam grammar, Infinitive, says that modern -āṉ is an infinitive suffix, with -kk- before it in strong verbs, as kāṇ-āṉ, koṭu-kk-āṉ and ceyy-āṉ (written only in romanisation); the sources state no rule beyond these examples. source: English Wiktionary, the usage lines under ഓങ്ങുക (ōṅṅuka), പുകമറ (pukamaṟa), അലമ്പ് (alamp), ഓർമിപ്പിക്കുക (ōrmippikkuka), കൂന (kūna) and തല്ലുകൂടുക (tallukūṭuka)."

@@ -1,0 +1,26 @@
+schema: 1
+id: "ml-en-grammar-compound-verbs"
+kind: "layer"
+core: "ml-grammar-compound-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam compound verbs"
+description: "Verbs made of a first part and a second verb, as English Wiktionary's etymology lines give them. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Two parts in one verb"
+  slot_name: "form"
+  slots:
+    "first": "the first part of the compound verb"
+    "second": "the verb that follows it"
+  entries:
+    "potti-terikkuka": "to explode"
+    "ketti-pidikkuka": "to hug; to embrace"
+    "ketti-kitakkuka": "to stagnate"
+    "chundi-kanikkuka": "to point out"
+    "potti-cirikkuka": "to burst out laughing"
+    "tiricc-ariyuka": "to identify; to recognize"
+    "kantettuka": "to find; to discover"
+    "kandupidikkuka": "to invent; to find out"
+    "tiricc-adikkuka": "to retaliate"
+  notes: "English Wiktionary's etymology lines split each of these verbs into a first part and a second verb, as പൊട്ടിത്തെറിക്കുക (poṭṭitteṟikkuka) (to explode) into പൊട്ടി (poṭṭi) and തെറിക്കുക (teṟikkuka) (to splash), കെട്ടിപ്പിടിക്കുക (keṭṭippiṭikkuka) (to hug) into കെട്ടി (keṭṭi) and പിടിക്കുക (piṭikkuka) (to catch; to grip), കെട്ടിക്കിടക്കുക (keṭṭikkiṭakkuka) (to stagnate) into കെട്ടി (keṭṭi) and കിടക്കുക (kiṭakkuka) (to lie down), ചൂണ്ടിക്കാണിക്കുക (cūṇṭikkāṇikkuka) (to point out) into ചൂണ്ടി (cūṇṭi) and കാണിക്കുക (kāṇikkuka) (to show), പൊട്ടിച്ചിരിക്കുക (poṭṭiccirikkuka) (to burst out laughing) into പൊട്ടി (poṭṭi) and ചിരിക്കുക (cirikkuka) (to smile; to laugh), തിരിച്ചറിയുക (tiriccaṟiyuka) (to identify) into തിരിച്ച് (tiricc) (returning) and അറിയുക (aṟiyuka) (to know), കണ്ടെത്തുക (kaṇṭettuka) (to find) into കണ്ട് (kaṇṭ) and എത്തുക (ettuka) (to reach), കണ്ടുപിടിക്കുക (kaṇṭupiṭikkuka) (to invent) into കണ്ട് (kaṇṭ) and പിടിക്കുക (piṭikkuka), and തിരിച്ചടിക്കുക (tiriccaṭikkuka) (to retaliate) into തിരിച്ച് (tiricc) and അടിക്കുക (aṭikkuka) (to beat); the compound's meaning is not always the sum of the two, and the sources state no rule for the first part. source: English Wiktionary, the entries of each compound verb and of its second verb."

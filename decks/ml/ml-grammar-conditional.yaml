@@ -1,0 +1,42 @@
+schema: 1
+id: "ml-grammar-conditional"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["if", "only-if"]
+  entries:
+    - lemma: "ശരിയാണ്"
+      key: "correct"
+      reading: "śariyāṇ"
+      forms:
+        "if": "ശരിയാണെങ്കിൽ"
+        "only-if": null
+      readings:
+        "if": "śariyāṇeṅkil"
+    - lemma: "എങ്കിൽ"
+      key: "enkil"
+      reading: "eṅkil"
+      forms:
+        "if": null
+        "only-if": "എങ്കിലേ"
+      readings:
+        "only-if": "eṅkilē"
+    - lemma: "എന്നാൽ"
+      key: "ennal"
+      reading: "ennāl"
+      forms:
+        "if": null
+        "only-if": "എന്നാലേ"
+      readings:
+        "only-if": "ennālē"
+    - lemma: "പെട്രോൾ അടിച്ചുകൊള്ളൂ, അല്ലെങ്കിൽ പണി കിട്ടും"
+      key: "otherwise"
+      reading: "peṭrōḷ aṭiccukoḷḷū, alleṅkil paṇi kiṭṭuṁ"
+      forms:
+        "if": "അല്ലെങ്കിൽ"
+        "only-if": null
+      readings:
+        "if": "alleṅkil"

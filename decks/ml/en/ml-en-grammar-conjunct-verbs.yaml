@@ -1,0 +1,27 @@
+schema: 1
+id: "ml-en-grammar-conjunct-verbs"
+kind: "layer"
+core: "ml-grammar-conjunct-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: a noun and a verb in one"
+description: "Verbs made of a noun and a second verb, as English Wiktionary's etymology lines give them. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "A noun joined to a verb"
+  slot_name: "form"
+  slots:
+    "noun": "the noun at the start of the verb"
+    "verb": "the verb that follows it"
+  entries:
+    "mutti-kuttuka": "to kneel"
+    "malayituka": "to wear a necklace or garland"
+    "meen-pidikkuka": "to fish; to catch fish"
+    "tee-pidikkuka": "to catch fire"
+    "soppituka": "to flatter"
+    "tulayituka": "to create a hole"
+    "vellam-adikkuka": "to drink alcohol"
+    "chutatuka": "to gamble"
+    "kaliyakkuka": "to make fun of"
+    "vrittiyakkuka": "to clean; to tidy"
+  notes: "English Wiktionary's etymology lines split each of these verbs into a noun and a second verb: മുട്ടുകുത്തുക (muṭṭukuttuka) (to kneel) is മുട്ട് (muṭṭ) (knee) and കുത്തുക (kuttuka) (to stab; to poke), മാലയിടുക (mālayiṭuka) (to wear a garland) is മാല (māla) (necklace; garland) and ഇടുക (iṭuka) (to put; to wear), മീൻപിടിക്കുക (mīṉpiṭikkuka) (to catch fish) is മീൻ (mīṉ) (fish) and പിടിക്കുക (piṭikkuka) (to catch), തീപിടിക്കുക (tīpiṭikkuka) (to catch fire) is തീ (tī) (fire) and പിടിക്കുക (piṭikkuka), സോപ്പിടുക (sōppiṭuka) (to flatter) is സോപ്പ് (sōpp) (soap) and ഇടുക (iṭuka), തുളയിടുക (tuḷayiṭuka) (to create a hole) is തുള (tuḷa) (hole) and ഇടുക (iṭuka), വെള്ളമടിക്കുക (veḷḷamaṭikkuka) (to drink alcohol) is വെള്ളം (veḷḷaṁ) (water) and അടിക്കുക (aṭikkuka) (to beat), ചൂതാടുക (cūtāṭuka) (to gamble) is ചൂത് (cūt) (gambling) and ആടുക (āṭuka) (to swing; to dance), കളിയാക്കുക (kaḷiyākkuka) (to make fun of) is കളി (kaḷi) (game) and ആക്കുക (ākkuka) (to cause to become), and വൃത്തിയാക്കുക (vṛttiyākkuka) (to clean) is വൃത്തി (vṛtti) (cleanliness) and ആക്കുക (ākkuka); the meaning of the whole is often not the sum of the parts, and the sources state no rule beyond these entries. source: English Wiktionary, the entries of each verb and of its parts."

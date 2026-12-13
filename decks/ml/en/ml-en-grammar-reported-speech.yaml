@@ -1,0 +1,19 @@
+schema: 1
+id: "ml-en-grammar-reported-speech"
+kind: "layer"
+core: "ml-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: saying what was said"
+description: "The quotative word എന്ന് (enn) after what was said, from English Wiktionary's usage examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Reporting speech"
+  slot_name: "form"
+  slots:
+    "quote": "the word that closes the quotation"
+  entries:
+    "adityan": "\"I'm going\" said Adityan"
+    "want": "(they) said that they want to go there"
+    "plain": "I told him in plain Malayalam (plain terms) that I cannot"
+  notes: "English Wiktionary's entry for എന്ന് (enn) calls it a quotative marker, used to introduce quotes and names, and gives \"ഞാൻ പോകുന്നു\" എന്ന് ആദിത്യൻ പറഞ്ഞു ('ñāṉ pōkunnu' enn ādityaṉ paṟaññu), with the quoted words first and then എന്ന് (enn) and the verb of saying. Its lines under -ണം (-ṇaṁ) and പച്ചമലയാളം (paccamalayāḷaṁ) (plain Malayalam) use the same word, in the middle of the sentence after the quoted clause അവർക്ക് അങ്ങോട്ട് പോകണം (avarkk aṅṅōṭṭ pōkaṇaṁ) and at the end of the sentence after എനിക്ക് പറ്റില്ല (enikk paṟṟilla); the sources state no rule beyond these examples. source: English Wiktionary, the entries എന്ന് (enn), -ണം (-ṇaṁ) and പച്ചമലയാളം (paccamalayāḷaṁ)."

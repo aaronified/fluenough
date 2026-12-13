@@ -1,0 +1,21 @@
+schema: 1
+id: "ml-en-grammar-verbal-participle"
+kind: "layer"
+core: "ml-grammar-verbal-participle"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: after doing"
+description: "The ending -ഇട്ട് (-iṭṭ) that means after doing, and the perfect with -ഇട്ടുണ്ട് (-iṭṭuṇṭ), from English Wiktionary's entries and usage examples and the English Wikipedia article's aspect table. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "After doing"
+  slot_name: "form"
+  slots:
+    "after": "the form that means after doing"
+    "perfect": "the perfect, with -ഇട്ടുണ്ട് (-iṭṭuṇṭ)"
+  entries:
+    "pokuka": "to go"
+    "praise": "after praising, they left for the Mount of Olives"
+    "smoke": "I will be back after a smoke"
+    "worked": "I have worked there"
+  notes: "English Wiktionary's entry for the suffix -ട്ട് (-ṭṭ) gives \"after\" with പോയി (pōyi) (went) becoming പോയിട്ട് (pōyiṭṭ) (after going). Its usage lines have ചെയ്തിട്ട് (ceytiṭṭ) under സൈത്ത് (saitt) (after praising) and കത്തിച്ചിട്ട് (katticciṭṭ) under കത്തിക്കുക (kattikkuka) (to burn; to ignite), and പണിയെടുത്തിട്ടുണ്ട് (paṇiyeṭuttiṭṭuṇṭ) under പണിയെടുക്കുക (paṇiyeṭukkuka) (I have worked there). The aspect table of the English Wikipedia article, Malayalam grammar, Aspect, lists പോയിട്ടുണ്ട് (pōyiṭṭuṇṭ) as the present perfect of പോകുക (pōkuka) (to go), with പോയിട്ടുണ്ടായിരുന്നു (pōyiṭṭuṇṭāyirunnu) and പോയിട്ടുണ്ടാകും (pōyiṭṭuṇṭākuṁ) for the past and the future; the sources state no rule beyond these examples. source: English Wiktionary, the entries -ട്ട് (-ṭṭ), സൈത്ത് (saitt), കത്തിക്കുക (kattikkuka) and പണിയെടുക്കുക (paṇiyeṭukkuka)."

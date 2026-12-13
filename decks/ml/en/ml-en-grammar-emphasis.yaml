@@ -1,0 +1,23 @@
+schema: 1
+id: "ml-en-grammar-emphasis"
+kind: "layer"
+core: "ml-grammar-emphasis"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam emphasis"
+description: "Right now, indeed, even and only, with തന്നെ (tanne), പോലും (pōluṁ) and -ഏ (-ē), from English Wiktionary's entries and usage examples. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Adding emphasis"
+  slot_name: "form"
+  slots:
+    "emphasis": "the emphatic word or ending"
+  entries:
+    "now": "this work must be finished right now"
+    "then": "she replied right then"
+    "indeed": "it is indeed him"
+    "speck": "he does not have even a speck of mercy"
+    "bit": "there was not even a bit of mercy in his words"
+    "only-us": "we"
+    "only-that": "only that much is there"
+  notes: "English Wiktionary's usage lines give ഇപ്പോൾ തന്നെ (ippōḷ tanne) (right now) and അപ്പോൾ തന്നെ (appōḷ tanne) (right then) under their own entries, അത് അവൻ തന്നെയാന്ന് (at avaṉ tanneyānn) as it is indeed him, and പോലും (pōluṁ) in അവന് ഒരു തരി പോലും ദയയില്ല (avan oru tari pōluṁ dayayilla) and അവന്റെ വാക്കുകളിൽ കുറച്ച് പോലും കനിവ് ഉണ്ടായിരുന്നില്ല (avanṟe vākkukaḷil kuṟacc pōluṁ kaniv uṇṭāyirunnilla), both translated with even. Its entry for -ഏ (-ē) lists a suffix marking only and shows നാം (nāṁ) (we) with it as നാമേ (nāmē), only us, and the line under ഉള്ളു (uḷḷu) has അത്രയേ ഉള്ളു (atrayē uḷḷu) (only that much is there, in the entry's wording only that much present); the sources state no rule beyond these examples. source: English Wiktionary, the entries ഇപ്പോൾ തന്നെ (ippōḷ tanne), അപ്പോൾ തന്നെ (appōḷ tanne), ആന്ന് (ānn), തരി (tari), കനിവ് (kaniv), -ഏ (-ē) and ഉള്ളു (uḷḷu)."

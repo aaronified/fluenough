@@ -1,0 +1,59 @@
+schema: 1
+id: "ml-grammar-emphasis"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["emphasis"]
+  entries:
+    - lemma: "ഈ ജോലി ഇപ്പോൾ തന്നെ തീർക്കണം"
+      key: "now"
+      reading: "ī jōli ippōḷ tanne tīrkkaṇaṁ"
+      forms:
+        "emphasis": "ഇപ്പോൾ തന്നെ"
+      readings:
+        "emphasis": "ippōḷ tanne"
+    - lemma: "അവൾ അപ്പോൾ തന്നെ മറുപടി നൽകി"
+      key: "then"
+      reading: "avaḷ appōḷ tanne maṟupaṭi nalki"
+      forms:
+        "emphasis": "അപ്പോൾ തന്നെ"
+      readings:
+        "emphasis": "appōḷ tanne"
+    - lemma: "അത് അവൻ തന്നെയാന്ന്"
+      key: "indeed"
+      reading: "at avaṉ tanneyānn"
+      forms:
+        "emphasis": "തന്നെയാന്ന്"
+      readings:
+        "emphasis": "tanneyānn"
+    - lemma: "അവന് ഒരു തരി പോലും ദയയില്ല"
+      key: "speck"
+      reading: "avan oru tari pōluṁ dayayilla"
+      forms:
+        "emphasis": "പോലും"
+      readings:
+        "emphasis": "pōluṁ"
+    - lemma: "അവന്റെ വാക്കുകളിൽ കുറച്ച് പോലും കനിവ് ഉണ്ടായിരുന്നില്ല"
+      key: "bit"
+      reading: "avanṟe vākkukaḷil kuṟacc pōluṁ kaniv uṇṭāyirunnilla"
+      forms:
+        "emphasis": "കുറച്ച് പോലും"
+      readings:
+        "emphasis": "kuṟacc pōluṁ"
+    - lemma: "നാം"
+      key: "only-us"
+      reading: "nāṁ"
+      forms:
+        "emphasis": "നാമേ"
+      readings:
+        "emphasis": "nāmē"
+    - lemma: "അത്രയേ ഉള്ളു"
+      key: "only-that"
+      reading: "atrayē uḷḷu"
+      forms:
+        "emphasis": "അത്രയേ"
+      readings:
+        "emphasis": "atrayē"

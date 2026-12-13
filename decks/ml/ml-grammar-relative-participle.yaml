@@ -1,0 +1,45 @@
+schema: 1
+id: "ml-grammar-relative-participle"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["participle"]
+  entries:
+    - lemma: "ചെയ്യാത്ത കുറ്റം എന്റെ തലയിൽ ഇടരുത്"
+      key: "not-done"
+      reading: "ceyyātta kuṟṟaṁ enṟe talayil iṭarut"
+      forms:
+        "participle": "ചെയ്യാത്ത"
+      readings:
+        "participle": "ceyyātta"
+    - lemma: "ഇല്ലാത്ത കാര്യങ്ങൾ പറഞ്ഞുണ്ടാക്കരുത്"
+      key: "non-existent"
+      reading: "illātta kāryaṅṅaḷ paṟaññuṇṭākkarut"
+      forms:
+        "participle": "ഇല്ലാത്ത"
+      readings:
+        "participle": "illātta"
+    - lemma: "അവരോട് പറയേണ്ട കാര്യങ്ങൾ എന്തൊക്കെയാണ്"
+      key: "to-be-told"
+      reading: "avarōṭ paṟayēṇṭa kāryaṅṅaḷ entokkeyāṇ"
+      forms:
+        "participle": "പറയേണ്ട"
+      readings:
+        "participle": "paṟayēṇṭa"
+    - lemma: "ഗുണമില്ലാത്ത ഭക്ഷണം കഴിക്കരുത്"
+      key: "no-quality"
+      reading: "guṇamillātta bhakṣaṇaṁ kaḻikkarut"
+      forms:
+        "participle": "ഗുണമില്ലാത്ത"
+      readings:
+        "participle": "guṇamillātta"
+    - lemma: "ഉള്ള കാര്യം പറയാൻ എന്തിനാണ് പേടിക്കുന്നത്"
+      key: "real"
+      reading: "uḷḷa kāryaṁ paṟayāṉ entināṇ pēṭikkunnat"
+      forms:
+        "participle": "ഉള്ള"
+      readings:
+        "participle": "uḷḷa"

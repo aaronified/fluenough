@@ -1,0 +1,35 @@
+schema: 1
+id: "ml-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["kaal", "kaatti"]
+  entries:
+    - lemma: "അവൻ"
+      key: "avan"
+      reading: "avaṉ"
+      forms:
+        "kaal": "അവനെക്കാൾ"
+        "kaatti": "അവനെക്കാട്ടി"
+      readings:
+        "kaal": "avanekkāḷ"
+        "kaatti": "avanekkāṭṭi"
+    - lemma: "ആയിരം നൂറിനെക്കാൾ പത്തിരട്ടി വലുതാണ്"
+      key: "thousand-hundred"
+      reading: "āyiraṁ nūṟinekkāḷ pattiraṭṭi valutāṇ"
+      forms:
+        "kaal": "നൂറിനെക്കാൾ"
+        "kaatti": null
+      readings:
+        "kaal": "nūṟinekkāḷ"
+    - lemma: "സാഹചര്യങ്ങളെ പഴിക്കുന്നതിനേക്കാൾ നല്ലത് പരിഹാരം കണ്ടെത്തുകയാണ്"
+      key: "solution"
+      reading: "sāhacaryaṅṅaḷe paḻikkunnatinēkkāḷ nallat parihāraṁ kaṇṭettukayāṇ"
+      forms:
+        "kaal": "പഴിക്കുന്നതിനേക്കാൾ"
+        "kaatti": null
+      readings:
+        "kaal": "paḻikkunnatinēkkāḷ"

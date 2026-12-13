@@ -1,0 +1,43 @@
+schema: 1
+id: "ml-grammar-verbal-participle"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["after", "perfect"]
+  entries:
+    - lemma: "പോകുക"
+      key: "pokuka"
+      reading: "pōkuka"
+      forms:
+        "after": "പോയിട്ട്"
+        "perfect": "പോയിട്ടുണ്ട്"
+      readings:
+        "after": "pōyiṭṭ"
+        "perfect": "pōyiṭṭuṇṭ"
+    - lemma: "അനന്തരം സ്തോത്രം ചെയ്തിട്ട് അവർ സൈത്തുകളുടെ മലയിലേക്ക് പുറപ്പെട്ടു"
+      key: "praise"
+      reading: "anantaraṁ stōtraṁ ceytiṭṭ avar saittukaḷuṭe malayilēkk puṟappeṭṭu"
+      forms:
+        "after": "ചെയ്തിട്ട്"
+        "perfect": null
+      readings:
+        "after": "ceytiṭṭ"
+    - lemma: "ഞാൻ ഒന്ന് കത്തിച്ചിട്ട് വരാം"
+      key: "smoke"
+      reading: "ñāṉ onn katticciṭṭ varāṁ"
+      forms:
+        "after": "കത്തിച്ചിട്ട്"
+        "perfect": null
+      readings:
+        "after": "katticciṭṭ"
+    - lemma: "ഞാൻ അവിടെ പണിയെടുത്തിട്ടുണ്ട്"
+      key: "worked"
+      reading: "ñāṉ aviṭe paṇiyeṭuttiṭṭuṇṭ"
+      forms:
+        "after": null
+        "perfect": "പണിയെടുത്തിട്ടുണ്ട്"
+      readings:
+        "perfect": "paṇiyeṭuttiṭṭuṇṭ"
