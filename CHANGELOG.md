@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.6] - 2026-12-13
+
 - **Downloads keep going when you leave the app.** Decks, dictionaries and speech packs carry on in the background, and a dropped connection is retried for a few seconds before the download gives up.
 
 ## [0.15.5] - 2026-12-11
