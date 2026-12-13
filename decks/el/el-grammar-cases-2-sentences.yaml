@@ -5,6 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
 license: "CC-BY-SA-4.0"
+source: "Greek sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Greek sentence ids #2196010, #11353100, #4513648, #11164467, #3040086, #11164104, #2291005, #11125610, #11154784, #6855886, #11900893, #11154309, #5364961, #2950408, #3335555, #9930269, #5602458, #5315681, #2684025, #5485752, #7774595, #10673360, #10673357, #11229214, #2051830, #11134297; English translations are Tatoeba's."
 tags: ["grammar", "unreviewed"]
 cards:
   - id: "el-4500"
@@ -15,7 +16,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Η", base: "ο", reading: "o" }, { word: "τιμή", ref: "el-2807" }, { word: "του", base: "ο", reading: "o" }, { word: "καφέ", ref: "el-2746" }, { word: "έπεσε", ref: "el-2429" }]
-    source: "tatoeba:2196010"
   - id: "el-4501"
     target: "Είμαι φίλος του αδελφού σου."
     reading: "Eímai fílos tou adelfoú sou."
@@ -24,7 +24,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είμαι", ref: "el-1804" }, { word: "φίλος", ref: "el-1522" }, { word: "του", base: "ο", reading: "o" }, { word: "αδελφού", ref: "el-1507" }, { word: "σου", ref: "el-1408" }]
-    source: "tatoeba:11353100"
   - id: "el-4502"
     target: "Έχασα το κλειδί του αυτοκινήτου."
     reading: "Échasa to kleidí tou aftokinítou."
@@ -33,7 +32,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Έχασα", ref: "el-2401" }, { word: "το", base: "ο", reading: "o" }, { word: "κλειδί", ref: "el-3406" }, { word: "του", base: "ο", reading: "o" }, { word: "αυτοκινήτου", ref: "el-3100" }]
-    source: "tatoeba:4513648"
   - id: "el-4503"
     target: "Ποια είναι η ηλικία του ελέφαντα;"
     reading: "Poia eínai i ilikía tou eléfanta;"
@@ -42,7 +40,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Ποια", ref: "el-1313" }, { word: "είναι", ref: "el-1804" }, { word: "η", base: "ο", reading: "o" }, { word: "ηλικία", ref: "el-1708" }, { word: "του", base: "ο", reading: "o" }, { word: "ελέφαντα", ref: "el-3715" }]
-    source: "tatoeba:11164467"
   - id: "el-4504"
     target: "Ξέρω το όνομα αυτού του κοριτσιού."
     reading: "Xéro to ónoma aftoú tou koritsioú."
@@ -51,7 +48,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Ξέρω", ref: "el-1815" }, { word: "το", base: "ο", reading: "o" }, { word: "όνομα", ref: "el-1700" }, { word: "αυτού", ref: "el-1400" }, { word: "του", base: "ο", reading: "o" }, { word: "κοριτσιού", ref: "el-0418" }]
-    source: "tatoeba:3040086"
   - id: "el-4505"
     target: "Η νύχτα είναι το τέλος της ημέρας."
     reading: "I nýchta eínai to télos tis iméras."
@@ -60,7 +56,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Η", base: "ο", reading: "o" }, { word: "νύχτα", ref: "el-2211" }, { word: "είναι", ref: "el-1804" }, { word: "το", base: "ο", reading: "o" }, { word: "τέλος", ref: "el-1311" }, { word: "της", base: "ο", reading: "o" }, { word: "ημέρας", ref: "el-2203" }]
-    source: "tatoeba:11164104"
   - id: "el-4506"
     target: "Αυτό είναι το σπίτι του πατέρα μου."
     reading: "Aftó eínai to spíti tou patéra mou."
@@ -69,7 +64,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Αυτό", ref: "el-1400" }, { word: "είναι", ref: "el-1804" }, { word: "το", base: "ο", reading: "o" }, { word: "σπίτι", ref: "el-3338" }, { word: "του", base: "ο", reading: "o" }, { word: "πατέρα", ref: "el-1502" }, { word: "μου", ref: "el-1407" }]
-    source: "tatoeba:2291005"
   - id: "el-4507"
     target: "Οι δρόμοι της πόλης είναι βρώμικες."
     reading: "Oi drómoi tis pólis eínai vrómikes."
@@ -78,7 +72,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Οι", base: "ο", reading: "o" }, { word: "δρόμοι", ref: "el-2303" }, { word: "της", base: "ο", reading: "o" }, { word: "πόλης", ref: "el-2302" }, { word: "είναι", ref: "el-1804" }, { word: "βρώμικες", ref: "el-2125" }]
-    source: "tatoeba:11125610"
   - id: "el-4508"
     target: "Ξέρεις το παιδί αυτής της γυναίκας."
     reading: "Xéreis to paidí aftís tis gynaíkas."
@@ -87,7 +80,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Ξέρεις", ref: "el-1815" }, { word: "το", base: "ο", reading: "o" }, { word: "παιδί", ref: "el-1506" }, { word: "αυτής", ref: "el-1400" }, { word: "της", base: "ο", reading: "o" }, { word: "γυναίκας", ref: "el-1510" }]
-    source: "tatoeba:11154784"
   - id: "el-4509"
     target: "Αυτή είναι η κάμερα της αδελφής μου."
     reading: "Aftí eínai i kámera tis adelfís mou."
@@ -96,7 +88,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Αυτή", ref: "el-1401" }, { word: "είναι", ref: "el-1804" }, { word: "η", base: "ο", reading: "o" }, { word: "κάμερα", ref: "el-3414" }, { word: "της", base: "ο", reading: "o" }, { word: "αδελφής", ref: "el-1508" }, { word: "μου", ref: "el-1407" }]
-    source: "tatoeba:6855886"
   - id: "el-4510"
     target: "Ποιο είναι το νόμισμα της χώρας σας;"
     reading: "Poio eínai to nómisma tis chóras sas;"
@@ -105,7 +96,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Ποιο", ref: "el-1313" }, { word: "είναι", ref: "el-1804" }, { word: "το", base: "ο", reading: "o" }, { word: "νόμισμα", ref: "el-3433" }, { word: "της", base: "ο", reading: "o" }, { word: "χώρας", ref: "el-1709" }, { word: "σας", ref: "el-1412" }]
-    source: "tatoeba:11900893"
   - id: "el-4511"
     target: "Πού είναι η μητέρα αυτών των παιδιών;"
     reading: "Poú eínai i mitéra aftón ton paidión;"
@@ -114,7 +104,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Πού", ref: "el-1302" }, { word: "είναι", ref: "el-1804" }, { word: "η", base: "ο", reading: "o" }, { word: "μητέρα", ref: "el-1500" }, { word: "αυτών", ref: "el-1400" }, { word: "των", base: "ο", reading: "o" }, { word: "παιδιών", ref: "el-1506" }]
-    source: "tatoeba:11154309"
   - id: "el-4512"
     target: "Οι μισθοί των δασκάλων είναι πολύ χαμηλοί."
     reading: "Oi misthoí ton daskálon eínai polý chamiloí."
@@ -123,7 +112,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Οι", base: "ο", reading: "o" }, { word: "μισθοί", ref: "el-2503" }, { word: "των", base: "ο", reading: "o" }, { word: "δασκάλων", ref: "el-2509" }, { word: "είναι", ref: "el-1804" }, { word: "πολύ", ref: "el-0010" }, { word: "χαμηλοί", ref: "el-2145" }]
-    source: "tatoeba:5364961"
   - id: "el-4513"
     target: "Έχω ξεχάσει ήδη το πρόσωπο της γιαγιάς μου."
     reading: "Écho xechásei ídi to prósopo tis yayás mou."
@@ -132,7 +120,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Έχω", ref: "el-1843" }, { word: "ξεχάσει", ref: "el-2407" }, { word: "ήδη", ref: "el-1906" }, { word: "το", base: "ο", reading: "o" }, { word: "πρόσωπο", ref: "el-3215" }, { word: "της", base: "ο", reading: "o" }, { word: "γιαγιάς", ref: "el-1511" }, { word: "μου", ref: "el-1407" }]
-    source: "tatoeba:2950408"
   - id: "el-4514"
     target: "Ο αδελφός του πατέρα μου είναι ο θείος μου."
     reading: "O adelfós tou patéra mou eínai o theíos mou."
@@ -141,7 +128,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "αδελφός", ref: "el-1507" }, { word: "του", base: "ο", reading: "o" }, { word: "πατέρα", ref: "el-1502" }, { word: "μου", ref: "el-1407" }, { word: "είναι", ref: "el-1804" }, { word: "θείος", ref: "el-1513" }]
-    source: "tatoeba:3335555"
   - id: "el-4515"
     target: "Μένω στο σπίτι του αδελφού μου."
     reading: "Méno sto spíti tou adelfoú mou."
@@ -150,7 +136,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Μένω", ref: "el-1703" }, { word: "στο", base: "σε", reading: "se" }, { word: "σπίτι", ref: "el-3338" }, { word: "του", base: "ο", reading: "o" }, { word: "αδελφού", ref: "el-1507" }, { word: "μου", ref: "el-1407" }]
-    source: "tatoeba:9930269"
   - id: "el-4516"
     target: "Η στάση του λεωφορείου είναι κοντά στο σχολείο μας."
     reading: "I stási tou leoforeíou eínai kontá sto scholeío mas."
@@ -159,7 +144,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Η", base: "ο", reading: "o" }, { word: "στάση", ref: "el-3110" }, { word: "του", base: "ο", reading: "o" }, { word: "λεωφορείου", ref: "el-3101" }, { word: "είναι", ref: "el-1804" }, { word: "κοντά", ref: "el-1921" }, { word: "στο", base: "σε", reading: "se" }, { word: "σχολείο", ref: "el-3300" }, { word: "μας", ref: "el-1411" }]
-    source: "tatoeba:5602458"
   - id: "el-4517"
     target: "Το νερό του ποταμιού δεν είναι καλό."
     reading: "To neró tou potamioú den eínai kaló."
@@ -168,7 +152,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "νερό", ref: "el-0008" }, { word: "του", base: "ο", reading: "o" }, { word: "ποταμιού", ref: "el-3309" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", ref: "el-1804" }, { word: "καλό", ref: "el-0009" }]
-    source: "tatoeba:5315681"
   - id: "el-4518"
     target: "Γεια σου, φίλε!"
     reading: "Ya sou, fíle!"
@@ -177,7 +160,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Γεια", ref: "el-0003" }, { word: "σου", ref: "el-1408" }, { word: "φίλε", ref: "el-1522" }]
-    source: "tatoeba:2684025"
   - id: "el-4519"
     target: "Γεια σας, παιδιά."
     reading: "Ya sas, paidiá."
@@ -186,7 +168,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Γεια", ref: "el-0003" }, { word: "σας", ref: "el-1412" }, { word: "παιδιά", ref: "el-1506" }]
-    source: "tatoeba:5485752"
   - id: "el-4520"
     target: "Είστε γιατρός, κύριε;"
     reading: "Eíste yiatrós, kýrie;"
@@ -195,7 +176,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είστε", ref: "el-1804" }, { word: "γιατρός", ref: "el-2507" }, { word: "κύριε", ref: "el-0419" }]
-    source: "tatoeba:7774595"
   - id: "el-4521"
     target: "Είναι σοβαρό, γιατρέ;"
     reading: "Eínai sovaró, yiatré;"
@@ -204,7 +184,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είναι", ref: "el-1804" }, { word: "σοβαρό", ref: "el-2127" }, { word: "γιατρέ", ref: "el-2507" }]
-    source: "tatoeba:10673360"
   - id: "el-4522"
     target: "Είναι κάτι σοβαρό, γιατρέ;"
     reading: "Eínai káti sovaró, yiatré;"
@@ -213,7 +192,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είναι", ref: "el-1804" }, { word: "κάτι", ref: "el-1420" }, { word: "σοβαρό", ref: "el-2127" }, { word: "γιατρέ", ref: "el-2507" }]
-    source: "tatoeba:10673357"
   - id: "el-4523"
     target: "Τι είναι αυτό, γιε μου;"
     reading: "Ti eínai aftó, yie mou;"
@@ -222,7 +200,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Τι", ref: "el-1301" }, { word: "είναι", ref: "el-1804" }, { word: "αυτό", ref: "el-1400" }, { word: "γιε", ref: "el-1504" }, { word: "μου", ref: "el-1407" }]
-    source: "tatoeba:11229214"
   - id: "el-4524"
     target: "Γεια σου, φίλε μου. Τι κάνεις;"
     reading: "Ya sou, fíle mou. Ti káneis;"
@@ -231,7 +208,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Γεια", ref: "el-0003" }, { word: "σου", ref: "el-1408" }, { word: "φίλε", ref: "el-1522" }, { word: "μου", ref: "el-1407" }, { word: "Τι", ref: "el-1301" }, { word: "κάνεις", ref: "el-1800" }]
-    source: "tatoeba:2051830"
   - id: "el-4525"
     target: "Πού είναι η μητέρα σου, αγόρι;"
     reading: "Poú eínai i mitéra sou, agóri;"
@@ -240,4 +216,3 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Πού", ref: "el-1302" }, { word: "είναι", ref: "el-1804" }, { word: "η", base: "ο", reading: "o" }, { word: "μητέρα", ref: "el-1500" }, { word: "σου", ref: "el-1408" }, { word: "αγόρι", ref: "el-0417" }]
-    source: "tatoeba:11134297"
