@@ -1,0 +1,29 @@
+schema: 1
+id: "it-en-grammar-passive"
+kind: "layer"
+core: "it-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive"
+license: "CC-BY-SA-4.0"
+description: "The passive of ten transitive verbs with essere and venire, in five patterns for a masculine singular subject: forms of essere and venire from Wiktionary's tables joined to the past participle, as Wikipedia's page on Italian grammar describes. Not yet checked by an Italian speaker: please report any mistake."
+pattern:
+  name: "The passive voice"
+  slot_name: "pattern"
+  slots:
+    "essere": "is ... (essere + participle)"
+    "venire": "is ... (venire + participle)"
+    "essere-perfetto": "has been (essere stato + participle)"
+    "fu": "was ... (fu + participle)"
+    "venne": "was ... (venne + participle)"
+  entries:
+    "aprire": "to open"
+    "chiudere": "to close; to shut"
+    "vedere": "to see"
+    "comprare": "to buy"
+    "trovare": "to find"
+    "scrivere": "to write"
+    "leggere": "to read"
+    "portare": "to bring; to carry"
+    "chiamare": "to call"
+    "pagare": "to pay"
+  notes: "The passive of a transitive verb is a form of essere or venire plus the past participle (Wikipedia's page on Italian grammar). Essere is used in the perfective and prospective aspects, venire in the progressive or habitual aspect, and either essere or venire in the perfective: Il cancello è stato appena aperto, the gate has just been opened; Il cancello sta per essere aperto, the gate is about to be opened; Il cancello sta venendo aperto in questo momento, the gate is being opened right now; Il cancello viene aperto ogni giorno, the gate is opened every day; Il cancello fu or venne aperto in fretta, the gate was quickly opened. The past participle agrees with the subject, as it does after essere in any compound tense: Queste mele sono state comprate da loro, these apples have been bought by them, against Essi hanno comprato queste mele, they bought these apples. The table shows a masculine singular subject. The agent is introduced with da. Sources: Wikipedia's page on Italian grammar (the sentences above and the rule), and Wiktionary's tables for the forms of essere, venire and each participle (kaikki.org extract, 2026-12-13)."

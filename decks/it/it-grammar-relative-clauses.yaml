@@ -1,0 +1,24 @@
+schema: 1
+id: "it-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "it", iso639_3: "ita", name: "Italian", script: "latin", tts: "it-IT", icon: "It" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/Italian_grammar"
+pattern:
+  slots: ["nominative-accusative", "genitive", "dative", "instrumental"]
+  entries:
+    - lemma: "che"
+      key: "che-cui"
+      ipa: "ke"
+      forms:
+        "nominative-accusative": "che"
+        "genitive": "di cui"
+        "dative": "a cui"
+        "instrumental": "con cui"
+      ipas:
+        "nominative-accusative": "ke"
+        "genitive": "di kui"
+        "dative": "a kui"
+        "instrumental": "kon kui"

@@ -1,0 +1,31 @@
+schema: 1
+id: "it-en-grammar-compound-tenses"
+kind: "layer"
+core: "it-grammar-compound-tenses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The compound tenses"
+license: "CC-BY-SA-4.0"
+description: "Four compound tenses (past perfect, future perfect, past conditional, past perfect subjunctive) of thirteen verbs in the first person singular: the auxiliary from Wiktionary's tables joined to the past participle. Not yet checked by an Italian speaker: please report any mistake."
+pattern:
+  name: "The compound tenses"
+  slot_name: "tense"
+  slots:
+    "trapassato-prossimo": "past perfect, I had ..."
+    "futuro-anteriore": "future perfect, I will have ..."
+    "condizionale-passato": "past conditional, I would have ..."
+    "congiuntivo-trapassato": "past perfect subjunctive, (that) I had ..."
+  entries:
+    "amare": "to love; to like (with avere)"
+    "parlare": "to talk; to speak (with avere)"
+    "vedere": "to see (with avere)"
+    "capire": "to understand (with avere)"
+    "finire": "to finish; to end (with avere)"
+    "mangiare": "to eat (with avere)"
+    "fare": "to do; to make (with avere)"
+    "dire": "to say; to tell (with avere)"
+    "arrivare": "to arrive; to reach (with essere)"
+    "andare": "to go (with essere)"
+    "partire": "to leave; to depart (with essere)"
+    "tornare": "to return; to come back (with essere)"
+    "venire": "to come (with essere)"
+  notes: "Every compound tense is the same as the present perfect, with the auxiliary in another tense (Wikipedia's page on Italian conjugation). Past perfect (trapassato prossimo): the auxiliary in the imperfect, for something done before another activity: avevo amato, ero arrivato/-a; it translates 'had eaten', 'had seen'. Future perfect (futuro anteriore): the auxiliary in the future, for events that will have happened before something else in the future: avrò amato, sarò arrivato/-a. Past conditional (condizionale passato): the auxiliary in the conditional, for events that would, could or should have happened: avrei amato, sarei arrivato/-a. Pluperfect subjunctive (congiuntivo trapassato): the auxiliary in the imperfect subjunctive: che avessi amato, che fossi arrivato/-a. The table shows the first person singular, with the masculine participle for the verbs that take essere; with essere the participle agrees with the subject. Wikipedia's page on Italian grammar also lists the 'I would have done' reading of avrei fatto and the 'I will have done' or 'I may have done' reading of avrò fatto. The auxiliary forms come from Wiktionary's tables for avere and essere, and the participles from each verb's table. Sources: Wikipedia's page on Italian conjugation and the page on Italian grammar."

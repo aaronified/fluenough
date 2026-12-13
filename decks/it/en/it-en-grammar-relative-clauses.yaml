@@ -1,0 +1,19 @@
+schema: 1
+id: "it-en-grammar-relative-clauses"
+kind: "layer"
+core: "it-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Relative pronouns: che and cui"
+license: "CC-BY-SA-4.0"
+description: "The relative pronoun che and its forms with di, a and con (di cui, a cui, con cui), from the table of relative pronouns on Wikipedia's page on Italian grammar, with the sourced examples in the notes. Not yet checked by an Italian speaker: please report any mistake."
+pattern:
+  name: "The relative pronouns"
+  slot_name: "case"
+  slots:
+    "nominative-accusative": "who, whom, which, that (subject or object)"
+    "genitive": "of whom, of which (di cui)"
+    "dative": "to whom, to which (a cui)"
+    "instrumental": "with whom, with which (con cui)"
+  entries:
+    "che-cui": "who, whom, which, that (relative pronoun)"
+  notes: "A relative pronoun joins a clause to the noun before it. Che stands for the subject or the object (non-prepositional): il ragazzo che ho visto, the boy I saw (Wikipedia's page on Italian conjugation). With a preposition, cui is used: di cui for 'of whom, of which', a cui for 'to whom', con cui for 'with whom'; cui alone, with no preposition, is also the dative (Wikipedia's page on Italian grammar, table of relative pronouns). Examples with the translations the sources give: Ecco i ragazzi di cui parlavo, Here come the boys I was talking about (Wiktionary, cui); L'unica persona cui confessai tutti i miei segreti adesso mi odia, The only person to whom I confessed all my secrets now hates me (Wikipedia). Cui also means 'whose': it always stands between the article and the noun, as in la donna il cui nome ho scordato, the woman whose name I've forgotten, and la donna le cui amiche sono incinte, the woman whose friends are pregnant (Wiktionary, cui; Wikipedia gives the same position for the possessive: il cui sguardo, la cui fama). Che and cui can always be replaced with il quale or la quale, which agree in gender and are always stressed (Wikipedia's page on Italian grammar). Sources: Wikipedia's page on Italian grammar, section Pronouns, and the Wiktionary entry for cui. This unit is thin: the sources give the forms and a handful of examples, not the other relative words (chi, quanto, dove)."
