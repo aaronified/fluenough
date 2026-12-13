@@ -1,0 +1,67 @@
+# Sources read: the English Wikipedia page "Russian grammar" and the entries of the English Wiktionary (CC BY-SA), whose tables give every form.
+schema: 1
+id: "ru-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nom-m", "nom-f", "nom-n", "nom-pl", "gen-m", "gen-f", "gen-pl"]
+  entries:
+    - lemma: "который"
+      key: "kotory"
+      reading: "kotory"
+      ipa: "kɐˈtorɨj"
+      forms:
+        "nom-m": "который"
+        "nom-f": "которая"
+        "nom-n": "которое"
+        "nom-pl": "которые"
+        "gen-m": "которого"
+        "gen-f": "которой"
+        "gen-pl": "которых"
+      readings:
+        "nom-m": "kotory"
+        "nom-f": "kotoraya"
+        "nom-n": "kotoroye"
+        "nom-pl": "kotoryye"
+        "gen-m": "kotorogo"
+        "gen-f": "kotoroy"
+        "gen-pl": "kotorykh"
+      ipas:
+        "nom-m": "kɐˈtorɨj"
+        "nom-f": "kɐˈtorəjə"
+        "nom-n": "kɐˈtorəjə"
+        "nom-pl": "kɐˈtorɨjə"
+        "gen-m": "kɐˈtorəvə"
+        "gen-f": "kɐˈtorəj"
+        "gen-pl": "kɐˈtorɨx"
+    - lemma: "чей"
+      key: "chey"
+      reading: "chey"
+      ipa: "tɕej"
+      forms:
+        "nom-m": "чей"
+        "nom-f": "чья"
+        "nom-n": "чьё"
+        "nom-pl": "чьи"
+        "gen-m": "чьего"
+        "gen-f": "чьей"
+        "gen-pl": "чьих"
+      readings:
+        "nom-m": "chey"
+        "nom-f": "ch'ya"
+        "nom-n": "ch'yo"
+        "nom-pl": "ch'i"
+        "gen-m": "ch'yego"
+        "gen-f": "ch'yey"
+        "gen-pl": "ch'ikh"
+      ipas:
+        "nom-m": "tɕej"
+        "nom-f": "tɕja"
+        "nom-n": "tɕjo"
+        "nom-pl": "tɕi"
+        "gen-m": "tɕjɪˈvo"
+        "gen-f": "tɕjej"
+        "gen-pl": "tɕix"

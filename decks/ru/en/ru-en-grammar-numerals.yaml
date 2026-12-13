@@ -1,0 +1,26 @@
+schema: 1
+id: "ru-en-grammar-numerals"
+kind: "layer"
+core: "ru-grammar-numerals"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Numerals and cases"
+license: "CC-BY-SA-4.0"
+description: "Five numerals in the six cases, from Wiktionary's declension tables. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Numerals declined"
+  slot_name: "case"
+  slots:
+    "nominative": "nominative"
+    "genitive": "genitive"
+    "dative": "dative"
+    "accusative": "accusative (of things, not people)"
+    "instrumental": "instrumental"
+    "prepositional": "prepositional"
+  entries:
+    "dva": "two"
+    "tri": "three"
+    "chetyre": "four"
+    "pyat": "five"
+    "desyat": "ten"
+  notes: "Russian numerals are declined for case; the English Wikipedia page on Russian grammar notes that after один (odin) 'one' the noun is in the nominative (один (odin) рубль (rubl')) and after certain other numbers the noun is in the genitive plural (десять (desyat') рублей (rubley) 'ten rubles'). Wikipedia also lists the cardinal numerals from 0 to 10, among them два (dva), три (tri), четыре (chetyre), пять (pyat') and десять (desyat'). The forms in the table are those of the English Wiktionary entry of each numeral; the masculine is shown where a numeral has gender forms, and the accusative is the form Wiktionary gives for things; its table gives a separate accusative for people. An empty cell means Wiktionary gives no separate form. Sources: English Wikipedia, Russian grammar, section Numerals; the English Wiktionary entry of each numeral."

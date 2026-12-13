@@ -1,0 +1,30 @@
+schema: 1
+id: "ru-en-grammar-comparison"
+kind: "layer"
+core: "ru-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Comparing: bigger, best"
+license: "CC-BY-SA-4.0"
+description: "Twelve adjectives with the comparative and, where Wiktionary gives it, the superlative. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Degrees of comparison"
+  slot_name: "degree"
+  slots:
+    "positive": "positive"
+    "comparative": "comparative (more, -er)"
+    "superlative": "superlative (most, -est), where Wiktionary gives one"
+  entries:
+    "khoroshiy": "good, nice, fine"
+    "bolshoy": "big, large, great"
+    "novy": "new"
+    "dorogoy": "dear, precious"
+    "dobry": "good"
+    "stary": "old"
+    "tsely": "whole, entire"
+    "plokhoy": "bad"
+    "polny": "full, complete"
+    "molodoy": "young"
+    "bely": "white"
+    "krasny": "red"
+  notes: "Comparative and superlative forms are usual only for qualitative adjectives, says the English Wikipedia page on Russian grammar. Most synthetic comparatives add -ее (yee) or -ей (yey) to the stem: красный (krasny) 'red', краснее (krasnee) 'redder'; a few are irregular and decline like adjectives: большой (bolshoy) 'big', больший (bolshiy) 'bigger', хороший (khoroshiy) 'good', лучший (luchshiy) 'better'. An alternative is to put более (bolee) 'more' or менее (menee) 'less' before the adjective, and самый (samy) 'most' for the superlative: добрый (dobry), более (bolee) добрый (dobry), самый (samy) добрый (dobry). The comparative and superlative in the table are those the English Wiktionary entry of each adjective gives; Wiktionary writes an optional prefix in brackets (по (po)- for the comparative, наи (nai)- for the superlative), which is left out here. An empty cell means Wiktionary gives no such form. Sources: English Wikipedia, Russian grammar, section Comparison of adjectives; the English Wiktionary entry of each adjective."

@@ -1,0 +1,163 @@
+# Sources read: the English Wikipedia page "Russian grammar" and the entries of the English Wiktionary (CC BY-SA), whose tables give every form.
+schema: 1
+id: "ru-grammar-conditional"
+part: "core"
+kind: "grammar"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["m", "f", "n", "pl"]
+  entries:
+    - lemma: "делать"
+      key: "delat"
+      reading: "delat'"
+      ipa: "ˈdʲelətʲ"
+      forms:
+        "m": "он бы делал"
+        "f": "она бы делала"
+        "n": "оно бы делало"
+        "pl": "они бы делали"
+      readings:
+        "m": "on by delal"
+        "f": "ona by delala"
+        "n": "ono by delalo"
+        "pl": "oni by delali"
+      ipas:
+        "m": "on bɨ ˈdʲeləl"
+        "f": "ɐˈna bɨ ˈdʲelələ"
+        "n": "ɐˈno bɨ ˈdʲelələ"
+        "pl": "ɐˈnʲi bɨ ˈdʲeləlʲɪ"
+    - lemma: "знать"
+      key: "znat"
+      reading: "znat'"
+      ipa: "znatʲ"
+      forms:
+        "m": "он бы знал"
+        "f": "она бы знала"
+        "n": "оно бы знало"
+        "pl": "они бы знали"
+      readings:
+        "m": "on by znal"
+        "f": "ona by znala"
+        "n": "ono by znalo"
+        "pl": "oni by znali"
+      ipas:
+        "m": "on bɨ znal"
+        "f": "ɐˈna bɨ ˈznalə"
+        "n": "ɐˈno bɨ ˈznalə"
+        "pl": "ɐˈnʲi bɨ ˈznalʲɪ"
+    - lemma: "найти"
+      key: "nayti"
+      reading: "nayti"
+      ipa: "nɐjˈtʲi"
+      forms:
+        "m": "он бы нашёл"
+        "f": "она бы нашла"
+        "n": "оно бы нашло"
+        "pl": "они бы нашли"
+      readings:
+        "m": "on by nashyol"
+        "f": "ona by nashla"
+        "n": "ono by nashlo"
+        "pl": "oni by nashli"
+      ipas:
+        "m": "on bɨ nɐˈʂol"
+        "f": "ɐˈna bɨ nɐˈʂla"
+        "n": "ɐˈno bɨ nɐˈʂlo"
+        "pl": "ɐˈnʲi bɨ nɐˈʂlʲi"
+    - lemma: "говорить"
+      key: "govorit"
+      reading: "govorit'"
+      ipa: "ɡəvɐˈrʲitʲ"
+      forms:
+        "m": "он бы говорил"
+        "f": "она бы говорила"
+        "n": "оно бы говорило"
+        "pl": "они бы говорили"
+      readings:
+        "m": "on by govoril"
+        "f": "ona by govorila"
+        "n": "ono by govorilo"
+        "pl": "oni by govorili"
+      ipas:
+        "m": "on bɨ ɡəvɐˈrʲil"
+        "f": "ɐˈna bɨ ɡəvɐˈrʲilə"
+        "n": "ɐˈno bɨ ɡəvɐˈrʲilə"
+        "pl": "ɐˈnʲi bɨ ɡəvɐˈrʲilʲɪ"
+    - lemma: "идти"
+      key: "idti"
+      reading: "idti"
+      ipa: "ɪtˈtʲi"
+      forms:
+        "m": "он бы шёл"
+        "f": "она бы шла"
+        "n": "оно бы шло"
+        "pl": "они бы шли"
+      readings:
+        "m": "on by shyol"
+        "f": "ona by shla"
+        "n": "ono by shlo"
+        "pl": "oni by shli"
+      ipas:
+        "m": "on bɨ ʂol"
+        "f": "ɐˈna bɨ ʂla"
+        "n": "ɐˈno bɨ ʂlo"
+        "pl": "ɐˈnʲi bɨ ʂlʲi"
+    - lemma: "видеть"
+      key: "videt"
+      reading: "videt'"
+      ipa: "ˈvʲidʲɪtʲ"
+      forms:
+        "m": "он бы видел"
+        "f": "она бы видела"
+        "n": "оно бы видело"
+        "pl": "они бы видели"
+      readings:
+        "m": "on by videl"
+        "f": "ona by videla"
+        "n": "ono by videlo"
+        "pl": "oni by videli"
+      ipas:
+        "m": "on bɨ ˈvʲidʲɪl"
+        "f": "ɐˈna bɨ ˈvʲidʲɪlə"
+        "n": "ɐˈno bɨ ˈvʲidʲɪlə"
+        "pl": "ɐˈnʲi bɨ ˈvʲidʲɪlʲɪ"
+    - lemma: "жить"
+      key: "zhit"
+      reading: "zhit'"
+      ipa: "ʐɨtʲ"
+      forms:
+        "m": "он бы жил"
+        "f": "она бы жила"
+        "n": "оно бы жило"
+        "pl": "они бы жили"
+      readings:
+        "m": "on by zhil"
+        "f": "ona by zhila"
+        "n": "ono by zhilo"
+        "pl": "oni by zhili"
+      ipas:
+        "m": "on bɨ ʐɨl"
+        "f": "ɐˈna bɨ ʐɨˈla"
+        "n": "ɐˈno bɨ ˈʐɨlə"
+        "pl": "ɐˈnʲi bɨ ˈʐɨlʲɪ"
+    - lemma: "работать"
+      key: "rabotat"
+      reading: "rabotat'"
+      ipa: "rɐˈbotətʲ"
+      forms:
+        "m": "он бы работал"
+        "f": "она бы работала"
+        "n": "оно бы работало"
+        "pl": "они бы работали"
+      readings:
+        "m": "on by rabotal"
+        "f": "ona by rabotala"
+        "n": "ono by rabotalo"
+        "pl": "oni by rabotali"
+      ipas:
+        "m": "on bɨ rɐˈbotəl"
+        "f": "ɐˈna bɨ rɐˈbotələ"
+        "n": "ɐˈno bɨ rɐˈbotələ"
+        "pl": "ɐˈnʲi bɨ rɐˈbotəlʲɪ"

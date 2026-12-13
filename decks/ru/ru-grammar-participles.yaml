@@ -1,0 +1,179 @@
+# Sources read: the English Wikipedia page "Russian grammar" and the entries of the English Wiktionary (CC BY-SA), whose tables give every form.
+schema: 1
+id: "ru-grammar-participles"
+part: "core"
+kind: "grammar"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["active-present", "active-past", "passive-present", "passive-past"]
+  entries:
+    - lemma: "делать"
+      key: "delat"
+      reading: "delat'"
+      ipa: "ˈdʲelətʲ"
+      forms:
+        "active-present": "делающий"
+        "active-past": "делавший"
+        "passive-present": "делаемый"
+        "passive-past": "деланный"
+      readings:
+        "active-present": "delayushchiy"
+        "active-past": "delavshiy"
+        "passive-present": "delayemy"
+        "passive-past": "delanny"
+      ipas:
+        "active-present": "ˈdʲeləjʊɕːɪj"
+        "active-past": "ˈdʲeləfʂɨj"
+        "passive-present": "ˈdʲeləjəmɨj"
+        "passive-past": "ˈdʲelənːɨj"
+    - lemma: "знать"
+      key: "znat"
+      reading: "znat'"
+      ipa: "znatʲ"
+      forms:
+        "active-present": "знающий"
+        "active-past": "знавший"
+        "passive-present": "знаемый"
+        "passive-past": null
+      readings:
+        "active-present": "znayushchiy"
+        "active-past": "znavshiy"
+        "passive-present": "znayemy"
+      ipas:
+        "active-present": "ˈznajʊɕːɪj"
+        "active-past": "ˈznafʂɨj"
+        "passive-present": "ˈznajəmɨj"
+    - lemma: "говорить"
+      key: "govorit"
+      reading: "govorit'"
+      ipa: "ɡəvɐˈrʲitʲ"
+      forms:
+        "active-present": "говорящий"
+        "active-past": "говоривший"
+        "passive-present": "говоримый"
+        "passive-past": "говорённый"
+      readings:
+        "active-present": "govoryashchiy"
+        "active-past": "govorivshiy"
+        "passive-present": "govorimy"
+        "passive-past": "govoryonny"
+      ipas:
+        "active-present": "ɡəvɐˈrʲaɕːɪj"
+        "active-past": "ɡəvɐˈrʲifʂɨj"
+        "passive-present": "ɡəvɐˈrʲimɨj"
+        "passive-past": "ɡəvɐˈrʲonːɨj"
+    - lemma: "идти"
+      key: "idti"
+      reading: "idti"
+      ipa: "ɪtˈtʲi"
+      forms:
+        "active-present": "идущий"
+        "active-past": "шедший"
+        "passive-present": null
+        "passive-past": null
+      readings:
+        "active-present": "idushchiy"
+        "active-past": "shedshiy"
+      ipas:
+        "active-present": "ɪˈduɕːɪj"
+        "active-past": "ˈʂɛtʂɨj"
+    - lemma: "видеть"
+      key: "videt"
+      reading: "videt'"
+      ipa: "ˈvʲidʲɪtʲ"
+      forms:
+        "active-present": "видящий"
+        "active-past": "видевший"
+        "passive-present": "видимый"
+        "passive-past": "виденный"
+      readings:
+        "active-present": "vidyashchiy"
+        "active-past": "videvshiy"
+        "passive-present": "vidimy"
+        "passive-past": "videnny"
+      ipas:
+        "active-present": "ˈvʲidʲɪɕːɪj"
+        "active-past": "ˈvʲidʲɪfʂɨj"
+        "passive-present": "ˈvʲidʲɪmɨj"
+        "passive-past": "ˈvʲidʲɪnːɨj"
+    - lemma: "жить"
+      key: "zhit"
+      reading: "zhit'"
+      ipa: "ʐɨtʲ"
+      forms:
+        "active-present": "живущий"
+        "active-past": "живший"
+        "passive-present": null
+        "passive-past": null
+      readings:
+        "active-present": "zhivushchiy"
+        "active-past": "zhivshiy"
+      ipas:
+        "active-present": "ʐɨˈvuɕːɪj"
+        "active-past": "ˈʐɨfʂɨj"
+    - lemma: "работать"
+      key: "rabotat"
+      reading: "rabotat'"
+      ipa: "rɐˈbotətʲ"
+      forms:
+        "active-present": "работающий"
+        "active-past": "работавший"
+        "passive-present": null
+        "passive-past": null
+      readings:
+        "active-present": "rabotayushchiy"
+        "active-past": "rabotavshiy"
+      ipas:
+        "active-present": "rɐˈbotəjʊɕːɪj"
+        "active-past": "rɐˈbotəfʂɨj"
+    - lemma: "думать"
+      key: "dumat"
+      reading: "dumat'"
+      ipa: "ˈdumətʲ"
+      forms:
+        "active-present": "думающий"
+        "active-past": "думавший"
+        "passive-present": "думаемый"
+        "passive-past": "думанный"
+      readings:
+        "active-present": "dumayushchiy"
+        "active-past": "dumavshiy"
+        "passive-present": "dumayemy"
+        "passive-past": "dumanny"
+      ipas:
+        "active-present": "ˈduməjʊɕːɪj"
+        "active-past": "ˈduməfʂɨj"
+        "passive-present": "ˈduməjəmɨj"
+        "passive-past": "ˈdumənːɨj"
+    - lemma: "спать"
+      key: "spat"
+      reading: "spat'"
+      ipa: "spatʲ"
+      forms:
+        "active-present": "спящий"
+        "active-past": "спавший"
+        "passive-present": null
+        "passive-past": null
+      readings:
+        "active-present": "spyashchiy"
+        "active-past": "spavshiy"
+      ipas:
+        "active-present": "ˈspʲaɕːɪj"
+        "active-past": "ˈspafʂɨj"
+    - lemma: "ждать"
+      key: "zhdat"
+      reading: "zhdat'"
+      ipa: "ʐdatʲ"
+      forms:
+        "active-present": "ждущий"
+        "active-past": "ждавший"
+        "passive-present": null
+        "passive-past": null
+      readings:
+        "active-present": "zhdushchiy"
+        "active-past": "zhdavshiy"
+      ipas:
+        "active-present": "ˈʐduɕːɪj"
+        "active-past": "ˈʐdafʂɨj"

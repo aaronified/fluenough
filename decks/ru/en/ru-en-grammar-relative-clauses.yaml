@@ -1,0 +1,24 @@
+schema: 1
+id: "ru-en-grammar-relative-clauses"
+kind: "layer"
+core: "ru-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Which, whose: relative words"
+license: "CC-BY-SA-4.0"
+description: "Two relative and interrogative words, который (kotory) 'which, who' and чей (chey) 'whose', in the nominative and genitive, from Wiktionary. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Declined relative words"
+  slot_name: "form"
+  slots:
+    "nom-m": "nominative, masculine"
+    "nom-f": "nominative, feminine"
+    "nom-n": "nominative, neuter"
+    "nom-pl": "nominative, plural"
+    "gen-m": "genitive, masculine and neuter"
+    "gen-f": "genitive, feminine"
+    "gen-pl": "genitive, plural"
+  entries:
+    "kotory": "what, which"
+    "chey": "whose"
+  notes: "Wikipedia's page on Russian grammar lists the subordinating words of Russian (если (yesli) 'if', потому (potomu) что (chto) 'because', чтобы (chtoby) 'so that', хотя (khotya) 'although') and says Russian has fewer subordinate clauses than English because participles and adverbial participles often replace a relative pronoun with a verb. The relative and interrogative words который (kotory) 'which, who' and чей (chey) 'whose' are declined; the English Wiktionary entry of each word gives the table of forms shown here, with the gender forms and the plural. No sentence examples are given here, because none was found in a source read. Sources: English Wikipedia, Russian grammar, section Subordination; the English Wiktionary entries of the words."

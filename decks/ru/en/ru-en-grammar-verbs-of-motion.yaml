@@ -1,0 +1,29 @@
+schema: 1
+id: "ru-en-grammar-verbs-of-motion"
+kind: "layer"
+core: "ru-grammar-verbs-of-motion"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs of motion"
+license: "CC-BY-SA-4.0"
+description: "Eight pairs of verbs of motion, with the infinitive, the first person present and the masculine past of each, from Wiktionary. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Paired verbs of motion"
+  slot_name: "form"
+  slots:
+    "unidirectional": "one direction, one trip (infinitive)"
+    "multidirectional": "many directions, round trips, in general (infinitive)"
+    "uni-present": "I, one direction"
+    "multi-present": "I, multidirectional"
+    "uni-past": "he went, one direction"
+    "multi-past": "he went, multidirectional"
+  entries:
+    "idti": "to go"
+    "yekhat": "to go, to ride, to drive"
+    "bezhat": "to run, to be running"
+    "letet": "to fly, to be flying"
+    "plyt": "to swim, to float"
+    "nesti": "to bear, to bring, to carry"
+    "vezti": "to convey, to carry, to deliver, to transport"
+    "vesti": "to lead, to preside over, to chair"
+  notes: "Verbs of motion are a distinct class, says the English Wikipedia page on Russian grammar, and come in pairs of a unidirectional and a multidirectional verb. Unidirectional verbs describe motion in progress in one direction (Мы (My) идём (idyom) в (v) библиотеку (biblioteku) 'We are headed to the library'; Птицы (Ptitsy) летят (letyat) на (na) юг (yug) 'The birds are flying south'); multidirectional verbs describe motion in several directions, repeated or habitual motion, or the ability to move. Wikipedia's list of the unprefixed pairs includes бежать (bezhat') and бегать (begat') 'run', ехать (yekhat') and ездить (yezdit') 'go by vehicle', идти (idti) and ходить (khodit') 'go, walk', лететь (letet') and летать (letat') 'fly', нести (nesti) and носить (nosit') 'carry', плыть (plyt') and плавать (plavat') 'swim', везти (vezti) and возить (vozit') 'convey', вести (vesti) and водить (vodit') 'lead'. The forms in the table are those of the English Wiktionary entry of each verb. Sources: English Wikipedia, Russian grammar, section Verbs of motion; the English Wiktionary entry of each verb."

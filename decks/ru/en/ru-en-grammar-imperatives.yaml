@@ -1,0 +1,27 @@
+schema: 1
+id: "ru-en-grammar-imperatives"
+kind: "layer"
+core: "ru-grammar-imperatives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Commands: the imperative"
+license: "CC-BY-SA-4.0"
+description: "Ten verbs in the imperative, singular and plural, from Wiktionary's conjugation tables. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Imperative forms"
+  slot_name: "form"
+  slots:
+    "singular": "singular, to one person you address as ты (ty)"
+    "plural": "plural, or polite, to вы (vy)"
+  entries:
+    "delat": "to make, to do"
+    "znat": "to know: to be familiar with or accustomed to a person, place, or thing"
+    "nayti": "to find"
+    "govorit": "to speak, to talk"
+    "idti": "to go"
+    "zhit": "to live"
+    "rabotat": "to work"
+    "vzyat": "to take"
+    "dat": "to give"
+    "dumat": "to think"
+  notes: "The English Wikipedia page on Russian grammar says the second-person singular imperative is formed from the present-future base of most verbs by adding -и (i) (when the ending is stressed in the present-future, or the base ends in more than one consonant), -ь (') (unstressed ending, base of one consonant) or -й (y) (unstressed ending, base of a vowel). The plural, which is also the polite form used with вы (vy), is made by adding -те (te) to the singular: говорю (govoryu) 'I speak', говори (govori), говорите (govorite). The forms in the table are those of the English Wiktionary entry of each verb. Sources: English Wikipedia, Russian grammar, section Imperative mood; the English Wiktionary entry of each verb."
