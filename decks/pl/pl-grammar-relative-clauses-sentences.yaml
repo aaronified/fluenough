@@ -1,0 +1,97 @@
+# Polish B1 grammar unit pl-grammar-relative-clauses: sentences. Every sentence is a Tatoeba sentence (CC BY 2.0 FR, by the user named on its card) in which every word is a word the Polish course teaches; the relative pronouns are forms of the pronouns in pl-grammar-relative-clauses. Nothing is composed.
+schema: 1
+id: "pl-grammar-relative-clauses-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "pl-3760"
+    target: "Ona ma syna, który jest lekarzem."
+    ipa: "ˈɔna ma ˈsɨna ˈkturɨ jɛst lɛˈkaʐɛm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3871961 by jeedrek, translation #308726 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3871961)" }
+    bases: [{ word: "Ona", ref: "pl-1371" }, { word: "ma", ref: "pl-0520" }, { word: "syna", ref: "pl-1444" }, { word: "który", ref: "pl-1307" }, { word: "jest", ref: "pl-0400" }, { word: "lekarzem", ref: "pl-2146" }]
+  - id: "pl-3761"
+    target: "Ona ma wujka, który pracuje w banku."
+    ipa: "ˈɔna ma ˈvujka ˈkturɨ praˈtsujɛ f ˈbaŋku"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3871946 by jeedrek, translation #308740 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3871946)" }
+    bases: [{ word: "Ona", ref: "pl-1371" }, { word: "ma", ref: "pl-0520" }, { word: "wujka", ref: "pl-1457" }, { word: "który", ref: "pl-1307" }, { word: "pracuje", ref: "pl-1662" }, { word: "w", ref: "pl-2008" }, { word: "banku", ref: "pl-2704" }]
+  - id: "pl-3762"
+    target: "Kobieta, która mówi, jest wysoka."
+    ipa: "kɔˈbjɛta ˈktura ˈmuvi jɛst vɨˈsɔka"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11317693 by carlosalberto, translation #11317634 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11317693)" }
+    bases: [{ word: "Kobieta", ref: "pl-0465" }, { word: "która", ref: "pl-1307" }, { word: "mówi", ref: "pl-1657" }, { word: "jest", ref: "pl-0400" }, { word: "wysoka", ref: "pl-1877" }]
+  - id: "pl-3763"
+    target: "Ona jest kobietą, którą kocham."
+    ipa: "ˈɔna jɛst kɔˈbjɛtɔ̃ ˈkturɔ̃ ˈkɔxam"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11612576 by carlosalberto, translation #11612498 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11612576)" }
+    bases: [{ word: "Ona", ref: "pl-1371" }, { word: "jest", ref: "pl-0400" }, { word: "kobietą", ref: "pl-0465" }, { word: "którą", ref: "pl-1307" }, { word: "kocham", ref: "pl-1685" }]
+  - id: "pl-3764"
+    target: "To jest zegarek, który kupiłem."
+    ipa: "tɔ jɛst zɛˈɡarɛk ˈkturɨ kuˈpiwɛm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11301916 by carlosalberto, translation #11301870 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11301916)" }
+    bases: [{ word: "To", base: "to" }, { word: "jest", ref: "pl-0400" }, { word: "zegarek", ref: "pl-2782" }, { word: "który", ref: "pl-1307" }, { word: "kupiłem", ref: "pl-2076" }]
+  - id: "pl-3765"
+    target: "Gdzie są jabłka, które kupiłem?"
+    ipa: "ɡdʑɛ sɔ̃ ˈjabwka ˈkturɛ kuˈpiwɛm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11301018 by carlosalberto, translation #11300908 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11301018)" }
+    bases: [{ word: "Gdzie", ref: "pl-1302" }, { word: "są", ref: "pl-0400" }, { word: "jabłka", ref: "pl-2300" }, { word: "które", ref: "pl-1307" }, { word: "kupiłem", ref: "pl-2076" }]
+  - id: "pl-3766"
+    target: "To jest dom, w którym mieszkała."
+    ipa: "tɔ jɛst dɔm f ˈkturɨm mjɛʂˈkawa"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3937089 by jeedrek, translation #387559 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3937089)" }
+    bases: [{ word: "To", base: "to" }, { word: "jest", ref: "pl-0400" }, { word: "dom", ref: "pl-0460" }, { word: "w", ref: "pl-2008" }, { word: "którym", ref: "pl-1307" }, { word: "mieszkała", ref: "pl-1583" }]
+  - id: "pl-3767"
+    target: "Zrobiłem listę rzeczy, które muszę kupić."
+    ipa: "zrɔˈbiwɛm ˈlistɛ ˈʐɛtʂɨ ˈkturɛ ˈmuʂɛ ˈkupitɕ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #975952 by zipangu, translation #953918 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/975952)" }
+    bases: [{ word: "Zrobiłem", ref: "pl-2075" }, { word: "listę", ref: "pl-2363" }, { word: "rzeczy", ref: "pl-2770" }, { word: "które", ref: "pl-1307" }, { word: "muszę", ref: "pl-2071" }, { word: "kupić", ref: "pl-2076" }]
+  - id: "pl-3768"
+    target: "Jest wiele rzeczy, które musimy kupić."
+    ipa: "jɛst ˈvjɛlɛ ˈʐɛtʂɨ ˈkturɛ muˈɕimɨ ˈkupitɕ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9686825 by aurchykr, translation #9686814 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9686825)" }
+    bases: [{ word: "Jest", ref: "pl-0400" }, { word: "wiele", ref: "pl-1790" }, { word: "rzeczy", ref: "pl-2770" }, { word: "które", ref: "pl-1307" }, { word: "musimy", ref: "pl-2071" }, { word: "kupić", ref: "pl-2076" }]
+  - id: "pl-3769"
+    target: "On ma trzech synów, którzy zostali lekarzami."
+    ipa: "ɔn ma tʂɛx ˈsɨnuf ˈktuʐɨ zɔsˈtali lɛkaˈʐami"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #597167 by Bilberry, translation #284739 by jakov, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/597167)" }
+    bases: [{ word: "On", ref: "pl-1370" }, { word: "ma", ref: "pl-0520" }, { word: "trzech", ref: "pl-1513" }, { word: "synów", ref: "pl-1444" }, { word: "którzy", ref: "pl-1307" }, { word: "zostali", ref: "pl-2080" }, { word: "lekarzami", ref: "pl-2146" }]
+  - id: "pl-3770"
+    target: "Ci, co go znają, lubią go."
+    ipa: "tɕi tsɔ ɡɔ ˈznajɔ̃ ˈlubjɔ̃ ɡɔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #349100 by zipangu, translation #2443 by Zifre, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/349100)" }
+    bases: [{ word: "Ci", ref: "pl-1396" }, { word: "co", ref: "pl-1301" }, { word: "go", ref: "pl-1384" }, { word: "znają", ref: "pl-0521" }, { word: "lubią", ref: "pl-1585" }]

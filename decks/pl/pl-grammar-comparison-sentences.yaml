@@ -1,0 +1,113 @@
+# Polish B1 grammar unit pl-grammar-comparison: sentences. Every sentence is a Tatoeba sentence (CC BY 2.0 FR, by the user named on its card) in which every word is a word the Polish course teaches; the comparatives and superlatives are those of adjectives in pl-grammar-comparison. Nothing is composed.
+schema: 1
+id: "pl-grammar-comparison-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "pl-3400"
+    target: "Jestem lepszy."
+    ipa: "ˈjɛstɛm ˈlɛpʂɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4482458 by Detharon, translation #775440 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4482458)" }
+    bases: [{ word: "Jestem", ref: "pl-0400" }, { word: "lepszy", ref: "pl-0009" }]
+  - id: "pl-3401"
+    target: "Jestem wyższy."
+    ipa: "ˈjɛstɛm ˈvɨʂʂɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10595387 by polski_ren, translation #251869 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10595387)" }
+    bases: [{ word: "Jestem", ref: "pl-0400" }, { word: "wyższy", ref: "pl-1877" }]
+  - id: "pl-3402"
+    target: "Kto jest młodszy?"
+    ipa: "ktɔ jɛst ˈmwɔtʂɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4923256 by MarekMazurkiewicz, translation #12966282 by araneo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4923256)" }
+    bases: [{ word: "Kto", ref: "pl-1300" }, { word: "jest", ref: "pl-0400" }, { word: "młodszy", ref: "pl-1867" }]
+  - id: "pl-3403"
+    target: "Kto jest starszy?"
+    ipa: "ktɔ jɛst ˈstarʂɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4923258 by MarekMazurkiewicz, translation #11217563 by ddnktr, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4923258)" }
+    bases: [{ word: "Kto", ref: "pl-1300" }, { word: "jest", ref: "pl-0400" }, { word: "starszy", ref: "pl-1866" }]
+  - id: "pl-3404"
+    target: "Twój jest gorszy."
+    ipa: "tfuj jɛst ˈɡɔrʂɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10543467 by tokzyk, translation #2255473 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10543467)" }
+    bases: [{ word: "Twój", ref: "pl-1392" }, { word: "jest", ref: "pl-0400" }, { word: "gorszy", ref: "pl-1862" }]
+  - id: "pl-3405"
+    target: "Który jest tańszy ?"
+    ipa: "ˈkturɨ jɛst ˈtaɲʂɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5221516 by krzysiek, translation #3977184 by felvideki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5221516)" }
+    bases: [{ word: "Który", ref: "pl-1307" }, { word: "jest", ref: "pl-0400" }, { word: "tańszy", ref: "pl-1874" }]
+  - id: "pl-3406"
+    target: "Jesteś najlepszy."
+    ipa: "ˈjɛstɛɕ najˈlɛpʂɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2218856 by Mar, translation #2218428 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2218856)" }
+    bases: [{ word: "Jesteś", ref: "pl-0400" }, { word: "najlepszy", ref: "pl-0009" }]
+  - id: "pl-3407"
+    target: "Jesteś najwyższy."
+    ipa: "ˈjɛstɛɕ najˈvɨʂʂɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10544336 by tokzyk, translation #16305 by CC, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10544336)" }
+    bases: [{ word: "Jesteś", ref: "pl-0400" }, { word: "najwyższy", ref: "pl-1877" }]
+  - id: "pl-3408"
+    target: "Kto tu jest najszybszy?"
+    ipa: "ktɔ tu jɛst najˈʂɨpʂɨ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4959042 by aleksandraeska, translation #4957772 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4959042)" }
+    bases: [{ word: "Kto", ref: "pl-1300" }, { word: "tu", ref: "pl-1720" }, { word: "jest", ref: "pl-0400" }, { word: "najszybszy", ref: "pl-1871" }]
+  - id: "pl-3409"
+    target: "To najtańszy sklep w mieście."
+    ipa: "tɔ najˈtaɲʂɨ sklɛp f ˈmjɛɕtɕɛ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #355679 by zipangu, translation #57866 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/355679)" }
+    bases: [{ word: "To", base: "to" }, { word: "najtańszy", ref: "pl-1874" }, { word: "sklep", ref: "pl-2748" }, { word: "w", ref: "pl-2008" }, { word: "mieście", ref: "pl-0428" }]
+  - id: "pl-3410"
+    target: "To najgorszy hotel w mieście."
+    ipa: "tɔ najˈɡɔrʂɨ ˈxɔtɛl f ˈmjɛɕtɕɛ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #357714 by zipangu, translation #55503 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/357714)" }
+    bases: [{ word: "To", base: "to" }, { word: "najgorszy", ref: "pl-1862" }, { word: "hotel", ref: "pl-2717" }, { word: "w", ref: "pl-2008" }, { word: "mieście", ref: "pl-0428" }]
+  - id: "pl-3411"
+    target: "To jest największy hotel w tym mieście."
+    ipa: "tɔ jɛst najˈvjɛŋkʂɨ ˈxɔtɛl f tɨm ˈmjɛɕtɕɛ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #386549 by lukesh, translation #56319 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/386549)" }
+    bases: [{ word: "To", base: "to" }, { word: "jest", ref: "pl-0400" }, { word: "największy", ref: "pl-1860" }, { word: "hotel", ref: "pl-2717" }, { word: "w", ref: "pl-2008" }, { word: "tym", ref: "pl-1396" }, { word: "mieście", ref: "pl-0428" }]
+  - id: "pl-3412"
+    target: "Jestem najszczęśliwszy, kiedy czytam."
+    ipa: "ˈjɛstɛm najʂtʂɛ̃ˈɕlifʂɨ ˈkjɛdɨ ˈtʂɨtam"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3655446 by jeedrek, translation #259748 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3655446)" }
+    bases: [{ word: "Jestem", ref: "pl-0400" }, { word: "najszczęśliwszy", ref: "pl-1896" }, { word: "kiedy", ref: "pl-1303" }, { word: "czytam", ref: "pl-1655" }]

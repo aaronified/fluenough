@@ -1,0 +1,45 @@
+# Polish B1 grammar unit pl-grammar-relative-clauses (relative clauses): kto and co. Sources read: en.wikipedia.org 'Polish grammar' (Pronouns: kto and co when the antecedent is also a pronoun: ten kto, to co) and 'Polish morphology' (Pronouns: the declension of kto and co), and the declension table in the en.wiktionary.org entry of each pronoun (kaikki.org dump, 2026-12-13). Forms are copied, none is composed.
+schema: 1
+id: "pl-grammar-relative-clauses-kto-co"
+part: "core"
+kind: "grammar"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nominative", "genitive", "dative", "accusative", "instrumental", "locative"]
+  entries:
+    - lemma: "kto"
+      key: "kto"
+      ipa: "ktɔ"
+      forms:
+        "nominative": "kto"
+        "genitive": "kogo"
+        "dative": "komu"
+        "accusative": "kogo"
+        "instrumental": "kim"
+        "locative": "kim"
+      ipas:
+        "nominative": "ktɔ"
+        "genitive": "ˈkɔɡɔ"
+        "dative": "ˈkɔmu"
+        "accusative": "ˈkɔɡɔ"
+        "instrumental": "kim"
+        "locative": "kim"
+    - lemma: "co"
+      key: "co"
+      ipa: "tsɔ"
+      forms:
+        "nominative": "co"
+        "genitive": "czego"
+        "dative": "czemu"
+        "accusative": "co"
+        "instrumental": "czym"
+        "locative": "czym"
+      ipas:
+        "nominative": "tsɔ"
+        "genitive": "ˈtʂɛɡɔ"
+        "dative": "ˈtʂɛmu"
+        "accusative": "tsɔ"
+        "instrumental": "tʂɨm"
+        "locative": "tʂɨm"

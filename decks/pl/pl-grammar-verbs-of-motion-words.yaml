@@ -1,0 +1,75 @@
+# Polish B1 grammar unit pl-grammar-verbs-of-motion: verbs of motion the table needs that no earlier unit teaches. Sources read: the entry of each verb in the English Wiktionary (senses, head line naming the determinate or indeterminate partner, conjugation table; kaikki.org dump, 2026-12-13) and Tatoeba sentences (CC BY 2.0 FR) for the examples.
+schema: 1
+id: "pl-grammar-verbs-of-motion-words"
+part: "core"
+kind: "vocab"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "pl-3520"
+    target: "chodzić"
+    ipa: "ˈxɔdʑitɕ"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/chodzi%C4%87" }
+    bases: "self"
+    examples:
+      - { target: "Mogę chodzić.", ipa: "ˈmɔɡɛ ˈxɔdʑitɕ", bases: [{ word: "Mogę", ref: "pl-2070" }, { word: "chodzić", base: "chodzić" }], source: "Tatoeba sentence #6729567 by arie, translation #2245648 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6729567)" }
+      - { target: "Będę chodzić.", ipa: "ˈbɛndɛ ˈxɔdʑitɕ", bases: [{ word: "Będę", ref: "pl-0400" }, { word: "chodzić", base: "chodzić" }], source: "Tatoeba sentence #5662059 by machmet, translation #2111765 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5662059)" }
+  - id: "pl-3521"
+    target: "biec"
+    ipa: "bjɛts"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/biec" }
+    bases: "self"
+    examples:
+      - { target: "Pies biegnie.", ipa: "pjɛs ˈbjɛɡɲɛ", bases: [{ word: "Pies", ref: "pl-0427" }, { word: "biegnie", base: "biec" }], source: "Tatoeba sentence #1357110 by times, translation #1359576 by starzykj, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1357110)" }
+      - { target: "Biegnij szybko!", ipa: "ˈbjɛɡɲij ˈʂɨpkɔ", bases: [{ word: "Biegnij", base: "biec" }, { word: "szybko", ref: "pl-1738" }], source: "Tatoeba sentence #12359761 by arie, translation #2425900 by bionicboy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12359761)" }
+  - id: "pl-3522"
+    target: "płynąć"
+    ipa: "ˈpwɨnɔɲtɕ"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/p%C5%82yn%C4%85%C4%87" }
+    bases: "self"
+    examples:
+      - { target: "Wszystko płynie.", ipa: "ˈfʂɨstkɔ ˈpwɨɲɛ", bases: [{ word: "Wszystko", ref: "pl-1398" }, { word: "płynie", base: "płynąć" }], source: "Tatoeba sentence #6056659 by Darellur, translation #1490740 by niceguydave, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6056659)" }
+      - { target: "Woda płynie pod mostem.", ipa: "ˈvɔda ˈpwɨɲɛ pɔt ˈmɔstɛm", bases: [{ word: "Woda", ref: "pl-0008" }, { word: "płynie", base: "płynąć" }, { word: "pod", ref: "pl-2009" }, { word: "mostem", ref: "pl-2007" }], source: "Tatoeba sentence #8948624 by antek55, translation #1224092 by Ketutar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8948624)" }
+  - id: "pl-3523"
+    target: "nieść"
+    ipa: "ɲɛɕtɕ"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/nie%C5%9B%C4%87" }
+    bases: "self"
+    examples:
+      - { target: "Co ty niesiesz?", ipa: "tsɔ tɨ ˈɲɛɕɛʂ", bases: [{ word: "Co", ref: "pl-1301" }, { word: "ty", ref: "pl-0007" }, { word: "niesiesz", base: "nieść" }], source: "Tatoeba sentence #3099940 by jeedrek, translation #2802182 by Deerhound, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3099940)" }
+      - { target: "Pomogłem nieść te torby.", ipa: "pɔˈmɔɡwɛm ɲɛɕtɕ tɛ ˈtɔrbɨ", bases: [{ word: "Pomogłem", ref: "pl-2088" }, { word: "nieść", ref: "pl-2104" }, { word: "te", ref: "pl-1396" }, { word: "torby", ref: "pl-2360" }], source: "Tatoeba sentence #527386 by wojw5, translation #254783 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/527386)" }
+  - id: "pl-3524"
+    target: "lecieć"
+    ipa: "ˈlɛtɕɛtɕ"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/lecie%C4%87" }
+    bases: "self"
+    examples:
+      - { target: "Ptak leci.", ipa: "ptak ˈlɛtɕi", bases: [{ word: "Ptak", ref: "pl-2989" }, { word: "leci", base: "lecieć" }], source: "Tatoeba sentence #2668667 by aleksandraeska, translation #2661918 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2668667)" }
+      - { target: "Samolot leciał na wschód.", ipa: "saˈmɔlɔt ˈlɛtɕaw na fsxut", bases: [{ word: "Samolot", ref: "pl-2565" }, { word: "leciał", base: "lecieć" }, { word: "na", ref: "pl-0582" }, { word: "wschód", ref: "pl-2497" }], source: "Tatoeba sentence #6156405 by arie, translation #10135436 by Walentinio, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6156405)" }
+  - id: "pl-3525"
+    target: "latać"
+    ipa: "ˈlatatɕ"
+    pos: "verb"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "behaviour", source: "https://en.wiktionary.org/wiki/lata%C4%87" }
+    bases: "self"
+    examples:
+      - { target: "Ptaki latają.", ipa: "ˈptaki laˈtajɔ̃", bases: [{ word: "Ptaki", ref: "pl-2989" }, { word: "latają", base: "latać" }], source: "Tatoeba sentence #547697 by Bilberry, translation #278213 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/547697)" }
+      - { target: "Ptak może latać.", ipa: "ptak ˈmɔʐɛ ˈlatatɕ", bases: [{ word: "Ptak", ref: "pl-2989" }, { word: "może", ref: "pl-0409" }, { word: "latać", base: "latać" }], source: "Tatoeba sentence #4916666 by annikki, translation #812362 by Zaphod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4916666)" }
