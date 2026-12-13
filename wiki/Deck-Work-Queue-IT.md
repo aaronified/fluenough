@@ -64,3 +64,12 @@ Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all t
 - Grammar still planned: `it-grammar-conditional-clauses` (no reachable source states real/possible/unreal patterns; Wikibooks is blocked) and `it-grammar-reported-speech` (only subjunctive-sequence pairs found). Relative clauses is one entry.
 - Culture: 3 of 72. The full Longfellow text on en.wikisource is not reachable as plain text; Wikipedia quotes only a few fragments; Collodi, Leopardi, Petrarch and proverbs had no reachable public-domain English rendering within the time box. Needs: a reachable en.wikisource text of Longfellow's Inferno, Purgatorio or Paradiso, or the owner allowing composed renderings.
 - Not checked by an Italian speaker; stress and open or closed e and o come from Wiktionary.
+
+### Culture round 2 (2026-12-13)
+
+| PR (decks-live) | What | State |
+|---|---|---|
+| #2083 | 30 culture cards: Dante (Inferno, Purgatorio, Paradiso; Italian from Gutenberg 1000, English Longfellow 1867) and Boccaccio (Payne 1886; Italian from it.wikisource); creators for Boccaccio | CI green, one review fixed |
+| #2084 | 3 proverb decks, 86 cards, from Wiktionary's Italian proverb entries | CI green, one review fixed |
+
+Left out and why: Machiavelli's Prince (Marriott; no translator death or publication year shown in the Gutenberg file, six cards removed); Pinocchio (the Gutenberg English names no translator); Leopardi (Townsend 1887, no death year found); Petrarch (not reached); 29 cards pairing an it.wikipedia with an en.wikipedia sentence from a different article (not translations of each other, removed). Culture shelf total with #2079: 33 culture cards plus 86 proverbs; the app measure's 72 is not reached by culture alone.
