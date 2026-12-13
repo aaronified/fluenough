@@ -1,0 +1,240 @@
+# Layer for de-proverbs-2: each saying's English gloss from its Wiktionary entry, and Wiktionary glosses of its words.
+schema: 1
+id: "de-en-proverbs-2"
+kind: "layer"
+core: "de-proverbs-2"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 2"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "25 German sayings from English Wiktionary's proverb entries, each with the entry's own English gloss. Not yet checked by a German speaker: please report any mistake."
+
+cards:
+  "de-9025":
+    native: "to err is human"
+    bases:
+      "Irren": { meaning: "to wander" }
+      "ist": { meaning: "to be" }
+      "menschlich": { meaning: "human, manlike" }
+  "de-9026":
+    native: "first come, first served"
+    bases:
+      "wer": { meaning: "who" }
+      "zuerst": { meaning: "at first" }
+      "kommt": { meaning: "to come" }
+      "mahlt": { meaning: "to grind" }
+  "de-9027":
+    native: "pride comes before a fall"
+    bases:
+      "Hochmut": { meaning: "arrogance, hubris" }
+      "kommt": { meaning: "to come" }
+      "vor": { meaning: "in front of, ahead of" }
+      "dem": { meaning: "the" }
+      "Fall": { meaning: "fall, drop" }
+  "de-9028":
+    native: "when the cat's away the mice will play"
+    bases:
+      "ist": { meaning: "to be" }
+      "die": { meaning: "the" }
+      "Katze": { meaning: "house cat, Felis silvestris catus" }
+      "aus": { meaning: "out of" }
+      "dem": { meaning: "the" }
+      "Haus": { meaning: "house, building" }
+      "tanzen": { meaning: "to dance" }
+      "Mäuse": { meaning: "mouse" }
+      "auf": { meaning: "on, upon" }
+      "Tisch": { meaning: "table" }
+  "de-9029":
+    native: "the more the merrier"
+    bases:
+      "je": { meaning: "ever" }
+      "mehr": { meaning: "more" }
+      "desto": { meaning: "the" }
+      "besser": { meaning: "good" }
+  "de-9030":
+    native: "in the land of the blind, the one-eyed man is king"
+    bases:
+      "unter": { meaning: "under" }
+      "den": { meaning: "the" }
+      "Blinden": { meaning: "blind person" }
+      "ist": { meaning: "to be" }
+      "der": { meaning: "the" }
+      "Einäugige": { meaning: "one-eyed" }
+      "König": { meaning: "king" }
+  "de-9031":
+    native: "always take statistics with a grain of salt"
+    bases:
+      "traue": { meaning: "to trust" }
+      "keiner": { meaning: "none" }
+      "Statistik": { meaning: "statistics" }
+      "die": { meaning: "the" }
+      "du": { meaning: "you, thou" }
+      "nicht": { meaning: "not, non-" }
+      "selbst": { meaning: "even" }
+      "gefälscht": { meaning: "counterfeit, forged" }
+      "hast": { meaning: "to have" }
+  "de-9032":
+    native: "third time is the charm; but more general"
+    bases:
+      "aller": { meaning: "all" }
+      "guten": { meaning: "good" }
+      "Dinge": { meaning: "thing" }
+      "sind": { meaning: "to be" }
+      "drei": { meaning: "three" }
+  "de-9033":
+    native: "there's a time and place for everything, there's a time for everything, there's a right time for everything"
+    bases:
+      "alles": { meaning: "all" }
+      "zu": { meaning: "to, towards" }
+      "seiner": { meaning: "his" }
+      "Zeit": { meaning: "time" }
+  "de-9034":
+    native: "there's no smoke without fire"
+    bases:
+      "irgendetwas": { meaning: "anything" }
+      "ist": { meaning: "to be" }
+      "immer": { meaning: "always" }
+      "dran": { meaning: "on it, on that" }
+  "de-9035":
+    native: "the end justifies the means"
+    bases:
+      "der": { meaning: "the" }
+      "Zweck": { meaning: "purpose" }
+      "heiligt": { meaning: "to hallow" }
+      "die": { meaning: "the" }
+      "Mittel": { meaning: "means" }
+  "de-9036":
+    native: "honesty is the best policy; implying that dishonesty will eventually be exposed"
+    bases:
+      "ehrlich": { meaning: "decent, honorable, honest" }
+      "währt": { meaning: "to last, persist" }
+      "am": { meaning: "on, upon, at, in, against" }
+      "längsten": { meaning: "long" }
+  "de-9037":
+    native: "you snooze, you lose: if one becomes inactive, lazy or left behind once, then one will find it all the more difficult to become active, productive or progressive again"
+    bases:
+      "wer": { meaning: "who" }
+      "rastet": { meaning: "to rest" }
+      "der": { meaning: "the" }
+      "rostet": { meaning: "to rust" }
+  "de-9038":
+    native: "still waters run deep"
+    bases:
+      "stille": { meaning: "quiet, silent" }
+      "Wasser": { meaning: "water" }
+      "sind": { meaning: "to be" }
+      "tief": { meaning: "deep" }
+  "de-9039":
+    native: "he who digs a pit for others falls in himself"
+    bases:
+      "wer": { meaning: "who" }
+      "andern": { meaning: "another, others" }
+      "eine": { meaning: "a, an" }
+      "Grube": { meaning: "pit, excavation" }
+      "gräbt": { meaning: "to dig" }
+      "fällt": { meaning: "to fall, to drop" }
+      "selbst": { meaning: "even" }
+      "hinein": { meaning: "in" }
+  "de-9040":
+    native: "all or nothing"
+    bases:
+      "alles": { meaning: "all" }
+      "oder": { meaning: "or" }
+      "nichts": { meaning: "nothing" }
+  "de-9041":
+    native: "The best is the enemy of the good"
+    bases:
+      "das": { meaning: "the" }
+      "Beste": { meaning: "best" }
+      "ist": { meaning: "to be" }
+      "der": { meaning: "the" }
+      "Feind": { meaning: "enemy, fiend, foe" }
+      "des": { meaning: "the" }
+      "Guten": { meaning: "nominalization of gut" }
+  "de-9042":
+    native: "beggars rarely have to fast"
+    bases:
+      "Bettler": { meaning: "beggar" }
+      "fasten": { meaning: "to fast" }
+      "selten": { meaning: "rare, infrequent, uncommon, scarce" }
+  "de-9043":
+    native: "out of a philosopher’s stone, a fool will make just pebbles"
+    bases:
+      "aus": { meaning: "out of" }
+      "dem": { meaning: "the" }
+      "Stein": { meaning: "stone, rock" }
+      "der": { meaning: "the" }
+      "Weisen": { meaning: "sage" }
+      "macht": { meaning: "to make, to produce, to create" }
+      "ein": { meaning: "a, an" }
+      "Dummer": { meaning: "fool" }
+      "Schotter": { meaning: "gravel" }
+  "de-9044":
+    native: "He who wants to have everything, gets nothing in the end"
+    bases:
+      "wer": { meaning: "who" }
+      "alles": { meaning: "all" }
+      "haben": { meaning: "to have" }
+      "will": { meaning: "to want" }
+      "bekommt": { meaning: "to receive" }
+      "am": { meaning: "on, upon, at, in, against" }
+      "Ende": { meaning: "end, finish" }
+      "nichts": { meaning: "nothing" }
+  "de-9045":
+    native: "the road to hell is paved with good intentions"
+    bases:
+      "der": { meaning: "the" }
+      "Weg": { meaning: "away" }
+      "zur": { meaning: "to, towards" }
+      "Hölle": { meaning: "hell" }
+      "ist": { meaning: "to be" }
+      "mit": { meaning: "with" }
+      "guten": { meaning: "good" }
+      "Vorsätzen": { meaning: "malice, intention, premeditation" }
+      "gepflastert": { meaning: "to pave" }
+  "de-9046":
+    native: "if working were easy, even the Mayor himself would engage on it"
+    bases:
+      "wenn": { meaning: "when, whenever" }
+      "das": { meaning: "the" }
+      "Arbeiten": { meaning: "to work" }
+      "nur": { meaning: "only, just, merely, simply" }
+      "leicht": { meaning: "light" }
+      "wäre": { meaning: "to be" }
+      "tät's": { meaning: "to do" }
+      "der": { meaning: "the" }
+      "Bürgermeister": { meaning: "mayor" }
+      "selber": { meaning: "self" }
+  "de-9047":
+    native: "In danger and great need, the middle way is death"
+    bases:
+      "in": { meaning: "in, inside, within, at" }
+      "Gefahr": { meaning: "danger, hazard, peril, risk" }
+      "und": { meaning: "and" }
+      "größter": { meaning: "big, large, large-scale" }
+      "Not": { meaning: "need, imminence" }
+      "ist": { meaning: "to be" }
+      "der": { meaning: "the" }
+      "Mittelweg": { meaning: "middle ground, middle course" }
+      "Tod": { meaning: "death" }
+  "de-9048":
+    native: "He who wants to be a sheep, will be eaten by wolves"
+    bases:
+      "wer": { meaning: "who" }
+      "sich": { meaning: "reflexive pronoun" }
+      "zum": { meaning: "to, towards" }
+      "Schaf": { meaning: "sheep" }
+      "macht": { meaning: "to make, to produce, to create" }
+      "wird": { meaning: "to become" }
+      "von": { meaning: "from" }
+      "den": { meaning: "the" }
+      "Wölfen": { meaning: "wolf" }
+      "gefressen": { meaning: "to eat" }
+  "de-9049":
+    native: "Honor is more important than honours"
+    bases:
+      "Ehre": { meaning: "honour" }
+      "ist": { meaning: "to be" }
+      "wichtiger": { meaning: "important, relevant, significant, weighty" }
+      "als": { meaning: "at the same moment, when, while, as" }
+      "Ehren": { meaning: "honour" }

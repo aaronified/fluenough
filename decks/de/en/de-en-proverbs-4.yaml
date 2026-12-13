@@ -1,0 +1,210 @@
+# Layer for de-proverbs-4: each saying's English gloss from its Wiktionary entry, and Wiktionary glosses of its words.
+schema: 1
+id: "de-en-proverbs-4"
+kind: "layer"
+core: "de-proverbs-4"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 4"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "25 German sayings from English Wiktionary's proverb entries, each with the entry's own English gloss. Not yet checked by a German speaker: please report any mistake."
+
+cards:
+  "de-9075":
+    native: "money does not smell"
+    bases:
+      "Geld": { meaning: "money" }
+      "stinkt": { meaning: "to stink" }
+      "nicht": { meaning: "not, non-" }
+  "de-9076":
+    native: "don't count your chickens before they're hatched"
+    bases:
+      "man": { meaning: "one, you, they" }
+      "soll": { meaning: "should" }
+      "den": { meaning: "the" }
+      "Tag": { meaning: "day" }
+      "nicht": { meaning: "not, non-" }
+      "vor": { meaning: "in front of, ahead of" }
+      "dem": { meaning: "the" }
+      "Abend": { meaning: "evening" }
+      "loben": { meaning: "to praise" }
+  "de-9077":
+    native: "eye for an eye"
+    bases:
+      "Auge": { meaning: "eye" }
+      "um": { meaning: "about" }
+  "de-9078":
+    native: "the spirit is willing but the flesh is weak"
+    bases:
+      "der": { meaning: "the" }
+      "Geist": { meaning: "spirit" }
+      "ist": { meaning: "to be" }
+      "willig": { meaning: "willing" }
+      "aber": { meaning: "but" }
+      "das": { meaning: "the" }
+      "Fleisch": { meaning: "flesh" }
+      "schwach": { meaning: "weak, lacking in strength" }
+  "de-9079":
+    native: "the tables have turned"
+    bases:
+      "das": { meaning: "the" }
+      "Blatt": { meaning: "leaf" }
+      "hat": { meaning: "to have" }
+      "sich": { meaning: "reflexive pronoun" }
+      "gewendet": { meaning: "to turn something so as to cook or roast it from both sides" }
+  "de-9080":
+    native: "There has to be order"
+    bases:
+      "Ordnung": { meaning: "arrangement, regulation" }
+      "muss": { meaning: "to have to" }
+      "sein": { meaning: "to be" }
+  "de-9081":
+    native: "a burnt child dreads the fire; once bitten, twice shy"
+    bases:
+      "ein": { meaning: "a, an" }
+      "gebranntes": { meaning: "burnt" }
+      "Kind": { meaning: "kid" }
+      "scheut": { meaning: "to shy, to balk at" }
+      "das": { meaning: "the" }
+      "Feuer": { meaning: "fire" }
+  "de-9082":
+    native: "you've got to crack a few eggs to make an omelette"
+    bases:
+      "wo": { meaning: "where" }
+      "gehobelt": { meaning: "to plane" }
+      "wird": { meaning: "to become" }
+      "da": { meaning: "there" }
+      "fallen": { meaning: "to fall, to drop" }
+      "Späne": { meaning: "chip" }
+  "de-9083":
+    native: "every man is the architect of his own fortune"
+    bases:
+      "jeder": { meaning: "each" }
+      "ist": { meaning: "to be" }
+      "seines": { meaning: "his" }
+      "Glückes": { meaning: "happiness, joy, bliss" }
+      "Schmied": { meaning: "smith" }
+  "de-9084":
+    native: "as you make your bed, so you must lie in it"
+    bases:
+      "wie": { meaning: "like" }
+      "man": { meaning: "one, you, they" }
+      "sich": { meaning: "reflexive pronoun" }
+      "bettet": { meaning: "to bed" }
+      "so": { meaning: "so, such, that" }
+      "liegt": { meaning: "to lie" }
+  "de-9085":
+    native: "out of the mouths of babes comes truth"
+    bases:
+      "Kindermund": { meaning: "child's mouth" }
+      "tut": { meaning: "to do" }
+      "Wahrheit": { meaning: "truth" }
+      "kund": { meaning: "known, having come to someone's knowledge" }
+  "de-9086":
+    native: "trust, but verify (trust is not enough; verification is required)"
+    bases:
+      "Vertrauen": { meaning: "to trust, to place confidence in" }
+      "ist": { meaning: "to be" }
+      "gut": { meaning: "good" }
+      "Kontrolle": { meaning: "inspection" }
+      "besser": { meaning: "good" }
+  "de-9087":
+    native: "necessity knows no law"
+    bases:
+      "Not": { meaning: "only used in nottun" }
+      "kennt": { meaning: "to know" }
+      "kein": { meaning: "no" }
+      "Gebot": { meaning: "command, commandment" }
+  "de-9088":
+    native: "tit for tat, two can play that game"
+    bases:
+      "wie": { meaning: "like" }
+      "du": { meaning: "you, thou" }
+      "mir": { meaning: "I pronoun" }
+      "so": { meaning: "so, such, that" }
+      "ich": { meaning: "I pronoun" }
+      "dir": { meaning: "you, thou" }
+  "de-9089":
+    native: "you can't teach an old dog new tricks"
+    bases:
+      "was": { meaning: "what" }
+      "Hänschen": { meaning: "a diminutive of the male given name Hans" }
+      "nicht": { meaning: "not, non-" }
+      "lernt": { meaning: "to learn, to acquire knowledge" }
+      "Hans": { meaning: "a male given name" }
+      "nimmermehr": { meaning: "nevermore, never again" }
+  "de-9090":
+    native: "close, but no cigar; a miss is as good as a mile"
+    bases:
+      "knapp": { meaning: "scarce" }
+      "daneben": { meaning: "next to it, next to that" }
+      "ist": { meaning: "to be" }
+      "auch": { meaning: "also, too, as well" }
+      "vorbei": { meaning: "over, past, up" }
+  "de-9091":
+    native: "a wild goose never laid a tame egg"
+    bases:
+      "Raben": { meaning: "raven" }
+      "zeugen": { meaning: "to beget, father, procreate" }
+      "keine": { meaning: "no" }
+      "Tauben": { meaning: "pigeon, dove" }
+  "de-9092":
+    native: "speech is silver, silence is golden"
+    bases:
+      "Reden": { meaning: "to talk, to speak, to orate" }
+      "ist": { meaning: "to be" }
+      "Silber": { meaning: "silver" }
+      "Schweigen": { meaning: "silence" }
+      "Gold": { meaning: "gold" }
+  "de-9093":
+    native: "there's no fool like an old fool"
+    bases:
+      "Alter": { meaning: "old" }
+      "schützt": { meaning: "to defend" }
+      "vor": { meaning: "in front of, ahead of" }
+      "Torheit": { meaning: "folly, foolishness" }
+      "nicht": { meaning: "not, non-" }
+  "de-9094":
+    native: "idle hands are the devil's workshop"
+    bases:
+      "Müßiggang": { meaning: "idleness" }
+      "ist": { meaning: "to be" }
+      "aller": { meaning: "all" }
+      "Laster": { meaning: "vice" }
+      "Anfang": { meaning: "start, beginning, origin" }
+  "de-9095":
+    native: "well begun is half done"
+    bases:
+      "frisch": { meaning: "fresh" }
+      "gewagt": { meaning: "daring" }
+      "ist": { meaning: "to be" }
+      "halb": { meaning: "half, halfway" }
+      "gewonnen": { meaning: "gained, won" }
+  "de-9096":
+    native: "haste makes waste"
+    bases:
+      "Eile": { meaning: "hurry" }
+      "mit": { meaning: "with" }
+      "Weile": { meaning: "while" }
+  "de-9097":
+    native: "dreams are ten a penny; dreams are but shadows (dreaming of things is idle; dreams are unlikely to become reality)"
+    bases:
+      "Träume": { meaning: "dreams" }
+      "sind": { meaning: "to be" }
+      "Schäume": { meaning: "foam, lather, froth" }
+  "de-9098":
+    native: "cobbler, keep to your last (one should stick to what one knows and has experience with)"
+    bases:
+      "Schuster": { meaning: "shoemaker, cobbler" }
+      "bleib": { meaning: "to remain" }
+      "bei": { meaning: "by, near" }
+      "deinem": { meaning: "yours, thine" }
+      "Leisten": { meaning: "last" }
+  "de-9099":
+    native: "A healthy mind in a healthy body"
+    bases:
+      "gesunder": { meaning: "healthy" }
+      "Geist": { meaning: "spirit" }
+      "in": { meaning: "in, inside, within, at" }
+      "gesundem": { meaning: "healthy" }
+      "Körper": { meaning: "body" }
