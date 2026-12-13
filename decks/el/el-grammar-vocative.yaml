@@ -1,0 +1,251 @@
+# Unit 37 grammar topic vocative. Sources read: en.wikipedia.org 'Modern Greek grammar' (the declension tables: the vocative singular of masculine nouns in -ος ends in -ε, other nouns keep the nominative form without the final -ς, and all neuter nouns are identical in nominative, accusative and vocative; the vocative plural is the nominative plural) and the en.wiktionary.org entries of the fifteen nouns (vocative singular and plural), read through the kaikki.org extract of Wiktionary on 2026-12-13. Every noun is one the course already teaches.
+schema: 1
+id: "el-grammar-vocative"
+part: "core"
+kind: "grammar"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nominative", "vocative", "plural"]
+  entries:
+    - lemma: "πατέρας"
+      key: "pateras"
+      reading: "patéras"
+      ipa: "paˈteɾas"
+      forms:
+        "nominative": "ο πατέρας"
+        "vocative": "πατέρα"
+        "plural": "πατέρες"
+      readings:
+        "nominative": "o patéras"
+        "vocative": "patéra"
+        "plural": "patéres"
+      ipas:
+        "nominative": "o paˈteɾas"
+        "vocative": "paˈteɾa"
+        "plural": "paˈteɾes"
+    - lemma: "μπαμπάς"
+      key: "bampas"
+      reading: "bampás"
+      ipa: "bamˈbas"
+      forms:
+        "nominative": "ο μπαμπάς"
+        "vocative": "μπαμπά"
+        "plural": "μπαμπάδες"
+      readings:
+        "nominative": "o bampás"
+        "vocative": "bampá"
+        "plural": "bampádes"
+      ipas:
+        "nominative": "o bamˈbas"
+        "vocative": "bamˈba"
+        "plural": "bamˈbaðes"
+    - lemma: "αδελφός"
+      key: "adelfos"
+      reading: "adelfós"
+      ipa: "aðelˈfos"
+      forms:
+        "nominative": "ο αδελφός"
+        "vocative": "αδελφέ"
+        "plural": "αδελφοί"
+      readings:
+        "nominative": "o adelfós"
+        "vocative": "adelfé"
+        "plural": "adelfoí"
+      ipas:
+        "nominative": "o aðelˈfos"
+        "vocative": "aðelˈfe"
+        "plural": "aðelˈfi"
+    - lemma: "φίλος"
+      key: "filos"
+      reading: "fílos"
+      ipa: "ˈfilos"
+      forms:
+        "nominative": "ο φίλος"
+        "vocative": "φίλε"
+        "plural": "φίλοι"
+      readings:
+        "nominative": "o fílos"
+        "vocative": "fíle"
+        "plural": "fíloi"
+      ipas:
+        "nominative": "o ˈfilos"
+        "vocative": "ˈfile"
+        "plural": "ˈfili"
+    - lemma: "γιος"
+      key: "yios"
+      reading: "yios"
+      ipa: "ʝos"
+      forms:
+        "nominative": "ο γιος"
+        "vocative": "γιε"
+        "plural": "γιοι"
+      readings:
+        "nominative": "o yios"
+        "vocative": "yie"
+        "plural": "yioi"
+      ipas:
+        "nominative": "o ʝos"
+        "vocative": "ʝe"
+        "plural": "ʝi"
+    - lemma: "γιατρός"
+      key: "yiatros"
+      reading: "yiatrós"
+      ipa: "ʝaˈtɾos"
+      forms:
+        "nominative": "ο γιατρός"
+        "vocative": "γιατρέ"
+        "plural": "γιατροί"
+      readings:
+        "nominative": "o yiatrós"
+        "vocative": "yiatré"
+        "plural": "yiatroí"
+      ipas:
+        "nominative": "o ʝaˈtɾos"
+        "vocative": "ʝaˈtɾe"
+        "plural": "ʝaˈtɾi"
+    - lemma: "δάσκαλος"
+      key: "daskalos"
+      reading: "dáskalos"
+      ipa: "ˈðaskalos"
+      forms:
+        "nominative": "ο δάσκαλος"
+        "vocative": "δάσκαλε"
+        "plural": "δάσκαλοι"
+      readings:
+        "nominative": "o dáskalos"
+        "vocative": "dáskale"
+        "plural": "dáskaloi"
+      ipas:
+        "nominative": "o ˈðaskalos"
+        "vocative": "ˈðaskale"
+        "plural": "ˈðaskali"
+    - lemma: "κύριος"
+      key: "kyrios"
+      reading: "kýrios"
+      ipa: "ˈkiɾjos"
+      forms:
+        "nominative": "ο κύριος"
+        "vocative": "κύριε"
+        "plural": "κύριοι"
+      readings:
+        "nominative": "o kýrios"
+        "vocative": "kýrie"
+        "plural": "kýrioi"
+      ipas:
+        "nominative": "o ˈkiɾjos"
+        "vocative": "ˈkiɾje"
+        "plural": "ˈkiɾji"
+    - lemma: "παππούς"
+      key: "pappous"
+      reading: "pappoús"
+      ipa: "paˈpus"
+      forms:
+        "nominative": "ο παππούς"
+        "vocative": "παππού"
+        "plural": "παππούδες"
+      readings:
+        "nominative": "o pappoús"
+        "vocative": "pappoú"
+        "plural": "pappoúdes"
+      ipas:
+        "nominative": "o paˈpus"
+        "vocative": "paˈpu"
+        "plural": "paˈpuðes"
+    - lemma: "μητέρα"
+      key: "mitera"
+      reading: "mitéra"
+      ipa: "miˈteɾa"
+      forms:
+        "nominative": "η μητέρα"
+        "vocative": "μητέρα"
+        "plural": "μητέρες"
+      readings:
+        "nominative": "i mitéra"
+        "vocative": "mitéra"
+        "plural": "mitéres"
+      ipas:
+        "nominative": "i miˈteɾa"
+        "vocative": "miˈteɾa"
+        "plural": "miˈteɾes"
+    - lemma: "μαμά"
+      key: "mama"
+      reading: "mamá"
+      ipa: "maˈma"
+      forms:
+        "nominative": "η μαμά"
+        "vocative": "μαμά"
+        "plural": "μαμάδες"
+      readings:
+        "nominative": "i mamá"
+        "vocative": "mamá"
+        "plural": "mamádes"
+      ipas:
+        "nominative": "i maˈma"
+        "vocative": "maˈma"
+        "plural": "maˈmaðes"
+    - lemma: "αδελφή"
+      key: "adelfi"
+      reading: "adelfí"
+      ipa: "aðelˈfi"
+      forms:
+        "nominative": "η αδελφή"
+        "vocative": "αδελφή"
+        "plural": "αδελφές"
+      readings:
+        "nominative": "i adelfí"
+        "vocative": "adelfí"
+        "plural": "adelfés"
+      ipas:
+        "nominative": "i aðelˈfi"
+        "vocative": "aðelˈfi"
+        "plural": "aðelˈfes"
+    - lemma: "γιαγιά"
+      key: "yaya"
+      reading: "yayá"
+      ipa: "ʝaˈʝa"
+      forms:
+        "nominative": "η γιαγιά"
+        "vocative": "γιαγιά"
+        "plural": "γιαγιάδες"
+      readings:
+        "nominative": "i yayá"
+        "vocative": "yayá"
+        "plural": "yayádes"
+      ipas:
+        "nominative": "i ʝaˈʝa"
+        "vocative": "ʝaˈʝa"
+        "plural": "ʝaˈʝaðes"
+    - lemma: "παιδί"
+      key: "paidi"
+      reading: "paidí"
+      ipa: "peˈði"
+      forms:
+        "nominative": "το παιδί"
+        "vocative": "παιδί"
+        "plural": "παιδιά"
+      readings:
+        "nominative": "to paidí"
+        "vocative": "paidí"
+        "plural": "paidiá"
+      ipas:
+        "nominative": "to peˈði"
+        "vocative": "peˈði"
+        "plural": "peˈðja"
+    - lemma: "αγόρι"
+      key: "agori"
+      reading: "agóri"
+      ipa: "aˈɣoɾi"
+      forms:
+        "nominative": "το αγόρι"
+        "vocative": "αγόρι"
+        "plural": "αγόρια"
+      readings:
+        "nominative": "to agóri"
+        "vocative": "agóri"
+        "plural": "agória"
+      ipas:
+        "nominative": "to aˈɣoɾi"
+        "vocative": "aˈɣoɾi"
+        "plural": "aˈɣoɾja"

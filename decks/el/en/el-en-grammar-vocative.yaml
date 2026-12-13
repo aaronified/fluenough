@@ -1,0 +1,33 @@
+schema: 1
+id: "el-en-grammar-vocative"
+kind: "layer"
+core: "el-grammar-vocative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The vocative: calling someone"
+license: "CC-BY-SA-4.0"
+description: "Fifteen nouns of family and people in the nominative and the vocative (the form for calling someone). Masculine nouns in -ος (-os) end in -ε (-e); masculine nouns in -ας (-as) and -ς (-s) lose the -ς (-s); feminine and neuter nouns do not change; the plural is the nominative plural. Taken from Wikipedia's page on Modern Greek grammar and the Wiktionary entries of the words. Not yet checked by a Greek speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The vocative: calling someone"
+  slot_name: "form"
+  slots:
+    "nominative": "the nominative, the subject: ο (o), η (i), το (to)"
+    "vocative": "the vocative singular, calling someone, with no article"
+    "plural": "the vocative plural, the same as the nominative plural"
+  entries:
+    "pateras": "father (masculine)"
+    "bampas": "dad (masculine)"
+    "adelfos": "brother (masculine)"
+    "filos": "friend (masculine)"
+    "yios": "son (masculine)"
+    "yiatros": "doctor (masculine)"
+    "daskalos": "teacher (masculine)"
+    "kyrios": "sir; Mr; gentleman (masculine)"
+    "pappous": "grandfather (masculine)"
+    "mitera": "mother (feminine)"
+    "mama": "mum (feminine)"
+    "adelfi": "sister (feminine)"
+    "yaya": "grandmother (feminine)"
+    "paidi": "child (neuter)"
+    "agori": "boy (neuter)"
+  notes: "The vocative is the case for calling or addressing someone: Γεια σου, φίλε! (Yeia sou, fíle!) (Hello, friend!). It is written without an article. Only masculine nouns in -ος (-os) have a form of their own: the -ος (-os) becomes -ε (-e) (ο φίλος (o fílos), φίλε (fíle); ο αδελφός (o adelfós), αδελφέ (adelfé); ο γιατρός (o yiatrós), γιατρέ (yiatré)). A masculine noun in -ας (-as) or -ς (-s) loses the final -ς (-s) (ο πατέρας (o patéras), πατέρα (patéra); ο μπαμπάς (o bampás), μπαμπά (bampá); ο παππούς (o pappoús), παππού (pappoú)). Feminine and neuter nouns do not change: η μητέρα (i mitéra), μητέρα (mitéra); το παιδί (to paidí), παιδί (paidí). In the plural the vocative is the same as the nominative: οι φίλοι (oi fíloi), φίλοι (fíloi); τα παιδιά (ta paidiá), παιδιά (paidiá). The stress stays where it is in the nominative (ο δάσκαλος (o dáskalos), δάσκαλε (dáskale)). ο πατέρας (o patéras) has two plural forms, πατέρες (patéres) and πατεράδες (paterádes); the first is taught here."
