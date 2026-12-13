@@ -5,6 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
 license: "CC-BY-SA-4.0"
+source: "Greek sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Greek sentence ids #5459670, #5459669, #2570811, #3287856, #5371450, #5478835, #7332050, #5636353, #7766370, #5397417, #1290564, #5495503, #2198220, #1297472, #6862100, #11312231, #7055760, #5565448; English translations are Tatoeba's."
 tags: ["grammar", "unreviewed"]
 cards:
   - id: "el-4640"
@@ -15,7 +16,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είμαι", ref: "el-1804" }, { word: "πιο", ref: "el-1924" }, { word: "ψηλός", ref: "el-2117" }]
-    source: "tatoeba:5459670"
   - id: "el-4641"
     target: "Είμαι ψηλότερος."
     reading: "Eímai psilóteros."
@@ -24,7 +24,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είμαι", ref: "el-1804" }, { word: "ψηλότερος", ref: "el-2117" }]
-    source: "tatoeba:5459669"
   - id: "el-4642"
     target: "Είμαι ψηλότερος από εσένα."
     reading: "Eímai psilóteros apó eséna."
@@ -33,7 +32,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είμαι", ref: "el-1804" }, { word: "ψηλότερος", ref: "el-2117" }, { word: "από", base: "από", reading: "apó" }, { word: "εσένα", ref: "el-1406" }]
-    source: "tatoeba:2570811"
   - id: "el-4643"
     target: "Όλα είναι πιο απλά."
     reading: "Óla eínai pio aplá."
@@ -42,7 +40,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Όλα", ref: "el-1425" }, { word: "είναι", ref: "el-1804" }, { word: "πιο", ref: "el-1924" }, { word: "απλά", ref: "el-5197" }]
-    source: "tatoeba:3287856"
   - id: "el-4644"
     target: "Μίλα πιο αργά."
     reading: "Míla pio argá."
@@ -51,7 +48,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Μίλα", ref: "el-1707" }, { word: "πιο", ref: "el-1924" }, { word: "αργά", ref: "el-1913" }]
-    source: "tatoeba:5371450"
   - id: "el-4645"
     target: "Πιο δυνατά."
     reading: "Pio dynatá."
@@ -60,7 +56,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Πιο", ref: "el-1924" }, { word: "δυνατά", ref: "el-2132" }]
-    source: "tatoeba:5478835"
   - id: "el-4646"
     target: "Δυνατότερα."
     reading: "Dynatótera."
@@ -69,7 +64,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Δυνατότερα", ref: "el-2132" }]
-    source: "tatoeba:7332050"
   - id: "el-4647"
     target: "Έχετε τίποτα φτηνότερο;"
     reading: "Échete típota ftinótero;"
@@ -78,7 +72,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Έχετε", ref: "el-1843" }, { word: "τίποτα", ref: "el-1309" }, { word: "φτηνότερο", ref: "el-2116" }]
-    source: "tatoeba:5636353"
   - id: "el-4648"
     target: "Έχετε φτηνότερα δωμάτια;"
     reading: "Échete ftinótera domátia;"
@@ -87,7 +80,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Έχετε", ref: "el-1843" }, { word: "φτηνότερα", ref: "el-2116" }, { word: "δωμάτια", ref: "el-3500" }]
-    source: "tatoeba:7766370"
   - id: "el-4649"
     target: "Έχω δει χειρότερα."
     reading: "Écho dei cheirótera."
@@ -96,7 +88,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Έχω", ref: "el-1843" }, { word: "δει", ref: "el-1805" }, { word: "χειρότερα", ref: "el-2101" }]
-    source: "tatoeba:5397417"
   - id: "el-4650"
     target: "Το χειρότερο πέρασε."
     reading: "To cheirótero pérase."
@@ -105,7 +96,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "χειρότερο", ref: "el-2101" }, { word: "πέρασε", ref: "el-2424" }]
-    source: "tatoeba:1290564"
   - id: "el-4651"
     target: "Χρειαζόμαστε περισσότερους οδηγούς."
     reading: "Chreiazómaste perissóterous odigoús."
@@ -114,7 +104,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Χρειαζόμαστε", ref: "el-2419" }, { word: "περισσότερους", ref: "el-2002" }, { word: "οδηγούς", ref: "el-2519" }]
-    source: "tatoeba:5495503"
   - id: "el-4652"
     target: "Στη δουλειά μου είμαι ο νεότερος."
     reading: "Sti douleiá mou eímai o neóteros."
@@ -123,7 +112,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Στη", base: "σε", reading: "se" }, { word: "δουλειά", ref: "el-2500" }, { word: "μου", ref: "el-1407" }, { word: "είμαι", ref: "el-1804" }, { word: "ο", base: "ο", reading: "o" }, { word: "νεότερος", ref: "el-2104" }]
-    source: "tatoeba:2198220"
   - id: "el-4653"
     target: "Δείχνει δέκα χρόνια μικρότερος."
     reading: "Deíchnei déka chrónia mikróteros."
@@ -132,7 +120,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Δείχνει", ref: "el-2402" }, { word: "δέκα", ref: "el-1608" }, { word: "χρόνια", ref: "el-3836" }, { word: "μικρότερος", ref: "el-2148" }]
-    source: "tatoeba:1297472"
   - id: "el-4654"
     target: "Είναι η ομορφότερη γυναίκα."
     reading: "Eínai i omorfóteri gynaíka."
@@ -141,7 +128,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είναι", ref: "el-1804" }, { word: "η", base: "ο", reading: "o" }, { word: "ομορφότερη", ref: "el-2107" }, { word: "γυναίκα", ref: "el-1510" }]
-    source: "tatoeba:6862100"
   - id: "el-4655"
     target: "Αυτή είναι η ακριβότερη τσάντα που έχω αγοράσει ποτέ."
     reading: "Aftí eínai i akrivóteri tsánta pou écho agorásei poté."
@@ -150,7 +136,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Αυτή", ref: "el-1401" }, { word: "είναι", ref: "el-1804" }, { word: "η", base: "ο", reading: "o" }, { word: "ακριβότερη", ref: "el-2115" }, { word: "τσάντα", ref: "el-2813" }, { word: "που", base: "που", reading: "pou" }, { word: "έχω", ref: "el-1843" }, { word: "αγοράσει", ref: "el-1820" }, { word: "ποτέ", ref: "el-1901" }]
-    source: "tatoeba:11312231"
   - id: "el-4656"
     target: "Είναι το χειρότερο αστείο που έχω ακούσει ποτέ."
     reading: "Eínai to cheirótero asteío pou écho akoúsei poté."
@@ -159,7 +144,6 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είναι", ref: "el-1804" }, { word: "το", base: "ο", reading: "o" }, { word: "χειρότερο", ref: "el-2101" }, { word: "αστείο", ref: "el-2126" }, { word: "που", base: "που", reading: "pou" }, { word: "έχω", ref: "el-1843" }, { word: "ακούσει", ref: "el-1806" }, { word: "ποτέ", ref: "el-1901" }]
-    source: "tatoeba:7055760"
   - id: "el-4657"
     target: "Είναι μεγαλύτεροι από σας."
     reading: "Eínai megalýteroi apó sas."
@@ -168,4 +152,3 @@ cards:
     tags: ["grammar"]
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Είναι", ref: "el-1804" }, { word: "μεγαλύτεροι", ref: "el-2100" }, { word: "από", base: "από", reading: "apó" }, { word: "σας", ref: "el-1412" }]
-    source: "tatoeba:5565448"
