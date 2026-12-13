@@ -56,13 +56,16 @@ Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all t
 
 | PR (decks-live) | What | State |
 |---|---|---|
-| #2087 | 40 A2/B1 word units (34 to 87, `daily-life` not built), 1,377 cards, ids ru-5000 up | review fixes pushed (wrong senses, plural-only nouns, slang and duplicates dropped); CI re-run pending |
-| #2090 | 11 grammar units: cases 2, past, aspect, imperatives, future, comparison, verbs of motion, numerals, participles, conditional, relative words | stacked on #2087; CI fix pushed (topic names match deck ids) |
+| #2087 | 40 A2/B1 word units (34 to 87), 1,377 cards, ids ru-5000 up | merged; CI green, one review, fixes applied (wrong senses, plural-only nouns, slang, duplicates dropped) |
+| #2090 | 11 grammar units: cases 2, past, aspect, imperatives, future, comparison, verbs of motion, numerals, participles, conditional, relative words | merged; CI green, one review, fixes applied |
+| #2091 | 82 proverbs in 3 decks (ids ru-8500 up) from Wiktionary's Russian proverb entries | merged; CI green, one review, fixes applied (function-word meanings, wrong-sense bases, vulgar and misglossed cards dropped) |
+| #2093 | `daily-life` word unit, 11 words | CI green, review pending |
 
 ### Shortfalls (not invented)
 
-- Words: 37 of 41 built units are under their planned size (1,377 of 2,092 planned words). Smallest: careers 8 of 56, environment 12 of 56, festivals 13 of 41, weddings 15 of 51, travel 17 of 62, services 18 of 51, shopping 19 of 57, cinema 21 of 62. Wiktionary's first-sense glosses rarely carry the theme and most core words are A1 cards. `daily-life` (8 planned words) has no deck.
+- Words: 37 of 41 built units are under their planned size (1,377 of 2,092 planned words). Smallest: careers 8 of 56, environment 12 of 56, festivals 13 of 41, weddings 15 of 51, travel 17 of 62, services 18 of 51, shopping 19 of 57, cinema 21 of 62. Wiktionary's first-sense glosses rarely carry the theme and most core words are A1 cards. `daily-life` has 11 words (#2093).
 - Grammar still planned: `ru-grammar-reported-speech` (no source read that states the rules and gives forms).
 - Plural-only nouns (усы, штаны, шахматы and others) dropped: the format needs a gender and a singular. Slang, archaic and ambiguous words dropped on review.
-- Culture, proverbs and creators: not yet built (see below).
+- Proverbs: 82 of the 140 Wiktionary Russian proverb entries (58 left out: a word with no Wiktionary entry or stress, hyphenated words, vulgar, synonym-only or doubtful glosses). Per-word meanings are the first usable Wiktionary sense of the dictionary form; a few homograph senses may still be loose.
+- Culture: 0 of 72 (the app measure's culture bar). Needs a public-domain English translation aligned to the Russian original with translator, year and rights basis; none was reached and aligned in this session (Wikisource and Gutenberg texts of Pushkin, Chekhov, Gogol, Tolstoy would be the sources). Creators, recommendations and situations not built.
 - Not checked by a Russian speaker. Known reading inconsistencies for vowel plus е (приезд vs поездка, переезд) and `-ее` (будущее); the engine writes non-Russian diphthongs in some loanwords (соус, шоу, раунд, аудио), which were dropped rather than hand-edited: engine follow-up.
