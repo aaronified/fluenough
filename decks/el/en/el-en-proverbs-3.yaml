@@ -1,0 +1,47 @@
+# Layer for el-proverbs-3: each saying's English gloss from its Wiktionary entry, and Wiktionary glosses of its words.
+schema: 1
+id: "el-en-proverbs-3"
+kind: "layer"
+core: "el-proverbs-3"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 3"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "3 Modern Greek sayings from English Wiktionary's proverb entries, each with the entry's own English gloss, and the Wiktionary meaning of each word. Not yet checked by a Greek speaker: please report any mistake."
+
+cards:
+  "el-7541":
+    native: "for an inopportune, ill-timed comment or reaction"
+    bases:
+      "πάρ": { meaning: "to take" }
+      "τον": { meaning: "the" }
+      "στο": { meaning: "to, at, in, on" }
+      "γάμο": { meaning: "marriage, wedding" }
+      "σου": { meaning: "your, of you" }
+      "να": { meaning: "to, so that (introduces the subjunctive)" }
+      "πει": { meaning: "to say, to tell" }
+      "και": { meaning: "and, also" }
+      "του": { meaning: "the" }
+      "χρόνου": { meaning: "time, year" }
+  "el-7542":
+    native: "consoling proverb for women whose firstborn was a daughter, in times when a son was highly desired"
+    bases:
+      "της": { meaning: "the" }
+      "καλομάνας": { meaning: "the good mother, the most loved" }
+      "το": { meaning: "the" }
+      "παιδί": { meaning: "child" }
+      "πρώτο": { meaning: "first" }
+      "να": { meaning: "to, so that (introduces the subjunctive)" }
+      "ναι": { meaning: "to be" }
+      "κόρη": { meaning: "daughter, maiden, girl" }
+  "el-7543":
+    native: "apple does not fall far from the tree, apple does not fall far from the stem"
+    bases:
+      "το": { meaning: "the" }
+      "μήλο": { meaning: "apple" }
+      "κάτω": { meaning: "down, below, beneath" }
+      "απ": { meaning: "from" }
+      "τη": { meaning: "the" }
+      "μηλιά": { meaning: "apple tree" }
+      "θα": { meaning: "will (forms the future tense)" }
+      "πέσει": { meaning: "to fall, fall off, drop" }
