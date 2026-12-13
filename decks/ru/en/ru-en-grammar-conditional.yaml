@@ -1,0 +1,27 @@
+schema: 1
+id: "ru-en-grammar-conditional"
+kind: "layer"
+core: "ru-grammar-conditional"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Would: the conditional"
+license: "CC-BY-SA-4.0"
+description: "Eight verbs in the conditional, built as the English Wikipedia page describes from the past tense of Wiktionary. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Conditional"
+  slot_name: "gender and number"
+  slots:
+    "m": "he would (masculine singular)"
+    "f": "she would (feminine singular)"
+    "n": "it would (neuter singular)"
+    "pl": "they would (plural)"
+  entries:
+    "delat": "to make, to do"
+    "znat": "to know: to be familiar with or accustomed to a person, place, or thing"
+    "nayti": "to find"
+    "govorit": "to speak, to talk"
+    "idti": "to go"
+    "videt": "to see"
+    "zhit": "to live"
+    "rabotat": "to work"
+  notes: "The conditional in Russian is formed by adding the particle бы (by) after the word that marks the supposed subject, into a sentence formed as in the past tense, says the English Wikipedia page on Russian grammar. Thus a man says я (ya) спал (spal) бы (by) or я (ya) бы (by) поспал (pospal) 'I would sleep', and a woman says я (ya) спала (spala) бы (by). Wikipedia's table of сказать (skazat') shows the order я (ya) бы (by) сказал (skazal), она (ona) бы (by) сказала (skazala), они (oni) бы (by) сказали (skazali). Each cell in this table joins a pronoun, бы (by) and the past form from the English Wiktionary entry of the verb, by that rule. Sources: English Wikipedia, Russian grammar, section Conditional mood; the English Wiktionary entry of each verb for the past forms."

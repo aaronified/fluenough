@@ -1,0 +1,29 @@
+schema: 1
+id: "ru-en-grammar-past"
+kind: "layer"
+core: "ru-grammar-past"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The past tense"
+license: "CC-BY-SA-4.0"
+description: "Ten verbs in the past tense, one form for each gender and the plural, from Wiktionary's conjugation tables. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Past tense forms"
+  slot_name: "gender and number"
+  slots:
+    "m": "masculine singular (-л (l))"
+    "f": "feminine singular (-ла (la))"
+    "n": "neuter singular (-ло (lo))"
+    "pl": "plural (-ли (li))"
+  entries:
+    "delat": "to make, to do"
+    "znat": "to know: to be familiar with or accustomed to a person, place, or thing"
+    "nayti": "to find"
+    "govorit": "to speak, to talk"
+    "idti": "to go"
+    "videt": "to see"
+    "zhit": "to live"
+    "rabotat": "to work"
+    "vzyat": "to take"
+    "dat": "to give"
+  notes: "The Russian past tense is gender specific, says the English Wikipedia page on Russian grammar: -л (l) for masculine singular subjects, -ла (la) for feminine, -ло (lo) for neuter and -ли (li) for plural subjects. This applies to all persons: a man says я (ya) спал (spal) 'I slept' and a woman says я (ya) спала (spala). There is no change for person. The forms in the table are those of the English Wiktionary entry of each verb (masculine, feminine, neuter and plural past); several verbs have irregular past forms, for example идти (idti) has шёл (shyol), шла (shla), шло (shlo), шли (shli). Sources: English Wikipedia, Russian grammar, section Past tense; the English Wiktionary entry of each verb."

@@ -1,0 +1,199 @@
+# Sources read: the English Wikipedia page "Russian grammar" and the entries of the English Wiktionary (CC BY-SA), whose tables give every form.
+schema: 1
+id: "ru-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["positive", "comparative", "superlative"]
+  entries:
+    - lemma: "хороший"
+      key: "khoroshiy"
+      reading: "khoroshiy"
+      ipa: "xɐˈroʂɨj"
+      forms:
+        "positive": "хороший"
+        "comparative": "лучше"
+        "superlative": "лучший"
+      readings:
+        "positive": "khoroshiy"
+        "comparative": "luchshe"
+        "superlative": "luchshiy"
+      ipas:
+        "positive": "xɐˈroʂɨj"
+        "comparative": "ˈlutɕʂə"
+        "superlative": "ˈlutɕʂɨj"
+    - lemma: "большой"
+      key: "bolshoy"
+      reading: "bolshoy"
+      ipa: "bɐlʲˈʂoj"
+      forms:
+        "positive": "большой"
+        "comparative": "больше"
+        "superlative": "наибольший"
+      readings:
+        "positive": "bolshoy"
+        "comparative": "bolshe"
+        "superlative": "naibolshiy"
+      ipas:
+        "positive": "bɐlʲˈʂoj"
+        "comparative": "ˈbolʲʂə"
+        "superlative": "nəɪˈbolʲʂɨj"
+    - lemma: "новый"
+      key: "novy"
+      reading: "novy"
+      ipa: "ˈnovɨj"
+      forms:
+        "positive": "новый"
+        "comparative": "новее"
+        "superlative": "новейший"
+      readings:
+        "positive": "novy"
+        "comparative": "novee"
+        "superlative": "noveyshiy"
+      ipas:
+        "positive": "ˈnovɨj"
+        "comparative": "ˈnovʲɪjɪ"
+        "superlative": "nɐˈvʲejʂɨj"
+    - lemma: "дорогой"
+      key: "dorogoy"
+      reading: "dorogoy"
+      ipa: "dərɐˈɡoj"
+      forms:
+        "positive": "дорогой"
+        "comparative": "дороже"
+        "superlative": "дорожайший"
+      readings:
+        "positive": "dorogoy"
+        "comparative": "dorozhe"
+        "superlative": "dorozhayshiy"
+      ipas:
+        "positive": "dərɐˈɡoj"
+        "comparative": "dɐˈroʐə"
+        "superlative": "dərɐˈʐajʂɨj"
+    - lemma: "добрый"
+      key: "dobry"
+      reading: "dobry"
+      ipa: "ˈdobrɨj"
+      forms:
+        "positive": "добрый"
+        "comparative": "добрее"
+        "superlative": "добрейший"
+      readings:
+        "positive": "dobry"
+        "comparative": "dobree"
+        "superlative": "dobreyshiy"
+      ipas:
+        "positive": "ˈdobrɨj"
+        "comparative": "dɐˈbrʲejə"
+        "superlative": "dɐˈbrʲejʂɨj"
+    - lemma: "старый"
+      key: "stary"
+      reading: "stary"
+      ipa: "ˈstarɨj"
+      forms:
+        "positive": "старый"
+        "comparative": "старее"
+        "superlative": "самый старый"
+      readings:
+        "positive": "stary"
+        "comparative": "staree"
+        "superlative": "samy stary"
+      ipas:
+        "positive": "ˈstarɨj"
+        "comparative": "stɐˈrʲejə"
+        "superlative": "ˈsamɨj ˈstarɨj"
+    - lemma: "целый"
+      key: "tsely"
+      reading: "tsely"
+      ipa: "ˈtsɛlɨj"
+      forms:
+        "positive": "целый"
+        "comparative": "целее"
+        "superlative": null
+      readings:
+        "positive": "tsely"
+        "comparative": "tselee"
+      ipas:
+        "positive": "ˈtsɛlɨj"
+        "comparative": "tsɨˈlʲejə"
+    - lemma: "плохой"
+      key: "plokhoy"
+      reading: "plokhoy"
+      ipa: "plɐˈxoj"
+      forms:
+        "positive": "плохой"
+        "comparative": "хуже"
+        "superlative": "худший"
+      readings:
+        "positive": "plokhoy"
+        "comparative": "khuzhe"
+        "superlative": "khudshiy"
+      ipas:
+        "positive": "plɐˈxoj"
+        "comparative": "ˈxuʐə"
+        "superlative": "ˈxutʂɨj"
+    - lemma: "полный"
+      key: "polny"
+      reading: "polny"
+      ipa: "ˈpolnɨj"
+      forms:
+        "positive": "полный"
+        "comparative": "полнее"
+        "superlative": "полнейший"
+      readings:
+        "positive": "polny"
+        "comparative": "polnee"
+        "superlative": "polneyshiy"
+      ipas:
+        "positive": "ˈpolnɨj"
+        "comparative": "pɐlˈnʲejə"
+        "superlative": "pɐlˈnʲejʂɨj"
+    - lemma: "молодой"
+      key: "molodoy"
+      reading: "molodoy"
+      ipa: "məlɐˈdoj"
+      forms:
+        "positive": "молодой"
+        "comparative": "моложе"
+        "superlative": "самый молодой"
+      readings:
+        "positive": "molodoy"
+        "comparative": "molozhe"
+        "superlative": "samy molodoy"
+      ipas:
+        "positive": "məlɐˈdoj"
+        "comparative": "mɐˈloʐə"
+        "superlative": "ˈsamɨj məlɐˈdoj"
+    - lemma: "белый"
+      key: "bely"
+      reading: "bely"
+      ipa: "ˈbʲelɨj"
+      forms:
+        "positive": "белый"
+        "comparative": "белее"
+        "superlative": null
+      readings:
+        "positive": "bely"
+        "comparative": "belee"
+      ipas:
+        "positive": "ˈbʲelɨj"
+        "comparative": "bʲɪˈlʲejə"
+    - lemma: "красный"
+      key: "krasny"
+      reading: "krasny"
+      ipa: "ˈkrasnɨj"
+      forms:
+        "positive": "красный"
+        "comparative": "краснее"
+        "superlative": "краснейший"
+      readings:
+        "positive": "krasny"
+        "comparative": "krasnee"
+        "superlative": "krasneyshiy"
+      ipas:
+        "positive": "ˈkrasnɨj"
+        "comparative": "krɐˈsnʲejə"
+        "superlative": "krɐˈsnʲejʂɨj"

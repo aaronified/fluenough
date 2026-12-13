@@ -1,0 +1,350 @@
+schema: 1
+id: "de-shopping"
+part: "core"
+kind: "vocab"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org German entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "shopping"
+tags: ["unreviewed"]
+cards:
+  - id: "de-5254"
+    target: "verkaufen"
+    ipa: "fɛɐ̯ˈkaʊfən"
+    pos: "verb"
+    tags: ["shopping"]
+    bases: "self"
+  - id: "de-5255"
+    target: "liefern"
+    ipa: "ˈliːfɐn"
+    pos: "verb"
+    tags: ["shopping"]
+    bases: "self"
+  - id: "de-5256"
+    target: "zurückgeben"
+    ipa: "tsuˈʁʏkɡeːbən"
+    pos: "verb"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5257"
+    target: "aussuchen"
+    ipa: "ˈaʊsuːxən"
+    pos: "verb"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5258"
+    target: "Artikel"
+    ipa: "aʁˈtɪkəl"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5259"
+    target: "Internet"
+    ipa: "ˈɪntɐnət"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5260"
+    target: "Laden"
+    ipa: "ˈlaːdən"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Läden" }]
+  - id: "de-5261"
+    target: "Ware"
+    ipa: "ˈvaːʁə"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Waren" }]
+  - id: "de-5262"
+    target: "Angebot"
+    ipa: "ˈanɡəboːt"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Angebote" }]
+  - id: "de-5263"
+    target: "Qualität"
+    ipa: "kvaliˈtɛːt"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Qualitäten" }]
+  - id: "de-5264"
+    target: "billig"
+    ipa: "ˈbɪlɪç"
+    pos: "adj"
+    tags: ["shopping"]
+    bases: "self"
+  - id: "de-5265"
+    target: "Produkt"
+    ipa: "ˈpʁoːdʊkt"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Produkte" }]
+  - id: "de-5266"
+    target: "Kreditkarte"
+    ipa: "ˈkʁeːdɪtkaʁtə"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kreditkarten" }]
+  - id: "de-5267"
+    target: "umtauschen"
+    ipa: "ˈʊmtaʊʃən"
+    pos: "verb"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5268"
+    target: "günstig"
+    ipa: "ˈɡʏnstɪç"
+    pos: "adj"
+    tags: ["shopping"]
+    bases: "self"
+  - id: "de-5269"
+    target: "Buchhandlung"
+    ipa: "ˈbuːxhandlʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Buchhandlungen" }]
+  - id: "de-5270"
+    target: "Bargeld"
+    ipa: "ˈbaːɐ̯ɡəlt"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Bargelder" }]
+  - id: "de-5271"
+    target: "Quittung"
+    ipa: "ˈkvɪtʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Quittungen" }]
+  - id: "de-5272"
+    target: "Garantie"
+    ipa: "ɡaʁanˈtiː"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Garantien" }]
+  - id: "de-5273"
+    target: "Einkaufszentrum"
+    ipa: "ˈaɪnkaʊfstsəntʁʊm"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Einkaufszentren" }]
+  - id: "de-5274"
+    target: "Trinkgeld"
+    ipa: "ˈtʁɪŋkɡəlt"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Trinkgelder" }]
+  - id: "de-5275"
+    target: "Schaufenster"
+    ipa: "ˈʃaʊfənstɐ"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5276"
+    target: "Rabatt"
+    ipa: "ʁaˈbat"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Rabatte" }]
+  - id: "de-5277"
+    target: "Lieferung"
+    ipa: "ˈliːfəʁʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Lieferungen" }]
+  - id: "de-5278"
+    target: "Verpackung"
+    ipa: "fɛɐ̯ˈpakʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Verpackungen" }]
+  - id: "de-5279"
+    target: "Wechselgeld"
+    ipa: "ˈvɛksəlɡəlt"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Wechselgelder" }]
+  - id: "de-5280"
+    target: "Kaufhaus"
+    ipa: "ˈkaʊfhaʊs"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kaufhäuser" }]
+  - id: "de-5281"
+    target: "Kiosk"
+    ipa: "ˈkiːɔsk"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kioske" }]
+  - id: "de-5282"
+    target: "Boutique"
+    ipa: "ˈboːʊtɪkvə"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Boutiquen" }]
+  - id: "de-5283"
+    target: "Flohmarkt"
+    ipa: "ˈfloːmaʁkt"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Flohmärkte" }]
+  - id: "de-5284"
+    target: "Rückgabe"
+    ipa: "ˈʁʏkɡabə"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Rückgaben" }]
+  - id: "de-5285"
+    target: "Sonderangebot"
+    ipa: "ˈzɔndəʁaŋəbɔt"
+    pos: "noun"
+    gender: "n"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Sonderangebote" }]
+  - id: "de-5286"
+    target: "preiswert"
+    ipa: "ˈpʁaɪsveːɐ̯t"
+    pos: "adj"
+    tags: ["shopping"]
+    bases: "self"
+  - id: "de-5287"
+    target: "Kassenzettel"
+    ipa: "ˈkasəntsətəl"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-5288"
+    target: "Ausverkauf"
+    ipa: "ˈaʊsvɐkaʊf"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Ausverkäufe" }]
+  - id: "de-5289"
+    target: "Gutschein"
+    ipa: "ˈɡuːtʃaɪn"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gutscheine" }]
+  - id: "de-5290"
+    target: "Drogerie"
+    ipa: "dʁoɡəˈʁiː"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Drogerien" }]

@@ -1,0 +1,28 @@
+schema: 1
+id: "ru-en-grammar-aspect"
+kind: "layer"
+core: "ru-grammar-aspect"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Aspect pairs"
+license: "CC-BY-SA-4.0"
+description: "Eleven verbs with their perfective partner, as Wiktionary lists them. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Imperfective and perfective"
+  slot_name: "aspect"
+  slots:
+    "imperfective": "imperfective (the action in progress, or repeated)"
+    "perfective": "perfective (the action completed)"
+  entries:
+    "delat": "to make, to do"
+    "znat": "to know: to be familiar with or accustomed to a person, place, or thing"
+    "govorit": "to speak, to talk"
+    "idti": "to go"
+    "zhit": "to live"
+    "rabotat": "to work"
+    "dumat": "to think"
+    "spat": "to sleep"
+    "zhdat": "to wait for"
+    "smotret": "to look, to gaze"
+    "igrat": "to play"
+  notes: "Russian verbs have an aspect, say the English Wikipedia page on Russian grammar: the loss of three of the former six tenses was offset by the development of verbal aspect, as in other Slavic languages. Most verbs come in pairs, an imperfective and a perfective. Wikipedia explains that the present tense belongs to imperfective verbs, while perfective verbs refer to an action expected to be completed and have no present: the same personal endings give the future simple. Each pair in the table is one listed in the English Wiktionary entry of the imperfective verb, where the perfective entry names it back as its imperfective. A verb may have more than one perfective partner (with a different shade of meaning); only the first partner that Wiktionary links in both directions is shown. Sources: English Wikipedia, Russian grammar, sections Verbs and Present-future tense; the English Wiktionary entries of the verbs."
