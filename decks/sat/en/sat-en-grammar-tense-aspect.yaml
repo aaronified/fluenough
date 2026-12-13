@@ -1,0 +1,79 @@
+schema: 1
+id: "sat-en-grammar-tense-aspect"
+kind: "layer"
+core: "sat-grammar-tense-aspect"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Tense and aspect: when it happens and whether it goes on"
+description: "Five longer endings, one small word and four short sentences that show when something happens and whether it goes on. Taken from Wiktionary's entries and examples and from Wikipedia. Not yet checked by a Santali speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "sat-0620":
+    native: "ending: is doing it, right now (present)"
+    notes:
+      "n1": "Wiktionary calls ᱮᱫᱠᱟᱱ (edkan) a special incomplete present suffix: it joins ᱮᱫ (et') and ᱠᱟᱱ (kan), and says the action is going on now. Compare plain ᱮᱫ (et'), a general incomplete present, in the verb-endings deck."
+      "n2": "Wikipedia lists the active present progressive as -et' (-kan), the ending ᱮᱫ (et') with kan."
+  "sat-0621":
+    native: "ending: was doing it (past, going on)"
+    notes:
+      "n1": "Wiktionary calls ᱮᱫᱛᱟᱦᱮᱸᱠᱟᱱ (edtahẽkan) a general incomplete past suffix, made of ᱮᱫ (et') and ᱛᱟᱦᱮᱸᱠᱟᱱ (tahẽkan): the action was going on in the past."
+      "n2": "Wikipedia lists the active past progressive as -et'-tahẽkan."
+  "sat-0622":
+    native: "ending: had done it (earlier past)"
+    notes:
+      "n1": "Wiktionary calls ᱞᱮᱫᱛᱟᱦᱮᱸᱠᱟᱱ (ledtahẽkan) an indecisive pluperfect suffix, made of ᱞᱮᱫ (let') and ᱛᱟᱦᱮᱸᱠᱟᱱ (tahẽkan). A pluperfect is the had-done past; Wiktionary does not explain indecisive."
+  "sat-0623":
+    native: "ending: was doing it, just then (past)"
+    notes:
+      "n1": "Wiktionary calls ᱮᱫᱠᱟᱱᱛᱟᱦᱮᱸᱠᱟᱱ (edkantahẽkan) a special incomplete past suffix, made of ᱮᱫ (et'), ᱠᱟᱱ (kan) and ᱛᱟᱦᱮᱸᱠᱟᱱ (tahẽkan). It is the past of ᱮᱫᱠᱟᱱ (edkan)."
+  "sat-0624":
+    native: "ending: is about to do it (future)"
+    notes:
+      "n1": "Wiktionary calls ᱞᱟᱜᱤᱫ (lagit') an inchoative future suffix; inchoative means the action is about to begin. Its source is Skrefsrud's grammar (1873)."
+  "sat-0625":
+    native: "was ... -ing (marks the incomplete past)"
+    notes:
+      "n1": "Wiktionary: ᱛᱟᱦᱮᱸᱡ (tahẽc') introduces the incomplete past tense. It stands after the verb and its ending: ᱫᱟᱹᱲᱮᱫ ᱛᱟᱦᱮᱸᱡ (dāṛet' tahẽc') is was running."
+      "n2": "The verb-endings deck has ᱫᱟᱜ ᱮᱫ ᱛᱟᱦᱮᱸᱡ (dak' et' tahẽc'), it was raining, with the same word."
+  "sat-0626":
+    native: "A dog was running."
+    notes:
+      "n1": "Wiktionary's example for ᱥᱮᱛᱟ (seta), dog. The verb ᱫᱟᱹᱲ (dāṛ) takes the ending ᱮᱫ (et'), which says it is going on, and ᱛᱟᱦᱮᱸᱡ (tahẽc') puts it in the past: was running. The stem stays whole."
+    bases:
+      "ᱢᱤᱫᱴᱟᱹᱝ": "a"
+      "ᱥᱮᱛᱟ": "dog"
+      "ᱫᱟᱹᱲᱮᱫ": "to run"
+      "ᱛᱟᱦᱮᱸᱡ": "introduces the incomplete past"
+  "sat-0627":
+    native: "He wanted to study French."
+    notes:
+      "n1": "Wiktionary's example for ᱛᱟᱦᱮᱸᱡ (tahẽc'). Compare ᱩᱱᱤ ᱯᱚᱛᱚᱵ ᱟᱹᱠᱷᱨᱤᱧ ᱥᱮᱱᱟᱭ ᱠᱟᱱᱟ (uni po̠to̠p' ākhriñ senay kana), he wants to sell the book, Wiktionary's example for ᱥᱮᱱᱟ (sena): there the sentence ends with ᱠᱟᱱᱟ (kana), here ᱠᱟᱱ ᱛᱟᱦᱮᱸᱡ (kan tahẽc')."
+      "n2": "Wikipedia glosses kan as the copula of the ongoing aspect and the closing -a as the mark of a finite verb. Here kan is followed by ᱛᱟᱦᱮᱸᱡ (tahẽc') and the closing -a is not there."
+    bases:
+      "ᱩᱱᱤ": "he; she"
+      "ᱯᱷᱮᱨᱮᱧ": "French"
+      "ᱯᱟᱲᱦᱟᱣ": "to study"
+      "ᱥᱮᱱᱟᱭ": "to want; ending: he or she"
+      "ᱠᱟᱱ": "is (the small word before the past word)"
+      "ᱛᱟᱦᱮᱸᱡ": "introduces the incomplete past"
+  "sat-0628":
+    native: "We will go tomorrow."
+    notes:
+      "n1": "Wiktionary's example for ᱜᱟᱯᱟ (gapa), tomorrow. ᱞᱮ (le) is the doer, we (not counting you), and it sits right after the first word; the verb ᱥᱮᱱ (sen) takes ᱚᱜ (o̠k') and the closing ᱟ (a)."
+      "n2": "Wikipedia: a verb with no thing acted on takes the middle ending -o̠k' for the future and present; the plain future of a doing verb has no ending of its own. The doer's marker may follow the word before the verb."
+    bases:
+      "ᱜᱟᱯᱟ": "tomorrow"
+      "ᱞᱮ": "ending: we, not counting you"
+      "ᱥᱮᱱᱚᱜᱼᱟ": "to go; future ending"
+  "sat-0629":
+    native: "People are crossing the river in a boat."
+    notes:
+      "n1": "Wiktionary's example for ᱯᱟᱨᱚᱢ (paro̠m), to cross. ᱯᱟᱨᱚᱢᱚᱜ ᱠᱟᱱᱟ (paro̠mo̠k' kana) is cross, ᱚᱜ (o̠k'), and kan with the closing -a: it is going on now."
+      "n2": "Wikipedia lists the middle present progressive as -o̠k'-kan."
+    bases:
+      "ᱰᱷᱚᱸᱜᱟ": "boat"
+      "ᱛᱮ": "by; with"
+      "ᱜᱟᱰᱟ": "river"
+      "ᱠᱚ": "ending: they, more than two"
+      "ᱯᱟᱨᱚᱢᱚᱜ": "to cross; ending: going on"
+      "ᱠᱟᱱᱟ": "is"

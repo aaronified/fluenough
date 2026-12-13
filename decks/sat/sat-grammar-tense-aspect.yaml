@@ -1,0 +1,118 @@
+schema: 1
+id: "sat-grammar-tense-aspect"
+part: "core"
+kind: "vocab"
+language: { code: "sat", iso639_3: "sat", name: "Santali", script: "ol_chiki", icon: "ᱥ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "sat-0620"
+    target: "-ᱮᱫᱠᱟᱱ"
+    reading: "-edkan"
+    ipa: "edkan"
+    phonetic: "[edkan]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%AE%E1%B1%AB%E1%B1%A0%E1%B1%9F%E1%B1%B1" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: "self"
+  - id: "sat-0621"
+    target: "-ᱮᱫᱛᱟᱦᱮᱸᱠᱟᱱ"
+    reading: "-edtahẽkan"
+    ipa: "edtahẽkan"
+    phonetic: "[edtahẽkan]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%AE%E1%B1%AB%E1%B1%9B%E1%B1%9F%E1%B1%A6%E1%B1%AE%E1%B1%B8%E1%B1%A0%E1%B1%9F%E1%B1%B1" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: "self"
+  - id: "sat-0622"
+    target: "-ᱞᱮᱫᱛᱟᱦᱮᱸᱠᱟᱱ"
+    reading: "-ledtahẽkan"
+    ipa: "ledtahẽkan"
+    phonetic: "[ledtahẽkan]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%9E%E1%B1%AE%E1%B1%AB%E1%B1%9B%E1%B1%9F%E1%B1%A6%E1%B1%AE%E1%B1%B8%E1%B1%A0%E1%B1%9F%E1%B1%B1" }
+    bases: "self"
+  - id: "sat-0623"
+    target: "-ᱮᱫᱠᱟᱱᱛᱟᱦᱮᱸᱠᱟᱱ"
+    reading: "-edkantahẽkan"
+    ipa: "edkantahẽkan"
+    phonetic: "[edkantahẽkan]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%AE%E1%B1%AB%E1%B1%A0%E1%B1%9F%E1%B1%B1%E1%B1%9B%E1%B1%9F%E1%B1%A6%E1%B1%AE%E1%B1%B8%E1%B1%A0%E1%B1%9F%E1%B1%B1" }
+    bases: "self"
+  - id: "sat-0624"
+    target: "-ᱞᱟᱜᱤᱫ"
+    reading: "-lagit'"
+    ipa: "laɡit"
+    phonetic: "[laɡit]"
+    phonetic_source: "rules"
+    pos: "other"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%9E%E1%B1%9F%E1%B1%9C%E1%B1%A4%E1%B1%AB" }
+    bases: "self"
+  - id: "sat-0625"
+    target: "ᱛᱟᱦᱮᱸᱡ"
+    reading: "tahẽc'"
+    ipa: "tahẽtʃ"
+    phonetic: "[tahẽc]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%9B%E1%B1%9F%E1%B1%A6%E1%B1%AE%E1%B1%B8%E1%B1%A1" }
+      - { id: "n2", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%AB%E1%B1%9F%E1%B1%9C" }
+    bases: "self"
+  - id: "sat-0626"
+    target: "ᱢᱤᱫᱴᱟᱹᱝ ᱥᱮᱛᱟ ᱫᱟᱹᱲᱮᱫ ᱛᱟᱦᱮᱸᱡ"
+    reading: "midṭāṅ seta dāṛet' tahẽc'"
+    ipa: "midʈaːŋ seta daːɽet tahẽtʃ"
+    phonetic: "[midʈəŋ seta dəɽet tahẽc]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A5%E1%B1%AE%E1%B1%9B%E1%B1%9F" }
+    bases: [{ word: "ᱢᱤᱫᱴᱟᱹᱝ", base: "ᱢᱤᱫᱴᱟᱹᱝ", reading: "midṭāṅ" }, { word: "ᱥᱮᱛᱟ", base: "ᱥᱮᱛᱟ", reading: "seta" }, { word: "ᱫᱟᱹᱲᱮᱫ", base: "ᱫᱟᱹᱲ", reading: "dāṛ" }, { word: "ᱛᱟᱦᱮᱸᱡ", base: "ᱛᱟᱦᱮᱸᱡ", reading: "tahẽc'" }]
+  - id: "sat-0627"
+    target: "ᱩᱱᱤ ᱯᱷᱮᱨᱮᱧ ᱯᱟᱲᱦᱟᱣ ᱥᱮᱱᱟᱭ ᱠᱟᱱ ᱛᱟᱦᱮᱸᱡ"
+    reading: "uni phereñ paṛhaw senay kan tahẽc'"
+    ipa: "uni pʰereɲ paɽhaw senaj kan tahẽtʃ"
+    phonetic: "[uni pʰereɲ paɽhaw senaj kan tahẽc]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%9B%E1%B1%9F%E1%B1%A6%E1%B1%AE%E1%B1%B8%E1%B1%A1" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: [{ word: "ᱩᱱᱤ", base: "ᱩᱱᱤ", reading: "uni" }, { word: "ᱯᱷᱮᱨᱮᱧ", base: "ᱯᱷᱮᱨᱮᱧ", reading: "phereñ" }, { word: "ᱯᱟᱲᱦᱟᱣ", base: "ᱯᱟᱲᱦᱟᱣ", reading: "paṛhaw" }, { word: "ᱥᱮᱱᱟᱭ", base: "ᱥᱮᱱᱟ", reading: "sena" }, { word: "ᱠᱟᱱ", base: "ᱠᱟᱱ", reading: "kan" }, { word: "ᱛᱟᱦᱮᱸᱡ", base: "ᱛᱟᱦᱮᱸᱡ", reading: "tahẽc'" }]
+  - id: "sat-0628"
+    target: "ᱜᱟᱯᱟ ᱞᱮ ᱥᱮᱱᱚᱜᱼᱟ"
+    reading: "gapa le seno̠k'a"
+    ipa: "ɡapa le senɔka"
+    phonetic: "[ɡapa le senɔka]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%9C%E1%B1%9F%E1%B1%AF%E1%B1%9F" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: [{ word: "ᱜᱟᱯᱟ", base: "ᱜᱟᱯᱟ", reading: "gapa" }, { word: "ᱞᱮ", base: "ᱞᱮ", reading: "le" }, { word: "ᱥᱮᱱᱚᱜᱼᱟ", base: "ᱥᱮᱱ", reading: "sen" }]
+  - id: "sat-0629"
+    target: "ᱰᱷᱚᱸᱜᱟ ᱛᱮ ᱜᱟᱰᱟ ᱠᱚ ᱯᱟᱨᱚᱢᱚᱜ ᱠᱟᱱᱟ"
+    reading: "ḍhõ̠ga te gaḍa ko̠ paro̠mo̠k' kana"
+    ipa: "ɖʱɔ̃ɡa te ɡaɖa kɔ parɔmɔk kana"
+    phonetic: "[ɖʱɔ̃ɡa te ɡaɖa kɔ parɔmɔk kana]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%AF%E1%B1%9F%E1%B1%A8%E1%B1%9A%E1%B1%A2" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: [{ word: "ᱰᱷᱚᱸᱜᱟ", base: "ᱰᱷᱚᱸᱜᱟ", reading: "ḍhõ̠ga" }, { word: "ᱛᱮ", base: "ᱛᱮ", reading: "te" }, { word: "ᱜᱟᱰᱟ", base: "ᱜᱟᱰᱟ", reading: "gaḍa" }, { word: "ᱠᱚ", base: "ᱠᱚ", reading: "ko̠" }, { word: "ᱯᱟᱨᱚᱢᱚᱜ", base: "ᱯᱟᱨᱚᱢ", reading: "paro̠m" }, { word: "ᱠᱟᱱᱟ", base: "ᱠᱟᱱᱟ", reading: "kana" }]
