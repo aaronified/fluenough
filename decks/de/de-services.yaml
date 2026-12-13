@@ -1,0 +1,424 @@
+schema: 1
+id: "de-services"
+part: "core"
+kind: "vocab"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org German entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "services"
+tags: ["unreviewed"]
+cards:
+  - id: "de-6091"
+    target: "beschweren"
+    ipa: "bəˈʃveːʁən"
+    pos: "verb"
+    tags: ["services"]
+    bases: "self"
+  - id: "de-6092"
+    target: "reinigen"
+    ipa: "ˈʁaɪniɡən"
+    pos: "verb"
+    tags: ["services"]
+    bases: "self"
+  - id: "de-6093"
+    target: "beraten"
+    ipa: "bəˈʁaːtən"
+    pos: "verb"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6094"
+    target: "überweisen"
+    ipa: "ˈyːbɐvaɪzən"
+    pos: "verb"
+    tags: ["services"]
+    bases: "self"
+  - id: "de-6095"
+    target: "zustellen"
+    ipa: "ˈtsuːʃtələn"
+    pos: "verb"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6096"
+    target: "ausleihen"
+    ipa: "ˈaʊslaɪən"
+    pos: "verb"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6097"
+    target: "abschicken"
+    ipa: "ˈapʃɪkən"
+    pos: "verb"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6098"
+    target: "einzahlen"
+    ipa: "ˈaɪntsaːlən"
+    pos: "verb"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6099"
+    target: "abheben"
+    ipa: "ˈapheːbən"
+    pos: "verb"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6100"
+    target: "Anwalt"
+    ipa: "ˈanvalt"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Anwälte" }]
+  - id: "de-6101"
+    target: "Paket"
+    ipa: "paˈkeːt"
+    pos: "noun"
+    gender: "n"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Pakete" }]
+  - id: "de-6102"
+    target: "Kosten"
+    ipa: "ˈkɔstən"
+    pos: "noun"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6103"
+    target: "Kopie"
+    ipa: "koˈpiː"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kopien" }]
+  - id: "de-6104"
+    target: "Reparatur"
+    ipa: "ʁepaʁaˈtuːɐ̯"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Reparaturen" }]
+  - id: "de-6105"
+    target: "Briefkasten"
+    ipa: "ˈbʁiːfkastən"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Briefkästen" }]
+  - id: "de-6106"
+    target: "Postkarte"
+    ipa: "ˈpɔstkaʁtə"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Postkarten" }]
+  - id: "de-6107"
+    target: "Amt"
+    ipa: "amt"
+    pos: "noun"
+    gender: "n"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Ämter" }]
+  - id: "de-6108"
+    target: "Beschwerde"
+    ipa: "bəˈʃvɛʁdə"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Beschwerden" }]
+  - id: "de-6109"
+    target: "Konto"
+    ipa: "ˈkɔnto"
+    pos: "noun"
+    gender: "n"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Konten" }]
+  - id: "de-6110"
+    target: "Handwerker"
+    ipa: "ˈhantvɐkɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6111"
+    target: "Einschreiben"
+    ipa: "ˈaɪnʃʁaɪbən"
+    pos: "noun"
+    gender: "n"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6112"
+    target: "Warteschlange"
+    ipa: "ˈvaʁtəʃlaŋə"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Warteschlangen" }]
+  - id: "de-6113"
+    target: "Postleitzahl"
+    ipa: "ˈpɔstlaɪtsaːl"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Postleitzahlen" }]
+  - id: "de-6114"
+    target: "Klempner"
+    ipa: "ˈklɛmpnɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6115"
+    target: "Behörde"
+    ipa: "bəˈhœʁdə"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Behörden" }]
+  - id: "de-6116"
+    target: "Schneiderin"
+    ipa: "ˈʃnaɪdəʁɪn"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Schneiderinnen" }]
+  - id: "de-6117"
+    target: "Mechaniker"
+    ipa: "meˈçaːnikɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6118"
+    target: "Elektriker"
+    ipa: "eˈlɛktʁikɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6119"
+    target: "Gebühr"
+    ipa: "ɡəˈbyːɐ̯"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Gebühren" }]
+  - id: "de-6120"
+    target: "Briefträger"
+    ipa: "ˈbʁiːftʁɛːɡɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6121"
+    target: "Päckchen"
+    ipa: "ˈpɛkçən"
+    pos: "noun"
+    gender: "n"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6122"
+    target: "Geldautomat"
+    ipa: "ˈɡɛldaʊtɔmaːt"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Geldautomaten" }]
+  - id: "de-6123"
+    target: "Absender"
+    ipa: "ˈapzəndɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6124"
+    target: "Dienstleistung"
+    ipa: "ˈdiːnstlaɪstʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Dienstleistungen" }]
+  - id: "de-6125"
+    target: "Überweisung"
+    ipa: "ˈyːbɐvaɪzʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Überweisungen" }]
+  - id: "de-6126"
+    target: "Beratung"
+    ipa: "bəˈʁaːtʊŋ"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Beratungen" }]
+  - id: "de-6127"
+    target: "Kundendienst"
+    ipa: "ˈkʊndəndiːnst"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Kundendienste" }]
+  - id: "de-6128"
+    target: "Sparkonto"
+    ipa: "ˈʃpaːɐ̯kɔnto"
+    pos: "noun"
+    gender: "n"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Sparkonten" }]
+  - id: "de-6129"
+    target: "Makler"
+    ipa: "ˈmaːklɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6130"
+    target: "Notar"
+    ipa: "noˈtaːɐ̯"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Notare" }]
+  - id: "de-6131"
+    target: "Girokonto"
+    ipa: "ˈɡiːʁɔkɔnto"
+    pos: "noun"
+    gender: "n"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Girokonten" }]
+  - id: "de-6132"
+    target: "Installateur"
+    ipa: "ɪnstalaˈtɔɪɐ̯"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Installateure" }]
+  - id: "de-6133"
+    target: "Fahrschule"
+    ipa: "ˈfaːɐ̯ʃuːlə"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Fahrschulen" }]
+  - id: "de-6134"
+    target: "Steuerberater"
+    ipa: "ˈʃtɔɪɐbəʁatɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "de-6135"
+    target: "Passbild"
+    ipa: "ˈpasbɪlt"
+    pos: "noun"
+    gender: "n"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Passbilder" }]
