@@ -1,0 +1,120 @@
+# The Magahi dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar. Tool data only.
+#
+# Owner, 2026-12-04: the headword is in the language's first script. In
+# assets/languages.yaml `mag` lists devanagari only, so Devanagari is the headword
+# script. HONEST COUNT: Wiktionary's "Magahi" extract (835 records) is almost all
+# Kaithi: 805 Kaithi headwords, 18 Devanagari headwords, 12 hyphen-led affix titles
+# (skipped). Kaithi is NOT listed for `mag` in assets/languages.yaml, so those 805
+# records are skipped, not carried and not converted. The pack is therefore tiny
+# (the Devanagari headwords of the usable parts of speech). Most Kaithi headwords
+# carry a Devanagari spelling as a form row tagged `Devanagari`; turning those into
+# Devanagari headwords would need a tool change (promote a tagged form to the
+# headword), reported to the architect and not done here.
+# No other listed script, so `filters.script_forms` is empty. The rows tagged
+# `romanization` are a romanisation, not a script, and are dropped.
+schema: 1
+language: "mag"
+name: "Magahi"
+scripts: ["DEVANAGARI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# No Tatoeba block: downloads.tatoeba.org has no `mag` export (404, checked 2026-12-04),
+# so the pack has Wiktionary's own examples only.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Magahi"
+    url: "https://kaikki.org/dictionary/Magahi/kaikki.org-dictionary-Magahi.jsonl"
+    lang_code: "mag"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Magahi"
+filters:
+  # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns),
+  # `suffix`, `prefix`. `classifier` is kept as `clf`, as Bengali does.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    classifier: "clf"
+  # The same safety set as Spanish. The extract also tags senses `slang`, `familiar`,
+  # `dialectal`, `figuratively`, `uncommon`, `literary`, `poetic`: register or topic,
+  # shown as tags, not dropped (`vulgar`, `derogatory`, `offensive` and `obsolete`
+  # already are).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "error-unrecognized-form"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  # Devanagari Magahi blocks. Only words whose meaning is certain: the Sanskritic
+  # and loan terms Magahi shares with Hindi and Bhojpuri (sex, intercourse, rape,
+  # prostitute, porn, penis, breast, suicide, condom). Native Magahi obscenities
+  # cannot be vouched for by this run and are NOT listed; the source's own tag
+  # `vulgar` (3 senses) drops the explicit ones it knows. Left out on purpose
+  # (ordinary words in other senses or not certain): लिंग, योनी, गू, फास, फांसी,
+  # नग्न, काम, वीर्य, घाटी, निरोध alone is the condom word but also "restraint",
+  # so only the exact word is blocked as in Konkani.
+  block_words: ["tatoeba"]
+  block_patterns: ["[a-z]", "^tatoeba", "^सेक्स", "^संभोग", "^सम्भोग", "^बलात्कार",
+                   "^आत्महत्या", "^आत्मघात", "^वेश्या", "^देहविक्रय", "^पॉर्न", "^पोर्न",
+                   "^शिश्न", "^स्तन", "^मैथुन", "^हस्तमैथुन", "^लैंगिक", "^कंडोम", "^निरोध$"]
+  block_phrases: []
+  link_tlds: ["in"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+# IPA: tools/transcribe.py has no Magahi engine (transcribe(..., 'mag') raises KeyError)
+# and there is no decks/mag phonetics file, so the pack carries no IPA. No Latin
+# reading: the dictionary is in the first script only.
+engines:
+  reading: false
+  variety: "Magahi (Devanagari) as Wiktionary writes it"
+checks:
+  - {query: "हर", id: "हर#noun", via: "h"}
+  - {query: "केबाड़", id: "केबाड़#noun", via: "h"}
+  - {query: "बोलल", id: "बोलल#verb", via: "h"}
+  - {query: "door", id: "केबाड़#noun", via: "g"}
+  - {query: "mother", id: "महतारी#noun", via: "g"}
+collation:
+  # Devanagari order; nukta letters are base + U+093C (NFC: the precomposed ड़ U+095C
+  # does not survive NFC); the conjuncts are left to their letters.
+  alphabet: ["अ", "आ", "इ", "ई", "उ", "ऊ", "ऋ", "ए", "ऐ", "ऑ", "ओ", "औ",
+             "ं", "ः", "ँ",
+             "क", "ख", "ग", "घ", "ङ",
+             "च", "छ", "ज", "झ", "ञ",
+             "ट", "ठ", "ड", "ड़", "ढ", "ढ़", "ण",
+             "त", "थ", "द", "ध", "न",
+             "प", "फ", "ब", "भ", "म",
+             "य", "र", "ल", "ळ", "व", "श", "ष", "स", "ह"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

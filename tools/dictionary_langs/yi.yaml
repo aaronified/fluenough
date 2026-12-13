@@ -1,0 +1,232 @@
+# The Yiddish dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "yi"
+name: "Yiddish"
+# Yiddish's first (and only) script in assets/languages.yaml is `hebrew`: the
+# headwords are written in it. Every letter of the extract's headwords is in the
+# Unicode block HEBREW (unicodedata.name starts with "HEBREW"; 12,538 of 12,556
+# records; the 18 others are Latin romanisations of the `romanization`
+# part of speech and a few Latin-letter entries, which the converter skips and
+# lists). Yiddish pointed letters are a base letter plus a point, never the
+# Hebrew presentation forms (U+FB1D-FB4F: none in the extract; NFC keeps the
+# pair, those code points are composition-excluded): אַ = U+05D0 U+05B7, אָ =
+# U+05D0 U+05B8, פֿ = U+05E4 U+05BF, ײַ = U+05F2 U+05B7. The extract's forms rows
+# carry only the headword's Hebrew-script spelling (the Latin YIVO romanisations
+# are rows tagged `romanization` or the `roman` key, which the converter
+# ignores), so `filters.script_forms` is empty and `forms_in_script` drops any
+# form with a Latin letter.
+scripts: ["HEBREW"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Yiddish"
+    url: "https://kaikki.org/dictionary/Yiddish/kaikki.org-dictionary-Yiddish.jsonl"
+    lang_code: "yi"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Yiddish"
+  # Tatoeba's own code: Yiddish is `yid`, translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "yid"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. The extract also has `name` (proper
+  # nouns), `suffix`, `prefix`, `circumfix`, `character`, `romanization`: not
+  # kept. `circumpos` (2 records) is left out: no short code in the pack format.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    postp: "postp"
+  # Spanish's safety set, plus `dialectal` (words of one regional dialect: the
+  # course teaches Standard (YIVO) Yiddish) and `daytshmerish` (lower case: the
+  # converter lower-cases a sense's tags before it compares; Wiktionary's
+  # "Daytshmerish" = Yiddish written with Standard German forms, which the
+  # standard avoids). `dated`, `colloquial`, `slang`, `literary`, `poetic`,
+  # `neologism` and `Northeastern`/`Southern` senses are kept, shown with
+  # their tag. The extract does not use `taboo`; its obscenities are tagged
+  # `vulgar` (41 senses), `derogatory` (157), `offensive` (14), `slur`.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "daytshmerish"]
+  # Spanish's table markers, plus the form tags of the extract's forms that are
+  # not Standard Yiddish (matched exactly, as the source spells them).
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "Daytshmerish", "nonstandard", "dialectal"]
+  # The verb tables write the imperative's addressee in brackets after the form
+  # (`גיי (דו)`): the bracket is cut, the form kept.
+  form_strip:
+    - "\\s*\\(.*$"
+    # Three verb-table rows keep Wiktionary link brackets (`מיר [[זענען / זײַנען]]`):
+    # a row with `[[` is cut whole.
+    - "^.*\\[\\[.*$"
+  # Drops every form with a letter outside the script (the Latin
+  # romanisations).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # drowning oneself), condoms, the word Tatoeba, e-mail addresses, links, and
+  # more than `max_digits` digits. Whole words and `block_patterns` (regular
+  # expressions searched in each word) are compared after the language's
+  # folding: NFKD with the combining marks removed (so every point is gone: אַ
+  # אָ become א, פֿ פּ become פ, ײַ becomes ײ, שׂ becomes ש), lower case. Final
+  # forms (ם ן ץ ך ף) are separate letters and are written as the source writes
+  # them. Words are cut at the maqaf (־) and at spaces, so a hyphenated
+  # compound is checked in its parts and in `block_phrases`. The ligatures
+  # ײ װ ױ are one letter each in the extract, but typed text often writes
+  # them as two letters (יי וו וי): where a stem has one, the pattern lists both.
+  # Words taken from the extract's own glosses (so sure of the sense): פעניס
+  # penis, שמאק and שמעקל penis, פאץ penis, שמאנדע and פירגע/פירקע vulva,
+  # וואגינע vagina, ציצע tit, סעקס sex, פארנאגראפיע pornography, זונה and
+  # קורווע whore, שליוכע whore, יענצן and שטופן to fuck, קאקן to shit, דרעק
+  # and שײסע shit, קעבינעמאט fuck, זשיד kike, נעגער negro (slur), ציגײנער gypsy
+  # (slur), שיקסע shiksa (slur), קאנדאם condom, פארגעוואלדיקן and variants
+  # rape, זעלבסטמארד suicide, פעדאפיל paedophile, תליה gallows, תליון hangman,
+  # ברוסט / בריסט breast(s) and נאקעט naked (Tatoeba has sentences about
+  # breasts and nudity; the whole words are blocked, not their compounds:
+  # ברוסטראק breast cancer stays).
+  # Words known from Yiddish and Hebrew-Aramaic usage: זנות prostitution,
+  # אינצעסט incest, אורגאזם orgasm, מאסטורבירן masturbate, האנטגעלענק wrist.
+  # LEFT OUT on purpose (an ordinary sense next to the vulgar one, or not
+  # verified): שלאנג (snake, also penis), שוואנץ (tail), זאך (thing, also
+  # vagina), שפיל (game), שפאלט (crack), תחת (bottom, also under), זנב (tail),
+  # אבר (limb), ביצה (egg), איי (egg), שייד (sheath), מוטערשייד, פאס, ברוסט
+  # (breast, now blocked as a whole word only), זוימען, רײבן (rub), טרענען, הור, נבלה (carcass), נפקא, פארץ and
+  # פארצן (fart, mild), פישן (pee, also fish after folding), הענגען (to hang,
+  # ordinary), שווארצער (black man), לעסביאנקע and געי (gay, lesbian: an
+  # identity, not an obscenity), הומאסעקסואל, מילה, גוי, שיקסע's relatives, and
+  # the many `derogatory` insults for fools (they are dropped as senses; as
+  # words in a sentence they are ordinary).
+  max_digits: 4
+  block_words:
+      ["tatoeba", "פעניס", "פעניסן", "שמאק", "שמעקל", "שמעקעלע", "פאץ", "שמאנדע",
+       "פירגע", "פירקע", "וואגינע", "ציצע", "סעקס", "פארנאגראפיע", "זונה", "קורווע",
+       "שליוכע", "יענצן", "שטופן", "קאקן", "קאקער", "פארקאקט", "דרעק", "דרעקיש",
+       "קעבינעמאט", "זשיד", "נעגער", "ציגײנער", "שיקסע", "קאנדאם", "זנות",
+       "אינצעסט", "אורגאזם", "פעדאפיל", "פעדאפיליע", "תליה", "תליון",
+       "זעלבסטמארד", "האנטגעלענק", "סראטשקע", "ברוסט", "בריסט", "ברוסטן",
+       "נאקעט", "נאקעטע", "נאקעטער", "נאקעטן"]
+  block_patterns:
+      ["^פעניס", "^שמאק", "^שמעק(?:ל|עלע)", "^(?:וו|װ)אגינ", "^ציצע", "^סעקס", "^פארנאגראפ",
+       "^זונה", "^זנות", "^קורווע", "^קורוע", "^שליוכע", "^יענצ", "^שטופ",
+       "^קאק(?:ן|ער|ט)", "^פארקאקט", "^דרעק", "^ש(?:ײ|יי)סע", "^קעבינעמאט", "^זשיד",
+       "^נעגער", "^ציג(?:ײ|יי)נ", "^שיקס", "^קאנדאמ", "^אינצעסט", "^אורגאזם",
+       "^מאסטורב", "^פראסטיטוצ", "^פראסטיטוט", "^ערעקציע", "^עראטיש",
+       "^פארגעוואלדיג", "^פארגעוואלדיק", "^פארגוואלדיק", "^פעדאפיל",
+       "^זעלבסטמאר", "^האנט?געלענק", "^האנטגעלענק", "^גאלג", "^תליה", "^תליון", "^tatoeba",
+       "[a-z]"]
+  # The last pattern, `[a-z]`, drops any example whose Yiddish side holds a Latin
+  # letter: Wiktionary examples carry a romanisation line (YIVO) after the
+  # sentence, or are wholly romanised, and source IPA. It is searched only in
+  # the Yiddish side (the English side uses tools/dictionary_block_en.yaml), so
+  # English translations are not affected.
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # compounds written with a maqaf or a space, the sexual and self-harm phrases
+  # whose words are all ordinary: oneself plus hang / drown / kill / shoot /
+  # strangle (זיך אויפהענגען, זיך דערטרינקען, זיך אומברענגען, זיך דערשיסן, זיך
+  # דערווערגן), taking one's own life, to rape (מאנס זײן), sexual intercourse
+  # (תשמיש המיטה), male-with-male intercourse (מישכב זכר), child molester.
+  block_phrases:
+      ['(?:^| )זיך (?:\S+ ){0,2}(?:אויפהענג|אויסהענג|אפהענג|דערטרינק|אומברענג|אומבריינג|דערשיס|דערווערג|דערשטיק|אויפגעהאנג|אויסגעהאנג|אפגעהאנג|דערטרונק|אומגעבראכט|אומגעברענגט|דערשאסן|דערווארגן)',
+       '(?:^| )נעמ\S* זיך (?:דאס )?לעבן', '(?:^| )מאנס ז(?:ײ|יי)ן',
+       'תשמיש.?המיטה', 'מישכב.?זכר', 'קינדער.?טשעפער', 'גאסן.?פרוי',
+       'שטיק דרעק', 'גיי קאקן']
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["il", "us"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA engine entry on purpose: tools/transcribe.py has no Yiddish engine
+# (no `yi` in its language dispatch) and the app has no decks/yi/yi-phonetics.yaml
+# on decks-live. The source's own IPA (several dialect rows per entry) is not
+# used (IPA only from the app's engines). Report: no IPA for yi.
+# `reading` is false: a Latin (YIVO) reading is not in the script (owner 2026-12-04).
+engines:
+  reading: false
+  variety: "Yiddish as written in Wiktionary's Hebrew-script headwords (YIVO orthography); no IPA is shipped (the app has no Yiddish engine)"
+# Test searches of the built pack (ids taken from the converter's output).
+checks:
+  - {query: "הונט", id: "הונט#noun", via: "h"}
+  - {query: "מלכה", id: "מלכּה#noun", via: "h"}
+  - {query: "אלט", id: "אַלט#adj", via: "h"}
+  - {query: "הינט", id: "הונט#noun", via: "f"}
+  - {query: "געגאנגען", id: "גיין#verb", via: "f"}
+  - {query: "שענער", id: "שיין#adj", via: "f"}
+  - {query: "dog", id: "הונט#noun", via: "g"}
+  - {query: "queen", id: "מלכּה#noun", via: "g"}
+# Standard (YIVO) Yiddish alphabet, in NFC, each pointed letter written as a
+# base letter plus its point (the presentation forms are composition-excluded
+# and never occur): א אַ אָ ב בֿ ג ד ה ו וּ װ ױ ז ח ט י ײ ײַ כּ כ ך ל מ ם נ ן ס ע פּ פ ף
+# פֿ צ ץ ק ר ש שׂ תּ ת. The final forms are listed next to their letters (a
+# tool gap: they sort with them in a dictionary; here a word ending in a final
+# form sorts after a word with the plain letter at that place). A longer unit
+# wins, so אַ is not read as א followed by a point.
+collation:
+  alphabet: ["א", "אַ", "אָ", "ב", "בֿ", "ג", "ד", "ה", "ו", "וּ", "װ", "ױ", "ז", "ח",
+             "ט", "י", "ײ", "ײַ", "כּ", "כ", "ך", "ל", "מ", "ם", "נ", "ן", "ס", "ע",
+             "פּ", "פ", "ף", "פֿ", "צ", "ץ", "ק", "ר", "ש", "שׂ", "תּ", "ת"]
+search:
+  # strip_marks true: the points (U+05B0-05C7: patah, qamats, dagesh, rafe, sin
+  # dot, hiriq, ...) are marks, not letters, in running Yiddish text, and a
+  # learner types none (Hebrew-origin words are written unpointed anyway). The
+  # price: אַ אָ א, פּ פֿ פ, בֿ ב, כּ כ, תּ ת, שׂ ש share a key (the entries stay
+  # distinct and show their points), and ײַ folds to ײ. The two-letter spellings
+  # יי וו are not folded to ײ װ (a tool gap, reported).
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

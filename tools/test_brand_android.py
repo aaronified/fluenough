@@ -143,6 +143,8 @@ class ApplyTest(unittest.TestCase):
                 "android.permission.INTERNET",
                 "android.permission.POST_NOTIFICATIONS",
                 "android.permission.RECEIVE_BOOT_COMPLETED",
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
             ],
         )
         actions = [e.get(NAME) for e in root.findall("queries/intent/action")]
@@ -194,6 +196,11 @@ class ApplyTest(unittest.TestCase):
         meta = provider.find("meta-data")
         self.assertEqual(meta.get(NAME), "android.appwidget.provider")
         self.assertEqual(meta.get(f"{ANDROID}resource"), "@xml/due_widget_info")
+        medium = receivers[brand_android.WIDGET_MEDIUM_PROVIDER_CLASS]
+        self.assertEqual(
+            medium.find("meta-data").get(f"{ANDROID}resource"),
+            "@xml/due_medium_widget_info",
+        )
         # The plugin's receiver, so the phone draws it at the day's turn.
         schedule = receivers[brand_android.WIDGET_SCHEDULE_RECEIVER]
         self.assertEqual(schedule.get(f"{ANDROID}exported"), "false")
@@ -206,11 +213,15 @@ class ApplyTest(unittest.TestCase):
         brand_android.apply(self.root)
         text = self.manifest.read_text(encoding="utf-8")
         self.assertEqual(text.count(brand_android.WIDGET_PROVIDER_CLASS), 1)
+        self.assertEqual(text.count(brand_android.WIDGET_MEDIUM_PROVIDER_CLASS), 1)
         self.assertEqual(text.count(brand_android.WIDGET_SCHEDULE_RECEIVER), 1)
         # The files the manifest and the provider name are written.
         res = self.root / brand_android.RES
         for path in (
             "layout/due_widget.xml",
+            "layout/due_medium_widget.xml",
+            "xml/due_medium_widget_info.xml",
+            "drawable/due_widget_button_background.xml",
             "xml/due_widget_info.xml",
             "drawable/due_widget_background.xml",
             "values/due_widget_strings.xml",
@@ -225,6 +236,12 @@ class ApplyTest(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertIn("class DueWidgetProvider : HomeWidgetProvider()", kotlin)
+        medium_kotlin = (
+            self.root / brand_android.WIDGET_MEDIUM_PROVIDER_FILE
+        ).read_text(encoding="utf-8")
+        self.assertIn(
+            "class DueMediumWidgetProvider : HomeWidgetProvider()", medium_kotlin
+        )
 
     def _a_missing_widget_template_is_an_error_and_nothing_changes(self) -> None:
         shutil.rmtree(self.root / brand_android.WIDGET_TEMPLATES / "res")
@@ -302,6 +319,54 @@ class ApplyTest(unittest.TestCase):
     # Sharing a mail with files: a report's app log (ADR-0021), and later
     # the review files. Checked by shape, as nothing here can compile it.
 
+
+    def _automatic_backup_copies_the_database_alone(self) -> None:
+        brand_android.apply(self.root)
+        brand_android.apply(self.root)
+        text = self.manifest.read_text(encoding="utf-8")
+        app = ET.fromstring(text).find("application")
+        self.assertEqual(app.get(f"{ANDROID}allowBackup"), "true")
+        self.assertEqual(
+            app.get(f"{ANDROID}fullBackupContent"), "@xml/full_backup_content"
+        )
+        self.assertEqual(
+            app.get(f"{ANDROID}dataExtractionRules"), "@xml/data_extraction_rules"
+        )
+        self.assertEqual(text.count("android:allowBackup"), 1)
+        res = self.root / brand_android.RES / "xml"
+        full = ET.fromstring((res / "full_backup_content.xml").read_text("utf-8"))
+        data = ET.fromstring((res / "data_extraction_rules.xml").read_text("utf-8"))
+        databases = {
+            "app_flutter/fluenough-default.sqlite",
+            "app_flutter/fluenough-default.sqlite-wal",
+            "app_flutter/fluenough-default.sqlite-journal",
+        }
+        for rules in (full, data.find("cloud-backup"), data.find("device-transfer")):
+            included = {
+                i.get("path")
+                for i in rules.findall("include")
+                if i.get("domain") == "root"
+            }
+            self.assertEqual(included, databases)
+            self.assertEqual(len(rules.findall("include")), 3)
+            # Lint rejects an exclude outside an included path; the include
+            # list alone leaves every other folder out.
+            self.assertEqual(rules.findall("exclude"), [])
+
+    def _a_manifest_that_already_says_something_about_backup_is_corrected(
+        self,
+    ) -> None:
+        self.manifest.write_text(
+            MANIFEST.replace(
+                "<application",
+                '<application android:allowBackup="false"',
+            ),
+            encoding="utf-8",
+        )
+        brand_android.apply(self.root)
+        text = self.manifest.read_text(encoding="utf-8")
+        self.assertEqual(text.count("android:allowBackup"), 1)
+        self.assertIn('android:allowBackup="true"', text)
 
     def _the_files_are_lent_through_the_apps_own_provider(self) -> None:
         brand_android.apply(self.root)
@@ -476,6 +541,48 @@ class ApplyTest(unittest.TestCase):
         self.assertEqual(files[2].read_text(encoding="utf-8"), once[2])
         self.assertEqual(files[3].read_text(encoding="utf-8"), once[3])
 
+    def _downloads_go_on_in_a_foreground_service(self) -> None:
+        # Leaving the app must not cut a download off: a data-sync foreground
+        # service, its two permissions, its one registering line, in a new and
+        # an earlier activity; running again changes nothing.
+        brand_android.apply(self.root)
+        manifest = self.manifest.read_text(encoding="utf-8")
+        root = ET.fromstring(manifest)
+        permissions = {p.get(NAME) for p in root.iter("uses-permission")}
+        self.assertIn("android.permission.FOREGROUND_SERVICE", permissions)
+        self.assertIn("android.permission.FOREGROUND_SERVICE_DATA_SYNC", permissions)
+        services = [
+            s for s in root.iter("service") if s.get(NAME) == "app.fluenough.DownloadService"
+        ]
+        self.assertEqual(len(services), 1)
+        self.assertEqual(services[0].get(f"{ANDROID}foregroundServiceType"), "dataSync")
+        self.assertEqual(services[0].get(f"{ANDROID}exported"), "false")
+        k = self.kotlin()
+        register = (
+            "DownloadChannel.register(flutterEngine.dartExecutor.binaryMessenger, "
+            "applicationContext)"
+        )
+        self.assertEqual(k.count(register), 1)
+        self.assertLess(
+            k.index("super.configureFlutterEngine(flutterEngine)"), k.index(register)
+        )
+        service = (self.root / brand_android.DOWNLOAD_FILE).read_text(encoding="utf-8")
+        self.assertIn("class DownloadService : Service()", service)
+        self.assertIn("FOREGROUND_SERVICE_TYPE_DATA_SYNC", service)
+        self.assertIn('MethodChannel(messenger, "app.fluenough/downloads")', service)
+        self.assertIn('"start" ->', service)
+        self.assertIn('"stop" ->', service)
+        self.assertIn("START_NOT_STICKY", service)
+        self.assertIn("override fun onTaskRemoved", service)
+        self.activity.write_text(self.earlier_activity(), encoding="utf-8")
+        brand_android.apply(self.root)
+        brand_android.apply(self.root)
+        self.assertEqual(self.kotlin().count(register), 1)
+        again = self.kotlin()
+        brand_android.apply(self.root)
+        self.assertEqual(self.kotlin(), again)
+        self.assertEqual(self.manifest.read_text(encoding="utf-8").count("DownloadService"), 1)
+
     def _the_minimum_sdk_is_raised_only_when_below_what_onnx_runtime_needs(self) -> None:
         raised = brand_android.min_sdk
         flutter = "        minSdk = flutter.minSdkVersion\n"
@@ -560,12 +667,15 @@ class ApplyTest(unittest.TestCase):
             self._a_missing_widget_template_is_an_error_and_nothing_changes,
             self._the_text_to_speech_engine_is_declared,
             self._the_internet_and_https_links_are_declared,
+            self._automatic_backup_copies_the_database_alone,
+            self._a_manifest_that_already_says_something_about_backup_is_corrected,
             self._the_files_are_lent_through_the_apps_own_provider,
             self._a_kept_update_reopens_the_installer_through_the_ota_provider,
             self._the_wallpaper_colour_is_read_on_android_12_and_later_only,
             self._say_can_listen_and_keep_the_voice_through_the_audio_source_extra,
             self._the_installer_is_visible_and_not_gated_on_resolve_activity,
             self._the_on_device_listener_runtime_is_added_once,
+            self._downloads_go_on_in_a_foreground_service,
             self._the_minimum_sdk_is_raised_only_when_below_what_onnx_runtime_needs,
             self._an_activity_without_the_engine_hook_is_an_error,
         )

@@ -730,6 +730,8 @@ S = {
     "hebrew_square": [("letters", ["square-script-letters"]), ("final-forms", ["final-forms"])],
     "ol_chiki": [("letters", ["ol-chiki-letters"]), ("signs", ["ol-chiki-signs"]),
                  ("other-scripts", ["latin-devanagari-bengali-spellings"])],
+    "meitei_mayek": [("letters", ["meitei-mayek-letters"]), ("lonsum", ["meitei-mayek-lonsum"]),
+                     ("cheitap", ["meitei-mayek-cheitap"]), ("numerals", ["meitei-mayek-numerals"])],
 }
 
 # --------------------------------------------------------------------------
@@ -890,8 +892,8 @@ LANGS = {
              note="Written in the Latin alphabet in Goa; Indo-Aryan grammar."),
     "brx": L("Bodo", "tibeto_burman", genders=[], script="devanagari",
             note="Devanagari; verb markers; classifiers."),
-    "mni": L("Manipuri", "tibeto_burman", genders=[], script="bengali",
-            note="Bengali script first, Meitei Mayek too; classifiers; verb markers."),
+    "mni": L("Manipuri", "tibeto_burman", genders=[], script="meitei_mayek",
+            note="Meitei Mayek first, Bengali script second; classifiers; verb markers."),
     "lus": L("Mizo", "tibeto_burman", genders=[], tones=True,
             note="Latin alphabet; tones; ergative marker; verb particles."),
     "tcy": L("Tulu", "dravidian", genders=["m", "f", "n"], script="kannada",

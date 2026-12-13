@@ -243,7 +243,11 @@ BUNDLED = {"decks/themes.yaml"}
 # (decks/creators/<code>.yaml, decks/recommendations/<code>.yaml, one per
 # language; wiki/Plan-Deck-Kinds-And-Topics.md, D9).
 SHARED = ("decks/themes.yaml", "decks/sections.yaml", "decks/creators/*.yaml",
-          "decks/recommendations/*.yaml")
+          "decks/recommendations/*.yaml",
+          # The sentence bank and a course's answers to it (wiki/Plan-
+          # Sentence-Building.md): the app that reads them (0.15.0) builds its
+          # sentence cloze from them; an older app never downloads them.
+          "decks/sentence-bank-*.yaml", "decks/*/*-sentence-answers.yaml")
 # The folders under decks/ that are shared data, not a language's.
 SHARED_FOLDERS = {"creators", "recommendations"}
 # Creator images, listed under the top-level `shared_media`: downloaded on
@@ -268,6 +272,8 @@ MIN_APP_KINDS = {
     "sections": "0.9.6",
     "creators": "0.9.6",
     "recommendations": "0.9.6",
+    "sentence-bank": "0.15.0",
+    "sentence-answers": "0.15.0",
 }
 
 # The fonts the app downloads with a course (ADR-0042): for each script that
@@ -306,6 +312,9 @@ FONTS = {
     "thai": ("Noto Sans Thai", "NotoSansThai.ttf"),
     "meitei_mayek": ("Noto Sans Meetei Mayek", "NotoSansMeeteiMayek.ttf"),
     "brahmi": ("Noto Sans Brahmi", "NotoSansBrahmi.ttf"),
+    # Magahi's second script (owner, 2026-12-12: "Add Kaithi"): Noto Sans
+    # Kaithi, SIL OFL-1.1, the whole block.
+    "kaithi": ("Noto Sans Kaithi", "NotoSansKaithi.ttf"),
     # Toki Pona's second script (owner, 2026-11-16; ADR-0055): sitelen seli
     # kiwen asuki, SIL OFL-1.1, subset to the UCSUR block U+F1900-F19FF.
     "sitelen_pona": ("sitelen seli kiwen asuki", "SitelenSeliKiwen.ttf"),
@@ -779,9 +788,9 @@ def build(reports: list[vd.Report] | None = None,
         # the phonetic rules: not listed, not fetched, not in the size.
         files = [p for p, e in zip(files, entries) if e["kind"] != "gating"]
         entries = [e for e in entries if e["kind"] != "gating"]
-        # A course's sentence answers (Plan-Sentence-Building) are not
-        # listed yet: no app reads them until the drill is built, and a
-        # released app would show the entry as a broken deck.
+        # A course's sentence answers (Plan-Sentence-Building) are listed
+        # under `shared` (SHARED), not here: a released app would show the
+        # entry as a broken deck.
         files = [p for p, e in zip(files, entries) if e["kind"] != "sentence-answers"]
         entries = [e for e in entries if e["kind"] != "sentence-answers"]
         guides = [e for p, e in zip(files, entries) if _other_script_guide(p, e)]

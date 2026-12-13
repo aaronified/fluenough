@@ -1,0 +1,145 @@
+# The Aramaic (Imperial) dictionary's config (wiki/Plan-Dictionary.md,
+# Dictionary-Pack-Format.md, Dictionary-New-Language.md). The app's code is `arc`
+# (ISO 639-3 `arc`); Wiktionary's `Aramaic` extract (kaikki.org, 2,396 records,
+# 2026-12-05) has the kaikki code `arc`. An ancient language: sparse is accepted.
+# Status of the pack: Sourced: Wiktionary (no native check, never claimed).
+# Tatoeba has no `arc` or `arm` export (404): no Tatoeba source, no tatoeba blocks.
+# Owner rule 2026-12-04: the headword is in the FIRST script of the language's entry in
+# assets/languages.yaml. The entry lists one script, `hebrew` (Unicode prefix HEBREW).
+# Taken exactly as the rule says. Not switched.
+# Headwords of the extract by script (all 2,396 records): HEBREW 2341, IMPERIAL 49
+# (U+10840 block, "IMPERIAL ARAMAIC LETTER ..."), SYRIAC 3, HATRAN 2, none (one
+# punctuation record) 1. Records with a real gloss of their own (not an alt-of or
+# form-of redirect): HEBREW 2228, IMPERIAL 49, SYRIAC 3, HATRAN 2. So the entries you
+# would get under each choice, before the pos filter: Hebrew about 2,228 real plus 113
+# redirects (this pack), Imperial Aramaic script 49, Syriac 3. The Imperial Aramaic
+# script and Syriac are NOT listed in the language entry, so they are not carried
+# (their records are skipped as not in script); only 5 of the 49 Imperial-script
+# records even have a Hebrew-script row (tagged `alternative`), and the entry would be
+# skipped anyway. `filters.script_forms` is empty: the extract has no tagged
+# other-listed-script form rows.
+# Dialects (reported, no cut invented): Wiktionary's `Aramaic` section is a mix.
+# Sense tags on Hebrew-script entries: Jewish-Babylonian-Aramaic 129, Jewish-
+# Palestinian-Aramaic 47, Jewish-Literary-Aramaic 31, Imperial-Aramaic 6, Biblical
+# 10, Syriac 6, Western 4, Eastern 1, Palestinian 1; on Imperial-script entries
+# Imperial-Aramaic 35. Most Hebrew-script entries carry no dialect tag. Entries that
+# carry a dialect tag keep it as the source gives it (a sense tag is shown). Honest
+# summary: this pack is Hebrew-script Wiktionary Aramaic (Biblical, Targumic and
+# Talmudic), not a pure Imperial-Aramaic cut; the genuinely Imperial-script words
+# (49) fall out under the first-script rule.
+# Headwords are written BARE (consonantal): 74 of 2,341 carry niqqud; the vowelled
+# spelling is in the examples and some forms. strip_marks folds niqqud away.
+# No IPA and no reading: tools/transcribe.py has no `arc` engine (KeyError). A
+# romanised reading is not a headword or a script. Wiktionary's own roman lines are
+# not copied.
+# Examples: only Wiktionary's own (209 quotations, mostly Tanach and Targum Onkelos,
+# vowelled, with a Latin romanisation line that is separate and not shipped). The
+# `[a-z]` pattern is kept out of caution.
+# Left OUT of the block lists on purpose (everyday word next to an offensive or
+# ambiguous sense, or not certain): `זנא` (fornicate, also to feed and kind), `דכרא`
+# (ram, male, penis), `אשכתא` and `כוליתא` (testicle, also cluster and kidney), `תלא`,
+# `חנק` (hang, strangle), `טבע` (sink, drown), `עבד`, `עבדא` (servant, slave), `סכלא`
+# (fool), `שליחא` (naked, also sent), `חדיא`, `תדא`, `עובא` (breast, bosom), `אנס` (rape,
+# also compel), `זבלא` (dung).
+# `קטל נפש` (kill a person) is murder in general, not self-harm: not blocked.
+# Senses marked only by `topics` (sex, sexuality) cannot be dropped by config.
+schema: 1
+language: "arc"
+name: "Aramaic (Imperial)"
+scripts: ["HEBREW"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Aramaic"
+    url: "https://kaikki.org/dictionary/Aramaic/kaikki.org-dictionary-Aramaic.jsonl"
+    lang_code: "arc"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Aramaic"
+filters:
+  # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns, 139),
+  # `root` (51 triliteral roots), `character` (23), `suffix`, `punct`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+  # Sense tags lowercase. Spanish's safety set plus `dialectal` (1), `historical` is kept.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "taboo", "misspelling", "nonstandard", "dialectal", "impolite",
+                    "error-unknown-tag"]
+  # Form tags exact-case as the source writes them: the table markers and the
+  # romanisation rows (Latin) and the canonical row. `error-unrecognized-form`
+  # rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling", "error-unknown-tag"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Words are compared after the config's folding (NFKD, niqqud removed). Only
+  # words that are certain: sexual, prostitution, incest and self-harm phrases.
+  max_digits: 4
+  block_words:
+      ["זונתא",
+       "זונה",
+       "זנותא",
+       "קונדום"]
+  block_patterns:
+      ["^[ודלבכמ]{0,3}(?:זונתא|זונה|זונות|זונן|זנותא)$",
+       "^[ודלבכמ]{0,3}קונדום$",
+       "[a-z]"]
+  block_phrases:
+      ["גלוי עריות",
+       "גילוי עריות",
+       "(?:^| )[ודלבכמ]{0,3}(?:חנק|תלא|תלי|תלה)\\w* (?:ית )?נפש\\w*"]
+  link_tlds: ["org", "com", "net"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+engines:
+  reading: false
+checks:
+  - {query: "אילנא", id: "אילנא#noun", via: "h"}
+  - {query: "כתב", id: "כתב#verb", via: "h"}
+  - {query: "שמא", id: "שמא#noun", via: "h"}
+  - {query: "מלכא", id: "מלכא#noun", via: "h"}
+  - {query: "אִילָנִין", id: "אילנא#noun", via: "f"}
+  - {query: "אילנין", id: "אילנא#noun", via: "f"}
+  - {query: "כתבת", id: "כתב#verb", via: "f"}
+  - {query: "tree", id: "אילנא#noun", via: "g"}
+  - {query: "write", id: "כתב#verb", via: "g"}
+  - {query: "king", id: "מלכא#noun", via: "g"}
+collation:
+  # The 27 letters of the Hebrew alphabet in the standard order, the five final
+  # forms listed after their medial letters, NFC, as the Hebrew config.
+  alphabet: ["א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט", "י", "כ", "ך", "ל", "מ",
+             "ם", "נ", "ן", "ס", "ע", "פ", "ף", "צ", "ץ", "ק", "ר", "ש", "ת"]
+search:
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

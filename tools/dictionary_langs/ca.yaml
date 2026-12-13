@@ -1,0 +1,201 @@
+# The Catalan dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# The only input an orchestrating agent supplies for a language: every other
+# language is a copy of this file with its own values. Quote every scalar
+# (YAML reads an unquoted `no:` as false). Tool data only: the app does not
+# read it; it reads the pack the tools build from it.
+schema: 1
+language: "ca"
+name: "Catalan"
+# Scripts the headwords are written in, as the Unicode name prefixes of their
+# letters (LATIN, DEVANAGARI, BENGALI, ...). A headword with a letter outside
+# them is skipped and listed.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Catalan"
+    url: "https://kaikki.org/dictionary/Catalan/kaikki.org-dictionary-Catalan.jsonl"
+    lang_code: "ca"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Catalan"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "cat"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+  # A sense with any of these tags is dropped (archaic, rare, offensive).
+  # `dated` and `uncommon` senses are kept: vocabulary a learner meets, shown
+  # with their tag. Tags are matched as words too (`slur` drops `ethnic-slur`),
+  # and the source's raw tags are judged like its tags.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # A form row with any of these tags is dropped.
+  # Catalan: the dialect tags (Valencia, Balearic, Central, Northern, Northwestern,
+  # Mallorca) are kept: a Valencian or Balearic form is a valid form. `uppercase` and
+  # `lowercase` rows are capitalisation notes (`caps L·L`). `error-unrecognized-form`
+  # rows are kept. Old spellings of the 2016 reform are tagged `archaic` or `obsolete` in
+  # the source (about 89 glosses `superseded/obsolete/archaic spelling of`), so the
+  # sense filter below drops them: no gloss-text filter is needed.
+  drop_form_tags: ["obsolete", "archaic", "rare", "uppercase", "lowercase", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words after lower-casing and removing accents (so `coño` is `cono`), and
+  # `block_patterns` (regular expressions searched in each such word). Ordinary
+  # words (`matar`, `ous`, `retardat`) are left alone. Left out as ambiguous (everyday senses
+  # or too mild to be sure): `cul` (bottom, `cul d'un got`), `cua` (tail, queue), `polla`
+  # (pullet), `cabro` (kid goat or insult), `hostia` (the Eucharist wafer, or an oath), `pixa`
+  # and `pixar` (colloquial urine), `tetes`, `bordell` (brothel, or a mess), `negre`, `moro`,
+  # `violar` alone (violate a rule), `fotre` is in (see the list), `sodomita`, `canell` alone
+  # (wrist), `penjar` alone, `ofegar` alone, `immolar` alone, `palla` (straw), `mamar`,
+  # `carai` (mild oath), `xerrac`, `gitano`, `testicle`. The validator proves none is left in a pack.
+  block_words:
+      ["penis", "vagina", "vagines", "clitoris", "vulva", "vulves", "cony", "conys", "conyes",
+       "titola", "titoles", "collons", "collonut", "collonuda", "sexe", "sexes", "sexual",
+       "sexuals", "sexualment", "sexualitat", "coit", "orgasme", "orgasmes", "ereccio", "masturbacio",
+       "masturbar", "masturbarse", "ejacular", "ejaculacio", "semen", "esperma", "porno", "pornos",
+       "pornografia", "pornografic", "pornografica", "erotisme", "erotic", "erotica", "eroticament",
+       "anal", "anals", "prostituta", "prostitutes", "prostitut", "prostituts", "prostitucio",
+       "prostituir", "puta", "putes", "putada", "putades", "puteria", "putejar", "bagassa", "bagasses",
+       "meuca", "meuques", "fotre", "fotut", "fotuda", "fotuts", "fotudes", "marica", "marics",
+       "marico", "maricons", "maricon", "gilipolles", "xarnego", "xarnegos", "xarnega", "xarnegues",
+       "sudaca", "sudacas", "merda", "merdes", "merder", "merdos", "merdosa", "cagar", "cagada",
+       "cagades", "cagat", "cagant", "violacio", "violacions", "violador", "violadors", "violadora",
+       "violadores", "violada", "violats", "estupre", "condo", "condons", "preservatiu", "preservatius",
+       "tatoeba"]
+  block_patterns:
+      ["^suicid", "^pedofil", "^pederast", "^masturb", "^ejacul", "^pornogr", "^prostitu",
+       "^incest", "^tatoeba", "^estrangul", "^asfix", "^autoimmol", "^violac", "^violador", "^fotr", "^fotu", "^fotis", "^fotin", "^fotia", "^fotie", "^foteu"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary.
+  block_phrases:
+      ["\\bsuicid", "\\bpenj\\w*[ -](me|te|se|nos)\\b", "\\bofeg\\w*[ -](me|te|se|nos)\\b",
+       "\\bllevar[ -]?se la vida\\b", "\\btreure.?s la vida\\b", "\\btreu(re)?[ -](me|te|se|nos) la vida\\b",
+       "\\bacabar amb (la meva|la seva|la teva|la nostra) vida\\b",
+       "\\bposar fi a la (meva|seva|teva) vida\\b", "\\bposar-hi fi a la (meva|seva|teva) vida\\b",
+       "\\btall\\w*[ -](me|te|se|nos)\\b.{0,15}\\b(canells?|venes?)\\b",
+       "\\btall\\w* (els|les|el|la) (canells?|venes?)\\b",
+       "\\bimmol\\w*[ -](me|te|se|nos)\\b", "\\b(em|et|es|ens) mato\\b", "\\bmatar[- ](me|te|se|nos)\\b",
+       "\\bm.he matat\\b", "\\bs.ha matat\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["cat", "ad", "es"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
+  # among many (`para`, `perro`, `madre`, `ir`) is not sensitive.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text (`nombre` the interjection).
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# The reading and IPA come only from the app's own engines, never from the
+# source. `ipa` is tools/transcribe.py's broad IPA for the language (its
+# `transcribe(text, language)`); `phonetic_rules` is the language's rules file,
+# which derives the narrow [ ] form from the broad one (tools/derive_phonetic.py).
+# An engine that gives nothing leaves the field out and the report lists the
+# entry.
+# No IPA: tools/transcribe.py has no Catalan engine (KeyError 'ca') and there is no
+# decks/ca/ca-phonetics.yaml (only first-words, path and phrasebook decks). Catalan's
+# vowel reduction (central vs Valencian) and l.l, ny, ig sounds cannot be guessed from
+# spelling. Reported, not shipped.
+engines:
+  reading: false
+# Searches the built pack must answer (a gate of dictionary_validate.py): the
+# query, the entry id it must find, and how (headword `h`, a form of it `f`,
+# an English gloss `g`).
+checks:
+  - {query: "casa", id: "casa#noun", via: "h"}
+  - {query: "Llengua", id: "llengua#noun", via: "h"}
+  - {query: "cançó", id: "cançó#noun", via: "h"}
+  - {query: "canco", id: "cançó#noun", via: "h"}
+  - {query: "house", id: "casa#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # Primary letters in order; a longer unit wins; accents are secondary.
+  # Catalan's 26 letters. Accented vowels (à é è í ï ò ó ú ü), ç (c-cedilla) and the
+  # geminate l·l (l, middle dot U+00B7, l) are not letters of their own: under
+  # `strip_marks: true` the accents and the cedilla fold away (ç sorts and searches as c);
+  # the middle dot is punctuation and survives the fold, so `col·legi` sorts as c-o-l-dot.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Where marks are letters (Indic scripts) set `strip_marks` to false.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

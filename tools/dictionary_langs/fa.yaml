@@ -1,0 +1,222 @@
+# The Persian dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+#
+# The first Arabic-script language of the pipeline. Notes for the next ones:
+# * Script. The language entry (assets/languages.yaml) lists one script,
+#   `perso_arabic`, whose letters are all named `ARABIC LETTER ...` by Unicode,
+#   so the prefix is ARABIC (the extract's headwords: 20,300 ARABIC, 27 HEBREW
+#   (skipped), a few without a letter). Persian has no second script in the
+#   app's entry; Tajik (Cyrillic) and the Latin rows the extract carries are
+#   other varieties and romanisations, not scripts of Persian, so
+#   `filters.script_forms` is empty and the Cyrillic and Latin rows are dropped.
+# * ZWNJ (U+200C) is kept inside headwords and forms (`زیست‌شناسی`): 1,948
+#   headwords have one. The source's forms tables often write the same word
+#   without it (`میافرازی`), see the run's report.
+# * Persian letters. The extract writes Persian ی (U+06CC) and ک (U+06A9);
+#   twenty headwords carry Arabic ي or ك (U+064A, U+0643), kept as their own
+#   headwords (the source has a page for each), see the run's report.
+schema: 1
+language: "fa"
+name: "Persian"
+scripts: ["ARABIC"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Persian"
+    url: "https://kaikki.org/dictionary/Persian/kaikki.org-dictionary-Persian.jsonl"
+    lang_code: "fa"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Persian"
+  # Tatoeba's `pes` (Iranian Persian) answers; `fas` is a 404.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "pes"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns),
+  # `suffix`, `prefix`, `interfix`, `character`, `symbol`, `punct`, `abbrev`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+    classifier: "clf"
+  # Spanish's safety set, plus two tags of this extract: `dialectal` (words of
+  # local dialects, Dashtestan, Kazerun, Khesht, ...: the course teaches the
+  # Tehran standard) and `impolite`. The extract does not use `taboo`; its
+  # obscenities are tagged `vulgar` (80 senses), `derogatory`, `offensive`,
+  # `slur`. `Dari`, `Tajik`, `colloquial`, `slang`, `literary`, `poetic`, `dated`
+  # and `uncommon` senses are kept, shown with their tag.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "impolite"]
+  # Spanish's table markers. The Tajik Cyrillic rows (tags `Tajik`, `Cyrillic`)
+  # are not dropped by tag but by `forms_in_script`; the romanisation rows by
+  # their tag and by `forms_in_script`.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  # The forms tables write a Latin romanisation in brackets after a form
+  # (`کتابهایم، کتابایم (kitāb-hā́yam, kitābā́ym^△)`) and, for a colloquial
+  # variant, a second form after the Persian comma. The brackets are cut first,
+  # then the first form is kept: what follows an Arabic comma, a comma, a
+  # semicolon or a slash is cut, and a stray `^` marker with it. Only the first
+  # of two variants is kept (a tool change could keep both, see the report).
+  form_strip:
+    - "\\s*\\(.*$"
+    - "\\s*[،,؛;/].*$"
+    - "\\s*\\^.*$"
+  # Drops the Latin and Cyrillic rows, and every form with a letter outside the
+  # script (the verb tables' error rows hold romanised forms).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses tools/dictionary_block_en.yaml).
+  # Whole words after the config's folding (NFKD, marks removed, lower case: the
+  # harakat are gone), and `block_patterns` searched in each folded word. A
+  # sentence is cut into words at U+200C (tools/dictionary_lib.py `words()`), so a
+  # compound written with it is checked in its parts and in `block_phrases`
+  # (searched in the whole sentence, where U+200C is kept).
+  # Every word below is one the extract itself tags `vulgar`, `offensive`,
+  # `slur` or `derogatory`, or is a sexual, rape, suicide or condom term whose
+  # only sense is that. Persian ی and ک are written with their Arabic twins
+  # (ي ك) as classes in the patterns, because Tatoeba has 176 sentences with
+  # the Arabic letters and the folding does not unify them.
+  # LEFT OUT on purpose (an ordinary sense next to the offensive one, or a
+  # neutral word): `کس` (someone, also vulgar), `ساک` (bag), `آلت` (instrument),
+  # `تجاوز` and `متجاوز`, `تجاوزگر` (overstepping, aggression, also rape),
+  # `عوضی` (wrong, also an insult), `عن`, `منی` (me/mine, also semen),
+  # `بیضه`, `پستان` (breast, anatomical), `هرزه`, `کاپوت` (car hood, also
+  # a condom), `تازی` (greyhound, also Arab), `زنگی`, `کولی`, `مجوسی`, `کافر`,
+  # `عقب‌افتاده`, `جنسیت` (gender), `نزدیکی` (closeness), `آمیزش`, `رحم`,
+  # `سینه`, `لخت`, `برهنه`, `گور`, `خاله`, `خر`, `سگ`, `حیوان`, `دار` (gallows,
+  # also `-ful`), `اعدام`, `زنا` stems beyond the exact word (`زنان` is women),
+  # `ریدی`, `رید` (a name), `چس`, `ابی`.
+  max_digits: 4
+  block_words:
+      ["گه", "گوز", "گوزیدن", "خایه", "ممه", "ریدن", "ریدم", "سکس", "سکسی", "پورن", "پورنو",
+       "پورنوگرافی", "اروتیک", "جنسی", "تناسلی", "واژن", "مهبل", "کلیتوریس", "نعوظ", "انزال",
+       "استمنا", "مقاربت", "لواط", "حشری", "شهوت", "شهوتی", "شهوانی", "زنا", "فاحشه",
+       "فاحشگی", "فحشا", "فحشاء", "روسپی", "روسپیگری", "بدکاره", "قحبه", "مادرقحبه",
+       "پفیوز", "کصخل", "کسکش", "کسشعر", "همجنسگرا", "همجنسباز", "خودکشی", "خودسوزی",
+       "اغتصاب", "کاندوم", "کاندم", "جهود", "گبر", "افکونی", "کسلمون", "tatoeba"]
+  block_patterns:
+      ["^[کك][یي]ر(?:ی|م|ت|ش|ها|ا|مان|تان|شان)?$", "^[کك]ون(?:ی|م|ت|ش|ها|ا|مان|تان|شان)?$",
+       "^جنده", "^جاکش", "^دیوث", "^حرام ?زاد", "^مادر ?جنده", "^مادر ?قحبه",
+       "^گا[یيئ]ید", "^گائید", "^جلق", "^جق(?:ی|ها)?$",
+       "^سکس", "^پورن", "^ارو[تط]یک", "^شهوت", "^فاحشه", "^روسپی", "^روسپي", "^تن ?فروش",
+       "^مقارب", "^نعوظ", "^انزال", "^همجنس ?(?:گرا|باز)", "^لواط", "^اغتصاب",
+       "^خود ?کش(?:ی|ت)", "^خود ?سوز(?:ی|ان)", "^خود ?ارضا", "^استمنا", "^کاندوم", "^کاندم",
+       "^زناکار", "^بدکار(?:ه|گی)", "^قحبه", "^جهود", "^tatoeba",
+       "[a-z]"]
+  # The last pattern, `[a-z]`, drops any example whose Persian side holds a Latin
+  # letter: Wiktionary examples carry a romanisation line after the sentence
+  # (`...\nDiruz yek zan-e berahne didam.`) or are wholly romanised. It is
+  # searched only in the Persian side (the English side uses
+  # tools/dictionary_block_en.yaml), so English translations are not affected.
+  # Regular expressions searched in the whole sentence (folded, single spaces).
+  # U+200C is kept in a sentence, so compounds written with it are matched here
+  # (`حرام‌زاده`, `کس‌کش`, `حلق‌آویز`), and the self-harm phrases whose words are
+  # all ordinary: killing, hanging, drowning or burning oneself, cutting the
+  # wrists, rape with a person as the object, and the condom and sex phrases.
+  block_phrases:
+      ["حرام\u200c?زاد", "کس\u200c?کش", "مادر\u200c?جنده", "تن\u200c?فروش", "همجنس\u200c?(?:باز|گرا)",
+       "حلق\u200c?آویز", "خود\u200c?کش", "خود\u200c?سوز", "خود\u200c?ارضا", "جنده\u200c?خانه",
+       "بچه\u200c?کون", "سوسمار\u200c?خور", "ملخ\u200c?خور", "کله\u200c?سیاه", "کله\u200c?کیر",
+       "\\bآلت تناسلی\\b", "\\bعمل جنسی\\b", "\\bساک زدن\\b", "\\bجق زدن\\b", "\\bکاکا ?سیاه\\b", "\\bسیاه سوخته\\b",
+       "\\bگور بابات\\b", "\\bبه دار آویخت", "\\bبه دار آویز", "\\bبه دار کشید",
+       "\\bخود(?:م|ت|ش|مان|تان|شان)? (?:را|رو) (?:کشت|کشتم|کشتی|کشتند|بکش\\w*|آویخت\\w*|آویزان\\w*|غرق|به آتش|آتش زد\\w*|سوزاند\\w*|بسوزان\\w*|مسموم|مسموم کرد\\w*|از بلندی|از پنجره)",
+       "\\bخود را از (?:پل|بام|ساختمان) (?:پایین )?(?:انداخت|بینداز)\\w*",
+       "\\bرگ\\w*(?: \\w+){0,2} (?:را )?(?:برید\\w*|ببر\\w*|بزن\\w*|زد\\w*)\\b",
+       "\\bتجاوز (?:جنسی|به عنف)\\b",
+       "\\bبه (?:او|وی|من|تو|ما|شما|آن‌ها|آنها|زن\\w*|دختر\\w*|پسر\\w*|بچه\\w*|کودک\\w*) تجاوز (?:کرد|کردند|کردن|شد|شدند|شده|می\u200c?کرد|می\u200c?کنند)\\b"]
+  link_tlds: ["ir", "af", "tj"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# The reading and IPA come only from the app's own engines, never from the
+# source. Persian ships without IPA (see the run's report): the app's engine
+# `tools/transcribe.py` refuses the bare Persian script (`CannotRead`: "Persian
+# short vowels are not written"), it reads only a Latin reading with every vowel
+# written (the card's `reading`), and the dictionary's engines carry no reading
+# (a romanised reading is not a headword or a script, and none of the engines'
+# readings exists for a headword alone). The source's own IPA is not used (it
+# is Wiktionary's, in three varieties, never the app's engine). The fix is a
+# tool change: hand the engine the source's Iranian romanisation row
+# (`ketâb`) as its reading; then `ipa: "transcribe"` and `phonetic_rules:
+# "decks/fa/fa-phonetics.yaml"` go back in. No reading: Perso-Arabic is the script.
+engines:
+  reading: false
+checks:
+  - {query: "کتاب", id: "کتاب#noun", via: "h"}
+  - {query: "زیست‌شناسی", id: "زیست‌شناسی#noun", via: "h"}
+  - {query: "آب", id: "آب#noun", via: "h"}
+  - {query: "رفتن", id: "رفتن#verb", via: "h"}
+  - {query: "کتابم", id: "کتاب#noun", via: "f"}
+  - {query: "اب", id: "آب#noun", via: "h"}
+  - {query: "رفت", id: "رفتن#verb", via: "f"}
+  - {query: "بهتر", id: "خوب#adj", via: "f"}
+  - {query: "book", id: "کتاب#noun", via: "g"}
+collation:
+  # The 33 letters of the Persian alphabet (with آ) in the standard order, NFC. آ (U+0622)
+  # is its own letter after ا. The hamza forms (أ ؤ ئ ء) are not listed: a
+  # headword with one sorts its base letter (أ under ا, ؤ under و) and ئ and ء
+  # after ی by code point; the extract has no headword that starts with one.
+  alphabet: ["ا", "آ", "ب", "پ", "ت", "ث", "ج", "چ", "ح", "خ", "د", "ذ", "ر", "ز", "ژ",
+             "س", "ش", "ص", "ض", "ط", "ظ", "ع", "غ", "ف", "ق", "ک", "گ", "ل", "م",
+             "ن", "و", "ه", "ی"]
+search:
+  # strip_marks true: the harakat (U+064B-0652, a few headwords and some forms)
+  # are marks, not letters, and a learner types none. The price: آ folds to ا
+  # (NFKD splits it into ا and U+0653, which is stripped), so `اب` finds `آب`
+  # (typing آ as ا is the usual way, accepted) and أ إ ؤ fold to ا ا و. ZWNJ is
+  # not a mark and stays in the key (see the run's report).
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

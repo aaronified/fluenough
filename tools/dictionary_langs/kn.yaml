@@ -1,0 +1,121 @@
+# The Kannada dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Own script only (owner, 2026-12-04): headwords and
+# forms are in Kannada script, glosses in English, no romanised key. Quote every
+# scalar (YAML reads an unquoted `no:` as false). Tool data only: the app does
+# not read it; it reads the pack the tools build from it.
+schema: 1
+language: "kn"
+name: "Kannada"
+scripts: ["KANNADA"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Kannada"
+    url: "https://kaikki.org/dictionary/Kannada/kaikki.org-dictionary-Kannada.jsonl"
+    lang_code: "kn"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Kannada"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "kan"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. The extract also has `name` (proper
+  # nouns), `character`, `suffix`, `prefix`, `affix`, `symbol`, `punct`: not kept.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+  # The Spanish safety set (the validator's gate), all lower case: the converter
+  # compares lower-cased source tags. Telugu and Gujarati also drop
+  # `pronunciation-spelling` senses (respellings the source marks as not standard).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling", "error-unrecognized-form", "hypercorrect",
+                   "pronunciation-spelling"]
+  # The tables carry romanisations, table markers and notes: a form with a letter
+  # outside Kannada script is dropped, so no romanised form is kept.
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example (tools/dictionary_lib.py `Blocker`): the lists are
+  # derived from this corpus (see wiki/Dictionary-Lang-kn.md), the word
+  # Tatoeba, and any word with a Latin letter (`[a-z]`: a native-side example
+  # must be in Kannada script only). The English side uses tools/dictionary_block_en.yaml.
+  max_digits: 4
+  block_words: ["ರಂಡೆ"]
+  block_patterns: ["[a-z]", "^tatoeba"]
+  block_phrases: []
+  link_tlds: ["in"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
+    require_gloss_match: true
+engines:
+  ipa: "transcribe"
+  phonetic_rules: "decks/kn/kn-phonetics.yaml"
+  reading: false
+  variety: "Standard Kannada as tools/transcribe.py writes it, with the narrow [ ] form from decks/kn/kn-phonetics.yaml"
+checks:
+  - {query: "ನೀರು", id: "ನೀರು#noun", via: "h"}
+  - {query: "ಪ್ರೀತಿ", id: "ಪ್ರೀತಿ#noun", via: "h"}
+  - {query: "ಕ್ಷಮೆ", id: "ಕ್ಷಮೆ#noun", via: "h"}
+  - {query: "ಅಮ್ಮ", id: "ಅಮ್ಮ#noun", via: "h"}
+  - {query: "ಮನೆಗಳು", id: "ಮನೆ#noun", via: "f"}
+  - {query: "ಮಾಡುತ್ತೇನೆ", id: "ಮಾಡು#verb", via: "f"}
+  - {query: "water", id: "ನೀರು#noun", via: "g"}
+  - {query: "love", id: "ಪ್ರೀತಿ#noun", via: "g"}
+collation:
+  alphabet: ["ಅ", "ಆ", "ಇ", "ಈ", "ಉ", "ಊ", "ಋ", "ೠ", "ಎ", "ಏ", "ಐ", "ಒ", "ಓ", "ಔ", "ಂ", "ಃ", "ಕ",
+       "ಖ", "ಗ", "ಘ", "ಙ", "ಚ", "ಛ", "ಜ", "ಝ", "ಞ", "ಟ", "ಠ", "ಡ", "ಢ", "ಣ", "ತ", "ಥ", "ದ",
+       "ಧ", "ನ", "ಪ", "ಫ", "ಬ", "ಭ", "ಮ", "ಯ", "ರ", "ಱ", "ಲ", "ವ", "ಶ", "ಷ", "ಸ", "ಹ", "ಳ",
+       "ೞ"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

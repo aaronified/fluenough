@@ -1,0 +1,142 @@
+# The Somali dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "so"
+name: "Somali"
+# Somali's first (and only) script in assets/languages.yaml is `latin` (its entry
+# lists no other, so no other-script forms are carried); the headwords are written in it. A headword with a letter outside it is skipped
+# and listed. No other-script spelling exists for Somali in the source, so
+# `filters.script_forms` is not used.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Somali"
+    url: "https://kaikki.org/dictionary/Somali/kaikki.org-dictionary-Somali.jsonl"
+    lang_code: "so"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Somali"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: Somali is `som`, the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "som"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name. Somali's extract also has `name`
+  # (proper nouns), `character` (the letters), `suffix`: not kept.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+  # Spanish's safety set. Sense tags are lowercase. `abbreviation` is not
+  # dropped (not measured as junk).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # Table markers only; `error-unrecognized-form` rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  # Whole words, lower-cased, accents removed. Only words judged certain.
+  # Left out as ambiguous or unsure (listed, not blocked): xubin (member, also
+  # a sex organ), taako, nac, dibadbax, curcur (wrist, unsure of the form),
+  # is-deldelid (hanging, unsure), is-quusin (drowning oneself, unsure),
+  # kuuskuus, booro, futo, kaneeco, xaaraan, dil and dilid (kill, ordinary),
+  # xadhig (rope), sino, nin-dhillo, and the explicit glosses gus (male
+  # genitalia), was (fuck; the same letters as the ordinary was), garac, abaha
+  # was, hooyada was, walaasha was (only wasmo and dhilo are certain, and the
+  # source glosses them as sex and prostitute); explicit glosses stay in entries
+  # (examples blocked only, as Spanish).
+  block_words:
+      ["galmo", "galmoodi", "galmada", "kufsi", "kufsasho", "kufsad", "kufsaday",
+       "kufsaa", "dhillo", "dhilo", "wasmo", "dhillaysi", "dhilnimo", "sharmuuto", "sharmuutooyin",
+       "khaniis", "khaniisnimo", "kondom", "kondoom", "kondhoom", "ponografi",
+       "ponografiga", "isdilid", "tatoeba"]
+  block_patterns:
+      ["^galmo", "^kufs", "^dhill?o", "^dhillay", "^wasmo", "^sharmuut", "^khaniis", "^kon(?:dh?oo?m)",
+       "^ponogra", "^isdilid", "^tatoeba"]
+  # Self-harm phrases whose words are all ordinary (kill oneself: is dili-).
+  block_phrases:
+      ["\\bis[- ]?dil(?:id|ay|aya|ayaa)\\b", "\\bis[- ]?dilid\\b"]
+  link_tlds: ["so", "dj", "et", "ke"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "art", "phrase"]
+    require_gloss_match: true
+# No IPA: tools/transcribe.py has no Somali engine and decks/so has no phonetic
+# rules, so engines.ipa is omitted (reported). The Latin headword is its own
+# reading (owner, 2026-12-04).
+engines:
+  reading: false
+checks:
+  - {query: "guri", id: "guri#noun", via: "h"}
+  - {query: "biyo", id: "biyo#noun", via: "h"}
+  - {query: "sheeg", id: "sheeg#verb", via: "h"}
+  - {query: "weyn", id: "weyn#adj", via: "h"}
+  - {query: "naago", id: "naag#noun", via: "f"}
+  - {query: "house", id: "guri#noun", via: "g"}
+  - {query: "water", id: "biyo#noun", via: "g"}
+# Standard Somali alphabet (digraphs kh, sh, dh are longer units that win);
+# the vowels e, i, o, u follow the consonants, a leads (unlisted letters would
+# land on #).
+collation:
+  alphabet: ["a", "b", "t", "j", "x", "kh", "d", "r", "s", "sh", "dh", "c", "g",
+             "f", "q", "k", "l", "m", "n", "w", "h", "y", "e", "i", "o", "u"]
+search:
+  # Accents are rare and not distinct letters in Somali.
+  strip_marks: true
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

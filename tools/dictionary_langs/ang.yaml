@@ -1,0 +1,242 @@
+# The Old English dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# Old English (Anglo-Saxon, `ang`) is an ancient language; the owner decided every
+# listed language gets a dictionary, sparse accepted. Status of the pack: Sourced: Wiktionary / Tatoeba
+# (no native check).
+# The only input an orchestrating agent supplies for a language: every other
+# language is a copy of this file with its own values. Quote every scalar
+# (YAML reads an unquoted `no:` as false). Tool data only: the app does not
+# read it; it reads the pack the tools build from it.
+schema: 1
+language: "ang"
+name: "Old English"
+# Scripts the headwords are written in, as the Unicode name prefixes of their
+# letters (LATIN, DEVANAGARI, BENGALI, ...). A headword with a letter outside
+# them is skipped and listed.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Old English"
+    url: "https://kaikki.org/dictionary/Old%20English/kaikki.org-dictionary-OldEnglish.jsonl"
+    lang_code: "ang"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Old_English"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "ang"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. The extract
+  # also has name (proper nouns), suffix, prefix, infix, interfix, circumfix,
+  # symbol, character, punct: not kept, as for Spanish.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    postp: "postp"
+
+  # A sense with any of these tags is dropped (archaic, rare, offensive, and
+  # `reconstruction`: Old English words Wiktionary only reconstructs, 504
+  # senses). Sense tags are lower case here (the converter lower-cases the
+  # source's) and match as words too (`slur` drops `ethnic-slur`). `poetic`,
+  # `West-Saxon`, `Anglian`, `Mercian`, `Kentish`, `uncommon` and `historical`
+  # senses are kept, shown with their tag. `abbreviation` is not dropped: its
+  # senses are alt-of redirects (not measured as a drop; redirects never pass
+  # drop_form_tags).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "reconstruction"]
+  # A form row with any of these tags is dropped (exact spelling of the source's
+  # form tags): the table markers and `class` rows. The `alternative` rows
+  # (cing, cining for cyning) are dialect and spelling variants and stay as
+  # search redirects.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 400
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, rape, suicide, hanging or drowning oneself, the word Tatoeba,
+  # e-mail addresses, links, and more than `max_digits` digits. Whole words after
+  # lower-casing and removing marks (macrons, dots above and acutes fold away, so
+  # a list is plain letters; the letters ae (ligature), eth, thorn, wynn and yogh
+  # do NOT decompose and are written as they are). Only words the extract itself
+  # glosses as obscene, sexual or excremental are listed (found by scanning every
+  # gloss of the extract; each pattern was counted against the whole vocabulary
+  # and matches only the intended word family). `haem(ed|an|er|end)` also blocks
+  # the family of marriage-as-intercourse compounds (haemedscipe): acceptable.
+  # Left out as ambiguous ordinary words: gal, galnes, galfull, wraene (lustful,
+  # horny: ordinary adjectives), lust, firenlust, cwene (woman, common woman),
+  # cwen (queen), waepn (weapon; one sense penis), gesceap (fate; one sense
+  # genitals), scearu (share, tonsure; one sense groin), hland, migan, micge,
+  # gemigan (urine words), cwead, mes, meox, gor, thost, dung (dung is not
+  # obscene), bæddel, scritta (effeminate), gaf (lewd), doc (bastard; also a
+  # plant), titt (tit: bird or breast), delu, breost, uder (breast), saed
+  # (seed, semen), gemaene (common, intercourse), gehrinan (touch), cocc (cock
+  # the bird), ides and maegden (virgin: ordinary), the hanging
+  # words ahon/hon/hangian (hang a thing or crucify: only reflexive phrases are
+  # blocked), ofslean (kill, ordinary: only reflexive).
+  max_digits: 4
+  block_words:
+      ["hore",
+       "cac",
+       "tord",
+       "cunte",
+       "hnocc",
+       "ears",
+       "tatoeba"]
+  block_patterns:
+      ["^myltest",
+       "^horcwen",
+       "^portcwen",
+       "^scrætt",
+       "^bepæcest",
+       "^firenhyc",
+       "^forlig(?:er|is)",
+       "^forlicg",
+       "^firenlig",
+       "^firenian",
+       "hæm(?:ed|en|er|an|end)",
+       "^legerteam",
+       "^wiflac",
+       "^wifgemana",
+       "^geligre",
+       "^seorþ",
+       "^pintel",
+       "^teors",
+       "^eowend",
+       "^gecyndlim",
+       "^sceallan",
+       "^herþan",
+       "^bealluc",
+       "^earsþyr",
+       "^earsg",
+       "^earse",
+       "^earsod",
+       "^gupe",
+       "^scit(?:e|an|aþ|el|en|ende|enne|st|t|on)$",
+       "^bescit",
+       "^tord",
+       "^feort",
+       "^cachus",
+       "^fucc",
+       "^cunt",
+       "^hornung",
+       "^docinc",
+       "^forspennend",
+       "^(?:self|sylf)(?:cwal|ban|myrþ)",
+       "^tatoeba"]
+  block_phrases:
+      ["\\b(?:hi|hy|hie|hine|hiene|hyne|him|hire|me|mec|þe|þec|wit|unc|eow|us)\\b (?:\\w+ ){0,2}(?:self|sylf)\\w* (?:\\w+ ){0,2}(?:ofsl\\w*|acw[eæ]ll?\\w*|aheng\\w*|ahang\\w*|adrenc\\w*|aswealt\\w*|aswelt\\w*|acwealde)\\b",
+       "\\b(?:ofsl\\w*|acw[eæ]ll?\\w*|aheng\\w*|ahang\\w*|adrenc\\w*|aswealt\\w*|acwealde)\\b (?:\\w+ ){0,2}(?:hi|hy|hie|hine|hiene|hyne|him|hire|me|mec|þe|þec|wit|unc|eow|us) (?:\\w+ ){0,1}(?:self|sylf)\\w*\\b",
+       "\\b(?:sylf|self)\\w* (?:\\w+ ){0,2}(?:ofsl|acw[eæ]ll?|aheng|ahang|adrenc|aswealt)\\w*",
+       "\\b(?:hi|hy|hie|hine|hiene|hyne|him|hire|me|mec|þe|þec|wit|unc|eow|us)\\b (?:\\w+ ){0,2}(?:self|sylf)\\w* (?:\\w+ ){0,4}(?:adrenc|adrync|adrunc)\\w*",
+       "\\b(?:hi|hy|hie|hine|hiene|hyne|him)\\b (?:\\w+ ){0,1}(?:aheng|ahang|ahangen|adrencte|aswealt)\\b",
+       "\\blif (?:\\w+ ){0,2}(?:benam|abræd|ætbræd|forlet)\\b (?:\\w+ ){0,2}(?:self|sylf)\\w*",
+       "\\bsylf(?:es|um)? (?:\\w+ ){0,2}lif\\b"]
+  link_tlds: ["uk", "org"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text.
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA engine: tools/transcribe.py does not handle `ang` and decks/ang has no
+# phonetics file, so the pack carries no IPA (and no reading: Old English is
+# written in its own script).
+engines:
+  reading: false
+checks:
+  - {query: "cyning", id: "cyning#noun", via: "h"}
+  - {query: "cuman", id: "cuman#verb", via: "h"}
+  - {query: "hlaford", id: "hlaford#noun", via: "h"}
+  - {query: "þæt", id: "þæt#conj", via: "h"}
+  - {query: "cing", id: "cyning#noun", via: "f"}
+  - {query: "cōm", id: "cuman#verb", via: "f"}
+  - {query: "com", id: "cuman#verb", via: "f"}
+  - {query: "king", id: "cyning#noun", via: "g"}
+  - {query: "water", id: "wæter#noun", via: "g"}
+collation:
+  # Old English letters in the modern dictionary order: ae (ash) after a, eth
+  # after d, thorn after t (so eth and thorn sort as letters of their own, not
+  # as d and th); the ligature oe after o. Wynn and yogh do not occur as headword
+  # letters in the extract (Wiktionary writes w and g/ge).
+  alphabet: ["a", "æ", "b", "c", "d", "ð", "e", "f", "g", "h", "i", "k", "l",
+             "m", "n", "o", "œ", "p", "q", "r", "s", "t", "þ", "u", "v", "w", "x",
+             "y", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Marks are removed: macrons mark length and the dots above c and g mark
+  # palatals (ċ ġ), but the learner types plain letters, so `cyning`, `cuman`
+  # and `cōm` find macron or dot forms. This merges long and short vowels and
+  # palatal and velar c/g in the search key only. The ligature ae, eth and thorn
+  # do not decompose and stay distinct letters.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

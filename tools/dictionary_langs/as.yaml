@@ -1,0 +1,136 @@
+# The Assamese dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md).
+# Owner, 2026-12-04: headwords and forms in the language's first script only (Assamese
+# is written in the Bengali-Assamese script, `bengali` in assets/languages.yaml);
+# all meanings in English. Quote every scalar.
+schema: 1
+language: "as"
+name: "Assamese"
+scripts: ["BENGALI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Assamese"
+    url: "https://kaikki.org/dictionary/Assamese/kaikki.org-dictionary-Assamese.jsonl"
+    lang_code: "as"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Assamese"
+  # Tatoeba's own codes: Assamese is `asm`, translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "asm"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. the extract also has `name`
+  # (proper nouns), `character`, `suffix`, `prefix`, `punct`, `symbol`,
+  # `combining_form`, `interfix`: not kept, as for Spanish and Bengali.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+    classifier: "clf"
+  # The same safety set as Spanish (the validator's gate); nothing
+  # language-specific was added.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "error-unrecognized-form"]
+  # Only forms in the first script are kept (owner, 2026-12-04); a Latin or other-script
+  # form row (romanisation, table note) is dropped.
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  # Assamese-side blocks (Bengali-Assamese script), derived from the data: the
+  # Assamese words in the Tatoeba `asm` sentences whose English translation is
+  # crude, sexual or about self-harm (the shared English list refuses them; wiki/
+  # Dictionary-Lang-as.md has the counts and the sentences read). Exact words where
+  # the prefix is an ordinary word (`বাল` is also the start of `বালক`, boy; `বাৰি`
+  # is also garden), prefixes elsewhere. A few ordinary uses lose their Tatoeba
+  # example only.
+  block_words: ["tatoeba", "কেলা", "বাল", "বালৰ", "বাৰি", "বাৰিৰ", "বাৰিডাল", "গূ", "কটি", "ধেৎ", "চালা"]
+  block_patterns: ["[a-z]", "^tatoeba", "^ছেক্স", "^চুদ", "^চোদ", "^চেলেক", "^হাগ", "^গিদা",
+                   "^আত্মহত্যা", "^ধৰ্ষণ", "^বলাৎকাৰ", "^ৰণ্ডা", "^বেশ্যা", "^লিংগ", "^যোনি", "^স্তন"]
+  block_phrases: []
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp", "pron", "conj", "prep"]
+    require_gloss_match: true
+
+# IPA only from the app's own engine (tools/transcribe.py `as`, with the typed
+# hint dropped: the headword alone). No Latin reading: the dictionary is in the
+# first script only (owner, 2026-12-04). The narrow form comes from
+# decks/as/as-phonetics.yaml.
+engines:
+  ipa: "transcribe"
+  phonetic_rules: "decks/as/as-phonetics.yaml"
+  reading: false
+  variety: "Standard Assamese as the decks write it"
+checks:
+  - {query: "ভাত", id: "ভাত#noun", via: "h"}
+  - {query: "পানী", id: "পানী#noun", via: "h"}
+  - {query: "কৰা", id: "কৰা#verb", via: "h"}
+  - {query: "ঘৰখন", id: "ঘৰ#noun", via: "f"}
+  - {query: "মানুহজন", id: "মানুহ#noun", via: "f"}
+  - {query: "water", id: "পানী#noun", via: "g"}
+  - {query: "rice", id: "ভাত#noun", via: "g"}
+collation:
+  # Assamese order (Bengali-Assamese script): vowels, anusvara, visarga, candrabindu,
+  # then the consonants with ৰ after য and ৱ after ল; nukta letters are base + U+09BC
+  # (NFC). Vowel signs and the virama are not listed.
+  alphabet: ["অ", "আ", "ই", "ঈ", "উ", "ঊ", "ঋ", "এ", "ঐ", "ও", "ঔ",
+             "ং", "ঃ", "ঁ",
+             "ক", "খ", "গ", "ঘ", "ঙ",
+             "চ", "ছ", "জ", "ঝ", "ঞ",
+             "ট", "ঠ", "ড", "ড়", "ঢ", "ঢ়", "ণ",
+             "ত", "ৎ", "থ", "দ", "ধ", "ন",
+             "প", "ফ", "ব", "ভ", "ম",
+             "য", "য়", "ৰ", "ল", "ৱ", "শ", "ষ", "স", "হ"]
+search:
+  # Assamese marks (vowel signs, virama, nukta, candrabindu) are letters: kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

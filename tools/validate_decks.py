@@ -76,6 +76,14 @@ SCRIPTS = {
 # (ADR-0043). Neither is spoken, so neither has a tts tag, and neither is
 # taught towards a level, so neither path has a B1 plan.
 NOTATION_SCRIPTS = {"ipa", "braille", "morse"}
+# The scripts that run right to left: the app's `LanguageInfo.rtlScripts`
+# (lib/core/models/deck.dart). A language block in one of them says
+# `rtl: true`, because releases before the app asked `rightToLeft` read the raw
+# flag (APP-TOOLS-009).
+RTL_SCRIPTS = {
+    "arabic", "perso_arabic", "shahmukhi", "hebrew", "thaana", "syriac",
+    "nko", "adlam",
+}
 # Scripts whose cards need no reading: they are read as written. The
 # notations are read as written, and their courses are no languages with a
 # romanisation: a braille cell's print equivalent is its meaning.
@@ -141,8 +149,10 @@ ROMANISATION_KEYS = {"schema", "kind", "id", "language", "scheme", "standard",
                      "typed", "equivalents"}
 # The letters ISO 15919 adds to a-z, as the decks use them (ADR-0025): the
 # long vowels, the retroflex and other dotted consonants, ô and ê, and the
-# candrabindu m̐. Composed where Unicode has a composed letter.
-ISO15919_LETTERS = "āīūēōṭḍṇṅñḷḻṟṛśṣṁḥôêẏġ"
+# candrabindu m̐, and the four dotted letters Kashmiri adds (ạ ụ ọ for its
+# central and back vowels, ċ for ts). Composed where Unicode has a composed
+# letter.
+ISO15919_LETTERS = "āīūēōṭḍṇṅñḷḻṟṛśṣṁḥôêẏġḡạụọċ"
 # m̐, r̥, the macron of l̥̄ and r̥̄ (ౡ, ౠ), and the double macron of k͟h
 ISO15919_MARKS = "\u0304\u0310\u0325\u035f"
 # A romanisation (#47): lowercase letters, digits, spaces and plain
@@ -174,7 +184,7 @@ _IPA_COMPOSED = "".join(sorted({
 IPA_RE = re.compile(
     f"[{_IPA_BASES}{_IPA_COMPOSED}ʰ-˿\u0300-\u036f ."
     "\u02e5-\u02e9\u203f|\u2016\u2191\u2193"
-    "\u01c0-\u01c3\u207f\u2c71\ua71c]+")
+    "\u01c0-\u01c3\u207f\u2c71\ua71c\u1d4a]+")
 CONTRAST_KEYS = {"id", "name", "pairs", "within_word"}
 SCRIPT_KEYS = {"schema", "kind", "id", "language", "name", "intro", "features"}
 FEATURE_KEYS = {"id", "name", "term", "reading", "ipa", "example", "text",
@@ -534,6 +544,10 @@ PHRASEBOOK_PENDING = {
     # No attested phrases exist for these, and constructed ones were
     # ungrammatical on review: no phrasebook until a sourced one can be written.
     "gmy", "sux", "egy", "ine",
+    # Manipuri: the only phrases written were recalled usage and Bengali or
+    # Hindi loans with transliterated spellings, none attested in Wiktionary
+    # (owner 2026-12-12: everything from Wiktionary, nothing made up).
+    "mni",
 }
 # Parts of speech whose several-word cards still count as one word.
 LEXICAL_POS = {"noun", "verb", "adj", "adv", "pronoun"}
@@ -1296,6 +1310,10 @@ def check_langblock(r: Report, where: str, block: object, *, full: bool) -> None
         r.warn(where, "no tts tag; the device will pick a default regional voice")
     if "rtl" in block and not isinstance(block["rtl"], bool):
         r.error(where, "rtl must be a boolean")
+    elif full and script in RTL_SCRIPTS and block.get("rtl") is not True:
+        r.warn(where, f"script {script!r} runs right to left: add `rtl: true` "
+                      f"to the language block (apps before the fix of "
+                      f"APP-UI-001 lay words out from the flag alone)")
     # `typed: false` marks a language whose answers cannot be typed, so
     # production is asked by choosing (ADR-0041).
     if "typed" in block and not isinstance(block["typed"], bool):
@@ -3152,8 +3170,11 @@ _SCRIPT_CHAR = re.compile(f"[{_SCRIPT}]")
 # ম'হ): a run goes on over one between two letters of that block, and over no
 # other quote, so a stray one still ends the run.
 _NAGARI_APOSTROPHE = "(?<=[\u0980-\u09ff])['’](?=[\u0980-\u09ff])"
+# The same in Cyrillic (Ukrainian п'ять, ім'я): ', ’ or ʼ between two letters.
+_CYRILLIC_APOSTROPHE = "(?<=[\u0400-\u04ff])['’ʼ](?=[\u0400-\u04ff])"
 _SCRIPT_RUN = re.compile(
-    rf"-?[{_SCRIPT}](?:[{_SCRIPT}‌‍\u0301]|{_NAGARI_APOSTROPHE}|[ -](?=[{_SCRIPT}]))*"
+    rf"-?[{_SCRIPT}](?:[{_SCRIPT}‌‍\u0301]|{_NAGARI_APOSTROPHE}"
+    rf"|{_CYRILLIC_APOSTROPHE}|[ -](?=[{_SCRIPT}]))*"
     rf"(?:-(?!\w))?")
 _LATIN = "A-Za-zÀ-ɏḀ-ỿ"
 _DANDAS = "।॥"
@@ -5418,6 +5439,12 @@ def _check_layer_rules(r: Report, raw: dict, core: dict, core_id: str) -> list[o
     return texts
 
 
+# U+06FE ARABIC SIGN SINDHI POSTPOSITION MEN (۾, "in") is a word of Sindhi,
+# though Unicode files it as a symbol (So). It is kept as a letter, alone and
+# not by widening the rule to every symbol.
+LETTER_SYMBOLS = "\u06fe"
+
+
 def _words(text: str) -> list[str]:
     """The words of [text], for comparing with the words decks teach: split
     at spaces and punctuation, but not at an apostrophe inside a word, as in
@@ -5428,6 +5455,7 @@ def _words(text: str) -> list[str]:
     for chunk in text.split():
         spaced = "".join(
             " " if unicodedata.category(ch)[0] in "PSZ" and ch not in "’'"
+            and ch not in LETTER_SYMBOLS
             and not "\u2800" <= ch <= "\u28ff" else ch
             for ch in chunk)
         for word in spaced.split():
@@ -5443,7 +5471,7 @@ def _bare(text: str) -> str:
     return "".join(
         ch for ch in unicodedata.normalize("NFC", text)
         if not ch.isspace() and (unicodedata.category(ch)[0] not in "PSZ"
-                                 or ch in "’'"))
+                                 or ch in "’'" or ch in LETTER_SYMBOLS))
 
 
 def _split(text: str, given: list[str] | None) -> list[str]:

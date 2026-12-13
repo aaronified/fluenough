@@ -1,0 +1,232 @@
+# The Kashmiri dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+#
+# Scripts. The language entry (assets/languages.yaml) lists `perso_arabic` first
+# and `devanagari` second, so the headwords are Perso-Arabic Kashmiri script
+# (Unicode names `ARABIC LETTER ...`: prefix ARABIC; the Kashmiri letters ٲ ۄ ۆ
+# ؠ ٹ ڈ ڑ ژ are all in the Arabic block). Wiktionary's Kashmiri extract has 2,391
+# records: 1,849 with an ARABIC headword, 389 DEVANAGARI, 141 SHARADA (a third
+# script, not in the app's entry) and 12 with no letter. Every non-ARABIC
+# headword is skipped as not in script: the second script is a spelling, not a
+# second headword. Each Perso-Arabic entry carries its Devanagari spelling where
+# the source tags a form `Devanagari` (`filters.script_forms`; 631 of the Arabic
+# entries have one; nothing is converted by a rule, the source's own spelling
+# only). The Sharada rows are dropped (not in the app's entry).
+# Marks are letters. Kashmiri writes its vowels with marks: the fatha, damma and
+# kasra (U+064E-0650) and ٔ ٕ ٖ ٗ ٚ ٛ ٟ (U+0654-0657, 065A, 065B, 065F), and ہٕ is a
+# word ending (بہٕ "I"). Minimal pairs in the extract that differ only in marks
+# (گَرٕ / گُر / گٔر, ویر / ویٖر, اۆگُن / اۆگٕن, سَرَف / سَرُف): 86 groups of headwords
+# collapse if every mark is stripped, 30 even if only the three short-vowel signs
+# are. So `search.strip_marks` is false. The price (a tool gap, reported): a
+# learner who types a word without its vowel marks finds nothing; the pack
+# format has no key that drops only the short-vowel signs.
+schema: 1
+language: "ks"
+name: "Kashmiri"
+scripts: ["ARABIC"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Kashmiri"
+    url: "https://kaikki.org/dictionary/Kashmiri/kaikki.org-dictionary-Kashmiri.jsonl"
+    lang_code: "ks"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Kashmiri"
+  # No Tatoeba block. Tatoeba's `kas` answers (280 sentences at the time of the
+  # run), but the 231 with an English translation are all written in Latin
+  # letters (the 36 in Perso-Arabic script have no English link), and the pack
+  # ships no romanised text: every pair was blocked by the `[a-z]` pattern in a
+  # trial run. Add the block (lang "kas", translation "eng", licence CC BY 2.0 FR)
+  # when Tatoeba has Perso-Arabic Kashmiri sentences with translations.
+filters:
+  # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns, 139),
+  # `character` (the letters, 118), `suffix`, `prefix`, `contraction`.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+  # Spanish's safety set (lower case: the converter lowercases sense tags). The
+  # extract's `vulgar` (7), `offensive` (4), `derogatory` (4), `misspelling` (1)
+  # and `archaic` (30), `rare` (14), `obsolete` (5) senses are dropped. Kept on
+  # purpose: `impolite` (1, the informal interjection اٟں "yes"), `dialectal` (1),
+  # `dated`, `historical`, `colloquial`, `formal` (register, shown with the sense).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "taboo", "misspelling", "nonstandard"]
+  # Table markers, the romanisation rows (Latin), the Sharada rows (a third
+  # script) and `error-misspelling` (16 rows the source marks as a wrong form).
+  # `Devanagari` rows are routed to script_forms. Tags are matched exactly as
+  # the source spells them (case-sensitive).
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "Sharada", "error-misspelling"]
+  forms_in_script: true
+  script_forms:
+    - {tag: "Devanagari", scripts: ["DEVANAGARI"]}
+  # The noun tables of many entries (زُر, کُل) hold unfilled template arguments
+  # (`{{{abs}}}`, `{{{erg}}}`): a row with a brace is cut whole (an empty form is
+  # dropped). Only rows with a `{` are touched.
+  form_strip:
+    - "^.*\\{.*$"
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the English side uses tools/dictionary_block_en.yaml):
+  # sexual and explicit terms, slurs, obscenities, rape, suicide, the word
+  # Tatoeba, addresses, links, and more than `max_digits` digits.
+  # HONESTY NOTE. No Kashmiri speaker checked this list. It holds only (a) words
+  # the extract itself glosses as explicit and tags `vulgar` or glosses
+  # unambiguously, and (b) Perso-Arabic and English loan words whose meaning is
+  # certain. I cannot vouch for native Kashmiri obscenities beyond those: the
+  # extract holds only ٹٔٹ (shit), لَدُن (to fuck), مٔچھ (masturbation, left out
+  # below), and the glossed body words. Hanging, drowning oneself, the wrist and
+  # self-immolation have no Kashmiri word here that I am sure of, so those are
+  # covered only by the English-side block list on the translation.
+  # Kashmiri marks are letters (see the top), so the lists are compared WITH the
+  # marks (strip_marks false folds nothing). Therefore: the words below taken
+  # from the extract's glosses are listed with the marks the source gives them
+  # (`block_words`, exact), and the loan words and the two or three words whose
+  # pointing varies are patterns that allow any marks between the letters
+  # ([ً-ٰٟ]*). ک, ی and ہ are written as classes (Arabic ك, ي, ى
+  # and the heh forms ھ ه are different code points).
+  # Exact (marks as in the extract): گوٗد vagina, پیٛۆل testicle, ٹۄپھ sexual
+  # fury, زۆک pubic hair, ژٟرُن to rape (infinitive only). Mark-tolerant whole
+  # words: لَدُن to fuck (infinitive only; the finite forms are not listed, I am
+  # not sure of their spelling), داتھ semen, ٹٔٹ shit, ریپ rape, رنڈی prostitute.
+  # Loan stems: سیکس, شہوت, فحش, فحاشی, جنسی, طوائف, فاحشہ, حرامزاد-, اغتصاب, لواطت,
+  # عصمتدری, ہمجنس, خودکشی, کنڈوم, کانڈوم, زناکار, plus whole words زنا, سکس, پورن.
+  # Whole words only for زنا (the stem is in زَنانہ "women's"), پورن (the stem is
+  # in پورناو "to fill") and سکس.
+  # LEFT OUT on purpose (ambiguous or not sure): مٔچھ (masturbation, but also a
+  # dark spot on the face), گان (pimp; also Urdu "song"), مارُن (to kill, also to
+  # master), پھۆل (a small bone of the wrist or ankle), ہوٗنؠ (bitch, a female
+  # dog), بِہٲرؠ and بَنٛگٲلؠ (slurs: their senses are `derogatory` and dropped
+  # already), جنس alone (kind, gender), حرامی (thief, bastard), رانڈ (widow).
+  max_digits: 4
+  block_words:
+      ["tatoeba",
+       "گوٗد",
+       "پیٛۆل",
+       "ٹۄپھ",
+       "زۆک",
+       "ژٟرُن"]
+  block_patterns:
+      ["^س[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*[کك][\\u064b-\\u065f\\u0670]*س[\\u064b-\\u065f\\u0670]*",
+       "^ش[\\u064b-\\u065f\\u0670]*[ہھه][\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*ت[\\u064b-\\u065f\\u0670]*",
+       "^ف[\\u064b-\\u065f\\u0670]*ح[\\u064b-\\u065f\\u0670]*ش[\\u064b-\\u065f\\u0670]*",
+       "^ف[\\u064b-\\u065f\\u0670]*ح[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ش[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*",
+       "^ج[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*س[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*",
+       "^ط[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ئ[\\u064b-\\u065f\\u0670]*ف[\\u064b-\\u065f\\u0670]*",
+       "^ف[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ح[\\u064b-\\u065f\\u0670]*ش[\\u064b-\\u065f\\u0670]*[ہھه][\\u064b-\\u065f\\u0670]*",
+       "^ح[\\u064b-\\u065f\\u0670]*ر[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*م[\\u064b-\\u065f\\u0670]*ز[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*د[\\u064b-\\u065f\\u0670]*",
+       "^ا[\\u064b-\\u065f\\u0670]*غ[\\u064b-\\u065f\\u0670]*ت[\\u064b-\\u065f\\u0670]*ص[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ب[\\u064b-\\u065f\\u0670]*",
+       "^ل[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ط[\\u064b-\\u065f\\u0670]*ت[\\u064b-\\u065f\\u0670]*",
+       "^ع[\\u064b-\\u065f\\u0670]*ص[\\u064b-\\u065f\\u0670]*م[\\u064b-\\u065f\\u0670]*ت[\\u064b-\\u065f\\u0670]*د[\\u064b-\\u065f\\u0670]*ر[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*",
+       "^[ہھه][\\u064b-\\u065f\\u0670]*م[\\u064b-\\u065f\\u0670]*ج[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*س[\\u064b-\\u065f\\u0670]*",
+       "^خ[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*د[\\u064b-\\u065f\\u0670]*[کك][\\u064b-\\u065f\\u0670]*ش[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*",
+       "^[کك][\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*ڈ[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*م[\\u064b-\\u065f\\u0670]*",
+       "^[کك][\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*ڈ[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*م[\\u064b-\\u065f\\u0670]*",
+       "^ز[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*[کك][\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ر[\\u064b-\\u065f\\u0670]*",
+       "^ز[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ب[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ل[\\u064b-\\u065f\\u0670]*ج[\\u064b-\\u065f\\u0670]*ب[\\u064b-\\u065f\\u0670]*ر[\\u064b-\\u065f\\u0670]*",
+       "^ز[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*$",
+       "^س[\\u064b-\\u065f\\u0670]*[کك][\\u064b-\\u065f\\u0670]*س[\\u064b-\\u065f\\u0670]*$",
+       "^س[\\u064b-\\u065f\\u0670]*[کك][\\u064b-\\u065f\\u0670]*س[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*$",
+       "^پ[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*ر[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*$",
+       "^پ[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*ر[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*$",
+       "^پ[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*ر[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*و[\\u064b-\\u065f\\u0670]*گ[\\u064b-\\u065f\\u0670]*ر[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ف[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*$",
+       "^ر[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*ڈ[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*$",
+       "^ر[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*پ[\\u064b-\\u065f\\u0670]*$",
+       "^ل[\\u064b-\\u065f\\u0670]*د[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*$",
+       "^د[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ت[\\u064b-\\u065f\\u0670]*ھ[\\u064b-\\u065f\\u0670]*$",
+       "^ٹ[\\u064b-\\u065f\\u0670]*ٹ[\\u064b-\\u065f\\u0670]*$",
+       "^tatoeba",
+       "[a-z]"]
+  block_phrases:
+      ["زنا\\s*بالجبر",
+       "عصمت\\s*دری",
+       "خود\\s*[کك][\\u064b-\\u065f\\u0670]*ش[\\u064b-\\u065f\\u0670]*[یيى][\\u064b-\\u065f\\u0670]*",
+       "ہم\\s*جنس\\s*پرست",
+       "(?:^|\\s)پ[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ن[\\u064b-\\u065f\\u0670]*\\s+(?:\\S+\\s+)?م[\\u064b-\\u065f\\u0670]*ا[\\u064b-\\u065f\\u0670]*ر[\\u064b-\\u065f\\u0670]*(?=$|\\s|[نایو])"]
+  # The last pattern, `[a-z]`, drops any example whose Kashmiri side holds a Latin
+  # letter: Wiktionary examples carry romanisation lines (the pack has no romanised text; wiki/
+  # Plan-Dictionary.md, owner 2026-12-04). Searched only in the Kashmiri side.
+  # The phrases (searched in the whole folded sentence): rape and the explicit
+  # compounds written as two words, and پان مار- (پان "self" + مارُن "kill", the
+  # extract's پان مارُن "to commit suicide"; the phrase needs both words).
+  link_tlds: ["in", "pk"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+# No IPA and no reading. tools/transcribe.py has no Kashmiri engine (code `ks`
+# is not handled) and there is no decks/ks/ks-phonetics.yaml rules file; a
+# Latin reading is not a script, so engines.reading is false. Wiktionary's own
+# IPA (a few letter entries only) is not copied.
+engines:
+  reading: false
+checks:
+  - {query: "ہوٗن", id: "ہوٗن#noun", via: "h"}
+  - {query: "کٲشُر", id: "کٲشُر#adj", via: "h"}
+  - {query: "ٲس", id: "ٲس#noun", via: "h"}
+  - {query: "کَرُن", id: "کَرُن#verb", via: "h"}
+  - {query: "ہوٗنؠ", id: "ہوٗن#noun", via: "f"}
+  - {query: "چھُس کَران", id: "کَرُن#verb", via: "f"}
+  - {query: "हून", id: "ہوٗن#noun", via: "h"}
+  - {query: "करुन", id: "کَرُن#verb", via: "h"}
+  - {query: "mouth", id: "ٲس#noun", via: "g"}
+  - {query: "garden", id: "باغ#noun", via: "g"}
+collation:
+  # The 42-letter chart of the Kashmiri alphabet as Wiktionary's letter entries
+  # give it (each entry names its ordinal and neighbours; verified by walking the
+  # chain: ا 1 ب 2 پ 3 پھ 4 ت 5 تھ 6 ٹ 7 ٹھ 8 ث 9 ج 10 چ 11 چھ 12 ح 13 خ 14 د 15 ڈ
+  # 16 ذ 17 ر 18 ڑ 19 ز 20 ژ 21 ژھ 22 س 23 ش 24 ص 25 ض 26 ط 27 ظ 28 ع 29 غ 30 ف
+  # 31 ق 32 ک 33 کھ 34 گ 35 ل 36 م 37 ن 38 و 39 ہ 40 ی 41 ے 42?  (the source says
+  # و is 39th, ہ 40th, ی 41st, ے 42nd: its count puts the aspirated digraphs in
+  # the chart too). The aspirated letters (پھ تھ ٹھ چھ ژھ کھ) are single units and
+  # win over their parts. After ا the source lists its vowel letters آ أ ٲ إ; they
+  # are kept as letters right after ا. ؤ (after و), ۂ (after ہ) and ي (the Arabic
+  # yeh, after ی) are not in the chart but start or occur in headwords; their
+  # place is my choice (next to the letter they are written on), not a source
+  # order. ؠ ۄ ۆ ں ـ and the marks are not listed: they sort after the letters by
+  # code point, a headword starting with one lands on `#`. گھ is not a unit in
+  # the source's chart.
+  alphabet: ["ا", "آ", "أ", "ٲ", "إ", "ب", "پ", "پھ", "ت", "تھ", "ٹ", "ٹھ", "ث",
+             "ج", "چ", "چھ", "ح", "خ", "د", "ڈ", "ذ", "ر", "ڑ", "ز", "ژ", "ژھ",
+             "س", "ش", "ص", "ض", "ط", "ظ", "ع", "غ", "ف", "ق", "ک", "کھ", "گ",
+             "ل", "م", "ن", "و", "ؤ", "ہ", "ۂ", "ی", "ي", "ے"]
+search:
+  # strip_marks false: Kashmiri's marks are letters (see the top of this file).
+  # NFKD still splits ۂ into ہ + ٔ and the Unicode normalisation re-composes it,
+  # so the key is the same on both sides.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

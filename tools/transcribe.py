@@ -6,8 +6,12 @@
     python3 tools/transcribe.py es "la casa"          # IPA
     python3 tools/transcribe.py fr "les enfants"      # IPA
     python3 tools/transcribe.py ml "ഞാൻ വരുന്നു"       # reading and IPA
+    python3 tools/transcribe.py pa "ਪਾਣੀ" paani        # Gurmukhi, with tone
+    python3 tools/transcribe.py or "ଘର" ghara           # Odia script
     python3 tools/transcribe.py sa "संस्कृतम्"          # IAST reading and IPA
     python3 tools/transcribe.py ur "کتنا" kitna       # Urdu script (also `hi`)
+    python3 tools/transcribe.py ar "شكراً" shukran    # Arabic, from the reading
+    python3 tools/transcribe.py ks "کٲشُر"             # Kashmiri, read from its marks
 
 ISO 15919 writes letters, not sounds: कितना is `kitanā` letter for letter.
 The decks write the word as it is said, in ISO 15919's letters: `kitnā`.
@@ -26,6 +30,7 @@ Standard library only, like the other deck tools.
 
 from __future__ import annotations
 
+import difflib
 import re
 import sys
 import unicodedata
@@ -37,7 +42,7 @@ from pathlib import Path
 # The Indic blocks share one layout: a letter's offset from its block's
 # start is the same in each script (ISCII order).
 BLOCKS = {"hi": 0x0900, "mr": 0x0900, "sa": 0x0900, "vsn": 0x0900, "bn": 0x0980, "as": 0x0980,
-          "gu": 0x0A80, "ta": 0x0B80, "te": 0x0C00, "kn": 0x0C80,
+          "gu": 0x0A80, "pa": 0x0A00, "or": 0x0B00, "ta": 0x0B80, "te": 0x0C00, "kn": 0x0C80,
           "ml": 0x0D00}
 
 # Offsets of the independent vowels, and the vowel signs, to a vowel name.
@@ -320,6 +325,12 @@ VOWEL_TABLES = {
            "se": ("e", "e"), "ai": ("ôi", "ɔi"), "o": ("u", "ʊ"),
            "so": ("u", "ʊ"), "au": ("ôu", "ɔu"), "ce": ("ê", "ɛ"),
            "co": ("ô", "ɔ")},
+    # Punjabi (punjabi() below): no short e or o, so ਏ and ਓ are written e and
+    # o, as the decks write them; the short vowels are ɪ ʊ and the schwa.
+    "pa": {"a": ("a", "ə"), "aa": ("ā", "aː"), "i": ("i", "ɪ"),
+           "ii": ("ī", "iː"), "u": ("u", "ʊ"), "uu": ("ū", "uː"),
+           "e": ("e", "eː"), "ai": ("ai", "ɛː"), "o": ("o", "oː"),
+           "au": ("au", "ɔː")},
     "te": _VOWELS_TE,
     "kn": _VOWELS_TE,
     # Tamil: five short and five long vowels and two diphthongs; the decks
@@ -353,6 +364,8 @@ CONSONANT_TABLES: dict[str, dict[str, tuple[str, str]]] = {
     "hi": {"ṣ": ("ś", "ʃ"), "ṟ": ("r", "r"), "ẏ": ("y", "j")},
     "mr": {"ṟ": ("r", "r")},
     "gu": {"ṣ": ("ś", "ʃ")},
+    # Punjabi: ਰ is the tap [ɾ] (the decks write it so), ਵ is [ʋ].
+    "pa": {"r": ("r", "ɾ"), "v": ("v", "ʋ")},
     "bn": {"ṇ": ("n", "n"), "ñ": ("n", "n"), "y": ("j", "dʒ"),
            "ẏ": ("y", "j"), "v": ("b", "b"), "ṣ": ("ś", "ʃ"),
            "ś": ("ś", "ʃ"), "s": ("ś", "ʃ"), "h": ("h", "ɦ"),
@@ -489,7 +502,11 @@ def choices(units: list[Unit], k: int, lang: str) -> list[Choice]:
         return [Choice("a", "ə", ["a", "u", "e", "o"]),
                 Choice("", "", [""], 0, "drop")]
     if u.kind == "N":
-        return [Choice("ṁ", "", ["n", "m", "ng", "nn", "mm", "nh", ""]),
+        typed = ["n", "m", "ng", "nn", "mm", "nh", ""]
+        if lang == "pa":
+            # a stored reading writes the tippi as its stop's nasal
+            typed += ["ṅ", "ñ", "ṇ", "ṁ"]
+        return [Choice("ṁ", "", typed),
                 Choice("", "", [""], 2, "silent")]
     if u.kind == "M":
         # Telugu's half nasal ఁ is no longer said.
@@ -821,16 +838,28 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return Transcription(text, swahili_ipa(text), True)
     if lang == "id":
         return _indonesian(text, hint)
+    if lang == "af":
+        return _afrikaans(text, hint)
+    if lang == "ps":
+        return _pashto(text, hint)
     if lang == "it":
         return _italian(text, hint)
     if lang == "de":
         return _german(text, hint)
+    if lang == "nl":
+        return _dutch(text, hint)
     if lang == "ru":
         return _russian(text, hint)
+    if lang == "uk":
+        return _ukrainian(text, hint)
     if lang == "el":
         return _greek(text, hint)
     if lang == "pl":
         return _polish(text, hint)
+    if lang == "fa":
+        return _persian(text, hint)
+    if lang == "ar":
+        return _arabic(text, hint)
     if lang == "ja":
         return japanese(text)
     if lang == "ko":
@@ -845,8 +874,22 @@ def transcribe(text: str, lang: str, hint: str | None = None
         return tamil(text)
     if lang == "sat":
         return santali(text)
+    if lang == "pa":
+        return punjabi(text, hint)
     if lang in ("sa", "vsn"):
         return sanskrit(text, lang)
+    if lang == "ne":
+        return nepali(text, hint)
+    if lang == "mai":
+        return maithili(text, hint)
+    if lang == "kok":
+        return konkani(text, hint)
+    if lang == "sd":
+        return sindhi(text, hint)
+    if lang == "ks":
+        return kashmiri(text, hint)
+    if lang == "or":
+        return odia(text, hint)
     if (lang, text) in WORDS:
         reading, ipa = WORDS[(lang, text)]
         return Transcription(reading, ipa, True)
@@ -2217,6 +2260,472 @@ def _id_word(w: str, hint: str) -> str:
                 take = 2
         start = nuc[target] - take
     return "".join(ph[:start]) + "ˈ" + "".join(ph[start:])
+
+
+# --- Afrikaans ---------------------------------------------------------------
+
+# Standard Afrikaans, broad. The conventions are Wiktionary's Afrikaans
+# entries (read 2026-12-01 from the kaikki.org dump) with one spelling of each
+# sound where those entries vary: x for g and ch (Wiktionary writes x or χ), iə
+# for ee, uə for oo and iø for eu (Wiktionary writes ɪə or eə, ʊə or oə, ɪø or
+# eø), œu for ou and au, œi for ui, əi for ei and y, and v for w (the labial
+# approximant of a w after a consonant is not marked). Long vowels carry ː
+# (aa ɑː, ê ɛː, ô ɔː, and a single a in a stressed open syllable ɑː); the
+# short a is a, which is how Wiktionary writes it (the first cards of
+# decks/af write ɑ).
+#
+# Letters: a a, aa ɑː, ae ɑːə (ɑː before r), au œu, b b, c k (s before
+# e i y), ch x, d d, e ɛ (stressed) or ə (unstressed) or iə (stressed, open),
+# ee iə, eeu iu, ei əi, eu iø, f f, g x, gh ɡ, h ɦ, i ə (ie i), j j, k k,
+# l l, m m, n n, ng ŋ, nk ŋk, o ɔ (oo uə, open stressed uə, oe u, oei ui,
+# ooi oːi, ou œu, oi ɔi, oer uːr), p p, q k, r r, s s, sch sk, sj ʃ,
+# t t, tj k (tʃ at the start of a word, tsj tʃ), u œ (uu y, ui œi), v f,
+# w v, x ks, y əi, z z,
+# ê ɛː, ô ɔː, é e, è ɛ, and the diaeresis ë after a vowel (oë uə, eë iə, ië iə,
+# aë ɑːə). 'n, ʼn and ŉ (the article) is ə.
+#
+# Rules: a word is stressed on its first syllable, or on the first syllable
+# after one of the prefixes be-, ge-, ver-, ont-, her- (said bə- xə- fər-
+# ɔnt- ɦər-); the mark ˈ is put before a word of two syllables or more. A
+# single vowel letter in an unstressed syllable is reduced: e and i to ə, a
+# to a, o to ɔ, u to œ. A single a, e or o before one consonant and a vowel
+# (or at the end of the word) is long (water, sewe, lewe, ja). b and d at the
+# end of a word or before a final s or t are voiceless (aand ɑːnt, lands).
+# The suffixes -ig, -lik, -ing, -heid, -er, -el, -e follow the unstressed
+# vowel rule (-ig əx, -lik lək, -ing əŋ, -heid ɦəit).
+#
+# Limits, which a hint or an entry of _AF_WORDS covers (no ending predicts
+# the stress of a loan word in the dump's entries: -eer is final in 10 of 13,
+# the other three being compounds, so only listed words are read right; a
+# compound is read by part only for -kamer, otherwise the second part keeps
+# no stress of its own): the stress of a loan
+# word (hallo, asseblief, totsiens, rivier; no ending predicts it in the
+# entries of the dump, so only the listed words are read right), a gh inside
+# a word is g and h (veiligheid), not the ɡ of ghong, an apostrophe between
+# letters is dropped (hy's ɦəis) and the listed contractions are by hand,
+# a root that begins like a prefix
+# (hertog), the quality of an unstressed vowel that is not ə or a, a compound
+# (the second part keeps no stress of its own), a word that Wiktionary
+# reads with a lengthened vowel before r and a consonant (werk ʋɛːrk), the
+# dialect variants (the ɐ of kat, the ɦɔɪ̯ŋki of hondjie, the dropped r of
+# hierdie), an i that is not ə (taxi, ski), an e that is æ (ek, lekker; the
+# standard is ɛ), and a letter Afrikaans spelling does not use.
+#
+# A hint is the Wiktionary IPA of the text, one piece for each word, with its
+# slashes or brackets, ˌ, dots and the tie and length marks of the narrow
+# forms removed and χ ʊə ɪə eə ɪø written as x uə iə iə iø. It is used only
+# if it has the text's words and only IPA letters of this section. It
+# stands for the word.
+_AF_WORDS = {
+    # stress, or a vowel the rules do not read (Wiktionary entries)
+    "baie": "ˈbɑjə", "hallo": "ɦaˈləu", "asseblief": "asəˈblif",
+    "totsiens": "tɔtˈsins", "vandag": "fənˈdax", "omdat": "ɔmˈdat",
+    "begin": "bəˈxən", "verder": "ˈfɛrdər", "hierdie": "ˈɦirdi",
+    "daardie": "ˈdɑːrdi", "altyd": "ˈaltəit", "gister": "ˈxəstər",
+    "meisie": "ˈməisi", "tafel": "ˈtɑːfəl", "dié": "di",
+    "ek": "ɛk", "en": "ɛn", "nou": "nœu", "my": "məi",
+    "te": "tə", "se": "sə", "die": "di", "nie": "ni", "is": "əs",
+    "dit": "dət", "wat": "vat", "dis": "dəs",
+    # loan-word stress, read from the entries (2026-12-01)
+    "lemoen": "ləˈmun", "tamatie": "taˈmɑːti", "rivier": "rəˈfiːr",
+    "polisie": "puəˈlisi", "kombuis": "kɔmˈbœis", "hospitaal": "ˈɦɔspitɑːl",
+    "restaurant": "rɛstuˈrant", "lughawe": "ˈlœxɦavə",
+    # contractions: Wiktionary's s'n sən, g'n χən, 'is əs, ma' ma, vi' fə
+    # common A1 words the rules read wrongly, each from its dump entry
+    # (2026-12-03): written in the engine's convention (no ˌ, x for χ, v
+    # for w); an ɑ or o is the entry's own
+    "oranje": "oˈrɑɲə", "korrek": "kɔˈrɛk", "presies": "prəˈsis",
+    "eenvoudig": "iənˈfœudəx", "vanaand": "fəˈnɑːnt",
+    "vandeesweek": "fənˈdiəsviək", "oormôre": "uərˈmɔːrə",
+    "telefoneer": "tiələfuəˈniər", "arriveer": "ariˈfiər",
+    "fabriek": "faˈbrik", "adres": "aˈdrɛs", "jogurt": "ˈjoxœrt",
+    "aandete": "ˈɑːntiətə", "pampoen": "pamˈpun", "papier": "paˈpiːr",
+    "motor": "ˈmuətər", "onderbroek": "ˈɔnərbruk",
+    "aandrok": "ˈɑːntrɔk", "vloer": "flur", "horlosie": "ɦɔrˈluəsi",
+    "koerant": "kuˈrant", "sambreel": "samˈbriəl", "kameel": "kaˈmiəl",
+    "skootrekenaar": "ˈskuətriəkənɑːr", "foto": "ˈfuətuə",
+    "olifant": "ˈuəlifant", "arm": "ɑrm",
+    "s'n": "sən", "g'n": "xən", "'is": "əs", "ma'": "ma", "vi'": "fə",
+}
+_AF_VOWELS3 = {"eeu": "iu", "ooi": "oːi", "oei": "ui", "aai": "ɑːi"}
+_AF_VOWELS2 = {"aa": "ɑː", "ee": "iə", "oo": "uə", "uu": "y", "ie": "i",
+               "oe": "u", "eu": "iø", "ei": "əi", "ou": "œu", "au": "œu",
+               "ui": "œi", "oi": "ɔi", "ae": "ɑːə", "ij": "əi", "oë": "uə",
+               "eë": "iə", "ië": "iə", "aë": "ɑːə"}
+_AF_VOWELS1 = {"a": "a", "e": "ɛ", "i": "ə", "o": "ɔ", "u": "œ", "y": "əi",
+               "ê": "ɛː", "ô": "ɔː", "é": "e", "è": "ɛ", "ë": "ə",
+               "ï": "i"}
+_AF_CONS = {"b": "b", "c": "k", "d": "d", "f": "f", "g": "x", "h": "ɦ",
+            "j": "j", "k": "k", "l": "l", "m": "m", "n": "n", "p": "p",
+            "q": "k", "r": "r", "s": "s", "t": "t", "v": "f", "w": "v",
+            "x": "ks", "z": "z"}
+_AF_CONS2 = {"ch": "x", "sj": "ʃ", "ng": "ŋ", "nk": "ŋk"}
+_AF_PREFIXES = {"be": "bə", "ge": "xə", "ver": "fər", "ont": "ɔnt",
+                "her": "ɦər"}
+_AF_ONSETS = ("pl", "pr", "bl", "br", "fl", "fr", "kl", "kr", "gl", "gr",
+              "dr", "tr", "sk", "st", "sp", "sl", "sm", "sn", "sw", "sch",
+              "vr", "wr", "tw", "dw", "kw", "kn", "gn", "ps", "ts", "sj")
+_AF_UNSTRESSED = {"ɛ": "ə", "ə": "ə", "a": "a", "ɔ": "ɔ", "œ": "œ"}
+_AF_LONG = {"a": "ɑː", "ɛ": "iə", "ɔ": "uə", "œ": "y"}
+_AF_PUNCT = set(".,?!;:\"“”()…")
+_AF_IPA = set("abdefghijklmnoprstuvwxyzɑɔəɛœøɦŋʃʒɡɪʊcɲːˈ")
+_AF_HINT_DROP = str.maketrans({"χ": "x", "ˌ": None, ".": None, "̯": None,
+                               "ˑ": None, "‿": None, "/": None, "[": None,
+                               "]": None})
+
+
+def afrikaans_ipa(text: str, hint: str | None = None) -> str:
+    """Standard Afrikaans, broad, with ˈ before the stressed syllable of
+    each word of two syllables or more. [hint] is the Wiktionary IPA of the
+    text, one piece for each word (see the section header); it is used only
+    if it fits. The limits are the section header's. Raises CannotRead for a
+    letter, digit or sign that Afrikaans spelling does not use."""
+    words = _af_words(text)
+    hints = _af_hint_words(words, hint)
+    return " ".join(h if h else _af_word(w)
+                    for w, h in zip(words, hints or [""] * len(words)))
+
+
+def _af_words(text: str) -> list[str]:
+    text = unicodedata.normalize("NFC", text.lower())
+    text = text.replace("ŉ", "'n").replace("ʼ", "'").replace("’", "'")
+    out = []
+    for raw in re.split(r"[\s\-–—]+", text):
+        w = "".join(c for c in raw if c not in _AF_PUNCT)
+        if not w:
+            continue
+        if "'" in w and w != "'n" and w not in _AF_WORDS:
+            # hy's, dit's: the apostrophe between letters is dropped
+            if w.startswith("'") or w.endswith("'"):
+                raise CannotRead("not an Afrikaans letter: \"'\"")
+            w = w.replace("'", "")
+        for c in w.replace("'n", "n"):
+            if c not in _AF_VOWELS1 and c not in _AF_CONS:
+                raise CannotRead(f"not an Afrikaans letter: {c!r}")
+        out.append(w)
+    return out
+
+
+def _af_hint_words(words: list[str], hint: str | None) -> list[str]:
+    if not hint:
+        return []
+    hw = [w for w in unicodedata.normalize("NFC", hint).translate(
+        _AF_HINT_DROP).split() if w]
+    if len(hw) != len(words) or any(
+            c not in _AF_IPA for w in hw for c in w):
+        return []
+    return hw
+
+
+def _afrikaans(text: str, hint: str | None) -> Transcription:
+    ipa = afrikaans_ipa(text, hint)
+    fitted = not hint or bool(_af_hint_words(_af_words(text), hint))
+    return Transcription(text, ipa, fitted)
+
+
+def _af_prefix(w: str) -> str:
+    """The prefix of [w] that is said without stress, or ''."""
+    for p in _AF_PREFIXES:
+        if not w.startswith(p) or w in _AF_WORDS:
+            continue
+        rest = w[len(p):]
+        if not any(c in _AF_VOWELS1 for c in rest):
+            continue
+        onset = re.match(r"[^aeiouyêôëï]*", rest).group()
+        if len(onset) >= 2 and not onset.startswith(_AF_ONSETS):
+            continue                # bergwind, bedkussing: not a prefix
+        if p in ("be", "ge") and rest[0] in "aeiouyêôë" and \
+                not rest.startswith(("a", "in")):
+            continue                # geel, beer, beit: not a prefix
+        if p == "ver" and rest[0] in "aeiou" and w == "veer":
+            continue
+        return p
+    return ""
+
+
+def _af_word(w: str) -> str:
+    if w == "'n":
+        return "ə"
+    if w in _AF_WORDS:
+        return _AF_WORDS[w]
+    if w.endswith("kamer") and len(w) > 5:     # slaapkamer: a compound
+        head = _af_word(w[:-5])
+        return (head if "ˈ" in head else "ˈ" + head) + "kɑːmər"
+    prefix = _af_prefix(w)
+    root = w[len(prefix):]
+    toks = _af_tokens(root)
+    # toks: [kind, ipa, letters, single-vowel-letter]
+    first = next((k for k, t in enumerate(toks) if t[0] == "V"), None)
+    nuclei = [k for k, t in enumerate(toks) if t[0] == "V"]
+    total = len(nuclei) + (1 if prefix else 0)
+    out = []
+    for k, t in enumerate(toks):
+        ipa = t[1]
+        if t[0] == "V" and t[3]:
+            if k == first:
+                if _af_open(toks, k):
+                    ipa = _AF_LONG.get(ipa, ipa)
+            else:
+                ipa = _AF_UNSTRESSED.get(ipa, ipa)
+        if t[0] == "V" and t[3] and k == nuclei[-1] and k != first and \
+                k == len(toks) - 1:
+            if t[2] == "i":
+                ipa = "i"                           # kombi
+            elif t[2] == "o":
+                ipa = "uə"                          # foto
+        out.append(ipa)
+    # b and d are voiceless at the end of a word and before s t k f x p b
+    for j, t in enumerate(toks):
+        if t[1] in ("b", "d") and (j == len(toks) - 1 or (
+                toks[j + 1][0] == "C" and toks[j + 1][1] in
+                ("s", "t", "k", "f", "x", "p", "b", "ks"))):
+            out[j] = "p" if t[1] == "b" else "t"
+        elif t[1] in ("b", "d") and all(
+                u[0] == "C" and u[1] in ("s", "t") for u in toks[j + 1:]):
+            out[j] = "p" if t[1] == "b" else "t"
+    mark = "ˈ" if total >= 2 else ""
+    return _AF_PREFIXES.get(prefix, "") + mark + "".join(out)
+
+
+def _af_open(toks: list, k: int) -> bool:
+    """Whether the vowel at toks[k] ends its syllable: it is the last token,
+    or one consonant and a vowel follow."""
+    rest = toks[k + 1:]
+    if not rest:
+        return True
+    return len(rest) >= 2 and rest[0][0] == "C" and rest[1][0] == "V" and \
+        len(rest[0][2]) == 1
+
+
+def _af_tokens(w: str) -> list:
+    toks: list = []
+    i = 0
+    n = len(w)
+    while i < n:
+        if w[i:i + 3] == "oer":             # boer, voer: a long u
+            toks.append(["V", "uː", "oe", False])
+            i += 2
+            continue
+        if w[i:i + 3] == "aer":             # maer, laer: no second vowel
+            toks.append(["V", "ɑː", "ae", False])
+            i += 2
+            continue
+        for size, table in ((3, _AF_VOWELS3), (2, _AF_VOWELS2)):
+            if w[i:i + size] in table:
+                toks.append(["V", table[w[i:i + size]], w[i:i + size],
+                             False])
+                i += size
+                break
+        else:
+            c = w[i]
+            if c in _AF_VOWELS1:
+                toks.append(["V", _AF_VOWELS1[c], c, c in "aeiou"])
+                i += 1
+            elif w[i:i + 3] == "sch":
+                toks.extend([["C", "s", "s", False], ["C", "k", "k", False]])
+                i += 3
+            elif w[i:i + 3] == "tsj":
+                toks.append(["C", "tʃ", "tsj", False])
+                i += 3
+            elif w[i:i + 2] in ("tj", "dj"):
+                if i == 0:
+                    toks.append(["C", "tʃ" if c == "t" else "dʒ", c + "j",
+                                 False])
+                else:
+                    toks.append(["C", "k", c + "j", False])
+                i += 2
+            elif w[i:i + 2] == "gh" and i == 0:
+                toks.append(["C", "ɡ", "gh", False])   # ghong; not lug|hawe
+                i += 2
+            elif w[i:i + 2] in _AF_CONS2:
+                toks.append(["C", _AF_CONS2[w[i:i + 2]], w[i:i + 2], False])
+                i += 2
+            elif c == "c":
+                toks.append(["C", "s" if w[i + 1:i + 2] in ("e", "i", "y")
+                             else "k", c, False])
+                i += 1
+            elif c in _AF_CONS:
+                toks.append(["C", _AF_CONS[c], c, False])
+                i += 1
+                if i < n and w[i] == c:     # a double letter, said once
+                    toks[-1][2] = c + c     # and it closes the syllable
+                    i += 1
+            else:
+                raise CannotRead(f"not an Afrikaans letter: {c!r}")
+    return toks
+
+
+# --- Pashto ------------------------------------------------------------------
+
+# Southern Pashto, the Kandahar standard, broad. Pashto is written in the
+# Perso-Arabic script with its short vowels left out, so the engine cannot
+# read the target: it reads the card's `reading`, the Latin reading that the
+# deck builders write (the way Telugu and Hindi readings are typed). The
+# reading scheme is the one the first cards of decks/ps use (and Wiktionary's
+# Pashto romanisation, which differs only in the letters noted), extended by
+# the letters those cards did not yet need. One letter, one sound; the engine
+# adds nothing and takes nothing away, so the reading must say what is said
+# (a vowel that is said but not written in the script, such as the ə of
+# wəkṛəy, is written in the reading).
+#
+#   reading  IPA   script        reading  IPA   script
+#   a        a     ـَ            p b t d  same  پ ب ت د
+#   ā        ɑ     ا             k        k     ک
+#   ə        ə     ـَ ـه         g        ɡ     ګ ګ
+#   e        e     ې ي           q        q     ق (loans)
+#   i        i     ي             f        f     ف
+#   o        o     و             s z      same  س ز ص ض ذ ظ
+#   u        u     و             š  ž     ʃ ʒ  ش ژ
+#   p-b-t-d  as written          č  j     tʃ dʒ چ ج
+#   ṭ        ʈ     ټ             ś  ź     ts dz څ ځ
+#   ḍ        ɖ     ډ             x        x     خ
+#   ṛ        ɽ     ړ             x̌        ʂ     ښ
+#   ṇ        ɳ     ڼ             ǵ        ʐ     ږ
+#   ġ        ɣ     غ             h m n l r  same  ه م ن ل ر
+#   w        w     و             y        j     ی ي ۍ
+#   '        (nothing: a syllable break, ع and ء)    - and space: a word break
+#
+# Vowels: a is [a], ā is [ɑ], ə is [ə]; e i o u are as written; a macron or
+# circumflex on e i o u (ē ī ū ō, â) is only a spelling, ā and â are ɑ.
+# Wiktionary's ë ǝ are ə, its ǧ ğ are ġ, its â is ā (the engine reads them
+# too). Glides: y and w are consonants (the j and w of ay aw uy), never a
+# syllable of their own. n before k or g is ŋ (ng is ŋɡ). No length, no
+# aspiration, no nasal vowels; dental t d are written plain, as the repo's
+# other engines do. ǵ is [ʐ] and x̌ is [ʂ] as the Kandahar standard says them
+# (the other dialects say ɡ and x or ç); ṛ is [ɽ], the retroflex flap that
+# Wiktionary writes ɻ or ɽ.
+#
+# Stress is lexical in Pashto and the script does not show it, so it is a
+# mark in the reading: an acute accent on the vowel of the stressed syllable
+# (á é í ó ú ə́ ā́, as Wiktionary writes it). The engine puts ˈ before that
+# syllable. A word of one syllable has no mark; a word of two or more with no
+# acute gets none either (the engine does not guess: of Wiktionary's
+# Kandahar, Southern and untagged forms of two syllables, 239 of 311 are
+# stressed on the last syllable and 72 on the first; of three syllables the
+# last and the middle are about even, so no default is right often enough).
+# The mark goes before the syllable's onset: the last consonant before the
+# stressed vowel, with the one before it when that is a stop or fricative and
+# the last is r l w (as Wiktionary: /bəˈʂna/ after the cluster; but pəʂˈto,
+# kutʃˈnaj, tɑʃˈnɑb split). Sources: Wiktionary Pashto entries (the kaikki
+# dump, Kandahar and Southern forms) and Wikipedia, "Pashto phonology".
+_PS_VOWELS = {"a": "a", "e": "e", "i": "i", "o": "o", "u": "u", "ə": "ə",
+              "ǝ": "ə"}
+_PS_CONS = {"b": "b", "p": "p", "t": "t", "d": "d", "k": "k", "g": "ɡ",
+            "q": "q", "f": "f", "h": "h", "m": "m", "n": "n", "l": "l",
+            "r": "r", "s": "s", "z": "z", "w": "w", "y": "j", "j": "dʒ",
+            "v": "v", "x": "x"}
+# letter with a combining mark (NFD) -> IPA
+_PS_MARKED = {("s", "̌"): "ʃ", ("z", "̌"): "ʒ",
+              ("c", "̌"): "tʃ", ("x", "̌"): "ʂ",
+              ("s", "́"): "ts", ("z", "́"): "dz",
+              ("g", "́"): "ʐ", ("g", "̇"): "ɣ",
+              ("g", "̌"): "ɣ", ("g", "̆"): "ɣ",
+              ("t", "̣"): "ʈ", ("d", "̣"): "ɖ",
+              ("r", "̣"): "ɽ", ("n", "̣"): "ɳ"}
+_PS_PUNCT = set(".,?!;:\"“”()…؟،")
+_PS_VOICELESS_CLUSTER = {"p", "b", "t", "d", "k", "ɡ", "q", "f", "s", "z",
+                         "ʃ", "ʒ", "x", "ʂ", "ʐ", "ɣ", "h"}
+
+
+def pashto_ipa(reading: str) -> str:
+    """Southern Pashto (Kandahar), broad, from the Latin reading of the
+    card, with ˈ before a syllable whose vowel has an acute accent. Raises
+    CannotRead for a character the reading scheme does not use (and for the
+    Perso-Arabic target itself, which has no short vowels to read)."""
+    text = unicodedata.normalize("NFD", reading.lower())
+    words = [w for w in re.split(r"[\s\-–—]+", text) if w]
+    out = []
+    for raw in words:
+        w = "".join(c for c in raw if c not in _PS_PUNCT)
+        if w:
+            out.append(_ps_word(w))
+    return " ".join(out)
+
+
+def _ps_clusters(w: str) -> list[tuple[str, str]]:
+    """The letters of [w] (NFD): (base, marks) pairs."""
+    pairs: list[tuple[str, str]] = []
+    for c in w:
+        if unicodedata.combining(c) and pairs:
+            b, m = pairs[-1]
+            pairs[-1] = (b, m + c)
+        else:
+            pairs.append((c, ""))
+    return pairs
+
+
+def _ps_word(w: str) -> str:
+    ph: list[str] = []
+    stress: list[int] = []         # index in ph of each acute-marked vowel
+    nuc: list[int] = []            # index in ph of each syllable's vowel
+    for base, marks in _ps_clusters(w):
+        if base == "'" or base == "ʼ" or base == "’":
+            if marks:
+                raise CannotRead(f"not a Pashto letter: {base + marks!r}")
+            ph.append("")          # a syllable break, said as nothing
+            continue
+        if base == "ë":
+            base, marks = "e", marks + "̈"
+        if base in _PS_VOWELS:
+            acute = "́" in marks
+            rest = marks.replace("́", "")
+            if base == "ə" or base == "ǝ":
+                ok = rest == ""
+                v = "ə"
+            elif base == "e" and rest == "̈":
+                ok, v = True, "ə"                 # Wiktionary's ë
+            elif base == "a" and rest in ("̄", "̂"):
+                ok, v = True, "ɑ"                 # ā â
+            elif base in "eiou" and rest in ("", "̄", "̂"):
+                ok, v = True, _PS_VOWELS[base]    # ē ī ū ō are plain
+            elif base == "a" and rest == "":
+                ok, v = True, "a"
+            else:
+                ok, v = False, ""
+            if not ok:
+                raise CannotRead(f"not a Pashto letter: {base + marks!r}")
+            if acute:
+                stress.append(len(ph))
+            nuc.append(len(ph))
+            ph.append(v)
+        elif (base, marks) in _PS_MARKED:
+            ph.append(_PS_MARKED[(base, marks)])
+        elif marks == "" and base in _PS_CONS:
+            ph.append(_PS_CONS[base])
+        else:
+            raise CannotRead(f"not a Pashto letter: {base + marks!r}")
+    # n before k or g is ŋ
+    for i, p in enumerate(ph[:-1]):
+        if p == "n" and ph[i + 1] in ("k", "ɡ"):
+            ph[i] = "ŋ"
+    if len(stress) > 1:
+        raise CannotRead("a Pashto word has one stressed vowel (one acute)")
+    if len(nuc) < 2 or not stress:
+        return "".join(ph)
+    k = nuc.index(stress[0])
+    if k == 0:
+        return "ˈ" + "".join(ph)
+    prev = nuc[k - 1]
+    between = [i for i in range(prev + 1, nuc[k]) if ph[i] != ""]
+    take = 1 if between else 0
+    if len(between) >= 2 and ph[between[-1]] in ("r", "l", "w", "n") and \
+            ph[between[-2]] in ("p", "b", "t", "d", "k", "ɡ", "f", "s", "z",
+                                "ʃ", "ʒ", "x", "ʂ", "ʐ", "ɣ", "h"):
+        take = 2
+    start = between[-take] if take else nuc[k]
+    return "".join(ph[:start]) + "ˈ" + "".join(ph[start:])
+
+
+def _pashto(text: str, hint: str | None) -> Transcription:
+    """The card's target is Perso-Arabic, which has no short vowels: the
+    reading (the hint) is what is read. A Latin text is its own reading."""
+    latin = bool(text) and not any(
+        0x0600 <= ord(c) <= 0x06FF or 0x0750 <= ord(c) <= 0x077F
+        for c in text)
+    src = text if latin else (hint or "")
+    if not src:
+        raise CannotRead("Pashto is read from its Latin reading: give one")
+    return Transcription(src, pashto_ipa(src), True)
 
 
 # --- Italian -----------------------------------------------------------------
@@ -3766,6 +4275,234 @@ def _ru_word(letters: str, stress: int | None, clitic: bool
     return "".join(a[1] for a in atoms), guessed
 
 
+# --- Ukrainian ---------------------------------------------------------------
+
+# Standard Ukrainian, broad, in the symbols of the decks/uk cards. Sources
+# (CC BY-SA, read 2026-12-01): en.wikipedia.org "Ukrainian phonology" and
+# "Romanization of Ukrainian" (the 2010 national system).
+#
+# IPA. Vowels: а ɑ, е ɛ, и ɪ, і i, о ɔ, у u; є ɛ, ю u, я ɑ, with a glide or a
+# soft consonant before them (below); ї is always ji. No vowel reduction: the
+# unstressed allophones the page lists ([e], [ɐ], [o], [ʊ]) are not written.
+# Consonants: г ɦ, ґ ɡ, в ʋ ([w] in a coda and before a consonant on the
+# page; not written), л l (the page's ɫ is not written), ж ʒ, ч tʃ, ш ʃ,
+# щ ʃtʃ, ц ts, х x, дж dʒ and дз dz as one sound. A consonant is soft (ʲ)
+# before ь, before є ю я, and before і (the page: "typically palatalized
+# before /i/"); the labials п б м ф в are soft before є ю я and ь only (the
+# page: their palatalization is debated) and ж ч ш щ й are never soft. The
+# apostrophe keeps the consonant hard and the following я ю є is j plus the
+# vowel; a я ю є after a vowel, or at the start of a word, is j plus the
+# vowel. A dental (н т д ц с з л р) is soft before a soft dental (the page).
+# A doubled consonant letter is long before a vowel (the page: па́на, па́нна).
+# A voiceless obstruent (п т к с ш ц ч) is voiced before a voiced one (б д ґ
+# з ж дз дж г) inside the word (the page: "наш дід"); a voiced final is not
+# devoiced, as the page says.
+# Stress is lexical, so, as in Russian, it comes from an acute U+0301 in the
+# text, or from a hint (the text with its stress marked, used only if it is
+# the text); a word of one vowel is stressed (and gets no ˈ); else the
+# second-last syllable is a guess, named in the Transcription's `notes`. ˈ
+# goes before the whole onset of a first syllable, else before the one
+# consonant (with its ʲ, or the j of я ю є ї) that stands before the stressed
+# vowel.
+# Reading: the national 2010 system as the decks write it: я ю є ї й are
+# ya yu ye yi y at the start of a word and ia iu ie i i elsewhere, г h, ґ g,
+# и y, х kh, ц ts, ч ch, ш sh, щ shch, ж zh, зг zgh; ь and the apostrophe are
+# not written. A capital stays a capital.
+# Known limits: stress (the guess); the exceptions to "no devoicing" (легко,
+# нігті); a д before ж or з across a prefix (відзначити) is read as дз; the
+# [w] and ɫ allophones; unstressed vowel allophones; no assimilation across
+# a word boundary or of х ф; the softness of р and the velars before є ю я
+# is not checked; a ь before a vowel letter is not made a j.
+
+_UK_VOWELS = "аеєиіїоуюя"
+_UK_CONS = "бвгґджзйклмнпрстфхцчшщ"
+_UK_APOS = "'’ʼ‘`"
+_UK_BASE = {"б": "b", "в": "ʋ", "г": "ɦ", "ґ": "ɡ", "д": "d", "ж": "ʒ",
+            "з": "z", "й": "j", "к": "k", "л": "l", "м": "m", "н": "n",
+            "п": "p", "р": "r", "с": "s", "т": "t", "ф": "f", "х": "x",
+            "ц": "ts", "ч": "tʃ", "ш": "ʃ", "щ": "ʃtʃ"}
+_UK_VOWEL_IPA = {"а": "ɑ", "е": "ɛ", "є": "ɛ", "и": "ɪ", "і": "i", "о": "ɔ",
+                 "у": "u", "ю": "u", "я": "ɑ", "ї": "i"}
+_UK_HARD = set("жчшщй")
+_UK_LABIAL = {"p", "b", "m", "f", "ʋ"}
+_UK_DENTAL = {"n", "t", "d", "ts", "dz", "s", "z", "l", "r"}
+_UK_VOICE = {"p": "b", "t": "d", "k": "ɡ", "s": "z", "ʃ": "ʒ", "ts": "dz",
+             "tʃ": "dʒ"}
+_UK_VOICED_OBS = {"b", "d", "ɡ", "z", "ʒ", "dz", "dʒ", "ɦ"}
+_UK_ROMAN = {
+    "а": "a", "б": "b", "в": "v", "г": "h", "ґ": "g", "д": "d", "е": "e",
+    "ж": "zh", "з": "z", "и": "y", "і": "i", "к": "k", "л": "l", "м": "m",
+    "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u",
+    "ф": "f", "х": "kh", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "shch"}
+_UK_ROMAN_IOTATED = {"є": ("ye", "ie"), "ї": ("yi", "i"), "й": ("y", "i"),
+                     "ю": ("yu", "iu"), "я": ("ya", "ia")}
+# Unit fields.
+_UK_KIND, _UK_IPA, _UK_SOFT, _UK_LONG, _UK_STRESSED, _UK_LETTER = range(6)
+
+
+def _uk_norm(text: str) -> str:
+    text = unicodedata.normalize("NFC", text).lower()
+    return "".join("'" if c in _UK_APOS else c for c in text)
+
+
+def _uk_check(text: str) -> None:
+    for c in text:
+        if (c.isspace() or c in _RU_PUNCT or c == _RU_ACUTE or c == "'"
+                or c in _UK_VOWELS or c in _UK_CONS or c == "ь"):
+            continue
+        raise CannotRead(f"not a Ukrainian letter: {c!r}")
+
+
+def ukrainian_ipa(text: str, hint: str | None = None) -> str:
+    """Standard Ukrainian, broad. [hint] is the text with its words' stress
+    marked (an acute U+0301 after the stressed vowel); it is used only if,
+    with its marks removed, it is the text. The rules and limits are the
+    section header's. Raises CannotRead for a letter Ukrainian spelling does
+    not use."""
+    return _uk_ipa(text, hint)[0]
+
+
+def _uk_ipa(text: str, hint: str | None) -> tuple[str, list[str]]:
+    text = _uk_norm(text)
+    _uk_check(text)
+    words = _ru_words(text)
+    hints = _ru_hint_words(words, _uk_norm(hint) if hint else None)
+    out: list[str] = []
+    notes: list[str] = []
+    for k, raw in enumerate(words):
+        letters, stress = _ru_parse(raw)
+        if stress is None and hints:
+            stress = _ru_parse(hints[k])[1]
+        ipa, guess = _uk_word(letters, stress)
+        if guess:
+            notes.append(f"{letters}: stress guessed (second-last "
+                         f"syllable); mark it with an acute or give a hint")
+        out.append(ipa)
+    return " ".join(w for w in out if w), notes
+
+
+def _ukrainian(text: str, hint: str | None) -> Transcription:
+    ipa, notes = _uk_ipa(text, hint)
+    words = _ru_words(_uk_norm(text))
+    fitted = not hint or bool(_ru_hint_words(words, _uk_norm(hint)))
+    return Transcription(ukrainian_reading(text), ipa, fitted, notes)
+
+
+def ukrainian_reading(text: str) -> str:
+    """[text] in the decks' transliteration (see the section header). Raises
+    CannotRead for a letter Ukrainian spelling does not use."""
+    text = unicodedata.normalize("NFC", text).replace(_RU_ACUTE, "")
+    _uk_check(_uk_norm(text))
+    out: list[str] = []
+    for m in re.finditer(r"[^\W\d_]+(?:['’ʼ‘`][^\W\d_]+)*|[\W\d_]", text):
+        w = m.group()
+        if not w[0].isalpha():
+            out.append(w)
+            continue
+        low = _uk_norm(w)
+        parts: list[str] = []
+        for i, c in enumerate(low):
+            if c in "ь'":
+                continue
+            if c == "г" and i and low[i - 1] == "з":
+                parts.append("gh")
+            elif c in _UK_ROMAN_IOTATED:
+                parts.append(_UK_ROMAN_IOTATED[c][0 if i == 0 else 1])
+            else:
+                parts.append(_UK_ROMAN[c])
+        r = "".join(parts)
+        if len(w) > 1 and w.isupper():
+            r = r.upper()
+        elif w[0].isupper():
+            r = r[0].upper() + r[1:]
+        out.append(r)
+    return "".join(out)
+
+
+def _uk_units(letters: str, stress: int | None) -> list[list]:
+    """The word as units [kind, ipa, soft, long, stressed, letter]; kind is
+    C or V, and the letter of a doubled consonant is its first."""
+    units: list[list] = []
+    apos = False
+    i = 0
+    while i < len(letters):
+        c = letters[i]
+        prev = units[-1] if units else None
+        if c == "'":
+            apos = True
+        elif c == "ь":
+            if prev and prev[0] == "C" and prev[5] not in _UK_HARD:
+                prev[2] = True
+        elif c in _UK_CONS:
+            nxt = letters[i + 1] if i + 1 < len(letters) else ""
+            if c == "д" and nxt in ("ж", "з"):
+                units.append(["C", "dʒ" if nxt == "ж" else "dz", False,
+                              False, False, "д" + nxt])
+                i += 1
+            else:
+                units.append(["C", _UK_BASE[c], False, False, False, c])
+            apos = False
+        else:
+            iotated = c in "єюяї"
+            after_cons = bool(prev) and prev[0] == "C"
+            if iotated and (c == "ї" or apos or not after_cons):
+                units.append(["C", "j", False, False, False, "й"])
+            elif (after_cons and prev[5] not in _UK_HARD
+                  and (iotated or c == "і")
+                  and not (c == "і" and prev[1] in _UK_LABIAL)):
+                prev[2] = True
+            units.append(["V", _UK_VOWEL_IPA[c], False, False,
+                          i == stress, c])
+            apos = False
+        i += 1
+    merged: list[list] = []
+    for k, u in enumerate(units):
+        if (u[0] == "C" and merged and merged[-1][0] == "C"
+                and merged[-1][5] == u[5] and u[5] != "й"):
+            if k + 1 < len(units) and units[k + 1][0] == "V":
+                merged[-1][3] = True
+            merged[-1][2] = merged[-1][2] or u[2]
+            continue
+        merged.append(u)
+    return merged
+
+
+def _uk_word(letters: str, stress: int | None) -> tuple[str, bool]:
+    """The IPA of one word, and whether its stress was guessed."""
+    units = _uk_units(letters, stress)
+    for j in range(len(units) - 2, -1, -1):
+        u, nxt = units[j], units[j + 1]
+        if u[0] != "C" or nxt[0] != "C":
+            continue
+        if u[1] in _UK_DENTAL and nxt[1] in _UK_DENTAL and nxt[2]:
+            u[2] = True                 # soft before a soft dental
+        if u[1] in _UK_VOICE and nxt[1] in _UK_VOICED_OBS:
+            u[1] = _UK_VOICE[u[1]]      # наш дід
+    vowels = [j for j, u in enumerate(units) if u[0] == "V"]
+    marked = [k for k, j in enumerate(vowels) if units[j][4]]
+    guessed = False
+    s: int | None = None
+    if marked:
+        s = marked[0]
+    elif len(vowels) == 1:
+        s = 0
+    elif len(vowels) >= 2:
+        s = len(vowels) - 2
+        guessed = True
+    atoms: list[str] = []
+    for u in units:
+        if u[0] == "V":
+            atoms.append(u[1])
+        else:
+            soft = "ʲ" if u[2] and u[5] not in _UK_HARD else ""
+            atoms.append(u[1] + soft + ("ː" if u[3] else ""))
+    if s is not None and len(vowels) >= 2:
+        at = vowels[s]
+        pos = 0 if s == 0 else (at - 1 if units[at - 1][0] == "C" else at)
+        atoms.insert(pos, "ˈ")
+    return "".join(atoms), guessed
+
+
 # --- Modern Greek ------------------------------------------------------------
 
 # Standard Modern Greek (monotonic spelling), broad, as the decks write it: ˈ
@@ -4036,6 +4773,288 @@ def greek_ipa(text: str, hint: str | None = None) -> str:
 
 def _greek(text: str, hint: str | None) -> Transcription:
     return Transcription(hint or "", greek_ipa(text, hint), True)
+
+
+# --- Persian -----------------------------------------------------------------
+
+# Standard Persian of Tehran (Perso-Arabic script), broad. Persian writes its
+# long vowels (ا و ی) and not the short ones (a e o), so the IPA cannot be
+# read from the target. It is read from the card's `reading`, a Latin
+# romanisation with every vowel written: [text] is only checked (the same
+# number of words), and [hint], the reading, is the source. Without a reading
+# there is no IPA (CannotRead).
+#
+# The reading's letters (a card writes it lowercase):
+#   vowels   a æ | â ɒː | e e | i i | o o | u u   (no length on i, u: the
+#            Tehran vowels differ in quality, and â is written long because
+#            the decks have always written it so)
+#   plain    b p t d k g f v s z x h m n l, y j, w w, r ɾ, j dʒ
+#   marked   š ʃ, č tʃ, ž ʒ, q ɢ (also ğ, ġ: ق and غ are one sound in
+#            Tehran), ' or ʿ or ʾ ʔ (ء and ع; none is written at the start
+#            of a word, where the glottal onset is predictable)
+#   a doubled consonant is a geminate (bačče bætʃˈtʃe, mohemm), and two
+#   vowels side by side get a glottal stop between them (taʼassof)
+# Hyphens: -e and -ye are the ezafe, an unstressed suffix after the stress of
+# its host (hâl-e hɒːle: ˈhɒːle); any other hyphen joins morphemes into one
+# word (âheste-tar, ketâb-hâ), stressed as one word.
+# Stress: ˈ before the syllable. A word of one syllable has no mark. In a
+# word of two or more it is on the last syllable (nouns, adjectives, adverbs,
+# pronouns), the Persian default; the exceptions are written in the reading:
+# an acute accent on the vowel marks the stressed syllable (finite verbs are
+# stressed on their first syllable: míkonam, bébaxšid, bérou), a grave accent
+# on a vowel marks a word that takes no stress in its phrase (the light verb
+# of a compound verb: sohbát kònid). Two forms need no accent: the negative
+# durative nemi- and the verbs "to be" hastam, nistam (all persons) are
+# always stressed on their first syllable.
+_FA_VOWELS = {"a": "æ", "â": "ɒː", "e": "e", "i": "i", "o": "o", "u": "u"}
+_FA_CONSONANTS = {"b": "b", "p": "p", "t": "t", "d": "d", "k": "k", "g": "ɡ",
+                  "f": "f", "v": "v", "w": "w", "s": "s", "z": "z",
+                  "š": "ʃ", "ž": "ʒ", "x": "x", "h": "h", "m": "m",
+                  "n": "n", "l": "l", "r": "ɾ", "y": "j", "j": "dʒ",
+                  "č": "tʃ", "q": "ɢ", "ğ": "ɢ", "ġ": "ɢ", "ʔ": "ʔ"}
+_FA_EZAFE = {"e": ["e"], "ye": ["j", "e"]}
+_FA_ALWAYS_FIRST = {p + s for p in ("hast", "nist")
+                    for s in ("am", "i", "", "im", "id", "and")}
+_FA_PUNCT = set(".,;:?!()\"“”«»…،؛؟-–—")
+_FA_APOS = set("'’ʼʿʾʻ")
+
+
+def _fa_tokens(text: str) -> list[tuple[str, str, str]]:
+    """Kind ("C" or "V"), IPA and mark ("", "acute", "grave") of each sound of
+    one hyphen-free piece of reading."""
+    out: list[tuple[str, str, str]] = []
+    marks = {"̀": "grave", "́": "acute"}
+    chars = unicodedata.normalize("NFD", text)
+    i = 0
+    while i < len(chars):
+        c = chars[i]
+        i += 1
+        accents = set()
+        while i < len(chars) and unicodedata.category(chars[i]) == "Mn":
+            accents.add(chars[i])
+            i += 1
+        stress = ""
+        for a in accents:
+            if a in marks:
+                stress = marks[a]
+        accents -= set(marks)
+        letter = unicodedata.normalize("NFC", c + "".join(sorted(accents)))
+        if c in _FA_APOS:
+            out.append(("C", "ʔ", ""))
+        elif letter in _FA_VOWELS:
+            if out and out[-1][0] == "V":
+                out.append(("C", "ʔ", ""))
+            out.append(("V", _FA_VOWELS[letter], stress))
+        elif letter in _FA_CONSONANTS:
+            if stress:
+                raise CannotRead(f"a stress mark on a consonant: {text!r}")
+            out.append(("C", _FA_CONSONANTS[letter], ""))
+        else:
+            hint = ""
+            if letter in ("c", "ch", "sh", "zh", "kh", "gh"):
+                hint = " (č š ž x q are written with one letter)"
+            raise CannotRead(
+                f"not a letter of the Persian reading: {letter!r}{hint}")
+    return out
+
+
+def _fa_syllables(tokens: list[tuple[str, str, str]]
+                  ) -> list[tuple[list[str], str]]:
+    """(sounds, mark) of each syllable: a run of consonants between two
+    vowels gives all but its last to the first syllable."""
+    nuclei = [k for k, t in enumerate(tokens) if t[0] == "V"]
+    if not nuclei:
+        raise CannotRead("a Persian word has a vowel")
+    cuts = [0]
+    for a, b in zip(nuclei, nuclei[1:]):
+        cuts.append(b if b - a == 1 else b - 1)
+    cuts.append(len(tokens))
+    return [([t[1] for t in tokens[s:e]],
+             tokens[nuclei[n]][2]) for n, (s, e)
+            in enumerate(zip(cuts, cuts[1:]))]
+
+
+def _fa_unit(pieces: list[str], ezafe: list[str]) -> str:
+    plain = "".join(p for p in pieces)
+    tokens = [t for p in pieces for t in _fa_tokens(p)]
+    if tokens and tokens[0] == ("C", "ʔ", ""):
+        tokens = tokens[1:]      # a vowel-initial word's glottal onset
+    syls = _fa_syllables(tokens)
+    plain = "".join(c for c in unicodedata.normalize("NFD", plain)
+                    if unicodedata.category(c) != "Mn" or c == "̂")
+    total = len(syls) + (1 if ezafe else 0)
+    marks = [m for _, m in syls]
+    stress: int | None
+    if "grave" in marks:
+        stress = None
+    elif "acute" in marks:
+        stress = marks.index("acute")
+    elif (unicodedata.normalize("NFC", plain) in _FA_ALWAYS_FIRST
+          or (plain.startswith("nemi") and len(plain) > 4)):
+        stress = 0
+    else:
+        stress = len(syls) - 1
+    parts = ["".join(s) for s, _ in syls]
+    if ezafe:
+        parts.append("".join(ezafe))
+    if stress is not None and total > 1:
+        parts[stress] = "ˈ" + parts[stress]
+    return "".join(parts)
+
+
+def _fa_word(raw: str) -> str:
+    word = "".join(c for c in raw if c not in _FA_PUNCT or c == "-")
+    pieces: list[str] = []
+    out: list[str] = []
+    for seg in word.split("-"):
+        key = unicodedata.normalize("NFC", seg)
+        if key in _FA_EZAFE and pieces:
+            out.append(_fa_unit(pieces, _FA_EZAFE[key]))
+            pieces = []
+        elif key:
+            pieces.append(seg)
+    if pieces:
+        out.append(_fa_unit(pieces, []))
+    return " ".join(out)
+
+
+def _fa_words(reading: str) -> list[str]:
+    return [w for w in (_fa_word(r) for r in
+                        unicodedata.normalize("NFC", reading.lower()).split())
+            if w]
+
+
+def persian_ipa(reading: str) -> str:
+    """Standard Persian, broad, from a reading (see the section header).
+    Raises CannotRead for a letter the reading does not use."""
+    return " ".join(_fa_words(reading))
+
+
+def _persian(text: str, hint: str | None) -> Transcription:
+    if not hint or not hint.strip():
+        raise CannotRead(
+            f"Persian short vowels are not written: {text!r} needs its reading")
+    notes: list[str] = []
+    ours = [w for w in text.split()
+            if any(c.isalpha() for c in w)]
+    theirs = [w for w in unicodedata.normalize("NFC", hint).split()
+              if any(c.isalpha() for c in w)]
+    fitted = len(ours) == len(theirs)
+    if not fitted:
+        notes.append(f"{len(ours)} words in the text, {len(theirs)} in the reading")
+    return Transcription(hint, persian_ipa(hint), fitted, notes)
+
+
+# --- Arabic ------------------------------------------------------------------
+
+# Modern Standard Arabic (arb), broad, in the pausal style a beginner is
+# taught: no case or mood endings (the reading does not write them, except
+# tanwin -an as in shukran), and the ta marbuta is read -a. Arabic script
+# leaves its short vowels unwritten, so the IPA cannot be read from the
+# target. Like Persian it is read from the card's `reading`, a Latin
+# romanisation with every vowel written: [text] is only checked (the same
+# number of words) and [hint], the reading, is the source. Without a reading
+# there is no IPA (CannotRead).
+#
+# The reading's letters (lowercase):
+#   vowels   a a | i i | u u | ā aː | ī iː | ū uː  (a diphthong is a vowel
+#            and w or y: aw aw, ay aj)
+#   plain    b t d r z s f k l m n h w, y j, q q, j dʒ
+#   digraphs sh ʃ, kh x, gh ɣ, th θ, dh ð: each is ONE letter. To write two
+#            letters that look like a digraph (s and h in mas-had) put a
+#            hyphen between them.
+#   dotted   ṣ sˤ, ḍ dˤ, ṭ tˤ, ẓ ðˤ, ḥ ħ   (emphatic and pharyngeal)
+#   ʿ ʕ (ayn); ʾ or ' or ʼ or ’ ʔ (hamza). A word that starts with a vowel
+#            gets a glottal stop (anā ʔana), so a written ʾ there is not
+#            doubled.
+#   x c e o g p v ch zh and any other letter are refused, so a mistake cannot
+#   hide (j is MSA dʒ, never g).
+#   a doubled letter is a geminate, written doubled in the IPA (shukkar
+#   ʃukkar; a doubled digraph too: shsh ʃʃ).
+# The definite article is written al- with a hyphen, assimilated before a sun
+# letter exactly as it is said: ash-shams ʔaʃʃams, an-nās ʔannaːs, al-qamar
+# ʔalqamar. A hyphen is only a boundary: it joins what is on both sides into
+# one word. The elision of the article's hamza after another word (hamzat
+# al-wasl) is NOT modelled: each word is read on its own, so the article
+# always keeps its glottal stop.
+# Not marked: stress (a broad transcription leaves out Arabic's rule) and the
+# spread of emphasis to the vowels around ṣ ḍ ṭ ẓ q, which stay a i u.
+# Two vowels side by side are refused (write the hamza), and so is a word
+# without a vowel.
+_AR_VOWELS = {"a": "a", "i": "i", "u": "u", "ā": "aː", "ī": "iː", "ū": "uː"}
+_AR_CONSONANTS = {
+    "b": "b", "t": "t", "d": "d", "r": "r", "z": "z", "s": "s", "f": "f",
+    "k": "k", "l": "l", "m": "m", "n": "n", "h": "h", "w": "w", "y": "j",
+    "q": "q", "j": "dʒ", "ṣ": "sˤ", "ḍ": "dˤ", "ṭ": "tˤ", "ẓ": "ðˤ",
+    "ḥ": "ħ", "ʿ": "ʕ", "sh": "ʃ", "kh": "x", "gh": "ɣ", "th": "θ",
+    "dh": "ð"}
+_AR_DIGRAPHS = {"sh", "kh", "gh", "th", "dh"}
+_AR_PUNCT = set(".,;:?!()\"“”«»…،؛؟–—")
+_AR_APOS = set("'’ʼʾ")
+
+
+def _ar_word(raw: str) -> str:
+    word = "".join(c for c in raw if c not in _AR_PUNCT)
+    word = unicodedata.normalize("NFC", word)
+    out: list[tuple[str, str]] = []     # (kind "C" or "V", ipa)
+    for seg in word.split("-"):
+        i = 0
+        while i < len(seg):
+            c = seg[i]
+            if seg[i:i + 2] in _AR_DIGRAPHS:
+                out.append(("C", _AR_CONSONANTS[seg[i:i + 2]]))
+                i += 2
+                continue
+            i += 1
+            if c in _AR_APOS:
+                out.append(("C", "ʔ"))
+            elif c in _AR_VOWELS:
+                if out and out[-1][0] == "V":
+                    raise CannotRead(
+                        f"two vowels side by side (write the hamza): {raw!r}")
+                out.append(("V", _AR_VOWELS[c]))
+            elif c in _AR_CONSONANTS:
+                out.append(("C", _AR_CONSONANTS[c]))
+            else:
+                hint = ""
+                if c in ("x", "c", "g", "e", "o", "p", "v"):
+                    hint = " (kh gh sh th dh are digraphs; j is dʒ)"
+                raise CannotRead(
+                    f"not a letter of the Arabic reading: {c!r}{hint}")
+    if not out:
+        return ""
+    if not any(k == "V" for k, _ in out):
+        raise CannotRead(f"an Arabic word has a vowel: {raw!r}")
+    if out[0][0] == "V":
+        out.insert(0, ("C", "ʔ"))   # a vowel-initial word's glottal onset
+    return "".join(p for _, p in out)
+
+
+def _ar_words(reading: str) -> list[str]:
+    return [w for w in (_ar_word(r) for r in
+                        unicodedata.normalize("NFC", reading.lower()).split())
+            if w]
+
+
+def arabic_ipa(reading: str) -> str:
+    """Modern Standard Arabic, broad and pausal, from a reading (see the
+    section header for the letters). Raises CannotRead for a letter the
+    reading does not use."""
+    return " ".join(_ar_words(reading))
+
+
+def _arabic(text: str, hint: str | None) -> Transcription:
+    if not hint or not hint.strip():
+        raise CannotRead(
+            f"Arabic short vowels are not written: {text!r} needs its reading")
+    notes: list[str] = []
+    ours = [w for w in text.split() if any(c.isalpha() for c in w)]
+    theirs = [w for w in unicodedata.normalize("NFC", hint).split()
+              if any(c.isalpha() for c in w)]
+    fitted = len(ours) == len(theirs)
+    if not fitted:
+        notes.append(f"{len(ours)} words in the text, {len(theirs)} in the reading")
+    return Transcription(hint, arabic_ipa(hint), fitted, notes)
 
 
 # --- Polish ------------------------------------------------------------------
@@ -5944,6 +6963,3047 @@ def urdu(text: str, hint: str | None = None) -> Transcription:
         readings.append(lead + r + trail)
     reading = " ".join(readings)
     return Transcription(reading, reading_to_ipa(reading), fitted_all, notes)
+
+
+# --- Dutch -------------------------------------------------------------------
+# Standard Netherlands Dutch, broad, in the convention of Wiktionary's Dutch
+# entries and of the decks' first Dutch cards: ɦ for h, ɣ for g (x finally), ʋ
+# for w, v and z voiced, plain r (the uvular r is an allophone and is not
+# written), ɛi œy ɑu for ij/ei, ui and au/ou, ː on aː eː oː øː only (ie uu oe
+# are i y u), ˈ before the stressed syllable's onset (never inside a consonant
+# onset), ˌ for a secondary stress, and no mark in a word of one syllable.
+# Belgian differences (soft g, diphthong-free ee oo, r) are for a card's notes.
+#
+# Spelling gives the sound in these ways:
+#  * a vowel letter alone is long in an open syllable (`ma-ken`) and short in
+#    a closed one (`pen`, `man`). A syllable is closed by a consonant after it
+#    in the syllable, or by two consonants after it even when both begin the
+#    next syllable (`gis-te-ren`), except a stop or f/v and l/r, which count
+#    as one (`ze-bra`). A doubled consonant letter closes the syllable before
+#    it and is said once (`han-nen`, `zeg-gen`). i and u are never long: i is
+#    [i] open, [ɪ] closed; u is [y] open, [ʏ] closed. A doubled vowel (aa ee oo
+#    uu) is long and ie oe eu ui au/ou ei/ij oi ai aai ooi oei are fixed;
+#    an unstressed open a or o is long (`zebra` ˈzeːbraː, `euro` ˈøːroː), as
+#    Wiktionary writes it. eeuw ieuw uw end in a glide written u (`leeuw`
+#    leːu, `nieuw` niu, `uw` yu); auw and ouw are ɑu.
+#  * an unstressed e is schwa: the prefixes be- ge- ver- ont-, the endings
+#    -e -en -el -er -es -em, and every other unstressed syllable. -ig and
+#    -lijk read ə (`gezellig` ɣəˈzɛləx, `eigenlijk` ˈɛiɣənlək), -isch reads is.
+#  * final devoicing: b d v z g in a syllable's coda are p t f s x (`hebt`
+#    ɦɛpt, `huis` ɦœys, `graag` ɣraːx). A g or z after a voiceless consonant
+#    in the same word is x or s (`uitgaan` ˈœytxaːn, `afzien`), and f+v is f
+#    (`afval`). No other assimilation is written (`zakdoek` ˈzɑkduk), none
+#    across words. An s between vowels is z (`basis`, `asiel`).
+#  * ng ŋ, n before k or g ŋ (`bank`, `ingang`), sj ʃ (the vowel before
+#    -sje is short: `zusje` ˈzʏʃə), tj tj (as Wiktionary writes it: `kindje`
+#    ˈkɪntjə, `beetje` ˈbeːtjə), ch x, sch sx (`school`; -isch is), th t,
+#    ph f (not across a separable prefix: `ophalen` ˈɔpɦaːlən), c s before e
+#    i y and k otherwise (an s between vowels is z, a c is not: `precies`),
+#    qu kʋ, x ks, ck k, y i (j before a vowel at the start or between
+#    vowels: `mayonaise`), -tie tsi and -sie zi
+#    after a vowel (`politie`, `televisie`), -ctie ksi, nj n+j (`Spanje`). h is
+#    ɦ before a vowel and silent elsewhere (`ah` aː).
+#  * A diaeresis starts a new vowel (`ideeën`, `ruïne`); a hyphen or space
+#    ends a word; a clitic 's joins the word after it ('s morgens ˈsmɔrɣəns);
+#    an apostrophe in a word is left out (`auto's` ˈɑutoːs), `zo'n` `'t` `'n`
+#    `m'n` `z'n` `d'r` `'k` are entries of _NL_WORDS.
+#
+# Stress is lexical, and the engine settles it in this order:
+#  1. a *hint*: the text with its words marked as a dictionary marks it. An
+#     acute on a vowel (á é í ó ú) is the primary stress (`banáán`), a grave
+#     the secondary (`goèdemórgen`), a colon after a vowel marks it long
+#     (`the:áter`), a caret short (`ho^nd`), a tilde a schwa (`te~lefóón`),
+#     and a bar starts the next part of a compound or splits a digraph
+#     (`voet|bal`, `mùsé|úm`). It is used only if, with its marks removed, it
+#     is the text. _NL_WORDS holds the words no rule reads, hinted or respelt
+#     in Dutch letters (loan words), and is read when there is no hint;
+#  2. the ending: -tie -sie -cie, -ade -age -ine (the syllable before the
+#     last), -logie -grafie -nomie -metrie, -eur -iek -ist -teit -air -ier
+#     -ment -rij -tij -ijn -ee (the last syllable), -iseren -ieren;
+#  2b. -isch and -aise (the syllable before the last, with a full first e:
+#     `elastisch`), -aal and -ent -ant (the last syllable, but not in a
+#     compound ending in a short word: `allemaal`, `moedertaal`, `olifant`);
+#     -zelf is stressed (`mezelf` məˈzɛlf) and its z stays voiced;
+#  3. the unstressed prefixes be- ge- ver- ont- onge- (er- her- before the
+#     few letters that show a prefix): the stress goes to the next syllable
+#     (`begrijp` bəˈɣrɛip), but not in a word where they only look like a
+#     prefix (`geven`, `beter`, `bezem`, `bezig`);
+#  4. otherwise the first syllable. Separable-prefix verbs (uitgaan, opstaan)
+#     are stressed on the prefix, which is the first syllable, so they need
+#     no rule, but the stem's e is a full vowel (`oversteken`, `opstellen`),
+#     and prefix + h is two letters (`ophalen`, not ph).
+# Limits: loan word stress and sounds (`agenda`, `tango`, `energie`,
+# `abonnement`, `baby`), a compound's secondary stress and the stress of one
+# whose first part is not a prefix (`eenvoudig`), the length of uu before r
+# (`buurman`), the unstressed e that is not a schwa (`universiteit`), and the
+# few s between vowels read s (`Pasen`). The tests list them. A card the
+# engine misreads is given a hint or an entry of _NL_WORDS.
+# Measured on everyday words picked by hand and read from the kaikki.org dump
+# of en.wiktionary on 2026-12-01 (the entry's broad forms, optional sounds and
+# syllable dots left out, a secondary stress not compared): the unhinted rules
+# equal one form of the entry on 549 of 622 words (88%; 117 of 133 on the last
+# batch, 86% before the few rules that batch showed); the 73 others are the
+# limits above and stress that only a word list knows. With _NL_WORDS (built
+# from the first three batches' misses) 595 of 622 agree.
+#
+# Sources: Wikipedia "Dutch phonology"; Wiktionary "Appendix:Dutch
+# pronunciation" and its entries' pronunciations.
+_NL_PUNCT = set(".,?!;:\"“”«»()…")
+_NL_NUC = re.compile(
+    r"eeuw|ieuw|auw|ouw|aai|ooi|oei|uw|aa|ee|oo|uu|ie|oe|eu|ui|au|ou|ei|ij|"
+    r"oi|ai(?=se$)|ai|"
+    r"[aeiouyAEIOUY]")
+_NL_CONS = re.compile(
+    r"tsj|sch|ch|ng|sj|tj|th|ph|ck|qu|dt|zj|([bdfgklmnprstvwz])\1|[a-z]")
+# sound by key: (as an onset, as a coda)
+_NL_PH = {
+    "b": ("b", "p"), "d": ("d", "t"), "g": ("ɣ", "x"), "v": ("v", "f"),
+    "z": ("z", "s"), "zj": ("ʒ", "ʃ"), "f": ("f", "f"), "s": ("s", "s"),
+    "k": ("k", "k"), "p": ("p", "p"), "t": ("t", "t"), "l": ("l", "l"),
+    "m": ("m", "m"), "n": ("n", "n"), "r": ("r", "r"), "w": ("ʋ", "ʋ"),
+    "j": ("j", "j"), "h": ("ɦ", ""), "ng": ("ŋ", "ŋ"), "ch": ("x", "x"),
+    "sch": ("sx", "s"), "sj": ("ʃ", "ʃ"), "tj": ("tj", "tj"),
+    "ts": ("ts", "ts"),     "tsj": ("tʃ", "tʃ"), "gu": ("u", "u"),
+}
+# stop or f/v and a liquid: one consonant for the length of the vowel before
+_NL_OPEN2 = {(a, b) for a in "pbtdkgfv" for b in "lr"}
+# Onsets Dutch allows after a vowel (a longer one than these is split).
+_NL_ONSET2 = {
+    ("p", "l"), ("b", "l"), ("k", "l"), ("g", "l"), ("f", "l"), ("v", "l"),
+    ("p", "r"), ("b", "r"), ("t", "r"), ("d", "r"), ("k", "r"), ("g", "r"),
+    ("f", "r"), ("v", "r"), ("t", "w"), ("d", "w"), ("k", "w"), ("z", "w"),
+    ("s", "w"), ("s", "p"), ("s", "t"), ("s", "k"), ("s", "m"), ("s", "n"),
+    ("s", "l"), ("k", "n"), ("g", "n"), ("sch", "r"), ("sch", "l"),
+    ("sch", "n"), ("sch", "w"), ("sch", "m"), ("p", "j"), ("b", "j"),
+}
+_NL_DIGRAPH = {
+    "aa": "aː", "ee": "eː", "oo": "oː", "uu": "y", "ie": "i", "oe": "u",
+    "eu": "øː", "ui": "œy", "au": "ɑu", "ou": "ɑu", "ei": "ɛi", "ij": "ɛi",
+    "aai": "aːi", "ooi": "oːi", "oei": "ui", "oi": "ɔi", "ai": "ɑi",
+    "aise": "ɛː",
+}
+_NL_SHORT = {"a": "ɑ", "e": "ɛ", "i": "ɪ", "o": "ɔ", "u": "ʏ"}
+_NL_LONG = {"a": "aː", "e": "eː", "i": "i", "o": "oː", "u": "y"}
+_NL_UNSTRESSED_OPEN = {"a": "aː", "e": "ə", "i": "i", "o": "oː", "u": "y"}
+# Words that no rule reads, or that are loan words, as a hint marks them; a
+# value of other letters than its key is a respelling in Dutch spelling.
+# Each entry was read from its Wiktionary page (2026-12-01).
+_NL_WORDS: dict[str, str] = {
+    # unstressed forms
+    "de": "de~", "je": "je~", "ze": "ze~", "me": "me~", "ge": "ge~",
+    "te": "te~", "we": "we~", "een": "ee~n", "'t": "e~t", "'n": "e~n",
+    "'k": "e~k", "z'n": "ze~n", "m'n": "me~n", "d'r": "de~r", "zo'n": "zo:n",
+    # stress on another syllable than the rules give
+    "hallo": "halló", "alleen": "alléén", "adres": "adrés",
+    "pardon": "pardón", "student": "studént", "vandaag": "vandáág",
+    "goedkoop": "goedkóóp", "minuut": "minúút", "natuurlijk": "natúúrlijk",
+    "omdat": "omdát", "terug": "terúg", "vriendin": "vriendín",
+    "waarom": "waaróm", "daarom": "daaróm", "citroen": "citróen",
+    "ongeveer": "on|gevéér", "restaurant": "re^storánt",
+    "januari": "jà^nuári", "examen": "èxámen", "theater": "the:áter",
+    "museum": "mùsé|úm", "mama": "ma^ma", "papa": "pa^pa",
+    "goedemorgen": "goèdemórgen", "goedenavond": "goèdenávond",
+    "goedenacht": "goèdenácht", "alsjeblieft": "alsjebliéft",
+    "alstublieft": "alstubliéft", "telefoon": "tèlefóón",
+    "misschien": "mi^schién", "yoghurt": "jo^churt",
+    # loan words, respelt in Dutch letters
+    "toilet": "twalét", "computer": "kompjóeter", "diner": "diné",
+    "station": "sta:sjón", "lunch": "lunsj", "chef": "sjef",
+    "chocola": "sjòkolá", "machine": "ma^sjíne", "garage": "garázje",
+    "bagage": "bagázje", "logeren": "lozjéren", "bureau": "buróó",
+    "cadeau": "kadóó", "douche": "doesj", "chocolade": "sjokoláde",
+    "ideeen": "idéeën", "banaan": "banáán", "tomaat": "tomáát", "helaas": "he:láás",
+    "hoeveel": "hoevéél", "hotel": "hotél", "familie": "famílie",
+    "telefoneren": "tèlefonéren", "kantoor": "kantóór", "gitaar": "gitáár",
+    "meneer": "menéér", "mevrouw": "mevróuw", "oranje": "oránje",
+    "benzine": "be^nzíne", "bijvoorbeeld": "bijvóórbeeld",
+    "waarschijnlijk": "waarschíjnlijk", "akkoord": "akkóórd", "uitstekend": "úitstèkend", "goedemiddag": "goèdemíddag",
+    "goedendag": "goèdendág", "dankjewel": "dankjewél", "spaghetti": "spa^gétti",
+    "miljoen": "miljóen", "apotheek": "a^pothéék", "opnieuw": "opniéuw",
+    "terugkomen": "terúgkòmen", "achtentachtig": "àchtentáchtig", "studeren": "studéren", "chauffeur": "sjofeur",
+    "reserveren": "rèse^rvéren", "repareren": "rèparéren", "seizoen": "seizóen", "balkon": "balkón",
+    "vannacht": "vannácht",
+    "enorm": "enórm", "persoon": "persóón", "tevreden": "tevréden",
+    "ingewikkeld": "in|gewikkeld", "morgenochtend": "mòrgenóchtend", "ingang": "in|gang",
+    # loan words and compounds read from Wiktionary (2026-12-01); the
+    # secondary stress is written where the entry has it
+    "champignon": "sjàmpiejón", "ketchup": "ke^tsju^p",
+    "politiebureau": "polítie|buròò", "benzinestation": "be^nzíne|sta:sjòn",
+    "cafetaria": "càfe:tária", "collega": "colléga", "salaris": "saláris",
+    "project": "projékt", "agent": "agént", "procent": "procént",
+    "kapot": "kapót", "volledig": "vollédig",
+    "interessant": "ìnte~re^ssánt", "kilometer": "kilomèter",
+    "bioscoop": "bìo^scóóp", "paraplu": "pàraplú", "pyjama": "pyjáma",
+    "precies": "pre~cíes", "inderdaad": "inderdáád", "vooral": "voorál",
+    "tegelijk": "te~ge~líjk", "vanavond": "va^návond",
+    "meteen": "me~téén", "elkaar": "e^lkáár", "zoiets": "zo:|íets",
+    "overhemd": "over|hèmd", "hemzelf": "he^m|zélf",
+}
+# Two-word phrases said as one (the ts of tot ziens, Wiktionary tɔtˈsins).
+_NL_PHRASES = {("tot", "ziens"): "tɔtˈsins"}
+_NL_NO_PREFIX = {"bezig", "bezit"}
+# separable prefixes (opstaan, uithalen)
+_NL_SEPARABLE = re.compile(
+    r"(?:op|af|in|aan|uit|bij|door|om|mee|na|toe|weer|terug|onder|over)")
+
+
+@dataclass
+class _NlTok:
+    kind: str                   # V nucleus, C consonant
+    key: str                    # V: the letters; C: a key of _NL_PH
+    start: int                  # letter span in the word
+    end: int
+    marks: set = field(default_factory=set)
+    gem: bool = False           # a doubled letter: closes the syllable before
+    letter: str = ""            # the letter, where it matters (c, not s)
+    bound: bool = False         # a bar before this token
+
+
+def _nl_parse(word: str) -> tuple[str, dict[int, set[str]], set[int]]:
+    """A word's letters, the marks by letter index (1 primary stress, 2
+    secondary, t diaeresis, s cedilla, L long, S short, A schwa) and the
+    letter indices where a bar starts a compound's next part."""
+    letters: list[str] = []
+    marks: dict[int, set[str]] = {}
+    bounds: set[int] = set()
+    table = {"́": "1", "̀": "2", "̈": "t", "̧": "s"}
+    for c in unicodedata.normalize("NFD", word.lower()):
+        if c in table and letters:
+            marks.setdefault(len(letters) - 1, set()).add(table[c])
+        elif c in ":^~" and letters:
+            marks.setdefault(len(letters) - 1, set()).add(
+                {":": "L", "^": "S", "~": "A"}[c])
+        elif c == "|":
+            bounds.add(len(letters))
+        elif unicodedata.combining(c):
+            continue
+        else:
+            letters.append(c)
+    return "".join(letters), marks, bounds
+
+
+def _nl_tokens(w: str, marks: dict[int, set[str]],
+               bounds: set[int]) -> list[_NlTok]:
+    """The word's nuclei and consonants. A letter with a diaeresis is a
+    nucleus of its own."""
+    masked = "".join(c.upper() if "t" in marks.get(i, ()) and c in "aeiouy"
+                     else c for i, c in enumerate(w))
+    toks: list[_NlTok] = []
+
+    def mk(kind, key, a, b, **kw):
+        m: set[str] = set()
+        for i in range(a, b):
+            m |= marks.get(i, set())
+        toks.append(_NlTok(kind, key, a, b, m, bound=a in bounds, **kw))
+
+    i = 0
+    n = len(masked)
+    while i < n:
+        ch = masked[i]
+        if ch == "y" and i + 1 < n and masked[i + 1] in "aeiou" and (
+                i == 0 or masked[i - 1] in "aeiou"):   # yoghurt, mayonaise
+            mk("C", "j", i, i + 1)
+            i += 1
+            continue
+        if ch == "y" and i == 0 and i + 1 < n and masked[i + 1] in "aeiou":
+            mk("C", "j", i, i + 1)
+            i += 1
+            continue
+        m = _NL_NUC.match(masked, i)
+        if m:
+            s = m.group()
+            e = m.end()
+            if any(j in bounds for j in range(i + 1, e)):
+                mk("V", s[0].lower(), i, i + 1)      # a bar splits a pair
+                i += 1
+                continue
+            if s in ("eeuw", "ieuw"):
+                mk("V", s[:2], i, e - 2)
+                mk("C", "gu", e - 2, e)
+            elif s == "uw":
+                mk("V", "uu", i, e - 1)
+                mk("C", "gu", e - 1, e)
+            elif s in ("auw", "ouw"):
+                mk("V", s[:2], i, e)
+            elif s == "ai" and masked[e:] == "se":
+                mk("V", "aise", i, e)           # mayonaise: ɛː
+            else:
+                mk("V", s.lower(), i, e)
+            i = e
+            continue
+        m = _NL_CONS.match(masked, i)
+        if not m:
+            raise CannotRead(f"not a Dutch letter: {masked[i]!r}")
+        s = m.group()
+        e = m.end()
+        if any(j in bounds for j in range(i + 1, e)):
+            s, e = masked[i], i + 1             # a bar splits a pair
+        rest = masked[e:]
+        # the rest of this part of a compound (politie|bureau)
+        seg = masked[e:min((j for j in bounds if j >= e), default=n)]
+        if s == "x":
+            mk("C", "k", i, e)
+            mk("C", "s", i, e)
+        elif s == "qu":
+            mk("C", "k", i, e)
+            mk("C", "w", i, e)
+        elif s == "c":
+            soft = "s" in marks.get(i, ()) or rest[:1] in tuple("eiyEIY")
+            mk("C", "s" if soft else "k", i, e, letter="c")
+        elif s == "q":
+            mk("C", "k", i, e)
+        elif s == "ck":
+            mk("C", "k", i, e, gem=True)
+        elif s in ("dt", "th"):
+            mk("C", "t", i, e)
+        elif s == "ph":
+            mk("C", "f", i, e)
+        elif len(s) == 2 and s[0] == s[1]:
+            mk("C", s[0], i, e, gem=True)
+        elif s == "t" and re.fullmatch(r"ie(?:s)?", seg) and i > 1 and \
+                masked[i - 1] != "s":
+            mk("C", "ts", i, e)
+        elif s == "s" and re.fullmatch(r"ie(?:s)?", seg) and i > 1 and \
+                masked[i - 1] in "aeiou":
+            mk("C", "z", i, e)
+        else:
+            mk("C", s, i, e)
+        i = e
+    return toks
+
+
+def _nl_onset_ok(keys: list[str]) -> bool:
+    if len(keys) == 1:
+        return keys[0] != "ng"
+    if len(keys) == 2:
+        return (keys[0], keys[1]) in _NL_ONSET2
+    return (len(keys) == 3 and keys[0] == "s" and keys[1] in ("p", "t", "k")
+            and keys[2] in ("l", "r", "w"))
+
+
+def _nl_syllables(toks: list[_NlTok]) -> list[dict]:
+    """The syllables: onset, nucleus, coda (lists of tokens) and `closed`."""
+    nuclei = [k for k, t in enumerate(toks) if t.kind == "V"]
+    if not nuclei:
+        return [{"onset": toks, "nuc": None, "coda": [], "closed": False}]
+    syls: list[dict] = [{"onset": toks[:nuclei[0]], "nuc": toks[nuclei[0]],
+                         "coda": [], "closed": False}]
+    for a, b in zip(nuclei, nuclei[1:]):
+        cluster = toks[a + 1:b]
+        cut = len(cluster)             # where the next onset begins
+        bound = next((k for k, t in enumerate(cluster) if t.bound), None)
+        if bound is None and cluster and toks[b].bound:
+            bound = len(cluster)    # a bar before the vowel: all coda
+        if bound is not None:
+            cut = bound
+        else:
+            for take in (min(3, len(cluster)), 2, 1):
+                if 0 < take <= len(cluster) and _nl_onset_ok(
+                        [t.key for t in cluster[len(cluster) - take:]]):
+                    cut = len(cluster) - take
+                    break
+        syls[-1]["coda"] = cluster[:cut]
+        onset = cluster[cut:]
+        # a vowel is short before two consonants, even when both begin the
+        # next syllable (gisteren), but not before a stop and a liquid (zebra)
+        said = [t for t in cluster if t.kind == "C"]
+        if said and said[-1].key == "h" and cut < len(cluster):
+            said = said[:-1]
+        if (onset and (onset[0].gem or (onset[0].key == "sj" and
+                                      toks[b].key == "e"))) or \
+                len(said) > 2 or (
+                len(said) == 2 and (said[0].key, said[1].key) not in _NL_OPEN2):
+            syls[-1]["closed"] = True
+        syls.append({"onset": onset, "nuc": toks[b], "coda": [],
+                     "closed": False})
+    syls[-1]["coda"] = toks[nuclei[-1] + 1:]
+    for s in syls:
+        if any(t.key != "h" for t in s["coda"]):
+            s["closed"] = True
+    return syls
+
+
+_NL_STRESS_END = (
+    # (ending, syllables at least, the stressed syllable counted from the end)
+    (re.compile(r"(?:[ct]ie|sie)s?$"), 3, 2),
+    (re.compile(r"(?:logie|grafie|nomie|metrie)$"), 3, 1),
+    (re.compile(r"(?:ade|age|ine)$"), 3, 2),
+    (re.compile(r"(?:eur|iek|ist|teit|air|ier|ment|rij|tij|ijn)$"), 2, 1),
+    (re.compile(r"(?:iseren|ieren)$"), 3, 2),
+    (re.compile(r"[^e]ee$"), 2, 1),
+    (re.compile(r"theek$"), 3, 1),
+    (re.compile(r"(?:isch|aise)$"), 3, 2),      # biologisch, mayonaise
+)
+
+
+# -aal is stressed (maximaal, nationaal), but not in a compound that ends in
+# a short word (allemaal, moedertaal, collegezaal, nachtegaal)
+_NL_AAL_COMPOUND = re.compile(
+    r"(?:(?<![imr])maal|(?<!i)taal|zaal|paal|staal|straal|schaal|haal|"
+    r"nachtegaal)$")
+
+
+# -ent -ant: stressed (interessant, president), but not in a compound that
+# ends in a short word or in olifant, betekent
+_NL_ANT_COMPOUND = re.compile(
+    r"(?:kant|plant|want|klant|krant|trant|olifant|tekent|vent|prent|tent|"
+    r"fazant|migrant)$")
+
+
+def _nl_stress(w: str, syls: list[dict]) -> int:
+    n = len(syls)
+    if n >= 3 and w.endswith("aal") and not _NL_AAL_COMPOUND.search(w):
+        return n - 1
+    if n >= 3 and re.search(r"[ea]nt$", w) and not _NL_ANT_COMPOUND.search(w):
+        return n - 1                # interessant, president
+    for pat, least, back in _NL_STRESS_END:
+        if pat.search(w) and n >= least:
+            return n - back
+    if w.startswith("onge") and n >= 4:
+        return 2
+    if re.match(r"verge.*[aeiouy]", w) and n >= 4:
+        return 2                    # vergelijken: ver+ge, then the stem
+    if w not in _NL_NO_PREFIX and n >= 2:
+        m = re.match(r"(be|ge|ver|ont)(?P<rest>.+)$", w)
+        if m:
+            pre, rest = m.group(1), m.group("rest")
+            stem_like = re.fullmatch(
+                r"[^aeiouy]*e(?:[nrlsmd]|rn|ns|ls|rs|rd)?", rest)
+            if (re.search(r"[aeiouy]", rest) and not stem_like and
+                    not (pre in ("be", "ge") and rest[0] in "aeiouy")):
+                return 1
+        m = re.match(r"(er(?=[kv])|her(?=h|in|k|op|ov))", w)
+        if m and re.search(r"[aeiouy]", w[len(m.group(1)):]):
+            return 1
+    return 0
+
+
+def _nl_vowel(key: str, stressed: bool, closed: bool, marks: set) -> str:
+    if "A" in marks:
+        return "ə"
+    if key in _NL_DIGRAPH:
+        return _NL_DIGRAPH[key]
+    v = "i" if key == "y" else key
+    if "S" in marks:
+        return _NL_SHORT[v]
+    if "L" in marks:
+        return _NL_LONG[v]
+    if closed:
+        return "ə" if v == "e" and not stressed else _NL_SHORT[v]
+    if v == "e":
+        return "eː" if stressed else "ə"
+    return _NL_LONG[v] if stressed else _NL_UNSTRESSED_OPEN[v]
+
+
+def _nl_word(raw: str, hint: str | None = None) -> str:
+    raw = raw.replace("’", "'")
+    plain, own, _ = _nl_parse(raw)
+    entry = None
+    if hint:
+        hint = hint.replace("’", "'")
+        if _nl_parse(hint)[0] == plain:
+            entry = hint
+    if entry is None:
+        # a word written with its own marks (één, café) is not looked up
+        stressed = any(m & {"1", "2"} for m in own.values())
+        entry = raw if stressed else _NL_WORDS.get(plain, raw)
+    w, marks, bounds = _nl_parse(entry.replace("'", ""))
+    if re.search(r"[aeiouy]'s$", entry) and not entry.startswith("'"):
+        marks.setdefault(len(w) - 2, set()).add("L")   # auto's: o is long
+    if not w:
+        return ""
+    if w.startswith("onge") and not bounds:
+        bounds = {2}                # on|ge: the n and the g are two letters
+    elif re.match(r"(?:op|af)[lr]", w) and not bounds:
+        bounds = {2}                # op|lossen: a short vowel, not zebra
+    sep = _NL_SEPARABLE.match(w)
+    if sep and not bounds and w[sep.end():sep.end() + 1] == "h":
+        bounds = {sep.end()}        # op|halen: p and h are two letters
+    zelf = len(w) > 5 and w.endswith("zelf")
+    if zelf and not bounds:
+        bounds = {len(w) - 4}       # mezelf, zichzelf: the z is voiced
+    if sep and not bounds and sep.group() not in ("na", "om", "in"):
+        # oversteken, opstellen: the stem's e is full (it has a secondary
+        # stress), not a schwa (not after na- om- in-: naderen, interen)
+        stem = re.fullmatch(r"([^aeiouy]{1,3})e([^aeiouy]{1,2})en",
+                            w[sep.end():])
+        if stem and not w.endswith("eren"):
+            marks.setdefault(sep.end() + len(stem.group(1)), set()).add(
+                "S" if len(stem.group(2)) == 2 else "L")   # opstellen: ɛ
+    if not marks and not bounds and re.search(r"ationa|ationeel|ationele", w):
+        w = re.sub(r"(?<=a)tion(?=[ae])", "tsjon", w)   # nationaal: (t)ʃ
+    if w.endswith("centrum") and len(w) > 7 and not bounds:
+        marks.setdefault(len(w) - 6, set()).add("2")   # winkelcentrum
+    tens = re.fullmatch(r"(.+en)(?:twintig|dertig|veertig|vijftig|zestig|"
+                        r"zeventig|tachtig|negentig)", w)
+    if tens and not bounds:
+        # eenentwintig: the tens word begins a part (negenen|negentig has
+        # two n), and zes-en keeps its s in the coda
+        bounds = {len(tens.group(1))}
+        if tens.group(1).endswith("zesen"):
+            bounds.add(len(tens.group(1)) - 2)
+    if re.match(r"her(?=h|in|k|op|ov)|er(?=[kv])", w):
+        marks.setdefault(w.index("e"), set()).add("S")   # herinneren: ɛ
+    for c in w:
+        if not "a" <= c <= "z":
+            raise CannotRead(f"not a Dutch letter: {c!r}")
+    toks = _nl_tokens(w, marks, bounds)
+    syls = _nl_syllables(toks)
+    n = len(syls)
+    primary = next((k for k, s in enumerate(syls) if s["nuc"] and
+                    "1" in s["nuc"].marks), None)
+    secondary = next((k for k, s in enumerate(syls) if s["nuc"] and
+                      "2" in s["nuc"].marks), None)
+    tens = re.fullmatch(r"(.+en)(?:twintig|dertig|veertig|vijftig|zestig|"
+                        r"zeventig|tachtig|negentig)", w)
+    if tens and secondary is None and n >= 4:
+        # eenentwintig: the first syllable, and a secondary on the tens
+        secondary = _nl_syl_at(syls, len(tens.group(1)))
+    if primary is None and zelf and n > 1:
+        primary = _nl_syl_at(syls, len(w) - 4)      # mezelf: the zelf
+    if primary is None:
+        primary = _nl_stress(w, syls) if n > 1 else 0
+    schwa: set[int] = set()         # -ig and -lijk, if unstressed
+    for pat in (r"i(?=g(?:e|en|er|ere|st|ste|heid)?$)",
+                r"(?<=l)ij(?=k(?:e|en|er|ere|s|st|ste|heid)?$)"):
+        m = re.search(pat, w)
+        if m:
+            schwa.add(m.start())
+    isch = re.search(r"i(?=sch$)", w)  # -isch: i, not ɪ (praktisch)
+    isch_word = bool(isch) and n >= 3
+    out: list[str] = []
+    for k, s in enumerate(syls):
+        ph = "".join(_nl_cons(t, toks, True) for t in s["onset"])
+        if s["nuc"] is not None:
+            nuc = s["nuc"]
+            stressed = n == 1 or k == primary or k == secondary
+            if (nuc.key == "ie" and not s["coda"] and k + 1 < n and
+                    [t.key for t in syls[k + 1]["onset"]] == ["r"]):
+                ph += "iː"              # vieren, dieren
+            elif nuc.start in schwa and not stressed:
+                ph += "ə"
+            elif isch and nuc.start == isch.start() and not stressed:
+                ph += "i"
+            elif isch_word and nuc.key == "e" and not stressed and (
+                    k == 0 or (k + 1 < n and not syls[k + 1]["onset"])):
+                # elastisch, epidemisch, paleolithisch: a full e
+                ph += "ɛ" if s["closed"] else "eː"
+            elif nuc.key == "ie" and n > 1 and k == n - 1 == primary and \
+                    re.search(r"ier$", w):
+                ph += "iː"              # papier, plezier
+            else:
+                ph += _nl_vowel(nuc.key, stressed, s["closed"], nuc.marks)
+        ph += "".join(_nl_cons(t, toks, False) for t in s["coda"])
+        if n > 1 and k == primary:
+            ph = "ˈ" + ph
+        elif n > 1 and k == secondary:
+            ph = "ˌ" + ph
+        out.append(ph)
+    return "".join(out)
+
+
+def _nl_syl_at(syls: list[dict], pos: int) -> int | None:
+    """The syllable whose nucleus is the first at or after letter [pos]."""
+    for k, s in enumerate(syls):
+        if s["nuc"] is not None and s["nuc"].start >= pos:
+            return k
+    return None
+
+
+def _nl_cons(t: _NlTok, flat: list[_NlTok], onset: bool) -> str:
+    k = flat.index(t)
+    nxt = flat[k + 1] if k + 1 < len(flat) else None
+    if t.key == "n" and nxt is not None and nxt.kind == "C" and \
+            nxt.key in ("k", "g"):
+        return "ŋ"                  # bank, inkopen, ingang
+    if t.key == "h":
+        return "ɦ" if nxt is not None and nxt.kind == "V" else ""
+    on, co = _NL_PH[t.key]
+    prev = flat[k - 1] if k else None
+    if onset and t.key == "s" and t.letter != "c" and not t.gem and \
+            prev is not None and \
+            prev.kind == "V" and nxt is not None and nxt.kind == "V":
+        return "z"                  # basis, asiel, organiseren
+    if onset and t.key == "v" and prev is not None and prev.key == "f":
+        return ""                   # afval: the f and the v are one sound
+    if onset and t.key in ("g", "z") and not t.bound and prev is not None and \
+            prev.kind == "C" and prev.key in ("p", "t", "k", "f", "s", "ch"):
+        return "x" if t.key == "g" else "s"     # uitgaan, afzien
+    if t.gem:                       # said once, voiced between vowels
+        return on
+    return on if onset else co
+
+
+def dutch_ipa(text: str, hint: str | None = None) -> str:
+    """Standard Netherlands Dutch, broad. [hint] is the text with each word
+    marked as a dictionary marks it (see the section header): an acute on the
+    stressed vowel, a grave on a secondary stress, a colon after a long
+    vowel, a caret after a short one, a tilde after a schwa and a bar between
+    the parts of a compound; it is used only if, with its marks removed, it
+    is the text. The limits are the section header's: lexical stress outside
+    the endings and prefixes it names, loan word stress and sounds, the length
+    of an unstressed open vowel, and the unstressed e that is not a schwa.
+    Raises CannotRead for a letter Dutch spelling does not use."""
+    text = unicodedata.normalize("NFC", text.lower())
+    words = _nl_words(text)
+    hints = _nl_hint_words(words, hint)
+    out = []
+    k = 0
+    while k < len(words):
+        if not hints and tuple(words[k:k + 2]) in _NL_PHRASES:
+            out.append(_NL_PHRASES[tuple(words[k:k + 2])])
+            k += 2
+            continue
+        out.append(_nl_word(words[k], hints[k] if hints else None))
+        k += 1
+    return " ".join(w for w in out if w)
+
+
+_NL_ALLOWED = set("abcdefghijklmnopqrstuvwxyz'’")
+# acute, grave, circumflex, diaeresis, cedilla
+_NL_MARKS = set("\u0301\u0300\u0302\u0308\u0327")
+
+
+def _nl_words(text: str) -> list[str]:
+    """The words of [text]: no punctuation; a hyphen or space ends a word and
+    a clitic 's joins the word after it ('s morgens)."""
+    words: list[str] = []
+    for t in re.split(r"[\s\-–—]+", text):
+        t = "".join(c for c in t if c not in _NL_PUNCT)
+        if not t:
+            continue
+        for c in unicodedata.normalize("NFD", t):
+            if c in _NL_MARKS or c in _NL_ALLOWED or c in ":^~|":
+                continue
+            raise CannotRead(f"not a Dutch letter: {c!r}")
+        words.append(t)
+    merged: list[str] = []
+    k = 0
+    while k < len(words):
+        if words[k] in ("'s", "’s") and k + 1 < len(words):
+            merged.append("s" + words[k + 1])
+            k += 2
+        else:
+            merged.append(words[k])
+            k += 1
+    return merged
+
+
+def _nl_hint_words(words: list[str], hint: str | None) -> list[str]:
+    if not hint:
+        return []
+    hw = _nl_words(unicodedata.normalize("NFC", hint.lower()))
+    if len(hw) != len(words) or any(
+            _nl_parse(a)[0].replace("'", "") != _nl_parse(b)[0].replace(
+                "'", "") for a, b in zip(hw, words)):
+        return []
+    return hw
+
+
+def _dutch(text: str, hint: str | None) -> Transcription:
+    ipa = dutch_ipa(text, hint)
+    words = _nl_words(unicodedata.normalize("NFC", text.lower()))
+    fitted = not hint or bool(_nl_hint_words(words, hint))
+    return Transcription(text, ipa, fitted)
+
+
+# --- Punjabi (Gurmukhi) ------------------------------------------------------
+
+# Eastern Punjabi in Gurmukhi (U+0A00), read by punjabi() below. The decks'
+# conventions, from the first pa cards and wiki/Deck-Work-Queue-PA.md:
+#  - the reading keeps every letter, aspirates and h included (ghar, dhanvād,
+#    cāh, paṛh), and writes ੇ ੋ as e o (there is no short e or o): merā, bolo;
+#    ਸ਼ ਖ਼ ਗ਼ ਜ਼ ਫ਼ ਲ਼ are ś k͟h ġ z f ḷ;
+#  - the bindi ਂ is ṁ everywhere (hāṁ, pīṁdā); the tippi ੰ is the nasal
+#    consonant of the stop after it (caṅgā, pañjābī, miṇṭ), n or m before a
+#    nasal (kinne, kamm), and ṁ before anything else (saṁsār);
+#  - the addak ੱ holds the next consonant: ikk, vicc, callīe, vaḍḍā;
+#  - the inherent vowel is a, said [ə]; a word's last one is not said.
+# Sounds (Wikipedia "Punjabi language", Phonology; Wiktionary's Punjabi
+# entries, read 2026-12-03):
+#  - vowels ɪ iː ʊ uː eː ɛː oː ɔː aː ə. A nasal sign after a long vowel
+#    nasalises it, before a stop too (ਹਾਂ ɦãː, ਪੀਂਦਾ pĩːd̪aː). After a short
+#    vowel it is a nasal consonant homorganic with the stop after it (ਚੰਗਾ
+#    tʃəŋɡaː, ਮੁੰਡਾ mʊɳɖaː, ਪੰਜਾਬੀ pəɲdʒaːbiː), n before ਸ (ਸੰਸਾਰ sənsaːɾ),
+#    and the same nasal held before a nasal (ਕਿੰਨਾ kɪnːaː, ਕੰਮ kəmː);
+#  - a consonant held by the addak is long (ː): ਇੱਕ ɪkː, ਵੱਡਾ ʋəɖːaː;
+#  - TONE. ਘ ਝ ਢ ਧ ਭ (gh jh ḍh dh bh) lost their breath and left a tone:
+#      * word-initial: said k tʃ ʈ t̪ p, and the vowel after them has the LOW
+#        tone, written ˥˩ (a falling contour: Wikipedia calls it "falling",
+#        Wiktionary writes ghoṛā koː˥˩ɽaː): ਘੋੜਾ koː˥˩ɽaː, ਘਰ kə˥˩ɾ,
+#        ਧੰਨਵਾਦ t̪ə˥˩nːʋaːd̪. ਕੋੜਾ, with ਕ, is level;
+#      * not word-initial: said as the plain voiced stop ɡ dʒ ɖ d̪ b, and the
+#        vowel before them has the HIGH tone, written ˥ (a rising contour:
+#        Wikipedia "rising", Wiktionary cāh t͡ʃäː˥): ਮੋਢਾ moː˥ɖaː, ਦੁੱਧ d̪ʊ˥d̪ː;
+#    ਹ is the other tonal consonant: after a vowel, or as the subjoined ੍ਹ, it
+#    is not said and the vowel before it has the high tone: ਚਾਹ tʃaː˥, ਮੂੰਹ
+#    mũː˥, ਚੜ੍ਹ tʃə˥ɽ, ਸੋਹਣਾ soː˥ɳaː. With ih, uh, ah, ahi and ahu the vowel
+#    becomes eː, oː, aː, ɛː and ɔː: ਇਹ eː˥, ਉਹ oː˥, ਸ਼ਹਿਰ ʃɛː˥ɾ, ਬਹੁਤ bɔː˥t̪.
+#    Before a long vowel it is ɦ (ਸਹੀ səɦiː, ਨਹੀਂ nəɦĩː, as the cards and most
+#    of Wiktionary's entries say), except in a short vowel and ਹਾ, where the
+#    h goes and the ā has the low tone (ਪਹਾੜ pəaː˥˩ɽ, ਤੁਹਾਡਾ t̪ʊaː˥˩ɖaː:
+#    Wikipedia's pahāṛ > păā̀ṛ). Word-initial ਹ is ɦ (ਹਾਂ ɦãː, ਹੈ ɦɛː). A
+#    level tone is not marked, and a
+#    tone mark follows the vowel with its length and nasal mark. Wiktionary's
+#    marks for the same words differ among themselves (˥˩ ˥ ˦ ˩ ˨ ˩˥, and a
+#    place after the syllable's last consonant: kəlː˥): this is one fixed
+#    spelling of them, not theirs.
+#  - not modelled: stress after the first syllable, the rising-falling
+#    fourth tone, the vowel lengthened before a final nasal (ਕਿਉਂ).
+# The hint (the word typed in Latin) decides which inherent vowels are said
+# (karnā: ਕਰਨਾ kərnaː); without one, Hindi's rule drops the middle ones.
+
+PA_BASE = {
+    "ਕ": "k", "ਖ": "kh", "ਗ": "g", "ਘ": "gh", "ਙ": "ṅ", "ਚ": "c", "ਛ": "ch",
+    "ਜ": "j", "ਝ": "jh", "ਞ": "ñ", "ਟ": "ṭ", "ਠ": "ṭh", "ਡ": "ḍ", "ਢ": "ḍh",
+    "ਣ": "ṇ", "ਤ": "t", "ਥ": "th", "ਦ": "d", "ਧ": "dh", "ਨ": "n", "ਪ": "p",
+    "ਫ": "ph", "ਬ": "b", "ਭ": "bh", "ਮ": "m", "ਯ": "y", "ਰ": "r", "ਲ": "l",
+    "ਵ": "v", "ਸ": "s", "ਹ": "h", "ੜ": "ṛ"}
+# A consonant with a nukta (ਸ਼ ਖ਼ ਗ਼ ਜ਼ ਫ਼ ਲ਼), as NFC writes them: base and U+0A3C.
+PA_NUKTA = {"s": "ś", "kh": "k͟h", "g": "ġ", "j": "z", "ph": "f", "l": "ḷ",
+            "k": "q"}
+PA_SIGNS = {"ਾ": "aa", "ਿ": "i", "ੀ": "ii", "ੁ": "u", "ੂ": "uu", "ੇ": "e",
+            "ੈ": "ai", "ੋ": "o", "ੌ": "au"}
+PA_VOWELS = {"ਅ": "a", "ਆ": "aa", "ਇ": "i", "ਈ": "ii", "ਉ": "u", "ਊ": "uu",
+             "ਏ": "e", "ਐ": "ai", "ਓ": "o", "ਔ": "au"}
+# ਅ ੲ ੳ carry a vowel sign: ਅ+ਾ is ਆ, ੲ+ਿ is ਇ, ੳ+ੁ is ਉ.
+PA_CARRIERS = {"ਅ", "ੲ", "ੳ"}
+PA_TIPPI, PA_BINDI, PA_ADDAK, PA_CANDRA = "ੰ", "ਂ", "ੱ", "ਁ"
+PA_VIRAMA, PA_NUKTA_SIGN = "੍", "਼"
+PA_DIGITS = {chr(0x0A66 + n): str(n) for n in range(10)}
+PA_PUNCT = {"।": ".", "॥": ".", "…": "...", "—": " - ", "–": " - "}
+# ਘ ਝ ਢ ਧ ਭ: the plain stop said word-initially (voiceless) and elsewhere
+# (voiced).
+PA_TONAL = {"gh": ("k", "ɡ"), "jh": ("tʃ", "dʒ"), "ḍh": ("ʈ", "ɖ"),
+            "dh": ("t̪", "d̪"), "bh": ("p", "b")}
+PA_ASPIRATES = {"kh", "gh", "ch", "jh", "ṭh", "ḍh", "th", "dh", "ph", "bh"}
+PA_LOW, PA_HIGH = "˥˩", "˥"
+# The nasal consonant of the stop after a tippi (or a bindi on a short vowel).
+PA_NASAL_OF = {"k": "ṅ", "kh": "ṅ", "g": "ṅ", "gh": "ṅ", "ṅ": "ṅ",
+               "c": "ñ", "ch": "ñ", "j": "ñ", "jh": "ñ", "ñ": "ñ",
+               "ṭ": "ṇ", "ṭh": "ṇ", "ḍ": "ṇ", "ḍh": "ṇ", "ṇ": "ṇ", "ṛ": "ṇ",
+               "t": "n", "th": "n", "d": "n", "dh": "n", "n": "n",
+               "p": "m", "ph": "m", "b": "m", "bh": "m", "m": "m"}
+PA_NASAL_IPA = {"ṅ": "ŋ", "ñ": "ɲ", "ṇ": "ɳ", "n": "n", "m": "m"}
+# After a short vowel a tippi before these is an n (ਸੰਸਾਰ sənsaːɾ).
+PA_N_BEFORE = {"s", "ś", "z", "f", "k͟h", "ġ", "q", "h"}
+
+
+def _pa_units(word: str) -> list[Unit]:
+    """[word] (no spaces) as units: a consonant is `C`, a written vowel `V`
+    or `S` (a sign), the inherent vowel `I`, a nasal sign `N` (letter
+    "tippi" or "bindi"). A consonant held by the addak is two `C` units, the
+    first marked `gem` (it carries no sound of its own); a subjoined letter
+    (the ਰ of ਪ੍ਰ, the ਹ of ਪੜ੍ਹ) is a `C` marked `sub`."""
+    units: list[Unit] = []
+    chars = list(unicodedata.normalize("NFC", word))
+    i = 0
+    held = False
+
+    def consonant_at(i: int) -> tuple[str, int] | None:
+        c = chars[i] if i < len(chars) else ""
+        if c not in PA_BASE:
+            return None
+        letter = PA_BASE[c]
+        i += 1
+        if i < len(chars) and chars[i] == PA_NUKTA_SIGN:
+            letter = PA_NUKTA.get(letter, letter)
+            i += 1
+        return letter, i
+
+    while i < len(chars):
+        c = chars[i]
+        got = consonant_at(i)
+        if got is not None:
+            letter, i = got
+            if held:
+                first = Unit("C", letter[:-1] if letter in PA_ASPIRATES
+                             else letter)
+                first.gem = True
+                units.append(first)
+                held = False
+            units.append(Unit("C", letter))
+            # A subjoined letter: the ਰ of ਪ੍ਰ, the ਹ of ਪੜ੍ਹ.
+            if i < len(chars) and chars[i] == PA_VIRAMA:
+                sub = consonant_at(i + 1)
+                if sub is not None:
+                    letter, i = sub
+                    u = Unit("C", letter)
+                    u.sub = True
+                    units.append(u)
+            if i < len(chars) and chars[i] in PA_SIGNS:
+                units.append(Unit("S", PA_SIGNS[chars[i]]))
+                i += 1
+            else:
+                units.append(Unit("I", "a"))
+            continue
+        if c in PA_CARRIERS:
+            if i + 1 < len(chars) and chars[i + 1] in PA_SIGNS:
+                units.append(Unit("V", PA_SIGNS[chars[i + 1]]))
+                i += 2
+            else:
+                units.append(Unit("V", PA_VOWELS.get(c, "a")))
+                i += 1
+            continue
+        if c in PA_VOWELS:
+            units.append(Unit("V", PA_VOWELS[c]))
+        elif c == PA_ADDAK:
+            held = True
+        elif c in (PA_TIPPI, PA_BINDI, PA_CANDRA):
+            units.append(Unit("N", "tippi" if c == PA_TIPPI else "bindi"))
+        elif c in PA_DIGITS:
+            units.append(Unit("P", PA_DIGITS[c]))
+        elif c in PA_PUNCT:
+            units.append(Unit("P", PA_PUNCT[c]))
+        elif c in QUOTES:
+            units.append(Unit("P", QUOTES[c]))
+        elif c in ZW or c in (PA_NUKTA_SIGN, PA_VIRAMA):
+            pass
+        else:
+            units.append(Unit("P", c))
+        i += 1
+    return units
+
+
+def _pa_default_drops(units: list[Unit]) -> set[int]:
+    """The inherent vowels not said, with no hint that fits: a word's last
+    one, and Hindi's VC_CV middle ones (ਕਰਨਾ kərnaː). One before a vowel or a
+    nasal sign is always said, and one after a ਹ that follows a vowel is
+    not (ਸੋਹਣਾ)."""
+    drops: set[int] = set()
+    vowels = [u for u in units if u.kind in ("V", "S", "I")]
+    for k, u in enumerate(units):
+        if u.kind != "I":
+            continue
+        nxt = units[k + 1] if k + 1 < len(units) else None
+        if nxt is not None and nxt.kind in ("V", "N", "S"):
+            continue
+        if nxt is None or nxt.kind == "P":
+            # a word of one consonant keeps its vowel
+            if len(vowels) > 1:
+                drops.add(k)
+            continue
+        prev = units[k - 1]
+        if prev.kind == "C" and prev.letter == "h" and k >= 2 and \
+                not getattr(prev, "sub", False) and \
+                units[k - 2].kind in ("V", "S", "I"):
+            drops.add(k)
+        elif _pa_schwa_drops(units, k):
+            drops.add(k)
+    return drops
+
+
+def _pa_schwa_drops(units: list[Unit], k: int) -> bool:
+    """Hindi's VC_CV rule (`_schwa_drops`), where a nasal sign counts as the
+    vowel's: ਧੰਨਵਾਦ dhannvād."""
+    if k < 2 or k + 2 >= len(units):
+        return False
+    before, after_c, after_v = units[k - 2], units[k + 1], units[k + 2]
+    said_after = after_v.kind == "S" or (
+        after_v.kind == "I" and k + 3 < len(units)
+        and units[k + 3].kind not in ("SP", "P"))
+    return (before.kind in ("V", "S", "I", "N") and after_c.kind == "C"
+            and said_after)
+
+
+def _pa_pick(units: list[Unit], hint: str) -> tuple[set[int], bool]:
+    """The inherent vowels dropped (indexes into [units]) and whether the
+    hint fitted. A vowel before a vowel or a nasal sign is never dropped."""
+    drops = _pa_default_drops(units)
+    if not hint:
+        return drops, True
+    picked = align(units, hint, "pa")
+    if picked is None:
+        return drops, False
+    # A word's last inherent vowel is never said, whatever a hint types
+    # (riccha for ਰਿੱਛ), nor the one after a ਹ that follows a vowel.
+    out: set[int] = {k for k in drops if k + 1 >= len(units) or
+                     units[k + 1].kind == "P" or
+                     (units[k - 1].kind == "C" and units[k - 1].letter == "h")}
+    for k, (u, ch) in enumerate(zip(units, picked)):
+        if u.kind != "I":
+            continue
+        nxt = units[k + 1] if k + 1 < len(units) else None
+        if ch.tag == "drop" and (nxt is None or nxt.kind not in ("V", "N")):
+            out.add(k)
+    return out, True
+
+
+def punjabi(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by Gurmukhi's letters and the rules in
+    the comment above. The narrow IPA (the `phonetic` field) is not made
+    here."""
+    words = text.split(" ")
+    hints = hint.split(" ") if hint else []
+    paired = len(hints) == len(words)
+    if not paired:
+        hints = [""] * len(words)
+    iso_out: list[str] = []
+    ipa_out: list[str] = []
+    fitted = paired or not hint
+    for w, h in zip(words, hints):
+        if not w:
+            continue
+        iso, ipa, ok = _pa_word(w, h)
+        fitted = fitted and ok
+        iso_out.append(iso)
+        if ipa:
+            ipa_out.append(ipa)
+    return Transcription(_tidy(" ".join(iso_out)),
+                         unicodedata.normalize("NFC", " ".join(ipa_out)),
+                         fitted)
+
+
+def _pa_word(word: str, hint: str) -> tuple[str, str, bool]:
+    units = _pa_units(word)
+    if not units:
+        return "", "", True
+    drops, fitted = _pa_pick(units, hint.lower())
+    iso: list[str] = []
+    # Pieces of the IPA: k is V (a vowel: it may be nasalised and take a
+    # tone) or C; a held consonant takes a ː.
+    segs: list[dict] = []
+    low_pending = False
+    hold = False
+    skip = 0
+    n = len(units)
+
+    def vowel_before() -> dict | None:
+        for s in reversed(segs):
+            if s["k"] == "V":
+                return s
+        return None
+
+    def put_vowel(ipa: str) -> None:
+        nonlocal low_pending
+        segs.append({"k": "V", "t": ipa, "tone": PA_LOW if low_pending
+                     else "", "nasal": False, "long": ipa.endswith("ː")})
+        low_pending = False
+
+    def next_said(j: int) -> int:
+        while j < n and units[j].kind == "I" and j in drops:
+            j += 1
+        return j
+
+    for k, u in enumerate(units):
+        if skip:
+            skip -= 1
+            continue
+        if u.kind == "P":
+            iso.append(u.letter if u.letter not in "'\"" else "'")
+        elif u.kind == "I":
+            if k not in drops:
+                iso.append("a")
+                put_vowel("ə")
+        elif u.kind in ("V", "S"):
+            i_iso, i_ipa = VOWEL_TABLES["pa"][u.letter]
+            iso.append(i_iso)
+            put_vowel(i_ipa)
+        elif u.kind == "N":
+            hold = _pa_nasal(units, k, iso, segs)
+        elif u.kind == "C" and getattr(u, "gem", False):
+            iso.append(u.letter)
+            hold = True
+        elif u.kind == "C":
+            letter = u.letter
+            i_iso, i_ipa = consonant(letter, "pa")
+            if letter in PA_TONAL:
+                if not segs:
+                    i_ipa = PA_TONAL[letter][0]
+                    low_pending = True
+                else:
+                    i_ipa = PA_TONAL[letter][1]
+                    v = vowel_before()
+                    if v is not None and not v["tone"]:
+                        v["tone"] = PA_HIGH
+            elif letter == "h":
+                sub = getattr(u, "sub", False)
+                v = vowel_before() if sub else \
+                    segs[-1] if segs and segs[-1]["k"] == "V" else None
+                j = next_said(k + 1)
+                follow = units[j] if j < n else None
+                ends = follow is None or follow.kind in ("P", "C")
+                merges = (not sub and v is not None and v["t"] == "ə" and
+                          follow is not None and follow.kind == "S" and
+                          follow.letter in ("i", "u"))
+                # Said as ɦ: at the start of a word or a syllable that is
+                # a long vowel's or after a consonant. Not said: after a
+                # vowel at the end of a word or before a consonant, and in
+                # ahi, ahu (ਸ਼ਹਿਰ, ਬਹੁਤ), or as the subjoined ੍ਹ.
+                # A short vowel and ਹਾ (ਪਹਾੜ, ਤੁਹਾਡਾ): the h goes, the ā has
+                # the low tone (Wikipedia: pahāṛ > păā̀ṛ).
+                blend = (not sub and v is not None and not v["long"] and
+                         follow is not None and follow.kind == "S" and
+                         follow.letter == "aa" and j == k + 1)
+                if blend:
+                    iso.append("h")
+                    low_pending = True
+                    continue
+                if v is None or not (sub or ends or merges):
+                    i_ipa = "ɦ"
+                else:
+                    iso.append("h")
+                    v["tone"] = PA_HIGH
+                    if sub:
+                        pass
+                    elif v["t"] == "ɪ" and ends:
+                        v["t"], v["long"] = "eː", True
+                    elif v["t"] == "ʊ" and ends:
+                        v["t"], v["long"] = "oː", True
+                    elif v["t"] == "ə" and ends:
+                        v["t"], v["long"] = "aː", True
+                    elif merges:
+                        v["t"], v["long"] = ("ɛː", True) if \
+                            follow.letter == "i" else ("ɔː", True)
+                        iso.append(VOWEL_TABLES["pa"][follow.letter][0])
+                        skip = j - k
+                    continue
+            iso.append(i_iso)
+            segs.append({"k": "C", "t": i_ipa + ("ː" if hold else "")})
+            hold = False
+    return "".join(iso), "".join(_pa_seg(s) for s in segs), fitted
+
+
+def _pa_seg(s: dict) -> str:
+    t = s["t"]
+    if s["k"] == "V":
+        if s["nasal"]:
+            t = t[0] + "̃" + t[1:]
+        return t + s["tone"]
+    return t
+
+
+def _pa_nasal(units: list[Unit], k: int, iso: list[str],
+              segs: list[dict]) -> bool:
+    """The tippi or bindi at [k]: its reading and its sound. True when it
+    is a nasal that holds the nasal after it (ਕਿੰਨਾ kɪnːaː)."""
+    u = units[k]
+    nxt = units[k + 1] if k + 1 < len(units) else None
+    target = nxt.letter if nxt is not None and nxt.kind == "C" else None
+    v = segs[-1] if segs and segs[-1]["k"] == "V" else None
+    short = v is not None and not v["long"]
+    if target in PA_NASAL_OF and v is not None:
+        letter = PA_NASAL_OF[target]
+        iso.append(letter if u.letter == "tippi" else "ṁ")
+        if target in ("n", "m", "ṇ", "ṅ", "ñ"):
+            return True
+        segs.append({"k": "C", "t": PA_NASAL_IPA[letter]})
+        return False
+    iso.append("ṁ")
+    if short and target in PA_N_BEFORE:
+        segs.append({"k": "C", "t": "n"})
+    elif v is not None:
+        v["nasal"] = True
+    return False
+
+
+# --- Nepali ------------------------------------------------------------------
+
+# Nepali (ne) in Devanagari: the reading in ISO 15919's letters as the decks
+# write it, and broad IPA. Sources (all CC BY-SA, read 2026-12-03):
+# en.wikipedia.org "Nepali language" (Phonology) and "Help:IPA/Nepali";
+# en.wiktionary.org Nepali entries (pronunciations, read through kaikki.org).
+#
+#   Vowels: inherent अ ʌ (written a), आ aː, ए e, ओ o, ऐ ʌi, औ ʌu, ऋ ri. ि ी
+#     and ु ू are one quality in speech, so the IPA has i and u (no length)
+#     while the reading keeps ISO's length (i ī u ū). A chandrabindu or an
+#     anusvara that is not before a consonant nasalises the vowel (ũ, ãː).
+#   Consonants: the affricates are t͡s t͡sʰ d͡z d͡zʱ (च छ ज झ), as both
+#     sources give them (the course's first 39 cards wrote t͡ʃ: that
+#     is a decision recorded in the pull request); श ष स are all s, which is
+#     the sources' one phoneme (ʃ is a loanword variant and is not written);
+#     त थ द ध are dental t̪ t̪ʰ d̪ d̪ʱ, ट ठ ड ढ retroflex; ण is n, the native
+#     phoneme that Wikipedia says replaces ɳ; ह ɦ; ङ ŋ; ञ ɲ; व w, but b
+#     beside i, e, o and ai ("constrained", Help:IPA/Nepali: विद्यार्थी
+#     bid̪jaːrt̪ʰi; a heuristic: Wikipedia lists more contexts than the
+#     engine can tell); क्ष t͡sʰ and ज्ञ ɡj (Wiktionary: क्षेत्र t͡sʰet̪rʌ, ज्ञान
+#     ɡjan); murmured stops are ɡʱ bʱ d̪ʱ and so on, as Wikipedia writes them.
+#   Schwa: a medial inherent vowel between two syllables is dropped, as in
+#     Hindi, right to left (सरकार sarkār, तरकारी, दरबार; Wiktionary
+#     [sʌrkär] [t̪ʌrkäɾi] [d̪ʌrbär]), but not in a conjunct (चन्द्रमा keeps
+#     the a of the cluster), not after ह, not before a vowel-less syllable,
+#     and not where the next consonant is r l y v (कसरी kasarī: Wiktionary
+#     [kʌsʌɾi]); a hint that types the a keeps it. A word-final one
+#     is dropped (घर ɡʱʌr is ghar, नेपाल nepāl) except where Wikipedia says
+#     it is kept: after a conjunct (अन्त anta), in a verb form, in adverbs
+#     and postpositions. The engine knows a verb only by its endings (छ, and
+#     the negative -इन -एन -ऐन) and the words in _NE_KEEP_A; any other word
+#     is read as a noun (verb detection is by ending only). A hint (the word
+#     typed) overrides it: `ghara` keeps the schwa, `ghar` drops it, and it
+#     is what decides for a bare imperative stem (गर, जा).
+#   Not marked: stress (Nepali stress is not written in broad IPA here, as
+#     for Hindi and Marathi), intervocalic h-deletion and the fricative
+#     variants of aspirates (Wikipedia's [x ɸ ɣ β]).
+#   The reading: च c, छ ch, श ś, ष ṣ, ण ṇ, व v (always), a retroflex or
+#     dental letter as ISO; ए ओ are e o; ऐ औ are ai au; ऋ is ri; ज्ञ is gy;
+#     a chandrabindu is ũ where the nasal vowel has its own letter (ĩ ũ ẽ õ
+#     ã) and m̐ otherwise (hām̐); an anusvara is ṁ at the end of a word or
+#     before y r l v s h, and the nasal of the next stop's class before a stop
+#     (aṅgrejī).
+
+_NE_C = {
+    0x15: ("k", "k"), 0x16: ("kh", "kʰ"), 0x17: ("g", "ɡ"),
+    0x18: ("gh", "ɡʱ"), 0x19: ("ṅ", "ŋ"),
+    0x1A: ("c", "t͡s"), 0x1B: ("ch", "t͡sʰ"), 0x1C: ("j", "d͡z"),
+    0x1D: ("jh", "d͡zʱ"), 0x1E: ("ñ", "ɲ"),
+    0x1F: ("ṭ", "ʈ"), 0x20: ("ṭh", "ʈʰ"), 0x21: ("ḍ", "ɖ"),
+    0x22: ("ḍh", "ɖʱ"), 0x23: ("ṇ", "n"),
+    0x24: ("t", "t̪"), 0x25: ("th", "t̪ʰ"), 0x26: ("d", "d̪"),
+    0x27: ("dh", "d̪ʱ"), 0x28: ("n", "n"),
+    0x2A: ("p", "p"), 0x2B: ("ph", "pʰ"), 0x2C: ("b", "b"),
+    0x2D: ("bh", "bʱ"), 0x2E: ("m", "m"),
+    0x2F: ("y", "j"), 0x30: ("r", "r"), 0x32: ("l", "l"), 0x35: ("v", "w"),
+    0x36: ("ś", "s"), 0x37: ("ṣ", "s"), 0x38: ("s", "s"), 0x39: ("h", "ɦ"),
+}
+# क़ ख़ ग़ ज़ ड़ ढ़ फ़ य़ (precomposed, or with a nukta after the letter).
+_NE_NUKTA = {0x15: ("q", "q"), 0x16: ("k͟h", "x"), 0x17: ("ġ", "ɣ"),
+             0x1C: ("z", "z"), 0x21: ("ṛ", "ɽ"), 0x22: ("ṛh", "ɽʱ"),
+             0x2B: ("f", "f"), 0x2F: ("ẏ", "j")}
+_NE_PRECOMPOSED = {0x58: 0x15, 0x59: 0x16, 0x5A: 0x17, 0x5B: 0x1C,
+                   0x5C: 0x21, 0x5D: 0x22, 0x5E: 0x2B, 0x5F: 0x2F}
+# Vowel name to (reading, IPA).
+_NE_V = {"a": ("a", "ʌ"), "aa": ("ā", "aː"), "i": ("i", "i"),
+         "ii": ("ī", "i"), "u": ("u", "u"), "uu": ("ū", "u"),
+         "r": ("ri", "ri"), "e": ("e", "e"), "ai": ("ai", "ʌi"),
+         "o": ("o", "o"), "au": ("au", "ʌu")}
+_NE_INDEP = {0x05: "a", 0x06: "aa", 0x07: "i", 0x08: "ii", 0x09: "u",
+             0x0A: "uu", 0x0B: "r", 0x0F: "e", 0x10: "ai", 0x11: "o", 0x13: "o",
+             0x14: "au"}
+_NE_SIGN = {0x3E: "aa", 0x3F: "i", 0x40: "ii", 0x41: "u", 0x42: "uu",
+            0x43: "r", 0x45: "o", 0x47: "e", 0x48: "ai", 0x49: "o", 0x4B: "o",
+            0x4C: "au"}
+_NE_NASAL_OF = {"k": "ṅ", "kh": "ṅ", "g": "ṅ", "gh": "ṅ", "ṅ": "ṅ",
+                "c": "ñ", "ch": "ñ", "j": "ñ", "jh": "ñ", "ñ": "ñ",
+                "ṭ": "ṇ", "ṭh": "ṇ", "ḍ": "ṇ", "ḍh": "ṇ", "ṇ": "ṇ",
+                "t": "n", "th": "n", "d": "n", "dh": "n", "n": "n",
+                "p": "m", "ph": "m", "b": "m", "bh": "m", "m": "m"}
+_NE_NASAL_IPA = {"ṅ": "ŋ", "ñ": "ɲ", "ṇ": "n", "n": "n", "m": "m"}
+# Words that keep a final schwa (Wikipedia: adverbs and postpositions, and a
+# few nouns): the engine cannot tell them from nouns by their letters.
+_NE_KEEP_A = {"अब", "तिर", "किन", "जब", "तब", "सुख", "दुख", "दुःख",
+              "सँग", "संग", "बाट", "भर"}
+# Postpositions and the plural that follow a noun: the noun's own final
+# schwa is dropped before them as it is at the end of a word (घरमा gharmā,
+# नेपालमा nepālmā, घरहरू gharharū), which the letters do not show.
+_NE_SUFFIXES = ("मा", "को", "का", "की", "ले", "लाई", "बाट", "देखि", "सम्म",
+                "हरू", "सँग", "संग")
+_NE_TOKEN = re.compile(
+    "[ऀ-ॣ॰-ॿ‌‍]+|[।॥]|"
+    "[०-९]+|\\s+|.", re.S)
+_NE_TILDE = {"a": "ã", "e": "ẽ", "i": "ĩ", "o": "õ", "u": "ũ"}
+
+
+@dataclass
+class _NeSeg:
+    kind: str                 # C consonant, V independent vowel, N mark
+    iso: str = ""
+    ipa: str = ""
+    letter: str = ""          # a consonant's plain ISO letter
+    vowel: str | None = None  # a consonant's vowel: a (inherent) ... or None
+    inherent: bool = False
+    cluster: bool = False     # member of a conjunct after the first
+    mark: str = ""            # N: can, anu or vis
+    gem: bool = False         # a visarga before: said doubled
+
+
+def _ne_parse(word: str) -> list[_NeSeg]:
+    segs: list[_NeSeg] = []
+    chars = [c for c in word if c not in ZW]
+    i, n = 0, len(chars)
+    after_virama = False
+    while i < n:
+        c = chars[i]
+        o = ord(c) - 0x900
+        if o in _NE_C or o in _NE_PRECOMPOSED:
+            if o in _NE_PRECOMPOSED:
+                iso, ipa = _NE_NUKTA[_NE_PRECOMPOSED[o]]
+                o = _NE_PRECOMPOSED[o]
+            else:
+                iso, ipa = _NE_C[o]
+            i += 1
+            if i < n and ord(chars[i]) - 0x900 == NUKTA_SIGN:
+                if o not in _NE_NUKTA:
+                    raise CannotRead(f"{word}: no Nepali letter {c}+nukta")
+                iso, ipa = _NE_NUKTA[o]
+                i += 1
+            seg = _NeSeg("C", iso, ipa, iso, cluster=after_virama)
+            if i < n and ord(chars[i]) - 0x900 == VIRAMA:
+                i += 1
+                seg.vowel = None
+                after_virama = True
+            else:
+                after_virama = False
+                if i < n and (ord(chars[i]) - 0x900) in _NE_SIGN:
+                    seg.vowel = _NE_SIGN[ord(chars[i]) - 0x900]
+                    i += 1
+                else:
+                    seg.vowel, seg.inherent = "a", True
+            segs.append(seg)
+            continue
+        after_virama = False
+        if o in _NE_INDEP:
+            segs.append(_NeSeg("V", vowel=_NE_INDEP[o]))
+        elif o == ANUSVARA:
+            segs.append(_NeSeg("N", mark="anu"))
+        elif o == CANDRABINDU:
+            segs.append(_NeSeg("N", mark="can"))
+        elif o == VISARGA:
+            segs.append(_NeSeg("N", mark="vis"))
+        else:
+            raise CannotRead(f"{word}: {c!r} is not read in Nepali")
+        i += 1
+    # ज्ञ and क्ष are said as one sound.
+    out: list[_NeSeg] = []
+    for s in segs:
+        p = out[-1] if out else None
+        if s.kind == "C" and p and p.kind == "C" and p.vowel is None \
+                and ((p.letter, s.letter) in (("j", "ñ"), ("k", "ṣ"))):
+            p.iso, p.letter = ("gy", "gy") if p.letter == "j" else \
+                ("kṣ", "kṣ")
+            p.ipa = "ɡj" if p.letter == "gy" else "t͡sʰ"
+            p.vowel, p.inherent = s.vowel, s.inherent
+            continue
+        out.append(s)
+    return out
+
+
+def _ne_keeps_final(segs: list[_NeSeg], word: str, hint: str | None) -> bool:
+    """Whether the word's final inherent vowel is said (see the section
+    header). [hint] is the typed word, if any."""
+    if hint is not None:
+        return hint.endswith("a")
+    last = segs[-1]
+    prev = segs[-2] if len(segs) > 1 else None
+    if word in _NE_KEEP_A or len(segs) == 1:   # म, र: one syllable
+        return True
+    if last.cluster or last.letter in ("gy", "kṣ"):
+        # a conjunct: kept, but not ञ्च ञ्ज (मञ्च mañc)
+        return not (prev is not None and prev.letter == "ñ"
+                    and last.letter in ("c", "j"))
+    if last.letter == "ch":
+        return True
+    if last.letter == "n" and prev is not None:
+        if prev.kind == "V" and prev.vowel in ("i", "e", "ai"):
+            return True
+        if prev.kind == "C" and prev.vowel in ("e", "ai"):
+            return True
+    return False
+
+
+def _ne_nasalise(iso: list[str], ipa: list[str], iso_at: int, ipa_at: int,
+                 plain: str | None) -> None:
+    """A chandrabindu or an anusvara said on the vowel written at iso[iso_at]
+    and ipa[ipa_at]."""
+    s = ipa[ipa_at]
+    ipa[ipa_at] = s[:-1] + "̃ː" if s.endswith("ː") else s + "̃"
+    if plain in _NE_TILDE:
+        iso[iso_at] = unicodedata.normalize("NFC", iso[iso_at] + "̃")
+    else:
+        iso[iso_at] += "m̐"
+
+
+def _ne_word(word: str, hint: str | None) -> tuple[str, str]:
+    segs = _ne_parse(word)
+    if not segs:
+        return "", ""
+    last = segs[-1]
+    if last.kind == "C" and last.inherent and \
+            not _ne_keeps_final(segs, word, hint):
+        last.vowel, last.inherent = None, False
+    else:
+        for sfx in _NE_SUFFIXES:
+            if not word.endswith(sfx) or len(word) == len(sfx):
+                continue
+            stem = segs[:len(segs) - len(_ne_parse(sfx))]
+            if len(stem) < 2 or stem[-1].kind != "C" or \
+                    not stem[-1].inherent or stem[-1].letter == "h":
+                continue
+            keep = _ne_keeps_final(stem, word[:-len(sfx)], None)
+            if hint is not None:
+                # The typed word keeps the schwa if it has a between the
+                # stem's last consonant and the suffix's first.
+                f = _ne_fold(hint)
+                nxt_iso = _ne_fold(_ne_parse(sfx)[0].iso)
+                keep = (_ne_fold(stem[-1].iso) + "a" + nxt_iso) in f
+            if not keep:
+                stem[-1].vowel, stem[-1].inherent = None, False
+            break
+    # Medial deletion, Hindi-style, right to left: an inherent vowel between
+    # two syllables is dropped (सरकार sarkār). Not in a conjunct, not after
+    # a ह, not before a nasal mark, and not where the next consonant is r l
+    # y v (कसरी kasarī, Wiktionary kʌsʌɾi: the cluster would not be said);
+    # a hint that types the vowel keeps it.
+    for k in range(len(segs) - 2, 0, -1):
+        s, p, n = segs[k], segs[k - 1], segs[k + 1]
+        if s.kind != "C" or not s.inherent or s.cluster or s.letter == "h":
+            continue
+        if not (p.kind == "V" or (p.kind == "C" and p.vowel is not None)):
+            continue
+        if n.kind != "C" or n.vowel is None or \
+                n.letter in ("r", "l", "y", "v"):
+            continue
+        if hint is not None and (_ne_fold(s.iso) + "a" + _ne_fold(n.iso)
+                                 in _ne_fold(hint)):
+            continue
+        s.vowel, s.inherent = None, False
+    iso: list[str] = []
+    ipa: list[str] = []
+    vow: tuple[int, int, str | None] | None = None   # the last vowel said
+    for k, s in enumerate(segs):
+        nxt = segs[k + 1] if k + 1 < len(segs) else None
+        if s.kind == "C":
+            i_iso, i_ipa = s.iso, s.ipa
+            if s.letter == "v" and s.vowel in ("i", "ii", "e", "ai", "o"):
+                i_ipa = "b"
+            # A doubled consonant is said doubled; its first half is not
+            # aspirated (ठ्ठ ṭṭh).
+            if nxt is not None and nxt.kind == "C" and s.vowel is None \
+                    and nxt.letter == s.letter:
+                i_iso = i_iso.rstrip("h") if len(i_iso) > 1 and \
+                    i_iso.endswith("h") else i_iso
+                i_ipa = i_ipa.rstrip("ʰʱ")
+            if s.gem:
+                iso.append("")
+                ipa.append(i_ipa.rstrip("ʰʱ"))
+            iso.append(i_iso)
+            ipa.append(i_ipa)
+            vow = None
+            if s.vowel is not None:
+                v_iso, v_ipa = _NE_V[s.vowel]
+                iso.append(v_iso)
+                ipa.append(v_ipa)
+                vow = (len(iso) - 1, len(ipa) - 1,
+                       None if s.inherent else v_iso)
+        elif s.kind == "V":
+            v_iso, v_ipa = _NE_V[s.vowel]
+            iso.append(v_iso)
+            ipa.append(v_ipa)
+            vow = (len(iso) - 1, len(ipa) - 1, v_iso)
+        else:
+            if s.mark == "vis":
+                iso.append("ḥ")
+                if nxt is None:
+                    ipa.append("ɦ")
+                elif nxt.kind == "C":
+                    nxt.gem = True
+                continue
+            # After a long vowel an anusvara only nasalises it (तपाईंको
+            # tapāīṁko); after a short one it is the next stop's nasal.
+            long_before = vow is not None and vow[2] in (
+                "ā", "ī", "ū", "e", "ai", "o", "au")
+            before_stop = nxt is not None and nxt.kind == "C" and \
+                nxt.letter in _NE_NASAL_OF and not long_before
+            if s.mark == "anu" and before_stop:
+                nas = _NE_NASAL_OF[nxt.letter]
+                iso.append(nas)
+                ipa.append(_NE_NASAL_IPA[nas])
+            elif vow is None:
+                iso.append("ṁ" if s.mark == "anu" else "m̐")
+            elif s.mark == "anu":
+                s0 = ipa[vow[1]]
+                ipa[vow[1]] = s0[:-1] + "\u0303ː" if s0.endswith("ː") \
+                    else s0 + "\u0303"
+                iso.append("ṁ")
+            else:
+                _ne_nasalise(iso, ipa, vow[0], vow[1], vow[2])
+    return "".join(iso), "".join(ipa)
+
+
+def _ne_fold(text: str) -> str:
+    """Lower-case Latin letters without diacritics."""
+    d = unicodedata.normalize("NFD", text.lower())
+    return "".join(c for c in d if not unicodedata.category(c).startswith("M"))
+
+
+def _ne_hint_words(text_words: list[str], hint: str | None) -> list[str]:
+    if not hint:
+        return []
+    folded = unicodedata.normalize("NFD", hint.lower())
+    folded = "".join(c for c in folded
+                     if not unicodedata.category(c).startswith("M") or c in
+                     "ँं")
+    words = re.findall(r"[^\W\d_]+", folded)
+    return words if len(words) == len(text_words) else []
+
+
+def nepali(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by Devanagari's letters and the rules
+    in the section header. [hint] is the text typed in Latin letters, word
+    for word; it decides only whether each word's final schwa is said.
+    Raises CannotRead on a letter that is not Devanagari or that Nepali
+    does not use."""
+    text = unicodedata.normalize("NFC", text)
+    tokens = _NE_TOKEN.findall(text)
+    dev = [t for t in tokens if "ऀ" <= t[0] <= "ॿ"
+           and t[0] not in "।॥" and not t[0].isdigit()]
+    hints = _ne_hint_words(dev, hint)
+    reading: list[str] = []
+    ipa: list[str] = []
+    k = 0
+    for t in tokens:
+        if t in ("।", "॥"):
+            reading.append(".")
+        elif t[0].isdigit():
+            reading.append("".join(str(int(d)) for d in t))
+        elif t[0].isspace():
+            reading.append(" ")
+            ipa.append(" ")
+        elif t[0].isalpha() or "ऀ" <= t[0] <= "ॿ":
+            if not (t[0].isalpha() and "ऀ" <= t[0] <= "ॿ") and \
+                    not unicodedata.category(t[0]).startswith("M"):
+                raise CannotRead(f"{t!r} is not Nepali Devanagari")
+            r, i = _ne_word(t, hints[k] if hints else None)
+            k += 1
+            reading.append(r)
+            ipa.append(i)
+        else:
+            reading.append(QUOTES.get(t, DANDA.get(t, t)))
+    # The validator requires NFC: ã ĩ ũ compose, the tie bar and the dental
+    # sign (t͡s, t̪) stay as they are.
+    return Transcription(
+        unicodedata.normalize("NFC", "".join(reading).strip()),
+        unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
+        not hint or bool(hints))
+
+# --- Maithili ----------------------------------------------------------------
+
+# Maithili (mai) in Devanagari: the reading in ISO 15919's letters as the decks
+# write it, and broad IPA. Sources (all CC BY-SA, read 2026-12-04):
+# en.wikipedia.org "Maithili language" (Phonology, Orthography and the notes
+# on the vowel table) and en.wiktionary.org Module:mai-IPA and
+# Module:mai-translit (the code behind {{mai-IPA}} on Maithili entries).
+#
+#   Vowels: the inherent अ is ə (Wikipedia ə~ɐ, Wiktionary ə; ɔ is the
+#     separate short back vowel that the sources write with the Devanagari
+#     Extended sign, and Wikipedia adds that it is ə in northern dialects
+#     and o in the southernmost: the course's cards use ə, so does the
+#     engine, and _MAI_A is the one place to change it); इ ɪ and उ ʊ are
+#     short and ई iː ऊ uː long (so the IPA keeps the length that the Nepali
+#     engine drops); ए eː ओ oː (the short ॆ ॊ are e o); आ aː; ऐ əɪ̯ and
+#     औ əʊ̯ (Wikipedia's diphthongs; it adds that they and eː oː often
+#     swap, which the engine does not model); ऋ rɪ (Wiktionary); ऑ ɔ, ऍ æ.
+#     An independent vowel after a vowel is a glide: आइ aːi̯, आउ aːu̯,
+#     आए aːe̯, आओ aːo̯, as the diphthong list in Wikipedia has them.
+#     A chandrabindu, or an anusvara not before a stop, nasalises the vowel
+#     (ãː ĩː ə̃); Wikipedia's further rule that every vowel next to a nasal
+#     consonant is nasal is not modelled.
+#   Consonants: च छ ज झ are the alveolo-palatal affricates t͡ɕ t͡ɕʰ d͡ʑ d͡ʑʱ
+#     (both sources); श and ष are s, because Wikipedia says ɕ ʂ occur only
+#     marginally in tatsama words and "are typically pronounced as /s/",
+#     except ɕ before च छ and ʂ before ट ठ, which the engine writes; ष्प is
+#     ɸp and ह्य is ɦʑ (Wikipedia); क्ष is t͡ɕʰ, after a vowel t̚t͡ɕʰ
+#     (Wiktionary); ज्ञ is d͡ʑɲ (Wiktionary's letter by letter value; no
+#     source gives a special one); त थ द ध are dental, ट ठ ड ढ retroflex;
+#     ण ɳ and ञ ɲ as Wikipedia's table; र is ɾ; व ʋ everywhere (the
+#     sources also give b word-initially and w in clusters: not modelled);
+#     ह ɦ; the murmured stops are ɡʱ bʱ d̪ʱ and so on; ड़ ɽ and ढ़ ɽʱ; the
+#     Perso-Arabic letters q x ɣ z f as the other Devanagari engines here.
+#     Wikipedia's "ɖ and ɖʱ become ɽ ɽʱ after a vowel" is not modelled
+#     (it belongs in a deck's phonetic rules, as Nepali's does).
+#   Schwa: a final inherent vowel is not said (Wikipedia: "Final schwa is
+#     deleted in Maithili, though written": घर ɡʱər, हम ɦəm), except in a
+#     word of one consonant letter and after a conjunct ending in r l y v,
+#     where a weak ᵊ stays. A medial inherent vowel between two syllables,
+#     where Hindi would drop it (right to left, not in a conjunct), is
+#     weakened and not dropped, because Wikipedia says "Maithili weakens the
+#     non-final schwa, instead of deleting it" and Wiktionary writes
+#     हमरा ɦəmᵊraː; so सरकार is sərᵊkaːr. The reading keeps its a.
+#     _MAI_WEAK_MEDIAL = False drops the medial vowel instead. A hint (the
+#     word typed in Latin letters) that ends in a keeps the final one, and a
+#     hint that types the medial a keeps it whole (ə).
+#   Not marked: stress, and the "backward transposition" of a final i or u
+#     (अछि as əit͡ɕʰ), which Wikipedia calls a recent colloquial change.
+#   The reading: च c, छ ch, श ś, ष ṣ, ण ṇ, व v, ऋ ri, ए ओ e o (their long
+#     value is in the IPA), ऐ औ ai au; a nasal vowel has a tilde (hã, ahā̃);
+#     an anusvara is ṁ at the end of a word or before y r l v s h, and the
+#     nasal of the next stop's class before a stop.
+
+_MAI_A = "ə"
+_MAI_WEAK_MEDIAL = True
+_MAI_C = {
+    0x15: ("k", "k"), 0x16: ("kh", "kʰ"), 0x17: ("g", "ɡ"),
+    0x18: ("gh", "ɡʱ"), 0x19: ("ṅ", "ŋ"),
+    0x1A: ("c", "t͡ɕ"), 0x1B: ("ch", "t͡ɕʰ"), 0x1C: ("j", "d͡ʑ"),
+    0x1D: ("jh", "d͡ʑʱ"), 0x1E: ("ñ", "ɲ"),
+    0x1F: ("ṭ", "ʈ"), 0x20: ("ṭh", "ʈʰ"), 0x21: ("ḍ", "ɖ"),
+    0x22: ("ḍh", "ɖʱ"), 0x23: ("ṇ", "ɳ"),
+    0x24: ("t", "t̪"), 0x25: ("th", "t̪ʰ"), 0x26: ("d", "d̪"),
+    0x27: ("dh", "d̪ʱ"), 0x28: ("n", "n"),
+    0x2A: ("p", "p"), 0x2B: ("ph", "pʰ"), 0x2C: ("b", "b"),
+    0x2D: ("bh", "bʱ"), 0x2E: ("m", "m"),
+    0x2F: ("y", "j"), 0x30: ("r", "ɾ"), 0x32: ("l", "l"), 0x35: ("v", "ʋ"),
+    0x36: ("ś", "s"), 0x37: ("ṣ", "s"), 0x38: ("s", "s"), 0x39: ("h", "ɦ"),
+}
+_MAI_NUKTA = {0x15: ("q", "q"), 0x16: ("k͟h", "x"), 0x17: ("ġ", "ɣ"),
+              0x1C: ("z", "z"), 0x21: ("ṛ", "ɽ"), 0x22: ("ṛh", "ɽʱ"),
+              0x2B: ("f", "f"), 0x2F: ("ẏ", "j")}
+# ऋ is ri, ipa rɪ: Wiktionary's Module:mai-IPA maps r̥ to rɪ.
+_MAI_V = {"a": ("a", _MAI_A), "aa": ("ā", "aː"), "i": ("i", "ɪ"),
+          "ii": ("ī", "iː"), "u": ("u", "ʊ"), "uu": ("ū", "uː"),
+          "r": ("ri", "rɪ"), "e": ("e", "eː"), "se": ("e", "e"),
+          "ai": ("ai", "əɪ̯"), "o": ("o", "oː"), "so": ("o", "o"),
+          "au": ("au", "əʊ̯"), "ae": ("ê", "æ"), "ao": ("ô", "ɔ")}
+# After a vowel an independent vowel is a glide (आइ aːi̯).
+_MAI_GLIDE = {"i": "i̯", "ii": "i̯", "u": "u̯", "uu": "u̯", "e": "e̯",
+              "se": "e̯", "o": "o̯", "so": "o̯"}
+_MAI_INDEP = {0x05: "a", 0x06: "aa", 0x07: "i", 0x08: "ii", 0x09: "u",
+              0x0A: "uu", 0x0B: "r", 0x0F: "e", 0x0E: "se", 0x10: "ai",
+              0x13: "o", 0x12: "so", 0x14: "au", 0x0D: "ae", 0x11: "ao"}
+_MAI_SIGN = {0x3E: "aa", 0x3F: "i", 0x40: "ii", 0x41: "u", 0x42: "uu",
+             0x43: "r", 0x47: "e", 0x46: "se", 0x48: "ai", 0x4B: "o",
+             0x4A: "so", 0x4C: "au", 0x45: "ae", 0x49: "ao"}
+_MAI_NASAL_OF = _NE_NASAL_OF
+_MAI_NASAL_IPA = {"ṅ": "ŋ", "ñ": "ɲ", "ṇ": "ɳ", "n": "n", "m": "m"}
+_MAI_TOKEN = _NE_TOKEN
+_MAI_TILDE = {"a": "ã", "e": "ẽ", "i": "ĩ", "o": "õ", "u": "ũ"}
+_MAI_SONORANT = ("r", "l", "y", "v")
+
+
+@dataclass
+class _MaiSeg:
+    kind: str                 # C consonant, V independent vowel, N mark
+    iso: str = ""
+    ipa: str = ""
+    letter: str = ""          # a consonant's plain ISO letter
+    vowel: str | None = None  # a consonant's vowel: a (inherent) ... or None
+    inherent: bool = False
+    weak: bool = False        # the inherent vowel is said weak (ᵊ)
+    cluster: bool = False     # member of a conjunct after the first
+    mark: str = ""            # N: can, anu or vis
+    ks: bool = False          # क्ष said as one sound
+
+
+def _mai_parse(word: str) -> list[_MaiSeg]:
+    segs: list[_MaiSeg] = []
+    chars = [c for c in word if c not in ZW]
+    i, n = 0, len(chars)
+    after_virama = False
+    while i < n:
+        c = chars[i]
+        o = ord(c) - 0x900
+        if o in _MAI_C or o in _NE_PRECOMPOSED:
+            if o in _NE_PRECOMPOSED:
+                o = _NE_PRECOMPOSED[o]
+                iso, ipa = _MAI_NUKTA[o]
+            else:
+                iso, ipa = _MAI_C[o]
+            i += 1
+            if i < n and ord(chars[i]) - 0x900 == NUKTA_SIGN:
+                if o not in _MAI_NUKTA:
+                    raise CannotRead(f"{word}: no Maithili letter {c}+nukta")
+                iso, ipa = _MAI_NUKTA[o]
+                i += 1
+            seg = _MaiSeg("C", iso, ipa, iso, cluster=after_virama)
+            if i < n and ord(chars[i]) - 0x900 == VIRAMA:
+                i += 1
+                seg.vowel = None
+                after_virama = True
+            else:
+                after_virama = False
+                if i < n and (ord(chars[i]) - 0x900) in _MAI_SIGN:
+                    seg.vowel = _MAI_SIGN[ord(chars[i]) - 0x900]
+                    i += 1
+                else:
+                    seg.vowel, seg.inherent = "a", True
+            segs.append(seg)
+            continue
+        after_virama = False
+        if o in _MAI_INDEP:
+            segs.append(_MaiSeg("V", vowel=_MAI_INDEP[o]))
+        elif o == ANUSVARA:
+            segs.append(_MaiSeg("N", mark="anu"))
+        elif o == CANDRABINDU:
+            segs.append(_MaiSeg("N", mark="can"))
+        elif o == VISARGA:
+            segs.append(_MaiSeg("N", mark="vis"))
+        else:
+            raise CannotRead(f"{word}: {c!r} is not read in Maithili")
+        i += 1
+    # क्ष is said as one sound.
+    out: list[_MaiSeg] = []
+    for s in segs:
+        p = out[-1] if out else None
+        if s.kind == "C" and p and p.kind == "C" and p.vowel is None \
+                and (p.letter, s.letter) == ("k", "ṣ"):
+            p.iso = p.letter = "kṣ"
+            p.ipa, p.ks = "t͡ɕʰ", True
+            p.vowel, p.inherent = s.vowel, s.inherent
+            continue
+        out.append(s)
+    return out
+
+
+def _mai_keeps_final(segs: list[_MaiSeg], hint: str | None) -> str:
+    """How the word's final inherent vowel is said: "" not at all, "w" weak,
+    "a" whole."""
+    if hint is not None:
+        return "a" if hint.endswith("a") else ""
+    last = segs[-1]
+    if len(segs) == 1:
+        return "a"                      # one consonant letter: कहि क
+    if last.cluster and last.letter in _MAI_SONORANT:
+        return "w"                      # मित्र: a cluster that needs a vowel
+    return ""
+
+
+def _mai_nasalise(iso: list[str], ipa: list[str], at_iso: int, at_ipa: int,
+                  plain: str | None) -> None:
+    """A chandrabindu or an anusvara said on the vowel written at iso[at_iso]
+    and ipa[at_ipa]."""
+    s = ipa[at_ipa]
+    if s.endswith("̯") and len(s) == 2:   # a glide
+        ipa[at_ipa] = s + "\u0303"
+    elif s.endswith("̯"):             # a diphthong: both halves
+        ipa[at_ipa] = s[0] + "̃" + s[1:] + "̃"
+    elif s.endswith("ː"):
+        ipa[at_ipa] = s[:-1] + "̃ː"
+    else:
+        ipa[at_ipa] = s + "̃"
+    v = iso[at_iso]
+    if v in ("ai", "au"):
+        iso[at_iso] = v[0] + "̃" + v[1:]
+    elif v == "ri":
+        iso[at_iso] = v + "m̐"
+    else:
+        iso[at_iso] = v + "̃"
+    iso[at_iso] = unicodedata.normalize("NFC", iso[at_iso])
+
+
+def _mai_word(word: str, hint: str | None) -> tuple[str, str]:
+    segs = _mai_parse(word)
+    if not segs:
+        return "", ""
+    last = segs[-1]
+    if last.kind == "C" and last.inherent:
+        keep = _mai_keeps_final(segs, hint)
+        if keep != "a":
+            last.weak = keep == "w"
+            if keep == "":
+                last.vowel, last.inherent = None, False
+    # Medial: where Hindi drops an inherent vowel (between two syllables,
+    # right to left, not in a conjunct) it is said weak, or dropped when
+    # _MAI_WEAK_MEDIAL is off; before r l y v it is always weak.
+    for k in range(len(segs) - 2, 0, -1):
+        s, p, n = segs[k], segs[k - 1], segs[k + 1]
+        if s.kind != "C" or not s.inherent or s.cluster:
+            continue
+        if not (p.kind in ("V", "N") or (p.kind == "C" and p.vowel is not None)):
+            continue
+        # A weak vowel counts as dropped for the syllable before it, as in
+        # Hindi's right-to-left rule (बुझलहुँ bʊd͡ʑʱəlᵊɦʊ̃).
+        if n.kind != "C" or n.vowel is None or n.weak:
+            continue
+        if hint is not None and (_ne_fold(s.iso) + "a" + _ne_fold(n.iso)
+                                 in _ne_fold(hint)):
+            continue
+        if n.letter in _MAI_SONORANT or _MAI_WEAK_MEDIAL:
+            s.weak = True
+        else:
+            s.vowel, s.inherent = None, False
+    iso: list[str] = []
+    ipa: list[str] = []
+    vow: tuple[int, int, str | None] | None = None   # the last vowel said
+    for k, s in enumerate(segs):
+        nxt = segs[k + 1] if k + 1 < len(segs) else None
+        prv = segs[k - 1] if k else None
+        if s.kind == "C":
+            i_iso, i_ipa = s.iso, s.ipa
+            if s.vowel is None and nxt is not None and nxt.kind == "C":
+                if s.letter == "ś" and nxt.letter in ("c", "ch"):
+                    i_ipa = "ɕ"
+                elif s.letter == "ṣ" and nxt.letter in ("ṭ", "ṭh"):
+                    i_ipa = "ʂ"
+                elif s.letter == "ṣ" and nxt.letter == "p":
+                    i_ipa = "ɸ"
+            if s.letter == "y" and s.cluster and prv is not None and \
+                    prv.letter == "h":
+                i_ipa = "ʑ"
+            if s.ks and vow is not None:
+                i_ipa = "t̚" + i_ipa
+            # A doubled consonant is said doubled; its first half is not
+            # aspirated (ठ्ठ ṭṭh).
+            if nxt is not None and nxt.kind == "C" and s.vowel is None \
+                    and nxt.letter == s.letter:
+                i_iso = i_iso.rstrip("h") if len(i_iso) > 1 and \
+                    i_iso.endswith("h") else i_iso
+                i_ipa = i_ipa.rstrip("ʰʱ")
+            iso.append(i_iso)
+            ipa.append(i_ipa)
+            vow = None
+            if s.vowel is not None:
+                v_iso, v_ipa = _MAI_V[s.vowel]
+                if s.weak and s.inherent:
+                    v_ipa = "ᵊ"
+                iso.append(v_iso)
+                ipa.append(v_ipa)
+                vow = (len(iso) - 1, len(ipa) - 1,
+                       None if s.inherent else v_iso)
+        elif s.kind == "V":
+            v_iso, v_ipa = _MAI_V[s.vowel]
+            after_vowel = prv is not None and (
+                prv.kind == "V" or (prv.kind == "C" and prv.vowel is not None))
+            if after_vowel and s.vowel in _MAI_GLIDE:
+                v_ipa = _MAI_GLIDE[s.vowel]
+            iso.append(v_iso)
+            ipa.append(v_ipa)
+            vow = (len(iso) - 1, len(ipa) - 1, v_iso)
+        else:
+            if s.mark == "vis":
+                iso.append("ḥ")
+                ipa.append("h")
+                continue
+            # After a long vowel an anusvara only nasalises it; after a
+            # short one it is the next stop's nasal.
+            long_before = vow is not None and vow[2] in (
+                "ā", "ī", "ū", "e", "ai", "o", "au")
+            before_stop = nxt is not None and nxt.kind == "C" and \
+                nxt.letter in _MAI_NASAL_OF and not long_before
+            if s.mark == "anu" and before_stop:
+                nas = _MAI_NASAL_OF[nxt.letter]
+                iso.append(nas)
+                ipa.append(_MAI_NASAL_IPA[nas])
+            elif vow is None:
+                iso.append("ṁ" if s.mark == "anu" else "m̐")
+            elif s.mark == "anu":
+                # the IPA nasalises the vowel; the reading writes ṁ
+                _mai_nasalise(["x"], ipa, 0, vow[1], vow[2])
+                iso.append("ṁ")
+            else:
+                _mai_nasalise(iso, ipa, vow[0], vow[1], vow[2])
+    return "".join(iso), "".join(ipa)
+
+
+def maithili(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by Devanagari's letters and the rules
+    in the section header. [hint] is the text typed in Latin letters, word
+    for word; it decides only whether each word's final schwa, and a medial
+    one, is said whole. Raises CannotRead on a letter that is not Devanagari
+    or that Maithili does not use."""
+    text = unicodedata.normalize("NFC", text)
+    tokens = _MAI_TOKEN.findall(text)
+    dev = [t for t in tokens if "ऀ" <= t[0] <= "ॿ"
+           and t[0] not in "।॥" and not t[0].isdigit()]
+    hints = _ne_hint_words(dev, hint)
+    reading: list[str] = []
+    ipa: list[str] = []
+    k = 0
+    for t in tokens:
+        if t in ("।", "॥"):
+            reading.append(".")
+        elif t[0].isdigit():
+            reading.append("".join(str(int(d)) for d in t))
+        elif t[0].isspace():
+            reading.append(" ")
+            ipa.append(" ")
+        elif t[0].isalpha() or "ऀ" <= t[0] <= "ॿ":
+            if not (t[0].isalpha() and "ऀ" <= t[0] <= "ॿ") and \
+                    not unicodedata.category(t[0]).startswith("M"):
+                raise CannotRead(f"{t!r} is not Maithili Devanagari")
+            r, i = _mai_word(t, hints[k] if hints else None)
+            k += 1
+            reading.append(r)
+            ipa.append(i)
+        else:
+            reading.append(QUOTES.get(t, DANDA.get(t, t)))
+    return Transcription(
+        unicodedata.normalize("NFC", "".join(reading).strip()),
+        unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
+        not hint or bool(hints))
+
+
+# --- Konkani (kok) -----------------------------------------------------------
+
+# Konkani (kok) in Devanagari, the deck script: the reading in ISO 15919's
+# letters as the decks write it, and broad IPA. Kannada and Malayalam are
+# secondary scripts of Konkani: there is no engine for them, a card carries
+# the Kannada spelling of a word only as a sourced second spelling. Sources
+# (CC BY-SA, read 2026-12-06): en.wikipedia.org "Konkani language"
+# (Phonology: vowel and consonant tables, the notes on length, deletion and
+# stress, and the Alphabet table) and en.wiktionary.org Konkani entries
+# (pronunciations: केळें [kɛɭɛ̃], कुंकळी, आकाश, अक्खो). Wiktionary has no
+# Module:kok-IPA (the page does not exist), and its entries are written by
+# hand and differ from one another (ə or ɵ, ɑː or a), so the tables of
+# Wikipedia decide and the entries are used only to check a value.
+#
+#   Vowels: nine oral vowels, each with a nasal partner (Wikipedia): i e ɛ
+#     ɵ ʌ a ɔ o u (and æ in brackets). Vowel length is not phonemic
+#     ("monosyllabic vowels long, others short"), so the IPA writes no
+#     length mark and the reading keeps ISO's length (ā ī ū). The inherent
+#     अ is ɵ, the close-mid central vowel that Wikipedia calls "one of the
+#     most distinguishing features", used instead of the schwa of Hindustani
+#     and Marathi (_KOK_A is the one place to change it). ए े is e and the
+#     short sign ॆ (ऎ) is ɛ; ओ ो is o and the short sign ॊ (ऒ) is ɔ; ऑ ॉ is
+#     ɔ; ऍ ॅ ॲ is æ; ऐ ai, औ au; ऋ ru. The reading keeps ISO's pairs: े ē ॆ e,
+#     ो ō ॊ o, ॉ ô, ॅ ê. The alternation of open-mid and close-mid vowels
+#     (Wikipedia: before a close or close-mid vowel, "opaque due to vowel
+#     deletion") and ʌ as a phoneme apart from ɵ are not modelled: a word
+#     is read from its letters, and the card's spelling must carry ॆ or ॊ
+#     where a word is said open. A vowel after a vowel is a hiatus, with no
+#     glide (Wikipedia gives none).
+#   Nasalisation: a chandrabindu and an anusvara both nasalise the vowel
+#     before them (कशें kaśēṁ, येतां yētāṁ), as Konkani writes a nasal vowel
+#     with ं (Wikipedia: "different types of nasal vowels are a special
+#     feature"). So, unlike Hindi or Maithili, an anusvara before a stop is
+#     NOT turned into the stop's nasal consonant (कोंकणी kōṁkṇī, kõkɳi).
+#     Wiktionary's कुंकळी has kuŋ.kə.ɭ̆iː, which does: the one entry that
+#     disagrees, and a point for a native speaker. The reading writes ṁ for
+#     ं and m̐ for ँ (ISO's letters; the validator takes no tilded letter in
+#     a reading).
+#   Consonants (Wikipedia's table, with its symbols): stops and affricates in
+#     four series, plain and murmured (क ख ग घ, ट ठ ड ढ, त थ द ध dental
+#     t̪ t̪ʰ d̪ d̪ʱ, प फ ब भ); ङ ŋ ञ ɲ ण ɳ न n म m; the table has TWO
+#     affricate series, alveolar t͡s d͡z and (alveolo-)palatal t͡ɕ d͡ʑ, but says
+#     nothing of which letter is which and Devanagari has only च छ ज झ.
+#     CONVENTION: च छ ज झ are the palatal series t͡ɕ t͡ɕʰ d͡ʑ d͡ʑʱ (the series
+#     the other eastern Indo-Aryan engines use), never t͡ʃ d͡ʒ and never t͡s
+#     d͡z. The usual description, t͡s d͡z before a back vowel, is not in the
+#     sources and is a point for a phonetician. श and ष are both ɕ (the
+#     table has ɕ, and no ʂ), स is s (the table writes s̪); य j, र ɾ, ल l,
+#     व ʋ, ह h. ळ is ɭ (Wiktionary's [kɛɭɛ̃]; Wikipedia's table has the
+#     retroflex lateral flap 𝼈, a letter the validator does not take, and
+#     Wiktionary's ɭ̆ for the same sound in कुंकळी): the reading is ḷ. ड़ ढ़
+#     are ɽ ɽʱ; क़ ख़ ग़ ज़ फ़ are q x ɣ z f.
+#     Murmured sonorants: म्ह न्ह ण्ह व्ह ल्ह र्ह (a sonorant, a halant and ह)
+#     are said as one murmured sound, mʱ nʱ ɳʱ ʋʱ lʱ ɾʱ (all in Wikipedia's
+#     table), read mh nh ṇh vh lh rh. Every other conjunct is its letters one
+#     after the other (क्ष is k then ɕ, ज्ञ is d͡ʑ then ɲ), a doubled one
+#     doubled, its first half unaspirated (अक्खो is ɵkkʰo). Wikipedia's
+#     palatalisation of obstruents and the rarity of aspirates inside a word
+#     are not modelled.
+#   Schwa: "vowels are deleted in medial syllables between consonants that
+#     are not in clusters" (Wikipedia), so a medial inherent vowel between
+#     two syllables is dropped, right to left, never in a conjunct and never
+#     from the first syllable (the Hindi rule). A word-final inherent vowel
+#     is not said (नाव nāv), except in a word of one consonant letter and
+#     after a conjunct (मित्र mit̪rɵ). Wikipedia does not say the final
+#     one is dropped and Konkani words mostly end in a written vowel, so the
+#     consonant-final words are few; a point for a native speaker. A hint
+#     (the word typed in Latin letters) that ends in a keeps the final one,
+#     and a hint that types a medial a keeps it. Not marked: stress
+#     (Wikipedia: "predictable, non-phonemic"), and accent signs.
+#   The reading: च c, छ ch, श ś, ष ṣ, ण ṇ, ळ ḷ, व v, ऋ ru; a vowel sign has
+#     its ISO letter (see above); an anusvara is ṁ, a chandrabindu m̐, a
+#     visarga ḥ; the avagraha ऽ is an apostrophe, silent in the IPA.
+
+_KOK_A = "ɵ"
+_KOK_C = {
+    0x15: ("k", "k"), 0x16: ("kh", "kʰ"), 0x17: ("g", "ɡ"),
+    0x18: ("gh", "ɡʱ"), 0x19: ("ṅ", "ŋ"),
+    0x1A: ("c", "t͡ɕ"), 0x1B: ("ch", "t͡ɕʰ"), 0x1C: ("j", "d͡ʑ"),
+    0x1D: ("jh", "d͡ʑʱ"), 0x1E: ("ñ", "ɲ"),
+    0x1F: ("ṭ", "ʈ"), 0x20: ("ṭh", "ʈʰ"), 0x21: ("ḍ", "ɖ"),
+    0x22: ("ḍh", "ɖʱ"), 0x23: ("ṇ", "ɳ"),
+    0x24: ("t", "t̪"), 0x25: ("th", "t̪ʰ"), 0x26: ("d", "d̪"),
+    0x27: ("dh", "d̪ʱ"), 0x28: ("n", "n"),
+    0x2A: ("p", "p"), 0x2B: ("ph", "pʰ"), 0x2C: ("b", "b"),
+    0x2D: ("bh", "bʱ"), 0x2E: ("m", "m"),
+    0x2F: ("y", "j"), 0x30: ("r", "ɾ"), 0x32: ("l", "l"), 0x33: ("ḷ", "ɭ"),
+    0x35: ("v", "ʋ"),
+    0x36: ("ś", "ɕ"), 0x37: ("ṣ", "ɕ"), 0x38: ("s", "s"), 0x39: ("h", "h"),
+}
+_KOK_NUKTA = {0x15: ("q", "q"), 0x16: ("k͟h", "x"), 0x17: ("ġ", "ɣ"),
+              0x1C: ("z", "z"), 0x21: ("ṛ", "ɽ"), 0x22: ("ṛh", "ɽʱ"),
+              0x2B: ("f", "f"), 0x2F: ("ẏ", "j")}
+# A sonorant before a halant and ह is one murmured sound.
+_KOK_MURMURED = {"m": "mʱ", "n": "nʱ", "ṇ": "ɳʱ", "v": "ʋʱ", "l": "lʱ",
+                 "r": "ɾʱ"}
+# Vowel name to (reading, IPA).
+_KOK_V = {"a": ("a", _KOK_A), "aa": ("ā", "a"), "i": ("i", "i"),
+          "ii": ("ī", "i"), "u": ("u", "u"), "uu": ("ū", "u"),
+          "r": ("ru", "ru"), "e": ("ē", "e"), "se": ("e", "ɛ"),
+          "ai": ("ai", "ai"), "o": ("ō", "o"), "so": ("o", "ɔ"),
+          "au": ("au", "au"), "ae": ("ê", "æ"), "ao": ("ô", "ɔ")}
+_KOK_INDEP = {0x05: "a", 0x06: "aa", 0x07: "i", 0x08: "ii", 0x09: "u",
+              0x0A: "uu", 0x0B: "r", 0x0F: "e", 0x0E: "se", 0x10: "ai",
+              0x13: "o", 0x12: "so", 0x14: "au", 0x0D: "ae", 0x11: "ao",
+              0x72: "ae"}
+_KOK_SIGN = {0x3E: "aa", 0x3F: "i", 0x40: "ii", 0x41: "u", 0x42: "uu",
+             0x43: "r", 0x47: "e", 0x46: "se", 0x48: "ai", 0x4B: "o",
+             0x4A: "so", 0x4C: "au", 0x45: "ae", 0x49: "ao"}
+_KOK_TOKEN = _NE_TOKEN
+
+
+@dataclass
+class _KokSeg:
+    kind: str                 # C consonant, V independent vowel, N mark
+    iso: str = ""
+    ipa: str = ""
+    letter: str = ""          # a consonant's plain ISO letter
+    vowel: str | None = None  # a consonant's vowel: a (inherent) ... or None
+    inherent: bool = False
+    cluster: bool = False     # member of a conjunct after the first
+    mark: str = ""            # N: can, anu, vis or avag
+
+
+def _kok_parse(word: str) -> list[_KokSeg]:
+    segs: list[_KokSeg] = []
+    chars = [c for c in word if c not in ZW]
+    i, n = 0, len(chars)
+    after_virama = False
+    while i < n:
+        c = chars[i]
+        o = ord(c) - 0x900
+        if o in _KOK_C or o in _NE_PRECOMPOSED:
+            if o in _NE_PRECOMPOSED:
+                o = _NE_PRECOMPOSED[o]
+                iso, ipa = _KOK_NUKTA[o]
+            else:
+                iso, ipa = _KOK_C[o]
+            i += 1
+            if i < n and ord(chars[i]) - 0x900 == NUKTA_SIGN:
+                if o not in _KOK_NUKTA:
+                    raise CannotRead(f"{word}: no Konkani letter {c}+nukta")
+                iso, ipa = _KOK_NUKTA[o]
+                i += 1
+            seg = _KokSeg("C", iso, ipa, iso, cluster=after_virama)
+            if i < n and ord(chars[i]) - 0x900 == VIRAMA:
+                i += 1
+                seg.vowel = None
+                after_virama = True
+            else:
+                after_virama = False
+                if i < n and (ord(chars[i]) - 0x900) in _KOK_SIGN:
+                    seg.vowel = _KOK_SIGN[ord(chars[i]) - 0x900]
+                    i += 1
+                else:
+                    seg.vowel, seg.inherent = "a", True
+            segs.append(seg)
+            continue
+        after_virama = False
+        if o in _KOK_INDEP:
+            segs.append(_KokSeg("V", vowel=_KOK_INDEP[o]))
+        elif o == ANUSVARA:
+            segs.append(_KokSeg("N", mark="anu"))
+        elif o == CANDRABINDU:
+            segs.append(_KokSeg("N", mark="can"))
+        elif o == VISARGA:
+            segs.append(_KokSeg("N", mark="vis"))
+        elif o == AVAGRAHA:
+            segs.append(_KokSeg("N", mark="avag"))
+        else:
+            raise CannotRead(f"{word}: {c!r} is not read in Konkani")
+        i += 1
+    # A sonorant, a halant and ह: one murmured sound (म्ह, न्ह, ल्ह ...).
+    out: list[_KokSeg] = []
+    for s in segs:
+        p = out[-1] if out else None
+        if s.kind == "C" and s.letter == "h" and p and p.kind == "C" \
+                and p.vowel is None and p.letter in _KOK_MURMURED:
+            p.ipa = _KOK_MURMURED[p.letter]
+            p.iso = p.letter = p.letter + "h"
+            p.vowel, p.inherent = s.vowel, s.inherent
+            continue
+        out.append(s)
+    return out
+
+
+def _kok_word(word: str, hint: str | None) -> tuple[str, str]:
+    segs = _kok_parse(word)
+    if not segs:
+        return "", ""
+    last = segs[-1]
+    if last.kind == "C" and last.inherent:
+        if hint is not None:
+            keep = hint.endswith("a")
+        else:
+            keep = sum(s.kind == "C" for s in segs) == 1 or last.cluster
+        if not keep:
+            last.vowel, last.inherent = None, False
+    # Medial: between two syllables, right to left, not in a conjunct, and
+    # not from the first syllable (the Hindi rule; see the section header).
+    for k in range(len(segs) - 2, 0, -1):
+        s, p, n = segs[k], segs[k - 1], segs[k + 1]
+        if s.kind != "C" or not s.inherent or s.cluster:
+            continue
+        if not (p.kind in ("V", "N") or (p.kind == "C" and p.vowel is not None)):
+            continue
+        if n.kind != "C" or n.vowel is None:
+            continue
+        if hint is not None and (_ne_fold(s.iso) + "a" + _ne_fold(n.iso)
+                                 in _ne_fold(hint)):
+            continue
+        s.vowel, s.inherent = None, False
+    iso: list[str] = []
+    ipa: list[str] = []
+    vow: int | None = None                 # the last vowel said, in ipa
+    for k, s in enumerate(segs):
+        nxt = segs[k + 1] if k + 1 < len(segs) else None
+        if s.kind == "C":
+            i_iso, i_ipa = s.iso, s.ipa
+            # A doubled consonant is said doubled; its first half is not
+            # aspirated (ख्ख kkh).
+            if nxt is not None and nxt.kind == "C" and s.vowel is None \
+                    and nxt.letter == s.letter:
+                if len(i_iso) > 1 and i_iso.endswith("h"):
+                    i_iso = i_iso[:-1]
+                i_ipa = i_ipa.rstrip("ʰʱ")
+            iso.append(i_iso)
+            ipa.append(i_ipa)
+            vow = None
+            if s.vowel is not None:
+                v_iso, v_ipa = _KOK_V[s.vowel]
+                iso.append(v_iso)
+                ipa.append(v_ipa)
+                vow = len(ipa) - 1
+        elif s.kind == "V":
+            v_iso, v_ipa = _KOK_V[s.vowel]
+            iso.append(v_iso)
+            ipa.append(v_ipa)
+            vow = len(ipa) - 1
+        elif s.mark == "vis":
+            iso.append("ḥ")
+            ipa.append("h")
+            vow = None
+        elif s.mark == "avag":
+            iso.append("'")
+        else:
+            iso.append("ṁ" if s.mark == "anu" else "m̐")
+            if vow is not None:
+                v = ipa[vow]
+                # a diphthong is nasal in both halves
+                ipa[vow] = "".join(ch + "̃" for ch in v) \
+                    if v in ("ai", "au") else v + "̃"
+    return "".join(iso), "".join(ipa)
+
+
+def konkani(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by Devanagari's letters and the rules
+    in the section header. [hint] is the text typed in Latin letters, word
+    for word; it decides only whether each word's final inherent vowel, and
+    a medial one, is said. Raises CannotRead on a letter that is not
+    Devanagari or that Konkani does not use."""
+    text = unicodedata.normalize("NFC", text)
+    tokens = _KOK_TOKEN.findall(text)
+    dev = [t for t in tokens if "ऀ" <= t[0] <= "ॿ"
+           and t[0] not in "।॥" and not t[0].isdigit()]
+    hints = _ne_hint_words(dev, hint)
+    reading: list[str] = []
+    ipa: list[str] = []
+    k = 0
+    for t in tokens:
+        if t in ("।", "॥"):
+            reading.append(".")
+        elif t[0].isdigit():
+            reading.append("".join(str(int(d)) for d in t))
+        elif t[0].isspace():
+            reading.append(" ")
+            ipa.append(" ")
+        elif t[0].isalpha() or "ऀ" <= t[0] <= "ॿ":
+            if not (t[0].isalpha() and "ऀ" <= t[0] <= "ॿ") and \
+                    not unicodedata.category(t[0]).startswith("M"):
+                raise CannotRead(f"{t!r} is not Konkani Devanagari")
+            r, i = _kok_word(t, hints[k] if hints else None)
+            k += 1
+            reading.append(r)
+            ipa.append(i)
+        else:
+            reading.append(QUOTES.get(t, DANDA.get(t, t)))
+    return Transcription(
+        unicodedata.normalize("NFC", "".join(reading).strip()),
+        unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
+        not hint or bool(hints))
+
+
+# --- Odia --------------------------------------------------------------------
+
+# Odia (or) in the Odia script (U+0B00, the ISCII layout): the reading in
+# letters based on ISO 15919 (not strictly it), and broad IPA. The engine's
+# conventions stand (ଯ is j, ଁ nasalises the vowel); the 30 phrasebook and
+# first-words cards that predate the engine are regenerated from it.
+# Sources (all
+# CC BY-SA, read 2026-12-04): en.wikipedia.org "Odia language" (Phonology;
+# "Odia phonology" redirects there) and en.wiktionary.org Odia entries
+# (pronunciations, read through kaikki.org: about 2,000 words with an IPA).
+#
+#   Vowels: six in speech, ɔ a i u e o; length is not contrastive, so ି ୀ
+#     and ୁ ୂ are one quality each in the IPA while the reading keeps ISO's
+#     length (i ī u ū). ଅ is ɔ (written a), ଆ a (ā), ଐ ɔi (ai), ଔ ɔu (au),
+#     ଋ ୃ ru (Wiktionary: କୃଷ୍ଣ kɾusɳɔ), ୠ the same. A vowel after a vowel
+#     is its own syllable with no glide (ପୁଅ puɔ, ଓଡ଼ିଆ oɽia).
+#   The inherent vowel ɔ is KEPT, medially and at the end of a word:
+#     Wikipedia says final vowels are pronounced in standard Odia (ଫୁଲ pʰulɔ,
+#     where Bengali has pʰul) and every Wiktionary entry keeps the medial
+#     ones too (ନମସ୍କାର n̪ɔmɔskaɾɔ, ଘର ɡʱɔɾɔ, ହାତ hat̪ɔ), also after a
+#     conjunct (ଲକ୍ଷ lɔksɔ). So there is no schwa-deletion rule here, unlike
+#     Hindi or Nepali. Fast speech does drop some (a heuristic that would
+#     need a native speaker); a hint that types the word without an a
+#     (`ghar`) drops it, and the hint is how a card records such a word.
+#   Consonants (Wikipedia's table, Wiktionary's symbols): stops and affricates
+#     in five series with breathy ɡʱ d͡ʒʱ ɖʱ d̪ʱ bʱ; ଚ t͡ʃ, ଛ t͡ʃʰ, ଜ and ଯ d͡ʒ
+#     (ଯ is not a glide in Odia: ଯୁଗ d͡ʒuɡɔ; the glide is ୟ j); ତ ଥ ଦ ଧ ନ
+#     are dental (t̪ t̪ʰ d̪ d̪ʱ n̪, the dental sign as Wiktionary writes it);
+#     ଣ is ɳ (a phoneme in Wikipedia's table); ଞ is written n̪ in every
+#     Wiktionary entry (ପାଞ୍ଚ pan̪t͡ʃɔ): Odia has no palatal nasal phoneme
+#     there, and a native speaker should confirm; ଙ ŋ; ଲ l and ଳ ɭ are
+#     distinct; ର ɾ (Wikipedia: r~ɾ); ଶ ଷ ସ are all s, as in every Wiktionary
+#     entry (Wikipedia lists ʃ~ɕ and ʂ in brackets, kept in some clusters,
+#     which the engine does not model); ହ is ɦ (Wikipedia; Wiktionary writes
+#     h for the same entries) and the visarga ଃ is h (ଦୁଃଖ d̪uhkʰɔ); ବ b and
+#     ୱ ଵ w (ଦ୍ୱୀପ d̪wipɔ, ସ୍ୱର swɔɾɔ); ଡ଼ ɽ and ଢ଼ ɽʱ (ଓଡ଼ିଆ, ପଢ଼ିବା), written
+#     with the nukta after ଡ ଢ or as the precomposed letters; ୟ j.
+#   Conjuncts are said as their letters one after the other, a doubled one
+#     doubled (ତ୍ତ t̪t̪, ଣ୍ଣ ɳɳ): ୍ୟ is j (ସଂଖ୍ୟା sɔ̃kʰja, ଧନ୍ୟ d̪ʱɔn̪jɔ), ୍ବ b,
+#     ୍ୱ w, ୍ର ɾ, ଜ୍ଞ d͡ʒn̪ (ଜ୍ଞାନ d͡ʒn̪an̪ɔ), କ୍ଷ ks (ଶିକ୍ଷା siksa). A word
+#     that STARTS with କ୍ଷ is kʰj (କ୍ଷମା kʰjɔma): Wiktionary has that one
+#     word only, so it is a guess for the rest. A final hasanta leaves a
+#     bare consonant (ଭୁଲ୍ bʱul).
+#   Nasal marks: a chandrabindu ଁ and an anusvara ଂ both nasalise the vowel
+#     before them (ମୁଁ mũ, ହଁ hɔ̃, ସଂସ୍କୃତ sɔ̃skɾut̪ɔ, ସ୍ୱୟଂ swɔjɔ̃), as every
+#     Wiktionary entry has it. Wikipedia also says nasals assimilate in
+#     place before a stop and gives ଏବଂ as ebɔŋ; Wiktionary has ebɔ̃. The
+#     engine follows Wiktionary's entries: a point for a native speaker.
+#   Not modelled: stress, the variants of ଶ ଷ, h-deletion, and the vowel
+#     ɛ that Wikipedia hears for e or for ya.
+#   The reading: ଅ a, ଆ ā, ଇ i, ଈ ī, ଉ u, ଊ ū, ଋ ୃ ru, ଏ ୍ େ e, ଐ ai, ଓ o,
+#     ଔ au; ଖ kh ଘ gh ଙ ṅ ଚ c ଛ ch ଝ jh ଞ ñ ଟ ṭ ଠ ṭh ଡ ḍ ଢ ḍh ଣ ṇ ଥ th ଧ dh
+#     ଫ ph ଭ bh ଶ ś ଷ ṣ ଳ ḷ ଡ଼ ṛ ଢ଼ ṛh; ଯ j, ୟ y, ବ b, ୱ w, ଵ v (not
+#     ISO's own for ଯ); ଁ is ĩ ũ and so on where the vowel has a tilde and
+#     m̐ otherwise; ଂ is ṁ; ଃ is ḥ.
+
+_OR_C = {
+    0x15: ("k", "k"), 0x16: ("kh", "kʰ"), 0x17: ("g", "ɡ"),
+    0x18: ("gh", "ɡʱ"), 0x19: ("ṅ", "ŋ"),
+    0x1A: ("c", "t͡ʃ"), 0x1B: ("ch", "t͡ʃʰ"), 0x1C: ("j", "d͡ʒ"),
+    0x1D: ("jh", "d͡ʒʱ"), 0x1E: ("ñ", "n̪"),
+    0x1F: ("ṭ", "ʈ"), 0x20: ("ṭh", "ʈʰ"), 0x21: ("ḍ", "ɖ"),
+    0x22: ("ḍh", "ɖʱ"), 0x23: ("ṇ", "ɳ"),
+    0x24: ("t", "t̪"), 0x25: ("th", "t̪ʰ"), 0x26: ("d", "d̪"),
+    0x27: ("dh", "d̪ʱ"), 0x28: ("n", "n̪"),
+    0x2A: ("p", "p"), 0x2B: ("ph", "pʰ"), 0x2C: ("b", "b"),
+    0x2D: ("bh", "bʱ"), 0x2E: ("m", "m"),
+    0x2F: ("j", "d͡ʒ"), 0x30: ("r", "ɾ"), 0x32: ("l", "l"),
+    0x33: ("ḷ", "ɭ"), 0x35: ("v", "w"),
+    0x36: ("ś", "s"), 0x37: ("ṣ", "s"), 0x38: ("s", "s"), 0x39: ("h", "ɦ"),
+    0x5F: ("y", "j"), 0x71: ("w", "w"),
+}
+# The nukta forms: ଡ଼ ଢ଼ ଯ଼ (= ୟ). NFC splits the precomposed ଡ଼ ଢ଼ into the
+# letter and a nukta, so only the nukta is handled.
+_OR_NUKTA = {0x21: ("ṛ", "ɽ"), 0x22: ("ṛh", "ɽʱ"), 0x2F: ("y", "j")}
+# Vowel name to (reading, IPA).
+_OR_V = {"a": ("a", "ɔ"), "aa": ("ā", "a"), "i": ("i", "i"),
+         "ii": ("ī", "i"), "u": ("u", "u"), "uu": ("ū", "u"),
+         "r": ("ru", "ɾu"), "e": ("e", "e"), "ai": ("ai", "ɔi"),
+         "o": ("o", "o"), "au": ("au", "ɔu")}
+_OR_INDEP = {0x05: "a", 0x06: "aa", 0x07: "i", 0x08: "ii", 0x09: "u",
+             0x0A: "uu", 0x0B: "r", 0x60: "r", 0x0F: "e", 0x10: "ai",
+             0x13: "o", 0x14: "au"}
+_OR_SIGN = {0x3E: "aa", 0x3F: "i", 0x40: "ii", 0x41: "u", 0x42: "uu",
+            0x43: "r", 0x44: "r", 0x47: "e", 0x48: "ai", 0x4B: "o",
+            0x4C: "au"}
+_OR_TILDE = {"a": "ã", "e": "ẽ", "i": "ĩ", "o": "õ", "u": "ũ"}
+_OR_TOKEN = re.compile(
+    "[୦-୯]+|[଀-୥୰ୱ‌‍]+|[।॥]|\\s+|.", re.S)
+
+
+@dataclass
+class _OrSeg:
+    kind: str                 # C consonant, V independent vowel
+    iso: str = ""             # a consonant's reading letters
+    ipa: str = ""
+    letter: str = ""
+    vowel: str | None = None  # a consonant's vowel name, or None
+    inherent: bool = False
+    marks: list[str] = field(default_factory=list)   # can, anu, vis after it
+
+
+def _or_parse(word: str) -> list[_OrSeg]:
+    segs: list[_OrSeg] = []
+    chars = [c for c in word if c not in ZW]
+    i, n = 0, len(chars)
+    while i < n:
+        o = ord(chars[i]) - 0xB00
+        if o in _OR_C:
+            if o == 0x2F and i > 0 and \
+                    ord(chars[i - 1]) - 0xB00 == VIRAMA:
+                o = 0x5F   # ya-phala: ଯ after a virama reads like ୟ
+            iso, ipa = _OR_C[o]
+            c = chars[i]
+            i += 1
+            if i < n and ord(chars[i]) - 0xB00 == NUKTA_SIGN:
+                if o not in _OR_NUKTA:
+                    raise CannotRead(f"{word}: no Odia letter {c}+nukta")
+                iso, ipa = _OR_NUKTA[o]
+                i += 1
+            seg = _OrSeg("C", iso, ipa, iso)
+            if i < n and ord(chars[i]) - 0xB00 == VIRAMA:
+                i += 1
+            elif i < n and (ord(chars[i]) - 0xB00) in _OR_SIGN:
+                seg.vowel = _OR_SIGN[ord(chars[i]) - 0xB00]
+                i += 1
+            else:
+                seg.vowel, seg.inherent = "a", True
+            segs.append(seg)
+            continue
+        if o in _OR_INDEP:
+            segs.append(_OrSeg("V", vowel=_OR_INDEP[o]))
+        elif o in (0x01, 0x02, 0x03):
+            if not segs:
+                raise CannotRead(f"{word}: a nasal mark with no letter")
+            segs[-1].marks.append({1: "can", 2: "anu", 3: "vis"}[o])
+        else:
+            raise CannotRead(f"{word}: {chars[i]!r} is not read in Odia")
+        i += 1
+    # କ୍ଷ at the start of a word is kʰj (see the section header).
+    if len(segs) > 1 and segs[0].kind == "C" and segs[0].vowel is None and \
+            segs[0].letter == "k" and segs[1].kind == "C" and \
+            segs[1].letter == "ṣ":
+        segs[0].iso, segs[0].letter, segs[0].ipa = "kṣ", "kṣ", "kʰj"
+        segs[0].vowel, segs[0].inherent = segs[1].vowel, segs[1].inherent
+        segs[0].marks = segs[1].marks
+        del segs[1]
+    return segs
+
+
+def _or_render(segs: list[_OrSeg], dropped: set[int]) -> tuple[str, str]:
+    """The reading and IPA of [segs]; the inherent vowels at the indexes in
+    [dropped] are not said."""
+    iso: list[str] = []
+    ipa: list[str] = []
+    for k, s in enumerate(segs):
+        vow: tuple[str, str] | None = None
+        if s.kind == "C":
+            iso.append(s.iso)
+            ipa.append(s.ipa)
+            if s.vowel is not None and k not in dropped:
+                vow = _OR_V[s.vowel]
+        else:
+            vow = _OR_V[s.vowel]
+        if vow is not None:
+            iso.append(vow[0])
+            ipa.append(vow[1])
+        for m in s.marks:
+            if m == "vis":
+                iso.append("ḥ")
+                ipa.append("h")
+            elif vow is None:
+                iso.append("ṁ" if m == "anu" else "m̐")
+                ipa.append("ŋ" if m == "anu" else "")
+            else:
+                if m == "anu":
+                    iso[-1] = iso[-1] + "ṁ"
+                elif s.vowel in _OR_TILDE:
+                    iso[-1] = unicodedata.normalize(
+                        "NFC", iso[-1] + "\u0303")
+                else:
+                    iso[-1] = iso[-1] + "m̐"
+                ipa[-1] = ipa[-1] + "\u0303"
+    return "".join(iso), "".join(ipa)
+
+
+def _or_hint_words(n_words: int, hint: str | None) -> list[str]:
+    if not hint:
+        return []
+    words = re.findall(r"[^\W\d_]+", _ne_fold(hint))
+    return words if len(words) == n_words else []
+
+
+def _or_word(word: str, hint: str | None) -> tuple[str, str, bool]:
+    """The reading, the IPA and whether [hint] fitted. Every inherent vowel
+    is said unless the hint types the word without it: each way of dropping
+    some of them is read, and the one closest to the hint is kept."""
+    segs = _or_parse(word)
+    if not segs:
+        return "", "", True
+    keep_all = _or_render(segs, set())
+    if hint is None:
+        return keep_all[0], keep_all[1], True
+    slots = [k for k, s in enumerate(segs) if s.kind == "C" and s.inherent]
+    if len(slots) > 8:
+        return keep_all[0], keep_all[1], False
+    want = _ne_fold(hint)
+    best, best_score = keep_all, -1.0
+    for mask in range(1 << len(slots)):
+        drop = {slots[b] for b in range(len(slots)) if mask >> b & 1}
+        cand = _or_render(segs, drop)
+        score = difflib.SequenceMatcher(
+            None, _ne_fold(cand[0]), want).ratio()
+        if score > best_score:
+            best, best_score = cand, score
+    if best_score < 0.6:
+        return keep_all[0], keep_all[1], False
+    return best[0], best[1], True
+
+
+def odia(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by Odia's letters and the rules in
+    the section header. [hint] is the text typed in Latin letters, word for
+    word; it decides only which inherent vowels are not said. Raises
+    CannotRead on a letter that is not Odia."""
+    text = unicodedata.normalize("NFC", text)
+    text = "".join(c for c in text if c not in ZW)
+    tokens = _OR_TOKEN.findall(text)
+    odia_words = [t for t in tokens if "଀" <= t[0] <= "ୱ"
+                  and not "୦" <= t[0] <= "୯"]
+    hints = _or_hint_words(len(odia_words), hint)
+    reading: list[str] = []
+    ipa: list[str] = []
+    fitted = not hint or bool(hints)
+    k = 0
+    for t in tokens:
+        if t in ("।", "॥"):
+            reading.append(".")
+        elif "୦" <= t[0] <= "୯":
+            reading.append("".join(str(ord(d) - 0xB66) for d in t))
+        elif t[0].isspace():
+            reading.append(" ")
+            ipa.append(" ")
+        elif "଀" <= t[0] <= "ୱ":
+            r, i, ok = _or_word(t, hints[k] if hints else None)
+            k += 1
+            fitted = fitted and ok
+            reading.append(r)
+            ipa.append(i)
+        elif t.isalnum():
+            raise CannotRead(f"{t!r} is not Odia")
+        else:
+            reading.append(QUOTES.get(t, DANDA.get(t, t)))
+    return Transcription(
+        unicodedata.normalize("NFC", "".join(reading).strip()),
+        unicodedata.normalize("NFC", re.sub(" +", " ", "".join(ipa)).strip()),
+        fitted)
+
+# --- Sindhi (sd) -------------------------------------------------------------
+
+# Sindhi in Devanagari, in Perso-Arabic with its short vowels written, and in
+# the Latin reading the decks print. The Perso-Arabic target normally omits
+# the short vowels, so its spelling alone does not say how a word is read:
+# the reading is then the `hint` (the card's reading), and the IPA is
+# derived from it, as for Pashto. Three routes, one scheme:
+#   Devanagari target -> reading (by letters) -> IPA (from the reading)
+#   Perso-Arabic + hint -> the hint is the reading -> IPA
+#   Perso-Arabic, no hint -> read only if it carries harakat (best effort)
+#   Latin text -> its own reading -> IPA
+# The IPA is always made from the reading, so the three cannot disagree.
+#
+# Reading scheme (based on ISO 15919; never claimed to follow it strictly):
+#   vowels  a ə   ā ɑː   i ɪ   ī iː   u ʊ   ū uː   e eː   o oː   ai æː
+#           au ɔː   (ô ɔː for ऑ); a short a i u is short, never lengthened;
+#           e and o have no short partner in Sindhi, so they carry no macron
+#   plain   k g ṅ  c j ñ  ṭ ḍ ṇ  t d n  p b m  y r l v  s h  ṛ ɽ
+#   aspir.  kh gh  ch jh  ṭh ḍh ṇh  th dh nh  ph bh mh  lh  ṛh (a letter + h)
+#   implos. b̄ ɓ  d̄ ɗ  j̄ ʄ  ḡ ɠ   (ٻ ڏ ڄ ڳ, Devanagari ॿ ॾ ॼ ॻ)
+#   loans   ś ʃ  ṣ ʂ  z z  k͟h x  ġ ɣ  f f  q q  ' ʔ
+#   nasal   m̐ nasalises the vowel before it (ँ, ں); ṁ is the anusvara, which
+#           is the homorganic nasal (ṅ ñ ṇ n m) before a stop after a short
+#           vowel, and nasalises the vowel otherwise
+#   a doubled letter is a long (geminate) consonant: kk ṭṭh; a hyphen keeps
+#   two letters apart (a-i is a then i, ai is one vowel)
+# Devanagari: the inherent vowel is ə inside a word and is not said at the
+# end of a word (Sindhi words end in a written short vowel: उभणु); a
+# halanta before ह after म न ण ल makes the aspirated sonorant (माण्हू
+# māṇhū). Perso-Arabic harakat: fatha a, kasra i, damma u, with ي/و: kasra +
+# ي ī, damma + و ū, fatha + ي ai, fatha + و au; a bare ي or و after a
+# consonant is e or o; ا is ā; shadda doubles; ھ aspirates the letter before
+# it; ں nasalises; ء with a vowel is a hiatus.
+# IPA: broad, after en.wikipedia "Sindhi language" (Phonology): ɓ ɗ ʄ ɠ;
+# dental t̪ d̪; retroflex ʈ ɖ ɳ, flap ɽ; t͡ɕ d͡ʑ ɲ ŋ; ʋ; ɪ ʊ ə short, other
+# vowels with ː; the lengthening of a consonant after a short vowel is not
+# written. en.wiktionary Module:sd-IPA was not reachable. Text CC BY-SA.
+_SD_C = {
+    "k": "k", "kh": "kʰ", "g": "ɡ", "gh": "ɡʱ", "ṅ": "ŋ",
+    "c": "t͡ɕ", "ch": "t͡ɕʰ", "j": "d͡ʑ", "jh": "d͡ʑʱ", "ñ": "ɲ",
+    "ṭ": "ʈ", "ṭh": "ʈʰ", "ḍ": "ɖ", "ḍh": "ɖʱ", "ṇ": "ɳ", "ṇh": "ɳʱ",
+    "t": "t̪", "th": "t̪ʰ", "d": "d̪", "dh": "d̪ʱ", "n": "n", "nh": "nʱ",
+    "p": "p", "ph": "pʰ", "b": "b", "bh": "bʱ", "m": "m", "mh": "mʱ",
+    "b̄": "ɓ", "d̄": "ɗ", "j̄": "ʄ", "ḡ": "ɠ",
+    "y": "j", "r": "r", "l": "l", "lh": "lʱ", "v": "ʋ",
+    "ṛ": "ɽ", "ṛh": "ɽʱ",
+    "ś": "ʃ", "ṣ": "ʂ", "s": "s", "h": "h", "z": "z",
+    "k͟h": "x", "ġ": "ɣ", "f": "f", "q": "q", "'": "ʔ",
+}
+_SD_V = {"a": ("ə", ""), "ā": ("ɑ", "ː"), "i": ("ɪ", ""), "ī": ("i", "ː"),
+         "u": ("ʊ", ""), "ū": ("u", "ː"), "e": ("e", "ː"), "ē": ("e", "ː"),
+         "o": ("o", "ː"), "ō": ("o", "ː"), "ai": ("æ", "ː"),
+         "au": ("ɔ", "ː"), "ô": ("ɔ", "ː")}
+_SD_C = {unicodedata.normalize("NFC", k): v for k, v in _SD_C.items()}
+_SD_V = {unicodedata.normalize("NFC", k): v for k, v in _SD_V.items()}
+_SD_NASAL = ("m̐", "ṁ")
+_SD_NASAL = tuple(unicodedata.normalize("NFC", k) for k in _SD_NASAL)
+_SD_TOKEN = re.compile("|".join(
+    re.escape(k) for k in sorted(
+        [*_SD_C, *_SD_V, *_SD_NASAL, "-"], key=len, reverse=True)))
+_SD_PUNCT = set(".,?!;:\"“”‘’()…؟،؛।॥")
+
+
+def sindhi_ipa(reading: str) -> str:
+    """Broad IPA of a Sindhi reading in the scheme above, NFC, with no
+    punctuation. Raises CannotRead on a letter the scheme does not use."""
+    out = []
+    for raw in unicodedata.normalize("NFC", reading.lower()).split():
+        w = "".join(c for c in raw if c not in _SD_PUNCT)
+        ph: list[list] = []
+        pos = 0
+        while pos < len(w):
+            m = _SD_TOKEN.match(w, pos)
+            if not m:
+                raise CannotRead(f"not a Sindhi reading letter: {w[pos]!r}")
+            t, pos = m.group(), m.end()
+            if t == "-":
+                continue
+            if t in _SD_NASAL:
+                if not ph or ph[-1][0] != "V":
+                    raise CannotRead(f"{t!r} needs a vowel before it")
+                ph[-1][3] = True
+            elif t in _SD_V:
+                ph.append(["V", *_SD_V[t], False])
+            else:
+                ipa = _SD_C[t]
+                asp = ipa[-1] if ipa[-1] in "ʰʱ" else ""
+                base = ipa[:-1] if asp else ipa
+                if ph and ph[-1][0] == "C" and ph[-1][1] == base and \
+                        not ph[-1][2]:
+                    ph[-1] = ["C", base + "ː", asp]
+                else:
+                    ph.append(["C", base, asp])
+        out.append("".join(
+            p[1] + p[2] if p[0] == "C" else
+            p[1] + ("̃" if p[3] else "") + p[2] for p in ph))
+    return unicodedata.normalize("NFC", " ".join(x for x in out if x))
+
+
+_SD_DEVA_C = {
+    "क": "k", "ख": "kh", "ग": "g", "घ": "gh", "ङ": "ṅ", "ॻ": "ḡ",
+    "च": "c", "छ": "ch", "ज": "j", "झ": "jh", "ञ": "ñ", "ॼ": "j̄",
+    "ट": "ṭ", "ठ": "ṭh", "ड": "ḍ", "ढ": "ḍh", "ण": "ṇ", "ॾ": "d̄",
+    "त": "t", "थ": "th", "द": "d", "ध": "dh", "न": "n",
+    "प": "p", "फ": "ph", "ब": "b", "भ": "bh", "म": "m", "ॿ": "b̄",
+    "य": "y", "र": "r", "ल": "l", "व": "v", "श": "ś", "ष": "ṣ",
+    "स": "s", "ह": "h"}
+_SD_DEVA_NUKTA = {"क": "q", "ख": "k͟h", "ग": "ġ", "ज": "z", "फ": "f",
+                  "ड": "ṛ", "ढ": "ṛh"}
+_SD_DEVA_V = {"अ": "a", "आ": "ā", "इ": "i", "ई": "ī", "उ": "u", "ऊ": "ū",
+              "ए": "e", "ऐ": "ai", "ओ": "o", "औ": "au", "ऑ": "ô"}
+_SD_DEVA_M = {"ा": "ā", "ि": "i", "ी": "ī", "ु": "u", "ू": "ū", "े": "e",
+              "ै": "ai", "ो": "o", "ौ": "au", "ॉ": "ô"}
+_SD_HOMORGANIC = {
+    **dict.fromkeys(("k", "kh", "g", "gh", "ḡ", "ṅ"), "ṅ"),
+    **dict.fromkeys(("c", "ch", "j", "jh", "j̄", "ñ"), "ñ"),
+    **dict.fromkeys(("ṭ", "ṭh", "ḍ", "ḍh", "ṇ"), "ṇ"),
+    **dict.fromkeys(("t", "th", "d", "dh", "d̄", "n"), "n"),
+    **dict.fromkeys(("p", "ph", "b", "bh", "b̄", "m"), "m")}
+_SD_VIRAMA, _SD_NUKTA_SIGN = "्", "़"
+
+
+def _sd_deva_word(w: str) -> str:
+    """The reading of one Devanagari word."""
+    out: list[str] = []
+    n = len(w)
+    i = 0
+
+    def vowel_before() -> str:
+        # the vowel the output ends in, "" if it ends in a consonant
+        for v in ("ai", "au", "ā", "ī", "ū", "ô", "a", "i", "u", "e", "o"):
+            if "".join(out).endswith(v):
+                return v
+        return ""
+
+    while i < n:
+        c = w[i]
+        if c in _SD_DEVA_C:
+            r = _SD_DEVA_C[c]
+            i += 1
+            if i < n and w[i] == _SD_NUKTA_SIGN:
+                if c not in _SD_DEVA_NUKTA:
+                    raise CannotRead(f"{c + w[i]!r} is not a Sindhi letter")
+                r = _SD_DEVA_NUKTA[c]
+                i += 1
+            if r in ("m", "n", "ṇ", "l") and i + 1 < n and \
+                    w[i] == _SD_VIRAMA and w[i + 1] == "ह":
+                r += "h"                     # ल्ह, म्ह, ण्ह: aspirated
+                i += 2
+            if i < n and w[i] == _SD_VIRAMA:
+                out.append(r)
+                i += 1
+            elif i < n and w[i] in _SD_DEVA_M:
+                out.append(r + _SD_DEVA_M[w[i]])
+                i += 1
+            else:
+                # the inherent vowel, not said at the end of a word
+                out.append(r + ("a" if i < n else ""))
+        elif c in _SD_DEVA_V:
+            v = _SD_DEVA_V[c]
+            if vowel_before() == "a" and v[0] in "iu":
+                out.append("-")
+            out.append(v)
+            i += 1
+        elif c == "ं":
+            nxt = _SD_DEVA_C.get(w[i + 1]) if i + 1 < n else None
+            if nxt in _SD_HOMORGANIC and vowel_before() in ("a", "i", "u"):
+                out.append(_SD_HOMORGANIC[nxt])
+            else:
+                out.append("ṁ")
+            i += 1
+        elif c == "ँ":
+            out.append("m̐")
+            i += 1
+        elif c.isdigit():
+            out.append(str(unicodedata.digit(c)))
+            i += 1
+        else:
+            raise CannotRead(f"{c!r} is not a Sindhi Devanagari letter")
+    return "".join(out)
+
+
+_SD_ARAB_C = {
+    "ب": "b", "ٻ": "b̄", "ڀ": "bh", "پ": "p", "ت": "t", "ٿ": "th",
+    "ٽ": "ṭ", "ٺ": "ṭh", "ث": "s", "ج": "j", "ڄ": "j̄", "ڃ": "ñ",
+    "چ": "c", "ڇ": "ch", "ح": "h", "خ": "k͟h", "د": "d", "ڌ": "dh",
+    "ڏ": "d̄", "ڊ": "ḍ", "ڍ": "ḍh", "ذ": "z", "ر": "r", "ڙ": "ṛ",
+    "ز": "z", "س": "s", "ش": "ś", "ص": "s", "ض": "z", "ط": "t",
+    "ظ": "z", "ع": "'", "غ": "ġ", "ف": "f", "ڦ": "ph", "ق": "q",
+    "ڪ": "k", "ک": "k", "ڳ": "ḡ", "گ": "g", "ڱ": "ṅ", "ل": "l",
+    "م": "m", "ن": "n", "ڻ": "ṇ", "ه": "h", "ہ": "h", "ھ": "",
+    "ي": "y", "ی": "y", "ى": "y", "و": "v", "ا": "", "آ": "", "ء": "",
+    "ں": ""}
+_SD_HARAKA = {"َ": "a", "ِ": "i", "ُ": "u"}
+_SD_SUKUN, _SD_SHADDA, _SD_DAGGER = "ْ", "ّ", "ٰ"
+_SD_ARAB_MARKS = set("ًٌٍَُِّْٰ") | {"ٓ", "ٔ"}
+
+
+def _sd_arab_word(w: str) -> str:
+    """The reading of one Perso-Arabic word with its harakat. Best effort:
+    a bare ي or و is e or o, and a consonant with no mark before another
+    consonant, or at the end, has no vowel. Raises CannotRead for a word
+    with no short vowel mark and more than one consonant, which has no
+    reading to be derived (give a hint)."""
+    w = w.replace("ـ", "")
+    clusters: list[tuple[str, set]] = []
+    for c in w:
+        if c in _SD_ARAB_MARKS:
+            if not clusters:
+                raise CannotRead("a mark with no letter before it")
+            clusters[-1][1].add(c)
+        elif c in _SD_ARAB_C:
+            clusters.append((c, set()))
+        else:
+            raise CannotRead(f"{c!r} is not a Sindhi letter")
+    consonants = sum(1 for c, _ in clusters if c not in "اآءںھويیى")
+    if consonants > 1 and not any(m & set(_SD_HARAKA) for _, m in clusters):
+        raise CannotRead("no short vowels written: give the reading as a "
+                         "hint")
+    out: list[str] = []          # reading pieces
+    last = ""                    # "C" bare consonant, "M" vowel from a mark
+    hiatus = False               # after ء
+    for c, m in clusters:
+        mark = next((_SD_HARAKA[x] for x in m if x in _SD_HARAKA), "")
+        if c in "ويیى" and not mark and not m & {_SD_SHADDA, _SD_SUKUN} \
+                and out:
+            v = "ī" if c != "و" else "ū"
+            if last == "M" and out[-1] == ("i" if c != "و" else "u"):
+                out[-1] = v
+            elif last == "M" and out[-1] == "a":
+                out[-1] = "ai" if c != "و" else "au"
+            elif last == "C":
+                out.append("e" if c != "و" else "o")
+            else:
+                raise CannotRead("a vowel letter that carries no vowel")
+            last = "V"
+            continue
+        if c in "اآ":
+            if mark and c == "ا":
+                out.append(mark)         # alif carrying a short vowel
+                last = "M"
+            elif c == "آ" or not out or last == "C":
+                out.append("ā")
+                last = "V"
+            elif last == "M" and out[-1] == "a":
+                out[-1] = "ā"
+                last = "V"
+            else:
+                raise CannotRead("a vowel letter that carries no vowel")
+            continue
+        if c == "ء":
+            out.append("-")
+            if mark:
+                out.append(mark)
+            last = "V"
+            continue
+        if c == "ں":
+            if last not in ("V", "M"):
+                raise CannotRead("ں needs a vowel before it")
+            out.append("m̐")
+            continue
+        if c == "ھ":
+            if last not in ("C",) or not out:
+                raise CannotRead("ھ needs a consonant before it")
+            out[-1] += "h"
+            continue
+        r = _SD_ARAB_C[c]
+        if c in "ويیى" and (mark or m & {_SD_SUKUN, _SD_SHADDA}):
+            r = {"و": "v"}.get(c, "y")
+        out.append(r)
+        if _SD_SHADDA in m:
+            out.append(r)
+        last = "C"
+        if _SD_DAGGER in m:
+            out.append("ā")
+            last = "V"
+        elif mark:
+            out.append(mark)
+            last = "M"
+    return "".join(out)
+
+
+def sindhi(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by the scheme above.
+
+    Devanagari [text] (Sindhi Devanagari, with ॻ ॼ ॾ ॿ) is read by its
+    letters; [hint] is not needed. Perso-Arabic [text] has no short vowels,
+    so with a [hint] (the Latin reading) the hint is the reading and the IPA
+    is derived from it; with no hint the text is read only if its short
+    vowels are written. Latin [text] is its own reading. Raises CannotRead
+    on a letter the scheme does not use or a mix of scripts."""
+    text = unicodedata.normalize("NFC", text)
+    deva = any("ऀ" <= c <= "ॿ" and c not in "।॥" and not c.isdigit()
+               for c in text)
+    arab = any("؀" <= c <= "ۿ" or "ݐ" <= c <= "ݿ" for c in text)
+    if deva and arab:
+        raise CannotRead("Sindhi text mixes Devanagari and Perso-Arabic")
+    fitted = True
+    if arab and hint:
+        reading = unicodedata.normalize("NFC", hint.strip())
+        fitted = len(reading.split()) == len(text.split())
+    elif deva or arab:
+        pieces = []
+        for tok in re.findall(r"[^\s]+", text):
+            core = "".join(c for c in tok if c not in _SD_PUNCT)
+            r = _sd_deva_word(core) if deva else _sd_arab_word(core)
+            pieces.append(tok.replace(core, r) if core else tok)
+        reading = " ".join(pieces)
+        reading = reading.translate(str.maketrans({"।": ".", "॥": ".",
+                                                   "؟": "?", "،": ",",
+                                                   "؛": ";"}))
+    else:
+        reading = text
+    return Transcription(unicodedata.normalize("NFC", reading),
+                         sindhi_ipa(reading), fitted)
+
+
+# --- Kashmiri (ks) --------------------------------------------------------------
+# The reading is in the dictionary style the Kashmiri cards already use, based
+# on ISO 15919 (the letters of en.wiktionary Module:ks-translit and the
+# "Transliteration" columns of en.wikipedia "Kashmiri language"): ā ī ū ē ō for
+# the long vowels, ṭ ḍ ṛ ś, ċ for ts (ژ), k͟h for خ, ʿ is not written (ع is
+# silent), and four dotted vowels for the vowels Kashmiri adds:
+#   ạ ə    ạ̄ əː    ụ ɨ    ụ̄ ɨː    ọ ɔ    ọ̄ ɔː     (a o e i u are as written)
+#   kh ph th ṭh ch ċh   aspirates (a hyphen keeps k-h apart: k-h)
+#   '    a palatalised consonant before it (`as'` əsʲ); a y after a consonant
+#        is the same sound (`kyāh` kʲaːh), a y after a vowel is j (`ay`)
+#   m̐    nasalises the vowel before it (ں, a ن with ٛ, ं, ँ)
+#   a hyphen between two vowels is a hiatus
+# Perso-Arabic is the deck script and writes nearly every vowel (Wikipedia:
+# "regularly indicates all vowel sounds"). Letters and marks, as read here:
+#   َ a   ِ i   ُ u   ٔ ạ   ٕ ụ   ٟ ụ̄ (U+065F)   أ ạ   ٲ ạ̄   آ ā   ا ā (after a
+#   consonant; at the start of a word silent, the vowel is then the next
+#   letter)   ۄ ọ   ۄا ọ̄   ۆ o   ؤ vạ   ۂ hạ   ێ e   ؠ ' at the end of a word
+#   and before a ZWNJ, ya elsewhere   و ō after a bare consonant, v after a
+#   vowel or a marked consonant   وٗ ū   وٚ o   ی ī at the end, ē inside
+#   (after a bare consonant), y as a glide before a vowel letter   یٖ ī   یٚ e
+#   ے ē after a bare consonant, y after a vowel   ٛ (U+065B) no vowel: ٛ on ن
+#   after a vowel nasalises it (Wiktionary: "nasalise preceding vowel, no
+#   following vowel"), on ی is the palatalising y, elsewhere cuts the vowel
+#   ۯ r with no vowel   ھ aspirates پ ت ٹ چ ژ ک   ع silent   ہ is h, but a
+#   final ہ that carries a vowel mark only carries it (بہٕ bụ)
+# Devanagari (Kashmiri): the inherent a is said inside a word and not at the
+# end; च़ ċ  छ़ ċh  ज़ z, फ़ f, ख़ k͟h, ग़ ġ, क़ q, ड़ ṛ; ॅ ऺ ạ  ॉ ऻ ạ̄  ॖ ॶ ụ  ॗ ॷ
+# ụ̄  ॏ ॵ ọ  ॆ ऎ e  ॊ ऒ o  ै ऐ ai ([əi]); व after a halanta is the vowel ọ (क्व
+# kọ; ा after it makes ọ̄) and is v elsewhere; ं ँ nasalise.
+# IPA: broad, after en.wikipedia "Kashmiri language" (Phonology): dental
+# t̪ d̪, retroflex ʈ ɖ, t͡s t͡ʃ d͡ʒ, ʋ, i ɨ u (the short high vowels are
+# near-high on the page, written plain here as in its examples), e ə o a ɔ
+# and each with ː, nasal vowels with a tilde, palatalised consonants with
+# ʲ. The lengthening or doubling of consonants is not written. Not reachable:
+# en.wiktionary Module:ks-IPA (404); the vowel marks of the Perso-Arabic
+# script are as the Wikipedia table gives them, and و + ٚ (o), the ai of
+# fatha + ی and a final bare ہ are not in it. Text CC BY-SA.
+_KS_C = {
+    "b": "b", "p": "p", "ph": "pʰ", "t": "t̪", "th": "t̪ʰ", "ṭ": "ʈ",
+    "ṭh": "ʈʰ", "d": "d̪", "ḍ": "ɖ", "ṛ": "ɽ", "k": "k", "kh": "kʰ",
+    "g": "ɡ", "c": "t͡ʃ", "ch": "t͡ʃʰ", "j": "d͡ʒ", "ċ": "t͡s",
+    "ċh": "t͡sʰ", "s": "s", "ś": "ʃ", "z": "z", "h": "h", "k͟h": "x",
+    "ġ": "ɣ", "f": "f", "q": "q", "m": "m", "n": "n", "r": "r", "l": "l",
+    "v": "ʋ", "y": "j"}
+_KS_V = {"a": ("a", ""), "ā": ("a", "ː"), "ạ": ("ə", ""), "ạ̄": ("ə", "ː"),
+         "i": ("i", ""), "ī": ("i", "ː"), "u": ("u", ""), "ū": ("u", "ː"),
+         "ụ": ("ɨ", ""), "ụ̄": ("ɨ", "ː"), "e": ("e", ""), "ē": ("e", "ː"),
+         "o": ("o", ""), "ō": ("o", "ː"), "ọ": ("ɔ", ""), "ọ̄": ("ɔ", "ː"),
+         "ai": ("ə", "i")}
+_KS_C = {unicodedata.normalize("NFC", k): v for k, v in _KS_C.items()}
+_KS_V = {unicodedata.normalize("NFC", k): v for k, v in _KS_V.items()}
+_KS_NASAL = unicodedata.normalize("NFC", "m̐")
+_KS_PALATAL = "'"
+_KS_TOKEN = re.compile("|".join(
+    re.escape(k) for k in sorted(
+        [*_KS_C, *_KS_V, _KS_NASAL, _KS_PALATAL, "-"], key=len,
+        reverse=True)))
+_KS_PUNCT = set(".,?!;:\"“”()…؟،؛।॥")
+_KS_ASPIRABLE = {"p", "t", "ṭ", "c", "ċ", "k"}
+_KS_NFC = unicodedata.normalize
+
+
+def kashmiri_ipa(reading: str) -> str:
+    """Broad IPA of a Kashmiri reading in the scheme above, NFC, with no
+    punctuation. Raises CannotRead on a letter the scheme does not use."""
+    out = []
+    reading = reading.replace("’", "'").replace("ʼ", "'")
+    for raw in _KS_NFC("NFC", reading.lower()).split():
+        w = "".join(c for c in raw if c not in _KS_PUNCT)
+        ph: list[list] = []     # ["C", ipa, aspirate, palatal] / ["V", ipa, length, nasal]
+        pos = 0
+        while pos < len(w):
+            m = _KS_TOKEN.match(w, pos)
+            if not m:
+                raise CannotRead(f"not a Kashmiri reading letter: {w[pos]!r}")
+            t, pos = m.group(), m.end()
+            if t == "-":
+                continue
+            if t == _KS_NASAL:
+                if not ph or ph[-1][0] != "V":
+                    raise CannotRead(f"{t!r} needs a vowel before it")
+                ph[-1][3] = True
+            elif t == _KS_PALATAL:
+                if not ph or ph[-1][0] != "C":
+                    raise CannotRead("' needs a consonant before it")
+                ph[-1][3] = True
+            elif t in _KS_V:
+                ph.append(["V", *_KS_V[t], False])
+            elif t == "y" and ph and ph[-1][0] == "C" and not ph[-1][3]:
+                ph[-1][3] = True        # a y after a consonant palatalises it
+            else:
+                ipa = _KS_C[t]
+                asp = ipa[-1] if ipa[-1] == "ʰ" else ""
+                ph.append(["C", ipa[:-1] if asp else ipa, asp, False])
+        out.append("".join(
+            p[1] + p[2] + ("ʲ" if p[3] else "") if p[0] == "C" else
+            p[1] + ("̃" if p[3] else "") + p[2] for p in ph))
+    return _KS_NFC("NFC", " ".join(x for x in out if x))
+
+
+_KS_ARAB_C = {
+    "ب": "b", "پ": "p", "ت": "t", "ٹ": "ṭ", "ث": "s", "ج": "j", "چ": "c",
+    "ح": "h", "خ": "k͟h", "د": "d", "ڈ": "ḍ", "ذ": "z", "ر": "r", "ڑ": "ṛ",
+    "ز": "z", "ژ": "ċ", "س": "s", "ش": "ś", "ص": "s", "ض": "z", "ط": "t",
+    "ظ": "z", "غ": "ġ", "ف": "f", "ق": "q", "ک": "k", "ك": "k", "گ": "g",
+    "ل": "l", "م": "m", "ن": "n", "ہ": "h", "ه": "h", "ع": ""}
+_KS_ARAB_MARK_V = {"َ": "a", "ِ": "i", "ُ": "u", "ٔ": "ạ", "ٕ": "ụ",
+                   "ٟ": "ụ̄"}
+_KS_ZERO, _KS_YEH_LONG, _KS_WAW_LONG, _KS_E_MARK = "ٛ", "ٖ", "ٗ", "ٚ"
+_KS_ARAB_MARKS = set(_KS_ARAB_MARK_V) | {_KS_ZERO, _KS_YEH_LONG,
+                                         _KS_WAW_LONG, _KS_E_MARK}
+_KS_ARAB_VOWEL_LETTERS = set("اآأإٲٳۄۆێؤۂ")
+_KS_ARAB_OTHER = set("ؠںھۯويیے")
+_KS_ZWNJ = "‌"
+
+
+def _ks_join(toks: list[tuple[str, str]]) -> str:
+    """The pieces of a word (kind C consonant, V vowel, N nasal sign, P
+    palatal sign) as a reading, with a hyphen between two vowels and before
+    an h that would else join the consonant before it as an aspirate."""
+    out: list[str] = []
+    prev = ("", "")
+    for kind, text in toks:
+        if not text:
+            continue
+        if kind == "V" and prev[0] == "V":
+            out.append("-")
+        if kind == "C" and text == "h" and prev[0] == "C" and \
+                prev[1] in _KS_ASPIRABLE:
+            out.append("-")
+        out.append(text)
+        if kind in "CV":
+            prev = (kind, text)
+    return "".join(out)
+
+
+def _ks_arab_word(w: str) -> str:
+    """The reading of one Perso-Arabic word, from its letters and marks.
+    Raises CannotRead for a letter or mark outside Kashmiri, a mark with no
+    letter, and a word with no vowel written at all and two consonants side
+    by side (nothing shows what is between them: give a hint). A ZWNJ ends a
+    stem: ؠ before it is the palatal sign."""
+    w = _KS_NFC("NFC", w).replace("ـ", "")
+    return "".join(_ks_arab_part(p) for p in w.split(_KS_ZWNJ) if p)
+
+
+def _ks_arab_part(w: str) -> str:
+    cl: list[tuple[str, set]] = []
+    for c in w:
+        if c in _KS_ARAB_MARKS:
+            if not cl:
+                raise CannotRead("a mark with no letter before it")
+            cl[-1][1].add(c)
+        elif c in _KS_ARAB_C or c in _KS_ARAB_VOWEL_LETTERS or \
+                c in _KS_ARAB_OTHER or c.isdigit():
+            cl.append((c, set()))
+        else:
+            raise CannotRead(f"{c!r} is not a Kashmiri Perso-Arabic letter")
+    n = len(cl)
+    written = any(m for _, m in cl) or any(
+        c in _KS_ARAB_VOWEL_LETTERS - {"ا"} or c == "ؠ" for c, _ in cl)
+    if not written:
+        for (c, _), (d, _) in zip(cl, cl[1:]):
+            if c in _KS_ARAB_C and c != "ع" and d in _KS_ARAB_C:
+                raise CannotRead("no vowels written: give the reading as a "
+                                 "hint")
+    toks: list[tuple[str, str]] = []
+
+    def last() -> str:
+        # the kind of the last piece that is a consonant or a vowel
+        return next((k for k, _ in reversed(toks) if k in "CV"), "")
+
+    silent_alif = False
+    for i, (c, m) in enumerate(cl):
+        nxt = cl[i + 1][0] if i + 1 < n else ""
+        final = i == n - 1
+        mv = next((_KS_ARAB_MARK_V[x] for x in sorted(m)
+                   if x in _KS_ARAB_MARK_V), "")
+        if c.isdigit():
+            toks.append(("C", str(unicodedata.digit(c))))
+        elif c in "ہه" and final and mv and last() == "C":
+            toks.append(("V", mv))                    # carries the mark only
+        elif c in "ہه" and final and i and cl[i - 1][0] in "ہه" and \
+                not cl[i - 1][1] and toks[-1] == ("C", "h"):
+            continue                                  # ہہ at the end is one h
+        elif c == "ع":
+            if mv:
+                toks.append(("V", mv))
+        elif c in _KS_ARAB_C:
+            if c in "ہه" and final and not mv and i and cl[i - 1][0] == "ع":
+                toks.append(("V", "a"))               # Arabic -ʿa: jumʿa
+                continue
+            if _KS_ZERO in m and c == "ن" and last() == "V" and nxt:
+                toks.append(("N", _KS_NASAL))         # nasalises the vowel
+                continue
+            if m & {_KS_YEH_LONG, _KS_WAW_LONG, _KS_E_MARK}:
+                raise CannotRead(f"a mark of ی or و on {c!r}")
+            toks.append(("C", _KS_ARAB_C[c]))
+            if mv:
+                toks.append(("V", mv))
+        elif c == "ھ":
+            if last() == "C" and toks[-1][1] in _KS_ASPIRABLE:
+                toks[-1] = ("C", toks[-1][1] + "h")
+            elif i and cl[i - 1][1] and last() == "V" and len(toks) > 1 and \
+                    toks[-2] == ("C", toks[-2][1]) and \
+                    toks[-2][1] in _KS_ASPIRABLE and \
+                    cl[i - 1][0] in _KS_ARAB_C:
+                # the vowel mark written on the consonant before the ھ:
+                # چُھ is chu, as چھُ
+                toks[-2] = ("C", toks[-2][1] + "h")
+            elif last() == "C":
+                raise CannotRead("ھ after a consonant that Kashmiri does "
+                                 "not aspirate")
+            else:
+                toks.append(("C", "h"))
+            if mv:
+                toks.append(("V", mv))
+        elif c == "ں":
+            if last() != "V":
+                raise CannotRead("ں needs a vowel before it")
+            toks.append(("N", _KS_NASAL))
+        elif c == "ۯ":
+            toks.append(("C", "r"))
+            if mv:
+                toks.append(("V", mv))
+        elif c == "ؠ":
+            if mv:
+                toks += [("C", "y"), ("V", mv)]
+            elif _KS_ZERO in m:
+                toks.append(("C", "y"))
+            elif final and toks:
+                if last() != "C":
+                    raise CannotRead("ؠ needs a consonant before it")
+                toks.append(("P", _KS_PALATAL))
+            else:
+                toks += [("C", "y"), ("V", "a")]
+        elif c == "ا":
+            if mv:
+                toks.append(("V", mv))
+            elif i == 0:
+                if nxt not in ("و", "ی", "ي", "ے", "ۄ", "ۆ", "ێ", "ٲ"):
+                    raise CannotRead("alif at the start with no vowel mark: "
+                                     "give the reading as a hint")
+                silent_alif = True
+            elif last() == "V" and toks[-1][1] == "ọ":
+                toks[-1] = ("V", _KS_NFC("NFC", "ọ̄"))
+            elif last() == "C":
+                toks.append(("V", "ā"))
+            else:
+                raise CannotRead("alif after a vowel")
+        elif c in "آأإٲٳۄۆێ":
+            r = {"آ": "ā", "أ": "ạ", "إ": "ụ", "ٲ": "ạ̄", "ٳ": "ụ̄",
+                 "ۄ": "ọ", "ۆ": "o", "ێ": "e"}[c]
+            toks.append(("V", _KS_NFC("NFC", r)))
+        elif c in "ؤۂ":
+            toks += [("C", "v" if c == "ؤ" else "h"), ("V", "ạ")]
+        elif c == "و":
+            if _KS_WAW_LONG in m:
+                toks.append(("V", "ū"))
+            elif _KS_E_MARK in m:
+                toks.append(("V", "o"))
+            elif mv:
+                toks += [("C", "v"), ("V", mv)]
+            elif _KS_ZERO in m:
+                toks.append(("C", "v"))
+            elif silent_alif and i == 1:
+                toks.append(("V", "ō"))
+            elif nxt in _KS_ARAB_VOWEL_LETTERS or nxt in "ویيؠ":
+                toks.append(("C", "v"))               # a و before a vowel
+            elif not toks:
+                raise CannotRead("و at the start of a word with no mark: "
+                                 "give the reading as a hint")
+            elif last() == "C":
+                toks.append(("V", "ō"))
+            else:
+                toks.append(("C", "v"))
+        elif c in "یي":
+            glide_next = nxt in _KS_ARAB_VOWEL_LETTERS or nxt == "و"
+            if _KS_YEH_LONG in m:
+                toks.append(("V", "ī"))
+            elif _KS_E_MARK in m:
+                toks.append(("V", "e"))
+            elif mv:
+                toks += [("C", "y"), ("V", mv)]
+            elif _KS_ZERO in m or not toks or glide_next:
+                toks.append(("C", "y"))
+            elif last() == "C":
+                toks.append(("V", "ī" if final else "ē"))
+            elif toks[-1] == ("V", "i"):
+                toks[-1] = ("V", "ī")
+            else:
+                toks.append(("C", "y"))               # a + y, ā + y ...
+        elif c == "ے":
+            if _KS_E_MARK in m:
+                toks.append(("V", "e"))
+            elif last() == "C":
+                toks.append(("V", "ē"))
+            else:
+                toks.append(("C", "y"))
+        else:
+            raise CannotRead(f"{c!r} is not a Kashmiri Perso-Arabic letter")
+    return _ks_join(toks)
+
+
+_KS_DEVA_C = {
+    "क": "k", "ख": "kh", "ग": "g", "च": "c", "छ": "ch", "ज": "j",
+    "ट": "ṭ", "ठ": "ṭh", "ड": "ḍ", "ण": "n", "त": "t", "थ": "th",
+    "द": "d", "न": "n", "प": "p", "फ": "ph", "ब": "b", "म": "m",
+    "य": "y", "र": "r", "ल": "l", "व": "v", "श": "ś", "स": "s",
+    "ह": "h"}
+_KS_DEVA_NUKTA = {"क": "q", "ख": "k͟h", "ग": "ġ", "ज": "z", "फ": "f",
+                  "ड": "ṛ", "च": "ċ", "छ": "ċh"}
+_KS_DEVA_V = {"अ": "a", "आ": "ā", "इ": "i", "ई": "ī", "उ": "u", "ऊ": "ū",
+              "ए": "ē", "ऎ": "e", "ऐ": "ai", "ओ": "ō", "ऒ": "o", "औ": "ọ̄",
+              "ॵ": "ọ", "ऑ": "ạ̄", "ॲ": "ạ", "ॳ": "ạ", "ॴ": "ạ̄",
+              "ॶ": "ụ", "ॷ": "ụ̄"}
+_KS_DEVA_M = {"ा": "ā", "ि": "i", "ी": "ī", "ु": "u", "ू": "ū", "े": "ē",
+              "ॆ": "e", "ै": "ai", "ो": "ō", "ॊ": "o", "ौ": "ọ̄", "ॅ": "ạ",
+              "ॉ": "ạ̄", "ऺ": "ạ", "ऻ": "ạ̄", "ॏ": "ọ", "ॖ": "ụ", "ॗ": "ụ̄"}
+_KS_DEVA_C = {k: unicodedata.normalize("NFC", v)
+              for k, v in _KS_DEVA_C.items()}
+_KS_DEVA_V = {k: unicodedata.normalize("NFC", v)
+              for k, v in _KS_DEVA_V.items()}
+_KS_DEVA_M = {k: unicodedata.normalize("NFC", v)
+              for k, v in _KS_DEVA_M.items()}
+_KS_VIRAMA, _KS_NUKTA_SIGN = "्", "़"
+
+
+def _ks_deva_word(w: str) -> str:
+    """The reading of one Kashmiri Devanagari word (see the scheme above)."""
+    w = unicodedata.normalize("NFC", w)
+    w = unicodedata.normalize("NFD", w) if any(
+        c in w for c in "ऩऱऴक़ख़ग़ज़ड़"
+        "ढ़फ़य़") else w
+    toks: list[tuple[str, str]] = []
+    n = len(w)
+    i = 0
+    after_virama = False
+    while i < n:
+        c = w[i]
+        if c in _KS_DEVA_C:
+            i += 1
+            r = _KS_DEVA_C[c]
+            if i < n and w[i] == _KS_NUKTA_SIGN:
+                if c not in _KS_DEVA_NUKTA:
+                    raise CannotRead(f"{c + w[i]!r} is not a Kashmiri letter")
+                r = _KS_DEVA_NUKTA[c]
+                i += 1
+            if c == "व" and after_virama and r == "v":
+                # व after a halanta is the vowel ɔ (क्व kọ); ा lengthens it
+                if i < n and w[i] == "ा":
+                    toks.append(("V", _KS_NFC("NFC", "ọ̄")))
+                    i += 1
+                else:
+                    toks.append(("V", _KS_NFC("NFC", "ọ")))
+                after_virama = False
+                continue
+            toks.append(("C", r))
+            after_virama = False
+            if i < n and w[i] == _KS_VIRAMA:
+                after_virama = True
+                i += 1
+            elif i + 1 < n and w[i] == "ा" and w[i + 1] == "ॅ":
+                toks.append(("V", _KS_NFC("NFC", "ạ̄")))    # ा + ॅ: ạ̄
+                i += 2
+            elif i < n and w[i] in _KS_DEVA_M:
+                toks.append(("V", _KS_DEVA_M[w[i]]))
+                i += 1
+            elif i < n:
+                toks.append(("V", "a"))      # the inherent vowel, said inside
+        elif c in _KS_DEVA_V:
+            toks.append(("V", _KS_DEVA_V[c]))
+            after_virama = False
+            i += 1
+        elif c in "ंँ":
+            if not toks or not any(k == "V" for k, _ in toks[-1:]):
+                raise CannotRead(f"{c!r} needs a vowel before it")
+            toks.append(("N", _KS_NASAL))
+            i += 1
+        elif c.isdigit():
+            toks.append(("C", str(unicodedata.digit(c))))
+            i += 1
+        else:
+            raise CannotRead(f"{c!r} is not a Kashmiri Devanagari letter")
+    if len(toks) > 1 and toks[-1] == ("C", "y") and toks[-2][0] == "C":
+        toks[-1] = ("P", _KS_PALATAL)     # स्य at the end is as' (əsʲ)
+    return _ks_join(toks)
+
+
+def kashmiri(text: str, hint: str | None = None) -> Transcription:
+    """[text]'s reading and broad IPA, by the scheme above.
+
+    Perso-Arabic [text] (the deck script) is read from its letters and
+    marks; with a [hint] (the Latin reading) the hint is the reading and the
+    IPA is made from it, which is how a word with no vowel marks (a loan such
+    as سلام) is done. Devanagari [text] is read by its letters. Latin [text]
+    is its own reading. Sharada is not read. Raises CannotRead on a letter
+    the scheme does not use, a mix of scripts, or Perso-Arabic with no marks
+    and no hint where the vowels cannot be told."""
+    text = unicodedata.normalize("NFC", text)
+    if any("\U00011180" <= c <= "\U000111df" for c in text):
+        raise CannotRead("Sharada is not read here")
+    deva = any("ऀ" <= c <= "ॿ" and c not in "।॥" and not c.isdigit()
+               for c in text)
+    arab = any("؀" <= c <= "ۿ" or "ݐ" <= c <= "ݿ" for c in text)
+    if deva and arab:
+        raise CannotRead("Kashmiri text mixes Devanagari and Perso-Arabic")
+    fitted = True
+    if arab and hint:
+        reading = unicodedata.normalize("NFC", hint.strip())
+        fitted = len(reading.split()) == len(text.split())
+    elif deva or arab:
+        pieces = []
+        for tok in re.findall(r"[^\s]+", text):
+            core = "".join(c for c in tok if c not in _KS_PUNCT)
+            r = _ks_deva_word(core) if deva else _ks_arab_word(core)
+            pieces.append(tok.replace(core, r) if core else tok)
+        reading = " ".join(pieces)
+        reading = reading.translate(str.maketrans({"।": ".", "॥": ".",
+                                                   "؟": "?", "،": ",",
+                                                   "؛": ";"}))
+    else:
+        reading = text
+    return Transcription(unicodedata.normalize("NFC", reading),
+                         kashmiri_ipa(reading), fitted)
 
 
 def main(argv: list[str]) -> int:

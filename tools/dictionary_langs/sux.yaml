@@ -1,0 +1,108 @@
+# The Sumerian dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Sumerian (`sux`, kaikki name "Sumerian") is an ancient
+# language; pack status: Sourced: Wiktionary / Tatoeba (no native check, never claimed).
+# Owner rule 2026-12-04: the headword is in the FIRST script of the language's entry in
+# assets/languages.yaml: `cuneiform` (Unicode prefix CUNEIFORM, supplementary plane
+# U+12000..U+123FF). Taken exactly as the rule says; not switched. Measured on the
+# Wiktionary extract (2,503 records, 2026-12-05), headwords by script: CUNEIFORM 1,317
+# (1,294 with a letter U+12000+ first; the rest are numeral signs), LATIN 1,186. Every
+# LATIN record is a page of pos `romanization` (a transliterated lemma such as `lugal`
+# that only redirects to the cuneiform word): not in script, skipped, and pos
+# `romanization` is not mapped. So the pack's entries come from the cuneiform records
+# only; under the other choice (Latin headwords) there would be 1,186 redirect-only rows
+# and no real entry. Cuneiform records by pos: noun 835, verb 330, name 60, pron 23, adj
+# 14, num 9, conj 5, det 5, phrase 4, particle 3, intj 2, prefix 2, adv 1, suffix 1;
+# `name`, `prefix`, `suffix` are not kept. Every cuneiform record carries its Latin
+# transliteration (lu2, sag̃) only as a `romanization` form row (and in the `tr` of the
+# head template), which `forms_in_script` drops: no romanised text and no reading.
+# Wiktionary's examples are cuneiform text with the transliteration in a separate
+# `roman` field (not read); the examples block keeps the native side clean with "[a-z]".
+# Tatoeba has no `sux` file: no tatoeba source. No IPA engine for `sux` in
+# tools/transcribe.py: no IPA, no reading.
+# Collation: `codepoint-nfc` (cuneiform sign blocks are in the sign-list order of the
+# Unicode block, the standard way to order signs). The jump alphabet is bounded: the 100
+# most common initial signs of the kept entries (they start 723 of 1,222 entries; 413
+# different signs start the rest, so a jump letter per sign would be useless); a headword
+# starting with another sign jumps under `#`.
+# Block lists: none needed for ancient, mostly everyday and administrative vocabulary.
+# No vulgar, offensive or taboo sense tag exists in the extract. The English glosses of a
+# few explicit words (penis, to have sex, prostitute, testicle, vulva, female genitals,
+# sex appeal) carry no vulgar tag; they stay as plain Wiktionary glosses (policy as
+# Spanish) and the English-side shared list blocks them from examples. No cuneiform
+# block word is listed: no sign sequence is certain enough to list.
+schema: 1
+language: "sux"
+name: "Sumerian"
+scripts: ["CUNEIFORM"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Sumerian"
+    url: "https://kaikki.org/dictionary/Sumerian/kaikki.org-dictionary-Sumerian.jsonl"
+    lang_code: "sux"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Sumerian"
+filters:
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "taboo", "euphemistic",
+                    "reconstruction", "nonce-word", "no-gloss", "empty-gloss"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling", "nonstandard"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  block_words: ["tatoeba"]
+  block_patterns: ["^tatoeba", "[a-z]"]
+  block_phrases: []
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative", "taboo"]
+  sensitive_share: 0.5
+engines:
+  reading: false
+checks:
+  - {query: "𒈗", id: "𒈗#noun", via: "h"}
+  - {query: "𒂍", id: "𒂍#noun", via: "h"}
+  - {query: "𒀭", id: "𒀭#noun", via: "h"}
+  - {query: "𒉆𒄭𒊓", id: "𒉆𒄭𒊓#noun", via: "h"}
+  - {query: "𒇽𒅇", id: "𒇽#noun", via: "f"}
+  - {query: "city", id: "𒌷#noun", via: "g"}
+  - {query: "king", id: "𒈗#noun", via: "g"}
+  - {query: "drink", id: "𒅘#verb", via: "g"}
+collation:
+  sort: "codepoint-nfc"
+  alphabet: ["𒀀", "𒀉", "𒀊", "𒀠", "𒀭", "𒀯", "𒀲", "𒀳", "𒁀", "𒁁", "𒁇", "𒁍", "𒁔", "𒁖", "𒁲", "𒁺", "𒁻", "𒁽", "𒂄", "𒂇", "𒂊", "𒂍", "𒂗", "𒂠", "𒂵", "𒂷", "𒂼", "𒃲", "𒃻", "𒄀", "𒄑", "𒄖", "𒄫", "𒄭", "𒄯", "𒄷", "𒄿", "𒅆", "𒅇", "𒅍", "𒅎", "𒅔", "𒅖", "𒅗", "𒅤", "𒅲", "𒅴", "𒆉", "𒆕", "𒆗", "𒆠", "𒆪", "𒆬", "𒆸", "𒇥", "𒇻", "𒇽", "𒈜", "𒈝", "𒈠", "𒈥", "𒈦", "𒈨", "𒈩", "𒈬", "𒈽", "𒉆", "𒉈", "𒉌", "𒉎", "𒉏", "𒉚", "𒉡", "𒉣", "𒉺", "𒉻", "𒊑", "𒊓", "𒊕", "𒊨", "𒊩", "𒊬", "𒊺", "𒊿", "𒋃", "𒋆", "𒋗", "𒋙", "𒋛", "𒋞", "𒋢", "𒋧", "𒋳", "𒋼", "𒌉", "𒌋", "𒌓", "𒌨", "𒍏", "𒍪"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

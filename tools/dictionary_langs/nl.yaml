@@ -1,0 +1,257 @@
+# The Dutch dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "nl"
+name: "Dutch"
+# Dutch's first (and only) script in assets/languages.yaml is `latin`; the
+# headwords are written in it. A headword with a letter outside it is skipped
+# and listed (the extract has none: every Dutch headword is Latin). No other-script
+# spelling exists for Dutch in the source, so `filters.script_forms` is not used.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Dutch"
+    url: "https://kaikki.org/dictionary/Dutch/kaikki.org-dictionary-Dutch.jsonl"
+    lang_code: "nl"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Dutch"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "nld"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. Left out:
+  # proper nouns (`name`, 12,452), `suffix`, `prefix`, `interfix`, `circumfix`,
+  # `circumpos`, `character`, `symbol` and `punct`, as for German.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    postp: "postp"
+  # A sense with any of these tags is dropped (archaic, rare, offensive).
+  # `dated` (15,100 senses) and `uncommon` senses are kept: vocabulary a learner
+  # meets, shown with their tag. Tags are matched as words too (`slur` drops
+  # `ethnic-slur`), and the source's raw tags are judged like its tags. Spanish's
+  # safety set, plus the senses of the local Dutch varieties a learner of the
+  # standard language is not taught: `dialectal` (404 senses), `regional`,
+  # and the places `limburg`, `limburgish`, `twente`, `groningen`, `brabantian`,
+  # `brabant`, `the-hague`. `netherlands`, `belgium`, `flanders` and `suriname`
+  # (the standard varieties) are kept, shown with their tag; `southern` is left
+  # alone (106 senses, not clearly a dialect). The tag `taboo` does not occur in
+  # the extract.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "dialectal", "regional",
+                    "limburg", "limburgish", "twente", "groningen", "brabantian",
+                    "brabant", "the-hague", "impolite"]
+  # A form row with any of these tags is dropped: Spanish's table markers
+  # (`canonical` also drops the rows that re-spell the headword) plus
+  # `abbreviation`, `initialism`, `acronym` (one-letter keys) and `dialectal`
+  # (1,128 rows). The Flemish `gij` rows and the `majestic` rows are kept
+  # unless archaic (the majestic rows all carry `archaic`).
+  # `error-unrecognized-form` rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "abbreviation", "initialism", "acronym", "dialectal"]
+  forms_in_script: true
+  # Superlative rows are written `het mooist`: the article is cut.
+  form_strip:
+    - "^het "
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # drowning or burning oneself, cutting the wrists), condoms, the word Tatoeba,
+  # e-mail addresses, links, and more than `max_digits` digits. Whole words after
+  # lower-casing and removing accents (the diaeresis: `orgieen`, and `suicide`
+  # for `suïcide`), so every list is written in plain lower case.
+  # `block_patterns` are regular expressions searched in each such word, for
+  # stems and compounds (Dutch compounds freely: `seksshop`, `kinderporno`).
+  # Stems that are also ordinary words are guarded: `sex` and `seks` do not
+  # match `sextant`, `sextet`; `hoer` is not `hoera`, `neger` is not `negeren`,
+  # `stront` is not `strontium`.
+  #
+  # Left out on purpose, because they have an ordinary sense or are mild
+  # (the validator proves none of the words listed above is left in a shipped
+  # example; these are not blocked and may appear), listed for the architect:
+  #   kanker (cancer; also a curse, `kanker op`, and compounds `kankerlijer`
+  #   are blocked), tering and tyfus (diseases; also curses), pik (pickaxe;
+  #   `een pik op iemand`; also penis), naaien (to sew; also vulgar), pijpen
+  #   (pipes; also oral sex), kloten (to mess about; also testicles), kloot
+  #   (ball, also `klootjesvolk`), eikel (acorn; also glans), flikker (also to
+  #   throw; slur), nicht (female cousin; also slur), mof (muff; also slur for
+  #   Germans), mongool (a Mongolian; also slur), makaak (macaque), geil (cool,
+  #   lush; also horny), borsten (breasts), kont, reet and gat (bottom, hole),
+  #   poes (cat), poep (also excrement), naakt (naked), erotisch, regenjasje
+  #   (raincoat; condom slang), voorbehoedsmiddel (contraceptive), aftrekken
+  #   (subtract; also masturbate), afrukken (rip off), vingeren (finger),
+  #   lullen (to talk rubbish), debiel, idioot, sukkel, rotzak, klerelijer,
+  #   verdomme (mild), shit (also drugs), ophangen (hang up a coat or a phone;
+  #   only the reflexive forms are blocked, below), ophanging, strop, galg,
+  #   misbruik (abuse of anything), homo and lesbisch (ordinary words),
+  #   euthanasie (a medical term), sleet and slet (`sleten`, worn, is not slet).
+  max_digits: 4
+  block_words:
+      ["seks", "seksen", "seksueel", "seksuele", "seksueler", "seksualiteit", "sex", "sexy",
+       "sexy's", "penis", "penissen", "vagina", "vagina's", "vaginale", "clitoris", "vulva",
+       "kut", "kutje", "kutjes", "kutten", "kuttig", "kutwijf", "kutzooi", "kutding",
+       "lul", "lulletje", "piemel", "piemels", "piemeltje", "piemeltjes",
+       "tiet", "tieten", "tietjes", "tietenbar", "neuken", "neuk", "neukt", "neukte",
+       "neukten", "geneukt", "neuker", "neukpartij", "verneuken", "verneukt", "verneukte",
+       "fuck", "fucks", "fucked", "fucker", "fucking", "fucken", "motherfucker", "bitch",
+       "bitches", "cunt", "pussy", "hoer", "hoeren", "hoertje", "hoertjes", "hoerenzoon",
+       "hoerenkast", "hoerenloper", "hoerenbuurt", "slet", "sletten", "slettenbak",
+       "klootzak", "klootzakken", "klote", "klotezooi", "klotezak", "stront", "stronten",
+       "strontje", "strontjes", "godverdomme", "godverdomd", "godverdorie", "godsamme",
+       "orgasme", "orgasmes", "orgie", "orgieen", "erectie", "erecties", "ejaculatie",
+       "ejaculeren", "sperma", "zaadlozing", "masturbatie", "masturberen", "masturbeert",
+       "masturbeerde", "gemasturbeerd", "porno", "pornos", "pornografie", "pornografisch",
+       "kinderporno", "anus", "anaal", "anale", "anaalseks", "klaarkomen", "klaargekomen",
+       "beffen", "gebeft", "dildo", "dildos", "dildo's", "vibrator", "vibrators",
+       "gangbang", "prostituee", "prostituees", "prostitutie", "bordeel", "bordelen",
+       "pooier", "pooiers", "gigolo", "callgirl", "callgirls", "sekswerker", "sekswerkers",
+       "condoom", "condooms", "condoompje", "condoompjes", "kapotje", "kapotjes",
+       "preservatief", "preservatieven", "schaamhaar", "schaamlip", "schaamlippen",
+       "schaamstreek", "geslachtsdeel", "geslachtsdelen", "geslachtsorgaan",
+       "geslachtsorganen", "geslachtsgemeenschap", "geslachtsziekte", "geslachtsziekten",
+       "neger", "negers", "negerin", "negerinnen", "negertje", "negertjes", "nikker",
+       "nikkers", "spleetoog", "spleetogen", "zwartjoekel", "zwartjoekels", "makak",
+       "makakken", "pedofiel", "pedofielen", "pedofilie", "pedo", "incest", "verkrachting",
+       "verkrachtingen", "verkrachter", "verkrachters", "verkrachten", "verkracht",
+       "verkrachtte", "verkrachtten", "aanranding", "aanrandingen", "zelfmoord",
+       "zelfmoorden", "zelfmoordenaar", "zelfdoding", "zelfdodingen", "suicide",
+       "polsader", "polsaders", "tatoeba"]
+  block_patterns:
+      ["^sex(?!t)", "^seks(?!t)", "^masturb", "^ejacul", "^pornogr", "^porno", "^prostitu",
+       "^verkracht", "^aanrand", "^pedofi", "^incest", "^zelfmoord", "^zelfdod", "^suicid",
+       "^neuk", "^geneuk", "^verneuk", "^condoom", "condoom", "^preservatie", "^kapotje",
+       "^hoer(?:en|tje|tjes|ig\\w*|kast|zoon|loper|buurt)?$", "^klootzak", "^godverd",
+       "^kankerlijer", "^kankerhoer", "^kankerlul", "^kankerjoch", "^kankermongool",
+       "^kut(?:je|jes|ten|tig|wijf|zooi|ding|lul|kop)?$", "^klote(?:zooi|zak|ding\\w*)?$",
+       "^stront(?:je|jes|en)?$", "^geslachtsdeel", "^geslachtsorg", "^geslachtsgemeen",
+       "^geslachtsziek", "^schaamlip", "^schaamhaar", "^schaamstreek", "^polsader",
+       "^kindermisbruik", "^anaalseks", "^analsex", "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (take one's life, kill, hang,
+  # shoot, drown or burn oneself, cut the wrists, a reflexive verb with the
+  # reflexive pronoun up to two words from it).
+  block_phrases:
+      ["\\b(?:zich|me|mij|je|jou|zichzelf|mezelf|jezelf|onszelf) (?:\\w+ ){0,2}(?:op ?gehangen|ophangen|ophangt|ophing|ophingen|ophang|verhangen|verhangt|verhing|verhingen)\\b",
+       "\\b(?:hang|hangt|hing|hingen|hangen)\\b (?:\\w+ ){0,2}(?:zich|me|mij|mezelf|zichzelf|jezelf) (?:\\w+ ){0,2}op\\b",
+       "\\b(?:zich|me|mij|je|zichzelf|mezelf|jezelf|onszelf) (?:\\w+ ){0,3}(?:van kant|van het leven)\\b",
+       "\\bhet leven (?:te )?(?:benemen|benam|benomen|ontnemen|ontnam|ontnomen)\\b",
+       "\\b(?:zich|me|mij|je|zichzelf|mezelf|jezelf|onszelf) (?:\\w+ ){0,2}(?:doodschieten|doodschoot|doodgeschoten|neerschieten|neergeschoten|doodsteken|doodstak|doodgestoken|vergiftigen|vergiftigde|vergiftigd|verdrinken|verdronk|verdronken|ombrengen|omgebracht|doden|doodde|gedood|opblazen|opgeblazen)\\b",
+       "\\bzich (?:\\w+ ){0,2}(?:in brand|aan(?:ste|gesto))\\w*",
+       "\\bin brand (?:te )?(?:steken|gestoken|stak|staken)\\b",
+       "\\bpolsen\\b (?:\\w+ ){0,3}(?:doorsnijd|doorsnijden|doorgesneden|doorsneed|opensnijd|opensnijden|opengesneden|opensneed)\\w*",
+       "\\b(?:sneed|snijdt|snijden|sneden|snijd)\\b (?:\\w+ ){0,3}polsen",
+       "\\bgeil(?:er|e|es|en|em)? als\\b"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["nl", "be", "sr"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text.
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA (omitted rather than shipped wrong). tools/transcribe.py has a Dutch
+# engine (broad IPA, e.g. `ɦœys`) and it is right for short common words, but
+# on a random sample of 600 entries its sounds differed from Wiktionary's own
+# IPA in 31 percent (stress ignored: compound and loanword schwa/e, `rave`,
+# `magneet`, `attaqueren`, `misdoen` `mɪzˈdun`, g/x before t, and stress that
+# is placed on the first syllable for words like `negeren` or `nuanceren`).
+# Even among 400 short words that have examples 10 percent differed. The
+# fix is a tool change (stress, prefix and loanword rules in the engine); then
+# `ipa: "transcribe"` and `phonetic_rules: "decks/nl/nl-phonetics.yaml"` go back
+# in. The Latin headword is its own reading, so `reading` is false (owner,
+# 2026-12-04).
+engines:
+  reading: false
+# Searches the built pack must answer (a gate of dictionary_validate.py).
+checks:
+  - {query: "huis", id: "huis#noun", via: "h"}
+  - {query: "Huis", id: "huis#noun", via: "h"}
+  - {query: "huizen", id: "huis#noun", via: "f"}
+  - {query: "lopen", id: "lopen#verb", via: "h"}
+  - {query: "liep", id: "lopen#verb", via: "f"}
+  - {query: "house", id: "huis#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # Primary letters in order. `ij` is two letters (i, j) in the modern
+  # spelling and sorts as such; accents (ë, é) are secondary.
+  alphabet: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+             "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

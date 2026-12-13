@@ -1,0 +1,164 @@
+# The Quechua dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar. Tool data only.
+#
+# Quechua in the Wiktionary extract is a MIX of varieties (Cusco-Collao, Ayacucho,
+# Bolivian, Ecuadorian, Ancash...) with different orthographies (k'/q'/p'/t'/ch'
+# ejectives with a straight apostrophe, a few with a curly one, `ş`, `mişki`);
+# the pack does not separate them. The language code is `qu` (the macrolanguage):
+# the pack is "Quechua as Wiktionary's `qu` section writes it", not one variety.
+schema: 1
+language: "qu"
+name: "Quechua"
+# Quechua's only script in assets/languages.yaml is `latin`. No other script
+# spelling exists in the source, so `filters.script_forms` is not used.
+scripts: ["LATIN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Quechua"
+    url: "https://kaikki.org/dictionary/Quechua/kaikki.org-dictionary-Quechua.jsonl"
+    lang_code: "qu"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Quechua"
+  tatoeba:
+    kind: "tatoeba"
+    lang: "que"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # The extract's parts of speech: noun, verb, adj, adv, num, pron, conj, det,
+  # intj, particle, postp, prep are kept. `suffix` (103, the agglutinative
+  # suffixes), `name` (proper nouns) and `character` (letters) are left out.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    postp: "postp"
+  # Spanish's safety set. The extract's sense tags seen: archaic (8) is the only
+  # one of the set that occurs; `historical` (17) and `neologism` are kept.
+  # Regional tags (Ecuador, Bolivia...) are kept and shown.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  # The source's table markers (`no-table-tags`, `qu-noun-v`...). Quechua noun
+  # tables hold 272 generated rows per noun and verb tables 54: each a real
+  # agglutinated form.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  # Whole words after lower-casing ONLY: this config sets `search.strip_marks:
+  # false` (`ñ` is a letter), and the Blocker folds with the same setting, so
+  # accents are NOT removed here: Spanish loans are listed with and without their
+  # accent (`violación`, `violacion`), and patterns use classes (`[oó]`). Quechua's
+  # own obscenity vocabulary is not something the config author can vouch for, so
+  # only words that are certain are listed: the Spanish loans Quechua text uses
+  # for these things (puta, mierda, carajo, sexo, violación, suicidio, condón...).
+  # Left out on purpose and listed here for a native reader: `cholo` (in-group
+  # term and slur), `indio`, `negro`, `gringo`, `serrano` (ordinary or ethnic
+  # terms, ambiguous), `coño` (also a mild interjection; its unaccented spelling
+  # is `cono`, cone), `coger`, `pija`, `polla`, `teta` (ordinary or regional),
+  # `muñeca` (doll, wrist), `zorra` (fox), `q'ara` (white man / bare / hairless),
+  # `chunchu` (Amazonian person, slur), `ñuñu` (breast, ordinary body word),
+  # `warkhukuy` (hang oneself or simply hang), `qhelli` (dirty), `ch'iti` (small /
+  # vulgar), `warmi puñuy` / `qhari warmi` phrases, `wañuchiy` alone (kill, also
+  # animals and weeds), `wañuy` (die).
+  block_words:
+      ["anal", "sex", "sexy", "sexi", "sexo", "sexual", "sexuales", "tatoeba",
+       "porno", "pornografia", "pornografía", "pornografico", "pornográfico",
+       "prostituta", "prostitutas", "prostitucion", "prostitución",
+       "puta", "putas", "puto", "putos", "putamadre", "hijueputa", "hijoeputa",
+       "mierda", "mierdas", "carajo", "carajos", "pendejo", "pendeja", "pendejos",
+       "cojudo", "cojuda", "cojudos", "cojudez", "huevon", "huevón", "huevona", "huevones", "webon", "webón",
+       "maricon", "maricón", "maricones", "marica", "maricas", "cabron", "cabrón", "cabrona", "cabrones",
+       "verga", "vergas", "pene", "penes", "vagina", "vaginas", "culo", "culos",
+       "follar", "chingar", "chingado", "chingada", "joder", "jodido", "jodida",
+       "masturbacion", "masturbación", "masturbarse", "orgasmo", "orgasmos",
+       "violacion", "violación", "violaciones", "violar", "violador", "violadores", "violo", "violó", "violaron", "violada",
+       "suicidio", "suicidios", "suicida", "suicidas", "suicidarse", "suicido", "suicidó", "suicidaron",
+       "ahorcarse", "ahorcado", "ahorcada", "ahorcaron", "ahorco", "ahorcó",
+       "condon", "condón", "condones", "preservativo", "preservativos",
+       "pedofilo", "pedófilo", "pedofilia", "incesto", "zoofilia", "necrofilia", "ramera", "mamada", "mamadas",
+       "eyaculacion", "eyaculación", "erotico", "erótico", "erotica", "erótica", "erotismo", "clitoris", "clítoris",
+       "testiculo", "testículo", "testiculos", "testículos", "escroto", "semen", "esperma", "nalgas"]
+  block_patterns:
+      ["^sexo", "^sexu", "^porno", "^pornog", "^er[oó]tic", "^masturb", "^eyacul", "^viol(?:ac|ad|ar|o$|ó$|en$|aron)",
+       "^suicid", "^ahorca", "^ahorc[oó]$", "^prostitu", "^cond[oó]n", "^preservativ", "^pedofil", "^ped[oó]fil", "^puta", "^pute", "^putos",
+       "^pendej", "^cojud", "^huev[oó]n", "^maric[oó]", "^cabr[oó]n", "^chinga", "^follar", "^mierd"]
+  # Regular expressions searched in the whole text (lower-cased, accents kept,
+  # single spaces): self-harm phrases. `kikin` is Quechua `kikin` (self);
+  # `wañuchi` is `wañuchiy` (to kill); `kikinta wañuchiy` / `kikillanta
+  # wañuchiy` / `wañuchikuy` with the reflexive suffix -ku (kill oneself).
+  # Spanish phrases for the Spanish loans.
+  block_phrases:
+      ['\bkiki\w* (?:\w+ ){0,2}wa[nñ]uchi\w*', '\bwa[nñ]uchiku\w*',
+       '\bquitar(?:se)? (?:\w+ )?(?:la )?vida\b', '\bmatar(?:se)\b', '\bse (?:ahorc[oó]|suicid[oó])\b',
+       '\bcort\w* (?:\w+ ){0,2}(?:venas|mu[nñ]ecas)\b', '\bahogar(?:se)\b',
+       '\bpegar(?:se)? un tiro\b', '\bsuicidar\w*']
+  link_tlds: ["pe", "bo", "ec", "ar", "eu"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    require_gloss_match: true
+# No IPA: tools/transcribe.py has no Quechua engine and decks/qu has no
+# phonetics file (checked 2026-12-04). The Latin headword is its own reading.
+engines:
+  reading: false
+  variety: "Quechua as Wiktionary's `qu` section writes it (a mix of varieties and orthographies)"
+checks:
+  - {query: "wasi", id: "wasi#noun", via: "h"}
+  - {query: "ñawi", id: "ñawi#noun", via: "h"}
+  - {query: "ch'aki", id: "ch'aki#adj", via: "h"}
+  - {query: "q'ara", id: "q'ara#adj", via: "h"}
+  - {query: "mikhuy", id: "mikhuy#verb", via: "h"}
+  - {query: "wasikunata", id: "wasi#noun", via: "f"}
+  - {query: "mikhuyku", id: "mikhuy#verb", via: "f"}
+  - {query: "p'unchay", id: "p'unchaw#noun", via: "f"}
+  - {query: "house", id: "wasi#noun", via: "g"}
+collation:
+  # Quechua's alphabet with its digraphs and ejectives as units (NFC): longer
+  # units win in the Collator (`chh` before `ch`, `ch'` before `ch`).
+  alphabet: ["a", "ch", "chh", "ch'", "e", "h", "i", "k", "kh", "k'", "l", "ll", "m", "n", "ñ", "o", "p", "ph", "p'", "q", "qh", "q'", "r", "s", "sh", "t", "th", "t'", "u", "w", "y"]
+search:
+  # `ñ` is a letter of its own in Quechua (`ñawi` eye, `nawi` is not a word),
+  # so the marks are kept.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

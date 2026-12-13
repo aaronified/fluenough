@@ -1,0 +1,368 @@
+schema: 1
+id: "el-en-school"
+kind: "layer"
+core: "el-school"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "School"
+license: "CC-BY-SA-4.0"
+description: "Pupils, students, lessons, exams, questions, answers, words and the dictionary. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5025":
+    native: "pupil (boy or man)"
+    notes:
+      "n1": "μαθητής (mathitís) is masculine: ο μαθητής (o mathitís)."
+    examples:
+      "Είμαι μαθητής.":
+        native: "I'm a student."
+        bases:
+          "Είμαι": "be"
+          "μαθητής": "pupil (boy or man)"
+      "Είστε μαθητές;":
+        native: "Are you students?"
+        bases:
+          "Είστε": "be"
+          "μαθητές": "pupil (boy or man)"
+      "Είμαστε μαθητές.":
+        native: "We are students."
+        bases:
+          "Είμαστε": "be"
+          "μαθητές": "pupil (boy or man)"
+  "el-5026":
+    native: "university student"
+    notes:
+      "n1": "φοιτητής (foititís) is masculine: ο φοιτητής (o foititís)."
+    examples:
+      "Είμαι φοιτητής.":
+        native: "I'm a student."
+        bases:
+          "Είμαι": "be"
+          "φοιτητής": "university student"
+      "Είστε φοιτητές;":
+        native: "Are you students?"
+        bases:
+          "Είστε": "be"
+          "φοιτητές": "university student"
+      "Είμαστε φοιτητές.":
+        native: "We are students."
+        bases:
+          "Είμαστε": "be"
+          "φοιτητές": "university student"
+  "el-5027":
+    native: "exam"
+    notes:
+      "n1": "εξέταση (exétasi) is feminine: η εξέταση (i exétasi)."
+    examples:
+      "Η εξέταση είναι εύκολη.":
+        native: "The exam is easy."
+        bases:
+          "Η": "the"
+          "εξέταση": "exam"
+          "είναι": "be"
+          "εύκολη": "easy"
+      "Η εξέταση είναι δύσκολη.":
+        native: "The exam is difficult."
+        bases:
+          "Η": "the"
+          "εξέταση": "exam"
+          "είναι": "be"
+          "δύσκολη": "difficult, hard, tough"
+      "Νομίζω, πέρασα τις εξετάσεις.":
+        native: "I think I passed the exams."
+        bases:
+          "Νομίζω": "think, to believe"
+          "πέρασα": "pass; to go past"
+          "τις": "the"
+          "εξετάσεις": "exam"
+  "el-5028":
+    native: "question"
+    notes:
+      "n1": "ερώτηση (erótisi) is feminine: η ερώτηση (i erótisi)."
+    examples:
+      "Καλή ερώτηση.":
+        native: "Good question!"
+        bases:
+          "Καλή": "good"
+          "ερώτηση": "question"
+      "Έχω ερωτήσεις.":
+        native: "I have questions."
+        bases:
+          "Έχω": "have"
+          "ερωτήσεις": "question"
+      "Απάντησε στην ερώτηση.":
+        native: "Answer the question."
+        bases:
+          "Απάντησε": "reply; to answer"
+          "στην": "in, at, to"
+          "ερώτηση": "question"
+  "el-5029":
+    native: "computer"
+    notes:
+      "n1": "υπολογιστής (ypoloyistís) is masculine: ο υπολογιστής (o ypoloyistís)."
+    examples:
+      "Έχεις υπολογιστή;":
+        native: "Do you own a computer?"
+        bases:
+          "Έχεις": "have"
+          "υπολογιστή": "computer"
+      "Εγώ έχω υπολογιστή.":
+        native: "I have a computer."
+        bases:
+          "Εγώ": "I"
+          "έχω": "have"
+          "υπολογιστή": "computer"
+      "Αγοράζει τον υπολογιστή.":
+        native: "He is buying the computer."
+        bases:
+          "Αγοράζει": "buy, to purchase"
+          "τον": "the"
+          "υπολογιστή": "computer"
+  "el-5030":
+    native: "mathematics"
+    notes:
+      "n1": "μαθηματικά (mathimatiká) is plural only (neuter): τα μαθηματικά (ta mathimatiká), mathematics as a subject."
+    examples:
+      "Είμαι καλός στα μαθηματικά.":
+        native: "I'm good at math."
+        bases:
+          "Είμαι": "be"
+          "καλός": "good"
+          "στα": "in, at, to"
+          "μαθηματικά": "mathematics"
+      "Αύριο έχουμε εξετάσεις μαθηματικών.":
+        native: "Tomorrow, we have a math test."
+        bases:
+          "Αύριο": "tomorrow"
+          "έχουμε": "have"
+          "εξετάσεις": "exam"
+          "μαθηματικών": "mathematics"
+      "Αυτός δεν είναι καλός στα μαθηματικά.":
+        native: "He is no good at math."
+        bases:
+          "Αυτός": "this, he"
+          "δεν": "not"
+          "είναι": "be"
+          "καλός": "good"
+          "στα": "in, at, to"
+          "μαθηματικά": "mathematics"
+  "el-5031":
+    native: "pupil (girl or woman)"
+    notes:
+      "n1": "μαθήτρια (mathítria) is feminine: η μαθήτρια (i mathítria)."
+    examples:
+      "Είμαι μαθήτρια.":
+        native: "I'm a student."
+        bases:
+          "Είμαι": "be"
+          "μαθήτρια": "pupil (girl or woman)"
+      "Είστε μαθήτριες;":
+        native: "Are you students?"
+        bases:
+          "Είστε": "be"
+          "μαθήτριες": "pupil (girl or woman)"
+      "Είμαστε μαθήτριες.":
+        native: "We are students."
+        bases:
+          "Είμαστε": "be"
+          "μαθήτριες": "pupil (girl or woman)"
+  "el-5032":
+    native: "dictionary"
+    notes:
+      "n1": "λεξικό (lexikó) is neuter: το λεξικό (to lexikó)."
+    examples:
+      "Έχεις ένα λεξικό;":
+        native: "Do you have a dictionary?"
+        bases:
+          "Έχεις": "have"
+          "ένα": "one"
+          "λεξικό": "dictionary"
+      "Έχετε μαζί σας λεξικό;":
+        native: "Do you have a dictionary with you?"
+        bases:
+          "Έχετε": "have"
+          "μαζί": "together, with"
+          "σας": "you (plural)"
+          "λεξικό": "dictionary"
+      "Χρειάζομαι καλό λεξικό.":
+        native: "I need a good dictionary."
+        bases:
+          "Χρειάζομαι": "need"
+          "καλό": "good"
+          "λεξικό": "dictionary"
+  "el-5033":
+    native: "sentence"
+    notes:
+      "n1": "πρόταση (prótasi) is feminine: η πρόταση (i prótasi)."
+    examples:
+      "Κατάλαβε μια πρόταση.":
+        native: "She understood a sentence."
+        bases:
+          "Κατάλαβε": "understand, realise"
+          "μια": "one"
+          "πρόταση": "sentence"
+      "Αυτή είναι μια πρόταση.":
+        native: "This is a sentence."
+        bases:
+          "Αυτή": "she"
+          "είναι": "be"
+          "μια": "one"
+          "πρόταση": "sentence"
+      "Διαβάζω αυτή την πρόταση.":
+        native: "I am reading this sentence."
+        bases:
+          "Διαβάζω": "read"
+          "αυτή": "she"
+          "την": "the"
+          "πρόταση": "sentence"
+  "el-5034":
+    native: "word"
+    notes:
+      "n1": "λέξη (léxi) is feminine: η λέξη (i léxi)."
+    examples:
+      "Δεν κατάλαβα λέξη.":
+        native: "I didn't understand a word."
+        bases:
+          "Δεν": "not"
+          "κατάλαβα": "understand, realise"
+          "λέξη": "word"
+      "Θυμάμαι αυτή τη λέξη.":
+        native: "I remember this word."
+        bases:
+          "Θυμάμαι": "remember"
+          "αυτή": "she"
+          "τη": "the"
+          "λέξη": "word"
+      "Μια λέξη ήταν αρκετή.":
+        native: "One word was enough."
+        bases:
+          "Μια": "one"
+          "λέξη": "word"
+          "ήταν": "be"
+          "αρκετή": "enough, sufficient, adequate"
+  "el-5035":
+    native: "lesson, class"
+    notes:
+      "n1": "μάθημα (máthima) is neuter: το μάθημα (to máthima)."
+    examples:
+      "Έχω μάθημα αύριο.":
+        native: "I have class tomorrow."
+        bases:
+          "Έχω": "have"
+          "μάθημα": "lesson, class"
+          "αύριο": "tomorrow"
+      "Το πρώτο μάθημα είναι εύκολο.":
+        native: "The first lesson is easy."
+        bases:
+          "Το": "the"
+          "πρώτο": "first"
+          "μάθημα": "lesson, class"
+          "είναι": "be"
+          "εύκολο": "easy"
+      "Τα μαθήματα ξεκινάνε πάλι σύντομα.":
+        native: "Classes are starting again soon."
+        bases:
+          "Τα": "the"
+          "μαθήματα": "lesson, class"
+          "ξεκινάνε": "start; to set off"
+          "πάλι": "again"
+          "σύντομα": "soon"
+  "el-5036":
+    native: "problem"
+    notes:
+      "n1": "πρόβλημα (próvlima) is neuter: το πρόβλημα (to próvlima)."
+    examples:
+      "Έχεις τρία προβλήματα.":
+        native: "You have three problems."
+        bases:
+          "Έχεις": "have"
+          "τρία": "three"
+          "προβλήματα": "problem"
+      "Υπάρχει κανένα πρόβλημα;":
+        native: "Is there a problem?"
+        bases:
+          "Υπάρχει": "exist; to be"
+          "κανένα": "nobody"
+          "πρόβλημα": "problem"
+      "Έχω ένα μεγάλο πρόβλημα.":
+        native: "I have a big problem."
+        bases:
+          "Έχω": "have"
+          "ένα": "one"
+          "μεγάλο": "big, large, great"
+          "πρόβλημα": "problem"
+  "el-5037":
+    native: "class, classroom"
+    notes:
+      "n1": "τάξη (táxi) is feminine: η τάξη (i táxi)."
+    examples:
+      "Ήρθα εδώ στην τρίτη τάξη.":
+        native: "I came here in third grade."
+        bases:
+          "Ήρθα": "come"
+          "εδώ": "here"
+          "στην": "in, at, to"
+          "τρίτη": "Tuesday"
+          "τάξη": "class, classroom"
+      "Δεν υπάρχει κανείς στην τάξη.":
+        native: "There's no one in the classroom."
+        bases:
+          "Δεν": "not"
+          "υπάρχει": "exist; to be"
+          "κανείς": "nobody"
+          "στην": "in, at, to"
+          "τάξη": "class, classroom"
+      "Το σχολείο μας έχει εννιά τάξεις.":
+        native: "Our school has nine classes."
+        bases:
+          "Το": "the"
+          "σχολείο": "school"
+          "μας": "our, us (clitic)"
+          "έχει": "have"
+          "εννιά": "nine"
+          "τάξεις": "class, classroom"
+  "el-5038":
+    native: "story, history"
+    notes:
+      "n1": "ιστορία (istoría) is feminine: η ιστορία (i istoría)."
+    examples:
+      "Πώς τελειώνει η ιστορία αυτή;":
+        native: "How does this story end?"
+        bases:
+          "Πώς": "how"
+          "τελειώνει": "finish, complete, end"
+          "η": "the"
+          "ιστορία": "story, history"
+          "αυτή": "she"
+      "Αυτή είναι η ιστορία μιας γάτας.":
+        native: "This is the story of a cat."
+        bases:
+          "Αυτή": "she"
+          "είναι": "be"
+          "η": "the"
+          "ιστορία": "story, history"
+          "μιας": "one"
+          "γάτας": "cat"
+  "el-5039":
+    native: "answer"
+    notes:
+      "n1": "απάντηση (apántisi) is feminine: η απάντηση (i apántisi)."
+    examples:
+      "Έχω την απάντηση.":
+        native: "I have the answer."
+        bases:
+          "Έχω": "have"
+          "την": "the"
+          "απάντηση": "answer"
+      "Θέλω μια απάντηση.":
+        native: "I want an answer."
+        bases:
+          "Θέλω": "want"
+          "μια": "one"
+          "απάντηση": "answer"
+      "Ξέρεις την απάντηση;":
+        native: "Do you know the answer?"
+        bases:
+          "Ξέρεις": "know"
+          "την": "the"
+          "απάντηση": "answer"

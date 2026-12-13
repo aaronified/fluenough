@@ -1,0 +1,187 @@
+# The Nepali dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "ne"
+name: "Nepali"
+# Nepali's first (and only) script in assets/languages.yaml is `devanagari`: the
+# headwords are written in it. Wiktionary's Nepali extract has 2,334 records, all
+# Devanagari but three (a hyphen-led affix and a dotted-circle diacritic entry),
+# which are skipped. Its Devanagari entries carry no tagged other-script spelling
+# (the Latin and IPA rows of its tables are romanisations, not a script), so
+# `filters.script_forms` is empty.
+scripts: ["DEVANAGARI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Nepali"
+    url: "https://kaikki.org/dictionary/Nepali/kaikki.org-dictionary-Nepali.jsonl"
+    lang_code: "ne"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Nepali"
+  # Tatoeba's own code: Nepali is `npi` (about 4,500 sentences; `nep` answers 404),
+  # translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "npi"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Nepali's extract also has `name`
+  # (proper nouns, 160), `character` (54), `suffix`, `prefix`: not kept, as for
+  # Spanish. `counter` (the numeral classifiers) is kept as `clf`, as Bengali does.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+    counter: "clf"
+  # The same safety set as Spanish (the validator's gate). The extract's other
+  # tags (Hinduism, India, Nepal, colloquial, childish, literary, honorific,
+  # informal, slang) are register, region or topic, which a sense shows as tags.
+  # `slang` is not dropped: its senses are mostly everyday (`a police officer`,
+  # `wife`), and the explicit ones are tagged `vulgar` as well (dropped). An
+  # explicit gloss without a vulgar tag stays, its examples blocked (policy as
+  # Spanish): छोल्नु (masturbate), बोका, बोको (pervert).
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling"]
+  # Nepali's declension and conjugation tables carry a romanisation, table
+  # markers (`ne-decl-noun`, `dative`, `2nd conjugation: vowel-ending stem`) and
+  # notes: a form with a letter outside Devanagari is dropped, so no romanised
+  # form is kept (owner, 2026-12-04).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words, and `block_patterns` (regular expressions searched in each word, so a
+  # stem blocks every case ending). Only words whose meaning is certain are
+  # listed. Left out on purpose, because they are everyday words in other senses
+  # or their sense is uncertain: लिङ्ग / लिंग (gender, mark), वीर्य (vigour),
+  # घण्टा (hour, bell), लाडो (darling), पुती (a bead, pupil), भुत्रो (zero),
+  # मुजी, माचिक्नी, खाते (insults of uncertain strength), देसी and धोती (a slur in
+  # one sense, an ordinary word, a garment, in another), बुढी (old woman),
+  # फाँसी (noose, execution), काम (work, desire), हत्या (killing), कुकर्म.
+  max_digits: 4
+  block_words:
+      ["रण्डी", "रन्डी", "रंडी", "रण्डीको", "छक्का", "हब्सी", "झाँट", "जाँठो", "लाँडो",
+       "फुसी", "ठोक्नु", "ठन्कनु", "ठन्काउनु", "छोल्नु", "चिक्नु", "बोका", "बोको",
+       "यौन", "सम्भोग", "संभोग", "मैथुन", "हस्तमैथुन", "बलात्कार", "बलात्कारी",
+       "वेश्या", "वेश्यावृत्ति", "योनि", "शिश्न", "स्तन", "नग्न", "अश्लील",
+       "सेक्स", "सेक्सी", "पोर्न", "कण्डम", "कन्डम", "आत्महत्या", "आत्मघात",
+       "आत्मदाह", "हरामी", "हरामजादा", "भोसडी", "गाँड", "चुत", "tatoeba"]
+  block_patterns:
+      ["^रण्डी", "^रन्डी", "^रंडी", "^छक्का", "^हब्सी", "^झाँट", "^जाँठो", "^यौन",
+       "^सम्भोग", "^संभोग", "^मैथुन", "^हस्तमैथुन", "^बलात्कार", "^वेश्या", "^शिश्न",
+       "^अश्लील", "^सेक्स", "^पोर्न", "^कण्डम", "^कन्डम", "^आत्महत्या", "^आत्मघात",
+       "^आत्मदाह", "^हरामी", "^हरामजादा", "^भोसडी", "^गाँड", "^चुत", "^चोद",
+       "^मादरचोद", "^tatoeba", "[a-z]"]
+  # `[a-z]` (searched after folding, so also upper case) drops every example whose
+  # Nepali side holds a Latin letter: romanisation, usage notes and source titles
+  # (the pack has no romanised text; wiki/Plan-Dictionary.md, owner 2026-12-04).
+  # Regular expressions searched in the whole sentence: self-harm phrases whose
+  # words are all ordinary (killing oneself, hanging oneself, drowning oneself,
+  # cutting the wrist).
+  block_phrases:
+      ["झुण्डिएर", "झुन्डिएर", "झुण्डेर\\s+मर", "फाँसी\\s+(लगा|झुण्ड|खा)",
+       "घाँटी\\s+(कस|च्याप)", "डुबेर\\s+मर", "डुबी\\s+मर", "नाडी\\s+काट", "नारी\\s+काट",
+       "नस\\s+काट", "आफूलाई\\s+(मार|सक्कि|हत्या)", "ज्यान\\s+(दिन|फाल)",
+       "आफ्नो\\s+ज्यान\\s+लि"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["in", "np"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "postp"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# No IPA. tools/transcribe.py has a Nepali engine (`nepali`, broad IPA; the rules
+# file decks/ne/ne-phonetics.yaml is on decks-live), but on a sample of 15
+# Wiktionary entries it disagrees with the source on more than notation:
+# गुजराती (the engine inserts a schwa), शून्य (sunjʌ against the source's
+# sunːe), सांझ (vowel length and the final consonant), ऋषि (ri against ɾi) and
+# word-final schwa (शुभ: source subʱʌ, engine subʱ). So the pack carries no IPA
+# rather than a wrong one (brief: omit rather than ship wrong IPA). The engine's
+# Latin reading is not Devanagari, so `reading` is false (owner, 2026-12-04).
+engines:
+  reading: false
+# Test searches of the built pack (ids taken from the converter's output).
+checks:
+  - {query: "घर", id: "घर#noun", via: "h"}
+  - {query: "क्षत्रिय", id: "क्षत्रिय#noun", via: "h"}
+  - {query: "ज्ञान", id: "ज्ञान#noun", via: "h"}
+  - {query: "आमा", id: "आमा#noun", via: "h"}
+  - {query: "सुन्दर", id: "सुन्दर#adj", via: "h"}
+  - {query: "घरलाई", id: "घर#noun", via: "f"}
+  - {query: "जान्छ", id: "जानु#verb", via: "f"}
+  - {query: "water", id: "जल#noun", via: "g"}
+  - {query: "knowledge", id: "ज्ञान#noun", via: "g"}
+# Devanagari order: vowels, then anusvara, visarga and candrabindu, then the
+# consonants from क to ह, then the three conjunct letters Nepali dictionaries
+# list last (क्ष, त्र, ज्ञ). Nukta letters are the base plus U+093C (NFC keeps
+# them as pairs). Vowel signs, the virama and the avagraha are not listed: they
+# sort after the letters by code point. A longer unit beats its letters.
+collation:
+  alphabet: ["अ", "आ", "इ", "ई", "उ", "ऊ", "ऋ", "ए", "ऐ", "ओ", "औ",
+             "ं", "ः", "ँ",
+             "क", "क़", "ख", "ख़", "ग", "ग़", "घ", "ङ",
+             "च", "छ", "ज", "ज़", "झ", "ञ",
+             "ट", "ठ", "ड", "ड़", "ढ", "ढ़", "ण",
+             "त", "थ", "द", "ध", "न",
+             "प", "फ", "फ़", "ब", "भ", "म",
+             "य", "य़", "र", "ल", "व", "श", "ष", "स", "ह",
+             "क्ष", "त्र", "ज्ञ"]
+search:
+  # Devanagari's marks (vowel signs, virama, anusvara, visarga) are letters:
+  # kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

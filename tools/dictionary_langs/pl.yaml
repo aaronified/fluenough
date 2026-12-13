@@ -1,0 +1,283 @@
+# The Polish dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "pl"
+name: "Polish"
+# Polish's first (and only) script in assets/languages.yaml is `latin`; the
+# headwords are written in it (with ą ć ę ł ń ó ś ź ż). A headword with a letter
+# outside it is skipped and listed. No other-script spelling exists for Polish
+# in the source, so `filters.script_forms` is not used.
+scripts: ["LATIN"]
+# Pack metadata (the index and the manifest carry them).
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # The oldest app that can read the pack. Not yet released: a placeholder
+  # until the Words tab ships (set it to that release before the index is
+  # published for apps).
+  min_app: "0.14.0"
+  # Entries per shard file, keys per index shard, and the size budget in
+  # bytes. The build fails above it (files under 20 MB so decks-live, a git
+  # repo, stays healthy).
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+# Where the data comes from. Each source is named, and one tool step reads it.
+sources:
+  wiktionary:
+    kind: "kaikki"
+    # The extract's name on kaikki.org (also phonetic_languages.yaml's `dump`).
+    dump: "Polish"
+    url: "https://kaikki.org/dictionary/Polish/kaikki.org-dictionary-Polish.jsonl"
+    lang_code: "pl"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Polish"
+  # Example sentences with their English translation (stage 2). Tatoeba's own
+  # codes: the language, and the language of the translations.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "pol"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+# What the converter keeps.
+filters:
+  # Parts of speech kept, by kaikki's name, to the pack's short code. Proper
+  # nouns (`name`), `prefix`, `suffix`, `interfix`, `character`, `symbol` and
+  # `punct` are left out.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    proverb: "proverb"
+    prep_phrase: "phrase"
+    adv_phrase: "phrase"
+    postp: "postp"
+  # A sense with any of these tags is dropped (archaic, rare, offensive).
+  # `dated` and `uncommon` senses are kept: vocabulary a learner meets, shown
+  # with their tag. Tags are matched as words too (`slur` drops `ethnic-slur`),
+  # and the source's raw tags are judged like its tags. Two tags are added to
+  # Spanish's set because the Polish extract uses them (written in lower case: the
+  # converter lower-cases the source's tags before comparing): `middle` (the tag pair
+  # `Middle` `Polish` marks a sense that belongs to Middle Polish, the language
+  # of 1500 to 1800, 3,500 senses such as `adamant` "diamond" or `bot` "Middle
+  # Polish form of but") and `dialectal` (regional senses such as the Łowicz
+  # ones: `pies` "support of a loom's toothed wheel"). A learner of modern
+  # Polish is not taught either. `middle` also matches the words of a few other
+  # tags (`Middle-Ages` on `pauper`, `with się or in Middle Polish` on `rozmówić`
+  # and `domawiać`): about five valid senses are lost; a config cannot tell them
+  # from the tag pair.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard", "middle", "dialectal"]
+  # A form row with any of these tags is dropped. Spanish's table markers. The
+  # Polish extract does not tag its periphrastic rows, so they are cut by
+  # `form_strip` below instead. `error-unrecognized-form` (a valid form the
+  # table tool could not tag: `on`'s `ona`, `ono`) rows are kept.
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  forms_in_script: true
+  # The source's verb and degree tables are periphrastic and prefix a particle
+  # or an auxiliary to the form (`będzie wymagał` future, `by wymagał` and
+  # `bym wymagał` conditional, `niech wymaga` imperative, `bardziej piękny`
+  # comparative, 500,000 rows): the particle is cut and the single word
+  # (`wymagał`, `wymagać`) stays. The past rows are written with a clitic
+  # marker in front (`-(e)m wymagał`, `-(e)śmy wymagali`; the clitic alone,
+  # `-am`, goes whole). `no derived adverb` and `equivalent ...` are the
+  # source's notes, not forms. A footnote digit after a letter (`tą1`) is cut.
+  # The impersonal conditional rows end in `by` (`abdankowano by`): it is cut.
+  # Applied in order.
+  form_strip:
+    - "^-\\S*$"
+    - "^-\\S* "
+    - "^(?:będę|będziesz|będzie|będziemy|będziecie|będą|bym|byś|by|byśmy|byście|niech|bardziej|najbardziej|było|byłoby) "
+    - "^no derived adverb$"
+    - "^equivalent .*$"
+    - "(?<=[^\\W\\d_])\\d+$"
+    - " by$"
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+# Tatoeba sentences linked to entries by the words they hold (the entry's
+# headword, or a row of its forms table). Short, common sentences first.
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (tools/dictionary_lib.py `Blocker`; the translation
+  # side uses tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide, hanging,
+  # drowning or poisoning oneself), the word Tatoeba, e-mail addresses, links,
+  # and more than `max_digits` digits. Whole words after lower-casing and
+  # removing accents, so every list below is written in that folded spelling:
+  # ą ć ę ń ó ś ź ż are written a c e n o s z z, but `ł` is NOT decomposed by
+  # NFKD and stays `ł` (so `gówno` is `gowno`, `pedał` would be `pedał`).
+  # `block_patterns` are regular expressions searched in each such folded word,
+  # for stems (Polish is heavily inflected and prefixed: `wkurwić`, `pierdolony`,
+  # `zajebisty`). Ordinary words are left alone, and these ambiguous ones are
+  # left out on purpose (an ordinary sense and an offensive one, or a mild
+  # one): `dupa` and `dupek` (bottom, fool; mild colloquial), `dymać` (to hurry; also vulgar), `ciocie` (aunts), `kutas` (tassel
+  # and penis), `suka` (female dog), `szmata` (rag), `pedał` (pedal and slur),
+  # `pieprzyć` is blocked but `pieprz` (pepper) is not, `gwałt` (also `na
+  # gwałt`, in a hurry), `wisielec` (also the word game), `stryczek`,
+  # `szubienica`, `nadgarstek` (wrist), `pochwa` (scabbard and vagina),
+  # `jądro` (nucleus and testicle), `stosunek` (relation and intercourse),
+  # `zboczenie` (deviation, also `zbocze` slope), `żyd`, `ruski`, `lesbijka`,
+  # `gej`, `burdel` is blocked, `cholera`, `kurde` and `kurczę` (mild
+  # euphemisms), `frajer`, `debil`, `kretyn`, `idiota`, `wieśniak`, `kupa`,
+  # `syf`, `lajno`, `walić` (hit), `rżnąć` (cut), `lody`, `laska` (stick,
+  # girl), `obciągnąć`, `topić się` and `zawiesić się` (without `u` or a
+  # suicide verb: drowning by accident, a computer hanging). The validator
+  # proves none of the listed words is left in a shipped example.
+  max_digits: 4
+  block_words:
+      ["anal", "sex", "sexy", "sexi", "fallus", "alfons", "gigolo", "wibrator", "dildo", "striptiz", "tatoeba",
+       "seks", "seksu", "seksem", "seksie", "seksy", "seksom", "seksach", "seksami", "seksie",
+       "penis", "penisa", "penisem", "penisie", "penisy", "penisow", "penisowi",
+       "wagina", "waginy", "wagine", "waginie", "wagina", "waginie",
+       "ciota", "cioty", "ciote", "ciotom", "ciotami", "ciotach",
+       "kondom", "kondomy", "kondomow", "kondomem", "kondomie", "kondomu",
+       "czarnuch", "czarnuchy", "czarnucha", "czarnuchem", "czarnuchow",
+       "zydek", "zydki", "zydka", "zydkiem", "zydkow", "zydzisko", "zydziska",
+       "fiut", "fiuta", "fiutem", "fiucie", "fiuty", "fiutow", "fiutowi", "fiutek", "fiutka",
+       "sperma", "spermy", "spermie", "sperme", "spermie", "spermą", "spermie",
+       "cwel", "cwela", "cwelem", "cwele", "cwelu", "cweli", "cwelow", "cwelowi",
+       "pedryl", "pedryle", "pedryla", "pedrylem", "pedrylow",
+       "ciapaty", "ciapaci", "ciapatego", "ciapatym", "ciapatych", "ciapate",
+       "arabus", "arabusy", "arabusa", "arabusem", "arabusow",
+       "szczac", "szczam", "szczasz", "szczy", "szczyny", "szczynach",
+       "masturbacja", "masturbacji", "masturbacje", "onanizm", "onanizmu", "onanista",
+       "orgazm", "orgazmu", "orgazmem", "orgazmy", "orgazmow", "orgazmie",
+       "porno", "pornos", "pornole", "burdel", "burdele", "burdelu", "burdelem", "burdeli",
+       "prostytutka", "prostytutki", "prostytutke", "prostytutek", "prostytucja", "prostytucji",
+       "dziwka", "dziwki", "dziwke", "dziwek", "dziwko", "dziwkom", "dziwkami", "dziwkach", "dziwce",
+       "kurwa", "kurwy", "kurwe", "kurwie", "kurwo", "kurwom", "kurwami", "kurwach", "kurew",
+       "samobojstwo", "samobojstwa", "samobojstwu", "samobojstwem", "samobojstwie", "samobojstwy",
+       "samobojca", "samobojcy", "samobojcow", "samobojcza", "samobojczy",
+       "gwałciciel", "gwałciciela", "gwałciciele", "gwałcicieli", "gwałcicielem",
+       "pedofil", "pedofila", "pedofile", "pedofilem", "pedofilia", "pedofilii", "pedofili",
+       "kazirodztwo", "kazirodztwa", "kazirodztwie", "zoofil", "zoofilia", "zoofilii"]
+  block_patterns:
+      ["^sex", "^seksow", "^seksual", "^seksap", "^seksis", "^seksizm", "^sekso", "^seksu", "^seksf",
+       "^pornog", "^pornos", "^erotyk", "^erotycz", "^masturb", "^onani", "^ejakul", "^erekcj",
+       "^orgi(?:a|e|i|ach|ami|om)$", "^analn", "^wagin", "^penis", "^kondom", "^prezerwat",
+       "^lechtaczk", "^moszn", "^sutek", "^sutk", "^cycek", "^cycki", "^cycuszk",
+       "^prostytu", "^nierzad", "^zdzir", "^lafirynd", "^ladacznic", "^lupanar", "^dziwk", "^dziwek",
+       "kurw", "kurew", "pierdol", "pierdal", "pierdz", "^pierd", "^pieprzon", "^pieprzyc$", "^pieprzy$", "^pieprzysz$", "^pieprzyl", "^pieprzyj", "^pieprzmy$",
+       "jeba", "jebi", "jebn", "jebu", "jebl", "jebo",
+       "^pizd", "^chuj", "^huj", "^ciul",
+       "^cip(?:a|e|y|ie|o|k[aeio]|ce|om|ami|ach)$",
+       "^[a-z]{0,3}sra(?:c|l|ł|n|m|j|k|s)", "^sraj", "^sranie", "^sram", "^sraka",
+       "^gowno", "^gowna", "^gowni", "^gowien", "^gownia",
+       "ruch(?:ac|a[lł]|an|asz|aj)", "^rucham$", "^ruchamy$", "^ruchacie$",
+       "^szcza(?:c|m|sz|l|ł|j|n)", "^szczyn", "^zbok", "^zboczenc", "^zboczency", "^molest",
+       "^pedofil", "^pedofili", "^zoofil", "^kazirodz", "^nekrofil", "^zgwa[lł]c", "^gwa[lł]c",
+       "^samoboj", "^samokalecz", "^samookalecz", "^samospal", "^targn",
+       "^murzyn", "^cygan", "^moskal(?:$|a$|e$|i$|u$|em$|om$|ami$|ach$|ow$|ski)", "^kacap", "^czarnuch", "^pedryl", "^ciapat", "^arabus",
+       "^zydek", "^zydki", "^zydzisko", "^tatoeba"]
+  # Regular expressions searched in the whole sentence (folded, single spaces):
+  # self-harm phrases whose words are all ordinary (take one's life, kill,
+  # hang, drown or poison oneself, slit one's wrists, shoot oneself in the
+  # head). `zawiesic sie` and `topic sie` alone are left out: a computer
+  # hangs, a person can drown by accident.
+  block_phrases:
+      ['\bpowiesi\w* (?:\w+ ){0,2}sie\b', '\bpowiesz[eąa] sie\b', '\bwiesza\w* (?:\w+ ){0,2}sie\b',
+       '\bwiesz[ae] sie\b', '\bwieszac sie\b',
+       '\butopi(?:c|ł|l|sz|my|cie)\w* (?:\w+ ){0,2}sie\b',
+       '\bodebra\w* (?:\w+ ){0,2}sobie (?:\w+ ){0,2}zyc\w*', '\bodbier\w* (?:\w+ ){0,2}sobie (?:\w+ ){0,2}zyc\w*',
+       '\bsobie (?:\w+ ){0,2}(?:odebra|odbier|odejm|odjac)\w* (?:\w+ ){0,2}zyc\w*',
+       '\bpozbaw\w* (?:\w+ ){0,2}(?:sie|siebie) (?:\w+ ){0,2}zyc\w*',
+       '\bsobie (?:\w+ ){0,2}zycie (?:\w+ ){0,2}(?:odebrac|odebral\w*|odebrala|odbierac)\b',
+       '\bzabi(?:c|ł|l|j)\w* (?:\w+ ){0,2}sie\b',
+       '\b(?:podci|podcin|przeci|przecin|poderzn|poder)\w* (?:\w+ ){0,2}(?:zyl\w*|nadgarst\w*|gard[lł]\w*)',
+       '\b(?:podci|podcin|przeci|przecin)\w* (?:\w+ ){0,2}sobie',
+       '\b(?:strzeli|strzela|strzel|palna[lł]|palnac|palne|palne[lł]a)\w* (?:\w+ ){0,2}sobie (?:\w+ ){0,2}w (?:[lł]eb|g[lł]ow|skron|usta)\w*',
+       '\b\w*strzeli(?:c|ł|l)\w* (?:\w+ ){0,2}sie\b',
+       '\bpodpal\w* (?:\w+ ){0,2}sie\b', '\b(?:spali|spala)\w* (?:\w+ ){0,2}zywcem\b',
+       '\botru(?:c|ł|l|w|j)\w* (?:\w+ ){0,2}sie\b', '\bzatru(?:c|ł|l|w|j)\w* (?:\w+ ){0,2}sie\b',
+       '\bskoczy\w* (?:\w+ ){0,3}pod (?:pociag|tramwaj|samochod)',
+       '\bnie chce (?:mi sie )?zyc\b', '\bchce (?:mi sie )?umrzec\b']
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["pl", "eu"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example. A word with one vulgar sense
+  # among many is not sensitive.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    # Per entry, over and above the examples Wiktionary gave its senses.
+    max_per_entry: 3
+    # Longest sentence kept, in characters, and the range of words preferred.
+    max_chars: 100
+    min_words: 3
+    ideal_words: 6
+    max_words: 12
+    # The longest multi-word headword or form looked for (words).
+    max_ngram: 4
+    # A single word of these parts of speech is never linked by itself: it
+    # would match any homograph in running text.
+    skip_pos: ["intj", "part", "det", "phrase", "contr"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# IPA only from the app's own engines: tools/transcribe.py has a Polish engine
+# (broad IPA, e.g. `ˈʂkɔwa`); decks/pl/pl-phonetics.yaml (narrow [ ] form) lives
+# on decks-live; the path below resolves on the pack branch. The Latin headword
+# is its own reading, so `reading` is false (owner, 2026-12-04).
+engines:
+  ipa: "transcribe"
+  reading: false
+  phonetic_rules: "decks/pl/pl-phonetics.yaml"
+  variety: "Standard Polish as tools/transcribe.py writes it (broad IPA, narrow [ ] form from the decks/pl phonetic rules)"
+# Searches the built pack must answer (a gate of dictionary_validate.py).
+checks:
+  - {query: "szkoła", id: "szkoła#noun", via: "h"}
+  - {query: "łódź", id: "łódź#noun", via: "h"}
+  - {query: "łodz", id: "łódź#noun", via: "h"}
+  - {query: "chrzaszcz", id: "chrząszcz#noun", via: "h"}
+  - {query: "książka", id: "książka#noun", via: "h"}
+  - {query: "ksiazka", id: "książka#noun", via: "h"}
+  - {query: "poszedł", id: "pójść#verb", via: "f"}
+  - {query: "dziękuję", id: "dziękować#verb", via: "f"}
+  - {query: "house", id: "dom#noun", via: "g"}
+# How headwords sort and are searched.
+collation:
+  # The letters of the Polish alphabet in order, in NFC, each diacritic letter
+  # its own letter (ą after a, ć after c, ę after e, ł after l, ń after n, ó
+  # after o, ś after s, ź and ż last); q, v and x, which Polish uses only in
+  # loanwords, take their place in the Latin order. Digraphs (ch, cz, dz, dź,
+  # dż, rz, sz) are not letters of their own in Polish collation.
+  alphabet: ["a", "ą", "b", "c", "ć", "d", "e", "ę", "f", "g", "h", "i", "j", "k",
+             "l", "ł", "m", "n", "ń", "o", "ó", "p", "q", "r", "s", "ś", "t", "u",
+             "v", "w", "x", "y", "z", "ź", "ż"]
+search:
+  # The search key of a word: NFKD, the combining marks removed, lower case.
+  # Marks are removed because a learner types Polish without them: NFKD turns
+  # ą ć ę ń ó ś ź ż into a c e n o s z z (`zrodlo` finds `źródło`? no: its `ł`
+  # stays, see next). It does not decompose `ł`, which stays `ł` in the key:
+  # `lodz` does not find `łódź`; `łodz` does. A tool gap, reported for pl.
+  strip_marks: true
+  lowercase: true
+  # English gloss search: the words of the first senses' glosses.
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

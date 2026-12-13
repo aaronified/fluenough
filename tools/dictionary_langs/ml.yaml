@@ -1,0 +1,179 @@
+# The Malayalam dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "ml"
+name: "Malayalam"
+# Malayalam's first (and only) script in assets/languages.yaml is `malayalam`:
+# the headwords are written in it. Wiktionary's Malayalam extract gives no
+# other-script spelling of a headword (its non-Malayalam forms are
+# romanisations and table notes), so `filters.script_forms` is empty.
+scripts: ["MALAYALAM"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Malayalam"
+    url: "https://kaikki.org/dictionary/Malayalam/kaikki.org-dictionary-Malayalam.jsonl"
+    lang_code: "ml"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Malayalam"
+  # Tatoeba's own code: Malayalam is `mal`, translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "mal"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Malayalam's extract also has `name`
+  # (proper nouns), `character`, `suffix`, `prefix`, `interfix`, `symbol`:
+  # not kept, as for Spanish.
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    postp: "postp"
+    prep: "prep"
+    prep_phrase: "phrase"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    phrase: "phrase"
+    proverb: "proverb"
+  # The same safety set as Spanish (the validator's gate). The extract's other
+  # tags (Hinduism, literary, poetic, dialectal, slang, colloquial, honorific,
+  # impolite)
+  # are register, region or topic, which a sense shows as tags.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical"]
+  # Malayalam's declension tables carry a romanisation for nearly every row
+  # and notes: a form with a letter outside Malayalam script is dropped, so no
+  # romanised form is kept (owner, 2026-12-04).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words, and `block_patterns` (regular expressions searched in each word, so
+  # a stem blocks every case ending). Ordinary words are left alone: the words
+  # ലിംഗം (also "gender"), ബീജം (also "seed"), ശുക്ല- (ശുക്ലപക്ഷം) and നഗ്ന- stems are
+  # not blocked by prefix, only the obscene words themselves as whole words.
+  max_digits: 4
+  block_words:
+      ["പൂർ", "പൂറ്", "പൂറി", "പൂറിമോൻ", "കുണ്ണ", "കുണ്ണകൾ",
+       "മൈര്", "മൈരൻ", "മൈരു", "തായോളി", "തെണ്ടി", "പൂറിമക്കൾ",
+       "ഊമ്പ്", "ഊമ്പി", "പണ്ണുക", "പണ്ണി", "കഴപ്പ്", "പരട്ട",
+       "പുലയാടി", "പൂലാടി", "പട്ടിത്തെണ്ടി", "നായിന്റെ", "നായിൻറെ", "ലൈംഗികം",
+       "ലൈംഗിക", "ലൈംഗികത", "സെക്സ്", "സംഭോഗം", "രതി", "അശ്ലീലം",
+       "അശ്ലീല", "വേശ്യ", "വേശ്യാവൃത്തി", "ബലാത്സംഗം", "ബലാൽസംഗം", "ബലാത്കാരം",
+       "മാനഭംഗം", "യോനി", "ശുക്ലം", "കോണ്ടം", "ഗർഭനിരോധന", "മുല",
+       "മുലകൾ", "മുലക്കണ്ണ്", "സ്തനം", "സ്തനങ്ങൾ", "നഗ്ന", "നഗ്നത",
+       "നഗ്നയായ", "ആത്മഹത്യ", "ആത്മഹത്യാ", "തൂങ്ങിമരണം", "തൂങ്ങിമരിച്ച", "തൂങ്ങിമരിക്കുക",
+       "tatoeba", "കൂതി", "കൂത്തി", "പുണ്ട", "ചൂത്ത്", "തേവിടിച്ചി",
+       "തേവിടിശ്ശി", "കുലട", "ഇണചേരൽ", "ഉദ്ധാരണം", "വൃഷണം", "ശിശ്നം",
+       "ജനനേന്ദ്രിയം", "ഗുദം", "വേഴ്ച", "രതിമൂർച്ഛ", "രേതസ്", "അമ്മിഞ്ഞ"]
+  block_patterns:
+      ["^ആത്മഹത്യ", "^ബലാത്സംഗ", "^ബലാൽസംഗ", "^ബലാത്കാര", "^മാനഭംഗ", "^ലൈംഗിക",
+       "^അശ്ലീല", "^വേശ്യ", "^പൂറ്", "^പൂറി", "^കുണ്ണ", "^മൈര",
+       "^തായോളി", "^ഊമ്പ", "^പണ്ണ", "^കഴപ്പ്", "^പുലയാടി", "^യോനി",
+       "^കോണ്ടം", "^ഗർഭനിരോധന", "^മുല(?!്)", "^സ്തന", "^സംഭോഗ", "^തൂങ്ങിമര",
+       "^സെക്സ്", "^tatoeba"]
+  # Regular expressions searched in the whole sentence: self-harm phrases whose
+  # words are all ordinary (ending one's life, hanging oneself).
+  block_phrases:
+      ["ജീവനൊടുക്ക", "ജീവൻ ഒടുക്ക", "ജീവൻ അവസാനിപ്പി", "ജീവിതം അവസാനിപ്പി", "തൂങ്ങി മരി", "തൂങ്ങിച്ചാ",
+       "തൂങ്ങി ചാ", "കഴുത്തിൽ കയർ", "കഴുത്ത് ഞെരി", "കഴുത്തറു", "കഴുത്ത് മുറി", "കെട്ടിത്തൂങ്ങ",
+       "കെട്ടി തൂങ്ങ", "കഴുത്ത് ഞെരു"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["in"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# IPA only from the app's own engines: tools/transcribe.py has a Malayalam
+# engine (broad IPA, e.g. `ʋeɭɭam`). decks/ml/ml-phonetics.yaml (narrow [ ]
+# form) lives on decks-live; the path below resolves on the pack branch. The
+# engine's Latin reading (`veḷḷaṁ`) is not in Malayalam script, so `reading` is
+# false (owner, 2026-12-04).
+engines:
+  ipa: "transcribe"
+  reading: false
+  phonetic_rules: "decks/ml/ml-phonetics.yaml"
+  variety: "Standard Malayalam as tools/transcribe.py writes it (broad IPA, narrow [ ] form from the decks/ml phonetic rules)"
+# Test searches of the built pack (ids taken from the converter's output): a
+# headword, a chillu letter (ൽ), a conjunct (ക്ഷ), a vocalic ഋ, a noun case form
+# and a verb form that land on their base word, and English glosses.
+checks:
+  - {query: "വെള്ളം", id: "വെള്ളം#noun", via: "h"}
+  - {query: "അധ്യാപകൻ", id: "അധ്യാപകൻ#noun", via: "h"}
+  - {query: "പാൽ", id: "പാൽ#noun", via: "h"}
+  - {query: "ക്ഷമ", id: "ക്ഷമ#noun", via: "h"}
+  - {query: "ഋതു", id: "ഋതു#noun", via: "h"}
+  - {query: "വീട്ടിൽ", id: "വീട്#noun", via: "f"}
+  - {query: "കരഞ്ഞു", id: "കരയുക#verb", via: "f"}
+  - {query: "water", id: "വെള്ളം#noun", via: "g"}
+  - {query: "teacher", id: "അധ്യാപകൻ#noun", via: "g"}
+# Standard Malayalam order: vowels, then the consonants (stops by place, then
+# nasals, semivowels, sibilants, ha, then ള ഴ റ), each chillu (ൺ ൻ ർ ൽ ൾ ൿ,
+# the atomic NFC code points) right after its base letter, then the conjunct
+# ക്ഷ. Anusvara, visarga, vowel signs and the virama are not listed: they sort
+# after the letters by code point.
+collation:
+  alphabet: ["അ", "ആ", "ഇ", "ഈ", "ഉ", "ഊ",
+             "ഋ", "ൠ", "ഌ", "ൡ", "എ", "ഏ",
+             "ഐ", "ഒ", "ഓ", "ഔ", "ക", "ൿ",
+             "ഖ", "ഗ", "ഘ", "ങ", "ച", "ഛ",
+             "ജ", "ഝ", "ഞ", "ട", "ഠ", "ഡ",
+             "ഢ", "ണ", "ൺ", "ത", "ഥ", "ദ",
+             "ധ", "ന", "ൻ", "പ", "ഫ", "ബ",
+             "ഭ", "മ", "യ", "ര", "ർ", "ല",
+             "ൽ", "വ", "ശ", "ഷ", "സ", "ഹ",
+             "ള", "ൾ", "ഴ", "റ", "ക്ഷ"]
+search:
+  # Malayalam's marks (vowel signs, virama) are letters: kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

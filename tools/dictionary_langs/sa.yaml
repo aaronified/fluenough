@@ -1,0 +1,185 @@
+# The Classical Sanskrit dictionary's config (wiki/Plan-Dictionary.md, Dictionary-Pack-Format.md,
+# Dictionary-New-Language.md). Quote every scalar (YAML reads an unquoted `no:`
+# as false). Tool data only: the app does not read it; it reads the pack the
+# tools build from it.
+schema: 1
+language: "sa"
+name: "Classical Sanskrit"
+# Classical Sanskrit's first script in assets/languages.yaml is `devanagari`: the
+# headwords are written in it. Wiktionary's Sanskrit extract also holds headwords
+# in about thirty other scripts (Brahmi, Sinhala, Gujarati, Bengali, Kannada, Thai,
+# Sharada...), each a separate record that is skipped here; and Latin IAST
+# readings, which are a romanisation, not a script. Its Devanagari entries carry no
+# tagged other-script spelling, so `filters.script_forms` is empty.
+scripts: ["DEVANAGARI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  # Placeholder until the Words tab ships, as for Spanish.
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Sanskrit"
+    url: "https://kaikki.org/dictionary/Sanskrit/kaikki.org-dictionary-Sanskrit.jsonl"
+    lang_code: "sa"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Sanskrit"
+  # Tatoeba's own code: Sanskrit is `san` (about 170 sentences), translations are English.
+  tatoeba:
+    kind: "tatoeba"
+    lang: "san"
+    translation: "eng"
+    base_url: "https://downloads.tatoeba.org/exports/per_language"
+    licence: "CC BY 2.0 FR"
+    licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
+    page_url: "https://tatoeba.org/en/sentences/show/{id}"
+filters:
+  # Parts of speech kept, by kaikki's name. Sanskrit's extract also has `name`
+  # (proper nouns), `character`, `suffix`, `prefix`, `affix`, `interfix`: not
+  # kept, as for Spanish. `root` (the dhatu, 884 records: bhu, gam, kr) is kept as
+  # `root`: it is the unit a Sanskrit learner looks verbs up by. `prep` is the
+  # extract's own name for the prepositions that govern a case (a, upa, ati).
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    article: "art"
+    particle: "part"
+    contraction: "contr"
+    phrase: "phrase"
+    root: "root"
+  # The same safety set as Spanish (the validator's gate). The extract's other
+  # tags (Vedic, Hinduism, Buddhism, Epic, New-Sanskrit, in-compounds) are
+  # register, period or topic, which a sense shows as tags.
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "misspelling"]
+  # Sanskrit's declension and conjugation tables are printed with Vedic accent
+  # marks (U+0951 to U+0954 and the Vedic tone marks U+1CD0 to U+1CE8: a form is
+  # `धर्मे॑ण`) and with a footnote digit after a variant form (`धर्मा॑1`).
+  # Classical Sanskrit is not written with the accent, so a learner's search
+  # (`धर्मेण`) would never meet it: the accent marks and the trailing ASCII
+  # footnote digits are cut. Nothing else in the form is touched.
+  form_strip: ["[\\u0951-\\u0954\\u1CD0-\\u1CE8]", "[0-9]+$"]
+  # And the table markers and romanisations that are not tagged (`a-stem`,
+  # `धर्म stem or` in other scripts): a form with a letter outside Devanagari is
+  # dropped, so no romanised form is kept (owner, 2026-12-04).
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  # Kept out of every example, Wiktionary's and Tatoeba's, in the sentence and in
+  # its English translation (the translation side uses
+  # tools/dictionary_block_en.yaml): sexual and explicit terms, slurs,
+  # obscenities, explicit violence against persons (rape, suicide), the word
+  # Tatoeba, e-mail addresses, links, and more than `max_digits` digits. Whole
+  # words, and `block_patterns` (regular expressions searched in each word, so a
+  # stem blocks every case ending). Only words whose meaning is certain are
+  # listed. Left out on purpose, because they are everyday words in other senses:
+  # योनि (womb, source), लिङ्ग (mark, gender), काम (desire, wish), वीर्य (vigour),
+  # रेतस् (seed), सुरत. Sanskrit has few Tatoeba sentences, so the list is short;
+  # the validator proves none is left in a pack.
+  max_digits: 4
+  block_words:
+      ["मैथुन", "मैथुनम्", "मैथुने", "मैथुनेन", "सम्भोग", "सम्भोगः", "सम्भोगम्", "संभोग",
+       "संभोगः", "संभोगम्", "शिश्न", "शिश्नम्", "शिश्नः", "वेश्या", "वेश्याः", "वेश्याम्",
+       "वेश्यायाः", "रण्डा", "रण्डाः", "बलात्कार", "बलात्कारः", "बलात्कारेण",
+       "आत्महत्या", "आत्महत्यां", "आत्महत्याम्", "आत्मघात", "आत्मघातः", "स्तन", "स्तनौ",
+       "स्तनाः", "स्तनम्", "स्तनयोः", "स्तनेषु", "नग्न", "नग्ना", "नग्नः", "नग्नम्",
+       "नग्नाम्", "यभति", "यभते", "यभन्ति", "यभ्", "tatoeba"]
+  block_patterns:
+      ["^मैथुन", "^वेश्या", "^बलात्कार", "^आत्महत्या", "^आत्मघात", "^शिश्न",
+       "^कामसूत्र", "^यभ", "^याभ", "^tatoeba", "[a-z]"]
+  # `[a-z]` (searched after folding, so also upper case) drops every example whose
+  # Sanskrit side holds a Latin letter: romanisation, usage notes and source titles
+  # (the pack has no romanised text; wiki/Plan-Dictionary.md, owner 2026-12-04).
+  # Regular expressions searched in the whole sentence: self-harm phrases whose
+  # words are all ordinary (killing oneself, hanging oneself).
+  block_phrases:
+      ["आत्मानं\\s+(हन|घात)", "आत्मानमवधी", "उद्बन्ध", "उद्बद्ध", "प्राणांस्त्यक्ष्य",
+       "प्राणान्\\s+त्यक्ष्य"]
+  # Bare domains under these top-level domains are links, besides the generic ones.
+  link_tlds: ["in", "lk", "np"]
+  # An entry is sensitive when at least `sensitive_share` of its senses carried
+  # one of these tags (and were dropped, filters.drop_sense_tags): it keeps its
+  # Wiktionary content and gets no Tatoeba example.
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+  tatoeba:
+    max_per_entry: 3
+    max_chars: 100
+    min_words: 3
+    ideal_words: 7
+    max_words: 14
+    max_ngram: 4
+    skip_pos: ["intj", "part", "det", "phrase", "contr", "postp", "prep", "root"]
+    # A sentence is linked to an entry only when its English translation holds
+    # a content word of one of the entry's glosses (up to a regular ending).
+    require_gloss_match: true
+# IPA only from the app's own engines: tools/transcribe.py has a Sanskrit engine
+# (`sanskrit`, variety `sa`, broad IPA), but there is no decks/sa/sa-phonetics.yaml,
+# so the pack carries the broad IPA and no narrow [ ] form. The engine's Latin
+# reading (IAST) is not in Devanagari, so `reading` is false (owner, 2026-12-04).
+engines:
+  ipa: "transcribe"
+  reading: false
+  variety: "Classical Sanskrit as tools/transcribe.py writes it (broad IPA, no narrow form: Sanskrit has no phonetic rules file yet)"
+# Test searches of the built pack (ids taken from the converter's output): a
+# headword, a conjunct (क्ष, ज्ञ), a vowel-initial headword, a root, a noun case
+# form and a verb form that land on their base word (the accent marks of the
+# source's tables are cut, so the plain form is found), and English glosses.
+checks:
+  - {query: "धर्म", id: "धर्म#noun", via: "h"}
+  - {query: "क्षत्रिय", id: "क्षत्रिय#noun", via: "h"}
+  - {query: "ज्ञान", id: "ज्ञान#noun", via: "h"}
+  - {query: "ऋषि", id: "ऋषि#noun", via: "h"}
+  - {query: "भू", id: "भू#root", via: "h"}
+  - {query: "धर्मेण", id: "धर्म#noun", via: "f"}
+  - {query: "गच्छन्ति", id: "गच्छति#verb", via: "f"}
+  - {query: "मातॄन्", id: "मातृ#noun", via: "f"}
+  - {query: "fire", id: "अनल#noun", via: "g"}
+  - {query: "sovereign", id: "नृप#noun", via: "g"}
+# Devanagari order: vowels, then anusvara, visarga and candrabindu, then the
+# consonants from क to ह. Nukta letters are the base plus U+093C (NFC keeps them
+# as pairs); Sanskrit does not use them, they are listed after their bases for
+# the shared script. Vowel signs, the virama and the avagraha are not listed:
+# they sort after the letters by code point. A longer unit beats its letters.
+collation:
+  alphabet: ["अ", "आ", "इ", "ई", "उ", "ऊ", "ऋ", "ॠ", "ऌ", "ॡ", "ए", "ऐ", "ओ", "औ",
+             "ं", "ः", "ँ",
+             "क", "क\u093c", "ख", "ख\u093c", "ग", "ग\u093c", "घ", "ङ",
+             "च", "छ", "ज", "ज\u093c", "झ", "ञ",
+             "ट", "ठ", "ड", "ड\u093c", "ढ", "ढ\u093c", "ण",
+             "त", "थ", "द", "ध", "न",
+             "प", "फ", "फ\u093c", "ब", "भ", "म",
+             "य", "य\u093c", "र", "ल", "व", "श", "ष", "स", "ह"]
+search:
+  # Devanagari's marks (vowel signs, virama, anusvara, visarga) are letters:
+  # kept in the key.
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
