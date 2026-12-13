@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
 license: "CC-BY-SA-4.0"
-source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #8364870, #8364945, #8490992, #11104784, #11104875, #11106153, #11106519, #11106664, #11106729, #11106775, #11107077, #11597104, #11597105, #11597112, #11597113, #13170177; English sentence ids #272579, #5649044, #302339, #11106606, #1913102, #2218493, #1216289, #1913091, #954997, #305940, #12079445, #2249330, #2249330, #8140009, #3729429, #13170189"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #8364870, #8364945, #8490992, #11104784, #11104875, #11106519, #11106664, #11106729, #11106775, #11107077, #11597104, #11597105, #11597112, #11597113, #13170177; English sentence ids #272579, #5649044, #302339, #11106606, #1913102, #1216289, #1913091, #954997, #305940, #12079445, #2249330, #2249330, #8140009, #3729429, #13170189"
 theme: "appearance"
 tags: ["unreviewed"]
 cards:
@@ -63,17 +63,6 @@ cards:
     pos: "phrase"
     bases:
       - { word: "넥타이", ref: "ko-5131" }
-      - { word: "멋있다", ref: "ko-5614" }
-  - id: "ko-8280"
-    target: "너는 정말 멋있다."
-    reading: "neoneun jeongmal meositda."
-    ipa: "nʌnɯn tɕʌŋmal mʌsitt͈a"
-    phonetic: "[nʌ̹nɯn tɕʌ̹ŋmɐl mʌ̹ɕit̚t͈ɐ]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "너는", base: "널다", reading: "neolda" }
-      - { word: "정말", ref: "ko-1702" }
       - { word: "멋있다", ref: "ko-5614" }
   - id: "ko-8281"
     target: "나 너무 뚱뚱해."

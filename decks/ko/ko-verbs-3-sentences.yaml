@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
 license: "CC-BY-SA-4.0"
-source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #942427, #961714, #1022637, #1067312, #1225874, #1531868, #1797737, #1797738, #1797739, #3520492, #3709070, #4963078, #5526662, #5951773, #6305060, #7342928, #8363324, #8363374, #8363460, #8363487, #8368221, #8368388, #8368391, #8368392, #8437618, #8437643, #8437658, #8533687, #8692889, #10788987, #11104631, #11104641, #11104684, #11104709, #11104725, #11105131, #11105392, #11105445, #11105456, #11105848; English sentence ids #1037336, #961715, #436863, #21098, #330407, #2077, #1622, #1797707, #1797708, #2280312, #3709071, #2851356, #3636338, #1582119, #436861, #290948, #954991, #1937071, #2111506, #2111799, #1512159, #2111940, #2111942, #2111942, #261585, #257622, #319756, #8530700, #8861359, #6118515, #3869718, #3573813, #40235, #281018, #1362032, #890210, #2387481, #33956, #2387497, #2011332"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #942427, #961714, #1022637, #1225874, #1531868, #1797737, #1797738, #1797739, #3520492, #3709070, #5526662, #5951773, #6305060, #7342928, #8363324, #8363374, #8363460, #8363487, #8368221, #8368388, #8368391, #8368392, #8437618, #8437643, #8437658, #8533687, #8692889, #10788987, #11104631, #11105392, #11105456, #11105848; English sentence ids #1037336, #961715, #436863, #330407, #2077, #1622, #1797707, #1797708, #2280312, #3709071, #3636338, #1582119, #436861, #290948, #954991, #1937071, #2111506, #2111799, #1512159, #2111940, #2111942, #2111942, #261585, #257622, #319756, #8530700, #8861359, #6118515, #3869718, #2387481, #2387497, #2011332"
 theme: "verbs-3"
 tags: ["unreviewed"]
 cards:
@@ -41,16 +41,6 @@ cards:
       - { word: "더", ref: "ko-1723" }
       - { word: "시간이", ref: "ko-1951" }
       - { word: "필요해요", base: "필요하다", reading: "piryohada" }
-  - id: "ko-8294"
-    target: "계산서를 주세요."
-    reading: "gyesanseoreul juseyo."
-    ipa: "kjesansʌɾɯl tɕusejo"
-    phonetic: "[kje̞sɐnsʌ̹ɾɯl tɕuse̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "계산서를", ref: "ko-5313" }
-      - { word: "주세요", base: "줄다", reading: "julda" }
   - id: "ko-8295"
     target: "그 전화가 필요해."
     reading: "geu jeonhwaga piryohae."
@@ -126,17 +116,6 @@ cards:
     bases:
       - { word: "못", ref: "ko-5251" }
       - { word: "믿어", base: "믿다", reading: "mitda" }
-  - id: "ko-8302"
-    target: "더 깎아 주세요."
-    reading: "deo kkakka juseyo."
-    ipa: "tʌ k͈ak͈a tɕusejo"
-    phonetic: "[tʌ̹ k͈ɐk͈ɐ tɕuse̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "더", ref: "ko-1723" }
-      - { word: "깎아", base: "깎다", reading: "kkakda" }
-      - { word: "주세요", base: "줄다", reading: "julda" }
   - id: "ko-8303"
     target: "전화 필요하니?"
     reading: "jeonhwa piryohani?"
@@ -337,62 +316,6 @@ cards:
       - { word: "좋을", base: "좋다", reading: "jota" }
       - { word: "지도", ref: "ko-2761" }
       - { word: "모른다", base: "모르다", reading: "moreuda" }
-  - id: "ko-8322"
-    target: "다음에 파티를 여시면 저를 초대해 주세요."
-    reading: "daeume patireul yeosimyeon jeoreul chodaehae juseyo."
-    ipa: "taɯme pʰatʰiɾɯl jʌsimjʌn tɕʌɾɯl tɕʰotehe tɕusejo"
-    phonetic: "[tɐɯme̞ pʰɐtʰiɾɯl jʌ̹ɕimjʌ̹n tɕʌ̹ɾɯl tɕʰode̞ɦe̞ tɕuse̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "다음에", ref: "ko-5055" }
-      - { word: "파티를", ref: "ko-2366" }
-      - { word: "여시면", base: "열다", reading: "yeolda" }
-      - { word: "저를", ref: "ko-0022" }
-      - { word: "초대해", base: "초대하다", reading: "chodaehada" }
-      - { word: "주세요", base: "줄다", reading: "julda" }
-  - id: "ko-8323"
-    target: "치킨 주세요."
-    reading: "chikin juseyo."
-    ipa: "tɕʰikʰin tɕusejo"
-    phonetic: "[tɕʰikʰin tɕuse̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "치킨", ref: "ko-2592" }
-      - { word: "주세요", base: "줄다", reading: "julda" }
-  - id: "ko-8324"
-    target: "고기 주세요."
-    reading: "gogi juseyo."
-    ipa: "koki tɕusejo"
-    phonetic: "[koɡi tɕuse̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "고기", ref: "ko-2502" }
-      - { word: "주세요", base: "줄다", reading: "julda" }
-  - id: "ko-8325"
-    target: "차 주세요."
-    reading: "cha juseyo."
-    ipa: "tɕʰa tɕusejo"
-    phonetic: "[tɕʰɐ tɕuse̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "차", ref: "ko-0043" }
-      - { word: "주세요", base: "줄다", reading: "julda" }
-  - id: "ko-8326"
-    target: "여기 앉아서 기다려 주세요."
-    reading: "yeogi anjaseo gidaryeo juseyo."
-    ipa: "jʌki antɕasʌ kitaɾjʌ tɕusejo"
-    phonetic: "[jʌ̹ɡi ɐndʑɐsʌ̹ kidɐɾjʌ̹ tɕuse̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "여기", ref: "ko-2033" }
-      - { word: "앉아서", base: "앉다", reading: "anda" }
-      - { word: "기다려", base: "기다리다", reading: "gidarida" }
-      - { word: "주세요", base: "줄다", reading: "julda" }
   - id: "ko-8327"
     target: "하나가 더 필요하다."
     reading: "hanaga deo piryohada."
@@ -404,17 +327,6 @@ cards:
       - { word: "하나가", ref: "ko-1460" }
       - { word: "더", ref: "ko-1723" }
       - { word: "필요하다", ref: "ko-5656" }
-  - id: "ko-8328"
-    target: "이불을 정리해 주세요."
-    reading: "ibureul jeongnihae juseyo."
-    ipa: "ipuɾɯl tɕʌŋnihe tɕusejo"
-    phonetic: "[ibuɾɯl tɕʌ̹ŋniɦe̞ tɕuse̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "이불을", ref: "ko-3002" }
-      - { word: "정리해", base: "정리하다", reading: "jeongnihada" }
-      - { word: "주세요", base: "줄다", reading: "julda" }
   - id: "ko-8329"
     target: "버터가 더 필요하다."
     reading: "beoteoga deo piryohada."

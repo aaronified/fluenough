@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
 license: "CC-BY-SA-4.0"
-source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #8363342, #8363456, #8394918, #13167409, #13224638, #13224639, #13224659, #13224665, #13224670, #13224672, #13252542, #13252557, #13911389; English sentence ids #1349974, #2111501, #38820, #38820, #540088, #540088, #540088, #540088, #1096514, #1096514, #69172, #69172, #702382"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #8363342, #8363456, #13224638, #13224639, #13224659, #13224665, #13224670, #13224672, #13252542, #13252557, #13911389; English sentence ids #1349974, #2111501, #540088, #540088, #540088, #540088, #1096514, #1096514, #69172, #69172, #702382"
 theme: "relationships"
 tags: ["unreviewed"]
 cards:
@@ -28,26 +28,6 @@ cards:
     bases:
       - { word: "그만", ref: "ko-0024" }
       - { word: "싸워", base: "싸우다", reading: "ssauda" }
-  - id: "ko-8465"
-    target: "용서해 주세요."
-    reading: "yongseohae juseyo."
-    ipa: "joŋsʌhe tɕusejo"
-    phonetic: "[joŋsʌ̹ɦe̞ tɕuse̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "용서해", base: "용서하다", reading: "yongseohada" }
-      - { word: "주세요", base: "줄다", reading: "julda" }
-  - id: "ko-8466"
-    target: "용서해 주십시오."
-    reading: "yongseohae jusipsio."
-    ipa: "joŋsʌhe tɕusips͈io"
-    phonetic: "[joŋsʌ̹ɦe̞ tɕuɕip̚ɕ͈io]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "용서해", base: "용서하다", reading: "yongseohada" }
-      - { word: "주십시오", base: "줄다", reading: "julda" }
   - id: "ko-8467"
     target: "남자친구 있어요?"
     reading: "namjachingu isseoyo?"

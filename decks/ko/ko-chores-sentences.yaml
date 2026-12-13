@@ -4,21 +4,10 @@ part: "core"
 kind: "vocab"
 language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
 license: "CC-BY-SA-4.0"
-source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #6305068, #7345058, #10610361, #11104698, #11105382, #11105498, #11105519, #11597201, #14083617; English sentence ids #6305125, #459245, #619875, #273489, #3818496, #435774, #1495790, #672252, #2650901"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #7345058, #11104698, #11105498; English sentence ids #459245, #273489, #435774"
 theme: "chores"
 tags: ["unreviewed"]
 cards:
-  - id: "ko-8266"
-    target: "너는 왜 사니?"
-    reading: "neoneun wae sani?"
-    ipa: "nʌnɯn we sani"
-    phonetic: "[nʌ̹nɯn we̞ sʰɐni]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "너는", base: "널다", reading: "neolda" }
-      - { word: "왜", ref: "ko-0067" }
-      - { word: "사니", base: "사다", reading: "sada" }
   - id: "ko-8267"
     target: "요리사가 너무 많으면 국물을 버린다."
     reading: "yorisaga neomu maneumyeon gungmureul beorinda."
@@ -32,17 +21,6 @@ cards:
       - { word: "많으면", base: "많다", reading: "manta" }
       - { word: "국물을", ref: "ko-2599" }
       - { word: "버린다", base: "버리다", reading: "beorida" }
-  - id: "ko-8268"
-    target: "너는 알고 있어?"
-    reading: "neoneun algo isseo?"
-    ipa: "nʌnɯn alko is͈ʌ"
-    phonetic: "[nʌ̹nɯn ɐlɡo is͈ʌ̹]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "너는", base: "널다", reading: "neolda" }
-      - { word: "알고", base: "알다", reading: "alda" }
-      - { word: "있어", base: "있다", reading: "itda" }
   - id: "ko-8269"
     target: "배를 버려라!"
     reading: "baereul beoryeora!"
@@ -53,17 +31,6 @@ cards:
     bases:
       - { word: "배를", ref: "ko-2847" }
       - { word: "버려라", base: "버리다", reading: "beorida" }
-  - id: "ko-8270"
-    target: "너는 여자가 좋아?"
-    reading: "neoneun yeojaga joa?"
-    ipa: "nʌnɯn jʌtɕaka tɕoa"
-    phonetic: "[nʌ̹nɯn jʌ̹dʑɐɡɐ tɕoɐ]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "너는", base: "널다", reading: "neolda" }
-      - { word: "여자가", ref: "ko-0095" }
-      - { word: "좋아", base: "좋다", reading: "jota" }
   - id: "ko-8271"
     target: "네 방을 치워라."
     reading: "ne bangeul chiwora."
@@ -75,36 +42,3 @@ cards:
       - { word: "네", ref: "ko-0020" }
       - { word: "방을", ref: "ko-0040" }
       - { word: "치워라", base: "치우다", reading: "chiuda" }
-  - id: "ko-8272"
-    target: "너는 무슨 신문 읽어?"
-    reading: "neoneun museun sinmun ilgeo?"
-    ipa: "nʌnɯn musɯn sinmun ilkʌ"
-    phonetic: "[nʌ̹nɯn musɯn ɕʰinmun ilɡʌ̹]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "너는", base: "널다", reading: "neolda" }
-      - { word: "무슨", ref: "ko-0071" }
-      - { word: "신문", ref: "ko-5238" }
-      - { word: "읽어", base: "읽다", reading: "ikda" }
-  - id: "ko-8273"
-    target: "너는 달린다."
-    reading: "neoneun dallinda."
-    ipa: "nʌnɯn tallinta"
-    phonetic: "[nʌ̹nɯn tɐʎːindɐ]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "너는", base: "널다", reading: "neolda" }
-      - { word: "달린다", base: "달리다", reading: "dallida" }
-  - id: "ko-8274"
-    target: "너는 사과를 좋아합니다."
-    reading: "neoneun sagwareul joahamnida."
-    ipa: "nʌnɯn sakwaɾɯl tɕoahamnita"
-    phonetic: "[nʌ̹nɯn sʰɐɡwɐɾɯl tɕoɐɦɐmnidɐ]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "너는", base: "널다", reading: "neolda" }
-      - { word: "사과를", ref: "ko-2532" }
-      - { word: "좋아합니다", base: "좋아하다", reading: "joahada" }

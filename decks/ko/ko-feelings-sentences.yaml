@@ -4,21 +4,10 @@ part: "core"
 kind: "vocab"
 language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
 license: "CC-BY-SA-4.0"
-source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #503815, #2654583, #2654586, #3610758, #6304969, #8365115, #8365116, #8726695, #11105715, #11105716, #11106107, #13160088; English sentence ids #477374, #2654670, #2834003, #1565471, #2111604, #259949, #2245734, #8804448, #2245737, #2245737, #20335, #2462034"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #2654583, #2654586, #3610758, #6304969, #8365115, #8365116, #8726695, #11105715, #11105716, #11106107, #13160088; English sentence ids #2654670, #2834003, #1565471, #2111604, #259949, #2245734, #8804448, #2245737, #2245737, #20335, #2462034"
 theme: "feelings"
 tags: ["unreviewed"]
 cards:
-  - id: "ko-8401"
-    target: "사랑은 사랑을 사랑해요."
-    reading: "sarangeun sarangeul saranghaeyo."
-    ipa: "saɾaŋɯn saɾaŋɯl saɾaŋhejo"
-    phonetic: "[sʰɐɾɐŋɯn sʰɐɾɐŋɯl sʰɐɾɐŋɦe̞jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "사랑은", ref: "ko-6038" }
-      - { word: "사랑을", ref: "ko-6038" }
-      - { word: "사랑해요", base: "사랑하다", reading: "saranghada" }
   - id: "ko-8402"
     target: "정말 서운해요."
     reading: "jeongmal seounhaeyo."

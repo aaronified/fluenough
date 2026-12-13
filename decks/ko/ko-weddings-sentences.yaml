@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
 license: "CC-BY-SA-4.0"
-source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #5526781, #8516992, #8516999, #11105667, #11105741, #13114035, #13165208; English sentence ids #3819223, #313424, #313424, #289596, #528870, #488178, #35835"
+source: "Korean sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-13; Korean sentence ids #5526781, #8516992, #11105667, #11105741, #13114035; English sentence ids #3819223, #313424, #289596, #528870, #488178"
 theme: "weddings"
 tags: ["unreviewed"]
 cards:
@@ -30,16 +30,6 @@ cards:
       - { word: "그", ref: "ko-0024" }
       - { word: "사람은", ref: "ko-1546" }
       - { word: "미혼이에요", ref: "ko-6560" }
-  - id: "ko-8458"
-    target: "그는 미혼이다."
-    reading: "geuneun mihonida."
-    ipa: "kɯnɯn mihonita"
-    phonetic: "[kɯnɯn miβʷonidɐ]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "그는", ref: "ko-0024" }
-      - { word: "미혼이다", ref: "ko-6560" }
   - id: "ko-8459"
     target: "그는 예쁜 여자와 결혼했다."
     reading: "geuneun yeppeun yeojawa gyeolhonhaetda."
@@ -72,14 +62,3 @@ cards:
     bases:
       - { word: "저는", ref: "ko-0022" }
       - { word: "결혼했습니다", base: "결혼하다", reading: "gyeolhonhada" }
-  - id: "ko-8462"
-    target: "저랑 결혼해 주시겠어요?"
-    reading: "jeorang gyeolhonhae jusigesseoyo?"
-    ipa: "tɕʌɾaŋ kjʌlhonhe tɕusikes͈ʌjo"
-    phonetic: "[tɕʌ̹ɾɐŋ kjʌ̹ɾβʷonɦe̞ tɕuɕiɡe̞s͈ʌ̹jo]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases:
-      - { word: "저랑", ref: "ko-0022" }
-      - { word: "결혼해", base: "결혼하다", reading: "gyeolhonhada" }
-      - { word: "주시겠어요", base: "줄다", reading: "julda" }
