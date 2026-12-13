@@ -247,7 +247,9 @@ units:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Greek (Modern) on the theme calendar" } }
-  - planned: { id: "el-grammar-cases-2", grammar: ["genitive", "vocative"] }
+  - decks: ["el-grammar-genitive", "el-grammar-vocative", "el-grammar-cases-2-sentences"]
+    grammar: ["genitive", "vocative"]
+    words: 0
     listening_passages:
       - { id: "grammar-cases-2-heard", text: { "en": "A short spoken passage in Greek (Modern) showing genitive, vocative" } }
     reading_passages:
@@ -270,7 +272,9 @@ units:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Greek (Modern) on the theme illness" } }
-  - planned: { id: "el-grammar-past", grammar: ["aorist", "imperfect"] }
+  - decks: ["el-grammar-aorist", "el-grammar-imperfect", "el-grammar-past-sentences"]
+    grammar: ["aorist", "imperfect"]
+    words: 0
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Greek (Modern) showing aorist, imperfect" } }
     reading_passages:
@@ -293,7 +297,9 @@ units:
       - { id: "help-heard", text: { "en": "A short spoken passage in Greek (Modern) on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Greek (Modern) on the theme help" } }
-  - planned: { id: "el-grammar-aspect", grammar: ["aspect"] }
+  - decks: ["el-grammar-aspect", "el-grammar-aspect-sentences"]
+    grammar: ["aspect"]
+    words: 0
     listening_passages:
       - { id: "grammar-aspect-heard", text: { "en": "A short spoken passage in Greek (Modern) showing aspect" } }
     reading_passages:
