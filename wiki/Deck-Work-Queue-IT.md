@@ -47,3 +47,20 @@ A1 stops here by the owner's order. Merged, each with CI green and one Sonnet re
 Left for the owner: Italian speaker review of `docs/review-queue/it.md` (composed examples throughout, stress and open e/o of the engine, the velar nasal and vowel-length narrow rules); sentences decks for word units (no read source of Italian sentences); object clitics (unit 36, A2); units 33 to 87 (A2 and B1) and every genre deck, out of scope. Word units are under their planned sizes where the Wiktionary extract or untaught example words limited them. Branches `decks/it-a1-wave1`, `decks/it-phonetics-wave1` and `tools/it-transcribe` are left for the owner to delete.
 
 Lessons: the engine cannot know lexical stress, so a hint pass from Wiktionary-marked forms must run over every card (IT-140); a candidate list built by keyword must be checked against the entry that carries the learner sense (a fifth of the first drops were adjective-first entries); templated example frames need a plural-only and uncountable noun check; push the shared branch after every worker commit (a container restart lost five workers' unpushed work once); `prep` and `num` are not allowed `pos` values (use `other`), and a homograph note needs a partner card.
+
+## 6. To B1, thin and sourced (2026-12-13)
+
+Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all to the best of your ability (and without any made up content, as everything shall be from wiktionary)" (2026-12-12). Method as for Korean and Malayalam: words and glosses only from the Italian entries of English Wiktionary (kaikki dump of 2026-12-13), ranked by OpenSubtitles 2018 frequency (Italian Wikipedia counts were not available), assigned to a theme by a whole-word gloss match and cut by hand; IPA from Wiktionary's pronunciation (engine only where it has none, 34 cards, listed in `docs/review-queue/it.md`); no examples. Grammar forms are copied from Wiktionary tables or joined by rules English Wikipedia states.
+
+| PR (decks-live) | What | State |
+|---|---|---|
+| #2077 | 41 A2/B1 word units (33 to 86), 1,096 cards, ids it-5000 up | CI green, one review fixed |
+| #2078 | 10 grammar units, 22 decks | CI green, one review fixed |
+| #2079 | culture: 3 Dante cards (it.wikisource Italian, Longfellow 1867 as quoted on en.wikipedia) and `decks/creators/it.yaml` | one review, no blocking |
+
+### Shortfalls (not invented)
+
+- Words: 29 of 42 theme units are under their planned size (arts 12 of 51, environment 13 of 56, relationships 13 of 51, sports 15 of 46, weddings 15 of 51, cinema 17 of 62): Wiktionary first-sense glosses rarely carry the theme keyword and many core words are A1 cards. Literary or dated words (reame, gaio, lieto) dropped.
+- Grammar still planned: `it-grammar-conditional-clauses` (no reachable source states real/possible/unreal patterns; Wikibooks is blocked) and `it-grammar-reported-speech` (only subjunctive-sequence pairs found). Relative clauses is one entry.
+- Culture: 3 of 72. The full Longfellow text on en.wikisource is not reachable as plain text; Wikipedia quotes only a few fragments; Collodi, Leopardi, Petrarch and proverbs had no reachable public-domain English rendering within the time box. Needs: a reachable en.wikisource text of Longfellow's Inferno, Purgatorio or Paradiso, or the owner allowing composed renderings.
+- Not checked by an Italian speaker; stress and open or closed e and o come from Wiktionary.
