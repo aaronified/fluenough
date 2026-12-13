@@ -59,7 +59,7 @@ Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all t
 | #2087 | 40 A2/B1 word units (34 to 87), 1,377 cards, ids ru-5000 up | merged; CI green, one review, fixes applied (wrong senses, plural-only nouns, slang, duplicates dropped) |
 | #2090 | 11 grammar units: cases 2, past, aspect, imperatives, future, comparison, verbs of motion, numerals, participles, conditional, relative words | merged; CI green, one review, fixes applied |
 | #2091 | 82 proverbs in 3 decks (ids ru-8500 up) from Wiktionary's Russian proverb entries | merged; CI green, one review, fixes applied (function-word meanings, wrong-sense bases, vulgar and misglossed cards dropped) |
-| #2093 | `daily-life` word unit, 11 words | CI green, review pending |
+| #2093 | `daily-life` word unit, 11 words, plus a grammar fix to every verb note ("Its perfective is ...") | merged; CI green, one review, fixes applied |
 
 ### Shortfalls (not invented)
 
@@ -69,3 +69,7 @@ Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all t
 - Proverbs: 82 of the 140 Wiktionary Russian proverb entries (58 left out: a word with no Wiktionary entry or stress, hyphenated words, vulgar, synonym-only or doubtful glosses). Per-word meanings are the first usable Wiktionary sense of the dictionary form; a few homograph senses may still be loose.
 - Culture: 0 of 72 (the app measure's culture bar). Needs a public-domain English translation aligned to the Russian original with translator, year and rights basis; none was reached and aligned in this session (Wikisource and Gutenberg texts of Pushkin, Chekhov, Gogol, Tolstoy would be the sources). Creators, recommendations and situations not built.
 - Not checked by a Russian speaker. Known reading inconsistencies for vowel plus е (приезд vs поездка, переезд) and `-ее` (будущее); the engine writes non-Russian diphthongs in some loanwords (соус, шоу, раунд, аудио), which were dropped rather than hand-edited: engine follow-up.
+
+### State at the end of round 1 (2026-12-13)
+
+88 path units; 87 written, 1 planned (`ru-grammar-reported-speech`, no source). 1,388 words in 41 word units to the B1 mark (words per unit set to the cards built, 37 units under their planned size), 11 grammar units, 82 proverbs. Culture shelf 0 of 72. Open for the owner or a later round: Russian-speaker review; a reachable, aligned public-domain English translation for culture; engine fixes (чш cluster, geminate зж, diphthongs in loanwords); branches `decks/ru-b1-words`, `decks/ru-b1-grammar`, `decks/ru-b1-culture`, `decks/ru-b1-daily` to delete.
