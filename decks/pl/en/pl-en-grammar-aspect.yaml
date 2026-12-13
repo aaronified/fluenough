@@ -1,0 +1,29 @@
+schema: 1
+id: "pl-en-grammar-aspect"
+kind: "layer"
+core: "pl-grammar-aspect"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Aspect pairs"
+license: "CC-BY-SA-4.0"
+description: "10 pairs of verbs: the imperfective and the perfective infinitive, then the form for I: the present of the imperfective and the future of the perfective, which has the same endings. Pairs are those the English Wiktionary entry of each verb gives. Not yet checked by a Polish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Aspect pairs"
+  slot_name: "form"
+  slots:
+    "imperfective": "the imperfective verb (the action as it goes on or repeats)"
+    "perfective": "the perfective verb (the action as one completed whole)"
+    "impf-ja": "imperfective: I, in the present tense"
+    "pf-ja": "perfective: I, in the future tense (the same endings as a present tense)"
+  entries:
+    "robic": "to do; to make; perfective partner: zrobić (to make; to do)"
+    "widziec": "to see; perfective partner: zobaczyć (to see; to catch sight of)"
+    "kupowac": "to buy; perfective partner: kupić (to buy)"
+    "sprzedawac": "to sell; perfective partner: sprzedać (to sell)"
+    "dawac": "to give; perfective partner: dać (to give)"
+    "brac": "to take; perfective partner: wziąć (to take; to grab)"
+    "otwierac": "to open; perfective partner: otworzyć (to open)"
+    "zamykac": "to close; to shut; perfective partner: zamknąć (to close; to shut)"
+    "wracac": "to come back; to return; perfective partner: wrócić (to return; to come back)"
+    "jechac": "to travel by vehicle; perfective partner: pojechać (to go by vehicle (one trip))"
+  notes: "Every Polish verb has an aspect: imperfective, for continuous or habitual events, or perfective, for single completed events (Wikipedia, Polish grammar). Verbs often come in pairs, such as jeść and zjeść, which both mean to eat. The imperfective verb has a present, a past and a future tense; the perfective verb has a past tense and a simple future tense, which is formed on the same pattern as the present tense of an imperfective verb, so a perfective verb has no present tense (Wikipedia, Polish grammar). The table shows it: robię is I am doing, in the present of robić, and zrobię is I will do it, the future of zrobić, with the same endings. The partner of a verb is given in the Wiktionary entry of each verb; a perfective verb is often the imperfective one with a prefix (robić, zrobić) or with a different stem or ending (kupować, kupić; dawać, dać; brać, wziąć; wracać, wrócić). Polish prefers an imperfective verb in an imperative sentence to be polite, and a negative imperative rarely uses a perfective verb (Wikipedia, Polish grammar). The future of an imperfective verb is made with the future of być and an infinitive or a past form (będę robić), which the future unit shows. Only the pairs of which both verbs are taught by the course are listed."

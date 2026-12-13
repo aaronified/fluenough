@@ -1,0 +1,38 @@
+schema: 1
+id: "pl-en-grammar-future"
+kind: "layer"
+core: "pl-grammar-future"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The future tense"
+license: "CC-BY-SA-4.0"
+description: "17 verbs in the future tense for I, you, he or she, we, you (more than one person) and they: być, eight imperfective verbs, which use będę with the infinitive, and eight perfective verbs, which have a one-word future. Taken from the English Wiktionary conjugation tables and the English Wikipedia page on Polish grammar. Not yet checked by a Polish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The future tense"
+  slot_name: "person"
+  slots:
+    "ja": "I (ja)"
+    "ty": "you, one person (ty)"
+    "on": "he, she or it (on, ona, ono)"
+    "my": "we (my)"
+    "wy": "you, more than one person (wy)"
+    "oni": "they (oni, one)"
+  entries:
+    "byc": "to be (the future of być has one word: będę, będziesz, będzie, będziemy, będziecie, będą)"
+    "robic": "to do; to make (imperfective: będę + infinitive)"
+    "czytac": "to read (imperfective: będę + infinitive)"
+    "mowic": "to speak; to say (imperfective: będę + infinitive)"
+    "pracowac": "to work (imperfective: będę + infinitive)"
+    "isc": "to go; to walk (imperfective: będę + infinitive)"
+    "jesc": "to eat (imperfective: będę + infinitive)"
+    "pisac": "to write (imperfective: będę + infinitive)"
+    "miec": "to have (imperfective: będę + infinitive)"
+    "zrobic": "to make; to do (perfective: one word, as a present tense)"
+    "kupic": "to buy (perfective: one word, as a present tense)"
+    "dac": "to give (perfective: one word, as a present tense)"
+    "wziac": "to take; to grab (perfective: one word, as a present tense)"
+    "zobaczyc": "to see; to catch sight of (perfective: one word, as a present tense)"
+    "pojechac": "to go by vehicle (one trip) (perfective: one word, as a present tense)"
+    "wrocic": "to return; to come back (perfective: one word, as a present tense)"
+    "zostac": "to stay; to remain; to become (perfective: one word, as a present tense)"
+  notes: "Polish has a simple future only for być and for perfective verbs; the future of the other imperfective verbs is a compound tense (Wikipedia, Polish grammar). The future of być is będę, będziesz, będzie, będziemy, będziecie, będą, which follows the pattern of a present tense. The future of an imperfective verb is made with this future of być and either the infinitive or the past form without a personal ending, inflected for gender and number: będę robić, or będę robił for a man and będę robiła for a woman. The choice is usually free, but with a modal verb that governs another infinitive the past form is used: będzie musiał odejść, not będzie musieć (Wikipedia, Polish grammar, Polish morphology). The table gives the infinitive form, as the English Wiktionary does first. The future of a perfective verb is one word, formed on the same pattern as the present tense of an imperfective verb: zrobię, zrobisz, zrobi, zrobimy, zrobicie, zrobią, which means I will do it. A perfective verb has no present tense (Wikipedia, Polish grammar), so zrobię is never I am doing. Some perfective verbs change their stem as they are conjugated: wziąć gives wezmę, weźmiesz; pojechać gives pojadę, pojedziesz. All forms are copied from the conjugation table in the English Wiktionary entry of each verb."

@@ -1,0 +1,297 @@
+# Polish B1 grammar unit pl-grammar-imperatives (imperative). Sources read: en.wikipedia.org 'Polish morphology' (Verbs: the second person singular imperative from the present tense, with -ij or -aj; -my and -cie; irregular być: bądź and mieć: miej) and 'Polish grammar' (Verbs: the third person with niech; a preference for imperfective verbs in commands), and the conjugation table in the en.wiktionary.org entry of each verb (kaikki.org dump, 2026-12-13). Forms are copied, none is composed.
+schema: 1
+id: "pl-grammar-imperatives"
+part: "core"
+kind: "grammar"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ty", "my", "wy"]
+  entries:
+    - lemma: "być"
+      key: "byc"
+      ipa: "bɨtɕ"
+      forms:
+        "ty": "bądź"
+        "my": "bądźmy"
+        "wy": "bądźcie"
+      ipas:
+        "ty": "bɔɲtɕ"
+        "my": "ˈbɔɲdʑmɨ"
+        "wy": "ˈbɔɲtɕɛ"
+    - lemma: "mieć"
+      key: "miec"
+      ipa: "mjɛtɕ"
+      forms:
+        "ty": "miej"
+        "my": "miejmy"
+        "wy": "miejcie"
+      ipas:
+        "ty": "mjɛj"
+        "my": "ˈmjɛjmɨ"
+        "wy": "ˈmjɛjtɕɛ"
+    - lemma: "robić"
+      key: "robic"
+      ipa: "ˈrɔbitɕ"
+      forms:
+        "ty": "rób"
+        "my": "róbmy"
+        "wy": "róbcie"
+      ipas:
+        "ty": "rup"
+        "my": "ˈrubmɨ"
+        "wy": "ˈruptɕɛ"
+    - lemma: "czytać"
+      key: "czytac"
+      ipa: "ˈtʂɨtatɕ"
+      forms:
+        "ty": "czytaj"
+        "my": "czytajmy"
+        "wy": "czytajcie"
+      ipas:
+        "ty": "ˈtʂɨtaj"
+        "my": "tʂɨˈtajmɨ"
+        "wy": "tʂɨˈtajtɕɛ"
+    - lemma: "pisać"
+      key: "pisac"
+      ipa: "ˈpisatɕ"
+      forms:
+        "ty": "pisz"
+        "my": "piszmy"
+        "wy": "piszcie"
+      ipas:
+        "ty": "piʂ"
+        "my": "ˈpiʂmɨ"
+        "wy": "ˈpiʂtɕɛ"
+    - lemma: "mówić"
+      key: "mowic"
+      ipa: "ˈmuvitɕ"
+      forms:
+        "ty": "mów"
+        "my": "mówmy"
+        "wy": "mówcie"
+      ipas:
+        "ty": "muf"
+        "my": "ˈmuvmɨ"
+        "wy": "ˈmuftɕɛ"
+    - lemma: "słuchać"
+      key: "sluchac"
+      ipa: "ˈswuxatɕ"
+      forms:
+        "ty": "słuchaj"
+        "my": "słuchajmy"
+        "wy": "słuchajcie"
+      ipas:
+        "ty": "ˈswuxaj"
+        "my": "swuˈxajmɨ"
+        "wy": "swuˈxajtɕɛ"
+    - lemma: "czekać"
+      key: "czekac"
+      ipa: "ˈtʂɛkatɕ"
+      forms:
+        "ty": "czekaj"
+        "my": "czekajmy"
+        "wy": "czekajcie"
+      ipas:
+        "ty": "ˈtʂɛkaj"
+        "my": "tʂɛˈkajmɨ"
+        "wy": "tʂɛˈkajtɕɛ"
+    - lemma: "iść"
+      key: "isc"
+      ipa: "iɕtɕ"
+      forms:
+        "ty": "idź"
+        "my": "idźmy"
+        "wy": "idźcie"
+      ipas:
+        "ty": "itɕ"
+        "my": "ˈidʑmɨ"
+        "wy": "ˈitɕɛ"
+    - lemma: "jechać"
+      key: "jechac"
+      ipa: "ˈjɛxatɕ"
+      forms:
+        "ty": "jedź"
+        "my": "jedźmy"
+        "wy": "jedźcie"
+      ipas:
+        "ty": "jɛtɕ"
+        "my": "ˈjɛdʑmɨ"
+        "wy": "ˈjɛtɕɛ"
+    - lemma: "jeść"
+      key: "jesc"
+      ipa: "jɛɕtɕ"
+      forms:
+        "ty": "jedz"
+        "my": "jedzmy"
+        "wy": "jedzcie"
+      ipas:
+        "ty": "jɛts"
+        "my": "ˈjɛdzmɨ"
+        "wy": "ˈjɛtstɕɛ"
+    - lemma: "pić"
+      key: "pic"
+      ipa: "pitɕ"
+      forms:
+        "ty": "pij"
+        "my": "pijmy"
+        "wy": "pijcie"
+      ipas:
+        "ty": "pij"
+        "my": "ˈpijmɨ"
+        "wy": "ˈpijtɕɛ"
+    - lemma: "brać"
+      key: "brac"
+      ipa: "bratɕ"
+      forms:
+        "ty": "bierz"
+        "my": "bierzmy"
+        "wy": "bierzcie"
+      ipas:
+        "ty": "bjɛʂ"
+        "my": "ˈbjɛʐmɨ"
+        "wy": "ˈbjɛʂtɕɛ"
+    - lemma: "dawać"
+      key: "dawac"
+      ipa: "ˈdavatɕ"
+      forms:
+        "ty": "dawaj"
+        "my": "dawajmy"
+        "wy": "dawajcie"
+      ipas:
+        "ty": "ˈdavaj"
+        "my": "daˈvajmɨ"
+        "wy": "daˈvajtɕɛ"
+    - lemma: "wracać"
+      key: "wracac"
+      ipa: "ˈvratsatɕ"
+      forms:
+        "ty": "wracaj"
+        "my": "wracajmy"
+        "wy": "wracajcie"
+      ipas:
+        "ty": "ˈvratsaj"
+        "my": "vraˈtsajmɨ"
+        "wy": "vraˈtsajtɕɛ"
+    - lemma: "zrobić"
+      key: "zrobic"
+      ipa: "ˈzrɔbitɕ"
+      forms:
+        "ty": "zrób"
+        "my": "zróbmy"
+        "wy": "zróbcie"
+      ipas:
+        "ty": "zrup"
+        "my": "ˈzrubmɨ"
+        "wy": "ˈzruptɕɛ"
+    - lemma: "dać"
+      key: "dac"
+      ipa: "datɕ"
+      forms:
+        "ty": "daj"
+        "my": "dajmy"
+        "wy": "dajcie"
+      ipas:
+        "ty": "daj"
+        "my": "ˈdajmɨ"
+        "wy": "ˈdajtɕɛ"
+    - lemma: "wziąć"
+      key: "wziac"
+      ipa: "vʑɔɲtɕ"
+      forms:
+        "ty": "weź"
+        "my": "weźmy"
+        "wy": "weźcie"
+      ipas:
+        "ty": "vɛɕ"
+        "my": "ˈvɛʑmɨ"
+        "wy": "ˈvɛɕtɕɛ"
+    - lemma: "wrócić"
+      key: "wrocic"
+      ipa: "ˈvrutɕitɕ"
+      forms:
+        "ty": "wróć"
+        "my": "wróćmy"
+        "wy": "wróćcie"
+      ipas:
+        "ty": "vrutɕ"
+        "my": "ˈvrutɕmɨ"
+        "wy": "ˈvrutɕɛ"
+    - lemma: "otworzyć"
+      key: "otworzyc"
+      ipa: "ɔtˈfɔʐɨtɕ"
+      forms:
+        "ty": "otwórz"
+        "my": "otwórzmy"
+        "wy": "otwórzcie"
+      ipas:
+        "ty": "ˈɔtfuʂ"
+        "my": "ɔtˈfuʐmɨ"
+        "wy": "ɔtˈfuʂtɕɛ"
+    - lemma: "zamknąć"
+      key: "zamknac"
+      ipa: "ˈzamknɔɲtɕ"
+      forms:
+        "ty": "zamknij"
+        "my": "zamknijmy"
+        "wy": "zamknijcie"
+      ipas:
+        "ty": "ˈzamkɲij"
+        "my": "zamˈkɲijmɨ"
+        "wy": "zamˈkɲijtɕɛ"
+    - lemma: "kupić"
+      key: "kupic"
+      ipa: "ˈkupitɕ"
+      forms:
+        "ty": "kup"
+        "my": "kupmy"
+        "wy": "kupcie"
+      ipas:
+        "ty": "kup"
+        "my": "ˈkupmɨ"
+        "wy": "ˈkuptɕɛ"
+    - lemma: "zobaczyć"
+      key: "zobaczyc"
+      ipa: "zɔˈbatʂɨtɕ"
+      forms:
+        "ty": "zobacz"
+        "my": "zobaczmy"
+        "wy": "zobaczcie"
+      ipas:
+        "ty": "ˈzɔbatʂ"
+        "my": "zɔˈbatʂmɨ"
+        "wy": "zɔˈbatʂtɕɛ"
+    - lemma: "zostać"
+      key: "zostac"
+      ipa: "ˈzɔstatɕ"
+      forms:
+        "ty": "zostań"
+        "my": "zostańmy"
+        "wy": "zostańcie"
+      ipas:
+        "ty": "ˈzɔstaɲ"
+        "my": "zɔsˈtaɲmɨ"
+        "wy": "zɔsˈtaɲtɕɛ"
+    - lemma: "pomóc"
+      key: "pomoc"
+      ipa: "ˈpɔmuts"
+      forms:
+        "ty": "pomóż"
+        "my": "pomóżmy"
+        "wy": "pomóżcie"
+      ipas:
+        "ty": "ˈpɔmuʂ"
+        "my": "pɔˈmuʐmɨ"
+        "wy": "pɔˈmuʂtɕɛ"
+    - lemma: "pokazać"
+      key: "pokazac"
+      ipa: "pɔˈkazatɕ"
+      forms:
+        "ty": "pokaż"
+        "my": "pokażmy"
+        "wy": "pokażcie"
+      ipas:
+        "ty": "ˈpɔkaʂ"
+        "my": "pɔˈkaʐmɨ"
+        "wy": "pɔˈkaʂtɕɛ"
