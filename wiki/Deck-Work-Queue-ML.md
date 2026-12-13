@@ -67,7 +67,21 @@ Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all t
 
 weather 45/30, festivals 40/33, shopping 55/31, illness 50/28, cooking 50/30, school 55/42, hobbies 55/47, chores 45/7, appearance 55/40, phone 45/13, journey 60/32, nature 55/49, workplace 50/26, eating-out 9/1, daily-life 8/6 (A2); geography 50/27, health 60/38, feelings 60/54, news 60/26, opinions 55/23, travel 60/10, services 50/13, government 45/31, technology 55/16, careers 55/15, environment 55/16, agriculture 55/19, cinema 60/9, arts 50/8, history 50/21, weddings 50/14, sports 45/11, relationships 50/38, housing 45/33, emergencies 40/16, law 40/13, abstract-words 60/48. Why: Wiktionary has few Malayalam entries for these themes with an everyday gloss and a Wikipedia count; words with only a rare, literary or proper-name sense were left out.
 
-### Grammar units left planned, and why
+### Round 2 (2026-12-13)
+
+| PR | What | State |
+|---|---|---|
+| #2063, #2062 | grammar (10 units) and B1 words | merged |
+| #2069 | 15 more grammar units (can-must, comparison, when, before-after, conditional, concessive, reported-speech, indefinites, emphasis, relative-participle, purpose, verbal-participle, compounds, compound-verbs, conjunct-verbs), sourced from the usage lines, suffix and particle entries and etymology lines of the Malayalam entries of English Wiktionary and the aspect table of English Wikipedia "Malayalam grammar" | validator green, one review fixed |
+| #2071 | 2 proverb decks (26 cards) from Wiktionary's Malayalam proverb entries, filed as proverbs, not culture | merged |
+
+Units still planned: while (one usable entry, its English has no "while"), passive (no source gives a construction), registers (27 planned words; no source gives register pairs with a stated meaning), pitfalls (nothing sourceable).
+
+### Culture: 0 of 72
+
+The only passages with an English meaning in a source and a Wiktionary entry for every word were proverbs. Dropped: Irayimman Thampi's lullaby "Omanathinkal Kidavo" (Malayalam and A. H. Fox Strangways's public-domain English of 1914 read on en.wikipedia; every line has compounds with no Wiktionary entry), proverbs whose words have no entry or whose gloss is not a meaning. Not reached: Kumaran Asan, Vallathol, Kerala Varma, Swathi Thirunal, the Kerala anthem (Wikimedia rate limits); the Gundert Pazhancholmala (1845, Malayalam only) because archive.org download hosts are blocked. To finish culture the owner would have to allow either composed English renderings of sourced Malayalam verse, or glosses for words Wiktionary lacks.
+
+### Round 1 gaps (superseded by round 2 above where the unit is now written)
 
 | Units | Reason |
 |---|---|
