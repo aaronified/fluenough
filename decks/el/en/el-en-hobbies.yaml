@@ -1,0 +1,384 @@
+schema: 1
+id: "el-en-hobbies"
+kind: "layer"
+core: "el-hobbies"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Hobbies"
+license: "CC-BY-SA-4.0"
+description: "Sports, instruments, collecting, fishing, sewing, knitting, films and newspapers. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5040":
+    native: "piano"
+    notes:
+      "n1": "πιάνο (piáno) is neuter: το πιάνο (to piáno)."
+    examples:
+      "Έχει πιάνο;":
+        native: "Does she have a piano?"
+        bases:
+          "Έχει": "have"
+          "πιάνο": "piano"
+      "Παίζω πιάνο.":
+        native: "I play piano."
+        bases:
+          "Παίζω": "play"
+          "πιάνο": "piano"
+      "Έπαιζε πιάνο.":
+        native: "He was playing the piano."
+        bases:
+          "Έπαιζε": "play"
+          "πιάνο": "piano"
+  "el-5041":
+    native: "collection"
+    notes:
+      "n1": "συλλογή (sylloyí) is feminine: η συλλογή (i sylloyí)."
+    examples:
+      "Μου έδειξε τη συλλογή γραμματοσήμων του.":
+        native: "He showed me his stamp collection."
+        bases:
+          "Μου": "my, me (clitic, after the noun)"
+          "έδειξε": "point out; to show"
+          "τη": "the"
+          "συλλογή": "collection"
+          "γραμματοσήμων": "postage stamp"
+          "του": "his, of him"
+      "Η συλλογή γραμματοσήμων είναι το χόμπι της.":
+        native: "Stamp collecting is her hobby."
+        bases:
+          "Η": "the"
+          "συλλογή": "collection"
+          "γραμματοσήμων": "postage stamp"
+          "είναι": "be"
+          "το": "the"
+          "χόμπι": "hobby"
+          "της": "her, of her"
+      "Το χόμπι μου είναι η συλλογή παλιών νομισμάτων.":
+        native: "My hobby is collecting old coins."
+        bases:
+          "Το": "the"
+          "χόμπι": "hobby"
+          "μου": "my, me (clitic, after the noun)"
+          "είναι": "be"
+          "η": "the"
+          "συλλογή": "collection"
+          "παλιών": "old"
+          "νομισμάτων": "coin"
+  "el-5042":
+    native: "poet"
+    notes:
+      "n1": "ποιητής (poiitís) is masculine: ο ποιητής (o poiitís)."
+    examples:
+      "Δεν είμαι ποιητής.":
+        native: "I'm not a poet."
+        bases:
+          "Δεν": "not"
+          "είμαι": "be"
+          "ποιητής": "poet"
+      "Αυτός είναι ποιητής.":
+        native: "He's a poet."
+        bases:
+          "Αυτός": "this, he"
+          "είναι": "be"
+          "ποιητής": "poet"
+  "el-5043":
+    native: "to sew"
+    notes:
+      "n1": "ράβω (rávo) is in the first person singular (the 'I' form)."
+    examples:
+      "Η μητέρα ράβει.":
+        native: "The mother sews."
+        bases:
+          "Η": "the"
+          "μητέρα": "mother"
+          "ράβει": "sew"
+      "Οι μητέρες ράβουν.":
+        native: "The mothers sew."
+        bases:
+          "Οι": "the"
+          "μητέρες": "mother"
+          "ράβουν": "sew"
+  "el-5044":
+    native: "newspaper"
+    notes:
+      "n1": "εφημερίδα (efimerída) is feminine: η εφημερίδα (i efimerída)."
+    examples:
+      "Διάβαζε εφημερίδα.":
+        native: "He was reading a newspaper."
+        bases:
+          "Διάβαζε": "read"
+          "εφημερίδα": "newspaper"
+      "Διάβασα εφημερίδες.":
+        native: "I read newspapers."
+        bases:
+          "Διάβασα": "read"
+          "εφημερίδες": "newspaper"
+      "Πού είναι η εφημερίδα;":
+        native: "Where's the newspaper?"
+        bases:
+          "Πού": "where"
+          "είναι": "be"
+          "η": "the"
+          "εφημερίδα": "newspaper"
+  "el-5045":
+    native: "guitar"
+    notes:
+      "n1": "κιθάρα (kithára) is feminine: η κιθάρα (i kithára)."
+    examples:
+      "Έπαιξα κιθάρα.":
+        native: "I played guitar."
+        bases:
+          "Έπαιξα": "play"
+          "κιθάρα": "guitar"
+      "Θέλω μια κιθάρα.":
+        native: "I want a guitar."
+        bases:
+          "Θέλω": "want"
+          "μια": "one"
+          "κιθάρα": "guitar"
+      "Ο θείος μου παίζει κιθάρα.":
+        native: "My uncle plays the guitar."
+        bases:
+          "Ο": "the"
+          "θείος": "uncle"
+          "μου": "my, me (clitic, after the noun)"
+          "παίζει": "play"
+          "κιθάρα": "guitar"
+  "el-5046":
+    native: "tennis"
+    notes:
+      "n1": "τένις (ténis) is neuter and does not change: το τένις (to ténis)."
+    examples:
+      "Έπαιξε τένις.":
+        native: "He played tennis."
+        bases:
+          "Έπαιξε": "play"
+          "τένις": "tennis"
+      "Έπαιξες τένις;":
+        native: "Did you play tennis?"
+        bases:
+          "Έπαιξες": "play"
+          "τένις": "tennis"
+      "Έπαιζαν τένις.":
+        native: "They were playing tennis."
+        bases:
+          "Έπαιζαν": "play"
+          "τένις": "tennis"
+  "el-5047":
+    native: "chess"
+    notes:
+      "n1": "σκάκι (skáki) is neuter: το σκάκι (to skáki)."
+    examples:
+      "Παίζουν σκάκι.":
+        native: "They play chess."
+        bases:
+          "Παίζουν": "play"
+          "σκάκι": "chess"
+      "Συχνά παίζουμε σκάκι.":
+        native: "We often play chess."
+        bases:
+          "Συχνά": "often, frequently"
+          "παίζουμε": "play"
+          "σκάκι": "chess"
+      "Κάναμε μια ταινία για το σκάκι.":
+        native: "We made a movie about chess."
+        bases:
+          "Κάναμε": "do"
+          "μια": "one"
+          "ταινία": "film"
+          "για": "for"
+          "το": "the"
+          "σκάκι": "chess"
+  "el-5048":
+    native: "to knit"
+    notes:
+      "n1": "πλέκω (pléko) is in the first person singular (the 'I' form)."
+    examples:
+      "Η κόρη πλέκει.":
+        native: "The daughter knits."
+        bases:
+          "Η": "the"
+          "κόρη": "daughter"
+          "πλέκει": "knit"
+      "Οι κόρες πλέκουν.":
+        native: "The daughters knit."
+        bases:
+          "Οι": "the"
+          "κόρες": "daughter"
+          "πλέκουν": "knit"
+  "el-5049":
+    native: "postage stamp"
+    notes:
+      "n1": "γραμματόσημο (grammatósimo) is neuter: το γραμματόσημο (to grammatósimo)."
+    examples:
+      "Μου έδειξε τη συλλογή γραμματοσήμων του.":
+        native: "He showed me his stamp collection."
+        bases:
+          "Μου": "my, me (clitic, after the noun)"
+          "έδειξε": "point out; to show"
+          "τη": "the"
+          "συλλογή": "collection"
+          "γραμματοσήμων": "postage stamp"
+          "του": "his, of him"
+      "Η συλλογή γραμματοσήμων είναι το χόμπι της.":
+        native: "Stamp collecting is her hobby."
+        bases:
+          "Η": "the"
+          "συλλογή": "collection"
+          "γραμματοσήμων": "postage stamp"
+          "είναι": "be"
+          "το": "the"
+          "χόμπι": "hobby"
+          "της": "her, of her"
+  "el-5050":
+    native: "skiing"
+    notes:
+      "n1": "σκι (ski) is neuter and does not change: το σκι (to ski)."
+    examples:
+      "Κάνω συχνά σκι.":
+        native: "I often ski."
+        bases:
+          "Κάνω": "do"
+          "συχνά": "often, frequently"
+          "σκι": "skiing"
+      "Αυτός πήγε για σκι το χειμώνα.":
+        native: "He went skiing in winter."
+        bases:
+          "Αυτός": "this, he"
+          "πήγε": "go"
+          "για": "for"
+          "σκι": "skiing"
+          "το": "the"
+          "χειμώνα": "winter"
+  "el-5051":
+    native: "film"
+    notes:
+      "n1": "ταινία (tainía) is feminine: η ταινία (i tainía)."
+    examples:
+      "Είδα την ταινία.":
+        native: "I watched the movie."
+        bases:
+          "Είδα": "see, watch, look at"
+          "την": "the"
+          "ταινία": "film"
+      "Βλέπουμε ταινία.":
+        native: "We're watching a movie."
+        bases:
+          "Βλέπουμε": "see, watch, look at"
+          "ταινία": "film"
+      "Ήταν καλή η ταινία;":
+        native: "Was the movie good?"
+        bases:
+          "Ήταν": "be"
+          "καλή": "good"
+          "η": "the"
+          "ταινία": "film"
+  "el-5052":
+    native: "hobby"
+    notes:
+      "n1": "χόμπι (chómpi) is neuter and does not change: το χόμπι (to chómpi)."
+    examples:
+      "Έχει αυτή ένα χόμπι;":
+        native: "Does she have a hobby?"
+        bases:
+          "Έχει": "have"
+          "αυτή": "she"
+          "ένα": "one"
+          "χόμπι": "hobby"
+      "Χρειάζεσαι ένα χόμπι.":
+        native: "You need a hobby."
+        bases:
+          "Χρειάζεσαι": "need"
+          "ένα": "one"
+          "χόμπι": "hobby"
+      "Το τένις είναι το χόμπι της.":
+        native: "Tennis is her hobby."
+        bases:
+          "Το": "the"
+          "τένις": "tennis"
+          "είναι": "be"
+          "χόμπι": "hobby"
+          "της": "her, of her"
+  "el-5053":
+    native: "basketball"
+    notes:
+      "n1": "μπάσκετ (básket) is neuter and does not change: το μπάσκετ (to básket)."
+    examples:
+      "Έπαιξε μπάσκετ.":
+        native: "She played basketball."
+        bases:
+          "Έπαιξε": "play"
+          "μπάσκετ": "basketball"
+      "Παίζουν μπάσκετ.":
+        native: "They play basketball."
+        bases:
+          "Παίζουν": "play"
+          "μπάσκετ": "basketball"
+      "Παίζεις μπάσκετ;":
+        native: "Do you play basketball?"
+        bases:
+          "Παίζεις": "play"
+          "μπάσκετ": "basketball"
+  "el-5054":
+    native: "football"
+    notes:
+      "n1": "ποδόσφαιρο (podósfairo) is neuter: το ποδόσφαιρο (to podósfairo)."
+    examples:
+      "Παίζω ποδόσφαιρο.":
+        native: "I play soccer."
+        bases:
+          "Παίζω": "play"
+          "ποδόσφαιρο": "football"
+      "Έπαιξα ποδόσφαιρο.":
+        native: "I played football."
+        bases:
+          "Έπαιξα": "play"
+          "ποδόσφαιρο": "football"
+      "Παίζουν ποδόσφαιρο.":
+        native: "They play soccer."
+        bases:
+          "Παίζουν": "play"
+          "ποδόσφαιρο": "football"
+  "el-5055":
+    native: "to fish"
+    notes:
+      "n1": "ψαρεύω (psarévo) is in the first person singular (the 'I' form)."
+    examples:
+      "Ψαρεύεις;":
+        native: "Do you fish?"
+        bases:
+          "Ψαρεύεις": "fish"
+      "Έχεις ψαρέψει ποτέ σε αυτό το ποτάμι;":
+        native: "Have you ever fished on this river?"
+        bases:
+          "Έχεις": "have"
+          "ψαρέψει": "fish"
+          "ποτέ": "ever; at any time"
+          "σε": "in, at, to"
+          "αυτό": "this"
+          "το": "the"
+          "ποτάμι": "river"
+  "el-5056":
+    native: "fishing"
+    notes:
+      "n1": "ψάρεμα (psárema) is neuter: το ψάρεμα (to psárema)."
+    examples:
+      "Καλό ψάρεμα!":
+        native: "Tight lines!"
+        bases:
+          "Καλό": "good"
+          "ψάρεμα": "fishing"
+      "Πήγα για ψάρεμα.":
+        native: "I went fishing."
+        bases:
+          "Πήγα": "go"
+          "για": "for"
+          "ψάρεμα": "fishing"
+      "Πήγα στο ποτάμι για ψάρεμα.":
+        native: "I went fishing in the river."
+        bases:
+          "Πήγα": "go"
+          "στο": "in, at, to"
+          "ποτάμι": "river"
+          "για": "for"
+          "ψάρεμα": "fishing"

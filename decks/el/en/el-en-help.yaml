@@ -1,0 +1,328 @@
+schema: 1
+id: "el-en-help"
+kind: "layer"
+core: "el-help"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Help"
+license: "CC-BY-SA-4.0"
+description: "Asking for help, danger, safety, fire, warnings, advice and the thief. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5010":
+    native: "to save, to rescue"
+    notes:
+      "n1": "σώζω (sózo) is in the first person singular (the 'I' form)."
+    examples:
+      "Με έσωσε.":
+        native: "It saved me."
+        bases:
+          "Με": "with"
+          "έσωσε": "save, to rescue"
+      "Σώστε τα.":
+        native: "Save them."
+        bases:
+          "Σώστε": "save, to rescue"
+          "τα": "the"
+      "Σώστε με.":
+        native: "Save me."
+        bases:
+          "Σώστε": "save, to rescue"
+          "με": "with"
+  "el-5011":
+    native: "to advise"
+    notes:
+      "n1": "συμβουλεύω (symvoulévo) is in the first person singular (the 'I' form)."
+    examples:
+      "Συμβουλέψου τον.":
+        native: "Consult him."
+        bases:
+          "Συμβουλέψου": "advise"
+          "τον": "the"
+      "Τι με συμβουλεύεις;":
+        native: "What do you advise me?"
+        bases:
+          "Τι": "what"
+          "με": "with"
+          "συμβουλεύεις": "advise"
+  "el-5012":
+    native: "dangerous"
+    notes:
+      "n1": "επικίνδυνος (epikíndynos) is an adjective; the examples use its masculine and feminine forms."
+    examples:
+      "Είναι επικίνδυνη.":
+        native: "It's dangerous."
+        bases:
+          "Είναι": "be"
+          "επικίνδυνη": "dangerous"
+      "Είμαι επικίνδυνη.":
+        native: "I'm dangerous."
+        bases:
+          "Είμαι": "be"
+          "επικίνδυνη": "dangerous"
+      "Είναι επικίνδυνο;":
+        native: "Is it dangerous?"
+        bases:
+          "Είναι": "be"
+          "επικίνδυνο": "dangerous"
+  "el-5013":
+    native: "to help"
+    notes:
+      "n1": "βοηθάω (voitháo) is in the first person singular (the 'I' form)."
+    examples:
+      "Βοηθάει.":
+        native: "It helps."
+        bases:
+          "Βοηθάει": "help"
+      "Τον βοηθώ.":
+        native: "I help him."
+        bases:
+          "Τον": "the"
+          "βοηθώ": "help"
+      "Τη βοηθάει.":
+        native: "He helps her."
+        bases:
+          "Τη": "the"
+          "βοηθάει": "help"
+  "el-5014":
+    native: "danger"
+    notes:
+      "n1": "κίνδυνος (kíndynos) is masculine: ο κίνδυνος (o kíndynos)."
+    examples:
+      "Αυτός είναι ο κίνδυνος.":
+        native: "That is the danger."
+        bases:
+          "Αυτός": "this, he"
+          "είναι": "be"
+          "ο": "the"
+          "κίνδυνος": "danger"
+      "Η ζωή είναι γεμάτη κινδύνους.":
+        native: "Life is full of dangers."
+        bases:
+          "Η": "the"
+          "ζωή": "life"
+          "είναι": "be"
+          "γεμάτη": "full"
+          "κινδύνους": "danger"
+      "Ο κίνδυνος είναι πάρα πολύ μεγάλος.":
+        native: "The risk is too great."
+        bases:
+          "Ο": "the"
+          "κίνδυνος": "danger"
+          "είναι": "be"
+          "πάρα": "so, too, very"
+          "πολύ": "very; much"
+          "μεγάλος": "big, large, great"
+  "el-5015":
+    native: "thief"
+    notes:
+      "n1": "κλέφτης (kléftis) is masculine: ο κλέφτης (o kléftis)."
+    examples:
+      "Κλέφτης!":
+        native: "Thief!"
+        bases:
+          "Κλέφτης": "thief"
+      "Δεν είναι κλέφτης.":
+        native: "He's not a thief."
+        bases:
+          "Δεν": "not"
+          "είναι": "be"
+          "κλέφτης": "thief"
+      "Ξέρω ποιος είναι ο κλέφτης.":
+        native: "I know who the thief is."
+        bases:
+          "Ξέρω": "know"
+          "ποιος": "who"
+          "είναι": "be"
+          "ο": "the"
+          "κλέφτης": "thief"
+  "el-5016":
+    native: "to lock"
+    notes:
+      "n1": "κλειδώνω (kleidóno) is in the first person singular (the 'I' form)."
+    examples:
+      "Κλείδωσε την πόρτα.":
+        native: "Lock the door."
+        bases:
+          "Κλείδωσε": "lock"
+          "την": "the"
+          "πόρτα": "door"
+      "Κλειδώθηκα έξω από το σπίτι μου.":
+        native: "I locked myself out of my house."
+        bases:
+          "Κλειδώθηκα": "lock"
+          "έξω": "out, outside"
+          "από": "from, of"
+          "το": "the"
+          "σπίτι": "house"
+          "μου": "my, me (clitic, after the noun)"
+  "el-5017":
+    native: "fire"
+    notes:
+      "n1": "φωτιά (fotiá) is feminine: η φωτιά (i fotiá)."
+    examples:
+      "Έχεις φωτιά;":
+        native: "Do you have a light?"
+        bases:
+          "Έχεις": "have"
+          "φωτιά": "fire"
+      "Είδες τη φωτιά;":
+        native: "Did you see the fire?"
+        bases:
+          "Είδες": "see, watch, look at"
+          "τη": "the"
+          "φωτιά": "fire"
+      "\"Φωτιά!\", φώναξε.":
+        native: "\"Fire!\" he cried."
+        bases:
+          "Φωτιά": "fire"
+          "φώναξε": "shout, to call"
+  "el-5018":
+    native: "to shout, to call"
+    notes:
+      "n1": "φωνάζω (fonázo) is in the first person singular (the 'I' form)."
+    examples:
+      "Κάποιος φωνάζει.":
+        native: "Someone's calling."
+        bases:
+          "Κάποιος": "someone"
+          "φωνάζει": "shout, to call"
+      "\"Φωτιά!\", φώναξε.":
+        native: "\"Fire!\" he cried."
+        bases:
+          "Φωτιά": "fire"
+          "φώναξε": "shout, to call"
+      "Πώς σε φωνάζουν οι φίλοι σου;":
+        native: "What do your friends call you?"
+        bases:
+          "Πώς": "how"
+          "σε": "in, at, to"
+          "φωνάζουν": "shout, to call"
+          "οι": "the"
+          "φίλοι": "friend"
+          "σου": "you (informal)"
+  "el-5019":
+    native: "attention"
+    notes:
+      "n1": "προσοχή (prosochí) is feminine: η προσοχή (i prosochí). On its own, Προσοχή! (prosochí!) is also what you shout to warn someone."
+    examples:
+      "Προσοχή!":
+        native: "Attention!"
+        bases:
+          "Προσοχή": "attention"
+      "Έδωσα προσοχή.":
+        native: "I paid attention."
+        bases:
+          "Έδωσα": "give"
+          "προσοχή": "attention"
+      "Προσοχή, παρακαλώ!":
+        native: "Attention please!"
+        bases:
+          "Προσοχή": "attention"
+          "παρακαλώ": "please; you're welcome; here you are"
+  "el-5020":
+    native: "advice"
+    notes:
+      "n1": "συμβουλή (symvoulí) is feminine: η συμβουλή (i symvoulí)."
+    examples:
+      "Είμαι καλή στις συμβουλές.":
+        native: "I'm good at giving advice."
+        bases:
+          "Είμαι": "be"
+          "καλή": "good"
+          "στις": "in, at, to"
+          "συμβουλές": "advice"
+      "Χρειάζομαι λίγες συμβουλές.":
+        native: "I need a little advice."
+        bases:
+          "Χρειάζομαι": "need"
+          "λίγες": "a little, a few, a bit of"
+          "συμβουλές": "advice"
+      "Χρειάζομαι τη συμβουλή σου.":
+        native: "I need your advice."
+        bases:
+          "Χρειάζομαι": "need"
+          "τη": "the"
+          "συμβουλή": "advice"
+          "σου": "you (informal)"
+  "el-5021":
+    native: "to warn"
+    notes:
+      "n1": "προειδοποιώ (proeidopoió) is in the first person singular (the 'I' form)."
+    examples:
+      "Την προειδοποίησα.":
+        native: "I warned her."
+        bases:
+          "Την": "the"
+          "προειδοποίησα": "warn"
+      "Τον προειδοποίησες;":
+        native: "Did you warn him?"
+        bases:
+          "Τον": "the"
+          "προειδοποίησες": "warn"
+      "Μας έχουν προειδοποιήσει.":
+        native: "We've been warned."
+        bases:
+          "Μας": "our, us (clitic)"
+          "έχουν": "have"
+          "προειδοποιήσει": "warn"
+  "el-5022":
+    native: "lost"
+    notes:
+      "n1": "χαμένος (chaménos) is an adjective; the examples use its masculine and feminine forms."
+    examples:
+      "Είμαι χαμένος.":
+        native: "I'm lost."
+        bases:
+          "Είμαι": "be"
+          "χαμένος": "lost"
+      "Βρήκα το χαμένο μου πορτοφόλι.":
+        native: "I found my lost wallet."
+        bases:
+          "Βρήκα": "find; to locate"
+          "το": "the"
+          "χαμένο": "lost"
+          "μου": "my, me (clitic, after the noun)"
+          "πορτοφόλι": "wallet"
+  "el-5023":
+    native: "to phone"
+    notes:
+      "n1": "τηλεφωνώ (tilefonó) is in the first person singular (the 'I' form)."
+    examples:
+      "Τηλεφώνησα.":
+        native: "I phoned."
+        bases:
+          "Τηλεφώνησα": "phone"
+      "Του τηλεφώνησα.":
+        native: "I gave him a call."
+        bases:
+          "Του": "his, of him"
+          "τηλεφώνησα": "phone"
+      "Μου τηλεφώνησες;":
+        native: "Did you phone me?"
+        bases:
+          "Μου": "my, me (clitic, after the noun)"
+          "τηλεφώνησες": "phone"
+  "el-5024":
+    native: "safe"
+    notes:
+      "n1": "ασφαλής (asfalís) is an adjective; the examples use its masculine and feminine forms."
+    examples:
+      "Δεν είσαι ασφαλής.":
+        native: "You aren't safe."
+        bases:
+          "Δεν": "not"
+          "είσαι": "be"
+          "ασφαλής": "safe"
+      "Όλοι ήταν ασφαλείς.":
+        native: "Everybody was safe."
+        bases:
+          "Όλοι": "whole, entire"
+          "ήταν": "be"
+          "ασφαλείς": "safe"
+      "Είμαστε ασφαλείς εδώ;":
+        native: "Are we safe here?"
+        bases:
+          "Είμαστε": "be"
+          "ασφαλείς": "safe"
+          "εδώ": "here"
