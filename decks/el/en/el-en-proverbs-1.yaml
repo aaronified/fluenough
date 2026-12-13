@@ -1,0 +1,212 @@
+# Layer for el-proverbs-1: each saying's English gloss from its Wiktionary entry, and Wiktionary glosses of its words.
+schema: 1
+id: "el-en-proverbs-1"
+kind: "layer"
+core: "el-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "21 Modern Greek sayings from English Wiktionary's proverb entries, each with the entry's own English gloss, and the Wiktionary meaning of each word. Not yet checked by a Greek speaker: please report any mistake."
+
+cards:
+  "el-7500":
+    native: "there's nowt so queer as folk (people can behave very oddly sometimes)"
+    bases:
+      "άβυσσος": { meaning: "abyss, deep chasm" }
+      "η": { meaning: "the" }
+      "ψυχή": { meaning: "soul, spirit" }
+      "του": { meaning: "the" }
+      "ανθρώπου": { meaning: "a human" }
+  "el-7501":
+    native: "apples and oranges (said of a comparison of items that are not comparable)"
+    bases:
+      "άλλα": { meaning: "other, else" }
+      "τα": { meaning: "the" }
+      "μάτια": { meaning: "eye" }
+      "του": { meaning: "the" }
+      "λαγού": { meaning: "hare, male hare, jackrabbit" }
+      "κι": { meaning: "and, also" }
+      "της": { meaning: "the" }
+      "κουκουβάγιας": { meaning: "owl" }
+  "el-7502":
+    native: "You must wait your turn, no matter who you are."
+    bases:
+      "αν": { meaning: "if, whether" }
+      "είσαι": { meaning: "to be" }
+      "και": { meaning: "and, also" }
+      "παπάς": { meaning: "priest" }
+      "με": { meaning: "with, by" }
+      "την": { meaning: "the" }
+      "αράδα": { meaning: "turn, row" }
+      "σου": { meaning: "your, of you" }
+      "θα": { meaning: "will (forms the future tense)" }
+      "πας": { meaning: "to go" }
+  "el-7503":
+    native: "he who laughs last laughs best, he who laughs last laughs hardest (success is better after having previously endured ridicule)"
+    bases:
+      "γελάει": { meaning: "to laugh" }
+      "καλύτερα": { meaning: "better, nicer, more likeable" }
+      "όποιος": { meaning: "whoever, whichever, whatever" }
+      "τελευταίος": { meaning: "last, recent, latest" }
+  "el-7504":
+    native: "born with a silver spoon in one's mouth"
+    bases:
+      "γεννήθηκα": { meaning: "to be born, originate" }
+      "στα": { meaning: "to, at, in, on" }
+      "πούπουλα": { meaning: "soft feather, down" }
+  "el-7505":
+    native: "a man is known by the company he keeps"
+    bases:
+      "δείξε": { meaning: "to indicate, point out, point to" }
+      "μου": { meaning: "my, of me" }
+      "τους": { meaning: "the" }
+      "φίλους": { meaning: "friend, boyfriend" }
+      "σου": { meaning: "your, of you" }
+      "να": { meaning: "to, so that (introduces the subjunctive)" }
+      "πω": { meaning: "to say, to tell" }
+      "ποιος": { meaning: "who, which" }
+      "είσαι": { meaning: "to be" }
+  "el-7506":
+    native: "no smoke without fire"
+    bases:
+      "δεν": { meaning: "not" }
+      "υπάρχει": { meaning: "to exist, be, live" }
+      "καπνός": { meaning: "smoke, tobacco" }
+      "χωρίς": { meaning: "without, -less, -free" }
+      "φωτιά": { meaning: "fire, flame, sparkle" }
+  "el-7507":
+    native: "the devil makes work for idle hands, idle hands are the devil's workshop (one who is idle will likely come to do evil)"
+    bases:
+      "δουλειά": { meaning: "work, job" }
+      "δεν": { meaning: "not" }
+      "είχε": { meaning: "to have" }
+      "ο": { meaning: "the" }
+      "διάβολος": { meaning: "The Devil, devil, Hell" }
+      "και": { meaning: "and, also" }
+      "έπνιγε": { meaning: "to drown, smother, choke" }
+      "τα": { meaning: "the" }
+      "παιδιά": { meaning: "child" }
+      "του": { meaning: "the" }
+  "el-7508":
+    native: "the pot calling the kettle black"
+    bases:
+      "είπε": { meaning: "to say, to tell" }
+      "ο": { meaning: "the" }
+      "γάιδαρος": { meaning: "donkey" }
+      "τον": { meaning: "the" }
+      "πετεινό": { meaning: "cock, rooster" }
+      "κεφάλα": { meaning: "bighead" }
+  "el-7509":
+    native: "an apple a day keeps the doctor away (apples are good for your health)"
+    bases:
+      "ένα": { meaning: "a, an, one" }
+      "μήλο": { meaning: "apple" }
+      "την": { meaning: "the" }
+      "ημέρα": { meaning: "day" }
+      "τον": { meaning: "the" }
+      "γιατρό": { meaning: "doctor, healer" }
+      "κάνει": { meaning: "to do, to make" }
+      "πέρα": { meaning: "beyond" }
+  "el-7510":
+    native: "one swallow does not a summer make"
+    bases:
+      "ένα": { meaning: "a, an, one" }
+      "χελιδόνι": { meaning: "swallow" }
+      "δεν": { meaning: "not" }
+      "φέρνει": { meaning: "to bring, to bear" }
+      "την": { meaning: "the" }
+      "άνοιξη": { meaning: "spring, springtime, springtide" }
+  "el-7511":
+    native: "one swallow does not a summer make"
+    bases:
+      "ένας": { meaning: "a, an, one" }
+      "κούκος": { meaning: "cuckoo" }
+      "δε": { meaning: "not" }
+      "φέρνει": { meaning: "to bring, to bear" }
+      "την": { meaning: "the" }
+      "άνοιξη": { meaning: "spring, springtime, springtide" }
+  "el-7512":
+    native: "In cases where trying to solve one problem leads to an even bigger one."
+    bases:
+      "έτρεχε": { meaning: "to run, move quickly, sprint" }
+      "να": { meaning: "to, so that (introduces the subjunctive)" }
+      "μη": { meaning: "not" }
+      "βραχεί": { meaning: "to get wet" }
+      "κι": { meaning: "and, also" }
+      "έπεσε": { meaning: "to fall, fall off, drop" }
+      "στο": { meaning: "to, at, in, on" }
+      "ποτάμι": { meaning: "river, stream" }
+  "el-7513":
+    native: "the tongue wounds more than a lance, the pen is mightier than the sword (insults and offensive words hurt more than physical injuries)"
+    bases:
+      "η": { meaning: "the" }
+      "γλώσσα": { meaning: "tongue, language" }
+      "κόκαλα": { meaning: "bone" }
+      "δεν": { meaning: "not" }
+      "έχει": { meaning: "to have" }
+      "μα": { meaning: "but" }
+      "τσακίζει": { meaning: "to break, to smash, to crush" }
+  "el-7514":
+    native: "revenge is a dish best served cold (emotional detachment is preferable when taking revenge)"
+    bases:
+      "η": { meaning: "the" }
+      "εκδίκηση": { meaning: "revenge, vengeance" }
+      "είναι": { meaning: "to be" }
+      "ένα": { meaning: "a, an, one" }
+      "πιάτο": { meaning: "plate, dish" }
+      "που": { meaning: "that, which, where" }
+      "τρώγεται": { meaning: "to eat" }
+      "κρύο": { meaning: "cold, chilled, chilly" }
+  "el-7515":
+    native: "curiosity killed the cat"
+    bases:
+      "η": { meaning: "the" }
+      "περιέργεια": { meaning: "curiosity, inquisitiveness" }
+      "σκότωσε": { meaning: "to kill, murder, slay" }
+      "τη": { meaning: "the" }
+      "γάτα": { meaning: "cat" }
+  "el-7516":
+    native: "Rome wasn't built in a day"
+    bases:
+      "η": { meaning: "the" }
+      "Ρώμη": { meaning: "Rome" }
+      "δεν": { meaning: "not" }
+      "χτίστηκε": { meaning: "to build, construct, to create" }
+      "σε": { meaning: "to, at, in, on" }
+      "μια": { meaning: "a, an, one" }
+      "μέρα": { meaning: "day" }
+  "el-7517":
+    native: "a creaking door hangs longest, a creaking door hangs long on its hinges, the good die young (about evil or bad persons who hang on to life and refuse to die)"
+    bases:
+      "κακό": { meaning: "bad, evil, ill" }
+      "σκυλί": { meaning: "dog, beast, brute" }
+      "ψόφο": { meaning: "death, freezing cold, chill" }
+      "δεν": { meaning: "not" }
+      "έχει": { meaning: "to have" }
+  "el-7518":
+    native: "better late than never"
+    bases:
+      "κάλλιο": { meaning: "better, preferable, sooner" }
+      "αργά": { meaning: "slow, idle, slack" }
+      "παρά": { meaning: "than, rather than, but" }
+      "ποτέ": { meaning: "ever, not ever" }
+  "el-7519":
+    native: "a bird in the hand is worth two in the bush (It is preferable to have a small but certain advantage than a mere potential of a greater one.)"
+    bases:
+      "κάλλιο": { meaning: "better, preferable, sooner" }
+      "πέντε": { meaning: "five" }
+      "και": { meaning: "and, also" }
+      "στο": { meaning: "to, at, in, on" }
+      "χέρι": { meaning: "arm, hand" }
+      "παρά": { meaning: "than, rather than, but" }
+      "δέκα": { meaning: "ten" }
+      "καρτέρει": { meaning: "to wait for" }
+  "el-7520":
+    native: "speak of the devil, talk of the devil (said when a person mentioned in the current conversation happens to arrive on the scene)"
+    bases:
+      "κατά": { meaning: "versus, against, towards" }
+      "φωνή": { meaning: "voice, sound" }
+      "κι": { meaning: "and, also" }
+      "ο": { meaning: "the" }
+      "γάιδαρος": { meaning: "donkey" }
