@@ -448,7 +448,8 @@ units:
     milestone: "A1"
   # A2: the themes and grammar of the CEFR's A2, each its words, its rules,
   # then its sentences. ml-grammar-negative follows the first unit.
-  - planned: { id: "ml-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["ml-daily-life", "*"]
+    words: 6
     listening_passages:
       - { id: "a-day", text: { "en": "Someone tells their day, and what they do not do" } }
     reading_passages:
@@ -463,13 +464,15 @@ units:
       - { id: "run-together", text: { "en": "Short sentences said fast, then word by word" } }
     reading_passages:
       - { id: "joined-words", text: { "en": "A short note whose words are written joined" } }
-  - planned: { id: "ml-weather", theme: "weather", words: 45 }
+  - decks: ["ml-weather", "*"]
+    words: 30
     listening_passages:
       - { id: "weather-forecast", text: { "en": "A radio forecast: sun, rain and wind" } }
     reading_passages:
       - { id: "weather-message", text: { "en": "A message to a friend about the monsoon" } }
   # ml-grammar-past follows this unit.
-  - planned: { id: "ml-calendar", theme: "calendar", words: 15 }
+  - decks: ["ml-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "what-i-did", text: { "en": "Saying what you did last week" } }
     reading_passages:
@@ -489,7 +492,8 @@ units:
       - { id: "birthday-dates", text: { "en": "People say their birthdays and anniversaries" } }
     reading_passages:
       - { id: "event-calendar", text: { "en": "A calendar of events: the first, second and third week" } }
-  - planned: { id: "ml-festivals", theme: "festivals", words: 40 }
+  - decks: ["ml-festivals", "*"]
+    words: 33
     listening_passages:
       - { id: "festival-plans", text: { "en": "Neighbours plan the Onam feast and flower carpet together" } }
     reading_passages:
@@ -499,7 +503,8 @@ units:
       - { id: "had-already", text: { "en": "Saying what had already happened" } }
     reading_passages:
       - { id: "missed-call", text: { "en": "A message about a missed meeting" } }
-  - planned: { id: "ml-shopping", theme: "shopping", words: 55 }
+  - decks: ["ml-shopping", "*"]
+    words: 31
     listening_passages:
       - { id: "bargaining", text: { "en": "Bargaining politely for a bag" } }
     reading_passages:
@@ -514,17 +519,20 @@ units:
       - { id: "it-got-done", text: { "en": "Saying a thing is finished, or done ahead of time" } }
     reading_passages:
       - { id: "finished-list", text: { "en": "A list of jobs, each ticked off" } }
-  - planned: { id: "ml-illness", theme: "illness", words: 50 }
+  - decks: ["ml-illness", "*"]
+    words: 28
     listening_passages:
       - { id: "a-cold", text: { "en": "Telling a friend you have a cold and a fever" } }
     reading_passages:
       - { id: "medicine-label", text: { "en": "The label on a packet of medicine" } }
-  - planned: { id: "ml-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["ml-eating-out", "*"]
+    words: 1
     listening_passages:
       - { id: "ordering-meals", text: { "en": "Ordering a meal served on a banana leaf" } }
     reading_passages:
       - { id: "restaurant-bill", text: { "en": "A restaurant bill" } }
-  - planned: { id: "ml-cooking", theme: "cooking", words: 50 }
+  - decks: ["ml-cooking", "*"]
+    words: 30
     listening_passages:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes a fish curry" } }
     reading_passages:
@@ -535,7 +543,8 @@ units:
     reading_passages:
       - { id: "two-cities", text: { "en": "A short text comparing two cities" } }
   # ml-grammar-irregular and ml-grammar-pitfalls follow this unit.
-  - planned: { id: "ml-help", theme: "help", words: 6 }
+  - decks: ["ml-help", "*"]
+    words: 6
     listening_passages:
       - { id: "asking-for-help", text: { "en": "Asking a passer-by for help" } }
     reading_passages:
@@ -555,12 +564,14 @@ units:
       - { id: "doing-a-favour", text: { "en": "Asking someone to do a favour or make a call" } }
     reading_passages:
       - { id: "office-tasks", text: { "en": "A list of office tasks to do" } }
-  - planned: { id: "ml-school", theme: "school", words: 55 }
+  - decks: ["ml-school", "*"]
+    words: 42
     listening_passages:
       - { id: "school-day", text: { "en": "A child describes the school day" } }
     reading_passages:
       - { id: "timetable", text: { "en": "A school timetable" } }
-  - planned: { id: "ml-hobbies", theme: "hobbies", words: 55 }
+  - decks: ["ml-hobbies", "*"]
+    words: 47
     listening_passages:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they do at weekends" } }
     reading_passages:
@@ -570,32 +581,38 @@ units:
       - { id: "class-instructions", text: { "en": "A teacher gives short instructions in class" } }
     reading_passages:
       - { id: "signs-and-rules", text: { "en": "Signs saying what to do and not to do" } }
-  - planned: { id: "ml-chores", theme: "chores", words: 45 }
+  - decks: ["ml-chores", "*"]
+    words: 7
     listening_passages:
       - { id: "cleaning-day", text: { "en": "Family members share the cleaning" } }
     reading_passages:
       - { id: "chore-list", text: { "en": "A weekly chore list on the wall" } }
-  - planned: { id: "ml-appearance", theme: "appearance", words: 55 }
+  - decks: ["ml-appearance", "*"]
+    words: 40
     listening_passages:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them" } }
     reading_passages:
       - { id: "lost-and-found", text: { "en": "A lost-and-found notice describing a bag" } }
-  - planned: { id: "ml-verbs-3", theme: "verbs-3", words: 70 }
+  - decks: ["ml-verbs-3", "*"]
+    words: 70
     listening_passages:
       - { id: "a-busy-day", text: { "en": "Someone lists everything done in a day" } }
     reading_passages:
       - { id: "diary-entry", text: { "en": "A short diary entry" } }
-  - planned: { id: "ml-phone", theme: "phone", words: 45 }
+  - decks: ["ml-phone", "*"]
+    words: 13
     listening_passages:
       - { id: "phone-call", text: { "en": "A phone call to arrange a meeting" } }
     reading_passages:
       - { id: "text-messages", text: { "en": "A few text messages between friends" } }
-  - planned: { id: "ml-journey", theme: "journey", words: 60 }
+  - decks: ["ml-journey", "*"]
+    words: 32
     listening_passages:
       - { id: "ticket-counter", text: { "en": "Buying a train ticket at the counter" } }
     reading_passages:
       - { id: "train-timetable", text: { "en": "A train timetable and a platform notice" } }
-  - planned: { id: "ml-nature", theme: "nature", words: 55 }
+  - decks: ["ml-nature", "*"]
+    words: 49
     listening_passages:
       - { id: "boat-on-the-backwaters", text: { "en": "Two people describe a boat trip on the backwaters" } }
     reading_passages:
@@ -605,12 +622,14 @@ units:
       - { id: "when-i-was-small", text: { "en": "Telling what you did when you were small" } }
     reading_passages:
       - { id: "rule-sheet", text: { "en": "A rule sheet: do this when the bell rings" } }
-  - planned: { id: "ml-adjectives-2", theme: "adjectives-2", words: 60 }
+  - decks: ["ml-adjectives-2", "*"]
+    words: 60
     listening_passages:
       - { id: "describing-a-room", text: { "en": "Describing a rented room" } }
     reading_passages:
       - { id: "room-to-let", text: { "en": "A room-to-let advert" } }
-  - planned: { id: "ml-workplace", theme: "workplace", words: 50 }
+  - decks: ["ml-workplace", "*"]
+    words: 26
     listening_passages:
       - { id: "first-day-at-work", text: { "en": "A new colleague's first day" } }
     reading_passages:

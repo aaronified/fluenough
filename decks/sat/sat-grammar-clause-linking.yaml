@@ -1,0 +1,73 @@
+schema: 1
+id: "sat-grammar-clause-linking"
+part: "core"
+kind: "vocab"
+language: { code: "sat", iso639_3: "sat", name: "Santali", script: "ol_chiki", icon: "ᱥ" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "sat-0700"
+    target: "ᱟᱫᱳ"
+    reading: "ado"
+    ipa: "ado"
+    phonetic: "[ado]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%9F%E1%B1%AB%E1%B1%B3" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: "self"
+  - id: "sat-0701"
+    target: "ᱠᱷᱟᱱ"
+    reading: "khan"
+    ipa: "kʰan"
+    phonetic: "[kʰan]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A0%E1%B1%B7%E1%B1%9F%E1%B1%B1" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: "self"
+  - id: "sat-0702"
+    target: "ᱡᱮ"
+    reading: "je"
+    ipa: "dʒe"
+    phonetic: "[ɟe]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A1%E1%B1%AE" }
+    bases: "self"
+  - id: "sat-0703"
+    target: "ᱠᱷᱚᱱ"
+    reading: "kho̠n"
+    ipa: "kʰɔn"
+    phonetic: "[kʰɔn]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A0%E1%B1%B7%E1%B1%9A%E1%B1%B1" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: "self"
+  - id: "sat-0704"
+    target: "ᱴᱷᱮᱱ"
+    reading: "ṭhen"
+    ipa: "ʈʰen"
+    phonetic: "[ʈʰen]"
+    phonetic_source: "rules"
+    pos: "particle"
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%B4%E1%B1%B7%E1%B1%AE%E1%B1%B1" }
+      - { id: "n2", kind: "note", source: "https://en.wikipedia.org/wiki/Santali_language" }
+    bases: "self"
+  - id: "sat-0705"
+    target: "ᱩᱱᱤ ᱢᱮᱱ ᱠᱮᱜᱼᱟᱭ ᱡᱮ ᱤᱧ ᱫᱚ ᱟᱢ ᱥᱟᱶ ᱚᱥᱴᱨᱮᱞᱤᱭᱟ ᱟᱢ ᱥᱟᱶ ᱪᱟᱞᱟᱜᱼᱟᱭ"
+    reading: "uni men kek'ay je iñ do̠ am saw̃ o̠sṭreliya am saw̃ calak'ay"
+    ipa: "uni men kekaj dʒe iɲ dɔ am saw̃ ɔsʈrelija am saw̃ tʃalakaj"
+    phonetic: "[uni men kekaj ɟe iɲ dɔ am saw̃ ɔsʈrelija am saw̃ calakaj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%E1%B1%A1%E1%B1%AE" }
+    bases: [{ word: "ᱩᱱᱤ", base: "ᱩᱱᱤ", reading: "uni" }, { word: "ᱢᱮᱱ", base: "ᱢᱮᱱ", reading: "men" }, { word: "ᱠᱮᱜᱼᱟᱭ", base: "ᱠᱮᱜᱼᱟᱭ", reading: "kek'ay" }, { word: "ᱡᱮ", base: "ᱡᱮ", reading: "je" }, { word: "ᱤᱧ", base: "ᱤᱧ", reading: "iñ" }, { word: "ᱫᱚ", base: "ᱫᱚ", reading: "do̠" }, { word: "ᱟᱢ", base: "ᱟᱢ", reading: "am" }, { word: "ᱥᱟᱶ", base: "ᱥᱟᱶ", reading: "saw̃" }, { word: "ᱚᱥᱴᱨᱮᱞᱤᱭᱟ", base: "ᱚᱥᱴᱨᱮᱞᱤᱭᱟ", reading: "o̠sṭreliya" }, { word: "ᱪᱟᱞᱟᱜᱼᱟᱭ", base: "ᱪᱟᱞᱟᱜ", reading: "calak'" }]
