@@ -1,0 +1,221 @@
+# Layer for de-proverbs-1: each saying's English gloss from its Wiktionary entry, and Wiktionary glosses of its words.
+schema: 1
+id: "de-en-proverbs-1"
+kind: "layer"
+core: "de-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "25 German sayings from English Wiktionary's proverb entries, each with the entry's own English gloss. Not yet checked by a German speaker: please report any mistake."
+
+cards:
+  "de-9000":
+    native: "Rome wasn't built in a day"
+    bases:
+      "Rom": { meaning: "Rome" }
+      "ist": { meaning: "to be" }
+      "nicht": { meaning: "not, non-" }
+      "an": { meaning: "on, upon, at, in, against" }
+      "einem": { meaning: "a, an" }
+      "Tag": { meaning: "day" }
+      "erbaut": { meaning: "built" }
+      "worden": { meaning: "to become" }
+  "de-9001":
+    native: "Once doesn’t count; one swallow does not a summer make"
+    bases:
+      "einmal": { meaning: "once, one time" }
+      "ist": { meaning: "to be" }
+      "keinmal": { meaning: "not once" }
+  "de-9002":
+    native: "beggars can't be choosers"
+    bases:
+      "in": { meaning: "in, inside, within, at" }
+      "der": { meaning: "the" }
+      "Not": { meaning: "need, imminence" }
+      "schmeckt": { meaning: "to taste" }
+      "jedes": { meaning: "each" }
+      "Brot": { meaning: "bread" }
+  "de-9003":
+    native: "like father, like son"
+    bases:
+      "wie": { meaning: "like" }
+      "der": { meaning: "the" }
+      "Vater": { meaning: "father" }
+      "so": { meaning: "so, such, that" }
+      "Sohn": { meaning: "son" }
+  "de-9004":
+    native: "too many cooks spoil the broth"
+    bases:
+      "viele": { meaning: "much, a lot" }
+      "Köche": { meaning: "cook" }
+      "verderben": { meaning: "to ruin" }
+      "den": { meaning: "the" }
+      "Brei": { meaning: "mash" }
+  "de-9005":
+    native: "all roads lead to Rome"
+    bases:
+      "alle": { meaning: "all" }
+      "Wege": { meaning: "path, trail, track" }
+      "führen": { meaning: "to lead" }
+      "nach": { meaning: "after, past" }
+      "Rom": { meaning: "Rome" }
+  "de-9006":
+    native: "a picture is worth a thousand words, a picture paints a thousand words"
+    bases:
+      "ein": { meaning: "a, an" }
+      "Bild": { meaning: "depiction, image, picture" }
+      "sagt": { meaning: "to say" }
+      "mehr": { meaning: "more" }
+      "als": { meaning: "at the same moment, when, while, as" }
+      "tausend": { meaning: "thousand" }
+      "Worte": { meaning: "word as an isolated unit" }
+  "de-9007":
+    native: "patience is a virtue"
+    bases:
+      "Geduld": { meaning: "patience" }
+      "ist": { meaning: "to be" }
+      "eine": { meaning: "a, an" }
+      "Tugend": { meaning: "virtue" }
+  "de-9008":
+    native: "a new broom sweeps clean"
+    bases:
+      "neue": { meaning: "new" }
+      "Besen": { meaning: "broom" }
+      "kehren": { meaning: "to sweep" }
+      "gut": { meaning: "good" }
+  "de-9009":
+    native: "all that glitters is not gold"
+    bases:
+      "es": { meaning: "it" }
+      "ist": { meaning: "to be" }
+      "nicht": { meaning: "not, non-" }
+      "alles": { meaning: "all" }
+      "Gold": { meaning: "gold" }
+      "was": { meaning: "what" }
+      "glänzt": { meaning: "to shine, gleam, sparkle, glisten" }
+  "de-9010":
+    native: "practice makes perfect"
+    bases:
+      "Übung": { meaning: "practice" }
+      "macht": { meaning: "to make, to produce, to create" }
+      "den": { meaning: "the" }
+      "Meister": { meaning: "master" }
+  "de-9011":
+    native: "you are what you eat"
+    bases:
+      "man": { meaning: "one, you, they" }
+      "ist": { meaning: "to be" }
+      "was": { meaning: "what" }
+      "isst": { meaning: "to eat" }
+  "de-9012":
+    native: "don't look a gift horse in the mouth"
+    bases:
+      "einem": { meaning: "a, an" }
+      "geschenkten": { meaning: "to give as a present, to gift" }
+      "Gaul": { meaning: "horse, hack" }
+      "schaut": { meaning: "to watch, to view" }
+      "man": { meaning: "one, you, they" }
+      "nicht": { meaning: "not, non-" }
+      "ins": { meaning: "in, inside, within, at" }
+      "Maul": { meaning: "mouth of an animal" }
+  "de-9013":
+    native: "birds of a feather flock together"
+    bases:
+      "Gleich": { meaning: "equal" }
+      "und": { meaning: "and" }
+      "gesellt": { meaning: "to join" }
+      "sich": { meaning: "reflexive pronoun" }
+      "gern": { meaning: "willingly" }
+  "de-9014":
+    native: "a lie has no legs"
+    bases:
+      "Lügen": { meaning: "to tell a lie" }
+      "haben": { meaning: "to have" }
+      "kurze": { meaning: "short, quick, brief" }
+      "Beine": { meaning: "leg of a person, animal, or object" }
+  "de-9015":
+    native: "to each his own; each person gets what he deserves"
+    bases:
+      "jedem": { meaning: "each" }
+      "das": { meaning: "the" }
+      "Seine": { meaning: "his" }
+  "de-9016":
+    native: "a bird in the hand is worth two in the bush"
+    bases:
+      "besser": { meaning: "good" }
+      "ein": { meaning: "a, an" }
+      "Spatz": { meaning: "sparrow" }
+      "in": { meaning: "in, inside, within, at" }
+      "der": { meaning: "the" }
+      "Hand": { meaning: "hand" }
+      "als": { meaning: "at the same moment, when, while, as" }
+      "eine": { meaning: "a, an" }
+      "Taube": { meaning: "pigeon, dove" }
+      "auf": { meaning: "on, upon" }
+      "dem": { meaning: "the" }
+      "Dach": { meaning: "roof" }
+  "de-9017":
+    native: "there's no accounting for taste"
+    bases:
+      "über": { meaning: "over, above, about" }
+      "Geschmack": { meaning: "taste" }
+      "lässt": { meaning: "to allow" }
+      "sich": { meaning: "reflexive pronoun" }
+      "nicht": { meaning: "not, non-" }
+      "streiten": { meaning: "to argue" }
+  "de-9018":
+    native: "the apple does not fall far from the tree"
+    bases:
+      "der": { meaning: "the" }
+      "Apfel": { meaning: "apple" }
+      "fällt": { meaning: "to fall, to drop" }
+      "nicht": { meaning: "not, non-" }
+      "weit": { meaning: "wide" }
+      "vom": { meaning: "from" }
+      "Stamm": { meaning: "tree trunk, main stem of a plant" }
+  "de-9019":
+    native: "the early bird gets the worm"
+    bases:
+      "der": { meaning: "the" }
+      "frühe": { meaning: "early" }
+      "Vogel": { meaning: "a bird" }
+      "fängt": { meaning: "to catch" }
+      "den": { meaning: "the" }
+      "Wurm": { meaning: "worm" }
+  "de-9020":
+    native: "barking dogs seldom bite"
+    bases:
+      "Hunde": { meaning: "dog, hound" }
+      "die": { meaning: "the" }
+      "bellen": { meaning: "to bark" }
+      "beißen": { meaning: "to bite" }
+      "nicht": { meaning: "not, non-" }
+  "de-9021":
+    native: "faith will move mountains"
+    bases:
+      "der": { meaning: "the" }
+      "Glaube": { meaning: "belief, faith" }
+      "kann": { meaning: "to be able, to have the possibility of, can" }
+      "Berge": { meaning: "a mountain, hill" }
+      "versetzen": { meaning: "to move, displace, especially something heavy or fixed" }
+  "de-9022":
+    native: "less is more"
+    bases:
+      "weniger": { meaning: "less" }
+      "ist": { meaning: "to be" }
+      "mehr": { meaning: "more" }
+  "de-9023":
+    native: "blood is thicker than water"
+    bases:
+      "Blut": { meaning: "blood" }
+      "ist": { meaning: "to be" }
+      "dicker": { meaning: "thick" }
+      "als": { meaning: "at the same moment, when, while, as" }
+      "Wasser": { meaning: "water" }
+  "de-9024":
+    native: "love is blind"
+    bases:
+      "Liebe": { meaning: "love" }
+      "macht": { meaning: "to make, to produce, to create" }
+      "blind": { meaning: "blind" }
