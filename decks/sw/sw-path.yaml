@@ -216,22 +216,26 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Swahili on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "sw-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["sw-daily-life", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Swahili on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Swahili on the theme a day" } }
-  - planned: { id: "sw-weather", theme: "weather", words: 46 }
+  - decks: ["sw-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Swahili on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Swahili on the theme weather" } }
-  - planned: { id: "sw-calendar", theme: "calendar", words: 15 }
+  - decks: ["sw-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Swahili on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Swahili on the theme calendar" } }
-  - planned: { id: "sw-festivals", theme: "festivals", words: 41 }
+  - decks: ["sw-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Swahili on the theme festivals" } }
     reading_passages:
@@ -241,17 +245,20 @@ units:
       - { id: "grammar-tenses-heard", text: { "en": "A short spoken passage in Swahili showing tenses" } }
     reading_passages:
       - { id: "grammar-tenses-text", text: { "en": "A short written text in Swahili showing tenses" } }
-  - planned: { id: "sw-shopping", theme: "shopping", words: 57 }
+  - decks: ["sw-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Swahili on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Swahili on the theme shopping" } }
-  - planned: { id: "sw-illness", theme: "illness", words: 51 }
+  - decks: ["sw-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Swahili on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Swahili on the theme illness" } }
-  - planned: { id: "sw-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["sw-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Swahili on the theme eating out" } }
     reading_passages:
@@ -261,17 +268,20 @@ units:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Swahili showing negation" } }
     reading_passages:
       - { id: "grammar-negation-text", text: { "en": "A short written text in Swahili showing negation" } }
-  - planned: { id: "sw-cooking", theme: "cooking", words: 51 }
+  - decks: ["sw-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Swahili on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Swahili on the theme cooking" } }
-  - planned: { id: "sw-help", theme: "help", words: 6 }
+  - decks: ["sw-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Swahili on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Swahili on the theme help" } }
-  - planned: { id: "sw-school", theme: "school", words: 57 }
+  - decks: ["sw-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Swahili on the theme school" } }
     reading_passages:
@@ -281,22 +291,26 @@ units:
       - { id: "grammar-object-markers-heard", text: { "en": "A short spoken passage in Swahili showing object markers" } }
     reading_passages:
       - { id: "grammar-object-markers-text", text: { "en": "A short written text in Swahili showing object markers" } }
-  - planned: { id: "sw-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["sw-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Swahili on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Swahili on the theme hobbies" } }
-  - planned: { id: "sw-chores", theme: "chores", words: 46 }
+  - decks: ["sw-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Swahili on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Swahili on the theme chores" } }
-  - planned: { id: "sw-appearance", theme: "appearance", words: 56 }
+  - decks: ["sw-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Swahili on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Swahili on the theme appearance" } }
-  - planned: { id: "sw-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["sw-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Swahili on the theme more daily actions" } }
     reading_passages:
@@ -306,17 +320,20 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Swahili showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Swahili showing imperative" } }
-  - planned: { id: "sw-phone", theme: "phone", words: 46 }
+  - decks: ["sw-phone", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Swahili on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Swahili on the theme phone" } }
-  - planned: { id: "sw-journey", theme: "journey", words: 62 }
+  - decks: ["sw-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Swahili on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Swahili on the theme journey" } }
-  - planned: { id: "sw-nature", theme: "nature", words: 56 }
+  - decks: ["sw-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Swahili on the theme nature" } }
     reading_passages:
@@ -326,12 +343,14 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Swahili showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Swahili showing comparison" } }
-  - planned: { id: "sw-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["sw-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Swahili on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Swahili on the theme describing a room" } }
-  - planned: { id: "sw-workplace", theme: "workplace", words: 51 }
+  - decks: ["sw-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Swahili on the theme workplace" } }
     reading_passages:
