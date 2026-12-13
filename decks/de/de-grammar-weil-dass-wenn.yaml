@@ -1,0 +1,110 @@
+schema: 1
+id: "de-grammar-weil-dass-wenn"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/German_sentence_structure"
+pattern:
+  slots: ["present", "perfect"]
+  entries:
+    - lemma: "weil"
+      key: "weil"
+      ipa: "vaɪl"
+      forms:
+        "present": "weil er arbeitet"
+        "perfect": "weil er gearbeitet hat"
+      ipas:
+        "present": "vaɪl eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "vaɪl eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "dass"
+      key: "dass"
+      ipa: "das"
+      forms:
+        "present": "dass er arbeitet"
+        "perfect": "dass er gearbeitet hat"
+      ipas:
+        "present": "das eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "das eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "wenn"
+      key: "wenn"
+      ipa: "vɛn"
+      forms:
+        "present": "wenn er arbeitet"
+        "perfect": "wenn er gearbeitet hat"
+      ipas:
+        "present": "vɛn eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "vɛn eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "ob"
+      key: "ob"
+      ipa: "ɔp"
+      forms:
+        "present": "ob er arbeitet"
+        "perfect": "ob er gearbeitet hat"
+      ipas:
+        "present": "ɔp eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "ɔp eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "als"
+      key: "als"
+      ipa: "als"
+      forms:
+        "present": "als er arbeitet"
+        "perfect": "als er gearbeitet hat"
+      ipas:
+        "present": "als eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "als eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "obwohl"
+      key: "obwohl"
+      ipa: "ˈɔpvoːl"
+      forms:
+        "present": "obwohl er arbeitet"
+        "perfect": "obwohl er gearbeitet hat"
+      ipas:
+        "present": "ˈɔpvoːl eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "ˈɔpvoːl eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "damit"
+      key: "damit"
+      ipa: "daˈmɪt"
+      forms:
+        "present": "damit er arbeitet"
+        "perfect": "damit er gearbeitet hat"
+      ipas:
+        "present": "daˈmɪt eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "daˈmɪt eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "bevor"
+      key: "bevor"
+      ipa: "bəˈfoːɐ̯"
+      forms:
+        "present": "bevor er arbeitet"
+        "perfect": "bevor er gearbeitet hat"
+      ipas:
+        "present": "bəˈfoːɐ̯ eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "bəˈfoːɐ̯ eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "nachdem"
+      key: "nachdem"
+      ipa: "ˈnaxdəm"
+      forms:
+        "present": "nachdem er arbeitet"
+        "perfect": "nachdem er gearbeitet hat"
+      ipas:
+        "present": "ˈnaxdəm eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "ˈnaxdəm eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "während"
+      key: "waehrend"
+      ipa: "ˈvɛːʁənt"
+      forms:
+        "present": "während er arbeitet"
+        "perfect": "während er gearbeitet hat"
+      ipas:
+        "present": "ˈvɛːʁənt eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "ˈvɛːʁənt eːɐ̯ ɡəˈaʁbaɪtət hat"
+    - lemma: "falls"
+      key: "falls"
+      ipa: "fals"
+      forms:
+        "present": "falls er arbeitet"
+        "perfect": "falls er gearbeitet hat"
+      ipas:
+        "present": "fals eːɐ̯ ˈaʁbaɪtət"
+        "perfect": "fals eːɐ̯ ɡəˈaʁbaɪtət hat"

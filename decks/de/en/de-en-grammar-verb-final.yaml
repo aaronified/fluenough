@@ -1,0 +1,33 @@
+schema: 1
+id: "de-en-grammar-verb-final"
+kind: "layer"
+core: "de-grammar-verb-final"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verb-final order in subordinate clauses"
+license: "CC-BY-SA-4.0"
+description: "Twelve verbs taught so far in a main clause and after dass, in the present, the perfect and with können: verb forms from en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13), put in clause order by the rule of Wikipedia's page on German sentence structure. Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Word order: main clause and subordinate clause"
+  slot_name: "clause"
+  slots:
+    "present-main": "main clause: present"
+    "present-sub": "after dass: present"
+    "perfect-main": "main clause: perfect"
+    "perfect-sub": "after dass: perfect"
+    "modal-main": "main clause: with können"
+    "modal-sub": "after dass: with können"
+  entries:
+    "kochen": "to cook; to prepare food"
+    "arbeiten": "to work"
+    "kommen": "to come; to arrive"
+    "lesen": "to read"
+    "sprechen": "to speak"
+    "bleiben": "to remain; to stay"
+    "machen": "to make; to do"
+    "lernen": "to learn"
+    "gehen": "to go; to walk"
+    "aufstehen": "to get up"
+    "anrufen": "to call; to phone"
+    "einkaufen": "to shop"
+  notes: "Wikipedia's page on German sentence structure says a declarative main clause has the verb in second position (V2), and that non-finite verbs and separable particles are placed at the end of the sentence (Der König ist an der Burg angekommen; Der König kam an der Burg an), while dependent clauses follow the verb-final scheme (Vfinal): in a clause introduced by dass (Ich weiß, dass Erna hier ist) the finite verb stands at the end. Wikipedia's page on German verbs adds that a separable prefix always appears in final position, and if the sentence structure places the entire verb in final position the prefix and the root verb appear together: Ich fange mit der Arbeit an, but ... weil ich dann mit der Arbeit anfange. The table shows what that does to one verb in three patterns: with a single verb (er kocht, dass er kocht; er steht auf, dass er aufsteht, with the forms of Wiktionary's conjugation tables, which mark the subordinate-clause forms of separable verbs), with an auxiliary and a participle (er hat gekocht, dass er gekocht hat), and with a modal verb and an infinitive (er kann kochen, dass er kochen kann): in the subordinate clause the finite verb moves to the end, after the participle or the infinitive. The clauses are joined by the rule; they are not copied from sentences. Sources: Wikipedia's page on German sentence structure, sections Declarative sentences and Dependent clauses; Wikipedia's page on German verbs, section Separable prefixes; en.wiktionary's conjugation tables (kaikki.org dump, 2026-12-13)."

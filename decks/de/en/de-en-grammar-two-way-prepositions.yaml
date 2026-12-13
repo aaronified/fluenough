@@ -1,0 +1,26 @@
+schema: 1
+id: "de-en-grammar-two-way-prepositions"
+kind: "layer"
+core: "de-grammar-two-way-prepositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Two-way prepositions"
+license: "CC-BY-SA-4.0"
+description: "The nine prepositions that take the accusative for movement to a place and the dative for a position, each with a noun taught so far: the article and noun forms are from en.wiktionary's declension tables (kaikki.org dump, 2026-12-13), joined by the rule the Wiktionary entries state. Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Two-way prepositions: wohin or wo"
+  slot_name: "question"
+  slots:
+    "wohin": "wohin? where to? (movement: accusative)"
+    "wo": "wo? where? (position: dative)"
+  entries:
+    "an": "on, upon, at, in, against"
+    "auf": "[with dative] on, upon (positioned at the top of)"
+    "hinter": "behind, after"
+    "in": "[with dative] in, inside, within, at (inside a building)"
+    "neben": "next to, beside, alongside, adjacent to, near, near to"
+    "ueber": "[with accusative or dative] above, over (spatially)"
+    "unter": "under"
+    "vor": "in front of, ahead of (relative location in space)"
+    "zwischen": "between"
+  notes: "Nine prepositions (an, auf, hinter, in, neben, über, unter, vor, zwischen) take the accusative when the verb says something moves to a place (wohin?) and the dative when it says where something is (wo?). English Wiktionary's entries show the two uses with their translations: in (+ dative) 'in, inside' as in Es ist im (in dem) Haus, 'It is in the house', and in (+ accusative) 'into, to' as in Er geht ins (in das) Haus, 'He goes into the house'; auf (+ dative) 'on, upon' as in Das Buch liegt auf dem Tisch, 'The book is lying on the table', and auf (+ accusative) 'on, onto' as in Ich lege das Buch auf den Tisch, \"I'm putting the book on the table\"; neben as in Das Sofa steht neben dem Tisch, 'The sofa stands next to the table', and Das Sofa gehört neben den Tisch, 'The sofa belongs next to the table'; an as in Das Bild hängt an der Wand, 'The picture hangs on the wall', and Ich hänge das Bild an die Wand, 'I hang the picture on the wall'. Wiktionary's entry for über lists the spatial sense 'above, over' with the accusative or the dative. The article forms are the accusative and dative forms of the definite article (masculine den, dem; neuter das, dem; feminine die, der; plural die, den) from Wiktionary's table, and in the dative plural the noun takes -n (zwischen den Stühlen, Wikipedia's page on German nouns). The table shows one noun for each preposition, chosen from the words taught so far: Wand, Tisch, Haus, Schule, Tür and Stuhl, and the phrases are joined by the rule, not copied from a sentence. In the dative a masculine or neuter noun may also take -e in formal use (dem Tische), which is not shown. Contractions such as im (in dem), ins (in das), am (an dem) and aufs (auf das) are given in the Wiktionary examples. Sources: the English Wiktionary entries of the nine prepositions; Wikipedia's page on German nouns (section Declension for case); en.wiktionary's declension tables of the nouns (kaikki.org dump, 2026-12-13)."

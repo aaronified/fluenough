@@ -1,0 +1,74 @@
+schema: 1
+id: "de-grammar-pronouns-accusative"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/Pronouns_in_German"
+pattern:
+  slots: ["form"]
+  entries:
+    - lemma: "ich"
+      key: "ich"
+      ipa: "ɪç"
+      forms:
+        "form": "mich"
+      ipas:
+        "form": "mɪç"
+    - lemma: "du"
+      key: "du"
+      ipa: "duː"
+      forms:
+        "form": "dich"
+      ipas:
+        "form": "dɪç"
+    - lemma: "er"
+      key: "er"
+      ipa: "eːɐ̯"
+      forms:
+        "form": "ihn"
+      ipas:
+        "form": "iːn"
+    - lemma: "sie (she)"
+      key: "sie-sg"
+      ipa: "ziː"
+      forms:
+        "form": "sie"
+      ipas:
+        "form": "ziː"
+    - lemma: "es"
+      key: "es"
+      ipa: "ɛs"
+      forms:
+        "form": "es"
+      ipas:
+        "form": "ɛs"
+    - lemma: "wir"
+      key: "wir"
+      ipa: "viːɐ̯"
+      forms:
+        "form": "uns"
+      ipas:
+        "form": "ʊns"
+    - lemma: "ihr"
+      key: "ihr"
+      ipa: "iːɐ̯"
+      forms:
+        "form": "euch"
+      ipas:
+        "form": "ɔɪç"
+    - lemma: "sie (they)"
+      key: "sie-pl"
+      ipa: "ziː"
+      forms:
+        "form": "sie"
+      ipas:
+        "form": "ziː"
+    - lemma: "Sie (formal you)"
+      key: "sie-formal"
+      ipa: "ziː"
+      forms:
+        "form": "Sie"
+      ipas:
+        "form": "ziː"

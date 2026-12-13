@@ -1,0 +1,23 @@
+schema: 1
+id: "de-en-grammar-two-part-conjunctions"
+kind: "layer"
+core: "de-grammar-two-part-conjunctions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Two-part conjunctions"
+license: "CC-BY-SA-4.0"
+description: "Six pairs of words that work together (entweder ... oder, sowohl ... als auch, weder ... noch, zwar ... aber, je ... desto, einerseits ... andererseits), from the English Wiktionary entries (kaikki.org dump, 2026-12-13). Not yet checked by a German speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Two-part conjunctions"
+  slot_name: "part"
+  slots:
+    "first": "the first part"
+    "second": "the second part"
+  entries:
+    "entweder-oder": "either ... or"
+    "sowohl-als-auch": "both ... and"
+    "weder-noch": "neither ... nor"
+    "zwar-aber": "admittedly ... but"
+    "je-desto": "the ... the (with comparatives)"
+    "einerseits-andererseits": "on the one hand ... on the other hand"
+  notes: "English Wiktionary glosses entweder as 'either (only with oder)' with entweder ... oder, 'either ... or'; sowohl as 'both (only in combination with a contrasting second element)', as in Sowohl sie als auch er sprechen Englisch, 'Both she and he speak English'; weder as 'neither (only with noch)', as in weder Himmel noch Hölle, 'neither heaven nor hell', with noch as the conjunction 'nor' (Ich mag weder ihn noch dich, 'I like neither him nor you'); zwar as signalling a following contrary clause, usually introduced with aber, as in Dieser Rock ist zwar teuer, aber ich kaufe ihn trotzdem, 'This skirt is admittedly expensive, but I'll buy it anyway'; je ... desto as the parallel comparatives, as in je mehr, desto besser, 'the more the better' and Je eher, desto besser!, 'The sooner the better!' (Wiktionary also gives umso in place of desto: je früher, umso besser); einerseits ... andererseits as 'on the one hand ... on the other hand'. The second part of each pair is what the learner has to remember when hearing the first. The table gives the two parts only; word order after je and desto and the other pairs is not covered by the sources read. Sources: the English Wiktionary entries of entweder, sowohl, weder, noch, zwar, je, desto, einerseits and andererseits (kaikki.org dump, 2026-12-13)."

@@ -1,0 +1,77 @@
+schema: 1
+id: "de-grammar-position-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wiktionary.org/wiki/stellen"
+pattern:
+  slots: ["er-sie-es", "partizip-ii", "frage"]
+  entries:
+    - lemma: "stehen"
+      key: "stehen"
+      ipa: "ˈʃteːən"
+      forms:
+        "er-sie-es": "er steht"
+        "partizip-ii": "gestanden"
+        "frage": "wo"
+      ipas:
+        "er-sie-es": "eːɐ̯ ʃteːt"
+        "partizip-ii": "ɡəˈʃtandən"
+        "frage": "voː"
+    - lemma: "stellen"
+      key: "stellen"
+      ipa: "ˈʃtɛlən"
+      forms:
+        "er-sie-es": "er stellt"
+        "partizip-ii": "gestellt"
+        "frage": "wohin"
+      ipas:
+        "er-sie-es": "eːɐ̯ ʃtɛlt"
+        "partizip-ii": "ɡəˈʃtɛlt"
+        "frage": "voˈhiːn"
+    - lemma: "liegen"
+      key: "liegen"
+      ipa: "ˈliːɡən"
+      forms:
+        "er-sie-es": "er liegt"
+        "partizip-ii": "gelegen"
+        "frage": "wo"
+      ipas:
+        "er-sie-es": "eːɐ̯ liːkt"
+        "partizip-ii": "ɡəˈleːɡən"
+        "frage": "voː"
+    - lemma: "legen"
+      key: "legen"
+      ipa: "ˈleːɡən"
+      forms:
+        "er-sie-es": "er legt"
+        "partizip-ii": "gelegt"
+        "frage": "wohin"
+      ipas:
+        "er-sie-es": "eːɐ̯ lɛkt"
+        "partizip-ii": "ɡəˈlɛkt"
+        "frage": "voˈhiːn"
+    - lemma: "sitzen"
+      key: "sitzen"
+      ipa: "ˈzɪtsən"
+      forms:
+        "er-sie-es": "er sitzt"
+        "partizip-ii": "gesessen"
+        "frage": "wo"
+      ipas:
+        "er-sie-es": "eːɐ̯ zɪtst"
+        "partizip-ii": "ɡəˈzɛsən"
+        "frage": "voː"
+    - lemma: "setzen"
+      key: "setzen"
+      ipa: "ˈzɛtsən"
+      forms:
+        "er-sie-es": "er setzt"
+        "partizip-ii": "gesetzt"
+        "frage": "wohin"
+      ipas:
+        "er-sie-es": "eːɐ̯ zɛtst"
+        "partizip-ii": "ɡəˈzɛtst"
+        "frage": "voˈhiːn"

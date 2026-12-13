@@ -1,0 +1,92 @@
+schema: 1
+id: "de-grammar-indirect-questions"
+part: "core"
+kind: "grammar"
+language: { code: "de", iso639_3: "deu", name: "German", script: "latin", tts: "de-DE", icon: "De" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/German_sentence_structure"
+pattern:
+  slots: ["direct", "indirect"]
+  entries:
+    - lemma: "wo"
+      key: "wo"
+      ipa: "voː"
+      forms:
+        "direct": "Wo wohnt er?"
+        "indirect": "wo er wohnt"
+      ipas:
+        "direct": "voː voːnt eːɐ̯"
+        "indirect": "voː eːɐ̯ voːnt"
+    - lemma: "wohin"
+      key: "wohin"
+      ipa: "voˈhiːn"
+      forms:
+        "direct": "Wohin geht er?"
+        "indirect": "wohin er geht"
+      ipas:
+        "direct": "voˈhiːn ɡeːt eːɐ̯"
+        "indirect": "voˈhiːn eːɐ̯ ɡeːt"
+    - lemma: "woher"
+      key: "woher"
+      ipa: "voˈheːɐ̯"
+      forms:
+        "direct": "Woher kommt er?"
+        "indirect": "woher er kommt"
+      ipas:
+        "direct": "voˈheːɐ̯ kɔmt eːɐ̯"
+        "indirect": "voˈheːɐ̯ eːɐ̯ kɔmt"
+    - lemma: "wann"
+      key: "wann"
+      ipa: "van"
+      forms:
+        "direct": "Wann kommt er?"
+        "indirect": "wann er kommt"
+      ipas:
+        "direct": "van kɔmt eːɐ̯"
+        "indirect": "van eːɐ̯ kɔmt"
+    - lemma: "warum"
+      key: "warum"
+      ipa: "ˈvaːʁʊm"
+      forms:
+        "direct": "Warum arbeitet er?"
+        "indirect": "warum er arbeitet"
+      ipas:
+        "direct": "ˈvaːʁʊm ˈaʁbaɪtət eːɐ̯"
+        "indirect": "ˈvaːʁʊm eːɐ̯ ˈaʁbaɪtət"
+    - lemma: "wie"
+      key: "wie"
+      ipa: "viː"
+      forms:
+        "direct": "Wie heißt er?"
+        "indirect": "wie er heißt"
+      ipas:
+        "direct": "viː haɪst eːɐ̯"
+        "indirect": "viː eːɐ̯ haɪst"
+    - lemma: "was"
+      key: "was"
+      ipa: "vas"
+      forms:
+        "direct": "Was macht er?"
+        "indirect": "was er macht"
+      ipas:
+        "direct": "vas maxt eːɐ̯"
+        "indirect": "vas eːɐ̯ maxt"
+    - lemma: "wer"
+      key: "wer"
+      ipa: "veːɐ̯"
+      forms:
+        "direct": "Wer kommt?"
+        "indirect": "wer kommt"
+      ipas:
+        "direct": "veːɐ̯ kɔmt"
+        "indirect": "veːɐ̯ kɔmt"
+    - lemma: "ob"
+      key: "ob"
+      ipa: "ɔp"
+      forms:
+        "direct": "Kommt er?"
+        "indirect": "ob er kommt"
+      ipas:
+        "direct": "kɔmt eːɐ̯"
+        "indirect": "ɔp eːɐ̯ kɔmt"
