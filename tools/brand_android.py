@@ -88,9 +88,8 @@ in CI, in the release workflow and on a first checkout. It
   tools/android_templates/widget/, which are written here and never edited
   in android/. res/ is copied into android/app/src/main/res/ (a layout, the
   appwidget-provider file, a background, colours light, dark and from
-  Android 12, and the strings for the widget picker), DueWidgetProvider.kt
-  (small) and DueMediumWidgetProvider.kt (medium, 2 by 2, with a Start
-  button) go beside MainActivity, and the manifest gets a <receiver> for each, with the
+  Android 12, and one string for the widget picker), DueWidgetProvider.kt
+  goes beside MainActivity, and the manifest gets its <receiver>, with the
   home_widget plugin's HomeWidgetScheduledUpdateReceiver, which has the
   phone draw the widget again at the day's turn and after a reboot (the
   boot permission is declared above). The data it draws is stored by the
@@ -152,8 +151,6 @@ STORAGE = (
     "android.permission.READ_EXTERNAL_STORAGE",
 )
 POST_NOTIFICATIONS = "android.permission.POST_NOTIFICATIONS"
-FOREGROUND_SERVICE = "android.permission.FOREGROUND_SERVICE"
-FOREGROUND_SERVICE_DATA_SYNC = "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
 RECEIVE_BOOT_COMPLETED = "android.permission.RECEIVE_BOOT_COMPLETED"
 TOOLS = 'xmlns:tools="http://schemas.android.com/tools"'
 
@@ -231,46 +228,6 @@ SHARE_PATHS_XML = '''<?xml version="1.0" encoding="utf-8"?>
     <cache-path name="shared" path="shared/"/>
 </paths>
 '''
-FULL_BACKUP = RES / "xml/full_backup_content.xml"
-DATA_EXTRACTION = RES / "xml/data_extraction_rules.xml"
-# What Android's automatic backup may copy: the database alone (the review log
-# and the settings, which are kept in it), not the downloaded decks, fonts,
-# recordings, caches, logs or the app's own backups, which download or are
-# made again (owner, Q7; APP-CROSS-002). drift_flutter puts
-# `fluenough-<profile id>.sqlite` in getApplicationDocumentsDirectory, which is
-# `app_flutter/` in the app's data folder on Android: the `root` backup domain.
-# Only the default profile exists today. Written from the sources, not tried on
-# a phone: an install, a restore and a look at the database are still owed.
-BACKUP_INCLUDES = """\
-    <include domain="root" path="app_flutter/fluenough-default.sqlite"/>
-    <include domain="root" path="app_flutter/fluenough-default.sqlite-wal"/>
-    <include domain="root" path="app_flutter/fluenough-default.sqlite-journal"/>
-"""
-# No <exclude> lines: an <include> already leaves out everything it does not
-# name (downloaded decks, ota_update, backups, logs, culture-images), and
-# Android lint (FullBackupContent) rejects an exclude whose path is not inside
-# an included path, which failed the 0.13.3 release build.
-FULL_BACKUP_XML = f'''<?xml version="1.0" encoding="utf-8"?>
-<!-- Written by tools/brand_android.py: what Android's automatic backup copies
-     before Android 12 (APP-CROSS-002). -->
-<full-backup-content>
-{BACKUP_INCLUDES}</full-backup-content>
-'''
-DATA_EXTRACTION_XML = f'''<?xml version="1.0" encoding="utf-8"?>
-<!-- Written by tools/brand_android.py: what Android's automatic backup and a
-     device-to-device transfer copy from Android 12 (APP-CROSS-002). -->
-<data-extraction-rules>
-    <cloud-backup>
-{BACKUP_INCLUDES}    </cloud-backup>
-    <device-transfer>
-{BACKUP_INCLUDES}    </device-transfer>
-</data-extraction-rules>
-'''
-BACKUP_ATTRIBUTES = (
-    '\n        android:allowBackup="true"'
-    '\n        android:fullBackupContent="@xml/full_backup_content"'
-    '\n        android:dataExtractionRules="@xml/data_extraction_rules"'
-)
 SHARE_PROVIDER_KOTLIN = '''package app.fluenough
 
 import androidx.core.content.FileProvider
@@ -1069,145 +1026,10 @@ def asr(text: str) -> str:
     )
 
 
-# Downloads that go on when the app is left. Android freezes or kills a
-# process that has no foreground service once its last screen is gone, which
-# is what cut every download short. DownloadService is that service and does
-# nothing else: the downloads stay in Dart, which keeps its process alive for
-# as long as the service runs. lib/app/channel_download_hold.dart starts it
-# when a download begins and stops it a little after the last one ends, on the
-# channel app.fluenough/downloads.
-DOWNLOAD_CHANNEL = "app.fluenough/downloads"
-DOWNLOAD_SERVICE_CLASS = "app.fluenough.DownloadService"
-DOWNLOAD_FILE = Path("android/app/src/main/kotlin/app/fluenough/DownloadService.kt")
-DOWNLOAD_REGISTER = (
-    "DownloadChannel.register(flutterEngine.dartExecutor.binaryMessenger, "
-    "applicationContext)"
-)
-DOWNLOAD_SERVICE_XML = f'''        <service
-            android:name="{DOWNLOAD_SERVICE_CLASS}"
-            android:exported="false"
-            android:foregroundServiceType="dataSync"/>
-'''
-DOWNLOAD_KOTLIN = """package app.fluenough
-
-import android.app.Notification
-import android.app.NotificationChannel
-import android.app.NotificationManager
-import android.app.Service
-import android.content.Context
-import android.content.Intent
-import android.content.pm.ServiceInfo
-import android.os.Build
-import android.os.IBinder
-import io.flutter.plugin.common.BinaryMessenger
-import io.flutter.plugin.common.MethodChannel
-
-// Written by tools/brand_android.py: a foreground service that only keeps the
-// app's process alive while Dart downloads decks, dictionaries, fonts,
-// pictures and speech packs, so that leaving the app does not cut them off.
-class DownloadService : Service() {
-    override fun onBind(intent: Intent?): IBinder? = null
-
-    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        val notification = notification()
-        if (Build.VERSION.SDK_INT >= 29) {
-            startForeground(ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC)
-        } else {
-            startForeground(ID, notification)
-        }
-        return START_NOT_STICKY
-    }
-
-    // Swiping the app away destroys the engine and with it the downloads:
-    // the service must not outlive them.
-    override fun onTaskRemoved(rootIntent: Intent?) {
-        stopSelf()
-    }
-
-    private fun notification(): Notification {
-        val builder = if (Build.VERSION.SDK_INT >= 26) {
-            val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-            manager.createNotificationChannel(
-                NotificationChannel(CHANNEL, "Downloads", NotificationManager.IMPORTANCE_LOW)
-            )
-            Notification.Builder(this, CHANNEL)
-        } else {
-            @Suppress("DEPRECATION")
-            Notification.Builder(this)
-        }
-        return builder
-            .setSmallIcon(applicationInfo.icon)
-            .setContentTitle("Downloading")
-            .setOngoing(true)
-            .build()
-    }
-
-    companion object {
-        private const val ID = 4201
-        private const val CHANNEL = "downloads"
-    }
-}
-
-object DownloadChannel {
-    // Called from MainActivity.configureFlutterEngine: start and stop.
-    fun register(messenger: BinaryMessenger, context: Context) {
-        MethodChannel(messenger, "app.fluenough/downloads").setMethodCallHandler { call, result ->
-            try {
-                val intent = Intent(context, DownloadService::class.java)
-                when (call.method) {
-                    "start" -> {
-                        if (Build.VERSION.SDK_INT >= 26) {
-                            context.startForegroundService(intent)
-                        } else {
-                            context.startService(intent)
-                        }
-                        result.success(null)
-                    }
-                    "stop" -> {
-                        context.stopService(intent)
-                        result.success(null)
-                    }
-                    else -> result.notImplemented()
-                }
-            } catch (e: Exception) {
-                result.error("download_service", e.toString(), null)
-            }
-        }
-    }
-}
-"""
-
-
-def download(text: str) -> str:
-    """[text], MainActivity.kt or the members written into it, with the line
-    that registers DownloadChannel, unless it has it. Fails if there is no
-    configureFlutterEngine of the shape this wrote."""
-    if DOWNLOAD_REGISTER in text:
-        return text
-    if text.count(ASR_REGISTER_AFTER) != 1:
-        raise BrandError(
-            f"{ACTIVITY} has the {CHANNEL} channel, but not as this writes "
-            f"it; register {DOWNLOAD_CHANNEL} in it by hand, or run flutter create again"
-        )
-    return text.replace(
-        ASR_REGISTER_AFTER, ASR_REGISTER_AFTER + f"        {DOWNLOAD_REGISTER}\n"
-    )
-
-
-def download_service(text: str) -> str:
-    """[text], a manifest, with DownloadService last in its <application>,
-    unless it has it."""
-    if f'android:name="{DOWNLOAD_SERVICE_CLASS}"' not in text:
-        text = text.replace(
-            "    </application>", f"{DOWNLOAD_SERVICE_XML}    </application>", 1
-        )
-    return text
-
-
 # What goes in MainActivity: the channel, with openVoiceSettings, shareFiles,
 # installApk, wallpaperColour and listenWithAudio, and the
 # registering of the app.fluenough/asr channel.
-CHANNEL_MEMBERS = download(asr(listen(wallpaper(install(share(VOICE_MEMBERS))))))
+CHANNEL_MEMBERS = asr(listen(wallpaper(install(share(VOICE_MEMBERS)))))
 
 # The home-screen widget (#108): a provider class and resources kept as
 # files under tools/android_templates/widget/, the way a deck is a file, not
@@ -1218,12 +1040,6 @@ WIDGET_TEMPLATES = Path("tools/android_templates/widget")
 WIDGET_PROVIDER_CLASS = "app.fluenough.DueWidgetProvider"
 WIDGET_PROVIDER_FILE = Path(
     "android/app/src/main/kotlin/app/fluenough/DueWidgetProvider.kt"
-)
-# The medium (2 by 2) widget: its own provider class and file, the same
-# receiver shape, its own appwidget-provider file.
-WIDGET_MEDIUM_PROVIDER_CLASS = "app.fluenough.DueMediumWidgetProvider"
-WIDGET_MEDIUM_PROVIDER_FILE = Path(
-    "android/app/src/main/kotlin/app/fluenough/DueMediumWidgetProvider.kt"
 )
 WIDGET_SCHEDULE_RECEIVER = (
     "es.antonborri.home_widget.HomeWidgetScheduledUpdateReceiver"
@@ -1237,17 +1053,6 @@ WIDGET_RECEIVER_XML = f'''        <receiver
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/due_widget_info"/>
-        </receiver>
-'''
-WIDGET_MEDIUM_RECEIVER_XML = f'''        <receiver
-            android:name="{WIDGET_MEDIUM_PROVIDER_CLASS}"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
-            </intent-filter>
-            <meta-data
-                android:name="android.appwidget.provider"
-                android:resource="@xml/due_medium_widget_info"/>
         </receiver>
 '''
 WIDGET_SCHEDULE_RECEIVER_XML = f'''        <receiver
@@ -1333,13 +1138,11 @@ def notify(text: str) -> str:
 
 
 def widget(text: str) -> str:
-    """[text], a manifest, with the home-screen widgets' two providers (small
-    and medium) and the
+    """[text], a manifest, with the home-screen widget's provider and the
     home_widget plugin's update receiver last in its <application>, each
     unless it has it."""
     for name, receiver in (
         (WIDGET_PROVIDER_CLASS, WIDGET_RECEIVER_XML),
-        (WIDGET_MEDIUM_PROVIDER_CLASS, WIDGET_MEDIUM_RECEIVER_XML),
         (WIDGET_SCHEDULE_RECEIVER, WIDGET_SCHEDULE_RECEIVER_XML),
     ):
         if f'android:name="{name}"' not in text:
@@ -1412,7 +1215,7 @@ def channel(text: str) -> str:
     else in the file is kept. One with the channel from before shareFiles
     gets shareFiles."""
     if CHANNEL in text:
-        shared = download(asr(listen(wallpaper(install(share(text))))))
+        shared = asr(listen(wallpaper(install(share(text)))))
         return text if shared == text else imported(shared)
     if len(ACTIVITY_CLASS.findall(text)) != 1:
         raise BrandError(
@@ -1487,17 +1290,6 @@ def query(text: str, *lines: str) -> str:
     )
 
 
-def backup(text: str) -> str:
-    """[text], a manifest, with its <application> allowing the automatic backup
-    only as the two rules files say (database alone), whatever it said before."""
-    text = re.sub(
-        r'\s+android:(?:allowBackup|fullBackupContent|dataExtractionRules)="[^"]*"',
-        "",
-        text,
-    )
-    return text.replace("<application", "<application" + BACKUP_ATTRIBUTES, 1)
-
-
 def declare(text: str) -> str:
     """[text], a manifest, with the microphone and internet permissions, the
     queries for the speech recogniser, the text-to-speech engine, its
@@ -1519,17 +1311,13 @@ def declare(text: str) -> str:
         INTERNET,
         POST_NOTIFICATIONS,
         RECEIVE_BOOT_COMPLETED,
-        FOREGROUND_SERVICE,
-        FOREGROUND_SERVICE_DATA_SYNC,
     ):
         text = permit(text, permission)
     for permission in STORAGE:
         text = refuse(text, permission)
     text = provide(text)
     text = notify(text)
-    text = download_service(text)
     text = widget(text)
-    text = backup(text)
     for action in (RECOGNITION_SERVICE, TTS_SERVICE, TTS_SETTINGS, INSTALL_TTS_DATA):
         if not queries(text, action):
             text = query(text, f'<action android:name="{action}"/>')
@@ -1595,11 +1383,7 @@ def apply(root: Path) -> str:
     channelled = channel(kotlin)
 
     templates = root / WIDGET_TEMPLATES
-    for needed in (
-        templates / "res",
-        templates / WIDGET_PROVIDER_FILE.name,
-        templates / WIDGET_MEDIUM_PROVIDER_FILE.name,
-    ):
+    for needed in (templates / "res", templates / WIDGET_PROVIDER_FILE.name):
         if not needed.exists():
             raise BrandError(f"{needed.relative_to(root)} is missing")
 
@@ -1611,8 +1395,6 @@ def apply(root: Path) -> str:
     (root / OTA_PATHS).parent.mkdir(parents=True, exist_ok=True)
     (root / OTA_PATHS).write_text(PATHS, encoding="utf-8")
     (root / SHARE_PATHS).write_text(SHARE_PATHS_XML, encoding="utf-8")
-    (root / FULL_BACKUP).write_text(FULL_BACKUP_XML, encoding="utf-8")
-    (root / DATA_EXTRACTION).write_text(DATA_EXTRACTION_XML, encoding="utf-8")
     (root / SHARE_PROVIDER_FILE).write_text(SHARE_PROVIDER_KOTLIN, encoding="utf-8")
     manifest.write_text(declared, encoding="utf-8")
     gradle.write_text(min_sdk(desugar(build)), encoding="utf-8")
@@ -1622,13 +1404,8 @@ def apply(root: Path) -> str:
         encoding="utf-8",
     )
     (root / ASR_FILE).write_text(ASR_KOTLIN, encoding="utf-8")
-    (root / DOWNLOAD_FILE).write_text(DOWNLOAD_KOTLIN, encoding="utf-8")
     shutil.copytree(templates / "res", root / RES, dirs_exist_ok=True)
     shutil.copyfile(templates / WIDGET_PROVIDER_FILE.name, root / WIDGET_PROVIDER_FILE)
-    shutil.copyfile(
-        templates / WIDGET_MEDIUM_PROVIDER_FILE.name,
-        root / WIDGET_MEDIUM_PROVIDER_FILE,
-    )
     if channelled != kotlin:
         activity.write_text(channelled, encoding="utf-8")
     return name

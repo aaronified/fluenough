@@ -760,7 +760,7 @@ class ScriptFonts(unittest.TestCase):
     # The fonts added after decks/ froze on main (2026-11-06): they live on
     # decks-live only (decks/fonts/<script>/, checked by its own CI), so
     # main's frozen folder does not hold them.
-    ON_DECKS_LIVE_ONLY = {"thai", "meitei_mayek", "brahmi", "kaithi", "latin", "cyrillic",
+    ON_DECKS_LIVE_ONLY = {"thai", "meitei_mayek", "brahmi", "latin", "cyrillic",
                           "greek", "sitelen_pona", "signwriting"}
 
     def test_each_font_is_in_its_scripts_folder_with_its_licence(self) -> None:
@@ -987,30 +987,6 @@ class DeckKindsIndex(unittest.TestCase):
         data = (self.tmp / "decks" / "creators" / "zz.yaml").read_bytes()
         self.assertEqual(shared[1]["sha256"], hashlib.sha256(data).hexdigest())
         self.assertEqual(shared[1]["schema"], 1)
-
-    def test_the_sentence_bank_and_answers_are_shared_files_gated_to_0_15_0(self) -> None:
-        # Plan-Sentence-Building: listed under `shared`, never as a deck, and
-        # an app older than 0.15.0 does not download them.
-        bank = self.tmp / "decks" / "sentence-bank-en.yaml"
-        bank.write_text(
-            'schema: 1\nkind: "sentence-bank"\nlanguage: "en"\nlicense: "CC-BY-SA-4.0"\n'
-            'sentences:\n  - id: "sb-0001"\n    text: "I am a student."\n'
-            '    types: ["statement", "present", "active"]\n    steps: ["be"]\n'
-            '    difficulty: 1\n', encoding="utf-8")
-        answers = self.tmp / "decks" / "zz" / "zz-sentence-answers.yaml"
-        answers.write_text(
-            'schema: 1\nkind: "sentence-answers"\nlanguage: "zz"\nbank: "en"\n'
-            'license: "CC-BY-SA-4.0"\nanswers:\n  - id: "sb-0001"\n'
-            '    target: "a b c"\n    reading: "a b c"\n    tiles: ["a", "b", "c"]\n',
-            encoding="utf-8")
-        index = self.index()
-        shared = {f["path"]: f for f in index["shared"]}
-        for path, kind in (("decks/sentence-bank-en.yaml", "sentence-bank"),
-                           ("decks/zz/zz-sentence-answers.yaml", "sentence-answers")):
-            self.assertEqual(shared[path]["kind"], kind)
-            self.assertEqual(shared[path]["min_app"], "0.15.0")
-        listed = [f["path"] for f in self.zz(index)["files"]]
-        self.assertNotIn("decks/zz/zz-sentence-answers.yaml", listed)
 
     def test_creator_images_are_listed_under_shared_media(self) -> None:
         index = self.index()

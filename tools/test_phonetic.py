@@ -474,13 +474,6 @@ class Registry(Tree):
         self.assertEqual((de.notes, de.tags, de.untagged, de.normalise),
                          (frozenset(), frozenset(), False, ()))
 
-    def test_dutch_is_registered_but_takes_no_wiktionary_form(self) -> None:
-        # Rules only, as German: the narrow form comes from the rules file.
-        self.assertEqual(ip.DUMP_NAMES["nl"], "Dutch")
-        nl = ip.VARIETIES["nl"]
-        self.assertEqual((nl.notes, nl.tags, nl.untagged, nl.normalise),
-                         (frozenset(), frozenset(), False, ()))
-
     def test_russian_is_registered_but_takes_no_wiktionary_form(self) -> None:
         # Rules only, as German: the narrow form comes from the rules file.
         self.assertEqual(ip.DUMP_NAMES["ru"], "Russian")
@@ -502,13 +495,6 @@ class Registry(Tree):
         self.assertEqual(ip.DUMP_NAMES["pl"], "Polish")
         pl = ip.VARIETIES["pl"]
         self.assertEqual((pl.notes, pl.tags, pl.untagged, pl.normalise),
-                         (frozenset(), frozenset(), False, ()))
-
-    def test_persian_is_registered_but_takes_no_wiktionary_form(self) -> None:
-        # Rules only, as Greek: the narrow form comes from the rules file.
-        self.assertEqual(ip.DUMP_NAMES["fa"], "Persian")
-        fa = ip.VARIETIES["fa"]
-        self.assertEqual((fa.notes, fa.tags, fa.untagged, fa.normalise),
                          (frozenset(), frozenset(), False, ()))
 
     def test_marathi_is_registered_but_takes_no_wiktionary_form(self) -> None:
