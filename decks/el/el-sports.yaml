@@ -1,0 +1,123 @@
+schema: 1
+id: "el-sports"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "sports"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5952"
+    target: "παίκτης"
+    reading: "paíktis"
+    ipa: "ˈpektis"
+    pos: "noun"
+    gender: "m"
+    tags: ["sports"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είσαι παίκτης του τένις.", reading: "eísai paíktis tou ténis.", ipa: "ˈise ˈpektis tu ˈtenis", source: "tatoeba:7809296", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "παίκτης", base: "παίκτης", reading: "paíktis" }, { word: "του", base: "ο", reading: "o" }, { word: "τένις", base: "τένις", reading: "ténis" }] }
+      - { target: "Είσαι παίκτης του τένις, σωστά;", reading: "eísai paíktis tou ténis, sostá?", ipa: "ˈise ˈpektis tu ˈtenis soˈsta", source: "tatoeba:7809297", bases: [{ word: "Είσαι", base: "είμαι", reading: "eímai" }, { word: "παίκτης", base: "παίκτης", reading: "paíktis" }, { word: "του", base: "ο", reading: "o" }, { word: "τένις", base: "τένις", reading: "ténis" }, { word: "σωστά", base: "σωστός", reading: "sostós" }] }
+      - { target: "Η ομάδα μας έχει καλούς παίκτες.", reading: "i omáda mas échei kaloús paíktes.", ipa: "i oˈmaða mas ˈexi kaˈlus ˈpektes", source: "tatoeba:5512605", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "ομάδα", base: "ομάδα", reading: "omáda" }, { word: "μας", base: "μας", reading: "mas" }, { word: "έχει", base: "έχω", reading: "écho" }, { word: "καλούς", base: "καλός", reading: "kalós" }, { word: "παίκτες", base: "παίκτης", reading: "paíktis" }] }
+  - id: "el-5953"
+    target: "γκολ"
+    reading: "gol"
+    ipa: "ɡol"
+    pos: "noun"
+    gender: "n"
+    tags: ["sports"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Γκολ!", reading: "gol!", ipa: "ɡol", source: "tatoeba:1387087", bases: [{ word: "Γκολ", base: "γκολ", reading: "gol" }] }
+      - { target: "Έβαλα γκολ.", reading: "évala gol.", ipa: "ˈevala ɡol", source: "tatoeba:4709260", bases: [{ word: "Έβαλα", base: "βάζω", reading: "vázo" }, { word: "γκολ", base: "γκολ", reading: "gol" }] }
+  - id: "el-5954"
+    target: "προπονητής"
+    reading: "proponitís"
+    ipa: "pɾoponiˈtis"
+    pos: "noun"
+    gender: "m"
+    tags: ["sports"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Είμαι ο προπονητής.", reading: "eímai o proponitís.", ipa: "ˈime o pɾoponiˈtis", source: "tatoeba:5488561", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "προπονητής", base: "προπονητής", reading: "proponitís" }] }
+      - { target: "Με βοήθησε ο προπονητής μου.", reading: "me voíthise o proponitís mou.", ipa: "me voˈiθise o pɾoponiˈtis mu", source: "tatoeba:5425127", bases: [{ word: "Με", base: "με", reading: "me" }, { word: "βοήθησε", base: "βοηθάω", reading: "voitháo" }, { word: "ο", base: "ο", reading: "o" }, { word: "προπονητής", base: "προπονητής", reading: "proponitís" }, { word: "μου", base: "μου", reading: "mou" }] }
+      - { target: "Η συμβουλή του προπονητή μας έσωσε.", reading: "i symvoulí tou proponití mas ésose.", ipa: "i simvuˈli tu pɾoponiˈti mas ˈesose", source: "tatoeba:3004589", bases: [{ word: "Η", base: "η", reading: "i" }, { word: "συμβουλή", base: "συμβουλή", reading: "symvoulí" }, { word: "του", base: "ο", reading: "o" }, { word: "προπονητή", base: "προπονητής", reading: "proponitís" }, { word: "μας", base: "μας", reading: "mas" }, { word: "έσωσε", base: "σώζω", reading: "sózo" }] }
+  - id: "el-5955"
+    target: "δίχτυ"
+    reading: "díchty"
+    ipa: "ˈðixti"
+    pos: "noun"
+    gender: "n"
+    tags: ["sports"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Και η μπάλα είναι στα δίχτυα.", reading: "kai i bála eínai sta díchtya.", ipa: "ke i ˈbala ˈine sta ˈðixtja", source: "tatoeba:11470351", bases: [{ word: "Και", base: "και", reading: "kai" }, { word: "η", base: "η", reading: "i" }, { word: "μπάλα", base: "μπάλα", reading: "bála" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "στα", base: "σε", reading: "se" }, { word: "δίχτυα", base: "δίχτυ", reading: "díchty" }] }
+      - { target: "Οι ψαράδες χρησιμοποιούν δίχτυα.", reading: "oi psarádes chrisimopoioún díchtya.", ipa: "i psaˈɾaðes xɾisimoˈpjun ˈðixtja", source: "tatoeba:5498142", bases: [{ word: "Οι", base: "ο", reading: "o" }, { word: "ψαράδες", base: "ψαράς", reading: "psarás" }, { word: "χρησιμοποιούν", base: "χρησιμοποιώ", reading: "chrisimopoió" }, { word: "δίχτυα", base: "δίχτυ", reading: "díchty" }] }
+  - id: "el-5956"
+    target: "γκολφ"
+    reading: "golf"
+    ipa: "ɡolf"
+    pos: "noun"
+    gender: "n"
+    tags: ["sports"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Παίζει γκολφ.", reading: "paízei golf.", ipa: "ˈpezi ɡolf", source: "tatoeba:5593703", bases: [{ word: "Παίζει", base: "παίζω", reading: "paízo" }, { word: "γκολφ", base: "γκολφ", reading: "golf" }] }
+      - { target: "Δεν παίζω γκολφ.", reading: "den paízo golf.", ipa: "ðen ˈpezo ɡolf", source: "tatoeba:5592244", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "παίζω", base: "παίζω", reading: "paízo" }, { word: "γκολφ", base: "γκολφ", reading: "golf" }] }
+      - { target: "Παίζεις ακόμα γκολφ;", reading: "paízeis akóma golf?", ipa: "ˈpezis aˈkoma ɡolf", source: "tatoeba:5579432", bases: [{ word: "Παίζεις", base: "παίζω", reading: "paízo" }, { word: "ακόμα", base: "ακόμα", reading: "akóma" }, { word: "γκολφ", base: "γκολφ", reading: "golf" }] }
+  - id: "el-5957"
+    target: "κολύμβηση"
+    reading: "kolýmvisi"
+    ipa: "koˈlimvisi"
+    pos: "noun"
+    gender: "f"
+    tags: ["sports"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν είμαι και πολύ καλή στην κολύμβηση.", reading: "den eímai kai polý kalí stin kolýmvisi.", ipa: "ðen ˈime ke poˈli kaˈli stin koˈlimvisi", source: "tatoeba:5482562", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είμαι", base: "είμαι", reading: "eímai" }, { word: "και", base: "και", reading: "kai" }, { word: "πολύ", base: "πολύ", reading: "polý" }, { word: "καλή", base: "καλός", reading: "kalós" }, { word: "στην", base: "σε", reading: "se" }, { word: "κολύμβηση", base: "κολύμβηση", reading: "kolýmvisi" }] }
+      - { target: "Δεν είμαι και πολύ καλός στην κολύμβηση.", reading: "den eímai kai polý kalós stin kolýmvisi.", ipa: "ðen ˈime ke poˈli kaˈlos stin koˈlimvisi", source: "tatoeba:5482559", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "είμαι", base: "είμαι", reading: "eímai" }, { word: "και", base: "και", reading: "kai" }, { word: "πολύ", base: "πολύ", reading: "polý" }, { word: "καλός", base: "καλός", reading: "kalós" }, { word: "στην", base: "σε", reading: "se" }, { word: "κολύμβηση", base: "κολύμβηση", reading: "kolýmvisi" }] }
+  - id: "el-5958"
+    target: "τρέξιμο"
+    reading: "tréximo"
+    ipa: "ˈtɾeksimo"
+    pos: "noun"
+    gender: "n"
+    tags: ["sports"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μισεί το τρέξιμο.", reading: "miseí to tréximo.", ipa: "miˈsi to ˈtɾeksimo", source: "tatoeba:5611703", bases: [{ word: "Μισεί", base: "μισώ", reading: "misó" }, { word: "το", base: "ο", reading: "o" }, { word: "τρέξιμο", base: "τρέξιμο", reading: "tréximo" }] }
+      - { target: "Είναι δύσκολο να περάσεις ένα σκύλο στο τρέξιμο.", reading: "eínai dýskolo na peráseis éna skýlo sto tréximo.", ipa: "ˈine ˈðiskolo na peˈɾasis ˈena ˈskilo sto ˈtɾeksimo", source: "tatoeba:7767508", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "δύσκολο", base: "δύσκολος", reading: "dýskolos" }, { word: "να", base: "να", reading: "na" }, { word: "περάσεις", base: "περνάω", reading: "pernáo" }, { word: "ένα", base: "ένας", reading: "énas" }, { word: "σκύλο", base: "σκύλος", reading: "skýlos" }, { word: "στο", base: "σε", reading: "se" }, { word: "τρέξιμο", base: "τρέξιμο", reading: "tréximo" }] }
+  - id: "el-5959"
+    target: "άθλημα"
+    reading: "áthlima"
+    ipa: "ˈaθlima"
+    pos: "noun"
+    gender: "n"
+    tags: ["sports"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μου αρέσουν τα αθλήματα.", reading: "mou arésoun ta athlímata.", ipa: "mu aˈɾesun ta aˈθlimata", source: "tatoeba:7774588", bases: [{ word: "Μου", base: "μου", reading: "mou" }, { word: "αρέσουν", base: "αρέσω", reading: "aréso" }, { word: "τα", base: "ο", reading: "o" }, { word: "αθλήματα", base: "άθλημα", reading: "áthlima" }] }
+      - { target: "Δεν του αρέσουν τα αθλήματα.", reading: "den tou arésoun ta athlímata.", ipa: "ðen tu aˈɾesun ta aˈθlimata", source: "tatoeba:9391824", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "του", base: "ο", reading: "o" }, { word: "αρέσουν", base: "αρέσω", reading: "aréso" }, { word: "τα", base: "ο", reading: "o" }, { word: "αθλήματα", base: "άθλημα", reading: "áthlima" }] }
+      - { target: "Πάρα πολύ άθλημα στην τηλεόραση.", reading: "pára polý áthlima stin tileórasi.", ipa: "ˈpaɾa poˈli ˈaθlima stin tileˈoɾasi", source: "tatoeba:1037562", bases: [{ word: "Πάρα", base: "πάρα", reading: "pára" }, { word: "πολύ", base: "πολύ", reading: "polý" }, { word: "άθλημα", base: "άθλημα", reading: "áthlima" }, { word: "στην", base: "σε", reading: "se" }, { word: "τηλεόραση", base: "τηλεόραση", reading: "tileórasi" }] }
+  - id: "el-5960"
+    target: "διαιτητής"
+    reading: "diaititís"
+    ipa: "ðjetiˈtis"
+    pos: "noun"
+    gender: "m"
+    tags: ["sports"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ο διαιτητής δεν είναι καλός.", reading: "o diaititís den eínai kalós.", ipa: "o ðjetiˈtis ðen ˈine kaˈlos", source: "tatoeba:11878308", bases: [{ word: "Ο", base: "ο", reading: "o" }, { word: "διαιτητής", base: "διαιτητής", reading: "diaititís" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "καλός", base: "καλός", reading: "kalós" }] }
+      - { target: "Αυτός ο διαιτητής δεν είναι καλός.", reading: "aftós o diaititís den eínai kalós.", ipa: "afˈtos o ðjetiˈtis ðen ˈine kaˈlos", source: "tatoeba:12017988", bases: [{ word: "Αυτός", base: "αυτός", reading: "aftós" }, { word: "ο", base: "ο", reading: "o" }, { word: "διαιτητής", base: "διαιτητής", reading: "diaititís" }, { word: "δεν", base: "δεν", reading: "den" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "καλός", base: "καλός", reading: "kalós" }] }
+      - { target: "Τι είδους ρούχα φοράνε οι διαιτητές;", reading: "ti eídous roúcha foráne oi diaitités?", ipa: "ti ˈiðus ˈɾuxa foˈɾane i ðjetiˈtes", source: "tatoeba:11889337", bases: [{ word: "Τι", base: "τι", reading: "ti" }, { word: "είδους", base: "είδος", reading: "eídos" }, { word: "ρούχα", base: "ρούχο", reading: "roúcho" }, { word: "φοράνε", base: "φοράω", reading: "foráo" }, { word: "οι", base: "ο", reading: "o" }, { word: "διαιτητές", base: "διαιτητής", reading: "diaititís" }] }

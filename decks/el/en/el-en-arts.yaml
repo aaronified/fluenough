@@ -1,0 +1,455 @@
+schema: 1
+id: "el-en-arts"
+kind: "layer"
+core: "el-arts"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The arts"
+license: "CC-BY-SA-4.0"
+description: "The arts: writers, poems, novels, dance, opera, drawing, talent and culture. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5909":
+    native: "writer, author"
+    notes:
+      "n1": "συγγραφέας (syngraféas) is used for both men and women: ο συγγραφέας (o syngraféas) for a man, η συγγραφέας (i syngraféas) for a woman."
+    examples:
+      "Αυτός είναι συγγραφέας.":
+        native: "He is a writer."
+        bases:
+          "Αυτός": "this, he"
+          "είναι": "be"
+          "συγγραφέας": "writer, author"
+      "Είσαι μία εξαιρετική συγγραφέας.":
+        native: "You're an excellent writer."
+        bases:
+          "Είσαι": "be"
+          "μία": "one"
+          "εξαιρετική": "excellent"
+          "συγγραφέας": "writer, author"
+      "Ήξερα και τον συγγραφέα και το βιβλίο.":
+        native: "I knew both the writer and the book."
+        bases:
+          "Ήξερα": "know"
+          "και": "and"
+          "τον": "the"
+          "συγγραφέα": "writer, author"
+          "το": "the"
+          "βιβλίο": "book"
+  "el-5910":
+    native: "musical"
+    notes:
+      "n1": "μουσικός (mousikós) is an adjective; the masculine form is given, and it changes for the feminine and the neuter. It is also used as a noun: ο μουσικός (o mousikós) 'the musician'."
+    examples:
+      "Οι μουσικοί είναι κουρασμένοι.":
+        native: "The musicians are tired."
+        bases:
+          "Οι": "the"
+          "μουσικοί": "musical"
+          "είναι": "be"
+          "κουρασμένοι": "tired, worn out"
+      "Αυτό είναι το μεγαλύτερο μουσικό φεστιβάλ.":
+        native: "This is the biggest music festival."
+        bases:
+          "Αυτό": "this"
+          "είναι": "be"
+          "το": "the"
+          "μεγαλύτερο": "big, large, great"
+          "μουσικό": "musical"
+          "φεστιβάλ": "festival"
+  "el-5911":
+    native: "literature"
+    notes:
+      "n1": "λογοτεχνία (logotechnía) is feminine: η λογοτεχνία (i logotechnía)."
+    examples:
+      "Η λογοτεχνία είναι τέχνη;":
+        native: "Is literature an art?"
+        bases:
+          "Η": "the"
+          "λογοτεχνία": "literature"
+          "είναι": "be"
+          "τέχνη": "art"
+      "Σας αρέσει η γαλλική λογοτεχνία;":
+        native: "Do you like French literature?"
+        bases:
+          "Σας": "you"
+          "αρέσει": "be pleasing"
+          "η": "the"
+          "γαλλική": "French"
+          "λογοτεχνία": "literature"
+      "Η γλώσσα είναι η ψυχή της λογοτεχνίας.":
+        native: "Language is the soul of literature."
+        bases:
+          "Η": "the"
+          "γλώσσα": "tongue"
+          "είναι": "be"
+          "η": "the"
+          "ψυχή": "soul, person"
+          "της": "her, of her"
+          "λογοτεχνίας": "literature"
+  "el-5912":
+    native: "novel"
+    notes:
+      "n1": "μυθιστόρημα (mythistórima) is neuter: το μυθιστόρημα (to mythistórima)."
+    examples:
+      "Πρέπει να γράψεις μυθιστόρημα.":
+        native: "You should write a novel."
+        bases:
+          "Πρέπει": "must, have to, ought"
+          "να": "to (particle)"
+          "γράψεις": "write"
+          "μυθιστόρημα": "novel"
+      "Δοκίμασα να γράψω ένα μυθιστόρημα.":
+        native: "I tried writing a novel."
+        bases:
+          "Δοκίμασα": "try out, test"
+          "να": "to (particle)"
+          "γράψω": "write"
+          "ένα": "one"
+          "μυθιστόρημα": "novel"
+  "el-5913":
+    native: "poetry"
+    notes:
+      "n1": "ποίηση (poíisi) is feminine: η ποίηση (i poíisi)."
+    examples:
+      "Τα μάτια σου είναι ποίηση.":
+        native: "Your eyes are poetry."
+        bases:
+          "Τα": "the"
+          "μάτια": "eye"
+          "σου": "you"
+          "είναι": "be"
+          "ποίηση": "poetry"
+      "Τα νέα ελληνικά είναι ωραία, μουσική ποίηση.":
+        native: "Modern Greek is beautiful, musical poetry."
+        bases:
+          "Τα": "the"
+          "νέα": "young, youthful"
+          "ελληνικά": "Greek"
+          "είναι": "be"
+          "ωραία": "nice, lovely, beautiful"
+          "μουσική": "music"
+          "ποίηση": "poetry"
+      "Η λογοτεχνία είναι διαφορετική από την ποίηση;":
+        native: "Is literature different from poetry?"
+        bases:
+          "Η": "the"
+          "λογοτεχνία": "literature"
+          "είναι": "be"
+          "διαφορετική": "different"
+          "από": "from, of"
+          "την": "the"
+          "ποίηση": "poetry"
+  "el-5914":
+    native: "dance"
+    notes:
+      "n1": "χορός (chorós) is masculine: ο χορός (o chorós)."
+    examples:
+      "Με ποια πήγες στον χορό;":
+        native: "Who did you go to the dance with?"
+        bases:
+          "Με": "with"
+          "ποια": "who"
+          "πήγες": "go"
+          "στον": "in, at, to"
+          "χορό": "dance"
+      "Με ποιον πήγες στον χορό;":
+        native: "Who did you go to the dance with?"
+        bases:
+          "Με": "with"
+          "ποιον": "who"
+          "πήγες": "go"
+          "στον": "in, at, to"
+          "χορό": "dance"
+  "el-5915":
+    native: "photographer"
+    notes:
+      "n1": "φωτογράφος (fotográfos) is used for both men and women: ο φωτογράφος (o fotográfos) for a man, η φωτογράφος (i fotográfos) for a woman."
+    examples:
+      "Είμαι φωτογράφος.":
+        native: "I'm a photographer."
+        bases:
+          "Είμαι": "be"
+          "φωτογράφος": "photographer"
+      "Θέλω να γίνω φωτογράφος της φύσης.":
+        native: "I want to be a nature photographer."
+        bases:
+          "Θέλω": "want"
+          "να": "to (particle)"
+          "γίνω": "become, happen"
+          "φωτογράφος": "photographer"
+          "της": "her, of her"
+          "φύσης": "nature"
+      "Πρέπει να παρακολουθήσεις μαθήματα φωτογραφίας, για να γίνεις φωτογράφος.":
+        native: "You should take photography lessons in order to be a photographer."
+        bases:
+          "Πρέπει": "must, have to, ought"
+          "να": "to (particle)"
+          "παρακολουθήσεις": "watch, follow"
+          "μαθήματα": "lesson, class"
+          "φωτογραφίας": "photo"
+          "για": "for"
+          "γίνεις": "become, happen"
+          "φωτογράφος": "photographer"
+  "el-5916":
+    native: "singer"
+    notes:
+      "n1": "τραγουδιστής (tragoudistís) is masculine: ο τραγουδιστής (o tragoudistís). For a woman, τραγουδίστρια (tragoudístria)."
+    examples:
+      "Είναι τραγουδιστές.":
+        native: "They are singers."
+        bases:
+          "Είναι": "be"
+          "τραγουδιστές": "singer"
+      "Είμαι τραγουδιστής.":
+        native: "I am a singer."
+        bases:
+          "Είμαι": "be"
+          "τραγουδιστής": "singer"
+      "Είναι τραγουδίστρια.":
+        native: "She is a singer."
+        bases:
+          "Είναι": "be"
+          "τραγουδίστρια": "singer"
+  "el-5917":
+    native: "art"
+    notes:
+      "n1": "τέχνη (téchni) is feminine: η τέχνη (i téchni)."
+    examples:
+      "Μου αρέσει η τέχνη.":
+        native: "I like art."
+        bases:
+          "Μου": "my, me"
+          "αρέσει": "be pleasing"
+          "η": "the"
+          "τέχνη": "art"
+      "Η λογοτεχνία είναι τέχνη;":
+        native: "Is literature an art?"
+        bases:
+          "Η": "the"
+          "λογοτεχνία": "literature"
+          "είναι": "be"
+          "τέχνη": "art"
+      "Ξέρεις πότε κλείνει το μουσείο τέχνης;":
+        native: "Do you know when the art museum closes?"
+        bases:
+          "Ξέρεις": "know"
+          "πότε": "when"
+          "κλείνει": "close, shut"
+          "το": "the"
+          "μουσείο": "museum"
+          "τέχνης": "art"
+  "el-5918":
+    native: "culture, civilisation"
+    notes:
+      "n1": "πολιτισμός (politismós) is masculine: ο πολιτισμός (o politismós)."
+    examples:
+      "Έμαθα για τον ελληνικό πολιτισμό.":
+        native: "I learned about Greek culture."
+        bases:
+          "Έμαθα": "learn"
+          "για": "for"
+          "τον": "the"
+          "ελληνικό": "Greek"
+          "πολιτισμό": "culture, civilisation"
+      "Μάθαμε για τον ελληνικό πολιτισμό στο σχολείο.":
+        native: "We learned about Greek civilization at school."
+        bases:
+          "Μάθαμε": "learn"
+          "για": "for"
+          "τον": "the"
+          "ελληνικό": "Greek"
+          "πολιτισμό": "culture, civilisation"
+          "στο": "in, at, to"
+          "σχολείο": "school"
+  "el-5919":
+    native: "opera"
+    notes:
+      "n1": "όπερα (ópera) is feminine: η όπερα (i ópera)."
+    examples:
+      "Δεν καταλαβαίνω την όπερα.":
+        native: "I don't understand opera."
+        bases:
+          "Δεν": "not"
+          "καταλαβαίνω": "understand, realise"
+          "την": "the"
+          "όπερα": "opera"
+      "Απόψε, θα πάμε στην όπερα.":
+        native: "Tonight, we will go to the opera."
+        bases:
+          "Απόψε": "tonight"
+          "θα": "will (particle)"
+          "πάμε": "go"
+          "στην": "in, at, to"
+          "όπερα": "opera"
+  "el-5920":
+    native: "talent"
+    notes:
+      "n1": "ταλέντο (talénto) is neuter: το ταλέντο (to talénto)."
+    examples:
+      "Έχουν ταλέντο.":
+        native: "They have talent."
+        bases:
+          "Έχουν": "have"
+          "ταλέντο": "talent"
+      "Θαυμάζω το ταλέντο σου.":
+        native: "I admire your talent."
+        bases:
+          "Θαυμάζω": "admire"
+          "το": "the"
+          "ταλέντο": "talent"
+          "σου": "you"
+  "el-5921":
+    native: "dancer"
+    notes:
+      "n1": "χορευτής (choreftís) is masculine: ο χορευτής (o choreftís). For a woman, χορεύτρια (choréftria)."
+    examples:
+      "Είναι χορευτής.":
+        native: "He's a dancer."
+        bases:
+          "Είναι": "be"
+          "χορευτής": "dancer"
+      "Είναι χορεύτρια.":
+        native: "She's a dancer."
+        bases:
+          "Είναι": "be"
+          "χορεύτρια": "dancer"
+      "Είσαι μια καλή χορεύτρια;":
+        native: "Are you a good dancer?"
+        bases:
+          "Είσαι": "be"
+          "μια": "one"
+          "καλή": "good"
+          "χορεύτρια": "dancer"
+  "el-5922":
+    native: "plan, drawing"
+    notes:
+      "n1": "σχέδιο (schédio) is neuter: το σχέδιο (to schédio)."
+    examples:
+      "Έχεις καλό σχέδιο.":
+        native: "You have a good plan."
+        bases:
+          "Έχεις": "have"
+          "καλό": "good"
+          "σχέδιο": "plan, drawing"
+      "Αυτό είναι το σχέδιο.":
+        native: "That is the plan."
+        bases:
+          "Αυτό": "this"
+          "είναι": "be"
+          "το": "the"
+          "σχέδιο": "plan, drawing"
+      "Ακόμα μελετάω τα σχέδια.":
+        native: "I'm still studying the plans."
+        bases:
+          "Ακόμα": "yet, still"
+          "μελετάω": "study"
+          "τα": "the"
+          "σχέδια": "plan, drawing"
+  "el-5923":
+    native: "picture, image"
+    notes:
+      "n1": "εικόνα (eikóna) is feminine: η εικόνα (i eikóna)."
+    examples:
+      "Είναι η εικόνα μου;":
+        native: "Is this my picture?"
+        bases:
+          "Είναι": "be"
+          "η": "the"
+          "εικόνα": "picture, image"
+          "μου": "my, me"
+      "Η εικόνα είναι πολύ όμορφη.":
+        native: "The image is very beautiful."
+        bases:
+          "Η": "the"
+          "εικόνα": "picture, image"
+          "είναι": "be"
+          "πολύ": "very, much"
+          "όμορφη": "beautiful, pretty, handsome"
+      "Έχω να σου δείξω κάποιες εικόνες.":
+        native: "I have some pictures to show you."
+        bases:
+          "Έχω": "have"
+          "να": "to (particle)"
+          "σου": "you"
+          "δείξω": "point out, show"
+          "κάποιες": "someone"
+          "εικόνες": "picture, image"
+  "el-5924":
+    native: "to create"
+    notes:
+      "n1": "δημιουργώ (dimiourgó) is in the first person singular (the 'I' form)."
+    examples:
+      "Ο ποιητής δημιουργεί ποιήματα.":
+        native: "The poet creates poems."
+        bases:
+          "Ο": "the"
+          "ποιητής": "poet"
+          "δημιουργεί": "create"
+          "ποιήματα": "poem"
+      "Θέλω να δημιουργήσω οικογένεια.":
+        native: "I want to have a family."
+        bases:
+          "Θέλω": "want"
+          "να": "to (particle)"
+          "δημιουργήσω": "create"
+          "οικογένεια": "family"
+      "Τίποτα δεν δημιουργήθηκε από μόνο του.":
+        native: "Nothing was created by itself."
+        bases:
+          "Τίποτα": "nothing"
+          "δεν": "not"
+          "δημιουργήθηκε": "create"
+          "από": "from, of"
+          "μόνο": "only"
+          "του": "the"
+  "el-5925":
+    native: "to plan, to draw"
+    notes:
+      "n1": "σχεδιάζω (schediázo) is in the first person singular (the 'I' form)."
+    examples:
+      "Σχεδιάζεις να μείνεις;":
+        native: "Are you planning to stay?"
+        bases:
+          "Σχεδιάζεις": "plan, draw"
+          "να": "to (particle)"
+          "μείνεις": "live, stay"
+      "Τι σχεδιάζεις να κάνεις;":
+        native: "What are you planning to do?"
+        bases:
+          "Τι": "what"
+          "σχεδιάζεις": "plan, draw"
+          "να": "to (particle)"
+          "κάνεις": "do"
+      "Έχω σχεδιάσει έναν χάρτη.":
+        native: "I've drawn a map."
+        bases:
+          "Έχω": "have"
+          "σχεδιάσει": "plan, draw"
+          "έναν": "one"
+          "χάρτη": "map"
+  "el-5926":
+    native: "poem"
+    notes:
+      "n1": "ποίημα (poíima) is neuter: το ποίημα (to poíima)."
+    examples:
+      "Γράφω ποιήματα.":
+        native: "I write poems."
+        bases:
+          "Γράφω": "write"
+          "ποιήματα": "poem"
+      "Γράφει ποιήματα από το πρωί.":
+        native: "He has been writing poems since this morning."
+        bases:
+          "Γράφει": "write"
+          "ποιήματα": "poem"
+          "από": "from, of"
+          "το": "the"
+          "πρωί": "morning"
+      "Οι ποιητές γράφουν ποιήματα.":
+        native: "Poets write poems."
+        bases:
+          "Οι": "the"
+          "ποιητές": "poet"
+          "γράφουν": "write"
+          "ποιήματα": "poem"

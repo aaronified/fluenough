@@ -1,0 +1,121 @@
+schema: 1
+id: "el-cinema"
+part: "core"
+kind: "vocab"
+language: { code: "el", iso639_3: "ell", name: "Greek (Modern)", script: "greek", tts: "el-GR", icon: "Ε" }
+license: "CC-BY-SA-4.0"
+theme: "cinema"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "el-5900"
+    target: "παρακολουθώ"
+    reading: "parakolouthó"
+    ipa: "paɾakoluˈθo"
+    pos: "verb"
+    tags: ["cinema"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Σε παρακολούθησα.", reading: "se parakoloúthisa.", ipa: "se paɾakoˈluθisa", source: "tatoeba:5481949", bases: [{ word: "Σε", base: "σε", reading: "se" }, { word: "παρακολούθησα", base: "παρακολουθώ", reading: "parakolouthó" }] }
+      - { target: "Θα το παρακολουθήσω.", reading: "tha to parakolouthíso.", ipa: "θa to paɾakoluˈθiso", source: "tatoeba:5612541", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "το", base: "ο", reading: "o" }, { word: "παρακολουθήσω", base: "παρακολουθώ", reading: "parakolouthó" }] }
+      - { target: "Θα σε παρακολουθήσει.", reading: "tha se parakolouthísei.", ipa: "θa se paɾakoluˈθisi", source: "tatoeba:2868801", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "σε", base: "σε", reading: "se" }, { word: "παρακολουθήσει", base: "παρακολουθώ", reading: "parakolouthó" }] }
+  - id: "el-5901"
+    target: "κινηματογράφος"
+    reading: "kinimatográfos"
+    ipa: "kinimatoˈɣɾafos"
+    pos: "noun"
+    gender: "m"
+    tags: ["cinema"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Πάω στον κινηματογράφο.", reading: "páo ston kinimatográfo.", ipa: "ˈpao ston kinimatoˈɣɾafo", source: "tatoeba:2159855", bases: [{ word: "Πάω", base: "πάω", reading: "páo" }, { word: "στον", base: "σε", reading: "se" }, { word: "κινηματογράφο", base: "κινηματογράφος", reading: "kinimatográfos" }] }
+      - { target: "Μπήκαμε δωρεάν στον κινηματογράφο.", reading: "bíkame doreán ston kinimatográfo.", ipa: "ˈbikame ðoɾeˈan ston kinimatoˈɣɾafo", source: "tatoeba:12114166", bases: [{ word: "Μπήκαμε", base: "μπαίνω", reading: "baíno" }, { word: "δωρεάν", base: "δωρεάν", reading: "doreán" }, { word: "στον", base: "σε", reading: "se" }, { word: "κινηματογράφο", base: "κινηματογράφος", reading: "kinimatográfos" }] }
+      - { target: "Θα ήθελα να πάω στον κινηματογράφο.", reading: "tha íthela na páo ston kinimatográfo.", ipa: "θa ˈiθela na ˈpao ston kinimatoˈɣɾafo", source: "tatoeba:3742890", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "ήθελα", base: "θέλω", reading: "thélo" }, { word: "να", base: "να", reading: "na" }, { word: "πάω", base: "πάω", reading: "páo" }, { word: "στον", base: "σε", reading: "se" }, { word: "κινηματογράφο", base: "κινηματογράφος", reading: "kinimatográfos" }] }
+  - id: "el-5902"
+    target: "καλλιτέχνης"
+    reading: "kallitéchnis"
+    ipa: "kaliˈtexnis"
+    pos: "noun"
+    gender: "m"
+    tags: ["cinema"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Θέλω να γίνω καλλιτέχνης.", reading: "thélo na yíno kallitéchnis.", ipa: "ˈθelo na ˈʝino kaliˈtexnis", source: "tatoeba:2818378", bases: [{ word: "Θέλω", base: "θέλω", reading: "thélo" }, { word: "να", base: "να", reading: "na" }, { word: "γίνω", base: "γίνομαι", reading: "yínomai" }, { word: "καλλιτέχνης", base: "καλλιτέχνης", reading: "kallitéchnis" }] }
+      - { target: "Από όσο μπορεί κανείς να πει, είναι καλλιτέχνης.", reading: "apó óso boreí kaneís na pei, eínai kallitéchnis.", ipa: "aˈpo ˈoso boˈɾi kaˈnis na pi ˈine kaliˈtexnis", source: "tatoeba:12130901", bases: [{ word: "Από", base: "από", reading: "apó" }, { word: "όσο", base: "όσος", reading: "ósos" }, { word: "μπορεί", base: "μπορώ", reading: "boró" }, { word: "κανείς", base: "κανένας", reading: "kanénas" }, { word: "να", base: "να", reading: "na" }, { word: "πει", base: "λέω", reading: "léo" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "καλλιτέχνης", base: "καλλιτέχνης", reading: "kallitéchnis" }] }
+  - id: "el-5903"
+    target: "σκηνοθέτης"
+    reading: "skinothétis"
+    ipa: "skinoˈθetis"
+    pos: "noun"
+    gender: "m"
+    tags: ["cinema"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Μπορώ να μιλήσω με τον σκηνοθέτη;", reading: "boró na milíso me ton skinothéti?", ipa: "boˈɾo na miˈliso me ton skinoˈθeti", source: "tatoeba:5517514", bases: [{ word: "Μπορώ", base: "μπορώ", reading: "boró" }, { word: "να", base: "να", reading: "na" }, { word: "μιλήσω", base: "μιλάω", reading: "miláo" }, { word: "με", base: "με", reading: "me" }, { word: "τον", base: "ο", reading: "o" }, { word: "σκηνοθέτη", base: "σκηνοθέτης", reading: "skinothétis" }] }
+      - { target: "Μπορώ να μιλήσω με τη σκηνοθέτρια;", reading: "boró na milíso me ti skinothétria?", ipa: "boˈɾo na miˈliso me ti skinoˈθetɾja", source: "tatoeba:5517513", bases: [{ word: "Μπορώ", base: "μπορώ", reading: "boró" }, { word: "να", base: "να", reading: "na" }, { word: "μιλήσω", base: "μιλάω", reading: "miláo" }, { word: "με", base: "με", reading: "me" }, { word: "τη", base: "ο", reading: "o" }, { word: "σκηνοθέτρια", base: "σκηνοθέτης", reading: "skinothétis" }] }
+  - id: "el-5904"
+    target: "φεστιβάλ"
+    reading: "festivál"
+    ipa: "festiˈval"
+    pos: "noun"
+    gender: "n"
+    tags: ["cinema"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Θα ήθελα να δω το φεστιβάλ.", reading: "tha íthela na do to festivál.", ipa: "θa ˈiθela na ðo to festiˈval", source: "tatoeba:7781578", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "ήθελα", base: "θέλω", reading: "thélo" }, { word: "να", base: "να", reading: "na" }, { word: "δω", base: "εδώ", reading: "edó" }, { word: "το", base: "ο", reading: "o" }, { word: "φεστιβάλ", base: "φεστιβάλ", reading: "festivál" }] }
+      - { target: "Το φεστιβάλ θα ξεκινήσει αύριο.", reading: "to festivál tha xekinísei ávrio.", ipa: "to festiˈval θa ksekiˈnisi ˈavɾjo", source: "tatoeba:11583597", bases: [{ word: "Το", base: "ο", reading: "o" }, { word: "φεστιβάλ", base: "φεστιβάλ", reading: "festivál" }, { word: "θα", base: "θα", reading: "tha" }, { word: "ξεκινήσει", base: "ξεκινάω", reading: "xekináo" }, { word: "αύριο", base: "αύριο", reading: "ávrio" }] }
+  - id: "el-5905"
+    target: "κοινό"
+    reading: "koinó"
+    ipa: "kiˈno"
+    pos: "noun"
+    gender: "n"
+    tags: ["cinema"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Δεν άρεσε στο κοινό.", reading: "den árese sto koinó.", ipa: "ðen ˈaɾese sto kiˈno", source: "tatoeba:11242171", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "άρεσε", base: "αρέσω", reading: "aréso" }, { word: "στο", base: "σε", reading: "se" }, { word: "κοινό", base: "κοινό", reading: "koinó" }] }
+      - { target: "Έχουμε μεγάλο κοινό απόψε.", reading: "échoume megálo koinó apópse.", ipa: "ˈexume meˈɣalo kiˈno aˈpopse", source: "tatoeba:5537943", bases: [{ word: "Έχουμε", base: "έχω", reading: "écho" }, { word: "μεγάλο", base: "μεγάλος", reading: "megálos" }, { word: "κοινό", base: "κοινό", reading: "koinó" }, { word: "απόψε", base: "απόψε", reading: "apópse" }] }
+      - { target: "Είχε το κοινό στα πόδια του.", reading: "eíche to koinó sta pódia tou.", ipa: "ˈixe to kiˈno sta ˈpoðja tu", source: "tatoeba:1342600", bases: [{ word: "Είχε", base: "έχω", reading: "écho" }, { word: "το", base: "ο", reading: "o" }, { word: "κοινό", base: "κοινό", reading: "koinó" }, { word: "στα", base: "σε", reading: "se" }, { word: "πόδια", base: "πόδι", reading: "pódi" }, { word: "του", base: "ο", reading: "o" }] }
+  - id: "el-5906"
+    target: "σειρά"
+    reading: "seirá"
+    ipa: "siˈɾa"
+    pos: "noun"
+    gender: "f"
+    tags: ["cinema"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Σειρά σας.", reading: "seirá sas.", ipa: "siˈɾa sas", source: "tatoeba:1391451", bases: [{ word: "Σειρά", base: "σειρά", reading: "seirá" }, { word: "σας", base: "εσείς", reading: "eseís" }] }
+      - { target: "Σειρά μου τώρα.", reading: "seirá mou tóra.", ipa: "siˈɾa mu ˈtoɾa", source: "tatoeba:1319409", bases: [{ word: "Σειρά", base: "σειρά", reading: "seirá" }, { word: "μου", base: "μου", reading: "mou" }, { word: "τώρα", base: "τώρα", reading: "tóra" }] }
+      - { target: "Θα έρθει και η σειρά σου.", reading: "tha érthei kai i seirá sou.", ipa: "θa ˈeɾθi ke i siˈɾa su", source: "tatoeba:4595293", bases: [{ word: "Θα", base: "θα", reading: "tha" }, { word: "έρθει", base: "έρχομαι", reading: "érchomai" }, { word: "και", base: "και", reading: "kai" }, { word: "η", base: "η", reading: "i" }, { word: "σειρά", base: "σειρά", reading: "seirá" }, { word: "σου", base: "εσύ", reading: "esí" }] }
+  - id: "el-5907"
+    target: "ήρωας"
+    reading: "íroas"
+    ipa: "ˈiɾoas"
+    pos: "noun"
+    gender: "m"
+    tags: ["cinema"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ήταν ήρωες.", reading: "ítan íroes.", ipa: "ˈitan ˈiɾoes", source: "tatoeba:5605626", bases: [{ word: "Ήταν", base: "είμαι", reading: "eímai" }, { word: "ήρωες", base: "ήρωας", reading: "íroas" }] }
+      - { target: "Είμαι ήρωας.", reading: "eímai íroas.", ipa: "ˈime ˈiɾoas", source: "tatoeba:1414413", bases: [{ word: "Είμαι", base: "είμαι", reading: "eímai" }, { word: "ήρωας", base: "ήρωας", reading: "íroas" }] }
+      - { target: "Είναι ο ήρωας.", reading: "eínai o íroas.", ipa: "ˈine o ˈiɾoas", source: "tatoeba:8572393", bases: [{ word: "Είναι", base: "είμαι", reading: "eímai" }, { word: "ο", base: "ο", reading: "o" }, { word: "ήρωας", base: "ήρωας", reading: "íroas" }] }
+  - id: "el-5908"
+    target: "τρομακτικός"
+    reading: "tromaktikós"
+    ipa: "tɾomaktiˈkos"
+    pos: "adj"
+    tags: ["cinema"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Αυτή είναι μια τρομακτική γάτα.", reading: "aftí eínai mia tromaktikí gáta.", ipa: "afˈti ˈine mja tɾomaktiˈki ˈɣata", source: "tatoeba:13748981", bases: [{ word: "Αυτή", base: "αυτή", reading: "aftí" }, { word: "είναι", base: "είμαι", reading: "eímai" }, { word: "μια", base: "ένας", reading: "énas" }, { word: "τρομακτική", base: "τρομακτικός", reading: "tromaktikós" }, { word: "γάτα", base: "γάτα", reading: "gáta" }] }
+      - { target: "Δεν μου αρέσουν οι τρομακτικές ταινίες!", reading: "den mou arésoun oi tromaktikés tainíes!", ipa: "ðen mu aˈɾesun i tɾomaktiˈkes teˈnies", source: "tatoeba:2161972", bases: [{ word: "Δεν", base: "δεν", reading: "den" }, { word: "μου", base: "μου", reading: "mou" }, { word: "αρέσουν", base: "αρέσω", reading: "aréso" }, { word: "οι", base: "ο", reading: "o" }, { word: "τρομακτικές", base: "τρομακτικός", reading: "tromaktikós" }, { word: "ταινίες", base: "ταινία", reading: "tainía" }] }

@@ -1,0 +1,153 @@
+schema: 1
+id: "el-en-law"
+kind: "layer"
+core: "el-law"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Law"
+license: "CC-BY-SA-4.0"
+description: "Law: judges, crimes, justice, convicting, forbidding and allowing. Example sentences are from Tatoeba (CC BY 2.0 FR). Not yet checked by a Greek speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "el-5986":
+    native: "to forbid"
+    notes:
+      "n1": "απαγορεύω (apagorévo) is in the first person singular (the 'I' form)."
+    examples:
+      "Όλα αυτά απαγορεύονται.":
+        native: "All this is forbidden."
+        bases:
+          "Όλα": "everything"
+          "αυτά": "they"
+          "απαγορεύονται": "forbid"
+      "Του απαγόρευσαν να μιλήσει.":
+        native: "He was forbidden to speak."
+        bases:
+          "Του": "the"
+          "απαγόρευσαν": "forbid"
+          "να": "to (particle)"
+          "μιλήσει": "speak"
+      "Απαγορεύεται να καπνίζετε εδώ μέσα.":
+        native: "Smoking is forbidden in here."
+        bases:
+          "Απαγορεύεται": "forbid"
+          "να": "to (particle)"
+          "καπνίζετε": "smoke"
+          "εδώ": "here"
+          "μέσα": "inside"
+  "el-5987":
+    native: "to allow"
+    notes:
+      "n1": "επιτρέπω (epitrépo) is in the first person singular (the 'I' form)."
+    examples:
+      "Αρνούμαι να το επιτρέψω.":
+        native: "I refuse to allow it."
+        bases:
+          "Αρνούμαι": "refuse"
+          "να": "to (particle)"
+          "το": "it"
+          "επιτρέψω": "allow"
+      "Δεν μας επέτρεψαν να μπούμε.":
+        native: "They didn't let us enter."
+        bases:
+          "Δεν": "not"
+          "μας": "us"
+          "επέτρεψαν": "allow"
+          "να": "to (particle)"
+          "μπούμε": "go in"
+      "Δεν μπορώ να το επιτρέψω αυτό.":
+        native: "I can't permit this."
+        bases:
+          "Δεν": "not"
+          "μπορώ": "can, be able"
+          "να": "to (particle)"
+          "το": "it"
+          "επιτρέψω": "allow"
+          "αυτό": "this"
+  "el-5988":
+    native: "judge"
+    notes:
+      "n1": "δικαστής (dikastís) is used for both men and women: ο δικαστής (o dikastís) for a man, η δικαστής (i dikastís) for a woman."
+    examples:
+      "Η δικαστής είναι άδικη.":
+        native: "The judge is unfair."
+        bases:
+          "Η": "the"
+          "δικαστής": "judge"
+          "είναι": "be"
+          "άδικη": "unfair"
+      "Ο δικαστής είναι άδικος.":
+        native: "The judge is unfair."
+        bases:
+          "Ο": "the"
+          "δικαστής": "judge"
+          "είναι": "be"
+          "άδικος": "unfair"
+  "el-5989":
+    native: "crime"
+    notes:
+      "n1": "έγκλημα (égklima) is neuter: το έγκλημα (to égklima)."
+    examples:
+      "Δεν είναι έγκλημα.":
+        native: "It's not a crime."
+        bases:
+          "Δεν": "not"
+          "είναι": "be"
+          "έγκλημα": "crime"
+      "Κανένας δεν έχει καταδικαστεί για το έγκλημα ακόμα.":
+        native: "No one has been convicted of the crime yet."
+        bases:
+          "Κανένας": "nobody"
+          "δεν": "not"
+          "έχει": "have"
+          "καταδικαστεί": "convict, condemn"
+          "για": "for"
+          "το": "the"
+          "έγκλημα": "crime"
+          "ακόμα": "yet, still"
+  "el-5990":
+    native: "to convict, to condemn"
+    notes:
+      "n1": "καταδικάζω (katadikázo) is in the first person singular (the 'I' form)."
+    examples:
+      "Καταδικάστηκα.":
+        native: "I was convicted."
+        bases:
+          "Καταδικάστηκα": "convict, condemn"
+      "Ο άνδρας καταδικάστηκε σε θάνατο.":
+        native: "The man was condemned to death."
+        bases:
+          "Ο": "the"
+          "άνδρας": "man"
+          "καταδικάστηκε": "convict, condemn"
+          "σε": "in, at, to"
+          "θάνατο": "death"
+      "Κανένας δεν έχει καταδικαστεί για το έγκλημα ακόμα.":
+        native: "No one has been convicted of the crime yet."
+        bases:
+          "Κανένας": "nobody"
+          "δεν": "not"
+          "έχει": "have"
+          "καταδικαστεί": "convict, condemn"
+          "για": "for"
+          "το": "the"
+          "έγκλημα": "crime"
+          "ακόμα": "yet, still"
+  "el-5991":
+    native: "justice"
+    notes:
+      "n1": "δικαιοσύνη (dikaiosýni) is feminine: η δικαιοσύνη (i dikaiosýni)."
+    examples:
+      "Θέλω δικαιοσύνη.":
+        native: "I want justice."
+        bases:
+          "Θέλω": "want"
+          "δικαιοσύνη": "justice"
+      "Στόχος μας είναι η δικαιοσύνη.":
+        native: "Our goal is justice."
+        bases:
+          "Στόχος": "goal"
+          "μας": "us"
+          "είναι": "be"
+          "η": "the"
+          "δικαιοσύνη": "justice"
