@@ -1,0 +1,408 @@
+schema: 1
+id: "pl-weather"
+part: "core"
+kind: "vocab"
+language: { code: "pl", iso639_3: "pol", name: "Polish", script: "latin", tts: "pl-PL", icon: "P" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Polish entries (CC BY-SA), kaikki.org dump of 2026-12-13"
+theme: "weather"
+tags: ["unreviewed"]
+cards:
+  - id: "pl-5010"
+    target: "pogoda"
+    ipa: "pɔˈɡɔda"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5011"
+    target: "deszcz"
+    ipa: "dɛʂtʂ"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5012"
+    target: "śnieg"
+    ipa: "ɕɲɛk"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5013"
+    target: "burza"
+    ipa: "ˈbuʐa"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5014"
+    target: "chmura"
+    ipa: "ˈxmura"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5015"
+    target: "mgła"
+    ipa: "mɡwa"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5016"
+    target: "wiatr"
+    ipa: "vjatr"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5017"
+    target: "słońce"
+    ipa: "ˈswɔɲtsɛ"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5018"
+    target: "upał"
+    ipa: "ˈupaw"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5019"
+    target: "mróz"
+    ipa: "mrus"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5020"
+    target: "grad"
+    ipa: "ɡrat"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5021"
+    target: "piorun"
+    ipa: "ˈpjɔrun"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5022"
+    target: "błyskawica"
+    ipa: "bwɨskaˈvitsa"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5023"
+    target: "tęcza"
+    ipa: "ˈtɛntʂa"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5024"
+    target: "temperatura"
+    ipa: "tɛmpɛraˈtura"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5025"
+    target: "prognoza"
+    ipa: "prɔˈɡnɔza"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5026"
+    target: "zachmurzony"
+    ipa: "zaxmuˈʐɔnɨ"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5027"
+    target: "słoneczny"
+    ipa: "swɔˈnɛtʂnɨ"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5028"
+    target: "wietrzny"
+    ipa: "ˈvjɛtʂnɨ"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5029"
+    target: "deszczowy"
+    ipa: "dɛʂˈtʂɔvɨ"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5030"
+    target: "mglisty"
+    ipa: "ˈmɡlistɨ"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5031"
+    target: "mroźny"
+    ipa: "ˈmrɔʑnɨ"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5032"
+    target: "wilgotny"
+    ipa: "vilˈɡɔtnɨ"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5033"
+    target: "parny"
+    ipa: "ˈparnɨ"
+    pos: "adj"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5034"
+    target: "zimno"
+    ipa: "ˈʑimnɔ"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5035"
+    target: "gorąco"
+    ipa: "ɡɔˈrɔntsɔ"
+    pos: "adv"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5036"
+    target: "ciepło"
+    ipa: "ˈtɕɛpwɔ"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5037"
+    target: "chłodno"
+    ipa: "ˈxwɔdnɔ"
+    pos: "adv"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5038"
+    target: "padać"
+    ipa: "ˈpadatɕ"
+    pos: "verb"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5039"
+    target: "wiać"
+    ipa: "vjatɕ"
+    pos: "verb"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5040"
+    target: "grzmieć"
+    ipa: "ɡʐmjɛtɕ"
+    pos: "verb"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5041"
+    target: "błyskać"
+    ipa: "ˈbwɨskatɕ"
+    pos: "verb"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5042"
+    target: "topnieć"
+    ipa: "ˈtɔpɲɛtɕ"
+    pos: "verb"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5043"
+    target: "zamarzać"
+    ipa: "zaˈmaʐatɕ"
+    pos: "verb"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5044"
+    target: "deszczówka"
+    ipa: "dɛʂˈtʂufka"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5045"
+    target: "szron"
+    ipa: "ʂrɔn"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5046"
+    target: "kałuża"
+    ipa: "kaˈwuʐa"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5047"
+    target: "powódź"
+    ipa: "ˈpɔvutɕ"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5048"
+    target: "susza"
+    ipa: "ˈsuʂa"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5049"
+    target: "klimat"
+    ipa: "ˈklimat"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5050"
+    target: "ocieplenie"
+    ipa: "ɔtɕɛˈplɛɲɛ"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5051"
+    target: "ochłodzenie"
+    ipa: "ɔxwɔˈdzɛɲɛ"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5052"
+    target: "ulewa"
+    ipa: "uˈlɛva"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5053"
+    target: "opad"
+    ipa: "ˈɔpat"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5054"
+    target: "zamieć"
+    ipa: "ˈzamjɛtɕ"
+    pos: "noun"
+    gender: "f"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pl-5055"
+    target: "przymrozek"
+    ipa: "pʂɨmˈrɔzɛk"
+    pos: "noun"
+    gender: "m"
+    tags: ["weather"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
