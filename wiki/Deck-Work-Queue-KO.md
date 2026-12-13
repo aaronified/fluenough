@@ -59,3 +59,25 @@ Left for the owner and later work:
 - Engine gap in `tools/transcribe.py` (a main PR): a coda ㅅ ㅆ ㅈ ㅊ ㅌ ㅍ ㄲ ㅋ before ㅎ is written as plain k/t/p + h in the broad `ipa` (따뜻하다); 값 reads `gapt`, 색깔 `saekkkal`; ㄼ in 밟다. The narrow rule repairs the narrow form only.
 - Built decks (`ko-first-words` and others) still use 좋다, 뜨겁다, 차갑다 and similar as plain bases though they are now cards; the Sino-Korean 이, 사, 오, 팔 are not taught as number cards (they collide with existing syllable cards), so 십오 and 십팔 lack their unit digits; 어제, 두세, 한두 and the Sino numerals 일 to 이십 have no examples (no counters or past tense taught yet); 112 and 119 emergency numbers need a read source.
 - No facts file, no genre decks, no A2/B1 (not in scope).
+
+## 6. B1 push, 2026-12-13
+
+Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all to the best of your ability (and without any made up content, as everything shall be from wiktionary)" (2026-12-12). Method: words and meanings only from English Wiktionary (kaikki Korean dump of 2026-10-30), chosen per theme from a curated headword list, each checked against the dump for a clean everyday gloss; reading and IPA from `tools/transcribe.py ko`; no examples, no composed sentences; narrow `phonetic` from `derive_phonetic.py`. Grammar decks copy every form from the Wiktionary conjugation table of the verb or adjective and gloss the ending from its Wiktionary entry.
+
+Open pull requests to `decks-live`, each CI green and with one Sonnet review whose blocking findings were fixed:
+
+| PR | What | Cards |
+|---|---|---|
+| #2065 | A2 word units 46 to 88 (24 units) | 916 |
+| #2066 | A2 and B1 word units 89 to 134 (31 units, three new themes `religion`, `mimetic-words`, `sino-korean-words`) | 875 |
+| #2067 | Grammar units 47, 52, 55, 59, 75, 84, 94, 98, 103 (17 decks, 15 lemmas each) | 255 table rows |
+
+Card id ranges used: 5000 to 5999 (#2065), 6000 to 6999 (#2066).
+
+### Shortfalls (not invented)
+
+- Word units are under their planned sizes where fewer headwords had a clean Wiktionary gloss (for example emergencies, festivals, food-culture, money, sino-korean-words, shopping, geography). Homographs whose first Wiktionary sense is not the everyday sense were dropped.
+- Grammar units still planned (28 of 37 between A2 and B1): their topics need rules or example sentences that are not a Wiktionary conjugation-table form (for example particles of direction, passive and causative, quotation, honorific words, irregular-verb rules, comparison, ability, obligation, experience, sound-change rules, auxiliary verbs). They need a read source per table; none was composed. Units 81 (conditional) and 86 (intention) are half table-able but their second topic is not, so they stay planned.
+- Culture decks: not started; sourced material is needed (72 cards on the app measure).
+- No example sentences on the new word cards (Wiktionary glosses only), so no sentences decks.
+- Words are not checked by a Korean speaker.
