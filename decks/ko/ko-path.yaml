@@ -426,7 +426,9 @@ units:
       - { id: "a-normal-day", text: { "en": "Someone talks through an ordinary working day" } }
     reading_passages:
       - { id: "daily-timetable", text: { "en": "A timetable for a day: wake, work, eat, wash, sleep" } }
-  - planned: { id: "ko-grammar-connective-go", grammar: "connective-go" }
+  - decks: ["ko-grammar-connective-go"]
+    words: 0
+    grammar: ["connective-go"]
     listening_passages:
       - { id: "and-then", text: { "en": "Telling a morning in order with go: I got up, washed and went out" } }
     reading_passages:
@@ -454,7 +456,9 @@ units:
       - { id: "choosing-a-shirt", text: { "en": "Choosing a colour and a size in a clothes shop" } }
     reading_passages:
       - { id: "sale-sign", text: { "en": "A clothes shop's sale sign" } }
-  - planned: { id: "ko-grammar-connective-but", grammar: ["connective-jiman", "connective-neunde"] }
+  - decks: ["ko-grammar-connective-jiman", "ko-grammar-connective-neunde"]
+    words: 0
+    grammar: ["connective-jiman", "connective-neunde"]
     listening_passages:
       - { id: "but-and-so", text: { "en": "Joining two sentences: but (jiman), and the softer 'and, but' of neunde" } }
     reading_passages:
@@ -471,7 +475,9 @@ units:
       - { id: "weather-forecast", text: { "en": "A radio forecast: sun, rain, the summer monsoon, yellow dust" } }
     reading_passages:
       - { id: "weather-message", text: { "en": "A message to a friend about the weather" } }
-  - planned: { id: "ko-grammar-hamnida", grammar: ["hamnida-statements", "hamnikka-questions"] }
+  - decks: ["ko-grammar-hamnida-statements", "ko-grammar-hamnikka-questions"]
+    words: 0
+    grammar: ["hamnida-statements", "hamnikka-questions"]
     listening_passages:
       - { id: "on-the-subway", text: { "en": "Subway and airport announcements in the formal style: this stop is, please take care" } }
     reading_passages:
@@ -493,7 +499,9 @@ units:
       - { id: "asking-the-price", text: { "en": "Asking about price and size in a department store" } }
     reading_passages:
       - { id: "receipt", text: { "en": "A shop receipt with tax" } }
-  - planned: { id: "ko-grammar-reasons", grammar: ["connective-aseo", "connective-eunikka"] }
+  - decks: ["ko-grammar-connective-aseo", "ko-grammar-connective-eunikka"]
+    words: 0
+    grammar: ["connective-aseo", "connective-eunikka"]
     listening_passages:
       - { id: "why-were-you-late", text: { "en": "Giving reasons: I was late because the bus did not come, so let's go now" } }
     reading_passages:
@@ -582,7 +590,9 @@ units:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
     reading_passages:
       - { id: "lost-child-notice", text: { "en": "A notice describing a lost child at a shopping centre" } }
-  - planned: { id: "ko-grammar-modifiers", grammar: ["adjective-modifier-eun", "verb-modifier-neun"] }
+  - decks: ["ko-grammar-adjective-modifier-eun", "ko-grammar-verb-modifier-neun"]
+    words: 0
+    grammar: ["adjective-modifier-eun", "verb-modifier-neun"]
     listening_passages:
       - { id: "the-tall-man", text: { "en": "Describing people and things before the noun: the tall man, the person who is eating" } }
     reading_passages:
@@ -632,7 +642,9 @@ units:
       - { id: "describing-a-room", text: { "en": "Describing a rented room" } }
     reading_passages:
       - { id: "room-to-let", text: { "en": "A room-to-let advert" } }
-  - planned: { id: "ko-grammar-banmal", grammar: ["banmal-statements", "banmal-commands"] }
+  - decks: ["ko-grammar-banmal-statements", "ko-grammar-banmal-commands"]
+    words: 0
+    grammar: ["banmal-statements", "banmal-commands"]
     listening_passages:
       - { id: "talking-with-friends", text: { "en": "Old friends talk casually, and agree to drop the polite yo" } }
     reading_passages:
@@ -691,7 +703,9 @@ units:
       - { id: "radio-news", text: { "en": "A short radio news bulletin" } }
     reading_passages:
       - { id: "headline-list", text: { "en": "A list of newspaper headlines" } }
-  - planned: { id: "ko-grammar-plain-style", grammar: "haera-che" }
+  - decks: ["ko-grammar-haera-che"]
+    words: 0
+    grammar: ["haera-che"]
     listening_passages:
       - { id: "read-aloud-news", text: { "en": "A newspaper paragraph read aloud, in the written plain style: handa, haetda" } }
     reading_passages:
@@ -713,7 +727,9 @@ units:
       - { id: "guesthouse-booking", text: { "en": "Booking a room at a traditional house (hanok) guesthouse over the phone" } }
     reading_passages:
       - { id: "itinerary", text: { "en": "A two-day trip itinerary" } }
-  - planned: { id: "ko-grammar-modifiers-2", grammar: ["past-modifier-eun", "future-modifier-eul"] }
+  - decks: ["ko-grammar-past-modifier-eun", "ko-grammar-future-modifier-eul"]
+    words: 0
+    grammar: ["past-modifier-eun", "future-modifier-eul"]
     listening_passages:
       - { id: "the-book-i-read", text: { "en": "Describing things by what was done and what will be: the book I read, the food I will cook" } }
     reading_passages:
@@ -741,7 +757,9 @@ units:
       - { id: "fixing-a-phone", text: { "en": "Asking a shop to fix a phone" } }
     reading_passages:
       - { id: "app-instructions", text: { "en": "Instructions inside a phone app" } }
-  - planned: { id: "ko-grammar-nominalisers", grammar: ["nominaliser-gi", "nominaliser-eum", "neun-geot"] }
+  - decks: ["ko-grammar-nominaliser-gi", "ko-grammar-nominaliser-eum", "ko-grammar-neun-geot"]
+    words: 0
+    grammar: ["nominaliser-gi", "nominaliser-eum", "neun-geot"]
     listening_passages:
       - { id: "my-hobby-is", text: { "en": "Saying that your hobby is reading, and that you like walking" } }
     reading_passages:
