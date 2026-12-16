@@ -71,3 +71,18 @@ Merged or ready on decks-live, each with CI green and one Sonnet review: #2060 (
 | Narrow IPA open items | `ᱟᱹ` is read ā by the engine where Wiktionary gives [ə]; ᱦ in ᱛᱟᱸᱦᱮᱱ is [ʔ] in Wiktionary; ᱵᱮᱡ gloss "to vomit; to be sick" (children's use); near-synonyms ᱵᱷᱟᱥᱟ, ᱵᱳᱞᱤ, ᱨᱚᱲ; duplicate targets ᱤᱯᱤᱞ, ᱥᱚᱨᱠᱟᱨ, ᱫᱟᱨᱮ, ᱵᱟᱦᱟ in animacy and nature or government (use a ref or drop) |
 
 Final state: Santali stays Alpha/Beta on `B1Progress`: planned words to the B1 mark are about 2,500, written about 600. Complete is out of reach from Wiktionary alone; more words need a read Santali dictionary (a speaker or a public-domain one such as Bodding's Santal Dictionary) and a Santali speaker for the review-queue rows. This is the accepted end state under the owner's order.
+
+## 7. Completion pass, 2026-12-16 (owner: "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content")
+
+**B1Progress baseline** (computed with `B1Progress.of` logic from `decks-live` `decks/index.json`, native `en`, units up to the B1 mark, unit 86):
+
+| Measure | Value |
+|---|---|
+| Planned words to B1 | 2,236 |
+| Written words (Σ min(has, planned)) | 546 (24.4%) |
+| Grammar topics written / planned | 9 / 16 |
+| Units written / total | 45 / 87 |
+| Culture cards | 0 / 72 |
+| Stage | Alpha/Beta (A1 built; A2, B1 not) |
+
+Batches this pass: `decks/sat-c-situations` (situations file from existing cards), `decks/sat-c-sentences` (Tatoeba Santali sentences whose every word has a base). Results and exhausted sources are added below as each PR merges.
