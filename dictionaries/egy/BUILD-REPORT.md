@@ -11,9 +11,9 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 2.8 s | 27.5 MB |
-| convert | 0.5 s | 45.5 MB |
-| normalise | 0.2 s | 35.8 MB |
+| fetch (streams the dump) | 2.9 s | 27.2 MB |
+| convert | 0.5 s | 45.4 MB |
+| normalise | 0.2 s | 35.9 MB |
 | validate entries | 0.1 s | 20.5 MB |
 | build | 0.5 s | 47.4 MB |
 
@@ -24,8 +24,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 378194 bytes in 14 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 114406}.
-* By part (bytes): {'e': 204957, 'NOTICE.md': 2037, 'manifest.json': 6101, 'g': 50363, 'i': 114406, 'LICENSE.txt': 330}.
+* Pack: 378251 bytes in 14 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 114406}.
+* By part (bytes): {'e': 204957, 'NOTICE.md': 2094, 'manifest.json': 6101, 'g': 50363, 'i': 114406, 'LICENSE.txt': 330}.
 
 ## Coverage (entries with the field)
 

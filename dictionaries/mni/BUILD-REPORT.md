@@ -15,7 +15,7 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | convert | 0.0 s | 23.0 MB |
 | normalise | 0.0 s | 18.3 MB |
 | validate entries | 0.0 s | 18.9 MB |
-| build | 0.0 s | 20.4 MB |
+| build | 0.0 s | 20.6 MB |
 
 ## Counts
 
@@ -24,8 +24,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 30218 bytes in 6 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 15463}.
-* By part (bytes): {'NOTICE.md': 1900, 'manifest.json': 2688, 'g': 6143, 'e': 15463, 'i': 3694, 'LICENSE.txt': 330}.
+* Pack: 30275 bytes in 6 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 15463}.
+* By part (bytes): {'NOTICE.md': 1957, 'manifest.json': 2688, 'g': 6143, 'e': 15463, 'i': 3694, 'LICENSE.txt': 330}.
 
 ## Coverage (entries with the field)
 

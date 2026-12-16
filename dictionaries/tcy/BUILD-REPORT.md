@@ -11,11 +11,11 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 0.0 s | 21.4 MB |
-| convert | 0.0 s | 22.5 MB |
-| normalise | 0.0 s | 17.8 MB |
-| validate entries | 0.0 s | 19.0 MB |
-| build | 0.0 s | 19.6 MB |
+| fetch (streams the dump) | 0.0 s | 21.3 MB |
+| convert | 0.0 s | 22.4 MB |
+| normalise | 0.0 s | 17.9 MB |
+| validate entries | 0.0 s | 19.1 MB |
+| build | 0.0 s | 19.8 MB |
 
 ## Counts
 
@@ -24,8 +24,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 21966 bytes in 6 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 11920}.
-* By part (bytes): {'NOTICE.md': 1888, 'manifest.json': 2955, 'g': 2497, 'e': 11920, 'i': 2380, 'LICENSE.txt': 326}.
+* Pack: 22023 bytes in 6 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 11920}.
+* By part (bytes): {'NOTICE.md': 1945, 'manifest.json': 2955, 'g': 2497, 'e': 11920, 'i': 2380, 'LICENSE.txt': 326}.
 
 ## Coverage (entries with the field)
 
