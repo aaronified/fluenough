@@ -117,6 +117,9 @@ def build(cfg: dict, rows, have: set[str]) -> tuple[list[dict], dict]:
         if not w or not en:
             skip["no word or English headword"] += 1
             continue
+        if re.search(r"[:()\u2014]", en):
+            skip["English headword is a page of another namespace or has markup"] += 1
+            continue
         if pos in ("phrase", "proverb") or len(en.split()) > MAX_EN_WORDS:
             # Idioms and sayings are translated by paraphrase in these tables.
             skip["English headword is an idiom, saying or long phrase"] += 1
