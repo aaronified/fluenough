@@ -37,6 +37,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--skip-fetch", action="store_true")
     ap.add_argument("--input", help="a local kaikki file instead of the URL (tests)")
     ap.add_argument("--tatoeba-dir", help="a local copy of Tatoeba's per_language folder (tests)")
+    ap.add_argument("--translations-input", help="a local raw-wiktextract file for the translations step")
     args = ap.parse_args(argv)
     lang, work, out = args.lang, args.work, args.out
     pack = Path(out) / lang
@@ -50,6 +51,11 @@ def main(argv: list[str]) -> int:
         if args.tatoeba_dir:
             fetch += ["--tatoeba-dir", args.tatoeba_dir]
         steps.append(("fetch", fetch))
+    if "translations" in cfg["sources"]:
+        tr = [*py, str(HERE / "dictionary_translations.py"), lang, "--work", work]
+        if args.translations_input:
+            tr += ["--input", args.translations_input]
+        steps.append(("translations", tr))
     steps += [
         ("convert", [*py, str(HERE / "dictionary_convert.py"), lang, "--work", work]),
         *([("examples", [*py, str(HERE / "dictionary_examples.py"), lang, "--work", work])]

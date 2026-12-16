@@ -30,6 +30,7 @@ import dictionary_index as di  # noqa: E402
 import dictionary_lib as dl  # noqa: E402
 import dictionary_normalise as dn  # noqa: E402
 import dictionary_pack as dp  # noqa: E402
+import dictionary_translations as dtr  # noqa: E402
 import dictionary_validate as dv  # noqa: E402
 
 FIX = Path(__file__).resolve().parent / "fixtures" / "dictionary"
@@ -158,6 +159,45 @@ class FetchTest(unittest.TestCase):
             self.assertEqual(counts["lines_read"], 4)
             self.assertEqual(counts["lines_kept"], 2)
             self.assertEqual(len(list(dl.read_jsonl_gz(out))), 2)
+
+
+class TranslationsTest(unittest.TestCase):
+    """Words listed only in English entries' translation tables (source `x`)."""
+
+    def setUp(self):
+        self.cfg = dl.load_config("kn")
+
+    def rows(self):
+        return [
+            {"w": "ಜೇನು", "en": "honey", "pos": "noun", "sense": "sweet fluid", "tags": []},
+            {"w": "ನೀರು", "en": "water", "pos": "noun"},                      # has its own entry
+            {"w": "ಮನೆ ತೋಟ", "en": "garden house", "pos": "noun"},
+            {"w": "ತೋಟ", "en": "kick the bucket", "pos": "phrase"},            # idiom: skipped
+            {"w": "ಅಜ್ಜ", "en": "grandfather", "pos": "name"},                # proper noun: skipped
+            {"w": "honey", "en": "honey", "pos": "noun"},                      # Latin letters: skipped
+            {"w": "ಜೇನು", "en": "nectar", "pos": "noun", "sense": "nectar of a flower"},    # second sense, same word
+        ]
+
+    def test_only_unlisted_words_become_entries_with_the_source_mark(self):
+        recs, rep = dtr.build(self.cfg, self.rows(), {"ನೀರು"})
+        self.assertEqual([r["word"] for r in recs], ["ಜೇನು", "ಮನೆ ತೋಟ"])
+        self.assertTrue(all(r["src"] == "x" for r in recs))
+        self.assertEqual([s["glosses"][0] for s in recs[0]["senses"]], ["honey", "nectar"])
+        self.assertEqual(recs[0]["senses"][0]["tags"], ["sweet fluid"])
+        self.assertNotIn("tags", recs[0]["senses"][1])     # the tag only repeats the gloss
+        self.assertEqual(rep["skipped"]["already has its own entry or is a form"], 1)
+
+    def test_the_converter_keeps_the_mark_and_the_validator_accepts_it(self):
+        recs, _ = dtr.build(self.cfg, self.rows(), set())
+        entries, _ = dc.convert(self.cfg, recs)
+        self.assertTrue(entries and all(e["src"] == "x" for e in entries))
+        err, _ = dv.validate_entries(self.cfg, entries)
+        self.assertFalse(err.items, err.items)
+        bad = copy.deepcopy(entries[0])
+        bad["src"] = "z"
+        err = dv.Errors()
+        dv.check_entry(bad, self.cfg, err, packed=False, sources={"w", "x"})
+        self.assertTrue(err.items)
 
 
 class ConvertTest(unittest.TestCase):

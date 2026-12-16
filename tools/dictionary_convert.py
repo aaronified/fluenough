@@ -26,6 +26,7 @@ Stdlib and PyYAML only.
 from __future__ import annotations
 
 import argparse
+import itertools
 import json
 import re
 import sys
@@ -995,6 +996,8 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
         e = entries.setdefault((word, pos), {
             "id": f"{word}#{pos}", "h": word, "p": pos, "s": [], "fm": [], "ety": [],
             "_gender": set(), "_der": [], "_rel": [], "_ant": [], "_title": title})
+        if rec.get("src") and "src" not in e:
+            e["src"] = rec["src"]       # a record from a source other than Wiktionary's own pages
         e["s"].extend(senses)
         e["_gender"] |= genders
         for hf in [*extra_hf, *convert_script_forms(rec, cfg, word, skips)]:
@@ -1274,7 +1277,13 @@ def main(argv: list[str]) -> int:
         return 2
     work = dl.work_dir(args.work, cfg["language"])
     src = Path(args.input) if args.input else work / "wiktionary.jsonl.gz"
-    entries, report = convert(cfg, dl.read_jsonl_gz(src))
+    records = dl.read_jsonl_gz(src)
+    extra = work / "translations.jsonl.gz"
+    if not args.input and extra.is_file():
+        # Words only in the translation tables of English entries
+        # (dictionary_translations.py): read after the language's own pages.
+        records = itertools.chain(records, dl.read_jsonl_gz(extra))
+    entries, report = convert(cfg, records)
     dl.gz_write(work / "entries.jsonl.gz",
                 "".join(dl.jdump(e) + "\n" for e in entries).encode("utf-8"))
     report["measure"] = m.done()

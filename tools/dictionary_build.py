@@ -88,7 +88,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         return index.setdefault(key, ([], []))
 
     for n, e in enumerate(entries):
-        d = {k: e[k] for k in ("h", "p", "g", "ipa", "ph", "rd", "hf") if k in e}
+        d = {k: e[k] for k in ("h", "p", "g", "ipa", "ph", "rd", "hf", "src") if k in e}
         senses = []
         for s in e["s"]:
             s = dict(s)
@@ -210,6 +210,13 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                       "url": tb["base_url"], "page_url": tb["page_url"],
                       "dump": tsrc.get("date"), "adapted": False}
         field_sources["ex"] = "t"
+    xs = cfg["sources"].get("translations")
+    if xs and any(e.get("src") == "x" for e in entries):
+        table["x"] = {"name": "Wiktionary translation tables",
+                      "via": "translations of English entries, raw wiktextract (kaikki.org)",
+                      "licence": xs["licence"], "licence_url": xs["licence_url"],
+                      "url": xs["url"], "page_url": xs["page_url"],
+                      "dump": wsrc.get("date"), "adapted": True}
     manifest = {
         "format": dl.FORMAT_VERSION, "language": cfg["language"], "name": cfg["name"],
         "version": wsrc.get("date"), "state": "complete", "reviewed": False,
@@ -291,6 +298,17 @@ def notice(cfg: dict, m: dict, engine_pron: bool = True) -> str:
                 f"  Variety: {cfg['engines'].get('variety', '')}.{reading_note}")
     else:
         pron = ""
+    x = m["sources"].get("x")
+    xtext = ""
+    if x:
+        xtext = (f"* **Wiktionary translation tables.** Entries marked `src: \"x\"` are words that "
+                 f"the English edition of Wiktionary lists only as translations in the entries of English "
+                 f"words, with no page of their own in {cfg['name']}. Headword, part of speech and "
+                 f"English meaning are taken from that table (licensed {x['licence']}, "
+                 f"{x['licence_url']}; raw wiktextract data via kaikki.org, {x['url']}, dump of "
+                 f"{x['dump']}); the first gloss of each sense is the title of the English page "
+                 f"(`{x['page_url']}` with it for `{{title}}`). They carry no forms or examples of their "
+                 f"own. Nothing was typed or composed.\n")
     return f"""# {cfg['name']} dictionary pack: notice
 
 This pack is published under **{m['licence']}** ({m['licence_url']}). It is a
@@ -309,7 +327,7 @@ the credits below.
   repository; no entry was written or edited by hand. Each entry's page is
   `{w['page_url']}` with the headword for `{{title}}`; the page history there
   lists its authors.
-{tatoeba}{pron}
+{xtext}{tatoeba}{pron}
 
 Report an error in an entry's meaning to Wiktionary, where it is fixed at the
 source, and to Fluenough through the app's Report a problem.

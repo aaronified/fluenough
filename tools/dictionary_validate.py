@@ -38,7 +38,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import dictionary_lib as dl  # noqa: E402
 import dictionary_pack as dp  # noqa: E402
 
-ENTRY_KEYS = {"h", "p", "g", "ipa", "ph", "rd", "hf", "s", "fm", "ex", "ety", "rel"}
+ENTRY_KEYS = {"h", "p", "g", "ipa", "ph", "rd", "hf", "s", "fm", "ex", "ety", "rel", "src"}
 SENSE_KEYS = {"g", "t", "ex", "syn"}
 EXAMPLE_KEYS = {"t", "tr", "s", "id", "by", "tid", "tby"}
 REL_KEYS = {"rel", "der", "ant"}
@@ -153,6 +153,8 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         err.add(f"{where}: ph must be narrow IPA in square brackets")
     if "hf" in e and not _strs(e["hf"]):
         err.add(f"{where}: hf must be a list of text")
+    if "src" in e and e["src"] not in sources - {"t"}:
+        err.add(f"{where}: src {e['src']!r} is not a source of this pack")
     senses = e.get("s")
     if not isinstance(senses, list) or not senses:
         err.add(f"{where}: needs at least one sense with a gloss")
@@ -191,7 +193,8 @@ def validate_entries(cfg: dict, entries) -> tuple[Errors, dict]:
     err = Errors()
     seen: set[str] = set()
     n = with_gloss = 0
-    sources = {"w"} | ({"t"} if "tatoeba" in cfg["sources"] else set())
+    sources = {"w"} | ({"t"} if "tatoeba" in cfg["sources"] else set()) \
+        | ({"x"} if "translations" in cfg["sources"] else set())
     for e in entries:
         n += 1
         check_entry(e, cfg, err, packed=False, sources=sources)
