@@ -97,4 +97,25 @@ Owner definition (2026-12-16): "Complete = Wiktionary + Tatoeba maximum, or B1 +
 
 ### Rounds and sources tried
 
-Filled in as each batch lands (PR numbers, sources used, and per remaining gap the one-line reason it is exhausted).
+All PRs target decks-live, each with CI green and one Sonnet review (blocking findings fixed on the branch).
+
+| PR | What |
+|---|---|
+| #2112 | 354 top-up words (ids ru-8700 up, ru-7000..7056; three cards dropped on review: рак, глава, пример) |
+| #2113, #2114, #2118 | 71 culture cards: Chekhov and Anna Karenina (Garnett, Gutenberg), Turgenev, Dostoevsky, Pushkin (Keane 1894), 14 Wikipedia name cards with revision ids (CC BY-SA); culture is 76 of 72 |
+| #2122 | 274 top-up words from Wiktionary topic labels and Tatoeba counts (ids ru-7100..7377) |
+| #2123 | `ru-grammar-reported-speech` (rules from Wikipedia "Indirect speech" and Wiktionary что, чтобы, ли; 14 sentences, 13 Tatoeba CC BY 2.0 FR and one Wiktionary example) |
+| #2120 | `ru-situations.yaml`, 10 sheets from existing cards (English titles only; a Cyrillic title was rejected without a transliteration) |
+
+### State after the pass (2026-12-16, own script, not the app)
+
+Words to B1: about 2,004 of 2,092 planned (about 96 percent; the path's `words:` are unchanged). Grammar: 88 of 88 units written, none planned. Culture: 76 cards (bar 72, full). Situations: 10 sheets.
+
+### Remaining gaps and why
+
+- Words short of plan: travel 18, weddings 16, environment 15, festivals 14, cinema 10, shopping 8, hobbies 4, phone, services and agriculture 1 each. Sources tried: OpenSubtitles frequency (round 1), Wiktionary topic and category labels plus gloss keywords ranked by Tatoeba counts (round 2). Exhausted: remaining senses are off-theme, have no stress in the entry, or are plural-only; names and glosses are not composed.
+- Culture beyond 76: not needed for the bar. Krylov (Ralston's verse does not align by sentence), Gogol and Lermontov (Gutenberg translations found, not aligned), Notes from Underground, Bezhin Meadow, Mumu (found, not aligned): left, bar met. Wikipedia and Wikidata APIs rate-limited (429); raw pages used.
+- Reported speech: no ли or чтобы examples (neither is a lemma on the path before the unit and every Wiktionary example has off-path words); rules given in prose.
+- Situations: doctor, traffic, rail, hotel, post-bank and emergency have no real phrase cards (generic phrasebook phrases plus words); needs sourced phrase cards.
+- Dictionary: a separate session handles dictionary packs; no gap noted here.
+- Open for the owner: Pushkin cards cite Keane 1894 with no translator death year; the что cards of the reported-speech unit ref the "what" pronoun card; no Russian speaker has checked anything.
