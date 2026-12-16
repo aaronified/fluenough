@@ -88,3 +88,22 @@ Final state: Santali stays Alpha/Beta on `B1Progress`: planned words to the B1 m
 Batches this pass: `decks/sat-c-situations` (situations file from existing cards), `decks/sat-c-sentences` (Tatoeba Santali sentences whose every word has a base). Results and exhausted sources are added below as each PR merges.
 
 **Sentences (2026-12-16, PR #2134 on decks-live, CI green):** `sat-everyday-verbs-sentences`, 39 cards `sat-3000..3038`, all from Tatoeba (CC BY 2.0 FR, per-sentence number, author and licence in each note; the deck `source` lists the ids). Tatoeba has 5,666 Santali sentences with an English link; only 138 are made entirely of words that are already cards. Dropped: 63 single words (they duplicate word cards); 36 because the card of a word has another sense (ᱦᱚᱭ wind vs "yes", ᱯᱮ three vs "you (pl)", ᱟ letter vs verb ending, ᱥᱟᱹᱜᱩᱱ omen vs "good", ᱩᱛᱟᱹᱨ north, ᱨᱚᱲ speech noun, ᱮᱢ "give" in "Find the cat"), or because the sentence is violent or odd (Die!, Beat it, Hit me, Consume earth!). About 5,500 more need a word with no card or an inflected form not on a read page: not guessed. Reading and IPA from `santali()`, narrow IPA from `derive_phonetic.py`. More sentences need more taught words (a read Santali dictionary).
+
+### 7.1 Result of the 2026-12-16 pass
+
+Merged on decks-live, each with CI green and one Sonnet review: #2133 (`sat-situations.yaml`: 9 sheets, about 140 existing card ids, no new text; family, time, weather and emergency skipped for too few fitting cards or no free icon) and #2134 (39 Tatoeba sentences `sat-3000..3038`, CC BY 2.0 FR, author and id in each note).
+
+B1Progress after: words 546 of 2,236 (the sentences deck adds no words by the measure), grammar 9 of 16, culture 0 of 72. Unchanged by design: no source can raise them.
+
+Exhausted sources, one line each:
+
+| Gap | Reason |
+|---|---|
+| More word units (calendar, law, technology, agriculture, festivals, arts, environment, clothes, digits) | kaikki Santali dump already used down to about 130 unusable-or-unused headwords; no Wiktionary entry gives the rest |
+| More sentences | Tatoeba has 5,666 Santali sentences with an English link; only 138 are made of taught words, 39 kept after sense and content checks; the rest need words that have no card |
+| Culture (72 cards) | No public-domain English translation with recorded translator, year and rights has been found for a Santali text; none composed |
+| Remaining grammar topics (comparison, causatives, compounds, relative clauses, reported speech) | No Ol Chiki spelling on a read page; no hand conversion from Latin |
+| Dictionary | `dictionaries/sat` is built (Wiktionary / Tatoeba); no further source to add |
+| Card-data note | `sat-9003` base gloss reads ᱡᱚᱦᱟᱨ as "hello" in a "good night" card; left for a Santali speaker (review queue) |
+
+Open: Santali speaker review (`docs/review-queue/sat.md`), a public-domain Santali dictionary or grammar (Bodding, Campbell) read page by page for more words and grammar.
