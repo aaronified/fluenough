@@ -12,22 +12,22 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 11.5 s | 81.0 MB |
-| convert | 0.2 s | 30.0 MB |
-| link examples | 0.1 s | 26.3 MB |
-| normalise | 0.1 s | 23.8 MB |
-| validate entries | 0.0 s | 19.6 MB |
-| build | 0.1 s | 27.7 MB |
+| fetch (streams the dump) | 11.3 s | 81.0 MB |
+| convert | 0.2 s | 30.3 MB |
+| link examples | 0.1 s | 26.4 MB |
+| normalise | 0.1 s | 23.9 MB |
+| validate entries | 0.0 s | 19.8 MB |
+| build | 0.2 s | 27.9 MB |
 
 ## Counts
 
 * Entries: 2646; forms rows: 119; search keys: 2623; English gloss words: 3444.
-* From the converter: {'records_read': 2694, 'entries': 2646, 'form_rows_added_from_form_records': 9, 'form_records_already_in_table': 13, 'form_records_unresolved': 1, 'senses_bare_form_pointer': 0}
+* From the converter: {'records_read': 2693, 'entries': 2646, 'form_rows_added_from_form_records': 9, 'form_records_already_in_table': 13, 'form_records_unresolved': 1, 'senses_bare_form_pointer': 0}
 
 ## Size
 
-* Pack: 164814 bytes in 8 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 43990}.
-* By part (bytes): {'e': 114650, 'NOTICE.md': 2712, 'manifest.json': 3838, 'g': 25272, 'i': 18016, 'LICENSE.txt': 326}.
+* Pack: 164871 bytes in 8 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 43990}.
+* By part (bytes): {'e': 114650, 'NOTICE.md': 2769, 'manifest.json': 3838, 'g': 25272, 'i': 18016, 'LICENSE.txt': 326}.
 
 ## Coverage (entries with the field)
 
@@ -54,9 +54,8 @@ Links to words the pack lacks, dropped: 359.
 
 * 1972: form dropped: not in the language's script (e.g. bhāṣā, hāta, kāna, ḍālamā, auṣadha)
 * 16: record dropped: headword not in the language's script (e.g. ୧, ୨, ୩, ୪, ୫)
-* 2: record dropped: no usable sense (e.g. ଗୋଟା, ବିଷ)
 * 1: sense dropped: tagged rare (e.g. ଗୋଟା)
-* 1: sense dropped: tagged offensive (e.g. ବିଷ)
+* 1: record dropped: no usable sense (e.g. ଗୋଟା)
 * 1: form not kept: its base word is not an entry (e.g. ମୋଟର -> ମଟର)
 
 ## Not covered by the engines

@@ -12,11 +12,11 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 11.8 s | 80.8 MB |
-| convert | 0.4 s | 39.4 MB |
-| link examples | 0.2 s | 35.7 MB |
+| fetch (streams the dump) | 10.7 s | 80.3 MB |
+| convert | 0.4 s | 39.5 MB |
+| link examples | 0.1 s | 35.9 MB |
 | normalise | 0.1 s | 32.1 MB |
-| validate entries | 0.1 s | 19.7 MB |
+| validate entries | 0.1 s | 19.8 MB |
 | build | 0.2 s | 36.3 MB |
 
 ## Counts
@@ -26,8 +26,8 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Size
 
-* Pack: 242591 bytes in 10 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 44724}.
-* By part (bytes): {'e': 152985, 'NOTICE.md': 2722, 'manifest.json': 14691, 'g': 27141, 'i': 44724, 'LICENSE.txt': 328}.
+* Pack: 242648 bytes in 10 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 44724}.
+* By part (bytes): {'e': 152985, 'NOTICE.md': 2779, 'manifest.json': 14691, 'g': 27141, 'i': 44724, 'LICENSE.txt': 328}.
 
 ## Coverage (entries with the field)
 
@@ -46,7 +46,7 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | senses with synonyms | 105 of 5269 | 2.0% |
 | entries with any example (sense or Tatoeba) | 29 | 0.7% |
 
-Examples: {'pairs_read': 38, 'pairs_blocked': 0, 'pairs_blocked_by_reason': {}, 'pairs_in_length_range': 33, 'pairs_linked_to_an_entry': 15, 'links_dropped_translation_does_not_say_the_gloss': 99, 'entries': 4401, 'entries_sensitive_without_tatoeba': 13, 'entries_with_tatoeba_examples': 18, 'entries_with_a_wiktionary_sense_example': 11, 'entries_with_any_example': 29, 'share_entries_with_any_example': 0.0066, 'entries_by_number_of_tatoeba_examples': {'1': 16, '2': 2}}
+Examples: {'pairs_read': 38, 'pairs_blocked': 0, 'pairs_blocked_by_reason': {}, 'pairs_in_length_range': 33, 'pairs_linked_to_an_entry': 15, 'links_dropped_translation_does_not_say_the_gloss': 99, 'entries': 4401, 'entries_sensitive_without_tatoeba': 12, 'entries_with_tatoeba_examples': 18, 'entries_with_a_wiktionary_sense_example': 11, 'entries_with_any_example': 29, 'share_entries_with_any_example': 0.0066, 'entries_by_number_of_tatoeba_examples': {'1': 16, '2': 2}}
 
 Links to words the pack lacks, dropped: 96.
 
@@ -67,7 +67,6 @@ Links to words the pack lacks, dropped: 96.
 * 1: example dropped: a blocked word, link or number (e.g. ښه)
 * 1: sense dropped: tagged archaic (e.g. جګړن)
 * 1: sense dropped: tagged misspelling (e.g. ولسولي)
-* 1: sense dropped: tagged offensive (e.g. زهر)
 
 ## Not covered by the engines
 

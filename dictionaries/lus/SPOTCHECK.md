@@ -1,6 +1,6 @@
 # Spot check: Mizo dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 869. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 868. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
 ## 1. bang (noun)
 Source page: https://en.wiktionary.org/wiki/bang#Mizo
@@ -23,197 +23,202 @@ Source page: https://en.wiktionary.org/wiki/châwm#Mizo
 Source page: https://en.wiktionary.org/wiki/chawhnû#Mizo
 1. sunset (final period of life)
 
-## 6. damlo (adj)
-Source page: https://en.wiktionary.org/wiki/damlo#Mizo
-1. sick, ill
-Forms (1): damloh (stem)
+## 6. damloh (noun)
+Source page: https://en.wiktionary.org/wiki/damloh#Mizo
+1. stem II of damlo: sickness, illness
 
-## 7. dâwt (verb)
-Source page: https://en.wiktionary.org/wiki/dâwt#Mizo
-1. to pierce
-Forms (1): dawh (stem)
+## 7. dawng (verb)
+Source page: https://en.wiktionary.org/wiki/dawng#Mizo
+1. to receive
+Forms (1): dawn (stem)
 
-## 8. dawlh (verb)
-Source page: https://en.wiktionary.org/wiki/dawlh#Mizo
-1. to swallow whole
+## 8. deh (verb)
+Source page: https://en.wiktionary.org/wiki/deh#Mizo
+1. to kill bugs with one's fingernails
 
-## 9. delh (verb)
-Source page: https://en.wiktionary.org/wiki/delh#Mizo
-1. to lie, fall, lean (on top of something)
+## 9. der (verb)
+Source page: https://en.wiktionary.org/wiki/der#Mizo
+1. to be weak
+2. to pretend to, feign (doing something)
 
-## 10. fanu (noun)
-Source page: https://en.wiktionary.org/wiki/fanu#Mizo
-1. daughter
+## 10. fapa (noun)
+Source page: https://en.wiktionary.org/wiki/fapa#Mizo
+1. son
 
-## 11. fing (adj)
-Source page: https://en.wiktionary.org/wiki/fing#Mizo
-1. smart
+## 11. fimkhurna (noun)
+Source page: https://en.wiktionary.org/wiki/fimkhurna#Mizo
+1. caution (careful attention, prudence)
 
-## 12. nghîng (verb)
-Source page: https://en.wiktionary.org/wiki/nghîng#Mizo
-1. to shake
-Forms (1): nghîn (stem)
+## 12. ngo (adj)
+Source page: https://en.wiktionary.org/wiki/ngo#Mizo
+1. fair-skinned
 
-## 13. haw (verb)
+## 13. haw (adv)
 Source page: https://en.wiktionary.org/wiki/haw#Mizo
-1. to go home
+1. to one's home
 
-## 14. hlawh (noun)
-Source page: https://en.wiktionary.org/wiki/hlawh#Mizo
-1. payment, wages, salary (for doing something)
+## 14. hlawhtling (verb)
+Source page: https://en.wiktionary.org/wiki/hlawhtling#Mizo
+1. to be successful, succeed
+Forms (1): hlawhtlin (stem)
 
-## 15. hlawi (verb)
-Source page: https://en.wiktionary.org/wiki/hlawi#Mizo
-1. to forcibly remove elements along the length of a long object
+## 15. hlawl (adv)
+Source page: https://en.wiktionary.org/wiki/hlawl#Mizo
+1. just now
+2. after all, at last
 
-## 16. in (pron)
+## 16. in (part)
 Source page: https://en.wiktionary.org/wiki/in#Mizo
-1. you, your sg (clitic)
-Forms (1): i (singular)
+1. Instrumental marker: by, with
 
-## 17. inkâr (noun)
-Source page: https://en.wiktionary.org/wiki/inkâr#Mizo
-1. the space, distance, or interval between two things
-   - Aizawl leh Sairang inkârah / between Aizawl and Sairang
+## 17. inpe (verb)
+Source page: https://en.wiktionary.org/wiki/inpe#Mizo
+1. to give in, give up oneself
+Forms (1): inpêk (stem)
 
-## 18. kha (det)
-Source page: https://en.wiktionary.org/wiki/kha#Mizo
-1. that (near you)
-Forms (1): khân (ergative oblique)
+## 18. khâl (verb)
+Source page: https://en.wiktionary.org/wiki/khâl#Mizo
+1. to play with
 
-## 19. khawmualpui (noun)
-Source page: https://en.wiktionary.org/wiki/khawmualpui#Mizo
-1. continent (each of main land-masses on earth's surface)
+## 19. khawp (verb)
+Source page: https://en.wiktionary.org/wiki/khawp#Mizo
+1. to be sufficient, adequate, enough
 
-## 20. khawpui (noun)
-Source page: https://en.wiktionary.org/wiki/khawpui#Mizo
-1. capital city
+## 20. khawr (adj)
+Source page: https://en.wiktionary.org/wiki/khawr#Mizo
+1. incompetent, unskilled
 
-## 21. kum (noun)
-Source page: https://en.wiktionary.org/wiki/kum#Mizo
-1. year
+## 21. kûn (verb)
+Source page: https://en.wiktionary.org/wiki/kûn#Mizo
+1. to bend down, stoop
 
-## 22. lakhuih (noun)
-Source page: https://en.wiktionary.org/wiki/lakhuih#Mizo
-1. screw pine (Pandanus sp.)
-2. pineapple (Ananas comosus)
+## 22. lakhuihthei (noun)
+Source page: https://en.wiktionary.org/wiki/lakhuihthei#Mizo
+1. pineapple (fruit of Ananas comosus)
 
-## 23. mang (noun)
-Source page: https://en.wiktionary.org/wiki/mang#Mizo
-1. dream
+## 23. mai (noun)
+Source page: https://en.wiktionary.org/wiki/mai#Mizo
+1. pumpkin
 
-## 24. nang (pron)
-Source page: https://en.wiktionary.org/wiki/nang#Mizo
-1. thou, you (singular)
-Forms (1): nangni (plural)
+## 24. nangni (pron)
+Source page: https://en.wiktionary.org/wiki/nangni#Mizo
+1. you (plural)
 
-## 25. pai (verb)
-Source page: https://en.wiktionary.org/wiki/pai#Mizo
-1. to carry on or inside one's person
-2. to conceive (a child)
+## 25. paih (verb)
+Source page: https://en.wiktionary.org/wiki/paih#Mizo
+1. to throw away
+2. to subtract
 
-## 26. pêm (verb)
-Source page: https://en.wiktionary.org/wiki/pêm#Mizo
-1. to migrate
+## 26. pet (verb)
+Source page: https://en.wiktionary.org/wiki/pet#Mizo
+1. to graze, eat, nibble
+2. to bite
+Forms (1): peh (stem)
 
-## 27. rau (noun)
-Source page: https://en.wiktionary.org/wiki/rau#Mizo
-1. some kind of malignant spirit
+## 27. rauhsan (verb)
+Source page: https://en.wiktionary.org/wiki/rauhsan#Mizo
+1. desert (to abandon)
 
-## 28. rêl (noun)
+## 28. rêl (verb)
 Source page: https://en.wiktionary.org/wiki/rêl#Mizo
-1. train (type of vehicle that moves on railway tracks)
+1. to plan, arrange
+2. to slander
+3. to repay debt
 
-## 29. ruh (adj)
-Source page: https://en.wiktionary.org/wiki/ruh#Mizo
-1. hard
-2. boney
+## 29. rui (adj)
+Source page: https://en.wiktionary.org/wiki/rui#Mizo
+1. intoxicated
+2. drunk
+Forms (1): ruih (stem)
 
-## 30. sâng (num)
-Source page: https://en.wiktionary.org/wiki/sâng#Mizo
-1. thousand (1000)
-
-## 31. sai (noun)
+## 30. sai (noun)
 Source page: https://en.wiktionary.org/wiki/sai#Mizo
 1. elephant
 
-## 32. sual (adj)
-Source page: https://en.wiktionary.org/wiki/sual#Mizo
-1. bad, evil, sinful
-   - mi sual / bad person (e.g. criminals)
+## 31. sakawr (noun)
+Source page: https://en.wiktionary.org/wiki/sakawr#Mizo
+1. horse
 
-## 33. thim (noun)
+## 32. sùalna (noun)
+Source page: https://en.wiktionary.org/wiki/sùalna#Mizo
+1. wickedness
+
+## 33. thim (adj)
 Source page: https://en.wiktionary.org/wiki/thim#Mizo
 1. dark
+2. blackish
 
-## 34. thlân (noun)
-Source page: https://en.wiktionary.org/wiki/thlân#Mizo
-1. grave, tomb
+## 34. thlânmual (noun)
+Source page: https://en.wiktionary.org/wiki/thlânmual#Mizo
+1. graveyard, cemetery
 
-## 35. thluak (noun)
-Source page: https://en.wiktionary.org/wiki/thluak#Mizo
-1. brain
+## 35. thlum (adj)
+Source page: https://en.wiktionary.org/wiki/thlum#Mizo
+1. sweet
 
-## 36. ţhuthmun (noun)
-Source page: https://en.wiktionary.org/wiki/ţhuthmun#Mizo
-1. site
-
-## 37. thutlûkna (noun)
+## 36. thutlûkna (noun)
 Source page: https://en.wiktionary.org/wiki/thutlûkna#Mizo
 1. decision (choice or judgement)
 
-## 38. titi (verb)
-Source page: https://en.wiktionary.org/wiki/titi#Mizo
-1. to chat, gossip
+## 37. thuziak (noun)
+Source page: https://en.wiktionary.org/wiki/thuziak#Mizo
+1. entry (article in a dictionary or encyclopedia)
 
-## 39. tlang (adj)
-Source page: https://en.wiktionary.org/wiki/tlang#Mizo
-1. nice
-Forms (1): tlan (stem)
+## 38. tla (verb)
+Source page: https://en.wiktionary.org/wiki/tla#Mizo
+1. to fall (move from one height to a lower height)
+Forms (1): tlâk (stem)
 
-## 40. tualchhung (noun)
+## 39. tlâng (noun)
+Source page: https://en.wiktionary.org/wiki/tlâng#Mizo
+1. mountain, hill
+
+## 40. tualchhung (adj)
 Source page: https://en.wiktionary.org/wiki/tualchhung#Mizo
-1. a native; person of the town or village
+1. local
 
-## 41. ṭâwng (verb)
-Source page: https://en.wiktionary.org/wiki/ṭâwng#Mizo
-1. to ferment
-Forms (1): ṭâwn (stem)
+## 41. ṭawng (noun)
+Source page: https://en.wiktionary.org/wiki/ṭawng#Mizo
+1. language
+   - Mizo ṭawng / Mizo language
 
-## 42. ṭial (adj)
-Source page: https://en.wiktionary.org/wiki/ṭial#Mizo
-1. striped, spotted
+## 42. ṭih (verb)
+Source page: https://en.wiktionary.org/wiki/ṭih#Mizo
+1. to fear, be afraid (of something else)
 
-## 43. ṭûl (adj)
-Source page: https://en.wiktionary.org/wiki/ṭûl#Mizo
-1. necessary
+## 43. ṭum (noun)
+Source page: https://en.wiktionary.org/wiki/ṭum#Mizo
+1. time, occurrence
 
-## 44. vạwk (noun)
-Source page: https://en.wiktionary.org/wiki/vạwk#Mizo
-1. pig
+## 44. vâwt (adj)
+Source page: https://en.wiktionary.org/wiki/vâwt#Mizo
+1. cold, chilly
+Forms (1): vawh (stem)
 
-## 45. véngtû (noun)
-Source page: https://en.wiktionary.org/wiki/véngtû#Mizo
-1. protector
+## 45. vek (adv)
+Source page: https://en.wiktionary.org/wiki/vek#Mizo
+1. all, every
 
-## 46. zâng (adj)
-Source page: https://en.wiktionary.org/wiki/zâng#Mizo
-1. light (not heavy)
-Forms (1): zân (stem)
+## 46. zäng (adj)
+Source page: https://en.wiktionary.org/wiki/zäng#Mizo
+1. light (of low weight)
 
-## 47. zep (verb)
-Source page: https://en.wiktionary.org/wiki/zep#Mizo
-1. to tuck in, insert
-Forms (1): zeh (stem)
+## 47. zia (noun)
+Source page: https://en.wiktionary.org/wiki/zia#Mizo
+1. way, means (to do something)
+2. nature, characteristics
 
-## 48. zîk (noun)
-Source page: https://en.wiktionary.org/wiki/zîk#Mizo
-1. sprout
+## 48. zím (adj)
+Source page: https://en.wiktionary.org/wiki/zím#Mizo
+1. narrow (having small width)
 
-## 49. Zirtâwpni (noun)
-Source page: https://en.wiktionary.org/wiki/Zirtâwpni#Mizo
-1. Friday
+## 49. zo (verb)
+Source page: https://en.wiktionary.org/wiki/zo#Mizo
+1. to finish, conclude
+2. to be able to, capable of
+Forms (1): zawh (stem)
 
-## 50. zu (noun)
-Source page: https://en.wiktionary.org/wiki/zu#Mizo
-1. liquor, alcohol
+## 50. zuang (verb)
+Source page: https://en.wiktionary.org/wiki/zuang#Mizo
+1. to jump, leap
+Forms (1): zuan (stem)

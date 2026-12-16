@@ -13,7 +13,7 @@ the credits below.
   Wiktionary's pages as extracted by wiktextract and published by kaikki.org
   (https://kaikki.org/dictionary/Magahi/kaikki.org-dictionary-Magahi.jsonl), dump of 2026-10-30. The entries were shortened, filtered and
   re-arranged by the tools in `tools/dictionary_*.py` of the Fluenough
-  repository; no entry was written or edited by hand. Each entry's page is
+  repository; no entry was written or edited by hand. Each entry without `src` has its page at
   `https://en.wiktionary.org/wiki/{title}#Magahi` with the headword for `{title}`; the page history there
   lists its authors.
 
