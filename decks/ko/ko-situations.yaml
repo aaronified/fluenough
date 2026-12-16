@@ -1,0 +1,85 @@
+# Korean's situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Korean deck, so progress, audio and notes are the card's own.
+# Nothing composed for the sheets: the phrases are the course's own cards (the first
+# phrasebook, and Tatoeba sentences already in the sentences decks); only widely
+# used words and phrases are listed.
+# Draft: the choice of cards and the Korean titles need a Korean reviewer.
+schema: 1
+id: ko-situations
+name: "Korean situations"
+kind: situations
+language: { code: ko, iso639_3: kor, name: Korean, script: hangul, tts: ko-KR, icon: "한" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Korean speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and thanks", ko: "인사 (insa)" }
+    phrases: ["ko-0001", "ko-0002", "ko-0003", "ko-0004", "ko-0005", "ko-0006", "ko-0007", "ko-0008", "ko-0009", "ko-0010", "ko-0011", "ko-0012", "ko-0013", "ko-0014", "ko-8248", "ko-8085", "ko-8080"]
+    words: ["ko-0020", "ko-0021", "ko-0022", "ko-0031", "ko-0100", "ko-0107", "ko-6056"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency", ko: "응급 (eunggeup)" }
+    phrases: ["ko-0019", "ko-4885", "ko-4880", "ko-4882", "ko-4884", "ko-4886", "ko-8300", "ko-8444", "ko-8154", "ko-8146"]
+    words: ["ko-3060", "ko-3061", "ko-3064", "ko-3065", "ko-3066", "ko-3067", "ko-3068", "ko-3069", "ko-3070", "ko-3071", "ko-3072", "ko-3073", "ko-3074", "ko-3076", "ko-3077", "ko-3078", "ko-3079", "ko-3080", "ko-3081", "ko-2924", "ko-6617", "ko-6618", "ko-7115", "ko-6614", "ko-7137", "ko-7139"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy", ko: "병원 (byeongwon)" }
+    phrases: ["ko-4881", "ko-8075", "ko-4761", "ko-4762", "ko-4765", "ko-4764", "ko-8316", "ko-8319", "ko-8317", "ko-8300", "ko-4886", "ko-8074"]
+    words: ["ko-2901", "ko-0097", "ko-2186", "ko-2922", "ko-6294", "ko-5536", "ko-1891", "ko-2849", "ko-2850", "ko-5537", "ko-5542", "ko-5543", "ko-5547", "ko-5550", "ko-5562", "ko-5560", "ko-5561", "ko-5558", "ko-5545", "ko-5538", "ko-2821", "ko-2847", "ko-2820"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping", ko: "시장 (sijang)" }
+    phrases: ["ko-0015", "ko-0017", "ko-4561", "ko-4562", "ko-4563", "ko-4565", "ko-4567", "ko-4569", "ko-4570", "ko-4242"]
+    words: ["ko-2421", "ko-2420", "ko-2431", "ko-2432", "ko-2433", "ko-2434", "ko-2435", "ko-2436", "ko-2451", "ko-2452", "ko-2457", "ko-2458", "ko-1873", "ko-5280", "ko-5279", "ko-5278", "ko-2448", "ko-5301", "ko-5302", "ko-6769", "ko-2440", "ko-2442", "ko-5298"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out", ko: "식당 (sikdang)" }
+    phrases: ["ko-0018", "ko-0017", "ko-4640", "ko-4641", "ko-8186", "ko-8189", "ko-8209", "ko-8042", "ko-8068", "ko-4647", "ko-4206"]
+    words: ["ko-2905", "ko-5303", "ko-5304", "ko-2636", "ko-7035", "ko-2453", "ko-2113", "ko-5312", "ko-5314", "ko-5313", "ko-0027", "ko-0028", "ko-0043", "ko-5305", "ko-2582", "ko-2603", "ko-2601", "ko-2604", "ko-1883", "ko-1620", "ko-1621", "ko-5309", "ko-5310", "ko-5316", "ko-5306", "ko-5308", "ko-2600"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi", ko: "택시 (taeksi)" }
+    phrases: ["ko-8251", "ko-8252", "ko-8253", "ko-4685", "ko-4684", "ko-8051", "ko-8451", "ko-4687", "ko-8348"]
+    words: ["ko-2661", "ko-5748", "ko-2687", "ko-2670", "ko-2671", "ko-2683", "ko-2684", "ko-2692", "ko-2759", "ko-2679", "ko-2680", "ko-2761", "ko-0063", "ko-0073", "ko-2767", "ko-2768", "ko-2747", "ko-2032", "ko-2031"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Railway and metro", ko: "기차역 (gichayeok)" }
+    phrases: ["ko-8348", "ko-8495", "ko-4681", "ko-4680", "ko-4682", "ko-4683", "ko-4687", "ko-8349", "ko-8252"]
+    words: ["ko-2662", "ko-2663", "ko-2664", "ko-2671", "ko-2909", "ko-2910", "ko-2674", "ko-5758", "ko-5759", "ko-5760", "ko-2678", "ko-5747", "ko-2681", "ko-2682", "ko-2689", "ko-6179", "ko-5761", "ko-2679", "ko-2680", "ko-1652", "ko-2677", "ko-5754", "ko-5753", "ko-2687"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Roads and traffic", ko: "교통 (gyotong)" }
+    phrases: ["ko-8051", "ko-8451", "ko-4720"]
+    words: ["ko-2753", "ko-2752", "ko-2750", "ko-2751", "ko-2686", "ko-2692", "ko-2685", "ko-2684", "ko-2683", "ko-2693", "ko-2688", "ko-5748", "ko-5763", "ko-5762", "ko-5777", "ko-2762", "ko-2754", "ko-2755", "ko-2746", "ko-2747", "ko-6612", "ko-2665", "ko-2666", "ko-2667", "ko-2660", "ko-2937"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel", ko: "호텔 (hotel)" }
+    phrases: ["ko-4804", "ko-4840", "ko-4845", "ko-0016", "ko-8346"]
+    words: ["ko-2923", "ko-0040", "ko-3010", "ko-2987", "ko-3009", "ko-5312", "ko-5773", "ko-5770", "ko-5781", "ko-5744", "ko-5745", "ko-6186", "ko-3006", "ko-3002", "ko-3003", "ko-5297", "ko-2997", "ko-5772"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post office and contact", ko: "우체국 (ucheguk)" }
+    phrases: ["ko-8442", "ko-8437", "ko-8338", "ko-4883", "ko-8340"]
+    words: ["ko-2935", "ko-6191", "ko-6192", "ko-6194", "ko-6195", "ko-5237", "ko-6196", "ko-7398", "ko-7399", "ko-7401", "ko-6193", "ko-7402", "ko-1644", "ko-1643", "ko-5275", "ko-7094", "ko-5718", "ko-2357", "ko-5709"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money", ko: "은행 (eunhaeng)" }
+    phrases: ["ko-8071", "ko-8072", "ko-4800", "ko-4562", "ko-8305", "ko-8096"]
+    words: ["ko-2903", "ko-6213", "ko-6209", "ko-6215", "ko-6214", "ko-6780", "ko-6212", "ko-7186", "ko-6216", "ko-6217", "ko-6180", "ko-6181", "ko-5300", "ko-2433", "ko-5721", "ko-2431", "ko-2432", "ko-6769", "ko-6768", "ko-7190", "ko-7188", "ko-2198", "ko-5301", "ko-5302", "ko-7199", "ko-6779"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School", ko: "학교 (hakgyo)" }
+    phrases: ["ko-0010", "ko-8195", "ko-8198", "ko-8215", "ko-8218", "ko-8217", "ko-8213", "ko-8210", "ko-8220", "ko-8224", "ko-8494", "ko-4324", "ko-8200"]
+    words: ["ko-2900", "ko-5355", "ko-5356", "ko-5357", "ko-1637", "ko-5358", "ko-5359", "ko-5360", "ko-5362", "ko-5363", "ko-5379", "ko-5380", "ko-5381", "ko-5385", "ko-5386", "ko-5390", "ko-5383", "ko-5392", "ko-5393", "ko-5394", "ko-0029", "ko-0030", "ko-3020", "ko-5372", "ko-5373"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work and office", ko: "회사 (hoesa)" }
+    phrases: ["ko-4445", "ko-4446", "ko-4447", "ko-4448", "ko-4449", "ko-8045", "ko-4120", "ko-8392", "ko-8391", "ko-8440"]
+    words: ["ko-2917", "ko-2916", "ko-2180", "ko-2182", "ko-1636", "ko-2210", "ko-5872", "ko-2199", "ko-2200", "ko-2203", "ko-2204", "ko-5876", "ko-0096", "ko-2340", "ko-2357", "ko-5897", "ko-5879", "ko-5878", "ko-5883", "ko-5909", "ko-2209", "ko-2208", "ko-5886"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Airport and travel", ko: "여행 (yeohaeng)" }
+    phrases: ["ko-8346", "ko-8343", "ko-8348", "ko-8349", "ko-8251", "ko-8231", "ko-8444"]
+    words: ["ko-2670", "ko-2668", "ko-5745", "ko-5746", "ko-5764", "ko-5765", "ko-5766", "ko-5767", "ko-5768", "ko-5769", "ko-6182", "ko-6169", "ko-6170", "ko-5755", "ko-5756", "ko-5757", "ko-6183", "ko-6184", "ko-5749", "ko-5741", "ko-5742", "ko-5751", "ko-6173", "ko-7312", "ko-7310", "ko-6168", "ko-6167", "ko-7304", "ko-7309", "ko-7308", "ko-5778"]
