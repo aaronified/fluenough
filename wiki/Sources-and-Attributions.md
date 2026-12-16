@@ -36,6 +36,8 @@ Fluenough stands on the work of many people who shared theirs freely. Thank you:
 | [Wikipedia](https://www.wikipedia.org) | Word frequency counted from each language's Wikipedia; phonology and culture facts | CC BY-SA 4.0 | per card or deck |
 | [Open English WordNet](https://en-word.net) | With Wiktionary, the English synonym sets that typed meanings accept ([ADR-0050](ADR-0050-English-Synonym-Sets)) | CC BY 4.0 (WordNet), CC BY-SA 4.0 (Wiktionary) | `assets/synonyms/` |
 | [Tatoeba](https://tatoeba.org) | Example sentences | CC BY 2.0 FR | per example |
+| [Wiktionary translation tables](https://en.wiktionary.org) | Dictionary entries (`src: "x"`) for words that English entries list as translations and that have no page of their own; read from kaikki's raw wiktextract dump | CC BY-SA 4.0 | per entry (the English page's `#Translations`) |
+| [Wikidata lexemes](https://www.wikidata.org/wiki/Wikidata:Lexicographical_data) | Dictionary entries (`src: "d"`) for Sumerian, Egyptian and Toki Pona: lemma, class, English glosses, transliteration | CC0 1.0 | per entry (lexeme id) |
 | [kaikki.org](https://kaikki.org) | The Wiktextract extracts the tools read | the Wiktionary licence | build time only |
 
 IndoWordNet is not used (owner, recorded in [ADR-0040](ADR-0040-Decks-Are-Cc-By-Sa)).

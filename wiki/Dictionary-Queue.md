@@ -125,3 +125,34 @@ Vietnamese, Malay and Filipino were rebuilt Latin-only (their language entries l
 - **Final (2026-12-06):** all of the above merged; tool pull requests 1 to 13 are merged (#1960 and #1963 were the last; the opt-in filters `etymology_sub`, `synonyms_script_only`, `script_form_drop` and `form_drop_rows` are in [Dictionary-Pack-Format](Dictionary-Pack-Format)). The NOTICE pronunciation line is now written only when a pack ships `ipa`, `ph` or `rd`, so about 44 packs will show a NOTICE difference on their next rebuild; none is rebuilt for that alone. Finnish ships with no cap beyond `max_forms_by_pos` (noun 21, adj 21, verb 52, pron 40, det 30) (owner decision, 2026-12-06: lookup coverage over size).
 - **Known residuals, not blocking:** Japanese and Chinese packs: about 6 Cantonese or Wu glosses, about 10 inline "(archaic)" glosses, about 9 Japanese senses the label drop missed, 35 placeholder examples (counts approximate). Not yet done app-side: the search fold mirroring the builder (kana_fold, fold_map, drop_chars, ignore_star), the `char` part-of-speech label, Urdu and Persian letter sets for the alphabet rail, and the "More about this word" link.
 - **Tool gaps open at the time of writing (the first-list session owned the tools; some are closed by the tool pull requests above):** Jyutping in etymology text and syn lists; per-entry hf removal and script_forms rejecting U+2FF0–2FFF; 積 reaching 仄, 則 and 唧 via forms.
+
+
+## Session 2026-12-16 (owner: "double check if dictionary is available everywhere ... where thin, check for alternative open sources")
+
+Audit: 66 packs, 34 languages without one. Two sources added by tool PRs #2115 and #2121 (Wiktionary translation tables `x`, Wikidata lexemes `d`; see [Dictionary-Pack-Format](Dictionary-Pack-Format)); the raw wiktextract dump (kaikki `raw-wiktextract-data.jsonl.gz`) also gave languages with no per-language extract. Pack PRs: #2116 (thin) and #2117 (new).
+
+| Pack | Before | After | Note |
+|---|---|---|---|
+| kn | 2,298 | 3,599 | the kaikki Kannada extract itself has only 2,747 records |
+| ne | 1,753 | 2,862 | |
+| or | 1,960 | 2,646 | |
+| sd | 1,183 | 1,622 | |
+| ks | 1,487 | 1,765 | |
+| kok | 1,135 | 1,226 | |
+| sat | 852 | 881 | |
+| ps | 1,359 | 4,398 | |
+| ha | 1,686 | 1,963 | |
+| so | 966 | 1,456 | |
+| qu | 2,231 | 2,894 | |
+| lus | 742 | 868 | |
+| mag | 17 | 17 | Kaithi headwords, not a listed script |
+| arc | 1,874 | 2,068 | |
+| gmy | 329 | 333 | |
+| sux | 792 | 8,134 | 7,305 Wikidata lexemes (cuneiform, Latin transliteration in `rd`) |
+| New: mai 155, awa 100, bgc 224, brx 66, doi 41, gbm 57, bho 462 (translation tables only), kha 232, tcy 296, mni 620 (Meitei Mayek), tok 168 (Wikidata), egy 8,297 (Wikidata, hieroglyph lemmas) | | | no IPA engine for these |
+
+Still without a pack: `hne` (19 + 4 records), `kfy` (15 + 4): too few. `raj`, `gom`, `isv`, `jbo`, `pli`, `qap`, `vsn`, `qgh`, `qgk`, `ine` additions: unchanged (see rows). Not applicable: en, ipa, qbe, qmo, ins, ase; the fictional languages dropped for licence reasons (tlh, sjn, qya, qdo, qhv).
+
+Not used: DSAL dictionaries (Kittel's Kannada-English text there is the 1968-71 revised edition, no open licence stated); FreeDict and Apertium (hosts refused from the build environment); public-domain scans on archive.org (Indic-script OCR is not reliable enough, never guessed). Wikidata lexemes add under 300 words for the thin Indic languages (kn 29, ne 23, or 286 with few English glosses), so only sux, egy and tok use them.
+
+Known limits of `x` entries: a translation table pairs a word with the English page's sense, so a few pairs are wrong (kn ಅಂಡಾಶಯ glossed "scrotum"); parts of speech follow the English entry; they have no forms. Native review would help for kn, ne, ps, or.
