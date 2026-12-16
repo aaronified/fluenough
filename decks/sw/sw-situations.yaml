@@ -1,0 +1,61 @@
+# Swahili's situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Swahili deck, so progress, audio and notes are the card's own.
+# Draft: the choice of cards needs a Swahili reviewer. Built only from cards that exist
+# (Wiktionary and Tatoeba sourced); phrases are few because the course has few whole phrases.
+schema: 1
+id: sw-situations
+name: "Swahili situations"
+kind: situations
+language: { code: sw, iso639_3: swh, name: Swahili, script: latin, tts: sw-KE, icon: "Sw" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Swahili speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["sw-0011", "sw-0012", "sw-0013", "sw-0014", "sw-0015", "sw-0016", "sw-0017", "sw-0018", "sw-0019", "sw-0020", "sw-0030", "sw-0021", "sw-0022", "sw-0023", "sw-0024", "sw-0025", "sw-0029"]
+    words: ["sw-0001", "sw-0002", "sw-1308", "sw-6167"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["sw-0026", "sw-0027", "sw-7057", "sw-7041"]
+    words: ["sw-2567", "sw-2560", "sw-2490", "sw-2491", "sw-2492", "sw-2493", "sw-2499", "sw-2500", "sw-2501", "sw-5450", "sw-5475", "sw-2566", "sw-2010", "sw-1726", "sw-1727"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Bus and train" }
+    phrases: ["sw-7162", "sw-7057", "sw-7159"]
+    words: ["sw-2561", "sw-2562", "sw-2738", "sw-2740", "sw-5449", "sw-5452", "sw-5455", "sw-5448", "sw-5466", "sw-5477", "sw-2563", "sw-2564", "sw-5463", "sw-5467", "sw-2568", "sw-5480", "sw-5450"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    words: ["sw-2713", "sw-2841", "sw-2798", "sw-2848", "sw-6193", "sw-6184", "sw-1383", "sw-2853", "sw-2854", "sw-1661", "sw-5452", "sw-2849"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["sw-0026", "sw-7041"]
+    words: ["sw-2421", "sw-2420", "sw-2422", "sw-2423", "sw-2424", "sw-5081", "sw-2426", "sw-2427", "sw-2703", "sw-2704", "sw-1667", "sw-1668", "sw-1669", "sw-5096", "sw-5094", "sw-5093", "sw-6222", "sw-5084", "sw-5083"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["sw-7085", "sw-7091", "sw-7083", "sw-7089"]
+    words: ["sw-5159", "sw-5160", "sw-5161", "sw-2159", "sw-2714", "sw-2280", "sw-0005", "sw-2360", "sw-2361", "sw-2358", "sw-2350", "sw-2351", "sw-2283", "sw-2285", "sw-2284", "sw-2281", "sw-2282", "sw-2316", "sw-2325", "sw-2323", "sw-2324", "sw-1650", "sw-1651"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    words: ["sw-2149", "sw-2705", "sw-2706", "sw-5131", "sw-5121", "sw-5122", "sw-5124", "sw-5119", "sw-5120", "sw-5123", "sw-5126", "sw-5127", "sw-5128", "sw-5129", "sw-5130", "sw-5153", "sw-5125", "sw-2631", "sw-2644", "sw-2637", "sw-5141"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["sw-0028"]
+    words: ["sw-5204", "sw-5211", "sw-5210", "sw-6701", "sw-6118", "sw-5061", "sw-6703", "sw-6704", "sw-6702", "sw-5212", "sw-2705", "sw-6708", "sw-6714", "sw-5207", "sw-5208"]
+  - id: "post-bank"
+    icon: "post"
+    title: { en: "Post and bank" }
+    phrases: ["sw-7051"]
+    words: ["sw-2712", "sw-6203", "sw-6202", "sw-0815", "sw-2711", "sw-6200", "sw-5084", "sw-5083", "sw-5082", "sw-6222", "sw-6210", "sw-6211", "sw-6216"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["sw-7078"]
+    words: ["sw-2140", "sw-2142", "sw-2146", "sw-2147", "sw-2141", "sw-2145", "sw-5576", "sw-5577", "sw-2144", "sw-5588", "sw-2143"]
