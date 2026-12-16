@@ -1,0 +1,105 @@
+# Layer for ko-proverbs-1: each saying's English gloss from its Wiktionary entry, the entry's literal quotation, and Wiktionary glosses of its words.
+schema: 1
+id: "ko-en-proverbs-1"
+kind: "layer"
+core: "ko-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+description: "12 Korean sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives it, its literal rendering. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ko-8600":
+    native: "\"not knowing is the cure/medicine\"; ignorance is bliss"
+    bases:
+      "모르는": "to not know, to be ignorant of"
+      "것이": "thing; something; that which; what; used to designate any object, action, or phenomenon, forming noun phrases."
+      "약이다": "drug; medicine"
+  "ko-8601":
+    native: "folly to be wise, ignorance is bliss."
+    notes:
+      "literal": "Literally, \"Knowledge is evil\"."
+    bases:
+      "아는": "to know, understand (to have information or knowledge about an object or situation through education, experience, thoughts, etc.)"
+      "것이": "thing; something; that which; what; used to designate any object, action, or phenomenon, forming noun phrases."
+      "탈": "mishap, trouble; accident"
+  "ko-8602":
+    native: "a stitch in time saves nine."
+    notes:
+      "literal": "Literally, \"What could have been stopped using a short-handled hoe is now being stopped with a shovel\"."
+    bases:
+      "호미로": "hoe"
+      "막을": "to stop up"
+      "것을": "thing; something; that which; what; used to designate any object, action, or phenomenon, forming noun phrases."
+      "가래로": "spade"
+      "막는다": "to stop up"
+  "ko-8603":
+    native: "empty vessels make the most sound, that is, \"noisy, opinionated people are often stupid.\""
+    bases:
+      "빈": "to be empty (in general)"
+      "수레가": "cart, carriage, wheelbarrow"
+      "요란하다": "be noisy, loud"
+  "ko-8604":
+    native: "time and tide wait for no man"
+    bases:
+      "세월은": "time"
+      "사람을": "human being, person"
+      "기다려": "to wait for, to await"
+      "주지": "to give"
+      "않는다": "auxiliary adjective used to negate the clause to which the main adjective belongs"
+  "ko-8605":
+    native: "As you sow, so shall you reap."
+    notes:
+      "literal": "Literally, “If you plant soybeans, you get soybeans. If you plant red beans, you get red beans”."
+    bases:
+      "콩": "soybean"
+      "심은": "To plant, sow (seed or plants)"
+      "데": "place"
+      "나고": "to be born"
+      "팥": "the red bean or azuki bean, Vigna angularis."
+      "난다": "to be born"
+  "ko-8606":
+    native: "Watch what you say; be careful of what you say; if you say something bad, it might come true"
+    notes:
+      "literal": "Literally, \"words become seeds\"."
+    bases:
+      "말이": "speech"
+      "씨가": "seed, kernel"
+      "된다": "to become"
+  "ko-8607":
+    native: "the grass is always greener on the other side"
+    notes:
+      "literal": "Literally, \"the shaman from far away is more skilled\"."
+    bases:
+      "먼": "to be far"
+      "무당이": "shaman; priest of Korean shamanism, the indigenous religion of the country"
+      "용하다": "to be skilled, to be excellent (especially of a shaman)"
+  "ko-8609":
+    native: "the dogs bark, but the caravan goes on"
+    notes:
+      "literal": "Literally, \"The dog(s) bark(s), but the train speeds on\"."
+    bases:
+      "개가": "dog"
+      "짖어도": "to bark, to howl, to roar"
+      "기차는": "train"
+      "달린다": "to run, to ride (a horse, etc.)"
+  "ko-8610":
+    native: "People like to talk behind the backs of others; people like to speak badly of others"
+    notes:
+      "literal": "Literally, \"When he is not present, even His Majesty is spoken badly of\"."
+    bases:
+      "없는": "to have none; (to be) lacking; (to be) nonexistent"
+      "자리에서는": "space, place, site (occupied by something or someone)"
+      "나라님": "king; monarch"
+      "욕도": "abuse, insulting remark"
+      "한다": "to do; used to vaguely refer to almost any action, in particular"
+  "ko-8611":
+    native: "old habits die hard"
+    notes:
+      "literal": "Literally, \"a habit at the age of three continues to eighty\"."
+    bases:
+      "세": "three (before a noun or classifier)"
+      "살": "years of age (of a person) (takes native numerals)"
+      "버릇": "habit (action done on a regular basis)"
+      "여든까지": "eighty"
+      "간다": "to go"
