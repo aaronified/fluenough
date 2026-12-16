@@ -1,0 +1,33 @@
+schema: 1
+id: "ko-en-grammar-eul-su-isseoyo"
+kind: "layer"
+core: "ko-grammar-eul-su-isseoyo"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "-을 수 있어요 (-eul su isseoyo): can"
+description: "15 verbs with the forms this lesson teaches. Sources: the en.wiktionary.org entries -을 수 있다 (-eul su itda) and -을 수 없다 (-eul su eopda) and the conjugation tables of the verbs, of 있다 (itda) and of 없다 (eopda). Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "-을 수 있어요 (-eul su isseoyo): can"
+  slot_name: "form"
+  slots:
+    "det": "the stem with -을 (-eul) or -ㄹ (-l)"
+    "can": "\"can ...\": the stem with -을 (-eul) or -ㄹ (-l), then 수 (su) and 있어요 (isseoyo)"
+    "cannot": "\"cannot ...\": the stem with -을 (-eul) or -ㄹ (-l), then 수 (su) and 없어요 (eopseoyo)"
+  entries:
+    "gada": "to go"
+    "oda": "to come (to move towards the speaker)"
+    "boda": "to see, to look at, to watch (to perceive with the eyes)"
+    "sada": "to buy, to purchase"
+    "jada": "to sleep"
+    "meokda": "to eat, drink, have, consume (food or liquid)"
+    "ikda": "to read"
+    "anda": "to sit, to squat"
+    "chatda": "to search, to look for"
+    "ipda": "to wear, to put on (clothes)"
+    "masida": "to drink"
+    "swida": "to rest, to break, to relax, to take a rest"
+    "gidarida": "to wait for, to await"
+    "gongbuhada": "to study"
+    "ilhada": "to work, to do one's job; to labor"
+  notes: "Wiktionary glosses -을 수 있다 (-eul su itda) \"can; to be able to; to be possible\" with the example 아무나 올 수 있어요 (amuna ol su isseoyo) \"Anyone can come.\", and -을 수 없다 (-eul su eopda) \"cannot; to be able to; to be impossible\" with 운전 할 수 없어요 (unjeon hal su eopseoyo) \"I can't drive.\" It breaks the ending into -을 (-eul, the irrealis adnominal suffix), 수 (su, \"way\") and 있다 (itda, \"to exist\") or 없다 (eopda, \"to not exist\"). The future determiner of every verb, -을 (-eul) after a consonant or -ㄹ (-l) after a vowel, is copied from Wiktionary's table, then 수 (su) and the polite form of 있다 (itda) or 없다 (eopda) from their tables. Wiktionary lists 못 (mot) as a synonym of -을 수 없다 (-eul su eopda)."

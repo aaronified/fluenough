@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entry -으려고 (-euryeogo; alternative -려고 after a vowel or ㄹ) and the conjugation tables of the verbs (the "motive form") and of 하다. Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-euryeogo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ryeogo", "intend"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "ryeogo": "가려고"
+        "intend": "가려고 해요"
+      readings:
+        "ryeogo": "garyeogo"
+        "intend": "garyeogo haeyo"
+      ipas:
+        "ryeogo": "kaɾjʌko"
+        "intend": "kaɾjʌko hejo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "ryeogo": "오려고"
+        "intend": "오려고 해요"
+      readings:
+        "ryeogo": "oryeogo"
+        "intend": "oryeogo haeyo"
+      ipas:
+        "ryeogo": "oɾjʌko"
+        "intend": "oɾjʌko hejo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "ryeogo": "보려고"
+        "intend": "보려고 해요"
+      readings:
+        "ryeogo": "boryeogo"
+        "intend": "boryeogo haeyo"
+      ipas:
+        "ryeogo": "poɾjʌko"
+        "intend": "poɾjʌko hejo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "ryeogo": "사려고"
+        "intend": "사려고 해요"
+      readings:
+        "ryeogo": "saryeogo"
+        "intend": "saryeogo haeyo"
+      ipas:
+        "ryeogo": "saɾjʌko"
+        "intend": "saɾjʌko hejo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "ryeogo": "자려고"
+        "intend": "자려고 해요"
+      readings:
+        "ryeogo": "jaryeogo"
+        "intend": "jaryeogo haeyo"
+      ipas:
+        "ryeogo": "tɕaɾjʌko"
+        "intend": "tɕaɾjʌko hejo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "ryeogo": "먹으려고"
+        "intend": "먹으려고 해요"
+      readings:
+        "ryeogo": "meogeuryeogo"
+        "intend": "meogeuryeogo haeyo"
+      ipas:
+        "ryeogo": "mʌkɯɾjʌko"
+        "intend": "mʌkɯɾjʌko hejo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "ryeogo": "읽으려고"
+        "intend": "읽으려고 해요"
+      readings:
+        "ryeogo": "ilgeuryeogo"
+        "intend": "ilgeuryeogo haeyo"
+      ipas:
+        "ryeogo": "ilkɯɾjʌko"
+        "intend": "ilkɯɾjʌko hejo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "ryeogo": "앉으려고"
+        "intend": "앉으려고 해요"
+      readings:
+        "ryeogo": "anjeuryeogo"
+        "intend": "anjeuryeogo haeyo"
+      ipas:
+        "ryeogo": "antɕɯɾjʌko"
+        "intend": "antɕɯɾjʌko hejo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "ryeogo": "찾으려고"
+        "intend": "찾으려고 해요"
+      readings:
+        "ryeogo": "chajeuryeogo"
+        "intend": "chajeuryeogo haeyo"
+      ipas:
+        "ryeogo": "tɕʰatɕɯɾjʌko"
+        "intend": "tɕʰatɕɯɾjʌko hejo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "ryeogo": "입으려고"
+        "intend": "입으려고 해요"
+      readings:
+        "ryeogo": "ibeuryeogo"
+        "intend": "ibeuryeogo haeyo"
+      ipas:
+        "ryeogo": "ipɯɾjʌko"
+        "intend": "ipɯɾjʌko hejo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "ryeogo": "마시려고"
+        "intend": "마시려고 해요"
+      readings:
+        "ryeogo": "masiryeogo"
+        "intend": "masiryeogo haeyo"
+      ipas:
+        "ryeogo": "masiɾjʌko"
+        "intend": "masiɾjʌko hejo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "ryeogo": "쉬려고"
+        "intend": "쉬려고 해요"
+      readings:
+        "ryeogo": "swiryeogo"
+        "intend": "swiryeogo haeyo"
+      ipas:
+        "ryeogo": "swiɾjʌko"
+        "intend": "swiɾjʌko hejo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "ryeogo": "기다리려고"
+        "intend": "기다리려고 해요"
+      readings:
+        "ryeogo": "gidariryeogo"
+        "intend": "gidariryeogo haeyo"
+      ipas:
+        "ryeogo": "kitaɾiɾjʌko"
+        "intend": "kitaɾiɾjʌko hejo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "ryeogo": "공부하려고"
+        "intend": "공부하려고 해요"
+      readings:
+        "ryeogo": "gongbuharyeogo"
+        "intend": "gongbuharyeogo haeyo"
+      ipas:
+        "ryeogo": "koŋpuhaɾjʌko"
+        "intend": "koŋpuhaɾjʌko hejo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "ryeogo": "일하려고"
+        "intend": "일하려고 해요"
+      readings:
+        "ryeogo": "ilharyeogo"
+        "intend": "ilharyeogo haeyo"
+      ipas:
+        "ryeogo": "ilhaɾjʌko"
+        "intend": "ilhaɾjʌko hejo"

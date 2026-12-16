@@ -1,0 +1,251 @@
+# Sources read: the en.wiktionary.org entries -을 것 같다 (-eul geot gatda), 같다 (gatda) and the conjugation tables of the verbs (the determiners) and of 같다; Wiktionary example sentences (entries 하다, 쓰다). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-geot-gatayo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["past", "present", "future"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "past": "간 것 같아요"
+        "present": "가는 것 같아요"
+        "future": "갈 것 같아요"
+      readings:
+        "past": "gan geot gatayo"
+        "present": "ganeun geot gatayo"
+        "future": "gal geot gatayo"
+      ipas:
+        "past": "kan kʌt katʰajo"
+        "present": "kanɯn kʌt katʰajo"
+        "future": "kal kʌt katʰajo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "past": "온 것 같아요"
+        "present": "오는 것 같아요"
+        "future": "올 것 같아요"
+      readings:
+        "past": "on geot gatayo"
+        "present": "oneun geot gatayo"
+        "future": "ol geot gatayo"
+      ipas:
+        "past": "on kʌt katʰajo"
+        "present": "onɯn kʌt katʰajo"
+        "future": "ol kʌt katʰajo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "past": "본 것 같아요"
+        "present": "보는 것 같아요"
+        "future": "볼 것 같아요"
+      readings:
+        "past": "bon geot gatayo"
+        "present": "boneun geot gatayo"
+        "future": "bol geot gatayo"
+      ipas:
+        "past": "pon kʌt katʰajo"
+        "present": "ponɯn kʌt katʰajo"
+        "future": "pol kʌt katʰajo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "past": "산 것 같아요"
+        "present": "사는 것 같아요"
+        "future": "살 것 같아요"
+      readings:
+        "past": "san geot gatayo"
+        "present": "saneun geot gatayo"
+        "future": "sal geot gatayo"
+      ipas:
+        "past": "san kʌt katʰajo"
+        "present": "sanɯn kʌt katʰajo"
+        "future": "sal kʌt katʰajo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "past": "잔 것 같아요"
+        "present": "자는 것 같아요"
+        "future": "잘 것 같아요"
+      readings:
+        "past": "jan geot gatayo"
+        "present": "janeun geot gatayo"
+        "future": "jal geot gatayo"
+      ipas:
+        "past": "tɕan kʌt katʰajo"
+        "present": "tɕanɯn kʌt katʰajo"
+        "future": "tɕal kʌt katʰajo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "past": "먹은 것 같아요"
+        "present": "먹는 것 같아요"
+        "future": "먹을 것 같아요"
+      readings:
+        "past": "meogeun geot gatayo"
+        "present": "meongneun geot gatayo"
+        "future": "meogeul geot gatayo"
+      ipas:
+        "past": "mʌkɯn kʌt katʰajo"
+        "present": "mʌŋnɯn kʌt katʰajo"
+        "future": "mʌkɯl kʌt katʰajo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "past": "읽은 것 같아요"
+        "present": "읽는 것 같아요"
+        "future": "읽을 것 같아요"
+      readings:
+        "past": "ilgeun geot gatayo"
+        "present": "ingneun geot gatayo"
+        "future": "ilgeul geot gatayo"
+      ipas:
+        "past": "ilkɯn kʌt katʰajo"
+        "present": "iŋnɯn kʌt katʰajo"
+        "future": "ilkɯl kʌt katʰajo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "past": "앉은 것 같아요"
+        "present": "앉는 것 같아요"
+        "future": "앉을 것 같아요"
+      readings:
+        "past": "anjeun geot gatayo"
+        "present": "anneun geot gatayo"
+        "future": "anjeul geot gatayo"
+      ipas:
+        "past": "antɕɯn kʌt katʰajo"
+        "present": "annɯn kʌt katʰajo"
+        "future": "antɕɯl kʌt katʰajo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "past": "찾은 것 같아요"
+        "present": "찾는 것 같아요"
+        "future": "찾을 것 같아요"
+      readings:
+        "past": "chajeun geot gatayo"
+        "present": "channeun geot gatayo"
+        "future": "chajeul geot gatayo"
+      ipas:
+        "past": "tɕʰatɕɯn kʌt katʰajo"
+        "present": "tɕʰannɯn kʌt katʰajo"
+        "future": "tɕʰatɕɯl kʌt katʰajo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "past": "입은 것 같아요"
+        "present": "입는 것 같아요"
+        "future": "입을 것 같아요"
+      readings:
+        "past": "ibeun geot gatayo"
+        "present": "imneun geot gatayo"
+        "future": "ibeul geot gatayo"
+      ipas:
+        "past": "ipɯn kʌt katʰajo"
+        "present": "imnɯn kʌt katʰajo"
+        "future": "ipɯl kʌt katʰajo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "past": "마신 것 같아요"
+        "present": "마시는 것 같아요"
+        "future": "마실 것 같아요"
+      readings:
+        "past": "masin geot gatayo"
+        "present": "masineun geot gatayo"
+        "future": "masil geot gatayo"
+      ipas:
+        "past": "masin kʌt katʰajo"
+        "present": "masinɯn kʌt katʰajo"
+        "future": "masil kʌt katʰajo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "past": "쉰 것 같아요"
+        "present": "쉬는 것 같아요"
+        "future": "쉴 것 같아요"
+      readings:
+        "past": "swin geot gatayo"
+        "present": "swineun geot gatayo"
+        "future": "swil geot gatayo"
+      ipas:
+        "past": "swin kʌt katʰajo"
+        "present": "swinɯn kʌt katʰajo"
+        "future": "swil kʌt katʰajo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "past": "기다린 것 같아요"
+        "present": "기다리는 것 같아요"
+        "future": "기다릴 것 같아요"
+      readings:
+        "past": "gidarin geot gatayo"
+        "present": "gidarineun geot gatayo"
+        "future": "gidaril geot gatayo"
+      ipas:
+        "past": "kitaɾin kʌt katʰajo"
+        "present": "kitaɾinɯn kʌt katʰajo"
+        "future": "kitaɾil kʌt katʰajo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "past": "공부한 것 같아요"
+        "present": "공부하는 것 같아요"
+        "future": "공부할 것 같아요"
+      readings:
+        "past": "gongbuhan geot gatayo"
+        "present": "gongbuhaneun geot gatayo"
+        "future": "gongbuhal geot gatayo"
+      ipas:
+        "past": "koŋpuhan kʌt katʰajo"
+        "present": "koŋpuhanɯn kʌt katʰajo"
+        "future": "koŋpuhal kʌt katʰajo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "past": "일한 것 같아요"
+        "present": "일하는 것 같아요"
+        "future": "일할 것 같아요"
+      readings:
+        "past": "ilhan geot gatayo"
+        "present": "ilhaneun geot gatayo"
+        "future": "ilhal geot gatayo"
+      ipas:
+        "past": "ilhan kʌt katʰajo"
+        "present": "ilhanɯn kʌt katʰajo"
+        "future": "ilhal kʌt katʰajo"

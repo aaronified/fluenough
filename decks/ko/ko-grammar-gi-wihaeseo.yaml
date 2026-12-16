@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entries 위하다 (wihada, "to do for the sake of"; usage notes on 하기 위하여), -기 (-gi) and the conjugation tables of the verbs (the -기 form). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-gi-wihaeseo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["gi", "purpose"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "gi": "가기"
+        "purpose": "가기 위해서"
+      readings:
+        "gi": "gagi"
+        "purpose": "gagi wihaeseo"
+      ipas:
+        "gi": "kaki"
+        "purpose": "kaki wihesʌ"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "gi": "오기"
+        "purpose": "오기 위해서"
+      readings:
+        "gi": "ogi"
+        "purpose": "ogi wihaeseo"
+      ipas:
+        "gi": "oki"
+        "purpose": "oki wihesʌ"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "gi": "보기"
+        "purpose": "보기 위해서"
+      readings:
+        "gi": "bogi"
+        "purpose": "bogi wihaeseo"
+      ipas:
+        "gi": "poki"
+        "purpose": "poki wihesʌ"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "gi": "사기"
+        "purpose": "사기 위해서"
+      readings:
+        "gi": "sagi"
+        "purpose": "sagi wihaeseo"
+      ipas:
+        "gi": "saki"
+        "purpose": "saki wihesʌ"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "gi": "자기"
+        "purpose": "자기 위해서"
+      readings:
+        "gi": "jagi"
+        "purpose": "jagi wihaeseo"
+      ipas:
+        "gi": "tɕaki"
+        "purpose": "tɕaki wihesʌ"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "gi": "먹기"
+        "purpose": "먹기 위해서"
+      readings:
+        "gi": "meokgi"
+        "purpose": "meokgi wihaeseo"
+      ipas:
+        "gi": "mʌkk͈i"
+        "purpose": "mʌkk͈i wihesʌ"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "gi": "읽기"
+        "purpose": "읽기 위해서"
+      readings:
+        "gi": "ikgi"
+        "purpose": "ikgi wihaeseo"
+      ipas:
+        "gi": "ikk͈i"
+        "purpose": "ikk͈i wihesʌ"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "gi": "앉기"
+        "purpose": "앉기 위해서"
+      readings:
+        "gi": "angi"
+        "purpose": "angi wihaeseo"
+      ipas:
+        "gi": "anki"
+        "purpose": "anki wihesʌ"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "gi": "찾기"
+        "purpose": "찾기 위해서"
+      readings:
+        "gi": "chatgi"
+        "purpose": "chatgi wihaeseo"
+      ipas:
+        "gi": "tɕʰatk͈i"
+        "purpose": "tɕʰatk͈i wihesʌ"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "gi": "입기"
+        "purpose": "입기 위해서"
+      readings:
+        "gi": "ipgi"
+        "purpose": "ipgi wihaeseo"
+      ipas:
+        "gi": "ipk͈i"
+        "purpose": "ipk͈i wihesʌ"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "gi": "마시기"
+        "purpose": "마시기 위해서"
+      readings:
+        "gi": "masigi"
+        "purpose": "masigi wihaeseo"
+      ipas:
+        "gi": "masiki"
+        "purpose": "masiki wihesʌ"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "gi": "쉬기"
+        "purpose": "쉬기 위해서"
+      readings:
+        "gi": "swigi"
+        "purpose": "swigi wihaeseo"
+      ipas:
+        "gi": "swiki"
+        "purpose": "swiki wihesʌ"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "gi": "기다리기"
+        "purpose": "기다리기 위해서"
+      readings:
+        "gi": "gidarigi"
+        "purpose": "gidarigi wihaeseo"
+      ipas:
+        "gi": "kitaɾiki"
+        "purpose": "kitaɾiki wihesʌ"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "gi": "공부하기"
+        "purpose": "공부하기 위해서"
+      readings:
+        "gi": "gongbuhagi"
+        "purpose": "gongbuhagi wihaeseo"
+      ipas:
+        "gi": "koŋpuhaki"
+        "purpose": "koŋpuhaki wihesʌ"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "gi": "일하기"
+        "purpose": "일하기 위해서"
+      readings:
+        "gi": "ilhagi"
+        "purpose": "ilhagi wihaeseo"
+      ipas:
+        "gi": "ilhaki"
+        "purpose": "ilhaki wihesʌ"

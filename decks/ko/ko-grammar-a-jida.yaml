@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entry 지다 (jida; auxiliary "to become, to get", turns adjectives into processive verbs) and the conjugation tables of the adjectives and of 지다; en.wikipedia.org Korean grammar (supporting verbs). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-a-jida"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["inf", "become"]
+  entries:
+    - lemma: "예쁘다"
+      key: "yeppeuda"
+      reading: "yeppeuda"
+      ipa: "jep͈ɯta"
+      forms:
+        "inf": "예뻐"
+        "become": "예뻐져요"
+      readings:
+        "inf": "yeppeo"
+        "become": "yeppeojyeoyo"
+      ipas:
+        "inf": "jep͈ʌ"
+        "become": "jep͈ʌtɕjʌjo"
+    - lemma: "크다"
+      key: "keuda"
+      reading: "keuda"
+      ipa: "kʰɯta"
+      forms:
+        "inf": "커"
+        "become": "커져요"
+      readings:
+        "inf": "keo"
+        "become": "keojyeoyo"
+      ipas:
+        "inf": "kʰʌ"
+        "become": "kʰʌtɕjʌjo"
+    - lemma: "작다"
+      key: "jakda"
+      reading: "jakda"
+      ipa: "tɕakt͈a"
+      forms:
+        "inf": "작아"
+        "become": "작아져요"
+      readings:
+        "inf": "jaga"
+        "become": "jagajyeoyo"
+      ipas:
+        "inf": "tɕaka"
+        "become": "tɕakatɕjʌjo"
+    - lemma: "좋다"
+      key: "jota"
+      reading: "jota"
+      ipa: "tɕotʰa"
+      forms:
+        "inf": "좋아"
+        "become": "좋아져요"
+      readings:
+        "inf": "joa"
+        "become": "joajyeoyo"
+      ipas:
+        "inf": "tɕoa"
+        "become": "tɕoatɕjʌjo"
+    - lemma: "많다"
+      key: "manta"
+      reading: "manta"
+      ipa: "mantʰa"
+      forms:
+        "inf": "많아"
+        "become": "많아져요"
+      readings:
+        "inf": "mana"
+        "become": "manajyeoyo"
+      ipas:
+        "inf": "mana"
+        "become": "manatɕjʌjo"
+    - lemma: "적다"
+      key: "jeokda"
+      reading: "jeokda"
+      ipa: "tɕʌkt͈a"
+      forms:
+        "inf": "적어"
+        "become": "적어져요"
+      readings:
+        "inf": "jeogeo"
+        "become": "jeogeojyeoyo"
+      ipas:
+        "inf": "tɕʌkʌ"
+        "become": "tɕʌkʌtɕjʌjo"
+    - lemma: "맑다"
+      key: "makda"
+      reading: "makda"
+      ipa: "makt͈a"
+      forms:
+        "inf": "맑아"
+        "become": "맑아져요"
+      readings:
+        "inf": "malga"
+        "become": "malgajyeoyo"
+      ipas:
+        "inf": "malka"
+        "become": "malkatɕjʌjo"
+    - lemma: "깊다"
+      key: "gipda"
+      reading: "gipda"
+      ipa: "kipt͈a"
+      forms:
+        "inf": "깊어"
+        "become": "깊어져요"
+      readings:
+        "inf": "gipeo"
+        "become": "gipeojyeoyo"
+      ipas:
+        "inf": "kipʰʌ"
+        "become": "kipʰʌtɕjʌjo"
+    - lemma: "넓다"
+      key: "neolda"
+      reading: "neolda"
+      ipa: "nʌlta"
+      forms:
+        "inf": "넓어"
+        "become": "넓어져요"
+      readings:
+        "inf": "neolbeo"
+        "become": "neolbeojyeoyo"
+      ipas:
+        "inf": "nʌlpʌ"
+        "become": "nʌlpʌtɕjʌjo"
+    - lemma: "좁다"
+      key: "jopda"
+      reading: "jopda"
+      ipa: "tɕopt͈a"
+      forms:
+        "inf": "좁아"
+        "become": "좁아져요"
+      readings:
+        "inf": "joba"
+        "become": "jobajyeoyo"
+      ipas:
+        "inf": "tɕopa"
+        "become": "tɕopatɕjʌjo"
+    - lemma: "깨끗하다"
+      key: "kkaekkeutada"
+      reading: "kkaekkeutada"
+      ipa: "k͈ek͈ɯtʰata"
+      forms:
+        "inf": "깨끗해"
+        "become": "깨끗해져요"
+      readings:
+        "inf": "kkaekkeutae"
+        "become": "kkaekkeutaejyeoyo"
+      ipas:
+        "inf": "k͈ek͈ɯtʰe"
+        "become": "k͈ek͈ɯtʰetɕjʌjo"
+    - lemma: "조용하다"
+      key: "joyonghada"
+      reading: "joyonghada"
+      ipa: "tɕojoŋhata"
+      forms:
+        "inf": "조용해"
+        "become": "조용해져요"
+      readings:
+        "inf": "joyonghae"
+        "become": "joyonghaejyeoyo"
+      ipas:
+        "inf": "tɕojoŋhe"
+        "become": "tɕojoŋhetɕjʌjo"
+    - lemma: "따뜻하다"
+      key: "ttatteutada"
+      reading: "ttatteutada"
+      ipa: "t͈at͈ɯtʰata"
+      forms:
+        "inf": "따뜻해"
+        "become": "따뜻해져요"
+      readings:
+        "inf": "ttatteutae"
+        "become": "ttatteutaejyeoyo"
+      ipas:
+        "inf": "t͈at͈ɯtʰe"
+        "become": "t͈at͈ɯtʰetɕjʌjo"
+    - lemma: "시원하다"
+      key: "siwonhada"
+      reading: "siwonhada"
+      ipa: "siwʌnhata"
+      forms:
+        "inf": "시원해"
+        "become": "시원해져요"
+      readings:
+        "inf": "siwonhae"
+        "become": "siwonhaejyeoyo"
+      ipas:
+        "inf": "siwʌnhe"
+        "become": "siwʌnhetɕjʌjo"
+    - lemma: "길다"
+      key: "gilda"
+      reading: "gilda"
+      ipa: "kilta"
+      forms:
+        "inf": "길어"
+        "become": "길어져요"
+      readings:
+        "inf": "gireo"
+        "become": "gireojyeoyo"
+      ipas:
+        "inf": "kiɾʌ"
+        "become": "kiɾʌtɕjʌjo"

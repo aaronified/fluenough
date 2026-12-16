@@ -1,0 +1,33 @@
+schema: 1
+id: "ko-en-grammar-geot-gatayo"
+kind: "layer"
+core: "ko-grammar-geot-gatayo"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "-ㄹ 것 같아요 (-l geot gatayo): it seems that"
+description: "15 verbs with the forms this lesson teaches. Sources: the en.wiktionary.org entries -을 것 같다 (-eul geot gatda) and 같다 (gatda) and the conjugation tables of the verbs and of 같다 (gatda). Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "-ㄹ 것 같아요 (-l geot gatayo): it seems that"
+  slot_name: "form"
+  slots:
+    "past": "\"it seems (he) did ...\": the past determiner, then 것 (geot) and 같아요 (gatayo)"
+    "present": "\"it seems (he) does ...\": the present determiner, then 것 (geot) and 같아요 (gatayo)"
+    "future": "\"it seems (he) will ...\": the future determiner, then 것 (geot) and 같아요 (gatayo)"
+  entries:
+    "gada": "to go"
+    "oda": "to come (to move towards the speaker)"
+    "boda": "to see, to look at, to watch (to perceive with the eyes)"
+    "sada": "to buy, to purchase"
+    "jada": "to sleep"
+    "meokda": "to eat, drink, have, consume (food or liquid)"
+    "ikda": "to read"
+    "anda": "to sit, to squat"
+    "chatda": "to search, to look for"
+    "ipda": "to wear, to put on (clothes)"
+    "masida": "to drink"
+    "swida": "to rest, to break, to relax, to take a rest"
+    "gidarida": "to wait for, to await"
+    "gongbuhada": "to study"
+    "ilhada": "to work, to do one's job; to labor"
+  notes: "Wiktionary glosses -을 것 같다 (-eul geot gatda) \"to feel like; to feel that; to think (expresses an assumption, guess, or supposition)\": 이 나무는 쓰러질 것 같았습니다 (i namuneun sseureojil geot gatatseumnida) \"It seemed this tree would fall down some day.\" Its entry 같다 (gatda) says \"to be something that one can guess, predict\": 비가 올 것 같다 (biga ol geot gatda) \"It looks like it will rain.\" Wiktionary's examples show the past and present determiners too: 내가 남친한테 너무 나쁘게 한 것 같다 (naega namchinhante neomu nappeuge han geot gatda) \"I feel I treated my boyfriend too badly.\" and 돈을 너무 많이 쓰는 것 같지 않아 (doneul neomu mani sseuneun geot gatji ana)? \"Don't you think you are spending a bit too much money?\" The determiner of each verb is copied from its Wiktionary table, then 것 (geot) and the polite form of 같다 (gatda) from its table."

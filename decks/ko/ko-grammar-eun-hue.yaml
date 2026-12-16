@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entry 후 (hu, "after"; the example 먹은 후) and the conjugation tables of the verbs (the past determiner). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-eun-hue"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["det", "after"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "det": "간"
+        "after": "간 후에"
+      readings:
+        "det": "gan"
+        "after": "gan hue"
+      ipas:
+        "det": "kan"
+        "after": "kan hue"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "det": "온"
+        "after": "온 후에"
+      readings:
+        "det": "on"
+        "after": "on hue"
+      ipas:
+        "det": "on"
+        "after": "on hue"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "det": "본"
+        "after": "본 후에"
+      readings:
+        "det": "bon"
+        "after": "bon hue"
+      ipas:
+        "det": "pon"
+        "after": "pon hue"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "det": "산"
+        "after": "산 후에"
+      readings:
+        "det": "san"
+        "after": "san hue"
+      ipas:
+        "det": "san"
+        "after": "san hue"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "det": "잔"
+        "after": "잔 후에"
+      readings:
+        "det": "jan"
+        "after": "jan hue"
+      ipas:
+        "det": "tɕan"
+        "after": "tɕan hue"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "det": "먹은"
+        "after": "먹은 후에"
+      readings:
+        "det": "meogeun"
+        "after": "meogeun hue"
+      ipas:
+        "det": "mʌkɯn"
+        "after": "mʌkɯn hue"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "det": "읽은"
+        "after": "읽은 후에"
+      readings:
+        "det": "ilgeun"
+        "after": "ilgeun hue"
+      ipas:
+        "det": "ilkɯn"
+        "after": "ilkɯn hue"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "det": "앉은"
+        "after": "앉은 후에"
+      readings:
+        "det": "anjeun"
+        "after": "anjeun hue"
+      ipas:
+        "det": "antɕɯn"
+        "after": "antɕɯn hue"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "det": "찾은"
+        "after": "찾은 후에"
+      readings:
+        "det": "chajeun"
+        "after": "chajeun hue"
+      ipas:
+        "det": "tɕʰatɕɯn"
+        "after": "tɕʰatɕɯn hue"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "det": "입은"
+        "after": "입은 후에"
+      readings:
+        "det": "ibeun"
+        "after": "ibeun hue"
+      ipas:
+        "det": "ipɯn"
+        "after": "ipɯn hue"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "det": "마신"
+        "after": "마신 후에"
+      readings:
+        "det": "masin"
+        "after": "masin hue"
+      ipas:
+        "det": "masin"
+        "after": "masin hue"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "det": "쉰"
+        "after": "쉰 후에"
+      readings:
+        "det": "swin"
+        "after": "swin hue"
+      ipas:
+        "det": "swin"
+        "after": "swin hue"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "det": "기다린"
+        "after": "기다린 후에"
+      readings:
+        "det": "gidarin"
+        "after": "gidarin hue"
+      ipas:
+        "det": "kitaɾin"
+        "after": "kitaɾin hue"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "det": "공부한"
+        "after": "공부한 후에"
+      readings:
+        "det": "gongbuhan"
+        "after": "gongbuhan hue"
+      ipas:
+        "det": "koŋpuhan"
+        "after": "koŋpuhan hue"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "det": "일한"
+        "after": "일한 후에"
+      readings:
+        "det": "ilhan"
+        "after": "ilhan hue"
+      ipas:
+        "det": "ilhan"
+        "after": "ilhan hue"

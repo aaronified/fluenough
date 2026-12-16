@@ -1,0 +1,180 @@
+# Sources read: the en.wiktionary.org entry 못 (mot, the adverb "cannot") and the conjugation tables of the verbs; en.wikipedia.org Korean grammar (the Negation section). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-mot-negation"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["polite", "cannot"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "polite": "가요"
+        "cannot": "못 가요"
+      readings:
+        "polite": "gayo"
+        "cannot": "mot gayo"
+      ipas:
+        "polite": "kajo"
+        "cannot": "mot kajo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "polite": "와요"
+        "cannot": "못 와요"
+      readings:
+        "polite": "wayo"
+        "cannot": "mot wayo"
+      ipas:
+        "polite": "wajo"
+        "cannot": "mot wajo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "polite": "봐요"
+        "cannot": "못 봐요"
+      readings:
+        "polite": "bwayo"
+        "cannot": "mot bwayo"
+      ipas:
+        "polite": "pwajo"
+        "cannot": "mot pwajo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "polite": "사요"
+        "cannot": "못 사요"
+      readings:
+        "polite": "sayo"
+        "cannot": "mot sayo"
+      ipas:
+        "polite": "sajo"
+        "cannot": "mot sajo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "polite": "자요"
+        "cannot": "못 자요"
+      readings:
+        "polite": "jayo"
+        "cannot": "mot jayo"
+      ipas:
+        "polite": "tɕajo"
+        "cannot": "mot tɕajo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "polite": "먹어요"
+        "cannot": "못 먹어요"
+      readings:
+        "polite": "meogeoyo"
+        "cannot": "mot meogeoyo"
+      ipas:
+        "polite": "mʌkʌjo"
+        "cannot": "mot mʌkʌjo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "polite": "읽어요"
+        "cannot": "못 읽어요"
+      readings:
+        "polite": "ilgeoyo"
+        "cannot": "mot ilgeoyo"
+      ipas:
+        "polite": "ilkʌjo"
+        "cannot": "mot ilkʌjo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "polite": "앉아요"
+        "cannot": "못 앉아요"
+      readings:
+        "polite": "anjayo"
+        "cannot": "mot anjayo"
+      ipas:
+        "polite": "antɕajo"
+        "cannot": "mot antɕajo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "polite": "찾아요"
+        "cannot": "못 찾아요"
+      readings:
+        "polite": "chajayo"
+        "cannot": "mot chajayo"
+      ipas:
+        "polite": "tɕʰatɕajo"
+        "cannot": "mot tɕʰatɕajo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "polite": "입어요"
+        "cannot": "못 입어요"
+      readings:
+        "polite": "ibeoyo"
+        "cannot": "mot ibeoyo"
+      ipas:
+        "polite": "ipʌjo"
+        "cannot": "mot ipʌjo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "polite": "마셔요"
+        "cannot": "못 마셔요"
+      readings:
+        "polite": "masyeoyo"
+        "cannot": "mot masyeoyo"
+      ipas:
+        "polite": "masjʌjo"
+        "cannot": "mot masjʌjo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "polite": "쉬어요"
+        "cannot": "못 쉬어요"
+      readings:
+        "polite": "swieoyo"
+        "cannot": "mot swieoyo"
+      ipas:
+        "polite": "swiʌjo"
+        "cannot": "mot swiʌjo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "polite": "기다려요"
+        "cannot": "못 기다려요"
+      readings:
+        "polite": "gidaryeoyo"
+        "cannot": "mot gidaryeoyo"
+      ipas:
+        "polite": "kitaɾjʌjo"
+        "cannot": "mot kitaɾjʌjo"

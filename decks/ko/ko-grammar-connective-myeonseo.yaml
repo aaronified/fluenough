@@ -1,0 +1,161 @@
+# Sources read: the en.wiktionary.org entries -으면서 (-eumyeonseo) and -면서 (-myeonseo) and the conjugation tables of the verbs (the conditional form, to which 서 is added). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-connective-myeonseo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["while"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "while": "가면서"
+      readings:
+        "while": "gamyeonseo"
+      ipas:
+        "while": "kamjʌnsʌ"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "while": "오면서"
+      readings:
+        "while": "omyeonseo"
+      ipas:
+        "while": "omjʌnsʌ"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "while": "보면서"
+      readings:
+        "while": "bomyeonseo"
+      ipas:
+        "while": "pomjʌnsʌ"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "while": "사면서"
+      readings:
+        "while": "samyeonseo"
+      ipas:
+        "while": "samjʌnsʌ"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "while": "자면서"
+      readings:
+        "while": "jamyeonseo"
+      ipas:
+        "while": "tɕamjʌnsʌ"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "while": "먹으면서"
+      readings:
+        "while": "meogeumyeonseo"
+      ipas:
+        "while": "mʌkɯmjʌnsʌ"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "while": "읽으면서"
+      readings:
+        "while": "ilgeumyeonseo"
+      ipas:
+        "while": "ilkɯmjʌnsʌ"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "while": "앉으면서"
+      readings:
+        "while": "anjeumyeonseo"
+      ipas:
+        "while": "antɕɯmjʌnsʌ"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "while": "찾으면서"
+      readings:
+        "while": "chajeumyeonseo"
+      ipas:
+        "while": "tɕʰatɕɯmjʌnsʌ"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "while": "입으면서"
+      readings:
+        "while": "ibeumyeonseo"
+      ipas:
+        "while": "ipɯmjʌnsʌ"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "while": "마시면서"
+      readings:
+        "while": "masimyeonseo"
+      ipas:
+        "while": "masimjʌnsʌ"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "while": "쉬면서"
+      readings:
+        "while": "swimyeonseo"
+      ipas:
+        "while": "swimjʌnsʌ"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "while": "기다리면서"
+      readings:
+        "while": "gidarimyeonseo"
+      ipas:
+        "while": "kitaɾimjʌnsʌ"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "while": "공부하면서"
+      readings:
+        "while": "gongbuhamyeonseo"
+      ipas:
+        "while": "koŋpuhamjʌnsʌ"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "while": "일하면서"
+      readings:
+        "while": "ilhamyeonseo"
+      ipas:
+        "while": "ilhamjʌnsʌ"
