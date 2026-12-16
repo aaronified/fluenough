@@ -30,6 +30,7 @@ import gzip
 import json
 import re
 import sys
+import unicodedata
 import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -126,6 +127,9 @@ def build(cfg: dict, rows, have: set[str]) -> tuple[list[dict], dict]:
         if re.search(r"[0-9()\[\]{}<>/\\@#,;:!?=+*_|~^$%&\"]", w) or w.startswith("-") or w.endswith("-") \
                 or (not latin and re.search(r"[A-Za-z]", w)):
             skip["headword has a digit, punctuation or a Latin letter outside a Latin-script language"] += 1
+            continue
+        if "..." in w or "\u2026" in w or any(unicodedata.category(c) == "Nd" for c in w):
+            skip["headword has a placeholder or a digit (a homonym number)"] += 1
             continue
         if len(w.split()) > MAX_WORDS_IN_HEADWORD or not dl.script_ok(w, cfg):
             skip["headword not wholly in the script, or too long"] += 1
