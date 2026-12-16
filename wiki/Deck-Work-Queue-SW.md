@@ -92,3 +92,27 @@ Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture,
 ### Source check
 
 - Gutenberg search for Swahili returns only "Zanzibar Tales" (Bateman, 1901): English only, no Swahili text, so it cannot make a culture card. Steere's "Swahili Tales" (1870) is reachable only as OCR (see section 6). Culture stays unbuilt; nothing is composed.
+
+### B1Progress after (index regenerated on decks-live, 2026-12-16)
+
+| Measure | Before | After |
+|---|---|---|
+| Written words to B1 | 2,289 of 2,816 (81.3%) | 2,741 of 2,816 (97.3%) |
+| Grammar topics | 23 of 23 | 23 of 23 |
+| Culture cards | 0 of 72 | 0 of 72 |
+| Situations | none | `sw-situations` (10 situations; Hotel and Doctor are word lists, no phrase cards exist) |
+
+| PR | Base | What |
+|---|---|---|
+| #2129 | decks-live | `decks/sw/sw-situations.yaml`, ids of real sw cards only |
+| #2130 | decks-live | 481 Wiktionary word cards (`sw-10000` to `sw-10480`) in 37 short units, with English layers, `ipa` from the engine and `phonetic` derived |
+
+Each had one Sonnet review (no blocking findings) and green CI. Branches `decks/sw-c-words` and `decks/sw-c-situations` are left for the owner to delete.
+
+### Remaining gaps and exhausted sources
+
+- Words (75 short): travel 48/62, hobbies 48/57, journey 53/62, relationships 45/51, services 45/51, housing 40/46, phone 42/46, cinema 59/62, health 59/62, weddings 49/51, geography 50/51, numbers-1-20 16/23 and numbers-big 12/14 (the missing numerals are multi-word, which the word count does not take; Wiktionary adds only kenda, edashara, thenashara), pronouns 36/39, questions. The remaining Wiktionary headwords fit no theme, have a non-everyday first sense, are Sheng, rare or dated, or are inflected forms with no gloss. Tatoeba swh-eng has no per-word glosses, so it adds no words. Planned counts are unchanged.
+- Culture 0/72: Gutenberg holds only English-only "Zanzibar Tales" (Bateman, 1901); Steere's "Swahili Tales" (1870) is reachable only as unrepairable OCR. Exhausted until a clean scan or edition is reachable.
+- Dictionary: `dictionaries/sw` is built from Wiktionary; no gaps found in this pass.
+- Situations: no phone, school, hotel or doctor phrase cards (no sourced phrases); titles English only.
+- Review nits for a Swahili speaker: `sw-10002` rap has no stress mark; loose theme fits (10151 ajinabi, 10172 johari, 10225 kiki, 10433 stani); 10224 kusona and 10435 kuhalisi unverified; 10065 karai gloss repeats itself; weak situation fits sw-2849, sw-0027, sw-6167.
