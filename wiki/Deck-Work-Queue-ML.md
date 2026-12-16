@@ -95,3 +95,26 @@ The noun-forms table lists every new noun in `applies_to.except` (Wiktionary has
 ### Culture decision (owner rule via the parent, 2026-12-13)
 
 Only published public-domain English renderings with their source and rights basis may be used; no renderings or glosses written by the builder. Thampi's "Omanathinkal Kidavo" (Fox Strangways, 1914) still cannot be built: every line has compounds with no Wiktionary entry, and a card's every word needs a base with a gloss. No other culture item has a published public-domain English rendering that was reachable, so culture stays 0 of 72 and the four units while, registers, pitfalls and the verse culture decks are the exact gap.
+
+## 5. Completion pass (owner, 2026-12-16)
+
+Definition (owner, 2026-12-16): "Complete = Wiktionary + Tatoeba maximum, or B1 + culture, whichever is smaller." Measured on `decks/ml/ml-path.yaml` of decks-live before the pass: 3 of 118 path units unwritten up to B1 (pitfalls, registers, while), 1794 of 1821 planned words (98.5%), stage beta.
+
+| PR | What | State |
+|---|---|---|
+| #2110 | Units while (2 Tatoeba sentences), registers (9 spoken/standard pairs, 13 word cards) and pitfalls (21 misspelling pairs); all three path units now written | merged, CI green, one review: no blocking findings |
+| #2111 | `ml-situations.yaml`, 13 sheets, 17 new sourced cards in `ml-help` (7 Wiktionary greetings, 11 Tatoeba sentences; ml-6035 dropped from the emergency sheet in review) | merged, CI green, one review fixed |
+| #2119 | `decks/creators/ml.yaml` (30 creators, 4 eras) and `decks/recommendations/ml.yaml` (19 works), from English and Malayalam Wikipedia and Wikidata | CI green, one review |
+
+### Remaining gaps and why they are exhausted
+
+| Gap | Sources tried | Why exhausted |
+|---|---|---|
+| Registers words 13 of the planned 27 | Wiktionary Malayalam (kaikki dump 2026-12-16): every sense tagged colloquial, informal, formal, literary or worded "form of / pronunciation of / respectful" | Only about 30 such senses exist; the rest are dialect-only, rare, number variants or already cards elsewhere |
+| While unit has 2 sentences | Tatoeba: all 884 Malayalam sentences (825 with English), searched for "while", ിനിടെ, ുമ്പോൾ, കൊണ്ടിരിക്ക; Wiktionary glosses | Only 716629 and 759849 have an English "while" |
+| Culture shelf 0 of 72 text passages | Wiktionary (every word of a quoted passage needs a base), Wikisource Malayalam, Gutenberg, English Wikipedia (Thampi's lullaby with Fox Strangways 1914 was dropped: compounds without Wiktionary entries) | A passage card needs a gloss for every word and an English rendering that is published, not written here; none exists for the reachable texts. Non-text culture is built instead: creators and recommendations (#2119) |
+| Portraits and posters | `tools/fetch_culture_media.py --lang ml --wait-rate-limit`, five runs | Wikidata maxlag and HTTP 429 stopped every run before the first image. Rerun later: `python3 tools/fetch_culture_media.py --lang ml --wait-rate-limit --api-interval 3 --download-interval 4` |
+| Creators and works dropped for conflicting dates | English Wikipedia vs Wikidata | Cherusseri, M. S. Baburaj, G. Devarajan, Melpathur, Fazil, Hariharan; films Chemmeen, Elippathayam, Kodiyettam, Mathilukal, Piravi (year conflicts) |
+| Situations sheets taxi, rail, traffic, bank, school and work have 2 phrases each | Tatoeba, Wiktionary phrase entries | No further sourced phrases |
+| Dictionary | not in scope here | Handled by the dictionary session |
+| Words under plan (section 4) | Wiktionary | Unchanged: no further everyday entries with a gloss |
