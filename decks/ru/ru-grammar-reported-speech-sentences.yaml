@@ -27,6 +27,7 @@ authors:
   - { name: "vilnat", url: "https://tatoeba.org/en/user/profile/vilnat" }
   - { name: "Wadimiy", url: "https://tatoeba.org/en/user/profile/Wadimiy" }
 cards:
+  # English Wiktionary, entry что, usage example
   - id: "ru-9300"
     target: "Я думаю, что он дома."
     reading: "Ya dumayu, chto on doma."
@@ -35,9 +36,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "https://en.wiktionary.org/wiki/что"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Я", ref: "ru-0003" }, { word: "думаю", ref: "ru-1660" }, { word: "что", ref: "ru-1301" }, { word: "он", ref: "ru-1371" }, { word: "дома", ref: "ru-2009" }]
+  # Tatoeba sentence 1005574
   - id: "ru-9301"
     target: "Я знаю, что ты умный."
     reading: "Ya znayu, chto ty umny."
@@ -46,9 +47,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:1005574"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Я", ref: "ru-0003" }, { word: "знаю", ref: "ru-0520" }, { word: "что", ref: "ru-1301" }, { word: "ты", base: "ты", reading: "ty" }, { word: "умный", ref: "ru-1890" }]
+  # Tatoeba sentence 1102109
   - id: "ru-9302"
     target: "Я думал, что сегодня понедельник."
     reading: "Ya dumal, chto segodnya ponedelnik."
@@ -57,9 +58,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:1102109"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Я", ref: "ru-0003" }, { word: "думал", ref: "ru-1660" }, { word: "что", ref: "ru-1301" }, { word: "сегодня", ref: "ru-1945" }, { word: "понедельник", ref: "ru-1938" }]
+  # Tatoeba sentence 492021
   - id: "ru-9303"
     target: "Я не знал, что у неё есть ребёнок."
     reading: "Ya ne znal, chto u neyo yest' rebyonok."
@@ -68,9 +69,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:492021"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Я", ref: "ru-0003" }, { word: "не", base: "не", reading: "ne" }, { word: "знал", ref: "ru-0520" }, { word: "что", ref: "ru-1301" }, { word: "у", base: "у", reading: "u" }, { word: "неё", ref: "ru-1372" }, { word: "есть", ref: "ru-0408" }, { word: "ребёнок", ref: "ru-1455" }]
+  # Tatoeba sentence 579758
   - id: "ru-9304"
     target: "Мама часто говорила, что время — деньги."
     reading: "Mama chasto govorila, chto vremya — dengi."
@@ -79,9 +80,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:579758"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Мама", ref: "ru-1440" }, { word: "часто", ref: "ru-1724" }, { word: "говорила", ref: "ru-0525" }, { word: "что", ref: "ru-1301" }, { word: "время", ref: "ru-1937" }, { word: "деньги", ref: "ru-2147" }]
+  # Tatoeba sentence 643961
   - id: "ru-9305"
     target: "Они говорят, что у нас будет дождь!"
     reading: "Oni govoryat, chto u nas budet dozhd'!"
@@ -90,9 +91,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:643961"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Они", ref: "ru-1375" }, { word: "говорят", ref: "ru-0525" }, { word: "что", ref: "ru-1301" }, { word: "у", base: "у", reading: "u" }, { word: "нас", ref: "ru-1374" }, { word: "будет", ref: "ru-0408" }, { word: "дождь", ref: "ru-5003" }]
+  # Tatoeba sentence 1182429
   - id: "ru-9306"
     target: "Он сказал мне, что его отец — учитель."
     reading: "On skazal mne, chto yego otets — uchitel'."
@@ -101,9 +102,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:1182429"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Он", ref: "ru-1371" }, { word: "сказал", base: "сказать", reading: "skazat'" }, { word: "мне", ref: "ru-0003" }, { word: "что", ref: "ru-1301" }, { word: "его", ref: "ru-1371" }, { word: "отец", ref: "ru-1442" }, { word: "учитель", ref: "ru-2155" }]
+  # Tatoeba sentence 409505
   - id: "ru-9307"
     target: "Он ответил, что он не знает."
     reading: "On otvetil, chto on ne znayet."
@@ -112,9 +113,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:409505"
     notes: [{ id: "n1", kind: "note" }]
-    bases: [{ word: "Он", ref: "ru-1371" }, { word: "ответил", ref: "ru-7021" }, { word: "что", ref: "ru-1301" }, { word: "он", ref: "ru-1371" }, { word: "не", base: "не", reading: "ne" }, { word: "знает", ref: "ru-0520" }]
+    bases: [{ word: "ответил", ref: "ru-7021" }, { word: "что", ref: "ru-1301" }, { word: "Он", ref: "ru-1371" }, { word: "не", base: "не", reading: "ne" }, { word: "знает", ref: "ru-0520" }]
+  # Tatoeba sentence 629193
   - id: "ru-9308"
     target: "Она говорит, что очень любит цветы."
     reading: "Ona govorit, chto ochen' lyubit tsvety."
@@ -123,9 +124,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:629193"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Она", ref: "ru-1372" }, { word: "говорит", ref: "ru-0525" }, { word: "что", ref: "ru-1301" }, { word: "очень", base: "очень", reading: "ochen'" }, { word: "любит", ref: "ru-0526" }, { word: "цветы", ref: "ru-5488" }]
+  # Tatoeba sentence 611526
   - id: "ru-9309"
     target: "Он сказал, что очень счастлив."
     reading: "On skazal, chto ochen' schastliv."
@@ -134,9 +135,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:611526"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Он", ref: "ru-1371" }, { word: "сказал", base: "сказать", reading: "skazat'" }, { word: "что", ref: "ru-1301" }, { word: "очень", base: "очень", reading: "ochen'" }, { word: "счастлив", ref: "ru-5706" }]
+  # Tatoeba sentence 513395
   - id: "ru-9310"
     target: "Не думаю, что она дома."
     reading: "Ne dumayu, chto ona doma."
@@ -145,9 +146,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:513395"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Не", base: "не", reading: "ne" }, { word: "думаю", ref: "ru-1660" }, { word: "что", ref: "ru-1301" }, { word: "она", ref: "ru-1372" }, { word: "дома", ref: "ru-2009" }]
+  # Tatoeba sentence 468274
   - id: "ru-9311"
     target: "Говорят, что тот фильм очень интересный."
     reading: "Govoryat, chto tot film ochen' interesny."
@@ -156,9 +157,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:468274"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Говорят", ref: "ru-0525" }, { word: "что", ref: "ru-1301" }, { word: "тот", ref: "ru-1384" }, { word: "фильм", ref: "ru-5984" }, { word: "очень", base: "очень", reading: "ochen'" }, { word: "интересный", ref: "ru-1884" }]
+  # Tatoeba sentence 1203515
   - id: "ru-9312"
     target: "Я знаю, что ты знаешь, что я знаю."
     reading: "Ya znayu, chto ty znayesh', chto ya znayu."
@@ -167,9 +168,9 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:1203515"
     notes: [{ id: "n1", kind: "note" }]
-    bases: [{ word: "Я", ref: "ru-0003" }, { word: "знаю", ref: "ru-0520" }, { word: "что", ref: "ru-1301" }, { word: "ты", base: "ты", reading: "ty" }, { word: "знаешь", ref: "ru-0520" }, { word: "я", ref: "ru-0003" }]
+    bases: [{ word: "ты", base: "ты", reading: "ty" }, { word: "знаешь", ref: "ru-0520" }, { word: "что", ref: "ru-1301" }, { word: "Я", ref: "ru-0003" }, { word: "знаю", ref: "ru-0520" }]
+  # Tatoeba sentence 903149
   - id: "ru-9313"
     target: "Я слышал, что ты хороший теннисный игрок."
     reading: "Ya slyshal, chto ty khoroshiy tennisny igrok."
@@ -178,6 +179,5 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
-    source: "tatoeba:903149"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "Я", ref: "ru-0003" }, { word: "слышал", ref: "ru-1657" }, { word: "что", ref: "ru-1301" }, { word: "ты", base: "ты", reading: "ty" }, { word: "хороший", ref: "ru-1866" }, { word: "теннисный", ref: "ru-6122" }, { word: "игрок", ref: "ru-6096" }]
