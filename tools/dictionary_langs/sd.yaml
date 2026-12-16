@@ -51,6 +51,16 @@ sources:
     licence: "CC BY 2.0 FR"
     licence_url: "https://creativecommons.org/licenses/by/2.0/fr/"
     page_url: "https://tatoeba.org/en/sentences/show/{id}"
+  # Words with no page of their own that English entries list as translations
+  # (tools/dictionary_translations.py); each such entry carries `src: "x"`.
+  translations:
+    kind: "wiktionary_translations"
+    lang_code: "sd"
+    url: "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Translations"
+    dump_date: "2026-10-30"
 filters:
   # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns, 109),
   # `character` (the letters, 107), `punct`, `symbol`.

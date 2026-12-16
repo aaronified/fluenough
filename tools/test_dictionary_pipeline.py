@@ -30,6 +30,8 @@ import dictionary_index as di  # noqa: E402
 import dictionary_lib as dl  # noqa: E402
 import dictionary_normalise as dn  # noqa: E402
 import dictionary_pack as dp  # noqa: E402
+import dictionary_lexemes as dlx  # noqa: E402
+import dictionary_translations as dtr  # noqa: E402
 import dictionary_validate as dv  # noqa: E402
 
 FIX = Path(__file__).resolve().parent / "fixtures" / "dictionary"
@@ -158,6 +160,77 @@ class FetchTest(unittest.TestCase):
             self.assertEqual(counts["lines_read"], 4)
             self.assertEqual(counts["lines_kept"], 2)
             self.assertEqual(len(list(dl.read_jsonl_gz(out))), 2)
+
+
+class TranslationsTest(unittest.TestCase):
+    """Words listed only in English entries' translation tables (source `x`)."""
+
+    def setUp(self):
+        self.cfg = dl.load_config("kn")
+
+    def rows(self):
+        return [
+            {"w": "ಜೇನು", "en": "honey", "pos": "noun", "sense": "sweet fluid", "tags": []},
+            {"w": "ನೀರು", "en": "water", "pos": "noun"},                      # has its own entry
+            {"w": "ಮನೆ ತೋಟ", "en": "garden house", "pos": "noun"},
+            {"w": "ತೋಟ", "en": "kick the bucket", "pos": "phrase"},            # idiom: skipped
+            {"w": "ಅಜ್ಜ", "en": "grandfather", "pos": "name"},                # proper noun: skipped
+            {"w": "honey", "en": "honey", "pos": "noun"},                      # Latin letters: skipped
+            {"w": "ಜೇನು", "en": "nectar", "pos": "noun", "sense": "nectar of a flower"},    # second sense, same word
+        ]
+
+    def test_only_unlisted_words_become_entries_with_the_source_mark(self):
+        recs, rep = dtr.build(self.cfg, self.rows(), {"ನೀರು"})
+        self.assertEqual([r["word"] for r in recs], ["ಜೇನು", "ಮನೆ ತೋಟ"])
+        self.assertTrue(all(r["src"] == "x" for r in recs))
+        self.assertEqual([s["glosses"][0] for s in recs[0]["senses"]], ["honey", "nectar"])
+        self.assertEqual(recs[0]["senses"][0]["tags"], ["sweet fluid"])
+        self.assertNotIn("tags", recs[0]["senses"][1])     # the tag only repeats the gloss
+        self.assertEqual(rep["skipped"]["already has its own entry or is a form"], 1)
+
+    def test_the_converter_keeps_the_mark_and_the_validator_accepts_it(self):
+        recs, _ = dtr.build(self.cfg, self.rows(), set())
+        entries, _ = dc.convert(self.cfg, recs)
+        self.assertTrue(entries and all(e["src"] == "x" for e in entries))
+        err, _ = dv.validate_entries(self.cfg, entries)
+        self.assertFalse(err.items, err.items)
+        bad = copy.deepcopy(entries[0])
+        bad["src"] = "z"
+        err = dv.Errors()
+        dv.check_entry(bad, self.cfg, err, packed=False, sources={"w", "x"})
+        self.assertTrue(err.items)
+
+
+class LexemesTest(unittest.TestCase):
+    """Entries from Wikidata lexemes (source `d`)."""
+
+    def lexemes(self):
+        def lx(i, cuneiform, latin, cat, glosses):
+            return {"id": i, "lexicalCategory": cat,
+                    "lemmas": {"sux-xsux": {"value": cuneiform}, "sux-latn": {"value": latin}},
+                    "senses": [{"glosses": {"en": {"value": g}}} for g in glosses]}
+        return [lx("L1", "\U00012022\U00012004", "zeh", "Q1084", ["piglet"]),
+                lx("L2", "\U00012022\U00012004", "zeh", "Q1084", ["young pig", "piglet"]),
+                lx("L3", "\U00012000", "a", "Q147276", ["water"]),            # proper noun: not kept
+                lx("L4", "\U00012001", "ab", "Q1084", [])]                    # no English gloss
+
+    def test_lexemes_become_entries_with_source_id_and_transliteration(self):
+        cfg = dl.load_config("sux")
+        recs, rep = dlx.build(cfg, self.lexemes(), set())
+        self.assertEqual(len(recs), 1)
+        r = recs[0]
+        self.assertEqual((r["src"], r["sr"], r["rd"]), ("d", "L1", "zeh"))
+        self.assertEqual([s["glosses"][0] for s in r["senses"]], ["piglet", "young pig"])
+        entries, _ = dc.convert(cfg, recs)
+        self.assertEqual((entries[0]["src"], entries[0]["sr"], entries[0]["rd"]), ("d", "L1", "zeh"))
+        err, _ = dv.validate_entries(cfg, entries)
+        self.assertFalse(err.items, err.items)
+
+    def test_a_word_with_its_own_page_is_skipped(self):
+        cfg = dl.load_config("sux")
+        recs, rep = dlx.build(cfg, self.lexemes(), {"\U00012022\U00012004"})
+        self.assertEqual(recs, [])
+        self.assertEqual(rep["skipped"]["already has its own entry or is a form"], 2)
 
 
 class ConvertTest(unittest.TestCase):

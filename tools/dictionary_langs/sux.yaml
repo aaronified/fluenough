@@ -51,6 +51,27 @@ sources:
     licence: "CC BY-SA 4.0"
     licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
     page_url: "https://en.wiktionary.org/wiki/{title}#Sumerian"
+  # Words with no page of their own that English entries list as translations
+  # (tools/dictionary_translations.py); each such entry carries `src: "x"`.
+  translations:
+    kind: "wiktionary_translations"
+    lang_code: "sux"
+    url: "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Translations"
+    dump_date: "2026-10-30"
+  # Wikidata lexemes (CC0): cuneiform lemma, Latin transliteration, English glosses
+  # (tools/dictionary_lexemes.py); each such entry carries `src: "d"` and `sr`.
+  lexemes:
+    kind: "wikidata_lexemes"
+    dump_date: "2026-12-16"
+    lemma_code: "sux-xsux"
+    reading_code: "sux-latn"
+    url: "https://dumps.wikimedia.org/wikidatawiki/entities/latest-lexemes.json.bz2"
+    licence: "CC0 1.0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    page_url: "https://www.wikidata.org/wiki/Lexeme:{id}"
 filters:
   pos:
     noun: "noun"

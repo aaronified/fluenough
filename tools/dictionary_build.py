@@ -88,7 +88,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         return index.setdefault(key, ([], []))
 
     for n, e in enumerate(entries):
-        d = {k: e[k] for k in ("h", "p", "g", "ipa", "ph", "rd", "hf") if k in e}
+        d = {k: e[k] for k in ("h", "p", "g", "ipa", "ph", "rd", "hf", "src", "sr") if k in e}
         senses = []
         for s in e["s"]:
             s = dict(s)
@@ -210,6 +210,19 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                       "url": tb["base_url"], "page_url": tb["page_url"],
                       "dump": tsrc.get("date"), "adapted": False}
         field_sources["ex"] = "t"
+    xs = cfg["sources"].get("translations")
+    if xs and any(e.get("src") == "x" for e in entries):
+        table["x"] = {"name": "Wiktionary translation tables",
+                      "via": "translations of English entries, raw wiktextract (kaikki.org)",
+                      "licence": xs["licence"], "licence_url": xs["licence_url"],
+                      "url": xs["url"], "page_url": xs["page_url"],
+                      "dump": xs.get("dump_date") or wsrc.get("date"), "adapted": True}
+    ls = cfg["sources"].get("lexemes")
+    if ls and any(e.get("src") == "d" for e in entries):
+        table["d"] = {"name": "Wikidata lexemes", "via": "Wikidata lexeme dump (wikidata.org)",
+                      "licence": ls["licence"], "licence_url": ls["licence_url"],
+                      "url": ls["url"], "page_url": ls["page_url"],
+                      "dump": ls.get("dump_date") or wsrc.get("date"), "adapted": True}
     manifest = {
         "format": dl.FORMAT_VERSION, "language": cfg["language"], "name": cfg["name"],
         "version": wsrc.get("date"), "state": "complete", "reviewed": False,
@@ -291,6 +304,25 @@ def notice(cfg: dict, m: dict, engine_pron: bool = True) -> str:
                 f"  Variety: {cfg['engines'].get('variety', '')}.{reading_note}")
     else:
         pron = ""
+    x = m["sources"].get("x")
+    xtext = ""
+    if x:
+        xtext = (f"* **Wiktionary translation tables.** Entries marked `src: \"x\"` are words that "
+                 f"the English edition of Wiktionary lists only as translations in the entries of English "
+                 f"words, with no page of their own in {cfg['name']}. Headword, part of speech and "
+                 f"English meaning are taken from that table (licensed {x['licence']}, "
+                 f"{x['licence_url']}; raw wiktextract data via kaikki.org, {x['url']}, dump of "
+                 f"{x['dump']}); the first gloss of each sense is the title of the English page "
+                 f"(`{x['page_url']}` with it for `{{title}}`). They carry no forms or examples from the "
+                 f"source (Tatoeba sentences may be linked). Nothing was typed or composed.\n")
+    d = m["sources"].get("d")
+    if d:
+        xtext += (f"* **Wikidata lexemes** (https://www.wikidata.org/), released under {d['licence']} "
+                  f"({d['licence_url']}), from the lexeme dump ({d['url']}). Entries marked `src: \"d\"` "
+                  f"take headword, part of speech, English glosses and (`rd`) the Latin-letter "
+                  f"transliteration from a lexeme; its page is `{d['page_url']}` with the entry's `sr` "
+                  f"(the lexeme id) for `{{id}}`. They carry no forms or examples from the source (Tatoeba sentences may be linked). "
+                  f"Nothing was typed or composed.\n")
     return f"""# {cfg['name']} dictionary pack: notice
 
 This pack is published under **{m['licence']}** ({m['licence_url']}). It is a
@@ -306,10 +338,10 @@ the credits below.
   Wiktionary's pages as extracted by wiktextract and published by kaikki.org
   ({w['url']}), dump of {w['dump']}. The entries were shortened, filtered and
   re-arranged by the tools in `tools/dictionary_*.py` of the Fluenough
-  repository; no entry was written or edited by hand. Each entry's page is
+  repository; no entry was written or edited by hand. Each entry without `src` has its page at
   `{w['page_url']}` with the headword for `{{title}}`; the page history there
   lists its authors.
-{tatoeba}{pron}
+{xtext}{tatoeba}{pron}
 
 Report an error in an entry's meaning to Wiktionary, where it is fixed at the
 source, and to Fluenough through the app's Report a problem.

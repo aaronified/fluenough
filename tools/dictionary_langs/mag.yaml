@@ -37,6 +37,16 @@ sources:
     licence: "CC BY-SA 4.0"
     licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
     page_url: "https://en.wiktionary.org/wiki/{title}#Magahi"
+  # Words with no page of their own that English entries list as translations
+  # (tools/dictionary_translations.py); each such entry carries `src: "x"`.
+  translations:
+    kind: "wiktionary_translations"
+    lang_code: "mag"
+    url: "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Translations"
+    dump_date: "2026-10-30"
 filters:
   # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns),
   # `suffix`, `prefix`. `classifier` is kept as `clf`, as Bengali does.
