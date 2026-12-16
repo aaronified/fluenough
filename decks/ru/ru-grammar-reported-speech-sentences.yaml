@@ -1,0 +1,183 @@
+# Sources: English Wikipedia, Indirect speech (the Russian section: same tense as in the direct speech); English Wiktionary, entries что, чтобы and ли (usage notes); sentences from Tatoeba (CC BY 2.0 FR, sentence id and author in the layer's note) and one usage example of the English Wiktionary entry что.
+schema: 1
+id: "ru-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+authors:
+  - { name: "ae5s", url: "https://tatoeba.org/en/user/profile/ae5s" }
+  - { name: "andy", url: "https://tatoeba.org/en/user/profile/andy" }
+  - { name: "CH", url: "https://tatoeba.org/en/user/profile/CH" }
+  - { name: "CK", url: "https://tatoeba.org/en/user/profile/CK" }
+  - { name: "CM", url: "https://tatoeba.org/en/user/profile/CM" }
+  - { name: "darinmex", url: "https://tatoeba.org/en/user/profile/darinmex" }
+  - { name: "elsteris", url: "https://tatoeba.org/en/user/profile/elsteris" }
+  - { name: "freddy1", url: "https://tatoeba.org/en/user/profile/freddy1" }
+  - { name: "Gruzilkin", url: "https://tatoeba.org/en/user/profile/Gruzilkin" }
+  - { name: "Imp", url: "https://tatoeba.org/en/user/profile/Imp" }
+  - { name: "joulin", url: "https://tatoeba.org/en/user/profile/joulin" }
+  - { name: "papersaltserver", url: "https://tatoeba.org/en/user/profile/papersaltserver" }
+  - { name: "Parmeet", url: "https://tatoeba.org/en/user/profile/Parmeet" }
+  - { name: "saiko", url: "https://tatoeba.org/en/user/profile/saiko" }
+  - { name: "shanghainese", url: "https://tatoeba.org/en/user/profile/shanghainese" }
+  - { name: "shayan", url: "https://tatoeba.org/en/user/profile/shayan" }
+  - { name: "teapot", url: "https://tatoeba.org/en/user/profile/teapot" }
+  - { name: "vilnat", url: "https://tatoeba.org/en/user/profile/vilnat" }
+  - { name: "Wadimiy", url: "https://tatoeba.org/en/user/profile/Wadimiy" }
+cards:
+  - id: "ru-9300"
+    target: "Я думаю, что он дома."
+    reading: "Ya dumayu, chto on doma."
+    ipa: "ja ˈduməjʊ ʂto on ˈdomə"
+    phonetic: "[ja ˈd̪uməjʊ ʂt̪o on̪ ˈd̪omə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "https://en.wiktionary.org/wiki/что"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Я", ref: "ru-0003" }, { word: "думаю", ref: "ru-1660" }, { word: "что", ref: "ru-1301" }, { word: "он", ref: "ru-1371" }, { word: "дома", ref: "ru-2009" }]
+  - id: "ru-9301"
+    target: "Я знаю, что ты умный."
+    reading: "Ya znayu, chto ty umny."
+    ipa: "ja ˈznajʊ ʂto tɨ ˈumnɨj"
+    phonetic: "[ja ˈz̪n̪ajʊ ʂt̪o t̪ɨ ˈumn̪ɨj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:1005574"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Я", ref: "ru-0003" }, { word: "знаю", ref: "ru-0520" }, { word: "что", ref: "ru-1301" }, { word: "ты", base: "ты", reading: "ty" }, { word: "умный", ref: "ru-1890" }]
+  - id: "ru-9302"
+    target: "Я думал, что сегодня понедельник."
+    reading: "Ya dumal, chto segodnya ponedelnik."
+    ipa: "ja ˈduməl ʂto sʲɪˈvodnʲə pənʲɪˈdʲelʲnʲɪk"
+    phonetic: "[ja ˈd̪uməɫ ʂt̪o s̪ʲɪˈvod̪nʲə pənʲɪˈdʲelʲnʲɪk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:1102109"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Я", ref: "ru-0003" }, { word: "думал", ref: "ru-1660" }, { word: "что", ref: "ru-1301" }, { word: "сегодня", ref: "ru-1945" }, { word: "понедельник", ref: "ru-1938" }]
+  - id: "ru-9303"
+    target: "Я не знал, что у неё есть ребёнок."
+    reading: "Ya ne znal, chto u neyo yest' rebyonok."
+    ipa: "ja nʲɪ znal ʂto ʊ nʲɪˈjo jestʲ rʲɪˈbʲonək"
+    phonetic: "[ja nʲɪ z̪n̪ɑ̟ɫ ʂt̪o ʊ nʲɪˈjo jes̪tʲ r̪ʲɪˈbʲɵn̪ək]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:492021"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Я", ref: "ru-0003" }, { word: "не", base: "не", reading: "ne" }, { word: "знал", ref: "ru-0520" }, { word: "что", ref: "ru-1301" }, { word: "у", base: "у", reading: "u" }, { word: "неё", ref: "ru-1372" }, { word: "есть", ref: "ru-0408" }, { word: "ребёнок", ref: "ru-1455" }]
+  - id: "ru-9304"
+    target: "Мама часто говорила, что время — деньги."
+    reading: "Mama chasto govorila, chto vremya — dengi."
+    ipa: "ˈmamə ˈtɕastə ɡəvɐˈrʲilə ʂto ˈvrʲemʲə ˈdʲenʲɡʲɪ"
+    phonetic: "[ˈmamə ˈtɕas̪t̪ə ɡəvɐˈr̪ʲiɫə ʂt̪o ˈvr̪ʲemʲə ˈdʲenʲɡʲɪ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:579758"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Мама", ref: "ru-1440" }, { word: "часто", ref: "ru-1724" }, { word: "говорила", ref: "ru-0525" }, { word: "что", ref: "ru-1301" }, { word: "время", ref: "ru-1937" }, { word: "деньги", ref: "ru-2147" }]
+  - id: "ru-9305"
+    target: "Они говорят, что у нас будет дождь!"
+    reading: "Oni govoryat, chto u nas budet dozhd'!"
+    ipa: "ɐˈnʲi ɡəvɐˈrʲat ʂto ʊ nas ˈbudʲɪt doʂtʲ"
+    phonetic: "[ɐˈnʲi ɡəvɐˈr̪ʲat̪ ʂt̪o ʊ n̪as̪ ˈbudʲɪt̪ d̪oʂtʲ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:643961"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Они", ref: "ru-1375" }, { word: "говорят", ref: "ru-0525" }, { word: "что", ref: "ru-1301" }, { word: "у", base: "у", reading: "u" }, { word: "нас", ref: "ru-1374" }, { word: "будет", ref: "ru-0408" }, { word: "дождь", ref: "ru-5003" }]
+  - id: "ru-9306"
+    target: "Он сказал мне, что его отец — учитель."
+    reading: "On skazal mne, chto yego otets — uchitel'."
+    ipa: "on skɐˈzal mnʲe ʂto jɪˈvo ɐˈtʲets ʊˈtɕitʲɪlʲ"
+    phonetic: "[on̪ s̪kɐˈz̪ɑ̟ɫ mnʲe ʂt̪o jɪˈvo ɐˈtʲet̪s̪ ʊˈtɕi̝tʲɪlʲ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:1182429"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Он", ref: "ru-1371" }, { word: "сказал", base: "сказать", reading: "skazat'" }, { word: "мне", ref: "ru-0003" }, { word: "что", ref: "ru-1301" }, { word: "его", ref: "ru-1371" }, { word: "отец", ref: "ru-1442" }, { word: "учитель", ref: "ru-2155" }]
+  - id: "ru-9307"
+    target: "Он ответил, что он не знает."
+    reading: "On otvetil, chto on ne znayet."
+    ipa: "on ɐˈtvʲetʲɪl ʂto on nʲɪ ˈznajət"
+    phonetic: "[on̪ ɐˈt̪vʲetʲɪɫ ʂt̪o on̪ nʲɪ ˈz̪n̪ajət̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:409505"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Он", ref: "ru-1371" }, { word: "ответил", ref: "ru-7021" }, { word: "что", ref: "ru-1301" }, { word: "он", ref: "ru-1371" }, { word: "не", base: "не", reading: "ne" }, { word: "знает", ref: "ru-0520" }]
+  - id: "ru-9308"
+    target: "Она говорит, что очень любит цветы."
+    reading: "Ona govorit, chto ochen' lyubit tsvety."
+    ipa: "ɐˈna ɡəvɐˈrʲit ʂto ˈotɕɪnʲ ˈlʲubʲɪt tsvʲɪˈtɨ"
+    phonetic: "[ɐˈn̪a ɡəvɐˈr̪ʲit̪ ʂt̪o ˈotɕɪnʲ ˈlʲʉbʲɪt̪ t̪s̪vʲɪˈt̪ɨ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:629193"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Она", ref: "ru-1372" }, { word: "говорит", ref: "ru-0525" }, { word: "что", ref: "ru-1301" }, { word: "очень", base: "очень", reading: "ochen'" }, { word: "любит", ref: "ru-0526" }, { word: "цветы", ref: "ru-5488" }]
+  - id: "ru-9309"
+    target: "Он сказал, что очень счастлив."
+    reading: "On skazal, chto ochen' schastliv."
+    ipa: "on skɐˈzal ʂto ˈotɕɪnʲ ˈɕːaslʲɪf"
+    phonetic: "[on̪ s̪kɐˈz̪ɑ̟ɫ ʂt̪o ˈotɕɪnʲ ˈɕːas̪lʲɪf]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:611526"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Он", ref: "ru-1371" }, { word: "сказал", base: "сказать", reading: "skazat'" }, { word: "что", ref: "ru-1301" }, { word: "очень", base: "очень", reading: "ochen'" }, { word: "счастлив", ref: "ru-5706" }]
+  - id: "ru-9310"
+    target: "Не думаю, что она дома."
+    reading: "Ne dumayu, chto ona doma."
+    ipa: "nʲɪ ˈduməjʊ ʂto ɐˈna ˈdomə"
+    phonetic: "[nʲɪ ˈd̪uməjʊ ʂt̪o ɐˈn̪a ˈd̪omə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:513395"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Не", base: "не", reading: "ne" }, { word: "думаю", ref: "ru-1660" }, { word: "что", ref: "ru-1301" }, { word: "она", ref: "ru-1372" }, { word: "дома", ref: "ru-2009" }]
+  - id: "ru-9311"
+    target: "Говорят, что тот фильм очень интересный."
+    reading: "Govoryat, chto tot film ochen' interesny."
+    ipa: "ɡəvɐˈrʲat ʂto tot fʲilʲm ˈotɕɪnʲ ɪntʲɪˈrʲesnɨj"
+    phonetic: "[ɡəvɐˈr̪ʲat̪ ʂt̪o t̪ot̪ fʲi̝lʲm ˈotɕɪnʲ ɪn̪tʲɪˈr̪ʲes̪n̪ɨj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:468274"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Говорят", ref: "ru-0525" }, { word: "что", ref: "ru-1301" }, { word: "тот", ref: "ru-1384" }, { word: "фильм", ref: "ru-5984" }, { word: "очень", base: "очень", reading: "ochen'" }, { word: "интересный", ref: "ru-1884" }]
+  - id: "ru-9312"
+    target: "Я знаю, что ты знаешь, что я знаю."
+    reading: "Ya znayu, chto ty znayesh', chto ya znayu."
+    ipa: "ja ˈznajʊ ʂto tɨ ˈznajəʂ ʂto ja ˈznajʊ"
+    phonetic: "[ja ˈz̪n̪ajʊ ʂt̪o t̪ɨ ˈz̪n̪ajəʂ ʂt̪o ja ˈz̪n̪ajʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:1203515"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Я", ref: "ru-0003" }, { word: "знаю", ref: "ru-0520" }, { word: "что", ref: "ru-1301" }, { word: "ты", base: "ты", reading: "ty" }, { word: "знаешь", ref: "ru-0520" }, { word: "я", ref: "ru-0003" }]
+  - id: "ru-9313"
+    target: "Я слышал, что ты хороший теннисный игрок."
+    reading: "Ya slyshal, chto ty khoroshiy tennisny igrok."
+    ipa: "ja ˈslɨʂəl ʂto tɨ xɐˈroʂɨj ˈtʲenʲːɪsnɨj ɪˈɡrok"
+    phonetic: "[ja ˈs̪ɫɨʂəɫ ʂt̪o t̪ɨ xɐˈr̠oʂɨj ˈtʲenʲːɪs̪n̪ɨj ɪˈɡr̠ok]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    source: "tatoeba:903149"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "Я", ref: "ru-0003" }, { word: "слышал", ref: "ru-1657" }, { word: "что", ref: "ru-1301" }, { word: "ты", base: "ты", reading: "ty" }, { word: "хороший", ref: "ru-1866" }, { word: "теннисный", ref: "ru-6122" }, { word: "игрок", ref: "ru-6096" }]

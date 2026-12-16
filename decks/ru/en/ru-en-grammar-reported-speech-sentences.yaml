@@ -1,0 +1,90 @@
+schema: 1
+id: "ru-en-grammar-reported-speech-sentences"
+kind: "layer"
+core: "ru-grammar-reported-speech-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech in sentences"
+license: "CC-BY-SA-4.0"
+description: "14 sentences with a что (chto) clause after a verb of saying, thinking or knowing: 13 from Tatoeba (CC BY 2.0 FR, with their translations) and one usage example of the English Wiktionary entry. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+cards:
+  "ru-9300":
+    native: "I think that he's home."
+    notes:
+      "n1": "Present tense in the main clause and in the clause after что (chto). Wiktionary's entry for что (chto) gives this as its example of the conjunction 'that'. Source: the English Wiktionary entry что (chto), under CC BY-SA, a usage example of the conjunction."
+  "ru-9301":
+    native: "I know that you're smart."
+    notes:
+      "n1": "The clause after что (chto) is in the present tense, the tense of the words reported; here it has no verb, ты (ty) умный (umny). Source: Tatoeba sentence 1005574 by saiko (CC BY 2.0 FR); its English translation, sentence 5850312, by CK (CC BY 2.0 FR)."
+    bases:
+      "ты": "you (one person)"
+  "ru-9302":
+    native: "I thought it was Monday today."
+    notes:
+      "n1": "The main verb думал (dumal) is past, yet the clause after что (chto) stays in the present. English Wikipedia's page on indirect speech says Russian uses the same tense as in the direct speech, with no change of tense. Source: Tatoeba sentence 1102109 by ae5s (CC BY 2.0 FR); its English translation, sentence 1047657, by Parmeet (CC BY 2.0 FR)."
+  "ru-9303":
+    native: "I did not know that she has a child."
+    notes:
+      "n1": "The main verb знал (znal) is past, and the reported clause keeps the present of the thought, у (u) неё (neyo) есть (yest') ребёнок (rebyonok), with no change of tense. Source: Tatoeba sentence 492021 by vilnat (CC BY 2.0 FR); its English translation, sentence 2133318, by freddy1 (CC BY 2.0 FR)."
+    bases:
+      "не": "not, no, -n't, without"
+      "у": "by; at (with the owner)"
+  "ru-9304":
+    native: "Mom often said time is money."
+    notes:
+      "n1": "The main verb говорила (govorila) is past, the reported clause is a present-tense statement with no verb at all, время (vremya) деньги (dengi); the clause keeps the tense of the direct words. Source: Tatoeba sentence 579758 by ae5s (CC BY 2.0 FR); its English translation, sentence 7783929, by shayan (CC BY 2.0 FR)."
+  "ru-9305":
+    native: "They say we're going to get rain!"
+    notes:
+      "n1": "The reported clause keeps the future of the direct words: будет (budet) is the future of быть (byt'). English Wikipedia's page on indirect speech notes that the tense is the same as in direct speech. Source: Tatoeba sentence 643961 by shanghainese (CC BY 2.0 FR); its English translation, sentence 26782, by CK (CC BY 2.0 FR)."
+    bases:
+      "у": "by; at (with the owner)"
+  "ru-9306":
+    native: "He told me that his father's a teacher."
+    notes:
+      "n1": "After the verb of saying сказал (skazal) comes a comma and что (chto); the clause keeps the present of the words reported. Source: Tatoeba sentence 1182429 by andy (CC BY 2.0 FR); its English translation, sentence 1182364, by teapot (CC BY 2.0 FR)."
+    bases:
+      "сказал": "to say, to tell"
+  "ru-9307":
+    native: "He replied that he did not know."
+    notes:
+      "n1": "Past main verb ответил (otvetil), present in the clause after что (chto): знает (znayet) keeps the present tense of the words reported. Source: Tatoeba sentence 409505 by Wadimiy (CC BY 2.0 FR); its English translation, sentence 259405, by CK (CC BY 2.0 FR)."
+    bases:
+      "не": "not, no, -n't, without"
+  "ru-9308":
+    native: "She says that she loves flowers."
+    notes:
+      "n1": "Present tense in both clauses, a clause with что (chto) after говорит (govorit). Source: Tatoeba sentence 629193 by shanghainese (CC BY 2.0 FR); its English translation, sentence 2854244, by CK (CC BY 2.0 FR)."
+    bases:
+      "очень": "very"
+  "ru-9309":
+    native: "He said that he's very happy."
+    notes:
+      "n1": "Past main verb, and a reported clause that keeps the present: он (on) счастлив (schastliv) 'is happy'. Source: Tatoeba sentence 611526 by papersaltserver (CC BY 2.0 FR); its English translation, sentence 7400813, by CH (CC BY 2.0 FR)."
+    bases:
+      "сказал": "to say, to tell"
+      "очень": "very"
+  "ru-9310":
+    native: "I do not think that she is at home."
+    notes:
+      "n1": "A negated main verb, не (ne) думаю (dumayu), still takes a clause with что (chto); the reported clause is in the present. Source: Tatoeba sentence 513395 by elsteris (CC BY 2.0 FR); its English translation, sentence 312847, by CK (CC BY 2.0 FR)."
+    bases:
+      "Не": "not, no, -n't, without"
+  "ru-9311":
+    native: "They say that the movie is an interesting one."
+    notes:
+      "n1": "A main verb of saying in the third person plural, говорят (govoryat), is used where English says 'they say'; the reported clause follows что (chto) in the present. Source: Tatoeba sentence 468274 by Gruzilkin (CC BY 2.0 FR); its English translation, sentence 68569, by CM (CC BY 2.0 FR)."
+    bases:
+      "очень": "very"
+  "ru-9312":
+    native: "I know that you know that I know."
+    notes:
+      "n1": "Clauses with что (chto) can be nested: each keeps the present tense of the words it reports. Source: Tatoeba sentence 1203515 by Imp (CC BY 2.0 FR); its English translation, sentence 764169, by darinmex (CC BY 2.0 FR)."
+    bases:
+      "ты": "you (one person)"
+  "ru-9313":
+    native: "I hear that you are a good tennis player."
+    notes:
+      "n1": "Past main verb слышал (slyshal), and the reported clause follows что (chto) with the present. Source: Tatoeba sentence 903149 by joulin (CC BY 2.0 FR); its English translation, sentence 69886, by CK (CC BY 2.0 FR)."
+    bases:
+      "ты": "you (one person)"
