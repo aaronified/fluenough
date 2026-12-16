@@ -1,0 +1,105 @@
+schema: 1
+id: "it-grammar-conditional-clauses-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "it", iso639_3: "ita", name: "Italian", script: "latin", tts: "it-IT", icon: "It" }
+license: "CC-BY-SA-4.0"
+source: "Italian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-16; Italian sentence ids #11626221, #2576395, #7274501, #11072527, #10745968, #4404450, #818272, #1309977, #3853329, #13896133; English sentence ids #5137173, #1438061, #7268038, #11072522, #5062412, #3523557, #309396, #30639, #30694, #13896132. Grammar statements in the notes: Italian Wikipedia and English Wikipedia (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "it-8586"
+    target: "Se hai fame, mangia."
+    ipa: "se aj ˈfame ˈmandʒa"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11626221" }
+    bases: [{ word: "Se", base: "se" }, { word: "hai", ref: "it-0800" }, { word: "fame", base: "fame" }, { word: "mangia", ref: "it-1660" }]
+  - id: "it-8587"
+    target: "Se piove, non verrà."
+    ipa: "se ˈpjove non verˈra"
+    phonetic: "[se ˈpjove noɱ verˈra]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2576395" }
+    bases: [{ word: "Se", base: "se" }, { word: "piove", ref: "it-5027" }, { word: "non", base: "non" }, { word: "verrà", ref: "it-1652" }]
+  - id: "it-8588"
+    target: "Se non lo sapevi, ora lo sai."
+    ipa: "se non lo saˈpevi ˈora lo saj"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7274501" }
+    bases: [{ word: "Se", base: "se" }, { word: "non", base: "non" }, { word: "lo", base: "lo" }, { word: "sapevi", ref: "it-1655" }, { word: "ora", ref: "it-1934" }, { word: "sai", ref: "it-1655" }]
+  - id: "it-8589"
+    target: "Se fossi ricco, ti aiuterei."
+    ipa: "se ˈfossi ˈrikko ti ajuteˈrej"
+    phonetic: "[se ˈfossi ˈrikko t̪i ajut̪eˈrej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11072527" }
+    bases: [{ word: "Se", base: "se" }, { word: "fossi", ref: "it-0600" }, { word: "ricco", ref: "it-1888" }, { word: "ti", base: "ti" }, { word: "aiuterei", ref: "it-1685" }]
+  - id: "it-8590"
+    target: "Se fossi in te, comincerei immediatamente."
+    ipa: "se ˈfossi in te komintʃeˈrej immedjataˈmente"
+    phonetic: "[se ˈfossi in t̪e komintʃeˈrej immed̪jat̪aˈmen̪t̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10745968" }
+    bases: [{ word: "Se", base: "se" }, { word: "fossi", ref: "it-0600" }, { word: "in", ref: "it-2000" }, { word: "te", ref: "it-1376" }, { word: "comincerei", ref: "it-2070" }, { word: "immediatamente", base: "immediatamente" }]
+  - id: "it-8591"
+    target: "Se fossi in te, lo comprerei."
+    ipa: "se ˈfossi in te lo kompreˈrej"
+    phonetic: "[se ˈfossi in t̪e lo kompreˈrej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4404450" }
+    bases: [{ word: "Se", base: "se" }, { word: "fossi", ref: "it-0600" }, { word: "in", ref: "it-2000" }, { word: "te", ref: "it-1376" }, { word: "lo", base: "lo" }, { word: "comprerei", ref: "it-1675" }]
+  - id: "it-8592"
+    target: "Se avessi saputo il suo indirizzo le avrei scritto."
+    ipa: "se aˈvessi saˈputo il ˈsuo indiˈrittso le aˈvrej ˈskritto"
+    phonetic: "[se aˈvessi saˈput̪o il ˈsuo in̪d̪iˈrit̪t̪͡s̪o le aˈvrej ˈskrit̪t̪o]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/818272" }
+    bases: [{ word: "Se", base: "se" }, { word: "avessi", ref: "it-0800" }, { word: "saputo", ref: "it-1655" }, { word: "il", base: "il" }, { word: "suo", ref: "it-1379" }, { word: "indirizzo", base: "indirizzo" }, { word: "le", base: "le" }, { word: "avrei", ref: "it-0800" }, { word: "scritto", ref: "it-1681" }]
+  - id: "it-8593"
+    target: "Se avessi saputo il suo indirizzo, avrei potuto visitarla."
+    ipa: "se aˈvessi saˈputo il ˈsuo indiˈrittso aˈvrej poˈtuto viziˈtarla"
+    phonetic: "[se aˈvessi saˈput̪o il ˈsuo in̪d̪iˈrit̪t̪͡s̪o aˈvrej poˈt̪ut̪o viziˈt̪arla]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1309977" }
+    bases: [{ word: "Se", base: "se" }, { word: "avessi", ref: "it-0800" }, { word: "saputo", ref: "it-1655" }, { word: "il", base: "il" }, { word: "suo", ref: "it-1379" }, { word: "indirizzo", base: "indirizzo" }, { word: "avrei", ref: "it-0800" }, { word: "potuto", ref: "it-1671" }, { word: "visitarla", ref: "it-5691" }]
+  - id: "it-8594"
+    target: "Se avesse saputo la verità, me l'avrebbe detta."
+    ipa: "se aˈvesse saˈputo la veriˈta me laˈvrɛbbe ˈdetta"
+    phonetic: "[se aˈvesse saˈput̪o la veriˈt̪a me laˈvrɛbbe ˈd̪et̪t̪a]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3853329" }
+    bases: [{ word: "Se", base: "se" }, { word: "avesse", ref: "it-0800" }, { word: "saputo", ref: "it-1655" }, { word: "la", base: "la" }, { word: "verità", ref: "it-6077" }, { word: "me", ref: "it-1375" }, { word: "l'avrebbe", ref: "it-0800" }, { word: "detta", ref: "it-1653" }]
+  - id: "it-8595"
+    target: "Se lo sapevo prima, ti avrei preparato qualcosa da mangiare."
+    ipa: "se lo saˈpevo ˈprima ti aˈvrej prepaˈrato kwalˈkoza da manˈdʒare"
+    phonetic: "[se lo saˈpevo ˈprima t̪i aˈvrej prepaˈrat̪o kwalˈkoza d̪a manˈdʒaːre]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13896133" }
+    bases: [{ word: "Se", base: "se" }, { word: "lo", base: "lo" }, { word: "sapevo", ref: "it-1655" }, { word: "prima", ref: "it-1748" }, { word: "ti", base: "ti" }, { word: "avrei", ref: "it-0800" }, { word: "preparato", ref: "it-5340" }, { word: "qualcosa", ref: "it-1388" }, { word: "da", ref: "it-0851" }, { word: "mangiare", ref: "it-1660" }]

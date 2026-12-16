@@ -1,0 +1,109 @@
+schema: 1
+id: "it-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "it", iso639_3: "ita", name: "Italian", script: "latin", tts: "it-IT", icon: "It" }
+license: "CC-BY-SA-4.0"
+source: "Italian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-16; Italian sentence ids #9673820, #2255514, #10286906, #10983993, #8859292, #9590127, #707068, #11383324, #1286714, #1246305; English sentence ids #7405857, #319848, #7396739, #8515576, #7403961, #7399415, #620724, #290216, #1536291, #297512. Grammar statements in the notes: Italian Wikipedia and English Wikipedia (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "it-8596"
+    target: "Dice che canterà."
+    ipa: "ˈditʃe ke kanteˈra"
+    phonetic: "[ˈd̪itʃe ke kan̪t̪eˈra]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9673820" }
+    bases: [{ word: "Dice", ref: "it-1653" }, { word: "che", ref: "it-1301" }, { word: "canterà", ref: "it-2088" }]
+  - id: "it-8597"
+    target: "Ha detto che aveva fame."
+    ipa: "a ˈdetto ke aˈveva ˈfame"
+    phonetic: "[a ˈd̪et̪t̪o ke aˈveva ˈfaːme]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2255514" }
+    bases: [{ word: "Ha", ref: "it-0416" }, { word: "detto", ref: "it-1653" }, { word: "che", ref: "it-1301" }, { word: "aveva", ref: "it-0800" }, { word: "fame", base: "fame" }]
+  - id: "it-8598"
+    target: "Mi ha detto che era esausto."
+    ipa: "mi a ˈdetto ke ˈera eˈzawsto"
+    phonetic: "[mi a ˈd̪et̪t̪o ke ˈera eˈzawst̪o]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10286906" }
+    bases: [{ word: "Mi", base: "mi" }, { word: "ha", ref: "it-0416" }, { word: "detto", ref: "it-1653" }, { word: "che", ref: "it-1301" }, { word: "era", ref: "it-0600" }, { word: "esausto", base: "esausto" }]
+  - id: "it-8599"
+    target: "Ha detto che voleva conoscerla."
+    ipa: "a ˈdetto ke voˈleva konoʃˈʃerla"
+    phonetic: "[a ˈd̪et̪t̪o ke voˈleva konoʃˈʃerla]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10983993" }
+    bases: [{ word: "Ha", ref: "it-0416" }, { word: "detto", ref: "it-1653" }, { word: "che", ref: "it-1301" }, { word: "voleva", ref: "it-1670" }, { word: "conoscerla", ref: "it-2102" }]
+  - id: "it-8600"
+    target: "Mi ha detto che aveva vinto."
+    ipa: "mi a ˈdetto ke aˈveva ˈvinto"
+    phonetic: "[mi a ˈd̪et̪t̪o ke aˈveva ˈvin̪t̪o]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8859292" }
+    bases: [{ word: "Mi", base: "mi" }, { word: "ha", ref: "it-0416" }, { word: "detto", ref: "it-1653" }, { word: "che", ref: "it-1301" }, { word: "aveva", ref: "it-0800" }, { word: "vinto", ref: "it-5903" }]
+  - id: "it-8601"
+    target: "Mi ha detto che aveva già mangiato."
+    ipa: "mi a ˈdetto ke aˈveva dʒa manˈdʒato"
+    phonetic: "[mi a ˈd̪et̪t̪o ke aˈveva dʒa manˈdʒaːt̪o]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9590127" }
+    bases: [{ word: "Mi", base: "mi" }, { word: "ha", ref: "it-0416" }, { word: "detto", ref: "it-1653" }, { word: "che", ref: "it-1301" }, { word: "aveva", ref: "it-0800" }, { word: "già", ref: "it-1723" }, { word: "mangiato", ref: "it-1660" }]
+  - id: "it-8602"
+    target: "Ha detto che sarebbe venuto."
+    ipa: "a ˈdetto ke saˈrɛbbe veˈnuto"
+    phonetic: "[a ˈd̪et̪t̪o ke saˈrɛbbe veˈnuːt̪o]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/707068" }
+    bases: [{ word: "Ha", ref: "it-0416" }, { word: "detto", ref: "it-1653" }, { word: "che", ref: "it-1301" }, { word: "sarebbe", ref: "it-0600" }, { word: "venuto", ref: "it-1652" }]
+  - id: "it-8603"
+    target: "Ha detto che sarebbe tornato subito."
+    ipa: "a ˈdetto ke saˈrɛbbe torˈnato suˈbito"
+    phonetic: "[a ˈd̪et̪t̪o ke saˈrɛbbe t̪orˈnat̪o suˈbiːt̪o]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11383324" }
+    bases: [{ word: "Ha", ref: "it-0416" }, { word: "detto", ref: "it-1653" }, { word: "che", ref: "it-1301" }, { word: "sarebbe", ref: "it-0600" }, { word: "tornato", ref: "it-2074" }, { word: "subito", ref: "it-1742" }]
+  - id: "it-8604"
+    target: "Paolo mi disse che l’indomani saremmo andati a caccia."
+    ipa: "paˈolo mi ˈdisse ke lindoˈmani saˈremmo anˈdati a ˈkattʃa"
+    phonetic: "[paˈolo mi ˈd̪isse ke lin̪d̪oˈmani saˈremmo an̪ˈd̪at̪i a ˈkattʃa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1286714" }
+    bases: [{ word: "Paolo", base: "Paolo" }, { word: "mi", base: "mi" }, { word: "disse", ref: "it-1653" }, { word: "che", ref: "it-1301" }, { word: "l’indomani", base: "indomani" }, { word: "saremmo", ref: "it-0600" }, { word: "andati", ref: "it-1651" }, { word: "a", ref: "it-0417" }, { word: "caccia", ref: "it-5240" }]
+  - id: "it-8605"
+    target: "Mi ha detto di farlo."
+    ipa: "mi a ˈdetto di ˈfarlo"
+    phonetic: "[mi a ˈd̪et̪t̪o d̪i ˈfarlo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1246305" }
+    bases: [{ word: "Mi", base: "mi" }, { word: "ha", ref: "it-0416" }, { word: "detto", ref: "it-1653" }, { word: "di", ref: "it-0850" }, { word: "farlo", ref: "it-1650" }]

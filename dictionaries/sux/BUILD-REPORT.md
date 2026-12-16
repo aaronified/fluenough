@@ -4,52 +4,53 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Sources
 
-* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Sumerian/kaikki.org-dictionary-Sumerian.jsonl`, 2313965 bytes, Last-Modified Fri, 30 Oct 2026 23:08:03 GMT, fetched 2026-12-05; 2503 lines read, 1254 kept for their part of speech and language.
+* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Sumerian/kaikki.org-dictionary-Sumerian.jsonl`, 2313965 bytes, Last-Modified Fri, 30 Oct 2026 23:08:03 GMT, fetched 2026-12-16; 2503 lines read, 1254 kept for their part of speech and language.
 * Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); Wiktionary's own is not read.
 
 ## Measured
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 2.5 s | 26.8 MB |
-| convert | 0.1 s | 22.2 MB |
-| normalise | 0.0 s | 18.9 MB |
-| validate entries | 0.0 s | 18.9 MB |
-| build | 0.0 s | 21.9 MB |
+| fetch (streams the dump) | 1.7 s | 26.9 MB |
+| convert | 0.4 s | 43.8 MB |
+| normalise | 0.2 s | 34.7 MB |
+| validate entries | 0.1 s | 20.6 MB |
+| build | 0.4 s | 45.3 MB |
 
 ## Counts
 
-* Entries: 792; forms rows: 245; search keys: 807; English gloss words: 1597.
-* From the converter: {'records_read': 1254, 'entries': 792, 'form_rows_added_from_form_records': 230, 'form_records_already_in_table': 14, 'form_records_unresolved': 11, 'senses_bare_form_pointer': 0}
+* Entries: 8134; forms rows: 252; search keys: 15869; English gloss words: 4159.
+* From the converter: {'records_read': 8596, 'entries': 8134, 'form_rows_added_from_form_records': 237, 'form_records_already_in_table': 14, 'form_records_unresolved': 4, 'senses_bare_form_pointer': 0}
 
 ## Size
 
-* Pack: 48368 bytes in 6 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 26714}.
-* By part (bytes): {'NOTICE.md': 1463, 'manifest.json': 4773, 'g': 10197, 'e': 26714, 'i': 4891, 'LICENSE.txt': 330}.
+* Pack: 346909 bytes in 14 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 96749}.
+* By part (bytes): {'e': 192350, 'NOTICE.md': 2792, 'manifest.json': 6851, 'g': 47837, 'i': 96749, 'LICENSE.txt': 330}.
 
 ## Coverage (entries with the field)
 
 | Field | Entries | Share |
 |---|---|---|
-| `h` | 792 | 100.0% |
-| `p` | 792 | 100.0% |
-| `s` | 792 | 100.0% |
-| `fm` | 173 | 21.8% |
-| `ety` | 115 | 14.5% |
-| `rel` | 35 | 4.4% |
-| senses with an example | 38 of 1587 | 2.4% |
-| senses with tags | 59 of 1587 | 3.7% |
-| senses with synonyms | 30 of 1587 | 1.9% |
-| entries with any example (sense or Tatoeba) | 33 | 4.2% |
+| `h` | 8134 | 100.0% |
+| `p` | 8134 | 100.0% |
+| `s` | 8134 | 100.0% |
+| `rd` | 7266 | 89.3% |
+| `fm` | 180 | 2.2% |
+| `ety` | 115 | 1.4% |
+| `rel` | 40 | 0.5% |
+| senses with an example | 38 of 10933 | 0.3% |
+| senses with tags | 92 of 10933 | 0.8% |
+| senses with synonyms | 32 of 10933 | 0.3% |
+| entries with any example (sense or Tatoeba) | 33 | 0.4% |
 
-Links to words the pack lacks, dropped: 87.
+Links to words the pack lacks, dropped: 69.
 
 ## Skipped by the converter, by reason
 
 * 1559: form dropped: not in the language's script (e.g. nam-dub₃-sa, namdubsa, nam-gu₅-li, namguli, sag̃)
 * 21: record dropped: headword not in the language's script (e.g. 𒐈, 𒑆, 𒐊, 𒐉, 𒐋)
 * 20: form dropped: the source marked it with an error- tag (e.g. 𒃲𒃲, 𒋾𒋾, 𒌉𒌉, form 𒅊𒅊, 𒁻)
-* 11: form not kept: its base word is not an entry (e.g. 𒋼 -> 𒈨𒋼, 𒋼 -> 𒋼𒂗, 𒈹 -> 𒀭𒈹, 𒀕 -> 𒋼𒀕, 𒆘 -> 𒀭𒆘)
+* 4: form not kept: its base word is not an entry (e.g. 𒆘 -> 𒀭𒆘, 𒉣 -> 𒉣𒆠, 𒊿 -> 𒊿𒊿, 𒀼 -> 𒐈)
 * 2: example dropped: a blocked word, link or number (e.g. 𒀲𒆳𒊏, 𒋼𒀀𒀝𒆤)
 * 1: sense dropped: tagged rare (e.g. 𒈙)
 * 1: record dropped: no usable sense (e.g. 𒈙)

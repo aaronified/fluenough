@@ -1,0 +1,22 @@
+schema: 1
+id: "it-en-grammar-reported-speech"
+kind: "layer"
+core: "it-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech: tense changes"
+license: "CC-BY-SA-4.0"
+description: "How the verb changes in indirect speech (discorso indiretto), from Italian Wikipedia, shown with ten real Tatoeba sentences. Not yet checked by an Italian speaker: please report any mistake."
+pattern:
+  name: "Reported speech: tense changes"
+  slot_name: "speech"
+  slots:
+    "diretto": "the speaker's own words (direct speech)"
+    "indiretto": "the verb in the report (indirect speech)"
+  entries:
+    "presente": "present becomes imperfect"
+    "passato-prossimo": "passato prossimo becomes trapassato prossimo"
+    "futuro": "future becomes past conditional"
+    "condizionale": "present conditional becomes past conditional"
+    "imperfetto": "imperfect stays imperfect"
+    "imperativo": "imperative becomes di and the infinitive"
+  notes: "When the reporting verb is in the past, the verb of the reported speech changes tense (Italian Wikipedia, Discorso indiretto): the present becomes the imperfect (Luigi disse: Mario lavora troppo, Luigi disse che Mario lavorava troppo); the passato prossimo becomes the trapassato prossimo (ha lavorato, aveva lavorato); the future becomes the past conditional (lavorerà, avrebbe lavorato); the present conditional becomes the past conditional (vorrebbe lavorare, avrebbe voluto lavorare); the imperfect stays the imperfect (voleva lavorare); an imperative becomes di with the infinitive (Lavora!, di lavorare). If the reporting verb is in the present, the verb keeps its tense and only the person changes (Luigi XIV dice che il re è lui). Person and place words change with the reporter's point of view, and time words too: domani is usually l'indomani and ieri becomes il giorno prima; qui usually becomes lì. The diretto column is the speaker's own words and the indiretto column is the verb in the report; the forms are those of the Italian Wikipedia examples. The sentences deck has real Tatoeba sentences with their English translations for each change except the present conditional, the imperfect and ieri, for which no matching Tatoeba pair was found. Sources: Italian Wikipedia, Discorso indiretto; sentences from Tatoeba (CC BY 2.0 FR). This unit is thin: it does not cover reported questions."
