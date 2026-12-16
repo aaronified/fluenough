@@ -1,5 +1,25 @@
 # Deck work queue: Bengali completion plan
 
+**Completion pass 2026-12-16** (owner order 2026-12-16: "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba").
+
+`B1Progress` for `bn`, computed from `decks-live` (`decks/index.json` units plus `decks/bn/bn-path.yaml`, the logic of `lib/core/decks/language_catalog.dart`, `countsAsWord` as in `deck.dart`; `decks-live` 11e936537):
+
+| Measure | Before | After |
+|---|---|---|
+| Planned words to B1 (units 0 to 189) | 2,833 | 2,833 |
+| Written (Σ min(has, planned)) | 2,833 (100%) | 2,833 (100%) |
+| Units short of plan / unwritten | 0 / 0 | 0 / 0 |
+| Grammar topics written | 83 of 83 | 83 of 83 |
+| Culture cards (target 72; `genre: culture`) | 144 (bar full) | 144 |
+| Stage | Complete | Complete |
+| Situation sheets (icons of the app: 14) | 10 | 14 (bank, school, work, travel added) |
+
+The smaller bound is B1 plus culture (2,833 words, 72 culture cards): the dictionary pack holds 8,566 Wiktionary entries ([Dictionary-Lang-bn](Dictionary-Lang-bn.md)), so B1 is the limit and it is met. Nothing here lowers a planned count.
+
+- **Situations:** all 14 icons the validator knows (`SITUATION_ICONS`) are now used, each once. The four new sheets list only ids of existing cards (phrasebook, `bn-work`, `bn-school`, `bn-transport`, `bn-travel`, `bn-services`, `bn-journey`, `bn-daily-life`, `bn-grammar-can-must`); no new card text. Pull request #2136 to `decks-live`. The school sheet is words only: no phrase card about school exists, and none is composed.
+- **Exhausted, one line each:** further situations: none, because every icon is used (the app draws no more); school phrases: no sourced phrase card, Tatoeba sentences would need a new card batch, not asked for by a measure; culture beyond 144 cards: only public-domain English translations with rights recorded qualify, none added because the culture bar was already full; dictionary: the pack takes every Wiktionary Bengali entry in the first script that passes the filters ([Dictionary-Lang-bn](Dictionary-Lang-bn.md)), further growth waits on a new Wiktionary extract.
+- **Not re-measured today:** the notes and examples counts of section 1 (state of 2026-11-15) are not part of the measure and were not recounted.
+
 **Status 2026-11-21:** Bengali is Complete on the app's completeness measure (every planned word unit through B1 written, grammar topics and culture shelves full). What follows is the plan and audit of 2026-11-14 to 2026-11-17, kept as written: where it says something is missing or not built, the measure is the newer reading. Review status is not part of the measure.
 
 Status (2026-11-17: section 10 is the close-out plan for the owner directive of the same day; 2026-11-15, after the BN wave): the plan below was built and merged to `decks-live` in 14 pull requests, #1401 to #1458; see section 9 for what is done, what is short and what remains. The rest of this page is the original plan of 2026-11-15, kept as written: its counts and gap lists are the state before the wave. Original status: planning output of 2026-11-15. Nothing here was built, run or pushed. The state was read from `origin/decks-live` (c57783c5, 2026-11-15) with PyYAML over every `decks/bn/*.yaml` and `decks/bn/en/*.yaml`, the path, `decks/sections.yaml`, `decks/creators`, `decks/recommendations`, `docs/review-queue/bn.md`, `tools/phonetic_languages.yaml` and `decks/bn/bn-phonetics.yaml` (the audit scripts read, they did not run the validator or the tests). Task ids: `BN-001` to `BN-069`. Reserved id ranges: `bn-5000` to `bn-6349` (section 2). Highest bn id in use: `bn-4554` on a card, `bn-4560` on a reading question (the two share one namespace); `bn-4561` to `bn-4999` stay free for repairs. Blockers: none (BL-1 and BL-2 of [Deck-Work-Queue-ES-TE](Deck-Work-Queue-ES-TE.md) section 4 are closed; every tool a task needs is on `main`).
