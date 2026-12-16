@@ -1,0 +1,23 @@
+schema: 1
+id: "ru-en-grammar-reported-speech"
+kind: "layer"
+core: "ru-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech: he said that"
+license: "CC-BY-SA-4.0"
+description: "Five verbs of saying, thinking and knowing with что (chto) 'that', in the past, after the English Wikipedia page on indirect speech and the English Wiktionary. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Verb and that-clause"
+  slot_name: "who"
+  slots:
+    "m": "he (masculine singular)"
+    "f": "she (feminine singular)"
+    "pl": "they (plural)"
+  entries:
+    "skazat": "to say, to tell"
+    "govorit": "to speak, to talk; also to say, to tell"
+    "dumat": "to think; to believe, to suppose"
+    "znat": "to know: to be familiar with or accustomed to a person, place, or thing"
+    "otvetit": "to answer, to reply"
+  notes: "English Wikipedia's page on indirect speech says that in Russian the reported clause uses the same verb tense as the speaker's own words, so there is no change of tense of the kind English makes after a past verb. The clause is introduced by что (chto) 'that', the conjunction of the English Wiktionary entry, written after a comma. Each cell joins the pronoun, the past form of the verb from the English Wiktionary entry and что (chto): он (on) сказал (skazal), что (chto). The past forms drop the ending ть (t') of the infinitive and add л (l), ла (la) or ли (li) for masculine, feminine and plural; the stem itself does not change. The English Wiktionary gives сказать (skazat') as the perfective of говорить (govorit') in the sense 'to say, to tell'. A clause that reports a question 'whether' uses ли (li) 'whether, if' in place of что (chto); the English Wiktionary's examples put it after the first word of the clause, the main clause often has a verb of asking or talking, and the entry adds that such a clause can be regarded as indirect speech. A clause with чтобы (chtoby) is not a plain report: the English Wiktionary says it takes an infinitive when no subject is specified and the past form of the verb when a subject is specified, and that the verb, though in the past form, refers to the future. The sentences deck of this unit has only clauses with что (chto), because ли (li) and чтобы (chtoby) are not taught earlier on the path. Sources: English Wikipedia, Indirect speech, section Russian; the English Wiktionary entries что (chto), ли (li) and чтобы (chtoby) and the entry of each verb."
