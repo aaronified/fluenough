@@ -1,0 +1,288 @@
+# Popular works of Kerala in Malayalam, recommended for the learner to find: the learner finds them (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard.
+# Nothing of a work is quoted. No links are given: no link has been checked. Built 2026-12-16 from the English Wikipedia article of each work (plot, award and release facts) and its Wikidata item (the year); every question is answerable from that article.
+# Titles in Malayalam script are Wikidata's Malayalam labels (Kayar: label without the "(novel)"); their readings are from tools/transcribe.py ml. Naalukettu and Ntuppuppakkoranendarnnu have no usable Malayalam label, so their titles are the Latin spellings of their English Wikipedia articles.
+# Levels are defaults (B1) until a reviewer sets them. Not reviewed by a Malayalam speaker (docs/review-queue/ml.md).
+schema: 1
+kind: "recommendations"
+id: "recommendations-ml"
+language: "ml"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # https://en.wikipedia.org/wiki/Nirmalyam and https://www.wikidata.org/wiki/Q7040062, read 2026-12-16
+  - id: "ml-rec-nirmalyam"
+    medium: "film"
+    title: { text: "നിർമ്മാല്യം", reading: "nirmmālyaṁ" }
+    creator: ["ml-m-t-vasudevan-nair"]
+    year: 1973
+    level: "B1"
+    wikidata: "Q7040062"
+    briefing: { en: "A 1973 film written and directed by M. T. Vasudevan Nair in his directorial debut. It follows an oracle of a neglected village temple and the family who depend on the temple." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the oracle's son Appu try to sell to a pawn seller?" }, options: { en: ["The holy sword", "The family's house", "The temple bell"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What outbreak makes the villagers serious about the temple and its rituals?" }, options: { en: ["A cholera outbreak", "A smallpox outbreak", "A flood"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How does the film end?" }, options: { en: ["The oracle leaves the village for good", "The temple is rebuilt and the festival ends happily", "The oracle dances before the goddess and strikes his forehead with the sacred sword until he falls dead"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Thampu and https://www.wikidata.org/wiki/Q7710057, read 2026-12-16
+  - id: "ml-rec-thampu"
+    medium: "film"
+    title: { text: "തമ്പ്", reading: "tamp" }
+    creator: ["ml-g-aravindan"]
+    year: 1978
+    level: "B1"
+    wikidata: "Q7710057"
+    briefing: { en: "A 1978 film written and directed by G. Aravindan about the roving street circus of Kerala. A travelling circus troupe arrives in a village and changes its quiet life for a few days." }
+    questions:
+      - { id: "q1", prompt: { en: "In which village on the banks of the Bharathapuzha did Aravindan film the circus?" }, options: { en: ["Kozhikode", "Thirunavaya", "Alappuzha"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "For how many days is the circus the centre of village life?" }, options: { en: ["One day", "Seven days", "Three days"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Who composed the music of the film?" }, options: { en: ["M. G. Radhakrishnan", "M. S. Baburaj", "V. Dakshinamoorthy"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Khasakkinte_Itihasam and https://www.wikidata.org/wiki/Q6400807, read 2026-12-16
+  - id: "ml-rec-khasakkinte-itihasam"
+    medium: "book"
+    title: { text: "ഖസാക്കിന്റെ ഇതിഹാസം", reading: "khasākkinṟe itihāsaṁ" }
+    creator: ["ml-o-v-vijayan"]
+    year: 1969
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q6400807"
+    briefing: { en: "O. V. Vijayan's first novel, first serialised in 1968 and published as one volume in 1969. A student haunted by guilt leaves his studies and ends up in the remote village of Khasak, where he teaches in a school." }
+    questions:
+      - { id: "q1", prompt: { en: "What work does Ravi take up in the village of Khasak?" }, options: { en: ["He becomes a temple priest", "He opens a shop", "He works in a single-teacher government primary school"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What is the name of the girlfriend Ravi leaves behind?" }, options: { en: ["Padma", "Suhra", "Karuthamma"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does Ravi watch at the end of the novel while waiting for his bus?" }, options: { en: ["A flooded river", "A snake that had struck him withdrawing into its hole", "A temple festival procession"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Balyakalasakhi and https://www.wikidata.org/wiki/Q16137590, read 2026-12-16
+  - id: "ml-rec-balyakalasakhi"
+    medium: "book"
+    title: { text: "ബാല്യകാലസഖി", reading: "bālyakālasakhi" }
+    creator: ["ml-basheer"]
+    year: 1944
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q16137590"
+    briefing: { en: "A Malayalam romantic tragedy by Vaikom Muhammad Basheer, published in 1944 and considered by many his best work. It follows Majeed and Suhra, two neighbours who have loved each other since childhood." }
+    questions:
+      - { id: "q1", prompt: { en: "Who are the two neighbours whose childhood love is the heart of the story?" }, options: { en: ["Majeed and Suhra", "Pathumma and Khadeeja", "Karuthamma and Pareekutty"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Majeed lose in a bicycle accident?" }, options: { en: ["An eye", "A leg", "His voice"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What work does Majeed find in a hotel?" }, options: { en: ["He cooks", "He is the cashier", "He washes dishes"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Pathummayude_Aadu and https://www.wikidata.org/wiki/Q7144865, read 2026-12-16
+  - id: "ml-rec-pathummayude-aadu"
+    medium: "book"
+    title: { text: "പാത്തുമ്മായുടെ ആട്", reading: "pāttummāyuṭe āṭ" }
+    creator: ["ml-basheer"]
+    year: 1959
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q7144865"
+    briefing: { en: "A 1959 novel by Vaikom Muhammad Basheer, whose characters are members of his own family. The action takes place at his home in Thalayolaparambu, where his sister's goat has the run of the house." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose goat is it?" }, options: { en: ["Basheer's mother", "Basheer's sister Pathumma", "A neighbour"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Where does the action of the novel take place?" }, options: { en: ["In a Kozhikode hotel", "On a ship", "At Basheer's home in Thalayolaparambu"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which of Basheer's things does the goat eat, fresh from the press?" }, options: { en: ["Copies of his newest books", "His ink bottles", "His garden tools"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Neelakuyil and https://www.wikidata.org/wiki/Q6986759, read 2026-12-16
+  - id: "ml-rec-neelakuyil"
+    medium: "film"
+    title: { text: "നീലക്കുയിൽ", reading: "nīlakkuyil" }
+    creator: ["ml-ramu-kariat", "ml-p-bhaskaran"]
+    year: 1954
+    level: "B1"
+    wikidata: "Q6986759"
+    briefing: { en: "A 1954 film jointly directed by P. Bhaskaran and Ramu Kariat, based on a story by Uroob. It is a neo-realistic melodrama about a Dalit peasant girl, Neeli, who falls in love with a high caste teacher." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Sreedharan Nair's job?" }, options: { en: ["He is a fisherman", "He is a doctor", "He is a teacher"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Who wrote the story the film is based on?" }, options: { en: ["Uroob", "Basheer", "Thakazhi"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What was special about the film's win at the 2nd National Film Awards?" }, options: { en: ["It won every category", "It was the first South Indian film to win the award", "It was the first film in colour"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Thoovanathumbikal and https://www.wikidata.org/wiki/Q7796009, read 2026-12-16
+  - id: "ml-rec-thoovanathumbikal"
+    medium: "film"
+    title: { text: "തൂവാനത്തുമ്പികൾ", reading: "tūvānattumpikaḷ" }
+    creator: ["ml-padmarajan"]
+    year: 1987
+    level: "B1"
+    wikidata: "Q7796009"
+    briefing: { en: "A 1987 romantic drama written and directed by P. Padmarajan, based partly on his own novel Udakappola. It follows a man who lives a dual life, in town and in his village, and falls in love with two women." }
+    questions:
+      - { id: "q1", prompt: { en: "Which two women is Jayakrishnan torn between?" }, options: { en: ["Clara and Radha", "Sita and Kalyani", "Neeli and Karuthamma"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "From which place does Jayakrishnan's aristocratic family come?" }, options: { en: ["Mysore", "Thrissur", "Palakkad"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is the letter he writes at Thangal's request made to look like?" }, options: { en: ["A love letter from Radha", "A job offer from a bank", "An invitation from a mother superior to a Christian monastery"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Anantaram and https://www.wikidata.org/wiki/Q4751457, read 2026-12-16
+  - id: "ml-rec-anantaram"
+    medium: "film"
+    title: { text: "അനന്തരം", reading: "anantaraṁ" }
+    creator: ["ml-adoor-gopalakrishnan"]
+    year: 1987
+    level: "B1"
+    wikidata: "Q4751457"
+    briefing: { en: "A 1987 psychological drama written and directed by Adoor Gopalakrishnan, also known as Monologue. It is structured like a monologue and follows its protagonist Ajayan through fragmented memories." }
+    questions:
+      - { id: "q1", prompt: { en: "Who tells his life story in three parts?" }, options: { en: ["Balu", "Ajayan", "Thommy"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Whose wife does Ajayan become obsessively attracted to?" }, options: { en: ["The wife of his teacher", "A neighbour's daughter", "Suma, the wife of his foster brother Balu"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What happens in Part III?" }, options: { en: ["The two women, Suma and Nalini, become a single entity in his mind", "He marries Nalini", "He leaves the country"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Swayamvaram_(1972_film) and https://www.wikidata.org/wiki/Q7654086, read 2026-12-16
+  - id: "ml-rec-swayamvaram"
+    medium: "film"
+    title: { text: "സ്വയംവരം", reading: "svayaṁvaraṁ" }
+    creator: ["ml-adoor-gopalakrishnan"]
+    year: 1972
+    level: "B1"
+    wikidata: "Q7654086"
+    briefing: { en: "Adoor Gopalakrishnan's first feature film, from 1972. A newly wed couple who married against their families' wishes leave their hometown and struggle to start a new life." }
+    questions:
+      - { id: "q1", prompt: { en: "What are the names of the newly wed couple?" }, options: { en: ["Majeed and Suhra", "Jayakrishnan and Radha", "Vishwam and Sita"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What does Vishwam dream of having published in a newspaper?" }, options: { en: ["His novel Nirvriti", "A book of poems", "His diary"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Why can Sita not accept the job as a sales girl?" }, options: { en: ["Her husband forbids it", "She cannot pay the required security deposit of 1,000 rupees", "The shop closes before she starts"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Omanathinkal_Kidavo and https://www.wikidata.org/wiki/Q7089566, read 2026-12-16
+  - id: "ml-rec-omanathinkal-kidavo"
+    medium: "song"
+    title: { text: "ഓമനത്തിങ്കൾക്കിടാവോ", reading: "ōmanattiṅkaḷkkiṭāvō" }
+    creator: ["ml-irayimman-thampi"]
+    year: 1813
+    level: "B1"
+    wikidata: "Q7089566"
+    briefing: { en: "A lullaby composed by Irayimman Thampi in 1813 on the birth of Swathi Thirunal, the future Maharajah of Travancore. It remains one of the most popular lullabies in Malayalam." }
+    questions:
+      - { id: "q1", prompt: { en: "For whom was the lullaby composed?" }, options: { en: ["The baby Swathi Thirunal of Travancore", "A child of the Zamorin", "The poet's own daughter"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which word does the lullaby not mention?" }, options: { en: ["Mother", "Sleep", "Night"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which raga was it originally composed?" }, options: { en: ["Nilambari", "Navaroj", "Kurinji"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Randamoozham and https://www.wikidata.org/wiki/Q7291639, read 2026-12-16
+  - id: "ml-rec-randamoozham"
+    medium: "book"
+    title: { text: "രണ്ടാമൂഴം", reading: "raṇṭāmūḻaṁ" }
+    creator: ["ml-m-t-vasudevan-nair"]
+    year: 1984
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q7291639"
+    briefing: { en: "A novel by M. T. Vasudevan Nair that retells the Mahabharata from the point of view of Bhima, rejecting divine intervention in favour of a human-centred portrayal." }
+    questions:
+      - { id: "q1", prompt: { en: "From whose point of view does the novel retell the Mahabharata?" }, options: { en: ["Arjuna", "Bhima", "Yudhishthira"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "In which weekly was it first serialised?" }, options: { en: ["Mathrubhumi Weekly", "Mangalam Weekly", "Kalakaumudi Weekly"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which award did it win in 1985?" }, options: { en: ["The Vayalar Award", "The Jnanpith Award", "The Booker Prize"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Marthandavarma_(novel) and https://www.wikidata.org/wiki/Q3536481, read 2026-12-16
+  - id: "ml-rec-marthandavarma"
+    medium: "book"
+    title: { text: "മാർത്താണ്ഡവർമ്മ", reading: "mārttāṇḍavarmma" }
+    creator: ["ml-c-v-raman-pillai"]
+    year: 1891
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q3536481"
+    briefing: { en: "A historical romance by C. V. Raman Pillai, published in 1891. It follows three protagonists who protect Marthanda Varma's claim to the throne of Venad." }
+    questions:
+      - { id: "q1", prompt: { en: "Between which years does the story take place?" }, options: { en: ["1847 and 1852", "1913 and 1918", "1727 and 1732"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "The heir Marthanda Varma claims the throne of which kingdom?" }, options: { en: ["Venad", "Cochin", "Kozhikode"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is special about the novel?" }, options: { en: ["It is the first Malayalam novel written by a woman", "It is the first historical novel published in Malayalam and in south India", "It was first printed as a travel diary"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Indulekha_(novel) and https://www.wikidata.org/wiki/Q3595070, read 2026-12-16
+  - id: "ml-rec-indulekha"
+    medium: "book"
+    title: { text: "ഇന്ദുലേഖ", reading: "indulēkha" }
+    creator: ["ml-chandu-menon"]
+    year: 1889
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q3595070"
+    briefing: { en: "The first major novel in Malayalam, published in 1889. It is about a beautiful, well-educated Nair woman, Indulekha, and the man she loves." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is the hero Indulekha loves?" }, options: { en: ["Madhavan", "Appunni", "Ajayan"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where does Madhavan run away to in haste?" }, options: { en: ["Mysore", "Bengal", "Colombo"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which month of 1890 did the first edition go out of print?" }, options: { en: ["June", "December", "March"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Ramanan_(play_in_verse) and https://www.wikidata.org/wiki/Q7288915, read 2026-12-16
+  - id: "ml-rec-ramanan"
+    medium: "book"
+    title: { text: "രമണൻ", reading: "ramaṇaṉ" }
+    creator: ["ml-changampuzha"]
+    year: 1936
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q7288915"
+    briefing: { en: "A play written in verse by Changampuzha Krishna Pillai in 1936, a pastoral elegy written after the death of his friend. It is the bestseller of Malayalam literature." }
+    questions:
+      - { id: "q1", prompt: { en: "After whose death did Changampuzha write the elegy?" }, options: { en: ["His father", "His friend Edappally Raghavan Pillai", "His teacher"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What happened to the 1967 film adaptation?" }, options: { en: ["It won a National Award", "It was never released", "It was a box office flop"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What did Kerala University prescribe it as?" }, options: { en: ["A textbook in Malayalam literature", "A prize essay", "A hymn book"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Kayar and https://www.wikidata.org/wiki/Q13110988, read 2026-12-16
+  - id: "ml-rec-kayar"
+    medium: "book"
+    title: { text: "കയർ", reading: "kayar" }
+    creator: ["ml-thakazhi"]
+    year: 1978
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q13110988"
+    briefing: { en: "Thakazhi Sivasankara Pillai's epic novel of 1978, whose title means Coir. It follows the changing life of central Travancore across several generations." }
+    questions:
+      - { id: "q1", prompt: { en: "Where is the novel set?" }, options: { en: ["Wayanad", "Malabar", "Kuttanad"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "How many generations of characters does it cover?" }, options: { en: ["Six", "Two", "Ten"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which epic's episodic structure gave Thakazhi the form for the novel?" }, options: { en: ["The Ramayana", "The Mahabharata", "The Bible"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Chemmeen_(novel) and https://www.wikidata.org/wiki/Q5090595, read 2026-12-16
+  - id: "ml-rec-chemmeen"
+    medium: "book"
+    title: { text: "ചെമ്മീൻ", reading: "cemmīṉ" }
+    creator: ["ml-thakazhi"]
+    year: 1956
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q5090595"
+    briefing: { en: "Thakazhi Sivasankara Pillai's 1956 novel about Karuthamma, the daughter of a Hindu fisherman, and Pareekutti, a Muslim trader's son. It is built on a fishermen's myth about chastity." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is Pareekutti?" }, options: { en: ["The son of a Muslim fish wholesaler", "A Hindu priest", "A boat builder"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What do the fishermen call the Sea Goddess?" }, options: { en: ["Bhagavathi", "Kadalamma, meaning Mother Sea", "Ammu"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the novel win in 1957?" }, options: { en: ["The Jnanpith Award", "The Booker Prize", "The Kendra Sahitya Akademi Award"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Agnisakshi_(novel) and https://www.wikidata.org/wiki/Q13109799, read 2026-12-16
+  - id: "ml-rec-agnisakshi"
+    medium: "book"
+    title: { text: "അഗ്നിസാക്ഷി", reading: "agnisākṣi" }
+    creator: ["ml-lalithambika-antharjanam"]
+    year: 1976
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q13109799"
+    briefing: { en: "Lalithambika Antharjanam's only novel, published as a book in 1976. It tells of a Nambudiri woman drawn into the struggle for social and political emancipation." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the heroine married to Unni Nambudiri?" }, options: { en: ["Indulekha", "Thethikutty", "Karuthamma"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Where does she finally meet her old friend Thankam?" }, options: { en: ["In Madras", "At a temple in Guruvayur", "In the Himalayas"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "In which weekly was the novel first serialised?" }, options: { en: ["Mathrubhumi Illustrated Weekly", "Kalakaumudi Weekly", "Deepika Weekly"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Ntuppuppakkoranendarnnu and https://www.wikidata.org/wiki/Q17040352, read 2026-12-16
+  - id: "ml-rec-ntuppuppakkoranendarnnu"
+    medium: "book"
+    title: { text: "Ntuppuppakkoranendarnnu" }
+    creator: ["ml-basheer"]
+    year: 1951
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q17040352"
+    briefing: { en: "A novella by Vaikom Muhammad Basheer, published in 1951 and one of his most famous works. It is a love story with humour, centred on Kunjupattumma's mother, who boasts of the family's past glory." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean in English?" }, options: { en: ["My Goat Ate My Books", "Walls", "My Granddad Had an Elephant!"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Whom does Kunjupattumma love?" }, options: { en: ["Nisar Ahmed", "Majeed", "Madhavan"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who is the dominant character of the story?" }, options: { en: ["Nisar Ahmed's father", "Kunjupattumma's mother", "The village headman"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Naalukettu_(novel) and https://www.wikidata.org/wiki/Q16387238, read 2026-12-16
+  - id: "ml-rec-naalukettu"
+    medium: "book"
+    title: { text: "Naalukettu" }
+    creator: ["ml-m-t-vasudevan-nair"]
+    year: 1958
+    level: "B1"
+    script: "malayalam"
+    wikidata: "Q16387238"
+    briefing: { en: "M. T. Vasudevan Nair's first major novel, published in 1958. It is set in a declining traditional joint family of Kerala, and its hero is a young man called Appunni." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title name?" }, options: { en: ["The traditional ancestral home of a Nair joint family", "A kind of boat", "A temple festival"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the hero?" }, options: { en: ["Ravi", "Appunni", "Madhavan"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did it receive in 1959?" }, options: { en: ["The Jnanpith Award", "The Padma Shri", "The Kerala Sahitya Akademi Award"] }, answer: 3 }
+    tags: ["unreviewed"]
