@@ -1,0 +1,63 @@
+# Italian's situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of an Italian deck, so progress, audio and notes are the card's own.
+# Nothing is composed here: the phrases are the course's own cards (the phrasebook
+# and its sentence cards), the words are the vocabulary cards of its theme decks.
+# Draft: the choice of cards and the Italian titles need an Italian reviewer.
+schema: 1
+id: it-situations
+name: "Italian situations"
+kind: situations
+language: { code: it, iso639_3: ita, name: Italian, script: latin, tts: it-IT, icon: "It" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by an Italian speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi", it: "Taxi" }
+    phrases: ["it-0024", "it-4363", "it-0019", "it-0017"]
+    words: ["it-2564", "it-5424", "it-2012", "it-2490", "it-2491", "it-2492", "it-2356", "it-2357", "it-2359", "it-5422", "it-2776", "it-2722", "it-2746", "it-5128"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping", it: "Fare acquisti" }
+    phrases: ["it-0024", "it-4362", "it-4365", "it-4326", "it-0016"]
+    words: ["it-2351", "it-2420", "it-6186", "it-2356", "it-2357", "it-2359", "it-5117", "it-5121", "it-5110", "it-5116", "it-2354"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out", it: "Al ristorante" }
+    phrases: ["it-4321", "it-4322", "it-4326", "it-0016", "it-0017"]
+    words: ["it-2333", "it-2741", "it-5171", "it-5173", "it-5170", "it-5169", "it-2328", "it-2327", "it-2326", "it-2321", "it-0010", "it-2323", "it-2324", "it-2280", "it-2282", "it-2283", "it-6483", "it-5172"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The doctor", it: "Dal medico" }
+    phrases: ["it-4111", "it-0026"]
+    words: ["it-2157", "it-2155", "it-2706", "it-2707", "it-5143", "it-5145", "it-5138", "it-5141", "it-5153", "it-5586", "it-5580", "it-5148", "it-2630", "it-2647", "it-2650", "it-2645", "it-5139"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions", it: "Indicazioni stradali" }
+    phrases: ["it-0025", "it-4363"]
+    words: ["it-2490", "it-2491", "it-2492", "it-2493", "it-2494", "it-2495", "it-2496", "it-2497", "it-2498", "it-2499", "it-2500", "it-2501", "it-2012", "it-2011", "it-1733", "it-1734", "it-2083", "it-6334"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains", it: "Il treno" }
+    phrases: ["it-4363", "it-4209", "it-4000", "it-0024"]
+    words: ["it-2560", "it-2746", "it-6321", "it-2800", "it-5406", "it-5407", "it-5412", "it-6322", "it-6337", "it-6338", "it-2561"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel", it: "Albergo" }
+    phrases: ["it-0025", "it-0014"]
+    words: ["it-2701", "it-2702", "it-5699", "it-6338", "it-5173", "it-2841", "it-2860", "it-2843", "it-2847", "it-5416", "it-2326", "it-5934", "it-2776"]
+  - id: "post-bank"
+    icon: "post"
+    title: { en: "Post office and bank", it: "Posta e banca" }
+    phrases: ["it-0024"]
+    words: ["it-2747", "it-2708", "it-2815", "it-2814", "it-1815", "it-5393", "it-2796", "it-6483", "it-6484", "it-6485", "it-6488", "it-6486", "it-6487", "it-2358"]
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and apologies", it: "Saluti e scuse" }
+    phrases: ["it-0011", "it-0012", "it-0013", "it-0014", "it-0015", "it-0016", "it-0017", "it-0018", "it-0019", "it-0020", "it-0029", "it-4102", "it-4110", "it-4350", "it-4351", "it-0027", "it-0030", "it-0022", "it-0023", "it-0031"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency", it: "Emergenza" }
+    phrases: ["it-0026"]
+    words: ["it-5205", "it-5957", "it-5955", "it-5580", "it-5958", "it-5959", "it-5716", "it-6685", "it-5704", "it-6490", "it-2706", "it-5962", "it-6684", "it-6689", "it-5969"]
