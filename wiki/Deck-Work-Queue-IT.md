@@ -99,3 +99,23 @@ Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture,
 | Culture cards (genre `culture`, core) | 68 of 72 (94 percent); 86 proverbs are genre `proverbs` and do not count |
 | Situations file | none |
 | Units short of plan | 0 |
+
+### B1Progress after (2026-12-16, from regenerated `decks/index.json`)
+
+| Measure | Before | After |
+|---|---|---|
+| Stage | Beta | Complete |
+| Words to B1 | 2,393 of 2,393 | 2,393 of 2,393 |
+| Grammar topics | 19 of 21 | 21 of 21 |
+| Culture cards | 68 of 72 | 72 of 72 (plus 86 proverbs, not counted) |
+| Situations | none | 10 sheets, `it-situations.yaml` |
+
+Merged on decks-live, each with CI green and one Sonnet review whose blocking findings were fixed: #2131 (10 situation sheets of existing card ids: taxi, shops, eat, doctor, traffic, rail, hotel, post-bank, greetings, emergency) and #2132 (grammar units `conditional-clauses` and `reported-speech`: rules from it.wikipedia "Periodo ipotetico" and "Discorso indiretto", examples real Tatoeba pairs, CC BY 2.0 FR; 4 more Dante cards, Italian from Gutenberg 1000, English Longfellow 1867 from Gutenberg 1001 to 1003, public domain).
+
+### Remaining gaps and exhausted sources
+
+- Situations are thin on phrases (doctor, hotel, post-bank, emergency have 1 to 2): the course has about 21 phrasebook phrases and few sentence cards; no Tatoeba-sourced phrase cards were added. Weak fits for a reviewer to drop: it-4000 (rail), it-0025 (traffic), it-2796 (post-bank).
+- The two new grammar units are thin: no reported questions, no connectives such as qualora or purche (no read source). Present-conditional and imperfect rows of reported speech have no Tatoeba pair.
+- Culture is at the app measure's 72; Petrarch, Leopardi, Machiavelli and Pinocchio stay out (no source names translator, year and rights basis). Wikibooks, Gutendex and the Wikipedia and Wiktionary action APIs are blocked by the proxy (429), so pages were read with WebFetch.
+- Dictionary: no Italian dictionary gap recorded here; Italian pack status is on [Dictionary-Queue](Dictionary-Queue.md).
+- Nothing is checked by an Italian speaker.
