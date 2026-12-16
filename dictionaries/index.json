@@ -409,10 +409,10 @@
   },
   "arc": {
    "name": "Aramaic (Imperial)",
-   "version": "2026-12-05",
+   "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 1874,
+   "words": 2068,
    "forms": 2285,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -421,41 +421,51 @@
     "w": {
      "name": "Wiktionary",
      "licence": "CC BY-SA 4.0",
-     "dump": "2026-12-05"
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 113595,
+   "bytes": 121269,
    "files": [
     {
      "path": "arc/manifest.json",
-     "bytes": 4926,
-     "sha256": "a81cf40592c33a6c87223d15d15164c43e6cb839c92956dabe8790c414aed37a"
+     "bytes": 5458,
+     "sha256": "d9a38d934f139300b05919325958317bb3dc6101474150a79ac6eae914969fd1"
     },
     {
      "path": "arc/e0000.jsonl.gz",
-     "bytes": 40931,
-     "sha256": "b8f79000badf22420ae1f29ebf6a5c742f0c7be79777c4c80896e893a9e9f7f2"
+     "bytes": 39839,
+     "sha256": "0a129ae9de6b3046d663c53babf972eddf3dc9c68bae6fc1d2dffa21895069e1"
     },
     {
      "path": "arc/e0001.jsonl.gz",
-     "bytes": 32345,
-     "sha256": "25bb2ba8de0ab667a55a520e768b8f1106a2671ab00cd96f120f764fa5fc5b5d"
+     "bytes": 35468,
+     "sha256": "9e5c14b144271ce2343f00f9f6c1a245d0674e0682bb7130da03d41cdf0e8395"
+    },
+    {
+     "path": "arc/e0002.jsonl.gz",
+     "bytes": 2844,
+     "sha256": "36a73c1eef5a93c66cf2fe42c988e0d9a0464e9b88a30bbe37d356b9e08376ca"
     },
     {
      "path": "arc/i0000.tsv.gz",
-     "bytes": 14062,
-     "sha256": "187ddc19c81ea1f2169759cbd88cdcf9a0b239e92e180653503e9520b73bc204"
+     "bytes": 15003,
+     "sha256": "14134608a1c3e92eca3b54729fa81b59a097b499bcfaff2df0f100bc0210c8b3"
     },
     {
      "path": "arc/g0000.tsv.gz",
-     "bytes": 19521,
-     "sha256": "cc44265d0e5f96332867dc66ab1115ebb880dbf59df2c1801982a8faa41a355f"
+     "bytes": 20327,
+     "sha256": "ad4604f7012e7b6b4317fce8d5868ecdaa784ca5880f1883d8ec4534398f76fd"
     },
     {
      "path": "arc/NOTICE.md",
-     "bytes": 1470,
-     "sha256": "daf71f943b5dab6c1b80327f7d783deead12e69625b9140d0b8d02588dc95730"
+     "bytes": 1990,
+     "sha256": "5ec8ba917a2be7b46caf7af4c984d3995ba93581b53b05c021caef0695f373c0"
     },
     {
      "path": "arc/LICENSE.txt",
@@ -543,6 +553,177 @@
      "path": "as/LICENSE.txt",
      "bytes": 330,
      "sha256": "4f012259862d997ccff445fd07c2d558212aa76598675d5ffb72cb4cd4ee7ca5"
+    }
+   ]
+  },
+  "awa": {
+   "name": "Awadhi",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 100,
+   "forms": 11,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 11410,
+   "files": [
+    {
+     "path": "awa/manifest.json",
+     "bytes": 2567,
+     "sha256": "94099a5477f5cf63072669e102f45227b2506e2bce847d9cd57de15f4d9a26dc"
+    },
+    {
+     "path": "awa/e0000.jsonl.gz",
+     "bytes": 4840,
+     "sha256": "482eb4dc130d4fbcd02e52b085b4240b28c732c3b344803c7fdedaa1a91ebcd0"
+    },
+    {
+     "path": "awa/i0000.tsv.gz",
+     "bytes": 789,
+     "sha256": "2d4a7ceb48b30f5f20070cf12a136612843d1ace321399bcd1f5bcf6133ee767"
+    },
+    {
+     "path": "awa/g0000.tsv.gz",
+     "bytes": 935,
+     "sha256": "577a525af08c5b194a4fa3a9d1023499723a2e24c87954670274620e30a9e0d2"
+    },
+    {
+     "path": "awa/NOTICE.md",
+     "bytes": 1951,
+     "sha256": "0e30bef91e4c0099da57c7e3e3ae15c574004fa28c5822e52d7b42afc98f5db3"
+    },
+    {
+     "path": "awa/LICENSE.txt",
+     "bytes": 328,
+     "sha256": "cd8951b0f01755fd3ed3867bde8d8c5db49decad65db367b3be3e4234a5fa504"
+    }
+   ]
+  },
+  "bgc": {
+   "name": "Haryanvi",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 224,
+   "forms": 13,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 17999,
+   "files": [
+    {
+     "path": "bgc/manifest.json",
+     "bytes": 2803,
+     "sha256": "177821a3e2ba7707e496877edea4fde5e4dcafea748400f6b3c572da691abb60"
+    },
+    {
+     "path": "bgc/e0000.jsonl.gz",
+     "bytes": 7892,
+     "sha256": "a1d187cfc4463ecc787c7f9ae4cf641f3821dd6ff9d351a0d0969661d90c0391"
+    },
+    {
+     "path": "bgc/i0000.tsv.gz",
+     "bytes": 1692,
+     "sha256": "ecca66e6c12ccb014752f63a7a6315d53bac36070ee5dee606c13faf1715a722"
+    },
+    {
+     "path": "bgc/g0000.tsv.gz",
+     "bytes": 3325,
+     "sha256": "842c2ba5ce8a89aaca7df1f7dff9a82d2ee15392f610945be47dc80e2e939973"
+    },
+    {
+     "path": "bgc/NOTICE.md",
+     "bytes": 1957,
+     "sha256": "1cfec0ff0338e8e8922d0caa233321b5e014217f4a0dc4df7dc27b529c58f2f4"
+    },
+    {
+     "path": "bgc/LICENSE.txt",
+     "bytes": 330,
+     "sha256": "0893ffe71d5c2d06192355edf16ed83d36553dae2b7b2762a7a50972bfd657d6"
+    }
+   ]
+  },
+  "bho": {
+   "name": "Bhojpuri",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 462,
+   "forms": 0,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 21301,
+   "files": [
+    {
+     "path": "bho/manifest.json",
+     "bytes": 2866,
+     "sha256": "962b90232abfddf762b20dbdf2fbddc2bed4215815eb6e827504431f4880d080"
+    },
+    {
+     "path": "bho/e0000.jsonl.gz",
+     "bytes": 10232,
+     "sha256": "e1e818e310a3088d21f28c44857d1b71038083a78000650dc7eecfc661c0083b"
+    },
+    {
+     "path": "bho/i0000.tsv.gz",
+     "bytes": 3181,
+     "sha256": "f350d69dcf4c4bc56fc0cbbfd27843ec79c44933c7fc0723e14dbc88a89c706d"
+    },
+    {
+     "path": "bho/g0000.tsv.gz",
+     "bytes": 2735,
+     "sha256": "256c041e46e2c209c6277119ed93ce919ff8ae8c5968760a6c695bd72487b1cb"
+    },
+    {
+     "path": "bho/NOTICE.md",
+     "bytes": 1957,
+     "sha256": "76dc30180e60e5c4a5237a5d6cd95cd1e08d06859d8817bf4078d83dbb09401b"
+    },
+    {
+     "path": "bho/LICENSE.txt",
+     "bytes": 330,
+     "sha256": "78156c51ea9e75b7baef4db29885acfd23acec83dd2011e6fbd2f00176a3c700"
     }
    ]
   },
@@ -645,6 +826,63 @@
      "path": "bn/LICENSE.txt",
      "bytes": 329,
      "sha256": "d051298dfbaddad3b2f42576160c4cb2228ea602e3bada768a2f6b3d5b62cbcc"
+    }
+   ]
+  },
+  "brx": {
+   "name": "Bodo",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 66,
+   "forms": 8,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 8191,
+   "files": [
+    {
+     "path": "brx/manifest.json",
+     "bytes": 2324,
+     "sha256": "663dd461ba8c219227566611d28bf392dbb7ec2192d70a2800704eae794518ab"
+    },
+    {
+     "path": "brx/e0000.jsonl.gz",
+     "bytes": 2596,
+     "sha256": "7ab3d0bfb67caa767a672a7df00bbfb9b214fdd89c527bae7cc66c2712690ca1"
+    },
+    {
+     "path": "brx/i0000.tsv.gz",
+     "bytes": 513,
+     "sha256": "1f8d4323deb01ae539aad8737ea3965bcd59077dac7793089c87e54e962511b0"
+    },
+    {
+     "path": "brx/g0000.tsv.gz",
+     "bytes": 487,
+     "sha256": "c2ba5dcc5c4a8c7b2b3121dca1af5d9d224de29b4dfe7520fd03f6e027c81634"
+    },
+    {
+     "path": "brx/NOTICE.md",
+     "bytes": 1945,
+     "sha256": "d0b52ac9ece8f6540f8a700c05192a670c1625d8a6a9bba8754e744ad7986cde"
+    },
+    {
+     "path": "brx/LICENSE.txt",
+     "bytes": 326,
+     "sha256": "2f039450cf2b837413b58424804c79daa6d4fc343a4cdffb7343d627c1510194"
     }
    ]
   },
@@ -1404,6 +1642,160 @@
      "path": "de/LICENSE.txt",
      "bytes": 328,
      "sha256": "9c2dca49683d7ac0fb0d49f231aaed61d9e74564d02ba87b8ba133e216b52792"
+    }
+   ]
+  },
+  "doi": {
+   "name": "Dogri",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 41,
+   "forms": 4,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 7992,
+   "files": [
+    {
+     "path": "doi/manifest.json",
+     "bytes": 2533,
+     "sha256": "7f0a89c131665953df88661516dc26a4a85dcc24825d1c8a75d55441374a09e6"
+    },
+    {
+     "path": "doi/e0000.jsonl.gz",
+     "bytes": 2461,
+     "sha256": "bb7fe7cdd4f9c0839c99f4f0c7921dbeb54160b1ae04bad605becd43ff285681"
+    },
+    {
+     "path": "doi/i0000.tsv.gz",
+     "bytes": 408,
+     "sha256": "fd13e10fc1485d954666a17867edd43a067a0ebbe075e0c1515c6b983d96109b"
+    },
+    {
+     "path": "doi/g0000.tsv.gz",
+     "bytes": 315,
+     "sha256": "dea1483d982be00def71d3e8f8f9ca0e5f00f4a1c6e60291d1bef8fca2d55d91"
+    },
+    {
+     "path": "doi/NOTICE.md",
+     "bytes": 1948,
+     "sha256": "70b102bb0f7477adad1478112769066969153751a70e1198fb5b64eeb3411291"
+    },
+    {
+     "path": "doi/LICENSE.txt",
+     "bytes": 327,
+     "sha256": "c9acf4f6d2afd1bb0e3d4d680870c65c741cbeb8d559b3002b6cefbeb39db78b"
+    }
+   ]
+  },
+  "egy": {
+   "name": "Egyptian",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 8297,
+   "forms": 0,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "d": {
+     "name": "Wikidata lexemes",
+     "licence": "CC0 1.0",
+     "dump": "2026-12-16"
+    }
+   },
+   "format": 1,
+   "bytes": 378251,
+   "files": [
+    {
+     "path": "egy/manifest.json",
+     "bytes": 6101,
+     "sha256": "2c5de0f0b3c60f302e6205d1354be9cc9bb785a97822292b60e632298334d67c"
+    },
+    {
+     "path": "egy/e0000.jsonl.gz",
+     "bytes": 24471,
+     "sha256": "b88c84be0426a2940af1182051101483474030b49dfa69030f96323fdb40cacf"
+    },
+    {
+     "path": "egy/e0001.jsonl.gz",
+     "bytes": 24848,
+     "sha256": "b06e547a0c249d9da3371e847e9a717b8b19d21009349260982f5c3d389c987e"
+    },
+    {
+     "path": "egy/e0002.jsonl.gz",
+     "bytes": 24584,
+     "sha256": "01d30faf93ee9cec2ea56c3c090c07cfebaac47118922e7906f141528e311d33"
+    },
+    {
+     "path": "egy/e0003.jsonl.gz",
+     "bytes": 24147,
+     "sha256": "8504a5dde8664b4b243bdec83d40e43aecea212c1b0d5e0df12a96f79bddfdf9"
+    },
+    {
+     "path": "egy/e0004.jsonl.gz",
+     "bytes": 24568,
+     "sha256": "595f5d897f919693f63a2525c217d2f0addd1e8fb099b6c14fd6f27fd60282c6"
+    },
+    {
+     "path": "egy/e0005.jsonl.gz",
+     "bytes": 24444,
+     "sha256": "23ff2ea06f11f34895538398bddc3ba5131b015bb1904ac4f2f0bf55883b8df0"
+    },
+    {
+     "path": "egy/e0006.jsonl.gz",
+     "bytes": 23843,
+     "sha256": "9c5097ff7333a2dbbfda2298090bc8fd32d03005e5533bd80651f1addc796208"
+    },
+    {
+     "path": "egy/e0007.jsonl.gz",
+     "bytes": 25833,
+     "sha256": "8039210188e134f02c1044c482668aa2d5b478a11d2317ee6ef34270042add26"
+    },
+    {
+     "path": "egy/e0008.jsonl.gz",
+     "bytes": 8219,
+     "sha256": "23a08f408bfbcd230ccf7af69d0925c687e8621df0ea65c83f4454a1d7da53a8"
+    },
+    {
+     "path": "egy/i0000.tsv.gz",
+     "bytes": 114406,
+     "sha256": "a2679340a4e99dd8962275e98e1fe822a5c4ff126c365c4156b7ab38f1d7ff32"
+    },
+    {
+     "path": "egy/g0000.tsv.gz",
+     "bytes": 50363,
+     "sha256": "de1312f61d97c9cb14291aab9f5b6a877e66085808c2a998171a04b6275e2930"
+    },
+    {
+     "path": "egy/NOTICE.md",
+     "bytes": 2094,
+     "sha256": "4467238c2cea8a0b0d1b82bfbd4fbd6bf264858931ef1f3eca050f282d026b81"
+    },
+    {
+     "path": "egy/LICENSE.txt",
+     "bytes": 330,
+     "sha256": "7e02cc51cb403cb2ee5abb1fea6f0073db0fbc5c904a0011f7ff6a6c85c233f0"
     }
    ]
   },
@@ -4957,12 +5349,69 @@
     }
    ]
   },
+  "gbm": {
+   "name": "Garhwali",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 57,
+   "forms": 13,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 8877,
+   "files": [
+    {
+     "path": "gbm/manifest.json",
+     "bytes": 2583,
+     "sha256": "eb27337eb08c01130d61a30bd1d3193894e5e2e81972b9c1d6d8e182188593cc"
+    },
+    {
+     "path": "gbm/e0000.jsonl.gz",
+     "bytes": 3216,
+     "sha256": "4660c9a0beb572455cb05c10ebc62480d3d2c5be8e2ad4d9c4efbbd994ac265e"
+    },
+    {
+     "path": "gbm/i0000.tsv.gz",
+     "bytes": 491,
+     "sha256": "11bd1628697ac8b4efa598e0af1006cf90d7dc872500fdd98cc422ea44407139"
+    },
+    {
+     "path": "gbm/g0000.tsv.gz",
+     "bytes": 300,
+     "sha256": "c6589638f39d8e65b1232ca2c7153d2b0ee928563363fae993969ab613aa5f28"
+    },
+    {
+     "path": "gbm/NOTICE.md",
+     "bytes": 1957,
+     "sha256": "df5f8665792d490a5bc6238fcb0558f48fea6816a08bd11d30192f44a47c347b"
+    },
+    {
+     "path": "gbm/LICENSE.txt",
+     "bytes": 330,
+     "sha256": "d95023b29133b52aaca624e09aee87caa86dec509ade2872d0e60f9f1cb31883"
+    }
+   ]
+  },
   "gmy": {
    "name": "Mycenaean Greek",
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 329,
+   "words": 333,
    "forms": 45,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -4972,35 +5421,40 @@
      "name": "Wiktionary",
      "licence": "CC BY-SA 4.0",
      "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 27133,
+   "bytes": 28201,
    "files": [
     {
      "path": "gmy/manifest.json",
-     "bytes": 3668,
-     "sha256": "9c41fb7e12da870b299f3e0a566bedb92a876b8ab71fd894f0b367733cf7854a"
+     "bytes": 4040,
+     "sha256": "ffcc7c4fa0c37acf4661e353b01e793f68ec2e5cd09a55130690bedf19a1b6cd"
     },
     {
      "path": "gmy/e0000.jsonl.gz",
-     "bytes": 16041,
-     "sha256": "28c13634cf50c794db6c50ffc88d266b1a3502dee08895f05fb6000d6f9cca41"
+     "bytes": 16174,
+     "sha256": "4cab582e3712e7400ff1d35e261723eb840d8bb8e1efab04bfaed4f4dc195db2"
     },
     {
      "path": "gmy/i0000.tsv.gz",
-     "bytes": 1940,
-     "sha256": "9cd05e0ce39663fb3d6411ddc1be36dec51fdcf6d0239da26cc064b213506fbc"
+     "bytes": 1963,
+     "sha256": "49cae8ccc1d6a48222df41ad127d5e9887eeb7100e1b2e9fb440b9c88b71cb05"
     },
     {
      "path": "gmy/g0000.tsv.gz",
-     "bytes": 3655,
-     "sha256": "84cc495fecf878a6f75ea70af78ec22aaf0dcd8fee05b5537a6de1d546259503"
+     "bytes": 3678,
+     "sha256": "982c15a3ea039331512537d0e549e408353776db3243284a3d743e1b3c3ff697"
     },
     {
      "path": "gmy/NOTICE.md",
-     "bytes": 1492,
-     "sha256": "19739c342d0827292eda2cc8b1b7c29ad1de0affa51c993b79440b506c4c18c9"
+     "bytes": 2009,
+     "sha256": "aa0a28416fa224ff2120f00c6b8ac1c2d146c1ce481f878181ad0ec2356726e1"
     },
     {
      "path": "gmy/LICENSE.txt",
@@ -5333,7 +5787,7 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 1686,
+   "words": 1963,
    "forms": 2234,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -5347,41 +5801,46 @@
     "t": {
      "name": "Tatoeba",
      "licence": "CC BY 2.0 FR",
-     "dump": "2026-12-05"
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 176428,
+   "bytes": 195359,
    "files": [
     {
      "path": "ha/manifest.json",
-     "bytes": 2715,
-     "sha256": "5de4e6741f624ac2c7dcfcd01396af4cc9873f5140332359fc9762cb8ed93a4c"
+     "bytes": 3082,
+     "sha256": "2c78227c22ff293fca91c3d5b023b0ba691eb0611cc6e173a820dd25c6fb0274"
     },
     {
      "path": "ha/e0000.jsonl.gz",
-     "bytes": 82223,
-     "sha256": "c483379f2a5980b4f23e47f678c4f1de1c0c5ec5ea3ed02e80ba32f34efdbc9f"
+     "bytes": 78331,
+     "sha256": "633e8783a182ac62b2bc3fd32e3b2f7d79643e8fff67e4ded78a7d2246866ba4"
     },
     {
      "path": "ha/e0001.jsonl.gz",
-     "bytes": 52258,
-     "sha256": "9bdd2762ff3903879f3473570692e0b7510f4156492b3ce304f99de73a9a492f"
+     "bytes": 71245,
+     "sha256": "69b131f2cacfc943719946f87de34e517f9b4faa5b55967a0292bb61636b716b"
     },
     {
      "path": "ha/i0000.tsv.gz",
-     "bytes": 17965,
-     "sha256": "e5c4292fb1b41d8cfe6df737a57c8f9b44568e79c4d3cd3af6313d43e0aeada6"
+     "bytes": 19603,
+     "sha256": "b1e0f1af2f7e6c1f575c8549d132f063b5fc44af14bde15297a6792d3fc0ac4a"
     },
     {
      "path": "ha/g0000.tsv.gz",
-     "bytes": 18673,
-     "sha256": "dca5d70d9cc77fad5a59dd7c6abbfaefcf272dc0c4a33d6882cb790cf6a6838a"
+     "bytes": 19997,
+     "sha256": "4eb16f732e0d8e4285cc17a6977b11ab2de48aa82b318bbd7104832edf25a244"
     },
     {
      "path": "ha/NOTICE.md",
-     "bytes": 2267,
-     "sha256": "5bc46443e09bab3887f088d875500ab146c0d26399fea00294db56745031d8b9"
+     "bytes": 2774,
+     "sha256": "9f1f490d5e897749e7d4b26ff9cb456ec3b1dde96e36da58f7e58759213cfc9e"
     },
     {
      "path": "ha/LICENSE.txt",
@@ -7861,13 +8320,13 @@
     }
    ]
   },
-  "kn": {
-   "name": "Kannada",
-   "version": "2026-12-04",
+  "kha": {
+   "name": "Khasi",
+   "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 2298,
-   "forms": 21286,
+   "words": 232,
+   "forms": 35,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "min_app": "0.14.0",
@@ -7875,51 +8334,123 @@
     "w": {
      "name": "Wiktionary",
      "licence": "CC BY-SA 4.0",
-     "dump": "2026-12-04"
+     "dump": "2026-10-30"
     },
     "t": {
      "name": "Tatoeba",
      "licence": "CC BY 2.0 FR",
-     "dump": "2026-11-28"
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 382947,
+   "bytes": 27942,
+   "files": [
+    {
+     "path": "kha/manifest.json",
+     "bytes": 2697,
+     "sha256": "2fd24ec7b18478dc40c88f19add811f79ba8a8f7e42c9213bab2564cb82c4a06"
+    },
+    {
+     "path": "kha/e0000.jsonl.gz",
+     "bytes": 18664,
+     "sha256": "228a73fd819894f9bb259e91bf6f89ee834d710ffd07bdea740471903cd086f8"
+    },
+    {
+     "path": "kha/i0000.tsv.gz",
+     "bytes": 1382,
+     "sha256": "3b691e2ae559b51cce0f8691e17cccbc63f1484eeebf0c771654ed354d815179"
+    },
+    {
+     "path": "kha/g0000.tsv.gz",
+     "bytes": 2108,
+     "sha256": "87bf307dc9dde70c84120894bd00c3ea86f8560459670c099fa61817091b56e7"
+    },
+    {
+     "path": "kha/NOTICE.md",
+     "bytes": 2764,
+     "sha256": "b5bf1132bb570812fa3fe73d1ffb7d14a1b6f71c350db154558b11adf64dfe41"
+    },
+    {
+     "path": "kha/LICENSE.txt",
+     "bytes": 327,
+     "sha256": "7ae850c30cc90ff4586c2816136235f5cf102877b4c052cb676cbc35d4c8b61b"
+    }
+   ]
+  },
+  "kn": {
+   "name": "Kannada",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 3599,
+   "forms": 21184,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "t": {
+     "name": "Tatoeba",
+     "licence": "CC BY 2.0 FR",
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 460446,
    "files": [
     {
      "path": "kn/manifest.json",
-     "bytes": 7434,
-     "sha256": "bfc0bc10bd95082172f2aeafae5ccc2427e315c02dc3d5ea37d73efbdff6dc32"
+     "bytes": 8045,
+     "sha256": "c407d8d284fb6ba6ce0a612bf29024caee60e35c1990c44f956d6a702125916a"
     },
     {
      "path": "kn/e0000.jsonl.gz",
-     "bytes": 121186,
-     "sha256": "6d398755b11e13ca32f9427266cdf27c51c3c0641f96be6386973d33f1892192"
+     "bytes": 99243,
+     "sha256": "0da61d02c97a076f30bbf34e49109526834e6d2388c49cec20034d344f385e4e"
     },
     {
      "path": "kn/e0001.jsonl.gz",
-     "bytes": 109866,
-     "sha256": "c35bd7b89ee7d04c53b9488afdb29a7a9964da5005b70fabd5985b539c1e29bd"
+     "bytes": 84101,
+     "sha256": "4e67aa7603f347400279e002ba8472383740f83426128a9f18797d81c2ec56f5"
     },
     {
      "path": "kn/e0002.jsonl.gz",
-     "bytes": 36877,
-     "sha256": "1530d77834445daa3a627287b10e2ab730acceeb4b9b8646b477cc5bcba7ed52"
+     "bytes": 85291,
+     "sha256": "031b1d67ddf358181bfdbf1b8c1cd25f8115ca1dd0b8d85675f2d4879b3860a2"
+    },
+    {
+     "path": "kn/e0003.jsonl.gz",
+     "bytes": 55309,
+     "sha256": "ce69a39cbb5a1308bd1f5a78c721b688f30f719ba220ba4c0f2990e456e10b6e"
     },
     {
      "path": "kn/i0000.tsv.gz",
-     "bytes": 79026,
-     "sha256": "eeada4376b66dc919879fa8898a7b8187c366aa117f857ca919d5dc9497e5a81"
+     "bytes": 91595,
+     "sha256": "c141fb84e17cf81807ee1cb00a35bbdcbfdea315dd8a06acb5f288373e3922d9"
     },
     {
      "path": "kn/g0000.tsv.gz",
-     "bytes": 25847,
-     "sha256": "86fa01692ad74923e439c5067032e842cf173ee0bceb94e59c343031a9e3d60d"
+     "bytes": 33402,
+     "sha256": "bc86fff3cd49d75608abcb30b409141ef599a5b23d34632dd9f8cb6abe34edeb"
     },
     {
      "path": "kn/NOTICE.md",
-     "bytes": 2382,
-     "sha256": "ff5ba0b495276bc6fe54d2438135e3626d5362f564c4e48b9ba54fadb2e415a5"
+     "bytes": 3131,
+     "sha256": "24dc95c2f5dbfde8621324f37fdb3b0f36477f5a91e17de897cd73921358909a"
     },
     {
      "path": "kn/LICENSE.txt",
@@ -8185,7 +8716,7 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 1135,
+   "words": 1226,
    "forms": 1963,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -8195,40 +8726,45 @@
      "name": "Wiktionary",
      "licence": "CC BY-SA 4.0",
      "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 99170,
+   "bytes": 103751,
    "files": [
     {
      "path": "kok/manifest.json",
-     "bytes": 3888,
-     "sha256": "19d5a5c028899a36b21c54f9a526d9ff8d536a555b55352cc6f013e67070e0d2"
+     "bytes": 4277,
+     "sha256": "1301216a432dac3337d179f3a2ed0a74832162c056b25938a0230dacf80e54cc"
     },
     {
      "path": "kok/e0000.jsonl.gz",
-     "bytes": 53575,
-     "sha256": "37a1be8ee839e06685dcdc3f801e1b353e5077297c1f3981db67bca50f6e2670"
+     "bytes": 51791,
+     "sha256": "341a584454183a53f6197d13252b616eb006778d8984032c35852b17749a8ed1"
     },
     {
      "path": "kok/e0001.jsonl.gz",
-     "bytes": 8339,
-     "sha256": "b7beba8a5020106fec229a424d27512603e59f7983eeb7dfcde484f46a67a344"
+     "bytes": 12719,
+     "sha256": "c0939de46005432509ba7cc4c2fdf356bbeb87cb8981a92b9791d4f279a901e0"
     },
     {
      "path": "kok/i0000.tsv.gz",
-     "bytes": 23335,
-     "sha256": "d499d19d619bfbec796fa16bbfd0985fa5afb43dbeebfb59c89e28c0a10bbf5c"
+     "bytes": 24059,
+     "sha256": "280b6e37ac3a0ae81a2a496ed8b0d928e406422a43c3f1d83328873ab518082a"
     },
     {
      "path": "kok/g0000.tsv.gz",
-     "bytes": 8201,
-     "sha256": "7a984c20ca8fc0c031f541d69a3f5a72f35301c0d772985bf00428a8b840bd22"
+     "bytes": 8608,
+     "sha256": "d08b471ff26230ead250ed95e5c61997f1c227f516002fc9735bda49f68e7e73"
     },
     {
      "path": "kok/NOTICE.md",
-     "bytes": 1503,
-     "sha256": "7a8507825ce4554acad2b78434d8ed416de452c83acd7ff8cc6fb0b64e334651"
+     "bytes": 1968,
+     "sha256": "d791fe617eb678865847f58eb790c5f30823a02daa9bb3b4f6b5624b8862824c"
     },
     {
      "path": "kok/LICENSE.txt",
@@ -8242,8 +8778,8 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 1487,
-   "forms": 2297,
+   "words": 1765,
+   "forms": 2294,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "min_app": "0.14.0",
@@ -8252,40 +8788,45 @@
      "name": "Wiktionary",
      "licence": "CC BY-SA 4.0",
      "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 132441,
+   "bytes": 143968,
    "files": [
     {
      "path": "ks/manifest.json",
-     "bytes": 12237,
-     "sha256": "3060f2a5a9bf600cf0fc20f57bf3dd75ccbf5b53519c9ecc588a0bdae6babcdf"
+     "bytes": 12702,
+     "sha256": "d73aeebf3170092eb2d1e65122ce67a7a50d96f2f31f629c211b741ef39de414"
     },
     {
      "path": "ks/e0000.jsonl.gz",
-     "bytes": 54766,
-     "sha256": "33f93883082a6cb8d37d38d6fae407941fd696e76d04f59dbd54b5ee171976f5"
+     "bytes": 50908,
+     "sha256": "29611987006989c3850efa445f0c4c46c9f0e7b14aaf71be1a11da8c434025a3"
     },
     {
      "path": "ks/e0001.jsonl.gz",
-     "bytes": 25106,
-     "sha256": "97918ec44c135dec0632d1783fc00516e03c489be62330193729fe84e6ce42bf"
+     "bytes": 36133,
+     "sha256": "4094c5ea3d6408c788202095c451b7cfdb678b938f678287cba0e7f08bb18cdc"
     },
     {
      "path": "ks/i0000.tsv.gz",
-     "bytes": 21593,
-     "sha256": "b74b6fdd19d3e061ee6ef39fd9abb9187a3ba3f7e22ddc0f6c97ed14a9177cfc"
+     "bytes": 23734,
+     "sha256": "d11b0638df0b9c9a98b928abd6e311a79c6792b2b17771f843fcb1bc28db84e9"
     },
     {
      "path": "ks/g0000.tsv.gz",
-     "bytes": 16946,
-     "sha256": "39de1aaa63ec835cec562c58fa805582b6f2ccd44de55028a2c339c61686d799"
+     "bytes": 18188,
+     "sha256": "53bee994f37aa1e5ac6f76eaa83de9af87096b54b09b3ccae5874fdf0c2f3e9d"
     },
     {
      "path": "ks/NOTICE.md",
-     "bytes": 1463,
-     "sha256": "289e8779a5512aaedb8420f0b59f8d395daae35e63bc0effb74ae5b64617ab8c"
+     "bytes": 1973,
+     "sha256": "ddaf5207db90f852698e20410aa50b895e769a325b44501d3fec48428ef9fb06"
     },
     {
      "path": "ks/LICENSE.txt",
@@ -8606,7 +9147,7 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 742,
+   "words": 868,
    "forms": 193,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -8616,35 +9157,40 @@
      "name": "Wiktionary",
      "licence": "CC BY-SA 4.0",
      "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 37227,
+   "bytes": 41611,
    "files": [
     {
      "path": "lus/manifest.json",
-     "bytes": 2208,
-     "sha256": "c5f284e74ec0444a9a767ef7eefeca254c989114913a7cc063da99f583bb283d"
+     "bytes": 2580,
+     "sha256": "614ebf67e7d664b9b1d4beefcca023aa12f720bb158e30b698d49135788e1c01"
     },
     {
      "path": "lus/e0000.jsonl.gz",
-     "bytes": 21937,
-     "sha256": "15197efae87ac0cdd9f4f42f12750f247fade5a83c743d44deb2f7bf1332e67d"
+     "bytes": 24320,
+     "sha256": "648565d52757fc57faa07815d113060860b22ea52e682eb04b37225514c41c68"
     },
     {
      "path": "lus/i0000.tsv.gz",
-     "bytes": 4303,
-     "sha256": "e7ed4292e51ef6d20e429431095aec04feaa20b79e285a7daf6889798f59e48c"
+     "bytes": 5088,
+     "sha256": "7793551e3c224554a50c9b291e1625db7b338f9ea138d7eb498af6222cf1ca9e"
     },
     {
      "path": "lus/g0000.tsv.gz",
-     "bytes": 6914,
-     "sha256": "5c0af43ba0890875dcbedab9aeb97cf50869398e6befb561c9c11a91b0043800"
+     "bytes": 7344,
+     "sha256": "8c5f2669251a610f5aadc565621323ebd614311fd8afb5b8b84fdd51e0d9a68a"
     },
     {
      "path": "lus/NOTICE.md",
-     "bytes": 1539,
-     "sha256": "6816fda97b238ad3ed655055de080589ffd4903ae20302acf8872bf951867e9d"
+     "bytes": 1953,
+     "sha256": "2c756d10785fae3c52c10a1042f24208c9595e3732d4126366e3d9ce5d2b33a6"
     },
     {
      "path": "lus/LICENSE.txt",
@@ -8671,7 +9217,7 @@
     }
    },
    "format": 1,
-   "bytes": 5859,
+   "bytes": 5596,
    "files": [
     {
      "path": "mag/manifest.json",
@@ -8695,13 +9241,70 @@
     },
     {
      "path": "mag/NOTICE.md",
-     "bytes": 1498,
-     "sha256": "2a7afc8c3543c069529e31dd17a1cd81aad56622e5804f6aa45a139e7b72472f"
+     "bytes": 1235,
+     "sha256": "22611dceb4d6985713435a809f6f976733298fa9fb385a904dc53101b78f33cb"
     },
     {
      "path": "mag/LICENSE.txt",
      "bytes": 328,
      "sha256": "9efed50bdf5801d635b6c28fdfe1f447c66e2e7283f820a59842efe3062bf71e"
+    }
+   ]
+  },
+  "mai": {
+   "name": "Maithili",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 155,
+   "forms": 520,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 16598,
+   "files": [
+    {
+     "path": "mai/manifest.json",
+     "bytes": 3157,
+     "sha256": "572f47c1e357f3baf7b67a19dbc80792d294d672df19b0af3fa967b69e7d75d1"
+    },
+    {
+     "path": "mai/e0000.jsonl.gz",
+     "bytes": 7453,
+     "sha256": "5e99ab94284b73eaa80452b571ae4bf1b8e6a5c4751defc887422d0120a24947"
+    },
+    {
+     "path": "mai/i0000.tsv.gz",
+     "bytes": 2641,
+     "sha256": "96c681fedaa2d8b47a4b35ff9b235f97b30a068db210ad8e6d4db0e1b8711586"
+    },
+    {
+     "path": "mai/g0000.tsv.gz",
+     "bytes": 1060,
+     "sha256": "a4d3b82246af6388567ebc7d40329a585e34ac15823ee3e5c3903abb1cd0b9fc"
+    },
+    {
+     "path": "mai/NOTICE.md",
+     "bytes": 1957,
+     "sha256": "351148c37812688535aede973165a5a71def0fd5e0b788ab2708079f1583f797"
+    },
+    {
+     "path": "mai/LICENSE.txt",
+     "bytes": 330,
+     "sha256": "6e90c4800843af732615df9748ac8865ba54c38ae64b543c3d75c81c914624d4"
     }
    ]
   },
@@ -8804,6 +9407,63 @@
      "path": "ml/LICENSE.txt",
      "bytes": 331,
      "sha256": "160ee7a3aec3652c9506666166a974df46b8a555864a50a71c036d20603e16cb"
+    }
+   ]
+  },
+  "mni": {
+   "name": "Manipuri",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 620,
+   "forms": 22,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 30275,
+   "files": [
+    {
+     "path": "mni/manifest.json",
+     "bytes": 2688,
+     "sha256": "adb3a14eaa91255a89c9888f6f3f4342bf2a7a1ccb550202d0213651b7295258"
+    },
+    {
+     "path": "mni/e0000.jsonl.gz",
+     "bytes": 15463,
+     "sha256": "8144d9d5c9c0546d30c31211d94e1d56153994839e1a664ae5f4bcdc473a1048"
+    },
+    {
+     "path": "mni/i0000.tsv.gz",
+     "bytes": 3694,
+     "sha256": "87f38ef7bcd34873866d081b7408bd74da30119b4cf3793e8a1584b152a6b277"
+    },
+    {
+     "path": "mni/g0000.tsv.gz",
+     "bytes": 6143,
+     "sha256": "2f091efb951934c1ebb8dad686e59f968ec914e14403b9f8b43c6b0feb186d8d"
+    },
+    {
+     "path": "mni/NOTICE.md",
+     "bytes": 1957,
+     "sha256": "44fd11af24b469421f82bf3d7e29a136a7c071e5c5a8d923514da364be4ff407"
+    },
+    {
+     "path": "mni/LICENSE.txt",
+     "bytes": 330,
+     "sha256": "e7e938b54453e6dc94b2275d51e21e6798c3b587c33bee4689a2c6e515730889"
     }
    ]
   },
@@ -9165,11 +9825,11 @@
   },
   "ne": {
    "name": "Nepali",
-   "version": "2026-12-04",
+   "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 1753,
-   "forms": 55601,
+   "words": 2862,
+   "forms": 28144,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "min_app": "0.14.0",
@@ -9177,51 +9837,56 @@
     "w": {
      "name": "Wiktionary",
      "licence": "CC BY-SA 4.0",
-     "dump": "2026-12-04"
+     "dump": "2026-10-30"
     },
     "t": {
      "name": "Tatoeba",
      "licence": "CC BY 2.0 FR",
-     "dump": "2026-11-28"
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 543438,
+   "bytes": 413105,
    "files": [
     {
      "path": "ne/manifest.json",
-     "bytes": 10986,
-     "sha256": "ab23185f5cd82079bb186fa30880e0cf52578b40bffe0b86ac733376660585c4"
+     "bytes": 9124,
+     "sha256": "ab4e8e3126c9509c8d4afae182d06658540e77f1d775d64a14e770b1a5546726"
     },
     {
      "path": "ne/e0000.jsonl.gz",
-     "bytes": 204981,
-     "sha256": "95ae490a899d2ad0668ef315b8505eba6d85a08b030dbb73dc2797a8cc0639e5"
+     "bytes": 97679,
+     "sha256": "e6a79ab1a760d71c179cbca110c0069e74409cdaf650f6c115fba64feab739e8"
     },
     {
      "path": "ne/e0001.jsonl.gz",
-     "bytes": 140838,
-     "sha256": "45063bb40eef6a82260d58dcf07be1c2aa30ff6603897fa8c37fa9bc07095f45"
+     "bytes": 99367,
+     "sha256": "35d89c3d0658d9235a7c383a38b994c5264c0f46a4a58d596481a19695b2f067"
+    },
+    {
+     "path": "ne/e0002.jsonl.gz",
+     "bytes": 78482,
+     "sha256": "6f137736f89fba2278346310f27bf0d315baa431ea545b2f51f4a2e3a5184709"
     },
     {
      "path": "ne/i0000.tsv.gz",
-     "bytes": 125785,
-     "sha256": "4aab01c33b93e8e99590a7069311ea4073335a2f9608b56cce58b7ae557b8a2a"
-    },
-    {
-     "path": "ne/i0001.tsv.gz",
-     "bytes": 41815,
-     "sha256": "9329593a730d42e856c165e59c2ed9c24694a6d93fa740a299b421e5f02f32a3"
+     "bytes": 102813,
+     "sha256": "c6001df7734220fa29b4d87d05947d3d6dfbeee29dbd391472810b168e17ec17"
     },
     {
      "path": "ne/g0000.tsv.gz",
-     "bytes": 16434,
-     "sha256": "53d9f9c99885194d8dab4bc786bbd6dd81c0d4eab74b5e8dcc2767e1f8f2c1cc"
+     "bytes": 22533,
+     "sha256": "d83b5be417aff3cc0685df4b8ed5964a65fe562105e699b44631148ff0e46892"
     },
     {
      "path": "ne/NOTICE.md",
-     "bytes": 2271,
-     "sha256": "cee7cd633e845e6fb87c6b8b194ee74392be785a06bc87bc42a07d7ca681104f"
+     "bytes": 2779,
+     "sha256": "cb9b524cd2879cb17110a336e0e9724800d5610862da43d602ca0489cfb37a81"
     },
     {
      "path": "ne/LICENSE.txt",
@@ -9582,7 +10247,7 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 1960,
+   "words": 2646,
    "forms": 119,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -9596,41 +10261,51 @@
     "t": {
      "name": "Tatoeba",
      "licence": "CC BY 2.0 FR",
-     "dump": "2026-11-28"
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 135314,
+   "bytes": 164871,
    "files": [
     {
      "path": "or/manifest.json",
-     "bytes": 3252,
-     "sha256": "f68b682d75017a77f7e324d70085e36f063afdceae334e9da907728ff824d79a"
+     "bytes": 3838,
+     "sha256": "4ac6d835d3854822f45209c9920c45be819f12e1d0dad70057c23b2e3535a0fd"
     },
     {
      "path": "or/e0000.jsonl.gz",
-     "bytes": 48722,
-     "sha256": "475daef123316701e3c5920e67477fb10a42660056bba065c12ff239229a2ae0"
+     "bytes": 43990,
+     "sha256": "c3133661fe216bffb5e32ad3bddf5faa686a5289aa73feeac8eb200817c696ab"
     },
     {
      "path": "or/e0001.jsonl.gz",
-     "bytes": 46498,
-     "sha256": "9e544568e109bdda338b16e2adcd1f8d4042f04763e8f5b86131af63b9221b0c"
+     "bytes": 43401,
+     "sha256": "58f4c7f01c6d10306bc0fdb6c48e12485abcd21033524459702dd39ef57e8979"
+    },
+    {
+     "path": "or/e0002.jsonl.gz",
+     "bytes": 27259,
+     "sha256": "3dc7c526819b3b96f96d8803405e5bbd0fcfed3d2b144f15d69468f5d784d1a8"
     },
     {
      "path": "or/i0000.tsv.gz",
-     "bytes": 12712,
-     "sha256": "0505d8c526ef6aad8ef0b242a1f8657dfc7dc94f2f13c37731de07f35b7e6ef4"
+     "bytes": 18016,
+     "sha256": "7b52f55f9aebb95e07a66b8e029549a7b3ee2a74878756e3765eb3b338ccedd5"
     },
     {
      "path": "or/g0000.tsv.gz",
-     "bytes": 21479,
-     "sha256": "0dcd5a4dc465b570f6a24102b37e2adba1e9b1819e02bb86ccf5860afef16c4f"
+     "bytes": 25272,
+     "sha256": "888ad276fdff111ca68e1a605624a3eec25e8c6f063180687a81ba022eb3672c"
     },
     {
      "path": "or/NOTICE.md",
-     "bytes": 2325,
-     "sha256": "4c71ba5cfda2a893d14788a8bae9f91cdfa30bf1d435bf670885238a56218fa1"
+     "bytes": 2769,
+     "sha256": "47e77ebc26fa2f66aad16852d61f526547cfd7651ebbb46e4e298335d6d1880e"
     },
     {
      "path": "or/LICENSE.txt",
@@ -10253,8 +10928,8 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 1359,
-   "forms": 7886,
+   "words": 4398,
+   "forms": 7766,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "min_app": "0.14.0",
@@ -10267,41 +10942,61 @@
     "t": {
      "name": "Tatoeba",
      "licence": "CC BY 2.0 FR",
-     "dump": "2026-11-28"
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 137660,
+   "bytes": 242519,
    "files": [
     {
      "path": "ps/manifest.json",
-     "bytes": 15083,
-     "sha256": "48aa0fa7dbadd455fdd6086b20c43bf71217bbbb012798da792f4f7af1efcd00"
+     "bytes": 14714,
+     "sha256": "76fd4a6dbf82d6dc197f045c3cf623e7a99318a684e6fd4a01c020a33ad78dfe"
     },
     {
      "path": "ps/e0000.jsonl.gz",
-     "bytes": 61680,
-     "sha256": "095c7e3b111022642f1d72990cb1b6a3e05edc031e14110440f1ce27aebb9deb"
+     "bytes": 36936,
+     "sha256": "2acba5c25c48e1a79f1cc26eddc0d0edbc93391e12f705f3160b21cdf54c6b5c"
     },
     {
      "path": "ps/e0001.jsonl.gz",
-     "bytes": 20759,
-     "sha256": "5e1b3221750d7f8e6110565dc69751103fd4883213d31c7a00d8438e1739cf7b"
+     "bytes": 32221,
+     "sha256": "c986bc78f6541d714148cbf56f7744a4740d087ab8b98c2333b5fa581b061c24"
+    },
+    {
+     "path": "ps/e0002.jsonl.gz",
+     "bytes": 35541,
+     "sha256": "5eab78175d61315f7d3ca58f02a6e5cda37f26bc6cb5f9753991ba3a25101b51"
+    },
+    {
+     "path": "ps/e0003.jsonl.gz",
+     "bytes": 33080,
+     "sha256": "90e48ca04c9a11d1fbc95c68caf4247aab2b78b24374cfdfb29df82eba12064b"
+    },
+    {
+     "path": "ps/e0004.jsonl.gz",
+     "bytes": 15081,
+     "sha256": "5d58822b672a3369532881bf65b7b9f89c9b7cb095023da6e6f2f88a3b251b3e"
     },
     {
      "path": "ps/i0000.tsv.gz",
-     "bytes": 24873,
-     "sha256": "8daf9f5a427dd284b3705320915493597e24cf1e56400a13d7194a41369b8d57"
+     "bytes": 44657,
+     "sha256": "9a8f6712b87809c667873b021ff0e356555b34f381669997c3d40b84ce00d938"
     },
     {
      "path": "ps/g0000.tsv.gz",
-     "bytes": 12516,
-     "sha256": "dc84a4154361232c202b1482e9eac1c0e3b1a2f43a0c4f777a1aa9b8fbd853f5"
+     "bytes": 27182,
+     "sha256": "56f4d26badd9a8b02806decfac687ab456c9844303e20b1eb2d7866b139cd879"
     },
     {
      "path": "ps/NOTICE.md",
-     "bytes": 2421,
-     "sha256": "051c6112ae9d96ec153b8bc93838e4fa0f31321f06285df71c6538a11910ec90"
+     "bytes": 2779,
+     "sha256": "df2609fbaaf153ecbfb4193ff051cbbf435bcb40647bb8106fee86ed1efdd9d2"
     },
     {
      "path": "ps/LICENSE.txt",
@@ -10762,7 +11457,7 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 2231,
+   "words": 2894,
    "forms": 287479,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -10776,76 +11471,81 @@
     "t": {
      "name": "Tatoeba",
      "licence": "CC BY 2.0 FR",
-     "dump": "2026-12-05"
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 1672538,
+   "bytes": 1701996,
    "files": [
     {
      "path": "qu/manifest.json",
-     "bytes": 6317,
-     "sha256": "e75348c8fe14ed48cef878dd603748c74d5235dcd5c183535cfe51d8a55d97f9"
+     "bytes": 6712,
+     "sha256": "4697c4681d3ea5b0d5fd26deac8a164abf583950bfcad208b088dc52a24603f6"
     },
     {
      "path": "qu/e0000.jsonl.gz",
-     "bytes": 378270,
-     "sha256": "9bba03a5f4f2e5c78b8952cbcb39dd960d3bf0bdcb0869ad0bb217815d61bd82"
+     "bytes": 291540,
+     "sha256": "84cb2be40af4599d09402f0bcc7ddaadbd358ac08083b240122fed469df35528"
     },
     {
      "path": "qu/e0001.jsonl.gz",
-     "bytes": 470005,
-     "sha256": "9bf51a2188f14113e79f737c6a9e1efdfcc9fd03739a58d5c5f95a73bd0505b2"
+     "bytes": 371412,
+     "sha256": "acef40f7e4ad94c9a2af7b92b5e509a34d4529b4ead0d34a21736d1c8c6e82a1"
     },
     {
      "path": "qu/e0002.jsonl.gz",
-     "bytes": 113908,
-     "sha256": "ce7130e7f85afe6725246c907c60ae0ddb2df6f3c22450e4418af978e45e993a"
+     "bytes": 318071,
+     "sha256": "a40673598e3ecaf77dac1ae4cf407381c6a31deba234c02f7a2f23f7eee95605"
     },
     {
      "path": "qu/i0000.tsv.gz",
-     "bytes": 102436,
-     "sha256": "c8372c85d6c6a316d49f88092df978d57dc5104758af36b3d075d3f62e0035a8"
+     "bytes": 103332,
+     "sha256": "57362164b3036567abaa3f4d0e3cfc94551cf00c09651091dc174e58432daa9e"
     },
     {
      "path": "qu/i0001.tsv.gz",
-     "bytes": 98357,
-     "sha256": "f74db29ab34bc78f2449d6ce0c06eea6d98fe74a4b9457fbd2b8450d0e4489b0"
+     "bytes": 98977,
+     "sha256": "4c98d706d60144a8646cbcd701d7655ce3b4026eaff7c8d00b29c844a0f4bdfe"
     },
     {
      "path": "qu/i0002.tsv.gz",
-     "bytes": 95198,
-     "sha256": "7e0380ca8dc0b8fa63cc4ff6530ba3a76ddc34f2eb2e2e8252892381efdb9665"
+     "bytes": 96414,
+     "sha256": "26beee0c0f7d3df0ff6aa42f5eb752c57d805161ecedadc2afd03207b05086ba"
     },
     {
      "path": "qu/i0003.tsv.gz",
-     "bytes": 96612,
-     "sha256": "c337b70c4db0cacc6f30d987a7b190e05ce1f24bf8d8d2a4a90a037d4e5fccf1"
+     "bytes": 97175,
+     "sha256": "f0c2b1ad01003169a5af9334c33fa7bb6ef6fba6d013c0840c6f1814e8481ef0"
     },
     {
      "path": "qu/i0004.tsv.gz",
-     "bytes": 96338,
-     "sha256": "30fef7203e971db83ff35e50ca2f41663757c47ebca20b8a0c855285217d6efb"
+     "bytes": 96904,
+     "sha256": "c544f58a5e06ac2f456f17e3f8706d963e88de0c1a5fd9c639a2e136777ef066"
     },
     {
      "path": "qu/i0005.tsv.gz",
-     "bytes": 95646,
-     "sha256": "030ee53c75c16e30d8216623232dc0e7dd39672971cbd667ef21b89a44273c2e"
+     "bytes": 96511,
+     "sha256": "4a2d8650479635969899e7bfe9d6763f1531045c298faf86f461ec4c2ee1bc49"
     },
     {
      "path": "qu/i0006.tsv.gz",
-     "bytes": 91857,
-     "sha256": "c1515a2ea46ec1a3aedf43de27310e4d20638b87d47a39c8dad65d19b3ecdbb0"
+     "bytes": 93831,
+     "sha256": "e855825f994d1b714f84d849d90bb8d805e2f45defa67d313a928af6704057fc"
     },
     {
      "path": "qu/g0000.tsv.gz",
-     "bytes": 24905,
-     "sha256": "b1c1e4a0fcdfdbfae278ba20ddbaf2069dd37d9ef8dde31ccb9eede836e3c16b"
+     "bytes": 28004,
+     "sha256": "98ca97b6ad3d9121e9572d116584781e0c0ec683526f2c9d0ae5a7b545c08f85"
     },
     {
      "path": "qu/NOTICE.md",
-     "bytes": 2360,
-     "sha256": "040dc57f4b66a5ef84bcfa88860c5538d8eae467bf913b56a1da9798b38ccfe3"
+     "bytes": 2784,
+     "sha256": "9712e7cce82fc38ec464bc497a9a48f24aa9a1fcc4af96db568965c22e3f1388"
     },
     {
      "path": "qu/LICENSE.txt",
@@ -11378,8 +12078,8 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 852,
-   "forms": 3421,
+   "words": 881,
+   "forms": 2176,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "min_app": "0.14.0",
@@ -11392,36 +12092,41 @@
     "t": {
      "name": "Tatoeba",
      "licence": "CC BY 2.0 FR",
-     "dump": "2026-11-28"
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 95342,
+   "bytes": 88326,
    "files": [
     {
      "path": "sat/manifest.json",
-     "bytes": 3219,
-     "sha256": "d253910acd74c1d09a14fe48165665ae474e921b58bac7b922dd5101dad0decf"
+     "bytes": 3336,
+     "sha256": "7e9f4b25860f85b6b6f79bc52b78a09b94dd59775e79473e2d8b7112599516e3"
     },
     {
      "path": "sat/e0000.jsonl.gz",
-     "bytes": 67927,
-     "sha256": "f2620cff5d53112850f961337c3c4d67e4286094f0e1738b443e9cacbae1e808"
+     "bytes": 63548,
+     "sha256": "4f40817f6bc46c357d2a303ff6deb8ca6f9c3a9670dbb7fa87c71b070669450d"
     },
     {
      "path": "sat/i0000.tsv.gz",
-     "bytes": 15855,
-     "sha256": "0a8f5312a790f209c1d86225b4fcb8cbde6a467d6b5d570110515de423d50f81"
+     "bytes": 12183,
+     "sha256": "410479086ae97f5cc514635be5cb38f774da45f12a864901118e459e413c3c12"
     },
     {
      "path": "sat/g0000.tsv.gz",
-     "bytes": 5625,
-     "sha256": "3e16bc7a83fe07100133c68fac9d12135d5288722f13c0d04011896c1ce973da"
+     "bytes": 5794,
+     "sha256": "9e7cbf7d10be47b32556c8c5ec1c753ca09e2e029aa16de6f34ec6d991ee9dc7"
     },
     {
      "path": "sat/NOTICE.md",
-     "bytes": 2387,
-     "sha256": "d7388bc04902b78df14b8a23721a54b784bae05313c6f7a071eb5336bc727fbd"
+     "bytes": 3136,
+     "sha256": "432ce34c30244de274ff096105e4e97d971b518dea97d6d5d19e0ba04a3895af"
     },
     {
      "path": "sat/LICENSE.txt",
@@ -11435,8 +12140,8 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 1183,
-   "forms": 954,
+   "words": 1622,
+   "forms": 955,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "min_app": "0.14.0",
@@ -11449,41 +12154,46 @@
     "t": {
      "name": "Tatoeba",
      "licence": "CC BY 2.0 FR",
-     "dump": "2026-11-28"
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 91068,
+   "bytes": 108466,
    "files": [
     {
      "path": "sd/manifest.json",
-     "bytes": 3861,
-     "sha256": "96794a32570ab775ebfb20464b6cb5ee2cde3dc118032911715378b8318ae61d"
+     "bytes": 4298,
+     "sha256": "85f47b7397c758bf01424c39fc91bb2c2b1d7f41372fa66af0d6a897bd0606cd"
     },
     {
      "path": "sd/e0000.jsonl.gz",
-     "bytes": 49911,
-     "sha256": "315578d6f7cb1378e16fec9488801e5c721bb3c40806ff295a9ceecdbd6fd041"
+     "bytes": 44334,
+     "sha256": "831626b6c619d4818a574ee5a0340e489ab04f5e28776da4d547519717e53fad"
     },
     {
      "path": "sd/e0001.jsonl.gz",
-     "bytes": 10120,
-     "sha256": "1b5356ebd5f906e6e6e6942ea014ebb0f93f48e49eea394d1dd71bdbd52b5a77"
+     "bytes": 27010,
+     "sha256": "76bddaf06c71abd6a320b17e630664f71d810d6f5f977ae722bcbaca2dd41755"
     },
     {
      "path": "sd/i0000.tsv.gz",
-     "bytes": 14788,
-     "sha256": "9b9e79fcfe7476aa013994267f9ad23ae502016877057917d67d29935214ded6"
+     "bytes": 17773,
+     "sha256": "25ce0276b6260a1255ee396e3f71aeecce5e5aea9a6a481e99fd8412de307a5a"
     },
     {
      "path": "sd/g0000.tsv.gz",
-     "bytes": 9789,
-     "sha256": "327f115a20d873b7832a542f4d6c22fc742eb89111a77dc5af9e48264ad97268"
+     "bytes": 11944,
+     "sha256": "907fd8bd21fb9d04cae24a479fdf9e9015b148ccadc90a6c83bcc80429f7255c"
     },
     {
      "path": "sd/NOTICE.md",
-     "bytes": 2271,
-     "sha256": "dbb87164b14f8cc74eee8c7dcb99e01cae5e0de912872fbaafc0f3fb03b7dd9e"
+     "bytes": 2779,
+     "sha256": "99dcd9bc579fb70237fd3918268cee48dc48417f549887a5e5f2b0706cda0e4d"
     },
     {
      "path": "sd/LICENSE.txt",
@@ -11497,8 +12207,8 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 966,
-   "forms": 3347,
+   "words": 1456,
+   "forms": 2343,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "min_app": "0.14.0",
@@ -11511,36 +12221,46 @@
     "t": {
      "name": "Tatoeba",
      "licence": "CC BY 2.0 FR",
-     "dump": "2026-11-28"
+     "dump": "2026-12-12"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
     }
    },
    "format": 1,
-   "bytes": 72616,
+   "bytes": 85769,
    "files": [
     {
      "path": "so/manifest.json",
-     "bytes": 5761,
-     "sha256": "03060a82f48b4a9ea81b75d095632a2b5e2a35ab94583533a96ae449e2ac02a2"
+     "bytes": 6010,
+     "sha256": "1b8bd19a59e71ceb77ef34f71b45fb77e7947e26d0fbc64c80f6e8c4bc6bdf76"
     },
     {
      "path": "so/e0000.jsonl.gz",
-     "bytes": 46084,
-     "sha256": "a30d9eff393499cf6834b588565964f99a12da75517361868a16b47d1ebadd11"
+     "bytes": 36435,
+     "sha256": "061916c4e5b04940722ab354399791d02b8a88bcb35a75bf4ca67b7bf35dd498"
+    },
+    {
+     "path": "so/e0001.jsonl.gz",
+     "bytes": 18551,
+     "sha256": "847901f72eba9f2035e75515284c1189923d5d7931123753af2de4fcc12ac75b"
     },
     {
      "path": "so/i0000.tsv.gz",
-     "bytes": 11317,
-     "sha256": "c663b4c5beaaa2af47e7e1b5706425fd66c79cd7a5226a0ea666eadb096d3c1b"
+     "bytes": 12355,
+     "sha256": "5a93f5f0197182213530ab6c61b9f83c407a26cd31f7a248e69a0a910722d960"
     },
     {
      "path": "so/g0000.tsv.gz",
-     "bytes": 6855,
-     "sha256": "f65de725fec6616cf4932bb8e435b5edc3ee05b18f00f4f38408672e2da103d8"
+     "bytes": 9311,
+     "sha256": "8042eb7a4f4f9fc836dfdb10e115c609341a2f84eab352529394c5cb7d4ded7c"
     },
     {
      "path": "so/NOTICE.md",
-     "bytes": 2271,
-     "sha256": "2c9fd56748a48d5d79c87621ee84fd9a8e3639a9fe98a8e2b3cf5cfa4edbe6a4"
+     "bytes": 2779,
+     "sha256": "8e8d3b97bcadfe86d270f7dfade38a7fb3bae46d5630b1f7baff64ae89af6193"
     },
     {
      "path": "so/LICENSE.txt",
@@ -11554,8 +12274,8 @@
    "version": "2026-10-30",
    "state": "complete",
    "reviewed": false,
-   "words": 792,
-   "forms": 245,
+   "words": 8134,
+   "forms": 252,
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "min_app": "0.14.0",
@@ -11564,35 +12284,85 @@
      "name": "Wiktionary",
      "licence": "CC BY-SA 4.0",
      "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "d": {
+     "name": "Wikidata lexemes",
+     "licence": "CC0 1.0",
+     "dump": "2026-12-16"
     }
    },
    "format": 1,
-   "bytes": 48368,
+   "bytes": 346909,
    "files": [
     {
      "path": "sux/manifest.json",
-     "bytes": 4773,
-     "sha256": "e27ff9af8804b39bb5a5260304af52439390f378f23f4b64baca4c7541b36217"
+     "bytes": 6851,
+     "sha256": "4a32315ffe59a5e0cb737cda44685e0fb5d14fd9f109cda64d2da81b73df55d2"
     },
     {
      "path": "sux/e0000.jsonl.gz",
-     "bytes": 26714,
-     "sha256": "cb7876cd929c7a4e422434fe8d0d7acbf8a27d79a16abaae724784a0d50a2eeb"
+     "bytes": 24637,
+     "sha256": "cca7e8b66798a28467e46a77a89824da5b9f0c8c7cf08adf96f1494ec84f6574"
+    },
+    {
+     "path": "sux/e0001.jsonl.gz",
+     "bytes": 23332,
+     "sha256": "0aa4e1f1e08ebc255dd0814941aa9ab3a86ad9f7a3c8901745750a4b5eb6d340"
+    },
+    {
+     "path": "sux/e0002.jsonl.gz",
+     "bytes": 23169,
+     "sha256": "deb8d036d0d8753c4a233012043152badcb73be9facc5b1e9050f3d3a21862ae"
+    },
+    {
+     "path": "sux/e0003.jsonl.gz",
+     "bytes": 24072,
+     "sha256": "7459f16bc353156f541cefb666f04109a52fcffebccd267d15c7a5c655b815f9"
+    },
+    {
+     "path": "sux/e0004.jsonl.gz",
+     "bytes": 23370,
+     "sha256": "a7f8e46e5552b8e89a7731bbd750f7c73a2aa7ff1da886090857905e912a0600"
+    },
+    {
+     "path": "sux/e0005.jsonl.gz",
+     "bytes": 22980,
+     "sha256": "aa6dd6a55886c274d5216c8e3399887a3b75ca82225ff2d85f3e5cfa19f60049"
+    },
+    {
+     "path": "sux/e0006.jsonl.gz",
+     "bytes": 24173,
+     "sha256": "aa15b75f28fafaef64edbc21bdac1e3e956c6aeafccd7ce39bbbf4ff4359f6cb"
+    },
+    {
+     "path": "sux/e0007.jsonl.gz",
+     "bytes": 23147,
+     "sha256": "dca7813b375ea513517141bfafc0f5ac3ba12df0ae2ee40763d3566d5a7ce126"
+    },
+    {
+     "path": "sux/e0008.jsonl.gz",
+     "bytes": 3470,
+     "sha256": "696ecf4a21a3d86254e6d5eb8f2dd337b00976d761dfeee9e67d6cb7bf22f559"
     },
     {
      "path": "sux/i0000.tsv.gz",
-     "bytes": 4891,
-     "sha256": "09605084edfb8a1e746770bf514c28eafe32666effff164465130c82d7dfcdc0"
+     "bytes": 96749,
+     "sha256": "fc3fbbd56037718bd320ec714b34702dfc63a6a207cd29a88589a2b79fb75e2d"
     },
     {
      "path": "sux/g0000.tsv.gz",
-     "bytes": 10197,
-     "sha256": "b7ed327c24f91da8ebfbbb92b3caccfd6107a4ee6ba6ea6684c5a38970e39fd9"
+     "bytes": 47837,
+     "sha256": "bde84890be8c507f31b2b6c687f451af24aed90da9059b491d7d938cbccb943d"
     },
     {
      "path": "sux/NOTICE.md",
-     "bytes": 1463,
-     "sha256": "86931c25f67a2797200b798677dafa1bdfd59ac12d8702b2bb700a8932210bf8"
+     "bytes": 2792,
+     "sha256": "396b431705487583c1b84e59dbe81b373d8f4982a77e66dac3d348ad3f46fc34"
     },
     {
      "path": "sux/LICENSE.txt",
@@ -12217,6 +12987,63 @@
     }
    ]
   },
+  "tcy": {
+   "name": "Tulu",
+   "version": "2026-10-30",
+   "state": "complete",
+   "reviewed": false,
+   "words": 296,
+   "forms": 50,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    },
+    "x": {
+     "name": "Wiktionary translation tables",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-10-30"
+    }
+   },
+   "format": 1,
+   "bytes": 22023,
+   "files": [
+    {
+     "path": "tcy/manifest.json",
+     "bytes": 2955,
+     "sha256": "3ada4a02814278908d147b5f9a5f42664a6049e150ea34383b2d5724791477cb"
+    },
+    {
+     "path": "tcy/e0000.jsonl.gz",
+     "bytes": 11920,
+     "sha256": "f342e635ace89284dc987173fa243542bd9cf702e05b0d2b99eefab3376b08dd"
+    },
+    {
+     "path": "tcy/i0000.tsv.gz",
+     "bytes": 2380,
+     "sha256": "70c212326bba3bd138623994a859de22897659a53e94be58cf1031a1d8e8b96d"
+    },
+    {
+     "path": "tcy/g0000.tsv.gz",
+     "bytes": 2497,
+     "sha256": "8b146f21c2f7bc911560937186b30c0fe05ea871cc059037e7d340be84e59c4c"
+    },
+    {
+     "path": "tcy/NOTICE.md",
+     "bytes": 1945,
+     "sha256": "2a6fff3cabd96061b4ccc60520ea5a59f30eee7d24711b83c94644f982d949d6"
+    },
+    {
+     "path": "tcy/LICENSE.txt",
+     "bytes": 326,
+     "sha256": "6b0031d146dac3a11f4f2e7a3ed4b5f1cb7f7dd9a6d9d2334212110f87191ef7"
+    }
+   ]
+  },
   "te": {
    "name": "Telugu",
    "version": "2026-12-04",
@@ -12478,6 +13305,68 @@
      "path": "th/LICENSE.txt",
      "bytes": 326,
      "sha256": "33662205da3fcfc372dc92409bf8a487e89f5208e3b1164b7ee9384c82cd2373"
+    }
+   ]
+  },
+  "tok": {
+   "name": "Toki Pona",
+   "version": "2026-12-16",
+   "state": "complete",
+   "reviewed": false,
+   "words": 168,
+   "forms": 0,
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "min_app": "0.14.0",
+   "sources": {
+    "w": {
+     "name": "Wiktionary",
+     "licence": "CC BY-SA 4.0",
+     "dump": "2026-12-16"
+    },
+    "t": {
+     "name": "Tatoeba",
+     "licence": "CC BY 2.0 FR",
+     "dump": "2026-12-12"
+    },
+    "d": {
+     "name": "Wikidata lexemes",
+     "licence": "CC0 1.0",
+     "dump": "2026-12-16"
+    }
+   },
+   "format": 1,
+   "bytes": 23628,
+   "files": [
+    {
+     "path": "tok/manifest.json",
+     "bytes": 2466,
+     "sha256": "590aff4d340fad7893949519f55832db2324b645b48297c084fc3ca95eb617fc"
+    },
+    {
+     "path": "tok/e0000.jsonl.gz",
+     "bytes": 15534,
+     "sha256": "a472b3d31364eacbedd11227fbac7dbdea1398f5a756f02673877eaafffedad9"
+    },
+    {
+     "path": "tok/i0000.tsv.gz",
+     "bytes": 655,
+     "sha256": "d90608bc7823fe7afa2d04ebc7ae661e866289a2a01b3d45f04c29f1a1853960"
+    },
+    {
+     "path": "tok/g0000.tsv.gz",
+     "bytes": 2002,
+     "sha256": "16adc5daa5a68c0664deef920d864d44eb360e3d8461b22f1ab59cbf61060c61"
+    },
+    {
+     "path": "tok/NOTICE.md",
+     "bytes": 2640,
+     "sha256": "d96fa370f55bdcd583a7b5c2a2211508934a649b456ce3bfe6d4b51c4f79ac50"
+    },
+    {
+     "path": "tok/LICENSE.txt",
+     "bytes": 331,
+     "sha256": "9b631b5bac9059e8fb21efc441e16b5c851a94a3fff8d577aa72097b6fcc7993"
     }
    ]
   },
