@@ -1,0 +1,63 @@
+# Russian's situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Russian deck, so progress, audio and notes are the card's own.
+# Draft: the choice of cards needs a Russian reviewer. Built only from cards that exist;
+# phrases are few because the course has few whole phrases yet.
+schema: 1
+id: ru-situations
+name: "Russian situations"
+kind: situations
+language: { code: ru, iso639_3: rus, name: Russian, script: cyrillic, tts: ru-RU, icon: "Ру" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Russian speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi", ru: "Такси" }
+    phrases: ["ru-0023", "ru-0022", "ru-0017", "ru-0016"]
+    words: ["ru-2567", "ru-2566", "ru-1583", "ru-2493", "ru-2492", "ru-2494", "ru-0583", "ru-2570", "ru-2573", "ru-2572", "ru-5438", "ru-2499", "ru-2147"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["ru-0023", "ru-0019", "ru-0017", "ru-0016"]
+    words: ["ru-2366", "ru-2420", "ru-2357", "ru-2356", "ru-2358", "ru-1869", "ru-2147", "ru-2361", "ru-2359", "ru-2354", "ru-2360", "ru-2072"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["ru-4108", "ru-4109", "ru-4058", "ru-0016", "ru-0017"]
+    words: ["ru-2711", "ru-2712", "ru-5120", "ru-5122", "ru-5121", "ru-5591", "ru-0010", "ru-0423", "ru-2308", "ru-0419", "ru-2298", "ru-2280", "ru-2281", "ru-2311", "ru-2310", "ru-2309", "ru-0416", "ru-2862", "ru-2863", "ru-0422"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    phrases: ["ru-0020", "ru-0022", "ru-0030", "ru-0025"]
+    words: ["ru-2156", "ru-5084", "ru-2704", "ru-2705", "ru-5077", "ru-5078", "ru-5080", "ru-5081", "ru-5082", "ru-5086", "ru-5095", "ru-5096", "ru-5098", "ru-5004", "ru-0417", "ru-2637", "ru-5132"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Traffic stop" }
+    phrases: ["ru-0019", "ru-0020", "ru-0021", "ru-0022"]
+    words: ["ru-5865", "ru-6223", "ru-5855", "ru-2566", "ru-2490", "ru-6198", "ru-2498", "ru-2496", "ru-2491", "ru-2492", "ru-2493", "ru-2494"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Rail station" }
+    phrases: ["ru-0023", "ru-0022", "ru-0030"]
+    words: ["ru-2564", "ru-2571", "ru-2572", "ru-2574", "ru-2579", "ru-2563", "ru-5445", "ru-5446", "ru-5447", "ru-5421", "ru-5422", "ru-5427", "ru-5426", "ru-2356", "ru-2570"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel", ru: "Гостиница" }
+    phrases: ["ru-0023", "ru-0022", "ru-0017"]
+    words: ["ru-2713", "ru-5848", "ru-2720", "ru-1594", "ru-2779", "ru-5855", "ru-6177", "ru-2866", "ru-2334", "ru-2856", "ru-6503", "ru-2778", "ru-0467", "ru-5387"]
+  - id: "post-bank"
+    icon: "post"
+    title: { en: "Post and bank" }
+    phrases: ["ru-0023", "ru-0022", "ru-0030"]
+    words: ["ru-2714", "ru-2715", "ru-5880", "ru-2786", "ru-5874", "ru-5878", "ru-5879", "ru-2147", "ru-2361", "ru-5062", "ru-5063", "ru-5064", "ru-5065", "ru-5873", "ru-5866", "ru-5855"]
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and apologies" }
+    phrases: ["ru-0011", "ru-0012", "ru-0013", "ru-0014", "ru-0015", "ru-0016", "ru-0017", "ru-0018", "ru-0019", "ru-0026", "ru-0027", "ru-0028", "ru-0029"]
+    words: ["ru-0001", "ru-0002", "ru-1580", "ru-1581"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["ru-0025", "ru-0020", "ru-0022"]
+    words: ["ru-5865", "ru-5466", "ru-6198", "ru-6194", "ru-2704", "ru-2156", "ru-5179", "ru-5183", "ru-5387", "ru-5182"]
