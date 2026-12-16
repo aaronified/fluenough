@@ -1,0 +1,100 @@
+# Layer for ko-proverbs-3: each saying's English gloss from its Wiktionary entry, the entry's literal quotation, and Wiktionary glosses of its words.
+schema: 1
+id: "ko-en-proverbs-3"
+kind: "layer"
+core: "ko-proverbs-3"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 3"
+description: "10 Korean sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives it, its literal rendering. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ko-8624":
+    native: "Literally, “If the monk hates the monastery, he should leave”; if you can't stand the heat, get out of the kitchen"
+    bases:
+      "절이": "Buddhist monastery / temple"
+      "싫으면": "to be disagreeable; to disapprove"
+      "중이": "a Buddhist monk"
+      "떠나야": "to leave"
+      "한다": "to do; used to vaguely refer to almost any action, in particular"
+  "ko-8625":
+    native: "even Homer nods (even experts make mistakes)"
+    notes:
+      "literal": "Literally, \"even monkeys fall from trees\"."
+    bases:
+      "원숭이도": "monkey, ape"
+      "나무에서": "tree"
+      "떨어진다": "to fall; tumble; drop"
+  "ko-8626":
+    native: "pot calling the kettle black"
+    notes:
+      "literal": "Literally, \"The dung-smeared dog scolds the grain husk-smeared dog\"."
+    bases:
+      "똥": "dung, poop, shit, excrement"
+      "묻은": "to stick, adhere"
+      "개가": "dog"
+      "겨": "bran, chaff, hull, husk (of grains)"
+      "개": "dog"
+      "나무란다": "to blame, to excoriate"
+  "ko-8627":
+    native: "pot calling the kettle black"
+    notes:
+      "literal": "Literally, \"The grain husk-smeared dog scolds the dung-smeared dog\"."
+    bases:
+      "겨": "bran, chaff, hull, husk (of grains)"
+      "묻은": "to stick, adhere"
+      "개가": "dog"
+      "똥": "dung, poop, shit, excrement"
+      "개를": "dog"
+      "나무란다": "to blame, to excoriate"
+  "ko-8628":
+    native: "\"A Buddhist monk cannot shave his own head\"; it is hard for even an expert to address their own issues."
+    bases:
+      "중이": "a Buddhist monk"
+      "제": "allomorph of 저 (jeo, third-person plain reflexive pronoun) before -가 (-ga, nominative suffix)"
+      "머리를": "head"
+      "못": "cannot"
+      "깎는다": "to cut, shave, shear, peel, mow, clip"
+  "ko-8629":
+    native: "bad news travels fast"
+    bases:
+      "발": "foot (of a human or amother animal)"
+      "없는": "to have none; (to be) lacking; (to be) nonexistent"
+      "말이": "speech"
+      "천": "thousand"
+      "리": "li; East Asian unit of distance (traditionally around 393 metres in Korea)"
+      "간다": "to go"
+  "ko-8630":
+    native: "the darkest place is under the candlestick"
+    notes:
+      "literal": "Literally, “it is dark under the oil lamp”."
+    bases:
+      "등잔": "oil lamp"
+      "밑이": "bottom, underneath; the lower/bottom part (of an object)"
+      "어둡다": "dark"
+  "ko-8631":
+    native: "the darkest place is under the candlestick"
+    notes:
+      "literal": "Literally, “it is bright behind the oil lamp”."
+    bases:
+      "등잔": "oil lamp"
+      "뒤가": "back, latter, rear"
+      "밝다": "to be bright, to be brilliant"
+  "ko-8632":
+    native: "the darkest place is under the candlestick"
+    notes:
+      "literal": "Literally, “it is dark under the oil lamp, and the neighbor's house is far”."
+    bases:
+      "등잔": "oil lamp"
+      "밑이": "bottom, underneath; the lower/bottom part (of an object)"
+      "어둡고": "dark"
+      "이웃집이": "neighbour's house; neighbour"
+      "멀다": "to be far"
+  "ko-8633":
+    native: "if you speak kindly, others will speak kindly to you"
+    bases:
+      "가는": "to go"
+      "말이": "speech"
+      "고와야": "beautiful, pretty, lovely, nice"
+      "오는": "to come (to move towards the speaker)"
+      "곱다": "beautiful, pretty, lovely, nice"
