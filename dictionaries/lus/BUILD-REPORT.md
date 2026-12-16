@@ -4,44 +4,44 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 ## Sources
 
-* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Mizo/kaikki.org-dictionary-Mizo.jsonl`, 810866 bytes, Last-Modified Fri, 30 Oct 2026 23:11:28 GMT, fetched 2026-12-04; 781 lines read, 768 kept for their part of speech and language.
+* Wiktionary through kaikki.org: `https://kaikki.org/dictionary/Mizo/kaikki.org-dictionary-Mizo.jsonl`, 810866 bytes, Last-Modified Fri, 30 Oct 2026 23:11:28 GMT, fetched 2026-12-16; 781 lines read, 768 kept for their part of speech and language.
 * Pronunciation: the app's engines only (`tools/transcribe.py`, the language's phonetic rules); Wiktionary's own is not read.
 
 ## Measured
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 1.9 s | 26.4 MB |
-| convert | 0.1 s | 21.1 MB |
-| normalise | 0.0 s | 18.3 MB |
-| validate entries | 0.0 s | 18.9 MB |
-| build | 0.0 s | 20.9 MB |
+| fetch (streams the dump) | 2.1 s | 26.9 MB |
+| convert | 0.1 s | 24.2 MB |
+| normalise | 0.0 s | 19.0 MB |
+| validate entries | 0.0 s | 19.4 MB |
+| build | 0.0 s | 21.6 MB |
 
 ## Counts
 
-* Entries: 742; forms rows: 193; search keys: 804; English gloss words: 1105.
-* From the converter: {'records_read': 768, 'entries': 742, 'form_rows_added_from_form_records': 0, 'form_records_already_in_table': 11, 'form_records_unresolved': 0}
+* Entries: 869; forms rows: 193; search keys: 926; English gloss words: 1141.
+* From the converter: {'records_read': 895, 'entries': 869, 'form_rows_added_from_form_records': 0, 'form_records_already_in_table': 11, 'form_records_unresolved': 0, 'senses_bare_form_pointer': 0}
 
 ## Size
 
-* Pack: 37227 bytes in 6 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 21937}.
-* By part (bytes): {'NOTICE.md': 1539, 'manifest.json': 2208, 'g': 6914, 'e': 21937, 'i': 4303, 'LICENSE.txt': 326}.
+* Pack: 41568 bytes in 6 files; largest file {'name': 'e0000.jsonl.gz', 'bytes': 24325}.
+* By part (bytes): {'NOTICE.md': 1896, 'manifest.json': 2580, 'g': 7361, 'e': 24325, 'i': 5080, 'LICENSE.txt': 326}.
 
 ## Coverage (entries with the field)
 
 | Field | Entries | Share |
 |---|---|---|
-| `h` | 742 | 100.0% |
-| `p` | 742 | 100.0% |
-| `s` | 742 | 100.0% |
+| `h` | 869 | 100.0% |
+| `p` | 869 | 100.0% |
+| `s` | 869 | 100.0% |
 | `g` | 1 | 0.1% |
-| `fm` | 188 | 25.3% |
-| `ety` | 540 | 72.8% |
-| `rel` | 34 | 4.6% |
-| senses with an example | 31 of 967 | 3.2% |
-| senses with tags | 23 of 967 | 2.4% |
-| senses with synonyms | 5 of 967 | 0.5% |
-| entries with any example (sense or Tatoeba) | 29 | 3.9% |
+| `fm` | 188 | 21.6% |
+| `ety` | 540 | 62.1% |
+| `rel` | 34 | 3.9% |
+| senses with an example | 31 of 1095 | 2.8% |
+| senses with tags | 117 of 1095 | 10.7% |
+| senses with synonyms | 5 of 1095 | 0.5% |
+| entries with any example (sense or Tatoeba) | 29 | 3.3% |
 
 Links to words the pack lacks, dropped: 17.
 
@@ -52,7 +52,7 @@ Links to words the pack lacks, dropped: 17.
 
 ## Not covered by the engines
 
-* 742: no ipa engine configured (e.g. fa, nu, en, in, in, in, man, be, um, mi)
+* No IPA engine configured: no entry has `ipa`.
 
 ## Gates
 

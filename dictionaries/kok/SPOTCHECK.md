@@ -1,132 +1,229 @@
 # Spot check: Konkani dictionary, version 2026-10-30
 
-30 entries drawn at random (seed 1) from 1135. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 1227. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. आजो (noun, m)
-Source page: https://en.wiktionary.org/wiki/आजो#Konkani
-1. grandfather
-Forms (21): आज्यान (ergative singular); आज्यान्नि (ergative plural); आजो (nominative singular); आजे (nominative plural); आज्या (singular vocative); आज्यान्नो (plural vocative) ...
+## 1. अशें (adv)
+Source page: https://en.wiktionary.org/wiki/अशें#Konkani
+1. like this, like so, in this manner
 
-## 2. आरसो (noun)
-Source page: https://en.wiktionary.org/wiki/आरसो#Konkani
-1. mirror
-Forms (21): आरस्यान (ergative singular); आरस्यान्नि (ergative plural); आरसो (nominative singular); आरसे (nominative plural); आरस्या (singular vocative); आरस्यान्नो (plural vocative) ...
+## 2. आकाश (noun, m)
+Source page: https://en.wiktionary.org/wiki/आकाश#Konkani
+1. sky
+Forms (21): आकाशान (ergative singular); आकाशान्नि (ergative plural); आकाश (nominative singular); आकाशा (nominative plural); आकाशा (singular vocative); आकाशान्नो (plural vocative) ...
 
-## 3. कातर (noun, f)
-Source page: https://en.wiktionary.org/wiki/कातर#Konkani
-1. a pair of scissors
+## 3. आठवडो (noun, m)
+Source page: https://en.wiktionary.org/wiki/आठवडो#Konkani
+1. week
 
-## 4. गोरो (adj)
-Source page: https://en.wiktionary.org/wiki/गोरो#Konkani
-1. fair (of skin)
+## 4. आम्बो (noun)
+Source page: https://en.wiktionary.org/wiki/आम्बो#Konkani
+1. mango (formal, literary)
+Forms (21): आम्ब्यान (ergative singular); आम्ब्यान्नि (ergative plural); आम्बो (nominative singular); आम्बे (nominative plural); आम्ब्या (singular vocative); आम्ब्यान्नो (plural vocative) ...
 
-## 5. घोडेस्वार (noun)
-Source page: https://en.wiktionary.org/wiki/घोडेस्वार#Konkani
-1. horseman
+## 5. आळशी (adj)
+Source page: https://en.wiktionary.org/wiki/आळशी#Konkani
+1. lazy (uninflected)
 
-## 6. चकचकीत (adj)
-Source page: https://en.wiktionary.org/wiki/चकचकीत#Konkani
-1. shiny
+## 6. कथोलिक (adj)
+Source page: https://en.wiktionary.org/wiki/कथोलिक#Konkani
+1. catholic
 
-## 7. चिखोल (noun, m)
-Source page: https://en.wiktionary.org/wiki/चिखोल#Konkani
-1. mud
-Forms (21): चिखोलान (ergative singular); चिखोलान्नि (ergative plural); चिखोल (nominative singular); चिखोला (nominative plural); चिखोला (singular vocative); चिखोलान्नो (plural vocative) ...
+## 7. करप (verb)
+Source page: https://en.wiktionary.org/wiki/करप#Konkani
+1. to do, make
+Forms (1): कर्चे (alternative)
 
-## 8. चौरंगी (adj)
-Source page: https://en.wiktionary.org/wiki/चौरंगी#Konkani
-1. quadricolored
+## 8. गाड (adj)
+Source page: https://en.wiktionary.org/wiki/गाड#Konkani
+1. dark, deep
 
-## 9. जळप (verb)
-Source page: https://en.wiktionary.org/wiki/जळप#Konkani
-1. to burn
+## 9. गुणाकाराचेइ पाण् (noun)
+Source page: https://en.wiktionary.org/wiki/गुणाकाराचेइ_पाण्#Konkani
+1. multiplication table (in arithmetic)
 
-## 10. जागो (noun, m)
-Source page: https://en.wiktionary.org/wiki/जागो#Konkani
-1. place
-Forms (1): जागे (plural)
+## 10. गोटो (noun)
+Source page: https://en.wiktionary.org/wiki/गोटो#Konkani
+1. a cowshed or a barn
+2. a cowshed or a barn: crib (the representation of the nativity scene, depicting the birth of Jesus Christ in a barn) (Christianity)
+Forms (1): गोठो (alternative)
 
-## 11. जुवीज (noun)
-Source page: https://en.wiktionary.org/wiki/जुवीज#Konkani
-1. judge
+## 11. घेव्चे (verb)
+Source page: https://en.wiktionary.org/wiki/घेव्चे#Konkani
+1. to take
+Forms (1): घेवप (alternative)
 
-## 12. तुटप (verb)
-Source page: https://en.wiktionary.org/wiki/तुटप#Konkani
-1. to break
+## 12. चन्द्र (noun)
+Source page: https://en.wiktionary.org/wiki/चन्द्र#Konkani
+1. the Moon
+Forms (21): चन्द्रान (ergative singular); चन्द्रान्नि (ergative plural); चन्द्र (nominative singular); चन्द्रा (nominative plural); चन्द्रा (singular vocative); चन्द्रान्नो (plural vocative) ...
 
-## 13. तू (pron)
-Source page: https://en.wiktionary.org/wiki/तू#Konkani
-1. you (the second person personal singular pronoun) (Plural: तुमि (tumi))
+## 13. चाक (noun)
+Source page: https://en.wiktionary.org/wiki/चाक#Konkani
+1. wheel
 
-## 14. तोण (noun)
-Source page: https://en.wiktionary.org/wiki/तोण#Konkani
-1. mouth
-2. face
+## 14. चुकून (adv)
+Source page: https://en.wiktionary.org/wiki/चुकून#Konkani
+1. accidentally
 
-## 15. धोंग (noun)
-Source page: https://en.wiktionary.org/wiki/धोंग#Konkani
-1. pretend
+## 15. जगप (verb)
+Source page: https://en.wiktionary.org/wiki/जगप#Konkani
+1. to live
+Forms (1): जग्चे (alternative)
 
-## 16. पणटू (noun, m)
-Source page: https://en.wiktionary.org/wiki/पणटू#Konkani
-1. great-grandson
+## 16. जळार (noun)
+Source page: https://en.wiktionary.org/wiki/जळार#Konkani
+1. mosquito
 
-## 17. पाद (noun, m)
-Source page: https://en.wiktionary.org/wiki/पाद#Konkani
-1. fart
+## 17. ठांय (adv)
+Source page: https://en.wiktionary.org/wiki/ठांय#Konkani
+1. with
 
-## 18. पोदेर (noun)
-Source page: https://en.wiktionary.org/wiki/पोदेर#Konkani
-1. a baker
-Forms (21): पोदेरान (ergative singular); पोदेरान्नि (ergative plural); पोदेर (nominative singular); पोदेरा (nominative plural); पोदेरा (singular vocative); पोदेरान्नो (plural vocative) ...
+## 18. डबो (noun, m)
+Source page: https://en.wiktionary.org/wiki/डबो#Konkani
+1. metal container
+2. railroad car
+Forms (21): डब्यान (ergative singular); डब्यान्नि (ergative plural); डबो (nominative singular); डबे (nominative plural); डब्या (singular vocative); डब्यान्नो (plural vocative) ...
 
-## 19. फोगेट (noun)
-Source page: https://en.wiktionary.org/wiki/फोगेट#Konkani
-1. firecracker
+## 19. तळी (noun)
+Source page: https://en.wiktionary.org/wiki/तळी#Konkani
+1. lake
 
-## 20. बकें (noun)
-Source page: https://en.wiktionary.org/wiki/बकें#Konkani
-1. crane
+## 20. दिवानी (noun)
+Source page: https://en.wiktionary.org/wiki/दिवानी#Konkani
+1. court
 
-## 21. बेबदो (noun, m)
-Source page: https://en.wiktionary.org/wiki/बेबदो#Konkani
-1. a drunkard
-Forms (21): बेबद्यान (ergative singular); बेबद्यान्नि (ergative plural); बेबदो (nominative singular); बेबदे (nominative plural); बेबद्या (singular vocative); बेबद्यान्नो (plural vocative) ...
+## 21. द्राक्षाळ (adj)
+Source page: https://en.wiktionary.org/wiki/द्राक्षाळ#Konkani
+1. of the colour of a grape; grape-coloured
 
-## 22. बोरोचे (verb)
-Source page: https://en.wiktionary.org/wiki/बोरोचे#Konkani
-1. to write
-Forms (2): बरोचे (alternative); बरव्चे (alternative)
+## 22. धोंपर (noun)
+Source page: https://en.wiktionary.org/wiki/धोंपर#Konkani
+1. knee (anatomy, medicine, sciences)
 
-## 23. माजर (noun)
-Source page: https://en.wiktionary.org/wiki/माजर#Konkani
-1. a cat
+## 23. नम्रताय (noun)
+Source page: https://en.wiktionary.org/wiki/नम्रताय#Konkani
+1. humility
 
-## 24. माथें (noun, n)
-Source page: https://en.wiktionary.org/wiki/माथें#Konkani
-1. head
+## 24. नीट (adj)
+Source page: https://en.wiktionary.org/wiki/नीट#Konkani
+1. straight
 
-## 25. मोर (noun)
-Source page: https://en.wiktionary.org/wiki/मोर#Konkani
-1. peacock
+## 25. नुस्ते (noun)
+Source page: https://en.wiktionary.org/wiki/नुस्ते#Konkani
+1. fish (food)
 
-## 26. म्हालो (noun, m)
-Source page: https://en.wiktionary.org/wiki/म्हालो#Konkani
-1. barber
+## 26. पात्रांव (noun)
+Source page: https://en.wiktionary.org/wiki/पात्रांव#Konkani
+1. boss
+2. a respectful term of address to a man; equivalent to Hindi साहिब (sāhib) and English sir.
 
-## 27. येव्चे (verb)
-Source page: https://en.wiktionary.org/wiki/येव्चे#Konkani
-1. to come
-Forms (3): येवप (alternative); आयिल्लो (first-person indicative past perfective singular); आयलो (first-person indicative perfect singular)
+## 27. पिल्लू (noun)
+Source page: https://en.wiktionary.org/wiki/पिल्लू#Konkani
+1. the young of an animal
+Forms (1): पील (alternative)
 
-## 28. लाल (noun)
-Source page: https://en.wiktionary.org/wiki/लाल#Konkani
-1. red (color/colour)
+## 28. पेज (noun)
+Source page: https://en.wiktionary.org/wiki/पेज#Konkani
+1. rice gruel
 
-## 29. लाल (adj)
-Source page: https://en.wiktionary.org/wiki/लाल#Konkani
-1. red (color/colour)
+## 29. पोट (noun, n)
+Source page: https://en.wiktionary.org/wiki/पोट#Konkani
+1. stomach
 
-## 30. वाडदीस (noun)
-Source page: https://en.wiktionary.org/wiki/वाडदीस#Konkani
-1. birthday
+## 30. पोळी (noun)
+Source page: https://en.wiktionary.org/wiki/पोळी#Konkani
+1. a kind of unleavened flatbread
+2. a kind of sweet bread; a pastry or cake
+
+## 31. फुटप (verb)
+Source page: https://en.wiktionary.org/wiki/फुटप#Konkani
+1. to burst
+2. to explode
+Forms (1): फुट्चे (alternative)
+
+## 32. फुरशें (noun)
+Source page: https://en.wiktionary.org/wiki/फुरशें#Konkani
+1. the saw-scaled viper, a kind of venomous snake
+
+## 33. फेर्र (noun)
+Source page: https://en.wiktionary.org/wiki/फेर्र#Konkani
+1. iron (appliance for pressing clothes)
+
+## 34. बैल (noun, m)
+Source page: https://en.wiktionary.org/wiki/बैल#Konkani
+1. bull
+
+## 35. भयण (noun)
+Source page: https://en.wiktionary.org/wiki/भयण#Konkani
+1. sister
+Forms (1): बोयण (alternative)
+
+## 36. मडें (noun)
+Source page: https://en.wiktionary.org/wiki/मडें#Konkani
+1. a corpse
+
+## 37. मनोरंजन (noun)
+Source page: https://en.wiktionary.org/wiki/मनोरंजन#Konkani
+1. entertainment
+
+## 38. मांव (noun)
+Source page: https://en.wiktionary.org/wiki/मांव#Konkani
+1. father-in-law
+Forms (21): मांवान (ergative singular); मांवान्नि (ergative plural); मांव (nominative singular); मांवा (nominative plural); मांवा (singular vocative); मांवान्नो (plural vocative) ...
+
+## 39. माति (noun)
+Source page: https://en.wiktionary.org/wiki/माति#Konkani
+1. soil, earth
+
+## 40. मेळ्चे (verb)
+Source page: https://en.wiktionary.org/wiki/मेळ्चे#Konkani
+1. to meet
+2. to be found
+Forms (1): मेळ्टा (imperfective present second-person singular third-person)
+
+## 41. मेवणो (noun, m)
+Source page: https://en.wiktionary.org/wiki/मेवणो#Konkani
+1. brother-in-law
+Forms (22): मेवण्यान (ergative singular); मेवण्यान्नि (ergative plural); मेवणो (nominative singular); मेवणे (nominative plural); मेवण्या (singular vocative); मेवण्यान्नो (plural vocative) ...
+
+## 42. मैर (noun)
+Source page: https://en.wiktionary.org/wiki/मैर#Konkani
+1. a Muslim person
+
+## 43. रस्तो (noun, m)
+Source page: https://en.wiktionary.org/wiki/रस्तो#Konkani
+1. road
+Forms (21): रस्त्यान (ergative singular); रस्त्यान्नि (ergative plural); रस्तो (nominative singular); रस्ते (nominative plural); रस्त्या (singular vocative); रस्त्यान्नो (plural vocative) ...
+
+## 44. वानसा (noun)
+Source page: https://en.wiktionary.org/wiki/वानसा#Konkani
+1. desire
+
+## 45. सावळो (noun)
+Source page: https://en.wiktionary.org/wiki/सावळो#Konkani
+1. a black person
+2. an African person
+3. a dark-skinned person
+
+## 46. सुद्धां (adv)
+Source page: https://en.wiktionary.org/wiki/सुद्धां#Konkani
+1. even, also
+
+## 47. सून (noun)
+Source page: https://en.wiktionary.org/wiki/सून#Konkani
+1. daughter-in-law
+2. bride
+
+## 48. सोंसो (noun)
+Source page: https://en.wiktionary.org/wiki/सोंसो#Konkani
+1. rabbit
+Forms (22): सोंस्यान (ergative singular); सोंस्यान्नि (ergative plural); सोंसो (nominative singular); सोंसे (nominative plural); सोंस्या (singular vocative); सोंस्यान्नो (plural vocative) ...
+
+## 49. सोयरो (noun, m)
+Source page: https://en.wiktionary.org/wiki/सोयरो#Konkani
+1. a (male) relative, a kinsman
+Forms (2): सैरो (alternative); सयरो (alternative)
+
+## 50. हून (adj)
+Source page: https://en.wiktionary.org/wiki/हून#Konkani
+1. hot

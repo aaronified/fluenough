@@ -1,181 +1,226 @@
 # Spot check: Sumerian dictionary, version 2026-10-30
 
-30 entries drawn at random (seed 1) from 792. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 8136. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. 𒀀𒃼 (noun)
-Source page: https://en.wiktionary.org/wiki/𒀀𒃼#Sumerian
-1. field, arable land, irrigation district
-2. meadow
-Forms (2): 𒅊 (alternative); 𒇋 (alternative)
+## 1. 𒀀𒄄𒀀 (adj)
+Source page: https://en.wiktionary.org/wiki/𒀀𒄄𒀀#Sumerian
+1. flooded
+2. dyed?
 
-## 2. 𒀭𒉎𒂂𒄷 (noun)
-Source page: https://en.wiktionary.org/wiki/𒀭𒉎𒂂𒄷#Sumerian
-1. Anzu (lionheaded eagle)
+## 2. 𒀊𒄀 (noun)
+Source page: https://en.wiktionary.org/wiki/𒀊𒄀#Sumerian
+1. a reed shrine?
 
-## 3. 𒀳 (noun)
-Source page: https://en.wiktionary.org/wiki/𒀳#Sumerian
-1. furrow
-2. plough
-3. Plough, Big Dipper (astronomy, natural-sciences)
-4. farmer
-Forms (1): 𒇽𒀳 (alternative)
+## 3. 𒀖𒃮 (noun)
+Source page: https://en.wiktionary.org/wiki/𒀖𒃮#Sumerian
+1. plant
+2. exhudation?
 
-## 4. 𒀺 (noun)
-Source page: https://en.wiktionary.org/wiki/𒀺#Sumerian
-1. A quarter ikû (unit of area).
+## 4. 𒀠𒅗 (verb)
+Source page: https://en.wiktionary.org/wiki/𒀠𒅗#Sumerian
+1. to desire
 
-## 5. 𒁹 (num)
-Source page: https://en.wiktionary.org/wiki/𒁹#Sumerian
-1. one, 1
+## 5. 𒀭𒌉 (noun)
+Source page: https://en.wiktionary.org/wiki/𒀭𒌉#Sumerian
+1. divine son
 
-## 6. 𒁺 (verb)
-Source page: https://en.wiktionary.org/wiki/𒁺#Sumerian
-1. perfective singular with mass nouns of 𒁺 (tum₂ /⁠tum⁠/, “to bring”)
-2. to come, go, move about
-3. to stand (intransitive)
-4. to erect, set up (transitive)
-5. to bring in, deliver
-6. to take away, carry off
-Forms (4): 𒁲 (participle present); 𒂷 (imperative); 𒁻 (imperfective plural); 𒉐 (alternative)
+## 6. 𒀳𒆠𒁺 (noun)
+Source page: https://en.wiktionary.org/wiki/𒀳𒆠𒁺#Sumerian
+1. bailiff?
 
-## 7. 𒂍𒄄𒀀 (noun)
-Source page: https://en.wiktionary.org/wiki/𒂍𒄄𒀀#Sumerian
-1. bride
-2. prospective daughter-in-law
+## 7. 𒁉𒆗 (noun)
+Source page: https://en.wiktionary.org/wiki/𒁉𒆗#Sumerian
+1. strong beer
 
-## 8. 𒂡 (verb)
-Source page: https://en.wiktionary.org/wiki/𒂡#Sumerian
-1. to squeeze, tighten
-Forms (1): 𒄭𒅕 (alternative)
+## 8. 𒁹𒁹𒁹𒋰𒁀 (noun)
+Source page: https://en.wiktionary.org/wiki/𒁹𒁹𒁹𒋰𒁀#Sumerian
+1. a three-ply garment
 
-## 9. 𒂦 (noun)
-Source page: https://en.wiktionary.org/wiki/𒂦#Sumerian
-1. wall, fortification
+## 9. 𒁺𒁍𒌌 (verb)
+Source page: https://en.wiktionary.org/wiki/𒁺𒁍𒌌#Sumerian
+1. to draw (water or wine)
+2. to paralyse
+3. (compound verb verbal element)
+4. to mix
 
-## 10. 𒄊 (noun)
-Source page: https://en.wiktionary.org/wiki/𒄊#Sumerian
-1. foot
-2. way, path, route
-3. via
-Forms (1): 𒄌 (alternative)
+## 10. 𒁾𒊕 (noun)
+Source page: https://en.wiktionary.org/wiki/𒁾𒊕#Sumerian
+1. profession
 
-## 11. 𒄑𒄯 (verb)
-Source page: https://en.wiktionary.org/wiki/𒄑𒄯#Sumerian
-1. to incise, draw, make a plan or drawing
+## 11. 𒂁𒀀𒊏𒀊 (noun)
+Source page: https://en.wiktionary.org/wiki/𒂁𒀀𒊏𒀊#Sumerian
+1. a brewing vessel
 
-## 12. 𒄑𒆪 (noun)
-Source page: https://en.wiktionary.org/wiki/𒄑𒆪#Sumerian
-1. stick
-2. mace, weapon, arms
-3. pestle
-Forms (1): 𒆪 (alternative)
+## 12. 𒂉 (noun)
+Source page: https://en.wiktionary.org/wiki/𒂉#Sumerian
+1. buttocks, rump
+2. defile, cleft
+3. root
+4. bottom, stand
 
-## 13. 𒄑𒈦 (noun)
-Source page: https://en.wiktionary.org/wiki/𒄑𒈦#Sumerian
-1. a kind of plant
+## 13. 𒂍𒊮 (noun)
+Source page: https://en.wiktionary.org/wiki/𒂍𒊮#Sumerian
+1. inner chamber
 
-## 14. 𒄤 (verb)
-Source page: https://en.wiktionary.org/wiki/𒄤#Sumerian
-1. to kill, slaughter, execute
-2. to break, grind, crumble
+## 14. 𒂍𒋋 (noun)
+Source page: https://en.wiktionary.org/wiki/𒂍𒋋#Sumerian
+1. brewery
 
-## 15. 𒅍 (noun)
-Source page: https://en.wiktionary.org/wiki/𒅍#Sumerian
-1. carrier, porter
-2. a basket for carrying bricks and earth
+## 15. 𒂍𒋞 (noun)
+Source page: https://en.wiktionary.org/wiki/𒂍𒋞#Sumerian
+1. wall (of a building)
+Forms (1): 𒋞 (alternative)
 
-## 16. 𒅖 (noun)
-Source page: https://en.wiktionary.org/wiki/𒅖#Sumerian
-1. sand dune
-2. devastation
-3. summer
-4. malt flour
-5. soil, dirt, sand
-6. dust, powder
-7. ore
-8. duststorm
+## 16. 𒂟𒁄𒁺 (noun)
+Source page: https://en.wiktionary.org/wiki/𒂟𒁄𒁺#Sumerian
+1. conscripts on their turn of duty
 
-## 17. 𒅜 (noun)
-Source page: https://en.wiktionary.org/wiki/𒅜#Sumerian
-1. poison
-2. spittle
-3. spell
+## 17. 𒃻𒄭 (noun)
+Source page: https://en.wiktionary.org/wiki/𒃻𒄭#Sumerian
+1. that which is good
 
-## 18. 𒅾 (noun)
-Source page: https://en.wiktionary.org/wiki/𒅾#Sumerian
-1. beard
+## 18. 𒃻𒈬𒅆𒊒𒁕 (noun)
+Source page: https://en.wiktionary.org/wiki/𒃻𒈬𒅆𒊒𒁕#Sumerian
+1. reputation
 
-## 19. 𒆃 (verb)
-Source page: https://en.wiktionary.org/wiki/𒆃#Sumerian
-1. to pray
+## 19. 𒃼𒁯 (verb)
+Source page: https://en.wiktionary.org/wiki/𒃼𒁯#Sumerian
+1. to advance victorously
 
-## 20. 𒆸 (noun)
-Source page: https://en.wiktionary.org/wiki/𒆸#Sumerian
-1. block, slab, lump
-2. stump (of a tree)
+## 20. 𒄀𒁲 (noun)
+Source page: https://en.wiktionary.org/wiki/𒄀𒁲#Sumerian
+1. a musical instrument
+2. reed flute
 
-## 21. 𒈠 (noun)
-Source page: https://en.wiktionary.org/wiki/𒈠#Sumerian
-1. house, temple (only attested in Old Babylonian and later)
+## 21. 𒄀𒄥𒋡𒆷 (noun)
+Source page: https://en.wiktionary.org/wiki/𒄀𒄥𒋡𒆷#Sumerian
+1. a container
 
-## 22. 𒈨𒂊 (pron)
-Source page: https://en.wiktionary.org/wiki/𒈨𒂊#Sumerian
-1. I (first-person independent personal pronoun)
+## 22. 𒄑𒂼 (noun)
+Source page: https://en.wiktionary.org/wiki/𒄑𒂼#Sumerian
+1. frame
 
-## 23. 𒉆𒃲 (noun)
-Source page: https://en.wiktionary.org/wiki/𒉆𒃲#Sumerian
-1. greatness
+## 23. 𒄑𒌆𒉿𒁺 (verb)
+Source page: https://en.wiktionary.org/wiki/𒄑𒌆𒉿𒁺#Sumerian
+1. to pay attention, plan
 
-## 24. 𒉏 (verb)
-Source page: https://en.wiktionary.org/wiki/𒉏#Sumerian
-1. to be high, elevated
-2. to be early
+## 24. 𒄘𒁄𒄑𒆕𒀀 (noun)
+Source page: https://en.wiktionary.org/wiki/𒄘𒁄𒄑𒆕𒀀#Sumerian
+1. hump
 
-## 25. 𒊑 (verb)
-Source page: https://en.wiktionary.org/wiki/𒊑#Sumerian
-1. to lie (heavily) upon, press upon, put onto/into
-2. to push
-3. to oppress
-4. to affix, cover with
-5. to found, erect, lay down
-6. to equip with
-7. to mix into
-8. to impose
-9. to lay down
-10. to fly
-11. to cause to fly, chase away (birds)
-12. to take, collect
+## 25. 𒄘𒍀𒊒𒅗 (verb)
+Source page: https://en.wiktionary.org/wiki/𒄘𒍀𒊒𒅗#Sumerian
+1. to trim down
 
-## 26. 𒊨 (verb)
-Source page: https://en.wiktionary.org/wiki/𒊨#Sumerian
-1. to be angry, furious
-2. roof
+## 26. 𒄩𒁕 (noun)
+Source page: https://en.wiktionary.org/wiki/𒄩𒁕#Sumerian
+1. a carp
 
-## 27. 𒊷 (verb)
-Source page: https://en.wiktionary.org/wiki/𒊷#Sumerian
-1. to be good, excellent
-2. to be beautiful
-3. to be pleasing
-4. to be favorable
-Forms (1): 𒅆𒂟 (alternative)
+## 27. 𒄩𒈬𒍪𒌫 (noun)
+Source page: https://en.wiktionary.org/wiki/𒄩𒈬𒍪𒌫#Sumerian
+1. mouse
 
-## 28. 𒋭 (noun)
-Source page: https://en.wiktionary.org/wiki/𒋭#Sumerian
-1. syrup
-2. honey
+## 28. 𒅆𒂃 (verb)
+Source page: https://en.wiktionary.org/wiki/𒅆𒂃#Sumerian
+1. to see
 
-## 29. 𒋻 (verb)
-Source page: https://en.wiktionary.org/wiki/𒋻#Sumerian
-1. to break off, divert (water), split open
-2. to break off, deduct
-3. to cut off, separate
-4. to cut, incise
-5. to decide (verdicts), make clear
-6. to divide, separate, cut, cut down
-7. to untie, loosen
-8. to scatter, disperse
+## 29. 𒅗𒆕 (verb)
+Source page: https://en.wiktionary.org/wiki/𒅗𒆕#Sumerian
+1. to disrespect
+2. to be difficult
+3. to seal
+4. to pay homage to
 
-## 30. 𒍎 (noun)
-Source page: https://en.wiktionary.org/wiki/𒍎#Sumerian
-1. table
-2. offering table, altar
+## 30. 𒆍𒃲 (noun)
+Source page: https://en.wiktionary.org/wiki/𒆍𒃲#Sumerian
+1. city gate, main gate or entrance
+
+## 31. 𒆓𒆓 (noun)
+Source page: https://en.wiktionary.org/wiki/𒆓𒆓#Sumerian
+1. type of insect
+
+## 32. 𒆪 (verb)
+Source page: https://en.wiktionary.org/wiki/𒆪#Sumerian
+1. to grasp, hold, seize
+2. to place, lay, spread
+3. to sit, dwell, be inactive (perfective stem).
+4. to sit, dwell, be inactive (imperfective stem).
+5. to defecate
+6. to defecate
+7. to defecate, have diarrhea
+8. to shine, glow
+Forms (3): 𒁳 (alternative); 𒍏 (alternative); 𒈽 (alternative)
+
+## 33. 𒆸𒄷 (noun)
+Source page: https://en.wiktionary.org/wiki/𒆸𒄷#Sumerian
+1. a bird
+
+## 34. 𒇷𒁺 (noun)
+Source page: https://en.wiktionary.org/wiki/𒇷𒁺#Sumerian
+1. a song
+
+## 35. 𒇽𒃡𒊏 (noun)
+Source page: https://en.wiktionary.org/wiki/𒇽𒃡𒊏#Sumerian
+1. a profession
+2. spice miller
+
+## 36. 𒈗𒊏𒍑𒊓 (noun)
+Source page: https://en.wiktionary.org/wiki/𒈗𒊏𒍑𒊓#Sumerian
+1. body guard
+
+## 37. 𒈨𒀀𒊑 (noun)
+Source page: https://en.wiktionary.org/wiki/𒈨𒀀𒊑#Sumerian
+1. husband's sister
+
+## 38. 𒈬𒆪 (noun)
+Source page: https://en.wiktionary.org/wiki/𒈬𒆪#Sumerian
+1. chief herdsman
+
+## 39. 𒉆𒊌 (noun)
+Source page: https://en.wiktionary.org/wiki/𒉆𒊌#Sumerian
+1. (unknown meaning)
+
+## 40. 𒉆𒌓𒌓 (noun)
+Source page: https://en.wiktionary.org/wiki/𒉆𒌓𒌓#Sumerian
+1. brightness
+
+## 41. 𒉌𒄭𒉣𒈾 (noun)
+Source page: https://en.wiktionary.org/wiki/𒉌𒄭𒉣𒈾#Sumerian
+1. precious oil
+
+## 42. 𒊓𒄀 (noun)
+Source page: https://en.wiktionary.org/wiki/𒊓𒄀#Sumerian
+1. reed bundle
+
+## 43. 𒋛𒉽 (noun)
+Source page: https://en.wiktionary.org/wiki/𒋛𒉽#Sumerian
+1. scum?
+
+## 44. 𒋢𒈝𒈥 (verb)
+Source page: https://en.wiktionary.org/wiki/𒋢𒈝𒈥#Sumerian
+1. to slander
+2. to treat with contempt
+
+## 45. 𒋭𒌫 (noun)
+Source page: https://en.wiktionary.org/wiki/𒋭𒌫#Sumerian
+1. type of honey or syrup
+
+## 46. 𒌆𒃻𒌆 (noun)
+Source page: https://en.wiktionary.org/wiki/𒌆𒃻𒌆#Sumerian
+1. clothing
+
+## 47. 𒌑𒃻𒌉𒀀𒉌 (noun)
+Source page: https://en.wiktionary.org/wiki/𒌑𒃻𒌉𒀀𒉌#Sumerian
+1. a plant
+
+## 48. 𒌨𒉻𒁕 (noun)
+Source page: https://en.wiktionary.org/wiki/𒌨𒉻𒁕#Sumerian
+1. (unknown meaning)
+
+## 49. 𒍝𒂆𒀀 (noun)
+Source page: https://en.wiktionary.org/wiki/𒍝𒂆𒀀#Sumerian
+1. early harvested grain
+
+## 50. 𒍝𒌈 (noun)
+Source page: https://en.wiktionary.org/wiki/𒍝𒌈#Sumerian
+1. flour

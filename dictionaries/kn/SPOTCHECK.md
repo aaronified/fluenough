@@ -1,317 +1,299 @@
-# Spot check: Kannada dictionary, version 2026-12-04
+# Spot check: Kannada dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 2298. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 3599. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. ಅಣಬೆ (noun)
-Source page: https://en.wiktionary.org/wiki/ಅಣಬೆ#Kannada
-IPA /aɳabe/ [ɐɳɐbe]
-1. mushroom
-Forms (13): ಅಣಬೆಯು (nominative singular); ಅಣಬೆಗಳು (nominative plural); ಅಣಬೆಯನ್ನು (accusative singular); ಅಣಬೆಗಳನ್ನು (accusative plural); ಅಣಬೆಯಿಂದ (instrumental singular); ಅಣಬೆಗಳಿಂದ (instrumental plural) ...
+## 1. ಅಂಟು (verb)
+Source page: https://en.wiktionary.org/wiki/ಅಂಟು#Kannada
+IPA /aɳʈu/ [ɐɳʈu]
+1. To stick, to be sticking
+   - ನನ್ನ ಪಾದಗಳು ನೆಲಕ್ಕೇಕಂಟುತ್ತಿವೆ? / Why are my feet sticking to the ground?
+   - ಅದನ್ನು ಕಾಗದಕ್ಕಂಟುವೆನು. / I will stick it to the paper.
+Forms (67): ಅಂಟುತ್ತೇನೆ (first-person present singular); ಅಂಟುತ್ತೀಯೆ (present second-person singular); ಅಂಟುತ್ತೀ (present second-person singular); ಅಂಟುತ್ತಾನೆ (masculine present singular third-person); ಅಂಟುತ್ತಾಳೆ (feminine present singular third-person); ಅಂಟುತ್ತದೆ (neuter present singular third-person) ...
 
-## 2. ಆಳು (noun)
-Source page: https://en.wiktionary.org/wiki/ಆಳು#Kannada
-IPA /aːɭu/ [aːɭu]
-1. person
-Forms (10): ಆಳು (nominative singular); ಆಳರು (nominative plural); ಆಳನ್ನು (accusative singular); ಆಳರನ್ನು (accusative plural); ಆಳಿನಿಂದ (instrumental singular); ಆಳರಿಂದ (instrumental plural) ...
+## 2. ಅಪಟೈಟ್ (noun)
+Source page: https://en.wiktionary.org/wiki/ಅಪಟೈಟ್#Kannada
+IPA /apaʈaiʈ/ [ɐpɐʈaiʈ]
+1. apatite
 
-## 3. ಇಂಗು (noun)
-Source page: https://en.wiktionary.org/wiki/ಇಂಗು#Kannada
-IPA /iŋɡu/ [ɪŋɡu]
-1. asafoetida
+## 3. ಅಸಿ (verb)
+Source page: https://en.wiktionary.org/wiki/ಅಸಿ#Kannada
+IPA /asi/ [ɐsi]
+1. to throw away, to scatter; to disperse
+2. to move, shake, tremble, dangle, pendulate
 
-## 4. ಇರುಳು (noun, n)
-Source page: https://en.wiktionary.org/wiki/ಇರುಳು#Kannada
-IPA /iruɭu/ [ɪɾʊɭu]
-1. night
-Forms (10): ಇರುಳು (nominative singular); ಇರುಳುಗಳು (nominative plural); ಇರುಳನ್ನು (accusative singular); ಇರುಳುಗಳನ್ನು (accusative plural); ಇರುಳಿನಿಂದ (instrumental singular); ಇರುಳುಗಳಿಂದ (instrumental plural) ...
+## 4. ಆಮೆನ್ (intj)
+Source page: https://en.wiktionary.org/wiki/ಆಮೆನ್#Kannada
+IPA /aːmen/ [aːmɛn]
+1. amen (Christianity)
 
-## 5. ಉರಿಯುವ (adj)
-Source page: https://en.wiktionary.org/wiki/ಉರಿಯುವ#Kannada
-IPA /urijuʋa/ [ʊɾɪjʊʋɐ]
-1. fiery
+## 5. ಉಡ (noun)
+Source page: https://en.wiktionary.org/wiki/ಉಡ#Kannada
+IPA /uɖa/ [ʊɖɐ]
+1. iguana
+Forms (11): ಉಡವು (nominative singular); ಉಡಗಳು (nominative plural); ಉಡವನ್ನು (accusative singular); ಉಡಗಳನ್ನು (accusative plural); ಉಡದಿಂದ (instrumental singular); ಉಡಗಳಿಂದ (instrumental plural) ...
 
-## 6. ಓಡಿಸು (verb)
-Source page: https://en.wiktionary.org/wiki/ಓಡಿಸು#Kannada
-IPA /oːɖisu/ [oːɖɪsu]
-1. to drive (a vehicle)
-   - ಅವನು ಕಾರನ್ನು ವೇಗವಾಗಿ ಓಡಿಸಿದನು. / He drove the car fast.
-2. to chase away
-   - ನಾಯಿ ಬೆಕ್ಕನ್ನು ಮನೆಯಿಂದ ಓಡಿಸಿತು. / The dog chased the cat out of the house.
-Forms (60): ಓಡಿಸುತ್ತೇನೆ (first-person present singular); ಓಡಿಸುತ್ತೀ (present second-person singular); ಓಡಿಸುತ್ತಾನೆ (masculine present singular third-person); ಓಡಿಸುತ್ತಾಳೆ (feminine present singular third-person); ಓಡಿಸುತ್ತದೆ (neuter present singular third-person); ಓಡಿಸುತ್ತೇವೆ (first-person plural present) ...
+## 6. ಏಡ್ಸ್ (noun)
+Source page: https://en.wiktionary.org/wiki/ಏಡ್ಸ್#Kannada
+IPA /eːɖs/ [eːɖs]
+1. AIDS
 
-## 7. ಕಗ್ಗೊಲೆ (noun)
-Source page: https://en.wiktionary.org/wiki/ಕಗ್ಗೊಲೆ#Kannada
-IPA /kaɡɡole/ [kɐɡɡɔle]
-1. butchery
-2. carnage
-3. massacre
-4. slaughter
+## 7. ಕಂಚುಳಿಕೆ (noun)
+Source page: https://en.wiktionary.org/wiki/ಕಂಚುಳಿಕೆ#Kannada
+IPA /kaɲtʃuɭike/ [kɐɲtʃʊɭɪke]
+1. syringe
+Forms (10): ಕಂಚುಳಿಕೆಯು (nominative singular); ಕಂಚುಳಿಕೆಗಳು (nominative plural); ಕಂಚುಳಿಕೆಯನ್ನು (accusative singular); ಕಂಚುಳಿಕೆಗಳನ್ನು (accusative plural); ಕಂಚುಳಿಕೆಯಿಂದ (instrumental singular); ಕಂಚುಳಿಕೆಗಳಿಂದ (instrumental plural) ...
 
-## 8. ಕಿಟಕಿ (noun)
-Source page: https://en.wiktionary.org/wiki/ಕಿಟಕಿ#Kannada
-IPA /kiʈaki/ [kɪʈɐki]
-1. window
-   - ಆ ಹುಡುಗ ಕಿಟಕಿ ಮೂಲಕ ನೋಡುತ್ತಿದ್ದಾನೆ. / The boy is looking through the window.
-   - [Tatoeba #4776865, legalghost] ಟಾಮ್ ಕಿಟಕಿಯ ಹೊರಗೆ ದುಃಖದಿಂದ ನೋಡುತ್ತಲಿರುತ್ತಿದ್ದನು. / Tom stared sadly out the window.
-Forms (10): ಕಿಟಕಿಯು (nominative singular); ಕಿಟಕಿಗಳು (nominative plural); ಕಿಟಕಿಯನ್ನು (accusative singular); ಕಿಟಕಿಗಳನ್ನು (accusative plural); ಕಿಟಕಿಯಿಂದ (instrumental singular); ಕಿಟಕಿಗಳಿಂದ (instrumental plural) ...
+## 8. ಕಮೀಜು (noun)
+Source page: https://en.wiktionary.org/wiki/ಕಮೀಜು#Kannada
+IPA /kamiːdʒu/ [kɐmiːdʒu]
+1. shirt (article of clothing)
 
-## 9. ಕಿನಾರೆ (noun)
-Source page: https://en.wiktionary.org/wiki/ಕಿನಾರೆ#Kannada
-IPA /kinaːre/ [kɪnaːɾe]
-1. bank
-Forms (10): ಕಿನಾರೆಯು (nominative singular); ಕಿನಾರೆಗಳು (nominative plural); ಕಿನಾರೆಯನ್ನು (accusative singular); ಕಿನಾರೆಗಳನ್ನು (accusative plural); ಕಿನಾರೆಯಿಂದ (instrumental singular); ಕಿನಾರೆಗಳಿಂದ (instrumental plural) ...
+## 9. ಕಲ್ಲಂಗಡಿ (noun)
+Source page: https://en.wiktionary.org/wiki/ಕಲ್ಲಂಗಡಿ#Kannada
+IPA /kallaŋɡaɖi/ [kɐllɐŋɡɐɖi]
+1. watermelon
+Forms (10): ಕಲ್ಲಂಗಡಿಯು (nominative singular); ಕಲ್ಲಂಗಡಿಗಳು (nominative plural); ಕಲ್ಲಂಗಡಿಯನ್ನು (accusative singular); ಕಲ್ಲಂಗಡಿಗಳನ್ನು (accusative plural); ಕಲ್ಲಂಗಡಿಯಿಂದ (instrumental singular); ಕಲ್ಲಂಗಡಿಗಳಿಂದ (instrumental plural) ...
 
-## 10. ಕ್ಲುಪ್ತ (adj)
-Source page: https://en.wiktionary.org/wiki/ಕ್ಲುಪ್ತ#Kannada
-IPA /klupt̪a/ [klʊpt̪ɐ]
-1. arranged, prepared, ready
-2. effected
-3. invented
-4. fixed, appointed, ascertained
-5. price, worth, value
-6. cut, clipt
-Forms (1): ಕೢಪ್ತ (alternative)
+## 10. ಕಲ್ಲು (noun)
+Source page: https://en.wiktionary.org/wiki/ಕಲ್ಲು#Kannada
+IPA /kallu/ [kɐllu]
+1. rock, stone, pebble
+   - ಕಲ್ಲಿನಷ್ಟು ಗಟ್ಟಿಯಾಗಿದ್ದಾನೆ. / He is as tough as a rock.
+Forms (10): ಕಲ್ಲು (nominative singular); ಕಲ್ಲುಗಳು (nominative plural); ಕಲ್ಲನ್ನು (accusative singular); ಕಲ್ಲುಗಳನ್ನು (accusative plural); ಕಲ್ಲಿನಿಂದ (instrumental singular); ಕಲ್ಲುಗಳಿಂದ (instrumental plural) ...
 
-## 11. ಗೊಡ್ಡ (adj)
-Source page: https://en.wiktionary.org/wiki/ಗೊಡ್ಡ#Kannada
-IPA /ɡoɖɖa/ [ɡɔɖɖɐ]
-1. of a plant
+## 11. ಕಾರ್ಯ (noun, n)
+Source page: https://en.wiktionary.org/wiki/ಕಾರ್ಯ#Kannada
+IPA /kaːrja/ [kaːɾjɐ]
+1. action, activity, operation, function
 
-## 12. ಘೋಷಿಸು (verb)
-Source page: https://en.wiktionary.org/wiki/ಘೋಷಿಸು#Kannada
-IPA /ɡʱoːʂisu/ [ɡʱoːʂɪsu]
-1. to declare (poetic)
+## 12. ಕಾವಿಬಣ್ಣ (noun)
+Source page: https://en.wiktionary.org/wiki/ಕಾವಿಬಣ್ಣ#Kannada
+IPA /kaːʋibaɳɳa/ [kaːʋɪbɐɳɳɐ]
+1. ochre
 
-## 13. ಚತುರ್ಥ (adj)
-Source page: https://en.wiktionary.org/wiki/ಚತುರ್ಥ#Kannada
-IPA /tʃat̪urt̪ʰa/ [tʃɐt̪ʊɾt̪ʰɐ]
-1. fourth (formal, literary)
+## 13. ಕೀಲುಗಟ್ಟು (noun)
+Source page: https://en.wiktionary.org/wiki/ಕೀಲುಗಟ್ಟು#Kannada
+IPA /kiːluɡaʈʈu/ [kiːlʊɡɐʈʈu]
+1. ankylosis (the growing together of bones)
 
-## 14. ಜಗತ್ತು (noun, n)
-Source page: https://en.wiktionary.org/wiki/ಜಗತ್ತು#Kannada
-IPA /dʒaɡat̪t̪u/ [dʒɐɡɐt̪t̪u]
-1. the world
-   - ಜಗತ್ತು ಅವನ ಸಾಧನೆಯನ್ನು ಮೆಚ್ಚಿತು. / The world appreciated his achievement.
-2. universe, macrocosm
-   - ಜಗತ್ತು ಅನಂತವಾಗಿದ್ದು ಅದರ ರಹಸ್ಯಗಳು ಇನ್ನೂ ಅನ್ವೇಷಣೆಯಲ್ಲಿವೆ. / The universe is infinite, and its mysteries are still being explored.
-Forms (10): ಜಗತ್ತು (nominative singular); ಜಗತ್ತುಗಳು (nominative plural); ಜಗತ್ತನ್ನು (accusative singular); ಜಗತ್ತುಗಳನ್ನು (accusative plural); ಜಗತ್ತಿನಿಂದ (instrumental singular); ಜಗತ್ತುಗಳಿಂದ (instrumental plural) ...
+## 14. ಕುರ್ಚಿ (noun, n)
+Source page: https://en.wiktionary.org/wiki/ಕುರ್ಚಿ#Kannada
+IPA /kurtʃi/ [kʊɾtʃi]
+1. chair
+   - ನಾನು ಕುರ್ಚಿಯ ಮೇಲೆ ಕುಳಿತಿದ್ದೇನೆ. / I am sitting on the chair.
+   - ಅವನು ಹೊಸ ಕುರ್ಚಿಯನ್ನು ಕೊಂಡನು. / He bought a new chair.
+Forms (10): ಕುರ್ಚಿಯು (nominative singular); ಕುರ್ಚಿಗಳು (nominative plural); ಕುರ್ಚಿಯನ್ನು (accusative singular); ಕುರ್ಚಿಗಳನ್ನು (accusative plural); ಕುರ್ಚಿಯಿಂದ (instrumental singular); ಕುರ್ಚಿಗಳಿಂದ (instrumental plural) ...
 
-## 15. ಜಡಧಿ (noun)
-Source page: https://en.wiktionary.org/wiki/ಜಡಧಿ#Kannada
-IPA /dʒaɖad̪ʱi/ [dʒɐɖɐd̪ʱi]
-1. ocean
+## 15. ಕೆಂಪು (noun)
+Source page: https://en.wiktionary.org/wiki/ಕೆಂಪು#Kannada
+IPA /kempu/ [kɛmpu]
+1. the red color
 
-## 16. ಜಲ್ಮ (noun)
-Source page: https://en.wiktionary.org/wiki/ಜಲ್ಮ#Kannada
-IPA /dʒalma/ [dʒɐlmɐ]
-1. lifetime
+## 16. ಕ್ರಿಕೆಟ್ (noun)
+Source page: https://en.wiktionary.org/wiki/ಕ್ರಿಕೆಟ್#Kannada
+IPA /krikeʈ/ [kɾɪkɛʈ]
+1. cricket (hobbies, lifestyle, sports)
+   - ಬ್ರಿಟಿಷರು ಭಾರತದಲ್ಲಿ ಕ್ರಿಕೆಟ್ ಅನ್ನು ಪರಿಚಯಿಸಿದ್ದು. / The British introduced cricket in India.
 
-## 17. ತಪ್ಪಿಸು (verb)
-Source page: https://en.wiktionary.org/wiki/ತಪ್ಪಿಸು#Kannada
-IPA /t̪appisu/ [t̪ɐppɪsu]
-1. avoid, parry, deviate
-   - ಅವಳು ಪ್ರಶ್ನೆಯನ್ನು ತಪ್ಪಿಸಲು ಪ್ರಯತ್ನಿಸಿದಳು. / She tried to avoid the question.
-Forms (60): ತಪ್ಪಿಸುತ್ತೇನೆ (first-person present singular); ತಪ್ಪಿಸುತ್ತೀ (present second-person singular); ತಪ್ಪಿಸುತ್ತಾನೆ (masculine present singular third-person); ತಪ್ಪಿಸುತ್ತಾಳೆ (feminine present singular third-person); ತಪ್ಪಿಸುತ್ತದೆ (neuter present singular third-person); ತಪ್ಪಿಸುತ್ತೇವೆ (first-person plural present) ...
+## 17. ಕ್ಲೋರೊಫಾರಮ್ (noun)
+Source page: https://en.wiktionary.org/wiki/ಕ್ಲೋರೊಫಾರಮ್#Kannada
+IPA /kloːropʰaːram/ [kloːɾɔpʰaːɾɐm]
+1. chloroform ((chemistry) an anesthetic)
 
-## 18. ತೊಂನು (noun)
-Source page: https://en.wiktionary.org/wiki/ತೊಂನು#Kannada
-IPA /t̪onnu/ [t̪ɔnnu]
-1. leprosy (medicine, pathology, sciences)
+## 18. ಕ್ಷಮಿಸು (intj)
+Source page: https://en.wiktionary.org/wiki/ಕ್ಷಮಿಸು#Kannada
+IPA /kʂamisu/ [kʂɐmɪsu]
+1. an expression of polite apology or request for attention; used to say “sorry” or “excuse me” when interrupting, seeking permission, or addressing someone. (transitive)
+   - ಕ್ಷಮಿಸಿ, ಇದು ಸರಿಯಾದ ದಾರಿಯೇ? / Excuse me, is this the right way?
 
-## 19. ದೊಮ್ಮೆ (noun)
-Source page: https://en.wiktionary.org/wiki/ದೊಮ್ಮೆ#Kannada
-IPA /d̪omme/ [d̪ɔmme]
-1. lungs of cow
-Forms (10): ದೊಮ್ಮೆಯು (nominative singular); ದೊಮ್ಮೆಗಳು (nominative plural); ದೊಮ್ಮೆಯನ್ನು (accusative singular); ದೊಮ್ಮೆಗಳನ್ನು (accusative plural); ದೊಮ್ಮೆಯಿಂದ (instrumental singular); ದೊಮ್ಮೆಗಳಿಂದ (instrumental plural) ...
+## 19. ಗಾಯಕ (noun)
+Source page: https://en.wiktionary.org/wiki/ಗಾಯಕ#Kannada
+IPA /ɡaːjaka/ [ɡaːjɐkɐ]
+1. singer (person who sings (male or generic term))
 
-## 20. ನಮ್ರ (adj)
-Source page: https://en.wiktionary.org/wiki/ನಮ್ರ#Kannada
-IPA /namra/ [nɐmɾɐ]
-1. humble, docile, submissive, meek
+## 20. ಗೆಳೆಯ (noun)
+Source page: https://en.wiktionary.org/wiki/ಗೆಳೆಯ#Kannada
+IPA /ɡeɭeja/ [ɡɛɭɛjɐ]
+1. a friend
+Forms (10): ಗೆಳೆಯನು (nominative singular); ಗೆಳೆಯರು (nominative plural); ಗೆಳೆಯನನ್ನು (accusative singular); ಗೆಳೆಯರನ್ನು (accusative plural); ಗೆಳೆಯನಿಂದ (instrumental singular); ಗೆಳೆಯರಿಂದ (instrumental plural) ...
 
-## 21. ನವಮ (adj)
-Source page: https://en.wiktionary.org/wiki/ನವಮ#Kannada
-IPA /naʋama/ [nɐʋɐmɐ]
-1. ninth (literary)
+## 21. ಚಳುವಳಿ (noun)
+Source page: https://en.wiktionary.org/wiki/ಚಳುವಳಿ#Kannada
+IPA /tʃaɭuʋaɭi/ [tʃɐɭʊʋɐɭi]
+1. movement (trend in various fields or social categories)
 
-## 22. ನವೀಕರಣ (noun)
-Source page: https://en.wiktionary.org/wiki/ನವೀಕರಣ#Kannada
-IPA /naʋiːkaraɳa/ [nɐʋiːkɐɾɐɳɐ]
-1. update, updation, renovation
-Forms (10): ನವೀಕರಣವು (nominative singular); ನವೀಕರಣಗಳು (nominative plural); ನವೀಕರಣವನ್ನು (accusative singular); ನವೀಕರಣಗಳನ್ನು (accusative plural); ನವೀಕರಣದಿಂದ (instrumental singular); ನವೀಕರಣಗಳಿಂದ (instrumental plural) ...
+## 22. ಜಾಸ್ತಿ (adv)
+Source page: https://en.wiktionary.org/wiki/ಜಾಸ್ತಿ#Kannada
+IPA /dʒaːst̪i/ [dʒaːst̪i]
+1. more, excessively
 
-## 23. ನವೀನ (adj)
-Source page: https://en.wiktionary.org/wiki/ನವೀನ#Kannada
-IPA /naʋiːna/ [nɐʋiːnɐ]
-1. new, fresh
+## 23. ಜುಲೈ (noun)
+Source page: https://en.wiktionary.org/wiki/ಜುಲೈ#Kannada
+IPA /dʒulai/ [dʒʊlai]
+1. July (seventh month in Gregorian calendar)
 
-## 24. ನಾಟಕ (noun)
-Source page: https://en.wiktionary.org/wiki/ನಾಟಕ#Kannada
-IPA /naːʈaka/ [naːʈɐkɐ]
-1. dancing, acting, play, drama
-Forms (10): ನಾಟಕವು (nominative singular); ನಾಟಕಗಳು (nominative plural); ನಾಟಕವನ್ನು (accusative singular); ನಾಟಕಗಳನ್ನು (accusative plural); ನಾಟಕದಿಂದ (instrumental singular); ನಾಟಕಗಳಿಂದ (instrumental plural) ...
+## 24. ಜ್ಞಾಪಕ (noun)
+Source page: https://en.wiktionary.org/wiki/ಜ್ಞಾಪಕ#Kannada
+IPA /dʒɲaːpaka/ [dʒɲaːpɐkɐ]
+1. memory, reminiscence
+2. a sign or token that brings some past experience back to one's mind
+Forms (10): ಜ್ಞಾಪಕವು (nominative singular); ಜ್ಞಾಪಕಗಳು (nominative plural); ಜ್ಞಾಪಕವನ್ನು (accusative singular); ಜ್ಞಾಪಕಗಳನ್ನು (accusative plural); ಜ್ಞಾಪಕದಿಂದ (instrumental singular); ಜ್ಞಾಪಕಗಳಿಂದ (instrumental plural) ...
 
-## 25. ನಿಧಿ (noun)
-Source page: https://en.wiktionary.org/wiki/ನಿಧಿ#Kannada
-IPA /nid̪ʱi/ [nɪd̪ʱi]
-1. treasure, hoard
+## 25. ನಿಲ್ದಾಣ (noun)
+Source page: https://en.wiktionary.org/wiki/ನಿಲ್ದಾಣ#Kannada
+IPA /nild̪aːɳa/ [nɪld̪aːɳɐ]
+1. station, port
+   - ರೈಲು ನಿಲ್ದಾಣ / Railway station
+   - ವಿಮಾನ ನಿಲ್ದಾಣ / Airport
+Forms (10): ನಿಲ್ದಾಣವು (nominative singular); ನಿಲ್ದಾಣಗಳು (nominative plural); ನಿಲ್ದಾಣವನ್ನು (accusative singular); ನಿಲ್ದಾಣಗಳನ್ನು (accusative plural); ನಿಲ್ದಾಣದಿಂದ (instrumental singular); ನಿಲ್ದಾಣಗಳಿಂದ (instrumental plural) ...
 
-## 26. ಬಂಗಡೆ (noun, m)
-Source page: https://en.wiktionary.org/wiki/ಬಂಗಡೆ#Kannada
-IPA /baŋɡaɖe/ [bɐŋɡɐɖe]
-1. bangda, Indian mackerel
-Forms (10): ಬಂಗಡೆಯು (nominative singular); ಬಂಗಡೆಗಳು (nominative plural); ಬಂಗಡೆಯನ್ನು (accusative singular); ಬಂಗಡೆಗಳನ್ನು (accusative plural); ಬಂಗಡೆಯಿಂದ (instrumental singular); ಬಂಗಡೆಗಳಿಂದ (instrumental plural) ...
+## 26. ನೆತ್ತಿಗಲ್ಲು (noun)
+Source page: https://en.wiktionary.org/wiki/ನೆತ್ತಿಗಲ್ಲು#Kannada
+IPA /net̪t̪iɡallu/ [nɛt̪t̪ɪɡɐllu]
+1. keystone (the top stone of an arch)
 
-## 27. ಬದನೆ (noun)
-Source page: https://en.wiktionary.org/wiki/ಬದನೆ#Kannada
-IPA /bad̪ane/ [bɐd̪ɐne]
-1. eggplant, brinjal
-Forms (10): ಬದನೆಯು (nominative singular); ಬದನೆಗಳು (nominative plural); ಬದನೆಯನ್ನು (accusative singular); ಬದನೆಗಳನ್ನು (accusative plural); ಬದನೆಯಿಂದ (instrumental singular); ಬದನೆಗಳಿಂದ (instrumental plural) ...
+## 27. ಪತ್ರಿಕೆ (noun)
+Source page: https://en.wiktionary.org/wiki/ಪತ್ರಿಕೆ#Kannada
+IPA /pat̪rike/ [pɐt̪ɾɪke]
+1. newspaper
 
-## 28. ಮಂಜಿಷ್ಠ (noun)
-Source page: https://en.wiktionary.org/wiki/ಮಂಜಿಷ್ಠ#Kannada
-IPA /maɲdʒiʂʈʰa/ [mɐɲdʒɪʂʈʰɐ]
-1. Indian madder
-Forms (10): ಮಂಜಿಷ್ಠವು (nominative singular); ಮಂಜಿಷ್ಠಗಳು (nominative plural); ಮಂಜಿಷ್ಠವನ್ನು (accusative singular); ಮಂಜಿಷ್ಠಗಳನ್ನು (accusative plural); ಮಂಜಿಷ್ಠದಿಂದ (instrumental singular); ಮಂಜಿಷ್ಠಗಳಿಂದ (instrumental plural) ...
+## 28. ಪರಮಾಣು ಸಂಖ್ಯೆ (noun)
+Source page: https://en.wiktionary.org/wiki/ಪರಮಾಣು_ಸಂಖ್ಯೆ#Kannada
+IPA /paramaːɳu saŋkʰje/ [pɐɾɐmaːɳu sɐŋkʰje]
+1. atomic number (number of protons)
 
-## 29. ಮದ್ದುಗ (noun)
-Source page: https://en.wiktionary.org/wiki/ಮದ್ದುಗ#Kannada
-IPA /mad̪d̪uɡa/ [mɐd̪d̪ʊɡɐ]
-1. chemist, druggist
-Forms (10): ಮದ್ದುಗನು (nominative singular); ಮದ್ದುಗರು (nominative plural); ಮದ್ದುಗನನ್ನು (accusative singular); ಮದ್ದುಗರನ್ನು (accusative plural); ಮದ್ದುಗನಿಂದ (instrumental singular); ಮದ್ದುಗರಿಂದ (instrumental plural) ...
+## 29. ಪರ್ಣ (noun)
+Source page: https://en.wiktionary.org/wiki/ಪರ್ಣ#Kannada
+IPA /parɳa/ [pɐɾɳɐ]
+1. leaf
 
-## 30. ಮಯ್ಲ (noun)
-Source page: https://en.wiktionary.org/wiki/ಮಯ್ಲ#Kannada
-IPA /majla/ [mɐjlɐ]
-1. peacock
-2. blue vitriol
-Forms (11): ಮಯ್ಲವು (nominative singular); ಮಯ್ಲಗಳು (nominative plural); ಮಯ್ಲವನ್ನು (accusative singular); ಮಯ್ಲಗಳನ್ನು (accusative plural); ಮಯ್ಲದಿಂದ (instrumental singular); ಮಯ್ಲಗಳಿಂದ (instrumental plural) ...
+## 30. ಪುಸ್ತಕದಂಗಡಿಯ (noun)
+Source page: https://en.wiktionary.org/wiki/ಪುಸ್ತಕದಂಗಡಿಯ#Kannada
+IPA /pust̪akad̪aŋɡaɖija/ [pʊst̪ɐkɐd̪ɐŋɡɐɖɪjɐ]
+1. bookshop (shop that sells books)
 
-## 31. ಮಲಗಿಸು (verb)
-Source page: https://en.wiktionary.org/wiki/ಮಲಗಿಸು#Kannada
-IPA /malaɡisu/ [mɐlɐɡɪsu]
-1. to cause to lie down or to recline; to put (to sleep, etc.)
-2. to put down what stands upright (as a tree, a book, etc.)
-Forms (1): ಮಲಂಗಿಸು (alternative)
+## 31. ಪ್ರತಿ (det)
+Source page: https://en.wiktionary.org/wiki/ಪ್ರತಿ#Kannada
+IPA /prat̪i/ [pɾɐt̪i]
+1. every (all of a countable group)
 
-## 32. ಮಾಣಿಕ್ಯ (noun)
-Source page: https://en.wiktionary.org/wiki/ಮಾಣಿಕ್ಯ#Kannada
-IPA /maːɳikja/ [maːɳɪkjɐ]
-1. ruby
+## 32. ಬದುಕು (verb)
+Source page: https://en.wiktionary.org/wiki/ಬದುಕು#Kannada
+IPA /bad̪uku/ [bɐd̪ʊku]
+1. to live
 
-## 33. ಮುಗ್ಧ (adj)
-Source page: https://en.wiktionary.org/wiki/ಮುಗ್ಧ#Kannada
-IPA /muɡd̪ʱa/ [mʊɡd̪ʱɐ]
-1. innocent, naive
+## 33. ಬಾಳೆಕಾಯಿ (noun)
+Source page: https://en.wiktionary.org/wiki/ಬಾಳೆಕಾಯಿ#Kannada
+IPA /baːɭekaːji/ [baːɭɛkaːji]
+1. plantain (fruit)
 
-## 34. ಯೋಚಿಸು (verb)
-Source page: https://en.wiktionary.org/wiki/ಯೋಚಿಸು#Kannada
-IPA /joːtʃisu/ [joːtʃɪsu]
-1. to deliberate, reflect, think
-   - ಅವಳು ನಿರ್ಧಾರ ಮಾಡುವ ಮೊದಲು ಬಹಳ ಹೊತ್ತು ಯೋಚಿಸಿದಳು. / She reflected for a long time before making a decision.
-2. to consider, ponder, weigh in the mind, ascertain
-   - ನಾವು ಈ ವಿಷಯದ ಬಗ್ಗೆ ಗಂಭೀರವಾಗಿ ಯೋಚಿಸಬೇಕು. / We must seriously consider this matter.
-Forms (60): ಯೋಚಿಸುತ್ತೇನೆ (first-person present singular); ಯೋಚಿಸುತ್ತೀ (present second-person singular); ಯೋಚಿಸುತ್ತಾನೆ (masculine present singular third-person); ಯೋಚಿಸುತ್ತಾಳೆ (feminine present singular third-person); ಯೋಚಿಸುತ್ತದೆ (neuter present singular third-person); ಯೋಚಿಸುತ್ತೇವೆ (first-person plural present) ...
+## 34. ಬೇಕು (noun)
+Source page: https://en.wiktionary.org/wiki/ಬೇಕು#Kannada
+IPA /beːku/ [beːku]
+1. indispensability; necessity
+Forms (10): ಬೇಕು (nominative singular); ಬೇಕುಗಳು (nominative plural); ಬೇಕನ್ನು (accusative singular); ಬೇಕುಗಳನ್ನು (accusative plural); ಬೇಕಿನಿಂದ (instrumental singular); ಬೇಕುಗಳಿಂದ (instrumental plural) ...
 
-## 35. ರಾಗ (noun)
-Source page: https://en.wiktionary.org/wiki/ರಾಗ#Kannada
-IPA /raːɡa/ [ɾaːɡɐ]
-1. color, hue, tint
-2. affection, emotion, passion, feeling
-3. love, sympathy, joy, pleasure
-4. greediness, envy
-5. anger, wrath
-6. loveliness, beauty
-7. raga (entertainment, lifestyle, music)
-Forms (10): ರಾಗವು (nominative singular); ರಾಗಗಳು (nominative plural); ರಾಗವನ್ನು (accusative singular); ರಾಗಗಳನ್ನು (accusative plural); ರಾಗದಿಂದ (instrumental singular); ರಾಗಗಳಿಂದ (instrumental plural) ...
+## 35. ಬೇಜಾರು (noun)
+Source page: https://en.wiktionary.org/wiki/ಬೇಜಾರು#Kannada
+IPA /beːdʒaːru/ [beːdʒaːɾu]
+1. annoyance
+2. ennui; weariness from boredom
 
-## 36. ಲವಣ (noun)
-Source page: https://en.wiktionary.org/wiki/ಲವಣ#Kannada
-IPA /laʋaɳa/ [lɐʋɐɳɐ]
-1. salt
-   - ಆಹಾರಕ್ಕೆ ಅತಿಯಾಗಿ ಲವಣವನ್ನು ಸೇರಿಸುವುದು ಹೃದಯದ ಆರೋಗ್ಯಕ್ಕೆ ಒಳ್ಳೆಯದಲ್ಲ. / Adding too much salt to food is bad for heart health.
-Forms (10): ಲವಣವು (nominative singular); ಲವಣಗಳು (nominative plural); ಲವಣವನ್ನು (accusative singular); ಲವಣಗಳನ್ನು (accusative plural); ಲವಣದಿಂದ (instrumental singular); ಲವಣಗಳಿಂದ (instrumental plural) ...
+## 36. ಬೇಟೆ (noun)
+Source page: https://en.wiktionary.org/wiki/ಬೇಟೆ#Kannada
+IPA /beːʈe/ [beːʈe]
+1. hunt
 
-## 37. ವಾಣಿ (noun)
-Source page: https://en.wiktionary.org/wiki/ವಾಣಿ#Kannada
-IPA /ʋaːɳi/ [ʋaːɳi]
-1. sound, speech; noise
-Forms (10): ವಾಣಿಯು (nominative singular); ವಾಣಿಗಳು (nominative plural); ವಾಣಿಯನ್ನು (accusative singular); ವಾಣಿಗಳನ್ನು (accusative plural); ವಾಣಿಯಿಂದ (instrumental singular); ವಾಣಿಗಳಿಂದ (instrumental plural) ...
+## 37. ಭಯಾನಕ (adj)
+Source page: https://en.wiktionary.org/wiki/ಭಯಾನಕ#Kannada
+IPA /bʱajaːnaka/ [bʱɐjaːnɐkɐ]
+1. scary, horrible, terrifying
+Forms (10): ಭಯಾನಕವು (nominative singular); ಭಯಾನಕಗಳು (nominative plural); ಭಯಾನಕವನ್ನು (accusative singular); ಭಯಾನಕಗಳನ್ನು (accusative plural); ಭಯಾನಕದಿಂದ (instrumental singular); ಭಯಾನಕಗಳಿಂದ (instrumental plural) ...
 
-## 38. ವಿಮಾನ (noun, n)
-Source page: https://en.wiktionary.org/wiki/ವಿಮಾನ#Kannada
-IPA /ʋimaːna/ [ʋɪmaːnɐ]
-1. airplane, aircraft
-   - ವಿಮಾನವು ಆಕಾಶದಲ್ಲಿ ಹಾರುತ್ತಿದೆ. / The airplane is flying in the sky.
-Forms (10): ವಿಮಾನವು (nominative singular); ವಿಮಾನಗಳು (nominative plural); ವಿಮಾನವನ್ನು (accusative singular); ವಿಮಾನಗಳನ್ನು (accusative plural); ವಿಮಾನದಿಂದ (instrumental singular); ವಿಮಾನಗಳಿಂದ (instrumental plural) ...
+## 38. ಮಂಗಳೂರಿನವರು (noun)
+Source page: https://en.wiktionary.org/wiki/ಮಂಗಳೂರಿನವರು#Kannada
+IPA /maŋɡaɭuːrinaʋaru/ [mɐŋɡɐɭuːɾɪnɐʋɐɾu]
+1. Mangalorean (Resident of the city of Mangalore)
 
-## 39. ವ್ಯತ್ಯಾಸ (noun)
-Source page: https://en.wiktionary.org/wiki/ವ್ಯತ್ಯಾಸ#Kannada
-IPA /ʋjat̪jaːsa/ [ʋjɐt̪jaːsɐ]
-1. difference, variation
-   - ಅವಳಿಗೆ ಸರಿ ತಪ್ಪುಗಳ ಮಧ್ಯೆ ವ್ಯತ್ಯಾಸ ತಿಳಿದಿದೆ. / She knows the difference between right and wrong.
-Forms (10): ವ್ಯತ್ಯಾಸವು (nominative singular); ವ್ಯತ್ಯಾಸಗಳು (nominative plural); ವ್ಯತ್ಯಾಸವನ್ನು (accusative singular); ವ್ಯತ್ಯಾಸಗಳನ್ನು (accusative plural); ವ್ಯತ್ಯಾಸದಿಂದ (instrumental singular); ವ್ಯತ್ಯಾಸಗಳಿಂದ (instrumental plural) ...
+## 39. ಮಕ್ಕೊ (noun)
+Source page: https://en.wiktionary.org/wiki/ಮಕ್ಕೊ#Kannada
+IPA /makko/ [mɐkko]
+1. synonym of ಮಕ್ಕಳು (makkaḷu); children
+Forms (1): ಮಕ್ಕ (alternative)
 
-## 40. ಸಗಣಿ (noun)
-Source page: https://en.wiktionary.org/wiki/ಸಗಣಿ#Kannada
-IPA /saɡaɳi/ [sɐɡɐɳi]
-1. cowdung
+## 40. ಮಾರ್ಗ (noun)
+Source page: https://en.wiktionary.org/wiki/ಮಾರ್ಗ#Kannada
+IPA /maːrɡa/ [maːɾɡɐ]
+1. path, way, road
+   - ಅಷ್ಟಾಂಗ ಮಾರ್ಗ ಎಂಬುದು ಬುದ್ಧನ ಕೇಂದ್ರೀಯ ಸಿದ್ಧಾಂತವಾಗಿತ್ತು. / The "Eightfold Path" was the Buddha's central doctrine.
+Forms (10): ಮಾರ್ಗವು (nominative singular); ಮಾರ್ಗಗಳು (nominative plural); ಮಾರ್ಗವನ್ನು (accusative singular); ಮಾರ್ಗಗಳನ್ನು (accusative plural); ಮಾರ್ಗದಿಂದ (instrumental singular); ಮಾರ್ಗಗಳಿಂದ (instrumental plural) ...
 
-## 41. ಸಮೀಪ (adj)
-Source page: https://en.wiktionary.org/wiki/ಸಮೀಪ#Kannada
-IPA /samiːpa/ [sɐmiːpɐ]
-1. near, close by, proximate, contiguous
+## 41. ಮಿತಿಗೊಳಿಸು (verb)
+Source page: https://en.wiktionary.org/wiki/ಮಿತಿಗೊಳಿಸು#Kannada
+IPA /mit̪iɡoɭisu/ [mɪt̪ɪɡɔɭɪsu]
+1. limit, control
+   - ನಾವು ವೆಚ್ಚಗಳನ್ನು ಮಿತಿಗೊಳಿಸಬೇಕು. / We need to limit the expenses.
+Forms (60): ಮಿತಿಗೊಳಿಸುತ್ತೇನೆ (first-person present singular); ಮಿತಿಗೊಳಿಸುತ್ತೀ (present second-person singular); ಮಿತಿಗೊಳಿಸುತ್ತಾನೆ (masculine present singular third-person); ಮಿತಿಗೊಳಿಸುತ್ತಾಳೆ (feminine present singular third-person); ಮಿತಿಗೊಳಿಸುತ್ತದೆ (neuter present singular third-person); ಮಿತಿಗೊಳಿಸುತ್ತೇವೆ (first-person plural present) ...
 
-## 42. ಸಹಿ (noun)
-Source page: https://en.wiktionary.org/wiki/ಸಹಿ#Kannada
-IPA /sahi/ [sɐhi]
-1. signature
-Forms (10): ಸಹಿಯು (nominative singular); ಸಹಿಗಳು (nominative plural); ಸಹಿಯನ್ನು (accusative singular); ಸಹಿಗಳನ್ನು (accusative plural); ಸಹಿಯಿಂದ (instrumental singular); ಸಹಿಗಳಿಂದ (instrumental plural) ...
+## 42. ಮುನ್ನುಡಿ (noun, n)
+Source page: https://en.wiktionary.org/wiki/ಮುನ್ನುಡಿ#Kannada
+IPA /munnuɖi/ [mʊnnʊɖi]
+1. foreword, preface
+Forms (10): ಮುನ್ನುಡಿಯು (nominative singular); ಮುನ್ನುಡಿಗಳು (nominative plural); ಮುನ್ನುಡಿಯನ್ನು (accusative singular); ಮುನ್ನುಡಿಗಳನ್ನು (accusative plural); ಮುನ್ನುಡಿಯಿಂದ (instrumental singular); ಮುನ್ನುಡಿಗಳಿಂದ (instrumental plural) ...
 
-## 43. ಸೊಂಡಿಲು (noun, m)
-Source page: https://en.wiktionary.org/wiki/ಸೊಂಡಿಲು#Kannada
-IPA /soɳɖilu/ [sɔɳɖɪlu]
-1. the trunk of an elephant
+## 43. ಮೊಂಡ (noun)
+Source page: https://en.wiktionary.org/wiki/ಮೊಂಡ#Kannada
+IPA /moɳɖa/ [mɔɳɖɐ]
+1. a decapitated body
+2. the head (of a human)
+3. a wooden pillar
+4. stubbornness, obstinacy
+5. bluntness (figuratively)
+Forms (10): ಮೊಂಡವು (nominative singular); ಮೊಂಡಗಳು (nominative plural); ಮೊಂಡವನ್ನು (accusative singular); ಮೊಂಡಗಳನ್ನು (accusative plural); ಮೊಂಡದಿಂದ (instrumental singular); ಮೊಂಡಗಳಿಂದ (instrumental plural) ...
 
-## 44. ಸೋಮಾರಿತನ (noun, n)
-Source page: https://en.wiktionary.org/wiki/ಸೋಮಾರಿತನ#Kannada
-IPA /soːmaːrit̪ana/ [soːmaːɾɪt̪ɐnɐ]
-1. laziness, sluggishness
-   - ಅವನ ಸೋಮಾರಿತನದಿಂದ ಅವನು ತನ್ನ ಕೆಲಸಗಳನ್ನು ಸಮಯಕ್ಕೆ ಪೂರ್ಣಗೊಳಿಸಲಾರನು. / Because of his laziness, he cannot complete his work on time.
-Forms (10): ಸೋಮಾರಿತನವು (nominative singular); ಸೋಮಾರಿತನಗಳು (nominative plural); ಸೋಮಾರಿತನವನ್ನು (accusative singular); ಸೋಮಾರಿತನಗಳನ್ನು (accusative plural); ಸೋಮಾರಿತನದಿಂದ (instrumental singular); ಸೋಮಾರಿತನಗಳಿಂದ (instrumental plural) ...
+## 44. ಮೊದಲು (adv)
+Source page: https://en.wiktionary.org/wiki/ಮೊದಲು#Kannada
+IPA /mod̪alu/ [mɔd̪ɐlu]
+1. first, beforehand
+   - ಅವನು ಮೊದಲು ಬಂದನು. / He came first.
+2. before, ago
+   - ಕೆಲಸದ ಮೊದಲು ಸ್ವಲ್ಪ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ. / Take some rest before the work.
+   - [Tatoeba #12481414, Lumi] ಮೊದಲು ಇಲ್ಲಿಗೆ ಬಂದಿದ್ದೆ. / I've already been here before.
 
-## 45. ಸ್ರೋತ (noun)
-Source page: https://en.wiktionary.org/wiki/ಸ್ರೋತ#Kannada
-IPA /sroːt̪a/ [sɾoːt̪ɐ]
-1. flow of water
-2. river
-3. source
+## 45. ವಾರ (noun)
+Source page: https://en.wiktionary.org/wiki/ವಾರ#Kannada
+IPA /ʋaːra/ [ʋaːɾɐ]
+1. A day of the week.
+   - ಸೋಮವಾರ ಶಾಲೆಗೆ ಹೋಗಬೇಕು. / One must go to school on Monday.
+2. A week.
+   - ಒಂದು ವಾರದಲ್ಲಿ ಏಳು ದಿನಗಳು ಇರುತ್ತವೆ. / There are seven days in a week.
+Forms (10): ವಾರವು (nominative singular); ವಾರಗಳು (nominative plural); ವಾರವನ್ನು (accusative singular); ವಾರಗಳನ್ನು (accusative plural); ವಾರದಿಂದ (instrumental singular); ವಾರಗಳಿಂದ (instrumental plural) ...
 
-## 46. ಹತ್ತೊಂಬತ್ತು (num)
-Source page: https://en.wiktionary.org/wiki/ಹತ್ತೊಂಬತ್ತು#Kannada
-IPA /hat̪t̪ombat̪t̪u/ [hɐt̪t̪ɔmbɐt̪t̪u]
-1. nineteen (numeral: ೧೯ (19))
+## 46. ಸಾರಜನಕ (noun)
+Source page: https://en.wiktionary.org/wiki/ಸಾರಜನಕ#Kannada
+IPA /saːradʒanaka/ [saːɾɐdʒɐnɐkɐ]
+1. nitrogen (chemical element)
 
-## 47. ಹದಿನೆಂಟು (num)
-Source page: https://en.wiktionary.org/wiki/ಹದಿನೆಂಟು#Kannada
-IPA /had̪ineɳʈu/ [hɐd̪ɪnɛɳʈu]
-1. eighteen (numeral: ೧೮ (18))
+## 47. ಸಿಂಧುರ (noun)
+Source page: https://en.wiktionary.org/wiki/ಸಿಂಧುರ#Kannada
+IPA /sind̪ʱura/ [sɪn̪d̪ʱʊɾɐ]
+1. vermilion
 
-## 48. ಹವಾಮಾನ (noun, n)
-Source page: https://en.wiktionary.org/wiki/ಹವಾಮಾನ#Kannada
-IPA /haʋaːmaːna/ [hɐʋaːmaːnɐ]
-1. weather
-   - ಇಂದು ಹವಾಮಾನ ಹೇಗಿದೆ? / How is the weather today?
-2. climate
-Forms (10): ಹವಾಮಾನವು (nominative singular); ಹವಾಮಾನಗಳು (nominative plural); ಹವಾಮಾನವನ್ನು (accusative singular); ಹವಾಮಾನಗಳನ್ನು (accusative plural); ಹವಾಮಾನದಿಂದ (instrumental singular); ಹವಾಮಾನಗಳಿಂದ (instrumental plural) ...
+## 48. ಸೀಮಂತ (noun, n)
+Source page: https://en.wiktionary.org/wiki/ಸೀಮಂತ#Kannada
+IPA /siːmant̪a/ [siːmɐn̪t̪ɐ]
+1. a purificatory ceremony in which a pregnant woman’s hair is ceremonially parted, typically performed during the later (typically odd) months of her first pregnancy. (Hinduism)
+2. baby shower (in general). (broadly)
+Forms (11): ಸೀಮಂತವು (nominative singular); ಸೀಮಂತಗಳು (nominative plural); ಸೀಮಂತವನ್ನು (accusative singular); ಸೀಮಂತಗಳನ್ನು (accusative plural); ಸೀಮಂತದಿಂದ (instrumental singular); ಸೀಮಂತಗಳಿಂದ (instrumental plural) ...
 
-## 49. ಹಾವು (noun)
-Source page: https://en.wiktionary.org/wiki/ಹಾವು#Kannada
-IPA /haːʋu/ [haːʋu]
-1. snake
-Forms (11): ಹಾವು (nominative singular); ಹಾವುಗಳು (nominative plural); ಹಾವನ್ನು (accusative singular); ಹಾವುಗಳನ್ನು (accusative plural); ಹಾವಿನಿಂದ (instrumental singular); ಹಾವುಗಳಿಂದ (instrumental plural) ...
+## 49. ಸುಂಡಿಲಿ (noun, n)
+Source page: https://en.wiktionary.org/wiki/ಸುಂಡಿಲಿ#Kannada
+IPA /suɳɖili/ [sʊɳɖɪli]
+1. Asian house shrew, muskrat (Suncus murinus)
 
-## 50. ಹೆಣ್ಡತಿ (noun)
-Source page: https://en.wiktionary.org/wiki/ಹೆಣ್ಡತಿ#Kannada
-IPA /heɳɖat̪i/ [hɛɳɖɐt̪i]
-1. a wife
+## 50. ಸ್ವತಃ (adv)
+Source page: https://en.wiktionary.org/wiki/ಸ್ವತಃ#Kannada
+IPA /sʋat̪ah/ [sʋɐt̪ɐh]
+1. by oneself
+   - ಗೌರವಾನ್ವಿತ ವ್ಯಕ್ತಿಯು ಸ್ವತಃ ಜಗಳಗಳನ್ನು ಪ್ರಾರಂಭಿಸುವುದಿಲ್ಲ. / A respectable person does not start fights by himself.
+2. personally
