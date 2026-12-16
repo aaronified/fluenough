@@ -1,139 +1,226 @@
 # Spot check: Somali dictionary, version 2026-10-30
 
-30 entries drawn at random (seed 1) from 966. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 1456. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. aqal (noun)
-Source page: https://en.wiktionary.org/wiki/aqal#Somali
-1. house
-Forms (1): aqallo (feminine plural)
+## 1. awr (noun, m)
+Source page: https://en.wiktionary.org/wiki/awr#Somali
+1. camel
+   - Waxaan arkay awr. / I saw a camel.
+Forms (7): áwr (feminine plural); àwr (absolutive singular); awr (nominative singular); áwr (genitive singular); àwryahow (singular vocative); awrkiisa (masculine possessive singular third-person) ...
 
-## 2. anaga (pron)
-Source page: https://en.wiktionary.org/wiki/anaga#Somali
-1. we, us (first-person plural independent exclusive personal pronoun)
-Forms (1): annaga (alternative)
+## 2. bax (verb)
+Source page: https://en.wiktionary.org/wiki/bax#Somali
+1. to get out
 
-## 3. bir (noun, f)
-Source page: https://en.wiktionary.org/wiki/bir#Somali
-1. metal (in general)
-2. iron
-Forms (20): biro (masculine plural); bír (absolutive singular); biri (nominative singular); biréed (genitive singular); bíryahay (singular vocative); birta (definite error-unrecognized-form singular) ...
+## 3. baraako (noun)
+Source page: https://en.wiktionary.org/wiki/baraako#Somali
+1. house (wooden house with a tin roof)
 
-## 4. buuxi (verb)
-Source page: https://en.wiktionary.org/wiki/buuxi#Somali
-1. transitive of buux
+## 4. bixi (verb)
+Source page: https://en.wiktionary.org/wiki/bixi#Somali
+1. pay
 
-## 5. tacaal (verb)
-Source page: https://en.wiktionary.org/wiki/tacaal#Somali
-1. to address
+## 5. booy (verb)
+Source page: https://en.wiktionary.org/wiki/booy#Somali
+1. cry (intransitive)
+Forms (2): booyin (infinitive); ooy (alternative)
 
-## 6. toddoba (num)
-Source page: https://en.wiktionary.org/wiki/toddoba#Somali
-1. seven
-Forms (1): toddobo (alternative)
+## 6. buur (noun)
+Source page: https://en.wiktionary.org/wiki/buur#Somali
+1. mountain
+Forms (1): buuro (masculine plural)
 
-## 7. khiyaar (noun)
-Source page: https://en.wiktionary.org/wiki/khiyaar#Somali
-1. cucumber
+## 7. talo (noun)
+Source page: https://en.wiktionary.org/wiki/talo#Somali
+1. advice (opinion offered to guide behavior)
 
-## 8. daa (verb)
+## 8. tuug (noun)
+Source page: https://en.wiktionary.org/wiki/tuug#Somali
+1. thief
+
+## 9. jecel (adj)
+Source page: https://en.wiktionary.org/wiki/jecel#Somali
+1. fond
+Forms (1): jecayl (noun-from-verb)
+
+## 10. jeexid (verb)
+Source page: https://en.wiktionary.org/wiki/jeexid#Somali
+1. tear (to rend)
+
+## 11. joogin (verb)
+Source page: https://en.wiktionary.org/wiki/joogin#Somali
+1. stop (to cause to cease moving — see also detain)
+
+## 12. khad (noun)
+Source page: https://en.wiktionary.org/wiki/khad#Somali
+1. ink (coloured fluid used for writing)
+
+## 13. daa (verb)
 Source page: https://en.wiktionary.org/wiki/daa#Somali
 1. to leave
 
-## 9. dayax (noun, m)
-Source page: https://en.wiktionary.org/wiki/dayax#Somali
-1. moon
+## 14. duq (noun)
+Source page: https://en.wiktionary.org/wiki/duq#Somali
+1. elder
+Forms (6): duqey (plural); duqa (definite); dúq (absolutive singular); duq (nominative singular); dúq (genitive singular); duqow (singular vocative)
 
-## 10. roob (noun)
-Source page: https://en.wiktionary.org/wiki/roob#Somali
-1. rain
-Forms (1): roobab (masculine plural)
+## 15. duni (noun, f)
+Source page: https://en.wiktionary.org/wiki/duni#Somali
+1. world
+Forms (1): dunyo (alternative)
 
-## 11. sariir (noun, f)
-Source page: https://en.wiktionary.org/wiki/sariir#Somali
-1. bed
+## 16. sac (noun, m)
+Source page: https://en.wiktionary.org/wiki/sac#Somali
+1. cow
+Forms (5): lo' (feminine plural); sác (absolutive singular); sac (nominative singular); sác (genitive singular); sácyahow (singular vocative)
 
-## 12. samay (verb)
-Source page: https://en.wiktionary.org/wiki/samay#Somali
-1. do
+## 17. sambuus (noun)
+Source page: https://en.wiktionary.org/wiki/sambuus#Somali
+1. samosa (South Asian snack)
 
-## 13. suul (noun)
-Source page: https://en.wiktionary.org/wiki/suul#Somali
-1. thumb
-2. hallux
-Forms (1): suulal (masculine plural)
+## 18. suuq (noun, m)
+Source page: https://en.wiktionary.org/wiki/suuq#Somali
+1. market
+Forms (8): suuqyo (plural); suuqaq (feminine plural); sùuq (absolutive singular); suuq (nominative singular); súuq (genitive singular); suuqyahay (singular vocative) ...
 
-## 14. dhaqdhaqaaqa (noun)
-Source page: https://en.wiktionary.org/wiki/dhaqdhaqaaqa#Somali
-1. movement
-   - Dhaqdhaqaaqa Daraawiish / Dervish movement
+## 19. shaati (noun)
+Source page: https://en.wiktionary.org/wiki/shaati#Somali
+1. blouse
 
-## 15. dhallinyar (adj)
-Source page: https://en.wiktionary.org/wiki/dhallinyar#Somali
-1. young
+## 20. shirkad (noun)
+Source page: https://en.wiktionary.org/wiki/shirkad#Somali
+1. company (in legal context, a corporation)
 
-## 16. dhamee (verb)
-Source page: https://en.wiktionary.org/wiki/dhamee#Somali
-1. finish
+## 21. dhaga yare (noun)
+Source page: https://en.wiktionary.org/wiki/dhaga_yare#Somali
+1. clove (spice)
 
-## 17. dhex (noun, f)
-Source page: https://en.wiktionary.org/wiki/dhex#Somali
-1. middle, between
+## 22. dhaqdhaqaaq (noun)
+Source page: https://en.wiktionary.org/wiki/dhaqdhaqaaq#Somali
+1. a movement
 
-## 18. dhis (verb)
-Source page: https://en.wiktionary.org/wiki/dhis#Somali
-1. to build (transitive)
+## 23. dhifo (verb)
+Source page: https://en.wiktionary.org/wiki/dhifo#Somali
+1. jerk, pull, snatch (middle, transitive)
+2. hit (middle, transitive)
 
-## 19. cadeyso (verb)
-Source page: https://en.wiktionary.org/wiki/cadeyso#Somali
-1. brush
-2. brush the teeth
+## 24. dhihid (verb)
+Source page: https://en.wiktionary.org/wiki/dhihid#Somali
+1. say
 
-## 20. calan (noun)
-Source page: https://en.wiktionary.org/wiki/calan#Somali
-1. flag
+## 25. dhuxul dhagax (noun)
+Source page: https://en.wiktionary.org/wiki/dhuxul_dhagax#Somali
+1. charcoal (substance)
 
-## 21. cowli (adj)
-Source page: https://en.wiktionary.org/wiki/cowli#Somali
-1. grey
-2. moderate
+## 26. caato (adj)
+Source page: https://en.wiktionary.org/wiki/caato#Somali
+1. thin
+2. skinny
 
-## 22. guduud (noun)
-Source page: https://en.wiktionary.org/wiki/guduud#Somali
-1. something reddish-brown
-Forms (1): gaduud (alternative)
+## 27. caajis (adj)
+Source page: https://en.wiktionary.org/wiki/caajis#Somali
+1. lazy
 
-## 23. gus (noun, m)
-Source page: https://en.wiktionary.org/wiki/gus#Somali
-1. male genitalia
-Forms (1): gusas (masculine plural)
+## 28. cudur (noun)
+Source page: https://en.wiktionary.org/wiki/cudur#Somali
+1. sickness, disease
+Forms (1): cudurro (feminine plural)
 
-## 24. qarxi (verb)
-Source page: https://en.wiktionary.org/wiki/qarxi#Somali
-1. to bomb
+## 29. geedow (noun)
+Source page: https://en.wiktionary.org/wiki/geedow#Somali
+1. jarbua terapon (Terapon jarbua)
 
-## 25. kitaab (noun, m)
-Source page: https://en.wiktionary.org/wiki/kitaab#Somali
-1. book (especially in Muslim contexts, such as when referring to the Qur'an)
+## 30. goosimo (noun)
+Source page: https://en.wiktionary.org/wiki/goosimo#Somali
+1. bellows (air blower)
 
-## 26. mindi (noun)
-Source page: https://en.wiktionary.org/wiki/mindi#Somali
-1. knife
-Forms (1): mindiyó (masculine plural)
+## 31. guraac (noun)
+Source page: https://en.wiktionary.org/wiki/guraac#Somali
+1. breakfast
 
-## 27. hay (verb)
-Source page: https://en.wiktionary.org/wiki/hay#Somali
-1. to hold, have
+## 32. faasiqnimo (noun)
+Source page: https://en.wiktionary.org/wiki/faasiqnimo#Somali
+1. nihilism
 
-## 28. hilib (noun)
-Source page: https://en.wiktionary.org/wiki/hilib#Somali
-1. meat
-Forms (1): hilbo (plural)
+## 33. far (noun, f)
+Source page: https://en.wiktionary.org/wiki/far#Somali
+1. finger
+2. script, handwriting
+3. pen
+Forms (1): faro (masculine plural)
 
-## 29. innaga (pron)
-Source page: https://en.wiktionary.org/wiki/innaga#Somali
-1. we, us (first-person plural independent inclusive personal pronoun)
-Forms (1): annaga (exclusive)
+## 34. falliidh (noun)
+Source page: https://en.wiktionary.org/wiki/falliidh#Somali
+1. chip (of wood, sometimes of stone)
+Forms (1): falliir (alternative)
 
-## 30. uumi (noun, m)
-Source page: https://en.wiktionary.org/wiki/uumi#Somali
-1. steam
+## 35. qasabka sonkorta (noun)
+Source page: https://en.wiktionary.org/wiki/qasabka_sonkorta#Somali
+1. sugar cane (species of grass whose sap is a source of sugar)
+
+## 36. qodid (verb)
+Source page: https://en.wiktionary.org/wiki/qodid#Somali
+1. to dig
+
+## 37. qorid (verb)
+Source page: https://en.wiktionary.org/wiki/qorid#Somali
+1. write (to form letters, etc.)
+
+## 38. qoon (noun)
+Source page: https://en.wiktionary.org/wiki/qoon#Somali
+1. wound (injury)
+
+## 39. kaladuwan (noun)
+Source page: https://en.wiktionary.org/wiki/kaladuwan#Somali
+1. difference
+
+## 40. lixdan (num)
+Source page: https://en.wiktionary.org/wiki/lixdan#Somali
+1. sixty
+
+## 41. maxkamad (noun)
+Source page: https://en.wiktionary.org/wiki/maxkamad#Somali
+1. court
+
+## 42. markab (noun)
+Source page: https://en.wiktionary.org/wiki/markab#Somali
+1. ship
+Forms (1): maraakiíb (feminine plural)
+
+## 43. maskax (noun)
+Source page: https://en.wiktionary.org/wiki/maskax#Somali
+1. brain (organ)
+
+## 44. mahabibo (noun)
+Source page: https://en.wiktionary.org/wiki/mahabibo#Somali
+1. cashew (any tree of the genus Anacardium)
+
+## 45. nuug (verb)
+Source page: https://en.wiktionary.org/wiki/nuug#Somali
+1. suck (transitive)
+Forms (3): nuuji (causative); nuugan (passive); nuugo (middle)
+
+## 46. warakh (adj)
+Source page: https://en.wiktionary.org/wiki/warakh#Somali
+1. dirty (covered with or containing dirt)
+
+## 47. yeel (verb)
+Source page: https://en.wiktionary.org/wiki/yeel#Somali
+1. do (transitive)
+2. obey (transitive)
+Forms (4): yeelsii (causative); yeeli (causative); yeelan (passive); yeelo (middle)
+
+## 48. idinka (pron)
+Source page: https://en.wiktionary.org/wiki/idinka#Somali
+1. you (plural)
+Forms (1): -aydin (clitic subjective)
+
+## 49. irbad (noun)
+Source page: https://en.wiktionary.org/wiki/irbad#Somali
+1. needle
+Forms (1): irbado (masculine plural)
+
+## 50. orod (verb)
+Source page: https://en.wiktionary.org/wiki/orod#Somali
+1. run (imperative, intransitive)
+Forms (2): orda (plural); ordid (noun-from-verb)

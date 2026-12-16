@@ -1,158 +1,257 @@
-# Spot check: Nepali dictionary, version 2026-12-04
+# Spot check: Nepali dictionary, version 2026-10-30
 
-30 entries drawn at random (seed 1) from 1753. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 2862. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
-## 1. अग्नि (noun)
-Source page: https://en.wiktionary.org/wiki/अग्नि#Nepali
-1. fire
-Forms (7): अग्नि (nominative singular); अग्निलाई (accusative singular); अग्निले (singular); अग्निलाई (dative singular); अग्निबाट (ablative singular); अग्निको (genitive singular) ...
+## 1. अध्यक्ष (noun)
+Source page: https://en.wiktionary.org/wiki/अध्यक्ष#Nepali
+1. chairman, head, chief, president
 
-## 2. अठसट्ठी (num)
-Source page: https://en.wiktionary.org/wiki/अठसट्ठी#Nepali
-1. sixty-eight
+## 2. उपनिषद् (noun)
+Source page: https://en.wiktionary.org/wiki/उपनिषद्#Nepali
+1. Upanishad
+Forms (12): उपनिषद् (nominative singular); उपनिषद्हरू (nominative plural); उपनिषद्लाई (singular); उपनिषद्हरूलाई (plural); उपनिषद्ले (singular); उपनिषद्हरूले (plural) ...
 
-## 3. आँप (noun)
-Source page: https://en.wiktionary.org/wiki/आँप#Nepali
-1. mango
-   - [Tatoeba #13027148, taro] तिमी कतिवटा आँप चाहान्छौ? / How many mangoes do you want?
-Forms (12): आँप (nominative singular); आँपहरू (nominative plural); आँपलाई (singular); आँपहरूलाई (plural); आँपले (singular); आँपहरूले (plural) ...
+## 3. ऊँट (noun)
+Source page: https://en.wiktionary.org/wiki/ऊँट#Nepali
+1. camel (beast of burden)
 
-## 4. आघुँ (adv)
-Source page: https://en.wiktionary.org/wiki/आघुँ#Nepali
-1. next year; in the future
+## 4. ओढ्नु (verb)
+Source page: https://en.wiktionary.org/wiki/ओढ्नु#Nepali
+1. to cover up, wrap (oneself) in (transitive)
+2. to shelter (oneself) (transitive)
+Forms (97): ओढ्- (stem); ओढिनु (passive); ओढाउनु (); ओढ्नु (infinitive); ओढ्न (infinitive); ओढेर (affirmative conjunctive participle) ...
 
-## 5. उम्मेदवार (noun)
-Source page: https://en.wiktionary.org/wiki/उम्मेदवार#Nepali
-1. candidate (in an election)
-Forms (13): उम्मेदवार (nominative singular); उम्मेदवारहरू (nominative plural); उम्मेदवारलाई (singular); उम्मेदवारहरूलाई (plural); उम्मेदवारले (singular); उम्मेदवारहरूले (plural) ...
+## 5. कठ्याङ्ग्रिनु (verb)
+Source page: https://en.wiktionary.org/wiki/कठ्याङ्ग्रिनु#Nepali
+1. frostbite (to expose to the effect of frost)
 
-## 6. ऐना (noun)
-Source page: https://en.wiktionary.org/wiki/ऐना#Nepali
-1. mirror
+## 6. कर (noun)
+Source page: https://en.wiktionary.org/wiki/कर#Nepali
+1. tax (money paid to the government)
+   - [Tatoeba #11984157, taro] हामीले कर तिर्नु पर्छ। / We must pay the tax.
 
-## 7. खरानी (noun)
-Source page: https://en.wiktionary.org/wiki/खरानी#Nepali
-1. ash
+## 7. कसिङ्गर (noun)
+Source page: https://en.wiktionary.org/wiki/कसिङ्गर#Nepali
+1. dirt (soil or earth)
 
-## 8. खोज्नु (verb)
-Source page: https://en.wiktionary.org/wiki/खोज्नु#Nepali
-1. to look for; to seek
-2. to try to ...
-   - [Tatoeba #11924672, taro] यो ठ्याक्कै मैले खोजेको कुरा हो। / This is exactly what I've been looking for.
-   - [Tatoeba #11970423, taro] के तपाइँ अझै टमलाई खोज्दै हुनुहुन्छ? / Are you still looking for Tom?
-   - [Tatoeba #11952801, taro] मैले खोजेको कुरा मैले भेट्टाउन सक्ने धेरै सम्भावना छैन। / I'm not very likely to find what I'm looking for.
-Forms (208): खोज्- (stem); खोजिनु (passive); खोजाउनु (); खोज्नु (infinitive); खोज्न (infinitive); खोजेर (affirmative conjunctive participle) ...
+## 8. काउकुती लाउनु (noun)
+Source page: https://en.wiktionary.org/wiki/काउकुती_लाउनु#Nepali
+1. tickle (act of tickling)
 
-## 9. घडी (noun)
-Source page: https://en.wiktionary.org/wiki/घडी#Nepali
-1. clock, watch
-2. moment, occasion
-3. A unit of time equal to twenty four minutes
-   - [Tatoeba #11826260, taro] उहाँले मलाई मेरो घडी मिलाउन मद्दत गर्नुभयो। / He helped me fix my watch.
-   - [Tatoeba #12049526, taro] टमले आफ्नो घडी फेरी हेर्यो। / Tom looked at his watch again.
-   - [Tatoeba #12054732, taro] यो घडी जापानमा बनेको हो। / This watch is made in Japan.
+## 9. खेत (noun)
+Source page: https://en.wiktionary.org/wiki/खेत#Nepali
+1. farm (place where agricultural activities take place)
 
-## 10. चारवटा (adj)
-Source page: https://en.wiktionary.org/wiki/चारवटा#Nepali
-1. four
+## 10. गद्दा (noun)
+Source page: https://en.wiktionary.org/wiki/गद्दा#Nepali
+1. mattress (a pad on which a person can recline and sleep)
 
-## 11. जोइ पोइ (noun)
-Source page: https://en.wiktionary.org/wiki/जोइ_पोइ#Nepali
-1. married couple
+## 11. गफ (noun)
+Source page: https://en.wiktionary.org/wiki/गफ#Nepali
+1. gossip
+2. chit-chat
 
-## 12. तथ्याङ्क (noun)
-Source page: https://en.wiktionary.org/wiki/तथ्याङ्क#Nepali
-1. statistics
+## 12. गर्मी (adj)
+Source page: https://en.wiktionary.org/wiki/गर्मी#Nepali
+1. hot
 
-## 13. दक्षिण (adj)
-Source page: https://en.wiktionary.org/wiki/दक्षिण#Nepali
-1. south
+## 13. गा (verb)
+Source page: https://en.wiktionary.org/wiki/गा#Nepali
+1. low-respectful second-person singular imperative of गाउनु (gāunu)
 
-## 14. दुलहा (noun, m)
-Source page: https://en.wiktionary.org/wiki/दुलहा#Nepali
-1. bridegroom
-2. husband
-Forms (1): दुलही (feminine)
+## 14. गिजा (noun)
+Source page: https://en.wiktionary.org/wiki/गिजा#Nepali
+1. gum (flesh around teeth)
 
-## 15. नदी (noun)
-Source page: https://en.wiktionary.org/wiki/नदी#Nepali
-1. (large) river (geography, natural-sciences)
+## 15. चिक (verb)
+Source page: https://en.wiktionary.org/wiki/चिक#Nepali
+1. mid-respectful second-person singular imperative of चिक्नु (ciknu)
 
-## 16. निर्यात (adj)
-Source page: https://en.wiktionary.org/wiki/निर्यात#Nepali
-1. exported
+## 16. चीनियाँ (noun)
+Source page: https://en.wiktionary.org/wiki/चीनियाँ#Nepali
+1. the Chinese language
 
-## 17. बिमाख् (noun)
-Source page: https://en.wiktionary.org/wiki/बिमाख्#Nepali
-1. destruction, damage
+## 17. छुट्ट्याउनु (verb)
+Source page: https://en.wiktionary.org/wiki/छुट्ट्याउनु#Nepali
+1. to separate
+2. to distinguish, tell apart
+3. to discriminate
+Forms (104): छुट्ट्याउ- (stem stem-primary); छुट्ट्या- (stem stem-secondary); छुट्ट्याइनु (passive); छुट्ट्याउनु (infinitive); छुट्ट्याउन (infinitive); छुट्ट्याएर (affirmative conjunctive participle) ...
 
-## 18. बिहीबार (noun)
-Source page: https://en.wiktionary.org/wiki/बिहीबार#Nepali
-1. Thursday
+## 18. जङ्गल (noun)
+Source page: https://en.wiktionary.org/wiki/जङ्गल#Nepali
+1. jungle, woods
+Forms (12): जङ्गल (nominative singular); जङ्गलहरू (nominative plural); जङ्गललाई (singular); जङ्गलहरूलाई (plural); जङ्गलले (singular); जङ्गलहरूले (plural) ...
 
-## 19. बेहुली (noun, f)
-Source page: https://en.wiktionary.org/wiki/बेहुली#Nepali
-1. bride
-Forms (1): बेहुला (masculine)
+## 19. जिन्दगी (noun)
+Source page: https://en.wiktionary.org/wiki/जिन्दगी#Nepali
+1. life (the state of being alive)
+   - [Tatoeba #11988916, taro] झरेको पातझैं भयो, उजाड मेरो जिन्दगी। / Like a fallen leaf, my life is desolate.
 
-## 20. बैसट्ठी (num)
-Source page: https://en.wiktionary.org/wiki/बैसट्ठी#Nepali
-1. sixty-two
+## 20. झरना (noun)
+Source page: https://en.wiktionary.org/wiki/झरना#Nepali
+1. waterfall
+Forms (12): झरना (nominative singular); झरनाहरू (nominative plural); झरनालाई (singular); झरनाहरूलाई (plural); झरनाले (singular); झरनाहरूले (plural) ...
 
-## 21. भन्दा (postp)
-Source page: https://en.wiktionary.org/wiki/भन्दा#Nepali
-1. than, more ... than
-   - बगैंचा घर भन्दा राम्रो छ। / The garden is more beautiful than the house.
+## 21. ठुलो (adj)
+Source page: https://en.wiktionary.org/wiki/ठुलो#Nepali
+1. big
+   - [Tatoeba #11788616, taro] त्यो ठूलो नयाँ भवन के हो? / What is that big new building?
+   - [Tatoeba #11861828, taro] म एउटा ठूलो कुर्सी चाहन्छु। / I want to have a big chair.
+   - [Tatoeba #11784935, taro] त्यो ठूलो कुरा हो। / That's a big deal.
+Forms (1): ठूलो (alternative)
 
-## 22. भाडा (noun)
-Source page: https://en.wiktionary.org/wiki/भाडा#Nepali
-1. hire, rent
-   - [Tatoeba #11924686, taro] हामीले पहिले नै हाम्रो भाडा तिरेका छौं। / We've already paid our rent.
+## 22. ठोक्नु (verb)
+Source page: https://en.wiktionary.org/wiki/ठोक्नु#Nepali
+1. to hammer, drive
+2. to strike, hit, beat
+Forms (96): ठोक्- (stem); ठोक्नु (infinitive); ठोक्न (infinitive); ठोकेर (affirmative conjunctive participle); ठोकी (affirmative conjunctive participle); ठोकीकन (affirmative conjunctive participle) ...
 
-## 23. भात (noun, m)
-Source page: https://en.wiktionary.org/wiki/भात#Nepali
-1. cooked rice
+## 23. तरुवा (noun)
+Source page: https://en.wiktionary.org/wiki/तरुवा#Nepali
+1. tempura (dish made by deep-frying food in a light batter)
+
+## 24. दालचिनी (noun)
+Source page: https://en.wiktionary.org/wiki/दालचिनी#Nepali
+1. cinnamon (Cinnamomum verum)
+
+## 25. नराम्रो (adj)
+Source page: https://en.wiktionary.org/wiki/नराम्रो#Nepali
+1. bad, unpleasant
+   - [Tatoeba #11973641, taro] मलाई यो नराम्रो विचार हो जस्तो लाग्छ। / I think it's a bad idea.
+   - [Tatoeba #11864755, taro] मैले उसलाई नराम्रो बनाउन खोजेको होइन । / I didn't mean to make him feel bad.
+   - [Tatoeba #12149528, taro] के तपाईको कुनै नराम्रो बानी छ? / Do you have any bad habits?
+Forms (4): नराम्रो (direct masculine singular); नराम्रा (direct masculine plural); नराम्री (direct feminine singular); नराम्रा (direct feminine plural)
+
+## 26. न्यूनतम ज्याला (noun)
+Source page: https://en.wiktionary.org/wiki/न्यूनतम_ज्याला#Nepali
+1. minimum wage
+
+## 27. पढाउनु (verb)
+Source page: https://en.wiktionary.org/wiki/पढाउनु#Nepali
+1. to teach
+   - [Tatoeba #12065531, taro] म अंग्रेजी पढाउन सक्छु। / I can teach English.
+Forms (103): पढाउ- (stem stem-primary); पढा- (stem stem-secondary); पढाइनु (passive); पढाउनु (infinitive); पढाउन (infinitive); पढाएर (affirmative conjunctive participle) ...
+
+## 28. पनीर (noun)
+Source page: https://en.wiktionary.org/wiki/पनीर#Nepali
+1. paneer (a soft, non-matured, Indian cheese)
+
+## 29. पाल्नु (verb)
+Source page: https://en.wiktionary.org/wiki/पाल्नु#Nepali
+1. to raise
+2. to bring up
+3. to neglect, let go (illness)
+4. to keep, tame
+5. to entertain, take care of (guest), extend hospitality
+6. to take care of
+7. to grow, let grow
+8. to arrive (as a guest) (intransitive)
+Forms (96): पाल्- (stem); पालिनु (passive); पाल्नु (infinitive); पाल्न (infinitive); पालेर (affirmative conjunctive participle); पाली (affirmative conjunctive participle) ...
+
+## 30. पीडा (noun)
+Source page: https://en.wiktionary.org/wiki/पीडा#Nepali
+1. pain (ache or bodily suffering)
+   - [Tatoeba #11876250, taro] के बिरुवाहरूले पीडा महसुस गर्न सक्छन्? / Can plants feel pain?
+   - [Tatoeba #12043169, taro] म पीडा सहन सक्दिन। / I can't bear the pain.
+
+## 31. प्रकृति (noun)
+Source page: https://en.wiktionary.org/wiki/प्रकृति#Nepali
+1. nature
+
+## 32. बिसौनी (noun)
+Source page: https://en.wiktionary.org/wiki/बिसौनी#Nepali
+1. a halting place on a road; a (bus) stop
+   - [Tatoeba #12041897, taro] यो बस बिसौनी हो। / This is a bus stop.
+   - [Tatoeba #11844186, taro] यहाँबाट कति बिसौनी? / How many stops from here?
+
+## 33. भित्ता (noun)
+Source page: https://en.wiktionary.org/wiki/भित्ता#Nepali
+1. wall
+
+## 34. मजिठो (noun)
+Source page: https://en.wiktionary.org/wiki/मजिठो#Nepali
+1. Indian madder (Rubia cordifolia)
+Forms (12): मजिठो (nominative singular); मजिठोहरू (nominative plural); मजिठोलाई (singular); मजिठोहरूलाई (plural); मजिठोले (singular); मजिठोहरूले (plural) ...
+
+## 35. माखो (noun)
+Source page: https://en.wiktionary.org/wiki/माखो#Nepali
+1. fly
+
+## 36. माछा (noun)
+Source page: https://en.wiktionary.org/wiki/माछा#Nepali
+1. fish
    - [Tatoeba #11763511, taro] मलाई भात र माछा खान मन छ। / I would like to eat rice and fish.
-   - [Tatoeba #11763499, taro] म लगभग हरेक दिन भात खान्छु। / I eat rice almost every day.
-   - [Tatoeba #11763522, taro] मलाई भात मनपर्छ, तर म हरेक दिन खान्न। / I like rice, but I don't eat it every day.
+   - [Tatoeba #11763444, taro] उनी माछा मार्न एकदमै मन पराउँछिन्। / She loves to fish.
+   - [Tatoeba #11861816, taro] धेरै माछा मरिरहेका छन्। / Many fish are dying.
 
-## 24. मुटु (noun)
-Source page: https://en.wiktionary.org/wiki/मुटु#Nepali
-1. heart
+## 37. मौनता (noun)
+Source page: https://en.wiktionary.org/wiki/मौनता#Nepali
+1. silence (lack of sound)
 
-## 25. रात (noun)
-Source page: https://en.wiktionary.org/wiki/रात#Nepali
-1. night
-   - [Tatoeba #11984014, taro] टमले जेलमा रात बिताए। / Tom spent the night in jail.
-   - [Tatoeba #11984015, taro] टमले जेलमा रात बितायो। / Tom spent the night in jail.
-   - [Tatoeba #11841983, taro] सामीले त्यो केटीसँग रात बिताए। / Sami spent the night with that girl.
+## 38. रसी (noun)
+Source page: https://en.wiktionary.org/wiki/रसी#Nepali
+1. rope
 
-## 26. रुनु (verb)
-Source page: https://en.wiktionary.org/wiki/रुनु#Nepali
-1. to cry, to weep
-   - [Tatoeba #11864559, taro] तिमी अन्तिम पटक कहिले रोएको थियौ ? / When was the last time you cried?
-   - [Tatoeba #11929465, taro] उनी रुदै छिन् । / She is crying.
-   - [Tatoeba #11970805, taro] टम रुने थिएन। / Tom wouldn't cry.
-Forms (225): रु- (stem stem-primary); रो- (stem stem-secondary); रोइनु (passive); रुवाउनु (causative); रुनु (infinitive); रुन (infinitive) ...
+## 39. राकस (noun)
+Source page: https://en.wiktionary.org/wiki/राकस#Nepali
+1. demon, monster
+Forms (2): राकसनी (alternative); राकस्नी (alternative)
 
-## 27. सास फेर्नु (verb)
-Source page: https://en.wiktionary.org/wiki/सास_फेर्नु#Nepali
-1. to breathe
-   - [Tatoeba #12010740, taro] गहिरो सास फेर्नु स्वस्थकर हुन्छ। / It's healthy to breathe deeply.
+## 40. रोटी (noun)
+Source page: https://en.wiktionary.org/wiki/रोटी#Nepali
+1. roti
+2. bread
+   - [Tatoeba #11958018, taro] के म यो रोटी खान सक्छु? / Can I eat this bread?
+   - [Tatoeba #11929512, taro] म रोटी खान्छु। / I eat bread.
 
-## 28. सितम्बर (noun)
-Source page: https://en.wiktionary.org/wiki/सितम्बर#Nepali
-1. September (India)
-Forms (12): सितम्बर (nominative singular); सितम्बरहरू (nominative plural); सितम्बरलाई (singular); सितम्बरहरूलाई (plural); सितम्बरले (singular); सितम्बरहरूले (plural) ...
+## 41. वटा (clf)
+Source page: https://en.wiktionary.org/wiki/वटा#Nepali
+1. counter for number of animals and inanimates
+Forms (1): ओटा (alternative)
 
-## 29. हजुरआमा (noun, f)
-Source page: https://en.wiktionary.org/wiki/हजुरआमा#Nepali
-1. grandmother
-   - [Tatoeba #11809280, taro] मेरी हजुरआमा ८६ वर्षको उमेरमा बित्नु भयो । / My grandmother passed away at the age of 86.
-   - [Tatoeba #11811876, taro] मेरी हजुरआमालाई श्लोक गाउन मन पर्छ। / My grandmother loves to sing shlokas.
-   - [Tatoeba #11809275, taro] मसँग बुढी हजुरआमाको एउटा मात्र तस्वीर छ। / I have only one picture of great-grandmother.
-Forms (12): हजुरआमा (nominative singular); हजुरआमाहरू (nominative plural); हजुरआमालाई (singular); हजुरआमाहरूलाई (plural); हजुरआमाले (singular); हजुरआमाहरूले (plural) ...
+## 42. वाक्य (noun)
+Source page: https://en.wiktionary.org/wiki/वाक्य#Nepali
+1. sentence
+   - यो शब्दलाई वाक्यमा प्रयोग गर्नुहोस्। / Use this word to make a sentence.
+   - [Tatoeba #11890779, taro] यो वाक्य पढेर मलाई पिउन मन लाग्यो। / Reading this sentence made me want to drink.
+   - [Tatoeba #12219205, taro] के यो वाक्य हो? / Is this a sentence?
+   - [Tatoeba #12051546, taro] यो उदाहरण वाक्य मेटाइएको छ। / This example sentence was deleted.
 
-## 30. हिउँद (noun)
-Source page: https://en.wiktionary.org/wiki/हिउँद#Nepali
-1. the cool or dewy season (comprising two months, माघ and फाल्गुन, or from about the middle of January to that of March); winter
+## 43. सन्देश (noun)
+Source page: https://en.wiktionary.org/wiki/सन्देश#Nepali
+1. message
+2. news, information
+   - [Tatoeba #12170770, taro] तपाईंलाई एउटा सन्देश छ। / You have a message.
+   - [Tatoeba #11848308, taro] उनले सन्देश छोडिन्। / She left a message.
+
+## 44. साम्राज्य (noun)
+Source page: https://en.wiktionary.org/wiki/साम्राज्य#Nepali
+1. empire
+
+## 45. सिम्रिक (adj)
+Source page: https://en.wiktionary.org/wiki/सिम्रिक#Nepali
+1. crimson
+
+## 46. सुँघ्नु (verb)
+Source page: https://en.wiktionary.org/wiki/सुँघ्नु#Nepali
+1. to sniff, smell (transitive)
+Forms (97): सुँघ्- (stem); सुँघिनु (passive); सुँघाउनु (); सुँघ्नु (infinitive); सुँघ्न (infinitive); सुँघेर (affirmative conjunctive participle) ...
+
+## 47. हजुरबा (noun, m)
+Source page: https://en.wiktionary.org/wiki/हजुरबा#Nepali
+1. grandfather
+Forms (12): हजुरबा (nominative singular); हजुरबाहरू (nominative plural); हजुरबालाई (singular); हजुरबाहरूलाई (plural); हजुरबाले (singular); हजुरबाहरूले (plural) ...
+
+## 48. हरेक (pron)
+Source page: https://en.wiktionary.org/wiki/हरेक#Nepali
+1. everyone, each one
+
+## 49. हिमपात (noun)
+Source page: https://en.wiktionary.org/wiki/हिमपात#Nepali
+1. snowfall
+Forms (12): हिमपात (nominative singular); हिमपातहरू (nominative plural); हिमपातलाई (singular); हिमपातहरूलाई (plural); हिमपातले (singular); हिमपातहरूले (plural) ...
+
+## 50. हिरा (noun)
+Source page: https://en.wiktionary.org/wiki/हिरा#Nepali
+1. diamond (uncountable: mineral)
