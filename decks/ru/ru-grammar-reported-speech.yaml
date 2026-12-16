@@ -1,0 +1,91 @@
+# Sources read: the English Wikipedia page "Indirect speech" (section Russian) and the entries of the English Wiktionary (CC BY-SA) for the verbs, что, чтобы and ли.
+schema: 1
+id: "ru-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "ru", iso639_3: "rus", name: "Russian", script: "cyrillic", tts: "ru-RU", icon: "Ру" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["m", "f", "pl"]
+  entries:
+    - lemma: "сказать"
+      key: "skazat"
+      reading: "skazat'"
+      ipa: "skɐˈzatʲ"
+      forms:
+        "m": "он сказал, что"
+        "f": "она сказала, что"
+        "pl": "они сказали, что"
+      readings:
+        "m": "on skazal, chto"
+        "f": "ona skazala, chto"
+        "pl": "oni skazali, chto"
+      ipas:
+        "m": "on skɐˈzal ʂto"
+        "f": "ɐˈna skɐˈzalə ʂto"
+        "pl": "ɐˈnʲi skɐˈzalʲɪ ʂto"
+    - lemma: "говорить"
+      key: "govorit"
+      reading: "govorit'"
+      ipa: "ɡəvɐˈrʲitʲ"
+      forms:
+        "m": "он говорил, что"
+        "f": "она говорила, что"
+        "pl": "они говорили, что"
+      readings:
+        "m": "on govoril, chto"
+        "f": "ona govorila, chto"
+        "pl": "oni govorili, chto"
+      ipas:
+        "m": "on ɡəvɐˈrʲil ʂto"
+        "f": "ɐˈna ɡəvɐˈrʲilə ʂto"
+        "pl": "ɐˈnʲi ɡəvɐˈrʲilʲɪ ʂto"
+    - lemma: "думать"
+      key: "dumat"
+      reading: "dumat'"
+      ipa: "ˈdumətʲ"
+      forms:
+        "m": "он думал, что"
+        "f": "она думала, что"
+        "pl": "они думали, что"
+      readings:
+        "m": "on dumal, chto"
+        "f": "ona dumala, chto"
+        "pl": "oni dumali, chto"
+      ipas:
+        "m": "on ˈduməl ʂto"
+        "f": "ɐˈna ˈdumələ ʂto"
+        "pl": "ɐˈnʲi ˈduməlʲɪ ʂto"
+    - lemma: "знать"
+      key: "znat"
+      reading: "znat'"
+      ipa: "znatʲ"
+      forms:
+        "m": "он знал, что"
+        "f": "она знала, что"
+        "pl": "они знали, что"
+      readings:
+        "m": "on znal, chto"
+        "f": "ona znala, chto"
+        "pl": "oni znali, chto"
+      ipas:
+        "m": "on znal ʂto"
+        "f": "ɐˈna ˈznalə ʂto"
+        "pl": "ɐˈnʲi ˈznalʲɪ ʂto"
+    - lemma: "ответить"
+      key: "otvetit"
+      reading: "otvetit'"
+      ipa: "ɐˈtvʲetʲɪtʲ"
+      forms:
+        "m": "он ответил, что"
+        "f": "она ответила, что"
+        "pl": "они ответили, что"
+      readings:
+        "m": "on otvetil, chto"
+        "f": "ona otvetila, chto"
+        "pl": "oni otvetili, chto"
+      ipas:
+        "m": "on ɐˈtvʲetʲɪl ʂto"
+        "f": "ɐˈna ɐˈtvʲetʲɪlə ʂto"
+        "pl": "ɐˈnʲi ɐˈtvʲetʲɪlʲɪ ʂto"
