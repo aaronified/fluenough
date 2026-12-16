@@ -1,0 +1,347 @@
+# The people behind the Korean recommended works (wiki/Deck-Format.md, Creators; D5). Built 2026-12-16 from English Wikipedia articles and Wikidata only; nothing here is composed.
+# Each bio is the first sentence or two of the person's English Wikipedia article (CC BY-SA 4.0), as printed, with its bracketed pronunciations, spellings in other scripts and date brackets left out. Years of birth and death are those of the article, each checked against the person's Wikidata item (all agree).
+# The Korean name is the Hangul name the article gives; its reading is from tools/transcribe.py ko. No pictures yet: none has a licence checked.
+# Dropped after checking (one line each): docs/review-queue/ko.md.
+schema: 1
+kind: "creators"
+id: "creators-ko"
+language: "ko"
+license: "CC-BY-SA-4.0"
+eras:
+  - id: "before-1800"
+    name: { en: "Before 1800" }
+    from: 1390
+    to: 1800
+  - id: "1800-1900"
+    name: { en: "1800 to 1900" }
+    from: 1800
+    to: 1900
+  - id: "1900-1950"
+    name: { en: "1900 to 1950" }
+    from: 1900
+    to: 1950
+  - id: "1950-today"
+    name: { en: "1950 to today" }
+    from: 1950
+    to: 2026
+creators:
+  - id: "ko-sejong"
+    name:
+      en: { text: "Sejong the Great" }
+      ko: { text: "세종", reading: "sejong" }
+    born: 1397
+    died: 1450
+    era: "before-1800"
+    wikidata: "Q37682"
+    bio:
+      en: "Sejong, commonly known as Sejong the Great, was the fourth monarch of the Koreanic state Joseon."
+  - id: "ko-kim-man-jung"
+    name:
+      en: { text: "Kim Man-jung" }
+      ko: { text: "김만중", reading: "gimmanjung" }
+    born: 1637
+    died: 1692
+    era: "before-1800"
+    wikidata: "Q496510"
+    bio:
+      en: "Kim Man-jung, also romanized as Kim Man-choong, was a Korean novelist and politician. He was one of the eminent Neo-Confucian scholars of the Joseon period."
+  - id: "ko-jeong-yak-yong"
+    name:
+      en: { text: "Chŏng Yagyong" }
+      ko: { text: "정약용", reading: "jeongyagyong" }
+    born: 1762
+    died: 1836
+    era: "before-1800"
+    wikidata: "Q256246"
+    bio:
+      en: "Chŏng Yagyong was a Korean agronomist, philosopher, and poet. He is also known by his art name Tasan."
+  - id: "ko-yun-dong-ju"
+    name:
+      en: { text: "Yun Dong-ju" }
+      ko: { text: "윤동주", reading: "yundongju" }
+    born: 1917
+    died: 1945
+    era: "1900-1950"
+    wikidata: "Q625089"
+    bio:
+      en: "Yun Dong-ju or Yoon Dong-ju was a Korean poet. He is known for his lyric poetries and for his poems dedicated to the Korean independence movement against the Empire of Japan."
+  - id: "ko-kim-sowol"
+    name:
+      en: { text: "Kim Sowol" }
+      ko: { text: "김소월", reading: "gimsowol" }
+    born: 1902
+    died: 1934
+    era: "1900-1950"
+    wikidata: "Q496828"
+    bio:
+      en: "Kim Sowol was a Korean language poet famous for his contributions to early modern poetry. Throughout his life he wrote his poignant poetry in a style reminiscent of traditional Korean folk songs."
+  - id: "ko-han-yong-un"
+    name:
+      en: { text: "Han Yong-un" }
+      ko: { text: "한용운", reading: "hanyongun" }
+    born: 1879
+    died: 1944
+    era: "1900-1950"
+    wikidata: "Q487161"
+    bio:
+      en: "Han Yong-un was a twentieth century Korean Buddhist reformer, poet, and independence activist against colonial rule."
+  - id: "ko-park-wan-suh"
+    name:
+      en: { text: "Park Wan-suh" }
+      ko: { text: "박완서", reading: "bagwanseo" }
+    born: 1931
+    died: 2011
+    era: "1950-today"
+    wikidata: "Q465489"
+    bio:
+      en: "Park Wan-suh was a South Korean writer."
+  - id: "ko-hwang-sun-won"
+    name:
+      en: { text: "Hwang Sun-wŏn" }
+      ko: { text: "황순원", reading: "hwangsunwon" }
+    born: 1915
+    died: 2000
+    era: "1900-1950"
+    wikidata: "Q18914"
+    bio:
+      en: "Hwang Sun-wŏn was a Korean short story writer, novelist, and poet."
+  - id: "ko-park-kyong-ni"
+    name:
+      en: { text: "Pak Kyongni" }
+      ko: { text: "박경리", reading: "bakgyeongni" }
+    born: 1926
+    died: 2008
+    era: "1950-today"
+    wikidata: "Q39963"
+    bio:
+      en: "Pak Kyongni or Bak Kyoungli was a South Korean novelist."
+  - id: "ko-han-kang"
+    name:
+      en: { text: "Han Kang" }
+      ko: { text: "한강", reading: "hangang" }
+    born: 1970
+    living: true
+    era: "1950-today"
+    wikidata: "Q5646626"
+    bio:
+      en: "Han Kang is a South Korean writer. From 2007 to 2018, she taught creative writing at the Seoul Institute of the Arts."
+  - id: "ko-bong-joon-ho"
+    name:
+      en: { text: "Bong Joon Ho" }
+      ko: { text: "봉준호", reading: "bongjunho" }
+    born: 1969
+    living: true
+    era: "1950-today"
+    wikidata: "Q495980"
+    bio:
+      en: "Bong Joon Ho is a South Korean filmmaker. His work is characterized by emphasis on social and class themes, genre-mixing, dark comedy, and sudden tone shifts."
+  - id: "ko-park-chan-wook"
+    name:
+      en: { text: "Park Chan-wook" }
+      ko: { text: "박찬욱", reading: "bakchanuk" }
+    born: 1963
+    living: true
+    era: "1950-today"
+    wikidata: "Q315484"
+    bio:
+      en: "Park Chan-wook is a South Korean filmmaker and former film critic. Widely regarded as a leading figure in South Korean and 21st-century world cinema, he is known for films that blend crime, mystery, and thriller elements with other genres."
+  - id: "ko-ahn-eak-tai"
+    name:
+      en: { text: "Ahn Eak-tai" }
+      ko: { text: "안익태", reading: "aniktae" }
+    born: 1906
+    died: 1965
+    era: "1900-1950"
+    wikidata: "Q496386"
+    bio:
+      en: "Ahn Eak-tai was a Korean classical composer and conductor. He conducted numerous major orchestras across Europe, including the Vienna Philharmonic Orchestra, the Berlin Philharmonic Orchestra, and the Rome Philharmonic Orchestra."
+  - id: "ko-isang-yun"
+    name:
+      en: { text: "Isang Yun" }
+      ko: { text: "윤이상", reading: "yunisang" }
+    born: 1917
+    died: 1995
+    era: "1900-1950"
+    wikidata: "Q153611"
+    bio:
+      en: "Isang Yun, or Yun I-sang, was a Korean-born composer who made his later career in West Germany."
+  - id: "ko-nam-june-paik"
+    name:
+      en: { text: "Nam June Paik" }
+      ko: { text: "백남준", reading: "baengnamjun" }
+    born: 1932
+    died: 2006
+    era: "1950-today"
+    wikidata: "Q158056"
+    bio:
+      en: "Nam June Paik was a South Korean artist. He worked with a variety of media and is considered to be the founder of video art."
+  - id: "ko-kim-whanki"
+    name:
+      en: { text: "Kim Whanki" }
+      ko: { text: "김환기", reading: "gimhwangi" }
+    born: 1913
+    died: 1974
+    era: "1900-1950"
+    wikidata: "Q10855929"
+    bio:
+      en: "Kim Whanki was a Korean painter and pioneering abstract artist. Kim lived and worked in a number of cities and countries during his lifetime, including Tokyo, Japan; Seoul and Busan, Korea; Paris, France; and New York City, USA, where he died."
+  - id: "ko-shin-saimdang"
+    name:
+      en: { text: "Shin Saimdang" }
+      ko: { text: "신사임당", reading: "sinsaimdang" }
+    born: 1504
+    died: 1551
+    era: "before-1800"
+    wikidata: "Q464485"
+    bio:
+      en: "Shin Saimdang was a Korean artist, writer, calligraphist, and poet, who lived during the Joseon period."
+  - id: "ko-heo-gyun"
+    name:
+      en: { text: "Hŏ Kyun" }
+      ko: { text: "허균", reading: "heogyun" }
+    born: 1569
+    died: 1618
+    era: "before-1800"
+    wikidata: "Q469450"
+    bio:
+      en: "Hŏ Kyun was a Korean novelist, poet, and politician during the Joseon period. He was also known by his art names, Kyosan and Sŏngso."
+  - id: "ko-kim-jeong-hui"
+    name:
+      en: { text: "Kim Chŏnghŭi" }
+      ko: { text: "김정희", reading: "gimjeonghui" }
+    born: 1786
+    died: 1856
+    era: "1800-1900"
+    wikidata: "Q626484"
+    bio:
+      en: "Kim Chŏnghŭi was one of the most celebrated epigraphists, scholars, and practitioners of calligraphy of Korea's later Joseon period."
+  - id: "ko-jeong-seon"
+    name:
+      en: { text: "Chŏng Sŏn" }
+      ko: { text: "정선", reading: "jeongseon" }
+    born: 1676
+    died: 1759
+    era: "before-1800"
+    wikidata: "Q489785"
+    bio:
+      en: "Chŏng Sŏn was a Korean landscape painter, also known by the art names Gyeomjae and Nangok and courtesy name Wonbaek."
+  - id: "ko-shin-yun-bok"
+    name:
+      en: { text: "Sin Yunbok" }
+      ko: { text: "신윤복", reading: "sinyunbok" }
+    born: 1758
+    died: 1813
+    era: "before-1800"
+    wikidata: "Q484262"
+    bio:
+      en: "Sin Yunbok, better known by his art name Hyewŏn, was a Korean painter of the Joseon period."
+  - id: "ko-hwang-sok-yong"
+    name:
+      en: { text: "Hwang Sok-yong" }
+      ko: { text: "황석영", reading: "hwangseogyeong" }
+    born: 1943
+    living: true
+    era: "1950-today"
+    wikidata: "Q484947"
+    bio:
+      en: "Hwang Sok-yong is a South Korean novelist."
+  - id: "ko-kim-dong-in"
+    name:
+      en: { text: "Kim Dong-in" }
+      ko: { text: "김동인", reading: "gimdongin" }
+    born: 1900
+    died: 1951
+    era: "1900-1950"
+    wikidata: "Q625815"
+    bio:
+      en: "Kim Dong-in was a Korean writer."
+  - id: "ko-hong-sang-soo"
+    name:
+      en: { text: "Hong Sang-soo" }
+      ko: { text: "홍상수", reading: "hongsangsu" }
+    born: 1960
+    living: true
+    era: "1950-today"
+    wikidata: "Q484572"
+    bio:
+      en: "Hong Sang-soo is a South Korean film director and screenwriter. His films often deal in love affairs and everyday dilemmas in contemporary South Korea."
+  - id: "ko-kim-jee-woon"
+    name:
+      en: { text: "Kim Jee-woon" }
+      ko: { text: "김지운", reading: "gimjiun" }
+    born: 1964
+    living: true
+    era: "1950-today"
+    wikidata: "Q484522"
+    bio:
+      en: "Kim Jee-woon is a South Korean film director, screenwriter, and producer. He was a theater actor and playwright before debuting with his self-written and directed film, The Quiet Family in 1998."
+  - id: "ko-yi-hwang"
+    name:
+      en: { text: "Yi Hwang" }
+      ko: { text: "이황", reading: "ihwang" }
+    born: 1501
+    died: 1570
+    era: "before-1800"
+    wikidata: "Q486291"
+    bio:
+      en: "Yi Hwang was a Korean philosopher, writer, and Confucian scholar of the Joseon period. He is considered the most important philosopher of Korea - he is honored by printing his portrait on the 1000 South Korean won banknote, on the reverse of which one can see an image of his school, Dosan Seowon."
+  - id: "ko-yi-i"
+    name:
+      en: { text: "Yi I" }
+      ko: { text: "이이", reading: "ii" }
+    born: 1536
+    died: 1584
+    era: "before-1800"
+    wikidata: "Q379653"
+    bio:
+      en: "Yi I was a Korean philosopher, writer, and Confucian scholar of the Joseon period. Yi is often referred to by his art name Yulgok (\"Chestnut valley\")."
+  - id: "ko-chae-man-sik"
+    name:
+      en: { text: "Chae Man-sik" }
+      ko: { text: "채만식", reading: "chaemansik" }
+    born: 1902
+    died: 1950
+    era: "1900-1950"
+    wikidata: "Q623552"
+    bio:
+      en: "Chae Man-sik or Ch'ae Mansik was a Korean novelist known for his satirical bent."
+  - id: "ko-kim-dong-ni"
+    name:
+      en: { text: "Kim Dongni" }
+      ko: { text: "김동리", reading: "gimdongni" }
+    born: 1913
+    died: 1995
+    era: "1900-1950"
+    wikidata: "Q625849"
+    bio:
+      en: "Kim Dongni, also sometimes Gim Dongli, was a South Korean writer."
+  - id: "ko-lee-chang-dong"
+    name:
+      en: { text: "Lee Chang-dong" }
+      ko: { text: "이창동", reading: "ichangdong" }
+    born: 1954
+    living: true
+    era: "1950-today"
+    wikidata: "Q239656"
+    bio:
+      en: "Lee Chang-dong is a South Korean film director, screenwriter, and novelist. He has directed seven feature films: Green Fish, Peppermint Candy, Oasis, Secret Sunshine, Poetry, Burning, and Possible Love."
+  - id: "ko-hwang-dong-hyuk"
+    name:
+      en: { text: "Hwang Dong-hyuk" }
+      ko: { text: "황동혁", reading: "hwangdonghyeok" }
+    born: 1971
+    living: true
+    era: "1950-today"
+    wikidata: "Q3143548"
+    bio:
+      en: "Hwang Dong-hyuk is a South Korean filmmaker known for writing and directing the crime drama film Silenced and the creator of Netflix's Squid Game."
+  - id: "ko-psy"
+    name:
+      en: { text: "Psy" }
+      ko: { text: "싸이", reading: "ssai" }
+    born: 1977
+    living: true
+    era: "1950-today"
+    wikidata: "Q20150"
+    bio:
+      en: "Park Jae-sang, better known as Psy, is a South Korean singer, songwriter, and record producer. He has received numerous accolades, including an American Music Award, a World Music Award, and 10 MAMA Awards."
