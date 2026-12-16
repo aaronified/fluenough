@@ -72,3 +72,23 @@ Card id ranges: 5000 to 6999 words, 7000 to 7999 sentences, 8000 to 8999 top-up,
 - Sentences: only those whose every word maps to a card; the resolver was checked by the reviewer, and about 30 mis-mapped or unnatural ones were dropped.
 - Culture (72 cards): not built. The only reachable Swahili passages with an English translation are Steere's public-domain "Swahili Tales" (1870), available here only as archive.org OCR text with errors that cannot be repaired from a second source; no page scan or other edition was reachable. Nothing was composed or repaired by guess. The Wiktionary proverbs (11 with a gloss that translates them) are in `sw-proverbs-1`.
 - Nothing is checked by a Swahili speaker.
+
+## 7. Completion pass, 2026-12-16
+
+Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba." Computed with the `B1Progress.of` logic from `origin/decks-live` `decks/index.json` (84 path units; A1 mark unit 31, A2 56, B1 83).
+
+### B1Progress before
+
+| Measure | Value |
+|---|---|
+| Stage | Complete (every unit to B1 written) |
+| Planned words to B1 | 2,816 |
+| Written words (each unit capped at its plan) | 2,289 (81.3 percent) |
+| Grammar topics written | 23 of 23 |
+| Culture cards (genre `culture`) | 0 of 72 (0 percent); 11 proverbs in `sw-proverbs-1` are genre `proverbs` and do not count |
+| Situations file | none |
+| Units short of plan | 39 of 83 (largest gaps: hobbies 34/57, geography 26/51, travel 16/62, cinema 20/62, housing 13/46, verbs-4 29/72, numbers-1-20 13/23) |
+
+### Source check
+
+- Gutenberg search for Swahili returns only "Zanzibar Tales" (Bateman, 1901): English only, no Swahili text, so it cannot make a culture card. Steere's "Swahili Tales" (1870) is reachable only as OCR (see section 6). Culture stays unbuilt; nothing is composed.
