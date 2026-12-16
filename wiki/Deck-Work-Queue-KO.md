@@ -123,3 +123,32 @@ Computed with the rules of `B1Progress.of` (`lib/core/decks/language_catalog.dar
 ### Plan for the pass
 
 Sources: Wiktionary (kaikki dump and pages), Tatoeba, English and Korean Wikipedia, Wikibooks, Wikidata, Wikimedia Commons, Wikisource, Gutenberg (public-domain English translations with translator, year and rights basis). Batches `decks/ko-c-<topic>`, one PR to decks-live per batch, one Sonnet review per PR.
+
+### Results (2026-12-16)
+
+All PRs target decks-live, each with CI green and one Sonnet review whose blocking findings were fixed.
+
+| PR | What |
+|---|---|
+| #2126 | Grammar units 63, 66, 67, 70, 72, 77, 81, 86, 101, 111, 117, 125 (27 decks); every form from a Wiktionary table, ending entry or Tatoeba sentence; review: none |
+| #2124 | `ko-situations.yaml`, 14 sheets of existing card ids; review: none |
+| #2127 | 72 culture cards (`ko-culture-1..4`, ids ko-9000 to ko-9071): Hangul names from English Wikipedia articles with each article's own first sentence (revision ids in `source`); review: none |
+| #2125 | 33 proverbs (`ko-proverbs-1..3`, ko-8600 to ko-8633 less ko-8608, dropped: no sourced "bad move" sense of 악수) |
+| #2128 | `decks/creators/ko.yaml` (32 creators, 4 eras), `decks/recommendations/ko.yaml` (11 works), 4 review-queue rows; review: none, but only 4 of 32 bios could be compared with Wikipedia before rate limits |
+
+Computed on decks-live after the merges (same method as the audit): units written 136 of 136, planned words 2891 of 2909, grammar topics 102 of 102, culture 72 cards (target 72; the index shelf count was not re-read after its regeneration).
+
+### Remaining gaps and why
+
+| Gap | Reason |
+|---|---|
+| 18 words under plan (units 10, 12, 13, 15, 17, 34, 38) | Not re-searched in this pass; section 6 found no further clean Wiktionary glosses |
+| Culture is names, not passages | Gale, Hulbert and Griffis folktales are free translations of Hanja originals, so no Korean passage aligns with a public-domain English text; Korean Wikipedia has no English counterpart that is the article's own text |
+| Culture glosses not re-verified against Wiktionary | Wiktionary was unreachable in review; Wikipedia revisions were all checked |
+| `-어 두다` deck holds 3 verbs | only Tatoeba attests it for taught verbs; no Wiktionary entry |
+| 못 deck omits 하다 verbs | no read source gives their form |
+| Portraits and posters | `fetch_culture_media.py --lang ko` stopped on Wikidata maxlag; rerun: `python3 tools/fetch_culture_media.py --lang ko --wait-rate-limit --api-interval 3 --download-interval 4` |
+| Creators and works dropped | Im Kwon-taek (two birth years), Kim Hongdo, Peppermint Candy (year conflict), others without usable text |
+| Proverbs | further Wiktionary proverb entries dropped (alternative forms, dialect, archaic, words without an entry) |
+| Dictionary pack | handled by the dictionary session |
+| Native-speaker review | not done |
