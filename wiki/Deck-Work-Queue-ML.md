@@ -104,7 +104,7 @@ Definition (owner, 2026-12-16): "Complete = Wiktionary + Tatoeba maximum, or B1 
 |---|---|---|
 | #2110 | Units while (2 Tatoeba sentences), registers (9 spoken/standard pairs, 13 word cards) and pitfalls (21 misspelling pairs); all three path units now written | merged, CI green, one review: no blocking findings |
 | #2111 | `ml-situations.yaml`, 13 sheets, 17 new sourced cards in `ml-help` (7 Wiktionary greetings, 11 Tatoeba sentences; ml-6035 dropped from the emergency sheet in review) | merged, CI green, one review fixed |
-| #2119 | `decks/creators/ml.yaml` (30 creators, 4 eras) and `decks/recommendations/ml.yaml` (19 works), from English and Malayalam Wikipedia and Wikidata | CI green, one review |
+| #2119 | `decks/creators/ml.yaml` (30 creators, 4 eras) and `decks/recommendations/ml.yaml` (17 works; Nirmalyam and Thoovanathumbikal dropped in review for unsuitable quiz questions), from English and Malayalam Wikipedia and Wikidata | merged, CI green, one review fixed |
 
 ### Remaining gaps and why they are exhausted
 
