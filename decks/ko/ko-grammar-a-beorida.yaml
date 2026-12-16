@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entry 버리다 (beorida; auxiliary sense) and the conjugation tables of the verbs and of 버리다; en.wikipedia.org Korean grammar (supporting verbs). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-a-beorida"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["inf", "done"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "inf": "가"
+        "done": "가 버렸어요"
+      readings:
+        "inf": "ga"
+        "done": "ga beoryeosseoyo"
+      ipas:
+        "inf": "ka"
+        "done": "ka pʌɾjʌs͈ʌjo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "inf": "와"
+        "done": "와 버렸어요"
+      readings:
+        "inf": "wa"
+        "done": "wa beoryeosseoyo"
+      ipas:
+        "inf": "wa"
+        "done": "wa pʌɾjʌs͈ʌjo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "inf": "봐"
+        "done": "봐 버렸어요"
+      readings:
+        "inf": "bwa"
+        "done": "bwa beoryeosseoyo"
+      ipas:
+        "inf": "pwa"
+        "done": "pwa pʌɾjʌs͈ʌjo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "inf": "사"
+        "done": "사 버렸어요"
+      readings:
+        "inf": "sa"
+        "done": "sa beoryeosseoyo"
+      ipas:
+        "inf": "sa"
+        "done": "sa pʌɾjʌs͈ʌjo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "inf": "자"
+        "done": "자 버렸어요"
+      readings:
+        "inf": "ja"
+        "done": "ja beoryeosseoyo"
+      ipas:
+        "inf": "tɕa"
+        "done": "tɕa pʌɾjʌs͈ʌjo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "inf": "먹어"
+        "done": "먹어 버렸어요"
+      readings:
+        "inf": "meogeo"
+        "done": "meogeo beoryeosseoyo"
+      ipas:
+        "inf": "mʌkʌ"
+        "done": "mʌkʌ pʌɾjʌs͈ʌjo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "inf": "읽어"
+        "done": "읽어 버렸어요"
+      readings:
+        "inf": "ilgeo"
+        "done": "ilgeo beoryeosseoyo"
+      ipas:
+        "inf": "ilkʌ"
+        "done": "ilkʌ pʌɾjʌs͈ʌjo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "inf": "앉아"
+        "done": "앉아 버렸어요"
+      readings:
+        "inf": "anja"
+        "done": "anja beoryeosseoyo"
+      ipas:
+        "inf": "antɕa"
+        "done": "antɕa pʌɾjʌs͈ʌjo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "inf": "찾아"
+        "done": "찾아 버렸어요"
+      readings:
+        "inf": "chaja"
+        "done": "chaja beoryeosseoyo"
+      ipas:
+        "inf": "tɕʰatɕa"
+        "done": "tɕʰatɕa pʌɾjʌs͈ʌjo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "inf": "입어"
+        "done": "입어 버렸어요"
+      readings:
+        "inf": "ibeo"
+        "done": "ibeo beoryeosseoyo"
+      ipas:
+        "inf": "ipʌ"
+        "done": "ipʌ pʌɾjʌs͈ʌjo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "inf": "마셔"
+        "done": "마셔 버렸어요"
+      readings:
+        "inf": "masyeo"
+        "done": "masyeo beoryeosseoyo"
+      ipas:
+        "inf": "masjʌ"
+        "done": "masjʌ pʌɾjʌs͈ʌjo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "inf": "쉬어"
+        "done": "쉬어 버렸어요"
+      readings:
+        "inf": "swieo"
+        "done": "swieo beoryeosseoyo"
+      ipas:
+        "inf": "swiʌ"
+        "done": "swiʌ pʌɾjʌs͈ʌjo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "inf": "기다려"
+        "done": "기다려 버렸어요"
+      readings:
+        "inf": "gidaryeo"
+        "done": "gidaryeo beoryeosseoyo"
+      ipas:
+        "inf": "kitaɾjʌ"
+        "done": "kitaɾjʌ pʌɾjʌs͈ʌjo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "inf": "공부해"
+        "done": "공부해 버렸어요"
+      readings:
+        "inf": "gongbuhae"
+        "done": "gongbuhae beoryeosseoyo"
+      ipas:
+        "inf": "koŋpuhe"
+        "done": "koŋpuhe pʌɾjʌs͈ʌjo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "inf": "일해"
+        "done": "일해 버렸어요"
+      readings:
+        "inf": "ilhae"
+        "done": "ilhae beoryeosseoyo"
+      ipas:
+        "inf": "ilhe"
+        "done": "ilhe pʌɾjʌs͈ʌjo"

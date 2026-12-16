@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entry -으러 (-eureo; alternative -러 after a vowel or ㄹ), the conjugation tables of the verbs (the conditional form, whose last syllable 면 is replaced by 러) and of 가다. Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-euro-gada"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["euro", "gayo"]
+  entries:
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "euro": "보러"
+        "gayo": "보러 가요"
+      readings:
+        "euro": "boreo"
+        "gayo": "boreo gayo"
+      ipas:
+        "euro": "poɾʌ"
+        "gayo": "poɾʌ kajo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "euro": "사러"
+        "gayo": "사러 가요"
+      readings:
+        "euro": "sareo"
+        "gayo": "sareo gayo"
+      ipas:
+        "euro": "saɾʌ"
+        "gayo": "saɾʌ kajo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "euro": "자러"
+        "gayo": "자러 가요"
+      readings:
+        "euro": "jareo"
+        "gayo": "jareo gayo"
+      ipas:
+        "euro": "tɕaɾʌ"
+        "gayo": "tɕaɾʌ kajo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "euro": "먹으러"
+        "gayo": "먹으러 가요"
+      readings:
+        "euro": "meogeureo"
+        "gayo": "meogeureo gayo"
+      ipas:
+        "euro": "mʌkɯɾʌ"
+        "gayo": "mʌkɯɾʌ kajo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "euro": "읽으러"
+        "gayo": "읽으러 가요"
+      readings:
+        "euro": "ilgeureo"
+        "gayo": "ilgeureo gayo"
+      ipas:
+        "euro": "ilkɯɾʌ"
+        "gayo": "ilkɯɾʌ kajo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "euro": "앉으러"
+        "gayo": "앉으러 가요"
+      readings:
+        "euro": "anjeureo"
+        "gayo": "anjeureo gayo"
+      ipas:
+        "euro": "antɕɯɾʌ"
+        "gayo": "antɕɯɾʌ kajo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "euro": "찾으러"
+        "gayo": "찾으러 가요"
+      readings:
+        "euro": "chajeureo"
+        "gayo": "chajeureo gayo"
+      ipas:
+        "euro": "tɕʰatɕɯɾʌ"
+        "gayo": "tɕʰatɕɯɾʌ kajo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "euro": "입으러"
+        "gayo": "입으러 가요"
+      readings:
+        "euro": "ibeureo"
+        "gayo": "ibeureo gayo"
+      ipas:
+        "euro": "ipɯɾʌ"
+        "gayo": "ipɯɾʌ kajo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "euro": "마시러"
+        "gayo": "마시러 가요"
+      readings:
+        "euro": "masireo"
+        "gayo": "masireo gayo"
+      ipas:
+        "euro": "masiɾʌ"
+        "gayo": "masiɾʌ kajo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "euro": "쉬러"
+        "gayo": "쉬러 가요"
+      readings:
+        "euro": "swireo"
+        "gayo": "swireo gayo"
+      ipas:
+        "euro": "swiɾʌ"
+        "gayo": "swiɾʌ kajo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "euro": "기다리러"
+        "gayo": "기다리러 가요"
+      readings:
+        "euro": "gidarireo"
+        "gayo": "gidarireo gayo"
+      ipas:
+        "euro": "kitaɾiɾʌ"
+        "gayo": "kitaɾiɾʌ kajo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "euro": "공부하러"
+        "gayo": "공부하러 가요"
+      readings:
+        "euro": "gongbuhareo"
+        "gayo": "gongbuhareo gayo"
+      ipas:
+        "euro": "koŋpuhaɾʌ"
+        "gayo": "koŋpuhaɾʌ kajo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "euro": "일하러"
+        "gayo": "일하러 가요"
+      readings:
+        "euro": "ilhareo"
+        "gayo": "ilhareo gayo"
+      ipas:
+        "euro": "ilhaɾʌ"
+        "gayo": "ilhaɾʌ kajo"
+    - lemma: "만나다"
+      key: "mannada"
+      reading: "mannada"
+      ipa: "mannata"
+      forms:
+        "euro": "만나러"
+        "gayo": "만나러 가요"
+      readings:
+        "euro": "mannareo"
+        "gayo": "mannareo gayo"
+      ipas:
+        "euro": "mannaɾʌ"
+        "gayo": "mannaɾʌ kajo"
+    - lemma: "놀다"
+      key: "nolda"
+      reading: "nolda"
+      ipa: "nolta"
+      forms:
+        "euro": "놀러"
+        "gayo": "놀러 가요"
+      readings:
+        "euro": "nolleo"
+        "gayo": "nolleo gayo"
+      ipas:
+        "euro": "nollʌ"
+        "gayo": "nollʌ kajo"

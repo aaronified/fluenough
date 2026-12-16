@@ -1,0 +1,251 @@
+# Sources read: the en.wiktionary.org entries -을 수 있다 (-eul su itda) and -을 수 없다 (-eul su eopda) and the conjugation tables of the verbs and of 있다 and 없다. Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-eul-su-isseoyo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["det", "can", "cannot"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "det": "갈"
+        "can": "갈 수 있어요"
+        "cannot": "갈 수 없어요"
+      readings:
+        "det": "gal"
+        "can": "gal su isseoyo"
+        "cannot": "gal su eopseoyo"
+      ipas:
+        "det": "kal"
+        "can": "kal su is͈ʌjo"
+        "cannot": "kal su ʌps͈ʌjo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "det": "올"
+        "can": "올 수 있어요"
+        "cannot": "올 수 없어요"
+      readings:
+        "det": "ol"
+        "can": "ol su isseoyo"
+        "cannot": "ol su eopseoyo"
+      ipas:
+        "det": "ol"
+        "can": "ol su is͈ʌjo"
+        "cannot": "ol su ʌps͈ʌjo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "det": "볼"
+        "can": "볼 수 있어요"
+        "cannot": "볼 수 없어요"
+      readings:
+        "det": "bol"
+        "can": "bol su isseoyo"
+        "cannot": "bol su eopseoyo"
+      ipas:
+        "det": "pol"
+        "can": "pol su is͈ʌjo"
+        "cannot": "pol su ʌps͈ʌjo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "det": "살"
+        "can": "살 수 있어요"
+        "cannot": "살 수 없어요"
+      readings:
+        "det": "sal"
+        "can": "sal su isseoyo"
+        "cannot": "sal su eopseoyo"
+      ipas:
+        "det": "sal"
+        "can": "sal su is͈ʌjo"
+        "cannot": "sal su ʌps͈ʌjo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "det": "잘"
+        "can": "잘 수 있어요"
+        "cannot": "잘 수 없어요"
+      readings:
+        "det": "jal"
+        "can": "jal su isseoyo"
+        "cannot": "jal su eopseoyo"
+      ipas:
+        "det": "tɕal"
+        "can": "tɕal su is͈ʌjo"
+        "cannot": "tɕal su ʌps͈ʌjo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "det": "먹을"
+        "can": "먹을 수 있어요"
+        "cannot": "먹을 수 없어요"
+      readings:
+        "det": "meogeul"
+        "can": "meogeul su isseoyo"
+        "cannot": "meogeul su eopseoyo"
+      ipas:
+        "det": "mʌkɯl"
+        "can": "mʌkɯl su is͈ʌjo"
+        "cannot": "mʌkɯl su ʌps͈ʌjo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "det": "읽을"
+        "can": "읽을 수 있어요"
+        "cannot": "읽을 수 없어요"
+      readings:
+        "det": "ilgeul"
+        "can": "ilgeul su isseoyo"
+        "cannot": "ilgeul su eopseoyo"
+      ipas:
+        "det": "ilkɯl"
+        "can": "ilkɯl su is͈ʌjo"
+        "cannot": "ilkɯl su ʌps͈ʌjo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "det": "앉을"
+        "can": "앉을 수 있어요"
+        "cannot": "앉을 수 없어요"
+      readings:
+        "det": "anjeul"
+        "can": "anjeul su isseoyo"
+        "cannot": "anjeul su eopseoyo"
+      ipas:
+        "det": "antɕɯl"
+        "can": "antɕɯl su is͈ʌjo"
+        "cannot": "antɕɯl su ʌps͈ʌjo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "det": "찾을"
+        "can": "찾을 수 있어요"
+        "cannot": "찾을 수 없어요"
+      readings:
+        "det": "chajeul"
+        "can": "chajeul su isseoyo"
+        "cannot": "chajeul su eopseoyo"
+      ipas:
+        "det": "tɕʰatɕɯl"
+        "can": "tɕʰatɕɯl su is͈ʌjo"
+        "cannot": "tɕʰatɕɯl su ʌps͈ʌjo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "det": "입을"
+        "can": "입을 수 있어요"
+        "cannot": "입을 수 없어요"
+      readings:
+        "det": "ibeul"
+        "can": "ibeul su isseoyo"
+        "cannot": "ibeul su eopseoyo"
+      ipas:
+        "det": "ipɯl"
+        "can": "ipɯl su is͈ʌjo"
+        "cannot": "ipɯl su ʌps͈ʌjo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "det": "마실"
+        "can": "마실 수 있어요"
+        "cannot": "마실 수 없어요"
+      readings:
+        "det": "masil"
+        "can": "masil su isseoyo"
+        "cannot": "masil su eopseoyo"
+      ipas:
+        "det": "masil"
+        "can": "masil su is͈ʌjo"
+        "cannot": "masil su ʌps͈ʌjo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "det": "쉴"
+        "can": "쉴 수 있어요"
+        "cannot": "쉴 수 없어요"
+      readings:
+        "det": "swil"
+        "can": "swil su isseoyo"
+        "cannot": "swil su eopseoyo"
+      ipas:
+        "det": "swil"
+        "can": "swil su is͈ʌjo"
+        "cannot": "swil su ʌps͈ʌjo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "det": "기다릴"
+        "can": "기다릴 수 있어요"
+        "cannot": "기다릴 수 없어요"
+      readings:
+        "det": "gidaril"
+        "can": "gidaril su isseoyo"
+        "cannot": "gidaril su eopseoyo"
+      ipas:
+        "det": "kitaɾil"
+        "can": "kitaɾil su is͈ʌjo"
+        "cannot": "kitaɾil su ʌps͈ʌjo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "det": "공부할"
+        "can": "공부할 수 있어요"
+        "cannot": "공부할 수 없어요"
+      readings:
+        "det": "gongbuhal"
+        "can": "gongbuhal su isseoyo"
+        "cannot": "gongbuhal su eopseoyo"
+      ipas:
+        "det": "koŋpuhal"
+        "can": "koŋpuhal su is͈ʌjo"
+        "cannot": "koŋpuhal su ʌps͈ʌjo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "det": "일할"
+        "can": "일할 수 있어요"
+        "cannot": "일할 수 없어요"
+      readings:
+        "det": "ilhal"
+        "can": "ilhal su isseoyo"
+        "cannot": "ilhal su eopseoyo"
+      ipas:
+        "det": "ilhal"
+        "can": "ilhal su is͈ʌjo"
+        "cannot": "ilhal su ʌps͈ʌjo"

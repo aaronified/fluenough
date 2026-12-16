@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entries -어도 되다 (-eodo doeda), 되다 (doeda) and the conjugation tables of the verbs and of 되다; en.wikipedia.org Korean grammar. Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-ado-dwaeyo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ado", "dwaeyo"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "ado": "가도"
+        "dwaeyo": "가도 돼요"
+      readings:
+        "ado": "gado"
+        "dwaeyo": "gado dwaeyo"
+      ipas:
+        "ado": "kato"
+        "dwaeyo": "kato twejo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "ado": "와도"
+        "dwaeyo": "와도 돼요"
+      readings:
+        "ado": "wado"
+        "dwaeyo": "wado dwaeyo"
+      ipas:
+        "ado": "wato"
+        "dwaeyo": "wato twejo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "ado": "봐도"
+        "dwaeyo": "봐도 돼요"
+      readings:
+        "ado": "bwado"
+        "dwaeyo": "bwado dwaeyo"
+      ipas:
+        "ado": "pwato"
+        "dwaeyo": "pwato twejo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "ado": "사도"
+        "dwaeyo": "사도 돼요"
+      readings:
+        "ado": "sado"
+        "dwaeyo": "sado dwaeyo"
+      ipas:
+        "ado": "sato"
+        "dwaeyo": "sato twejo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "ado": "자도"
+        "dwaeyo": "자도 돼요"
+      readings:
+        "ado": "jado"
+        "dwaeyo": "jado dwaeyo"
+      ipas:
+        "ado": "tɕato"
+        "dwaeyo": "tɕato twejo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "ado": "먹어도"
+        "dwaeyo": "먹어도 돼요"
+      readings:
+        "ado": "meogeodo"
+        "dwaeyo": "meogeodo dwaeyo"
+      ipas:
+        "ado": "mʌkʌto"
+        "dwaeyo": "mʌkʌto twejo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "ado": "읽어도"
+        "dwaeyo": "읽어도 돼요"
+      readings:
+        "ado": "ilgeodo"
+        "dwaeyo": "ilgeodo dwaeyo"
+      ipas:
+        "ado": "ilkʌto"
+        "dwaeyo": "ilkʌto twejo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "ado": "앉아도"
+        "dwaeyo": "앉아도 돼요"
+      readings:
+        "ado": "anjado"
+        "dwaeyo": "anjado dwaeyo"
+      ipas:
+        "ado": "antɕato"
+        "dwaeyo": "antɕato twejo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "ado": "찾아도"
+        "dwaeyo": "찾아도 돼요"
+      readings:
+        "ado": "chajado"
+        "dwaeyo": "chajado dwaeyo"
+      ipas:
+        "ado": "tɕʰatɕato"
+        "dwaeyo": "tɕʰatɕato twejo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "ado": "입어도"
+        "dwaeyo": "입어도 돼요"
+      readings:
+        "ado": "ibeodo"
+        "dwaeyo": "ibeodo dwaeyo"
+      ipas:
+        "ado": "ipʌto"
+        "dwaeyo": "ipʌto twejo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "ado": "마셔도"
+        "dwaeyo": "마셔도 돼요"
+      readings:
+        "ado": "masyeodo"
+        "dwaeyo": "masyeodo dwaeyo"
+      ipas:
+        "ado": "masjʌto"
+        "dwaeyo": "masjʌto twejo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "ado": "쉬어도"
+        "dwaeyo": "쉬어도 돼요"
+      readings:
+        "ado": "swieodo"
+        "dwaeyo": "swieodo dwaeyo"
+      ipas:
+        "ado": "swiʌto"
+        "dwaeyo": "swiʌto twejo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "ado": "기다려도"
+        "dwaeyo": "기다려도 돼요"
+      readings:
+        "ado": "gidaryeodo"
+        "dwaeyo": "gidaryeodo dwaeyo"
+      ipas:
+        "ado": "kitaɾjʌto"
+        "dwaeyo": "kitaɾjʌto twejo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "ado": "공부해도"
+        "dwaeyo": "공부해도 돼요"
+      readings:
+        "ado": "gongbuhaedo"
+        "dwaeyo": "gongbuhaedo dwaeyo"
+      ipas:
+        "ado": "koŋpuheto"
+        "dwaeyo": "koŋpuheto twejo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "ado": "일해도"
+        "dwaeyo": "일해도 돼요"
+      readings:
+        "ado": "ilhaedo"
+        "dwaeyo": "ilhaedo dwaeyo"
+      ipas:
+        "ado": "ilheto"
+        "dwaeyo": "ilheto twejo"

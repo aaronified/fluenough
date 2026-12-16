@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entries -네 (-ne) and -요 (-yo) and the conjugation tables of the verbs (the stem is the -고 form without 고). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-ending-neyo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ne", "neyo"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "ne": "가네"
+        "neyo": "가네요"
+      readings:
+        "ne": "gane"
+        "neyo": "ganeyo"
+      ipas:
+        "ne": "kane"
+        "neyo": "kanejo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "ne": "오네"
+        "neyo": "오네요"
+      readings:
+        "ne": "one"
+        "neyo": "oneyo"
+      ipas:
+        "ne": "one"
+        "neyo": "onejo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "ne": "보네"
+        "neyo": "보네요"
+      readings:
+        "ne": "bone"
+        "neyo": "boneyo"
+      ipas:
+        "ne": "pone"
+        "neyo": "ponejo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "ne": "사네"
+        "neyo": "사네요"
+      readings:
+        "ne": "sane"
+        "neyo": "saneyo"
+      ipas:
+        "ne": "sane"
+        "neyo": "sanejo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "ne": "자네"
+        "neyo": "자네요"
+      readings:
+        "ne": "jane"
+        "neyo": "janeyo"
+      ipas:
+        "ne": "tɕane"
+        "neyo": "tɕanejo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "ne": "먹네"
+        "neyo": "먹네요"
+      readings:
+        "ne": "meongne"
+        "neyo": "meongneyo"
+      ipas:
+        "ne": "mʌŋne"
+        "neyo": "mʌŋnejo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "ne": "읽네"
+        "neyo": "읽네요"
+      readings:
+        "ne": "ingne"
+        "neyo": "ingneyo"
+      ipas:
+        "ne": "iŋne"
+        "neyo": "iŋnejo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "ne": "앉네"
+        "neyo": "앉네요"
+      readings:
+        "ne": "anne"
+        "neyo": "anneyo"
+      ipas:
+        "ne": "anne"
+        "neyo": "annejo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "ne": "찾네"
+        "neyo": "찾네요"
+      readings:
+        "ne": "channe"
+        "neyo": "channeyo"
+      ipas:
+        "ne": "tɕʰanne"
+        "neyo": "tɕʰannejo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "ne": "입네"
+        "neyo": "입네요"
+      readings:
+        "ne": "imne"
+        "neyo": "imneyo"
+      ipas:
+        "ne": "imne"
+        "neyo": "imnejo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "ne": "마시네"
+        "neyo": "마시네요"
+      readings:
+        "ne": "masine"
+        "neyo": "masineyo"
+      ipas:
+        "ne": "masine"
+        "neyo": "masinejo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "ne": "쉬네"
+        "neyo": "쉬네요"
+      readings:
+        "ne": "swine"
+        "neyo": "swineyo"
+      ipas:
+        "ne": "swine"
+        "neyo": "swinejo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "ne": "기다리네"
+        "neyo": "기다리네요"
+      readings:
+        "ne": "gidarine"
+        "neyo": "gidarineyo"
+      ipas:
+        "ne": "kitaɾine"
+        "neyo": "kitaɾinejo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "ne": "공부하네"
+        "neyo": "공부하네요"
+      readings:
+        "ne": "gongbuhane"
+        "neyo": "gongbuhaneyo"
+      ipas:
+        "ne": "koŋpuhane"
+        "neyo": "koŋpuhanejo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "ne": "일하네"
+        "neyo": "일하네요"
+      readings:
+        "ne": "ilhane"
+        "neyo": "ilhaneyo"
+      ipas:
+        "ne": "ilhane"
+        "neyo": "ilhanejo"
