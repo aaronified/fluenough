@@ -574,7 +574,9 @@ units:
       - { id: "irregular-heard", text: { "en": "A short exchange that uses irregular, after the help unit" } }
     reading_passages:
       - { id: "irregular-read", text: { "en": "A short text that uses irregular, after the help unit" } }
-  - planned: { id: "ml-grammar-pitfalls", grammar: "pitfalls" }
+  - decks: ["ml-grammar-pitfalls"]
+    words: 0
+    grammar: ["pitfalls"]
     listening_passages:
       - { id: "pitfalls-heard", text: { "en": "A short exchange that uses pitfalls, after the help unit" } }
     reading_passages:
@@ -670,7 +672,9 @@ units:
   # B1: the themes and grammar of the CEFR's B1. The first unit is the
   # written language: the forms of written Malayalam beside the spoken ones
   # taught so far, and the registers. ml-slang joins it.
-  - planned: { id: "ml-registers", grammar: ["registers", "written-forms"], words: 27 }
+  - decks: ["ml-grammar-registers", "ml-registers"]
+    words: 27
+    grammar: ["registers", "written-forms"]
     listening_passages:
       - { id: "news-and-chat", text: { "en": "The same news read on the radio, then told to a friend" } }
     reading_passages:
@@ -783,7 +787,9 @@ units:
       - { id: "a-farmer-talks", text: { "en": "A farmer talks about coconut, rubber and paddy" } }
     reading_passages:
       - { id: "market-prices", text: { "en": "A crop price board at a market" } }
-  - planned: { id: "ml-grammar-while", grammar: "while" }
+  - decks: ["ml-grammar-while"]
+    words: 0
+    grammar: ["while"]
     listening_passages:
       - { id: "doing-two-things", text: { "en": "Saying what people do while doing something else" } }
     reading_passages:
