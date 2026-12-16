@@ -1,0 +1,79 @@
+# Malayalam's situation sheets (#724): lists of card ids, never card text. Every id
+# is a card of a Malayalam deck, so progress, audio and notes are the card's own.
+# Sourced, nothing composed for the sheets: the cards are the course's own, plus
+# Wiktionary greetings and Tatoeba sentences added to ml-help (ml-6026 to ml-6043).
+# Draft: the choice of cards and the Malayalam titles need a Malayalam reviewer.
+schema: 1
+id: ml-situations
+name: "Malayalam situations"
+kind: situations
+language: { code: ml, iso639_3: mal, name: Malayalam, script: malayalam, tts: ml-IN, icon: "മ" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Malayalam speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and thanks", ml: "നമസ്കാരം (namaskāraṁ)" }
+    phrases: ["ml-0011", "ml-6031", "ml-6027", "ml-6028", "ml-6026", "ml-6032", "ml-0012", "ml-6029", "ml-6030", "ml-0013", "ml-0029", "ml-0014", "ml-0017", "ml-0025", "ml-0023", "ml-6039", "ml-0015", "ml-0016", "ml-0027", "ml-0021", "ml-0022", "ml-6042", "ml-3085"]
+    words: ["ml-0001", "ml-0002", "ml-4218", "ml-4221"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency", ml: "അടിയന്തരാവസ്ഥ (aṭiyantarāvastha)" }
+    phrases: ["ml-0018", "ml-6034", "ml-0549"]
+    words: ["ml-5143", "ml-5139", "ml-4835", "ml-4133", "ml-5146", "ml-5141", "ml-5148", "ml-4847", "ml-5144", "ml-5138", "ml-5140", "ml-0190"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy", ml: "ഡോക്ടർ (ḍōkṭar)" }
+    phrases: ["ml-6033", "ml-0541", "ml-0546", "ml-0545", "ml-0544", "ml-6037", "ml-3022"]
+    words: ["ml-0190", "ml-0191", "ml-0334", "ml-4754", "ml-0330", "ml-0331", "ml-0332", "ml-0333", "ml-4150", "ml-4143", "ml-4136", "ml-0186"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping", ml: "ചന്ത (canta)" }
+    phrases: ["ml-0020", "ml-3040", "ml-3046", "ml-0677", "ml-6043", "ml-3043", "ml-3044", "ml-3033", "ml-3034"]
+    words: ["ml-0236", "ml-0485", "ml-0486", "ml-4091", "ml-4094", "ml-4125", "ml-4127", "ml-4111", "ml-0238", "ml-0233", "ml-0234", "ml-0239", "ml-0235", "ml-0221", "ml-0220"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out", ml: "ഹോട്ടൽ (hōṭṭal)" }
+    phrases: ["ml-0026", "ml-0533", "ml-0540", "ml-0536", "ml-6038", "ml-0699", "ml-0534"]
+    words: ["ml-0337", "ml-0339", "ml-0305", "ml-0260", "ml-0306", "ml-0261", "ml-0263", "ml-0265", "ml-0270", "ml-0271", "ml-0303", "ml-0304"]
+  - id: "directions"
+    icon: "travel"
+    title: { en: "Asking the way", ml: "വഴി (vaḻi)" }
+    phrases: ["ml-3050", "ml-3048", "ml-3055", "ml-3049", "ml-3054", "ml-3051", "ml-0555"]
+    words: ["ml-0240", "ml-0241", "ml-0242", "ml-0243", "ml-0244", "ml-0250", "ml-0251", "ml-0249", "ml-4502", "ml-4515", "ml-0245", "ml-0246", "ml-0247", "ml-0248"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and auto", ml: "ടാക്സി (ṭāksi)" }
+    phrases: ["ml-3062", "ml-3057"]
+    words: ["ml-0256", "ml-0253", "ml-4497", "ml-4485", "ml-4499", "ml-0252"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Railway station", ml: "തീവണ്ടി (tīvaṇṭi)" }
+    phrases: ["ml-3063", "ml-3058"]
+    words: ["ml-0254", "ml-4486", "ml-0259", "ml-4494", "ml-4512", "ml-4501"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Roads and traffic", ml: "റോഡ് (ṟōḍ)" }
+    phrases: ["ml-6040", "ml-3054"]
+    words: ["ml-0244", "ml-4482", "ml-4502", "ml-0251", "ml-4479", "ml-4491", "ml-4504", "ml-0170"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel", ml: "ഹോട്ടൽ (hōṭṭal)" }
+    phrases: ["ml-6041", "ml-0557", "ml-0695", "ml-0019"]
+    words: ["ml-0337", "ml-0387", "ml-0362", "ml-0374", "ml-5116", "ml-5117", "ml-5132", "ml-5133"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and post office", ml: "ബാങ്ക് (bāṅk)" }
+    phrases: ["ml-0550", "ml-3026"]
+    words: ["ml-0198", "ml-0344", "ml-4897", "ml-4898", "ml-4899", "ml-4091", "ml-4100", "ml-4124", "ml-4117", "ml-4093"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School", ml: "സ്കൂൾ (skūḷ)" }
+    phrases: ["ml-3020", "ml-0551"]
+    words: ["ml-0187", "ml-4231", "ml-4247", "ml-0188", "ml-0189", "ml-4229", "ml-4233", "ml-4239", "ml-4253", "ml-4245"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work and office", ml: "ജോലി (jōli)" }
+    phrases: ["ml-3021", "ml-3088"]
+    words: ["ml-0185", "ml-0046", "ml-0200", "ml-4635", "ml-4641", "ml-4651", "ml-4639", "ml-4643", "ml-4642"]

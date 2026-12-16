@@ -5,7 +5,7 @@ core: "ml-help"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Help"
 license: "CC-BY-SA-4.0"
-description: "6 Malayalam words for the theme help, with the meaning Wiktionary gives for each. Each word, its meaning and any note come from the Malayalam entries of the English Wiktionary (CC BY-SA); the reading and the IPA are written by the course tools. Not yet checked by a Malayalam speaker: please report any mistake."
+description: "6 Malayalam words for the theme help, with the meaning Wiktionary gives for each, then 7 greetings from Wiktionary and 11 short sentences from Tatoeba for everyday moments (each sentence says in its note that it is from Tatoeba). Each Wiktionary word, its meaning and any note come from the Malayalam entries of the English Wiktionary (CC BY-SA); the reading and the IPA are written by the course tools. Not yet checked by a Malayalam speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
   "ml-4216":
@@ -30,3 +30,113 @@ cards:
     wiktionary: true
     notes:
       "n1": "Borrowed from English sorry."
+  "ml-6026":
+    native: "How are you?"
+    wiktionary: true
+    notes:
+      "n1": "A greeting that asks how someone is. Wiktionary lists it as a phrase."
+  "ml-6027":
+    native: "good morning"
+    wiktionary: true
+    notes:
+      "n1": "A morning greeting. For the night, see ശുഭ രാത്രി (śubha rātri)."
+  "ml-6028":
+    native: "good night"
+    wiktionary: true
+    notes:
+      "n1": "Said when parting for the night."
+    bases:
+      "ശുഭ": "good; auspicious"
+  "ml-6029":
+    native: "see you; goodbye"
+    wiktionary: true
+    notes:
+      "n1": "Literally 'we can see again'. The kind of goodbye said to someone you expect to meet again."
+    bases:
+      "കാണാം": "to see"
+  "ml-6030":
+    native: "see you later; goodbye"
+    wiktionary: true
+    notes:
+      "n1": "Literally 'we can see later'."
+    bases:
+      "കാണാം": "to see"
+  "ml-6031":
+    native: "namaste"
+    wiktionary: true
+    notes:
+      "n1": "A traditional greeting of India. In Kerala നമസ്കാരം (namaskāraṁ) is the usual hello."
+  "ml-6032":
+    native: "what's new?"
+    wiktionary: true
+    notes:
+      "n1": "A casual greeting used when meeting someone, like 'what's up'. Wiktionary marks it as casual."
+    bases:
+      "എന്തുണ്ട്": "what is there?"
+      "വിശേഷം": "news"
+  "ml-6033":
+    native: "Where does it hurt?"
+    notes:
+      "n1": "വേദനിക്കുന്നത് (vēdanikkunnat) is 'the hurting', from വേദനിക്കുക (vēdanikkuka), to hurt; വേദന (vēdana) is pain. Sentence from Tatoeba (CC BY 2.0 FR), number 652204."
+    bases:
+      "വേദനിക്കുന്നത്": "to hurt"
+  "ml-6034":
+    native: "Help me."
+    notes:
+      "n1": "എന്നെ (enne) is 'me', from ഞാൻ (ñāṉ), I. Sentence from Tatoeba (CC BY 2.0 FR), number 780454."
+    bases:
+      "സഹായിക്കൂ": "to help"
+  "ml-6035":
+    native: "In that case, call the police."
+    notes:
+      "n1": "The sentence begins with 'in that case'; the part that matters in an emergency is പോലീസിനെ വിളിക്കൂ (pōlīsine viḷikkū), call the police. Sentence from Tatoeba (CC BY 2.0 FR), number 662425."
+    bases:
+      "വിളിക്കൂ": "to call"
+  "ml-6036":
+    native: "Please wait here."
+    notes:
+      "n1": "Sentence from Tatoeba (CC BY 2.0 FR), number 1776838."
+  "ml-6037":
+    native: "The doctor will be here in a minute."
+    notes:
+      "n1": "എത്തും (ettuṁ) is the future of എത്തുക (ettuka), to arrive. Sentence from Tatoeba (CC BY 2.0 FR), number 2730732."
+    bases:
+      "മിനുട്ടിനകം": "minute"
+      "എത്തും": "to arrive"
+  "ml-6038":
+    native: "I want a coffee."
+    notes:
+      "n1": "The pattern 'to me, a coffee is needed' is the usual way to say 'I want': എനിക്ക് (enikk) is 'to me' and വേണം (vēṇaṁ) is 'is needed'. Sentence from Tatoeba (CC BY 2.0 FR), number 2296506."
+    bases:
+      "വേണം": "to be needed; want"
+  "ml-6039":
+    native: "I understand."
+    notes:
+      "n1": "Sentence from Tatoeba (CC BY 2.0 FR), number 780412."
+    bases:
+      "മനസ്സിലാക്കുന്നു": "to understand"
+  "ml-6040":
+    native: "Cross the road with care."
+    notes:
+      "n1": "മുറിച്ചു കടക്കുക (muṟiccu kaṭakkuka) is 'to cross over'; കടക്കുമ്പോൾ (kaṭakkumpōḷ) is 'when crossing'. Sentence from Tatoeba (CC BY 2.0 FR), number 763862."
+    bases:
+      "മുറിച്ചു": "to cut"
+      "കടക്കുമ്പോൾ": "to cross"
+      "സൂക്ഷിക്കുക": "to be careful"
+  "ml-6041":
+    native: "I lost my key."
+    notes:
+      "n1": "Literally 'to me my key was lost'. Sentence from Tatoeba (CC BY 2.0 FR), number 792901."
+    bases:
+      "നഷ്ടപ്പെട്ടു": "to be lost"
+  "ml-6042":
+    native: "Do you speak Malayalam?"
+    notes:
+      "n1": "-ഓ (-ō) at the end of the verb makes it a yes-or-no question. Sentence from Tatoeba (CC BY 2.0 FR), number 2862884; the old joined chillu letters are written as the current single letters."
+    bases:
+      "മലയാളം": "Malayalam"
+      "സംസാരിക്കുമോ": "to speak"
+  "ml-6043":
+    native: "How much do a dozen eggs cost?"
+    notes:
+      "n1": "Literally 'for a dozen eggs, what is the price?'. എന്താ (entā) is the spoken form of എന്ത് (ent), what. Sentence from Tatoeba (CC BY 2.0 FR), number 7902004; the old joined chillu letters are written as the current single letters."
