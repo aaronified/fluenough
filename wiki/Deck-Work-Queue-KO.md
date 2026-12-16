@@ -99,3 +99,27 @@ Still planned, with the reason:
 - Culture decks (72 cards): not built. A Korean culture card is a passage with its source revision, creator record, rights basis, an English rendering and a base for each word; no public-domain English rendering of a Korean passage was found, and composing one is not allowed.
 - Sentences are only as many as Tatoeba has for taught words; no confusables were added.
 - Words, glosses and sentences are not checked by a Korean speaker.
+
+## 7. Completion pass (owner, 2026-12-16)
+
+Definition (owner, 2026-12-16): "Complete = Wiktionary + Tatoeba maximum, or B1 + culture, whichever is smaller." No composed content, no own translations; planned `words:` counts unchanged.
+
+### Audit, computed
+
+Computed with the rules of `B1Progress.of` (`lib/core/decks/language_catalog.dart`) over `decks/index.json` and `ko-path.yaml` of decks-live (a9154e271, 2026-12-16); B1 is unit 135, A1 unit 45.
+
+| Measure | Value |
+|---|---|
+| Units written | 124 of 136 (12 planned, all up to B1) |
+| Planned words up to B1 | 2891 of 2909 written (99.4%); stage Beta |
+| Units under their planned size | 10 (34 of 35), 12 (11 of 20), 13 (33 of 35), 15 (19 of 20), 17 (24 of 25), 34 (37 of 40), 38 (29 of 30): 18 words in all |
+| Grammar topics up to B1 | 75 of 102 taught |
+| Grammar units planned | 63, 66, 67, 70, 72, 77, 81, 86, 101, 111, 117, 125 |
+| Culture | 0 of 72 (no `culture` shelf; `ko-food-culture` is a vocab deck) |
+| Situations | no `ko-situations.yaml` |
+| Creators, recommendations | none (`decks/creators/ko.yaml`, `decks/recommendations/ko.yaml` absent) |
+| Dictionary pack | not this session's; a separate dictionary session handles packs |
+
+### Plan for the pass
+
+Sources: Wiktionary (kaikki dump and pages), Tatoeba, English and Korean Wikipedia, Wikibooks, Wikidata, Wikimedia Commons, Wikisource, Gutenberg (public-domain English translations with translator, year and rights basis). Batches `decks/ko-c-<topic>`, one PR to decks-live per batch, one Sonnet review per PR.
