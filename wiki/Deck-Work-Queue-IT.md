@@ -83,3 +83,19 @@ Left out and why: Machiavelli's Prince (Marriott; no translator death or publica
 | #2086 | 35 more Dante passages (Longfellow 1867), ids it-8200 to 8234 | CI green, one review fixed (18 base-gloss defects) |
 
 Petrarch and Leopardi: still not built; no reachable source names a translator, publication year and public-domain basis (Gutendex is blocked by the proxy). Conditional-clauses and reported-speech grammar: still no source.
+
+## 7. Completion pass, 2026-12-16
+
+Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba." Computed with the `B1Progress.of` logic from `origin/decks-live` `decks/index.json` (87 path units; A1 mark unit 32, A2 58, B1 86).
+
+### B1Progress before
+
+| Measure | Value |
+|---|---|
+| Stage | Beta (2 of the units to B1 are still planned: grammar) |
+| Planned words to B1 | 2,393 |
+| Written words (each unit capped at its plan) | 2,393 (100 percent) |
+| Grammar topics written | 19 of 21 (missing: `conditional-clauses`, `reported-speech`) |
+| Culture cards (genre `culture`, core) | 68 of 72 (94 percent); 86 proverbs are genre `proverbs` and do not count |
+| Situations file | none |
+| Units short of plan | 0 |
