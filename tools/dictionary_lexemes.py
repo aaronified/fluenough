@@ -103,7 +103,7 @@ def build(cfg: dict, lexemes, have: set[str]) -> tuple[list[dict], dict]:
         glosses = []
         for s in d.get("senses") or []:
             g = ((s.get("glosses") or {}).get("en") or {}).get("value")
-            if g and g.strip() and g.strip() not in glosses and not blocker.reason(g, "tr"):
+            if g and "\u27e6" not in g and g.strip() and g.strip() not in glosses and not blocker.reason(g, "tr"):
                 glosses.append(g.strip())
         if not glosses:
             skip["no English gloss (or on the block list)"] += 1
