@@ -12,41 +12,41 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 10.7 s | 80.3 MB |
-| convert | 0.4 s | 39.5 MB |
-| link examples | 0.1 s | 35.9 MB |
+| fetch (streams the dump) | 12.0 s | 80.8 MB |
+| convert | 0.4 s | 39.4 MB |
+| link examples | 0.2 s | 36.7 MB |
 | normalise | 0.1 s | 32.1 MB |
 | validate entries | 0.1 s | 19.8 MB |
-| build | 0.2 s | 36.3 MB |
+| build | 0.2 s | 36.2 MB |
 
 ## Counts
 
-* Entries: 4401; forms rows: 7766; search keys: 8761; English gloss words: 3383.
-* From the converter: {'records_read': 4504, 'entries': 4401, 'form_rows_added_from_form_records': 9, 'form_records_already_in_table': 56, 'form_records_unresolved': 3, 'senses_bare_form_pointer': 2}
+* Entries: 4398; forms rows: 7766; search keys: 8758; English gloss words: 3383.
+* From the converter: {'records_read': 4501, 'entries': 4398, 'form_rows_added_from_form_records': 9, 'form_records_already_in_table': 56, 'form_records_unresolved': 3, 'senses_bare_form_pointer': 2}
 
 ## Size
 
-* Pack: 242648 bytes in 10 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 44724}.
-* By part (bytes): {'e': 152985, 'NOTICE.md': 2779, 'manifest.json': 14691, 'g': 27141, 'i': 44724, 'LICENSE.txt': 328}.
+* Pack: 242519 bytes in 10 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 44657}.
+* By part (bytes): {'e': 152859, 'NOTICE.md': 2779, 'manifest.json': 14714, 'g': 27182, 'i': 44657, 'LICENSE.txt': 328}.
 
 ## Coverage (entries with the field)
 
 | Field | Entries | Share |
 |---|---|---|
-| `h` | 4401 | 100.0% |
-| `p` | 4401 | 100.0% |
-| `s` | 4401 | 100.0% |
+| `h` | 4398 | 100.0% |
+| `p` | 4398 | 100.0% |
+| `s` | 4398 | 100.0% |
 | `g` | 845 | 19.2% |
 | `fm` | 675 | 15.3% |
 | `ex` | 18 | 0.4% |
 | `ety` | 610 | 13.9% |
 | `rel` | 44 | 1.0% |
-| senses with an example | 11 of 5269 | 0.2% |
-| senses with tags | 2822 of 5269 | 53.6% |
-| senses with synonyms | 105 of 5269 | 2.0% |
+| senses with an example | 11 of 5266 | 0.2% |
+| senses with tags | 2819 of 5266 | 53.5% |
+| senses with synonyms | 105 of 5266 | 2.0% |
 | entries with any example (sense or Tatoeba) | 29 | 0.7% |
 
-Examples: {'pairs_read': 38, 'pairs_blocked': 0, 'pairs_blocked_by_reason': {}, 'pairs_in_length_range': 33, 'pairs_linked_to_an_entry': 15, 'links_dropped_translation_does_not_say_the_gloss': 99, 'entries': 4401, 'entries_sensitive_without_tatoeba': 12, 'entries_with_tatoeba_examples': 18, 'entries_with_a_wiktionary_sense_example': 11, 'entries_with_any_example': 29, 'share_entries_with_any_example': 0.0066, 'entries_by_number_of_tatoeba_examples': {'1': 16, '2': 2}}
+Examples: {'pairs_read': 38, 'pairs_blocked': 0, 'pairs_blocked_by_reason': {}, 'pairs_in_length_range': 33, 'pairs_linked_to_an_entry': 15, 'links_dropped_translation_does_not_say_the_gloss': 99, 'entries': 4398, 'entries_sensitive_without_tatoeba': 12, 'entries_with_tatoeba_examples': 18, 'entries_with_a_wiktionary_sense_example': 11, 'entries_with_any_example': 29, 'share_entries_with_any_example': 0.0066, 'entries_by_number_of_tatoeba_examples': {'1': 16, '2': 2}}
 
 Links to words the pack lacks, dropped: 96.
 

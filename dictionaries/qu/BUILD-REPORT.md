@@ -12,12 +12,12 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 13.1 s | 91.2 MB |
-| convert | 4.3 s | 194.3 MB |
-| link examples | 2.6 s | 233.5 MB |
-| normalise | 1.2 s | 184.2 MB |
-| validate entries | 0.2 s | 20.2 MB |
-| build | 3.4 s | 256.9 MB |
+| fetch (streams the dump) | 12.8 s | 91.2 MB |
+| convert | 4.3 s | 194.1 MB |
+| link examples | 2.8 s | 233.4 MB |
+| normalise | 1.0 s | 184.2 MB |
+| validate entries | 0.2 s | 20.1 MB |
+| build | 3.5 s | 256.8 MB |
 
 ## Counts
 

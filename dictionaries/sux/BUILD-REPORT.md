@@ -11,21 +11,21 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 
 | Step | Wall time | Peak memory |
 |---|---|---|
-| fetch (streams the dump) | 2.0 s | 26.9 MB |
-| convert | 0.4 s | 43.9 MB |
-| normalise | 0.1 s | 34.7 MB |
-| validate entries | 0.1 s | 20.7 MB |
-| build | 0.4 s | 45.4 MB |
+| fetch (streams the dump) | 1.7 s | 26.9 MB |
+| convert | 0.4 s | 43.8 MB |
+| normalise | 0.2 s | 34.7 MB |
+| validate entries | 0.1 s | 20.6 MB |
+| build | 0.4 s | 45.3 MB |
 
 ## Counts
 
-* Entries: 8134; forms rows: 252; search keys: 15869; English gloss words: 4160.
+* Entries: 8134; forms rows: 252; search keys: 15869; English gloss words: 4159.
 * From the converter: {'records_read': 8596, 'entries': 8134, 'form_rows_added_from_form_records': 237, 'form_records_already_in_table': 14, 'form_records_unresolved': 4, 'senses_bare_form_pointer': 0}
 
 ## Size
 
-* Pack: 346972 bytes in 14 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 96749}.
-* By part (bytes): {'e': 192405, 'NOTICE.md': 2792, 'manifest.json': 6851, 'g': 47845, 'i': 96749, 'LICENSE.txt': 330}.
+* Pack: 346909 bytes in 14 files; largest file {'name': 'i0000.tsv.gz', 'bytes': 96749}.
+* By part (bytes): {'e': 192350, 'NOTICE.md': 2792, 'manifest.json': 6851, 'g': 47837, 'i': 96749, 'LICENSE.txt': 330}.
 
 ## Coverage (entries with the field)
 
@@ -38,9 +38,9 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 | `fm` | 180 | 2.2% |
 | `ety` | 115 | 1.4% |
 | `rel` | 40 | 0.5% |
-| senses with an example | 38 of 10935 | 0.3% |
-| senses with tags | 92 of 10935 | 0.8% |
-| senses with synonyms | 32 of 10935 | 0.3% |
+| senses with an example | 38 of 10933 | 0.3% |
+| senses with tags | 92 of 10933 | 0.8% |
+| senses with synonyms | 32 of 10933 | 0.3% |
 | entries with any example (sense or Tatoeba) | 33 | 0.4% |
 
 Links to words the pack lacks, dropped: 69.

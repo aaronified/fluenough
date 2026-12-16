@@ -1,6 +1,6 @@
 # Spot check: Pashto dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 4401. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 4398. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
 ## 1. اپيم (noun, m)
 Source page: https://en.wiktionary.org/wiki/اپيم#Pashto
@@ -68,157 +68,155 @@ Source page: https://en.wiktionary.org/wiki/بورژوازي#Pashto
 Source page: https://en.wiktionary.org/wiki/پر#Pashto
 1. feather
 
-## 16. تعليمات (noun)
-Source page: https://en.wiktionary.org/wiki/تعليمات#Pashto
-1. education
+## 16. تغافل (noun, m)
+Source page: https://en.wiktionary.org/wiki/تغافل#Pashto
+1. negligence
 
-## 17. تکبير (noun)
-Source page: https://en.wiktionary.org/wiki/تکبير#Pashto
-1. takbir
+## 17. تکلم (noun)
+Source page: https://en.wiktionary.org/wiki/تکلم#Pashto
+1. conversation
 
-## 18. تنه (noun)
-Source page: https://en.wiktionary.org/wiki/تنه#Pashto
-1. torso (body excluding the head and limbs)
+## 18. تڼ (noun)
+Source page: https://en.wiktionary.org/wiki/تڼ#Pashto
+1. song (music with words)
 
-## 19. توره دړه (noun)
-Source page: https://en.wiktionary.org/wiki/توره_دړه#Pashto
-1. blackboard (a surface that can be written upon with chalk)
+## 19. توريد (noun)
+Source page: https://en.wiktionary.org/wiki/توريد#Pashto
+1. import
 
-## 20. ټليګراف (noun)
-Source page: https://en.wiktionary.org/wiki/ټليګراف#Pashto
-1. telegraph (chiefly historical: electrical device)
+## 20. ټماټر (noun, m)
+Source page: https://en.wiktionary.org/wiki/ټماټر#Pashto
+1. tomato
+2. tomatoes (in-plural)
 
-## 21. جوهر (noun)
-Source page: https://en.wiktionary.org/wiki/جوهر#Pashto
-1. essence (inherent nature)
+## 21. جهاد (noun)
+Source page: https://en.wiktionary.org/wiki/جهاد#Pashto
+1. jihad (holy war undertaken by Muslims)
 
-## 22. ځای (noun, m)
-Source page: https://en.wiktionary.org/wiki/ځای#Pashto
-1. place
-Forms (6): ځای (direct singular); ځایان (direct plural); ځای (oblique singular); ځایانو (oblique plural); ځایه (singular vocative); ځایانو (plural vocative)
+## 22. ځغستل (verb)
+Source page: https://en.wiktionary.org/wiki/ځغستل#Pashto
+1. of ځغلول. (intransitive)
 
-## 23. چشمې (noun)
-Source page: https://en.wiktionary.org/wiki/چشمې#Pashto
-1. spectacles (a pair of lenses set in a frame)
+## 23. چقمک (noun)
+Source page: https://en.wiktionary.org/wiki/چقمک#Pashto
+1. flint
 
-## 24. څاوار (noun, m)
-Source page: https://en.wiktionary.org/wiki/څاوار#Pashto
-1. wig
-2. hairpiece
-3. false hair
+## 24. څپره (noun, f)
+Source page: https://en.wiktionary.org/wiki/څپره#Pashto
+1. hut, shed
+2. prop, support
 
-## 25. خاوره (noun, f)
-Source page: https://en.wiktionary.org/wiki/خاوره#Pashto
-1. soil, land
-2. dust, dirt
-3. clay
+## 25. خاوند (noun)
+Source page: https://en.wiktionary.org/wiki/خاوند#Pashto
+1. husband (male partner in marriage)
 
-## 26. خوپڼی (noun)
-Source page: https://en.wiktionary.org/wiki/خوپڼی#Pashto
-1. fog
+## 26. خوټه (noun, f)
+Source page: https://en.wiktionary.org/wiki/خوټه#Pashto
+1. testicle (anatomy, medicine, sciences)
+Forms (6): خوټه (direct singular); خوټې (direct plural); خوټې (oblique singular); خوټو (oblique plural); خوټې (singular vocative); خوټو (plural vocative)
 
-## 27. دروزګر (noun)
-Source page: https://en.wiktionary.org/wiki/دروزګر#Pashto
-1. carpenter (one who practices carpentry)
+## 27. دروستل (verb)
+Source page: https://en.wiktionary.org/wiki/دروستل#Pashto
+1. to bring to you (to transport toward the second person)
+Forms (42): درولم (representative); درولې (imperfective present second-person singular); درولي (imperfective present singular third-person); درولو (first-person imperfective plural present); درولي (feminine imperfective masculine plural present third-person); دروستل (imperfective masculine past plural third-person) ...
 
-## 28. دستمال (noun)
-Source page: https://en.wiktionary.org/wiki/دستمال#Pashto
-1. handkerchief (cloth for wiping the face, eyes, nose or hands)
-2. towel (cloth used for wiping)
-3. napkin (serviette)
+## 28. دسر پخه (noun)
+Source page: https://en.wiktionary.org/wiki/دسر_پخه#Pashto
+1. dandruff (dead skin flakes)
 
-## 29. دوست (noun, m)
-Source page: https://en.wiktionary.org/wiki/دوست#Pashto
-1. friend (uncommon)
-Forms (7): دوستان (plural); دوست (direct singular); دوستان (direct plural); دوست (oblique oblique-i singular); دوستانو (oblique oblique-i plural); دوسته (singular vocative) ...
+## 29. دوسيه (noun)
+Source page: https://en.wiktionary.org/wiki/دوسيه#Pashto
+1. file (collection of papers)
 
-## 30. راهب (noun)
-Source page: https://en.wiktionary.org/wiki/راهب#Pashto
-1. monk (male member of monastic order)
+## 30. راهیسې (part)
+Source page: https://en.wiktionary.org/wiki/راهیسې#Pashto
+1. since
+Forms (1): راسې (alternative)
 
-## 31. رسنۍ (noun, f)
-Source page: https://en.wiktionary.org/wiki/رسنۍ#Pashto
-1. media
-Forms (6): رسنۍ (direct singular); رسنۍ (direct plural); رسنۍ (oblique singular); رسنيو (oblique plural); رسنۍ (singular vocative); رسنيو (plural vocative)
+## 31. رسول (noun)
+Source page: https://en.wiktionary.org/wiki/رسول#Pashto
+1. prophet (one who speaks by divine inspiration)
+2. messenger (one who brings messages)
+3. apostle (missionary or leader of a mission)
 
-## 32. زاڼۍ (noun)
-Source page: https://en.wiktionary.org/wiki/زاڼۍ#Pashto
-1. crane (bird)
+## 32. زاويه (noun)
+Source page: https://en.wiktionary.org/wiki/زاويه#Pashto
+1. angle (geometrical figure)
+2. corner
 
-## 33. ژوپوهنه (noun, f)
-Source page: https://en.wiktionary.org/wiki/ژوپوهنه#Pashto
-1. zoology
+## 33. ژورنال (noun)
+Source page: https://en.wiktionary.org/wiki/ژورنال#Pashto
+1. newspaper (publication)
 
-## 34. سا (noun, f)
-Source page: https://en.wiktionary.org/wiki/سا#Pashto
-1. breath
-2. soul
-3. throat
-4. stink, reek
-Forms (3): ساوې (plural); ساګانې (plural); ساه (alternative)
+## 34. سابه (noun, m)
+Source page: https://en.wiktionary.org/wiki/سابه#Pashto
+1. vegetables, greens (plural)
 
-## 35. سرکاري (adj)
-Source page: https://en.wiktionary.org/wiki/سرکاري#Pashto
-1. governmental (relating to a government)
+## 35. سرکشي (noun)
+Source page: https://en.wiktionary.org/wiki/سرکشي#Pashto
+1. mutiny (organized rebellion)
 
-## 36. سکروټه (noun, f)
-Source page: https://en.wiktionary.org/wiki/سکروټه#Pashto
-1. ember, , coal, gleed
+## 36. سکون (noun)
+Source page: https://en.wiktionary.org/wiki/سکون#Pashto
+1. sukun (Diacritic used to mark the absence of a vowel)
 
-## 37. صنوبر (noun)
-Source page: https://en.wiktionary.org/wiki/صنوبر#Pashto
-1. pine (tree of the genus Pinus)
+## 37. صورت (noun, m)
+Source page: https://en.wiktionary.org/wiki/صورت#Pashto
+1. form; shape
 
-## 38. عمر (noun, m)
-Source page: https://en.wiktionary.org/wiki/عمر#Pashto
-1. age
+## 38. عمه (noun)
+Source page: https://en.wiktionary.org/wiki/عمه#Pashto
+1. paternal aunt (the sister or sister-in-law of someone's father)
 
-## 39. قهوه خونه (noun)
-Source page: https://en.wiktionary.org/wiki/قهوه_خونه#Pashto
-1. café (coffee shop)
+## 39. قيد (noun)
+Source page: https://en.wiktionary.org/wiki/قيد#Pashto
+1. adverb (lexical category)
 
-## 40. کجاوه (noun)
-Source page: https://en.wiktionary.org/wiki/کجاوه#Pashto
-1. basket (container)
+## 40. کچره (noun)
+Source page: https://en.wiktionary.org/wiki/کچره#Pashto
+1. mule (offspring of male donkey and female horse)
 
-## 41. کډه کوډه (noun)
-Source page: https://en.wiktionary.org/wiki/کډه_کوډه#Pashto
-1. luggage (traveller's containers)
+## 41. کراول (noun, m)
+Source page: https://en.wiktionary.org/wiki/کراول#Pashto
+1. gunsight, laying, aiming
+2. patrol, guard
 
-## 42. کمره (noun)
-Source page: https://en.wiktionary.org/wiki/کمره#Pashto
-1. camera
+## 42. کمونست (noun)
+Source page: https://en.wiktionary.org/wiki/کمونست#Pashto
+1. communist
 
-## 43. ګمرک ځای (noun)
-Source page: https://en.wiktionary.org/wiki/ګمرک_ځای#Pashto
-1. custom house
+## 43. ګناه ګاري (noun)
+Source page: https://en.wiktionary.org/wiki/ګناه_ګاري#Pashto
+1. sin (violation of religious law)
 
-## 44. لمر ګل (noun)
-Source page: https://en.wiktionary.org/wiki/لمر_ګل#Pashto
-1. sunflower
+## 44. لمريز غونډال (noun, m)
+Source page: https://en.wiktionary.org/wiki/لمريز_غونډال#Pashto
+1. solar system
 
-## 45. مدرک (noun)
-Source page: https://en.wiktionary.org/wiki/مدرک#Pashto
-1. document (original or official paper)
-
-## 46. مدنيت (noun)
+## 45. مدنيت (noun)
 Source page: https://en.wiktionary.org/wiki/مدنيت#Pashto
 1. civilization (organized culture)
 
-## 47. مدير (noun)
-Source page: https://en.wiktionary.org/wiki/مدير#Pashto
-1. boss (supervisor)
-2. manager (person whose job is to manage something)
+## 46. مذکر (noun)
+Source page: https://en.wiktionary.org/wiki/مذکر#Pashto
+1. masculine
 
-## 48. مناقشه (noun)
-Source page: https://en.wiktionary.org/wiki/مناقشه#Pashto
-1. conflict (clash or disagreement)
+## 47. مذهب (noun, m)
+Source page: https://en.wiktionary.org/wiki/مذهب#Pashto
+1. religion
 
-## 49. وپاري (noun)
-Source page: https://en.wiktionary.org/wiki/وپاري#Pashto
-1. merchant (person who traffics in commodities)
-2. trader (one who earns a living by trading)
+## 48. منټ (noun, f)
+Source page: https://en.wiktionary.org/wiki/منټ#Pashto
+1. minute (unit of time)
+Forms (6): منټ (direct singular); منټونه (direct plural); منټ (oblique singular); منټونو (oblique plural); منټه (singular vocative); منټونو (plural vocative)
 
-## 50. هفته (noun, f)
-Source page: https://en.wiktionary.org/wiki/هفته#Pashto
-1. week
+## 49. وټه (noun, f)
+Source page: https://en.wiktionary.org/wiki/وټه#Pashto
+1. economy
+2. The system of production and distribution and consumption. The overall measure of a currency system; as the national economy.
+Forms (6): وټه (direct singular); وټې (direct plural); وټې (oblique singular); وټو (oblique plural); وټې (singular vocative); وټو (plural vocative)
+
+## 50. هلک (noun, m)
+Source page: https://en.wiktionary.org/wiki/هلک#Pashto
+1. boy
+Forms (6): هلک (direct singular); هلکان (direct plural); هلک (oblique singular); هلکانو (oblique plural); هلکه (singular vocative); هلکانو (plural vocative)

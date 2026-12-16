@@ -1,6 +1,6 @@
 # Spot check: Hausa dictionary, version 2026-10-30
 
-50 entries drawn at random (seed 1) from 1964. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
+50 entries drawn at random (seed 1) from 1963. Read each as a native speaker: is the meaning right, is the pronunciation right, is the form table right? A problem is a config or tool change, never a hand edit. Reviewed: not yet.
 
 ## 1. aljihu (noun)
 Source page: https://en.wiktionary.org/wiki/aljihu#Hausa
@@ -19,241 +19,234 @@ Source page: https://en.wiktionary.org/wiki/baiti#Hausa
 1. stanza (communications, journalism, literature, media, poetry, publishing, writing)
 Forms (2): baitōcī (plural); baitìn (possessed-form)
 
-## 4. baya (adv)
-Source page: https://en.wiktionary.org/wiki/baya#Hausa
-1. behind, backwards
+## 4. bayan (prep)
+Source page: https://en.wiktionary.org/wiki/bayan#Hausa
+1. behind, after
+   - [Tatoeba #10814280, ecorralest101] Mage ta fito daga bayan labulen. / A cat appeared from behind the curtain.
+   - [Tatoeba #10824538, ecorralest101] Duk sun goyi bayan dan takarar. / They all got behind the candidate.
+   - [Tatoeba #10850736, ecorralest101] Muna da wani gwajin bayan wannan. / We have another test after this one.
 
-## 5. boka (noun)
-Source page: https://en.wiktionary.org/wiki/boka#Hausa
-1. herbalist, traditional healer
-2. wizard
-Forms (3): bōkanyā̀ (feminine); bōkā̀ye (plural); bōkan (possessed-form)
+## 5. boko (noun)
+Source page: https://en.wiktionary.org/wiki/boko#Hausa
+1. fraud, deceit, trick
+2. a mock or imitation version of something real
+3. Western education
+4. Boko alphabet (Latin script used to write Hausa)
+Forms (1): bōkòn (possessed-form)
 
-## 6. burɗunɗun (noun)
-Source page: https://en.wiktionary.org/wiki/burɗunɗun#Hausa
-1. swollen (as from insect bites)
+## 6. buroka (noun)
+Source page: https://en.wiktionary.org/wiki/buroka#Hausa
+1. Nigerian Pidgin
+Forms (1): bùr̃ōkàn (possessed-form)
 
-## 7. ɓarna (noun)
-Source page: https://en.wiktionary.org/wiki/ɓarna#Hausa
-1. destruction (act of destroying)
+## 7. ɓauna (noun)
+Source page: https://en.wiktionary.org/wiki/ɓauna#Hausa
+1. buffalo
+Forms (3): ɓakānē (plural); ɓaunāyē (plural); ɓaunar̃ (possessed-form)
 
-## 8. dalili (noun)
-Source page: https://en.wiktionary.org/wiki/dalili#Hausa
-1. cause, reason
-   - [Tatoeba #10896487, ecorralest101] Meyasa baza ka saurari dalili? / Why won't you listen to reason?
-   - [Tatoeba #10886424, ecorralest101] Babu wani dalili da yasa za kuyi haka. / There's no reason why you should do that.
-   - [Tatoeba #10831397, ecorralest101] Ya rasa dalili ne lokacin da ya ga gidansa ya kone. / He lost his reason when he saw his house burned down.
-Forms (2): dàlìlai (plural); dàlīlìn (possessed-form)
+## 8. dama (noun)
+Source page: https://en.wiktionary.org/wiki/dama#Hausa
+1. chance, opportunity, possibility
+2. equal, something comparable
+3. improvement
+   - [Tatoeba #10812071, ecorralest101] Wannan babbar dama ce ta faduwa. / This is too good a chance to lose.
+   - [Tatoeba #10845368, ecorralest101] Baza mu iya bada dama ba. / We can't take a chance.
+   - [Tatoeba #10893637, ecorralest101] Har yanzu kowa yana da dama. / Everyone still has a chance.
+Forms (1): dāmar̃ (possessed-form)
 
-## 9. dau (noun)
-Source page: https://en.wiktionary.org/wiki/dau#Hausa
-1. deep
+## 9. daula (noun)
+Source page: https://en.wiktionary.org/wiki/daula#Hausa
+1. wealth, abundance
+2. kingdom, realm
+Forms (2): daulōlī (plural); daulàr̃ (possessed-form)
 
-## 10. dubu (num)
-Source page: https://en.wiktionary.org/wiki/dubu#Hausa
-1. thousand
-   - [Tatoeba #10819066, ecorralest101] Jama'a sun kai kusan dubu. / The audience was close to a thousand.
-   - [Tatoeba #10833505, ecorralest101] Tafiyar mil dubu yana farawa da mataki guda. / A journey of a thousand miles begins with a single step.
-   - [Tatoeba #10850227, ecorralest101] Yanzu na kashe sama da dala dubu uku. / I just spent over three thousand dollars.
-Forms (2): dùbbai (plural); dubbai (plural)
+## 10. dubùr̃ā (noun)
+Source page: https://en.wiktionary.org/wiki/dubùr̃ā#Hausa
+1. anus (lower opening of the digestive tract)
 
-## 11. ɗiya (noun)
-Source page: https://en.wiktionary.org/wiki/ɗiya#Hausa
-1. daughter (female offspring)
+## 11. ɗoki (noun)
+Source page: https://en.wiktionary.org/wiki/ɗoki#Hausa
+1. enthusiasm (feeling of excited, lively interest)
 
-## 12. en'e (noun)
-Source page: https://en.wiktionary.org/wiki/en'e#Hausa
-1. A Native Authority; a local government system run by native peoples but ultimately answerable to the British colonial government. (historical)
-Forms (2): en'ḕ-en'ḕ (plural); en'èn (possessed-form)
-
-## 13. faca-faca (noun)
+## 12. faca-faca (noun)
 Source page: https://en.wiktionary.org/wiki/faca-faca#Hausa
 1. spending recklessly
 2. playing in or with water
 
-## 14. fa'ida (noun)
-Source page: https://en.wiktionary.org/wiki/fa'ida#Hausa
-1. benefit, gain
-Forms (2): fā'idōjī (plural); fā'idàr̃ (possessed-form)
+## 13. faɗa (noun)
+Source page: https://en.wiktionary.org/wiki/faɗa#Hausa
+1. quarrel, fight
+2. reprimand
+Forms (2): fàɗā̀ce-fàɗā̀ce (plural); faɗàn (possessed-form)
 
-## 15. fassara (noun)
-Source page: https://en.wiktionary.org/wiki/fassara#Hausa
-1. translation
-Forms (2): fassār̃ōr̃ī (plural); fassar̃àr̃ (possessed-form)
+## 14. faƙiri (noun)
+Source page: https://en.wiktionary.org/wiki/faƙiri#Hausa
+1. pauper
+Forms (3): fàƙīr̃ìyā (feminine); fàƙī̀r̃ai (plural); fàƙīr̃ìn (possessed-form)
 
-## 16. gadara (noun)
-Source page: https://en.wiktionary.org/wiki/gadara#Hausa
-1. haughtiness brought on by wealth
-Forms (1): gàdār̃àr̃ (possessed-form)
+## 15. fashe (noun, m)
+Source page: https://en.wiktionary.org/wiki/fashe#Hausa
+1. A children's game involving hitting eggs together to try to break the other person's egg
+   - [Tatoeba #10827768, ecorralest101] Manufar wannan wasan shine ya fashe dukkan bama-bamai akan fuskan allon. / The aim of this game is to explode all the bombs on the screen.
+Forms (1): fashen (possessed-form)
 
-## 17. gaibi (noun)
-Source page: https://en.wiktionary.org/wiki/gaibi#Hausa
-1. that which is hidden or unknown
-Forms (1): gaibìn (possessed-form)
+## 16. gado (noun)
+Source page: https://en.wiktionary.org/wiki/gado#Hausa
+1. bed
+   - [Tatoeba #10807609, ecorralest101] Na sami gadon mai daɗin kwanciya. / I found the bed quite comfortable.
+   - [Tatoeba #10896032, ecorralest101] Mariya ta kwanta a kasan gado. / Maria lay down on a fold out bed.
+   - [Tatoeba #10898286, ecorralest101] Wanna ɗakin na da girman gadon sarauta. / This room has a king-size bed.
+Forms (2): gadā̀jē (plural); gadon (possessed-form)
 
-## 18. guɗa (noun)
-Source page: https://en.wiktionary.org/wiki/guɗa#Hausa
-1. ululation
-Forms (2): gùɗē-gùɗē (plural); gūɗàr̃ (possessed-form)
+## 17. gaira (noun)
+Source page: https://en.wiktionary.org/wiki/gaira#Hausa
+1. minus, lack(ing)
+Forms (1): gair̃àn (possessed-form)
 
-## 19. gwanjo (noun)
-Source page: https://en.wiktionary.org/wiki/gwanjo#Hausa
-1. public auction
-2. secondhand clothes, often of European origin, for sale in a market
-Forms (1): gwànjon (possessed-form)
+## 18. guga (noun)
+Source page: https://en.wiktionary.org/wiki/guga#Hausa
+1. bucket (container)
 
-## 20. ice (noun)
-Source page: https://en.wiktionary.org/wiki/ice#Hausa
-1. wood
-2. tree
-3. stick
-   - [Tatoeba #10853425, ecorralest101] Wani ɓangaren katangar na ice ne wani kuma ba duwatsu. / The fence is part wood and part stone.
-Forms (1): icèn (possessed-form)
+## 19. gwanki (noun)
+Source page: https://en.wiktionary.org/wiki/gwanki#Hausa
+1. roan antelope
+Forms (2): gwankaye (plural); gwankin (possessed-form)
 
-## 21. jagora (noun)
-Source page: https://en.wiktionary.org/wiki/jagora#Hausa
-1. guide, leader
-2. guide, guidebook
-   - [Tatoeba #10825270, ecorralest101] Karnukan jagora na taimakawa makafi. / Guide dogs help blind people.
-   - [Tatoeba #10869199, ecorralest101] Mala'iku suna tsare damu kuma suna mana jagora. / Angels guard and guide us.
-Forms (2): jāgorōrī (plural); jā̀goràn (possessed-form)
+## 20. idan (conj)
+Source page: https://en.wiktionary.org/wiki/idan#Hausa
+1. if, when (in the future)
+   - [Tatoeba #10865921, ecorralest101] Babu matsala idan babu wanda yazo. / It doesn't matter if nobody comes.
+   - [Tatoeba #10877875, ecorralest101] Zan kashe ku idan zan iya. / I'd kill you if I could.
+   - [Tatoeba #10895666, ecorralest101] Za su yi idan sun shigo. / They'll do it when they come in.
+Forms (1): in (alternative)
 
-## 22. jagoranci (noun)
+## 21. jagoranci (noun)
 Source page: https://en.wiktionary.org/wiki/jagoranci#Hausa
 1. leadership
 Forms (1): jāgōrancìn (possessed-form)
 
-## 23. jirgi (noun)
-Source page: https://en.wiktionary.org/wiki/jirgi#Hausa
-1. Used in compounds for vehicles other than automobiles.
-Forms (2): jirgā̀yē (plural); jirgin (possessed-form)
+## 22. jahili (noun)
+Source page: https://en.wiktionary.org/wiki/jahili#Hausa
+1. ignoramus, illiterate
+Forms (3): jāhìlā (feminine); jā̀hìlai (plural); jāhìlin (possessed-form)
 
-## 24. jirgin ƙasa (noun)
+## 23. jirgin ƙasa (noun)
 Source page: https://en.wiktionary.org/wiki/jirgin_ƙasa#Hausa
 1. train
    - [Tatoeba #10853316, ecorralest101] Naayi tunani ni jirgin ƙasa ne. / I thought I was a train.
    - [Tatoeba #10896628, ecorralest101] Jirgin ƙasa ya zo kan lokaci. / The train should be on time.
    - [Tatoeba #10818343, ecorralest101] Na samu hawa jirgin ƙasa na ƙarshe. / I was able to catch the last train.
 
-## 25. kada (noun)
-Source page: https://en.wiktionary.org/wiki/kada#Hausa
-1. crocodile
-Forms (2): kàdànnī (plural); kadan (possessed-form)
+## 24. jirgin ruwa (noun, m)
+Source page: https://en.wiktionary.org/wiki/jirgin_ruwa#Hausa
+1. ship
+   - [Tatoeba #10838158, ecorralest101] Zan je Hawaii ta jirgin ruwa. / I'll go to Hawaii by ship.
+   - [Tatoeba #10845397, ecorralest101] Kin taɓa shiga babban jirgin ruwa? / Have you ever been on a cruise ship?
+   - [Tatoeba #10818794, ecorralest101] Mun ji daɗin tafiya a jirgin ruwa. / Traveling by ship gives us great pleasure.
 
-## 26. karimi (noun)
+## 25. kadari (noun)
+Source page: https://en.wiktionary.org/wiki/kadari#Hausa
+1. value, price
+Forms (1): kadàr̃in (possessed-form)
+
+## 26. karimi (adj)
 Source page: https://en.wiktionary.org/wiki/karimi#Hausa
-1. generous person
-Forms (3): kàr̃īmìyā (feminine); kàr̃ī̀mai (plural); kàr̃īmìn (possessed-form)
+1. generous
+Forms (2): kàr̃īmìyā (feminine); kàr̃ī̀mai (plural)
 
-## 27. kirtif (noun)
-Source page: https://en.wiktionary.org/wiki/kirtif#Hausa
-1. thick liquid
+## 27. kissa (noun)
+Source page: https://en.wiktionary.org/wiki/kissa#Hausa
+1. intrigue, underhand dealing, any deceitful means to accomplishing something
+Forms (2): kissōshī (plural); kissàr̃ (possessed-form)
 
-## 28. komi (noun)
-Source page: https://en.wiktionary.org/wiki/komi#Hausa
-1. canoe, a small boat for one person
-2. canoe-shaped watering trough
-Forms (2): kōmā̀yē (plural); kōmin (possessed-form)
+## 28. komo (noun)
+Source page: https://en.wiktionary.org/wiki/komo#Hausa
+1. misshapen calabash
+2. A large lute, generally played for hunters.
+Forms (1): kōmon (possessed-form)
 
-## 29. ƙashi (noun)
-Source page: https://en.wiktionary.org/wiki/ƙashi#Hausa
-1. bone
-2. plot (of a story)
-   - [Tatoeba #10816479, ecorralest101] Na batar da fata da ƙashi. / I wasted away to skin and bone.
-Forms (3): ƙasūsuwā̀ (plural); ƙassā̀ (plural); ƙàshin (possessed-form)
+## 29. ƙato (adj)
+Source page: https://en.wiktionary.org/wiki/ƙato#Hausa
+1. huge, enormous
+Forms (2): ƙātùwā (feminine); ƙâttā (plural)
 
-## 30. laima (noun)
-Source page: https://en.wiktionary.org/wiki/laima#Hausa
-1. tent
-2. umbrella
-3. parachute
-4. shade
-5. dampness
-   - [Tatoeba #10877817, ecorralest101] Na bar laima ta a nan makon da ya gabata. / I left my umbrella here last week.
-Forms (2): laimōmī (plural); laimàr̃ (possessed-form)
+## 30. laita (noun)
+Source page: https://en.wiktionary.org/wiki/laita#Hausa
+1. lighter (for cigarettes)
+Forms (2): laitōcī (plural); laitàr̃ (possessed-form)
 
-## 31. liman (noun)
-Source page: https://en.wiktionary.org/wiki/liman#Hausa
-1. imam (Islam, lifestyle, religion)
-2. The equivalent of an imam in other religions; in Christianity, a pastor or priest.
-Forms (4): lī̀mā̀mai (plural); lī̀māmìn (possessed-form); limam (alternative); limamai (plural)
+## 31. linzami (noun)
+Source page: https://en.wiktionary.org/wiki/linzami#Hausa
+1. bridle
+2. triangular embroidery of the neck of a gown
+Forms (2): lìnzā̀mai (plural); lìnzāmìn (possessed-form)
 
-## 32. Litinin (noun)
-Source page: https://en.wiktionary.org/wiki/Litinin#Hausa
-1. Monday (day of the week)
-   - [Tatoeba #10825231, ecorralest101] Suna tattara shara a kowace Litinin. / They collect our garbage every Monday.
-   - [Tatoeba #10850290, ecorralest101] Ina buƙatar ɗaukar hutu ranan Litinin. / I need to take Monday off.
-   - [Tatoeba #10852728, ecorralest101] Zaka iya zuwa ranar Litinin maimakon. / You can come on Monday instead.
+## 32. littafi (noun)
+Source page: https://en.wiktionary.org/wiki/littafi#Hausa
+1. book
+   - Na karanta wannan littafin. / I read this book.
+   - [Tatoeba #10830762, ecorralest101] Ta rubuta littafi game da tsuntsaye. / She wrote a book about birds.
+   - [Tatoeba #10843029, ecorralest101] Ya rubuta littafi game da tsuntsaye. / He wrote a book about birds.
+   - [Tatoeba #10886919, ecorralest101] Wannan littafi yana da kyau ƙwarai! / This is a really good book!
+Forms (3): lìttàttàfai (plural); lìttàfai (plural); littāfìn (possessed-form)
 
-## 33. mai dāɖi (adj)
-Source page: https://en.wiktionary.org/wiki/mai_dāɖi#Hausa
-1. sweet (having a pleasant taste)
+## 33. maina (noun)
+Source page: https://en.wiktionary.org/wiki/maina#Hausa
+1. prince
+Forms (1): mainàn (possessed-form)
 
-## 34. mai ruwan lemo (noun)
-Source page: https://en.wiktionary.org/wiki/mai_ruwan_lemo#Hausa
-1. orange (colour)
+## 34. maiso (noun)
+Source page: https://en.wiktionary.org/wiki/maiso#Hausa
+1. unworked farm (agriculture, business, lifestyle)
+Forms (2): maisā̀yē (plural); maison (possessed-form)
 
-## 35. màsōrō (noun)
-Source page: https://en.wiktionary.org/wiki/màsōrō#Hausa
-1. black pepper (spice)
+## 35. ma sha Allahu (intj)
+Source page: https://en.wiktionary.org/wiki/ma_sha_Allahu#Hausa
+1. mashallah (God has willed it) (Islam, lifestyle, religion)
 
-## 36. nas (noun)
-Source page: https://en.wiktionary.org/wiki/nas#Hausa
-1. nurse
-Forms (1): nâs-nâs (plural)
+## 36. nasaba (noun)
+Source page: https://en.wiktionary.org/wiki/nasaba#Hausa
+1. familial relationship
+Forms (1): nasabàr̃ (possessed-form)
 
-## 37. nukus (noun)
-Source page: https://en.wiktionary.org/wiki/nukus#Hausa
-1. damp and mushy
+## 37. nun (noun, f)
+Source page: https://en.wiktionary.org/wiki/nun#Hausa
+1. nun (letter of the Arabic alphabet)
 
-## 38. sa'a (noun)
-Source page: https://en.wiktionary.org/wiki/sa'a#Hausa
-1. hour
-2. lucky moment, good luck
-3. agemate
-   - [Tatoeba #10850967, ecorralest101] Abokin ka yayi matukar sa'a. / Your friend is very lucky.
-   - [Tatoeba #10850966, ecorralest101] Sauran ba su yi sa'a ba. / The others weren't so lucky.
-   - [Tatoeba #10877571, ecorralest101] Mun yi sa'a matuƙa. / We've been very lucky.
-Forms (4): sā'ō'ī (plural); sā'àr̃ (possessed-form); sa'ō'ī (plural); sa'àn (possessed-form)
+## 38. sababi (noun)
+Source page: https://en.wiktionary.org/wiki/sababi#Hausa
+1. reason, cause
+2. argument, quarrel
+Forms (1): sabàbin (possessed-form)
 
-## 39. sadaki (noun)
-Source page: https://en.wiktionary.org/wiki/sadaki#Hausa
-1. bride price
-Forms (1): sàdâkin (possessed-form)
+## 39. sadin (noun)
+Source page: https://en.wiktionary.org/wiki/sadin#Hausa
+1. sardine
 
-## 40. safara (noun)
-Source page: https://en.wiktionary.org/wiki/safara#Hausa
-1. itinerant trading
-Forms (1): safar̃àr̃ (possessed-form)
+## 40. safe (adv)
+Source page: https://en.wiktionary.org/wiki/safe#Hausa
+1. in the morning
+   - [Tatoeba #10827062, ecorralest101] Da safe, tsuntsayen sun fara kuka. / In the morning, the birds started to sing.
+   - [Tatoeba #10863469, ecorralest101] Sai mun haɗu gobe da safe! / See you tomorrow morning!
+   - [Tatoeba #10813798, ecorralest101] Jiya da safe na ga Mr. Carter. / It was yesterday morning that I saw Mr Carter.
 
-## 41. sata (noun)
-Source page: https://en.wiktionary.org/wiki/sata#Hausa
-1. theft, robbery
-   - [Tatoeba #10827470, ecorralest101] An yankewa Betty hukunci a baya sabida sata. / Betty has a previous conviction for theft.
-   - [Tatoeba #10842603, ecorralest101] Ya so ne babban sata auto. / He's wanted for grand theft auto.
-   - [Tatoeba #10884018, ecorralest101] Shin ka san wanda aka samu da laifin sata? / Do you know anyone who's been a victim of identity theft?
-Forms (2): sā̀ce-sā̀ce (plural); sātàr̃ (possessed-form)
+## 41. satar (noun)
+Source page: https://en.wiktionary.org/wiki/satar#Hausa
+1. possessed form of sātā̀
 
-## 42. sila (noun)
-Source page: https://en.wiktionary.org/wiki/sila#Hausa
-1. cause
-Forms (1): silàr̃ (possessed-form)
+## 42. silin (noun)
+Source page: https://en.wiktionary.org/wiki/silin#Hausa
+1. ceiling
+   - [Tatoeba #10821474, ecorralest101] Ya rataye fitila daga silin. / He hung a lamp from the ceiling.
+   - [Tatoeba #10866032, ecorralest101] Ya maida idanunsa kan silin. / He focused his eyes on the ceiling.
+Forms (2): sīlī̀ (alternative); sili (alternative)
 
-## 43. soyayya (noun)
-Source page: https://en.wiktionary.org/wiki/soyayya#Hausa
-1. love, affection, romance
-   - [Tatoeba #10824569, ecorralest101] Akwai kyakkyawar dangantakar soyayya tsakanin su. / There is a strong bond of affection between them.
-   - [Tatoeba #10855812, ecorralest101] Me ya sa ka faɗa soyayya? / Why do fools fall in love?
-   - [Tatoeba #10872336, ecorralest101] Tana son soyayya ko wane lokaci. / She always wanted love.
-Forms (1): sṑyayyàr̃ (possessed-form)
+## 43. soye (noun)
+Source page: https://en.wiktionary.org/wiki/soye#Hausa
+1. pieces of fried meat
+Forms (1): sṑyen (possessed-form)
 
-## 44. shirka (noun)
-Source page: https://en.wiktionary.org/wiki/shirka#Hausa
-1. partnership
-2. polytheism, idolatry, shirk
-Forms (1): shir̃kàr̃ (possessed-form)
-
-## 45. shiru (noun)
+## 44. shiru (noun)
 Source page: https://en.wiktionary.org/wiki/shiru#Hausa
 1. silence
    - [Tatoeba #10834010, ecorralest101] An sami shiru na wasu lokuta. / For a few moments, there was complete silence.
@@ -261,28 +254,32 @@ Source page: https://en.wiktionary.org/wiki/shiru#Hausa
    - [Tatoeba #10840057, ecorralest101] Bai kamata ka wahala a dalilin yin ka shiru ba. / You don't need to suffer in silence.
 Forms (1): shirun (possessed-form)
 
-## 46. taakee (noun)
-Source page: https://en.wiktionary.org/wiki/taakee#Hausa
-1. rhythm
+## 45. shirwa (noun)
+Source page: https://en.wiktionary.org/wiki/shirwa#Hausa
+1. hawk, specifically the black kite
+Forms (2): shirwōwī (plural); shirwàn (possessed-form)
 
-## 47. tiƙis (noun)
-Source page: https://en.wiktionary.org/wiki/tiƙis#Hausa
-1. very tired, exhausted
+## 46. tabarau (noun)
+Source page: https://en.wiktionary.org/wiki/tabarau#Hausa
+1. eyeglasses
+Forms (1): tàbā̀ran (possessed-form)
 
-## 48. tulu (noun)
-Source page: https://en.wiktionary.org/wiki/tulu#Hausa
-1. A water pot with a narrow neck that is shaped like a bottle gourd.
-Forms (2): tūlunā̀ (plural); tū̀lun (possessed-form)
+## 47. tilas (noun)
+Source page: https://en.wiktionary.org/wiki/tilas#Hausa
+1. necessity
 
-## 49. tsit (noun)
-Source page: https://en.wiktionary.org/wiki/tsit#Hausa
-1. hushed, in silence
+## 48. tun (prep)
+Source page: https://en.wiktionary.org/wiki/tun#Hausa
+1. since, ever since
+   - [Tatoeba #10816521, ecorralest101] Ban yi aiki ba tun jiya. / I have not been busy since yesterday.
+   - [Tatoeba #10824945, ecorralest101] Ta kasance bebe tun daga haihuwa. / She has been dumb since birth.
+   - [Tatoeba #10840249, ecorralest101] Babu Wutar lantarki tun a safiyar yau. / The electricity has been off since this morning.
 
-## 50. wata (noun)
-Source page: https://en.wiktionary.org/wiki/wata#Hausa
-1. moon
-2. month
-   - [Tatoeba #10818118, ecorralest101] Ina jin daga mahaifiyata kowane wata. / I hear from my mother every month.
-   - [Tatoeba #10830811, ecorralest101] Za ta haifu wata mai zuwa. / She will give birth to a child next month.
-   - [Tatoeba #10878404, ecorralest101] Na ba da kaina wata daya. / I gave myself a month.
-Forms (2): wàtànnī (plural); watàn (possessed-form)
+## 49. tsittsige (noun)
+Source page: https://en.wiktionary.org/wiki/tsittsige#Hausa
+1. A small tree stump
+Forms (2): tsìgā̀tsìgai (plural); tsittsigèn (possessed-form)
+
+## 50. watsal-watsal (noun)
+Source page: https://en.wiktionary.org/wiki/watsal-watsal#Hausa
+1. wriggling, squirming, roiling

@@ -57,11 +57,10 @@ Source page: https://en.wiktionary.org/wiki/𒂁𒀀𒊏𒀭𒌌#Sumerian
 Source page: https://en.wiktionary.org/wiki/𒂉#Sumerian
 1. to sit
 2. (compound verb verbal element)
-3. to sit, plural stem of tuš⟦to sit (down)⟧
-4. to dwell
-5. (to be) inactive
-6. to seat
-7. to fart
+3. to dwell
+4. (to be) inactive
+5. to seat
+6. to fart
 
 ## 13. 𒂍𒊮𒁀 (noun)
 Source page: https://en.wiktionary.org/wiki/𒂍𒊮𒁀#Sumerian
