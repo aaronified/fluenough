@@ -1,0 +1,24 @@
+schema: 1
+id: "ml-grammar-while"
+part: "core"
+kind: "grammar"
+language: { code: "ml", iso639_3: "mal", name: "Malayalam", script: "malayalam", tts: "ml-IN", icon: "മ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["while"]
+  entries:
+    - lemma: "പാചകത്തിനിടെ അവളുടെ കൈയ്ക്ക് ചെറുതായി പൊള്ളലേറ്റു"
+      key: "burn"
+      reading: "pācakattiniṭe avaḷuṭe kaiykk ceṟutāyi poḷḷalēṟṟu"
+      forms:
+        "while": "പാചകത്തിനിടെ"
+      readings:
+        "while": "pācakattiniṭe"
+    - lemma: "വോളിബോൾ കളിക്കുന്നതിനിടെ എന്റെ വിരൽ ഉളുക്കി"
+      key: "sprain"
+      reading: "vōḷibōḷ kaḷikkunnatiniṭe enṟe viral uḷukki"
+      forms:
+        "while": "കളിക്കുന്നതിനിടെ"
+      readings:
+        "while": "kaḷikkunnatiniṭe"
