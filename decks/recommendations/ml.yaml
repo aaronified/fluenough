@@ -8,20 +8,6 @@ id: "recommendations-ml"
 language: "ml"
 license: "CC-BY-SA-4.0"
 recommendations:
-  # https://en.wikipedia.org/wiki/Nirmalyam and https://www.wikidata.org/wiki/Q7040062, read 2026-12-16
-  - id: "ml-rec-nirmalyam"
-    medium: "film"
-    title: { text: "നിർമ്മാല്യം", reading: "nirmmālyaṁ" }
-    creator: ["ml-m-t-vasudevan-nair"]
-    year: 1973
-    level: "B1"
-    wikidata: "Q7040062"
-    briefing: { en: "A 1973 film written and directed by M. T. Vasudevan Nair in his directorial debut. It follows an oracle of a neglected village temple and the family who depend on the temple." }
-    questions:
-      - { id: "q1", prompt: { en: "What does the oracle's son Appu try to sell to a pawn seller?" }, options: { en: ["The holy sword", "The family's house", "The temple bell"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What outbreak makes the villagers serious about the temple and its rituals?" }, options: { en: ["A cholera outbreak", "A smallpox outbreak", "A flood"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "How does the film end?" }, options: { en: ["The oracle leaves the village for good", "The temple is rebuilt and the festival ends happily", "The oracle dances before the goddess and strikes his forehead with the sacred sword until he falls dead"] }, answer: 3 }
-    tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Thampu and https://www.wikidata.org/wiki/Q7710057, read 2026-12-16
   - id: "ml-rec-thampu"
     medium: "film"
@@ -94,20 +80,6 @@ recommendations:
       - { id: "q1", prompt: { en: "What is Sreedharan Nair's job?" }, options: { en: ["He is a fisherman", "He is a doctor", "He is a teacher"] }, answer: 3 }
       - { id: "q2", prompt: { en: "Who wrote the story the film is based on?" }, options: { en: ["Uroob", "Basheer", "Thakazhi"] }, answer: 1 }
       - { id: "q3", prompt: { en: "What was special about the film's win at the 2nd National Film Awards?" }, options: { en: ["It won every category", "It was the first South Indian film to win the award", "It was the first film in colour"] }, answer: 2 }
-    tags: ["unreviewed"]
-  # https://en.wikipedia.org/wiki/Thoovanathumbikal and https://www.wikidata.org/wiki/Q7796009, read 2026-12-16
-  - id: "ml-rec-thoovanathumbikal"
-    medium: "film"
-    title: { text: "തൂവാനത്തുമ്പികൾ", reading: "tūvānattumpikaḷ" }
-    creator: ["ml-padmarajan"]
-    year: 1987
-    level: "B1"
-    wikidata: "Q7796009"
-    briefing: { en: "A 1987 romantic drama written and directed by P. Padmarajan, based partly on his own novel Udakappola. It follows a man who lives a dual life, in town and in his village, and falls in love with two women." }
-    questions:
-      - { id: "q1", prompt: { en: "Which two women is Jayakrishnan torn between?" }, options: { en: ["Clara and Radha", "Sita and Kalyani", "Neeli and Karuthamma"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "From which place does Jayakrishnan's aristocratic family come?" }, options: { en: ["Mysore", "Thrissur", "Palakkad"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What is the letter he writes at Thangal's request made to look like?" }, options: { en: ["A love letter from Radha", "A job offer from a bank", "An invitation from a mother superior to a Christian monastery"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Anantaram and https://www.wikidata.org/wiki/Q4751457, read 2026-12-16
   - id: "ml-rec-anantaram"
