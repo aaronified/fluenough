@@ -36,7 +36,8 @@ def main(argv: list[str]) -> int:
     req = urllib.request.Request(args.url, headers={"User-Agent": USER_AGENT})
     needles = (f'"lang_code": "{args.lang_code}"'.encode(), f'"lang_code":"{args.lang_code}"'.encode())
     kept = 0
-    with urllib.request.urlopen(req, timeout=120) as r, open(args.out, "wb") as out:
+    tmp = args.out + ".part"
+    with urllib.request.urlopen(req, timeout=120) as r, open(tmp, "wb") as out:
         modified = r.headers.get("Last-Modified")
         for line in gzip.GzipFile(fileobj=r):
             if any(n in line for n in needles):
@@ -44,7 +45,8 @@ def main(argv: list[str]) -> int:
                 kept += 1
     if modified:
         t = calendar.timegm(email.utils.parsedate(modified))
-        os.utime(args.out, (t, t))
+        os.utime(tmp, (t, t))
+    os.replace(tmp, args.out)       # a cut connection raises above and leaves no output file
     print(f"rawfilter {args.lang_code}: {kept} lines, dump of {modified}")
     return 0
 

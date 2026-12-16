@@ -82,7 +82,7 @@ def read_translations(source: str, lang_code: str):
         for t in r.get("translations") or []:
             if isinstance(t, dict) and t.get("lang_code") == lang_code and isinstance(t.get("word"), str):
                 yield {"w": t["word"], "en": r.get("word"), "pos": r.get("pos"),
-                       "sense": t.get("sense"), "tags": t.get("tags"), "src_lang": "en"}
+                       "sense": t.get("sense"), "tags": [*(t.get("tags") or []), *(t.get("raw_tags") or [])], "src_lang": "en"}
 
 
 def own_words(extract: Path) -> set[str]:
@@ -130,7 +130,7 @@ def build(cfg: dict, rows, have: set[str]) -> tuple[list[dict], dict]:
         if len(w.split()) > MAX_WORDS_IN_HEADWORD or not dl.script_ok(w, cfg):
             skip["headword not wholly in the script, or too long"] += 1
             continue
-        if dl.dropped_tags(r.get("tags"), drop):
+        if dl.dropped_tags([*(r.get("tags") or []), r.get("sense") or ""], drop):
             skip["translation tagged with a dropped tag"] += 1
             continue
         if blocker.reason(en, "tr"):

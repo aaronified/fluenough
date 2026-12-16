@@ -67,12 +67,15 @@ def read_lexemes(source: str, lemma_code: str):
 
 def own_words(extract: Path | None) -> set[str]:
     out: set[str] = set()
-    if extract and extract.is_file():
-        for rec in dl.read_jsonl_gz(extract):
+    # Also the words the translation step took (its file sits beside the extract).
+    for f in (extract, extract.with_name("translations.jsonl.gz") if extract else None):
+        if not (f and f.is_file()):
+            continue
+        for rec in dl.read_jsonl_gz(f):
             out.add(dl.nfc(rec.get("word", "")))
-            for f in rec.get("forms") or []:
-                if isinstance(f, dict) and isinstance(f.get("form"), str):
-                    out.add(dl.nfc(f["form"]))
+            for fm in rec.get("forms") or []:
+                if isinstance(fm, dict) and isinstance(fm.get("form"), str):
+                    out.add(dl.nfc(fm["form"]))
     return out
 
 

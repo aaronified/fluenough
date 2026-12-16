@@ -155,8 +155,10 @@ def check_entry(e: dict, cfg: dict, err: Errors, *, packed: bool, sources: set[s
         err.add(f"{where}: hf must be a list of text")
     if "sr" in e and not (isinstance(e["sr"], str) and e["sr"] and e.get("src") == "d"):
         err.add(f"{where}: sr must be a lexeme id on an entry with src d")
-    if "src" in e and e["src"] not in sources - {"t"}:
-        err.add(f"{where}: src {e['src']!r} is not a source of this pack")
+    if "src" in e and not (isinstance(e["src"], str) and e["src"] in {"x", "d"} & sources):
+        err.add(f"{where}: src must be x or d and a source of this pack")
+    if e.get("src") == "d" and "sr" not in e:
+        err.add(f"{where}: src d needs sr (the lexeme id)")
     senses = e.get("s")
     if not isinstance(senses, list) or not senses:
         err.add(f"{where}: needs at least one sense with a gloss")

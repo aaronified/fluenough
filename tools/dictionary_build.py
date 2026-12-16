@@ -216,13 +216,13 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                       "via": "translations of English entries, raw wiktextract (kaikki.org)",
                       "licence": xs["licence"], "licence_url": xs["licence_url"],
                       "url": xs["url"], "page_url": xs["page_url"],
-                      "dump": wsrc.get("date"), "adapted": True}
+                      "dump": xs.get("dump_date") or wsrc.get("date"), "adapted": True}
     ls = cfg["sources"].get("lexemes")
     if ls and any(e.get("src") == "d" for e in entries):
         table["d"] = {"name": "Wikidata lexemes", "via": "Wikidata lexeme dump (wikidata.org)",
                       "licence": ls["licence"], "licence_url": ls["licence_url"],
                       "url": ls["url"], "page_url": ls["page_url"],
-                      "dump": wsrc.get("date"), "adapted": True}
+                      "dump": ls.get("dump_date") or wsrc.get("date"), "adapted": True}
     manifest = {
         "format": dl.FORMAT_VERSION, "language": cfg["language"], "name": cfg["name"],
         "version": wsrc.get("date"), "state": "complete", "reviewed": False,
@@ -313,15 +313,15 @@ def notice(cfg: dict, m: dict, engine_pron: bool = True) -> str:
                  f"English meaning are taken from that table (licensed {x['licence']}, "
                  f"{x['licence_url']}; raw wiktextract data via kaikki.org, {x['url']}, dump of "
                  f"{x['dump']}); the first gloss of each sense is the title of the English page "
-                 f"(`{x['page_url']}` with it for `{{title}}`). They carry no forms or examples of their "
-                 f"own. Nothing was typed or composed.\n")
+                 f"(`{x['page_url']}` with it for `{{title}}`). They carry no forms or examples from the "
+                 f"source (Tatoeba sentences may be linked). Nothing was typed or composed.\n")
     d = m["sources"].get("d")
     if d:
         xtext += (f"* **Wikidata lexemes** (https://www.wikidata.org/), released under {d['licence']} "
                   f"({d['licence_url']}), from the lexeme dump ({d['url']}). Entries marked `src: \"d\"` "
                   f"take headword, part of speech, English glosses and (`rd`) the Latin-letter "
                   f"transliteration from a lexeme; its page is `{d['page_url']}` with the entry's `sr` "
-                  f"(the lexeme id) for `{{id}}`. They carry no forms or examples of their own. "
+                  f"(the lexeme id) for `{{id}}`. They carry no forms or examples from the source (Tatoeba sentences may be linked). "
                   f"Nothing was typed or composed.\n")
     return f"""# {cfg['name']} dictionary pack: notice
 
@@ -338,7 +338,7 @@ the credits below.
   Wiktionary's pages as extracted by wiktextract and published by kaikki.org
   ({w['url']}), dump of {w['dump']}. The entries were shortened, filtered and
   re-arranged by the tools in `tools/dictionary_*.py` of the Fluenough
-  repository; no entry was written or edited by hand. Each entry's page is
+  repository; no entry was written or edited by hand. Each entry without `src` has its page at
   `{w['page_url']}` with the headword for `{{title}}`; the page history there
   lists its authors.
 {xtext}{tatoeba}{pron}
