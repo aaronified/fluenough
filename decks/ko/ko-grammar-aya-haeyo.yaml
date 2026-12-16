@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entries -어야 하다 (-eoya hada), -아야 하다 (-aya hada) and the conjugation tables of the verbs (the conditional -어야 form) and of 하다. Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-aya-haeyo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["aya", "haeyo"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "aya": "가야"
+        "haeyo": "가야 해요"
+      readings:
+        "aya": "gaya"
+        "haeyo": "gaya haeyo"
+      ipas:
+        "aya": "kaja"
+        "haeyo": "kaja hejo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "aya": "와야"
+        "haeyo": "와야 해요"
+      readings:
+        "aya": "waya"
+        "haeyo": "waya haeyo"
+      ipas:
+        "aya": "waja"
+        "haeyo": "waja hejo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "aya": "봐야"
+        "haeyo": "봐야 해요"
+      readings:
+        "aya": "bwaya"
+        "haeyo": "bwaya haeyo"
+      ipas:
+        "aya": "pwaja"
+        "haeyo": "pwaja hejo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "aya": "사야"
+        "haeyo": "사야 해요"
+      readings:
+        "aya": "saya"
+        "haeyo": "saya haeyo"
+      ipas:
+        "aya": "saja"
+        "haeyo": "saja hejo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "aya": "자야"
+        "haeyo": "자야 해요"
+      readings:
+        "aya": "jaya"
+        "haeyo": "jaya haeyo"
+      ipas:
+        "aya": "tɕaja"
+        "haeyo": "tɕaja hejo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "aya": "먹어야"
+        "haeyo": "먹어야 해요"
+      readings:
+        "aya": "meogeoya"
+        "haeyo": "meogeoya haeyo"
+      ipas:
+        "aya": "mʌkʌja"
+        "haeyo": "mʌkʌja hejo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "aya": "읽어야"
+        "haeyo": "읽어야 해요"
+      readings:
+        "aya": "ilgeoya"
+        "haeyo": "ilgeoya haeyo"
+      ipas:
+        "aya": "ilkʌja"
+        "haeyo": "ilkʌja hejo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "aya": "앉아야"
+        "haeyo": "앉아야 해요"
+      readings:
+        "aya": "anjaya"
+        "haeyo": "anjaya haeyo"
+      ipas:
+        "aya": "antɕaja"
+        "haeyo": "antɕaja hejo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "aya": "찾아야"
+        "haeyo": "찾아야 해요"
+      readings:
+        "aya": "chajaya"
+        "haeyo": "chajaya haeyo"
+      ipas:
+        "aya": "tɕʰatɕaja"
+        "haeyo": "tɕʰatɕaja hejo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "aya": "입어야"
+        "haeyo": "입어야 해요"
+      readings:
+        "aya": "ibeoya"
+        "haeyo": "ibeoya haeyo"
+      ipas:
+        "aya": "ipʌja"
+        "haeyo": "ipʌja hejo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "aya": "마셔야"
+        "haeyo": "마셔야 해요"
+      readings:
+        "aya": "masyeoya"
+        "haeyo": "masyeoya haeyo"
+      ipas:
+        "aya": "masjʌja"
+        "haeyo": "masjʌja hejo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "aya": "쉬어야"
+        "haeyo": "쉬어야 해요"
+      readings:
+        "aya": "swieoya"
+        "haeyo": "swieoya haeyo"
+      ipas:
+        "aya": "swiʌja"
+        "haeyo": "swiʌja hejo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "aya": "기다려야"
+        "haeyo": "기다려야 해요"
+      readings:
+        "aya": "gidaryeoya"
+        "haeyo": "gidaryeoya haeyo"
+      ipas:
+        "aya": "kitaɾjʌja"
+        "haeyo": "kitaɾjʌja hejo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "aya": "공부해야"
+        "haeyo": "공부해야 해요"
+      readings:
+        "aya": "gongbuhaeya"
+        "haeyo": "gongbuhaeya haeyo"
+      ipas:
+        "aya": "koŋpuheja"
+        "haeyo": "koŋpuheja hejo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "aya": "일해야"
+        "haeyo": "일해야 해요"
+      readings:
+        "aya": "ilhaeya"
+        "haeyo": "ilhaeya haeyo"
+      ipas:
+        "aya": "ilheja"
+        "haeyo": "ilheja hejo"

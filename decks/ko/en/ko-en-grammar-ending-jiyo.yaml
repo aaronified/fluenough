@@ -1,0 +1,33 @@
+schema: 1
+id: "ko-en-grammar-ending-jiyo"
+kind: "layer"
+core: "ko-grammar-ending-jiyo"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "-지요 (-jiyo)/-죠 (-jyo): right?, of course"
+description: "15 verbs with the forms this lesson teaches. Sources: the en.wiktionary.org entries -지요 (-jiyo), -지 (-ji) and -요 (-yo) and the conjugation tables of the verbs. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "-지요 (-jiyo)/-죠 (-jyo): right?, of course"
+  slot_name: "form"
+  slots:
+    "ji": "the stem with -지 (-ji)"
+    "jiyo": "the stem with -지요 (-jiyo)"
+    "jyo": "the stem with the short form -죠 (-jyo)"
+  entries:
+    "gada": "to go"
+    "oda": "to come (to move towards the speaker)"
+    "boda": "to see, to look at, to watch (to perceive with the eyes)"
+    "sada": "to buy, to purchase"
+    "jada": "to sleep"
+    "meokda": "to eat, drink, have, consume (food or liquid)"
+    "ikda": "to read"
+    "anda": "to sit, to squat"
+    "chatda": "to search, to look for"
+    "ipda": "to wear, to put on (clothes)"
+    "masida": "to drink"
+    "swida": "to rest, to break, to relax, to take a rest"
+    "gidarida": "to wait for, to await"
+    "gongbuhada": "to study"
+    "ilhada": "to work, to do one's job; to labor"
+  notes: "Wiktionary's entry -지요 (-jiyo) says \"See -지 and -요\" and gives -죠 (-jyo) as its alternative form. Its sentence-final sense of -지 (-ji) is, in the intimate style, \"a general-purpose sentence-final suffix with a more affirmative sense\": in a statement it \"strongly affirms that something is the case\", and in a question it asks for confirmation, \"right?\". Its examples include 터키가 원래 오스만이었지요? (teokiga wollae oseumanieotjiyo) \"Turkey was originally the Ottomans, right?\" Wiktionary's entries also give 물론이지요 (mullonijiyo) \"Sure\" and, under 킬로 (killo), 쇠고기 일 킬로에 얼마나 하죠? (soegogi il killoe eolmana hajyo) \"How much is the beef per kilo?\" The stem of each verb is its Wiktionary table's -고 (-go) form without 고."

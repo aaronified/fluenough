@@ -1,0 +1,30 @@
+schema: 1
+id: "ko-en-grammar-mot-negation"
+kind: "layer"
+core: "ko-grammar-mot-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "못 (mot): cannot"
+description: "13 verbs with the forms this lesson teaches. Sources: the en.wiktionary.org entry 못 (mot) and the conjugation tables of the verbs. Verbs ending in 하다 (hada) are left out because no source read gives their form with 못 (mot). Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "못 (mot): cannot"
+  slot_name: "form"
+  slots:
+    "polite": "the polite present"
+    "cannot": "\"cannot ...\": 못 (mot), then the polite present"
+  entries:
+    "gada": "to go"
+    "oda": "to come (to move towards the speaker)"
+    "boda": "to see, to look at, to watch (to perceive with the eyes)"
+    "sada": "to buy, to purchase"
+    "jada": "to sleep"
+    "meokda": "to eat, drink, have, consume (food or liquid)"
+    "ikda": "to read"
+    "anda": "to sit, to squat"
+    "chatda": "to search, to look for"
+    "ipda": "to wear, to put on (clothes)"
+    "masida": "to drink"
+    "swida": "to rest, to break, to relax, to take a rest"
+    "gidarida": "to wait for, to await"
+  notes: "Wiktionary's adverb 못 (mot) means \"cannot\" and its example is 나 오늘 못 가 (na oneul mot ga) \"I can't go today.\"; it also means \"poorly\". Wikipedia's Korean grammar page says that negation with 못 (mot) and -지 못하다 (-ji motada) \"signifies the absence of ability. It may imply that the agent could not act even if the agent intended to do so\", unlike 안 (an), which signifies the absence of volition. 못 (mot) goes straight before the verb, which stays in its polite present form copied from Wiktionary's table. Compare -을 수 없다 (-eul su eopda), which Wiktionary gives as a synonym."

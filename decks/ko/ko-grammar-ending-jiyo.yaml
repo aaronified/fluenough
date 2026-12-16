@@ -1,0 +1,251 @@
+# Sources read: the en.wiktionary.org entries -지요 (-jiyo; alternative -죠 -jyo), -지 (-ji) and -요 (-yo) and the conjugation tables of the verbs (the stem is the -고 form without 고). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-ending-jiyo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ji", "jiyo", "jyo"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "ji": "가지"
+        "jiyo": "가지요"
+        "jyo": "가죠"
+      readings:
+        "ji": "gaji"
+        "jiyo": "gajiyo"
+        "jyo": "gajyo"
+      ipas:
+        "ji": "katɕi"
+        "jiyo": "katɕijo"
+        "jyo": "katɕjo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "ji": "오지"
+        "jiyo": "오지요"
+        "jyo": "오죠"
+      readings:
+        "ji": "oji"
+        "jiyo": "ojiyo"
+        "jyo": "ojyo"
+      ipas:
+        "ji": "otɕi"
+        "jiyo": "otɕijo"
+        "jyo": "otɕjo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "ji": "보지"
+        "jiyo": "보지요"
+        "jyo": "보죠"
+      readings:
+        "ji": "boji"
+        "jiyo": "bojiyo"
+        "jyo": "bojyo"
+      ipas:
+        "ji": "potɕi"
+        "jiyo": "potɕijo"
+        "jyo": "potɕjo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "ji": "사지"
+        "jiyo": "사지요"
+        "jyo": "사죠"
+      readings:
+        "ji": "saji"
+        "jiyo": "sajiyo"
+        "jyo": "sajyo"
+      ipas:
+        "ji": "satɕi"
+        "jiyo": "satɕijo"
+        "jyo": "satɕjo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "ji": "자지"
+        "jiyo": "자지요"
+        "jyo": "자죠"
+      readings:
+        "ji": "jaji"
+        "jiyo": "jajiyo"
+        "jyo": "jajyo"
+      ipas:
+        "ji": "tɕatɕi"
+        "jiyo": "tɕatɕijo"
+        "jyo": "tɕatɕjo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "ji": "먹지"
+        "jiyo": "먹지요"
+        "jyo": "먹죠"
+      readings:
+        "ji": "meokji"
+        "jiyo": "meokjiyo"
+        "jyo": "meokjyo"
+      ipas:
+        "ji": "mʌkt͈ɕi"
+        "jiyo": "mʌkt͈ɕijo"
+        "jyo": "mʌkt͈ɕjo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "ji": "읽지"
+        "jiyo": "읽지요"
+        "jyo": "읽죠"
+      readings:
+        "ji": "ikji"
+        "jiyo": "ikjiyo"
+        "jyo": "ikjyo"
+      ipas:
+        "ji": "ikt͈ɕi"
+        "jiyo": "ikt͈ɕijo"
+        "jyo": "ikt͈ɕjo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "ji": "앉지"
+        "jiyo": "앉지요"
+        "jyo": "앉죠"
+      readings:
+        "ji": "anji"
+        "jiyo": "anjiyo"
+        "jyo": "anjyo"
+      ipas:
+        "ji": "antɕi"
+        "jiyo": "antɕijo"
+        "jyo": "antɕjo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "ji": "찾지"
+        "jiyo": "찾지요"
+        "jyo": "찾죠"
+      readings:
+        "ji": "chatji"
+        "jiyo": "chatjiyo"
+        "jyo": "chatjyo"
+      ipas:
+        "ji": "tɕʰatt͈ɕi"
+        "jiyo": "tɕʰatt͈ɕijo"
+        "jyo": "tɕʰatt͈ɕjo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "ji": "입지"
+        "jiyo": "입지요"
+        "jyo": "입죠"
+      readings:
+        "ji": "ipji"
+        "jiyo": "ipjiyo"
+        "jyo": "ipjyo"
+      ipas:
+        "ji": "ipt͈ɕi"
+        "jiyo": "ipt͈ɕijo"
+        "jyo": "ipt͈ɕjo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "ji": "마시지"
+        "jiyo": "마시지요"
+        "jyo": "마시죠"
+      readings:
+        "ji": "masiji"
+        "jiyo": "masijiyo"
+        "jyo": "masijyo"
+      ipas:
+        "ji": "masitɕi"
+        "jiyo": "masitɕijo"
+        "jyo": "masitɕjo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "ji": "쉬지"
+        "jiyo": "쉬지요"
+        "jyo": "쉬죠"
+      readings:
+        "ji": "swiji"
+        "jiyo": "swijiyo"
+        "jyo": "swijyo"
+      ipas:
+        "ji": "switɕi"
+        "jiyo": "switɕijo"
+        "jyo": "switɕjo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "ji": "기다리지"
+        "jiyo": "기다리지요"
+        "jyo": "기다리죠"
+      readings:
+        "ji": "gidariji"
+        "jiyo": "gidarijiyo"
+        "jyo": "gidarijyo"
+      ipas:
+        "ji": "kitaɾitɕi"
+        "jiyo": "kitaɾitɕijo"
+        "jyo": "kitaɾitɕjo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "ji": "공부하지"
+        "jiyo": "공부하지요"
+        "jyo": "공부하죠"
+      readings:
+        "ji": "gongbuhaji"
+        "jiyo": "gongbuhajiyo"
+        "jyo": "gongbuhajyo"
+      ipas:
+        "ji": "koŋpuhatɕi"
+        "jiyo": "koŋpuhatɕijo"
+        "jyo": "koŋpuhatɕjo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "ji": "일하지"
+        "jiyo": "일하지요"
+        "jyo": "일하죠"
+      readings:
+        "ji": "ilhaji"
+        "jiyo": "ilhajiyo"
+        "jyo": "ilhajyo"
+      ipas:
+        "ji": "ilhatɕi"
+        "jiyo": "ilhatɕijo"
+        "jyo": "ilhatɕjo"

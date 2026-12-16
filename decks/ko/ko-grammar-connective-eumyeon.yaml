@@ -1,0 +1,161 @@
+# Sources read: the en.wiktionary.org entries -으면 (-eumyeon) and -면 (-myeon) and the conjugation tables of the verbs (the conditional form). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-connective-eumyeon"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["if"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "if": "가면"
+      readings:
+        "if": "gamyeon"
+      ipas:
+        "if": "kamjʌn"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "if": "오면"
+      readings:
+        "if": "omyeon"
+      ipas:
+        "if": "omjʌn"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "if": "보면"
+      readings:
+        "if": "bomyeon"
+      ipas:
+        "if": "pomjʌn"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "if": "사면"
+      readings:
+        "if": "samyeon"
+      ipas:
+        "if": "samjʌn"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "if": "자면"
+      readings:
+        "if": "jamyeon"
+      ipas:
+        "if": "tɕamjʌn"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "if": "먹으면"
+      readings:
+        "if": "meogeumyeon"
+      ipas:
+        "if": "mʌkɯmjʌn"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "if": "읽으면"
+      readings:
+        "if": "ilgeumyeon"
+      ipas:
+        "if": "ilkɯmjʌn"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "if": "앉으면"
+      readings:
+        "if": "anjeumyeon"
+      ipas:
+        "if": "antɕɯmjʌn"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "if": "찾으면"
+      readings:
+        "if": "chajeumyeon"
+      ipas:
+        "if": "tɕʰatɕɯmjʌn"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "if": "입으면"
+      readings:
+        "if": "ibeumyeon"
+      ipas:
+        "if": "ipɯmjʌn"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "if": "마시면"
+      readings:
+        "if": "masimyeon"
+      ipas:
+        "if": "masimjʌn"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "if": "쉬면"
+      readings:
+        "if": "swimyeon"
+      ipas:
+        "if": "swimjʌn"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "if": "기다리면"
+      readings:
+        "if": "gidarimyeon"
+      ipas:
+        "if": "kitaɾimjʌn"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "if": "공부하면"
+      readings:
+        "if": "gongbuhamyeon"
+      ipas:
+        "if": "koŋpuhamjʌn"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "if": "일하면"
+      readings:
+        "if": "ilhamyeon"
+      ipas:
+        "if": "ilhamjʌn"

@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entry 제일 (jeil, the adverb) and the conjugation tables of the adjectives. Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-jeil"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["polite", "most"]
+  entries:
+    - lemma: "예쁘다"
+      key: "yeppeuda"
+      reading: "yeppeuda"
+      ipa: "jep͈ɯta"
+      forms:
+        "polite": "예뻐요"
+        "most": "제일 예뻐요"
+      readings:
+        "polite": "yeppeoyo"
+        "most": "jeil yeppeoyo"
+      ipas:
+        "polite": "jep͈ʌjo"
+        "most": "tɕeil jep͈ʌjo"
+    - lemma: "크다"
+      key: "keuda"
+      reading: "keuda"
+      ipa: "kʰɯta"
+      forms:
+        "polite": "커요"
+        "most": "제일 커요"
+      readings:
+        "polite": "keoyo"
+        "most": "jeil keoyo"
+      ipas:
+        "polite": "kʰʌjo"
+        "most": "tɕeil kʰʌjo"
+    - lemma: "작다"
+      key: "jakda"
+      reading: "jakda"
+      ipa: "tɕakt͈a"
+      forms:
+        "polite": "작아요"
+        "most": "제일 작아요"
+      readings:
+        "polite": "jagayo"
+        "most": "jeil jagayo"
+      ipas:
+        "polite": "tɕakajo"
+        "most": "tɕeil tɕakajo"
+    - lemma: "좋다"
+      key: "jota"
+      reading: "jota"
+      ipa: "tɕotʰa"
+      forms:
+        "polite": "좋아요"
+        "most": "제일 좋아요"
+      readings:
+        "polite": "joayo"
+        "most": "jeil joayo"
+      ipas:
+        "polite": "tɕoajo"
+        "most": "tɕeil tɕoajo"
+    - lemma: "많다"
+      key: "manta"
+      reading: "manta"
+      ipa: "mantʰa"
+      forms:
+        "polite": "많아요"
+        "most": "제일 많아요"
+      readings:
+        "polite": "manayo"
+        "most": "jeil manayo"
+      ipas:
+        "polite": "manajo"
+        "most": "tɕeil manajo"
+    - lemma: "적다"
+      key: "jeokda"
+      reading: "jeokda"
+      ipa: "tɕʌkt͈a"
+      forms:
+        "polite": "적어요"
+        "most": "제일 적어요"
+      readings:
+        "polite": "jeogeoyo"
+        "most": "jeil jeogeoyo"
+      ipas:
+        "polite": "tɕʌkʌjo"
+        "most": "tɕeil tɕʌkʌjo"
+    - lemma: "맑다"
+      key: "makda"
+      reading: "makda"
+      ipa: "makt͈a"
+      forms:
+        "polite": "맑아요"
+        "most": "제일 맑아요"
+      readings:
+        "polite": "malgayo"
+        "most": "jeil malgayo"
+      ipas:
+        "polite": "malkajo"
+        "most": "tɕeil malkajo"
+    - lemma: "깊다"
+      key: "gipda"
+      reading: "gipda"
+      ipa: "kipt͈a"
+      forms:
+        "polite": "깊어요"
+        "most": "제일 깊어요"
+      readings:
+        "polite": "gipeoyo"
+        "most": "jeil gipeoyo"
+      ipas:
+        "polite": "kipʰʌjo"
+        "most": "tɕeil kipʰʌjo"
+    - lemma: "넓다"
+      key: "neolda"
+      reading: "neolda"
+      ipa: "nʌlta"
+      forms:
+        "polite": "넓어요"
+        "most": "제일 넓어요"
+      readings:
+        "polite": "neolbeoyo"
+        "most": "jeil neolbeoyo"
+      ipas:
+        "polite": "nʌlpʌjo"
+        "most": "tɕeil nʌlpʌjo"
+    - lemma: "좁다"
+      key: "jopda"
+      reading: "jopda"
+      ipa: "tɕopt͈a"
+      forms:
+        "polite": "좁아요"
+        "most": "제일 좁아요"
+      readings:
+        "polite": "jobayo"
+        "most": "jeil jobayo"
+      ipas:
+        "polite": "tɕopajo"
+        "most": "tɕeil tɕopajo"
+    - lemma: "깨끗하다"
+      key: "kkaekkeutada"
+      reading: "kkaekkeutada"
+      ipa: "k͈ek͈ɯtʰata"
+      forms:
+        "polite": "깨끗해요"
+        "most": "제일 깨끗해요"
+      readings:
+        "polite": "kkaekkeutaeyo"
+        "most": "jeil kkaekkeutaeyo"
+      ipas:
+        "polite": "k͈ek͈ɯtʰejo"
+        "most": "tɕeil k͈ek͈ɯtʰejo"
+    - lemma: "조용하다"
+      key: "joyonghada"
+      reading: "joyonghada"
+      ipa: "tɕojoŋhata"
+      forms:
+        "polite": "조용해요"
+        "most": "제일 조용해요"
+      readings:
+        "polite": "joyonghaeyo"
+        "most": "jeil joyonghaeyo"
+      ipas:
+        "polite": "tɕojoŋhejo"
+        "most": "tɕeil tɕojoŋhejo"
+    - lemma: "따뜻하다"
+      key: "ttatteutada"
+      reading: "ttatteutada"
+      ipa: "t͈at͈ɯtʰata"
+      forms:
+        "polite": "따뜻해요"
+        "most": "제일 따뜻해요"
+      readings:
+        "polite": "ttatteutaeyo"
+        "most": "jeil ttatteutaeyo"
+      ipas:
+        "polite": "t͈at͈ɯtʰejo"
+        "most": "tɕeil t͈at͈ɯtʰejo"
+    - lemma: "시원하다"
+      key: "siwonhada"
+      reading: "siwonhada"
+      ipa: "siwʌnhata"
+      forms:
+        "polite": "시원해요"
+        "most": "제일 시원해요"
+      readings:
+        "polite": "siwonhaeyo"
+        "most": "jeil siwonhaeyo"
+      ipas:
+        "polite": "siwʌnhejo"
+        "most": "tɕeil siwʌnhejo"
+    - lemma: "길다"
+      key: "gilda"
+      reading: "gilda"
+      ipa: "kilta"
+      forms:
+        "polite": "길어요"
+        "most": "제일 길어요"
+      readings:
+        "polite": "gireoyo"
+        "most": "jeil gireoyo"
+      ipas:
+        "polite": "kiɾʌjo"
+        "most": "tɕeil kiɾʌjo"

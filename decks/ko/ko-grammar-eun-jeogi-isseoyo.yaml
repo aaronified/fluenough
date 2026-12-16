@@ -1,0 +1,251 @@
+# Sources read: the en.wiktionary.org entries 적 (jeok, the dependent noun "time, occurrence, experience") and 보다 (boda, the auxiliary "to experience") and the conjugation tables of the verbs and of 있다 and 없다. Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-eun-jeogi-isseoyo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["det", "have", "never"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "det": "간"
+        "have": "간 적이 있어요"
+        "never": "간 적이 없어요"
+      readings:
+        "det": "gan"
+        "have": "gan jeogi isseoyo"
+        "never": "gan jeogi eopseoyo"
+      ipas:
+        "det": "kan"
+        "have": "kan tɕʌki is͈ʌjo"
+        "never": "kan tɕʌki ʌps͈ʌjo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "det": "온"
+        "have": "온 적이 있어요"
+        "never": "온 적이 없어요"
+      readings:
+        "det": "on"
+        "have": "on jeogi isseoyo"
+        "never": "on jeogi eopseoyo"
+      ipas:
+        "det": "on"
+        "have": "on tɕʌki is͈ʌjo"
+        "never": "on tɕʌki ʌps͈ʌjo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "det": "본"
+        "have": "본 적이 있어요"
+        "never": "본 적이 없어요"
+      readings:
+        "det": "bon"
+        "have": "bon jeogi isseoyo"
+        "never": "bon jeogi eopseoyo"
+      ipas:
+        "det": "pon"
+        "have": "pon tɕʌki is͈ʌjo"
+        "never": "pon tɕʌki ʌps͈ʌjo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "det": "산"
+        "have": "산 적이 있어요"
+        "never": "산 적이 없어요"
+      readings:
+        "det": "san"
+        "have": "san jeogi isseoyo"
+        "never": "san jeogi eopseoyo"
+      ipas:
+        "det": "san"
+        "have": "san tɕʌki is͈ʌjo"
+        "never": "san tɕʌki ʌps͈ʌjo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "det": "잔"
+        "have": "잔 적이 있어요"
+        "never": "잔 적이 없어요"
+      readings:
+        "det": "jan"
+        "have": "jan jeogi isseoyo"
+        "never": "jan jeogi eopseoyo"
+      ipas:
+        "det": "tɕan"
+        "have": "tɕan tɕʌki is͈ʌjo"
+        "never": "tɕan tɕʌki ʌps͈ʌjo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "det": "먹은"
+        "have": "먹은 적이 있어요"
+        "never": "먹은 적이 없어요"
+      readings:
+        "det": "meogeun"
+        "have": "meogeun jeogi isseoyo"
+        "never": "meogeun jeogi eopseoyo"
+      ipas:
+        "det": "mʌkɯn"
+        "have": "mʌkɯn tɕʌki is͈ʌjo"
+        "never": "mʌkɯn tɕʌki ʌps͈ʌjo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "det": "읽은"
+        "have": "읽은 적이 있어요"
+        "never": "읽은 적이 없어요"
+      readings:
+        "det": "ilgeun"
+        "have": "ilgeun jeogi isseoyo"
+        "never": "ilgeun jeogi eopseoyo"
+      ipas:
+        "det": "ilkɯn"
+        "have": "ilkɯn tɕʌki is͈ʌjo"
+        "never": "ilkɯn tɕʌki ʌps͈ʌjo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "det": "앉은"
+        "have": "앉은 적이 있어요"
+        "never": "앉은 적이 없어요"
+      readings:
+        "det": "anjeun"
+        "have": "anjeun jeogi isseoyo"
+        "never": "anjeun jeogi eopseoyo"
+      ipas:
+        "det": "antɕɯn"
+        "have": "antɕɯn tɕʌki is͈ʌjo"
+        "never": "antɕɯn tɕʌki ʌps͈ʌjo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "det": "찾은"
+        "have": "찾은 적이 있어요"
+        "never": "찾은 적이 없어요"
+      readings:
+        "det": "chajeun"
+        "have": "chajeun jeogi isseoyo"
+        "never": "chajeun jeogi eopseoyo"
+      ipas:
+        "det": "tɕʰatɕɯn"
+        "have": "tɕʰatɕɯn tɕʌki is͈ʌjo"
+        "never": "tɕʰatɕɯn tɕʌki ʌps͈ʌjo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "det": "입은"
+        "have": "입은 적이 있어요"
+        "never": "입은 적이 없어요"
+      readings:
+        "det": "ibeun"
+        "have": "ibeun jeogi isseoyo"
+        "never": "ibeun jeogi eopseoyo"
+      ipas:
+        "det": "ipɯn"
+        "have": "ipɯn tɕʌki is͈ʌjo"
+        "never": "ipɯn tɕʌki ʌps͈ʌjo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "det": "마신"
+        "have": "마신 적이 있어요"
+        "never": "마신 적이 없어요"
+      readings:
+        "det": "masin"
+        "have": "masin jeogi isseoyo"
+        "never": "masin jeogi eopseoyo"
+      ipas:
+        "det": "masin"
+        "have": "masin tɕʌki is͈ʌjo"
+        "never": "masin tɕʌki ʌps͈ʌjo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "det": "쉰"
+        "have": "쉰 적이 있어요"
+        "never": "쉰 적이 없어요"
+      readings:
+        "det": "swin"
+        "have": "swin jeogi isseoyo"
+        "never": "swin jeogi eopseoyo"
+      ipas:
+        "det": "swin"
+        "have": "swin tɕʌki is͈ʌjo"
+        "never": "swin tɕʌki ʌps͈ʌjo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "det": "기다린"
+        "have": "기다린 적이 있어요"
+        "never": "기다린 적이 없어요"
+      readings:
+        "det": "gidarin"
+        "have": "gidarin jeogi isseoyo"
+        "never": "gidarin jeogi eopseoyo"
+      ipas:
+        "det": "kitaɾin"
+        "have": "kitaɾin tɕʌki is͈ʌjo"
+        "never": "kitaɾin tɕʌki ʌps͈ʌjo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "det": "공부한"
+        "have": "공부한 적이 있어요"
+        "never": "공부한 적이 없어요"
+      readings:
+        "det": "gongbuhan"
+        "have": "gongbuhan jeogi isseoyo"
+        "never": "gongbuhan jeogi eopseoyo"
+      ipas:
+        "det": "koŋpuhan"
+        "have": "koŋpuhan tɕʌki is͈ʌjo"
+        "never": "koŋpuhan tɕʌki ʌps͈ʌjo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "det": "일한"
+        "have": "일한 적이 있어요"
+        "never": "일한 적이 없어요"
+      readings:
+        "det": "ilhan"
+        "have": "ilhan jeogi isseoyo"
+        "never": "ilhan jeogi eopseoyo"
+      ipas:
+        "det": "ilhan"
+        "have": "ilhan tɕʌki is͈ʌjo"
+        "never": "ilhan tɕʌki ʌps͈ʌjo"

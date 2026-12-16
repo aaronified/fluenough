@@ -1,0 +1,33 @@
+schema: 1
+id: "ko-en-grammar-eun-jeogi-isseoyo"
+kind: "layer"
+core: "ko-grammar-eun-jeogi-isseoyo"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "-은 적이 있어요 (-eun jeogi isseoyo): have ever"
+description: "15 verbs with the forms this lesson teaches. Sources: the en.wiktionary.org entry 적 (jeok) (dependent noun) and the conjugation tables of the verbs, of 있다 (itda) and of 없다 (eopda). Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "-은 적이 있어요 (-eun jeogi isseoyo): have ever"
+  slot_name: "form"
+  slots:
+    "det": "the past determiner"
+    "have": "\"(I) have ...ed\": the past determiner, then 적이 (jeogi) and 있어요 (isseoyo)"
+    "never": "\"(I) have never ...ed\": the past determiner, then 적이 (jeogi) and 없어요 (eopseoyo)"
+  entries:
+    "gada": "to go"
+    "oda": "to come (to move towards the speaker)"
+    "boda": "to see, to look at, to watch (to perceive with the eyes)"
+    "sada": "to buy, to purchase"
+    "jada": "to sleep"
+    "meokda": "to eat, drink, have, consume (food or liquid)"
+    "ikda": "to read"
+    "anda": "to sit, to squat"
+    "chatda": "to search, to look for"
+    "ipda": "to wear, to put on (clothes)"
+    "masida": "to drink"
+    "swida": "to rest, to break, to relax, to take a rest"
+    "gidarida": "to wait for, to await"
+    "gongbuhada": "to study"
+    "ilhada": "to work, to do one's job; to labor"
+  notes: "Wiktionary's dependent noun 적 (jeok) means \"time, occurrence, experience\" and \"must be preceded by the adnominal suffix -은 or -을\". Its examples: 나는 절대 그런 말을 한 적이 없다 (naneun jeoldae geureon mareul han jeogi eopda) \"I've never said such a thing.\" and 중국에 가 보신 적 있으시나요? (jungguge ga bosin jeok isseusinayo) \"Have you ever been to China?\" Wiktionary's entry 보다 (boda) gives the same pattern: 한국에 가 본 적이 있어요? (hanguge ga bon jeogi isseoyo) \"Have you ever been to Korea?\" The past determiner (-은 (-eun) or -ㄴ (-n)) is copied from each verb's Wiktionary table, then 적이 (jeogi), 적 with the subject marker, and the polite form of 있다 or 없다 from their tables."

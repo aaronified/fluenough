@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entries 되다 (doeda; "to be prohibited": -어서는 안 되다, -으면 안 되다), -어서는 안 되다, -으면 (-eumyeon), 나대다 (nadaeda) and the conjugation tables of the verbs; en.wikipedia.org Korean grammar (안 an negation; -(으)면 되다). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-eumyeon-an-dwaeyo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["myeon", "andwaeyo"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "myeon": "가면"
+        "andwaeyo": "가면 안 돼요"
+      readings:
+        "myeon": "gamyeon"
+        "andwaeyo": "gamyeon an dwaeyo"
+      ipas:
+        "myeon": "kamjʌn"
+        "andwaeyo": "kamjʌn an twejo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "myeon": "오면"
+        "andwaeyo": "오면 안 돼요"
+      readings:
+        "myeon": "omyeon"
+        "andwaeyo": "omyeon an dwaeyo"
+      ipas:
+        "myeon": "omjʌn"
+        "andwaeyo": "omjʌn an twejo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "myeon": "보면"
+        "andwaeyo": "보면 안 돼요"
+      readings:
+        "myeon": "bomyeon"
+        "andwaeyo": "bomyeon an dwaeyo"
+      ipas:
+        "myeon": "pomjʌn"
+        "andwaeyo": "pomjʌn an twejo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "myeon": "사면"
+        "andwaeyo": "사면 안 돼요"
+      readings:
+        "myeon": "samyeon"
+        "andwaeyo": "samyeon an dwaeyo"
+      ipas:
+        "myeon": "samjʌn"
+        "andwaeyo": "samjʌn an twejo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "myeon": "자면"
+        "andwaeyo": "자면 안 돼요"
+      readings:
+        "myeon": "jamyeon"
+        "andwaeyo": "jamyeon an dwaeyo"
+      ipas:
+        "myeon": "tɕamjʌn"
+        "andwaeyo": "tɕamjʌn an twejo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "myeon": "먹으면"
+        "andwaeyo": "먹으면 안 돼요"
+      readings:
+        "myeon": "meogeumyeon"
+        "andwaeyo": "meogeumyeon an dwaeyo"
+      ipas:
+        "myeon": "mʌkɯmjʌn"
+        "andwaeyo": "mʌkɯmjʌn an twejo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "myeon": "읽으면"
+        "andwaeyo": "읽으면 안 돼요"
+      readings:
+        "myeon": "ilgeumyeon"
+        "andwaeyo": "ilgeumyeon an dwaeyo"
+      ipas:
+        "myeon": "ilkɯmjʌn"
+        "andwaeyo": "ilkɯmjʌn an twejo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "myeon": "앉으면"
+        "andwaeyo": "앉으면 안 돼요"
+      readings:
+        "myeon": "anjeumyeon"
+        "andwaeyo": "anjeumyeon an dwaeyo"
+      ipas:
+        "myeon": "antɕɯmjʌn"
+        "andwaeyo": "antɕɯmjʌn an twejo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "myeon": "찾으면"
+        "andwaeyo": "찾으면 안 돼요"
+      readings:
+        "myeon": "chajeumyeon"
+        "andwaeyo": "chajeumyeon an dwaeyo"
+      ipas:
+        "myeon": "tɕʰatɕɯmjʌn"
+        "andwaeyo": "tɕʰatɕɯmjʌn an twejo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "myeon": "입으면"
+        "andwaeyo": "입으면 안 돼요"
+      readings:
+        "myeon": "ibeumyeon"
+        "andwaeyo": "ibeumyeon an dwaeyo"
+      ipas:
+        "myeon": "ipɯmjʌn"
+        "andwaeyo": "ipɯmjʌn an twejo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "myeon": "마시면"
+        "andwaeyo": "마시면 안 돼요"
+      readings:
+        "myeon": "masimyeon"
+        "andwaeyo": "masimyeon an dwaeyo"
+      ipas:
+        "myeon": "masimjʌn"
+        "andwaeyo": "masimjʌn an twejo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "myeon": "쉬면"
+        "andwaeyo": "쉬면 안 돼요"
+      readings:
+        "myeon": "swimyeon"
+        "andwaeyo": "swimyeon an dwaeyo"
+      ipas:
+        "myeon": "swimjʌn"
+        "andwaeyo": "swimjʌn an twejo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "myeon": "기다리면"
+        "andwaeyo": "기다리면 안 돼요"
+      readings:
+        "myeon": "gidarimyeon"
+        "andwaeyo": "gidarimyeon an dwaeyo"
+      ipas:
+        "myeon": "kitaɾimjʌn"
+        "andwaeyo": "kitaɾimjʌn an twejo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "myeon": "공부하면"
+        "andwaeyo": "공부하면 안 돼요"
+      readings:
+        "myeon": "gongbuhamyeon"
+        "andwaeyo": "gongbuhamyeon an dwaeyo"
+      ipas:
+        "myeon": "koŋpuhamjʌn"
+        "andwaeyo": "koŋpuhamjʌn an twejo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "myeon": "일하면"
+        "andwaeyo": "일하면 안 돼요"
+      readings:
+        "myeon": "ilhamyeon"
+        "andwaeyo": "ilhamyeon an dwaeyo"
+      ipas:
+        "myeon": "ilhamjʌn"
+        "andwaeyo": "ilhamjʌn an twejo"

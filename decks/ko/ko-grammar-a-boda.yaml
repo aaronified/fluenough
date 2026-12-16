@@ -1,0 +1,193 @@
+# Sources read: the en.wiktionary.org entry 보다 (boda; auxiliary "to try, to try out"; usage notes on spacing) and the conjugation tables of the verbs and of 보다; en.wikipedia.org Korean grammar (supporting verbs). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-a-boda"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["inf", "try"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "inf": "가"
+        "try": "가 봐요"
+      readings:
+        "inf": "ga"
+        "try": "ga bwayo"
+      ipas:
+        "inf": "ka"
+        "try": "ka pwajo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "inf": "와"
+        "try": "와 봐요"
+      readings:
+        "inf": "wa"
+        "try": "wa bwayo"
+      ipas:
+        "inf": "wa"
+        "try": "wa pwajo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "inf": "사"
+        "try": "사 봐요"
+      readings:
+        "inf": "sa"
+        "try": "sa bwayo"
+      ipas:
+        "inf": "sa"
+        "try": "sa pwajo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "inf": "자"
+        "try": "자 봐요"
+      readings:
+        "inf": "ja"
+        "try": "ja bwayo"
+      ipas:
+        "inf": "tɕa"
+        "try": "tɕa pwajo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "inf": "먹어"
+        "try": "먹어 봐요"
+      readings:
+        "inf": "meogeo"
+        "try": "meogeo bwayo"
+      ipas:
+        "inf": "mʌkʌ"
+        "try": "mʌkʌ pwajo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "inf": "읽어"
+        "try": "읽어 봐요"
+      readings:
+        "inf": "ilgeo"
+        "try": "ilgeo bwayo"
+      ipas:
+        "inf": "ilkʌ"
+        "try": "ilkʌ pwajo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "inf": "앉아"
+        "try": "앉아 봐요"
+      readings:
+        "inf": "anja"
+        "try": "anja bwayo"
+      ipas:
+        "inf": "antɕa"
+        "try": "antɕa pwajo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "inf": "찾아"
+        "try": "찾아 봐요"
+      readings:
+        "inf": "chaja"
+        "try": "chaja bwayo"
+      ipas:
+        "inf": "tɕʰatɕa"
+        "try": "tɕʰatɕa pwajo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "inf": "입어"
+        "try": "입어 봐요"
+      readings:
+        "inf": "ibeo"
+        "try": "ibeo bwayo"
+      ipas:
+        "inf": "ipʌ"
+        "try": "ipʌ pwajo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "inf": "마셔"
+        "try": "마셔 봐요"
+      readings:
+        "inf": "masyeo"
+        "try": "masyeo bwayo"
+      ipas:
+        "inf": "masjʌ"
+        "try": "masjʌ pwajo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "inf": "쉬어"
+        "try": "쉬어 봐요"
+      readings:
+        "inf": "swieo"
+        "try": "swieo bwayo"
+      ipas:
+        "inf": "swiʌ"
+        "try": "swiʌ pwajo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "inf": "기다려"
+        "try": "기다려 봐요"
+      readings:
+        "inf": "gidaryeo"
+        "try": "gidaryeo bwayo"
+      ipas:
+        "inf": "kitaɾjʌ"
+        "try": "kitaɾjʌ pwajo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "inf": "공부해"
+        "try": "공부해 봐요"
+      readings:
+        "inf": "gongbuhae"
+        "try": "gongbuhae bwayo"
+      ipas:
+        "inf": "koŋpuhe"
+        "try": "koŋpuhe pwajo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "inf": "일해"
+        "try": "일해 봐요"
+      readings:
+        "inf": "ilhae"
+        "try": "ilhae bwayo"
+      ipas:
+        "inf": "ilhe"
+        "try": "ilhe pwajo"

@@ -1,0 +1,206 @@
+# Sources read: the en.wiktionary.org entries -을게 (-eulge; -ㄹ게 after a vowel or ㄹ) and the conjugation tables of the verbs (the future determiner). Readings and IPA come from tools/transcribe.py ko.
+schema: 1
+id: "ko-grammar-ending-eulgeyo"
+part: "core"
+kind: "grammar"
+language: { code: "ko", iso639_3: "kor", name: "Korean", script: "hangul", tts: "ko-KR", icon: "한" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["gae", "gaeyo"]
+  entries:
+    - lemma: "가다"
+      key: "gada"
+      reading: "gada"
+      ipa: "kata"
+      forms:
+        "gae": "갈게"
+        "gaeyo": "갈게요"
+      readings:
+        "gae": "galge"
+        "gaeyo": "galgeyo"
+      ipas:
+        "gae": "kalke"
+        "gaeyo": "kalkejo"
+    - lemma: "오다"
+      key: "oda"
+      reading: "oda"
+      ipa: "ota"
+      forms:
+        "gae": "올게"
+        "gaeyo": "올게요"
+      readings:
+        "gae": "olge"
+        "gaeyo": "olgeyo"
+      ipas:
+        "gae": "olke"
+        "gaeyo": "olkejo"
+    - lemma: "보다"
+      key: "boda"
+      reading: "boda"
+      ipa: "pota"
+      forms:
+        "gae": "볼게"
+        "gaeyo": "볼게요"
+      readings:
+        "gae": "bolge"
+        "gaeyo": "bolgeyo"
+      ipas:
+        "gae": "polke"
+        "gaeyo": "polkejo"
+    - lemma: "사다"
+      key: "sada"
+      reading: "sada"
+      ipa: "sata"
+      forms:
+        "gae": "살게"
+        "gaeyo": "살게요"
+      readings:
+        "gae": "salge"
+        "gaeyo": "salgeyo"
+      ipas:
+        "gae": "salke"
+        "gaeyo": "salkejo"
+    - lemma: "자다"
+      key: "jada"
+      reading: "jada"
+      ipa: "tɕata"
+      forms:
+        "gae": "잘게"
+        "gaeyo": "잘게요"
+      readings:
+        "gae": "jalge"
+        "gaeyo": "jalgeyo"
+      ipas:
+        "gae": "tɕalke"
+        "gaeyo": "tɕalkejo"
+    - lemma: "먹다"
+      key: "meokda"
+      reading: "meokda"
+      ipa: "mʌkt͈a"
+      forms:
+        "gae": "먹을게"
+        "gaeyo": "먹을게요"
+      readings:
+        "gae": "meogeulge"
+        "gaeyo": "meogeulgeyo"
+      ipas:
+        "gae": "mʌkɯlke"
+        "gaeyo": "mʌkɯlkejo"
+    - lemma: "읽다"
+      key: "ikda"
+      reading: "ikda"
+      ipa: "ikt͈a"
+      forms:
+        "gae": "읽을게"
+        "gaeyo": "읽을게요"
+      readings:
+        "gae": "ilgeulge"
+        "gaeyo": "ilgeulgeyo"
+      ipas:
+        "gae": "ilkɯlke"
+        "gaeyo": "ilkɯlkejo"
+    - lemma: "앉다"
+      key: "anda"
+      reading: "anda"
+      ipa: "anta"
+      forms:
+        "gae": "앉을게"
+        "gaeyo": "앉을게요"
+      readings:
+        "gae": "anjeulge"
+        "gaeyo": "anjeulgeyo"
+      ipas:
+        "gae": "antɕɯlke"
+        "gaeyo": "antɕɯlkejo"
+    - lemma: "찾다"
+      key: "chatda"
+      reading: "chatda"
+      ipa: "tɕʰatt͈a"
+      forms:
+        "gae": "찾을게"
+        "gaeyo": "찾을게요"
+      readings:
+        "gae": "chajeulge"
+        "gaeyo": "chajeulgeyo"
+      ipas:
+        "gae": "tɕʰatɕɯlke"
+        "gaeyo": "tɕʰatɕɯlkejo"
+    - lemma: "입다"
+      key: "ipda"
+      reading: "ipda"
+      ipa: "ipt͈a"
+      forms:
+        "gae": "입을게"
+        "gaeyo": "입을게요"
+      readings:
+        "gae": "ibeulge"
+        "gaeyo": "ibeulgeyo"
+      ipas:
+        "gae": "ipɯlke"
+        "gaeyo": "ipɯlkejo"
+    - lemma: "마시다"
+      key: "masida"
+      reading: "masida"
+      ipa: "masita"
+      forms:
+        "gae": "마실게"
+        "gaeyo": "마실게요"
+      readings:
+        "gae": "masilge"
+        "gaeyo": "masilgeyo"
+      ipas:
+        "gae": "masilke"
+        "gaeyo": "masilkejo"
+    - lemma: "쉬다"
+      key: "swida"
+      reading: "swida"
+      ipa: "swita"
+      forms:
+        "gae": "쉴게"
+        "gaeyo": "쉴게요"
+      readings:
+        "gae": "swilge"
+        "gaeyo": "swilgeyo"
+      ipas:
+        "gae": "swilke"
+        "gaeyo": "swilkejo"
+    - lemma: "기다리다"
+      key: "gidarida"
+      reading: "gidarida"
+      ipa: "kitaɾita"
+      forms:
+        "gae": "기다릴게"
+        "gaeyo": "기다릴게요"
+      readings:
+        "gae": "gidarilge"
+        "gaeyo": "gidarilgeyo"
+      ipas:
+        "gae": "kitaɾilke"
+        "gaeyo": "kitaɾilkejo"
+    - lemma: "공부하다"
+      key: "gongbuhada"
+      reading: "gongbuhada"
+      ipa: "koŋpuhata"
+      forms:
+        "gae": "공부할게"
+        "gaeyo": "공부할게요"
+      readings:
+        "gae": "gongbuhalge"
+        "gaeyo": "gongbuhalgeyo"
+      ipas:
+        "gae": "koŋpuhalke"
+        "gaeyo": "koŋpuhalkejo"
+    - lemma: "일하다"
+      key: "ilhada"
+      reading: "ilhada"
+      ipa: "ilhata"
+      forms:
+        "gae": "일할게"
+        "gaeyo": "일할게요"
+      readings:
+        "gae": "ilhalge"
+        "gaeyo": "ilhalgeyo"
+      ipas:
+        "gae": "ilhalke"
+        "gaeyo": "ilhalkejo"

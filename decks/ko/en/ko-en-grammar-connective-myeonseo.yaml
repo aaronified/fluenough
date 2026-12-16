@@ -1,0 +1,31 @@
+schema: 1
+id: "ko-en-grammar-connective-myeonseo"
+kind: "layer"
+core: "ko-grammar-connective-myeonseo"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "-으면서 (-eumyeonseo)/-면서 (-myeonseo): while"
+description: "15 verbs with the forms this lesson teaches. Sources: the en.wiktionary.org entries -으면서 (-eumyeonseo) and -면서 (-myeonseo) and the conjugation tables of the verbs. Not yet checked by a Korean speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "-으면서 (-eumyeonseo)/-면서 (-myeonseo): while"
+  slot_name: "form"
+  slots:
+    "while": "the stem with -으면서 (-eumyeonseo) or -면서 (-myeonseo): \"while\""
+  entries:
+    "gada": "to go"
+    "oda": "to come (to move towards the speaker)"
+    "boda": "to see, to look at, to watch (to perceive with the eyes)"
+    "sada": "to buy, to purchase"
+    "jada": "to sleep"
+    "meokda": "to eat, drink, have, consume (food or liquid)"
+    "ikda": "to read"
+    "anda": "to sit, to squat"
+    "chatda": "to search, to look for"
+    "ipda": "to wear, to put on (clothes)"
+    "masida": "to drink"
+    "swida": "to rest, to break, to relax, to take a rest"
+    "gidarida": "to wait for, to await"
+    "gongbuhada": "to study"
+    "ilhada": "to work, to do one's job; to labor"
+  notes: "Wiktionary glosses -으면서 (-eumyeonseo) \"while, at the same time\" and \"even though\", with -면서 (-myeonseo) after vowels and ㄹ (l). Its examples: 점심은 오면서 간단하게 먹었어 (jeomsimeun omyeonseo gandanhage meogeosseo) \"I had a simple lunch while coming here.\" and 나는 살면서 너만 사랑했다 (naneun salmyeonseo neoman saranghaetda) \"While I lived, I only loved you.\" Each form is the verb's Wiktionary \"conditional\" form (-으면 (-eumyeon) or -면 (-myeon)) with 서 (seo) added, which gives the spelling of the entry."
