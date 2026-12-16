@@ -13,9 +13,9 @@ Format 1, licence CC BY-SA 4.0, `min_app` 0.14.0 (placeholder until the Words ta
 |---|---|---|
 | fetch (streams the dump) | 0.0 s | 21.1 MB |
 | convert | 0.0 s | 21.7 MB |
-| normalise | 0.0 s | 17.6 MB |
-| validate entries | 0.0 s | 18.9 MB |
-| build | 0.0 s | 18.8 MB |
+| normalise | 0.0 s | 17.5 MB |
+| validate entries | 0.0 s | 18.8 MB |
+| build | 0.0 s | 18.7 MB |
 
 ## Counts
 
