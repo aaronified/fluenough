@@ -81,3 +81,20 @@ Owner orders: second list to B1 (2026-12-13); "Thin is fine. Just complete all t
 | #2096, #2098 | 5 culture cards: Anna Karenina part 1 ch. 1 and The Lady with the Dog ch. 1 (Russian from Russian Wikisource, English from Constance Garnett as on Project Gutenberg #1399 and #13415, cut as published), creators for Tolstoy and Chekhov | merged; one review, fixes applied. #2096 was merged with validate red (a word twice in bases by case); #2098 fixed it, CI green |
 
 Culture total: 5 of 72. Sentence-level yield from prose is low (about 6 of 16 aligned sentences): Wiktionary's dump lacks entries for many inflected forms and for names, and every word of a card needs a lemma and a sourced meaning. Not yet tried: Krylov fables (Russian from ru.wikisource, English from an existing translation), Pushkin and Lermontov with Wikisource translations, Gogol, Turgenev, Dostoevsky (Garnett), and non-text culture (films, music, art, architecture, cuisine, festivals) from Wikipedia and Wikidata.
+
+## 7. Completion pass (2026-12-16)
+
+Owner definition (2026-12-16): "Complete = Wiktionary + Tatoeba maximum, or B1 + culture, whichever is smaller." Only existing sourced material; never composed content or own translations. The planned `words:` counts in `ru-path.yaml` stay unchanged.
+
+### Audit against the app measure (`B1Progress`, decks-live, 2026-12-16)
+
+| Part | State | Gap |
+|---|---|---|
+| Words to B1 | 1,388 of 2,092 planned (about 66 percent) | 704; 37 of 41 word units under plan (careers 8/56, environment 12/56, festivals 13/41, weddings 15/51, travel 17/62, services 18/51, shopping 19/57, cinema 21/62, emergencies 17/41 and others) |
+| Grammar topics | 87 of 88 units written | `ru-grammar-reported-speech` (no source read that states the rules with forms) |
+| Culture | 5 of 72 cards | 67; Krylov, Pushkin, Lermontov, Gogol, Turgenev, more Tolstoy and Chekhov not yet tried |
+| Stage | beta (the reported-speech unit is before the B1 mark) | |
+
+### Rounds and sources tried
+
+Filled in as each batch lands (PR numbers, sources used, and per remaining gap the one-line reason it is exhausted).
