@@ -1,0 +1,419 @@
+# The people behind the Malayalam recommended works (wiki/Deck-Format.md, Creators; D5). Built 2026-12-16 from English Wikipedia articles and Wikidata only; nothing here is composed.
+# Dates are the years of birth and death on each person's English Wikipedia article, checked against the person's Wikidata item (all agree except as noted in docs/review-queue/ml.md).
+# Kumaran Asan: born 1873 as Malayalam Wikipedia and Wikidata give; English Wikipedia says 1871 (queued). Padmarajan: born 1945 as English and Malayalam Wikipedia give; Wikidata says 1946 (queued).
+# Thunchaththu Ezhuthachan: English Wikipedia says only "fl. 16th century"; the years 1495 and 1575 are Wikidata's, so both are circa.
+# No pictures yet: none has a licence checked. Living people (Sethu, Adoor Gopalakrishnan, K. J. Yesudas) never get a portrait.
+# Dropped after checking (one line each): docs/review-queue/ml.md.
+schema: 1
+kind: "creators"
+id: "creators-ml"
+language: "ml"
+license: "CC-BY-SA-4.0"
+eras:
+  - id: "before-1800"
+    name: { en: "Before 1800" }
+    from: 1450
+    to: 1800
+  - id: "1800-1900"
+    name: { en: "1800 to 1900" }
+    from: 1800
+    to: 1900
+  - id: "1900-1950"
+    name: { en: "1900 to 1950" }
+    from: 1900
+    to: 1950
+  - id: "1950-today"
+    name: { en: "1950 to today" }
+    from: 1950
+    to: 2026
+creators:
+  - id: "ml-ezhuthachan"
+    name:
+      en: { text: "Thunchaththu Ezhuthachan" }
+    born: { year: 1495, circa: true }
+    died: { year: 1575, circa: true }
+    era: "before-1800"
+    wikidata: "Q2506919"
+    bio:
+      en: "Thunchaththu Ezhuthachan was a Malayalam devotional poet, translator and linguist of the sixteenth century. He was born at Thunchan Parambu in present-day Tirur."
+    legacy:
+      text: { en: "He is considered the father of modern Malayalam literature." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says he is considered the father of the Modern Malayalam Literature, and one of the old triad (prachina kavithrayam) with Kunchan Nambiar and Cherusseri." }, source: { url: "https://en.wikipedia.org/wiki/Thunchaththu_Ezhuthachan", accessed: "2026-12-16" } }
+  - id: "ml-kunchan-nambiar"
+    name:
+      en: { text: "Kunchan Nambiar" }
+    born: 1705
+    died: 1770
+    era: "before-1800"
+    wikidata: "Q6551989"
+    bio:
+      en: "Kunchan Nambiar was a prominent Malayalam poet of the eighteenth century. Most of his works were written for Thullal performances, a dance art form he originated."
+    legacy:
+      text: { en: "Social criticism wrapped in humour is the hallmark of his works." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says he is the originator of the dance art form Thullal and that social criticism wrapped in humour is the hallmark of his works." }, source: { url: "https://en.wikipedia.org/wiki/Kunchan_Nambiar", accessed: "2026-12-16" } }
+  - id: "ml-poonthanam"
+    name:
+      en: { text: "Poonthanam Namboothiri" }
+    born: 1547
+    died: 1640
+    era: "before-1800"
+    wikidata: "Q3595334"
+    bio:
+      en: "Poonthanam Namboothiri was a poet and a devotee of Guruvayurappan who lived in Keezhattoor in present-day Malappuram district. He is remembered for his masterpiece Jnanappana, which means the song of divine wisdom."
+    legacy:
+      text: { en: "Many hymns and prayer songs still popular in Kerala are attributed to him." }
+      items:
+        - { kind: "music", text: { en: "The English Wikipedia article says many hymns and prayer songs which are still popular in Kerala have been attributed to Poonthanam." }, source: { url: "https://en.wikipedia.org/wiki/Poonthanam_Nambudiri", accessed: "2026-12-16" } }
+  - id: "ml-irayimman-thampi"
+    name:
+      en: { text: "Irayimman Thampi" }
+    born: 1782
+    died: 1856
+    era: "1800-1900"
+    wikidata: "Q6068359"
+    bio:
+      en: "Irayimman Thampi was a Carnatic musician, music composer and poet from the Kingdom of Travancore. He was a vocalist in the court of Swathi Thirunal."
+    legacy:
+      text: { en: "His lullaby Omanathinkal Kidavo is one of the most popular lullabies in Malayalam." }
+      items:
+        - { kind: "music", text: { en: "The English Wikipedia article names the lullaby Omanathinkal Kidavo among his compositions and calls it one of the most popular lullabies in Malayalam." }, source: { url: "https://en.wikipedia.org/wiki/Irayimman_Thampi", accessed: "2026-12-16" } }
+  - id: "ml-swathi-thirunal"
+    name:
+      en: { text: "Swathi Thirunal" }
+    born: 1813
+    died: 1846
+    era: "1800-1900"
+    wikidata: "Q2283372"
+    bio:
+      en: "Swathi Thirunal Rama Varma III was the Maharaja of the Kingdom of Travancore. He was a musician and composer."
+    legacy:
+      text: { en: "He wrote over 400 classical compositions in the Carnatic and Hindustani styles." }
+      items:
+        - { kind: "music", text: { en: "The English Wikipedia article says he wrote over 400 classical compositions in both Carnatic and Hindustani style." }, source: { url: "https://en.wikipedia.org/wiki/Swathi_Thirunal", accessed: "2026-12-16" } }
+  - id: "ml-kerala-varma"
+    name:
+      en: { text: "Kerala Varma Valiya Koil Thampuran" }
+    born: 1845
+    died: 1914
+    era: "1800-1900"
+    wikidata: "Q6393499"
+    bio:
+      en: "Kerala Varma Valiya Koil Thampuran was a Malayalam-language poet and translator who wrote with equal ease in English and Sanskrit. He was a prince of Parappanad."
+    legacy:
+      text: { en: "He is also known as the Kalidasa of Kerala." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says Kerala Varma is also known as the Kalidasa of Kerala." }, source: { url: "https://en.wikipedia.org/wiki/Kerala_Varma_Valiya_Koil_Thampuran", accessed: "2026-12-16" } }
+  - id: "ml-chandu-menon"
+    name:
+      en: { text: "O. Chandu Menon" }
+    born: 1847
+    died: 1899
+    era: "1800-1900"
+    wikidata: "Q7116396"
+    bio:
+      en: "O. Chandu Menon was a Malayalam novelist. He wrote Indulekha, published in 1889."
+    legacy:
+      text: { en: "He wrote Indulekha, the first major novel in Malayalam." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article calls Indulekha, published in 1889, the first major novel in Malayalam." }, year: 1889, source: { url: "https://en.wikipedia.org/wiki/O._Chandu_Menon", accessed: "2026-12-16" } }
+  - id: "ml-raja-ravi-varma"
+    name:
+      en: { text: "Raja Ravi Varma" }
+    born: 1848
+    died: 1906
+    era: "1800-1900"
+    wikidata: "Q333453"
+    bio:
+      en: "Raja Ravi Varma was a painter and lithographer from the royal family of Parappanad. He made affordable lithographs of his paintings available to the public."
+    legacy:
+      text: { en: "His paintings of Hindu deities and of scenes from Indian epic poetry and the Puranas have received critical acclaim." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says his religious depictions of Hindu deities and works from Indian epic poetry and Puranas have received critical acclaim." }, source: { url: "https://en.wikipedia.org/wiki/Raja_Ravi_Varma", accessed: "2026-12-16" } }
+  - id: "ml-c-v-raman-pillai"
+    name:
+      en: { text: "C. V. Raman Pillai" }
+    born: 1858
+    died: 1922
+    era: "1800-1900"
+    wikidata: "Q5006916"
+    bio:
+      en: "C. V. Raman Pillai was a major novelist and playwright of Malayalam literature. He was known for historical novels such as Marthandavarma, Dharmaraja and Ramaraja Bahadur."
+    legacy:
+      text: { en: "His historical novel Ramaraja Bahadur is considered one of the greatest novels written in Malayalam." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says Ramaraja Bahadur is considered one of the greatest novels written in Malayalam." }, source: { url: "https://en.wikipedia.org/wiki/C._V._Raman_Pillai", accessed: "2026-12-16" } }
+  - id: "ml-kumaran-asan"
+    name:
+      en: { text: "Kumaran Asan" }
+    born: 1873
+    died: 1924
+    era: "1900-1950"
+    wikidata: "Q2745385"
+    bio:
+      en: "Kumaran Asan was a Malayalam poet, social reformer and philosopher, and a disciple of Narayana Guru. He is one of the modern triumvirate poets of Kerala."
+    legacy:
+      text: { en: "He is credited with a revolution in Malayalam poetry in the early twentieth century." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says he is known to have initiated a revolution in Malayalam poetry during the first quarter of the twentieth century, and that Madras University gave him the prefix Mahakavi in 1922." }, year: 1922, source: { url: "https://en.wikipedia.org/wiki/Kumaran_Asan", accessed: "2026-12-16" } }
+  - id: "ml-ulloor"
+    name:
+      en: { text: "Ulloor S. Parameswara Iyer" }
+    born: 1877
+    died: 1949
+    era: "1900-1950"
+    wikidata: "Q3520716"
+    bio:
+      en: "Ulloor S. Parameswara Iyer was a Malayalam poet and historian. He was one of the modern triumvirate poets of Kerala, with Kumaran Asan and Vallathol Narayana Menon."
+    legacy:
+      text: { en: "His Kerala Sahitya Charitram is a comprehensive history of the Malayalam language." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article names Umakeralam, a mahakavya, and Kerala Sahitya Charitram, a comprehensive history of the Malayalam language, as two of his most important works." }, source: { url: "https://en.wikipedia.org/wiki/Ulloor_S._Parameswara_Iyer", accessed: "2026-12-16" } }
+  - id: "ml-vallathol"
+    name:
+      en: { text: "Vallathol Narayana Menon" }
+    born: 1878
+    died: 1958
+    era: "1900-1950"
+    wikidata: "Q2355413"
+    bio:
+      en: "Vallathol Narayana Menon was a Malayalam poet and one of the triumvirate of modern Malayalam poetry. He was a nationalist poet who wrote on the Indian freedom movement."
+    legacy:
+      text: { en: "He founded the Kerala Kalamandalam and revitalised the dance form Kathakali." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says he founded the Kerala Kalamandalam and is credited with revitalising the traditional Keralite dance form known as Kathakali." }, source: { url: "https://en.wikipedia.org/wiki/Vallathol_Narayana_Menon", accessed: "2026-12-16" } }
+  - id: "ml-changampuzha"
+    name:
+      en: { text: "Changampuzha Krishna Pillai" }
+    born: 1911
+    died: 1948
+    era: "1900-1950"
+    wikidata: "Q2956035"
+    bio:
+      en: "Changampuzha Krishna Pillai was a celebrated Malayalam poet, known for his elegy Ramanan, written in 1936. He died of tuberculosis aged 36."
+    legacy:
+      text: { en: "His elegy Ramanan sold over 100,000 copies and was adapted into a film in 1967." }
+      items:
+        - { kind: "adaptation", text: { en: "The English Wikipedia article says Ramanan, written in 1936, sold over 100,000 copies and was adapted into a movie in 1967." }, year: 1967, source: { url: "https://en.wikipedia.org/wiki/Changampuzha_Krishna_Pillai", accessed: "2026-12-16" } }
+  - id: "ml-g-sankara-kurup"
+    name:
+      en: { text: "G. Sankara Kurup" }
+    born: 1901
+    died: 1978
+    era: "1900-1950"
+    wikidata: "Q2979882"
+    bio:
+      en: "G. Sankara Kurup was a poet, essayist and literary critic of Malayalam literature, also called Mahakavi G, the great poet G."
+    legacy:
+      text: { en: "He was the first recipient of the Jnanpith Award, the highest Indian literary honour." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says he was the first recipient of the Jnanpith Award, the highest Indian literary honor." }, source: { url: "https://en.wikipedia.org/wiki/G._Sankara_Kurup", accessed: "2026-12-16" } }
+  - id: "ml-basheer"
+    name:
+      en: { text: "Vaikom Muhammad Basheer" }
+    born: 1908
+    died: 1994
+    era: "1900-1950"
+    wikidata: "Q2737220"
+    bio:
+      en: "Vaikom Muhammad Basheer, popularly called the Beypore Sultan, was a Malayalam novelist and short story writer, a humanist and a freedom fighter."
+    legacy:
+      text: { en: "He was known for a down-to-earth style of writing that was popular with critics and the public alike." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says he was known for a path-breaking, down-to-earth style of writing that made him popular among the literary critics as well as the public, and that the Government of India gave him the Padma Shri in 1982." }, year: 1982, source: { url: "https://en.wikipedia.org/wiki/Vaikom_Muhammad_Basheer", accessed: "2026-12-16" } }
+  - id: "ml-lalithambika-antharjanam"
+    name:
+      en: { text: "Lalithambika Antharjanam" }
+    born: 1909
+    died: 1987
+    era: "1900-1950"
+    wikidata: "Q6480418"
+    bio:
+      en: "Lalithambika Antharjanam was an author and social reformer, best known for her Malayalam literary works. Her writing reflects a sensitivity to the role of women in society, in the family and as individuals."
+    legacy:
+      text: { en: "Her novel Agnisakshi won the Kendra Sahitya Akademi Award." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says her novel Agnisakshi (Fire, My Witness) won the Kendra Sahitya Akademi Award." }, source: { url: "https://en.wikipedia.org/wiki/Lalithambika_Antharjanam", accessed: "2026-12-16" } }
+  - id: "ml-thakazhi"
+    name:
+      en: { text: "Thakazhi Sivasankara Pillai" }
+    born: 1912
+    died: 1999
+    era: "1900-1950"
+    wikidata: "Q546044"
+    bio:
+      en: "Thakazhi Sivasankara Pillai was a novelist and short story writer of Malayalam literature, known as Thakazhi after his place of birth. He wrote over 30 novels and novellas and over 600 short stories about the lives of the oppressed classes."
+    legacy:
+      text: { en: "His best-known works include Chemmeen (Prawns) and Kayar (Coir)." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article names Kayar (Coir, 1978) and Chemmeen (Prawns, 1956) among his best-known works and says he received the Jnanpith Award in 1984." }, year: 1984, source: { url: "https://en.wikipedia.org/wiki/Thakazhi_Sivasankara_Pillai", accessed: "2026-12-16" } }
+  - id: "ml-vayalar"
+    name:
+      en: { text: "Vayalar Ramavarma" }
+    born: 1928
+    died: 1975
+    era: "1950-today"
+    wikidata: "Q7917551"
+    bio:
+      en: "Vayalar Ramavarma was a poet and lyricist of the Malayalam language. His poems include Sargasangeetham, Mulankaadu, Aayisha and Oru Judas janikkunnu."
+    legacy:
+      text: { en: "He wrote around 1,300 songs for 256 Malayalam films." }
+      items:
+        - { kind: "music", text: { en: "The English Wikipedia article says he penned around 1,300 songs for 256 Malayalam films." }, source: { url: "https://en.wikipedia.org/wiki/Vayalar_Ramavarma", accessed: "2026-12-16" } }
+  - id: "ml-o-v-vijayan"
+    name:
+      en: { text: "O. V. Vijayan" }
+    born: 1930
+    died: 2005
+    era: "1950-today"
+    wikidata: "Q7072179"
+    bio:
+      en: "O. V. Vijayan was an author and cartoonist and an important figure in modern Malayalam literature. He was born in Palakkad in 1930."
+    legacy:
+      text: { en: "He is best known for his first novel Khasakkinte Itihasam, published in 1969." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says he is best known for his first novel Khasakkinte Itihasam (1969) and wrote six novels, nine short-story collections and nine collections of essays, memoirs and reflections." }, year: 1969, source: { url: "https://en.wikipedia.org/wiki/O._V._Vijayan", accessed: "2026-12-16" } }
+  - id: "ml-onv-kurup"
+    name:
+      en: { text: "O. N. V. Kurup" }
+    born: 1931
+    died: 2016
+    era: "1950-today"
+    wikidata: "Q3521624"
+    bio:
+      en: "O. N. V. Kurup was a Malayalam poet and lyricist from Kerala. He was a leader of the All India Students Federation."
+    legacy:
+      text: { en: "He won the Jnanpith Award, the highest literary award in India, for the year 2007." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says he won the Jnanpith Award, the highest literary award in India, for the year 2007." }, year: 2007, source: { url: "https://en.wikipedia.org/wiki/O._N._V._Kurup", accessed: "2026-12-16" } }
+  - id: "ml-m-t-vasudevan-nair"
+    name:
+      en: { text: "M. T. Vasudevan Nair" }
+    born: 1933
+    died: 2024
+    era: "1950-today"
+    wikidata: "Q3532812"
+    bio:
+      en: "M. T. Vasudevan Nair was an author, lecturer, screenplay writer and filmmaker, one of the masters of post-Independence Indian literature."
+    legacy:
+      text: { en: "His novel Randamoozham, a retelling of the Mahabharata from Bhima's point of view, is widely credited as his masterpiece." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says Randamoozham, which retells the Mahabharata from the point of view of Bhimasena, is widely credited as his masterpiece." }, source: { url: "https://en.wikipedia.org/wiki/M._T._Vasudevan_Nair", accessed: "2026-12-16" } }
+  - id: "ml-sugathakumari"
+    name:
+      en: { text: "Sugathakumari" }
+    born: 1934
+    died: 2020
+    era: "1950-today"
+    wikidata: "Q7635072"
+    bio:
+      en: "Sugathakumari was a poet and activist in Kerala."
+    legacy:
+      text: { en: "She was at the forefront of the environmental and feminist movements in Kerala." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says she was at the forefront of environmental and feminist movements in Kerala." }, source: { url: "https://en.wikipedia.org/wiki/Sugathakumari", accessed: "2026-12-16" } }
+  - id: "ml-kamala-surayya"
+    name:
+      en: { text: "Kamala Surayya" }
+    born: 1934
+    died: 2009
+    era: "1950-today"
+    wikidata: "Q594565"
+    bio:
+      en: "Kamala Surayya, also known as Madhavikutty and Kamala Das, was a poet in English and an author in Malayalam from Kerala."
+    legacy:
+      text: { en: "Her fame in Kerala rests mainly on her short stories and her autobiography My Story." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says her fame in Kerala primarily stems from her short stories and autobiography, My Story." }, source: { url: "https://en.wikipedia.org/wiki/Kamala_Surayya", accessed: "2026-12-16" } }
+  - id: "ml-sethu"
+    name:
+      en: { text: "Sethu" }
+    born: 1942
+    living: true
+    era: "1950-today"
+    wikidata: "Q7456663"
+    bio:
+      en: "Sethu, whose full name is A. Sethumadhavan, is a Malayalam fiction writer who has published more than 40 books."
+    legacy:
+      text: { en: "He won the Kendra Sahitya Akademi Award in 2007 for his work Adayalangal." }
+      items:
+        - { kind: "other", text: { en: "The English Wikipedia article says he won the Kendra Sahitya Akademi Award in 2007 for the work Adayalangal." }, year: 2007, source: { url: "https://en.wikipedia.org/wiki/Sethu_(writer)", accessed: "2026-12-16" } }
+  - id: "ml-adoor-gopalakrishnan"
+    name:
+      en: { text: "Adoor Gopalakrishnan" }
+    born: 1941
+    living: true
+    era: "1950-today"
+    wikidata: "Q366242"
+    bio:
+      en: "Adoor Gopalakrishnan is a film director, screenwriter and producer who works in Malayalam cinema. His first feature film was Swayamvaram (1972)."
+    legacy:
+      text: { en: "He pioneered the new wave in Malayalam cinema during the 1970s." }
+      items:
+        - { kind: "film", text: { en: "The English Wikipedia article says that with Swayamvaram (1972) he pioneered the new wave in Malayalam cinema during the 1970s." }, year: 1972, source: { url: "https://en.wikipedia.org/wiki/Adoor_Gopalakrishnan", accessed: "2026-12-16" } }
+  - id: "ml-g-aravindan"
+    name:
+      en: { text: "G. Aravindan" }
+    born: 1935
+    died: 1991
+    era: "1950-today"
+    wikidata: "Q5512132"
+    bio:
+      en: "G. Aravindan was a film director, cartoonist, screenwriter and musician."
+    legacy:
+      text: { en: "He is counted among the pioneers of parallel cinema in Malayalam." }
+      items:
+        - { kind: "film", text: { en: "The English Wikipedia article calls him one of the pioneers of parallel cinema in Malayalam, known for an unorthodox way of filmmaking." }, source: { url: "https://en.wikipedia.org/wiki/G._Aravindan", accessed: "2026-12-16" } }
+  - id: "ml-yesudas"
+    name:
+      en: { text: "K. J. Yesudas" }
+    born: 1940
+    living: true
+    era: "1950-today"
+    wikidata: "Q2051849"
+    bio:
+      en: "K. J. Yesudas is a playback singer and musician who sings Indian classical, devotional and film songs."
+    legacy:
+      text: { en: "He is estimated to have recorded more than 50,000 songs in many Indian languages." }
+      items:
+        - { kind: "music", text: { en: "The English Wikipedia article says he is estimated to have recorded more than 50,000 songs in several Indian languages over a career of six decades." }, source: { url: "https://en.wikipedia.org/wiki/K._J._Yesudas", accessed: "2026-12-16" } }
+  - id: "ml-p-bhaskaran"
+    name:
+      en: { text: "P. Bhaskaran" }
+    born: 1924
+    died: 2007
+    era: "1950-today"
+    wikidata: "Q2043560"
+    bio:
+      en: "P. Bhaskaran was a Malayalam poet, lyricist of film songs and filmmaker. He penned more than 3000 songs for about 250 films."
+    legacy:
+      text: { en: "He directed 44 Malayalam feature films and received the J. C. Daniel Award for his overall contributions to Malayalam cinema." }
+      items:
+        - { kind: "film", text: { en: "The English Wikipedia article says he directed 44 Malayalam feature films and three documentaries, and was awarded the J. C. Daniel Award for his overall contributions to Malayalam cinema." }, source: { url: "https://en.wikipedia.org/wiki/P._Bhaskaran", accessed: "2026-12-16" } }
+  - id: "ml-padmarajan"
+    name:
+      en: { text: "P. Padmarajan" }
+    born: 1945
+    died: 1991
+    era: "1950-today"
+    wikidata: "Q3595146"
+    bio:
+      en: "P. Padmarajan was a film maker, screenwriter and author known for his work in Malayalam literature and Malayalam cinema."
+    legacy:
+      text: { en: "He founded a new school of film making in Malayalam cinema in the 1980s, along with Bharathan and K. G. George." }
+      items:
+        - { kind: "film", text: { en: "The English Wikipedia article says he founded a new school of film making in Malayalam cinema, along with Bharathan and K. G. George, in the 1980s." }, source: { url: "https://en.wikipedia.org/wiki/Padmarajan", accessed: "2026-12-16" } }
+  - id: "ml-ramu-kariat"
+    name:
+      en: { text: "Ramu Kariat" }
+    born: 1927
+    died: 1979
+    era: "1950-today"
+    wikidata: "Q7290339"
+    bio:
+      en: "Ramu Kariat was a film director who directed a number of acclaimed films in Malayalam cinema from the 1950s to the 1970s."
+    legacy:
+      text: { en: "His noted films include Neelakkuyil (1954), Minnaminungu (1957), Mudiyanaya Puthran (1961) and Moodupadam (1963)." }
+      items:
+        - { kind: "film", text: { en: "The English Wikipedia article lists Neelakkuyil (1954), Minnaminungu (1957), Mudiyanaya Puthran (1961) and Moodupadam (1963) among his noted films." }, source: { url: "https://en.wikipedia.org/wiki/Ramu_Kariat", accessed: "2026-12-16" } }
