@@ -1,0 +1,65 @@
+schema: 1
+id: "it-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "it", iso639_3: "ita", name: "Italian", script: "latin", tts: "it-IT", icon: "It" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://it.wikipedia.org/wiki/Discorso_indiretto"
+pattern:
+  slots: ["diretto", "indiretto"]
+  entries:
+    - lemma: "lavora"
+      key: "presente"
+      ipa: "laˈvora"
+      forms:
+        "diretto": "lavora"
+        "indiretto": "lavorava"
+      ipas:
+        "diretto": "laˈvora"
+        "indiretto": "lavoˈrava"
+    - lemma: "ha lavorato"
+      key: "passato-prossimo"
+      ipa: "a lavoˈrato"
+      forms:
+        "diretto": "ha lavorato"
+        "indiretto": "aveva lavorato"
+      ipas:
+        "diretto": "a lavoˈrato"
+        "indiretto": "aˈveva lavoˈrato"
+    - lemma: "lavorerà"
+      key: "futuro"
+      ipa: "lavoreˈra"
+      forms:
+        "diretto": "lavorerà"
+        "indiretto": "avrebbe lavorato"
+      ipas:
+        "diretto": "lavoreˈra"
+        "indiretto": "aˈvrɛbbe lavoˈrato"
+    - lemma: "vorrebbe lavorare"
+      key: "condizionale"
+      ipa: "vorˈrɛbbe lavoˈrare"
+      forms:
+        "diretto": "vorrebbe lavorare"
+        "indiretto": "avrebbe voluto lavorare"
+      ipas:
+        "diretto": "vorˈrɛbbe lavoˈrare"
+        "indiretto": "aˈvrɛbbe voˈluto lavoˈrare"
+    - lemma: "voleva lavorare"
+      key: "imperfetto"
+      ipa: "voˈleva lavoˈrare"
+      forms:
+        "diretto": "voleva lavorare"
+        "indiretto": "voleva lavorare"
+      ipas:
+        "diretto": "voˈleva lavoˈrare"
+        "indiretto": "voˈleva lavoˈrare"
+    - lemma: "lavora!"
+      key: "imperativo"
+      ipa: "laˈvora"
+      forms:
+        "diretto": "lavora!"
+        "indiretto": "di lavorare"
+      ipas:
+        "diretto": "laˈvora"
+        "indiretto": "di lavoˈrare"

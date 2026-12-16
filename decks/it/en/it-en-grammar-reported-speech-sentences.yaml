@@ -1,0 +1,65 @@
+schema: 1
+id: "it-en-grammar-reported-speech-sentences"
+kind: "layer"
+core: "it-grammar-reported-speech-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech"
+description: "10 Italian sentences from Tatoeba with their English translations from Tatoeba, each showing how the verb changes when speech is reported (discorso indiretto). Base glosses are the entry glosses of English Wiktionary. Not yet checked by an Italian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+cards:
+  "it-8596":
+    native: "He says he'll sing."
+    notes:
+      "n1": "The reporting verb is in the present (dice), so the reported verb keeps its tense and only the person changes (Italian Wikipedia, Discorso indiretto, which gives Luigi XIV dice che il re è lui). Sentence from Tatoeba, #9673820; translation #7405857."
+  "it-8597":
+    native: "He said that he was hungry."
+    notes:
+      "n1": "The reporting verb is past (ha detto), so the reported present becomes the imperfect: aveva, from avere (Italian Wikipedia, Discorso indiretto: Luigi disse: Mario lavora troppo becomes Luigi disse che Mario lavorava troppo). Sentence from Tatoeba, #2255514; translation #319848."
+    bases:
+      "fame": "hunger"
+  "it-8598":
+    native: "He told me that he was worn out."
+    notes:
+      "n1": "Present becomes imperfect after a past reporting verb: era, from essere (Italian Wikipedia, Discorso indiretto). Sentence from Tatoeba, #10286906; translation #7396739."
+    bases:
+      "Mi": "me; to me"
+      "esausto": "exhausted; worn out"
+  "it-8599":
+    native: "He said that he wanted to meet her."
+    notes:
+      "n1": "Present becomes imperfect after a past reporting verb: voleva, from volere (Italian Wikipedia, Discorso indiretto). Conoscerla is conoscere with the pronoun la joined on. Sentence from Tatoeba, #10983993; translation #8515576."
+  "it-8600":
+    native: "She told me that she'd won."
+    notes:
+      "n1": "The passato prossimo becomes the trapassato prossimo: aveva vinto (Italian Wikipedia, Discorso indiretto: ha lavorato becomes aveva lavorato). Sentence from Tatoeba, #8859292; translation #7403961."
+    bases:
+      "Mi": "me; to me"
+  "it-8601":
+    native: "He told me he'd already eaten."
+    notes:
+      "n1": "The passato prossimo becomes the trapassato prossimo: aveva mangiato (Italian Wikipedia, Discorso indiretto). Sentence from Tatoeba, #9590127; translation #7399415."
+    bases:
+      "Mi": "me; to me"
+  "it-8602":
+    native: "He said he would come."
+    notes:
+      "n1": "The future becomes the past conditional: sarebbe venuto (Italian Wikipedia, Discorso indiretto: lavorerà becomes avrebbe lavorato). Sarebbe is essere; venuto is venire. Sentence from Tatoeba, #707068; translation #620724."
+  "it-8603":
+    native: "He said that he would be back soon."
+    notes:
+      "n1": "The future becomes the past conditional: sarebbe tornato (Italian Wikipedia, Discorso indiretto). Sarebbe is essere; tornato is tornare. Sentence from Tatoeba, #11383324; translation #290216."
+  "it-8604":
+    native: "Paolo told me we'd go hunting the following day."
+    notes:
+      "n1": "Time words move too: Italian Wikipedia's Discorso indiretto says domani is usually l'indomani, and the future becomes the past conditional (saremmo andati, from essere and andare). Sentence from Tatoeba, #1286714; translation #1536291."
+    bases:
+      "Paolo": "Paul"
+      "mi": "me; to me"
+      "l’indomani": "the next day; the day after"
+  "it-8605":
+    native: "He told me to do it."
+    notes:
+      "n1": "An imperative becomes di with the infinitive: di farlo (Italian Wikipedia, Discorso indiretto: Lavora! becomes di lavorare). Farlo is fare with the pronoun lo joined on. Sentence from Tatoeba, #1246305; translation #297512."
+    bases:
+      "Mi": "me; to me"
