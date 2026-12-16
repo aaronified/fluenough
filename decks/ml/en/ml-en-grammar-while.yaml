@@ -1,0 +1,18 @@
+schema: 1
+id: "ml-en-grammar-while"
+kind: "layer"
+core: "ml-grammar-while"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Malayalam: -ിനിടെ (-iniṭe), while"
+description: "Two sentences with a word ending in -ിനിടെ (-iniṭe), from the Malayalam sentences of Tatoeba (CC BY 2.0 FR) with the English translations linked there. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "A word ending in -ിനിടെ (-iniṭe)"
+  slot_name: "form"
+  slots:
+    "while": "the word ending in -ിനിടെ (-iniṭe)"
+  entries:
+    "burn": "She got a slight burn on her hand while cooking"
+    "sprain": "I sprained my finger while playing volleyball"
+  notes: "The two Tatoeba sentences (numbers 716629 and 759849) are the only Malayalam sentences there whose linked English says while; each has a word ending in -ിനിടെ (-iniṭe), പാചകത്തിനിടെ (pācakattiniṭe) and കളിക്കുന്നതിനിടെ (kaḷikkunnatiniṭe), and the English translations given with them are the two sentences above; source: Tatoeba, sentences 716629 and 759849 (CC BY 2.0 FR)."

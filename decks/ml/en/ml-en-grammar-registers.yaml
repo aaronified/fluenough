@@ -1,0 +1,26 @@
+schema: 1
+id: "ml-en-grammar-registers"
+kind: "layer"
+core: "ml-grammar-registers"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Spoken and standard forms of the same word"
+description: "Nine Malayalam words that Wiktionary marks as a colloquial, alternative or less respectful form of another word, each with the standard word it stands for. Not yet checked by a Malayalam speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "A spoken form and its standard form"
+  slot_name: "form"
+  slots:
+    "spoken": "the spoken, colloquial or less respectful form"
+    "standard": "the standard or more respectful form"
+  entries:
+    "my": "my"
+    "then": "then, at that time"
+    "mud": "mud"
+    "quickly": "quickly, fast"
+    "be": "to be, exist, be present, be located"
+    "stand": "to stand"
+    "eighty": "eighty"
+    "he-far": "he (distal): അങ്ങേര് (aṅṅērŭ) is the respectful form of he, but less than അദ്ദേഹം (addēhaṁ)"
+    "he-near": "he (proximal): ഇങ്ങേര് (iṅṅērŭ) is the respectful form of he, but less than ഇദ്ദേഹം (iddēhaṁ)"
+  notes: "Each row sets a form that English Wiktionary marks colloquial or alternative, or less respectful, beside the standard word it names: എന്റ (enṟa) for എന്റെ (enṟe), അപ്പ (appa) for അപ്പോൾ (appōḷ), ചളി (caḷi) for ചെളി (ceḷi), വെക്കം (vekkaṁ) for വേഗം (vēgaṁ), ഒണ്ട് (oṇṭŭ) for ഉണ്ട് (uṇṭŭ), നിക്കുക (nikkuka) for നിൽക്കുക (nilkkuka) and എമ്പത് (empatŭ) for എൺപത് (eṇpatŭ). For the respectful he, Wiktionary says that അദ്ദേഹം (addēhaṁ) and ഇദ്ദേഹം (iddēhaṁ) are used for mahatmas, celebrities, dignitaries and politicians, and that അങ്ങേര് (aṅṅērŭ) and ഇങ്ങേര് (iṅṅērŭ) are respectful, but less than those; source: English Wiktionary, the Malayalam entries (CC BY-SA), kaikki.org dump of 2026-12-16."
