@@ -30,6 +30,7 @@ import dictionary_index as di  # noqa: E402
 import dictionary_lib as dl  # noqa: E402
 import dictionary_normalise as dn  # noqa: E402
 import dictionary_pack as dp  # noqa: E402
+import dictionary_lexemes as dlx  # noqa: E402
 import dictionary_translations as dtr  # noqa: E402
 import dictionary_validate as dv  # noqa: E402
 
@@ -198,6 +199,38 @@ class TranslationsTest(unittest.TestCase):
         err = dv.Errors()
         dv.check_entry(bad, self.cfg, err, packed=False, sources={"w", "x"})
         self.assertTrue(err.items)
+
+
+class LexemesTest(unittest.TestCase):
+    """Entries from Wikidata lexemes (source `d`)."""
+
+    def lexemes(self):
+        def lx(i, cuneiform, latin, cat, glosses):
+            return {"id": i, "lexicalCategory": cat,
+                    "lemmas": {"sux-xsux": {"value": cuneiform}, "sux-latn": {"value": latin}},
+                    "senses": [{"glosses": {"en": {"value": g}}} for g in glosses]}
+        return [lx("L1", "\U00012022\U00012004", "zeh", "Q1084", ["piglet"]),
+                lx("L2", "\U00012022\U00012004", "zeh", "Q1084", ["young pig", "piglet"]),
+                lx("L3", "\U00012000", "a", "Q147276", ["water"]),            # proper noun: not kept
+                lx("L4", "\U00012001", "ab", "Q1084", [])]                    # no English gloss
+
+    def test_lexemes_become_entries_with_source_id_and_transliteration(self):
+        cfg = dl.load_config("sux")
+        recs, rep = dlx.build(cfg, self.lexemes(), set())
+        self.assertEqual(len(recs), 1)
+        r = recs[0]
+        self.assertEqual((r["src"], r["sr"], r["rd"]), ("d", "L1", "zeh"))
+        self.assertEqual([s["glosses"][0] for s in r["senses"]], ["piglet", "young pig"])
+        entries, _ = dc.convert(cfg, recs)
+        self.assertEqual((entries[0]["src"], entries[0]["sr"], entries[0]["rd"]), ("d", "L1", "zeh"))
+        err, _ = dv.validate_entries(cfg, entries)
+        self.assertFalse(err.items, err.items)
+
+    def test_a_word_with_its_own_page_is_skipped(self):
+        cfg = dl.load_config("sux")
+        recs, rep = dlx.build(cfg, self.lexemes(), {"\U00012022\U00012004"})
+        self.assertEqual(recs, [])
+        self.assertEqual(rep["skipped"]["already has its own entry or is a form"], 2)
 
 
 class ConvertTest(unittest.TestCase):

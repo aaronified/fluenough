@@ -100,6 +100,7 @@ def build(cfg: dict, rows, have: set[str]) -> tuple[list[dict], dict]:
     flt = cfg["filters"]
     pos_map = flt["pos"]
     blocker = dl.Blocker(cfg)
+    latin = any(sc.upper().startswith("LATIN") for sc in cfg["scripts"])
     drop = set(flt.get("drop_sense_tags", []))
     skip: Counter = Counter()
     per: dict[tuple[str, str], list[tuple[str, str | None]]] = defaultdict(list)
@@ -122,8 +123,9 @@ def build(cfg: dict, rows, have: set[str]) -> tuple[list[dict], dict]:
         if w in have:
             skip["already has its own entry or is a form"] += 1
             continue
-        if re.search(r"[A-Za-z0-9()\[\]{}<>/\\@#,;:!?=+*_|~^$%&\"]", w) or w.startswith("-") or w.endswith("-"):
-            skip["headword has a Latin letter, digit or punctuation"] += 1
+        if re.search(r"[0-9()\[\]{}<>/\\@#,;:!?=+*_|~^$%&\"]", w) or w.startswith("-") or w.endswith("-") \
+                or (not latin and re.search(r"[A-Za-z]", w)):
+            skip["headword has a digit, punctuation or a Latin letter outside a Latin-script language"] += 1
             continue
         if len(w.split()) > MAX_WORDS_IN_HEADWORD or not dl.script_ok(w, cfg):
             skip["headword not wholly in the script, or too long"] += 1

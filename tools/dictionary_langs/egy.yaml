@@ -1,0 +1,82 @@
+# The Egyptian dictionary's config (wiki/Dictionary-New-Language.md). Built 2026-12-16 from
+# Wikidata lexemes (CC0; `src: "d"`) and the few hieroglyph-headword Wiktionary pages. Headword in
+# the language's first script of assets/languages.yaml. No IPA engine: none shipped.
+# Quote every scalar. Tool data only.
+schema: 1
+language: "egy"
+name: "Egyptian"
+scripts: ["EGYPTIAN"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Egyptian"
+    url: "https://kaikki.org/dictionary/Egyptian/kaikki.org-dictionary-Egyptian.jsonl"
+    lang_code: "egy"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Egyptian"
+  lexemes:
+    kind: "wikidata_lexemes"
+    lemma_code: "egy-x-Q132659"
+    reading_code: "egy-x-Q131362896"
+    url: "https://dumps.wikimedia.org/wikidatawiki/entities/latest-lexemes.json.bz2"
+    licence: "CC0 1.0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    page_url: "https://www.wikidata.org/wiki/Lexeme:{id}"
+filters:
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    classifier: "clf"
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "error-unrecognized-form"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  block_words: ["tatoeba"]
+  block_patterns: ["^tatoeba"]
+  block_phrases: []
+  link_tlds: ["in"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+engines:
+  reading: false
+  variety: "Egyptian as Wiktionary writes it"
+checks: []
+collation:
+  alphabet: ["𓀻", "𓁶", "𓁷", "𓁹", "𓂋", "𓂓", "𓂚", "𓂝", "𓂧", "𓂸", "𓃀", "𓃂", "𓃛", "𓃹", "𓄂", "𓄋", "𓄑", "𓄔", "𓄖", "𓄚", "𓄞", "𓄟", "𓄡", "𓄤", "𓄥", "𓄫", "𓄿", "𓅓", "𓅘", "𓅜", "𓅠", "𓅡", "𓅨", "𓅭", "𓅮", "𓅱", "𓅷", "𓆄", "𓆎", "𓆑", "𓆓", "𓆞", "𓆱", "𓆷", "𓆼", "𓇅", "𓇉", "𓇋", "𓇓", "𓇛", "𓇥", "𓈋", "𓈍", "𓈎", "𓈖", "𓈙", "𓈟", "𓉐", "𓉔", "𓉺", "𓉻", "𓊃", "𓊄", "𓊢", "𓊨", "𓊪", "𓊵", "𓊹", "𓋁", "𓋭", "𓋴", "𓋹", "𓌉", "𓌡", "𓌢", "𓌨", "𓌳", "𓌸", "𓍋", "𓍑", "𓍘", "𓍯", "𓍲", "𓍿", "𓎔", "𓎛", "𓎟", "𓎡", "𓎼", "𓏃", "𓏇", "𓏌", "𓏏", "𓏠", "𓏲", "𓏶", "𓐍", "𓐝", "𓐠", "𓐪"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60

@@ -88,7 +88,7 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
         return index.setdefault(key, ([], []))
 
     for n, e in enumerate(entries):
-        d = {k: e[k] for k in ("h", "p", "g", "ipa", "ph", "rd", "hf", "src") if k in e}
+        d = {k: e[k] for k in ("h", "p", "g", "ipa", "ph", "rd", "hf", "src", "sr") if k in e}
         senses = []
         for s in e["s"]:
             s = dict(s)
@@ -217,6 +217,12 @@ def build(cfg: dict, entries: list[dict], sources: dict, out: Path) -> tuple[dic
                       "licence": xs["licence"], "licence_url": xs["licence_url"],
                       "url": xs["url"], "page_url": xs["page_url"],
                       "dump": wsrc.get("date"), "adapted": True}
+    ls = cfg["sources"].get("lexemes")
+    if ls and any(e.get("src") == "d" for e in entries):
+        table["d"] = {"name": "Wikidata lexemes", "via": "Wikidata lexeme dump (wikidata.org)",
+                      "licence": ls["licence"], "licence_url": ls["licence_url"],
+                      "url": ls["url"], "page_url": ls["page_url"],
+                      "dump": wsrc.get("date"), "adapted": True}
     manifest = {
         "format": dl.FORMAT_VERSION, "language": cfg["language"], "name": cfg["name"],
         "version": wsrc.get("date"), "state": "complete", "reviewed": False,
@@ -309,6 +315,14 @@ def notice(cfg: dict, m: dict, engine_pron: bool = True) -> str:
                  f"{x['dump']}); the first gloss of each sense is the title of the English page "
                  f"(`{x['page_url']}` with it for `{{title}}`). They carry no forms or examples of their "
                  f"own. Nothing was typed or composed.\n")
+    d = m["sources"].get("d")
+    if d:
+        xtext += (f"* **Wikidata lexemes** (https://www.wikidata.org/), released under {d['licence']} "
+                  f"({d['licence_url']}), from the lexeme dump ({d['url']}). Entries marked `src: \"d\"` "
+                  f"take headword, part of speech, English glosses and (`rd`) the Latin-letter "
+                  f"transliteration from a lexeme; its page is `{d['page_url']}` with the entry's `sr` "
+                  f"(the lexeme id) for `{{id}}`. They carry no forms or examples of their own. "
+                  f"Nothing was typed or composed.\n")
     return f"""# {cfg['name']} dictionary pack: notice
 
 This pack is published under **{m['licence']}** ({m['licence_url']}). It is a

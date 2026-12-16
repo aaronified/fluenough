@@ -997,7 +997,12 @@ def convert(cfg: dict, records) -> tuple[list[dict], dict]:
             "id": f"{word}#{pos}", "h": word, "p": pos, "s": [], "fm": [], "ety": [],
             "_gender": set(), "_der": [], "_rel": [], "_ant": [], "_title": title})
         if rec.get("src") and "src" not in e:
-            e["src"] = rec["src"]       # a record from a source other than Wiktionary's own pages
+            # A record from a source other than Wiktionary's own pages: its source
+            # code, its id in that source, and a Latin-letter reading it carries.
+            e["src"] = rec["src"]
+            for k in ("sr", "rd"):
+                if isinstance(rec.get(k), str) and rec[k]:
+                    e[k] = rec[k]
         e["s"].extend(senses)
         e["_gender"] |= genders
         for hf in [*extra_hf, *convert_script_forms(rec, cfg, word, skips)]:
@@ -1278,11 +1283,12 @@ def main(argv: list[str]) -> int:
     work = dl.work_dir(args.work, cfg["language"])
     src = Path(args.input) if args.input else work / "wiktionary.jsonl.gz"
     records = dl.read_jsonl_gz(src)
-    extra = work / "translations.jsonl.gz"
-    if not args.input and extra.is_file():
-        # Words only in the translation tables of English entries
-        # (dictionary_translations.py): read after the language's own pages.
-        records = itertools.chain(records, dl.read_jsonl_gz(extra))
+    if not args.input:
+        # Words from other sources (dictionary_translations.py, dictionary_lexemes.py):
+        # read after the language's own pages.
+        for name in ("translations.jsonl.gz", "lexemes.jsonl.gz"):
+            if (work / name).is_file():
+                records = itertools.chain(records, dl.read_jsonl_gz(work / name))
     entries, report = convert(cfg, records)
     dl.gz_write(work / "entries.jsonl.gz",
                 "".join(dl.jdump(e) + "\n" for e in entries).encode("utf-8"))

@@ -38,6 +38,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--input", help="a local kaikki file instead of the URL (tests)")
     ap.add_argument("--tatoeba-dir", help="a local copy of Tatoeba's per_language folder (tests)")
     ap.add_argument("--translations-input", help="a local raw-wiktextract file for the translations step")
+    ap.add_argument("--lexemes-input", help="a local file of Wikidata lexeme JSON lines for the lexemes step")
     args = ap.parse_args(argv)
     lang, work, out = args.lang, args.work, args.out
     pack = Path(out) / lang
@@ -56,6 +57,11 @@ def main(argv: list[str]) -> int:
         if args.translations_input:
             tr += ["--input", args.translations_input]
         steps.append(("translations", tr))
+    if "lexemes" in cfg["sources"]:
+        lx = [*py, str(HERE / "dictionary_lexemes.py"), lang, "--work", work]
+        if args.lexemes_input:
+            lx += ["--input", args.lexemes_input]
+        steps.append(("lexemes", lx))
     steps += [
         ("convert", [*py, str(HERE / "dictionary_convert.py"), lang, "--work", work]),
         *([("examples", [*py, str(HERE / "dictionary_examples.py"), lang, "--work", work])]

@@ -50,6 +50,15 @@ sources:
   # ships no romanised text: every pair was blocked by the `[a-z]` pattern in a
   # trial run. Add the block (lang "kas", translation "eng", licence CC BY 2.0 FR)
   # when Tatoeba has Perso-Arabic Kashmiri sentences with translations.
+  # Words with no page of their own that English entries list as translations
+  # (tools/dictionary_translations.py); each such entry carries `src: "x"`.
+  translations:
+    kind: "wiktionary_translations"
+    lang_code: "ks"
+    url: "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Translations"
 filters:
   # Parts of speech kept, by kaikki's name. Not kept: `name` (proper nouns, 139),
   # `character` (the letters, 118), `suffix`, `prefix`, `contraction`.

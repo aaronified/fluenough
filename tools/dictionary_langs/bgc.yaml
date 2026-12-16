@@ -1,0 +1,83 @@
+# The Haryanvi dictionary's config (wiki/Dictionary-New-Language.md). Built 2026-12-16 from
+# the raw wiktextract dump (no per-language extract on kaikki.org): cut with
+# tools/dictionary_rawfilter.py, run with `dictionary_run.py --input`; words with no page
+# of their own come from English entries' translation tables (`src: "x"`). Headword in
+# the language's first script of assets/languages.yaml. No IPA engine: none shipped.
+# Quote every scalar. Tool data only.
+schema: 1
+language: "bgc"
+name: "Haryanvi"
+scripts: ["DEVANAGARI"]
+pack:
+  licence: "CC BY-SA 4.0"
+  licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  min_app: "0.14.0"
+  shard_entries: 1000
+  index_shard_keys: 40000
+  budget_pack_bytes: 41943040
+  budget_file_bytes: 20971520
+sources:
+  wiktionary:
+    kind: "kaikki"
+    dump: "Haryanvi"
+    url: "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+    lang_code: "bgc"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Haryanvi"
+  translations:
+    kind: "wiktionary_translations"
+    lang_code: "bgc"
+    url: "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    page_url: "https://en.wiktionary.org/wiki/{title}#Translations"
+filters:
+  pos:
+    noun: "noun"
+    verb: "verb"
+    adj: "adj"
+    adv: "adv"
+    pron: "pron"
+    det: "det"
+    prep: "prep"
+    postp: "postp"
+    conj: "conj"
+    intj: "intj"
+    num: "num"
+    particle: "part"
+    classifier: "clf"
+  drop_sense_tags: ["archaic", "obsolete", "rare", "offensive", "derogatory",
+                    "pejorative", "proscribed", "ethnic-slur", "slur", "vulgar",
+                    "misspelling", "nonstandard"]
+  drop_form_tags: ["obsolete", "archaic", "rare", "no-table-tags", "table-tags",
+                   "inflection-template", "class", "romanization", "canonical",
+                   "error-unrecognized-form"]
+  forms_in_script: true
+  max_senses: 12
+  max_examples_per_sense: 2
+  max_examples_per_entry: 5
+  example_max_chars: 140
+  max_forms: 320
+  max_related: 12
+  etymology_max_chars: 500
+examples:
+  max_digits: 4
+  block_words: ["tatoeba"]
+  block_patterns: ["[a-z]", "^tatoeba", "^सेक्स", "^संभोग", "^सम्भोग", "^बलात्कार", "^आत्महत्या", "^आत्मघात", "^वेश्या", "^देहविक्रय", "^पॉर्न", "^पोर्न", "^शिश्न", "^स्तन", "^मैथुन", "^हस्तमैथुन", "^लैंगिक", "^कंडोम", "^निरोध$"]
+  block_phrases: []
+  link_tlds: ["in"]
+  sensitive_tags: ["vulgar", "slur", "ethnic-slur", "derogatory", "offensive", "pejorative"]
+  sensitive_share: 0.5
+engines:
+  reading: false
+  variety: "Haryanvi as Wiktionary writes it"
+checks: []
+collation:
+  alphabet: ["अ", "आ", "ई", "उ", "ऊ", "ए", "ऐ", "ओ", "औ", "क", "ख", "ग", "घ", "च", "छ", "ज", "झ", "ट", "ठ", "ड", "ढ", "ण", "त", "थ", "द", "ध", "न", "प", "फ", "ब", "भ", "म", "य", "र", "ऱ", "ल", "ळ", "व", "श", "स", "ह"]
+search:
+  strip_marks: false
+  lowercase: true
+  gloss_senses: 3
+  gloss_min_len: 3
+  gloss_max_entries_per_word: 60
