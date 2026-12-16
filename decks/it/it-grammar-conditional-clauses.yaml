@@ -1,0 +1,47 @@
+schema: 1
+id: "it-grammar-conditional-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "it", iso639_3: "ita", name: "Italian", script: "latin", tts: "it-IT", icon: "It" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://it.wikipedia.org/wiki/Periodo_ipotetico"
+pattern:
+  slots: ["protasi", "apodosi"]
+  entries:
+    - lemma: "piovere"
+      key: "se-realta"
+      ipa: "pjoˈvere"
+      forms:
+        "protasi": "se piove"
+        "apodosi": "non verrà"
+      ipas:
+        "protasi": "se ˈpjove"
+        "apodosi": "non verˈra"
+    - lemma: "avere"
+      key: "se-realta-imperativo"
+      ipa: "aˈvere"
+      forms:
+        "protasi": "se hai fame"
+        "apodosi": "mangia"
+      ipas:
+        "protasi": "se aj ˈfame"
+        "apodosi": "ˈmandʒa"
+    - lemma: "essere"
+      key: "se-possibilita"
+      ipa: "ˈɛssere"
+      forms:
+        "protasi": "se fossi ricco"
+        "apodosi": "ti aiuterei"
+      ipas:
+        "protasi": "se ˈfossi ˈrikko"
+        "apodosi": "ti ajuteˈrej"
+    - lemma: "sapere"
+      key: "se-irrealta-passato"
+      ipa: "saˈpere"
+      forms:
+        "protasi": "se avessi saputo il suo indirizzo"
+        "apodosi": "le avrei scritto"
+      ipas:
+        "protasi": "se aˈvessi saˈputo il ˈsuo indiˈrittso"
+        "apodosi": "le aˈvrej ˈskritto"

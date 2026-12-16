@@ -1,0 +1,20 @@
+schema: 1
+id: "it-en-grammar-conditional-clauses"
+kind: "layer"
+core: "it-grammar-conditional-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Conditional sentences: se"
+license: "CC-BY-SA-4.0"
+description: "The three types of conditional sentence (periodo ipotetico) from Italian Wikipedia, shown with four real Tatoeba sentences. Not yet checked by an Italian speaker: please report any mistake."
+pattern:
+  name: "Conditional sentences: se"
+  slot_name: "clause"
+  slots:
+    "protasi": "if-clause (the protasis)"
+    "apodosi": "main clause (the apodosis)"
+  entries:
+    "se-realta": "If it rains, he won't come. (type I, reality)"
+    "se-realta-imperativo": "If you're hungry, eat. (type I, with an imperative)"
+    "se-possibilita": "If I were rich, I would help you. (type II, possibility)"
+    "se-irrealta-passato": "If I had known her address, I would have written to her. (type III, unreality in the past)"
+  notes: "A conditional sentence (periodo ipotetico) has a conditional clause, the protasis, and a main clause, the apodosis (Italian Wikipedia, Periodo ipotetico). Italian Wikipedia gives three types. Type I, reality: the indicative in both clauses, and the imperative is possible in the main clause. Type II, possibility: the imperfect subjunctive in the if-clause and the present conditional in the main clause; the imperative is possible in the main clause. Type III, unreality: for the present, the imperfect subjunctive and the present conditional (the same pattern as type II); for the past, the past perfect subjunctive and the past conditional. The four rows are four of the sentences in the sentences deck: Se piove, non verrà (type I), Se hai fame, mangia (type I with the imperative), Se fossi ricco, ti aiuterei (type II) and Se avessi saputo il suo indirizzo le avrei scritto (type III, past), each with the English translation Tatoeba gives. English Wikipedia's page on Italian grammar adds that the imperfect often replaces the conditional and the subjunctive in speech (Se lo sapevo, andavo in spiaggia, If I had known it, I would have gone to the beach): prescriptivists consider it incorrect, but it is tolerated in most writing. The unit's last sentence shows this. Sources: Italian Wikipedia, Periodo ipotetico; English Wikipedia, Italian grammar; sentences from Tatoeba (CC BY 2.0 FR). This unit is thin: it shows the patterns with real sentences and does not teach every connective (such as qualora or purché)."

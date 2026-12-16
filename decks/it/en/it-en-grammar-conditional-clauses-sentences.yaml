@@ -1,0 +1,85 @@
+schema: 1
+id: "it-en-grammar-conditional-clauses-sentences"
+kind: "layer"
+core: "it-grammar-conditional-clauses-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Conditional sentences"
+description: "10 Italian sentences from Tatoeba with their English translations from Tatoeba, each showing a type of conditional sentence (periodo ipotetico). Base glosses are the entry glosses of English Wiktionary. Not yet checked by an Italian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+cards:
+  "it-8586":
+    native: "If you're hungry, eat."
+    notes:
+      "n1": "Type I, reality: the if-clause is in the indicative, and the result clause may be an imperative (Italian Wikipedia, Periodo ipotetico, which gives Se c'è il sole, mettiti la crema abbronzante). Hai is avere; mangia is mangiare. Sentence from Tatoeba, #11626221; translation #5137173."
+    bases:
+      "Se": "if"
+      "fame": "hunger"
+  "it-8587":
+    native: "If it rains, he won't come."
+    notes:
+      "n1": "Type I, reality: indicative in the if-clause and indicative in the result clause (Italian Wikipedia, Periodo ipotetico, which gives Se non studi, verrai bocciato). Verrà is venire in the future. Sentence from Tatoeba, #2576395; translation #1438061."
+    bases:
+      "Se": "if"
+      "non": "not"
+  "it-8588":
+    native: "If you didn't know, now you know."
+    notes:
+      "n1": "Type I, reality: indicative in both clauses, here the imperfect (sapevi) and the present (sai), both from sapere (Italian Wikipedia, Periodo ipotetico, type I). Sentence from Tatoeba, #7274501; translation #7268038."
+    bases:
+      "Se": "if"
+      "non": "not"
+      "lo": "the; it; him"
+  "it-8589":
+    native: "If I were rich, I would help you."
+    notes:
+      "n1": "Type II, possibility: the imperfect subjunctive in the if-clause (fossi, from essere) and the present conditional in the result clause (aiuterei, from aiutare) (Italian Wikipedia, Periodo ipotetico, which gives Se fossi ricco, comprerei un'automobile). Sentence from Tatoeba, #11072527; translation #11072522."
+    bases:
+      "Se": "if"
+      "ti": "you; to you"
+  "it-8590":
+    native: "If I were you, I'd start immediately."
+    notes:
+      "n1": "Type II, possibility: imperfect subjunctive (fossi, from essere) and present conditional (comincerei, from cominciare). Italian Wikipedia's Periodo ipotetico gives the same pattern for the present unreal: Se fossi nei tuoi panni, glielo direi. Sentence from Tatoeba, #10745968; translation #5062412."
+    bases:
+      "Se": "if"
+      "immediatamente": "immediately; at once"
+  "it-8591":
+    native: "If I were you, I would buy it."
+    notes:
+      "n1": "Type II, possibility: imperfect subjunctive (fossi, from essere) and present conditional (comprerei, from comprare); the pattern of Italian Wikipedia's Periodo ipotetico, type II. Sentence from Tatoeba, #4404450; translation #3523557."
+    bases:
+      "Se": "if"
+      "lo": "the; it; him"
+  "it-8592":
+    native: "If I had known her address, I would have written to her."
+    notes:
+      "n1": "Type III, unreality in the past: the past perfect subjunctive in the if-clause (avessi saputo) and the past conditional in the result clause (avrei scritto) (Italian Wikipedia, Periodo ipotetico, which gives Se fossi stato nei tuoi panni, gliel'avrei detto). Avessi and avrei are avere; saputo is sapere; scritto is scrivere. Sentence from Tatoeba, #818272; translation #309396."
+    bases:
+      "Se": "if"
+      "il": "the"
+      "indirizzo": "address"
+      "le": "the"
+  "it-8593":
+    native: "If I had known her address, I could have visited her."
+    notes:
+      "n1": "Type III, unreality in the past: past perfect subjunctive (avessi saputo) and past conditional (avrei potuto). Potuto is potere; visitarla is visitare with the pronoun la joined on. Sentence from Tatoeba, #1309977; translation #30639."
+    bases:
+      "Se": "if"
+      "il": "the"
+      "indirizzo": "address"
+  "it-8594":
+    native: "Had he known the truth, he would have told me."
+    notes:
+      "n1": "Type III, unreality in the past: past perfect subjunctive (avesse saputo) and past conditional (l'avrebbe detta). Avesse and avrebbe are avere; detta is dire. Sentence from Tatoeba, #3853329; translation #30694."
+    bases:
+      "Se": "if"
+      "la": "the"
+  "it-8595":
+    native: "If I'd known earlier, I'd have prepared something to eat for you."
+    notes:
+      "n1": "Colloquial form: the imperfect indicative (sapevo) stands in the if-clause where the formal pattern has the past perfect subjunctive. English Wikipedia's page on Italian grammar says the imperfect often replaces the conditional and the subjunctive in speech, which prescriptivists consider incorrect but which is tolerated in most writing. Sentence from Tatoeba, #13896133; translation #13896132."
+    bases:
+      "Se": "if"
+      "lo": "the; it; him"
+      "ti": "you; to you"
