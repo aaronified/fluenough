@@ -51,3 +51,23 @@ Left for the owner:
 - Branches `tools/ar-transcribe`, `phonetics/ar-registry`, `decks/ar-a1-wave1`, `decks/ar-a1-wave2` and `decks/ar-phonetics-wave1` are left to delete after their PRs merge.
 
 Lessons: a Latin reading that starts with ʿ or ʾ after Arabic script in English-layer prose is rejected by the validator (write the reading with a leading letter or a gloss); dump romanisations carry case endings, so a sweep for -u, -i, -in endings and for past-tense lemmas used as present is needed; Haiku fixers stop on unmatched quoted text, so give them exact locations; a review of the wave caught plurals the dump had not given and the builder had derived by pattern.
+
+## 5. Completion session (2026-12-17)
+
+Owner order: Arabic to Complete (Wiktionary and Tatoeba maximum, or the B1 plan plus 72 culture cards, whichever is smaller); nothing composed. Method: kaikki.org Wiktionary dump (fetched 2026-12-17) and Tatoeba's Arabic sentences; words picked from Wiktionary's own category for each theme, sense-level match required, frequency in Tatoeba at least 1, homographs of verb forms dropped; reading is Wiktionary's romanisation, `ipa` from `tools/transcribe.py`.
+
+Baseline B1Progress (decks-live index before): planned words 2,753, written 653 (23.7%), units written 35 of 91, grammar 6 of 20, culture 0 of 72.
+
+| PR | What | Review |
+|---|---|---|
+| #2224 (merged) | 21 A2 word units, `ar-5000..5497`, 270 of 498 cards kept | dropped 228 (wrong or rare sense, off theme) |
+| #2225 | grammar: past tense, imperative, passive, dual, plural forms, verb patterns, from Wiktionary tables | 19 entries dropped, prose fixed |
+| #2227 | 16 B1 word units, `ar-6000..6317`, 141 of 317 cards kept | dropped 176; agriculture left planned |
+| #2228 | `ar-situations.yaml`, 12 of the 14 icon sheets, existing card ids only | own check, ids validated by CI |
+
+Gaps and reasons:
+- Calendar 0 of 15: Wiktionary's day and month words are already in `ar-time`. Opinions and travel: no Wiktionary category entries. Agriculture: nothing survived review. Weather 3, cooking 1, eating-out 1, geography 2, shopping 3, cinema 1, careers 1, environment 1, housing 1, relationships 1, sports 1: Wiktionary's Arabic categories are sparse, and the review dropped specialist and wrong-sense entries.
+- Grammar not built: future, comparison, pronoun suffixes, relative clauses, conditional clauses, reported speech, number-noun agreement (Wiktionary has no table; would need Wikibooks or Wikipedia prose), construct state (unvocalised targets of the indefinite and construct forms are identical).
+- Situations: post and emergency sheets wait for services and emergencies words.
+- Still open, with the reason: culture 0 of 72 (needs Arabic Wikisource passages with rights data and a creator registry; no tool built yet), proverbs (Wiktionary has 38 multi-word Arabic proverbs; each needs per-word bases), sentence decks (each Tatoeba word needs a base card), topics.
+- Lessons: a Wiktionary gloss is often a homograph's rare sense, so every batch needs the review; grammar deck ids must be `ar-grammar-<path topic>`; a reading starting with ʿ or ʾ in prose needs the word "reading" before it; a gloss with `!`, `?` or a full stop is refused.
