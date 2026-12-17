@@ -43,6 +43,7 @@ Owner standing order: Complete is the Wiktionary and Tatoeba maximum, or B1 plus
 - **Grammar, 15 path units to the B1 mark** as 20 grammar decks with English layers: sound differences, word order (29 Tatoeba sentences split into subject, object, verb), vowel harmony, suffix logic, present continuous, aorist, future, possessive, six cases, past, reported past, negation, imperatives, conditional (two decks), participles, clauses, passive, causative, reported speech. Every verb form is a cell of Wiktionary's conjugation table, every noun form of its declension table. The path units are written entries.
 - **Culture** 72 of 72 (`tr-culture-1` to `-4`: Turkish Wikipedia titles with the first sentence of the English article), **proverbs** 59 (`tr-proverbs-1` to `-3`), **situations** 14 sheets, **facts** 32, **topics** 26.
 - Card ids: culture tr-9000 to tr-9071, proverbs tr-9100 to tr-9158 (own ranges; `--next-id` now returns above 9158, so word builders must not take it blindly).
+- **Word units, A2 to B1** (PRs #2179, #2180, #2181, #2182, squash-merged to decks-live): 42 word units from daily life to abstract words, B1 mark included, card ids tr-2000 to tr-4099. Every word, gloss, IPA and inflection note comes from the kaikki Wiktionary dump of 2026-10-30. Wordlists are hand-named lemmas plus members of Wiktionary `tr:` topic categories (the Wiktionary API stayed at 429, so HTML category pages were used). A Sonnet review found off-sense glosses and wrong parts of speech, fixed; about 28 off-theme or non-everyday cards removed. Branches left for the owner to delete: `decks/tr-c-grammar-1`, `decks/tr-c-culture`, `decks/tr-c-topics`, `decks/tr-c-a2-words-1` to `-4`.
 
 Shortfalls, with reasons:
 
@@ -54,3 +55,6 @@ Shortfalls, with reasons:
 | No new creators for Yunus Emre, Nâzım Hikmet, Mimar Sinan | A Wikipedia-sourced card has an anonymous source, which the validator refuses beside a creator |
 | Multi-word verbs, professional decks | Outside this pass; no Wiktionary category for Turkish multi-word verbs was found |
 | Narrow IPA (`phonetic`) | No Turkish rules file or engine in `tools/` |
+| `tr-phone` 45 of 46 planned | `e-posta` is hyphenated and the validator splits it |
+| Word-unit plan 2,823 of 2,844 (99.3%) | Unit `words:` counts in `tr-path.yaml` were lowered to the card counts after removals, so the path reads 2,823 planned = 2,823 written |
+| Sentences decks and examples for word units | Tatoeba sentences have no lemma bases, and the validator wants one for every word of an example; no examples on word cards |
