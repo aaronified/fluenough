@@ -1,0 +1,305 @@
+schema: 1
+id: "hu-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "hu", iso639_3: "hun", name: "Hungarian", script: "latin", tts: "hu-HU", icon: "M" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "hat and hát"
+      key: "a-length-hat-hat"
+      forms:
+        "first": "hat"
+        "second": "hát"
+    - lemma: "part and párt"
+      key: "a-length-part-part"
+      forms:
+        "first": "part"
+        "second": "párt"
+    - lemma: "agy and ágy"
+      key: "a-length-agy-agy"
+      forms:
+        "first": "agy"
+        "second": "ágy"
+    - lemma: "gaz and gáz"
+      key: "a-length-gaz-gaz"
+      forms:
+        "first": "gaz"
+        "second": "gáz"
+    - lemma: "utal and utál"
+      key: "a-length-utal-utal"
+      forms:
+        "first": "utal"
+        "second": "utál"
+    - lemma: "rak and rák"
+      key: "a-length-rak-rak"
+      forms:
+        "first": "rak"
+        "second": "rák"
+    - lemma: "vad and vád"
+      key: "a-length-vad-vad"
+      forms:
+        "first": "vad"
+        "second": "vád"
+    - lemma: "arany and arány"
+      key: "a-length-arany-arany"
+      forms:
+        "first": "arany"
+        "second": "arány"
+    - lemma: "papa and pápa"
+      key: "a-length-papa-papa"
+      forms:
+        "first": "papa"
+        "second": "pápa"
+    - lemma: "akar and akár"
+      key: "a-length-akar-akar"
+      forms:
+        "first": "akar"
+        "second": "akár"
+    - lemma: "el and él"
+      key: "e-length-el-el"
+      forms:
+        "first": "el"
+        "second": "él"
+    - lemma: "fel and fél"
+      key: "e-length-fel-fel"
+      forms:
+        "first": "fel"
+        "second": "fél"
+    - lemma: "mely and mély"
+      key: "e-length-mely-mely"
+      forms:
+        "first": "mely"
+        "second": "mély"
+    - lemma: "szeles and széles"
+      key: "e-length-szeles-szeles"
+      forms:
+        "first": "szeles"
+        "second": "széles"
+    - lemma: "ver and vér"
+      key: "e-length-ver-ver"
+      forms:
+        "first": "ver"
+        "second": "vér"
+    - lemma: "vesz and vész"
+      key: "e-length-vesz-vesz"
+      forms:
+        "first": "vesz"
+        "second": "vész"
+    - lemma: "kemény and kémény"
+      key: "e-length-kemeny-kemeny"
+      forms:
+        "first": "kemény"
+        "second": "kémény"
+    - lemma: "kerek and kerék"
+      key: "e-length-kerek-kerek"
+      forms:
+        "first": "kerek"
+        "second": "kerék"
+    - lemma: "vet and vét"
+      key: "e-length-vet-vet"
+      forms:
+        "first": "vet"
+        "second": "vét"
+    - lemma: "meg and még"
+      key: "e-length-meg-meg"
+      forms:
+        "first": "meg"
+        "second": "még"
+    - lemma: "kor and kór"
+      key: "o-length-kor-kor"
+      forms:
+        "first": "kor"
+        "second": "kór"
+    - lemma: "tol and tó"
+      key: "o-length-tol-to"
+      forms:
+        "first": "tol"
+        "second": "tó"
+    - lemma: "öt and őt"
+      key: "o-length-umlaut-ot-ot"
+      forms:
+        "first": "öt"
+        "second": "őt"
+    - lemma: "tör and tőr"
+      key: "o-length-umlaut-tor-tor"
+      forms:
+        "first": "tör"
+        "second": "tőr"
+    - lemma: "elöl and elől"
+      key: "o-length-umlaut-elol-elol"
+      forms:
+        "first": "elöl"
+        "second": "elől"
+    - lemma: "sor and sör"
+      key: "round-front-sor-sor"
+      forms:
+        "first": "sor"
+        "second": "sör"
+    - lemma: "kor and kör"
+      key: "round-front-kor-kor"
+      forms:
+        "first": "kor"
+        "second": "kör"
+    - lemma: "gomb and gömb"
+      key: "round-front-gomb-gomb"
+      forms:
+        "first": "gomb"
+        "second": "gömb"
+    - lemma: "esik and eszik"
+      key: "s-sz-esik-eszik"
+      forms:
+        "first": "esik"
+        "second": "eszik"
+    - lemma: "hús and húsz"
+      key: "s-sz-hus-husz"
+      forms:
+        "first": "hús"
+        "second": "húsz"
+    - lemma: "sem and szem"
+      key: "s-sz-sem-szem"
+      forms:
+        "first": "sem"
+        "second": "szem"
+    - lemma: "kés and kész"
+      key: "s-sz-kes-kesz"
+      forms:
+        "first": "kés"
+        "second": "kész"
+    - lemma: "só and szó"
+      key: "s-sz-so-szo"
+      forms:
+        "first": "só"
+        "second": "szó"
+    - lemma: "másik and mászik"
+      key: "s-sz-masik-maszik"
+      forms:
+        "first": "másik"
+        "second": "mászik"
+    - lemma: "test and teszt"
+      key: "s-sz-test-teszt"
+      forms:
+        "first": "test"
+        "second": "teszt"
+    - lemma: "rés and rész"
+      key: "s-sz-res-resz"
+      forms:
+        "first": "rés"
+        "second": "rész"
+    - lemma: "kéz and kész"
+      key: "z-sz-kez-kesz"
+      forms:
+        "first": "kéz"
+        "second": "kész"
+    - lemma: "méz and mész"
+      key: "z-sz-mez-mesz"
+      forms:
+        "first": "méz"
+        "second": "mész"
+    - lemma: "őz and ősz"
+      key: "z-sz-oz-osz"
+      forms:
+        "first": "őz"
+        "second": "ősz"
+    - lemma: "zsír and sír"
+      key: "zs-s-zsir-sir"
+      forms:
+        "first": "zsír"
+        "second": "sír"
+    - lemma: "talán and talány"
+      key: "palatal-talan-talany"
+      forms:
+        "first": "talán"
+        "second": "talány"
+    - lemma: "zuhan and zuhany"
+      key: "palatal-zuhan-zuhany"
+      forms:
+        "first": "zuhan"
+        "second": "zuhany"
+    - lemma: "pont and ponty"
+      key: "palatal-pont-ponty"
+      forms:
+        "first": "pont"
+        "second": "ponty"
+    - lemma: "meg and megy"
+      key: "palatal-meg-megy"
+      forms:
+        "first": "meg"
+        "second": "megy"
+    - lemma: "bor and por"
+      key: "voicing-bor-por"
+      forms:
+        "first": "bor"
+        "second": "por"
+    - lemma: "bár and pár"
+      key: "voicing-bar-par"
+      forms:
+        "first": "bár"
+        "second": "pár"
+    - lemma: "mind and mint"
+      key: "voicing-mind-mint"
+      forms:
+        "first": "mind"
+        "second": "mint"
+    - lemma: "köd and köt"
+      key: "voicing-kod-kot"
+      forms:
+        "first": "köd"
+        "second": "köt"
+    - lemma: "hold and holt"
+      key: "voicing-hold-holt"
+      forms:
+        "first": "hold"
+        "second": "holt"
+    - lemma: "gép and kép"
+      key: "voicing-gep-kep"
+      forms:
+        "first": "gép"
+        "second": "kép"
+    - lemma: "fog and fok"
+      key: "voicing-fog-fok"
+      forms:
+        "first": "fog"
+        "second": "fok"
+    - lemma: "vér and fér"
+      key: "voicing-ver-fer"
+      forms:
+        "first": "vér"
+        "second": "fér"
+    - lemma: "vaj and faj"
+      key: "voicing-vaj-faj"
+      forms:
+        "first": "vaj"
+        "second": "faj"
+    - lemma: "volt and folt"
+      key: "voicing-volt-folt"
+      forms:
+        "first": "volt"
+        "second": "folt"
+    - lemma: "kel and kell"
+      key: "double-kel-kell"
+      forms:
+        "first": "kel"
+        "second": "kell"
+    - lemma: "hal and hall"
+      key: "double-hal-hall"
+      forms:
+        "first": "hal"
+        "second": "hall"
+    - lemma: "szál and száll"
+      key: "double-szal-szall"
+      forms:
+        "first": "szál"
+        "second": "száll"
+    - lemma: "megy and meggy"
+      key: "double-megy-meggy"
+      forms:
+        "first": "megy"
+        "second": "meggy"
+    - lemma: "halom and hallom"
+      key: "double-halom-hallom"
+      forms:
+        "first": "halom"
+        "second": "hallom"

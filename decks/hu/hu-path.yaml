@@ -26,15 +26,23 @@ id: "hu-path"
 language: "hu"
 description: "Hungarian: the planned path to B1. Written so far: the phrasebook, the first words and 24 word units that Wiktionary could fill."
 genders: []
-alphabet: []
+alphabet: ["hu-script-letters"]
 units:
   - decks: ["hu-phrasebook", "hu-first-words", "*"]
     words: 10
-  - planned: { id: "hu-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["hu-grammar-sound-differences"]
+    grammar: ["sound-differences"]
+    words: 0
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Hungarian showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Hungarian showing sound differences" } }
+  - decks: ["hu-script-letters"]
+    words: 0
+    listening_passages:
+      - { id: "script-letters-heard", text: { "en": "A short spoken passage in Hungarian showing the letters" } }
+    reading_passages:
+      - { id: "script-letters-text", text: { "en": "A short written text in Hungarian showing the letters" } }
   - decks: ["hu-questions", "*"]
     words: 18
     listening_passages:
@@ -260,7 +268,9 @@ units:
       - { id: "help-heard", text: { "en": "A short spoken passage in Hungarian on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Hungarian on the theme help" } }
-  - planned: { id: "hu-grammar-negation", grammar: ["negation"] }
+  - decks: ["hu-grammar-negation"]
+    grammar: ["negation"]
+    words: 0
     listening_passages:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Hungarian showing negation" } }
     reading_passages:
@@ -401,7 +411,9 @@ units:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Hungarian on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Hungarian on the theme agriculture" } }
-  - planned: { id: "hu-grammar-subordinate-clauses", grammar: ["subordinate-clauses"] }
+  - decks: ["hu-grammar-subordinate-clauses"]
+    grammar: ["subordinate-clauses"]
+    words: 0
     listening_passages:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Hungarian showing subordinate clauses" } }
     reading_passages:
@@ -451,7 +463,9 @@ units:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Hungarian on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Hungarian on the theme emergencies" } }
-  - planned: { id: "hu-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["hu-grammar-reported-speech"]
+    grammar: ["reported-speech"]
+    words: 0
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Hungarian showing reported speech" } }
     reading_passages:
