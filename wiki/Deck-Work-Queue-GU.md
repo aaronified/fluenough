@@ -162,3 +162,26 @@ The WebFetch page reader refuses verse; curl on raw wikitext works (see 6.2 item
 ### 7.4 Lessons recorded for the next language
 
 Layer text and notes need a reading beside every non-Latin word (about 900 errors in B1 before it was enforced); a ref base is glossed by its card, never in the layer; a rules table needs a row for every word of its kind taught anywhere, so new adjectives need comparison rows and new verbs rows in every verb table; parallel workers duplicate cards unless each greps both decks-live and the shared branch; a grammar unit that teaches words no earlier deck teaches adds its own small word deck; verbatim culture quotes are read from gu.wikisource `Page:` namespace proofread pages (quality 3 or 4) through raw wikitext with curl, since the page reader refuses verse and the API answers 429; archive.org `/download/` is refused by the proxy, `/stream/` works.
+
+## 8. Completion pass of 2026-12-17
+
+Owner order 2026-12-16: Complete = Wiktionary+Tatoeba maximum, or B1 + culture, whichever is smaller. B1 plus culture is the smaller bound, and it is met.
+
+**B1Progress for `gu`** (ported from `B1Progress.of`, read from `decks-live` `decks/index.json`, English native; before = after, since no card changed):
+
+| Measure | Value |
+|---|---|
+| Stage | Complete |
+| Planned words to the B1 mark (unit 113) | 2,756 |
+| Written words (min(has, planned) per unit) | 2,756 (100%) |
+| Grammar topics written | 53 of 53 |
+| Culture cards (4 decks of 18) | 72 of 72 |
+| Path units written | 117 of 117 |
+
+**Done:** PR #2145 (merged, CI green, one Sonnet review, no blockers) adds the school, work and travel situation sheets to `decks/gu/gu-situations.yaml`: 13 sheets now, all 14-icon slots used by the other languages' sheets are covered. Ids are existing sourced cards; titles are English only (no composed Gujarati).
+
+**Remaining gaps and exhausted sources** (one-line reasons):
+- Professional situations: wait for the shared professions list in `decks/sections.yaml`.
+- Multi-word verbs (10 of 80 planned): gu.Wikipedia, gu.Wiktionary seeds and allowed Wikisource pages are exhausted; no further sourced seeds.
+- Culture beyond 72 cards and further culture: only public-domain English translations with translator, year and rights recorded; none found beyond those already used.
+- Dictionary pack `dictionaries/gu` is live; no open gap found.
