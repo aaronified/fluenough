@@ -1,0 +1,22 @@
+# Hungarian's sound contrasts: pairs of letters that change a word, for the speaking drill's
+# feedback and the minimal-pair drill. The pairs come from English Wikipedia's pages on the
+# Hungarian alphabet and Hungarian phonology; the pairs of words that show them are in
+# hu-grammar-sound-differences.
+schema: 1
+kind: "sounds"
+part: "core"
+id: "hu-sounds"
+language: "hu"
+contrasts:
+  - id: "vowel-length"
+    pairs: [["a", "á"], ["e", "é"], ["i", "í"], ["o", "ó"], ["ö", "ő"], ["u", "ú"], ["ü", "ű"]]
+  - id: "rounding"
+    pairs: [["o", "ö"], ["u", "ü"], ["ó", "ő"], ["ú", "ű"]]
+  - id: "sibilants"
+    pairs: [["s", "sz"], ["z", "zs"], ["z", "sz"], ["zs", "s"], ["c", "cs"]]
+  - id: "palatals"
+    pairs: [["n", "ny"], ["t", "ty"], ["g", "gy"], ["d", "gy"]]
+  - id: "voicing"
+    pairs: [["b", "p"], ["d", "t"], ["g", "k"], ["v", "f"], ["gy", "ty"], ["zs", "s"]]
+  - id: "long-consonant"
+    pairs: [["l", "ll"], ["n", "nn"], ["t", "tt"], ["g", "gg"], ["r", "rr"], ["m", "mm"]]

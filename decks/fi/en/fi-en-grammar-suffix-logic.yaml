@@ -1,0 +1,32 @@
+schema: 1
+id: "fi-en-grammar-suffix-logic"
+kind: "layer"
+core: "fi-grammar-suffix-logic"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Finnish noun endings"
+license: "CC-BY-SA-4.0"
+description: "How a Finnish noun takes its plural, genitive, partitive, essive and translative endings, for nouns the course teaches. Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Finnish noun endings"
+  slot_name: "ending"
+  slots:
+    "plural": "nominative plural (-t)"
+    "genitive": "genitive singular (-n)"
+    "partitive": "partitive singular (-a/-ä)"
+    "essive": "essive singular (as a ...)"
+    "translative": "translative singular (becoming a ...)"
+  entries:
+    "talo": "house"
+    "kirja": "book"
+    "auto": "car"
+    "juna": "train"
+    "koira": "dog"
+    "kissa": "cat"
+    "lintu": "bird"
+    "nainen": "woman"
+    "mies": "man; husband"
+    "lapsi": "child"
+    "kieli": "language; tongue"
+    "vesi": "water"
+  notes: "Finnish adds endings to a stem instead of using small separate words: -t makes the nominative plural, -n the genitive, -a, -ä, -ta or -tä the partitive, -na or -nä the essive (as a ...), -ksi the translative (becoming a ...). Many words change their stem before an ending: nainen has the stem naise-, mies has mieh-, lapsi has laps- or las-, vesi has vede-. Forms are copied from Wiktionary's Finnish inflection tables."

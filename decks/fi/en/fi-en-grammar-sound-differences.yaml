@@ -1,0 +1,27 @@
+schema: 1
+id: "fi-en-grammar-sound-differences"
+kind: "layer"
+core: "fi-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Finnish sounds: short and long"
+license: "CC-BY-SA-4.0"
+description: "Pairs of words that differ only in the length of a vowel or a consonant, such as tuli (fire), tuuli (wind) and tulli (customs). Taken from Wiktionary entries and the sounds described on Wikipedia's page on Finnish phonology. Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Finnish sounds: short and long"
+  slot_name: "length"
+  slots:
+    "short": "the word with short sounds"
+    "long vowel": "the word with a long vowel (written double)"
+    "long consonant": "the word with a long consonant (written double)"
+  entries:
+    "tuli-tuuli-tulli": "fire; wind; customs"
+    "mato-matto": "worm; carpet"
+    "kuka-kukka": "who; flower"
+    "muta-mutta": "mud; but"
+    "taka-takka": "back, backside; fireplace"
+    "kuri-kurri": "discipline; skimmed milk"
+    "lasi-lassi": "glass (substance); lassi (a drink)"
+    "kyla-kylla": "village; yes"
+    "kisa-kissa": "competition, games; cat"
+  notes: "Finnish tells words apart by length. A long vowel is written double (tuuli), and so is a long consonant (tulli). Say the long sound about twice as long as the short one; it is a different word, not an accent. Each row gives the short word and the words that differ from it only in length. Some rows have no long-vowel word."

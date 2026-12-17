@@ -1,0 +1,101 @@
+schema: 1
+id: "fi-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "fi", iso639_3: "fin", name: "Finnish", script: "latin", tts: "fi-FI", icon: "S" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba Finnish sentences with English translations (tatoeba.org, CC BY 2.0 FR), export of 2026-12-12; verbs from en.wiktionary.org"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["sentence", "reported clause"]
+  entries:
+    - lemma: "sanoa 1"
+      key: "sanoa-1"
+      forms:
+        "sentence": "Milloin voidaan sanoa, että henkilöllä on alkoholiongelma?"
+        "reported clause": "että henkilöllä on alkoholiongelma?"
+    - lemma: "sanoa 2"
+      key: "sanoa-2"
+      forms:
+        "sentence": "Hän sanoi, että hänellä oli paljon rahaa."
+        "reported clause": "että hänellä oli paljon rahaa."
+    - lemma: "kertoa 1"
+      key: "kertoa-1"
+      forms:
+        "sentence": "Opettajamme kertoi meille, mitä meidän tulisi lukea."
+        "reported clause": "mitä meidän tulisi lukea."
+    - lemma: "kertoa 2"
+      key: "kertoa-2"
+      forms:
+        "sentence": "Hän kertoi, että voisin käyttää hänen huonettaan."
+        "reported clause": "että voisin käyttää hänen huonettaan."
+    - lemma: "kysyä 1"
+      key: "kysya-1"
+      forms:
+        "sentence": "Älä epäröi kysyä, jos et ymmärrä jotain."
+        "reported clause": "jos et ymmärrä jotain."
+    - lemma: "uskoa 2"
+      key: "uskoa-2"
+      forms:
+        "sentence": "En usko, että he hyväksyvät näitä ehtoja."
+        "reported clause": "että he hyväksyvät näitä ehtoja."
+    - lemma: "tietää 1"
+      key: "tietaa-1"
+      forms:
+        "sentence": "Koskaan ei voi tietää, mitä tapahtuu huomenna."
+        "reported clause": "mitä tapahtuu huomenna."
+    - lemma: "tietää 2"
+      key: "tietaa-2"
+      forms:
+        "sentence": "En koskaan tiennyt, että se oli siellä."
+        "reported clause": "että se oli siellä."
+    - lemma: "kuulla 1"
+      key: "kuulla-1"
+      forms:
+        "sentence": "Mitä? Minä en kuule, mitä sinä sanot."
+        "reported clause": "mitä sinä sanot."
+    - lemma: "ajatella 1"
+      key: "ajatella-1"
+      forms:
+        "sentence": "En koskaan ajatellut, että tosiaan teit sen."
+        "reported clause": "että tosiaan teit sen."
+    - lemma: "ajatella 2"
+      key: "ajatella-2"
+      forms:
+        "sentence": "En ajatellut, että siinä kestäisi näin kauan."
+        "reported clause": "että siinä kestäisi näin kauan."
+    - lemma: "muistaa 1"
+      key: "muistaa-1"
+      forms:
+        "sentence": "Muistin juuri, että minun piti ostaa leipälimppu."
+        "reported clause": "että minun piti ostaa leipälimppu."
+    - lemma: "muistaa 2"
+      key: "muistaa-2"
+      forms:
+        "sentence": "Minä en muista, että olisin kutsunut sinua."
+        "reported clause": "että olisin kutsunut sinua."
+    - lemma: "ymmärtää 1"
+      key: "ymmartaa-1"
+      forms:
+        "sentence": "Ymmärrä perinpohjin, että saat vain nykyhetken."
+        "reported clause": "että saat vain nykyhetken."
+    - lemma: "ymmärtää 2"
+      key: "ymmartaa-2"
+      forms:
+        "sentence": "En ymmärrä, mitä sinä ajat takaa."
+        "reported clause": "mitä sinä ajat takaa."
+    - lemma: "vastata 1"
+      key: "vastata-1"
+      forms:
+        "sentence": "Hän vastasi, että hän ei osaa ranskaa."
+        "reported clause": "että hän ei osaa ranskaa."
+    - lemma: "nähdä 2"
+      key: "nahda-2"
+      forms:
+        "sentence": "Näen, että sinulla ei ole hauskaa täällä."
+        "reported clause": "että sinulla ei ole hauskaa täällä."
+    - lemma: "pyytää 2"
+      key: "pyytaa-2"
+      forms:
+        "sentence": "Pyydän, että et anna tämän tapahtua uudestaan."
+        "reported clause": "että et anna tämän tapahtua uudestaan."

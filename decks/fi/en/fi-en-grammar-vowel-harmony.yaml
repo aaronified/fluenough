@@ -1,0 +1,36 @@
+schema: 1
+id: "fi-en-grammar-vowel-harmony"
+kind: "layer"
+core: "fi-grammar-vowel-harmony"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Vowel harmony in Finnish endings"
+license: "CC-BY-SA-4.0"
+description: "Back-vowel and front-vowel words take different forms of the same ending: talossa but kylässä. Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Vowel harmony in Finnish endings"
+  slot_name: "ending"
+  slots:
+    "inessive": "inessive (in): -ssa/-ssä"
+    "elative": "elative (out of): -sta/-stä"
+    "adessive": "adessive (on, at): -lla/-llä"
+    "ablative": "ablative (from): -lta/-ltä"
+    "partitive": "partitive: -a/-ä"
+  entries:
+    "talo": "house (back vowels)"
+    "koira": "dog (back vowels)"
+    "juna": "train (back vowels)"
+    "kirja": "book (back vowels)"
+    "sauna": "sauna (back vowels)"
+    "pankki": "bank (back vowels)"
+    "poyta": "table (front vowels)"
+    "kasi": "hand; arm (front vowels)"
+    "kyla": "village (front vowels)"
+    "tytto": "girl (front vowels)"
+    "metsa": "forest; woods (front vowels)"
+    "ystava": "friend (front vowels)"
+    "meri": "sea (only e and i)"
+    "tie": "road; way (only e and i)"
+    "peli": "game (only e and i)"
+    "hiiri": "mouse (only e and i)"
+  notes: "Endings with a/ä change with the vowels of the word. A word with a, o or u takes -ssa, -sta, -lla, -lta, -a (talossa). A word with ä, ö or y takes -ssä, -stä, -llä, -ltä, -ä (kylässä). The vowels e and i are neutral: a word with only e and i takes the front forms (meressä, tiellä). In a compound word the last part decides. Forms are copied from Wiktionary's Finnish inflection tables."
