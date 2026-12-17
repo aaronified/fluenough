@@ -1,0 +1,169 @@
+schema: 1
+id: "id-grammar-comparison-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+source: "Indonesian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Indonesian sentence ids #894568, #1509235, #366339, #940415, #1033941, #3493972, #2403665, #3864913, #1503858, #2761053, #3871991, #1046602, #4289091, #929166, #366422, #4149693; English sentence ids #298060, #65144, #366346, #8869467, #296600, #3115509, #1815565, #37039, #1416423, #2761046, #27250, #260806, #3417746, #454468, #27419, #827016. Grammar statements in the notes: English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "id-9090"
+    target: "Dia lebih tinggi daripada saya."
+    ipa: "ˈdia ləˈbih ˈtiŋɡi dariˈpada ˈsaja"
+    phonetic: "[ˈdia ləˈbɪh ˈtiŋɡi dariˈpada ˈsaja]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/894568" }
+    bases: [{ word: "Dia", base: "dia" }, { word: "lebih", base: "lebih" }, { word: "tinggi", base: "tinggi" }, { word: "daripada", base: "daripada" }, { word: "saya", base: "saya" }]
+  - id: "id-9091"
+    target: "Australia lebih kecil daripada Amerika Selatan."
+    ipa: "austraˈlia ləˈbih kəˈtʃil dariˈpada ameˈrika səˈlatan"
+    phonetic: "[austraˈlia ləˈbɪh kəˈtʃɪl dariˈpada ameˈrika səˈlatan]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1509235" }
+    bases: [{ word: "Australia", base: "Australia" }, { word: "lebih", base: "lebih" }, { word: "kecil", base: "kecil" }, { word: "daripada", base: "daripada" }, { word: "Amerika", base: "Amerika" }, { word: "Selatan", base: "selatan" }]
+  - id: "id-9092"
+    target: "Memberi lebih baik daripada diberi."
+    ipa: "məmbəˈri ləˈbih ˈbaik dariˈpada dibəˈri"
+    phonetic: "[məmbəˈri ləˈbɪh ˈbaiʔ dariˈpada dibəˈri]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/366339" }
+    bases: [{ word: "Memberi", base: "beri" }, { word: "lebih", base: "lebih" }, { word: "baik", base: "baik" }, { word: "daripada", base: "daripada" }, { word: "diberi", base: "beri" }]
+  - id: "id-9093"
+    target: "Apakah ada ukuran yang lebih kecil?"
+    ipa: "ˈapakah ˈada uˈkuran jaŋ ləˈbih kəˈtʃil"
+    phonetic: "[ˈapakah ˈada uˈkuran jaŋ ləˈbɪh kəˈtʃɪl]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/940415" }
+    bases: [{ word: "Apakah", base: "apakah" }, { word: "ada", base: "ada" }, { word: "ukuran", base: "ukur" }, { word: "yang", base: "yang" }, { word: "lebih", base: "lebih" }, { word: "kecil", base: "kecil" }]
+  - id: "id-9094"
+    target: "Dia merasa jauh lebih baik hari ini."
+    ipa: "ˈdia məˈrasa ˈdʒauh ləˈbih ˈbaik ˈhari ˈini"
+    phonetic: "[ˈdia məˈrasa ˈdʒauh ləˈbɪh ˈbaiʔ ˈhari ˈini]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1033941" }
+    bases: [{ word: "Dia", base: "dia" }, { word: "merasa", base: "rasa" }, { word: "jauh", base: "jauh" }, { word: "lebih", base: "lebih" }, { word: "baik", base: "baik" }, { word: "hari", base: "hari" }, { word: "ini", base: "ini" }]
+  - id: "id-9095"
+    target: "Berlin adalah kota terbesar di Jerman."
+    ipa: "bərˈlin ˈadalah ˈkota tərbəˈsar di ˈdʒɛrman"
+    phonetic: "[bərˈlin ˈadalah ˈkota tərbəˈsar di ˈdʒɛrman]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3493972" }
+    bases: [{ word: "Berlin", base: "Berlin" }, { word: "adalah", base: "adalah" }, { word: "kota", base: "kota" }, { word: "terbesar", base: "besar" }, { word: "di", base: "di" }, { word: "Jerman", base: "Jerman" }]
+  - id: "id-9096"
+    target: "Indonesia negara terbesar di Asia Tenggara."
+    ipa: "indoˈnɛsia nəˈɡara tərbəˈsar di aˈsia təŋˈɡara"
+    phonetic: "[indoˈnɛsia nəˈɡara tərbəˈsar di aˈsia təŋˈɡara]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2403665" }
+    bases: [{ word: "Indonesia", base: "Indonesia" }, { word: "negara", base: "negara" }, { word: "terbesar", base: "besar" }, { word: "di", base: "di" }, { word: "Asia", base: "Asia" }, { word: "Tenggara", base: "tenggara" }]
+  - id: "id-9097"
+    target: "Tom adalah yang tertinggi di kelasnya."
+    ipa: "tom ˈadalah jaŋ tərˈtiŋɡi di kəˈlasɲa"
+    phonetic: "[tɔm ˈadalah jaŋ tərˈtiŋɡi di kəˈlasɲa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3864913" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "adalah", base: "adalah" }, { word: "yang", base: "yang" }, { word: "tertinggi", base: "tinggi" }, { word: "di", base: "di" }, { word: "kelasnya", base: "kelas" }]
+  - id: "id-9098"
+    target: "Buku adalah teman terbaikku."
+    ipa: "ˈbuku ˈadalah təˈman tərˈbaikku"
+    phonetic: "[ˈbuku ˈadalah təˈman tərˈbaikku]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1503858" }
+    bases: [{ word: "Buku", base: "buku" }, { word: "adalah", base: "adalah" }, { word: "teman", base: "teman" }, { word: "terbaikku", base: "baik" }]
+  - id: "id-9099"
+    target: "Merauke adalah kota paling timur di Indonesia."
+    ipa: "məraˈukə ˈadalah ˈkota ˈpaliŋ ˈtimur di indoˈnɛsia"
+    phonetic: "[məraˈukə ˈadalah ˈkota ˈpalɪŋ ˈtimʊr di indoˈnɛsia]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2761053" }
+    bases: [{ word: "Merauke", base: "Merauke" }, { word: "adalah", base: "adalah" }, { word: "kota", base: "kota" }, { word: "paling", base: "paling" }, { word: "timur", base: "timur" }, { word: "di", base: "di" }, { word: "Indonesia", base: "Indonesia" }]
+  - id: "id-9100"
+    target: "Berapa harga mobil paling mahal?"
+    ipa: "bəˈrapa ˈharɡa ˈmobil ˈpaliŋ ˈmahal"
+    phonetic: "[bəˈrapa ˈharɡa ˈmobɪl ˈpalɪŋ ˈmahal]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3871991" }
+    bases: [{ word: "Berapa", base: "berapa" }, { word: "harga", base: "harga" }, { word: "mobil", base: "mobil" }, { word: "paling", base: "paling" }, { word: "mahal", base: "mahal" }]
+  - id: "id-9101"
+    target: "Saya tidak setinggi dirinya."
+    ipa: "ˈsaja ˈtidak səˈtiŋɡi ˈdiriɲa"
+    phonetic: "[ˈsaja ˈtidaʔ səˈtiŋɡi ˈdiriɲa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1046602" }
+    bases: [{ word: "Saya", base: "saya" }, { word: "tidak", base: "tidak" }, { word: "setinggi", base: "tinggi" }, { word: "dirinya", base: "diri" }]
+  - id: "id-9102"
+    target: "Tom hampir sama tingginya dengan kamu."
+    ipa: "tom ˈhampir ˈsama ˈtiŋɡiɲa dəˈŋan ˈkamu"
+    phonetic: "[tɔm ˈhampɪr ˈsama ˈtiŋɡiɲa dəˈŋan ˈkamu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4289091" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "hampir", base: "hampir" }, { word: "sama", base: "sama" }, { word: "tingginya", base: "tinggi" }, { word: "dengan", base: "dengan" }, { word: "kamu", base: "kamu" }]
+  - id: "id-9103"
+    target: "Lompatlah setinggi mungkin."
+    ipa: "ˈlompatlah səˈtiŋɡi ˈmuŋkin"
+    phonetic: "[ˈlompatlah səˈtiŋɡi ˈmuŋkɪn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/929166" }
+    bases: [{ word: "Lompatlah", base: "lompat" }, { word: "setinggi", base: "tinggi" }, { word: "mungkin", base: "mungkin" }]
+  - id: "id-9104"
+    target: "Makin hari makin dingin."
+    ipa: "ˈmakin ˈhari ˈmakin ˈdiŋin"
+    phonetic: "[ˈmakɪn ˈhari ˈmakɪn ˈdiŋɪn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/366422" }
+    bases: [{ word: "Makin", base: "makin" }, { word: "hari", base: "hari" }, { word: "dingin", base: "dingin" }]
+  - id: "id-9105"
+    target: "Semakin aku memikirkannya, semakin aku tidak menyukainya."
+    ipa: "səˈmakin ˈaku məmiˈkirkanɲa səˈmakin ˈaku ˈtidak məˈɲukaiɲa"
+    phonetic: "[səˈmakɪn ˈaku məmiˈkirkanɲa səˈmakɪn ˈaku ˈtidaʔ məˈɲukaiɲa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4149693" }
+    bases: [{ word: "Semakin", base: "semakin" }, { word: "aku", base: "aku" }, { word: "memikirkannya", base: "pikir" }, { word: "tidak", base: "tidak" }, { word: "menyukainya", base: "suka" }]

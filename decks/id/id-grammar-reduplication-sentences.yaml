@@ -1,0 +1,159 @@
+schema: 1
+id: "id-grammar-reduplication-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+source: "Indonesian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Indonesian sentence ids #1020254, #1584515, #751527, #3955618, #1257097, #3806632, #365989, #365990, #863489, #366395, #1046582, #2762396, #1032360, #1032357, #638783; English sentence ids #278194, #8742420, #55128, #2241421, #57363, #6008, #65115, #2077, #240014, #57947, #249038, #2762032, #839394, #15795, #280658. Grammar statements in the notes: English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "id-9120"
+    target: "Burung-burung terbang di langit."
+    ipa: "ˈburuŋ ˈburuŋ tərˈbaŋ di ˈlaŋit"
+    phonetic: "[ˈburʊŋ ˈburʊŋ tərˈbaŋ di ˈlaŋɪt̚]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1020254" }
+    bases: [{ word: "Burung", base: "burung" }, { word: "terbang", base: "terbang" }, { word: "di", base: "di" }, { word: "langit", base: "langit" }]
+  - id: "id-9121"
+    target: "Anak-anak suka menonton televisi."
+    ipa: "ˈanak ˈanak ˈsuka məˈnonton teleˈvisi"
+    phonetic: "[ˈanaʔ ˈanaʔ ˈsuka məˈnontɔn teleˈvisi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1584515" }
+    bases: [{ word: "Anak", base: "anak" }, { word: "suka", base: "suka" }, { word: "menonton", base: "tonton" }, { word: "televisi", base: "televisi" }]
+  - id: "id-9122"
+    target: "Kupu-kupu ini langka di negara kami."
+    ipa: "ˈkupu ˈkupu ˈini ˈlaŋka di nəˈɡara ˈkami"
+    phonetic: "[ˈkupu ˈkupu ˈini ˈlaŋka di nəˈɡara ˈkami]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/751527" }
+    bases: [{ word: "Kupu", base: "kupu-kupu" }, { word: "ini", base: "ini" }, { word: "langka", base: "langka" }, { word: "di", base: "di" }, { word: "negara", base: "negara" }, { word: "kami", base: "kami" }]
+  - id: "id-9123"
+    target: "Kita membutuhkan aturan-aturan."
+    ipa: "ˈkita məmbuˈtuhkan aˈturan aˈturan"
+    phonetic: "[ˈkita məmbuˈtuhkan aˈturan aˈturan]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3955618" }
+    bases: [{ word: "Kita", base: "kita" }, { word: "membutuhkan", base: "butuh" }, { word: "aturan", base: "aturan" }]
+  - id: "id-9124"
+    target: "Jangan lari-lari di ruangan ini."
+    ipa: "ˈdʒaŋan ˈlari ˈlari di ruˈaŋan ˈini"
+    phonetic: "[ˈdʒaŋan ˈlari ˈlari di ruˈaŋan ˈini]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1257097" }
+    bases: [{ word: "Jangan", base: "jangan" }, { word: "lari", base: "lari" }, { word: "di", base: "di" }, { word: "ruangan", base: "ruangan" }, { word: "ini", base: "ini" }]
+  - id: "id-9125"
+    target: "Aku berjalan-jalan di taman."
+    ipa: "ˈaku bərˈdʒalan ˈdʒalan di ˈtaman"
+    phonetic: "[ˈaku bərˈdʒalan ˈdʒalan di ˈtaman]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3806632" }
+    bases: [{ word: "Aku", base: "aku" }, { word: "berjalan", base: "jalan" }, { word: "jalan", base: "jalan" }, { word: "di", base: "di" }, { word: "taman", base: "taman" }]
+  - id: "id-9126"
+    target: "Saya baik-baik saja, terima kasih."
+    ipa: "ˈsaja ˈbaik ˈbaik ˈsadʒa təˈrima ˈkasih"
+    phonetic: "[ˈsaja ˈbaiʔ ˈbaiʔ ˈsadʒa təˈrima ˈkasɪh]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/365989" }
+    bases: [{ word: "Saya", base: "saya" }, { word: "baik", base: "baik" }, { word: "saja", base: "saja" }, { word: "terima", base: "terima kasih" }, { word: "kasih", base: "terima kasih" }]
+  - id: "id-9127"
+    target: "\"Terima kasih.\" \"Sama-sama.\""
+    ipa: "təˈrima ˈkasih ˈsama ˈsama"
+    phonetic: "[təˈrima ˈkasɪh ˈsama ˈsama]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/365990" }
+    bases: [{ word: "Terima", base: "terima kasih" }, { word: "kasih", base: "terima kasih" }, { word: "Sama", base: "sama" }]
+  - id: "id-9128"
+    target: "Pemberi kerja kadang-kadang memanfaatkan pekerjanya."
+    ipa: "pəmbəˈri kərˈdʒa ˈkadaŋ ˈkadaŋ məmanfaˈatkan pəkərˈdʒaɲa"
+    phonetic: "[pəmbəˈri kərˈdʒa ˈkadaŋ ˈkadaŋ məmanfaˈatkan pəkərˈdʒaɲa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/863489" }
+    bases: [{ word: "Pemberi", base: "beri" }, { word: "kerja", base: "kerja" }, { word: "kadang", base: "kadang" }, { word: "memanfaatkan", base: "manfaat" }, { word: "pekerjanya", base: "pekerja" }]
+  - id: "id-9129"
+    target: "Pria ini benar-benar sangat tua."
+    ipa: "ˈpria ˈini bəˈnar bəˈnar ˈsaŋat ˈtua"
+    phonetic: "[ˈpria ˈini bəˈnar bəˈnar ˈsaŋat̚ ˈtua]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/366395" }
+    bases: [{ word: "Pria", base: "pria" }, { word: "ini", base: "ini" }, { word: "benar", base: "benar" }, { word: "sangat", base: "sangat" }, { word: "tua", base: "tua" }]
+  - id: "id-9130"
+    target: "Kami memelihara kuda-kuda kami secara bergantian."
+    ipa: "ˈkami məməliˈhara ˈkuda ˈkuda ˈkami səˈtʃara bərɡanˈtian"
+    phonetic: "[ˈkami məməliˈhara ˈkuda ˈkuda ˈkami səˈtʃara bərɡanˈtian]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1046582" }
+    bases: [{ word: "Kami", base: "kami" }, { word: "memelihara", base: "pelihara" }, { word: "kuda", base: "kuda" }, { word: "secara", base: "secara" }, { word: "bergantian", base: "ganti" }]
+  - id: "id-9131"
+    target: "Apakah Anda bisa memproduksi obat-obatan dari laboratorium?"
+    ipa: "ˈapakah ˈanda ˈbisa məmproˈduksi ˈobat oˈbatan ˈdari laboratoˈrium"
+    phonetic: "[ˈapakah ˈanda ˈbisa məmproˈduksi ˈobat̚ oˈbatan ˈdari laboratoˈrium]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2762396" }
+    bases: [{ word: "Apakah", base: "apakah" }, { word: "Anda", base: "Anda" }, { word: "bisa", base: "bisa" }, { word: "memproduksi", base: "produksi" }, { word: "obat", base: "obat" }, { word: "obatan", base: "obat-obatan" }, { word: "dari", base: "dari" }, { word: "laboratorium", base: "laboratorium" }]
+  - id: "id-9132"
+    target: "Saya membawa permen untuk anak-anak."
+    ipa: "ˈsaja məmˈbawa pərˈmɛn ˈuntuk ˈanak ˈanak"
+    phonetic: "[ˈsaja məmˈbawa pərˈmɛn ˈuntʊʔ ˈanaʔ ˈanaʔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1032360" }
+    bases: [{ word: "Saya", base: "saya" }, { word: "membawa", base: "bawa" }, { word: "permen", base: "permen" }, { word: "untuk", base: "untuk" }, { word: "anak", base: "anak" }]
+  - id: "id-9133"
+    target: "Kamu harus hati-hati jangan membuatnya marah."
+    ipa: "ˈkamu ˈharus ˈhati ˈhati ˈdʒaŋan məmˈbuatɲa ˈmarah"
+    phonetic: "[ˈkamu ˈharʊs ˈhati ˈhati ˈdʒaŋan məmˈbuatɲa ˈmarah]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1032357" }
+    bases: [{ word: "Kamu", base: "kamu" }, { word: "harus", base: "harus" }, { word: "hati", base: "hati-hati" }, { word: "jangan", base: "jangan" }, { word: "membuatnya", base: "buat" }, { word: "marah", base: "marah" }]
+  - id: "id-9134"
+    target: "Tiba-tiba lampu padam."
+    ipa: "ˈtiba ˈtiba ˈlampu ˈpadam"
+    phonetic: "[ˈtiba ˈtiba ˈlampu ˈpadam]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/638783" }
+    bases: [{ word: "Tiba", base: "tiba" }, { word: "lampu", base: "lampu" }, { word: "padam", base: "padam" }]

@@ -1,0 +1,149 @@
+schema: 1
+id: "id-grammar-register-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+source: "Indonesian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Indonesian sentence ids #9373308, #11578843, #4224653, #8538233, #4157461, #365994, #400939, #367205, #1800233, #11224460, #10798991, #5856344, #5878935, #11975932; English sentence ids #1891033, #2323, #4222453, #19687, #69406, #70623, #373320, #1434, #2167960, #2218392, #8034820, #4848887, #1874307, #627132. Grammar statements in the notes: English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "id-9180"
+    target: "Aku gak takut sama kamu."
+    ipa: "ˈaku ɡak ˈtakut ˈsama ˈkamu"
+    phonetic: "[ˈaku ɡaʔ ˈtakʊt̚ ˈsama ˈkamu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9373308" }
+    bases: [{ word: "Aku", base: "aku" }, { word: "gak", base: "enggak" }, { word: "takut", base: "takut" }, { word: "sama", base: "sama" }, { word: "kamu", base: "kamu" }]
+  - id: "id-9181"
+    target: "Gue gak peduli."
+    ipa: "ˈɡuə ɡak pəˈduli"
+    phonetic: "[ˈɡuə ɡaʔ pəˈduli]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11578843" }
+    bases: [{ word: "Gue", base: "gue" }, { word: "gak", base: "enggak" }, { word: "peduli", base: "peduli" }]
+  - id: "id-9182"
+    target: "Gua sudah membaca bukunya."
+    ipa: "ˈɡua ˈsudah məmˈbatʃa ˈbukuɲa"
+    phonetic: "[ˈɡua ˈsudah məmˈbatʃa ˈbukuɲa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4224653" }
+    bases: [{ word: "Gua", base: "gua" }, { word: "sudah", base: "sudah" }, { word: "membaca", base: "baca" }, { word: "bukunya", base: "buku" }]
+  - id: "id-9183"
+    target: "Cepatan, atau lu bakal terlambat."
+    ipa: "tʃəˈpatan ˈatau lu ˈbakal tərˈlambat"
+    phonetic: "[tʃəˈpatan ˈatau lu ˈbakal tərˈlambat̚]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8538233" }
+    bases: [{ word: "Cepatan", base: "cepat" }, { word: "atau", base: "atau" }, { word: "lu", base: "lu" }, { word: "bakal", base: "bakal" }, { word: "terlambat", base: "lambat" }]
+  - id: "id-9184"
+    target: "Kamu nggak sibuk kan sekarang?"
+    ipa: "ˈkamu ŋɡak ˈsibuk kan səˈkaraŋ"
+    phonetic: "[ˈkamu ŋɡaʔ ˈsibʊʔ kan səˈkaraŋ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4157461" }
+    bases: [{ word: "Kamu", base: "kamu" }, { word: "nggak", base: "enggak" }, { word: "sibuk", base: "sibuk" }, { word: "kan", base: "kan" }, { word: "sekarang", base: "sekarang" }]
+  - id: "id-9185"
+    target: "Siapa nama Anda?"
+    ipa: "siˈapa ˈnama ˈanda"
+    phonetic: "[siˈapa ˈnama ˈanda]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/365994" }
+    bases: [{ word: "Siapa", base: "siapa" }, { word: "nama", base: "nama" }, { word: "Anda", base: "Anda" }]
+  - id: "id-9186"
+    target: "Bagaimana kabar Anda?"
+    ipa: "baɡaiˈmana ˈkabar ˈanda"
+    phonetic: "[baɡaiˈmana ˈkabar ˈanda]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/400939" }
+    bases: [{ word: "Bagaimana", base: "bagaimana" }, { word: "kabar", base: "kabar" }, { word: "Anda", base: "Anda" }]
+  - id: "id-9187"
+    target: "Saya cinta kamu."
+    ipa: "ˈsaja ˈtʃinta ˈkamu"
+    phonetic: "[ˈsaja ˈtʃinta ˈkamu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/367205" }
+    bases: [{ word: "Saya", base: "saya" }, { word: "cinta", base: "cinta" }, { word: "kamu", base: "kamu" }]
+  - id: "id-9188"
+    target: "Apakah saya bisa berbicara dengan Bapak Sato?"
+    ipa: "ˈapakah ˈsaja ˈbisa bərbiˈtʃara dəˈŋan ˈbapak ˈsato"
+    phonetic: "[ˈapakah ˈsaja ˈbisa bərbiˈtʃara dəˈŋan ˈbapaʔ ˈsato]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1800233" }
+    bases: [{ word: "Apakah", base: "apakah" }, { word: "saya", base: "saya" }, { word: "bisa", base: "bisa" }, { word: "berbicara", base: "bicara" }, { word: "dengan", base: "dengan" }, { word: "Bapak", base: "bapak" }, { word: "Sato", base: "Sato" }]
+  - id: "id-9189"
+    target: "Kamu egois banget."
+    ipa: "ˈkamu əˈɡois ˈbaŋət"
+    phonetic: "[ˈkamu əˈɡois ˈbaŋət̚]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11224460" }
+    bases: [{ word: "Kamu", base: "kamu" }, { word: "egois", base: "egois" }, { word: "banget", base: "banget" }]
+  - id: "id-9190"
+    target: "Maumu apa sih?"
+    ipa: "ˈmaumu ˈapa sih"
+    phonetic: "[ˈmaumu ˈapa sɪh]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10798991" }
+    bases: [{ word: "Maumu", base: "mau" }, { word: "apa", base: "apa" }, { word: "sih", base: "sih" }]
+  - id: "id-9191"
+    target: "Tom sepertinya nggak ngerti kamu ngomong apa."
+    ipa: "tom səpərˈtiɲa ŋɡak ŋərˈti ˈkamu ˈŋomoŋ ˈapa"
+    phonetic: "[tɔm səpərˈtiɲa ŋɡaʔ ŋərˈti ˈkamu ˈŋomɔŋ ˈapa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5856344" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "sepertinya", base: "seperti" }, { word: "nggak", base: "enggak" }, { word: "ngerti", base: "ngerti" }, { word: "kamu", base: "kamu" }, { word: "ngomong", base: "ngomong" }, { word: "apa", base: "apa" }]
+  - id: "id-9192"
+    target: "Tom, kamu gak apa-apa?"
+    ipa: "tom ˈkamu ɡak ˈapa ˈapa"
+    phonetic: "[tɔm ˈkamu ɡaʔ ˈapa ˈapa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5878935" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "kamu", base: "kamu" }, { word: "gak", base: "enggak" }, { word: "apa", base: "apa" }]
+  - id: "id-9193"
+    target: "Bapak itu bukan guru. Beliau dokter."
+    ipa: "ˈbapak ˈitu ˈbukan ˈɡuru bəˈliau ˈdoktər"
+    phonetic: "[ˈbapaʔ ˈitu ˈbukan ˈɡuru bəˈliau ˈdoktər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11975932" }
+    bases: [{ word: "Bapak", base: "bapak" }, { word: "itu", base: "itu" }, { word: "bukan", base: "bukan" }, { word: "guru", base: "guru" }, { word: "Beliau", base: "beliau" }, { word: "dokter", base: "dokter" }]

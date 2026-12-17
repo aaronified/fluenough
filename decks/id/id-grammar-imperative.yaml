@@ -1,0 +1,89 @@
+schema: 1
+id: "id-grammar-imperative"
+part: "core"
+kind: "grammar"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA). Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org) where a row gives one, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "tutup"
+      key: "bare"
+      ipa: "ˈtutup"
+      forms:
+        "marker": "tutup"
+        "example": "Tutup pintu itu!"
+      ipas:
+        "marker": "ˈtutup"
+        "example": "ˈtutup ˈpintu ˈitu"
+    - lemma: "jangan"
+      key: "jangan"
+      ipa: "ˈdʒaŋan"
+      forms:
+        "marker": "jangan"
+        "example": "Jangan pergi."
+      ipas:
+        "marker": "ˈdʒaŋan"
+        "example": "ˈdʒaŋan pərˈɡi"
+    - lemma: "-lah"
+      key: "lah"
+      forms:
+        "marker": "-lah"
+        "example": "Cepatlah!"
+    - lemma: "janganlah"
+      key: "janganlah"
+      ipa: "ˈdʒaŋanlah"
+      forms:
+        "marker": "janganlah"
+        "example": "Janganlah menangis."
+      ipas:
+        "marker": "ˈdʒaŋanlah"
+        "example": "ˈdʒaŋanlah məˈnaŋis"
+    - lemma: "tolong"
+      key: "tolong"
+      ipa: "ˈtɔlɔŋ"
+      forms:
+        "marker": "tolong"
+        "example": "Tolong nyalakan lampu."
+      ipas:
+        "marker": "ˈtɔlɔŋ"
+        "example": "ˈtɔlɔŋ ɲaˈlakan ˈlampu"
+    - lemma: "silakan"
+      key: "silakan"
+      ipa: "siˈlakan"
+      forms:
+        "marker": "silakan"
+        "example": "Silakan duduk."
+      ipas:
+        "marker": "siˈlakan"
+        "example": "siˈlakan ˈduduk"
+    - lemma: "ayo"
+      key: "ayo"
+      ipa: "ˈajo"
+      forms:
+        "marker": "ayo"
+        "example": "Ayo makan siang!"
+      ipas:
+        "marker": "ˈajo"
+        "example": "ˈajo ˈmakan ˈsiaŋ"
+    - lemma: "mari"
+      key: "mari"
+      ipa: "ˈmari"
+      forms:
+        "marker": "mari"
+        "example": "Mari menyeberang di sini."
+      ipas:
+        "marker": "ˈmari"
+        "example": "ˈmari məɲəbəˈraŋ di ˈsini"
+    - lemma: "-kan"
+      key: "kan"
+      forms:
+        "marker": "-kan"
+        "example": "Berikan padaku."
+    - lemma: "-i"
+      key: "i"
+      forms:
+        "marker": "-i"
+        "example": "Jangan dekati anjing itu."

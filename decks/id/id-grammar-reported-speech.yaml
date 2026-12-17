@@ -1,0 +1,71 @@
+schema: 1
+id: "id-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA). Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org) where a row gives one, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "bahwa"
+      key: "bahwa"
+      ipa: "ˈbahwa"
+      forms:
+        "marker": "bahwa"
+        "example": "Dia memberitahuku bahwa dia akan mengunjungi Nara bulan depan."
+      ipas:
+        "marker": "ˈbahwa"
+        "example": "ˈdia məmbəriˈtahuku ˈbahwa ˈdia ˈakan məŋunˈdʒuŋi ˈnara ˈbulan dəˈpan"
+    - lemma: "no marker"
+      key: "none"
+      forms:
+        "marker": "no marker"
+        "example": "Tom berkata dia ingin menguasai dunia."
+    - lemma: "katanya"
+      key: "katanya"
+      ipa: "ˈkataɲa"
+      forms:
+        "marker": "katanya"
+        "example": "Katanya dia tidak malas."
+      ipas:
+        "marker": "ˈkataɲa"
+        "example": "ˈkataɲa ˈdia ˈtidak ˈmalas"
+    - lemma: "bertanya apakah"
+      key: "bertanya-apakah"
+      ipa: "bərˈtaɲa ˈapakah"
+      forms:
+        "marker": "bertanya apakah"
+        "example": "Tom bertanya apakah ia perlu mengenakan dasi."
+      ipas:
+        "marker": "bərˈtaɲa ˈapakah"
+        "example": "tom bərˈtaɲa ˈapakah ˈia pərˈlu məŋəˈnakan ˈdasi"
+    - lemma: "menyuruh ... untuk"
+      key: "menyuruh-untuk"
+      forms:
+        "marker": "menyuruh ... untuk"
+        "example": "Aku menyuruh Tom untuk berhenti."
+    - lemma: "meminta ... untuk"
+      key: "meminta-untuk"
+      forms:
+        "marker": "meminta ... untuk"
+        "example": "Tom meminta kami untuk diam."
+    - lemma: "menyarankan agar"
+      key: "menyarankan-agar"
+      ipa: "məɲaˈrankan ˈaɡar"
+      forms:
+        "marker": "menyarankan agar"
+        "example": "Saya menyarankan agar dia pergi sendirian."
+      ipas:
+        "marker": "məɲaˈrankan ˈaɡar"
+        "example": "ˈsaja məɲaˈrankan ˈaɡar ˈdia pərˈɡi səndiˈrian"
+    - lemma: "menurut"
+      key: "menurut"
+      ipa: "məˈnurut"
+      forms:
+        "marker": "menurut"
+        "example": "Menurut saya Jepang adalah negara yang paling aman."
+      ipas:
+        "marker": "məˈnurut"
+        "example": "məˈnurut ˈsaja dʒəˈpaŋ ˈadalah nəˈɡara jaŋ ˈpaliŋ ˈaman"

@@ -1,0 +1,139 @@
+schema: 1
+id: "id-grammar-passive-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+source: "Indonesian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Indonesian sentence ids #4271877, #4626351, #3978511, #1106229, #2767486, #1053170, #1046535, #10000879, #3495098, #1065557, #2788382, #2761000, #894572; English sentence ids #19302, #58665, #58470, #1105940, #295746, #55922, #323570, #289517, #3495004, #1216285, #2245012, #7772500, #304177. Grammar statements in the notes: English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "id-9150"
+    target: "Kyoto dikunjungi oleh banyak turis."
+    ipa: "ˈkjoto dikunˈdʒuŋi ˈoləh ˈbaɲak ˈturis"
+    phonetic: "[ˈkjoto dikunˈdʒuŋi ˈoləh ˈbaɲaʔ ˈturɪs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4271877" }
+    bases: [{ word: "Kyoto", base: "Kyoto" }, { word: "dikunjungi", base: "kunjung" }, { word: "oleh", base: "oleh" }, { word: "banyak", base: "banyak" }, { word: "turis", base: "turis" }]
+  - id: "id-9151"
+    target: "Apa surat ini ditulis oleh Ken?"
+    ipa: "ˈapa ˈsurat ˈini diˈtulis ˈoləh kən"
+    phonetic: "[ˈapa ˈsurat̚ ˈini diˈtulɪs ˈoləh kən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4626351" }
+    bases: [{ word: "Apa", base: "apa" }, { word: "surat", base: "surat" }, { word: "ini", base: "ini" }, { word: "ditulis", base: "tulis" }, { word: "oleh", base: "oleh" }, { word: "Ken", base: "Ken" }]
+  - id: "id-9152"
+    target: "Novel ini ditulis oleh penulis asal Amerika."
+    ipa: "ˈnovəl ˈini diˈtulis ˈoləh pəˈnulis ˈasal ameˈrika"
+    phonetic: "[ˈnovəl ˈini diˈtulɪs ˈoləh pəˈnulɪs ˈasal ameˈrika]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3978511" }
+    bases: [{ word: "Novel", base: "novel" }, { word: "ini", base: "ini" }, { word: "ditulis", base: "tulis" }, { word: "oleh", base: "oleh" }, { word: "penulis", base: "tulis" }, { word: "asal", base: "asal" }, { word: "Amerika", base: "Amerika" }]
+  - id: "id-9153"
+    target: "Rusa itu dibunuh oleh para pemburu."
+    ipa: "ˈrusa ˈitu diˈbunuh ˈoləh ˈpara pəmˈburu"
+    phonetic: "[ˈrusa ˈitu diˈbunʊh ˈoləh ˈpara pəmˈburu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1106229" }
+    bases: [{ word: "Rusa", base: "rusa" }, { word: "itu", base: "itu" }, { word: "dibunuh", base: "bunuh" }, { word: "oleh", base: "oleh" }, { word: "para", base: "para" }, { word: "pemburu", base: "buru" }]
+  - id: "id-9154"
+    target: "Dia telah ditangkap oleh polisi."
+    ipa: "ˈdia təˈlah diˈtaŋkap ˈoləh poˈlisi"
+    phonetic: "[ˈdia təˈlah diˈtaŋkap̚ ˈoləh poˈlisi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2767486" }
+    bases: [{ word: "Dia", base: "dia" }, { word: "telah", base: "telah" }, { word: "ditangkap", base: "tangkap" }, { word: "oleh", base: "oleh" }, { word: "polisi", base: "polisi" }]
+  - id: "id-9155"
+    target: "Ini adalah rumah yang dibangun oleh Jack."
+    ipa: "ˈini ˈadalah ˈrumah jaŋ diˈbaŋun ˈoləh dʒatʃk"
+    phonetic: "[ˈini ˈadalah ˈrumah jaŋ diˈbaŋʊn ˈoləh dʒatʃʔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1053170" }
+    bases: [{ word: "Ini", base: "ini" }, { word: "adalah", base: "adalah" }, { word: "rumah", base: "rumah" }, { word: "yang", base: "yang" }, { word: "dibangun", base: "bangun" }, { word: "oleh", base: "oleh" }, { word: "Jack", base: "Jack" }]
+  - id: "id-9156"
+    target: "Semua apel yang jatuh dimakan oleh babi."
+    ipa: "səˈmua ˈapəl jaŋ ˈdʒatuh diˈmakan ˈoləh ˈbabi"
+    phonetic: "[səˈmua ˈapəl jaŋ ˈdʒatʊh diˈmakan ˈoləh ˈbabi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1046535" }
+    bases: [{ word: "Semua", base: "semua" }, { word: "apel", base: "apel" }, { word: "yang", base: "yang" }, { word: "jatuh", base: "jatuh" }, { word: "dimakan", base: "makan" }, { word: "oleh", base: "oleh" }, { word: "babi", base: "babi" }]
+  - id: "id-9157"
+    target: "Dia ditemani oleh pacarnya."
+    ipa: "ˈdia ditəˈmani ˈoləh ˈpatʃarɲa"
+    phonetic: "[ˈdia ditəˈmani ˈoləh ˈpatʃarɲa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10000879" }
+    bases: [{ word: "Dia", base: "dia" }, { word: "ditemani", base: "teman" }, { word: "oleh", base: "oleh" }, { word: "pacarnya", base: "pacar" }]
+  - id: "id-9158"
+    target: "Tom telah digigit oleh seekor ular."
+    ipa: "tom təˈlah diˈɡiɡit ˈoləh səəˈkor ˈular"
+    phonetic: "[tɔm təˈlah diˈɡiɡɪt̚ ˈoləh səəˈkɔr ˈular]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3495098" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "telah", base: "telah" }, { word: "digigit", base: "gigit" }, { word: "oleh", base: "oleh" }, { word: "seekor", base: "ekor" }, { word: "ular", base: "ular" }]
+  - id: "id-9159"
+    target: "Namaku dikenal oleh semua orang di kota kami."
+    ipa: "ˈnamaku dikəˈnal ˈoləh səˈmua ˈoraŋ di ˈkota ˈkami"
+    phonetic: "[ˈnamaku dikəˈnal ˈoləh səˈmua ˈoraŋ di ˈkota ˈkami]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1065557" }
+    bases: [{ word: "Namaku", base: "nama" }, { word: "dikenal", base: "kenal" }, { word: "oleh", base: "oleh" }, { word: "semua", base: "semua" }, { word: "orang", base: "orang" }, { word: "di", base: "di" }, { word: "kota", base: "kota" }, { word: "kami", base: "kami" }]
+  - id: "id-9160"
+    target: "Makan pagi telah dipesan."
+    ipa: "ˈmakan ˈpaɡi təˈlah dipəˈsan"
+    phonetic: "[ˈmakan ˈpaɡi təˈlah dipəˈsan]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2788382" }
+    bases: [{ word: "Makan", base: "makan" }, { word: "pagi", base: "pagi" }, { word: "telah", base: "telah" }, { word: "dipesan", base: "pesan" }]
+  - id: "id-9161"
+    target: "Pelajaran akan dimulai."
+    ipa: "pəlaˈdʒaran ˈakan diˈmulai"
+    phonetic: "[pəlaˈdʒaran ˈakan diˈmulai]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2761000" }
+    bases: [{ word: "Pelajaran", base: "ajar" }, { word: "akan", base: "akan" }, { word: "dimulai", base: "mulai" }]
+  - id: "id-9162"
+    target: "Dia berduduk di situ dengan mata tertutup."
+    ipa: "ˈdia bərˈduduk di ˈsitu dəˈŋan ˈmata tərˈtutup"
+    phonetic: "[ˈdia bərˈdudʊʔ di ˈsitu dəˈŋan ˈmata tərˈtutʊp̚]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/894572" }
+    bases: [{ word: "Dia", base: "dia" }, { word: "berduduk", base: "duduk" }, { word: "di", base: "di" }, { word: "situ", base: "situ" }, { word: "dengan", base: "dengan" }, { word: "mata", base: "mata" }, { word: "tertutup", base: "tutup" }]

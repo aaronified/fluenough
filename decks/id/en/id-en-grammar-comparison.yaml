@@ -1,0 +1,33 @@
+schema: 1
+id: "id-en-grammar-comparison"
+kind: "layer"
+core: "id-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Comparing: more, most and as ... as"
+description: "Fourteen adjectives with their comparative (lebih), their superlative with ter- and with paling. Every form is from a real Tatoeba sentence; a form no Tatoeba sentence uses is left empty. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Comparing: more, most and as ... as"
+  slot_name: "form"
+  slots:
+    "base": "the adjective"
+    "comparative": "lebih plus the adjective: more"
+    "ter": "ter- plus the adjective: the most"
+    "paling": "paling plus the adjective: the most"
+  entries:
+    "besar": "lebih besar: more big; terbesar: the most big; paling besar: the most big."
+    "tinggi": "lebih tinggi: more high, tall; tertinggi: the most high, tall; paling tinggi: the most high, tall."
+    "baik": "lebih baik: more good; terbaik: the most good."
+    "kecil": "lebih kecil: more small; terkecil: the most small."
+    "indah": "lebih indah: more beautiful; terindah: the most beautiful; paling indah: the most beautiful."
+    "tua": "lebih tua: more old; tertua: the most old; paling tua: the most old."
+    "cepat": "lebih cepat: more fast; tercepat: the most fast."
+    "mahal": "lebih mahal: more expensive; paling mahal: the most expensive."
+    "murah": "lebih murah: more cheap; termurah: the most cheap; paling murah: the most cheap."
+    "kuat": "lebih kuat: more strong; terkuat: the most strong."
+    "penting": "lebih penting: more important; terpenting: the most important; paling penting: the most important."
+    "panjang": "lebih panjang: more long; terpanjang: the most long; paling panjang: the most long."
+    "sulit": "lebih sulit: more difficult; paling sulit: the most difficult."
+    "muda": "lebih muda: more young; paling muda: the most young."
+  notes: "The comparative is lebih before the adjective (more, used to mark a comparative adjective: lebih dingin, colder), and what it is compared with follows daripada (than): Dia lebih kaya daripada kamu (Wiktionary, lebih and daripada). The superlative is made with the prefix ter- (terbesar, biggest), or alternatively with paling, the most (Wikipedia, Malay grammar, Adjectives; Wiktionary, ter- and paling). The equative is se- plus the adjective (setinggi, as tall as; Wiktionary, se-), or sama plus the adjective plus dengan. Adjectives follow the noun they modify. makin and semakin mark a gradual increase: more and more (Wiktionary). A form that no Tatoeba sentence uses, such as terbaru for these adjectives or paling baik, is left out. Sources: Wikipedia, Malay grammar; English Wiktionary entries lebih, daripada, paling, ter-, se-, makin, semakin; Tatoeba (CC BY 2.0 FR)."

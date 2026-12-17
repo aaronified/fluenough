@@ -1,0 +1,186 @@
+schema: 1
+id: "id-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA). Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org) where a row gives one, downloaded 2026-12-17."
+pattern:
+  slots: ["base", "comparative", "ter", "paling"]
+  entries:
+    - lemma: "besar"
+      key: "besar"
+      ipa: "bəˈsar"
+      forms:
+        "base": "besar"
+        "comparative": "lebih besar"
+        "ter": "terbesar"
+        "paling": "paling besar"
+      ipas:
+        "base": "bəˈsar"
+        "comparative": "ləˈbih bəˈsar"
+        "ter": "tərbəˈsar"
+        "paling": "ˈpaliŋ bəˈsar"
+    - lemma: "tinggi"
+      key: "tinggi"
+      ipa: "ˈtiŋɡi"
+      forms:
+        "base": "tinggi"
+        "comparative": "lebih tinggi"
+        "ter": "tertinggi"
+        "paling": "paling tinggi"
+      ipas:
+        "base": "ˈtiŋɡi"
+        "comparative": "ləˈbih ˈtiŋɡi"
+        "ter": "tərˈtiŋɡi"
+        "paling": "ˈpaliŋ ˈtiŋɡi"
+    - lemma: "baik"
+      key: "baik"
+      ipa: "ˈbaik"
+      forms:
+        "base": "baik"
+        "comparative": "lebih baik"
+        "ter": "terbaik"
+        "paling": null
+      ipas:
+        "base": "ˈbaik"
+        "comparative": "ləˈbih ˈbaik"
+        "ter": "tərˈbaik"
+    - lemma: "kecil"
+      key: "kecil"
+      ipa: "kəˈtʃil"
+      forms:
+        "base": "kecil"
+        "comparative": "lebih kecil"
+        "ter": "terkecil"
+        "paling": null
+      ipas:
+        "base": "kəˈtʃil"
+        "comparative": "ləˈbih kəˈtʃil"
+        "ter": "tərkəˈtʃil"
+    - lemma: "indah"
+      key: "indah"
+      ipa: "ˈindah"
+      forms:
+        "base": "indah"
+        "comparative": "lebih indah"
+        "ter": "terindah"
+        "paling": "paling indah"
+      ipas:
+        "base": "ˈindah"
+        "comparative": "ləˈbih ˈindah"
+        "ter": "təˈrindah"
+        "paling": "ˈpaliŋ ˈindah"
+    - lemma: "tua"
+      key: "tua"
+      ipa: "ˈtua"
+      forms:
+        "base": "tua"
+        "comparative": "lebih tua"
+        "ter": "tertua"
+        "paling": "paling tua"
+      ipas:
+        "base": "ˈtua"
+        "comparative": "ləˈbih ˈtua"
+        "ter": "tərˈtua"
+        "paling": "ˈpaliŋ ˈtua"
+    - lemma: "cepat"
+      key: "cepat"
+      ipa: "tʃəˈpat"
+      forms:
+        "base": "cepat"
+        "comparative": "lebih cepat"
+        "ter": "tercepat"
+        "paling": null
+      ipas:
+        "base": "tʃəˈpat"
+        "comparative": "ləˈbih tʃəˈpat"
+        "ter": "tərtʃəˈpat"
+    - lemma: "mahal"
+      key: "mahal"
+      ipa: "ˈmahal"
+      forms:
+        "base": "mahal"
+        "comparative": "lebih mahal"
+        "ter": null
+        "paling": "paling mahal"
+      ipas:
+        "base": "ˈmahal"
+        "comparative": "ləˈbih ˈmahal"
+        "paling": "ˈpaliŋ ˈmahal"
+    - lemma: "murah"
+      key: "murah"
+      ipa: "ˈmurah"
+      forms:
+        "base": "murah"
+        "comparative": "lebih murah"
+        "ter": "termurah"
+        "paling": "paling murah"
+      ipas:
+        "base": "ˈmurah"
+        "comparative": "ləˈbih ˈmurah"
+        "ter": "tərˈmurah"
+        "paling": "ˈpaliŋ ˈmurah"
+    - lemma: "kuat"
+      key: "kuat"
+      ipa: "ˈkuat"
+      forms:
+        "base": "kuat"
+        "comparative": "lebih kuat"
+        "ter": "terkuat"
+        "paling": null
+      ipas:
+        "base": "ˈkuat"
+        "comparative": "ləˈbih ˈkuat"
+        "ter": "tərˈkuat"
+    - lemma: "penting"
+      key: "penting"
+      ipa: "pənˈtiŋ"
+      forms:
+        "base": "penting"
+        "comparative": "lebih penting"
+        "ter": "terpenting"
+        "paling": "paling penting"
+      ipas:
+        "base": "pənˈtiŋ"
+        "comparative": "ləˈbih pənˈtiŋ"
+        "ter": "tərpənˈtiŋ"
+        "paling": "ˈpaliŋ pənˈtiŋ"
+    - lemma: "panjang"
+      key: "panjang"
+      ipa: "ˈpandʒaŋ"
+      forms:
+        "base": "panjang"
+        "comparative": "lebih panjang"
+        "ter": "terpanjang"
+        "paling": "paling panjang"
+      ipas:
+        "base": "ˈpandʒaŋ"
+        "comparative": "ləˈbih ˈpandʒaŋ"
+        "ter": "tərˈpandʒaŋ"
+        "paling": "ˈpaliŋ ˈpandʒaŋ"
+    - lemma: "sulit"
+      key: "sulit"
+      ipa: "ˈsulit"
+      forms:
+        "base": "sulit"
+        "comparative": "lebih sulit"
+        "ter": null
+        "paling": "paling sulit"
+      ipas:
+        "base": "ˈsulit"
+        "comparative": "ləˈbih ˈsulit"
+        "paling": "ˈpaliŋ ˈsulit"
+    - lemma: "muda"
+      key: "muda"
+      ipa: "ˈmuda"
+      forms:
+        "base": "muda"
+        "comparative": "lebih muda"
+        "ter": null
+        "paling": "paling muda"
+      ipas:
+        "base": "ˈmuda"
+        "comparative": "ləˈbih ˈmuda"
+        "paling": "ˈpaliŋ ˈmuda"
