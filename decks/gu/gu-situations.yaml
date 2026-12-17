@@ -1,6 +1,6 @@
 # Gujarati's situation sheets (#724): lists of card ids, never card text. Every id
 # is a card of a Gujarati deck, so progress, audio and notes are the card's own.
-# Ten sheets. The hotel, post office, post, bank account, fever and fine words
+# Thirteen sheets (school, work and travel added 2026-12-17 from existing sourced cards, English titles only). The hotel, post office, post, bank account, fever and fine words
 # are the existing cards of the same sense (gu-3125, gu-3816, gu-3129, gu-2362,
 # gu-2393, gu-3866); no new card is needed.
 # Draft: the choice of cards and the Gujarati titles need a Gujarati reviewer.
@@ -63,3 +63,18 @@ situations:
     title: { en: "Emergencies", gu: "કટોકટી (kaṭokṭi)" }
     phrases: ["gu-0600", "gu-0610", "gu-0611", "gu-0609", "gu-0412", "gu-0606", "gu-0605", "gu-0607", "gu-0598"]
     words: ["gu-0601", "gu-0602", "gu-0603", "gu-0604", "gu-0359", "gu-1632", "gu-1620", "gu-0474"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School and study" }
+    phrases: ["gu-0269", "gu-0270", "gu-0272", "gu-2650", "gu-1136", "gu-2658", "gu-3702", "gu-0295"]
+    words: ["gu-2606", "gu-2607", "gu-2609", "gu-2610", "gu-2611", "gu-2618", "gu-2620", "gu-2621", "gu-5718", "gu-2623", "gu-2625", "gu-2628", "gu-2631"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work and office" }
+    phrases: ["gu-0367", "gu-0368", "gu-0369", "gu-0370", "gu-0371", "gu-0657", "gu-5618", "gu-3152"]
+    words: ["gu-0352", "gu-0353", "gu-0354", "gu-0355", "gu-0364", "gu-0365", "gu-0366", "gu-5571", "gu-5596", "gu-5578", "gu-4061", "gu-4062"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel and sightseeing" }
+    phrases: ["gu-0608", "gu-3804", "gu-3808", "gu-3307", "gu-0415", "gu-0412", "gu-0272", "gu-0269"]
+    words: ["gu-3782", "gu-3783", "gu-3784", "gu-3787", "gu-3796", "gu-3797", "gu-3203", "gu-3222", "gu-3223", "gu-3207", "gu-3790", "gu-3793"]
