@@ -149,3 +149,24 @@ Core `notes: [{ id: "n1", kind }]` plus the matching text in the English layer `
 ## 6. App lines at 100% (2026-11-17)
 
 Re-measured from the regenerated `decks-live` index: words 1391 of 1391 (PR #1603: the nine missing `as-chores` words `as-8000..8008`), culture 72 of 72 (PR #1604: `as-culture-1..4` at 18 cards each, 42 new cards `as-4110..4120`, `as-4160..4169`, `as-4210..4217`, `as-4260..4272`, sourced in [Plan-Culture-Assamese](Plan-Culture-Assamese.md) "Second sourcing pass (2026-11-17)"), grammar 43 of 43 (already). Open decisions recorded: the 9th chores word is কুটা (chopping counts as a chore; the course already has বিচনা as `as-0338`); culture dates that conflict between the Wikisource index and en.wikipedia use the year of the edition actually read and say the other year in `edition`; `as-4261` has a numeral (`1498`) in its reading that its ipa does not spell (no numeral-in-sentence convention exists). The extras of section 5.3 (notes, data fixes, narrow IPA, rules tables, professional, genre decks) follow as small PRs.
+
+## 7. Completion pass (2026-12-17)
+
+Owner order 2026-12-16: "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba."
+
+**B1Progress, computed from `decks-live` `decks/index.json` (as, native en), same logic as `B1Progress.of`:**
+
+| Measure | Before | After |
+|---|---|---|
+| Planned words up to the B1 mark (unit 180 of 184) | 1391 of 1391 (100%) | 1391 of 1391 (100%) |
+| Grammar topics taught | 43 of 43 | 43 of 43 |
+| Culture cards | 72 of 72 | 72 of 72 |
+| Stage | Complete | Complete |
+| Situation sheets | 10 of 14 icons | 14 of 14 icons (PR #2140: bank, school, work, travel, from existing cards, no new cards) |
+
+B1 plus culture is the smaller bound and is met, so no further word, grammar or culture work is owed. Path counts were not lowered.
+
+**Gaps and exhausted sources (one line each):**
+- Situations: all 14 icons used; `traffic` and others hold only taught cards, no new cards were added because no phrase needed beyond what the decks teach.
+- Dictionary: as.wiktionary returns 404 for every word and the kaikki dump has few Assamese forms (see 5.5); beyond the B1 plan, further headwords are a dictionary-pack job ([Dictionary-Queue](Dictionary-Queue.md)).
+- Culture beyond 72, the dropped items of 5.5 and the extras of 5.3 (notes, narrow IPA, rules tables) are unchanged and need no completeness work.
