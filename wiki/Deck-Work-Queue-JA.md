@@ -20,7 +20,7 @@ Japanese is already Complete on the app's measure, so the B1-plus-culture bound 
 
 | Gap | Status |
 |---|---|
-| Situations: 10 sheets (taxi, shops, eat, doctor, rail, traffic, hotel, post, greeting, emergency); `bank`, `school`, `work`, `travel` icons unused | Batch `decks/ja-c-situations`: four sheets built from existing sourced `ja-` cards only |
+| Situations: 10 sheets (taxi, shops, eat, doctor, rail, traffic, hotel, post, greeting, emergency); `bank`, `school`, `work`, `travel` icons unused | Done: PR #2144 merged to decks-live (14 sheets; bank 8/19, school 13/20, work 12/20, travel 12/20 phrases/words, existing sourced `ja-` cards only). Review nits (non-blocking): a few weak-fit cards (`ja-1867`, `ja-1873`, `ja-1875`, `ja-1835`, `ja-0730`) |
 | Kanji beyond the basic set | Deferred by owner rule (#1146) |
 | Culture decks | Full (72 of 72); no further public-domain translation is needed |
 | Dictionary | Pack built (75,643 entries, Wiktionary only; no Tatoeba, because a Japanese sentence has no spaces to link words to entries): see [Dictionary-Lang-ja](Dictionary-Lang-ja.md) |
