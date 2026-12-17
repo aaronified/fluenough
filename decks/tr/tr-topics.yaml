@@ -1,0 +1,170 @@
+# Topics a learner of Turkish would search for: what each one is, and the decks that teach it (wiki/Plan-Deck-Kinds-And-Topics.md, D6).
+# A topic holds no card text of its own; it names the decks that already teach it.
+schema: 1
+kind: "topics"
+id: "tr-topics"
+language: "tr"
+license: "CC-BY-SA-4.0"
+topics:
+  - id: "tr-sound-letters"
+    name: { en: "Letters and sounds" }
+    summary: { en: "The Turkish letters English lacks or uses differently: dotless ı and dotted i, ö, ü, ç, ş, ğ and the circumflex, shown in pairs of everyday words." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["tr-grammar-sound-differences"]
+  - id: "tr-word-order"
+    name: { en: "Word order" }
+    summary: { en: "Turkish puts the verb last: subject, object, verb, as in Ben ekmek kestim." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["tr-grammar-word-order"]
+  - id: "tr-vowel-harmony"
+    name: { en: "Vowel harmony and suffixes" }
+    summary: { en: "The vowel of an ending follows the last vowel of the word, and endings stack in a fixed order: ev, evler, evlerim, evlerimde." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["tr-grammar-vowel-harmony", "tr-grammar-suffix-logic"]
+  - id: "tr-present-future"
+    name: { en: "Present, habit and future" }
+    summary: { en: "The present continuous (-iyor), the aorist for habits and the future (-ecek), each with all six persons." }
+    kind: "verbs"
+    level: "A1"
+    decks: ["tr-grammar-present", "tr-grammar-aorist", "tr-grammar-future"]
+  - id: "tr-possessive"
+    name: { en: "Possessive endings" }
+    summary: { en: "My, your, his or her, our, your and their, as endings on the noun: evim, evin, evi." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["tr-grammar-possessive"]
+  - id: "tr-cases"
+    name: { en: "The six cases" }
+    summary: { en: "Endings that do the work of English prepositions: to, in, from, of and the definite object." }
+    kind: "grammar"
+    level: "A2"
+    decks: ["tr-grammar-locative-cases"]
+  - id: "tr-past-reported"
+    name: { en: "Past tenses and reported speech" }
+    summary: { en: "The definite past (-di), the reported past (-miş) for what you only heard, and the -miş endings on other tenses." }
+    kind: "verbs"
+    level: "A2"
+    decks: ["tr-grammar-past", "tr-grammar-reported-past", "tr-grammar-reported-speech"]
+  - id: "tr-negation"
+    name: { en: "Negation" }
+    summary: { en: "The negative -me on the verb, and the aorist negative -mez, in four tenses." }
+    kind: "grammar"
+    level: "A2"
+    decks: ["tr-grammar-negation"]
+  - id: "tr-commands"
+    name: { en: "Commands" }
+    summary: { en: "The imperative: informal, plural and very formal commands, third person commands, and the negative." }
+    kind: "verbs"
+    level: "A2"
+    decks: ["tr-grammar-imperatives"]
+  - id: "tr-conditional"
+    name: { en: "If: the conditional" }
+    summary: { en: "The ending -se, on the verb alone and on other tenses." }
+    kind: "grammar"
+    level: "B1"
+    decks: ["tr-grammar-conditional", "tr-grammar-conditional-tenses"]
+  - id: "tr-participles-clauses"
+    name: { en: "Participles and clauses" }
+    summary: { en: "Verbs used as adjectives (gelen, geldiğim) and the endings that make clauses: while, when, and then, by." }
+    kind: "grammar"
+    level: "B1"
+    decks: ["tr-grammar-participles", "tr-grammar-subordinate-clauses"]
+  - id: "tr-voice"
+    name: { en: "Passive and causative" }
+    summary: { en: "Verbs made passive (yapılmak) or causative (yaptırmak, getirmek) with an extension." }
+    kind: "grammar"
+    level: "B1"
+    decks: ["tr-grammar-passive", "tr-grammar-causative"]
+  - id: "tr-first-words"
+    name: { en: "First words and phrases" }
+    summary: { en: "The phrasebook and the first ten words." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-phrasebook", "tr-first-words"]
+  - id: "tr-people"
+    name: { en: "People, family and about me" }
+    summary: { en: "Pronouns, family members and the words for talking about yourself." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-pronouns", "tr-family", "tr-about-me"]
+  - id: "tr-questions-quantities"
+    name: { en: "Questions and quantities" }
+    summary: { en: "Question words and the words for how many or how much." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-questions", "tr-quantities"]
+  - id: "tr-numbers"
+    name: { en: "Numbers" }
+    summary: { en: "The numbers from zero to twenty, the tens, hundreds and thousands." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-numbers-1-20", "tr-numbers-big"]
+  - id: "tr-verbs"
+    name: { en: "Everyday verbs" }
+    summary: { en: "The verbs used every day, to come, go, do, eat, drink and speak." }
+    kind: "verbs"
+    level: "A1"
+    decks: ["tr-everyday-verbs", "tr-more-verbs"]
+  - id: "tr-describing"
+    name: { en: "Describing and adverbs" }
+    summary: { en: "Adjectives for things and feelings, and adverbs." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-describing", "tr-adverbs"]
+  - id: "tr-time"
+    name: { en: "Time" }
+    summary: { en: "Hours, days of the week, months and seasons." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-time"]
+  - id: "tr-places"
+    name: { en: "Places, directions and transport" }
+    summary: { en: "Places in town, where things are, directions and ways to travel." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-places", "tr-location", "tr-directions", "tr-transport"]
+  - id: "tr-food-shopping"
+    name: { en: "Food and shopping" }
+    summary: { en: "Food and drink, groceries and the market." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-food", "tr-groceries", "tr-market"]
+  - id: "tr-body-clothes"
+    name: { en: "Body and clothes" }
+    summary: { en: "Parts of the body and what people wear." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-body", "tr-clothes"]
+  - id: "tr-home-things"
+    name: { en: "Home and things" }
+    summary: { en: "Rooms, furniture and everyday objects." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-home", "tr-things"]
+  - id: "tr-work"
+    name: { en: "Work and jobs" }
+    summary: { en: "Jobs, the workplace and money from work." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-work"]
+  - id: "tr-animals"
+    name: { en: "Animals" }
+    summary: { en: "Pets, farm animals and wild animals." }
+    kind: "words"
+    level: "A1"
+    decks: ["tr-animals"]
+  - id: "tr-culture"
+    name: { en: "Culture of Turkey" }
+    summary: { en: "Dishes, landmarks, cities and the history, language and literature of Turkey, each with its source." }
+    kind: "other"
+    level: "B1"
+    decks: ["tr-culture-1", "tr-culture-2", "tr-culture-3", "tr-culture-4"]
+  - id: "tr-proverbs"
+    name: { en: "Proverbs" }
+    summary: { en: "Turkish sayings (atasözleri) from English Wiktionary's proverb entries." }
+    kind: "other"
+    level: "B1"
+    decks: ["tr-proverbs-1", "tr-proverbs-2", "tr-proverbs-3"]
