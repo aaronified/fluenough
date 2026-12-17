@@ -7,7 +7,7 @@ license: "CC-BY-SA-4.0"
 source: "Dutch sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Dutch sentence ids #10044682, #12316080, #449382, #4558035, #8857391, #6086694, #10785066, #702412, #1407836, #10333053, #381349, #4516759, #846674, #8470793, #11841757, #10645825, #7906474; English sentence ids #8200675, #31044, #30816, #4555298, #4497003, #12169834, #10785063, #701753, #30835, #10332247, #318263, #2267258, #30898, #707193, #2795796, #6258473, #30621. Grammar statements in the notes: English Wiktionary (CC BY-SA 4.0), English Wikipedia \"Dutch grammar\" and Dutch Wikipedia (CC BY-SA 4.0)."
 tags: ["grammar", "unreviewed"]
 cards:
-  - id: "nl-6800"
+  - id: "nl-7069"
     target: "Als ik kon, zou ik iedereen helpen."
     ipa: "ɑls ɪk kɔn zɑu ɪk ˈidəreːn ˈɦɛlpən"
     phonetic: "[ɑlˤs ɪk kɔn zɑʊ ɪk ˈidəreːn ˈɦɛlˤpən]"
@@ -16,8 +16,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10044682" }
-    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "kon", base: "kunnen" }, { word: "zou", base: "zullen" }, { word: "iedereen", ref: "nl-1417" }, { word: "helpen", ref: "nl-1831" }]
-  - id: "nl-6801"
+    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "kon", ref: "nl-5469" }, { word: "zou", base: "zullen" }, { word: "iedereen", ref: "nl-1417" }, { word: "helpen", ref: "nl-1831" }]
+  - id: "nl-7070"
     target: "Als ik genoeg geld had, zou ik het boek kopen."
     ipa: "ɑls ɪk ɣəˈnux ɣɛlt ɦɑt zɑu ɪk ɦɛt buk ˈkoːpən"
     phonetic: "[ɑlˤs ɪk xəˈnux xɛlˤt ɦɑt sɑʊ ɪk ɦɛt buk ˈkoʊpən]"
@@ -27,7 +27,7 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12316080" }
     bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "genoeg", ref: "nl-1929" }, { word: "geld", ref: "nl-2814" }, { word: "had", ref: "nl-0838" }, { word: "zou", base: "zullen" }, { word: "het", ref: "nl-0829" }, { word: "boek", ref: "nl-3400" }, { word: "kopen", ref: "nl-1822" }]
-  - id: "nl-6802"
+  - id: "nl-7071"
     target: "Als ik het wist, zou ik het je zeggen."
     ipa: "ɑls ɪk ɦɛt ʋɪst zɑu ɪk ɦɛt jə ˈzɛɣən"
     phonetic: "[ɑlˤs ɪk ɦɛt ʋɪst sɑʊ ɪk ɦɛt jə ˈzɛɣən]"
@@ -36,8 +36,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/449382" }
-    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "het", ref: "nl-0829" }, { word: "wist", base: "weten" }, { word: "zou", base: "zullen" }, { word: "je", ref: "nl-0831" }, { word: "zeggen", ref: "nl-1810" }]
-  - id: "nl-6803"
+    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "het", ref: "nl-0829" }, { word: "wist", ref: "nl-5470" }, { word: "zou", base: "zullen" }, { word: "je", ref: "nl-0831" }, { word: "zeggen", ref: "nl-1810" }]
+  - id: "nl-7072"
     target: "Ik zou het doen als ik het kon."
     ipa: "ɪk zɑu ɦɛt dun ɑls ɪk ɦɛt kɔn"
     phonetic: "[ɪk sɑʊ ɦɛt dun ɑlˤs ɪk ɦɛt kɔn]"
@@ -46,8 +46,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4558035" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "zou", base: "zullen" }, { word: "het", ref: "nl-0829" }, { word: "doen", ref: "nl-1843" }, { word: "als", base: "als" }, { word: "kon", base: "kunnen" }]
-  - id: "nl-6804"
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "zou", base: "zullen" }, { word: "het", ref: "nl-0829" }, { word: "doen", ref: "nl-1843" }, { word: "als", base: "als" }, { word: "kon", ref: "nl-5469" }]
+  - id: "nl-7073"
     target: "Ik zou hier bij jou wonen als ik kon."
     ipa: "ɪk zɑu ɦir bɛi jɑu ˈʋoːnən ɑls ɪk kɔn"
     phonetic: "[ɪk sɑʊ ɦiːr bɛɪ jɑʊ ˈʋoʊnən ɑlˤs ɪk kɔn]"
@@ -56,8 +56,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8857391" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "zou", base: "zullen" }, { word: "hier", ref: "nl-0127" }, { word: "bij", ref: "nl-3718" }, { word: "jou", ref: "nl-1403" }, { word: "wonen", ref: "nl-1700" }, { word: "als", base: "als" }, { word: "kon", base: "kunnen" }]
-  - id: "nl-6805"
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "zou", base: "zullen" }, { word: "hier", ref: "nl-0127" }, { word: "bij", ref: "nl-3718" }, { word: "jou", ref: "nl-1403" }, { word: "wonen", ref: "nl-1700" }, { word: "als", base: "als" }, { word: "kon", ref: "nl-5469" }]
+  - id: "nl-7074"
     target: "Ik zou blij zijn als je kwam."
     ipa: "ɪk zɑu blɛi zɛin ɑls jə kʋɑm"
     phonetic: "[ɪk sɑʊ blɛɪ zɛɪn ɑlˤs jə kʋɑm]"
@@ -67,7 +67,7 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6086694" }
     bases: [{ word: "Ik", ref: "nl-0103" }, { word: "zou", base: "zullen" }, { word: "blij", ref: "nl-2116" }, { word: "zijn", ref: "nl-0837" }, { word: "als", base: "als" }, { word: "je", ref: "nl-0831" }, { word: "kwam", ref: "nl-0840" }]
-  - id: "nl-6806"
+  - id: "nl-7075"
     target: "Wat zou er gebeuren als ik dit deed?"
     ipa: "ʋɑt zɑu ɛr ɣəˈbøːrən ɑls ɪk dɪt deːt"
     phonetic: "[ʋɑt sɑʊ ɛr ɣəˈbʏːrən ɑlˤs ɪɡ dɪt deɪt]"
@@ -77,7 +77,7 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10785066" }
     bases: [{ word: "Wat", ref: "nl-0129" }, { word: "zou", base: "zullen" }, { word: "er", ref: "nl-1423" }, { word: "gebeuren", ref: "nl-2410" }, { word: "als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "dit", ref: "nl-0832" }, { word: "deed", ref: "nl-1843" }]
-  - id: "nl-6807"
+  - id: "nl-7076"
     target: "Het zou leuk zijn als je kon zingen."
     ipa: "ɦɛt zɑu løːk zɛin ɑls jə kɔn ˈzɪŋən"
     phonetic: "[ɦɛt sɑʊ løʏk sɛɪn ɑlˤs jə kɔn ˈzɪŋən]"
@@ -86,8 +86,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/702412" }
-    bases: [{ word: "Het", ref: "nl-0829" }, { word: "zou", base: "zullen" }, { word: "leuk", ref: "nl-2126" }, { word: "zijn", ref: "nl-0837" }, { word: "als", base: "als" }, { word: "je", ref: "nl-0831" }, { word: "kon", base: "kunnen" }, { word: "zingen", ref: "nl-2415" }]
-  - id: "nl-6808"
+    bases: [{ word: "Het", ref: "nl-0829" }, { word: "zou", base: "zullen" }, { word: "leuk", ref: "nl-2126" }, { word: "zijn", ref: "nl-0837" }, { word: "als", base: "als" }, { word: "je", ref: "nl-0831" }, { word: "kon", ref: "nl-5469" }, { word: "zingen", ref: "nl-2415" }]
+  - id: "nl-7077"
     target: "Dat zou ik niet doen als ik jou was."
     ipa: "dɑt zɑu ɪk nit dun ɑls ɪk jɑu ʋɑs"
     phonetic: "[dɑt sɑʊ ɪk nit dun ɑlˤs ɪk jɑʊ ʋɑs]"
@@ -96,8 +96,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1407836" }
-    bases: [{ word: "Dat", ref: "nl-0833" }, { word: "zou", base: "zullen" }, { word: "ik", ref: "nl-0103" }, { word: "niet", ref: "nl-0834" }, { word: "doen", ref: "nl-1843" }, { word: "als", base: "als" }, { word: "jou", ref: "nl-1403" }, { word: "was", ref: "nl-2436" }]
-  - id: "nl-6809"
+    bases: [{ word: "Dat", ref: "nl-0833" }, { word: "zou", base: "zullen" }, { word: "ik", ref: "nl-0103" }, { word: "niet", ref: "nl-0834" }, { word: "doen", ref: "nl-1843" }, { word: "als", base: "als" }, { word: "jou", ref: "nl-1403" }, { word: "was", ref: "nl-5390" }]
+  - id: "nl-7078"
     target: "Als ik dit kan, kan jij het ook."
     ipa: "ɑls ɪk dɪt kɑn kɑn jɛi ɦɛt oːk"
     phonetic: "[ɑlˤs ɪɡ dɪt kɑn kɑn jɛɪ ɦɛt oʊk]"
@@ -106,8 +106,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10333053" }
-    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "dit", ref: "nl-0832" }, { word: "kan", base: "kunnen" }, { word: "jij", ref: "nl-0104" }, { word: "het", ref: "nl-0829" }, { word: "ook", ref: "nl-1902" }]
-  - id: "nl-6810"
+    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "dit", ref: "nl-0832" }, { word: "kan", ref: "nl-5469" }, { word: "jij", ref: "nl-0104" }, { word: "het", ref: "nl-0829" }, { word: "ook", ref: "nl-1902" }]
+  - id: "nl-7079"
     target: "Als het nodig is, kom ik snel."
     ipa: "ɑls ɦɛt ˈnoːdəx ɪs kɔm ɪk snɛl"
     phonetic: "[ɑlˤs ɦɛt ˈnoʊdəx ɪs kɔm ɪk snɛlˤ]"
@@ -117,7 +117,7 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/381349" }
     bases: [{ word: "Als", base: "als" }, { word: "het", ref: "nl-0829" }, { word: "nodig", ref: "nl-2156" }, { word: "is", ref: "nl-0837" }, { word: "kom", ref: "nl-0840" }, { word: "ik", ref: "nl-0103" }, { word: "snel", ref: "nl-1938" }]
-  - id: "nl-6811"
+  - id: "nl-7080"
     target: "Als we lopen komen we veel te laat."
     ipa: "ɑls ʋə ˈloːpən ˈkoːmən ʋə veːl tə laːt"
     phonetic: "[ɑlˤs ʋə ˈloʊpən ˈkoʊmən ʋə veɪlˤ tə laːt]"
@@ -127,7 +127,7 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4516759" }
     bases: [{ word: "Als", base: "als" }, { word: "we", ref: "nl-1439" }, { word: "lopen", ref: "nl-1827" }, { word: "komen", ref: "nl-0840" }, { word: "veel", ref: "nl-1906" }, { word: "te", ref: "nl-1905" }, { word: "laat", ref: "nl-1941" }]
-  - id: "nl-6812"
+  - id: "nl-7081"
     target: "Als ik geld had, kon ik het kopen."
     ipa: "ɑls ɪk ɣɛlt ɦɑt kɔn ɪk ɦɛt ˈkoːpən"
     phonetic: "[ɑlˤs ɪk xɛlˤt ɦɑt kɔn ɪk ɦɛt ˈkoʊpən]"
@@ -136,8 +136,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/846674" }
-    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "geld", ref: "nl-2814" }, { word: "had", ref: "nl-0838" }, { word: "kon", base: "kunnen" }, { word: "het", ref: "nl-0829" }, { word: "kopen", ref: "nl-1822" }]
-  - id: "nl-6813"
+    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "geld", ref: "nl-2814" }, { word: "had", ref: "nl-0838" }, { word: "kon", ref: "nl-5469" }, { word: "het", ref: "nl-0829" }, { word: "kopen", ref: "nl-1822" }]
+  - id: "nl-7082"
     target: "Als ik tijd had, kon ik je helpen."
     ipa: "ɑls ɪk tɛit ɦɑt kɔn ɪk jə ˈɦɛlpən"
     phonetic: "[ɑlˤs ɪk tɛɪt ɦɑt kɔn ɪk jə ˈɦɛlˤpən]"
@@ -146,8 +146,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8470793" }
-    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "tijd", ref: "nl-2205" }, { word: "had", ref: "nl-0838" }, { word: "kon", base: "kunnen" }, { word: "je", ref: "nl-0831" }, { word: "helpen", ref: "nl-1831" }]
-  - id: "nl-6814"
+    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "tijd", ref: "nl-2205" }, { word: "had", ref: "nl-0838" }, { word: "kon", ref: "nl-5469" }, { word: "je", ref: "nl-0831" }, { word: "helpen", ref: "nl-1831" }]
+  - id: "nl-7083"
     target: "Als het maar waar was!"
     ipa: "ɑls ɦɛt maːr ʋaːr ʋɑs"
     phonetic: "[ɑlˤs ɦɛt maːr ʋaːr ʋɑs]"
@@ -156,8 +156,8 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11841757" }
-    bases: [{ word: "Als", base: "als" }, { word: "het", ref: "nl-0829" }, { word: "maar", ref: "nl-0822" }, { word: "waar", ref: "nl-0836" }, { word: "was", ref: "nl-2436" }]
-  - id: "nl-6815"
+    bases: [{ word: "Als", base: "als" }, { word: "het", ref: "nl-0829" }, { word: "maar", ref: "nl-0822" }, { word: "waar", ref: "nl-0836" }, { word: "was", ref: "nl-5390" }]
+  - id: "nl-7084"
     target: "Als ik de tijd had, zou ik dat doen."
     ipa: "ɑls ɪk də tɛit ɦɑt zɑu ɪk dɑt dun"
     phonetic: "[ɑlˤs ɪɡ də tɛɪt ɦɑt sɑʊ ɪɡ dɑt dun]"
@@ -167,7 +167,7 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10645825" }
     bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "de", ref: "nl-0820" }, { word: "tijd", ref: "nl-2205" }, { word: "had", ref: "nl-0838" }, { word: "zou", base: "zullen" }, { word: "dat", ref: "nl-0833" }, { word: "doen", ref: "nl-1843" }]
-  - id: "nl-6816"
+  - id: "nl-7085"
     target: "Als ik jou was, zou ik het niet doen."
     ipa: "ɑls ɪk jɑu ʋɑs zɑu ɪk ɦɛt nit dun"
     phonetic: "[ɑlˤs ɪk jɑʊ ʋɑs sɑʊ ɪk ɦɛt nit dun]"
@@ -176,4 +176,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7906474" }
-    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "jou", ref: "nl-1403" }, { word: "was", ref: "nl-2436" }, { word: "zou", base: "zullen" }, { word: "het", ref: "nl-0829" }, { word: "niet", ref: "nl-0834" }, { word: "doen", ref: "nl-1843" }]
+    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "jou", ref: "nl-1403" }, { word: "was", ref: "nl-5390" }, { word: "zou", base: "zullen" }, { word: "het", ref: "nl-0829" }, { word: "niet", ref: "nl-0834" }, { word: "doen", ref: "nl-1843" }]
