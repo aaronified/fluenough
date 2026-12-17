@@ -1,0 +1,527 @@
+# Unit 37 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair; the case forms are those of the Wiktionary tables (uk-grammar-genitive, -dative and -instrumental).
+schema: 1
+id: "uk-grammar-cases-2-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #6562496, #6783175, #5876514, #1816811, #8817215, #11067803, #7100746, #6820959, #499153, #6830213, #6104803, #6770497, #6818802, #491159, #509895, #7421947, #5898125, #5836528, #7141711, #7145128, #6881528, #6955041, #7783131, #6842149, #6667443, #1143402, #6475438, #7094615, #6909199, #6639485, #8005648, #10283764, #1465947, #5910448, #6769788, #6742304, #6564967, #5778857, #6740390, #7330878, #7082687, #6134768, #473964, #7145231, #7461325, #920198, #6839839; English sentence ids #139890, #3154910, #5859307, #639901, #5737203, #9510611, #2548019, #1454208, #2713162, #2030202, #6045762, #4012643, #4045678, #16744, #8801106, #700451, #3908546, #457741, #286067, #3906896, #2147099, #34707, #2647323, #2648039, #2380444, #715750, #3919165, #3494557, #261776, #1661039, #3492675, #6261965, #607750, #2235803, #2546404, #260397, #2547947, #524387, #2050585, #3904207, #3903009, #2549661, #432340, #6979834, #3736458, #270793, #1495850. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-9000"
+    target: "Я йду до центру."
+    reading: "Ya ydu do tsentru."
+    ipa: "jɑ jdu dɔ ˈtsɛntru"
+    phonetic: "[jɑ jd̪u d̪ɔ ˈt̪s̪ɛn̪t̪ɾʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6562496" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "йду", base: "йти", reading: "yty" }, { word: "до", ref: "uk-2004" }, { word: "центру", base: "центр", reading: "tsentr" }]
+  - id: "uk-9001"
+    target: "Я ходив до банку."
+    reading: "Ya khodyv do banku."
+    ipa: "jɑ xɔˈdɪʋ dɔ ˈbɑnku"
+    phonetic: "[jɑ xoˈd̪ɪ̞w d̪ɔ ˈbɑn̪kʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6783175" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "ходив", ref: "uk-1659" }, { word: "до", ref: "uk-2004" }, { word: "банку", ref: "uk-2731" }]
+  - id: "uk-9002"
+    target: "Я пішла після обіду."
+    reading: "Ya pishla pislia obidu."
+    ipa: "jɑ piʃˈlɑ ˈpisʲlʲɑ ɔˈbidu"
+    phonetic: "[jɑ piʃˈɫɑ ˈpis̪ʲlʲɐ oˈbid̪ʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5876514" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "пішла", base: "піти", reading: "pity" }, { word: "після", base: "після", reading: "pislia" }, { word: "обіду", ref: "uk-2343" }]
+  - id: "uk-9003"
+    target: "Цей фільм для дітей."
+    reading: "Tsei film dlia ditei."
+    ipa: "tsɛj filʲm dʲlʲɑ dʲiˈtɛj"
+    phonetic: "[t̪s̪ɛj filʲm d̪ʲlʲɑ d̪ʲiˈt̪ɛj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1816811" }
+    bases: [{ word: "Цей", ref: "uk-1379" }, { word: "фільм", base: "фільм", reading: "film" }, { word: "для", ref: "uk-2022" }, { word: "дітей", ref: "uk-1448" }]
+  - id: "uk-9004"
+    target: "Я сів біля телефону."
+    reading: "Ya siv bilia telefonu."
+    ipa: "jɑ sʲiʋ ˈbilʲɑ tɛlɛˈfɔnu"
+    phonetic: "[jɑ s̪ʲiw ˈbilʲɐ t̪eɫeˈfɔn̪ʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8817215" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "сів", base: "сісти", reading: "sisty" }, { word: "біля", ref: "uk-2007" }, { word: "телефону", ref: "uk-2795" }]
+  - id: "uk-9005"
+    target: "Без сну не проживеш."
+    reading: "Bez snu ne prozhyvesh."
+    ipa: "bɛz snu nɛ prɔʒɪˈʋɛʃ"
+    phonetic: "[bɛz̪ s̪n̪u n̪ɛ pɾoʒeˈʋɛʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11067803" }
+    bases: [{ word: "Без", ref: "uk-2021" }, { word: "сну", base: "сон", reading: "son" }, { word: "не", base: "не", reading: "ne" }, { word: "проживеш", base: "прожити", reading: "prozhyty" }]
+  - id: "uk-9006"
+    target: "Ми лишилися без кави."
+    reading: "My lyshylysia bez kavy."
+    ipa: "mɪ lɪˈʃɪlɪsʲɑ bɛz ˈkɑʋɪ"
+    phonetic: "[mɪ̞ ɫeˈʃɪ̞ɫes̪ʲɐ bɛz̪ ˈkɑʋe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7100746" }
+    bases: [{ word: "Ми", ref: "uk-0107" }, { word: "лишилися", base: "лишитися", reading: "lyshytysia" }, { word: "без", ref: "uk-2021" }, { word: "кави", ref: "uk-2340" }]
+  - id: "uk-9007"
+    target: "Ти вища від неї."
+    reading: "Ty vyshcha vid nei."
+    ipa: "tɪ ˈʋɪʃtʃɑ ʋid ˈnɛji"
+    phonetic: "[t̪ɪ̞ ˈʋɪ̞ʃtʃɐ ʋid̪ ˈn̪ɛji]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6820959" }
+    bases: [{ word: "Ти", ref: "uk-0104" }, { word: "вища", base: "вищий", reading: "vyshchyi" }, { word: "від", ref: "uk-2006" }, { word: "неї", ref: "uk-0106" }]
+  - id: "uk-9008"
+    target: "Біля мого дому є парк."
+    reading: "Bilia moho domu ye park."
+    ipa: "ˈbilʲɑ mɔˈɦɔ ˈdɔmu jɛ pɑrk"
+    phonetic: "[ˈbilʲɐ moˈɦɔ ˈd̪ɔmʊ jɛ pɑɾk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/499153" }
+    bases: [{ word: "Біля", ref: "uk-2007" }, { word: "мого", ref: "uk-1372" }, { word: "дому", ref: "uk-2715" }, { word: "є", ref: "uk-0641" }, { word: "парк", ref: "uk-2719" }]
+  - id: "uk-9009"
+    target: "Тут немає вітру."
+    reading: "Tut nemaie vitru."
+    ipa: "tut nɛˈmɑjɛ ˈʋitru"
+    phonetic: "[t̪ut̪ n̪eˈmɑje ˈʋit̪ɾʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6830213" }
+    bases: [{ word: "Тут", ref: "uk-0128" }, { word: "немає", ref: "uk-0642" }, { word: "вітру", base: "вітер", reading: "viter" }]
+  - id: "uk-9010"
+    target: "З'їж трохи супу."
+    reading: "Zizh trokhy supu."
+    ipa: "zjiʒ ˈtrɔxɪ ˈsupu"
+    phonetic: "[z̪jiʒ ˈt̪ɾɔxe ˈs̪upʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6104803" }
+    bases: [{ word: "З'їж", base: "з'їсти", reading: "zisty" }, { word: "трохи", ref: "uk-1737" }, { word: "супу", ref: "uk-2300" }]
+  - id: "uk-9011"
+    target: "На це немає часу."
+    reading: "Na tse nemaie chasu."
+    ipa: "nɑ tsɛ nɛˈmɑjɛ ˈtʃɑsu"
+    phonetic: "[n̪ɑ t̪s̪ɛ n̪eˈmɑje ˈtʃɑs̪ʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6770497" }
+    bases: [{ word: "На", ref: "uk-2003" }, { word: "це", ref: "uk-1378" }, { word: "немає", ref: "uk-0642" }, { word: "часу", ref: "uk-1930" }]
+  - id: "uk-9012"
+    target: "Тут багато людей."
+    reading: "Tut bahato liudei."
+    ipa: "tut bɑˈɦɑtɔ lʲuˈdɛj"
+    phonetic: "[t̪ut̪ bɐˈɦɑt̪o lʲʊˈd̪ɛj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6818802" }
+    bases: [{ word: "Тут", ref: "uk-0128" }, { word: "багато", ref: "uk-1797" }, { word: "людей", ref: "uk-1401" }]
+  - id: "uk-9013"
+    target: "У вас немає грошей."
+    reading: "U vas nemaie hroshei."
+    ipa: "u ʋɑs nɛˈmɑjɛ ˈɦrɔʃɛj"
+    phonetic: "[u ʋɑs̪ n̪eˈmɑje ˈɦɾɔʃej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/491159" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "вас", ref: "uk-1370" }, { word: "немає", ref: "uk-0642" }, { word: "грошей", ref: "uk-2424" }]
+  - id: "uk-9014"
+    target: "А в неї багато книг?"
+    reading: "A v nei bahato knyh?"
+    ipa: "ɑ ʋ ˈnɛji bɑˈɦɑtɔ knɪɦ"
+    phonetic: "[ɑ w ˈn̪ɛji bɐˈɦɑt̪o kn̪ɪ̞ɦ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/509895" }
+    bases: [{ word: "А", base: "а", reading: "a" }, { word: "в", ref: "uk-2002" }, { word: "неї", ref: "uk-0106" }, { word: "багато", ref: "uk-1797" }, { word: "книг", ref: "uk-0580" }]
+  - id: "uk-9015"
+    target: "Я купив кілька марок."
+    reading: "Ya kupyv kilka marok."
+    ipa: "jɑ kuˈpɪʋ ˈkʲilʲkɑ ˈmɑrɔk"
+    phonetic: "[jɑ kʊˈpɪ̞w ˈkʲilʲkɐ ˈmɑɾok]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7421947" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "купив", base: "купити", reading: "kupyty" }, { word: "кілька", ref: "uk-1796" }, { word: "марок", base: "марка", reading: "marka" }]
+  - id: "uk-9016"
+    target: "Я йому це скажу."
+    reading: "Ya yomu tse skazhu."
+    ipa: "jɑ jɔˈmu tsɛ skɑˈʒu"
+    phonetic: "[jɑ joˈmu t̪s̪ɛ s̪kɐˈʒu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5898125" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "йому", ref: "uk-0105" }, { word: "це", ref: "uk-1378" }, { word: "скажу", base: "сказати", reading: "skazaty" }]
+  - id: "uk-9017"
+    target: "Я вам довіряю."
+    reading: "Ya vam doviriaiu."
+    ipa: "jɑ ʋɑm dɔʋiˈrʲɑju"
+    phonetic: "[jɑ ʋɑm d̪oʋiˈɾʲɑjʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5836528" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "вам", ref: "uk-1370" }, { word: "довіряю", base: "довіряти", reading: "doviriaty" }]
+  - id: "uk-9018"
+    target: "Ти віриш йому?"
+    reading: "Ty virysh yomu?"
+    ipa: "tɪ ˈʋirɪʃ jɔˈmu"
+    phonetic: "[t̪ɪ̞ ˈʋiɾeʃ joˈmu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7141711" }
+    bases: [{ word: "Ти", ref: "uk-0104" }, { word: "віриш", base: "вірити", reading: "viryty" }, { word: "йому", ref: "uk-0105" }]
+  - id: "uk-9019"
+    target: "Що ти їй сказав?"
+    reading: "Shcho ty yii skazav?"
+    ipa: "ʃtʃɔ tɪ jij skɑˈzɑʋ"
+    phonetic: "[ʃtʃɔ t̪ɪ̞ jij s̪kɐˈz̪ɑw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7145128" }
+    bases: [{ word: "Що", ref: "uk-0130" }, { word: "ти", ref: "uk-0104" }, { word: "їй", ref: "uk-0106" }, { word: "сказав", base: "сказати", reading: "skazaty" }]
+  - id: "uk-9020"
+    target: "Це належить нам."
+    reading: "Tse nalezhyt nam."
+    ipa: "tsɛ nɑˈlɛʒɪtʲ nɑm"
+    phonetic: "[t̪s̪ɛ n̪ɐˈɫɛʒetʲ n̪ɑm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6881528" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "належить", base: "належати", reading: "nalezhaty" }, { word: "нам", ref: "uk-0107" }]
+  - id: "uk-9021"
+    target: "Тобі буде важко."
+    reading: "Tobi bude vazhko."
+    ipa: "tɔˈbi ˈbudɛ ˈʋɑʒkɔ"
+    phonetic: "[t̪oˈbi ˈbud̪e ˈʋɑʒko]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6955041" }
+    bases: [{ word: "Тобі", ref: "uk-0104" }, { word: "буде", ref: "uk-0640" }, { word: "важко", base: "важко", reading: "vazhko" }]
+  - id: "uk-9022"
+    target: "Що вам потрібно?"
+    reading: "Shcho vam potribno?"
+    ipa: "ʃtʃɔ ʋɑm pɔtʲˈrʲibnɔ"
+    phonetic: "[ʃtʃɔ ʋɑm potʲˈɾʲibn̪o]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7783131" }
+    bases: [{ word: "Що", ref: "uk-0130" }, { word: "вам", ref: "uk-1370" }, { word: "потрібно", base: "потрібно", reading: "potribno" }]
+  - id: "uk-9023"
+    target: "Дякуємо вам за це."
+    reading: "Diakuiemo vam za tse."
+    ipa: "ˈdʲɑkujɛmɔ ʋɑm zɑ tsɛ"
+    phonetic: "[ˈd̪ʲɑkʊjemo ʋɑm z̪ɑ t̪s̪ɛ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6842149" }
+    bases: [{ word: "Дякуємо", base: "дякувати", reading: "diakuvaty" }, { word: "вам", ref: "uk-1370" }, { word: "за", base: "за", reading: "za" }, { word: "це", ref: "uk-1378" }]
+  - id: "uk-9024"
+    target: "Я зробив тобі каву."
+    reading: "Ya zrobyv tobi kavu."
+    ipa: "jɑ zrɔˈbɪʋ tɔˈbi ˈkɑʋu"
+    phonetic: "[jɑ z̪ɾoˈbɪ̞w t̪oˈbi ˈkɑʋʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6667443" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "зробив", base: "зробити", reading: "zrobyty" }, { word: "тобі", ref: "uk-0104" }, { word: "каву", ref: "uk-2340" }]
+  - id: "uk-9025"
+    target: "Хто тобі це сказав?"
+    reading: "Khto tobi tse skazav?"
+    ipa: "xtɔ tɔˈbi tsɛ skɑˈzɑʋ"
+    phonetic: "[xt̪ɔ t̪oˈbi t̪s̪ɛ s̪kɐˈz̪ɑw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1143402" }
+    bases: [{ word: "Хто", ref: "uk-1300" }, { word: "тобі", ref: "uk-0104" }, { word: "це", ref: "uk-1378" }, { word: "сказав", base: "сказати", reading: "skazaty" }]
+  - id: "uk-9026"
+    target: "Я куплю йому пиво."
+    reading: "Ya kupliu yomu pyvo."
+    ipa: "jɑ kupˈlʲu jɔˈmu ˈpɪʋɔ"
+    phonetic: "[jɑ kʊpˈlʲu joˈmu ˈpɪ̞ʋo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6475438" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "куплю", base: "купити", reading: "kupyty" }, { word: "йому", ref: "uk-0105" }, { word: "пиво", base: "пиво", reading: "pyvo" }]
+  - id: "uk-9027"
+    target: "Йди допоможи сестрі."
+    reading: "Ydy dopomozhy sestri."
+    ipa: "jdɪ dɔpɔmɔˈʒɪ sɛsʲtʲˈrʲi"
+    phonetic: "[jd̪ɪ̞ d̪opomoˈʒɪ̞ s̪es̪ʲtʲˈɾʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7094615" }
+    bases: [{ word: "Йди", base: "йти", reading: "yty" }, { word: "допоможи", base: "допомогти", reading: "dopomohty" }, { word: "сестрі", ref: "uk-1443" }]
+  - id: "uk-9028"
+    target: "Я дав сестрі словник."
+    reading: "Ya dav sestri slovnyk."
+    ipa: "jɑ dɑʋ sɛsʲtʲˈrʲi slɔʋˈnɪk"
+    phonetic: "[jɑ d̪ɑw s̪es̪ʲtʲˈɾʲi s̪ɫowˈn̪ɪ̞k]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6909199" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "дав", base: "дати", reading: "daty" }, { word: "сестрі", ref: "uk-1443" }, { word: "словник", ref: "uk-2781" }]
+  - id: "uk-9029"
+    target: "Том допомагає жінці."
+    reading: "Tom dopomahaie zhintsi."
+    ipa: "tɔm dɔpɔmɑˈɦɑjɛ ˈʒinʲtsʲi"
+    phonetic: "[t̪ɔm d̪opomɐˈɦɑje ˈʒin̪ʲt̪s̪ʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6639485" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "допомагає", ref: "uk-1691" }, { word: "жінці", ref: "uk-0426" }]
+  - id: "uk-9030"
+    target: "Том допомагає колегам."
+    reading: "Tom dopomahaie koleham."
+    ipa: "tɔm dɔpɔmɑˈɦɑjɛ kɔˈlɛɦɑm"
+    phonetic: "[t̪ɔm d̪opomɐˈɦɑje koˈɫɛɦɐm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8005648" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "допомагає", ref: "uk-1691" }, { word: "колегам", ref: "uk-2172" }]
+  - id: "uk-9031"
+    target: "Що ти сказав шефу?"
+    reading: "Shcho ty skazav shefu?"
+    ipa: "ʃtʃɔ tɪ skɑˈzɑʋ ˈʃɛfu"
+    phonetic: "[ʃtʃɔ t̪ɪ̞ s̪kɐˈz̪ɑw ˈʃɛfʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10283764" }
+    bases: [{ word: "Що", ref: "uk-0130" }, { word: "ти", ref: "uk-0104" }, { word: "сказав", base: "сказати", reading: "skazaty" }, { word: "шефу", base: "шеф", reading: "shef" }]
+  - id: "uk-9032"
+    target: "Я з тобою."
+    reading: "Ya z toboiu."
+    ipa: "jɑ z tɔˈbɔju"
+    phonetic: "[jɑ z̪ t̪oˈbɔjʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1465947" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "з", ref: "uk-2005" }, { word: "тобою", ref: "uk-0104" }]
+  - id: "uk-9033"
+    target: "Я з Томом."
+    reading: "Ya z Tomom."
+    ipa: "jɑ z ˈtɔmɔm"
+    phonetic: "[jɑ z̪ ˈt̪ɔmom]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5910448" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "з", ref: "uk-2005" }, { word: "Томом", base: "Том", reading: "Tom" }]
+  - id: "uk-9034"
+    target: "Том із мамою."
+    reading: "Tom iz mamoiu."
+    ipa: "tɔm iz ˈmɑmɔju"
+    phonetic: "[t̪ɔm iz̪ ˈmɑmojʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6769788" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "із", ref: "uk-2005" }, { word: "мамою", ref: "uk-0119" }]
+  - id: "uk-9035"
+    target: "Я з ним згоден."
+    reading: "Ya z nym zghoden."
+    ipa: "jɑ z nɪm ˈzɦɔdɛn"
+    phonetic: "[jɑ z̪ n̪ɪ̞m ˈz̪ɦɔd̪en̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6742304" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "з", ref: "uk-2005" }, { word: "ним", ref: "uk-0105" }, { word: "згоден", base: "згодний", reading: "zghodnyi" }]
+  - id: "uk-9036"
+    target: "Випийте зі мною."
+    reading: "Vypyite zi mnoiu."
+    ipa: "ˈʋɪpɪjtɛ zʲi ˈmnɔju"
+    phonetic: "[ˈʋɪ̞pejt̪e z̪ʲi ˈmn̪ɔjʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6564967" }
+    bases: [{ word: "Випийте", base: "випити", reading: "vypyty" }, { word: "зі", ref: "uk-2005" }, { word: "мною", ref: "uk-0103" }]
+  - id: "uk-9037"
+    target: "Я живу з їжаком."
+    reading: "Ya zhyvu z yizhakom."
+    ipa: "jɑ ʒɪˈʋu z jiʒɑˈkɔm"
+    phonetic: "[jɑ ʒeˈʋu z̪ jiʒɐˈkɔm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5778857" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "живу", ref: "uk-1581" }, { word: "з", ref: "uk-2005" }, { word: "їжаком", ref: "uk-0423" }]
+  - id: "uk-9038"
+    target: "З чим ви граєте?"
+    reading: "Z chym vy hraiete?"
+    ipa: "z tʃɪm ʋɪ ˈɦrɑjɛtɛ"
+    phonetic: "[z̪ tʃɪ̞m ʋɪ̞ ˈɦɾɑjet̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6740390" }
+    bases: [{ word: "З", ref: "uk-2005" }, { word: "чим", ref: "uk-0130" }, { word: "ви", ref: "uk-1370" }, { word: "граєте", base: "грати", reading: "hraty" }]
+  - id: "uk-9039"
+    target: "Ти з нами згоден?"
+    reading: "Ty z namy zghoden?"
+    ipa: "tɪ z ˈnɑmɪ ˈzɦɔdɛn"
+    phonetic: "[t̪ɪ̞ z̪ ˈn̪ɑme ˈz̪ɦɔd̪en̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7330878" }
+    bases: [{ word: "Ти", ref: "uk-0104" }, { word: "з", ref: "uk-2005" }, { word: "нами", ref: "uk-0107" }, { word: "згоден", base: "згодний", reading: "zghodnyi" }]
+  - id: "uk-9040"
+    target: "Я з ними працювала."
+    reading: "Ya z nymy pratsiuvala."
+    ipa: "jɑ z ˈnɪmɪ prɑtsʲuˈʋɑlɑ"
+    phonetic: "[jɑ z̪ ˈn̪ɪ̞me pɾɐt̪s̪ʲʊˈʋɑɫɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7082687" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "з", ref: "uk-2005" }, { word: "ними", ref: "uk-0108" }, { word: "працювала", ref: "uk-1584" }]
+  - id: "uk-9041"
+    target: "Я був лікарем."
+    reading: "Ya buv likarem."
+    ipa: "jɑ buʋ ˈlʲikɑrɛm"
+    phonetic: "[jɑ buw ˈlʲikɐɾem]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6134768" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "був", ref: "uk-0640" }, { word: "лікарем", ref: "uk-2146" }]
+  - id: "uk-9042"
+    target: "Я був учителем."
+    reading: "Ya buv uchytelem."
+    ipa: "jɑ buʋ uˈtʃɪtɛlɛm"
+    phonetic: "[jɑ buw ʊˈtʃɪ̞t̪eɫem]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/473964" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "був", ref: "uk-0640" }, { word: "учителем", ref: "uk-2147" }]
+  - id: "uk-9043"
+    target: "Я працюю кухарем."
+    reading: "Ya pratsiuiu kukharem."
+    ipa: "jɑ prɑˈtsʲuju ˈkuxɑrɛm"
+    phonetic: "[jɑ pɾɐˈt̪s̪ʲujʊ ˈkuxɐɾem]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7145231" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "працюю", ref: "uk-1584" }, { word: "кухарем", ref: "uk-2152" }]
+  - id: "uk-9044"
+    target: "Ніч була теплою."
+    reading: "Nich bula teploiu."
+    ipa: "nʲitʃ buˈlɑ ˈtɛplɔju"
+    phonetic: "[n̪ʲitʃ bʊˈɫɑ ˈt̪ɛpɫojʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7461325" }
+    bases: [{ word: "Ніч", ref: "uk-0461" }, { word: "була", ref: "uk-0640" }, { word: "теплою", ref: "uk-1868" }]
+  - id: "uk-9045"
+    target: "Вода є рідиною."
+    reading: "Voda ye ridynoiu."
+    ipa: "ʋɔˈdɑ jɛ rʲidɪˈnɔju"
+    phonetic: "[ʋoˈd̪ɑ jɛ ɾʲid̪eˈn̪ɔjʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/920198" }
+    bases: [{ word: "Вода", ref: "uk-0121" }, { word: "є", ref: "uk-0641" }, { word: "рідиною", base: "рідина", reading: "ridyna" }]
+  - id: "uk-9046"
+    target: "З ким ти приїхала?"
+    reading: "Z kym ty pryikhala?"
+    ipa: "z kɪm tɪ prɪˈjixɑlɑ"
+    phonetic: "[z̪ kɪ̞m t̪ɪ̞ pɾeˈjixɐɫɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6839839" }
+    bases: [{ word: "З", ref: "uk-2005" }, { word: "ким", ref: "uk-1300" }, { word: "ти", ref: "uk-0104" }, { word: "приїхала", base: "приїхати", reading: "pryikhaty" }]

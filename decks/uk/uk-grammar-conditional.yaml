@@ -1,0 +1,64 @@
+# Unit 77 grammar topic conditional. Sources read: en.wikipedia.org 'Ukrainian grammar' (Conditional active mood: the particle би or б with the past form, agreement with the subject, the past conditional and якби) and the en.wiktionary.org entries of би, б, якби and якщо. Examples: Tatoeba, real sentences only.
+schema: 1
+id: "uk-grammar-conditional"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA 4.0). Examples are Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "би"
+      key: "by"
+      reading: "by"
+      ipa: "bɪ"
+      forms:
+        "marker": "би"
+        "example": "Я хотів би знати."
+      readings:
+        "marker": "by"
+        "example": "Ya khotiv by znaty."
+      ipas:
+        "marker": "bɪ"
+        "example": "jɑ xɔˈtʲiʋ bɪ ˈznɑtɪ"
+    - lemma: "б"
+      key: "b"
+      reading: "b"
+      ipa: "b"
+      forms:
+        "marker": "б"
+        "example": "Це було б чудово."
+      readings:
+        "marker": "b"
+        "example": "Tse bulo b chudovo."
+      ipas:
+        "marker": "b"
+        "example": "tsɛ buˈlɔ b tʃuˈdɔʋɔ"
+    - lemma: "якби"
+      key: "yakby"
+      reading: "yakby"
+      ipa: "jɑɡˈbɪ"
+      forms:
+        "marker": "якби"
+        "example": "Я би пішов, якби міг."
+      readings:
+        "marker": "yakby"
+        "example": "Ya by pishov, yakby mih."
+      ipas:
+        "marker": "jɑɡˈbɪ"
+        "example": "jɑ bɪ piˈʃɔʋ jɑɡˈbɪ miɦ"
+    - lemma: "якщо"
+      key: "yakshcho"
+      reading: "yakshcho"
+      ipa: "jɑkˈʃtʃɔ"
+      forms:
+        "marker": "якщо"
+        "example": "Я прийду, якщо зможу."
+      readings:
+        "marker": "yakshcho"
+        "example": "Ya pryidu, yakshcho zmozhu."
+      ipas:
+        "marker": "jɑkˈʃtʃɔ"
+        "example": "jɑ prɪjˈdu jɑkˈʃtʃɔ ˈzmɔʒu"

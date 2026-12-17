@@ -1,0 +1,387 @@
+# Unit 47 grammar topic future. Sources read: en.wikipedia.org 'Ukrainian grammar' (Future active tense: the simple and the compound future of imperfective verbs; Aspect: perfective verbs have no present tense) and the en.wiktionary.org conjugation tables of the verbs (the -тиму forms of the imperfective verbs and the future forms of the perfective verbs).
+schema: 1
+id: "uk-grammar-future"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Ukrainian grammar) and forms from the conjugation tables of the verbs on English Wiktionary (CC BY-SA 4.0). A form is written only where the table has it; variants are listed after the first."
+pattern:
+  slots: ["ya", "ty", "vin", "my", "vy", "vony"]
+  entries:
+    - lemma: "читати"
+      key: "chytaty"
+      reading: "chytaty"
+      ipa: "tʃɪˈtɑtɪ"
+      forms:
+        "ya": ["я буду читати", "я читатиму"]
+        "ty": ["ти будеш читати", "ти читатимеш"]
+        "vin": ["він буде читати", "він читатиме"]
+        "my": ["ми будемо читати", "ми читатимемо", "ми читатимем"]
+        "vy": ["ви будете читати", "ви читатимете"]
+        "vony": ["вони будуть читати", "вони читатимуть"]
+      readings:
+        "ya": ["ya budu chytaty", "ya chytatymu"]
+        "ty": ["ty budesh chytaty", "ty chytatymesh"]
+        "vin": ["vin bude chytaty", "vin chytatyme"]
+        "my": ["my budemo chytaty", "my chytatymemo", "my chytatymem"]
+        "vy": ["vy budete chytaty", "vy chytatymete"]
+        "vony": ["vony budut chytaty", "vony chytatymut"]
+      ipas:
+        "ya": "jɑ ˈbudu tʃɪˈtɑtɪ"
+        "ty": "tɪ ˈbudɛʃ tʃɪˈtɑtɪ"
+        "vin": "ʋin ˈbudɛ tʃɪˈtɑtɪ"
+        "my": "mɪ ˈbudɛmɔ tʃɪˈtɑtɪ"
+        "vy": "ʋɪ ˈbudɛtɛ tʃɪˈtɑtɪ"
+        "vony": "ˈʋɔnɪ ˈbudutʲ tʃɪˈtɑtɪ"
+    - lemma: "писати"
+      key: "pysaty"
+      reading: "pysaty"
+      ipa: "pɪˈsɑtɪ"
+      forms:
+        "ya": ["я буду писати", "я писатиму"]
+        "ty": ["ти будеш писати", "ти писатимеш"]
+        "vin": ["він буде писати", "він писатиме"]
+        "my": ["ми будемо писати", "ми писатимемо", "ми писатимем"]
+        "vy": ["ви будете писати", "ви писатимете"]
+        "vony": ["вони будуть писати", "вони писатимуть"]
+      readings:
+        "ya": ["ya budu pysaty", "ya pysatymu"]
+        "ty": ["ty budesh pysaty", "ty pysatymesh"]
+        "vin": ["vin bude pysaty", "vin pysatyme"]
+        "my": ["my budemo pysaty", "my pysatymemo", "my pysatymem"]
+        "vy": ["vy budete pysaty", "vy pysatymete"]
+        "vony": ["vony budut pysaty", "vony pysatymut"]
+      ipas:
+        "ya": "jɑ ˈbudu pɪˈsɑtɪ"
+        "ty": "tɪ ˈbudɛʃ pɪˈsɑtɪ"
+        "vin": "ʋin ˈbudɛ pɪˈsɑtɪ"
+        "my": "mɪ ˈbudɛmɔ pɪˈsɑtɪ"
+        "vy": "ʋɪ ˈbudɛtɛ pɪˈsɑtɪ"
+        "vony": "ˈʋɔnɪ ˈbudutʲ pɪˈsɑtɪ"
+    - lemma: "робити"
+      key: "robyty"
+      reading: "robyty"
+      ipa: "rɔˈbɪtɪ"
+      forms:
+        "ya": ["я буду робити", "я робитиму"]
+        "ty": ["ти будеш робити", "ти робитимеш"]
+        "vin": ["він буде робити", "він робитиме"]
+        "my": ["ми будемо робити", "ми робитимемо", "ми робитимем"]
+        "vy": ["ви будете робити", "ви робитимете"]
+        "vony": ["вони будуть робити", "вони робитимуть"]
+      readings:
+        "ya": ["ya budu robyty", "ya robytymu"]
+        "ty": ["ty budesh robyty", "ty robytymesh"]
+        "vin": ["vin bude robyty", "vin robytyme"]
+        "my": ["my budemo robyty", "my robytymemo", "my robytymem"]
+        "vy": ["vy budete robyty", "vy robytymete"]
+        "vony": ["vony budut robyty", "vony robytymut"]
+      ipas:
+        "ya": "jɑ ˈbudu rɔˈbɪtɪ"
+        "ty": "tɪ ˈbudɛʃ rɔˈbɪtɪ"
+        "vin": "ʋin ˈbudɛ rɔˈbɪtɪ"
+        "my": "mɪ ˈbudɛmɔ rɔˈbɪtɪ"
+        "vy": "ʋɪ ˈbudɛtɛ rɔˈbɪtɪ"
+        "vony": "ˈʋɔnɪ ˈbudutʲ rɔˈbɪtɪ"
+    - lemma: "говорити"
+      key: "hovoryty"
+      reading: "hovoryty"
+      ipa: "ɦɔʋɔˈrɪtɪ"
+      forms:
+        "ya": ["я буду говорити", "я говоритиму"]
+        "ty": ["ти будеш говорити", "ти говоритимеш"]
+        "vin": ["він буде говорити", "він говоритиме"]
+        "my": ["ми будемо говорити", "ми говоритимемо", "ми говоритимем"]
+        "vy": ["ви будете говорити", "ви говоритимете"]
+        "vony": ["вони будуть говорити", "вони говоритимуть"]
+      readings:
+        "ya": ["ya budu hovoryty", "ya hovorytymu"]
+        "ty": ["ty budesh hovoryty", "ty hovorytymesh"]
+        "vin": ["vin bude hovoryty", "vin hovorytyme"]
+        "my": ["my budemo hovoryty", "my hovorytymemo", "my hovorytymem"]
+        "vy": ["vy budete hovoryty", "vy hovorytymete"]
+        "vony": ["vony budut hovoryty", "vony hovorytymut"]
+      ipas:
+        "ya": "jɑ ˈbudu ɦɔʋɔˈrɪtɪ"
+        "ty": "tɪ ˈbudɛʃ ɦɔʋɔˈrɪtɪ"
+        "vin": "ʋin ˈbudɛ ɦɔʋɔˈrɪtɪ"
+        "my": "mɪ ˈbudɛmɔ ɦɔʋɔˈrɪtɪ"
+        "vy": "ʋɪ ˈbudɛtɛ ɦɔʋɔˈrɪtɪ"
+        "vony": "ˈʋɔnɪ ˈbudutʲ ɦɔʋɔˈrɪtɪ"
+    - lemma: "їсти"
+      key: "yisty"
+      reading: "yisty"
+      ipa: "ˈjistɪ"
+      forms:
+        "ya": ["я буду їсти", "я їстиму"]
+        "ty": ["ти будеш їсти", "ти їстимеш"]
+        "vin": ["він буде їсти", "він їстиме"]
+        "my": ["ми будемо їсти", "ми їстимемо", "ми їстимем"]
+        "vy": ["ви будете їсти", "ви їстимете"]
+        "vony": ["вони будуть їсти", "вони їстимуть"]
+      readings:
+        "ya": ["ya budu yisty", "ya yistymu"]
+        "ty": ["ty budesh yisty", "ty yistymesh"]
+        "vin": ["vin bude yisty", "vin yistyme"]
+        "my": ["my budemo yisty", "my yistymemo", "my yistymem"]
+        "vy": ["vy budete yisty", "vy yistymete"]
+        "vony": ["vony budut yisty", "vony yistymut"]
+      ipas:
+        "ya": "jɑ ˈbudu ˈjistɪ"
+        "ty": "tɪ ˈbudɛʃ ˈjistɪ"
+        "vin": "ʋin ˈbudɛ ˈjistɪ"
+        "my": "mɪ ˈbudɛmɔ ˈjistɪ"
+        "vy": "ʋɪ ˈbudɛtɛ ˈjistɪ"
+        "vony": "ˈʋɔnɪ ˈbudutʲ ˈjistɪ"
+    - lemma: "пити"
+      key: "pyty"
+      reading: "pyty"
+      ipa: "ˈpɪtɪ"
+      forms:
+        "ya": ["я буду пити", "я питиму"]
+        "ty": ["ти будеш пити", "ти питимеш"]
+        "vin": ["він буде пити", "він питиме"]
+        "my": ["ми будемо пити", "ми питимемо", "ми питимем"]
+        "vy": ["ви будете пити", "ви питимете"]
+        "vony": ["вони будуть пити", "вони питимуть"]
+      readings:
+        "ya": ["ya budu pyty", "ya pytymu"]
+        "ty": ["ty budesh pyty", "ty pytymesh"]
+        "vin": ["vin bude pyty", "vin pytyme"]
+        "my": ["my budemo pyty", "my pytymemo", "my pytymem"]
+        "vy": ["vy budete pyty", "vy pytymete"]
+        "vony": ["vony budut pyty", "vony pytymut"]
+      ipas:
+        "ya": "jɑ ˈbudu ˈpɪtɪ"
+        "ty": "tɪ ˈbudɛʃ ˈpɪtɪ"
+        "vin": "ʋin ˈbudɛ ˈpɪtɪ"
+        "my": "mɪ ˈbudɛmɔ ˈpɪtɪ"
+        "vy": "ʋɪ ˈbudɛtɛ ˈpɪtɪ"
+        "vony": "ˈʋɔnɪ ˈbudutʲ ˈpɪtɪ"
+    - lemma: "знати"
+      key: "znaty"
+      reading: "znaty"
+      ipa: "ˈznɑtɪ"
+      forms:
+        "ya": ["я буду знати", "я знатиму"]
+        "ty": ["ти будеш знати", "ти знатимеш"]
+        "vin": ["він буде знати", "він знатиме"]
+        "my": ["ми будемо знати", "ми знатимемо", "ми знатимем"]
+        "vy": ["ви будете знати", "ви знатимете"]
+        "vony": ["вони будуть знати", "вони знатимуть"]
+      readings:
+        "ya": ["ya budu znaty", "ya znatymu"]
+        "ty": ["ty budesh znaty", "ty znatymesh"]
+        "vin": ["vin bude znaty", "vin znatyme"]
+        "my": ["my budemo znaty", "my znatymemo", "my znatymem"]
+        "vy": ["vy budete znaty", "vy znatymete"]
+        "vony": ["vony budut znaty", "vony znatymut"]
+      ipas:
+        "ya": "jɑ ˈbudu ˈznɑtɪ"
+        "ty": "tɪ ˈbudɛʃ ˈznɑtɪ"
+        "vin": "ʋin ˈbudɛ ˈznɑtɪ"
+        "my": "mɪ ˈbudɛmɔ ˈznɑtɪ"
+        "vy": "ʋɪ ˈbudɛtɛ ˈznɑtɪ"
+        "vony": "ˈʋɔnɪ ˈbudutʲ ˈznɑtɪ"
+    - lemma: "прочитати"
+      key: "prochytaty"
+      reading: "prochytaty"
+      ipa: "prɔtʃɪˈtɑtɪ"
+      forms:
+        "ya": "я прочитаю"
+        "ty": "ти прочитаєш"
+        "vin": "він прочитає"
+        "my": ["ми прочитаємо", "ми прочитаєм"]
+        "vy": "ви прочитаєте"
+        "vony": "вони прочитають"
+      readings:
+        "ya": "ya prochytaiu"
+        "ty": "ty prochytaiesh"
+        "vin": "vin prochytaie"
+        "my": ["my prochytaiemo", "my prochytaiem"]
+        "vy": "vy prochytaiete"
+        "vony": "vony prochytaiut"
+      ipas:
+        "ya": "jɑ prɔtʃɪˈtɑju"
+        "ty": "tɪ prɔtʃɪˈtɑjɛʃ"
+        "vin": "ʋin prɔtʃɪˈtɑjɛ"
+        "my": "mɪ prɔtʃɪˈtɑjɛmɔ"
+        "vy": "ʋɪ prɔtʃɪˈtɑjɛtɛ"
+        "vony": "ˈʋɔnɪ prɔtʃɪˈtɑjutʲ"
+    - lemma: "написати"
+      key: "napysaty"
+      reading: "napysaty"
+      ipa: "nɑpɪˈsɑtɪ"
+      forms:
+        "ya": "я напишу"
+        "ty": "ти напишеш"
+        "vin": "він напише"
+        "my": ["ми напишемо", "ми напишем"]
+        "vy": "ви напишете"
+        "vony": "вони напишуть"
+      readings:
+        "ya": "ya napyshu"
+        "ty": "ty napyshesh"
+        "vin": "vin napyshe"
+        "my": ["my napyshemo", "my napyshem"]
+        "vy": "vy napyshete"
+        "vony": "vony napyshut"
+      ipas:
+        "ya": "jɑ nɑpɪˈʃu"
+        "ty": "tɪ nɑˈpɪʃɛʃ"
+        "vin": "ʋin nɑˈpɪʃɛ"
+        "my": "mɪ nɑˈpɪʃɛmɔ"
+        "vy": "ʋɪ nɑˈpɪʃɛtɛ"
+        "vony": "ˈʋɔnɪ nɑˈpɪʃutʲ"
+    - lemma: "зробити"
+      key: "zrobyty"
+      reading: "zrobyty"
+      ipa: "zrɔˈbɪtɪ"
+      forms:
+        "ya": "я зроблю"
+        "ty": "ти зробиш"
+        "vin": "він зробить"
+        "my": ["ми зробимо", "ми зробим"]
+        "vy": "ви зробите"
+        "vony": "вони зроблять"
+      readings:
+        "ya": "ya zrobliu"
+        "ty": "ty zrobysh"
+        "vin": "vin zrobyt"
+        "my": ["my zrobymo", "my zrobym"]
+        "vy": "vy zrobyte"
+        "vony": "vony zrobliat"
+      ipas:
+        "ya": "jɑ zrɔbˈlʲu"
+        "ty": "tɪ ˈzrɔbɪʃ"
+        "vin": "ʋin ˈzrɔbɪtʲ"
+        "my": "mɪ ˈzrɔbɪmɔ"
+        "vy": "ʋɪ ˈzrɔbɪtɛ"
+        "vony": "ˈʋɔnɪ ˈzrɔblʲɑtʲ"
+    - lemma: "сказати"
+      key: "skazaty"
+      reading: "skazaty"
+      ipa: "skɑˈzɑtɪ"
+      forms:
+        "ya": "я скажу"
+        "ty": "ти скажеш"
+        "vin": "він скаже"
+        "my": ["ми скажемо", "ми скажем"]
+        "vy": "ви скажете"
+        "vony": "вони скажуть"
+      readings:
+        "ya": "ya skazhu"
+        "ty": "ty skazhesh"
+        "vin": "vin skazhe"
+        "my": ["my skazhemo", "my skazhem"]
+        "vy": "vy skazhete"
+        "vony": "vony skazhut"
+      ipas:
+        "ya": "jɑ skɑˈʒu"
+        "ty": "tɪ ˈskɑʒɛʃ"
+        "vin": "ʋin ˈskɑʒɛ"
+        "my": "mɪ ˈskɑʒɛmɔ"
+        "vy": "ʋɪ ˈskɑʒɛtɛ"
+        "vony": "ˈʋɔnɪ ˈskɑʒutʲ"
+    - lemma: "побачити"
+      key: "pobachyty"
+      reading: "pobachyty"
+      ipa: "pɔˈbɑtʃɪtɪ"
+      forms:
+        "ya": "я побачу"
+        "ty": "ти побачиш"
+        "vin": "він побачить"
+        "my": ["ми побачимо", "ми побачим"]
+        "vy": "ви побачите"
+        "vony": "вони побачать"
+      readings:
+        "ya": "ya pobachu"
+        "ty": "ty pobachysh"
+        "vin": "vin pobachyt"
+        "my": ["my pobachymo", "my pobachym"]
+        "vy": "vy pobachyte"
+        "vony": "vony pobachat"
+      ipas:
+        "ya": "jɑ pɔˈbɑtʃu"
+        "ty": "tɪ pɔˈbɑtʃɪʃ"
+        "vin": "ʋin pɔˈbɑtʃɪtʲ"
+        "my": "mɪ pɔˈbɑtʃɪmɔ"
+        "vy": "ʋɪ pɔˈbɑtʃɪtɛ"
+        "vony": "ˈʋɔnɪ pɔˈbɑtʃɑtʲ"
+    - lemma: "купити"
+      key: "kupyty"
+      reading: "kupyty"
+      ipa: "kuˈpɪtɪ"
+      forms:
+        "ya": "я куплю"
+        "ty": "ти купиш"
+        "vin": "він купить"
+        "my": ["ми купимо", "ми купим"]
+        "vy": "ви купите"
+        "vony": "вони куплять"
+      readings:
+        "ya": "ya kupliu"
+        "ty": "ty kupysh"
+        "vin": "vin kupyt"
+        "my": ["my kupymo", "my kupym"]
+        "vy": "vy kupyte"
+        "vony": "vony kupliat"
+      ipas:
+        "ya": "jɑ kupˈlʲu"
+        "ty": "tɪ ˈkupɪʃ"
+        "vin": "ʋin ˈkupɪtʲ"
+        "my": "mɪ ˈkupɪmɔ"
+        "vy": "ʋɪ ˈkupɪtɛ"
+        "vony": "ˈʋɔnɪ ˈkuplʲɑtʲ"
+    - lemma: "взяти"
+      key: "vziaty"
+      reading: "vziaty"
+      ipa: "ˈʋzʲɑtɪ"
+      forms:
+        "ya": "я візьму"
+        "ty": "ти візьмеш"
+        "vin": "він візьме"
+        "my": ["ми візьмемо", "ми візьмем"]
+        "vy": "ви візьмете"
+        "vony": "вони візьмуть"
+      readings:
+        "ya": "ya vizmu"
+        "ty": "ty vizmesh"
+        "vin": "vin vizme"
+        "my": ["my vizmemo", "my vizmem"]
+        "vy": "vy vizmete"
+        "vony": "vony vizmut"
+      ipas:
+        "ya": "jɑ ʋizʲˈmu"
+        "ty": "tɪ ˈʋizʲmɛʃ"
+        "vin": "ʋin ˈʋizʲmɛ"
+        "my": "mɪ ˈʋizʲmɛmɔ"
+        "vy": "ʋɪ ˈʋizʲmɛtɛ"
+        "vony": "ˈʋɔnɪ ˈʋizʲmutʲ"
+    - lemma: "дати"
+      key: "daty"
+      reading: "daty"
+      ipa: "ˈdɑtɪ"
+      forms:
+        "ya": "я дам"
+        "ty": "ти даси"
+        "vin": "він дасть"
+        "my": "ми дамо"
+        "vy": "ви дасте"
+        "vony": "вони дадуть"
+      readings:
+        "ya": "ya dam"
+        "ty": "ty dasy"
+        "vin": "vin dast"
+        "my": "my damo"
+        "vy": "vy daste"
+        "vony": "vony dadut"
+      ipas:
+        "ya": "jɑ dɑm"
+        "ty": "tɪ dɑˈsɪ"
+        "vin": "ʋin dɑsʲtʲ"
+        "my": "mɪ dɑˈmɔ"
+        "vy": "ʋɪ dɑsˈtɛ"
+        "vony": "ˈʋɔnɪ dɑˈdutʲ"

@@ -1,0 +1,208 @@
+# Unit 44 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair; the forms are those of the Wiktionary tables of the verbs and nouns.
+schema: 1
+id: "uk-grammar-aspect-pairs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #11736767, #7291801, #6362200, #5798395, #6292654, #7082362, #6934994, #6300435, #5967132, #7350757, #503913, #5253269, #6874947, #6388823, #5720779, #5799210, #5761017, #6120112; English sentence ids #3174145, #6389378, #2546989, #3923010, #2549010, #2638593, #2210396, #5919009, #2236824, #1553132, #294703, #442064, #289712, #2244697, #12396596, #2332094, #415456, #415456. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-9200"
+    target: "Я читаю свою книжку."
+    reading: "Ya chytaiu svoiu knyzhku."
+    ipa: "jɑ tʃɪˈtɑju sʋɔˈju ˈknɪʒku"
+    phonetic: "[jɑ tʃeˈt̪ɑjʊ s̪ʋoˈju ˈkn̪ɪ̞ʒkʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11736767" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "читаю", ref: "uk-0522" }, { word: "свою", ref: "uk-1391" }, { word: "книжку", base: "книжка", reading: "knyzhka" }]
+  - id: "uk-9201"
+    target: "Він прочитав книжку."
+    reading: "Vin prochytav knyzhku."
+    ipa: "ʋin prɔtʃɪˈtɑʋ ˈknɪʒku"
+    phonetic: "[ʋin̪ pɾotʃeˈt̪ɑw ˈkn̪ɪ̞ʒkʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7291801" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "прочитав", base: "прочитати", reading: "prochytaty" }, { word: "книжку", base: "книжка", reading: "knyzhka" }]
+  - id: "uk-9202"
+    target: "Том пише книжку."
+    reading: "Tom pyshe knyzhku."
+    ipa: "tɔm ˈpɪʃɛ ˈknɪʒku"
+    phonetic: "[t̪ɔm ˈpɪ̞ʃe ˈkn̪ɪ̞ʒkʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6362200" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "пише", ref: "uk-1668" }, { word: "книжку", base: "книжка", reading: "knyzhka" }]
+  - id: "uk-9203"
+    target: "Том написав другу."
+    reading: "Tom napysav druhu."
+    ipa: "tɔm nɑpɪˈsɑʋ ˈdruɦu"
+    phonetic: "[t̪ɔm n̪ɐpeˈs̪ɑw ˈd̪ɾuɦʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5798395" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "написав", base: "написати", reading: "napysaty" }, { word: "другу", ref: "uk-0583" }]
+  - id: "uk-9204"
+    target: "Том п'є каву."
+    reading: "Tom pie kavu."
+    ipa: "tɔm pjɛ ˈkɑʋu"
+    phonetic: "[t̪ɔm pjɛ ˈkɑʋʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6292654" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "п'є", ref: "uk-1652" }, { word: "каву", ref: "uk-2340" }]
+  - id: "uk-9205"
+    target: "Я випив воду."
+    reading: "Ya vypyv vodu."
+    ipa: "jɑ ˈʋɪpɪʋ ˈʋɔdu"
+    phonetic: "[jɑ ˈʋɪ̞pew ˈʋɔd̪ʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7082362" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "випив", base: "випити", reading: "vypyty" }, { word: "воду", ref: "uk-0121" }]
+  - id: "uk-9206"
+    target: "Він купує яблука."
+    reading: "Vin kupuie yabluka."
+    ipa: "ʋin kuˈpujɛ ˈjɑblukɑ"
+    phonetic: "[ʋin̪ kʊˈpuje ˈjɑbɫʊkɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6934994" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "купує", ref: "uk-1674" }, { word: "яблука", ref: "uk-0422" }]
+  - id: "uk-9207"
+    target: "Він купив квіти."
+    reading: "Vin kupyv kvity."
+    ipa: "ʋin kuˈpɪʋ ˈkʋitɪ"
+    phonetic: "[ʋin̪ kʊˈpɪ̞w ˈkʋit̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6300435" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "купив", base: "купити", reading: "kupyty" }, { word: "квіти", base: "квіт", reading: "kvit" }]
+  - id: "uk-9208"
+    target: "Том не розуміє."
+    reading: "Tom ne rozumiie."
+    ipa: "tɔm nɛ rɔzuˈmijɛ"
+    phonetic: "[t̪ɔm n̪ɛ ɾoz̪ʊˈmije]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5967132" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "не", base: "не", reading: "ne" }, { word: "розуміє", ref: "uk-0520" }]
+  - id: "uk-9209"
+    target: "Я зрозумів майже все."
+    reading: "Ya zrozumiv maizhe vse."
+    ipa: "jɑ zrɔzuˈmiʋ ˈmɑjʒɛ ʋsɛ"
+    phonetic: "[jɑ z̪ɾoz̪ʊˈmiw ˈmɑjʒe ws̪ɛ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7350757" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "зрозумів", base: "зрозуміти", reading: "zrozumity" }, { word: "майже", ref: "uk-1745" }, { word: "все", ref: "uk-1388" }]
+  - id: "uk-9210"
+    target: "Він малює картину."
+    reading: "Vin maliuie kartynu."
+    ipa: "ʋin mɑˈlʲujɛ kɑrˈtɪnu"
+    phonetic: "[ʋin̪ mɐˈlʲuje kɐɾˈt̪ɪ̞n̪ʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/503913" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "малює", ref: "uk-2097" }, { word: "картину", ref: "uk-2804" }]
+  - id: "uk-9211"
+    target: "Хто це намалював?"
+    reading: "Khto tse namaliuvav?"
+    ipa: "xtɔ tsɛ nɑmɑlʲuˈʋɑʋ"
+    phonetic: "[xt̪ɔ t̪s̪ɛ n̪ɐmɐlʲʊˈʋɑw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5253269" }
+    bases: [{ word: "Хто", ref: "uk-1300" }, { word: "це", ref: "uk-1378" }, { word: "намалював", base: "намалювати", reading: "namaliuvaty" }]
+  - id: "uk-9212"
+    target: "Він готує печиво."
+    reading: "Vin hotuie pechyvo."
+    ipa: "ʋin ɦɔˈtujɛ ˈpɛtʃɪʋɔ"
+    phonetic: "[ʋin̪ ɦoˈt̪uje ˈpɛtʃeʋo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6874947" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "готує", ref: "uk-1689" }, { word: "печиво", ref: "uk-2280" }]
+  - id: "uk-9213"
+    target: "Том приготував сніданок."
+    reading: "Tom pryhotuvav snidanok."
+    ipa: "tɔm prɪɦɔtuˈʋɑʋ sʲnʲiˈdɑnɔk"
+    phonetic: "[t̪ɔm pɾeɦot̪ʊˈʋɑw s̪ʲn̪ʲiˈd̪ɑn̪ok]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6388823" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "приготував", base: "приготувати", reading: "pryhotuvaty" }, { word: "сніданок", ref: "uk-2342" }]
+  - id: "uk-9214"
+    target: "Я їв полуницю."
+    reading: "Ya yiv polunytsiu."
+    ipa: "jɑ jiʋ pɔluˈnɪtsʲu"
+    phonetic: "[jɑ jiw poɫʊˈn̪ɪ̞t̪s̪ʲʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5720779" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "їв", ref: "uk-1651" }, { word: "полуницю", ref: "uk-2320" }]
+  - id: "uk-9215"
+    target: "Я це з'їв."
+    reading: "Ya tse ziv."
+    ipa: "jɑ tsɛ zjiʋ"
+    phonetic: "[jɑ t̪s̪ɛ z̪jiw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5799210" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "це", ref: "uk-1378" }, { word: "з'їв", base: "з'їсти", reading: "zisty" }]
+  - id: "uk-9216"
+    target: "Я кидаю палити."
+    reading: "Ya kydaiu palyty."
+    ipa: "jɑ ˈkɪdɑju pɑˈlɪtɪ"
+    phonetic: "[jɑ ˈkɪ̞d̪ɐjʊ pɐˈɫɪ̞t̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5761017" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "кидаю", base: "кидати", reading: "kydaty" }, { word: "палити", base: "палити", reading: "palyty" }]
+  - id: "uk-9217"
+    target: "Я кинула палити."
+    reading: "Ya kynula palyty."
+    ipa: "jɑ ˈkɪnulɑ pɑˈlɪtɪ"
+    phonetic: "[jɑ ˈkɪ̞n̪ʊɫɐ pɐˈɫɪ̞t̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6120112" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "кинула", base: "кинути", reading: "kynuty" }, { word: "палити", base: "палити", reading: "palyty" }]

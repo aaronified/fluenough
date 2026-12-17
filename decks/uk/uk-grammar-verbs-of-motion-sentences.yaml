@@ -1,0 +1,175 @@
+# Unit 65 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair; the forms are those of the Wiktionary tables of the verbs and nouns.
+schema: 1
+id: "uk-grammar-verbs-of-motion-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #7121166, #6881472, #6783178, #6740366, #6206584, #468837, #6896903, #6910742, #5765710, #5799276, #5716273, #5804990, #5819940, #5967108, #5153779; English sentence ids #293013, #569604, #3154910, #3310945, #5007933, #1262162, #2764276, #313710, #1159832, #1173661, #3360535, #2273063, #2892784, #2236668, #10276636. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-9700"
+    target: "Він ходив до Мері?"
+    reading: "Vin khodyv do Meri?"
+    ipa: "ʋin xɔˈdɪʋ dɔ ˈmɛrʲi"
+    phonetic: "[ʋin̪ xoˈd̪ɪ̞w d̪ɔ ˈmɛɾʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7121166" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "ходив", ref: "uk-1659" }, { word: "до", ref: "uk-2004" }, { word: "Мері", base: "Мері", reading: "Meri" }]
+  - id: "uk-9701"
+    target: "Ти теж ідеш?"
+    reading: "Ty tezh idesh?"
+    ipa: "tɪ tɛʒ iˈdɛʃ"
+    phonetic: "[t̪ɪ̞ t̪ɛʒ iˈd̪ɛʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6881472" }
+    bases: [{ word: "Ти", ref: "uk-0104" }, { word: "теж", ref: "uk-1774" }, { word: "ідеш", ref: "uk-1650" }]
+  - id: "uk-9702"
+    target: "Я їздив до банку."
+    reading: "Ya yizdyv do banku."
+    ipa: "jɑ ˈjizdɪʋ dɔ ˈbɑnku"
+    phonetic: "[jɑ ˈjiz̪d̪ew d̪ɔ ˈbɑn̪kʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6783178" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "їздив", ref: "uk-1660" }, { word: "до", ref: "uk-2004" }, { word: "банку", ref: "uk-2731" }]
+  - id: "uk-9703"
+    target: "Ми їдемо з тобою."
+    reading: "My yidemo z toboiu."
+    ipa: "mɪ ˈjidɛmɔ z tɔˈbɔju"
+    phonetic: "[mɪ̞ ˈjid̪emo z̪ t̪oˈbɔjʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6740366" }
+    bases: [{ word: "Ми", ref: "uk-0107" }, { word: "їдемо", ref: "uk-1664" }, { word: "з", ref: "uk-2005" }, { word: "тобою", ref: "uk-0104" }]
+  - id: "uk-9704"
+    target: "Він може літати."
+    reading: "Vin mozhe litaty."
+    ipa: "ʋin ˈmɔʒɛ lʲiˈtɑtɪ"
+    phonetic: "[ʋin̪ ˈmɔʒe lʲiˈt̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6206584" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "може", ref: "uk-0524" }, { word: "літати", base: "літати", reading: "litaty" }]
+  - id: "uk-9705"
+    target: "Орел летить небом."
+    reading: "Orel letyt nebom."
+    ipa: "ɔˈrɛl lɛˈtɪtʲ ˈnɛbɔm"
+    phonetic: "[oˈɾɛɫ ɫeˈt̪ɪ̞tʲ ˈn̪ɛbom]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/468837" }
+    bases: [{ word: "Орел", base: "орел", reading: "orel" }, { word: "летить", ref: "uk-2070" }, { word: "небом", base: "небо", reading: "nebo" }]
+  - id: "uk-9706"
+    target: "Він швидко бігає."
+    reading: "Vin shvydko bihaie."
+    ipa: "ʋin ˈʃʋɪdkɔ ˈbiɦɑjɛ"
+    phonetic: "[ʋin̪ ˈʃʋɪ̞d̪ko ˈbiɦɐje]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6896903" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "швидко", ref: "uk-1743" }, { word: "бігає", base: "бігати", reading: "bihaty" }]
+  - id: "uk-9707"
+    target: "Вона не біжить."
+    reading: "Vona ne bizhyt."
+    ipa: "ʋɔˈnɑ nɛ biˈʒɪtʲ"
+    phonetic: "[ʋoˈn̪ɑ n̪ɛ biˈʒɪ̞tʲ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6910742" }
+    bases: [{ word: "Вона", ref: "uk-0106" }, { word: "не", base: "не", reading: "ne" }, { word: "біжить", ref: "uk-2071" }]
+  - id: "uk-9708"
+    target: "Він плаває як риба."
+    reading: "Vin plavaie yak ryba."
+    ipa: "ʋin ˈplɑʋɑjɛ jɑk ˈrɪbɑ"
+    phonetic: "[ʋin̪ ˈpɫɑʋɐje jɑk ˈɾɪ̞bɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5765710" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "плаває", ref: "uk-2072" }, { word: "як", ref: "uk-1306" }, { word: "риба", ref: "uk-2293" }]
+  - id: "uk-9709"
+    target: "Я можу бігти."
+    reading: "Ya mozhu bihty."
+    ipa: "jɑ ˈmɔʒu ˈbiɦtɪ"
+    phonetic: "[jɑ ˈmɔʒʊ ˈbiɦt̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5799276" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "можу", ref: "uk-0524" }, { word: "бігти", ref: "uk-2071" }]
+  - id: "uk-9710"
+    target: "Том носив окуляри."
+    reading: "Tom nosyv okuliary."
+    ipa: "tɔm nɔˈsɪʋ ɔkuˈlʲɑrɪ"
+    phonetic: "[t̪ɔm n̪oˈs̪ɪ̞w okʊˈlʲɑɾe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5716273" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "носив", base: "носити", reading: "nosyty" }, { word: "окуляри", ref: "uk-2798" }]
+  - id: "uk-9711"
+    target: "Том несе Мері."
+    reading: "Tom nese Meri."
+    ipa: "tɔm nɛˈsɛ ˈmɛrʲi"
+    phonetic: "[t̪ɔm n̪eˈs̪ɛ ˈmɛɾʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5804990" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "несе", ref: "uk-2083" }, { word: "Мері", base: "Мері", reading: "Meri" }]
+  - id: "uk-9712"
+    target: "Куди Том водив Мері?"
+    reading: "Kudy Tom vodyv Meri?"
+    ipa: "kuˈdɪ tɔm ʋɔˈdɪʋ ˈmɛrʲi"
+    phonetic: "[kʊˈd̪ɪ̞ t̪ɔm ʋoˈd̪ɪ̞w ˈmɛɾʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5819940" }
+    bases: [{ word: "Куди", base: "куди", reading: "kudy" }, { word: "Том", base: "Том", reading: "Tom" }, { word: "водив", base: "водити", reading: "vodyty" }, { word: "Мері", base: "Мері", reading: "Meri" }]
+  - id: "uk-9713"
+    target: "Том веде машину."
+    reading: "Tom vede mashynu."
+    ipa: "tɔm ʋɛˈdɛ mɑˈʃɪnu"
+    phonetic: "[t̪ɔm ʋeˈd̪ɛ mɐˈʃɪ̞n̪ʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5967108" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "веде", base: "вести", reading: "vesty" }, { word: "машину", ref: "uk-2566" }]
+  - id: "uk-9714"
+    target: "Дощ іде відучора."
+    reading: "Doshch ide viduchora."
+    ipa: "dɔʃtʃ iˈdɛ ʋiduˈtʃɔrɑ"
+    phonetic: "[d̪ɔʃtʃ iˈd̪ɛ ʋid̪ʊˈtʃɔɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5153779" }
+    bases: [{ word: "Дощ", base: "дощ", reading: "doshch" }, { word: "іде", ref: "uk-1650" }, { word: "відучора", base: "відучора", reading: "viduchora" }]

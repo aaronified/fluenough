@@ -1,0 +1,252 @@
+# Unit 51 grammar topic imperative. Sources read: en.wikipedia.org 'Ukrainian grammar' (Imperative active mood: the endings and the rules for choosing them) and the en.wiktionary.org conjugation tables of the verbs (the forms as listed, stress).
+schema: 1
+id: "uk-grammar-imperative"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Ukrainian grammar) and forms from the conjugation tables of the verbs on English Wiktionary (CC BY-SA 4.0). A form is written only where the table has it; variants are listed after the first."
+pattern:
+  slots: ["ty", "my", "vy"]
+  entries:
+    - lemma: "читати"
+      key: "chytaty"
+      reading: "chytaty"
+      ipa: "tʃɪˈtɑtɪ"
+      forms:
+        "ty": "читай"
+        "my": "читаймо"
+        "vy": "читайте"
+      readings:
+        "ty": "chytai"
+        "my": "chytaimo"
+        "vy": "chytaite"
+      ipas:
+        "ty": "tʃɪˈtɑj"
+        "my": "tʃɪˈtɑjmɔ"
+        "vy": "tʃɪˈtɑjtɛ"
+    - lemma: "слухати"
+      key: "slukhaty"
+      reading: "slukhaty"
+      ipa: "ˈsluxɑtɪ"
+      forms:
+        "ty": "слухай"
+        "my": "слухаймо"
+        "vy": "слухайте"
+      readings:
+        "ty": "slukhai"
+        "my": "slukhaimo"
+        "vy": "slukhaite"
+      ipas:
+        "ty": "ˈsluxɑj"
+        "my": "ˈsluxɑjmɔ"
+        "vy": "ˈsluxɑjtɛ"
+    - lemma: "давати"
+      key: "davaty"
+      reading: "davaty"
+      ipa: "dɑˈʋɑtɪ"
+      forms:
+        "ty": "давай"
+        "my": "даваймо"
+        "vy": "давайте"
+      readings:
+        "ty": "davai"
+        "my": "davaimo"
+        "vy": "davaite"
+      ipas:
+        "ty": "dɑˈʋɑj"
+        "my": "dɑˈʋɑjmɔ"
+        "vy": "dɑˈʋɑjtɛ"
+    - lemma: "брати"
+      key: "braty"
+      reading: "braty"
+      ipa: "ˈbrɑtɪ"
+      forms:
+        "ty": "бери"
+        "my": ["берімо", "берім"]
+        "vy": ["беріть", "беріте"]
+      readings:
+        "ty": "bery"
+        "my": ["berimo", "berim"]
+        "vy": ["berit", "berite"]
+      ipas:
+        "ty": "bɛˈrɪ"
+        "my": "bɛˈrʲimɔ"
+        "vy": "bɛˈrʲitʲ"
+    - lemma: "іти"
+      key: "ity"
+      reading: "ity"
+      ipa: "iˈtɪ"
+      forms:
+        "ty": "іди"
+        "my": ["ідімо", "ідім"]
+        "vy": ["ідіть", "ідіте"]
+      readings:
+        "ty": "idy"
+        "my": ["idimo", "idim"]
+        "vy": ["idit", "idite"]
+      ipas:
+        "ty": "iˈdɪ"
+        "my": "iˈdʲimɔ"
+        "vy": "iˈdʲitʲ"
+    - lemma: "пити"
+      key: "pyty"
+      reading: "pyty"
+      ipa: "ˈpɪtɪ"
+      forms:
+        "ty": "пий"
+        "my": "пиймо"
+        "vy": "пийте"
+      readings:
+        "ty": "pyi"
+        "my": "pyimo"
+        "vy": "pyite"
+      ipas:
+        "ty": "pɪj"
+        "my": "ˈpɪjmɔ"
+        "vy": "ˈpɪjtɛ"
+    - lemma: "їсти"
+      key: "yisty"
+      reading: "yisty"
+      ipa: "ˈjistɪ"
+      forms:
+        "ty": "їж"
+        "my": "їжмо"
+        "vy": "їжте"
+      readings:
+        "ty": "yizh"
+        "my": "yizhmo"
+        "vy": "yizhte"
+      ipas:
+        "ty": "jiʒ"
+        "my": "ˈjiʒmɔ"
+        "vy": "ˈjiʒtɛ"
+    - lemma: "писати"
+      key: "pysaty"
+      reading: "pysaty"
+      ipa: "pɪˈsɑtɪ"
+      forms:
+        "ty": "пиши"
+        "my": ["пишімо", "пишім"]
+        "vy": ["пишіть", "пишіте"]
+      readings:
+        "ty": "pyshy"
+        "my": ["pyshimo", "pyshim"]
+        "vy": ["pyshit", "pyshite"]
+      ipas:
+        "ty": "pɪˈʃɪ"
+        "my": "pɪˈʃimɔ"
+        "vy": "pɪˈʃitʲ"
+    - lemma: "говорити"
+      key: "hovoryty"
+      reading: "hovoryty"
+      ipa: "ɦɔʋɔˈrɪtɪ"
+      forms:
+        "ty": "говори"
+        "my": ["говорімо", "говорім"]
+        "vy": ["говоріть", "говоріте"]
+      readings:
+        "ty": "hovory"
+        "my": ["hovorimo", "hovorim"]
+        "vy": ["hovorit", "hovorite"]
+      ipas:
+        "ty": "ɦɔʋɔˈrɪ"
+        "my": "ɦɔʋɔˈrʲimɔ"
+        "vy": "ɦɔʋɔˈrʲitʲ"
+    - lemma: "сидіти"
+      key: "sydity"
+      reading: "sydity"
+      ipa: "sɪˈdʲitɪ"
+      forms:
+        "ty": "сиди"
+        "my": ["сидімо", "сидім"]
+        "vy": ["сидіть", "сидіте"]
+      readings:
+        "ty": "sydy"
+        "my": ["sydimo", "sydim"]
+        "vy": ["sydit", "sydite"]
+      ipas:
+        "ty": "sɪˈdɪ"
+        "my": "sɪˈdʲimɔ"
+        "vy": "sɪˈdʲitʲ"
+    - lemma: "стояти"
+      key: "stoiaty"
+      reading: "stoiaty"
+      ipa: "stɔˈjɑtɪ"
+      forms:
+        "ty": "стій"
+        "my": "стіймо"
+        "vy": "стійте"
+      readings:
+        "ty": "stii"
+        "my": "stiimo"
+        "vy": "stiite"
+      ipas:
+        "ty": "sʲtʲij"
+        "my": "ˈsʲtʲijmɔ"
+        "vy": "ˈsʲtʲijtɛ"
+    - lemma: "бути"
+      key: "buty"
+      reading: "buty"
+      ipa: "ˈbutɪ"
+      forms:
+        "ty": "будь"
+        "my": "будьмо"
+        "vy": "будьте"
+      readings:
+        "ty": "bud"
+        "my": "budmo"
+        "vy": "budte"
+      ipas:
+        "ty": "budʲ"
+        "my": "ˈbudʲmɔ"
+        "vy": "ˈbudʲtɛ"
+    - lemma: "казати"
+      key: "kazaty"
+      reading: "kazaty"
+      ipa: "kɑˈzɑtɪ"
+      forms:
+        "ty": "кажи"
+        "my": ["кажімо", "кажім"]
+        "vy": ["кажіть", "кажіте"]
+      readings:
+        "ty": "kazhy"
+        "my": ["kazhimo", "kazhim"]
+        "vy": ["kazhit", "kazhite"]
+      ipas:
+        "ty": "kɑˈʒɪ"
+        "my": "kɑˈʒimɔ"
+        "vy": "kɑˈʒitʲ"
+    - lemma: "купувати"
+      key: "kupuvaty"
+      reading: "kupuvaty"
+      ipa: "kupuˈʋɑtɪ"
+      forms:
+        "ty": "купуй"
+        "my": "купуймо"
+        "vy": "купуйте"
+      readings:
+        "ty": "kupui"
+        "my": "kupuimo"
+        "vy": "kupuite"
+      ipas:
+        "ty": "kuˈpuj"
+        "my": "kuˈpujmɔ"
+        "vy": "kuˈpujtɛ"
+    - lemma: "дивитися"
+      key: "dyvytysia"
+      reading: "dyvytysia"
+      ipa: "dɪˈʋɪtɪsʲɑ"
+      forms:
+        "ty": ["дивися", "дивись"]
+        "my": ["дивімося", "дивімось", "дивімся"]
+        "vy": ["дивіться", "дивітеся", "дивітесь"]
+      readings:
+        "ty": ["dyvysia", "dyvys"]
+        "my": ["dyvimosia", "dyvimos", "dyvimsia"]
+        "vy": ["dyvitsia", "dyvitesia", "dyvites"]
+      ipas:
+        "ty": "dɪˈʋɪsʲɑ"
+        "my": "dɪˈʋimɔsʲɑ"
+        "vy": "dɪˈʋitʲsʲɑ"

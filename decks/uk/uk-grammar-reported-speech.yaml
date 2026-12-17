@@ -1,0 +1,77 @@
+# Unit 85 grammar topic reported-speech. Sources read: the en.wiktionary.org entries of що, чи, щоб, хто and де and en.wikipedia.org 'Ukrainian grammar' (the list of complementizers). Examples: Tatoeba, real sentences only. No rule on the tense after a verb of saying is given by those sources, so none is stated.
+schema: 1
+id: "uk-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA 4.0). Examples are Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "що"
+      key: "shcho"
+      reading: "shcho"
+      ipa: "ʃtʃɔ"
+      forms:
+        "marker": "що"
+        "example": "Я сказав, що піду."
+      readings:
+        "marker": "shcho"
+        "example": "Ya skazav, shcho pidu."
+      ipas:
+        "marker": "ʃtʃɔ"
+        "example": "jɑ skɑˈzɑʋ ʃtʃɔ piˈdu"
+    - lemma: "чи"
+      key: "chy"
+      reading: "chy"
+      ipa: "tʃɪ"
+      forms:
+        "marker": "чи"
+        "example": "Я не певен, чи піду."
+      readings:
+        "marker": "chy"
+        "example": "Ya ne peven, chy pidu."
+      ipas:
+        "marker": "tʃɪ"
+        "example": "jɑ nɛ ˈpɛʋɛn tʃɪ piˈdu"
+    - lemma: "щоб"
+      key: "shchob"
+      reading: "shchob"
+      ipa: "ʃtʃɔb"
+      forms:
+        "marker": "щоб"
+        "example": "Я хочу, щоб ти пішла."
+      readings:
+        "marker": "shchob"
+        "example": "Ya khochu, shchob ty pishla."
+      ipas:
+        "marker": "ʃtʃɔb"
+        "example": "jɑ ˈxɔtʃu ʃtʃɔb tɪ piʃˈlɑ"
+    - lemma: "хто"
+      key: "khto"
+      reading: "khto"
+      ipa: "xtɔ"
+      forms:
+        "marker": "хто"
+        "example": "Я запитав, хто він."
+      readings:
+        "marker": "khto"
+        "example": "Ya zapytav, khto vin."
+      ipas:
+        "marker": "xtɔ"
+        "example": "jɑ zɑpɪˈtɑʋ xtɔ ʋin"
+    - lemma: "де"
+      key: "de"
+      reading: "de"
+      ipa: "dɛ"
+      forms:
+        "marker": "де"
+        "example": "Я запитала, де Том."
+      readings:
+        "marker": "de"
+        "example": "Ya zapytala, de Tom."
+      ipas:
+        "marker": "dɛ"
+        "example": "jɑ zɑpɪˈtɑlɑ dɛ tɔm"

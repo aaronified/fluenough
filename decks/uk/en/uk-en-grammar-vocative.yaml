@@ -1,0 +1,29 @@
+schema: 1
+id: "uk-en-grammar-vocative"
+kind: "layer"
+core: "uk-grammar-vocative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The vocative: addressing someone"
+license: "CC-BY-SA-4.0"
+description: "Twelve nouns in the nominative and the vocative singular. The vocative is the form used to call or address someone: мамо (mamo), друже (druzhe). Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The vocative: addressing someone"
+  slot_name: "case"
+  slots:
+    "nominative": "the dictionary form (nominative)"
+    "vocative": "the form for addressing someone (vocative)"
+  entries:
+    "brat": "brother (a masculine person)"
+    "druh": "friend (the consonant changes: друже (druzhe))"
+    "mama": "mum (feminine in а (a))"
+    "sestra": "sister (feminine in а (a))"
+    "syn": "son"
+    "tato": "dad"
+    "likar": "doctor"
+    "uchytel": "teacher"
+    "divchyna": "girl (two stress variants are listed)"
+    "pan": "lord, master, mister, sir"
+    "maty": "mother (the third declension)"
+    "den": "day (a masculine noun in ь (the soft sign))"
+  notes: "The vocative is the case for addressing someone (English Wikipedia, Ukrainian grammar, Cases: мово (movo), language, addressing someone). The declension tables of the same page give its endings: a feminine noun in а (a) takes о (o) (мама (mama), мамо (mamo); сестра (sestra), сестро (sestro)), a soft one takes е (e) or є (ye); a masculine noun takes у (u) or е (e) in the hard group and ю (yu) in the soft group; a feminine noun in a consonant takes е (e) (ніч (nich), ноче (noche)); and мати (maty) is мати (maty) in the vocative. The page notes for the hard group that, if the ending е (e) is used, the first palatalization occurs, but it can be avoided by using the у (u) form: друг (druh) has the vocative друже (druzhe) (with г (h) changed to ж (zh)), and тато (tato) has тату (tatu) on the Wiktionary table. Where the Wiktionary table lists two forms, the first is shown and both are accepted. The plural vocative is the same as the nominative plural."

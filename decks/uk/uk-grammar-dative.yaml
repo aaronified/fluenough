@@ -1,0 +1,244 @@
+# Unit 37 grammar topic dative. Sources read: en.wikipedia.org 'Ukrainian grammar' (the cases table, the declension tables and their notes on the dative ending of masculine nouns and the second palatalization) and the en.wiktionary.org declension tables of the nouns and pronouns; the prepositions come from the Wiktionary category 'Ukrainian prepositions governing the dative'.
+schema: 1
+id: "uk-grammar-dative"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and forms from English Wikipedia (Ukrainian grammar: the cases table and the declension tables) and the declension tables of the nouns and pronouns on English Wiktionary (CC BY-SA 4.0). A form is written only where the table has it; variants are listed after the first."
+pattern:
+  slots: ["nominative", "dative-singular", "dative-plural"]
+  entries:
+    - lemma: "брат"
+      key: "brat"
+      reading: "brat"
+      ipa: "brɑt"
+      forms:
+        "nominative": "брат"
+        "dative-singular": ["братові", "брату"]
+        "dative-plural": "братам"
+      readings:
+        "nominative": "brat"
+        "dative-singular": ["bratovi", "bratu"]
+        "dative-plural": "bratam"
+      ipas:
+        "nominative": "brɑt"
+        "dative-singular": "ˈbrɑtɔʋi"
+        "dative-plural": "brɑˈtɑm"
+    - lemma: "будинок"
+      key: "budynok"
+      reading: "budynok"
+      ipa: "buˈdɪnɔk"
+      forms:
+        "nominative": "будинок"
+        "dative-singular": ["будинкові", "будинку"]
+        "dative-plural": "будинкам"
+      readings:
+        "nominative": "budynok"
+        "dative-singular": ["budynkovi", "budynku"]
+        "dative-plural": "budynkam"
+      ipas:
+        "nominative": "buˈdɪnɔk"
+        "dative-singular": "buˈdɪnkɔʋi"
+        "dative-plural": "buˈdɪnkɑm"
+    - lemma: "книга"
+      key: "knyha"
+      reading: "knyha"
+      ipa: "ˈknɪɦɑ"
+      forms:
+        "nominative": "книга"
+        "dative-singular": "книзі"
+        "dative-plural": "книгам"
+      readings:
+        "nominative": "knyha"
+        "dative-singular": "knyzi"
+        "dative-plural": "knyham"
+      ipas:
+        "nominative": "ˈknɪɦɑ"
+        "dative-singular": "ˈknɪzʲi"
+        "dative-plural": "ˈknɪɦɑm"
+    - lemma: "сестра"
+      key: "sestra"
+      reading: "sestra"
+      ipa: "sɛstˈrɑ"
+      forms:
+        "nominative": "сестра"
+        "dative-singular": "сестрі"
+        "dative-plural": "сестрам"
+      readings:
+        "nominative": "sestra"
+        "dative-singular": "sestri"
+        "dative-plural": "sestram"
+      ipas:
+        "nominative": "sɛstˈrɑ"
+        "dative-singular": "sɛsʲtʲˈrʲi"
+        "dative-plural": "ˈsɛstrɑm"
+    - lemma: "вікно"
+      key: "vikno"
+      reading: "vikno"
+      ipa: "ʋikˈnɔ"
+      forms:
+        "nominative": "вікно"
+        "dative-singular": "вікну"
+        "dative-plural": "вікнам"
+      readings:
+        "nominative": "vikno"
+        "dative-singular": "viknu"
+        "dative-plural": "viknam"
+      ipas:
+        "nominative": "ʋikˈnɔ"
+        "dative-singular": "ʋikˈnu"
+        "dative-plural": "ˈʋiknɑm"
+    - lemma: "ніч"
+      key: "nich"
+      reading: "nich"
+      ipa: "nʲitʃ"
+      forms:
+        "nominative": "ніч"
+        "dative-singular": "ночі"
+        "dative-plural": "ночам"
+      readings:
+        "nominative": "nich"
+        "dative-singular": "nochi"
+        "dative-plural": "nocham"
+      ipas:
+        "nominative": "nʲitʃ"
+        "dative-singular": "ˈnɔtʃi"
+        "dative-plural": "nɔˈtʃɑm"
+    - lemma: "день"
+      key: "den"
+      reading: "den"
+      ipa: "dɛnʲ"
+      forms:
+        "nominative": "день"
+        "dative-singular": ["дневі", "дню"]
+        "dative-plural": "дням"
+      readings:
+        "nominative": "den"
+        "dative-singular": ["dnevi", "dniu"]
+        "dative-plural": "dniam"
+      ipas:
+        "nominative": "dɛnʲ"
+        "dative-singular": "ˈdnɛʋi"
+        "dative-plural": "dʲnʲɑm"
+    - lemma: "місто"
+      key: "misto"
+      reading: "misto"
+      ipa: "ˈmistɔ"
+      forms:
+        "nominative": "місто"
+        "dative-singular": ["містові", "місту"]
+        "dative-plural": "містам"
+      readings:
+        "nominative": "misto"
+        "dative-singular": ["mistovi", "mistu"]
+        "dative-plural": "mistam"
+      ipas:
+        "nominative": "ˈmistɔ"
+        "dative-singular": "ˈmistɔʋi"
+        "dative-plural": "misˈtɑm"
+    - lemma: "мама"
+      key: "mama"
+      reading: "mama"
+      ipa: "ˈmɑmɑ"
+      forms:
+        "nominative": "мама"
+        "dative-singular": "мамі"
+        "dative-plural": "мамам"
+      readings:
+        "nominative": "mama"
+        "dative-singular": "mami"
+        "dative-plural": "mamam"
+      ipas:
+        "nominative": "ˈmɑmɑ"
+        "dative-singular": "ˈmɑmi"
+        "dative-plural": "ˈmɑmɑm"
+    - lemma: "друг"
+      key: "druh"
+      reading: "druh"
+      ipa: "druɦ"
+      forms:
+        "nominative": "друг"
+        "dative-singular": ["другові", "другу"]
+        "dative-plural": "друзям"
+      readings:
+        "nominative": "druh"
+        "dative-singular": ["druhovi", "druhu"]
+        "dative-plural": "druziam"
+      ipas:
+        "nominative": "druɦ"
+        "dative-singular": "ˈdruɦɔʋi"
+        "dative-plural": "ˈdruzʲɑm"
+    - lemma: "учитель"
+      key: "uchytel"
+      reading: "uchytel"
+      ipa: "uˈtʃɪtɛlʲ"
+      forms:
+        "nominative": "учитель"
+        "dative-singular": ["учителеві", "учителю"]
+        "dative-plural": "учителям"
+      readings:
+        "nominative": "uchytel"
+        "dative-singular": ["uchytelevi", "uchyteliu"]
+        "dative-plural": "uchyteliam"
+      ipas:
+        "nominative": "uˈtʃɪtɛlʲ"
+        "dative-singular": "uˈtʃɪtɛlɛʋi"
+        "dative-plural": "utʃɪtɛˈlʲɑm"
+    - lemma: "я"
+      key: "ya"
+      reading: "ya"
+      ipa: "jɑ"
+      forms:
+        "nominative": "я"
+        "dative-singular": "мені"
+        "dative-plural": null
+      readings:
+        "nominative": "ya"
+        "dative-singular": "meni"
+      ipas:
+        "nominative": "jɑ"
+        "dative-singular": "mɛˈnʲi"
+    - lemma: "ти"
+      key: "ty"
+      reading: "ty"
+      ipa: "tɪ"
+      forms:
+        "nominative": "ти"
+        "dative-singular": "тобі"
+        "dative-plural": null
+      readings:
+        "nominative": "ty"
+        "dative-singular": "tobi"
+      ipas:
+        "nominative": "tɪ"
+        "dative-singular": "tɔˈbi"
+    - lemma: "він"
+      key: "vin"
+      reading: "vin"
+      ipa: "ʋin"
+      forms:
+        "nominative": "він"
+        "dative-singular": "йому"
+        "dative-plural": null
+      readings:
+        "nominative": "vin"
+        "dative-singular": "yomu"
+      ipas:
+        "nominative": "ʋin"
+        "dative-singular": "jɔˈmu"
+    - lemma: "вона"
+      key: "vona"
+      reading: "vona"
+      ipa: "ʋɔˈnɑ"
+      forms:
+        "nominative": "вона"
+        "dative-singular": "їй"
+        "dative-plural": null
+      readings:
+        "nominative": "vona"
+        "dative-singular": "yii"
+      ipas:
+        "nominative": "ʋɔˈnɑ"
+        "dative-singular": "jij"

@@ -1,0 +1,230 @@
+# Unit 69 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair; the forms are those of the Wiktionary tables of the verbs and nouns.
+schema: 1
+id: "uk-grammar-numerals-with-cases-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #6790696, #7973230, #7244061, #8732498, #1653379, #6865790, #6549932, #6897060, #7959604, #6293303, #5790433, #6765113, #6687814, #5918790, #6928817, #7261217, #6590713, #6674787, #6833615, #6890868; English sentence ids #2252638, #2375838, #2856274, #3871329, #69061, #305084, #321849, #4013948, #4910918, #5852122, #5790430, #61763, #4475464, #5918491, #5359965, #73402, #653114, #2412739, #2360415, #2714934. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-9800"
+    target: "Є одна проблема."
+    reading: "Ye odna problema."
+    ipa: "jɛ ɔdˈnɑ prɔbˈlɛmɑ"
+    phonetic: "[jɛ od̪ˈn̪ɑ pɾobˈɫɛmɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6790696" }
+    bases: [{ word: "Є", ref: "uk-0641" }, { word: "одна", ref: "uk-0109" }, { word: "проблема", base: "проблема", reading: "problema" }]
+  - id: "uk-9801"
+    target: "Я знаю один шлях."
+    reading: "Ya znaiu odyn shliakh."
+    ipa: "jɑ ˈznɑju ɔˈdɪn ʃlʲɑx"
+    phonetic: "[jɑ ˈz̪n̪ɑjʊ oˈd̪ɪ̞n̪ ʃlʲɑx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7973230" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "знаю", ref: "uk-1657" }, { word: "один", ref: "uk-0109" }, { word: "шлях", base: "шлях", reading: "shliakh" }]
+  - id: "uk-9802"
+    target: "У неї одна дитина."
+    reading: "U nei odna dytyna."
+    ipa: "u ˈnɛji ɔdˈnɑ dɪˈtɪnɑ"
+    phonetic: "[u ˈn̪ɛji od̪ˈn̪ɑ d̪eˈt̪ɪ̞n̪ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7244061" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "неї", ref: "uk-0106" }, { word: "одна", ref: "uk-0109" }, { word: "дитина", ref: "uk-1448" }]
+  - id: "uk-9803"
+    target: "Хочеш ще одне пиво?"
+    reading: "Khochesh shche odne pyvo?"
+    ipa: "ˈxɔtʃɛʃ ʃtʃɛ ɔdˈnɛ ˈpɪʋɔ"
+    phonetic: "[ˈxɔtʃeʃ ʃtʃɛ od̪ˈn̪ɛ ˈpɪ̞ʋo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8732498" }
+    bases: [{ word: "Хочеш", ref: "uk-0523" }, { word: "ще", ref: "uk-1772" }, { word: "одне", ref: "uk-0109" }, { word: "пиво", base: "пиво", reading: "pyvo" }]
+  - id: "uk-9804"
+    target: "Маєш дві книги?"
+    reading: "Maiesh dvi knyhy?"
+    ipa: "ˈmɑjɛʃ dʋi ˈknɪɦɪ"
+    phonetic: "[ˈmɑjeʃ d̪ʋi ˈkn̪ɪ̞ɦe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1653379" }
+    bases: [{ word: "Маєш", ref: "uk-0462" }, { word: "дві", ref: "uk-0110" }, { word: "книги", ref: "uk-0580" }]
+  - id: "uk-9805"
+    target: "У них дві доньки."
+    reading: "U nykh dvi donky."
+    ipa: "u nɪx dʋi ˈdɔnʲkɪ"
+    phonetic: "[u n̪ɪ̞x d̪ʋi ˈd̪ɔn̪ʲke]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6865790" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "них", ref: "uk-0108" }, { word: "дві", ref: "uk-0110" }, { word: "доньки", base: "донька", reading: "donka" }]
+  - id: "uk-9806"
+    target: "Я маю дві машини."
+    reading: "Ya maiu dvi mashyny."
+    ipa: "jɑ ˈmɑju dʋi mɑˈʃɪnɪ"
+    phonetic: "[jɑ ˈmɑjʊ d̪ʋi mɐˈʃɪ̞n̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6549932" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "маю", ref: "uk-0462" }, { word: "дві", ref: "uk-0110" }, { word: "машини", ref: "uk-2566" }]
+  - id: "uk-9807"
+    target: "Є три варіанти."
+    reading: "Ye try varianty."
+    ipa: "jɛ trɪ ʋɑrʲiˈɑntɪ"
+    phonetic: "[jɛ t̪ɾɪ̞ ʋɐɾʲiˈɑn̪t̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6897060" }
+    bases: [{ word: "Є", ref: "uk-0641" }, { word: "три", ref: "uk-0111" }, { word: "варіанти", base: "варіант", reading: "variant" }]
+  - id: "uk-9808"
+    target: "Я маю три квитки."
+    reading: "Ya maiu try kvytky."
+    ipa: "jɑ ˈmɑju trɪ kʋɪtˈkɪ"
+    phonetic: "[jɑ ˈmɑjʊ t̪ɾɪ̞ kʋet̪ˈkɪ̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7959604" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "маю", ref: "uk-0462" }, { word: "три", ref: "uk-0111" }, { word: "квитки", ref: "uk-2568" }]
+  - id: "uk-9809"
+    target: "Я маю три машини."
+    reading: "Ya maiu try mashyny."
+    ipa: "jɑ ˈmɑju trɪ mɑˈʃɪnɪ"
+    phonetic: "[jɑ ˈmɑjʊ t̪ɾɪ̞ mɐˈʃɪ̞n̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6293303" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "маю", ref: "uk-0462" }, { word: "три", ref: "uk-0111" }, { word: "машини", ref: "uk-2566" }]
+  - id: "uk-9810"
+    target: "Він знає сім мов."
+    reading: "Vin znaie sim mov."
+    ipa: "ʋin ˈznɑjɛ sʲim mɔʋ"
+    phonetic: "[ʋin̪ ˈz̪n̪ɑje s̪ʲim mɔw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5790433" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "знає", ref: "uk-1657" }, { word: "сім", ref: "uk-0115" }, { word: "мов", base: "мова", reading: "mova" }]
+  - id: "uk-9811"
+    target: "Тут п'ять олівців."
+    reading: "Tut piat olivtsiv."
+    ipa: "tut pjɑtʲ ɔlʲiʋˈtsʲiʋ"
+    phonetic: "[t̪ut̪ pjɑtʲ olʲiwˈt̪s̪ʲiw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6765113" }
+    bases: [{ word: "Тут", ref: "uk-0128" }, { word: "п'ять", ref: "uk-0113" }, { word: "олівців", ref: "uk-2789" }]
+  - id: "uk-9812"
+    target: "Я маю п'ять друзів."
+    reading: "Ya maiu piat druziv."
+    ipa: "jɑ ˈmɑju pjɑtʲ ˈdruzʲiʋ"
+    phonetic: "[jɑ ˈmɑjʊ pjɑtʲ ˈd̪ɾuz̪ʲiw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6687814" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "маю", ref: "uk-0462" }, { word: "п'ять", ref: "uk-0113" }, { word: "друзів", ref: "uk-0583" }]
+  - id: "uk-9813"
+    target: "У неї п'ять дітей."
+    reading: "U nei piat ditei."
+    ipa: "u ˈnɛji pjɑtʲ dʲiˈtɛj"
+    phonetic: "[u ˈn̪ɛji pjɑtʲ d̪ʲiˈt̪ɛj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5918790" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "неї", ref: "uk-0106" }, { word: "п'ять", ref: "uk-0113" }, { word: "дітей", ref: "uk-1448" }]
+  - id: "uk-9814"
+    target: "У нас шість яєць."
+    reading: "U nas shist yaiets."
+    ipa: "u nɑs ʃisʲtʲ jɑˈjɛtsʲ"
+    phonetic: "[u n̪ɑs̪ ʃis̪ʲtʲ jɐˈjɛt̪s̪ʲ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6928817" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "нас", ref: "uk-0107" }, { word: "шість", ref: "uk-0114" }, { word: "яєць", ref: "uk-2296" }]
+  - id: "uk-9815"
+    target: "Минуло десять днів."
+    reading: "Mynulo desiat dniv."
+    ipa: "mɪˈnulɔ ˈdɛsʲɑtʲ dʲnʲiʋ"
+    phonetic: "[meˈn̪uɫo ˈd̪ɛs̪ʲɐtʲ d̪ʲn̪ʲiw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7261217" }
+    bases: [{ word: "Минуло", base: "минути", reading: "mynuty" }, { word: "десять", ref: "uk-0118" }, { word: "днів", ref: "uk-0408" }]
+  - id: "uk-9816"
+    target: "У тижні сім днів."
+    reading: "U tyzhni sim dniv."
+    ipa: "u ˈtɪʒnʲi sʲim dʲnʲiʋ"
+    phonetic: "[u ˈt̪ɪ̞ʒn̪ʲi s̪ʲim d̪ʲn̪ʲiw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6590713" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "тижні", ref: "uk-1938" }, { word: "сім", ref: "uk-0115" }, { word: "днів", ref: "uk-0408" }]
+  - id: "uk-9817"
+    target: "Я маю двох котів."
+    reading: "Ya maiu dvokh kotiv."
+    ipa: "jɑ ˈmɑju dʋɔx kɔˈtʲiʋ"
+    phonetic: "[jɑ ˈmɑjʊ d̪ʋɔx koˈtʲiw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6674787" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "маю", ref: "uk-0462" }, { word: "двох", ref: "uk-0110" }, { word: "котів", ref: "uk-0403" }]
+  - id: "uk-9818"
+    target: "Я маю трьох дітей."
+    reading: "Ya maiu trokh ditei."
+    ipa: "jɑ ˈmɑju tʲrʲɔx dʲiˈtɛj"
+    phonetic: "[jɑ ˈmɑjʊ tʲɾʲɔx d̪ʲiˈt̪ɛj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6833615" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "маю", ref: "uk-0462" }, { word: "трьох", ref: "uk-0111" }, { word: "дітей", ref: "uk-1448" }]
+  - id: "uk-9819"
+    target: "Я маю двох синів."
+    reading: "Ya maiu dvokh syniv."
+    ipa: "jɑ ˈmɑju dʋɔx sɪˈnʲiʋ"
+    phonetic: "[jɑ ˈmɑjʊ d̪ʋɔx s̪eˈn̪ʲiw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6890868" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "маю", ref: "uk-0462" }, { word: "двох", ref: "uk-0110" }, { word: "синів", ref: "uk-1440" }]

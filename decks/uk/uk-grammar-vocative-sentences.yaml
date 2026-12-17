@@ -1,0 +1,153 @@
+# Unit 58 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair; the forms are those of the Wiktionary tables of the verbs and nouns.
+schema: 1
+id: "uk-grammar-vocative-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #7820356, #7133526, #11650254, #6978805, #5925529, #6485102, #7955214, #4198099, #5702651, #1854063, #5145076, #509272, #5718819; English sentence ids #2476812, #2269374, #11607956, #2548529, #5879560, #2764199, #1165008, #4198095, #2259215, #1524271, #1929047, #241113, #1196590. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-9600"
+    target: "Томе, де ми?"
+    reading: "Tome, de my?"
+    ipa: "ˈtɔmɛ dɛ mɪ"
+    phonetic: "[ˈt̪ɔme d̪ɛ mɪ̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7820356" }
+    bases: [{ word: "Томе", base: "Том", reading: "Tom" }, { word: "де", ref: "uk-1302" }, { word: "ми", ref: "uk-0107" }]
+  - id: "uk-9601"
+    target: "Томе, не йди."
+    reading: "Tome, ne ydy."
+    ipa: "ˈtɔmɛ nɛ jdɪ"
+    phonetic: "[ˈt̪ɔme n̪ɛ jd̪ɪ̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7133526" }
+    bases: [{ word: "Томе", base: "Том", reading: "Tom" }, { word: "не", base: "не", reading: "ne" }, { word: "йди", base: "йти", reading: "yty" }]
+  - id: "uk-9602"
+    target: "Не смій, Томе!"
+    reading: "Ne smii, Tome!"
+    ipa: "nɛ smij ˈtɔmɛ"
+    phonetic: "[n̪ɛ s̪mij ˈt̪ɔme]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11650254" }
+    bases: [{ word: "Не", base: "не", reading: "ne" }, { word: "смій", base: "сміти", reading: "smity" }, { word: "Томе", base: "Том", reading: "Tom" }]
+  - id: "uk-9603"
+    target: "Томе, скажи щось."
+    reading: "Tome, skazhy shchos."
+    ipa: "ˈtɔmɛ skɑˈʒɪ ʃtʃɔsʲ"
+    phonetic: "[ˈt̪ɔme s̪kɐˈʒɪ̞ ʃtʃɔs̪ʲ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6978805" }
+    bases: [{ word: "Томе", base: "Том", reading: "Tom" }, { word: "скажи", base: "сказати", reading: "skazaty" }, { word: "щось", ref: "uk-1381" }]
+  - id: "uk-9604"
+    target: "Мамо, я вдома."
+    reading: "Mamo, ya vdoma."
+    ipa: "ˈmɑmɔ jɑ ˈʋdɔmɑ"
+    phonetic: "[ˈmɑmo jɑ ˈwd̪ɔmɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5925529" }
+    bases: [{ word: "Мамо", ref: "uk-0119" }, { word: "я", ref: "uk-0103" }, { word: "вдома", ref: "uk-2014" }]
+  - id: "uk-9605"
+    target: "Мамо, я голодна."
+    reading: "Mamo, ya holodna."
+    ipa: "ˈmɑmɔ jɑ ɦɔˈlɔdnɑ"
+    phonetic: "[ˈmɑmo jɑ ɦoˈɫɔd̪n̪ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6485102" }
+    bases: [{ word: "Мамо", ref: "uk-0119" }, { word: "я", ref: "uk-0103" }, { word: "голодна", ref: "uk-1898" }]
+  - id: "uk-9606"
+    target: "Ти теж, синку!"
+    reading: "Ty tezh, synku!"
+    ipa: "tɪ tɛʒ sɪnˈku"
+    phonetic: "[t̪ɪ̞ t̪ɛʒ s̪en̪ˈku]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7955214" }
+    bases: [{ word: "Ти", ref: "uk-0104" }, { word: "теж", ref: "uk-1774" }, { word: "синку", base: "синок", reading: "synok" }]
+  - id: "uk-9607"
+    target: "Сьогодні великий день, синку!"
+    reading: "Sohodni velykyi den, synku!"
+    ipa: "sʲɔˈɦɔdʲnʲi ʋɛˈlɪkɪj dɛnʲ sɪnˈku"
+    phonetic: "[s̪ʲoˈɦɔd̪ʲn̪ʲi ʋeˈɫɪ̞kej d̪ɛn̪ʲ s̪en̪ˈku]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4198099" }
+    bases: [{ word: "Сьогодні", ref: "uk-1941" }, { word: "великий", ref: "uk-0126" }, { word: "день", ref: "uk-0408" }, { word: "синку", base: "синок", reading: "synok" }]
+  - id: "uk-9608"
+    target: "Сину, не будь дурнем!"
+    reading: "Synu, ne bud durnem!"
+    ipa: "ˈsɪnu nɛ budʲ ˈdurnɛm"
+    phonetic: "[ˈs̪ɪ̞n̪ʊ n̪ɛ bud̪ʲ ˈd̪uɾn̪em]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5702651" }
+    bases: [{ word: "Сину", ref: "uk-1440" }, { word: "не", base: "не", reading: "ne" }, { word: "будь", ref: "uk-0640" }, { word: "дурнем", base: "дурень", reading: "duren" }]
+  - id: "uk-9609"
+    target: "Співчуваю тобі, друже."
+    reading: "Spivchuvaiu tobi, druzhe."
+    ipa: "spiʋtʃuˈʋɑju tɔˈbi ˈdruʒɛ"
+    phonetic: "[s̪piwtʃʊˈʋɑjʊ t̪oˈbi ˈd̪ɾuʒe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1854063" }
+    bases: [{ word: "Співчуваю", base: "співчувати", reading: "spivchuvaty" }, { word: "тобі", ref: "uk-0104" }, { word: "друже", ref: "uk-0583" }]
+  - id: "uk-9610"
+    target: "Лікарю, це не та нога!"
+    reading: "Likariu, tse ne ta noha!"
+    ipa: "ˈlʲikɑrʲu tsɛ nɛ tɑ nɔˈɦɑ"
+    phonetic: "[ˈlʲikɐɾʲʊ t̪s̪ɛ n̪ɛ t̪ɑ n̪oˈɦɑ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5145076" }
+    bases: [{ word: "Лікарю", ref: "uk-2146" }, { word: "це", ref: "uk-1378" }, { word: "не", base: "не", reading: "ne" }, { word: "та", ref: "uk-0340" }, { word: "нога", ref: "uk-2645" }]
+  - id: "uk-9611"
+    target: "Тепер можете йти, пане."
+    reading: "Teper mozhete yty, pane."
+    ipa: "tɛˈpɛr ˈmɔʒɛtɛ jtɪ ˈpɑnɛ"
+    phonetic: "[t̪eˈpɛɾ ˈmɔʒet̪e jt̪ɪ̞ ˈpɑn̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/509272" }
+    bases: [{ word: "Тепер", base: "тепер", reading: "teper" }, { word: "можете", ref: "uk-0524" }, { word: "йти", base: "йти", reading: "yty" }, { word: "пане", base: "пан", reading: "pan" }]
+  - id: "uk-9612"
+    target: "Боже, почуй мою молитву."
+    reading: "Bozhe, pochui moiu molytvu."
+    ipa: "ˈbɔʒɛ pɔˈtʃuj mɔˈju mɔˈlɪtʋu"
+    phonetic: "[ˈbɔʒe poˈtʃuj moˈju moˈɫɪ̞t̪ʋʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5718819" }
+    bases: [{ word: "Боже", base: "бог", reading: "boh" }, { word: "почуй", base: "почути", reading: "pochuty" }, { word: "мою", ref: "uk-1372" }, { word: "молитву", base: "молитва", reading: "molytva" }]

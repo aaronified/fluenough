@@ -1,0 +1,168 @@
+# Unit 58 grammar topic vocative. Sources read: en.wikipedia.org 'Ukrainian grammar' (the cases table: the vocative is for addressing someone; the vocative endings in the declension tables and their notes) and the en.wiktionary.org declension tables of the nouns.
+schema: 1
+id: "uk-grammar-vocative"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Ukrainian grammar) and forms from the declension tables and headword lines of English Wiktionary (CC BY-SA 4.0). A form is written only where the table has it; variants are listed after the first."
+pattern:
+  slots: ["nominative", "vocative"]
+  entries:
+    - lemma: "брат"
+      key: "brat"
+      reading: "brat"
+      ipa: "brɑt"
+      forms:
+        "nominative": "брат"
+        "vocative": "брате"
+      readings:
+        "nominative": "brat"
+        "vocative": "brate"
+      ipas:
+        "nominative": "brɑt"
+        "vocative": "ˈbrɑtɛ"
+    - lemma: "друг"
+      key: "druh"
+      reading: "druh"
+      ipa: "druɦ"
+      forms:
+        "nominative": "друг"
+        "vocative": "друже"
+      readings:
+        "nominative": "druh"
+        "vocative": "druzhe"
+      ipas:
+        "nominative": "druɦ"
+        "vocative": "ˈdruʒɛ"
+    - lemma: "мама"
+      key: "mama"
+      reading: "mama"
+      ipa: "ˈmɑmɑ"
+      forms:
+        "nominative": "мама"
+        "vocative": "мамо"
+      readings:
+        "nominative": "mama"
+        "vocative": "mamo"
+      ipas:
+        "nominative": "ˈmɑmɑ"
+        "vocative": "ˈmɑmɔ"
+    - lemma: "сестра"
+      key: "sestra"
+      reading: "sestra"
+      ipa: "sɛstˈrɑ"
+      forms:
+        "nominative": "сестра"
+        "vocative": "сестро"
+      readings:
+        "nominative": "sestra"
+        "vocative": "sestro"
+      ipas:
+        "nominative": "sɛstˈrɑ"
+        "vocative": "ˈsɛstrɔ"
+    - lemma: "син"
+      key: "syn"
+      reading: "syn"
+      ipa: "sɪn"
+      forms:
+        "nominative": "син"
+        "vocative": "сину"
+      readings:
+        "nominative": "syn"
+        "vocative": "synu"
+      ipas:
+        "nominative": "sɪn"
+        "vocative": "ˈsɪnu"
+    - lemma: "тато"
+      key: "tato"
+      reading: "tato"
+      ipa: "ˈtɑtɔ"
+      forms:
+        "nominative": "тато"
+        "vocative": "тату"
+      readings:
+        "nominative": "tato"
+        "vocative": "tatu"
+      ipas:
+        "nominative": "ˈtɑtɔ"
+        "vocative": "ˈtɑtu"
+    - lemma: "лікар"
+      key: "likar"
+      reading: "likar"
+      ipa: "ˈlʲikɑr"
+      forms:
+        "nominative": "лікар"
+        "vocative": "лікарю"
+      readings:
+        "nominative": "likar"
+        "vocative": "likariu"
+      ipas:
+        "nominative": "ˈlʲikɑr"
+        "vocative": "ˈlʲikɑrʲu"
+    - lemma: "учитель"
+      key: "uchytel"
+      reading: "uchytel"
+      ipa: "uˈtʃɪtɛlʲ"
+      forms:
+        "nominative": "учитель"
+        "vocative": "учителю"
+      readings:
+        "nominative": "uchytel"
+        "vocative": "uchyteliu"
+      ipas:
+        "nominative": "uˈtʃɪtɛlʲ"
+        "vocative": "uˈtʃɪtɛlʲu"
+    - lemma: "дівчина"
+      key: "divchyna"
+      reading: "divchyna"
+      ipa: "ˈdʲiʋtʃɪnɑ"
+      forms:
+        "nominative": "дівчина"
+        "vocative": "дівчино"
+      readings:
+        "nominative": "divchyna"
+        "vocative": "divchyno"
+      ipas:
+        "nominative": "ˈdʲiʋtʃɪnɑ"
+        "vocative": "ˈdʲiʋtʃɪnɔ"
+    - lemma: "пан"
+      key: "pan"
+      reading: "pan"
+      ipa: "pɑn"
+      forms:
+        "nominative": "пан"
+        "vocative": "пане"
+      readings:
+        "nominative": "pan"
+        "vocative": "pane"
+      ipas:
+        "nominative": "pɑn"
+        "vocative": "ˈpɑnɛ"
+    - lemma: "мати"
+      key: "maty"
+      reading: "maty"
+      ipa: "ˈmɑtɪ"
+      forms:
+        "nominative": "мати"
+        "vocative": "мати"
+      readings:
+        "nominative": "maty"
+        "vocative": "maty"
+      ipas:
+        "nominative": "ˈmɑtɪ"
+        "vocative": "ˈmɑtɪ"
+    - lemma: "день"
+      key: "den"
+      reading: "den"
+      ipa: "dɛnʲ"
+      forms:
+        "nominative": "день"
+        "vocative": "дню"
+      readings:
+        "nominative": "den"
+        "vocative": "dniu"
+      ipas:
+        "nominative": "dɛnʲ"
+        "vocative": "dʲnʲu"

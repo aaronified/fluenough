@@ -1,0 +1,27 @@
+schema: 1
+id: "uk-en-grammar-verbs-of-motion"
+kind: "layer"
+core: "uk-grammar-verbs-of-motion"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs of motion: two verbs for going"
+license: "CC-BY-SA-4.0"
+description: "Eight pairs of verbs of motion. Each pair has a multidirectional verb and its unidirectional counterpart, as the usage notes of the Wiktionary entries name them. Each is shown as an infinitive and in the present with я (ya). Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Verbs of motion: two verbs for going"
+  slot_name: "verb"
+  slots:
+    "multidirectional": "the multidirectional verb (infinitive)"
+    "unidirectional": "the unidirectional counterpart (infinitive)"
+    "multidirectional-i": "I, with the multidirectional verb (present)"
+    "unidirectional-i": "I, with the unidirectional verb (present)"
+  entries:
+    "khodyty": "to go on foot; to walk (multidirectional), and its unidirectional counterpart"
+    "yizdyty": "to go by transport (multidirectional), and its unidirectional counterpart"
+    "litaty": "to fly (multidirectional), and its unidirectional counterpart"
+    "bihaty": "to run (multidirectional), and its unidirectional counterpart"
+    "plavaty": "to swim; to sail (multidirectional), and its unidirectional counterpart"
+    "nosyty": "to carry (multidirectional), and its unidirectional counterpart"
+    "vozyty": "to carry by vehicle; to transport (multidirectional), and its unidirectional counterpart"
+    "vodyty": "to lead; to drive (multidirectional), and its unidirectional counterpart"
+  notes: "Each Wiktionary entry of these verbs says whether it is multidirectional or unidirectional and names its counterpart: for example, \"The imperfective verb ходити (khodyty) with corresponding perfective походити (pokhodyty) is a multidirectional verb. Its imperfective unidirectional counterpart is іти (ity) with corresponding perfective піти (pity).\" The eight pairs here are all the pairs those usage notes give: ходити (khodyty) and іти (ity), їздити (yizdyty) and їхати (yikhaty), літати (litaty) and летіти (letity), бігати (bihaty) and бігти (bihty), плавати (plavaty) and плисти (plysty), носити (nosyty) and нести (nesty), возити (vozyty) and везти (vezty), водити (vodyty) and вести (vesty). The glosses on Wiktionary separate going on foot (іти (ity)), going by vehicle (їхати (yikhaty)), flying, running, swimming, carrying on foot (нести (nesty), to carry (on foot)), carrying by vehicle (везти (vezty), to carry (by vehicle), to transport) and leading or driving (вести (vesty)). The table gives the infinitives and the я (ya) forms of the present as they are on the conjugation tables of the verbs. The entries do not otherwise explain when to use which, so this deck leaves the rules of use to the example sentences, each a real sentence from Tatoeba."

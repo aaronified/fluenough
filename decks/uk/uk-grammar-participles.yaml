@@ -1,0 +1,238 @@
+# Unit 73 grammar topic participles. Sources read: en.wikipedia.org 'Ukrainian grammar' (Participles and verbal nouns: present active participle -чи, past passive participle -ний and -тий) and the en.wiktionary.org conjugation tables of the verbs (adverbial participles and passive past participles as listed). A form is written only when the table has it.
+schema: 1
+id: "uk-grammar-participles"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Ukrainian grammar) and forms from the conjugation tables of the verbs on English Wiktionary (CC BY-SA 4.0). A form is written only where the table has it; variants are listed after the first."
+pattern:
+  slots: ["adverbial-present", "adverbial-past", "passive-past"]
+  entries:
+    - lemma: "читати"
+      key: "chytaty"
+      reading: "chytaty"
+      ipa: "tʃɪˈtɑtɪ"
+      forms:
+        "adverbial-present": "читаючи"
+        "adverbial-past": "читавши"
+        "passive-past": "читаний"
+      readings:
+        "adverbial-present": "chytaiuchy"
+        "adverbial-past": "chytavshy"
+        "passive-past": "chytanyi"
+      ipas:
+        "adverbial-present": "tʃɪˈtɑjutʃɪ"
+        "adverbial-past": "tʃɪˈtɑʋʃɪ"
+        "passive-past": "ˈtʃɪtɑnɪj"
+    - lemma: "знати"
+      key: "znaty"
+      reading: "znaty"
+      ipa: "ˈznɑtɪ"
+      forms:
+        "adverbial-present": "знаючи"
+        "adverbial-past": "знавши"
+        "passive-past": "знаний"
+      readings:
+        "adverbial-present": "znaiuchy"
+        "adverbial-past": "znavshy"
+        "passive-past": "znanyi"
+      ipas:
+        "adverbial-present": "ˈznɑjutʃɪ"
+        "adverbial-past": "ˈznɑʋʃɪ"
+        "passive-past": "ˈznɑnɪj"
+    - lemma: "писати"
+      key: "pysaty"
+      reading: "pysaty"
+      ipa: "pɪˈsɑtɪ"
+      forms:
+        "adverbial-present": "пишучи"
+        "adverbial-past": "писавши"
+        "passive-past": "писаний"
+      readings:
+        "adverbial-present": "pyshuchy"
+        "adverbial-past": "pysavshy"
+        "passive-past": "pysanyi"
+      ipas:
+        "adverbial-present": "ˈpɪʃutʃɪ"
+        "adverbial-past": "pɪˈsɑʋʃɪ"
+        "passive-past": "ˈpɪsɑnɪj"
+    - lemma: "робити"
+      key: "robyty"
+      reading: "robyty"
+      ipa: "rɔˈbɪtɪ"
+      forms:
+        "adverbial-present": "роблячи"
+        "adverbial-past": "робивши"
+        "passive-past": "роблений"
+      readings:
+        "adverbial-present": "robliachy"
+        "adverbial-past": "robyvshy"
+        "passive-past": "roblenyi"
+      ipas:
+        "adverbial-present": "ˈrɔblʲɑtʃɪ"
+        "adverbial-past": "rɔˈbɪʋʃɪ"
+        "passive-past": "ˈrɔblɛnɪj"
+    - lemma: "говорити"
+      key: "hovoryty"
+      reading: "hovoryty"
+      ipa: "ɦɔʋɔˈrɪtɪ"
+      forms:
+        "adverbial-present": "говорячи"
+        "adverbial-past": "говоривши"
+        "passive-past": "говорений"
+      readings:
+        "adverbial-present": "hovoriachy"
+        "adverbial-past": "hovoryvshy"
+        "passive-past": "hovorenyi"
+      ipas:
+        "adverbial-present": "ɦɔˈʋɔrʲɑtʃɪ"
+        "adverbial-past": "ɦɔʋɔˈrɪʋʃɪ"
+        "passive-past": "ɦɔˈʋɔrɛnɪj"
+    - lemma: "бачити"
+      key: "bachyty"
+      reading: "bachyty"
+      ipa: "ˈbɑtʃɪtɪ"
+      forms:
+        "adverbial-present": "бачачи"
+        "adverbial-past": "бачивши"
+        "passive-past": "бачений"
+      readings:
+        "adverbial-present": "bachachy"
+        "adverbial-past": "bachyvshy"
+        "passive-past": "bachenyi"
+      ipas:
+        "adverbial-present": "ˈbɑtʃɑtʃɪ"
+        "adverbial-past": "ˈbɑtʃɪʋʃɪ"
+        "passive-past": "ˈbɑtʃɛnɪj"
+    - lemma: "слухати"
+      key: "slukhaty"
+      reading: "slukhaty"
+      ipa: "ˈsluxɑtɪ"
+      forms:
+        "adverbial-present": "слухаючи"
+        "adverbial-past": "слухавши"
+        "passive-past": "слуханий"
+      readings:
+        "adverbial-present": "slukhaiuchy"
+        "adverbial-past": "slukhavshy"
+        "passive-past": "slukhanyi"
+      ipas:
+        "adverbial-present": "ˈsluxɑjutʃɪ"
+        "adverbial-past": "ˈsluxɑʋʃɪ"
+        "passive-past": "ˈsluxɑnɪj"
+    - lemma: "купувати"
+      key: "kupuvaty"
+      reading: "kupuvaty"
+      ipa: "kupuˈʋɑtɪ"
+      forms:
+        "adverbial-present": "купуючи"
+        "adverbial-past": "купувавши"
+        "passive-past": "купований"
+      readings:
+        "adverbial-present": "kupuiuchy"
+        "adverbial-past": "kupuvavshy"
+        "passive-past": "kupovanyi"
+      ipas:
+        "adverbial-present": "kuˈpujutʃɪ"
+        "adverbial-past": "kupuˈʋɑʋʃɪ"
+        "passive-past": "kuˈpɔʋɑnɪj"
+    - lemma: "брати"
+      key: "braty"
+      reading: "braty"
+      ipa: "ˈbrɑtɪ"
+      forms:
+        "adverbial-present": "беручи"
+        "adverbial-past": "бравши"
+        "passive-past": null
+      readings:
+        "adverbial-present": "beruchy"
+        "adverbial-past": "bravshy"
+      ipas:
+        "adverbial-present": "bɛruˈtʃɪ"
+        "adverbial-past": "ˈbrɑʋʃɪ"
+    - lemma: "пити"
+      key: "pyty"
+      reading: "pyty"
+      ipa: "ˈpɪtɪ"
+      forms:
+        "adverbial-present": "п'ючи"
+        "adverbial-past": "пивши"
+        "passive-past": null
+      readings:
+        "adverbial-present": "piuchy"
+        "adverbial-past": "pyvshy"
+      ipas:
+        "adverbial-present": "pjuˈtʃɪ"
+        "adverbial-past": "ˈpɪʋʃɪ"
+    - lemma: "прочитати"
+      key: "prochytaty"
+      reading: "prochytaty"
+      ipa: "prɔtʃɪˈtɑtɪ"
+      forms:
+        "adverbial-present": null
+        "adverbial-past": "прочитавши"
+        "passive-past": "прочитаний"
+      readings:
+        "adverbial-past": "prochytavshy"
+        "passive-past": "prochytanyi"
+      ipas:
+        "adverbial-past": "prɔtʃɪˈtɑʋʃɪ"
+        "passive-past": "prɔˈtʃɪtɑnɪj"
+    - lemma: "написати"
+      key: "napysaty"
+      reading: "napysaty"
+      ipa: "nɑpɪˈsɑtɪ"
+      forms:
+        "adverbial-present": null
+        "adverbial-past": "написавши"
+        "passive-past": "написаний"
+      readings:
+        "adverbial-past": "napysavshy"
+        "passive-past": "napysanyi"
+      ipas:
+        "adverbial-past": "nɑpɪˈsɑʋʃɪ"
+        "passive-past": "nɑˈpɪsɑnɪj"
+    - lemma: "зробити"
+      key: "zrobyty"
+      reading: "zrobyty"
+      ipa: "zrɔˈbɪtɪ"
+      forms:
+        "adverbial-present": null
+        "adverbial-past": "зробивши"
+        "passive-past": "зроблений"
+      readings:
+        "adverbial-past": "zrobyvshy"
+        "passive-past": "zroblenyi"
+      ipas:
+        "adverbial-past": "zrɔˈbɪʋʃɪ"
+        "passive-past": "ˈzrɔblɛnɪj"
+    - lemma: "побачити"
+      key: "pobachyty"
+      reading: "pobachyty"
+      ipa: "pɔˈbɑtʃɪtɪ"
+      forms:
+        "adverbial-present": null
+        "adverbial-past": "побачивши"
+        "passive-past": "побачений"
+      readings:
+        "adverbial-past": "pobachyvshy"
+        "passive-past": "pobachenyi"
+      ipas:
+        "adverbial-past": "pɔˈbɑtʃɪʋʃɪ"
+        "passive-past": "pɔˈbɑtʃɛnɪj"
+    - lemma: "купити"
+      key: "kupyty"
+      reading: "kupyty"
+      ipa: "kuˈpɪtɪ"
+      forms:
+        "adverbial-present": null
+        "adverbial-past": "купивши"
+        "passive-past": "куплений"
+      readings:
+        "adverbial-past": "kupyvshy"
+        "passive-past": "kuplenyi"
+      ipas:
+        "adverbial-past": "kuˈpɪʋʃɪ"
+        "passive-past": "ˈkuplɛnɪj"

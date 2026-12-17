@@ -1,0 +1,259 @@
+# Unit 44 grammar topic aspect-pairs. Sources read: en.wikipedia.org 'Ukrainian grammar' (Aspect: the meaning of the two aspects, the pairs of the table and the common prefixes) and the en.wiktionary.org entries of the verbs (the perfective partner named on each headword line, and the first sense).
+schema: 1
+id: "uk-grammar-aspect-pairs"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Ukrainian grammar) and forms from the conjugation tables of the verbs on English Wiktionary (CC BY-SA 4.0). A form is written only where the table has it; variants are listed after the first."
+pattern:
+  slots: ["imperfective", "perfective"]
+  entries:
+    - lemma: "читати"
+      key: "chytaty"
+      reading: "chytaty"
+      ipa: "tʃɪˈtɑtɪ"
+      forms:
+        "imperfective": "читати"
+        "perfective": "прочитати"
+      readings:
+        "imperfective": "chytaty"
+        "perfective": "prochytaty"
+      ipas:
+        "imperfective": "tʃɪˈtɑtɪ"
+        "perfective": "prɔtʃɪˈtɑtɪ"
+    - lemma: "писати"
+      key: "pysaty"
+      reading: "pysaty"
+      ipa: "pɪˈsɑtɪ"
+      forms:
+        "imperfective": "писати"
+        "perfective": "написати"
+      readings:
+        "imperfective": "pysaty"
+        "perfective": "napysaty"
+      ipas:
+        "imperfective": "pɪˈsɑtɪ"
+        "perfective": "nɑpɪˈsɑtɪ"
+    - lemma: "робити"
+      key: "robyty"
+      reading: "robyty"
+      ipa: "rɔˈbɪtɪ"
+      forms:
+        "imperfective": "робити"
+        "perfective": "зробити"
+      readings:
+        "imperfective": "robyty"
+        "perfective": "zrobyty"
+      ipas:
+        "imperfective": "rɔˈbɪtɪ"
+        "perfective": "zrɔˈbɪtɪ"
+    - lemma: "пити"
+      key: "pyty"
+      reading: "pyty"
+      ipa: "ˈpɪtɪ"
+      forms:
+        "imperfective": "пити"
+        "perfective": ["випити", "попити"]
+      readings:
+        "imperfective": "pyty"
+        "perfective": ["vypyty", "popyty"]
+      ipas:
+        "imperfective": "ˈpɪtɪ"
+        "perfective": "ˈʋɪpɪtɪ"
+    - lemma: "розуміти"
+      key: "rozumity"
+      reading: "rozumity"
+      ipa: "rɔzuˈmitɪ"
+      forms:
+        "imperfective": "розуміти"
+        "perfective": "зрозуміти"
+      readings:
+        "imperfective": "rozumity"
+        "perfective": "zrozumity"
+      ipas:
+        "imperfective": "rɔzuˈmitɪ"
+        "perfective": "zrɔzuˈmitɪ"
+    - lemma: "малювати"
+      key: "maliuvaty"
+      reading: "maliuvaty"
+      ipa: "mɑlʲuˈʋɑtɪ"
+      forms:
+        "imperfective": "малювати"
+        "perfective": "намалювати"
+      readings:
+        "imperfective": "maliuvaty"
+        "perfective": "namaliuvaty"
+      ipas:
+        "imperfective": "mɑlʲuˈʋɑtɪ"
+        "perfective": "nɑmɑlʲuˈʋɑtɪ"
+    - lemma: "кидати"
+      key: "kydaty"
+      reading: "kydaty"
+      ipa: "ˈkɪdɑtɪ"
+      forms:
+        "imperfective": "кидати"
+        "perfective": "кинути"
+      readings:
+        "imperfective": "kydaty"
+        "perfective": "kynuty"
+      ipas:
+        "imperfective": "ˈkɪdɑtɪ"
+        "perfective": "ˈkɪnutɪ"
+    - lemma: "готувати"
+      key: "hotuvaty"
+      reading: "hotuvaty"
+      ipa: "ɦɔtuˈʋɑtɪ"
+      forms:
+        "imperfective": "готувати"
+        "perfective": "приготувати"
+      readings:
+        "imperfective": "hotuvaty"
+        "perfective": "pryhotuvaty"
+      ipas:
+        "imperfective": "ɦɔtuˈʋɑtɪ"
+        "perfective": "prɪɦɔtuˈʋɑtɪ"
+    - lemma: "казати"
+      key: "kazaty"
+      reading: "kazaty"
+      ipa: "kɑˈzɑtɪ"
+      forms:
+        "imperfective": "казати"
+        "perfective": "сказати"
+      readings:
+        "imperfective": "kazaty"
+        "perfective": "skazaty"
+      ipas:
+        "imperfective": "kɑˈzɑtɪ"
+        "perfective": "skɑˈzɑtɪ"
+    - lemma: "бачити"
+      key: "bachyty"
+      reading: "bachyty"
+      ipa: "ˈbɑtʃɪtɪ"
+      forms:
+        "imperfective": "бачити"
+        "perfective": "побачити"
+      readings:
+        "imperfective": "bachyty"
+        "perfective": "pobachyty"
+      ipas:
+        "imperfective": "ˈbɑtʃɪtɪ"
+        "perfective": "pɔˈbɑtʃɪtɪ"
+    - lemma: "купувати"
+      key: "kupuvaty"
+      reading: "kupuvaty"
+      ipa: "kupuˈʋɑtɪ"
+      forms:
+        "imperfective": "купувати"
+        "perfective": "купити"
+      readings:
+        "imperfective": "kupuvaty"
+        "perfective": "kupyty"
+      ipas:
+        "imperfective": "kupuˈʋɑtɪ"
+        "perfective": "kuˈpɪtɪ"
+    - lemma: "давати"
+      key: "davaty"
+      reading: "davaty"
+      ipa: "dɑˈʋɑtɪ"
+      forms:
+        "imperfective": "давати"
+        "perfective": "дати"
+      readings:
+        "imperfective": "davaty"
+        "perfective": "daty"
+      ipas:
+        "imperfective": "dɑˈʋɑtɪ"
+        "perfective": "ˈdɑtɪ"
+    - lemma: "брати"
+      key: "braty"
+      reading: "braty"
+      ipa: "ˈbrɑtɪ"
+      forms:
+        "imperfective": "брати"
+        "perfective": "взяти"
+      readings:
+        "imperfective": "braty"
+        "perfective": "vziaty"
+      ipas:
+        "imperfective": "ˈbrɑtɪ"
+        "perfective": "ˈʋzʲɑtɪ"
+    - lemma: "допомагати"
+      key: "dopomahaty"
+      reading: "dopomahaty"
+      ipa: "dɔpɔmɑˈɦɑtɪ"
+      forms:
+        "imperfective": "допомагати"
+        "perfective": "допомогти"
+      readings:
+        "imperfective": "dopomahaty"
+        "perfective": "dopomohty"
+      ipas:
+        "imperfective": "dɔpɔmɑˈɦɑtɪ"
+        "perfective": "dɔpɔmɔɦˈtɪ"
+    - lemma: "говорити"
+      key: "hovoryty"
+      reading: "hovoryty"
+      ipa: "ɦɔʋɔˈrɪtɪ"
+      forms:
+        "imperfective": "говорити"
+        "perfective": "поговорити"
+      readings:
+        "imperfective": "hovoryty"
+        "perfective": "pohovoryty"
+      ipas:
+        "imperfective": "ɦɔʋɔˈrɪtɪ"
+        "perfective": "pɔɦɔʋɔˈrɪtɪ"
+    - lemma: "їсти"
+      key: "yisty"
+      reading: "yisty"
+      ipa: "ˈjistɪ"
+      forms:
+        "imperfective": "їсти"
+        "perfective": "з'їсти"
+      readings:
+        "imperfective": "yisty"
+        "perfective": "zisty"
+      ipas:
+        "imperfective": "ˈjistɪ"
+        "perfective": "ˈzjistɪ"
+    - lemma: "іти"
+      key: "ity"
+      reading: "ity"
+      ipa: "iˈtɪ"
+      forms:
+        "imperfective": "іти"
+        "perfective": "піти"
+      readings:
+        "imperfective": "ity"
+        "perfective": "pity"
+      ipas:
+        "imperfective": "iˈtɪ"
+        "perfective": "piˈtɪ"
+    - lemma: "вчити"
+      key: "vchyty"
+      reading: "vchyty"
+      ipa: "ˈʋtʃɪtɪ"
+      forms:
+        "imperfective": "вчити"
+        "perfective": "навчити"
+      readings:
+        "imperfective": "vchyty"
+        "perfective": "navchyty"
+      ipas:
+        "imperfective": "ˈʋtʃɪtɪ"
+        "perfective": "nɑʋˈtʃɪtɪ"
+    - lemma: "нести"
+      key: "nesty"
+      reading: "nesty"
+      ipa: "nɛsˈtɪ"
+      forms:
+        "imperfective": "нести"
+        "perfective": "понести"
+      readings:
+        "imperfective": "nesty"
+        "perfective": "ponesty"
+      ipas:
+        "imperfective": "nɛsˈtɪ"
+        "perfective": "pɔnɛsˈtɪ"

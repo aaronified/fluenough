@@ -108,6 +108,13 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-1777 | adverbs | ipa | йдемо: stress written by the builder, not read from a source | UK-4 | 2026-12-03 |
 | uk-2172 | work | gender | колега: grammatically masculine (gender m, since 'c' is not allowed); the note says it is used for women too; check the wording | UK-4 | 2026-12-03 |
 | uk-2109 | more-verbs | ipa | мушу: the stress on му́шу and the conjugation were written by the builder, not read from a source | UK-4 | 2026-12-03 |
+| uk-9714 | verbs-of-motion | meaning | іти is glossed to go on foot, but this Tatoeba sentence uses it for rain falling; confirm the idiomatic use | UK-GRAMMAR-C | 2026-12-17 |
+| uk-10000 | conditional | note | Wiktionary gives би after a consonant and б after a vowel, but here би follows я; confirm both spellings are natural | UK-GRAMMAR-C | 2026-12-17 |
+| uk-9910 | participles | note | зламаний is also an ordinary adjective on Wiktionary; confirm it is a good example of the passive participle | UK-GRAMMAR-C | 2026-12-17 |
+| uk-9711 | verbs-of-motion | meaning | Том and Мері are glossed as a man's and a woman's name by the builder, not from Wiktionary; Мері does not decline | UK-GRAMMAR-C | 2026-12-17 |
+| uk-10207 | reported-speech | note | The sources give no rule for the tense after a verb of saying; confirm the sentence is a good model of a reported statement | UK-GRAMMAR-C | 2026-12-17 |
+| uk-9000 | cases-2 | meaning | The Tatoeba English is going downtown for до центру; confirm the sense of центр as the town centre | UK-GRAMMAR-C | 2026-12-17 |
+| uk-9217 | aspect-pairs | meaning | кинути палити is quit smoking in Tatoeba; confirm that the perfective кинути and not припинити is the natural pair here | UK-GRAMMAR-C | 2026-12-17 |
 | unit-level | culture-1 (uk-8000..8010) | ipa | The Ukrainian is in the spelling of the 1908 edition (і for ї in моі, лихоі, іі, an apostrophe written ь in кровью, сімьі); the reading and the IPA are made from today's spelling, and the stress of about 60 words not read from a Wiktionary form (the poems' ambiguous and missing words) was set by the builder from context: check both | UK-101 | 2026-12-17 |
 | unit-level | culture-1 (uk-8000..8010) | note | Each English meaning is the published translation; where it had several sentences one full stop is written as a semicolon so the typed-answer check accepts it; the Selver pairings are stanza by stanza and loose in places (verse), confirm they suit a learner | UK-101 | 2026-12-17 |
 | unit-level | proverbs-1 (uk-8500..8506) | ipa | The stress of кулик and кулика is the builder's (the Wiktionary entry marks none); the other words follow the entries' marks or Wiktionary forms | UK-101 | 2026-12-17 |

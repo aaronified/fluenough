@@ -1,0 +1,186 @@
+# Unit 85 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair.
+schema: 1
+id: "uk-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #7166488, #6461466, #6161966, #6465492, #6460227, #13803356, #8014232, #6640708, #6667781, #6394513, #7499201, #7530934, #8360463, #2631512, #10098524, #6553102; English sentence ids #3735239, #6429753, #2646884, #6429159, #6429912, #2726712, #2643791, #6531887, #2645787, #1853731, #6233170, #6354640, #260120, #261014, #8838526, #3422379. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-10200"
+    target: "Я сказав, що піду."
+    reading: "Ya skazav, shcho pidu."
+    ipa: "jɑ skɑˈzɑʋ ʃtʃɔ piˈdu"
+    phonetic: "[jɑ s̪kɐˈz̪ɑw ʃtʃɔ piˈd̪u]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7166488" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "сказав", base: "сказати", reading: "skazaty" }, { word: "що", ref: "uk-0130" }, { word: "піду", base: "піти", reading: "pity" }]
+  - id: "uk-10201"
+    target: "Мері каже, що прийде."
+    reading: "Meri kazhe, shcho pryide."
+    ipa: "ˈmɛrʲi ˈkɑʒɛ ʃtʃɔ ˈprɪjdɛ"
+    phonetic: "[ˈmɛɾʲi ˈkɑʒe ʃtʃɔ ˈpɾɪ̞jd̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6461466" }
+    bases: [{ word: "Мері", base: "Мері", reading: "Meri" }, { word: "каже", ref: "uk-1656" }, { word: "що", ref: "uk-0130" }, { word: "прийде", base: "прийти", reading: "pryity" }]
+  - id: "uk-10202"
+    target: "Том сказав, що хворий."
+    reading: "Tom skazav, shcho khvoryi."
+    ipa: "tɔm skɑˈzɑʋ ʃtʃɔ ˈxʋɔrɪj"
+    phonetic: "[t̪ɔm s̪kɐˈz̪ɑw ʃtʃɔ ˈxʋɔɾej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6161966" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "сказав", base: "сказати", reading: "skazaty" }, { word: "що", ref: "uk-0130" }, { word: "хворий", ref: "uk-1899" }]
+  - id: "uk-10203"
+    target: "Мері сказала, що боїться."
+    reading: "Meri skazala, shcho boitsia."
+    ipa: "ˈmɛrʲi skɑˈzɑlɑ ʃtʃɔ bɔˈjitʲsʲɑ"
+    phonetic: "[ˈmɛɾʲi s̪kɐˈz̪ɑɫɐ ʃtʃɔ boˈjitʲs̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6465492" }
+    bases: [{ word: "Мері", base: "Мері", reading: "Meri" }, { word: "сказала", base: "сказати", reading: "skazaty" }, { word: "що", ref: "uk-0130" }, { word: "боїться", base: "боятися", reading: "boiatysia" }]
+  - id: "uk-10204"
+    target: "Мері сказала, що спробує."
+    reading: "Meri skazala, shcho sprobuie."
+    ipa: "ˈmɛrʲi skɑˈzɑlɑ ʃtʃɔ ˈsprɔbujɛ"
+    phonetic: "[ˈmɛɾʲi s̪kɐˈz̪ɑɫɐ ʃtʃɔ ˈs̪pɾɔbʊje]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6460227" }
+    bases: [{ word: "Мері", base: "Мері", reading: "Meri" }, { word: "сказала", base: "сказати", reading: "skazaty" }, { word: "що", ref: "uk-0130" }, { word: "спробує", base: "спробувати", reading: "sprobuvaty" }]
+  - id: "uk-10205"
+    target: "Я відповіла, що не знаю."
+    reading: "Ya vidpovila, shcho ne znaiu."
+    ipa: "jɑ ʋidpɔʋiˈlɑ ʃtʃɔ nɛ ˈznɑju"
+    phonetic: "[jɑ ʋid̪poʋiˈɫɑ ʃtʃɔ n̪ɛ ˈz̪n̪ɑjʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13803356" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "відповіла", base: "відповісти", reading: "vidpovisty" }, { word: "що", ref: "uk-0130" }, { word: "не", base: "не", reading: "ne" }, { word: "знаю", ref: "uk-1657" }]
+  - id: "uk-10206"
+    target: "Ви сказали, що ви лікар."
+    reading: "Vy skazaly, shcho vy likar."
+    ipa: "ʋɪ skɑˈzɑlɪ ʃtʃɔ ʋɪ ˈlʲikɑr"
+    phonetic: "[ʋɪ̞ s̪kɐˈz̪ɑɫe ʃtʃɔ ʋɪ̞ ˈlʲikɐɾ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8014232" }
+    bases: [{ word: "Ви", ref: "uk-1370" }, { word: "сказали", base: "сказати", reading: "skazaty" }, { word: "що", ref: "uk-0130" }, { word: "лікар", ref: "uk-2146" }]
+  - id: "uk-10207"
+    target: "Том сказав, що не плавав."
+    reading: "Tom skazav, shcho ne plavav."
+    ipa: "tɔm skɑˈzɑʋ ʃtʃɔ nɛ ˈplɑʋɑʋ"
+    phonetic: "[t̪ɔm s̪kɐˈz̪ɑw ʃtʃɔ n̪ɛ ˈpɫɑʋɐw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6640708" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "сказав", base: "сказати", reading: "skazaty" }, { word: "що", ref: "uk-0130" }, { word: "не", base: "не", reading: "ne" }, { word: "плавав", ref: "uk-2072" }]
+  - id: "uk-10208"
+    target: "Том сказав, що має план."
+    reading: "Tom skazav, shcho maie plan."
+    ipa: "tɔm skɑˈzɑʋ ʃtʃɔ ˈmɑjɛ plɑn"
+    phonetic: "[t̪ɔm s̪kɐˈz̪ɑw ʃtʃɔ ˈmɑje pɫɑn̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6667781" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "сказав", base: "сказати", reading: "skazaty" }, { word: "що", ref: "uk-0130" }, { word: "має", ref: "uk-0462" }, { word: "план", base: "план", reading: "plan" }]
+  - id: "uk-10209"
+    target: "Я не певен, чи піду."
+    reading: "Ya ne peven, chy pidu."
+    ipa: "jɑ nɛ ˈpɛʋɛn tʃɪ piˈdu"
+    phonetic: "[jɑ n̪ɛ ˈpɛʋen̪ tʃɪ̞ piˈd̪u]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6394513" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "не", base: "не", reading: "ne" }, { word: "певен", base: "певний", reading: "pevnyi" }, { word: "чи", ref: "uk-1309" }, { word: "піду", base: "піти", reading: "pity" }]
+  - id: "uk-10210"
+    target: "Цікаво, чи Том встав."
+    reading: "Tsikavo, chy Tom vstav."
+    ipa: "tsʲiˈkɑʋɔ tʃɪ tɔm ʋstɑʋ"
+    phonetic: "[t̪s̪ʲiˈkɑʋo tʃɪ̞ t̪ɔm ws̪t̪ɑw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7499201" }
+    bases: [{ word: "Цікаво", ref: "uk-1724" }, { word: "чи", ref: "uk-1309" }, { word: "Том", base: "Том", reading: "Tom" }, { word: "встав", base: "встати", reading: "vstaty" }]
+  - id: "uk-10211"
+    target: "Том запитав, чи я виграв."
+    reading: "Tom zapytav, chy ya vyhrav."
+    ipa: "tɔm zɑpɪˈtɑʋ tʃɪ jɑ ˈʋɪɦrɑʋ"
+    phonetic: "[t̪ɔm z̪ɐpeˈt̪ɑw tʃɪ̞ jɑ ˈʋɪ̞ɦɾɐw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7530934" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "запитав", base: "запитати", reading: "zapytaty" }, { word: "чи", ref: "uk-1309" }, { word: "я", ref: "uk-0103" }, { word: "виграв", base: "виграти", reading: "vyhraty" }]
+  - id: "uk-10212"
+    target: "Я запитав, хто він."
+    reading: "Ya zapytav, khto vin."
+    ipa: "jɑ zɑpɪˈtɑʋ xtɔ ʋin"
+    phonetic: "[jɑ z̪ɐpeˈt̪ɑw xt̪ɔ ʋin̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8360463" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "запитав", base: "запитати", reading: "zapytaty" }, { word: "хто", ref: "uk-1300" }, { word: "він", ref: "uk-0105" }]
+  - id: "uk-10213"
+    target: "Я спитав, де вона живе."
+    reading: "Ya spytav, de vona zhyve."
+    ipa: "jɑ spɪˈtɑʋ dɛ ʋɔˈnɑ ʒɪˈʋɛ"
+    phonetic: "[jɑ s̪peˈt̪ɑw d̪ɛ ʋoˈn̪ɑ ʒeˈʋɛ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2631512" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "спитав", base: "спитати", reading: "spytaty" }, { word: "де", ref: "uk-1302" }, { word: "вона", ref: "uk-0106" }, { word: "живе", ref: "uk-1581" }]
+  - id: "uk-10214"
+    target: "Я хочу, щоб ти пішла."
+    reading: "Ya khochu, shchob ty pishla."
+    ipa: "jɑ ˈxɔtʃu ʃtʃɔb tɪ piʃˈlɑ"
+    phonetic: "[jɑ ˈxɔtʃʊ ʃtʃɔb t̪ɪ̞ piʃˈɫɑ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10098524" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "хочу", ref: "uk-0523" }, { word: "щоб", base: "щоб", reading: "shchob" }, { word: "ти", ref: "uk-0104" }, { word: "пішла", base: "піти", reading: "pity" }]
+  - id: "uk-10215"
+    target: "Том хотів, щоб я прийшов."
+    reading: "Tom khotiv, shchob ya pryishov."
+    ipa: "tɔm xɔˈtʲiʋ ʃtʃɔb jɑ prɪjˈʃɔʋ"
+    phonetic: "[t̪ɔm xoˈtʲiw ʃtʃɔb jɑ pɾejˈʃɔw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6553102" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "хотів", ref: "uk-0523" }, { word: "щоб", base: "щоб", reading: "shchob" }, { word: "я", ref: "uk-0103" }, { word: "прийшов", base: "прийти", reading: "pryity" }]

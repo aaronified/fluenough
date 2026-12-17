@@ -1,0 +1,186 @@
+# Unit 51 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair; the forms are those of the Wiktionary tables of the verbs and nouns.
+schema: 1
+id: "uk-grammar-imperative-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #6463473, #5935952, #5943196, #5162231, #6639952, #7091996, #5247473, #2666152, #547366, #5953886, #3081163, #5799247, #6639956, #6671496, #514212, #491164; English sentence ids #37659, #2649250, #2111836, #3915904, #2617275, #20096, #1877597, #433696, #250842, #2245415, #324946, #250135, #2617275, #2007845, #31484, #240456. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-9400"
+    target: "Їж та пий."
+    reading: "Yizh ta pyi."
+    ipa: "jiʒ tɑ pɪj"
+    phonetic: "[jiʒ t̪ɑ pɪ̞j]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6463473" }
+    bases: [{ word: "Їж", ref: "uk-1651" }, { word: "та", ref: "uk-0340" }, { word: "пий", ref: "uk-1652" }]
+  - id: "uk-9401"
+    target: "Йди в ліжко."
+    reading: "Ydy v lizhko."
+    ipa: "jdɪ ʋ ˈlʲiʒkɔ"
+    phonetic: "[jd̪ɪ̞ w ˈlʲiʒko]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5935952" }
+    bases: [{ word: "Йди", base: "йти", reading: "yty" }, { word: "в", ref: "uk-2002" }, { word: "ліжко", ref: "uk-2850" }]
+  - id: "uk-9402"
+    target: "Йди за Томом."
+    reading: "Ydy za Tomom."
+    ipa: "jdɪ zɑ ˈtɔmɔm"
+    phonetic: "[jd̪ɪ̞ z̪ɑ ˈt̪ɔmom]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5943196" }
+    bases: [{ word: "Йди", base: "йти", reading: "yty" }, { word: "за", base: "за", reading: "za" }, { word: "Томом", base: "Том", reading: "Tom" }]
+  - id: "uk-9403"
+    target: "Дай йому шанс."
+    reading: "Dai yomu shans."
+    ipa: "dɑj jɔˈmu ʃɑns"
+    phonetic: "[d̪ɑj joˈmu ʃɑn̪s̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5162231" }
+    bases: [{ word: "Дай", base: "дати", reading: "daty" }, { word: "йому", ref: "uk-0105" }, { word: "шанс", base: "шанс", reading: "shans" }]
+  - id: "uk-9404"
+    target: "Спробуй ще раз!"
+    reading: "Sprobui shche raz!"
+    ipa: "ˈsprɔbuj ʃtʃɛ rɑz"
+    phonetic: "[ˈs̪pɾɔbʊj ʃtʃɛ ɾɑz̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6639952" }
+    bases: [{ word: "Спробуй", base: "спробувати", reading: "sprobuvaty" }, { word: "ще", ref: "uk-1772" }, { word: "раз", base: "раз", reading: "raz" }]
+  - id: "uk-9405"
+    target: "Йди до лікарні."
+    reading: "Ydy do likarni."
+    ipa: "jdɪ dɔ lʲiˈkɑrʲnʲi"
+    phonetic: "[jd̪ɪ̞ d̪ɔ lʲiˈkɑɾʲn̪ʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7091996" }
+    bases: [{ word: "Йди", base: "йти", reading: "yty" }, { word: "до", ref: "uk-2004" }, { word: "лікарні", ref: "uk-2729" }]
+  - id: "uk-9406"
+    target: "Дай нам хвилину."
+    reading: "Dai nam khvylynu."
+    ipa: "dɑj nɑm xʋɪˈlɪnu"
+    phonetic: "[d̪ɑj n̪ɑm xʋeˈɫɪ̞n̪ʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5247473" }
+    bases: [{ word: "Дай", base: "дати", reading: "daty" }, { word: "нам", ref: "uk-0107" }, { word: "хвилину", ref: "uk-1932" }]
+  - id: "uk-9407"
+    target: "Ідіть з нами."
+    reading: "Idit z namy."
+    ipa: "iˈdʲitʲ z ˈnɑmɪ"
+    phonetic: "[iˈd̪ʲitʲ z̪ ˈn̪ɑme]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2666152" }
+    bases: [{ word: "Ідіть", ref: "uk-1650" }, { word: "з", ref: "uk-2005" }, { word: "нами", ref: "uk-0107" }]
+  - id: "uk-9408"
+    target: "Йдіть за мною."
+    reading: "Ydit za mnoiu."
+    ipa: "jdʲitʲ zɑ ˈmnɔju"
+    phonetic: "[jd̪ʲitʲ z̪ɑ ˈmn̪ɔjʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/547366" }
+    bases: [{ word: "Йдіть", base: "йти", reading: "yty" }, { word: "за", base: "за", reading: "za" }, { word: "мною", ref: "uk-0103" }]
+  - id: "uk-9409"
+    target: "Поїжте з нами."
+    reading: "Poizhte z namy."
+    ipa: "pɔˈjiʒtɛ z ˈnɑmɪ"
+    phonetic: "[poˈjiʒt̪e z̪ ˈn̪ɑme]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5953886" }
+    bases: [{ word: "Поїжте", base: "поїсти", reading: "poisty" }, { word: "з", ref: "uk-2005" }, { word: "нами", ref: "uk-0107" }]
+  - id: "uk-9410"
+    target: "Беріть що хочете."
+    reading: "Berit shcho khochete."
+    ipa: "bɛˈrʲitʲ ʃtʃɔ ˈxɔtʃɛtɛ"
+    phonetic: "[beˈɾʲitʲ ʃtʃɔ ˈxɔtʃet̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3081163" }
+    bases: [{ word: "Беріть", ref: "uk-1673" }, { word: "що", ref: "uk-0130" }, { word: "хочете", ref: "uk-0523" }]
+  - id: "uk-9411"
+    target: "Слідуйте за мною."
+    reading: "Sliduite za mnoiu."
+    ipa: "ˈsʲlʲidujtɛ zɑ ˈmnɔju"
+    phonetic: "[ˈs̪ʲlʲid̪ʊjt̪e z̪ɑ ˈmn̪ɔjʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5799247" }
+    bases: [{ word: "Слідуйте", base: "слідувати", reading: "sliduvaty" }, { word: "за", base: "за", reading: "za" }, { word: "мною", ref: "uk-0103" }]
+  - id: "uk-9412"
+    target: "Спробуйте ще раз!"
+    reading: "Sprobuite shche raz!"
+    ipa: "ˈsprɔbujtɛ ʃtʃɛ rɑz"
+    phonetic: "[ˈs̪pɾɔbʊjt̪e ʃtʃɛ ɾɑz̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6639956" }
+    bases: [{ word: "Спробуйте", base: "спробувати", reading: "sprobuvaty" }, { word: "ще", ref: "uk-1772" }, { word: "раз", base: "раз", reading: "raz" }]
+  - id: "uk-9413"
+    target: "Зіграймо в шахи."
+    reading: "Zihraimo v shakhy."
+    ipa: "zʲiɦˈrɑjmɔ ʋ ˈʃɑxɪ"
+    phonetic: "[z̪ʲiɦˈɾɑjmo w ˈʃɑxe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6671496" }
+    bases: [{ word: "Зіграймо", base: "зіграти", reading: "zihraty" }, { word: "в", ref: "uk-2002" }, { word: "шахи", base: "шахи", reading: "shakhy" }]
+  - id: "uk-9414"
+    target: "Спробуймо ще раз."
+    reading: "Sprobuimo shche raz."
+    ipa: "ˈsprɔbujmɔ ʃtʃɛ rɑz"
+    phonetic: "[ˈs̪pɾɔbʊjmo ʃtʃɛ ɾɑz̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/514212" }
+    bases: [{ word: "Спробуймо", base: "спробувати", reading: "sprobuvaty" }, { word: "ще", ref: "uk-1772" }, { word: "раз", base: "раз", reading: "raz" }]
+  - id: "uk-9415"
+    target: "Погуляймо у парку."
+    reading: "Pohuliaimo u parku."
+    ipa: "pɔɦuˈlʲɑjmɔ u ˈpɑrku"
+    phonetic: "[poɦʊˈlʲɑjmo u ˈpɑɾkʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/491164" }
+    bases: [{ word: "Погуляймо", base: "погуляти", reading: "pohuliaty" }, { word: "у", ref: "uk-2001" }, { word: "парку", ref: "uk-2719" }]

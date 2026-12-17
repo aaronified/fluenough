@@ -1,0 +1,33 @@
+schema: 1
+id: "uk-en-grammar-participles"
+kind: "layer"
+core: "uk-grammar-participles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Participles: ючи (yuchy), вши (vshy) and ний (nyi)"
+license: "CC-BY-SA-4.0"
+description: "Fifteen verbs with their participles: the adverbial participle of the present (reading while), the adverbial participle of the past (having read) and the passive participle (read, as in a read book). A cell is empty where the verb's table has no such form. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Participles: ючи (yuchy), вши (vshy) and ний (nyi)"
+  slot_name: "participle"
+  slots:
+    "adverbial-present": "while doing it (adverbial participle, present: чи (chy))"
+    "adverbial-past": "having done it (adverbial participle, past: вши (vshy))"
+    "passive-past": "done, as an adjective (passive participle: ний (nyi) or тий (tyi))"
+  entries:
+    "chytaty": "to read"
+    "znaty": "to know"
+    "pysaty": "to write"
+    "robyty": "to do; to make"
+    "hovoryty": "to speak; to say"
+    "bachyty": "to see"
+    "slukhaty": "to listen"
+    "kupuvaty": "to buy"
+    "braty": "to take"
+    "pyty": "to drink"
+    "prochytaty": "to read, to finish reading (perfective)"
+    "napysaty": "to write, to finish writing (perfective)"
+    "zrobyty": "to do; to make (perfective)"
+    "pobachyty": "to see (perfective)"
+    "kupyty": "to buy (perfective)"
+  notes: "English Wikipedia (Ukrainian grammar, Participles and verbal nouns) says traces of all five Common Slavic participles exist. The present active participle is made from the third person plural: drop ть (t) and add чи (chy), as знають (znaiut) gives знаючи (znaiuchy) and несуть (nesut) gives несучи (nesuchy); used as a gerund it is close to the English -ing (reading while ...), and its adjective form ends in чий (chyi). The Wiktionary tables list the matching past form of the adverbial participle in вши (vshy) (читавши (chytavshy)) and the perfective verbs have no present one, so their cell for the present is empty. The past passive participle is the only participle used commonly as an adjective; it has two parallel forms with no difference in meaning, in тий (tyi) or ний (nyi) (Wikipedia), and the tables here list читаний (chytanyi), писаний (pysanyi), куплений (kuplenyi); for a verb whose table gives no passive participle the cell is empty (the verb іти (ity), to go, and бути (buty) have none, for instance). A passive participle agrees with its noun like an adjective: прочитана книга (prochytana knyha)."

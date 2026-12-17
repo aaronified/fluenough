@@ -1,0 +1,22 @@
+schema: 1
+id: "uk-en-grammar-reported-speech"
+kind: "layer"
+core: "uk-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech: that, if, who"
+license: "CC-BY-SA-4.0"
+description: "Five words that join a reported statement or question to the verb before it: що (shcho) (that), чи (chy) (if, whether), щоб (shchob) (so that), and the question words хто (khto) (who) and де (de) (where), each with a real Tatoeba sentence. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Reported speech: that, if, who"
+  slot_name: "marker"
+  slots:
+    "marker": "the word"
+    "example": "a real Tatoeba sentence that uses it"
+  entries:
+    "shcho": "що (shcho): that, as a conjunction (Wiktionary). Example from Tatoeba: I said I'd go. (sentence 7166488, translation 3735239)."
+    "chy": "чи (chy): if, whether, as a particle introducing an indirect question (Wiktionary: interrogative particle, if, whether). Example from Tatoeba: I'm not sure if I'll go. (sentence 6394513, translation 1853731)."
+    "shchob": "щоб (shchob): so that, in order that, in order to; lest (Wiktionary). The Tatoeba example uses it after a verb of wanting. Example from Tatoeba: I want you to go away. (sentence 10098524, translation 8838526)."
+    "khto": "хто (khto): who, as an interrogative pronoun (Wiktionary); in a reported question it keeps its form. Example from Tatoeba: I asked who he was. (sentence 8360463, translation 260120)."
+    "de": "де (de): where (Wiktionary); in a reported question it keeps its form. Example from Tatoeba: I asked where Tom was. (sentence 7008968, translation 2291935)."
+  notes: "English Wikipedia (Ukrainian grammar, Subordination) lists the complementizers як (yak), коли (koly), якщо (yakshcho), тому що (tomu shcho), бо (bo), хоча (khocha) and щоб (shchob); the entry for що (shcho) adds the conjunction that. A reported statement follows a verb such as сказати (skazaty) (to say) and a comma: я сказав (ya skazav), що піду (shcho pidu) (I said that I would go). A reported question uses чи (chy) (if, whether) or keeps the question word, хто (khto) (who) or де (de) (where): я запитала (ya zapytala), де Том (de Tom). щоб (shchob) joins a clause of wish or purpose: я хочу (ya khochu), щоб ти пішла (shchob ty pishla) (I want you to go). The sources read for this deck say nothing about how the tense or the person of a sentence changes when it is reported, so no rule is stated; the sentences show Ukrainian pairs from Tatoeba as they are. Sources: Wikipedia, Ukrainian grammar; English Wiktionary entries що (shcho), чи (chy), щоб (shchob), хто (khto), де (de); Tatoeba (CC BY 2.0 FR)."

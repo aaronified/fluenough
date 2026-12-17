@@ -252,7 +252,9 @@ units:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Ukrainian on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Ukrainian on the theme calendar" } }
-  - planned: { id: "uk-grammar-cases-2", grammar: ["genitive", "dative", "instrumental"] }
+  - decks: ["uk-grammar-genitive", "uk-grammar-dative", "uk-grammar-instrumental", "uk-grammar-cases-2-sentences"]
+    words: 0
+    grammar: ["genitive", "dative", "instrumental"]
     listening_passages:
       - { id: "grammar-cases-2-heard", text: { "en": "A short spoken passage in Ukrainian showing genitive, dative, instrumental" } }
     reading_passages:
@@ -269,7 +271,9 @@ units:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Ukrainian on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Ukrainian on the theme shopping" } }
-  - planned: { id: "uk-grammar-past", grammar: ["past-tense"] }
+  - decks: ["uk-grammar-past-tense", "uk-grammar-past-tense-sentences"]
+    words: 0
+    grammar: ["past-tense"]
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Ukrainian showing past tense" } }
     reading_passages:
@@ -292,7 +296,9 @@ units:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Ukrainian on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Ukrainian on the theme cooking" } }
-  - planned: { id: "uk-grammar-aspect", grammar: ["aspect-pairs"] }
+  - decks: ["uk-grammar-aspect-pairs", "uk-grammar-aspect-pairs-sentences"]
+    words: 0
+    grammar: ["aspect-pairs"]
     listening_passages:
       - { id: "grammar-aspect-heard", text: { "en": "A short spoken passage in Ukrainian showing aspect pairs" } }
     reading_passages:
@@ -309,7 +315,9 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Ukrainian on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Ukrainian on the theme school" } }
-  - planned: { id: "uk-grammar-future", grammar: ["future"] }
+  - decks: ["uk-grammar-future", "uk-grammar-future-sentences"]
+    words: 0
+    grammar: ["future"]
     listening_passages:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Ukrainian showing future" } }
     reading_passages:
@@ -332,7 +340,9 @@ units:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Ukrainian on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Ukrainian on the theme appearance" } }
-  - planned: { id: "uk-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["uk-grammar-imperative", "uk-grammar-imperative-sentences"]
+    words: 0
+    grammar: ["imperative"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Ukrainian showing imperative" } }
     reading_passages:
@@ -349,7 +359,9 @@ units:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Ukrainian on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Ukrainian on the theme phone" } }
-  - planned: { id: "uk-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["uk-grammar-comparison", "uk-grammar-comparison-sentences"]
+    words: 0
+    grammar: ["comparison"]
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Ukrainian showing comparison" } }
     reading_passages:
@@ -372,7 +384,9 @@ units:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Ukrainian on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Ukrainian on the theme describing a room" } }
-  - planned: { id: "uk-grammar-vocative", grammar: ["vocative"] }
+  - decks: ["uk-grammar-vocative", "uk-grammar-vocative-sentences"]
+    words: 0
+    grammar: ["vocative"]
     listening_passages:
       - { id: "grammar-vocative-heard", text: { "en": "A short spoken passage in Ukrainian showing vocative" } }
     reading_passages:
@@ -414,7 +428,9 @@ units:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Ukrainian on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Ukrainian on the theme opinions" } }
-  - planned: { id: "uk-grammar-verbs-of-motion", grammar: ["verbs-of-motion"] }
+  - decks: ["uk-grammar-verbs-of-motion", "uk-grammar-verbs-of-motion-sentences"]
+    words: 0
+    grammar: ["verbs-of-motion"]
     listening_passages:
       - { id: "grammar-verbs-of-motion-heard", text: { "en": "A short spoken passage in Ukrainian showing verbs of motion" } }
     reading_passages:
@@ -437,7 +453,9 @@ units:
       - { id: "government-heard", text: { "en": "A short spoken passage in Ukrainian on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Ukrainian on the theme government" } }
-  - planned: { id: "uk-grammar-numerals", grammar: ["numerals-with-cases"] }
+  - decks: ["uk-grammar-numerals-with-cases", "uk-grammar-numerals-with-cases-sentences"]
+    words: 0
+    grammar: ["numerals-with-cases"]
     listening_passages:
       - { id: "grammar-numerals-heard", text: { "en": "A short spoken passage in Ukrainian showing numerals with cases" } }
     reading_passages:
@@ -460,7 +478,9 @@ units:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Ukrainian on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Ukrainian on the theme environment" } }
-  - planned: { id: "uk-grammar-participles", grammar: ["participles"] }
+  - decks: ["uk-grammar-participles", "uk-grammar-participles-sentences"]
+    words: 0
+    grammar: ["participles"]
     listening_passages:
       - { id: "grammar-participles-heard", text: { "en": "A short spoken passage in Ukrainian showing participles" } }
     reading_passages:
@@ -483,7 +503,9 @@ units:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Ukrainian on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Ukrainian on the theme arts" } }
-  - planned: { id: "uk-grammar-conditional", grammar: ["conditional"] }
+  - decks: ["uk-grammar-conditional", "uk-grammar-conditional-sentences"]
+    words: 0
+    grammar: ["conditional"]
     listening_passages:
       - { id: "grammar-conditional-heard", text: { "en": "A short spoken passage in Ukrainian showing conditional" } }
     reading_passages:
@@ -506,7 +528,9 @@ units:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Ukrainian on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Ukrainian on the theme sports" } }
-  - planned: { id: "uk-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["uk-grammar-relative-clauses", "uk-grammar-relative-clauses-sentences"]
+    words: 0
+    grammar: ["relative-clauses"]
     listening_passages:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Ukrainian showing relative clauses" } }
     reading_passages:
@@ -529,7 +553,9 @@ units:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Ukrainian on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Ukrainian on the theme emergencies" } }
-  - planned: { id: "uk-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["uk-grammar-reported-speech", "uk-grammar-reported-speech-sentences"]
+    words: 0
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Ukrainian showing reported speech" } }
     reading_passages:

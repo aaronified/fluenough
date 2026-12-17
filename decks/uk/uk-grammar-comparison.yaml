@@ -1,0 +1,296 @@
+# Unit 54 grammar topic comparison. Sources read: en.wikipedia.org 'Ukrainian grammar' (Other forms of the adjective: the comparative in -ший, -іший and -жчий, the superlative with най-, the irregular forms) and the headword lines of the adjectives on en.wiktionary.org (the comparative and superlative forms listed). A form is written only when the entry lists it.
+schema: 1
+id: "uk-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Ukrainian grammar) and forms from the declension tables and headword lines of English Wiktionary (CC BY-SA 4.0). A form is written only where the table has it; variants are listed after the first."
+pattern:
+  slots: ["positive", "comparative", "superlative"]
+  entries:
+    - lemma: "великий"
+      key: "velykyi"
+      reading: "velykyi"
+      ipa: "ʋɛˈlɪkɪj"
+      forms:
+        "positive": "великий"
+        "comparative": "більший"
+        "superlative": "найбільший"
+      readings:
+        "positive": "velykyi"
+        "comparative": "bilshyi"
+        "superlative": "naibilshyi"
+      ipas:
+        "positive": "ʋɛˈlɪkɪj"
+        "comparative": "ˈbilʲʃɪj"
+        "superlative": "nɑjˈbilʲʃɪj"
+    - lemma: "малий"
+      key: "malyi"
+      reading: "malyi"
+      ipa: "mɑˈlɪj"
+      forms:
+        "positive": "малий"
+        "comparative": ["менший", "маліший"]
+        "superlative": ["найменший", "наймаліший"]
+      readings:
+        "positive": "malyi"
+        "comparative": ["menshyi", "malishyi"]
+        "superlative": ["naimenshyi", "naimalishyi"]
+      ipas:
+        "positive": "mɑˈlɪj"
+        "comparative": "ˈmɛnʃɪj"
+        "superlative": "nɑjˈmɛnʃɪj"
+    - lemma: "добрий"
+      key: "dobryi"
+      reading: "dobryi"
+      ipa: "ˈdɔbrɪj"
+      forms:
+        "positive": "добрий"
+        "comparative": ["кращий", "ліпший"]
+        "superlative": ["найкращий", "найліпший"]
+      readings:
+        "positive": "dobryi"
+        "comparative": ["krashchyi", "lipshyi"]
+        "superlative": ["naikrashchyi", "nailipshyi"]
+      ipas:
+        "positive": "ˈdɔbrɪj"
+        "comparative": "ˈkrɑʃtʃɪj"
+        "superlative": "nɑjkˈrɑʃtʃɪj"
+    - lemma: "поганий"
+      key: "pohanyi"
+      reading: "pohanyi"
+      ipa: "pɔˈɦɑnɪj"
+      forms:
+        "positive": "поганий"
+        "comparative": "гірший"
+        "superlative": "найгірший"
+      readings:
+        "positive": "pohanyi"
+        "comparative": "hirshyi"
+        "superlative": "naihirshyi"
+      ipas:
+        "positive": "pɔˈɦɑnɪj"
+        "comparative": "ˈɦʲirʃɪj"
+        "superlative": "nɑjˈɦʲirʃɪj"
+    - lemma: "довгий"
+      key: "dovhyi"
+      reading: "dovhyi"
+      ipa: "ˈdɔʋɦɪj"
+      forms:
+        "positive": "довгий"
+        "comparative": "довший"
+        "superlative": "найдовший"
+      readings:
+        "positive": "dovhyi"
+        "comparative": "dovshyi"
+        "superlative": "naidovshyi"
+      ipas:
+        "positive": "ˈdɔʋɦɪj"
+        "comparative": "ˈdɔʋʃɪj"
+        "superlative": "nɑjˈdɔʋʃɪj"
+    - lemma: "гарний"
+      key: "harnyi"
+      reading: "harnyi"
+      ipa: "ˈɦɑrnɪj"
+      forms:
+        "positive": "гарний"
+        "comparative": ["кращий", "ліпший"]
+        "superlative": ["найкращий", "найліпший"]
+      readings:
+        "positive": "harnyi"
+        "comparative": ["krashchyi", "lipshyi"]
+        "superlative": ["naikrashchyi", "nailipshyi"]
+      ipas:
+        "positive": "ˈɦɑrnɪj"
+        "comparative": "ˈkrɑʃtʃɪj"
+        "superlative": "nɑjkˈrɑʃtʃɪj"
+    - lemma: "низький"
+      key: "nyzkyi"
+      reading: "nyzkyi"
+      ipa: "nɪzʲˈkɪj"
+      forms:
+        "positive": "низький"
+        "comparative": "нижчий"
+        "superlative": "найнижчий"
+      readings:
+        "positive": "nyzkyi"
+        "comparative": "nyzhchyi"
+        "superlative": "nainyzhchyi"
+      ipas:
+        "positive": "nɪzʲˈkɪj"
+        "comparative": "ˈnɪʒtʃɪj"
+        "superlative": "nɑjˈnɪʒtʃɪj"
+    - lemma: "новий"
+      key: "novyi"
+      reading: "novyi"
+      ipa: "nɔˈʋɪj"
+      forms:
+        "positive": "новий"
+        "comparative": "новіший"
+        "superlative": "найновіший"
+      readings:
+        "positive": "novyi"
+        "comparative": "novishyi"
+        "superlative": "nainovishyi"
+      ipas:
+        "positive": "nɔˈʋɪj"
+        "comparative": "nɔˈʋiʃɪj"
+        "superlative": "nɑjnɔˈʋiʃɪj"
+    - lemma: "старий"
+      key: "staryi"
+      reading: "staryi"
+      ipa: "stɑˈrɪj"
+      forms:
+        "positive": "старий"
+        "comparative": ["старший", "старіший"]
+        "superlative": null
+      readings:
+        "positive": "staryi"
+        "comparative": ["starshyi", "starishyi"]
+      ipas:
+        "positive": "stɑˈrɪj"
+        "comparative": "ˈstɑrʃɪj"
+    - lemma: "високий"
+      key: "vysokyi"
+      reading: "vysokyi"
+      ipa: "ʋɪˈsɔkɪj"
+      forms:
+        "positive": "високий"
+        "comparative": "вищий"
+        "superlative": null
+      readings:
+        "positive": "vysokyi"
+        "comparative": "vyshchyi"
+      ipas:
+        "positive": "ʋɪˈsɔkɪj"
+        "comparative": "ˈʋɪʃtʃɪj"
+    - lemma: "важкий"
+      key: "vazhkyi"
+      reading: "vazhkyi"
+      ipa: "ʋɑʒˈkɪj"
+      forms:
+        "positive": "важкий"
+        "comparative": "важчий"
+        "superlative": "найважчий"
+      readings:
+        "positive": "vazhkyi"
+        "comparative": "vazhchyi"
+        "superlative": "naivazhchyi"
+      ipas:
+        "positive": "ʋɑʒˈkɪj"
+        "comparative": "ˈʋɑʒtʃɪj"
+        "superlative": "nɑjˈʋɑʒtʃɪj"
+    - lemma: "легкий"
+      key: "lehkyi"
+      reading: "lehkyi"
+      ipa: "lɛɦˈkɪj"
+      forms:
+        "positive": "легкий"
+        "comparative": "легший"
+        "superlative": "найлегший"
+      readings:
+        "positive": "lehkyi"
+        "comparative": "lehshyi"
+        "superlative": "nailehshyi"
+      ipas:
+        "positive": "lɛɦˈkɪj"
+        "comparative": "ˈlɛɦʃɪj"
+        "superlative": "nɑjˈlɛɦʃɪj"
+    - lemma: "швидкий"
+      key: "shvydkyi"
+      reading: "shvydkyi"
+      ipa: "ʃʋɪdˈkɪj"
+      forms:
+        "positive": "швидкий"
+        "comparative": "швидший"
+        "superlative": "найшвидший"
+      readings:
+        "positive": "shvydkyi"
+        "comparative": "shvydshyi"
+        "superlative": "naishvydshyi"
+      ipas:
+        "positive": "ʃʋɪdˈkɪj"
+        "comparative": "ˈʃʋɪdʃɪj"
+        "superlative": "nɑjʃˈʋɪdʃɪj"
+    - lemma: "дорогий"
+      key: "dorohyi"
+      reading: "dorohyi"
+      ipa: "dɔrɔˈɦɪj"
+      forms:
+        "positive": "дорогий"
+        "comparative": "дорожчий"
+        "superlative": "найдорожчий"
+      readings:
+        "positive": "dorohyi"
+        "comparative": "dorozhchyi"
+        "superlative": "naidorozhchyi"
+      ipas:
+        "positive": "dɔrɔˈɦɪj"
+        "comparative": "dɔˈrɔʒtʃɪj"
+        "superlative": "nɑjdɔˈrɔʒtʃɪj"
+    - lemma: "дешевий"
+      key: "deshevyi"
+      reading: "deshevyi"
+      ipa: "dɛˈʃɛʋɪj"
+      forms:
+        "positive": "дешевий"
+        "comparative": "дешевший"
+        "superlative": "найдешевший"
+      readings:
+        "positive": "deshevyi"
+        "comparative": "deshevshyi"
+        "superlative": "naideshevshyi"
+      ipas:
+        "positive": "dɛˈʃɛʋɪj"
+        "comparative": "dɛˈʃɛʋʃɪj"
+        "superlative": "nɑjdɛˈʃɛʋʃɪj"
+    - lemma: "молодий"
+      key: "molodyi"
+      reading: "molodyi"
+      ipa: "mɔlɔˈdɪj"
+      forms:
+        "positive": "молодий"
+        "comparative": "молодший"
+        "superlative": "наймолодший"
+      readings:
+        "positive": "molodyi"
+        "comparative": "molodshyi"
+        "superlative": "naimolodshyi"
+      ipas:
+        "positive": "mɔlɔˈdɪj"
+        "comparative": "mɔˈlɔdʃɪj"
+        "superlative": "nɑjmɔˈlɔdʃɪj"
+    - lemma: "близький"
+      key: "blyzkyi"
+      reading: "blyzkyi"
+      ipa: "blɪzʲˈkɪj"
+      forms:
+        "positive": "близький"
+        "comparative": "ближчий"
+        "superlative": "найближчий"
+      readings:
+        "positive": "blyzkyi"
+        "comparative": "blyzhchyi"
+        "superlative": "naiblyzhchyi"
+      ipas:
+        "positive": "blɪzʲˈkɪj"
+        "comparative": "ˈblɪʒtʃɪj"
+        "superlative": "nɑjbˈlɪʒtʃɪj"
+    - lemma: "короткий"
+      key: "korotkyi"
+      reading: "korotkyi"
+      ipa: "kɔˈrɔtkɪj"
+      forms:
+        "positive": "короткий"
+        "comparative": "коротший"
+        "superlative": "найкоротший"
+      readings:
+        "positive": "korotkyi"
+        "comparative": "korotshyi"
+        "superlative": "naikorotshyi"
+      ipas:
+        "positive": "kɔˈrɔtkɪj"
+        "comparative": "kɔˈrɔtʃɪj"
+        "superlative": "nɑjkɔˈrɔtʃɪj"

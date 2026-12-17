@@ -1,0 +1,26 @@
+schema: 1
+id: "uk-en-grammar-numerals-with-cases"
+kind: "layer"
+core: "uk-grammar-numerals-with-cases"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Numbers and their cases"
+license: "CC-BY-SA-4.0"
+description: "Seven numbers in the nominative, the genitive, the dative and the instrumental, as the Wiktionary tables list them. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Numbers and their cases"
+  slot_name: "case"
+  slots:
+    "nominative": "the number as it counts (nominative)"
+    "genitive": "of the number (genitive)"
+    "dative": "to the number (dative)"
+    "instrumental": "with the number (instrumental)"
+  entries:
+    "odyn": "one (the masculine forms: одна (odna) is feminine, одне (odne) neuter)"
+    "dva": "two (masculine and neuter; дві (dvi) is feminine)"
+    "try": "three"
+    "chotyry": "four"
+    "piat": "five"
+    "shist": "six"
+    "desiat": "ten"
+  notes: "A number is declined, and the noun it counts follows a rule. In the nominative, the noun agrees with the last number in a compound number: a noun that goes with a number ending in 2, 3 or 4 is in the nominative plural, but keeps the stress of the dual, that is of the genitive singular; a noun that goes with a number ending in 5, 6, 7, 8, 9 or 0, or with a teen, is in the genitive plural; and in any other case the noun and the number are in the same case (English Wikipedia, Ukrainian grammar, Numbers). So одна книга (odna knyha), дві книги (dvi knyhy) (nominative plural) and п'ять книг (piat knyh) (genitive plural). The Wiktionary tables give один (odyn) the forms of an adjective (одна (odna), одне (odne), одного (odnoho), одному (odnomu), одним (odnym)), два (dva) and три (try) the forms двох (dvokh), двом (dvom), двома (dvoma) and трьох (trokh), трьом (trom), трьома (troma), and п'ять (piat) and десять (desiat) the short forms п'яти (piaty), десяти (desiaty) as well as the longer п'ятьох (piatokh), десятьох (desiatokh); where two forms are listed, the first is shown and both are accepted. Wikipedia adds that all hundreds above 500 take the genitive plural construction."
