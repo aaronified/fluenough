@@ -163,3 +163,64 @@ Doubts about the course as a whole (not rows, as the README says):
 | ps-9051 | grammar-participles-sentences | reading | hiś, məx and lidə́lay are read from the spelling, no entry read | PS-C-GRAMMAR | 2026-12-17 |
 | ps-9050 | grammar-participles-sentences | word | the Tatoeba text writes وهغه joined; it is read wə haġə́ with no entry for the و, so the gloss only says that | PS-C-GRAMMAR | 2026-12-17 |
 | ps-9040 | grammar-ergative-agreement-sentences | word | دده is the oblique of he written joined; the second də is read from the spelling, no entry read | PS-C-GRAMMAR | 2026-12-17 |
+| unit-level | questions (ps-1308 to ps-1308) | reading | 0 of 1 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | pronouns (ps-1417 to ps-1426) | reading | 2 of 10 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | family (ps-1511 to ps-1514) | reading | 0 of 4 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | describing (ps-2112 to ps-2142) | reading | 11 of 31 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | time (ps-2209 to ps-2217) | reading | 2 of 9 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | location (ps-2308 to ps-2313) | reading | 1 of 6 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | work (ps-2505 to ps-2519) | reading | 6 of 15 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | adverbs (ps-1912 to ps-1917) | reading | 3 of 6 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | numbers-1-20 (ps-1615 to ps-1617) | reading | 1 of 3 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | numbers-big (ps-2610 to ps-2610) | reading | 1 of 1 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | daily-life (ps-5000 to ps-5002) | reading | 1 of 3 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | weather (ps-5100 to ps-5115) | reading | 7 of 16 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | calendar (ps-5200 to ps-5202) | reading | 2 of 3 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | festivals (ps-5300 to ps-5319) | reading | 13 of 20 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | festivals (ps-5300 to ps-5319) | gender | 2 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | shopping (ps-5400 to ps-5410) | reading | 5 of 11 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | shopping (ps-5400 to ps-5410) | gender | 3 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | illness (ps-5500 to ps-5506) | reading | 3 of 7 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | illness (ps-5500 to ps-5506) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | eating-out (ps-5600 to ps-5602) | reading | 1 of 3 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | eating-out (ps-5600 to ps-5602) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | cooking (ps-5700 to ps-5712) | reading | 4 of 13 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | cooking (ps-5700 to ps-5712) | gender | 2 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | help (ps-5800 to ps-5803) | reading | 1 of 4 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | help (ps-5800 to ps-5803) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | school (ps-5900 to ps-5925) | reading | 16 of 26 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | hobbies (ps-6000 to ps-6008) | reading | 6 of 9 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | chores (ps-6100 to ps-6105) | reading | 1 of 6 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | chores (ps-6100 to ps-6105) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | appearance (ps-6200 to ps-6205) | reading | 3 of 6 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | verbs-3 (ps-6300 to ps-6328) | reading | 11 of 29 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | verbs-4 (ps-9000 to ps-9022) | reading | 10 of 23 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | journey (ps-6500 to ps-6502) | reading | 1 of 3 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | journey (ps-6500 to ps-6502) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | nature (ps-6600 to ps-6632) | reading | 15 of 33 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | adjectives-2 (ps-6700 to ps-6718) | reading | 10 of 19 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | workplace (ps-6800 to ps-6802) | reading | 1 of 3 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | geography (ps-6900 to ps-6912) | reading | 4 of 13 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | health (ps-7000 to ps-7008) | reading | 6 of 9 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | feelings (ps-7100 to ps-7112) | reading | 3 of 13 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | news (ps-7200 to ps-7210) | reading | 4 of 11 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | news (ps-7200 to ps-7210) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | opinions (ps-7300 to ps-7312) | reading | 4 of 13 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | travel (ps-7400 to ps-7404) | reading | 2 of 5 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | travel (ps-7400 to ps-7404) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | government (ps-7600 to ps-7621) | reading | 9 of 22 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | technology (ps-7700 to ps-7705) | reading | 2 of 6 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | technology (ps-7700 to ps-7705) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | environment (ps-7900 to ps-7903) | reading | 2 of 4 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | agriculture (ps-8000 to ps-8013) | reading | 6 of 14 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | arts (ps-8200 to ps-8210) | reading | 2 of 11 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | history (ps-8300 to ps-8305) | reading | 2 of 6 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | relationships (ps-8600 to ps-8607) | reading | 3 of 8 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | relationships (ps-8600 to ps-8607) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | housing (ps-8700 to ps-8710) | reading | 3 of 11 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | housing (ps-8700 to ps-8710) | gender | 2 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| unit-level | emergencies (ps-8800 to ps-8802) | reading | 2 of 3 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | law (ps-8900 to ps-8912) | reading | 3 of 13 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | abstract-words (ps-9100 to ps-9111) | reading | 3 of 12 cards have no stress mark (the entry printed none); vowels follow the printed romanisation | Sonnet builder | 2026-12-17 |
+| unit-level | abstract-words (ps-9100 to ps-9111) | gender | 1 noun cards carry no gender (the entry gave none) | Sonnet builder | 2026-12-17 |
+| course-wide | words-completion | note | the 2026-12-17 word units (ps-5000 up) and A1 top-ups take the first sense Wiktionary gives and have no example sentences; Arabic-script spellings are normalised (ي to ی, ك to ک); readings follow Wiktionary's romanisation (â ë ǝ ǧ read as ā ə ə ġ) | Sonnet builder | 2026-12-17 |
