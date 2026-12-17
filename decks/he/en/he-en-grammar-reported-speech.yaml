@@ -3,17 +3,17 @@ id: "he-en-grammar-reported-speech"
 kind: "layer"
 core: "he-grammar-reported-speech"
 native: { code: "en", iso639_3: "eng", name: "English" }
-name: "Reported speech with אמר ש"
-description: "26 real Hebrew sentences from Tatoeba that report what someone said, each split into the speaker with אמר (said), the prefix ש (that) and the reported clause. Readings are Wiktionary's. Not yet checked by a Hebrew speaker: please report any mistake."
+name: "Reported speech with אמר ש (amár she)"
+description: "25 real Hebrew sentences from Tatoeba that report what someone said, each split into the speaker with אמר (said), the prefix ש (that) and the reported clause. Readings are Wiktionary's. Not yet checked by a Hebrew speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
-  name: "Reported speech with אמר ש"
+  name: "Reported speech with אמר ש (amár she)"
   slot_name: "part"
   slots:
     "speaker": "who said it, with the verb of saying"
     "that": "the prefix ש (that), written joined to the next word"
-    "reported clause": "what was said, without its ש"
+    "reported clause": "what was said, without its ש (she)"
   entries:
     "t564626": "\"He said that he was very happy.\" (Tatoeba sentence 564626)."
     "t1945730": "\"He said that it was nine o'clock.\" (Tatoeba sentence 1945730)."
@@ -40,5 +40,4 @@ pattern:
     "t5559278": "\"Tom said that wasn't so.\" (Tatoeba sentence 5559278)."
     "t5555884": "\"Tom said that's no problem.\" (Tatoeba sentence 5555884)."
     "t6012975": "\"Tom said that he wasn't a Christian.\" (Tatoeba sentence 6012975)."
-    "t4673927": "\"Tom says he wasn't here.\" (Tatoeba sentence 4673927)."
-  notes: "Wikipedia's page on Modern Hebrew grammar says a subordinate clause almost always begins with the conjunction שֶׁ־ (she-), usually \"that\", which attaches as a prefix to the word after it, and gives יוֹסִי אוֹמֵר שֶׁהוּא אוֹכֵל (\"Yossi says that he is eating\"); the clause is the object of the verb of saying. Here the ש is shown as its own part, with its reading she, and the next word is written without it. Wiktionary glosses אָמַר (amár) as \"to say, tell\". The word לִי (li, \"to me\") may follow אמר: הוא אמר לי ש- (\"he told me that ...\"). Direct speech is not used to report: the tense and pronoun follow the new speaker, as in English. Each sentence is from Tatoeba (CC BY 2.0 FR) and each word's reading from its Wiktionary entry. Sources: Wikipedia, Modern Hebrew grammar (Complex sentences); Wiktionary entry of אמר; Tatoeba."
+  notes: "Wikipedia's page on Modern Hebrew grammar says a subordinate clause almost always begins with the conjunction שֶׁ־ (she-), usually \"that\", which attaches as a prefix to the word after it, and gives יוֹסִי אוֹמֵר שֶׁהוּא אוֹכֵל (yosi omér shehu okhél) (\"Yossi says that he is eating\"); the clause is the object of the verb of saying. Here the ש (she) is shown as its own part, with its reading she, and the next word is written without it. Wiktionary glosses אָמַר (amár) as \"to say, tell\". The word לִי (li, \"to me\") may follow אמר (amár): הוא אמר לי ש- (hu amár li she-) (\"he told me that ...\"). Direct speech is not used to report: the tense and pronoun follow the new speaker, as in English. Each sentence is from Tatoeba (CC BY 2.0 FR) and each word's reading from its Wiktionary entry. Sources: Wikipedia, Modern Hebrew grammar (Complex sentences); Wiktionary entry of אמר (amár); Tatoeba."

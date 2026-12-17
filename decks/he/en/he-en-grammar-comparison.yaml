@@ -4,7 +4,7 @@ kind: "layer"
 core: "he-grammar-comparison"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Comparison: more, less, like"
-description: "28 real Hebrew sentences from Tatoeba that compare: with יותר (more), פחות (less) and כמו (like, as). Each is split into its subject, the word compared, the comparison word and, after כמו, the second thing. Readings are Wiktionary's. Not yet checked by a Hebrew speaker: please report any mistake."
+description: "24 real Hebrew sentences from Tatoeba that compare: with יותר (more), פחות (less) and כמו (like, as). Each is split into its subject, the word compared, the comparison word and, after כמו (k'mó), the second thing. Readings are Wiktionary's. Not yet checked by a Hebrew speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
@@ -14,7 +14,7 @@ pattern:
     "subject": "the subject (left out where the sentence has none)"
     "word": "the adjective, verb or noun that is compared"
     "comparison": "the comparison word: יותר (more), פחות (less) or כמו (like, as)"
-    "second": "the second thing, after כמו (left out with יותר and פחות)"
+    "second": "the second thing, after כמו (left out with יותר (yotér) and פחות (pakhót))"
   entries:
     "t11816305": "\"We're like sisters.\" (Tatoeba sentence 11816305)."
     "t13056275": "\"You're like children.\" (Tatoeba sentence 13056275)."
@@ -35,13 +35,9 @@ pattern:
     "t1551321": "\"I'm better.\" (Tatoeba sentence 1551321)."
     "t1710103": "\"This one is prettier.\" (Tatoeba sentence 1710103)."
     "t1929484": "\"He's closer.\" (Tatoeba sentence 1929484)."
-    "t5413009": "\"Is that better?\" (Tatoeba sentence 5413009)."
     "t6091734": "\"I'm faster.\" (Tatoeba sentence 6091734)."
     "t751957": "\"That's better.\" (Tatoeba sentence 751957)."
-    "t13175851": "\"Are you taller?\" (Tatoeba sentence 13175851)."
-    "t6096637": "\"Which is cheaper?\" (Tatoeba sentence 6096637)."
-    "t13069846": "\"Which line is longer?\" (Tatoeba sentence 13069846)."
     "t1974068": "\"It has become much warmer.\" (Tatoeba sentence 1974068)."
     "t4741281": "\"This one's a little harder.\" (Tatoeba sentence 4741281)."
     "t2199040": "\"It could be worse.\" (Tatoeba sentence 2199040)."
-  notes: "Wiktionary glosses יותר as \"more\", פחות as \"less, fewer\" and כמו as \"like, as\". Hebrew has no comparative ending: the word יותר or פחות is put before or after the adjective (גבוה יותר or יותר גבוה, \"taller\"), and a comparison with כמו names the second thing straight after it (כמו מכונה, \"like a machine\"). The cells left empty are not drilled. Wikipedia's Modern Hebrew grammar says an adjective agrees in gender, number and definiteness with its noun, so the adjective changes with the subject (טוב, טובה). Each sentence is from Tatoeba (CC BY 2.0 FR) and each word's reading from its Wiktionary entry. Sources: Wiktionary entries of יותר, פחות and כמו; Wikipedia, Modern Hebrew grammar (Adjectives); Tatoeba."
+  notes: "Wiktionary glosses יותר (yotér) as \"more\", פחות (pakhót) as \"less, fewer\" and כמו (k'mó) as \"like, as\". Hebrew has no comparative ending: the word יותר (yotér) or פחות (pakhót) is put before or after the adjective (גבוה יותר (gavóah yotér) or יותר גבוה (yotér gavóah), \"taller\"), and a comparison with כמו (k'mó) names the second thing straight after it (כמו מכונה (k'mó m'khoná), \"like a machine\"). The cells left empty are not drilled. Wikipedia's Modern Hebrew grammar says an adjective agrees in gender, number and definiteness with its noun, so the adjective changes with the subject (טוב (tov), טובה (tová)). Each sentence is from Tatoeba (CC BY 2.0 FR) and each word's reading from its Wiktionary entry. Sources: Wiktionary entries of יותר (yotér), פחות (pakhót) and כמו (k'mó); Wikipedia, Modern Hebrew grammar (Adjectives); Tatoeba."

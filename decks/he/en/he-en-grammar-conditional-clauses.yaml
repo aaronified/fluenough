@@ -3,12 +3,12 @@ id: "he-en-grammar-conditional-clauses"
 kind: "layer"
 core: "he-grammar-conditional-clauses"
 native: { code: "en", iso639_3: "eng", name: "English" }
-name: "Conditional clauses with אם and לו"
-description: "24 real Hebrew sentences from Tatoeba with a condition: אם (if) for real conditions and לו (if only; if) for unreal ones, each split into the word for if, the condition and the result. Readings are Wiktionary's. Not yet checked by a Hebrew speaker: please report any mistake."
+name: "Conditional clauses with אם (im) and לו (lu)"
+description: "23 real Hebrew sentences from Tatoeba with a condition: אם (if) for real conditions and לו (if only; if) for unreal ones, each split into the word for if, the condition and the result. Readings are Wiktionary's. Not yet checked by a Hebrew speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
-  name: "Conditional clauses with אם and לו"
+  name: "Conditional clauses with אם (im) and לו (lu)"
   slot_name: "part"
   slots:
     "if": "the word for \"if\": אם (a real condition) or לו (an unreal one, a wish)"
@@ -19,7 +19,6 @@ pattern:
     "t1407932": "\"Come if possible.\" (Tatoeba sentence 1407932)."
     "t1462425": "\"If you say so.\" (Tatoeba sentence 1462425)."
     "t2164753": "\"I'll go if you go.\" (Tatoeba sentence 2164753)."
-    "t2216511": "\"If I were healthy, I would be happy.\" (Tatoeba sentence 2216511)."
     "t2617220": "\"If something is wrong, tell me.\" (Tatoeba sentence 2617220)."
     "t4826907": "\"If there is a problem then what is it?\" (Tatoeba sentence 4826907)."
     "t4871752": "\"If not now, when?\" (Tatoeba sentence 4871752)."
@@ -39,4 +38,4 @@ pattern:
     "t8242037": "\"Had I known that, I wouldn't have come.\" (Tatoeba sentence 8242037)."
     "t8406497": "\"If I wanted to, I could do that.\" (Tatoeba sentence 8406497)."
     "t5451192": "\"Would that I were young again.\" (Tatoeba sentence 5451192)."
-  notes: "Wiktionary glosses אִם (im) as \"if, whether\" and לוּ (lu) as \"if (used in forming counterfactual conditionals)\" and \"if only, I wish\". Where the sentence names no result, as in a wish (לו הייתי עשיר, \"if I were rich\"), the result cell is left empty and is not drilled. In a sentence the result may come before the condition, as in אלך אם תלכו (\"I will go if you go\"); the parts are named by what they do, not by their place. Wikipedia's page on Modern Hebrew verbs says the helping verb היה (haya) is used with a present-tense verb to make an analytic conditional (a past habitual or \"would\" mood), as in the unreal sentences here (לו ידעתי זאת, לא הייתי בא). Each sentence is from Tatoeba (CC BY 2.0 FR) and each word's reading from its Wiktionary entry. Sources: Wiktionary entries of אם and לו; Wikipedia, Modern Hebrew verbs (the auxiliary haya); Tatoeba."
+  notes: "Wiktionary glosses אִם (im) as \"if, whether\" and לוּ (lu) as \"if (used in forming counterfactual conditionals)\" and \"if only, I wish\". Where the sentence names no result, as in a wish (לו הייתי עשיר (lu hayíti ashír), \"if I were rich\"), the result cell is left empty and is not drilled. In a sentence the result may come before the condition, as in אלך אם תלכו (eléch im tel'chú) (\"I will go if you go\"); the parts are named by what they do, not by their place. Wikipedia's page on Modern Hebrew verbs says the helping verb היה (haya) is used with a present-tense verb to make an analytic conditional (a past habitual or \"would\" mood), as in the unreal sentences here (לו ידעתי זאת (lu yadá'ti zót), לא הייתי בא (lo hayíti ba)). Each sentence is from Tatoeba (CC BY 2.0 FR) and each word's reading from its Wiktionary entry. Sources: Wiktionary entries of אם (im) and לו (lu); Wikipedia, Modern Hebrew verbs (the auxiliary haya); Tatoeba."
