@@ -1,0 +1,24 @@
+schema: 1
+id: "eu-en-grammar-reported-speech"
+kind: "layer"
+core: "eu-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque reported speech"
+license: "CC-BY-SA-4.0"
+description: "Verb forms with -(e)la (that) and -(e)n (an indirect question), the endings that report what someone says, thinks or asks. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque reported speech"
+  slot_name: "form"
+  slots:
+    "verb form": "the finite verb form"
+    "with the suffix": "the verb with the suffix added"
+  entries:
+    "da-ela": "that, indirect statement (Uste dut etorriko dela, I think she will come)"
+    "zetorren-ela": "as, circumstance (Kaletik zetorrela hauxe kantatu zuen, As she came along the street, this is what she sang)"
+    "dakizu-la": "that (Erantzuna dakizula uste dut, I think that you know the answer)"
+    "da-en": "indirect question (Ez dakit nor den, I don't know who he or she is)"
+    "zara-en": "indirect question (Ez dakit nor zaren, I don't know who you are)"
+    "dadi-la": "that, with the subjunctive (Hona etor dadila esango diot, I will tell him to come here)"
+    "deza-la": "let him or her (Berak jan dezala!, Let him eat it!)"
+  notes: "To report a statement Basque adds -(e)la (that) to the verb of the reported clause, and to report a question it adds -(e)n: Nor da? (Who is he?) becomes Ez dakit nor den (I don't know who he is). The verb forms and sentences in the glosses come from Wikipedia's page on Basque verbs and from the entries for -la and -n in Wiktionary. Wiktionary lists the subjunctive forms of izan with -la (dadila, nadila), which are used for commands reported or wished for."

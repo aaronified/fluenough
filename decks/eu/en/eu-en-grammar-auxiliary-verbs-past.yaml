@@ -1,0 +1,24 @@
+schema: 1
+id: "eu-en-grammar-auxiliary-verbs-past"
+kind: "layer"
+core: "eu-grammar-auxiliary-verbs-past"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque auxiliaries, past"
+license: "CC-BY-SA-4.0"
+description: "The past of the two auxiliaries, izan (to be) and edun (to have), in all seven persons. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque auxiliaries, past"
+  slot_name: "person"
+  slots:
+    "ni / nik": "I (ni; nik with a transitive verb)"
+    "hi / hik": "you, informal (hi; hik)"
+    "hura / hark": "he, she, it (hura; hark)"
+    "gu / guk": "we (gu; guk)"
+    "zu / zuk": "you, formal singular (zu; zuk)"
+    "zuek": "you, plural (zuek)"
+    "haiek": "they (haiek)"
+  entries:
+    "izan": "to be (the auxiliary of intransitive verbs)"
+    "edun": "to have (the auxiliary of transitive verbs; Wiktionary writes it *edun)"
+  notes: "The past of the auxiliaries: izan gives nintzen, hintzen, zen, ginen, zinen, zineten, ziren, and edun gives nuen, huen, zuen, genuen, zenuen, zenuten, zuten. They go after the participle just as the present ones do. The izan forms are copied from Wiktionary's table; the edun forms are assembled from the morphemes in Wikipedia's table (n-u-en, h-u-en, z-u-en, gen-u-en, zen-u-en, zen-u-te-n, z-u-te-n), and each has a Wiktionary entry."

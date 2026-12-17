@@ -1,0 +1,25 @@
+schema: 1
+id: "eu-en-grammar-relative-clauses"
+kind: "layer"
+core: "eu-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque verbs with -n: relative clauses"
+license: "CC-BY-SA-4.0"
+description: "The forms with -n that Wiktionary lists for egon, joan and etorri, the verb form used in relative clauses and indirect questions. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque verbs with -n"
+  slot_name: "person"
+  slots:
+    "ni / nik": "I (ni; nik with a transitive verb)"
+    "hi / hik": "you, informal (hi; hik)"
+    "hura / hark": "he, she, it (hura; hark)"
+    "gu / guk": "we (gu; guk)"
+    "zu / zuk": "you, formal singular (zu; zuk)"
+    "zuek": "you, plural (zuek)"
+    "haiek": "they (haiek)"
+  entries:
+    "egon": "to be; to exist"
+    "joan": "to go"
+    "etorri": "to come"
+  notes: "A verb form ending in -(e)n turns a clause into a relative clause, a clause that describes a noun: Hor dabil gizona (The man is walking there) becomes Hor dabilen gizona nire aita da (The man who is walking there is my father). The same -n makes an indirect question: Nor da? (Who is he?) becomes Ez dakit nor den (I don't know who he is). Wiktionary lists the forms of egon, joan and etorri with -n in its present subjunctive row; Wikipedia's page on Basque verbs shows how -(e)n is used. Forms are copied from Wiktionary; the examples are from Wikipedia."

@@ -1,0 +1,33 @@
+schema: 1
+id: "eu-en-grammar-present-tense"
+kind: "layer"
+core: "eu-grammar-present-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque present tense"
+license: "CC-BY-SA-4.0"
+description: "The one-word present tense of verbs the course teaches, in all seven persons; the verbs without a row here use a participle with an auxiliary. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque present tense"
+  slot_name: "person"
+  slots:
+    "ni / nik": "I (ni; nik with a transitive verb)"
+    "hi / hik": "you, informal (hi; hik)"
+    "hura / hark": "he, she, it (hura; hark)"
+    "gu / guk": "we (gu; guk)"
+    "zu / zuk": "you, formal singular (zu; zuk)"
+    "zuek": "you, plural (zuek)"
+    "haiek": "they (haiek)"
+  entries:
+    "joan": "to go"
+    "etorri": "to come"
+    "jakin": "to know (with a thing as its object)"
+    "eduki": "to have; to keep (with a thing as its object)"
+    "ikusi": "to see (with a thing as its object)"
+    "egin": "to do (with a thing as its object)"
+    "ekarri": "to bring (with a thing as its object)"
+    "eraman": "to carry; to take (with a thing as its object)"
+    "ezagutu": "to know; to meet (with a thing as its object)"
+    "entzun": "to hear; to listen (with a thing as its object)"
+    "erabili": "to use (with a thing as its object)"
+  notes: "Only some Basque verbs have a present tense in one word, such as joan (noa, hoa, doa, goaz, zoaz, zoazte, doaz) and etorri (nator, hator, dator, gatoz, zatoz, zatozte, datoz). Most verbs use the imperfect participle with an auxiliary instead (ikusten dut, from Wikipedia's page on Basque verbs). Ni, hi, hura, gu, zu, zuek and haiek are the people of an intransitive verb; with a transitive verb the doer is in the ergative (nik, hik, hark, guk, zuk, zuek, haiek) and the forms shown have a single thing as the object. The verb stem can change: etorri gives nator, eduki gives daukat, ikusi gives dakusat, jakin gives dakit. Forms are copied from Wiktionary's Basque conjugation tables."
