@@ -161,3 +161,5 @@ Doubts about the course as a whole (not rows, as the README says):
 | ps-9040 | grammar-ergative-agreement-sentences | reading | dədə, ehtiyāti and rāmanźta are read from the spelling, no entry read | PS-C-GRAMMAR | 2026-12-17 |
 | ps-9050 | grammar-participles-sentences | reading | niwə́lay and wo are read from the spelling; the name is read samī | PS-C-GRAMMAR | 2026-12-17 |
 | ps-9051 | grammar-participles-sentences | reading | hiś, məx and lidə́lay are read from the spelling, no entry read | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9050 | grammar-participles-sentences | word | the Tatoeba text writes وهغه joined; it is read wə haġə́ with no entry for the و, so the gloss only says that | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9040 | grammar-ergative-agreement-sentences | word | دده is the oblique of he written joined; the second də is read from the spelling, no entry read | PS-C-GRAMMAR | 2026-12-17 |
