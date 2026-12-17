@@ -1,0 +1,37 @@
+schema: 1
+id: "fa-en-grammar-simple-past"
+kind: "layer"
+core: "fa-grammar-simple-past"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The simple past: the past stem and the endings"
+license: "CC-BY-SA-4.0"
+description: "The simple past (past simple) of sixteen verbs for six persons, copied from the Wiktionary conjugation tables. Every form is the past stem plus -am, -i, nothing, -im, -id, -and. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The simple past: the past stem and the endings"
+  slot_name: "person"
+  slots:
+    "1sg": "I (من (man))"
+    "2sg": "you, one person (تو (to))"
+    "3sg": "he, she, it (او (u))"
+    "1pl": "we (ما (mâ))"
+    "2pl": "you, many people or polite (شما (šomâ))"
+    "3pl": "they (آنها (ânhâ))"
+  entries:
+    "kardan": "to do; to make"
+    "xordan": "to eat; to have (food, tea)"
+    "didan": "to see"
+    "goftan": "to say"
+    "xandan": "to read; to sing"
+    "neveshtan": "to write"
+    "kharidan": "to buy"
+    "khabidan": "to sleep"
+    "raftan": "to go"
+    "fahmidan": "to understand"
+    "khastan": "to want"
+    "danestan": "to know"
+    "amadan": "to come; to arrive"
+    "gereftan": "to take; to get"
+    "avardan": "to bring"
+    "shodan": "to become"
+  notes: "The simple past is made of the past stem, which is the infinitive without -an, and the personal endings -am, -i, no ending, -im, -id, -and (English Wikipedia, Persian verbs). There is no ending in the third person singular, so کرد (kard) is the past stem itself. The stress goes on the syllable before the ending, kárdam, geréftam (Wikipedia); in a compound verb it goes on the word before the verb, kâr kardam. The negative is made with na-, which carries the stress: nákardam, I did not do it (Wikipedia). Prefixing می (mi-) to the simple past gives the imperfect, mikardam, I was doing, used to do (Wikipedia). Besides its ordinary meaning the simple past is used for what has just happened: havâpeymâ be zamin nešast, the plane has just landed (Wikipedia). Forms and their romanisation are those of the Wiktionary tables; the stress marks follow the rule above. Not every verb here is a card of the course yet: the lemmas are the ones of the present-tense unit plus آمدن (âmadan), گرفتن (gereftan), آوردن (âvardan) and شدن (šodan)."

@@ -1,0 +1,87 @@
+# Sentences for the grammar topic relative-clauses. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-relative-clauses-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #2174759, #3793541, #3853903, #4294134, #8798437, #3853895, #699323; English sentence ids #465974, #3791668, #3852973, #4290371, #3914546, #3853687, #14136663. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8079"
+    target: "کاری که او کرد، اشتباه نبود."
+    reading: "kâri ke u kard, eštebâh nábud."
+    ipa: "kɒːˈɾi ke u kæɾd eʃteˈbɒːh ˈnæbud"
+    phonetic: "[kʰɒːˈɾi cʰe ʔu cʰæɾd ʔeʃteˈbɒːh ˈnæbud]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2174759" }
+    bases: [{ word: "کاری", ref: "fa-0412" }, { word: "که", base: "که", reading: "ke" }, { word: "او", ref: "fa-0105" }, { word: "کرد", base: "کردن", reading: "kardan" }, { word: "اشتباه", ref: "fa-1311" }, { word: "نبود", base: "بودن", reading: "budan" }]
+  - id: "fa-8080"
+    target: "کاری که کرده است را دوست ندارم."
+    reading: "kâri ke kardé ast râ dust nádâram."
+    ipa: "kɒːˈɾi ke kæɾˈde æst ɾɒː dust ˈnædɒːɾæm"
+    phonetic: "[kʰɒːˈɾi cʰe cʰæɾˈde ʔæst rɒː dust ˈnædɒːɾæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3793541" }
+    bases: [{ word: "کاری", ref: "fa-0412" }, { word: "که", base: "که", reading: "ke" }, { word: "کرده", base: "کردن", reading: "kardan" }, { word: "است", base: "بودن", reading: "budan" }, { word: "را", base: "را", reading: "râ" }, { word: "دوست", ref: "fa-1383" }, { word: "ندارم", ref: "fa-1672" }]
+  - id: "fa-8081"
+    target: "از چیزی که انجام داده‌ام راضی نیستم."
+    reading: "az čizi ke anjâm dâdám râzi nistam."
+    ipa: "æz tʃiˈzi ke ænˈdʒɒːm dɒːˈdæm ɾɒːˈzi ˈnistæm"
+    phonetic: "[ʔæz tʃʰiˈzi cʰe ʔænˈdʒɒːm dɒːˈdæm rɒːˈzi ˈnistæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3853903" }
+    bases: [{ word: "از", base: "از", reading: "az" }, { word: "چیزی", ref: "fa-1376" }, { word: "که", base: "که", reading: "ke" }, { word: "انجام", base: "انجام", reading: "anjâm" }, { word: "داده‌ام", ref: "fa-1659" }, { word: "راضی", base: "راضی", reading: "râzi" }, { word: "نیستم", base: "بودن", reading: "budan" }]
+  - id: "fa-8082"
+    target: "همه چیزی که دارم یک کتاب است."
+    reading: "hame čizi ke dâram yek ketâb ast."
+    ipa: "hæˈme tʃiˈzi ke dɒːˈɾæm jek keˈtɒːb æst"
+    phonetic: "[hæˈme tʃʰiˈzi cʰe dɒːˈɾæm jec cʰeˈtʰɒːb ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4294134" }
+    bases: [{ word: "همه", ref: "fa-1400" }, { word: "چیزی", ref: "fa-1376" }, { word: "که", base: "که", reading: "ke" }, { word: "دارم", ref: "fa-1672" }, { word: "یک", ref: "fa-0108" }, { word: "کتاب", ref: "fa-2771" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8083"
+    target: "کسی نبود که بخواهد به من آسیب بزند."
+    reading: "kasi nábud ke béxâhad be man âsib bézanad."
+    ipa: "kæˈsi ˈnæbud ke ˈbexɒːhæd be mæn ɒːˈsib ˈbezænæd"
+    phonetic: "[cʰæˈsi ˈnæbud cʰe ˈbexɒːhæd be mæn ʔɒːˈsib ˈbezænæd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8798437" }
+    bases: [{ word: "کسی", ref: "fa-1374" }, { word: "نبود", base: "بودن", reading: "budan" }, { word: "که", base: "که", reading: "ke" }, { word: "بخواهد", ref: "fa-1671" }, { word: "به", base: "به", reading: "be" }, { word: "من", ref: "fa-0103" }, { word: "آسیب", base: "آسیب", reading: "âsib" }, { word: "بزند", base: "زدن", reading: "zadan" }]
+  - id: "fa-8084"
+    target: "تام کسی است که به من گفت چه کار کنم."
+    reading: "tâm kasi ast ke be man goft če kâr kònam."
+    ipa: "tɒːm kæˈsi æst ke be mæn ɡoft tʃe kɒːɾ konæm"
+    phonetic: "[tʰɒːm cʰæˈsi ʔæst cʰe be mæn ɡoft tʃʰe kʰɒːɾ kʰonæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3853895" }
+    bases: [{ word: "تام", base: "تام", reading: "tâm" }, { word: "کسی", ref: "fa-1374" }, { word: "است", base: "بودن", reading: "budan" }, { word: "که", base: "که", reading: "ke" }, { word: "به", base: "به", reading: "be" }, { word: "من", ref: "fa-0103" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "چه", ref: "fa-0128" }, { word: "کار", ref: "fa-0412" }, { word: "کنم", base: "کردن", reading: "kardan" }]
+  - id: "fa-8085"
+    target: "چیزی را که او گفت، دروغ است."
+    reading: "čizi râ ke u goft, doruq ast."
+    ipa: "tʃiˈzi ɾɒː ke u ɡoft doˈɾuɢ æst"
+    phonetic: "[tʃʰiˈzi rɒː cʰe ʔu ɡoft doˈɾuɢ ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/699323" }
+    bases: [{ word: "چیزی", ref: "fa-1376" }, { word: "را", base: "را", reading: "râ" }, { word: "که", base: "که", reading: "ke" }, { word: "او", ref: "fa-0105" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "دروغ", base: "دروغ", reading: "doruq" }, { word: "است", base: "بودن", reading: "budan" }]

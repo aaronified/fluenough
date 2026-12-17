@@ -1,0 +1,131 @@
+# Sentences for the grammar topic subjunctive. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-subjunctive-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #3498168, #3856435, #3808557, #3808563, #4294150, #3406186, #3800613, #809595, #1808494, #893695, #3856422; English sentence ids #2975078, #1887384, #3808556, #3808562, #4288348, #2954635, #1763796, #21956, #1799601, #354494, #3856386. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8022"
+    target: "می‌خواهم به تهران بروم."
+    reading: "míxâham be tehrân béravam."
+    ipa: "ˈmixɒːhæm be tehˈɾɒːn ˈbeɾævæm"
+    phonetic: "[ˈmixɒːhæm be tʰehˈɾɒːn ˈbeɾæʋæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3498168" }
+    bases: [{ word: "می‌خواهم", ref: "fa-1671" }, { word: "به", base: "به", reading: "be" }, { word: "تهران", base: "تهران", reading: "tehrân" }, { word: "بروم", ref: "fa-1652" }]
+  - id: "fa-8023"
+    target: "باید بروم."
+    reading: "bâyad béravam."
+    ipa: "bɒːˈjæd ˈbeɾævæm"
+    phonetic: "[bɒːˈjæd ˈbeɾæʋæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3856435" }
+    bases: [{ word: "باید", base: "باید", reading: "bâyad" }, { word: "بروم", ref: "fa-1652" }]
+  - id: "fa-8024"
+    target: "می‌خواهم فارسی یاد بگیرم."
+    reading: "míxâham fârsi yâd bégiram."
+    ipa: "ˈmixɒːhæm fɒːɾˈsi jɒːd ˈbeɡiɾæm"
+    phonetic: "[ˈmixɒːhæm fɒːɾˈsi jɒːd ˈbeɟiɾæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3808557" }
+    bases: [{ word: "می‌خواهم", ref: "fa-1671" }, { word: "فارسی", base: "فارسی", reading: "fârsi" }, { word: "یاد", base: "یاد", reading: "yâd" }, { word: "بگیرم", ref: "fa-1660" }]
+  - id: "fa-8025"
+    target: "آیا می‌خواهید فارسی یاد بگیرید؟"
+    reading: "âyâ míxâhid fârsi yâd bégirid?"
+    ipa: "ɒːˈjɒː ˈmixɒːhid fɒːɾˈsi jɒːd ˈbeɡiɾid"
+    phonetic: "[ʔɒːˈjɒː ˈmixɒːhid fɒːɾˈsi jɒːd ˈbeɟiɾid]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3808563" }
+    bases: [{ word: "آیا", ref: "fa-1306" }, { word: "می‌خواهید", ref: "fa-1671" }, { word: "فارسی", base: "فارسی", reading: "fârsi" }, { word: "یاد", base: "یاد", reading: "yâd" }, { word: "بگیرید", ref: "fa-1660" }]
+  - id: "fa-8026"
+    target: "میخواهم این ژاکت را بخرم."
+    reading: "míxâham in žâket râ béxaram."
+    ipa: "ˈmixɒːhæm in ʒɒːˈket ɾɒː ˈbexæɾæm"
+    phonetic: "[ˈmixɒːhæm ʔin ʒɒːˈcʰet rɒː ˈbexæɾæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4294150" }
+    bases: [{ word: "میخواهم", ref: "fa-1671" }, { word: "این", ref: "fa-1372" }, { word: "ژاکت", ref: "fa-0402" }, { word: "را", base: "را", reading: "râ" }, { word: "بخرم", ref: "fa-1666" }]
+  - id: "fa-8027"
+    target: "تو باید به خانه بروی."
+    reading: "to bâyad be xâne béravi."
+    ipa: "to bɒːˈjæd be xɒːˈne ˈbeɾævi"
+    phonetic: "[tʰo bɒːˈjæd be xɒːˈne ˈbeɾæʋi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3406186" }
+    bases: [{ word: "تو", ref: "fa-0104" }, { word: "باید", base: "باید", reading: "bâyad" }, { word: "به", base: "به", reading: "be" }, { word: "خانه", ref: "fa-0121" }, { word: "بروی", ref: "fa-1652" }]
+  - id: "fa-8028"
+    target: "آیا می‌خواهی به آلمان بروی؟"
+    reading: "âyâ míxâhi be âlmân béravi?"
+    ipa: "ɒːˈjɒː ˈmixɒːhi be ɒːlˈmɒːn ˈbeɾævi"
+    phonetic: "[ʔɒːˈjɒː ˈmixɒːhi be ʔɒːlˈmɒːn ˈbeɾæʋi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3800613" }
+    bases: [{ word: "آیا", ref: "fa-1306" }, { word: "می‌خواهی", ref: "fa-1671" }, { word: "به", base: "به", reading: "be" }, { word: "آلمان", base: "آلمان", reading: "âlmân" }, { word: "بروی", ref: "fa-1652" }]
+  - id: "fa-8029"
+    target: "باید آنها را از خارج بخریم."
+    reading: "bâyad ânhâ râ az xârej béxarim."
+    ipa: "bɒːˈjæd ɒːnˈhɒː ɾɒː æz xɒːˈɾedʒ ˈbexæɾim"
+    phonetic: "[bɒːˈjæd ʔɒːnˈhɒː rɒː ʔæz xɒːˈɾedʒ ˈbexæɾim]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/809595" }
+    bases: [{ word: "باید", base: "باید", reading: "bâyad" }, { word: "آنها", ref: "fa-0107" }, { word: "را", base: "را", reading: "râ" }, { word: "از", base: "از", reading: "az" }, { word: "خارج", base: "خارج", reading: "xârej" }, { word: "بخریم", ref: "fa-1666" }]
+  - id: "fa-8030"
+    target: "من باید بدانم."
+    reading: "man bâyad bédânam."
+    ipa: "mæn bɒːˈjæd ˈbedɒːnæm"
+    phonetic: "[mæn bɒːˈjæd ˈbedɒːnæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1808494" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "باید", base: "باید", reading: "bâyad" }, { word: "بدانم", base: "دانستن", reading: "dânestan" }]
+  - id: "fa-8031"
+    target: "فراموش کردم از او بپرسم."
+    reading: "farâmuš kárdam az u béporsam."
+    ipa: "fæɾɒːˈmuʃ ˈkæɾdæm æz u ˈbepoɾsæm"
+    phonetic: "[fæɾɒːˈmuʃ ˈcʰæɾdæm ʔæz ʔu ˈbepoɾsæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/893695" }
+    bases: [{ word: "فراموش", base: "فراموش", reading: "farâmuš" }, { word: "کردم", base: "کردن", reading: "kardan" }, { word: "از", base: "از", reading: "az" }, { word: "او", ref: "fa-0105" }, { word: "بپرسم", base: "پرسیدن", reading: "porsidan" }]
+  - id: "fa-8032"
+    target: "پیشنهاد می‌کنم با قطار بروی."
+    reading: "pišnehâd míkonam bâ qatâr béravi."
+    ipa: "piʃneˈhɒːd ˈmikonæm bɒː ɢæˈtɒːɾ ˈbeɾævi"
+    phonetic: "[pʰiʃneˈhɒːd ˈmikonæm bɒː ɢæˈtʰɒːɾ ˈbeɾæʋi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3856422" }
+    bases: [{ word: "پیشنهاد", base: "پیشنهاد", reading: "pišnehâd" }, { word: "می‌کنم", base: "کردن", reading: "kardan" }, { word: "با", base: "با", reading: "bâ" }, { word: "قطار", ref: "fa-2564" }, { word: "بروی", ref: "fa-1652" }]

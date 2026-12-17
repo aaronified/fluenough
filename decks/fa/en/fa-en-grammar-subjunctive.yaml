@@ -1,0 +1,37 @@
+schema: 1
+id: "fa-en-grammar-subjunctive"
+kind: "layer"
+core: "fa-grammar-subjunctive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The present subjunctive: be- and the present stem"
+license: "CC-BY-SA-4.0"
+description: "The present subjunctive of sixteen verbs for six persons, copied from the Wiktionary conjugation tables: be- (or bo-), the present stem and the endings -am, -i, -ad, -im, -id, -and. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The present subjunctive: be- and the present stem"
+  slot_name: "person"
+  slots:
+    "1sg": "I (من (man))"
+    "2sg": "you, one person (تو (to))"
+    "3sg": "he, she, it (او (u))"
+    "1pl": "we (ما (mâ))"
+    "2pl": "you, many people or polite (شما (šomâ))"
+    "3pl": "they (آنها (ânhâ))"
+  entries:
+    "kardan": "to do; to make"
+    "xordan": "to eat; to have (food, tea)"
+    "didan": "to see"
+    "goftan": "to say"
+    "xandan": "to read; to sing"
+    "neveshtan": "to write"
+    "kharidan": "to buy"
+    "khabidan": "to sleep"
+    "raftan": "to go"
+    "fahmidan": "to understand"
+    "khastan": "to want"
+    "danestan": "to know"
+    "amadan": "to come; to arrive"
+    "gereftan": "to take; to get"
+    "avardan": "to bring"
+    "shodan": "to become"
+  notes: "The present subjunctive is formed by prefixing بـ (be-) to the present stem with the personal endings, benevisam, that I may write. When the verb has the vowel o the prefix changes to bo-: bokonam, that I do (English Wikipedia, Persian verbs). As part of a compound verb the prefix be- is sometimes left out, če kâr konam? what am I to do? The negative also lacks be-: nakonam, that I not do. The present subjunctive of بودن (budan), to be, is باشم (bâšam), with the same endings (Wikipedia). It is very common in Persian and is used whenever it is uncertain whether an event will take place or a situation is true: šâyad beravam, maybe I will go; momken ast ke biyâyad, it is possible that he will come; agar beravam, midavam, if I go, I will run; omid ast ke hâl-et xub bâšad, I hope you are well (Wikipedia). It is used after qabl az inke, before; tâ, until and so that; and instead of an infinitive after verbs such as 'I want', 'I can', 'I must': bâyad beravam, I must go (Wikipedia). The unit's romanisations are those of the Wiktionary tables."

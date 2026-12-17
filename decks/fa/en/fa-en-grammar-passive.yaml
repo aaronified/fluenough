@@ -1,0 +1,31 @@
+schema: 1
+id: "fa-en-grammar-passive"
+kind: "layer"
+core: "fa-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive: the participle and شدن (šodan)"
+license: "CC-BY-SA-4.0"
+description: "The passive of twelve transitive verbs in the third person singular: the past participle of the verb and a tense of شدن (šodan), copied from the Wiktionary tables. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The passive: the participle and شدن (šodan)"
+  slot_name: "tense"
+  slots:
+    "past": "it was done (past: participle + شد (šod))"
+    "present": "it is done (present: participle + می‌شود (mišavad))"
+    "future": "it will be done (future: participle + خواهد شد (xâhad šod))"
+    "perfect": "it has been done (perfect: participle + شده است (šodé ast))"
+  entries:
+    "neveshtan": "to write"
+    "xandan": "to read; to sing"
+    "xordan": "to eat; to have (food, tea)"
+    "didan": "to see"
+    "kharidan": "to buy"
+    "goftan": "to say"
+    "gereftan": "to take; to get"
+    "avardan": "to bring"
+    "kardan": "to do; to make"
+    "fahmidan": "to understand"
+    "khastan": "to want"
+    "danestan": "to know"
+  notes: "Transitive verbs in Persian are made passive by adding different tenses of the verb شدن (šodan), to become, to the perfect (past) participle: nâme nevešte (na)šode ast, the letter has (not) been written; nâme nevešte xâhad šod, the letter will be written (English Wikipedia, Persian verbs). In the subjunctive the prefix be- is usually left out: nâme bâyad nevešte šavad, the letter must be written. In compound verbs the light verb کردن (kardan) is simply replaced with شدن (šodan): from čâp kardan, to print, čâp šodan is made, âgahi diruz čâp šod, the notice was printed yesterday (Wikipedia). The participle is the verb's past stem plus -e, copied from each verb's Wiktionary table, and the forms of شدن (šodan) are those of its table in the third person singular. Only the third person is shown, because a passive sentence has a thing as its subject. The English glosses name the active verbs."

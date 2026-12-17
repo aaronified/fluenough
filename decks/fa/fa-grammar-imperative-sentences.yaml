@@ -1,0 +1,120 @@
+# Sentences for the grammar topic imperative. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-imperative-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #888365, #563977, #1128846, #1128868, #2586026, #1818285, #866470, #705471, #773705, #4156998; English sentence ids #405379, #449158, #434458, #2649248, #6746662, #321441, #434344, #434796, #268171, #3906093. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8033"
+    target: "در را ببند."
+    reading: "dar râ béband."
+    ipa: "dæɾ ɾɒː ˈbebænd"
+    phonetic: "[dæɾ rɒː ˈbebænd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/888365" }
+    bases: [{ word: "در", ref: "fa-2855" }, { word: "را", base: "را", reading: "râ" }, { word: "ببند", ref: "fa-1663" }]
+  - id: "fa-8034"
+    target: "مستقیم برو."
+    reading: "mostaqim bóro."
+    ipa: "mostæˈɢim ˈboɾo"
+    phonetic: "[mostæˈɢim ˈboɾo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/563977" }
+    bases: [{ word: "مستقیم", base: "مستقیم", reading: "mostaqim" }, { word: "برو", ref: "fa-1652" }]
+  - id: "fa-8035"
+    target: "با من بیا."
+    reading: "bâ man bíyâ."
+    ipa: "bɒː mæn ˈbijɒː"
+    phonetic: "[bɒː mæn ˈbijɒː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1128846" }
+    bases: [{ word: "با", base: "با", reading: "bâ" }, { word: "من", ref: "fa-0103" }, { word: "بیا", ref: "fa-1651" }]
+  - id: "fa-8036"
+    target: "با من حرف بزن."
+    reading: "bâ man harf bézan."
+    ipa: "bɒː mæn hæɾf ˈbezæn"
+    phonetic: "[bɒː mæn hæɾf ˈbezæn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1128868" }
+    bases: [{ word: "با", base: "با", reading: "bâ" }, { word: "من", ref: "fa-0103" }, { word: "حرف", base: "حرف", reading: "harf" }, { word: "بزن", base: "زدن", reading: "zadan" }]
+  - id: "fa-8037"
+    target: "آب بنوش."
+    reading: "âb bénuš."
+    ipa: "ɒːb ˈbenuʃ"
+    phonetic: "[ʔɒːb ˈbenuʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2586026" }
+    bases: [{ word: "آب", ref: "fa-0118" }, { word: "بنوش", ref: "fa-1676" }]
+  - id: "fa-8038"
+    target: "به من حقیقت را بگو."
+    reading: "be man haqiqat râ bégu."
+    ipa: "be mæn hæɢiˈɢæt ɾɒː ˈbeɡu"
+    phonetic: "[be mæn hæʁiˈɢæt rɒː ˈbeɡu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1818285" }
+    bases: [{ word: "به", base: "به", reading: "be" }, { word: "من", ref: "fa-0103" }, { word: "حقیقت", base: "حقیقت", reading: "haqiqat" }, { word: "را", base: "را", reading: "râ" }, { word: "بگو", base: "گفتن", reading: "goftan" }]
+  - id: "fa-8039"
+    target: "به من زنگ بزن!"
+    reading: "be man zang bézan!"
+    ipa: "be mæn zænɡ ˈbezæn"
+    phonetic: "[be mæn zæŋɟ ˈbezæn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/866470" }
+    bases: [{ word: "به", base: "به", reading: "be" }, { word: "من", ref: "fa-0103" }, { word: "زنگ", base: "زنگ", reading: "zang" }, { word: "بزن", base: "زدن", reading: "zadan" }]
+  - id: "fa-8040"
+    target: "به اتاق نشیمن برو."
+    reading: "be otâq-e nešiman bóro."
+    ipa: "be oˈtɒːɢe neʃiˈmæn ˈboɾo"
+    phonetic: "[be ʔoˈtʰɒːʁe neʃiˈmæn ˈboɾo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/705471" }
+    bases: [{ word: "به", base: "به", reading: "be" }, { word: "اتاق", ref: "fa-2840" }, { word: "نشیمن", base: "نشیمن", reading: "nešiman" }, { word: "برو", ref: "fa-1652" }]
+  - id: "fa-8041"
+    target: "لطفاً به آتش‌نشانی زنگ بزنید."
+    reading: "lotfan be âtašnešâni zang bézanid."
+    ipa: "lotˈfæn be ɒːtæʃneʃɒːˈni zænɡ ˈbezænid"
+    phonetic: "[lotˈfæn be ʔɒːtæʃneʃɒːˈni zæŋɟ ˈbezænid]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773705" }
+    bases: [{ word: "لطفاً", ref: "fa-0006" }, { word: "به", base: "به", reading: "be" }, { word: "آتش‌نشانی", ref: "fa-2745" }, { word: "زنگ", base: "زنگ", reading: "zang" }, { word: "بزنید", base: "زدن", reading: "zadan" }]
+  - id: "fa-8042"
+    target: "با او حرف بزن."
+    reading: "bâ u harf bézan."
+    ipa: "bɒː u hæɾf ˈbezæn"
+    phonetic: "[bɒː ʔu hæɾf ˈbezæn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4156998" }
+    bases: [{ word: "با", base: "با", reading: "bâ" }, { word: "او", ref: "fa-0105" }, { word: "حرف", base: "حرف", reading: "harf" }, { word: "بزن", base: "زدن", reading: "zadan" }]

@@ -1,0 +1,120 @@
+# Sentences for the grammar topic compound-verbs. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-compound-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #794918, #756328, #1558405, #778461, #654667, #1903695, #554317, #1569558, #907859, #1082890; English sentence ids #243290, #490881, #1042230, #261881, #19810, #2438, #1485, #290973, #22880, #1085076. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8069"
+    target: "شما را پیدا کردم."
+    reading: "šomâ râ peydâ kàrdam."
+    ipa: "ʃoˈmɒː ɾɒː pejˈdɒː kæɾdæm"
+    phonetic: "[ʃoˈmɒː rɒː pʰejˈdɒː cʰæɾdæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/794918" }
+    bases: [{ word: "شما", ref: "fa-1370" }, { word: "را", base: "را", reading: "râ" }, { word: "پیدا", base: "پیدا", reading: "peydâ" }, { word: "کردم", base: "کردن", reading: "kardan" }]
+  - id: "fa-8070"
+    target: "نام او را فراموش کردم."
+    reading: "nâm-e u râ farâmuš kàrdam."
+    ipa: "ˈnɒːme u ɾɒː fæɾɒːˈmuʃ kæɾdæm"
+    phonetic: "[ˈnɒːme ʔu rɒː fæɾɒːˈmuʃ cʰæɾdæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/756328" }
+    bases: [{ word: "نام", ref: "fa-0122" }, { word: "او", ref: "fa-0105" }, { word: "را", base: "را", reading: "râ" }, { word: "فراموش", base: "فراموش", reading: "farâmuš" }, { word: "کردم", base: "کردن", reading: "kardan" }]
+  - id: "fa-8071"
+    target: "ما همزمان شروع کردیم."
+    reading: "mâ hamzamân šoru' kàrdim."
+    ipa: "mɒː hæmzæˈmɒːn ʃoˈɾuʔ kæɾdim"
+    phonetic: "[mɒː hæmzæˈmɒːn ʃoˈɾuʔ cʰæɾdim]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1558405" }
+    bases: [{ word: "ما", ref: "fa-0106" }, { word: "همزمان", base: "همزمان", reading: "hamzamân" }, { word: "شروع", base: "شروع", reading: "šoru'" }, { word: "کردیم", base: "کردن", reading: "kardan" }]
+  - id: "fa-8072"
+    target: "من از خواب بیدار شدم."
+    reading: "man az xâb bidâr šòdam."
+    ipa: "mæn æz xɒːb biˈdɒːɾ ʃodæm"
+    phonetic: "[mæn ʔæz xɒːb biˈdɒːɾ ʃodæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/778461" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "از", base: "از", reading: "az" }, { word: "خواب", ref: "fa-0410" }, { word: "بیدار", base: "بیدار", reading: "bidâr" }, { word: "شدم", base: "شدن", reading: "šodan" }]
+  - id: "fa-8073"
+    target: "تعطیلات خیلی زود تمام شد."
+    reading: "ta'tilât xeyli zud tamâm šòd."
+    ipa: "tæʔtiˈlɒːt xejˈli zud tæˈmɒːm ʃod"
+    phonetic: "[tʰæʔtiˈlɒːt xejˈli zud tʰæˈmɒːm ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/654667" }
+    bases: [{ word: "تعطیلات", base: "تعطیلات", reading: "ta'tilât" }, { word: "خیلی", ref: "fa-1720" }, { word: "زود", ref: "fa-1734" }, { word: "تمام", ref: "fa-1803" }, { word: "شد", base: "شدن", reading: "šodan" }]
+  - id: "fa-8074"
+    target: "فیلم ساعت دو شروع شد."
+    reading: "film sâ'at-e do šoru' šòd."
+    ipa: "film sɒːˈʔæte do ʃoˈɾuʔ ʃod"
+    phonetic: "[film sɒːˈʔæte do ʃoˈɾuʔ ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1903695" }
+    bases: [{ word: "فیلم", base: "فیلم", reading: "film" }, { word: "ساعت", ref: "fa-1930" }, { word: "دو", ref: "fa-0109" }, { word: "شروع", base: "شروع", reading: "šoru'" }, { word: "شد", base: "شدن", reading: "šodan" }]
+  - id: "fa-8075"
+    target: "یاد گرفتم که بدون او زندگی کنم."
+    reading: "yâd gèreftam ke bedun-e u zendegi kònam."
+    ipa: "jɒːd ɡeɾeftæm ke beˈdune u zendeˈɡi konæm"
+    phonetic: "[jɒːd ɟeɾeftæm cʰe beˈdune ʔu zendeˈɟi kʰonæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/554317" }
+    bases: [{ word: "یاد", base: "یاد", reading: "yâd" }, { word: "گرفتم", ref: "fa-1660" }, { word: "که", base: "که", reading: "ke" }, { word: "بدون", base: "بدون", reading: "bedun-e" }, { word: "او", ref: "fa-0105" }, { word: "زندگی", base: "زندگی", reading: "zendegi" }, { word: "کنم", base: "کردن", reading: "kardan" }]
+  - id: "fa-8076"
+    target: "تصمیم گرفت ماشین را بفروشد."
+    reading: "tasmim gèreft mâšin râ béforušad."
+    ipa: "tæsˈmim ɡeɾeft mɒːˈʃin ɾɒː ˈbefoɾuʃæd"
+    phonetic: "[tʰæsˈmim ɟeɾeft mɒːˈʃin rɒː ˈbefoɾuʃæd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1569558" }
+    bases: [{ word: "تصمیم", base: "تصمیم", reading: "tasmim" }, { word: "گرفت", ref: "fa-1660" }, { word: "ماشین", ref: "fa-2560" }, { word: "را", base: "را", reading: "râ" }, { word: "بفروشد", ref: "fa-1667" }]
+  - id: "fa-8077"
+    target: "ما با زبان اشاره صحبت کردیم."
+    reading: "mâ bâ zabân-e ešâre sohbat kàrdim."
+    ipa: "mɒː bɒː zæˈbɒːne eʃɒːˈɾe sohˈbæt kæɾdim"
+    phonetic: "[mɒː bɒː zæˈbɒːne ʔeʃɒːˈɾe sohˈbæt cʰæɾdim]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/907859" }
+    bases: [{ word: "ما", ref: "fa-0106" }, { word: "با", base: "با", reading: "bâ" }, { word: "زبان", ref: "fa-1586" }, { word: "اشاره", base: "اشاره", reading: "ešâre" }, { word: "صحبت", base: "صحبت", reading: "sohbat" }, { word: "کردیم", base: "کردن", reading: "kardan" }]
+  - id: "fa-8078"
+    target: "وقت شما تمام شد."
+    reading: "vaqt-e šomâ tamâm šòd."
+    ipa: "ˈvæɢte ʃoˈmɒː tæˈmɒːm ʃod"
+    phonetic: "[ˈʋæɢte ʃoˈmɒː tʰæˈmɒːm ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1082890" }
+    bases: [{ word: "وقت", ref: "fa-0411" }, { word: "شما", ref: "fa-1370" }, { word: "تمام", ref: "fa-1803" }, { word: "شد", base: "شدن", reading: "šodan" }]

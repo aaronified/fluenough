@@ -1,0 +1,109 @@
+# Sentences for the grammar topic comparison. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-comparison-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #506693, #726383, #1515577, #6843097, #7495841, #10180150, #10250158, #10774912, #719944; English sentence ids #506450, #663999, #237982, #240888, #6391487, #5211423, #706890, #10636453, #657165. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8052"
+    target: "چین بزرگتر از ژاپن است."
+    reading: "čin bozorg-tar az žâpon ast."
+    ipa: "tʃin bozoɾɡˈtæɾ æz ʒɒːˈpon æst"
+    phonetic: "[tʃʰin bozoɾɟˈtʰæɾ ʔæz ʒɒːˈpʰon ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/506693" }
+    bases: [{ word: "چین", base: "چین", reading: "čin" }, { word: "بزرگتر", ref: "fa-0124" }, { word: "از", base: "از", reading: "az" }, { word: "ژاپن", base: "ژاپن", reading: "žâpon" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8053"
+    target: "آهن از طلا مفیدتر است."
+    reading: "âhan az talâ mofid-tar ast."
+    ipa: "ɒːˈhæn æz tæˈlɒː mofidˈtæɾ æst"
+    phonetic: "[ʔɒːˈhæn ʔæz tʰæˈlɒː mofidˈtʰæɾ ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/726383" }
+    bases: [{ word: "آهن", ref: "fa-2798" }, { word: "از", base: "از", reading: "az" }, { word: "طلا", ref: "fa-0409" }, { word: "مفیدتر", base: "مفید", reading: "mofid" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8054"
+    target: "تجربه بهترین آموزگار است."
+    reading: "tajrebe behtarin âmuzgâr ast."
+    ipa: "tædʒɾeˈbe behtæˈɾin ɒːmuzˈɡɒːɾ æst"
+    phonetic: "[tʰædʒɾeˈbe behtæˈɾin ʔɒːmuzˈɡɒːɾ ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1515577" }
+    bases: [{ word: "تجربه", base: "تجربه", reading: "tajrebe" }, { word: "بهترین", ref: "fa-0123" }, { word: "آموزگار", base: "آموزگار", reading: "âmuzgâr" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8055"
+    target: "حمله بهترین دفاع است."
+    reading: "hamle behtarin defâ' ast."
+    ipa: "hæmˈle behtæˈɾin deˈfɒːʔ æst"
+    phonetic: "[hæmˈle behtæˈɾin deˈfɒːʔ ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6843097" }
+    bases: [{ word: "حمله", base: "حمله", reading: "hamle" }, { word: "بهترین", ref: "fa-0123" }, { word: "دفاع", base: "دفاع", reading: "defâ'" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8056"
+    target: "خریدن بهتر از قرض گرفتن است."
+    reading: "xaridan behtar az qarz gereftan ast."
+    ipa: "xæɾiˈdæn behˈtæɾ æz ɢæɾz ɡeɾefˈtæn æst"
+    phonetic: "[xæɾiˈdæn behˈtʰæɾ ʔæz ɢæɾz ɟeɾefˈtʰæn ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7495841" }
+    bases: [{ word: "خریدن", ref: "fa-1666" }, { word: "بهتر", ref: "fa-0123" }, { word: "از", base: "از", reading: "az" }, { word: "قرض", base: "قرض", reading: "qarz" }, { word: "گرفتن", ref: "fa-1660" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8057"
+    target: "مسیر مهمتر از مقصد است."
+    reading: "masir mohemm-tar az maqsad ast."
+    ipa: "mæˈsiɾ mohemmˈtæɾ æz mæɢˈsæd æst"
+    phonetic: "[mæˈsiɾ mohemːˈtʰæɾ ʔæz mæɢˈsæd ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10180150" }
+    bases: [{ word: "مسیر", ref: "fa-2494" }, { word: "مهمتر", ref: "fa-1892" }, { word: "از", base: "از", reading: "az" }, { word: "مقصد", base: "مقصد", reading: "maqsad" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8058"
+    target: "سلامتی بهتر از ثروت است."
+    reading: "salâmati behtar az servat ast."
+    ipa: "sælɒːmæˈti behˈtæɾ æz seɾˈvæt æst"
+    phonetic: "[sælɒːmæˈtʰi behˈtʰæɾ ʔæz seɾˈʋæt ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10250158" }
+    bases: [{ word: "سلامتی", base: "سلامتی", reading: "salâmati" }, { word: "بهتر", ref: "fa-0123" }, { word: "از", base: "از", reading: "az" }, { word: "ثروت", base: "ثروت", reading: "servat" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8059"
+    target: "گران‌ترین ادویه در جهان زعفران است."
+    reading: "gerân-tarin adviye dar jahân za'farân ast."
+    ipa: "ɡeɾɒːntæˈɾin ædviˈje dæɾ dʒæˈhɒːn zæʔfæˈɾɒːn æst"
+    phonetic: "[ɟeɾɒːntæˈɾin ʔædʋiˈje dæɾ dʒæˈhɒːn zæʔfæˈɾɒːn ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10774912" }
+    bases: [{ word: "گران‌ترین", ref: "fa-2356" }, { word: "ادویه", base: "ادویه", reading: "adviye" }, { word: "در", base: "در", reading: "dar" }, { word: "جهان", base: "جهان", reading: "jahân" }, { word: "زعفران", ref: "fa-2332" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8060"
+    target: "کتاب بهترین دوست من است."
+    reading: "ketâb behtarin dust-e man ast."
+    ipa: "keˈtɒːb behtæˈɾin ˈduste mæn æst"
+    phonetic: "[cʰeˈtʰɒːb behtæˈɾin ˈduste mæn ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/719944" }
+    bases: [{ word: "کتاب", ref: "fa-2771" }, { word: "بهترین", ref: "fa-0123" }, { word: "دوست", ref: "fa-1383" }, { word: "من", ref: "fa-0103" }, { word: "است", base: "بودن", reading: "budan" }]

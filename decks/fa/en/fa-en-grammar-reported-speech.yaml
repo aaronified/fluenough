@@ -1,0 +1,27 @@
+schema: 1
+id: "fa-en-grammar-reported-speech"
+kind: "layer"
+core: "fa-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech: گفت که (goft ke)"
+license: "CC-BY-SA-4.0"
+description: "Ten real Tatoeba sentences of reported speech, each cut into the main clause with its verb of saying and the reported clause from که (ke). Not yet checked by a Persian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reported speech: گفت که (goft ke)"
+  slot_name: "part"
+  slots:
+    "main": "the verb of saying and its subject"
+    "reported": "what was said, from که (ke)"
+  entries:
+    "amadan": "He said he would come and he did come."
+    "amade-budan": "She said she's not ready to leave."
+    "inja-amadan": "He said he comes here every once in a while."
+    "laqv-shodan": "Tom told me that the trip was off."
+    "sholuq-budan": "Tom told me that he was very busy."
+    "khoshhal-budan": "Mary said that she's very happy."
+    "bazneshaste-budan": "Tom said that he's retired."
+    "motaassef-budan": "I said I'm sorry."
+    "kar-kardan": "Tom and Mary told me they were working."
+    "anjam-dadan": "He said he's done all of that."
+  notes: "A main clause precedes a subordinate clause, often introduced by که (ke), that: be man goft ke emrûz nemî âmad, he told me that he wasn't coming today (English Wikipedia, Persian grammar). In indirect sentences introduced by a past-tense verb, if the second verb refers to a situation at the same time as the main verb, or an event shortly to follow, the present tense is used in Persian; it does not change to the past as in English: migoft (ke) komunist ast, he said (that) he was a communist. If the second verb refers to an earlier time, one of the perfect constructions is common, and the pluperfect can be used if the fact is certain: fahmidam ke rafte bud Âlmân, I realised that he had been to Germany. If the second verb merely represents an idea, a wish or a possibility, the subjunctive is used: omidvâr-am ke zud biâyand, I hope they come soon (English Wikipedia, Persian verbs). Every row is a Tatoeba sentence cut before که (ke): see the sentences deck for the full sentence and its translation (CC BY 2.0 FR). The unit is thin: it has no reported questions or commands."
