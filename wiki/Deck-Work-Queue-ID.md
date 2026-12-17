@@ -51,3 +51,23 @@ Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture,
 | Culture cards (genre `culture`, core) | 0 of 72 |
 | Situations file | none |
 | Dictionary | pack status on [Dictionary-Queue](Dictionary-Queue.md) |
+
+### B1Progress after (2026-12-17, computed from `origin/decks-live` path and decks)
+
+| Measure | Before | After |
+|---|---|---|
+| Stage | Beta | Complete (no planned unit left to B1); 35 units are short of plan |
+| Words to B1 | 732 of 2,832 (26 percent) | 2,009 of 2,832 (71 percent, each unit capped at its plan) |
+| Grammar topics | 3 of 12 | 12 of 12 |
+| Culture cards (genre `culture`) | 0 of 72 | 23 of 72 (plus 30 proverbs, not counted) |
+| Situations | none | `id-situations.yaml`, 10 sheets, plus 44 Tatoeba phrase cards |
+
+Merged on decks-live, each with CI green and one Sonnet review whose blocking findings were fixed: #2146 (41 A2/B1 word units, 1,324 cards, Wiktionary glosses, OpenSubtitles 2018 ranking, engine IPA; the review corrected about 100 glosses and pos values), #2150 (9 grammar topics, 134 real Tatoeba pairs, CC BY 2.0 FR), #2151 (situations and phrases), #2152 (23 Constitution cards, official 2019 MPR translation on en.wikisource, 30 Wiktionary proverbs, `decks/creators/id.yaml`).
+
+### Remaining gaps and exhausted sources
+
+- Words: 35 units are under plan (small Wiktionary pool once A1 words, form-of, rare and vulgar senses are removed; first-sense glosses seldom carry a theme keyword). Only the top 30,000 of the frequency list and the first three senses were used. No example sentences on the A2/B1 word cards: a Tatoeba pass could add real pairs.
+- Culture 23 of 72: Constitution sentences unchanged since 1945 only. Dropped: id-9511 (two-sentence meaning fails the validator). Not usable: Indonesia Raya and the Proclamation (1928 spelling, no rights-clear English), Kartini's letters (original is Dutch), Pancasila and Sumpah Pemuda (no named translator and rights basis), Classical Malay works (HTTP 429 or 404 within the time box). Gutendex not tried.
+- Situations: hotel and post sheets are thin; icons hotel, post, greeting and emergency need a newer app.
+- Reported speech is thin (no sourced rule on time-word shift); comparison leaves a form empty where no Tatoeba sentence uses it.
+- Nothing is checked by an Indonesian speaker. Branches `decks/id-c-words`, `decks/id-c-grammar`, `decks/id-c-situations`, `decks/id-c-culture` are left for the owner to delete.
