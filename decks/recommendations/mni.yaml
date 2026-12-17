@@ -1,0 +1,48 @@
+# Popular works of Manipuri (Meitei) cinema that the learner finds (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-mni"
+language: "mni"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Matamgi Manipur
+  - id: "mni-rec-matamgi-manipur"
+    medium: "film"
+    title: { text: "ꯃꯇꯝꯒꯤ ꯃꯅꯤꯄꯨꯔ", reading: "Matamgi Manipur" }
+    creator: ["mni-debkumar-bose"]
+    year: 1972
+    level: "B1"
+    briefing: { en: "A 1972 Manipuri film that is the first full-length cinema of Manipur, with the English title The Times of Manipur. It tells the story of a middle-class family whose members hold both new and old societal values, and it is an adaptation of Arambam Samarendra's play Tīrtha Yātrā." }
+    questions:
+      - { id: "q1", prompt: { en: "What is special about this film in Manipur?" }, options: { en: ["It is the first full-length cinema of Manipur", "It is the first colour film of Manipur", "It is the first film shot abroad"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "On which day of April is Cinema Day (Mami Numit) celebrated in remembrance of its release?" }, options: { en: ["1 April", "9 April", "21 April"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which play is it an adaptation of?" }, options: { en: ["Khamba Thoibi", "Imagi Ningthem", "Tīrtha Yātrā"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Imagi Ningthem
+  - id: "mni-rec-imagi-ningthem"
+    medium: "film"
+    title: { text: "Imagi Ningthem" }
+    creator: ["mni-aribam-syam-sharma", "mni-m-k-binodini-devi"]
+    year: 1981
+    level: "B1"
+    briefing: { en: "A 1981 Manipuri film directed by Aribam Syam Sharma and written by M. K. Binodini Devi, adapted from a radio play of the same title. Its English title is My Son, My Precious. It won the Golden Montgolfiere at the Festival des 3 Continents in Nantes and was the first Manipuri film to take part in the Indian Panorama of the International Film Festival of India." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the English title of the film?" }, options: { en: ["My Son, My Precious", "The Chosen One", "The Times of Manipur"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year did it win the Golden Montgolfiere at Nantes?" }, options: { en: ["1972", "1982", "1991"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who wrote the film?" }, options: { en: ["Arambam Samarendra", "Debkumar Bose", "M. K. Binodini Devi"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Ishanou
+  - id: "mni-rec-ishanou"
+    medium: "film"
+    title: { text: "Ishanou" }
+    creator: ["mni-aribam-syam-sharma", "mni-m-k-binodini-devi"]
+    year: 1990
+    level: "B1"
+    briefing: { en: "A 1990 Manipuri film written by M. K. Binodini Devi and directed by Aribam Syam Sharma, with the English title The Chosen One. A young woman called Tampha, who lives a peaceful life with her husband and small daughter, begins to act strangely, and the family finally realises that she is responding to the call of the deity. It was screened in the Un Certain Regard section at the 1991 Cannes Film Festival." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the English title of the film?" }, options: { en: ["The Chosen One", "My Son, My Precious", "The Dawn"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which section was it screened at the 1991 Cannes Film Festival?" }, options: { en: ["Indian Panorama", "Un Certain Regard", "Directors' Fortnight"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who wrote the film?" }, options: { en: ["Aribam Syam Sharma", "Debkumar Bose", "M. K. Binodini Devi"] }, answer: 3 }
+    tags: ["unreviewed"]

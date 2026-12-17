@@ -1,0 +1,77 @@
+# Popular works of Serbo-Croatian literature and cinema that the learner finds (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-hbs"
+language: "hbs"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: The Bridge on the Drina
+  - id: "hbs-rec-the-bridge-on-the-drina"
+    medium: "book"
+    title: { text: "The Bridge on the Drina" }
+    creator: ["hbs-ivo-andric"]
+    year: 1945
+    level: "B2"
+    script: "cyrillic"
+    briefing: { en: "A historical novel by Ivo Andrić that revolves around the Mehmed Paša Sokolović Bridge in Višegrad, which spans the Drina River. The story spans about four centuries, from the bridge's construction by the Ottomans to its partial destruction during World War I, and follows the lives of the local Serbs and Bosnian Muslims." }
+    questions:
+      - { id: "q1", prompt: { en: "Which bridge does the novel revolve around?" }, options: { en: ["The Mehmed Paša Sokolović Bridge in Višegrad", "The Stari Most in Mostar", "The Latin Bridge in Sarajevo"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which river does the bridge span?" }, options: { en: ["The Sava", "The Drina", "The Danube"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "About how long a period does the story cover?" }, options: { en: ["About fifty years", "About one decade", "About four centuries"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Death and the Dervish
+  - id: "hbs-rec-dervis-i-smrt"
+    medium: "book"
+    title: { text: "Дервиш и смрт", reading: "Derviš i smrt" }
+    creator: ["hbs-mesa-selimovic"]
+    year: 1966
+    level: "C1"
+    script: "cyrillic"
+    briefing: { en: "A novel by Meša Selimović, published in 1966 and known in English as Death and the Dervish. It is his most successful novel and is noted for its philosophical themes and its discussion of government corruption and morality. Its narrator, the dervish Sheikh Ahmed Nuruddin, tells the story as a kind of elaborate suicide note." }
+    questions:
+      - { id: "q1", prompt: { en: "Who narrates the story?" }, options: { en: ["Sheikh Ahmed Nuruddin, a dervish", "A kadi", "A scribe called Harun"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which century is the novel set?" }, options: { en: ["The sixteenth century", "The eighteenth century", "The twentieth century"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What did Selimović write in 1970 as an independent thematic sequel?" }, options: { en: ["The Bridge", "The Mountain Wreath", "The Fortress"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: The Mountain Wreath
+  - id: "hbs-rec-gorski-vijenac"
+    medium: "book"
+    title: { text: "Горски вијенац", reading: "Gorski vijenac" }
+    creator: ["hbs-petar-ii-petrovic-njegos"]
+    year: 1847
+    level: "C1"
+    script: "cyrillic"
+    briefing: { en: "A poem and a play by the Prince-Bishop and poet Petar II Petrović-Njegoš, a modern epic written in verse as a play. He wrote it in 1846 in Cetinje and published it the following year after it was printed in an Armenian monastery in Vienna. It is considered a masterpiece of Serbian and Montenegrin literature." }
+    questions:
+      - { id: "q1", prompt: { en: "In which town did Njegoš write it in 1846?" }, options: { en: ["Cetinje", "Belgrade", "Dubrovnik"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What form does the work take?" }, options: { en: ["A prose novel", "A modern epic written in verse as a play", "A collection of letters"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Whose efforts to regulate relations among the warring tribes does it deal with?" }, options: { en: ["Metropolitan Petar I's", "Prince Lazar's", "Metropolitan Danilo's"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Underground (1995 film)
+  - id: "hbs-rec-underground"
+    medium: "film"
+    title: { text: "Подземље", reading: "Podzemlje" }
+    creator: ["hbs-emir-kusturica"]
+    year: 1995
+    level: "B2"
+    briefing: { en: "A 1995 epic satirical dark comedy war film directed by Emir Kusturica, with a screenplay co-written with Dušan Kovačević. It uses the story of two friends, Petar Popara, nicknamed Blacky, and Marko Dren, to portray Yugoslav history from the beginning of World War II in Belgrade until the beginning of the Yugoslav Wars." }
+    questions:
+      - { id: "q1", prompt: { en: "Which prize did it win at the 1995 Cannes Film Festival?" }, options: { en: ["The Palme d'Or", "The Silver Bear", "The Golden Lion"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who co-wrote the screenplay with Kusturica?" }, options: { en: ["Abdulah Sidran", "Dušan Kovačević", "Goran Bregović"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is the subtitle of the five-hour miniseries?" }, options: { en: ["The Chosen One", "Song of the Horned Owl", "Once Upon a Time There Was One Country"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: When Father Was Away on Business
+  - id: "hbs-rec-otac-na-sluzbenom-putu"
+    medium: "film"
+    title: { text: "Отац на службеном путу", reading: "Otac na službenom putu" }
+    creator: ["hbs-emir-kusturica"]
+    year: 1985
+    level: "B2"
+    briefing: { en: "A 1985 Yugoslav film by Emir Kusturica, known in English as When Father Was Away on Business. It is set in post-World War II Yugoslavia during the Informbiro period and tells the story from the perspective of a boy, Malik, whose father Meša was sent to a labour camp while his mother tells him that his father is on a business trip." }
+    questions:
+      - { id: "q1", prompt: { en: "Which prize did it win at the 1985 Cannes Film Festival?" }, options: { en: ["The Palme d'Or", "The Silver Lion", "The Silver Bear"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who wrote the screenplay?" }, options: { en: ["Dušan Kovačević", "Abdulah Sidran", "Ivo Andrić"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "From whose perspective is the story told?" }, options: { en: ["His father Meša", "A drunk called Čika Franjo", "A boy called Malik"] }, answer: 3 }
+    tags: ["unreviewed"]

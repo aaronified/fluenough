@@ -1,0 +1,24 @@
+# Popular works of Quechua literature that the learner finds (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+# The year of the manuscript is the c. 1608 given on the Francisco de Ávila page; the Huarochirí Manuscript page says only the late 16th century.
+schema: 1
+kind: "recommendations"
+id: "recommendations-qu"
+language: "qu"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Huarochirí Manuscript
+  - id: "qu-rec-huarochiri-manuscript"
+    medium: "book"
+    title: { text: "Huarochirí Manuscript", reading: "Waruchiri" }
+    creator: ["qu-francisco-de-avila"]
+    year: 1608
+    level: "C1"
+    script: "latin"
+    briefing: { en: "A text in Classical Quechua describing the myths, religious notions and traditions of the Quechua people of Huarochirí Province. Its main roles are played by mountain deities (Huacas), including the rivals Paryaqaqa and Wallallu Qarwinchu. It was recorded and annotated by the Cuzco-born cleric Francisco de Ávila and has been described as the closest thing to an Andean bible." }
+    questions:
+      - { id: "q1", prompt: { en: "In which language is the text written?" }, options: { en: ["Classical Quechua", "Classical Aymara", "Old Spanish"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which cleric recorded and annotated it?" }, options: { en: ["Hermann Trimborn", "Francisco de Ávila", "Antonio Valdés"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who discovered the document in Madrid and published a bilingual edition in 1939?" }, options: { en: ["Francisco de Ávila", "Johann Jakob von Tschudi", "Hermann Trimborn"] }, answer: 3 }
+    tags: ["unreviewed"]

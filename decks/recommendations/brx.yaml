@@ -1,0 +1,50 @@
+# Popular works of Bodo cinema and poetry that the learner finds (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+# The year of the poetry collection is the year of its Sahitya Akademi Award: the article gives no year of publication.
+schema: 1
+kind: "recommendations"
+id: "recommendations-brx"
+language: "brx"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Alayaron
+  - id: "brx-rec-alayaron"
+    medium: "film"
+    title: { text: "Alayaron" }
+    creator: ["brx-jwngdao-bodosa"]
+    year: 1986
+    level: "B1"
+    briefing: { en: "One of the first Bodo-language feature films, with the English title The Dawn. It was released on 13 March 1986 at Ganga Talkies in Kokrajhar and is based on the short story Mwdwi Arw Gwlwmdwi, published in 1985. It won a National Film Award in 1986 for Best Feature Film in Bodo." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the English title of the film?" }, options: { en: ["The Dawn", "The Chosen One", "The Bridge"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where was it released on 13 March 1986?" }, options: { en: ["Usha Cinema in Imphal", "Ganga Talkies in Kokrajhar", "A cinema in Guwahati"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What did it win at the National Film Awards?" }, options: { en: ["Best Music Direction", "Best Documentary", "Best Feature Film in Bodo"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Hagramayao Jinahari
+  - id: "brx-rec-hagramayao-jinahari"
+    medium: "film"
+    title: { text: "Hagramayao Jinahari" }
+    creator: ["brx-jwngdao-bodosa"]
+    year: 1995
+    level: "B1"
+    briefing: { en: "A 1995 Bodo-language drama film known internationally as Rape in The Virgin Forest. It was the first Bodo-language film to be screened in the Indian Panorama section of the International Film Festival of India, and it won a National Film Award for Best Film on Environment Conservation/Preservation." }
+    questions:
+      - { id: "q1", prompt: { en: "What is its international title?" }, options: { en: ["Rape in The Virgin Forest", "The Dawn", "Song of the Horned Owl"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which section of the International Film Festival of India was it screened?" }, options: { en: ["Un Certain Regard", "Indian Panorama", "World Classics"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which National Film Award did it win?" }, options: { en: ["Best Feature Film in Bodo", "Best Children's Film", "Best Film on Environment Conservation/Preservation"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Urkhao Gwra Brahma
+  - id: "brx-rec-udangniphrai-gidingbophinnanai"
+    medium: "book"
+    title: { text: "उदांनिफ्राय गिदिंबोफिन्नानै", reading: "udāṁniphrāy gidiṁbophinnānai" }
+    creator: ["brx-urkhao-gwra-brahma"]
+    year: 2014
+    level: "C1"
+    script: "devanagari"
+    briefing: { en: "A poetry collection by the Bodo poet Urkhao Gwra Brahma, whose title is given in English as Return from Freedom. It won the Sahitya Akademi Award in 2014." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the English title of the collection?" }, options: { en: ["Return from Freedom", "The Dawn", "The Chosen One"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year did it win the Sahitya Akademi Award?" }, options: { en: ["1986", "2014", "2015"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Besides being a poet, what is the author?" }, options: { en: ["A film director", "A cleric", "A politician"] }, answer: 3 }
+    tags: ["unreviewed"]
