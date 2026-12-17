@@ -1,0 +1,131 @@
+# Layer for nl-proverbs-1: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "nl-en-proverbs-1"
+kind: "layer"
+core: "nl-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+description: "26 Dutch sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Dutch speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "nl-8300":
+    native: "the grass is always greener on the other side"
+    bases:
+      "overkant": "the other side, the opposite side, the far side"
+  "nl-8301":
+    native: "a bird in the hand is worth two in the bush"
+    notes:
+      "literal": "Literally, “better one bird in the hand than ten in the sky”."
+    bases:
+      "lucht": "air"
+  "nl-8302":
+    native: "all roads lead to Rome"
+    bases:
+      "Rome": "Rome"
+  "nl-8303":
+    native: "many hands make light work"
+    notes:
+      "literal": "Literally, “many hands make light work”."
+  "nl-8304":
+    native: "you are what you eat"
+  "nl-8305":
+    native: "out of sight, out of mind (literally: out of the eye, out of the heart)"
+  "nl-8306":
+    native: "if somebody doesn't want to learn or cooperate, there's no use in helping him or her to do so"
+    notes:
+      "literal": "Literally, “what use are [the] candle and [the pair of] glasses if the owl doesn't want to see”."
+    bases:
+      "baten": "to avail"
+      "als": "if, when"
+  "nl-8307":
+    native: "ignorance is bliss"
+    bases:
+      "deert": "to harm"
+  "nl-8308":
+    native: "too many cooks spoil the broth (literally \"many cooks spoil the porridge\")"
+    bases:
+      "bederven": "to spoil, to go off, to go bad"
+      "brij": "porridge"
+  "nl-8309":
+    native: "too many cooks spoil the broth (literally \"many cooks salt the porridge\")"
+    bases:
+      "verzouten": "to become salty"
+      "brij": "porridge"
+  "nl-8310":
+    native: "every Jack has his Jill"
+    notes:
+      "literal": "Literally, “on every pot fits a lid”."
+    bases:
+      "past": "to fit"
+      "deksel": "lid"
+  "nl-8311":
+    native: "home is where the heart is"
+    notes:
+      "literal": "Literally, “one’s own hearth is worth gold”."
+    bases:
+      "haard": "a hearth"
+      "goud": "gold"
+  "nl-8312":
+    native: "first come, first served"
+    notes:
+      "literal": "Literally, “who comes first, grinds first”."
+    bases:
+      "maalt": "to grind"
+  "nl-8313":
+    native: "every little helps"
+    notes:
+      "literal": "Literally, “all bits help”."
+  "nl-8314":
+    native: "quot homines tot sententiæ (there are as many opinions as there are people who hold them)"
+    notes:
+      "literal": "Literally, “so many heads, so many desires/intentions”."
+    bases:
+      "zinnen": "to contemplate, to plot"
+  "nl-8315":
+    native: "he that mischief hatches, mischief catches"
+    notes:
+      "literal": "Literally, “little bean receives its wages”."
+  "nl-8316":
+    native: "do well and fear not"
+    bases:
+      "wel": "the opposite of not"
+  "nl-8317":
+    native: "money does not smell; where there's muck there's brass"
+    bases:
+      "stinkt": "to stink"
+  "nl-8318":
+    native: "all's well that ends well"
+    notes:
+      "literal": "Literally, “end good, all good”."
+    bases:
+      "eind": "end"
+  "nl-8319":
+    native: "promise is debt"
+    notes:
+      "literal": "Literally, “promise effects debt”."
+    bases:
+      "belofte": "promise, vow, pledge"
+  "nl-8320":
+    native: "well begun is half done, the first blow is half the battle (much depends on the beginning of an endeavour)"
+    notes:
+      "literal": "Literally, “a good beginning is half the work”."
+  "nl-8321":
+    native: "the bigger they are, the harder they fall; great winds blow upon high hills"
+  "nl-8322":
+    native: "if it were not for hope, the heart would break"
+  "nl-8323":
+    native: "love is blind"
+    bases:
+      "blind": "blind"
+  "nl-8324":
+    native: "knowledge is power"
+    bases:
+      "kennis": "knowledge"
+      "macht": "political power, control"
+  "nl-8325":
+    native: "fine feathers make fine birds"
+    notes:
+      "literal": "Literally, “clothes make a man”."
+    bases:
+      "kleren": "clothes"
