@@ -258,3 +258,17 @@ recommendations:
       - { id: "q2", prompt: { en: "What is the name of the hero?" }, options: { en: ["Ravi", "Appunni", "Madhavan"] }, answer: 2 }
       - { id: "q3", prompt: { en: "Which award did it receive in 1959?" }, options: { en: ["The Jnanpith Award", "The Padma Shri", "The Kerala Sahitya Akademi Award"] }, answer: 3 }
     tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Bobanum_Moliyum_(comics) and https://www.wikidata.org/wiki/Q4934573, read 2026-12-17
+  - id: "ml-rec-bobanum-moliyum-comic"
+    medium: "comic"
+    title: { text: "ബോബനും മോളിയും", reading: "bōbanuṁ mōḷiyuṁ" }
+    creator: ["ml-toms"]
+    year: 1962
+    level: "B1"
+    wikidata: "Q4934573"
+    briefing: { en: "A weekly satirical comic series about the twin children Boban and Molly, created by the cartoonist Toms. It first appeared in 1962 and mixes childish pranks with social and political satire." }
+    questions:
+      - { id: "q1", prompt: { en: "Under which pen name did V. T. Thomas create the series?" }, options: { en: ["Toms", "Thampy", "Tomy"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which weekly published the strip for almost four decades?" }, options: { en: ["Mathrubhumi", "Malayala Manorama", "Kerala Kaumudi"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where is the fictional village of the series set?" }, options: { en: ["Malabar", "Kochi city", "Central Travancore"] }, answer: 3 }
+    tags: ["unreviewed"]

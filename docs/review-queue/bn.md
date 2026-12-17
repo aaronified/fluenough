@@ -72,3 +72,4 @@ Questions for a bilingual reviewer. See [README](README.md). Rows are removed wh
 | unit-level | readings pass (#1434) | About 7,300 readings differ from the transcribe tool by decision (hand conventions for schwa, ś, final -o and ব-ফলা as v): are these the course's conventions? | Haiku builder | 2026-11-15 |
 | unit-level | readings pass (#1434), issue #1402 | Readings of র্ব and য-ফলা are garbled by the tool (issue #1402): which readings should the cards use? | Haiku builder | 2026-11-15 |
 | unit-level | readings pass (#1434), dvimat | dvimat uses v for ব-ফলা by hand: is v the course's reading? | Haiku builder | 2026-11-15 |
+| none (comics not added) | recommendations | Bengali already has two comics; no further one verified on English Wikipedia in this pass. English Wikipedia was rate limited (HTTP 429) for much of the pass. | RECO-comics | 2026-12-17 |

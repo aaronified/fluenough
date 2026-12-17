@@ -112,3 +112,4 @@ Questions for a bilingual reviewer. See [README](README.md). Rows are removed wh
 | fr-herge | decks/creators/fr.yaml (1907 to 1983) | Are the birth and death years and the bio right? He is Belgian: see the row on Belgian creators. | Haiku builder | 2026-11-15 |
 | fr-jacques-brel | decks/creators/fr.yaml (1929 to 1978) | Are the birth and death years and the bio right? He is Belgian: see the row on Belgian creators. | Haiku builder | 2026-11-15 |
 | fr-dominique-besnehard | decks/creators/fr.yaml (born 1954) | Are the birth year and the bio right? | Haiku builder | 2026-11-15 |
+| fr-rec-persepolis | recommendations | Native check: title, year, briefing and quiz answers are paraphrased/composed from the English Wikipedia summary of Persepolis, not from the work; confirm each is correct and a fair level | RECO-comics | 2026-12-17 |
