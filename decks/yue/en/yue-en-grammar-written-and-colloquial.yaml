@@ -1,0 +1,19 @@
+schema: 1
+id: "yue-en-grammar-written-and-colloquial"
+kind: "layer"
+core: "yue-grammar-written-and-colloquial"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Written Chinese and spoken Cantonese"
+description: "3 pairs of real Tatoeba sentences with the same English meaning, one in written Chinese and one in spoken Cantonese. Not yet checked by a Cantonese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Written Chinese and spoken Cantonese"
+  slot_name: "style"
+  slots:
+    "written": "written Chinese"
+    "colloquial": "spoken Cantonese"
+  entries:
+    "t4464872": "I can't thank you enough. (Tatoeba sentence 17540; Cantonese sentences 4464872 and 4464874)."
+    "t3499701": "I don't want to live on this planet anymore. (Tatoeba sentence 1390278; Cantonese sentences 3499701 and 3499704)."
+    "t1530720": "Mrs Thomas taught us history. (Tatoeba sentence 1530718; Cantonese sentences 1530720 and 1530716)."

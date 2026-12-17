@@ -32,12 +32,16 @@ alphabet: []
 units:
   - decks: ["yue-phrasebook", "yue-first-words", "*"]
     words: 10
-  - planned: { id: "yue-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["yue-grammar-sound-differences", "yue-sound-differences"]
+    words: 0
+    grammar: ["sound-differences"]
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Cantonese showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Cantonese showing sound differences" } }
-  - planned: { id: "yue-tones", grammar: ["tones"] }
+  - decks: ["yue-grammar-tones", "yue-tones"]
+    words: 0
+    grammar: ["tones"]
     listening_passages:
       - { id: "tones-heard", text: { "en": "A short spoken passage in Cantonese showing tones" } }
     reading_passages:
@@ -66,12 +70,16 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Cantonese on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Cantonese on the theme numbers 1 to 20" } }
-  - planned: { id: "yue-script-characters-1", grammar: ["radicals"] }
+  - decks: ["yue-grammar-radicals", "yue-script-characters-1"]
+    words: 0
+    grammar: ["radicals"]
     listening_passages:
       - { id: "script-characters-1-heard", text: { "en": "A short spoken passage in Cantonese showing radicals" } }
     reading_passages:
       - { id: "script-characters-1-text", text: { "en": "A short written text in Cantonese showing radicals" } }
-  - planned: { id: "yue-script-characters-2", grammar: ["common-characters"] }
+  - decks: ["yue-grammar-common-characters", "yue-script-characters-2"]
+    words: 0
+    grammar: ["common-characters"]
     listening_passages:
       - { id: "script-characters-2-heard", text: { "en": "A short spoken passage in Cantonese showing common characters" } }
     reading_passages:
@@ -106,7 +114,9 @@ units:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Cantonese on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Cantonese on the theme describing things and feelings" } }
-  - planned: { id: "yue-grammar-word-order", grammar: ["word-order"] }
+  - decks: ["yue-grammar-word-order"]
+    words: 0
+    grammar: ["word-order"]
     listening_passages:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Cantonese showing word order" } }
     reading_passages:
@@ -135,7 +145,9 @@ units:
       - { id: "work-heard", text: { "en": "A short spoken passage in Cantonese on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Cantonese on the theme work" } }
-  - planned: { id: "yue-grammar-classifiers", grammar: ["classifiers"] }
+  - decks: ["yue-grammar-classifiers"]
+    words: 0
+    grammar: ["classifiers"]
     listening_passages:
       - { id: "grammar-classifiers-heard", text: { "en": "A short spoken passage in Cantonese showing classifiers" } }
     reading_passages:
@@ -164,7 +176,9 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Cantonese on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Cantonese on the theme market" } }
-  - planned: { id: "yue-grammar-sentence-final-particles", grammar: ["sentence-final-particles"] }
+  - decks: ["yue-grammar-sentence-final-particles"]
+    words: 0
+    grammar: ["sentence-final-particles"]
     listening_passages:
       - { id: "grammar-sentence-final-particles-heard", text: { "en": "A short spoken passage in Cantonese showing sentence final particles" } }
     reading_passages:
@@ -193,7 +207,9 @@ units:
       - { id: "places-heard", text: { "en": "A short spoken passage in Cantonese on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Cantonese on the theme places" } }
-  - planned: { id: "yue-grammar-negation", grammar: ["negation"] }
+  - decks: ["yue-grammar-negation"]
+    words: 0
+    grammar: ["negation"]
     listening_passages:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Cantonese showing negation" } }
     reading_passages:
@@ -247,7 +263,9 @@ units:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Cantonese on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Cantonese on the theme festivals" } }
-  - planned: { id: "yue-grammar-aspect-markers", grammar: ["aspect-markers"] }
+  - decks: ["yue-grammar-aspect-markers"]
+    words: 0
+    grammar: ["aspect-markers"]
     listening_passages:
       - { id: "grammar-aspect-markers-heard", text: { "en": "A short spoken passage in Cantonese showing aspect markers" } }
     reading_passages:
@@ -270,7 +288,9 @@ units:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Cantonese on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Cantonese on the theme eating out" } }
-  - planned: { id: "yue-grammar-complements", grammar: ["complements"] }
+  - decks: ["yue-grammar-complements"]
+    words: 0
+    grammar: ["complements"]
     listening_passages:
       - { id: "grammar-complements-heard", text: { "en": "A short spoken passage in Cantonese showing complements" } }
     reading_passages:
@@ -293,7 +313,9 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Cantonese on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Cantonese on the theme school" } }
-  - planned: { id: "yue-grammar-questions", grammar: ["question-forms"] }
+  - decks: ["yue-grammar-question-forms"]
+    words: 0
+    grammar: ["question-forms"]
     listening_passages:
       - { id: "grammar-questions-heard", text: { "en": "A short spoken passage in Cantonese showing question forms" } }
     reading_passages:
@@ -322,7 +344,9 @@ units:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Cantonese on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Cantonese on the theme more daily actions" } }
-  - planned: { id: "yue-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["yue-grammar-comparison"]
+    words: 0
+    grammar: ["comparison"]
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Cantonese showing comparison" } }
     reading_passages:
@@ -345,7 +369,9 @@ units:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Cantonese on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Cantonese on the theme nature" } }
-  - planned: { id: "yue-grammar-time-and-place", grammar: ["time-and-place-order"] }
+  - decks: ["yue-grammar-time-and-place-order"]
+    words: 0
+    grammar: ["time-and-place-order"]
     listening_passages:
       - { id: "grammar-time-and-place-heard", text: { "en": "A short spoken passage in Cantonese showing time and place order" } }
     reading_passages:
@@ -398,7 +424,9 @@ units:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Cantonese on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Cantonese on the theme travel" } }
-  - planned: { id: "yue-grammar-written-colloquial", grammar: ["written-and-colloquial"] }
+  - decks: ["yue-grammar-written-and-colloquial"]
+    words: 0
+    grammar: ["written-and-colloquial"]
     listening_passages:
       - { id: "grammar-written-colloquial-heard", text: { "en": "A short spoken passage in Cantonese showing written and colloquial" } }
     reading_passages:
@@ -427,7 +455,9 @@ units:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Cantonese on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Cantonese on the theme careers" } }
-  - planned: { id: "yue-grammar-subordinate-clauses", grammar: ["subordinate-clauses"] }
+  - decks: ["yue-grammar-subordinate-clauses"]
+    words: 0
+    grammar: ["subordinate-clauses"]
     listening_passages:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Cantonese showing subordinate clauses" } }
     reading_passages:
@@ -462,7 +492,9 @@ units:
       - { id: "history-heard", text: { "en": "A short spoken passage in Cantonese on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Cantonese on the theme history" } }
-  - planned: { id: "yue-grammar-passive", grammar: ["passive"] }
+  - decks: ["yue-grammar-passive"]
+    words: 0
+    grammar: ["passive"]
     listening_passages:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Cantonese showing passive" } }
     reading_passages:
@@ -491,7 +523,9 @@ units:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Cantonese on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Cantonese on the theme housing" } }
-  - planned: { id: "yue-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["yue-grammar-reported-speech"]
+    words: 0
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Cantonese showing reported speech" } }
     reading_passages:
