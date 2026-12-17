@@ -1,0 +1,86 @@
+# Hungarian situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Hungarian deck, so progress, audio and notes are the card's own.
+# Nothing is composed here: the phrases are the course's own phrasebook cards and the
+# words are vocabulary cards of its A1 theme decks (Wiktionary-sourced).
+# Fourteen sheets, English titles only; only words widely used in the scene are listed, and
+# the phrasebook has few phrases, so most sheets list a phrase or two and words.
+# Draft: the choice of cards needs a Hungarian reviewer.
+schema: 1
+id: "hu-situations"
+name: "Hungarian situations"
+kind: "situations"
+language: { code: "hu", iso639_3: "hun", name: "Hungarian", script: "latin", tts: "hu-HU", icon: "M" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Hungarian speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["hu-0024", "hu-0022", "hu-0021"]
+    words: ["hu-0550", "hu-0543", "hu-0599", "hu-0536", "hu-0539", "hu-0540", "hu-0535", "hu-0534", "hu-0554", "hu-0548", "hu-0555", "hu-0522"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["hu-0021", "hu-0017", "hu-0020"]
+    words: ["hu-0525", "hu-0532", "hu-0527", "hu-0528", "hu-0531", "hu-0522", "hu-0526", "hu-0524", "hu-0530", "hu-0417", "hu-0529", "hu-0454", "hu-0452", "hu-0008"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["hu-0022", "hu-0030", "hu-0021"]
+    words: ["hu-0596", "hu-0429", "hu-0447", "hu-0448", "hu-0454", "hu-0459", "hu-0477", "hu-0485", "hu-0008", "hu-0451", "hu-0463", "hu-0455", "hu-0460", "hu-0464", "hu-0449", "hu-0462"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The doctor" }
+    phrases: ["hu-0023", "hu-0025"]
+    words: ["hu-0408", "hu-0420", "hu-0435", "hu-0615", "hu-0531", "hu-0574", "hu-0567", "hu-0568", "hu-0577", "hu-0557", "hu-0562", "hu-0561"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions" }
+    phrases: ["hu-0024"]
+    words: ["hu-0536", "hu-0539", "hu-0540", "hu-0534", "hu-0535", "hu-0533", "hu-0537", "hu-0538", "hu-0599", "hu-0629", "hu-0601", "hu-0638", "hu-0541", "hu-0542"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and metro" }
+    phrases: ["hu-0024", "hu-0021"]
+    words: ["hu-0544", "hu-0625", "hu-0548", "hu-0553", "hu-0556", "hu-0547", "hu-0555"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "The hotel" }
+    phrases: ["hu-0013", "hu-0012"]
+    words: ["hu-0620", "hu-0690", "hu-0005", "hu-0004", "hu-0008", "hu-0464", "hu-0522", "hu-0589"]
+  - id: "post"
+    icon: "post"
+    title: { en: "The post office" }
+    phrases: ["hu-0025"]
+    words: ["hu-0618", "hu-0622", "hu-0522", "hu-0599", "hu-0589", "hu-0591"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "The bank" }
+    phrases: ["hu-0021"]
+    words: ["hu-0607", "hu-0522", "hu-0526", "hu-0524", "hu-0622"]
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings" }
+    phrases: ["hu-0011", "hu-0012", "hu-0013", "hu-0014", "hu-0026", "hu-0027", "hu-0028"]
+    words: ["hu-0003", "hu-0004", "hu-0005", "hu-0001", "hu-0002"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["hu-0023", "hu-0016", "hu-0017"]
+    words: ["hu-0412", "hu-0433", "hu-0408", "hu-0615", "hu-0561", "hu-0531"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["hu-0017", "hu-0020", "hu-0025"]
+    words: ["hu-0590", "hu-0617", "hu-0409", "hu-0415", "hu-0419", "hu-0608", "hu-0430"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["hu-0026", "hu-0027"]
+    words: ["hu-0431", "hu-0410", "hu-0430", "hu-0423", "hu-0426", "hu-0622", "hu-0417", "hu-0416"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["hu-0024", "hu-0019", "hu-0018"]
+    words: ["hu-0554", "hu-0639", "hu-0620", "hu-0549", "hu-0544", "hu-0547", "hu-0626", "hu-0591", "hu-0589"]

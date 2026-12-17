@@ -1,0 +1,171 @@
+# Layer for hu-proverbs-2: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "hu-en-proverbs-2"
+kind: "layer"
+core: "hu-proverbs-2"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 2"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "20 Hungarian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Hungarian speaker: please report any mistake."
+cards:
+  "hu-9620":
+    native: "a bird in the hand is worth two in the bush"
+    notes:
+      "literal": "Literally, “better a sparrow today than a bustard tomorrow”."
+    bases:
+      "veréb": "sparrow"
+      "mint": "as, how"
+      "túzok": "bustard"
+  "hu-9621":
+    native: "one swallow does not a summer make"
+    bases:
+      "fecske": "swallow"
+      "nyarat": "summer"
+  "hu-9622":
+    native: "knowledge is power"
+    bases:
+      "a": "the"
+      "tudás": "knowledge"
+      "hatalom": "power"
+  "hu-9623":
+    native: "curiosity killed the cat"
+    notes:
+      "literal": "Literally, “one who is curious will get old quickly/soon”."
+    bases:
+      "aki": "who"
+      "kíváncsi": "curious"
+      "hamar": "soon"
+      "megöregszik": "to grow old, to become old"
+  "hu-9624":
+    native: "pot calling the kettle black"
+    notes:
+      "literal": "Literally, “the owl tells the sparrow that it is big-headed”."
+    bases:
+      "bagoly": "owl"
+      "mondja": "to say, tell"
+      "verébnek": "sparrow"
+      "hogy": "how?"
+      "nagyfejű": "big-headed"
+  "hu-9625":
+    native: "man proposes, God disposes"
+    notes:
+      "literal": "Literally, “man plans, God executes”."
+    bases:
+      "tervez": "to plan, to intend, to consider doing"
+      "Isten": "God"
+      "végez": "to finish, to end, to complete"
+  "hu-9626":
+    native: "blood is thicker than water"
+    notes:
+      "literal": "Literally, “the blood does not turn into water”."
+    bases:
+      "a": "the"
+      "válik": "to become, to turn or turn into"
+      "vízzé": "water"
+  "hu-9627":
+    native: "to err is human"
+    notes:
+      "literal": "Literally, “to err is a human thing”."
+    bases:
+      "tévedni": "to err, make a mistake"
+      "emberi": "human"
+      "dolog": "thing, object"
+  "hu-9628":
+    native: "there are two sides to every question"
+    notes:
+      "literal": "Literally, “the coin has two sides”."
+    bases:
+      "éremnek": "medal"
+      "oldala": "side"
+  "hu-9629":
+    native: "let bygones be bygones (let’s ignore or disregard a past offense when dealing with another individual)"
+    notes:
+      "literal": "Literally, “what is gone is gone”."
+    bases:
+      "ami": "which; that"
+      "elmúlt": "past, last"
+  "hu-9630":
+    native: "the dogs bark, but the caravan goes on"
+    notes:
+      "literal": "Literally, “the dog barks, the caravan proceeds”."
+    bases:
+      "a": "the"
+      "ugat": "to bark"
+      "karaván": "caravan"
+      "halad": "to proceed, progress, advance"
+  "hu-9631":
+    native: "money can't buy happiness"
+    notes:
+      "literal": "Literally, “money can't make one happy”."
+    bases:
+      "a": "the"
+      "boldogít": "to make someone happy"
+  "hu-9632":
+    native: "God helps those who help themselves, heaven helps those who help themselves"
+    notes:
+      "literal": "Literally, “help yourself and God, too, will help you”."
+    bases:
+      "segíts": "to help"
+      "magadon": "yourself"
+      "s": "short of és"
+      "Isten": "God"
+      "is": "also, too, as well"
+      "megsegít": "to help, aid, assist"
+  "hu-9633":
+    native: "don't count your chickens before they're hatched"
+    notes:
+      "literal": "Literally, “do not drink (i.e. rejoice) in advance on the hide of a bear (still at large)”."
+    bases:
+      "igyál": "to drink"
+      "a": "the"
+      "bőrére": "skin"
+  "hu-9634":
+    native: "beggars can't be choosers"
+    bases:
+      "válogat": "to choose, make a selection"
+  "hu-9635":
+    native: "Much spoken, little said."
+    notes:
+      "literal": "Literally, “much talk has much bottom (inferior matter)”."
+    bases:
+      "beszédnek": "speech"
+      "alja": "bottom, lower part"
+  "hu-9636":
+    native: "there's no place like home"
+    notes:
+      "literal": "Literally, “it is good everywhere, but it is the best at home”."
+      "stem": "legjobb changes its stem: its base is jó."
+    bases:
+      "mindenütt": "everywhere"
+      "de": "how!, very much"
+      "legjobb": "good"
+  "hu-9637":
+    native: "clothes don't make the man"
+    bases:
+      "a": "the"
+      "teszi": "to do"
+      "embert": "person"
+  "hu-9638":
+    native: "sow the wind, reap the whirlwind"
+    notes:
+      "literal": "Literally, “whoever sows a wind will reap a storm”."
+    bases:
+      "aki": "who"
+      "szelet": "slice"
+      "vet": "to throw, cast"
+      "vihart": "storm"
+      "arat": "to harvest, to reap"
+  "hu-9639":
+    native: "a lie has no legs"
+    notes:
+      "literal": "Literally, “a lying man will be caught sooner than a limping dog”."
+    bases:
+      "a": "the"
+      "hazug": "untrue, lying"
+      "embert": "person"
+      "hamarabb": "soon"
+      "utolérik": "to catch someone up, to catch up with someone"
+      "mint": "as, how"
+      "sánta": "limping"
+      "kutyát": "dog"
