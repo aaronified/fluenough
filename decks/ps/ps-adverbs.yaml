@@ -212,7 +212,7 @@ cards:
     phonetic_source: "rules"
     pos: "particle"
     tags: ["adverbs"]
-    bases: "self"
+    bases: [{ word: "له", base: "له", reading: "la" }]
   - id: "ps-1917"
     target: "د مخه تر"
     reading: "də məxa tər"
@@ -221,4 +221,4 @@ cards:
     phonetic_source: "rules"
     pos: "particle"
     tags: ["adverbs"]
-    bases: "self"
+    bases: [{ word: "تر", base: "تر", reading: "tər" }, { word: "مخه", base: "مخه", reading: "məxa" }]
