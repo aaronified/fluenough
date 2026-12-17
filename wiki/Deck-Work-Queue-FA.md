@@ -50,3 +50,34 @@ Owner order 2026-12-16: "Complete = Wiktionary+Tatoeba maximum, or B1+culture, w
 | Grammar topics written | 10 of 21 |
 | Culture | 0 of 72 (no culture, proverb, creator or situations file for `fa`) |
 | Stage | Beta (A1 built) |
+
+### B1Progress after (2026-12-17)
+
+| Measure | Before | After |
+|---|---|---|
+| Planned words written (capped per unit) | 787 of 2,887 (27.3%) | 1,930 of 2,887 (66.9%) |
+| Grammar topics written | 10 of 21 | 21 of 21 |
+| Planned (unwritten) units | 55 | 0 |
+| Culture (app measure 72) | 0 | 17 culture cards (5 Khayyam, 12 Saadi) plus 16 proverbs; 72 not reached |
+| Situations | none | `fa-situations.yaml`, 14 sheets |
+| Stage | Beta | Complete on the path (every unit written), words 66.9% of plan |
+
+All merged to `decks-live`, each with CI green and one Sonnet review:
+
+| PR | What | Review |
+|---|---|---|
+| #2147 | 42 A2/B1 theme word units, 1,143 cards (fa-5000 to fa-6142), Wiktionary only, no examples | no blocking |
+| #2148 | 11 grammar units (Wiktionary tables, en.wikipedia rules) and 106 Tatoeba sentences (fa-8000 to fa-8105) | 3 note claims unsupported by their pages, removed before merge |
+| #2149 | `decks/fa/fa-situations.yaml`, 14 sheets from existing cards | no blocking; weak fits (fa-0019 on traffic, fa-0006/0007/0010 on taxi, shops, eat) left in |
+| #2153 | culture: FitzGerald 1889 (d. 1883) with fa.wikisource Foroughi quatrains, Ross's Gulistan (Gutenberg 13060; Ross 1759 to 1831) with Foroughi couplets, 16 Wiktionary proverbs, `decks/creators/fa.yaml` | 2 blockers (an unsupported edition year; 47 builder-composed glosses): year corrected, 31 of 64 cards dropped |
+
+### Remaining gaps and exhausted sources
+
+- **Words:** 36 theme units are under plan (weddings 4 of 51, travel 7 of 62, cooking 17 of 51, agriculture 13 of 56, environment 14 of 56, careers 15 of 56, cinema 15 of 62): Wiktionary first-sense glosses rarely carry the theme keyword, and many core words are A1 cards. Not padded.
+- **Culture:** Rumi (Redhouse's verse does not align couplet by couplet; Nicholson 1925 to 1940 not reachable and partly under US copyright), Hafez (Bell 1897 is a free paraphrase, no source pairs couplets), Bustan (Edwards's years not found), Shahnameh and Attar (no reachable public-domain translation aligned to a named Persian text). 21 Khayyam and 7 Gulistan cards dropped because a word had no Wiktionary entry or only a wrong-sense gloss (validator needs a base for every word; no composed glosses allowed).
+- **Grammar:** no دادن compound verb (kaikki table for دادن is corrupt); no real, possible and unreal conditional table (no source); imperatives of دویدن and شدن left out (uncertain vowel); thin conditional, reported-speech and relative-clause units (10, 10, 7 sentences).
+- **Situations:** 7 sheets list words only (the phrasebook has 20 phrases). The 106 Tatoeba sentences can be added to the sheets in a small later PR.
+- **Dictionary gaps:** Wiktionary has no Iranian romanisation for some words (نجات); the function words که, را, از, به, و, با, در have form-of or wrong-sense first glosses, hand-set from the entries' own text.
+- **Sources:** kaikki dump, en.wikipedia, fa.wikisource, Gutenberg 246, 13060, 38511 and local Tatoeba dumps all reachable; no 429 met, so none exhausted. gutendex.com is blocked by the proxy.
+- **Review owed:** a Persian speaker (readings are Wiktionary's Iranian romanisations; verb stress marks; hand-made ezafe and name readings; Khayyam pairings by Heron-Allen); rows are in `docs/review-queue/fa.md`.
+- Branches `decks/fa-c-words`, `decks/fa-c-grammar`, `decks/fa-c-situations` and `decks/fa-c-culture` are left for the owner to delete.
