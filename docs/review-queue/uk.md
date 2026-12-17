@@ -108,3 +108,10 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-1777 | adverbs | ipa | йдемо: stress written by the builder, not read from a source | UK-4 | 2026-12-03 |
 | uk-2172 | work | gender | колега: grammatically masculine (gender m, since 'c' is not allowed); the note says it is used for women too; check the wording | UK-4 | 2026-12-03 |
 | uk-2109 | more-verbs | ipa | мушу: the stress on му́шу and the conjugation were written by the builder, not read from a source | UK-4 | 2026-12-03 |
+| uk-9714 | verbs-of-motion | meaning | іти is glossed to go on foot, but this Tatoeba sentence uses it for rain falling; confirm the idiomatic use | UK-GRAMMAR-C | 2026-12-17 |
+| uk-10000 | conditional | note | Wiktionary gives би after a consonant and б after a vowel, but here би follows я; confirm both spellings are natural | UK-GRAMMAR-C | 2026-12-17 |
+| uk-9910 | participles | note | зламаний is also an ordinary adjective on Wiktionary; confirm it is a good example of the passive participle | UK-GRAMMAR-C | 2026-12-17 |
+| uk-9711 | verbs-of-motion | meaning | Том and Мері are glossed as a man's and a woman's name by the builder, not from Wiktionary; Мері does not decline | UK-GRAMMAR-C | 2026-12-17 |
+| uk-10207 | reported-speech | note | The sources give no rule for the tense after a verb of saying; confirm the sentence is a good model of a reported statement | UK-GRAMMAR-C | 2026-12-17 |
+| uk-9000 | cases-2 | meaning | The Tatoeba English is going downtown for до центру; confirm the sense of центр as the town centre | UK-GRAMMAR-C | 2026-12-17 |
+| uk-9217 | aspect-pairs | meaning | кинути палити is quit smoking in Tatoeba; confirm that the perfective кинути and not припинити is the natural pair here | UK-GRAMMAR-C | 2026-12-17 |

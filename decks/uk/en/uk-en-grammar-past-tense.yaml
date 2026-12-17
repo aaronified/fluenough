@@ -1,0 +1,33 @@
+schema: 1
+id: "uk-en-grammar-past-tense"
+kind: "layer"
+core: "uk-grammar-past-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The past tense: agreeing with the subject"
+license: "CC-BY-SA-4.0"
+description: "Fourteen verbs in the past tense: one form for a masculine subject, a feminine subject, a neuter subject and a plural subject. The past tense has no endings for person: it agrees in gender and number. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The past tense: agreeing with the subject"
+  slot_name: "subject"
+  slots:
+    "masculine": "the subject is masculine (він (vin), or a masculine noun)"
+    "feminine": "the subject is feminine (вона (vona), or a feminine noun)"
+    "neuter": "the subject is neuter (воно (vono), or a neuter noun)"
+    "plural": "the subject is plural (вони (vony), ми (my), ви (vy))"
+  entries:
+    "chytaty": "to read"
+    "znaty": "to know"
+    "pysaty": "to write"
+    "robyty": "to do; to make"
+    "hovoryty": "to speak; to say"
+    "bachyty": "to see"
+    "zhyty": "to live"
+    "pyty": "to drink"
+    "yisty": "to eat"
+    "ity": "to go on foot (an irregular stem: ішов (ishov), ішла (ishla))"
+    "mohty": "can; to be able (the masculine is міг (mih), the other forms use the stem мог (moh))"
+    "buty": "to be"
+    "nesty": "to carry (the masculine is ніс (nis), the other forms use the stem нес (nes))"
+    "braty": "to take"
+  notes: "The Ukrainian past tense is built from the infinitive with the ending ти (ty) removed, and then an ending is added that shows the gender and number of the subject, not the person (English Wikipedia, Ukrainian grammar, Past active tense): masculine в (v), feminine ла (la), neuter ло (lo), plural ли (ly). So я читав (ya chytav) is a man or boy speaking, я читала (ya chytala) a woman or girl, and ми читали (my chytaly) or ви читали (vy chytaly) or вони читали (vony chytaly) the plural. The page notes that the masculine ending в (v) is lost after с (s), з (z), к (k), г (h), б (b) and р (r), and that a stem with е (e) or о (o) plus a consonant changes the vowel to і (i) in the masculine: ніс (nis) but несла (nesla), міг (mih) but могла (mohla). Both are in the table. іти (ity) has the irregular stem ішов (ishov), ішла (ishla) on its Wiktionary table. The past of бути (buty) is був (buv), була (bula), було (bulo), були (buly), as in the be-verb unit."

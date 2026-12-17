@@ -1,0 +1,186 @@
+# Unit 81 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair.
+schema: 1
+id: "uk-grammar-relative-clauses-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #501739, #6550230, #518644, #7545755, #5833025, #4913331, #10366403, #4286849, #6685843, #6329566, #2098576, #6403837, #7843240, #6874487, #6030565, #7960985; English sentence ids #625826, #55981, #240672, #4088031, #5831770, #873535, #10365601, #1897826, #619718, #5071548, #266872, #2011813, #5204570, #3524784, #6029226, #61642. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-10100"
+    target: "Я знайшов ключ, який шукав."
+    reading: "Ya znaishov kliuch, yakyi shukav."
+    ipa: "jɑ znɑjˈʃɔʋ klʲutʃ jɑˈkɪj ʃuˈkɑʋ"
+    phonetic: "[jɑ z̪n̪ɐjˈʃɔw klʲutʃ jɐˈkɪ̞j ʃʊˈkɑw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/501739" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "знайшов", base: "знайти", reading: "znaity" }, { word: "ключ", ref: "uk-2794" }, { word: "який", ref: "uk-1301" }, { word: "шукав", ref: "uk-1683" }]
+  - id: "uk-10101"
+    target: "Це той ключ, який ти шукаєш?"
+    reading: "Tse toi kliuch, yakyi ty shukaiesh?"
+    ipa: "tsɛ tɔj klʲutʃ jɑˈkɪj tɪ ʃuˈkɑjɛʃ"
+    phonetic: "[t̪s̪ɛ t̪ɔj klʲutʃ jɐˈkɪ̞j t̪ɪ̞ ʃʊˈkɑjeʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6550230" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "той", ref: "uk-1380" }, { word: "ключ", ref: "uk-2794" }, { word: "який", ref: "uk-1301" }, { word: "ти", ref: "uk-0104" }, { word: "шукаєш", ref: "uk-1683" }]
+  - id: "uk-10102"
+    target: "Вибирай плаття, яке ти хочеш."
+    reading: "Vybyrai plattia, yake ty khochesh."
+    ipa: "ʋɪbɪˈrɑj ˈplɑtʲːɑ jɑˈkɛ tɪ ˈxɔtʃɛʃ"
+    phonetic: "[ʋebeˈɾɑj ˈpɫɑtʲːɐ jɐˈkɛ t̪ɪ̞ ˈxɔtʃeʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/518644" }
+    bases: [{ word: "Вибирай", base: "вибирати", reading: "vybyraty" }, { word: "плаття", base: "плаття", reading: "plattia" }, { word: "яке", ref: "uk-1301" }, { word: "ти", ref: "uk-0104" }, { word: "хочеш", ref: "uk-0523" }]
+  - id: "uk-10103"
+    target: "Є люди, які бояться павуків."
+    reading: "Ye liudy, yaki boiatsia pavukiv."
+    ipa: "jɛ ˈlʲudɪ jɑˈkʲi bɔˈjɑtʲsʲɑ pɑʋuˈkʲiʋ"
+    phonetic: "[jɛ ˈlʲud̪e jɐˈkʲi boˈjɑtʲs̪ʲɐ pɐʋʊˈkʲiw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7545755" }
+    bases: [{ word: "Є", ref: "uk-0641" }, { word: "люди", ref: "uk-1401" }, { word: "які", ref: "uk-1301" }, { word: "бояться", base: "боятися", reading: "boiatysia" }, { word: "павуків", base: "павук", reading: "pavuk" }]
+  - id: "uk-10104"
+    target: "Я знаю людей, які їх бачили."
+    reading: "Ya znaiu liudei, yaki yikh bachyly."
+    ipa: "jɑ ˈznɑju lʲuˈdɛj jɑˈkʲi jix ˈbɑtʃɪlɪ"
+    phonetic: "[jɑ ˈz̪n̪ɑjʊ lʲʊˈd̪ɛj jɐˈkʲi jix ˈbɑtʃeɫe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5833025" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "знаю", ref: "uk-1657" }, { word: "людей", ref: "uk-1401" }, { word: "які", ref: "uk-1301" }, { word: "їх", ref: "uk-0108" }, { word: "бачили", ref: "uk-1654" }]
+  - id: "uk-10105"
+    target: "Це ті діти, яким ти дав книгу."
+    reading: "Tse ti dity, yakym ty dav knyhu."
+    ipa: "tsɛ tʲi ˈdʲitɪ jɑˈkɪm tɪ dɑʋ ˈknɪɦu"
+    phonetic: "[t̪s̪ɛ tʲi ˈd̪ʲit̪e jɐˈkɪ̞m t̪ɪ̞ d̪ɑw ˈkn̪ɪ̞ɦʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4913331" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "ті", ref: "uk-0345" }, { word: "діти", ref: "uk-1460" }, { word: "яким", ref: "uk-1301" }, { word: "ти", ref: "uk-0104" }, { word: "дав", base: "дати", reading: "daty" }, { word: "книгу", ref: "uk-0580" }]
+  - id: "uk-10106"
+    target: "Це фотоапарат, який хотів Том."
+    reading: "Tse fotoaparat, yakyi khotiv Tom."
+    ipa: "tsɛ fɔtɔɑpɑˈrɑt jɑˈkɪj xɔˈtʲiʋ tɔm"
+    phonetic: "[t̪s̪ɛ fot̪oɐpɐˈɾɑt̪ jɐˈkɪ̞j xoˈtʲiw t̪ɔm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10366403" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "фотоапарат", ref: "uk-2776" }, { word: "який", ref: "uk-1301" }, { word: "хотів", ref: "uk-0523" }, { word: "Том", base: "Том", reading: "Tom" }]
+  - id: "uk-10107"
+    target: "Це те, що я хочу."
+    reading: "Tse te, shcho ya khochu."
+    ipa: "tsɛ tɛ ʃtʃɔ jɑ ˈxɔtʃu"
+    phonetic: "[t̪s̪ɛ t̪ɛ ʃtʃɔ jɑ ˈxɔtʃʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4286849" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "те", ref: "uk-1380" }, { word: "що", ref: "uk-0130" }, { word: "я", ref: "uk-0103" }, { word: "хочу", ref: "uk-0523" }]
+  - id: "uk-10108"
+    target: "Це все, що ти маєш?"
+    reading: "Tse vse, shcho ty maiesh?"
+    ipa: "tsɛ ʋsɛ ʃtʃɔ tɪ ˈmɑjɛʃ"
+    phonetic: "[t̪s̪ɛ ws̪ɛ ʃtʃɔ t̪ɪ̞ ˈmɑjeʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6685843" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "все", ref: "uk-1388" }, { word: "що", ref: "uk-0130" }, { word: "ти", ref: "uk-0104" }, { word: "маєш", ref: "uk-0462" }]
+  - id: "uk-10109"
+    target: "Я роблю те, що хочу."
+    reading: "Ya robliu te, shcho khochu."
+    ipa: "jɑ rɔbˈlʲu tɛ ʃtʃɔ ˈxɔtʃu"
+    phonetic: "[jɑ ɾobˈlʲu t̪ɛ ʃtʃɔ ˈxɔtʃʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6329566" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "роблю", ref: "uk-0521" }, { word: "те", ref: "uk-1380" }, { word: "що", ref: "uk-0130" }, { word: "хочу", ref: "uk-0523" }]
+  - id: "uk-10110"
+    target: "Я зроблю все, що зможу."
+    reading: "Ya zrobliu vse, shcho zmozhu."
+    ipa: "jɑ zrɔbˈlʲu ʋsɛ ʃtʃɔ ˈzmɔʒu"
+    phonetic: "[jɑ z̪ɾobˈlʲu ws̪ɛ ʃtʃɔ ˈz̪mɔʒʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2098576" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "зроблю", base: "зробити", reading: "zrobyty" }, { word: "все", ref: "uk-1388" }, { word: "що", ref: "uk-0130" }, { word: "зможу", ref: "uk-2094" }]
+  - id: "uk-10111"
+    target: "Том отримав те, що хотів."
+    reading: "Tom otrymav te, shcho khotiv."
+    ipa: "tɔm ɔtˈrɪmɑʋ tɛ ʃtʃɔ xɔˈtʲiʋ"
+    phonetic: "[t̪ɔm ot̪ˈɾɪ̞mɐw t̪ɛ ʃtʃɔ xoˈtʲiw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6403837" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "отримав", base: "отримати", reading: "otrymaty" }, { word: "те", ref: "uk-1380" }, { word: "що", ref: "uk-0130" }, { word: "хотів", ref: "uk-0523" }]
+  - id: "uk-10112"
+    target: "Все, що ти чув, — правда."
+    reading: "Vse, shcho ty chuv, — pravda."
+    ipa: "ʋsɛ ʃtʃɔ tɪ tʃuʋ ˈprɑʋdɑ"
+    phonetic: "[ws̪ɛ ʃtʃɔ t̪ɪ̞ tʃuw ˈpɾɑwd̪ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7843240" }
+    bases: [{ word: "Все", ref: "uk-1388" }, { word: "що", ref: "uk-0130" }, { word: "ти", ref: "uk-0104" }, { word: "чув", ref: "uk-1655" }, { word: "правда", base: "правда", reading: "pravda" }]
+  - id: "uk-10113"
+    target: "Ми ті, хто ми є."
+    reading: "My ti, khto my ye."
+    ipa: "mɪ tʲi xtɔ mɪ jɛ"
+    phonetic: "[mɪ̞ tʲi xt̪ɔ mɪ̞ jɛ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6874487" }
+    bases: [{ word: "Ми", ref: "uk-0107" }, { word: "ті", ref: "uk-0345" }, { word: "хто", ref: "uk-1300" }, { word: "є", ref: "uk-0641" }]
+  - id: "uk-10114"
+    target: "Ось будинок, де я виріс."
+    reading: "Os budynok, de ya vyris."
+    ipa: "ɔsʲ buˈdɪnɔk dɛ jɑ ˈʋɪrʲis"
+    phonetic: "[ɔs̪ʲ bʊˈd̪ɪ̞n̪ok d̪ɛ jɑ ˈʋɪ̞ɾʲis̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6030565" }
+    bases: [{ word: "Ось", ref: "uk-1767" }, { word: "будинок", ref: "uk-0123" }, { word: "де", ref: "uk-1302" }, { word: "я", ref: "uk-0103" }, { word: "виріс", base: "вирости", reading: "vyrosty" }]
+  - id: "uk-10115"
+    target: "Це село, де я народився."
+    reading: "Tse selo, de ya narodyvsia."
+    ipa: "tsɛ sɛˈlɔ dɛ jɑ nɑrɔˈdɪʋsʲɑ"
+    phonetic: "[t̪s̪ɛ s̪eˈɫɔ d̪ɛ jɑ n̪ɐɾoˈd̪ɪ̞ws̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7960985" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "село", ref: "uk-2718" }, { word: "де", ref: "uk-1302" }, { word: "я", ref: "uk-0103" }, { word: "народився", base: "народитися", reading: "narodytysia" }]

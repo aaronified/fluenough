@@ -1,0 +1,33 @@
+schema: 1
+id: "uk-en-grammar-instrumental"
+kind: "layer"
+core: "uk-grammar-instrumental"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The instrumental: with, by means of"
+license: "CC-BY-SA-4.0"
+description: "Eleven nouns and four pronouns in the nominative and the instrumental, singular and plural. The instrumental is the case of мовою (movoiu): with the language, by means of it, together with someone. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The instrumental: with, by means of"
+  slot_name: "form"
+  slots:
+    "nominative": "the dictionary form (nominative)"
+    "instrumental-singular": "with the one (instrumental singular)"
+    "instrumental-plural": "with the many (instrumental plural)"
+  entries:
+    "brat": "brother (a masculine person)"
+    "budynok": "house (a masculine thing)"
+    "knyha": "book (feminine in а (a))"
+    "sestra": "sister (feminine in а (a), with the stress moving)"
+    "vikno": "window (neuter in о (o))"
+    "nich": "night (feminine in a consonant)"
+    "den": "day (a masculine noun with a vowel dropped in the oblique cases)"
+    "misto": "city; town (neuter in о (o))"
+    "mama": "mum (feminine in а (a))"
+    "druh": "friend (a masculine person; the plural has a changed consonant)"
+    "uchytel": "teacher (a masculine person in ь (the soft sign))"
+    "ya": "I (a personal pronoun: no plural column)"
+    "ty": "you (one person, informal) (a personal pronoun: no plural column)"
+    "vin": "he; it (masculine) (a personal pronoun: no plural column)"
+    "vona": "she; it (feminine) (a personal pronoun: no plural column)"
+  notes: "The instrumental says with or by means of: мовою (movoiu) is with (through) the language (English Wikipedia, Ukrainian grammar, Cases). A feminine noun in а (a) takes ою (oiu), or ею (eiu) after a soft or mixed stem: книга (knyha), книгою (knyhoiu); сестра (sestra), сестрою (sestroiu). A feminine noun in a consonant takes ю (yu) (with a doubled consonant here): ніч (nich), ніччю (nichchiu). A masculine or neuter noun takes ом (om), or ем (em) after a soft or mixed stem: брат (brat), братом (bratom); вікно (vikno), вікном (viknom); учитель (uchytel), учителем (uchytelem); день (den), днем (dnem). The instrumental plural ends in ами (amy) or, after a soft consonant, ями (yamy): книгами (knyhamy), друзями (druziamy). The Wikipedia page says the locative and the instrumental are used primarily with a preposition. Wiktionary's entry for з (z) gives with (somebody, in a comitative meaning) and adds that to express with, using or through something the instrumental is used directly, without any preposition: з братом (z bratom) is with a brother. The pronoun forms are Wiktionary's: мною (mnoiu), тобою (toboiu), ним (nym) and нею (neiu) (for we, you and they: нами (namy), вами (vamy), ними (nymy))."

@@ -1,0 +1,145 @@
+# Unit 69 grammar topic numerals-with-cases. Sources read: en.wikipedia.org 'Ukrainian grammar' (Numbers: the rules for agreement between a cardinal number and its noun) and the declension tables of the numerals on en.wiktionary.org. A form is written only when the table has it.
+schema: 1
+id: "uk-grammar-numerals-with-cases"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Ukrainian grammar) and forms from the declension tables and headword lines of English Wiktionary (CC BY-SA 4.0). A form is written only where the table has it; variants are listed after the first."
+pattern:
+  slots: ["nominative", "genitive", "dative", "instrumental"]
+  entries:
+    - lemma: "один"
+      key: "odyn"
+      reading: "odyn"
+      ipa: "ɔˈdɪn"
+      forms:
+        "nominative": "один"
+        "genitive": "одного"
+        "dative": "одному"
+        "instrumental": "одним"
+      readings:
+        "nominative": "odyn"
+        "genitive": "odnoho"
+        "dative": "odnomu"
+        "instrumental": "odnym"
+      ipas:
+        "nominative": "ɔˈdɪn"
+        "genitive": "ɔdnɔˈɦɔ"
+        "dative": "ɔdnɔˈmu"
+        "instrumental": "ɔdˈnɪm"
+    - lemma: "два"
+      key: "dva"
+      reading: "dva"
+      ipa: "dʋɑ"
+      forms:
+        "nominative": "два"
+        "genitive": "двох"
+        "dative": "двом"
+        "instrumental": "двома"
+      readings:
+        "nominative": "dva"
+        "genitive": "dvokh"
+        "dative": "dvom"
+        "instrumental": "dvoma"
+      ipas:
+        "nominative": "dʋɑ"
+        "genitive": "dʋɔx"
+        "dative": "dʋɔm"
+        "instrumental": "dʋɔˈmɑ"
+    - lemma: "три"
+      key: "try"
+      reading: "try"
+      ipa: "trɪ"
+      forms:
+        "nominative": "три"
+        "genitive": "трьох"
+        "dative": "трьом"
+        "instrumental": "трьома"
+      readings:
+        "nominative": "try"
+        "genitive": "trokh"
+        "dative": "trom"
+        "instrumental": "troma"
+      ipas:
+        "nominative": "trɪ"
+        "genitive": "tʲrʲɔx"
+        "dative": "tʲrʲɔm"
+        "instrumental": "tʲrʲɔˈmɑ"
+    - lemma: "чотири"
+      key: "chotyry"
+      reading: "chotyry"
+      ipa: "tʃɔˈtɪrɪ"
+      forms:
+        "nominative": "чотири"
+        "genitive": "чотирьох"
+        "dative": "чотирьом"
+        "instrumental": "чотирма"
+      readings:
+        "nominative": "chotyry"
+        "genitive": "chotyrokh"
+        "dative": "chotyrom"
+        "instrumental": "chotyrma"
+      ipas:
+        "nominative": "tʃɔˈtɪrɪ"
+        "genitive": "tʃɔtɪˈrʲɔx"
+        "dative": "tʃɔtɪˈrʲɔm"
+        "instrumental": "tʃɔtɪrˈmɑ"
+    - lemma: "п'ять"
+      key: "piat"
+      reading: "piat"
+      ipa: "pjɑtʲ"
+      forms:
+        "nominative": "п'ять"
+        "genitive": ["п'яти", "п'ятьох"]
+        "dative": ["п'яти", "п'ятьом"]
+        "instrumental": ["п'ятьма", "п'ятьома"]
+      readings:
+        "nominative": "piat"
+        "genitive": ["piaty", "piatokh"]
+        "dative": ["piaty", "piatom"]
+        "instrumental": ["piatma", "piatoma"]
+      ipas:
+        "nominative": "pjɑtʲ"
+        "genitive": "pjɑˈtɪ"
+        "dative": "pjɑˈtɪ"
+        "instrumental": "pjɑtʲˈmɑ"
+    - lemma: "шість"
+      key: "shist"
+      reading: "shist"
+      ipa: "ʃisʲtʲ"
+      forms:
+        "nominative": "шість"
+        "genitive": ["шести", "шістьох"]
+        "dative": ["шести", "шістьом"]
+        "instrumental": ["шістьма", "шістьома"]
+      readings:
+        "nominative": "shist"
+        "genitive": ["shesty", "shistokh"]
+        "dative": ["shesty", "shistom"]
+        "instrumental": ["shistma", "shistoma"]
+      ipas:
+        "nominative": "ʃisʲtʲ"
+        "genitive": "ʃɛsˈtɪ"
+        "dative": "ʃɛsˈtɪ"
+        "instrumental": "ʃisʲtʲˈmɑ"
+    - lemma: "десять"
+      key: "desiat"
+      reading: "desiat"
+      ipa: "ˈdɛsʲɑtʲ"
+      forms:
+        "nominative": "десять"
+        "genitive": ["десяти", "десятьох"]
+        "dative": ["десяти", "десятьом"]
+        "instrumental": ["десятьма", "десятьома"]
+      readings:
+        "nominative": "desiat"
+        "genitive": ["desiaty", "desiatokh"]
+        "dative": ["desiaty", "desiatom"]
+        "instrumental": ["desiatma", "desiatoma"]
+      ipas:
+        "nominative": "ˈdɛsʲɑtʲ"
+        "genitive": "dɛsʲɑˈtɪ"
+        "dative": "dɛsʲɑˈtɪ"
+        "instrumental": "dɛsʲɑtʲˈmɑ"

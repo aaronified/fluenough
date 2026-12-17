@@ -1,0 +1,64 @@
+# Unit 81 grammar topic relative-clauses. Sources read: the en.wiktionary.org entries of який, що, хто and де (the glosses, the relative-pronoun senses, the declension table of який) and en.wikipedia.org 'Ukrainian grammar' (the adjective declension, the complementizers). Examples: Tatoeba, real sentences only.
+schema: 1
+id: "uk-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA 4.0). Examples are Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "який"
+      key: "yakyi"
+      reading: "yakyi"
+      ipa: "jɑˈkɪj"
+      forms:
+        "marker": "який"
+        "example": "Я знайшов ключ, який шукав."
+      readings:
+        "marker": "yakyi"
+        "example": "Ya znaishov kliuch, yakyi shukav."
+      ipas:
+        "marker": "jɑˈkɪj"
+        "example": "jɑ znɑjˈʃɔʋ klʲutʃ jɑˈkɪj ʃuˈkɑʋ"
+    - lemma: "що"
+      key: "shcho"
+      reading: "shcho"
+      ipa: "ʃtʃɔ"
+      forms:
+        "marker": "що"
+        "example": "Це те, що я хочу."
+      readings:
+        "marker": "shcho"
+        "example": "Tse te, shcho ya khochu."
+      ipas:
+        "marker": "ʃtʃɔ"
+        "example": "tsɛ tɛ ʃtʃɔ jɑ ˈxɔtʃu"
+    - lemma: "хто"
+      key: "khto"
+      reading: "khto"
+      ipa: "xtɔ"
+      forms:
+        "marker": "хто"
+        "example": "Ми ті, хто ми є."
+      readings:
+        "marker": "khto"
+        "example": "My ti, khto my ye."
+      ipas:
+        "marker": "xtɔ"
+        "example": "mɪ tʲi xtɔ mɪ jɛ"
+    - lemma: "де"
+      key: "de"
+      reading: "de"
+      ipa: "dɛ"
+      forms:
+        "marker": "де"
+        "example": "Ось будинок, де я виріс."
+      readings:
+        "marker": "de"
+        "example": "Os budynok, de ya vyris."
+      ipas:
+        "marker": "dɛ"
+        "example": "ɔsʲ buˈdɪnɔk dɛ jɑ ˈʋɪrʲis"

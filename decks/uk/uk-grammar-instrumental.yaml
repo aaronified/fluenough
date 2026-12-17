@@ -1,0 +1,244 @@
+# Unit 37 grammar topic instrumental. Sources read: en.wikipedia.org 'Ukrainian grammar' (the cases table and the declension tables) and the en.wiktionary.org declension tables of the nouns and pronouns, and the entry of the preposition з (its sense with somebody).
+schema: 1
+id: "uk-grammar-instrumental"
+part: "core"
+kind: "grammar"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and forms from English Wikipedia (Ukrainian grammar: the cases table and the declension tables) and the declension tables of the nouns and pronouns on English Wiktionary (CC BY-SA 4.0). A form is written only where the table has it; variants are listed after the first."
+pattern:
+  slots: ["nominative", "instrumental-singular", "instrumental-plural"]
+  entries:
+    - lemma: "брат"
+      key: "brat"
+      reading: "brat"
+      ipa: "brɑt"
+      forms:
+        "nominative": "брат"
+        "instrumental-singular": "братом"
+        "instrumental-plural": "братами"
+      readings:
+        "nominative": "brat"
+        "instrumental-singular": "bratom"
+        "instrumental-plural": "bratamy"
+      ipas:
+        "nominative": "brɑt"
+        "instrumental-singular": "ˈbrɑtɔm"
+        "instrumental-plural": "brɑˈtɑmɪ"
+    - lemma: "будинок"
+      key: "budynok"
+      reading: "budynok"
+      ipa: "buˈdɪnɔk"
+      forms:
+        "nominative": "будинок"
+        "instrumental-singular": "будинком"
+        "instrumental-plural": "будинками"
+      readings:
+        "nominative": "budynok"
+        "instrumental-singular": "budynkom"
+        "instrumental-plural": "budynkamy"
+      ipas:
+        "nominative": "buˈdɪnɔk"
+        "instrumental-singular": "buˈdɪnkɔm"
+        "instrumental-plural": "buˈdɪnkɑmɪ"
+    - lemma: "книга"
+      key: "knyha"
+      reading: "knyha"
+      ipa: "ˈknɪɦɑ"
+      forms:
+        "nominative": "книга"
+        "instrumental-singular": "книгою"
+        "instrumental-plural": "книгами"
+      readings:
+        "nominative": "knyha"
+        "instrumental-singular": "knyhoiu"
+        "instrumental-plural": "knyhamy"
+      ipas:
+        "nominative": "ˈknɪɦɑ"
+        "instrumental-singular": "ˈknɪɦɔju"
+        "instrumental-plural": "ˈknɪɦɑmɪ"
+    - lemma: "сестра"
+      key: "sestra"
+      reading: "sestra"
+      ipa: "sɛstˈrɑ"
+      forms:
+        "nominative": "сестра"
+        "instrumental-singular": "сестрою"
+        "instrumental-plural": "сестрами"
+      readings:
+        "nominative": "sestra"
+        "instrumental-singular": "sestroiu"
+        "instrumental-plural": "sestramy"
+      ipas:
+        "nominative": "sɛstˈrɑ"
+        "instrumental-singular": "sɛstˈrɔju"
+        "instrumental-plural": "ˈsɛstrɑmɪ"
+    - lemma: "вікно"
+      key: "vikno"
+      reading: "vikno"
+      ipa: "ʋikˈnɔ"
+      forms:
+        "nominative": "вікно"
+        "instrumental-singular": "вікном"
+        "instrumental-plural": "вікнами"
+      readings:
+        "nominative": "vikno"
+        "instrumental-singular": "viknom"
+        "instrumental-plural": "viknamy"
+      ipas:
+        "nominative": "ʋikˈnɔ"
+        "instrumental-singular": "ʋikˈnɔm"
+        "instrumental-plural": "ˈʋiknɑmɪ"
+    - lemma: "ніч"
+      key: "nich"
+      reading: "nich"
+      ipa: "nʲitʃ"
+      forms:
+        "nominative": "ніч"
+        "instrumental-singular": "ніччю"
+        "instrumental-plural": "ночами"
+      readings:
+        "nominative": "nich"
+        "instrumental-singular": "nichchiu"
+        "instrumental-plural": "nochamy"
+      ipas:
+        "nominative": "nʲitʃ"
+        "instrumental-singular": "ˈnʲitʃːu"
+        "instrumental-plural": "nɔˈtʃɑmɪ"
+    - lemma: "день"
+      key: "den"
+      reading: "den"
+      ipa: "dɛnʲ"
+      forms:
+        "nominative": "день"
+        "instrumental-singular": "днем"
+        "instrumental-plural": "днями"
+      readings:
+        "nominative": "den"
+        "instrumental-singular": "dnem"
+        "instrumental-plural": "dniamy"
+      ipas:
+        "nominative": "dɛnʲ"
+        "instrumental-singular": "dnɛm"
+        "instrumental-plural": "ˈdʲnʲɑmɪ"
+    - lemma: "місто"
+      key: "misto"
+      reading: "misto"
+      ipa: "ˈmistɔ"
+      forms:
+        "nominative": "місто"
+        "instrumental-singular": "містом"
+        "instrumental-plural": "містами"
+      readings:
+        "nominative": "misto"
+        "instrumental-singular": "mistom"
+        "instrumental-plural": "mistamy"
+      ipas:
+        "nominative": "ˈmistɔ"
+        "instrumental-singular": "ˈmistɔm"
+        "instrumental-plural": "misˈtɑmɪ"
+    - lemma: "мама"
+      key: "mama"
+      reading: "mama"
+      ipa: "ˈmɑmɑ"
+      forms:
+        "nominative": "мама"
+        "instrumental-singular": "мамою"
+        "instrumental-plural": "мамами"
+      readings:
+        "nominative": "mama"
+        "instrumental-singular": "mamoiu"
+        "instrumental-plural": "mamamy"
+      ipas:
+        "nominative": "ˈmɑmɑ"
+        "instrumental-singular": "ˈmɑmɔju"
+        "instrumental-plural": "ˈmɑmɑmɪ"
+    - lemma: "друг"
+      key: "druh"
+      reading: "druh"
+      ipa: "druɦ"
+      forms:
+        "nominative": "друг"
+        "instrumental-singular": "другом"
+        "instrumental-plural": "друзями"
+      readings:
+        "nominative": "druh"
+        "instrumental-singular": "druhom"
+        "instrumental-plural": "druziamy"
+      ipas:
+        "nominative": "druɦ"
+        "instrumental-singular": "ˈdruɦɔm"
+        "instrumental-plural": "ˈdruzʲɑmɪ"
+    - lemma: "учитель"
+      key: "uchytel"
+      reading: "uchytel"
+      ipa: "uˈtʃɪtɛlʲ"
+      forms:
+        "nominative": "учитель"
+        "instrumental-singular": "учителем"
+        "instrumental-plural": "учителями"
+      readings:
+        "nominative": "uchytel"
+        "instrumental-singular": "uchytelem"
+        "instrumental-plural": "uchyteliamy"
+      ipas:
+        "nominative": "uˈtʃɪtɛlʲ"
+        "instrumental-singular": "uˈtʃɪtɛlɛm"
+        "instrumental-plural": "utʃɪtɛˈlʲɑmɪ"
+    - lemma: "я"
+      key: "ya"
+      reading: "ya"
+      ipa: "jɑ"
+      forms:
+        "nominative": "я"
+        "instrumental-singular": "мною"
+        "instrumental-plural": null
+      readings:
+        "nominative": "ya"
+        "instrumental-singular": "mnoiu"
+      ipas:
+        "nominative": "jɑ"
+        "instrumental-singular": "ˈmnɔju"
+    - lemma: "ти"
+      key: "ty"
+      reading: "ty"
+      ipa: "tɪ"
+      forms:
+        "nominative": "ти"
+        "instrumental-singular": "тобою"
+        "instrumental-plural": null
+      readings:
+        "nominative": "ty"
+        "instrumental-singular": "toboiu"
+      ipas:
+        "nominative": "tɪ"
+        "instrumental-singular": "tɔˈbɔju"
+    - lemma: "він"
+      key: "vin"
+      reading: "vin"
+      ipa: "ʋin"
+      forms:
+        "nominative": "він"
+        "instrumental-singular": "ним"
+        "instrumental-plural": null
+      readings:
+        "nominative": "vin"
+        "instrumental-singular": "nym"
+      ipas:
+        "nominative": "ʋin"
+        "instrumental-singular": "nɪm"
+    - lemma: "вона"
+      key: "vona"
+      reading: "vona"
+      ipa: "ʋɔˈnɑ"
+      forms:
+        "nominative": "вона"
+        "instrumental-singular": "нею"
+        "instrumental-plural": null
+      readings:
+        "nominative": "vona"
+        "instrumental-singular": "neiu"
+      ipas:
+        "nominative": "ʋɔˈnɑ"
+        "instrumental-singular": "ˈnɛju"

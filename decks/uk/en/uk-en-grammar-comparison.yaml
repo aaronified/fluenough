@@ -1,0 +1,36 @@
+schema: 1
+id: "uk-en-grammar-comparison"
+kind: "layer"
+core: "uk-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Comparison: bigger, the biggest"
+license: "CC-BY-SA-4.0"
+description: "Eighteen adjectives with their comparative and superlative forms, as the Wiktionary entries list them. Where an entry lists no superlative the cell is empty. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Comparison: bigger, the biggest"
+  slot_name: "degree"
+  slots:
+    "positive": "the plain adjective (masculine nominative singular)"
+    "comparative": "more ...: bigger, better (comparative)"
+    "superlative": "the most ...: the biggest, the best (superlative)"
+  entries:
+    "velykyi": "big, large"
+    "malyi": "small, little"
+    "dobryi": "good"
+    "pohanyi": "bad"
+    "dovhyi": "long"
+    "harnyi": "beautiful, pretty, handsome"
+    "nyzkyi": "low"
+    "novyi": "new"
+    "staryi": "old"
+    "vysokyi": "high"
+    "vazhkyi": "heavy"
+    "lehkyi": "light, lightweight"
+    "shvydkyi": "fast, quick"
+    "dorohyi": "dear, expensive"
+    "deshevyi": "cheap"
+    "molodyi": "young"
+    "blyzkyi": "close, near"
+    "korotkyi": "short"
+  notes: "The comparative is made by dropping ий (yi) and adding ший (shyi) or іший (ishyi) (less often жчий (zhchyi) or щий (shchyi)), and the result is declined like a regular hard-stem adjective; the superlative is the comparative with the prefix най (nai) (English Wikipedia, Ukrainian grammar, Other forms of the adjective): довгий (dovhyi), довший (dovshyi), найдовший (naidovshyi); гарний (harnyi), гарніший (harnishyi), найгарніший (naiharnishyi); низький (nyzkyi), нижчий (nyzhchyi), найнижчий (nainyzhchyi). Some adjectives, many of them important, are irregular: великий (velykyi), більший (bilshyi), найбільший (naibilshyi); малий (malyi), менший (menshyi), найменший (naimenshyi); поганий (pohanyi), гірший (hirshyi), найгірший (naihirshyi); добрий (dobryi), кращий (krashchyi), найкращий (naikrashchyi). The Wiktionary entries also list a second comparative: ліпший (lipshyi) for добрий (dobryi) and гарний (harnyi), маліший (malishyi) for малий (malyi) and старіший (starishyi) for старий (staryi). The cell is empty where the entry has no superlative (старий (staryi), високий (vysokyi)). Where two forms are listed, the first is shown and both are accepted. A comparative is declined like a regular hard-stem adjective, so it agrees with its noun. In the Tatoeba sentences of this unit than is written за (za) or ніж (nizh): Том кращий за нас (Tom krashchyi za nas), Ти кращий, ніж Том (Ty krashchyi, nizh Tom)."

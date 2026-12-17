@@ -1,0 +1,21 @@
+schema: 1
+id: "uk-en-grammar-conditional"
+kind: "layer"
+core: "uk-grammar-conditional"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The conditional: would, if only"
+license: "CC-BY-SA-4.0"
+description: "Four words for the conditional: би (by) and б (b) (would), якби (yakby) (if, of an unreal condition) and якщо (yakshcho) (if, of a real one), each with a real Tatoeba sentence. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The conditional: would, if only"
+  slot_name: "marker"
+  slots:
+    "marker": "the word"
+    "example": "a real Tatoeba sentence that uses it"
+  entries:
+    "by": "би: would; it expresses an unreal or hypothetical statement, following a consonant (Wiktionary). Example from Tatoeba: I wish I'd known. (sentence 5838486, translation 2549365)."
+    "b": "б: the form of би (by) following a vowel (Wiktionary). Example from Tatoeba: That'd be great. (sentence 5200510, translation 3727846)."
+    "yakby": "якби: if, if only; it introduces an unreal conditional, and is different from якщо (yakshcho) (Wiktionary). Example from Tatoeba: I'd have gone if I could've. (sentence 7076349, translation 6353025)."
+    "yakshcho": "якщо: if, in case; it introduces a real condition, and for unreal conditions the entry points to якби (yakby) (Wiktionary). Example from Tatoeba: I will come if I can. (sentence 6897783, translation 6897478)."
+  notes: "The conditional mood is used to state hypothetical states, wishes and desires (English Wikipedia, Ukrainian grammar, Conditional active mood). The present conditional is made from the particle би (by), or its short form б (b), and the past form of the verb, which is the same as the past indicative: so the verb agrees with the subject in gender and number, as in я би хотів (ya by khotiv) (I would like). The past conditional, according to the same page, adds the past of бути (buty) after би (by) (як я би був знав (yak ya by buv znav), had I known) or is made with якби (yakby) and the past form of the verb (якби я знав (yakby ya znav)). Wiktionary gives би (by) after a consonant and б (b) after a vowel, and calls якби (yakby) the word for an unreal conditional, different from якщо (yakshcho), which introduces a real one. The word order is free: the sentences show би (by) after the verb (хотів би (khotiv by)), after the subject (я б зробив (ya b zrobyv)) and after a question word (що б зробив ти (shcho b zrobyv ty)). The Wikipedia page does not give a rule for where the particle goes, so none is stated here. Sources: Wikipedia, Ukrainian grammar; English Wiktionary entries би (by), б (b), якби (yakby), якщо (yakshcho); Tatoeba (CC BY 2.0 FR)."

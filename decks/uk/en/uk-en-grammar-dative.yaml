@@ -1,0 +1,33 @@
+schema: 1
+id: "uk-en-grammar-dative"
+kind: "layer"
+core: "uk-grammar-dative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The dative: to someone"
+license: "CC-BY-SA-4.0"
+description: "Eleven nouns and four pronouns in the nominative and the dative, singular and plural. The dative is the case of мові (movi): to the language, to someone, for someone. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The dative: to someone"
+  slot_name: "form"
+  slots:
+    "nominative": "the dictionary form (nominative)"
+    "dative-singular": "to the one (dative singular)"
+    "dative-plural": "to the many (dative plural)"
+  entries:
+    "brat": "brother (a masculine person)"
+    "budynok": "house (a masculine thing)"
+    "knyha": "book (feminine in а (a))"
+    "sestra": "sister (feminine in а (a), with the stress moving)"
+    "vikno": "window (neuter in о (o))"
+    "nich": "night (feminine in a consonant)"
+    "den": "day (a masculine noun with a vowel dropped in the oblique cases)"
+    "misto": "city; town (neuter in о (o))"
+    "mama": "mum (feminine in а (a))"
+    "druh": "friend (a masculine person; the plural has a changed consonant)"
+    "uchytel": "teacher (a masculine person in ь (the soft sign))"
+    "ya": "I (a personal pronoun: no plural column)"
+    "ty": "you (one person, informal) (a personal pronoun: no plural column)"
+    "vin": "he; it (masculine) (a personal pronoun: no plural column)"
+    "vona": "she; it (feminine) (a personal pronoun: no plural column)"
+  notes: "The dative says to: мові (movi) is to the language (English Wikipedia, Ukrainian grammar, Cases). A feminine noun in а (a) takes і (i): мама (mama), мамі (mami); сестра (sestra), сестрі (sestri); a velar consonant changes with it (the second palatalization of the same page): книга (knyha), книзі (knyzi). A feminine noun in a consonant also takes і (i): ніч (nich), ночі (nochi). A neuter noun takes у (u): вікно (vikno), вікну (viknu). A masculine noun takes ові (ovi) or у (u), and the page notes that ові (ovi) is preferred for animate masculine nouns: брат (brat), братові (bratovi) or брату (bratu); a soft masculine noun takes еві (evi) or ю (yu) (учитель (uchytel), учителеві (uchytelevi), учителю (uchyteliu)). The dative plural ends in ам (am) or, after a soft consonant, ям (yam): братам (bratam), книгам (knyham), учителям (uchyteliam). Wiktionary lists завдяки (zavdiaky) (thanks to) and всупереч (vsuperech) (despite) among the prepositions governing the dative, and says that with подобатися (podobatysia) (to like) the person who likes takes the dative case. The pronoun forms are Wiktionary's: мені (meni), тобі (tobi), йому (yomu), їй (yii) (for we, you and they: нам (nam), вам (vam), їм (yim)). Where two forms are listed, the first is shown and both are accepted."

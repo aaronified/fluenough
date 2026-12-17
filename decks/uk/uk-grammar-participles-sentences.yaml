@@ -1,0 +1,186 @@
+# Unit 73 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair; the forms are those of the Wiktionary tables of the verbs and nouns.
+schema: 1
+id: "uk-grammar-participles-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #918612, #6479376, #490547, #6928292, #2658680, #379951, #506872, #552707, #7666210, #6146629, #7146672, #7298834, #6489032, #5953975, #5963675, #2187682; English sentence ids #303562, #5131999, #290042, #6554463, #259147, #268707, #319299, #426609, #2285825, #21480, #428787, #2248741, #2247521, #2247529, #2182532, #2200123. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-9900"
+    target: "Він йшов кульгаючи."
+    reading: "Vin yshov kulhaiuchy."
+    ipa: "ʋin jʃɔʋ kulʲˈɦɑjutʃɪ"
+    phonetic: "[ʋin̪ jʃɔw kʊlʲˈɦɑjʊtʃe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/918612" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "йшов", base: "йти", reading: "yty" }, { word: "кульгаючи", base: "кульгати", reading: "kulhaty" }]
+  - id: "uk-9901"
+    target: "Він помер, сміючись."
+    reading: "Vin pomer, smiiuchys."
+    ipa: "ʋin pɔˈmɛr smijuˈtʃɪsʲ"
+    phonetic: "[ʋin̪ poˈmɛɾ s̪mijʊˈtʃɪ̞s̪ʲ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6479376" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "помер", base: "померти", reading: "pomerty" }, { word: "сміючись", base: "сміятися", reading: "smiiatysia" }]
+  - id: "uk-9902"
+    target: "Він пішов, не попрощавшись."
+    reading: "Vin pishov, ne poproshchavshys."
+    ipa: "ʋin piˈʃɔʋ nɛ pɔprɔˈʃtʃɑʋʃɪsʲ"
+    phonetic: "[ʋin̪ piˈʃɔw n̪ɛ popɾoˈʃtʃɑwʃes̪ʲ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/490547" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "пішов", base: "піти", reading: "pity" }, { word: "не", base: "не", reading: "ne" }, { word: "попрощавшись", base: "попрощатися", reading: "poproshchatysia" }]
+  - id: "uk-9903"
+    target: "Вони пішли, не заплативши."
+    reading: "Vony pishly, ne zaplatyvshy."
+    ipa: "ʋɔˈnɪ piʃˈlɪ nɛ zɑplɑˈtɪʋʃɪ"
+    phonetic: "[ʋoˈn̪ɪ̞ piʃˈɫɪ̞ n̪ɛ z̪ɐpɫɐˈt̪ɪ̞wʃe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6928292" }
+    bases: [{ word: "Вони", ref: "uk-0108" }, { word: "пішли", base: "піти", reading: "pity" }, { word: "не", base: "не", reading: "ne" }, { word: "заплативши", base: "заплатити", reading: "zaplatyty" }]
+  - id: "uk-9904"
+    target: "Зачинивши всі двері, я пішов спати."
+    reading: "Zachynyvshy vsi dveri, ya pishov spaty."
+    ipa: "zɑtʃɪˈnɪʋʃɪ ʋsʲi ˈdʋɛrʲi jɑ piˈʃɔʋ ˈspɑtɪ"
+    phonetic: "[z̪ɐtʃeˈn̪ɪ̞wʃe ws̪ʲi ˈd̪ʋɛɾʲi jɑ piˈʃɔw ˈs̪pɑt̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2658680" }
+    bases: [{ word: "Зачинивши", base: "зачинити", reading: "zachynyty" }, { word: "всі", ref: "uk-1388" }, { word: "двері", ref: "uk-2844" }, { word: "я", ref: "uk-0103" }, { word: "пішов", base: "піти", reading: "pity" }, { word: "спати", ref: "uk-1653" }]
+  - id: "uk-9905"
+    target: "Поївши, я попросив рахунок."
+    reading: "Poivshy, ya poprosyv rakhunok."
+    ipa: "pɔˈjiʋʃɪ jɑ pɔprɔˈsɪʋ rɑˈxunɔk"
+    phonetic: "[poˈjiwʃe jɑ popɾoˈs̪ɪ̞w ɾɐˈxun̪ok]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/379951" }
+    bases: [{ word: "Поївши", base: "поїсти", reading: "poisty" }, { word: "я", ref: "uk-0103" }, { word: "попросив", base: "попросити", reading: "poprosyty" }, { word: "рахунок", base: "рахунок", reading: "rakhunok" }]
+  - id: "uk-9906"
+    target: "Батько читає газету, поїдаючи свій сніданок."
+    reading: "Batko chytaie hazetu, poidaiuchy svii snidanok."
+    ipa: "ˈbɑtʲkɔ tʃɪˈtɑjɛ ɦɑˈzɛtu pɔjiˈdɑjutʃɪ sʋij sʲnʲiˈdɑnɔk"
+    phonetic: "[ˈbɑtʲko tʃeˈt̪ɑje ɦɐˈz̪ɛt̪ʊ pojiˈd̪ɑjʊtʃe s̪ʋij s̪ʲn̪ʲiˈd̪ɑn̪ok]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/506872" }
+    bases: [{ word: "Батько", ref: "uk-0120" }, { word: "читає", ref: "uk-0522" }, { word: "газету", ref: "uk-2805" }, { word: "поїдаючи", base: "поїдати", reading: "poidaty" }, { word: "свій", ref: "uk-1391" }, { word: "сніданок", ref: "uk-2342" }]
+  - id: "uk-9907"
+    target: "Краще померти стоячи, ніж жити на колінах."
+    reading: "Krashche pomerty stoiachy, nizh zhyty na kolinakh."
+    ipa: "ˈkrɑʃtʃɛ pɔˈmɛrtɪ stɔjɑˈtʃɪ nʲiʒ ˈʒɪtɪ nɑ kɔˈlʲinɑx"
+    phonetic: "[ˈkɾɑʃtʃe poˈmɛɾt̪e s̪t̪ojɐˈtʃɪ̞ n̪ʲiʒ ˈʒɪ̞t̪e n̪ɑ koˈlʲin̪ɐx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/552707" }
+    bases: [{ word: "Краще", ref: "uk-1776" }, { word: "померти", base: "померти", reading: "pomerty" }, { word: "стоячи", ref: "uk-1661" }, { word: "ніж", ref: "uk-2348" }, { word: "жити", ref: "uk-1581" }, { word: "на", ref: "uk-2003" }, { word: "колінах", ref: "uk-2646" }]
+  - id: "uk-9908"
+    target: "Не чіпай нічого, не запитавши."
+    reading: "Ne chipai nichoho, ne zapytavshy."
+    ipa: "nɛ tʃiˈpɑj nʲiˈtʃɔɦɔ nɛ zɑpɪˈtɑʋʃɪ"
+    phonetic: "[n̪ɛ tʃiˈpɑj n̪ʲiˈtʃɔɦo n̪ɛ z̪ɐpeˈt̪ɑwʃe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7666210" }
+    bases: [{ word: "Не", base: "не", reading: "ne" }, { word: "чіпай", base: "чіпати", reading: "chipaty" }, { word: "нічого", ref: "uk-1383" }, { word: "запитавши", base: "запитати", reading: "zapytaty" }]
+  - id: "uk-9909"
+    target: "Кинувши інститут, він зайнявся бізнесом."
+    reading: "Kynuvshy instytut, vin zainiavsia biznesom."
+    ipa: "ˈkɪnuʋʃɪ instɪˈtut ʋin zɑjˈnʲɑʋsʲɑ ˈbiznɛsɔm"
+    phonetic: "[ˈkɪ̞n̪ʊwʃe in̪s̪t̪eˈt̪ut̪ ʋin̪ z̪ɐjˈn̪ʲɑws̪ʲɐ ˈbiz̪n̪es̪om]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6146629" }
+    bases: [{ word: "Кинувши", base: "кинути", reading: "kynuty" }, { word: "інститут", ref: "uk-2714" }, { word: "він", ref: "uk-0105" }, { word: "зайнявся", base: "зайнятися", reading: "zainiatysia" }, { word: "бізнесом", base: "бізнес", reading: "biznes" }]
+  - id: "uk-9910"
+    target: "Мій ніж зламаний."
+    reading: "Mii nizh zlamanyi."
+    ipa: "mij nʲiʒ ˈzlɑmɑnɪj"
+    phonetic: "[mij n̪ʲiʒ ˈz̪ɫɑmɐn̪ej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7146672" }
+    bases: [{ word: "Мій", ref: "uk-1372" }, { word: "ніж", ref: "uk-2348" }, { word: "зламаний", base: "зламаний", reading: "zlamanyi" }]
+  - id: "uk-9911"
+    target: "Він не замкнений."
+    reading: "Vin ne zamknenyi."
+    ipa: "ʋin nɛ ˈzɑmknɛnɪj"
+    phonetic: "[ʋin̪ n̪ɛ ˈz̪ɑmkn̪en̪ej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7298834" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "не", base: "не", reading: "ne" }, { word: "замкнений", base: "замкнути", reading: "zamknuty" }]
+  - id: "uk-9912"
+    target: "Я був здивований."
+    reading: "Ya buv zdyvovanyi."
+    ipa: "jɑ buʋ zdɪˈʋɔʋɑnɪj"
+    phonetic: "[jɑ buw z̪d̪eˈʋɔʋɐn̪ej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6489032" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "був", ref: "uk-0640" }, { word: "здивований", base: "здивований", reading: "zdyvovanyi" }]
+  - id: "uk-9913"
+    target: "Я був засмучений."
+    reading: "Ya buv zasmuchenyi."
+    ipa: "jɑ buʋ zɑsˈmutʃɛnɪj"
+    phonetic: "[jɑ buw z̪ɐs̪ˈmutʃen̪ej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5953975" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "був", ref: "uk-0640" }, { word: "засмучений", base: "засмучений", reading: "zasmuchenyi" }]
+  - id: "uk-9914"
+    target: "Я був уражений."
+    reading: "Ya buv urazhenyi."
+    ipa: "jɑ buʋ uˈrɑʒɛnɪj"
+    phonetic: "[jɑ buw ʊˈɾɑʒen̪ej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5963675" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "був", ref: "uk-0640" }, { word: "уражений", base: "уразити", reading: "urazyty" }]
+  - id: "uk-9915"
+    target: "Наш час обмежений."
+    reading: "Nash chas obmezhenyi."
+    ipa: "nɑʃ tʃɑs ɔbˈmɛʒɛnɪj"
+    phonetic: "[n̪ɑʃ tʃɑs̪ obˈmɛʒen̪ej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2187682" }
+    bases: [{ word: "Наш", ref: "uk-1376" }, { word: "час", ref: "uk-1930" }, { word: "обмежений", base: "обмежений", reading: "obmezhenyi" }]

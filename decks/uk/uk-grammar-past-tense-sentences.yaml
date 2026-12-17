@@ -1,0 +1,175 @@
+# Unit 40 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair; the forms are those of the Wiktionary tables of the verbs and nouns.
+schema: 1
+id: "uk-grammar-past-tense-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #8084190, #6332442, #2727210, #6317211, #6833912, #7888178, #6538207, #7973161, #7300043, #5954039, #7680033, #8105401, #8856338, #6790669, #6543172; English sentence ids #288289, #296902, #299817, #290430, #310632, #7719054, #314875, #7387829, #2248906, #2248839, #2250976, #7453393, #2243384, #1911904, #1652316. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-9100"
+    target: "Він купив шапку."
+    reading: "Vin kupyv shapku."
+    ipa: "ʋin kuˈpɪʋ ˈʃɑpku"
+    phonetic: "[ʋin̪ kʊˈpɪ̞w ˈʃɑpkʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8084190" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "купив", base: "купити", reading: "kupyty" }, { word: "шапку", ref: "uk-2919" }]
+  - id: "uk-9101"
+    target: "Він помер учора."
+    reading: "Vin pomer uchora."
+    ipa: "ʋin pɔˈmɛr uˈtʃɔrɑ"
+    phonetic: "[ʋin̪ poˈmɛɾ ʊˈtʃɔɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6332442" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "помер", base: "померти", reading: "pomerty" }, { word: "учора", base: "учора", reading: "uchora" }]
+  - id: "uk-9102"
+    target: "Він пішов спати."
+    reading: "Vin pishov spaty."
+    ipa: "ʋin piˈʃɔʋ ˈspɑtɪ"
+    phonetic: "[ʋin̪ piˈʃɔw ˈs̪pɑt̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2727210" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "пішов", base: "піти", reading: "pity" }, { word: "спати", ref: "uk-1653" }]
+  - id: "uk-9103"
+    target: "Він був там сам."
+    reading: "Vin buv tam sam."
+    ipa: "ʋin buʋ tɑm sɑm"
+    phonetic: "[ʋin̪ buw t̪ɑm s̪ɑm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6317211" }
+    bases: [{ word: "Він", ref: "uk-0105" }, { word: "був", ref: "uk-0640" }, { word: "там", ref: "uk-0129" }, { word: "сам", ref: "uk-1385" }]
+  - id: "uk-9104"
+    target: "Вона робила чай."
+    reading: "Vona robyla chai."
+    ipa: "ʋɔˈnɑ rɔˈbɪlɑ tʃɑj"
+    phonetic: "[ʋoˈn̪ɑ ɾoˈbɪ̞ɫɐ tʃɑj]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6833912" }
+    bases: [{ word: "Вона", ref: "uk-0106" }, { word: "робила", ref: "uk-0521" }, { word: "чай", ref: "uk-0425" }]
+  - id: "uk-9105"
+    target: "Вона випила каву."
+    reading: "Vona vypyla kavu."
+    ipa: "ʋɔˈnɑ ˈʋɪpɪlɑ ˈkɑʋu"
+    phonetic: "[ʋoˈn̪ɑ ˈʋɪ̞peɫɐ ˈkɑʋʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7888178" }
+    bases: [{ word: "Вона", ref: "uk-0106" }, { word: "випила", base: "випити", reading: "vypyty" }, { word: "каву", ref: "uk-2340" }]
+  - id: "uk-9106"
+    target: "Вона підняла руку."
+    reading: "Vona pidniala ruku."
+    ipa: "ʋɔˈnɑ pidʲnʲɑˈlɑ ˈruku"
+    phonetic: "[ʋoˈn̪ɑ pid̪ʲn̪ʲɐˈɫɑ ˈɾukʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6538207" }
+    bases: [{ word: "Вона", ref: "uk-0106" }, { word: "підняла", base: "підняти", reading: "pidniaty" }, { word: "руку", ref: "uk-2643" }]
+  - id: "uk-9107"
+    target: "Вона забула пароль."
+    reading: "Vona zabula parol."
+    ipa: "ʋɔˈnɑ zɑˈbulɑ pɑˈrɔlʲ"
+    phonetic: "[ʋoˈn̪ɑ z̪ɐˈbuɫɐ pɐˈɾɔlʲ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7973161" }
+    bases: [{ word: "Вона", ref: "uk-0106" }, { word: "забула", base: "забути", reading: "zabuty" }, { word: "пароль", base: "пароль", reading: "parol" }]
+  - id: "uk-9108"
+    target: "Це було вчора."
+    reading: "Tse bulo vchora."
+    ipa: "tsɛ buˈlɔ ˈʋtʃɔrɑ"
+    phonetic: "[t̪s̪ɛ bʊˈɫɔ ˈwtʃɔɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7300043" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "було", ref: "uk-0640" }, { word: "вчора", ref: "uk-1942" }]
+  - id: "uk-9109"
+    target: "Це було тут."
+    reading: "Tse bulo tut."
+    ipa: "tsɛ buˈlɔ tut"
+    phonetic: "[t̪s̪ɛ bʊˈɫɔ t̪ut̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5954039" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "було", ref: "uk-0640" }, { word: "тут", ref: "uk-0128" }]
+  - id: "uk-9110"
+    target: "Це було дивно."
+    reading: "Tse bulo dyvno."
+    ipa: "tsɛ buˈlɔ ˈdɪʋnɔ"
+    phonetic: "[t̪s̪ɛ bʊˈɫɔ ˈd̪ɪ̞wn̪o]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7680033" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "було", ref: "uk-0640" }, { word: "дивно", base: "дивно", reading: "dyvno" }]
+  - id: "uk-9111"
+    target: "Ми їли яблука."
+    reading: "My yily yabluka."
+    ipa: "mɪ ˈjilɪ ˈjɑblukɑ"
+    phonetic: "[mɪ̞ ˈjiɫe ˈjɑbɫʊkɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8105401" }
+    bases: [{ word: "Ми", ref: "uk-0107" }, { word: "їли", ref: "uk-1651" }, { word: "яблука", ref: "uk-0422" }]
+  - id: "uk-9112"
+    target: "Вони були тут."
+    reading: "Vony buly tut."
+    ipa: "ʋɔˈnɪ buˈlɪ tut"
+    phonetic: "[ʋoˈn̪ɪ̞ bʊˈɫɪ̞ t̪ut̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8856338" }
+    bases: [{ word: "Вони", ref: "uk-0108" }, { word: "були", ref: "uk-0640" }, { word: "тут", ref: "uk-0128" }]
+  - id: "uk-9113"
+    target: "Ми пішли разом."
+    reading: "My pishly razom."
+    ipa: "mɪ piʃˈlɪ ˈrɑzɔm"
+    phonetic: "[mɪ̞ piʃˈɫɪ̞ ˈɾɑz̪om]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6790669" }
+    bases: [{ word: "Ми", ref: "uk-0107" }, { word: "пішли", base: "піти", reading: "pity" }, { word: "разом", ref: "uk-1742" }]
+  - id: "uk-9114"
+    target: "Ви бачили це?"
+    reading: "Vy bachyly tse?"
+    ipa: "ʋɪ ˈbɑtʃɪlɪ tsɛ"
+    phonetic: "[ʋɪ̞ ˈbɑtʃeɫe t̪s̪ɛ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6543172" }
+    bases: [{ word: "Ви", ref: "uk-1370" }, { word: "бачили", ref: "uk-1654" }, { word: "це", ref: "uk-1378" }]

@@ -1,0 +1,36 @@
+schema: 1
+id: "uk-en-grammar-aspect-pairs"
+kind: "layer"
+core: "uk-grammar-aspect-pairs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Aspect pairs: imperfective and perfective"
+license: "CC-BY-SA-4.0"
+description: "Nineteen verbs as an imperfective and its perfective partner, as each Wiktionary headword line gives it. The imperfective is for an action that is going on, repeated or habitual, the perfective for one that is completed. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Aspect pairs: imperfective and perfective"
+  slot_name: "aspect"
+  slots:
+    "imperfective": "the action in progress, repeated or habitual (imperfective)"
+    "perfective": "the action completed (perfective)"
+  entries:
+    "chytaty": "to read"
+    "pysaty": "to write"
+    "robyty": "to do, to make"
+    "pyty": "to drink"
+    "rozumity": "to understand, to comprehend"
+    "maliuvaty": "to draw"
+    "kydaty": "to throw, to cast, to fling"
+    "hotuvaty": "to prepare, to ready, make ready"
+    "kazaty": "to say, to tell"
+    "bachyty": "to see (perceive with the eyes)"
+    "kupuvaty": "to buy, to purchase"
+    "davaty": "to give"
+    "braty": "to take"
+    "dopomahaty": "to help"
+    "hovoryty": "to speak, to talk"
+    "yisty": "to eat (consume)"
+    "ity": "to go (on foot), to walk (to)"
+    "vchyty": "to teach"
+    "nesty": "to carry (on foot)"
+  notes: "Every Ukrainian verb has one of two aspects (English Wikipedia, Ukrainian grammar, Aspect). The imperfective denotes an action that is taking place, is ongoing, is repetitive or is habitual; the perfective indicates an action that is completed, is the result of an action, is the beginning of an action, or is shorter or longer than usual. As a result perfective verbs have no present tense. Most pairs are made by a prefix: читати (chytaty), прочитати (prochytaty); писати (pysaty), написати (napysaty); пити (pyty), випити (vypyty); робити (robyty), зробити (zrobyty); розуміти (rozumity), зрозуміти (zrozumity); малювати (maliuvaty), намалювати (namaliuvaty) (the page's pairs with the prefixes про (pro), на (na), ви (vy) and з (z)). A few pairs change the end instead: кидати (kydaty), кинути (kynuty); a few use another verb: брати (braty), взяти (vziaty). A verb can have two perfective partners (пити (pyty) has випити (vypyty) and also попити (popyty) on its entry): the shown one is the first on the headword line. The partner is named in the headword line of each Wiktionary entry; the meaning listed is the entry's first sense, and a perfective partner often adds a nuance of completion."

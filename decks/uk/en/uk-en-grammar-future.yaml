@@ -1,0 +1,36 @@
+schema: 1
+id: "uk-en-grammar-future"
+kind: "layer"
+core: "uk-grammar-future"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The future tense"
+license: "CC-BY-SA-4.0"
+description: "Fifteen verbs in the future, one form for each person. Seven imperfective verbs show the compound future (я буду читати (ya budu chytaty)) and the simple one (я читатиму (ya chytatymu)); eight perfective verbs show their one future form. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The future tense"
+  slot_name: "person"
+  slots:
+    "ya": "I (я (ya))"
+    "ty": "you, one person (ти (ty))"
+    "vin": "he, she or it (він (vin), вона (vona), воно (vono))"
+    "my": "we (ми (my))"
+    "vy": "you, more than one person or polite (ви (vy))"
+    "vony": "they (вони (vony))"
+  entries:
+    "chytaty": "to read (imperfective)"
+    "pysaty": "to write (imperfective)"
+    "robyty": "to do; to make (imperfective)"
+    "hovoryty": "to speak; to say (imperfective)"
+    "yisty": "to eat (imperfective)"
+    "pyty": "to drink (imperfective)"
+    "znaty": "to know (imperfective)"
+    "prochytaty": "to read, to finish reading (perfective)"
+    "napysaty": "to write, to finish writing (perfective)"
+    "zrobyty": "to do; to make (perfective)"
+    "skazaty": "to say; to tell (perfective)"
+    "pobachyty": "to see, to catch sight of (perfective)"
+    "kupyty": "to buy (perfective)"
+    "vziaty": "to take (perfective)"
+    "daty": "to give (perfective)"
+  notes: "Ukrainian has two ways to make the future. An imperfective verb has the compound future, the present of бути (buty) plus the infinitive (я буду читати (ya budu chytaty), I will read), and the simple future, the infinitive plus му (mu), меш (mesh), ме (me), мемо (memo), мете (mete), муть (mut) (я читатиму (ya chytatymu)); the two do not differ in meaning, and the compound form is used more often (English Wikipedia, Ukrainian grammar, Future active tense). The compound form is shown first and the simple one is also accepted. A perfective verb has no present tense (Wikipedia, Aspect): its present-looking forms mean the future, so прочитаю (prochytaiu) is I will read it through, and напишу (napyshu) is I will write it. The future forms of perfective verbs are those on the verbs' Wiktionary tables. Two of them are irregular: взяти (vziaty) has візьму (vizmu) and дати (daty) has дам (dam), дасте (daste). The forms of він (vin) are the same for вона (vona) and воно (vono)."

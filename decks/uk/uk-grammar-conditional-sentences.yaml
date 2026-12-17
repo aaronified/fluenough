@@ -1,0 +1,153 @@
+# Unit 77 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair.
+schema: 1
+id: "uk-grammar-conditional-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #6892222, #7958877, #5935986, #7003611, #6676925, #5816682, #6474288, #1126970, #698467, #7076349, #5731382, #7076350, #5872452; English sentence ids #8847777, #2547885, #3823427, #1357347, #2892829, #2891954, #2247650, #1126965, #276985, #6353025, #3818808, #6353025, #5850642. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-10000"
+    target: "Я би зачекала."
+    reading: "Ya by zachekala."
+    ipa: "jɑ bɪ zɑtʃɛˈkɑlɑ"
+    phonetic: "[jɑ bɪ̞ z̪ɐtʃeˈkɑɫɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6892222" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "би", base: "би", reading: "by" }, { word: "зачекала", base: "зачекати", reading: "zachekaty" }]
+  - id: "uk-10001"
+    target: "Я би не радив."
+    reading: "Ya by ne radyv."
+    ipa: "jɑ bɪ nɛ ˈrɑdɪʋ"
+    phonetic: "[jɑ bɪ̞ n̪ɛ ˈɾɑd̪ew]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7958877" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "би", base: "би", reading: "by" }, { word: "не", base: "не", reading: "ne" }, { word: "радив", base: "радити", reading: "radyty" }]
+  - id: "uk-10002"
+    target: "Я б це зробив."
+    reading: "Ya b tse zrobyv."
+    ipa: "jɑ b tsɛ zrɔˈbɪʋ"
+    phonetic: "[jɑ b t̪s̪ɛ z̪ɾoˈbɪ̞w]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5935986" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "б", base: "би", reading: "by" }, { word: "це", ref: "uk-1378" }, { word: "зробив", base: "зробити", reading: "zrobyty" }]
+  - id: "uk-10003"
+    target: "Що б зробив ти?"
+    reading: "Shcho b zrobyv ty?"
+    ipa: "ʃtʃɔ b zrɔˈbɪʋ tɪ"
+    phonetic: "[ʃtʃɔ b z̪ɾoˈbɪ̞w t̪ɪ̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7003611" }
+    bases: [{ word: "Що", ref: "uk-0130" }, { word: "б", base: "би", reading: "by" }, { word: "зробив", base: "зробити", reading: "zrobyty" }, { word: "ти", ref: "uk-0104" }]
+  - id: "uk-10004"
+    target: "Куди б ти пішла?"
+    reading: "Kudy b ty pishla?"
+    ipa: "kuˈdɪ b tɪ piʃˈlɑ"
+    phonetic: "[kʊˈd̪ɪ̞ b t̪ɪ̞ piʃˈɫɑ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6676925" }
+    bases: [{ word: "Куди", base: "куди", reading: "kudy" }, { word: "б", base: "би", reading: "by" }, { word: "ти", ref: "uk-0104" }, { word: "пішла", base: "піти", reading: "pity" }]
+  - id: "uk-10005"
+    target: "Це було б важко."
+    reading: "Tse bulo b vazhko."
+    ipa: "tsɛ buˈlɔ b ˈʋɑʒkɔ"
+    phonetic: "[t̪s̪ɛ bʊˈɫɔ b ˈʋɑʒko]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5816682" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "було", ref: "uk-0640" }, { word: "б", base: "би", reading: "by" }, { word: "важко", base: "важко", reading: "vazhko" }]
+  - id: "uk-10006"
+    target: "Я був би вдячним."
+    reading: "Ya buv by vdiachnym."
+    ipa: "jɑ buʋ bɪ ˈʋdʲɑtʃnɪm"
+    phonetic: "[jɑ buw bɪ̞ ˈwd̪ʲɑtʃn̪em]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6474288" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "був", ref: "uk-0640" }, { word: "би", base: "би", reading: "by" }, { word: "вдячним", base: "вдячний", reading: "vdiachnyi" }]
+  - id: "uk-10007"
+    target: "Я б хотів запитати."
+    reading: "Ya b khotiv zapytaty."
+    ipa: "jɑ b xɔˈtʲiʋ zɑpɪˈtɑtɪ"
+    phonetic: "[jɑ b xoˈtʲiw z̪ɐpeˈt̪ɑt̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1126970" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "б", base: "би", reading: "by" }, { word: "хотів", ref: "uk-0523" }, { word: "запитати", base: "запитати", reading: "zapytaty" }]
+  - id: "uk-10008"
+    target: "Якби я знав!"
+    reading: "Yakby ya znav!"
+    ipa: "jɑɡˈbɪ jɑ znɑʋ"
+    phonetic: "[jɐɡˈbɪ̞ jɑ z̪n̪ɑw]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/698467" }
+    bases: [{ word: "Якби", base: "якби", reading: "yakby" }, { word: "я", ref: "uk-0103" }, { word: "знав", ref: "uk-1657" }]
+  - id: "uk-10009"
+    target: "Я би пішов, якби міг."
+    reading: "Ya by pishov, yakby mih."
+    ipa: "jɑ bɪ piˈʃɔʋ jɑɡˈbɪ miɦ"
+    phonetic: "[jɑ bɪ̞ piˈʃɔw jɐɡˈbɪ̞ miɦ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7076349" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "би", base: "би", reading: "by" }, { word: "пішов", base: "піти", reading: "pity" }, { word: "якби", base: "якби", reading: "yakby" }, { word: "міг", ref: "uk-0524" }]
+  - id: "uk-10010"
+    target: "Том пішов би, якби міг."
+    reading: "Tom pishov by, yakby mih."
+    ipa: "tɔm piˈʃɔʋ bɪ jɑɡˈbɪ miɦ"
+    phonetic: "[t̪ɔm piˈʃɔw bɪ̞ jɐɡˈbɪ̞ miɦ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5731382" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "пішов", base: "піти", reading: "pity" }, { word: "би", base: "би", reading: "by" }, { word: "якби", base: "якби", reading: "yakby" }, { word: "міг", ref: "uk-0524" }]
+  - id: "uk-10011"
+    target: "Я би пішла, якби могла."
+    reading: "Ya by pishla, yakby mohla."
+    ipa: "jɑ bɪ piʃˈlɑ jɑɡˈbɪ mɔɦˈlɑ"
+    phonetic: "[jɑ bɪ̞ piʃˈɫɑ jɐɡˈbɪ̞ moɦˈɫɑ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7076350" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "би", base: "би", reading: "by" }, { word: "пішла", base: "піти", reading: "pity" }, { word: "якби", base: "якби", reading: "yakby" }, { word: "могла", ref: "uk-0524" }]
+  - id: "uk-10012"
+    target: "Я би зробив це, якби міг."
+    reading: "Ya by zrobyv tse, yakby mih."
+    ipa: "jɑ bɪ zrɔˈbɪʋ tsɛ jɑɡˈbɪ miɦ"
+    phonetic: "[jɑ bɪ̞ z̪ɾoˈbɪ̞w t̪s̪ɛ jɐɡˈbɪ̞ miɦ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5872452" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "би", base: "би", reading: "by" }, { word: "зробив", base: "зробити", reading: "zrobyty" }, { word: "це", ref: "uk-1378" }, { word: "якби", base: "якби", reading: "yakby" }, { word: "міг", ref: "uk-0524" }]

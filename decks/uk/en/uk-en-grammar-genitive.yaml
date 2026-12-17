@@ -1,0 +1,33 @@
+schema: 1
+id: "uk-en-grammar-genitive"
+kind: "layer"
+core: "uk-grammar-genitive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The genitive: of, from, without"
+license: "CC-BY-SA-4.0"
+description: "Eleven nouns and four pronouns in the nominative and the genitive, singular and plural. The genitive is the case of мови (movy): of the language, of someone, from, without, near. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The genitive: of, from, without"
+  slot_name: "form"
+  slots:
+    "nominative": "the dictionary form (nominative)"
+    "genitive-singular": "of the one (genitive singular)"
+    "genitive-plural": "of the many (genitive plural)"
+  entries:
+    "brat": "brother (a masculine person)"
+    "budynok": "house (a masculine thing)"
+    "knyha": "book (feminine in а (a))"
+    "sestra": "sister (feminine in а (a), with the stress moving)"
+    "vikno": "window (neuter in о (o))"
+    "nich": "night (feminine in a consonant)"
+    "den": "day (a masculine noun with a vowel dropped in the oblique cases)"
+    "misto": "city; town (neuter in о (o))"
+    "mama": "mum (feminine in а (a))"
+    "druh": "friend (a masculine person; the plural has a changed consonant)"
+    "uchytel": "teacher (a masculine person in ь (the soft sign))"
+    "ya": "I (a personal pronoun: no plural column)"
+    "ty": "you (one person, informal) (a personal pronoun: no plural column)"
+    "vin": "he; it (masculine) (a personal pronoun: no plural column)"
+    "vona": "she; it (feminine) (a personal pronoun: no plural column)"
+  notes: "The genitive says of: мови (movy) is of the language (English Wikipedia, Ukrainian grammar, Cases). A feminine noun in а (a) changes it to и (y), or to і (i) after a soft consonant: книга (knyha), книги (knyhy); сестра (sestra), сестри (sestry). A feminine noun in a consonant takes і (i): ніч (nich), ночі (nochi) (the third declension of the same page). A neuter noun in о (o) takes а (a): вікно (vikno), вікна (vikna); місто (misto), міста (mista). A masculine noun takes а (a) or у (u): the page's orthography rules give а (a) for names of professions, people, animals, objects and places (брат (brat), брата (brata); друг (druh), друга (druha)) and у (u) for names of buildings, feelings and processes (будинок (budynok), будинку (budynku)); a soft masculine noun takes я (ya) (учитель (uchytel), учителя (uchytelia)). A vowel can be lost: день (den), дня (dnia). The genitive plural of a feminine noun in а (a) has no ending (книга (knyha), книг (knyh)), a masculine noun takes ів (iv) (брат (brat), братів (brativ)), and ніч (nich) takes ей (ei) (ночей (nochei)). The same page says the accusative of a masculine noun that names a person or an animal is the genitive. Wiktionary lists без (bez) (without), від (vid) (from), для (dlia) (for), до (do) (to; until), біля (bilia) (near), після (pislia) (after), замість (zamist) (instead of), крім (krim) (except), навколо (navkolo) (around) and проти (proty) (against) among the prepositions governing the genitive; з (z) in the sense of out of from inside a place takes it too. The pronoun forms are Wiktionary's: мене (mene), тебе (tebe), його (yoho) and її (yii), and after a preposition нього (noho) and неї (nei) are listed (for we, you and they Wiktionary lists нас (nas), вас (vas) and їх (yikh), after a preposition них (nykh))."

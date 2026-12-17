@@ -1,0 +1,164 @@
+# Unit 54 sentences. Every sentence is a real Tatoeba sentence with a Ukrainian-English pair; the forms are those of the Wiktionary tables of the verbs and nouns.
+schema: 1
+id: "uk-grammar-comparison-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #13515239, #5845752, #5168891, #8900184, #7559205, #7978651, #7150601, #6554826, #5229743, #5920678, #5759286, #10834111, #6864081, #7082416; English sentence ids #9675302, #3636242, #2713584, #3384864, #3818212, #5597067, #257652, #27259, #2724630, #5916700, #3140252, #6444963, #4957772, #1841620. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+cards:
+  - id: "uk-9500"
+    target: "Я менший за нього."
+    reading: "Ya menshyi za noho."
+    ipa: "jɑ ˈmɛnʃɪj zɑ ˈnʲɔɦɔ"
+    phonetic: "[jɑ ˈmɛn̪ʃej z̪ɑ ˈn̪ʲɔɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13515239" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "менший", ref: "uk-0127" }, { word: "за", base: "за", reading: "za" }, { word: "нього", ref: "uk-0105" }]
+  - id: "uk-9501"
+    target: "Я тепер сильніший."
+    reading: "Ya teper sylnishyi."
+    ipa: "jɑ tɛˈpɛr sɪlʲˈnʲiʃɪj"
+    phonetic: "[jɑ t̪eˈpɛɾ s̪elʲˈn̪ʲiʃej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5845752" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "тепер", base: "тепер", reading: "teper" }, { word: "сильніший", ref: "uk-1901" }]
+  - id: "uk-9502"
+    target: "Том кращий за нас."
+    reading: "Tom krashchyi za nas."
+    ipa: "tɔm ˈkrɑʃtʃɪj zɑ nɑs"
+    phonetic: "[t̪ɔm ˈkɾɑʃtʃej z̪ɑ n̪ɑs̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5168891" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "кращий", ref: "uk-1865" }, { word: "за", base: "за", reading: "za" }, { word: "нас", ref: "uk-0107" }]
+  - id: "uk-9503"
+    target: "Ти кращий, ніж Том."
+    reading: "Ty krashchyi, nizh Tom."
+    ipa: "tɪ ˈkrɑʃtʃɪj nʲiʒ tɔm"
+    phonetic: "[t̪ɪ̞ ˈkɾɑʃtʃej n̪ʲiʒ t̪ɔm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8900184" }
+    bases: [{ word: "Ти", ref: "uk-0104" }, { word: "кращий", ref: "uk-1865" }, { word: "ніж", ref: "uk-2348" }, { word: "Том", base: "Том", reading: "Tom" }]
+  - id: "uk-9504"
+    target: "Я сильніший, ніж ти."
+    reading: "Ya sylnishyi, nizh ty."
+    ipa: "jɑ sɪlʲˈnʲiʃɪj nʲiʒ tɪ"
+    phonetic: "[jɑ s̪elʲˈn̪ʲiʃej n̪ʲiʒ t̪ɪ̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7559205" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "сильніший", ref: "uk-1901" }, { word: "ніж", ref: "uk-2348" }, { word: "ти", ref: "uk-0104" }]
+  - id: "uk-9505"
+    target: "Том молодший, ніж ви."
+    reading: "Tom molodshyi, nizh vy."
+    ipa: "tɔm mɔˈlɔdʃɪj nʲiʒ ʋɪ"
+    phonetic: "[t̪ɔm moˈɫɔd̪ʃej n̪ʲiʒ ʋɪ̞]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7978651" }
+    bases: [{ word: "Том", base: "Том", reading: "Tom" }, { word: "молодший", ref: "uk-1862" }, { word: "ніж", ref: "uk-2348" }, { word: "ви", ref: "uk-1370" }]
+  - id: "uk-9506"
+    target: "Я найшвидший бігун."
+    reading: "Ya naishvydshyi bihun."
+    ipa: "jɑ nɑjʃˈʋɪdʃɪj biˈɦun"
+    phonetic: "[jɑ n̪ɐjʃˈʋɪ̞d̪ʃej biˈɦun̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7150601" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "найшвидший", ref: "uk-1876" }, { word: "бігун", base: "бігун", reading: "bihun" }]
+  - id: "uk-9507"
+    target: "Де найближчий банк?"
+    reading: "De naiblyzhchyi bank?"
+    ipa: "dɛ nɑjbˈlɪʒtʃɪj bɑnk"
+    phonetic: "[d̪ɛ n̪ɐjbˈɫɪ̞ʒtʃej bɑn̪k]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6554826" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "найближчий", base: "близький", reading: "blyzkyi" }, { word: "банк", ref: "uk-2731" }]
+  - id: "uk-9508"
+    target: "Це найкраще почуття."
+    reading: "Tse naikrashche pochuttia."
+    ipa: "tsɛ nɑjkˈrɑʃtʃɛ pɔtʃuˈtʲːɑ"
+    phonetic: "[t̪s̪ɛ n̪ɐjkˈɾɑʃtʃe potʃʊˈtʲːɑ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5229743" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "найкраще", ref: "uk-1776" }, { word: "почуття", base: "почуття", reading: "pochuttia" }]
+  - id: "uk-9509"
+    target: "Ти все ще найкращий."
+    reading: "Ty vse shche naikrashchyi."
+    ipa: "tɪ ʋsɛ ʃtʃɛ nɑjkˈrɑʃtʃɪj"
+    phonetic: "[t̪ɪ̞ ws̪ɛ ʃtʃɛ n̪ɐjkˈɾɑʃtʃej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5920678" }
+    bases: [{ word: "Ти", ref: "uk-0104" }, { word: "все", ref: "uk-1388" }, { word: "ще", ref: "uk-1772" }, { word: "найкращий", ref: "uk-1864" }]
+  - id: "uk-9510"
+    target: "Найгірше ще попереду."
+    reading: "Naihirshe shche poperedu."
+    ipa: "nɑjˈɦʲirʃɛ ʃtʃɛ pɔˈpɛrɛdu"
+    phonetic: "[n̪ɐjˈɦʲiɾʃe ʃtʃɛ poˈpɛɾed̪ʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5759286" }
+    bases: [{ word: "Найгірше", ref: "uk-1771" }, { word: "ще", ref: "uk-1772" }, { word: "попереду", base: "попереду", reading: "poperedu" }]
+  - id: "uk-9511"
+    target: "Це найшвидший шлях."
+    reading: "Tse naishvydshyi shliakh."
+    ipa: "tsɛ nɑjʃˈʋɪdʃɪj ʃlʲɑx"
+    phonetic: "[t̪s̪ɛ n̪ɐjʃˈʋɪ̞d̪ʃej ʃlʲɑx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10834111" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "найшвидший", ref: "uk-1876" }, { word: "шлях", base: "шлях", reading: "shliakh" }]
+  - id: "uk-9512"
+    target: "Хто тут найшвидший?"
+    reading: "Khto tut naishvydshyi?"
+    ipa: "xtɔ tut nɑjʃˈʋɪdʃɪj"
+    phonetic: "[xt̪ɔ t̪ut̪ n̪ɐjʃˈʋɪ̞d̪ʃej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6864081" }
+    bases: [{ word: "Хто", ref: "uk-1300" }, { word: "тут", ref: "uk-0128" }, { word: "найшвидший", ref: "uk-1876" }]
+  - id: "uk-9513"
+    target: "Я ваш найкращий друг."
+    reading: "Ya vash naikrashchyi druh."
+    ipa: "jɑ ʋɑʃ nɑjkˈrɑʃtʃɪj druɦ"
+    phonetic: "[jɑ ʋɑʃ n̪ɐjkˈɾɑʃtʃej d̪ɾuɦ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7082416" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "ваш", ref: "uk-1373" }, { word: "найкращий", ref: "uk-1864" }, { word: "друг", ref: "uk-0583" }]
