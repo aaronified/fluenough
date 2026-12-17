@@ -378,22 +378,26 @@ units:
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Finnish on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "fi-health", theme: "health", words: 62 }
+  - decks: ["fi-health", "fi-health-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Finnish on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Finnish on the theme health" } }
-  - planned: { id: "fi-feelings", theme: "feelings", words: 62 }
+  - decks: ["fi-feelings", "fi-feelings-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Finnish on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Finnish on the theme feelings" } }
-  - planned: { id: "fi-news", theme: "news", words: 62 }
+  - decks: ["fi-news", "fi-news-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Finnish on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Finnish on the theme news" } }
-  - planned: { id: "fi-opinions", theme: "opinions", words: 57 }
+  - decks: ["fi-opinions", "fi-opinions-sentences", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Finnish on the theme opinions" } }
     reading_passages:
@@ -405,22 +409,26 @@ units:
       - { id: "grammar-further-cases-heard", text: { "en": "A short spoken passage in Finnish showing further cases" } }
     reading_passages:
       - { id: "grammar-further-cases-text", text: { "en": "A short written text in Finnish showing further cases" } }
-  - planned: { id: "fi-travel", theme: "travel", words: 62 }
+  - decks: ["fi-travel", "fi-travel-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Finnish on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Finnish on the theme travel" } }
-  - planned: { id: "fi-services", theme: "services", words: 51 }
+  - decks: ["fi-services", "fi-services-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Finnish on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Finnish on the theme services" } }
-  - planned: { id: "fi-government", theme: "government", words: 46 }
+  - decks: ["fi-government", "fi-government-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Finnish on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Finnish on the theme government" } }
-  - planned: { id: "fi-technology", theme: "technology", words: 56 }
+  - decks: ["fi-technology", "fi-technology-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Finnish on the theme technology" } }
     reading_passages:
@@ -432,17 +440,20 @@ units:
       - { id: "grammar-participles-heard", text: { "en": "A short spoken passage in Finnish showing participles" } }
     reading_passages:
       - { id: "grammar-participles-text", text: { "en": "A short written text in Finnish showing participles" } }
-  - planned: { id: "fi-careers", theme: "careers", words: 56 }
+  - decks: ["fi-careers", "fi-careers-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Finnish on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Finnish on the theme careers" } }
-  - planned: { id: "fi-environment", theme: "environment", words: 56 }
+  - decks: ["fi-environment", "fi-environment-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Finnish on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Finnish on the theme environment" } }
-  - planned: { id: "fi-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["fi-agriculture", "fi-agriculture-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Finnish on the theme agriculture" } }
     reading_passages:
@@ -454,22 +465,26 @@ units:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Finnish showing subordinate clauses" } }
     reading_passages:
       - { id: "grammar-subordinate-clauses-text", text: { "en": "A short written text in Finnish showing subordinate clauses" } }
-  - planned: { id: "fi-cinema", theme: "cinema", words: 62 }
+  - decks: ["fi-cinema", "fi-cinema-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Finnish on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Finnish on the theme cinema" } }
-  - planned: { id: "fi-arts", theme: "arts", words: 51 }
+  - decks: ["fi-arts", "fi-arts-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Finnish on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Finnish on the theme arts" } }
-  - planned: { id: "fi-history", theme: "history", words: 51 }
+  - decks: ["fi-history", "fi-history-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Finnish on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Finnish on the theme history" } }
-  - planned: { id: "fi-weddings", theme: "weddings", words: 51 }
+  - decks: ["fi-weddings", "fi-weddings-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Finnish on the theme weddings" } }
     reading_passages:
@@ -481,22 +496,26 @@ units:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Finnish showing passive" } }
     reading_passages:
       - { id: "grammar-passive-text", text: { "en": "A short written text in Finnish showing passive" } }
-  - planned: { id: "fi-sports", theme: "sports", words: 46 }
+  - decks: ["fi-sports", "fi-sports-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Finnish on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Finnish on the theme sports" } }
-  - planned: { id: "fi-relationships", theme: "relationships", words: 51 }
+  - decks: ["fi-relationships", "fi-relationships-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Finnish on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Finnish on the theme relationships" } }
-  - planned: { id: "fi-housing", theme: "housing", words: 46 }
+  - decks: ["fi-housing", "fi-housing-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Finnish on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Finnish on the theme housing" } }
-  - planned: { id: "fi-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["fi-emergencies", "fi-emergencies-sentences", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Finnish on the theme emergencies" } }
     reading_passages:
@@ -508,17 +527,20 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Finnish showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Finnish showing reported speech" } }
-  - planned: { id: "fi-law", theme: "law", words: 41 }
+  - decks: ["fi-law", "fi-law-sentences", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Finnish on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Finnish on the theme law" } }
-  - planned: { id: "fi-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["fi-verbs-4", "fi-verbs-4-sentences", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Finnish on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Finnish on the theme story actions" } }
-  - planned: { id: "fi-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["fi-abstract-words", "fi-abstract-words-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Finnish on the theme ideas and values" } }
     reading_passages:
