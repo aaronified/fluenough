@@ -38,3 +38,6 @@ Facets a deck builder doubts, for a Norwegian reviewer. See [README](README.md).
 | nb-0871 | nb-things | meaning: Wiktionary lists several senses of sak; the taught one is "matter, case", chosen or shortened for the unit; confirm it is the common meaning | Sonnet builder (nb A1 wave 1) | 2026-12-12 |
 | nb-0896 | nb-home | meaning: Wiktionary lists several senses of rom; the taught one is "room", chosen or shortened for the unit; confirm it is the common meaning | Sonnet builder (nb A1 wave 1) | 2026-12-12 |
 | nb-0921 | nb-home | meaning: Wiktionary lists several senses of dusj; the taught one is "shower", chosen or shortened for the unit; confirm it is the common meaning | Sonnet builder (nb A1 wave 1) | 2026-12-12 |
+| course-wide | recommendations | meaning: Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
+| nb-rec-pondus | recommendations | source: Facts about Pondus come from a text-extraction of the English Wikipedia article (the API was rate-limited); confirm year and newspaper | RECO-2 | 2026-12-17 |
+| creators-nb | recommendations | dates: Birth years are from Wikidata; confirm | RECO-2 | 2026-12-17 |

@@ -1,0 +1,80 @@
+# Popular works of the Basque Country in Basque, recommended for the learner to find: the learner finds them (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard.
+# Nothing of a work is quoted. No links are given: no link has been checked. Built 2026-12-17 from the English Wikipedia article of each work (plot, award and release facts) and its Wikidata item; every question is answerable from that article.
+# Bat-Hiru is an album; the schema has no album medium, so it is listed as song.
+# Levels are defaults until a reviewer sets them. Not reviewed by a native speaker (docs/review-queue/eu.md).
+schema: 1
+kind: "recommendations"
+id: "recommendations-eu"
+language: "eu"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # https://en.wikipedia.org/wiki/Obabakoak and https://www.wikidata.org/wiki/Q3571247, read 2026-12-17
+  - id: "eu-rec-obabakoak"
+    medium: "book"
+    title: { text: "Obabakoak" }
+    creator: ["eu-bernardo-atxaga"]
+    year: 1988
+    level: "B2"
+    script: "latin"
+    wikidata: "Q3571247"
+    briefing: { en: "A 1988 book of stories by Bernardo Atxaga, whose title can be translated as 'Stories from Obaba'. It is the most internationally successful book written in Basque." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title Obabakoak mean?" }, options: { en: ["Stories from Obaba", "The people of the sea", "Songs of the mountain"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which prize did the book win in Spain?" }, options: { en: ["The Cervantes Prize", "The National Literature Prize for Narrative", "The Planeta Prize"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was the Basque original published?" }, options: { en: ["1978", "1998", "1988"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Bernardo_Atxaga, read 2026-12-17
+  - id: "eu-rec-soinujolearen-semea"
+    medium: "book"
+    title: { text: "Soinujolearen semea" }
+    creator: ["eu-bernardo-atxaga"]
+    year: 2003
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A 2003 novel by Bernardo Atxaga. Its English title is The Accordionist's Son, and Margaret Jull Costa's English version came out in 2007." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the English title of the novel?" }, options: { en: ["The Accordionist's Son", "The Lone Woman", "Seven Houses in France"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who made the English version published in 2007?" }, options: { en: ["Amaia Gabantxo", "Margaret Jull Costa", "Anne Born"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was the Basque novel published?" }, options: { en: ["1996", "2012", "2003"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Loreak and https://www.wikidata.org/wiki/Q18641762, read 2026-12-17
+  - id: "eu-rec-loreak"
+    medium: "film"
+    title: { text: "Loreak" }
+    creator: ["eu-jon-garano"]
+    year: 2014
+    level: "B1"
+    wikidata: "Q18641762"
+    briefing: { en: "A 2014 Basque-language drama, released in the US as Flowers. A woman named Ane starts to receive a bouquet of flowers every week from someone anonymous." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Ane's job?" }, options: { en: ["Construction supervisor", "Doctor", "Teacher"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What record did the film set at the Goya Awards?" }, options: { en: ["It won every award", "It was the first Basque-language film nominated for Best Film", "It was the first film shot in Gipuzkoa"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How often do the flowers arrive?" }, options: { en: ["Every day", "Once a month", "Once a week"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Giant_(2017_film) and https://www.wikidata.org/wiki/Q33642863, read 2026-12-17
+  - id: "eu-rec-handia"
+    medium: "film"
+    title: { text: "Handia" }
+    creator: ["eu-jon-garano"]
+    year: 2017
+    level: "B1"
+    wikidata: "Q33642863"
+    briefing: { en: "A 2017 Basque-language drama known in English as Giant, based on the life of Miguel Joaquín Eleicegui, the 'Giant from Altzo'. His brother Martin takes him on tour to show him as the tallest man on Earth." }
+    questions:
+      - { id: "q1", prompt: { en: "Where does the family farm lie?" }, options: { en: ["Altzo", "Bilbao", "Paris"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Martin plan to do with his brother Joaquin?" }, options: { en: ["Send him to school", "Exhibit him as the tallest man on Earth", "Sell the family farm"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How many awards did the film win at the 32nd Goya Awards?" }, options: { en: ["Two", "Five", "Ten"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Mikel_Laboa, read 2026-12-17
+  - id: "eu-rec-bat-hiru"
+    medium: "song"
+    title: { text: "Bat-Hiru" }
+    creator: ["eu-mikel-laboa"]
+    year: 1974
+    level: "B2"
+    briefing: { en: "A two-disc album by Mikel Laboa released in 1974, whose title means 'One-Three'. It began his habit of giving his albums numbers as titles." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title Bat-Hiru mean?" }, options: { en: ["One-Three", "Sea and Land", "Black and White"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is special about Mikel Laboa's album titles?" }, options: { en: ["They are place names", "They are numbers", "They are single letters"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which newspaper's reader poll chose it as the greatest Basque album in history?" }, options: { en: ["El País", "Berria", "Diario Vasco"] }, answer: 3 }
+    tags: ["unreviewed"]
