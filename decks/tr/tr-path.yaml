@@ -12,7 +12,7 @@
 # deck is written (#959).
 #
 # Unit 1 is written: the phrasebook and the first words (10 words), and so are
-# 25 word units up to the A1 mark (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
+# 51 word units (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
@@ -24,7 +24,7 @@ schema: 1
 kind: "path"
 id: "tr-path"
 language: "tr"
-description: "Turkish: the planned path to B1. Written so far: the phrasebook, the first words and 25 word units that Wiktionary could fill."
+description: "Turkish: the planned path to B1. Written so far: the phrasebook, the first words and 51 word units that Wiktionary could fill."
 genders: []
 alphabet: []
 units:
@@ -360,7 +360,7 @@ units:
       - { id: "geography-text", text: { "en": "A short written text in Turkish on the theme geography" } }
     milestone: "A2"
   - decks: ["tr-health", "*"]
-    words: 62
+    words: 61
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Turkish on the theme health" } }
     reading_passages:
@@ -403,19 +403,19 @@ units:
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Turkish on the theme services" } }
   - decks: ["tr-government", "*"]
-    words: 46
+    words: 44
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Turkish on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Turkish on the theme government" } }
   - decks: ["tr-technology", "*"]
-    words: 56
+    words: 55
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Turkish on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Turkish on the theme technology" } }
   - decks: ["tr-careers", "*"]
-    words: 56
+    words: 55
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Turkish on the theme careers" } }
     reading_passages:
