@@ -1,0 +1,64 @@
+# Popular works of Dogri literature and theatre that the learner finds (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-doi"
+language: "doi"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Ram Nath Shastri
+  - id: "doi-rec-naman-gran"
+    medium: "play"
+    title: { text: "Naman Gran" }
+    creator: ["doi-ram-nath-shastri"]
+    year: 1956
+    level: "B2"
+    briefing: { en: "The first published Dogri play, co-authored in 1956 by Ram Nath Shastri with Dinu Bhai Pant and Ram Kumar Abrol." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the place of this play in Dogri literature?" }, options: { en: ["It is the first published Dogri play", "It is the first Dogri novel", "It is the first Dogri film"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who co-authored it with Ram Nath Shastri?" }, options: { en: ["Padma Sachdev and Dinu Bhai Pant", "Dinu Bhai Pant and Ram Kumar Abrol", "Sansar Chand Baru and N. D. Mishra"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it published?" }, options: { en: ["1944", "1976", "1956"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Ram Nath Shastri
+  - id: "doi-rec-badnami-di-chhan"
+    medium: "book"
+    title: { text: "Badnami Di Chhan" }
+    creator: ["doi-ram-nath-shastri"]
+    year: 1976
+    level: "B2"
+    script: "devanagari"
+    briefing: { en: "A collection of six Dogri short stories by Ram Nath Shastri, published in 1976. It won him the Sahitya Akademi Award (Dogri) in 1976." }
+    questions:
+      - { id: "q1", prompt: { en: "How many short stories does the collection hold?" }, options: { en: ["Six", "Three", "Twelve"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which award did it win for Shastri in 1976?" }, options: { en: ["The Padma Shri", "The Sahitya Akademi Award (Dogri)", "The Saraswati Samman"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it published?" }, options: { en: ["1956", "1989", "1976"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Ram Nath Shastri
+  - id: "doi-rec-talkhiyan"
+    medium: "book"
+    title: { text: "Talkhiyan" }
+    creator: ["doi-ram-nath-shastri"]
+    year: 1980
+    level: "C1"
+    script: "devanagari"
+    briefing: { en: "A collection of Dogri ghazals by Ram Nath Shastri, published in 1980. It won a J&K State Cultural Academy Award in 1981." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of poems does the collection hold?" }, options: { en: ["Ghazals", "Ballads", "One-act plays"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which award did it win in 1981?" }, options: { en: ["The Sahitya Akademi Fellowship", "A J&K State Cultural Academy Award", "The Duggar Rattan Award"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it published?" }, options: { en: ["1973", "1989", "1980"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Padma Sachdev
+  - id: "doi-rec-meri-kavita-mere-geet"
+    medium: "book"
+    title: { text: "Meri Kavita Mere Geet" }
+    creator: ["doi-padma-sachdev"]
+    year: 1969
+    level: "B2"
+    script: "devanagari"
+    briefing: { en: "A Dogri poetry collection by Padma Sachdev, whose title means My Poems, My Songs. It won the Sahitya Akademi Award. In the preface the Hindi poet Ramdhari Singh Dinkar wrote that after reading her poems he felt he should throw his pen away." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean in English?" }, options: { en: ["My Poems, My Songs", "Dark Lanes", "Rivers Tawi and Chenab"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who wrote the preface?" }, options: { en: ["Ram Nath Shastri", "The Hindi poet Ramdhari Singh Dinkar", "Surinder Singh"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the collection win?" }, options: { en: ["The Saraswati Samman", "The Kabir Samman", "The Sahitya Akademi Award"] }, answer: 3 }
+    tags: ["unreviewed"]
