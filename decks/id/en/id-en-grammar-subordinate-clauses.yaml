@@ -1,0 +1,30 @@
+schema: 1
+id: "id-en-grammar-subordinate-clauses"
+kind: "layer"
+core: "id-grammar-subordinate-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Subordinate clauses"
+description: "Thirteen words that join a clause to another (yang, karena, ketika, jika, kalau, agar, meskipun, sebelum, setelah, sampai, sambil, bahwa, sehingga), each with a real Tatoeba sentence. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Subordinate clauses"
+  slot_name: "joiner"
+  slots:
+    "marker": "the joining word"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "yang": "yang is that or which, joining a noun to the clause that describes it (Wiktionary, yang). Example from Tatoeba: The girl standing there is Mary. (sentence 1020250, translation 50926)."
+    "karena": "karena is because, since (Wiktionary, karena). Example from Tatoeba: I am hungry because I did not have breakfast. (sentence 751559, translation 460070)."
+    "ketika": "ketika is when (Wiktionary, ketika, conjunction). Example from Tatoeba: I am happiest when I am reading. (sentence 366312, translation 259748)."
+    "jika": "jika is if, supposing that (Wiktionary, jika). Example from Tatoeba: If you help me, I'll try it again. (sentence 1046595, translation 71389)."
+    "kalau": "kalau is if, supposing that, and also when (Wiktionary, kalau). Example from Tatoeba: Do it your own way if you don't like my way. (sentence 1032084, translation 250415)."
+    "agar": "agar is so that, in order to, indicating purpose (Wiktionary, agar); supaya has the same meaning. Example from Tatoeba: She set it aside for future use. (sentence 3885592, translation 240125)."
+    "meskipun": "meskipun is although (Wiktionary, meskipun); walaupun is although, even though. Example from Tatoeba: Even though it is raining, he will play golf. (sentence 3936314, translation 40758)."
+    "sebelum": "sebelum is before, earlier than in time (Wiktionary, sebelum). Example from Tatoeba: Find Tom before he hurts someone. (sentence 3885598, translation 1860727)."
+    "setelah": "setelah is after (Wiktionary, setelah); sesudah is after, since, following. Example from Tatoeba: I will read the newspaper after I eat. (sentence 3046357, translation 7772555)."
+    "sampai": "sampai is until, as well as to (Wiktionary, sampai, preposition). Example from Tatoeba: I will wait here till he comes. (sentence 751474, translation 284315)."
+    "sambil": "sambil is while, as, with two actions at once (Wiktionary, sambil). Example from Tatoeba: Tom just stood there watching everybody eat. (sentence 5199969, translation 1884488)."
+    "bahwa": "bahwa is that, connecting a noun clause (Wiktionary, bahwa). Example from Tatoeba: I know that you still think about me. (sentence 2932380, translation 2573620)."
+    "sehingga": "sehingga is so that, with the result that (Wiktionary, sehingga). Example from Tatoeba: Today's weather is so cold that it makes us shiver. (sentence 5482051, translation 5733628)."
+  notes: "A clause can be added to a main clause by a joining word whose meaning is in Wiktionary: yang (that, which: relative), karena (because, since), ketika (when), jika and kalau (if), agar and supaya (so that, in order to), meskipun and walaupun (although), sebelum (before), setelah and sesudah (after), sampai (until), sambil (while, as), bahwa (that, connecting a noun clause) and sehingga (so that, with the result that). The adjective or clause after yang describes the noun before it: Gadis yang berdiri di sana adalah Mary. The word yang is often placed before demonstratives to give emphasis, as in yang ini (this one) (Wikipedia, Malay grammar, Demonstrative pronouns). The clause with a joiner can come first or second in the sentence. Sources: Wikipedia, Malay grammar; English Wiktionary entries for each joining word; Tatoeba (CC BY 2.0 FR)."

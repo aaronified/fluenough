@@ -1,0 +1,142 @@
+# Unit fa-grammar-conditional-clauses, grammar topic conditional-clauses. Sources read: en.wikipedia.org 'Persian verbs' (the present subjunctive after agar, the imperfect and the pluperfect used in a conditional sense) and en.wiktionary.org 'اگر'. The rows are real Tatoeba sentences (CC BY 2.0 FR) cut after the if-clause: nothing is composed.
+schema: 1
+id: "fa-grammar-conditional-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/Persian_verbs"
+pattern:
+  slots: ["protasis", "apodosis"]
+  entries:
+    - lemma: "دیدن"
+      key: "didan"
+      reading: "didan"
+      ipa: "diˈdæn"
+      forms:
+        "protasis": "اگر او را با فاصله ببینی"
+        "apodosis": "او زیبا است"
+      readings:
+        "protasis": "agar u râ bâ fâsele bébini"
+        "apodosis": "u zibâ ast"
+      ipas:
+        "protasis": "æˈɡæɾ u ɾɒː bɒː fɒːseˈle ˈbebini"
+        "apodosis": "u ziˈbɒː æst"
+    - lemma: "داشتن"
+      key: "dashtan"
+      reading: "dâštan"
+      ipa: "dɒːʃˈtæn"
+      forms:
+        "protasis": "اگر وقت داری"
+        "apodosis": "مرا همراهی کن"
+      readings:
+        "protasis": "agar vaqt dâri"
+        "apodosis": "marâ hamrâhi kon"
+      ipas:
+        "protasis": "æˈɡæɾ væɢt dɒːˈɾi"
+        "apodosis": "mæˈɾɒː hæmɾɒːˈhi kon"
+    - lemma: "خواستن"
+      key: "khastan"
+      reading: "xâstan"
+      ipa: "xɒːsˈtæn"
+      forms:
+        "protasis": "اگر بخواهد امروز به لندن برسد"
+        "apodosis": "باید همین الان برود"
+      readings:
+        "protasis": "agar béxâhad emruz be landan béresad"
+        "apodosis": "bâyad hamin alân béravad"
+      ipas:
+        "protasis": "æˈɡæɾ ˈbexɒːhæd emˈɾuz be lænˈdæn ˈbeɾesæd"
+        "apodosis": "bɒːˈjæd hæˈmin æˈlɒːn ˈbeɾævæd"
+    - lemma: "باریدن"
+      key: "baridan"
+      reading: "bâridan"
+      ipa: "bɒːɾiˈdæn"
+      forms:
+        "protasis": "اگر امروز عصر باران ببارد"
+        "apodosis": "من بیرون نخواهم رفت"
+      readings:
+        "protasis": "agar emruz asr bârân bébârad"
+        "apodosis": "man birun náxâham raft"
+      ipas:
+        "protasis": "æˈɡæɾ emˈɾuz æsɾ bɒːˈɾɒːn ˈbebɒːɾæd"
+        "apodosis": "mæn biˈɾun ˈnæxɒːhæm ɾæft"
+    - lemma: "دانستن"
+      key: "danestan"
+      reading: "dânestan"
+      ipa: "dɒːnesˈtæn"
+      forms:
+        "protasis": "اگر می‌دانستم"
+        "apodosis": "انجامش داده بودم"
+      readings:
+        "protasis": "agar mídânestam"
+        "apodosis": "anjâmeš dâdé búdam"
+      ipas:
+        "protasis": "æˈɡæɾ ˈmidɒːnestæm"
+        "apodosis": "ændʒɒːˈmeʃ dɒːˈde ˈbudæm"
+    - lemma: "بودن"
+      key: "budan"
+      reading: "budan"
+      ipa: "buˈdæn"
+      forms:
+        "protasis": "اگر جای تو بودم"
+        "apodosis": "انجامش نمی‌دادم"
+      readings:
+        "protasis": "agar jây-e to búdam"
+        "apodosis": "anjâmeš némidâdam"
+      ipas:
+        "protasis": "æˈɡæɾ ˈdʒɒːje to ˈbudæm"
+        "apodosis": "ændʒɒːˈmeʃ ˈnemidɒːdæm"
+    - lemma: "کردن"
+      key: "kardan"
+      reading: "kardan"
+      ipa: "kæɾˈdæn"
+      forms:
+        "protasis": "اگر جای تو بودم"
+        "apodosis": "آن کار را نمی‌کردم"
+      readings:
+        "protasis": "agar jây-e to búdam"
+        "apodosis": "ân kâr râ némikardam"
+      ipas:
+        "protasis": "æˈɡæɾ ˈdʒɒːje to ˈbudæm"
+        "apodosis": "ɒːn kɒːɾ ɾɒː ˈnemikæɾdæm"
+    - lemma: "خوردن"
+      key: "xordan"
+      reading: "xordan"
+      ipa: "xoɾˈdæn"
+      forms:
+        "protasis": "اگر امروز صبح صبحانه خورده بودم"
+        "apodosis": "الان گرسنه نبودم"
+      readings:
+        "protasis": "agar emruz sobh sobhâne xordé búdam"
+        "apodosis": "alân gorosne nábudam"
+      ipas:
+        "protasis": "æˈɡæɾ emˈɾuz sobh sobhɒːˈne xoɾˈde ˈbudæm"
+        "apodosis": "æˈlɒːn ɡoɾosˈne ˈnæbudæm"
+    - lemma: "گذراندن"
+      key: "gozarandan"
+      reading: "gozarândan"
+      ipa: "ɡozæɾɒːnˈdæn"
+      forms:
+        "protasis": "اگر پولدار بودم"
+        "apodosis": "وقتم را به مسافرت رفتن میگذراندم"
+      readings:
+        "protasis": "agar puldâr búdam"
+        "apodosis": "vaqtam râ be mosâferat raftan mígozarândam"
+      ipas:
+        "protasis": "æˈɡæɾ pulˈdɒːɾ ˈbudæm"
+        "apodosis": "væɢˈtæm ɾɒː be mosɒːfeˈɾæt ɾæfˈtæn ˈmiɡozæɾɒːndæm"
+    - lemma: "توانستن"
+      key: "tavanestan"
+      reading: "tavânestan"
+      ipa: "tævɒːnesˈtæn"
+      forms:
+        "protasis": "اگر بخواهی"
+        "apodosis": "می‌توانم کمک کنم"
+      readings:
+        "protasis": "agar béxâhi"
+        "apodosis": "mítavânam komak kónam"
+      ipas:
+        "protasis": "æˈɡæɾ ˈbexɒːhi"
+        "apodosis": "ˈmitævɒːnæm koˈmæk ˈkonæm"

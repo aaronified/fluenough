@@ -232,7 +232,9 @@ units:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Indonesian on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Indonesian on the theme festivals" } }
-  - planned: { id: "id-grammar-time-markers", grammar: ["time-markers"] }
+  - decks: ["id-grammar-time-markers", "id-grammar-time-markers-sentences"]
+    words: 0
+    grammar: ["time-markers"]
     listening_passages:
       - { id: "grammar-time-markers-heard", text: { "en": "A short spoken passage in Indonesian showing time markers" } }
     reading_passages:
@@ -255,7 +257,9 @@ units:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Indonesian on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Indonesian on the theme eating out" } }
-  - planned: { id: "id-grammar-affixes", grammar: ["affixes"] }
+  - decks: ["id-grammar-affixes", "id-grammar-affixes-sentences"]
+    words: 0
+    grammar: ["affixes"]
     listening_passages:
       - { id: "grammar-affixes-heard", text: { "en": "A short spoken passage in Indonesian showing affixes" } }
     reading_passages:
@@ -278,7 +282,9 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Indonesian on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Indonesian on the theme school" } }
-  - planned: { id: "id-grammar-reduplication", grammar: ["reduplication"] }
+  - decks: ["id-grammar-reduplication", "id-grammar-reduplication-sentences"]
+    words: 0
+    grammar: ["reduplication"]
     listening_passages:
       - { id: "grammar-reduplication-heard", text: { "en": "A short spoken passage in Indonesian showing reduplication" } }
     reading_passages:
@@ -307,7 +313,9 @@ units:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Indonesian on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Indonesian on the theme more daily actions" } }
-  - planned: { id: "id-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["id-grammar-imperative", "id-grammar-imperative-sentences"]
+    words: 0
+    grammar: ["imperative"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Indonesian showing imperative" } }
     reading_passages:
@@ -330,7 +338,9 @@ units:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Indonesian on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Indonesian on the theme nature" } }
-  - planned: { id: "id-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["id-grammar-comparison", "id-grammar-comparison-sentences"]
+    words: 0
+    grammar: ["comparison"]
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Indonesian showing comparison" } }
     reading_passages:
@@ -384,7 +394,9 @@ units:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Indonesian on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Indonesian on the theme travel" } }
-  - planned: { id: "id-grammar-register", grammar: ["register"] }
+  - decks: ["id-grammar-register", "id-grammar-register-sentences"]
+    words: 0
+    grammar: ["register"]
     listening_passages:
       - { id: "grammar-register-heard", text: { "en": "A short spoken passage in Indonesian showing register" } }
     reading_passages:
@@ -413,7 +425,9 @@ units:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Indonesian on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Indonesian on the theme careers" } }
-  - planned: { id: "id-grammar-subordinate-clauses", grammar: ["subordinate-clauses"] }
+  - decks: ["id-grammar-subordinate-clauses", "id-grammar-subordinate-clauses-sentences"]
+    words: 0
+    grammar: ["subordinate-clauses"]
     listening_passages:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Indonesian showing subordinate clauses" } }
     reading_passages:
@@ -448,7 +462,9 @@ units:
       - { id: "history-heard", text: { "en": "A short spoken passage in Indonesian on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Indonesian on the theme history" } }
-  - planned: { id: "id-grammar-passive", grammar: ["passive"] }
+  - decks: ["id-grammar-passive", "id-grammar-passive-sentences"]
+    words: 0
+    grammar: ["passive"]
     listening_passages:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Indonesian showing passive" } }
     reading_passages:
@@ -477,7 +493,9 @@ units:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Indonesian on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Indonesian on the theme housing" } }
-  - planned: { id: "id-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["id-grammar-reported-speech", "id-grammar-reported-speech-sentences"]
+    words: 0
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Indonesian showing reported speech" } }
     reading_passages:
@@ -507,4 +525,6 @@ units:
     reading_passages:
       - { id: "abstract-words-text", text: { "en": "A short written text in Indonesian on the theme ideas and values" } }
     milestone: "B1"
+  - decks: ["id-situation-phrases"]
+    words: 44
   - ["*"]

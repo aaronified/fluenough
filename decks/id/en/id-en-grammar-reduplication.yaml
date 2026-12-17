@@ -1,0 +1,34 @@
+schema: 1
+id: "id-en-grammar-reduplication"
+kind: "layer"
+core: "id-grammar-reduplication"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reduplication"
+description: "Seventeen words and their reduplicated forms: full, partial, rhythmic and with -an. Every pair is from English Wikipedia's Malay grammar page or a Tatoeba sentence. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reduplication"
+  slot_name: "word"
+  slots:
+    "root": "the root"
+    "reduplicated": "the reduplicated form"
+  entries:
+    "buku-buku": "buku-buku (full): books (Wikipedia, Malay grammar, Reduplication: full reduplication, buku, buku-buku)."
+    "batu-batu": "batu-batu (full): stones (Wikipedia, Malay grammar, Reduplication)."
+    "orang-orang": "orang-orang (full): (all the) people (Wikipedia, Malay grammar, Number)."
+    "anak-anak": "anak-anak (full): children (Tatoeba sentences 331328 and 1032360)."
+    "kota-kota": "kota-kota (full): cities (Tatoeba sentence 1058932)."
+    "burung-burung": "burung-burung (full): birds (Tatoeba sentence 1020254)."
+    "nama-nama": "nama-nama (full): names (Tatoeba sentence 1206029)."
+    "hati-hati": "hati-hati (full): careful, to be careful: the meaning changes (Wikipedia, Malay grammar, Number: hati, heart or liver; hati-hati, to be careful)."
+    "baik-baik": "baik-baik (full): well, carefully: baik, good (Tatoeba sentences 365989 and 924016)."
+    "lari-lari": "lari-lari (full): to run about (Tatoeba sentence 1257097)."
+    "jalan-jalan": "jalan-jalan (full): to go for a walk: jalan, road or walk (Tatoeba sentences 3806632 and 3864807)."
+    "kadang-kadang": "kadang-kadang (full): sometimes (Tatoeba sentence 863489)."
+    "dedaunan": "dedaunan (partial): leaves: partial reduplication repeats the first consonant and is written as one word (Wikipedia, Malay grammar, Reduplication: dedaunan from daun)."
+    "tetangga": "tetangga (partial): neighbour (Wikipedia, Malay grammar, Reduplication: tetangga from tangga, ladder)."
+    "gerak-gerik": "gerak-gerik (rhythmic): movements: rhythmic reduplication changes a vowel (Wikipedia, Malay grammar, Reduplication)."
+    "sayur-mayur": "sayur-mayur (rhythmic): all sorts of vegetables: rhythmic reduplication changes a consonant (Wikipedia, Malay grammar, Reduplication)."
+    "obat-obatan": "obat-obatan (with -an): medicines: the last part takes -an (Tatoeba sentence 2762396)."
+  notes: "Reduplication (kata ganda or kata ulang) is very productive and mainly forms plurals, but sometimes alters the meaning of the whole word or its use in sentences (Wikipedia, Malay grammar, Reduplication). There are four types: full reduplication (buku, buku-buku, books), partial reduplication that repeats only the initial consonant and is written as one word (daun, dedaunan; tangga, tetangga), rhythmic reduplication that changes a vowel or consonant (gerak, gerak-gerik; sayur, sayur-mayur), and free-form reduplication that follows no pattern. Indonesian has no grammatical plural: orang is person or people, and reduplication is only one way to stress plurality. It has other functions: orang-orang is (all the) people but orang-orangan is a scarecrow; hati is heart or liver, but hati-hati is to be careful. Not all reduplicated words are plural: kupu-kupu (butterfly) is a word of its own. Quantity words come before the noun (beberapa kupu-kupu). Sources: Wikipedia, Malay grammar; Tatoeba (CC BY 2.0 FR)."

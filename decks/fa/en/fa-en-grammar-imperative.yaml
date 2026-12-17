@@ -1,0 +1,32 @@
+schema: 1
+id: "fa-en-grammar-imperative"
+kind: "layer"
+core: "fa-grammar-imperative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The imperative: giving a command"
+license: "CC-BY-SA-4.0"
+description: "The imperative of fifteen verbs, singular and plural or polite, copied from the Wiktionary conjugation tables: be-, the present stem, and for the plural or polite form the ending -id. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The imperative: giving a command"
+  slot_name: "person"
+  slots:
+    "2sg": "you, one person (تو (to))"
+    "2pl": "you, many people or polite (شما (šomâ))"
+  entries:
+    "kardan": "to do; to make"
+    "xordan": "to eat; to have (food, tea)"
+    "didan": "to see"
+    "goftan": "to say"
+    "xandan": "to read; to sing"
+    "neveshtan": "to write"
+    "kharidan": "to buy"
+    "khabidan": "to sleep"
+    "raftan": "to go"
+    "fahmidan": "to understand"
+    "khastan": "to want"
+    "danestan": "to know"
+    "amadan": "to come; to arrive"
+    "gereftan": "to take; to get"
+    "avardan": "to bring"
+  notes: "The imperative is similar to the subjunctive, except that the second person singular has no ending: بنویس (benevis), write! The plural or polite form is بنویسید (benevisid) (English Wikipedia, Persian verbs). The negative lacks the prefix be-: nanevis, do not write! If the present stem ends in -av, as in rav, go, this changes to -o in the singular: برو (boro), go! (Wikipedia). The imperative of بودن (budan), to be, does not use be-: باش (bâš), be! The imperative of داشتن (dâštan), to have, generally uses the perfect subjunctive form: داشته باش (dâšte bâš), have! (Wikipedia). The stress is on the first syllable of a positive command, bénevis (Wiktionary's romanisation)."

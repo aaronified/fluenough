@@ -1,0 +1,344 @@
+schema: 1
+id: "id-grammar-affixes"
+part: "core"
+kind: "grammar"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA). Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org) where a row gives one, downloaded 2026-12-17."
+pattern:
+  slots: ["root", "derived"]
+  entries:
+    - lemma: "memasak"
+      key: "meng-masak"
+      ipa: "məˈmasak"
+      forms:
+        "root": "masak"
+        "derived": "memasak"
+      ipas:
+        "root": "ˈmasak"
+        "derived": "məˈmasak"
+    - lemma: "menulis"
+      key: "meng-tulis"
+      ipa: "məˈnulis"
+      forms:
+        "root": "tulis"
+        "derived": "menulis"
+      ipas:
+        "root": "ˈtulis"
+        "derived": "məˈnulis"
+    - lemma: "membeli"
+      key: "meng-beli"
+      ipa: "məmbəˈli"
+      forms:
+        "root": "beli"
+        "derived": "membeli"
+      ipas:
+        "root": "bəˈli"
+        "derived": "məmbəˈli"
+    - lemma: "membaca"
+      key: "meng-baca"
+      ipa: "məmˈbatʃa"
+      forms:
+        "root": "baca"
+        "derived": "membaca"
+      ipas:
+        "root": "ˈbatʃa"
+        "derived": "məmˈbatʃa"
+    - lemma: "bekerja"
+      key: "ber-kerja"
+      ipa: "bəkərˈdʒa"
+      forms:
+        "root": "kerja"
+        "derived": "bekerja"
+      ipas:
+        "root": "kərˈdʒa"
+        "derived": "bəkərˈdʒa"
+    - lemma: "bermain"
+      key: "ber-main"
+      ipa: "bərˈmain"
+      forms:
+        "root": "main"
+        "derived": "bermain"
+      ipas:
+        "root": "ˈmain"
+        "derived": "bərˈmain"
+    - lemma: "belajar"
+      key: "ber-ajar"
+      ipa: "bəˈladʒar"
+      forms:
+        "root": "ajar"
+        "derived": "belajar"
+      ipas:
+        "root": "ˈadʒar"
+        "derived": "bəˈladʒar"
+    - lemma: "berpikir"
+      key: "ber-pikir"
+      ipa: "bərˈpikir"
+      forms:
+        "root": "pikir"
+        "derived": "berpikir"
+      ipas:
+        "root": "ˈpikir"
+        "derived": "bərˈpikir"
+    - lemma: "berlari"
+      key: "ber-lari"
+      ipa: "bərˈlari"
+      forms:
+        "root": "lari"
+        "derived": "berlari"
+      ipas:
+        "root": "ˈlari"
+        "derived": "bərˈlari"
+    - lemma: "terkenal"
+      key: "ter-kenal"
+      ipa: "tərkəˈnal"
+      forms:
+        "root": "kenal"
+        "derived": "terkenal"
+      ipas:
+        "root": "kəˈnal"
+        "derived": "tərkəˈnal"
+    - lemma: "terbuka"
+      key: "ter-buka"
+      ipa: "tərˈbuka"
+      forms:
+        "root": "buka"
+        "derived": "terbuka"
+      ipas:
+        "root": "ˈbuka"
+        "derived": "tərˈbuka"
+    - lemma: "tertutup"
+      key: "ter-tutup"
+      ipa: "tərˈtutup"
+      forms:
+        "root": "tutup"
+        "derived": "tertutup"
+      ipas:
+        "root": "ˈtutup"
+        "derived": "tərˈtutup"
+    - lemma: "terlihat"
+      key: "ter-lihat"
+      ipa: "tərˈlihat"
+      forms:
+        "root": "lihat"
+        "derived": "terlihat"
+      ipas:
+        "root": "ˈlihat"
+        "derived": "tərˈlihat"
+    - lemma: "terdengar"
+      key: "ter-dengar"
+      ipa: "tərdəˈŋar"
+      forms:
+        "root": "dengar"
+        "derived": "terdengar"
+      ipas:
+        "root": "dəˈŋar"
+        "derived": "tərdəˈŋar"
+    - lemma: "dimakan"
+      key: "di-makan"
+      ipa: "diˈmakan"
+      forms:
+        "root": "makan"
+        "derived": "dimakan"
+      ipas:
+        "root": "ˈmakan"
+        "derived": "diˈmakan"
+    - lemma: "diambil"
+      key: "di-ambil"
+      ipa: "diˈambil"
+      forms:
+        "root": "ambil"
+        "derived": "diambil"
+      ipas:
+        "root": "ˈambil"
+        "derived": "diˈambil"
+    - lemma: "dibaca"
+      key: "di-baca"
+      ipa: "diˈbatʃa"
+      forms:
+        "root": "baca"
+        "derived": "dibaca"
+      ipas:
+        "root": "ˈbatʃa"
+        "derived": "diˈbatʃa"
+    - lemma: "penulis"
+      key: "peng-tulis"
+      ipa: "pəˈnulis"
+      forms:
+        "root": "tulis"
+        "derived": "penulis"
+      ipas:
+        "root": "ˈtulis"
+        "derived": "pəˈnulis"
+    - lemma: "pembaca"
+      key: "peng-baca"
+      ipa: "pəmˈbatʃa"
+      forms:
+        "root": "baca"
+        "derived": "pembaca"
+      ipas:
+        "root": "ˈbatʃa"
+        "derived": "pəmˈbatʃa"
+    - lemma: "pemain"
+      key: "peng-main"
+      ipa: "pəˈmain"
+      forms:
+        "root": "main"
+        "derived": "pemain"
+      ipas:
+        "root": "ˈmain"
+        "derived": "pəˈmain"
+    - lemma: "penjual"
+      key: "peng-jual"
+      ipa: "pənˈdʒual"
+      forms:
+        "root": "jual"
+        "derived": "penjual"
+      ipas:
+        "root": "ˈdʒual"
+        "derived": "pənˈdʒual"
+    - lemma: "penduduk"
+      key: "peng-duduk"
+      ipa: "pənˈduduk"
+      forms:
+        "root": "duduk"
+        "derived": "penduduk"
+      ipas:
+        "root": "ˈduduk"
+        "derived": "pənˈduduk"
+    - lemma: "penolong"
+      key: "peng-tolong"
+      ipa: "pəˈnoloŋ"
+      forms:
+        "root": "tolong"
+        "derived": "penolong"
+      ipas:
+        "root": "ˈtɔlɔŋ"
+        "derived": "pəˈnoloŋ"
+    - lemma: "makanan"
+      key: "an-makan"
+      ipa: "maˈkanan"
+      forms:
+        "root": "makan"
+        "derived": "makanan"
+      ipas:
+        "root": "ˈmakan"
+        "derived": "maˈkanan"
+    - lemma: "bangunan"
+      key: "an-bangun"
+      ipa: "baˈŋunan"
+      forms:
+        "root": "bangun"
+        "derived": "bangunan"
+      ipas:
+        "root": "ˈbaŋun"
+        "derived": "baˈŋunan"
+    - lemma: "bacaan"
+      key: "an-baca"
+      ipa: "baˈtʃaan"
+      forms:
+        "root": "baca"
+        "derived": "bacaan"
+      ipas:
+        "root": "ˈbatʃa"
+        "derived": "baˈtʃaan"
+    - lemma: "tulisan"
+      key: "an-tulis"
+      ipa: "tuˈlisan"
+      forms:
+        "root": "tulis"
+        "derived": "tulisan"
+      ipas:
+        "root": "ˈtulis"
+        "derived": "tuˈlisan"
+    - lemma: "masakan"
+      key: "an-masak"
+      ipa: "maˈsakan"
+      forms:
+        "root": "masak"
+        "derived": "masakan"
+      ipas:
+        "root": "ˈmasak"
+        "derived": "maˈsakan"
+    - lemma: "kerajaan"
+      key: "ke-an-raja"
+      ipa: "kəraˈdʒaan"
+      forms:
+        "root": "raja"
+        "derived": "kerajaan"
+      ipas:
+        "root": "ˈradʒa"
+        "derived": "kəraˈdʒaan"
+    - lemma: "kehilangan"
+      key: "ke-an-hilang"
+      ipa: "kəhiˈlaŋan"
+      forms:
+        "root": "hilang"
+        "derived": "kehilangan"
+      ipas:
+        "root": "ˈhilaŋ"
+        "derived": "kəhiˈlaŋan"
+    - lemma: "kesehatan"
+      key: "ke-an-sehat"
+      ipa: "kəsəˈhatan"
+      forms:
+        "root": "sehat"
+        "derived": "kesehatan"
+      ipas:
+        "root": "səˈhat"
+        "derived": "kəsəˈhatan"
+    - lemma: "pekerjaan"
+      key: "per-an-kerja"
+      ipa: "pəkərˈdʒaan"
+      forms:
+        "root": "kerja"
+        "derived": "pekerjaan"
+      ipas:
+        "root": "kərˈdʒa"
+        "derived": "pəkərˈdʒaan"
+    - lemma: "pelajaran"
+      key: "per-an-ajar"
+      ipa: "pəlaˈdʒaran"
+      forms:
+        "root": "ajar"
+        "derived": "pelajaran"
+      ipas:
+        "root": "ˈadʒar"
+        "derived": "pəlaˈdʒaran"
+    - lemma: "penjualan"
+      key: "per-an-jual"
+      ipa: "pəndʒuˈalan"
+      forms:
+        "root": "jual"
+        "derived": "penjualan"
+      ipas:
+        "root": "ˈdʒual"
+        "derived": "pəndʒuˈalan"
+    - lemma: "pembelian"
+      key: "per-an-beli"
+      ipa: "pəmbəˈlian"
+      forms:
+        "root": "beli"
+        "derived": "pembelian"
+      ipas:
+        "root": "bəˈli"
+        "derived": "pəmbəˈlian"
+    - lemma: "membesarkan"
+      key: "kan-besar"
+      ipa: "məmbəˈsarkan"
+      forms:
+        "root": "besar"
+        "derived": "membesarkan"
+      ipas:
+        "root": "bəˈsar"
+        "derived": "məmbəˈsarkan"
+    - lemma: "menduduki"
+      key: "i-duduk"
+      ipa: "mənduˈduki"
+      forms:
+        "root": "duduk"
+        "derived": "menduduki"
+      ipas:
+        "root": "ˈduduk"
+        "derived": "mənduˈduki"

@@ -1,0 +1,337 @@
+# Unit fa-grammar-object-marker, grammar topic object-marker. Sources read: en.wikipedia.org 'Persian grammar' (Word order and Object pronouns: the postposition را (râ) follows a definite direct object noun phrase; an object pronoun is the subject pronoun followed by را; a noun with a possessive ending takes it too) and en.wiktionary.org 'را'.
+schema: 1
+id: "fa-grammar-object-marker"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/Persian_grammar"
+pattern:
+  slots: ["plain", "object"]
+  entries:
+    - lemma: "من"
+      key: "man"
+      reading: "man"
+      ipa: "mæn"
+      forms:
+        "plain": "من"
+        "object": "من را"
+      readings:
+        "plain": "man"
+        "object": "man râ"
+      ipas:
+        "plain": "mæn"
+        "object": "mæn ɾɒː"
+    - lemma: "تو"
+      key: "to"
+      reading: "to"
+      ipa: "to"
+      forms:
+        "plain": "تو"
+        "object": "تو را"
+      readings:
+        "plain": "to"
+        "object": "to râ"
+      ipas:
+        "plain": "to"
+        "object": "to ɾɒː"
+    - lemma: "او"
+      key: "u"
+      reading: "u"
+      ipa: "u"
+      forms:
+        "plain": "او"
+        "object": "او را"
+      readings:
+        "plain": "u"
+        "object": "u râ"
+      ipas:
+        "plain": "u"
+        "object": "u ɾɒː"
+    - lemma: "ما"
+      key: "ma"
+      reading: "mâ"
+      ipa: "mɒː"
+      forms:
+        "plain": "ما"
+        "object": "ما را"
+      readings:
+        "plain": "mâ"
+        "object": "mâ râ"
+      ipas:
+        "plain": "mɒː"
+        "object": "mɒː ɾɒː"
+    - lemma: "شما"
+      key: "shoma"
+      reading: "šomâ"
+      ipa: "ʃoˈmɒː"
+      forms:
+        "plain": "شما"
+        "object": "شما را"
+      readings:
+        "plain": "šomâ"
+        "object": "šomâ râ"
+      ipas:
+        "plain": "ʃoˈmɒː"
+        "object": "ʃoˈmɒː ɾɒː"
+    - lemma: "آنها"
+      key: "anha"
+      reading: "ânhâ"
+      ipa: "ɒːnˈhɒː"
+      forms:
+        "plain": "آنها"
+        "object": "آنها را"
+      readings:
+        "plain": "ânhâ"
+        "object": "ânhâ râ"
+      ipas:
+        "plain": "ɒːnˈhɒː"
+        "object": "ɒːnˈhɒː ɾɒː"
+    - lemma: "کتاب"
+      key: "ketab"
+      reading: "ketâb"
+      ipa: "keˈtɒːb"
+      forms:
+        "plain": "کتاب"
+        "object": "کتاب را"
+      readings:
+        "plain": "ketâb"
+        "object": "ketâb râ"
+      ipas:
+        "plain": "keˈtɒːb"
+        "object": "keˈtɒːb ɾɒː"
+    - lemma: "نان"
+      key: "nan"
+      reading: "nân"
+      ipa: "nɒːn"
+      forms:
+        "plain": "نان"
+        "object": "نان را"
+      readings:
+        "plain": "nân"
+        "object": "nân râ"
+      ipas:
+        "plain": "nɒːn"
+        "object": "nɒːn ɾɒː"
+    - lemma: "چای"
+      key: "chay"
+      reading: "čây"
+      ipa: "tʃɒːj"
+      forms:
+        "plain": "چای"
+        "object": "چای را"
+      readings:
+        "plain": "čây"
+        "object": "čây râ"
+      ipas:
+        "plain": "tʃɒːj"
+        "object": "tʃɒːj ɾɒː"
+    - lemma: "آب"
+      key: "ab"
+      reading: "âb"
+      ipa: "ɒːb"
+      forms:
+        "plain": "آب"
+        "object": "آب را"
+      readings:
+        "plain": "âb"
+        "object": "âb râ"
+      ipas:
+        "plain": "ɒːb"
+        "object": "ɒːb ɾɒː"
+    - lemma: "خانه"
+      key: "khane"
+      reading: "xâne"
+      ipa: "xɒːˈne"
+      forms:
+        "plain": "خانه"
+        "object": "خانه را"
+      readings:
+        "plain": "xâne"
+        "object": "xâne râ"
+      ipas:
+        "plain": "xɒːˈne"
+        "object": "xɒːˈne ɾɒː"
+    - lemma: "مادر"
+      key: "madar"
+      reading: "mâdar"
+      ipa: "mɒːˈdæɾ"
+      forms:
+        "plain": "مادر"
+        "object": "مادر را"
+      readings:
+        "plain": "mâdar"
+        "object": "mâdar râ"
+      ipas:
+        "plain": "mɒːˈdæɾ"
+        "object": "mɒːˈdæɾ ɾɒː"
+    - lemma: "پدر"
+      key: "pedar"
+      reading: "pedar"
+      ipa: "peˈdæɾ"
+      forms:
+        "plain": "پدر"
+        "object": "پدر را"
+      readings:
+        "plain": "pedar"
+        "object": "pedar râ"
+      ipas:
+        "plain": "peˈdæɾ"
+        "object": "peˈdæɾ ɾɒː"
+    - lemma: "برادر"
+      key: "baradar"
+      reading: "barâdar"
+      ipa: "bæɾɒːˈdæɾ"
+      forms:
+        "plain": "برادر"
+        "object": "برادر را"
+      readings:
+        "plain": "barâdar"
+        "object": "barâdar râ"
+      ipas:
+        "plain": "bæɾɒːˈdæɾ"
+        "object": "bæɾɒːˈdæɾ ɾɒː"
+    - lemma: "دوست"
+      key: "dust"
+      reading: "dust"
+      ipa: "dust"
+      forms:
+        "plain": "دوست"
+        "object": "دوست را"
+      readings:
+        "plain": "dust"
+        "object": "dust râ"
+      ipas:
+        "plain": "dust"
+        "object": "dust ɾɒː"
+    - lemma: "معلم"
+      key: "moallem"
+      reading: "mo'allem"
+      ipa: "moʔælˈlem"
+      forms:
+        "plain": "معلم"
+        "object": "معلم را"
+      readings:
+        "plain": "mo'allem"
+        "object": "mo'allem râ"
+      ipas:
+        "plain": "moʔælˈlem"
+        "object": "moʔælˈlem ɾɒː"
+    - lemma: "ماشین"
+      key: "mashin"
+      reading: "mâšin"
+      ipa: "mɒːˈʃin"
+      forms:
+        "plain": "ماشین"
+        "object": "ماشین را"
+      readings:
+        "plain": "mâšin"
+        "object": "mâšin râ"
+      ipas:
+        "plain": "mɒːˈʃin"
+        "object": "mɒːˈʃin ɾɒː"
+    - lemma: "مدرسه"
+      key: "madrese"
+      reading: "madrese"
+      ipa: "mædɾeˈse"
+      forms:
+        "plain": "مدرسه"
+        "object": "مدرسه را"
+      readings:
+        "plain": "madrese"
+        "object": "madrese râ"
+      ipas:
+        "plain": "mædɾeˈse"
+        "object": "mædɾeˈse ɾɒː"
+    - lemma: "میز"
+      key: "miz"
+      reading: "miz"
+      ipa: "miz"
+      forms:
+        "plain": "میز"
+        "object": "میز را"
+      readings:
+        "plain": "miz"
+        "object": "miz râ"
+      ipas:
+        "plain": "miz"
+        "object": "miz ɾɒː"
+    - lemma: "سیب"
+      key: "sib"
+      reading: "sib"
+      ipa: "sib"
+      forms:
+        "plain": "سیب"
+        "object": "سیب را"
+      readings:
+        "plain": "sib"
+        "object": "sib râ"
+      ipas:
+        "plain": "sib"
+        "object": "sib ɾɒː"
+    - lemma: "گوشت"
+      key: "gusht"
+      reading: "gušt"
+      ipa: "ɡuʃt"
+      forms:
+        "plain": "گوشت"
+        "object": "گوشت را"
+      readings:
+        "plain": "gušt"
+        "object": "gušt râ"
+      ipas:
+        "plain": "ɡuʃt"
+        "object": "ɡuʃt ɾɒː"
+    - lemma: "پول"
+      key: "pul"
+      reading: "pul"
+      ipa: "pul"
+      forms:
+        "plain": "پول"
+        "object": "پول را"
+      readings:
+        "plain": "pul"
+        "object": "pul râ"
+      ipas:
+        "plain": "pul"
+        "object": "pul ɾɒː"
+    - lemma: "غذا"
+      key: "qaza"
+      reading: "qazâ"
+      ipa: "ɢæˈzɒː"
+      forms:
+        "plain": "غذا"
+        "object": "غذا را"
+      readings:
+        "plain": "qazâ"
+        "object": "qazâ râ"
+      ipas:
+        "plain": "ɢæˈzɒː"
+        "object": "ɢæˈzɒː ɾɒː"
+    - lemma: "عکس"
+      key: "aks"
+      reading: "aks"
+      ipa: "æks"
+      forms:
+        "plain": "عکس"
+        "object": "عکس را"
+      readings:
+        "plain": "aks"
+        "object": "aks râ"
+      ipas:
+        "plain": "æks"
+        "object": "æks ɾɒː"
+    - lemma: "برادرم"
+      key: "baradaram"
+      reading: "barâdaram"
+      ipa: "bæɾɒːdæˈɾæm"
+      forms:
+        "plain": "برادرم"
+        "object": "برادرم را"
+      readings:
+        "plain": "barâdaram"
+        "object": "barâdaram râ"
+      ipas:
+        "plain": "bæɾɒːdæˈɾæm"
+        "object": "bæɾɒːdæˈɾæm ɾɒː"

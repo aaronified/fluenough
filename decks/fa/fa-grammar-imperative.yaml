@@ -1,0 +1,207 @@
+# Unit fa-grammar-imperatives, grammar topic imperative. Sources read: en.wikipedia.org 'Persian verbs' (Imperative: like the subjunctive, but the second person singular has no ending; a present stem in -av gives -o in the singular, boro; the negative lacks be-) and the en.wiktionary.org conjugation tables of the verbs, copied as they stand; the singular of رفتن is read boro as Wikipedia gives it.
+schema: 1
+id: "fa-grammar-imperative"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/Persian_verbs"
+pattern:
+  slots: ["2sg", "2pl"]
+  entries:
+    - lemma: "کردن"
+      key: "kardan"
+      reading: "kardan"
+      ipa: "kæɾˈdæn"
+      forms:
+        "2sg": "بکن"
+        "2pl": "بکنید"
+      readings:
+        "2sg": "békon"
+        "2pl": "békonid"
+      ipas:
+        "2sg": "ˈbekon"
+        "2pl": "ˈbekonid"
+    - lemma: "خوردن"
+      key: "xordan"
+      reading: "xordan"
+      ipa: "xoɾˈdæn"
+      forms:
+        "2sg": "بخور"
+        "2pl": "بخورید"
+      readings:
+        "2sg": "bóxor"
+        "2pl": "bóxorid"
+      ipas:
+        "2sg": "ˈboxoɾ"
+        "2pl": "ˈboxoɾid"
+    - lemma: "دیدن"
+      key: "didan"
+      reading: "didan"
+      ipa: "diˈdæn"
+      forms:
+        "2sg": "ببین"
+        "2pl": "ببینید"
+      readings:
+        "2sg": "bébin"
+        "2pl": "bébinid"
+      ipas:
+        "2sg": "ˈbebin"
+        "2pl": "ˈbebinid"
+    - lemma: "گفتن"
+      key: "goftan"
+      reading: "goftan"
+      ipa: "ɡofˈtæn"
+      forms:
+        "2sg": "بگو"
+        "2pl": "بگویید"
+      readings:
+        "2sg": "bégu"
+        "2pl": "béguyid"
+      ipas:
+        "2sg": "ˈbeɡu"
+        "2pl": "ˈbeɡujid"
+    - lemma: "خواندن"
+      key: "xandan"
+      reading: "xândan"
+      ipa: "xɒːnˈdæn"
+      forms:
+        "2sg": "بخوان"
+        "2pl": "بخوانید"
+      readings:
+        "2sg": "béxân"
+        "2pl": "béxânid"
+      ipas:
+        "2sg": "ˈbexɒːn"
+        "2pl": "ˈbexɒːnid"
+    - lemma: "نوشتن"
+      key: "neveshtan"
+      reading: "neveštan"
+      ipa: "neveʃˈtæn"
+      forms:
+        "2sg": "بنویس"
+        "2pl": "بنویسید"
+      readings:
+        "2sg": "bénevis"
+        "2pl": "bénevisid"
+      ipas:
+        "2sg": "ˈbenevis"
+        "2pl": "ˈbenevisid"
+    - lemma: "خریدن"
+      key: "kharidan"
+      reading: "xaridan"
+      ipa: "xæɾiˈdæn"
+      forms:
+        "2sg": "بخر"
+        "2pl": "بخرید"
+      readings:
+        "2sg": "béxar"
+        "2pl": "béxarid"
+      ipas:
+        "2sg": "ˈbexæɾ"
+        "2pl": "ˈbexæɾid"
+    - lemma: "خوابیدن"
+      key: "khabidan"
+      reading: "xâbidan"
+      ipa: "xɒːbiˈdæn"
+      forms:
+        "2sg": "بخواب"
+        "2pl": "بخوابید"
+      readings:
+        "2sg": "béxâb"
+        "2pl": "béxâbid"
+      ipas:
+        "2sg": "ˈbexɒːb"
+        "2pl": "ˈbexɒːbid"
+    - lemma: "رفتن"
+      key: "raftan"
+      reading: "raftan"
+      ipa: "ɾæfˈtæn"
+      forms:
+        "2sg": "برو"
+        "2pl": "بروید"
+      readings:
+        "2sg": "bóro"
+        "2pl": "béravid"
+      ipas:
+        "2sg": "ˈboɾo"
+        "2pl": "ˈbeɾævid"
+    - lemma: "فهمیدن"
+      key: "fahmidan"
+      reading: "fahmidan"
+      ipa: "fæhmiˈdæn"
+      forms:
+        "2sg": "بفهم"
+        "2pl": "بفهمید"
+      readings:
+        "2sg": "béfahm"
+        "2pl": "béfahmid"
+      ipas:
+        "2sg": "ˈbefæhm"
+        "2pl": "ˈbefæhmid"
+    - lemma: "خواستن"
+      key: "khastan"
+      reading: "xâstan"
+      ipa: "xɒːsˈtæn"
+      forms:
+        "2sg": "بخواه"
+        "2pl": "بخواهید"
+      readings:
+        "2sg": "béxâh"
+        "2pl": "béxâhid"
+      ipas:
+        "2sg": "ˈbexɒːh"
+        "2pl": "ˈbexɒːhid"
+    - lemma: "دانستن"
+      key: "danestan"
+      reading: "dânestan"
+      ipa: "dɒːnesˈtæn"
+      forms:
+        "2sg": "بدان"
+        "2pl": "بدانید"
+      readings:
+        "2sg": "bédân"
+        "2pl": "bédânid"
+      ipas:
+        "2sg": "ˈbedɒːn"
+        "2pl": "ˈbedɒːnid"
+    - lemma: "آمدن"
+      key: "amadan"
+      reading: "âmadan"
+      ipa: "ɒːmæˈdæn"
+      forms:
+        "2sg": "بیا"
+        "2pl": "بیایید"
+      readings:
+        "2sg": "bíyâ"
+        "2pl": "bíyâyid"
+      ipas:
+        "2sg": "ˈbijɒː"
+        "2pl": "ˈbijɒːjid"
+    - lemma: "گرفتن"
+      key: "gereftan"
+      reading: "gereftan"
+      ipa: "ɡeɾefˈtæn"
+      forms:
+        "2sg": "بگیر"
+        "2pl": "بگیرید"
+      readings:
+        "2sg": "bégir"
+        "2pl": "bégirid"
+      ipas:
+        "2sg": "ˈbeɡiɾ"
+        "2pl": "ˈbeɡiɾid"
+    - lemma: "آوردن"
+      key: "avardan"
+      reading: "âvardan"
+      ipa: "ɒːvæɾˈdæn"
+      forms:
+        "2sg": "بیاور"
+        "2pl": "بیاورید"
+      readings:
+        "2sg": "bíyâvar"
+        "2pl": "bíyâvarid"
+      ipas:
+        "2sg": "ˈbijɒːvæɾ"
+        "2pl": "ˈbijɒːvæɾid"

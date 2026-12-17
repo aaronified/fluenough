@@ -1,0 +1,27 @@
+schema: 1
+id: "fa-en-grammar-conditional-clauses"
+kind: "layer"
+core: "fa-grammar-conditional-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Conditional sentences: اگر (agar)"
+license: "CC-BY-SA-4.0"
+description: "Ten real Tatoeba sentences with اگر (agar), each cut into its if-clause (protasis) and its main clause (apodosis). Not yet checked by a Persian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Conditional sentences: اگر (agar)"
+  slot_name: "part"
+  slots:
+    "protasis": "the if-clause, after اگر (agar)"
+    "apodosis": "the main clause"
+  entries:
+    "didan": "If you see her from a distance, she is beautiful."
+    "dashtan": "Accompany me if you have time."
+    "khastan": "If he wanted to get to London today, he should leave now."
+    "baridan": "If it rains this afternoon, I won't go out."
+    "danestan": "If I had known, I would have done it."
+    "budan": "If I were you, I wouldn't do it."
+    "kardan": "If I were in your position, I wouldn't do that."
+    "xordan": "If I had eaten breakfast this morning, I would not be hungry now."
+    "gozarandan": "If I were rich, I'd pass my time in travelling."
+    "tavanestan": "I can help if you want."
+  notes: "اگر (agar) means if, in a hypothetical or conditional statement (Wiktionary, اگر (agar)). English Wikipedia (Persian verbs) gives these patterns. For a possible event the if-clause has the present subjunctive and the main clause the present: agar beravam, midavam, if I go, I will run. The imperfect, mi- and the simple past, is also used in a conditional sense, I would go, I would have gone: agar ân-râ midâneštam, be šomâ migoftam, if I knew that, I would tell you, if I had known that, I would have told you; the imperfect of بودن (budan) takes no mi-. The pluperfect can also be conditional: man karde budam means I had done and I would have done, and agar nayâmade bud ke ân ettefâq nemioftâd means if he hadn't come, that incident wouldn't have happened. Every row is a Tatoeba sentence cut after the if-clause: see the sentences deck for the translation (CC BY 2.0 FR) and a note on each. The unit is thin: it shows the patterns with real sentences and does not teach every connective, and the real, possible and unreal types are not separated, because no source read gives a table of them."

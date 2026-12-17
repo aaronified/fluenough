@@ -1,0 +1,29 @@
+schema: 1
+id: "id-en-grammar-time-markers"
+kind: "layer"
+core: "id-grammar-time-markers"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Time markers: tense without verb endings"
+description: "Twelve words that place an action in time (sudah, belum, sedang, akan, baru, masih, tadi, nanti, kemarin, besok, lusa, sekarang), each with a real Tatoeba sentence. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Time markers: tense without verb endings"
+  slot_name: "marker"
+  slots:
+    "marker": "the time word"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "sudah": "sudah marks the perfective aspect, a process that has been accomplished (Wiktionary, sudah); Wikipedia lists it among the tense indicators: sudah, already. Example from Tatoeba: How long have you been waiting for the bus? (sentence 365976, translation 35258)."
+    "belum": "belum is not yet, something not so for the moment though expected later (Wiktionary, belum); Wikipedia: belum, not yet, can also answer a question with no. Example from Tatoeba: Mary has not started yet. (sentence 331316, translation 31961)."
+    "sedang": "sedang marks the progressive aspect, an action in progress (Wiktionary, sedang, adverb). Example from Tatoeba: I am eating an apple. (sentence 751397, translation 29612)."
+    "akan": "akan marks the future tense (Wiktionary, akan, verb). Example from Tatoeba: I am going to play tennis. (sentence 751321, translation 255099)."
+    "baru": "baru before a verb means just, moments ago (Wiktionary, baru, adverb). Example from Tatoeba: I've just finished reading that book. (sentence 397175, translation 7780507)."
+    "masih": "masih means still (Wiktionary, masih). Example from Tatoeba: You're still young. (sentence 928622, translation 69763)."
+    "tadi": "tadi is a moment ago, the time that has just passed, and in malam tadi, pagi tadi, siang tadi it means this (Wiktionary, tadi). Example from Tatoeba: He arrived here last night. (sentence 1022599, translation 290014)."
+    "nanti": "nanti means later (Wiktionary, nanti, adjective). Example from Tatoeba: I'll call again later. (sentence 3864887, translation 32616)."
+    "kemarin": "kemarin is yesterday, on the day before today (Wiktionary, kemarin, adverb). Example from Tatoeba: He passed away yesterday. (sentence 1022451, translation 571632)."
+    "besok": "besok is tomorrow. Example from Tatoeba: Tomorrow is her birthday. (sentence 366006, translation 323314)."
+    "lusa": "lusa is the day after tomorrow (Wiktionary, lusa). Example from Tatoeba: The day after tomorrow is Tuesday. (sentence 11166888, translation 6179319)."
+    "sekarang": "sekarang means now. Example from Tatoeba: I am studying English now. (sentence 894546, translation 257487)."
+  notes: "Indonesian verbs are not inflected for person or number and are not marked for tense: tense is shown by time adverbs (such as yesterday) or by other indicators, such as sudah (already) and belum (not yet) (Wikipedia, Malay grammar, Verbs). Aspect words go before the verb: sudah (done), sedang (in progress), akan (future), baru (just), masih (still), belum (not yet). Time words such as kemarin, besok, lusa, tadi, nanti and sekarang can come at the start or the end of the sentence. Each marker's meaning is from its Wiktionary entry; the examples are Tatoeba sentences, with the sentence id in each row. Sources: Wikipedia, Malay grammar; English Wiktionary entries sudah, belum, sedang, akan, baru, masih, tadi, nanti, kemarin, besok, lusa, sekarang; Tatoeba (CC BY 2.0 FR)."

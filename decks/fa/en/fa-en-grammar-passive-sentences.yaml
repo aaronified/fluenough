@@ -1,0 +1,88 @@
+schema: 1
+id: "fa-en-grammar-passive-sentences"
+kind: "layer"
+core: "fa-grammar-passive-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive in sentences"
+license: "CC-BY-SA-4.0"
+description: "9 Persian sentences from Tatoeba with their English translations, showing the passive. Base glosses are the entry glosses of English Wiktionary. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+cards:
+  "fa-8043":
+    native: "Your message has been received."
+    notes:
+      "n1": "شد (šod) is the simple past of شدن (šodan), to become, and دریافت (daryâft) is a noun, receiving: دریافت شد (daryâft šod), it was received. In a compound verb the light verb کردن (kardan) is simply replaced with شدن (English Wikipedia, Persian verbs: čâp kardan, čâp šod). Sentence from Tatoeba, #523372; translation #523377 (CC BY 2.0 FR)."
+    bases:
+      "پیام": "message"
+      "دریافت": "receiving"
+      "شد": "to become"
+  "fa-8044":
+    native: "She was arrested by the police."
+    notes:
+      "n1": "دستگیر شد (dastgir šod): the adjective دستگیر (dastgir), arrested, with شد (šod), the simple past of شدن (šodan); the passive of a compound verb takes شدن (šodan) in place of کردن (kardan) (English Wikipedia, Persian verbs). توسط (tavassot-e) means by, through (Wiktionary). Sentence from Tatoeba, #634900; translation #313384 (CC BY 2.0 FR)."
+    bases:
+      "توسط": "by, through"
+      "پلیس": "police"
+      "دستگیر": "arrested, under arrest"
+      "شد": "to become"
+  "fa-8045":
+    native: "He was killed in a car accident."
+    notes:
+      "n1": "کشته شد (košté šod) is the passive: the past participle کشته (košté) of کشتن (koštan) and شد (šod), the simple past of شدن (šodan), it was killed (English Wikipedia, Persian verbs: past participle plus a tense of šodan). Sentence from Tatoeba, #745968; translation #298503 (CC BY 2.0 FR)."
+    bases:
+      "در": "in, at; into"
+      "تصادف": "accident, crash"
+      "رانندگی": "driving"
+      "کشته": "to kill, to murder"
+      "شد": "to become"
+  "fa-8046":
+    native: "The car was stolen."
+    notes:
+      "n1": "سرقت شد (serqat šod): the noun سرقت (serqat), theft, with شد (šod), the simple past of شدن (šodan), it was stolen. A compound verb is made passive by taking شدن (šodan) in place of کردن (kardan) (English Wikipedia, Persian verbs). Sentence from Tatoeba, #2769482; translation #2520218 (CC BY 2.0 FR)."
+    bases:
+      "سرقت": "theft; robbery; stealing"
+      "شد": "to become"
+  "fa-8047":
+    native: "The elephant was brought to the zoo."
+    notes:
+      "n1": "برده شد (bordé šod) is the passive: the past participle برده (bordé) of بردن (bordan) with شد (šod), the simple past of شدن (šodan), it was taken (English Wikipedia, Persian verbs). The thing taken, the elephant, is the subject. Sentence from Tatoeba, #639998; translation #46252 (CC BY 2.0 FR)."
+    bases:
+      "به": "to; for (expresses the indirect object)"
+      "وحش": "wild beast"
+      "شد": "to become"
+  "fa-8048":
+    native: "The thief was arrested red-handed."
+    notes:
+      "n1": "دستگیر شد (dastgir šod): the adjective دستگیر (dastgir), arrested, with شد (šod), the simple past of شدن (šodan) (English Wikipedia, Persian verbs: a compound verb is made passive with šodan). حین (hin-e) means time, moment, and در حین (dar hin-e) means during (Wiktionary). Sentence from Tatoeba, #1624224; translation #278625 (CC BY 2.0 FR)."
+    bases:
+      "دزد": "thief, burglar, robber"
+      "در": "in, at; into"
+      "حین": "time, moment; while, during"
+      "سرقت": "theft; robbery; stealing"
+      "دستگیر": "arrested, under arrest"
+      "شد": "to become"
+  "fa-8049":
+    native: "The chair is made of wood."
+    notes:
+      "n1": "شده است (šodé ast) is the perfect of شدن (šodan) (Wiktionary table). درست کردن (dorost kardan), to make, is a compound verb of the course, and in the passive the light verb کردن (kardan) is replaced with شدن (English Wikipedia, Persian verbs: čâp kardan, čâp šod), so درست شده است (dorost šodé ast) means it is made. Sentence from Tatoeba, #2147462; translation #1629472 (CC BY 2.0 FR)."
+    bases:
+      "از": "of, from"
+      "شده": "to become"
+      "است": "to be"
+  "fa-8050":
+    native: "The goat had been tethered to the fence."
+    notes:
+      "n1": "بسته شده است (basté šodé ast) is the perfect passive: the past participle بسته (basté) of بستن (bastan) and the perfect شده است (šodé ast) of شدن (šodan), it has been tied (English Wikipedia, Persian verbs: nâme nevešte šode ast, the letter has been written). Sentence from Tatoeba, #6833305; translation #2494352 (CC BY 2.0 FR)."
+    bases:
+      "به": "to; for (expresses the indirect object)"
+      "حصار": "fence, barrier"
+      "شده": "to become"
+      "است": "to be"
+  "fa-8051":
+    native: "When was this university founded?"
+    notes:
+      "n1": "تأسیس شده است (ta'sis šodé ast): the noun تأسیس (ta'sis), founding, with the perfect شده است (šodé ast) of شدن (šodan), it has been founded. The perfect can go with a past time word (English Wikipedia, Persian verbs: this house was built in 1939). Sentence from Tatoeba, #1878973; translation #57984 (CC BY 2.0 FR)."
+    bases:
+      "تأسیس": "foundation; founding; establishment"
+      "شده": "to become"
+      "است": "to be"

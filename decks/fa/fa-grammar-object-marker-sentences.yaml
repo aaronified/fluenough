@@ -1,0 +1,98 @@
+# Sentences for the grammar topic object-marker. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-object-marker-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #696517, #653815, #773652, #705459, #754080, #518714, #644126, #625922; English sentence ids #386739, #29826, #39148, #25741, #312243, #247974, #644118, #1585572. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8061"
+    target: "من مدرسه را دوست ندارم."
+    reading: "man madrese râ dust nádâram."
+    ipa: "mæn mædɾeˈse ɾɒː dust ˈnædɒːɾæm"
+    phonetic: "[mæn mædɾeˈse rɒː dust ˈnædɒːɾæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/696517" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "مدرسه", ref: "fa-2723" }, { word: "را", base: "را", reading: "râ" }, { word: "دوست", ref: "fa-1383" }, { word: "ندارم", ref: "fa-1672" }]
+  - id: "fa-8062"
+    target: "لطفا چراغ را خاموش کن."
+    reading: "lotfan čerâq râ xâmuš kon."
+    ipa: "lotˈfæn tʃeˈɾɒːɢ ɾɒː xɒːˈmuʃ kon"
+    phonetic: "[lotˈfæn tʃʰeˈɾɒːɢ rɒː xɒːˈmuʃ kʰon]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/653815" }
+    bases: [{ word: "لطفا", ref: "fa-0006" }, { word: "چراغ", ref: "fa-2788" }, { word: "را", base: "را", reading: "râ" }, { word: "خاموش", base: "خاموش", reading: "xâmuš" }, { word: "کن", base: "کردن", reading: "kardan" }]
+  - id: "fa-8063"
+    target: "تلویزیون را خاموش کن."
+    reading: "televizyon râ xâmuš kon."
+    ipa: "televizˈjon ɾɒː xɒːˈmuʃ kon"
+    phonetic: "[tʰeleʋizˈjon rɒː xɒːˈmuʃ kʰon]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773652" }
+    bases: [{ word: "تلویزیون", ref: "fa-2786" }, { word: "را", base: "را", reading: "râ" }, { word: "خاموش", base: "خاموش", reading: "xâmuš" }, { word: "کن", base: "کردن", reading: "kardan" }]
+  - id: "fa-8064"
+    target: "لطفا نمک را به من بده."
+    reading: "lotfan namak râ be man béde."
+    ipa: "lotˈfæn næˈmæk ɾɒː be mæn ˈbede"
+    phonetic: "[lotˈfæn næˈmæc rɒː be mæn ˈbede]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/705459" }
+    bases: [{ word: "لطفا", ref: "fa-0006" }, { word: "نمک", ref: "fa-2315" }, { word: "را", base: "را", reading: "râ" }, { word: "به", base: "به", reading: "be" }, { word: "من", ref: "fa-0103" }, { word: "بده", ref: "fa-1659" }]
+  - id: "fa-8065"
+    target: "هنوز او را دوست داشت."
+    reading: "hanuz u râ dust dâšt."
+    ipa: "hæˈnuz u ɾɒː dust dɒːʃt"
+    phonetic: "[hæˈnuz ʔu rɒː dust dɒːʃt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/754080" }
+    bases: [{ word: "هنوز", ref: "fa-1727" }, { word: "او", ref: "fa-0105" }, { word: "را", base: "را", reading: "râ" }, { word: "دوست", ref: "fa-1383" }, { word: "داشت", ref: "fa-1672" }]
+  - id: "fa-8066"
+    target: "ما باید این مشکل را حل کنیم."
+    reading: "mâ bâyad in moškel râ hal kónim."
+    ipa: "mɒː bɒːˈjæd in moʃˈkel ɾɒː hæl ˈkonim"
+    phonetic: "[mɒː bɒːˈjæd ʔin moʃˈcʰel rɒː hæl ˈkʰonim]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/518714" }
+    bases: [{ word: "ما", ref: "fa-0106" }, { word: "باید", base: "باید", reading: "bâyad" }, { word: "این", ref: "fa-1372" }, { word: "مشکل", ref: "fa-1891" }, { word: "را", base: "را", reading: "râ" }, { word: "حل", base: "حل", reading: "hal" }, { word: "کنیم", base: "کردن", reading: "kardan" }]
+  - id: "fa-8067"
+    target: "او را برای عمل جراحی ببر."
+    reading: "u râ barâ-ye amal-e jarrâhi bébar."
+    ipa: "u ɾɒː bæˈɾɒːje æˈmæle dʒæɾɾɒːˈhi ˈbebæɾ"
+    phonetic: "[ʔu rɒː bæˈɾɒːje ʔæˈmæle dʒæɾːɒːˈhi ˈbebæɾ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/644126" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "را", base: "را", reading: "râ" }, { word: "برای", base: "برای", reading: "barâ-ye" }, { word: "عمل", base: "عمل", reading: "amal" }, { word: "جراحی", base: "جراحی", reading: "jarrâhi" }, { word: "ببر", ref: "fa-1662" }]
+  - id: "fa-8068"
+    target: "من تعطیلات خیلی طولانی را دوست ندارم."
+    reading: "man ta'tilât-e xeyli tulâni râ dust nádâram."
+    ipa: "mæn tæʔtiˈlɒːte xejˈli tulɒːˈni ɾɒː dust ˈnædɒːɾæm"
+    phonetic: "[mæn tʰæʔtiˈlɒːte xejˈli tʰulɒːˈni rɒː dust ˈnædɒːɾæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/625922" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "تعطیلات", base: "تعطیلات", reading: "ta'tilât" }, { word: "خیلی", ref: "fa-1720" }, { word: "طولانی", base: "طولانی", reading: "tulâni" }, { word: "را", base: "را", reading: "râ" }, { word: "دوست", ref: "fa-1383" }, { word: "ندارم", ref: "fa-1672" }]

@@ -1,0 +1,109 @@
+# Sentences for the grammar topic passive. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-passive-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #523372, #634900, #745968, #2769482, #639998, #1624224, #2147462, #6833305, #1878973; English sentence ids #523377, #313384, #298503, #2520218, #46252, #278625, #1629472, #2494352, #57984. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8043"
+    target: "پیام دریافت شد"
+    reading: "payâm daryâft šod"
+    ipa: "pæˈjɒːm dæɾˈjɒːft ʃod"
+    phonetic: "[pʰæˈjɒːm dæɾˈjɒːft ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/523372" }
+    bases: [{ word: "پیام", base: "پیام", reading: "payâm" }, { word: "دریافت", base: "دریافت", reading: "daryâft" }, { word: "شد", base: "شدن", reading: "šodan" }]
+  - id: "fa-8044"
+    target: "او توسط پلیس دستگیر شد."
+    reading: "u tavassot-e polis dastgir šod."
+    ipa: "u tævæsˈsote poˈlis dæstˈɡiɾ ʃod"
+    phonetic: "[ʔu tʰæʋæˈsːote pʰoˈlis dæstˈɟiɾ ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/634900" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "توسط", base: "توسط", reading: "tavassot-e" }, { word: "پلیس", base: "پلیس", reading: "polis" }, { word: "دستگیر", base: "دستگیر", reading: "dastgir" }, { word: "شد", base: "شدن", reading: "šodan" }]
+  - id: "fa-8045"
+    target: "او در تصادف رانندگی کشته شد."
+    reading: "u dar tasâdof-e rânandegi košté šod."
+    ipa: "u dæɾ tæsɒːˈdofe ɾɒːnændeˈɡi koʃˈte ʃod"
+    phonetic: "[ʔu dæɾ tʰæsɒːˈdofe rɒːnændeˈɟi kʰoʃˈtʰe ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/745968" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "در", base: "در", reading: "dar" }, { word: "تصادف", base: "تصادف", reading: "tasâdof" }, { word: "رانندگی", base: "رانندگی", reading: "rânandegi" }, { word: "کشته", base: "کشتن", reading: "koštan" }, { word: "شد", base: "شدن", reading: "šodan" }]
+  - id: "fa-8046"
+    target: "ماشین سرقت شد."
+    reading: "mâšin serqat šod."
+    ipa: "mɒːˈʃin seɾˈɢæt ʃod"
+    phonetic: "[mɒːˈʃin seɾˈɢæt ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2769482" }
+    bases: [{ word: "ماشین", ref: "fa-2560" }, { word: "سرقت", base: "سرقت", reading: "serqat" }, { word: "شد", base: "شدن", reading: "šodan" }]
+  - id: "fa-8047"
+    target: "آن فیل به باغ وحش برده شد."
+    reading: "ân fil be bâq-e vahš bordé šod."
+    ipa: "ɒːn fil be ˈbɒːɢe væhʃ boɾˈde ʃod"
+    phonetic: "[ʔɒːn fil be ˈbɒːʁe ʋæhʃ boɾˈde ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/639998" }
+    bases: [{ word: "آن", ref: "fa-1373" }, { word: "فیل", ref: "fa-3007" }, { word: "به", base: "به", reading: "be" }, { word: "باغ", ref: "fa-2715" }, { word: "وحش", base: "وحش", reading: "vahš" }, { word: "برده", ref: "fa-1662" }, { word: "شد", base: "شدن", reading: "šodan" }]
+  - id: "fa-8048"
+    target: "دزد در حین سرقت دستگیر شد."
+    reading: "dozd dar hin-e serqat dastgir šod."
+    ipa: "dozd dæɾ ˈhine seɾˈɢæt dæstˈɡiɾ ʃod"
+    phonetic: "[dozd dæɾ ˈhine seɾˈɢæt dæstˈɟiɾ ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1624224" }
+    bases: [{ word: "دزد", base: "دزد", reading: "dozd" }, { word: "در", base: "در", reading: "dar" }, { word: "حین", base: "حین", reading: "hin" }, { word: "سرقت", base: "سرقت", reading: "serqat" }, { word: "دستگیر", base: "دستگیر", reading: "dastgir" }, { word: "شد", base: "شدن", reading: "šodan" }]
+  - id: "fa-8049"
+    target: "صندلی از چوب درست شده است."
+    reading: "sandali az čub dorost šodé ast."
+    ipa: "sændæˈli æz tʃub doˈɾost ʃoˈde æst"
+    phonetic: "[sændæˈli ʔæz tʃʰub doˈɾost ʃoˈde ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2147462" }
+    bases: [{ word: "صندلی", ref: "fa-2776" }, { word: "از", base: "از", reading: "az" }, { word: "چوب", ref: "fa-2797" }, { word: "درست", ref: "fa-1312" }, { word: "شده", base: "شدن", reading: "šodan" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8050"
+    target: "بز به حصار بسته شده است."
+    reading: "boz be hesâr basté šodé ast."
+    ipa: "boz be heˈsɒːɾ bæsˈte ʃoˈde æst"
+    phonetic: "[boz be heˈsɒːɾ bæsˈtʰe ʃoˈde ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6833305" }
+    bases: [{ word: "بز", ref: "fa-2986" }, { word: "به", base: "به", reading: "be" }, { word: "حصار", base: "حصار", reading: "hesâr" }, { word: "بسته", ref: "fa-1663" }, { word: "شده", base: "شدن", reading: "šodan" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8051"
+    target: "کی این دانشگاه تأسیس شده است؟"
+    reading: "ki in dânešgâh ta'sis šodé ast?"
+    ipa: "ki in dɒːneʃˈɡɒːh tæʔˈsis ʃoˈde æst"
+    phonetic: "[cʰi ʔin dɒːneʃˈɡɒːh tʰæʔˈsis ʃoˈde ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1878973" }
+    bases: [{ word: "کی", ref: "fa-0129" }, { word: "این", ref: "fa-1372" }, { word: "دانشگاه", ref: "fa-2722" }, { word: "تأسیس", base: "تأسیس", reading: "ta'sis" }, { word: "شده", base: "شدن", reading: "šodan" }, { word: "است", base: "بودن", reading: "budan" }]

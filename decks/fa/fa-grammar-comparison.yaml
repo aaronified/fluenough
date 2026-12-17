@@ -1,0 +1,620 @@
+# Unit fa-grammar-comparison, grammar topic comparison. Sources read: en.wikipedia.org 'Persian grammar' (Adjectives: the comparative is the suffix -tar, the superlative -tarin; a comparative follows its noun with ezafe, a superlative precedes it; 'than' is از) and the en.wiktionary.org entries of the adjectives, which list their comparative and superlative (the forms of بهتر and بهترین are Wiktionary's second pair for خوب). The suffix is joined with a half-space as Wikipedia writes it.
+schema: 1
+id: "fa-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/Persian_grammar"
+pattern:
+  slots: ["positive", "comparative", "superlative"]
+  entries:
+    - lemma: "زیبا"
+      key: "ziba"
+      reading: "zibâ"
+      ipa: "ziˈbɒː"
+      forms:
+        "positive": "زیبا"
+        "comparative": "زیباتر"
+        "superlative": "زیباترین"
+      readings:
+        "positive": "zibâ"
+        "comparative": "zibâ-tar"
+        "superlative": "zibâ-tarin"
+      ipas:
+        "positive": "ziˈbɒː"
+        "comparative": "zibɒːˈtæɾ"
+        "superlative": "zibɒːtæˈɾin"
+    - lemma: "قشنگ"
+      key: "qashang"
+      reading: "qašang"
+      ipa: "ɢæˈʃænɡ"
+      forms:
+        "positive": "قشنگ"
+        "comparative": "قشنگ‌تر"
+        "superlative": "قشنگ‌ترین"
+      readings:
+        "positive": "qašang"
+        "comparative": "qašang-tar"
+        "superlative": "qašang-tarin"
+      ipas:
+        "positive": "ɢæˈʃænɡ"
+        "comparative": "ɢæʃænɡˈtæɾ"
+        "superlative": "ɢæʃænɡtæˈɾin"
+    - lemma: "زشت"
+      key: "zesht"
+      reading: "zešt"
+      ipa: "zeʃt"
+      forms:
+        "positive": "زشت"
+        "comparative": "زشت‌تر"
+        "superlative": "زشت‌ترین"
+      readings:
+        "positive": "zešt"
+        "comparative": "zešt-tar"
+        "superlative": "zešt-tarin"
+      ipas:
+        "positive": "zeʃt"
+        "comparative": "zeʃtˈtæɾ"
+        "superlative": "zeʃttæˈɾin"
+    - lemma: "جوان"
+      key: "javan"
+      reading: "javân"
+      ipa: "dʒæˈvɒːn"
+      forms:
+        "positive": "جوان"
+        "comparative": "جوان‌تر"
+        "superlative": "جوان‌ترین"
+      readings:
+        "positive": "javân"
+        "comparative": "javân-tar"
+        "superlative": "javân-tarin"
+      ipas:
+        "positive": "dʒæˈvɒːn"
+        "comparative": "dʒævɒːnˈtæɾ"
+        "superlative": "dʒævɒːntæˈɾin"
+    - lemma: "پیر"
+      key: "pir"
+      reading: "pir"
+      ipa: "piɾ"
+      forms:
+        "positive": "پیر"
+        "comparative": "پیرتر"
+        "superlative": "پیرترین"
+      readings:
+        "positive": "pir"
+        "comparative": "pir-tar"
+        "superlative": "pir-tarin"
+      ipas:
+        "positive": "piɾ"
+        "comparative": "piɾˈtæɾ"
+        "superlative": "piɾtæˈɾin"
+    - lemma: "نو"
+      key: "now"
+      reading: "now"
+      ipa: "now"
+      forms:
+        "positive": "نو"
+        "comparative": "نوتر"
+        "superlative": "نوترین"
+      readings:
+        "positive": "now"
+        "comparative": "now-tar"
+        "superlative": "now-tarin"
+      ipas:
+        "positive": "now"
+        "comparative": "nowˈtæɾ"
+        "superlative": "nowtæˈɾin"
+    - lemma: "سرد"
+      key: "sard"
+      reading: "sard"
+      ipa: "sæɾd"
+      forms:
+        "positive": "سرد"
+        "comparative": "سردتر"
+        "superlative": "سردترین"
+      readings:
+        "positive": "sard"
+        "comparative": "sard-tar"
+        "superlative": "sard-tarin"
+      ipas:
+        "positive": "sæɾd"
+        "comparative": "sæɾdˈtæɾ"
+        "superlative": "sæɾdtæˈɾin"
+    - lemma: "داغ"
+      key: "daq"
+      reading: "dâq"
+      ipa: "dɒːɢ"
+      forms:
+        "positive": "داغ"
+        "comparative": "داغ‌تر"
+        "superlative": "داغ‌ترین"
+      readings:
+        "positive": "dâq"
+        "comparative": "dâq-tar"
+        "superlative": "dâq-tarin"
+      ipas:
+        "positive": "dɒːɢ"
+        "comparative": "dɒːɢˈtæɾ"
+        "superlative": "dɒːɢtæˈɾin"
+    - lemma: "سنگین"
+      key: "sangin"
+      reading: "sangin"
+      ipa: "sænˈɡin"
+      forms:
+        "positive": "سنگین"
+        "comparative": "سنگین‌تر"
+        "superlative": "سنگین‌ترین"
+      readings:
+        "positive": "sangin"
+        "comparative": "sangin-tar"
+        "superlative": "sangin-tarin"
+      ipas:
+        "positive": "sænˈɡin"
+        "comparative": "sænɡinˈtæɾ"
+        "superlative": "sænɡintæˈɾin"
+    - lemma: "بلند"
+      key: "boland"
+      reading: "boland"
+      ipa: "boˈlænd"
+      forms:
+        "positive": "بلند"
+        "comparative": "بلندتر"
+        "superlative": "بلندترین"
+      readings:
+        "positive": "boland"
+        "comparative": "boland-tar"
+        "superlative": "boland-tarin"
+      ipas:
+        "positive": "boˈlænd"
+        "comparative": "bolændˈtæɾ"
+        "superlative": "bolændtæˈɾin"
+    - lemma: "کوتاه"
+      key: "kutah"
+      reading: "kutâh"
+      ipa: "kuˈtɒːh"
+      forms:
+        "positive": "کوتاه"
+        "comparative": "کوتاه‌تر"
+        "superlative": "کوتاه‌ترین"
+      readings:
+        "positive": "kutâh"
+        "comparative": "kutâh-tar"
+        "superlative": "kutâh-tarin"
+      ipas:
+        "positive": "kuˈtɒːh"
+        "comparative": "kutɒːhˈtæɾ"
+        "superlative": "kutɒːhtæˈɾin"
+    - lemma: "باریک"
+      key: "barik"
+      reading: "bârik"
+      ipa: "bɒːˈɾik"
+      forms:
+        "positive": "باریک"
+        "comparative": "باریک‌تر"
+        "superlative": "باریک‌ترین"
+      readings:
+        "positive": "bârik"
+        "comparative": "bârik-tar"
+        "superlative": "bârik-tarin"
+      ipas:
+        "positive": "bɒːˈɾik"
+        "comparative": "bɒːɾikˈtæɾ"
+        "superlative": "bɒːɾiktæˈɾin"
+    - lemma: "چاق"
+      key: "chaq"
+      reading: "čâq"
+      ipa: "tʃɒːɢ"
+      forms:
+        "positive": "چاق"
+        "comparative": "چاق‌تر"
+        "superlative": "چاق‌ترین"
+      readings:
+        "positive": "čâq"
+        "comparative": "čâq-tar"
+        "superlative": "čâq-tarin"
+      ipas:
+        "positive": "tʃɒːɢ"
+        "comparative": "tʃɒːɢˈtæɾ"
+        "superlative": "tʃɒːɢtæˈɾin"
+    - lemma: "سخت"
+      key: "sakht"
+      reading: "saxt"
+      ipa: "sæxt"
+      forms:
+        "positive": "سخت"
+        "comparative": "سخت‌تر"
+        "superlative": "سخت‌ترین"
+      readings:
+        "positive": "saxt"
+        "comparative": "saxt-tar"
+        "superlative": "saxt-tarin"
+      ipas:
+        "positive": "sæxt"
+        "comparative": "sæxtˈtæɾ"
+        "superlative": "sæxttæˈɾin"
+    - lemma: "تمیز"
+      key: "tamiz"
+      reading: "tamiz"
+      ipa: "tæˈmiz"
+      forms:
+        "positive": "تمیز"
+        "comparative": "تمیزتر"
+        "superlative": "تمیزترین"
+      readings:
+        "positive": "tamiz"
+        "comparative": "tamiz-tar"
+        "superlative": "tamiz-tarin"
+      ipas:
+        "positive": "tæˈmiz"
+        "comparative": "tæmizˈtæɾ"
+        "superlative": "tæmiztæˈɾin"
+    - lemma: "کثیف"
+      key: "kasif"
+      reading: "kasif"
+      ipa: "kæˈsif"
+      forms:
+        "positive": "کثیف"
+        "comparative": "کثیف‌تر"
+        "superlative": "کثیف‌ترین"
+      readings:
+        "positive": "kasif"
+        "comparative": "kasif-tar"
+        "superlative": "kasif-tarin"
+      ipas:
+        "positive": "kæˈsif"
+        "comparative": "kæsifˈtæɾ"
+        "superlative": "kæsiftæˈɾin"
+    - lemma: "شاد"
+      key: "shad"
+      reading: "šâd"
+      ipa: "ʃɒːd"
+      forms:
+        "positive": "شاد"
+        "comparative": "شادتر"
+        "superlative": "شادترین"
+      readings:
+        "positive": "šâd"
+        "comparative": "šâd-tar"
+        "superlative": "šâd-tarin"
+      ipas:
+        "positive": "ʃɒːd"
+        "comparative": "ʃɒːdˈtæɾ"
+        "superlative": "ʃɒːdtæˈɾin"
+    - lemma: "غمگین"
+      key: "qamgin"
+      reading: "qamgin"
+      ipa: "ɢæmˈɡin"
+      forms:
+        "positive": "غمگین"
+        "comparative": "غمگین‌تر"
+        "superlative": "غمگین‌ترین"
+      readings:
+        "positive": "qamgin"
+        "comparative": "qamgin-tar"
+        "superlative": "qamgin-tarin"
+      ipas:
+        "positive": "ɢæmˈɡin"
+        "comparative": "ɢæmɡinˈtæɾ"
+        "superlative": "ɢæmɡintæˈɾin"
+    - lemma: "گرسنه"
+      key: "gorosne"
+      reading: "gorosne"
+      ipa: "ɡoɾosˈne"
+      forms:
+        "positive": "گرسنه"
+        "comparative": "گرسنه‌تر"
+        "superlative": "گرسنه‌ترین"
+      readings:
+        "positive": "gorosne"
+        "comparative": "gorosne-tar"
+        "superlative": "gorosne-tarin"
+      ipas:
+        "positive": "ɡoɾosˈne"
+        "comparative": "ɡoɾosneˈtæɾ"
+        "superlative": "ɡoɾosnetæˈɾin"
+    - lemma: "مریض"
+      key: "mariz"
+      reading: "mariz"
+      ipa: "mæˈɾiz"
+      forms:
+        "positive": "مریض"
+        "comparative": "مریض‌تر"
+        "superlative": "مریض‌ترین"
+      readings:
+        "positive": "mariz"
+        "comparative": "mariz-tar"
+        "superlative": "mariz-tarin"
+      ipas:
+        "positive": "mæˈɾiz"
+        "comparative": "mæɾizˈtæɾ"
+        "superlative": "mæɾiztæˈɾin"
+    - lemma: "سالم"
+      key: "salem"
+      reading: "sâlem"
+      ipa: "sɒːˈlem"
+      forms:
+        "positive": "سالم"
+        "comparative": "سالم‌تر"
+        "superlative": "سالم‌ترین"
+      readings:
+        "positive": "sâlem"
+        "comparative": "sâlem-tar"
+        "superlative": "sâlem-tarin"
+      ipas:
+        "positive": "sɒːˈlem"
+        "comparative": "sɒːlemˈtæɾ"
+        "superlative": "sɒːlemtæˈɾin"
+    - lemma: "راحت"
+      key: "rahat"
+      reading: "râhat"
+      ipa: "ɾɒːˈhæt"
+      forms:
+        "positive": "راحت"
+        "comparative": "راحت‌تر"
+        "superlative": "راحت‌ترین"
+      readings:
+        "positive": "râhat"
+        "comparative": "râhat-tar"
+        "superlative": "râhat-tarin"
+      ipas:
+        "positive": "ɾɒːˈhæt"
+        "comparative": "ɾɒːhætˈtæɾ"
+        "superlative": "ɾɒːhættæˈɾin"
+    - lemma: "آسان"
+      key: "asan"
+      reading: "âsân"
+      ipa: "ɒːˈsɒːn"
+      forms:
+        "positive": "آسان"
+        "comparative": "آسان‌تر"
+        "superlative": "آسان‌ترین"
+      readings:
+        "positive": "âsân"
+        "comparative": "âsân-tar"
+        "superlative": "âsân-tarin"
+      ipas:
+        "positive": "ɒːˈsɒːn"
+        "comparative": "ɒːsɒːnˈtæɾ"
+        "superlative": "ɒːsɒːntæˈɾin"
+    - lemma: "مشکل"
+      key: "moshkel"
+      reading: "moškel"
+      ipa: "moʃˈkel"
+      forms:
+        "positive": "مشکل"
+        "comparative": "مشکل‌تر"
+        "superlative": "مشکل‌ترین"
+      readings:
+        "positive": "moškel"
+        "comparative": "moškel-tar"
+        "superlative": "moškel-tarin"
+      ipas:
+        "positive": "moʃˈkel"
+        "comparative": "moʃkelˈtæɾ"
+        "superlative": "moʃkeltæˈɾin"
+    - lemma: "مهم"
+      key: "mohem"
+      reading: "mohem"
+      ipa: "moˈhem"
+      forms:
+        "positive": "مهم"
+        "comparative": "مهم‌تر"
+        "superlative": "مهم‌ترین"
+      readings:
+        "positive": "mohem"
+        "comparative": "mohem-tar"
+        "superlative": "mohem-tarin"
+      ipas:
+        "positive": "moˈhem"
+        "comparative": "mohemˈtæɾ"
+        "superlative": "mohemtæˈɾin"
+    - lemma: "جالب"
+      key: "jaleb"
+      reading: "jâleb"
+      ipa: "dʒɒːˈleb"
+      forms:
+        "positive": "جالب"
+        "comparative": "جالب‌تر"
+        "superlative": "جالب‌ترین"
+      readings:
+        "positive": "jâleb"
+        "comparative": "jâleb-tar"
+        "superlative": "jâleb-tarin"
+      ipas:
+        "positive": "dʒɒːˈleb"
+        "comparative": "dʒɒːlebˈtæɾ"
+        "superlative": "dʒɒːlebtæˈɾin"
+    - lemma: "شیرین"
+      key: "shirin"
+      reading: "širin"
+      ipa: "ʃiˈɾin"
+      forms:
+        "positive": "شیرین"
+        "comparative": "شیرین‌تر"
+        "superlative": "شیرین‌ترین"
+      readings:
+        "positive": "širin"
+        "comparative": "širin-tar"
+        "superlative": "širin-tarin"
+      ipas:
+        "positive": "ʃiˈɾin"
+        "comparative": "ʃiɾinˈtæɾ"
+        "superlative": "ʃiɾintæˈɾin"
+    - lemma: "روشن"
+      key: "rowshan"
+      reading: "rowšan"
+      ipa: "ɾowˈʃæn"
+      forms:
+        "positive": "روشن"
+        "comparative": "روشن‌تر"
+        "superlative": "روشن‌ترین"
+      readings:
+        "positive": "rowšan"
+        "comparative": "rowšan-tar"
+        "superlative": "rowšan-tarin"
+      ipas:
+        "positive": "ɾowˈʃæn"
+        "comparative": "ɾowʃænˈtæɾ"
+        "superlative": "ɾowʃæntæˈɾin"
+    - lemma: "تاریک"
+      key: "tarik"
+      reading: "târik"
+      ipa: "tɒːˈɾik"
+      forms:
+        "positive": "تاریک"
+        "comparative": "تاریک‌تر"
+        "superlative": "تاریک‌ترین"
+      readings:
+        "positive": "târik"
+        "comparative": "târik-tar"
+        "superlative": "târik-tarin"
+      ipas:
+        "positive": "tɒːˈɾik"
+        "comparative": "tɒːɾikˈtæɾ"
+        "superlative": "tɒːɾiktæˈɾin"
+    - lemma: "ساده"
+      key: "sade"
+      reading: "sâde"
+      ipa: "sɒːˈde"
+      forms:
+        "positive": "ساده"
+        "comparative": "ساده‌تر"
+        "superlative": "ساده‌ترین"
+      readings:
+        "positive": "sâde"
+        "comparative": "sâde-tar"
+        "superlative": "sâde-tarin"
+      ipas:
+        "positive": "sɒːˈde"
+        "comparative": "sɒːdeˈtæɾ"
+        "superlative": "sɒːdetæˈɾin"
+    - lemma: "خوشحال"
+      key: "khoshhal"
+      reading: "xošhâl"
+      ipa: "xoʃˈhɒːl"
+      forms:
+        "positive": "خوشحال"
+        "comparative": "خوشحال‌تر"
+        "superlative": "خوشحال‌ترین"
+      readings:
+        "positive": "xošhâl"
+        "comparative": "xošhâl-tar"
+        "superlative": "xošhâl-tarin"
+      ipas:
+        "positive": "xoʃˈhɒːl"
+        "comparative": "xoʃhɒːlˈtæɾ"
+        "superlative": "xoʃhɒːltæˈɾin"
+    - lemma: "خوب"
+      key: "khub"
+      reading: "xub"
+      ipa: "xub"
+      forms:
+        "positive": "خوب"
+        "comparative": ["بهتر", "خوب‌تر"]
+        "superlative": ["بهترین", "خوب‌ترین"]
+      readings:
+        "positive": "xub"
+        "comparative": ["behtar", "xub-tar"]
+        "superlative": ["behtarin", "xub-tarin"]
+      ipas:
+        "positive": "xub"
+        "comparative": "behˈtæɾ"
+        "superlative": "behtæˈɾin"
+    - lemma: "بزرگ"
+      key: "bozorg"
+      reading: "bozorg"
+      ipa: "boˈzoɾɡ"
+      forms:
+        "positive": "بزرگ"
+        "comparative": "بزرگ‌تر"
+        "superlative": "بزرگ‌ترین"
+      readings:
+        "positive": "bozorg"
+        "comparative": "bozorg-tar"
+        "superlative": "bozorg-tarin"
+      ipas:
+        "positive": "boˈzoɾɡ"
+        "comparative": "bozoɾɡˈtæɾ"
+        "superlative": "bozoɾɡtæˈɾin"
+    - lemma: "کوچک"
+      key: "kuchek"
+      reading: "kuček"
+      ipa: "kuˈtʃek"
+      forms:
+        "positive": "کوچک"
+        "comparative": "کوچک‌تر"
+        "superlative": "کوچک‌ترین"
+      readings:
+        "positive": "kuček"
+        "comparative": "kuček-tar"
+        "superlative": "kuček-tarin"
+      ipas:
+        "positive": "kuˈtʃek"
+        "comparative": "kutʃekˈtæɾ"
+        "superlative": "kutʃektæˈɾin"
+    - lemma: "ارزان"
+      key: "arzan"
+      reading: "arzân"
+      ipa: "æɾˈzɒːn"
+      forms:
+        "positive": "ارزان"
+        "comparative": "ارزان‌تر"
+        "superlative": "ارزان‌ترین"
+      readings:
+        "positive": "arzân"
+        "comparative": "arzân-tar"
+        "superlative": "arzân-tarin"
+      ipas:
+        "positive": "æɾˈzɒːn"
+        "comparative": "æɾzɒːnˈtæɾ"
+        "superlative": "æɾzɒːntæˈɾin"
+    - lemma: "گران"
+      key: "geran"
+      reading: "gerân"
+      ipa: "ɡeˈɾɒːn"
+      forms:
+        "positive": "گران"
+        "comparative": "گران‌تر"
+        "superlative": "گران‌ترین"
+      readings:
+        "positive": "gerân"
+        "comparative": "gerân-tar"
+        "superlative": "gerân-tarin"
+      ipas:
+        "positive": "ɡeˈɾɒːn"
+        "comparative": "ɡeɾɒːnˈtæɾ"
+        "superlative": "ɡeɾɒːntæˈɾin"
+    - lemma: "نزدیک"
+      key: "nazdik"
+      reading: "nazdik"
+      ipa: "næzˈdik"
+      forms:
+        "positive": "نزدیک"
+        "comparative": "نزدیک‌تر"
+        "superlative": "نزدیک‌ترین"
+      readings:
+        "positive": "nazdik"
+        "comparative": "nazdik-tar"
+        "superlative": "nazdik-tarin"
+      ipas:
+        "positive": "næzˈdik"
+        "comparative": "næzdikˈtæɾ"
+        "superlative": "næzdiktæˈɾin"
+    - lemma: "عزیز"
+      key: "aziz"
+      reading: "aziz"
+      ipa: "æˈziz"
+      forms:
+        "positive": "عزیز"
+        "comparative": "عزیزتر"
+        "superlative": "عزیزترین"
+      readings:
+        "positive": "aziz"
+        "comparative": "aziz-tar"
+        "superlative": "aziz-tarin"
+      ipas:
+        "positive": "æˈziz"
+        "comparative": "æzizˈtæɾ"
+        "superlative": "æziztæˈɾin"
