@@ -1,0 +1,244 @@
+schema: 1
+id: "af-news"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "news"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-5057"
+    target: "nuus"
+    ipa: "nys"
+    phonetic: "[nys]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5058"
+    target: "tyding"
+    ipa: "ˈtəidəŋ"
+    phonetic: "[ˈtəi̯dəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tydings" }]
+  - id: "af-5059"
+    target: "artikel"
+    ipa: "ˈartəkəl"
+    phonetic: "[ˈartəkəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "artikels" }]
+    examples:
+      - { target: "Tom het 'n artikel oor die sonnestelsel gelees.", ipa: "tɔm ɦɛt ə ˈartəkəl uər di ˈsɔnəstəlsəl xəˈliəs", source: "tatoeba:6456102", bases: [{ word: "Tom", base: "Tom" }, { word: "het", base: "het" }, { word: "n", base: "'n" }, { word: "artikel", base: "artikel" }, { word: "oor", base: "oor" }, { word: "die", base: "die" }, { word: "sonnestelsel", base: "Sonnestelsel" }, { word: "gelees", base: "lees" }] }
+  - id: "af-5060"
+    target: "blad"
+    ipa: "blat"
+    phonetic: "[bɫat]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "blaaie" }]
+  - id: "af-5061"
+    target: "misdaad"
+    ipa: "ˈməsdɑːt"
+    phonetic: "[ˈməsdɑːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "misdade" }]
+    examples:
+      - { target: "Wat is misdaad?", ipa: "vat əs ˈməsdɑːt", source: "tatoeba:13585213", bases: [{ word: "Wat", base: "wat" }, { word: "is", base: "is" }, { word: "misdaad", base: "misdaad" }] }
+      - { target: "Is liefde 'n misdaad?", ipa: "əs ˈlifdə ə ˈməsdɑːt", source: "tatoeba:5489348", bases: [{ word: "Is", base: "is" }, { word: "liefde", base: "liefde" }, { word: "n", base: "'n" }, { word: "misdaad", base: "misdaad" }] }
+  - id: "af-5062"
+    target: "oorlog"
+    ipa: "ˈuərlɔx"
+    phonetic: "[ˈuərɫɔχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oorloë" }]
+    examples:
+      - { target: "Ons is teen oorlog.", ipa: "ɔns əs tiən ˈuərlɔx", source: "tatoeba:5507180", bases: [{ word: "Ons", base: "ons" }, { word: "is", base: "is" }, { word: "teen", base: "teen" }, { word: "oorlog", base: "oorlog" }] }
+  - id: "af-5063"
+    target: "vrede"
+    ipa: "ˈfriədə"
+    phonetic: "[ˈfriədə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5064"
+    target: "verkiesing"
+    ipa: "fərˈkisəŋ"
+    phonetic: "[fərˈkisəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5065"
+    target: "stem"
+    ipa: "stɛm"
+    phonetic: "[stɛm]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Stem vir ons!", ipa: "stɛm fər ɔns", source: "tatoeba:1759585", bases: [{ word: "Stem", base: "stem" }, { word: "vir", base: "vir" }, { word: "ons", base: "ons" }] }
+      - { target: "Die ou vrou het 'n skor stem.", ipa: "di œu frœu ɦɛt ə skɔr stɛm", source: "wiktionary:skor", bases: [{ word: "Die", base: "die" }, { word: "ou", base: "ou" }, { word: "vrou", base: "vrou" }, { word: "het", base: "het" }, { word: "n", base: "'n" }, { word: "skor", base: "skor" }, { word: "stem", base: "stem" }] }
+  - id: "af-5066"
+    target: "redakteur"
+    ipa: "ˈriədaktiør"
+    phonetic: "[ˈriədaktiør]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5067"
+    target: "nuusberig"
+    ipa: "ˈnysbərəx"
+    phonetic: "[ˈnysbərəχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "nuusberigte" }]
+  - id: "af-5068"
+    target: "koerantberig"
+    ipa: "ˈkuːrantbərəx"
+    phonetic: "[ˈkuːrantbərəχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koerantberigte" }]
+  - id: "af-5069"
+    target: "wêreldnuus"
+    ipa: "ˈvɛːrəldnys"
+    phonetic: "[ˈvɛːrəɫdnys]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5070"
+    target: "fopnuus"
+    ipa: "ˈfɔpnys"
+    phonetic: "[ˈfɔpnys]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5071"
+    target: "burgeroorlog"
+    ipa: "ˈbœrxəruərlɔx"
+    phonetic: "[ˈbœrχəruərɫɔχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "burgeroorloë" }]
+  - id: "af-5072"
+    target: "wêreldoorlog"
+    ipa: "ˈvɛːrəlduərlɔx"
+    phonetic: "[ˈvɛːrəɫduərɫɔχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wêreldoorloë" }]
+  - id: "af-5073"
+    target: "misdaadtoneel"
+    ipa: "ˈməsdɑːttɔniəl"
+    phonetic: "[ˈməsdɑːttɔniəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "misdaadtonele" }]
+  - id: "af-5074"
+    target: "polisiekar"
+    ipa: "ˈpuələsikar"
+    phonetic: "[ˈpuəɫəsikar]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "polisiekarre" }]
+  - id: "af-5075"
+    target: "geregshof"
+    ipa: "xəˈrɛxsɦɔf"
+    phonetic: "[χəˈrɛχsɦɔf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geregshowe" }]
+  - id: "af-5076"
+    target: "hooggeregshof"
+    ipa: "ˈɦuəxərəxsɦɔf"
+    phonetic: "[ˈɦuəχərəχsɦɔf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hooggeregshowe" }]
+  - id: "af-5077"
+    target: "weervoorspeller"
+    ipa: "ˈviərfuərspələr"
+    phonetic: "[ˈviərfuərspəɫər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "weervoorspellers" }]
+  - id: "af-5078"
+    target: "lesersbrief"
+    ipa: "ˈliəsərsbrif"
+    phonetic: "[ˈɫiəsərsbrif]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lesersbriewe" }]
+  - id: "af-5079"
+    target: "berig"
+    ipa: "bəˈrəx"
+    phonetic: "[bəˈrəχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "berigte" }]

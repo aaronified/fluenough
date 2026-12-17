@@ -1,0 +1,119 @@
+schema: 1
+id: "af-grammar-comparison-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "Afrikaans sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org); forms from the Afrikaans entries of English Wiktionary (CC BY-SA 4.0)"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "af-5217"
+    target: "Praat asseblief sagter!"
+    ipa: "prɑːt asəˈblif ˈsaxtər"
+    phonetic: "[prɑːt asəˈbɫif ˈsaχtər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5671333" }
+    bases: [{ word: "Praat", ref: "af-1660" }, { word: "asseblief", ref: "af-0006" }, { word: "sagter", base: "sag" }]
+  - id: "af-5218"
+    target: "Maak dit 'n bietjie groter."
+    ipa: "mɑːk dət ə ˈbiki ˈxruətər"
+    phonetic: "[mɑːk dət ə ˈbiki ˈχruətər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2364367" }
+    bases: [{ word: "Maak", ref: "af-1653" }, { word: "dit", ref: "af-1376" }, { word: "n", base: "'n" }, { word: "bietjie", base: "bietjie" }, { word: "groter", base: "groot" }]
+  - id: "af-5219"
+    target: "Gaan asseblief vinniger."
+    ipa: "xɑːn asəˈblif ˈfənəxər"
+    phonetic: "[χɑːn asəˈbɫif ˈfənəχər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6456520" }
+    bases: [{ word: "Gaan", ref: "af-1650" }, { word: "asseblief", ref: "af-0006" }, { word: "vinniger", base: "vinnig" }]
+  - id: "af-5220"
+    target: "Tom is my jonger broer."
+    ipa: "tɔm əs məi ˈjɔŋər bruːr"
+    phonetic: "[tɔm əs məi̯ ˈjɔŋər bruːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12882422" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "is", ref: "af-0464" }, { word: "my", ref: "af-1370" }, { word: "jonger", base: "jonk" }, { word: "broer", ref: "af-1449" }]
+  - id: "af-5221"
+    target: "Wie is jonger, Tom of Mary?"
+    ipa: "vi əs ˈjɔŋər tɔm ɔf ˈmɑːrəi"
+    phonetic: "[vi əs ˈjɔŋər tɔm ɔf ˈmɑːrəi̯]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5540606" }
+    bases: [{ word: "Wie", ref: "af-1305" }, { word: "is", ref: "af-0464" }, { word: "jonger", base: "jonk" }, { word: "Tom", base: "Tom" }, { word: "of", base: "of" }, { word: "Mary", base: "Mary" }]
+  - id: "af-5222"
+    target: "Tom gaan nie meer baie langer bly nie."
+    ipa: "tɔm xɑːn ni miər ˈbɑjə ˈlaŋər bləi ni"
+    phonetic: "[tɔm χɑːn ni miər ˈbɑjə ˈɫaŋər bɫəi̯ ni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2784149" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "gaan", ref: "af-1650" }, { word: "nie", ref: "af-0640" }, { word: "meer", ref: "af-1790" }, { word: "baie", ref: "af-1387" }, { word: "langer", base: "lank" }, { word: "bly", ref: "af-1675" }]
+  - id: "af-5223"
+    target: "Hierdie appel is rooier."
+    ipa: "ˈɦirdi ˈapəl əs ˈroːiər"
+    phonetic: "[ˈɦiːrdi ˈapəɫ əs ˈroːiər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13913019" }
+    bases: [{ word: "Hierdie", ref: "af-1378" }, { word: "appel", ref: "af-2322" }, { word: "is", ref: "af-0464" }, { word: "rooier", base: "rooi" }]
+  - id: "af-5224"
+    target: "Ons beste vriend is 'n dokter."
+    ipa: "ɔns bəˈstiə frint əs ə ˈdɔktər"
+    phonetic: "[ɔns bəˈstiə frint əs ə ˈdɔktər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2783403" }
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "beste", base: "goed" }, { word: "vriend", base: "vriend" }, { word: "is", ref: "af-0464" }, { word: "n", base: "'n" }, { word: "dokter", ref: "af-2142" }]
+  - id: "af-5225"
+    target: "Die seun wat die beste skryf, wen die prys."
+    ipa: "di siøn vat di bəˈstiə skrəif vɛn di prəis"
+    phonetic: "[di siøn vat di bəˈstiə skrəi̯f vɛn di prəi̯s]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1825181" }
+    bases: [{ word: "Die", ref: "af-0460" }, { word: "seun", ref: "af-1447" }, { word: "wat", ref: "af-0129" }, { word: "beste", base: "goed" }, { word: "skryf", ref: "af-1671" }, { word: "wen", ref: "af-4687" }, { word: "prys", ref: "af-2423" }]
+  - id: "af-5226"
+    target: "Tom is die laaste."
+    ipa: "tɔm əs di ˈlɑːstə"
+    phonetic: "[tɔm əs di ˈɫɑːstə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7986646" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "is", ref: "af-0464" }, { word: "die", ref: "af-0460" }, { word: "laaste", ref: "af-4491" }]
+  - id: "af-5227"
+    target: "Die kosbaarste goed is vryheid."
+    ipa: "di ˈkɔsbɑːrstə xut əs ˈfrəiɦəit"
+    phonetic: "[di ˈkɔsbɑːrstə χut əs ˈfrəi̯ɦəi̯t]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13905434" }
+    bases: [{ word: "Die", ref: "af-0460" }, { word: "kosbaarste", base: "kosbaar" }, { word: "goed", base: "goed" }, { word: "is", ref: "af-0464" }, { word: "vryheid", base: "vryheid" }]

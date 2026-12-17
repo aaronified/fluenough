@@ -1,0 +1,100 @@
+schema: 1
+id: "af-health"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "health"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-5024"
+    target: "spier"
+    ipa: "spir"
+    phonetic: "[spiːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spiere" }]
+  - id: "af-5025"
+    target: "dieet"
+    ipa: "ˈdiət"
+    phonetic: "[ˈdiət]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "diëte" }]
+  - id: "af-5026"
+    target: "verpleër"
+    ipa: "fərˈpliər"
+    phonetic: "[fərˈpɫiər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verpleërs" }]
+  - id: "af-5029"
+    target: "pynlik"
+    ipa: "ˈpəinlək"
+    phonetic: "[ˈpəi̯nɫək]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5030"
+    target: "gevaarlik"
+    ipa: "xəˈfɑːrlək"
+    phonetic: "[χəˈfɑːrɫək]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dit is gevaarlik!", ipa: "dət əs xəˈfɑːrlək", source: "tatoeba:1915314", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "gevaarlik", base: "gevaarlik" }] }
+      - { target: "Die wêreld is 'n gevaarlike plek.", ipa: "di ˈvɛːrəlt əs ə xəˈfɑːrləkə plɛk", source: "tatoeba:1036935", bases: [{ word: "Die", base: "die" }, { word: "wêreld", base: "wêreld" }, { word: "is", base: "is" }, { word: "n", base: "'n" }, { word: "gevaarlike", base: "gevaarlik" }, { word: "plek", base: "plek" }] }
+  - id: "af-5031"
+    target: "skadelik"
+    ipa: "ˈskɑːdələk"
+    phonetic: "[ˈskɑːdəɫək]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5032"
+    target: "voedsaam"
+    ipa: "ˈfutsɑːm"
+    phonetic: "[ˈfutsɑːm]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5033"
+    target: "inent"
+    ipa: "ˈənənt"
+    phonetic: "[ˈənənt]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5034"
+    target: "asemhaal"
+    ipa: "ˈɑːsəmɦɑːl"
+    phonetic: "[ˈɑːsəmɦɑːɫ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["health"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek kan nie asemhaal nie.", ipa: "ɛk kan ni ˈɑːsəmɦɑːl ni", source: "tatoeba:10471827", bases: [{ word: "Ek", base: "ek" }, { word: "kan", base: "kan" }, { word: "nie", base: "nie" }, { word: "asemhaal", base: "asemhaal" }] }

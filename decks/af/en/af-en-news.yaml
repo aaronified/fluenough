@@ -1,0 +1,193 @@
+schema: 1
+id: "af-en-news"
+kind: "layer"
+core: "af-news"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "News"
+license: "CC-BY-SA-4.0"
+description: "23 Afrikaans words for the theme news, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-5057":
+    native: "news"
+    wiktionary: true
+    notes:
+      "n1": "nuus is a noun: news. Etymology (Wiktionary): From Dutch nieuws."
+  "af-5058":
+    native: "news, tidings"
+    wiktionary: true
+    notes:
+      "n1": "tyding is a noun: news, tidings. Plural: tydings."
+    forms: { "pl": "plural" }
+  "af-5059":
+    native: "article"
+    wiktionary: true
+    notes:
+      "n1": "artikel is a noun: article. Plural: artikels."
+    forms: { "pl": "plural" }
+    examples:
+      "Tom het 'n artikel oor die sonnestelsel gelees.":
+        native: "Tom read an article about the solar system."
+        bases:
+          "Tom": "Tom (a name)"
+          "het": "have; has; (helper of the past)"
+          "n": "a"
+          "artikel": "article"
+          "oor": "ear"
+          "die": "the"
+          "sonnestelsel": "The Solar System"
+          "gelees": "to read"
+  "af-5060":
+    native: "page, sheet; periodical"
+    wiktionary: true
+    notes:
+      "n1": "blad is a noun: page, sheet; periodical. Plural: blaaie. Wiktionary also gives: sheet of paper; newspaper, pamphlet. Etymology (Wiktionary): From Dutch blad. Doublet of blaar."
+    forms: { "pl": "plural" }
+  "af-5061":
+    native: "crime"
+    wiktionary: true
+    notes:
+      "n1": "misdaad is a noun: crime. Plural: misdade. Etymology (Wiktionary): From Dutch misdaad, from Middle Dutch misdaet, from Old Dutch *misdād (“misdeed”), from Proto-Germanic *missadēdiz."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat is misdaad?":
+        native: "What is crime?"
+        bases:
+          "Wat": "what"
+          "is": "am; are; is"
+          "misdaad": "crime"
+      "Is liefde 'n misdaad?":
+        native: "Is love a crime?"
+        bases:
+          "Is": "am; are; is"
+          "liefde": "love"
+          "n": "a"
+          "misdaad": "crime"
+  "af-5062":
+    native: "war"
+    wiktionary: true
+    notes:
+      "n1": "oorlog is a noun: war. Plural: oorloë. Etymology (Wiktionary): From Dutch oorlog."
+    forms: { "pl": "plural" }
+    examples:
+      "Ons is teen oorlog.":
+        native: "We are against war."
+        bases:
+          "Ons": "we"
+          "is": "am; are; is"
+          "teen": "against"
+          "oorlog": "war"
+  "af-5063":
+    native: "peace"
+    wiktionary: true
+    notes:
+      "n1": "vrede is a noun: peace. Etymology (Wiktionary): From Dutch vrede, from Middle Dutch vrēde, from Old Dutch fritho, *frithu, from Proto-Germanic *friþuz."
+  "af-5064":
+    native: "election"
+    wiktionary: true
+    notes:
+      "n1": "verkiesing is a noun: election. Plural: verkiesings or verkiesinge."
+  "af-5065":
+    native: "to vote"
+    wiktionary: true
+    notes:
+      "n1": "stem is a verb: to vote. Past participle: gestem. Etymology (Wiktionary): From Dutch stemmen."
+    examples:
+      "Stem vir ons!":
+        native: "Vote for us!"
+        bases:
+          "Stem": "to vote"
+          "vir": "for"
+          "ons": "we"
+      "Die ou vrou het 'n skor stem.":
+        native: "The old woman has a hoarse voice."
+        bases:
+          "Die": "the"
+          "ou": "old fellow, guy, bloke"
+          "vrou": "woman; wife"
+          "het": "have; has; (helper of the past)"
+          "n": "a"
+          "skor": "hoarse"
+          "stem": "to vote"
+  "af-5066":
+    native: "editor"
+    wiktionary: true
+    notes:
+      "n1": "redakteur is a noun: editor. Plural: redakteurs or redakteure."
+  "af-5067":
+    native: "news report"
+    wiktionary: true
+    notes:
+      "n1": "nuusberig is a noun: news report. Plural: nuusberigte. Etymology (Wiktionary): From nuus (“news”) + berig (“article, report”)."
+    forms: { "pl": "plural" }
+  "af-5068":
+    native: "newspaper article"
+    wiktionary: true
+    notes:
+      "n1": "koerantberig is a noun: newspaper article. Plural: koerantberigte. Etymology (Wiktionary): From koerant (“newspaper”) + berig (“article, report”)."
+    forms: { "pl": "plural" }
+  "af-5069":
+    native: "world news"
+    wiktionary: true
+    notes:
+      "n1": "wêreldnuus is a noun: world news. Etymology (Wiktionary): From wêreld (“world”) + nuus (“news”)."
+  "af-5070":
+    native: "fake news"
+    wiktionary: true
+    notes:
+      "n1": "fopnuus is a noun: fake news."
+  "af-5071":
+    native: "civil war"
+    wiktionary: true
+    notes:
+      "n1": "burgeroorlog is a noun: civil war. Plural: burgeroorloë. Etymology (Wiktionary): From Dutch burgeroorlog. Equivalent to burger + oorlog."
+    forms: { "pl": "plural" }
+  "af-5072":
+    native: "world war"
+    wiktionary: true
+    notes:
+      "n1": "wêreldoorlog is a noun: world war. Plural: wêreldoorloë."
+    forms: { "pl": "plural" }
+  "af-5073":
+    native: "crime scene"
+    wiktionary: true
+    notes:
+      "n1": "misdaadtoneel is a noun: crime scene. Plural: misdaadtonele. Etymology (Wiktionary): From misdaad + toneel, calque of English crime scene."
+    forms: { "pl": "plural" }
+  "af-5074":
+    native: "police car"
+    wiktionary: true
+    notes:
+      "n1": "polisiekar is a noun: police car. Plural: polisiekarre. Etymology (Wiktionary): From polisie (“police”) + kar (“car”)."
+    forms: { "pl": "plural" }
+  "af-5075":
+    native: "law court"
+    wiktionary: true
+    notes:
+      "n1": "geregshof is a noun: law court. Plural: geregshowe. Etymology (Wiktionary): From gereg + -s + hof."
+    forms: { "pl": "plural" }
+  "af-5076":
+    native: "supreme court"
+    wiktionary: true
+    notes:
+      "n1": "hooggeregshof is a noun: supreme court. Plural: hooggeregshowe. Etymology (Wiktionary): From hoog + geregshof."
+    forms: { "pl": "plural" }
+  "af-5077":
+    native: "weather forecaster"
+    wiktionary: true
+    notes:
+      "n1": "weervoorspeller is a noun: weather forecaster. Plural: weervoorspellers. Etymology (Wiktionary): From weer (“weather”) + voorspeller (“forecaster”)."
+    forms: { "pl": "plural" }
+  "af-5078":
+    native: "letter to the editor"
+    wiktionary: true
+    notes:
+      "n1": "lesersbrief is a noun: letter to the editor. Plural: lesersbriewe. Etymology (Wiktionary): From leser (“reader”) + -s- + brief (“letter”)."
+    forms: { "pl": "plural" }
+  "af-5079":
+    native: "article, report"
+    wiktionary: true
+    notes:
+      "n1": "berig is a noun: article, report. Plural: berigte. Etymology (Wiktionary): From Dutch bericht (“message, report”), from Middle Dutch berecht."
+    forms: { "pl": "plural" }

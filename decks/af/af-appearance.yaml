@@ -1,0 +1,87 @@
+schema: 1
+id: "af-appearance"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "appearance"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-4812"
+    target: "dik"
+    ipa: "dək"
+    phonetic: "[dək]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["appearance"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die mure is dik.", ipa: "di ˈmyrə əs dək", source: "tatoeba:12757737", bases: [{ word: "Die", base: "die" }, { word: "mure", base: "muur" }, { word: "is", base: "is" }, { word: "dik", base: "dik" }] }
+      - { target: "Hierdie handdoek is dik.", ipa: "ˈɦirdi ˈɦanduk əs dək", source: "tatoeba:12757736", bases: [{ word: "Hierdie", base: "hierdie" }, { word: "handdoek", base: "handdoek" }, { word: "is", base: "is" }, { word: "dik", base: "dik" }] }
+  - id: "af-4813"
+    target: "baard"
+    ipa: "bɑːrt"
+    phonetic: "[bɑːrt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["appearance"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "baarde" }]
+  - id: "af-4814"
+    target: "kaal"
+    ipa: "kɑːl"
+    phonetic: "[kɑːɫ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["appearance"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4816"
+    target: "slank"
+    ipa: "slaŋk"
+    phonetic: "[sɫaŋk]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["appearance"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4819"
+    target: "leeftyd"
+    ipa: "ˈliəftəit"
+    phonetic: "[ˈɫiəftəi̯t]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["appearance"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4820"
+    target: "grou"
+    ipa: "xrœu"
+    phonetic: "[χrœu̯]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["appearance"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4821"
+    target: "maer"
+    ipa: "mɑːr"
+    phonetic: "[mɑːr]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["appearance"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4822"
+    target: "bejaard"
+    ipa: "bəˈjɑːrt"
+    phonetic: "[bəˈjɑːrt]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["appearance"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
