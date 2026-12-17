@@ -208,3 +208,24 @@ All merged to `decks-live`: culture 1 to 4 now at 18 cards each (#1531, 38 more 
 - Culture: the poets Allama Prabhu, Devara Dasimayya, Channabasavanna, Siddharama, Muktayakka and Sarvajna as a named creator have no lifespan years in any source read (the validator needs `born` and `died`); Sarvajna's tripadis ship as anonymous, 1500 to 1700. Vijaya Dasa, Gopala Dasa, Vyasaraya, Sripadaraja, Jagannatha Dasa, Pampa ashvasas 2 to 14, Ranna, Ponna, Janna, Harihara and Raghavanka were not needed to reach 18 and are the next candidates. Kittel and Muddana's 1901 Ramasvamedham exist on archive.org but cannot be downloaded.
 - Recommendations: all 20 are `unreviewed`; Marali Mannige's plot questions come from a Bengali translation and a Kannada M.Phil. thesis, not the Kannada text; Kittur Chennamma, Bedara Kannappa and Sandhya Raga have no plot source.
 - Nothing in any Kannada deck is reviewed by a Kannada speaker; the doubts are in `docs/review-queue/kn.md`.
+
+## 11. Completion pass, 2026-12-17 (owner order 2026-12-16)
+
+Owner order: "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba."
+
+**B1Progress for `kn`** (computed from `decks-live` `decks/index.json` and `kn-path.yaml`, same logic as `lib/core/decks/language_catalog.dart`, native `en`, 2026-12-17):
+
+| Measure | Value |
+|---|---|
+| Planned words up to the B1 mark (unit 112 of 115) | 1,679 |
+| Words written (Σ min(has, planned)) | 1,679 (100%) |
+| Units short of their plan | 0 |
+| Grammar topics taught | 44 of 44 |
+| Culture cards | 144 (target 72; bar full) |
+| Stage | Complete |
+
+B1 plus culture is already met, and it is the smaller bound, so nothing is added to words, grammar or culture. Culture beyond the target needs sources not reachable (see sections 7 and 10), so none is composed.
+
+**Situations.** PR #2139 (`decks/kn-c-situations`) adds the four unused icons (bank, school, work, travel), splits post from bank, and removes the full-sentence, rude and marginal cards flagged on 2026-11-16 (section 5). All ids are existing cards. The app draws 14 icons; Kannada now uses all 14.
+
+**Dictionary gaps and exhausted sources.** Dictionary coverage is on [Dictionary-Lang-kn](Dictionary-Lang-kn.md). Exhausted: Gutenberg (503 on every try, 2026-11-16), archive.org file downloads (403), Britannica (403) for poet lifespans; Allama Prabhu, Devara Dasimayya, Channabasavanna, Siddharama, Muktayakka have no lifespan years in any readable source, so no creator entry (the validator needs `born` and `died`).
