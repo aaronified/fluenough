@@ -58,12 +58,14 @@ Owner order: Arabic to Complete (Wiktionary and Tatoeba maximum, or the B1 plan 
 
 Baseline B1Progress (decks-live index before): planned words 2,753, written 653 (23.7%), units written 35 of 91, grammar 6 of 20, culture 0 of 72.
 
+B1Progress after (decks-live index, all four PRs merged): written words 1,064 of 2,753 (38.6%), units written 78 of 91, grammar 12 of 20, culture 0 of 72.
+
 | PR | What | Review |
 |---|---|---|
 | #2224 (merged) | 21 A2 word units, `ar-5000..5497`, 270 of 498 cards kept | dropped 228 (wrong or rare sense, off theme) |
-| #2225 | grammar: past tense, imperative, passive, dual, plural forms, verb patterns, from Wiktionary tables | 19 entries dropped, prose fixed |
-| #2227 | 16 B1 word units, `ar-6000..6317`, 141 of 317 cards kept | dropped 176; agriculture left planned |
-| #2228 | `ar-situations.yaml`, 12 of the 14 icon sheets, existing card ids only | own check, ids validated by CI |
+| #2225 (merged) | grammar: past tense, imperative, passive, dual, plural forms, verb patterns, from Wiktionary tables | 19 entries dropped, prose fixed |
+| #2227 (merged) | 16 B1 word units, `ar-6000..6317`, 141 of 317 cards kept | dropped 176; agriculture left planned |
+| #2228 (merged) | `ar-situations.yaml`, 12 of the 14 icon sheets, existing card ids only | own check, ids validated by CI |
 
 Gaps and reasons:
 - Calendar 0 of 15: Wiktionary's day and month words are already in `ar-time`. Opinions and travel: no Wiktionary category entries. Agriculture: nothing survived review. Weather 3, cooking 1, eating-out 1, geography 2, shopping 3, cinema 1, careers 1, environment 1, housing 1, relationships 1, sports 1: Wiktionary's Arabic categories are sparse, and the review dropped specialist and wrong-sense entries.
