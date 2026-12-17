@@ -160,3 +160,24 @@ Hindustani went idle on the parent's instruction (at most two language sessions 
 | Review queue | 90+ rows | Rows from the grammar tables and the refill. |
 
 Order on resume: finish HI-099b and merge the grammar tables first (the work is built), then professional decks, then the culture and sourced-item retry, then notes, readings and the remaining genre items.
+
+
+## 8. Completion pass (2026-12-17)
+
+Owner order 2026-12-16: Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; situations wherever possible; no made-up content.
+
+**B1Progress for `hi`** (computed as `B1Progress.of` does, from `decks-live` `decks/index.json` units and `decks/hi/hi-path.yaml`; B1 mark at unit 115):
+
+| Measure | Before | After |
+|---|---|---|
+| Planned words to B1 | 1,971 | 1,971 |
+| Written (Σ min(has, planned)) | 1,971 (100%) | 1,971 (100%) |
+| Grammar topics written | 90 of 90 | 90 of 90 |
+| Culture cards | 144 (cap 72, so 100%) | 144 |
+| Stage | Complete | Complete |
+
+B1+culture is met, and it is the smaller bound, so no word, grammar or culture gap is open on the app's measure. The path file's planned counts are unchanged.
+
+**Situations:** 10 sheets before; 3 added (school, work, travel; PR #2141), 13 after. All ids are existing cards. Icons left unused: `bank` (the post sheet carries Post and bank together).
+
+**Sources and gaps:** the sections above list items dropped for lack of a readable source (culture 4, some proverbs, multi-word and recommendation items); those are beyond the B1 plan and stay as recorded. No new content was composed in this pass.
