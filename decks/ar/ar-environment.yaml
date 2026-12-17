@@ -1,0 +1,20 @@
+# Arabic A2/B1 word unit ar-environment (theme environment). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-environment"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "environment"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6106"
+    target: "بيئي"
+    reading: "bīʾiyy"
+    ipa: "biːʔijj"
+    pos: "adj"
+    tags: ["environment"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D8%A6%D9%8A" }
+    bases: "self"

@@ -1,0 +1,21 @@
+# Arabic A2/B1 word unit ar-housing (theme housing). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-housing"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "housing"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6157"
+    target: "عمود"
+    reading: "ʿamūd"
+    ipa: "ʕamuːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["housing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%88%D8%AF" }
+    bases: "self"

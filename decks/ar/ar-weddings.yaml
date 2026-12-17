@@ -1,0 +1,40 @@
+# Arabic A2/B1 word unit ar-weddings (theme weddings). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-weddings"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "weddings"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6143"
+    target: "زفاف"
+    reading: "zifāf"
+    ipa: "zifaːf"
+    pos: "noun"
+    gender: "m"
+    tags: ["weddings"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%81%D8%A7%D9%81" }
+    bases: "self"
+  - id: "ar-6146"
+    target: "عرس"
+    reading: "ʿurs"
+    ipa: "ʕurs"
+    pos: "noun"
+    gender: "m"
+    tags: ["weddings"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B1%D8%B3" }
+    bases: "self"
+  - id: "ar-6147"
+    target: "زوجان"
+    reading: "zawjān"
+    ipa: "zawdʒaːn"
+    pos: "noun"
+    tags: ["weddings"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%88%D8%AC%D8%A7%D9%86" }
+    bases: "self"

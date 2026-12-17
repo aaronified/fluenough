@@ -1,0 +1,429 @@
+# Arabic A2/B1 word unit ar-abstract-words (theme abstract-words). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-abstract-words"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "abstract-words"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6257"
+    target: "حياة"
+    reading: "ḥayāh"
+    ipa: "ħajaːh"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%8A%D8%A7%D8%A9" }
+    bases: "self"
+  - id: "ar-6258"
+    target: "مكان"
+    reading: "makān"
+    ipa: "makaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%83%D8%A7%D9%86" }
+    bases: "self"
+  - id: "ar-6260"
+    target: "كرة"
+    reading: "kura"
+    ipa: "kura"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-6261"
+    target: "أيام"
+    reading: "ayyām"
+    ipa: "ʔajjaːm"
+    pos: "noun"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%8A%D8%A7%D9%85" }
+    bases: "self"
+  - id: "ar-6263"
+    target: "نهاية"
+    reading: "nihāya"
+    ipa: "nihaːja"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D9%87%D8%A7%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-6264"
+    target: "علاقة"
+    reading: "ʿalāqa"
+    ipa: "ʕalaːqa"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%84%D8%A7%D9%82%D8%A9" }
+    bases: "self"
+  - id: "ar-6265"
+    target: "رائحة"
+    reading: "rāʾiḥa"
+    ipa: "raːʔiħa"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%A6%D8%AD%D8%A9" }
+    bases: "self"
+  - id: "ar-6266"
+    target: "الموت"
+    reading: "al-mawt"
+    ipa: "ʔalmawt"
+    pos: "noun"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%85%D9%88%D8%AA" }
+    bases: "self"
+  - id: "ar-6267"
+    target: "فكرة"
+    reading: "fikra"
+    ipa: "fikra"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%83%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-6270"
+    target: "قراءة"
+    reading: "qirāʾa"
+    ipa: "qiraːʔa"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D8%A7%D8%A1%D8%A9" }
+    bases: "self"
+  - id: "ar-6271"
+    target: "رجاء"
+    reading: "rajāʾ"
+    ipa: "radʒaːʔ"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%AC%D8%A7%D8%A1" }
+    bases: "self"
+  - id: "ar-6272"
+    target: "مشاهدة"
+    reading: "mushāhada"
+    ipa: "muʃaːhada"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9" }
+    bases: "self"
+  - id: "ar-6273"
+    target: "أجرة"
+    reading: "ujra"
+    ipa: "ʔudʒra"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AC%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-6274"
+    target: "هدية"
+    reading: "hadiyya"
+    ipa: "hadijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%AF%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-6275"
+    target: "مشكلة"
+    reading: "mushkila"
+    ipa: "muʃkila"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D9%83%D9%84%D8%A9" }
+    bases: "self"
+  - id: "ar-6278"
+    target: "طريقة"
+    reading: "ṭarīqa"
+    ipa: "tˤariːqa"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82%D8%A9" }
+    bases: "self"
+  - id: "ar-6279"
+    target: "شراء"
+    reading: "shirāʾ"
+    ipa: "ʃiraːʔ"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D8%A7%D8%A1" }
+    bases: "self"
+  - id: "ar-6280"
+    target: "فرصة"
+    reading: "furṣa"
+    ipa: "fursˤa"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%B5%D8%A9" }
+    bases: "self"
+  - id: "ar-6283"
+    target: "كتابة"
+    reading: "kitāba"
+    ipa: "kitaːba"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8%D8%A9" }
+    bases: "self"
+  - id: "ar-6285"
+    target: "معنى"
+    reading: "maʿnan"
+    ipa: "maʕnan"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D9%86%D9%89" }
+    bases: "self"
+  - id: "ar-6286"
+    target: "مساعدة"
+    reading: "musāʿada"
+    ipa: "musaːʕada"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9" }
+    bases: "self"
+  - id: "ar-6288"
+    target: "كوكب"
+    reading: "kawkab"
+    ipa: "kawkab"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%88%D9%83%D8%A8" }
+    bases: "self"
+  - id: "ar-6289"
+    target: "مهمة"
+    reading: "mahamma"
+    ipa: "mahamma"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%87%D9%85%D8%A9" }
+    bases: "self"
+  - id: "ar-6290"
+    target: "رؤية"
+    reading: "ruʾya"
+    ipa: "ruʔja"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A4%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-6291"
+    target: "معرفة"
+    reading: "maʿrifa"
+    ipa: "maʕrifa"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D8%B1%D9%81%D8%A9" }
+    bases: "self"
+  - id: "ar-6293"
+    target: "وجود"
+    reading: "wujūd"
+    ipa: "wudʒuːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%AC%D9%88%D8%AF" }
+    bases: "self"
+  - id: "ar-6294"
+    target: "حقيقة"
+    reading: "ḥaqīqa"
+    ipa: "ħaqiːqa"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%82%D9%8A%D9%82%D8%A9" }
+    bases: "self"
+  - id: "ar-6295"
+    target: "صحة"
+    reading: "ṣiḥḥa"
+    ipa: "sˤiħħa"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%AD%D8%A9" }
+    bases: "self"
+  - id: "ar-6299"
+    target: "مركز"
+    reading: "markaz"
+    ipa: "markaz"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D9%83%D8%B2" }
+    bases: "self"
+  - id: "ar-6301"
+    target: "زيارة"
+    reading: "ziyāra"
+    ipa: "zijaːra"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-6302"
+    target: "شاحنة"
+    reading: "shāḥina"
+    ipa: "ʃaːħina"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D8%AD%D9%86%D8%A9" }
+    bases: "self"
+  - id: "ar-6303"
+    target: "جهاز"
+    reading: "jihāz"
+    ipa: "dʒihaːz"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2" }
+    bases: "self"
+  - id: "ar-6304"
+    target: "فترة"
+    reading: "fatra"
+    ipa: "fatra"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%AA%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-6306"
+    target: "منتصف"
+    reading: "muntaṣaf"
+    ipa: "muntasˤaf"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86%D8%AA%D8%B5%D9%81" }
+    bases: "self"
+  - id: "ar-6307"
+    target: "مواطن"
+    reading: "muwāṭin"
+    ipa: "muwaːtˤin"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%A7%D8%B7%D9%86" }
+    bases: "self"
+  - id: "ar-6308"
+    target: "ميلاد"
+    reading: "mīlād"
+    ipa: "miːlaːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D9%84%D8%A7%D8%AF" }
+    bases: "self"
+  - id: "ar-6309"
+    target: "جزء"
+    reading: "juzʾ"
+    ipa: "dʒuzʔ"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B2%D8%A1" }
+    bases: "self"
+  - id: "ar-6311"
+    target: "حفلة"
+    reading: "ḥafla"
+    ipa: "ħafla"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%81%D9%84%D8%A9" }
+    bases: "self"
+  - id: "ar-6312"
+    target: "رحلة"
+    reading: "riḥla"
+    ipa: "riħla"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%AD%D9%84%D8%A9" }
+    bases: "self"
+  - id: "ar-6313"
+    target: "إنسان"
+    reading: "insān"
+    ipa: "ʔinsaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A5%D9%86%D8%B3%D8%A7%D9%86" }
+    bases: "self"
+  - id: "ar-6316"
+    target: "ضجة"
+    reading: "ḍajja"
+    ipa: "dˤadʒdʒa"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B6%D8%AC%D8%A9" }
+    bases: "self"
+  - id: "ar-6317"
+    target: "بقية"
+    reading: "baqiyya"
+    ipa: "baqijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["abstract-words"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%82%D9%8A%D8%A9" }
+    bases: "self"

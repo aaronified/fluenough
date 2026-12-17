@@ -1,0 +1,179 @@
+# Arabic A2/B1 word unit ar-services (theme services). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-services"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "services"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6007"
+    target: "شرعية"
+    reading: "sharʿiyya"
+    ipa: "ʃarʕijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-6008"
+    target: "جريمة"
+    reading: "jarīma"
+    ipa: "dʒariːma"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B1%D9%8A%D9%85%D8%A9" }
+    bases: "self"
+  - id: "ar-6010"
+    target: "مواطنة"
+    reading: "muwāṭana"
+    ipa: "muwaːtˤana"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A9" }
+    bases: "self"
+  - id: "ar-6013"
+    target: "مادة"
+    reading: "mādda"
+    ipa: "maːdda"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%AF%D8%A9" }
+    bases: "self"
+  - id: "ar-6017"
+    target: "محقق"
+    reading: "muḥaqqiq"
+    ipa: "muħaqqiq"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D9%82%D9%82" }
+    bases: "self"
+  - id: "ar-6021"
+    target: "قرار"
+    reading: "qarār"
+    ipa: "qaraːr"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D8%A7%D8%B1" }
+    bases: "self"
+  - id: "ar-6022"
+    target: "قضية"
+    reading: "qaḍiyya"
+    ipa: "qadˤijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B6%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-6023"
+    target: "مسموح"
+    reading: "masmūḥ"
+    ipa: "masmuːħ"
+    pos: "adj"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D9%85%D9%88%D8%AD" }
+    bases: "self"
+  - id: "ar-6024"
+    target: "اتهام"
+    reading: "ittihām"
+    ipa: "ʔittihaːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%AA%D9%87%D8%A7%D9%85" }
+    bases: "self"
+  - id: "ar-6026"
+    target: "توقيف"
+    reading: "tawqīf"
+    ipa: "tawqiːf"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D9%82%D9%8A%D9%81" }
+    bases: "self"
+  - id: "ar-6031"
+    target: "سارق"
+    reading: "sāriq"
+    ipa: "saːriq"
+    pos: "noun"
+    gender: "m"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%B1%D9%82" }
+    bases: "self"
+  - id: "ar-6041"
+    target: "محكمة"
+    reading: "maḥkama"
+    ipa: "maħkama"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D9%83%D9%85%D8%A9" }
+    bases: "self"
+  - id: "ar-6042"
+    target: "محاكمة"
+    reading: "muḥākama"
+    ipa: "muħaːkama"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D9%83%D9%85%D8%A9" }
+    bases: "self"
+  - id: "ar-6043"
+    target: "قانونية"
+    reading: "qānūniyya"
+    ipa: "qaːnuːnijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-6044"
+    target: "قاصر"
+    reading: "qāṣir"
+    ipa: "qaːsˤir"
+    pos: "adj"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D8%B5%D8%B1" }
+    bases: "self"
+  - id: "ar-6048"
+    target: "جلسة"
+    reading: "jalsa"
+    ipa: "dʒalsa"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%84%D8%B3%D8%A9" }
+    bases: "self"
+  - id: "ar-6050"
+    target: "دعوى"
+    reading: "daʿwā"
+    ipa: "daʕwaː"
+    pos: "noun"
+    gender: "f"
+    tags: ["services"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B9%D9%88%D9%89" }
+    bases: "self"
