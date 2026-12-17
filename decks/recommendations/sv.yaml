@@ -1,0 +1,156 @@
+# Popular works of the Swedish-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-sv"
+language: "sv"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "sv-rec-pippi-langstrump"
+    medium: "book"
+    title: { text: "Pippi Långstrump" }
+    creator: ["sv-astrid-lindgren"]
+    year: 1945
+    level: "A2"
+    script: "latin"
+    wikidata: "Q6668"
+    briefing: { en: "Children's books about Pippi Longstocking, a red-haired, freckled girl who is very strong and does not want to grow up. Her friends are the neighbouring children Tommy and Annika, and three books came out between 1945 and 1948." }
+    questions:
+      - { id: "q1", prompt: { en: "What can Pippi do with her horse?" }, options: { en: ["Lift it with one hand", "Ride it across the sea", "Teach it to read"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who are the neighbouring children who are her friends?" }, options: { en: ["Emil and Ida", "Tommy and Annika", "Oskar and Eli"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year did the first book come out?" }, options: { en: ["1945", "1920", "1975"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-mio-min-mio"
+    medium: "book"
+    title: { text: "Mio, min Mio" }
+    creator: ["sv-astrid-lindgren"]
+    year: 1954
+    level: "B1"
+    script: "latin"
+    wikidata: "Q178688"
+    briefing: { en: "A children's book by Astrid Lindgren, first published in Sweden in 1954. Its stylised prose and story strongly recall traditional fairy tales and folklore." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote it?" }, options: { en: ["Stieg Larsson", "Hans Rosenfeldt", "Astrid Lindgren"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What does the story recall?" }, options: { en: ["Traditional fairy tales and folklore", "A police report", "A cookery book"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What did it win in Germany in 1956?" }, options: { en: ["The Deutscher Jugendbuchpreis", "The Nobel Prize", "The Golden Bear"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-man-som-hatar-kvinnor"
+    medium: "book"
+    title: { text: "Män som hatar kvinnor" }
+    creator: ["sv-stieg-larsson"]
+    year: 2005
+    level: "B2"
+    script: "latin"
+    wikidata: "Q678288"
+    briefing: { en: "A psychological thriller whose title means Men Who Hate Women. It was published after the author's death in 2005 and is the first book of the Millennium series." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the Swedish title mean?" }, options: { en: ["Men Who Hate Women", "Women Who Love Winter", "The Girl in the Mirror"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "When was it published?" }, options: { en: ["In 2005, after the author's death", "In 1960, when the author was a child", "In 1999, in the author's lifetime"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which series does it open?" }, options: { en: ["Millennium", "Wallander", "Emil"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-lat-den-ratte-komma-in"
+    medium: "book"
+    title: { text: "Låt den rätte komma in" }
+    creator: ["sv-john-ajvide-lindqvist"]
+    year: 2004
+    level: "B2"
+    script: "latin"
+    wikidata: "Q628410"
+    briefing: { en: "A 2004 vampire novel about Oskar, a 12-year-old boy, and Eli, a vampire child who is centuries old. It is set in Blackeberg, a working-class suburb of Stockholm, in the early 1980s." }
+    questions:
+      - { id: "q1", prompt: { en: "How old is Oskar?" }, options: { en: ["30", "7", "12"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Where is the story set?" }, options: { en: ["In a suburb of Stockholm in the early 1980s", "On a farm in Lapland in 1900", "In Malmö in 2020"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who directed the 2008 Swedish film of it?" }, options: { en: ["Ingmar Bergman", "Tomas Alfredson", "Lukas Moodysson"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-det-sjunde-inseglet"
+    medium: "film"
+    title: { text: "Det sjunde inseglet" }
+    creator: ["sv-ingmar-bergman"]
+    year: 1957
+    level: "B2"
+    wikidata: "Q217189"
+    briefing: { en: "A 1957 Swedish film in which the knight Antonius Block comes home from the Crusades to a Sweden hit by the Black Death. He plays chess with Death to put off his fate." }
+    questions:
+      - { id: "q1", prompt: { en: "Who plays chess with the knight?" }, options: { en: ["A king", "A priest", "Death"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What time of crisis is the film set in?" }, options: { en: ["The Black Death", "The Second World War", "A gold rush"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which prize did it win at Cannes in 1957?" }, options: { en: ["The Special Jury Prize", "The Palme d'Or", "The Golden Bear"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-smultronstallet"
+    medium: "film"
+    title: { text: "Smultronstället" }
+    creator: ["sv-ingmar-bergman"]
+    year: 1957
+    level: "B2"
+    wikidata: "Q239756"
+    briefing: { en: "A 1957 Swedish road drama about an elderly man who looks back on his past. Its title means the wild strawberry patch, an idiom for a cherished hidden gem." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean?" }, options: { en: ["The wild strawberry patch", "The summer house", "The winter road"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who gave his last screen performance in it?" }, options: { en: ["Max von Sydow", "Victor Sjöström", "Sofia Helin"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which prize did it win at the Berlin festival?" }, options: { en: ["The Golden Bear", "The Silver Bear", "The Jury Prize"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-fanny-och-alexander"
+    medium: "film"
+    title: { text: "Fanny och Alexander" }
+    creator: ["sv-ingmar-bergman"]
+    year: 1982
+    level: "B2"
+    wikidata: "Q165651"
+    briefing: { en: "A 1982 Swedish period drama about two siblings in a large family in Uppsala in the early 1900s. After their father dies, their mother marries a bishop who is cruel to Alexander." }
+    questions:
+      - { id: "q1", prompt: { en: "In which town is the family?" }, options: { en: ["Gothenburg", "Malmö", "Uppsala"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Who does the mother marry?" }, options: { en: ["A bishop", "A sea captain", "A doctor"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "How many Academy Awards did the film win?" }, options: { en: ["None", "Four", "Eleven"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-fucking-amal"
+    medium: "film"
+    title: { text: "Fucking Åmål" }
+    creator: ["sv-lukas-moodysson"]
+    year: 1998
+    level: "B1"
+    wikidata: "Q304394"
+    briefing: { en: "A 1998 Swedish romantic comedy-drama, shown in English as Show Me Love. It was the first feature of Lukas Moodysson and follows two teenage girls who begin a tentative romance." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote and directed it?" }, options: { en: ["Lukas Moodysson", "Ingmar Bergman", "Hans Rosenfeldt"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does the story follow?" }, options: { en: ["Two teenage girls who begin a romance", "Two detectives on a bridge", "A knight and Death"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Where did the main filming happen?" }, options: { en: ["In Åmål itself", "In Stockholm", "In nearby Trollhättan"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-bron"
+    medium: "series"
+    title: { text: "Bron" }
+    creator: ["sv-hans-rosenfeldt"]
+    year: 2011
+    level: "B2"
+    wikidata: "Q1211796"
+    briefing: { en: "A Nordic noir crime series created by Hans Rosenfeldt and made by Swedish and Danish television together. It begins when a body is found in the middle of the Øresund Bridge between Malmö and Copenhagen." }
+    questions:
+      - { id: "q1", prompt: { en: "Where is the body found?" }, options: { en: ["In a Stockholm cellar", "At the centre of the Øresund Bridge", "On a ferry"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who plays the Swedish detective Saga Norén?" }, options: { en: ["Sofia Helin", "Kim Bodnia", "Rebecka Liljeberg"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which two countries made the series?" }, options: { en: ["Sweden and Denmark", "Sweden and Norway", "Denmark and Germany"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-dancing-queen"
+    medium: "song"
+    title: { text: "Dancing Queen" }
+    creator: ["sv-benny-andersson", "sv-bjorn-ulvaeus"]
+    year: 1976
+    level: "B1"
+    wikidata: "Q870786"
+    briefing: { en: "A song by the Swedish pop group ABBA, released in 1976 on the album Arrival. It became their signature song and their only number-one hit in the United States." }
+    questions:
+      - { id: "q1", prompt: { en: "Which group made the song?" }, options: { en: ["Roxette", "Europe", "ABBA"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What is the song about?" }, options: { en: ["A trip to a disco and the joy of dancing", "A long winter", "A sailing trip"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Into which hall of fame was it inducted in 2015?" }, options: { en: ["The Grammy Hall of Fame", "The Football Hall of Fame", "The Nobel Hall"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "sv-rec-arne-anka"
+    medium: "comic"
+    title: { text: "Arne Anka" }
+    creator: ["sv-charlie-christensen"]
+    year: 1983
+    level: "B2"
+    wikidata: "Q63650798"
+    briefing: { en: "A Swedish comic strip drawn by Charlie Christensen that ran from 1983 to 1995 and again from 2006. Its title character is a cynical, hard-drinking duck loosely inspired by Donald Duck." }
+    questions:
+      - { id: "q1", prompt: { en: "Who draws the strip?" }, options: { en: ["Charlie Christensen", "Martin Kellerman", "Astrid Lindgren"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which famous character inspired Arne?" }, options: { en: ["Donald Duck", "Mickey Mouse", "Pippi Longstocking"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is the name of the bar where it is often set?" }, options: { en: ["The Blue Anchor", "Café Ove", "Zeke's"] }, answer: 3 }
+    tags: ["unreviewed"]

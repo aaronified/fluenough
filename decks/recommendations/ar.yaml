@@ -1,0 +1,130 @@
+# Popular works of the Arabic-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-ar"
+language: "ar"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "ar-rec-season-of-migration-to-the-north"
+    medium: "book"
+    title: { text: "موسم الهجرة إلى الشمال", reading: "mawsim al-hijra ilā ash-shamāl", ipa: "mawsim ʔalhidʒra ʔilaː ʔaʃʃamaːl" }
+    creator: ["ar-tayeb-salih"]
+    year: 1966
+    level: "C1"
+    script: "arabic"
+    wikidata: "Q921128"
+    briefing: { en: "A Sudanese novel that first appeared in instalments in 1966 in a Beirut journal. It asks how British colonialism and European modernity changed Sudanese society, and it is counted as a classic of postcolonial literature." }
+    questions:
+      - { id: "q1", prompt: { en: "Which country is the author from?" }, options: { en: ["Egypt", "Sudan", "Lebanon"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What does the novel mainly look at?" }, options: { en: ["The effects of British colonialism on Sudanese society", "A royal court in medieval Baghdad", "A journey across the desert by camel"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In which year did the novel first appear?" }, options: { en: ["1952", "1989", "1966"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "ar-rec-the-cairo-trilogy"
+    medium: "book"
+    title: { text: "الثلاثية", reading: "ath-thulāthiyya", ipa: "ʔaθθulaːθijja" }
+    creator: ["ar-naguib-mahfouz"]
+    year: 1956
+    level: "C1"
+    script: "arabic"
+    wikidata: "Q5017794"
+    briefing: { en: "A set of three novels by the Egyptian Nobel prize winner Naguib Mahfouz, counted among his major works. Its Arabic title means The Trilogy, and the first novel came out in 1956." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the Cairo Trilogy?" }, options: { en: ["Naguib Mahfouz", "Tayeb Salih", "Alaa Al Aswany"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How many novels make up the trilogy?" }, options: { en: ["Two", "Three", "Five"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which of these is one of the three novels?" }, options: { en: ["Men in the Sun", "The Yacoubian Building", "Palace Walk"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "ar-rec-the-yacoubian-building"
+    medium: "book"
+    title: { text: "عمارة يعقوبيان", reading: "ʿimārat yaʿqūbiyān", ipa: "ʕimaːrat jaʕquːbijaːn" }
+    creator: ["ar-alaa-al-aswany"]
+    year: 2002
+    level: "B2"
+    script: "arabic"
+    wikidata: "Q2614675"
+    briefing: { en: "A novel published in Arabic in 2002 and set in downtown Cairo around 1990. A real apartment building stands for modern Egypt, and many of the characters live or work in it." }
+    questions:
+      - { id: "q1", prompt: { en: "Where is the novel set?" }, options: { en: ["Alexandria", "Downtown Cairo", "Khartoum"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What does the apartment building stand for?" }, options: { en: ["Modern Egypt", "A prison", "A school"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What was made from the novel in 2006?" }, options: { en: ["A film", "A stage opera", "A video game"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "ar-rec-men-in-the-sun"
+    medium: "book"
+    title: { text: "رجال في الشمس", reading: "rijāl fī ash-shams", ipa: "ridʒaːl fiː ʔaʃʃams" }
+    creator: ["ar-ghassan-kanafani"]
+    year: 1962
+    level: "B2"
+    script: "arabic"
+    wikidata: "Q2895697"
+    briefing: { en: "A novel by the Palestinian author Ghassan Kanafani, first published in 1962. It follows three Palestinian refugees who leave camps in Iraq, where they cannot find work, and head for Kuwait." }
+    questions:
+      - { id: "q1", prompt: { en: "Which nationality are the three men in the story?" }, options: { en: ["Egyptian", "Sudanese", "Palestinian"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Where do they hope to go?" }, options: { en: ["Kuwait", "Cairo", "Beirut"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Why do they go there?" }, options: { en: ["To study at a university", "To find labouring jobs during an oil boom", "To join a family wedding"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "ar-rec-bab-al-hadid"
+    medium: "film"
+    title: { text: "باب الحديد", reading: "bāb al-ḥadīd", ipa: "baːb ʔalħadiːd" }
+    creator: ["ar-youssef-chahine"]
+    year: 1958
+    level: "B2"
+    wikidata: "Q765535"
+    briefing: { en: "An Egyptian crime drama from 1958, also called Cairo Station. A newspaper vendor becomes dangerously obsessed with a young refreshment seller while a serial killer is at large in Cairo." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Shadi Abdel Salam", "Nadine Labaki", "Youssef Chahine"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What is the newspaper vendor obsessed with?" }, options: { en: ["A young refreshment seller", "A lost treasure", "A rival vendor's shop"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "At which festival did it compete?" }, options: { en: ["The Cannes Film Festival", "The Berlin International Film Festival", "The Venice Film Festival"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "ar-rec-al-mumiya"
+    medium: "film"
+    title: { text: "المومياء", reading: "al-mūmiyā'", ipa: "ʔalmuːmijaːʔ" }
+    creator: ["ar-shadi-abdel-salam"]
+    year: 1969
+    level: "C1"
+    wikidata: "Q2527271"
+    briefing: { en: "A 1969 Egyptian film, shown in English as The Night of Counting the Years. It follows grave robbers in Kurna in Upper Egypt, and it is the only feature film by its director." }
+    questions:
+      - { id: "q1", prompt: { en: "Who made the film?" }, options: { en: ["Shadi Abdel Salam", "Youssef Chahine", "Haifaa al-Mansour"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the film about?" }, options: { en: ["A football team in Cairo", "Grave robbers in Upper Egypt", "A family restaurant in Beirut"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is special about the director's work in features?" }, options: { en: ["This is his only feature film", "He made forty features", "He made it with no sound at all"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "ar-rec-wajda"
+    medium: "film"
+    title: { text: "وجدة", reading: "wajda", ipa: "wadʒda" }
+    creator: ["ar-haifaa-al-mansour"]
+    year: 2012
+    level: "B1"
+    wikidata: "Q5474120"
+    briefing: { en: "A 2012 Saudi drama written and directed by Haifaa al-Mansour in her first feature as a director. It was the first feature film shot entirely in Saudi Arabia." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote and directed Wadjda?" }, options: { en: ["Nadine Labaki", "Haifaa al-Mansour", "Youssef Chahine"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What was new about its shooting location?" }, options: { en: ["It was the first feature shot entirely in Saudi Arabia", "It was shot entirely on a ship", "It was shot entirely in Sudan"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What was it for Saudi Arabia at the 86th Academy Awards?" }, options: { en: ["The country's first Oscar submission", "A winner of the main prize", "A film withdrawn before the ceremony"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "ar-rec-kafr-nahum"
+    medium: "film"
+    title: { text: "كفر ناحوم", reading: "kafr nāḥūm", ipa: "kafr naːħuːm" }
+    creator: ["ar-nadine-labaki"]
+    year: 2018
+    level: "B2"
+    wikidata: "Q51803319"
+    briefing: { en: "A 2018 Lebanese drama directed by Nadine Labaki. It follows Zain, a 12-year-old boy in the slums of Beirut, who builds up to suing his parents for neglect." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city is the film set?" }, options: { en: ["Cairo", "Beirut", "Riyadh"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What does the boy Zain do at the end of the story?" }, options: { en: ["He sues his parents for neglect", "He opens a shop", "He leaves for Kuwait"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which prize did it win at Cannes in 2018?" }, options: { en: ["The Palme d'Or", "The Golden Bear", "The Jury Prize"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "ar-rec-al-atlal"
+    medium: "song"
+    title: { text: "الأطلال", reading: "al-aṭlāl", ipa: "ʔalatˤlaːl" }
+    creator: ["ar-ibrahim-nagi", "ar-umm-kulthum", "ar-riad-al-sunbati"]
+    year: 1966
+    level: "B2"
+    wikidata: "Q765543"
+    briefing: { en: "A poem by the Egyptian poet Ibrahim Nagi that became a famous song when Umm Kulthum sang it in 1966. Riad Al Sunbati composed the melody, and the title means The Ruins." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title Al-Atlal mean?" }, options: { en: ["The Garden", "The Ruins", "The Bridge"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who composed the melody?" }, options: { en: ["Riad Al Sunbati", "Mohamed Abdel Wahab", "Ibrahim Nagi"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who sang it in 1966?" }, options: { en: ["Umm Kulthum", "Nadine Labaki", "Fairuz"] }, answer: 1 }
+    tags: ["unreviewed"]
