@@ -1,0 +1,116 @@
+# Popular works of the Catalan-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-ca"
+language: "ca"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "ca-rec-la-placa-del-diamant"
+    medium: "book"
+    title: { text: "La plaça del Diamant" }
+    creator: ["ca-merce-rodoreda"]
+    year: 1962
+    level: "B2"
+    script: "latin"
+    wikidata: "Q1107782"
+    briefing: { en: "A 1962 novel by Mercè Rodoreda set in Barcelona during the Second Spanish Republic and the Civil War. Its heroine Natalia, nicknamed Colometa, loses her first husband Quimet in the war and later marries Antoni." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the heroine's nickname?" }, options: { en: ["Colometa, the Pigeon Girl", "La Pepa", "Reina del Mar"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which district of Barcelona is the square of the title?" }, options: { en: ["Sants", "Gràcia", "Poble-sec"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What happens to her first husband, Quimet?" }, options: { en: ["He dies in the war", "He emigrates to America", "He becomes a bishop"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "ca-rec-pa-negre"
+    medium: "film"
+    title: { text: "Pa negre" }
+    creator: ["ca-agusti-villaronga", "ca-emili-teixidor"]
+    year: 2010
+    level: "B2"
+    wikidata: "Q1510064"
+    briefing: { en: "A 2010 Catalan-language drama directed by Agustí Villaronga and based on a novel by Emili Teixidor. It won nine Goya Awards, among them Best Film and Best Director." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose novel is it based on?" }, options: { en: ["Mercè Rodoreda", "Quim Monzó", "Emili Teixidor"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "How many Goya Awards did it win?" }, options: { en: ["Nine", "None", "Two"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What was it for Catalan-language cinema at the Academy Awards?" }, options: { en: ["The first Catalan-language film chosen as Spain's Oscar entry", "The last silent film", "A film banned from festivals"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "ca-rec-estiu-1993"
+    medium: "film"
+    title: { text: "Estiu 1993" }
+    creator: ["ca-carla-simon"]
+    year: 2017
+    level: "B1"
+    wikidata: "Q29963333"
+    briefing: { en: "A 2017 Catalan-language drama directed by Carla Simón. It follows six-year-old Frida, who is sent to live with her aunt, uncle and cousin in the summer of 1993." }
+    questions:
+      - { id: "q1", prompt: { en: "How old is Frida?" }, options: { en: ["Sixteen", "Six", "Sixty"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "With whom does she go to live?" }, options: { en: ["Her aunt, uncle and cousin", "Her teacher", "A fisherman"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which Berlin award did it win?" }, options: { en: ["The Best First Feature Award", "The Golden Bear for Best Film", "The Jury Prize"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "ca-rec-mecanoscrit-del-segon-origen"
+    medium: "book"
+    title: { text: "Mecanoscrit del segon origen" }
+    creator: ["ca-manuel-de-pedrolo"]
+    year: 1974
+    level: "B2"
+    script: "latin"
+    wikidata: "Q3163999"
+    briefing: { en: "A science fiction novel by Manuel de Pedrolo, published in 1974, which is one of the best-selling books in Catalan literature. It has six chapters, and the first five are called notebooks." }
+    questions:
+      - { id: "q1", prompt: { en: "What genre is the novel?" }, options: { en: ["Science fiction", "Crime", "Romance"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What are the first five chapters called?" }, options: { en: ["Cantos", "Acts", "Quaderns, or notebooks"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "In which year was an English translation published?" }, options: { en: ["1974", "2017", "1990"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "ca-rec-l-estaca"
+    medium: "song"
+    title: { text: "L'Estaca" }
+    creator: ["ca-lluis-llach"]
+    year: 1968
+    level: "B1"
+    wikidata: "Q2511428"
+    briefing: { en: "A song written by Lluís Llach in 1968, when Franco ruled Spain. Its title means the stake, and it calls for people to act together towards freedom." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean?" }, options: { en: ["The stake", "The bridge", "The sea"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Under which ruler was it written?" }, options: { en: ["Napoleon", "Franco", "Philip II"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which Polish movement adopted a new version of it, named Mury, in the 1980s?" }, options: { en: ["Solidarność", "The Beatles fan club", "The Olympic committee"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "ca-rec-polseres-vermelles"
+    medium: "series"
+    title: { text: "Polseres vermelles" }
+    creator: ["ca-albert-espinosa"]
+    year: 2011
+    level: "B1"
+    wikidata: "Q2856050"
+    briefing: { en: "A Catalan television series created by Albert Espinosa. Its title means red bracelets, and it follows children and teenagers who meet as patients in a hospital's children's wing." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean?" }, options: { en: ["Red bracelets", "Blue shoes", "Black bread"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where do the young characters meet?" }, options: { en: ["In a hospital's children's wing", "At a summer school", "On a ship"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which Catalan channel first aired it, in 2011?" }, options: { en: ["TV3", "Antena 3", "BBC Four"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "ca-rec-ventdelpla"
+    medium: "series"
+    title: { text: "Ventdelplà" }
+    creator: ["ca-josep-maria-benet-i-jornet"]
+    year: 2005
+    level: "B1"
+    wikidata: "Q1007699"
+    briefing: { en: "A Catalan television series on TV3, created by Josep Maria Benet i Jornet. A total of 365 episodes were broadcast between 2005 and 2010." }
+    questions:
+      - { id: "q1", prompt: { en: "Who created the series?" }, options: { en: ["Albert Espinosa", "Josep Maria Benet i Jornet", "Carla Simón"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "How many episodes aired?" }, options: { en: ["12", "50", "365"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "On which channel did it air?" }, options: { en: ["TV3", "Antena 3", "Movistar+"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "ca-rec-tirant-lo-blanc"
+    medium: "book"
+    title: { text: "Tirant lo Blanc" }
+    creator: ["ca-joanot-martorell"]
+    year: 1490
+    level: "C1"
+    script: "latin"
+    wikidata: "Q559667"
+    briefing: { en: "A chivalric romance by the Valencian knight Joanot Martorell, published in Valencia in 1490. Its hero Tirant saves the Byzantine Empire, and its modern spelling is Tirant lo Blanc." }
+    questions:
+      - { id: "q1", prompt: { en: "Which empire does Tirant save?" }, options: { en: ["The Byzantine Empire", "The Roman Republic", "The Mongol Empire"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where was it published in 1490?" }, options: { en: ["Madrid", "Paris", "Valencia"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Who finished the book after Martorell's death?" }, options: { en: ["His friend Martí Joan de Galba", "Miguel de Cervantes", "Mercè Rodoreda"] }, answer: 1 }
+    tags: ["unreviewed"]
