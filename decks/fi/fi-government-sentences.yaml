@@ -7,192 +7,108 @@ language: { code: "fi", iso639_3: "fin", name: "Finnish", script: "latin", tts: 
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "unreviewed"]
 cards:
-  - id: "fi-3938"
+  - id: "fi-3918"
     target: "Hallitus kevensi verotusta."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5858015 by mztae, translation #271483 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5858015)" }
     bases: [{ word: "Hallitus", ref: "fi-1994" }, { word: "kevensi", base: "keventää" }, { word: "verotusta", ref: "fi-2014" }]
-  - id: "fi-3939"
+  - id: "fi-3919"
     target: "Pääministeri nimittää muut ministerit."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9851919 by Thanuir, translation #266134 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9851919)" }
     bases: [{ word: "Pääministeri", ref: "fi-1997" }, { word: "nimittää", base: "nimittää" }, { word: "muut", ref: "fi-0056" }, { word: "ministerit", ref: "fi-1998" }]
-  - id: "fi-3940"
+  - id: "fi-3920"
     target: "Hallinnon päätöksellä oli kauaskantoisia seurauksia."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3454728 by Sanaseppo, translation #3454208 by patgfisher, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3454728)" }
     bases: [{ word: "Hallinnon", ref: "fi-2028" }, { word: "päätöksellä", ref: "fi-2011" }, { word: "oli", ref: "fi-0130" }, { word: "kauaskantoisia", base: "kauaskantoinen" }, { word: "seurauksia", ref: "fi-1827" }]
-  - id: "fi-3941"
-    target: "Laki on laki."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #10625402 by Johannes_S, translation #1666014 by Spamster, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10625402)" }
-    bases: [{ word: "Laki", ref: "fi-2008" }, { word: "on", ref: "fi-0130" }]
-  - id: "fi-3942"
-    target: "Päätös oli helppo."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #6629252 by Orava, translation #4494599 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6629252)" }
-    bases: [{ word: "Päätös", ref: "fi-2011" }, { word: "oli", ref: "fi-0130" }, { word: "helppo", ref: "fi-0256" }]
-  - id: "fi-3943"
+  - id: "fi-3921"
     target: "Talous on huono."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3072848 by Kalle63, translation #2548642 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3072848)" }
     bases: [{ word: "Talous", ref: "fi-2022" }, { word: "on", ref: "fi-0130" }, { word: "huono", ref: "fi-0249" }]
-  - id: "fi-3944"
+  - id: "fi-3922"
+    target: "Laki on laki."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10625402 by Johannes_S, translation #1666014 by Spamster, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10625402)" }
+    bases: [{ word: "Laki", ref: "fi-2008" }, { word: "on", ref: "fi-0130" }]
+  - id: "fi-3923"
     target: "Oppositio syytti pääministeriä huolimattomuudesta."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9848346 by Thanuir, translation #754270 by zipangu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9848346)" }
     bases: [{ word: "Oppositio", ref: "fi-2032" }, { word: "syytti", base: "syyttää" }, { word: "pääministeriä", ref: "fi-1997" }, { word: "huolimattomuudesta", base: "huolimattomuus" }]
-  - id: "fi-3945"
-    target: "Ranskan hallituksen johtaja on pääministeri."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9867281 by Thanuir, translation #3259014 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9867281)" }
-    bases: [{ word: "Ranskan", base: "ranska" }, { word: "hallituksen", ref: "fi-1994" }, { word: "johtaja", base: "johtaja" }, { word: "on", ref: "fi-0130" }, { word: "pääministeri", ref: "fi-1997" }]
-  - id: "fi-3946"
+  - id: "fi-3924"
     target: "Uuden veron esittelyn odotetaan vaikuttavan koko talouteen."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10087119 by Silja, translation #269200 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10087119)" }
     bases: [{ word: "Uuden", ref: "fi-0248" }, { word: "veron", ref: "fi-2013" }, { word: "esittelyn", base: "esittely" }, { word: "odotetaan", ref: "fi-0167" }, { word: "vaikuttavan", base: "vaikuttava" }, { word: "koko", ref: "fi-0240" }, { word: "talouteen", ref: "fi-2022" }]
-  - id: "fi-3947"
-    target: "Ulkoministeri oli nukke."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9837164 by Thanuir, translation #810890 by U2FS, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9837164)" }
-    bases: [{ word: "Ulkoministeri", ref: "fi-2019" }, { word: "oli", ref: "fi-0130" }, { word: "nukke", base: "nukke" }]
-  - id: "fi-3948"
-    target: "Vero sisältyy hintaan."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #5858010 by mztae, translation #45249 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5858010)" }
-    bases: [{ word: "Vero", ref: "fi-2013" }, { word: "sisältyy", base: "sisältyä" }, { word: "hintaan", ref: "fi-0515" }]
-  - id: "fi-3949"
-    target: "Oikeus on sokea."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #8620832 by Silja, translation #2240149 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8620832)" }
-    bases: [{ word: "Oikeus", ref: "fi-2023" }, { word: "on", ref: "fi-0130" }, { word: "sokea", base: "sokea" }]
-  - id: "fi-3950"
+  - id: "fi-3925"
     target: "Presidentti toivoo rauhaa."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3748063 by mazaahk, translation #275915 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3748063)" }
     bases: [{ word: "Presidentti", ref: "fi-1996" }, { word: "toivoo", base: "toivoa" }, { word: "rauhaa", ref: "fi-1717" }]
-  - id: "fi-3951"
-    target: "Kirja käsittelee lakia."
+  - id: "fi-3926"
+    target: "Ulkoministeri oli nukke."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3663543 by Silja, translation #680047 by Source_VOA, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3663543)" }
-    bases: [{ word: "Kirja", ref: "fi-0620" }, { word: "käsittelee", base: "käsitellä" }, { word: "lakia", ref: "fi-2008" }]
-  - id: "fi-3952"
-    target: "Se ulkoministeri oli nukke."
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9837164 by Thanuir, translation #810890 by U2FS, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9837164)" }
+    bases: [{ word: "Ulkoministeri", ref: "fi-2019" }, { word: "oli", ref: "fi-0130" }, { word: "nukke", base: "nukke" }]
+  - id: "fi-3927"
+    target: "Oikeus on sokea."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9837165 by Thanuir, translation #810890 by U2FS, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9837165)" }
-    bases: [{ word: "Se", ref: "fi-0048" }, { word: "ulkoministeri", ref: "fi-2019" }, { word: "oli", ref: "fi-0130" }, { word: "nukke", base: "nukke" }]
-  - id: "fi-3953"
-    target: "Demokratia on yksi hallitusmuoto."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9957722 by Johannes_S, translation #322695 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9957722)" }
-    bases: [{ word: "Demokratia", ref: "fi-2006" }, { word: "on", ref: "fi-0130" }, { word: "yksi", ref: "fi-0099" }, { word: "hallitusmuoto", base: "hallitusmuoto" }]
-  - id: "fi-3954"
-    target: "Presidenttiä on vaikea lähestyä."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #2672739 by Kalle63, translation #68284 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2672739)" }
-    bases: [{ word: "Presidenttiä", ref: "fi-1996" }, { word: "on", ref: "fi-0130" }, { word: "vaikea", ref: "fi-0257" }, { word: "lähestyä", base: "lähestyä" }]
-  - id: "fi-3955"
-    target: "Ehdokkaista ei ole puutetta."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #7202714 by Thanuir, translation #240376 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7202714)" }
-    bases: [{ word: "Ehdokkaista", ref: "fi-2005" }, { word: "ei", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "puutetta", base: "puute" }]
-  - id: "fi-3956"
-    target: "Ei ole puutetta ehdokkaista."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #7202717 by Thanuir, translation #240376 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7202717)" }
-    bases: [{ word: "Ei", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "puutetta", base: "puute" }, { word: "ehdokkaista", ref: "fi-2005" }]
-  - id: "fi-3957"
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8620832 by Silja, translation #2240149 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8620832)" }
+    bases: [{ word: "Oikeus", ref: "fi-2023" }, { word: "on", ref: "fi-0130" }, { word: "sokea", base: "sokea" }]
+  - id: "fi-3928"
     target: "Hyökkäys on paras puolustus."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6565162 by Orava, translation #240888 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6565162)" }
     bases: [{ word: "Hyökkäys", base: "hyökkäys" }, { word: "on", ref: "fi-0130" }, { word: "paras", ref: "fi-0008" }, { word: "puolustus", ref: "fi-2018" }]
-  - id: "fi-3958"
-    target: "Se on ministerin ensimmäinen virallinen matka."
+  - id: "fi-3929"
+    target: "Demokratia on yksi hallitusmuoto."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9849751 by Thanuir, translation #3763392 by cromwellt, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9849751)" }
-    bases: [{ word: "Se", ref: "fi-0048" }, { word: "on", ref: "fi-0130" }, { word: "ministerin", ref: "fi-1998" }, { word: "ensimmäinen", ref: "fi-0119" }, { word: "virallinen", base: "virallinen" }, { word: "matka", ref: "fi-0559" }]
-  - id: "fi-3959"
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9957722 by Johannes_S, translation #322695 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9957722)" }
+    bases: [{ word: "Demokratia", ref: "fi-2006" }, { word: "on", ref: "fi-0130" }, { word: "yksi", ref: "fi-0099" }, { word: "hallitusmuoto", base: "hallitusmuoto" }]
+  - id: "fi-3930"
+    target: "Ehdokkaista ei ole puutetta."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #7202714 by Thanuir, translation #240376 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7202714)" }
+    bases: [{ word: "Ehdokkaista", ref: "fi-2005" }, { word: "ei", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "puutetta", base: "puute" }]
+  - id: "fi-3931"
     target: "Valtiovarainministeri raportoi kuukausittain."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9844378 by Thanuir, translation #6002838 by CannedBread, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9844378)" }
     bases: [{ word: "Valtiovarainministeri", ref: "fi-2036" }, { word: "raportoi", base: "raportoida" }, { word: "kuukausittain", base: "kuukausittain" }]
-  - id: "fi-3960"
-    target: "Valtiovarainministeri raportoi vuosittain."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9844379 by Thanuir, translation #6002839 by CannedBread, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9844379)" }
-    bases: [{ word: "Valtiovarainministeri", ref: "fi-2036" }, { word: "raportoi", base: "raportoida" }, { word: "vuosittain", base: "vuosittain" }]
-  - id: "fi-3961"
+  - id: "fi-3932"
     target: "Armeija käyttää siviilejä ihmiskilpenä."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #802524 by ondo, translation #1520134 by Keder, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/802524)" }
     bases: [{ word: "Armeija", ref: "fi-2017" }, { word: "käyttää", ref: "fi-0141" }, { word: "siviilejä", base: "siviili" }, { word: "ihmiskilpenä", base: "ihmiskilpi" }]
-  - id: "fi-3962"
-    target: "Sananvapaus on demokratian kulmakivi."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #8164351 by Silja, translation #5644755 by marcj794, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8164351)" }
-    bases: [{ word: "Sananvapaus", base: "sananvapaus" }, { word: "on", ref: "fi-0130" }, { word: "demokratian", ref: "fi-2006" }, { word: "kulmakivi", base: "kulmakivi" }]
-  - id: "fi-3963"
-    target: "Piirikunnan hallinto toimii hitaasti."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #13520356 by Thanuir, translation #1259327 by szaby78, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13520356)" }
-    bases: [{ word: "Piirikunnan", base: "piirikunta" }, { word: "hallinto", ref: "fi-2028" }, { word: "toimii", base: "toimia" }, { word: "hitaasti", ref: "fi-0197" }]
-  - id: "fi-3964"
-    target: "Lyöty armeija vetäytyi maasta."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3240714 by Silja, translation #282437 by Luornu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3240714)" }
-    bases: [{ word: "Lyöty", base: "lyödä" }, { word: "armeija", ref: "fi-2017" }, { word: "vetäytyi", base: "vetäytyä" }, { word: "maasta", ref: "fi-0592" }]

@@ -7,136 +7,87 @@ language: { code: "fi", iso639_3: "fin", name: "Finnish", script: "latin", tts: 
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "unreviewed"]
 cards:
-  - id: "fi-4192"
-    target: "Turvallisuus on tärkeää."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #8364452 by Orava, translation #8249289 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8364452)" }
-    bases: [{ word: "Turvallisuus", ref: "fi-2640" }, { word: "on", ref: "fi-0130" }, { word: "tärkeää", ref: "fi-0278" }]
-  - id: "fi-4193"
+  - id: "fi-4079"
     target: "Onko sokeri myrkkyä?"
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5251028 by Orava, translation #5201662 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5251028)" }
-    bases: [{ word: "Onko", ref: "fi-0130" }, { word: "sokeri", ref: "fi-0484" }, { word: "myrkkyä", ref: "fi-2644" }]
-  - id: "fi-4194"
+    bases: [{ word: "Onko", ref: "fi-0130" }, { word: "sokeri", ref: "fi-0484" }, { word: "myrkkyä", ref: "fi-2645" }]
+  - id: "fi-4080"
     target: "Emme ole vaarassa."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4466002 by Lahna, translation #2713670 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4466002)" }
-    bases: [{ word: "Emme", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "vaarassa", ref: "fi-2629" }]
-  - id: "fi-4195"
+    bases: [{ word: "Emme", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "vaarassa", ref: "fi-2630" }]
+  - id: "fi-4081"
     target: "Emme ole rikollisia."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4466003 by Lahna, translation #2713671 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4466003)" }
-    bases: [{ word: "Emme", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "rikollisia", ref: "fi-2637" }]
-  - id: "fi-4196"
-    target: "Ihmiset haluavat turvallisuuden tunnetta."
+    bases: [{ word: "Emme", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "rikollisia", ref: "fi-2638" }]
+  - id: "fi-4082"
+    target: "Turvallisuus on tärkeää."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #5497959 by Orava, translation #2012175 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5497959)" }
-    bases: [{ word: "Ihmiset", ref: "fi-0059" }, { word: "haluavat", ref: "fi-0159" }, { word: "turvallisuuden", ref: "fi-2640" }, { word: "tunnetta", ref: "fi-1700" }]
-  - id: "fi-4197"
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8364452 by Orava, translation #8249289 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8364452)" }
+    bases: [{ word: "Turvallisuus", ref: "fi-2641" }, { word: "on", ref: "fi-0130" }, { word: "tärkeää", ref: "fi-0278" }]
+  - id: "fi-4083"
     target: "Mikä oli räjähdyksen syy?"
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12117787 by Johannes_S, translation #44484 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12117787)" }
-    bases: [{ word: "Mikä", ref: "fi-0031" }, { word: "oli", ref: "fi-0130" }, { word: "räjähdyksen", ref: "fi-2643" }, { word: "syy", ref: "fi-1826" }]
-  - id: "fi-4198"
+    bases: [{ word: "Mikä", ref: "fi-0031" }, { word: "oli", ref: "fi-0130" }, { word: "räjähdyksen", ref: "fi-2644" }, { word: "syy", ref: "fi-1826" }]
+  - id: "fi-4084"
     target: "Taloa ei ole vielä evakuoitu."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #7949648 by taistian, translation #6223860 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7949648)" }
-    bases: [{ word: "Taloa", ref: "fi-0666" }, { word: "ei", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "vielä", ref: "fi-0171" }, { word: "evakuoitu", ref: "fi-2642" }]
-  - id: "fi-4199"
-    target: "Potilas oli vaarassa."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1758649 by ondo, translation #48881 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1758649)" }
-    bases: [{ word: "Potilas", base: "potilas" }, { word: "oli", ref: "fi-0130" }, { word: "vaarassa", ref: "fi-2629" }]
-  - id: "fi-4200"
-    target: "Tarvitsen poliittisen turvapaikan."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #4143032 by Orava, translation #3826506 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4143032)" }
-    bases: [{ word: "Tarvitsen", ref: "fi-0160" }, { word: "poliittisen", base: "poliittinen" }, { word: "turvapaikan", ref: "fi-2641" }]
-  - id: "fi-4201"
-    target: "Voinko hakea turvapaikkaa?"
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #4143033 by Orava, translation #3826501 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4143033)" }
-    bases: [{ word: "Voinko", ref: "fi-0161" }, { word: "hakea", base: "hakea" }, { word: "turvapaikkaa", ref: "fi-2641" }]
-  - id: "fi-4202"
-    target: "Mikä aiheutti räjähdyksen?"
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #10195304 by Thanuir, translation #44484 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10195304)" }
-    bases: [{ word: "Mikä", ref: "fi-0031" }, { word: "aiheutti", base: "aiheuttaa" }, { word: "räjähdyksen", ref: "fi-2643" }]
-  - id: "fi-4203"
+    bases: [{ word: "Taloa", ref: "fi-0666" }, { word: "ei", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "vielä", ref: "fi-0171" }, { word: "evakuoitu", ref: "fi-2643" }]
+  - id: "fi-4085"
     target: "Kolme upseeria haavoittui."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6970647 by Orava, translation #5298768 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6970647)" }
-    bases: [{ word: "Kolme", ref: "fi-0101" }, { word: "upseeria", base: "upseeri" }, { word: "haavoittui", ref: "fi-2630" }]
-  - id: "fi-4204"
+    bases: [{ word: "Kolme", ref: "fi-0101" }, { word: "upseeria", base: "upseeri" }, { word: "haavoittui", ref: "fi-2631" }]
+  - id: "fi-4086"
     target: "Menetin vaimoni liikenneonnettomuudessa."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9695981 by Johannes_S, translation #1398456 by Eldad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9695981)" }
-    bases: [{ word: "Menetin", base: "menettää" }, { word: "vaimoni", ref: "fi-0082" }, { word: "liikenneonnettomuudessa", ref: "fi-2659" }]
-  - id: "fi-4205"
-    target: "Poliisien onnistui löytää rikollinen."
+    bases: [{ word: "Menetin", base: "menettää" }, { word: "vaimoni", ref: "fi-0082" }, { word: "liikenneonnettomuudessa", ref: "fi-2660" }]
+  - id: "fi-4087"
+    target: "Tarvitsen poliittisen turvapaikan."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #2711333 by Henu, translation #238333 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2711333)" }
-    bases: [{ word: "Poliisien", ref: "fi-0422" }, { word: "onnistui", base: "onnistua" }, { word: "löytää", ref: "fi-0166" }, { word: "rikollinen", ref: "fi-2637" }]
-  - id: "fi-4206"
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4143032 by Orava, translation #3826506 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4143032)" }
+    bases: [{ word: "Tarvitsen", ref: "fi-0160" }, { word: "poliittisen", base: "poliittinen" }, { word: "turvapaikan", ref: "fi-2642" }]
+  - id: "fi-4088"
     target: "Millainen hätätilanne se oli?"
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3810501 by Silja, translation #3738714 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3810501)" }
-    bases: [{ word: "Millainen", base: "millainen" }, { word: "hätätilanne", ref: "fi-2622" }, { word: "se", ref: "fi-0048" }, { word: "oli", ref: "fi-0130" }]
-  - id: "fi-4207"
+    bases: [{ word: "Millainen", base: "millainen" }, { word: "hätätilanne", ref: "fi-2623" }, { word: "se", ref: "fi-0048" }, { word: "oli", ref: "fi-0130" }]
+  - id: "fi-4089"
     target: "Savu tuprusi piipusta."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2677710 by Kalle63, translation #25881 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2677710)" }
-    bases: [{ word: "Savu", ref: "fi-2628" }, { word: "tuprusi", base: "tupruta" }, { word: "piipusta", base: "piippu" }]
-  - id: "fi-4208"
-    target: "Savu nousee savupiipusta."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9763346 by Johannes_S, translation #25880 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9763346)" }
-    bases: [{ word: "Savu", ref: "fi-2628" }, { word: "nousee", base: "nousta" }, { word: "savupiipusta", base: "savupiippu" }]
-  - id: "fi-4209"
+    bases: [{ word: "Savu", ref: "fi-2629" }, { word: "tuprusi", base: "tupruta" }, { word: "piipusta", base: "piippu" }]
+  - id: "fi-4090"
     target: "Ryöstö tallentui valvontakameraan."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4262078 by Orava, translation #3928425 by Amastan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4262078)" }
-    bases: [{ word: "Ryöstö", ref: "fi-2636" }, { word: "tallentui", base: "tallentua" }, { word: "valvontakameraan", base: "valvontakamera" }]
-  - id: "fi-4210"
-    target: "Tyttö loukkaantui vakavasti liikenneonnettomuudessa."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3350628 by Silja, translation #46450 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3350628)" }
-    bases: [{ word: "Tyttö", ref: "fi-0064" }, { word: "loukkaantui", base: "loukkaantua" }, { word: "vakavasti", base: "vakavasti" }, { word: "liikenneonnettomuudessa", ref: "fi-2659" }]
+    bases: [{ word: "Ryöstö", ref: "fi-2637" }, { word: "tallentui", base: "tallentua" }, { word: "valvontakameraan", base: "valvontakamera" }]

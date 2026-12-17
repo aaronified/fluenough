@@ -5,7 +5,7 @@ core: "fi-health-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Sentences: health"
 license: "CC-BY-SA-4.0"
-description: "17 short Finnish sentences from Tatoeba that use the words of the unit health, with their English translations. Not yet checked by a Finnish speaker: please report any mistake."
+description: "14 short Finnish sentences from Tatoeba that use the words of the unit health, with their English translations. Not yet checked by a Finnish speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
   "fi-3800":
@@ -16,37 +16,39 @@ cards:
       "hiussuonet": "capillary"
       "päätyyppiä": "main type"
   "fi-3801":
-    native: "My pulse is fast."
-    notes:
-      "n1": "Taken from Tatoeba. The unit word in it: Pulssini (pulssi). on is a form of olla. Not checked by a native speaker."
-  "fi-3802":
-    native: "The funeral is tomorrow."
-    notes:
-      "n1": "Taken from Tatoeba. The unit word in it: Hautajaiset (hautajaiset). ovat is a form of olla. Not checked by a native speaker."
-  "fi-3803":
-    native: "The doctor took my pulse."
-    notes:
-      "n1": "Taken from Tatoeba. The unit word in it: pulssini (pulssi). Not checked by a native speaker."
-  "fi-3804":
     native: "Be kind to old people."
     notes:
       "n1": "Taken from Tatoeba. The unit word in it: vanhuksille (vanhus). Ole is a form of olla. Not checked by a native speaker."
-  "fi-3805":
+  "fi-3802":
+    native: "My pulse is fast."
+    notes:
+      "n1": "Taken from Tatoeba. The unit word in it: Pulssini (pulssi). on is a form of olla. Not checked by a native speaker."
+  "fi-3803":
+    native: "The funeral is tomorrow."
+    notes:
+      "n1": "Taken from Tatoeba. The unit word in it: Hautajaiset (hautajaiset). ovat is a form of olla. Not checked by a native speaker."
+  "fi-3804":
     native: "Have you called an ambulance yet?"
     notes:
       "n1": "Taken from Tatoeba. The unit word in it: ambulanssin (ambulanssi). Oletko is a form of olla. Not checked by a native speaker."
-  "fi-3806":
+  "fi-3805":
     native: "They removed a kidney."
     notes:
       "n1": "Taken from Tatoeba. The unit word in it: munuaisen (munuainen). Ne is a form of se. Not checked by a native speaker."
     bases:
       "poistivat": "to remove; take away"
-  "fi-3807":
-    native: "Is the patient prepared for surgery?"
+  "fi-3806":
+    native: "Death is not the answer."
     notes:
-      "n1": "Taken from Tatoeba. The unit word in it: leikkaukseen (leikkaus). Onko is a form of olla. Not checked by a native speaker."
+      "n1": "Taken from Tatoeba. The unit word in it: Kuolema (kuolema). ole is a form of olla. Not checked by a native speaker."
     bases:
-      "potilas": "patient"
+      "vastaus": "answer; reply"
+  "fi-3807":
+    native: "The stomach is one of the internal organs."
+    notes:
+      "n1": "Taken from Tatoeba. The unit word in it: Mahalaukku (mahalaukku). on is a form of olla. Not checked by a native speaker."
+    bases:
+      "sisäelimistä": "internal organ; visceral"
   "fi-3808":
     native: "I've put on weight recently."
     notes:
@@ -54,54 +56,35 @@ cards:
     bases:
       "viime": "last; past"
   "fi-3809":
-    native: "Death is everyone's fate."
+    native: "Is the patient prepared for surgery?"
     notes:
-      "n1": "Taken from Tatoeba. The unit word in it: Kuolema (kuolema). on is a form of olla. Not checked by a native speaker."
+      "n1": "Taken from Tatoeba. The unit word in it: leikkaukseen (leikkaus). Onko is a form of olla. Not checked by a native speaker."
     bases:
-      "kohtalo": "destiny; fate"
+      "potilas": "patient"
   "fi-3810":
-    native: "The stomach is one of the internal organs."
-    notes:
-      "n1": "Taken from Tatoeba. The unit word in it: Mahalaukku (mahalaukku). on is a form of olla. Not checked by a native speaker."
-    bases:
-      "sisäelimistä": "internal organ; visceral"
-  "fi-3811":
-    native: "Death is not the answer."
-    notes:
-      "n1": "Taken from Tatoeba. The unit word in it: Kuolema (kuolema). ole is a form of olla. Not checked by a native speaker."
-    bases:
-      "vastaus": "answer; reply"
-  "fi-3812":
     native: "Could I have half a kilo of chicken thighs, please?"
     notes:
       "n1": "Taken from Tatoeba. The unit word in it: reisiä (reisi). Saisinko is a form of saada. Not checked by a native speaker."
     bases:
       "kiloa": "kilogram; kilo"
-  "fi-3813":
-    native: "The nurse hit a blood vessel."
-    notes:
-      "n1": "Taken from Tatoeba. The unit word in it: verisuoneen (verisuoni). Not checked by a native speaker."
-    bases:
-      "Hoitaja": "caretaker"
-      "osui": "to hit; strike"
-  "fi-3814":
-    native: "Antibiotics are a cure for infection."
-    notes:
-      "n1": "Taken from Tatoeba. The unit word in it: Antibiootit (antibiootti). ovat is a form of olla. Not checked by a native speaker."
-    bases:
-      "tulehduksen": "inflammation"
-      "parantamiseen": "verbal noun of parantaa"
-  "fi-3815":
-    native: "My maths professor suffers from insomnia."
-    notes:
-      "n1": "Taken from Tatoeba. The unit word in it: unettomuudesta (unettomuus). Not checked by a native speaker."
-    bases:
-      "Matematiikan": "mathematics"
-      "kärsii": "to suffer; endure"
-  "fi-3816":
+  "fi-3811":
     native: "The spinal column is composed of twenty-four bones."
     notes:
       "n1": "Taken from Tatoeba. The unit word in it: Selkäranka (selkäranka). Not checked by a native speaker."
     bases:
       "koostuu": "to consist"
       "kahdestakymmenestäneljästä": "twenty-four"
+  "fi-3812":
+    native: "My maths professor suffers from insomnia."
+    notes:
+      "n1": "Taken from Tatoeba. The unit word in it: unettomuudesta (unettomuus). Not checked by a native speaker."
+    bases:
+      "Matematiikan": "mathematics"
+      "kärsii": "to suffer; endure"
+  "fi-3813":
+    native: "Antibiotics are a cure for infection."
+    notes:
+      "n1": "Taken from Tatoeba. The unit word in it: Antibiootit (antibiootti). ovat is a form of olla. Not checked by a native speaker."
+    bases:
+      "tulehduksen": "inflammation"
+      "parantamiseen": "verbal noun of parantaa"
