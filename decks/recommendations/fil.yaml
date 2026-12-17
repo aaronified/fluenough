@@ -1,0 +1,115 @@
+# Popular works of the Filipino-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-fil"
+language: "fil"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "fil-rec-himala"
+    medium: "film"
+    title: { text: "Himala" }
+    creator: ["fil-ishmael-bernal"]
+    year: 1982
+    level: "B2"
+    wikidata: "Q12124781"
+    briefing: { en: "A 1982 religious drama directed by Ishmael Bernal. A young woman in a province claims to have seen a Marian apparition, and the story was inspired by alleged apparitions on Cabra Island. Its title means miracle." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean?" }, options: { en: ["Miracle", "Storm", "Mother"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who directed it?" }, options: { en: ["Lino Brocka", "Jerrold Tarog", "Ishmael Bernal"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What does the young woman claim to have seen?" }, options: { en: ["A lost treasure", "A Marian apparition", "A volcano erupting"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "fil-rec-insiang"
+    medium: "film"
+    title: { text: "Insiang" }
+    creator: ["fil-lino-brocka"]
+    year: 1976
+    level: "B2"
+    wikidata: "Q950142"
+    briefing: { en: "A 1976 drama directed by Lino Brocka and set in the slums of Tondo, Manila. Insiang, a young woman, seeks revenge after she is raped by her mother's much younger lover and then betrayed again." }
+    questions:
+      - { id: "q1", prompt: { en: "Which part of Manila is the story set in?" }, options: { en: ["A rich suburb", "The slums of Tondo", "A fishing island"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who directed it?" }, options: { en: ["Lino Brocka", "Ishmael Bernal", "Jerrold Tarog"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is it the first Philippine film to do?" }, options: { en: ["Win an Oscar", "Be shot in colour", "Be shown at the Cannes Film Festival"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fil-rec-maynila-sa-mga-kuko-ng-liwanag"
+    medium: "film"
+    title: { text: "Maynila, sa mga Kuko ng Liwanag" }
+    creator: ["fil-lino-brocka"]
+    year: 1975
+    level: "B2"
+    wikidata: "Q7723321"
+    briefing: { en: "A 1975 neo-noir drama directed by Lino Brocka. Julio Madiaga comes to Manila from Marinduque to find his lover Ligaya and meets crime and prostitution in the city. Its English title is Manila in the Claws of Light." }
+    questions:
+      - { id: "q1", prompt: { en: "Where does Julio come from?" }, options: { en: ["Cebu", "Davao", "Marinduque"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Whom does Julio look for in Manila?" }, options: { en: ["His lover Ligaya", "His brother", "A lost dog"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is its English title?" }, options: { en: ["Manila by Night", "Manila in the Claws of Light", "Weighed but Found Wanting"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "fil-rec-heneral-luna"
+    medium: "film"
+    title: { text: "Heneral Luna" }
+    creator: ["fil-jerrold-tarog"]
+    year: 2015
+    level: "B1"
+    wikidata: "Q20967634"
+    briefing: { en: "A 2015 Filipino epic war film directed by Jerrold Tarog. John Arcilla plays Antonio Luna, who led the Philippine Republican Army in the early phases of the Philippine-American War." }
+    questions:
+      - { id: "q1", prompt: { en: "Who plays Antonio Luna?" }, options: { en: ["Paulo Avelino", "John Arcilla", "Empoy Marquez"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which war does the film show?" }, options: { en: ["The Philippine-American War", "The Second World War", "The Korean War"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is its sequel about?" }, options: { en: ["General Emilio Aguinaldo", "Lapu-Lapu", "General Gregorio del Pilar"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fil-rec-darna"
+    medium: "comic"
+    title: { text: "Darna" }
+    creator: ["fil-mars-ravelo"]
+    year: 1950
+    level: "B1"
+    wikidata: "Q3016416"
+    briefing: { en: "A Filipino comic book superheroine created by Mars Ravelo, who first appeared in Pilipino Komiks in May 1950. In the original story she is a warrior from the planet Marte who fights criminals, and her alter ego is Narda." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Darna's alter ego called?" }, options: { en: ["Ada", "Valentina", "Narda"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Which planet does she come from in the Golden Age story?" }, options: { en: ["Marte", "Venus", "Saturn"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who is her archenemy?" }, options: { en: ["Ligaya", "Valentina", "Insiang"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "fil-rec-zsazsa-zaturnnah"
+    medium: "comic"
+    title: { text: "Ang Kagila-gilalas na Pakikipagsapalaran ni Zsazsa Zaturnnah" }
+    creator: ["fil-carlo-vergara"]
+    year: 2002
+    level: "B2"
+    wikidata: "Q3547225"
+    briefing: { en: "A graphic novel by Carlo Vergara, self-published in December 2002. Ada, a gay beautician from a province, becomes the superheroine Zsazsa Zaturnnah by swallowing a magical stone and shouting her name, and the story parodies Darna." }
+    questions:
+      - { id: "q1", prompt: { en: "What does Ada do for a living?" }, options: { en: ["She is a beautician", "She is a teacher", "She is a fisher"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which comic does it parody?" }, options: { en: ["Trese", "Darna", "Captain Barbell"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What must Ada swallow to change?" }, options: { en: ["A magic seed", "A golden coin", "A magical stone"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fil-rec-dekada-70"
+    medium: "book"
+    title: { text: "Dekada '70" }
+    creator: ["fil-lualhati-bautista"]
+    year: 1983
+    level: "C1"
+    script: "latin"
+    wikidata: "Q5252764"
+    briefing: { en: "A novel by Lualhati Bautista about a middle-class family in Manila living under martial law during the rule of Ferdinand Marcos. It won the Grand Prize of the Palanca Award in 1983." }
+    questions:
+      - { id: "q1", prompt: { en: "Under which kind of rule does the family live?" }, options: { en: ["Colonial rule", "Martial law", "A monarchy"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who wrote it?" }, options: { en: ["Lualhati Bautista", "Carlo Vergara", "Mars Ravelo"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which prize did it win in 1983?" }, options: { en: ["The Nobel Prize", "The Booker Prize", "The Palanca Award Grand Prize"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fil-rec-bata-bata-pano-ka-ginawa"
+    medium: "book"
+    title: { text: "Bata, Bata... Pa'no Ka Ginawa?" }
+    creator: ["fil-lualhati-bautista"]
+    year: 1988
+    level: "C1"
+    script: "latin"
+    wikidata: "Q4868498"
+    briefing: { en: "A 1988 novel by Lualhati Bautista, known in English as Lea's Story. Lea is a women's rights activist who raises her children as a single mother while working at a women's crisis center." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Lea's work?" }, options: { en: ["She runs a farm", "She sails ships", "She works at a women's crisis center"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What is the novel's English title?" }, options: { en: ["Lea's Story", "Dekada '70", "Manila Nights"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "How does Lea raise her children?" }, options: { en: ["With a large family", "As a single mother", "In a convent"] }, answer: 2 }
+    tags: ["unreviewed"]
