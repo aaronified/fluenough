@@ -85,3 +85,4 @@ Each unit's dropped words with the reason, so a reviewer can add them later. Wor
 | af-2158 | work | ipa | salaris: engine writes first-syllable stress, Wiktionary has final stress | AF-wave1 | 2026-12-03 |
 | af-2861 | home | ipa | spieël: ipa comes from the engine; check the vowel and length | AF-wave1 | 2026-12-03 |
 | af-1796 | quantities | note | geen, niemand, niks: a closing nie often follows (ek het geen idee nie); check how often the short form without nie is used | AF-wave1 | 2026-12-03 |
+| course-wide | recommendations | meaning | Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |

@@ -1,0 +1,103 @@
+# Popular works of the Indonesian-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-id"
+language: "id"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "id-rec-bumi-manusia"
+    medium: "book"
+    title: { text: "Bumi Manusia" }
+    creator: ["id-pramoedya-ananta-toer"]
+    year: 1980
+    level: "C1"
+    script: "latin"
+    wikidata: "Q18670097"
+    briefing: { en: "The first novel of the Buru Quartet, set at the end of Dutch colonial rule. Its narrator is a young Javanese man, Minke, who attends an elite Dutch school and falls in love with Annelies, the daughter of Nyai Ontosoroh." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the quartet this novel begins?" }, options: { en: ["The Java Quartet", "The Buru Quartet", "The Solo Quartet"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Where was the author imprisoned while he told and wrote the story?" }, options: { en: ["On the island of Buru", "In Jakarta", "In Bandung"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who is the narrator Minke?" }, options: { en: ["A Dutch officer", "A Chinese merchant", "A Javanese boy at a Dutch school"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "id-rec-siti-nurbaya"
+    medium: "book"
+    title: { text: "Sitti Nurbaya: Kasih Tak Sampai" }
+    creator: ["id-marah-roesli"]
+    year: 1922
+    level: "B2"
+    script: "latin"
+    wikidata: "Q4186785"
+    briefing: { en: "A novel about two teenage lovers, Samsul Bahri and Sitti Nurbaya, who are separated. Nurbaya unhappily marries a rich, abusive man so that her father can escape his debt. It was published by Balai Pustaka and is influenced by Minangkabau culture." }
+    questions:
+      - { id: "q1", prompt: { en: "Who publishes the novel in 1922?" }, options: { en: ["Balai Pustaka", "Hasta Mitra", "Gramedia"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Why does Nurbaya marry Datuk Meringgih?" }, options: { en: ["For his fame", "So that her father can escape a debt", "To leave Sumatra"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where is Samsul Bahri forced to go?" }, options: { en: ["Padang", "Surabaya", "Batavia"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "id-rec-tenggelamnya-kapal-van-der-wijck"
+    medium: "book"
+    title: { text: "Tenggelamnya Kapal Van der Wijck" }
+    creator: ["id-hamka"]
+    year: 1938
+    level: "B2"
+    script: "latin"
+    wikidata: "Q3472067"
+    briefing: { en: "A novel about the failed love between Zainuddin, a mixed-race man, and Hayati, a Minang woman. It first came out as a serial and was later published as a novel. It criticises discrimination against mixed-race people in Minang society." }
+    questions:
+      - { id: "q1", prompt: { en: "In what form did the work first appear?" }, options: { en: ["As a serial", "As a film", "As a radio play"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who is Zainuddin?" }, options: { en: ["A Dutch official", "A mixed-race man", "A Javanese prince"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Whose failed love does the story follow?" }, options: { en: ["Two brothers", "A teacher and a pupil", "Zainuddin and Hayati"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "id-rec-ada-apa-dengan-cinta"
+    medium: "film"
+    title: { text: "Ada Apa dengan Cinta?" }
+    creator: ["id-rudy-soedjarwo"]
+    year: 2002
+    level: "B1"
+    wikidata: "Q4678227"
+    briefing: { en: "A coming-of-age romance about Cinta, a popular high school student, and her romance with the reserved Rangga, which strains her friendships with her four closest friends. The film was a major box-office success." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of film is it?" }, options: { en: ["A coming-of-age romance", "A horror film", "A war film"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How many close friends does Cinta have?" }, options: { en: ["Two", "Four", "Six"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is Rangga like?" }, options: { en: ["Loud and popular", "A foreign student", "Reserved"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "id-rec-pengabdi-setan"
+    medium: "film"
+    title: { text: "Pengabdi Setan" }
+    creator: ["id-joko-anwar"]
+    year: 2017
+    level: "B1"
+    wikidata: "Q41850450"
+    briefing: { en: "A supernatural horror film about a family haunted after the mother dies. She had been bedridden for three years with a strange illness. It is a loose remake-prequel of a 1980 film and was the highest-grossing Indonesian film of 2017." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of film is it?" }, options: { en: ["A romantic comedy", "A supernatural horror film", "A musical"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "How long was the mother bedridden before she died?" }, options: { en: ["Three years", "One year", "Ten years"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What was special about the film in 2017?" }, options: { en: ["It was a silent film", "It was shot in one take", "It was the highest-grossing Indonesian film of the year"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "id-rec-si-doel-anak-sekolahan"
+    medium: "series"
+    title: { text: "Si Doel Anak Sekolahan" }
+    creator: ["id-rano-karno"]
+    year: 1994
+    level: "A2"
+    wikidata: "Q3448858"
+    briefing: { en: "A television series about Doel and his family, rooted in Betawi culture, whose traditional way of life meets the modernization of urban Jakarta. Rano Karno produced, wrote and directed it and also plays Doel." }
+    questions:
+      - { id: "q1", prompt: { en: "Which culture is the family rooted in?" }, options: { en: ["Betawi", "Balinese", "Minangkabau"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who stars as Doel and also directs the series?" }, options: { en: ["Benyamin Sueb", "Rano Karno", "Mandra"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How many seasons does the series have?" }, options: { en: ["2", "12", "6"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "id-rec-bengawan-solo"
+    medium: "song"
+    title: { text: "Bengawan Solo" }
+    creator: ["id-gesang"]
+    year: 1940
+    level: "A2"
+    wikidata: "Q3235059"
+    briefing: { en: "A song in the kroncong style that describes the Solo River, the longest river on Java. It was the first song by an Indonesian in the Indonesian language to become widely popular in the country." }
+    questions:
+      - { id: "q1", prompt: { en: "In which musical style is the song written?" }, options: { en: ["Dangdut", "Kroncong", "Gamelan rock"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What does the song describe?" }, options: { en: ["The Solo River", "Mount Merapi", "The sea near Bali"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who wrote the song?" }, options: { en: ["Pramoedya Ananta Toer", "Rano Karno", "Gesang"] }, answer: 3 }
+    tags: ["unreviewed"]

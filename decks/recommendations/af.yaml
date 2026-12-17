@@ -1,0 +1,62 @@
+# Popular works of the Afrikaans-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-af"
+language: "af"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "af-rec-fiela-se-kind"
+    medium: "book"
+    title: { text: "Fiela se Kind" }
+    creator: ["af-dalene-matthee"]
+    year: 1985
+    level: "B2"
+    script: "latin"
+    wikidata: "Q5446857"
+    briefing: { en: "A South African novel by Dalene Matthee, published in 1985. It is one of her Forest Novels, which are set in and around the Knysna Forest. It was written in Afrikaans and later translated into many languages." }
+    questions:
+      - { id: "q1", prompt: { en: "In which year was the novel published?" }, options: { en: ["1985", "1938", "2004"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which language was it originally written?" }, options: { en: ["English", "Afrikaans", "Dutch"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Around which forest are the author's Forest Novels set?" }, options: { en: ["The Tsitsikamma Forest", "The Kruger Park", "The Knysna Forest"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "af-rec-triomf"
+    medium: "book"
+    title: { text: "Triomf" }
+    creator: ["af-marlene-van-niekerk"]
+    year: 1994
+    level: "C1"
+    script: "latin"
+    briefing: { en: "A satirical tragicomedy by Marlene van Niekerk, published in 1994. It explores the family, the shift in power after the end of Apartheid, and inequalities of race, gender and class." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of novel is Triomf?" }, options: { en: ["A satirical tragicomedy", "A detective story", "A children's book"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which political change is explored in the book?" }, options: { en: ["The founding of the Union", "The end of Apartheid", "The Great Trek"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it published?" }, options: { en: ["1954", "2004", "1994"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "af-rec-agaat"
+    medium: "book"
+    title: { text: "Agaat" }
+    creator: ["af-marlene-van-niekerk"]
+    year: 2004
+    level: "C1"
+    script: "latin"
+    briefing: { en: "A novel by the Afrikaans writer Marlene van Niekerk, published in 2004. It won the Hertzog prize and, like her earlier Triomf, explores family, race, gender and class after the end of Apartheid." }
+    questions:
+      - { id: "q1", prompt: { en: "Which prize did the novel win?" }, options: { en: ["The Hertzog prize", "The Nobel Prize", "The Booker Prize"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which language does the author write?" }, options: { en: ["Dutch", "Afrikaans", "Zulu"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which earlier novel by the same author is mentioned?" }, options: { en: ["Fiela se Kind", "Skoonheid", "Triomf"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "af-rec-die-stem-van-suid-afrika"
+    medium: "song"
+    title: { text: "Die Stem van Suid-Afrika" }
+    creator: ["af-cj-langenhoven"]
+    year: 1918
+    level: "B2"
+    wikidata: "Q537157"
+    briefing: { en: "A song that began as an Afrikaans poem written by C. J. Langenhoven in May 1918. The music was composed in 1921 by Marthinus Lourens de Villiers. It was the national anthem of South Africa for many years and is still part of the current anthem." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the words?" }, options: { en: ["C. J. Langenhoven", "Dalene Matthee", "Marthinus Lourens de Villiers"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who composed the music in 1921?" }, options: { en: ["Betty Steyn", "Marthinus Lourens de Villiers", "Marlene van Niekerk"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What was the song used as?" }, options: { en: ["A school hymn", "A radio jingle", "A national anthem"] }, answer: 3 }
+    tags: ["unreviewed"]

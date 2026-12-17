@@ -150,3 +150,5 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-7542 | verbs-4 | meaning | several dictionary senses; the gloss 'to close, to shut' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
 | uk-7625 | abstract-words | meaning | several dictionary senses; the gloss 'ghost (supernatural being)' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
 | uk-7627 | abstract-words | meaning | several dictionary senses; the gloss 'evil, wrong' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| course-wide | recommendations | meaning | Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
+| course-wide | recommendations | ipa | Ukrainian title and name ipa comes from tools/transcribe.py uk with the stress marked by the builder (not from a source); confirm stress | RECO-2 | 2026-12-17 |
