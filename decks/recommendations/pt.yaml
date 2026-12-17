@@ -1,0 +1,157 @@
+# Popular works of the Portuguese-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-pt"
+language: "pt"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "pt-rec-ensaio-sobre-a-cegueira"
+    medium: "book"
+    title: { text: "Ensaio sobre a Cegueira" }
+    creator: ["pt-jose-saramago"]
+    year: 1995
+    level: "C1"
+    script: "latin"
+    wikidata: "Q826428"
+    briefing: { en: "A novel in which an unexplained epidemic of blindness spreads to almost everyone in an unnamed city. It follows the breakdown of society through characters who are not given names." }
+    questions:
+      - { id: "q1", prompt: { en: "What spreads through the city?" }, options: { en: ["Blindness", "A fire", "A flood"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is true of the city and its characters?" }, options: { en: ["The city is unnamed and so are the characters", "The city is Lisbon and the characters are famous", "The city is Rio and the characters are sailors"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In which year did the novel come out?" }, options: { en: ["1982", "1995", "2004"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-memorial-do-convento"
+    medium: "book"
+    title: { text: "Memorial do Convento" }
+    creator: ["pt-jose-saramago"]
+    year: 1982
+    level: "C1"
+    script: "latin"
+    wikidata: "Q2510238"
+    briefing: { en: "A historical novel from 1982 that was Saramago's international breakthrough. It is known in English as Baltasar and Blimunda." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of book is it?" }, options: { en: ["A historical novel", "A book of poems", "A travel guide"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is its English title?" }, options: { en: ["Baltasar and Blimunda", "The Convent Memorial Book", "Blindness"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What did the novel mean for Saramago?" }, options: { en: ["His last work", "His first poem", "His international breakthrough"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-o-alquimista"
+    medium: "book"
+    title: { text: "O Alquimista" }
+    creator: ["pt-paulo-coelho"]
+    year: 1988
+    level: "B1"
+    script: "latin"
+    wikidata: "Q179021"
+    briefing: { en: "A novel first published in 1988 about Santiago, a shepherd boy who travels to the Egyptian pyramids after dreaming of a treasure there. It has been translated into more than 65 languages." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Santiago's job?" }, options: { en: ["Shepherd", "Sailor", "Teacher"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where does he travel after his dream?" }, options: { en: ["To Rio de Janeiro", "To the Egyptian pyramids", "To the Amazon"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it first published?" }, options: { en: ["1988", "1962", "2001"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-gabriela-cravo-e-canela"
+    medium: "book"
+    title: { text: "Gabriela, Cravo e Canela" }
+    creator: ["pt-jorge-amado"]
+    year: 1958
+    level: "B2"
+    script: "latin"
+    wikidata: "Q140050"
+    briefing: { en: "A Brazilian modernist novel published in 1958 and in English in 1962. It is widely thought to be one of the finest works of Jorge Amado, and a film of it was made in 1983." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the novel?" }, options: { en: ["Clarice Lispector", "Jorge Amado", "Paulo Coelho"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which two spices are in the title?" }, options: { en: ["Clove and cinnamon", "Pepper and ginger", "Salt and garlic"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In which year was the film made?" }, options: { en: ["1958", "2002", "1983"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-a-hora-da-estrela"
+    medium: "book"
+    title: { text: "A hora da estrela" }
+    creator: ["pt-clarice-lispector"]
+    year: 1977
+    level: "B2"
+    script: "latin"
+    wikidata: "Q7740489"
+    briefing: { en: "A short novel that Clarice Lispector published in 1977, shortly before she died. A 1985 film of it by Suzana Amaral won the Silver Bear for Best Actress at the Berlin festival." }
+    questions:
+      - { id: "q1", prompt: { en: "When did Lispector publish it?" }, options: { en: ["In 1977, shortly before her death", "In 1943, as her first novel", "In 1999, long after her death"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who made the 1985 film?" }, options: { en: ["Walter Salles", "Bruno Barreto", "Suzana Amaral"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which prize did the film win in Berlin?" }, options: { en: ["The Silver Bear for Best Actress", "The Golden Bear", "The Jury Prize"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-cidade-de-deus"
+    medium: "film"
+    title: { text: "Cidade de Deus" }
+    creator: ["pt-fernando-meirelles", "pt-katia-lund"]
+    year: 2002
+    level: "B2"
+    wikidata: "Q220741"
+    briefing: { en: "A 2002 Brazilian crime film about the rise of organised crime in a suburb of Rio de Janeiro from the late 1960s to the early 1980s. Most of the actors were real residents of favelas." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city is the story set?" }, options: { en: ["São Paulo", "Rio de Janeiro", "Lisbon"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Whose 1997 novel is the screenplay based on?" }, options: { en: ["Paulo Lins", "Jorge Amado", "Paulo Coelho"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who were most of the actors?" }, options: { en: ["Real favela residents", "Famous European stars", "Trained opera singers"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-central-do-brasil"
+    medium: "film"
+    title: { text: "Central do Brasil" }
+    creator: ["pt-walter-salles"]
+    year: 1998
+    level: "B1"
+    wikidata: "Q1054036"
+    briefing: { en: "A 1998 Brazilian road drama about a young boy and a jaded middle-aged woman who become friends. It won the Golden Bear at the Berlin festival and was nominated for an Oscar." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of film is it?" }, options: { en: ["A road drama", "A science fiction film", "A musical comedy"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who become friends in the story?" }, options: { en: ["Two old sailors", "A young boy and a jaded middle-aged woman", "A prince and a farmer"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did it win at the Berlin festival?" }, options: { en: ["The Silver Bear", "The Palme d'Or", "The Golden Bear"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-tropa-de-elite"
+    medium: "film"
+    title: { text: "Tropa de Elite" }
+    creator: ["pt-jose-padilha"]
+    year: 2007
+    level: "B2"
+    wikidata: "Q282781"
+    briefing: { en: "A 2007 Brazilian crime film about Captain Roberto Nascimento, who leads a crackdown on Rio de Janeiro favelas before the Pope's visit in 1997. It was José Padilha's first narrative feature." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Captain Nascimento's unit?" }, options: { en: ["The Brazilian Navy", "The Battalion of Special Police Operations", "A private bank"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Before which event does the crackdown happen?" }, options: { en: ["The 1997 visit of Pope John Paul II", "The 2014 World Cup", "A national election"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which prize did it win at the Berlin festival in 2008?" }, options: { en: ["The Golden Bear", "The Silver Bear", "The Grand Prix"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-dona-flor-e-seus-dois-maridos"
+    medium: "film"
+    title: { text: "Dona Flor e Seus Dois Maridos" }
+    creator: ["pt-bruno-barreto"]
+    year: 1976
+    level: "B2"
+    wikidata: "Q2200689"
+    briefing: { en: "A 1976 Brazilian comedy directed by Bruno Barreto, based on a novel by Jorge Amado. When it came out, it became the most successful film in Brazilian history." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose novel is the film based on?" }, options: { en: ["José Saramago", "Clarice Lispector", "Jorge Amado"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "In which place and time is it set?" }, options: { en: ["Bahia in the 1940s", "Lisbon in the 1700s", "Rio in the 1990s"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What did it become on its first release?" }, options: { en: ["The most successful film in Brazilian history", "A film that was never shown", "A silent film"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-garota-de-ipanema"
+    medium: "song"
+    title: { text: "Garota de Ipanema" }
+    creator: ["pt-antonio-carlos-jobim", "pt-vinicius-de-moraes"]
+    year: 1962
+    level: "B1"
+    wikidata: "Q830576"
+    briefing: { en: "A bossa nova and jazz song written in 1962, with music by Antônio Carlos Jobim and Portuguese lyrics by Vinícius de Moraes. The recording by Stan Getz with Astrud Gilberto made it a hit around the world." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the Portuguese lyrics?" }, options: { en: ["Paulo Coelho", "Vinícius de Moraes", "Maurício de Sousa"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What kind of music is it?" }, options: { en: ["Bossa nova", "Heavy metal", "Opera"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which Grammy did the song win in 1965?" }, options: { en: ["Record of the Year", "Best Opera Recording", "Album of the Year for 1980"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "pt-rec-turma-da-monica"
+    medium: "comic"
+    title: { text: "Turma da Mônica" }
+    creator: ["pt-mauricio-de-sousa"]
+    year: 1959
+    level: "A2"
+    wikidata: "Q938975"
+    briefing: { en: "A Brazilian comic book series and media franchise created by Mauricio de Sousa. It began in 1959 as a newspaper comic strip, and it is set in a fictional district of São Paulo." }
+    questions:
+      - { id: "q1", prompt: { en: "Who created it?" }, options: { en: ["Jorge Amado", "Walter Salles", "Mauricio de Sousa"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "In which city is the fictional district?" }, options: { en: ["São Paulo", "Lisbon", "Salvador"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In which newspaper did the first strip appear in 1959?" }, options: { en: ["Diário de Notícias", "Folha da Manhã", "O Globo"] }, answer: 2 }
+    tags: ["unreviewed"]
