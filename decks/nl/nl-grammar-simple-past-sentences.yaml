@@ -56,7 +56,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10336348" }
-    bases: [{ word: "De", ref: "nl-0820" }, { word: "hond", ref: "nl-3738" }, { word: "rende", ref: "nl-2416" }, { word: "weg", ref: "nl-3004" }]
+    bases: [{ word: "De", ref: "nl-0820" }, { word: "hond", ref: "nl-3738" }, { word: "rende", ref: "nl-2416" }, { word: "weg", base: "weg" }]
   - id: "nl-6947"
     target: "Mijn vader kwam thuis."
     ipa: "mɛin ˈvaːdər kʋɑm tœys"
@@ -86,7 +86,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10756798" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "kocht", ref: "nl-1822" }, { word: "zijn", ref: "nl-0837" }, { word: "riem", ref: "nl-3612" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "kocht", ref: "nl-1822" }, { word: "zijn", base: "zijn" }, { word: "riem", ref: "nl-3612" }]
   - id: "nl-6950"
     target: "De beer dronk bier."
     ipa: "də beːr drɔŋk bir"
@@ -196,7 +196,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10089505" }
-    bases: [{ word: "Dat", ref: "nl-0833" }, { word: "was", ref: "nl-5390" }, { word: "een", ref: "nl-0109" }, { word: "goed", ref: "nl-0124" }, { word: "antwoord", ref: "nl-5564" }]
+    bases: [{ word: "Dat", ref: "nl-0833" }, { word: "was", ref: "nl-0837" }, { word: "een", ref: "nl-0109" }, { word: "goed", ref: "nl-0124" }, { word: "antwoord", ref: "nl-5564" }]
   - id: "nl-6961"
     target: "Er waren niet veel mannen."
     ipa: "ɛr ˈʋaːrən nit veːl ˈmɑnən"
@@ -206,7 +206,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10320476" }
-    bases: [{ word: "Er", ref: "nl-1423" }, { word: "waren", ref: "nl-0836" }, { word: "niet", ref: "nl-0834" }, { word: "veel", ref: "nl-1906" }, { word: "mannen", ref: "nl-1512" }]
+    bases: [{ word: "Er", ref: "nl-1423" }, { word: "waren", ref: "nl-0837" }, { word: "niet", ref: "nl-0834" }, { word: "veel", ref: "nl-1906" }, { word: "mannen", ref: "nl-1512" }]
   - id: "nl-6962"
     target: "Het was gisteren niet koud."
     ipa: "ɦɛt ʋɑs ˈɣɪstərən nit kɑut"
@@ -216,7 +216,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10641749" }
-    bases: [{ word: "Het", ref: "nl-0829" }, { word: "was", ref: "nl-5390" }, { word: "gisteren", ref: "nl-1914" }, { word: "niet", ref: "nl-0834" }, { word: "koud", ref: "nl-2120" }]
+    bases: [{ word: "Het", ref: "nl-0829" }, { word: "was", ref: "nl-0837" }, { word: "gisteren", ref: "nl-1914" }, { word: "niet", ref: "nl-0834" }, { word: "koud", ref: "nl-2120" }]
   - id: "nl-6963"
     target: "Ik had veel te doen."
     ipa: "ɪk ɦɑt veːl tə dun"
@@ -226,4 +226,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10731638" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "had", ref: "nl-0838" }, { word: "veel", ref: "nl-1906" }, { word: "te", ref: "nl-1905" }, { word: "doen", ref: "nl-1843" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "had", ref: "nl-0838" }, { word: "veel", ref: "nl-1906" }, { word: "te", base: "te" }, { word: "doen", ref: "nl-1843" }]

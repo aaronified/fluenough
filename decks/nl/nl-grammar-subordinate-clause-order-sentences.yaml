@@ -66,7 +66,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1139308" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "denk", ref: "nl-1811" }, { word: "dat", ref: "nl-0833" }, { word: "het", ref: "nl-0829" }, { word: "waar", ref: "nl-0836" }, { word: "is", ref: "nl-0837" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "denk", ref: "nl-1811" }, { word: "dat", ref: "nl-0833" }, { word: "het", ref: "nl-0829" }, { word: "waar", base: "waar" }, { word: "is", ref: "nl-0837" }]
   - id: "nl-7036"
     target: "Als ik moe ben, ga ik naar bed."
     ipa: "ɑls ɪk mu bɛn ɣaː ɪk naːr bɛt"
@@ -86,7 +86,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/791805" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "hem", ref: "nl-1404" }, { word: "leren", ref: "nl-1830" }, { word: "kennen", ref: "nl-2431" }, { word: "toen", ref: "nl-1948" }, { word: "student", ref: "nl-5271" }, { word: "was", ref: "nl-5390" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "hem", ref: "nl-1404" }, { word: "leren", ref: "nl-1830" }, { word: "kennen", ref: "nl-2431" }, { word: "toen", base: "toen" }, { word: "student", ref: "nl-5271" }, { word: "was", ref: "nl-0837" }]
   - id: "nl-7038"
     target: "Ik rookte toen ik jong was."
     ipa: "ɪk ˈroːktə tun ɪk jɔŋ ʋɑs"
@@ -96,7 +96,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1111254" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "rookte", ref: "nl-5551" }, { word: "toen", ref: "nl-1948" }, { word: "jong", ref: "nl-2110" }, { word: "was", ref: "nl-5390" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "rookte", ref: "nl-5551" }, { word: "toen", base: "toen" }, { word: "jong", ref: "nl-2110" }, { word: "was", ref: "nl-0837" }]
   - id: "nl-7039"
     target: "Ik luister graag naar muziek terwijl ik werk."
     ipa: "ɪk ˈlœystər ɣraːx naːr myˈzik ˈtɛrʋɛil ɪk ʋɛrk"
@@ -126,7 +126,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9631862" }
-    bases: [{ word: "Hoewel", base: "hoewel" }, { word: "ze", ref: "nl-0108" }, { word: "arm", ref: "nl-3209" }, { word: "is", ref: "nl-0837" }, { word: "gelukkig", ref: "nl-2135" }]
+    bases: [{ word: "Hoewel", base: "hoewel" }, { word: "ze", ref: "nl-0108" }, { word: "arm", base: "arm" }, { word: "is", ref: "nl-0837" }, { word: "gelukkig", ref: "nl-2135" }]
   - id: "nl-7042"
     target: "Hoewel hij heel oud is, is hij sterk."
     ipa: "ˈɦuʋəl ɦɛi ɦeːl ɑut ɪs ɪs ɦɛi stɛrk"
@@ -186,7 +186,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7681056" }
-    bases: [{ word: "Ga", ref: "nl-0841" }, { word: "rechtdoor", ref: "nl-3000" }, { word: "tot", base: "tot" }, { word: "je", ref: "nl-0831" }, { word: "bij", ref: "nl-3718" }, { word: "de", ref: "nl-0820" }, { word: "kerk", ref: "nl-3308" }, { word: "bent", ref: "nl-0837" }]
+    bases: [{ word: "Ga", ref: "nl-0841" }, { word: "rechtdoor", ref: "nl-3000" }, { word: "tot", base: "tot" }, { word: "je", ref: "nl-0831" }, { word: "bij", ref: "nl-2317" }, { word: "de", ref: "nl-0820" }, { word: "kerk", ref: "nl-3308" }, { word: "bent", ref: "nl-0837" }]
   - id: "nl-7048"
     target: "Ik blijf hier tot je terugkomt."
     ipa: "ɪk blɛif ɦir tɔt jə ˈteːrʏxkɔmt"

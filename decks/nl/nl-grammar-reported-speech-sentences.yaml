@@ -66,7 +66,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8302279" }
-    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "zeggen", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "niets", ref: "nl-1414" }, { word: "te", ref: "nl-1905" }, { word: "doen", ref: "nl-1843" }, { word: "hebben", ref: "nl-0838" }]
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "zeggen", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "niets", ref: "nl-1414" }, { word: "te", base: "te" }, { word: "doen", ref: "nl-1843" }, { word: "hebben", ref: "nl-0838" }]
   - id: "nl-7092"
     target: "Zeg hem dat ik ziek ben."
     ipa: "zɛx ɦɛm dɑt ɪk zik bɛn"
@@ -86,7 +86,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1490846" }
-    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "waarom", ref: "nl-1301" }, { word: "ik", ref: "nl-0103" }, { word: "lachte", ref: "nl-5912" }]
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1808" }, { word: "me", ref: "nl-1402" }, { word: "waarom", ref: "nl-1301" }, { word: "ik", ref: "nl-0103" }, { word: "lachte", ref: "nl-5912" }]
   - id: "nl-7094"
     target: "Hij vroeg me wie ik was."
     ipa: "ɦɛi vrux mə ʋi ɪk ʋɑs"
@@ -96,7 +96,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8368937" }
-    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "wie", ref: "nl-1300" }, { word: "ik", ref: "nl-0103" }, { word: "was", ref: "nl-5390" }]
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1808" }, { word: "me", ref: "nl-1402" }, { word: "wie", ref: "nl-1300" }, { word: "ik", ref: "nl-0103" }, { word: "was", ref: "nl-0837" }]
   - id: "nl-7095"
     target: "Ik vroeg hem of hij haar kende."
     ipa: "ɪk vrux ɦɛm ɔf ɦɛi ɦaːr ˈkɛndə"
@@ -106,7 +106,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11593661" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "vroeg", ref: "nl-1940" }, { word: "hem", ref: "nl-1404" }, { word: "of", ref: "nl-0823" }, { word: "hij", ref: "nl-0105" }, { word: "haar", ref: "nl-1405" }, { word: "kende", ref: "nl-2431" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "vroeg", ref: "nl-1808" }, { word: "hem", ref: "nl-1404" }, { word: "of", base: "of" }, { word: "hij", ref: "nl-0105" }, { word: "haar", ref: "nl-1405" }, { word: "kende", ref: "nl-2431" }]
   - id: "nl-7096"
     target: "Hij vroeg me of ik wilde dansen."
     ipa: "ɦɛi vrux mə ɔf ɪk ˈʋɪldə ˈdɑnsən"
@@ -116,7 +116,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11889441" }
-    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "of", ref: "nl-0823" }, { word: "ik", ref: "nl-0103" }, { word: "wilde", ref: "nl-5693" }, { word: "dansen", ref: "nl-2414" }]
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1808" }, { word: "me", ref: "nl-1402" }, { word: "of", base: "of" }, { word: "ik", ref: "nl-0103" }, { word: "wilde", ref: "nl-1813" }, { word: "dansen", ref: "nl-2414" }]
   - id: "nl-7097"
     target: "Hij vroeg me of ik Engels kon spreken."
     ipa: "ɦɛi vrux mə ɔf ɪk ˈɛŋəls kɔn ˈspreːkən"
@@ -126,7 +126,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9256345" }
-    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "of", ref: "nl-0823" }, { word: "ik", ref: "nl-0103" }, { word: "Engels", base: "Engels" }, { word: "kon", ref: "nl-5469" }, { word: "spreken", ref: "nl-5474" }]
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1808" }, { word: "me", ref: "nl-1402" }, { word: "of", base: "of" }, { word: "ik", ref: "nl-0103" }, { word: "Engels", base: "Engels" }, { word: "kon", ref: "nl-5469" }, { word: "spreken", ref: "nl-5474" }]
   - id: "nl-7098"
     target: "Ze vroeg hoe het met zijn vader ging."
     ipa: "zə vrux ɦu ɦɛt mɛt zɛin ˈvaːdər ɣɪŋ"
@@ -136,7 +136,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1478955" }
-    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "vroeg", ref: "nl-1940" }, { word: "hoe", base: "hoe" }, { word: "het", ref: "nl-0829" }, { word: "met", ref: "nl-0835" }, { word: "zijn", ref: "nl-0837" }, { word: "vader", ref: "nl-0120" }, { word: "ging", ref: "nl-0841" }]
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "vroeg", ref: "nl-1808" }, { word: "hoe", base: "hoe" }, { word: "het", ref: "nl-0829" }, { word: "met", ref: "nl-0835" }, { word: "zijn", base: "zijn" }, { word: "vader", ref: "nl-0120" }, { word: "ging", ref: "nl-0841" }]
   - id: "nl-7099"
     target: "Ze vroeg me of ik haar adres kende."
     ipa: "zə vrux mə ɔf ɪk ɦaːr aːˈdrɛs ˈkɛndə"
@@ -146,7 +146,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3832436" }
-    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "of", ref: "nl-0823" }, { word: "ik", ref: "nl-0103" }, { word: "haar", ref: "nl-1405" }, { word: "adres", ref: "nl-3008" }, { word: "kende", ref: "nl-2431" }]
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "vroeg", ref: "nl-1808" }, { word: "me", ref: "nl-1402" }, { word: "of", base: "of" }, { word: "ik", ref: "nl-0103" }, { word: "haar", ref: "nl-1405" }, { word: "adres", ref: "nl-3008" }, { word: "kende", ref: "nl-2431" }]
   - id: "nl-7100"
     target: "Ze weet dat je het weet."
     ipa: "zə ʋeːt dɑt jə ɦɛt ʋeːt"
@@ -166,7 +166,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5460675" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "horen", ref: "nl-1804" }, { word: "zeggen", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "je", ref: "nl-0831" }, { word: "geen", ref: "nl-2017" }, { word: "vlees", ref: "nl-2705" }, { word: "at", ref: "nl-0122" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "horen", ref: "nl-1804" }, { word: "zeggen", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "je", ref: "nl-0831" }, { word: "geen", ref: "nl-2017" }, { word: "vlees", ref: "nl-2705" }, { word: "at", base: "eten" }]
   - id: "nl-7102"
     target: "Ik weet waar je woont."
     ipa: "ɪk ʋeːt ʋaːr jə ʋoːnt"

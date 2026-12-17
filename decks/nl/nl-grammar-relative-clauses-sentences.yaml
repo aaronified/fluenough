@@ -16,7 +16,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/656469" }
-    bases: [{ word: "Dat", ref: "nl-0833" }, { word: "is", ref: "nl-0837" }, { word: "de", ref: "nl-0820" }, { word: "vrouw", ref: "nl-1513" }, { word: "die", ref: "nl-1411" }, { word: "u", ref: "nl-1405" }, { word: "wil", ref: "nl-1813" }, { word: "zien", ref: "nl-1802" }]
+    bases: [{ word: "Dat", ref: "nl-0833" }, { word: "is", ref: "nl-0837" }, { word: "de", ref: "nl-0820" }, { word: "vrouw", ref: "nl-1513" }, { word: "die", ref: "nl-1411" }, { word: "u", base: "u" }, { word: "wil", ref: "nl-1813" }, { word: "zien", ref: "nl-1802" }]
   - id: "nl-7052"
     target: "Er is een vrouw die je wil zien."
     ipa: "ɛr ɪs ən vrɑu di jə ʋɪl zin"
@@ -66,7 +66,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13209783" }
-    bases: [{ word: "Blijf", ref: "nl-2401" }, { word: "weg", ref: "nl-3004" }, { word: "van", ref: "nl-0827" }, { word: "mensen", base: "mens" }, { word: "die", ref: "nl-1411" }, { word: "ziek", ref: "nl-2114" }, { word: "zijn", ref: "nl-0837" }]
+    bases: [{ word: "Blijf", ref: "nl-2401" }, { word: "weg", base: "weg" }, { word: "van", ref: "nl-0827" }, { word: "mensen", base: "mens" }, { word: "die", ref: "nl-1411" }, { word: "ziek", ref: "nl-2114" }, { word: "zijn", ref: "nl-0837" }]
   - id: "nl-7057"
     target: "Ik lees een boek dat interessant is."
     ipa: "ɪk leːs ən buk dɑt ˌɪntərɛˈsɑnt ɪs"
@@ -166,7 +166,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4460746" }
-    bases: [{ word: "Het", ref: "nl-0829" }, { word: "huis", ref: "nl-0123" }, { word: "waar", ref: "nl-0836" }, { word: "ik", ref: "nl-0103" }, { word: "woon", ref: "nl-1700" }, { word: "is", ref: "nl-0837" }, { word: "van", ref: "nl-0827" }, { word: "mijn", ref: "nl-0830" }, { word: "ouders", ref: "nl-1707" }]
+    bases: [{ word: "Het", ref: "nl-0829" }, { word: "huis", ref: "nl-0123" }, { word: "waar", ref: "nl-0836" }, { word: "ik", ref: "nl-0103" }, { word: "woon", ref: "nl-1700" }, { word: "is", ref: "nl-0837" }, { word: "van", ref: "nl-0827" }, { word: "mijn", ref: "nl-0830" }, { word: "ouders", ref: "nl-1523" }]
   - id: "nl-7067"
     target: "Dit is het ziekenhuis waarin ik ben geboren."
     ipa: "dɪt ɪs ɦɛt ˈzikənɦœys ˈʋaːrɪn ɪk bɛn ɣəˈboːrən"
@@ -176,7 +176,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1372100" }
-    bases: [{ word: "Dit", ref: "nl-0832" }, { word: "is", ref: "nl-0837" }, { word: "het", ref: "nl-0829" }, { word: "ziekenhuis", ref: "nl-3300" }, { word: "waarin", ref: "nl-0825" }, { word: "ik", ref: "nl-0103" }, { word: "ben", ref: "nl-0837" }, { word: "geboren", ref: "nl-1701" }]
+    bases: [{ word: "Dit", ref: "nl-0832" }, { word: "is", ref: "nl-0837" }, { word: "het", ref: "nl-0829" }, { word: "ziekenhuis", ref: "nl-3300" }, { word: "waarin", base: "waarin" }, { word: "ik", ref: "nl-0103" }, { word: "ben", ref: "nl-0837" }, { word: "geboren", ref: "nl-1701" }]
   - id: "nl-7068"
     target: "Er is niets dat je voor hem kan doen."
     ipa: "ɛr ɪs nits dɑt jə voːr ɦɛm kɑn dun"

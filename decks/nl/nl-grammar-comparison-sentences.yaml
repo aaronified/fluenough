@@ -16,7 +16,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1329315" }
-    bases: [{ word: "Jij", ref: "nl-0104" }, { word: "bent", ref: "nl-0837" }, { word: "groter", ref: "nl-0125" }, { word: "dan", ref: "nl-1932" }, { word: "ik", ref: "nl-0103" }]
+    bases: [{ word: "Jij", ref: "nl-0104" }, { word: "bent", ref: "nl-0837" }, { word: "groter", ref: "nl-0125" }, { word: "dan", base: "dan" }, { word: "ik", ref: "nl-0103" }]
   - id: "nl-6987"
     target: "Ze is kleiner dan ik."
     ipa: "zə ɪs ˈklɛinər dɑn ɪk"
@@ -26,7 +26,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1399835" }
-    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "is", ref: "nl-0837" }, { word: "kleiner", ref: "nl-0126" }, { word: "dan", ref: "nl-1932" }, { word: "ik", ref: "nl-0103" }]
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "is", ref: "nl-0837" }, { word: "kleiner", ref: "nl-0126" }, { word: "dan", base: "dan" }, { word: "ik", ref: "nl-0103" }]
   - id: "nl-6988"
     target: "Water is zwaarder dan ijs."
     ipa: "ˈʋaːtər ɪs ˈzʋaːrdər dɑn ɛis"
@@ -36,7 +36,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11004784" }
-    bases: [{ word: "Water", ref: "nl-0121" }, { word: "is", ref: "nl-0837" }, { word: "zwaarder", ref: "nl-2108" }, { word: "dan", ref: "nl-1932" }, { word: "ijs", ref: "nl-2747" }]
+    bases: [{ word: "Water", ref: "nl-0121" }, { word: "is", ref: "nl-0837" }, { word: "zwaarder", ref: "nl-2108" }, { word: "dan", base: "dan" }, { word: "ijs", ref: "nl-2747" }]
   - id: "nl-6989"
     target: "IJs is lichter dan water."
     ipa: "ɛis ɪs ˈlɪxtər dɑn ˈʋaːtər"
@@ -46,7 +46,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11004747" }
-    bases: [{ word: "IJs", ref: "nl-2747" }, { word: "is", ref: "nl-0837" }, { word: "lichter", ref: "nl-2109" }, { word: "dan", ref: "nl-1932" }, { word: "water", ref: "nl-0121" }]
+    bases: [{ word: "IJs", ref: "nl-2747" }, { word: "is", ref: "nl-0837" }, { word: "lichter", ref: "nl-2109" }, { word: "dan", base: "dan" }, { word: "water", ref: "nl-0121" }]
   - id: "nl-6990"
     target: "Bloed is dikker dan water."
     ipa: "blut ɪs ˈdɪkər dɑn ˈʋaːtər"
@@ -56,7 +56,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3124588" }
-    bases: [{ word: "Bloed", ref: "nl-3221" }, { word: "is", ref: "nl-0837" }, { word: "dikker", ref: "nl-2106" }, { word: "dan", ref: "nl-1932" }, { word: "water", ref: "nl-0121" }]
+    bases: [{ word: "Bloed", ref: "nl-3221" }, { word: "is", ref: "nl-0837" }, { word: "dikker", ref: "nl-2106" }, { word: "dan", base: "dan" }, { word: "water", ref: "nl-0121" }]
   - id: "nl-6991"
     target: "Je bent jonger dan ik."
     ipa: "jə bɛnt ˈjɔŋər dɑn ɪk"
@@ -66,7 +66,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13360556" }
-    bases: [{ word: "Je", ref: "nl-0831" }, { word: "bent", ref: "nl-0837" }, { word: "jonger", ref: "nl-2110" }, { word: "dan", ref: "nl-1932" }, { word: "ik", ref: "nl-0103" }]
+    bases: [{ word: "Je", ref: "nl-0831" }, { word: "bent", ref: "nl-0837" }, { word: "jonger", ref: "nl-2110" }, { word: "dan", base: "dan" }, { word: "ik", ref: "nl-0103" }]
   - id: "nl-6992"
     target: "Ik ben beter dan jij."
     ipa: "ɪk bɛn ˈbeːtər dɑn jɛi"
@@ -76,7 +76,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12809626" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "ben", ref: "nl-0837" }, { word: "beter", ref: "nl-0124" }, { word: "dan", ref: "nl-1932" }, { word: "jij", ref: "nl-0104" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "ben", ref: "nl-0837" }, { word: "beter", ref: "nl-0124" }, { word: "dan", base: "dan" }, { word: "jij", ref: "nl-0104" }]
   - id: "nl-6993"
     target: "Iets is beter dan niets."
     ipa: "its ɪs ˈbeːtər dɑn nits"
@@ -86,7 +86,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/462349" }
-    bases: [{ word: "Iets", ref: "nl-1415" }, { word: "is", ref: "nl-0837" }, { word: "beter", ref: "nl-0124" }, { word: "dan", ref: "nl-1932" }, { word: "niets", ref: "nl-1414" }]
+    bases: [{ word: "Iets", ref: "nl-1415" }, { word: "is", ref: "nl-0837" }, { word: "beter", ref: "nl-0124" }, { word: "dan", base: "dan" }, { word: "niets", ref: "nl-1414" }]
   - id: "nl-6994"
     target: "Het is vandaag minder koud dan gisteren."
     ipa: "ɦɛt ɪs vɑnˈdaːx ˈmɪndər kɑut dɑn ˈɣɪstərən"
@@ -96,7 +96,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/801550" }
-    bases: [{ word: "Het", ref: "nl-0829" }, { word: "is", ref: "nl-0837" }, { word: "vandaag", ref: "nl-1912" }, { word: "minder", ref: "nl-1907" }, { word: "koud", ref: "nl-2120" }, { word: "dan", ref: "nl-1932" }, { word: "gisteren", ref: "nl-1914" }]
+    bases: [{ word: "Het", ref: "nl-0829" }, { word: "is", ref: "nl-0837" }, { word: "vandaag", ref: "nl-1912" }, { word: "minder", ref: "nl-1907" }, { word: "koud", ref: "nl-2120" }, { word: "dan", base: "dan" }, { word: "gisteren", ref: "nl-1914" }]
   - id: "nl-6995"
     target: "Hij heeft meer geld dan ik."
     ipa: "ɦɛi ɦeːft meːr ɣɛlt dɑn ɪk"
@@ -106,7 +106,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/451288" }
-    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "heeft", ref: "nl-0838" }, { word: "meer", ref: "nl-5642" }, { word: "geld", ref: "nl-2814" }, { word: "dan", ref: "nl-1932" }, { word: "ik", ref: "nl-0103" }]
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "heeft", ref: "nl-0838" }, { word: "meer", base: "meer" }, { word: "geld", ref: "nl-2814" }, { word: "dan", base: "dan" }, { word: "ik", ref: "nl-0103" }]
   - id: "nl-6996"
     target: "Ik drink meer koffie dan water."
     ipa: "ɪk drɪŋk meːr ˈkɔfi dɑn ˈʋaːtər"
@@ -116,7 +116,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12332820" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "drink", ref: "nl-1816" }, { word: "meer", ref: "nl-5642" }, { word: "koffie", ref: "nl-2731" }, { word: "dan", ref: "nl-1932" }, { word: "water", ref: "nl-0121" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "drink", ref: "nl-1816" }, { word: "meer", base: "meer" }, { word: "koffie", ref: "nl-2731" }, { word: "dan", base: "dan" }, { word: "water", ref: "nl-0121" }]
   - id: "nl-6997"
     target: "Hij is zo groot als ik."
     ipa: "ɦɛi ɪs zoː ɣroːt ɑls ɪk"
@@ -226,7 +226,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10320449" }
-    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "liever", ref: "nl-5724" }, { word: "ijs", ref: "nl-2747" }]
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "liever", base: "liever" }, { word: "ijs", ref: "nl-2747" }]
   - id: "nl-7008"
     target: "Hij heeft liever koffie dan thee."
     ipa: "ɦɛi ɦeːft ˈlivər ˈkɔfi dɑn teː"
@@ -236,4 +236,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12334429" }
-    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "heeft", ref: "nl-0838" }, { word: "liever", ref: "nl-5724" }, { word: "koffie", ref: "nl-2731" }, { word: "dan", ref: "nl-1932" }, { word: "thee", ref: "nl-2732" }]
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "heeft", ref: "nl-0838" }, { word: "liever", base: "liever" }, { word: "koffie", ref: "nl-2731" }, { word: "dan", base: "dan" }, { word: "thee", ref: "nl-2732" }]
