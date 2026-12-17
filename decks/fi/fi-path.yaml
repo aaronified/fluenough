@@ -30,7 +30,9 @@ alphabet: []
 units:
   - decks: ["fi-phrasebook", "fi-first-words", "*"]
     words: 10
-  - planned: { id: "fi-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["fi-grammar-sound-differences"]
+    words: 0
+    grammar: ["sound-differences"]
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Finnish showing sound differences" } }
     reading_passages:
@@ -83,7 +85,9 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Finnish on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Finnish on the theme quantities" } }
-  - planned: { id: "fi-grammar-suffix-logic", grammar: ["suffix-logic"] }
+  - decks: ["fi-grammar-suffix-logic"]
+    words: 0
+    grammar: ["suffix-logic"]
     listening_passages:
       - { id: "grammar-suffix-logic-heard", text: { "en": "A short spoken passage in Finnish showing suffix logic" } }
     reading_passages:
@@ -106,7 +110,9 @@ units:
       - { id: "location-heard", text: { "en": "A short spoken passage in Finnish on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Finnish on the theme location" } }
-  - planned: { id: "fi-grammar-vowel-harmony", grammar: ["vowel-harmony"] }
+  - decks: ["fi-grammar-vowel-harmony"]
+    words: 0
+    grammar: ["vowel-harmony"]
     listening_passages:
       - { id: "grammar-vowel-harmony-heard", text: { "en": "A short spoken passage in Finnish showing vowel harmony" } }
     reading_passages:
@@ -135,7 +141,9 @@ units:
       - { id: "food-heard", text: { "en": "A short spoken passage in Finnish on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Finnish on the theme food" } }
-  - planned: { id: "fi-grammar-present", grammar: ["present-tense"] }
+  - decks: ["fi-grammar-present-tense"]
+    words: 0
+    grammar: ["present-tense"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Finnish showing present tense" } }
     reading_passages:
@@ -157,7 +165,9 @@ units:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Finnish on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Finnish on the theme directions" } }
-  - planned: { id: "fi-grammar-possessive", grammar: ["possessive-suffixes"] }
+  - decks: ["fi-grammar-possessive-suffixes"]
+    words: 0
+    grammar: ["possessive-suffixes"]
     listening_passages:
       - { id: "grammar-possessive-heard", text: { "en": "A short spoken passage in Finnish showing possessive suffixes" } }
     reading_passages:
@@ -186,7 +196,9 @@ units:
       - { id: "things-heard", text: { "en": "A short spoken passage in Finnish on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Finnish on the theme things" } }
-  - planned: { id: "fi-grammar-consonant-gradation", grammar: ["consonant-gradation"] }
+  - decks: ["fi-grammar-consonant-gradation", "fi-grammar-consonant-gradation-verbs"]
+    words: 0
+    grammar: ["consonant-gradation", "consonant-gradation-verbs"]
     listening_passages:
       - { id: "grammar-consonant-gradation-heard", text: { "en": "A short spoken passage in Finnish showing consonant gradation" } }
     reading_passages:

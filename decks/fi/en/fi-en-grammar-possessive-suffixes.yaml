@@ -1,0 +1,34 @@
+schema: 1
+id: "fi-en-grammar-possessive-suffixes"
+kind: "layer"
+core: "fi-grammar-possessive-suffixes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Finnish possessive suffixes"
+license: "CC-BY-SA-4.0"
+description: "The endings that say whose a thing is: taloni (my house), talosi, talonsa, talomme, talonne. Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Finnish possessive suffixes"
+  slot_name: "owner"
+  slots:
+    "my": "my (-ni)"
+    "your": "your, one person (-si)"
+    "his, her": "his, her, its (-nsa/-nsä)"
+    "our": "our (-mme)"
+    "your (plural)": "your, several people (-nne)"
+  entries:
+    "talo": "house"
+    "koti": "home"
+    "kirja": "book"
+    "auto": "car"
+    "aiti": "mother"
+    "isa": "father"
+    "veli": "brother"
+    "sisko": "sister"
+    "ystava": "friend"
+    "nimi": "name"
+    "kasi": "hand; arm"
+    "silma": "eye"
+    "koira": "dog"
+    "perhe": "family"
+  notes: "Finnish can say whose a thing is with a suffix on the noun: talo is a house, taloni is my house, talosi your house, talonsa his or her house, talomme our house, talonne your house (several people). The same endings follow the case ending in longer forms (talossani, in my house). The nominative forms are shown here, copied from Wiktionary's declension tables."
