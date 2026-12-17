@@ -1,0 +1,37 @@
+# How Pashto compares: the preposition تر (tər), than, before the thing compared with, and تر ټولو (tər ṭolo), than all, for the superlative.
+# Rule: English Wikipedia, Pashto grammar (Adpositions: the preposition تر is used in comparative and superlative constructions). Gloss of ډېر: English Wiktionary. The one example is a Tatoeba pair.
+schema: 1
+id: "ps-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", rtl: true, tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rule: English Wikipedia, Pashto grammar (CC BY-SA 4.0), Adpositions. Gloss: English Wiktionary (Pashto entries, kaikki.org dump of 2026-12-17, CC BY-SA 4.0). Example from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17: sentence #4269825."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "تر"
+      key: "tar"
+      reading: "tər"
+      ipa: "tər"
+      forms:
+        "marker": "تر"
+        "example": "د خلیفه برج د نړۍ تر ټولو هسکه ودانۍ ده."
+      readings:
+        "marker": "tər"
+        "example": "də xalīfa braj də nəṛəy tər ṭolo haska wədānəy da."
+      ipas:
+        "marker": "tər"
+        "example": "də xalifa bradʒ də nəɽəj tər ʈolo haska wədɑnəj da"
+    - lemma: "ډېر"
+      key: "der"
+      reading: "ḍér"
+      ipa: "ɖer"
+      forms:
+        "marker": "ډېر"
+        "example": null
+      readings:
+        "marker": "ḍér"
+      ipas:
+        "marker": "ɖer"

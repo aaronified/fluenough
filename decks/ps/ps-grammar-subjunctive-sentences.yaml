@@ -1,0 +1,19 @@
+# The subjunctive in a sentence. Real Tatoeba pairs only; nothing here is composed.
+schema: 1
+id: "ps-grammar-subjunctive-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", rtl: true, tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Pashto sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Pashto sentence ids #13848949; English sentence ids #1977717. Readings are written from the spelling (stress only where Wiktionary shows it); base glosses from English Wiktionary or the Tatoeba translation."
+cards:
+  - id: "ps-9210"
+    target: "زه غواړم چې لاړ شم."
+    reading: "zə ġwāṛə́m če lā́ṛ šəm."
+    ipa: "zə ɣwɑˈɽəm tʃe lɑɽ ʃəm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13848949" }
+    bases: [{ word: "زه", base: "زه", reading: "zə" }, { word: "غواړم", base: "غوښتل", reading: "ġox̌təl" }, { word: "چې", base: "چې", reading: "če" }, { word: "لاړ", base: "تلل", reading: "lā́ṛ" }, { word: "شم", base: "کېدل", reading: "šəm" }]

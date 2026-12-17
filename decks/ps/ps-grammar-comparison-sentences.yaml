@@ -1,0 +1,21 @@
+# The superlative in a sentence. Real Tatoeba pairs only; nothing here is composed.
+schema: 1
+id: "ps-grammar-comparison-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", rtl: true, tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Pashto sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Pashto sentence ids #4269825; English sentence ids #1399479. Readings are written from the spelling (stress only where Wiktionary shows it); base glosses from English Wiktionary or the Tatoeba translation."
+cards:
+  - id: "ps-9220"
+    target: "د خلیفه برج د نړۍ تر ټولو هسکه ودانۍ ده."
+    reading: "də xalīfa braj də nəṛəy tər ṭolo haska wədānəy da."
+    ipa: "də xalifa bradʒ də nəɽəj tər ʈolo haska wədɑnəj da"
+    phonetic: "[d̪ə xälifä brädʒ d̪ə nəɽəj t̪əɾ ʈolo häskä wəd̪ɑnəj d̪ä]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4269825" }
+    bases: [{ word: "د", base: "د", reading: "də" }, { word: "خلیفه", base: "خلیفه", reading: "xalīfa" }, { word: "برج", base: "برج", reading: "braj" }, { word: "نړۍ", base: "نړۍ", reading: "nəṛəy" }, { word: "تر", base: "تر", reading: "tər" }, { word: "ټولو", base: "ټول", reading: "ṭolo" }, { word: "هسکه", base: "هسک", reading: "haska" }, { word: "ودانۍ", base: "ودانۍ", reading: "wədānəy" }, { word: "ده", base: "یم", reading: "da" }]

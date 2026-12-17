@@ -1,0 +1,107 @@
+# Eight little words that join a noun to the sentence. Pashto puts some before the noun (prepositions), some after it (postpositions) and some on both sides (circumpositions such as په ... کې (pə ke), in).
+# Each marker is a Wiktionary entry (prep, postp); the example is a Tatoeba sentence where one exists, with its reading; the ipa is made by the ps engine from the reading.
+schema: 1
+id: "ps-grammar-postpositions"
+part: "core"
+kind: "grammar"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", rtl: true, tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Markers and glosses: English Wiktionary (Pashto entries, kaikki.org dump of 2026-12-17, CC BY-SA 4.0). Rule: English Wikipedia, Pashto grammar (CC BY-SA 4.0), Adpositions. Examples from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17: sentences #13848936 and #7876000 and #4269825."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "په ... کې"
+      key: "pa-ke"
+      reading: "pə ke"
+      ipa: "pə ke"
+      forms:
+        "marker": "په ... کې"
+        "example": "هغه په کور کې ده."
+      readings:
+        "marker": "pə ke"
+        "example": "haġə́ pə kor ke da."
+      ipas:
+        "marker": "pə ke"
+        "example": "haˈɣə pə kor ke da"
+    - lemma: "ته"
+      key: "ta"
+      reading: "ta"
+      ipa: "ta"
+      forms:
+        "marker": "ته"
+        "example": null
+      readings:
+        "marker": "ta"
+      ipas:
+        "marker": "ta"
+    - lemma: "سره"
+      key: "sara"
+      reading: "sara"
+      ipa: "sara"
+      forms:
+        "marker": "سره"
+        "example": "زه فکر نکوم چه ټام به هغه سړی پیژنی کوم چه د ماری سره خبري کوي."
+      readings:
+        "marker": "sara"
+        "example": "zə fikr nə kawə́m če ṭām ba haġə́ saṛáy pežní kum če də māri sara xabəre kawí."
+      ipas:
+        "marker": "sara"
+        "example": "zə fikr nə kaˈwəm tʃe ʈɑm ba haˈɣə saˈɽaj peˈʒni kum tʃe də mɑri sara xabəre kaˈwi"
+    - lemma: "لپاره"
+      key: "lapara"
+      reading: "lapāra"
+      ipa: "lapɑra"
+      forms:
+        "marker": "لپاره"
+        "example": null
+      readings:
+        "marker": "lapāra"
+      ipas:
+        "marker": "lapɑra"
+    - lemma: "پسې"
+      key: "pase"
+      reading: "pəse"
+      ipa: "pəse"
+      forms:
+        "marker": "پسې"
+        "example": null
+      readings:
+        "marker": "pəse"
+      ipas:
+        "marker": "pəse"
+    - lemma: "بې له"
+      key: "be-la"
+      reading: "be la"
+      ipa: "be la"
+      forms:
+        "marker": "بې له"
+        "example": null
+      readings:
+        "marker": "be la"
+      ipas:
+        "marker": "be la"
+    - lemma: "باندې"
+      key: "bande"
+      reading: "bā́nde"
+      ipa: "ˈbɑnde"
+      forms:
+        "marker": "باندې"
+        "example": null
+      readings:
+        "marker": "bā́nde"
+      ipas:
+        "marker": "ˈbɑnde"
+    - lemma: "تر"
+      key: "tar"
+      reading: "tər"
+      ipa: "tər"
+      forms:
+        "marker": "تر"
+        "example": "د خلیفه برج د نړۍ تر ټولو هسکه ودانۍ ده."
+      readings:
+        "marker": "tər"
+        "example": "də xalīfa braj də nəṛəy tər ṭolo haska wədānəy da."
+      ipas:
+        "marker": "tər"
+        "example": "də xalifa bradʒ də nəɽəj tər ʈolo haska wədɑnəj da"
