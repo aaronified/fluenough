@@ -37,3 +37,28 @@ Left for the owner: an Irish speaker's review of `docs/review-queue/ga.md` (whet
 
 
 The one Sonnet review found gloss, part-of-speech and duplicate-sense defects; fixed on the branch (glosses of 30 cards, ceathrú, thiar and aduaidh parts of speech, pingin gender; beola and lastuas dropped).
+
+## 4. Completion session, batch 1 (2026-12-17)
+
+Baseline B1Progress (decks-live index before): planned words 2,849, written 749 (26.3%), grammar 0 of 18, culture 0 of 72, stage Alpha (unit 2 `ga-sound-differences` unwritten).
+
+Merged: #2220 (`decks/ga-c-a2-words`): 12 A2 word units, 177 cards (`ga-0773` to `ga-1138`, with gaps), all from Wiktionary topic categories (kaikki dump), ranked by Tatoeba frequency, pronunciation required. Planned word counts unchanged.
+
+| Unit | Cards | Plan | Gap and reason |
+|---|---|---|---|
+| daily-life | 6 | 8 | Wiktionary has few everyday-routine lemmas |
+| weather | 26 | 46 | rare or wrong-sense picks dropped after review |
+| calendar | 4 | 15 | month and weekday names are multi-word or already in `ga-time` |
+| festivals | 20 | 41 | category is mostly rare religious and folklore terms |
+| shopping | 15 | 57 | obsolete currencies and wrong senses dropped |
+| illness | 19 | 51 | medical terms rare or wrong sense |
+| eating-out | 3 | 9 | most entries are multi-word |
+| cooking | 30 | 51 | wrong senses dropped |
+| help | 4 | 6 | phrases are multi-word |
+| school | 18 | 57 | rare or wrong senses dropped |
+| hobbies | 16 | 57 | category matches too broad; wrong senses dropped |
+| chores | 16 | 46 | category yields tools, not chores |
+
+Method notes: the one Sonnet review found about 190 wrong-sense, rare or off-theme cards; all were dropped, not re-glossed (no composed glosses). Wiktionary IPA with several alternatives takes the first (validator rejects `/ ~ /`).
+
+Not done yet (sources and effort): units 46 to 83 (A2 end to B1), the 18 grammar units, culture decks (0 of 72), situations, proverbs, topics, sentence decks (Tatoeba has only 3,042 Irish sentences, and the validator needs a base word for every word). The generator and kaikki dump live only in the session scratch folder.
