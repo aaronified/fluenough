@@ -35,3 +35,18 @@ Reviews: #1791 found one blocker (a test expectation, ožân) and a merge confli
 Left for the owner: a Persian speaker's review of `docs/review-queue/fa.md` (Tehran vs written-standard readings, initial ع readings, present stems of رفتن and شنیدن, loanword readings, a few glosses, composed template examples that are intelligible but odd, colloquial forms); a phonetician's review of the narrow rules (palatal k and g before æ and at syllable end are least certain; aspiration of unstressed medial stops; ʁ vs ɣ; the initial trill on râ; long ː for geminates). Gaps: no set cards (pronouns, question words, numbers 1 to 20, days, compass points); nine has no card of its own (نه has the same spelling as fa-0102 no); ordinals 8th and 9th; prepositions زیر, روی, بین; پیاده and مستقیم; the unverified candidates left out (160 candidates unverified in the dump); the "There is" translations of است in adverbs, time and first-words. Hindustani's Perso-Arabic script is separate. Units 31 onward (A2 and B1) and every genre deck are out of scope. Branches `tools/fa-transcribe`, `decks/fa-a1-wave1` and `decks/fa-phonetics-wave1` are left for the owner to delete.
 
 Lessons: the engine takes the reading as its source, so neither the validator nor the engine can catch a wrong (Dari) reading; a Sonnet review against the dump is needed. Multi-word targets need per-word bases (the validator trap that made CI red). A Haiku worker given an overlapping extra job duplicated cards, so assign each shared set (compass points) to one unit. A force-push request was refused; merging main into the PR branch worked. Shared-branch workers merge before every commit and verify the tree after every push.
+
+## 4. Completion pass (2026-12-17)
+
+Owner order 2026-12-16: "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba." Applies to the third list. Method as for [Italian section 6](Deck-Work-Queue-IT.md): words and glosses only from the Persian entries of English Wiktionary (kaikki dump of 2026-12-17), ranked by OpenSubtitles 2018 frequency (hermitdave FrequencyWords), assigned to a theme by a whole-word gloss match; sentences only from Tatoeba (`pes`, with English links); culture only from public-domain English translations with translator, year and rights recorded; no composed examples, no own renderings. Planned unit sizes in `fa-path.yaml` are never lowered.
+
+### B1Progress before (computed 2026-12-17 from `decks-live` `decks/index.json` and `fa-path.yaml`, the logic of `lib/core/decks/language_catalog.dart`)
+
+| Measure | Before |
+|---|---|
+| Path units | 88 (33 written to the A1 mark, 55 planned; A2 mark at unit 60, B1 mark at unit 87) |
+| Planned words to A1 / A2 / B1 | 787 / 1,687 / 2,887 |
+| Words written (each unit capped at its plan) | 787 of 2,887 = 27.3% (all of A1) |
+| Grammar topics written | 10 of 21 |
+| Culture | 0 of 72 (no culture, proverb, creator or situations file for `fa`) |
+| Stage | Beta (A1 built) |
