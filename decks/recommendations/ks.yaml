@@ -1,0 +1,25 @@
+# A work of Kashmiri cinema that the learner finds (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+# Only one work is listed: the other Kashmiri works on Wikipedia (the films Mainz Raat and Akh Daleel Loolech, the poets' collections) either have no
+# article for their maker with a year of birth, or give no year, no script or no language for the work. No Kashmiri title is given: no page read gives one.
+schema: 1
+kind: "recommendations"
+id: "recommendations-ks"
+language: "ks"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Harud
+  - id: "ks-rec-harud"
+    medium: "film"
+    title: { text: "Harud" }
+    creator: ["ks-aamir-bashir"]
+    year: 2010
+    level: "B1"
+    briefing: { en: "An independent art house drama in Kashmiri whose title means autumn, and the feature-film directorial debut of Aamir Bashir. It stars Reza Naji and Shahnawaz Bhat, takes place in Srinagar and tells the story of a family who lives in the conflict-ridden region of Kashmir." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title Harud mean?" }, options: { en: ["Autumn", "Winter", "Spring"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which city does the film take place?" }, options: { en: ["Jammu", "Srinagar", "Delhi"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "At which festival did it premiere in 2010?" }, options: { en: ["Cannes Film Festival", "Berlin Film Festival", "Toronto International Film Festival"] }, answer: 3 }
+    tags: ["unreviewed"]
