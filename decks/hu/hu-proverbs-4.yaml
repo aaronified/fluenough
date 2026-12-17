@@ -159,6 +159,8 @@ cards:
     level: "B1"
     modes: ["recognition", "listening"]
     register: "neutral"
+    notes:
+      - { id: "stem", kind: "note" }
     bases: [{ word: "legjobb", base: "jó" }, { word: "orvos", ref: "hu-0408" }, { word: "az", ref: "hu-0049" }, { word: "idő", ref: "hu-0317" }]
     source:
       author: "anonymous"
