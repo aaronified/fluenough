@@ -1,0 +1,23 @@
+schema: 1
+id: "eu-en-grammar-subordinate-clauses"
+kind: "layer"
+core: "eu-grammar-subordinate-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque subordinate clauses"
+license: "CC-BY-SA-4.0"
+description: "Suffixes and a prefix that turn a verb form into the verb of a time, reason, condition or similar clause, with the verb form shown with and without them. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque subordinate clauses"
+  slot_name: "form"
+  slots:
+    "verb form": "the finite verb form"
+    "with the suffix": "the verb with the suffix added"
+  entries:
+    "da-enean": "when (time clause: Etortzen denean esango diot, When she comes I will tell her)"
+    "da-enik": "that (after a negative: Ez dut esan etorriko denik, I didn't say she is going to come)"
+    "dakida-enez": "as, as far as (Nik dakidanez, hori ez da egia, As far as I know, that is not true)"
+    "zara-elarik": "while, when (Ondo pasako duzu euskara ikasten ari zarelarik, You will have a good time while you are learning Basque)"
+    "didazu-elako": "because (Zuk deitu didazulako etorri naiz, I have come because you called me)"
+    "duzu-ba": "if (Euskara ikasten baduzu, euskaldunak ulertuko dituzu, If you learn the Basque language, you will understand the Basques)"
+  notes: "A Basque clause is subordinated by adding to its finite verb: -(e)nean (when), -(e)nik (that, after a negative), -(e)nez (as), -(e)larik (while), -(e)lako (because) or the prefix ba- (if). The rows give the verb form on its own and with the suffix, taken from the examples in Wikipedia's table of subordinator affixes; the glosses quote the sentences."

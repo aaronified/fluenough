@@ -1,0 +1,44 @@
+schema: 1
+id: "eu-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "eu", iso639_3: "eus", name: "Basque", script: "latin", tts: "eu-ES", icon: "Eu" }
+license: "CC-BY-SA-4.0"
+source: "en.wikipedia.org, Basque verbs (CC BY-SA); en.wiktionary.org Basque entries (CC BY-SA), kaikki.org dump of 2026-12-12"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["ni / nik", "hi / hik", "hura / hark", "gu / guk", "zu / zuk", "zuek", "haiek"]
+  entries:
+    - lemma: "egon"
+      key: "egon"
+      ipa: "eɡon"
+      forms:
+        "ni / nik": "nagoen"
+        "hi / hik": "hagoen"
+        "hura / hark": "dagoen"
+        "gu / guk": "gauden"
+        "zu / zuk": "zauden"
+        "zuek": "zaudeten"
+        "haiek": "dauden"
+    - lemma: "joan"
+      key: "joan"
+      ipa: "ɟoan"
+      forms:
+        "ni / nik": "noan"
+        "hi / hik": "hoan"
+        "hura / hark": "doan"
+        "gu / guk": "goazen"
+        "zu / zuk": "zoazen"
+        "zuek": "zoazten"
+        "haiek": "doazen"
+    - lemma: "etorri"
+      key: "etorri"
+      ipa: "etori"
+      forms:
+        "ni / nik": "natorren"
+        "hi / hik": "hatorren"
+        "hura / hark": "datorren"
+        "gu / guk": "gatozen"
+        "zu / zuk": "zatozen"
+        "zuek": "zatozten"
+        "haiek": "datozen"

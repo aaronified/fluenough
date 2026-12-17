@@ -1,0 +1,23 @@
+schema: 1
+id: "eu-en-grammar-imperative"
+kind: "layer"
+core: "eu-grammar-imperative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque commands"
+license: "CC-BY-SA-4.0"
+description: "Commands to one person informally (hi), one person formally (zu) and several people (zuek) for to be, to stay, to go, to come and the auxiliary to have. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque commands"
+  slot_name: "person"
+  slots:
+    "hi": "you, informal singular (hi)"
+    "zu": "you, formal singular (zu)"
+    "zuek": "you, plural (zuek)"
+  entries:
+    "izan": "to be"
+    "egon": "to be; to exist"
+    "joan": "to go"
+    "etorri": "to come"
+    "edun": "to have (the auxiliary of transitive verbs; Wiktionary writes it *edun)"
+  notes: "Wiktionary tags these one-word forms as imperative: hadi (be!), zaude (stay!), zoaz (go!), zatoz (come!). Hi is the informal singular you, used with close friends; zu is the polite singular; zuek is plural. The auxiliary ezak, ezazu, ezazue goes after a participle for verbs like those that take du. Forms are copied from Wiktionary's Basque entries."

@@ -1,0 +1,24 @@
+schema: 1
+id: "eu-en-grammar-be-verbs"
+kind: "layer"
+core: "eu-grammar-be-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque: to be (izan and egon)"
+license: "CC-BY-SA-4.0"
+description: "The present tense of the two verbs for to be, izan and egon, in all seven persons. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque: to be (izan and egon)"
+  slot_name: "person"
+  slots:
+    "ni / nik": "I (ni; nik with a transitive verb)"
+    "hi / hik": "you, informal (hi; hik)"
+    "hura / hark": "he, she, it (hura; hark)"
+    "gu / guk": "we (gu; guk)"
+    "zu / zuk": "you, formal singular (zu; zuk)"
+    "zuek": "you, plural (zuek)"
+    "haiek": "they (haiek)"
+  entries:
+    "izan": "to be"
+    "egon": "to be; to exist"
+  notes: "Basque has two verbs for to be. Izan says what or who someone is (Ni gizona naiz, I am a man); egon says where or how someone is (Ni etxean nago, I am at home). Their forms are single words: naiz, haiz, da, gara, zara, zarete, dira for izan and nago, hago, dago, gaude, zaude, zaudete, daude for egon. Forms are copied from Wiktionary's Basque conjugation tables."
