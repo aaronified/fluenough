@@ -7,213 +7,164 @@ language: { code: "fi", iso639_3: "fin", name: "Finnish", script: "latin", tts: 
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "unreviewed"]
 cards:
-  - id: "fi-3920"
-    target: "Onko lento ajoissa?"
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #4821013 by Silja, translation #57177 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4821013)" }
-    bases: [{ word: "Onko", ref: "fi-0130" }, { word: "lento", ref: "fi-1890" }, { word: "ajoissa", ref: "fi-0314" }]
-  - id: "fi-3921"
-    target: "Eksyin matkalla tänne."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #2675989 by Kalle63, translation #2329621 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2675989)" }
-    bases: [{ word: "Eksyin", ref: "fi-1897" }, { word: "matkalla", ref: "fi-0559" }, { word: "tänne", ref: "fi-0188" }]
-  - id: "fi-3922"
-    target: "Hän eksyi kaupungissa."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #5146725 by Orava, translation #290637 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5146725)" }
-    bases: [{ word: "Hän", ref: "fi-0044" }, { word: "eksyi", ref: "fi-1897" }, { word: "kaupungissa", ref: "fi-0591" }]
-  - id: "fi-3923"
+  - id: "fi-3907"
     target: "Portit olivat kiinni."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3749623 by Silja, translation #3732434 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3749623)" }
     bases: [{ word: "Portit", ref: "fi-1891" }, { word: "olivat", ref: "fi-0130" }, { word: "kiinni", ref: "fi-0300" }]
-  - id: "fi-3924"
-    target: "Majakka on tuolla."
+  - id: "fi-3908"
+    target: "Poika eksyi metsään."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #4340715 by Orava, translation #3733522 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4340715)" }
-    bases: [{ word: "Majakka", ref: "fi-1934" }, { word: "on", ref: "fi-0130" }, { word: "tuolla", ref: "fi-0187" }]
-  - id: "fi-3925"
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3992957 by Silja, translation #46329 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3992957)" }
+    bases: [{ word: "Poika", ref: "fi-0063" }, { word: "eksyi", ref: "fi-1897" }, { word: "metsään", ref: "fi-0608" }]
+  - id: "fi-3909"
     target: "Mikä on matkakohteena?"
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3376569 by Silja, translation #3375780 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3376569)" }
     bases: [{ word: "Mikä", ref: "fi-0031" }, { word: "on", ref: "fi-0130" }, { word: "matkakohteena", ref: "fi-1882" }]
-  - id: "fi-3926"
+  - id: "fi-3910"
     target: "Oletko todellakin ulkomaalainen?"
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10029701 by Johannes_S, translation #9934859 by ddnktr, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10029701)" }
     bases: [{ word: "Oletko", ref: "fi-0130" }, { word: "todellakin", ref: "fi-0201" }, { word: "ulkomaalainen", ref: "fi-1887" }]
-  - id: "fi-3927"
+  - id: "fi-3911"
     target: "Auto meni portista."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12130670 by Johannes_S, translation #46811 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12130670)" }
     bases: [{ word: "Auto", ref: "fi-0544" }, { word: "meni", ref: "fi-0133" }, { word: "portista", ref: "fi-1891" }]
-  - id: "fi-3928"
-    target: "Täällä on postikortti."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #4638586 by eahxxx, translation #880588 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4638586)" }
-    bases: [{ word: "Täällä", ref: "fi-0185" }, { word: "on", ref: "fi-0130" }, { word: "postikortti", ref: "fi-1929" }]
-  - id: "fi-3929"
-    target: "Miten lento meni?"
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3745469 by Silja, translation #2548867 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3745469)" }
-    bases: [{ word: "Miten", ref: "fi-0038" }, { word: "lento", ref: "fi-1890" }, { word: "meni", ref: "fi-0133" }]
-  - id: "fi-3930"
-    target: "He ihailivat maisemaa yhdessä."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #10615768 by Johannes_S, translation #9096347 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10615768)" }
-    bases: [{ word: "He", ref: "fi-0047" }, { word: "ihailivat", ref: "fi-1849" }, { word: "maisemaa", ref: "fi-1903" }, { word: "yhdessä", ref: "fi-0191" }]
-  - id: "fi-3931"
-    target: "Sotilaat palaavat pian leiriin."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3197924 by Silja, translation #2259429 by _undertoad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3197924)" }
-    bases: [{ word: "Sotilaat", ref: "fi-0431" }, { word: "palaavat", ref: "fi-0373" }, { word: "pian", ref: "fi-0213" }, { word: "leiriin", ref: "fi-1902" }]
-  - id: "fi-3932"
+  - id: "fi-3912"
     target: "Katsotaanpa, voisimmeko peruuttaa tapaamisen."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5402259 by Orava, translation #2007257 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5402259)" }
     bases: [{ word: "Katsotaanpa", ref: "fi-0169" }, { word: "voisimmeko", ref: "fi-0130" }, { word: "peruuttaa", ref: "fi-1895" }, { word: "tapaamisen", ref: "fi-0436" }]
-  - id: "fi-3933"
-    target: "Teltan sisällä on hämähäkki."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #5561480 by Orava, translation #5360453 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5561480)" }
-    bases: [{ word: "Teltan", ref: "fi-1899" }, { word: "sisällä", ref: "fi-0348" }, { word: "on", ref: "fi-0130" }, { word: "hämähäkki", ref: "fi-0729" }]
-  - id: "fi-3934"
+  - id: "fi-3913"
     target: "Kaikki lapset ovat ulkomaalaisia."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10044509 by Johannes_S, translation #868166 by Scott, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10044509)" }
     bases: [{ word: "Kaikki", ref: "fi-0054" }, { word: "lapset", ref: "fi-0062" }, { word: "ovat", ref: "fi-0130" }, { word: "ulkomaalaisia", ref: "fi-1887" }]
-  - id: "fi-3935"
+  - id: "fi-3914"
     target: "Jokainen laiva tarvitsee kapteenin."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2434531 by Sienj, translation #1349178 by Spamster, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2434531)" }
     bases: [{ word: "Jokainen", ref: "fi-0055" }, { word: "laiva", ref: "fi-0548" }, { word: "tarvitsee", ref: "fi-0160" }, { word: "kapteenin", ref: "fi-1930" }]
-  - id: "fi-3936"
-    target: "Tämä on hyvä paikka teltalle."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3226835 by jhi, translation #1898116 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3226835)" }
-    bases: [{ word: "Tämä", ref: "fi-0049" }, { word: "on", ref: "fi-0130" }, { word: "hyvä", ref: "fi-0008" }, { word: "paikka", ref: "fi-0365" }, { word: "teltalle", ref: "fi-1899" }]
-  - id: "fi-3937"
-    target: "Ihailimme maiseman kauneutta."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #2719181 by Kalle63, translation #262766 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2719181)" }
-    bases: [{ word: "Ihailimme", ref: "fi-1849" }, { word: "maiseman", ref: "fi-1903" }, { word: "kauneutta", base: "kauneus" }]
-  - id: "fi-3938"
-    target: "Maksut ovat nousussa."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #4345658 by Silja, translation #2891191 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4345658)" }
-    bases: [{ word: "Maksut", base: "maksu" }, { word: "ovat", ref: "fi-0130" }, { word: "nousussa", ref: "fi-1892" }]
-  - id: "fi-3939"
+  - id: "fi-3915"
     target: "Haluaisin peruuttaa varaukseni."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #11787529 by Johannes_S, translation #11055991 by sundown, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11787529)" }
     bases: [{ word: "Haluaisin", ref: "fi-0159" }, { word: "peruuttaa", ref: "fi-1895" }, { word: "varaukseni", base: "varaus" }]
-  - id: "fi-3940"
+  - id: "fi-3916"
     target: "Hintojen nousu jatkui."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3981418 by Silja, translation #319934 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3981418)" }
     bases: [{ word: "Hintojen", ref: "fi-0515" }, { word: "nousu", ref: "fi-1892" }, { word: "jatkui", base: "jatkua" }]
-  - id: "fi-3941"
-    target: "Mistä voin hankkia matkamuistoja?"
+  - id: "fi-3917"
+    target: "Pystytimme teltan joen rantaan."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3221739 by Silja, translation #697785 by papabear, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3221739)" }
-    bases: [{ word: "Mistä", ref: "fi-0034" }, { word: "voin", ref: "fi-0161" }, { word: "hankkia", base: "hankkia" }, { word: "matkamuistoja", ref: "fi-1904" }]
-  - id: "fi-3942"
-    target: "Milloin käytit kompassia viimeksi?"
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #8177725 by Thanuir, translation #6342478 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8177725)" }
-    bases: [{ word: "Milloin", ref: "fi-0036" }, { word: "käytit", ref: "fi-0141" }, { word: "kompassia", ref: "fi-1898" }, { word: "viimeksi", base: "viimeksi" }]
-  - id: "fi-3943"
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3817370 by Silja, translation #1460981 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3817370)" }
+    bases: [{ word: "Pystytimme", base: "pystyttää" }, { word: "teltan", ref: "fi-1899" }, { word: "joen", ref: "fi-0611" }, { word: "rantaan", ref: "fi-0614" }]
+  - id: "fi-3918"
     target: "Haluatko vieläkin mennä majakalle?"
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3356909 by Silja, translation #3348143 by _undertoad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3356909)" }
     bases: [{ word: "Haluatko", ref: "fi-0159" }, { word: "vieläkin", base: "vieläkin" }, { word: "mennä", ref: "fi-0133" }, { word: "majakalle", ref: "fi-1934" }]
-  - id: "fi-3944"
-    target: "Turismi loi paljon uusia työpaikkoja."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9841594 by Johannes_S, translation #20931 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9841594)" }
-    bases: [{ word: "Turismi", ref: "fi-1913" }, { word: "loi", base: "luoda" }, { word: "paljon", ref: "fi-0234" }, { word: "uusia", ref: "fi-0248" }, { word: "työpaikkoja", ref: "fi-0414" }]
-  - id: "fi-3945"
+  - id: "fi-3919"
     target: "En ole koskaan ollut sukellusveneessä."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10711081 by baetota, translation #5937880 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10711081)" }
     bases: [{ word: "En", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "koskaan", base: "koskaan" }, { word: "ollut", ref: "fi-0130" }, { word: "sukellusveneessä", ref: "fi-1937" }]
-  - id: "fi-3946"
-    target: "Milloin käytit kompassia edellisen kerran?"
+  - id: "fi-3920"
+    target: "Eksyin kun yritin löytää kirjaston."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #8177727 by Thanuir, translation #6342478 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8177727)" }
-    bases: [{ word: "Milloin", ref: "fi-0036" }, { word: "käytit", ref: "fi-0141" }, { word: "kompassia", ref: "fi-1898" }, { word: "edellisen", base: "edellinen" }, { word: "kerran", ref: "fi-0242" }]
-  - id: "fi-3947"
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4142856 by Silja, translation #270706 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4142856)" }
+    bases: [{ word: "Eksyin", ref: "fi-1897" }, { word: "kun", base: "kun" }, { word: "yritin", ref: "fi-0371" }, { word: "löytää", ref: "fi-0166" }, { word: "kirjaston", ref: "fi-0596" }]
+  - id: "fi-3921"
     target: "Hotellihuone, jossa asuimme, oli nuhjuinen."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3834957 by Silja, translation #247259 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3834957)" }
     bases: [{ word: "Hotellihuone", ref: "fi-1924" }, { word: "jossa", ref: "fi-0068" }, { word: "asuimme", ref: "fi-0155" }, { word: "oli", ref: "fi-0130" }, { word: "nuhjuinen", base: "nuhjuinen" }]
-  - id: "fi-3948"
-    target: "Kahden kilometrin päässä asemalta on hostelli."
+  - id: "fi-3922"
+    target: "Modernit laivat tarvitsevat vain pienen miehistön."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3249872 by Silja, translation #3249866 by kedge, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3249872)" }
-    bases: [{ word: "Kahden", ref: "fi-0100" }, { word: "kilometrin", base: "kilometri" }, { word: "päässä", ref: "fi-0561" }, { word: "asemalta", ref: "fi-0554" }, { word: "on", ref: "fi-0130" }, { word: "hostelli", ref: "fi-1894" }]
-  - id: "fi-3949"
-    target: "Bussit, junat ja lentokoneet kuljettavat matkustajia."
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2603077 by Kalle63, translation #243793 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2603077)" }
+    bases: [{ word: "Modernit", base: "moderni" }, { word: "laivat", ref: "fi-0548" }, { word: "tarvitsevat", ref: "fi-0160" }, { word: "vain", ref: "fi-0172" }, { word: "pienen", ref: "fi-0247" }, { word: "miehistön", ref: "fi-1932" }]
+  - id: "fi-3923"
+    target: "Tuulenpuuska pullisti purjeet."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3080465 by Kalle63, translation #35440 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3080465)" }
-    bases: [{ word: "Bussit", ref: "fi-0545" }, { word: "junat", ref: "fi-0546" }, { word: "ja", ref: "fi-0010" }, { word: "lentokoneet", ref: "fi-0547" }, { word: "kuljettavat", ref: "fi-1912" }, { word: "matkustajia", base: "matkustaja" }]
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3434665 by Orava, translation #27599 by Objectivesea, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3434665)" }
+    bases: [{ word: "Tuulenpuuska", base: "tuulenpuuska" }, { word: "pullisti", base: "pullistaa" }, { word: "purjeet", ref: "fi-1942" }]
+  - id: "fi-3924"
+    target: "Kompassin neula osoittaa pohjoiseen."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #7831161 by Jennyh, translation #7823309 by eggershead, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7831161)" }
+    bases: [{ word: "Kompassin", ref: "fi-1898" }, { word: "neula", base: "neula" }, { word: "osoittaa", base: "osoittaa" }, { word: "pohjoiseen", ref: "fi-0536" }]
+  - id: "fi-3925"
+    target: "Ovatko hotellihuoneet hiustenkuivaajilla varustettuja?"
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2721802 by Kalle63, translation #33364 by orcrist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2721802)" }
+    bases: [{ word: "Ovatko", ref: "fi-0130" }, { word: "hotellihuoneet", ref: "fi-1924" }, { word: "hiustenkuivaajilla", base: "hiustenkuivaaja" }, { word: "varustettuja", base: "varustettu" }]
+  - id: "fi-3926"
+    target: "Purje kiristyi kovassa tuulessa."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2676869 by Kalle63, translation #19224 by Solana, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2676869)" }
+    bases: [{ word: "Purje", ref: "fi-1942" }, { word: "kiristyi", base: "kiristyä" }, { word: "kovassa", ref: "fi-0260" }, { word: "tuulessa", base: "tuuli" }]
+  - id: "fi-3927"
+    target: "Mökki oli rakennettu hirrestä."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12112507 by Johannes_S, translation #46539 by sundown, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12112507)" }
+    bases: [{ word: "Mökki", ref: "fi-1921" }, { word: "oli", ref: "fi-0130" }, { word: "rakennettu", base: "rakentaa" }, { word: "hirrestä", base: "hirsi" }]
+  - id: "fi-3928"
+    target: "Metsästys on kiellettyä kansallispuistoissa."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10283613 by Silja, translation #4041910 by AlanF_US, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10283613)" }
+    bases: [{ word: "Metsästys", base: "metsästys" }, { word: "on", ref: "fi-0130" }, { word: "kiellettyä", base: "kielletty" }, { word: "kansallispuistoissa", ref: "fi-1918" }]
+  - id: "fi-3929"
+    target: "Maisema oli tasainen ja yksitoikkoinen."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10615771 by Johannes_S, translation #4484569 by AlanF_US, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10615771)" }
+    bases: [{ word: "Maisema", ref: "fi-1903" }, { word: "oli", ref: "fi-0130" }, { word: "tasainen", base: "tasainen" }, { word: "ja", ref: "fi-0010" }, { word: "yksitoikkoinen", base: "yksitoikkoinen" }]
