@@ -360,22 +360,26 @@ units:
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Hebrew on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "he-health", theme: "health", words: 62 }
+  - decks: ["he-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Hebrew on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Hebrew on the theme health" } }
-  - planned: { id: "he-feelings", theme: "feelings", words: 62 }
+  - decks: ["he-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Hebrew on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Hebrew on the theme feelings" } }
-  - planned: { id: "he-news", theme: "news", words: 62 }
+  - decks: ["he-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Hebrew on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Hebrew on the theme news" } }
-  - planned: { id: "he-opinions", theme: "opinions", words: 57 }
+  - decks: ["he-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Hebrew on the theme opinions" } }
     reading_passages:
@@ -385,17 +389,20 @@ units:
       - { id: "grammar-verb-patterns-heard", text: { "en": "A short spoken passage in Hebrew showing verb patterns" } }
     reading_passages:
       - { id: "grammar-verb-patterns-text", text: { "en": "A short written text in Hebrew showing verb patterns" } }
-  - planned: { id: "he-travel", theme: "travel", words: 62 }
+  - decks: ["he-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Hebrew on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Hebrew on the theme travel" } }
-  - planned: { id: "he-services", theme: "services", words: 51 }
+  - decks: ["he-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Hebrew on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Hebrew on the theme services" } }
-  - planned: { id: "he-government", theme: "government", words: 46 }
+  - decks: ["he-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Hebrew on the theme government" } }
     reading_passages:
@@ -405,17 +412,20 @@ units:
       - { id: "grammar-plurals-heard", text: { "en": "A short spoken passage in Hebrew showing plural forms" } }
     reading_passages:
       - { id: "grammar-plurals-text", text: { "en": "A short written text in Hebrew showing plural forms" } }
-  - planned: { id: "he-technology", theme: "technology", words: 56 }
+  - decks: ["he-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Hebrew on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Hebrew on the theme technology" } }
-  - planned: { id: "he-careers", theme: "careers", words: 56 }
+  - decks: ["he-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Hebrew on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Hebrew on the theme careers" } }
-  - planned: { id: "he-environment", theme: "environment", words: 56 }
+  - decks: ["he-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Hebrew on the theme environment" } }
     reading_passages:
@@ -425,7 +435,8 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Hebrew showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Hebrew showing relative clauses" } }
-  - planned: { id: "he-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["he-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Hebrew on the theme agriculture" } }
     reading_passages:
