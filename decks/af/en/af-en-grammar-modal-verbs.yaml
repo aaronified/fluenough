@@ -1,0 +1,22 @@
+schema: 1
+id: "af-en-grammar-modal-verbs"
+kind: "layer"
+core: "af-grammar-modal-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Modal verbs"
+description: "Five modal verbs, each with its present and its past form as English Wiktionary gives them. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Modal verbs"
+  slot_name: "form"
+  slots:
+    "present": "present"
+    "past": "past"
+  entries:
+    "kan": "can: present kan, past kon"
+    "moet": "must: present moet, past moes"
+    "wil": "to want: present wil, past wou"
+    "sal": "shall, will: present sal, past sou"
+    "mag": "may, might: present mag, past mog"
+  notes: "Five modal verbs and the present and past forms that the Afrikaans entries of English Wiktionary give for each: kan and kon, moet and moes, wil and wou, sal and sou, mag and mog. The present form is the same for every person (ek kan, hy kan, hulle kan). A modal stands before the main verb, which keeps its dictionary form: Jy kan Engels praat. Forms from English Wiktionary (CC BY-SA); sentences from Tatoeba (CC BY 2.0 FR)."

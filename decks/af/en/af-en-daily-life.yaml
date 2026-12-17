@@ -1,0 +1,51 @@
+schema: 1
+id: "af-en-daily-life"
+kind: "layer"
+core: "af-daily-life"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "A day"
+license: "CC-BY-SA-4.0"
+description: "3 Afrikaans words for the theme a day for an ordinary day, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-4421":
+    native: "toothpaste"
+    wiktionary: true
+    notes:
+      "n1": "tandepasta is a noun: toothpaste."
+  "af-4422":
+    native: "to rest"
+    wiktionary: true
+    notes:
+      "n1": "rus is a verb: to rest. Past participle: gerus. Etymology (Wiktionary): From Dutch rusten, from Middle Dutch rusten."
+    examples:
+      "Ek sal nie rus nie.":
+        native: "I shall not rest."
+        bases:
+          "Ek": "I"
+          "sal": "shall, will"
+          "nie": "not"
+          "rus": "to rest"
+  "af-4423":
+    native: "dream"
+    wiktionary: true
+    notes:
+      "n1": "droom is a noun: dream. Plural: drome. Etymology (Wiktionary): From Dutch droom, from Middle Dutch droom, from Old Dutch *drōm, from Proto-Germanic *draumaz."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek leef my droom.":
+        native: "I'm living my dream."
+        bases:
+          "Ek": "I"
+          "leef": "to live"
+          "my": "my; me"
+          "droom": "dream"
+      "In watter taal droom jy?":
+        native: "What language do you dream in?"
+        bases:
+          "In": "in; into"
+          "watter": "which"
+          "taal": "language"
+          "droom": "dream"
+          "jy": "you"

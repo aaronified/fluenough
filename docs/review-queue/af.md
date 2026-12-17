@@ -94,3 +94,8 @@ Each unit's dropped words with the reason, so a reviewer can add them later. Wor
 | af-9002 | culture | ipa | Name read by the engine; check the stress and the vowels of boerewors | AF-culture | 2026-12-17 |
 | af-9010 | culture | ipa | Cape Malay loan name read by the engine; check stress and vowels of sosatie | AF-culture | 2026-12-17 |
 | af-9013 | culture | ipa | Loan-like name read by the engine; check stress and vowels of skilpadjies | AF-culture | 2026-12-17 |
+| course-wide | units 32 to 45 | meaning | Words, glosses and notes are read from the en.wiktionary (kaikki) Afrikaans entries; the gloss is the dump's first sense (a few overridden to the entry's own wording), so check the everyday learner sense, esp. fees, gif, kil, guur, stoor, wen, oefen, naai, treffer | AF-C-path-1 | 2026-12-17 |
+| course-wide | units 32 to 45 | example | Examples are real Tatoeba sentences or Wiktionary examples whose every word resolved to a Wiktionary or taught-card gloss; token glosses are the entry's first sense, so check them in context (is, hou, beste, seun, goed) | AF-C-path-1 | 2026-12-17 |
+| course-wide | units 32 to 45 | ipa | ipa is plain tools/transcribe.py af output; Wiktionary's own IPA was not compared for these cards; loan words and compounds may be mis-stressed | AF-C-path-1 | 2026-12-17 |
+| af-4465 | calendar | meaning | Month names are written with a capital as Wiktionary lemmatises them; the A1 time deck writes the days in lower case; check which the course should use | AF-C-path-1 | 2026-12-17 |
+| af-grammar-separable-particle-verbs | grammar | note | The twelve verbs are those whose Wiktionary verb template marks a sep particle; check each present and participle form | AF-C-path-1 | 2026-12-17 |

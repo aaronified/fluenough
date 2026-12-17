@@ -1,0 +1,77 @@
+# Popular works of the Irish-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each entry names the English Wikipedia page its briefing and questions are taken from.
+schema: 1
+kind: "recommendations"
+id: "recommendations-ga"
+language: "ga"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/Cré_na_Cille
+  - id: "ga-rec-cre-na-cille"
+    medium: "book"
+    title: { text: "Cré na Cille" }
+    creator: ["ga-mairtin-o-cadhain"]
+    year: 1949
+    level: "C1"
+    script: "latin"
+    briefing: { en: "A novel written almost entirely as conversation between dead characters buried in a Connemara graveyard. Their talk is full of gossip, feuds and scandal, and the book is seen as a masterpiece of 20th-century Irish literature." }
+    questions:
+      - { id: "q1", prompt: { en: "Who does the talking in the novel?" }, options: { en: ["Fishermen on a boat", "Dead people in a graveyard", "Pupils in a school"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What does the title literally mean?" }, options: { en: ["Earth of the Church", "Voice of the Dead", "The Last Village"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which area of Ireland is the graveyard in?" }, options: { en: ["Donegal", "Kerry", "Connemara"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/An_Béal_Bocht
+  - id: "ga-rec-an-beal-bocht"
+    medium: "book"
+    title: { text: "An Béal Bocht" }
+    creator: ["ga-flann-o-brien"]
+    year: 1941
+    level: "C1"
+    script: "latin"
+    briefing: { en: "A satire that gently mocks the Gaeltacht autobiographies of its day. The narrator, Bónapárt Ó Cúnasa, tells of his life in the poor, rain-soaked region of Corca Dhorcha, and writes his memoir in prison after a false murder charge." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of book is An Béal Bocht?" }, options: { en: ["A satire and parody", "A cookery book", "A history textbook"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Under what pen name was it first published?" }, options: { en: ["Flann O'Brien", "Myles na gCopaleen", "Seán Ó Riada"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where does the narrator write his memoir?" }, options: { en: ["On a ferry", "In a school", "In prison"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Peig
+  - id: "ga-rec-peig"
+    medium: "book"
+    title: { text: "Peig" }
+    creator: ["ga-peig-sayers"]
+    year: 1936
+    level: "B2"
+    script: "latin"
+    briefing: { en: "The memoir of the storyteller Peig Sayers, who could not read Irish and dictated it to her son Mícheál. For many years it was widely used to teach and examine Irish in secondary schools, and it later drew criticism for its gloomy content." }
+    questions:
+      - { id: "q1", prompt: { en: "Who did Peig Sayers dictate her life story to?" }, options: { en: ["Her son Mícheál", "Her sister", "A newspaper"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where was the book widely used for many years?" }, options: { en: ["In hospitals", "In secondary schools", "In churches"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What kind of book is Peig?" }, options: { en: ["A novel", "A cookbook", "An autobiography"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Quiet_Girl
+  - id: "ga-rec-an-cailin-ciuin"
+    medium: "film"
+    title: { text: "An Cailín Ciúin" }
+    creator: ["ga-colm-bairead"]
+    year: 2022
+    level: "B1"
+    briefing: { en: "A film set in 1981 about nine-year-old Cáit, who is sent to spend the summer with distant relatives on a farm in the Waterford Gaeltacht. It is mostly in Irish and was the first Irish film nominated for the Academy Award for Best International Feature Film." }
+    questions:
+      - { id: "q1", prompt: { en: "How old is Cáit?" }, options: { en: ["Nine", "Fifteen", "Four"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where does Cáit spend the summer?" }, options: { en: ["With her grandmother in Dublin", "With distant relatives on a farm", "At a boarding school"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which language is the film mostly in?" }, options: { en: ["English", "French", "Irish"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Arracht
+  - id: "ga-rec-arracht"
+    medium: "film"
+    title: { text: "Arracht" }
+    creator: ["ga-tomas-o-suilleabhain"]
+    year: 2019
+    level: "B2"
+    briefing: { en: "A film in Irish set in Connemara in 1845, during the Great Famine. The fisherman Colmán Sharkey nurses a sick girl who witnessed a murder." }
+    questions:
+      - { id: "q1", prompt: { en: "When and where is the film set?" }, options: { en: ["Connemara in 1845, during the Famine", "Dublin in 1916", "Kerry in 1981"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is Colmán Sharkey's job?" }, options: { en: ["Teacher", "Fisherman", "Priest"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What did the girl Kitty witness?" }, options: { en: ["A shipwreck", "A wedding", "A murder"] }, answer: 3 }
+    tags: ["unreviewed"]
