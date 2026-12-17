@@ -1,0 +1,37 @@
+# The people behind the Sindhi culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
+# Dates are the years of birth and death. Each bio is taken from the English Wikipedia article named above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added;
+# a year is circa where the article does not settle it (Bhittai: 1689 or 1690).
+# No Sindhi name is given: no Wikipedia page read gives one in a form checked here. No pictures: none has a licence checked yet.
+schema: 1
+kind: "creators"
+id: "creators-sd"
+language: "sd"
+license: "CC-BY-SA-4.0"
+eras:
+  - id: "xviii"
+    name: { en: "Eighteenth century" }
+    from: 1700
+    to: 1800
+  - id: "xx"
+    name: { en: "Twentieth century" }
+    from: 1900
+    to: 2000
+creators:
+  # Wikipedia: Shah_Abdul_Latif_Bhittai
+  - id: "sd-shah-abdul-latif-bhittai"
+    name:
+      en: { text: "Shah Abdul Latif Bhittai" }
+    born: { year: 1689, circa: true }
+    died: 1752
+    era: "xviii"
+    bio:
+      en: "Shah Abdul Latif Bhittai was a Sindhi Sufi and poet, widely considered the greatest poet in the Sindhi language. His poems were compiled by his disciples in Shah Jo Risalo. He spent the last years of his life at Bhit and died in 1752."
+  # Wikipedia: Arjun_Hingorani
+  - id: "sd-arjun-hingorani"
+    name:
+      en: { text: "Arjun Hingorani" }
+    born: 1926
+    died: 2018
+    era: "xx"
+    bio:
+      en: "Arjun Hingorani was an Indian Bollywood director, producer and actor. He launched Dharmendra and Sadhana Shivdasani in Indian cinema, and made the Sindhi film Abana in 1958."

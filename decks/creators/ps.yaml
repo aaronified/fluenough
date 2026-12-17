@@ -1,0 +1,46 @@
+# The people behind the Pashto culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
+# Dates are the years of birth and death. Each bio is taken from the English Wikipedia article named above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added;
+# a year is circa where the article gives only a date in the Islamic calendar (Rahman Baba: the article gives AH 1042 and AH 1118, and c. 1653-1711 in its short description, which is used here) or where its dates disagree.
+# No Pashto name is given: no Wikipedia page read gives one in a form checked here. No pictures: none has a licence checked yet.
+schema: 1
+kind: "creators"
+id: "creators-ps"
+language: "ps"
+license: "CC-BY-SA-4.0"
+eras:
+  - id: "xvii"
+    name: { en: "Seventeenth century" }
+    from: 1600
+    to: 1700
+  - id: "xx"
+    name: { en: "Twentieth century" }
+    from: 1900
+    to: 2000
+creators:
+  # Wikipedia: Rahman_Baba
+  - id: "ps-rahman-baba"
+    name:
+      en: { text: "Rahman Baba" }
+    born: { year: 1653, circa: true }
+    died: { year: 1711, circa: true }
+    era: "xvii"
+    bio:
+      en: "Abdur Rahman Momand, known as Rahman Baba, was a Sufi saint and poet from Peshawar during the Mughal era. With his contemporary Khushal Khan Khattak he is considered among the most popular poets of the Pashto language. His poetry expresses the mystical side of Islam."
+  # Wikipedia: Khushal_Khattak
+  - id: "ps-khushal-khan-khattak"
+    name:
+      en: { text: "Khushal Khan Khattak" }
+    born: 1613
+    died: 1689
+    era: "xvii"
+    bio:
+      en: "Khushal Khan Khattak, also known as Khushal Baba, was a 17th-century Pashtun poet, chief and warrior. Much of his poetry is in Pashto but some is in Persian. He is considered the father of Pashto literature and the national poet of Afghanistan."
+  # Wikipedia: Badar_Munir
+  - id: "ps-badar-munir"
+    name:
+      en: { text: "Badar Munir" }
+    born: 1940
+    died: 2008
+    era: "xx"
+    bio:
+      en: "Badar Munir was a Pakistani film actor from Madyan in Swat. He starred in over 732 Pashto, Urdu and Punjabi language films from 1969 to 2008. His first movie was Yousuf Khan Sher Bano (1970), the first Pashto language film of the Pakistan film industry."
