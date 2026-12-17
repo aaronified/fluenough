@@ -29,44 +29,44 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10188273 by Johannes_S, translation #10122730 by tsp_2, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10188273)" }
     bases: [{ word: "Palkkani", ref: "fi-0418" }, { word: "nousi", ref: "fi-0738" }, { word: "helmikuussa", ref: "fi-0795" }]
   - id: "fi-3037"
+    target: "Kesä on lämpimin vuodenaika."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6589550 by Orava, translation #681991 by Source_VOA, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6589550)" }
+    bases: [{ word: "Kesä", ref: "fi-0338" }, { word: "on", ref: "fi-0130" }, { word: "lämpimin", ref: "fi-0254" }, { word: "vuodenaika", ref: "fi-0806" }]
+  - id: "fi-3038"
     target: "Tänään on syyskuun ensimmäinen."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9095598 by Thanuir, translation #464258 by lukaszpp, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9095598)" }
     bases: [{ word: "Tänään", ref: "fi-0175" }, { word: "on", ref: "fi-0130" }, { word: "syyskuun", ref: "fi-0802" }, { word: "ensimmäinen", ref: "fi-0119" }]
-  - id: "fi-3038"
-    target: "Tänään on ensimmäinen syyskuuta."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9095601 by Thanuir, translation #464258 by lukaszpp, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9095601)" }
-    bases: [{ word: "Tänään", ref: "fi-0175" }, { word: "on", ref: "fi-0130" }, { word: "ensimmäinen", ref: "fi-0119" }, { word: "syyskuuta", ref: "fi-0802" }]
   - id: "fi-3039"
-    target: "Ensimmäinen vuodenaika on kevät."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1159692 by talvipuutarha, translation #73056 by CN, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1159692)" }
-    bases: [{ word: "Ensimmäinen", ref: "fi-0119" }, { word: "vuodenaika", ref: "fi-0806" }, { word: "on", ref: "fi-0130" }, { word: "kevät", ref: "fi-0337" }]
-  - id: "fi-3040"
-    target: "Vuodessa on neljä vuodenaikaa."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #12316133 by Pertjar, translation #27392 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12316133)" }
-    bases: [{ word: "Vuodessa", ref: "fi-0320" }, { word: "on", ref: "fi-0130" }, { word: "neljä", ref: "fi-0102" }, { word: "vuodenaikaa", ref: "fi-0806" }]
-  - id: "fi-3041"
-    target: "Tammikuu on vuoden ensimmäinen kuukausi."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #8649489 by alexvic, translation #27821 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8649489)" }
-    bases: [{ word: "Tammikuu", ref: "fi-0794" }, { word: "on", ref: "fi-0130" }, { word: "vuoden", ref: "fi-0320" }, { word: "ensimmäinen", ref: "fi-0119" }, { word: "kuukausi", ref: "fi-0319" }]
-  - id: "fi-3042"
     target: "Maaliskuu on vuoden kolmas kuukausi."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2671720 by Kalle63, translation #2140607 by MethodGT, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2671720)" }
     bases: [{ word: "Maaliskuu", ref: "fi-0796" }, { word: "on", ref: "fi-0130" }, { word: "vuoden", ref: "fi-0320" }, { word: "kolmas", ref: "fi-0120" }, { word: "kuukausi", ref: "fi-0319" }]
+  - id: "fi-3040"
+    target: "Tammikuu on vuoden ensimmäinen kuukausi."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8649489 by alexvic, translation #27821 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8649489)" }
+    bases: [{ word: "Tammikuu", ref: "fi-0794" }, { word: "on", ref: "fi-0130" }, { word: "vuoden", ref: "fi-0320" }, { word: "ensimmäinen", ref: "fi-0119" }, { word: "kuukausi", ref: "fi-0319" }]
+  - id: "fi-3041"
+    target: "Sadekausi alkaa kesäkuussa."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5775539 by Orava, translation #26683 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5775539)" }
+    bases: [{ word: "Sadekausi", base: "sadekausi" }, { word: "alkaa", ref: "fi-0143" }, { word: "kesäkuussa", ref: "fi-0799" }]
+  - id: "fi-3042"
+    target: "Huhtikuu on julmin kuukausi."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8274920 by Thanuir, translation #1772989 by Scott, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8274920)" }
+    bases: [{ word: "Huhtikuu", ref: "fi-0797" }, { word: "on", ref: "fi-0130" }, { word: "julmin", base: "julma" }, { word: "kuukausi", ref: "fi-0319" }]
