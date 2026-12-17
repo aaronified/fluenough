@@ -1,0 +1,769 @@
+schema: 1
+id: "nl-situation-phrases"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+source: "Dutch sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Dutch sentence ids #8704141, #4919797, #481120, #9172891, #7999932, #7204149, #848916, #377813, #12337057, #7814275, #7207012, #8127836, #4943439, #13802754, #12292157, #4927323, #13360565, #4573217, #6003116, #8580727, #377965, #765035, #439361, #384940, #381355, #412334, #702717, #698234, #377848, #377530, #5014064, #13728336, #5507039, #448708, #3284112, #9451764, #8113580, #4618674, #13965056, #4654791, #1016409, #1046394, #377823, #717201, #1660958, #688918, #12316205, #1400232, #4352540, #7781910, #8577701, #7460070, #2794327, #481108, #4927406, #13453564, #1426965, #5502503, #1448079, #14052076, #2340162, #1253323, #4581888, #4558027, #379494, #375832, #4740877, #1108686, #7980917, #4073884, #12998133, #8618809, #1060554, #10638373, #9051845, #13001290; English sentence ids #5942221, #5840395, #479016, #57207, #2387468, #2111500, #39748, #2418, #1559840, #42448, #54925, #8758473, #40017, #1886097, #12292148, #4495206, #13360549, #435203, #715671, #54373, #2370, #487006, #409602, #1814, #367935, #19371, #1717, #37512, #1712, #282102, #462526, #6037016, #324736, #436427, #2835703, #1655876, #4135188, #1651, #13964790, #269559, #282553, #48623, #51482, #544611, #4296584, #43440, #11045038, #1256377, #3798934, #1103023, #9457399, #2387466, #35228, #479006, #2549424, #2326561, #1477960, #5499963, #1448081, #9051513, #256981, #18432, #499617, #38387, #374827, #4771541, #1437, #1108683, #7910288, #1829639, #2245027, #19587, #582309, #7860543, #1627352, #2245029. Nothing is composed: every sentence is a real Tatoeba pair, chosen for a situation sheet."
+tags: ["beginner", "situations", "unreviewed"]
+cards:
+  - id: "nl-7200"
+    target: "Bel een taxi."
+    ipa: "bɛl ən ˈtɑksi"
+    phonetic: "[bɛl ən ˈtɑksi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8704141" }
+    bases: [{ word: "Bel", ref: "nl-2408" }, { word: "een", ref: "nl-0109" }, { word: "taxi", ref: "nl-3108" }]
+  - id: "nl-7201"
+    target: "Ik heb een taxi nodig."
+    ipa: "ɪk ɦɛp ən ˈtɑksi ˈnoːdəx"
+    phonetic: "[ɪk ɦɛp ən ˈtɑksi ˈnoʊdəx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4919797" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "een", ref: "nl-0109" }, { word: "taxi", ref: "nl-3108" }, { word: "nodig", ref: "nl-2156" }]
+  - id: "nl-7202"
+    target: "Kunt u een taxi voor me bestellen?"
+    ipa: "kʏnt y ən ˈtɑksi voːr mə bəˈstɛlən"
+    phonetic: "[kʏnt y ən ˈtɑksi vʊːr mə bəˈstɛlən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/481120" }
+    bases: [{ word: "Kunt", ref: "nl-5469" }, { word: "u", ref: "nl-1405" }, { word: "een", ref: "nl-0109" }, { word: "taxi", ref: "nl-3108" }, { word: "voor", ref: "nl-0828" }, { word: "me", ref: "nl-1402" }, { word: "bestellen", ref: "nl-2423" }]
+  - id: "nl-7203"
+    target: "Kan ik hier een taxi nemen?"
+    ipa: "kɑn ɪk ɦir ən ˈtɑksi ˈneːmən"
+    phonetic: "[kɑn ɪk ɦiːr ən ˈtɑksi ˈneɪmən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9172891" }
+    bases: [{ word: "Kan", ref: "nl-5469" }, { word: "ik", ref: "nl-0103" }, { word: "hier", ref: "nl-0127" }, { word: "een", ref: "nl-0109" }, { word: "taxi", ref: "nl-3108" }, { word: "nemen", ref: "nl-1801" }]
+  - id: "nl-7204"
+    target: "Ik heb een taxi nodig naar het vliegveld."
+    ipa: "ɪk ɦɛp ən ˈtɑksi ˈnoːdəx naːr ɦɛt ˈvlixvəlt"
+    phonetic: "[ɪk ɦɛp ən ˈtɑksi ˈnoʊdəx naːr ɦɛt ˈflixvəlˤt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7999932" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "een", ref: "nl-0109" }, { word: "taxi", ref: "nl-3108" }, { word: "nodig", ref: "nl-2156" }, { word: "naar", ref: "nl-0826" }, { word: "het", ref: "nl-0829" }, { word: "vliegveld", ref: "nl-3335" }]
+  - id: "nl-7205"
+    target: "Stop hier."
+    ipa: "stɔp ɦir"
+    phonetic: "[stɔp ɦiːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7204149" }
+    bases: [{ word: "Stop", ref: "nl-5476" }, { word: "hier", ref: "nl-0127" }]
+  - id: "nl-7206"
+    target: "Hou het wisselgeld!"
+    ipa: "ɦɑu ɦɛt ˈʋɪsəlɣəlt"
+    phonetic: "[ɦɑʊ ɦɛt ˈʋɪsəlˤɣəlˤt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/848916" }
+    bases: [{ word: "Hou", ref: "nl-2400" }, { word: "het", ref: "nl-0829" }, { word: "wisselgeld", ref: "nl-6072" }]
+  - id: "nl-7207"
+    target: "Hoeveel kost het?"
+    ipa: "ɦuˈveːl kɔst ɦɛt"
+    phonetic: "[ɦuˈveɪlˤ kɔst ɦɛt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/377813" }
+    bases: [{ word: "Hoeveel", ref: "nl-1303" }, { word: "kost", ref: "nl-5527" }, { word: "het", ref: "nl-0829" }]
+  - id: "nl-7208"
+    target: "Wat kost dit?"
+    ipa: "ʋɑt kɔst dɪt"
+    phonetic: "[ʋɑt kɔst dɪt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12337057" }
+    bases: [{ word: "Wat", ref: "nl-0129" }, { word: "kost", ref: "nl-5527" }, { word: "dit", ref: "nl-0832" }]
+  - id: "nl-7209"
+    target: "Dat is te duur."
+    ipa: "dɑt ɪs tə dyr"
+    phonetic: "[dɑt ɪs tə dyːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7814275" }
+    bases: [{ word: "Dat", ref: "nl-0833" }, { word: "is", ref: "nl-0837" }, { word: "te", ref: "nl-1905" }, { word: "duur", ref: "nl-2128" }]
+  - id: "nl-7210"
+    target: "Ik neem het."
+    ipa: "ɪk neːm ɦɛt"
+    phonetic: "[ɪk neɪm ɦɛt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7207012" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "neem", ref: "nl-1801" }, { word: "het", ref: "nl-0829" }]
+  - id: "nl-7211"
+    target: "Mag ik pinnen?"
+    ipa: "mɑx ɪk ˈpɪnən"
+    phonetic: "[mɑx ɪk ˈpɪnən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8127836" }
+    bases: [{ word: "Mag", ref: "nl-1815" }, { word: "ik", ref: "nl-0103" }, { word: "pinnen", ref: "nl-2812" }]
+  - id: "nl-7212"
+    target: "Ik kijk alleen even rond."
+    ipa: "ɪk kɛik ɑˈleːn ˈeːvən rɔnt"
+    phonetic: "[ɪk kɛɪk ɑˈleɪn ˈeɪvən rɔnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4943439" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "kijk", ref: "nl-1803" }, { word: "alleen", ref: "nl-1923" }, { word: "even", ref: "nl-1936" }, { word: "rond", ref: "nl-2324" }]
+  - id: "nl-7213"
+    target: "Heeft u er meer?"
+    ipa: "ɦeːft y ɛr meːr"
+    phonetic: "[ɦeɪft y ɛr mɪːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13802754" }
+    bases: [{ word: "Heeft", ref: "nl-0838" }, { word: "u", ref: "nl-1405" }, { word: "er", ref: "nl-1423" }, { word: "meer", ref: "nl-5642" }]
+  - id: "nl-7214"
+    target: "Ik wil graag iets kopen."
+    ipa: "ɪk ʋɪl ɣraːx its ˈkoːpən"
+    phonetic: "[ɪk ʋɪlˤ ɣraːx its ˈkoʊpən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12292157" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "wil", ref: "nl-1813" }, { word: "graag", base: "graag" }, { word: "iets", ref: "nl-1415" }, { word: "kopen", ref: "nl-1822" }]
+  - id: "nl-7215"
+    target: "Welke is goedkoper?"
+    ipa: "ˈʋɛlkə ɪs ˈɣutkoːpər"
+    phonetic: "[ˈʋɛlˤkə ɪs ˈxutkoːpər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4927323" }
+    bases: [{ word: "Welke", ref: "nl-1315" }, { word: "is", ref: "nl-0837" }, { word: "goedkoper", ref: "nl-2129" }]
+  - id: "nl-7216"
+    target: "Een tafel voor twee, alstublieft."
+    ipa: "ən ˈtaːfəl voːr tʋeː ɑlstyˈblift"
+    phonetic: "[ən ˈtaːfəlˤ vʊːr tʋeɪ ɑlˤstyˈblift]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13360565" }
+    bases: [{ word: "Een", ref: "nl-0109" }, { word: "tafel", ref: "nl-3510" }, { word: "voor", ref: "nl-0828" }, { word: "twee", ref: "nl-0110" }, { word: "alstublieft", base: "alstublieft" }]
+  - id: "nl-7217"
+    target: "Mag ik de rekening?"
+    ipa: "mɑx ɪk də ˈreːkənɪŋ"
+    phonetic: "[mɑx ɪɡ də ˈreɪkənɪŋ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4573217" }
+    bases: [{ word: "Mag", ref: "nl-1815" }, { word: "ik", ref: "nl-0103" }, { word: "de", ref: "nl-0820" }, { word: "rekening", base: "rekening" }]
+  - id: "nl-7218"
+    target: "Twee koffie, graag."
+    ipa: "tʋeː ˈkɔfi ɣraːx"
+    phonetic: "[tʋeɪ ˈkɔfi ɣraːx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6003116" }
+    bases: [{ word: "Twee", ref: "nl-0110" }, { word: "koffie", ref: "nl-2731" }, { word: "graag", base: "graag" }]
+  - id: "nl-7219"
+    target: "Wilt u bestellen?"
+    ipa: "ʋɪlt y bəˈstɛlən"
+    phonetic: "[ʋɪlˤt y bəˈstɛlən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8580727" }
+    bases: [{ word: "Wilt", ref: "nl-1813" }, { word: "u", ref: "nl-1405" }, { word: "bestellen", ref: "nl-2423" }]
+  - id: "nl-7220"
+    target: "Eet smakelijk!"
+    ipa: "eːt ˈsmaːkələk"
+    phonetic: "[eɪt ˈsmaːkələk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/377965" }
+    bases: [{ word: "Eet", ref: "nl-0122" }, { word: "smakelijk", ref: "nl-5219" }]
+  - id: "nl-7221"
+    target: "Proost!"
+    ipa: "proːst"
+    phonetic: "[proʊst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/765035" }
+    bases: [{ word: "Proost", base: "proost" }]
+  - id: "nl-7222"
+    target: "Ik heb honger."
+    ipa: "ɪk ɦɛp ˈɦɔŋər"
+    phonetic: "[ɪk ɦɛp ˈɦɔŋər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/439361" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "honger", base: "honger" }]
+  - id: "nl-7223"
+    target: "Ik heb dorst."
+    ipa: "ɪk ɦɛp dɔrst"
+    phonetic: "[ɪk ɦɛp dɔrst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/384940" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "dorst", base: "dorst" }]
+  - id: "nl-7224"
+    target: "Ik ben vegetariër."
+    ipa: "ɪk bɛn vəɣətaːriˈɛr"
+    phonetic: "[ɪɡ bɛn vəɣətaːriˈɛr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/381355" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "ben", ref: "nl-0837" }, { word: "vegetariër", base: "vegetariër" }]
+  - id: "nl-7225"
+    target: "Ik ben allergisch voor vis."
+    ipa: "ɪk bɛn ɑˈlɛrɣis voːr vɪs"
+    phonetic: "[ɪɡ bɛn ɑˈlɛrɣis fʊːr vɪs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/412334" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "ben", ref: "nl-0837" }, { word: "allergisch", base: "allergisch" }, { word: "voor", ref: "nl-0828" }, { word: "vis", ref: "nl-2707" }]
+  - id: "nl-7226"
+    target: "Ik voel me niet goed."
+    ipa: "ɪk vul mə nit ɣut"
+    phonetic: "[ɪk fulˤ mə nit xut]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/702717" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "voel", ref: "nl-5934" }, { word: "me", ref: "nl-1402" }, { word: "niet", ref: "nl-0834" }, { word: "goed", ref: "nl-0124" }]
+  - id: "nl-7227"
+    target: "Waar doet het pijn?"
+    ipa: "ʋaːr dut ɦɛt pɛin"
+    phonetic: "[ʋaːr dut ɦɛt pɛɪn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/698234" }
+    bases: [{ word: "Waar", ref: "nl-0836" }, { word: "doet", ref: "nl-1843" }, { word: "het", ref: "nl-0829" }, { word: "pijn", ref: "nl-3222" }]
+  - id: "nl-7228"
+    target: "Ik heb hoofdpijn."
+    ipa: "ɪk ɦɛp ɦoːftˈpɛin"
+    phonetic: "[ɪk ɦɛp ɦoːftˈpɛɪn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/377848" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "hoofdpijn", ref: "nl-3230" }]
+  - id: "nl-7229"
+    target: "Ik heb koorts."
+    ipa: "ɪk ɦɛp koːrts"
+    phonetic: "[ɪk ɦɛp kʊːrts]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/377530" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "koorts", ref: "nl-5178" }]
+  - id: "nl-7230"
+    target: "Dat doet pijn."
+    ipa: "dɑt dut pɛin"
+    phonetic: "[dɑt dut pɛɪn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5014064" }
+    bases: [{ word: "Dat", ref: "nl-0833" }, { word: "doet", ref: "nl-1843" }, { word: "pijn", ref: "nl-3222" }]
+  - id: "nl-7231"
+    target: "Ik moet naar de dokter."
+    ipa: "ɪk mut naːr də ˈdɔktər"
+    phonetic: "[ɪk mut naːr də ˈdɔktər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13728336" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "moet", ref: "nl-1814" }, { word: "naar", ref: "nl-0826" }, { word: "de", ref: "nl-0820" }, { word: "dokter", ref: "nl-2514" }]
+  - id: "nl-7232"
+    target: "Hebt u een afspraak?"
+    ipa: "ɦɛpt y ən ˈɑfspraːk"
+    phonetic: "[ɦɛpt y ən ˈɑfspraːk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5507039" }
+    bases: [{ word: "Hebt", ref: "nl-0838" }, { word: "u", ref: "nl-1405" }, { word: "een", ref: "nl-0109" }, { word: "afspraak", base: "afspraak" }]
+  - id: "nl-7233"
+    target: "Ik ben ziek."
+    ipa: "ɪk bɛn zik"
+    phonetic: "[ɪɡ bɛn zik]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/448708" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "ben", ref: "nl-0837" }, { word: "ziek", ref: "nl-2114" }]
+  - id: "nl-7234"
+    target: "Ben je voor iets allergisch?"
+    ipa: "bɛn jə voːr its ɑˈlɛrɣis"
+    phonetic: "[bɛn jə vʊːr its ɑˈlɛrɣis]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3284112" }
+    bases: [{ word: "Ben", ref: "nl-0837" }, { word: "je", ref: "nl-0831" }, { word: "voor", ref: "nl-0828" }, { word: "iets", ref: "nl-1415" }, { word: "allergisch", base: "allergisch" }]
+  - id: "nl-7235"
+    target: "Hoe kom ik bij de bibliotheek?"
+    ipa: "ɦu kɔm ɪk bɛi də biblioːˈteːk"
+    phonetic: "[ɦu kɔm ɪɡ bɛɪ də biblioːˈteɪk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9451764" }
+    bases: [{ word: "Hoe", base: "hoe" }, { word: "kom", ref: "nl-0840" }, { word: "ik", ref: "nl-0103" }, { word: "bij", ref: "nl-3718" }, { word: "de", ref: "nl-0820" }, { word: "bibliotheek", ref: "nl-3305" }]
+  - id: "nl-7236"
+    target: "Hoe kom ik van hier op het station?"
+    ipa: "ɦu kɔm ɪk vɑn ɦir ɔp ɦɛt staːˈʃɔn"
+    phonetic: "[ɦu kɔm ɪk fɑn ɦiːr ɔp ɦɛt staːˈʃɔn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8113580" }
+    bases: [{ word: "Hoe", base: "hoe" }, { word: "kom", ref: "nl-0840" }, { word: "ik", ref: "nl-0103" }, { word: "van", ref: "nl-0827" }, { word: "hier", ref: "nl-0127" }, { word: "op", ref: "nl-2322" }, { word: "het", ref: "nl-0829" }, { word: "station", ref: "nl-3109" }]
+  - id: "nl-7237"
+    target: "Is het ver van hier?"
+    ipa: "ɪs ɦɛt vɛr vɑn ɦir"
+    phonetic: "[ɪs ɦɛt fɛr vɑn ɦiːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4618674" }
+    bases: [{ word: "Is", ref: "nl-0837" }, { word: "het", ref: "nl-0829" }, { word: "ver", ref: "nl-2315" }, { word: "van", ref: "nl-0827" }, { word: "hier", ref: "nl-0127" }]
+  - id: "nl-7238"
+    target: "Sla bij de verkeerslichten linksaf."
+    ipa: "slaː bɛi də vərˈkeːrslɪxtən ˈlɪŋksɑf"
+    phonetic: "[slaː bɛɪ də vərˈkɪːrslɪxtən ˈlɪŋksɑf]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13965056" }
+    bases: [{ word: "Sla", ref: "nl-2724" }, { word: "bij", ref: "nl-3718" }, { word: "de", ref: "nl-0820" }, { word: "verkeerslichten", ref: "nl-3006" }, { word: "linksaf", ref: "nl-3012" }]
+  - id: "nl-7239"
+    target: "Ga rechtdoor."
+    ipa: "ɣaː ˈrɛxtdoːr"
+    phonetic: "[ɣaː ˈrɛxtdoːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4654791" }
+    bases: [{ word: "Ga", ref: "nl-0841" }, { word: "rechtdoor", ref: "nl-3000" }]
+  - id: "nl-7240"
+    target: "Waar is het museum?"
+    ipa: "ʋaːr ɪs ɦɛt ˌmyˈzeːʏm"
+    phonetic: "[ʋaːr ɪs ɦɛt ˌmyˈzeːʏm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1016409" }
+    bases: [{ word: "Waar", ref: "nl-0836" }, { word: "is", ref: "nl-0837" }, { word: "het", ref: "nl-0829" }, { word: "museum", ref: "nl-3309" }]
+  - id: "nl-7241"
+    target: "Waar is de bank?"
+    ipa: "ʋaːr ɪs də bɑŋk"
+    phonetic: "[ʋaːr ɪs də bɑŋk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1046394" }
+    bases: [{ word: "Waar", ref: "nl-0836" }, { word: "is", ref: "nl-0837" }, { word: "de", ref: "nl-0820" }, { word: "bank", ref: "nl-3304" }]
+  - id: "nl-7242"
+    target: "Pardon, ik ben verdwaald."
+    ipa: "pɑrˈdɔn ɪk bɛn vərˈdʋaːlt"
+    phonetic: "[pɑrˈdɔn ɪɡ bɛn vərˈdʋaːlˤt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/377823" }
+    bases: [{ word: "Pardon", base: "pardon" }, { word: "ik", ref: "nl-0103" }, { word: "ben", ref: "nl-0837" }, { word: "verdwaald", base: "verdwaald" }]
+  - id: "nl-7243"
+    target: "Waar is het station?"
+    ipa: "ʋaːr ɪs ɦɛt staːˈʃɔn"
+    phonetic: "[ʋaːr ɪs ɦɛt staːˈʃɔn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/717201" }
+    bases: [{ word: "Waar", ref: "nl-0836" }, { word: "is", ref: "nl-0837" }, { word: "het", ref: "nl-0829" }, { word: "station", ref: "nl-3109" }]
+  - id: "nl-7244"
+    target: "Hoe laat vertrekt de trein?"
+    ipa: "ɦu laːt vərˈtrɛkt də trɛin"
+    phonetic: "[ɦu laːt fərˈtrɛkt də trɛɪn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1660958" }
+    bases: [{ word: "Hoe", base: "hoe" }, { word: "laat", ref: "nl-1941" }, { word: "vertrekt", ref: "nl-5488" }, { word: "de", ref: "nl-0820" }, { word: "trein", ref: "nl-3102" }]
+  - id: "nl-7245"
+    target: "Uit welk station vertrekt de trein?"
+    ipa: "œyt ʋɛlk staːˈʃɔn vərˈtrɛkt də trɛin"
+    phonetic: "[œʏt ʋɛlˤk staːˈʃɔn vərˈtrɛkt də trɛɪn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/688918" }
+    bases: [{ word: "Uit", ref: "nl-2318" }, { word: "welk", ref: "nl-1304" }, { word: "station", ref: "nl-3109" }, { word: "vertrekt", ref: "nl-5488" }, { word: "de", ref: "nl-0820" }, { word: "trein", ref: "nl-3102" }]
+  - id: "nl-7246"
+    target: "Wat kost een retourtje?"
+    ipa: "ʋɑt kɔst ən ˈreːtɑurtjə"
+    phonetic: "[ʋɑt kɔst ən ˈreɪtɑʊrtjə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12316205" }
+    bases: [{ word: "Wat", ref: "nl-0129" }, { word: "kost", ref: "nl-5527" }, { word: "een", ref: "nl-0109" }, { word: "retourtje", base: "retour" }]
+  - id: "nl-7247"
+    target: "Heb je een kaartje?"
+    ipa: "ɦɛp jə ən ˈkaːrtjə"
+    phonetic: "[ɦɛp jə ən ˈkaːrtjə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1400232" }
+    bases: [{ word: "Heb", ref: "nl-0838" }, { word: "je", ref: "nl-0831" }, { word: "een", ref: "nl-0109" }, { word: "kaartje", ref: "nl-3007" }]
+  - id: "nl-7248"
+    target: "Stopt de bus hier?"
+    ipa: "stɔpt də bʏs ɦir"
+    phonetic: "[stɔpt də bʏs ɦiːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4352540" }
+    bases: [{ word: "Stopt", ref: "nl-5476" }, { word: "de", ref: "nl-0820" }, { word: "bus", ref: "nl-3103" }, { word: "hier", ref: "nl-0127" }]
+  - id: "nl-7249"
+    target: "Waar is de bus?"
+    ipa: "ʋaːr ɪs də bʏs"
+    phonetic: "[ʋaːr ɪs də bʏs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7781910" }
+    bases: [{ word: "Waar", ref: "nl-0836" }, { word: "is", ref: "nl-0837" }, { word: "de", ref: "nl-0820" }, { word: "bus", ref: "nl-3103" }]
+  - id: "nl-7250"
+    target: "Hebt u een kamer?"
+    ipa: "ɦɛpt y ən ˈkaːmər"
+    phonetic: "[ɦɛpt y ən ˈkaːmər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8577701" }
+    bases: [{ word: "Hebt", ref: "nl-0838" }, { word: "u", ref: "nl-1405" }, { word: "een", ref: "nl-0109" }, { word: "kamer", ref: "nl-3500" }]
+  - id: "nl-7251"
+    target: "Ik heb een kamer nodig."
+    ipa: "ɪk ɦɛp ən ˈkaːmər ˈnoːdəx"
+    phonetic: "[ɪk ɦɛp ən ˈkaːmər ˈnoʊdəx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7460070" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "een", ref: "nl-0109" }, { word: "kamer", ref: "nl-3500" }, { word: "nodig", ref: "nl-2156" }]
+  - id: "nl-7252"
+    target: "Wilt u een kamer met een bad of een douche?"
+    ipa: "ʋɪlt y ən ˈkaːmər mɛt ən bɑt ɔf ən duʃ"
+    phonetic: "[ʋɪlˤt y ən ˈkaːmər mɛt ən bɑt ɔf ən duʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2794327" }
+    bases: [{ word: "Wilt", ref: "nl-1813" }, { word: "u", ref: "nl-1405" }, { word: "een", ref: "nl-0109" }, { word: "kamer", ref: "nl-3500" }, { word: "met", ref: "nl-0835" }, { word: "bad", ref: "nl-3521" }, { word: "of", ref: "nl-0823" }, { word: "douche", ref: "nl-3520" }]
+  - id: "nl-7253"
+    target: "Hier is mijn sleutel."
+    ipa: "ɦir ɪs mɛin ˈsløːtəl"
+    phonetic: "[ɦiːr ɪs mɛɪn ˈsløʏtəlˤ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/481108" }
+    bases: [{ word: "Hier", ref: "nl-0127" }, { word: "is", ref: "nl-0837" }, { word: "mijn", ref: "nl-0830" }, { word: "sleutel", ref: "nl-3406" }]
+  - id: "nl-7254"
+    target: "Waar is de sleutel?"
+    ipa: "ʋaːr ɪs də ˈsløːtəl"
+    phonetic: "[ʋaːr ɪs də ˈsløʏtəlˤ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4927406" }
+    bases: [{ word: "Waar", ref: "nl-0836" }, { word: "is", ref: "nl-0837" }, { word: "de", ref: "nl-0820" }, { word: "sleutel", ref: "nl-3406" }]
+  - id: "nl-7255"
+    target: "Ik ben mijn sleutel vergeten."
+    ipa: "ɪk bɛn mɛin ˈsløːtəl vərˈɣeːtən"
+    phonetic: "[ɪɡ bɛn mɛɪn ˈsløʏtəlˤ vərˈɣeɪtən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13453564" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "ben", ref: "nl-0837" }, { word: "mijn", ref: "nl-0830" }, { word: "sleutel", ref: "nl-3406" }, { word: "vergeten", ref: "nl-1832" }]
+  - id: "nl-7256"
+    target: "Hoe laat ontbijten we?"
+    ipa: "ɦu laːt ɔntˈbɛitən ʋə"
+    phonetic: "[ɦu laːt ɔntˈbɛɪtən ʋə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1426965" }
+    bases: [{ word: "Hoe", base: "hoe" }, { word: "laat", ref: "nl-1941" }, { word: "ontbijten", ref: "nl-1835" }, { word: "we", ref: "nl-1439" }]
+  - id: "nl-7257"
+    target: "Ik zou graag geld opnemen."
+    ipa: "ɪk zɑu ɣraːx ɣɛlt ˈɔpneːmən"
+    phonetic: "[ɪk sɑʊ ɣraːx xɛlˤt ˈɔpneːmən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5502503" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "zou", base: "zullen" }, { word: "graag", base: "graag" }, { word: "geld", ref: "nl-2814" }, { word: "opnemen", ref: "nl-5535" }]
+  - id: "nl-7258"
+    target: "Ik moet postzegels kopen."
+    ipa: "ɪk mut ˈpɔstsəɣəls ˈkoːpən"
+    phonetic: "[ɪk mut ˈpɔstsəɣəlˤs ˈkoʊpən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1448079" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "moet", ref: "nl-1814" }, { word: "postzegels", ref: "nl-5383" }, { word: "kopen", ref: "nl-1822" }]
+  - id: "nl-7259"
+    target: "Hoeveel postzegels heeft u nodig?"
+    ipa: "ɦuˈveːl ˈpɔstsəɣəls ɦeːft y ˈnoːdəx"
+    phonetic: "[ɦuˈveɪlˤ ˈpɔstsəɣəlˤs ɦeɪft y ˈnoʊdəx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14052076" }
+    bases: [{ word: "Hoeveel", ref: "nl-1303" }, { word: "postzegels", ref: "nl-5383" }, { word: "heeft", ref: "nl-0838" }, { word: "u", ref: "nl-1405" }, { word: "nodig", ref: "nl-2156" }]
+  - id: "nl-7260"
+    target: "Ik moet naar de bank."
+    ipa: "ɪk mut naːr də bɑŋk"
+    phonetic: "[ɪk mut naːr də bɑŋk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2340162" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "moet", ref: "nl-1814" }, { word: "naar", ref: "nl-0826" }, { word: "de", ref: "nl-0820" }, { word: "bank", ref: "nl-3304" }]
+  - id: "nl-7261"
+    target: "Is de bank open?"
+    ipa: "ɪs də bɑŋk ˈoːpən"
+    phonetic: "[ɪs də bɑŋk ˈoʊpən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1253323" }
+    bases: [{ word: "Is", ref: "nl-0837" }, { word: "de", ref: "nl-0820" }, { word: "bank", ref: "nl-3304" }, { word: "open", ref: "nl-2141" }]
+  - id: "nl-7262"
+    target: "Aangenaam."
+    ipa: "ˈaːŋənaːm"
+    phonetic: "[ˈaːŋənaːm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4581888" }
+    bases: [{ word: "Aangenaam", ref: "nl-5762" }]
+  - id: "nl-7263"
+    target: "Het spijt me."
+    ipa: "ɦɛt spɛit mə"
+    phonetic: "[ɦɛt spɛɪt mə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4558027" }
+    bases: [{ word: "Het", ref: "nl-0829" }, { word: "spijt", base: "spijt" }, { word: "me", ref: "nl-1402" }]
+  - id: "nl-7264"
+    target: "Dank u wel!"
+    ipa: "dɑŋk y ʋɛl"
+    phonetic: "[dɑŋk y ʋɛlˤ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/379494" }
+    bases: [{ word: "Dank", ref: "nl-5261" }, { word: "u", ref: "nl-1405" }, { word: "wel", base: "wel" }]
+  - id: "nl-7265"
+    target: "Welkom!"
+    ipa: "ˈʋɛlkɔm"
+    phonetic: "[ˈʋɛlˤkɔm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/375832" }
+    bases: [{ word: "Welkom", ref: "nl-5711" }]
+  - id: "nl-7266"
+    target: "Gefeliciteerd!"
+    ipa: "ɣəˈfeːlisiteːrt"
+    phonetic: "[ɣəˈfeɪlisiteːrt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4740877" }
+    bases: [{ word: "Gefeliciteerd", ref: "nl-5088" }]
+  - id: "nl-7267"
+    target: "Tot morgen!"
+    ipa: "tɔt ˈmɔrɣən"
+    phonetic: "[tɔt ˈmɔrɣən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1108686" }
+    bases: [{ word: "Tot", base: "tot" }, { word: "morgen", ref: "nl-1913" }]
+  - id: "nl-7268"
+    target: "Politie!"
+    ipa: "poːˈlitsi"
+    phonetic: "[poːˈlitsi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7980917" }
+    bases: [{ word: "Politie", ref: "nl-6672" }]
+  - id: "nl-7269"
+    target: "Brand!"
+    ipa: "brɑnt"
+    phonetic: "[brɑnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4073884" }
+    bases: [{ word: "Brand", ref: "nl-6641" }]
+  - id: "nl-7270"
+    target: "Bel de politie."
+    ipa: "bɛl də poːˈlitsi"
+    phonetic: "[bɛlˤ də poːˈlitsi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12998133" }
+    bases: [{ word: "Bel", ref: "nl-2408" }, { word: "de", ref: "nl-0820" }, { word: "politie", ref: "nl-6672" }]
+  - id: "nl-7271"
+    target: "Bel een ambulance."
+    ipa: "bɛl ən ˈɑmbylɑnsə"
+    phonetic: "[bɛl ən ˈɑmbylɑnsə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8618809" }
+    bases: [{ word: "Bel", ref: "nl-2408" }, { word: "een", ref: "nl-0109" }, { word: "ambulance", base: "ambulance" }]
+  - id: "nl-7272"
+    target: "Ik heb hulp nodig."
+    ipa: "ɪk ɦɛp ɦʏlp ˈnoːdəx"
+    phonetic: "[ɪk ɦɛp ɦʏlˤp ˈnoʊdəx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1060554" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "hulp", ref: "nl-5258" }, { word: "nodig", ref: "nl-2156" }]
+  - id: "nl-7273"
+    target: "Iemand heeft mijn tas gestolen."
+    ipa: "ˈimɑnt ɦeːft mɛin tɑs ɣəˈstoːlən"
+    phonetic: "[ˈimɑnt ɦeɪft mɛɪn tɑs xəˈstoʊlən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10638373" }
+    bases: [{ word: "Iemand", ref: "nl-1412" }, { word: "heeft", ref: "nl-0838" }, { word: "mijn", ref: "nl-0830" }, { word: "tas", ref: "nl-2803" }, { word: "gestolen", ref: "nl-5502" }]
+  - id: "nl-7274"
+    target: "Help alsjeblieft!"
+    ipa: "ɦɛlp ɑlʃəˈblift"
+    phonetic: "[ɦɛlˤp ɑlˤʃəˈblift]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9051845" }
+    bases: [{ word: "Help", ref: "nl-1831" }, { word: "alsjeblieft", base: "alsjeblieft" }]
+  - id: "nl-7275"
+    target: "Bel het ziekenhuis."
+    ipa: "bɛl ɦɛt ˈzikənɦœys"
+    phonetic: "[bɛlˤ ɦɛt ˈsikənɦœʏs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13001290" }
+    bases: [{ word: "Bel", ref: "nl-2408" }, { word: "het", ref: "nl-0829" }, { word: "ziekenhuis", ref: "nl-3300" }]
