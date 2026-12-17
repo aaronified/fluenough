@@ -13,7 +13,8 @@
 #
 # The units up to the A1 milestone (fa-animals) are written: the phrasebook
 # and the first words, the script, the word units and the grammar units.
-# Every unit after the milestone is planned, so the course teaches each as
+# After the milestone the word units are written too (thin: Wiktionary words
+# only); the grammar units are planned, and the course teaches each as
 # "Coming" until its deck is written. The passages are placeholders: each
 # describes its unit's theme or grammar and is reworded when the passage
 # is written.
@@ -28,7 +29,7 @@ schema: 1
 kind: "path"
 id: "fa-path"
 language: "fa"
-description: "Persian: the planned path to B1. Written so far: A1 (the phrasebook, the first words, the script, the word units and the grammar units); the units after A1 are planned."
+description: "Persian: the planned path to B1. Written so far: A1 (the phrasebook, the first words, the script, the word units and the grammar units) and the A2 and B1 word units, thin and sourced from Wiktionary; the grammar units after A1 are planned."
 genders: []
 alphabet: ["fa-script-letters", "fa-script-letter-forms", "fa-script-vowel-marks"]
 units:
@@ -238,17 +239,20 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Persian on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "fa-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["fa-daily-life", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Persian on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Persian on the theme a day" } }
-  - planned: { id: "fa-weather", theme: "weather", words: 46 }
+  - decks: ["fa-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Persian on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Persian on the theme weather" } }
-  - planned: { id: "fa-calendar", theme: "calendar", words: 15 }
+  - decks: ["fa-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Persian on the theme calendar" } }
     reading_passages:
@@ -258,17 +262,20 @@ units:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Persian showing simple past" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Persian showing simple past" } }
-  - planned: { id: "fa-festivals", theme: "festivals", words: 41 }
+  - decks: ["fa-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Persian on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Persian on the theme festivals" } }
-  - planned: { id: "fa-shopping", theme: "shopping", words: 57 }
+  - decks: ["fa-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Persian on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Persian on the theme shopping" } }
-  - planned: { id: "fa-illness", theme: "illness", words: 51 }
+  - decks: ["fa-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Persian on the theme illness" } }
     reading_passages:
@@ -278,17 +285,20 @@ units:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Persian showing future" } }
     reading_passages:
       - { id: "grammar-future-text", text: { "en": "A short written text in Persian showing future" } }
-  - planned: { id: "fa-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["fa-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Persian on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Persian on the theme eating out" } }
-  - planned: { id: "fa-cooking", theme: "cooking", words: 51 }
+  - decks: ["fa-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Persian on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Persian on the theme cooking" } }
-  - planned: { id: "fa-help", theme: "help", words: 6 }
+  - decks: ["fa-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Persian on the theme help" } }
     reading_passages:
@@ -298,17 +308,20 @@ units:
       - { id: "grammar-object-marker-heard", text: { "en": "A short spoken passage in Persian showing object marker" } }
     reading_passages:
       - { id: "grammar-object-marker-text", text: { "en": "A short written text in Persian showing object marker" } }
-  - planned: { id: "fa-school", theme: "school", words: 57 }
+  - decks: ["fa-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Persian on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Persian on the theme school" } }
-  - planned: { id: "fa-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["fa-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Persian on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Persian on the theme hobbies" } }
-  - planned: { id: "fa-chores", theme: "chores", words: 46 }
+  - decks: ["fa-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Persian on the theme chores" } }
     reading_passages:
@@ -318,17 +331,20 @@ units:
       - { id: "grammar-compound-verbs-heard", text: { "en": "A short spoken passage in Persian showing compound verbs" } }
     reading_passages:
       - { id: "grammar-compound-verbs-text", text: { "en": "A short written text in Persian showing compound verbs" } }
-  - planned: { id: "fa-appearance", theme: "appearance", words: 56 }
+  - decks: ["fa-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Persian on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Persian on the theme appearance" } }
-  - planned: { id: "fa-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["fa-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Persian on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Persian on the theme more daily actions" } }
-  - planned: { id: "fa-phone", theme: "phone", words: 46 }
+  - decks: ["fa-phone", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Persian on the theme phone" } }
     reading_passages:
@@ -338,17 +354,20 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Persian showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Persian showing imperative" } }
-  - planned: { id: "fa-journey", theme: "journey", words: 62 }
+  - decks: ["fa-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Persian on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Persian on the theme journey" } }
-  - planned: { id: "fa-nature", theme: "nature", words: 56 }
+  - decks: ["fa-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Persian on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Persian on the theme nature" } }
-  - planned: { id: "fa-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["fa-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Persian on the theme describing a room" } }
     reading_passages:
@@ -358,33 +377,39 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Persian showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Persian showing comparison" } }
-  - planned: { id: "fa-workplace", theme: "workplace", words: 51 }
+  - decks: ["fa-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Persian on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Persian on the theme workplace" } }
-  - planned: { id: "fa-geography", theme: "geography", words: 51 }
+  - decks: ["fa-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Persian on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Persian on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "fa-health", theme: "health", words: 62 }
+  - decks: ["fa-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Persian on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Persian on the theme health" } }
-  - planned: { id: "fa-feelings", theme: "feelings", words: 62 }
+  - decks: ["fa-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Persian on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Persian on the theme feelings" } }
-  - planned: { id: "fa-news", theme: "news", words: 62 }
+  - decks: ["fa-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Persian on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Persian on the theme news" } }
-  - planned: { id: "fa-opinions", theme: "opinions", words: 57 }
+  - decks: ["fa-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Persian on the theme opinions" } }
     reading_passages:
@@ -394,22 +419,26 @@ units:
       - { id: "grammar-subjunctive-heard", text: { "en": "A short spoken passage in Persian showing subjunctive" } }
     reading_passages:
       - { id: "grammar-subjunctive-text", text: { "en": "A short written text in Persian showing subjunctive" } }
-  - planned: { id: "fa-travel", theme: "travel", words: 62 }
+  - decks: ["fa-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Persian on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Persian on the theme travel" } }
-  - planned: { id: "fa-services", theme: "services", words: 51 }
+  - decks: ["fa-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Persian on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Persian on the theme services" } }
-  - planned: { id: "fa-government", theme: "government", words: 46 }
+  - decks: ["fa-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Persian on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Persian on the theme government" } }
-  - planned: { id: "fa-technology", theme: "technology", words: 56 }
+  - decks: ["fa-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Persian on the theme technology" } }
     reading_passages:
@@ -419,17 +448,20 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Persian showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Persian showing relative clauses" } }
-  - planned: { id: "fa-careers", theme: "careers", words: 56 }
+  - decks: ["fa-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Persian on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Persian on the theme careers" } }
-  - planned: { id: "fa-environment", theme: "environment", words: 56 }
+  - decks: ["fa-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Persian on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Persian on the theme environment" } }
-  - planned: { id: "fa-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["fa-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Persian on the theme agriculture" } }
     reading_passages:
@@ -439,22 +471,26 @@ units:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Persian showing passive" } }
     reading_passages:
       - { id: "grammar-passive-text", text: { "en": "A short written text in Persian showing passive" } }
-  - planned: { id: "fa-cinema", theme: "cinema", words: 62 }
+  - decks: ["fa-cinema", "*"]
+    words: 62
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Persian on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Persian on the theme cinema" } }
-  - planned: { id: "fa-arts", theme: "arts", words: 51 }
+  - decks: ["fa-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Persian on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Persian on the theme arts" } }
-  - planned: { id: "fa-history", theme: "history", words: 51 }
+  - decks: ["fa-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Persian on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Persian on the theme history" } }
-  - planned: { id: "fa-weddings", theme: "weddings", words: 51 }
+  - decks: ["fa-weddings", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Persian on the theme weddings" } }
     reading_passages:
@@ -464,22 +500,26 @@ units:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Persian showing conditional clauses" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Persian showing conditional clauses" } }
-  - planned: { id: "fa-sports", theme: "sports", words: 46 }
+  - decks: ["fa-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Persian on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Persian on the theme sports" } }
-  - planned: { id: "fa-relationships", theme: "relationships", words: 51 }
+  - decks: ["fa-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Persian on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Persian on the theme relationships" } }
-  - planned: { id: "fa-housing", theme: "housing", words: 46 }
+  - decks: ["fa-housing", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Persian on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Persian on the theme housing" } }
-  - planned: { id: "fa-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["fa-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Persian on the theme emergencies" } }
     reading_passages:
@@ -489,17 +529,20 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Persian showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Persian showing reported speech" } }
-  - planned: { id: "fa-law", theme: "law", words: 41 }
+  - decks: ["fa-law", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Persian on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Persian on the theme law" } }
-  - planned: { id: "fa-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["fa-verbs-4", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Persian on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Persian on the theme story actions" } }
-  - planned: { id: "fa-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["fa-abstract-words", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Persian on the theme ideas and values" } }
     reading_passages:
