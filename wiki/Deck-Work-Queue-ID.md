@@ -35,3 +35,19 @@ Reviews: #1785 found two blockers (the enclitic rule split bertemu and bersalah;
 Left for the owner: an Indonesian speaker's review of `docs/review-queue/id.md` (composed examples from fixed frames, register claims, the e/ɛ choices, `gue`, `daku`/`dikau`/`engkau` as A1 cards); a phonetician's review of the narrow rules (final k as ʔ is the least certain, 67 cards; lax ɪ ʊ in closed final syllables, about 155 cards; dental t d not written); `bila` ("Bila ibu makan?" is not natural); the unverified `e` words outside the engine's table; the 29 older phrasebook and first-words cards still carry hand-written `ipa` that differs from the engine (stress after a schwa penult: empat, enam, lebih, pelan, mengerti; tolong; maaf; air; the ASCII g); units 31 to 82 (A2 and B1) and every genre deck, out of scope. Branches `decks/id-a1-wave1`, `decks/id-phonetics-wave1`, `tools/id-transcribe` and `phonetics/id-registry` are left for the owner to delete.
 
 Lessons: a Haiku worker given a bulk audit gave up after a few dozen cards, so give a mechanical audit to a Sonnet worker; the shared checkout accumulated stale staged state from a merged branch, so workers should use scratchpad worktrees only; the candidate list had to be curated by gloss (the dump's first sense is often wrong) and words dropped for lack of a gloss (sudah, akan, pernah) were added by hand from the entries.
+
+## 4. Completion pass, 2026-12-17
+
+Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba." Method as for Italian ([Deck-Work-Queue-IT](Deck-Work-Queue-IT.md), section 6 and 7): words and glosses only from the Indonesian entries of English Wiktionary (kaikki dump), IPA from the engine, examples only real Tatoeba pairs, culture only from public-domain English translations with translator, year and rights recorded. Branches `decks/id-c-<topic>`, one PR per batch to decks-live.
+
+### B1Progress before (computed from `origin/decks-live` path and decks, `B1Progress.of` logic; 82 units, A1 mark unit 30, A2 55, B1 81)
+
+| Measure | Value |
+|---|---|
+| Stage | Beta (A1 written; 51 units to B1 still planned) |
+| Planned words to B1 | 2,832 |
+| Written words (each unit capped at its plan) | 732 (26 percent) |
+| Grammar topics written | 3 of 12 (missing: affixes, comparison, imperative, passive, reduplication, register, reported-speech, subordinate-clauses, time-markers) |
+| Culture cards (genre `culture`, core) | 0 of 72 |
+| Situations file | none |
+| Dictionary | pack status on [Dictionary-Queue](Dictionary-Queue.md) |
