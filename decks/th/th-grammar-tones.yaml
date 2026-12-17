@@ -1,0 +1,81 @@
+schema: 1
+id: "th-grammar-tones"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and examples from English Wikipedia (Thai language; Thai alphabet) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["mid", "low", "falling", "high", "rising"]
+  entries:
+    - lemma: "kaa"
+      key: "kaa"
+      forms: { "mid": "คา", "low": "ข่า", "falling": "ค่า", "high": "ค้า", "rising": "ขา" }
+      readings: { "mid": "kaa", "low": "kàa", "falling": "kâa", "high": "káa", "rising": "kǎa" }
+      ipas: { "mid": "kʰaː˧", "low": "kʰaː˨˩", "falling": "kʰaː˥˩", "high": "kʰaː˦˥", "rising": "kʰaː˩˩˦" }
+    - lemma: "paa"
+      key: "paa"
+      forms: { "mid": "ปา", "low": "ป่า", "falling": "ป้า", "high": "ป๊า", "rising": "ป๋า" }
+      readings: { "mid": "bpaa", "low": "bpàa", "falling": "bpâa", "high": "bpáa", "rising": "bpǎa" }
+      ipas: { "mid": "paː˧", "low": "paː˨˩", "falling": "paː˥˩", "high": "paː˦˥", "rising": "paː˩˩˦" }
+    - lemma: "sii"
+      key: "sii"
+      forms: { "mid": "ซี", "low": "สี่", "falling": "ซี่", "high": "ซี้", "rising": "สี" }
+      readings: { "mid": "sii", "low": "sìi", "falling": "sîi", "high": "síi", "rising": "sǐi" }
+      ipas: { "mid": "siː˧", "low": "siː˨˩", "falling": "siː˥˩", "high": "siː˦˥", "rising": "siː˩˩˦" }
+    - lemma: "khon"
+      key: "khon"
+      forms: { "mid": "คน", "low": null, "falling": "ข้น", "high": "ค้น", "rising": "ขน" }
+      readings: { "mid": "kon", "falling": "kôn", "high": "kón", "rising": "kǒn" }
+      ipas: { "mid": "kʰon˧", "falling": "kʰon˥˩", "high": "kʰon˦˥", "rising": "kʰon˩˩˦" }
+    - lemma: "khun"
+      key: "khun"
+      forms: { "mid": "คุณ", "low": "ขุ่น", "falling": null, "high": "คุ้น", "rising": "ขุน" }
+      readings: { "mid": "khun", "low": "kùn", "high": "kún", "rising": "kǔn" }
+      ipas: { "mid": "kʰun˧", "low": "kʰun˨˩", "high": "kʰun˦˥", "rising": "kʰun˩˩˦" }
+    - lemma: "naa"
+      key: "naa"
+      forms: { "mid": "นา", "low": null, "falling": "น่า", "high": "น้า", "rising": "หนา" }
+      readings: { "mid": "naa", "falling": "nâa", "high": "náa", "rising": "nǎa" }
+      ipas: { "mid": "naː˧", "falling": "naː˥˩", "high": "naː˦˥", "rising": "naː˩˩˦" }
+    - lemma: "laa"
+      key: "laa"
+      forms: { "mid": "ลา", "low": null, "falling": "ล่า", "high": "ล้า", "rising": "หลา" }
+      readings: { "mid": "laa", "falling": "lâa", "high": "láa", "rising": "lǎa" }
+      ipas: { "mid": "laː˧", "falling": "laː˥˩", "high": "laː˦˥", "rising": "laː˩˩˦" }
+    - lemma: "maa"
+      key: "maa"
+      forms: { "mid": "มา", "low": null, "falling": null, "high": "ม้า", "rising": "หมา" }
+      readings: { "mid": "maa", "high": "máa", "rising": "mǎa" }
+      ipas: { "mid": "maː˧", "high": "maː˦˥", "rising": "maː˩˩˦" }
+    - lemma: "thoo"
+      key: "thoo"
+      forms: { "mid": "ทอ", "low": "ถ่อ", "falling": "ท่อ", "high": "ท้อ", "rising": null }
+      readings: { "mid": "tɔɔ", "low": "tɔ̀ɔ", "falling": "tɔ̂ɔ", "high": "tɔ́ɔ" }
+      ipas: { "mid": "tʰɔː˧", "low": "tʰɔː˨˩", "falling": "tʰɔː˥˩", "high": "tʰɔː˦˥" }
+    - lemma: "waang"
+      key: "waang"
+      forms: { "mid": "วาง", "low": "หว่าง", "falling": "ว่าง", "high": "ว้าง", "rising": null }
+      readings: { "mid": "waang", "low": "wàang", "falling": "wâang", "high": "wáang" }
+      ipas: { "mid": "waːŋ˧", "low": "waːŋ˨˩", "falling": "waːŋ˥˩", "high": "waːŋ˦˥" }
+    - lemma: "lom"
+      key: "lom"
+      forms: { "mid": "ลม", "low": "หล่ม", "falling": "ล่ม", "high": "ล้ม", "rising": null }
+      readings: { "mid": "lom", "low": "lòm", "falling": "lôm", "high": "lóm" }
+      ipas: { "mid": "lom˧", "low": "lom˨˩", "falling": "lom˥˩", "high": "lom˦˥" }
+    - lemma: "kao"
+      key: "kao"
+      forms: { "mid": "เกา", "low": "เก่า", "falling": null, "high": null, "rising": "เก๋า" }
+      readings: { "mid": "gao", "low": "gào", "rising": "gǎo" }
+      ipas: { "mid": "kaw˧", "low": "kaw˨˩", "rising": "kaw˩˩˦" }
+    - lemma: "suu"
+      key: "suu"
+      forms: { "mid": null, "low": "สื่อ", "falling": "ซื่อ", "high": "ซื้อ", "rising": "สือ" }
+      readings: { "low": "sʉ̀ʉ", "falling": "sʉ̂ʉ", "high": "sʉ́ʉ", "rising": "sʉ̌ʉ" }
+      ipas: { "low": "sɯː˨˩", "falling": "sɯː˥˩", "high": "sɯː˦˥", "rising": "sɯː˩˩˦" }
+    - lemma: "tao"
+      key: "tao"
+      forms: { "mid": "เตา", "low": "เต่า", "falling": "เต้า", "high": null, "rising": "เต๋า" }
+      readings: { "mid": "dtao", "low": "dtào", "falling": "dtâo", "rising": "dtǎo" }
+      ipas: { "mid": "taw˧", "low": "taw˨˩", "falling": "taw˥˩", "rising": "taw˩˩˦" }

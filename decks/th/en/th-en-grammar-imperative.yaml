@@ -1,0 +1,22 @@
+schema: 1
+id: "th-en-grammar-imperative"
+kind: "layer"
+core: "th-grammar-imperative"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Commands and requests"
+description: "The words that make commands, prohibitions and polite requests, with real Tatoeba sentences. Rules from Wikipedia and Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Commands and requests"
+  slot_name: "form"
+  slots: { "marker": "the word", "example": "a real sentence that uses it" }
+  entries:
+    yaa: "Do not"
+    si: "A final particle for emphasis or an order"
+    noi: "A little; a particle that softens a request"
+    karuna: "Please, added to a request"
+    prot: "Please"
+    chong: "A particle that marks a command or wish"
+    chuai: "To help; used to ask for help"
+  notes: "Thai verbs do not change for mood, so a command is made with an extra word. อย่า (yàa) means do not (Wiktionary). สิ (sì) or ซิ is placed at the end of a sentence to show emphasis or an imperative; it can come across as ordering someone to do something (Wikipedia, Thai language), while นะ (ná) softens a request. หน่อย (nɔ̀i), a little, is also a particle that softens a request, เถอะ (tə̀) is a sentence-final particle, and จง (jong) is used to indicate a command, requirement, request or wish. กรุณา (karunaa) and โปรด (bpròot) are the polite additions that mean please; ช่วย (chûai) is to help (Wiktionary). Sources: Wikipedia, Thai language (Particles); Wiktionary entries for each word; Tatoeba (CC BY 2.0 FR)."

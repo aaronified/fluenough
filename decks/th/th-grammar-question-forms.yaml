@@ -1,0 +1,88 @@
+schema: 1
+id: "th-grammar-question-forms"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "ไหม"
+      key: "mai-q"
+      reading: "mǎi"
+      ipa: "maj˩˩˦"
+      forms: { "marker": "ไหม", "example": "คุณหิวไหม?" }
+      readings: { "marker": "mǎi", "example": "khun hǐu mǎi" }
+      ipas: { "marker": "maj˩˩˦", "example": "kʰun˧ hiw˩˩˦ maj˩˩˦" }
+    - lemma: "หรือเปล่า"
+      key: "rue-plao"
+      reading: "rʉ̌ʉ-bplàao"
+      ipa: "rɯː˩˩˦.plaːw˨˩"
+      forms: { "marker": "หรือเปล่า", "example": "ฉันผิดหรือเปล่า?" }
+      readings: { "marker": "rʉ̌ʉ-bplàao", "example": "chǎn pìt rʉ̌ʉ-bplàao" }
+      ipas: { "marker": "rɯː˩˩˦.plaːw˨˩", "example": "tɕʰan˩˩˦ pʰit̚˨˩ rɯː˩˩˦.plaːw˨˩" }
+    - lemma: "หรือยัง"
+      key: "rue-yang"
+      reading: "rʉ̌ʉ-yang"
+      ipa: "rɯː˩˩˦.jaŋ˧"
+      forms: { "marker": "หรือยัง", "example": "เขามาหรือยัง" }
+      readings: { "marker": "rʉ̌ʉ-yang", "example": "kǎo maa rʉ̌ʉ-yang" }
+      ipas: { "marker": "rɯː˩˩˦.jaŋ˧", "example": "kʰaw˩˩˦ maː˧ rɯː˩˩˦.jaŋ˧" }
+    - lemma: "หรือ"
+      key: "rue"
+      reading: "rǔe"
+      ipa: "rɯ˩˩˦"
+      forms: { "marker": "หรือ", "example": "อีกแล้วหรือ" }
+      readings: { "marker": "rǔe", "example": "ìik lɛ́ɛo rǔe" }
+      ipas: { "marker": "rɯ˩˩˦", "example": "ʔiːk̚˨˩ lɛːw˦˥ rɯ˩˩˦" }
+    - lemma: "ใคร"
+      key: "khrai"
+      reading: "krai"
+      ipa: "kʰraj˧"
+      forms: { "marker": "ใคร", "example": "ใครปิดไฟ?" }
+      readings: { "marker": "krai", "example": "krai bpìt fai" }
+      ipas: { "marker": "kʰraj˧", "example": "kʰraj˧ pit̚˨˩ faj˧" }
+    - lemma: "อะไร"
+      key: "arai"
+      reading: "à-rai"
+      ipa: "ʔa˨˩.raj˧"
+      forms: { "marker": "อะไร", "example": "คุณทำอะไร?" }
+      readings: { "marker": "à-rai", "example": "khun tam à-rai" }
+      ipas: { "marker": "ʔa˨˩.raj˧", "example": "kʰun˧ tʰam˧ ʔa˨˩.raj˧" }
+    - lemma: "ที่ไหน"
+      key: "thi-nai"
+      reading: "tîi-nǎi"
+      ipa: "tʰiː˥˩.naj˩˩˦"
+      forms: { "marker": "ที่ไหน", "example": "คุณอยู่ที่ไหน?" }
+      readings: { "marker": "tîi-nǎi", "example": "khun yùu tîi-nǎi" }
+      ipas: { "marker": "tʰiː˥˩.naj˩˩˦", "example": "kʰun˧ juː˨˩ tʰiː˥˩.naj˩˩˦" }
+    - lemma: "ไหน"
+      key: "nai"
+      reading: "nǎi"
+      ipa: "naj˩˩˦"
+      forms: { "marker": "ไหน", "example": "คุณไปไหน?" }
+      readings: { "marker": "nǎi", "example": "khun bpai nǎi" }
+      ipas: { "marker": "naj˩˩˦", "example": "kʰun˧ paj˧ naj˩˩˦" }
+    - lemma: "ทำไม"
+      key: "thammai"
+      reading: "tam-mai"
+      ipa: "tʰam˧.maj˧"
+      forms: { "marker": "ทำไม", "example": "คุณถามทำไม?" }
+      readings: { "marker": "tam-mai", "example": "khun tǎam tam-mai" }
+      ipas: { "marker": "tʰam˧.maj˧", "example": "kʰun˧ tʰaːm˩˩˦ tʰam˧.maj˧" }
+    - lemma: "อย่างไร"
+      key: "yang-rai"
+      reading: "yàang-rai"
+      ipa: "jaːŋ˨˩.raj˧"
+      forms: { "marker": "อย่างไร", "example": "มันเป็นอย่างไร?" }
+      readings: { "marker": "yàang-rai", "example": "man bpen yàang-rai" }
+      ipas: { "marker": "jaːŋ˨˩.raj˧", "example": "man˧ pen˧ jaːŋ˨˩.raj˧" }
+    - lemma: "กี่"
+      key: "ki"
+      reading: "gìi"
+      ipa: "kiː˨˩"
+      forms: { "marker": "กี่", "example": "มีกี่สี?" }
+      readings: { "marker": "gìi", "example": "mii gìi sǐi" }
+      ipas: { "marker": "kiː˨˩", "example": "miː˧ kiː˨˩ siː˩˩˦" }

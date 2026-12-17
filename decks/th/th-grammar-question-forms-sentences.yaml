@@ -1,0 +1,451 @@
+schema: 1
+id: "th-grammar-question-forms-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8153"
+    target: "คุณหิวไหม?"
+    reading: "khun hǐu mǎi"
+    ipa: "kʰun˧ hiw˩˩˦ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "หิว", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878439" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "หิว", "ref": "th-0324" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8154"
+    target: "คุณมีรถไหม?"
+    reading: "khun mii rót mǎi"
+    ipa: "kʰun˧ miː˧ rot̚˦˥ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "มี", "รถ", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878511" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "รถ", "ref": "th-0699" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8155"
+    target: "คุณสนุกไหม?"
+    reading: "khun sà-nùk mǎi"
+    ipa: "kʰun˧ sa˨˩.nuk̚˨˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "สนุก", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8679061" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "สนุก", "ref": "th-0322" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8156"
+    target: "ฉันผิดหรือเปล่า?"
+    reading: "chǎn pìt rʉ̌ʉ-bplàao"
+    ipa: "tɕʰan˩˩˦ pʰit̚˨˩ rɯː˩˩˦.plaːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ผิด", "หรือเปล่า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878697" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ผิด", "ref": "th-0340" }
+      - { "word": "หรือเปล่า", "base": "หรือเปล่า", "reading": "rʉ̌ʉ-bplàao" }
+  - id: "th-8157"
+    target: "คุณรักเขาหรือเปล่า"
+    reading: "khun rák kǎo rʉ̌ʉ-bplàao"
+    ipa: "kʰun˧ rak̚˦˥ kʰaw˩˩˦ rɯː˩˩˦.plaːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "รัก", "เขา", "หรือเปล่า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2905558" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "รัก", "ref": "th-0187" }
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "หรือเปล่า", "base": "หรือเปล่า", "reading": "rʉ̌ʉ-bplàao" }
+  - id: "th-8158"
+    target: "ผมทำอะไรผิดหรือเปล่า"
+    reading: "pǒm tam à-rai pìt rʉ̌ʉ-bplàao"
+    ipa: "pʰom˩˩˦ tʰam˧ ʔa˨˩.raj˧ pʰit̚˨˩ rɯː˩˩˦.plaːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "ทำ", "อะไร", "ผิด", "หรือเปล่า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10064278" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ทำ", "ref": "th-0182" }
+      - { "word": "อะไร", "ref": "th-0031" }
+      - { "word": "ผิด", "ref": "th-0340" }
+      - { "word": "หรือเปล่า", "base": "หรือเปล่า", "reading": "rʉ̌ʉ-bplàao" }
+  - id: "th-8159"
+    target: "เขามาหรือยัง"
+    reading: "kǎo maa rʉ̌ʉ-yang"
+    ipa: "kʰaw˩˩˦ maː˧ rɯː˩˩˦.jaŋ˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เขา", "มา", "หรือยัง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1792814" }
+    bases:
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "มา", "ref": "th-0140" }
+      - { "word": "หรือยัง", "base": "หรือยัง", "reading": "rʉ̌ʉ-yang" }
+  - id: "th-8160"
+    target: "คุณง่วงหรือยัง"
+    reading: "khun ngûuang rʉ̌ʉ-yang"
+    ipa: "kʰun˧ ŋua̯ŋ˥˩ rɯː˩˩˦.jaŋ˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ง่วง", "หรือยัง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1202544" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ง่วง", "ref": "th-0326" }
+      - { "word": "หรือยัง", "base": "หรือยัง", "reading": "rʉ̌ʉ-yang" }
+  - id: "th-8161"
+    target: "คุณอ่านนี่หรือยัง"
+    reading: "khun àan nîi rʉ̌ʉ-yang"
+    ipa: "kʰun˧ ʔaːn˨˩ niː˥˩ rɯː˩˩˦.jaŋ˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "อ่าน", "นี่", "หรือยัง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10252993" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "อ่าน", "ref": "th-0173" }
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "หรือยัง", "base": "หรือยัง", "reading": "rʉ̌ʉ-yang" }
+  - id: "th-8162"
+    target: "อีกแล้วหรือ"
+    reading: "ìik lɛ́ɛo rǔe"
+    ipa: "ʔiːk̚˨˩ lɛːw˦˥ rɯ˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["อีก", "แล้ว", "หรือ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11533343" }
+    bases:
+      - { "word": "อีก", "ref": "th-0221" }
+      - { "word": "แล้ว", "ref": "th-0222" }
+      - { "word": "หรือ", "ref": "th-0006" }
+  - id: "th-8163"
+    target: "คุณชอบมันหรือ?"
+    reading: "khun chɔ̂ɔp man rǔe"
+    ipa: "kʰun˧ tɕʰɔːp̚˥˩ man˧ rɯ˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ชอบ", "มัน", "หรือ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8850954" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "หรือ", "ref": "th-0006" }
+  - id: "th-8164"
+    target: "แค่เท่านั้นหรือ?"
+    reading: "kɛ̂ɛ tâo-nán rǔe"
+    ipa: "kʰɛː˥˩ tʰaw˥˩.nan˦˥ rɯ˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["แค่", "เท่านั้น", "หรือ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669190" }
+    bases:
+      - { "word": "แค่", "ref": "th-0234" }
+      - { "word": "เท่านั้น", "ref": "th-0235" }
+      - { "word": "หรือ", "ref": "th-0006" }
+  - id: "th-8165"
+    target: "ใครปิดไฟ?"
+    reading: "krai bpìt fai"
+    ipa: "kʰraj˧ pit̚˨˩ faj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ใคร", "ปิด", "ไฟ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719775" }
+    bases:
+      - { "word": "ใคร", "ref": "th-0032" }
+      - { "word": "ปิด", "ref": "th-0192" }
+      - { "word": "ไฟ", "ref": "th-0842" }
+  - id: "th-8166"
+    target: "ใครสอนคุณ?"
+    reading: "krai sɔ̌ɔn khun"
+    ipa: "kʰraj˧ sɔːn˩˩˦ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ใคร", "สอน", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743264" }
+    bases:
+      - { "word": "ใคร", "ref": "th-0032" }
+      - { "word": "สอน", "ref": "th-0194" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-8167"
+    target: "ใครจะทำมัน?"
+    reading: "krai jà tam man"
+    ipa: "kʰraj˧ tɕaʔ˨˩ tʰam˧ man˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ใคร", "จะ", "ทำ", "มัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8715707" }
+    bases:
+      - { "word": "ใคร", "ref": "th-0032" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ทำ", "ref": "th-0182" }
+      - { "word": "มัน", "ref": "th-0048" }
+  - id: "th-8168"
+    target: "คุณทำอะไร?"
+    reading: "khun tam à-rai"
+    ipa: "kʰun˧ tʰam˧ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ทำ", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878756" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ทำ", "ref": "th-0182" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-8169"
+    target: "เธอมีอะไร?"
+    reading: "təə mii à-rai"
+    ipa: "tʰɤː˧ miː˧ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เธอ", "มี", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8703071" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-8170"
+    target: "คุณชื่ออะไร"
+    reading: "khun chʉ̂ʉ à-rai"
+    ipa: "kʰun˧ tɕʰɯː˥˩ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ชื่อ", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/6633670" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ชื่อ", "ref": "th-0135" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-8171"
+    target: "คุณอยู่ที่ไหน?"
+    reading: "khun yùu tîi-nǎi"
+    ipa: "kʰun˧ juː˨˩ tʰiː˥˩.naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "อยู่", "ที่ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878423" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "อยู่", "ref": "th-0139" }
+      - { "word": "ที่ไหน", "ref": "th-0033" }
+  - id: "th-8172"
+    target: "คุณเกิดที่ไหน?"
+    reading: "khun gə̀ət tîi-nǎi"
+    ipa: "kʰun˧ kɤːt̚˨˩ tʰiː˥˩.naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "เกิด", "ที่ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675782" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "เกิด", "ref": "th-0138" }
+      - { "word": "ที่ไหน", "ref": "th-0033" }
+  - id: "th-8173"
+    target: "เนยอยู่ที่ไหน?"
+    reading: "nəəi yùu tîi-nǎi"
+    ipa: "nɤːj˧ juː˨˩ tʰiː˥˩.naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เนย", "อยู่", "ที่ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720257" }
+    bases:
+      - { "word": "เนย", "ref": "th-0622" }
+      - { "word": "อยู่", "ref": "th-0139" }
+      - { "word": "ที่ไหน", "ref": "th-0033" }
+  - id: "th-8174"
+    target: "คุณไปไหน?"
+    reading: "khun bpai nǎi"
+    ipa: "kʰun˧ paj˧ naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ไป", "ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8676032" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "ไหน", "ref": "th-0040" }
+  - id: "th-8175"
+    target: "ลึกแค่ไหน?"
+    reading: "lʉ́k kɛ̂ɛ nǎi"
+    ipa: "lɯk̚˦˥ kʰɛː˥˩ naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ลึก", "แค่", "ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692094" }
+    bases:
+      - { "word": "ลึก", "ref": "th-0367" }
+      - { "word": "แค่", "ref": "th-0234" }
+      - { "word": "ไหน", "ref": "th-0040" }
+  - id: "th-8176"
+    target: "คุณจะไปทางไหน"
+    reading: "khun jà bpai taang nǎi"
+    ipa: "kʰun˧ tɕaʔ˨˩ paj˧ tʰaːŋ˧ naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "จะ", "ไป", "ทาง", "ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10264939" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "ทาง", "ref": "th-0686" }
+      - { "word": "ไหน", "ref": "th-0040" }
+  - id: "th-8177"
+    target: "คุณถามทำไม?"
+    reading: "khun tǎam tam-mai"
+    ipa: "kʰun˧ tʰaːm˩˩˦ tʰam˧.maj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ถาม", "ทำไม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878393" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ถาม", "ref": "th-0471" }
+      - { "word": "ทำไม", "ref": "th-0035" }
+  - id: "th-8178"
+    target: "ทำไมคุณวิ่ง?"
+    reading: "tam-mai khun wîng"
+    ipa: "tʰam˧.maj˧ kʰun˧ wiŋ˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ทำไม", "คุณ", "วิ่ง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720292" }
+    bases:
+      - { "word": "ทำไม", "ref": "th-0035" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "วิ่ง", "ref": "th-0170" }
+  - id: "th-8179"
+    target: "คุณร้องไห้ทำไม?"
+    reading: "khun rɔ́ɔng-hâai tam-mai"
+    ipa: "kʰun˧ rɔːŋ˦˥.haːj˥˩ tʰam˧.maj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ร้องไห้", "ทำไม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878420" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ร้องไห้", "ref": "th-0198" }
+      - { "word": "ทำไม", "ref": "th-0035" }
+  - id: "th-8180"
+    target: "มันเป็นอย่างไร?"
+    reading: "man bpen yàang-rai"
+    ipa: "man˧ pen˧ jaːŋ˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["มัน", "เป็น", "อย่างไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7879102" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "อย่างไร", "ref": "th-0036" }
+  - id: "th-8181"
+    target: "คุณเป็นอย่างไร?"
+    reading: "khun bpen yàang-rai"
+    ipa: "kʰun˧ pen˧ jaːŋ˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "เป็น", "อย่างไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8681591" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "อย่างไร", "ref": "th-0036" }
+  - id: "th-8182"
+    target: "พ่อคุณเป็นอย่างไร"
+    reading: "pɔ̂ɔ khun bpen yàang-rai"
+    ipa: "pʰɔː˥˩ kʰun˧ pen˧ jaːŋ˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["พ่อ", "คุณ", "เป็น", "อย่างไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7784389" }
+    bases:
+      - { "word": "พ่อ", "ref": "th-0072" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "อย่างไร", "ref": "th-0036" }
+  - id: "th-8183"
+    target: "มีกี่สี?"
+    reading: "mii gìi sǐi"
+    ipa: "miː˧ kiː˨˩ siː˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["มี", "กี่", "สี"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675752" }
+    bases:
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "กี่", "ref": "th-0038" }
+      - { "word": "สี", "ref": "th-0361" }
+  - id: "th-8184"
+    target: "คุณรู้กี่ภาษา"
+    reading: "khun rúu gìi paa-sǎa"
+    ipa: "kʰun˧ ruː˦˥ kiː˨˩ pʰaː˧.saː˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "รู้", "กี่", "ภาษา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11114090" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "รู้", "ref": "th-0184" }
+      - { "word": "กี่", "ref": "th-0038" }
+      - { "word": "ภาษา", "ref": "th-0145" }
+  - id: "th-8185"
+    target: "คุณมีรถยนต์กี่คัน"
+    reading: "khun mii rót-yon gìi kan"
+    ipa: "kʰun˧ miː˧ rot̚˦˥.jon˧ kiː˨˩ kʰan˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "มี", "รถยนต์", "กี่", "คัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10365951" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "รถยนต์", "ref": "th-0708" }
+      - { "word": "กี่", "ref": "th-0038" }
+      - { "word": "คัน", "ref": "th-0267" }

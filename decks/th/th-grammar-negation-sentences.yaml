@@ -1,0 +1,250 @@
+schema: 1
+id: "th-grammar-negation-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8114"
+    target: "มันไม่พอ"
+    reading: "man mâi pɔɔ"
+    ipa: "man˧ maj˥˩ pʰɔː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["มัน", "ไม่", "พอ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714349" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "พอ", "ref": "th-0281" }
+  - id: "th-8115"
+    target: "เราไม่บิน"
+    reading: "rao mâi bin"
+    ipa: "raw˧ maj˥˩ bin˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "ไม่", "บิน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/13951953" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "บิน", "ref": "th-0455" }
+  - id: "th-8116"
+    target: "ฉันไม่ชอบชา"
+    reading: "chǎn mâi chɔ̂ɔp chaa"
+    ipa: "tɕʰan˩˩˦ maj˥˩ tɕʰɔːp̚˥˩ tɕʰaː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ไม่", "ชอบ", "ชา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675696" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "ชา", "ref": "th-0570" }
+  - id: "th-8117"
+    target: "ฉันไม่ได้อ้วน"
+    reading: "chǎn mâi-dâi ûuan"
+    ipa: "tɕʰan˩˩˦ maj˥˩.daj˥˩ ʔua̯n˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ไม่ได้", "อ้วน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8703203" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่ได้", "base": "ไม่ได้", "reading": "mâi-dâi" }
+      - { "word": "อ้วน", "ref": "th-0316" }
+  - id: "th-8118"
+    target: "เขาไม่ได้ช่วย"
+    reading: "kǎo mâi-dâi chûai"
+    ipa: "kʰaw˩˩˦ maj˥˩.daj˥˩ tɕʰua̯j˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เขา", "ไม่ได้", "ช่วย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11883655" }
+    bases:
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "ไม่ได้", "base": "ไม่ได้", "reading": "mâi-dâi" }
+      - { "word": "ช่วย", "ref": "th-0205" }
+  - id: "th-8119"
+    target: "ผมบอกใครไม่ได้"
+    reading: "pǒm bɔ̀ɔk krai mâi-dâi"
+    ipa: "pʰom˩˩˦ bɔːk̚˨˩ kʰraj˧ maj˥˩.daj˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "บอก", "ใคร", "ไม่ได้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10162016" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "บอก", "ref": "th-0472" }
+      - { "word": "ใคร", "ref": "th-0032" }
+      - { "word": "ไม่ได้", "base": "ไม่ได้", "reading": "mâi-dâi" }
+  - id: "th-8120"
+    target: "มันไม่ใช่ปลา"
+    reading: "man mâi-châi bplaa"
+    ipa: "man˧ maj˥˩.tɕʰaj˥˩ plaː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["มัน", "ไม่ใช่", "ปลา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692345" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "ไม่ใช่", "base": "ไม่ใช่", "reading": "mâi-châi" }
+      - { "word": "ปลา", "ref": "th-0581" }
+  - id: "th-8121"
+    target: "เธอไม่ใช่เด็ก"
+    reading: "təə mâi-châi dèk"
+    ipa: "tʰɤː˧ maj˥˩.tɕʰaj˥˩ dek̚˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เธอ", "ไม่ใช่", "เด็ก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8722690" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "ไม่ใช่", "base": "ไม่ใช่", "reading": "mâi-châi" }
+      - { "word": "เด็ก", "ref": "th-0063" }
+  - id: "th-8122"
+    target: "ฉันไม่ใช่คนดัง"
+    reading: "chǎn mâi-châi kon dang"
+    ipa: "tɕʰan˩˩˦ maj˥˩.tɕʰaj˥˩ kʰon˧ daŋ˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ไม่ใช่", "คน", "ดัง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714404" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่ใช่", "base": "ไม่ใช่", "reading": "mâi-châi" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "ดัง", "ref": "th-0321" }
+  - id: "th-8123"
+    target: "ผมไม่มีแมว"
+    reading: "pǒm mâi-mii mɛɛo"
+    ipa: "pʰom˩˩˦ maj˥˩.miː˧ mɛːw˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "ไม่มี", "แมว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/776120" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ไม่มี", "base": "ไม่มี", "reading": "mâi-mii" }
+      - { "word": "แมว", "ref": "th-0925" }
+  - id: "th-8124"
+    target: "เขาไม่มีลูก"
+    reading: "kǎo mâi-mii lûuk"
+    ipa: "kʰaw˩˩˦ maj˥˩.miː˧ luːk̚˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เขา", "ไม่มี", "ลูก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1454142" }
+    bases:
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "ไม่มี", "base": "ไม่มี", "reading": "mâi-mii" }
+      - { "word": "ลูก", "ref": "th-0074" }
+  - id: "th-8125"
+    target: "เราไม่มีมัน"
+    reading: "rao mâi-mii man"
+    ipa: "raw˧ maj˥˩.miː˧ man˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "ไม่มี", "มัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7920739" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ไม่มี", "base": "ไม่มี", "reading": "mâi-mii" }
+      - { "word": "มัน", "ref": "th-0048" }
+  - id: "th-8126"
+    target: "ฉันไม่เคยดื่ม"
+    reading: "chǎn mâi-kəəi dʉ̀ʉm"
+    ipa: "tɕʰan˩˩˦ maj˥˩.kʰɤːj˧ dɯːm˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ไม่เคย", "ดื่ม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692052" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่เคย", "ref": "th-0230" }
+      - { "word": "ดื่ม", "ref": "th-0166" }
+  - id: "th-8127"
+    target: "ฉันไม่เคยพบเขา"
+    reading: "chǎn mâi-kəəi póp kǎo"
+    ipa: "tɕʰan˩˩˦ maj˥˩.kʰɤːj˧ pʰop̚˦˥ kʰaw˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ไม่เคย", "พบ", "เขา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8709495" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่เคย", "ref": "th-0230" }
+      - { "word": "พบ", "ref": "th-0467" }
+      - { "word": "เขา", "ref": "th-0047" }
+  - id: "th-8128"
+    target: "ทำไมคุณไม่เคยบอกผม"
+    reading: "tam-mai khun mâi-kəəi bɔ̀ɔk pǒm"
+    ipa: "tʰam˧.maj˧ kʰun˧ maj˥˩.kʰɤːj˧ bɔːk̚˨˩ pʰom˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ทำไม", "คุณ", "ไม่เคย", "บอก", "ผม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10143931" }
+    bases:
+      - { "word": "ทำไม", "ref": "th-0035" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ไม่เคย", "ref": "th-0230" }
+      - { "word": "บอก", "ref": "th-0472" }
+      - { "word": "ผม", "ref": "th-0043" }
+  - id: "th-8129"
+    target: "เขาไม่รู้อะไร"
+    reading: "kǎo mâi-rúu à-rai"
+    ipa: "kʰaw˩˩˦ maj˥˩.ruː˦˥ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เขา", "ไม่รู้", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/4558377" }
+    bases:
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "ไม่รู้", "base": "ไม่รู้", "reading": "mâi-rúu" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-8130"
+    target: "ฉันไม่รู้นั่น"
+    reading: "chǎn mâi-rúu nân"
+    ipa: "tɕʰan˩˩˦ maj˥˩.ruː˦˥ nan˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ไม่รู้", "นั่น"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669464" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่รู้", "base": "ไม่รู้", "reading": "mâi-rúu" }
+      - { "word": "นั่น", "ref": "th-0054" }
+  - id: "th-8131"
+    target: "ฉันยังไม่รู้เลย"
+    reading: "chǎn yang mâi-rúu ləəi"
+    ipa: "tɕʰan˩˩˦ jaŋ˧ maj˥˩.ruː˦˥ lɤːj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ยัง", "ไม่รู้", "เลย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8695432" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ยัง", "ref": "th-0223" }
+      - { "word": "ไม่รู้", "base": "ไม่รู้", "reading": "mâi-rúu" }
+      - { "word": "เลย", "ref": "th-0245" }

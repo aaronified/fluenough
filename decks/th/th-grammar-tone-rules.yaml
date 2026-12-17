@@ -1,0 +1,51 @@
+schema: 1
+id: "th-grammar-tone-rules"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and examples from English Wikipedia (Thai language; Thai alphabet) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["none", "ek", "tho", "tri", "chattawa"]
+  entries:
+    - lemma: "mid class bpo"
+      key: "bpo-mid"
+      forms: { "none": "ปา", "ek": "ป่า", "tho": "ป้า", "tri": "ป๊า", "chattawa": "ป๋า" }
+      readings: { "none": "bpaa", "ek": "bpàa", "tho": "bpâa", "tri": "bpáa", "chattawa": "bpǎa" }
+      ipas: { "none": "paː˧", "ek": "paː˨˩", "tho": "paː˥˩", "tri": "paː˦˥", "chattawa": "paː˩˩˦" }
+    - lemma: "high class kho"
+      key: "kho-high"
+      forms: { "none": "ขา", "ek": "ข่า", "tho": "ข้า", "tri": null, "chattawa": null }
+      readings: { "none": "kǎa", "ek": "kàa", "tho": "kâa" }
+      ipas: { "none": "kʰaː˩˩˦", "ek": "kʰaː˨˩", "tho": "kʰaː˥˩" }
+    - lemma: "high class pho"
+      key: "pho-high"
+      forms: { "none": "ผา", "ek": "ผ่า", "tho": "ผ้า", "tri": null, "chattawa": null }
+      readings: { "none": "pǎa", "ek": "pàa", "tho": "pâa" }
+      ipas: { "none": "pʰaː˩˩˦", "ek": "pʰaː˨˩", "tho": "pʰaː˥˩" }
+    - lemma: "high class fo"
+      key: "fo-high"
+      forms: { "none": "ฝา", "ek": "ฝ่า", "tho": "ฝ้า", "tri": null, "chattawa": null }
+      readings: { "none": "fǎa", "ek": "fàa", "tho": "fâa" }
+      ipas: { "none": "faː˩˩˦", "ek": "faː˨˩", "tho": "faː˥˩" }
+    - lemma: "low class kho"
+      key: "kho-low"
+      forms: { "none": "คา", "ek": "ค่า", "tho": "ค้า", "tri": null, "chattawa": null }
+      readings: { "none": "kaa", "ek": "kâa", "tho": "káa" }
+      ipas: { "none": "kʰaː˧", "ek": "kʰaː˥˩", "tho": "kʰaː˦˥" }
+    - lemma: "low class tho"
+      key: "tho-low"
+      forms: { "none": "ทา", "ek": "ท่า", "tho": "ท้า", "tri": null, "chattawa": null }
+      readings: { "none": "taa", "ek": "tâa", "tho": "táa" }
+      ipas: { "none": "tʰaː˧", "ek": "tʰaː˥˩", "tho": "tʰaː˦˥" }
+    - lemma: "low class no"
+      key: "no-low"
+      forms: { "none": "นา", "ek": "น่า", "tho": "น้า", "tri": null, "chattawa": null }
+      readings: { "none": "naa", "ek": "nâa", "tho": "náa" }
+      ipas: { "none": "naː˧", "ek": "naː˥˩", "tho": "naː˦˥" }
+    - lemma: "low class lo"
+      key: "lo-low"
+      forms: { "none": "ลา", "ek": "ล่า", "tho": "ล้า", "tri": null, "chattawa": null }
+      readings: { "none": "laa", "ek": "lâa", "tho": "láa" }
+      ipas: { "none": "laː˧", "ek": "laː˥˩", "tho": "laː˦˥" }

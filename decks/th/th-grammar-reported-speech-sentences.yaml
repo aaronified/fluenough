@@ -1,0 +1,341 @@
+schema: 1
+id: "th-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8093"
+    target: "ฉันคิดว่าเราทำได้"
+    reading: "chǎn kít-wâa rao tam dâai"
+    ipa: "tɕʰan˩˩˦ kʰit̚˦˥.waː˥˩ raw˧ tʰam˧ daːj˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "คิดว่า", "เรา", "ทำ", "ได้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743286" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "คิดว่า", "base": "คิดว่า", "reading": "kít-wâa" }
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ทำ", "ref": "th-0182" }
+      - { "word": "ได้", "ref": "th-0190" }
+  - id: "th-8094"
+    target: "ฉันคิดว่าคุณพูดถูก"
+    reading: "chǎn kít-wâa khun pûut tùuk"
+    ipa: "tɕʰan˩˩˦ kʰit̚˦˥.waː˥˩ kʰun˧ pʰuːt̚˥˩ tʰuːk̚˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "คิดว่า", "คุณ", "พูด", "ถูก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878447" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "คิดว่า", "base": "คิดว่า", "reading": "kít-wâa" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "ถูก", "ref": "th-0311" }
+  - id: "th-8095"
+    target: "ฉันคิดว่าฉันเข้าใจ"
+    reading: "chǎn kít-wâa chǎn kâo-jai"
+    ipa: "tɕʰan˩˩˦ kʰit̚˦˥.waː˥˩ tɕʰan˩˩˦ kʰaw˥˩.tɕaj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "คิดว่า", "ฉัน", "เข้าใจ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8679055" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "คิดว่า", "base": "คิดว่า", "reading": "kít-wâa" }
+      - { "word": "เข้าใจ", "ref": "th-0185" }
+  - id: "th-8096"
+    target: "บอกเขาว่าคุณเป็นใคร"
+    reading: "bɔ̀ɔk kǎo wâa khun bpen krai"
+    ipa: "bɔːk̚˨˩ kʰaw˩˩˦ waː˥˩ kʰun˧ pen˧ kʰraj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["บอก", "เขา", "ว่า", "คุณ", "เป็น", "ใคร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10351077" }
+    bases:
+      - { "word": "บอก", "ref": "th-0472" }
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ใคร", "ref": "th-0032" }
+  - id: "th-8097"
+    target: "เขาบอกฉันว่าไปทางไหน"
+    reading: "kǎo bɔ̀ɔk chǎn wâa bpai taang nǎi"
+    ipa: "kʰaw˩˩˦ bɔːk̚˨˩ tɕʰan˩˩˦ waː˥˩ paj˧ tʰaːŋ˧ naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เขา", "บอก", "ฉัน", "ว่า", "ไป", "ทาง", "ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669296" }
+    bases:
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "บอก", "ref": "th-0472" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "ทาง", "ref": "th-0686" }
+      - { "word": "ไหน", "ref": "th-0040" }
+  - id: "th-8098"
+    target: "คุณบอกผมได้ไหมว่าคุณจะไปไหน"
+    reading: "khun bɔ̀ɔk pǒm dâai mǎi wâa khun jà bpai nǎi"
+    ipa: "kʰun˧ bɔːk̚˨˩ pʰom˩˩˦ daːj˥˩ maj˩˩˦ waː˥˩ kʰun˧ tɕaʔ˨˩ paj˧ naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "บอก", "ผม", "ได้", "ไหม", "ว่า", "คุณ", "จะ", "ไป", "ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10116102" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "บอก", "ref": "th-0472" }
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ได้", "ref": "th-0190" }
+      - { "word": "ไหม", "ref": "th-0039" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "ไหน", "ref": "th-0040" }
+  - id: "th-8099"
+    target: "คุณพูดว่าอะไร?"
+    reading: "khun pûut wâa à-rai"
+    ipa: "kʰun˧ pʰuːt̚˥˩ waː˥˩ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "พูด", "ว่า", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692188" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-8100"
+    target: "ฉันอยากพูดว่าขอบคุณ"
+    reading: "chǎn yàak pûut wâa khòp khun"
+    ipa: "tɕʰan˩˩˦ jaːk̚˨˩ pʰuːt̚˥˩ waː˥˩ kʰɔp˨˩ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "อยาก", "พูด", "ว่า", "ขอบคุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11756038" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "ขอบคุณ", "base": "ขอบคุณ", "reading": "khòp khun" }
+  - id: "th-8101"
+    target: "ลืมไปเลยว่าฉันพูดมัน"
+    reading: "lʉʉm bpai ləəi wâa chǎn pûut man"
+    ipa: "lɯːm˧ paj˧ lɤːj˧ waː˥˩ tɕʰan˩˩˦ pʰuːt̚˥˩ man˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ลืม", "ไป", "เลย", "ว่า", "ฉัน", "พูด", "มัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671239" }
+    bases:
+      - { "word": "ลืม", "ref": "th-0210" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "เลย", "ref": "th-0245" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "มัน", "ref": "th-0048" }
+  - id: "th-8102"
+    target: "ผมถามเขาว่าเขาจะไปไหน"
+    reading: "pǒm tǎam kǎo wâa kǎo jà bpai nǎi"
+    ipa: "pʰom˩˩˦ tʰaːm˩˩˦ kʰaw˩˩˦ waː˥˩ kʰaw˩˩˦ tɕaʔ˨˩ paj˧ naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "ถาม", "เขา", "ว่า", "เขา", "จะ", "ไป", "ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10176486" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ถาม", "ref": "th-0471" }
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "ไหน", "ref": "th-0040" }
+  - id: "th-8103"
+    target: "อย่าถามฉันว่าทำไม"
+    reading: "yàa tǎam chǎn wâa tam-mai"
+    ipa: "jaː˨˩ tʰaːm˩˩˦ tɕʰan˩˩˦ waː˥˩ tʰam˧.maj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["อย่า", "ถาม", "ฉัน", "ว่า", "ทำไม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669420" }
+    bases:
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "ถาม", "ref": "th-0471" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "ทำไม", "ref": "th-0035" }
+  - id: "th-8104"
+    target: "ทอมถามฉันว่าฉันมีสุนัขไหม"
+    reading: "tɔm tǎam chǎn wâa chǎn mii sù-nák mǎi"
+    ipa: "tʰɔm˧ tʰaːm˩˩˦ tɕʰan˩˩˦ waː˥˩ tɕʰan˩˩˦ miː˧ su˨˩.nak̚˦˥ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ทอม", "ถาม", "ฉัน", "ว่า", "ฉัน", "มี", "สุนัข", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11070107" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "ถาม", "ref": "th-0471" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "สุนัข", "ref": "th-0924" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8105"
+    target: "ฉันรู้ว่าใครทำ"
+    reading: "chǎn rúu wâa krai tam"
+    ipa: "tɕʰan˩˩˦ ruː˦˥ waː˥˩ kʰraj˧ tʰam˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "รู้", "ว่า", "ใคร", "ทำ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11082924" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "รู้", "ref": "th-0184" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "ใคร", "ref": "th-0032" }
+      - { "word": "ทำ", "ref": "th-0182" }
+  - id: "th-8106"
+    target: "ฉันต้องรู้ว่าทำไม"
+    reading: "chǎn dtɔ̂ng rúu wâa tam-mai"
+    ipa: "tɕʰan˩˩˦ tɔŋ˥˩ ruː˦˥ waː˥˩ tʰam˧.maj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ต้อง", "รู้", "ว่า", "ทำไม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720170" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "รู้", "ref": "th-0184" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "ทำไม", "ref": "th-0035" }
+  - id: "th-8107"
+    target: "ฉันรู้ว่าคุณรักฉัน"
+    reading: "chǎn rúu wâa khun rák chǎn"
+    ipa: "tɕʰan˩˩˦ ruː˦˥ waː˥˩ kʰun˧ rak̚˦˥ tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "รู้", "ว่า", "คุณ", "รัก", "ฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675779" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "รู้", "ref": "th-0184" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "รัก", "ref": "th-0187" }
+  - id: "th-8108"
+    target: "ผมรู้ว่าคุณไม่เชื่อผม"
+    reading: "pǒm rúu wâa khun mâi chʉ̂ʉa pǒm"
+    ipa: "pʰom˩˩˦ ruː˦˥ waː˥˩ kʰun˧ maj˥˩ tɕʰɯa̯˥˩ pʰom˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "รู้", "ว่า", "คุณ", "ไม่", "เชื่อ", "ผม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10176468" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "รู้", "ref": "th-0184" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "เชื่อ", "ref": "th-0470" }
+  - id: "th-8109"
+    target: "ผมเชื่อว่าผมจะชนะ"
+    reading: "pǒm chʉ̂ʉa wâa pǒm jà chá-ná"
+    ipa: "pʰom˩˩˦ tɕʰɯa̯˥˩ waː˥˩ pʰom˩˩˦ tɕaʔ˨˩ tɕʰa˦˥.naʔ˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "เชื่อ", "ว่า", "ผม", "จะ", "ชนะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10680243" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "เชื่อ", "ref": "th-0470" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ชนะ", "base": "ชนะ", "reading": "chá-ná" }
+  - id: "th-8110"
+    target: "ฉันเชื่อว่าทอมพูดถูก"
+    reading: "chǎn chʉ̂ʉa wâa tɔm pûut tùuk"
+    ipa: "tɕʰan˩˩˦ tɕʰɯa̯˥˩ waː˥˩ tʰɔm˧ pʰuːt̚˥˩ tʰuːk̚˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "เชื่อ", "ว่า", "ทอม", "พูด", "ถูก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692084" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "เชื่อ", "ref": "th-0470" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "ถูก", "ref": "th-0311" }
+  - id: "th-8111"
+    target: "แม่น้ำนี้ชื่อว่าอะไร?"
+    reading: "mɛ̂ɛ-náam níi chʉ̂ʉ wâa à-rai"
+    ipa: "mɛː˥˩.naːm˦˥ niː˦˥ tɕʰɯː˥˩ waː˥˩ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["แม่น้ำ", "นี้", "ชื่อ", "ว่า", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743316" }
+    bases:
+      - { "word": "แม่น้ำ", "ref": "th-0788" }
+      - { "word": "นี้", "ref": "th-0056" }
+      - { "word": "ชื่อ", "ref": "th-0135" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-8112"
+    target: "ฉันกลัวว่าเราจะสายเกินไป"
+    reading: "chǎn gluua wâa rao jà sǎai gəən-bpai"
+    ipa: "tɕʰan˩˩˦ klua̯˧ waː˥˩ raw˧ tɕaʔ˨˩ saːj˩˩˦ kɤːn˧.paj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "กลัว", "ว่า", "เรา", "จะ", "สาย", "เกินไป"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669079" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "กลัว", "ref": "th-0332" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "สาย", "ref": "th-0389" }
+      - { "word": "เกินไป", "ref": "th-0215" }
+  - id: "th-8113"
+    target: "เขาคิดผิดว่าเธอจะมาพบเขา"
+    reading: "kǎo kít pìt wâa təə jà maa póp kǎo"
+    ipa: "kʰaw˩˩˦ kʰit̚˦˥ pʰit̚˨˩ waː˥˩ tʰɤː˧ tɕaʔ˨˩ maː˧ pʰop̚˦˥ kʰaw˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เขา", "คิด", "ผิด", "ว่า", "เธอ", "จะ", "มา", "พบ", "เขา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675678" }
+    bases:
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "คิด", "ref": "th-0186" }
+      - { "word": "ผิด", "ref": "th-0340" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "มา", "ref": "th-0140" }
+      - { "word": "พบ", "ref": "th-0467" }

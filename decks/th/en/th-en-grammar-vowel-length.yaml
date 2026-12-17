@@ -1,0 +1,24 @@
+schema: 1
+id: "th-en-grammar-vowel-length"
+kind: "layer"
+core: "th-grammar-vowel-length"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Long and short vowels"
+description: "Nine pairs of Thai words, one with a long vowel and one with a short vowel, from Wikipedia's table of Thai vowels, with Wiktionary readings. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Long and short vowels"
+  slot_name: "vowel length"
+  slots: { "long": "the word with a long vowel", "short": "the word with a short vowel" }
+  entries:
+    aa: "Long against short: ฝาน (fǎan) to slice; ฝัน (fǎn) dream."
+    ii: "Long against short: กรีด (grìit) to scrape with a sharp object; กริช (grìt) kris."
+    uu: "Long against short: สูด (sùut) To snuff; สุด (sùt) to end; to finish."
+    ee: "Long against short: เอน (een) to lean; to bend; เอ็น (en) tendon; sinew."
+    ae: "Long against short: แพ้ (pɛ́ɛ) to defeat; to overcome; แพะ (pɛ́) goat."
+    ue: "Long against short: คลื่น (klʉ̂ʉn) wave; surge; ขึ้น (kʉ̂n) to wax."
+    oe: "Long against short: เดิน (dəən) to move on or as if on foot: to walk, to step, to run, to fl; เงิน (ngən) silver."
+    oo: "Long against short: โค่น (kôon) to fall; ข้น (kôn) thick, concentrated."
+    aw: "Long against short: กลอง (glɔɔng) drum; กล่อง (glɔ̀ng) box."
+  notes: "Each Thai vowel quality occurs in a long and a short form, and the two are different sounds that make different words (Wikipedia, Thai language). The pairs are the ones Wikipedia lists: aa and a, ii and i, uu and u, ee and e, ae and ae, ue and ue, oe and oe, oo and o, aw and o. In the readings a long vowel is written double (aa) and a short one single (a). The pairs differ in more than the vowel: the tone or the final consonant may also differ, because Wikipedia chose them as everyday examples. Sources: Wikipedia, Thai language (Vowels); Wiktionary entries for each word."

@@ -1,0 +1,430 @@
+schema: 1
+id: "th-grammar-subordinate-clauses-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8186"
+    target: "ขอบคุณที่ถามผม"
+    reading: "khòp khun tîi tǎam pǒm"
+    ipa: "kʰɔp˨˩ kʰun˧ tʰiː˥˩ tʰaːm˩˩˦ pʰom˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ขอบคุณ", "ที่", "ถาม", "ผม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10266470" }
+    bases:
+      - { "word": "ขอบคุณ", "base": "ขอบคุณ", "reading": "khòp khun" }
+      - { "word": "ที่", "ref": "th-0253" }
+      - { "word": "ถาม", "ref": "th-0471" }
+      - { "word": "ผม", "ref": "th-0043" }
+  - id: "th-8187"
+    target: "คุณเป็นแม่ที่ดี"
+    reading: "khun bpen mɛ̂ɛ tîi dii"
+    ipa: "kʰun˧ pen˧ mɛː˥˩ tʰiː˥˩ diː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "เป็น", "แม่", "ที่", "ดี"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8679070" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "แม่", "ref": "th-0073" }
+      - { "word": "ที่", "ref": "th-0253" }
+      - { "word": "ดี", "ref": "th-0008" }
+  - id: "th-8188"
+    target: "ขอบคุณที่เข้าใจ"
+    reading: "khòp khun tîi kâo-jai"
+    ipa: "kʰɔp˨˩ kʰun˧ tʰiː˥˩ kʰaw˥˩.tɕaj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ขอบคุณ", "ที่", "เข้าใจ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692214" }
+    bases:
+      - { "word": "ขอบคุณ", "base": "ขอบคุณ", "reading": "khòp khun" }
+      - { "word": "ที่", "ref": "th-0253" }
+      - { "word": "เข้าใจ", "ref": "th-0185" }
+  - id: "th-8189"
+    target: "ฉันมีลูกพี่ลูกน้องซึ่งเป็นทนายความ"
+    reading: "chǎn mii lûuk-pîi-lûuk-nɔ́ɔng sʉ̂ng bpen tá-naai-kwaam"
+    ipa: "tɕʰan˩˩˦ miː˧ luːk̚˥˩.pʰiː˥˩.luːk̚˥˩.nɔːŋ˦˥ sɯŋ˥˩ pen˧ tʰa˦˥.naːj˧.kʰwaːm˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "มี", "ลูกพี่ลูกน้อง", "ซึ่ง", "เป็น", "ทนายความ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8717388" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ลูกพี่ลูกน้อง", "ref": "th-0099" }
+      - { "word": "ซึ่ง", "base": "ซึ่ง", "reading": "sʉ̂ng" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ทนายความ", "ref": "th-0537" }
+  - id: "th-8190"
+    target: "ถ้าผมรู้ผมจะบอกคุณ"
+    reading: "tâa pǒm rúu pǒm jà bɔ̀ɔk khun"
+    ipa: "tʰaː˥˩ pʰom˩˩˦ ruː˦˥ pʰom˩˩˦ tɕaʔ˨˩ bɔːk̚˨˩ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ถ้า", "ผม", "รู้", "ผม", "จะ", "บอก", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10567688" }
+    bases:
+      - { "word": "ถ้า", "ref": "th-0251" }
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "รู้", "ref": "th-0184" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "บอก", "ref": "th-0472" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-8191"
+    target: "ถ้าคุณจะทำต้องทำวันนี้"
+    reading: "tâa khun jà tam dtɔ̂ng tam wan-níi"
+    ipa: "tʰaː˥˩ kʰun˧ tɕaʔ˨˩ tʰam˧ tɔŋ˥˩ tʰam˧ wan˧.niː˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ถ้า", "คุณ", "จะ", "ทำ", "ต้อง", "ทำ", "วันนี้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10334045" }
+    bases:
+      - { "word": "ถ้า", "ref": "th-0251" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ทำ", "ref": "th-0182" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "วันนี้", "ref": "th-0401" }
+  - id: "th-8192"
+    target: "คุณนั่งได้ถ้าคุณต้องการ"
+    reading: "khun nâng dâai tâa khun dtɔ̂ng-gaan"
+    ipa: "kʰun˧ naŋ˥˩ daːj˥˩ tʰaː˥˩ kʰun˧ tɔŋ˥˩.kaːn˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "นั่ง", "ได้", "ถ้า", "คุณ", "ต้องการ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10300921" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "นั่ง", "ref": "th-0171" }
+      - { "word": "ได้", "ref": "th-0190" }
+      - { "word": "ถ้า", "ref": "th-0251" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+  - id: "th-8193"
+    target: "คุณตื่นเพราะอะไร?"
+    reading: "khun dtʉ̀ʉn prɔ́ à-rai"
+    ipa: "kʰun˧ tɯːn˨˩ pʰrɔʔ˦˥ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ตื่น", "เพราะ", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878764" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ตื่น", "ref": "th-0168" }
+      - { "word": "เพราะ", "ref": "th-0250" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-8194"
+    target: "ฉันต้องเดินเพราะไม่มีแท็กซี่"
+    reading: "chǎn dtɔ̂ng dəən prɔ́ mâi-mii tɛ́k-sîi"
+    ipa: "tɕʰan˩˩˦ tɔŋ˥˩ dɤːn˧ pʰrɔʔ˦˥ maj˥˩.miː˧ tʰɛk̚˦˥.siː˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ต้อง", "เดิน", "เพราะ", "ไม่มี", "แท็กซี่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719729" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "เดิน", "ref": "th-0169" }
+      - { "word": "เพราะ", "ref": "th-0250" }
+      - { "word": "ไม่มี", "base": "ไม่มี", "reading": "mâi-mii" }
+      - { "word": "แท็กซี่", "ref": "th-0703" }
+  - id: "th-8195"
+    target: "เราต้องใช้บันไดเพราะลิฟต์เสีย"
+    reading: "rao dtɔ̂ng chái ban-dai prɔ́ líp sǐia"
+    ipa: "raw˧ tɔŋ˥˩ tɕʰaj˦˥ ban˧.daj˧ pʰrɔʔ˦˥ lip̚˦˥ sia̯˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "ต้อง", "ใช้", "บันได", "เพราะ", "ลิฟต์", "เสีย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10517807" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "ใช้", "ref": "th-0183" }
+      - { "word": "บันได", "ref": "th-0886" }
+      - { "word": "เพราะ", "ref": "th-0250" }
+      - { "word": "ลิฟต์", "ref": "th-0887" }
+      - { "word": "เสีย", "base": "เสีย", "reading": "sǐia" }
+  - id: "th-8196"
+    target: "เธอซื้อบ้านใหม่เมื่อวันก่อน"
+    reading: "təə sʉ́ʉ bâan mài mʉ̂ʉa wan gɔ̀ɔn"
+    ipa: "tʰɤː˧ sɯː˦˥ baːn˥˩ maj˨˩ mɯa̯˥˩ wan˧ kɔːn˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เธอ", "ซื้อ", "บ้าน", "ใหม่", "เมื่อ", "วัน", "ก่อน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8670333" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "ซื้อ", "ref": "th-0178" }
+      - { "word": "บ้าน", "ref": "th-0150" }
+      - { "word": "ใหม่", "ref": "th-0299" }
+      - { "word": "เมื่อ", "base": "เมื่อ", "reading": "mʉ̂ʉa" }
+      - { "word": "วัน", "ref": "th-0386" }
+      - { "word": "ก่อน", "ref": "th-0255" }
+  - id: "th-8197"
+    target: "นั่นเมื่อนานมาแล้ว"
+    reading: "nân mʉ̂ʉa naan-maa-lɛ́ɛo"
+    ipa: "nan˥˩ mɯa̯˥˩ naːn˧.maː˧.lɛːw˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["นั่น", "เมื่อ", "นานมาแล้ว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10351027" }
+    bases:
+      - { "word": "นั่น", "ref": "th-0054" }
+      - { "word": "เมื่อ", "base": "เมื่อ", "reading": "mʉ̂ʉa" }
+      - { "word": "นานมาแล้ว", "base": "นานมาแล้ว", "reading": "naan-maa-lɛ́ɛo" }
+  - id: "th-8198"
+    target: "โทรหาผมเมื่อเสร็จแล้ว"
+    reading: "too-hǎa pǒm mʉ̂ʉa sèt lɛ́ɛo"
+    ipa: "tʰoː˧.haː˩˩˦ pʰom˩˩˦ mɯa̯˥˩ set̚˨˩ lɛːw˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["โทรหา", "ผม", "เมื่อ", "เสร็จ", "แล้ว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10486280" }
+    bases:
+      - { "word": "โทรหา", "base": "โทรหา", "reading": "too-hǎa" }
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "เมื่อ", "base": "เมื่อ", "reading": "mʉ̂ʉa" }
+      - { "word": "เสร็จ", "ref": "th-0491" }
+      - { "word": "แล้ว", "ref": "th-0222" }
+  - id: "th-8199"
+    target: "เรามาถึงก่อน"
+    reading: "rao maa-tʉ̌ng gɔ̀ɔn"
+    ipa: "raw˧ maː˧.tʰɯŋ˩˩˦ kɔːn˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "มาถึง", "ก่อน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692168" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "มาถึง", "ref": "th-0464" }
+      - { "word": "ก่อน", "ref": "th-0255" }
+  - id: "th-8200"
+    target: "คุณต้องจ่ายเงินก่อน"
+    reading: "khun dtɔ̂ng jàai ngən gɔ̀ɔn"
+    ipa: "kʰun˧ tɔŋ˥˩ tɕaːj˨˩ ŋɤn˧ kɔːn˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ต้อง", "จ่าย", "เงิน", "ก่อน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10624588" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "จ่าย", "ref": "th-0493" }
+      - { "word": "เงิน", "ref": "th-0657" }
+      - { "word": "ก่อน", "ref": "th-0255" }
+  - id: "th-8201"
+    target: "ฉันอาบน้ำก่อนนอนเสมอ"
+    reading: "chǎn àap-náam gɔ̀ɔn nɔɔn sà-mə̌ə"
+    ipa: "tɕʰan˩˩˦ ʔaːp̚˨˩.naːm˦˥ kɔːn˨˩ nɔːn˧ sa˨˩.mɤː˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "อาบน้ำ", "ก่อน", "นอน", "เสมอ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8670338" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "อาบน้ำ", "ref": "th-0199" }
+      - { "word": "ก่อน", "ref": "th-0255" }
+      - { "word": "นอน", "ref": "th-0167" }
+      - { "word": "เสมอ", "ref": "th-0227" }
+  - id: "th-8202"
+    target: "คุณชอบบ้านหลังนี้ไหม"
+    reading: "khun chɔ̂ɔp bâan lǎng níi mǎi"
+    ipa: "kʰun˧ tɕʰɔːp̚˥˩ baːn˥˩ laŋ˩˩˦ niː˦˥ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ชอบ", "บ้าน", "หลัง", "นี้", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10202185" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "บ้าน", "ref": "th-0150" }
+      - { "word": "หลัง", "ref": "th-0288" }
+      - { "word": "นี้", "ref": "th-0056" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8203"
+    target: "ผมต้องการกาแฟหลังอาหาร"
+    reading: "pǒm dtɔ̂ng-gaan gaa-fɛɛ lǎng aa-hǎan"
+    ipa: "pʰom˩˩˦ tɔŋ˥˩.kaːn˧ kaː˧.fɛː˧ laŋ˩˩˦ ʔaː˧.haːn˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "ต้องการ", "กาแฟ", "หลัง", "อาหาร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10469597" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "กาแฟ", "ref": "th-0571" }
+      - { "word": "หลัง", "ref": "th-0288" }
+      - { "word": "อาหาร", "ref": "th-0629" }
+  - id: "th-8204"
+    target: "บ้านหลังนี้อายุเกือบสามสิบปี"
+    reading: "bâan lǎng níi aa-yú gʉ̀ʉap sǎam-sìp bpii"
+    ipa: "baːn˥˩ laŋ˩˩˦ niː˦˥ ʔaː˧.juʔ˦˥ kɯa̯p̚˨˩ saːm˩˩˦.sip̚˨˩ piː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["บ้าน", "หลัง", "นี้", "อายุ", "เกือบ", "สามสิบ", "ปี"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10632495" }
+    bases:
+      - { "word": "บ้าน", "ref": "th-0150" }
+      - { "word": "หลัง", "ref": "th-0288" }
+      - { "word": "นี้", "ref": "th-0056" }
+      - { "word": "อายุ", "ref": "th-0136" }
+      - { "word": "เกือบ", "ref": "th-0242" }
+      - { "word": "สามสิบ", "ref": "th-0556" }
+      - { "word": "ปี", "ref": "th-0137" }
+  - id: "th-8205"
+    target: "ก็แล้วแต่คุณ"
+    reading: "gɔ̂ lɛ́ɛo tàe khun"
+    ipa: "kɔʔ˥˩ lɛːw˦˥ tɛ˨˩ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ก็", "แล้ว", "แต่", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11533362" }
+    bases:
+      - { "word": "ก็", "ref": "th-0233" }
+      - { "word": "แล้ว", "ref": "th-0222" }
+      - { "word": "แต่", "ref": "th-0007" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-8206"
+    target: "แต่ฉันไม่อยาก"
+    reading: "tàe chǎn mâi yàak"
+    ipa: "tɛ˨˩ tɕʰan˩˩˦ maj˥˩ jaːk̚˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["แต่", "ฉัน", "ไม่", "อยาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669291" }
+    bases:
+      - { "word": "แต่", "ref": "th-0007" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "อยาก", "ref": "th-0188" }
+  - id: "th-8207"
+    target: "พูดง่ายแต่ทำยาก"
+    reading: "pûut ngâai tàe tam yâak"
+    ipa: "pʰuːt̚˥˩ ŋaːj˥˩ tɛ˨˩ tʰam˧ jaːk̚˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["พูด", "ง่าย", "แต่", "ทำ", "ยาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11533356" }
+    bases:
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "ง่าย", "ref": "th-0312" }
+      - { "word": "แต่", "ref": "th-0007" }
+      - { "word": "ทำ", "ref": "th-0182" }
+      - { "word": "ยาก", "ref": "th-0313" }
+  - id: "th-8208"
+    target: "นี่เพื่อคุณ, ทอม"
+    reading: "nîi pʉ̂ʉa khun tɔm"
+    ipa: "niː˥˩ pʰɯa̯˥˩ kʰun˧ tʰɔm˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["นี่", "เพื่อ", "คุณ", "ทอม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671229" }
+    bases:
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "เพื่อ", "base": "เพื่อ", "reading": "pʉ̂ʉa" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+  - id: "th-8209"
+    target: "ผมมาเพื่อเตือนคุณ"
+    reading: "pǒm maa pʉ̂ʉa dtʉʉan khun"
+    ipa: "pʰom˩˩˦ maː˧ pʰɯa̯˥˩ tɯa̯n˧ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "มา", "เพื่อ", "เตือน", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10554134" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "มา", "ref": "th-0140" }
+      - { "word": "เพื่อ", "base": "เพื่อ", "reading": "pʉ̂ʉa" }
+      - { "word": "เตือน", "base": "เตือน", "reading": "dtʉʉan" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-8210"
+    target: "นี่มีไว้เพื่ออะไร?"
+    reading: "nîi mii wái pʉ̂ʉa à-rai"
+    ipa: "niː˥˩ miː˧ waj˦˥ pʰɯa̯˥˩ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["นี่", "มี", "ไว้", "เพื่อ", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7879031" }
+    bases:
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ไว้", "base": "ไว้", "reading": "wái" }
+      - { "word": "เพื่อ", "base": "เพื่อ", "reading": "pʉ̂ʉa" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-8211"
+    target: "ฉันจนมาก"
+    reading: "chǎn jon mâak"
+    ipa: "tɕʰan˩˩˦ tɕon˧ maːk̚˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "จน", "มาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743309" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จน", "base": "จน", "reading": "jon" }
+      - { "word": "มาก", "ref": "th-0213" }
+  - id: "th-8212"
+    target: "ฉันสนุกมากจนเต็มอิ่ม"
+    reading: "chǎn sà-nùk mâak jon dtem ìm"
+    ipa: "tɕʰan˩˩˦ sa˨˩.nuk̚˨˩ maːk̚˥˩ tɕon˧ tem˧ ʔim˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "สนุก", "มาก", "จน", "เต็ม", "อิ่ม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/810189" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "สนุก", "ref": "th-0322" }
+      - { "word": "มาก", "ref": "th-0213" }
+      - { "word": "จน", "base": "จน", "reading": "jon" }
+      - { "word": "เต็ม", "ref": "th-0337" }
+      - { "word": "อิ่ม", "ref": "th-0325" }
+  - id: "th-8213"
+    target: "อาหารอร่อยมากจนฉันกินมากเกินไป"
+    reading: "aa-hǎan à-rɔ̀i mâak jon chǎn gin mâak gəən-bpai"
+    ipa: "ʔaː˧.haːn˩˩˦ ʔa˨˩.rɔj˨˩ maːk̚˥˩ tɕon˧ tɕʰan˩˩˦ kin˧ maːk̚˥˩ kɤːn˧.paj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["อาหาร", "อร่อย", "มาก", "จน", "ฉัน", "กิน", "มาก", "เกินไป"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714367" }
+    bases:
+      - { "word": "อาหาร", "ref": "th-0629" }
+      - { "word": "อร่อย", "ref": "th-0349" }
+      - { "word": "มาก", "ref": "th-0213" }
+      - { "word": "จน", "base": "จน", "reading": "jon" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "กิน", "ref": "th-0165" }
+      - { "word": "เกินไป", "ref": "th-0215" }

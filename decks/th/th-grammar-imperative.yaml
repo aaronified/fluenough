@@ -1,0 +1,62 @@
+schema: 1
+id: "th-grammar-imperative"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "อย่า"
+      key: "yaa"
+      reading: "yàa"
+      ipa: "jaː˨˩"
+      forms: { "marker": "อย่า", "example": "อย่าหยุดเขา" }
+      readings: { "marker": "yàa", "example": "yàa yùt kǎo" }
+      ipas: { "marker": "jaː˨˩", "example": "jaː˨˩ jut̚˨˩ kʰaw˩˩˦" }
+    - lemma: "สิ"
+      key: "si"
+      reading: "sì"
+      ipa: "siʔ˨˩"
+      forms: { "marker": "สิ", "example": "มาดูซิ" }
+      readings: { "marker": "sì", "example": "maa duu sí" }
+      ipas: { "marker": "siʔ˨˩", "example": "maː˧ duː˧ siʔ˦˥" }
+    - lemma: "หน่อย"
+      key: "noi"
+      reading: "nɔ̀i"
+      ipa: "nɔj˨˩"
+      forms: { "marker": "หน่อย", "example": "ขอเบอร์หน่อย" }
+      readings: { "marker": "nɔ̀i", "example": "kɔ̌ɔ bəə nɔ̀i" }
+      ipas: { "marker": "nɔj˨˩", "example": "kʰɔː˩˩˦ bɤː˧ nɔj˨˩" }
+    - lemma: "กรุณา"
+      key: "karuna"
+      reading: "karunaa"
+      ipa: "kaː˧ ruː˧ naː˧"
+      forms: { "marker": "กรุณา", "example": "กรุณาปิดประตู" }
+      readings: { "marker": "karunaa", "example": "karunaa bpìt bprà-dtuu" }
+      ipas: { "marker": "kaː˧ ruː˧ naː˧", "example": "kaː˧ ruː˧ naː˧ pit̚˨˩ pra˨˩.tuː˧" }
+    - lemma: "โปรด"
+      key: "prot"
+      reading: "bpròot"
+      ipa: "proːt̚˨˩"
+      forms: { "marker": "โปรด", "example": "โปรดรอนอกบ้าน" }
+      readings: { "marker": "bpròot", "example": "bpròot rɔɔ nɔ̂ɔk bâan" }
+      ipas: { "marker": "proːt̚˨˩", "example": "proːt̚˨˩ rɔː˧ nɔːk̚˥˩ baːn˥˩" }
+    - lemma: "จง"
+      key: "chong"
+      reading: "jong"
+      ipa: "tɕoŋ˧"
+      forms: { "marker": "จง", "example": "จงเคารพตัวเอง แล้วพวกเขาจะเคารพคุณ" }
+      readings: { "marker": "jong", "example": "jong kao-róp dtuua-eeng lɛ́ɛo pûuak-kǎo jà kao-róp khun" }
+      ipas:
+        marker: "tɕoŋ˧"
+        example: "tɕoŋ˧ kʰaw˧.rop̚˦˥ tua̯˧.ʔeːŋ˧ lɛːw˦˥ pʰua̯k̚˥˩.kʰaw˩˩˦ tɕaʔ˨˩ kʰaw˧.rop̚˦˥ kʰun˧"
+    - lemma: "ช่วย"
+      key: "chuai"
+      reading: "chûai"
+      ipa: "tɕʰua̯j˥˩"
+      forms: { "marker": "ช่วย", "example": "ช่วยฉันด้วย!" }
+      readings: { "marker": "chûai", "example": "chûai chǎn dûai" }
+      ipas: { "marker": "tɕʰua̯j˥˩", "example": "tɕʰua̯j˥˩ tɕʰan˩˩˦ dua̯j˥˩" }

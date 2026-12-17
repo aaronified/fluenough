@@ -1,0 +1,78 @@
+schema: 1
+id: "th-grammar-register"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "ผม"
+      key: "phom"
+      reading: "pǒm"
+      ipa: "pʰom˩˩˦"
+      forms: { "marker": "ผม", "example": "ผมอยากรู้" }
+      readings: { "marker": "pǒm", "example": "pǒm yàak rúu" }
+      ipas: { "marker": "pʰom˩˩˦", "example": "pʰom˩˩˦ jaːk̚˨˩ ruː˦˥" }
+    - lemma: "ฉัน"
+      key: "chan"
+      reading: "chǎn"
+      ipa: "tɕʰan˩˩˦"
+      forms: { "marker": "ฉัน", "example": "ฉันจะไป" }
+      readings: { "marker": "chǎn", "example": "chǎn jà bpai" }
+      ipas: { "marker": "tɕʰan˩˩˦", "example": "tɕʰan˩˩˦ tɕaʔ˨˩ paj˧" }
+    - lemma: "ดิฉัน"
+      key: "dichan"
+      reading: "dì-chǎn"
+      ipa: "di˨˩.tɕʰan˩˩˦"
+      forms: { "marker": "ดิฉัน", "example": "ดิฉันอยากรู้" }
+      readings: { "marker": "dì-chǎn", "example": "dì-chǎn yàak rúu" }
+      ipas: { "marker": "di˨˩.tɕʰan˩˩˦", "example": "di˨˩.tɕʰan˩˩˦ jaːk̚˨˩ ruː˦˥" }
+    - lemma: "หนู"
+      key: "nu"
+      reading: "nǔu"
+      ipa: "nuː˩˩˦"
+      forms: { "marker": "หนู", "example": "ฉันเห็นหนู!" }
+      readings: { "marker": "nǔu", "example": "chǎn hěn nǔu" }
+      ipas: { "marker": "nuː˩˩˦", "example": "tɕʰan˩˩˦ hen˩˩˦ nuː˩˩˦" }
+    - lemma: "เรา"
+      key: "rao"
+      reading: "rao"
+      ipa: "raw˧"
+      forms: { "marker": "เรา", "example": "เราจะสาย" }
+      readings: { "marker": "rao", "example": "rao jà sǎai" }
+      ipas: { "marker": "raw˧", "example": "raw˧ tɕaʔ˨˩ saːj˩˩˦" }
+    - lemma: "คุณ"
+      key: "khun"
+      reading: "khun"
+      ipa: "kʰun˧"
+      forms: { "marker": "คุณ", "example": "คุณดูโง่" }
+      readings: { "marker": "khun", "example": "khun duu ngôo" }
+      ipas: { "marker": "kʰun˧", "example": "kʰun˧ duː˧ ŋoː˥˩" }
+    - lemma: "เธอ"
+      key: "thoe"
+      reading: "təə"
+      ipa: "tʰɤː˧"
+      forms: { "marker": "เธอ", "example": "ฉันรักเธอ" }
+      readings: { "marker": "təə", "example": "chǎn rák təə" }
+      ipas: { "marker": "tʰɤː˧", "example": "tɕʰan˩˩˦ rak̚˦˥ tʰɤː˧" }
+    - lemma: "ท่าน"
+      key: "than"
+      reading: "tâan"
+      ipa: "tʰaːn˥˩"
+      forms: { "marker": "ท่าน", "example": "เรามีบางสิ่งที่พิเศษสำหรับคุณครับท่านสุภาพบุรุษ" }
+      readings:
+        marker: "tâan"
+        example: "rao mii baang-sìng tîi pí-sèet sǎm-ràp khun kráp tâan sù-pâap-bù-rùt"
+      ipas:
+        marker: "tʰaːn˥˩"
+        example: "raw˧ miː˧ baːŋ˧.siŋ˨˩ tʰiː˥˩ pʰi˦˥.seːt̚˨˩ sam˩˩˦.rap̚˨˩ kʰun˧ kʰrap̚˦˥ tʰaːn˥˩ su˨˩.pʰaːp̚˥˩.bu˨˩.rut̚˨˩"
+    - lemma: "รับประทาน"
+      key: "rap-prathan"
+      reading: "ráp-bprà-taan"
+      ipa: "rap̚˦˥.pra˨˩.tʰaːn˧"
+      forms: { "marker": "รับประทาน", "example": "คุณอยากทานอะไร?" }
+      readings: { "marker": "ráp-bprà-taan", "example": "khun yàak taan à-rai" }
+      ipas: { "marker": "rap̚˦˥.pra˨˩.tʰaːn˧", "example": "kʰun˧ jaːk̚˨˩ tʰaːn˧ ʔa˨˩.raj˧" }

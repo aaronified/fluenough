@@ -1,0 +1,20 @@
+schema: 1
+id: "th-en-grammar-classifiers"
+kind: "layer"
+core: "th-grammar-classifiers"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Classifiers"
+description: "Classifiers after numbers, with real Tatoeba sentences. Rules from Wikipedia and Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Classifiers"
+  slot_name: "form"
+  slots: { "marker": "the word", "example": "a real sentence that uses it" }
+  entries:
+    khon: "The classifier for most human beings"
+    tua: "The classifier for animals"
+    lem: "The classifier for books and sharp-edged objects"
+    khan: "The classifier for vehicles and long things"
+    "other-cls": "Khrang and other classifiers after a number"
+  notes: "A classifier is almost always used in Thai where English leaves it out: chair four item, beer two bottle. Classifiers are obligatory in a noun phrase with a numeral, in the form noun, number, classifier (Wikipedia, Thai language), as in แก้ว หนึ่ง ใบ, one glass. In a demonstrative phrase the pattern is noun, classifier, demonstrative: หมาตัวนี้, this dog. Classifiers are also needed after quantifiers such as ทุก, every, and บาง, some. Negative quantification does not use a classifier: it is ไม่มี plus the noun. Each classifier goes with a kind of noun (Wiktionary): คน (kon) for most human beings, ตัว (dtuua) for animals, ใบ (bai) for something hollow or flat such as plates and glasses, ลูก (lûuk) for balls, round objects and fruits, เล่ม (lêm) for books and sharp-edged objects, คัน (kan) for long articles such as umbrellas and vehicles, อัน (an) for small objects. Sources: Wikipedia, Thai language (Nouns); Wiktionary entries for each classifier; Tatoeba (CC BY 2.0 FR)."
