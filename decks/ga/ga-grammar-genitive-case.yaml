@@ -1,0 +1,296 @@
+schema: 1
+id: "ga-grammar-genitive-case"
+part: "core"
+kind: "grammar"
+language: { code: "ga", iso639_3: "gle", name: "Irish", script: "latin", tts: "ga-IE", icon: "Ga" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["genitive singular", "nominative plural"]
+  entries:
+    - lemma: "rud"
+      forms: { "genitive singular": "ruda", "nominative plural": "rudaí" }
+    - lemma: "leabhar"
+      forms: { "genitive singular": "leabhair", "nominative plural": "leabhair" }
+    - lemma: "duine"
+      forms: { "genitive singular": "duine", "nominative plural": "daoine" }
+    - lemma: "obair"
+      forms: { "genitive singular": "oibre", "nominative plural": "oibreacha" }
+    - lemma: "teach"
+      forms: { "genitive singular": "tí", "nominative plural": "tithe" }
+    - lemma: "ríomhaire"
+      key: "riomhaire"
+      forms: { "genitive singular": "ríomhaire", "nominative plural": "ríomhairí" }
+    - lemma: "fáth"
+      key: "fath"
+      forms: { "genitive singular": "fátha", "nominative plural": "fáthanna" }
+    - lemma: "fear"
+      forms: { "genitive singular": "fir", "nominative plural": "fir" }
+    - lemma: "ainm"
+      forms: { "genitive singular": "ainm", "nominative plural": "ainmneacha" }
+    - lemma: "cailín"
+      key: "cailin"
+      forms: { "genitive singular": "cailín", "nominative plural": "cailíní" }
+    - lemma: "carr"
+      forms: { "genitive singular": "cairr", "nominative plural": "carranna" }
+    - lemma: "madra"
+      forms: { "genitive singular": "madra", "nominative plural": "madraí" }
+    - lemma: "uisce"
+      forms: { "genitive singular": "uisce", "nominative plural": "uiscí" }
+    - lemma: "cat"
+      forms: { "genitive singular": "cait", "nominative plural": "cait" }
+    - lemma: "athair"
+      forms: { "genitive singular": "athar", "nominative plural": "aithreacha" }
+    - lemma: "lá"
+      key: "la"
+      forms: { "genitive singular": "lae", "nominative plural": "laethanta" }
+    - lemma: "bia"
+      forms: { "genitive singular": "bia", "nominative plural": "bianna" }
+    - lemma: "scoil"
+      forms: { "genitive singular": "scoile", "nominative plural": "scoileanna" }
+    - lemma: "am"
+      forms: { "genitive singular": "ama", "nominative plural": "amanna" }
+    - lemma: "mac"
+      forms: { "genitive singular": "mic", "nominative plural": "mic" }
+    - lemma: "aois"
+      forms: { "genitive singular": "aoise", "nominative plural": "aoiseanna" }
+    - lemma: "bás"
+      key: "bas"
+      forms: { "genitive singular": "báis", "nominative plural": "básanna" }
+    - lemma: "múinteoir"
+      key: "muinteoir"
+      forms: { "genitive singular": "múinteora", "nominative plural": "múinteoirí" }
+    - lemma: "uair"
+      forms: { "genitive singular": "uaire", "nominative plural": "uaireanta" }
+    - lemma: "iníon"
+      key: "inion"
+      forms: { "genitive singular": "iníne", "nominative plural": "iníonacha" }
+    - lemma: "teanga"
+      forms: { "genitive singular": "teanga", "nominative plural": "teangacha" }
+    - lemma: "airgead"
+      forms: { "genitive singular": "airgid", "nominative plural": "airgid" }
+    - lemma: "buachaill"
+      forms: { "genitive singular": "buachalla", "nominative plural": "buachaillí" }
+    - lemma: "litir"
+      forms: { "genitive singular": "litreach", "nominative plural": "litreacha" }
+    - lemma: "seomra"
+      forms: { "genitive singular": "seomra", "nominative plural": "seomraí" }
+    - lemma: "doras"
+      forms: { "genitive singular": "dorais", "nominative plural": "doirse" }
+    - lemma: "peann"
+      forms: { "genitive singular": "pinn", "nominative plural": "pinn" }
+    - lemma: "ceann"
+      forms: { "genitive singular": "cinn", "nominative plural": "cinn" }
+    - lemma: "ceist"
+      forms: { "genitive singular": "ceiste", "nominative plural": "ceisteanna" }
+    - lemma: "deireadh"
+      forms: { "genitive singular": "deiridh", "nominative plural": "deirí" }
+    - lemma: "oíche"
+      key: "oiche"
+      forms: { "genitive singular": "oíche", "nominative plural": "oícheanta" }
+    - lemma: "príomhchathair"
+      key: "priomhchathair"
+      forms: { "genitive singular": "príomhchathrach", "nominative plural": "príomhchathracha" }
+    - lemma: "bean"
+      forms: { "genitive singular": "mná", "nominative plural": "mná" }
+    - lemma: "bliain"
+      forms: { "genitive singular": "bliana", "nominative plural": "blianta" }
+    - lemma: "caife"
+      forms: { "genitive singular": "caife", "nominative plural": "caifí" }
+    - lemma: "iasc"
+      forms: { "genitive singular": "éisc", "nominative plural": "éisc" }
+    - lemma: "leabharlann"
+      forms: { "genitive singular": "leabharlainne", "nominative plural": "leabharlanna" }
+    - lemma: "siopa"
+      forms: { "genitive singular": "siopa", "nominative plural": "siopaí" }
+    - lemma: "dochtúir"
+      key: "dochtuir"
+      forms: { "genitive singular": "dochtúra", "nominative plural": "dochtúirí" }
+    - lemma: "inis"
+      forms: { "genitive singular": "inse", "nominative plural": "insí" }
+    - lemma: "sneachta"
+      forms: { "genitive singular": "sneachta", "nominative plural": "sneachtaí" }
+    - lemma: "cathair"
+      forms: { "genitive singular": "cathrach", "nominative plural": "cathracha" }
+    - lemma: "cónaí"
+      key: "conai"
+      forms: { "genitive singular": "cónaithe", "nominative plural": "cónaithe" }
+    - lemma: "rothar"
+      forms: { "genitive singular": "rothair", "nominative plural": "rothair" }
+    - lemma: "scian"
+      forms: { "genitive singular": "scine", "nominative plural": "sceana" }
+    - lemma: "tae"
+      forms: { "genitive singular": "tae", "nominative plural": "taenna" }
+    - lemma: "abhainn"
+      forms: { "genitive singular": "abhann", "nominative plural": "aibhneacha" }
+    - lemma: "aghaidh"
+      forms: { "genitive singular": "aghaidhe", "nominative plural": "aghaidheanna" }
+    - lemma: "aimsir"
+      forms: { "genitive singular": "aimsire", "nominative plural": "aimsirí" }
+    - lemma: "bord"
+      forms: { "genitive singular": "boird", "nominative plural": "boird" }
+    - lemma: "cara"
+      forms: { "genitive singular": "carad", "nominative plural": "cairde" }
+    - lemma: "cúpla"
+      key: "cupla"
+      forms: { "genitive singular": "cúpla", "nominative plural": "cúplaí" }
+    - lemma: "dath"
+      forms: { "genitive singular": "datha", "nominative plural": "dathanna" }
+    - lemma: "eochair"
+      forms: { "genitive singular": "eochrach", "nominative plural": "eochracha" }
+    - lemma: "gúna"
+      key: "guna"
+      forms: { "genitive singular": "gúna", "nominative plural": "gúnaí" }
+    - lemma: "nuachtán"
+      key: "nuachtan"
+      forms: { "genitive singular": "nuachtáin", "nominative plural": "nuachtáin" }
+    - lemma: "oifig"
+      forms: { "genitive singular": "oifige", "nominative plural": "oifigí" }
+    - lemma: "ospidéal"
+      key: "ospideal"
+      forms: { "genitive singular": "ospidéil", "nominative plural": "ospidéil" }
+    - lemma: "ticéad"
+      key: "ticead"
+      forms: { "genitive singular": "ticéid", "nominative plural": "ticéid" }
+    - lemma: "tinneas"
+      forms: { "genitive singular": "tinnis", "nominative plural": "tinnis" }
+    - lemma: "úrscéal"
+      key: "ursceal"
+      forms: { "genitive singular": "úrscéil", "nominative plural": "úrscéalta" }
+    - lemma: "amhrán"
+      key: "amhran"
+      forms: { "genitive singular": "amhráin", "nominative plural": "amhráin" }
+    - lemma: "baile"
+      forms: { "genitive singular": "baile", "nominative plural": "bailte" }
+    - lemma: "ceol"
+      forms: { "genitive singular": "ceoil", "nominative plural": "ceolta" }
+    - lemma: "cluiche"
+      forms: { "genitive singular": "cluiche", "nominative plural": "cluichí" }
+    - lemma: "cuid"
+      forms: { "genitive singular": "coda", "nominative plural": "codanna" }
+    - lemma: "deoch"
+      forms: { "genitive singular": "dí", "nominative plural": "deochanna" }
+    - lemma: "feoil"
+      forms: { "genitive singular": "feola", "nominative plural": "feolta" }
+    - lemma: "lámh"
+      key: "lamh"
+      forms: { "genitive singular": "láimhe", "nominative plural": "lámha" }
+    - lemma: "léarscáil"
+      key: "learscail"
+      forms: { "genitive singular": "léarscáile", "nominative plural": "léarscáileanna" }
+    - lemma: "lón"
+      key: "lon"
+      forms: { "genitive singular": "lóin", "nominative plural": "lónta" }
+    - lemma: "maidin"
+      forms: { "genitive singular": "maidine", "nominative plural": "maidineacha" }
+    - lemma: "páipéar"
+      key: "paipear"
+      forms: { "genitive singular": "páipéir", "nominative plural": "páipéir" }
+    - lemma: "roinnt"
+      forms: { "genitive singular": "roinnte", "nominative plural": "rannta" }
+    - lemma: "saoire"
+      forms: { "genitive singular": "saoire", "nominative plural": "saoirí" }
+    - lemma: "scannán"
+      key: "scannan"
+      forms: { "genitive singular": "scannáin", "nominative plural": "scannáin" }
+    - lemma: "siúcra"
+      key: "siucra"
+      forms: { "genitive singular": "siúcra", "nominative plural": "siúcraí" }
+    - lemma: "slaghdán"
+      key: "slaghdan"
+      forms: { "genitive singular": "slaghdáin", "nominative plural": "slaghdáin" }
+    - lemma: "staighre"
+      forms: { "genitive singular": "staighre", "nominative plural": "staighrí" }
+    - lemma: "tiarna"
+      forms: { "genitive singular": "tiarna", "nominative plural": "tiarnaí" }
+    - lemma: "tráthnóna"
+      key: "trathnona"
+      forms: { "genitive singular": "tráthnóna", "nominative plural": "tráthnónta" }
+    - lemma: "turas"
+      forms: { "genitive singular": "turais", "nominative plural": "turais" }
+    - lemma: "úll"
+      key: "ull"
+      forms: { "genitive singular": "úill", "nominative plural": "úlla" }
+    - lemma: "ball"
+      forms: { "genitive singular": "baill", "nominative plural": "baill" }
+    - lemma: "bronntanas"
+      forms: { "genitive singular": "bronntanais", "nominative plural": "bronntanais" }
+    - lemma: "bus"
+      forms: { "genitive singular": "bus", "nominative plural": "busanna" }
+    - lemma: "ceamara"
+      forms: { "genitive singular": "ceamara", "nominative plural": "ceamaraí" }
+    - lemma: "cupán"
+      key: "cupan"
+      forms: { "genitive singular": "cupáin", "nominative plural": "cupáin" }
+    - lemma: "cáca"
+      key: "caca"
+      forms: { "genitive singular": "cáca", "nominative plural": "cácaí" }
+    - lemma: "céile"
+      key: "ceile"
+      forms: { "genitive singular": "céile", "nominative plural": "céilí" }
+    - lemma: "deartháir"
+      key: "dearthair"
+      forms: { "genitive singular": "dearthár", "nominative plural": "deartháireacha" }
+    - lemma: "deirfiúr"
+      key: "deirfiur"
+      forms: { "genitive singular": "deirféar", "nominative plural": "deirfiúracha" }
+    - lemma: "fón"
+      key: "fon"
+      forms: { "genitive singular": "fóin", "nominative plural": "fóin" }
+    - lemma: "leath"
+      forms: { "genitive singular": "leithe", "nominative plural": "leatha" }
+    - lemma: "leon"
+      forms: { "genitive singular": "leoin", "nominative plural": "leoin" }
+    - lemma: "mí"
+      key: "mi"
+      forms: { "genitive singular": "míosa", "nominative plural": "míonna" }
+    - lemma: "páiste"
+      key: "paiste"
+      forms: { "genitive singular": "páiste", "nominative plural": "páistí" }
+    - lemma: "rí"
+      key: "ri"
+      forms: { "genitive singular": "rí", "nominative plural": "ríthe" }
+    - lemma: "spúnóg"
+      key: "spunog"
+      forms: { "genitive singular": "spúnóige", "nominative plural": "spúnóga" }
+    - lemma: "súil"
+      key: "suil"
+      forms: { "genitive singular": "súile", "nominative plural": "súile" }
+    - lemma: "tacsaí"
+      key: "tacsai"
+      forms: { "genitive singular": "tacsaí", "nominative plural": "tacsaithe" }
+    - lemma: "tolg"
+      forms: { "genitive singular": "toilg", "nominative plural": "toilg" }
+    - lemma: "tábla"
+      key: "tabla"
+      forms: { "genitive singular": "tábla", "nominative plural": "táblaí" }
+    - lemma: "tír"
+      key: "tir"
+      forms: { "genitive singular": "tíre", "nominative plural": "tíortha" }
+    - lemma: "tús"
+      key: "tus"
+      forms: { "genitive singular": "túis", "nominative plural": "túis" }
+    - lemma: "uncail"
+      forms: { "genitive singular": "uncail", "nominative plural": "uncailí" }
+    - lemma: "óstán"
+      key: "ostan"
+      forms: { "genitive singular": "óstáin", "nominative plural": "óstáin" }
+    - lemma: "Domhnach"
+      key: "domhnach"
+      forms: { "genitive singular": "Domhnaigh", "nominative plural": "Domhnaí" }
+    - lemma: "Sasanach"
+      key: "sasanach"
+      forms: { "genitive singular": "Sasanaigh", "nominative plural": "Sasanaigh" }
+    - lemma: "aerfort"
+      forms: { "genitive singular": "aerfoirt", "nominative plural": "aerfoirt" }
+    - lemma: "aigéan"
+      key: "aigean"
+      forms: { "genitive singular": "aigéin", "nominative plural": "aigéin" }
+    - lemma: "banc"
+      forms: { "genitive singular": "bainc", "nominative plural": "bainc" }
+    - lemma: "beach"
+      forms: { "genitive singular": "beiche", "nominative plural": "beacha" }
+    - lemma: "beoir"
+      forms: { "genitive singular": "beorach", "nominative plural": "beoracha" }
+    - lemma: "bialann"
+      forms: { "genitive singular": "bialainne", "nominative plural": "bialanna" }

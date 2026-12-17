@@ -1,0 +1,228 @@
+schema: 1
+id: "ga-grammar-present-tense"
+part: "core"
+kind: "grammar"
+language: { code: "ga", iso639_3: "gle", name: "Irish", script: "latin", tts: "ga-IE", icon: "Ga" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["mé", "tú", "sé", "muid", "sibh", "siad"]
+  entries:
+    - lemma: "scríobh"
+      key: "scriobh"
+      forms: { "mé": "scríobhaim", "tú": "scríobhann tú", "sé": "scríobhann sé", "muid": "scríobhaimid", "sibh": "scríobhann sibh", "siad": "scríobhann siad" }
+    - lemma: "foghlaim"
+      forms: { "mé": "foghlaimím", "tú": "foghlaimíonn tú", "sé": "foghlaimíonn sé", "muid": "foghlaimímid", "sibh": "foghlaimíonn sibh", "siad": "foghlaimíonn siad" }
+    - lemma: "ól"
+      key: "ol"
+      forms: { "mé": "ólaim", "tú": "ólann tú", "sé": "ólann sé", "muid": "ólaimid", "sibh": "ólann sibh", "siad": "ólann siad" }
+    - lemma: "tar"
+      forms: { "mé": "tagaim", "tú": "tagann tú", "sé": "tagann sé", "muid": "tagaimid", "sibh": "tagann sibh", "siad": "tagann siad" }
+    - lemma: "cuir"
+      forms: { "mé": "cuirim", "tú": "cuireann tú", "sé": "cuireann sé", "muid": "cuirimid", "sibh": "cuireann sibh", "siad": "cuireann siad" }
+    - lemma: "éirigh"
+      key: "eirigh"
+      forms: { "mé": "éirím", "tú": "éiríonn tú", "sé": "éiríonn sé", "muid": "éirímid", "sibh": "éiríonn sibh", "siad": "éiríonn siad" }
+    - lemma: "rith"
+      forms: { "mé": "rithim", "tú": "ritheann tú", "sé": "ritheann sé", "muid": "rithimid", "sibh": "ritheann sibh", "siad": "ritheann siad" }
+    - lemma: "fan"
+      forms: { "mé": "fanaim", "tú": "fanann tú", "sé": "fanann sé", "muid": "fanaimid", "sibh": "fanann sibh", "siad": "fanann siad" }
+    - lemma: "úsáid"
+      key: "usaid"
+      forms: { "mé": "úsáidim", "tú": "úsáideann tú", "sé": "úsáideann sé", "muid": "úsáidimid", "sibh": "úsáideann sibh", "siad": "úsáideann siad" }
+    - lemma: "abair"
+      forms: { "mé": "abraím", "tú": "abraíonn tú", "sé": "abraíonn sé", "muid": "abraímid", "sibh": "abraíonn sibh", "siad": "abraíonn siad" }
+    - lemma: "bí"
+      key: "bi"
+      forms: { "mé": "táim", "tú": "tá tú", "sé": "tá sé", "muid": "táimid", "sibh": "tá sibh", "siad": "tá siad" }
+    - lemma: "féach"
+      key: "feach"
+      forms: { "mé": "féachaim", "tú": "féachann tú", "sé": "féachann sé", "muid": "féachaimid", "sibh": "féachann sibh", "siad": "féachann siad" }
+    - lemma: "labhair"
+      forms: { "mé": "labhraím", "tú": "labhraíonn tú", "sé": "labhraíonn sé", "muid": "labhraímid", "sibh": "labhraíonn sibh", "siad": "labhraíonn siad" }
+    - lemma: "glaoigh"
+      forms: { "mé": "glaoim", "tú": "glaonn tú", "sé": "glaonn sé", "muid": "glaoimid", "sibh": "glaonn sibh", "siad": "glaonn siad" }
+    - lemma: "éist"
+      key: "eist"
+      forms: { "mé": "éistim", "tú": "éisteann tú", "sé": "éisteann sé", "muid": "éistimid", "sibh": "éisteann sibh", "siad": "éisteann siad" }
+    - lemma: "caith"
+      forms: { "mé": "caithim", "tú": "caitheann tú", "sé": "caitheann sé", "muid": "caithimid", "sibh": "caitheann sibh", "siad": "caitheann siad" }
+    - lemma: "dún"
+      key: "dun"
+      forms: { "mé": "dúnaim", "tú": "dúnann tú", "sé": "dúnann sé", "muid": "dúnaimid", "sibh": "dúnann sibh", "siad": "dúnann siad" }
+    - lemma: "léigh"
+      key: "leigh"
+      forms: { "mé": "léim", "tú": "léann tú", "sé": "léann sé", "muid": "léimid", "sibh": "léann sibh", "siad": "léann siad" }
+    - lemma: "fás"
+      key: "fas"
+      forms: { "mé": "fásaim", "tú": "fásann tú", "sé": "fásann sé", "muid": "fásaimid", "sibh": "fásann sibh", "siad": "fásann siad" }
+    - lemma: "imigh"
+      forms: { "mé": "imím", "tú": "imíonn tú", "sé": "imíonn sé", "muid": "imímid", "sibh": "imíonn sibh", "siad": "imíonn siad" }
+    - lemma: "lig"
+      forms: { "mé": "ligim", "tú": "ligeann tú", "sé": "ligeann sé", "muid": "ligimid", "sibh": "ligeann sibh", "siad": "ligeann siad" }
+    - lemma: "díol"
+      key: "diol"
+      forms: { "mé": "díolaim", "tú": "díolann tú", "sé": "díolann sé", "muid": "díolaimid", "sibh": "díolann sibh", "siad": "díolann siad" }
+    - lemma: "lorg"
+      forms: { "mé": "lorgaím", "tú": "lorgaíonn tú", "sé": "lorgaíonn sé", "muid": "lorgaímid", "sibh": "lorgaíonn sibh", "siad": "lorgaíonn siad" }
+    - lemma: "oscail"
+      forms: { "mé": "osclaím", "tú": "osclaíonn tú", "sé": "osclaíonn sé", "muid": "osclaímid", "sibh": "osclaíonn sibh", "siad": "osclaíonn siad" }
+    - lemma: "suigh"
+      forms: { "mé": "suím", "tú": "suíonn tú", "sé": "suíonn sé", "muid": "suímid", "sibh": "suíonn sibh", "siad": "suíonn siad" }
+    - lemma: "troid"
+      forms: { "mé": "troidim", "tú": "troideann tú", "sé": "troideann sé", "muid": "troidimid", "sibh": "troideann sibh", "siad": "troideann siad" }
+    - lemma: "téigh"
+      key: "teigh"
+      forms: { "mé": "téim", "tú": "téann tú", "sé": "téann sé", "muid": "téimid", "sibh": "téann sibh", "siad": "téann siad" }
+    - lemma: "aimsigh"
+      forms: { "mé": "aimsím", "tú": "aimsíonn tú", "sé": "aimsíonn sé", "muid": "aimsímid", "sibh": "aimsíonn sibh", "siad": "aimsíonn siad" }
+    - lemma: "athraigh"
+      forms: { "mé": "athraím", "tú": "athraíonn tú", "sé": "athraíonn sé", "muid": "athraímid", "sibh": "athraíonn sibh", "siad": "athraíonn siad" }
+    - lemma: "bailigh"
+      forms: { "mé": "bailím", "tú": "bailíonn tú", "sé": "bailíonn sé", "muid": "bailímid", "sibh": "bailíonn sibh", "siad": "bailíonn siad" }
+    - lemma: "bris"
+      forms: { "mé": "brisim", "tú": "briseann tú", "sé": "briseann sé", "muid": "brisimid", "sibh": "briseann sibh", "siad": "briseann siad" }
+    - lemma: "bácáil"
+      key: "bacail"
+      forms: { "mé": "bácálaim", "tú": "bácálann tú", "sé": "bácálann sé", "muid": "bácálaimid", "sibh": "bácálann sibh", "siad": "bácálann siad" }
+    - lemma: "dúisigh"
+      key: "duisigh"
+      forms: { "mé": "dúisím", "tú": "dúisíonn tú", "sé": "dúisíonn sé", "muid": "dúisímid", "sibh": "dúisíonn sibh", "siad": "dúisíonn siad" }
+    - lemma: "feic"
+      forms: { "mé": "feicim", "tú": "feiceann tú", "sé": "feiceann sé", "muid": "feicimid", "sibh": "feiceann sibh", "siad": "feiceann siad" }
+    - lemma: "freagair"
+      forms: { "mé": "freagraím", "tú": "freagraíonn tú", "sé": "freagraíonn sé", "muid": "freagraímid", "sibh": "freagraíonn sibh", "siad": "freagraíonn siad" }
+    - lemma: "iompair"
+      forms: { "mé": "iompraím", "tú": "iompraíonn tú", "sé": "iompraíonn sé", "muid": "iompraímid", "sibh": "iompraíonn sibh", "siad": "iompraíonn siad" }
+    - lemma: "nigh"
+      forms: { "mé": "ním", "tú": "níonn tú", "sé": "níonn sé", "muid": "nímid", "sibh": "níonn sibh", "siad": "níonn siad" }
+    - lemma: "smaoinigh"
+      forms: { "mé": "smaoiním", "tú": "smaoiníonn tú", "sé": "smaoiníonn sé", "muid": "smaoinímid", "sibh": "smaoiníonn sibh", "siad": "smaoiníonn siad" }
+    - lemma: "stad"
+      forms: { "mé": "stadaim", "tú": "stadann tú", "sé": "stadann sé", "muid": "stadaimid", "sibh": "stadann sibh", "siad": "stadann siad" }
+    - lemma: "tiomáin"
+      key: "tiomain"
+      forms: { "mé": "tiomáinim", "tú": "tiomáineann tú", "sé": "tiomáineann sé", "muid": "tiomáinimid", "sibh": "tiomáineann sibh", "siad": "tiomáineann siad" }
+    - lemma: "tosaigh"
+      forms: { "mé": "tosaím", "tú": "tosaíonn tú", "sé": "tosaíonn sé", "muid": "tosaímid", "sibh": "tosaíonn sibh", "siad": "tosaíonn siad" }
+    - lemma: "airigh"
+      forms: { "mé": "airím", "tú": "airíonn tú", "sé": "airíonn sé", "muid": "airímid", "sibh": "airíonn sibh", "siad": "airíonn siad" }
+    - lemma: "baist"
+      forms: { "mé": "baistim", "tú": "baisteann tú", "sé": "baisteann sé", "muid": "baistimid", "sibh": "baisteann sibh", "siad": "baisteann siad" }
+    - lemma: "beirigh"
+      forms: { "mé": "beirím", "tú": "beiríonn tú", "sé": "beiríonn sé", "muid": "beirímid", "sibh": "beiríonn sibh", "siad": "beiríonn siad" }
+    - lemma: "bruith"
+      forms: { "mé": "bruithim", "tú": "bruitheann tú", "sé": "bruitheann sé", "muid": "bruithimid", "sibh": "bruitheann sibh", "siad": "bruitheann siad" }
+    - lemma: "brúigh"
+      key: "bruigh"
+      forms: { "mé": "brúim", "tú": "brúnn tú", "sé": "brúnn sé", "muid": "brúimid", "sibh": "brúnn sibh", "siad": "brúnn siad" }
+    - lemma: "buail"
+      forms: { "mé": "buailim", "tú": "buaileann tú", "sé": "buaileann sé", "muid": "buailimid", "sibh": "buaileann sibh", "siad": "buaileann siad" }
+    - lemma: "cabhraigh"
+      forms: { "mé": "cabhraím", "tú": "cabhraíonn tú", "sé": "cabhraíonn sé", "muid": "cabhraímid", "sibh": "cabhraíonn sibh", "siad": "cabhraíonn siad" }
+    - lemma: "caill"
+      forms: { "mé": "caillim", "tú": "cailleann tú", "sé": "cailleann sé", "muid": "caillimid", "sibh": "cailleann sibh", "siad": "cailleann siad" }
+    - lemma: "can"
+      forms: { "mé": "canaim", "tú": "canann tú", "sé": "canann sé", "muid": "canaimid", "sibh": "canann sibh", "siad": "canann siad" }
+    - lemma: "ceangail"
+      forms: { "mé": "ceanglaím", "tú": "ceanglaíonn tú", "sé": "ceanglaíonn sé", "muid": "ceanglaímid", "sibh": "ceanglaíonn sibh", "siad": "ceanglaíonn siad" }
+    - lemma: "ceannaigh"
+      forms: { "mé": "ceannaím", "tú": "ceannaíonn tú", "sé": "ceannaíonn sé", "muid": "ceannaímid", "sibh": "ceannaíonn sibh", "siad": "ceannaíonn siad" }
+    - lemma: "ceistigh"
+      forms: { "mé": "ceistím", "tú": "ceistíonn tú", "sé": "ceistíonn sé", "muid": "ceistímid", "sibh": "ceistíonn sibh", "siad": "ceistíonn siad" }
+    - lemma: "codail"
+      forms: { "mé": "codlaím", "tú": "codlaíonn tú", "sé": "codlaíonn sé", "muid": "codlaímid", "sibh": "codlaíonn sibh", "siad": "codlaíonn siad" }
+    - lemma: "crom"
+      forms: { "mé": "cromaim", "tú": "cromann tú", "sé": "cromann sé", "muid": "cromaimid", "sibh": "cromann sibh", "siad": "cromann siad" }
+    - lemma: "cruinnigh"
+      forms: { "mé": "cruinním", "tú": "cruinníonn tú", "sé": "cruinníonn sé", "muid": "cruinnímid", "sibh": "cruinníonn sibh", "siad": "cruinníonn siad" }
+    - lemma: "críochnaigh"
+      key: "criochnaigh"
+      forms: { "mé": "críochnaím", "tú": "críochnaíonn tú", "sé": "críochnaíonn sé", "muid": "críochnaímid", "sibh": "críochnaíonn sibh", "siad": "críochnaíonn siad" }
+    - lemma: "crúigh"
+      key: "cruigh"
+      forms: { "mé": "crúim", "tú": "crúnn tú", "sé": "crúnn sé", "muid": "crúimid", "sibh": "crúnn sibh", "siad": "crúnn siad" }
+    - lemma: "cuardaigh"
+      forms: { "mé": "cuardaím", "tú": "cuardaíonn tú", "sé": "cuardaíonn sé", "muid": "cuardaímid", "sibh": "cuardaíonn sibh", "siad": "cuardaíonn siad" }
+    - lemma: "cuidigh"
+      forms: { "mé": "cuidím", "tú": "cuidíonn tú", "sé": "cuidíonn sé", "muid": "cuidímid", "sibh": "cuidíonn sibh", "siad": "cuidíonn siad" }
+    - lemma: "cuimhnigh"
+      forms: { "mé": "cuimhním", "tú": "cuimhníonn tú", "sé": "cuimhníonn sé", "muid": "cuimhnímid", "sibh": "cuimhníonn sibh", "siad": "cuimhníonn siad" }
+    - lemma: "cónaigh"
+      key: "conaigh"
+      forms: { "mé": "cónaím", "tú": "cónaíonn tú", "sé": "cónaíonn sé", "muid": "cónaímid", "sibh": "cónaíonn sibh", "siad": "cónaíonn siad" }
+    - lemma: "eitil"
+      forms: { "mé": "eitlím", "tú": "eitlíonn tú", "sé": "eitlíonn sé", "muid": "eitlímid", "sibh": "eitlíonn sibh", "siad": "eitlíonn siad" }
+    - lemma: "fiafraigh"
+      forms: { "mé": "fiafraím", "tú": "fiafraíonn tú", "sé": "fiafraíonn sé", "muid": "fiafraímid", "sibh": "fiafraíonn sibh", "siad": "fiafraíonn siad" }
+    - lemma: "fill"
+      forms: { "mé": "fillim", "tú": "filleann tú", "sé": "filleann sé", "muid": "fillimid", "sibh": "filleann sibh", "siad": "filleann siad" }
+    - lemma: "fuaigh"
+      forms: { "mé": "fuaim", "tú": "fuann tú", "sé": "fuann sé", "muid": "fuaimid", "sibh": "fuann sibh", "siad": "fuann siad" }
+    - lemma: "fág"
+      key: "fag"
+      forms: { "mé": "fágaim", "tú": "fágann tú", "sé": "fágann sé", "muid": "fágaimid", "sibh": "fágann sibh", "siad": "fágann siad" }
+    - lemma: "glac"
+      forms: { "mé": "glacaim", "tú": "glacann tú", "sé": "glacann sé", "muid": "glacaimid", "sibh": "glacann sibh", "siad": "glacann siad" }
+    - lemma: "iarr"
+      forms: { "mé": "iarraim", "tú": "iarrann tú", "sé": "iarrann sé", "muid": "iarraimid", "sibh": "iarrann sibh", "siad": "iarrann siad" }
+    - lemma: "iompaigh"
+      forms: { "mé": "iompaím", "tú": "iompaíonn tú", "sé": "iompaíonn sé", "muid": "iompaímid", "sibh": "iompaíonn sibh", "siad": "iompaíonn siad" }
+    - lemma: "leasaigh"
+      forms: { "mé": "leasaím", "tú": "leasaíonn tú", "sé": "leasaíonn sé", "muid": "leasaímid", "sibh": "leasaíonn sibh", "siad": "leasaíonn siad" }
+    - lemma: "luigh"
+      forms: { "mé": "luím", "tú": "luíonn tú", "sé": "luíonn sé", "muid": "luímid", "sibh": "luíonn sibh", "siad": "luíonn siad" }
+    - lemma: "measc"
+      forms: { "mé": "meascaim", "tú": "meascann tú", "sé": "meascann sé", "muid": "meascaimid", "sibh": "meascann sibh", "siad": "meascann siad" }
+    - lemma: "mothaigh"
+      forms: { "mé": "mothaím", "tú": "mothaíonn tú", "sé": "mothaíonn sé", "muid": "mothaímid", "sibh": "mothaíonn sibh", "siad": "mothaíonn siad" }
+    - lemma: "múin"
+      key: "muin"
+      forms: { "mé": "múinim", "tú": "múineann tú", "sé": "múineann sé", "muid": "múinimid", "sibh": "múineann sibh", "siad": "múineann siad" }
+    - lemma: "oibrigh"
+      forms: { "mé": "oibrím", "tú": "oibríonn tú", "sé": "oibríonn sé", "muid": "oibrímid", "sibh": "oibríonn sibh", "siad": "oibríonn siad" }
+    - lemma: "pacáil"
+      key: "pacail"
+      forms: { "mé": "pacálaim", "tú": "pacálann tú", "sé": "pacálann sé", "muid": "pacálaimid", "sibh": "pacálann sibh", "siad": "pacálann siad" }
+    - lemma: "pléadáil"
+      key: "pleadail"
+      forms: { "mé": "pléadálaim", "tú": "pléadálann tú", "sé": "pléadálann sé", "muid": "pléadálaimid", "sibh": "pléadálann sibh", "siad": "pléadálann siad" }
+    - lemma: "páirceáil"
+      key: "pairceail"
+      forms: { "mé": "páirceálaim", "tú": "páirceálann tú", "sé": "páirceálann sé", "muid": "páirceálaimid", "sibh": "páirceálann sibh", "siad": "páirceálann siad" }
+    - lemma: "pós"
+      key: "pos"
+      forms: { "mé": "pósaim", "tú": "pósann tú", "sé": "pósann sé", "muid": "pósaimid", "sibh": "pósann sibh", "siad": "pósann siad" }
+    - lemma: "roghnaigh"
+      forms: { "mé": "roghnaím", "tú": "roghnaíonn tú", "sé": "roghnaíonn sé", "muid": "roghnaímid", "sibh": "roghnaíonn sibh", "siad": "roghnaíonn siad" }
+    - lemma: "scrúdaigh"
+      key: "scrudaigh"
+      forms: { "mé": "scrúdaím", "tú": "scrúdaíonn tú", "sé": "scrúdaíonn sé", "muid": "scrúdaímid", "sibh": "scrúdaíonn sibh", "siad": "scrúdaíonn siad" }
+    - lemma: "scóráil"
+      key: "scorail"
+      forms: { "mé": "scórálaim", "tú": "scórálann tú", "sé": "scórálann sé", "muid": "scórálaimid", "sibh": "scórálann sibh", "siad": "scórálann siad" }
+    - lemma: "seas"
+      forms: { "mé": "seasaim", "tú": "seasann tú", "sé": "seasann sé", "muid": "seasaimid", "sibh": "seasann sibh", "siad": "seasann siad" }
+    - lemma: "siúil"
+      key: "siuil"
+      forms: { "mé": "siúlaim", "tú": "siúlann tú", "sé": "siúlann sé", "muid": "siúlaimid", "sibh": "siúlann sibh", "siad": "siúlann siad" }
+    - lemma: "stobh"
+      forms: { "mé": "stobhaim", "tú": "stobhann tú", "sé": "stobhann sé", "muid": "stobhaimid", "sibh": "stobhann sibh", "siad": "stobhann siad" }
+    - lemma: "taispeáin"
+      key: "taispeain"
+      forms: { "mé": "taispeánaim", "tú": "taispeánann tú", "sé": "taispeánann sé", "muid": "taispeánaimid", "sibh": "taispeánann sibh", "siad": "taispeánann siad" }
+    - lemma: "taistil"
+      forms: { "mé": "taistealaím", "tú": "taistealaíonn tú", "sé": "taistealaíonn sé", "muid": "taistealaímid", "sibh": "taistealaíonn sibh", "siad": "taistealaíonn siad" }
+    - lemma: "tarraing"
+      forms: { "mé": "tarraingím", "tú": "tarraingíonn tú", "sé": "tarraingíonn sé", "muid": "tarraingímid", "sibh": "tarraingíonn sibh", "siad": "tarraingíonn siad" }
+    - lemma: "tit"
+      forms: { "mé": "titim", "tú": "titeann tú", "sé": "titeann sé", "muid": "titimid", "sibh": "titeann sibh", "siad": "titeann siad" }
+    - lemma: "tochail"
+      forms: { "mé": "tochlaím", "tú": "tochlaíonn tú", "sé": "tochlaíonn sé", "muid": "tochlaímid", "sibh": "tochlaíonn sibh", "siad": "tochlaíonn siad" }
+    - lemma: "togh"
+      forms: { "mé": "toghaim", "tú": "toghann tú", "sé": "toghann sé", "muid": "toghaimid", "sibh": "toghann sibh", "siad": "toghann siad" }
+    - lemma: "tuig"
+      forms: { "mé": "tuigim", "tú": "tuigeann tú", "sé": "tuigeann sé", "muid": "tuigimid", "sibh": "tuigeann sibh", "siad": "tuigeann siad" }
+    - lemma: "tóg"
+      key: "tog"
+      forms: { "mé": "tógaim", "tú": "tógann tú", "sé": "tógann sé", "muid": "tógaimid", "sibh": "tógann sibh", "siad": "tógann siad" }
