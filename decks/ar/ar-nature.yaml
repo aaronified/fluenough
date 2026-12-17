@@ -1,0 +1,214 @@
+# Arabic A2/B1 word unit ar-nature (theme nature). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-nature"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "nature"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-5206"
+    target: "شجرة"
+    reading: "shajara"
+    ipa: "ʃadʒara"
+    pos: "noun"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%AC%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-5207"
+    target: "قناة"
+    reading: "qanāh"
+    ipa: "qanaːh"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%86%D8%A7%D8%A9" }
+    bases: "self"
+  - id: "ar-5209"
+    target: "قارة"
+    reading: "qārra"
+    ipa: "qaːrra"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-5211"
+    target: "موزة"
+    reading: "mawza"
+    ipa: "mawza"
+    pos: "noun"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B2%D8%A9" }
+    bases: "self"
+  - id: "ar-5212"
+    target: "مستنقع"
+    reading: "mustanqaʿ"
+    ipa: "mustanqaʕ"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%AA%D9%86%D9%82%D8%B9" }
+    bases: "self"
+  - id: "ar-5214"
+    target: "معزة"
+    reading: "maʿza"
+    ipa: "maʕza"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D8%B2%D8%A9" }
+    bases: "self"
+  - id: "ar-5218"
+    target: "ساحل"
+    reading: "sāḥil"
+    ipa: "saːħil"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%AD%D9%84" }
+    bases: "self"
+  - id: "ar-5219"
+    target: "ناقة"
+    reading: "nāqa"
+    ipa: "naːqa"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D9%82%D8%A9" }
+    bases: "self"
+  - id: "ar-5220"
+    target: "نبتة"
+    reading: "nabta"
+    ipa: "nabta"
+    pos: "noun"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A8%D8%AA%D8%A9" }
+    bases: "self"
+  - id: "ar-5221"
+    target: "بطريق"
+    reading: "biṭrīq"
+    ipa: "bitˤriːq"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B7%D8%B1%D9%8A%D9%82" }
+    bases: "self"
+  - id: "ar-5222"
+    target: "واد"
+    reading: "wādin"
+    ipa: "waːdin"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D8%AF" }
+    bases: "self"
+  - id: "ar-5223"
+    target: "بركة"
+    reading: "birka"
+    ipa: "birka"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D9%83%D8%A9" }
+    bases: "self"
+  - id: "ar-5226"
+    target: "هضبة"
+    reading: "haḍba"
+    ipa: "hadˤba"
+    pos: "noun"
+    gender: "f"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%B6%D8%A8%D8%A9" }
+    bases: "self"
+  - id: "ar-5228"
+    target: "فجل"
+    reading: "fujl"
+    ipa: "fudʒl"
+    pos: "noun"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%AC%D9%84" }
+    bases: "self"
+  - id: "ar-5230"
+    target: "منبع"
+    reading: "manbaʿ"
+    ipa: "manbaʕ"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86%D8%A8%D8%B9" }
+    bases: "self"
+  - id: "ar-5231"
+    target: "سلمون"
+    reading: "salamūn"
+    ipa: "salamuːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%84%D9%85%D9%88%D9%86" }
+    bases: "self"
+  - id: "ar-5232"
+    target: "شمندر"
+    reading: "shamandar"
+    ipa: "ʃamandar"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%85%D9%86%D8%AF%D8%B1" }
+    bases: "self"
+  - id: "ar-5233"
+    target: "كمثرى"
+    reading: "kummathrā"
+    ipa: "kummaθraː"
+    pos: "noun"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%85%D8%AB%D8%B1%D9%89" }
+    bases: "self"
+  - id: "ar-5234"
+    target: "ثدييات"
+    reading: "thadyiyyāt"
+    ipa: "θadjijjaːt"
+    pos: "noun"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D8%AF%D9%8A%D9%8A%D8%A7%D8%AA" }
+    bases: "self"
+  - id: "ar-5235"
+    target: "باذنجان"
+    reading: "bādhinjān"
+    ipa: "baːðindʒaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%B0%D9%86%D8%AC%D8%A7%D9%86" }
+    bases: "self"
+  - id: "ar-5236"
+    target: "مائي"
+    reading: "māʾiyy"
+    ipa: "maːʔijj"
+    pos: "adj"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%A6%D9%8A" }
+    bases: "self"

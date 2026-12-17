@@ -1,0 +1,119 @@
+# Arabic A2/B1 word unit ar-hobbies (theme hobbies). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-hobbies"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "hobbies"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-5111"
+    target: "موسيقى"
+    reading: "mūsīqā"
+    ipa: "muːsiːqaː"
+    pos: "noun"
+    gender: "f"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89" }
+    bases: "self"
+  - id: "ar-5112"
+    target: "عزف"
+    reading: "ʿazafa"
+    ipa: "ʕazafa"
+    pos: "verb"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%B2%D9%81" }
+    bases: "self"
+  - id: "ar-5115"
+    target: "هدف"
+    reading: "hadaf"
+    ipa: "hadaf"
+    pos: "noun"
+    gender: "m"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D8%AF%D9%81" }
+    bases: "self"
+  - id: "ar-5116"
+    target: "اصطاد"
+    reading: "iṣṭāda"
+    ipa: "ʔisˤtˤaːda"
+    pos: "verb"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B5%D8%B7%D8%A7%D8%AF" }
+    bases: "self"
+  - id: "ar-5120"
+    target: "مباراة"
+    reading: "mubārāh"
+    ipa: "mubaːraːh"
+    pos: "noun"
+    gender: "f"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9" }
+    bases: "self"
+  - id: "ar-5121"
+    target: "عود"
+    reading: "ʿūd"
+    ipa: "ʕuːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%88%D8%AF" }
+    bases: "self"
+  - id: "ar-5122"
+    target: "مسابقة"
+    reading: "musābaqa"
+    ipa: "musaːbaqa"
+    pos: "noun"
+    gender: "f"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9" }
+    bases: "self"
+  - id: "ar-5123"
+    target: "كمان"
+    reading: "kamān"
+    ipa: "kamaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%85%D8%A7%D9%86" }
+    bases: "self"
+  - id: "ar-5126"
+    target: "روك"
+    reading: "rūk"
+    ipa: "ruːk"
+    pos: "noun"
+    gender: "m"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D9%83" }
+    bases: "self"
+  - id: "ar-5133"
+    target: "ملاكم"
+    reading: "mulākim"
+    ipa: "mulaːkim"
+    pos: "noun"
+    gender: "m"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%84%D8%A7%D9%83%D9%85" }
+    bases: "self"
+  - id: "ar-5134"
+    target: "قيثارة"
+    reading: "qīthāra"
+    ipa: "qiːθaːra"
+    pos: "noun"
+    gender: "f"
+    tags: ["hobbies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%8A%D8%AB%D8%A7%D8%B1%D8%A9" }
+    bases: "self"

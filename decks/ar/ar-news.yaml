@@ -1,0 +1,137 @@
+# Arabic A2/B1 word unit ar-news (theme news). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-news"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "news"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-5346"
+    target: "سياسي"
+    reading: "siyāsiyy"
+    ipa: "sijaːsijj"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A" }
+    bases: "self"
+  - id: "ar-5348"
+    target: "ديمقراطية"
+    reading: "dīmuqrāṭiyya"
+    ipa: "diːmuqraːtˤijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-5349"
+    target: "ديمقراطي"
+    reading: "dīmuqrāṭiyy"
+    ipa: "diːmuqraːtˤijj"
+    pos: "adj"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A" }
+    bases: "self"
+  - id: "ar-5351"
+    target: "متطرف"
+    reading: "mutaṭarrif"
+    ipa: "mutatˤarrif"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D8%B7%D8%B1%D9%81" }
+    bases: "self"
+  - id: "ar-5352"
+    target: "ليبرالي"
+    reading: "lībirāliyy"
+    ipa: "liːbiraːlijj"
+    pos: "adj"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D9%8A%D8%A8%D8%B1%D8%A7%D9%84%D9%8A" }
+    bases: "self"
+  - id: "ar-5353"
+    target: "كتلة"
+    reading: "kutla"
+    ipa: "kutla"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%AA%D9%84%D8%A9" }
+    bases: "self"
+  - id: "ar-5354"
+    target: "تصويت"
+    reading: "taṣwīt"
+    ipa: "tasˤwiːt"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B5%D9%88%D9%8A%D8%AA" }
+    bases: "self"
+  - id: "ar-5356"
+    target: "اضطهاد"
+    reading: "iḍṭihād"
+    ipa: "ʔidˤtˤihaːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B6%D8%B7%D9%87%D8%A7%D8%AF" }
+    bases: "self"
+  - id: "ar-5357"
+    target: "صهيوني"
+    reading: "ṣihyūniyy"
+    ipa: "sˤihjuːnijj"
+    pos: "noun"
+    gender: "m"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%87%D9%8A%D9%88%D9%86%D9%8A" }
+    bases: "self"
+  - id: "ar-5360"
+    target: "علمانية"
+    reading: "ʿalmāniyya"
+    ipa: "ʕalmaːnijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-5361"
+    target: "فدرالية"
+    reading: "fidirāliyya"
+    ipa: "fidiraːlijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%AF%D8%B1%D8%A7%D9%84%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-5362"
+    target: "متمرد"
+    reading: "mutamarrid"
+    ipa: "mutamarrid"
+    pos: "adj"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D9%85%D8%B1%D8%AF" }
+    bases: "self"
+  - id: "ar-5363"
+    target: "محافظ"
+    reading: "muḥāfiẓ"
+    ipa: "muħaːfiðˤ"
+    pos: "adj"
+    tags: ["news"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8" }
+    bases: "self"

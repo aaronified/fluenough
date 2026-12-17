@@ -1,0 +1,211 @@
+# Arabic A2/B1 word unit ar-workplace (theme workplace). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-workplace"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "workplace"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-5240"
+    target: "عالم"
+    reading: "ʿālim"
+    ipa: "ʕaːlim"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%A7%D9%84%D9%85" }
+    bases: "self"
+  - id: "ar-5242"
+    target: "ممثل"
+    reading: "mumaththil"
+    ipa: "mumaθθil"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%85%D8%AB%D9%84" }
+    bases: "self"
+  - id: "ar-5243"
+    target: "فنان"
+    reading: "fannān"
+    ipa: "fannaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%86%D8%A7%D9%86" }
+    bases: "self"
+  - id: "ar-5248"
+    target: "رسام"
+    reading: "rassām"
+    ipa: "rassaːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%B3%D8%A7%D9%85" }
+    bases: "self"
+  - id: "ar-5250"
+    target: "وزير"
+    reading: "wazīr"
+    ipa: "waziːr"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B2%D9%8A%D8%B1" }
+    bases: "self"
+  - id: "ar-5251"
+    target: "جاسوس"
+    reading: "jāsūs"
+    ipa: "dʒaːsuːs"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D8%B3%D9%88%D8%B3" }
+    bases: "self"
+  - id: "ar-5253"
+    target: "صياد"
+    reading: "ṣayyād"
+    ipa: "sˤajjaːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%8A%D8%A7%D8%AF" }
+    bases: "self"
+  - id: "ar-5254"
+    target: "طيار"
+    reading: "ṭayyār"
+    ipa: "tˤajjaːr"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D9%8A%D8%A7%D8%B1" }
+    bases: "self"
+  - id: "ar-5255"
+    target: "كاتب"
+    reading: "kātib"
+    ipa: "kaːtib"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%A7%D8%AA%D8%A8" }
+    bases: "self"
+  - id: "ar-5257"
+    target: "بواب"
+    reading: "bawwāb"
+    ipa: "bawwaːb"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%88%D8%A7%D8%A8" }
+    bases: "self"
+  - id: "ar-5260"
+    target: "شاعر"
+    reading: "shāʿir"
+    ipa: "ʃaːʕir"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D8%B9%D8%B1" }
+    bases: "self"
+  - id: "ar-5261"
+    target: "صراف"
+    reading: "ṣarrāf"
+    ipa: "sˤarraːf"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%B1%D8%A7%D9%81" }
+    bases: "self"
+  - id: "ar-5264"
+    target: "محرر"
+    reading: "muḥarrir"
+    ipa: "muħarrir"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AD%D8%B1%D8%B1" }
+    bases: "self"
+  - id: "ar-5266"
+    target: "نائب"
+    reading: "nāʾib"
+    ipa: "naːʔib"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%A6%D8%A8" }
+    bases: "self"
+  - id: "ar-5273"
+    target: "دهان"
+    reading: "dahhān"
+    ipa: "dahhaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%87%D8%A7%D9%86" }
+    bases: "self"
+  - id: "ar-5275"
+    target: "سفير"
+    reading: "safīr"
+    ipa: "safiːr"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%81%D9%8A%D8%B1" }
+    bases: "self"
+  - id: "ar-5282"
+    target: "مصمم"
+    reading: "muṣammim"
+    ipa: "musˤammim"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D9%85%D9%85" }
+    bases: "self"
+  - id: "ar-5283"
+    target: "نادل"
+    reading: "nādil"
+    ipa: "naːdil"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%AF%D9%84" }
+    bases: "self"
+  - id: "ar-5284"
+    target: "وسيط"
+    reading: "wasīṭ"
+    ipa: "wasiːtˤ"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B3%D9%8A%D8%B7" }
+    bases: "self"
+  - id: "ar-5286"
+    target: "كهربائي"
+    reading: "kahrabāʾiyy"
+    ipa: "kahrabaːʔijj"
+    pos: "noun"
+    gender: "m"
+    tags: ["workplace"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A" }
+    bases: "self"
