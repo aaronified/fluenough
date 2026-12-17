@@ -68,3 +68,7 @@ Shortfalls, with reasons:
 | Narrow IPA (`phonetic`) | No Hebrew rules file or engine in `tools/` |
 
 Lessons: the Hebrew path validator wants a deck named `he-grammar-<topic>` for each grammar topic and no `grammar:` on script units; Hebrew script in any prose needs a Latin reading in parentheses (Hebrew is not in the validator's own-script table), including `lemma`, `source.edition` URLs (percent-encode) and layer text; a pattern deck needs one row per lemma; an unpointed or `-` romanisation must not be written; card ids by block per planned unit keep later removals from shifting ids. Branches left for the owner to delete after merge: `decks/he-c-a2-words-1` to `-4`, `decks/he-c-grammar-1`, `decks/he-c-script`, `decks/he-c-culture`.
+
+## Duplicate card ids he-5001..he-5120 (2026-12-17)
+
+PRs #2190 (verbs-4, abstract-words) and #2192 (script-letters, script-vowel-points) were built in parallel and took the same ids, so decks-live failed "Validate decks" on its own head. Fix (PR #2200, `decks/he-c-idfix`): the earlier-merged decks (#2190) keep their ids; the 47 colliding cards of the script decks (core and English layer) got fresh ids he-9125 to he-9171. Cause: parallel builders each took the next free id range from the same base. Rule: before merging a second Hebrew batch, check that its id range is disjoint from decks-live's current ids.
