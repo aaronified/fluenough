@@ -5,7 +5,7 @@ core: "af-geography"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Geography"
 license: "CC-BY-SA-4.0"
-description: "64 Afrikaans words for the theme geography, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
+description: "63 Afrikaans words for the theme geography, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -23,7 +23,7 @@ cards:
     native: "Asia"
     wiktionary: true
     notes:
-      "n1": "Asië is a noun: Asia. Etymology (Wiktionary): From Dutch Azië, ultimately from Latin Asia, from Ancient Greek Ᾰ̓σῐ́ᾱ (Ăsĭ́ā)."
+      "n1": "Asië is a noun: Asia."
   "af-4963":
     native: "Australia"
     wiktionary: true
@@ -41,11 +41,15 @@ cards:
     wiktionary: true
     notes:
       "n1": "Noord-Amerika is a noun: North America."
+    bases:
+      "Amerika": "America"
   "af-4965":
     native: "South America"
     wiktionary: true
     notes:
       "n1": "Suid-Amerika is a noun: South America."
+    bases:
+      "Amerika": "America"
   "af-4966":
     native: "Antarctica"
     wiktionary: true
@@ -415,15 +419,6 @@ cards:
     notes:
       "n1": "Oekraïne is a noun: Ukraine. Etymology (Wiktionary): From Dutch Oekraïne."
     examples:
-      "Die hoofstad van Oekraïne is Kijif.":
-        native: "The capital of Ukraine is Kyiv."
-        bases:
-          "Die": "the"
-          "hoofstad": "capital city"
-          "van": "of; from"
-          "Oekraïne": "Ukraine"
-          "is": "am; are; is"
-          "Kijif": "kyiv"
       "Die hoofstad van Oekraïne is Kiëf.":
         native: "The capital of Ukraine is Kyiv."
         bases:
@@ -443,11 +438,6 @@ cards:
     wiktionary: true
     notes:
       "n1": "Kuba is a noun: Cuba. Etymology (Wiktionary): From Dutch Cuba, from Spanish Cuba."
-  "af-5016":
-    native: "New Zealand"
-    wiktionary: true
-    notes:
-      "n1": "Nieu-Seeland is a noun: New Zealand."
   "af-5017":
     native: "South Africa"
     wiktionary: true

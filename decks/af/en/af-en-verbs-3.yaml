@@ -5,7 +5,7 @@ core: "af-verbs-3"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "More daily actions"
 license: "CC-BY-SA-4.0"
-description: "36 Afrikaans words for the theme more daily actions, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
+description: "33 Afrikaans words for the theme more daily actions, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -55,10 +55,10 @@ cards:
     notes:
       "n1": "steel is a verb: to steal. Past participle: gesteel."
   "af-4829":
-    native: "hit, slap, beat, strike"
+    native: "to hit, slap, beat, strike"
     wiktionary: true
     notes:
-      "n1": "slaan is a verb: hit, slap, beat, strike. Past participle: geslaan. Etymology (Wiktionary): From Dutch slaan."
+      "n1": "slaan is a verb: to hit, slap, beat, strike. Past participle: geslaan. Etymology (Wiktionary): From Dutch slaan."
   "af-4830":
     native: "to marry"
     wiktionary: true
@@ -112,7 +112,7 @@ cards:
     native: "to fight"
     wiktionary: true
     notes:
-      "n1": "veg is a verb: to fight. Past participle: geveg. Etymology (Wiktionary): From Dutch vechten, from Middle Dutch vechten, from Old Dutch fehtan, from Proto-Germanic *fehtaną, from Proto-Indo-European *peḱ-."
+      "n1": "veg is a verb: to fight. Past participle: geveg."
   "af-4833":
     native: "to count"
     wiktionary: true
@@ -184,10 +184,10 @@ cards:
           "gespreek": "to speak"
           "het": "have; has; (helper of the past)"
   "af-4837":
-    native: "to close"
+    native: "to close, to lock"
     wiktionary: true
     notes:
-      "n1": "sluit is a verb: to close. Past participle: gesluit. Etymology (Wiktionary): From Dutch sluiten, from Middle Dutch sluten, from Old Dutch *slūtan, from Proto-Germanic *slūtaną, *sleutaną (“to lock, shut”)."
+      "n1": "sluit is a verb: to close, to lock. Past participle: gesluit. Etymology (Wiktionary): From Dutch sluiten, from Middle Dutch sluten, from Old Dutch *slūtan, from Proto-Germanic *slūtaną, *sleutaną (“to lock, shut”)."
     examples:
       "Die lughawe is gesluit.":
         native: "The airport is closed."
@@ -196,43 +196,19 @@ cards:
           "lughawe": "airport"
           "is": "am; are; is"
           "gesluit": "to close"
-      "Kan ons hierdie deur sluit?":
-        native: "Can we lock this door?"
+      "Ek het die deur gesluit.":
+        native: "I locked the door."
         bases:
-          "Kan": "can"
-          "ons": "we"
-          "hierdie": "this one"
+          "Ek": "I"
+          "het": "have; has; (helper of the past)"
+          "die": "the"
           "deur": "through"
-          "sluit": "to close"
+          "gesluit": "to close"
   "af-4838":
     native: "to dive"
     wiktionary: true
     notes:
       "n1": "duik is a verb: to dive. Past participle: geduik. Etymology (Wiktionary): From Dutch duiken, from Middle Dutch duken, from Old Dutch *dūcan, from Proto-West Germanic *dūkan, from Proto-Germanic *dūkaną."
-  "af-4839":
-    native: "coast, shoreline, seashore"
-    wiktionary: true
-    notes:
-      "n1": "kus is a noun: coast, shoreline, seashore. Plural: kuste. Wiktionary also gives: coastal region. Etymology (Wiktionary): From Dutch kust, from Middle Dutch cost, from Old French coste, from Latin costa (“rib, side”)."
-    forms: { "pl": "plural" }
-  "af-4840":
-    native: "hatred"
-    wiktionary: true
-    notes:
-      "n1": "haat is a noun: hatred. Etymology (Wiktionary): From Dutch haat, from Middle Dutch hāt, from Old Dutch *hat, from Proto-Germanic *hataz."
-    examples:
-      "Hy haat spinnekoppe.":
-        native: "He hates spiders."
-        bases:
-          "Hy": "he"
-          "haat": "hatred"
-          "spinnekoppe": "spider"
-      "Haat hulle my?":
-        native: "Do they hate me?"
-        bases:
-          "Haat": "hatred"
-          "hulle": "they"
-          "my": "my; me"
   "af-4841":
     native: "to build"
     wiktionary: true
@@ -267,10 +243,10 @@ cards:
     notes:
       "n1": "krap is a verb: to scratch. Past participle: gekrap. Wiktionary also gives: to scrape; to write quickly. Etymology (Wiktionary): From Dutch krabben, from Middle Dutch crabben, ultimately from Proto-Germanic *krabbōną."
   "af-4844":
-    native: "rent"
+    native: "to rent"
     wiktionary: true
     notes:
-      "n1": "huur is a verb: rent. Past participle: gehuur."
+      "n1": "huur is a verb: to rent. Past participle: gehuur."
     examples:
       "Daardie huis is te huur.":
         native: "That house is for rent."
@@ -415,7 +391,7 @@ cards:
     native: "to bite"
     wiktionary: true
     notes:
-      "n1": "byt is a verb: to bite. Past participle: gebyt. Etymology (Wiktionary): From Dutch bijten, from Middle Dutch biten, from Old Dutch *bītan, from Proto-Germanic *bītaną, from Proto-Indo-European *bʰéydt (“to split”)."
+      "n1": "byt is a verb: to bite. Past participle: gebyt."
   "af-4855":
     native: "to blow"
     wiktionary: true
@@ -433,21 +409,16 @@ cards:
           "Gaan": "to go"
           "Tom": "Tom (a name)"
           "sterf": "to die"
-      "Tom was bang dat Mary gaan sterf.":
-        native: "Tom was afraid that Mary was going to die."
+      "Hy het gesterf sodat ons kon lewe.":
+        native: "He died so that we may live."
         bases:
-          "Tom": "Tom (a name)"
-          "was": "was; were"
-          "bang": "afraid"
-          "dat": "that (joining a clause)"
-          "Mary": "Mary (a name)"
-          "gaan": "to go"
-          "sterf": "to die"
-  "af-4857":
-    native: "to throw"
-    wiktionary: true
-    notes:
-      "n1": "werp is a verb: to throw. Past participle: gewerp."
+          "Hy": "he"
+          "het": "have; has; (helper of the past)"
+          "gesterf": "to die"
+          "sodat": "so that"
+          "ons": "we"
+          "kon": "could"
+          "lewe": "life"
   "af-4858":
     native: "to caress, pat or stroke"
     wiktionary: true

@@ -55,7 +55,7 @@ cards:
     pos: "noun"
     tags: ["geography"]
     notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
+    bases: [{ word: "Noord", ref: "af-2490" }, { word: "Amerika", base: "america" }]
   - id: "af-4965"
     target: "Suid-Amerika"
     ipa: "sœit ˈɑːmərəka"
@@ -64,7 +64,7 @@ cards:
     pos: "noun"
     tags: ["geography"]
     notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
+    bases: [{ word: "Suid", ref: "af-2491" }, { word: "Amerika", base: "america" }]
   - id: "af-4966"
     target: "Antarktika"
     ipa: "ˈantarktəka"
@@ -526,7 +526,6 @@ cards:
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     examples:
-      - { target: "Die hoofstad van Oekraïne is Kijif.", ipa: "di ˈɦuəfstat fan ˈukrainə əs ˈkəiəf", source: "tatoeba:13651480", bases: [{ word: "Die", base: "die" }, { word: "hoofstad", base: "hoofstad" }, { word: "van", base: "van" }, { word: "Oekraïne", base: "oekraïne" }, { word: "is", base: "is" }, { word: "Kijif", base: "Kijif" }] }
       - { target: "Die hoofstad van Oekraïne is Kiëf.", ipa: "di ˈɦuəfstat fan ˈukrainə əs kiəf", source: "tatoeba:13651481", bases: [{ word: "Die", base: "die" }, { word: "hoofstad", base: "hoofstad" }, { word: "van", base: "van" }, { word: "Oekraïne", base: "oekraïne" }, { word: "is", base: "is" }, { word: "Kiëf", base: "Kijif" }] }
   - id: "af-5014"
     target: "Kanada"
@@ -541,15 +540,6 @@ cards:
     target: "Kuba"
     ipa: "ˈkyba"
     phonetic: "[ˈkyba]"
-    phonetic_source: "rules"
-    pos: "noun"
-    tags: ["geography"]
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
-  - id: "af-5016"
-    target: "Nieu-Seeland"
-    ipa: "ˈniœ ˈsiəlant"
-    phonetic: "[ˈniœ ˈsiəɫant]"
     phonetic_source: "rules"
     pos: "noun"
     tags: ["geography"]
