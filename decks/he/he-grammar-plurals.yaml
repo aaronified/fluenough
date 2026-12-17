@@ -1,0 +1,550 @@
+schema: 1
+id: "he-grammar-plurals"
+part: "core"
+kind: "grammar"
+language: { code: "he", iso639_3: "heb", name: "Hebrew", script: "hebrew", rtl: true, tts: "he-IL", icon: "ע" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["singular", "plural"]
+  entries:
+    - lemma: "אָב"
+      key: "av"
+      reading: "áv"
+      forms:
+        "singular": "אָב"
+        "plural": "אָבוֹת"
+      readings:
+        "singular": "áv"
+        "plural": "avót"
+    - lemma: "יוֹם"
+      key: "yom"
+      reading: "yom"
+      forms:
+        "singular": "יוֹם"
+        "plural": "יָמִים"
+      readings:
+        "singular": "yom"
+        "plural": "yamím"
+    - lemma: "עַם"
+      key: "am"
+      reading: "am"
+      forms:
+        "singular": "עַם"
+        "plural": "עַמִּים"
+      readings:
+        "singular": "am"
+        "plural": "amím"
+    - lemma: "אִישׁ"
+      key: "ish"
+      reading: "ish"
+      forms:
+        "singular": "אִישׁ"
+        "plural": "אֲנָשִׁים"
+      readings:
+        "singular": "ish"
+        "plural": "anashím"
+    - lemma: "זְמַן"
+      key: "zman"
+      reading: "zmán"
+      forms:
+        "singular": "זְמַן"
+        "plural": "זְמַנִּים"
+      readings:
+        "singular": "zmán"
+        "plural": "z'maním"
+    - lemma: "שָׁנָה"
+      key: "shana"
+      reading: "shaná"
+      forms:
+        "singular": "שָׁנָה"
+        "plural": "שָׁנִים"
+      readings:
+        "singular": "shaná"
+        "plural": "shaním"
+    - lemma: "אֵל"
+      key: "el"
+      reading: "el"
+      forms:
+        "singular": "אֵל"
+        "plural": "אֵלִים"
+      readings:
+        "singular": "el"
+        "plural": "elím"
+    - lemma: "דָּבָר"
+      key: "davar"
+      reading: "davár"
+      forms:
+        "singular": "דָּבָר"
+        "plural": "דְּבָרִים"
+      readings:
+        "singular": "davár"
+        "plural": "d'varím"
+    - lemma: "בֵּן"
+      key: "ben"
+      reading: "bén"
+      forms:
+        "singular": "בֵּן"
+        "plural": "בָּנִים"
+      readings:
+        "singular": "bén"
+        "plural": "baním"
+    - lemma: "דַּבָּר"
+      key: "dabar"
+      reading: "dabár"
+      forms:
+        "singular": "דַּבָּר"
+        "plural": "דַּבָּרִים"
+      readings:
+        "singular": "dabár"
+        "plural": "dabarím"
+    - lemma: "רַבָּה"
+      key: "raba"
+      reading: "rabá"
+      forms:
+        "singular": "רַבָּה"
+        "plural": "רַבּוֹת"
+      readings:
+        "singular": "rabá"
+        "plural": "rabót"
+    - lemma: "אַבָּא"
+      key: "aba"
+      reading: "ába"
+      forms:
+        "singular": "אַבָּא"
+        "plural": "אָבוֹת"
+      readings:
+        "singular": "ába"
+        "plural": "avót"
+    - lemma: "מִדְבָּר"
+      key: "midbar"
+      reading: "midbár"
+      forms:
+        "singular": "מִדְבָּר"
+        "plural": "מִדְבָּרִים"
+      readings:
+        "singular": "midbár"
+        "plural": "midbarím"
+    - lemma: "בַּת"
+      key: "bat"
+      reading: "bat"
+      forms:
+        "singular": "בַּת"
+        "plural": "בָּנוֹת"
+      readings:
+        "singular": "bat"
+        "plural": "banót"
+    - lemma: "חָבֵר"
+      key: "khaver"
+      reading: "khavér"
+      forms:
+        "singular": "חָבֵר"
+        "plural": "חֲבֵרִים"
+      readings:
+        "singular": "khavér"
+        "plural": "khaverím"
+    - lemma: "יֶלֶד"
+      key: "yeled"
+      reading: "yéled"
+      forms:
+        "singular": "יֶלֶד"
+        "plural": "יְלָדִים"
+      readings:
+        "singular": "yéled"
+        "plural": "y'ladím"
+    - lemma: "יָם"
+      key: "yam"
+      reading: "yam"
+      forms:
+        "singular": "יָם"
+        "plural": "יַמִּים"
+      readings:
+        "singular": "yam"
+        "plural": "yamím"
+    - lemma: "שָׂפָה"
+      key: "safa"
+      reading: "safá"
+      forms:
+        "singular": "שָׂפָה"
+        "plural": "שָׂפוֹת"
+      readings:
+        "singular": "safá"
+        "plural": "safót"
+    - lemma: "עָלֶה"
+      key: "ale"
+      reading: "alé"
+      forms:
+        "singular": "עָלֶה"
+        "plural": "עָלִים"
+      readings:
+        "singular": "alé"
+        "plural": "alím"
+    - lemma: "קְרוֹבָה"
+      key: "krova"
+      reading: "k'rová"
+      forms:
+        "singular": "קְרוֹבָה"
+        "plural": "קְרוֹבוֹת"
+      readings:
+        "singular": "k'rová"
+        "plural": "k'rovót"
+    - lemma: "מָקוֹם"
+      key: "makom"
+      reading: "makóm"
+      forms:
+        "singular": "מָקוֹם"
+        "plural": "מְקוֹמוֹת"
+      readings:
+        "singular": "makóm"
+        "plural": "m'komót"
+    - lemma: "תַּן"
+      key: "tan"
+      reading: "tan"
+      forms:
+        "singular": "תַּן"
+        "plural": "תַּנִּים"
+      readings:
+        "singular": "tan"
+        "plural": "taním"
+    - lemma: "סֵפֶר"
+      key: "sefer"
+      reading: "séfer"
+      forms:
+        "singular": "סֵפֶר"
+        "plural": "סְפָרִים"
+      readings:
+        "singular": "séfer"
+        "plural": "s'farím"
+    - lemma: "גֵּר"
+      key: "ger"
+      reading: "gér"
+      forms:
+        "singular": "גֵּר"
+        "plural": "גֵּרִים"
+      readings:
+        "singular": "gér"
+        "plural": "gerim"
+    - lemma: "שֶׁמֶר"
+      key: "shemer"
+      reading: "shémer"
+      forms:
+        "singular": "שֶׁמֶר"
+        "plural": "שְׁמָרִים"
+      readings:
+        "singular": "shémer"
+        "plural": "sh'marím"
+    - lemma: "חֲבֵרָה"
+      key: "khavera"
+      reading: "khaverá"
+      forms:
+        "singular": "חֲבֵרָה"
+        "plural": "חֲבֵרוֹת"
+      readings:
+        "singular": "khaverá"
+        "plural": "khaverót"
+    - lemma: "בַּיִת"
+      key: "bayit"
+      reading: "báyit"
+      forms:
+        "singular": "בַּיִת"
+        "plural": "בָּתִּים"
+      readings:
+        "singular": "báyit"
+        "plural": "batím"
+    - lemma: "יַלְדָּה"
+      key: "yalda"
+      reading: "yaldá"
+      forms:
+        "singular": "יַלְדָּה"
+        "plural": "יְלָדוֹת"
+      readings:
+        "singular": "yaldá"
+        "plural": "y'ladót"
+    - lemma: "בַּיִת"
+      key: "bayit2"
+      reading: "báyit"
+      forms:
+        "singular": "בַּיִת"
+        "plural": "בָּתִּים"
+      readings:
+        "singular": "báyit"
+        "plural": "batím"
+    - lemma: "מִשְׂחָק"
+      key: "miskhak"
+      reading: "miskhák"
+      forms:
+        "singular": "מִשְׂחָק"
+        "plural": "מִשְׂחָקִים"
+      readings:
+        "singular": "miskhák"
+        "plural": "mis'khaqím"
+    - lemma: "פָּן"
+      key: "pan"
+      reading: "pan"
+      forms:
+        "singular": "פָּן"
+        "plural": "פָּנִים"
+      readings:
+        "singular": "pan"
+        "plural": "paním"
+    - lemma: "דַּקָּה"
+      key: "daka"
+      reading: "daká"
+      forms:
+        "singular": "דַּקָּה"
+        "plural": "דַּקּוֹת"
+      readings:
+        "singular": "daká"
+        "plural": "dakót"
+    - lemma: "אָח"
+      key: "akh"
+      reading: "ákh"
+      forms:
+        "singular": "אָח"
+        "plural": "אַחִים"
+      readings:
+        "singular": "ákh"
+        "plural": "akhím"
+    - lemma: "שֵׁם"
+      key: "shem"
+      reading: "shem"
+      forms:
+        "singular": "שֵׁם"
+        "plural": "שֵׁמוֹת"
+      readings:
+        "singular": "shem"
+        "plural": "shemót"
+    - lemma: "שָׁבוּעַ"
+      key: "shavua"
+      reading: "shavúa'"
+      forms:
+        "singular": "שָׁבוּעַ"
+        "plural": "שָׁבוּעוֹת"
+      readings:
+        "singular": "shavúa'"
+        "plural": "shavu'ót"
+    - lemma: "רוּחַ"
+      key: "ruakh"
+      reading: "rúakh"
+      forms:
+        "singular": "רוּחַ"
+        "plural": "רוּחוֹת"
+      readings:
+        "singular": "rúakh"
+        "plural": "rukhót"
+    - lemma: "כֶּלֶב"
+      key: "kelev"
+      reading: "kélev"
+      forms:
+        "singular": "כֶּלֶב"
+        "plural": "כְּלָבִים"
+      readings:
+        "singular": "kélev"
+        "plural": "klavím"
+    - lemma: "רַב"
+      key: "rav"
+      reading: "ráv"
+      forms:
+        "singular": "רַב"
+        "plural": "רַבָּנִים"
+      readings:
+        "singular": "ráv"
+        "plural": "rabanim"
+    - lemma: "מִכְתָּב"
+      key: "mikhtav"
+      reading: "mikhtáv"
+      forms:
+        "singular": "מִכְתָּב"
+        "plural": "מִכְתָּבִים"
+      readings:
+        "singular": "mikhtáv"
+        "plural": "mikhtavím"
+    - lemma: "בַּעַל"
+      key: "baal"
+      reading: "bá'al"
+      forms:
+        "singular": "בַּעַל"
+        "plural": "בְּעָלִים"
+      readings:
+        "singular": "bá'al"
+        "plural": "b'alím"
+    - lemma: "חַיָּה"
+      key: "khaya"
+      reading: "khayá"
+      forms:
+        "singular": "חַיָּה"
+        "plural": "חַיּוֹת"
+      readings:
+        "singular": "khayá"
+        "plural": "khayyót"
+    - lemma: "תַּפּוּחַ"
+      key: "tapuakh"
+      reading: "tapúakh"
+      forms:
+        "singular": "תַּפּוּחַ"
+        "plural": "תַּפּוּחִים"
+      readings:
+        "singular": "tapúakh"
+        "plural": "tapukhím"
+    - lemma: "חָתוּל"
+      key: "khatul"
+      reading: "khatúl"
+      forms:
+        "singular": "חָתוּל"
+        "plural": "חֲתוּלִים"
+      readings:
+        "singular": "khatúl"
+        "plural": "khatulím"
+    - lemma: "בֵּיצָה"
+      key: "betsa"
+      reading: "betsá"
+      forms:
+        "singular": "בֵּיצָה"
+        "plural": "בֵּיצִים"
+      readings:
+        "singular": "betsá"
+        "plural": "beytsim"
+    - lemma: "יַיִן"
+      key: "yayin"
+      reading: "yáyin"
+      forms:
+        "singular": "יַיִן"
+        "plural": "יֵינוֹת"
+      readings:
+        "singular": "yáyin"
+        "plural": "yenót"
+    - lemma: "כַּדּוּר"
+      key: "kadur"
+      reading: "kadúr"
+      forms:
+        "singular": "כַּדּוּר"
+        "plural": "כַּדּוּרִים"
+      readings:
+        "singular": "kadúr"
+        "plural": "kadurím"
+    - lemma: "דֶּרֶךְ"
+      key: "derekh"
+      reading: "dérekh"
+      forms:
+        "singular": "דֶּרֶךְ"
+        "plural": "דְּרָכִים"
+      readings:
+        "singular": "dérekh"
+        "plural": "drakhím"
+    - lemma: "לַיְלָה"
+      key: "layla"
+      reading: "láyla"
+      forms:
+        "singular": "לַיְלָה"
+        "plural": "לֵילוֹת"
+      readings:
+        "singular": "láyla"
+        "plural": "leilót"
+    - lemma: "כּוֹבַע"
+      key: "kova"
+      reading: "kóva"
+      forms:
+        "singular": "כּוֹבַע"
+        "plural": "כּוֹבָעִים"
+      readings:
+        "singular": "kóva"
+        "plural": "kova'ím"
+    - lemma: "הַר"
+      key: "har"
+      reading: "har"
+      forms:
+        "singular": "הַר"
+        "plural": "הָרִים"
+      readings:
+        "singular": "har"
+        "plural": "harím"
+    - lemma: "כַּלְבָּה"
+      key: "kalba"
+      reading: "kalbá"
+      forms:
+        "singular": "כַּלְבָּה"
+        "plural": "כְּלָבוֹת"
+      readings:
+        "singular": "kalbá"
+        "plural": "k'lavót"
+    - lemma: "מוּזִיקָה"
+      key: "muzika"
+      reading: "múzika"
+      forms:
+        "singular": "מוּזִיקָה"
+        "plural": "מוזיקות"
+      readings:
+        "singular": "múzika"
+        "plural": "múzikot"
+    - lemma: "חָם"
+      key: "kham"
+      reading: "khám"
+      forms:
+        "singular": "חָם"
+        "plural": "חָמִים"
+      readings:
+        "singular": "khám"
+        "plural": "khamím"
+    - lemma: "שֶׁלֶג"
+      key: "sheleg"
+      reading: "shéleg"
+      forms:
+        "singular": "שֶׁלֶג"
+        "plural": "שְׁלָגִים"
+      readings:
+        "singular": "shéleg"
+        "plural": "shlagím"
+    - lemma: "הֲלָכָה"
+      key: "halakha"
+      reading: "halakhá"
+      forms:
+        "singular": "הֲלָכָה"
+        "plural": "הֲלָכוֹת"
+      readings:
+        "singular": "halakhá"
+        "plural": "halakhót"
+    - lemma: "שִׂמְחָה"
+      key: "simkha"
+      reading: "simkhá"
+      forms:
+        "singular": "שִׂמְחָה"
+        "plural": "שְׂמָחוֹת"
+      readings:
+        "singular": "simkhá"
+        "plural": "simkhót"
+    - lemma: "רֹאשׁ"
+      key: "rosh"
+      reading: "rosh"
+      forms:
+        "singular": "רֹאשׁ"
+        "plural": "רָאשִׁים"
+      readings:
+        "singular": "rosh"
+        "plural": "rashím"
+    - lemma: "בִּירָה"
+      key: "bira"
+      reading: "birá"
+      forms:
+        "singular": "בִּירָה"
+        "plural": "בִּירוֹת"
+      readings:
+        "singular": "birá"
+        "plural": "birót"
+    - lemma: "בִּירָה"
+      key: "bira2"
+      reading: "bíra"
+      forms:
+        "singular": "בִּירָה"
+        "plural": "בִּירוֹת"
+      readings:
+        "singular": "bíra"
+        "plural": "birót"
+    - lemma: "מִסְפָּר"
+      key: "mispar"
+      reading: "mispár"
+      forms:
+        "singular": "מִסְפָּר"
+        "plural": "מִסְפָּרִים"
+      readings:
+        "singular": "mispár"
+        "plural": "misparím"

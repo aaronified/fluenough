@@ -1,0 +1,309 @@
+schema: 1
+id: "he-grammar-gender-agreement"
+part: "core"
+kind: "grammar"
+language: { code: "he", iso639_3: "heb", name: "Hebrew", script: "hebrew", rtl: true, tts: "he-IL", icon: "ע" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["masculine-singular", "feminine-singular", "masculine-plural", "feminine-plural"]
+  entries:
+    - lemma: "רַב"
+      key: "rav"
+      reading: "ráv"
+      forms:
+        "masculine-singular": "רַב"
+        "feminine-singular": "רַבָּה"
+        "masculine-plural": "רַבִּים"
+        "feminine-plural": "רַבּוֹת"
+      readings:
+        "masculine-singular": "ráv"
+        "feminine-singular": "rabá"
+        "masculine-plural": "rabím"
+        "feminine-plural": "rabót"
+    - lemma: "אַחֵר"
+      key: "akher"
+      reading: "akhér"
+      forms:
+        "masculine-singular": "אַחֵר"
+        "feminine-singular": "אַחֶרֶת"
+        "masculine-plural": "אֲחֵרִים"
+        "feminine-plural": "אֲחֵרוֹת"
+      readings:
+        "masculine-singular": "akhér"
+        "feminine-singular": "akhéret"
+        "masculine-plural": "akherím"
+        "feminine-plural": "akherót"
+    - lemma: "חַי"
+      key: "khay"
+      reading: "kháy"
+      forms:
+        "masculine-singular": "חַי"
+        "feminine-singular": "חַיָּה"
+        "masculine-plural": "חַיִּים"
+        "feminine-plural": "חַיּוֹת"
+      readings:
+        "masculine-singular": "kháy"
+        "feminine-singular": "khayá"
+        "masculine-plural": "khayím"
+        "feminine-plural": "khayyót"
+    - lemma: "חָדָשׁ"
+      key: "khadash"
+      reading: "khadásh"
+      forms:
+        "masculine-singular": "חָדָשׁ"
+        "feminine-singular": "חֲדָשָׁה"
+        "masculine-plural": "חֲדָשִׁים"
+        "feminine-plural": "חֲדָשׁוֹת"
+      readings:
+        "masculine-singular": "khadásh"
+        "feminine-singular": "khadashá"
+        "masculine-plural": "khadashím"
+        "feminine-plural": "khadashót"
+    - lemma: "שֵׁנִי"
+      key: "sheni"
+      reading: "shení"
+      forms:
+        "masculine-singular": "שֵׁנִי"
+        "feminine-singular": "שֵׁנִית"
+        "masculine-plural": null
+        "feminine-plural": "שְׁנִיּוֹת"
+      readings:
+        "masculine-singular": "shení"
+        "feminine-singular": "shenít"
+        "feminine-plural": "sh'niyot"
+    - lemma: "קָרוֹב"
+      key: "karov"
+      reading: "karóv"
+      forms:
+        "masculine-singular": "קָרוֹב"
+        "feminine-singular": "קְרוֹבָה"
+        "masculine-plural": null
+        "feminine-plural": "קְרוֹבוֹת"
+      readings:
+        "masculine-singular": "karóv"
+        "feminine-singular": "k'rová"
+        "feminine-plural": "k'rovót"
+    - lemma: "קַל"
+      key: "qal"
+      reading: "qal"
+      forms:
+        "masculine-singular": "קַל"
+        "feminine-singular": "קַלָּה"
+        "masculine-plural": null
+        "feminine-plural": "קַלּוֹת"
+      readings:
+        "masculine-singular": "qal"
+        "feminine-singular": "kalá"
+        "feminine-plural": "kalót"
+    - lemma: "בָּא"
+      key: "ba"
+      reading: "ba"
+      forms:
+        "masculine-singular": "בָּא"
+        "feminine-singular": "בָּאָה"
+        "masculine-plural": "בָּאִים"
+        "feminine-plural": null
+      readings:
+        "masculine-singular": "ba"
+        "feminine-singular": "báa"
+        "masculine-plural": "ba'ím"
+    - lemma: "דַּק"
+      key: "dak"
+      reading: "dak"
+      forms:
+        "masculine-singular": "דַּק"
+        "feminine-singular": "דַּקָּה"
+        "masculine-plural": null
+        "feminine-plural": "דַּקּוֹת"
+      readings:
+        "masculine-singular": "dak"
+        "feminine-singular": "daká"
+        "feminine-plural": "dakót"
+    - lemma: "לָבָן"
+      key: "lavan"
+      reading: "laván"
+      forms:
+        "masculine-singular": "לָבָן"
+        "feminine-singular": "לְבָנָה"
+        "masculine-plural": "לְבָנִים"
+        "feminine-plural": "לְבָנוֹת"
+      readings:
+        "masculine-singular": "laván"
+        "feminine-singular": "l'vaná"
+        "masculine-plural": "l'vaním"
+        "feminine-plural": "l'vanót"
+    - lemma: "חַם"
+      key: "kham"
+      reading: "kham"
+      forms:
+        "masculine-singular": "חַם"
+        "feminine-singular": "חַמָּה"
+        "masculine-plural": "חַמִּים"
+        "feminine-plural": null
+      readings:
+        "masculine-singular": "kham"
+        "feminine-singular": "khamá"
+        "masculine-plural": "khamím"
+    - lemma: "נֶהֱדָר"
+      key: "nehedar"
+      reading: "nehedár"
+      forms:
+        "masculine-singular": "נֶהֱדָר"
+        "feminine-singular": "נֶהֱדֶרֶת"
+        "masculine-plural": "נֶהֱדָרִים"
+        "feminine-plural": "נֶהֱדָרוֹת"
+      readings:
+        "masculine-singular": "nehedár"
+        "feminine-singular": "nehedéret"
+        "masculine-plural": "nehedarím"
+        "feminine-plural": "nehedarót"
+    - lemma: "רָחוֹק"
+      key: "rakhok"
+      reading: "rakhók"
+      forms:
+        "masculine-singular": "רָחוֹק"
+        "feminine-singular": "רְחוֹקָה"
+        "masculine-plural": "רְחוֹקִים"
+        "feminine-plural": "רְחוֹקוֹת"
+      readings:
+        "masculine-singular": "rakhók"
+        "feminine-singular": "r'khoká"
+        "masculine-plural": "r'khokím"
+        "feminine-plural": "r'khokót"
+    - lemma: "יָשָׁר"
+      key: "yashar"
+      reading: "yashár"
+      forms:
+        "masculine-singular": "יָשָׁר"
+        "feminine-singular": "יְשָׁרָה"
+        "masculine-plural": "יְשָׁרִים"
+        "feminine-plural": "יְשָׁרוֹת"
+      readings:
+        "masculine-singular": "yashár"
+        "feminine-singular": "y'shará"
+        "masculine-plural": "y'sharím"
+        "feminine-plural": "y'sharót"
+    - lemma: "מוֹרֶה"
+      key: "more"
+      reading: "moré"
+      forms:
+        "masculine-singular": "מוֹרֶה"
+        "feminine-singular": "מוֹרָה"
+        "masculine-plural": "מוֹרִים"
+        "feminine-plural": null
+      readings:
+        "masculine-singular": "moré"
+        "feminine-singular": "morá"
+        "masculine-plural": "morim"
+    - lemma: "טָעִים"
+      key: "taim"
+      reading: "ta'ím"
+      forms:
+        "masculine-singular": "טָעִים"
+        "feminine-singular": "טְעִימָה"
+        "masculine-plural": "טְעִימִים"
+        "feminine-plural": "טְעִימוֹת"
+      readings:
+        "masculine-singular": "ta'ím"
+        "feminine-singular": "t'imá"
+        "masculine-plural": "te'imím"
+        "feminine-plural": "te'imót"
+    - lemma: "הָרֶה"
+      key: "hare"
+      reading: "haré"
+      forms:
+        "masculine-singular": "הָרֶה"
+        "feminine-singular": "הָרָה"
+        "masculine-plural": "הָרִים"
+        "feminine-plural": null
+      readings:
+        "masculine-singular": "haré"
+        "feminine-singular": "hará"
+        "masculine-plural": "harím"
+    - lemma: "צַר"
+      key: "tsar"
+      reading: "tsar"
+      forms:
+        "masculine-singular": "צַר"
+        "feminine-singular": "צָרָה"
+        "masculine-plural": "צָרִים"
+        "feminine-plural": "צָרוֹת"
+      readings:
+        "masculine-singular": "tsar"
+        "feminine-singular": "tsará"
+        "masculine-plural": "tsarím"
+        "feminine-plural": "tsarót"
+    - lemma: "חָכָם"
+      key: "khakham"
+      reading: "khakhám"
+      forms:
+        "masculine-singular": "חָכָם"
+        "feminine-singular": null
+        "masculine-plural": "חֲכָמִים"
+        "feminine-plural": "חֲכָמוֹת"
+      readings:
+        "masculine-singular": "khakhám"
+        "masculine-plural": "khakhamím"
+        "feminine-plural": "khakhamot"
+    - lemma: "חַלָּשׁ"
+      key: "khalash"
+      reading: "khalásh"
+      forms:
+        "masculine-singular": "חַלָּשׁ"
+        "feminine-singular": "חַלָּשָׁה"
+        "masculine-plural": null
+        "feminine-plural": "חַלָּשׁוֹת"
+      readings:
+        "masculine-singular": "khalásh"
+        "feminine-singular": "khalashá"
+        "feminine-plural": "khalashót"
+    - lemma: "זָקֵן"
+      key: "zaken"
+      reading: "zakén"
+      forms:
+        "masculine-singular": "זָקֵן"
+        "feminine-singular": "זְקֵנָה"
+        "masculine-plural": "זְקֵנִים"
+        "feminine-plural": null
+      readings:
+        "masculine-singular": "zakén"
+        "feminine-singular": "z'kená"
+        "masculine-plural": "z'kením"
+    - lemma: "כָּפוּל"
+      key: "kaful"
+      reading: "kafúl"
+      forms:
+        "masculine-singular": "כָּפוּל"
+        "feminine-singular": "כְּפוּלָה"
+        "masculine-plural": "כְּפוּלִים"
+        "feminine-plural": "כְּפוּלוֹת"
+      readings:
+        "masculine-singular": "kafúl"
+        "feminine-singular": "k'fulá"
+        "masculine-plural": "k'fulím"
+        "feminine-plural": "k'fulót"
+    - lemma: "עַז"
+      key: "az"
+      reading: "áz"
+      forms:
+        "masculine-singular": "עַז"
+        "feminine-singular": "עַזָּה"
+        "masculine-plural": "עַזִּים"
+        "feminine-plural": null
+      readings:
+        "masculine-singular": "áz"
+        "feminine-singular": "áza"
+        "masculine-plural": "azím"
+    - lemma: "יְהוּדִי"
+      key: "yhudi"
+      reading: "y'hudí"
+      forms:
+        "masculine-singular": "יְהוּדִי"
+        "feminine-singular": "יְהוּדִיָּה"
+        "masculine-plural": "יְהוּדִיִים"
+        "feminine-plural": null
+      readings:
+        "masculine-singular": "y'hudí"
+        "feminine-singular": "yehudiyá"
+        "masculine-plural": "yehudiyím"
