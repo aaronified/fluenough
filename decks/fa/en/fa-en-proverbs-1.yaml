@@ -1,0 +1,72 @@
+# Layer for fa-proverbs-1: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "fa-en-proverbs-1"
+kind: "layer"
+core: "fa-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+description: "7 Persian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Persian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "fa-7500":
+    native: "knowledge is power"
+    notes:
+      "origin": "A quotation from the Šāhnāma of Firdawsī (Wiktionary's etymology line)."
+    bases:
+      "توانا": "powerful"
+      "بود": "to be"
+      "هر": "each"
+      "که": "that; subordinates a clause to a main clause"
+      "دانا": "wise"
+  "fa-7501":
+    native: "Where there's a will, there's a way."
+    notes:
+      "literal": "Literally, “wanting is being able to”."
+    bases:
+      "خواستن": "to want, to intend (both of nouns and verbs)"
+      "توانستن": "to be able; can"
+      "است": "to be"
+  "fa-7502":
+    native: "what's done is done"
+    bases:
+      "کاری": "work"
+      "است": "to be"
+      "که": "that; subordinates a clause to a main clause"
+      "شده": "to become"
+  "fa-7503":
+    native: "out of sight, out of mind"
+    bases:
+      "از": "of, from"
+      "دل": "heart"
+      "برود": "to go"
+      "هر": "each"
+      "آنکه": "that; the"
+      "دیده": "eye"
+      "برفت": "to go"
+  "fa-7504":
+    native: "It's hard to forget the beloved, even though s/he is not nearby any more."
+    bases:
+      "از": "of, from"
+      "دل": "heart"
+      "نرود": "to go"
+      "هر": "each"
+      "آنکه": "that; the"
+      "دیده": "eye"
+      "برفت": "to go"
+  "fa-7505":
+    native: "(usually sarcastic) The English are behind it."
+    notes:
+      "origin": "Popularized by the 1973 coming-of-age novel My Uncle Napoleon and its 1976 TV adaptation (Wiktionary's etymology line, shortened)."
+    bases:
+      "کار": "work"
+      "انگلیسی‌هاست": "English"
+  "fa-7506":
+    native: "if there are no mistakes, it's probably because no action has been taken; or, when judging a person's mistakes, one should consider the how much they accomplished; such is life, you've got to crack a few eggs to make an omelette"
+    notes:
+      "literal": "Literally, “an unwritten dictation has no errors”."
+    bases:
+      "املای": "spelling, orthography"
+      "نانوشته": "unwritten"
+      "غلط": "wrong"
+      "ندارد": "to have; to possess, to own"
