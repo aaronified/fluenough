@@ -1,0 +1,331 @@
+schema: 1
+id: "af-en-illness"
+kind: "layer"
+core: "af-illness"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Illness"
+license: "CC-BY-SA-4.0"
+description: "41 Afrikaans words for the theme illness, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-4540":
+    native: "ill, sick, unwell"
+    wiktionary: true
+    notes:
+      "n1": "siek is an adjective: ill, sick, unwell. Comparative: sieker. Superlative: siekste."
+    examples:
+      "My kat is siek.":
+        native: "My cat is sick."
+        bases:
+          "My": "my; me"
+          "kat": "cat"
+          "is": "am; are; is"
+          "siek": "ill, sick, unwell"
+      "Ons is baie siek.":
+        native: "We're very sick."
+        bases:
+          "Ons": "we"
+          "is": "am; are; is"
+          "baie": "a lot; very"
+          "siek": "ill, sick, unwell"
+  "af-4541":
+    native: "sickness, illness, disease"
+    wiktionary: true
+    notes:
+      "n1": "siekte is a noun: sickness, illness, disease. Plural: siektes. Etymology (Wiktionary): From Dutch ziekte."
+    forms: { "pl": "plural" }
+  "af-4542":
+    native: "pain"
+    wiktionary: true
+    notes:
+      "n1": "pyn is a noun: pain. Plural: pyne. Etymology (Wiktionary): From Dutch pijn, from Middle Dutch pine, from Latin poena, from Ancient Greek ποινή (poinḗ). Cognate with English pain."
+    forms: { "pl": "plural" }
+  "af-4543":
+    native: "headache"
+    wiktionary: true
+    notes:
+      "n1": "hoofpyn is a noun: headache. Plural: hoofpyne. Etymology (Wiktionary): From hoof + pyn."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat 'n hoofpyn!":
+        native: "What a headache!"
+        bases:
+          "Wat": "what"
+          "n": "a"
+          "hoofpyn": "headache"
+  "af-4544":
+    native: "toothache"
+    wiktionary: true
+    notes:
+      "n1": "tandpyn is a noun: toothache. Plural: tandpyne."
+    forms: { "pl": "plural" }
+  "af-4545":
+    native: "fever"
+    wiktionary: true
+    notes:
+      "n1": "koors is a noun: fever. Etymology (Wiktionary): From Dutch koorts, from Middle Dutch corts, further etymology unknown."
+  "af-4546":
+    native: "cold"
+    wiktionary: true
+    notes:
+      "n1": "verkoue is a noun: cold. Plural: verkoues."
+    forms: { "pl": "plural" }
+    examples:
+      "Ek het verkoue gekry.":
+        native: "I caught a cold."
+        bases:
+          "Ek": "I"
+          "het": "have; has; (helper of the past)"
+          "verkoue": "cold"
+          "gekry": "to get; to receive"
+  "af-4547":
+    native: "wound, injury"
+    wiktionary: true
+    notes:
+      "n1": "wond is a noun: wound, injury. Plural: wonde. Etymology (Wiktionary): From Dutch wond, from Middle Dutch wonde, wunde, from Old Dutch wunda, from Proto-Germanic *wundō."
+    forms: { "pl": "plural" }
+  "af-4548":
+    native: "fracture"
+    wiktionary: true
+    notes:
+      "n1": "breuk is a noun: fracture. Plural: breuke. Wiktionary also gives: fraction. Etymology (Wiktionary): From Dutch breuk."
+    forms: { "pl": "plural" }
+  "af-4549":
+    native: "pill"
+    wiktionary: true
+    notes:
+      "n1": "pil is a noun: pill. Plural: pille. Etymology (Wiktionary): From Dutch pil, from Middle Dutch pille, from Medieval Latin pilla, from Latin pilula, diminutive of pila (“ball”)."
+    forms: { "pl": "plural" }
+  "af-4550":
+    native: "attack"
+    wiktionary: true
+    notes:
+      "n1": "hartaanval is a noun: attack. Plural: hartaanvalle. Etymology (Wiktionary): From hart + aanval."
+    forms: { "pl": "plural" }
+  "af-4551":
+    native: "cancer"
+    wiktionary: true
+    notes:
+      "n1": "kanker is a noun: cancer. Plural: kankers. Etymology (Wiktionary): From Dutch kanker, from Middle Dutch canker, from Latin cancer."
+    forms: { "pl": "plural" }
+  "af-4552":
+    native: "asthma"
+    wiktionary: true
+    notes:
+      "n1": "asma is a noun: asthma. Etymology (Wiktionary): From Dutch astma, from Latin āsthma, from Ancient Greek ἆσθμα (âsthma)."
+  "af-4553":
+    native: "pharmacist"
+    wiktionary: true
+    notes:
+      "n1": "apteker is a noun: pharmacist. Plural: aptekers. Etymology (Wiktionary): From Dutch apotheker, equivalent to apteek + -er."
+    forms: { "pl": "plural" }
+    examples:
+      "Hy is geen apteker nie.":
+        native: "He's not a pharmacist."
+        bases:
+          "Hy": "he"
+          "is": "am; are; is"
+          "geen": "no; not any"
+          "apteker": "pharmacist"
+          "nie": "not"
+  "af-4555":
+    native: "therapy"
+    wiktionary: true
+    notes:
+      "n1": "terapie is a noun: therapy. Plural: terapieë. Wiktionary also gives: therapeutics."
+    forms: { "pl": "plural" }
+  "af-4556":
+    native: "health, healthiness"
+    wiktionary: true
+    notes:
+      "n1": "gesondheid is a noun: health, healthiness. Etymology (Wiktionary): From Dutch gezondheid, from Middle Dutch gesontheit. Equivalent to gesond + -heid."
+  "af-4557":
+    native: "healthy"
+    wiktionary: true
+    notes:
+      "n1": "gesond is an adjective: healthy. Comparative: gesonder. Superlative: gesondste. Etymology (Wiktionary): From Dutch gezond, from Middle Dutch gesont, from Proto-West Germanic *gasund."
+    examples:
+      "Hulle het 'n gesonde kind en 'n sieke.":
+        native: "They have a healthy child and a sick one."
+        bases:
+          "Hulle": "they"
+          "het": "have; has; (helper of the past)"
+          "n": "a"
+          "gesonde": "healthy"
+          "kind": "child"
+          "en": "and"
+          "sieke": "ill, sick, unwell"
+  "af-4558":
+    native: "tired"
+    wiktionary: true
+    notes:
+      "n1": "moeg is an adjective: tired. Comparative: moeër. Superlative: moegste."
+    examples:
+      "Is julle moeg?":
+        native: "Are you tired?"
+        bases:
+          "Is": "am; are; is"
+          "julle": "you (plural); your"
+          "moeg": "tired"
+      "Ek is moeg.":
+        native: "I'm tired."
+        bases:
+          "Ek": "I"
+          "is": "am; are; is"
+          "moeg": "tired"
+  "af-4559":
+    native: "sweat"
+    wiktionary: true
+    notes:
+      "n1": "sweet is a noun: sweat. Etymology (Wiktionary): From Dutch zweet, from Middle Dutch sweet, from Old Dutch *sweit, *swēt, from Proto-Germanic *swait-, from Proto-Indo-European *sweyd-."
+  "af-4560":
+    native: "bacterium"
+    wiktionary: true
+    notes:
+      "n1": "bakterie is a noun: bacterium. Plural: bakterieë."
+    forms: { "pl": "plural" }
+  "af-4561":
+    native: "vaccine"
+    wiktionary: true
+    notes:
+      "n1": "entstof is a noun: vaccine. Plural: entstowwe. Etymology (Wiktionary): From Dutch entstof. Equivalent to ent + stof."
+    forms: { "pl": "plural" }
+  "af-4562":
+    native: "vaccination"
+    wiktionary: true
+    notes:
+      "n1": "inenting is a noun: vaccination. Plural: inentings. Etymology (Wiktionary): From Dutch inenting. Equivalent to inent + -ing."
+    forms: { "pl": "plural" }
+  "af-4563":
+    native: "throat"
+    wiktionary: true
+    notes:
+      "n1": "keel is a noun: throat. Plural: kele. Etymology (Wiktionary): From Dutch keel, from Middle Dutch kēle, from Old Dutch kela, from Proto-Germanic *kelǭ."
+    forms: { "pl": "plural" }
+  "af-4564":
+    native: "crutch"
+    wiktionary: true
+    notes:
+      "n1": "kruk is a noun: crutch. Plural: krukke. Etymology (Wiktionary): From Dutch kruk, from Middle Dutch crucke."
+    forms: { "pl": "plural" }
+  "af-4565":
+    native: "wheelchair"
+    wiktionary: true
+    notes:
+      "n1": "rolstoel is a noun: wheelchair. Plural: rolstoele. Etymology (Wiktionary): From Dutch rolstoel. Equivalent to rol (“to roll”) + stoel (“chair”)."
+    forms: { "pl": "plural" }
+  "af-4566":
+    native: "dentist"
+    wiktionary: true
+    notes:
+      "n1": "tandarts is a noun: dentist. Plural: tandartse. Etymology (Wiktionary): From Dutch tandarts. Equivalent to tand (“tooth”) + arts (“doctor”)."
+    forms: { "pl": "plural" }
+  "af-4567":
+    native: "nurse"
+    wiktionary: true
+    notes:
+      "n1": "verpleegkundige is a noun: nurse. Plural: verpleegkundiges."
+    forms: { "pl": "plural" }
+  "af-4568":
+    native: "to hurt, to injure, to wound"
+    wiktionary: true
+    notes:
+      "n1": "beseer is a verb: to hurt, to injure, to wound. Past participle: beseer. Etymology (Wiktionary): From Dutch bezeren, from Middle Dutch beseren."
+    examples:
+      "Tom het my beseer.":
+        native: "Tom hurt me."
+        bases:
+          "Tom": "Tom (a name)"
+          "het": "have; has; (helper of the past)"
+          "my": "my; me"
+          "beseer": "to hurt, to injure, to wound"
+  "af-4569":
+    native: "medicine, cure"
+    wiktionary: true
+    notes:
+      "n1": "medisyn is a noun: medicine, cure. Plural: medisyne. Etymology (Wiktionary): From Dutch medicijn, from Middle Dutch medicine, from Latin medicīna."
+    forms: { "pl": "plural" }
+  "af-4570":
+    native: "infection"
+    wiktionary: true
+    notes:
+      "n1": "infeksie is a noun: infection. Plural: infeksies."
+    forms: { "pl": "plural" }
+  "af-4571":
+    native: "hospital"
+    wiktionary: true
+    notes:
+      "n1": "siekehuis is a noun: hospital. Plural: siekehuise. Etymology (Wiktionary): From Dutch ziekenhuis, from Middle Dutch siechuus. Equivalent to sieke (“sick person, patient”) + huis (“house, building, institution”)."
+    forms: { "pl": "plural" }
+  "af-4572":
+    native: "pregnancy"
+    wiktionary: true
+    notes:
+      "n1": "swangerskap is a noun: pregnancy. Plural: swangerskappe. Etymology (Wiktionary): From Dutch zwangerschap. Equivalent to swanger (“pregnant”) + -skap (“-cy”)."
+    forms: { "pl": "plural" }
+  "af-4573":
+    native: "pregnant"
+    wiktionary: true
+    notes:
+      "n1": "swanger is an adjective: pregnant. Comparative: swangerder. Superlative: swangerste. Etymology (Wiktionary): From Dutch zwanger, from Middle Dutch swanger. Ultimately from Proto-West Germanic *swangr (“heavy”)."
+    examples:
+      "Sy is swanger.":
+        native: "She's pregnant."
+        bases:
+          "Sy": "she"
+          "is": "am; are; is"
+          "swanger": "pregnant"
+      "Jy is swanger.":
+        native: "You are pregnant."
+        bases:
+          "Jy": "you"
+          "is": "am; are; is"
+          "swanger": "pregnant"
+  "af-4574":
+    native: "blood type"
+    wiktionary: true
+    notes:
+      "n1": "bloedgroep is a noun: blood type. Plural: bloedgroepe."
+    forms: { "pl": "plural" }
+  "af-4575":
+    native: "blood bank"
+    wiktionary: true
+    notes:
+      "n1": "bloedbank is a noun: blood bank. Plural: bloedbanke."
+    forms: { "pl": "plural" }
+  "af-4576":
+    native: "milk tooth"
+    wiktionary: true
+    notes:
+      "n1": "melktand is a noun: milk tooth. Plural: melktande. Etymology (Wiktionary): From Dutch melktand. Equivalent to melk + tand."
+    forms: { "pl": "plural" }
+  "af-4577":
+    native: "eye infection"
+    wiktionary: true
+    notes:
+      "n1": "ooginfeksie is a noun: eye infection. Plural: ooginfeksies. Etymology (Wiktionary): From oog + infeksie."
+    forms: { "pl": "plural" }
+  "af-4578":
+    native: "pharmacy"
+    wiktionary: true
+    notes:
+      "n1": "farmasie is a noun: pharmacy."
+  "af-4579":
+    native: "blood pressure monitor"
+    wiktionary: true
+    notes:
+      "n1": "bloeddrukmeter is a noun: blood pressure monitor. Plural: bloeddrukmeters. Etymology (Wiktionary): From bloeddruk + meter."
+    forms: { "pl": "plural" }
+  "af-4580":
+    native: "blood transfusion"
+    wiktionary: true
+    notes:
+      "n1": "bloedoortapping is a noun: blood transfusion. Plural: bloedoortappings."
+    forms: { "pl": "plural" }
+  "af-4581":
+    native: "vein"
+    wiktionary: true
+    notes:
+      "n1": "aar is a noun: vein. Plural: are. Etymology (Wiktionary): From dialectal Dutch aar, syncopic form of ader, from Middle Dutch adere, from Old Dutch *āthara, from Proto-Germanic *ēþrǭ."
+    forms: { "pl": "plural" }
