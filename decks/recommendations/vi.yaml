@@ -1,0 +1,103 @@
+# Popular works of the Vietnamese-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-vi"
+language: "vi"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "vi-rec-the-sorrow-of-war"
+    medium: "book"
+    title: { text: "Nỗi buồn chiến tranh" }
+    creator: ["vi-bao-ninh"]
+    year: 1990
+    level: "C1"
+    script: "latin"
+    wikidata: "Q5224283"
+    briefing: { en: "A novel by Bảo Ninh, written in 1987 and first published in Vietnam in 1990. It follows Kiên, a young man whose life is upended by the Vietnam War and who struggles to return to civilian life in peacetime." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is the main character?" }, options: { en: ["Kiên", "Mèn", "Xuân"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which war marks his life?" }, options: { en: ["The Korean War", "The Second World War", "The Vietnam War"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "In which year was it first published in Vietnam?" }, options: { en: ["1975", "1990", "2016"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "vi-rec-mui-du-du-xanh"
+    medium: "film"
+    title: { text: "Mùi đu đủ xanh" }
+    creator: ["vi-tran-anh-hung"]
+    year: 1993
+    level: "B2"
+    wikidata: "Q1193051"
+    briefing: { en: "A 1993 Vietnamese-French drama written and directed by Trần Anh Hùng. Although it is set in Vietnam, it was shot entirely on a soundstage in Bry-sur-Marne, France." }
+    questions:
+      - { id: "q1", prompt: { en: "Which Cannes award did it win in 1993?" }, options: { en: ["The Palme d'Or", "The Caméra d'Or", "The Grand Prix"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Where was it filmed?" }, options: { en: ["On a soundstage in France", "In the streets of Hanoi", "In Ha Long Bay"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Whose first feature film is it?" }, options: { en: ["Victor Vũ's", "Bảo Ninh's", "Trần Anh Hùng's"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "vi-rec-xich-lo"
+    medium: "film"
+    title: { text: "Xích Lô" }
+    creator: ["vi-tran-anh-hung"]
+    year: 1995
+    level: "B2"
+    wikidata: "Q2253032"
+    briefing: { en: "A 1995 film by Trần Anh Hùng about the hard lives of labourers in Ho Chi Minh City in the early 1990s and how people fall under the influence of crime. It won the Golden Lion at the Venice Film Festival." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city is it set?" }, options: { en: ["Hanoi", "Da Nang", "Ho Chi Minh City"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Which prize did it win at the 52nd Venice Film Festival?" }, options: { en: ["The Golden Lion", "The Caméra d'Or", "The Golden Bear"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does it show?" }, options: { en: ["The life of a royal family", "The difficult lives of labourers", "A school football season"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "vi-rec-mua-he-chieu-thang-dung"
+    medium: "film"
+    title: { text: "Mùa hè chiều thẳng đứng" }
+    creator: ["vi-tran-anh-hung"]
+    year: 2000
+    level: "B2"
+    wikidata: "Q3576830"
+    briefing: { en: "The third feature of Trần Anh Hùng, set in present-day Hanoi. It centres on three sisters over one month, from the anniversary of their mother's death to that of their father's." }
+    questions:
+      - { id: "q1", prompt: { en: "How many sisters are at its centre?" }, options: { en: ["Two", "Three", "Five"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which city is the film set in?" }, options: { en: ["Hanoi", "Hue", "Can Tho"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Whose songs are used in its soundtrack?" }, options: { en: ["P. Ramlee's", "Sudirman's", "Trịnh Công Sơn's"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "vi-rec-toi-thay-hoa-vang-tren-co-xanh"
+    medium: "film"
+    title: { text: "Tôi thấy hoa vàng trên cỏ xanh" }
+    creator: ["vi-victor-vu"]
+    year: 2015
+    level: "B1"
+    wikidata: "Q20026185"
+    briefing: { en: "A 2015 Vietnamese film directed by Victor Vũ and adapted from the novel of the same name by Nguyễn Nhật Ánh. It premiered at the Cannes Film Festival in 2015." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the novel it is adapted from?" }, options: { en: ["Bảo Ninh", "Nguyễn Nhật Ánh", "Tô Hoài"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who directed the film?" }, options: { en: ["Victor Vũ", "Trần Anh Hùng", "Le Van Kiet"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Where did it premiere in 2015?" }, options: { en: ["At the Cannes Film Festival", "At the Berlin Film Festival", "At a Hanoi cinema"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "vi-rec-de-men-phieu-luu-ky"
+    medium: "book"
+    title: { text: "Dế Mèn phiêu lưu ký" }
+    creator: ["vi-to-hoai"]
+    year: 1941
+    level: "B1"
+    script: "latin"
+    wikidata: "Q10757683"
+    briefing: { en: "A 1941 Vietnamese children's novel by Tô Hoài about a cricket called Mèn and his adventures in a human village and in the animal kingdom." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of animal is Mèn?" }, options: { en: ["A buffalo", "A frog", "A cricket"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Who wrote it?" }, options: { en: ["Tô Hoài", "Bảo Ninh", "Dương Thu Hương"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What kind of book is it?" }, options: { en: ["A cookbook", "A children's novel", "A history of a war"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "vi-rec-nhung-thien-duong-mu"
+    medium: "book"
+    title: { text: "Những thiên đường mù" }
+    creator: ["vi-duong-thu-huong"]
+    year: 1988
+    level: "C1"
+    script: "latin"
+    wikidata: "Q7134400"
+    briefing: { en: "A novel by Dương Thu Hương, published in 1988 and known in English as Paradise of the Blind. It was the first Vietnamese novel published in English in the United States." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote it?" }, options: { en: ["Tô Hoài", "Dương Thu Hương", "Bảo Ninh"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the English title?" }, options: { en: ["Paradise of the Blind", "The Sorrow of War", "Dumb Luck"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Why is it banned in Vietnam?" }, options: { en: ["Because of its length", "Because it was printed abroad", "Because of the political views it expresses"] }, answer: 3 }
+    tags: ["unreviewed"]
