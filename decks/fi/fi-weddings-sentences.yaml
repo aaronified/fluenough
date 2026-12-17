@@ -7,101 +7,59 @@ language: { code: "fi", iso639_3: "fin", name: "Finnish", script: "latin", tts: 
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "unreviewed"]
 cards:
-  - id: "fi-4019"
-    target: "Olen vain aloittelija."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #6089066 by Orava, translation #2548236 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6089066)" }
-    bases: [{ word: "Olen", ref: "fi-0130" }, { word: "vain", ref: "fi-0172" }, { word: "aloittelija", ref: "fi-2474" }]
-  - id: "fi-4020"
+  - id: "fi-4001"
     target: "Pitäisi pitää lupauksensa."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3076923 by Kalle63, translation #2816114 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3076923)" }
-    bases: [{ word: "Pitäisi", ref: "fi-0132" }, { word: "pitää", ref: "fi-0132" }, { word: "lupauksensa", ref: "fi-2452" }]
-  - id: "fi-4021"
+    bases: [{ word: "Pitäisi", ref: "fi-0132" }, { word: "pitää", ref: "fi-0132" }, { word: "lupauksensa", ref: "fi-2451" }]
+  - id: "fi-4002"
     target: "Se oli vain suudelma."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #7977305 by Orava, translation #7867258 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7977305)" }
-    bases: [{ word: "Se", ref: "fi-0048" }, { word: "oli", ref: "fi-0130" }, { word: "vain", ref: "fi-0172" }, { word: "suudelma", ref: "fi-2465" }]
-  - id: "fi-4022"
-    target: "Onni on pienissä asioissa."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #12241060 by Johannes_S, translation #9973818 by ddnktr, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12241060)" }
-    bases: [{ word: "Onni", ref: "fi-2453" }, { word: "on", ref: "fi-0130" }, { word: "pienissä", ref: "fi-0247" }, { word: "asioissa", ref: "fi-0618" }]
-  - id: "fi-4023"
-    target: "Kaikki ihmiset ovat sisaruksia."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #10300197 by Silja, translation #10300192 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10300197)" }
-    bases: [{ word: "Kaikki", ref: "fi-0054" }, { word: "ihmiset", ref: "fi-0059" }, { word: "ovat", ref: "fi-0130" }, { word: "sisaruksia", ref: "fi-2473" }]
-  - id: "fi-4024"
+    bases: [{ word: "Se", ref: "fi-0048" }, { word: "oli", ref: "fi-0130" }, { word: "vain", ref: "fi-0172" }, { word: "suudelma", ref: "fi-2464" }]
+  - id: "fi-4003"
     target: "Avioliitto muuttaa ihmisiä."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3352451 by Silja, translation #3346020 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3352451)" }
-    bases: [{ word: "Avioliitto", ref: "fi-2436" }, { word: "muuttaa", base: "muuttaa" }, { word: "ihmisiä", ref: "fi-0059" }]
-  - id: "fi-4025"
-    target: "Kaikki muslimit eivät ole arabeja."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #5299836 by Orava, translation #5262066 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5299836)" }
-    bases: [{ word: "Kaikki", ref: "fi-0054" }, { word: "muslimit", ref: "fi-2476" }, { word: "eivät", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "arabeja", base: "arabi" }]
-  - id: "fi-4026"
+    bases: [{ word: "Avioliitto", ref: "fi-2435" }, { word: "muuttaa", base: "muuttaa" }, { word: "ihmisiä", ref: "fi-0059" }]
+  - id: "fi-4004"
     target: "Se on täydellinen paikka kuherruskuukaudelle."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3350695 by Silja, translation #3342959 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3350695)" }
-    bases: [{ word: "Se", ref: "fi-0048" }, { word: "on", ref: "fi-0130" }, { word: "täydellinen", base: "täydellinen" }, { word: "paikka", ref: "fi-0365" }, { word: "kuherruskuukaudelle", ref: "fi-2468" }]
-  - id: "fi-4027"
+    bases: [{ word: "Se", ref: "fi-0048" }, { word: "on", ref: "fi-0130" }, { word: "täydellinen", base: "täydellinen" }, { word: "paikka", ref: "fi-0365" }, { word: "kuherruskuukaudelle", ref: "fi-2467" }]
+  - id: "fi-4005"
     target: "Avioero tuntui vapautukselta."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3192474 by Silja, translation #2688939 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3192474)" }
-    bases: [{ word: "Avioero", ref: "fi-2437" }, { word: "tuntui", base: "tuntua" }, { word: "vapautukselta", base: "vapautus" }]
-  - id: "fi-4028"
+    bases: [{ word: "Avioero", ref: "fi-2436" }, { word: "tuntui", base: "tuntua" }, { word: "vapautukselta", base: "vapautus" }]
+  - id: "fi-4006"
     target: "Lupaus on lupaus."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9555752 by Johannes_S, translation #324187 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9555752)" }
-    bases: [{ word: "Lupaus", ref: "fi-2452" }, { word: "on", ref: "fi-0130" }]
-  - id: "fi-4029"
-    target: "Onni on tänään puolellani."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #4470404 by Sanaseppo, translation #4469085 by DarkHollow, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4470404)" }
-    bases: [{ word: "Onni", ref: "fi-2453" }, { word: "on", ref: "fi-0130" }, { word: "tänään", ref: "fi-0175" }, { word: "puolellani", ref: "fi-0239" }]
-  - id: "fi-4030"
+    bases: [{ word: "Lupaus", ref: "fi-2451" }, { word: "on", ref: "fi-0130" }]
+  - id: "fi-4007"
     target: "Se oli vain yksi suudelma."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #7921726 by Orava, translation #4579217 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7921726)" }
-    bases: [{ word: "Se", ref: "fi-0048" }, { word: "oli", ref: "fi-0130" }, { word: "vain", ref: "fi-0172" }, { word: "yksi", ref: "fi-0099" }, { word: "suudelma", ref: "fi-2465" }]
-  - id: "fi-4031"
-    target: "Olen aloittelija ranskassa."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3796152 by Silja, translation #2361860 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3796152)" }
-    bases: [{ word: "Olen", ref: "fi-0130" }, { word: "aloittelija", ref: "fi-2474" }, { word: "ranskassa", base: "ranska" }]
-  - id: "fi-4032"
+    bases: [{ word: "Se", ref: "fi-0048" }, { word: "oli", ref: "fi-0130" }, { word: "vain", ref: "fi-0172" }, { word: "yksi", ref: "fi-0099" }, { word: "suudelma", ref: "fi-2464" }]
+  - id: "fi-4008"
     target: "Pappi siunasi onnellisen parin avioliiton."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3170234 by Silja, translation #245508 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3170234)" }
-    bases: [{ word: "Pappi", base: "pappi" }, { word: "siunasi", base: "siunata" }, { word: "onnellisen", ref: "fi-0284" }, { word: "parin", ref: "fi-0244" }, { word: "avioliiton", ref: "fi-2436" }]
+    bases: [{ word: "Pappi", base: "pappi" }, { word: "siunasi", base: "siunata" }, { word: "onnellisen", ref: "fi-0284" }, { word: "parin", ref: "fi-0244" }, { word: "avioliiton", ref: "fi-2435" }]
