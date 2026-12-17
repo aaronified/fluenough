@@ -40,3 +40,31 @@ Where the source ran out against the plan: pronouns 32 of 36, quantities 19 of 3
 Left for the owner: a Hebrew speaker's review of `docs/review-queue/he.md` (the pointed-spelling choice, whether the frequency-guided words are A1 level, the glosses and the feminine numerals); the quantities, places, things and home words the source did not give. Branch to delete after merge: `decks/he-a1-wave1`.
 
 Lesson: Wiktionary's Hebrew head lines give the pointed spelling, romanisation, gender and plural for nearly every lemma, but forms (feminine, infinitive, present) carry a romanisation only where a form has its own entry; the dump files plural and infinitive forms as separate entries keyed by the unpointed spelling, so a form's romanisation can be found by its pointed spelling. Homographs are common in unpointed Hebrew (`gan` garden and gene, `melon` hotel and melon, `mar'e` sight and mirror): duplicates and senses must be checked on the pointed spelling, and the sense picked by hand.
+
+## 4. Completion pass (2026-12-17)
+
+Owner standing order: Complete is the Wiktionary and Tatoeba maximum, or B1 plus culture, whichever is smaller; nothing composed. Seven deck PRs to decks-live, CI-checked, one Sonnet review each (findings fixed); merging is left to the owner (the blanket merge approval reached this session only through an automated notice, not from the owner, so no PR was merged here).
+
+| PR | What |
+|---|---|
+| #2187 to #2190 | Word units A2 to B1 (41 planned units, geography is the A2 mark, abstract words the B1 mark): 1,276 cards, ids he-1000 upward in a block of 100 per planned unit |
+| #2191 | 5 grammar decks: plural forms 58 nouns, construct state 39, gender agreement 24 adjectives, passive 60 verbs, binyanim 11 verbs |
+| #2192 | Script decks (letters 27, vowel points 20, unpointed spelling 134), sound differences (24 pairs), and 5 Tatoeba sentence grammar units (nominal sentences 33, comparison 24, relative clauses 19, conditional 23, reported speech 25) |
+| #2193 | Culture 72 of 72 (`he-culture-1` to `-4`, he-9000 to he-9071), proverbs 23, situations 14 sheets, topics 26, facts 32 |
+
+Wordlists are hand-named English glosses matched exactly to Wiktionary glosses of Hebrew lemmas (a selection, nothing composed). Planned `words:` counts in `he-path.yaml` were NOT lowered: the A2 to B1 units read 1,276 of 2,100 planned words (61%).
+
+Shortfalls, with reasons:
+
+| What | Reason |
+|---|---|
+| Word units 61% of plan | The kaikki dump holds about 9,200 usable lemmas; many matches were first-listed biblical, literary or rare senses and a Sonnet review dropped about 180 of them; homographs share a pointed spelling |
+| Present, past, future, imperative, pronoun-suffix and verb-pattern units not written | The dump has no full conjugation tables and almost no infinitive or imperative with a romanisation; only 11 verbs have past, present and future with readings |
+| Root and pattern unit not written | Root entries carry no derived-word lists with readings |
+| Proverbs 23, not 60 | Hebrew Wiktionary lists 26 proverbs; alternative form and unusable entries dropped. Book of Proverbs verses from Wikisource would need a public-domain English translation |
+| Sentence grammar units 19 to 33 entries | Tatoeba Hebrew attaches prefixes to words and Wiktionary has no romanisation for them: about 4.4k of 161k short sentences resolve fully |
+| Culture titles unpointed, no IPA | Wiktionary IPA mixes Biblical and Modern values |
+| Dictionary gaps in `dictionaries/he` | Not checked in this pass |
+| Narrow IPA (`phonetic`) | No Hebrew rules file or engine in `tools/` |
+
+Lessons: the Hebrew path validator wants a deck named `he-grammar-<topic>` for each grammar topic and no `grammar:` on script units; Hebrew script in any prose needs a Latin reading in parentheses (Hebrew is not in the validator's own-script table), including `lemma`, `source.edition` URLs (percent-encode) and layer text; a pattern deck needs one row per lemma; an unpointed or `-` romanisation must not be written; card ids by block per planned unit keep later removals from shifting ids. Branches left for the owner to delete after merge: `decks/he-c-a2-words-1` to `-4`, `decks/he-c-grammar-1`, `decks/he-c-script`, `decks/he-c-culture`.
