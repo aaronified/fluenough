@@ -55,3 +55,26 @@ Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture,
 | Dictionary | pack on decks-live (`dictionaries/uk`); status on [Dictionary-Queue](Dictionary-Queue.md) |
 
 Batches planned: `decks/uk-c-words` (A2/B1 word units), `decks/uk-c-grammar` (15 topics), `decks/uk-c-situations`, `decks/uk-c-culture`.
+
+### B1Progress after (2026-12-17, from regenerated `origin/decks-live` `decks/index.json`)
+
+| Measure | Before | After |
+|---|---|---|
+| Stage | Beta | Complete (no planned unit left to B1); 27 word units are short of plan |
+| Words to B1 | 821 of 2,922 (28 percent) | 2,496 of 2,922 (85 percent, each unit capped at its plan) |
+| Grammar topics | 8 of 23 | 23 of 23 |
+| Culture cards (genre `culture`) | 0 of 72 | 11 of 72 (15 percent; plus 7 proverbs, not counted) |
+| Situations | none | `uk-situations.yaml`, 10 sheets, plus 69 Tatoeba phrase cards (uk-11000 to 11068) |
+
+Merged on decks-live, each with CI green and one Sonnet review whose blocking findings were fixed: #2160 (42 A2/B1 word units, 1,675 cards uk-6000 to 7674, Wiktionary glosses, OpenSubtitles 2018 ranking, engine IPA), #2161 (situations; the review renumbered the phrase cards from uk-9400 to 11000 to avoid a clash with the grammar sentence ids), #2163 (11 Shevchenko culture cards, 7 Wiktionary proverbs, `decks/creators/uk.yaml`; the review restored source punctuation and CI then required semicolons between sentences in three meanings and readings in three `bases` glosses), #2162 (15 grammar topics in 13 path units, 235 real Tatoeba sentence cards uk-9000 to 10215; the review fixed wrong bases and glosses).
+
+### Remaining gaps and exhausted sources
+
+- Words: 27 units are under plan (small Wiktionary pool once A1 words, form-of, rare and vulgar senses are removed). Worst: travel 22 of 62, adjectives-2 25 of 62, environment 20 of 56. Only the top 50,000 of the OpenSubtitles frequency list was used. A2/B1 word cards have no example sentences: a Tatoeba pass could add real pairs. January, March and April (січень, березень, квітень) are not carded.
+- Culture 11 of 72: only Shevchenko with Selver (1919) and Hunter (1922), public domain in the US only. Rejected: Constitution of Ukraine, Declaration of Independence 1991 and Unification Act 1919 (no named translator or rights basis; zakon.rada.gov.ua not reachable), the anthem (no named translator), Lesya Ukrainka's Babylonian Captivity (no Ukrainian original on uk.wikisource), Livesay's Songs of Ukraina and folk tales (English only), Hunter's other poems (1876 text with ё). Hunter's death year is not shown on the card. Wikipedia, Wikisource and Wiktionary action APIs returned 429; action=raw, action=render and WebFetch were used. Gutendex not tried. Culture is nowhere near 72 without composed content.
+- Proverbs: only 7 entries exist in the Wiktionary Ukrainian proverb category; five proverb-like idioms are `phrase` entries and were left out.
+- Grammar: conditional, relative-clauses and reported-speech are marker tables of 4 to 5 rows; verbs-of-motion has 8 pairs and states no rule of use; some cells are empty where Wiktionary lists no form (participles of брати, пити; superlatives of старий, високий).
+- Situations: hotel and post sheets have 8 phrases each; the sheets do not use the A2/B1 word ids.
+- Culture poems are in the 1908 spelling with about 60 hand-set stress marks (listed in `docs/review-queue/uk.md`).
+- Dictionary: pack on decks-live; nothing new found beyond [Dictionary-Queue](Dictionary-Queue.md).
+- Nothing is checked by a Ukrainian speaker. Branches `decks/uk-c-words`, `decks/uk-c-grammar`, `decks/uk-c-situations` and `decks/uk-c-culture` are left for the owner to delete.
