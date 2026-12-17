@@ -73,3 +73,14 @@ Gaps and reasons:
 - Situations: post and emergency sheets wait for services and emergencies words.
 - Still open, with the reason: culture 0 of 72 (needs Arabic Wikisource passages with rights data and a creator registry; no tool built yet), proverbs (Wiktionary has 38 multi-word Arabic proverbs; each needs per-word bases), sentence decks (each Tatoeba word needs a base card), topics.
 - Lessons: a Wiktionary gloss is often a homograph's rare sense, so every batch needs the review; grammar deck ids must be `ar-grammar-<path topic>`; a reading starting with ʿ or ʾ in prose needs the word "reading" before it; a gloss with `!`, `?` or a full stop is refused.
+
+## 6. Completion session, non-word deliverables (2026-12-17)
+
+Merged #2229 (`decks/ar-c-sentences`): `ar-sentences-1` (7 sentences, `ar-7000`..), `ar-proverbs-1` (14 proverbs, `ar-7100`..), `ar-topics.yaml` (6 grammar and 62 word topics). The one review found no card to drop and five proverb readings with leftover case endings, fixed. Everything is from the kaikki.org Wiktionary dump (2026-12-17); nothing is composed.
+
+- **Sentences: 7.** Tatoeba's Arabic sentences are unvocalised and an Arabic card needs a reading, so none can be used without composing a reading. Wiktionary's usage examples carry vocalised text and a romanisation: 5,283 examples, 11 with a full sentence, 3 to 9 words, every word an existing card; 4 dropped as near-duplicates or with a case ending left. Source exhausted at the current word set; more words taught means more sentences qualify.
+- **Proverbs: 14 of Wiktionary's 35.** Proverb entries without a romanisation (21) cannot give a reading and are left out. Jurisdiction is recorded as `SA` (an arbitrary choice for a pan-Arab saying; change it if the owner prefers another code).
+- **Topics:** grammar topics only for the six decks built this session; the older grammar units (sound differences, emphatics, root and pattern, gender, nominal sentences, present) have no topic yet.
+- **Culture: 0 of 72, blocked.** A culture card needs the Arabic text with all its vowels, because the reading is the source of the IPA and may not be composed. Arabic Wikipedia text has no vowels; Arabic Wikisource's classical poems are only partly vowelled (checked: Imru' al-Qais, Mu'allaqa); the one fully vowelled text on Wikisource is the Qur'an, not suitable as 72 "culture" cards. Wikimedia's API also rate-limited this container (HTTP 429, retry-after 35 s, honoured; the query then succeeded). A route would be a vowelled Wikisource work, found and checked by a person.
+- **Situations: 12 of 14.** `post` and `emergency` wait for the services and emergencies words to be reviewed in.
+- **Grammar still not built** (no Wiktionary table): future, comparison, pronoun suffixes, relative clauses, conditional clauses, reported speech, number-noun agreement; construct state (unvocalised indefinite and construct forms are the same string).
