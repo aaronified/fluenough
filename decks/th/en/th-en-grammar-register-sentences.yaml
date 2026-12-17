@@ -4,22 +4,22 @@ kind: "layer"
 core: "th-grammar-register-sentences"
 native: { "code": "en", "iso639_3": "eng", "name": "English" }
 name: "Register and pronouns in sentences"
-description: "24 Thai sentences from Tatoeba with their English translations, each showing a word of the table. Base glosses are entry glosses of English Wiktionary, chosen by the sentence. Not yet checked by a Thai speaker: please report any mistake."
+description: "22 Thai sentences from Tatoeba with their English translations, each showing a word of the table. Base glosses are entry glosses of English Wiktionary, chosen by the sentence. Not yet checked by a Thai speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
   "th-8037":
+    native: "I may come."
+    notes:
+      n1: "ผม (pǒm) is a first-person pronoun used by a man (Wiktionary). Sentence from Tatoeba, #10351062; translation #6358739."
+  "th-8038":
     native: "I want to know."
     notes:
       n1: "ผม (pǒm) is a first-person pronoun used by a man (Wiktionary). Sentence from Tatoeba, #13125619; translation #961147."
-  "th-8038":
-    native: "I cannot find it."
-    notes:
-      n1: "ผม (pǒm) is a first-person pronoun used by a man (Wiktionary). Sentence from Tatoeba, #12058735; translation #12058734."
   "th-8039":
-    native: "I like helping people."
+    native: "I'm Thai."
     notes:
-      n1: "ผม (pǒm) is a first-person pronoun used by a man (Wiktionary). Sentence from Tatoeba, #10351161; translation #4499326."
+      n1: "ผม (pǒm) is a first-person pronoun used by a man (Wiktionary). Sentence from Tatoeba, #2718098; translation #2718097."
   "th-8040":
     native: "I'll go."
     notes:
@@ -40,21 +40,10 @@ cards:
     native: "This is my friend."
     notes:
       n1: "ดิฉัน (dì-chǎn) is a first-person pronoun used by a woman to a person of equal or higher status (Wiktionary). Sentence from Tatoeba, #13228524; translation #675960."
-    bases: { "คือ": "to be" }
-  "th-8045":
-    native: "I saw a mouse!"
-    notes:
-      n1: "หนู (nǔu) is a first or second person pronoun for a lower-status person, or a child (Wiktionary). Sentence from Tatoeba, #8669088; translation #2406065."
   "th-8046":
     native: "I'm really busy."
     notes:
       n1: "หนู (nǔu) is a first or second person pronoun for a lower-status person, or a child (Wiktionary). Sentence from Tatoeba, #11533399; translation #2046669."
-    bases: { "ยุ่ง": "to be busy" }
-  "th-8047":
-    native: "A mouse is not a large animal."
-    notes:
-      n1: "หนู (nǔu) is a first or second person pronoun for a lower-status person, or a child (Wiktionary). Sentence from Tatoeba, #6633697; translation #6192326."
-    bases: { "ไม่ได้": "did not, cannot" }
   "th-8048":
     native: "We'll be late."
     notes:
@@ -95,11 +84,7 @@ cards:
     native: "We have something special for you, sir."
     notes:
       n1: "ท่าน (tâan) is a second or third person pronoun that gives a sense of respect (Wiktionary). Sentence from Tatoeba, #8675792; translation #280557."
-    bases:
-      "บางสิ่ง": "something"
-      "พิเศษ": "special; extraordinary"
-      "สำหรับ": "for"
-      "สุภาพบุรุษ": "gentleman"
+    bases: { "บางสิ่ง": "something", "สำหรับ": "for", "สุภาพบุรุษ": "gentleman" }
   "th-8058":
     native: "What would you like to eat?"
     notes:
@@ -109,9 +94,9 @@ cards:
     native: "I was having lunch."
     notes:
       n1: "รับประทาน (ráp-bprà-taan) is a formal and polite word for to eat, often shortened to ทาน (taan); the common word is กิน (gin) (Wikipedia, Thai language). Sentence from Tatoeba, #8994564; translation #2206040."
-    bases: { "ทาน": "alms; donation" }
+    bases: { "ทาน": "to consume; to eat" }
   "th-8060":
     native: "You've already had breakfast, haven't you?"
     notes:
       n1: "รับประทาน (ráp-bprà-taan) is a formal and polite word for to eat, often shortened to ทาน (taan); the common word is กิน (gin) (Wikipedia, Thai language). Sentence from Tatoeba, #10670503; translation #5257476."
-    bases: { "ทาน": "alms; donation" }
+    bases: { "ทาน": "to consume; to eat" }

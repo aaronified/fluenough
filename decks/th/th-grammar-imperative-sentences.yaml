@@ -8,6 +8,19 @@ source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 F
 tags: ["grammar", "unreviewed"]
 cards:
   - id: "th-8074"
+    target: "อย่าอายเลย"
+    reading: "yàa aai ləəi"
+    ipa: "jaː˨˩ ʔaːj˧ lɤːj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["อย่า", "อาย", "เลย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675857" }
+    bases:
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "อาย", "ref": "th-5912" }
+      - { "word": "เลย", "ref": "th-0245" }
+  - id: "th-8075"
     target: "อย่าหยุดเขา"
     reading: "yàa yùt kǎo"
     ipa: "jaː˨˩ jut̚˨˩ kʰaw˩˩˦"
@@ -20,7 +33,7 @@ cards:
       - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
       - { "word": "หยุด", "ref": "th-0489" }
       - { "word": "เขา", "ref": "th-0047" }
-  - id: "th-8075"
+  - id: "th-8076"
     target: "อย่าพูดเล่น"
     reading: "yàa pûut lên"
     ipa: "jaː˨˩ pʰuːt̚˥˩ len˥˩"
@@ -33,19 +46,6 @@ cards:
       - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
       - { "word": "พูด", "ref": "th-0175" }
       - { "word": "เล่น", "ref": "th-0195" }
-  - id: "th-8076"
-    target: "อย่าทิ้งขยะ!"
-    reading: "yàa tíng kà-yà"
-    ipa: "jaː˨˩ tʰiŋ˦˥ kʰa˨˩.jaʔ˨˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["อย่า", "ทิ้ง", "ขยะ"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714379" }
-    bases:
-      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
-      - { "word": "ทิ้ง", "ref": "th-0506" }
-      - { "word": "ขยะ", "ref": "th-0853" }
   - id: "th-8077"
     target: "มาดูซิ"
     reading: "maa duu sí"
@@ -99,6 +99,20 @@ cards:
       - { "word": "เบอร์", "ref": "th-0134" }
       - { "word": "หน่อย", "ref": "th-0217" }
   - id: "th-8081"
+    target: "ช่วยฉันดันหน่อย"
+    reading: "chûai chǎn dan nɔ̀i"
+    ipa: "tɕʰua̯j˥˩ tɕʰan˩˩˦ dan˧ nɔj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ช่วย", "ฉัน", "ดัน", "หน่อย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/13290381" }
+    bases:
+      - { "word": "ช่วย", "ref": "th-0205" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ดัน", "ref": "th-5494" }
+      - { "word": "หน่อย", "ref": "th-0217" }
+  - id: "th-8082"
     target: "น้ำซุปเค็มไปหน่อย"
     reading: "nám súp kem bpai nɔ̀i"
     ipa: "naːm˥ sup̚˦˥ kʰem˧ paj˧ nɔj˨˩"
@@ -113,21 +127,6 @@ cards:
       - { "word": "เค็ม", "ref": "th-0344" }
       - { "word": "ไป", "ref": "th-0141" }
       - { "word": "หน่อย", "ref": "th-0217" }
-  - id: "th-8082"
-    target: "ช่วยเปิดไฟหน่อยครับ"
-    reading: "chûai bpə̀ət fai nɔ̀i kráp"
-    ipa: "tɕʰua̯j˥˩ pɤːt̚˨˩ faj˧ nɔj˨˩ kʰrap̚˦˥"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["ช่วย", "เปิด", "ไฟ", "หน่อย", "ครับ"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10613088" }
-    bases:
-      - { "word": "ช่วย", "ref": "th-0205" }
-      - { "word": "เปิด", "ref": "th-0191" }
-      - { "word": "ไฟ", "ref": "th-0842" }
-      - { "word": "หน่อย", "ref": "th-0217" }
-      - { "word": "ครับ", "ref": "th-0246" }
   - id: "th-8083"
     target: "กรุณาปิดประตู"
     reading: "karunaa bpìt bprà-dtuu"
@@ -197,22 +196,20 @@ cards:
       - { "word": "ฉัน", "ref": "th-0003" }
       - { "word": "ด้วย", "ref": "th-0220" }
   - id: "th-8088"
-    target: "โปรดให้หนังสือเล่มนี้แก่ฉัน"
-    reading: "bpròot hâi nǎng-sʉ̌ʉ lêm níi gɛ̀ɛ chǎn"
-    ipa: "proːt̚˨˩ haj˥˩ naŋ˩˩˦.sɯː˩˩˦ lem˥˩ niː˦˥ kɛː˨˩ tɕʰan˩˩˦"
+    target: "โปรดทักทายครอบครัวของคุณ"
+    reading: "bpròot ták-taai krɔ̂ɔp-kruua kɔ̌ɔng khun"
+    ipa: "proːt̚˨˩ tʰak̚˦˥.tʰaːj˧ kʰrɔːp̚˥˩.kʰrua̯˧ kʰɔːŋ˩˩˦ kʰun˧"
     pos: "phrase"
     tags: ["grammar"]
-    words: ["โปรด", "ให้", "หนังสือ", "เล่ม", "นี้", "แก่", "ฉัน"]
+    words: ["โปรด", "ทักทาย", "ครอบครัว", "ของ", "คุณ"]
     notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669109" }
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719782" }
     bases:
       - { "word": "โปรด", "base": "โปรด", "reading": "bpròot" }
-      - { "word": "ให้", "ref": "th-0180" }
-      - { "word": "หนังสือ", "ref": "th-0812" }
-      - { "word": "เล่ม", "ref": "th-0266" }
-      - { "word": "นี้", "ref": "th-0056" }
-      - { "word": "แก่", "ref": "th-0296" }
-      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ทักทาย", "ref": "th-6876" }
+      - { "word": "ครอบครัว", "ref": "th-0085" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "คุณ", "ref": "th-0004" }
   - id: "th-8089"
     target: "จงเคารพตัวเอง แล้วพวกเขาจะเคารพคุณ"
     reading: "jong kao-róp dtuua-eeng lɛ́ɛo pûuak-kǎo jà kao-róp khun"
@@ -226,11 +223,25 @@ cards:
       - { "word": "จง", "base": "จง", "reading": "jong" }
       - { "word": "เคารพ", "base": "เคารพ", "reading": "kao-róp" }
       - { "word": "ตัวเอง", "ref": "th-0052" }
-      - { "word": "แล้ว", "ref": "th-0222" }
+      - { "word": "แล้ว", "base": "แล้ว", "reading": "lɛ́ɛo" }
       - { "word": "พวกเขา", "ref": "th-0050" }
       - { "word": "จะ", "ref": "th-0225" }
       - { "word": "คุณ", "ref": "th-0004" }
   - id: "th-8090"
+    target: "ผมชอบช่วยคน"
+    reading: "pǒm chɔ̂ɔp chûai kon"
+    ipa: "pʰom˩˩˦ tɕʰɔːp̚˥˩ tɕʰua̯j˥˩ kʰon˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "ชอบ", "ช่วย", "คน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10351161" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "ช่วย", "ref": "th-0205" }
+      - { "word": "คน", "ref": "th-0060" }
+  - id: "th-8091"
     target: "ช่วยฉันด้วย!"
     reading: "chûai chǎn dûai"
     ipa: "tɕʰua̯j˥˩ tɕʰan˩˩˦ dua̯j˥˩"
@@ -243,7 +254,7 @@ cards:
       - { "word": "ช่วย", "ref": "th-0205" }
       - { "word": "ฉัน", "ref": "th-0003" }
       - { "word": "ด้วย", "ref": "th-0220" }
-  - id: "th-8091"
+  - id: "th-8092"
     target: "ให้ฉันช่วยคุณ"
     reading: "hâi chǎn chûai khun"
     ipa: "haj˥˩ tɕʰan˩˩˦ tɕʰua̯j˥˩ kʰun˧"
@@ -255,20 +266,5 @@ cards:
     bases:
       - { "word": "ให้", "ref": "th-0180" }
       - { "word": "ฉัน", "ref": "th-0003" }
-      - { "word": "ช่วย", "ref": "th-0205" }
-      - { "word": "คุณ", "ref": "th-0004" }
-  - id: "th-8092"
-    target: "ผมจะไปช่วยคุณ"
-    reading: "pǒm jà bpai chûai khun"
-    ipa: "pʰom˩˩˦ tɕaʔ˨˩ paj˧ tɕʰua̯j˥˩ kʰun˧"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["ผม", "จะ", "ไป", "ช่วย", "คุณ"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10364155" }
-    bases:
-      - { "word": "ผม", "ref": "th-0043" }
-      - { "word": "จะ", "ref": "th-0225" }
-      - { "word": "ไป", "ref": "th-0141" }
       - { "word": "ช่วย", "ref": "th-0205" }
       - { "word": "คุณ", "ref": "th-0004" }

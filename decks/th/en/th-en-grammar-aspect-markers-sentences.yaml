@@ -4,7 +4,7 @@ kind: "layer"
 core: "th-grammar-aspect-markers-sentences"
 native: { "code": "en", "iso639_3": "eng", "name": "English" }
 name: "Time and aspect markers in sentences"
-description: "21 Thai sentences from Tatoeba with their English translations, each showing a word of the table. Base glosses are entry glosses of English Wiktionary, chosen by the sentence. Not yet checked by a Thai speaker: please report any mistake."
+description: "18 Thai sentences from Tatoeba with their English translations, each showing a word of the table. Base glosses are entry glosses of English Wiktionary, chosen by the sentence. Not yet checked by a Thai speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
@@ -24,18 +24,12 @@ cards:
     native: "What are you doing?"
     notes:
       n1: "อยู่ (yùu) after the verb marks a continuing or temporary action (Wikipedia, Thai language). Sentence from Tatoeba, #1771752; translation #16492."
-  "th-8136":
-    native: "The bird is in the sky."
-    notes:
-      n1: "อยู่ (yùu) after the verb marks a continuing or temporary action (Wikipedia, Thai language). Sentence from Tatoeba, #3840296; translation #3812934."
-  "th-8137":
-    native: "I'm at home."
-    notes:
-      n1: "อยู่ (yùu) after the verb marks a continuing or temporary action (Wikipedia, Thai language). Sentence from Tatoeba, #7878503; translation #404046."
+    bases: { "อยู่": "used to indicate that an action is being done or a condition is happening" }
   "th-8138":
     native: "You're still young."
     notes:
       n1: "ยัง (yang) is still, used for an action not yet complete (Wikipedia, Thai language). Sentence from Tatoeba, #7878660; translation #69763."
+    bases: { "อยู่": "used to indicate that an action is being done or a condition is happening" }
   "th-8139":
     native: "He hasn't arrived yet."
     notes:
@@ -48,26 +42,23 @@ cards:
     native: "The train is here."
     notes:
       n1: "แล้ว (lɛ́ɛo) marks the event as complete at the time of reference (Wikipedia, Thai language). Sentence from Tatoeba, #1441856; translation #1792265."
-  "th-8142":
-    native: "I try."
-    notes:
-      n1: "แล้ว (lɛ́ɛo) marks the event as complete at the time of reference (Wikipedia, Thai language). Sentence from Tatoeba, #7784259; translation #20776."
   "th-8143":
     native: "Got it!"
     notes:
       n1: "แล้ว (lɛ́ɛo) marks the event as complete at the time of reference (Wikipedia, Thai language). Sentence from Tatoeba, #7784283; translation #320484."
+    bases: { "ได้": "used after a verb to express that the action can be or has been done" }
   "th-8144":
+    native: "It'll break."
+    notes:
+      n1: "จะ (jà) before the verb marks the future (Wikipedia, Thai language). Sentence from Tatoeba, #8675679; translation #5418382."
+  "th-8145":
     native: "I will try."
     notes:
       n1: "จะ (jà) before the verb marks the future (Wikipedia, Thai language). Sentence from Tatoeba, #8676094; translation #415514."
-  "th-8145":
+  "th-8146":
     native: "Who knows?"
     notes:
       n1: "จะ (jà) before the verb marks the future (Wikipedia, Thai language). Sentence from Tatoeba, #7878718; translation #276369."
-  "th-8146":
-    native: "Will you come?"
-    notes:
-      n1: "จะ (jà) before the verb marks the future (Wikipedia, Thai language). Sentence from Tatoeba, #10662302; translation #4764608."
   "th-8147":
     native: "I had a cat."
     notes:
@@ -85,11 +76,10 @@ cards:
     notes:
       n1: "เพิ่ง (pə̂ng) is just now (Wiktionary). Sentence from Tatoeba, #8669427; translation #1051716."
   "th-8151":
-    native: "I just got home."
-    notes:
-      n1: "เพิ่ง (pə̂ng) is just now (Wiktionary). Sentence from Tatoeba, #8720115; translation #2589966."
-  "th-8152":
     native: "I just moved here."
     notes:
       n1: "เพิ่ง (pə̂ng) is just now (Wiktionary). Sentence from Tatoeba, #8671233; translation #2372797."
-    bases: { "ย้าย": "to move; to change" }
+  "th-8152":
+    native: "I just got home."
+    notes:
+      n1: "เพิ่ง (pə̂ng) is just now (Wiktionary). Sentence from Tatoeba, #8720115; translation #2589966."

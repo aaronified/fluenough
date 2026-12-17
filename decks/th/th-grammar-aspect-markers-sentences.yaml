@@ -59,34 +59,7 @@ cards:
     bases:
       - { "word": "ทำ", "ref": "th-0182" }
       - { "word": "อะไร", "ref": "th-0031" }
-      - { "word": "อยู่", "ref": "th-0139" }
-  - id: "th-8136"
-    target: "นกอยู่บนฟ้า"
-    reading: "nók yùu bon fáa"
-    ipa: "nok̚˦˥ juː˨˩ bon˧ faː˦˥"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["นก", "อยู่", "บน", "ฟ้า"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/3840296" }
-    bases:
-      - { "word": "นก", "ref": "th-0926" }
-      - { "word": "อยู่", "ref": "th-0139" }
-      - { "word": "บน", "ref": "th-0427" }
-      - { "word": "ฟ้า", "ref": "th-0353" }
-  - id: "th-8137"
-    target: "ฉันอยู่บ้าน"
-    reading: "chǎn yùu bâan"
-    ipa: "tɕʰan˩˩˦ juː˨˩ baːn˥˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["ฉัน", "อยู่", "บ้าน"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878503" }
-    bases:
-      - { "word": "ฉัน", "ref": "th-0003" }
-      - { "word": "อยู่", "ref": "th-0139" }
-      - { "word": "บ้าน", "ref": "th-0150" }
+      - { "word": "อยู่", "base": "อยู่", "reading": "yùu" }
   - id: "th-8138"
     target: "คุณยังเด็กอยู่"
     reading: "khun yang dèk yùu"
@@ -100,7 +73,7 @@ cards:
       - { "word": "คุณ", "ref": "th-0004" }
       - { "word": "ยัง", "ref": "th-0223" }
       - { "word": "เด็ก", "ref": "th-0063" }
-      - { "word": "อยู่", "ref": "th-0139" }
+      - { "word": "อยู่", "base": "อยู่", "reading": "yùu" }
   - id: "th-8139"
     target: "เขายังมาไม่ถึง"
     reading: "kǎo yang maa mâi tʉ̌ng"
@@ -143,19 +116,6 @@ cards:
       - { "word": "รถไฟ", "ref": "th-0700" }
       - { "word": "มา", "ref": "th-0140" }
       - { "word": "แล้ว", "ref": "th-0222" }
-  - id: "th-8142"
-    target: "ฉันลองแล้ว"
-    reading: "chǎn lɔɔng lɛ́ɛo"
-    ipa: "tɕʰan˩˩˦ lɔːŋ˧ lɛːw˦˥"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["ฉัน", "ลอง", "แล้ว"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7784259" }
-    bases:
-      - { "word": "ฉัน", "ref": "th-0003" }
-      - { "word": "ลอง", "ref": "th-0492" }
-      - { "word": "แล้ว", "ref": "th-0222" }
   - id: "th-8143"
     target: "ทำได้แล้ว!"
     reading: "tam dâai lɛ́ɛo"
@@ -167,9 +127,22 @@ cards:
       - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7784283" }
     bases:
       - { "word": "ทำ", "ref": "th-0182" }
-      - { "word": "ได้", "ref": "th-0190" }
+      - { "word": "ได้", "base": "ได้", "reading": "dâai" }
       - { "word": "แล้ว", "ref": "th-0222" }
   - id: "th-8144"
+    target: "มันจะพัง"
+    reading: "man jà pang"
+    ipa: "man˧ tɕaʔ˨˩ pʰaŋ˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["มัน", "จะ", "พัง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675679" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "พัง", "ref": "th-6879" }
+  - id: "th-8145"
     target: "ฉันจะลอง"
     reading: "chǎn jà lɔɔng"
     ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ lɔːŋ˧"
@@ -182,7 +155,7 @@ cards:
       - { "word": "ฉัน", "ref": "th-0003" }
       - { "word": "จะ", "ref": "th-0225" }
       - { "word": "ลอง", "ref": "th-0492" }
-  - id: "th-8145"
+  - id: "th-8146"
     target: "ใครจะรู้?"
     reading: "krai jà rúu"
     ipa: "kʰraj˧ tɕaʔ˨˩ ruː˦˥"
@@ -195,20 +168,6 @@ cards:
       - { "word": "ใคร", "ref": "th-0032" }
       - { "word": "จะ", "ref": "th-0225" }
       - { "word": "รู้", "ref": "th-0184" }
-  - id: "th-8146"
-    target: "คุณจะมาไหม"
-    reading: "khun jà maa mǎi"
-    ipa: "kʰun˧ tɕaʔ˨˩ maː˧ maj˩˩˦"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["คุณ", "จะ", "มา", "ไหม"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10662302" }
-    bases:
-      - { "word": "คุณ", "ref": "th-0004" }
-      - { "word": "จะ", "ref": "th-0225" }
-      - { "word": "มา", "ref": "th-0140" }
-      - { "word": "ไหม", "ref": "th-0039" }
   - id: "th-8147"
     target: "ฉันเคยมีแมว"
     reading: "chǎn kəəi mii mɛɛo"
@@ -266,6 +225,21 @@ cards:
       - { "word": "เพิ่ง", "ref": "th-0243" }
       - { "word": "มาถึง", "ref": "th-0464" }
   - id: "th-8151"
+    target: "ฉันเพิ่งย้ายมาที่นี่"
+    reading: "chǎn pə̂ng yáai maa tîi-nîi"
+    ipa: "tɕʰan˩˩˦ pʰɤŋ˥˩ jaːj˦˥ maː˧ tʰiː˥˩.niː˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "เพิ่ง", "ย้าย", "มา", "ที่นี่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671233" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "เพิ่ง", "ref": "th-0243" }
+      - { "word": "ย้าย", "ref": "th-5477" }
+      - { "word": "มา", "ref": "th-0140" }
+      - { "word": "ที่นี่", "ref": "th-0443" }
+  - id: "th-8152"
     target: "ฉันเพิ่งกลับมาถึงบ้าน"
     reading: "chǎn pə̂ng glàp maa-tʉ̌ng bâan"
     ipa: "tɕʰan˩˩˦ pʰɤŋ˥˩ klap̚˨˩ maː˧.tʰɯŋ˩˩˦ baːn˥˩"
@@ -280,18 +254,3 @@ cards:
       - { "word": "กลับ", "ref": "th-0462" }
       - { "word": "มาถึง", "ref": "th-0464" }
       - { "word": "บ้าน", "ref": "th-0150" }
-  - id: "th-8152"
-    target: "ฉันเพิ่งย้ายมาที่นี่"
-    reading: "chǎn pə̂ng yáai maa tîi-nîi"
-    ipa: "tɕʰan˩˩˦ pʰɤŋ˥˩ jaːj˦˥ maː˧ tʰiː˥˩.niː˥˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["ฉัน", "เพิ่ง", "ย้าย", "มา", "ที่นี่"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671233" }
-    bases:
-      - { "word": "ฉัน", "ref": "th-0003" }
-      - { "word": "เพิ่ง", "ref": "th-0243" }
-      - { "word": "ย้าย", "base": "ย้าย", "reading": "yáai" }
-      - { "word": "มา", "ref": "th-0140" }
-      - { "word": "ที่นี่", "ref": "th-0443" }

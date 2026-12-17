@@ -4,7 +4,7 @@ kind: "layer"
 core: "th-grammar-subordinate-clauses-sentences"
 native: { "code": "en", "iso639_3": "eng", "name": "English" }
 name: "Joining clauses in sentences"
-description: "28 Thai sentences from Tatoeba with their English translations, each showing a word of the table. Base glosses are entry glosses of English Wiktionary, chosen by the sentence. Not yet checked by a Thai speaker: please report any mistake."
+description: "21 Thai sentences from Tatoeba with their English translations, each showing a word of the table. Base glosses are entry glosses of English Wiktionary, chosen by the sentence. Not yet checked by a Thai speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
@@ -34,62 +34,39 @@ cards:
   "th-8192":
     native: "You can sit if you want."
     notes: { "n1": "ถ้า (tâa) is if (Wiktionary). Sentence from Tatoeba, #10300921; translation #3222981." }
-  "th-8193":
-    native: "What woke you up?"
-    notes:
-      n1: "เพราะ (prɔ́) is because (Wiktionary). Sentence from Tatoeba, #7878764; translation #16268."
+    bases: { "ได้": "used after a verb to express that the action can be or has been done" }
   "th-8194":
-    native: "I had to walk because there were no taxis."
+    native: "Today I want to relax because I'm very tired."
     notes:
-      n1: "เพราะ (prɔ́) is because (Wiktionary). Sentence from Tatoeba, #8719729; translation #1450708."
-    bases: { "ไม่มี": "to not have, to not be" }
+      n1: "เพราะ (prɔ́) is because (Wiktionary). Sentence from Tatoeba, #14134788; translation #14134793."
   "th-8195":
-    native: "We have to use the stairs because the elevator is out of order."
+    native: "The train was delayed by snow."
     notes:
-      n1: "เพราะ (prɔ́) is because (Wiktionary). Sentence from Tatoeba, #10517807; translation #65245."
-    bases: { "เสีย": "to be out of order; to stop functioning" }
+      n1: "เพราะ (prɔ́) is because (Wiktionary). Sentence from Tatoeba, #10289068; translation #326242."
+    bases: { "ล่าช้า": "slowly" }
   "th-8196":
-    native: "She bought a new house the other day."
-    notes:
-      n1: "เมื่อ (mʉ̂ʉa) is when (Wiktionary). Sentence from Tatoeba, #8670333; translation #315474."
-    bases: { "เมื่อ": "classifier for a time, times" }
-  "th-8197":
-    native: "That was ages ago."
-    notes:
-      n1: "เมื่อ (mʉ̂ʉa) is when (Wiktionary). Sentence from Tatoeba, #10351027; translation #6923977."
-    bases: { "เมื่อ": "classifier for a time, times", "นานมาแล้ว": "long ago" }
-  "th-8198":
     native: "Call me when it's done."
     notes:
       n1: "เมื่อ (mʉ̂ʉa) is when (Wiktionary). Sentence from Tatoeba, #10486280; translation #1860751."
-    bases: { "โทรหา": "to call", "เมื่อ": "classifier for a time, times" }
-  "th-8199":
-    native: "We arrived first."
+    bases: { "เมื่อ": "when" }
+  "th-8197":
+    native: "He died three years ago."
+    notes: { "n1": "เมื่อ (mʉ̂ʉa) is when (Wiktionary). Sentence from Tatoeba, #822125; translation #822043." }
+    bases: { "เมื่อ": "when" }
+  "th-8198":
+    native: "There was an earthquake this morning."
     notes:
-      n1: "ก่อน (gɔ̀ɔn) is before, as a conjunction (Wiktionary). Sentence from Tatoeba, #8692168; translation #22965."
-  "th-8200":
-    native: "You need to pay first."
-    notes:
-      n1: "ก่อน (gɔ̀ɔn) is before, as a conjunction (Wiktionary). Sentence from Tatoeba, #10624588; translation #8179408."
+      n1: "เมื่อ (mʉ̂ʉa) is when (Wiktionary). Sentence from Tatoeba, #8673152; translation #242258."
+    bases: { "เมื่อ": "when" }
   "th-8201":
     native: "I always take a bath before going to bed."
     notes:
       n1: "ก่อน (gɔ̀ɔn) is before, as a conjunction (Wiktionary). Sentence from Tatoeba, #8670338; translation #254902."
-  "th-8202":
+  "th-8203":
     native: "Do you like this house?"
     notes:
       n1: "หลัง (lǎng) is after (Wiktionary). Sentence from Tatoeba, #10202185; translation #9414798."
-  "th-8203":
-    native: "I'd like my coffee after the meal."
-    notes: { "n1": "หลัง (lǎng) is after (Wiktionary). Sentence from Tatoeba, #10469597; translation #62188." }
-  "th-8204":
-    native: "This house is nearly thirty years old."
-    notes:
-      n1: "หลัง (lǎng) is after (Wiktionary). Sentence from Tatoeba, #10632495; translation #8340845."
-  "th-8205":
-    native: "It's up to you."
-    notes:
-      n1: "แต่ (tàe) is but or however (Wiktionary). Sentence from Tatoeba, #11533362; translation #237713."
+    bases: { "หลัง": "after, past" }
   "th-8206":
     native: "But I don't want to."
     notes:
@@ -99,29 +76,25 @@ cards:
     notes:
       n1: "แต่ (tàe) is but or however (Wiktionary). Sentence from Tatoeba, #11533356; translation #239682."
   "th-8208":
+    native: "I got up early to go fishing."
+    notes:
+      n1: "เพื่อ (pʉ̂ʉa) is for (Wiktionary). Sentence from Tatoeba, #10104045; translation #8890331."
+    bases: { "เพื่อ": "for" }
+  "th-8209":
     native: "This is for you, Tom."
     notes:
       n1: "เพื่อ (pʉ̂ʉa) is for (Wiktionary). Sentence from Tatoeba, #8671229; translation #2647055."
     bases: { "เพื่อ": "for", "ทอม": "Tom, a man's name" }
-  "th-8209":
+  "th-8210":
     native: "I came to warn you."
     notes:
       n1: "เพื่อ (pʉ̂ʉa) is for (Wiktionary). Sentence from Tatoeba, #10554134; translation #8099514."
     bases: { "เพื่อ": "for", "เตือน": "to warn, to alarm, to alert, to caution; to notify, to advis" }
-  "th-8210":
-    native: "What is this for?"
-    notes:
-      n1: "เพื่อ (pʉ̂ʉa) is for (Wiktionary). Sentence from Tatoeba, #7879031; translation #1886726."
-    bases: { "ไว้": "to place; to locate", "เพื่อ": "for" }
-  "th-8211":
-    native: "I'm very poor."
-    notes: { "n1": "จน (jon) is until (Wiktionary). Sentence from Tatoeba, #8743309; translation #2639047." }
-    bases: { "จน": "poor, not rich" }
   "th-8212":
     native: "I have enjoyed myself to the full."
     notes: { "n1": "จน (jon) is until (Wiktionary). Sentence from Tatoeba, #810189; translation #258521." }
-    bases: { "จน": "poor, not rich" }
+    bases: { "จน": "until; till" }
   "th-8213":
-    native: "The food was so good that I ate too much."
-    notes: { "n1": "จน (jon) is until (Wiktionary). Sentence from Tatoeba, #8714367; translation #325764." }
-    bases: { "จน": "poor, not rich" }
+    native: "The box was so heavy that I couldn't lift it."
+    notes: { "n1": "จน (jon) is until (Wiktionary). Sentence from Tatoeba, #10144277; translation #44466." }
+    bases: { "จน": "until; till" }

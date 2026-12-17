@@ -8,6 +8,21 @@ source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 F
 tags: ["grammar", "unreviewed"]
 cards:
   - id: "th-8061"
+    target: "พวกเขาคือคนแก่สามคน"
+    reading: "pûuak-kǎo kʉʉ kon gɛ̀ɛ sǎam kon"
+    ipa: "pʰua̯k̚˥˩.kʰaw˩˩˦ kʰɯː˧ kʰon˧ kɛː˨˩ saːm˩˩˦ kʰon˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["พวกเขา", "คือ", "คน", "แก่", "สาม", "คน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/6633661" }
+    bases:
+      - { "word": "พวกเขา", "ref": "th-0050" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "แก่", "ref": "th-0296" }
+      - { "word": "สาม", "ref": "th-0109" }
+  - id: "th-8062"
     target: "ผมมีลูกสองคนในโรงเรียน"
     reading: "pǒm mii lûuk sɔ̌ɔng kon nai roong-riian"
     ipa: "pʰom˩˩˦ miː˧ luːk̚˥˩ sɔːŋ˩˩˦ kʰon˧ naj˧ roːŋ˧.ria̯n˧"
@@ -24,39 +39,22 @@ cards:
       - { "word": "คน", "ref": "th-0060" }
       - { "word": "ใน", "ref": "th-0429" }
       - { "word": "โรงเรียน", "ref": "th-0767" }
-  - id: "th-8062"
-    target: "เด็กสองคนกำลังนั่งอยู่บนรั้ว"
-    reading: "dèk sɔ̌ɔng kon gam-lang nâng yùu bon rúua"
-    ipa: "dek̚˨˩ sɔːŋ˩˩˦ kʰon˧ kam˧.laŋ˧ naŋ˥˩ juː˨˩ bon˧ rua̯˦˥"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["เด็ก", "สอง", "คน", "กำลัง", "นั่ง", "อยู่", "บน", "รั้ว"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675853" }
-    bases:
-      - { "word": "เด็ก", "ref": "th-0063" }
-      - { "word": "สอง", "ref": "th-0108" }
-      - { "word": "คน", "ref": "th-0060" }
-      - { "word": "กำลัง", "ref": "th-0224" }
-      - { "word": "นั่ง", "ref": "th-0171" }
-      - { "word": "อยู่", "ref": "th-0139" }
-      - { "word": "บน", "ref": "th-0427" }
-      - { "word": "รั้ว", "ref": "th-0884" }
   - id: "th-8063"
-    target: "ทอมมีลูกสามคน"
-    reading: "tɔm mii lûuk sǎam kon"
-    ipa: "tʰɔm˧ miː˧ luːk̚˥˩ saːm˩˩˦ kʰon˧"
+    target: "หนึ่งล้านคนเสียชีวิตในสงคราม"
+    reading: "nùeng láan kon sǐia-chii-wít nai sǒng-kraam"
+    ipa: "nɯŋ˨˩ laːn˦˥ kʰon˧ sia̯˩˩˦.tɕʰiː˧.wit̚˦˥ naj˧ soŋ˩˩˦.kʰraːm˧"
     pos: "phrase"
     tags: ["grammar"]
-    words: ["ทอม", "มี", "ลูก", "สาม", "คน"]
+    words: ["หนึ่ง", "ล้าน", "คน", "เสียชีวิต", "ใน", "สงคราม"]
     notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1973219" }
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675825" }
     bases:
-      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
-      - { "word": "มี", "ref": "th-0144" }
-      - { "word": "ลูก", "ref": "th-0074" }
-      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "หนึ่ง", "ref": "th-0009" }
+      - { "word": "ล้าน", "ref": "th-0555" }
       - { "word": "คน", "ref": "th-0060" }
+      - { "word": "เสียชีวิต", "ref": "th-5528" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "สงคราม", "ref": "th-6523" }
   - id: "th-8064"
     target: "ฉันมีแมวสองตัว"
     reading: "chǎn mii mɛɛo sɔ̌ɔng dtuua"

@@ -8,6 +8,19 @@ source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 F
 tags: ["grammar", "unreviewed"]
 cards:
   - id: "th-8037"
+    target: "ผมอาจจะมา"
+    reading: "pǒm àat-jà maa"
+    ipa: "pʰom˩˩˦ ʔaːt̚˨˩.tɕaʔ˨˩ maː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "อาจจะ", "มา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10351062" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "อาจจะ", "ref": "th-5461" }
+      - { "word": "มา", "ref": "th-0140" }
+  - id: "th-8038"
     target: "ผมอยากรู้"
     reading: "pǒm yàak rúu"
     ipa: "pʰom˩˩˦ jaːk̚˨˩ ruː˦˥"
@@ -20,34 +33,20 @@ cards:
       - { "word": "ผม", "ref": "th-0043" }
       - { "word": "อยาก", "ref": "th-0188" }
       - { "word": "รู้", "ref": "th-0184" }
-  - id: "th-8038"
-    target: "ผมหาไม่เจอ"
-    reading: "pǒm hǎa mâi jəə"
-    ipa: "pʰom˩˩˦ haː˩˩˦ maj˥˩ tɕɤː˧"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["ผม", "หา", "ไม่", "เจอ"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/12058735" }
-    bases:
-      - { "word": "ผม", "ref": "th-0043" }
-      - { "word": "หา", "ref": "th-0207" }
-      - { "word": "ไม่", "ref": "th-0002" }
-      - { "word": "เจอ", "ref": "th-0208" }
   - id: "th-8039"
-    target: "ผมชอบช่วยคน"
-    reading: "pǒm chɔ̂ɔp chûai kon"
-    ipa: "pʰom˩˩˦ tɕʰɔːp̚˥˩ tɕʰua̯j˥˩ kʰon˧"
+    target: "ผมคือคนไทย"
+    reading: "pǒm kʉʉ kon tai"
+    ipa: "pʰom˩˩˦ kʰɯː˧ kʰon˧ tʰaj˧"
     pos: "phrase"
     tags: ["grammar"]
-    words: ["ผม", "ชอบ", "ช่วย", "คน"]
+    words: ["ผม", "คือ", "คน", "ไทย"]
     notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10351161" }
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2718098" }
     bases:
       - { "word": "ผม", "ref": "th-0043" }
-      - { "word": "ชอบ", "ref": "th-0142" }
-      - { "word": "ช่วย", "ref": "th-0205" }
+      - { "word": "คือ", "ref": "th-5457" }
       - { "word": "คน", "ref": "th-0060" }
+      - { "word": "ไทย", "ref": "th-0146" }
   - id: "th-8040"
     target: "ฉันจะไป"
     reading: "chǎn jà bpai"
@@ -111,23 +110,10 @@ cards:
       - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/13228524" }
     bases:
       - { "word": "นี่", "ref": "th-0053" }
-      - { "word": "คือ", "base": "คือ", "reading": "kʉʉ" }
+      - { "word": "คือ", "ref": "th-5457" }
       - { "word": "เพื่อน", "ref": "th-0059" }
       - { "word": "ของ", "ref": "th-0254" }
       - { "word": "ดิฉัน", "ref": "th-0044" }
-  - id: "th-8045"
-    target: "ฉันเห็นหนู!"
-    reading: "chǎn hěn nǔu"
-    ipa: "tɕʰan˩˩˦ hen˩˩˦ nuː˩˩˦"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["ฉัน", "เห็น", "หนู"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669088" }
-    bases:
-      - { "word": "ฉัน", "ref": "th-0003" }
-      - { "word": "เห็น", "ref": "th-0211" }
-      - { "word": "หนู", "ref": "th-0058" }
   - id: "th-8046"
     target: "หนูยุ่งมากเลย"
     reading: "nǔu yûng mâak ləəi"
@@ -139,24 +125,9 @@ cards:
       - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11533399" }
     bases:
       - { "word": "หนู", "ref": "th-0058" }
-      - { "word": "ยุ่ง", "base": "ยุ่ง", "reading": "yûng" }
+      - { "word": "ยุ่ง", "ref": "th-5921" }
       - { "word": "มาก", "ref": "th-0213" }
       - { "word": "เลย", "ref": "th-0245" }
-  - id: "th-8047"
-    target: "หนูไม่ได้เป็นสัตว์ใหญ่"
-    reading: "nǔu mâi-dâi bpen sàt yài"
-    ipa: "nuː˩˩˦ maj˥˩.daj˥˩ pen˧ sat̚˨˩ jaj˨˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["หนู", "ไม่ได้", "เป็น", "สัตว์", "ใหญ่"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/6633697" }
-    bases:
-      - { "word": "หนู", "ref": "th-0058" }
-      - { "word": "ไม่ได้", "base": "ไม่ได้", "reading": "mâi-dâi" }
-      - { "word": "เป็น", "ref": "th-0143" }
-      - { "word": "สัตว์", "ref": "th-0957" }
-      - { "word": "ใหญ่", "ref": "th-0290" }
   - id: "th-8048"
     target: "เราจะสาย"
     reading: "rao jà sǎai"
@@ -288,7 +259,7 @@ cards:
       - { "word": "มี", "ref": "th-0144" }
       - { "word": "บางสิ่ง", "base": "บางสิ่ง", "reading": "baang-sìng" }
       - { "word": "ที่", "ref": "th-0253" }
-      - { "word": "พิเศษ", "base": "พิเศษ", "reading": "pí-sèet" }
+      - { "word": "พิเศษ", "ref": "th-5707" }
       - { "word": "สำหรับ", "base": "สำหรับ", "reading": "sǎm-ràp" }
       - { "word": "คุณ", "ref": "th-0004" }
       - { "word": "ครับ", "ref": "th-0246" }

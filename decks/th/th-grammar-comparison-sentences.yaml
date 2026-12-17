@@ -22,6 +22,20 @@ cards:
       - { "word": "กว่า", "ref": "th-0241" }
       - { "word": "คุณ", "ref": "th-0004" }
   - id: "th-8020"
+    target: "ไปรถไฟถูกกว่า"
+    reading: "bpai rót-fai tùuk gwàa"
+    ipa: "paj˧ rot̚˦˥.faj˧ tʰuːk̚˨˩ kwaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ไป", "รถไฟ", "ถูก", "กว่า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10670560" }
+    bases:
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "รถไฟ", "ref": "th-0700" }
+      - { "word": "ถูก", "ref": "th-0311" }
+      - { "word": "กว่า", "ref": "th-0241" }
+  - id: "th-8021"
     target: "ฉันเตี้ยกว่าคุณ"
     reading: "chǎn dtîia gwàa khun"
     ipa: "tɕʰan˩˩˦ tia̯˥˩ kwaː˨˩ kʰun˧"
@@ -35,22 +49,22 @@ cards:
       - { "word": "เตี้ย", "ref": "th-0305" }
       - { "word": "กว่า", "ref": "th-0241" }
       - { "word": "คุณ", "ref": "th-0004" }
-  - id: "th-8021"
-    target: "เธอตัวเล็กกว่าฉัน"
-    reading: "təə dtuua lék gwàa chǎn"
-    ipa: "tʰɤː˧ tua̯˧ lek̚˦˥ kwaː˨˩ tɕʰan˩˩˦"
+  - id: "th-8022"
+    target: "กรุณาพูดให้ชัดเจนที่สุด"
+    reading: "karunaa pûut hâi chát-jeen tîi-sùt"
+    ipa: "kaː˧ ruː˧ naː˧ pʰuːt̚˥˩ haj˥˩ tɕʰat̚˦˥.tɕeːn˧ tʰiː˥˩.sut̚˨˩"
     pos: "phrase"
     tags: ["grammar"]
-    words: ["เธอ", "ตัว", "เล็ก", "กว่า", "ฉัน"]
+    words: ["กรุณา", "พูด", "ให้", "ชัดเจน", "ที่สุด"]
     notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675715" }
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743343" }
     bases:
-      - { "word": "เธอ", "ref": "th-0046" }
-      - { "word": "ตัว", "ref": "th-0264" }
-      - { "word": "เล็ก", "ref": "th-0291" }
-      - { "word": "กว่า", "ref": "th-0241" }
-      - { "word": "ฉัน", "ref": "th-0003" }
-  - id: "th-8022"
+      - { "word": "กรุณา", "base": "กรุณา", "reading": "karunaa" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "ให้", "ref": "th-0180" }
+      - { "word": "ชัดเจน", "ref": "th-6034" }
+      - { "word": "ที่สุด", "ref": "th-0240" }
+  - id: "th-8023"
     target: "ใครที่เร็วที่สุดที่นี่?"
     reading: "krai tîi reo tîi-sùt tîi-nîi"
     ipa: "kʰraj˧ tʰiː˥˩ rew˧ tʰiː˥˩.sut̚˨˩ tʰiː˥˩.niː˥˩"
@@ -65,7 +79,7 @@ cards:
       - { "word": "เร็ว", "ref": "th-0218" }
       - { "word": "ที่สุด", "ref": "th-0240" }
       - { "word": "ที่นี่", "ref": "th-0443" }
-  - id: "th-8023"
+  - id: "th-8024"
     target: "คุณกินปลาอะไรบ่อยที่สุด"
     reading: "khun gin bplaa à-rai bɔ̀i tîi-sùt"
     ipa: "kʰun˧ kin˧ plaː˧ ʔa˨˩.raj˧ bɔj˨˩ tʰiː˥˩.sut̚˨˩"
@@ -81,21 +95,6 @@ cards:
       - { "word": "อะไร", "ref": "th-0031" }
       - { "word": "บ่อย", "ref": "th-0228" }
       - { "word": "ที่สุด", "ref": "th-0240" }
-  - id: "th-8024"
-    target: "แม่น้ำนี้ลึกที่สุดที่นี่"
-    reading: "mɛ̂ɛ-náam níi lʉ́k tîi-sùt tîi-nîi"
-    ipa: "mɛː˥˩.naːm˦˥ niː˦˥ lɯk̚˦˥ tʰiː˥˩.sut̚˨˩ tʰiː˥˩.niː˥˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["แม่น้ำ", "นี้", "ลึก", "ที่สุด", "ที่นี่"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719756" }
-    bases:
-      - { "word": "แม่น้ำ", "ref": "th-0788" }
-      - { "word": "นี้", "ref": "th-0056" }
-      - { "word": "ลึก", "ref": "th-0367" }
-      - { "word": "ที่สุด", "ref": "th-0240" }
-      - { "word": "ที่นี่", "ref": "th-0443" }
   - id: "th-8025"
     target: "ฉันชอบกาแฟมากกว่า"
     reading: "chǎn chɔ̂ɔp gaa-fɛɛ mâak-gwàa"
@@ -155,6 +154,20 @@ cards:
       - { "word": "นี้", "ref": "th-0056" }
       - { "word": "หรือ", "ref": "th-0006" }
   - id: "th-8029"
+    target: "สองคูณสองเท่ากับสี่"
+    reading: "sɔ̌ɔng kuun sɔ̌ɔng tâo-gàp sìi"
+    ipa: "sɔːŋ˩˩˦ kʰuːn˧ sɔːŋ˩˩˦ tʰaw˥˩.kap̚˨˩ siː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["สอง", "คูณ", "สอง", "เท่ากับ", "สี่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1791319" }
+    bases:
+      - { "word": "สอง", "ref": "th-0108" }
+      - { "word": "คูณ", "ref": "th-5287" }
+      - { "word": "เท่ากับ", "base": "เท่ากับ", "reading": "tâo-gàp" }
+      - { "word": "สี่", "ref": "th-0110" }
+  - id: "th-8030"
     target: "คุณจะต้องจ่ายสองเท่า"
     reading: "khun jà dtɔ̂ng jàai sɔ̌ɔng tâo"
     ipa: "kʰun˧ tɕaʔ˨˩ tɔŋ˥˩ tɕaːj˨˩ sɔːŋ˩˩˦ tʰaw˥˩"
@@ -170,23 +183,6 @@ cards:
       - { "word": "จ่าย", "ref": "th-0493" }
       - { "word": "สอง", "ref": "th-0108" }
       - { "word": "เท่า", "base": "เท่า", "reading": "tâo" }
-  - id: "th-8030"
-    target: "แอปเปิลของพวกเขาไม่อร่อยเท่าของพวกเรา"
-    reading: "ɛ́p-bpə̂n kɔ̌ɔng pûuak-kǎo mâi à-rɔ̀i tâo kɔ̌ɔng pûuak-rao"
-    ipa: "ʔɛp̚˦˥.pɤn˥˩ kʰɔːŋ˩˩˦ pʰua̯k̚˥˩.kʰaw˩˩˦ maj˥˩ ʔa˨˩.rɔj˨˩ tʰaw˥˩ kʰɔːŋ˩˩˦ pʰua̯k̚˥˩.raw˧"
-    pos: "phrase"
-    tags: ["grammar"]
-    words: ["แอปเปิล", "ของ", "พวกเขา", "ไม่", "อร่อย", "เท่า", "ของ", "พวกเรา"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/4558356" }
-    bases:
-      - { "word": "แอปเปิล", "ref": "th-0586" }
-      - { "word": "ของ", "ref": "th-0254" }
-      - { "word": "พวกเขา", "ref": "th-0050" }
-      - { "word": "ไม่", "ref": "th-0002" }
-      - { "word": "อร่อย", "ref": "th-0349" }
-      - { "word": "เท่า", "base": "เท่า", "reading": "tâo" }
-      - { "word": "พวกเรา", "ref": "th-0049" }
   - id: "th-8031"
     target: "ฉันด้วยเหมือนกัน"
     reading: "chǎn dûai mʉ̌ʉan-gan"
@@ -201,33 +197,34 @@ cards:
       - { "word": "ด้วย", "ref": "th-0220" }
       - { "word": "เหมือนกัน", "ref": "th-0236" }
   - id: "th-8032"
-    target: "รถคันนี้เหมือนใหม่"
-    reading: "rót kan níi mʉ̌ʉan mài"
-    ipa: "rot̚˦˥ kʰan˧ niː˦˥ mɯa̯n˩˩˦ maj˨˩"
+    target: "ฉันก็ไม่ยุ่งเหมือนกัน"
+    reading: "chǎn gɔ̂ mâi yûng mʉ̌ʉan-gan"
+    ipa: "tɕʰan˩˩˦ kɔʔ˥˩ maj˥˩ juŋ˥˩ mɯa̯n˩˩˦.kan˧"
     pos: "phrase"
     tags: ["grammar"]
-    words: ["รถ", "คัน", "นี้", "เหมือน", "ใหม่"]
+    words: ["ฉัน", "ก็", "ไม่", "ยุ่ง", "เหมือนกัน"]
     notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8703245" }
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8722732" }
     bases:
-      - { "word": "รถ", "ref": "th-0699" }
-      - { "word": "คัน", "ref": "th-0267" }
-      - { "word": "นี้", "ref": "th-0056" }
-      - { "word": "เหมือน", "base": "เหมือน", "reading": "mʉ̌ʉan" }
-      - { "word": "ใหม่", "ref": "th-0299" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ก็", "ref": "th-0233" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ยุ่ง", "ref": "th-5921" }
+      - { "word": "เหมือนกัน", "ref": "th-0236" }
   - id: "th-8033"
-    target: "พวกเขาเหมือนครอบครัว"
-    reading: "pûuak-kǎo mʉ̌ʉan krɔ̂ɔp-kruua"
-    ipa: "pʰua̯k̚˥˩.kʰaw˩˩˦ mɯa̯n˩˩˦ kʰrɔːp̚˥˩.kʰrua̯˧"
+    target: "พวกเรามีปัญหาเหมือนกัน"
+    reading: "pûuak-rao mii bpan-hǎa mʉ̌ʉan-gan"
+    ipa: "pʰua̯k̚˥˩.raw˧ miː˧ pan˧.haː˩˩˦ mɯa̯n˩˩˦.kan˧"
     pos: "phrase"
     tags: ["grammar"]
-    words: ["พวกเขา", "เหมือน", "ครอบครัว"]
+    words: ["พวกเรา", "มี", "ปัญหา", "เหมือนกัน"]
     notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7920756" }
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1791320" }
     bases:
-      - { "word": "พวกเขา", "ref": "th-0050" }
-      - { "word": "เหมือน", "base": "เหมือน", "reading": "mʉ̌ʉan" }
-      - { "word": "ครอบครัว", "ref": "th-0085" }
+      - { "word": "พวกเรา", "ref": "th-0049" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ปัญหา", "ref": "th-5965" }
+      - { "word": "เหมือนกัน", "ref": "th-0236" }
   - id: "th-8034"
     target: "คุณสายเกินไป"
     reading: "khun sǎai gəən-bpai"
