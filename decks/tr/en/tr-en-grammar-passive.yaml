@@ -1,0 +1,38 @@
+schema: 1
+id: "tr-en-grammar-passive"
+kind: "layer"
+core: "tr-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive: -il, -in"
+description: "Twenty-two everyday verbs with their passive verb and its third person past, from Wiktionary. Not yet checked by a Turkish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The passive: -il, -in"
+  slot_name: "form"
+  slots:
+    "derived": "the passive verb (to be done)"
+    "past": "the passive in the past, third person (it was done)"
+  entries:
+    "dinlemek": "to listen becomes dinlenmek: to be listened to"
+    "yapmak": "to do; to make becomes yapılmak: to be/become done or made"
+    "kullanmak": "to use becomes kullanılmak: to be/become used"
+    "vermek": "to give becomes verilmek: to be given"
+    "gormek": "to see becomes görülmek: to be seen"
+    "kesmek": "to cut becomes kesilmek: to be cut, etc."
+    "oynamak": "to play becomes oynanmak: to be played"
+    "acmak": "to open becomes açılmak: to be opened, etc."
+    "unutmak": "to forget becomes unutulmak: to be forgotten"
+    "satmak": "to sell becomes satılmak: to be sold"
+    "sormak": "to ask becomes sorulmak: to be asked"
+    "gostermek": "to show becomes gösterilmek: to be shown"
+    "cekmek": "to pull becomes çekilmek: to be pulled, drawn, etc."
+    "sevmek": "to love; to like becomes sevilmek: to be loved"
+    "soylemek": "to say; to tell becomes söylenmek: to be said, to be uttered"
+    "odemek": "to pay becomes ödenmek: to be paid"
+    "itmek": "to push becomes itilmek: to be pushed"
+    "hazirlamak": "to prepare becomes hazırlanmak"
+    "dusunmek": "to think becomes düşünülmek: to be thought"
+    "temizlemek": "to clean becomes temizlenmek"
+    "gondermek": "to send becomes gönderilmek"
+  notes: "The passive is made with an extension between the stem and the ending: -il (-ıl, -ul, -ül) after most consonants (yap-ıl-mak, ver-il-mek), and -n after a stem that ends in a vowel (hazırla-n-mak, temizle-n-mek); after a stem that ends in l the extension is -in. Wikipedia's page on Turkish grammar says a verbal root can be lengthened with certain extensions that show voice, and that dictionaries give the resulting forms because their meanings are not always clear; here each passive verb is a Wiktionary entry that says passive of the base verb. The subject of a passive verb is what the action happens to: Kapı açıldı, the door was opened. Sources: Wiktionary's conjugation tables of the verbs; Wikipedia, Turkish grammar."

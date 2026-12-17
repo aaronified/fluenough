@@ -1,0 +1,64 @@
+schema: 1
+id: "tr-grammar-vowel-harmony"
+part: "core"
+kind: "grammar"
+language: { code: "tr", iso639_3: "tur", name: "Turkish", script: "latin", tts: "tr-TR", icon: "T" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["plural", "locative", "my"]
+  entries:
+    - lemma: "araba"
+      key: "araba"
+      forms:
+        "plural": "arabalar"
+        "locative": "arabada"
+        "my": "arabam"
+    - lemma: "kız"
+      key: "kiz"
+      forms:
+        "plural": "kızlar"
+        "locative": "kızda"
+        "my": "kızım"
+    - lemma: "ev"
+      key: "ev"
+      forms:
+        "plural": "evler"
+        "locative": "evde"
+        "my": "evim"
+    - lemma: "şehir"
+      key: "sehir"
+      forms:
+        "plural": "şehirler"
+        "locative": "şehirde"
+        "my": "şehrim"
+    - lemma: "kol"
+      key: "kol"
+      forms:
+        "plural": "kollar"
+        "locative": "kolda"
+        "my": "kolum"
+    - lemma: "okul"
+      key: "okul"
+      forms:
+        "plural": "okullar"
+        "locative": "okulda"
+        "my": "okulum"
+    - lemma: "göz"
+      key: "goz"
+      forms:
+        "plural": "gözler"
+        "locative": "gözde"
+        "my": "gözüm"
+    - lemma: "gün"
+      key: "gun"
+      forms:
+        "plural": "günler"
+        "locative": "günde"
+        "my": "günüm"
+    - lemma: "kitap"
+      key: "kitap"
+      forms:
+        "plural": "kitaplar"
+        "locative": "kitapta"
+        "my": "kitabım"

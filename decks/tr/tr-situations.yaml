@@ -1,0 +1,86 @@
+# Turkish situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Turkish deck, so progress, audio and notes are the card's own.
+# Nothing is composed here: the phrases are the course's own phrasebook cards and the
+# words are vocabulary cards of its A1 theme decks (Wiktionary-sourced).
+# Fourteen sheets, English titles only; only words widely used in the scene are listed, and
+# the phrasebook has few phrases, so most sheets list a phrase or two and words.
+# Draft: the choice of cards needs a Turkish reviewer.
+schema: 1
+id: "tr-situations"
+name: "Turkish situations"
+kind: "situations"
+language: { code: "tr", iso639_3: "tur", name: "Turkish", script: "latin", tts: "tr-TR", icon: "T" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Turkish speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["tr-0023", "tr-0024"]
+    words: ["tr-0570", "tr-0580", "tr-0574", "tr-0575", "tr-0418", "tr-0579", "tr-0540", "tr-0346", "tr-0347", "tr-0551", "tr-0559", "tr-0557", "tr-0558"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["tr-0023", "tr-0024", "tr-0005"]
+    words: ["tr-0528", "tr-0539", "tr-0540", "tr-0541", "tr-0542", "tr-0543", "tr-0544", "tr-0545", "tr-0546", "tr-0550", "tr-0549", "tr-0534", "tr-0535", "tr-0532", "tr-0529", "tr-0638", "tr-0637"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["tr-0024", "tr-0030", "tr-0005"]
+    words: ["tr-0508", "tr-0509", "tr-0510", "tr-0419", "tr-0511", "tr-0512", "tr-0513", "tr-0514", "tr-0515", "tr-0008", "tr-0458", "tr-0459", "tr-0456", "tr-0471", "tr-0472", "tr-0466", "tr-0468"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The doctor" }
+    phrases: ["tr-0025"]
+    words: ["tr-0411", "tr-0412", "tr-0626", "tr-0627", "tr-0437", "tr-0607", "tr-0583", "tr-0600", "tr-0606", "tr-0590", "tr-0436", "tr-0605", "tr-0594", "tr-0602"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions" }
+    phrases: ["tr-0026"]
+    words: ["tr-0551", "tr-0552", "tr-0553", "tr-0346", "tr-0347", "tr-0554", "tr-0555", "tr-0556", "tr-0557", "tr-0558", "tr-0559", "tr-0560", "tr-0561", "tr-0562", "tr-0350", "tr-0351", "tr-0033"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and metro" }
+    phrases: ["tr-0023"]
+    words: ["tr-0565", "tr-0576", "tr-0574", "tr-0571", "tr-0575", "tr-0580", "tr-0581", "tr-0304"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "The hotel" }
+    phrases: ["tr-0005", "tr-0004"]
+    words: ["tr-0630", "tr-0687", "tr-0661", "tr-0676", "tr-0679", "tr-0690", "tr-0691", "tr-0682", "tr-0683", "tr-0540", "tr-0545"]
+  - id: "post"
+    icon: "post"
+    title: { en: "The post office" }
+    phrases: ["tr-0023"]
+    words: ["tr-0629", "tr-0427", "tr-0668", "tr-0669", "tr-0670", "tr-0536", "tr-0127"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "The bank" }
+    phrases: ["tr-0023"]
+    words: ["tr-0628", "tr-0540", "tr-0542", "tr-0543", "tr-0541", "tr-0438", "tr-0127"]
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings" }
+    phrases: ["tr-0011", "tr-0012", "tr-0013", "tr-0014", "tr-0015", "tr-0028", "tr-0029", "tr-0016", "tr-0017"]
+    words: ["tr-0003", "tr-0001", "tr-0002", "tr-0005", "tr-0004"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["tr-0025"]
+    words: ["tr-0414", "tr-0411", "tr-0626", "tr-0627", "tr-0128", "tr-0129", "tr-0127"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["tr-0021", "tr-0022"]
+    words: ["tr-0625", "tr-0133", "tr-0413", "tr-0655", "tr-0656", "tr-0657", "tr-0658", "tr-0659", "tr-0660", "tr-0651", "tr-0634", "tr-0662"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["tr-0020", "tr-0018"]
+    words: ["tr-0407", "tr-0409", "tr-0410", "tr-0439", "tr-0440", "tr-0441", "tr-0442", "tr-0443", "tr-0438", "tr-0408", "tr-0428", "tr-0417"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["tr-0023", "tr-0024"]
+    words: ["tr-0577", "tr-0566", "tr-0676", "tr-0574", "tr-0564", "tr-0565", "tr-0567", "tr-0578", "tr-0581", "tr-0570", "tr-0555", "tr-0620"]
