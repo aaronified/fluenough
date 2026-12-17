@@ -1,0 +1,462 @@
+schema: 1
+id: "nl-geography"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Dutch entries (CC BY-SA 4.0), kaikki.org dump of 2026-12-17; word ranking by OpenSubtitles 2018 frequency (hermitdave FrequencyWords)"
+theme: "geography"
+tags: ["unreviewed"]
+cards:
+  - id: "nl-5807"
+    target: "west"
+    ipa: "ʋɛst"
+    phonetic: "[ʋɛst]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["geography"]
+    bases: "self"
+  - id: "nl-5808"
+    target: "noord"
+    ipa: "noːrt"
+    phonetic: "[nʊːrt]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["geography"]
+    bases: "self"
+  - id: "nl-5809"
+    target: "zuid"
+    ipa: "zœyt"
+    phonetic: "[zœʏt]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["geography"]
+    bases: "self"
+  - id: "nl-5810"
+    target: "oost"
+    ipa: "oːst"
+    phonetic: "[oʊst]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["geography"]
+    bases: "self"
+  - id: "nl-5811"
+    target: "provincie"
+    ipa: "proːˈvɪnsi"
+    phonetic: "[proːˈvɪnsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "provinciën" }]
+  - id: "nl-5812"
+    target: "zuidoost"
+    ipa: "ˈzœydoːst"
+    phonetic: "[ˈzœʏdoːst]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["geography"]
+    bases: "self"
+  - id: "nl-5813"
+    target: "noordwest"
+    ipa: "ˈnoːrdʋəst"
+    phonetic: "[ˈnʊːrdʋəst]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["geography"]
+    bases: "self"
+  - id: "nl-5814"
+    target: "zuidwest"
+    ipa: "ˈzœydʋəst"
+    phonetic: "[ˈzœʏdʋəst]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["geography"]
+    bases: "self"
+  - id: "nl-5815"
+    target: "noordoost"
+    ipa: "ˈnoːrdoːst"
+    phonetic: "[ˈnʊːrdoːst]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["geography"]
+    bases: "self"
+  - id: "nl-5816"
+    target: "breedtegraad"
+    ipa: "ˈbreːtəɣraːt"
+    phonetic: "[ˈbreɪtəɣraːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "breedtegraden" }]
+  - id: "nl-5817"
+    target: "lengtegraad"
+    ipa: "ˈlɛŋtəɣraːt"
+    phonetic: "[ˈlɛŋtəɣraːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lengtegraden" }]
+  - id: "nl-5818"
+    target: "geografie"
+    ipa: "ˌɣeːoːɣraːˈfi"
+    phonetic: "[ˌɣeːoːɣraːˈfi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geografieën" }]
+  - id: "nl-5819"
+    target: "toendra"
+    ipa: "ˈtundraː"
+    phonetic: "[ˈtundraː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "toendra's" }]
+  - id: "nl-5820"
+    target: "gebied"
+    ipa: "ɣəˈbit"
+    phonetic: "[ɣəˈbit]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gebieden" }]
+  - id: "nl-5821"
+    target: "volk"
+    ipa: "vɔlk"
+    phonetic: "[vɔlˤk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "volken" }]
+  - id: "nl-5822"
+    target: "noorden"
+    ipa: "ˈnoːrdən"
+    phonetic: "[ˈnʊːrdən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5823"
+    target: "westen"
+    ipa: "ˈʋɛstən"
+    phonetic: "[ˈʋɛstən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5824"
+    target: "zuiden"
+    ipa: "ˈzœydən"
+    phonetic: "[ˈzœʏdən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5825"
+    target: "oosten"
+    ipa: "ˈoːstən"
+    phonetic: "[ˈoʊstən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5826"
+    target: "woestijn"
+    ipa: "ʋuˈstɛin"
+    phonetic: "[ʋuˈstɛɪn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "woestijnen" }]
+  - id: "nl-5827"
+    target: "natie"
+    ipa: "ˈnaːtsi"
+    phonetic: "[ˈnaːtsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "naties" }]
+  - id: "nl-5828"
+    target: "regio"
+    ipa: "ˈreːɣioː"
+    phonetic: "[ˈreɪɣioː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "regio's" }]
+  - id: "nl-5829"
+    target: "platteland"
+    ipa: "ˌplɑtəˈlɑnt"
+    phonetic: "[ˌplɑtəˈlɑnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "plattelanden" }]
+  - id: "nl-5830"
+    target: "kolonie"
+    ipa: "koːˈloːni"
+    phonetic: "[koːˈloʊni]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kolonies" }]
+  - id: "nl-5831"
+    target: "grondgebied"
+    ipa: "ˈɣrɔntɣəbit"
+    phonetic: "[ˈɣrɔntɣəbit]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "grondgebieden" }]
+  - id: "nl-5832"
+    target: "territorium"
+    ipa: "tɛrɪˈtoːriʏm"
+    phonetic: "[tɛrɪˈtʊːriʏm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "territoria" }]
+  - id: "nl-5833"
+    target: "noordpool"
+    ipa: "ˈnoːrtpoːl"
+    phonetic: "[ˈnʊːrtpoːlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "noordpolen" }]
+  - id: "nl-5834"
+    target: "zuidpool"
+    ipa: "ˈzœytpoːl"
+    phonetic: "[ˈzœʏtpoːlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zuidpolen" }]
+  - id: "nl-5835"
+    target: "oostkust"
+    ipa: "ˈoːstkʏst"
+    phonetic: "[ˈoʊstkʏst]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "oostkusten" }]
+  - id: "nl-5836"
+    target: "westkust"
+    ipa: "ˈʋɛstkʏst"
+    phonetic: "[ˈʋɛstkʏst]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "westkusten" }]
+  - id: "nl-5837"
+    target: "kaap"
+    ipa: "kaːp"
+    phonetic: "[kaːp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kapen" }]
+  - id: "nl-5838"
+    target: "binnenstad"
+    ipa: "ˈbɪnənstɑt"
+    phonetic: "[ˈbɪnənstɑt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "binnensteden" }]
+  - id: "nl-5839"
+    target: "geboorteland"
+    ipa: "ɣəˈboːrtəlɑnt"
+    phonetic: "[ɣəˈbʊːrtəlɑnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geboortelanden" }]
+  - id: "nl-5840"
+    target: "voorstad"
+    ipa: "ˈvoːrstɑt"
+    phonetic: "[ˈvʊːrstɑt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "voorsteden" }]
+  - id: "nl-5841"
+    target: "continent"
+    ipa: "kɔntiˈnɛnt"
+    phonetic: "[kɔntiˈnɛnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "continenten" }]
+  - id: "nl-5842"
+    target: "halfrond"
+    ipa: "ˈɦɑlfrɔnt"
+    phonetic: "[ˈɦɑlˤfrɔnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "halfronden" }]
+  - id: "nl-5843"
+    target: "geologie"
+    ipa: "ˌɣeːoːloːˈɣi"
+    phonetic: "[ˌɣeːoːloːˈɣi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geologieën" }]
+  - id: "nl-5844"
+    target: "binnenlands"
+    ipa: "ˈbɪnənlɑnts"
+    phonetic: "[ˈbɪnənlɑnts]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["geography"]
+    bases: "self"
+  - id: "nl-5845"
+    target: "thuisland"
+    ipa: "ˈtœyslɑnt"
+    phonetic: "[ˈtœʏslɑnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "thuislanden" }]
+  - id: "nl-5846"
+    target: "staatsburger"
+    ipa: "ˈstaːtsbʏrɣər"
+    phonetic: "[ˈstaːtsbʏrɣər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "staatsburgers" }]
+  - id: "nl-5847"
+    target: "verblijfsvergunning"
+    ipa: "vərˈblɛifsvərɣʏnɪŋ"
+    phonetic: "[vərˈblɛɪfsvərɣʏnɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verblijfsvergunningen" }]
+  - id: "nl-5848"
+    target: "visum"
+    ipa: "ˈvizʏm"
+    phonetic: "[ˈvizʏm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "visa" }]
+  - id: "nl-5849"
+    target: "wereldbevolking"
+    ipa: "ˈʋeːrəltbəvɔlkɪŋ"
+    phonetic: "[ˈʋɪːrəlˤtbəvɔlˤkɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5850"
+    target: "streek"
+    ipa: "streːk"
+    phonetic: "[streɪk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "streken" }]

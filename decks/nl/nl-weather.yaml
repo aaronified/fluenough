@@ -1,0 +1,381 @@
+schema: 1
+id: "nl-weather"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Dutch entries (CC BY-SA 4.0), kaikki.org dump of 2026-12-17; word ranking by OpenSubtitles 2018 frequency (hermitdave FrequencyWords)"
+theme: "weather"
+tags: ["unreviewed"]
+cards:
+  - id: "nl-5012"
+    target: "wind"
+    ipa: "ʋɪnt"
+    phonetic: "[ʋɪnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winden" }]
+  - id: "nl-5013"
+    target: "storm"
+    ipa: "stɔrm"
+    phonetic: "[stɔrm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "stormen" }]
+  - id: "nl-5014"
+    target: "bliksem"
+    ipa: "ˈblɪksəm"
+    phonetic: "[ˈblɪksəm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bliksems" }]
+  - id: "nl-5015"
+    target: "wolk"
+    ipa: "ʋɔlk"
+    phonetic: "[ʋɔlˤk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wolken" }]
+  - id: "nl-5016"
+    target: "rijp"
+    ipa: "rɛip"
+    phonetic: "[rɛɪp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5017"
+    target: "tornado"
+    ipa: "ˈtɔrnaːdoː"
+    phonetic: "[ˈtɔrnaːdoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tornado's" }]
+  - id: "nl-5018"
+    target: "regenboog"
+    ipa: "ˈreːɣənboːx"
+    phonetic: "[ˈreɪɣəmboːx]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "regenbogen" }]
+  - id: "nl-5019"
+    target: "zomers"
+    ipa: "ˈzoːmərs"
+    phonetic: "[ˈzoʊmərs]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5020"
+    target: "nevel"
+    ipa: "ˈneːvəl"
+    phonetic: "[ˈneɪvəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "nevelen" }]
+  - id: "nl-5021"
+    target: "sneeuwstorm"
+    ipa: "ˈsneːustɔrm"
+    phonetic: "[ˈsneːustɔrm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sneeuwstormen" }]
+  - id: "nl-5022"
+    target: "zonnig"
+    ipa: "ˈzɔnəx"
+    phonetic: "[ˈzɔnəx]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5023"
+    target: "winderig"
+    ipa: "ˈʋɪndərəx"
+    phonetic: "[ˈʋɪndərəx]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5024"
+    target: "luchtdruk"
+    ipa: "ˈlʏxtdrʏk"
+    phonetic: "[ˈlʏxtdrʏk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "luchtdrukken" }]
+  - id: "nl-5025"
+    target: "bewolkt"
+    ipa: "bəˈʋɔlkt"
+    phonetic: "[bəˈʋɔlˤkt]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5026"
+    target: "hittegolf"
+    ipa: "ˈɦɪtəɣɔlf"
+    phonetic: "[ˈɦɪtəɣɔlˤf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hittegolven" }]
+  - id: "nl-5027"
+    target: "mistig"
+    ipa: "ˈmɪstəx"
+    phonetic: "[ˈmɪstəx]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5028"
+    target: "neerslag"
+    ipa: "ˈneːrslɑx"
+    phonetic: "[ˈnɪːrslɑx]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "neerslagen" }]
+  - id: "nl-5029"
+    target: "onstuimig"
+    ipa: "ɔnˈstœyməx"
+    phonetic: "[ɔnˈstœʏməx]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5030"
+    target: "bries"
+    ipa: "bris"
+    phonetic: "[bris]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "briezen" }]
+  - id: "nl-5031"
+    target: "zon"
+    ipa: "zɔn"
+    phonetic: "[zɔn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "zonnen" }]
+  - id: "nl-5032"
+    target: "mist"
+    ipa: "mɪst"
+    phonetic: "[mɪst]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "misten" }]
+  - id: "nl-5033"
+    target: "donder"
+    ipa: "ˈdɔndər"
+    phonetic: "[ˈdɔndər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5034"
+    target: "regen"
+    ipa: "ˈreːɣən"
+    phonetic: "[ˈreɪɣən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "regens" }]
+  - id: "nl-5035"
+    target: "sneeuw"
+    ipa: "sneːu"
+    phonetic: "[sneːu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5036"
+    target: "temperatuur"
+    ipa: "tɛmpəraːˈtyːr"
+    phonetic: "[tɛmpəraːˈtyːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "temperaturen" }]
+  - id: "nl-5037"
+    target: "kou"
+    ipa: "kɑu"
+    phonetic: "[kɑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5038"
+    target: "koel"
+    ipa: "kul"
+    phonetic: "[kulˤ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5039"
+    target: "ijskoud"
+    ipa: "ɛisˈkɑut"
+    phonetic: "[ɛɪsˈkɑʊt]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5040"
+    target: "regenen"
+    ipa: "ˈreːɣənən"
+    phonetic: "[ˈreɪɣənən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5041"
+    target: "klimaat"
+    ipa: "kliˈmaːt"
+    phonetic: "[kliˈmaːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "klimaten" }]
+  - id: "nl-5042"
+    target: "tropisch"
+    ipa: "ˈtroːpis"
+    phonetic: "[ˈtroʊpis]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5043"
+    target: "hagel"
+    ipa: "ˈɦaːɣəl"
+    phonetic: "[ˈɦaːɣəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5044"
+    target: "sneeuwen"
+    ipa: "ˈsneːuən"
+    phonetic: "[ˈsneːuən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5045"
+    target: "ontdooien"
+    ipa: "ɔntˈdoːiən"
+    phonetic: "[ɔntˈdoːiən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5046"
+    target: "waas"
+    ipa: "ʋaːs"
+    phonetic: "[ʋaːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wazen" }]
+  - id: "nl-5047"
+    target: "misten"
+    ipa: "ˈmɪstən"
+    phonetic: "[ˈmɪstən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5048"
+    target: "bloedheet"
+    ipa: "blutˈɦeːt"
+    phonetic: "[blutˈɦeɪt]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    bases: "self"
+  - id: "nl-5049"
+    target: "atmosfeer"
+    ipa: "ˌɑtmɔˈsfeːr"
+    phonetic: "[ˌɑtmɔˈsfɪːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "atmosferen" }]
