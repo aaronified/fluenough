@@ -253,3 +253,16 @@ recommendations:
       - { id: "q2", prompt: { en: "Which school subject is the exam whose questions are stolen?" }, options: { en: ["Mathematics", "Chemistry", "History"] }, answer: 2 }
       - { id: "q3", prompt: { en: "Which cadet is called the Poet?" }, options: { en: ["Ricardo Arana", "Jaguar", "Alberto Fernández"] }, answer: 3 }
     tags: ["unreviewed"]
+  - id: "es-rec-mortadelo-y-filemon"
+    medium: "comic"
+    title: { text: "Mortadelo y Filemón" }
+    creator: ["es-francisco-ibanez"]
+    year: 1958
+    level: "A2"
+    wikidata: "Q1100856"
+    briefing: { en: "A Spanish slapstick comic series about two bumbling agents, the tall bald master of disguise Mortadelo and his shorter, bossy partner Filemón. It first appeared in 1958 in a children's comic magazine." }
+    questions:
+      - { id: "q1", prompt: { en: "In which magazine did the series first appear?" }, options: { en: ["TBO", "Pulgarcito", "Tío Vivo"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What spoof organisation do the two serve as secret agents of?" }, options: { en: ["The C.I.A.", "The K.G.B.", "The T.I.A."] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Who drew the series?" }, options: { en: ["Francisco Ibáñez", "Quino", "Joaquín Salvador Lavado"] }, answer: 1 }
+    tags: ["unreviewed"]
