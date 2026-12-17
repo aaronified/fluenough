@@ -1,0 +1,199 @@
+# Topics a learner of Finnish would search for: what each one is, and the decks that teach it (wiki/Plan-Deck-Kinds-And-Topics.md, D6). A topic holds no card text of its own.
+schema: 1
+kind: "topics"
+id: "fi-topics"
+language: "fi"
+license: "CC-BY-SA-4.0"
+topics:
+  - id: "fi-sounds-length"
+    name: { en: "Short and long sounds" }
+    summary: { en: "Pairs of words that differ only in the length of a vowel or a consonant, such as tuli (fire), tuuli (wind) and tulli (customs)." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["sound-differences"]
+  - id: "fi-noun-endings"
+    name: { en: "Noun endings" }
+    summary: { en: "The plural, genitive, partitive, essive and translative of a noun, and the stems that change before them (nainen, naise-)." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["suffix-logic"]
+  - id: "fi-vowel-harmony"
+    name: { en: "Vowel harmony" }
+    summary: { en: "Why talossa but kylässä: the endings with a or ä follow the vowels of the word." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["vowel-harmony"]
+  - id: "fi-present-tense"
+    name: { en: "Present tense" }
+    summary: { en: "I go, you go, she goes, in all six persons, for the verbs the course teaches." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["present-tense"]
+  - id: "fi-possessive-suffixes"
+    name: { en: "Whose it is: possessive suffixes" }
+    summary: { en: "taloni, talosi, talonsa, talomme, talonne: my, your, his or her, our and your house." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["possessive-suffixes"]
+  - id: "fi-consonant-gradation"
+    name: { en: "Consonant gradation" }
+    summary: { en: "kauppa but kaupan, katu but kadun, lukea but luen: a consonant that is strong in one form and weak in another." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["consonant-gradation"]
+  - id: "fi-local-cases"
+    name: { en: "Where, from where, to where: local cases" }
+    summary: { en: "The six cases for in, out of, into, on or at, from and onto, such as kaupassa, kaupasta, kauppaan, kaupalla, kaupalta, kaupalle." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["local-cases"]
+  - id: "fi-past-tense"
+    name: { en: "Past tense" }
+    summary: { en: "I went, you went, she went, in all six persons, for the verbs the course teaches." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["past-tense"]
+  - id: "fi-negation"
+    name: { en: "Saying no to a verb" }
+    summary: { en: "en mene, et mene, ei mene: the negative verb that carries the person, in the present and the past." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["negation"]
+  - id: "fi-commands"
+    name: { en: "Commands" }
+    summary: { en: "mene!, menkää!, menkäämme!, and the negative älä mene." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["imperative"]
+  - id: "fi-conditional"
+    name: { en: "Would: the conditional" }
+    summary: { en: "menisin, menisit, menisi, and the negative en menisi." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["conditional"]
+  - id: "fi-further-cases"
+    name: { en: "Essive, translative, abessive and instructive" }
+    summary: { en: "As a ..., becoming a ..., without a ..., and by means of ...." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["further-cases"]
+  - id: "fi-participles"
+    name: { en: "Participles" }
+    summary: { en: "menevä, mentävä, mennyt, menty and menemä: verb forms that describe a noun." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["participles"]
+  - id: "fi-subordinate-clauses"
+    name: { en: "Subordinate clauses" }
+    summary: { en: "Sentences with että, koska, kun, jos, vaikka, jotta and kunnes." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["subordinate-clauses"]
+  - id: "fi-passive"
+    name: { en: "The passive" }
+    summary: { en: "mennään, mentiin, mentäisiin: the form with no person, also used for we in speech." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["passive"]
+  - id: "fi-reported-speech"
+    name: { en: "Reported speech" }
+    summary: { en: "Hän sanoi, että ...: a clause after a verb of saying, asking or knowing." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["reported-speech"]
+  - id: "fi-family-words"
+    name: { en: "Family" }
+    summary: { en: "26 Finnish cards, for example äiti, isä, vanhempi, veli." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-family"]
+  - id: "fi-numbers-words"
+    name: { en: "Numbers" }
+    summary: { en: "34 Finnish cards, for example nolla, yksi, kaksi, kolme." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-numbers-1-20", "fi-numbers-big"]
+  - id: "fi-food-and-drink-words"
+    name: { en: "Food and drink" }
+    summary: { en: "63 Finnish cards, for example ruoka, aamiainen, lounas, päivällinen." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-food"]
+  - id: "fi-shopping-words-words"
+    name: { en: "Market and money" }
+    summary: { en: "16 Finnish cards, for example kauppa, tori, hinta, kassa." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-market"]
+  - id: "fi-body-words"
+    name: { en: "The body" }
+    summary: { en: "29 Finnish cards, for example pää, kasvot, silmä, korva." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-body"]
+  - id: "fi-home-words"
+    name: { en: "Home" }
+    summary: { en: "24 Finnish cards, for example keittiö, makuuhuone, kylpyhuone, olohuone." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-home"]
+  - id: "fi-clothes-and-colours-words"
+    name: { en: "Clothes and colours" }
+    summary: { en: "34 Finnish cards, for example vaate, takki, housut, paita." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-clothes"]
+  - id: "fi-animals-words"
+    name: { en: "Animals" }
+    summary: { en: "34 Finnish cards, for example eläin, koira, kissa, lintu." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-animals"]
+  - id: "fi-time-words"
+    name: { en: "Time: days, months and seasons" }
+    summary: { en: "28 Finnish cards, for example aika, tunti, minuutti, päivä." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-time"]
+  - id: "fi-places-words"
+    name: { en: "Places" }
+    summary: { en: "52 Finnish cards, for example koti, kaupunki, maa, kylä." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-places", "fi-location"]
+  - id: "fi-getting-around-words"
+    name: { en: "Getting around" }
+    summary: { en: "32 Finnish cards, for example auto, bussi, juna, lentokone." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-transport", "fi-directions"]
+  - id: "fi-work-words"
+    name: { en: "Work and professions" }
+    summary: { en: "26 Finnish cards, for example työ, työpaikka, toimisto, yritys." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-work"]
+  - id: "fi-describing-words"
+    name: { en: "Describing things and people" }
+    summary: { en: "69 Finnish cards, for example iso, suuri, pieni, uusi." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-describing"]
+  - id: "fi-everyday-verbs-words"
+    name: { en: "Everyday verbs" }
+    summary: { en: "87 Finnish cards, for example olla, tehdä, pitää, mennä." }
+    kind: "verbs"
+    level: "A1"
+    decks: ["fi-everyday-verbs", "fi-more-verbs"]
+  - id: "fi-pronouns-and-questions-words"
+    name: { en: "Pronouns and question words" }
+    summary: { en: "41 Finnish cards, for example hän, me, te, he." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-pronouns", "fi-questions"]
+  - id: "fi-about-me-words"
+    name: { en: "About me" }
+    summary: { en: "39 Finnish cards, for example nimi, ikä, kansalaisuus, osoite." }
+    kind: "words"
+    level: "A1"
+    decks: ["fi-about-me", "fi-first-words", "fi-phrasebook"]
