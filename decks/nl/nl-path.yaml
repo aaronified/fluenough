@@ -24,7 +24,7 @@ schema: 1
 kind: "path"
 id: "nl-path"
 language: "nl"
-description: "Dutch: the planned path to B1. Units to A1 written."
+description: "Dutch: the planned path to B1. Units to A1 written; the A2 and B1 word units are written from Wiktionary (grammar units planned)."
 genders: ["common", "n"]
 alphabet: []
 units:
@@ -223,22 +223,26 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Dutch on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "nl-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["nl-daily-life", "*"]
+    words: 12
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Dutch on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Dutch on the theme a day" } }
-  - planned: { id: "nl-weather", theme: "weather", words: 46 }
+  - decks: ["nl-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Dutch on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Dutch on the theme weather" } }
-  - planned: { id: "nl-calendar", theme: "calendar", words: 15 }
+  - decks: ["nl-calendar", "*"]
+    words: 20
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Dutch on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Dutch on the theme calendar" } }
-  - planned: { id: "nl-festivals", theme: "festivals", words: 41 }
+  - decks: ["nl-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Dutch on the theme festivals" } }
     reading_passages:
@@ -250,32 +254,38 @@ units:
       - { id: "grammar-modals-heard", text: { "en": "A short spoken passage in Dutch showing modal verbs" } }
     reading_passages:
       - { id: "grammar-modals-text", text: { "en": "A short written text in Dutch showing modal verbs" } }
-  - planned: { id: "nl-shopping", theme: "shopping", words: 57 }
+  - decks: ["nl-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Dutch on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Dutch on the theme shopping" } }
-  - planned: { id: "nl-illness", theme: "illness", words: 51 }
+  - decks: ["nl-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Dutch on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Dutch on the theme illness" } }
-  - planned: { id: "nl-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["nl-eating-out", "*"]
+    words: 26
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Dutch on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Dutch on the theme eating out" } }
-  - planned: { id: "nl-cooking", theme: "cooking", words: 51 }
+  - decks: ["nl-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Dutch on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Dutch on the theme cooking" } }
-  - planned: { id: "nl-help", theme: "help", words: 6 }
+  - decks: ["nl-help", "*"]
+    words: 10
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Dutch on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Dutch on the theme help" } }
-  - planned: { id: "nl-school", theme: "school", words: 57 }
+  - decks: ["nl-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Dutch on the theme school" } }
     reading_passages:
@@ -287,22 +297,26 @@ units:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Dutch showing perfect tense, simple past" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Dutch showing perfect tense, simple past" } }
-  - planned: { id: "nl-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["nl-hobbies", "*"]
+    words: 64
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Dutch on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Dutch on the theme hobbies" } }
-  - planned: { id: "nl-chores", theme: "chores", words: 46 }
+  - decks: ["nl-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Dutch on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Dutch on the theme chores" } }
-  - planned: { id: "nl-appearance", theme: "appearance", words: 56 }
+  - decks: ["nl-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Dutch on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Dutch on the theme appearance" } }
-  - planned: { id: "nl-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["nl-verbs-3", "*"]
+    words: 85
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Dutch on the theme more daily actions" } }
     reading_passages:
@@ -314,17 +328,20 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Dutch showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Dutch showing imperative" } }
-  - planned: { id: "nl-phone", theme: "phone", words: 46 }
+  - decks: ["nl-phone", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Dutch on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Dutch on the theme phone" } }
-  - planned: { id: "nl-journey", theme: "journey", words: 62 }
+  - decks: ["nl-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Dutch on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Dutch on the theme journey" } }
-  - planned: { id: "nl-nature", theme: "nature", words: 56 }
+  - decks: ["nl-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Dutch on the theme nature" } }
     reading_passages:
@@ -336,38 +353,45 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Dutch showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Dutch showing comparison" } }
-  - planned: { id: "nl-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["nl-adjectives-2", "*"]
+    words: 73
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Dutch on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Dutch on the theme describing a room" } }
-  - planned: { id: "nl-workplace", theme: "workplace", words: 51 }
+  - decks: ["nl-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Dutch on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Dutch on the theme workplace" } }
-  - planned: { id: "nl-geography", theme: "geography", words: 51 }
+  - decks: ["nl-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Dutch on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Dutch on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "nl-health", theme: "health", words: 62 }
+  - decks: ["nl-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Dutch on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Dutch on the theme health" } }
-  - planned: { id: "nl-feelings", theme: "feelings", words: 62 }
+  - decks: ["nl-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Dutch on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Dutch on the theme feelings" } }
-  - planned: { id: "nl-news", theme: "news", words: 62 }
+  - decks: ["nl-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Dutch on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Dutch on the theme news" } }
-  - planned: { id: "nl-opinions", theme: "opinions", words: 57 }
+  - decks: ["nl-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Dutch on the theme opinions" } }
     reading_passages:
@@ -379,22 +403,26 @@ units:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Dutch showing subordinate clause order" } }
     reading_passages:
       - { id: "grammar-subordinate-clauses-text", text: { "en": "A short written text in Dutch showing subordinate clause order" } }
-  - planned: { id: "nl-travel", theme: "travel", words: 62 }
+  - decks: ["nl-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Dutch on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Dutch on the theme travel" } }
-  - planned: { id: "nl-services", theme: "services", words: 51 }
+  - decks: ["nl-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Dutch on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Dutch on the theme services" } }
-  - planned: { id: "nl-government", theme: "government", words: 46 }
+  - decks: ["nl-government", "*"]
+    words: 52
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Dutch on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Dutch on the theme government" } }
-  - planned: { id: "nl-technology", theme: "technology", words: 56 }
+  - decks: ["nl-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Dutch on the theme technology" } }
     reading_passages:
@@ -406,17 +434,20 @@ units:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Dutch showing passive" } }
     reading_passages:
       - { id: "grammar-passive-text", text: { "en": "A short written text in Dutch showing passive" } }
-  - planned: { id: "nl-careers", theme: "careers", words: 56 }
+  - decks: ["nl-careers", "*"]
+    words: 82
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Dutch on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Dutch on the theme careers" } }
-  - planned: { id: "nl-environment", theme: "environment", words: 56 }
+  - decks: ["nl-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Dutch on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Dutch on the theme environment" } }
-  - planned: { id: "nl-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["nl-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Dutch on the theme agriculture" } }
     reading_passages:
@@ -428,22 +459,26 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Dutch showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Dutch showing relative clauses" } }
-  - planned: { id: "nl-cinema", theme: "cinema", words: 62 }
+  - decks: ["nl-cinema", "*"]
+    words: 62
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Dutch on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Dutch on the theme cinema" } }
-  - planned: { id: "nl-arts", theme: "arts", words: 51 }
+  - decks: ["nl-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Dutch on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Dutch on the theme arts" } }
-  - planned: { id: "nl-history", theme: "history", words: 51 }
+  - decks: ["nl-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Dutch on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Dutch on the theme history" } }
-  - planned: { id: "nl-weddings", theme: "weddings", words: 51 }
+  - decks: ["nl-weddings", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Dutch on the theme weddings" } }
     reading_passages:
@@ -455,22 +490,26 @@ units:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Dutch showing conditional clauses" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Dutch showing conditional clauses" } }
-  - planned: { id: "nl-sports", theme: "sports", words: 46 }
+  - decks: ["nl-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Dutch on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Dutch on the theme sports" } }
-  - planned: { id: "nl-relationships", theme: "relationships", words: 51 }
+  - decks: ["nl-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Dutch on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Dutch on the theme relationships" } }
-  - planned: { id: "nl-housing", theme: "housing", words: 46 }
+  - decks: ["nl-housing", "*"]
+    words: 57
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Dutch on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Dutch on the theme housing" } }
-  - planned: { id: "nl-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["nl-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Dutch on the theme emergencies" } }
     reading_passages:
@@ -482,17 +521,20 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Dutch showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Dutch showing reported speech" } }
-  - planned: { id: "nl-law", theme: "law", words: 41 }
+  - decks: ["nl-law", "*"]
+    words: 61
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Dutch on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Dutch on the theme law" } }
-  - planned: { id: "nl-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["nl-verbs-4", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Dutch on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Dutch on the theme story actions" } }
-  - planned: { id: "nl-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["nl-abstract-words", "*"]
+    words: 96
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Dutch on the theme ideas and values" } }
     reading_passages:
