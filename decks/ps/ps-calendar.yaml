@@ -1,0 +1,41 @@
+# Unit ps-calendar of the Pashto path: months and years. Words and meanings are the Pashto entries of English Wiktionary (CC BY-SA 4.0); no examples (none are sourced).
+# The ipa of every card is made by tools/transcribe.py (the ps engine) from the reading, never by hand. Southern (Kandahar) values; stress is the acute accent in the reading, left out where the entry printed none.
+schema: 1
+id: "ps-calendar"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", rtl: true, tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Pashto entries (CC BY-SA 4.0), kaikki.org dump of 2026-12-17"
+theme: "calendar"
+tags: ["unreviewed"]
+cards:
+  - id: "ps-5200"
+    target: "اهوړ"
+    reading: "ahúṛ"
+    ipa: "aˈhuɽ"
+    phonetic: "[äˈhuɽ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["calendar"]
+    bases: "self"
+  - id: "ps-5201"
+    target: "کالنی"
+    reading: "kālanay"
+    ipa: "kɑlanaj"
+    phonetic: "[kɑlänäj]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["calendar"]
+    bases: "self"
+  - id: "ps-5202"
+    target: "نوی کال"
+    reading: "nəway kāl"
+    ipa: "nəwaj kɑl"
+    phonetic: "[nəwäj kɑl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["calendar"]
+    bases: "self"
