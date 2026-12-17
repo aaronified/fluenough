@@ -1,0 +1,768 @@
+schema: 1
+id: "uk-situation-phrases"
+part: "core"
+kind: "vocab"
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #13256556, #6450179, #5770319, #1615832, #4920920, #578731, #5224771, #6479908, #495354, #6827675, #8076842, #6806816, #13183837, #8856712, #13422728, #6390130, #6736991, #6771194, #6132772, #493930, #472557, #467922, #5148973, #6911572, #6306709, #6963523, #490030, #6365752, #6481482, #10697252, #5653422, #6318750, #623508, #6804306, #511190, #1173459, #2703402, #1116366, #6283604, #5933951, #6742298, #6804499, #5739152, #7826051, #6900040, #7913658, #5655055, #8060902, #7561223, #8720933, #1603293, #5728368, #13180942, #7919317, #5778841, #6550807, #6151038, #7991526, #6489020, #6554690, #5953940, #6081656, #1103649, #6367405, #2085054, #1601362, #511019, #7132805, #6882060; English sentence ids #9770427, #2387428, #1849363, #436231, #2418, #6047, #464284, #4429993, #1719, #41784, #1655710, #3977184, #13183799, #1438546, #13362289, #4135152, #3550079, #6358256, #1907148, #1710, #367935, #1814, #404096, #19371, #2280312, #2245023, #1712, #64954, #436653, #456097, #436427, #282102, #321954, #4099322, #435128, #280394, #2530154, #38082, #6102428, #4577199, #35234, #544611, #638544, #364398, #3798934, #1130652, #272486, #6358346, #2860741, #1020024, #2026507, #437021, #35273, #2648130, #383819, #324546, #735080, #241036, #48623, #18432, #2246002, #138919, #1151432, #374827, #1126684, #1718, #19587, #1829639, #4397511. Usage notes: English Wiktionary (CC BY-SA)."
+tags: ["beginner", "situations", "unreviewed"]
+cards:
+  - id: "uk-9400"
+    target: "Викличте таксі."
+    reading: "Vyklychte taksi."
+    ipa: "ˈʋɪklɪtʃtɛ tɑkˈsʲi"
+    phonetic: "[ˈʋɪ̞kɫetʃt̪e t̪ɐkˈs̪ʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13256556" }
+    bases: [{ word: "Викличте", base: "викликати", reading: "vyklykaty" }, { word: "таксі", ref: "uk-2565" }]
+  - id: "uk-9401"
+    target: "Мені потрібне таксі."
+    reading: "Meni potribne taksi."
+    ipa: "mɛˈnʲi pɔtʲˈrʲibnɛ tɑkˈsʲi"
+    phonetic: "[meˈn̪ʲi potʲˈɾʲibn̪e t̪ɐkˈs̪ʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6450179" }
+    bases: [{ word: "Мені", ref: "uk-0103" }, { word: "потрібне", ref: "uk-1917" }, { word: "таксі", ref: "uk-2565" }]
+  - id: "uk-9402"
+    target: "Зупиніться тут."
+    reading: "Zupynitsia tut."
+    ipa: "zupɪˈnʲitʲsʲɑ tut"
+    phonetic: "[z̪ʊpeˈn̪ʲitʲs̪ʲɐ t̪ut̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5770319" }
+    bases: [{ word: "Зупиніться", base: "зупинитися", reading: "zupynytysia" }, { word: "тут", ref: "uk-0128" }]
+  - id: "uk-9403"
+    target: "Скільки я повинен заплатити?"
+    reading: "Skilky ya povynen zaplatyty?"
+    ipa: "ˈskʲilʲkɪ jɑ pɔˈʋɪnɛn zɑplɑˈtɪtɪ"
+    phonetic: "[ˈs̪kʲilʲke jɑ poˈʋɪ̞n̪en̪ z̪ɐpɫɐˈt̪ɪ̞t̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1615832" }
+    bases: [{ word: "Скільки", ref: "uk-1308" }, { word: "я", ref: "uk-0103" }, { word: "повинен", base: "повинен", reading: "povynen" }, { word: "заплатити", base: "заплатити", reading: "zaplatyty" }]
+  - id: "uk-9404"
+    target: "Скільки це коштує?"
+    reading: "Skilky tse koshtuie?"
+    ipa: "ˈskʲilʲkɪ tsɛ ˈkɔʃtujɛ"
+    phonetic: "[ˈs̪kʲilʲke t̪s̪ɛ ˈkɔʃt̪ʊje]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4920920" }
+    bases: [{ word: "Скільки", ref: "uk-1308" }, { word: "це", ref: "uk-1378" }, { word: "коштує", ref: "uk-2080" }]
+  - id: "uk-9405"
+    target: "Поверніть праворуч на перехресті."
+    reading: "Povernit pravoruch na perekhresti."
+    ipa: "pɔʋɛrʲˈnʲitʲ prɑˈʋɔrutʃ nɑ pɛrɛxˈrɛsʲtʲi"
+    phonetic: "[poʋeɾʲˈn̪ʲitʲ pɾɐˈʋɔɾʊtʃ n̪ɑ peɾexˈɾɛs̪ʲtʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/578731" }
+    bases: [{ word: "Поверніть", base: "повернути", reading: "povernuty" }, { word: "праворуч", ref: "uk-2491" }, { word: "на", ref: "uk-2003" }, { word: "перехресті", ref: "uk-2494" }]
+  - id: "uk-9406"
+    target: "Поверніть ліворуч."
+    reading: "Povernit livoruch."
+    ipa: "pɔʋɛrʲˈnʲitʲ lʲiˈʋɔrutʃ"
+    phonetic: "[poʋeɾʲˈn̪ʲitʲ lʲiˈʋɔɾʊtʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5224771" }
+    bases: [{ word: "Поверніть", base: "повернути", reading: "povernuty" }, { word: "ліворуч", ref: "uk-2490" }]
+  - id: "uk-9407"
+    target: "Скільки коштує сорочка?"
+    reading: "Skilky koshtuie sorochka?"
+    ipa: "ˈskʲilʲkɪ ˈkɔʃtujɛ sɔˈrɔtʃkɑ"
+    phonetic: "[ˈs̪kʲilʲke ˈkɔʃt̪ʊje s̪oˈɾɔtʃkɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6479908" }
+    bases: [{ word: "Скільки", ref: "uk-1308" }, { word: "коштує", ref: "uk-2080" }, { word: "сорочка", ref: "uk-2910" }]
+  - id: "uk-9408"
+    target: "Це занадто дорого!"
+    reading: "Tse zanadto doroho!"
+    ipa: "tsɛ zɑˈnɑdtɔ ˈdɔrɔɦɔ"
+    phonetic: "[t̪s̪ɛ z̪ɐˈn̪ɑd̪t̪o ˈd̪ɔɾoɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/495354" }
+    bases: [{ word: "Це", ref: "uk-1378" }, { word: "занадто", ref: "uk-1738" }, { word: "дорого", ref: "uk-1757" }]
+  - id: "uk-9409"
+    target: "Можна мені це примірити?"
+    reading: "Mozhna meni tse prymiryty?"
+    ipa: "ˈmɔʒnɑ mɛˈnʲi tsɛ prɪˈmirɪtɪ"
+    phonetic: "[ˈmɔʒn̪ɐ meˈn̪ʲi t̪s̪ɛ pɾeˈmiɾet̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6827675" }
+    bases: [{ word: "Можна", base: "можна", reading: "mozhna" }, { word: "мені", ref: "uk-0103" }, { word: "це", ref: "uk-1378" }, { word: "примірити", base: "примірити", reading: "prymiryty" }]
+  - id: "uk-9410"
+    target: "Який у вас розмір?"
+    reading: "Yakyi u vas rozmir?"
+    ipa: "jɑˈkɪj u ʋɑs ˈrɔzmir"
+    phonetic: "[jɐˈkɪ̞j u ʋɑs̪ ˈɾɔz̪miɾ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8076842" }
+    bases: [{ word: "Який", ref: "uk-1301" }, { word: "у", ref: "uk-2001" }, { word: "вас", ref: "uk-1370" }, { word: "розмір", base: "розмір", reading: "rozmir" }]
+  - id: "uk-9411"
+    target: "Котрий дешевший?"
+    reading: "Kotryi deshevshyi?"
+    ipa: "kɔtˈrɪj dɛˈʃɛʋʃɪj"
+    phonetic: "[kot̪ˈɾɪ̞j d̪eˈʃɛwʃej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6806816" }
+    bases: [{ word: "Котрий", base: "котрий", reading: "kotryi" }, { word: "дешевший", ref: "uk-1881" }]
+  - id: "uk-9412"
+    target: "Я заплачу готівкою."
+    reading: "Ya zaplachu hotivkoiu."
+    ipa: "jɑ zɑplɑˈtʃu ɦɔˈtʲiʋkɔju"
+    phonetic: "[jɑ z̪ɐpɫɐˈtʃu ɦoˈtʲiwkojʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13183837" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "заплачу", base: "заплатити", reading: "zaplatyty" }, { word: "готівкою", ref: "uk-2425" }]
+  - id: "uk-9413"
+    target: "Де найближчий магазин?"
+    reading: "De naiblyzhchyi mahazyn?"
+    ipa: "dɛ nɑjbˈlɪʒtʃɪj mɑɦɑˈzɪn"
+    phonetic: "[d̪ɛ n̪ɐjbˈɫɪ̞ʒtʃej mɐɦɐˈz̪ɪ̞n̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8856712" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "найближчий", base: "близький", reading: "blyzkyi" }, { word: "магазин", ref: "uk-2365" }]
+  - id: "uk-9414"
+    target: "Чек?"
+    reading: "Chek?"
+    ipa: "tʃɛk"
+    phonetic: "[tʃɛk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13422728" }
+    bases: [{ word: "Чек", base: "чек", reading: "chek" }]
+  - id: "uk-9415"
+    target: "Можна нам меню, будь ласка?"
+    reading: "Mozhna nam meniu, bud laska?"
+    ipa: "ˈmɔʒnɑ nɑm mɛˈnʲu budʲ ˈlɑskɑ"
+    phonetic: "[ˈmɔʒn̪ɐ n̪ɑm meˈn̪ʲu bud̪ʲ ˈɫɑs̪kɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6390130" }
+    bases: [{ word: "Можна", base: "можна", reading: "mozhna" }, { word: "нам", ref: "uk-0107" }, { word: "меню", base: "меню", reading: "meniu" }, { word: "будь", ref: "uk-0640" }, { word: "ласка", base: "ласка", reading: "laska" }]
+  - id: "uk-9416"
+    target: "У вас є меню англійською?"
+    reading: "U vas ye meniu anhliiskoiu?"
+    ipa: "u ʋɑs jɛ mɛˈnʲu ɑnɦˈlʲijsʲkɔju"
+    phonetic: "[u ʋɑs̪ jɛ meˈn̪ʲu ɐn̪ɦˈlʲijs̪ʲkojʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6736991" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "вас", ref: "uk-1370" }, { word: "є", ref: "uk-0641" }, { word: "меню", base: "меню", reading: "meniu" }, { word: "англійською", base: "англійська", reading: "anhliiska" }]
+  - id: "uk-9417"
+    target: "Де можна поїсти?"
+    reading: "De mozhna poisty?"
+    ipa: "dɛ ˈmɔʒnɑ pɔˈjistɪ"
+    phonetic: "[d̪ɛ ˈmɔʒn̪ɐ poˈjis̪t̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6771194" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "можна", base: "можна", reading: "mozhna" }, { word: "поїсти", base: "поїсти", reading: "poisty" }]
+  - id: "uk-9418"
+    target: "Кави, будь ласка."
+    reading: "Kavy, bud laska."
+    ipa: "ˈkɑʋɪ budʲ ˈlɑskɑ"
+    phonetic: "[ˈkɑʋe bud̪ʲ ˈɫɑs̪kɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6132772" }
+    bases: [{ word: "Кави", ref: "uk-2340" }, { word: "будь", ref: "uk-0640" }, { word: "ласка", base: "ласка", reading: "laska" }]
+  - id: "uk-9419"
+    target: "Рахунок, будь ласка."
+    reading: "Rakhunok, bud laska."
+    ipa: "rɑˈxunɔk budʲ ˈlɑskɑ"
+    phonetic: "[ɾɐˈxun̪ok bud̪ʲ ˈɫɑs̪kɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/493930" }
+    bases: [{ word: "Рахунок", base: "рахунок", reading: "rakhunok" }, { word: "будь", ref: "uk-0640" }, { word: "ласка", base: "ласка", reading: "laska" }]
+  - id: "uk-9420"
+    target: "Я вегетаріанець."
+    reading: "Ya vehetarianets."
+    ipa: "jɑ ʋɛɦɛtɑrʲiˈɑnɛtsʲ"
+    phonetic: "[jɑ ʋeɦet̪ɐɾʲiˈɑn̪et̪s̪ʲ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/472557" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "вегетаріанець", base: "вегетаріанець", reading: "vehetarianets" }]
+  - id: "uk-9421"
+    target: "Я хочу пити."
+    reading: "Ya khochu pyty."
+    ipa: "jɑ ˈxɔtʃu ˈpɪtɪ"
+    phonetic: "[jɑ ˈxɔtʃʊ ˈpɪ̞t̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/467922" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "хочу", ref: "uk-1670" }, { word: "пити", ref: "uk-1652" }]
+  - id: "uk-9422"
+    target: "Я хочу їсти."
+    reading: "Ya khochu yisty."
+    ipa: "jɑ ˈxɔtʃu ˈjistɪ"
+    phonetic: "[jɑ ˈxɔtʃʊ ˈjis̪t̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5148973" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "хочу", ref: "uk-1670" }, { word: "їсти", ref: "uk-1651" }]
+  - id: "uk-9423"
+    target: "У мене алергія на рибу."
+    reading: "U mene alerhiia na rybu."
+    ipa: "u mɛˈnɛ ɑlɛrˈɦʲijɑ nɑ ˈrɪbu"
+    phonetic: "[u meˈn̪ɛ ɐɫeɾˈɦʲijɐ n̪ɑ ˈɾɪ̞bʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6911572" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "мене", ref: "uk-0103" }, { word: "алергія", base: "алергія", reading: "alerhiia" }, { word: "на", ref: "uk-2003" }, { word: "рибу", ref: "uk-2293" }]
+  - id: "uk-9424"
+    target: "Мені потрібен лікар."
+    reading: "Meni potriben likar."
+    ipa: "mɛˈnʲi pɔtʲˈrʲibɛn ˈlʲikɑr"
+    phonetic: "[meˈn̪ʲi potʲˈɾʲiben̪ ˈlʲikɐɾ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6306709" }
+    bases: [{ word: "Мені", ref: "uk-0103" }, { word: "потрібен", ref: "uk-1917" }, { word: "лікар", ref: "uk-2146" }]
+  - id: "uk-9425"
+    target: "Викличте лікаря."
+    reading: "Vyklychte likaria."
+    ipa: "ˈʋɪklɪtʃtɛ ˈlʲikɑrʲɑ"
+    phonetic: "[ˈʋɪ̞kɫetʃt̪e ˈlʲikɐɾʲɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6963523" }
+    bases: [{ word: "Викличте", base: "викликати", reading: "vyklykaty" }, { word: "лікаря", ref: "uk-2146" }]
+  - id: "uk-9426"
+    target: "У мене болить голова."
+    reading: "U mene bolyt holova."
+    ipa: "u mɛˈnɛ bɔˈlɪtʲ ɦɔlɔˈʋɑ"
+    phonetic: "[u meˈn̪ɛ boˈɫɪ̞tʲ ɦoɫoˈʋɑ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/490030" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "мене", ref: "uk-0103" }, { word: "болить", base: "боліти", reading: "bolity" }, { word: "голова", ref: "uk-2631" }]
+  - id: "uk-9427"
+    target: "У мене болить живіт."
+    reading: "U mene bolyt zhyvit."
+    ipa: "u mɛˈnɛ bɔˈlɪtʲ ʒɪˈʋit"
+    phonetic: "[u meˈn̪ɛ boˈɫɪ̞tʲ ʒeˈʋit̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6365752" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "мене", ref: "uk-0103" }, { word: "болить", base: "боліти", reading: "bolity" }, { word: "живіт", ref: "uk-2649" }]
+  - id: "uk-9428"
+    target: "У мене болить зуб."
+    reading: "U mene bolyt zub."
+    ipa: "u mɛˈnɛ bɔˈlɪtʲ zub"
+    phonetic: "[u meˈn̪ɛ boˈɫɪ̞tʲ z̪ub]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6481482" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "мене", ref: "uk-0103" }, { word: "болить", base: "боліти", reading: "bolity" }, { word: "зуб", ref: "uk-2638" }]
+  - id: "uk-9429"
+    target: "Мені боляче тут."
+    reading: "Meni boliache tut."
+    ipa: "mɛˈnʲi ˈbɔlʲɑtʃɛ tut"
+    phonetic: "[meˈn̪ʲi ˈbɔlʲɐtʃe t̪ut̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10697252" }
+    bases: [{ word: "Мені", ref: "uk-0103" }, { word: "боляче", base: "боляче", reading: "boliache" }, { word: "тут", ref: "uk-0128" }]
+  - id: "uk-9430"
+    target: "Я хворий."
+    reading: "Ya khvoryi."
+    ipa: "jɑ ˈxʋɔrɪj"
+    phonetic: "[jɑ ˈxʋɔɾej]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5653422" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "хворий", ref: "uk-1899" }]
+  - id: "uk-9431"
+    target: "У мене температура."
+    reading: "U mene temperatura."
+    ipa: "u mɛˈnɛ tɛmpɛrɑˈturɑ"
+    phonetic: "[u meˈn̪ɛ t̪empeɾɐˈt̪uɾɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6318750" }
+    bases: [{ word: "У", ref: "uk-2001" }, { word: "мене", ref: "uk-0103" }, { word: "температура", base: "температура", reading: "temperatura" }]
+  - id: "uk-9432"
+    target: "Я простудився."
+    reading: "Ya prostudyvsia."
+    ipa: "jɑ prɔstuˈdɪʋsʲɑ"
+    phonetic: "[jɑ pɾos̪t̪ʊˈd̪ɪ̞ws̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/623508" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "простудився", base: "простудитися", reading: "prostudytysia" }]
+  - id: "uk-9433"
+    target: "Де знаходиться аптека?"
+    reading: "De znakhodytsia apteka?"
+    ipa: "dɛ znɑˈxɔdɪtʲsʲɑ ɑpˈtɛkɑ"
+    phonetic: "[d̪ɛ z̪n̪ɐˈxɔd̪etʲs̪ʲɐ ɐpˈt̪ɛkɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6804306" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "знаходиться", base: "знаходитися", reading: "znakhodytysia" }, { word: "аптека", ref: "uk-2730" }]
+  - id: "uk-9434"
+    target: "Як я можу туди дістатися?"
+    reading: "Yak ya mozhu tudy distatysia?"
+    ipa: "jɑk jɑ ˈmɔʒu tuˈdɪ dʲisˈtɑtɪsʲɑ"
+    phonetic: "[jɑk jɑ ˈmɔʒʊ t̪ʊˈd̪ɪ̞ d̪ʲis̪ˈt̪ɑt̪es̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/511190" }
+    bases: [{ word: "Як", ref: "uk-1306" }, { word: "я", ref: "uk-0103" }, { word: "можу", ref: "uk-1671" }, { word: "туди", base: "туди", reading: "tudy" }, { word: "дістатися", base: "дістатися", reading: "distatysia" }]
+  - id: "uk-9435"
+    target: "Я загубився."
+    reading: "Ya zahubyvsia."
+    ipa: "jɑ zɑɦuˈbɪʋsʲɑ"
+    phonetic: "[jɑ z̪ɐɦʊˈbɪ̞ws̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1173459" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "загубився", base: "загубитися", reading: "zahubytysia" }]
+  - id: "uk-9436"
+    target: "Як далеко?"
+    reading: "Yak daleko?"
+    ipa: "jɑk dɑˈlɛkɔ"
+    phonetic: "[jɑk d̪ɐˈɫɛko]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2703402" }
+    bases: [{ word: "Як", ref: "uk-1306" }, { word: "далеко", ref: "uk-1765" }]
+  - id: "uk-9437"
+    target: "Де можна паркуватися?"
+    reading: "De mozhna parkuvatysia?"
+    ipa: "dɛ ˈmɔʒnɑ pɑrkuˈʋɑtɪsʲɑ"
+    phonetic: "[d̪ɛ ˈmɔʒn̪ɐ pɐɾkʊˈʋɑt̪es̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1116366" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "можна", base: "можна", reading: "mozhna" }, { word: "паркуватися", base: "паркуватися", reading: "parkuvatysia" }]
+  - id: "uk-9438"
+    target: "Перейдіть дорогу."
+    reading: "Pereidit dorohu."
+    ipa: "pɛrɛjˈdʲitʲ dɔˈrɔɦu"
+    phonetic: "[peɾejˈd̪ʲitʲ d̪oˈɾɔɦʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6283604" }
+    bases: [{ word: "Перейдіть", base: "перейти", reading: "pereity" }, { word: "дорогу", ref: "uk-2496" }]
+  - id: "uk-9439"
+    target: "Перепрошую, де метро?"
+    reading: "Pereproshuiu, de metro?"
+    ipa: "pɛrɛpˈrɔʃuju dɛ mɛtˈrɔ"
+    phonetic: "[peɾepˈɾɔʃʊjʊ d̪ɛ met̪ˈɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5933951" }
+    bases: [{ word: "Перепрошую", ref: "uk-0010" }, { word: "де", ref: "uk-1302" }, { word: "метро", ref: "uk-2562" }]
+  - id: "uk-9440"
+    target: "Де автобусна зупинка?"
+    reading: "De avtobusna zupynka?"
+    ipa: "dɛ ɑʋˈtɔbusnɑ zuˈpɪnkɑ"
+    phonetic: "[d̪ɛ ɐwˈt̪ɔbʊs̪n̪ɐ z̪ʊˈpɪ̞n̪kɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6742298" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "автобусна", base: "автобусний", reading: "avtobusnyi" }, { word: "зупинка", ref: "uk-2567" }]
+  - id: "uk-9441"
+    target: "Де знаходиться станція?"
+    reading: "De znakhodytsia stantsiia?"
+    ipa: "dɛ znɑˈxɔdɪtʲsʲɑ ˈstɑnʲtsʲijɑ"
+    phonetic: "[d̪ɛ z̪n̪ɐˈxɔd̪etʲs̪ʲɐ ˈs̪t̪ɑn̪ʲt̪s̪ʲijɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6804499" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "знаходиться", base: "знаходитися", reading: "znakhodytysia" }, { word: "станція", base: "станція", reading: "stantsiia" }]
+  - id: "uk-9442"
+    target: "Де залізничний вокзал?"
+    reading: "De zaliznychnyi vokzal?"
+    ipa: "dɛ zɑlʲizˈnɪtʃnɪj ʋɔɡˈzɑl"
+    phonetic: "[d̪ɛ z̪ɐlʲiz̪ˈn̪ɪ̞tʃn̪ej ʋoɡˈz̪ɑɫ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5739152" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "залізничний", base: "залізничний", reading: "zaliznychnyi" }, { word: "вокзал", base: "вокзал", reading: "vokzal" }]
+  - id: "uk-9443"
+    target: "Куди їде цей поїзд?"
+    reading: "Kudy yide tsei poizd?"
+    ipa: "kuˈdɪ ˈjidɛ tsɛj ˈpɔjizd"
+    phonetic: "[kʊˈd̪ɪ̞ ˈjid̪e t̪s̪ɛj ˈpɔjiz̪d̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7826051" }
+    bases: [{ word: "Куди", base: "куди", reading: "kudy" }, { word: "їде", ref: "uk-1664" }, { word: "цей", ref: "uk-1379" }, { word: "поїзд", ref: "uk-2563" }]
+  - id: "uk-9444"
+    target: "Автобус тут зупиняється?"
+    reading: "Avtobus tut zupyniaietsia?"
+    ipa: "ɑʋˈtɔbus tut zupɪˈnʲɑjɛtʲsʲɑ"
+    phonetic: "[ɐwˈt̪ɔbʊs̪ t̪ut̪ z̪ʊpeˈn̪ʲɑjetʲs̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6900040" }
+    bases: [{ word: "Автобус", ref: "uk-2560" }, { word: "тут", ref: "uk-0128" }, { word: "зупиняється", base: "зупинятися", reading: "zupyniatysia" }]
+  - id: "uk-9445"
+    target: "Яка наступна станція?"
+    reading: "Yaka nastupna stantsiia?"
+    ipa: "jɑˈkɑ nɑsˈtupnɑ ˈstɑnʲtsʲijɑ"
+    phonetic: "[jɐˈkɑ n̪ɐs̪ˈt̪upn̪ɐ ˈs̪t̪ɑn̪ʲt̪s̪ʲijɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7913658" }
+    bases: [{ word: "Яка", ref: "uk-1301" }, { word: "наступна", base: "наступний", reading: "nastupnyi" }, { word: "станція", base: "станція", reading: "stantsiia" }]
+  - id: "uk-9446"
+    target: "Квиток, будь ласка."
+    reading: "Kvytok, bud laska."
+    ipa: "kʋɪˈtɔk budʲ ˈlɑskɑ"
+    phonetic: "[kʋeˈt̪ɔk bud̪ʲ ˈɫɑs̪kɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5655055" }
+    bases: [{ word: "Квиток", ref: "uk-2568" }, { word: "будь", ref: "uk-0640" }, { word: "ласка", base: "ласка", reading: "laska" }]
+  - id: "uk-9447"
+    target: "Мені потрібен квиток."
+    reading: "Meni potriben kvytok."
+    ipa: "mɛˈnʲi pɔtʲˈrʲibɛn kʋɪˈtɔk"
+    phonetic: "[meˈn̪ʲi potʲˈɾʲiben̪ kʋeˈt̪ɔk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8060902" }
+    bases: [{ word: "Мені", ref: "uk-0103" }, { word: "потрібен", ref: "uk-1917" }, { word: "квиток", ref: "uk-2568" }]
+  - id: "uk-9448"
+    target: "Де мені виходити?"
+    reading: "De meni vykhodyty?"
+    ipa: "dɛ mɛˈnʲi ʋɪˈxɔdɪtɪ"
+    phonetic: "[d̪ɛ meˈn̪ʲi ʋeˈxɔd̪et̪e]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7561223" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "мені", ref: "uk-0103" }, { word: "виходити", base: "виходити", reading: "vykhodyty" }]
+  - id: "uk-9449"
+    target: "Я хочу забронювати номер."
+    reading: "Ya khochu zabroniuvaty nomer."
+    ipa: "jɑ ˈxɔtʃu zɑbrɔnʲuˈʋɑtɪ ˈnɔmɛr"
+    phonetic: "[jɑ ˈxɔtʃʊ z̪ɐbɾon̪ʲʊˈʋɑt̪e ˈn̪ɔmeɾ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8720933" }
+    bases: [{ word: "Я", ref: "uk-0103" }, { word: "хочу", ref: "uk-1670" }, { word: "забронювати", base: "забронювати", reading: "zabroniuvaty" }, { word: "номер", base: "номер", reading: "nomer" }]
+  - id: "uk-9450"
+    target: "Мені потрібний номер на двох."
+    reading: "Meni potribnyi nomer na dvokh."
+    ipa: "mɛˈnʲi pɔtʲˈrʲibnɪj ˈnɔmɛr nɑ dʋɔx"
+    phonetic: "[meˈn̪ʲi potʲˈɾʲibn̪ej ˈn̪ɔmeɾ n̪ɑ d̪ʋɔx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1603293" }
+    bases: [{ word: "Мені", ref: "uk-0103" }, { word: "потрібний", ref: "uk-1917" }, { word: "номер", base: "номер", reading: "nomer" }, { word: "на", ref: "uk-2003" }, { word: "двох", ref: "uk-0110" }]
+  - id: "uk-9451"
+    target: "Мені потрібна кімната на цю ніч."
+    reading: "Meni potribna kimnata na tsiu nich."
+    ipa: "mɛˈnʲi pɔtʲˈrʲibnɑ kʲimˈnɑtɑ nɑ tsʲu nʲitʃ"
+    phonetic: "[meˈn̪ʲi potʲˈɾʲibn̪ɐ kʲimˈn̪ɑt̪ɐ n̪ɑ t̪s̪ʲu n̪ʲitʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5728368" }
+    bases: [{ word: "Мені", ref: "uk-0103" }, { word: "потрібна", ref: "uk-1917" }, { word: "кімната", ref: "uk-2717" }, { word: "на", ref: "uk-2003" }, { word: "цю", ref: "uk-1379" }, { word: "ніч", ref: "uk-1935" }]
+  - id: "uk-9452"
+    target: "Паспорт, будь ласка."
+    reading: "Pasport, bud laska."
+    ipa: "ˈpɑspɔrt budʲ ˈlɑskɑ"
+    phonetic: "[ˈpɑs̪poɾt̪ bud̪ʲ ˈɫɑs̪kɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13180942" }
+    bases: [{ word: "Паспорт", base: "паспорт", reading: "pasport" }, { word: "будь", ref: "uk-0640" }, { word: "ласка", base: "ласка", reading: "laska" }]
+  - id: "uk-9453"
+    target: "Ось мій паспорт."
+    reading: "Os mii pasport."
+    ipa: "ɔsʲ mij ˈpɑspɔrt"
+    phonetic: "[ɔs̪ʲ mij ˈpɑs̪poɾt̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7919317" }
+    bases: [{ word: "Ось", ref: "uk-1767" }, { word: "мій", ref: "uk-1372" }, { word: "паспорт", base: "паспорт", reading: "pasport" }]
+  - id: "uk-9454"
+    target: "Тут є ліфт?"
+    reading: "Tut ye lift?"
+    ipa: "tut jɛ lʲift"
+    phonetic: "[t̪ut̪ jɛ lʲift̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5778841" }
+    bases: [{ word: "Тут", ref: "uk-0128" }, { word: "є", ref: "uk-0641" }, { word: "ліфт", ref: "uk-2859" }]
+  - id: "uk-9455"
+    target: "Де пошта?"
+    reading: "De poshta?"
+    ipa: "dɛ ˈpɔʃtɑ"
+    phonetic: "[d̪ɛ ˈpɔʃt̪ɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6550807" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "пошта", base: "пошта", reading: "poshta" }]
+  - id: "uk-9456"
+    target: "Мені потрібна марка."
+    reading: "Meni potribna marka."
+    ipa: "mɛˈnʲi pɔtʲˈrʲibnɑ ˈmɑrkɑ"
+    phonetic: "[meˈn̪ʲi potʲˈɾʲibn̪ɐ ˈmɑɾkɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6151038" }
+    bases: [{ word: "Мені", ref: "uk-0103" }, { word: "потрібна", ref: "uk-1917" }, { word: "марка", base: "марка", reading: "marka" }]
+  - id: "uk-9457"
+    target: "Авіапоштою, будь ласка."
+    reading: "Aviaposhtoiu, bud laska."
+    ipa: "ɑʋiɑˈpɔʃtɔju budʲ ˈlɑskɑ"
+    phonetic: "[ɐʋiɐˈpɔʃt̪ojʊ bud̪ʲ ˈɫɑs̪kɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7991526" }
+    bases: [{ word: "Авіапоштою", base: "авіапошта", reading: "aviaposhta" }, { word: "будь", ref: "uk-0640" }, { word: "ласка", base: "ласка", reading: "laska" }]
+  - id: "uk-9458"
+    target: "Де банк?"
+    reading: "De bank?"
+    ipa: "dɛ bɑnk"
+    phonetic: "[d̪ɛ bɑn̪k]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6489020" }
+    bases: [{ word: "Де", ref: "uk-1302" }, { word: "банк", ref: "uk-2731" }]
+  - id: "uk-9459"
+    target: "Банк працює?"
+    reading: "Bank pratsiuie?"
+    ipa: "bɑnk prɑˈtsʲujɛ"
+    phonetic: "[bɑn̪k pɾɐˈt̪s̪ʲuje]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6554690" }
+    bases: [{ word: "Банк", ref: "uk-2731" }, { word: "працює", ref: "uk-1584" }]
+  - id: "uk-9460"
+    target: "Мені потрібна готівка."
+    reading: "Meni potribna hotivka."
+    ipa: "mɛˈnʲi pɔtʲˈrʲibnɑ ɦɔˈtʲiʋkɑ"
+    phonetic: "[meˈn̪ʲi potʲˈɾʲibn̪ɐ ɦoˈtʲiwkɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5953940" }
+    bases: [{ word: "Мені", ref: "uk-0103" }, { word: "потрібна", ref: "uk-1917" }, { word: "готівка", ref: "uk-2425" }]
+  - id: "uk-9461"
+    target: "Ласкаво просимо."
+    reading: "Laskavo prosymo."
+    ipa: "lɑsˈkɑʋɔ ˈprɔsɪmɔ"
+    phonetic: "[ɫɐs̪ˈkɑʋo ˈpɾɔs̪emo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6081656" }
+    bases: [{ word: "Ласкаво", base: "ласкаво", reading: "laskavo" }, { word: "просимо", base: "просити", reading: "prosyty" }]
+  - id: "uk-9462"
+    target: "Побачимося."
+    reading: "Pobachymosia."
+    ipa: "pɔˈbɑtʃɪmɔsʲɑ"
+    phonetic: "[poˈbɑtʃemos̪ʲɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1103649" }
+    bases: [{ word: "Побачимося", base: "побачитися", reading: "pobachytysia" }]
+  - id: "uk-9463"
+    target: "Дякую вам."
+    reading: "Diakuiu vam."
+    ipa: "ˈdʲɑkuju ʋɑm"
+    phonetic: "[ˈd̪ʲɑkʊjʊ ʋɑm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6367405" }
+    bases: [{ word: "Дякую", ref: "uk-0007" }, { word: "вам", ref: "uk-1370" }]
+  - id: "uk-9464"
+    target: "Допоможіть мені!"
+    reading: "Dopomozhit meni!"
+    ipa: "dɔpɔmɔˈʒitʲ mɛˈnʲi"
+    phonetic: "[d̪opomoˈʒitʲ meˈn̪ʲi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2085054" }
+    bases: [{ word: "Допоможіть", base: "допомогти", reading: "dopomohty" }, { word: "мені", ref: "uk-0103" }]
+  - id: "uk-9465"
+    target: "Викличте поліцію!"
+    reading: "Vyklychte politsiiu!"
+    ipa: "ˈʋɪklɪtʃtɛ pɔˈlʲitsʲiju"
+    phonetic: "[ˈʋɪ̞kɫetʃt̪e poˈlʲit̪s̪ʲijʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1601362" }
+    bases: [{ word: "Викличте", base: "викликати", reading: "vyklykaty" }, { word: "поліцію", base: "поліція", reading: "politsiia" }]
+  - id: "uk-9466"
+    target: "Викличте швидку."
+    reading: "Vyklychte shvydku."
+    ipa: "ˈʋɪklɪtʃtɛ ʃʋɪdˈku"
+    phonetic: "[ˈʋɪ̞kɫetʃt̪e ʃʋed̪ˈku]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/511019" }
+    bases: [{ word: "Викличте", base: "викликати", reading: "vyklykaty" }, { word: "швидку", base: "швидка", reading: "shvydka" }]
+  - id: "uk-9467"
+    target: "Пожежа!"
+    reading: "Pozhezha!"
+    ipa: "pɔˈʒɛʒɑ"
+    phonetic: "[poˈʒɛʒɐ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7132805" }
+    bases: [{ word: "Пожежа", base: "пожежа", reading: "pozhezha" }]
+  - id: "uk-9468"
+    target: "Нас пограбували."
+    reading: "Nas pohrabuvaly."
+    ipa: "nɑs pɔɦrɑbuˈʋɑlɪ"
+    phonetic: "[n̪ɑs̪ poɦɾɐbʊˈʋɑɫe]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6882060" }
+    bases: [{ word: "Нас", ref: "uk-0107" }, { word: "пограбували", base: "пограбувати", reading: "pohrabuvaty" }]
