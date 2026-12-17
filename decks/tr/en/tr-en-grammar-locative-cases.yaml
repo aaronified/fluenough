@@ -1,0 +1,36 @@
+schema: 1
+id: "tr-en-grammar-locative-cases"
+kind: "layer"
+core: "tr-grammar-locative-cases"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The cases: to, in, from, of"
+description: "Everyday place nouns shown in all six cases, from the Wiktionary declension tables. Not yet checked by a Turkish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The cases: to, in, from, of"
+  slot_name: "case"
+  slots:
+    "nominative": "the plain noun"
+    "accusative": "accusative: the definite object (-i)"
+    "dative": "dative: to, towards (-e)"
+    "locative": "locative: at, in, on (-de)"
+    "ablative": "ablative: from (-den)"
+    "genitive": "genitive: of (-in)"
+  entries:
+    "ev": "house; home"
+    "okul": "school"
+    "sehir": "city"
+    "araba": "car"
+    "kitap": "book"
+    "park": "park"
+    "hastane": "hospital"
+    "market": "supermarket; grocery store"
+    "deniz": "sea"
+    "koy": "village"
+    "bahce": "garden"
+    "sokak": "street"
+    "otel": "hotel"
+    "muze": "museum"
+    "kapi": "door"
+  notes: "Turkish nouns have six cases, endings that do the work of English prepositions. Wikipedia's page on Turkish grammar describes them: the dative (-e, -a) shows the recipient or the place towards which an action is directed (eve, to the house); the locative (-de, -da, -te, -ta) says where (evde, at home); the ablative (-den, -dan, -ten, -tan) says whence (evden, from the house); the genitive (-in) shows the possessor; and the definite accusative (-i) marks a definite direct object. A noun ending in a vowel puts a buffer y before the dative and accusative (arabaya, arabayı), and the genitive takes -n (arabanın). Case endings follow vowel harmony. Sources: Wiktionary's declension tables of the nouns; Wikipedia, Turkish grammar."
