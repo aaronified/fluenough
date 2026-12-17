@@ -1,0 +1,219 @@
+# Hebrew unit 2 grammar topic sound-differences. Sources read: en.wikipedia.org "Hebrew alphabet" (the pronunciation table and the section on letters that sound the same in Modern Hebrew), the Wiktionary entries of the letters, and the Wiktionary entry of each word (its pointed spelling, reading and meaning). Part one: pairs of words that are said alike but spelled with different letters (alef and ayin, tet and tav, kaf and kuf, het and kaf, samekh and sin, vet and vav); part two: pairs that differ in one letter whose sounds differ, ה and ח, ח and ע, ל and ר, ד and ר, ד and ת, ב and פ.
+schema: 1
+id: "he-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "he", iso639_3: "heb", name: "Hebrew", script: "hebrew", rtl: true, tts: "he-IL", icon: "ע" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "א and ע (im)"
+      key: "alef-ayin-im"
+      forms:
+        "first": "אִם"
+        "second": "עִם"
+      readings:
+        "first": "im"
+        "second": "im"
+    - lemma: "א and ע (af)"
+      key: "alef-ayin-af"
+      forms:
+        "first": "אַף"
+        "second": "עָף"
+      readings:
+        "first": "af"
+        "second": "af"
+    - lemma: "א and ע (ani)"
+      key: "alef-ayin-ani"
+      forms:
+        "first": "אֲנִי"
+        "second": "עָנִי"
+      readings:
+        "first": "ani"
+        "second": "aní"
+    - lemma: "א and ע (áyin)"
+      key: "alef-ayin-ayin"
+      forms:
+        "first": "אַיִן"
+        "second": "עַיִן"
+      readings:
+        "first": "áyin"
+        "second": "áyin"
+    - lemma: "א and ע (ata)"
+      key: "alef-ayin-ata"
+      forms:
+        "first": "אַתָּה"
+        "second": "עַתָּה"
+      readings:
+        "first": "ata"
+        "second": "atá"
+    - lemma: "א and ע (avád)"
+      key: "alef-ayin-avad"
+      forms:
+        "first": "אָבַד"
+        "second": "עָבַד"
+      readings:
+        "first": "avád"
+        "second": "avád"
+    - lemma: "א and ע (he'ír)"
+      key: "alef-ayin-heir"
+      forms:
+        "first": "הֵאִיר"
+        "second": "הֵעִיר"
+      readings:
+        "first": "he'ír"
+        "second": "he'ír"
+    - lemma: "א and ע (ra'á)"
+      key: "alef-ayin-raa"
+      forms:
+        "first": "רָאָה"
+        "second": "רָעָה"
+      readings:
+        "first": "ra'á"
+        "second": "ra'á"
+    - lemma: "א and ע (amád)"
+      key: "alef-ayin-amad"
+      forms:
+        "first": "אָמַד"
+        "second": "עָמַד"
+      readings:
+        "first": "amád"
+        "second": "amád"
+    - lemma: "ט and ת (óto)"
+      key: "tet-tav-oto"
+      forms:
+        "first": "אוֹטוֹ"
+        "second": "אוֹתוֹ"
+      readings:
+        "first": "óto"
+        "second": "otó"
+    - lemma: "ט and ת (at)"
+      key: "tet-tav-at"
+      forms:
+        "first": "אַט"
+        "second": "אַתְּ"
+      readings:
+        "first": "at"
+        "second": "át"
+    - lemma: "כ and ק (ken)"
+      key: "kaf-kuf-ken"
+      forms:
+        "first": "כֵּן"
+        "second": "קֵן"
+      readings:
+        "first": "ken"
+        "second": "ken"
+    - lemma: "כ and ק (kalá)"
+      key: "kaf-kuf-kala"
+      forms:
+        "first": "כַּלָּה"
+        "second": "קַלָּה"
+      readings:
+        "first": "kalá"
+        "second": "kalá"
+    - lemma: "ח and כ (makhár)"
+      key: "het-kaf-makhar"
+      forms:
+        "first": "מָחָר"
+        "second": "מָכַר"
+      readings:
+        "first": "makhár"
+        "second": "makhár"
+    - lemma: "ס and ש (sam)"
+      key: "samekh-sin-sam"
+      forms:
+        "first": "סַם"
+        "second": "שָׂם"
+      readings:
+        "first": "sam"
+        "second": "sam"
+    - lemma: "ס and ש (sakhár)"
+      key: "samekh-sin-sakhar"
+      forms:
+        "first": "סָכַר"
+        "second": "שָׂכַר"
+      readings:
+        "first": "sakhár"
+        "second": "sakhár"
+    - lemma: "ב and ו (avív)"
+      key: "bet-vav-aviv"
+      forms:
+        "first": "אָבִיב"
+        "second": "אָבִיו"
+      readings:
+        "first": "avív"
+        "second": "avív"
+    - lemma: "ח and ך (ákh)"
+      key: "het-final-kaf-akh"
+      forms:
+        "first": "אָח"
+        "second": "אַךְ"
+      readings:
+        "first": "ákh"
+        "second": "akh"
+    - lemma: "ה and ח (hem)"
+      key: "he-het-hem"
+      forms:
+        "first": "הֵם"
+        "second": "חַם"
+      readings:
+        "first": "hem"
+        "second": "kham"
+    - lemma: "ה and ח (mahír)"
+      key: "he-het-mahir"
+      forms:
+        "first": "מָהִיר"
+        "second": "מְחִיר"
+      readings:
+        "first": "mahír"
+        "second": "mekhír"
+    - lemma: "ח and ע (khof)"
+      key: "het-ayin-khof"
+      forms:
+        "first": "חוֹף"
+        "second": "עוֹף"
+      readings:
+        "first": "khof"
+        "second": "of"
+    - lemma: "ח and ע (khazár)"
+      key: "het-ayin-khazar"
+      forms:
+        "first": "חָזַר"
+        "second": "עָזַר"
+      readings:
+        "first": "khazár"
+        "second": "azár"
+    - lemma: "ל and ר (qal)"
+      key: "lamed-resh-kal"
+      forms:
+        "first": "קַל"
+        "second": "קַר"
+      readings:
+        "first": "qal"
+        "second": "qar"
+    - lemma: "ד and ר (dov)"
+      key: "dalet-resh-dov"
+      forms:
+        "first": "דֹּב"
+        "second": "רֹב"
+      readings:
+        "first": "dov"
+        "second": "rov"
+    - lemma: "ד and ת (dóda)"
+      key: "dalet-tav-doda"
+      forms:
+        "first": "דּוֹדָה"
+        "second": "תּוֹדָה"
+      readings:
+        "first": "dóda"
+        "second": "toda"
+    - lemma: "ב and פ (betsá)"
+      key: "bet-pe-betsa"
+      forms:
+        "first": "בֵּיצָה"
+        "second": "פִּיצָה"
+      readings:
+        "first": "betsá"
+        "second": "pítsa"

@@ -19,8 +19,8 @@
 #
 # From the scheme, for this language: Script with niqqud (RTL); transition to unvoweled text; binyanim.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the three script decks (the letters, the vowel points and
+# the unpointed words).
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -29,11 +29,13 @@ id: "he-path"
 language: "he"
 description: "Hebrew: the planned path to B1. Written so far: the phrasebook, the first words and 25 word units taken from Wiktionary."
 genders: ["m", "f"]
-alphabet: []
+alphabet: ["he-script-letters", "he-script-vowel-points", "he-script-unpointed"]
 units:
   - decks: ["he-phrasebook", "he-first-words", "*"]
     words: 10
-  - planned: { id: "he-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["he-grammar-sound-differences"]
+    grammar: ["sound-differences"]
+    words: 0
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Hebrew showing sound differences" } }
     reading_passages:
@@ -62,17 +64,23 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Hebrew on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Hebrew on the theme numbers 1 to 20" } }
-  - planned: { id: "he-script-letters", grammar: ["hebrew-letters"] }
+  - decks: ["he-script-letters"]
+    grammar: ["hebrew-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Hebrew showing hebrew letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Hebrew showing hebrew letters" } }
-  - planned: { id: "he-script-vowel-points", grammar: ["niqqud"] }
+  - decks: ["he-script-vowel-points"]
+    grammar: ["niqqud"]
+    words: 0
     listening_passages:
       - { id: "script-vowel-points-heard", text: { "en": "A short spoken passage in Hebrew showing niqqud" } }
     reading_passages:
       - { id: "script-vowel-points-text", text: { "en": "A short written text in Hebrew showing niqqud" } }
-  - planned: { id: "he-script-unpointed", grammar: ["unvoweled-text"] }
+  - decks: ["he-script-unpointed"]
+    grammar: ["unvoweled-text"]
+    words: 0
     listening_passages:
       - { id: "script-unpointed-heard", text: { "en": "A short spoken passage in Hebrew showing unvoweled text" } }
     reading_passages:
@@ -165,7 +173,9 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Hebrew on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Hebrew on the theme market" } }
-  - planned: { id: "he-grammar-nominal-sentences", grammar: ["nominal-sentences"] }
+  - decks: ["he-grammar-nominal-sentences"]
+    grammar: ["nominal-sentences"]
+    words: 0
     listening_passages:
       - { id: "grammar-nominal-sentences-heard", text: { "en": "A short spoken passage in Hebrew showing nominal sentences" } }
     reading_passages:
@@ -309,7 +319,9 @@ units:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Hebrew on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Hebrew on the theme appearance" } }
-  - planned: { id: "he-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["he-grammar-comparison"]
+    grammar: ["comparison"]
+    words: 0
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Hebrew showing comparison" } }
     reading_passages:
@@ -420,7 +432,9 @@ units:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Hebrew on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Hebrew on the theme environment" } }
-  - planned: { id: "he-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["he-grammar-relative-clauses"]
+    grammar: ["relative-clauses"]
+    words: 0
     listening_passages:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Hebrew showing relative clauses" } }
     reading_passages:
@@ -440,7 +454,9 @@ units:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Hebrew on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Hebrew on the theme arts" } }
-  - planned: { id: "he-grammar-conditional-clauses", grammar: ["conditional-clauses"] }
+  - decks: ["he-grammar-conditional-clauses"]
+    grammar: ["conditional-clauses"]
+    words: 0
     listening_passages:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Hebrew showing conditional clauses" } }
     reading_passages:
@@ -480,7 +496,9 @@ units:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Hebrew on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Hebrew on the theme emergencies" } }
-  - planned: { id: "he-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["he-grammar-reported-speech"]
+    grammar: ["reported-speech"]
+    words: 0
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Hebrew showing reported speech" } }
     reading_passages:
