@@ -1,0 +1,144 @@
+# Popular works of the Turkish-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-tr"
+language: "tr"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "tr-rec-kurk-mantolu-madonna"
+    medium: "book"
+    title: { text: "Kürk Mantolu Madonna" }
+    creator: ["tr-sabahattin-ali"]
+    year: 1943
+    level: "B2"
+    script: "latin"
+    wikidata: "Q6092439"
+    briefing: { en: "A novel by the Turkish author Sabahattin Ali, published in 1943. Its English title is Madonna in a Fur Coat." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the novel?" }, options: { en: ["Orhan Pamuk", "Sabahattin Ali", "Yaşar Kemal"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the novel's English title?" }, options: { en: ["Madonna in a Fur Coat", "The Lady in Red", "A Portrait in Winter"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In which year was it published?" }, options: { en: ["1923", "1963", "1943"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "tr-rec-tutunamayanlar"
+    medium: "book"
+    title: { text: "Tutunamayanlar" }
+    creator: ["tr-oguz-atay"]
+    year: 1972
+    level: "C1"
+    script: "latin"
+    wikidata: "Q7857065"
+    briefing: { en: "The first novel of Oğuz Atay, written in 1970 and 1971 and published in 1972. It was never reprinted in his lifetime, but it became a best-seller after a new edition in 1984." }
+    questions:
+      - { id: "q1", prompt: { en: "What was the novel's fate in the author's lifetime?" }, options: { en: ["It was reprinted every year", "It was never reprinted", "It was banned at once"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "When did it become a best-seller?" }, options: { en: ["After a new edition in 1984", "As soon as it appeared in 1972", "After the author's death in 1977"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What was Tutunamayanlar for its author?" }, options: { en: ["His last novel", "A collection of poems", "His first novel"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "tr-rec-ince-memed"
+    medium: "book"
+    title: { text: "İnce Memed" }
+    creator: ["tr-yasar-kemal"]
+    year: 1955
+    level: "C1"
+    script: "latin"
+    wikidata: "Q6990269"
+    briefing: { en: "A series of four epic novels by Yaşar Kemal. Memed, the only son of a poor widow, sees the cruelty of feudalism under Abdi Ağa and takes up arms to free the landless peasants of the Çukurova region." }
+    questions:
+      - { id: "q1", prompt: { en: "How many novels make up the series?" }, options: { en: ["Two", "Three", "Four"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Who is Memed?" }, options: { en: ["The only son of a poor widow", "A rich landowner", "A village teacher"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which region do the peasants of the story live in?" }, options: { en: ["Çukurova", "Cappadocia", "Thrace"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "tr-rec-benim-adim-kirmizi"
+    medium: "book"
+    title: { text: "Benim Adım Kırmızı" }
+    creator: ["tr-orhan-pamuk"]
+    year: 1998
+    level: "C1"
+    script: "latin"
+    wikidata: "Q470464"
+    briefing: { en: "A 1998 novel by Orhan Pamuk about miniaturists in the Ottoman Empire of 1591. It established his international reputation and helped him win the Nobel Prize in Literature in 2006." }
+    questions:
+      - { id: "q1", prompt: { en: "In which year is the story set?" }, options: { en: ["1453", "1591", "1923"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the trade of the main group of characters?" }, options: { en: ["Calligraphers", "Miniaturists", "Shipbuilders"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which prize did Pamuk receive in 2006?" }, options: { en: ["The Booker Prize", "The Goncourt Prize", "The Nobel Prize in Literature"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "tr-rec-kar"
+    medium: "book"
+    title: { text: "Kar" }
+    creator: ["tr-orhan-pamuk"]
+    year: 2002
+    level: "B2"
+    script: "latin"
+    wikidata: "Q1478870"
+    briefing: { en: "A novel by Orhan Pamuk, first published in Turkish in 2002. It brings together political and cultural tensions of modern Turkey, including a real suicide epidemic among teenage girls in the city of Kars." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city does the story take place?" }, options: { en: ["Kars", "Izmir", "Ankara"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who made the English translation of 2004?" }, options: { en: ["Erdağ Göknar", "Maureen Freely", "Stefan Draughon"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year did the Turkish original appear?" }, options: { en: ["1992", "1998", "2002"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "tr-rec-yol"
+    medium: "film"
+    title: { text: "Yol" }
+    creator: ["tr-yilmaz-guney", "tr-serif-goren"]
+    year: 1982
+    level: "B2"
+    wikidata: "Q683020"
+    briefing: { en: "A 1982 Turkish film directed by Yılmaz Güney and Şerif Gören. Güney wrote the screenplay in prison, and after he escaped he took the negatives to Switzerland and edited the film in Paris." }
+    questions:
+      - { id: "q1", prompt: { en: "Where was Yılmaz Güney when he wrote the screenplay?" }, options: { en: ["In prison", "In Paris", "In Switzerland"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who carried out the directing instructions on set?" }, options: { en: ["Nuri Bilge Ceylan", "Atıf Yılmaz", "Şerif Gören"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Where was the film edited?" }, options: { en: ["Istanbul", "Paris", "Zurich"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "tr-rec-bir-zamanlar-anadoluda"
+    medium: "film"
+    title: { text: "Bir Zamanlar Anadolu'da" }
+    creator: ["tr-nuri-bilge-ceylan"]
+    year: 2011
+    level: "B2"
+    wikidata: "Q1707497"
+    briefing: { en: "A 2011 drama directed by Nuri Bilge Ceylan about a group of men who search for a dead body on the Anatolian steppe. It premiered at the Cannes Film Festival, where it shared the Grand Prix." }
+    questions:
+      - { id: "q1", prompt: { en: "What are the men looking for?" }, options: { en: ["A dead body", "A lost flock", "Buried treasure"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where does the search take place?" }, options: { en: ["On the Anatolian steppe", "In Istanbul", "On the Aegean coast"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "At which festival did the film premiere?" }, options: { en: ["Venice", "Berlin", "Cannes"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "tr-rec-kis-uykusu"
+    medium: "film"
+    title: { text: "Kış Uykusu" }
+    creator: ["tr-nuri-bilge-ceylan"]
+    year: 2014
+    level: "C1"
+    wikidata: "Q15921329"
+    briefing: { en: "A 2014 drama directed by Nuri Bilge Ceylan, set in Anatolia. It looks at the divide between rich and poor and between the powerful and the powerless in Turkey, and draws on a novella by Chekhov." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose novella was the film adapted from?" }, options: { en: ["Anton Chekhov", "Leo Tolstoy", "Ivan Turgenev"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where is the story set?" }, options: { en: ["Istanbul", "Anatolia", "Cyprus"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which divide does the film examine?" }, options: { en: ["Between old and young", "Between town and sea", "Between rich and poor"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "tr-rec-muhtesem-yuzyil"
+    medium: "series"
+    title: { text: "Muhteşem Yüzyıl" }
+    creator: ["tr-meral-okay"]
+    year: 2011
+    level: "B2"
+    wikidata: "Q176615"
+    briefing: { en: "A Turkish historical drama series based on the life of Suleiman the Magnificent and Hürrem Sultan, a slave girl who became his wife. It was first shown on Show TV and later moved to Star TV." }
+    questions:
+      - { id: "q1", prompt: { en: "Which sultan is at the centre of the series?" }, options: { en: ["Mehmed the Conqueror", "Selim the Grim", "Suleiman the Magnificent"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Who was Hürrem Sultan before she became his wife?" }, options: { en: ["A slave girl", "A foreign princess", "A court physician"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "On which channel was it first broadcast?" }, options: { en: ["Show TV", "TRT 1", "Kanal D"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "tr-rec-selvi-boylum-al-yazmalim"
+    medium: "film"
+    title: { text: "Selvi Boylum, Al Yazmalım" }
+    creator: ["tr-atif-yilmaz"]
+    year: 1978
+    level: "B1"
+    wikidata: "Q2278004"
+    briefing: { en: "A 1978 romantic drama directed by Atıf Yılmaz, based on a short story by Chinghiz Aitmatov. It is about a village girl who falls in love with a truck driver from Istanbul." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the male lead do for a living?" }, options: { en: ["He is a farmer", "He is a truck driver", "He is a teacher"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who directed the film?" }, options: { en: ["Atıf Yılmaz", "Yılmaz Güney", "Şerif Gören"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Whose short story is the film based on?" }, options: { en: ["Yaşar Kemal's", "Sabahattin Ali's", "Chinghiz Aitmatov's"] }, answer: 3 }
+    tags: ["unreviewed"]
