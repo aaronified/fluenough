@@ -35,3 +35,22 @@ Where the source ran out against the plan: questions 11 of 12, quantities 7 of 3
 | #2035 | decks-live | 25 word decks and English layers, the path, `docs/review-queue/tr.md` |
 
 Left for the owner: a Turkish speaker's review of `docs/review-queue/tr.md` (especially whether the frequency-ranked words are A1 level, the glosses of words with several everyday senses, and the stem notes); the quantities and teen numbers the sources did not give. Branch to delete after merge: `decks/tr-a1-wave1`.
+
+## 4. Completion pass (2026-12-17)
+
+Owner standing order: Complete is the Wiktionary and Tatoeba maximum, or B1 plus culture, whichever is smaller; nothing composed. Built on decks-live (PRs #2178, #2183, #2184, squash-merged with CI green):
+
+- **Grammar, 15 path units to the B1 mark** as 20 grammar decks with English layers: sound differences, word order (29 Tatoeba sentences split into subject, object, verb), vowel harmony, suffix logic, present continuous, aorist, future, possessive, six cases, past, reported past, negation, imperatives, conditional (two decks), participles, clauses, passive, causative, reported speech. Every verb form is a cell of Wiktionary's conjugation table, every noun form of its declension table. The path units are written entries.
+- **Culture** 72 of 72 (`tr-culture-1` to `-4`: Turkish Wikipedia titles with the first sentence of the English article), **proverbs** 59 (`tr-proverbs-1` to `-3`), **situations** 14 sheets, **facts** 32, **topics** 26.
+- Card ids: culture tr-9000 to tr-9071, proverbs tr-9100 to tr-9158 (own ranges; `--next-id` now returns above 9158, so word builders must not take it blindly).
+
+Shortfalls, with reasons:
+
+| What | Reason |
+|---|---|
+| Sentences decks for the grammar units | Tatoeba sentences carry no lemma data and the validator wants a base for every word of an example; composing bases is not allowed |
+| IPA on grammar cells | Wiktionary tables give no IPA per form |
+| Proverbs 59, not 60 | The kaikki dump holds 66 Turkish proverb entries: 3 alternative forms, 2 vulgar, 2 unusable; no other pos or category holds Turkish proverbs |
+| No new creators for Yunus Emre, Nâzım Hikmet, Mimar Sinan | A Wikipedia-sourced card has an anonymous source, which the validator refuses beside a creator |
+| Multi-word verbs, professional decks | Outside this pass; no Wiktionary category for Turkish multi-word verbs was found |
+| Narrow IPA (`phonetic`) | No Turkish rules file or engine in `tools/` |
