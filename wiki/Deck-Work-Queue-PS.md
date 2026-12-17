@@ -62,3 +62,24 @@ Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture,
 
 - kaikki Pashto dump: 1,646 entries, about 1,413 usable, a large part already in the A1 decks, so the planned 2,578 words cannot be reached; the plan is never lowered.
 - Tatoeba: 66 Pashto sentences, 59 linked to English. This caps real example sentences and grammar pairs.
+
+### B1Progress after (2026-12-17, from regenerated `decks/index.json` on decks-live)
+
+| Measure | Before | After |
+|---|---|---|
+| Stage | Beta | Beta (9 planned units left: services, phone, cinema, sports, weddings, careers words; passive, relative-clauses, reported-speech grammar) |
+| Words to B1 | 372 of 2,578 (14 percent) | 857 of 2,578 (33 percent, each unit capped at its plan) |
+| Grammar topics | 6 of 17 | 14 of 17 |
+| Culture cards (genre `culture`) | 0 of 72 | 0 of 72 |
+| Situations | none | `ps-situations.yaml`, 9 sheets |
+
+Merged on decks-live, each with CI green and one Sonnet review whose blocking findings were fixed: #2154 (497 cards: 86 A1 top-ups, 411 in 36 A2/B1 word units, ids ps-5000 up; the review replaced `bases: "self"` on 17 multi-word cards), #2155 (8 grammar topics in 7 units, 11 real Tatoeba pairs, CC BY 2.0 FR; the review added readings beside script in the English layers; sentence ids moved to ps-9200 up after a clash with verbs-4), #2156 (9 situation sheets of existing card ids).
+
+### Remaining gaps and exhausted sources
+
+- Words: the pool is spent (about 1,100 usable-looking dump headwords after the A1 decks; 535 picked, the rest dropped as vulgar, rare, archaic, inflected-only, proper nouns, unreadable readings or duplicates). Thin units: daily-life, calendar, eating-out, workplace, emergencies (3 cards each); questions 8/12, pronouns 25/36, family 15/27 stay under plan. Services, phone, cinema, sports, weddings, careers have 0 to 2 usable words and stay planned. 198 new cards have no stress mark where the entry printed none; about 25 nouns have no gender.
+- Grammar: relative-clauses (one line of rule on Wikipedia, no usable pair), passive (Wikipedia says no morphological passive; no source examples), reported-speech (the two Tatoeba pairs are garbled). Imperative has no sentences deck. Only 11 of about 36 Tatoeba pairs were usable (66 Pashto sentences, 59 links; noisy, mistranslated or unreadable ones dropped). Some grammar-cell readings with no romanisation in the dump were written from the spelling and need a Pashto reviewer.
+- Culture 0 of 72: Wiktionary has no Pashto proverbs category and the dump no proverb entries; en.wikisource and Gutenberg host no Biddulph, Raverty or other public-domain Rahman Baba or Khushal Khattak translation; Wikipedia pages quote none; Gutendex is blocked; Sampson/Khan, Enevoldsen and Muhibkhel are modern and copyrighted. Lead: en.wikisource has the CAL "Beginning Pashto" textbook (Tegey and Robson, 1993), rights basis not verified and it is not a culture work.
+- Situations: hotel, post, bank and travel sheets missing (no Pashto words for them); the nine sheets are thin; the emergency sheet has 2 words and 3 phrases.
+- The Wikimedia action API returned HTTP 429 even after backoff; `index.php?action=raw` and WebFetch worked.
+- Nothing is checked by a Pashto speaker. Branches `decks/ps-c-words`, `decks/ps-c-grammar`, `decks/ps-c-situations` are left for the owner to delete.
