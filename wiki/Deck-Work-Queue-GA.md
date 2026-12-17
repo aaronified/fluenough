@@ -62,3 +62,13 @@ Merged: #2220 (`decks/ga-c-a2-words`): 12 A2 word units, 177 cards (`ga-0773` to
 Method notes: the one Sonnet review found about 190 wrong-sense, rare or off-theme cards; all were dropped, not re-glossed (no composed glosses). Wiktionary IPA with several alternatives takes the first (validator rejects `/ ~ /`).
 
 Not done yet (sources and effort): units 46 to 83 (A2 end to B1), the 18 grammar units, culture decks (0 of 72), situations, proverbs, topics, sentence decks (Tatoeba has only 3,042 Irish sentences, and the validator needs a base word for every word). The generator and kaikki dump live only in the session scratch folder.
+
+## 5. Completion session, batch 2 (2026-12-17)
+
+Merged #2221 (`decks/ga-c-a2b-words`): 25 more word units (appearance, phone, journey, nature, workplace, geography, health, feelings, news, opinions, travel, services, government, technology, careers, environment, agriculture, arts, history, weddings, sports, relationships, housing, emergencies, law), 242 cards (`ga-1139` to `ga-1716`, with gaps). The batch used only the first usable Wiktionary sense per entry; the one review still dropped 336 of 578 cards (wrong sense, rare, off theme), none re-glossed.
+
+B1Progress after batch 2 (decks-live index): written words 1,168 of 2,849 (41.0%), units written 63 of 85, grammar 0 of 18, culture 0 of 72, stage Alpha.
+
+Source exhausted, left planned: `ga-cinema` (62 words) and `ga-abstract-words` (62): Wiktionary's Irish categories (Film, Theater, Philosophy, Ethics) leave no entry with a usable first sense once duplicates are removed. Thin units (cards of plan): phone 6 of 46, careers 1 of 56, technology 4 of 56, law 3 of 41, news 11 of 62, opinions 6 of 57.
+
+Still open, with the reason: the 18 grammar units (need Wiktionary conjugation and declension tables turned into grammar decks, one lemma once per deck, a separate tool); culture 0 of 72 (needs Wikipedia or Wikisource passages cut into cards; no tool built); situations, proverbs and topics (the app draws only 14 situation icons; Wiktionary's Irish proverb entries not yet extracted); sentence decks (Tatoeba has 3,042 Irish sentences and every word needs a base word).
