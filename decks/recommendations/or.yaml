@@ -1,0 +1,93 @@
+# Popular works of Odisha in Odia, recommended for the learner to find: the learner finds them (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard.
+# Nothing of a work is quoted. No links are given: no link has been checked. Built 2026-12-17 from the English Wikipedia article of each work (plot, award and release facts) and its Wikidata item; every question is answerable from that article.
+# Titles in Odia script are Wikidata's Odia labels; their readings are from tools/transcribe.py or (engine from main; decks-live's copy has none). Maya Miriga, Kalira Atita and Amrutara Santana have no Odia label there, so their titles are Latin spellings of the English Wikipedia articles.
+# Levels are defaults until a reviewer sets them. Not reviewed by a native speaker (docs/review-queue/or.md).
+schema: 1
+kind: "recommendations"
+id: "recommendations-or"
+language: "or"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # https://en.wikipedia.org/wiki/Matira_Manisha and https://www.wikidata.org/wiki/Q6787604, read 2026-12-17
+  - id: "or-rec-matira-manisha"
+    medium: "film"
+    title: { text: "ମାଟିର ମଣିଷ", reading: "māṭira maṇiṣa" }
+    creator: ["or-mrinal-sen", "or-kalindi-charan-panigrahi"]
+    year: 1966
+    level: "B2"
+    wikidata: "Q6787604"
+    briefing: { en: "A 1966 Odia film, titled 'Man of the Soil' in English, directed by Mrinal Sen from a novel by Kalindi Charan Panigrahi. After their father's death, two brothers disagree over the family house and land." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Mrinal Sen", "Nirad N. Mohapatra", "Parbati Ghose"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What do the two brothers, Baraju and Chakadi, disagree about?" }, options: { en: ["A marriage", "The family house and land", "A debt to a moneylender"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does Baraju do to settle the dispute?" }, options: { en: ["He moves to the city", "He sells the land", "He hands the house and land to Chakadi and leaves"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Gopinath_Mohanty, read 2026-12-17
+  - id: "or-rec-amrutara-santana"
+    medium: "book"
+    title: { text: "Amrutara Santana" }
+    creator: ["or-gopinath-mohanty"]
+    year: 1947
+    level: "C1"
+    script: "odia"
+    briefing: { en: "A novel by Gopinath Mohanty, published in 1947. It earned him the first National Sahitya Akademi Award given for Odia, in 1955." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote Amrutara Santana?" }, options: { en: ["Gopinath Mohanty", "Fakir Mohan Senapati", "Kalindi Charan Panigrahi"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was the novel first published?" }, options: { en: ["1927", "1947", "1967"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What honour did the novel bring its author in 1955?" }, options: { en: ["The Jnanpith Award", "The Padma Bhushan", "The first Sahitya Akademi Award for Odia"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Maya_Miriga, read 2026-12-17
+  - id: "or-rec-maya-miriga"
+    medium: "film"
+    title: { text: "Maya Miriga" }
+    creator: ["or-nirad-mohapatra"]
+    year: 1984
+    level: "B2"
+    briefing: { en: "A 1984 Odia film whose English title is 'The Mirage'. It follows three generations of a family under one roof, led by a headmaster who hopes his sons will rise through education." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the English title of the film mean?" }, options: { en: ["The Mirage", "The Harvest", "The Journey"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is Raj Kishore Babu's job?" }, options: { en: ["A farmer", "A headmaster", "A lawyer"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "At which festival's Critics' Week was the film shown in 1984?" }, options: { en: ["Berlin", "Venice", "Cannes"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Chha_Mana_Atha_Guntha, read 2026-12-17
+  - id: "or-rec-chha-mana-atha-guntha"
+    medium: "film"
+    title: { text: "ଛ ମାଣ ଆଠ ଗୁଣ୍ଠ", reading: "cha māṇa āṭha guṇṭha" }
+    creator: ["or-parbati-ghose"]
+    year: 1986
+    level: "B2"
+    wikidata: "Q15724107"
+    briefing: { en: "A 1986 Odia film directed and produced by Parbati Ghose, based on Fakir Mohan Senapati's novel Six Acres and a Third. A landlord schemes to take a fertile piece of land from a married couple." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose novel is the film based on?" }, options: { en: ["Fakir Mohan Senapati", "Gopinath Mohanty", "Kalindi Charan Panigrahi"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the landlord in the film?" }, options: { en: ["Baraju", "Ram Chandra Mangaraj", "Raj Kishore"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What did Parbati Ghose do on this film for the first time?" }, options: { en: ["Acted", "Composed the music", "Directed"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Kathantara, read 2026-12-17
+  - id: "or-rec-kathantara"
+    medium: "film"
+    title: { text: "କଥାନ୍ତର", reading: "kathāntara" }
+    creator: ["or-himansu-sekhar-khatua"]
+    year: 2007
+    level: "B2"
+    wikidata: "Q6376113"
+    briefing: { en: "A film in Odia whose title means 'Another Story'. It tells of the hardships of survivors of the 1999 super cyclone in Odisha, with a young widow named Kalpana at its centre." }
+    questions:
+      - { id: "q1", prompt: { en: "What event does the film look back on?" }, options: { en: ["The 1999 super cyclone", "A flood in 1960", "The 2004 tsunami"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who is the young widow at the centre of the story?" }, options: { en: ["Saria", "Kalpana", "Harabou"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who directed the film?" }, options: { en: ["Nila Madhab Panda", "Mrinal Sen", "Himansu Khatua"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Kalira_Atita, read 2026-12-17
+  - id: "or-rec-kalira-atita"
+    medium: "film"
+    title: { text: "Kalira Atita" }
+    creator: ["or-nila-madhab-panda"]
+    year: 2020
+    level: "B1"
+    wikidata: "Q115978818"
+    briefing: { en: "A 2020 Odia family film about climate change and its effects, directed by Nila Madhab Panda. A young man from Satavaya village travels towards an approaching cyclone, hoping to find his lost family." }
+    questions:
+      - { id: "q1", prompt: { en: "What theme does the film talk about?" }, options: { en: ["Climate change", "Child marriage", "Land ownership"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the young man at the centre of the story?" }, options: { en: ["Kalpana", "Gunu", "Baraju"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the film win?" }, options: { en: ["The Cannes Critics' Week prize", "The Madan Puraskar", "The National Film Award for Best Feature Film in Odia"] }, answer: 3 }
+    tags: ["unreviewed"]
