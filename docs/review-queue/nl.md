@@ -73,3 +73,4 @@ Facets a deck builder doubts, for a Dutch reviewer. See [README](README.md). Row
 | nl-5937 | feelings | meaning | jammer is glossed unfortunate, sad; as an interjection (too bad) it is more common | NL-words | 2026-12-17 |
 | nl-5501 | verbs-3 | meaning | wagen is the verb to venture; the noun wagen (car) shares the spelling and is not on a card | NL-words | 2026-12-17 |
 | nl-6007 | opinions | meaning | mis is taken as the adjective wrong; the noun (mass) shares the spelling | NL-words | 2026-12-17 |
+| course-wide | recommendations | meaning | Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
