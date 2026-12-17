@@ -1,0 +1,116 @@
+schema: 1
+id: "nl-grammar-modal-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and forms from English Wiktionary (CC BY-SA 4.0) and English Wikipedia, \"Dutch grammar\" (CC BY-SA 4.0), read 2026-12-17. Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17."
+pattern:
+  slots: ["ik", "jij", "hij-zij-het", "wij", "jullie", "zij", "ik-past", "wij-past"]
+  entries:
+    - lemma: "kunnen"
+      key: "kunnen"
+      ipa: "ˈkʏnən"
+      forms:
+        "ik": "ik kan"
+        "jij": ["jij kunt", "jij kan"]
+        "hij-zij-het": "hij kan"
+        "wij": "wij kunnen"
+        "jullie": "jullie kunnen"
+        "zij": "zij kunnen"
+        "ik-past": ["ik kon"]
+        "wij-past": ["wij konden"]
+      ipas:
+        "ik": "ɪk kɑn"
+        "jij": "jɛi kʏnt"
+        "hij-zij-het": "ɦɛi kɑn"
+        "wij": "ʋɛi ˈkʏnən"
+        "jullie": "ˈjʏli ˈkʏnən"
+        "zij": "zɛi ˈkʏnən"
+        "ik-past": "ɪk kɔn"
+        "wij-past": "ʋɛi ˈkɔndən"
+    - lemma: "willen"
+      key: "willen"
+      ipa: "ˈʋɪlən"
+      forms:
+        "ik": "ik wil"
+        "jij": ["jij wilt", "jij wil"]
+        "hij-zij-het": "hij wil"
+        "wij": "wij willen"
+        "jullie": "jullie willen"
+        "zij": "zij willen"
+        "ik-past": ["ik wilde", "ik wou"]
+        "wij-past": ["wij wilden", "wij wouden"]
+      ipas:
+        "ik": "ɪk ʋɪl"
+        "jij": "jɛi ʋɪlt"
+        "hij-zij-het": "ɦɛi ʋɪl"
+        "wij": "ʋɛi ˈʋɪlən"
+        "jullie": "ˈjʏli ˈʋɪlən"
+        "zij": "zɛi ˈʋɪlən"
+        "ik-past": "ɪk ˈʋɪldə"
+        "wij-past": "ʋɛi ˈʋɪldən"
+    - lemma: "moeten"
+      key: "moeten"
+      ipa: "ˈmutən"
+      forms:
+        "ik": "ik moet"
+        "jij": ["jij moet"]
+        "hij-zij-het": "hij moet"
+        "wij": "wij moeten"
+        "jullie": "jullie moeten"
+        "zij": "zij moeten"
+        "ik-past": ["ik moest"]
+        "wij-past": ["wij moesten"]
+      ipas:
+        "ik": "ɪk mut"
+        "jij": "jɛi mut"
+        "hij-zij-het": "ɦɛi mut"
+        "wij": "ʋɛi ˈmutən"
+        "jullie": "ˈjʏli ˈmutən"
+        "zij": "zɛi ˈmutən"
+        "ik-past": "ɪk must"
+        "wij-past": "ʋɛi ˈmustən"
+    - lemma: "mogen"
+      key: "mogen"
+      ipa: "ˈmoːɣən"
+      forms:
+        "ik": "ik mag"
+        "jij": ["jij mag"]
+        "hij-zij-het": "hij mag"
+        "wij": "wij mogen"
+        "jullie": "jullie mogen"
+        "zij": "zij mogen"
+        "ik-past": ["ik mocht"]
+        "wij-past": ["wij mochten"]
+      ipas:
+        "ik": "ɪk mɑx"
+        "jij": "jɛi mɑx"
+        "hij-zij-het": "ɦɛi mɑx"
+        "wij": "ʋɛi ˈmoːɣən"
+        "jullie": "ˈjʏli ˈmoːɣən"
+        "zij": "zɛi ˈmoːɣən"
+        "ik-past": "ɪk mɔxt"
+        "wij-past": "ʋɛi ˈmɔxtən"
+    - lemma: "zullen"
+      key: "zullen"
+      ipa: "ˈzʏlən"
+      forms:
+        "ik": "ik zal"
+        "jij": ["jij zult", "jij zal"]
+        "hij-zij-het": "hij zal"
+        "wij": "wij zullen"
+        "jullie": "jullie zullen"
+        "zij": "zij zullen"
+        "ik-past": ["ik zou"]
+        "wij-past": ["wij zouden"]
+      ipas:
+        "ik": "ɪk zɑl"
+        "jij": "jɛi zʏlt"
+        "hij-zij-het": "ɦɛi zɑl"
+        "wij": "ʋɛi ˈzʏlən"
+        "jullie": "ˈjʏli ˈzʏlən"
+        "zij": "zɛi ˈzʏlən"
+        "ik-past": "ɪk zɑu"
+        "wij-past": "ʋɛi ˈzɑudən"
