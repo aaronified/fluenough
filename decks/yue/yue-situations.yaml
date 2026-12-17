@@ -1,0 +1,81 @@
+# Cantonese situation sheets (#724, #1145): lists of card ids, never card text. Every id is a card of a Cantonese deck on decks-live, so progress, audio and notes are the card's own.
+# Nothing is composed here: phrases are the course's phrasebook cards and words are vocabulary cards chosen by their Wiktionary gloss. Draft: the choice needs a Cantonese reviewer.
+schema: 1
+id: "yue-situations"
+name: "Cantonese situations"
+kind: "situations"
+language: { code: "yue", iso639_3: "yue", name: "Cantonese", script: "han_traditional", tts: "yue-HK", icon: "粵" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Cantonese speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["yue-0026", "yue-0027", "yue-0017"]
+    words: ["yue-0059", "yue-0060", "yue-0172", "yue-0330", "yue-0396", "yue-0455", "yue-0456", "yue-0705", "yue-0707", "yue-0708", "yue-0709", "yue-0710"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["yue-0027", "yue-0017", "yue-0014", "yue-0031"]
+    words: ["yue-0076", "yue-0195", "yue-0196", "yue-0338", "yue-0339", "yue-0526", "yue-0544", "yue-0563", "yue-0679", "yue-0683", "yue-0686", "yue-0687"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["yue-0027", "yue-0015", "yue-0014"]
+    words: ["yue-0010", "yue-0188", "yue-0189", "yue-0585", "yue-0586", "yue-0587", "yue-0588", "yue-0589", "yue-0590", "yue-0591", "yue-0592", "yue-0593"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor" }
+    phrases: ["yue-0028", "yue-0017"]
+    words: ["yue-0078", "yue-0739", "yue-0740", "yue-0741", "yue-0742", "yue-0744", "yue-0749", "yue-0757", "yue-0761", "yue-0762", "yue-0764", "yue-0765"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Traffic and roads" }
+    phrases: ["yue-0026"]
+    words: ["yue-0455", "yue-0456", "yue-0461", "yue-0462", "yue-0463", "yue-0464", "yue-0707", "yue-0708", "yue-0709", "yue-0710", "yue-0712", "yue-0719"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains" }
+    phrases: ["yue-0027", "yue-0026"]
+    words: ["yue-0190", "yue-0191", "yue-0238", "yue-0240", "yue-0242", "yue-0244", "yue-0465", "yue-0474", "yue-0496", "yue-0522", "yue-0523", "yue-0529"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["yue-0015", "yue-0027"]
+    words: ["yue-0208", "yue-0404", "yue-0405", "yue-0410", "yue-0427", "yue-0777", "yue-0782", "yue-0784", "yue-0818", "yue-0829", "yue-0839", "yue-0841"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post" }
+    phrases: ["yue-0027", "yue-0015"]
+    words: ["yue-0172", "yue-0219", "yue-0697", "yue-0775", "yue-0826", "yue-0836"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank" }
+    phrases: ["yue-0027", "yue-0015"]
+    words: ["yue-0338", "yue-0339", "yue-0535", "yue-0695", "yue-0698", "yue-0700", "yue-0774"]
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings" }
+    phrases: ["yue-0011", "yue-0012", "yue-0013", "yue-0014", "yue-0015", "yue-0016", "yue-0023", "yue-0024", "yue-0025", "yue-0030"]
+    words: ["yue-0003", "yue-0004", "yue-0008", "yue-0035", "yue-0039", "yue-0040", "yue-0043", "yue-0050", "yue-0051", "yue-0052", "yue-0053", "yue-0066"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["yue-0028", "yue-0017", "yue-0020"]
+    words: ["yue-0078", "yue-0079", "yue-0386", "yue-0492", "yue-0773", "yue-0804"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["yue-0019", "yue-0021", "yue-0022"]
+    words: ["yue-0068", "yue-0069", "yue-0090", "yue-0177", "yue-0180", "yue-0181", "yue-0219", "yue-0220", "yue-0221", "yue-0222", "yue-0472", "yue-0697"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["yue-0023", "yue-0029"]
+    words: ["yue-0344", "yue-0345", "yue-0537", "yue-0542", "yue-0543", "yue-0545", "yue-0546", "yue-0547", "yue-0550", "yue-0556", "yue-0565"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["yue-0026", "yue-0027", "yue-0029"]
+    words: ["yue-0038", "yue-0190", "yue-0191", "yue-0240", "yue-0242", "yue-0244", "yue-0474", "yue-0538", "yue-0702", "yue-0715", "yue-0719", "yue-0721"]
