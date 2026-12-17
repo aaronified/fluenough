@@ -300,7 +300,8 @@ units:
       - { id: "grammar-genitive-heard", text: { "en": "A short spoken passage in Irish showing genitive case" } }
     reading_passages:
       - { id: "grammar-genitive-text", text: { "en": "A short written text in Irish showing genitive case" } }
-  - planned: { id: "ga-appearance", theme: "appearance", words: 56 }
+  - decks: ["ga-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Irish on the theme appearance" } }
     reading_passages:
@@ -310,7 +311,8 @@ units:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Irish on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Irish on the theme more daily actions" } }
-  - planned: { id: "ga-phone", theme: "phone", words: 46 }
+  - decks: ["ga-phone", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Irish on the theme phone" } }
     reading_passages:
@@ -320,12 +322,14 @@ units:
       - { id: "grammar-verbal-noun-heard", text: { "en": "A short spoken passage in Irish showing verbal noun" } }
     reading_passages:
       - { id: "grammar-verbal-noun-text", text: { "en": "A short written text in Irish showing verbal noun" } }
-  - planned: { id: "ga-journey", theme: "journey", words: 62 }
+  - decks: ["ga-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Irish on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Irish on the theme journey" } }
-  - planned: { id: "ga-nature", theme: "nature", words: 56 }
+  - decks: ["ga-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Irish on the theme nature" } }
     reading_passages:
@@ -340,33 +344,39 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Irish showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Irish showing imperative" } }
-  - planned: { id: "ga-workplace", theme: "workplace", words: 51 }
+  - decks: ["ga-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Irish on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Irish on the theme workplace" } }
-  - planned: { id: "ga-geography", theme: "geography", words: 51 }
+  - decks: ["ga-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Irish on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Irish on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "ga-health", theme: "health", words: 62 }
+  - decks: ["ga-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Irish on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Irish on the theme health" } }
-  - planned: { id: "ga-feelings", theme: "feelings", words: 62 }
+  - decks: ["ga-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Irish on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Irish on the theme feelings" } }
-  - planned: { id: "ga-news", theme: "news", words: 62 }
+  - decks: ["ga-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Irish on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Irish on the theme news" } }
-  - planned: { id: "ga-opinions", theme: "opinions", words: 57 }
+  - decks: ["ga-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Irish on the theme opinions" } }
     reading_passages:
@@ -376,22 +386,26 @@ units:
       - { id: "grammar-conditional-heard", text: { "en": "A short spoken passage in Irish showing conditional" } }
     reading_passages:
       - { id: "grammar-conditional-text", text: { "en": "A short written text in Irish showing conditional" } }
-  - planned: { id: "ga-travel", theme: "travel", words: 62 }
+  - decks: ["ga-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Irish on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Irish on the theme travel" } }
-  - planned: { id: "ga-services", theme: "services", words: 51 }
+  - decks: ["ga-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Irish on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Irish on the theme services" } }
-  - planned: { id: "ga-government", theme: "government", words: 46 }
+  - decks: ["ga-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Irish on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Irish on the theme government" } }
-  - planned: { id: "ga-technology", theme: "technology", words: 56 }
+  - decks: ["ga-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Irish on the theme technology" } }
     reading_passages:
@@ -401,17 +415,20 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Irish showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Irish showing relative clauses" } }
-  - planned: { id: "ga-careers", theme: "careers", words: 56 }
+  - decks: ["ga-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Irish on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Irish on the theme careers" } }
-  - planned: { id: "ga-environment", theme: "environment", words: 56 }
+  - decks: ["ga-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Irish on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Irish on the theme environment" } }
-  - planned: { id: "ga-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["ga-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Irish on the theme agriculture" } }
     reading_passages:
@@ -426,17 +443,20 @@ units:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Irish on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Irish on the theme cinema" } }
-  - planned: { id: "ga-arts", theme: "arts", words: 51 }
+  - decks: ["ga-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Irish on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Irish on the theme arts" } }
-  - planned: { id: "ga-history", theme: "history", words: 51 }
+  - decks: ["ga-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Irish on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Irish on the theme history" } }
-  - planned: { id: "ga-weddings", theme: "weddings", words: 51 }
+  - decks: ["ga-weddings", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Irish on the theme weddings" } }
     reading_passages:
@@ -446,22 +466,26 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Irish showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Irish showing comparison" } }
-  - planned: { id: "ga-sports", theme: "sports", words: 46 }
+  - decks: ["ga-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Irish on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Irish on the theme sports" } }
-  - planned: { id: "ga-relationships", theme: "relationships", words: 51 }
+  - decks: ["ga-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Irish on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Irish on the theme relationships" } }
-  - planned: { id: "ga-housing", theme: "housing", words: 46 }
+  - decks: ["ga-housing", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Irish on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Irish on the theme housing" } }
-  - planned: { id: "ga-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["ga-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Irish on the theme emergencies" } }
     reading_passages:
@@ -471,7 +495,8 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Irish showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Irish showing reported speech" } }
-  - planned: { id: "ga-law", theme: "law", words: 41 }
+  - decks: ["ga-law", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Irish on the theme law" } }
     reading_passages:
