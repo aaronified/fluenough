@@ -1,0 +1,89 @@
+# Layer for eu-proverbs-1.
+schema: 1
+id: "eu-en-proverbs-1"
+kind: "layer"
+core: "eu-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+description: "25 Basque proverbs from the collection by Jon Aske, as quoted with their English on English Wikiquote (CC BY-SA 4.0). Not yet checked by a Basque speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "eu-3000":
+    native: "It's better to have a good name than to be rich."
+  "eu-3001":
+    native: "The priest's pot is small but tasty."
+  "eu-3002":
+    native: "Life without friends means death without neighbors."
+    bases:
+      "bizitza": { meaning: "life" }
+      "heriotza": { meaning: "death" }
+  "eu-3003":
+    native: "With a good friend the hours are short."
+    bases:
+      "adiskide": { meaning: "friend" }
+  "eu-3004":
+    native: "A promise is a debt, it's always been said."
+    bases:
+      "esan": { meaning: "to say, tell" }
+  "eu-3005":
+    native: "A miserly father begets a squandering son."
+  "eu-3006":
+    native: "A good listener needs few words."
+    bases:
+      "hitz": { meaning: "word" }
+  "eu-3007":
+    native: "Laziness leads many people astray."
+  "eu-3008":
+    native: "It is useless, once the water is gone, to hurry."
+    bases:
+      "presa": { meaning: "hurry" }
+  "eu-3009":
+    native: "The debts made to one's mother are never paid."
+    bases:
+      "inoiz": { meaning: "ever" }
+  "eu-3010":
+    native: "The small sheep, always a lamb."
+  "eu-3011":
+    native: "The satiated cannot see the hungry."
+    bases:
+      "ezin": { meaning: "cannot, could not" }
+  "eu-3012":
+    native: "Old people know much; they were taught by necessity."
+    bases:
+      "erakutsi": { meaning: "to show" }
+  "eu-3013":
+    native: "Those who don't look forward, stay behind."
+  "eu-3014":
+    native: "The old fox sheds its old hair, but not its old habits."
+  "eu-3015":
+    native: "What is in the heart, comes to the tongue."
+  "eu-3016":
+    native: "If you do no wrong, you need not be afraid."
+  "eu-3017":
+    native: "What you want for yourself, want also for others."
+    bases:
+      "nahi": { meaning: "will, wish" }
+  "eu-3018":
+    native: "How you live is how you will die."
+    bases:
+      "bizi": { meaning: "alive" }
+  "eu-3019":
+    native: "As is the music, thus will be the dance."
+    bases:
+      "soinu": { meaning: "noise, sound" }
+      "dantza": { meaning: "dance, dancing" }
+  "eu-3020":
+    native: "Well begun, is half done."
+  "eu-3021":
+    native: "Working and working at it, iron can be pulverized."
+  "eu-3022":
+    native: "The choosy one ends up with the ordinary."
+    bases:
+      "aukera": { meaning: "choice, option" }
+  "eu-3023":
+    native: "A lot of donkeys means a lot of hay."
+    bases:
+      "lasto": { meaning: "straw" }
+  "eu-3024":
+    native: "Lazy people are always busy."
