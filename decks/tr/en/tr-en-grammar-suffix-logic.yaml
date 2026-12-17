@@ -1,0 +1,30 @@
+schema: 1
+id: "tr-en-grammar-suffix-logic"
+kind: "layer"
+core: "tr-grammar-suffix-logic"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Suffix logic: endings stack in a fixed order"
+description: "Ten everyday nouns built up one ending at a time: plural, my, my plural, in my plural, from the Wiktionary declension tables. Not yet checked by a Turkish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Suffix logic: endings stack in a fixed order"
+  slot_name: "form"
+  slots:
+    "noun": "the noun"
+    "plural": "plural (houses)"
+    "my": "my (my house)"
+    "my_plural": "my, plural (my houses)"
+    "in_my_plural": "in my, plural (in my houses)"
+  entries:
+    "ev": "house; home"
+    "okul": "school"
+    "goz": "eye"
+    "kitap": "book"
+    "arkadas": "friend"
+    "cocuk": "child"
+    "oda": "room"
+    "sehir": "city"
+    "kapi": "door"
+    "anne": "mother"
+  notes: "Turkish builds words by adding endings one after another, always in the same order. Wikipedia's page on Turkish grammar says a noun can take up to four types of endings in this order: plural, possession, case, and a personal ending; its example is evlerden, from the houses, which is ev, house, plus -ler, plural, plus -den, from. Here the same chain is built on a few nouns: ev, evler, evim, evlerim, evlerimde. Each ending still follows vowel harmony, so the vowels of the endings change from word to word (okullarımda, gözlerimde). Wikipedia also notes that the possessive ending can come before the plural (teyzelerim is the usual order, but the first person plural suffix of possession can come first). Sources: Wiktionary's declension tables of the nouns; Wikipedia, Turkish grammar."

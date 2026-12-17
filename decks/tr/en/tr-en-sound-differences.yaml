@@ -1,0 +1,26 @@
+schema: 1
+id: "tr-en-sound-differences"
+kind: "layer"
+core: "tr-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Spelling and sound"
+description: "Nine pairs of everyday words that show the Turkish letters that English lacks or uses differently: dotless ı and dotted i, ö, ü, c and ç, ş, k and g next to front vowels, the circumflex and the soft g. Taken from Wikipedia's pages on the Turkish alphabet and Turkish phonology and the Wiktionary entries of the words. Not yet checked by a Turkish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Spelling and sound"
+  slot_name: "word"
+  slots:
+    "first": "the first word of the pair"
+    "second": "the second word of the pair"
+  entries:
+    "dotless-i-dotted-i": "first: kır (uncultivated area); second: kir (dirt); dotless ı is a back vowel, dotted i a front vowel"
+    "o-umlaut-o": "first: göl (lake); second: gol (goal); ö is a rounded front vowel, o a rounded back vowel"
+    "u-u-umlaut": "first: kul (slave); second: kül (ash); u is a back vowel, ü its front rounded counterpart"
+    "c-c-cedilla": "first: cam (glass); second: çam (pine); c is said like English j, ç like English ch"
+    "k-g": "first: kar (snow); second: gar (station); k is voiceless, g is voiced"
+    "k-k-circumflex": "first: kar (snow); second: kâr (profit); the circumflex marks a palatalised k before a"
+    "s-cedilla-s": "first: kaş (eyebrow); second: kas (A muscle); ş is said like English sh, s like English s"
+    "s-s-cedilla": "first: sen (you); second: şen (happy); s is said like English s, ş like English sh"
+    "y-soft-g": "first: ay (moon); second: ağ (a mesh of string); ğ lengthens the vowel before it and is not said as a consonant"
+  notes: "Turkish spelling is highly regular: Wikipedia says the alphabet has 29 letters, eight of them vowels, and represents modern Turkish pronunciation with a high degree of accuracy, so a word's pronunciation is usually identified by its spelling. Dotted and dotless I are separate letters (the lowercase of I is dotless ı, the lowercase of İ is i). Of the vowels, ı and i, u and ü, o and ö are pairs that differ in frontness. The letter c is said like English j and ç like English ch; ş is like English sh. Wikipedia's page on Turkish phonology says the velars k and g are palatalised next to front vowels, and that a circumflex (kâr, profit, against kar, snow) marks that palatalisation before a. The soft g, ğ, is not a consonant between vowels: it lengthens or glides (ağ). Each word's IPA here is Wiktionary's, where it gives one for both words of a pair. Sources: Wikipedia, Turkish alphabet; Wikipedia, Turkish phonology; Wiktionary entries kır, kir, göl, gol, kul, kül, cam, çam, kar, gar, kâr, kaş, kas, sen, şen, ay, ağ."

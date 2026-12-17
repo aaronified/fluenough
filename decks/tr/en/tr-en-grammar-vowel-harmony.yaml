@@ -1,0 +1,27 @@
+schema: 1
+id: "tr-en-grammar-vowel-harmony"
+kind: "layer"
+core: "tr-grammar-vowel-harmony"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Vowel harmony: the ending follows the last vowel"
+description: "Nine everyday nouns, one for each last vowel, shown with the plural, the locative and my, from the Wiktionary declension tables. Not yet checked by a Turkish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Vowel harmony: the ending follows the last vowel"
+  slot_name: "ending"
+  slots:
+    "plural": "plural: more than one (-ler or -lar)"
+    "locative": "locative: in, at (-de, -da, -te, -ta)"
+    "my": "my (-im, -ım, -um, -üm)"
+  entries:
+    "araba": "car"
+    "kiz": "girl"
+    "ev": "house; home"
+    "sehir": "city"
+    "kol": "arm"
+    "okul": "school"
+    "goz": "eye"
+    "gun": "day"
+    "kitap": "book"
+  notes: "Turkish suffixes take their vowel from the last vowel of the word. Wikipedia's page on Turkish grammar says some suffixes show two-way harmony between e and a, like the plural -ler or -lar: the e form after i, e, ö or ü (evler, günler), the a form after a, ı, o, u (kızlar, okullar). Other suffixes show four-way harmony between i, ı, u and ü, like the possessive -im, -ım, -um, -üm, found after syllables with their own vowels or after e, a, o, ö respectively: evim, gözüm, kızım, okulum. The locative -de or -da changes in the same way, and starts with t after a voiceless consonant (kitapta, from kitap). A consonant can also change when a vowel follows: kitap becomes kitabım. Sources: Wiktionary's declension tables of the nouns; Wikipedia, Turkish grammar."

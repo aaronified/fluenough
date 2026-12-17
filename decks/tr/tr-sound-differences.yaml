@@ -1,0 +1,76 @@
+schema: 1
+id: "tr-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "tr", iso639_3: "tur", name: "Turkish", script: "latin", tts: "tr-TR", icon: "Tr" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "ı and i"
+      key: "dotless-i-dotted-i"
+      forms:
+        "first": "kır"
+        "second": "kir"
+    - lemma: "ö and o"
+      key: "o-umlaut-o"
+      forms:
+        "first": "göl"
+        "second": "gol"
+      ipas:
+        "first": "ˈɟøl"
+        "second": "ˈɡoɫ"
+    - lemma: "u and ü"
+      key: "u-u-umlaut"
+      forms:
+        "first": "kul"
+        "second": "kül"
+      ipas:
+        "first": "ˈkʊl"
+        "second": "ˈcyl"
+    - lemma: "c and ç"
+      key: "c-c-cedilla"
+      forms:
+        "first": "cam"
+        "second": "çam"
+      ipas:
+        "first": "ˈd͡ʒam"
+        "second": "t͡ʃɑm"
+    - lemma: "k and g"
+      key: "k-g"
+      forms:
+        "first": "kar"
+        "second": "gar"
+      ipas:
+        "first": "ˈkaɾ"
+        "second": "ˈɡaɾ"
+    - lemma: "k with a and â"
+      key: "k-k-circumflex"
+      forms:
+        "first": "kar"
+        "second": "kâr"
+      ipas:
+        "first": "ˈkaɾ"
+        "second": "ˈcaːɾ"
+    - lemma: "ş and s"
+      key: "s-cedilla-s"
+      forms:
+        "first": "kaş"
+        "second": "kas"
+    - lemma: "s and ş"
+      key: "s-s-cedilla"
+      forms:
+        "first": "sen"
+        "second": "şen"
+      ipas:
+        "first": "sæn"
+        "second": "ʃen"
+    - lemma: "y and ğ"
+      key: "y-soft-g"
+      forms:
+        "first": "ay"
+        "second": "ağ"
+      ipas:
+        "first": "ɑj"
+        "second": "ˈaː"
