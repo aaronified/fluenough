@@ -1,0 +1,378 @@
+schema: 1
+id: "hu-weather"
+part: "core"
+kind: "vocab"
+language: { code: "hu", iso639_3: "hun", name: "Hungarian", script: "latin", tts: "hu-HU", icon: "M" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Hungarian entries (CC BY-SA), kaikki.org dump of 2026-10-30"
+theme: "weather"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "hu-1000"
+    target: "nap"
+    ipa: "ˈnɒp"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1001"
+    target: "ég"
+    ipa: "ˈeːɡ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1002"
+    target: "esik"
+    ipa: "ˈɛʃik"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1003"
+    target: "hó"
+    ipa: "ˈhoː"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1004"
+    target: "szél"
+    ipa: "ˈseːl"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1005"
+    target: "csillag"
+    ipa: "ˈt͡ʃilːɒɡ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1006"
+    target: "hold"
+    ipa: "ˈhold"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1007"
+    target: "időjárás"
+    ipa: "ˈidøːjaːraːʃ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1008"
+    target: "felhő"
+    ipa: "ˈfɛlɦøː"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1009"
+    target: "vihar"
+    ipa: "ˈviɦɒr"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1010"
+    target: "fok"
+    ipa: "ˈfok"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1011"
+    target: "jég"
+    ipa: "ˈjeːɡ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1012"
+    target: "köd"
+    ipa: "ˈkød"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1013"
+    target: "száraz"
+    ipa: "ˈsaːrɒz"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1014"
+    target: "fúj"
+    ipa: "ˈfuːj"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1015"
+    target: "süt"
+    ipa: "ˈʃyt"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1016"
+    target: "hűvös"
+    ipa: "ˈhyːvøʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1017"
+    target: "nedves"
+    ipa: "ˈnɛdvɛʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1018"
+    target: "hőmérséklet"
+    ipa: "ˈhøːmeːrʃeːklɛt"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1019"
+    target: "hőség"
+    ipa: "ˈhøːʃeːɡ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1020"
+    target: "villám"
+    ipa: "ˈvilːaːm"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1021"
+    target: "napos"
+    ipa: "ˈnɒpoʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1022"
+    target: "esős"
+    ipa: "ˈɛʃøːʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1023"
+    target: "égbolt"
+    ipa: "ˈeːɡbolt"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1024"
+    target: "fagy"
+    ipa: "ˈfɒɟ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1025"
+    target: "szivárvány"
+    ipa: "ˈsivaːrvaːɲ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1026"
+    target: "szeles"
+    ipa: "ˈsɛlɛʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1027"
+    target: "napsütés"
+    ipa: "ˈnɒpʃyteːʃ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1028"
+    target: "felhős"
+    ipa: "ˈfɛlɦøːʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1029"
+    target: "derült"
+    ipa: "ˈdɛrylt"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1030"
+    target: "pára"
+    ipa: "ˈpaːrɒ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1031"
+    target: "szellő"
+    ipa: "ˈsɛlːøː"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1032"
+    target: "fagyos"
+    ipa: "ˈfɒɟoʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1033"
+    target: "pocsolya"
+    ipa: "ˈpot͡ʃojɒ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1034"
+    target: "zápor"
+    ipa: "ˈzaːpor"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1035"
+    target: "ködös"
+    ipa: "ˈkødøʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1036"
+    target: "mennydörgés"
+    ipa: "ˈmɛɲdørɡeːʃ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1037"
+    target: "olvad"
+    ipa: "ˈolvɒd"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1038"
+    target: "előrejelzés"
+    ipa: "ˈɛløːrɛjɛlzeːʃ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1039"
+    target: "borús"
+    ipa: "ˈboruːʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1040"
+    target: "hűl"
+    ipa: "ˈhyːl"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1041"
+    target: "havas"
+    ipa: "ˈhɒvɒʃ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1042"
+    target: "jégeső"
+    ipa: "ˈjeːɡɛʃøː"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1043"
+    target: "tócsa"
+    ipa: "ˈtoːt͡ʃɒ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1044"
+    target: "levegő"
+    ipa: "ˈlɛvɛɡøː"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "hu-1045"
+    target: "éghajlat"
+    ipa: "ˈeːkhɒjlɒt"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
