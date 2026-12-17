@@ -1,0 +1,79 @@
+# Persian's situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Persian deck, so progress, audio and notes are the card's own.
+# Nothing is composed here: the phrases are the course's own phrasebook cards and the
+# words are vocabulary cards of its theme decks (A1 and the Wiktionary-sourced A2/B1 units).
+# Fourteen sheets, English titles only; only words widely used in the scene are listed, and
+# the phrasebook has few phrases, so most sheets list words only.
+# Draft: the choice of cards needs a Persian reviewer.
+schema: 1
+id: "fa-situations"
+name: "Persian situations"
+kind: "situations"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Persian speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["fa-0006", "fa-0007", "fa-0010"]
+    words: ["fa-2562", "fa-2560", "fa-2159", "fa-2363", "fa-2354", "fa-2569", "fa-2011", "fa-2014"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["fa-0006", "fa-0007", "fa-0010"]
+    words: ["fa-2421", "fa-2420", "fa-2354", "fa-2355", "fa-2356", "fa-2359", "fa-2363", "fa-2364", "fa-2362", "fa-2358"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["fa-0006", "fa-0007"]
+    words: ["fa-2718", "fa-5156", "fa-5160", "fa-2334", "fa-2335", "fa-2336", "fa-0118", "fa-0120", "fa-0119", "fa-2315"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The doctor" }
+    words: ["fa-5112", "fa-2156", "fa-2157", "fa-2701", "fa-2702", "fa-5118", "fa-5113", "fa-5131", "fa-5136", "fa-5120"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions" }
+    phrases: ["fa-0010", "fa-0019"]
+    words: ["fa-2490", "fa-2491", "fa-2493", "fa-2495", "fa-2497", "fa-2499", "fa-2011", "fa-2014", "fa-2001", "fa-2002"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and buses" }
+    words: ["fa-2564", "fa-2496", "fa-2563", "fa-2561", "fa-5354", "fa-5357", "fa-1930", "fa-1931"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    words: ["fa-2717", "fa-5687", "fa-2840", "fa-2854", "fa-2779", "fa-2778", "fa-2811", "fa-5682"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post office" }
+    words: ["fa-5695", "fa-5690", "fa-5691", "fa-5707", "fa-5696", "fa-5704", "fa-2499"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank" }
+    words: ["fa-2703", "fa-5689", "fa-2363", "fa-2364", "fa-2362", "fa-5107", "fa-5111", "fa-5702", "fa-5699", "fa-2358"]
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and apologies" }
+    phrases: ["fa-0001", "fa-0002", "fa-0003", "fa-0004", "fa-0005", "fa-0007", "fa-0008", "fa-0009", "fa-0010", "fa-0015", "fa-0016", "fa-0017", "fa-0018"]
+    words: ["fa-0101", "fa-0102"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["fa-0020"]
+    words: ["fa-5980", "fa-5983", "fa-5982", "fa-6002", "fa-2746", "fa-2701", "fa-5992", "fa-5994", "fa-2745", "fa-5112"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    words: ["fa-2723", "fa-2722", "fa-5192", "fa-5193", "fa-1391", "fa-1392", "fa-5188", "fa-2771", "fa-0400", "fa-5204"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    words: ["fa-2140", "fa-2141", "fa-0412", "fa-2145", "fa-2146", "fa-2144", "fa-1389", "fa-2148", "fa-2147", "fa-2149"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["fa-0011", "fa-0012", "fa-0013", "fa-0014"]
+    words: ["fa-2570", "fa-2568", "fa-2565", "fa-5354", "fa-5353", "fa-5359", "fa-5685", "fa-5349", "fa-5356", "fa-2778"]
