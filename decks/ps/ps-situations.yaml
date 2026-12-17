@@ -1,0 +1,58 @@
+# Pashto's situation sheets (#724, #1145): lists of card ids, never card text. Every id is a
+# card of a Pashto deck, so progress, audio and notes are the card's own. Nothing is composed
+# here: the phrases are the course's own phrasebook cards and the words are vocabulary cards of
+# its theme decks. Nine sheets, English titles only; hotel, post, bank and travel are not
+# written because no deck has their words yet and Tatoeba has no Pashto pair for them.
+# Draft: the choice of cards needs a Pashto reviewer.
+schema: 1
+id: "ps-situations"
+name: "Pashto situations"
+kind: situations
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", rtl: true, tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Pashto speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and thanks" }
+    phrases: ["ps-0001", "ps-0002", "ps-0003", "ps-0004", "ps-0005", "ps-0006", "ps-0007", "ps-0008", "ps-0009", "ps-0010", "ps-0015", "ps-0016", "ps-0017", "ps-0018"]
+    words: ["ps-0101", "ps-0102"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["ps-0006", "ps-0007"]
+    words: ["ps-3307", "ps-2704", "ps-2733", "ps-0118", "ps-0120", "ps-0119", "ps-2703", "ps-2700", "ps-2710", "ps-2714", "ps-2701", "ps-2716", "ps-2735", "ps-1805", "ps-1811"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["ps-0006", "ps-0007"]
+    words: ["ps-2900", "ps-2901", "ps-2902", "ps-1302", "ps-1810", "ps-1806", "ps-2000", "ps-0108", "ps-0109", "ps-0110", "ps-0112", "ps-2607", "ps-2608", "ps-2801"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["ps-0006", "ps-0007"]
+    words: ["ps-3102", "ps-1802", "ps-0130", "ps-3007", "ps-3008", "ps-2900"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and buses" }
+    words: ["ps-3103", "ps-3101", "ps-3100", "ps-3104", "ps-1802", "ps-1803", "ps-2201", "ps-0130"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions" }
+    phrases: ["ps-0019", "ps-0011"]
+    words: ["ps-0130", "ps-3007", "ps-3008", "ps-3000", "ps-3001", "ps-3002", "ps-3003", "ps-3004", "ps-3005", "ps-3006", "ps-3315", "ps-3314"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The doctor" }
+    phrases: ["ps-0020", "ps-0011"]
+    words: ["ps-2504", "ps-3308", "ps-3222", "ps-3200", "ps-3202", "ps-3209", "ps-3208", "ps-3203", "ps-3218", "ps-3215"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["ps-0020", "ps-0011", "ps-0013"]
+    words: ["ps-2504", "ps-3308"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    words: ["ps-2304", "ps-2500", "ps-3300", "ps-3401", "ps-3407", "ps-1814"]
