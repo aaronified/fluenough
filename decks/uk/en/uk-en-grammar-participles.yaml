@@ -3,17 +3,17 @@ id: "uk-en-grammar-participles"
 kind: "layer"
 core: "uk-grammar-participles"
 native: { code: "en", iso639_3: "eng", name: "English" }
-name: "Participles: -ючи, -вши and -ний"
+name: "Participles: ючи (yuchy), вши (vshy) and ний (nyi)"
 license: "CC-BY-SA-4.0"
 description: "Fifteen verbs with their participles: the adverbial participle of the present (reading while), the adverbial participle of the past (having read) and the passive participle (read, as in a read book). A cell is empty where the verb's table has no such form. Not yet checked by a Ukrainian speaker: please report any mistake."
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
-  name: "Participles: -ючи, -вши and -ний"
+  name: "Participles: ючи (yuchy), вши (vshy) and ний (nyi)"
   slot_name: "participle"
   slots:
-    "adverbial-present": "while doing it (adverbial participle, present: -чи)"
-    "adverbial-past": "having done it (adverbial participle, past: -вши)"
-    "passive-past": "done, as an adjective (passive participle: -ний or -тий)"
+    "adverbial-present": "while doing it (adverbial participle, present: чи (chy))"
+    "adverbial-past": "having done it (adverbial participle, past: вши (vshy))"
+    "passive-past": "done, as an adjective (passive participle: ний (nyi) or тий (tyi))"
   entries:
     "chytaty": "to read"
     "znaty": "to know"

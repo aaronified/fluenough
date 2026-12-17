@@ -6,7 +6,7 @@ kind: "vocab"
 language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
-source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #8347307, #8044112, #6740132, #6886684, #8044113, #5935834, #7723416, #8227748, #8075922, #6566450, #5707082, #5898125, #7107655, #6639553, #12470520, #5935938; English sentence ids #1098495, #2890947, #2647342, #6886622, #2890947, #2111772, #2549712, #4500046, #6358613, #269102, #2358407, #3908546, #1258918, #1890911, #3310836, #2283723. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
+source: "Ukrainian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Ukrainian sentence ids #8347307, #8044112, #6740132, #6886684, #8044113, #5935834, #7723416, #8227748, #8075922, #6566450, #5707082, #5702468, #7107655, #6639553, #12470520, #5935938; English sentence ids #1098495, #2890947, #2647342, #6886622, #2890947, #2111772, #2549712, #4500046, #6358613, #269102, #2358407, #3908518, #1258918, #1890911, #3310836, #2283723. Grammar statements in the notes: English Wikipedia (Ukrainian grammar) and English Wiktionary (CC BY-SA)."
 cards:
   - id: "uk-9300"
     target: "Я буду їсти."
@@ -130,16 +130,16 @@ cards:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5707082" }
     bases: [{ word: "Я", ref: "uk-0103" }, { word: "візьму", base: "взяти", reading: "vziaty" }, { word: "суші", base: "суші", reading: "sushi" }]
   - id: "uk-9311"
-    target: "Я йому це скажу."
-    reading: "Ya yomu tse skazhu."
-    ipa: "jɑ jɔˈmu tsɛ skɑˈʒu"
-    phonetic: "[jɑ joˈmu t̪s̪ɛ s̪kɐˈʒu]"
+    target: "Хто їй скаже?"
+    reading: "Khto yii skazhe?"
+    ipa: "xtɔ jij ˈskɑʒɛ"
+    phonetic: "[xt̪ɔ jij ˈs̪kɑʒe]"
     phonetic_source: "rules"
     pos: "phrase"
     tags: ["grammar"]
     notes:
-      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5898125" }
-    bases: [{ word: "Я", ref: "uk-0103" }, { word: "йому", ref: "uk-0105" }, { word: "це", ref: "uk-1378" }, { word: "скажу", base: "сказати", reading: "skazaty" }]
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5702468" }
+    bases: [{ word: "Хто", ref: "uk-1300" }, { word: "їй", ref: "uk-0106" }, { word: "скаже", base: "сказати", reading: "skazaty" }]
   - id: "uk-9312"
     target: "Я вам покажу."
     reading: "Ya vam pokazhu."
