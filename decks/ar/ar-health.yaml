@@ -1,0 +1,200 @@
+# Arabic A2/B1 word unit ar-health (theme health). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-health"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "health"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-5294"
+    target: "كشف"
+    reading: "kashf"
+    ipa: "kaʃf"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%B4%D9%81" }
+    bases: "self"
+  - id: "ar-5296"
+    target: "دواء"
+    reading: "dawāʾ"
+    ipa: "dawaːʔ"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%88%D8%A7%D8%A1" }
+    bases: "self"
+  - id: "ar-5298"
+    target: "الطب"
+    reading: "aṭ-ṭibb"
+    ipa: "ʔatˤtˤibb"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D8%B7%D8%A8" }
+    bases: "self"
+  - id: "ar-5299"
+    target: "عنق"
+    reading: "ʿunuq"
+    ipa: "ʕunuq"
+    pos: "noun"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%86%D9%82" }
+    bases: "self"
+  - id: "ar-5300"
+    target: "كلية"
+    reading: "kulya"
+    ipa: "kulja"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%84%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-5302"
+    target: "داء"
+    reading: "dāʾ"
+    ipa: "daːʔ"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D8%A1" }
+    bases: "self"
+  - id: "ar-5307"
+    target: "اضطراب"
+    reading: "iḍṭirāb"
+    ipa: "ʔidˤtˤiraːb"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8" }
+    bases: "self"
+  - id: "ar-5309"
+    target: "حساسية"
+    reading: "ḥasāsiyya"
+    ipa: "ħasaːsijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-5310"
+    target: "فك"
+    reading: "fakk"
+    ipa: "fakk"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%83" }
+    bases: "self"
+  - id: "ar-5313"
+    target: "مناعة"
+    reading: "manāʿa"
+    ipa: "manaːʕa"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%86%D8%A7%D8%B9%D8%A9" }
+    bases: "self"
+  - id: "ar-5320"
+    target: "استشارة"
+    reading: "istishāra"
+    ipa: "ʔistiʃaːra"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-5321"
+    target: "رحم"
+    reading: "raḥim"
+    ipa: "raħim"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%AD%D9%85" }
+    bases: "self"
+  - id: "ar-5326"
+    target: "سعال"
+    reading: "suʿāl"
+    ipa: "suʕaːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%B9%D8%A7%D9%84" }
+    bases: "self"
+  - id: "ar-5331"
+    target: "مفصل"
+    reading: "mafṣil"
+    ipa: "mafsˤil"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%81%D8%B5%D9%84" }
+    bases: "self"
+  - id: "ar-5332"
+    target: "هيكل"
+    reading: "haykal"
+    ipa: "hajkal"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%8A%D9%83%D9%84" }
+    bases: "self"
+  - id: "ar-5333"
+    target: "وباء"
+    reading: "wabāʾ"
+    ipa: "wabaːʔ"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%A8%D8%A7%D8%A1" }
+    bases: "self"
+  - id: "ar-5334"
+    target: "جائحة"
+    reading: "jāʾiḥa"
+    ipa: "dʒaːʔiħa"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%A7%D8%A6%D8%AD%D8%A9" }
+    bases: "self"
+  - id: "ar-5336"
+    target: "زائدة"
+    reading: "zāʾida"
+    ipa: "zaːʔida"
+    pos: "noun"
+    gender: "f"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D8%A7%D8%A6%D8%AF%D8%A9" }
+    bases: "self"
+  - id: "ar-5337"
+    target: "شريان"
+    reading: "shiryān"
+    ipa: "ʃirjaːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D9%8A%D8%A7%D9%86" }
+    bases: "self"
