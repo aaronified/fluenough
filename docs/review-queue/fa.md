@@ -99,3 +99,5 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-2297 | food | note | Note says gilâs came from Greek with k turned to g; confirm, and the link to gelâs glass | FA-140 | 2026-12-01 |
 | fa-2158 | work | note | Note says mohandes is also a polite title before a name, like doktor; check the register | FA-140 | 2026-12-01 |
 | fa-2002 | location | note | Note adds that the spelling also writes dowr, a turn; check this second reading is worth a learner's note | FA-140 | 2026-12-01 |
+| course-wide | A2/B1 word units (fa-5000 to fa-6142) | reading | Readings are Wiktionary's Iranian (Tehran) romanisation of each entry, with ā written â and ġ written q; not confirmed by a Persian speaker (the ezafe-free single-word entries only) | FA-200 | 2026-12-17 |
+| course-wide | A2/B1 word units (fa-5000 to fa-6142) | meaning | Each meaning is the first sense Wiktionary gives for the headword; some are narrow or literary senses of a homograph and a reviewer should drop or reword any a learner would not meet | FA-200 | 2026-12-17 |
