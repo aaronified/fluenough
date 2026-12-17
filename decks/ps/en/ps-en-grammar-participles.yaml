@@ -1,0 +1,25 @@
+schema: 1
+id: "ps-en-grammar-participles"
+kind: "layer"
+core: "ps-grammar-participles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The past participle"
+description: "The past participle of seven verbs, masculine singular, masculine plural and feminine. Not yet checked by a Pashto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The past participle"
+  slot_name: "form"
+  slots:
+    "masc-sg": "masculine singular, -ay"
+    "masc-pl": "masculine plural, -i"
+    "fem": "feminine, singular and plural, -e"
+  entries:
+    "tlel": "تلل (tləl), to go: the past participle is تللی (tlə́lay), gone."
+    "ratlel": "راتلل (rātlə́l), to come: the past participle is راتللی (rātlə́lay), come."
+    "xwarel": "خوړل (xwaṛə́l), to eat: the past participle is خوړلی (xwaṛə́lay), eaten."
+    "balel": "بلل (balə́l), to call: the past participle is بللی (balə́lay), called."
+    "kedel": "کېدل (kedə́l), to become: the past participle is کېدلی (kedə́lay), become."
+    "rawrel": "راوړل (rāwṛə́l), to bring: the past participle is راوړلی (rāwṛə́lay), brought."
+    "manel": "منل (manə́l), to accept: the past participle is منلی (manə́lay), accepted."
+  notes: "The past participle is the past stem of the verb with the suffix -ay (masculine singular), -i (masculine plural) or -e (feminine) (Wikipedia, Pashto grammar: Verbs, participle). It is used in the perfect tenses: the present perfect is the participle and the present of to be, as in تللی یم (tlə́lay yəm), I have gone (Wiktionary, تلل), and the past perfect is the participle and the past of to be. In the present perfect and past perfect, the participle and to be agree with the subject of an intransitive verb, and with the object of a transitive one, which puts the subject in the oblique case (Wikipedia, Pashto grammar: Verbs, participle, agreement). Wikipedia also describes a present participle made with -unk-: it is not in the tables here because the dictionary tables give no row for it. Plural and feminine cells are made by the suffix rule from the masculine singular row, not copied from a table."

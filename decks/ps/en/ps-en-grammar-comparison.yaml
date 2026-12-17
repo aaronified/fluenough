@@ -1,0 +1,19 @@
+schema: 1
+id: "ps-en-grammar-comparison"
+kind: "layer"
+core: "ps-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Comparing"
+description: "The word for than and than all, with the one Tatoeba sentence that uses it. Not yet checked by a Pashto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Comparing"
+  slot_name: "marker"
+  slots:
+    "marker": "the word"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "tar": "تر (tər), than or until, puts the thing compared with in the oblique case before the adjective; تر ټولو (tər ṭolo), than all, makes the superlative. Example from Tatoeba: Burj Khalifa is currently the tallest skyscraper in the world. (sentence 4269825, translation 1399479)."
+    "der": "ډېر (ḍér), very, much, many: the word that says more (Wiktionary, ډير: very, much, many). No Tatoeba sentence for it in a comparison."
+  notes: "Wikipedia says that the preposition تر (tər) \"is used in comparative and superlative constructions\" and gives the pattern X تر Y adjective, X is more than Y: the adjective has no comparative ending of its own. This unit is thin: no other word or pattern of comparison has a Wiktionary entry that says so, and the only Pashto-English pair on Tatoeba that compares is the superlative below, so nothing more is written. The adjectives that do the comparing are the ones of the describing unit."

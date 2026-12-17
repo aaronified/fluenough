@@ -1,0 +1,25 @@
+schema: 1
+id: "ps-en-grammar-postpositions"
+kind: "layer"
+core: "ps-grammar-postpositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Prepositions and postpositions"
+description: "Eight little words that join a noun to the sentence, with a Tatoeba sentence for three of them. Not yet checked by a Pashto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Prepositions and postpositions"
+  slot_name: "marker"
+  slots:
+    "marker": "the word or pattern"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "pa-ke": "په ... کې (pə ke), in or at: a circumposition. په (pə) goes before the noun and کې (ke) after it: په کور کې (pə kor ke), at home. Wiktionary has په (pə) as a preposition, in, at, and کې (ke) as a postposition, in. Example from Tatoeba: She is at home. (sentence 13848936, translation 3314422)."
+    "ta": "ته (ta), to: a postposition that follows the place or person: it follows the place or person and denotes the destination or the one something is for (Wikipedia, Pashto grammar: Postpositions; Wiktionary, ته: postposition, to). No Tatoeba sentence with it was clear enough to use."
+    "sara": "سره (sara), with: a postposition; the noun before it can be marked by د (də), of, as in د ماری سره (də māri sara), with Mary, in the sentence below. Example from Tatoeba: I don't think Tom knows the man who's talking to Mary. (sentence 7876000, translation 6352955)."
+    "lapara": "لپاره (lapāra), for: a postposition (Wiktionary: postposition, for). Wiktionary also gives the spelling دپاره (dəpāra). No Tatoeba sentence."
+    "pase": "پسې (pəse), after or behind: a postposition (Wiktionary: postposition, after, behind). No Tatoeba sentence."
+    "be-la": "بې له (be la), without: a preposition made of two words, with له (la) before the noun (Wiktionary: preposition, without). No Tatoeba sentence."
+    "bande": "باندې (bā́nde), upon or above: Wiktionary lists it as an adverb; it is used after a noun to say on or above. No Tatoeba sentence."
+    "tar": "تر (tər), than, until: a preposition that also builds comparisons: تر ټولو (tər ṭolo) is than all, the superlative (Wikipedia, Pashto grammar: Adpositions). Example from Tatoeba: Burj Khalifa is currently the tallest skyscraper in the world. (sentence 4269825, translation 1399479)."
+  notes: "Pashto has prepositions, postpositions and circumpositions: a word that goes before the noun, one that goes after, and a pair that go round it (Wikipedia, Pashto grammar: Adpositions). Adpositions generally govern the oblique or the ablative case of their noun, so the noun can change shape after them (see the oblique case unit). Only the markers a Wiktionary entry gives are listed here, and a cell is empty where no Tatoeba sentence uses the word clearly: the sources do not say more. The sentences of the next deck use په ... کې (pə ke) for being at a place."

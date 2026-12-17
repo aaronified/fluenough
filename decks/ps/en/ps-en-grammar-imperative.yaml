@@ -1,0 +1,27 @@
+schema: 1
+id: "ps-en-grammar-imperative"
+kind: "layer"
+core: "ps-grammar-imperative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Commands"
+description: "Six verbs in the command form, singular and plural, imperfective and perfective, and the negative. Not yet checked by a Pashto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Commands"
+  slot_name: "command"
+  slots:
+    "sg": "command to one person, imperfective (go on doing it)"
+    "pl": "command to more than one person, imperfective"
+    "sg-perf": "command to one person, perfective (do it once)"
+    "pl-perf": "command to more than one person, perfective"
+    "neg-sg": "negative command to one person, with مه (mə́)"
+    "neg-pl": "negative command to more than one person, with مه (mə́)"
+  entries:
+    "tlel": "تلل (tləl), to go: the imperfective command is ځه (źá), the perfective لاړ شه (lā́ṛ ša); the stems differ."
+    "ratlel": "راتلل (rātlə́l), to come: the imperfective is راځه (rāźá), the perfective راشه (rā́ša)."
+    "xwarel": "خوړل (xwaṛə́l), to eat: the imperfective is خوره (xwará), the perfective takes the prefix و (wə́): وخوره (wə́ xwara)."
+    "kedel": "کېدل (kedə́l), to become: the imperfective is کېږه (keǵá), the perfective وشه (wə́ ša)."
+    "balel": "بلل (balə́l), to call: the imperfective is بوله (bolá), the perfective وبوله (wə́ bola)."
+    "rawrel": "راوړل (rāwṛə́l), to bring: the stress moves from the ending in the imperfective, راوړه (rāwṛá), to the prefix in the perfective, راوړه (rā́wṛa); the spelling is the same."
+  notes: "A command is made on the present stem with an ending for the number of people told: -a (or -á with the stress on the ending) to one person and -əy to more than one; the plural is also the form of respectful address to one person (Wikipedia, Pashto grammar: Verbs, imperative form). The imperfective command asks for an action that goes on or is repeated, the perfective one for an action to be done once; the perfective takes the prefix و (wə́) or, for prefixed verbs, moves the stress to the prefix. A negative command takes مه (mə́) before the verb, and the stress moves to مه (mə́). No Tatoeba pair and no Wiktionary example sentence with a command could be used, so this unit has no sentence deck."

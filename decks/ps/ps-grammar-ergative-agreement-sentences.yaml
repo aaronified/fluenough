@@ -1,0 +1,21 @@
+# The ergative past in a sentence. Real Tatoeba pairs only; nothing here is composed.
+schema: 1
+id: "ps-grammar-ergative-agreement-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ps", iso639_3: "pus", name: "Pashto", script: "perso_arabic", rtl: true, tts: "ps", icon: "پ" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Pashto sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Pashto sentence ids #7875988; English sentence ids #287408. Readings are written from the spelling (stress only where Wiktionary shows it); base glosses from English Wiktionary or the Tatoeba translation."
+cards:
+  - id: "ps-9040"
+    target: "دده بی احتیاطی دا پیښه رامنځته کړه"
+    reading: "dədə be ehtiyāti dā pex̌a rāmanźta kṛa"
+    ipa: "dədə be ehtijɑti dɑ peʂa rɑmandzta kɽa"
+    phonetic: "[d̪əd̪ə be eht̪ijɑt̪i d̪ɑ peʂä rɑmändzt̪ä kɽä]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7875988" }
+    bases: [{ word: "دده", base: "ده", reading: "dədə" }, { word: "بی", base: "بې", reading: "be" }, { word: "احتیاطی", base: "احتیاطي", reading: "ehtiyāti" }, { word: "دا", base: "دا", reading: "dā" }, { word: "پیښه", base: "پیښه", reading: "pex̌a" }, { word: "رامنځته", base: "رامنځته", reading: "rāmanźta" }, { word: "کړه", base: "کول", reading: "kṛa" }]

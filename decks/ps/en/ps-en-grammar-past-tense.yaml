@@ -1,0 +1,26 @@
+schema: 1
+id: "ps-en-grammar-past-tense"
+kind: "layer"
+core: "ps-grammar-past-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Past tense"
+description: "The simple past of three intransitive verbs, one form for each person, number and gender. Not yet checked by a Pashto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Past tense"
+  slot_name: "person"
+  slots:
+    "زه": "I, زه (zə)"
+    "ته": "you (one person), ته (tə)"
+    "هغه (m)": "he, a man or a masculine thing, هغه (haġə́)"
+    "هغه (f)": "she, a woman or a feminine thing, هغه (haġə́)"
+    "موږ": "we, موږ (muǵ)"
+    "تاسو": "you (more than one person), تاسو (tāso)"
+    "دوی (m)": "they, men or a mixed group, دوی (dūy)"
+    "دوی (f)": "they, women only, دوی (dūy)"
+  entries:
+    "tlel": "تلل (tləl), to go: the past of an intransitive verb agrees with the subject. The stem is لاړ (lā́ṛ-), not the infinitive without -əl."
+    "kedel": "کېدل (kedə́l), to become: the simple past is made on the stem شو- (šw-), not on the infinitive."
+    "ratlel": "راتلل (rātlə́l), to come: the simple past is made on the stem راغ- (rā́ġ-); the third person singular masculine is راغی (rā́ġay)."
+  notes: "The past is made of a past stem and a personal ending: -əm (I), -e (you, one person), -ə (he) or -a (she), -u (we), -əy (you, more than one person), -əl (they, men or a mixed group) and -e (they, women only) (Wikipedia, Pashto grammar: Verbs, verbal suffixes). With an intransitive verb such as these three, the verb agrees with the subject. With a transitive verb the past agrees with the object instead, and the subject goes into the oblique case: see the next deck, the ergative construction. The stems are not always the infinitive without -əl: تلل (tləl) has لاړ (lā́ṛ-), کېدل (kedə́l) has شو (šw-) and راتلل (rātlə́l) has راغ (rā́ġ-). The cells come from the Wiktionary tables; stress follows them."

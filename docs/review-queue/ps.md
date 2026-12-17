@@ -149,3 +149,15 @@ Doubts about the course as a whole (not rows, as the README says):
 | ps-3318 | places | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
 | ps-3101 | transport | reading | no IPA in the entry; vowels follow the printed romanisation and stress is as printed | PS-130 | 2026-12-01 |
 | ps-3003 | directions | reading | the entry prints loediź and IPA loeˈdidz; the vowels of the first syllable are unclear | PS-130 | 2026-12-01 |
+| ps-9000 | grammar-postpositions-sentences | reading | read from the spelling; stress of haġə́ follows the dictionary entry only | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9001 | grammar-postpositions-sentences | reading | read from the spelling; no entry gives the stress | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9002 | grammar-postpositions-sentences | reading | read from the spelling; يې is read ye, no entry gives the stress | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9003 | grammar-postpositions-sentences | reading | read from the spelling; no entry gives the stress | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9010 | grammar-subjunctive-sentences | reading | the stress of ġwāṛə́m is taken by analogy with other verbs | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9020 | grammar-comparison-sentences | reading | tər, haska and wədānəy are read from the spelling, no entry read | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9020 | grammar-comparison-sentences | meaning | the Tatoeba translation adds currently, which the Pashto does not say | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9030 | grammar-future-sentences | reading | pežní, kum and xabəre are read from the spelling, no entry read | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9030 | grammar-future-sentences | word | the spelling is irregular: the negative is joined to the verb | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9040 | grammar-ergative-agreement-sentences | reading | dədə, ehtiyāti and rāmanźta are read from the spelling, no entry read | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9050 | grammar-participles-sentences | reading | niwə́lay and wo are read from the spelling; the name is read samī | PS-C-GRAMMAR | 2026-12-17 |
+| ps-9051 | grammar-participles-sentences | reading | hiś, məx and lidə́lay are read from the spelling, no entry read | PS-C-GRAMMAR | 2026-12-17 |

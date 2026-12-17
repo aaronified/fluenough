@@ -1,0 +1,26 @@
+schema: 1
+id: "ps-en-grammar-future"
+kind: "layer"
+core: "ps-grammar-future"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Future with به (ba)"
+description: "Five verbs in the future with به (ba), one form for each person. Not yet checked by a Pashto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Future with به (ba)"
+  slot_name: "person"
+  slots:
+    "زه": "I, زه (zə)"
+    "ته": "you (one person), ته (tə)"
+    "هغه": "he or she, هغه (haġə́)"
+    "موږ": "we, موږ (muǵ)"
+    "تاسو": "you (more than one person), تاسو (tāso)"
+    "دوی": "they, دوی (dūy)"
+  entries:
+    "tlel": "تلل (tləl), to go: the present perfective is لاړ شم (lā́ṛ šəm) and so on, made with the helper verb شول (šwəl, to become), not with a stem of its own."
+    "kawel": "کول (kawə́l), to do or make: the present perfective is made on the stem کړ (kṛ-)."
+    "lidel": "ليدل (lidə́l), to see: the present perfective is made on the stem وين (win-) with the prefix و (wə́)."
+    "xwarel": "خوړل (xwaṛə́l), to eat: the present perfective is made on the stem خور (xwar-) with the prefix و (wə́)."
+    "kedel": "کېدل (kedə́l), to become: the present perfective is وشم (wə́ šəm) and so on, made on the stem ش (š-)."
+  notes: "The future is formed with the particle به (ba; Wikipedia writes bə), which Tegey calls a future marker and Boyle a modal clitic. It is added to the present perfective to say that something will happen once, and also to express speculation or doubt (Wikipedia, Pashto grammar: Future tense). With the present imperfective, به (ba) means something that will go on or be repeated, or it is used where the sentence already says when, with a word such as tomorrow (Wikipedia, Pashto grammar: Future tense). The cells here are the first case, به (ba) plus the Wiktionary present perfective. The particle is a clitic: in a sentence it often sits in second position, not next to the verb, as in the Tatoeba sentence of the next deck. Wiktionary reads the particle ba."

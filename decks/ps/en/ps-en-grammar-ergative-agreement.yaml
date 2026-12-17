@@ -1,0 +1,26 @@
+schema: 1
+id: "ps-en-grammar-ergative-agreement"
+kind: "layer"
+core: "ps-grammar-ergative-agreement"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Ergative agreement in the past"
+description: "Three transitive verbs in the past, with the ending that agrees with the object. Not yet checked by a Pashto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Ergative agreement in the past"
+  slot_name: "object"
+  slots:
+    "زه": "an object that is I, me, زه (zə)"
+    "ته": "an object that is you (one person), ته (tə)"
+    "هغه (m)": "an object that is he, him or a masculine thing, هغه (haġə́)"
+    "هغه (f)": "an object that is she, her or a feminine thing, هغه (haġə́)"
+    "موږ": "an object that is we, us, موږ (muǵ)"
+    "تاسو": "an object that is you (more than one person), تاسو (tāso)"
+    "دوی (m)": "an object that is they, men, a mixed group or masculine things, دوی (dūy)"
+    "دوی (f)": "an object that is they, women or feminine things, دوی (dūy)"
+  entries:
+    "xwarel": "خوړل (xwaṛə́l), to eat: the past verb takes the ending of the thing eaten, not of the eater."
+    "kawel": "کول (kawə́l), to do or make: the past stem is کړ (kṛ-); the verb takes the ending of the thing made or done."
+    "lidel": "ليدل (lidə́l), to see: the past stem is ليد (lid-); the verb takes the ending of the person or thing seen."
+  notes: "The ergative construction is used in the past tense of transitive verbs: the verb agrees in person, number and gender with the object, and the subject goes into the oblique case. In the present tense the transitive verb agrees with the subject, as an intransitive verb does in every tense (Wikipedia, Pashto grammar: Verbs, agreement). So each cell here is the ending for the object: a feminine object takes the feminine singular ending (-a) whoever does the action. A sentence about the third person singular masculine object often shows the bare stem, as کړ (kṛ) and وخوړ (wə́ xoṛ). The cells come from the Wiktionary tables."
