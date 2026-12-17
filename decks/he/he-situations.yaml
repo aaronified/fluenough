@@ -1,0 +1,81 @@
+# Hebrew situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Hebrew deck, so progress, audio and notes are the card's own.
+# Nothing is composed here: the phrases are the course's own phrasebook cards and the
+# words are vocabulary cards of its A1 theme decks (Wiktionary-sourced).
+# Fourteen sheets, English titles only; only words widely used in the scene are listed, and
+# the phrasebook has few phrases, so most sheets list a phrase or two and words.
+# Draft: the choice of cards needs a Hebrew reviewer.
+schema: 1
+id: "he-situations"
+name: "Hebrew situations"
+kind: "situations"
+language: { code: "he", iso639_3: "heb", name: "Hebrew", script: "hebrew", rtl: true, tts: "he-IL", icon: "ע" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Hebrew speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    words: ["he-0530", "he-0531", "he-0536", "he-0514", "he-0515", "he-0516", "he-0517", "he-0518", "he-0519", "he-0520", "he-0501", "he-0396", "he-0164"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["he-0021"]
+    words: ["he-0499", "he-0500", "he-0501", "he-0502", "he-0497", "he-0498", "he-0503", "he-0510", "he-0511", "he-0512", "he-0513", "he-0283", "he-0284", "he-0163", "he-0164", "he-0622", "he-0623", "he-0624", "he-0396"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["he-0030", "he-0022"]
+    words: ["he-0576", "he-0468", "he-0469", "he-0470", "he-0008", "he-0421", "he-0458", "he-0459", "he-0460", "he-0461", "he-0462", "he-0492", "he-0493", "he-0494", "he-0495", "he-0496", "he-0404", "he-0142", "he-0143", "he-0294", "he-0295"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The doctor" }
+    phrases: ["he-0023"]
+    words: ["he-0398", "he-0296", "he-0297", "he-0293", "he-0539", "he-0541", "he-0542", "he-0544", "he-0545", "he-0553", "he-0554", "he-0555", "he-0562", "he-0563", "he-0560"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions" }
+    phrases: ["he-0024"]
+    words: ["he-0514", "he-0515", "he-0516", "he-0517", "he-0518", "he-0519", "he-0520", "he-0521", "he-0522", "he-0523", "he-0524", "he-0525", "he-0526", "he-0527"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and buses" }
+    phrases: ["he-0024"]
+    words: ["he-0529", "he-0528", "he-0535", "he-0537", "he-0538", "he-0536", "he-0530"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "The hotel" }
+    phrases: ["he-0013"]
+    words: ["he-0568", "he-0567", "he-0609", "he-0604", "he-0605", "he-0606", "he-0571", "he-0570", "he-0646", "he-0615", "he-0614", "he-0639", "he-0638", "he-0641", "he-0625"]
+  - id: "post"
+    icon: "post"
+    title: { en: "The post office" }
+    words: ["he-0409", "he-0506", "he-0350", "he-0351", "he-0129", "he-0130", "he-0139", "he-0601", "he-0380"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "The bank" }
+    words: ["he-0577", "he-0396", "he-0397", "he-0622", "he-0623", "he-0624", "he-0512", "he-0164", "he-0127", "he-0129", "he-0138"]
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings" }
+    phrases: ["he-0003", "he-0011", "he-0012", "he-0013", "he-0014", "he-0018", "he-0026", "he-0027", "he-0028", "he-0029", "he-0004", "he-0005"]
+    words: ["he-0001", "he-0002", "he-0006", "he-0007"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["he-0023"]
+    words: ["he-0398", "he-0401", "he-0296", "he-0130", "he-0380", "he-0181", "he-0127", "he-0129"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["he-0025", "he-0015", "he-0019", "he-0020"]
+    words: ["he-0593", "he-0594", "he-0168", "he-0158", "he-0159", "he-0600", "he-0599", "he-0602", "he-0632", "he-0178", "he-0170", "he-0171", "he-0179", "he-0180"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    words: ["he-0392", "he-0393", "he-0394", "he-0395", "he-0397", "he-0407", "he-0408", "he-0410", "he-0411", "he-0167", "he-0134", "he-0406"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    words: ["he-0533", "he-0534", "he-0529", "he-0528", "he-0537", "he-0625", "he-0174", "he-0536", "he-0582", "he-0627", "he-0522", "he-0523"]

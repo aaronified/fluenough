@@ -1,0 +1,139 @@
+# Topics a learner of Hebrew would search for: what each one is, and the decks that teach it (wiki/Plan-Deck-Kinds-And-Topics.md, D6).
+# A topic holds no card text of its own; it names the decks and the grammar concepts of the path that already teach it.
+schema: 1
+kind: "topics"
+id: "he-topics"
+language: "he"
+license: "CC-BY-SA-4.0"
+topics:
+  - id: "he-letters"
+    name: { en: "Letters" }
+    kind: "script"
+    level: "A1"
+    grammar: ["hebrew-letters"]
+  - id: "he-vowel-points"
+    name: { en: "Vowel points and unpointed text" }
+    kind: "script"
+    level: "A1"
+    grammar: ["niqqud", "unvoweled-text"]
+  - id: "he-sound-differences"
+    name: { en: "Sounds English lacks" }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["sound-differences"]
+  - id: "he-gender-plural"
+    name: { en: "Gender and plural" }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["gender-agreement", "plural-forms"]
+  - id: "he-nominal"
+    name: { en: "Sentences without a verb" }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["nominal-sentences"]
+  - id: "he-roots"
+    name: { en: "Roots and patterns" }
+    kind: "verbs"
+    level: "A1"
+    grammar: ["root-and-pattern", "verb-patterns", "binyanim"]
+  - id: "he-present"
+    name: { en: "The present tense" }
+    kind: "verbs"
+    level: "A1"
+    grammar: ["present-tense"]
+  - id: "he-past"
+    name: { en: "The past tense" }
+    kind: "verbs"
+    level: "A2"
+    grammar: ["past-tense"]
+  - id: "he-future"
+    name: { en: "The future tense" }
+    kind: "verbs"
+    level: "A2"
+    grammar: ["future-tense"]
+  - id: "he-commands"
+    name: { en: "Commands" }
+    kind: "verbs"
+    level: "A2"
+    grammar: ["imperative"]
+  - id: "he-possession"
+    name: { en: "Possession: construct state and suffixes" }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["construct-state", "pronoun-suffixes"]
+  - id: "he-clauses"
+    name: { en: "Clauses and reported speech" }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["relative-clauses", "conditional-clauses", "passive", "reported-speech"]
+  - id: "he-first-words"
+    name: { en: "First words and phrases" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-phrasebook", "he-first-words"]
+  - id: "he-people"
+    name: { en: "People, family and about me" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-pronouns", "he-family", "he-about-me"]
+  - id: "he-questions-numbers"
+    name: { en: "Questions, numbers and quantities" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-questions", "he-numbers-1-20", "he-numbers-big", "he-quantities"]
+  - id: "he-verbs"
+    name: { en: "Everyday verbs" }
+    kind: "verbs"
+    level: "A1"
+    decks: ["he-everyday-verbs", "he-more-verbs"]
+  - id: "he-describing"
+    name: { en: "Describing and comparing" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-describing", "he-adverbs"]
+    grammar: ["comparison"]
+  - id: "he-time"
+    name: { en: "Time" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-time"]
+  - id: "he-places"
+    name: { en: "Places, directions and transport" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-places", "he-location", "he-directions", "he-transport"]
+  - id: "he-food-shopping"
+    name: { en: "Food and shopping" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-food", "he-groceries", "he-market"]
+  - id: "he-body-clothes"
+    name: { en: "Body and clothes" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-body", "he-clothes"]
+  - id: "he-home-things"
+    name: { en: "Home and things" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-home", "he-things"]
+  - id: "he-work"
+    name: { en: "Work and jobs" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-work"]
+  - id: "he-animals"
+    name: { en: "Animals" }
+    kind: "words"
+    level: "A1"
+    decks: ["he-animals"]
+  - id: "he-culture"
+    name: { en: "Culture of Israel" }
+    kind: "other"
+    level: "B1"
+    decks: ["he-culture-1", "he-culture-2", "he-culture-3", "he-culture-4"]
+  - id: "he-proverbs"
+    name: { en: "Proverbs" }
+    kind: "other"
+    level: "B1"
+    decks: ["he-proverbs-1", "he-proverbs-2"]
