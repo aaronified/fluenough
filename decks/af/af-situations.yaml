@@ -1,0 +1,79 @@
+# Afrikaans's situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of an Afrikaans deck, so progress, audio and notes are the card's own.
+# Nothing is composed here: the phrases are the course's own phrasebook cards and the
+# words are vocabulary cards of its A1 theme decks (Wiktionary-sourced).
+# Fourteen sheets, English titles only; only words widely used in the scene are listed, and
+# the phrasebook has few phrases, so most sheets list words only.
+# Draft: the choice of cards needs an Afrikaans reviewer.
+schema: 1
+id: "af-situations"
+name: "Afrikaans situations"
+kind: "situations"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["af-0006", "af-0007", "af-0010"]
+    words: ["af-2565", "af-2567", "af-2568", "af-2569", "af-2499", "af-2498", "af-2496", "af-2497", "af-2014", "af-2159", "af-2421", "af-2423", "af-2071"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["af-0006", "af-0007", "af-0010"]
+    words: ["af-2154", "af-2420", "af-2421", "af-2422", "af-2423", "af-2425", "af-2426", "af-2427", "af-1667", "af-2071", "af-1886", "af-2351", "af-2357", "af-2358", "af-1302"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["af-0006", "af-0007"]
+    words: ["af-2718", "af-2280", "af-2281", "af-2282", "af-2287", "af-2301", "af-2308", "af-2300", "af-2340", "af-2341", "af-2342", "af-0121", "af-2343", "af-2344", "af-1655", "af-1656", "af-3050", "af-2349", "af-2857", "af-2858", "af-2859"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The doctor" }
+    words: ["af-2141", "af-2142", "af-2712", "af-2713", "af-2630", "af-2648", "af-2649", "af-2654", "af-2650", "af-2643", "af-2656", "af-2657"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions" }
+    phrases: ["af-0010", "af-0019"]
+    words: ["af-2490", "af-2491", "af-2492", "af-2493", "af-2496", "af-2497", "af-2498", "af-2499", "af-2501", "af-2502", "af-2503", "af-2504", "af-2014", "af-2013", "af-2015", "af-2008", "af-2009", "af-1303"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and buses" }
+    words: ["af-2561", "af-2560", "af-2567", "af-2569", "af-1953", "af-1952", "af-1935", "af-1934", "af-2423", "af-2071"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    words: ["af-2841", "af-2842", "af-2843", "af-2856", "af-2855", "af-2741", "af-2280", "af-2807", "af-2854", "af-2016", "af-2159", "af-2423", "af-2071"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post office" }
+    words: ["af-2160", "af-2773", "af-2774", "af-2159", "af-2792", "af-2793", "af-2776", "af-2096", "af-1671"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank" }
+    words: ["af-2744", "af-2421", "af-2425", "af-2426", "af-2157", "af-2158", "af-2071", "af-2423", "af-2359", "af-2088", "af-2156"]
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and apologies" }
+    phrases: ["af-0001", "af-0002", "af-0003", "af-0004", "af-0005", "af-0006", "af-0007", "af-0008", "af-0009", "af-0010", "af-0015", "af-0016", "af-0017", "af-0018"]
+    words: ["af-0101", "af-0102", "af-1580"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["af-0020"]
+    words: ["af-2141", "af-2142", "af-2712", "af-2716", "af-2145", "af-2146", "af-2713", "af-2656", "af-1665", "af-2089", "af-2096", "af-2776"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    words: ["af-2707", "af-2708", "af-2709", "af-2143", "af-2771", "af-2789", "af-1669", "af-1670", "af-1671", "af-2723", "af-1307", "af-1680", "af-1681", "af-1683", "af-2780"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    words: ["af-2140", "af-2152", "af-2153", "af-2155", "af-1674", "af-2157", "af-2158", "af-2162", "af-2151", "af-2156", "af-2780"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["af-0011", "af-0012", "af-0013", "af-0014"]
+    words: ["af-2569", "af-2568", "af-2562", "af-2564", "af-2567", "af-2561", "af-2501", "af-2856", "af-2704", "af-2701", "af-2727", "af-2105", "af-2103", "af-2107", "af-2070"]
