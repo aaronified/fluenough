@@ -169,3 +169,25 @@ Owner directive via the parent (token budget): at most four language sessions ru
 | 11 | Grid and log | main (docs) | Update the Chinese row of [Plan-Language-Completeness](Plan-Language-Completeness.md) after each merge |
 
 Chinese is not done until steps 1 to 6 and 8 are merged. Professional situations stay held (owner).
+
+## 7. Completion pass (2026-12-17)
+
+Owner order 2026-12-16: "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba."
+
+**B1Progress, computed from `decks-live` `decks/index.json` (zh, native en), same logic as `B1Progress.of`:**
+
+| Measure | Before | After |
+|---|---|---|
+| Planned words up to the B1 mark (unit 129 of 130) | 3314 of 3314 (100%) | 3314 of 3314 (100%) |
+| Grammar topics taught | 75 of 75 | 75 of 75 |
+| Culture cards (core, genre culture) | 72 of 72 | 72 of 72 |
+| Stage | Complete | Complete |
+| Situation sheets | 10 of 14 icons | 14 of 14 icons (PR #2142: bank, school, work, travel, from existing cards, no new cards) |
+
+B1 plus culture is the smaller bound and is met, so no further word, grammar or culture work is owed. Path counts were not lowered.
+
+**Gaps and exhausted sources (one line each):**
+- Situations: hotel, taxi and post have few on-topic phrase cards (the course teaches no booking, check-out, "to X please" or post-office phrases); adding them needs Tatoeba sentences, not done because they lie beyond the B1 plan.
+- Genre decks (proverbs and chengyu, multi-word verbs, facts, recommendations): beyond the B1 plus culture bound; Wiktionary has chengyu and phrase entries (the zh dictionary pack holds them), so a later pass can source them there.
+- Dictionary: `dictionaries/zh` holds 131,181 entries from Wiktionary; its English gloss field `g` covers only 29 entries ([BUILD-REPORT](https://github.com/aaronified/fluenough/blob/decks-live/dictionaries/zh/BUILD-REPORT.md)); Tatoeba (`cmn_sentences.tsv.bz2`) is reachable and unused for sentence examples beyond the existing decks.
+- Narrow IPA (section 4), notes wave and review-queue rows are unchanged and need no completeness work.
