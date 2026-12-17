@@ -1,0 +1,29 @@
+schema: 1
+id: "nl-en-grammar-subordinate-clause-order"
+kind: "layer"
+core: "nl-grammar-subordinate-clause-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Subordinate clauses"
+description: "12 words that join a clause to another (omdat, dat, als, toen, terwijl, hoewel, zodat, voordat, nadat, tot, zodra, zolang), each with a real Tatoeba sentence. Not yet checked by a Dutch speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Subordinate clauses: the verb goes last"
+  slot_name: "item"
+  slots:
+    "marker": "the joining word"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "omdat": "omdat is because (Wiktionary, omdat); the verb of the clause it opens goes to the end. Example from Tatoeba: She's absent because she's sick. (sentence 1510549, translation 1396199)."
+    "dat": "dat is that, introducing a subordinate clause (Wiktionary, dat, conjunction); the verb goes to the end. Example from Tatoeba: They say that they'll stay for dinner. (sentence 10905938, translation 7473782)."
+    "als": "als is if, when (Wiktionary, als, conjunction); with als the clause verb goes to the end, and the main clause that follows starts with its verb. Example from Tatoeba: If the weather's good, I'll go. (sentence 11119262, translation 11119252)."
+    "toen": "toen is when, at the time that, for the past (Wiktionary, toen, conjunction); for the present, wanneer and als are used. Example from Tatoeba: I caught you eating ice cream. (sentence 11900902, translation 11900864)."
+    "terwijl": "terwijl is while, during the same time that; also whereas (Wiktionary, terwijl). Example from Tatoeba: While resting, he listens to music. (sentence 1515709, translation 295203)."
+    "hoewel": "hoewel is though, although (Wiktionary, hoewel). Example from Tatoeba: Even though he has a lot of money, he's not happy. (sentence 9758959, translation 1230749)."
+    "zodat": "zodat is so that, in order that, for a goal; also such that, for a result (Wiktionary, zodat). Example from Tatoeba: Light the lantern so we can see. (sentence 12970603, translation 2267535)."
+    "voordat": "voordat is before (Wiktionary, voordat). Example from Tatoeba: Do not open before the train stops. (sentence 449420, translation 1183217)."
+    "nadat": "nadat is after (Wiktionary, nadat, conjunction). Example from Tatoeba: I'll do my homework after I watch television. (sentence 439300, translation 39175)."
+    "tot": "tot is until, till when it joins two clauses (Wiktionary, tot, conjunction). Example from Tatoeba: Stay with her until I get back. (sentence 12333328, translation 12070025)."
+    "zodra": "zodra is as soon as (Wiktionary, zodra). Example from Tatoeba: When he comes, we'll begin. (sentence 4300870, translation 4300437)."
+    "zolang": "zolang is as long as (Wiktionary, zolang). Example from Tatoeba: I'll stay with you as long as you want me to. (sentence 12318326, translation 6912605)."
+  notes: "Dutch word order is underlyingly subject-object-verb. In a main clause the finite verb is moved to the second place (V2), but in a subordinate clause the order is exclusively subject, object, verb: Jan zei dat hij zijn moeder wilde gaan helpen (Wikipedia, Dutch grammar, Word order). So after a joining word such as omdat, dat, als, toen, terwijl, hoewel, zodat, voordat, nadat, tot, zodra and zolang the finite verb stands at the end of its clause. With two verbs the auxiliary can come before the participle, omdat ik heb gewerkt, or after it, omdat ik gewerkt heb; both are used (same section). When the subordinate clause comes first, the main clause starts with its verb: Als het goed weer is, ga ik. The meanings are those of the conjunction entries of English Wiktionary. Not yet checked by a Dutch speaker: please report any mistake."

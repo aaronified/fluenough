@@ -1,0 +1,23 @@
+schema: 1
+id: "nl-en-grammar-conditional-clauses"
+kind: "layer"
+core: "nl-grammar-conditional-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Conditional clauses"
+description: "6 ways to say if (als present, als past, zou, dan, tenzij, indien), each with a real Tatoeba sentence. Not yet checked by a Dutch speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Conditional clauses: if ... would"
+  slot_name: "item"
+  slots:
+    "marker": "the pattern or joining word"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "als-present": "als is if, when (Wiktionary, als, conjunction): a real condition, with the present in both parts. Example from Tatoeba: If the weather's good, I'll go. (sentence 11119262, translation 11119252)."
+    "als-past": "The past of the verb in the als clause (was, had, kon) marks an unreal or unlikely condition, and the main clause has zou (Wikipedia, Dutch grammar, Conditional). Example from Tatoeba: If I were you, I'd go. (sentence 3514994, translation 3513491)."
+    "zou": "zou, zouden, the past of zullen, make the conditional: would (Wikipedia, Dutch grammar, Conditional; Wiktionary, zullen). Example from Tatoeba: I would give it to them. (sentence 10359143, translation 774870)."
+    "dan": "dan is then, in that case (Wiktionary, dan, adverb): the main clause can open with dan after an als clause. Example from Tatoeba: If you want to talk, let's talk. (sentence 3328399, translation 2014730)."
+    "tenzij": "tenzij is unless (Wiktionary, tenzij). Example from Tatoeba: Unless it rains, I will go, too. (sentence 755173, translation 26908)."
+    "indien": "indien is if, a formal word (Wiktionary, indien, conjunction). Example from Tatoeba: If it rains tomorrow, I won't go. (sentence 4436782, translation 323378)."
+  notes: "The conditional mood is formed with the past tense of zullen, zou in the singular and zouden in the plural, like would in English; the form is the same as the past future, but it comes with a condition, usually introduced by als, if (Wikipedia, Dutch grammar, Conditional). Dutch has no strict rule that the if-clause is in the preterite and the main clause in the conditional: that is the most common, but the reverse, or the conditional or the preterite in both clauses, is also possible (same section). The als clause is a subordinate clause, so its verb stands last; when it comes first, the main clause starts with its verb (Wikipedia, Dutch grammar, Word order). Other joining words for a condition are tenzij, unless, and indien, if (Wiktionary). Not yet checked by a Dutch speaker: please report any mistake."

@@ -1,0 +1,297 @@
+schema: 1
+id: "nl-grammar-perfect-tense"
+part: "core"
+kind: "grammar"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and forms from English Wiktionary (CC BY-SA 4.0) and English Wikipedia, \"Dutch grammar\" (CC BY-SA 4.0), read 2026-12-17. Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17."
+pattern:
+  slots: ["participle", "auxiliary", "ik"]
+  entries:
+    - lemma: "werken"
+      key: "werken"
+      ipa: "ˈʋɛrkən"
+      forms:
+        "participle": "gewerkt"
+        "auxiliary": "hebben"
+        "ik": "ik heb gewerkt"
+      ipas:
+        "participle": "ɣəˈʋɛrkt"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈʋɛrkt"
+    - lemma: "wonen"
+      key: "wonen"
+      ipa: "ˈʋoːnən"
+      forms:
+        "participle": "gewoond"
+        "auxiliary": "hebben"
+        "ik": "ik heb gewoond"
+      ipas:
+        "participle": "ɣəˈʋoːnt"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈʋoːnt"
+    - lemma: "maken"
+      key: "maken"
+      ipa: "ˈmaːkən"
+      forms:
+        "participle": "gemaakt"
+        "auxiliary": "hebben"
+        "ik": "ik heb gemaakt"
+      ipas:
+        "participle": "ɣəˈmaːkt"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈmaːkt"
+    - lemma: "kijken"
+      key: "kijken"
+      ipa: "ˈkɛikən"
+      forms:
+        "participle": "gekeken"
+        "auxiliary": "hebben"
+        "ik": "ik heb gekeken"
+      ipas:
+        "participle": "ɣəˈkeːkən"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈkeːkən"
+    - lemma: "luisteren"
+      key: "luisteren"
+      ipa: "ˈlœystərən"
+      forms:
+        "participle": "geluisterd"
+        "auxiliary": "hebben"
+        "ik": "ik heb geluisterd"
+      ipas:
+        "participle": "ɣəˈlœystərt"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈlœystərt"
+    - lemma: "vragen"
+      key: "vragen"
+      ipa: "ˈvraːɣən"
+      forms:
+        "participle": "gevraagd"
+        "auxiliary": "hebben"
+        "ik": "ik heb gevraagd"
+      ipas:
+        "participle": "ɣəˈvraːxt"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈvraːxt"
+    - lemma: "kopen"
+      key: "kopen"
+      ipa: "ˈkoːpən"
+      forms:
+        "participle": "gekocht"
+        "auxiliary": "hebben"
+        "ik": "ik heb gekocht"
+      ipas:
+        "participle": "ɣəˈkɔxt"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈkɔxt"
+    - lemma: "betalen"
+      key: "betalen"
+      ipa: "bəˈtaːlən"
+      forms:
+        "participle": "betaald"
+        "auxiliary": "hebben"
+        "ik": "ik heb betaald"
+      ipas:
+        "participle": "bəˈtaːlt"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp bəˈtaːlt"
+    - lemma: "nemen"
+      key: "nemen"
+      ipa: "ˈneːmən"
+      forms:
+        "participle": "genomen"
+        "auxiliary": "hebben"
+        "ik": "ik heb genomen"
+      ipas:
+        "participle": "ɣəˈnoːmən"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈnoːmən"
+    - lemma: "zien"
+      key: "zien"
+      ipa: "zin"
+      forms:
+        "participle": "gezien"
+        "auxiliary": "hebben"
+        "ik": "ik heb gezien"
+      ipas:
+        "participle": "ɣəˈzin"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈzin"
+    - lemma: "schrijven"
+      key: "schrijven"
+      ipa: "ˈsxrɛivən"
+      forms:
+        "participle": "geschreven"
+        "auxiliary": "hebben"
+        "ik": "ik heb geschreven"
+      ipas:
+        "participle": "ɣəˈsxreːvən"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈsxreːvən"
+    - lemma: "lezen"
+      key: "lezen"
+      ipa: "ˈleːzən"
+      forms:
+        "participle": "gelezen"
+        "auxiliary": "hebben"
+        "ik": "ik heb gelezen"
+      ipas:
+        "participle": "ɣəˈleːzən"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈleːzən"
+    - lemma: "drinken"
+      key: "drinken"
+      ipa: "ˈdrɪŋkən"
+      forms:
+        "participle": "gedronken"
+        "auxiliary": "hebben"
+        "ik": "ik heb gedronken"
+      ipas:
+        "participle": "ɣəˈdrɔŋkən"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈdrɔŋkən"
+    - lemma: "geven"
+      key: "geven"
+      ipa: "ˈɣeːvən"
+      forms:
+        "participle": "gegeven"
+        "auxiliary": "hebben"
+        "ik": "ik heb gegeven"
+      ipas:
+        "participle": "ɣəˈɣeːvən"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈɣeːvən"
+    - lemma: "helpen"
+      key: "helpen"
+      ipa: "ˈɦɛlpən"
+      forms:
+        "participle": "geholpen"
+        "auxiliary": "hebben"
+        "ik": "ik heb geholpen"
+      ipas:
+        "participle": "ɣəˈɦɔlpən"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈɦɔlpən"
+    - lemma: "bestellen"
+      key: "bestellen"
+      ipa: "bəˈstɛlən"
+      forms:
+        "participle": "besteld"
+        "auxiliary": "hebben"
+        "ik": "ik heb besteld"
+      ipas:
+        "participle": "bəˈstɛlt"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp bəˈstɛlt"
+    - lemma: "doen"
+      key: "doen"
+      ipa: "dun"
+      forms:
+        "participle": "gedaan"
+        "auxiliary": "hebben"
+        "ik": "ik heb gedaan"
+      ipas:
+        "participle": "ɣəˈdaːn"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈdaːn"
+    - lemma: "hebben"
+      key: "hebben"
+      ipa: "ˈɦɛbən"
+      forms:
+        "participle": "gehad"
+        "auxiliary": "hebben"
+        "ik": "ik heb gehad"
+      ipas:
+        "participle": "ɣəˈɦɑt"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈɦɑt"
+    - lemma: "zijn"
+      key: "zijn"
+      ipa: "zɛin"
+      forms:
+        "participle": "geweest"
+        "auxiliary": "zijn"
+        "ik": "ik ben geweest"
+      ipas:
+        "participle": "ɣəˈʋeːst"
+        "auxiliary": "zɛin"
+        "ik": "ɪk bɛn ɣəˈʋeːst"
+    - lemma: "gaan"
+      key: "gaan"
+      ipa: "ɣaːn"
+      forms:
+        "participle": "gegaan"
+        "auxiliary": "zijn"
+        "ik": "ik ben gegaan"
+      ipas:
+        "participle": "ɣəˈɣaːn"
+        "auxiliary": "zɛin"
+        "ik": "ɪk bɛn ɣəˈɣaːn"
+    - lemma: "komen"
+      key: "komen"
+      ipa: "ˈkoːmən"
+      forms:
+        "participle": "gekomen"
+        "auxiliary": "zijn"
+        "ik": "ik ben gekomen"
+      ipas:
+        "participle": "ɣəˈkoːmən"
+        "auxiliary": "zɛin"
+        "ik": "ɪk bɛn ɣəˈkoːmən"
+    - lemma: "blijven"
+      key: "blijven"
+      ipa: "ˈblɛivən"
+      forms:
+        "participle": "gebleven"
+        "auxiliary": "zijn"
+        "ik": "ik ben gebleven"
+      ipas:
+        "participle": "ɣəˈbleːvən"
+        "auxiliary": "zɛin"
+        "ik": "ɪk bɛn ɣəˈbleːvən"
+    - lemma: "beginnen"
+      key: "beginnen"
+      ipa: "bəˈɣɪnən"
+      forms:
+        "participle": "begonnen"
+        "auxiliary": "zijn"
+        "ik": "ik ben begonnen"
+      ipas:
+        "participle": "bəˈɣɔnən"
+        "auxiliary": "zɛin"
+        "ik": "ɪk bɛn bəˈɣɔnən"
+    - lemma: "opstaan"
+      key: "opstaan"
+      ipa: "ˈɔpstaːn"
+      forms:
+        "participle": "opgestaan"
+        "auxiliary": "zijn"
+        "ik": "ik ben opgestaan"
+      ipas:
+        "participle": "ˈɔpxəstaːn"
+        "auxiliary": "zɛin"
+        "ik": "ɪk bɛn ˈɔpxəstaːn"
+    - lemma: "vallen"
+      key: "vallen"
+      ipa: "ˈvɑlən"
+      forms:
+        "participle": "gevallen"
+        "auxiliary": "zijn"
+        "ik": "ik ben gevallen"
+      ipas:
+        "participle": "ɣəˈvɑlən"
+        "auxiliary": "zɛin"
+        "ik": "ɪk bɛn ɣəˈvɑlən"
+    - lemma: "lopen"
+      key: "lopen"
+      ipa: "ˈloːpən"
+      forms:
+        "participle": "gelopen"
+        "auxiliary": ["hebben", "zijn"]
+        "ik": ["ik heb gelopen", "ik ben gelopen"]
+      ipas:
+        "participle": "ɣəˈloːpən"
+        "auxiliary": "ˈɦɛbən"
+        "ik": "ɪk ɦɛp ɣəˈloːpən"
