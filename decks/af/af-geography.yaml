@@ -1,0 +1,620 @@
+schema: 1
+id: "af-geography"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "geography"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-4960"
+    target: "Afrika"
+    ipa: "ˈafrəka"
+    phonetic: "[ˈafrəka]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4961"
+    target: "Europa"
+    ipa: "ˈiørɔpa"
+    phonetic: "[ˈiørɔpa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4962"
+    target: "Asië"
+    ipa: "ˈɑːsiə"
+    phonetic: "[ˈɑːsiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4963"
+    target: "Australië"
+    ipa: "ˈœustraliə"
+    phonetic: "[ˈœu̯straɫiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Welkom in Australië.", ipa: "ˈvɛlkɔm ən ˈœustraliə", source: "tatoeba:2364264", bases: [{ word: "Welkom", base: "welkom" }, { word: "in", base: "in" }, { word: "Australië", base: "australië" }] }
+  - id: "af-4964"
+    target: "Noord-Amerika"
+    ipa: "nuərt ˈɑːmərəka"
+    phonetic: "[nuərt ˈɑːmərəka]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4965"
+    target: "Suid-Amerika"
+    ipa: "sœit ˈɑːmərəka"
+    phonetic: "[sœi̯t ˈɑːmərəka]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4966"
+    target: "Antarktika"
+    ipa: "ˈantarktəka"
+    phonetic: "[ˈantarktəka]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4967"
+    target: "Oseanië"
+    ipa: "ˈuəsəaniə"
+    phonetic: "[ˈuəsəaniə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4968"
+    target: "halfrond"
+    ipa: "ˈɦalfrɔnt"
+    phonetic: "[ˈɦaɫfrɔnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "halfronde" }]
+  - id: "af-4969"
+    target: "ewenaar"
+    ipa: "ˈiəvənɑːr"
+    phonetic: "[ˈiəvənɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ewenaars" }]
+  - id: "af-4970"
+    target: "vasteland"
+    ipa: "ˈfastəlant"
+    phonetic: "[ˈfastəɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vastelande" }]
+  - id: "af-4971"
+    target: "provinsie"
+    ipa: "ˈpruəfənsi"
+    phonetic: "[ˈpruəfənsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "provinsies" }]
+  - id: "af-4972"
+    target: "nasie"
+    ipa: "ˈnɑːsi"
+    phonetic: "[ˈnɑːsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "nasies" }]
+  - id: "af-4973"
+    target: "koninkryk"
+    ipa: "ˈkuənəŋkrəik"
+    phonetic: "[ˈkuənəŋkrəi̯k]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "koninkryke" }]
+  - id: "af-4974"
+    target: "staat"
+    ipa: "stɑːt"
+    phonetic: "[stɑːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "state" }]
+  - id: "af-4975"
+    target: "Japan"
+    ipa: "ˈjɑːpan"
+    phonetic: "[ˈjɑːpan]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Japan is vol verrassings!", ipa: "ˈjɑːpan əs fɔl fərˈrasəŋs", source: "tatoeba:5489235", bases: [{ word: "Japan", base: "japan" }, { word: "is", base: "is" }, { word: "vol", base: "vol" }, { word: "verrassings", base: "verrassing" }] }
+      - { target: "Hierdie meisie kom van Japan.", ipa: "ˈɦirdi ˈməisi kɔm fan ˈjɑːpan", source: "tatoeba:1834894", bases: [{ word: "Hierdie", base: "hierdie" }, { word: "meisie", base: "meisie" }, { word: "kom", base: "kom" }, { word: "van", base: "van" }, { word: "Japan", base: "japan" }] }
+  - id: "af-4976"
+    target: "China"
+    ipa: "ˈxəna"
+    phonetic: "[ˈχəna]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4977"
+    target: "Indië"
+    ipa: "ˈəndiə"
+    phonetic: "[ˈəndiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4978"
+    target: "Indonesië"
+    ipa: "ˈəndɔnəsiə"
+    phonetic: "[ˈəndɔnəsiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4979"
+    target: "Thailand"
+    ipa: "ˈtɦaəlant"
+    phonetic: "[ˈtɦaəɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4980"
+    target: "Viëtnam"
+    ipa: "ˈfiətnam"
+    phonetic: "[ˈfiətnam]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4981"
+    target: "Israel"
+    ipa: "ˈəsrɑːəl"
+    phonetic: "[ˈəsrɑːəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4982"
+    target: "Iran"
+    ipa: "ˈəran"
+    phonetic: "[ˈəran]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4983"
+    target: "Irak"
+    ipa: "ˈərak"
+    phonetic: "[ˈərak]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4984"
+    target: "Egipte"
+    ipa: "ˈiəxəptə"
+    phonetic: "[ˈiəχəptə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Sami reis in Egipte.", ipa: "ˈsɑːmi rəis ən ˈiəxəptə", source: "tatoeba:7988392", bases: [{ word: "Sami", base: "Sami" }, { word: "reis", base: "reis" }, { word: "in", base: "in" }, { word: "Egipte", base: "egipte" }] }
+  - id: "af-4985"
+    target: "Kenia"
+    ipa: "ˈkiənəa"
+    phonetic: "[ˈkiənəa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4986"
+    target: "Ghana"
+    ipa: "ˈɡɑːna"
+    phonetic: "[ˈɡɑːna]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4987"
+    target: "Nigerië"
+    ipa: "ˈnəxəriə"
+    phonetic: "[ˈnəχəriə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4988"
+    target: "Angola"
+    ipa: "ˈaŋɔla"
+    phonetic: "[ˈaŋɔɫa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4989"
+    target: "Namibië"
+    ipa: "ˈnɑːməbiə"
+    phonetic: "[ˈnɑːməbiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4990"
+    target: "Botswana"
+    ipa: "ˈbɔtsvana"
+    phonetic: "[ˈbɔtswana]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4991"
+    target: "Zimbabwe"
+    ipa: "ˈzəmbabvə"
+    phonetic: "[ˈzəmbabwə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4992"
+    target: "Mosambiek"
+    ipa: "ˈmuəsambik"
+    phonetic: "[ˈmuəsambik]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4993"
+    target: "Zambië"
+    ipa: "ˈzambiə"
+    phonetic: "[ˈzambiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4994"
+    target: "Tanzanië"
+    ipa: "ˈtanzaniə"
+    phonetic: "[ˈtanzaniə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4995"
+    target: "Ethiopië"
+    ipa: "ˈɛtɦəɔpiə"
+    phonetic: "[ˈɛtɦəɔpiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4996"
+    target: "Marokko"
+    ipa: "ˈmɑːrɔkuə"
+    phonetic: "[ˈmɑːrɔkuə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4997"
+    target: "Frankryk"
+    ipa: "ˈfraŋkrəik"
+    phonetic: "[ˈfraŋkrəi̯k]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Parys is die hoofstad van Frankryk.", ipa: "ˈpɑːrəis əs di ˈɦuəfstat fan ˈfraŋkrəik", source: "tatoeba:840012", bases: [{ word: "Parys", base: "Parys" }, { word: "is", base: "is" }, { word: "die", base: "die" }, { word: "hoofstad", base: "hoofstad" }, { word: "van", base: "van" }, { word: "Frankryk", base: "frankryk" }] }
+      - { target: "België is nie so groot soos Frankryk nie.", ipa: "ˈbɛlxiə əs ni suə xruət suəs ˈfraŋkrəik ni", source: "tatoeba:13490341", bases: [{ word: "België", base: "belgië" }, { word: "is", base: "is" }, { word: "nie", base: "nie" }, { word: "so", base: "so" }, { word: "groot", base: "groot" }, { word: "soos", base: "soos" }, { word: "Frankryk", base: "frankryk" }] }
+  - id: "af-4998"
+    target: "Spanje"
+    ipa: "ˈspanjə"
+    phonetic: "[ˈspanjə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4999"
+    target: "Portugal"
+    ipa: "ˈpɔrtœxal"
+    phonetic: "[ˈpɔrtœχaɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5000"
+    target: "Italië"
+    ipa: "ˈətaliə"
+    phonetic: "[ˈətaɫiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die kos was lekker in Italië.", ipa: "di kɔs vas ˈlɛkər ən ˈətaliə", source: "tatoeba:7968682", bases: [{ word: "Die", base: "die" }, { word: "kos", base: "kos" }, { word: "was", base: "was" }, { word: "lekker", base: "lekker" }, { word: "in", base: "in" }, { word: "Italië", base: "italië" }] }
+      - { target: "In Italië is daar baie huise met groot tuine.", ipa: "ən ˈətaliə əs dɑːr ˈbɑjə ˈɦœisə mɛt xruət ˈtœinə", source: "tatoeba:6456105", bases: [{ word: "In", base: "in" }, { word: "Italië", base: "italië" }, { word: "is", base: "is" }, { word: "daar", base: "daar" }, { word: "baie", base: "baie" }, { word: "huise", base: "huis" }, { word: "met", base: "met" }, { word: "groot", base: "groot" }, { word: "tuine", base: "tuin" }] }
+  - id: "af-5001"
+    target: "Duitsland"
+    ipa: "ˈdœitslant"
+    phonetic: "[ˈdœi̯tsɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hy weet alles oor Duitsland.", ipa: "ɦəi viət ˈaləs uər ˈdœitslant", source: "tatoeba:5509973", bases: [{ word: "Hy", base: "hy" }, { word: "weet", base: "weet" }, { word: "alles", base: "alles" }, { word: "oor", base: "oor" }, { word: "Duitsland", base: "duitsland" }] }
+      - { target: "Berlyn is die hoofstad van Duitsland.", ipa: "ˈbɛrləin əs di ˈɦuəfstat fan ˈdœitslant", source: "tatoeba:1309615", bases: [{ word: "Berlyn", base: "Berlyn" }, { word: "is", base: "is" }, { word: "die", base: "die" }, { word: "hoofstad", base: "hoofstad" }, { word: "van", base: "van" }, { word: "Duitsland", base: "duitsland" }] }
+  - id: "af-5002"
+    target: "Switserland"
+    ipa: "ˈsvətsərlant"
+    phonetic: "[ˈswətsərɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5003"
+    target: "Oostenryk"
+    ipa: "ˈuəstənrəik"
+    phonetic: "[ˈuəstənrəi̯k]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5004"
+    target: "België"
+    ipa: "ˈbɛlxiə"
+    phonetic: "[ˈbɛɫχiə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "België is nie so groot soos Frankryk nie.", ipa: "ˈbɛlxiə əs ni suə xruət suəs ˈfraŋkrəik ni", source: "tatoeba:13490341", bases: [{ word: "België", base: "belgië" }, { word: "is", base: "is" }, { word: "nie", base: "nie" }, { word: "so", base: "so" }, { word: "groot", base: "groot" }, { word: "soos", base: "soos" }, { word: "Frankryk", base: "frankryk" }] }
+  - id: "af-5005"
+    target: "Ierland"
+    ipa: "ˈirlant"
+    phonetic: "[ˈiːrɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5006"
+    target: "Noorweë"
+    ipa: "ˈnuərviə"
+    phonetic: "[ˈnuərviə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek bly in Noorweë nou.", ipa: "ɛk bləi ən ˈnuərviə nœu", source: "tatoeba:8524570", bases: [{ word: "Ek", base: "ek" }, { word: "bly", base: "bly" }, { word: "in", base: "in" }, { word: "Noorweë", base: "noorweë" }, { word: "nou", base: "nou" }] }
+      - { target: "Ek bly nou in Noorweë.", ipa: "ɛk bləi nœu ən ˈnuərviə", source: "tatoeba:8524564", bases: [{ word: "Ek", base: "ek" }, { word: "bly", base: "bly" }, { word: "nou", base: "nou" }, { word: "in", base: "in" }, { word: "Noorweë", base: "noorweë" }] }
+  - id: "af-5007"
+    target: "Swede"
+    ipa: "ˈsviədə"
+    phonetic: "[ˈswiədə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5008"
+    target: "Finland"
+    ipa: "ˈfənlant"
+    phonetic: "[ˈfənɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5009"
+    target: "Denemarke"
+    ipa: "ˈdiənəmarkə"
+    phonetic: "[ˈdiənəmarkə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5010"
+    target: "Griekeland"
+    ipa: "ˈxrikəlant"
+    phonetic: "[ˈχrikəɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Griekeland is 'n ou land.", ipa: "ˈxrikəlant əs ə œu lant", source: "tatoeba:3935492", bases: [{ word: "Griekeland", base: "griekeland" }, { word: "is", base: "is" }, { word: "n", base: "'n" }, { word: "ou", base: "ou" }, { word: "land", base: "land" }] }
+  - id: "af-5011"
+    target: "Turkye"
+    ipa: "ˈtœrkəiə"
+    phonetic: "[ˈtœrkəi̯ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5012"
+    target: "Pole"
+    ipa: "ˈpuələ"
+    phonetic: "[ˈpuəɫə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5013"
+    target: "Oekraïne"
+    ipa: "ˈukrainə"
+    phonetic: "[ˈukrainə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die hoofstad van Oekraïne is Kijif.", ipa: "di ˈɦuəfstat fan ˈukrainə əs ˈkəiəf", source: "tatoeba:13651480", bases: [{ word: "Die", base: "die" }, { word: "hoofstad", base: "hoofstad" }, { word: "van", base: "van" }, { word: "Oekraïne", base: "oekraïne" }, { word: "is", base: "is" }, { word: "Kijif", base: "Kijif" }] }
+      - { target: "Die hoofstad van Oekraïne is Kiëf.", ipa: "di ˈɦuəfstat fan ˈukrainə əs kiəf", source: "tatoeba:13651481", bases: [{ word: "Die", base: "die" }, { word: "hoofstad", base: "hoofstad" }, { word: "van", base: "van" }, { word: "Oekraïne", base: "oekraïne" }, { word: "is", base: "is" }, { word: "Kiëf", base: "Kijif" }] }
+  - id: "af-5014"
+    target: "Kanada"
+    ipa: "ˈkɑːnada"
+    phonetic: "[ˈkɑːnada]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5015"
+    target: "Kuba"
+    ipa: "ˈkyba"
+    phonetic: "[ˈkyba]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5016"
+    target: "Nieu-Seeland"
+    ipa: "ˈniœ ˈsiəlant"
+    phonetic: "[ˈniœ ˈsiəɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5017"
+    target: "Suid-Afrika"
+    ipa: "sœit ˈafrəka"
+    phonetic: "[sœi̯t ˈafrəka]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5018"
+    target: "Estland"
+    ipa: "ˈɛstlant"
+    phonetic: "[ˈɛstɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5019"
+    target: "Letland"
+    ipa: "ˈlɛtlant"
+    phonetic: "[ˈɫɛtɫant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5020"
+    target: "Litaue"
+    ipa: "ˈlətœuə"
+    phonetic: "[ˈɫətœu̯ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5021"
+    target: "Hongarye"
+    ipa: "ˈɦɔŋarəiə"
+    phonetic: "[ˈɦɔŋarəi̯ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5022"
+    target: "Bulgarye"
+    ipa: "ˈbœlxarəiə"
+    phonetic: "[ˈbœɫχarəi̯ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5023"
+    target: "Roemenië"
+    ipa: "ˈruməniə"
+    phonetic: "[ˈruməniə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["geography"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

@@ -1,0 +1,35 @@
+schema: 1
+id: "af-en-grammar-comparison"
+kind: "layer"
+core: "af-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Comparing adjectives"
+description: "Seventeen adjectives with their comparative and superlative as English Wiktionary gives them. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Comparing adjectives"
+  slot_name: "form"
+  slots:
+    "positive": "positive"
+    "comparative": "comparative"
+    "superlative": "superlative"
+  entries:
+    "groot": "great: comparative groter, superlative grootste"
+    "klein": "small, little: comparative kleiner, superlative kleinste"
+    "duur": "expensive: comparative duurder, superlative duurste"
+    "sag": "soft: comparative sagter, superlative sagste"
+    "vinnig": "quick, fast: comparative vinniger, superlative vinnigste"
+    "oud": "old, aged: comparative ouer, superlative oudste"
+    "jonk": "young: comparative jonger, superlative jongste"
+    "lank": "long: comparative langer, superlative langste"
+    "rooi": "red: comparative rooier, superlative rooiste"
+    "goed": "good: comparative beter, superlative beste"
+    "laat": "late: comparative later, superlative laaste"
+    "kosbaar": "precious, valuable: comparative kosbaarder, superlative kosbaarste"
+    "warm": "warm: comparative warmer, superlative warmste"
+    "sterk": "strong: comparative sterker, superlative sterkste"
+    "hoog": "high: comparative hoër, superlative hoogste"
+    "swaar": "heavy: comparative swaarder, superlative swaarste"
+    "maklik": "easy: comparative makliker, superlative maklikste"
+  notes: "Seventeen adjectives with the comparative and the superlative that each English Wiktionary entry gives: groot, groter, grootste; goed, beter, beste; laat, later, laaste. Most add -er and -ste, a few change the stem. Forms from English Wiktionary (CC BY-SA); sentences from Tatoeba (CC BY 2.0 FR)."

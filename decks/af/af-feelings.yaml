@@ -1,0 +1,233 @@
+schema: 1
+id: "af-feelings"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "feelings"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-5035"
+    target: "bang"
+    ipa: "baŋ"
+    phonetic: "[baŋ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Tom was baie bang.", ipa: "tɔm vas ˈbɑjə baŋ", source: "tatoeba:4639936", bases: [{ word: "Tom", base: "Tom" }, { word: "was", base: "was" }, { word: "baie", base: "baie" }, { word: "bang", base: "bang" }] }
+      - { target: "Ek is baie bang.", ipa: "ɛk əs ˈbɑjə baŋ", source: "tatoeba:3514850", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "is" }, { word: "baie", base: "baie" }, { word: "bang", base: "bang" }] }
+  - id: "af-5036"
+    target: "liefde"
+    ipa: "ˈlifdə"
+    phonetic: "[ˈɫifdə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Is liefde 'n misdaad?", ipa: "əs ˈlifdə ə ˈməsdɑːt", source: "tatoeba:5489348", bases: [{ word: "Is", base: "is" }, { word: "liefde", base: "liefde" }, { word: "n", base: "'n" }, { word: "misdaad", base: "misdaad" }] }
+      - { target: "Sy is my eerste liefde.", ipa: "səi əs məi ˈiərstə ˈlifdə", source: "tatoeba:1769441", bases: [{ word: "Sy", base: "sy" }, { word: "is", base: "is" }, { word: "my", base: "my" }, { word: "eerste", base: "eerste" }, { word: "liefde", base: "liefde" }] }
+  - id: "af-5037"
+    target: "haat"
+    ipa: "ɦɑːt"
+    phonetic: "[ɦɑːt]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek haat hospitale.", ipa: "ɛk ɦɑːt ˈɦɔspətalə", source: "tatoeba:7986656", bases: [{ word: "Ek", base: "ek" }, { word: "haat", base: "haat" }, { word: "hospitale", base: "hospitaal" }] }
+      - { target: "Ek haat reëls.", ipa: "ɛk ɦɑːt riəls", source: "tatoeba:7988421", bases: [{ word: "Ek", base: "ek" }, { word: "haat", base: "haat" }, { word: "reëls", base: "reël" }] }
+  - id: "af-5038"
+    target: "vrees"
+    ipa: "friəs"
+    phonetic: "[friəs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vrese" }]
+  - id: "af-5039"
+    target: "kwaad"
+    ipa: "kvɑːt"
+    phonetic: "[kwɑːt]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hoekom is jy kwaad?", ipa: "ˈɦukɔm əs jəi kvɑːt", source: "tatoeba:10471698", bases: [{ word: "Hoekom", base: "hoekom" }, { word: "is", base: "is" }, { word: "jy", base: "jy" }, { word: "kwaad", base: "kwaad" }] }
+      - { target: "Tom moet kwaad wees.", ipa: "tɔm mut kvɑːt viəs", source: "tatoeba:2783913", bases: [{ word: "Tom", base: "Tom" }, { word: "moet", base: "moet" }, { word: "kwaad", base: "kwaad" }, { word: "wees", base: "wees" }] }
+  - id: "af-5040"
+    target: "eensaam"
+    ipa: "ˈiənsɑːm"
+    phonetic: "[ˈiənsɑːm]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hy lyk eensaam.", ipa: "ɦəi ləik ˈiənsɑːm", source: "tatoeba:13458285", bases: [{ word: "Hy", base: "hy" }, { word: "lyk", base: "lyk" }, { word: "eensaam", base: "eensaam" }] }
+      - { target: "Tom moet eensaam wees.", ipa: "tɔm mut ˈiənsɑːm viəs", source: "tatoeba:2783921", bases: [{ word: "Tom", base: "Tom" }, { word: "moet", base: "moet" }, { word: "eensaam", base: "eensaam" }, { word: "wees", base: "wees" }] }
+  - id: "af-5041"
+    target: "gevoel"
+    ipa: "xəˈful"
+    phonetic: "[χəˈfuɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gevoelens" }]
+  - id: "af-5042"
+    target: "emosie"
+    ipa: "ˈiəmɔsi"
+    phonetic: "[ˈiəmɔsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "emosies" }]
+  - id: "af-5043"
+    target: "skaamte"
+    ipa: "ˈskɑːmtə"
+    phonetic: "[ˈskɑːmtə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5044"
+    target: "skande"
+    ipa: "ˈskandə"
+    phonetic: "[ˈskandə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skandes" }]
+  - id: "af-5045"
+    target: "liefhê"
+    ipa: "ˈlifɦɛː"
+    phonetic: "[ˈɫifɦɛː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5046"
+    target: "senuweeagtig"
+    ipa: "ˈsiənœviəaxtəx"
+    phonetic: "[ˈsiənœviəaχtəχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5047"
+    target: "bangheid"
+    ipa: "ˈbaŋɦəit"
+    phonetic: "[ˈbaŋɦəi̯t]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "banghede" }]
+  - id: "af-5048"
+    target: "ekstase"
+    ipa: "ˈɛkstasə"
+    phonetic: "[ˈɛkstasə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5049"
+    target: "hoogtevrees"
+    ipa: "ˈɦuəxtəfriəs"
+    phonetic: "[ˈɦuəχtəfriəs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5050"
+    target: "sug"
+    ipa: "sœx"
+    phonetic: "[sœχ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5051"
+    target: "snik"
+    ipa: "snək"
+    phonetic: "[snək]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5052"
+    target: "kerm"
+    ipa: "kɛrm"
+    phonetic: "[kɛrm]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5053"
+    target: "bewe"
+    ipa: "bəˈviə"
+    phonetic: "[bəˈviə]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5054"
+    target: "wonderlik"
+    ipa: "ˈvɔndərlək"
+    phonetic: "[ˈvɔndərɫək]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Sami se vriende is wonderlik.", ipa: "ˈsɑːmi sə ˈfrində əs ˈvɔndərlək", source: "tatoeba:7987693", bases: [{ word: "Sami", base: "Sami" }, { word: "se", base: "se" }, { word: "vriende", base: "vriend" }, { word: "is", base: "is" }, { word: "wonderlik", base: "wonderlik" }] }
+  - id: "af-5055"
+    target: "aaklig"
+    ipa: "ˈɑːkləx"
+    phonetic: "[ˈɑːkɫəχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die konsert was nie aaklig nie.", ipa: "di ˈkɔnsərt vas ni ˈɑːkləx ni", source: "tatoeba:1742520", bases: [{ word: "Die", base: "die" }, { word: "konsert", base: "konsert" }, { word: "was", base: "was" }, { word: "nie", base: "nie" }, { word: "aaklig", base: "aaklig" }] }
+  - id: "af-5056"
+    target: "knorrig"
+    ipa: "ˈknɔrəx"
+    phonetic: "[ˈknɔrəχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["feelings"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

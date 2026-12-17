@@ -1,0 +1,94 @@
+schema: 1
+id: "af-en-health"
+kind: "layer"
+core: "af-health"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Health"
+license: "CC-BY-SA-4.0"
+description: "11 Afrikaans words for the theme health and fitness, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-5024":
+    native: "muscle"
+    wiktionary: true
+    notes:
+      "n1": "spier is a noun: muscle. Plural: spiere."
+    forms: { "pl": "plural" }
+  "af-5025":
+    native: "diet"
+    wiktionary: true
+    notes:
+      "n1": "dieet is a noun: diet. Plural: diëte. Etymology (Wiktionary): From Dutch dieet."
+    forms: { "pl": "plural" }
+  "af-5026":
+    native: "nurse"
+    wiktionary: true
+    notes:
+      "n1": "verpleër is a noun: nurse. Plural: verpleërs."
+    forms: { "pl": "plural" }
+  "af-5027":
+    native: "calf muscle"
+    wiktionary: true
+    notes:
+      "n1": "kuitspier is a noun: calf muscle. Plural: kuitspiere."
+    forms: { "pl": "plural" }
+  "af-5028":
+    native: "sick bay"
+    wiktionary: true
+    notes:
+      "n1": "siekeboeg is a noun: sick bay. Etymology (Wiktionary): From Dutch ziekenboeg. Equivalent to sieke + boeg."
+  "af-5029":
+    native: "painful"
+    wiktionary: true
+    notes:
+      "n1": "pynlik is an adjective: painful. Comparative: pynliker. Superlative: pynlikste. Etymology (Wiktionary): From Dutch pijnlijk, from Middle Dutch pijnlijc, pinelike. Equivalent to pyn + -lik."
+  "af-5030":
+    native: "dangerous"
+    wiktionary: true
+    notes:
+      "n1": "gevaarlik is an adjective: dangerous. Comparative: gevaarliker. Superlative: gevaarlikste. Etymology (Wiktionary): From Dutch gevaarlijk. Equivalent to gevaar + -lik."
+    examples:
+      "Dit is gevaarlik!":
+        native: "It's dangerous!"
+        bases:
+          "Dit": "it; this; that"
+          "is": "am; are; is"
+          "gevaarlik": "dangerous"
+      "Die wêreld is 'n gevaarlike plek.":
+        native: "The world is a dangerous place."
+        bases:
+          "Die": "the"
+          "wêreld": "world"
+          "is": "am; are; is"
+          "n": "a"
+          "gevaarlike": "dangerous"
+          "plek": "place; spot"
+  "af-5031":
+    native: "harmful"
+    wiktionary: true
+    notes:
+      "n1": "skadelik is an adjective: harmful. Comparative: skadeliker. Superlative: skadelikste."
+  "af-5032":
+    native: "nutritious, nourishing"
+    wiktionary: true
+    notes:
+      "n1": "voedsaam is an adjective: nutritious, nourishing. Comparative: voedzamer. Superlative: voedsaamste. Etymology (Wiktionary): From Dutch voedzaam. Equivalent to voed + -saam."
+  "af-5033":
+    native: "to vaccinate"
+    wiktionary: true
+    notes:
+      "n1": "inent is a verb: to vaccinate. Past participle: ingeënt. Etymology (Wiktionary): From Dutch inenten. Equivalent to in (“in”) + ent (“to graft”)."
+  "af-5034":
+    native: "to breathe"
+    wiktionary: true
+    notes:
+      "n1": "asemhaal is a verb: to breathe. Past participle: asemgehaal. Etymology (Wiktionary): From Dutch asemhalen. Equivalent to asem + haal."
+    examples:
+      "Ek kan nie asemhaal nie.":
+        native: "I can't breathe."
+        bases:
+          "Ek": "I"
+          "kan": "can"
+          "nie": "not"
+          "asemhaal": "to breathe"

@@ -1,0 +1,256 @@
+schema: 1
+id: "af-opinions"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "opinions"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-5080"
+    target: "mening"
+    ipa: "ˈmiənəŋ"
+    phonetic: "[ˈmiənəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5081"
+    target: "denkbeeld"
+    ipa: "ˈdɛŋkbiəlt"
+    phonetic: "[ˈdɛŋkbiəɫt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "denkbeelde" }]
+  - id: "af-5082"
+    target: "gedagte"
+    ipa: "xəˈdaxtə"
+    phonetic: "[χəˈdaχtə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gedagtes" }]
+    examples:
+      - { target: "Sami het niemand in gedagte gehad nie.", ipa: "ˈsɑːmi ɦɛt ˈnimant ən xəˈdaxtə xəˈɦat ni", source: "tatoeba:13577997", bases: [{ word: "Sami", base: "Sami" }, { word: "het", base: "het" }, { word: "niemand", base: "niemand" }, { word: "in", base: "in" }, { word: "gedagte", base: "gedagte" }, { word: "gehad", base: "hê" }, { word: "nie", base: "nie" }] }
+  - id: "af-5083"
+    target: "lof"
+    ipa: "lɔf"
+    phonetic: "[ɫɔf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5084"
+    target: "leuen"
+    ipa: "ˈliøən"
+    phonetic: "[ˈɫiøən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "leuens" }]
+    examples:
+      - { target: "Wat Tom gesê het is 'n leuen.", ipa: "vat tɔm xəˈsɛː ɦɛt əs ə ˈliøən", source: "tatoeba:2783398", bases: [{ word: "Wat", base: "wat" }, { word: "Tom", base: "Tom" }, { word: "gesê", base: "sê" }, { word: "het", base: "het" }, { word: "is", base: "is" }, { word: "n", base: "'n" }, { word: "leuen", base: "leuen" }] }
+  - id: "af-5085"
+    target: "reg"
+    ipa: "rɛx"
+    phonetic: "[rɛχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Die kos is reg.", ipa: "di kɔs əs rɛx", source: "tatoeba:1806429", bases: [{ word: "Die", base: "die" }, { word: "kos", base: "kos" }, { word: "is", base: "is" }, { word: "reg", base: "reg" }] }
+      - { target: "Kan jy reg hier wag?", ipa: "kan jəi rɛx ɦir vax", source: "tatoeba:3328202", bases: [{ word: "Kan", base: "kan" }, { word: "jy", base: "jy" }, { word: "reg", base: "reg" }, { word: "hier", base: "hier" }, { word: "wag", base: "wag" }] }
+  - id: "af-5086"
+    target: "vals"
+    ipa: "fals"
+    phonetic: "[faɫs]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5087"
+    target: "juis"
+    ipa: "jœis"
+    phonetic: "[jœi̯s]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5088"
+    target: "eg"
+    ipa: "ɛx"
+    phonetic: "[ɛχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5089"
+    target: "raai"
+    ipa: "rɑːi"
+    phonetic: "[rɑːi]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5090"
+    target: "twyfel"
+    ipa: "ˈtvəifəl"
+    phonetic: "[ˈtwəi̯fəɫ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5091"
+    target: "beskou"
+    ipa: "bəˈskœu"
+    phonetic: "[bəˈskœu̯]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5092"
+    target: "erken"
+    ipa: "ˈɛrkən"
+    phonetic: "[ˈɛrkən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5093"
+    target: "oortuig"
+    ipa: "ˈuərtœix"
+    phonetic: "[ˈuərtœi̯χ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek is oortuig dat iets tussen hulle aan die gang is.", ipa: "ɛk əs ˈuərtœix dat its ˈtœsən ˈɦœlə ɑːn di xaŋ əs", source: "tatoeba:13699230", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "is" }, { word: "oortuig", base: "oortuig" }, { word: "dat", base: "dat" }, { word: "iets", base: "iets" }, { word: "tussen", base: "tussen" }, { word: "hulle", base: "hulle" }, { word: "aan", base: "aan" }, { word: "die", base: "die" }, { word: "gang", base: "gang" }] }
+  - id: "af-5094"
+    target: "vertrou"
+    ipa: "fərˈtrœu"
+    phonetic: "[fərˈtrœu̯]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Tom vertrou jou.", ipa: "tɔm fərˈtrœu jœu", source: "tatoeba:5540453", bases: [{ word: "Tom", base: "Tom" }, { word: "vertrou", base: "vertrou" }, { word: "jou", base: "jou" }] }
+      - { target: "Tom vertrou my.", ipa: "tɔm fərˈtrœu məi", source: "tatoeba:8146580", bases: [{ word: "Tom", base: "Tom" }, { word: "vertrou", base: "vertrou" }, { word: "my", base: "my" }] }
+  - id: "af-5095"
+    target: "goedkeur"
+    ipa: "ˈxutkiør"
+    phonetic: "[ˈχutkiør]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5096"
+    target: "waardeer"
+    ipa: "ˈvɑːrdiər"
+    phonetic: "[ˈvɑːrdiər]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek glo dat hulle my gesing nie waardeer nie.", ipa: "ɛk xluə dat ˈɦœlə məi xəˈsəŋ ni ˈvɑːrdiər ni", source: "wiktionary:waardeer", bases: [{ word: "Ek", base: "ek" }, { word: "glo", base: "glo" }, { word: "dat", base: "dat" }, { word: "hulle", base: "hulle" }, { word: "my", base: "my" }, { word: "gesing", base: "sing" }, { word: "nie", base: "nie" }, { word: "waardeer", base: "waardeer" }] }
+  - id: "af-5097"
+    target: "misgis"
+    ipa: "ˈməsxəs"
+    phonetic: "[ˈməsχəs]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5098"
+    target: "vergelyk"
+    ipa: "fərˈxiələik"
+    phonetic: "[fərˈχiəɫəi̯k]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5099"
+    target: "moontlik"
+    ipa: "ˈmuəntlək"
+    phonetic: "[ˈmuəntɫək]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dit is egter nie moontlik nie.", ipa: "dət əs ˈɛxtər ni ˈmuəntlək ni", source: "tatoeba:5524847", bases: [{ word: "Dit", base: "dit" }, { word: "is", base: "is" }, { word: "egter", base: "egter" }, { word: "nie", base: "nie" }, { word: "moontlik", base: "moontlik" }] }
+      - { target: "Ek het nie gedink dat hierdie moontlik sou wees nie.", ipa: "ɛk ɦɛt ni xəˈdəŋk dat ˈɦirdi ˈmuəntlək sœu viəs ni", source: "tatoeba:7968543", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "het" }, { word: "nie", base: "nie" }, { word: "gedink", base: "dink" }, { word: "dat", base: "dat" }, { word: "hierdie", base: "hierdie" }, { word: "moontlik", base: "moontlik" }, { word: "sou", base: "sal" }, { word: "wees", base: "wees" }] }
+  - id: "af-5100"
+    target: "perfek"
+    ipa: "ˈpɛrfək"
+    phonetic: "[ˈpɛrfək]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5101"
+    target: "positief"
+    ipa: "ˈpuəsətif"
+    phonetic: "[ˈpuəsətif]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5102"
+    target: "negatief"
+    ipa: "ˈniəxatif"
+    phonetic: "[ˈniəχatif]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5103"
+    target: "eerlik"
+    ipa: "ˈiərlək"
+    phonetic: "[ˈiərɫək]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-5104"
+    target: "skuldig"
+    ipa: "ˈskœldəx"
+    phonetic: "[ˈskœɫdəχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["opinions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
