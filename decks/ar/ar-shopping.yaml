@@ -1,0 +1,118 @@
+# Arabic A2/B1 word unit ar-shopping (theme shopping). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-shopping"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "shopping"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-5052"
+    target: "طرح"
+    reading: "ṭarḥ"
+    ipa: "tˤarħ"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%B1%D8%AD" }
+    bases: "self"
+  - id: "ar-5053"
+    target: "مرحلة"
+    reading: "marḥala"
+    ipa: "marħala"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B1%D8%AD%D9%84%D8%A9" }
+    bases: "self"
+  - id: "ar-5054"
+    target: "مصرف"
+    reading: "maṣrif"
+    ipa: "masˤrif"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D8%B1%D9%81" }
+    bases: "self"
+  - id: "ar-5055"
+    target: "رعاية"
+    reading: "riʿāya"
+    ipa: "riʕaːja"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-5056"
+    target: "شبر"
+    reading: "shubir"
+    ipa: "ʃubir"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A8%D8%B1" }
+    bases: "self"
+  - id: "ar-5057"
+    target: "سهم"
+    reading: "sahm"
+    ipa: "sahm"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%87%D9%85" }
+    bases: "self"
+  - id: "ar-5058"
+    target: "عملة"
+    reading: "ʿumla"
+    ipa: "ʕumla"
+    pos: "noun"
+    gender: "f"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%84%D8%A9" }
+    bases: "self"
+  - id: "ar-5059"
+    target: "متلف"
+    reading: "matlaf"
+    ipa: "matlaf"
+    pos: "noun"
+    gender: "m"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D9%84%D9%81" }
+    bases: "self"
+  - id: "ar-5060"
+    target: "مدعوم"
+    reading: "madʿūm"
+    ipa: "madʕuːm"
+    pos: "adj"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D8%B9%D9%88%D9%85" }
+    bases: "self"
+  - id: "ar-5061"
+    target: "مصرفي"
+    reading: "maṣrifiyy"
+    ipa: "masˤrifijj"
+    pos: "adj"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D8%B1%D9%81%D9%8A" }
+    bases: "self"
+  - id: "ar-5062"
+    target: "ضارب"
+    reading: "ḍāraba"
+    ipa: "dˤaːraba"
+    pos: "verb"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B6%D8%A7%D8%B1%D8%A8" }
+    bases: "self"

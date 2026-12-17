@@ -1,0 +1,89 @@
+# Arabic A2/B1 word unit ar-daily-life (theme daily-life). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-daily-life"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "daily-life"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-5000"
+    target: "الليلة"
+    reading: "al-laylata"
+    ipa: "ʔallajlata"
+    pos: "adv"
+    tags: ["daily-life"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9" }
+    bases: "self"
+  - id: "ar-5001"
+    target: "عام"
+    reading: "ʿām"
+    ipa: "ʕaːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["daily-life"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%A7%D9%85" }
+    bases: "self"
+  - id: "ar-5002"
+    target: "لحظة"
+    reading: "laḥẓa"
+    ipa: "laħðˤa"
+    pos: "noun"
+    gender: "f"
+    tags: ["daily-life"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%AD%D8%B8%D8%A9" }
+    bases: "self"
+  - id: "ar-5003"
+    target: "مدة"
+    reading: "mudda"
+    ipa: "mudda"
+    pos: "noun"
+    gender: "f"
+    tags: ["daily-life"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D8%A9" }
+    bases: "self"
+  - id: "ar-5004"
+    target: "آنذاك"
+    reading: "ānadhāka"
+    ipa: "ʔaːnaðaːka"
+    pos: "adv"
+    tags: ["daily-life"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A2%D9%86%D8%B0%D8%A7%D9%83" }
+    bases: "self"
+  - id: "ar-5005"
+    target: "زمن"
+    reading: "zaman"
+    ipa: "zaman"
+    pos: "noun"
+    gender: "m"
+    tags: ["daily-life"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B2%D9%85%D9%86" }
+    bases: "self"
+  - id: "ar-5006"
+    target: "عقد"
+    reading: "ʿaqd"
+    ipa: "ʕaqd"
+    pos: "noun"
+    gender: "m"
+    tags: ["daily-life"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%82%D8%AF" }
+    bases: "self"
+  - id: "ar-5007"
+    target: "قرن"
+    reading: "qarn"
+    ipa: "qarn"
+    pos: "noun"
+    gender: "m"
+    tags: ["daily-life"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D9%86" }
+    bases: "self"

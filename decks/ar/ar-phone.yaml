@@ -1,0 +1,417 @@
+# Arabic A2/B1 word unit ar-phone (theme phone). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-phone"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "phone"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-5159"
+    target: "موقع"
+    reading: "mawqiʿ"
+    ipa: "mawqiʕ"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%82%D8%B9" }
+    bases: "self"
+  - id: "ar-5160"
+    target: "سجل"
+    reading: "sijill"
+    ipa: "sidʒill"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%AC%D9%84" }
+    bases: "self"
+  - id: "ar-5161"
+    target: "شبكة"
+    reading: "shabaka"
+    ipa: "ʃabaka"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D8%A8%D9%83%D8%A9" }
+    bases: "self"
+  - id: "ar-5162"
+    target: "عملية"
+    reading: "ʿamaliyya"
+    ipa: "ʕamalijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%84%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-5163"
+    target: "معالجة"
+    reading: "muʿālaja"
+    ipa: "muʕaːladʒa"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9" }
+    bases: "self"
+  - id: "ar-5164"
+    target: "برنامج"
+    reading: "barnāmaj"
+    ipa: "barnaːmadʒ"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC" }
+    bases: "self"
+  - id: "ar-5165"
+    target: "نتيجة"
+    reading: "natīja"
+    ipa: "natiːdʒa"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%AA%D9%8A%D8%AC%D8%A9" }
+    bases: "self"
+  - id: "ar-5166"
+    target: "مسؤول"
+    reading: "masʾūl"
+    ipa: "masʔuːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%A4%D9%88%D9%84" }
+    bases: "self"
+  - id: "ar-5167"
+    target: "تعليم"
+    reading: "taʿlīm"
+    ipa: "taʕliːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B9%D9%84%D9%8A%D9%85" }
+    bases: "self"
+  - id: "ar-5168"
+    target: "إعداد"
+    reading: "iʿdād"
+    ipa: "ʔiʕdaːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF" }
+    bases: "self"
+  - id: "ar-5169"
+    target: "تطبيق"
+    reading: "taṭbīq"
+    ipa: "tatˤbiːq"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82" }
+    bases: "self"
+  - id: "ar-5170"
+    target: "ذاكرة"
+    reading: "dhākira"
+    ipa: "ðaːkira"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-5171"
+    target: "حظر"
+    reading: "ḥaẓr"
+    ipa: "ħaðˤr"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B8%D8%B1" }
+    bases: "self"
+  - id: "ar-5172"
+    target: "مسجل"
+    reading: "musajjil"
+    ipa: "musadʒdʒil"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%AC%D9%84" }
+    bases: "self"
+  - id: "ar-5173"
+    target: "مبرمج"
+    reading: "mubarmij"
+    ipa: "mubarmidʒ"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A8%D8%B1%D9%85%D8%AC" }
+    bases: "self"
+  - id: "ar-5174"
+    target: "مكالمة"
+    reading: "mukālama"
+    ipa: "mukaːlama"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9" }
+    bases: "self"
+  - id: "ar-5175"
+    target: "كمبيوتر"
+    reading: "kambyūtar"
+    ipa: "kambjuːtar"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%85%D8%A8%D9%8A%D9%88%D8%AA%D8%B1" }
+    bases: "self"
+  - id: "ar-5176"
+    target: "مصعد"
+    reading: "miṣʿad"
+    ipa: "misˤʕad"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D8%B9%D8%AF" }
+    bases: "self"
+  - id: "ar-5177"
+    target: "تعليق"
+    reading: "taʿlīq"
+    ipa: "taʕliːq"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%B9%D9%84%D9%8A%D9%82" }
+    bases: "self"
+  - id: "ar-5178"
+    target: "فيروس"
+    reading: "fayrūs"
+    ipa: "fajruːs"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%8A%D8%B1%D9%88%D8%B3" }
+    bases: "self"
+  - id: "ar-5179"
+    target: "إنترنت"
+    reading: "intarnat"
+    ipa: "ʔintarnat"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA" }
+    bases: "self"
+  - id: "ar-5180"
+    target: "بيانات"
+    reading: "bayānāt"
+    ipa: "bajaːnaːt"
+    pos: "noun"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA" }
+    bases: "self"
+  - id: "ar-5181"
+    target: "حاسب"
+    reading: "ḥāsib"
+    ipa: "ħaːsib"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%A7%D8%B3%D8%A8" }
+    bases: "self"
+  - id: "ar-5182"
+    target: "إشعار"
+    reading: "ishʿār"
+    ipa: "ʔiʃʕaːr"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A5%D8%B4%D8%B9%D8%A7%D8%B1" }
+    bases: "self"
+  - id: "ar-5183"
+    target: "طابعة"
+    reading: "ṭābiʿa"
+    ipa: "tˤaːbiʕa"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D8%A8%D8%B9%D8%A9" }
+    bases: "self"
+  - id: "ar-5184"
+    target: "مكثفة"
+    reading: "mukaththifa"
+    ipa: "mukaθθifa"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%83%D8%AB%D9%81%D8%A9" }
+    bases: "self"
+  - id: "ar-5185"
+    target: "صرف"
+    reading: "ṣarrafa"
+    ipa: "sˤarrafa"
+    pos: "verb"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D8%B1%D9%81" }
+    bases: "self"
+  - id: "ar-5186"
+    target: "قرص"
+    reading: "qurṣ"
+    ipa: "qursˤ"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D8%B5" }
+    bases: "self"
+  - id: "ar-5187"
+    target: "رابط"
+    reading: "rābiṭ"
+    ipa: "raːbitˤ"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%A8%D8%B7" }
+    bases: "self"
+  - id: "ar-5188"
+    target: "سكون"
+    reading: "sukūn"
+    ipa: "sukuːn"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%83%D9%88%D9%86" }
+    bases: "self"
+  - id: "ar-5189"
+    target: "عميل"
+    reading: "ʿamīl"
+    ipa: "ʕamiːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%8A%D9%84" }
+    bases: "self"
+  - id: "ar-5190"
+    target: "قالب"
+    reading: "qālab"
+    ipa: "qaːlab"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D9%84%D8%A8" }
+    bases: "self"
+  - id: "ar-5191"
+    target: "مؤثر"
+    reading: "muʾaththir"
+    ipa: "muʔaθθir"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A4%D8%AB%D8%B1" }
+    bases: "self"
+  - id: "ar-5192"
+    target: "وصلة"
+    reading: "waṣla"
+    ipa: "wasˤla"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B5%D9%84%D8%A9" }
+    bases: "self"
+  - id: "ar-5193"
+    target: "برمجة"
+    reading: "barmaja"
+    ipa: "barmadʒa"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9" }
+    bases: "self"
+  - id: "ar-5194"
+    target: "تحميل"
+    reading: "taḥmīl"
+    ipa: "taħmiːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D8%AD%D9%85%D9%8A%D9%84" }
+    bases: "self"
+  - id: "ar-5195"
+    target: "ثنائي"
+    reading: "thunāʾiyy"
+    ipa: "θunaːʔijj"
+    pos: "noun"
+    gender: "m"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A" }
+    bases: "self"
+  - id: "ar-5196"
+    target: "سماعة"
+    reading: "sammāʿa"
+    ipa: "sammaːʕa"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%85%D8%A7%D8%B9%D8%A9" }
+    bases: "self"
+  - id: "ar-5197"
+    target: "واجهة"
+    reading: "wājiha"
+    ipa: "waːdʒiha"
+    pos: "noun"
+    gender: "f"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D8%AC%D9%87%D8%A9" }
+    bases: "self"
+  - id: "ar-5198"
+    target: "برمجيات"
+    reading: "barmajiyyāt"
+    ipa: "barmadʒijjaːt"
+    pos: "noun"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA" }
+    bases: "self"
+  - id: "ar-5199"
+    target: "افتراضي"
+    reading: "iftirāḍiyy"
+    ipa: "ʔiftiraːdˤijj"
+    pos: "adj"
+    tags: ["phone"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D9%81%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A" }
+    bases: "self"
