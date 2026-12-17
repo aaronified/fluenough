@@ -38,3 +38,25 @@ Left for the owner:
 - branches `decks/af-a1-wave1`, `decks/af-phonetics-wave1`, `tools/af-transcribe`, `tools/af-transcribe-2` and `phonetics/af-registry` are left to delete
 
 Lessons: a bulk Haiku build is too thin on a one-reading source: use Sonnet builders with the full candidate file; give every worker its own local branch; strip IPA-letter and Greek-letter characters from card text; a squash-merge of a tools PR can be blocked by the permission classifier, so list it for the owner.
+
+## 4. Completion pass, 2026-12-17
+
+Owner standing order: Complete = "Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller". The B1 plan is 2,783 words over 83 units (A1 mark unit 31, A2 unit 56, B1 unit 83); the dictionary pack (5,169 entries) is already live under `dictionaries/af`, so there is no dictionary gap to build. Never composed content: every word, gloss and example is from Wiktionary (kaikki), Tatoeba or Wikipedia.
+
+| PR | Base | What | State |
+|---|---|---|---|
+| #2171 | decks-live | path units 32 to 45 (3 grammar units: modal verbs, perfect tense, separable verbs) | merged by the owner's account |
+| #2174 | decks-live | `af-situations.yaml`, all 14 sheets the app draws | merged by the owner's account |
+| #2175 | decks-live | `af-culture-1` to `-4`, 72 of 72 cards, creators | CI green (11/11), one review done, not merged by this session |
+| #2176 | decks-live | path units 46 to 60 (imperative and comparison grammar units) | CI green on 91be837, one review done, not merged by this session |
+
+Approximate app measure (my estimate, the app's `B1Progress` was not run): planned words written about 24% (A1 only) before, about 45% after #2171 and #2176; 15 of the 52 planned units after A1 built; units 61 to 83 not built; culture 72 of 72.
+
+Shortfalls, all because the kaikki dump has no lemma, or only an obscure, rude or ambiguous one, for the planned word (no filler composed, planned `words` never lowered, raised only where cards exceed it): daily-life 3 of 8, shopping 22 of 57, cooking 22 of 51, school 30 of 57, hobbies 40 of 57, illness 42 of 51, festivals 24 of 41; chores 12 of 46, appearance 8 of 56, phone 9 of 46, journey 15 of 62, workplace 6 of 51, health 9 of 62 and others after review pruning. Tatoeba has about 3,400 Afrikaans pairs, so most word cards have no example; chores and workplace have none.
+
+Open items:
+- Culture: decks 1 to 3 are Wikipedia first-sentence cards on dishes, landscapes and towns (13 targets equal the English name); only deck 4 is history and literature, and only 2 cards (Langenhoven's Die Stem) are public-domain text. Public-domain poems (Totius, Leipoldt, Celliers, Malherbe) have no public-domain English translation, so none were built. Five creators in `decks/creators/af.yaml` are cited by no card yet (validator warning only).
+- Situations: 14 of 14 sheets, but only 7 list phrases because the phrasebook has 20 cards and none were composed; no layer file (siblings ship none).
+- Review calls recorded in `docs/review-queue/af.md`: `gif` (poison versus gift) and `naai` (vulgar) cards were deleted; months are capitalised while the A1 days are lower case.
+- Units 61 to 83 (A2 end and B1) are not built; the same dump limits will bind.
+- Branches to delete after merge: `decks/af-c-path-1`, `decks/af-c-path-2`, `decks/af-c-situations`, `decks/af-c-culture`.
