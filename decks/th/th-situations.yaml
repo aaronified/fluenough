@@ -1,0 +1,66 @@
+# Thai situation sheets (#724, #1145): lists of card ids, never card text. Every id is a card of a Thai deck, so progress, audio and notes are the card's own.
+# Nothing is composed: phrases are the course's phrasebook cards and real Tatoeba sentences (th-situation-phrases); words are vocabulary cards of its A1 theme decks (Wiktionary-sourced).
+# Draft: the choice of cards needs a Thai reviewer.
+schema: 1
+id: "th-situations"
+name: "Thai situations"
+kind: "situations"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Thai speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { "en": "Taxi" }
+    phrases: ["th-0016", "th-0021", "th-8700", "th-8701", "th-8702"]
+    words: ["th-0703", "th-0699", "th-0710", "th-0709", "th-0684", "th-0683", "th-0437", "th-0438", "th-0445", "th-0489", "th-0493", "th-0656", "th-0670", "th-0672", "th-0675"]
+  - id: "shops"
+    icon: "shops"
+    title: { "en": "Shopping" }
+    phrases: ["th-0021", "th-0014", "th-0016", "th-0018"]
+    words: ["th-0651", "th-0653", "th-0656", "th-0657", "th-0310", "th-0311", "th-0178", "th-0179", "th-0670", "th-0672", "th-0660", "th-0667", "th-0493", "th-0675", "th-0676"]
+  - id: "eat"
+    icon: "eat"
+    title: { "en": "Eating out" }
+    phrases: ["th-0014", "th-0016", "th-8703", "th-8704", "th-8705", "th-8706", "th-8707"]
+    words: ["th-0678", "th-0629", "th-0010", "th-0637", "th-0569", "th-0570", "th-0571", "th-0573", "th-0165", "th-0166", "th-0324", "th-0325", "th-0346", "th-0349", "th-0268", "th-0269", "th-0272", "th-0828", "th-0829", "th-0633", "th-0580", "th-0581", "th-0579"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { "en": "The doctor" }
+    phrases: ["th-8708", "th-8709", "th-8710", "th-8711"]
+    words: ["th-0526", "th-0527", "th-0768", "th-0328", "th-0860", "th-0722", "th-0735", "th-0726", "th-0742", "th-0730", "th-0731", "th-0737", "th-0723", "th-0753"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { "en": "Directions" }
+    phrases: ["th-0022", "th-8712", "th-8713", "th-8714"]
+    words: ["th-0437", "th-0438", "th-0445", "th-0683", "th-0684", "th-0033", "th-0040", "th-0489", "th-0716", "th-0709", "th-0710"]
+  - id: "rail"
+    icon: "rail"
+    title: { "en": "Trains and buses" }
+    phrases: ["th-8715", "th-8716"]
+    words: ["th-0700", "th-0701", "th-0702", "th-0705", "th-0707", "th-0706", "th-0709", "th-0710", "th-0712", "th-0716"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { "en": "Hotel" }
+    phrases: ["th-0022", "th-8717", "th-8718"]
+    words: ["th-0769", "th-0289", "th-0872", "th-0820", "th-0792", "th-0867", "th-0868", "th-0387", "th-0864"]
+  - id: "post"
+    icon: "post"
+    title: { "en": "Post office" }
+    phrases: ["th-8719"]
+    words: ["th-0794", "th-0826", "th-0474", "th-0497"]
+  - id: "bank"
+    icon: "bank"
+    title: { "en": "Bank" }
+    phrases: ["th-8720"]
+    words: ["th-0770", "th-0657", "th-0659", "th-0672", "th-0675", "th-0676", "th-0827", "th-0493", "th-0502"]
+  - id: "greeting"
+    icon: "greeting"
+    title: { "en": "Greetings and apologies" }
+    phrases: ["th-0011", "th-0012", "th-0013", "th-0014", "th-0015", "th-0016", "th-0017", "th-0027", "th-0028", "th-0029", "th-0030", "th-8721", "th-8722", "th-8723", "th-8724"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { "en": "Emergency" }
+    phrases: ["th-0023", "th-8725", "th-8726"]
+    words: ["th-0205", "th-0497", "th-0768", "th-0795", "th-0529", "th-0842", "th-0342", "th-0526"]
