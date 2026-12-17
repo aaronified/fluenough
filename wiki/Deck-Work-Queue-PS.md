@@ -41,3 +41,24 @@ Left for the owner:
 - Branches `decks/ps-a1-wave1`, `decks/ps-phonetics-wave1`, `tools/ps-transcribe` and `phonetics/ps-registry` are left to delete.
 
 Lessons: a Haiku worker held to "no word without a perfect frame" produced 8 to 12 cards a unit, so thin units went to Sonnet builders with the accuracy rule kept; the notes' reading-before-letter rule is a validator trap for `ə`; Wiktionary's REST API rate-limits an IP quickly, so WebFetch one page at a time or use the dump first.
+
+## 4. Completion pass, 2026-12-17
+
+Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba." Third list included. Method as for Indonesian ([Deck-Work-Queue-ID](Deck-Work-Queue-ID.md), section 4): words and glosses only from the Pashto entries of English Wiktionary (kaikki dump, 1,646 entries), IPA from the engine, examples only real Tatoeba pairs, culture only from public-domain English translations with translator, year and rights recorded. Branches `decks/ps-c-<topic>`, one PR per batch to decks-live.
+
+### B1Progress before (computed from `origin/decks-live` `decks/index.json`, `B1Progress.of` logic; 87 units, A1 mark unit 34, B1 mark unit 86)
+
+| Measure | Value |
+|---|---|
+| Stage | Beta (A1 written; 52 units to B1 still planned) |
+| Planned words to B1 | 2,578 |
+| Written words (each unit capped at its plan) | 372 (14 percent) |
+| Grammar topics written | 6 of 17 (missing: comparison, ergative-agreement, future, imperative, participles, passive, past-tense, postpositions, relative-clauses, reported-speech, subjunctive) |
+| Culture cards (genre `culture`) | 0 of 72 |
+| Situations file | none |
+| Units short of plan inside A1 | 7 (questions 7/12, pronouns 15/36, family 11/27, describing 12/43, time 9/19, location 8/15, work 5/21) |
+
+### Source ceiling (measured 2026-12-17)
+
+- kaikki Pashto dump: 1,646 entries, about 1,413 usable, a large part already in the A1 decks, so the planned 2,578 words cannot be reached; the plan is never lowered.
+- Tatoeba: 66 Pashto sentences, 59 linked to English. This caps real example sentences and grammar pairs.
