@@ -1,0 +1,101 @@
+schema: 1
+id: "fi-grammar-subordinate-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "fi", iso639_3: "fin", name: "Finnish", script: "latin", tts: "fi-FI", icon: "S" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba Finnish sentences with English translations (tatoeba.org, CC BY 2.0 FR), export of 2026-12-12; conjunctions from en.wiktionary.org"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["sentence", "clause"]
+  entries:
+    - lemma: "että 1"
+      key: "etta-1"
+      forms:
+        "sentence": "Milloin voidaan sanoa, että henkilöllä on alkoholiongelma?"
+        "clause": "että henkilöllä on alkoholiongelma?"
+    - lemma: "että 2"
+      key: "etta-2"
+      forms:
+        "sentence": "Soitin hänelle varmistaakseni, että hän on tulossa."
+        "clause": "että hän on tulossa."
+    - lemma: "koska 1"
+      key: "koska-1"
+      forms:
+        "sentence": "Hänet erotettiin virastaan, koska hän oli laiskuri."
+        "clause": "koska hän oli laiskuri."
+    - lemma: "koska 2"
+      key: "koska-2"
+      forms:
+        "sentence": "Olen nälkäinen, koska en ole syönyt lounasta."
+        "clause": "koska en ole syönyt lounasta."
+    - lemma: "koska 3"
+      key: "koska-3"
+      forms:
+        "sentence": "Hän menetti asemansa vain koska kieltäytyi valehtelemasta."
+        "clause": "koska kieltäytyi valehtelemasta."
+    - lemma: "kun 2"
+      key: "kun-2"
+      forms:
+        "sentence": "Vaimoni soittaa minulle usein, kun olen ulkomailla."
+        "clause": "kun olen ulkomailla."
+    - lemma: "kun 3"
+      key: "kun-3"
+      forms:
+        "sentence": "Esitin vastalauseen kun tarjoilija yritti viedä lautaseni."
+        "clause": "kun tarjoilija yritti viedä lautaseni."
+    - lemma: "jos 1"
+      key: "jos-1"
+      forms:
+        "sentence": "Jos huomenna on hyvä sää, mennään patikoimaan."
+        "clause": "Jos huomenna on hyvä sää,"
+    - lemma: "jos 2"
+      key: "jos-2"
+      forms:
+        "sentence": "Mitä tekisit, jos huomenna olisi tulossa maailmanloppu?"
+        "clause": "jos huomenna olisi tulossa maailmanloppu?"
+    - lemma: "jos 3"
+      key: "jos-3"
+      forms:
+        "sentence": "Kirjoittaisin hänelle kirjeen, jos vain tietäisin osoitteen."
+        "clause": "jos vain tietäisin osoitteen."
+    - lemma: "vaikka 1"
+      key: "vaikka-1"
+      forms:
+        "sentence": "Poika avasi ikkunan, vaikka hänen äitinsä kielsi."
+        "clause": "vaikka hänen äitinsä kielsi."
+    - lemma: "vaikka 2"
+      key: "vaikka-2"
+      forms:
+        "sentence": "Vaikka oli hyvin myöhä, hän jatkoi työntekoa."
+        "clause": "Vaikka oli hyvin myöhä,"
+    - lemma: "vaikka 3"
+      key: "vaikka-3"
+      forms:
+        "sentence": "Vaikka hän oli väsynyt, hän jatkoi työtään."
+        "clause": "Vaikka hän oli väsynyt,"
+    - lemma: "jotta 1"
+      key: "jotta-1"
+      forms:
+        "sentence": "Heitimme palloa vuorotellen, jotta kaikilla olisi yritys."
+        "clause": "jotta kaikilla olisi yritys."
+    - lemma: "jotta 2"
+      key: "jotta-2"
+      forms:
+        "sentence": "Meidän on syötävä, jotta me voisimme elää."
+        "clause": "jotta me voisimme elää."
+    - lemma: "kunnes 1"
+      key: "kunnes-1"
+      forms:
+        "sentence": "Joni oli oikea laiskuri kunnes tapasi sinut."
+        "clause": "kunnes tapasi sinut."
+    - lemma: "kunnes 2"
+      key: "kunnes-2"
+      forms:
+        "sentence": "Lasken minuutteja siihen kunnes näen sinut uudestaan."
+        "clause": "kunnes näen sinut uudestaan."
+    - lemma: "kunnes 3"
+      key: "kunnes-3"
+      forms:
+        "sentence": "Istu alas odottamaan kunnes sinua kutsutaan nimeltä."
+        "clause": "kunnes sinua kutsutaan nimeltä."
