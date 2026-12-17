@@ -12,7 +12,7 @@
 # deck is written (#959).
 #
 # Unit 1 is written: the phrasebook and the first words (10 words), and so are
-# 51 word units (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
+# 60 word units (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
@@ -24,7 +24,7 @@ schema: 1
 kind: "path"
 id: "tr-path"
 language: "tr"
-description: "Turkish: the planned path to B1. Written so far: the phrasebook, the first words and 51 word units that Wiktionary could fill."
+description: "Turkish: the planned path to B1. Written so far: the phrasebook, the first words and 60 word units that Wiktionary could fill."
 genders: []
 alphabet: []
 units:
@@ -310,17 +310,20 @@ units:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Turkish on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Turkish on the theme hobbies" } }
-  - planned: { id: "tr-chores", theme: "chores", words: 46 }
+  - decks: ["tr-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Turkish on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Turkish on the theme chores" } }
-  - planned: { id: "tr-appearance", theme: "appearance", words: 56 }
+  - decks: ["tr-appearance", "*"]
+    words: 53
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Turkish on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Turkish on the theme appearance" } }
-  - planned: { id: "tr-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["tr-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Turkish on the theme more daily actions" } }
     reading_passages:
@@ -332,17 +335,20 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Turkish showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Turkish showing imperative" } }
-  - planned: { id: "tr-phone", theme: "phone", words: 46 }
+  - decks: ["tr-phone", "*"]
+    words: 45
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Turkish on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Turkish on the theme phone" } }
-  - planned: { id: "tr-journey", theme: "journey", words: 62 }
+  - decks: ["tr-journey", "*"]
+    words: 61
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Turkish on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Turkish on the theme journey" } }
-  - planned: { id: "tr-nature", theme: "nature", words: 56 }
+  - decks: ["tr-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Turkish on the theme nature" } }
     reading_passages:
@@ -354,17 +360,20 @@ units:
       - { id: "grammar-conditional-heard", text: { "en": "A short spoken passage in Turkish showing conditional" } }
     reading_passages:
       - { id: "grammar-conditional-text", text: { "en": "A short written text in Turkish showing conditional" } }
-  - planned: { id: "tr-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["tr-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Turkish on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Turkish on the theme describing a room" } }
-  - planned: { id: "tr-workplace", theme: "workplace", words: 51 }
+  - decks: ["tr-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Turkish on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Turkish on the theme workplace" } }
-  - planned: { id: "tr-geography", theme: "geography", words: 51 }
+  - decks: ["tr-geography", "*"]
+    words: 49
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Turkish on the theme geography" } }
     reading_passages:
