@@ -1,0 +1,46 @@
+schema: 1
+id: "eu-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "eu", iso639_3: "eus", name: "Basque", script: "latin", tts: "eu-ES", icon: "Eu" }
+license: "CC-BY-SA-4.0"
+source: "en.wikipedia.org, Basque verbs, the table of subordinator affixes (CC BY-SA); en.wiktionary.org (CC BY-SA)"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["verb form", "with the suffix"]
+  entries:
+    - lemma: "da + -(e)la"
+      key: "da-ela"
+      forms:
+        "verb form": "da"
+        "with the suffix": "dela"
+    - lemma: "zetorren + -(e)la"
+      key: "zetorren-ela"
+      forms:
+        "verb form": "zetorren"
+        "with the suffix": "zetorrela"
+    - lemma: "dakizu + -la"
+      key: "dakizu-la"
+      forms:
+        "verb form": "dakizu"
+        "with the suffix": "dakizula"
+    - lemma: "da + -(e)n"
+      key: "da-en"
+      forms:
+        "verb form": "da"
+        "with the suffix": "den"
+    - lemma: "zara + -(e)n"
+      key: "zara-en"
+      forms:
+        "verb form": "zara"
+        "with the suffix": "zaren"
+    - lemma: "dadi + -la"
+      key: "dadi-la"
+      forms:
+        "verb form": "dadi"
+        "with the suffix": "dadila"
+    - lemma: "deza + -la"
+      key: "deza-la"
+      forms:
+        "verb form": "deza"
+        "with the suffix": "dezala"
