@@ -118,3 +118,28 @@ Definition (owner, 2026-12-16): "Complete = Wiktionary + Tatoeba maximum, or B1 
 | Situations sheets taxi, rail, traffic, bank, school and work have 2 phrases each | Tatoeba, Wiktionary phrase entries | No further sourced phrases |
 | Dictionary | not in scope here | Handled by the dictionary session |
 | Words under plan (section 4) | Wiktionary | Unchanged: no further everyday entries with a gloss |
+
+## 6. Computed B1Progress (2026-12-17)
+
+Computed with the logic of `B1Progress.of` (`lib/core/decks/language_catalog.dart`) over `decks/index.json` of decks-live (native `en`; units up to the B1 mark, unit 117 of 118; A1 mark unit 46, A2 unit 80).
+
+| Measure | Before the 2026-12-16 pass (section 5) | Now |
+|---|---|---|
+| Stage | beta (3 units unwritten up to B1) | Complete (every unit up to B1 written) |
+| Planned words up to B1 | 1794 of 1821 (98.5%) | 1804 of 1821 (99%, `percent` floors to 99) |
+| Grammar topics taught | not recorded | 62 of 62 |
+| Units written | 115 of 118 | 118 of 118 |
+| Culture (genre `culture` cards, core shelves) | 0 of 72 | 0 of 72 (52 cards are genre `proverbs`, which the measure does not count) |
+| Situations | none | 13 sheets, one file; `post` is the only icon unused (it shares a sheet with `bank`, which is used) |
+
+Words under plan, unit by unit (written of planned): questions 11 of 12, pronouns 22 of 23, numbers-1-20 19 of 20, registers 13 of 27. No other unit is short. The planned sizes in the path are unchanged.
+
+By the owner's 2026-12-16 definition ("Wiktionary + Tatoeba maximum, or B1 + culture, whichever is smaller") the course is at its sourced maximum: the only short measures are the 17 words above and culture. Stage Complete holds on the app's measure; the 99% word share and the 0 of 72 culture bar are the open shortfalls, both bounded by sources.
+
+| Check on 2026-12-17 | Result |
+|---|---|
+| Wikisource Malayalam API | HTTP 429 (rate limited), as in section 4 and 5 runs |
+| English Wiktionary API (title query) | HTTP 400 on the probe; kaikki.org reachable |
+| Culture | no new public-domain English rendering with translator, year and rights found beyond Fox Strangways 1914 (Thampi), already dropped for compounds without Wiktionary entries |
+| Dictionary | handled by the dictionary session; nothing new here |
+| Rerun when limits lift | `python3 tools/fetch_culture_media.py --lang ml --wait-rate-limit --api-interval 3 --download-interval 4`; Wikisource Malayalam texts with published English translations, each with translator, year and rights recorded |
