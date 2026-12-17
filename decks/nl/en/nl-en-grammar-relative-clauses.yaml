@@ -1,0 +1,23 @@
+schema: 1
+id: "nl-en-grammar-relative-clauses"
+kind: "layer"
+core: "nl-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Relative clauses"
+description: "6 relative words (die, dat, wat, waar, waarin, degene die), each with a real Tatoeba sentence. Not yet checked by a Dutch speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Relative clauses"
+  slot_name: "item"
+  slots:
+    "marker": "the relative word"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "die": "die is who, whom, which, that, a relative pronoun for a de-word or a plural (Wiktionary, die, pronoun). Example from Tatoeba: The man who is standing over there is my father. (sentence 880021, translation 240628)."
+    "dat": "dat is the neuter singular of die (Wiktionary, dat), so it goes with a het-word. Example from Tatoeba: This is the book that I want to read. (sentence 3744671, translation 9706052)."
+    "wat": "wat is that or which after an indefinite pronoun such as iets, niets and alles (Wiktionary, wat, pronoun). Example from Tatoeba: That's all I know. (sentence 1478496, translation 555297)."
+    "waar": "waar is where, the place that (Wiktionary, waar, adverb). Example from Tatoeba: The house I'm living in isn't very large. (sentence 785038, translation 1053958)."
+    "waarin": "waarin is a pronominal adverb: preposition and relative pronoun are usually replaced by waar plus the preposition (Wikipedia, Dutch grammar, Pronominal adverbs). Example from Tatoeba: The house that I live in is old. (sentence 7535323, translation 2623612)."
+    "degene-die": "degene die is the one who (Wiktionary, degene, pronoun). Example from Tatoeba: I'm the one who's sick. (sentence 7535240, translation 2546495)."
+  notes: "A relative clause describes a noun, the antecedent, and in Dutch it is always introduced by a relative pronoun; the most used are die, dat, wat and wie (Dutch Wikipedia, Betrekkelijke bijzin and Betrekkelijk voornaamwoord). The choice depends mostly on the gender and number of the antecedent: die for a de-word or a plural, dat for a het-word (Wiktionary, die and dat; Dutch Wikipedia, Betrekkelijk voornaamwoord). After iets, niets and alles the relative pronoun is wat (Wiktionary, wat). A preposition with a relative pronoun is usually replaced by waar plus the preposition: het huis waarin ik woon (Wikipedia, Dutch grammar, Pronominal adverbs). A relative clause is a subordinate clause, so its finite verb stands at the end (Wikipedia, Dutch grammar, Word order). Not yet checked by a Dutch speaker: please report any mistake."

@@ -1,0 +1,38 @@
+schema: 1
+id: "nl-en-grammar-passive"
+kind: "layer"
+core: "nl-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive"
+description: "Twenty verbs with the present, past and perfect passive (wordt, werd, is plus the participle). Not yet checked by a Dutch speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The passive with worden"
+  slot_name: "tense"
+  slots:
+    "present": "the present passive: wordt plus the participle"
+    "past": "the past passive: werd plus the participle"
+    "perfect": "the perfect passive: is plus the participle"
+  entries:
+    "openen": "to open"
+    "sluiten": "to close"
+    "maken": "to make"
+    "wassen": "to wash"
+    "betalen": "to pay"
+    "kopen": "to buy"
+    "schrijven": "to write"
+    "lezen": "to read"
+    "vinden": "to find"
+    "bellen": "to call"
+    "bestellen": "to order"
+    "gebruiken": "to use"
+    "verliezen": "to lose"
+    "winnen": "to win"
+    "brengen": "to bring"
+    "nemen": "to take"
+    "geven": "to give"
+    "zien": "to see"
+    "horen": "to hear"
+    "helpen": "to help"
+  notes: "The passive is formed with the auxiliary worden and the past participle, which has the same form as the participle of the perfect: De soldaat wordt door de chirurg geopereerd; Dat artikel werd (door hem) geschreven (Dutch Wikipedia, Lijdende vorm). The doer is left out or added with door. The present is wordt (worden in the plural), the past werd (werden): Wiktionary, worden. A passive that tells of a finished action takes zijn: De doos is geopend, the box has been opened (Wikipedia, Dutch grammar, Perfect, future and passive, the table). After a modal verb worden stays an infinitive and the participle goes last: Ze moeten worden vervangen. The participles are those of the Wiktionary tables. Not yet checked by a Dutch speaker: please report any mistake."

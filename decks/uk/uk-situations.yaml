@@ -1,0 +1,64 @@
+# Ukrainian's situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Ukrainian deck, so progress, audio and notes are the card's own.
+# Nothing is composed here: the phrases are the course's own phrasebook cards and real Tatoeba
+# sentences added as cards of uk-situation-phrases; the words are vocabulary cards of its A1 decks.
+# Ten sheets, English titles only. Draft: the choice of cards needs a Ukrainian reviewer.
+schema: 1
+id: uk-situations
+name: "Ukrainian situations"
+kind: situations
+language: { code: "uk", iso639_3: "ukr", name: "Ukrainian", script: "cyrillic", tts: "uk-UA", icon: "Ук" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Ukrainian speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["uk-11000", "uk-11001", "uk-11002", "uk-11003", "uk-11004", "uk-11005", "uk-11006", "uk-0006", "uk-0007", "uk-0013"]
+    words: ["uk-2565", "uk-2567", "uk-2566", "uk-2490", "uk-2491", "uk-2492", "uk-2493", "uk-2494", "uk-2495", "uk-2496", "uk-1664", "uk-2079", "uk-2080", "uk-2424", "uk-2425", "uk-2426", "uk-2356", "uk-2357", "uk-1743", "uk-1744", "uk-1765", "uk-1766", "uk-1728"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["uk-11004", "uk-11007", "uk-11008", "uk-11009", "uk-11010", "uk-11011", "uk-11012", "uk-11013", "uk-11014", "uk-0006", "uk-0007"]
+    words: ["uk-2365", "uk-2366", "uk-2420", "uk-2424", "uk-2425", "uk-2426", "uk-2356", "uk-2359", "uk-2354", "uk-2355", "uk-2353", "uk-2352", "uk-2357", "uk-1674", "uk-1757", "uk-1758", "uk-1880", "uk-1881", "uk-2910", "uk-2912", "uk-2913", "uk-2915", "uk-2916", "uk-2917", "uk-2924", "uk-1797", "uk-1798", "uk-1804", "uk-1805", "uk-1810", "uk-1809", "uk-0109", "uk-0110", "uk-0111", "uk-0112", "uk-0113", "uk-0114", "uk-0115", "uk-0116", "uk-0117", "uk-0118", "uk-1519", "uk-2210", "uk-2222"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["uk-11015", "uk-11016", "uk-11017", "uk-11018", "uk-11019", "uk-11020", "uk-11021", "uk-11022", "uk-11023", "uk-0006", "uk-0007"]
+    words: ["uk-2732", "uk-2733", "uk-2153", "uk-2290", "uk-2291", "uk-2292", "uk-2293", "uk-2294", "uk-2296", "uk-2300", "uk-2301", "uk-2303", "uk-2304", "uk-2332", "uk-2327", "uk-2339", "uk-2340", "uk-2341", "uk-0121", "uk-0122", "uk-2342", "uk-2343", "uk-2344", "uk-2345", "uk-2346", "uk-2347", "uk-2348", "uk-1814", "uk-1815", "uk-2297", "uk-2298", "uk-1652", "uk-1651", "uk-1670", "uk-1898", "uk-1905", "uk-1906", "uk-1866", "uk-1867", "uk-2079"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The doctor" }
+    phrases: ["uk-11023", "uk-11024", "uk-11025", "uk-11026", "uk-11027", "uk-11028", "uk-11029", "uk-11030", "uk-11031", "uk-11032", "uk-11033", "uk-0020"]
+    words: ["uk-2146", "uk-2170", "uk-2729", "uk-2730", "uk-2701", "uk-1899", "uk-1900", "uk-2631", "uk-2634", "uk-2635", "uk-2636", "uk-2637", "uk-2638", "uk-2641", "uk-2642", "uk-2643", "uk-2644", "uk-2645", "uk-2646", "uk-2647", "uk-2648", "uk-2649", "uk-2650", "uk-2651", "uk-2652", "uk-2656", "uk-2659", "uk-1691", "uk-1897", "uk-1941", "uk-1942", "uk-1728"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions" }
+    phrases: ["uk-11005", "uk-11006", "uk-11034", "uk-11035", "uk-11036", "uk-11037", "uk-11038", "uk-11039", "uk-11040", "uk-0019", "uk-0013"]
+    words: ["uk-2490", "uk-2491", "uk-2492", "uk-2493", "uk-2494", "uk-2495", "uk-2496", "uk-2497", "uk-2498", "uk-2499", "uk-2500", "uk-2501", "uk-2502", "uk-2004", "uk-2005", "uk-2007", "uk-2008", "uk-2011", "uk-2015", "uk-2016", "uk-2012", "uk-2013", "uk-1765", "uk-1766", "uk-1759", "uk-1760", "uk-1761", "uk-1762", "uk-1767", "uk-2745", "uk-2731", "uk-2730", "uk-2729", "uk-2732", "uk-2733", "uk-2734", "uk-2735", "uk-2719"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and buses" }
+    phrases: ["uk-11039", "uk-11040", "uk-11041", "uk-11042", "uk-11043", "uk-11044", "uk-11045", "uk-11046", "uk-11047", "uk-11048", "uk-0006", "uk-0007"]
+    words: ["uk-2563", "uk-2562", "uk-2560", "uk-2561", "uk-2564", "uk-2567", "uk-2568", "uk-1664", "uk-1660", "uk-1650", "uk-1682", "uk-1684", "uk-1930", "uk-1931", "uk-1932", "uk-1941", "uk-1943", "uk-1944", "uk-1945", "uk-1727", "uk-1729", "uk-2490", "uk-2491", "uk-1765", "uk-1766", "uk-2080", "uk-2079"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["uk-11049", "uk-11050", "uk-11051", "uk-11052", "uk-11053", "uk-11054", "uk-0006", "uk-0007"]
+    words: ["uk-2734", "uk-2717", "uk-2850", "uk-2842", "uk-2858", "uk-2859", "uk-2845", "uk-2844", "uk-2794", "uk-2342", "uk-1935", "uk-1938", "uk-1934", "uk-1941", "uk-1943", "uk-2745", "uk-2356", "uk-2424", "uk-2426", "uk-2855", "uk-2849", "uk-1882", "uk-1883", "uk-1886", "uk-1866", "uk-1868", "uk-1867", "uk-1915", "uk-1914"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post office and bank" }
+    phrases: ["uk-11055", "uk-11056", "uk-11057", "uk-11058", "uk-11059", "uk-11060", "uk-0006", "uk-0007"]
+    words: ["uk-2731", "uk-2424", "uk-2425", "uk-2426", "uk-2357", "uk-2358", "uk-2356", "uk-2807", "uk-2779", "uk-2778", "uk-2085", "uk-2108", "uk-2086", "uk-2079", "uk-2795", "uk-2210", "uk-2212", "uk-2213", "uk-2214", "uk-2222", "uk-1888", "uk-1889", "uk-2790", "uk-2788"]
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings" }
+    phrases: ["uk-11061", "uk-11062", "uk-11063", "uk-0001", "uk-0002", "uk-0003", "uk-0004", "uk-0005", "uk-0006", "uk-0007", "uk-0008", "uk-0009", "uk-0010", "uk-0011", "uk-0012", "uk-0013", "uk-0014", "uk-0015", "uk-0016", "uk-0017", "uk-0018"]
+    words: ["uk-0101", "uk-0102", "uk-0125", "uk-1399", "uk-1400", "uk-1405", "uk-1403", "uk-1402", "uk-1936", "uk-1937", "uk-1935", "uk-0124", "uk-1370", "uk-0104"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["uk-11024", "uk-11025", "uk-11035", "uk-11064", "uk-11065", "uk-11066", "uk-11067", "uk-11068", "uk-0020", "uk-0011"]
+    words: ["uk-2146", "uk-2729", "uk-2730", "uk-1899", "uk-1900", "uk-2167", "uk-1691", "uk-2795", "uk-2078", "uk-1743", "uk-1728", "uk-1777", "uk-2651", "uk-2650", "uk-2631"]
