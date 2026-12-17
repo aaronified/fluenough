@@ -1,0 +1,72 @@
+# Arabic's situation sheets (#724, #1145): lists of card ids, never card text. Every id is a card of an Arabic deck on decks-live, so progress, audio and notes are the card's own.
+# Nothing is composed: the phrases are the course's own phrasebook cards and the words are vocabulary cards of its theme decks (Wiktionary-sourced).
+# Twelve sheets of the fourteen icons; post and emergency wait until their words (services, emergencies) are merged and reviewed. Only words widely used in the scene are listed.
+# Draft: the choice of cards needs an Arabic reviewer.
+schema: 1
+id: "ar-situations"
+name: "Arabic situations"
+kind: "situations"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["unreviewed", "draft"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["ar-0025", "ar-0019", "ar-0026"]
+    words: ["ar-2800", "ar-2801", "ar-2802", "ar-2803", "ar-2804", "ar-2805", "ar-2806", "ar-2807", "ar-2808", "ar-2700", "ar-2701", "ar-2702", "ar-2703", "ar-2704", "ar-2705", "ar-2706", "ar-2707"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["ar-0025", "ar-0019", "ar-0015", "ar-0016"]
+    words: ["ar-2600", "ar-2601", "ar-2602", "ar-2603", "ar-2604", "ar-2605", "ar-2606", "ar-2607", "ar-2500", "ar-2501", "ar-2502", "ar-2503", "ar-2504", "ar-2505", "ar-2506", "ar-2507", "ar-2508", "ar-2509", "ar-5054", "ar-5058", "ar-5061"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["ar-0015", "ar-0019", "ar-0016"]
+    words: ["ar-2400", "ar-2401", "ar-2402", "ar-2403", "ar-2404", "ar-2405", "ar-2406", "ar-2407", "ar-2408", "ar-2409", "ar-2410", "ar-2411", "ar-2412", "ar-2413", "ar-2414", "ar-2415", "ar-5078"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The doctor" }
+    phrases: ["ar-0026", "ar-0020"]
+    words: ["ar-2900", "ar-2901", "ar-2902", "ar-2903", "ar-2904", "ar-2905", "ar-2906", "ar-2907", "ar-2908", "ar-2909", "ar-2910", "ar-2911", "ar-2912", "ar-2913", "ar-5063", "ar-5064", "ar-5065", "ar-5074"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions" }
+    phrases: ["ar-0024", "ar-0019"]
+    words: ["ar-2700", "ar-2701", "ar-2702", "ar-2703", "ar-2704", "ar-2705", "ar-2706", "ar-2707", "ar-2708", "ar-2709", "ar-2710", "ar-2711", "ar-2000", "ar-2001", "ar-2002", "ar-2003", "ar-2004", "ar-2005", "ar-2006", "ar-2007"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and buses" }
+    phrases: ["ar-0025", "ar-0019"]
+    words: ["ar-2800", "ar-2801", "ar-2802", "ar-2803", "ar-2804", "ar-2805", "ar-2806", "ar-2807", "ar-2808", "ar-5200", "ar-5201", "ar-5202", "ar-5205"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["ar-0019", "ar-0015", "ar-0020"]
+    words: ["ar-3200", "ar-3201", "ar-3202", "ar-3203", "ar-3204", "ar-3205", "ar-3206", "ar-3207", "ar-3208", "ar-3209"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank" }
+    phrases: ["ar-0025"]
+    words: ["ar-2300", "ar-2301", "ar-2302", "ar-2303", "ar-2304", "ar-2305", "ar-2306", "ar-2307", "ar-2308", "ar-2309", "ar-2310", "ar-5054", "ar-5058", "ar-5061"]
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and apologies" }
+    phrases: ["ar-0011", "ar-0012", "ar-0013", "ar-0014", "ar-0015", "ar-0016", "ar-0017", "ar-0018", "ar-0028", "ar-0029", "ar-0030", "ar-0022", "ar-0023"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["ar-0020", "ar-0021"]
+    words: ["ar-5085", "ar-5093", "ar-5099", "ar-5100", "ar-5105"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["ar-0022", "ar-0023"]
+    words: ["ar-2200", "ar-2201", "ar-2202", "ar-2203", "ar-2204", "ar-2205", "ar-2206", "ar-2207", "ar-2208", "ar-2209", "ar-2210", "ar-2211"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["ar-0024", "ar-0027"]
+    words: ["ar-3000", "ar-3001", "ar-3002", "ar-3003", "ar-3004", "ar-3005", "ar-3006", "ar-3007", "ar-3008", "ar-3009", "ar-3010", "ar-3011", "ar-5200", "ar-5201", "ar-5202", "ar-5205"]
