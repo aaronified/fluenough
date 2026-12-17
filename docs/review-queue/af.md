@@ -86,3 +86,11 @@ Each unit's dropped words with the reason, so a reviewer can add them later. Wor
 | af-2861 | home | ipa | spieël: ipa comes from the engine; check the vowel and length | AF-wave1 | 2026-12-03 |
 | af-1796 | quantities | note | geen, niemand, niks: a closing nie often follows (ek het geen idee nie); check how often the short form without nie is used | AF-wave1 | 2026-12-03 |
 | course-wide | recommendations | meaning | Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
+| af-9004 | culture | meaning | English cut at nested brackets in the article's first sentence; the words left are the article's own | AF-culture | 2026-12-17 |
+| af-9012 | culture | meaning | English cut at a respelling of the name in the article's first sentence; check the pairing | AF-culture | 2026-12-17 |
+| af-9017 | culture | meaning | English cut at an IPA respelling in the article's first sentence; check the pairing | AF-culture | 2026-12-17 |
+| af-9105 | culture | meaning | English cut at a bracketed Portuguese name in the article's first sentence; check the pairing | AF-culture | 2026-12-17 |
+| af-9316 | culture | meaning | Anthem line with Wiktionary's own English; the date 1921 is the date in Wiktionary's citation, not checked elsewhere | AF-culture | 2026-12-17 |
+| af-9002 | culture | ipa | Name read by the engine; check the stress and the vowels of boerewors | AF-culture | 2026-12-17 |
+| af-9010 | culture | ipa | Cape Malay loan name read by the engine; check stress and vowels of sosatie | AF-culture | 2026-12-17 |
+| af-9013 | culture | ipa | Loan-like name read by the engine; check stress and vowels of skilpadjies | AF-culture | 2026-12-17 |
