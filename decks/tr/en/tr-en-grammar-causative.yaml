@@ -1,0 +1,37 @@
+schema: 1
+id: "tr-en-grammar-causative"
+kind: "layer"
+core: "tr-grammar-causative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The causative: making someone do it"
+description: "Twenty everyday verbs with their causative verb and its third person past, from Wiktionary. Not yet checked by a Turkish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The causative: making someone do it"
+  slot_name: "form"
+  slots:
+    "derived": "the causative verb (to make someone do)"
+    "past": "the causative in the past, third person"
+  entries:
+    "gelmek": "to come becomes getirmek"
+    "aglamak": "to cry becomes ağlatmak: to make someone cry"
+    "pismek": "to cook; to be cooked becomes pişirmek: to cook something"
+    "bitmek": "to end; to finish becomes bitirmek: to finish, to complete"
+    "uyanmak": "to wake up becomes uyandırmak: to awaken, wake (to cause someone to stop sleeping)"
+    "gecmek": "to pass; to cross becomes geçirmek"
+    "kalmak": "to stay; to remain becomes kaldırmak"
+    "kosmak": "to run becomes koşturmak: to make run"
+    "beklemek": "to wait becomes bekletmek: to make somebody wait"
+    "ucmak": "to fly becomes uçurmak"
+    "hatirlamak": "to remember becomes hatırlatmak: to remind, call attention to, warn"
+    "gezmek": "to stroll; to tour becomes gezdirmek"
+    "anlatmak": "to tell; to explain becomes anlattırmak"
+    "calismak": "to work becomes çalıştırmak: to activate, to operate"
+    "yazmak": "to write becomes yazdırmak"
+    "tasimak": "to carry becomes taşıtmak"
+    "aramak": "to look for; to phone becomes aratmak"
+    "yurumek": "to walk becomes yürütmek: to make someone walk"
+    "okumak": "to read becomes okutmak"
+    "uyumak": "to sleep becomes uyutmak"
+  notes: "The causative extension makes an intransitive verb transitive, and a transitive verb factitive, says Wikipedia's page on Turkish grammar. There are several extensions: -t after many stems ending in a vowel, l or r (bekle-t-mek, to make someone wait), -tir, -dir, -tır, -dır, -tur, -dur, -tür, -dür after other stems (yaz-dır-mak, to have something written), and a few verbs have their own form (gelmek becomes getirmek, to bring; pişmek becomes pişirmek, to cook something). Wiktionary lists each causative as its own verb, which is why the forms here are given as whole verbs. Sources: Wiktionary's conjugation tables of the verbs; Wikipedia, Turkish grammar."

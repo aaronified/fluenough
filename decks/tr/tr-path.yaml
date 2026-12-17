@@ -30,7 +30,9 @@ alphabet: []
 units:
   - decks: ["tr-phrasebook", "tr-first-words", "*"]
     words: 10
-  - planned: { id: "tr-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["tr-grammar-sound-differences"]
+    grammar: ["sound-differences"]
+    words: 0
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Turkish showing sound differences" } }
     reading_passages:
@@ -83,7 +85,9 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Turkish on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Turkish on the theme quantities" } }
-  - planned: { id: "tr-grammar-word-order", grammar: ["sov-word-order"] }
+  - decks: ["tr-grammar-word-order"]
+    grammar: ["word-order"]
+    words: 0
     listening_passages:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Turkish showing sov word order" } }
     reading_passages:
@@ -106,7 +110,9 @@ units:
       - { id: "location-heard", text: { "en": "A short spoken passage in Turkish on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Turkish on the theme location" } }
-  - planned: { id: "tr-grammar-vowel-harmony", grammar: ["vowel-harmony"] }
+  - decks: ["tr-grammar-vowel-harmony"]
+    grammar: ["vowel-harmony"]
+    words: 0
     listening_passages:
       - { id: "grammar-vowel-harmony-heard", text: { "en": "A short spoken passage in Turkish showing vowel harmony" } }
     reading_passages:
@@ -135,7 +141,9 @@ units:
       - { id: "food-heard", text: { "en": "A short spoken passage in Turkish on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Turkish on the theme food" } }
-  - planned: { id: "tr-grammar-suffix-logic", grammar: ["suffix-logic"] }
+  - decks: ["tr-grammar-suffix-logic"]
+    grammar: ["suffix-logic"]
+    words: 0
     listening_passages:
       - { id: "grammar-suffix-logic-heard", text: { "en": "A short spoken passage in Turkish showing suffix logic" } }
     reading_passages:
@@ -158,7 +166,9 @@ units:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Turkish on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Turkish on the theme directions" } }
-  - planned: { id: "tr-grammar-present", grammar: ["present-tense"] }
+  - decks: ["tr-grammar-present", "tr-grammar-aorist", "tr-grammar-future"]
+    grammar: ["present", "aorist", "future"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Turkish showing present tense" } }
     reading_passages:
@@ -187,7 +197,9 @@ units:
       - { id: "things-heard", text: { "en": "A short spoken passage in Turkish on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Turkish on the theme things" } }
-  - planned: { id: "tr-grammar-possessive", grammar: ["possessive-suffixes"] }
+  - decks: ["tr-grammar-possessive"]
+    grammar: ["possessive"]
+    words: 0
     listening_passages:
       - { id: "grammar-possessive-heard", text: { "en": "A short spoken passage in Turkish showing possessive suffixes" } }
     reading_passages:
@@ -235,7 +247,9 @@ units:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Turkish on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Turkish on the theme festivals" } }
-  - planned: { id: "tr-grammar-locative-cases", grammar: ["locative-cases"] }
+  - decks: ["tr-grammar-locative-cases"]
+    grammar: ["locative-cases"]
+    words: 0
     listening_passages:
       - { id: "grammar-locative-cases-heard", text: { "en": "A short spoken passage in Turkish showing locative cases" } }
     reading_passages:
@@ -258,7 +272,9 @@ units:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Turkish on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Turkish on the theme eating out" } }
-  - planned: { id: "tr-grammar-past", grammar: ["past-tense", "reported-past"] }
+  - decks: ["tr-grammar-past", "tr-grammar-reported-past"]
+    grammar: ["past", "reported-past"]
+    words: 0
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Turkish showing past tense, reported past" } }
     reading_passages:
@@ -281,7 +297,9 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Turkish on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Turkish on the theme school" } }
-  - planned: { id: "tr-grammar-negation", grammar: ["negation"] }
+  - decks: ["tr-grammar-negation"]
+    grammar: ["negation"]
+    words: 0
     listening_passages:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Turkish showing negation" } }
     reading_passages:
@@ -307,7 +325,9 @@ units:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Turkish on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Turkish on the theme more daily actions" } }
-  - planned: { id: "tr-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["tr-grammar-imperatives"]
+    grammar: ["imperatives"]
+    words: 0
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Turkish showing imperative" } }
     reading_passages:
@@ -327,7 +347,9 @@ units:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Turkish on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Turkish on the theme nature" } }
-  - planned: { id: "tr-grammar-conditional", grammar: ["conditional"] }
+  - decks: ["tr-grammar-conditional", "tr-grammar-conditional-tenses"]
+    grammar: ["conditional", "conditional-tenses"]
+    words: 0
     listening_passages:
       - { id: "grammar-conditional-heard", text: { "en": "A short spoken passage in Turkish showing conditional" } }
     reading_passages:
@@ -373,7 +395,9 @@ units:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Turkish on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Turkish on the theme travel" } }
-  - planned: { id: "tr-grammar-participles", grammar: ["participles"] }
+  - decks: ["tr-grammar-participles"]
+    grammar: ["participles"]
+    words: 0
     listening_passages:
       - { id: "grammar-participles-heard", text: { "en": "A short spoken passage in Turkish showing participles" } }
     reading_passages:
@@ -398,7 +422,9 @@ units:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Turkish on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Turkish on the theme careers" } }
-  - planned: { id: "tr-grammar-subordinate-clauses", grammar: ["subordinate-clauses"] }
+  - decks: ["tr-grammar-subordinate-clauses"]
+    grammar: ["subordinate-clauses"]
+    words: 0
     listening_passages:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Turkish showing subordinate clauses" } }
     reading_passages:
@@ -428,7 +454,9 @@ units:
       - { id: "history-heard", text: { "en": "A short spoken passage in Turkish on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Turkish on the theme history" } }
-  - planned: { id: "tr-grammar-passive-causative", grammar: ["passive", "causative"] }
+  - decks: ["tr-grammar-passive", "tr-grammar-causative"]
+    grammar: ["passive", "causative"]
+    words: 0
     listening_passages:
       - { id: "grammar-passive-causative-heard", text: { "en": "A short spoken passage in Turkish showing passive, causative" } }
     reading_passages:
@@ -453,7 +481,9 @@ units:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Turkish on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Turkish on the theme housing" } }
-  - planned: { id: "tr-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["tr-grammar-reported-speech"]
+    grammar: ["reported-speech"]
+    words: 0
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Turkish showing reported speech" } }
     reading_passages:
