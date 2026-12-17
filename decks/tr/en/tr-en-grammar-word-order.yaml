@@ -4,7 +4,7 @@ kind: "layer"
 core: "tr-grammar-word-order"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Word order: subject, object, verb"
-description: "Twenty-nine short sentences from Tatoeba, each split into subject, object or place, and verb, to show that the verb comes last. Not yet checked by a Turkish speaker: please report any mistake."
+description: "Twenty-nine short sentences from Tatoeba, each split into subject, object or place, and verb, to show the usual order, with the verb last. Not yet checked by a Turkish speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
@@ -13,7 +13,7 @@ pattern:
   slots:
     "subject": "the subject (who does it)"
     "middle": "the object or place (what or where)"
-    "verb": "the verb (always last)"
+    "verb": "the verb (usually last)"
   entries:
     "gitmek": "to go. Sentence: \"She went home.\" (Tatoeba sentence 1251469)."
     "icmek": "to drink. Sentence: \"He is drinking tea.\" (Tatoeba sentence 5477854)."
@@ -44,4 +44,4 @@ pattern:
     "calismak": "to work. Sentence: \"He works at the bank.\" (Tatoeba sentence 2135364)."
     "yasamak": "to live. Sentence: \"She is living in the village.\" (Tatoeba sentence 5666550)."
     "bulmak": "to find. Sentence: \"We found a job.\" (Tatoeba sentence 8239684)."
-  notes: "The normal Turkish sentence is subject, object, verb (SOV): Ben ekmek kestim is I bread cut. Wikipedia's page on Turkish grammar says the general rule is that the modifier precedes the modified, that the most common order of transitive sentences is subject, object, verb, that all six permutations are valid because case endings tell subject and object apart, and that the word just before the verb carries the focus. The verb comes last and carries the tense and person endings, so Turkish does not need a separate word for I, we or they (the subject word is optional). Place words take their case endings (eve, to the house; denizde, in the sea). The sentences are from Tatoeba, licensed CC BY 2.0 FR, with their sentence numbers in the glosses; the cell forms are the words of each sentence as written there. Sources: Tatoeba; Wikipedia, Turkish grammar."
+  notes: "The normal Turkish sentence is subject, object, verb (SOV): Ben ekmek kestim is I bread cut. Wikipedia's page on Turkish grammar says the general rule is that the modifier precedes the modified, that the most common order of transitive sentences is subject, object, verb, that all six permutations are valid because case endings tell subject and object apart, and that the word just before the verb carries the focus. In the usual order the verb comes last and carries the tense and person endings, so Turkish does not need a separate word for I, we or they (the subject word is optional). Place words take their case endings (eve, to the house; denizde, in the sea). The sentences are from Tatoeba, licensed CC BY 2.0 FR, with their sentence numbers in the glosses; the cell forms are the words of each sentence as written there. Sources: Tatoeba; Wikipedia, Turkish grammar."
