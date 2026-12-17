@@ -1,0 +1,726 @@
+# Unit grammar topic plural-forms. Sources read: the en.wiktionary.org entry of each noun (head line and plural; kaikki.org dump fetched 2026-12-17, CC BY-SA); nouns are those of the A1 decks of this course; readings are Wiktionary romanisation in the pausal style, ipa from tools/transcribe.py.
+schema: 1
+id: "ar-grammar-plural-forms"
+part: "core"
+kind: "grammar"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["singular", "plural"]
+  entries:
+    - lemma: "رأس"
+      key: "ras"
+      reading: "raʾs"
+      ipa: "raʔs"
+      forms:
+        "singular": "رأس"
+        "plural": "رؤوس"
+      readings:
+        "singular": "raʾs"
+        "plural": "ruʾūs"
+      ipas:
+        "singular": "raʔs"
+        "plural": "ruʔuːs"
+    - lemma: "وجه"
+      key: "wajh"
+      reading: "wajh"
+      ipa: "wadʒh"
+      forms:
+        "singular": "وجه"
+        "plural": "وجوه"
+      readings:
+        "singular": "wajh"
+        "plural": "wujūh"
+      ipas:
+        "singular": "wadʒh"
+        "plural": "wudʒuːh"
+    - lemma: "أنف"
+      key: "anf"
+      reading: "anf"
+      ipa: "ʔanf"
+      forms:
+        "singular": "أنف"
+        "plural": "أنوف"
+      readings:
+        "singular": "anf"
+        "plural": "unūf"
+      ipas:
+        "singular": "ʔanf"
+        "plural": "ʔunuːf"
+    - lemma: "فم"
+      key: "fam"
+      reading: "fam"
+      ipa: "fam"
+      forms:
+        "singular": "فم"
+        "plural": "أفواه"
+      readings:
+        "singular": "fam"
+        "plural": "afwāh"
+      ipas:
+        "singular": "fam"
+        "plural": "ʔafwaːh"
+    - lemma: "أذن"
+      key: "udhun"
+      reading: "udhun"
+      ipa: "ʔuðun"
+      forms:
+        "singular": "أذن"
+        "plural": "آذان"
+      readings:
+        "singular": "udhun"
+        "plural": "ādhān"
+      ipas:
+        "singular": "ʔuðun"
+        "plural": "ʔaːðaːn"
+    - lemma: "شعر"
+      key: "shar"
+      reading: "shaʿr"
+      ipa: "ʃaʕr"
+      forms:
+        "singular": "شعر"
+        "plural": "أشعار"
+      readings:
+        "singular": "shaʿr"
+        "plural": "ashʿār"
+      ipas:
+        "singular": "ʃaʕr"
+        "plural": "ʔaʃʕaːr"
+    - lemma: "لسان"
+      key: "lisan"
+      reading: "lisān"
+      ipa: "lisaːn"
+      forms:
+        "singular": "لسان"
+        "plural": "ألسنة"
+      readings:
+        "singular": "lisān"
+        "plural": "alsina"
+      ipas:
+        "singular": "lisaːn"
+        "plural": "ʔalsina"
+    - lemma: "رقبة"
+      key: "raqaba"
+      reading: "raqaba"
+      ipa: "raqaba"
+      forms:
+        "singular": "رقبة"
+        "plural": "رقبات"
+      readings:
+        "singular": "raqaba"
+        "plural": "raqabāt"
+      ipas:
+        "singular": "raqaba"
+        "plural": "raqabaːt"
+    - lemma: "كتف"
+      key: "katif"
+      reading: "katif"
+      ipa: "katif"
+      forms:
+        "singular": "كتف"
+        "plural": "أكتاف"
+      readings:
+        "singular": "katif"
+        "plural": "aktāf"
+      ipas:
+        "singular": "katif"
+        "plural": "ʔaktaːf"
+    - lemma: "ذراع"
+      key: "dhira"
+      reading: "dhirāʿ"
+      ipa: "ðiraːʕ"
+      forms:
+        "singular": "ذراع"
+        "plural": "أذرع"
+      readings:
+        "singular": "dhirāʿ"
+        "plural": "adhruʿ"
+      ipas:
+        "singular": "ðiraːʕ"
+        "plural": "ʔaðruʕ"
+    - lemma: "إصبع"
+      key: "isba"
+      reading: "iṣbaʿ"
+      ipa: "ʔisˤbaʕ"
+      forms:
+        "singular": "إصبع"
+        "plural": "أصابع"
+      readings:
+        "singular": "iṣbaʿ"
+        "plural": "aṣābiʿ"
+      ipas:
+        "singular": "ʔisˤbaʕ"
+        "plural": "ʔasˤaːbiʕ"
+    - lemma: "بطن"
+      key: "batn"
+      reading: "baṭn"
+      ipa: "batˤn"
+      forms:
+        "singular": "بطن"
+        "plural": "بطون"
+      readings:
+        "singular": "baṭn"
+        "plural": "buṭūn"
+      ipas:
+        "singular": "batˤn"
+        "plural": "butˤuːn"
+    - lemma: "قدم"
+      key: "qadam"
+      reading: "qadam"
+      ipa: "qadam"
+      forms:
+        "singular": "قدم"
+        "plural": "أقدام"
+      readings:
+        "singular": "qadam"
+        "plural": "aqdām"
+      ipas:
+        "singular": "qadam"
+        "plural": "ʔaqdaːm"
+    - lemma: "ساق"
+      key: "saq"
+      reading: "sāq"
+      ipa: "saːq"
+      forms:
+        "singular": "ساق"
+        "plural": "سوق"
+      readings:
+        "singular": "sāq"
+        "plural": "sūq"
+      ipas:
+        "singular": "saːq"
+        "plural": "suːq"
+    - lemma: "ركبة"
+      key: "rukba"
+      reading: "rukba"
+      ipa: "rukba"
+      forms:
+        "singular": "ركبة"
+        "plural": "ركب"
+      readings:
+        "singular": "rukba"
+        "plural": "rukab"
+      ipas:
+        "singular": "rukba"
+        "plural": "rukab"
+    - lemma: "جسم"
+      key: "jism"
+      reading: "jism"
+      ipa: "dʒism"
+      forms:
+        "singular": "جسم"
+        "plural": "أجسام"
+      readings:
+        "singular": "jism"
+        "plural": "ajsām"
+      ipas:
+        "singular": "dʒism"
+        "plural": "ʔadʒsaːm"
+    - lemma: "عظم"
+      key: "azm"
+      reading: "ʿaẓm"
+      ipa: "ʕaðˤm"
+      forms:
+        "singular": "عظم"
+        "plural": "عظام"
+      readings:
+        "singular": "ʿaẓm"
+        "plural": "ʿiẓām"
+      ipas:
+        "singular": "ʕaðˤm"
+        "plural": "ʕiðˤaːm"
+    - lemma: "حلق"
+      key: "halq"
+      reading: "ḥalq"
+      ipa: "ħalq"
+      forms:
+        "singular": "حلق"
+        "plural": "حلوق"
+      readings:
+        "singular": "ḥalq"
+        "plural": "ḥulūq"
+      ipas:
+        "singular": "ħalq"
+        "plural": "ħuluːq"
+    - lemma: "جبهة"
+      key: "jabha"
+      reading: "jabha"
+      ipa: "dʒabha"
+      forms:
+        "singular": "جبهة"
+        "plural": "جباه"
+      readings:
+        "singular": "jabha"
+        "plural": "jibāh"
+      ipas:
+        "singular": "dʒabha"
+        "plural": "dʒibaːh"
+    - lemma: "ظفر"
+      key: "zufr"
+      reading: "ẓufr"
+      ipa: "ðˤufr"
+      forms:
+        "singular": "ظفر"
+        "plural": "أظفار"
+      readings:
+        "singular": "ẓufr"
+        "plural": "aẓfār"
+      ipas:
+        "singular": "ðˤufr"
+        "plural": "ʔaðˤfaːr"
+    - lemma: "شفة"
+      key: "shafa"
+      reading: "shafa"
+      ipa: "ʃafa"
+      forms:
+        "singular": "شفة"
+        "plural": "شفاه"
+      readings:
+        "singular": "shafa"
+        "plural": "shifāh"
+      ipas:
+        "singular": "ʃafa"
+        "plural": "ʃifaːh"
+    - lemma: "جنسية"
+      key: "jinsiyya"
+      reading: "jinsiyya"
+      ipa: "dʒinsijja"
+      forms:
+        "singular": "جنسية"
+        "plural": "جنسيات"
+      readings:
+        "singular": "jinsiyya"
+        "plural": "jinsiyyāt"
+      ipas:
+        "singular": "dʒinsijja"
+        "plural": "dʒinsijjaːt"
+    - lemma: "عنوان"
+      key: "unwan"
+      reading: "ʿunwān"
+      ipa: "ʕunwaːn"
+      forms:
+        "singular": "عنوان"
+        "plural": "عناوين"
+      readings:
+        "singular": "ʿunwān"
+        "plural": "ʿanāwīn"
+      ipas:
+        "singular": "ʕunwaːn"
+        "plural": "ʕanaːwiːn"
+    - lemma: "هاتف"
+      key: "hatif"
+      reading: "hātif"
+      ipa: "haːtif"
+      forms:
+        "singular": "هاتف"
+        "plural": "هواتف"
+      readings:
+        "singular": "hātif"
+        "plural": "hawātif"
+      ipas:
+        "singular": "haːtif"
+        "plural": "hawaːtif"
+    - lemma: "رقم"
+      key: "raqm"
+      reading: "raqm"
+      ipa: "raqm"
+      forms:
+        "singular": "رقم"
+        "plural": "أرقام"
+      readings:
+        "singular": "raqm"
+        "plural": "arqām"
+      ipas:
+        "singular": "raqm"
+        "plural": "ʔarqaːm"
+    - lemma: "بلد"
+      key: "balad"
+      reading: "balad"
+      ipa: "balad"
+      forms:
+        "singular": "بلد"
+        "plural": "بلاد"
+      readings:
+        "singular": "balad"
+        "plural": "bilād"
+      ipas:
+        "singular": "balad"
+        "plural": "bilaːd"
+    - lemma: "عمل"
+      key: "amal"
+      reading: "ʿamal"
+      ipa: "ʕamal"
+      forms:
+        "singular": "عمل"
+        "plural": "أعمال"
+      readings:
+        "singular": "ʿamal"
+        "plural": "aʿmāl"
+      ipas:
+        "singular": "ʕamal"
+        "plural": "ʔaʕmaːl"
+    - lemma: "رجل"
+      key: "rajul"
+      reading: "rajul"
+      ipa: "radʒul"
+      forms:
+        "singular": "رجل"
+        "plural": "رجال"
+      readings:
+        "singular": "rajul"
+        "plural": "rijāl"
+      ipas:
+        "singular": "radʒul"
+        "plural": "ridʒaːl"
+    - lemma: "امرأة"
+      key: "imraa"
+      reading: "imraʾa"
+      ipa: "ʔimraʔa"
+      forms:
+        "singular": "امرأة"
+        "plural": "نساء"
+      readings:
+        "singular": "imraʾa"
+        "plural": "nisāʾ"
+      ipas:
+        "singular": "ʔimraʔa"
+        "plural": "nisaːʔ"
+    - lemma: "بنت"
+      key: "bint"
+      reading: "bint"
+      ipa: "bint"
+      forms:
+        "singular": "بنت"
+        "plural": "بنات"
+      readings:
+        "singular": "bint"
+        "plural": "banāt"
+      ipas:
+        "singular": "bint"
+        "plural": "banaːt"
+    - lemma: "طفل"
+      key: "tifl"
+      reading: "ṭifl"
+      ipa: "tˤifl"
+      forms:
+        "singular": "طفل"
+        "plural": "أطفال"
+      readings:
+        "singular": "ṭifl"
+        "plural": "aṭfāl"
+      ipas:
+        "singular": "tˤifl"
+        "plural": "ʔatˤfaːl"
+    - lemma: "صديق"
+      key: "sadiq"
+      reading: "ṣadīq"
+      ipa: "sˤadiːq"
+      forms:
+        "singular": "صديق"
+        "plural": "أصدقاء"
+      readings:
+        "singular": "ṣadīq"
+        "plural": "aṣdiqāʾ"
+      ipas:
+        "singular": "sˤadiːq"
+        "plural": "ʔasˤdiqaːʔ"
+    - lemma: "صديقة"
+      key: "sadiqa"
+      reading: "ṣadīqa"
+      ipa: "sˤadiːqa"
+      forms:
+        "singular": "صديقة"
+        "plural": "صديقات"
+      readings:
+        "singular": "ṣadīqa"
+        "plural": "ṣadīqāt"
+      ipas:
+        "singular": "sˤadiːqa"
+        "plural": "sˤadiːqaːt"
+    - lemma: "جار"
+      key: "jar"
+      reading: "jār"
+      ipa: "dʒaːr"
+      forms:
+        "singular": "جار"
+        "plural": "جيران"
+      readings:
+        "singular": "jār"
+        "plural": "jīrān"
+      ipas:
+        "singular": "dʒaːr"
+        "plural": "dʒiːraːn"
+    - lemma: "سيدة"
+      key: "sayyida"
+      reading: "sayyida"
+      ipa: "sajjida"
+      forms:
+        "singular": "سيدة"
+        "plural": "سيدات"
+      readings:
+        "singular": "sayyida"
+        "plural": "sayyidāt"
+      ipas:
+        "singular": "sajjida"
+        "plural": "sajjidaːt"
+    - lemma: "شاب"
+      key: "shabb"
+      reading: "shābb"
+      ipa: "ʃaːbb"
+      forms:
+        "singular": "شاب"
+        "plural": "شبان"
+      readings:
+        "singular": "shābb"
+        "plural": "shubbān"
+      ipas:
+        "singular": "ʃaːbb"
+        "plural": "ʃubbaːn"
+    - lemma: "معلم"
+      key: "muallim"
+      reading: "muʿallim"
+      ipa: "muʕallim"
+      forms:
+        "singular": "معلم"
+        "plural": "معلمون"
+      readings:
+        "singular": "muʿallim"
+        "plural": "muʿallimūn"
+      ipas:
+        "singular": "muʕallim"
+        "plural": "muʕallimuːn"
+    - lemma: "طالب"
+      key: "talib"
+      reading: "ṭālib"
+      ipa: "tˤaːlib"
+      forms:
+        "singular": "طالب"
+        "plural": "طالبون"
+      readings:
+        "singular": "ṭālib"
+        "plural": "ṭālibūn"
+      ipas:
+        "singular": "tˤaːlib"
+        "plural": "tˤaːlibuːn"
+    - lemma: "طبيب"
+      key: "tabib"
+      reading: "ṭabīb"
+      ipa: "tˤabiːb"
+      forms:
+        "singular": "طبيب"
+        "plural": "أطباء"
+      readings:
+        "singular": "ṭabīb"
+        "plural": "aṭibbāʾ"
+      ipas:
+        "singular": "tˤabiːb"
+        "plural": "ʔatˤibbaːʔ"
+    - lemma: "ممرض"
+      key: "mumarrid"
+      reading: "mumarriḍ"
+      ipa: "mumarridˤ"
+      forms:
+        "singular": "ممرض"
+        "plural": "ممرضون"
+      readings:
+        "singular": "mumarriḍ"
+        "plural": "mumarriḍūn"
+      ipas:
+        "singular": "mumarridˤ"
+        "plural": "mumarridˤuːn"
+    - lemma: "مهندس"
+      key: "muhandis"
+      reading: "muhandis"
+      ipa: "muhandis"
+      forms:
+        "singular": "مهندس"
+        "plural": "مهندسون"
+      readings:
+        "singular": "muhandis"
+        "plural": "muhandisūn"
+      ipas:
+        "singular": "muhandis"
+        "plural": "muhandisuːn"
+    - lemma: "محاسب"
+      key: "muhasib"
+      reading: "muḥāsib"
+      ipa: "muħaːsib"
+      forms:
+        "singular": "محاسب"
+        "plural": "محاسبون"
+      readings:
+        "singular": "muḥāsib"
+        "plural": "muḥāsibūn"
+      ipas:
+        "singular": "muħaːsib"
+        "plural": "muħaːsibuːn"
+    - lemma: "سائق"
+      key: "saiq"
+      reading: "sāʾiq"
+      ipa: "saːʔiq"
+      forms:
+        "singular": "سائق"
+        "plural": "سائقون"
+      readings:
+        "singular": "sāʾiq"
+        "plural": "sāʾiqūn"
+      ipas:
+        "singular": "saːʔiq"
+        "plural": "saːʔiquːn"
+    - lemma: "مدير"
+      key: "mudir"
+      reading: "mudīr"
+      ipa: "mudiːr"
+      forms:
+        "singular": "مدير"
+        "plural": "مديرون"
+      readings:
+        "singular": "mudīr"
+        "plural": "mudīrūn"
+      ipas:
+        "singular": "mudiːr"
+        "plural": "mudiːruːn"
+    - lemma: "موظف"
+      key: "muwazzaf"
+      reading: "muwaẓẓaf"
+      ipa: "muwaðˤðˤaf"
+      forms:
+        "singular": "موظف"
+        "plural": "موظفون"
+      readings:
+        "singular": "muwaẓẓaf"
+        "plural": "muwaẓẓafūn"
+      ipas:
+        "singular": "muwaðˤðˤaf"
+        "plural": "muwaðˤðˤafuːn"
+    - lemma: "بائع"
+      key: "bai"
+      reading: "bāʾiʿ"
+      ipa: "baːʔiʕ"
+      forms:
+        "singular": "بائع"
+        "plural": "بائعون"
+      readings:
+        "singular": "bāʾiʿ"
+        "plural": "bāʾiʿūn"
+      ipas:
+        "singular": "baːʔiʕ"
+        "plural": "baːʔiʕuːn"
+    - lemma: "شرطي"
+      key: "shurti"
+      reading: "shurṭī"
+      ipa: "ʃurtˤiː"
+      forms:
+        "singular": "شرطي"
+        "plural": "شرطيون"
+      readings:
+        "singular": "shurṭiyy"
+        "plural": "shurṭiyyūn"
+      ipas:
+        "singular": "ʃurtˤijj"
+        "plural": "ʃurtˤijjuːn"
+    - lemma: "فلاح"
+      key: "fallah"
+      reading: "fallāḥ"
+      ipa: "fallaːħ"
+      forms:
+        "singular": "فلاح"
+        "plural": "فلاحون"
+      readings:
+        "singular": "fallāḥ"
+        "plural": "fallāḥūn"
+      ipas:
+        "singular": "fallaːħ"
+        "plural": "fallaːħuːn"
+    - lemma: "صحفي"
+      key: "suhufi"
+      reading: "ṣuḥufī"
+      ipa: "sˤuħufiː"
+      forms:
+        "singular": "صحفي"
+        "plural": "صحفيون"
+      readings:
+        "singular": "ṣuḥufiyy"
+        "plural": "ṣuḥufiyyūn"
+      ipas:
+        "singular": "sˤuħufijj"
+        "plural": "sˤuħufijjuːn"
+    - lemma: "وظيفة"
+      key: "wazifa"
+      reading: "waẓīfa"
+      ipa: "waðˤiːfa"
+      forms:
+        "singular": "وظيفة"
+        "plural": "وظائف"
+      readings:
+        "singular": "waẓīfa"
+        "plural": "waẓāʾif"
+      ipas:
+        "singular": "waðˤiːfa"
+        "plural": "waðˤaːʔif"
+    - lemma: "مهنة"
+      key: "mihna"
+      reading: "mihna"
+      ipa: "mihna"
+      forms:
+        "singular": "مهنة"
+        "plural": "مهن"
+      readings:
+        "singular": "mihna"
+        "plural": "mihan"
+      ipas:
+        "singular": "mihna"
+        "plural": "mihan"
+    - lemma: "شركة"
+      key: "sharika"
+      reading: "sharika"
+      ipa: "ʃarika"
+      forms:
+        "singular": "شركة"
+        "plural": "شركات"
+      readings:
+        "singular": "sharika"
+        "plural": "sharikāt"
+      ipas:
+        "singular": "ʃarika"
+        "plural": "ʃarikaːt"
+    - lemma: "مكتب"
+      key: "maktab"
+      reading: "maktab"
+      ipa: "maktab"
+      forms:
+        "singular": "مكتب"
+        "plural": "مكاتب"
+      readings:
+        "singular": "maktab"
+        "plural": "makātib"
+      ipas:
+        "singular": "maktab"
+        "plural": "makaːtib"
+    - lemma: "راتب"
+      key: "ratib"
+      reading: "rātib"
+      ipa: "raːtib"
+      forms:
+        "singular": "راتب"
+        "plural": "رواتب"
+      readings:
+        "singular": "rātib"
+        "plural": "rawātib"
+      ipas:
+        "singular": "raːtib"
+        "plural": "rawaːtib"
+    - lemma: "اجتماع"
+      key: "ijtima"
+      reading: "ijtimāʿ"
+      ipa: "ʔidʒtimaːʕ"
+      forms:
+        "singular": "اجتماع"
+        "plural": "اجتماعات"
+      readings:
+        "singular": "ijtimāʿ"
+        "plural": "ijtimāʿāt"
+      ipas:
+        "singular": "ʔidʒtimaːʕ"
+        "plural": "ʔidʒtimaːʕaːt"
