@@ -1,0 +1,50 @@
+# Popular works of the Esperanto-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each entry names the English Wikipedia page its briefing and questions are taken from.
+schema: 1
+kind: "recommendations"
+id: "recommendations-eo"
+language: "eo"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/Gerda_malaperis!
+  - id: "eo-rec-gerda-malaperis"
+    medium: "book"
+    title: { text: "Gerda malaperis!" }
+    creator: ["eo-claude-piron"]
+    year: 1983
+    level: "A2"
+    script: "latin"
+    briefing: { en: "A short adventure novella of 48 pages that is regularly used in language teaching. Its title can be glossed in English as Gerda Has Disappeared!." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of book is Gerda malaperis!?" }, options: { en: ["An adventure novella", "A dictionary", "A book of poems"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the book regularly used for?" }, options: { en: ["Cooking lessons", "Language teaching", "Map reading"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "About how long is the book?" }, options: { en: ["500 pages", "200 pages", "48 pages"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/La_infana_raso
+  - id: "eo-rec-la-infana-raso"
+    medium: "book"
+    title: { text: "La infana raso" }
+    creator: ["eo-william-auld"]
+    year: 1956
+    level: "C1"
+    script: "latin"
+    briefing: { en: "A long poem that is considered the masterpiece of William Auld. The poet said it explores the role of the human race in time and in the cosmos, and it is partly based on Ezra Pound's The Cantos." }
+    questions:
+      - { id: "q1", prompt: { en: "What is La infana raso?" }, options: { en: ["A long poem", "A film script", "A newspaper"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which work is it partly based on?" }, options: { en: ["Hamlet", "The Cantos", "Don Quixote"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does the title mean in English?" }, options: { en: ["The Old Mountain", "The Last Song", "The Infant Race"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Incubus_(1966_film)
+  - id: "eo-rec-incubus"
+    medium: "film"
+    title: { text: "Incubus" }
+    creator: ["eo-leslie-stevens"]
+    year: 1966
+    level: "B1"
+    briefing: { en: "A horror film shot entirely in Esperanto, with William Shatner as Marc. The cast learned their lines phonetically, and the film was thought lost for many years before a print turned up in the Cinémathèque Française." }
+    questions:
+      - { id: "q1", prompt: { en: "Which actor plays Marc?" }, options: { en: ["William Shatner", "Claude Piron", "Conrad Hall"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How did the cast learn their lines?" }, options: { en: ["By dubbing them later", "Phonetically", "From subtitles"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where was a print of the film rediscovered?" }, options: { en: ["In a Tokyo archive", "In a London attic", "At the Cinémathèque Française"] }, answer: 3 }
+    tags: ["unreviewed"]
