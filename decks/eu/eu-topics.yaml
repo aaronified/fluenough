@@ -1,0 +1,223 @@
+# Topics a learner of Basque would search for: what each one is, and the decks that teach it (wiki/Plan-Deck-Kinds-And-Topics.md, D6). A topic holds no card text of its own.
+schema: 1
+kind: "topics"
+id: "eu-topics"
+language: "eu"
+license: "CC-BY-SA-4.0"
+topics:
+  - id: "eu-sounds-pairs"
+    name: { en: "Sounds that differ by one letter" }
+    summary: { en: "Pairs such as sare (net) and zare (basket) that differ in one letter: s and z, r and rr, ts and tz." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["sound-differences"]
+  - id: "eu-spelling"
+    name: { en: "Spelling and sounds" }
+    summary: { en: "How Basque letters and digraphs such as tx, ts, tz, x, z and rr are pronounced." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["spelling"]
+  - id: "eu-to-be"
+    name: { en: "To be: izan and egon" }
+    summary: { en: "naiz, haiz, da, gara, zara, zarete, dira and nago, hago, dago, gaude, zaude, zaudete, daude." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["be-verbs"]
+  - id: "eu-present-tense"
+    name: { en: "Present tense" }
+    summary: { en: "The one-word present of joan, etorri and of verbs with an object such as daukat and dakit." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["present-tense"]
+  - id: "eu-doer-and-thing"
+    name: { en: "The doer and the thing: ergative and absolutive" }
+    summary: { en: "gizona and gizonak, etxea and etxeak: the case that marks who does something." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["ergative-absolutive"]
+  - id: "eu-auxiliaries"
+    name: { en: "Auxiliaries: izan and edun" }
+    summary: { en: "naiz, da, dira and dut, duzu, dute: the helper verbs that carry the person." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["auxiliary-verbs"]
+  - id: "eu-case-suffixes"
+    name: { en: "Case suffixes" }
+    summary: { en: "etxean, etxera, etxetik, etxearekin: the endings that do the work of prepositions." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["case-suffixes"]
+  - id: "eu-past-tense"
+    name: { en: "Past tense" }
+    summary: { en: "nintzen, nengoen, nindoan, nentorren and the past of verbs with an object." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["past-tense"]
+  - id: "eu-commands"
+    name: { en: "Commands" }
+    summary: { en: "hadi, zaitez, zatoz, zoaz, ezazu: commands to one person or several." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["imperative"]
+  - id: "eu-conditional"
+    name: { en: "Conditional" }
+    summary: { en: "banintz and nintzateke: if I were and I would be." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["conditional"]
+  - id: "eu-subordinate-clauses"
+    name: { en: "Subordinate clauses" }
+    summary: { en: "denean, zarelarik, didazulako, baduzu: the endings that make a verb a when, while, because or if clause." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["subordinate-clauses"]
+  - id: "eu-participles"
+    name: { en: "Participles and verbal nouns" }
+    summary: { en: "ikusi, ikusten, ikusiko, ikus, ikuste: the forms of a verb that go with an auxiliary." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["participles"]
+  - id: "eu-relative-clauses"
+    name: { en: "Relative clauses" }
+    summary: { en: "dabilen, dagoen, doan: a verb with -n that describes a noun." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["relative-clauses"]
+  - id: "eu-reported-speech"
+    name: { en: "Reported speech" }
+    summary: { en: "dela and den: what someone says, thinks or asks." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["reported-speech"]
+  - id: "eu-numbers-words"
+    name: { en: "Numbers" }
+    summary: { en: "30 Basque cards, for example bi, hiru, lau, bost." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-numbers-1-20", "eu-numbers-big"]
+  - id: "eu-family-words"
+    name: { en: "Family" }
+    summary: { en: "26 Basque cards, for example ama, aita, seme, alaba." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-family"]
+  - id: "eu-pronouns-words"
+    name: { en: "Pronouns" }
+    summary: { en: "26 Basque cards, for example hura, gu, zuek, haiek." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-pronouns"]
+  - id: "eu-questions-words"
+    name: { en: "Question words" }
+    summary: { en: "6 Basque cards, for example zer, nor, noiz, nola." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-questions"]
+  - id: "eu-about-me-words"
+    name: { en: "About me" }
+    summary: { en: "15 Basque cards, for example izen, abizen, adin, urte." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-about-me"]
+  - id: "eu-everyday-verbs-words"
+    name: { en: "Everyday verbs" }
+    summary: { en: "31 Basque cards, for example izan, egon, egin, joan." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-everyday-verbs"]
+  - id: "eu-more-verbs-words"
+    name: { en: "More verbs" }
+    summary: { en: "43 Basque cards, for example sartu, atera, igo, jaitsi." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-more-verbs"]
+  - id: "eu-adverbs-words"
+    name: { en: "Adverbs" }
+    summary: { en: "34 Basque cards, for example gaur, bihar, atzo, orain." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-adverbs"]
+  - id: "eu-describing-words"
+    name: { en: "Describing things" }
+    summary: { en: "47 Basque cards, for example handi, txiki, txar, berri." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-describing"]
+  - id: "eu-time-words"
+    name: { en: "Time" }
+    summary: { en: "18 Basque cards, for example ordu, minutu, aste, hilabete." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-time"]
+  - id: "eu-location-words"
+    name: { en: "Where things are" }
+    summary: { en: "15 Basque cards, for example aurrean, atzean, azpian, artean." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-location"]
+  - id: "eu-work-words"
+    name: { en: "Work and jobs" }
+    summary: { en: "22 Basque cards, for example lan, langile, nagusi, bulego." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-work"]
+  - id: "eu-food-words"
+    name: { en: "Food and drink" }
+    summary: { en: "50 Basque cards, for example ogi, esne, gazta, arrautza." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-food", "eu-groceries"]
+  - id: "eu-market-words"
+    name: { en: "Market and money" }
+    summary: { en: "11 Basque cards, for example denda, merkatu, prezio, diru." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-market"]
+  - id: "eu-directions-words"
+    name: { en: "Directions" }
+    summary: { en: "10 Basque cards, for example ezker, eskuin, ipar, hego." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-directions"]
+  - id: "eu-transport-words"
+    name: { en: "Transport" }
+    summary: { en: "15 Basque cards, for example autobus, tren, auto, bizikleta." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-transport"]
+  - id: "eu-body-words"
+    name: { en: "The body" }
+    summary: { en: "39 Basque cards, for example buru, aurpegi, begi, belarri." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-body"]
+  - id: "eu-places-words"
+    name: { en: "Places" }
+    summary: { en: "33 Basque cards, for example etxe, plaza, eskola, ospitale." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-places"]
+  - id: "eu-things-words"
+    name: { en: "Things" }
+    summary: { en: "34 Basque cards, for example mahai, aulki, liburu, paper." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-things"]
+  - id: "eu-home-words"
+    name: { en: "Home" }
+    summary: { en: "15 Basque cards, for example gela, sukalde, bainugela, logela." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-home"]
+  - id: "eu-clothes-words"
+    name: { en: "Clothes" }
+    summary: { en: "13 Basque cards, for example arropa, alkandora, gona, jaka." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-clothes"]
+  - id: "eu-animals-words"
+    name: { en: "Animals" }
+    summary: { en: "37 Basque cards, for example animalia, txakur, katu, zaldi." }
+    kind: "words"
+    level: "A1"
+    decks: ["eu-animals"]
