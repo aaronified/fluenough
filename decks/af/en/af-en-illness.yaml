@@ -5,7 +5,7 @@ core: "af-illness"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Illness"
 license: "CC-BY-SA-4.0"
-description: "42 Afrikaans words for the theme illness, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
+description: "41 Afrikaans words for the theme illness, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
 tags: ["unreviewed"]
 
 cards:
@@ -15,19 +15,19 @@ cards:
     notes:
       "n1": "siek is an adjective: ill, sick, unwell. Comparative: sieker. Superlative: siekste."
     examples:
-      "Ons is baie siek.":
-        native: "We're very sick."
-        bases:
-          "Ons": "we"
-          "is": "am; are; is"
-          "baie": "a lot; very"
-          "siek": "ill, sick, unwell"
       "My kat is siek.":
         native: "My cat is sick."
         bases:
           "My": "my; me"
           "kat": "cat"
           "is": "am; are; is"
+          "siek": "ill, sick, unwell"
+      "Ons is baie siek.":
+        native: "We're very sick."
+        bases:
+          "Ons": "we"
+          "is": "am; are; is"
+          "baie": "a lot; very"
           "siek": "ill, sick, unwell"
   "af-4541":
     native: "sickness, illness, disease"
@@ -129,11 +129,6 @@ cards:
           "geen": "no; not any"
           "apteker": "pharmacist"
           "nie": "not"
-  "af-4554":
-    native: "sick bay"
-    wiktionary: true
-    notes:
-      "n1": "siekeboeg is a noun: sick bay. Etymology (Wiktionary): From Dutch ziekenboeg. Equivalent to sieke + boeg."
   "af-4555":
     native: "therapy"
     wiktionary: true
@@ -167,17 +162,17 @@ cards:
     notes:
       "n1": "moeg is an adjective: tired. Comparative: moeër. Superlative: moegste."
     examples:
+      "Is julle moeg?":
+        native: "Are you tired?"
+        bases:
+          "Is": "am; are; is"
+          "julle": "you (plural); your"
+          "moeg": "tired"
       "Ek is moeg.":
         native: "I'm tired."
         bases:
           "Ek": "I"
           "is": "am; are; is"
-          "moeg": "tired"
-      "Is jy moeg?":
-        native: "Are you tired?"
-        bases:
-          "Is": "am; are; is"
-          "jy": "you"
           "moeg": "tired"
   "af-4559":
     native: "sweat"
