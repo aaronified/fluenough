@@ -1,0 +1,796 @@
+# Hungarian negation, built from pairs of Tatoeba sentences. Every sentence is a real Hungarian sentence of Tatoeba (tatoeba.org, CC BY 2.0 FR), cut into its parts and not changed; its English is Tatoeba's translation, and every word of it is a word the course already teaches. Tatoeba sentences: 526536, 625239, 718464, 1594744, 2068533, 2214677, 2366017, 2395567, 2717986, 2811033, 2814174, 3301358, 3339821, 3383896, 3662915, 3846636, 3878632, 4117054, 4157890, 4157917, 4264640, 4360564, 4360699, 4373818, 4391894, 4391903, 4391911, 4394895, 4621597, 4735567, 5455689, 5468748, 5537981, 5735550, 5806217, 5806730, 5821168, 6049507, 6111106, 6538689, 7048727, 7060263, 7849222, 7928358, 8064098, 8087380, 8231577, 8267550, 8344736, 9159433, 9483607, 9543767, 9688485, 9918205, 10518945, 10616688, 13864062, 13980060, 14107277, 596424, 699372, 744306, 884809, 1483825, 2038153, 2038155, 2168579, 2393395, 2779231, 3325016, 3492151, 3577837, 3647197, 3677444, 3678654, 3745971, 3773539, 3777049, 3779453, 3902438, 3973213, 3973225, 4074195, 4122012, 4198061, 4322623, 4351363, 4353107, 4927648, 5083364, 5459243, 6325865, 6391766, 6982877, 7057519, 7704493, 7756076, 7820559, 7881075, 7955164, 8211945, 8296182, 8781684, 8956768, 9663706, 9943222, 10095262, 10095285, 10095318, 10095326, 10095342, 10095351, 10095357, 10095375, 10658058, 10844555, 10906038, 11555539, 13075081, 13851075, 13885092, 14073708, 2038157, 3161071, 4036264, 4423838, 4452421, 4559838, 4642413, 7359617, 10971553, 11335429, 12915854, 13918504, 3083857, 3104714, 8780634, 574972, 1058033, 1197745, 1483082, 1594878, 3177743, 3196757, 3363609, 4399245, 4829518, 5327637, 5363726, 5616833, 5616834, 5807009, 7846852, 9742138, 11567206, 12367521, 14109421.
+schema: 1
+id: "hu-grammar-negation"
+part: "core"
+kind: "grammar"
+language: { code: "hu", iso639_3: "hun", name: "Hungarian", script: "latin", tts: "hu-HU", icon: "M" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["affirmative", "negative"]
+  entries:
+    - lemma: "Tatoeba 526536"
+      key: "t526536"
+      forms:
+        "affirmative": "Ez fontos."
+        "negative": "Ez nem fontos."
+    - lemma: "Tatoeba 625239"
+      key: "t625239"
+      forms:
+        "affirmative": "Ezt értem."
+        "negative": "Ezt nem értem."
+    - lemma: "Tatoeba 718464"
+      key: "t718464"
+      forms:
+        "affirmative": "Szeretek tanulni."
+        "negative": "Nem szeretek tanulni."
+    - lemma: "Tatoeba 1594744"
+      key: "t1594744"
+      forms:
+        "affirmative": "Jó ember."
+        "negative": "Nem jó ember."
+    - lemma: "Tatoeba 2068533"
+      key: "t2068533"
+      forms:
+        "affirmative": "Ő orvos."
+        "negative": "Ő nem orvos."
+    - lemma: "Tatoeba 2214677"
+      key: "t2214677"
+      forms:
+        "affirmative": "Tud olvasni."
+        "negative": "Nem tud olvasni."
+    - lemma: "Tatoeba 2366017"
+      key: "t2366017"
+      forms:
+        "affirmative": "Tudok segíteni."
+        "negative": "Nem tudok segíteni."
+    - lemma: "Tatoeba 2395567"
+      key: "t2395567"
+      forms:
+        "affirmative": "Ez működik."
+        "negative": "Ez nem működik."
+    - lemma: "Tatoeba 2717986"
+      key: "t2717986"
+      forms:
+        "affirmative": "Ezt szeretem."
+        "negative": "Ezt nem szeretem."
+    - lemma: "Tatoeba 2811033"
+      key: "t2811033"
+      forms:
+        "affirmative": "Ismerem őket."
+        "negative": "Nem ismerem őket."
+    - lemma: "Tatoeba 2814174"
+      key: "t2814174"
+      forms:
+        "affirmative": "Szeretek dolgozni."
+        "negative": "Nem szeretek dolgozni."
+    - lemma: "Tatoeba 3301358"
+      key: "t3301358"
+      forms:
+        "affirmative": "Ez könnyű."
+        "negative": "Ez nem könnyű."
+    - lemma: "Tatoeba 3339821"
+      key: "t3339821"
+      forms:
+        "affirmative": "Ez jó."
+        "negative": "Ez nem jó."
+    - lemma: "Tatoeba 3383896"
+      key: "t3383896"
+      forms:
+        "affirmative": "Itt élek."
+        "negative": "Nem itt élek."
+    - lemma: "Tatoeba 3662915"
+      key: "t3662915"
+      forms:
+        "affirmative": "Ez ugyanaz."
+        "negative": "Ez nem ugyanaz."
+    - lemma: "Tatoeba 3846636"
+      key: "t3846636"
+      forms:
+        "affirmative": "Akarok játszani."
+        "negative": "Nem akarok játszani."
+    - lemma: "Tatoeba 3878632"
+      key: "t3878632"
+      forms:
+        "affirmative": "Ez kutya."
+        "negative": "Ez nem kutya."
+    - lemma: "Tatoeba 4117054"
+      key: "t4117054"
+      forms:
+        "affirmative": "Voltam ott."
+        "negative": "Nem voltam ott."
+    - lemma: "Tatoeba 4157890"
+      key: "t4157890"
+      forms:
+        "affirmative": "Ezt akartam."
+        "negative": "Ezt nem akartam."
+    - lemma: "Tatoeba 4157917"
+      key: "t4157917"
+      forms:
+        "affirmative": "Ezt akarom."
+        "negative": "Ezt nem akarom."
+    - lemma: "Tatoeba 4264640"
+      key: "t4264640"
+      forms:
+        "affirmative": "Ez nehéz."
+        "negative": "Ez nem nehéz."
+    - lemma: "Tatoeba 4360564"
+      key: "t4360564"
+      forms:
+        "affirmative": "Így van."
+        "negative": "Nem így van."
+    - lemma: "Tatoeba 4360699"
+      key: "t4360699"
+      forms:
+        "affirmative": "Ez veszélyes."
+        "negative": "Ez nem veszélyes."
+    - lemma: "Tatoeba 4373818"
+      key: "t4373818"
+      forms:
+        "affirmative": "Ez érdekes."
+        "negative": "Ez nem érdekes."
+    - lemma: "Tatoeba 4391894"
+      key: "t4391894"
+      forms:
+        "affirmative": "Ezt tudom."
+        "negative": "Ezt nem tudom."
+    - lemma: "Tatoeba 4391903"
+      key: "t4391903"
+      forms:
+        "affirmative": "Szeretem őket."
+        "negative": "Nem szeretem őket."
+    - lemma: "Tatoeba 4391911"
+      key: "t4391911"
+      forms:
+        "affirmative": "Itt dolgozom."
+        "negative": "Nem itt dolgozom."
+    - lemma: "Tatoeba 4394895"
+      key: "t4394895"
+      forms:
+        "affirmative": "Ez új."
+        "negative": "Ez nem új."
+    - lemma: "Tatoeba 4621597"
+      key: "t4621597"
+      forms:
+        "affirmative": "Látom őket."
+        "negative": "Nem látom őket."
+    - lemma: "Tatoeba 4735567"
+      key: "t4735567"
+      forms:
+        "affirmative": "Tudok főzni."
+        "negative": "Nem tudok főzni."
+    - lemma: "Tatoeba 5455689"
+      key: "t5455689"
+      forms:
+        "affirmative": "Szeretem magam."
+        "negative": "Nem szeretem magam."
+    - lemma: "Tatoeba 5468748"
+      key: "t5468748"
+      forms:
+        "affirmative": "Tudok olvasni."
+        "negative": "Nem tudok olvasni."
+    - lemma: "Tatoeba 5537981"
+      key: "t5537981"
+      forms:
+        "affirmative": "Megyek dolgozni."
+        "negative": "Nem megyek dolgozni."
+    - lemma: "Tatoeba 5735550"
+      key: "t5735550"
+      forms:
+        "affirmative": "Ez drága."
+        "negative": "Ez nem drága."
+    - lemma: "Tatoeba 5806217"
+      key: "t5806217"
+      forms:
+        "affirmative": "Szeretek főzni."
+        "negative": "Nem szeretek főzni."
+    - lemma: "Tatoeba 5806730"
+      key: "t5806730"
+      forms:
+        "affirmative": "Tudok várni."
+        "negative": "Nem tudok várni."
+    - lemma: "Tatoeba 5821168"
+      key: "t5821168"
+      forms:
+        "affirmative": "Ők orvosok."
+        "negative": "Ők nem orvosok."
+    - lemma: "Tatoeba 6049507"
+      key: "t6049507"
+      forms:
+        "affirmative": "Ők azok."
+        "negative": "Nem ők azok."
+    - lemma: "Tatoeba 6111106"
+      key: "t6111106"
+      forms:
+        "affirmative": "Itt lakom."
+        "negative": "Nem itt lakom."
+    - lemma: "Tatoeba 6538689"
+      key: "t6538689"
+      forms:
+        "affirmative": "Az rossz."
+        "negative": "Az nem rossz."
+    - lemma: "Tatoeba 7048727"
+      key: "t7048727"
+      forms:
+        "affirmative": "Vettem kenyeret."
+        "negative": "Nem vettem kenyeret."
+    - lemma: "Tatoeba 7060263"
+      key: "t7060263"
+      forms:
+        "affirmative": "Mindenki boldog."
+        "negative": "Nem mindenki boldog."
+    - lemma: "Tatoeba 7849222"
+      key: "t7849222"
+      forms:
+        "affirmative": "Egyedül élek."
+        "negative": "Nem egyedül élek."
+    - lemma: "Tatoeba 7928358"
+      key: "t7928358"
+      forms:
+        "affirmative": "Sokat utazom."
+        "negative": "Nem sokat utazom."
+    - lemma: "Tatoeba 8064098"
+      key: "t8064098"
+      forms:
+        "affirmative": "Szeretek utazni."
+        "negative": "Nem szeretek utazni."
+    - lemma: "Tatoeba 8087380"
+      key: "t8087380"
+      forms:
+        "affirmative": "Tudok futni."
+        "negative": "Nem tudok futni."
+    - lemma: "Tatoeba 8231577"
+      key: "t8231577"
+      forms:
+        "affirmative": "Erre számítottam."
+        "negative": "Erre nem számítottam."
+    - lemma: "Tatoeba 8267550"
+      key: "t8267550"
+      forms:
+        "affirmative": "Ezt mondtam."
+        "negative": "Nem ezt mondtam."
+    - lemma: "Tatoeba 8344736"
+      key: "t8344736"
+      forms:
+        "affirmative": "Ez ő."
+        "negative": "Ez nem ő."
+    - lemma: "Tatoeba 9159433"
+      key: "t9159433"
+      forms:
+        "affirmative": "Ez olcsó."
+        "negative": "Ez nem olcsó."
+    - lemma: "Tatoeba 9483607"
+      key: "t9483607"
+      forms:
+        "affirmative": "Ő az."
+        "negative": "Nem ő az."
+    - lemma: "Tatoeba 9543767"
+      key: "t9543767"
+      forms:
+        "affirmative": "Ez mondat."
+        "negative": "Ez nem mondat."
+    - lemma: "Tatoeba 9688485"
+      key: "t9688485"
+      forms:
+        "affirmative": "Körtét eszem."
+        "negative": "Körtét nem eszem."
+    - lemma: "Tatoeba 9918205"
+      key: "t9918205"
+      forms:
+        "affirmative": "Hallom őket."
+        "negative": "Nem hallom őket."
+    - lemma: "Tatoeba 10518945"
+      key: "t10518945"
+      forms:
+        "affirmative": "Szeretnek minket."
+        "negative": "Nem szeretnek minket."
+    - lemma: "Tatoeba 10616688"
+      key: "t10616688"
+      forms:
+        "affirmative": "Ők ikrek."
+        "negative": "Ők nem ikrek."
+    - lemma: "Tatoeba 13864062"
+      key: "t13864062"
+      forms:
+        "affirmative": "Túl drága."
+        "negative": "Nem túl drága."
+    - lemma: "Tatoeba 13980060"
+      key: "t13980060"
+      forms:
+        "affirmative": "Egyedül csináltam."
+        "negative": "Nem egyedül csináltam."
+    - lemma: "Tatoeba 14107277"
+      key: "t14107277"
+      forms:
+        "affirmative": "Láttam őket."
+        "negative": "Nem láttam őket."
+    - lemma: "Tatoeba 596424"
+      key: "t596424"
+      forms:
+        "affirmative": "Szeretem a fagylaltot."
+        "negative": "Nem szeretem a fagylaltot."
+    - lemma: "Tatoeba 699372"
+      key: "t699372"
+      forms:
+        "affirmative": "Szeretem a kávét."
+        "negative": "Nem szeretem a kávét."
+    - lemma: "Tatoeba 744306"
+      key: "t744306"
+      forms:
+        "affirmative": "Értem, amit mondasz."
+        "negative": "Nem értem, amit mondasz."
+    - lemma: "Tatoeba 884809"
+      key: "t884809"
+      forms:
+        "affirmative": "Jobb, ha mész."
+        "negative": "Jobb, ha nem mész."
+    - lemma: "Tatoeba 1483825"
+      key: "t1483825"
+      forms:
+        "affirmative": "Szeretem a teát."
+        "negative": "Nem szeretem a teát."
+    - lemma: "Tatoeba 2038153"
+      key: "t2038153"
+      forms:
+        "affirmative": "Tudom, hol lakik."
+        "negative": "Nem tudom, hol lakik."
+    - lemma: "Tatoeba 2038155"
+      key: "t2038155"
+      forms:
+        "affirmative": "Tudom, hol él."
+        "negative": "Nem tudom, hol él."
+    - lemma: "Tatoeba 2168579"
+      key: "t2168579"
+      forms:
+        "affirmative": "Szeretem az almát."
+        "negative": "Nem szeretem az almát."
+    - lemma: "Tatoeba 2393395"
+      key: "t2393395"
+      forms:
+        "affirmative": "Szeretem a kutyákat."
+        "negative": "Nem szeretem a kutyákat."
+    - lemma: "Tatoeba 2779231"
+      key: "t2779231"
+      forms:
+        "affirmative": "A sajt sárga."
+        "negative": "A sajt nem sárga."
+    - lemma: "Tatoeba 3325016"
+      key: "t3325016"
+      forms:
+        "affirmative": "Szeretem a jégkrémet."
+        "negative": "Nem szeretem a jégkrémet."
+    - lemma: "Tatoeba 3492151"
+      key: "t3492151"
+      forms:
+        "affirmative": "Tudom, mi ez."
+        "negative": "Nem tudom, mi ez."
+    - lemma: "Tatoeba 3577837"
+      key: "t3577837"
+      forms:
+        "affirmative": "Ő az apám."
+        "negative": "Ő nem az apám."
+    - lemma: "Tatoeba 3647197"
+      key: "t3647197"
+      forms:
+        "affirmative": "A pénz minden."
+        "negative": "A pénz nem minden."
+    - lemma: "Tatoeba 3677444"
+      key: "t3677444"
+      forms:
+        "affirmative": "Szeretem a macskákat."
+        "negative": "Nem szeretem a macskákat."
+    - lemma: "Tatoeba 3678654"
+      key: "t3678654"
+      forms:
+        "affirmative": "Ezért vagyok itt."
+        "negative": "Nem ezért vagyok itt."
+    - lemma: "Tatoeba 3745971"
+      key: "t3745971"
+      forms:
+        "affirmative": "Ez egy mondat."
+        "negative": "Ez nem egy mondat."
+    - lemma: "Tatoeba 3773539"
+      key: "t3773539"
+      forms:
+        "affirmative": "Értem, mire gondolsz."
+        "negative": "Nem értem, mire gondolsz."
+    - lemma: "Tatoeba 3777049"
+      key: "t3777049"
+      forms:
+        "affirmative": "Ez az enyém."
+        "negative": "Ez nem az enyém."
+    - lemma: "Tatoeba 3779453"
+      key: "t3779453"
+      forms:
+        "affirmative": "Még mindig működik."
+        "negative": "Még mindig nem működik."
+    - lemma: "Tatoeba 3902438"
+      key: "t3902438"
+      forms:
+        "affirmative": "Gyakran járok oda."
+        "negative": "Nem gyakran járok oda."
+    - lemma: "Tatoeba 3973213"
+      key: "t3973213"
+      forms:
+        "affirmative": "Szereti a narancsot."
+        "negative": "Nem szereti a narancsot."
+    - lemma: "Tatoeba 3973225"
+      key: "t3973225"
+      forms:
+        "affirmative": "Ez túl sok."
+        "negative": "Ez nem túl sok."
+    - lemma: "Tatoeba 4074195"
+      key: "t4074195"
+      forms:
+        "affirmative": "Szeretem a sört."
+        "negative": "Nem szeretem a sört."
+    - lemma: "Tatoeba 4122012"
+      key: "t4122012"
+      forms:
+        "affirmative": "Szereti a kávét."
+        "negative": "Nem szereti a kávét."
+    - lemma: "Tatoeba 4198061"
+      key: "t4198061"
+      forms:
+        "affirmative": "Szeretek egyedül lenni."
+        "negative": "Nem szeretek egyedül lenni."
+    - lemma: "Tatoeba 4322623"
+      key: "t4322623"
+      forms:
+        "affirmative": "Jól nézel ki."
+        "negative": "Nem jól nézel ki."
+    - lemma: "Tatoeba 4351363"
+      key: "t4351363"
+      forms:
+        "affirmative": "Én így gondolom."
+        "negative": "Én nem így gondolom."
+    - lemma: "Tatoeba 4353107"
+      key: "t4353107"
+      forms:
+        "affirmative": "Szeretem a bort."
+        "negative": "Nem szeretem a bort."
+    - lemma: "Tatoeba 4927648"
+      key: "t4927648"
+      forms:
+        "affirmative": "Ők a barátaim."
+        "negative": "Ők nem a barátaim."
+    - lemma: "Tatoeba 5083364"
+      key: "t5083364"
+      forms:
+        "affirmative": "A víz tiszta."
+        "negative": "A víz nem tiszta."
+    - lemma: "Tatoeba 5459243"
+      key: "t5459243"
+      forms:
+        "affirmative": "Szereti a macskákat."
+        "negative": "Nem szereti a macskákat."
+    - lemma: "Tatoeba 6325865"
+      key: "t6325865"
+      forms:
+        "affirmative": "Értem, mit mondasz."
+        "negative": "Nem értem, mit mondasz."
+    - lemma: "Tatoeba 6391766"
+      key: "t6391766"
+      forms:
+        "affirmative": "Ő szeret engem."
+        "negative": "Ő nem szeret engem."
+    - lemma: "Tatoeba 6982877"
+      key: "t6982877"
+      forms:
+        "affirmative": "Tudtam, hogy jössz."
+        "negative": "Nem tudtam, hogy jössz."
+    - lemma: "Tatoeba 7057519"
+      key: "t7057519"
+      forms:
+        "affirmative": "Ő a barátom."
+        "negative": "Ő nem a barátom."
+    - lemma: "Tatoeba 7704493"
+      key: "t7704493"
+      forms:
+        "affirmative": "Szeretem a telet."
+        "negative": "Nem szeretem a telet."
+    - lemma: "Tatoeba 7756076"
+      key: "t7756076"
+      forms:
+        "affirmative": "Ma láttam őket."
+        "negative": "Ma nem láttam őket."
+    - lemma: "Tatoeba 7820559"
+      key: "t7820559"
+      forms:
+        "affirmative": "Szeretek nyelveket tanulni."
+        "negative": "Nem szeretek nyelveket tanulni."
+    - lemma: "Tatoeba 7881075"
+      key: "t7881075"
+      forms:
+        "affirmative": "Azok az enyémek."
+        "negative": "Azok nem az enyémek."
+    - lemma: "Tatoeba 7955164"
+      key: "t7955164"
+      forms:
+        "affirmative": "Szeretek egyedül utazni."
+        "negative": "Nem szeretek egyedül utazni."
+    - lemma: "Tatoeba 8211945"
+      key: "t8211945"
+      forms:
+        "affirmative": "Tudja, hogy szeretem."
+        "negative": "Tudja, hogy nem szeretem."
+    - lemma: "Tatoeba 8296182"
+      key: "t8296182"
+      forms:
+        "affirmative": "Ő itt lakik."
+        "negative": "Ő nem itt lakik."
+    - lemma: "Tatoeba 8781684"
+      key: "t8781684"
+      forms:
+        "affirmative": "Így lehet csinálni."
+        "negative": "Így nem lehet csinálni."
+    - lemma: "Tatoeba 8956768"
+      key: "t8956768"
+      forms:
+        "affirmative": "Ez így volt."
+        "negative": "Ez nem így volt."
+    - lemma: "Tatoeba 9663706"
+      key: "t9663706"
+      forms:
+        "affirmative": "Egy városban lakunk."
+        "negative": "Nem egy városban lakunk."
+    - lemma: "Tatoeba 9943222"
+      key: "t9943222"
+      forms:
+        "affirmative": "Tegnap voltam ott."
+        "negative": "Tegnap nem voltam ott."
+    - lemma: "Tatoeba 10095262"
+      key: "t10095262"
+      forms:
+        "affirmative": "Szeretem az embereket."
+        "negative": "Nem szeretem az embereket."
+    - lemma: "Tatoeba 10095285"
+      key: "t10095285"
+      forms:
+        "affirmative": "Szeretem a spenótot."
+        "negative": "Nem szeretem a spenótot."
+    - lemma: "Tatoeba 10095318"
+      key: "t10095318"
+      forms:
+        "affirmative": "Szeretem a csirkét."
+        "negative": "Nem szeretem a csirkét."
+    - lemma: "Tatoeba 10095326"
+      key: "t10095326"
+      forms:
+        "affirmative": "Szeretem a paradicsomot."
+        "negative": "Nem szeretem a paradicsomot."
+    - lemma: "Tatoeba 10095342"
+      key: "t10095342"
+      forms:
+        "affirmative": "Szeretem a krumplit."
+        "negative": "Nem szeretem a krumplit."
+    - lemma: "Tatoeba 10095351"
+      key: "t10095351"
+      forms:
+        "affirmative": "Szeretem a pirosat."
+        "negative": "Nem szeretem a pirosat."
+    - lemma: "Tatoeba 10095357"
+      key: "t10095357"
+      forms:
+        "affirmative": "Szeretem a kenyeret."
+        "negative": "Nem szeretem a kenyeret."
+    - lemma: "Tatoeba 10095375"
+      key: "t10095375"
+      forms:
+        "affirmative": "Szeretem az uborkát."
+        "negative": "Nem szeretem az uborkát."
+    - lemma: "Tatoeba 10658058"
+      key: "t10658058"
+      forms:
+        "affirmative": "Szeretem ezt csinálni."
+        "negative": "Nem szeretem ezt csinálni."
+    - lemma: "Tatoeba 10844555"
+      key: "t10844555"
+      forms:
+        "affirmative": "Tudtam, mi az."
+        "negative": "Nem tudtam, mi az."
+    - lemma: "Tatoeba 10906038"
+      key: "t10906038"
+      forms:
+        "affirmative": "Tudom, ki vagy."
+        "negative": "Nem tudom, ki vagy."
+    - lemma: "Tatoeba 11555539"
+      key: "t11555539"
+      forms:
+        "affirmative": "Sokáig voltam tanár."
+        "negative": "Nem sokáig voltam tanár."
+    - lemma: "Tatoeba 13075081"
+      key: "t13075081"
+      forms:
+        "affirmative": "Tetszik, amit látok."
+        "negative": "Nem tetszik, amit látok."
+    - lemma: "Tatoeba 13851075"
+      key: "t13851075"
+      forms:
+        "affirmative": "Ezt én tettem."
+        "negative": "Ezt nem én tettem."
+    - lemma: "Tatoeba 13885092"
+      key: "t13885092"
+      forms:
+        "affirmative": "Szeretem a zöldségeket."
+        "negative": "Nem szeretem a zöldségeket."
+    - lemma: "Tatoeba 14073708"
+      key: "t14073708"
+      forms:
+        "affirmative": "Tudom, mit akarok."
+        "negative": "Nem tudom, mit akarok."
+    - lemma: "Tatoeba 2038157"
+      key: "t2038157"
+      forms:
+        "affirmative": "Tudom, hogy hol lakik."
+        "negative": "Nem tudom, hogy hol lakik."
+    - lemma: "Tatoeba 3161071"
+      key: "t3161071"
+      forms:
+        "affirmative": "Ez az én könyvem."
+        "negative": "Ez nem az én könyvem."
+    - lemma: "Tatoeba 4036264"
+      key: "t4036264"
+      forms:
+        "affirmative": "Tudom, hogy ki vagy."
+        "negative": "Nem tudom, hogy ki vagy."
+    - lemma: "Tatoeba 4423838"
+      key: "t4423838"
+      forms:
+        "affirmative": "Ez az én esernyőm."
+        "negative": "Ez nem az én esernyőm."
+    - lemma: "Tatoeba 4452421"
+      key: "t4452421"
+      forms:
+        "affirmative": "Akarok a barátod lenni."
+        "negative": "Nem akarok a barátod lenni."
+    - lemma: "Tatoeba 4559838"
+      key: "t4559838"
+      forms:
+        "affirmative": "Hallottam, hogy mit mondtál."
+        "negative": "Nem hallottam, hogy mit mondtál."
+    - lemma: "Tatoeba 4642413"
+      key: "t4642413"
+      forms:
+        "affirmative": "Ismerem ezeket az embereket."
+        "negative": "Nem ismerem ezeket az embereket."
+    - lemma: "Tatoeba 7359617"
+      key: "t7359617"
+      forms:
+        "affirmative": "Ez az, amit kerestem."
+        "negative": "Ez nem az, amit kerestem."
+    - lemma: "Tatoeba 10971553"
+      key: "t10971553"
+      forms:
+        "affirmative": "Te vagy az egyetlen."
+        "negative": "Nem te vagy az egyetlen."
+    - lemma: "Tatoeba 11335429"
+      key: "t11335429"
+      forms:
+        "affirmative": "Te vagy az apám!"
+        "negative": "Te nem vagy az apám!"
+    - lemma: "Tatoeba 12915854"
+      key: "t12915854"
+      forms:
+        "affirmative": "Ő olyan, mint én."
+        "negative": "Ő nem olyan, mint én."
+    - lemma: "Tatoeba 13918504"
+      key: "t13918504"
+      forms:
+        "affirmative": "Én vagyok az apád."
+        "negative": "Én nem vagyok az apád."
+    - lemma: "Tatoeba 3083857"
+      key: "t3083857"
+      forms:
+        "affirmative": "Tudom, hogy kell ezt használni."
+        "negative": "Nem tudom, hogy kell ezt használni."
+    - lemma: "Tatoeba 3104714"
+      key: "t3104714"
+      forms:
+        "affirmative": "Ez a kés jól vág."
+        "negative": "Ez a kés nem jól vág."
+    - lemma: "Tatoeba 8780634"
+      key: "t8780634"
+      forms:
+        "affirmative": "Ez a bőrönd az enyém."
+        "negative": "Ez a bőrönd nem az enyém."
+    - lemma: "Tatoeba 574972"
+      key: "t574972"
+      forms:
+        "affirmative": "Van pénzem."
+        "negative": "Nincs pénzem."
+    - lemma: "Tatoeba 1058033"
+      key: "t1058033"
+      forms:
+        "affirmative": "Van biciklim."
+        "negative": "Nincs biciklim."
+    - lemma: "Tatoeba 1197745"
+      key: "t1197745"
+      forms:
+        "affirmative": "Van időnk."
+        "negative": "Nincs időnk."
+    - lemma: "Tatoeba 1483082"
+      key: "t1483082"
+      forms:
+        "affirmative": "Van autóm."
+        "negative": "Nincs autóm."
+    - lemma: "Tatoeba 1594878"
+      key: "t1594878"
+      forms:
+        "affirmative": "Van családom."
+        "negative": "Nincs családom."
+    - lemma: "Tatoeba 3177743"
+      key: "t3177743"
+      forms:
+        "affirmative": "Vannak barátaim."
+        "negative": "Nincsenek barátaim."
+    - lemma: "Tatoeba 3196757"
+      key: "t3196757"
+      forms:
+        "affirmative": "Van kutyám."
+        "negative": "Nincs kutyám."
+    - lemma: "Tatoeba 3363609"
+      key: "t3363609"
+      forms:
+        "affirmative": "Van időm."
+        "negative": "Nincs időm."
+    - lemma: "Tatoeba 4399245"
+      key: "t4399245"
+      forms:
+        "affirmative": "Van lánytestvérem."
+        "negative": "Nincs lánytestvérem."
+    - lemma: "Tatoeba 4829518"
+      key: "t4829518"
+      forms:
+        "affirmative": "Van számítógépem."
+        "negative": "Nincs számítógépem."
+    - lemma: "Tatoeba 5327637"
+      key: "t5327637"
+      forms:
+        "affirmative": "Van lovam."
+        "negative": "Nincs lovam."
+    - lemma: "Tatoeba 5363726"
+      key: "t5363726"
+      forms:
+        "affirmative": "Van pénze."
+        "negative": "Nincs pénze."
+    - lemma: "Tatoeba 5616833"
+      key: "t5616833"
+      forms:
+        "affirmative": "Van kerékpárja."
+        "negative": "Nincs kerékpárja."
+    - lemma: "Tatoeba 5616834"
+      key: "t5616834"
+      forms:
+        "affirmative": "Van biciklije."
+        "negative": "Nincs biciklije."
+    - lemma: "Tatoeba 5807009"
+      key: "t5807009"
+      forms:
+        "affirmative": "Van tollam."
+        "negative": "Nincs tollam."
+    - lemma: "Tatoeba 7846852"
+      key: "t7846852"
+      forms:
+        "affirmative": "Van telefonom."
+        "negative": "Nincs telefonom."
+    - lemma: "Tatoeba 9742138"
+      key: "t9742138"
+      forms:
+        "affirmative": "Van feleségem."
+        "negative": "Nincs feleségem."
+    - lemma: "Tatoeba 11567206"
+      key: "t11567206"
+      forms:
+        "affirmative": "Van férjem."
+        "negative": "Nincs férjem."
+    - lemma: "Tatoeba 12367521"
+      key: "t12367521"
+      forms:
+        "affirmative": "Van felesége."
+        "negative": "Nincs felesége."
+    - lemma: "Tatoeba 14109421"
+      key: "t14109421"
+      forms:
+        "affirmative": "Ott vannak."
+        "negative": "Ott nincsenek."
