@@ -1,0 +1,75 @@
+# Irish situation sheets (wiki/Deck-Format.md, "Situations files"): lists of card ids from the phrasebook and the word decks, never card text. Every id is a card of an Irish deck. Not yet checked by an Irish speaker.
+schema: 1
+id: "ga-situations"
+name: "Irish situations"
+kind: situations
+language: { code: ga, iso639_3: gle, name: Irish, script: latin, tts: ga-IE, icon: "Ga" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments, taken from the phrasebook and the word decks. Not yet checked by an Irish speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and introductions" }
+    phrases: ["ga-0011", "ga-0012", "ga-0013", "ga-0014", "ga-0015", "ga-0030", "ga-0025", "ga-0026", "ga-0031"]
+    words: ["ga-0053", "ga-0059"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["ga-0024", "ga-0027"]
+    words: ["ga-0561", "ga-0535", "ga-0534", "ga-0531", "ga-0204", "ga-0175", "ga-0556"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["ga-0028", "ga-0016", "ga-0018"]
+    words: ["ga-0509", "ga-0422", "ga-0521", "ga-0279", "ga-0890", "ga-0875", "ga-0459", "ga-0461", "ga-0463"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["ga-0018", "ga-0016", "ga-0028"]
+    words: ["ga-0613", "ga-0459", "ga-0010", "ga-0482", "ga-0944", "ga-0463", "ga-0461", "ga-0484", "ga-0485", "ga-0945", "ga-0666", "ga-0947"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and hospital" }
+    phrases: ["ga-0029", "ga-0020"]
+    words: ["ga-0426", "ga-0609", "ga-0909", "ga-0905", "ga-0290", "ga-0906", "ga-0572", "ga-0911"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Roads and directions" }
+    phrases: ["ga-0027", "ga-0022"]
+    words: ["ga-0535", "ga-0556", "ga-0554", "ga-0534", "ga-0531", "ga-0204", "ga-0542"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and stations" }
+    phrases: ["ga-0024", "ga-0028"]
+    words: ["ga-0555", "ga-0562", "ga-0525", "ga-0563", "ga-0558"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["ga-0018", "ga-0016"]
+    words: ["ga-0614", "ga-0688", "ga-0690", "ga-0657", "ga-0607"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money" }
+    phrases: ["ga-0028"]
+    words: ["ga-0611", "ga-0422", "ga-0523", "ga-0878", "ga-0869"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergencies" }
+    phrases: ["ga-0029"]
+    words: ["ga-1003", "ga-0426", "ga-0609", "ga-0675", "ga-0539"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["ga-0021", "ga-0024"]
+    words: ["ga-0608", "ga-0103", "ga-1007", "ga-0647", "ga-0648", "ga-1011"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["ga-0025"]
+    words: ["ga-0419", "ga-0420"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["ga-0024", "ga-0027"]
+    words: ["ga-0563", "ga-0558", "ga-0559", "ga-0560", "ga-0555"]
