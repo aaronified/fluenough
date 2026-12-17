@@ -37,3 +37,32 @@ Shortfall against the plan's 690 words is 115 net. Where the source ran out: que
 Left for the owner: a Basque speaker's review of `docs/review-queue/eu.md` (whether the hand-named words are A1 level, the question words that were dropped as forms, the glosses and the declension notes). Branch to delete after merge: `decks/eu-a1-wave1`.
 
 The one Sonnet review found gloss and note defects; fixed on the branch: zintzo, zuhur, abegikor, ibili, kontu, guztiak (a plural form) and franko dropped; hor and han glosses distinguished; the animacy note now says "inanimate or animate" where Wiktionary lists both.
+
+## 4. Non-word deliverables (2026-12-17)
+
+Three PRs to decks-live, card ids from eu-3000 (one agent, Sonnet): #2216 `decks/eu-c-grammar`, #2217 `decks/eu-c-situations-topics`, #2218 `decks/eu-c-culture`. Everything is copied from the kaikki.org Wiktionary dump of 2026-12-12 and from Wikipedia and Wikiquote (CC BY-SA); nothing is composed.
+
+| Deliverable | Built | Plan |
+|---|---|---|
+| Grammar units | 14 of 14, as 16 decks: sound differences 19 pairs, spelling 27 letters, to be 2 verbs, present tense 11, ergative and absolutive 31 nouns, auxiliaries present and past (izan, edun), case suffixes 20 nouns x 15 cases, past tense 13, commands 5, conditional 10 and conditional-result 10, subordinate clauses 6, participles 78 verbs, relative clauses 3, reported speech 7 | 14 |
+| Culture | 72 of 72 (eu-culture-1 to 4) | 72 |
+| Proverbs | 25 | 25 |
+| Situations | 13 sheets | 14 icons max |
+| Topics | 14 grammar and 22 word topics | |
+| Multi-word verbs | 20 of the 96 Wiktionary has | |
+
+Why anything is short or left out:
+
+- Grammar sentences decks: none; Wiktionary's Basque entries carry few examples, none with word bases, and none may be composed.
+- To be and the auxiliaries have two rows each: Wiktionary has two verbs for to be, and only izan has a table among the auxiliaries; the edun forms come from Wikipedia's Basque verbs table, assembled from its morphemes, each form having a Wiktionary entry.
+- Present, past, conditional: only verbs with one-word forms have rows (izan, egon, joan, etorri and the transitives with a table); the rest take a participle and an auxiliary (the participles deck). ekarri, eraman and erabili have no ba- or -ke rows in Wiktionary.
+- Feminine informal forms (daukan) are left out: Wiktionary splits them into pieces that cannot be joined without composing.
+- Commands: only the one-word imperatives Wiktionary tags (hadi, zaitez, zatoz, zoaz, zaude, ezazu); other imperatives sit in tables without person labels.
+- Subordinate clauses 6 and reported speech 7 rows: the examples of Wikipedia's table of subordinator affixes and the entries for -la and -n; -(e)nez and -(e)lako have one row each. bai(t)- is left out (the Wikipedia example is garbled).
+- Relative clauses: 3 verbs (egon, joan, etorri), the only ones whose tables list -n forms.
+- Spelling: Wiktionary has letter entries only; the digraphs tx, ts, tz, rr, ll are shown by the pairs of the sound-differences deck. Wikipedia's Basque alphabet page could not be fetched (rate limit).
+- Proverbs: Wiktionary has no Basque proverb entries (three phrases); the 25 come from English Wikiquote's Basque proverbs page (Jon Aske's collection) out of 45 with a clean English line; the others have markup or several variants.
+- Culture: cards need an eu.wikipedia article; Kokotxa, Txuleta, Gernika pepper, Bacalao al pil-pil, Txangurro and others have none linked, and first sentences with unremovable respellings were swapped for other items.
+- Situations: no post sheet (no letter or stamp card in the A1 decks); 13 of 14 icons.
+- Multi-word verbs: 20 everyday noun + izan, egin or eman verbs of 96; the rest are rare, dialectal or crude.
+- Not done: creators file entries for culture (the cards cite Wikipedia articles, as the Afrikaans decks do).
