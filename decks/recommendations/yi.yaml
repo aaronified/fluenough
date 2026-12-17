@@ -1,0 +1,91 @@
+# Popular works of the Yiddish-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each entry names the English Wikipedia page its briefing and questions are taken from.
+# Title readings are written by hand (no transcription engine for yi yet): to be checked by a reviewer.
+schema: 1
+kind: "recommendations"
+id: "recommendations-yi"
+language: "yi"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/The_Dybbuk
+  - id: "yi-rec-der-dibek"
+    medium: "play"
+    title: { text: "דער דיבעק", reading: "der dibek" }
+    creator: ["yi-s-ansky"]
+    year: 1920
+    level: "B2"
+    briefing: { en: "A play set in a shtetl in the Pale of Settlement. At her wedding, Leah is possessed by a dybbuk, the spirit of the poor yeshiva student Khanan, and a rabbi arranges an exorcism. It was first staged in Yiddish by the Vilna Troupe in Warsaw in 1920." }
+    questions:
+      - { id: "q1", prompt: { en: "Who possesses Leah at her wedding?" }, options: { en: ["The spirit of Khanan", "A travelling rabbi", "Her father"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which troupe staged the world premiere in Yiddish?" }, options: { en: ["The Habima Theater", "The Vilna Troupe", "The Moscow Art Theatre"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What was Khanan before he died?" }, options: { en: ["A merchant", "A fiddler", "A poor yeshiva student"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Tevye_the_Dairyman
+  - id: "yi-rec-tevye-der-milkhiker"
+    medium: "book"
+    title: { text: "טבֿיה דער מילכיקער", reading: "tevye der milkhiker" }
+    creator: ["yi-sholem-aleichem"]
+    year: 1894
+    level: "B2"
+    script: "hebrew"
+    briefing: { en: "A book of eight stories in which Tevye tells the author about his latest troubles: his business, the marriages of his daughters and the expulsion of Jews from his village. Fiddler on the Roof is based on these stories." }
+    questions:
+      - { id: "q1", prompt: { en: "How many stories does the book contain?" }, options: { en: ["Three", "Eight", "Twenty"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which Broadway musical is based on the stories?" }, options: { en: ["Cabaret", "Chicago", "Fiddler on the Roof"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What is the village in the stories called?" }, options: { en: ["Boyberik", "Warsaw", "Brinitz"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Satan_in_Goray
+  - id: "yi-rec-shotn-in-goray"
+    medium: "book"
+    title: { text: "שטן אין גאָריי", reading: "shotn in goray" }
+    creator: ["yi-isaac-bashevis-singer"]
+    year: 1935
+    level: "C1"
+    script: "hebrew"
+    briefing: { en: "A novel set in the Polish village of Goray after the 1648 Cossack massacres, where the Jewish community is divided between traditionalists and followers of the false messiah Sabbatai Zevi. It first appeared in a Yiddish magazine in 1933 and as a book in 1935." }
+    questions:
+      - { id: "q1", prompt: { en: "In which country is the village of Goray?" }, options: { en: ["Poland", "Lithuania", "Hungary"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which false messiah do some villagers follow?" }, options: { en: ["Bar Kokhba", "Sabbatai Zevi", "Jacob Frank"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What happens to one of the prophetesses?" }, options: { en: ["She leaves for America", "She becomes a rabbi", "She is possessed by a dybbuk"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Family_Moskat
+  - id: "yi-rec-di-mishpokhe-mushkat"
+    medium: "book"
+    title: { text: "די משפּחה מושקאַט", reading: "di mishpokhe mushkat" }
+    creator: ["yi-isaac-bashevis-singer"]
+    year: 1944
+    level: "C1"
+    script: "hebrew"
+    briefing: { en: "A family saga that follows the descendants of the wealthy Meshulam Moskat in Warsaw and the young scholar Asa Heshel Bannet. It spans the years from before the First World War to the eve of the Shoah, and the Yiddish original was serialized in a newspaper in 1944 and 1945." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city does the family live?" }, options: { en: ["Vilna", "Odessa", "Warsaw"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Which book does Asa Heshel carry to Warsaw?" }, options: { en: ["Spinoza's Ethics", "The Talmud", "A Russian novel"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "How does the story end?" }, options: { en: ["With a wedding", "As the Nazis reach Warsaw", "With a trip to Switzerland"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Bei_Mir_Bistu_Shein
+  - id: "yi-rec-bay-mir-bistu-shayn"
+    medium: "song"
+    title: { text: "בײ מיר ביסטו שיין", reading: "bay mir bistu shayn" }
+    creator: ["yi-sholom-secunda"]
+    year: 1932
+    level: "A2"
+    briefing: { en: "A Yiddish song written for a comedy musical, where it was a minor lovers' duet. The Andrews Sisters recorded an English version in 1937 that became a worldwide hit." }
+    questions:
+      - { id: "q1", prompt: { en: "Who recorded the English version that became a worldwide hit?" }, options: { en: ["The Andrews Sisters", "The Chieftains", "The Beatles"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What was the song first written for?" }, options: { en: ["A war film", "A Yiddish comedy musical", "A radio advert"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is the English meaning of the title given in the article?" }, options: { en: ["Sleep Tight", "Dance With Me", "To Me You're Beautiful"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Unorthodox_(miniseries)
+  - id: "yi-rec-unorthodox"
+    medium: "series"
+    title: { text: "Unorthodox" }
+    creator: ["yi-maria-schrader"]
+    year: 2020
+    level: "B1"
+    briefing: { en: "A Netflix miniseries about nineteen-year-old Esty, who flees an unhappy arranged marriage in the Satmar community in Brooklyn and builds a new life in Berlin. It is the first Netflix series to be mainly in Yiddish and is loosely based on a memoir by Deborah Feldman." }
+    questions:
+      - { id: "q1", prompt: { en: "Where does Esty flee to?" }, options: { en: ["Berlin", "Tel Aviv", "Vienna"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which language is mainly spoken in the series?" }, options: { en: ["Hebrew", "Yiddish", "Russian"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is the series loosely based on?" }, options: { en: ["A newspaper column", "A Broadway musical", "A memoir by Deborah Feldman"] }, answer: 3 }
+    tags: ["unreviewed"]
