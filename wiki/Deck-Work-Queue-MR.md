@@ -2,6 +2,30 @@
 
 **Status 2026-11-21:** Marathi is Complete on the app's completeness measure (every planned word unit through B1 written, grammar topics and culture shelves full). What follows is the plan and audit of 2026-11-14 to 2026-11-17, kept as written: where it says something is missing or not built, the measure is the newer reading. Review status is not part of the measure.
 
+## Completion pass 2026-12-17 (owner order 2026-12-16)
+
+Owner order: "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba."
+
+**B1Progress for `mr`**, computed with the logic of `lib/core/decks/language_catalog.dart` (`B1Progress.of`) from `origin/decks-live` `decks/index.json` (native `en`):
+
+| Measure | Value |
+|---|---|
+| Stage | Complete (A1 at unit 44, A2 at unit 71, B1 at unit 112; 116 units, 0 planned) |
+| Words vs plan to B1 | 1,599 of 1,599 (100%) |
+| Grammar topics written | 45 of 45 |
+| Culture | 72 of 72 (`mr-culture-1..4`, 18 cards each) |
+
+B1 + culture is already the smaller bound, so the course meets the owner's definition of Complete before this pass; nothing is below plan. The Marathi dictionary pack (`dictionaries/mr`, Wiktionary and Tatoeba) is built and live.
+
+**Gaps and exhausted sources**
+
+| Item | State | Reason |
+|---|---|---|
+| Situations | 10 sheets, 26 phrase cards `mr-8100..8125` | 24 of the 26 were written by the builder and are not found verbatim in Tatoeba (only `mr-8111` and `mr-8121` are); they predate the order and are listed here for the owner to keep, replace or drop |
+| Existing example sentences | 1,370 of 3,037 cards carry builder-written examples, none with a Tatoeba source | Predate the order; not touched |
+| Tatoeba | 88,933 Marathi sentences, 90,840 links to English (export of 2026-12-17) | Source for the new situation phrases (`source: "tatoeba:<id>"`) |
+| Wikivoyage | `en.wikivoyage.org` refused by the session proxy | Marathi phrasebook not readable; Marathi sheet titles stay unsourced |
+
 Status: audit and plan of 2026-11-15. Nothing here is built yet; the audit is the only work done. Owner instruction (2026-11-15): one session per language; this session owns Marathi (`mr`) and takes it to full completeness "as fast as possible, by delegating to agents". It **overrides rule 16 of the [Deck-Work-Queue](Deck-Work-Queue.md)** for Marathi. The shape is that of [Deck-Work-Queue-HI](Deck-Work-Queue-HI.md), [Deck-Work-Queue-ES-TE](Deck-Work-Queue-ES-TE.md) and [Deck-Work-Queue-FR](Deck-Work-Queue-FR.md). Rules 1 to 15 and rule 17 of the Deck-Work-Queue apply to every task (read Marathi for "Japanese"; Devanagari readings are ISO 15919-based, written by `tools/transcribe.py mr`, never by hand).
 
 State was read from `origin/decks-live` on 2026-11-15 with PyYAML over every `decks/mr/**` file, `mr-path.yaml`, `decks/sections.yaml`, `decks/creators/`, `decks/recommendations/`, `docs/review-queue/mr.md`, and from `origin/main`'s `tools/phonetic_languages.yaml`.
