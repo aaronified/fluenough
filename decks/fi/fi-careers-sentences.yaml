@@ -7,6 +7,13 @@ language: { code: "fi", iso639_3: "fin", name: "Finnish", script: "latin", tts: 
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "unreviewed"]
 cards:
+  - id: "fi-3946"
+    target: "Saisinko puhua professorille?"
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10317812 by Silja, translation #407580 by Scott, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10317812)" }
+    bases: [{ word: "Saisinko", ref: "fi-0145" }, { word: "puhua", ref: "fi-0158" }, { word: "professorille", ref: "fi-2119" }]
   - id: "fi-3947"
     target: "En ole ammattilainen."
     pos: "phrase"
@@ -22,69 +29,62 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4960420 by Orava, translation #2090871 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4960420)" }
     bases: [{ word: "Haluan", ref: "fi-0159" }, { word: "olla", ref: "fi-0130" }, { word: "näyttelijä", ref: "fi-2114" }]
   - id: "fi-3949"
-    target: "Saisinko puhua professorille?"
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #10317812 by Silja, translation #407580 by Scott, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10317812)" }
-    bases: [{ word: "Saisinko", ref: "fi-0145" }, { word: "puhua", ref: "fi-0158" }, { word: "professorille", ref: "fi-2119" }]
-  - id: "fi-3950"
     target: "En ole asiantuntija."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3072931 by Kalle63, translation #2548690 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3072931)" }
     bases: [{ word: "En", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "asiantuntija", ref: "fi-2128" }]
-  - id: "fi-3951"
-    target: "Se oli outo kokemus."
+  - id: "fi-3950"
+    target: "Kokemus on paras opettaja."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #6829123 by Orava, translation #6826658 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6829123)" }
-    bases: [{ word: "Se", ref: "fi-0048" }, { word: "oli", ref: "fi-0130" }, { word: "outo", ref: "fi-0313" }, { word: "kokemus", ref: "fi-2100" }]
-  - id: "fi-3952"
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2601888 by Kalle63, translation #237982 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2601888)" }
+    bases: [{ word: "Kokemus", ref: "fi-2100" }, { word: "on", ref: "fi-0130" }, { word: "paras", ref: "fi-0008" }, { word: "opettaja", ref: "fi-0129" }]
+  - id: "fi-3951"
     target: "En ole vielä valmistunut."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10087342 by Johannes_S, translation #4921439 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10087342)" }
     bases: [{ word: "En", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "vielä", ref: "fi-0171" }, { word: "valmistunut", ref: "fi-2105" }]
-  - id: "fi-3953"
-    target: "Paljonko puusepät tienaavat?"
+  - id: "fi-3952"
+    target: "Jeesus oli puuseppä."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #8262283 by Orava, translation #7794492 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8262283)" }
-    bases: [{ word: "Paljonko", ref: "fi-0042" }, { word: "puusepät", ref: "fi-2111" }, { word: "tienaavat", base: "tienata" }]
-  - id: "fi-3954"
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3213090 by Silja, translation #3091285 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3213090)" }
+    bases: [{ word: "Jeesus", base: "jeesus" }, { word: "oli", ref: "fi-0130" }, { word: "puuseppä", ref: "fi-2111" }]
+  - id: "fi-3953"
     target: "Urani on vaarassa."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3203667 by Silja, translation #2020351 by Spamster, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3203667)" }
     bases: [{ word: "Urani", ref: "fi-2096" }, { word: "on", ref: "fi-0130" }, { word: "vaarassa", base: "vaara" }]
-  - id: "fi-3955"
+  - id: "fi-3954"
     target: "Paljonko palomiehet ansaitsevat?"
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #8177945 by Thanuir, translation #7737466 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8177945)" }
     bases: [{ word: "Paljonko", ref: "fi-0042" }, { word: "palomiehet", ref: "fi-2107" }, { word: "ansaitsevat", base: "ansaita" }]
-  - id: "fi-3956"
+  - id: "fi-3955"
     target: "Tuomarin päätös on lopullinen."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1184576 by oeblink, translation #268941 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1184576)" }
     bases: [{ word: "Tuomarin", ref: "fi-2116" }, { word: "päätös", ref: "fi-2011" }, { word: "on", ref: "fi-0130" }, { word: "lopullinen", base: "lopullinen" }]
-  - id: "fi-3957"
+  - id: "fi-3956"
     target: "Kalastajat heräsivät ennen aamunkoittoa."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5561468 by Orava, translation #5360693 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5561468)" }
     bases: [{ word: "Kalastajat", ref: "fi-2148" }, { word: "heräsivät", ref: "fi-0388" }, { word: "ennen", base: "ennen" }, { word: "aamunkoittoa", base: "aamunkoitto" }]
-  - id: "fi-3958"
+  - id: "fi-3957"
     target: "Putkimies pumppasi veden putkesta."
     pos: "phrase"
     tags: ["sentence"]

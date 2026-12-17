@@ -57,12 +57,12 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3242554 by Silja, translation #1895605 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3242554)" }
     bases: [{ word: "Olet", ref: "fi-0130" }, { word: "vain", ref: "fi-0172" }, { word: "kateellinen", ref: "fi-1737" }]
   - id: "fi-3821"
-    target: "Se on aika noloa."
+    target: "Se oli nolo hetki."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #6835078 by Henu, translation #6825978 by Eccles17, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6835078)" }
-    bases: [{ word: "Se", ref: "fi-0048" }, { word: "on", ref: "fi-0130" }, { word: "aika", ref: "fi-0314" }, { word: "noloa", ref: "fi-1741" }]
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #7961957 by Orava, translation #7951036 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7961957)" }
+    bases: [{ word: "Se", ref: "fi-0048" }, { word: "oli", ref: "fi-0130" }, { word: "nolo", ref: "fi-1741" }, { word: "hetki", ref: "fi-0341" }]
   - id: "fi-3822"
     target: "Oletko tyytyväinen lopputulokseen?"
     pos: "phrase"
@@ -106,19 +106,19 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3317399 by Silja, translation #35792 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3317399)" }
     bases: [{ word: "Hiiri", ref: "fi-0713" }, { word: "on", ref: "fi-0130" }, { word: "arka", ref: "fi-1742" }, { word: "luontokappale", base: "luontokappale" }]
   - id: "fi-3828"
-    target: "Ihmiset haluavat turvallisuuden tunnetta."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #5497959 by Orava, translation #2012175 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5497959)" }
-    bases: [{ word: "Ihmiset", ref: "fi-0059" }, { word: "haluavat", ref: "fi-0159" }, { word: "turvallisuuden", base: "turvallisuus" }, { word: "tunnetta", ref: "fi-1700" }]
-  - id: "fi-3829"
     target: "En ole rento tyyppi."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3337389 by Silja, translation #3330547 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3337389)" }
     bases: [{ word: "En", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "rento", ref: "fi-1729" }, { word: "tyyppi", base: "tyyppi" }]
+  - id: "fi-3829"
+    target: "Ihmiset haluavat turvallisuuden tunnetta."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5497959 by Orava, translation #2012175 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5497959)" }
+    bases: [{ word: "Ihmiset", ref: "fi-0059" }, { word: "haluavat", ref: "fi-0159" }, { word: "turvallisuuden", base: "turvallisuus" }, { word: "tunnetta", ref: "fi-1700" }]
   - id: "fi-3830"
     target: "Se ei ole syy suuttua."
     pos: "phrase"

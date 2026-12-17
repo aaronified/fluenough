@@ -29,12 +29,12 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3091382 by Kalle63, translation #1989780 by jackchak, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3091382)" }
     bases: [{ word: "On", ref: "fi-0130" }, { word: "vaikea", ref: "fi-0257" }, { word: "erottaa", base: "erottaa" }, { word: "totuus", ref: "fi-1791" }, { word: "valheesta", ref: "fi-1792" }]
   - id: "fi-3841"
-    target: "Osaatko pitää salaisuuden?"
+    target: "Onko se salaisuus?"
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3317833 by Silja, translation #9594 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3317833)" }
-    bases: [{ word: "Osaatko", ref: "fi-0162" }, { word: "pitää", ref: "fi-0132" }, { word: "salaisuuden", ref: "fi-1806" }]
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2668973 by Silja, translation #2649144 by CK, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2668973)" }
+    bases: [{ word: "Onko", ref: "fi-0130" }, { word: "se", ref: "fi-0048" }, { word: "salaisuus", ref: "fi-1806" }]
   - id: "fi-3842"
     target: "Olet hyvä kuuntelija."
     pos: "phrase"
@@ -155,12 +155,12 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #7260361 by Thanuir, translation #367419 by MUIRIEL, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7260361)" }
     bases: [{ word: "Todistus", base: "todistus" }, { word: "jätetään", base: "jättää" }, { word: "lukijalle", ref: "fi-1797" }]
   - id: "fi-3859"
-    target: "Todisteet eivät tue väitettä."
+    target: "Tulva käänsi joen juoksua."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #3400808 by Silja, translation #3400457 by patgfisher, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3400808)" }
-    bases: [{ word: "Todisteet", base: "todiste" }, { word: "eivät", ref: "fi-0002" }, { word: "tue", base: "tukea" }, { word: "väitettä", ref: "fi-1790" }]
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11786085 by Johannes_S, translation #240928 by sundown, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11786085)" }
+    bases: [{ word: "Tulva", ref: "fi-1775" }, { word: "käänsi", base: "kääntää" }, { word: "joen", ref: "fi-0611" }, { word: "juoksua", base: "juoksu" }]
   - id: "fi-3860"
     target: "On mahdotonta kiistää ilmiselvä."
     pos: "phrase"
@@ -169,16 +169,9 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3994595 by Sanaseppo, translation #3991484 by Amastan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3994595)" }
     bases: [{ word: "On", ref: "fi-0130" }, { word: "mahdotonta", base: "mahdoton" }, { word: "kiistää", ref: "fi-1808" }, { word: "ilmiselvä", base: "ilmiselvä" }]
   - id: "fi-3861"
-    target: "Tulva käänsi joen juoksua."
+    target: "Sanan alkuperästä ei ole tietoa."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #11786085 by Johannes_S, translation #240928 by sundown, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11786085)" }
-    bases: [{ word: "Tulva", ref: "fi-1775" }, { word: "käänsi", base: "kääntää" }, { word: "joen", ref: "fi-0611" }, { word: "juoksua", base: "juoksu" }]
-  - id: "fi-3862"
-    target: "Mies oli todellinen tiedon kaivo."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #2719007 by Kalle63, translation #45281 by CM, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2719007)" }
-    bases: [{ word: "Mies", ref: "fi-0060" }, { word: "oli", ref: "fi-0130" }, { word: "todellinen", base: "todellinen" }, { word: "tiedon", ref: "fi-1778" }, { word: "kaivo", base: "kaivo" }]
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6138692 by Orava, translation #4826310 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6138692)" }
+    bases: [{ word: "Sanan", base: "sana" }, { word: "alkuperästä", base: "alkuperä" }, { word: "ei", ref: "fi-0002" }, { word: "ole", ref: "fi-0130" }, { word: "tietoa", ref: "fi-1778" }]
