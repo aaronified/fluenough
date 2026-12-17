@@ -39,3 +39,25 @@ The one Sonnet review found 2 blocking defects (plural-only nouns carrying posse
 Left for the owner: a Finnish speaker's review of `docs/review-queue/fi.md` (especially whether the words are A1 level, the pronoun glosses, and the stem notes); the quantities and groceries words the sources did not give. Branch to delete after merge: `decks/fi-a1-wave1`.
 
 Lesson: the kaikki Finnish dump is 4.6 GB, as it holds every inflected form as its own entry; the form-of senses must be filtered by gloss text as well as by the `form_of` key (some forms such as voit and sano carry neither). Wiktionary marks optional sounds with `ˣ` in the IPA; they were deleted. Plural-only nouns (kasvot, housut) have no singular table, so their possessive forms must not be read as the genitive.
+
+## 4. Completion pass (2026-12-17)
+
+Owner standing order: Complete = "Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller". All content is from Wiktionary, Tatoeba and Wikipedia; nothing composed. Original planned word counts are kept in `fi-path.yaml` (2800 to B1); gaps are listed, not hidden. No PR is merged yet; each is CI green and has had one Sonnet review with findings fixed.
+
+| PR | Branch | What |
+|---|---|---|
+| #2201 | `decks/fi-c-a2-words` | units 33-57: 20 word decks (900 of 900 cards), 19 sentences decks (361) |
+| #2202 | `decks/fi-c-b1-words` | units 58-84: 22 word decks (1,192 of 1,200), 22 sentences decks (338) |
+| #2204 | `decks/fi-c-a1-topups` | 47 words added to 7 A1 decks, `fi-groceries` unit (17 refs) |
+| #2195 | `decks/fi-c-grammar-a1` | 7 grammar decks |
+| #2196 | `decks/fi-c-grammar-a2` | 5 grammar decks |
+| #2197 | `decks/fi-c-grammar-b1` | 5 grammar decks |
+| #2198 | `decks/fi-c-situations` | 13 situations |
+| #2199 | `decks/fi-c-topics` | 16 grammar and 16 word topics |
+| #2203 | `decks/fi-c-proverbs` | 60 proverbs (ids fi-5000..5059) |
+| #2212 | `decks/fi-c-culture` | 72 culture cards (fi-5100..5171) |
+| #2213 | `decks/fi-c-facts` | 30 facts |
+
+Gaps against the plan (cards / plan): cinema 61/62, weddings 45/51, relationships 50/51; A1 top-ups: pronouns 34/36, quantities 30/33, numbers-big 13/14, food 66/69, places 36/46, things 36/42, family 26/27; help unit has no sentences deck (3 matches). Not built: grammar sentences decks (Tatoeba has no base words), narrow IPA (no Finnish engine in `tools/`), proverbs beyond 60 of 513 qualifying entries, Kalevala and Seven Brothers texts from Wikisource/Gutenberg, multiword verbs, professional situations. The live dictionary pack and the Wiktionary API were not used for the word gaps; try them next.
+
+Merge notes: #2201, #2202, #2204 all append to `docs/review-queue/fi.md` (keep both sets of rows); `fi-path.yaml` header still says "24 word units"; B1 sentences write A2-taught words as `base:` entries, convertible to refs after both merge; topic id `fi-shopping-words-words` (#2199) is awkward and permanent once shipped. Branches to delete after merge: all eleven above. Residual risk: sentence bases in #2201 and #2202 had their last fixes unreviewed.
