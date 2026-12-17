@@ -1,0 +1,63 @@
+schema: 1
+id: "nl-grammar-conditional-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and forms from English Wiktionary (CC BY-SA 4.0), English Wikipedia \"Dutch grammar\" and Dutch Wikipedia (CC BY-SA 4.0), read 2026-12-17. Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "als (present)"
+      key: "als-present"
+      forms:
+        "marker": "als (present)"
+        "example": "Als het goed weer is, ga ik."
+      ipas:
+        "marker": "ɑls ˈpreːzənt"
+        "example": "ɑls ɦɛt ɣut ʋeːr ɪs ɣaː ɪk"
+    - lemma: "als (past)"
+      key: "als-past"
+      forms:
+        "marker": "als (past)"
+        "example": "Als ik jou was, zou ik gaan."
+      ipas:
+        "marker": "ɑls pɑst"
+        "example": "ɑls ɪk jɑu ʋɑs zɑu ɪk ɣaːn"
+    - lemma: "zou"
+      key: "zou"
+      ipa: "zɑu"
+      forms:
+        "marker": "zou"
+        "example": "Ik zou het aan hen geven."
+      ipas:
+        "marker": "zɑu"
+        "example": "ɪk zɑu ɦɛt aːn ɦɛn ˈɣeːvən"
+    - lemma: "dan"
+      key: "dan"
+      ipa: "dɑn"
+      forms:
+        "marker": "dan"
+        "example": "Als je wilt praten, dan praten we."
+      ipas:
+        "marker": "dɑn"
+        "example": "ɑls jə ʋɪlt ˈpraːtən dɑn ˈpraːtən ʋə"
+    - lemma: "tenzij"
+      key: "tenzij"
+      ipa: "ˈtɛnzɛi"
+      forms:
+        "marker": "tenzij"
+        "example": "Ik zal ook gaan, tenzij het regent."
+      ipas:
+        "marker": "ˈtɛnzɛi"
+        "example": "ɪk zɑl oːk ɣaːn ˈtɛnzɛi ɦɛt ˈreːɣənt"
+    - lemma: "indien"
+      key: "indien"
+      ipa: "ˈɪndin"
+      forms:
+        "marker": "indien"
+        "example": "Indien het morgen regent, dan ga ik niet."
+      ipas:
+        "marker": "ˈɪndin"
+        "example": "ˈɪndin ɦɛt ˈmɔrɣən ˈreːɣənt dɑn ɣaː ɪk nit"
