@@ -1,0 +1,38 @@
+schema: 1
+id: "fi-en-grammar-consonant-gradation"
+kind: "layer"
+core: "fi-grammar-consonant-gradation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Consonant gradation in nouns"
+license: "CC-BY-SA-4.0"
+description: "Nouns whose consonant is strong in one form and weak in another: kauppa, kaupan; katu, kadun. Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Consonant gradation in nouns"
+  slot_name: "form"
+  slots:
+    "genitive": "genitive singular"
+    "partitive": "partitive singular"
+    "plural": "nominative plural"
+    "inessive": "inessive singular (in)"
+    "illative": "illative singular (into)"
+  entries:
+    "kauppa": "shop (gradation pp–p)"
+    "pankki": "bank (gradation kk–k)"
+    "katu": "street (gradation t–d)"
+    "lintu": "bird (gradation nt–nn)"
+    "kaupunki": "town, city (gradation nk–ng)"
+    "sanky": "bed (gradation nk–ng)"
+    "kenka": "shoe (gradation nk–ng)"
+    "joki": "river (gradation k–∅)"
+    "poyta": "table (gradation t–d)"
+    "ranta": "shore, strand, coast (gradation nt–nn)"
+    "lehti": "leaf; magazine (gradation t–d)"
+    "kasi": "hand; arm (gradation t–d)"
+    "jalka": "foot; leg (gradation k–∅)"
+    "kuppi": "cup (gradation pp–p)"
+    "keitto": "soup (gradation tt–t)"
+    "takki": "coat, jacket (gradation kk–k)"
+    "ilta": "evening (gradation lt–ll)"
+    "silta": "bridge (gradation lt–ll)"
+  notes: "Some consonants alternate between a strong and a weak grade inside one word: kk and k, pp and p, tt and t, t and d, k and nothing, nk and ng, nt and nn, mp and mm, lt and ll. The strong grade comes before an open syllable (kauppa, kauppaa) and the weak grade before a closed one (kaupan). The gradation type is given in each row (for example pp-p). The forms are copied from Wiktionary's declension tables."

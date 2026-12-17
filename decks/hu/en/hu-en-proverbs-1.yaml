@@ -1,0 +1,172 @@
+# Layer for hu-proverbs-1: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "hu-en-proverbs-1"
+kind: "layer"
+core: "hu-proverbs-1"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 1"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "20 Hungarian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Hungarian speaker: please report any mistake."
+cards:
+  "hu-9600":
+    native: "don't look a gift horse in the mouth"
+    notes:
+      "literal": "Literally, “don’t look at the teeth of a gift horse”."
+    bases:
+      "ajándék": "present, gift, donation"
+      "lónak": "horse"
+      "nézd": "look"
+      "a": "the"
+      "fogát": "tooth"
+  "hu-9601":
+    native: "money talks"
+    notes:
+      "literal": "Literally, “money talks, dog barks”."
+    bases:
+      "ugat": "to bark"
+  "hu-9602":
+    native: "the apple doesn't fall far from the tree, like father, like son"
+    notes:
+      "literal": "Literally, “the apple doesn't fall far from its tree”."
+    bases:
+      "esik": "to fall"
+      "a": "the"
+      "fájától": "tree"
+  "hu-9603":
+    native: "silence is golden"
+    notes:
+      "literal": "Literally, “to remain silent [is] golden”."
+    bases:
+      "hallgatni": "to listen to something"
+      "arany": "gold"
+  "hu-9604":
+    native: "all that glitters is not gold"
+    notes:
+      "literal": "Literally, “not everything is gold that glitters”."
+    bases:
+      "mind": "all of it, all of them, each of them"
+      "arany": "gold"
+      "ami": "which; that"
+      "fénylik": "to shine, glitter"
+  "hu-9605":
+    native: "one good turn deserves another"
+    notes:
+      "literal": "Literally, “expect good for a good deed”."
+    bases:
+      "jótett": "charity"
+      "helyébe": "place, location"
+      "jót": "a good, to one’s heart’s content"
+      "várj": "to wait for someone or something"
+  "hu-9606":
+    native: "strike while the iron is hot, make hay while the sun shines"
+    notes:
+      "literal": "Literally, “strike the iron while it is warm”."
+    bases:
+      "addig": "as far as"
+      "üsd": "to hit, strike, beat, knock, slap, smack"
+      "a": "the"
+      "vasat": "iron"
+      "amíg": "as long as, while"
+  "hu-9607":
+    native: "he who gains time gains everything"
+    notes:
+      "literal": "Literally, “[he] who gains time, gains life”."
+    bases:
+      "aki": "who"
+      "időt": "a concept relating to the temporal dimension"
+      "életet": "life"
+  "hu-9608":
+    native: "other days, other ways"
+    notes:
+      "literal": "Literally, “other times, other people”."
+    bases:
+      "idők": "a concept relating to the temporal dimension"
+      "emberek": "person"
+  "hu-9609":
+    native: "all roads lead to Rome"
+    notes:
+      "literal": "Literally, “all roads lead to Rome”."
+    bases:
+      "út": "way, path, track, course"
+      "Rómába": "Rome"
+      "vezet": "to determine the direction in which someone or something proceeds"
+  "hu-9610":
+    native: "good things come to those who wait, patience is a virtue"
+    notes:
+      "literal": "Literally, “patience produces roses”."
+    bases:
+      "a": "the"
+      "türelem": "patience"
+      "rózsát": "rose"
+      "terem": "hall, chamber, room"
+  "hu-9611":
+    native: "practice makes perfect, experience is the best teacher"
+    notes:
+      "literal": "Literally, “practice provides skill”."
+    bases:
+      "gyakorlat": "exercise"
+      "teszi": "to do"
+      "a": "the"
+      "mestert": "master, craftsman"
+  "hu-9612":
+    native: "as you sow, so shall you reap"
+    notes:
+      "literal": "Literally, “as one sows, so one reaps”."
+    bases:
+      "mint": "as, how"
+      "vet": "to throw, cast"
+      "úgy": "so"
+      "arat": "to harvest, to reap"
+  "hu-9613":
+    native: "barking dogs seldom bite"
+    notes:
+      "literal": "Literally, “the dog that barks doesn't bite”."
+    bases:
+      "amelyik": "which, who"
+      "ugat": "to bark"
+      "harap": "to bite"
+  "hu-9614":
+    native: "every cloud has a silver lining"
+    notes:
+      "literal": "Literally, “there is something good in every bad”."
+    bases:
+      "rosszban": "bad, unpleasant, unfavorable, foul"
+      "valami": "something"
+  "hu-9615":
+    native: "in vino veritas, in wine, there is truth"
+    notes:
+      "literal": "Literally, “the truth [is] in [the] wine”."
+    bases:
+      "borban": "wine"
+      "igazság": "truth"
+  "hu-9616":
+    native: "when the cat's away the mice will play"
+    notes:
+      "literal": "Literally, “if the cat is not home, the mice squeak”."
+    bases:
+      "ha": "if"
+      "a": "the"
+      "cincognak": "to squeak"
+      "egerek": "mouse"
+  "hu-9617":
+    native: "when it rains, it pours, it never rains but it pours, misfortunes never come singly"
+    notes:
+      "literal": "Literally, “trouble does not walk alone”."
+    bases:
+      "a": "the"
+      "baj": "trouble, matter, problem"
+  "hu-9618":
+    native: "better late than never"
+    notes:
+      "literal": "Literally, “better late than never”."
+    bases:
+      "későn": "late, too late"
+      "mint": "as, how"
+  "hu-9619":
+    native: "haste makes waste, more haste, less speed"
+    notes:
+      "literal": "Literally, “walk slower, you will get farther”."
+    bases:
+      "járj": "to go"
+      "érsz": "To reach or extend until a point."

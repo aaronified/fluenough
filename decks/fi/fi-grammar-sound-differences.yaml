@@ -1,0 +1,93 @@
+schema: 1
+id: "fi-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "fi", iso639_3: "fin", name: "Finnish", script: "latin", tts: "fi-FI", icon: "S" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Finnish entries (CC BY-SA); Wikipedia, Finnish phonology (CC BY-SA)"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["short", "long vowel", "long consonant"]
+  entries:
+    - lemma: "tuli tuuli tulli"
+      key: "tuli-tuuli-tulli"
+      forms:
+        "short": "tuli"
+        "long vowel": "tuuli"
+        "long consonant": "tulli"
+      ipas:
+        "short": "ˈtuli"
+        "long vowel": "ˈtuːli"
+        "long consonant": "ˈtulːi"
+    - lemma: "mato matto"
+      key: "mato-matto"
+      forms:
+        "short": "mato"
+        "long vowel": null
+        "long consonant": "matto"
+      ipas:
+        "short": "ˈmɑto"
+        "long consonant": "ˈmɑtːo"
+    - lemma: "kuka kukka"
+      key: "kuka-kukka"
+      forms:
+        "short": "kuka"
+        "long vowel": null
+        "long consonant": "kukka"
+      ipas:
+        "short": "ˈkukɑ"
+        "long consonant": "ˈkukːɑ"
+    - lemma: "muta mutta"
+      key: "muta-mutta"
+      forms:
+        "short": "muta"
+        "long vowel": null
+        "long consonant": "mutta"
+      ipas:
+        "short": "ˈmutɑ"
+        "long consonant": "ˈmutːɑ"
+    - lemma: "taka takka"
+      key: "taka-takka"
+      forms:
+        "short": "taka"
+        "long vowel": null
+        "long consonant": "takka"
+      ipas:
+        "short": "ˈtɑkɑ"
+        "long consonant": "ˈtɑkːɑ"
+    - lemma: "kuri kurri"
+      key: "kuri-kurri"
+      forms:
+        "short": "kuri"
+        "long vowel": null
+        "long consonant": "kurri"
+      ipas:
+        "short": "ˈkuri"
+        "long consonant": "ˈkurːi"
+    - lemma: "lasi lassi"
+      key: "lasi-lassi"
+      forms:
+        "short": "lasi"
+        "long vowel": null
+        "long consonant": "lassi"
+      ipas:
+        "short": "ˈlɑsi"
+        "long consonant": "ˈlɑsːi"
+    - lemma: "kylä kyllä"
+      key: "kyla-kylla"
+      forms:
+        "short": "kylä"
+        "long vowel": null
+        "long consonant": "kyllä"
+      ipas:
+        "short": "ˈkylæ"
+        "long consonant": "ˈkylːæ"
+    - lemma: "kisa kissa"
+      key: "kisa-kissa"
+      forms:
+        "short": "kisa"
+        "long vowel": null
+        "long consonant": "kissa"
+      ipas:
+        "short": "ˈkisɑ"
+        "long consonant": "ˈkisːɑ"

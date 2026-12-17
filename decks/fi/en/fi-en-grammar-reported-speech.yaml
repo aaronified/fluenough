@@ -1,0 +1,35 @@
+schema: 1
+id: "fi-en-grammar-reported-speech"
+kind: "layer"
+core: "fi-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech in Finnish"
+license: "CC-BY-SA-4.0"
+description: "Sentences where a verb of saying, telling, asking or knowing is followed by a reported clause. The sentences are Tatoeba sentences. Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Reported speech in Finnish"
+  slot_name: "part"
+  slots:
+    "sentence": "the whole sentence"
+    "reported clause": "only the reported clause, after the comma"
+  entries:
+    "sanoa-1": "to say: When can one say that a person has alcohol issues?"
+    "sanoa-2": "to say: He said that he had a lot of money."
+    "kertoa-1": "to tell: Our teacher told us what to read."
+    "kertoa-2": "to tell: She told me that I could use her room."
+    "kysya-1": "to ask: Don't hesitate to ask if you don't understand something."
+    "uskoa-2": "to believe: I do not think they will accept these terms and conditions."
+    "tietaa-1": "to know: You never know what will happen tomorrow."
+    "tietaa-2": "to know: I never knew it was there."
+    "kuulla-1": "to hear: What? I can't hear what you're saying."
+    "ajatella-1": "to think: I never thought you really did that."
+    "ajatella-2": "to think: I didn't think it would take this long."
+    "muistaa-1": "to remember: I just remembered that I was supposed to buy a loaf of bread."
+    "muistaa-2": "to remember: I don't remember inviting you."
+    "ymmartaa-1": "to understand: Realize deeply that the present moment is all you ever have."
+    "ymmartaa-2": "to understand: I don't understand your point."
+    "vastata-1": "to answer; to reply: He answered that he knew no French."
+    "nahda-2": "to see: I can tell you don't enjoy it here."
+    "pyytaa-2": "to ask; to request: Please don't let this happen again."
+  notes: "Finnish reports speech with a clause after a comma: that-clauses with että (Hän sanoi, että tulee), questions with jos (whether) or a question word (Hän kysyi, mitä teen). The tense of the reported clause is the tense of the original words; Finnish does not shift tenses back. The sentences are taken from Tatoeba; the second slot is the same text cut after the comma."

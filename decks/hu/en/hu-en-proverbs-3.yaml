@@ -1,0 +1,162 @@
+# Layer for hu-proverbs-3: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "hu-en-proverbs-3"
+kind: "layer"
+core: "hu-proverbs-3"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 3"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "20 Hungarian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Hungarian speaker: please report any mistake."
+cards:
+  "hu-9640":
+    native: "the grass is always greener on the other side"
+    notes:
+      "literal": "Literally, “the neighbour's meadow is always greener”."
+    bases:
+      "a": "the"
+      "szomszéd": "neighbour"
+      "rétje": "meadow, grassland"
+      "zöldebb": "green"
+  "hu-9641":
+    native: "two heads are better than one"
+    notes:
+      "literal": "Literally, “more/multiple eyes see more”."
+    bases:
+      "több": "several, multiple"
+      "többet": "several, multiple"
+  "hu-9642":
+    native: "the mills of the gods grind slowly"
+    bases:
+      "Isten": "God"
+      "malmai": "mill"
+      "őrölnek": "to grind, mill"
+  "hu-9643":
+    native: "other days, other ways"
+    notes:
+      "literal": "Literally, “times change, people change”."
+    bases:
+      "változnak": "to change"
+      "idők": "a concept relating to the temporal dimension"
+      "emberek": "person"
+  "hu-9644":
+    native: "better safe than sorry, prevention is better than cure"
+    notes:
+      "literal": "Literally, “it is better to fear [in advance] than to get frightened [suddenly]”."
+    bases:
+      "félni": "to fear, to be afraid of something"
+      "mint": "as, how"
+      "megijedni": "to get frightened"
+  "hu-9645":
+    native: "history is life's teacher"
+    bases:
+      "a": "the"
+      "történelem": "history"
+      "tanítómestere": "teacher, mentor"
+  "hu-9646":
+    native: "the end justifies the means"
+    bases:
+      "a": "the"
+      "cél": "target, goal, aim, purpose, objective"
+      "szentesíti": "to sanctify, sanction, ratify"
+      "eszközt": "instrument, tool, utensil"
+  "hu-9647":
+    native: "nothing ventured, nothing gained"
+    notes:
+      "literal": "Literally, “he who ventures, wins”."
+    bases:
+      "aki": "who"
+      "mer": "to dare"
+  "hu-9648":
+    native: "appearances are deceptive"
+    notes:
+      "literal": "Literally, “the appearance deceives”."
+    bases:
+      "a": "the"
+      "látszat": "appearance"
+      "csal": "to cheat, deceive"
+  "hu-9649":
+    native: "walls have ears"
+    notes:
+      "literal": "Literally, “even the wall has an ear”."
+    bases:
+      "a": "the"
+      "falnak": "wall"
+      "is": "also, too, as well"
+      "füle": "ear"
+  "hu-9650":
+    native: "a stitch in time saves nine"
+    notes:
+      "literal": "Literally, “the lazy person works twice”."
+    bases:
+      "a": "the"
+      "rest": "lazy"
+      "kétszer": "twice"
+      "fárad": "to tire, get tired"
+  "hu-9651":
+    native: "the spirit is willing but the flesh is weak"
+    bases:
+      "a": "the"
+      "lélek": "soul"
+      "kész": "finished, done"
+      "de": "how!, very much"
+      "erőtlen": "weak, feeble, frail"
+  "hu-9652":
+    native: "forbidden fruit is the sweetest"
+    notes:
+      "literal": "Literally, “the forbidden fruit is always sweeter”."
+    bases:
+      "a": "the"
+      "tiltott": "forbidden, prohibited"
+      "gyümölcs": "fruit"
+      "édesebb": "sweet"
+  "hu-9653":
+    native: "practice makes perfect, experience is the best teacher"
+    bases:
+      "ismétlés": "repetition, repeating"
+      "a": "the"
+      "tudás": "knowledge"
+      "anyja": "mother"
+  "hu-9654":
+    native: "It is always difficult when one starts something new."
+    notes:
+      "literal": "Literally, “every beginning [is] difficult”."
+    bases:
+      "kezdet": "beginning, start, outset, inception"
+  "hu-9655":
+    native: "time is money"
+  "hu-9656":
+    native: "a lie has no legs"
+    notes:
+      "literal": "Literally, “it is easier to catch a liar than a limping dog”."
+    bases:
+      "könnyebb": "easy"
+      "utolérni": "to catch someone up, to catch up with someone"
+      "a": "the"
+      "hazugot": "liar"
+      "mint": "as, how"
+      "sánta": "limping"
+      "kutyát": "dog"
+  "hu-9657":
+    native: "if the mountain won't come to Muhammad then Muhammad must go to the mountain"
+    bases:
+      "ha": "if"
+      "a": "the"
+      "Mohamedhez": "Muhammad"
+      "Mohamed": "Muhammad"
+      "hegyhez": "mountain"
+  "hu-9658":
+    native: "with a bit of good will we can find enough place for everyone"
+    notes:
+      "literal": "Literally, “a lot of good people will find enough room even in a small place”."
+    bases:
+      "helyen": "place, location"
+      "is": "also, too, as well"
+      "elfér": "to fit, to hold"
+  "hu-9659":
+    native: "divide and conquer"
+    bases:
+      "oszd": "to divide"
+      "meg": "and"
+      "és": "and"
+      "uralkodj": "to reign, rule"
