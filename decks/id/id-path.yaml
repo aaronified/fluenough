@@ -24,7 +24,7 @@ schema: 1
 kind: "path"
 id: "id-path"
 language: "id"
-description: "Indonesian: the planned path to B1. Units to A1 written."
+description: "Indonesian: the planned path to B1. Units to B1 written (thin, sourced)."
 genders: []
 alphabet: []
 units:
@@ -208,22 +208,26 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Indonesian on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "id-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["id-daily-life", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Indonesian on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Indonesian on the theme a day" } }
-  - planned: { id: "id-weather", theme: "weather", words: 46 }
+  - decks: ["id-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Indonesian on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Indonesian on the theme weather" } }
-  - planned: { id: "id-calendar", theme: "calendar", words: 15 }
+  - decks: ["id-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Indonesian on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Indonesian on the theme calendar" } }
-  - planned: { id: "id-festivals", theme: "festivals", words: 41 }
+  - decks: ["id-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Indonesian on the theme festivals" } }
     reading_passages:
@@ -233,17 +237,20 @@ units:
       - { id: "grammar-time-markers-heard", text: { "en": "A short spoken passage in Indonesian showing time markers" } }
     reading_passages:
       - { id: "grammar-time-markers-text", text: { "en": "A short written text in Indonesian showing time markers" } }
-  - planned: { id: "id-shopping", theme: "shopping", words: 57 }
+  - decks: ["id-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Indonesian on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Indonesian on the theme shopping" } }
-  - planned: { id: "id-illness", theme: "illness", words: 51 }
+  - decks: ["id-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Indonesian on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Indonesian on the theme illness" } }
-  - planned: { id: "id-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["id-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Indonesian on the theme eating out" } }
     reading_passages:
@@ -253,17 +260,20 @@ units:
       - { id: "grammar-affixes-heard", text: { "en": "A short spoken passage in Indonesian showing affixes" } }
     reading_passages:
       - { id: "grammar-affixes-text", text: { "en": "A short written text in Indonesian showing affixes" } }
-  - planned: { id: "id-cooking", theme: "cooking", words: 51 }
+  - decks: ["id-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Indonesian on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Indonesian on the theme cooking" } }
-  - planned: { id: "id-help", theme: "help", words: 6 }
+  - decks: ["id-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Indonesian on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Indonesian on the theme help" } }
-  - planned: { id: "id-school", theme: "school", words: 57 }
+  - decks: ["id-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Indonesian on the theme school" } }
     reading_passages:
@@ -273,22 +283,26 @@ units:
       - { id: "grammar-reduplication-heard", text: { "en": "A short spoken passage in Indonesian showing reduplication" } }
     reading_passages:
       - { id: "grammar-reduplication-text", text: { "en": "A short written text in Indonesian showing reduplication" } }
-  - planned: { id: "id-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["id-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Indonesian on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Indonesian on the theme hobbies" } }
-  - planned: { id: "id-chores", theme: "chores", words: 46 }
+  - decks: ["id-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Indonesian on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Indonesian on the theme chores" } }
-  - planned: { id: "id-appearance", theme: "appearance", words: 56 }
+  - decks: ["id-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Indonesian on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Indonesian on the theme appearance" } }
-  - planned: { id: "id-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["id-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Indonesian on the theme more daily actions" } }
     reading_passages:
@@ -298,17 +312,20 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Indonesian showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Indonesian showing imperative" } }
-  - planned: { id: "id-phone", theme: "phone", words: 46 }
+  - decks: ["id-phone", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Indonesian on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Indonesian on the theme phone" } }
-  - planned: { id: "id-journey", theme: "journey", words: 62 }
+  - decks: ["id-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Indonesian on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Indonesian on the theme journey" } }
-  - planned: { id: "id-nature", theme: "nature", words: 56 }
+  - decks: ["id-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Indonesian on the theme nature" } }
     reading_passages:
@@ -318,43 +335,51 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Indonesian showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Indonesian showing comparison" } }
-  - planned: { id: "id-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["id-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Indonesian on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Indonesian on the theme describing a room" } }
-  - planned: { id: "id-workplace", theme: "workplace", words: 51 }
+  - decks: ["id-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Indonesian on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Indonesian on the theme workplace" } }
-  - planned: { id: "id-geography", theme: "geography", words: 51 }
+  - decks: ["id-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Indonesian on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Indonesian on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "id-health", theme: "health", words: 62 }
+  - decks: ["id-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Indonesian on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Indonesian on the theme health" } }
-  - planned: { id: "id-feelings", theme: "feelings", words: 62 }
+  - decks: ["id-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Indonesian on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Indonesian on the theme feelings" } }
-  - planned: { id: "id-news", theme: "news", words: 62 }
+  - decks: ["id-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Indonesian on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Indonesian on the theme news" } }
-  - planned: { id: "id-opinions", theme: "opinions", words: 57 }
+  - decks: ["id-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Indonesian on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Indonesian on the theme opinions" } }
-  - planned: { id: "id-travel", theme: "travel", words: 62 }
+  - decks: ["id-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Indonesian on the theme travel" } }
     reading_passages:
@@ -364,22 +389,26 @@ units:
       - { id: "grammar-register-heard", text: { "en": "A short spoken passage in Indonesian showing register" } }
     reading_passages:
       - { id: "grammar-register-text", text: { "en": "A short written text in Indonesian showing register" } }
-  - planned: { id: "id-services", theme: "services", words: 51 }
+  - decks: ["id-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Indonesian on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Indonesian on the theme services" } }
-  - planned: { id: "id-government", theme: "government", words: 46 }
+  - decks: ["id-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Indonesian on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Indonesian on the theme government" } }
-  - planned: { id: "id-technology", theme: "technology", words: 56 }
+  - decks: ["id-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Indonesian on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Indonesian on the theme technology" } }
-  - planned: { id: "id-careers", theme: "careers", words: 56 }
+  - decks: ["id-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Indonesian on the theme careers" } }
     reading_passages:
@@ -389,27 +418,32 @@ units:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Indonesian showing subordinate clauses" } }
     reading_passages:
       - { id: "grammar-subordinate-clauses-text", text: { "en": "A short written text in Indonesian showing subordinate clauses" } }
-  - planned: { id: "id-environment", theme: "environment", words: 56 }
+  - decks: ["id-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Indonesian on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Indonesian on the theme environment" } }
-  - planned: { id: "id-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["id-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Indonesian on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Indonesian on the theme agriculture" } }
-  - planned: { id: "id-cinema", theme: "cinema", words: 62 }
+  - decks: ["id-cinema", "*"]
+    words: 62
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Indonesian on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Indonesian on the theme cinema" } }
-  - planned: { id: "id-arts", theme: "arts", words: 51 }
+  - decks: ["id-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Indonesian on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Indonesian on the theme arts" } }
-  - planned: { id: "id-history", theme: "history", words: 51 }
+  - decks: ["id-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Indonesian on the theme history" } }
     reading_passages:
@@ -419,22 +453,26 @@ units:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Indonesian showing passive" } }
     reading_passages:
       - { id: "grammar-passive-text", text: { "en": "A short written text in Indonesian showing passive" } }
-  - planned: { id: "id-weddings", theme: "weddings", words: 51 }
+  - decks: ["id-weddings", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Indonesian on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Indonesian on the theme weddings" } }
-  - planned: { id: "id-sports", theme: "sports", words: 46 }
+  - decks: ["id-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Indonesian on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Indonesian on the theme sports" } }
-  - planned: { id: "id-relationships", theme: "relationships", words: 51 }
+  - decks: ["id-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Indonesian on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Indonesian on the theme relationships" } }
-  - planned: { id: "id-housing", theme: "housing", words: 46 }
+  - decks: ["id-housing", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Indonesian on the theme housing" } }
     reading_passages:
@@ -444,22 +482,26 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Indonesian showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Indonesian showing reported speech" } }
-  - planned: { id: "id-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["id-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Indonesian on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Indonesian on the theme emergencies" } }
-  - planned: { id: "id-law", theme: "law", words: 41 }
+  - decks: ["id-law", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Indonesian on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Indonesian on the theme law" } }
-  - planned: { id: "id-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["id-verbs-4", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Indonesian on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Indonesian on the theme story actions" } }
-  - planned: { id: "id-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["id-abstract-words", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Indonesian on the theme ideas and values" } }
     reading_passages:
