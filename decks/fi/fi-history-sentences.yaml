@@ -13,7 +13,7 @@ cards:
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #11625337 by Johannes_S, translation #873771 by Luornu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11625337)" }
-    bases: [{ word: "Kuninkaan", ref: "fi-2381" }, { word: "tytär", ref: "fi-0079" }, { word: "on", ref: "fi-0130" }, { word: "prinsessa", ref: "fi-2422" }]
+    bases: [{ word: "Kuninkaan", ref: "fi-2381" }, { word: "tytär", ref: "fi-0079" }, { word: "on", ref: "fi-0130" }, { word: "prinsessa", ref: "fi-2421" }]
   - id: "fi-4185"
     target: "Vallankumous johti uuteen aikakauteen."
     pos: "phrase"
@@ -36,33 +36,33 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4886003 by Orava, translation #895783 by pauldhunt, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4886003)" }
     bases: [{ word: "Kylmä", ref: "fi-0253" }, { word: "sota", ref: "fi-2378" }, { word: "alkoi", ref: "fi-0143" }, { word: "toisen", ref: "fi-0057" }, { word: "maailmansodan", ref: "fi-2414" }, { word: "jälkeen", base: "jälkeen" }]
   - id: "fi-4188"
+    target: "Prinsessa asuu linnassa."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6780211 by Orava, translation #6700114 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6780211)" }
+    bases: [{ word: "Prinsessa", ref: "fi-2421" }, { word: "asuu", ref: "fi-0155" }, { word: "linnassa", ref: "fi-0617" }]
+  - id: "fi-4189"
     target: "Me vastustamme sotaa."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #335660 by Silja, translation #22850 by CC, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/335660)" }
     bases: [{ word: "Me", ref: "fi-0045" }, { word: "vastustamme", ref: "fi-1841" }, { word: "sotaa", ref: "fi-2378" }]
-  - id: "fi-4189"
+  - id: "fi-4190"
     target: "Hän kuoli taistelussa."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3480112 by Orava, translation #1817378 by Amastan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3480112)" }
     bases: [{ word: "Hän", ref: "fi-0044" }, { word: "kuoli", ref: "fi-0374" }, { word: "taistelussa", ref: "fi-2379" }]
-  - id: "fi-4190"
-    target: "Prinsessa asuu linnassa."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #6780211 by Orava, translation #6700114 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6780211)" }
-    bases: [{ word: "Prinsessa", ref: "fi-2422" }, { word: "asuu", ref: "fi-0155" }, { word: "linnassa", ref: "fi-0617" }]
   - id: "fi-4191"
-    target: "Kauan eläköön keisari!"
+    target: "Tämä on hallitsija."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1179031 by oeblink, translation #569233 by Scott, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1179031)" }
-    bases: [{ word: "Kauan", ref: "fi-0212" }, { word: "eläköön", ref: "fi-0152" }, { word: "keisari", ref: "fi-2383" }]
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13434579 by baetota, translation #13426631 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13434579)" }
+    bases: [{ word: "Tämä", ref: "fi-0049" }, { word: "on", ref: "fi-0130" }, { word: "hallitsija", ref: "fi-2420" }]
   - id: "fi-4192"
     target: "Hän on kuningatar."
     pos: "phrase"
@@ -71,12 +71,12 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10711082 by baetota, translation #10161260 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10711082)" }
     bases: [{ word: "Hän", ref: "fi-0044" }, { word: "on", ref: "fi-0130" }, { word: "kuningatar", ref: "fi-2382" }]
   - id: "fi-4193"
-    target: "Tämä on hallitsija."
+    target: "Kauan eläköön keisari!"
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #13434579 by baetota, translation #13426631 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13434579)" }
-    bases: [{ word: "Tämä", ref: "fi-0049" }, { word: "on", ref: "fi-0130" }, { word: "hallitsija", ref: "fi-2421" }]
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1179031 by oeblink, translation #569233 by Scott, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1179031)" }
+    bases: [{ word: "Kauan", ref: "fi-0212" }, { word: "eläköön", ref: "fi-0152" }, { word: "keisari", ref: "fi-2383" }]
   - id: "fi-4194"
     target: "Orja kantaa veden."
     pos: "phrase"
@@ -125,7 +125,7 @@ cards:
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3860714 by Sanaseppo, translation #3860069 by muriloricci, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3860714)" }
-    bases: [{ word: "Prinssi", ref: "fi-2423" }, { word: "haluaa", ref: "fi-0159" }, { word: "valkoisen", ref: "fi-0698" }, { word: "hevosen", ref: "fi-0708" }]
+    bases: [{ word: "Prinssi", ref: "fi-2422" }, { word: "haluaa", ref: "fi-0159" }, { word: "valkoisen", ref: "fi-0698" }, { word: "hevosen", ref: "fi-0708" }]
   - id: "fi-4201"
     target: "Ruhtinas haluaa valkoisen hevosen."
     pos: "phrase"
@@ -134,19 +134,19 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3860715 by Sanaseppo, translation #3860069 by muriloricci, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3860715)" }
     bases: [{ word: "Ruhtinas", ref: "fi-2384" }, { word: "haluaa", ref: "fi-0159" }, { word: "valkoisen", ref: "fi-0698" }, { word: "hevosen", ref: "fi-0708" }]
   - id: "fi-4202"
-    target: "Hän rakastui prinssiin."
+    target: "Prinssi on komea."
     pos: "phrase"
     tags: ["sentence"]
     notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #6148509 by Orava, translation #2449377 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6148509)" }
-    bases: [{ word: "Hän", ref: "fi-0044" }, { word: "rakastui", base: "rakastua" }, { word: "prinssiin", ref: "fi-2423" }]
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2719843 by Silja, translation #2449375 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2719843)" }
+    bases: [{ word: "Prinssi", ref: "fi-2422" }, { word: "on", ref: "fi-0130" }, { word: "komea", base: "komea" }]
   - id: "fi-4203"
     target: "Uusi kuningas nousi valtaistuimelle vain viidentoista vuoden ikäisenä."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6865447 by Orava, translation #6863025 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6865447)" }
-    bases: [{ word: "Uusi", ref: "fi-0248" }, { word: "kuningas", ref: "fi-2381" }, { word: "nousi", base: "nousta" }, { word: "valtaistuimelle", ref: "fi-2420" }, { word: "vain", ref: "fi-0172" }, { word: "viidentoista", ref: "fi-0113" }, { word: "vuoden", ref: "fi-0320" }, { word: "ikäisenä", base: "ikäinen" }]
+    bases: [{ word: "Uusi", ref: "fi-0248" }, { word: "kuningas", ref: "fi-2381" }, { word: "nousi", base: "nousta" }, { word: "valtaistuimelle", ref: "fi-2419" }, { word: "vain", ref: "fi-0172" }, { word: "viidentoista", ref: "fi-0113" }, { word: "vuoden", ref: "fi-0320" }, { word: "ikäisenä", base: "ikäinen" }]
   - id: "fi-4204"
     target: "Ruhtinas on komea."
     pos: "phrase"
@@ -162,40 +162,40 @@ cards:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #7154180 by Orava, translation #7129349 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7154180)" }
     bases: [{ word: "Kaupunkia", ref: "fi-0591" }, { word: "ympäröi", base: "ympäröidä" }, { word: "muuri", ref: "fi-2390" }]
   - id: "fi-4206"
-    target: "Se on paikallinen legenda."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #8129677 by Silja, translation #3536213 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8129677)" }
-    bases: [{ word: "Se", ref: "fi-0048" }, { word: "on", ref: "fi-0130" }, { word: "paikallinen", base: "paikallinen" }, { word: "legenda", ref: "fi-2404" }]
-  - id: "fi-4207"
-    target: "Vallankumous jakoi monia perheitä."
-    pos: "phrase"
-    tags: ["sentence"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #4989131 by Orava, translation #807306 by Source_VOA, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4989131)" }
-    bases: [{ word: "Vallankumous", ref: "fi-2388" }, { word: "jakoi", base: "jakaa" }, { word: "monia", ref: "fi-0238" }, { word: "perheitä", ref: "fi-0080" }]
-  - id: "fi-4208"
     target: "Espanja on linnojen valtakunta."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4364195 by Sanaseppo, translation #4363399 by mervert1, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4364195)" }
     bases: [{ word: "Espanja", base: "espanja" }, { word: "on", ref: "fi-0130" }, { word: "linnojen", ref: "fi-0617" }, { word: "valtakunta", ref: "fi-2385" }]
-  - id: "fi-4209"
+  - id: "fi-4207"
     target: "Liput riippuivat linnan muureilta."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10076465 by Silja, translation #10072385 by AlanF_US, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10076465)" }
     bases: [{ word: "Liput", ref: "fi-0553" }, { word: "riippuivat", base: "riippua" }, { word: "linnan", ref: "fi-0617" }, { word: "muureilta", ref: "fi-2390" }]
-  - id: "fi-4210"
+  - id: "fi-4208"
     target: "Tämä tuo muistoja mieleen."
     pos: "phrase"
     tags: ["sentence"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6878610 by aqaq, translation #6878420 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6878610)" }
     bases: [{ word: "Tämä", ref: "fi-0049" }, { word: "tuo", ref: "fi-0050" }, { word: "muistoja", ref: "fi-2399" }, { word: "mieleen", base: "mieli" }]
+  - id: "fi-4209"
+    target: "Vallankumous jakoi monia perheitä."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4989131 by Orava, translation #807306 by Source_VOA, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4989131)" }
+    bases: [{ word: "Vallankumous", ref: "fi-2388" }, { word: "jakoi", base: "jakaa" }, { word: "monia", ref: "fi-0238" }, { word: "perheitä", ref: "fi-0080" }]
+  - id: "fi-4210"
+    target: "Se on paikallinen legenda."
+    pos: "phrase"
+    tags: ["sentence"]
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8129677 by Silja, translation #3536213 by Hybrid, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8129677)" }
+    bases: [{ word: "Se", ref: "fi-0048" }, { word: "on", ref: "fi-0130" }, { word: "paikallinen", base: "paikallinen" }, { word: "legenda", ref: "fi-2404" }]
   - id: "fi-4211"
     target: "Uskonto oli keskiajalla hyvin tärkeä asia."
     pos: "phrase"
