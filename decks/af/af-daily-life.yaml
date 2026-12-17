@@ -1,0 +1,44 @@
+schema: 1
+id: "af-daily-life"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "daily-life"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-4421"
+    target: "tandepasta"
+    ipa: "ˈtandəpasta"
+    phonetic: "[ˈtandəpasta]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4422"
+    target: "rus"
+    ipa: "rœs"
+    phonetic: "[rœs]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek sal nie rus nie.", ipa: "ɛk sal ni rœs ni", source: "wiktionary:rus", bases: [{ word: "Ek", base: "ek" }, { word: "sal", base: "sal" }, { word: "nie", base: "nie" }, { word: "rus", base: "rus" }] }
+  - id: "af-4423"
+    target: "droom"
+    ipa: "druəm"
+    phonetic: "[druəm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["daily-life"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "drome" }]
+    examples:
+      - { target: "Ek leef my droom.", ipa: "ɛk liəf məi druəm", source: "tatoeba:753124", bases: [{ word: "Ek", base: "ek" }, { word: "leef", base: "leef" }, { word: "my", base: "my" }, { word: "droom", base: "droom" }] }
+      - { target: "In watter taal droom jy?", ipa: "ən ˈvatər tɑːl druəm jəi", source: "tatoeba:13616987", bases: [{ word: "In", base: "in" }, { word: "watter", base: "watter" }, { word: "taal", base: "taal" }, { word: "droom", base: "droom" }, { word: "jy", base: "jy" }] }

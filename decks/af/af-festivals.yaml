@@ -1,0 +1,233 @@
+schema: 1
+id: "af-festivals"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "festivals"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-4495"
+    target: "fees"
+    ipa: "fiəs"
+    phonetic: "[fiəs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "feeste" }]
+  - id: "af-4496"
+    target: "Kersfees"
+    ipa: "ˈkɛrsfiəs"
+    phonetic: "[ˈkɛrsfiəs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4497"
+    target: "verjaardag"
+    ipa: "fərˈjɑːrdax"
+    phonetic: "[fərˈjɑːrdaχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verjaardae" }]
+  - id: "af-4499"
+    target: "groet"
+    ipa: "xrut"
+    phonetic: "[χrut]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "groete" }]
+  - id: "af-4500"
+    target: "partytjie"
+    ipa: "ˈpartəiki"
+    phonetic: "[ˈpartəi̯ki]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "partytjies" }]
+    examples:
+      - { target: "Groet asseblief vir Nancy as jy haar by die partytjie sien.", ipa: "xrut asəˈblif fər ˈnansəi as jəi ɦɑːr bəi di ˈpartəiki sin", source: "tatoeba:1766559", bases: [{ word: "Groet", base: "groet" }, { word: "asseblief", base: "asseblief" }, { word: "vir", base: "vir" }, { word: "Nancy", base: "Nancy" }, { word: "as", base: "as" }, { word: "jy", base: "jy" }, { word: "haar", base: "haar" }, { word: "by", base: "by" }, { word: "die", base: "die" }, { word: "partytjie", base: "partytjie" }, { word: "sien", base: "sien" }] }
+  - id: "af-4501"
+    target: "vuurwerk"
+    ipa: "ˈfyrvərk"
+    phonetic: "[ˈfyːrvərk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4502"
+    target: "optog"
+    ipa: "ˈɔptɔx"
+    phonetic: "[ˈɔptɔχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "optogte" }]
+  - id: "af-4503"
+    target: "kerkdiens"
+    ipa: "ˈkɛrkdins"
+    phonetic: "[ˈkɛrkdins]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kerkdienste" }]
+  - id: "af-4504"
+    target: "huwelik"
+    ipa: "ˈɦyvələk"
+    phonetic: "[ˈɦyvəɫək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "huwelike" }]
+  - id: "af-4505"
+    target: "begrafnis"
+    ipa: "bəˈxrafnəs"
+    phonetic: "[bəˈχrafnəs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "begrafnisse" }]
+  - id: "af-4506"
+    target: "godsdiens"
+    ipa: "ˈxɔtsdins"
+    phonetic: "[ˈχɔtsdins]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "godsdienste" }]
+  - id: "af-4507"
+    target: "Bybel"
+    ipa: "ˈbəibəl"
+    phonetic: "[ˈbəi̯bəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "Bybels" }]
+  - id: "af-4508"
+    target: "bid"
+    ipa: "bət"
+    phonetic: "[bət]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wanneer het jy laas gebid?", ipa: "ˈvaniər ɦɛt jəi lɑːs xəˈbət", source: "tatoeba:1747724", bases: [{ word: "Wanneer", base: "wanneer" }, { word: "het", base: "het" }, { word: "jy", base: "jy" }, { word: "laas", base: "laas" }, { word: "gebid", base: "bid" }] }
+  - id: "af-4509"
+    target: "gebed"
+    ipa: "xəˈbɛt"
+    phonetic: "[χəˈbɛt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gebede" }]
+  - id: "af-4510"
+    target: "ballon"
+    ipa: "ˈbalɔn"
+    phonetic: "[ˈbaɫɔn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4511"
+    target: "geluk"
+    ipa: "xəˈlœk"
+    phonetic: "[χəˈɫœk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Geld kan nie geluk koop nie.", ipa: "xɛlt kan ni xəˈlœk kuəp ni", source: "tatoeba:1767042", bases: [{ word: "Geld", base: "geld" }, { word: "kan", base: "kan" }, { word: "nie", base: "nie" }, { word: "geluk", base: "geluk" }, { word: "koop", base: "koop" }] }
+      - { target: "Geld kan nie geluk koop nie, maar dit help.", ipa: "xɛlt kan ni xəˈlœk kuəp ni mɑːr dət ɦɛlp", source: "tatoeba:2364316", bases: [{ word: "Geld", base: "geld" }, { word: "kan", base: "kan" }, { word: "nie", base: "nie" }, { word: "geluk", base: "geluk" }, { word: "koop", base: "koop" }, { word: "maar", base: "maar" }, { word: "dit", base: "dit" }, { word: "help", base: "help" }] }
+  - id: "af-4512"
+    target: "gasheer"
+    ipa: "ˈxasɦiər"
+    phonetic: "[ˈχasɦiər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gashere" }]
+  - id: "af-4513"
+    target: "gas"
+    ipa: "xas"
+    phonetic: "[χas]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gaste" }]
+  - id: "af-4514"
+    target: "tempel"
+    ipa: "ˈtɛmpəl"
+    phonetic: "[ˈtɛmpəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tempels" }]
+  - id: "af-4515"
+    target: "vakansie"
+    ipa: "ˈfɑːkansi"
+    phonetic: "[ˈfɑːkansi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vakansies" }]
+  - id: "af-4516"
+    target: "somervakansie"
+    ipa: "ˈsuəmərfakansi"
+    phonetic: "[ˈsuəmərfakansi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "somervakansies" }]
+  - id: "af-4517"
+    target: "huwelikseremonie"
+    ipa: "ˈɦyvələksərəmɔni"
+    phonetic: "[ˈɦyvəɫəksərəmɔni]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["festivals"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "huwelikseremonies" }]
