@@ -1,0 +1,52 @@
+# Popular works of Pashto cinema and poetry that the learner finds (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen or read. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+# No Pashto title of the two Diwans is given: no page read gives one. The two poetry collections are old works; the year is that of the printed edition the article names, not of the poems.
+schema: 1
+kind: "recommendations"
+id: "recommendations-ps"
+language: "ps"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Yousuf_Khan_Sher_Bano
+  - id: "ps-rec-yousuf-khan-sher-bano"
+    medium: "film"
+    title: { text: "یوسف خان شیر بانو", reading: "Yousuf Khan Sher Bano" }
+    creator: ["ps-badar-munir"]
+    year: 1970
+    level: "B1"
+    briefing: { en: "The first Pashto film released in Pakistan, on 1 December 1970, directed by Aziz Tabassum. It is based on the Pashto folk story Yousuf Khan and Sherbano, which has also been called the Pashto version of Romeo and Juliet. It ran for more than 50 weeks in one cinema of Peshawar." }
+    questions:
+      - { id: "q1", prompt: { en: "What is special about this film?" }, options: { en: ["It was the first Pashto film released in Pakistan", "It was the first Pashto film shot abroad", "It was the first Pashto film in colour"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which play is the story compared to?" }, options: { en: ["Hamlet", "Romeo and Juliet", "Macbeth"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How long did it run in one cinema of Peshawar?" }, options: { en: ["Two weeks", "Ten weeks", "More than 50 weeks"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Rahman_Baba
+  - id: "ps-rec-diwan-of-rahman-baba"
+    medium: "book"
+    title: { text: "Diwan of Rahman Baba" }
+    creator: ["ps-rahman-baba"]
+    year: 1877
+    level: "B2"
+    script: "perso_arabic"
+    briefing: { en: "The Diwan, the anthology of the Sufi poet Rahman Baba. It contains 343 poems, most of them in Pashto, and was in wide circulation by 1728. The first printed version was collected by the Anglican missionary T. P. Hughes and printed in Lahore in 1877." }
+    questions:
+      - { id: "q1", prompt: { en: "How many poems does the Diwan contain?" }, options: { en: ["343", "36", "1,000"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who collected the first printed version?" }, options: { en: ["H. G. Raverty", "T. P. Hughes", "H. W. Bellew"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which city was the first printed version printed?" }, options: { en: ["Peshawar", "London", "Lahore"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Khushal_Khattak
+  - id: "ps-rec-diwan-of-khushal-khan-khattak"
+    medium: "book"
+    title: { text: "Diwan of Khushal Khan Khattak" }
+    creator: ["ps-khushal-khan-khattak"]
+    year: 1869
+    level: "B2"
+    script: "perso_arabic"
+    briefing: { en: "The Diwan of Khushal Khan Khattak, a warrior-poet called the father of Pashto literature, whose poetry is mostly in Pashto. It consists of nearly 16,000 couplets. It was published in 1869 at the Jail Press in Peshawar, under the directive of H. W. Bellew." }
+    questions:
+      - { id: "q1", prompt: { en: "Where was the Diwan published in 1869?" }, options: { en: ["Jail Press, Peshawar", "Lahore", "Kolkata"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "About how many couplets does it consist of?" }, options: { en: ["About 100", "Nearly 16,000", "About 500"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is Khushal Khan Khattak called in the article?" }, options: { en: ["The national poet of Pakistan", "A Mughal emperor", "The father of Pashto literature"] }, answer: 3 }
+    tags: ["unreviewed"]

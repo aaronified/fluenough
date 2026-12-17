@@ -1,0 +1,40 @@
+# Works of Sindhi cinema and poetry that the learner finds (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen or read. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+# No Sindhi title of the film is given: no Wikipedia page read gives one.
+# Only two works are listed: the other Sindhi works on Wikipedia either have no article for their maker or give no year for the work.
+# The year of Shah Jo Risalo is that of its first edition (1866); the poems are much older.
+schema: 1
+kind: "recommendations"
+id: "recommendations-sd"
+language: "sd"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Abana_(film)
+  - id: "sd-rec-abana"
+    medium: "film"
+    title: { text: "Abana" }
+    creator: ["sd-arjun-hingorani"]
+    year: 1958
+    level: "B1"
+    briefing: { en: "A Sindhi drama film whose title means native land. It was the first Sindhi film to be released in independent India. Sadhana Shivdasani, a well-known actress in Indian films, played the lead role and received only one rupee for it." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title Abana mean?" }, options: { en: ["Native land", "The river", "A wedding"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is special about this film?" }, options: { en: ["It was the first Sindhi film in colour", "It was the first Sindhi film released in independent India", "It was the last Sindhi silent film"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How much did the lead actress receive for the role?" }, options: { en: ["Ten rupees", "A thousand rupees", "One rupee"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Shah_Jo_Risalo
+  - id: "sd-rec-shah-jo-risalo"
+    medium: "book"
+    title: { text: "شاھ جو رسالو", reading: "Shah Jo Risalo" }
+    creator: ["sd-shah-abdul-latif-bhittai"]
+    year: 1866
+    level: "B2"
+    script: "perso_arabic"
+    briefing: { en: "The book of poems of the Sindhi Sufi poet Shah Abdul Latif Bhittai. His poetry was passed on orally in his lifetime and compiled after his death. Ernest Trumpp edited it and published it from Leipzig in 1866. The traditional compilations hold 30 Surs, or chapters." }
+    questions:
+      - { id: "q1", prompt: { en: "How many Surs do the traditional compilations contain?" }, options: { en: ["30", "7", "100"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who edited the Risalo and published it from Leipzig in 1866?" }, options: { en: ["Elsa Kazi", "Ernest Trumpp", "Nabi Bakhsh Baloch"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What are the heroines of the Risalo's romantic tales known as?" }, options: { en: ["The Twelve Wives", "The Three Graces", "The Seven Queens"] }, answer: 3 }
+    tags: ["unreviewed"]
