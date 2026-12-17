@@ -111,3 +111,35 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | unit-level | culture-1 (uk-8000..8010) | ipa | The Ukrainian is in the spelling of the 1908 edition (і for ї in моі, лихоі, іі, an apostrophe written ь in кровью, сімьі); the reading and the IPA are made from today's spelling, and the stress of about 60 words not read from a Wiktionary form (the poems' ambiguous and missing words) was set by the builder from context: check both | UK-101 | 2026-12-17 |
 | unit-level | culture-1 (uk-8000..8010) | note | Each English meaning is the published translation; where it had several sentences one full stop is written as a semicolon so the typed-answer check accepts it; the Selver pairings are stanza by stanza and loose in places (verse), confirm they suit a learner | UK-101 | 2026-12-17 |
 | unit-level | proverbs-1 (uk-8500..8506) | ipa | The stress of кулик and кулика is the builder's (the Wiktionary entry marks none); the other words follow the entries' marks or Wiktionary forms | UK-101 | 2026-12-17 |
+| uk-6008 | weather | meaning | several dictionary senses; the gloss 'it is cold' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6011 | weather | meaning | several dictionary senses; the gloss 'it is warm' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6012 | weather | meaning | several dictionary senses; the gloss 'it is hot' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6046 | calendar | meaning | several dictionary senses; the gloss 'November' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6051 | calendar | meaning | several dictionary senses; the gloss 'holiday' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6057 | festivals | meaning | several dictionary senses; the gloss 'toast' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6077 | shopping | meaning | several dictionary senses; the gloss 'bill, invoice' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6086 | shopping | meaning | several dictionary senses; the gloss 'sum' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6103 | shopping | meaning | several dictionary senses; the gloss 'cheque (UK), check (US)' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6108 | illness | meaning | several dictionary senses; the gloss 'cancer' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6118 | illness | meaning | several dictionary senses; the gloss 'ill, unwell' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6248 | hobbies | meaning | several dictionary senses; the gloss 'music' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6300 | chores | meaning | several dictionary senses; the gloss 'clean' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6397 | verbs-3 | meaning | several dictionary senses; the gloss 'to return, to go back, to co' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6401 | verbs-3 | meaning | several dictionary senses; the gloss 'to believe' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6458 | phone | meaning | several dictionary senses; the gloss 'number (various senses)' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6543 | journey | meaning | several dictionary senses; the gloss 'conductor' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6553 | nature | meaning | several dictionary senses; the gloss 'stone (object)' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6748 | feelings | meaning | several dictionary senses; the gloss 'wonderful, marvellous, great' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6872 | opinions | meaning | several dictionary senses; the gloss 'correct, right' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6876 | opinions | meaning | several dictionary senses; the gloss 'obvious, evident, clear' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6893 | opinions | meaning | several dictionary senses; the gloss 'reasonable, sensible' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-6915 | opinions | meaning | several dictionary senses; the gloss 'logical' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-7357 | sports | meaning | several dictionary senses; the gloss 'team, crew, party' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-7358 | sports | meaning | several dictionary senses; the gloss 'goalkeeper, goaltender' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-7361 | sports | meaning | several dictionary senses; the gloss 'cup' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-7455 | housing | meaning | several dictionary senses; the gloss 'court, yard' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-7456 | housing | meaning | several dictionary senses; the gloss 'real estate, realty, real pr' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-7460 | emergencies | meaning | several dictionary senses; the gloss 'dangerous, hazardous, unsafe' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-7542 | verbs-4 | meaning | several dictionary senses; the gloss 'to close, to shut' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-7625 | abstract-words | meaning | several dictionary senses; the gloss 'ghost (supernatural being)' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
+| uk-7627 | abstract-words | meaning | several dictionary senses; the gloss 'evil, wrong' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
