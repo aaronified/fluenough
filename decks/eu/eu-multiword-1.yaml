@@ -1,0 +1,212 @@
+# Basque multi-word verbs: a noun or adjective with izan, egin or eman. Every verb is attested on its en.wiktionary page, named in the card's usage note.
+schema: 1
+id: "eu-multiword-1"
+part: "core"
+kind: "vocab"
+language: { code: "eu", iso639_3: "eus", name: "Basque", script: "latin", tts: "eu-ES", icon: "E" }
+license: "CC-BY-SA-4.0"
+genre: "multiword"
+pattern_family: "compound-verb"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "eu-3100"
+    target: "nahi izan"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "nahi", base: "nahi", reading: "nahi" }
+      - { word: "izan", ref: "eu-0129" }
+  - id: "eu-3101"
+    target: "maite izan"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "maite", ref: "eu-0127" }
+      - { word: "izan", ref: "eu-0129" }
+  - id: "eu-3102"
+    target: "lo egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "lo", base: "lo", reading: "lo" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3103"
+    target: "hitz egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "hitz", base: "hitz", reading: "hitz" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3104"
+    target: "bizi izan"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "bizi", base: "bizi", reading: "bizi" }
+      - { word: "izan", ref: "eu-0129" }
+  - id: "eu-3105"
+    target: "bero egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "bero", ref: "eu-0214" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3106"
+    target: "hotz egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "hotz", ref: "eu-0215" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3107"
+    target: "presa izan"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "presa", base: "presa", reading: "presa" }
+      - { word: "izan", ref: "eu-0129" }
+  - id: "eu-3108"
+    target: "beldur izan"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "beldur", base: "beldur", reading: "beldur" }
+      - { word: "izan", ref: "eu-0129" }
+  - id: "eu-3109"
+    target: "balio izan"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "balio", base: "balio", reading: "balio" }
+      - { word: "izan", ref: "eu-0129" }
+  - id: "eu-3110"
+    target: "abisu eman"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "abisu", base: "abisu", reading: "abisu" }
+      - { word: "eman", ref: "eu-0137" }
+  - id: "eu-3111"
+    target: "igeri egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "igeri", base: "igeri", reading: "igeri" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3112"
+    target: "ihes egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "ihes", base: "ihes", reading: "ihes" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3113"
+    target: "kontu egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "kontu", base: "kontu", reading: "kontu" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3114"
+    target: "barre egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "barre", base: "barre", reading: "barre" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3115"
+    target: "uste izan"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "uste", base: "uste", reading: "uste" }
+      - { word: "izan", ref: "eu-0129" }
+  - id: "eu-3116"
+    target: "lan egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "lan", ref: "eu-0322" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3117"
+    target: "ongietorri egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "ongietorri", base: "ongietorri", reading: "ongietorri" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3118"
+    target: "huts egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "huts", ref: "eu-0225" }
+      - { word: "egin", ref: "eu-0131" }
+  - id: "eu-3119"
+    target: "hegan egin"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "hegan", base: "hegan", reading: "hegan" }
+      - { word: "egin", ref: "eu-0131" }
