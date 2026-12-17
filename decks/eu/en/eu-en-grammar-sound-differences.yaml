@@ -1,0 +1,36 @@
+schema: 1
+id: "eu-en-grammar-sound-differences"
+kind: "layer"
+core: "eu-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque sounds: pairs that differ by one sound"
+license: "CC-BY-SA-4.0"
+description: "Pairs of Basque words that differ in one letter, such as sare (net) and zare (basket), taken from Wiktionary entries. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque sounds: one letter apart"
+  slot_name: "word"
+  slots:
+    "first word": "the first word of the pair"
+    "second word": "the second word of the pair"
+  entries:
+    "sare-zare": "net; basket (s / z)"
+    "sail-zail": "plot; difficult (s / z)"
+    "sor-zor": "numb; debt (s / z)"
+    "sama-zama": "neck; load (s / z)"
+    "hasi-hazi": "to begin; seed (s / z)"
+    "su-zu": "fire; you (s / z)"
+    "iritsi-iritzi": "to arrive; opinion (s / z)"
+    "atso-atzo": "old woman; yesterday (s / z)"
+    "hots-hotz": "sound; cold (s / z)"
+    "zori-zorri": "luck; louse ( / r)"
+    "sari-sarri": "payment; thick ( / r)"
+    "bare-barre": "calm; laughter ( / r)"
+    "ardo-arto": "wine; corn (d / t)"
+    "urde-urte": "dirty; year (d / t)"
+    "ibar-ipar": "valley; north (b / p)"
+    "labur-lapur": "short; thief (b / p)"
+    "egin-ekin": "to do; to devote (g / k)"
+    "egarri-ekarri": "thirsty; to bring (g / k)"
+    "gale-kale": "wanting; street (g / k)"
+  notes: "Basque tells words apart by sounds that English speakers often merge: s and z (two different s sounds), ts and tz, r and rr (a single tap against a trilled r), d and t, b and p, g and k. Each row gives two words that differ in just one of these; the bracket after the meanings says which letters differ. Pairs come from Wiktionary entries that exist for both words; the IPA is shown where both entries give one."

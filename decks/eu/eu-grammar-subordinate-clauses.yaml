@@ -1,0 +1,41 @@
+schema: 1
+id: "eu-grammar-subordinate-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "eu", iso639_3: "eus", name: "Basque", script: "latin", tts: "eu-ES", icon: "E" }
+license: "CC-BY-SA-4.0"
+source: "en.wikipedia.org, Basque verbs, the table of subordinator affixes (CC BY-SA); en.wiktionary.org (CC BY-SA)"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["verb form", "with the suffix"]
+  entries:
+    - lemma: "da + -(e)nean"
+      key: "da-enean"
+      forms:
+        "verb form": "da"
+        "with the suffix": "denean"
+    - lemma: "da + -(e)nik"
+      key: "da-enik"
+      forms:
+        "verb form": "da"
+        "with the suffix": "denik"
+    - lemma: "dakida + -(e)nez"
+      key: "dakida-enez"
+      forms:
+        "verb form": "dakida"
+        "with the suffix": "dakidanez"
+    - lemma: "zara + -(e)larik"
+      key: "zara-elarik"
+      forms:
+        "verb form": "zara"
+        "with the suffix": "zarelarik"
+    - lemma: "didazu + -(e)lako"
+      key: "didazu-elako"
+      forms:
+        "verb form": "didazu"
+        "with the suffix": "didazulako"
+    - lemma: "duzu + ba-"
+      key: "duzu-ba"
+      forms:
+        "verb form": "duzu"
+        "with the suffix": "baduzu"

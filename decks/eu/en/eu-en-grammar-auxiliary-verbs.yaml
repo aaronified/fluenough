@@ -1,0 +1,24 @@
+schema: 1
+id: "eu-en-grammar-auxiliary-verbs"
+kind: "layer"
+core: "eu-grammar-auxiliary-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque auxiliaries, present"
+license: "CC-BY-SA-4.0"
+description: "The present of the two auxiliaries, izan (to be) and edun (to have), in all seven persons. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque auxiliaries, present"
+  slot_name: "person"
+  slots:
+    "ni / nik": "I (ni; nik with a transitive verb)"
+    "hi / hik": "you, informal (hi; hik)"
+    "hura / hark": "he, she, it (hura; hark)"
+    "gu / guk": "we (gu; guk)"
+    "zu / zuk": "you, formal singular (zu; zuk)"
+    "zuek": "you, plural (zuek)"
+    "haiek": "they (haiek)"
+  entries:
+    "izan": "to be (the auxiliary of intransitive verbs)"
+    "edun": "to have (the auxiliary of transitive verbs; Wiktionary writes it *edun)"
+  notes: "Most Basque verbs do not conjugate by themselves: a participle (ikusi, joan) goes with an auxiliary that shows who does it. Izan, with naiz, haiz, da, gara, zara, zarete and dira, goes with verbs that have no object (Etorri naiz). Edun, with dut, duk, du, dugu, duzu, duzue and dute, goes with verbs that have an object. Edun is the auxiliary, not a word to look up: Wiktionary writes it *edun. Each form here has its own Wiktionary entry, and the edun forms are assembled from the morphemes in Wikipedia's table (d-u-t, d-u-k, d-u, d-u-gu, d-u-zu, d-u-zu-e, d-u-te)."

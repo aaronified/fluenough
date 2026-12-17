@@ -1,0 +1,32 @@
+schema: 1
+id: "eu-en-grammar-conditional-result"
+kind: "layer"
+core: "eu-grammar-conditional-result"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque conditional: would-clauses"
+license: "CC-BY-SA-4.0"
+description: "The -ke forms that say what would happen, such as nintzateke (I would be), for verbs the course teaches. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque conditional: would-clauses"
+  slot_name: "person"
+  slots:
+    "ni / nik": "I (ni; nik with a transitive verb)"
+    "hi / hik": "you, informal (hi; hik)"
+    "hura / hark": "he, she, it (hura; hark)"
+    "gu / guk": "we (gu; guk)"
+    "zu / zuk": "you, formal singular (zu; zuk)"
+    "zuek": "you, plural (zuek)"
+    "haiek": "they (haiek)"
+  entries:
+    "izan": "to be"
+    "egon": "to be; to exist"
+    "joan": "to go"
+    "etorri": "to come"
+    "jakin": "to know (with a thing as its object)"
+    "eduki": "to have; to keep (with a thing as its object)"
+    "ikusi": "to see (with a thing as its object)"
+    "egin": "to do (with a thing as its object)"
+    "ezagutu": "to know; to meet (with a thing as its object)"
+    "entzun": "to hear; to listen (with a thing as its object)"
+  notes: "The ending -ke on a past-like form says what would happen: nintzateke is I would be, nengoke is I would stay, nekike is I would know it. Wiktionary lists them as indicative forms with the hypothetical sense. They normally follow a ba- if-clause. Ni, hi, hura, gu, zu, zuek and haiek are the people of an intransitive verb; with a transitive verb the doer is in the ergative (nik, hik, hark, guk, zuk, zuek, haiek) and the forms shown have a single thing as the object. Forms are copied from Wiktionary's Basque conjugation tables."

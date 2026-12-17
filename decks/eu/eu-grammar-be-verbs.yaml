@@ -1,0 +1,33 @@
+schema: 1
+id: "eu-grammar-be-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "eu", iso639_3: "eus", name: "Basque", script: "latin", tts: "eu-ES", icon: "E" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Basque verb conjugation tables (CC BY-SA), kaikki.org dump of 2026-12-12"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["ni / nik", "hi / hik", "hura / hark", "gu / guk", "zu / zuk", "zuek", "haiek"]
+  entries:
+    - lemma: "izan"
+      key: "izan"
+      ipa: "is̻an"
+      forms:
+        "ni / nik": "naiz"
+        "hi / hik": "haiz"
+        "hura / hark": "da"
+        "gu / guk": "gara"
+        "zu / zuk": "zara"
+        "zuek": "zarete"
+        "haiek": "dira"
+    - lemma: "egon"
+      key: "egon"
+      ipa: "eɡon"
+      forms:
+        "ni / nik": "nago"
+        "hi / hik": "hago"
+        "hura / hark": "dago"
+        "gu / guk": "gaude"
+        "zu / zuk": "zaude"
+        "zuek": "zaudete"
+        "haiek": "daude"

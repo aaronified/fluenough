@@ -1,0 +1,32 @@
+schema: 1
+id: "eu-grammar-auxiliary-verbs-past"
+part: "core"
+kind: "grammar"
+language: { code: "eu", iso639_3: "eus", name: "Basque", script: "latin", tts: "eu-ES", icon: "E" }
+license: "CC-BY-SA-4.0"
+source: "en.wikipedia.org, Basque verbs (CC BY-SA); en.wiktionary.org Basque entries (CC BY-SA), kaikki.org dump of 2026-12-12"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["ni / nik", "hi / hik", "hura / hark", "gu / guk", "zu / zuk", "zuek", "haiek"]
+  entries:
+    - lemma: "izan"
+      key: "izan"
+      ipa: "is̻an"
+      forms:
+        "ni / nik": "nintzen"
+        "hi / hik": "hintzen"
+        "hura / hark": "zen"
+        "gu / guk": "ginen"
+        "zu / zuk": "zinen"
+        "zuek": "zineten"
+        "haiek": "ziren"
+    - lemma: "edun"
+      key: "edun"
+      forms:
+        "ni / nik": "nuen"
+        "hi / hik": "huen"
+        "hura / hark": "zuen"
+        "gu / guk": "genuen"
+        "zu / zuk": "zenuen"
+        "zuek": "zenuten"
+        "haiek": "zuten"

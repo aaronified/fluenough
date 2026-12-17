@@ -1,0 +1,35 @@
+schema: 1
+id: "eu-en-grammar-past-tense"
+kind: "layer"
+core: "eu-grammar-past-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Basque past tense"
+license: "CC-BY-SA-4.0"
+description: "The one-word past tense of verbs the course teaches, in all seven persons. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Basque past tense"
+  slot_name: "person"
+  slots:
+    "ni / nik": "I (ni; nik with a transitive verb)"
+    "hi / hik": "you, informal (hi; hik)"
+    "hura / hark": "he, she, it (hura; hark)"
+    "gu / guk": "we (gu; guk)"
+    "zu / zuk": "you, formal singular (zu; zuk)"
+    "zuek": "you, plural (zuek)"
+    "haiek": "they (haiek)"
+  entries:
+    "izan": "to be"
+    "egon": "to be; to exist"
+    "joan": "to go"
+    "etorri": "to come"
+    "jakin": "to know (with a thing as its object)"
+    "eduki": "to have; to keep (with a thing as its object)"
+    "ikusi": "to see (with a thing as its object)"
+    "egin": "to do (with a thing as its object)"
+    "ekarri": "to bring (with a thing as its object)"
+    "eraman": "to carry; to take (with a thing as its object)"
+    "ezagutu": "to know; to meet (with a thing as its object)"
+    "entzun": "to hear; to listen (with a thing as its object)"
+    "erabili": "to use (with a thing as its object)"
+  notes: "These are the past forms that Wiktionary lists in one word: izan gives nintzen, egon gives nengoen, joan gives nindoan, etorri gives nentorren. Other verbs use the participle with the past of the auxiliary. Ni, hi, hura, gu, zu, zuek and haiek are the people of an intransitive verb; with a transitive verb the doer is in the ergative (nik, hik, hark, guk, zuk, zuek, haiek) and the forms shown have a single thing as the object. The verb stem can change: etorri gives nentorren, eduki gives neukan, ikusi gives nekusan. Forms are copied from Wiktionary's Basque conjugation tables."
