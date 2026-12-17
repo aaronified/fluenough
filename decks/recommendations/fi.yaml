@@ -1,0 +1,115 @@
+# Popular works of the Finnish-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-fi"
+language: "fi"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "fi-rec-tuntematon-sotilas"
+    medium: "book"
+    title: { text: "Tuntematon sotilas" }
+    creator: ["fi-vaino-linna"]
+    year: 1954
+    level: "B2"
+    script: "latin"
+    wikidata: "Q1788243"
+    briefing: { en: "A war novel published in 1954, considered the author's magnum opus. It tells of the 1941 to 1944 Continuation War between Finland and the Soviet Union from the viewpoint of ordinary soldiers." }
+    questions:
+      - { id: "q1", prompt: { en: "Which war does the novel describe?" }, options: { en: ["The Winter War of 1939", "The Continuation War of 1941 to 1944", "The Finnish Civil War"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "From whose viewpoint is the war told?" }, options: { en: ["Ordinary soldiers", "The generals", "A war correspondent"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who wrote it?" }, options: { en: ["Mika Waltari", "Sofi Oksanen", "Väinö Linna"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fi-rec-sinuhe-egyptilainen"
+    medium: "book"
+    title: { text: "Sinuhe egyptiläinen" }
+    creator: ["fi-mika-waltari"]
+    year: 1945
+    level: "C1"
+    script: "latin"
+    briefing: { en: "A novel by Mika Waltari, first published in Finnish in 1945. It is set in ancient Egypt, mostly under the pharaoh Akhenaten, and is narrated by Sinuhe, a royal physician, in his old age and exile." }
+    questions:
+      - { id: "q1", prompt: { en: "In which country is the novel set?" }, options: { en: ["Rome", "Ancient Egypt", "Greece"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is Sinuhe's profession?" }, options: { en: ["Royal physician", "Soldier", "Scribe"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In which year was it first published?" }, options: { en: ["1925", "1965", "1945"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fi-rec-puhdistus"
+    medium: "book"
+    title: { text: "Puhdistus" }
+    creator: ["fi-sofi-oksanen"]
+    year: 2008
+    level: "B2"
+    script: "latin"
+    wikidata: "Q1401127"
+    briefing: { en: "A novel by Sofi Oksanen, published in 2008 and based on her own play, which was staged at the Finnish National Theatre in 2007. It has been translated into 38 languages." }
+    questions:
+      - { id: "q1", prompt: { en: "On what was the novel based?" }, options: { en: ["Her own play", "A film", "A true diary"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it published?" }, options: { en: ["2008", "2012", "1998"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which is the novel's number among her Finnish-language novels?" }, options: { en: ["First", "Second", "Third"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fi-rec-mies-vailla-menneisyytta"
+    medium: "film"
+    title: { text: "Mies vailla menneisyyttä" }
+    creator: ["fi-aki-kaurismaki"]
+    year: 2002
+    level: "B1"
+    wikidata: "Q944984"
+    briefing: { en: "A 2002 comedy-drama written and directed by Aki Kaurismäki, with Markku Peltola and Kati Outinen. It won the Grand Prix at Cannes and was nominated for an Academy Award." }
+    questions:
+      - { id: "q1", prompt: { en: "Which award did it win at Cannes?" }, options: { en: ["The Palme d'Or", "The Grand Prix", "The Jury Prize"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which of his trilogies does the film belong to?" }, options: { en: ["The Finland trilogy", "The Helsinki trilogy", "The Nordic trilogy"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "For which Academy Award was it nominated?" }, options: { en: ["Best Director", "Best Actor", "Best Foreign Language Film"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fi-rec-kauas-pilvet-karkaavat"
+    medium: "film"
+    title: { text: "Kauas pilvet karkaavat" }
+    creator: ["fi-aki-kaurismaki"]
+    year: 1996
+    level: "B1"
+    wikidata: "Q2300638"
+    briefing: { en: "A 1996 comedy-drama directed by Aki Kaurismäki, with Kati Outinen, Kari Väänänen and Markku Peltola. It is the first film of his Finland trilogy." }
+    questions:
+      - { id: "q1", prompt: { en: "Which film of the trilogy is it?" }, options: { en: ["The first", "The second", "The last"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who directed it?" }, options: { en: ["Pertti Jarla", "Aki Kaurismäki", "Väinö Linna"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What kind of film is it?" }, options: { en: ["A war film", "A horror film", "A comedy-drama"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fi-rec-laitakaupungin-valot"
+    medium: "film"
+    title: { text: "Laitakaupungin valot" }
+    creator: ["fi-aki-kaurismaki"]
+    year: 2006
+    level: "B1"
+    wikidata: "Q1779674"
+    briefing: { en: "A 2006 comedy-drama written, directed, produced and edited by Aki Kaurismäki. It was presented at the Cannes Film Festival and closes his Finland trilogy." }
+    questions:
+      - { id: "q1", prompt: { en: "Where was it presented in 2006?" }, options: { en: ["At the Cannes Film Festival", "At the Berlin festival", "At the Venice festival"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which film of the trilogy is it?" }, options: { en: ["The first", "The second", "The last"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What did Kaurismäki do for it besides directing?" }, options: { en: ["He wrote, produced and edited it", "He composed the music", "He acted in it"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "fi-rec-ariel"
+    medium: "film"
+    title: { text: "Ariel" }
+    creator: ["fi-aki-kaurismaki"]
+    year: 1988
+    level: "B1"
+    wikidata: "Q658627"
+    briefing: { en: "A 1988 Finnish drama written and directed by Aki Kaurismäki. It tells of Taisto Kasurinen, a miner who must find a way to live in the big city after his mine closes." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Taisto's job at the start?" }, options: { en: ["Sailor", "Miner", "Teacher"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Why does he go to the city?" }, options: { en: ["His mine closes", "He wants to study", "He inherits a house"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In which year did the film appear?" }, options: { en: ["1978", "1998", "1988"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "fi-rec-fingerpori"
+    medium: "comic"
+    title: { text: "Fingerpori" }
+    creator: ["fi-pertti-jarla"]
+    year: 2007
+    level: "B2"
+    wikidata: "Q5450277"
+    briefing: { en: "A Finnish comic strip written and drawn by Pertti Jarla. It started in the newspaper Helsingin Sanomat in February 2007, and its humour relies strongly on wordplay." }
+    questions:
+      - { id: "q1", prompt: { en: "In which newspaper did it start?" }, options: { en: ["Aamulehti", "Ilta-Sanomat", "Helsingin Sanomat"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What does the word fingerpori literally mean?" }, options: { en: ["A thimble", "A finger ring", "A fishing rod"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "On what is its humour based strongly?" }, options: { en: ["Slapstick", "Wordplay", "Politics only"] }, answer: 2 }
+    tags: ["unreviewed"]

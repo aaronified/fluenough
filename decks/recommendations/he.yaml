@@ -1,0 +1,115 @@
+# Popular works of the Hebrew-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-he"
+language: "he"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "he-rec-sipur-al-ahava-vechoshech"
+    medium: "book"
+    title: { text: "סיפור על אהבה וחושך", reading: "sipur al ahava vechoshech", ipa: "siˈpuʁ ʕal ʔahaˈva veχoˈʃeχ" }
+    creator: ["he-amos-oz"]
+    year: 2002
+    level: "C1"
+    script: "hebrew"
+    wikidata: "Q1124669"
+    briefing: { en: "A memoir by the Israeli author Amos Oz, first published in Hebrew in 2002." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of book is it?" }, options: { en: ["A memoir", "A cookbook", "A collection of poems"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which language was it first published?" }, options: { en: ["English", "Hebrew", "Yiddish"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year did it first appear?" }, options: { en: ["1982", "1992", "2002"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "he-rec-michael-sheli"
+    medium: "book"
+    title: { text: "מיכאל שלי", reading: "mikha'el sheli", ipa: "mixaˈʔel ʃeˈli" }
+    creator: ["he-amos-oz"]
+    year: 1968
+    level: "C1"
+    script: "hebrew"
+    wikidata: "Q2312238"
+    briefing: { en: "A 1968 novel by Amos Oz, told in the first person by a dissatisfied wife in 1950s Jerusalem. It follows her deteriorating marriage to a geology student, and it was the best-selling novel in Israel in the 1968 to 1969 season." }
+    questions:
+      - { id: "q1", prompt: { en: "Who tells the story?" }, options: { en: ["A dissatisfied wife", "A geology student", "A child"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which city is it set?" }, options: { en: ["Haifa", "Tel Aviv", "Jerusalem"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "When was it adapted as a film?" }, options: { en: ["In 1976", "In 1996", "In 2006"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "he-rec-vals-im-bashir"
+    medium: "film"
+    title: { text: "ואלס עם באשיר", reading: "vals im bashir", ipa: "vals ʔim baˈʃiʁ" }
+    creator: ["he-ari-folman"]
+    year: 2008
+    level: "B2"
+    wikidata: "Q160793"
+    briefing: { en: "A 2008 animated documentary written and directed by Ari Folman. It follows his search for lost memories of his time as a soldier in the 1982 Lebanon War." }
+    questions:
+      - { id: "q1", prompt: { en: "What is unusual about the film's form?" }, options: { en: ["It is silent", "It is an animated documentary", "It is a musical"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What does Folman search for?" }, options: { en: ["His lost memories as a soldier", "A missing brother", "An old recording"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which war does the film deal with?" }, options: { en: ["The 1967 war", "The 1973 war", "The 1982 Lebanon War"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "he-rec-hearat-shulayim"
+    medium: "film"
+    title: { text: "הערת שוליים", reading: "he'arat shulayim", ipa: "heʔaˈʁat ʃuˈlajim" }
+    creator: ["he-joseph-cedar"]
+    year: 2011
+    level: "B2"
+    wikidata: "Q324292"
+    briefing: { en: "A 2011 Israeli drama written and directed by Joseph Cedar. It is about the troubled relationship between a father and a son who both teach in the Talmud department of the Hebrew University of Jerusalem." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the film's subject?" }, options: { en: ["A rivalry of two sisters", "A father and son who are both scholars", "A group of soldiers"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which department do they teach in?" }, options: { en: ["Archaeology", "Medicine", "Talmud"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Who directed it?" }, options: { en: ["Joseph Cedar", "Ari Folman", "Rutu Modan"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "he-rec-fauda"
+    medium: "series"
+    title: { text: "פאודה", reading: "fauda", ipa: "fauˈda" }
+    creator: ["he-lior-raz"]
+    year: 2015
+    level: "B2"
+    wikidata: "Q19319517"
+    briefing: { en: "An Israeli series that premiered in 2015, developed by Lior Raz and Avi Issacharoff from their army experience. It follows Doron, a commander in an undercover unit, and his team as they pursue a Hamas arch-terrorist known as The Panther." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the main character?" }, options: { en: ["Doron", "Reuven", "Menachem"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which name does the hunted man go by?" }, options: { en: ["The Fox", "The Panther", "The Eagle"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which service streams it internationally?" }, options: { en: ["HBO", "Amazon", "Netflix"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "he-rec-shtisel"
+    medium: "series"
+    title: { text: "שטיסל", reading: "shtisel", ipa: "ˈʃtisel" }
+    creator: ["he-ori-elon"]
+    year: 2013
+    level: "B1"
+    wikidata: "Q6878481"
+    briefing: { en: "An Israeli drama series about a fictional Ashkenazi Orthodox family living in Geula, Jerusalem. It premiered in 2013 and began streaming on Netflix in 2018." }
+    questions:
+      - { id: "q1", prompt: { en: "Where does the family live?" }, options: { en: ["Geula, Jerusalem", "Tel Aviv", "Haifa"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of family is it?" }, options: { en: ["A secular kibbutz family", "A Sephardi merchant family", "An Ashkenazi Orthodox family"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "When did it begin to stream on Netflix?" }, options: { en: ["2013", "2018", "2021"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "he-rec-betipul"
+    medium: "series"
+    title: { text: "בטיפול", reading: "be-tipul", ipa: "betiˈpul" }
+    creator: ["he-hagai-levi"]
+    year: 2005
+    level: "B2"
+    wikidata: "Q812805"
+    briefing: { en: "An Israeli drama about the personal and professional life of a psychologist, Reuven Dagan. He treats patients five days a week and then seeks treatment for himself, and HBO later made an American remake." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the main character's job?" }, options: { en: ["Judge", "Psychologist", "Journalist"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "How many days a week does he see patients?" }, options: { en: ["Five", "Three", "Seven"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which channel remade the series in the United States?" }, options: { en: ["Showtime", "AMC", "HBO"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "he-rec-karov-rachok"
+    medium: "comic"
+    title: { text: "קרוב רחוק", reading: "karov rachok", ipa: "kaˈʁov ʁaˈχok" }
+    creator: ["he-rutu-modan"]
+    year: 2007
+    level: "B2"
+    wikidata: "Q5420414"
+    briefing: { en: "A graphic novel written and drawn by Rutu Modan, set in modern Tel Aviv during a time of bomb attacks. Numi searches for her missing former lover, and she is helped by Koby, a cab driver who is the missing man's son." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is searching for the missing man?" }, options: { en: ["Numi", "Reuven", "Doron"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the form of the book?" }, options: { en: ["A memoir", "A graphic novel", "A play"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is Koby's job?" }, options: { en: ["Doctor", "Soldier", "Cab driver"] }, answer: 3 }
+    tags: ["unreviewed"]

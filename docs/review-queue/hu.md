@@ -14,3 +14,4 @@ Facets a deck builder doubts, for a Hungarian reviewer. See [README](README.md).
 | unit-level | hu-everyday-verbs, hu-more-verbs | meaning: kell, nincs, lesz, van, kérlek and similar are verbs with auxiliary or impersonal use; one sense is taught; confirm | Sonnet builder (hu A1 wave 1) | 2026-12-11 |
 | unit-level | hu-quantities | meaning: sok, kevés, minden and the others are determiners, adjectives and pronouns at once; one Wiktionary sense is taught; confirm | Sonnet builder (hu A1 wave 1) | 2026-12-11 |
 | unit-level | hu-numbers-1-20 | meaning: két and kettő, tizenkét and tizenkettő are both given, as Wiktionary lists them; confirm the usage notes | Sonnet builder (hu A1 wave 1) | 2026-12-11 |
+| course-wide | recommendations | meaning: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; Native check: confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
