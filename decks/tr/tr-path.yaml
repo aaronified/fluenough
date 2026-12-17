@@ -12,7 +12,7 @@
 # deck is written (#959).
 #
 # Unit 1 is written: the phrasebook and the first words (10 words), and so are
-# 25 word units up to the A1 mark (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
+# 51 word units (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
@@ -24,7 +24,7 @@ schema: 1
 kind: "path"
 id: "tr-path"
 language: "tr"
-description: "Turkish: the planned path to B1. Written so far: the phrasebook, the first words and 25 word units that Wiktionary could fill."
+description: "Turkish: the planned path to B1. Written so far: the phrasebook, the first words and 51 word units that Wiktionary could fill."
 genders: []
 alphabet: []
 units:
@@ -223,22 +223,26 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Turkish on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "tr-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["tr-daily-life", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Turkish on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Turkish on the theme a day" } }
-  - planned: { id: "tr-weather", theme: "weather", words: 46 }
+  - decks: ["tr-weather", "*"]
+    words: 45
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Turkish on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Turkish on the theme weather" } }
-  - planned: { id: "tr-calendar", theme: "calendar", words: 15 }
+  - decks: ["tr-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Turkish on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Turkish on the theme calendar" } }
-  - planned: { id: "tr-festivals", theme: "festivals", words: 41 }
+  - decks: ["tr-festivals", "*"]
+    words: 40
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Turkish on the theme festivals" } }
     reading_passages:
@@ -250,17 +254,20 @@ units:
       - { id: "grammar-locative-cases-heard", text: { "en": "A short spoken passage in Turkish showing locative cases" } }
     reading_passages:
       - { id: "grammar-locative-cases-text", text: { "en": "A short written text in Turkish showing locative cases" } }
-  - planned: { id: "tr-shopping", theme: "shopping", words: 57 }
+  - decks: ["tr-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Turkish on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Turkish on the theme shopping" } }
-  - planned: { id: "tr-illness", theme: "illness", words: 51 }
+  - decks: ["tr-illness", "*"]
+    words: 50
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Turkish on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Turkish on the theme illness" } }
-  - planned: { id: "tr-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["tr-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Turkish on the theme eating out" } }
     reading_passages:
@@ -272,17 +279,20 @@ units:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Turkish showing past tense, reported past" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Turkish showing past tense, reported past" } }
-  - planned: { id: "tr-cooking", theme: "cooking", words: 51 }
+  - decks: ["tr-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Turkish on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Turkish on the theme cooking" } }
-  - planned: { id: "tr-help", theme: "help", words: 6 }
+  - decks: ["tr-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Turkish on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Turkish on the theme help" } }
-  - planned: { id: "tr-school", theme: "school", words: 57 }
+  - decks: ["tr-school", "*"]
+    words: 55
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Turkish on the theme school" } }
     reading_passages:
@@ -294,7 +304,8 @@ units:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Turkish showing negation" } }
     reading_passages:
       - { id: "grammar-negation-text", text: { "en": "A short written text in Turkish showing negation" } }
-  - planned: { id: "tr-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["tr-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Turkish on the theme hobbies" } }
     reading_passages:
