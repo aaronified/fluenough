@@ -772,3 +772,4 @@ Course-wide and unit doubts (old table: read by the feed, never asked as a card 
 | it-6560 | it-environment | ipa | no Wiktionary pronunciation for rifiuti: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
 | it-6590 | it-agriculture | ipa | no Wiktionary pronunciation for fienile: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
 | it-6594 | it-agriculture | ipa | no Wiktionary pronunciation for concime: engine reading, stress and open or closed e and o unchecked | Sonnet it-topup | 2026-12-13 |
+| course-wide | recommendations-it | meaning | The 15 entries of decks/recommendations/it.yaml (briefings, quiz questions, years and levels A2 to C1) are paraphrased from English Wikipedia plot summaries and tagged unreviewed; check each briefing, answer and suggested level | Sonnet deck coder | 2026-12-17 |

@@ -1,0 +1,181 @@
+# Popular works of Poland that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-pl"
+language: "pl"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Ashes and Diamonds (film)
+  - id: "pl-rec-popiol-i-diament"
+    medium: "film"
+    title: { text: "Popiół i diament" }
+    creator: ["pl-andrzej-wajda"]
+    year: 1958
+    level: "B2"
+    briefing: { en: "A film set in Poland in May 1945, just after the war. A former Home Army soldier, Maciek, is ordered to kill a local secretary of the Polish Workers' Party, and on the same evening he meets a barwoman, Krystyna, and falls in love with her." }
+    questions:
+      - { id: "q1", prompt: { en: "In which year is the film set?" }, options: { en: ["1943", "1945", "1950"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is Krystyna's job?" }, options: { en: ["Nurse", "Teacher", "Barwoman"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Who is Maciek ordered to kill?" }, options: { en: ["A local secretary of the Polish Workers' Party", "The owner of the hotel", "A priest"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Wikipedia: Cold War (2018 film)
+  - id: "pl-rec-zimna-wojna"
+    medium: "film"
+    title: { text: "Zimna wojna" }
+    creator: ["pl-pawel-pawlikowski"]
+    year: 2018
+    level: "B2"
+    briefing: { en: "A love story that begins in post-war Poland, where the director Wiktor and the singer Zula meet at the auditions of a state folk ensemble. Over the years their relationship takes them from Poland to East Berlin and Paris and back." }
+    questions:
+      - { id: "q1", prompt: { en: "What does Wiktor do in Paris?" }, options: { en: ["He works at a jazz club", "He teaches at a school", "He sells books"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Whom does Zula marry to help free Wiktor?" }, options: { en: ["Michel", "Kaczmarek", "A farmer"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What sentence does Wiktor receive after returning to Poland?" }, options: { en: ["A fine", "Five years in exile", "Fifteen years of hard labour"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Ida (film)
+  - id: "pl-rec-ida"
+    medium: "film"
+    title: { text: "Ida" }
+    creator: ["pl-pawel-pawlikowski"]
+    year: 2013
+    level: "B2"
+    briefing: { en: "In 1960s Poland, a young novice nun called Anna is told to visit her aunt before taking her vows. Her aunt tells her that she is really Ida Lebenstein, a Jewish girl whose parents were killed in the war, and the two women travel to find out what happened." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Anna's real name?" }, options: { en: ["Wanda Gruz", "Ida Lebenstein", "Krystyna"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is her aunt Wanda's job?" }, options: { en: ["Nun", "Saxophonist", "State prosecutor"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Where do the women rebury the family's bones?" }, options: { en: ["In a Jewish cemetery in Lublin", "In a church in Warsaw", "In a field near Łódź"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Wikipedia: Seksmisja
+  - id: "pl-rec-seksmisja"
+    medium: "film"
+    title: { text: "Seksmisja" }
+    creator: ["pl-juliusz-machulski"]
+    year: 1984
+    level: "B1"
+    briefing: { en: "A comedy about two men who volunteer for a hibernation experiment in 1991 and wake up in 2044. In a world after a nuclear catastrophe they find that only women are left, and they must escape from them." }
+    questions:
+      - { id: "q1", prompt: { en: "In which year do the men wake up?" }, options: { en: ["2004", "2044", "2144"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What do the two men volunteer for?" }, options: { en: ["A hibernation experiment", "A trip to the Moon", "A military test"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who is the supreme ruler, Her Excellency, revealed to be?" }, options: { en: ["A robot", "One of the two heroes", "A man who was hidden and raised in disguise"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Dekalog
+  - id: "pl-rec-dekalog"
+    medium: "series"
+    title: { text: "Dekalog" }
+    creator: ["pl-krzysztof-kieslowski"]
+    year: 1989
+    level: "B2"
+    briefing: { en: "A Polish television drama of ten one-hour films, each inspired by one of the Ten Commandments. Set in a housing project in 1980s Poland, mostly in Warsaw, each film follows people who face a moral dilemma." }
+    questions:
+      - { id: "q1", prompt: { en: "How many films does the series have?" }, options: { en: ["Seven", "Ten", "Twelve"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "In which city are most of the films set?" }, options: { en: ["Warsaw", "Kraków", "Gdańsk"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which two films were later expanded into feature films?" }, options: { en: ["One and Two", "Three and Four", "Five and Six"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Stawka większa niż życie
+  - id: "pl-rec-stawka-wieksza-niz-zycie"
+    medium: "series"
+    title: { text: "Stawka większa niż życie" }
+    creator: ["pl-janusz-morgenstern"]
+    year: 1967
+    level: "B1"
+    briefing: { en: "A black-and-white television series set in occupied Poland during the Second World War. Its hero is Hans Kloss, a Polish secret agent in Soviet service who works as a double agent inside the German Abwehr." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the main character's name?" }, options: { en: ["Olgierd Jarosz", "Hans Kloss", "Jan Kos"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which German organisation does he work inside?" }, options: { en: ["The Abwehr", "The Gestapo", "The Luftwaffe"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "How many episodes does the series have?" }, options: { en: ["14", "21", "18"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Czterej pancerni i pies
+  - id: "pl-rec-czterej-pancerni-i-pies"
+    medium: "series"
+    title: { text: "Czterej pancerni i pies" }
+    creator: ["pl-janusz-przymanowski"]
+    year: 1966
+    level: "B1"
+    briefing: { en: "A Polish black-and-white television series, based on a book by Janusz Przymanowski, set in 1944 and 1945. It follows the crew of a T-34 tank in the 1st Polish Army on the Eastern Front, and their dog." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the dog?" }, options: { en: ["Szarik", "Burek", "Reks"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of vehicle do the soldiers crew?" }, options: { en: ["An aeroplane", "A T-34 tank", "A ship"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How many episodes does the series have?" }, options: { en: ["13", "30", "21"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Alternatywy 4
+  - id: "pl-rec-alternatywy-4"
+    medium: "series"
+    title: { text: "Alternatywy 4" }
+    creator: ["pl-stanislaw-bareja"]
+    year: 1986
+    level: "B2"
+    briefing: { en: "A comedy that makes fun of life under Communist rule in a newly built housing estate in Warsaw. The sly estate manager tries to control every resident, who must also deal with bureaucracy and petty politics." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the estate manager who tries to control the residents?" }, options: { en: ["Józef Balcerek", "Stanisław Anioł", "Kotek"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "How many episodes does the series have?" }, options: { en: ["Nine", "Twelve", "Twenty"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Why are Kotek and Kołek given the same apartment?" }, options: { en: ["They are brothers", "They won it in a lottery", "Their surnames are similar"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Solaris (novel)
+  - id: "pl-rec-solaris"
+    medium: "book"
+    title: { text: "Solaris" }
+    creator: ["pl-stanislaw-lem"]
+    year: 1961
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A science-fiction novel about scientists who try to communicate with an alien ocean that covers almost all of the planet Solaris. The psychologist Kris Kelvin arrives at a research station above the ocean, where the ocean sends the crew simulacra drawn from their memories." }
+    questions:
+      - { id: "q1", prompt: { en: "What covers almost the whole planet Solaris?" }, options: { en: ["A forest", "A desert", "An ocean"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What is the main character's name?" }, options: { en: ["Kris Kelvin", "Geralt", "Alexis"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who does Kelvin have to face on the station?" }, options: { en: ["His dead lover Harey", "His old teacher", "His brother"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Wikipedia: The Last Wish
+  - id: "pl-rec-ostatnie-zyczenie"
+    medium: "book"
+    title: { text: "Ostatnie życzenie" }
+    creator: ["pl-andrzej-sapkowski"]
+    year: 1993
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A collection of short stories about Geralt of Rivia, a witcher, who rests in a temple after a battle and remembers recent events. The stories are linked by a frame story called \"The Voice of Reason\"." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Geralt's profession?" }, options: { en: ["Knight", "Witcher", "Priest"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Where does Geralt rest while he remembers?" }, options: { en: ["In a temple", "In an inn", "In a castle"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "How many stories does the collection have besides the frame story?" }, options: { en: ["Three", "Five", "Seven"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Tango (play)
+  - id: "pl-rec-tango"
+    medium: "play"
+    title: { text: "Tango" }
+    creator: ["pl-slawomir-mrozek"]
+    year: 1964
+    level: "C1"
+    briefing: { en: "A play set in an undefined time in the disorganised home of Stomil and Eleonora. Their son Artur, a medical student, tries to bring rules and meaning back into the house, but he fails, and the play ends with a tango." }
+    questions:
+      - { id: "q1", prompt: { en: "What does Artur study?" }, options: { en: ["Law", "Music", "Medicine"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Who kills Artur?" }, options: { en: ["Edek", "Stomil", "Eugene"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "How does the play end?" }, options: { en: ["With a wedding", "With a tango", "With a speech"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # Wikipedia: Kajko i Kokosz
+  - id: "pl-rec-kajko-i-kokosz"
+    medium: "comic"
+    title: { text: "Kajko i Kokosz" }
+    creator: ["pl-janusz-christa"]
+    year: 1972
+    level: "A2"
+    briefing: { en: "A light-hearted Polish comic series that mixes history and fantasy among Slavic warriors. The warriors Kajko and Kokosz serve in the village of Mirmiłowo, and the jokes also make fun of life in Communist Poland." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the village where Kajko and Kokosz serve?" }, options: { en: ["Mirmiłowo", "Kokoszyce", "Jagowo"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the dragon?" }, options: { en: ["Smok", "Miluś", "Hegemon"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who is the witch in the series?" }, options: { en: ["Lubawa", "Daani", "Jaga"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Tytus, Romek i A'Tomek
+  - id: "pl-rec-tytus-romek-i-atomek"
+    medium: "comic"
+    title: { text: "Tytus, Romek i A'Tomek" }
+    creator: ["pl-henryk-jerzy-chmielewski"]
+    year: 1957
+    level: "A2"
+    briefing: { en: "A Polish comic series by Henryk Jerzy Chmielewski, known as Papcio Chmiel. It follows two Boy Scouts, Romek and A'Tomek, and a talking chimpanzee called Tytus who tries to become human." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of animal is Tytus?" }, options: { en: ["A dog", "A chimpanzee", "A bear"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What are Romek and A'Tomek?" }, options: { en: ["Boy Scouts", "Sailors", "Soldiers"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is Professor T. Alent?" }, options: { en: ["A teacher", "A doctor", "A mad scientist who builds machines"] }, answer: 3 }
+    tags: ["unreviewed"]

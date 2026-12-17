@@ -1,0 +1,209 @@
+# Popular works of the Italian-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each entry names the English Wikipedia page its briefing and questions are taken from.
+schema: 1
+kind: "recommendations"
+id: "recommendations-it"
+language: "it"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/Life_Is_Beautiful
+  - id: "it-rec-la-vita-e-bella"
+    medium: "film"
+    title: { text: "La vita è bella" }
+    creator: ["it-roberto-benigni"]
+    year: 1997
+    level: "B1"
+    briefing: { en: "A tragicomedy set in Italy before and during the Second World War. A Jewish man falls in love, marries and has a son. When the family is sent to a concentration camp, he tells the boy that it is all a game." }
+    questions:
+      - { id: "q1", prompt: { en: "In which Tuscan city does Guido take a job as a waiter?" }, options: { en: ["Arezzo", "Siena", "Pisa"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Guido tell his son the camp is?" }, options: { en: ["A school", "A game", "A holiday"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What prize does the boy believe he will win?" }, options: { en: ["A bicycle", "A horse", "A tank"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Cinema_Paradiso
+  - id: "it-rec-nuovo-cinema-paradiso"
+    medium: "film"
+    title: { text: "Nuovo Cinema Paradiso" }
+    creator: ["it-giuseppe-tornatore"]
+    year: 1988
+    level: "B1"
+    briefing: { en: "A film about a famous director who returns to his Sicilian home town after the death of Alfredo, the projectionist of his childhood. He remembers the cinema, his first love and the old man's advice." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the priest have cut from the films?" }, options: { en: ["Fights", "Kisses", "Songs"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is Alfredo's job?" }, options: { en: ["Priest", "Baker", "Projectionist"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What happens to Alfredo after the fire?" }, options: { en: ["He goes blind", "He leaves town", "He becomes a priest"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Great_Beauty
+  - id: "it-rec-la-grande-bellezza"
+    medium: "film"
+    title: { text: "La grande bellezza" }
+    creator: ["it-paolo-sorrentino"]
+    year: 2013
+    level: "B2"
+    briefing: { en: "A film about a 65-year-old journalist who moves through the parties and high society of Rome. He wrote one novel in his youth and has not written another since." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the main character?" }, options: { en: ["Jep Gambardella", "Romano", "Alfredo"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the title of the novel he wrote in his youth?" }, options: { en: ["The Great Beauty", "The Human Apparatus", "The Silent Garden"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which shipwreck does he go to cover?" }, options: { en: ["Titanic", "Andrea Doria", "Costa Concordia"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Bicycle_Thieves
+  - id: "it-rec-ladri-di-biciclette"
+    medium: "film"
+    title: { text: "Ladri di biciclette" }
+    creator: ["it-vittorio-de-sica"]
+    year: 1948
+    level: "B1"
+    briefing: { en: "A neorealist film set in Rome after the Second World War. A poor man finally gets a job, but it needs a bicycle, and on his first day the bicycle is stolen. He and his young son search the city for it." }
+    questions:
+      - { id: "q1", prompt: { en: "What does Maria pawn to get the bicycle back?" }, options: { en: ["Bedsheets", "A ring", "A radio"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is Antonio's job?" }, options: { en: ["Waiter", "Putting up advertising bills", "Bus driver"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is the name of Antonio's son?" }, options: { en: ["Mario", "Marco", "Bruno"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Name_of_the_Rose
+  - id: "it-rec-il-nome-della-rosa"
+    medium: "book"
+    title: { text: "Il nome della rosa" }
+    creator: ["it-umberto-eco"]
+    year: 1980
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A historical mystery set in 1327. A friar and his young helper visit a Benedictine abbey in northern Italy, where monks die in strange ways, and they investigate with the help of the abbey's secret library." }
+    questions:
+      - { id: "q1", prompt: { en: "In which year is the story set?" }, options: { en: ["1327", "1492", "1250"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the friar who investigates?" }, options: { en: ["Adso of Melk", "William of Baskerville", "Bernard Gui"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which monk is shown to have poisoned the pages of the forbidden book?" }, options: { en: ["Berengar", "Severinus", "Jorge"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Adventures_of_Pinocchio
+  - id: "it-rec-le-avventure-di-pinocchio"
+    medium: "book"
+    title: { text: "Le avventure di Pinocchio" }
+    creator: ["it-carlo-collodi"]
+    year: 1883
+    level: "A2"
+    script: "latin"
+    briefing: { en: "A children's novel about a wooden puppet who wants to be a real boy. He is carved by a poor woodcarver, but he often misbehaves and gets into trouble." }
+    questions:
+      - { id: "q1", prompt: { en: "Who carves Pinocchio?" }, options: { en: ["Geppetto", "Mangiafuoco", "Mastro Antonio"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What happens to Pinocchio's nose when he lies?" }, options: { en: ["It turns red", "It grows", "It falls off"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What swallows Pinocchio?" }, options: { en: ["A whale", "A shark", "A Terrible Dogfish"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Betrothed_(Manzoni_novel)
+  - id: "it-rec-i-promessi-sposi"
+    medium: "book"
+    title: { text: "I promessi sposi" }
+    creator: ["it-alessandro-manzoni"]
+    year: 1827
+    level: "C1"
+    script: "latin"
+    briefing: { en: "A historical novel set in Lombardy in 1628. A young couple wants to marry, but a local lord stops the wedding, and they are separated by many dangers. Famine and plague make their story harder." }
+    questions:
+      - { id: "q1", prompt: { en: "What are the names of the young couple?" }, options: { en: ["Renzo and Lucia", "Paolo and Francesca", "Romeo and Giulietta"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who has threatened Don Abbondio so that he will not marry the couple?" }, options: { en: ["The Unnamed", "Don Rodrigo", "Fra Cristoforo"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which disease devastates Lombardy in 1630?" }, options: { en: ["Cholera", "Smallpox", "The plague"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/If_This_Is_a_Man
+  - id: "it-rec-se-questo-e-un-uomo"
+    medium: "book"
+    title: { text: "Se questo è un uomo" }
+    creator: ["it-primo-levi"]
+    year: 1947
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A memoir by an Italian Jewish chemist who was deported to Auschwitz in 1944. He describes his time in the camp and how he survived until it was freed." }
+    questions:
+      - { id: "q1", prompt: { en: "In which camp is the author forced to work?" }, options: { en: ["Monowitz", "Dachau", "Mauthausen"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the author's profession?" }, options: { en: ["Doctor", "Chemist", "Teacher"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "On which date is the camp liberated by Soviet troops?" }, options: { en: ["8 May 1945", "1 September 1944", "27 January 1945"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Leopard
+  - id: "it-rec-il-gattopardo"
+    medium: "book"
+    title: { text: "Il Gattopardo" }
+    creator: ["it-giuseppe-tomasi-di-lampedusa"]
+    year: 1958
+    level: "C1"
+    script: "latin"
+    briefing: { en: "A historical novel set in Sicily from 1860, when Garibaldi's forces land on the island. It follows an aristocratic prince as his family's world slowly declines in the new united Italy." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose forces land in Sicily in May 1860?" }, options: { en: ["Napoleon's", "Garibaldi's Redshirts", "The Bourbon king's"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the name of the prince?" }, options: { en: ["Tancredi", "Calogero", "Fabrizio"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What is the name of the Prince's dog?" }, options: { en: ["Bendicò", "Rex", "Falco"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Nel_blu_dipinto_di_blu
+  - id: "it-rec-nel-blu-dipinto-di-blu"
+    medium: "song"
+    title: { text: "Nel blu dipinto di blu" }
+    creator: ["it-domenico-modugno"]
+    year: 1958
+    level: "A2"
+    briefing: { en: "A famous Italian song, also known as Volare, about the dreamlike feeling of flying with a lover. It won the Sanremo Music Festival in 1958 and became a hit around the world." }
+    questions:
+      - { id: "q1", prompt: { en: "Which festival did the song win in 1958?" }, options: { en: ["Sanremo", "Eurovision", "Venice"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which painter's works inspired the song's imagery?" }, options: { en: ["Picasso", "Marc Chagall", "Dalí"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How many weeks did it top the US Billboard Hot 100?" }, options: { en: ["One", "Three", "Five"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Corto_Maltese
+  - id: "it-rec-corto-maltese"
+    medium: "comic"
+    title: { text: "Corto Maltese" }
+    creator: ["it-hugo-pratt"]
+    year: 1967
+    level: "B2"
+    briefing: { en: "An adventure comic about a sea captain who lives in the first decades of the twentieth century. He is calm and tolerant, and he meets real people from history. The first story is about smugglers and pirates in the Pacific." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city was Corto Maltese born?" }, options: { en: ["Valletta", "Naples", "Genoa"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is Corto Maltese's job?" }, options: { en: ["Doctor", "Sea captain", "Soldier"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which Italian magazine did the first story appear?" }, options: { en: ["Topolino", "Il Corriere", "Sergeant Kirk"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Dylan_Dog
+  - id: "it-rec-dylan-dog"
+    medium: "comic"
+    title: { text: "Dylan Dog" }
+    creator: ["it-tiziano-sclavi"]
+    year: 1986
+    level: "B1"
+    briefing: { en: "A horror comic about a penniless investigator of the paranormal who lives in London. He faces ghosts, vampires and criminals, and he is helped by an assistant who looks like Groucho Marx." }
+    questions:
+      - { id: "q1", prompt: { en: "At which address does Dylan Dog live?" }, options: { en: ["7 Craven Road", "221B Baker Street", "10 Downing Street"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of his assistant?" }, options: { en: ["Bloch", "Groucho", "Watson"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which instrument does Dylan Dog play?" }, options: { en: ["Guitar", "Violin", "Clarinet"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Tear_Along_the_Dotted_Line
+  - id: "it-rec-strappare-lungo-i-bordi"
+    medium: "series"
+    title: { text: "Strappare lungo i bordi" }
+    creator: ["it-zerocalcare"]
+    year: 2021
+    level: "B1"
+    briefing: { en: "An animated comedy-drama in six episodes about a shy cartoonist from Rome who travels with two friends to a city in Piedmont. His conscience appears to him as a giant armadillo, and the trip has a sad reason." }
+    questions:
+      - { id: "q1", prompt: { en: "To which city do the friends travel?" }, options: { en: ["Biella", "Turin", "Milan"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which giant animal appears to the cartoonist as his conscience?" }, options: { en: ["An elephant", "An armadillo", "A bear"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How many episodes does the series have?" }, options: { en: ["Twelve", "Eight", "Six"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Six_Characters_in_Search_of_an_Author
+  - id: "it-rec-sei-personaggi-in-cerca-d-autore"
+    medium: "play"
+    title: { text: "Sei personaggi in cerca d'autore" }
+    creator: ["it-luigi-pirandello"]
+    year: 1921
+    level: "C1"
+    briefing: { en: "A play in which six unfinished characters interrupt a theatre rehearsal and ask for their story to be staged. The director agrees to listen, and the line between real life and theatre becomes unclear." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city was the play first performed?" }, options: { en: ["Rome", "Florence", "Milan"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How many characters interrupt the rehearsal?" }, options: { en: ["Three", "Six", "Nine"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What happens to the Child at the end?" }, options: { en: ["She leaves with her mother", "She goes on stage", "She drowns in a fountain"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Inspector_Montalbano_(TV_series)
+  - id: "it-rec-il-commissario-montalbano"
+    medium: "series"
+    title: { text: "Il commissario Montalbano" }
+    creator: ["it-andrea-camilleri"]
+    year: 1999
+    level: "B1"
+    briefing: { en: "A crime series about a police chief in a fictional town in Sicily. He solves cases with his intelligence and his team. It is based on the novels by Andrea Camilleri and was first shown on RAI." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the fictional town in Sicily?" }, options: { en: ["Vigàta", "Palermo", "Taormina"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which actor plays Salvo Montalbano?" }, options: { en: ["Roberto Benigni", "Luca Zingaretti", "Toni Servillo"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which city does Montalbano's partner Livia live?" }, options: { en: ["Rome", "Naples", "Genoa"] }, answer: 3 }
+    tags: ["unreviewed"]

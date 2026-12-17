@@ -1,0 +1,143 @@
+# Popular works of the Dutch-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-nl"
+language: "nl"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "nl-rec-max-havelaar"
+    medium: "book"
+    title: { text: "Max Havelaar" }
+    creator: ["nl-multatuli"]
+    year: 1860
+    level: "C1"
+    script: "latin"
+    wikidata: "Q919067"
+    briefing: { en: "An 1860 novel written under the pen name Multatuli. Its hero, Max Havelaar, tries to fight a corrupt system of government on Java, then a Dutch colony, and the book helped to change Dutch colonial policy." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Multatuli?" }, options: { en: ["The title of the novel", "The pen name of Eduard Douwes Dekker", "A town on Java"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which colony does the novel deal with?" }, options: { en: ["The Dutch East Indies", "Suriname", "South Africa"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is the job of the narrator in the famous opening line?" }, options: { en: ["Tea merchant", "Sugar trader", "Coffee broker"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "nl-rec-het-achterhuis"
+    medium: "book"
+    title: { text: "Het Achterhuis" }
+    creator: ["nl-anne-frank"]
+    year: 1947
+    level: "B2"
+    script: "latin"
+    wikidata: "Q6911"
+    briefing: { en: "The diary kept by Anne Frank while she was in hiding with her family during the Nazi occupation of the Netherlands. It was first published in Amsterdam in 1947 under this Dutch title and is known in English as The Diary of a Young Girl." }
+    questions:
+      - { id: "q1", prompt: { en: "How long did the family stay in hiding?" }, options: { en: ["One year", "Two years", "Five years"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who was the only member of the family to survive the war?" }, options: { en: ["Her sister Margot", "Her father Otto", "Her friend Miep"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Under which Dutch title was the diary first published?" }, options: { en: ["Het Achterhuis", "Dagboek van een jong meisje", "Brieven uit Amsterdam"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "nl-rec-het-diner"
+    medium: "book"
+    title: { text: "Het Diner" }
+    creator: ["nl-herman-koch"]
+    year: 2009
+    level: "B2"
+    script: "latin"
+    wikidata: "Q2692453"
+    briefing: { en: "A novel about two couples who meet for dinner in a fancy restaurant in Amsterdam to decide what to do about a crime committed by their teenage sons. The story is narrated by Paul Lohman, and each part is named after a course of the meal." }
+    questions:
+      - { id: "q1", prompt: { en: "What was the narrator, Paul Lohman, before?" }, options: { en: ["A doctor", "A history teacher", "A politician"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the elder brother Serge?" }, options: { en: ["A prominent politician", "A restaurant owner", "A policeman"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What do the two couples meet to discuss?" }, options: { en: ["A family holiday", "A house for sale", "How to handle a crime of their sons"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "nl-rec-de-ontdekking-van-de-hemel"
+    medium: "book"
+    title: { text: "De ontdekking van de hemel" }
+    creator: ["nl-harry-mulisch"]
+    year: 1992
+    level: "C1"
+    script: "latin"
+    wikidata: "Q1212173"
+    briefing: { en: "A novel in which an angel-like being arranges events so that a child is born who will return the stone tablets with the Ten Commandments to Heaven. Readers of a newspaper voted it the best Dutch-language book in 2007." }
+    questions:
+      - { id: "q1", prompt: { en: "What must the child bring back to Heaven?" }, options: { en: ["A golden key", "The stone tablets of the Ten Commandments", "A holy book"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the name of the child?" }, options: { en: ["Quinten", "Max", "Onno"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Readers of which newspaper voted it the best Dutch-language book in 2007?" }, options: { en: ["De Volkskrant", "Het Parool", "NRC Handelsblad"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "nl-rec-karakter"
+    medium: "film"
+    title: { text: "Karakter" }
+    creator: ["nl-mike-van-diem"]
+    year: 1997
+    level: "B2"
+    wikidata: "Q928545"
+    briefing: { en: "A historical drama set in Rotterdam in the 1930s. A feared bailiff is found dead and an ambitious young lawyer, who is secretly his son, is the main suspect. The film is based on a 1938 novel and won an Academy Award." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city does the story take place?" }, options: { en: ["Amsterdam", "Rotterdam", "Utrecht"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who is found dead at the start?" }, options: { en: ["The lawyer Katadreuffe", "A police officer", "The bailiff Dreverhaven"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which Academy Award did the film win?" }, options: { en: ["Best Foreign Language Film", "Best Director", "Best Original Screenplay"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "nl-rec-turks-fruit"
+    medium: "film"
+    title: { text: "Turks fruit" }
+    creator: ["nl-paul-verhoeven"]
+    year: 1973
+    level: "B2"
+    wikidata: "Q166960"
+    briefing: { en: "A Dutch romantic drama about the love story of a sculptor and a young woman. It is based on a 1969 novel and was the most successful film in the history of Dutch cinema. It is meant for adults." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Eric Vonk's work?" }, options: { en: ["Sculptor", "Architect", "Teacher"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Whose 1969 novel is the film based on?" }, options: { en: ["Harry Mulisch", "Jan Wolkers", "Herman Koch"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which prize was the film nominated for in 1973?" }, options: { en: ["The Palme d'Or", "A BAFTA", "An Academy Award"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "nl-rec-zwartboek"
+    medium: "film"
+    title: { text: "Zwartboek" }
+    creator: ["nl-paul-verhoeven"]
+    year: 2006
+    level: "B2"
+    wikidata: "Q163549"
+    briefing: { en: "A war thriller set in the occupied Netherlands in 1944. A young Jewish woman becomes a spy for the resistance. It was the most expensive Dutch film ever made, and in 2008 the Dutch public voted it the best Dutch film ever." }
+    questions:
+      - { id: "q1", prompt: { en: "What alias does Rachel Stein use?" }, options: { en: ["Ellis de Vries", "Anne de Boer", "Rachel Smaal"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which city is the resistance group based?" }, options: { en: ["Rotterdam", "Groningen", "The Hague"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Who directed the film?" }, options: { en: ["Mike van Diem", "Paul Verhoeven", "George Sluizer"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "nl-rec-spoorloos"
+    medium: "film"
+    title: { text: "Spoorloos" }
+    creator: ["nl-george-sluizer"]
+    year: 1988
+    level: "B2"
+    wikidata: "Q1895379"
+    briefing: { en: "A psychological thriller about a man who searches for years for his girlfriend after she disappears from a rest area in the French countryside. The screenplay was adapted from a 1984 novella by Tim Krabb\u00e9." }
+    questions:
+      - { id: "q1", prompt: { en: "Where does the girlfriend disappear?" }, options: { en: ["From a rest area in the French countryside", "From a train in Belgium", "From a beach in Spain"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who wrote the 1984 novella the film is adapted from?" }, options: { en: ["Jan Wolkers", "Tim Krabb\u00e9", "Harry Mulisch"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which French city was the film mostly shot in?" }, options: { en: ["Lyon", "Paris", "N\u00eemes"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "nl-rec-alles-is-liefde"
+    medium: "film"
+    title: { text: "Alles is liefde" }
+    creator: ["nl-joram-lursen"]
+    year: 2007
+    level: "B1"
+    wikidata: "Q2713426"
+    briefing: { en: "A romantic comedy set around the Sinterklaas holiday. Several stories of love and marriage cross, after the actor who plays Sinterklaas dies and a mysterious new Sinterklaas takes his place." }
+    questions:
+      - { id: "q1", prompt: { en: "Which holiday figure does the film centre on?" }, options: { en: ["Sinterklaas", "Santa Claus", "Koning Willem"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is Kees's job?" }, options: { en: ["Teacher", "Undertaker", "Swimming instructor"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What kind of film is it?" }, options: { en: ["A horror film", "A war drama", "A romantic comedy"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "nl-rec-suske-en-wiske"
+    medium: "comic"
+    title: { text: "Suske en Wiske" }
+    creator: ["nl-willy-vandersteen"]
+    year: 1945
+    level: "A2"
+    wikidata: "Q1240821"
+    briefing: { en: "A long-running comic series about two children, Suske and Wiske, and their friends. The stories mix comedy, fantasy and science fiction, such as talking animals and time travel, and new albums are still published." }
+    questions:
+      - { id: "q1", prompt: { en: "Who created the series?" }, options: { en: ["Willy Vandersteen", "Marc Sleen", "Herg\u00e9"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it first published?" }, options: { en: ["1925", "1960", "1945"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which drawing style did the strip adopt when it appeared in Herg\u00e9's magazine Tintin?" }, options: { en: ["Ligne claire", "Manga", "Pop art"] }, answer: 1 }
+    tags: ["unreviewed"]

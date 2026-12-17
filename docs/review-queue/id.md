@@ -45,3 +45,4 @@ Facets a deck builder doubts, for an Indonesian reviewer. See [README](README.md
 | course-wide | id-grammar-word-order | example | noun-adjective cells (ibu baik, kakak pintar, adik malas, nama baru, air panas) and the -nya forms kakaknya and adiknya: natural? | ID-wave1 | 2026-12-01 |
 | course-wide | id-grammar-negation | example | bukan with dokter and guru, belum against sudah, Jangan pergi sekarang | ID-wave1 | 2026-12-01 |
 | course-wide | id-grammar-questions | example | Itu siapa? vs Siapa itu?; Rumah mana yang besar?; Anak kamu berapa? (id-0606); Bisakah kamu bicara bahasa Inggris? (id-0612); kenapa vs mengapa register | ID-wave1 | 2026-12-01 |
+| course-wide | recommendations | meaning | Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
