@@ -1,0 +1,65 @@
+# The six Cantonese tones on one syllable, with a Wiktionary character for each tone.
+schema: 1
+id: "yue-grammar-tones"
+part: "core"
+kind: "grammar"
+language: { code: "yue", iso639_3: "yue", name: "Cantonese", script: "han_traditional", tts: "yue-HK", icon: "粵" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["tone1", "tone2", "tone3", "tone4", "tone5", "tone6"]
+  entries:
+    - lemma: "ji"
+      key: "sji"
+      forms:
+        "tone1": "e"
+        "tone2": "椅"
+        "tone3": "意"
+        "tone4": "而"
+        "tone5": "以"
+        "tone6": "義"
+    - lemma: "jan"
+      key: "sjan"
+      forms:
+        "tone1": "因"
+        "tone2": "忍"
+        "tone3": "印"
+        "tone4": "人"
+        "tone5": "引"
+        "tone6": "孕"
+    - lemma: "si"
+      key: "ssi"
+      forms:
+        "tone1": "斯"
+        "tone2": "史"
+        "tone3": "試"
+        "tone4": "時"
+        "tone5": "市"
+        "tone6": "事"
+    - lemma: "hau"
+      key: "shau"
+      forms:
+        "tone1": "吽"
+        "tone2": "口"
+        "tone3": "吼"
+        "tone4": "喉"
+        "tone5": "厚"
+        "tone6": "後"
+    - lemma: "jau"
+      key: "sjau"
+      forms:
+        "tone1": "優"
+        "tone2": "朽"
+        "tone3": "幼"
+        "tone4": "由"
+        "tone5": "友"
+        "tone6": "又"
+    - lemma: "seoi"
+      key: "sseoi"
+      forms:
+        "tone1": "需"
+        "tone2": "水"
+        "tone3": "歲"
+        "tone4": "垂"
+        "tone5": "緒"
+        "tone6": "瑞"

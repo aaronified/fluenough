@@ -1,0 +1,19 @@
+schema: 1
+id: "yue-en-grammar-radicals"
+kind: "layer"
+core: "yue-grammar-radicals"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Radicals"
+description: "Kangxi radicals with their Cantonese readings from Wiktionary. Not yet checked by a Cantonese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Radicals"
+  slot_name: "part"
+  slots:
+    "character": "the character"
+    "jyutping": "its Jyutping reading"
+  entries:
+    "u4ea0": "couvercle."
+    "u5b80": "Kangxi radical #40."
+    "u26612": "bamboo writing brush."

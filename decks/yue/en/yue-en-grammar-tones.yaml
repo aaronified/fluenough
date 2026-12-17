@@ -1,0 +1,26 @@
+schema: 1
+id: "yue-en-grammar-tones"
+kind: "layer"
+core: "yue-grammar-tones"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Tones"
+description: "The six Cantonese tones on one syllable, with a Wiktionary character for each tone. Not yet checked by a Cantonese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Tones"
+  slot_name: "tone"
+  slots:
+    "tone1": "tone 1"
+    "tone2": "tone 2"
+    "tone3": "tone 3"
+    "tone4": "tone 4"
+    "tone5": "tone 5"
+    "tone6": "tone 6"
+  entries:
+    "sji": "The syllable ji said on each of the six tones; each character is a different word."
+    "sjan": "The syllable jan said on each of the six tones; each character is a different word."
+    "ssi": "The syllable si said on each of the six tones; each character is a different word."
+    "shau": "The syllable hau said on each of the six tones; each character is a different word."
+    "sjau": "The syllable jau said on each of the six tones; each character is a different word."
+    "sseoi": "The syllable seoi said on each of the six tones; each character is a different word."
