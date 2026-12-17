@@ -1,0 +1,128 @@
+schema: 1
+id: "id-grammar-subordinate-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA). Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org) where a row gives one, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "yang"
+      key: "yang"
+      ipa: "jaŋ"
+      forms:
+        "marker": "yang"
+        "example": "Gadis yang berdiri di sana adalah Mary."
+      ipas:
+        "marker": "jaŋ"
+        "example": "ˈɡadis jaŋ bərˈdiri di ˈsana ˈadalah marj"
+    - lemma: "karena"
+      key: "karena"
+      ipa: "karəˈna"
+      forms:
+        "marker": "karena"
+        "example": "Saya lapar karena saya tidak sarapan."
+      ipas:
+        "marker": "karəˈna"
+        "example": "ˈsaja ˈlapar karəˈna ˈsaja ˈtidak saˈrapan"
+    - lemma: "ketika"
+      key: "ketika"
+      ipa: "kəˈtika"
+      forms:
+        "marker": "ketika"
+        "example": "Saya senang ketika saya membaca."
+      ipas:
+        "marker": "kəˈtika"
+        "example": "ˈsaja səˈnaŋ kəˈtika ˈsaja məmˈbatʃa"
+    - lemma: "jika"
+      key: "jika"
+      ipa: "ˈdʒika"
+      forms:
+        "marker": "jika"
+        "example": "Jika kamu membantu saya, saya akan mencoba lagi."
+      ipas:
+        "marker": "ˈdʒika"
+        "example": "ˈdʒika ˈkamu məmˈbantu ˈsaja ˈsaja ˈakan mənˈtʃoba ˈlaɡi"
+    - lemma: "kalau"
+      key: "kalau"
+      ipa: "ˈkalau"
+      forms:
+        "marker": "kalau"
+        "example": "Lakukan caramu sendiri kalau kamu tidak menyukai caraku."
+      ipas:
+        "marker": "ˈkalau"
+        "example": "laˈkukan ˈtʃaramu sənˈdiri ˈkalau ˈkamu ˈtidak məˈɲukai ˈtʃaraku"
+    - lemma: "agar"
+      key: "agar"
+      ipa: "ˈaɡar"
+      forms:
+        "marker": "agar"
+        "example": "Dia menyimpannya agar bisa digunakan nanti."
+      ipas:
+        "marker": "ˈaɡar"
+        "example": "ˈdia məˈɲimpanɲa ˈaɡar ˈbisa diɡuˈnakan ˈnanti"
+    - lemma: "meskipun"
+      key: "meskipun"
+      ipa: "məsˈkipun"
+      forms:
+        "marker": "meskipun"
+        "example": "Meskipun sedang turun hujan, dia akan tetap bermain golf."
+      ipas:
+        "marker": "məsˈkipun"
+        "example": "məsˈkipun səˈdaŋ ˈturun ˈhudʒan ˈdia ˈakan təˈtap bərˈmain ɡolf"
+    - lemma: "sebelum"
+      key: "sebelum"
+      ipa: "səbəˈlum"
+      forms:
+        "marker": "sebelum"
+        "example": "Temukan Tom sebelum ia menyakiti seseorang."
+      ipas:
+        "marker": "səbəˈlum"
+        "example": "təˈmukan tom səbəˈlum ˈia məɲaˈkiti səsəˈoraŋ"
+    - lemma: "setelah"
+      key: "setelah"
+      ipa: "səˈtəlah"
+      forms:
+        "marker": "setelah"
+        "example": "Saya akan membaca koran setelah makan."
+      ipas:
+        "marker": "səˈtəlah"
+        "example": "ˈsaja ˈakan məmˈbatʃa ˈkoran səˈtəlah ˈmakan"
+    - lemma: "sampai"
+      key: "sampai"
+      ipa: "ˈsampai"
+      forms:
+        "marker": "sampai"
+        "example": "Saya akan menunggu di sini sampai dia datang."
+      ipas:
+        "marker": "ˈsampai"
+        "example": "ˈsaja ˈakan məˈnuŋɡu di ˈsini ˈsampai ˈdia ˈdataŋ"
+    - lemma: "sambil"
+      key: "sambil"
+      ipa: "ˈsambil"
+      forms:
+        "marker": "sambil"
+        "example": "Tom berdiri di sana sambil melihat semua orang makan."
+      ipas:
+        "marker": "ˈsambil"
+        "example": "tom bərˈdiri di ˈsana ˈsambil məˈlihat səˈmua ˈoraŋ ˈmakan"
+    - lemma: "bahwa"
+      key: "bahwa"
+      ipa: "ˈbahwa"
+      forms:
+        "marker": "bahwa"
+        "example": "Aku tahu bahwa kau masih memikirkanku."
+      ipas:
+        "marker": "ˈbahwa"
+        "example": "ˈaku ˈtahu ˈbahwa ˈkau ˈmasih məmiˈkirkanku"
+    - lemma: "sehingga"
+      key: "sehingga"
+      ipa: "səˈhiŋɡa"
+      forms:
+        "marker": "sehingga"
+        "example": "Cuaca hari ini sangat dingin sehingga membuat kami menggeletuk."
+      ipas:
+        "marker": "səˈhiŋɡa"
+        "example": "tʃuˈatʃa ˈhari ˈini ˈsaŋat ˈdiŋin səˈhiŋɡa məmˈbuat ˈkami məŋɡələˈtuk"

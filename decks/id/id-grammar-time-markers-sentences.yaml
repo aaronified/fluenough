@@ -1,0 +1,129 @@
+schema: 1
+id: "id-grammar-time-markers-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+source: "Indonesian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Indonesian sentence ids #774983, #3253725, #2696559, #751292, #1046614, #751324, #366000, #1106244, #3478404, #1212254, #778150, #12105220; English sentence ids #12110715, #35310, #1028720, #309748, #247850, #32919, #249415, #1105707, #3476691, #1216170, #19145, #12105088. Grammar statements in the notes: English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "id-9040"
+    target: "Bill sudah berhenti merokok."
+    ipa: "bill ˈsudah bərhənˈti məˈrokok"
+    phonetic: "[bɪll ˈsudah bərhənˈti məˈrokɔʔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/774983" }
+    bases: [{ word: "Bill", base: "Bill" }, { word: "sudah", base: "sudah" }, { word: "berhenti", base: "henti" }, { word: "merokok", base: "rokok" }]
+  - id: "id-9041"
+    target: "Bisnya belum datang."
+    ipa: "ˈbisɲa bəˈlum ˈdataŋ"
+    phonetic: "[ˈbisɲa bəˈlum ˈdataŋ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3253725" }
+    bases: [{ word: "Bisnya", base: "bis" }, { word: "belum", base: "belum" }, { word: "datang", base: "datang" }]
+  - id: "id-9042"
+    target: "Tom belum pernah melihat Mary menari."
+    ipa: "tom bəˈlum pərˈnah məˈlihat marj məˈnari"
+    phonetic: "[tɔm bəˈlum pərˈnah məˈlihat̚ marj məˈnari]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2696559" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "belum", base: "belum" }, { word: "pernah", base: "pernah" }, { word: "melihat", base: "lihat" }, { word: "Mary", base: "Mary" }, { word: "menari", base: "tari" }]
+  - id: "id-9043"
+    target: "Ibunya sedang menulis surat."
+    ipa: "ˈibuɲa səˈdaŋ məˈnulis ˈsurat"
+    phonetic: "[ˈibuɲa səˈdaŋ məˈnulɪs ˈsurat̚]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/751292" }
+    bases: [{ word: "Ibunya", base: "ibu" }, { word: "sedang", base: "sedang" }, { word: "menulis", base: "tulis" }, { word: "surat", base: "surat" }]
+  - id: "id-9044"
+    target: "Kami akan bersepeda ke danau besok."
+    ipa: "ˈkami ˈakan bərsəpəˈda kə ˈdanau bəˈsok"
+    phonetic: "[ˈkami ˈakan bərsəpəˈda kə ˈdanau bəˈsɔʔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1046614" }
+    bases: [{ word: "Kami", base: "kami" }, { word: "akan", base: "akan" }, { word: "bersepeda", base: "sepeda" }, { word: "ke", base: "ke" }, { word: "danau", base: "danau" }, { word: "besok", base: "besok" }]
+  - id: "id-9045"
+    target: "Mike tidak ikut berlatih kemarin"
+    ipa: "ˈmikə ˈtidak ˈikut bərˈlatih kəˈmarin"
+    phonetic: "[ˈmikə ˈtidaʔ ˈikʊt̚ bərˈlatɪh kəˈmarɪn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/751324" }
+    bases: [{ word: "Mike", base: "Mike" }, { word: "tidak", base: "tidak" }, { word: "ikut", base: "ikut" }, { word: "berlatih", base: "latih" }, { word: "kemarin", base: "kemarin" }]
+  - id: "id-9046"
+    target: "Kami berangkat besok siang."
+    ipa: "ˈkami bəˈraŋkat bəˈsok ˈsiaŋ"
+    phonetic: "[ˈkami bəˈraŋkat̚ bəˈsɔʔ ˈsiaŋ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/366000" }
+    bases: [{ word: "Kami", base: "kami" }, { word: "berangkat", base: "angkat" }, { word: "besok", base: "besok" }, { word: "siang", base: "siang" }]
+  - id: "id-9047"
+    target: "Dia tadi bilang begitu?"
+    ipa: "ˈdia ˈtadi ˈbilaŋ bəˈɡitu"
+    phonetic: "[ˈdia ˈtadi ˈbilaŋ bəˈɡitu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1106244" }
+    bases: [{ word: "Dia", base: "dia" }, { word: "tadi", base: "tadi" }, { word: "bilang", base: "bilang" }, { word: "begitu", base: "begitu" }]
+  - id: "id-9048"
+    target: "Tom mungkin akan berubah pikiran nanti."
+    ipa: "tom ˈmuŋkin ˈakan bəˈrubah piˈkiran ˈnanti"
+    phonetic: "[tɔm ˈmuŋkɪn ˈakan bəˈrubah piˈkiran ˈnanti]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3478404" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "mungkin", base: "mungkin" }, { word: "akan", base: "akan" }, { word: "berubah", base: "ubah" }, { word: "pikiran", base: "pikiran" }, { word: "nanti", base: "nanti" }]
+  - id: "id-9049"
+    target: "Saya masih pelajar saat itu."
+    ipa: "ˈsaja ˈmasih pəˈladʒar ˈsaat ˈitu"
+    phonetic: "[ˈsaja ˈmasɪh pəˈladʒar ˈsaat̚ ˈitu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1212254" }
+    bases: [{ word: "Saya", base: "saya" }, { word: "masih", base: "masih" }, { word: "pelajar", base: "ajar" }, { word: "saat", base: "saat" }, { word: "itu", base: "itu" }]
+  - id: "id-9050"
+    target: "Dinosaurus sekarang sudah punah."
+    ipa: "dinosaˈurus səˈkaraŋ ˈsudah ˈpunah"
+    phonetic: "[dinosaˈurʊs səˈkaraŋ ˈsudah ˈpunah]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/778150" }
+    bases: [{ word: "Dinosaurus", base: "dinosaurus" }, { word: "sekarang", base: "sekarang" }, { word: "sudah", base: "sudah" }, { word: "punah", base: "punah" }]
+  - id: "id-9051"
+    target: "Lusa adalah hari ulang tahunku."
+    ipa: "ˈlusa ˈadalah ˈhari ˈulaŋ ˈtahunku"
+    phonetic: "[ˈlusa ˈadalah ˈhari ˈulaŋ ˈtahunku]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12105220" }
+    bases: [{ word: "Lusa", base: "lusa" }, { word: "adalah", base: "adalah" }, { word: "hari", base: "hari" }, { word: "ulang", base: "ulang tahun" }, { word: "tahunku", base: "tahun" }]

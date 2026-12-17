@@ -1,0 +1,119 @@
+schema: 1
+id: "id-grammar-time-markers"
+part: "core"
+kind: "grammar"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA). Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org) where a row gives one, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "sudah"
+      key: "sudah"
+      ipa: "ˈsudah"
+      forms:
+        "marker": "sudah"
+        "example": "Sudah berapa lama menunggu bus?"
+      ipas:
+        "marker": "ˈsudah"
+        "example": "ˈsudah bəˈrapa ˈlama məˈnuŋɡu bus"
+    - lemma: "belum"
+      key: "belum"
+      ipa: "bəˈlum"
+      forms:
+        "marker": "belum"
+        "example": "Mary belum mulai."
+      ipas:
+        "marker": "bəˈlum"
+        "example": "marj bəˈlum ˈmulai"
+    - lemma: "sedang"
+      key: "sedang"
+      ipa: "səˈdaŋ"
+      forms:
+        "marker": "sedang"
+        "example": "Saya sedang makan sebuah apel."
+      ipas:
+        "marker": "səˈdaŋ"
+        "example": "ˈsaja səˈdaŋ ˈmakan səˈbuah ˈapəl"
+    - lemma: "akan"
+      key: "akan"
+      ipa: "ˈakan"
+      forms:
+        "marker": "akan"
+        "example": "Saya akan bermain tenis."
+      ipas:
+        "marker": "ˈakan"
+        "example": "ˈsaja ˈakan bərˈmain təˈnis"
+    - lemma: "baru"
+      key: "baru"
+      ipa: "ˈbaru"
+      forms:
+        "marker": "baru"
+        "example": "Saya baru selesai membaca buku itu."
+      ipas:
+        "marker": "ˈbaru"
+        "example": "ˈsaja ˈbaru sələˈsai məmˈbatʃa ˈbuku ˈitu"
+    - lemma: "masih"
+      key: "masih"
+      ipa: "ˈmasih"
+      forms:
+        "marker": "masih"
+        "example": "Kamu masih muda."
+      ipas:
+        "marker": "ˈmasih"
+        "example": "ˈkamu ˈmasih ˈmuda"
+    - lemma: "tadi"
+      key: "tadi"
+      ipa: "ˈtadi"
+      forms:
+        "marker": "tadi"
+        "example": "Dia tiba di sini tadi malam."
+      ipas:
+        "marker": "ˈtadi"
+        "example": "ˈdia ˈtiba di ˈsini ˈtadi ˈmalam"
+    - lemma: "nanti"
+      key: "nanti"
+      ipa: "ˈnanti"
+      forms:
+        "marker": "nanti"
+        "example": "Saya hubungi lagi nanti."
+      ipas:
+        "marker": "ˈnanti"
+        "example": "ˈsaja huˈbuŋi ˈlaɡi ˈnanti"
+    - lemma: "kemarin"
+      key: "kemarin"
+      ipa: "kəˈmarin"
+      forms:
+        "marker": "kemarin"
+        "example": "Dia meninggal kemarin."
+      ipas:
+        "marker": "kəˈmarin"
+        "example": "ˈdia məˈniŋɡal kəˈmarin"
+    - lemma: "besok"
+      key: "besok"
+      ipa: "bəˈsok"
+      forms:
+        "marker": "besok"
+        "example": "Besok dia berulang tahun."
+      ipas:
+        "marker": "bəˈsok"
+        "example": "bəˈsok ˈdia bəˈrulaŋ ˈtahun"
+    - lemma: "lusa"
+      key: "lusa"
+      ipa: "ˈlusa"
+      forms:
+        "marker": "lusa"
+        "example": "Lusa hari Selasa."
+      ipas:
+        "marker": "ˈlusa"
+        "example": "ˈlusa ˈhari səˈlasa"
+    - lemma: "sekarang"
+      key: "sekarang"
+      ipa: "səˈkaraŋ"
+      forms:
+        "marker": "sekarang"
+        "example": "Saya sedang belajar Bahasa Inggris sekarang."
+      ipas:
+        "marker": "səˈkaraŋ"
+        "example": "ˈsaja səˈdaŋ bəˈladʒar baˈhasa ˈiŋɡris səˈkaraŋ"

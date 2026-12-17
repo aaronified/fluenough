@@ -1,0 +1,27 @@
+schema: 1
+id: "id-en-grammar-imperative"
+kind: "layer"
+core: "id-grammar-imperative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Commands and requests"
+description: "Ten ways to give a command or make a request in Indonesian (the bare verb, jangan, -lah, janganlah, tolong, silakan, ayo, mari, -kan, -i), each with a real Tatoeba sentence. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Commands and requests"
+  slot_name: "marker"
+  slots:
+    "marker": "the word or ending"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "bare": "the plain verb alone, with no prefix and no marker, is the everyday command: Tutup pintu itu! (the verb is tutup, to close; Wikipedia, Malay grammar, Negation, writes Jangan tinggalkan saya with the same bare verb). Example from Tatoeba: Close that door! (sentence 331436, translation 4695243)."
+    "jangan": "jangan is the negative command: it expresses that something is forbidden or should not happen, don't! (Wiktionary, jangan; Wikipedia, Malay grammar, Negation). Example from Tatoeba: Don't go. (sentence 2763947, translation 773587)."
+    "lah": "-lah is an enclitic for verbs and adverbs that indicates the jussive, the imperative (Wiktionary, -lah); it can also stand for emphasis. Example from Tatoeba: Hurry! (sentence 1121100, translation 1182334)."
+    "janganlah": "jangan with -lah (Wiktionary, -lah); the Tatoeba sentence translates it as the plain don't. Example from Tatoeba: Don't cry. (sentence 1021762, translation 953247)."
+    "tolong": "tolong introduces a request: please (Wiktionary, tolong, adverb); it is also the verb to help. Example from Tatoeba: Turn on the light, please. (sentence 3253717, translation 38817)."
+    "silakan": "silakan is please when offering, as in Silakan duduk (Wiktionary, silakan); the spelling silahkan is nonstandard. Example from Tatoeba: Please have a seat. (sentence 3864925, translation 38572)."
+    "ayo": "ayo is come on! and let us (Wiktionary, ayo). Example from Tatoeba: Let's have lunch! (sentence 751379, translation 277577)."
+    "mari": "mari is let, let's (Wiktionary, mari: Mari kita coba). Example from Tatoeba: Let's cross here. (sentence 1372426, translation 61576)."
+    "kan": "the imperative of a verb that takes -kan keeps the suffix and has no meng-: Berikan, give (Wiktionary, -kan: transitive imperative verbs such as Belikan aku sebatang pensil!). Example from Tatoeba: Give it to me. (sentence 2762853, translation 1241198)."
+    "i": "the imperative of a verb that takes -i keeps the suffix and has no meng-: dekati, go near (Wiktionary, -i: Hormati orang tua!). Example from Tatoeba: Don't go near the dog. (sentence 929109, translation 48288)."
+  notes: "A plain command is the bare verb: Tutup pintu itu! Jangan (do not!) negates an imperative or advises against an action: Jangan tinggalkan saya di sini! (Wikipedia, Malay grammar, Negation). The enclitic -lah on a verb or adverb marks the jussive, the imperative (Wiktionary, -lah). tolong before a verb is please, introducing a request; silakan is please when offering; ayo is come on and let us, and mari is let's (Wiktionary entries). Verbs that take the suffix -kan or -i keep it in the imperative (Berikan padaku; Jangan dekati anjing itu) without the meng- of the statement form (Wiktionary, -kan and -i list these as transitive imperatives). Sources: Wikipedia, Malay grammar; English Wiktionary entries jangan, -lah, tolong, silakan, ayo, mari, -kan, -i; Tatoeba (CC BY 2.0 FR)."

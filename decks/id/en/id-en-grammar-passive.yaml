@@ -1,0 +1,29 @@
+schema: 1
+id: "id-en-grammar-passive"
+kind: "layer"
+core: "id-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive with di- and the ter- forms"
+description: "Ten verbs in their meng- (active), di- (passive) and ter- forms, from English Wiktionary. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The passive with di- and the ter- forms"
+  slot_name: "verb"
+  slots:
+    "root": "the root"
+    "active": "the meng- form: the actor does it"
+    "passive": "the di- form: the thing is acted on"
+    "ter": "the ter- form: accidental, possible or finished"
+  entries:
+    "makan": "makan, to eat: memakan is the actor's form, dimakan the passive (patient focus), termakan the ter- form: accidentally eaten; can be eaten (Wiktionary entries)."
+    "baca": "baca, to read: membaca is the actor's form, dibaca the passive (patient focus), terbaca the ter- form: readable; having been read (Wiktionary entries)."
+    "tulis": "tulis, to write: menulis is the actor's form, ditulis the passive (patient focus), tertulis the ter- form: written (Wiktionary entries)."
+    "lihat": "lihat, to see: melihat is the actor's form, dilihat the passive (patient focus), terlihat the ter- form: visible; to seem (Wiktionary entries)."
+    "bangun": "bangun, to build; to wake up: membangun is the actor's form, dibangun the passive (patient focus), terbangun the ter- form: woken up, involuntary (Wiktionary entries)."
+    "dengar": "dengar, to hear: mendengar is the actor's form, didengar the passive (patient focus), terdengar the ter- form: can be heard; to sound (Wiktionary entries)."
+    "buka": "buka, to open: membuka is the actor's form, dibuka the passive (patient focus), terbuka the ter- form: open (Wiktionary entries)."
+    "tutup": "tutup, to close: menutup is the actor's form, ditutup the passive (patient focus), tertutup the ter- form: closed (Wiktionary entries)."
+    "lukis": "lukis, to paint: melukis is the actor's form, dilukis the passive (patient focus), terlukis the ter- form: having been painted (Wiktionary entries)."
+    "kenal": "kenal, to know, to be acquainted: mengenal is the actor's form, dikenal the passive (patient focus), terkenal the ter- form: famous, well-known (Wiktionary entries)."
+  notes: "The prefix meng- is agent focus (often called the active voice, order actor, verb, object) and di- is patient focus (often called the passive, order object, verb, actor) (Wikipedia, Malay grammar, Verbs; Wiktionary, di-: used to form the passive voice or patient focus on a verb). The di- order, object first and actor last, is the basic and most common word order; the actor, after oleh (by), may be left out when it is unknown or unimportant: Rumah ini dibeli lima tahun yang lalu (Wikipedia, Malay grammar, Word order). The choice between the two is one of focus and style. ter- marks involitive actions, those that are involuntary, sudden or accidental, and also a finished or possible action (Wikipedia, Malay grammar; Wiktionary, ter-): terlihat is visible, tertutup is closed. Sources: Wikipedia, Malay grammar; English Wiktionary entries for each form; Tatoeba (CC BY 2.0 FR)."

@@ -1,0 +1,25 @@
+schema: 1
+id: "id-en-grammar-reported-speech"
+kind: "layer"
+core: "id-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech"
+description: "Eight ways to report what someone said, asked or told someone to do (bahwa, no marker, katanya, bertanya apakah, menyuruh untuk, meminta untuk, menyarankan agar, menurut), each with a real Tatoeba sentence. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reported speech"
+  slot_name: "marker"
+  slots:
+    "marker": "the word or pattern"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "bahwa": "bahwa is that, connecting a noun clause: Saya percaya bahwa itu benar, I believe that it is true (Wiktionary, bahwa). Example from Tatoeba: He told me that he would visit Nara next month. (sentence 365968, translation 297730)."
+    "none": "after berkata, to say, the reported clause can follow with no word between: the verb keeps the same form it would have in a direct statement (Wikipedia, Malay grammar: verbs are not marked for tense). Example from Tatoeba: Tom says that he wants to conquer the world. (sentence 3478381, translation 3476782)."
+    "katanya": "katanya is kata, word or say, with -nya: she says, they say; here at the head of the reported words. Example from Tatoeba: She says she's not lazy. (sentence 7846808, translation 7405341)."
+    "bertanya-apakah": "a reported yes or no question is introduced by apakah (apa plus -kah, Wiktionary, apakah) after bertanya, to ask. Example from Tatoeba: Tom asked if he needed to wear a tie. (sentence 5164232, translation 2539389)."
+    "menyuruh-untuk": "a reported command follows menyuruh, to tell someone to, with untuk, to, before the verb (Wiktionary, untuk: a particle marking the following verb as an infinitive, indicating the aim or goal of an action). Example from Tatoeba: I told Tom to stop. (sentence 3479018, translation 2821673)."
+    "meminta-untuk": "a reported request follows meminta, to ask for, with untuk before the verb (Wiktionary, untuk). Example from Tatoeba: Tom asked us to be silent. (sentence 3478842, translation 2956060)."
+    "menyarankan-agar": "a reported suggestion takes agar, so that (Wiktionary, agar: so that, in order to). Example from Tatoeba: I suggested that she go alone. (sentence 1800235, translation 260997)."
+    "menurut": "menurut gives the source of an opinion: according to, in the view of. Example from Tatoeba: I think that Japan is a very safe country. (sentence 2785178, translation 259815)."
+  notes: "The reported clause is introduced by bahwa (that, connecting a noun clause: Saya percaya bahwa itu benar; Wiktionary, bahwa), or follows the verb of saying directly. Because Indonesian verbs are not marked for tense (Wikipedia, Malay grammar, Verbs), the verb in the report has no tense ending to change: the form of the verb is the same as in direct speech. Questions are reported with bertanya or menanyakan plus apakah (a yes or no question) or the question word itself; commands and requests with menyuruh or meminta plus untuk before the verb (Wiktionary, untuk: a particle marking the following verb as an infinitive); suggestions with agar. katanya, from kata (word), reports hearsay or follows a quotation; menurut gives the source of an opinion. This unit is thin: the sources do not say whether time words such as besok change in a report, and no Tatoeba pair was found for a reported question with its question word beyond one example. Sources: Wikipedia, Malay grammar; English Wiktionary entries bahwa, kata, apakah, untuk, agar, menurut; Tatoeba (CC BY 2.0 FR)."

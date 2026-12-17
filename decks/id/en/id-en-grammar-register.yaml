@@ -1,0 +1,34 @@
+schema: 1
+id: "id-en-grammar-register"
+kind: "layer"
+core: "id-grammar-register"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Register: formal and informal words"
+description: "Seventeen pairs of a formal or standard word and its informal, colloquial or Jakarta form, each pair from the tags of the English Wiktionary entries. Not yet checked by an Indonesian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Register: formal and informal words"
+  slot_name: "pair"
+  slots:
+    "formal": "the formal or standard word"
+    "informal": "the informal or colloquial word"
+  entries:
+    "aku": "saya / aku: saya is polite and aku informal, both I (Wiktionary, saya: polite; aku: informal; Wikipedia, Malay grammar: saya for elders, new acquaintances and formal settings, aku with friends)."
+    "gue": "saya / gue: gue is a Jakarta colloquial spelling of gua, I (Wiktionary, gue; Wikipedia, Malay grammar: gua and lu are slang and extremely informal)."
+    "kamu": "Anda / kamu: Anda is formal and kamu informal, both you (Wiktionary, Anda: formal; kamu: informal; Wikipedia, Malay grammar)."
+    "lu": "Anda / lu: lu is Jakarta slang for you (Wiktionary, lu: Jakarta, slang)."
+    "enggak": "tidak / enggak: enggak is informal for tidak, not (Wiktionary, enggak: informal, synonym of tidak)."
+    "nggak": "tidak / nggak: nggak is a contraction of enggak (Wiktionary, nggak)."
+    "gak": "tidak / gak: gak is an alternative form of enggak (Wiktionary, gak)."
+    "udah": "sudah / udah: udah is the informal form of sudah, already (Wiktionary, udah: informal form of sudah)."
+    "gimana": "bagaimana / gimana: gimana is the informal spelling of bagaimana, how (Wiktionary, gimana)."
+    "kenapa": "mengapa / kenapa: kenapa is the informal word for why (Wiktionary, kenapa: informal; mengapa: why)."
+    "ngomong": "berbicara / ngomong: ngomong is the colloquial informal form of mengomong, to talk (Wiktionary, ngomong; berbicara: to talk, to speak)."
+    "ngerti": "mengerti / ngerti: ngerti is the Jakarta colloquial word for to understand (Wiktionary, ngerti)."
+    "tau": "tahu / tau: tau is a colloquial alternative form of tahu, to know (Wiktionary, tau)."
+    "kayak": "seperti / kayak: kayak is the colloquial word for like (Wiktionary, kayak: colloquial; seperti: like)."
+    "sama": "dengan / sama: sama is a colloquial preposition, with (Wiktionary, sama: colloquial, with, by; dengan: with)."
+    "kalo": "kalau / kalo: kalo is a colloquial, informal alternative form of kalau (Wiktionary, kalo)."
+    "banget": "sangat / banget: banget is colloquial and informal for very (Wiktionary, banget: colloquial, informal; sangat: very)."
+  notes: "Indonesian marks register by word choice. Saya is polite and aku is informal, both I; Anda is the formal you and kamu the informal one; gua (gue) and lu are Jakarta slang, extremely informal (Wikipedia, Malay grammar, Personal pronouns; Wiktionary). Tidak, not, has the informal forms enggak, nggak and gak; sudah has udah; bagaimana has gimana; mengapa has kenapa. Colloquial verbs often drop the meng- prefix or use an nge- form: ngomong, ngerti (Wiktionary). Bapak and Ibu before a name are mister and madam, and beliau is an honorific he or she for someone highly respected. Sources: Wikipedia, Malay grammar; English Wiktionary entries for each word, with their register tags; Tatoeba (CC BY 2.0 FR)."

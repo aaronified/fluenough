@@ -1,0 +1,129 @@
+schema: 1
+id: "id-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "id", iso639_3: "ind", name: "Indonesian", script: "latin", tts: "id-ID", icon: "Id" }
+license: "CC-BY-SA-4.0"
+source: "Indonesian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Indonesian sentence ids #774778, #3483929, #2767454, #2789232, #3483882, #3483933, #3478506, #7846808, #394608, #12134405, #4134350, #5177554; English sentence ids #12139109, #3483059, #2016640, #1667932, #3483471, #3483057, #3472923, #7405341, #1318880, #3735729, #2439737, #294541. Grammar statements in the notes: English Wikipedia (Malay grammar) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "id-9210"
+    target: "Mereka mengatakan bahwa dia adalah musisi ketika masih muda."
+    ipa: "məˈreka məŋaˈtakan ˈbahwa ˈdia ˈadalah muˈsisi kəˈtika ˈmasih ˈmuda"
+    phonetic: "[məˈreka məŋaˈtakan ˈbahwa ˈdia ˈadalah muˈsisi kəˈtika ˈmasɪh ˈmuda]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/774778" }
+    bases: [{ word: "Mereka", base: "mereka" }, { word: "mengatakan", base: "kata" }, { word: "bahwa", base: "bahwa" }, { word: "dia", base: "dia" }, { word: "adalah", base: "adalah" }, { word: "musisi", base: "musisi" }, { word: "ketika", base: "ketika" }, { word: "masih", base: "masih" }, { word: "muda", base: "muda" }]
+  - id: "id-9211"
+    target: "Tom berkata dia dapat menunggu lama."
+    ipa: "tom bərˈkata ˈdia ˈdapat məˈnuŋɡu ˈlama"
+    phonetic: "[tɔm bərˈkata ˈdia ˈdapat̚ məˈnuŋɡu ˈlama]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3483929" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "berkata", base: "kata" }, { word: "dia", base: "dia" }, { word: "dapat", base: "dapat" }, { word: "menunggu", base: "tunggu" }, { word: "lama", base: "lama" }]
+  - id: "id-9212"
+    target: "Saya beritahu Tom bahwa saya tidak butuh pertolongannya."
+    ipa: "ˈsaja bəriˈtahu tom ˈbahwa ˈsaja ˈtidak ˈbutuh pərtoˈloŋanɲa"
+    phonetic: "[ˈsaja bəriˈtahu tɔm ˈbahwa ˈsaja ˈtidaʔ ˈbutʊh pərtoˈloŋanɲa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2767454" }
+    bases: [{ word: "Saya", base: "saya" }, { word: "beritahu", base: "beritahu" }, { word: "Tom", base: "Tom" }, { word: "bahwa", base: "bahwa" }, { word: "tidak", base: "tidak" }, { word: "butuh", base: "butuh" }, { word: "pertolongannya", base: "tolong" }]
+  - id: "id-9213"
+    target: "Ibu mengatakan bahwa Saya berbicara terlalu pelan."
+    ipa: "ˈibu məŋaˈtakan ˈbahwa ˈsaja bərbiˈtʃara tərˈlalu pəˈlan"
+    phonetic: "[ˈibu məŋaˈtakan ˈbahwa ˈsaja bərbiˈtʃara tərˈlalu pəˈlan]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2789232" }
+    bases: [{ word: "Ibu", base: "ibu" }, { word: "mengatakan", base: "kata" }, { word: "bahwa", base: "bahwa" }, { word: "Saya", base: "saya" }, { word: "berbicara", base: "bicara" }, { word: "terlalu", base: "terlalu" }, { word: "pelan", base: "pelan" }]
+  - id: "id-9214"
+    target: "Tom berkata dia sedang berusaha berhenti merokok."
+    ipa: "tom bərˈkata ˈdia səˈdaŋ bəruˈsaha bərhənˈti məˈrokok"
+    phonetic: "[tɔm bərˈkata ˈdia səˈdaŋ bəruˈsaha bərhənˈti məˈrokɔʔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3483882" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "berkata", base: "kata" }, { word: "dia", base: "dia" }, { word: "sedang", base: "sedang" }, { word: "berusaha", base: "usaha" }, { word: "berhenti", base: "henti" }, { word: "merokok", base: "rokok" }]
+  - id: "id-9215"
+    target: "Tom berkata dia merasa lebih baik hari ini."
+    ipa: "tom bərˈkata ˈdia məˈrasa ləˈbih ˈbaik ˈhari ˈini"
+    phonetic: "[tɔm bərˈkata ˈdia məˈrasa ləˈbɪh ˈbaiʔ ˈhari ˈini]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3483933" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "berkata", base: "kata" }, { word: "dia", base: "dia" }, { word: "merasa", base: "rasa" }, { word: "lebih", base: "lebih" }, { word: "baik", base: "baik" }, { word: "hari", base: "hari" }, { word: "ini", base: "ini" }]
+  - id: "id-9216"
+    target: "Tom berkata dia tidak akan pernah berbicara denganku lagi."
+    ipa: "tom bərˈkata ˈdia ˈtidak ˈakan pərˈnah bərbiˈtʃara dəˈŋanku ˈlaɡi"
+    phonetic: "[tɔm bərˈkata ˈdia ˈtidaʔ ˈakan pərˈnah bərbiˈtʃara dəˈŋanku ˈlaɡi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3478506" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "berkata", base: "kata" }, { word: "dia", base: "dia" }, { word: "tidak", base: "tidak" }, { word: "akan", base: "akan" }, { word: "pernah", base: "pernah" }, { word: "berbicara", base: "bicara" }, { word: "denganku", base: "dengan" }, { word: "lagi", base: "lagi" }]
+  - id: "id-9217"
+    target: "Katanya dia tidak malas."
+    ipa: "ˈkataɲa ˈdia ˈtidak ˈmalas"
+    phonetic: "[ˈkataɲa ˈdia ˈtidaʔ ˈmalas]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7846808" }
+    bases: [{ word: "Katanya", base: "kata" }, { word: "dia", base: "dia" }, { word: "tidak", base: "tidak" }, { word: "malas", base: "malas" }]
+  - id: "id-9218"
+    target: "\"Aku ingin buku itu\", katanya pada dirinya sendiri."
+    ipa: "ˈaku ˈiŋin ˈbuku ˈitu ˈkataɲa ˈpada ˈdiriɲa sənˈdiri"
+    phonetic: "[ˈaku ˈiŋɪn ˈbuku ˈitu ˈkataɲa ˈpada ˈdiriɲa sənˈdiri]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/394608" }
+    bases: [{ word: "Aku", base: "aku" }, { word: "ingin", base: "ingin" }, { word: "buku", base: "buku" }, { word: "itu", base: "itu" }, { word: "katanya", base: "kata" }, { word: "pada", base: "pada" }, { word: "dirinya", base: "diri" }, { word: "sendiri", base: "sendiri" }]
+  - id: "id-9219"
+    target: "Aku lupa menanyakan siapa namanya."
+    ipa: "ˈaku ˈlupa mənaˈɲakan siˈapa ˈnamaɲa"
+    phonetic: "[ˈaku ˈlupa mənaˈɲakan siˈapa ˈnamaɲa]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12134405" }
+    bases: [{ word: "Aku", base: "aku" }, { word: "lupa", base: "lupa" }, { word: "menanyakan", base: "tanya" }, { word: "siapa", base: "siapa" }, { word: "namanya", base: "nama" }]
+  - id: "id-9220"
+    target: "Aku menyuruhnya untuk berhenti."
+    ipa: "ˈaku məˈɲuruhɲa ˈuntuk bərhənˈti"
+    phonetic: "[ˈaku məˈɲuruhɲa ˈuntʊʔ bərhənˈti]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4134350" }
+    bases: [{ word: "Aku", base: "aku" }, { word: "menyuruhnya", base: "suruh" }, { word: "untuk", base: "untuk" }, { word: "berhenti", base: "henti" }]
+  - id: "id-9221"
+    target: "Dia meminta kami untuk mematuhi peraturan."
+    ipa: "ˈdia məˈminta ˈkami ˈuntuk məmaˈtuhi pəraˈturan"
+    phonetic: "[ˈdia məˈminta ˈkami ˈuntʊʔ məmaˈtuhi pəraˈturan]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5177554" }
+    bases: [{ word: "Dia", base: "dia" }, { word: "meminta", base: "minta" }, { word: "kami", base: "kami" }, { word: "untuk", base: "untuk" }, { word: "mematuhi", base: "patuh" }, { word: "peraturan", base: "atur" }]
