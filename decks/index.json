@@ -7001,7 +7001,7 @@
       "script": "latin",
       "script_decks": false,
       "natives": [{"code": "en", "name": "English"}],
-      "size": 989941,
+      "size": 1036833,
       "path": ["ga-phrasebook", "ga-first-words", "ga-questions", "ga-pronouns", "ga-family", "ga-numbers-1-20", "ga-about-me", "ga-everyday-verbs", "ga-adverbs", "ga-quantities", "ga-describing", "ga-time", "ga-location", "ga-more-verbs", "ga-work", "ga-grammar-two-be-verbs", "ga-numbers-big", "ga-food", "ga-groceries", "ga-market", "ga-grammar-lenition", "ga-grammar-eclipsis", "ga-directions", "ga-transport", "ga-body", "ga-places", "ga-grammar-prepositional-pronouns", "ga-things", "ga-home", "ga-clothes", "ga-animals", "ga-daily-life", "ga-weather", "ga-calendar", "ga-grammar-past-tense", "ga-festivals", "ga-shopping", "ga-illness", "ga-grammar-present-tense", "ga-eating-out", "ga-cooking", "ga-help", "ga-grammar-future", "ga-school", "ga-hobbies", "ga-chores", "ga-grammar-genitive-case", "ga-appearance", "ga-phone", "ga-grammar-verbal-noun", "ga-journey", "ga-nature", "ga-grammar-imperative", "ga-workplace", "ga-geography", "ga-health", "ga-feelings", "ga-news", "ga-opinions", "ga-grammar-conditional", "ga-travel", "ga-services", "ga-government", "ga-technology", "ga-careers", "ga-environment", "ga-agriculture", "ga-arts", "ga-history", "ga-weddings", "ga-grammar-comparison", "ga-sports", "ga-relationships", "ga-housing", "ga-emergencies", "ga-law"],
       "units": [
         {"decks": ["ga-phrasebook", "ga-first-words"], "has": {"en": 10}, "words": 10},
@@ -7244,6 +7244,16 @@
         {"content_sha256": "381b47201dea620617bf6929f1071bcf7cebf092838c496a809a7a2ad302ecd6", "deck": "ga-weddings", "kind": "layer", "native": "en", "path": "decks/ga/en/ga-en-weddings.yaml", "schema": 1, "sha256": "381b47201dea620617bf6929f1071bcf7cebf092838c496a809a7a2ad302ecd6", "size": 2760},
         {"content_sha256": "a2e98e1bef07fdb7b78b4b71eb43700f0a9cc068c63fddbef5002c3251f48c21", "deck": "ga-work", "kind": "layer", "native": "en", "path": "decks/ga/en/ga-en-work.yaml", "schema": 1, "sha256": "a2e98e1bef07fdb7b78b4b71eb43700f0a9cc068c63fddbef5002c3251f48c21", "size": 14914},
         {"content_sha256": "3f5be4adb19489c44fae5a7ed832123f0c84f4e03c42eb3cfec9892b183f083e", "deck": "ga-workplace", "kind": "layer", "native": "en", "path": "decks/ga/en/ga-en-workplace.yaml", "schema": 1, "sha256": "3f5be4adb19489c44fae5a7ed832123f0c84f4e03c42eb3cfec9892b183f083e", "size": 20967}
+      ],
+      "situations": [
+        {"content_sha256": "970ed9c5e06f3f61041a6c29dbf80d7b31808f9304dcded8a7d3d41dd8d72a8f", "kind": "situations", "min_app": "0.10.3", "path": "decks/ga/ga-situations.yaml", "schema": 1, "sha256": "970ed9c5e06f3f61041a6c29dbf80d7b31808f9304dcded8a7d3d41dd8d72a8f", "size": 3046}
+      ],
+      "shelves": [
+        {"cards": 29, "content_sha256": "de6dc2b680cc9b9ee9a808fb9ac3db3101fa33037cd1285cdb741225f6ae3342", "core": "ga-proverbs-1", "deck": "ga-proverbs-1", "genre": "proverbs", "hidden": false, "kind": "vocab", "level": "B1", "min_app": "0.9.6", "part": "core", "path": "decks/ga/ga-proverbs-1.yaml", "schema": 1, "section": "beyond-basics", "sha256": "de6dc2b680cc9b9ee9a808fb9ac3db3101fa33037cd1285cdb741225f6ae3342", "size": 25587, "weave": true},
+        {"cards": 29, "content_sha256": "dcd1fb7eaba51a6c4c2a30b0f3fd19460092f13cba35f17a06f54e2a21875f76", "core": "ga-proverbs-1", "deck": "ga-proverbs-1", "genre": "proverbs", "hidden": false, "kind": "layer", "level": "B1", "min_app": "0.9.6", "native": "en", "path": "decks/ga/en/ga-en-proverbs-1.yaml", "schema": 1, "section": "beyond-basics", "sha256": "dcd1fb7eaba51a6c4c2a30b0f3fd19460092f13cba35f17a06f54e2a21875f76", "size": 2635, "title": "Proverbs 1", "weave": true}
+      ],
+      "topics": [
+        {"content_sha256": "330514aa79a1912099543265d70f933c35d0482d893fcc986dbe87c64cf856c4", "kind": "topics", "min_app": "0.9.6", "path": "decks/ga/ga-topics.yaml", "schema": 1, "sha256": "330514aa79a1912099543265d70f933c35d0482d893fcc986dbe87c64cf856c4", "size": 15624}
       ],
       "fonts": [
         {"family": "Noto Sans", "path": "decks/fonts/latin/NotoSansLatin.ttf", "script": "latin", "sha256": "1bb272ff8a667e720929240594359e4583d14a40b69e055fdc75f10c2c868796", "size": 358400}
