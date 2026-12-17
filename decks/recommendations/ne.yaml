@@ -1,0 +1,113 @@
+# Popular works of Nepal in Nepali, recommended for the learner to find: the learner finds them (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard.
+# Nothing of a work is quoted. No links are given: no link has been checked. Built 2026-12-17 from the English Wikipedia article of each work (plot, award and release facts) and its Wikidata item; every question is answerable from that article.
+# Titles in Devanagari are the spellings in the first line of each English Wikipedia article; their readings are from tools/transcribe.py ne (engine from main; decks-live's copy has none). Mayur Times has no Nepali spelling in its article, so its title is the Latin spelling.
+# Levels are defaults until a reviewer sets them. Not reviewed by a native speaker (docs/review-queue/ne.md).
+schema: 1
+kind: "recommendations"
+id: "recommendations-ne"
+language: "ne"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # https://en.wikipedia.org/wiki/Palpasa_Caf%C3%A9 and https://www.wikidata.org/wiki/Q7128692, read 2026-12-17
+  - id: "ne-rec-palpasa-cafe"
+    medium: "book"
+    title: { text: "पल्पसा क्याफे", reading: "palpasā kyāphe" }
+    creator: ["ne-narayan-wagle"]
+    year: 2005
+    level: "B2"
+    script: "devanagari"
+    wikidata: "Q7128692"
+    briefing: { en: "A 2005 novel about Drishya, an artist from Kathmandu, during the Nepalese Civil War. It is partly a love story between him and Palpasa, a Nepali-American woman who has come back to her parents' homeland, and it is often called an anti-war novel." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Drishya's work?" }, options: { en: ["He is an artist", "He is a journalist", "He is a doctor"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which period of Nepal's history is the novel set?" }, options: { en: ["The Rana era", "The Nepalese Civil War", "The 2015 earthquake"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the novel win?" }, options: { en: ["The Sahitya Akademi Award", "The Booker Prize", "The Madan Puraskar"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Mayur_Times and https://en.wikipedia.org/wiki/Narayan_Wagle, read 2026-12-17
+  - id: "ne-rec-mayur-times"
+    medium: "book"
+    title: { text: "Mayur Times" }
+    creator: ["ne-narayan-wagle"]
+    year: 2010
+    level: "B2"
+    script: "devanagari"
+    wikidata: "Q21161064"
+    briefing: { en: "A novel by Narayan Wagle, published in 2010 and set in the Terai region after the civil war. It follows two friends of different ethnicity who work for a small-town newspaper called Mayur Times, told from the point of view of one of them." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote Mayur Times?" }, options: { en: ["Buddhisagar", "Narayan Wagle", "Lil Bahadur Chettri"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the name of the newspaper the two friends work for?" }, options: { en: ["Mayur Times", "Kantipur", "Nagarik"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Whose point of view tells the story?" }, options: { en: ["Lisara's", "Drishya's", "Parag's"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Basain and https://www.wikidata.org/wiki/Q13183844, read 2026-12-17
+  - id: "ne-rec-basain"
+    medium: "book"
+    title: { text: "बसाइँ", reading: "basāĩ" }
+    creator: ["ne-lil-bahadur-chettri"]
+    year: 1957
+    level: "B2"
+    script: "devanagari"
+    wikidata: "Q13183844"
+    briefing: { en: "A 1957 novel whose title means 'settlement'. It follows a poor farmer and his family in a hilly village of eastern Nepal and the circumstances that push them to move away to India." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is the main character of the novel?" }, options: { en: ["Dhan Bahadur Basnet, a poor farmer", "A rich landlord", "A village teacher"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where do poor villagers in the novel have to go for work?" }, options: { en: ["Tibet", "Bhutan", "India"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which university includes the novel in its curriculum?" }, options: { en: ["Tribhuvan University", "Kathmandu University", "Delhi University"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Karnali_Blues and https://www.wikidata.org/wiki/Q16255565, read 2026-12-17
+  - id: "ne-rec-karnali-blues"
+    medium: "book"
+    title: { text: "कर्नाली ब्लुज", reading: "karnālī bluj" }
+    creator: ["ne-buddhisagar"]
+    year: 2010
+    level: "B2"
+    script: "devanagari"
+    wikidata: "Q16255565"
+    briefing: { en: "Buddhisagar's first novel, published in 2010, about a father and son from the mid-western region of Nepal. The narrator, Brisha Bahadur, looks after his sick father in a hospital and remembers his past with his parents." }
+    questions:
+      - { id: "q1", prompt: { en: "Who narrates the novel?" }, options: { en: ["Harsha Bahadur", "Brisha Bahadur", "Chandre"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Over how many days is the novel divided?" }, options: { en: ["Seven", "Eleven", "Thirty"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who translated the novel into English?" }, options: { en: ["Michael Hutt", "Narayan Wagle", "Anne Born"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Seto_Dharti and https://www.wikidata.org/wiki/Q65397893, read 2026-12-17
+  - id: "ne-rec-seto-dharti"
+    medium: "book"
+    title: { text: "सेतो धरती", reading: "seto dhartī" }
+    creator: ["ne-amar-neupane"]
+    year: 2012
+    level: "B2"
+    script: "devanagari"
+    wikidata: "Q65397893"
+    briefing: { en: "A novel whose title means 'white earth', following Tara, a girl married at the age of seven who becomes a child widow. It shows how child marriage and widowhood affected women in Nepalese society between 1933 and 2011." }
+    questions:
+      - { id: "q1", prompt: { en: "How old is Tara when she is married?" }, options: { en: ["Seven", "Fifteen", "Twenty"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where does Tara move as an adult to live in a small hut?" }, options: { en: ["Banaras", "Devghat", "Lhasa"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which major Nepali literary award did the novel win?" }, options: { en: ["The Sahitya Akademi Award", "The Jnanpith Award", "The Madan Puraskar"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Loot_(2012_film) and https://www.wikidata.org/wiki/Q6676053, read 2026-12-17
+  - id: "ne-rec-loot"
+    medium: "film"
+    title: { text: "लूट", reading: "lūṭ" }
+    creator: ["ne-nischal-basnet"]
+    year: 2012
+    level: "B1"
+    wikidata: "Q6676053"
+    briefing: { en: "A 2012 Nepali crime thriller and the first film directed by Nischal Basnet. A poor man named Haku Kale plans to rob a bank in Kathmandu with four other criminals, and the film became a cult favourite." }
+    questions:
+      - { id: "q1", prompt: { en: "What does Haku Kale plan to do?" }, options: { en: ["Rob a bank", "Sell a house", "Escape the country"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which city is the film set?" }, options: { en: ["Pokhara", "Kathmandu", "Biratnagar"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How many National Film Awards did Loot win?" }, options: { en: ["One", "Five", "Three"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Seto_Bagh and https://www.wikidata.org/wiki/Q24807399, read 2026-12-17
+  - id: "ne-rec-seto-bagh"
+    medium: "film"
+    title: { text: "सेतो बाघ", reading: "seto bāgh" }
+    creator: ["ne-neer-shah"]
+    year: 2015
+    level: "B2"
+    wikidata: "Q24807399"
+    briefing: { en: "A 2015 historical film whose title means 'White Tiger', directed by Neer Shah. It is set in the last days of Jung Bahadur Rana and shows the plots inside the Rana family over who would hold power." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Neer Shah", "Nischal Basnet", "Ram Babu Gurung"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who wrote the novel the film is based on?" }, options: { en: ["Narayan Wagle", "Diamond Shumsher Rana", "Lil Bahadur Chettri"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which Rana ruler's death opens the period shown in the film?" }, options: { en: ["Chandra Shumsher", "Juddha Shumsher", "Jung Bahadur Rana"] }, answer: 3 }
+    tags: ["unreviewed"]

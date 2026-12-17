@@ -1,0 +1,123 @@
+# Popular works of Norway in Norwegian Bokmål, recommended for the learner to find: the learner finds them (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard.
+# Nothing of a work is quoted. No links are given: no link has been checked. Built 2026-12-17 from the English Wikipedia article of each work (plot, award and release facts) and its Wikidata item; every question is answerable from that article.
+# Pondus is listed with the English Wikipedia article only for its year and creator.
+# Levels are defaults until a reviewer sets them. Not reviewed by a native speaker (docs/review-queue/nb.md).
+schema: 1
+kind: "recommendations"
+id: "recommendations-nb"
+language: "nb"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # https://en.wikipedia.org/wiki/Sophie%27s_World and https://www.wikidata.org/wiki/Q61324, read 2026-12-17
+  - id: "nb-rec-sofies-verden"
+    medium: "book"
+    title: { text: "Sofies verden" }
+    creator: ["nb-jostein-gaarder"]
+    year: 1991
+    level: "B2"
+    script: "latin"
+    wikidata: "Q61324"
+    briefing: { en: "A 1991 novel about Sophie Amundsen, a 14-year-old from Lillesand who receives letters from an unknown philosopher. Through a course in the history of philosophy, she and her teacher Alberto Knox find out that they may be characters in a book." }
+    questions:
+      - { id: "q1", prompt: { en: "How old is Sophie at the start of the book?" }, options: { en: ["14", "18", "10"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Sophie learn through the letters and from Alberto Knox?" }, options: { en: ["Cooking", "The history of philosophy", "Norwegian law"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What do Sophie and Alberto discover about themselves?" }, options: { en: ["They are brother and sister", "They are ghosts", "They are characters in a book written by Albert Knag"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Out_Stealing_Horses and https://www.wikidata.org/wiki/Q7111472, read 2026-12-17
+  - id: "nb-rec-ut-og-stjaele-hester"
+    medium: "book"
+    title: { text: "Ut og stjæle hester" }
+    creator: ["nb-per-petterson"]
+    year: 2003
+    level: "C1"
+    script: "latin"
+    wikidata: "Q7111472"
+    briefing: { en: "A 2003 novel about Trond Sander, a 67-year-old man who moves to a quiet cottage in 1999 and remembers the summer of 1948, when he was fifteen. It won the 2007 Dublin IMPAC Award in English translation." }
+    questions:
+      - { id: "q1", prompt: { en: "How old is Trond in the summer of 1948?" }, options: { en: ["15", "25", "40"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which prize did the book win in English translation in 2007?" }, options: { en: ["The Booker Prize", "The Dublin IMPAC Award", "The Nobel Prize"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What do the boys in 1948 go out to do?" }, options: { en: ["Fish in the river", "Pick berries", "Steal horses"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Skam_(TV_series) and https://www.wikidata.org/wiki/Q23770993, read 2026-12-17
+  - id: "nb-rec-skam"
+    medium: "series"
+    title: { text: "Skam" }
+    creator: ["nb-julie-andem"]
+    year: 2015
+    level: "A2"
+    wikidata: "Q23770993"
+    briefing: { en: "A Norwegian teen drama created by Julie Andem for NRK P3 and launched in 2015. It follows teenagers at a school in Oslo, and each season has a different main character." }
+    questions:
+      - { id: "q1", prompt: { en: "Which broadcaster made the series?" }, options: { en: ["NRK P3", "TV2", "NRK Super"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which city is the school?" }, options: { en: ["Bergen", "Oslo", "Trondheim"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How did the main character change over the show?" }, options: { en: ["It never changed", "It changed every episode", "It changed from season to season"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Occupied_(TV_series) and https://www.wikidata.org/wiki/Q20723554, read 2026-12-17
+  - id: "nb-rec-okkupert"
+    medium: "series"
+    title: { text: "Okkupert" }
+    creator: ["nb-jo-nesbo"]
+    year: 2015
+    level: "B1"
+    wikidata: "Q20723554"
+    briefing: { en: "A Norwegian political thriller series that began on TV2 in 2015, based on an original idea by Jo Nesbø. The story is set in the near future, after an energy crisis and Norway's decision to end fossil fuels." }
+    questions:
+      - { id: "q1", prompt: { en: "On which channel did the series first air?" }, options: { en: ["TV2", "NRK1", "NRK P3"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who came up with the original idea?" }, options: { en: ["Julie Andem", "Jo Nesbø", "Erik Skjoldbjærg"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What was unusual about its budget?" }, options: { en: ["It was the cheapest Norwegian series", "It had no budget", "It was the most expensive Norwegian production to date"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Headhunters_(film) and https://www.wikidata.org/wiki/Q1592308, read 2026-12-17
+  - id: "nb-rec-hodejegerne"
+    medium: "film"
+    title: { text: "Hodejegerne" }
+    creator: ["nb-morten-tyldum", "nb-jo-nesbo"]
+    year: 2011
+    level: "B2"
+    wikidata: "Q1592308"
+    briefing: { en: "A 2011 thriller based on Jo Nesbø's 2008 novel. Roger Brown, a successful corporate recruiter, lives a double life as an art thief and sets out to steal a valuable painting." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Roger Brown's job?" }, options: { en: ["Corporate recruiter", "Police officer", "Gallery guard"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who directed the film?" }, options: { en: ["André Øvredal", "Morten Tyldum", "Bent Hamer"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What record does the film hold?" }, options: { en: ["It is the longest Norwegian film", "It was shot in one take", "It is the highest-grossing Norwegian film in history"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Trollhunter and https://www.wikidata.org/wiki/Q633131, read 2026-12-17
+  - id: "nb-rec-trolljegeren"
+    medium: "film"
+    title: { text: "Trolljegeren" }
+    creator: ["nb-andre-ovredal"]
+    year: 2010
+    level: "B1"
+    wikidata: "Q633131"
+    briefing: { en: "A 2010 Norwegian dark fantasy film made as a found-footage mockumentary. A group of students follow a man they think is a bear poacher and find out that he hunts trolls." }
+    questions:
+      - { id: "q1", prompt: { en: "How is the film made?" }, options: { en: ["As a found-footage mockumentary", "As a cartoon", "As a stage play"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What do the students first think Hans is hunting?" }, options: { en: ["Wolves", "Bears", "Moose"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does Hans really hunt?" }, options: { en: ["Ghosts", "Dragons", "Trolls"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Kitchen_Stories and https://www.wikidata.org/wiki/Q169322, read 2026-12-17
+  - id: "nb-rec-salmer-fra-kjokkenet"
+    medium: "film"
+    title: { text: "Salmer fra kjøkkenet" }
+    creator: ["nb-bent-hamer"]
+    year: 2003
+    level: "B2"
+    wikidata: "Q169322"
+    briefing: { en: "A 2003 Norwegian film in which Swedish researchers come to Norway to study how men use their kitchens. A researcher sits on an umpire's chair in the kitchen of Isak and is not allowed to talk to him, but the two slowly become friends." }
+    questions:
+      - { id: "q1", prompt: { en: "What are the Swedish researchers studying?" }, options: { en: ["How men use their kitchens", "How farmers grow crops", "How children learn to read"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the researcher not allowed to do?" }, options: { en: ["Take notes", "Talk to the man he observes", "Eat in the kitchen"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the film win in Norway in 2003?" }, options: { en: ["The Nordic Council Prize", "The Edda Award", "The Amanda Award for Best Film"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # https://en.wikipedia.org/wiki/Pondus, read 2026-12-17
+  - id: "nb-rec-pondus"
+    medium: "comic"
+    title: { text: "Pondus" }
+    creator: ["nb-frode-overli"]
+    year: 1995
+    level: "B1"
+    briefing: { en: "A Norwegian comic strip by Frode Øverli, first printed in 1995 in a small local paper and a daily strip in Dagbladet from 1997. Its hero is a football-fanatic family man." }
+    questions:
+      - { id: "q1", prompt: { en: "What interest defines the hero of the strip?" }, options: { en: ["Football", "Fishing", "Chess"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which national daily did it appear from 1997?" }, options: { en: ["Aftenposten", "Dagbladet", "VG"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year did it first appear in print?" }, options: { en: ["1985", "2005", "1995"] }, answer: 3 }
+    tags: ["unreviewed"]
