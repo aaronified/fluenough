@@ -75,3 +75,49 @@ Theme units: daily-life 8, weather 46, calendar 15, festivals 41, shopping 57, i
 | en.wikisource.org | 200 |
 | www.gutenberg.org | 200 |
 | nl.wikipedia.org, en.wikipedia.org | 200 |
+
+### B1Progress after (2026-12-17)
+
+Same method as the table above (`B1Progress.of` logic over `decks/index.json` of `origin/decks-live` after the index regeneration that follows #2164 and #2162, commit 74c8eff1d; 86 path units, A1 mark unit 34, A2 mark unit 58, B1 mark unit 85).
+
+| Measure | Before | After |
+|---|---|---|
+| Stage | Beta | Complete (every unit up to the B1 mark has its decks) |
+| Planned words to B1 | 2,949 | 3,107 (the reviews corrected path counts; planned words are from the index) |
+| Written words (each unit capped at its plan) | 849 (29 percent) | 2,749 (88 percent); A1 849 of 849, A2 851 of 961, B1 1,049 of 1,297 |
+| Units short of plan | none written beyond A1 | 30 of the units to B1, 358 words short in all |
+| Grammar topics written | 0 of 10 | 16 of 16 taught: the 10 planned topics (`modal-verbs`, `perfect-tense`, `simple-past`, `imperative`, `comparison`, `subordinate-clause-order`, `passive`, `relative-clauses`, `conditional-clauses`, `reported-speech`) plus the 6 A1 topics now carrying a `grammar` field |
+| Culture cards (genre `culture`) | 0 of 72 | 126 of 72 (bar full); plus 95 proverbs (genre `proverbs`) |
+| Situations file | none | `decks/nl/nl-situations.yaml`, 10 sheets, 76 phrase cards |
+
+Biggest word shortfalls (planned minus written): travel 43 (19 of 62), cinema 33, news 28, agriculture 25, arts 23, environment 19, relationships 19, services 16, shopping 15, weddings 15, workplace 14, then 10 each for festivals, appearance, phone, journey and opinions; the other 17 short units are 9 or fewer.
+
+### Merged this pass (all on decks-live, CI green, one Sonnet review each)
+
+| PR | What |
+|---|---|
+| #2157 | 41 A2 and B1 word units, 1,900 cards (`nl-5000` to `nl-6899`); review fixed 21 glosses and 12 path counts |
+| #2158 | 10 grammar topics with 204 real Tatoeba pairs (CC BY 2.0 FR); `grammar` field added to 6 A1 units; `subordinate-clauses` renamed `subordinate-clause-order`; review re-pointed about 17 base words |
+| #2159 | `decks/nl/nl-situations.yaml` (10 sheets); `nl-situation-phrases` 76 Tatoeba pairs (`nl-7200` to `nl-7275`); the hotel, post, greeting and emergency icons need app 0.10.3 |
+| #2164 | 126 culture cards from Multatuli's Max Havelaar (Dutch Project Gutenberg 11024; English by Nahuys, 1868, Gutenberg 70128; `nl-8000` to `nl-8126` minus `nl-8111`), 95 Wiktionary proverbs (`nl-8300` to `nl-8395` minus `nl-8340`), `decks/creators/nl.yaml`; review corrected about 190 base references |
+
+### Remaining gaps and exhausted sources
+
+- **No example sentences on A2 and B1 word cards**: a Tatoeba pass could add them; not done.
+- **Word pool shortfalls**: 358 planned words are unwritten in 30 units (travel, cinema, news, agriculture, arts above all): the frequency pool left too few words with a readable gloss for those themes.
+- **Only the top 35,000 of the frequency list was used**; rarer words were not tried.
+- **Reported speech**: the unit has no tense rule, only sentences.
+- **`mits`** is not in the conditional-clauses deck.
+- **Thin sheets**: the hotel and post situation sheets have few phrases.
+- **Sheet titles are English only** (no Dutch titles; nothing sourced to write them from).
+- **Wilhelmus excluded**: the only English text found is a Wikisource community translation (CC BY-SA, no named translator), so it is not a safe source.
+- **Dutch Constitution excluded**: no usable page found.
+- **Vondel, Conscience and Couperus not tried** as further culture sources; the Woutertje Pieterse translator was not checked.
+- **About 60 Max Havelaar sentences are unaligned** between the Dutch and the English text and were left out.
+- **Culture cards have no `ipa` or `phonetic`**: the text is in 1860s spelling, which the engine does not model.
+- **`nl-8391` is flagged** for a native check.
+- **Wikisource API returned 429** (transient); it was not retried.
+- **Nothing is checked by a Dutch speaker.**
+- **Loose Tatoeba translations**: `nl-6911`, `nl-6912` and `nl-7101` have English that is looser than the Dutch.
+- **Dictionary** ([Dictionary-Queue](Dictionary-Queue.md)): Dutch is built, 54,906 entries (257.2 MB), merged in integration PR #1930, block-list rebuild #1950 merged; no gap is listed for it.
+- **Branches left to delete** (owner): `decks/nl-c-words`, `decks/nl-c-grammar`, `decks/nl-c-situations`, `decks/nl-c-culture`.
