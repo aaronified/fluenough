@@ -1,0 +1,75 @@
+# Basque situation sheets (wiki/Deck-Format.md, "Situations files"): lists of card ids from the phrasebook and the A1 word decks, never card text. Every id is a card of a Basque deck. Not yet checked by a Basque speaker.
+schema: 1
+id: "eu-situations"
+name: "Basque situations"
+kind: situations
+language: { code: eu, iso639_3: eus, name: Basque, script: latin, tts: eu-ES, icon: "Eu" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments, taken from the phrasebook and the word decks. Not yet checked by a Basque speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and introductions" }
+    phrases: ["eu-0011", "eu-0012", "eu-0013", "eu-0014", "eu-0015", "eu-0026", "eu-0027", "eu-0031", "eu-0030"]
+    words: ["eu-0001", "eu-0002", "eu-0003", "eu-0004"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["eu-0024", "eu-0023", "eu-0019"]
+    words: ["eu-0427", "eu-0418", "eu-0411", "eu-0412", "eu-0428", "eu-0429"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["eu-0023", "eu-0016", "eu-0019"]
+    words: ["eu-0400", "eu-0401", "eu-0402", "eu-0403", "eu-0404", "eu-0405", "eu-0406", "eu-0408", "eu-0409", "eu-0394"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["eu-0019", "eu-0016", "eu-0023"]
+    words: ["eu-0479", "eu-0501", "eu-0393", "eu-0371", "eu-0372", "eu-0373", "eu-0374", "eu-0010", "eu-0350", "eu-0351", "eu-0381", "eu-0382"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and hospital" }
+    phrases: ["eu-0025", "eu-0020"]
+    words: ["eu-0478", "eu-0328", "eu-0329", "eu-0436", "eu-0458", "eu-0453", "eu-0472"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Roads and directions" }
+    phrases: ["eu-0024", "eu-0022"]
+    words: ["eu-0433", "eu-0417", "eu-0418", "eu-0416", "eu-0411", "eu-0412", "eu-0413", "eu-0414", "eu-0419", "eu-0420"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and stations" }
+    phrases: ["eu-0024", "eu-0023"]
+    words: ["eu-0422", "eu-0429", "eu-0431", "eu-0432", "eu-0430"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["eu-0019", "eu-0016", "eu-0031"]
+    words: ["eu-0542", "eu-0545", "eu-0544", "eu-0552", "eu-0403"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money" }
+    phrases: ["eu-0023"]
+    words: ["eu-0480", "eu-0403", "eu-0397", "eu-0408", "eu-0402"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergencies" }
+    phrases: ["eu-0025", "eu-0020", "eu-0021"]
+    words: ["eu-0336", "eu-0337", "eu-0478", "eu-0328"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["eu-0020", "eu-0029", "eu-0022"]
+    words: ["eu-0477", "eu-0327", "eu-0497", "eu-0485"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["eu-0026", "eu-0029"]
+    words: ["eu-0322", "eu-0323", "eu-0324", "eu-0325", "eu-0335", "eu-0343"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["eu-0024", "eu-0023"]
+    words: ["eu-0430", "eu-0425", "eu-0428", "eu-0426", "eu-0431", "eu-0420"]
