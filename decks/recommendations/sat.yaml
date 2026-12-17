@@ -1,0 +1,51 @@
+# # Popular works of Santali literature that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-sat"
+language: "sat"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Raghunath Murmu
+  - id: "sat-rec-horh-sereng"
+    medium: "book"
+    title: { text: "Horh Sereng" }
+    creator: ["sat-raghunath-murmu"]
+    year: 1936
+    level: "B2"
+    script: "ol_chiki"
+    briefing: { en: "A collection of Santali songs by Raghunath Murmu. It was the first book published in the Ol Chiki script, in 1936." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of book is Horh Sereng?" }, options: { en: ["A collection of songs", "A grammar", "A cookbook"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which script was it published?" }, options: { en: ["Bengali", "Ol Chiki", "Odia"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What was special about it when it appeared in 1936?" }, options: { en: ["It was a film script", "It was the first Santali dictionary", "It was the first book in the Ol Chiki script"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Raghunath Murmu
+  - id: "sat-rec-bidu-chandan"
+    medium: "play"
+    title: { text: "Bidu-Chandan" }
+    creator: ["sat-raghunath-murmu"]
+    year: 1942
+    level: "B2"
+    briefing: { en: "A love drama by Raghunath Murmu, his first play, published in 1942. Bidu, a god, and Chandan, a goddess, come to earth as human beings and invent the Ol Chiki script to express their love for each other in written Santali." }
+    questions:
+      - { id: "q1", prompt: { en: "What do Bidu and Chandan invent in the play?" }, options: { en: ["The Ol Chiki script", "A printing press", "A new calendar"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who are Bidu and Chandan?" }, options: { en: ["Two schoolteachers", "A god and a goddess", "A king and his minister"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year did Murmu publish it?" }, options: { en: ["1925", "1979", "1942"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Santali literature
+  - id: "sat-rec-kherwal-bongsho-dharam-puthi"
+    medium: "book"
+    title: { text: "Kherwal Bongsho Dharam Puthi" }
+    creator: ["sat-majhi-ramdas-tudu"]
+    year: 1890
+    level: "C1"
+    script: "bengali"
+    briefing: { en: "The oldest literary work in Santali written by an ethnic Santal, published by Majhi Ramdas Tudu in 1890. It was written in a modified version of the Bangla script." }
+    questions:
+      - { id: "q1", prompt: { en: "What is special about this work in Santali literature?" }, options: { en: ["It is the oldest literary work written by an ethnic Santal", "It was the first Bible translation", "It is a modern film script"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which script was it written?" }, options: { en: ["Ol Chiki", "A modified version of the Bangla script", "The Latin alphabet"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who published it in 1890?" }, options: { en: ["Raghunath Murmu", "Paul Olaf Bodding", "Majhi Ramdas Tudu"] }, answer: 3 }
+    tags: ["unreviewed"]

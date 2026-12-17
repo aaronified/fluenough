@@ -1,0 +1,88 @@
+# # Popular works of Somali theatre, music and cinema that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-so"
+language: "so"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Hassan Sheikh Mumin
+  - id: "so-rec-shabeelnaagood"
+    medium: "play"
+    title: { text: "Shabeelnaagood" }
+    creator: ["so-hassan-sheikh-mumin"]
+    year: 1965
+    level: "B2"
+    briefing: { en: "A Somali play by Hassan Sheikh Mumin that touches on the social position of women, urbanization, changing traditional practices and the importance of education. It was translated into English in 1974 as Leopard Among the Women, and Mumin composed both the play and its music." }
+    questions:
+      - { id: "q1", prompt: { en: "Under which English title was it translated in 1974?" }, options: { en: ["Leopard Among the Women", "Lament", "Motherlessness"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Besides writing the play, what else did Mumin do for it?" }, options: { en: ["He translated it into English", "He composed its music", "He directed its film version"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which social topic does the play touch on?" }, options: { en: ["The oil trade", "A football match", "The social position of women"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Hassan Sheikh Mumin
+  - id: "so-rec-samo-ku-waar"
+    medium: "song"
+    title: { text: "Samo ku waar" }
+    creator: ["so-hassan-sheikh-mumin"]
+    year: 1997
+    level: "A2"
+    briefing: { en: "A song that Hassan Sheikh Mumin wrote and composed in 1997. It became the national anthem of the Republic of Somaliland." }
+    questions:
+      - { id: "q1", prompt: { en: "What did the song become?" }, options: { en: ["A school hymn", "The national anthem of the Republic of Somaliland", "A wedding song"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "In which year was it written and composed?" }, options: { en: ["1965", "1983", "1997"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Who wrote and composed it?" }, options: { en: ["Hassan Sheikh Mumin", "Hadrawi", "Hasan Adan Samatar"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Wikipedia: Hadrawi
+  - id: "so-rec-hadimo"
+    medium: "play"
+    title: { text: "Hadimo" }
+    creator: ["so-hadrawi"]
+    year: 1968
+    level: "B2"
+    briefing: { en: "A Somali play, the first play by the poet Hadrawi. It was staged at the National Theater in Mogadishu in 1968, and Hadrawi appeared in it himself." }
+    questions:
+      - { id: "q1", prompt: { en: "Where was it staged in 1968?" }, options: { en: ["At the National Theater in Mogadishu", "At a school in Aden", "At a radio station in Hargeisa"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What was it in Hadrawi's career?" }, options: { en: ["His last book", "His first play", "His first song"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who appeared in the play himself?" }, options: { en: ["Hassan Sheikh Mumin", "Hasan Adan Samatar", "Hadrawi"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Hadrawi
+  - id: "so-rec-tawaawac"
+    medium: "play"
+    title: { text: "Tawaawac" }
+    creator: ["so-hadrawi"]
+    year: 1973
+    level: "B2"
+    briefing: { en: "A Somali play whose title means Lament, written by Hadrawi in 1973 together with the poem Siinley. Both were critical of the military government then in power, and Hadrawi was arrested for this dissent and imprisoned until April 1978." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title Tawaawac mean?" }, options: { en: ["Lament", "Victory", "Rain"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Whom were the play and the poem critical of?" }, options: { en: ["The British Empire", "The military government", "A football club"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Until when was Hadrawi imprisoned?" }, options: { en: ["December 1973", "August 1991", "April 1978"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Hadrawi
+  - id: "so-rec-baladweyn"
+    medium: "song"
+    title: { text: "Baladweyn" }
+    creator: ["so-hadrawi"]
+    year: 1974
+    level: "B1"
+    briefing: { en: "A song with words by the poet Hadrawi, performed by Hasan Adan Samatar in 1974." }
+    questions:
+      - { id: "q1", prompt: { en: "Who performed the song in 1974?" }, options: { en: ["Hasan Adan Samatar", "Magool", "Hassan Sheikh Mumin"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Whose words does the song carry?" }, options: { en: ["Khadar Ayderus Ahmed", "Hadrawi", "Elmi Boodhari"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it performed?" }, options: { en: ["1943", "2021", "1974"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: The Gravedigger's Wife
+  - id: "so-rec-the-gravediggers-wife"
+    medium: "film"
+    title: { text: "The Gravedigger's Wife" }
+    creator: ["so-khadar-ayderus-ahmed"]
+    year: 2021
+    level: "A2"
+    briefing: { en: "A drama film directed by Khadar Ayderus Ahmed and released in 2021. Guled, a gravedigger in Djibouti, struggles to raise money for surgery when his wife Nasra becomes gravely ill with kidney disease. It was selected as the Somali entry for the Best International Feature Film at the 94th Academy Awards, the first time Somalia had submitted a film." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Guled's work?" }, options: { en: ["He is a gravedigger", "He is a fisherman", "He is a teacher"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is wrong with Nasra?" }, options: { en: ["She has lost her voice", "She is gravely ill with kidney disease", "She is lost at sea"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What was notable about the film at the 94th Academy Awards?" }, options: { en: ["It won the top prize", "It was shown on a ship", "It was the first film Somalia submitted"] }, answer: 3 }
+    tags: ["unreviewed"]

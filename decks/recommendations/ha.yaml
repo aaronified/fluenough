@@ -1,0 +1,65 @@
+# # Popular works of Hausa literature and cinema that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-ha"
+language: "ha"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Ruwan Bagaja
+  - id: "ha-rec-ruwan-bagaja"
+    medium: "book"
+    title: { text: "Ruwan Bagaja" }
+    creator: ["ha-abubakar-imam"]
+    year: 1934
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A Hausa novel by Abubakar Imam, written for a literature competition in 1933 and first published in 1934 by the Literature Bureau in Zaria. Its title means Water of Cure, and it is a quest story of a young man who sets out to find it." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title Ruwan Bagaja mean?" }, options: { en: ["Water of Cure", "The Parrot's Tales", "Speaking Is Profitable"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who organised the literature competition for which it was written?" }, options: { en: ["Abubakar Imam", "Rupert East", "Mervyn Hiskett"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it first published?" }, options: { en: ["1976", "1955", "1934"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Magana Jari Ce
+  - id: "ha-rec-magana-jari-ce"
+    medium: "book"
+    title: { text: "Magana Jari Ce" }
+    creator: ["ha-abubakar-imam"]
+    year: 1937
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A trilogy of novels by Abubakar Imam, regarded as one of the most significant literary works written in the Hausa language. It tells of a young prince, Musa, and his pet parrot Aku, who entertains him with stories. The first part was published in 1937." }
+    questions:
+      - { id: "q1", prompt: { en: "How many parts does the work have?" }, options: { en: ["Three", "Seven", "Twelve"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is Aku?" }, options: { en: ["A horse", "The prince's pet parrot", "The vizier's son"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who wrote it?" }, options: { en: ["Muhammadu Bello Kagara", "Rupert East", "Abubakar Imam"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Abubakar Tafawa Balewa
+  - id: "ha-rec-shaihu-umar"
+    medium: "book"
+    title: { text: "Shaihu Umar" }
+    creator: ["ha-abubakar-tafawa-balewa"]
+    year: 1934
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A Hausa novella by Abubakar Tafawa Balewa, written in 1933 at the request of Rupert East, head of the colonial Translation Bureau, and first published in 1934. The protagonist, Shaihu Umar, recounts his life; its themes include the trans-Saharan slave trade, family relationships and submission to the will of God. Adamu Halilu filmed it in 1976." }
+    questions:
+      - { id: "q1", prompt: { en: "Who asked Balewa to write it in order to promote Hausa literature?" }, options: { en: ["Rupert East", "Adamu Halilu", "Abubakar Imam"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is its form?" }, options: { en: ["A play in verse", "A novella", "A newspaper"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who filmed it in 1976?" }, options: { en: ["Ali Nuhu", "Rupert East", "Adamu Halilu"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Mansoor (film)
+  - id: "ha-rec-mansoor"
+    medium: "film"
+    title: { text: "Mansoor" }
+    creator: ["ha-ali-nuhu"]
+    year: 2017
+    level: "A2"
+    briefing: { en: "A 2017 Nigerian drama film directed by Ali Nuhu and produced by Naziru Danhajiya, with Umar M Shareef in the title role. It won the award for Best Indigenous Movie of the Year in the Hausa category at the Africa Magic Viewers' Choice Awards 2018." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Adamu Halilu", "Ali Nuhu", "Naziru Danhajiya"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which award did it win in the Hausa category in 2018?" }, options: { en: ["Best Indigenous Movie of the Year", "Best Song of the Year", "Best Documentary"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who plays Mansoor, the title role?" }, options: { en: ["Ali Nuhu", "Baballe Hayatu", "Umar M Shareef"] }, answer: 3 }
+    tags: ["unreviewed"]
