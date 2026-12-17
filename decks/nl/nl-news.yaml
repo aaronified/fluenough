@@ -1,0 +1,348 @@
+schema: 1
+id: "nl-news"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Dutch entries (CC BY-SA 4.0), kaikki.org dump of 2026-12-17; word ranking by OpenSubtitles 2018 frequency (hermitdave FrequencyWords)"
+theme: "news"
+tags: ["unreviewed"]
+cards:
+  - id: "nl-5970"
+    target: "journalistiek"
+    ipa: "jɑurnaːlɪˈstik"
+    phonetic: "[jɑʊrnaːlɪˈstik]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5971"
+    target: "nieuws"
+    ipa: "nius"
+    phonetic: "[nius]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5972"
+    target: "informatie"
+    ipa: "ɪnfɔrˈmaːtsi"
+    phonetic: "[ɪɱfɔrˈmaːtsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "informaties" }]
+  - id: "nl-5973"
+    target: "pers"
+    ipa: "pɛrs"
+    phonetic: "[pɛrs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "persen" }]
+  - id: "nl-5974"
+    target: "verslag"
+    ipa: "vərˈslɑx"
+    phonetic: "[vərˈslɑx]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verslagen" }]
+  - id: "nl-5975"
+    target: "melden"
+    ipa: "ˈmɛldən"
+    phonetic: "[ˈmɛlˤdən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5976"
+    target: "artikel"
+    ipa: "ɑrˈtikəl"
+    phonetic: "[ɑrˈtikəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "artikelen" }]
+  - id: "nl-5977"
+    target: "berichten"
+    ipa: "bəˈrɪxtən"
+    phonetic: "[bəˈrɪxtən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5978"
+    target: "interview"
+    ipa: "ˈɪntərviʋ"
+    phonetic: "[ˈɪntərviʋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "interviews" }]
+  - id: "nl-5979"
+    target: "info"
+    ipa: "ˈɪnfoː"
+    phonetic: "[ˈɪɱfoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-5980"
+    target: "persconferentie"
+    ipa: "ˈpɛrskɔnfəˌrɛntsi"
+    phonetic: "[ˈpɛrskɔɱfəˌrɛntsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "persconferenties" }]
+  - id: "nl-5981"
+    target: "informeren"
+    ipa: "ˈɪnfɔrmərən"
+    phonetic: "[ˈɪɱfɔrmərən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5982"
+    target: "rapporteren"
+    ipa: "ˈrɑpɔrtərən"
+    phonetic: "[ˈrɑpɔrtərən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5983"
+    target: "magazine"
+    ipa: "ˈmɛɡəˌziːn"
+    phonetic: "[ˈmɛɡəˌziːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "magazines" }]
+  - id: "nl-5984"
+    target: "publiceren"
+    ipa: "ˌpybliˈseːrən"
+    phonetic: "[ˌpybliˈsɪːrən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5985"
+    target: "interviewen"
+    ipa: "ˈɪntərviʋən"
+    phonetic: "[ˈɪntərviʋən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5986"
+    target: "aankondigen"
+    ipa: "ˈaːŋkɔndəɣən"
+    phonetic: "[ˈaːŋkɔndəɣən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5987"
+    target: "meedelen"
+    ipa: "ˈmeːdeːlən"
+    phonetic: "[ˈmeɪdeːlən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5988"
+    target: "journaal"
+    ipa: "ʒurˈnaːl"
+    phonetic: "[ʒurˈnaːlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "journaals" }]
+  - id: "nl-5989"
+    target: "omroep"
+    ipa: "ˈɔmrup"
+    phonetic: "[ˈɔmrup]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "omroepen" }]
+  - id: "nl-5990"
+    target: "folder"
+    ipa: "ˈfɔldər"
+    phonetic: "[ˈfɔlˤdər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "folders" }]
+  - id: "nl-5991"
+    target: "bekendmaken"
+    ipa: "bəˈkɛntmaːkən"
+    phonetic: "[bəˈkɛntmaːkən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5992"
+    target: "weerbericht"
+    ipa: "ˈʋeːrbərɪxt"
+    phonetic: "[ˈʋɪːrbərɪxt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "weerberichten" }]
+  - id: "nl-5993"
+    target: "hoofdredacteur"
+    ipa: "ˈɦoːftreːdɑkˌtøːr"
+    phonetic: "[ˈɦoʊftreːdɑkˌtʏːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoofdredacteurs" }]
+  - id: "nl-5994"
+    target: "correspondent"
+    ipa: "kɔrəspɔnˈdɛnt"
+    phonetic: "[kɔrəspɔnˈdɛnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "correspondenten" }]
+  - id: "nl-5995"
+    target: "krantenkop"
+    ipa: "ˈkrɑntəŋkɔp"
+    phonetic: "[ˈkrɑntəŋkɔp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "krantenkoppen" }]
+  - id: "nl-5996"
+    target: "drukkerij"
+    ipa: "drʏkəˈrɛi"
+    phonetic: "[drʏkəˈrɛɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "drukkerijen" }]
+  - id: "nl-5997"
+    target: "achtergrondinformatie"
+    ipa: "ˈɑxtərɣrɔntɪnfɔrˌmaːtsi"
+    phonetic: "[ˈɑxtərɣrɔntɪɱfɔrˌmaːtsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "achtergrondinformaties" }]
+  - id: "nl-5998"
+    target: "uitzenden"
+    ipa: "ˈœytsɛndən"
+    phonetic: "[ˈœʏtsɛndən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
+  - id: "nl-5999"
+    target: "antenne"
+    ipa: "ˌɑnˈtɛnə"
+    phonetic: "[ˌɑnˈtɛnə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "antennes" }]
+  - id: "nl-6000"
+    target: "kanaal"
+    ipa: "kaːˈnaːl"
+    phonetic: "[kaːˈnaːlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kanalen" }]
+  - id: "nl-6001"
+    target: "redactie"
+    ipa: "rəˈdɑktsi"
+    phonetic: "[rəˈdɑktsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "redacties" }]
+  - id: "nl-6002"
+    target: "uitgeverij"
+    ipa: "œytxəvəˈrɛi"
+    phonetic: "[œʏtxəvəˈrɛɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["news"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "uitgeverijen" }]
+  - id: "nl-6003"
+    target: "verkondigen"
+    ipa: "vərˈkɔndəɣən"
+    phonetic: "[vərˈkɔndəɣən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["news"]
+    bases: "self"
