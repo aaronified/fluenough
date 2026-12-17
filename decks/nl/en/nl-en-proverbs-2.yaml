@@ -5,7 +5,7 @@ kind: "layer"
 core: "nl-proverbs-2"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Proverbs 2"
-description: "26 Dutch sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Dutch speaker: please report any mistake."
+description: "25 Dutch sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Dutch speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
@@ -23,6 +23,9 @@ cards:
       "literal": "Literally, “a fox does lose its hairs, but not its antics”."
     bases:
       "wel": "the opposite of not"
+      "zijn": "his; its (possessive determiner)"
+      "haren": "hair (collection of hairs)"
+      "streken": "prank, trick, antic"
   "nl-8329":
     native: "to err is human"
     bases:
@@ -39,6 +42,7 @@ cards:
     native: "after a storm comes a calm"
     bases:
       "zonneschijn": "sunshine"
+      "na": "after"
   "nl-8332":
     native: "the wish has given rise to the thought (used to describe wishful thinking)"
     notes:
@@ -50,12 +54,14 @@ cards:
     bases:
       "hoe": "how"
       "zielen": "soul"
+      "meer": "comparative degree of veel: more"
   "nl-8334":
     native: "one has to invest before one can reap the profits or rewards"
     notes:
       "literal": "Literally, “costs precede earnings”."
     bases:
       "baat": "profit, advantage, boon"
+      "kost": "cost, expenses"
   "nl-8335":
     native: "nothing ventured, nothing gained; it is worth a shot; he who dares, wins; fortune favors the bold"
     bases:
@@ -85,11 +91,6 @@ cards:
       "literal": "Literally, “who does not honour small things, is not worthy of great things”."
     bases:
       "eert": "to honor/honour, to pay homage/respects"
-  "nl-8340":
-    native: "in choosing a marriage partner, factors such as character are more important than looks"
-    bases:
-      "wijf": "woman, potentially being as pejorative as bitch"
-      "lijf": "a body"
   "nl-8341":
     native: "all cats are grey in the dark"
     notes:
@@ -126,7 +127,7 @@ cards:
     notes:
       "literal": "Literally, “in the land of the blind, one-eye is king”."
     bases:
-      "blinden": "window shutter"
+      "blinden": "blind person"
       "eenoog": "one-eye"
   "nl-8347":
     native: "there is nothing new under the sun"

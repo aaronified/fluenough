@@ -20,7 +20,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "van", ref: "nl-0827" }, { word: "dik", ref: "nl-2106" }, { word: "hout", ref: "nl-5691" }, { word: "zaagt", ref: "nl-1802" }, { word: "men", ref: "nl-1424" }, { word: "planken", ref: "nl-6620" }]
+    bases: [{ word: "van", ref: "nl-0827" }, { word: "dik", ref: "nl-2106" }, { word: "hout", ref: "nl-5691" }, { word: "zaagt", base: "zagen" }, { word: "men", ref: "nl-1424" }, { word: "planken", ref: "nl-6620" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -125,7 +125,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "te", ref: "nl-1905" }, { word: "mooi", ref: "nl-2151" }, { word: "om", ref: "nl-2321" }, { word: "waar", ref: "nl-0836" }, { word: "zijn", ref: "nl-0837" }]
+    bases: [{ word: "te", ref: "nl-1905" }, { word: "mooi", ref: "nl-2151" }, { word: "om", ref: "nl-2321" }, { word: "waar", base: "waar" }, { word: "zijn", ref: "nl-0837" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -146,7 +146,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "waar", ref: "nl-0836" }, { word: "een", ref: "nl-0109" }, { word: "wil", ref: "nl-1813" }, { word: "is", ref: "nl-0837" }, { word: "weg", ref: "nl-3004" }]
+    bases: [{ word: "waar", ref: "nl-0836" }, { word: "een", ref: "nl-0109" }, { word: "wil", base: "wil" }, { word: "is", ref: "nl-0837" }, { word: "weg", ref: "nl-3004" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -432,7 +432,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "zachte", ref: "nl-2152" }, { word: "heelmeesters", base: "heelmeester" }, { word: "maken", ref: "nl-1800" }, { word: "stinkende", base: "stinken" }, { word: "wonden", ref: "nl-5179" }]
+    bases: [{ word: "zachte", ref: "nl-2152" }, { word: "heelmeesters", base: "heelmeester" }, { word: "maken", ref: "nl-1800" }, { word: "stinkende", base: "stinken" }, { word: "wonden", base: "wond" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -453,7 +453,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "wijn", ref: "nl-2734" }, { word: "na", ref: "nl-0826" }, { word: "bier", ref: "nl-2733" }, { word: "geeft", ref: "nl-1834" }, { word: "plezier", base: "plezier" }]
+    bases: [{ word: "wijn", ref: "nl-2734" }, { word: "na", base: "na" }, { word: "bier", ref: "nl-2733" }, { word: "geeft", ref: "nl-1834" }, { word: "plezier", base: "plezier" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -474,7 +474,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "bier", ref: "nl-2733" }, { word: "na", ref: "nl-0826" }, { word: "wijn", ref: "nl-2734" }, { word: "geeft", ref: "nl-1834" }, { word: "venijn", base: "venijn" }]
+    bases: [{ word: "bier", ref: "nl-2733" }, { word: "na", base: "na" }, { word: "wijn", ref: "nl-2734" }, { word: "geeft", ref: "nl-1834" }, { word: "venijn", base: "venijn" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"

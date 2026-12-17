@@ -39,7 +39,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "beter", ref: "nl-0124" }, { word: "een", ref: "nl-0109" }, { word: "vogel", ref: "nl-3702" }, { word: "in", ref: "nl-0825" }, { word: "de", ref: "nl-0820" }, { word: "hand", ref: "nl-3207" }, { word: "dan", ref: "nl-1932" }, { word: "tien", ref: "nl-0118" }, { word: "lucht", base: "lucht" }]
+    bases: [{ word: "beter", ref: "nl-0124" }, { word: "een", ref: "nl-0109" }, { word: "vogel", ref: "nl-3702" }, { word: "in", ref: "nl-0825" }, { word: "de", ref: "nl-0820" }, { word: "hand", ref: "nl-3207" }, { word: "dan", base: "dan" }, { word: "tien", ref: "nl-0118" }, { word: "lucht", base: "lucht" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -58,7 +58,7 @@ cards:
     level: "B1"
     modes: ["recognition", "listening"]
     register: "neutral"
-    bases: [{ word: "alle", ref: "nl-1900" }, { word: "wegen", ref: "nl-6784" }, { word: "leiden", ref: "nl-5496" }, { word: "naar", ref: "nl-0826" }, { word: "Rome", base: "Rome" }]
+    bases: [{ word: "alle", base: "alle" }, { word: "wegen", ref: "nl-3004" }, { word: "leiden", ref: "nl-5496" }, { word: "naar", ref: "nl-0826" }, { word: "Rome", base: "Rome" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -279,7 +279,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "alle", ref: "nl-1900" }, { word: "beetjes", ref: "nl-2000" }, { word: "helpen", ref: "nl-1831" }]
+    bases: [{ word: "alle", base: "alle" }, { word: "beetjes", ref: "nl-2000" }, { word: "helpen", ref: "nl-1831" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -321,7 +321,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "boontje", ref: "nl-5228" }, { word: "komt", ref: "nl-0840" }, { word: "om", ref: "nl-2321" }, { word: "zijn", ref: "nl-0837" }, { word: "loontje", ref: "nl-5107" }]
+    bases: [{ word: "boontje", ref: "nl-5228" }, { word: "komt", ref: "nl-0840" }, { word: "om", ref: "nl-2321" }, { word: "zijn", base: "zijn" }, { word: "loontje", ref: "nl-5107" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -460,7 +460,7 @@ cards:
     level: "B1"
     modes: ["recognition", "listening"]
     register: "neutral"
-    bases: [{ word: "hoop", ref: "nl-2010" }, { word: "doet", ref: "nl-1843" }, { word: "leven", ref: "nl-5471" }]
+    bases: [{ word: "hoop", base: "hoop" }, { word: "doet", ref: "nl-1843" }, { word: "leven", ref: "nl-5471" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"

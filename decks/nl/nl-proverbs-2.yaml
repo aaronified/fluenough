@@ -60,7 +60,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "een", ref: "nl-0109" }, { word: "vos", ref: "nl-3713" }, { word: "verliest", ref: "nl-2411" }, { word: "wel", base: "wel" }, { word: "zijn", ref: "nl-0837" }, { word: "haren", ref: "nl-1405" }, { word: "maar", ref: "nl-0822" }, { word: "niet", ref: "nl-0834" }, { word: "streken", ref: "nl-5850" }]
+    bases: [{ word: "een", ref: "nl-0109" }, { word: "vos", ref: "nl-3713" }, { word: "verliest", ref: "nl-2411" }, { word: "wel", base: "wel" }, { word: "zijn", base: "zijn" }, { word: "haren", base: "haar" }, { word: "maar", ref: "nl-0822" }, { word: "niet", ref: "nl-0834" }, { word: "streken", base: "streek" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -119,7 +119,7 @@ cards:
     level: "B1"
     modes: ["recognition", "listening"]
     register: "neutral"
-    bases: [{ word: "na", ref: "nl-0826" }, { word: "regen", ref: "nl-5034" }, { word: "komt", ref: "nl-0840" }, { word: "zonneschijn", base: "zonneschijn" }]
+    bases: [{ word: "na", base: "na" }, { word: "regen", ref: "nl-5034" }, { word: "komt", ref: "nl-0840" }, { word: "zonneschijn", base: "zonneschijn" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -159,7 +159,7 @@ cards:
     level: "B1"
     modes: ["recognition", "listening"]
     register: "neutral"
-    bases: [{ word: "hoe", base: "hoe" }, { word: "meer", ref: "nl-5642" }, { word: "zielen", base: "ziel" }, { word: "vreugd", ref: "nl-5949" }]
+    bases: [{ word: "hoe", base: "hoe" }, { word: "meer", base: "meer" }, { word: "zielen", base: "ziel" }, { word: "vreugd", ref: "nl-5949" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -180,7 +180,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "de", ref: "nl-0820" }, { word: "kost", ref: "nl-5527" }, { word: "gaat", ref: "nl-0841" }, { word: "voor", ref: "nl-0828" }, { word: "baat", base: "baat" }, { word: "uit", ref: "nl-2318" }]
+    bases: [{ word: "de", ref: "nl-0820" }, { word: "kost", base: "kost" }, { word: "gaat", ref: "nl-0841" }, { word: "voor", ref: "nl-0828" }, { word: "baat", base: "baat" }, { word: "uit", ref: "nl-2318" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -293,25 +293,6 @@ cards:
       basis: "oral-tradition"
       jurisdiction: "NL"
       rights_checked: "2026-12-17"
-  - id: "nl-8340"
-    target: "die een wijf trouwt om het schoon lijf, verliest het lijf en houdt het wijf"
-    ipa: "di ən ʋɛif trɑut ɔm ɦɛt sxoːn lɛif vərˈlist ɦɛt lɛif ɛn ɦɑut ɦɛt ʋɛif"
-    phonetic: "[di ən ʋɛɪf trɑʊt ɔm ɦɛt sxoʊn lɛɪf fərˈlist ɦɛt lɛɪf ɛn ɦɑʊt ɦɛt ʋɛɪf]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    level: "B1"
-    modes: ["recognition", "listening"]
-    register: "neutral"
-    bases: [{ word: "die", ref: "nl-1411" }, { word: "een", ref: "nl-0109" }, { word: "wijf", base: "wijf" }, { word: "trouwt", ref: "nl-6465" }, { word: "om", ref: "nl-2321" }, { word: "het", ref: "nl-0829" }, { word: "schoon", ref: "nl-5391" }, { word: "lijf", base: "lijf" }, { word: "verliest", ref: "nl-2411" }, { word: "en", ref: "nl-0821" }, { word: "houdt", ref: "nl-2400" }]
-    source:
-      author: "anonymous"
-      collection: "en.wiktionary.org: Dutch proverb entries"
-      date: "2026"
-      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-12-17; community-edited, no named original collection; the wording and the English gloss are the entry's"
-      url: "https://en.wiktionary.org/wiki/die_een_wijf_trouwt_om_het_schoon_lijf,_verliest_het_lijf_en_houdt_het_wijf"
-      basis: "oral-tradition"
-      jurisdiction: "NL"
-      rights_checked: "2026-12-17"
   - id: "nl-8341"
     target: "bij nacht zijn alle katten grauw"
     ipa: "bɛi nɑxt zɛin ˈɑlə ˈkɑtən ɣrɑu"
@@ -323,7 +304,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "bij", ref: "nl-3718" }, { word: "nacht", ref: "nl-2210" }, { word: "zijn", ref: "nl-0837" }, { word: "alle", ref: "nl-1900" }, { word: "katten", ref: "nl-3701" }, { word: "grauw", base: "grauw" }]
+    bases: [{ word: "bij", ref: "nl-2317" }, { word: "nacht", ref: "nl-2210" }, { word: "zijn", ref: "nl-0837" }, { word: "alle", ref: "nl-1900" }, { word: "katten", ref: "nl-3701" }, { word: "grauw", base: "grauw" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
@@ -428,7 +409,7 @@ cards:
     register: "neutral"
     notes:
       - { id: "literal", kind: "note" }
-    bases: [{ word: "in", ref: "nl-0825" }, { word: "het", ref: "nl-0829" }, { word: "land", ref: "nl-2303" }, { word: "der", ref: "nl-0820" }, { word: "blinden", base: "blind" }, { word: "is", ref: "nl-0837" }, { word: "eenoog", base: "eenoog" }, { word: "koning", ref: "nl-6106" }]
+    bases: [{ word: "in", ref: "nl-0825" }, { word: "het", ref: "nl-0829" }, { word: "land", ref: "nl-2303" }, { word: "der", ref: "nl-0820" }, { word: "blinden", base: "blinde" }, { word: "is", ref: "nl-0837" }, { word: "eenoog", base: "eenoog" }, { word: "koning", ref: "nl-6106" }]
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Dutch proverb entries"
