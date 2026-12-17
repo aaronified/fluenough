@@ -1,0 +1,80 @@
+# Finnish situation sheets (wiki/Deck-Format.md, "Situations files"): lists of card ids from the A1 decks, never card text. Every id is a card of a Finnish deck; the choice of cards follows the phrasebook and the word units. Not yet checked by a Finnish speaker.
+schema: 1
+id: "fi-situations"
+name: "Finnish situations"
+kind: situations
+language: { code: fi, iso639_3: fin, name: Finnish, script: latin, tts: fi-FI, icon: "S" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments, taken from the phrasebook and the word decks. Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and introductions" }
+    phrases: ["fi-0003", "fi-0011", "fi-0012", "fi-0013", "fi-0026", "fi-0027", "fi-0028", "fi-0029", "fi-0014"]
+    words: ["fi-0004", "fi-0001", "fi-0002", "fi-0121", "fi-0065"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["fi-0024", "fi-0021", "fi-0014"]
+    words: ["fi-0552", "fi-0544", "fi-0531", "fi-0124", "fi-0555", "fi-0424", "fi-0149", "fi-0533", "fi-0362", "fi-0529"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["fi-0021", "fi-0014", "fi-0019"]
+    words: ["fi-0513", "fi-0514", "fi-0515", "fi-0516", "fi-0517", "fi-0518", "fi-0519", "fi-0520", "fi-0521", "fi-0522", "fi-0523", "fi-0524", "fi-0528", "fi-0144", "fi-0149", "fi-0380", "fi-0274", "fi-0275"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["fi-0022", "fi-0030", "fi-0019"]
+    words: ["fi-0450", "fi-0451", "fi-0452", "fi-0453", "fi-0454", "fi-0007", "fi-0487", "fi-0488", "fi-0455", "fi-0460", "fi-0461", "fi-0480", "fi-0493", "fi-0492", "fi-0494", "fi-0496", "fi-0497", "fi-0495", "fi-0138", "fi-0156"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    phrases: ["fi-0023", "fi-0016"]
+    words: ["fi-0420", "fi-0421", "fi-0594", "fi-0602", "fi-0290", "fi-0291", "fi-0561", "fi-0573", "fi-0574", "fi-0580", "fi-0570", "fi-0575"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Roads and directions" }
+    phrases: ["fi-0015", "fi-0024"]
+    words: ["fi-0531", "fi-0532", "fi-0530", "fi-0533", "fi-0534", "fi-0529", "fi-0362", "fi-0535", "fi-0536", "fi-0537", "fi-0543", "fi-0544", "fi-0549"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and stations" }
+    phrases: ["fi-0024"]
+    words: ["fi-0546", "fi-0554", "fi-0553", "fi-0550", "fi-0551", "fi-0555", "fi-0559", "fi-0545", "fi-0335"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["fi-0020", "fi-0019"]
+    words: ["fi-0601", "fi-0606", "fi-0625", "fi-0648", "fi-0647", "fi-0655", "fi-0451", "fi-0668", "fi-0669", "fi-0650", "fi-0651"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post office" }
+    phrases: ["fi-0014"]
+    words: ["fi-0600", "fi-0633", "fi-0124", "fi-0384", "fi-0622", "fi-0522", "fi-0126", "fi-0435"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money" }
+    phrases: ["fi-0021"]
+    words: ["fi-0599", "fi-0417", "fi-0521", "fi-0520", "fi-0522", "fi-0516", "fi-0149", "fi-0418", "fi-0515"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["fi-0023", "fi-0016", "fi-0015"]
+    words: ["fi-0422", "fi-0594", "fi-0420", "fi-0435", "fi-0290", "fi-0602"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School and study" }
+    phrases: ["fi-0016", "fi-0018", "fi-0025"]
+    words: ["fi-0129", "fi-0128", "fi-0620", "fi-0623", "fi-0616", "fi-0596", "fi-0153", "fi-0151", "fi-0150", "fi-0163", "fi-0164", "fi-0165"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["fi-0026", "fi-0027"]
+    words: ["fi-0413", "fi-0415", "fi-0414", "fi-0437", "fi-0436", "fi-0438", "fi-0416", "fi-0418", "fi-0434", "fi-0419"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["fi-0015", "fi-0024", "fi-0021"]
+    words: ["fi-0559", "fi-0557", "fi-0547", "fi-0556", "fi-0548", "fi-0545", "fi-0553", "fi-0601", "fi-0533", "fi-0408", "fi-0546"]
