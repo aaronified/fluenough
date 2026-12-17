@@ -1,0 +1,72 @@
+# Arabic sentences taken whole from usage examples of Wiktionary's Arabic entries (CC BY-SA), with the entry's own romanisation and English; only sentences whose every word is a card of an Arabic word deck. Readings are the entry's, made pausal. Nothing is written by the builder.
+schema: 1
+id: "ar-sentences-1"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  - id: "ar-7000"
+    target: "هل الولد في المدرسة؟"
+    reading: "hal al-walad fī al-madrasa"
+    ipa: "hal ʔalwalad fiː ʔalmadrasa"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%87%D9%84" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "الولد", base: "ولد", reading: "walad" }, { word: "في", ref: "ar-2002" }, { word: "المدرسة", base: "مدرسة", reading: "madrasa" }]
+  - id: "ar-7001"
+    target: "كثير من الناس في السوق."
+    reading: "kathīr min an-nās fī as-sūq"
+    ipa: "kaθiːr min ʔannaːs fiː ʔassuːq"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%B3" }
+    bases: [{ word: "كثير", ref: "ar-1702" }, { word: "من", ref: "ar-2012" }, { word: "الناس", base: "ناس", reading: "nās" }, { word: "في", ref: "ar-2002" }, { word: "السوق", base: "سوق", reading: "sūq" }]
+  - id: "ar-7002"
+    target: "هل أنت مجنون؟"
+    reading: "hal anta majnūn"
+    ipa: "hal ʔanta madʒnuːn"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AC%D9%86%D9%88%D9%86" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "أنت", ref: "ar-0004" }, { word: "مجنون", ref: "ar-5395" }]
+  - id: "ar-7003"
+    target: "ما من إنسان في البيت."
+    reading: "mā min insān fī al-bayt"
+    ipa: "maː min ʔinsaːn fiː ʔalbajt"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%A7" }
+    bases: [{ word: "ما", ref: "ar-1000" }, { word: "من", ref: "ar-2012" }, { word: "إنسان", ref: "ar-6313" }, { word: "في", ref: "ar-2002" }, { word: "البيت", base: "بيت", reading: "bayt" }]
+  - id: "ar-7004"
+    target: "كم من كتاب هنا!"
+    reading: "kam min kitāb hunā!"
+    ipa: "kam min kitaːb hunaː"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D9%85" }
+    bases: [{ word: "كم", ref: "ar-1006" }, { word: "من", ref: "ar-2012" }, { word: "كتاب", ref: "ar-3100" }, { word: "هنا", ref: "ar-2000" }]
+  - id: "ar-7005"
+    target: "من أي بلد أنت؟"
+    reading: "min ayy balad anta"
+    ipa: "min ʔajj balad ʔanta"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D9%8A" }
+    bases: [{ word: "من", ref: "ar-2012" }, { word: "أي", ref: "ar-1007" }, { word: "بلد", ref: "ar-1406" }, { word: "أنت", ref: "ar-0004" }]
+  - id: "ar-7006"
+    target: "هل من أحد هنا؟"
+    reading: "hal min aḥad hunā"
+    ipa: "hal min ʔaħad hunaː"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%AD%D8%AF" }
+    bases: [{ word: "هل", ref: "ar-0437" }, { word: "من", ref: "ar-2012" }, { word: "أحد", ref: "ar-1133" }, { word: "هنا", ref: "ar-2000" }]
