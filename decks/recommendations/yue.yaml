@@ -1,0 +1,88 @@
+# Popular works of the Cantonese-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each entry names the English Wikipedia page its briefing and questions are taken from.
+# Title readings are Jyutping with narrow tones, written by hand (no transcription engine for yue yet): to be checked by a reviewer.
+schema: 1
+kind: "recommendations"
+id: "recommendations-yue"
+language: "yue"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/Infernal_Affairs
+  - id: "yue-rec-mou-gaan-dou"
+    medium: "film"
+    title: { text: "無間道", reading: "mou4 gaan3 dou6", ipa: "mou˨˩ kaːn˧˧ tou˨˨" }
+    creator: ["yue-andrew-lau", "yue-alan-mak"]
+    year: 2002
+    level: "B1"
+    briefing: { en: "A Hong Kong crime film about an undercover police officer who infiltrates a triad and a police officer who secretly works for the triad. It won Best Film at the 22nd Hong Kong Film Awards and was remade by Martin Scorsese as The Departed." }
+    questions:
+      - { id: "q1", prompt: { en: "Which Hollywood remake was made of this film?" }, options: { en: ["The Departed", "Heat", "Casino"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who does Chan Wing-yan work for while pretending to be a gangster?" }, options: { en: ["A bank", "The police", "A newspaper"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which city is the film set?" }, options: { en: ["Shanghai", "Macau", "Hong Kong"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Kung_Fu_Hustle
+  - id: "yue-rec-gung-fu"
+    medium: "film"
+    title: { text: "功夫", reading: "gung1 fu1", ipa: "kʊŋ˥˥ fu˥˥" }
+    creator: ["yue-stephen-chow"]
+    year: 2004
+    level: "B1"
+    briefing: { en: "A comedy set in 1940s Shanghai about Sing, a small-time thief who tries to join the powerful Axe Gang. Much of the action takes place in Pigsty Alley, a poor slum whose tenants are secretly kung fu masters." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the gang Sing wants to join?" }, options: { en: ["The Axe Gang", "The Red Dragons", "The Night Owls"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the slum where much of the action takes place called?" }, options: { en: ["Dragon Street", "Pigsty Alley", "Tea House Lane"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which decade is the film set?" }, options: { en: ["The 1860s", "The 1970s", "The 1940s"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Shaolin_Soccer
+  - id: "yue-rec-siu-lam-zuk-kau"
+    medium: "film"
+    title: { text: "少林足球", reading: "siu2 lam4 zuk1 kau4", ipa: "siu˧˥ lɐm˨˩ tsʊk˥˥ kʰɐu˨˩" }
+    creator: ["yue-stephen-chow"]
+    year: 2001
+    level: "B1"
+    briefing: { en: "A comedy in which a former Shaolin monk recruits his old master-brothers to play soccer using their kung fu skills. It won Best Picture and Best Director at the 21st Hong Kong Film Awards." }
+    questions:
+      - { id: "q1", prompt: { en: "What sport do the brothers play?" }, options: { en: ["Soccer", "Basketball", "Tennis"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who recruits the old master-brothers?" }, options: { en: ["A policeman", "A former Shaolin monk", "A baker"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is Mui's job, played by Zhao Wei?" }, options: { en: ["Teacher", "Doctor", "Baker"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Chungking_Express
+  - id: "yue-rec-chung-hing-sam-lam"
+    medium: "film"
+    title: { text: "重慶森林", reading: "cung4 hing3 sam1 lam4", ipa: "tsʰʊŋ˨˩ hɪŋ˧˧ sɐm˥˥ lɐm˨˩" }
+    creator: ["yue-wong-kar-wai"]
+    year: 1994
+    level: "B2"
+    briefing: { en: "A film made of two stories, each about a lovesick Hong Kong police officer. The title refers to Chungking Mansions in Tsim Sha Tsui and to a food stand in Lan Kwai Fong, and the film won Best Picture at the Hong Kong Film Awards." }
+    questions:
+      - { id: "q1", prompt: { en: "How many stories does the film tell?" }, options: { en: ["Two", "Three", "Five"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What are the main male characters?" }, options: { en: ["Chefs", "Police officers", "Taxi drivers"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is Chungking Mansions?" }, options: { en: ["A famous temple", "A restaurant", "A building in Tsim Sha Tsui"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/A_Better_Tomorrow
+  - id: "yue-rec-jing-hung-bun-sik"
+    medium: "film"
+    title: { text: "英雄本色", reading: "jing1 hung4 bun2 sik1", ipa: "jɪŋ˥˥ hʊŋ˨˩ pun˧˥ sɪk˥˥" }
+    creator: ["yue-john-woo"]
+    year: 1986
+    level: "B2"
+    briefing: { en: "A crime film in which Ho, a triad member and counterfeiter, is imprisoned after his subordinate betrays him. After his release he tries to make peace with his brother Kit, a police officer. It was the number one movie of 1986 in Hong Kong." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Ho's brother Kit?" }, options: { en: ["A policeman", "A doctor", "A teacher"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who betrays Ho?" }, options: { en: ["His brother", "His subordinate Shing", "His friend Mark"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How well did the film do at the Hong Kong box office in 1986?" }, options: { en: ["It was a flop", "It came tenth", "It was the number one movie"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Ip_Man_(film)
+  - id: "yue-rec-jip-man"
+    medium: "film"
+    title: { text: "葉問", reading: "jip6 man6", ipa: "jip˨ mɐn˨˨" }
+    creator: ["yue-wilson-yip"]
+    year: 2008
+    level: "B1"
+    briefing: { en: "A film set mostly in Foshan during the Second Sino-Japanese War, with Donnie Yen as the title character. Ip Man surrenders to the occupying Japanese and later fights General Miura in a public square." }
+    questions:
+      - { id: "q1", prompt: { en: "Which actor plays Ip Man?" }, options: { en: ["Donnie Yen", "Tony Leung", "Jackie Chan"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which city is the story set?" }, options: { en: ["Guangzhou", "Foshan", "Hong Kong"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "During which conflict does the story take place?" }, options: { en: ["The Korean War", "The Vietnam War", "The Second Sino-Japanese War"] }, answer: 3 }
+    tags: ["unreviewed"]

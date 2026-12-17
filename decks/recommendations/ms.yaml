@@ -1,0 +1,114 @@
+# Popular works of the Malay-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-ms"
+language: "ms"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "ms-rec-bujang-lapok"
+    medium: "film"
+    title: { text: "Bujang Lapok" }
+    creator: ["ms-p-ramlee"]
+    year: 1957
+    level: "B1"
+    wikidata: "Q4986726"
+    briefing: { en: "A 1957 black-and-white Malay-language comedy film directed by and starring P. Ramlee. Its English title is The Three Over-aged Bachelors, and it is the first film of the Bujang Lapok series." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed it?" }, options: { en: ["Yasmin Ahmad", "P. Ramlee", "Lat"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is its English title?" }, options: { en: ["The Three Over-aged Bachelors", "The Slit Eyes", "The Dumb Luck"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What kind of film is it?" }, options: { en: ["A horror film", "A war film", "A comedy"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "ms-rec-ibu-mertuaku"
+    medium: "film"
+    title: { text: "Ibu Mertuaku" }
+    creator: ["ms-p-ramlee"]
+    year: 1962
+    level: "B1"
+    wikidata: "Q5984908"
+    briefing: { en: "A 1962 black-and-white Malay-language melodrama directed by and starring P. Ramlee. It tells of a tragic romance between a poor musician, Kassim Selamat, and Sabariah, the only daughter of a wealthy woman." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Kassim Selamat's job?" }, options: { en: ["Musician", "Doctor", "Fisherman"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who is Sabariah?" }, options: { en: ["A village teacher", "A rival singer", "The only daughter of a wealthy woman"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What does the film criticise?" }, options: { en: ["Foreign tourists", "The unofficial caste system between rich and poor", "Modern technology"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "ms-rec-tiga-abdul"
+    medium: "film"
+    title: { text: "Tiga Abdul" }
+    creator: ["ms-p-ramlee"]
+    year: 1964
+    level: "B1"
+    wikidata: "Q7801310"
+    briefing: { en: "A 1964 black-and-white Malay-language comedy directed by and starring P. Ramlee. Three brothers are tricked by Sadiq Segaraga, who uses his three daughters to swindle them." }
+    questions:
+      - { id: "q1", prompt: { en: "How many brothers are tricked?" }, options: { en: ["Two", "Seven", "Three"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Which country is the story set in?" }, options: { en: ["The fictional Isketambola", "Malaysia", "Singapore"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which real city is that country loosely based on?" }, options: { en: ["Penang", "Istanbul", "Cairo"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "ms-rec-nujum-pak-belalang"
+    medium: "film"
+    title: { text: "Nujum Pak Belalang" }
+    creator: ["ms-p-ramlee"]
+    year: 1959
+    level: "B1"
+    wikidata: "Q267310"
+    briefing: { en: "A 1959 black-and-white Malay-language comedy directed by and starring P. Ramlee. It is styled as a fairytale and is loosely based on a Malay folk tale." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed and starred in it?" }, options: { en: ["P. Ramlee", "Lat", "Abdullah Hussain"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In what style is the film told?" }, options: { en: ["Like a documentary", "Like a fairytale", "Like a news report"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is it loosely based on?" }, options: { en: ["A Hollywood film", "A newspaper column", "A Malay folk tale"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "ms-rec-kampung-boy"
+    medium: "comic"
+    title: { text: "Kampung Boy" }
+    creator: ["ms-lat"]
+    year: 1979
+    level: "B1"
+    wikidata: "Q7743953"
+    briefing: { en: "An autobiographical graphic novel by Lat about a boy growing up in rural Perak, Malaya, in the 1950s. It was first published in 1979 and its sequel is Town Boy." }
+    questions:
+      - { id: "q1", prompt: { en: "Who made it?" }, options: { en: ["Burhanuddin Md Radzi", "Shahnon Ahmad", "Lat"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "In which state does the boy grow up?" }, options: { en: ["Perak", "Penang", "Johor"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is its sequel called?" }, options: { en: ["City Girl", "Town Boy", "Village Life"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "ms-rec-upin-ipin"
+    medium: "series"
+    title: { text: "Upin & Ipin" }
+    creator: ["ms-burhanuddin-md-radzi"]
+    year: 2007
+    level: "A2"
+    wikidata: "Q3473039"
+    briefing: { en: "A Malaysian children's animated series. The twins Upin and Ipin are five years old and live with their sister Ros and their grandmother Opah in the fictional Kampung Durian Runtuh." }
+    questions:
+      - { id: "q1", prompt: { en: "Who do the twins live with?" }, options: { en: ["Their uncle in the city", "Their sister Ros and grandmother Opah", "Their teacher"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the name of their village?" }, options: { en: ["Kampung Durian Runtuh", "Kampung Boy", "Kampung Pisang"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What kind of series is it?" }, options: { en: ["A news programme", "A cooking show", "An animated children's series"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "ms-rec-talentime"
+    medium: "film"
+    title: { text: "Talentime" }
+    creator: ["ms-yasmin-ahmad"]
+    year: 2009
+    level: "B1"
+    wikidata: "Q116585"
+    briefing: { en: "A Malay-language romantic drama written and directed by Yasmin Ahmad, released in 2009. It was her last feature film before her death in 2009." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote and directed it?" }, options: { en: ["Yasmin Ahmad", "P. Ramlee", "Lat"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it released?" }, options: { en: ["1999", "2009", "1979"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is special about it in her career?" }, options: { en: ["It was her first film", "It was her only comedy", "It was her final feature film"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "ms-rec-interlok"
+    medium: "book"
+    title: { text: "Interlok" }
+    creator: ["ms-abdullah-hussain"]
+    year: 1971
+    level: "C1"
+    script: "latin"
+    wikidata: "Q12688202"
+    briefing: { en: "A 1971 Malay-language novel by Abdullah Hussain. It was compulsory reading for Form 5 students in Malaysian schools and caused a controversy over words said to be offensive to Malaysian Indians." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote it?" }, options: { en: ["Shahnon Ahmad", "Lat", "Abdullah Hussain"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Which school group had to read it?" }, options: { en: ["Form 5 students", "Primary 1 pupils", "University lecturers"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In which year did it first appear?" }, options: { en: ["1951", "1971", "1991"] }, answer: 2 }
+    tags: ["unreviewed"]

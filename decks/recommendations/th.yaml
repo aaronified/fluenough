@@ -1,0 +1,114 @@
+# Popular works of the Thai-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-th"
+language: "th"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "th-rec-uncle-boonmee"
+    medium: "film"
+    title: { text: "ลุงบุญมีระลึกชาติ", reading: "lung bun-mii rá-lʉ́k châat", ipa: "luŋ˧ bun˧.miː˧ raʔ˦˥.lɯk̚˦˥ tɕʰaːt̚˥˩" }
+    creator: ["th-apichatpong-weerasethakul"]
+    year: 2010
+    level: "B2"
+    wikidata: "Q553901"
+    briefing: { en: "A 2010 Thai fantasy drama written and directed by Apichatpong Weerasethakul. It follows the last days of a dying man called Boonmee, who is visited by the spirit of his dead wife and by his lost son in a non-human form." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Wisit Sasanatieng", "Apichatpong Weerasethakul", "Prachya Pinkaew"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which top prize did it win in 2010?" }, options: { en: ["The Palme d'Or", "The Golden Lion", "The Golden Bear"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who visits the dying Boonmee?" }, options: { en: ["Two travelling monks", "A doctor and a policeman", "His dead wife's spirit and his lost son"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "th-rec-shutter"
+    medium: "film"
+    title: { text: "ชัตเตอร์ กดติดวิญญาณ", reading: "chát-dtəə gòt dtìt win-yaan", ipa: "tɕʰat̚˦˥.tɤː˧ kot̚˨˩ tit̚˨˩ win˧.jaːn˧" }
+    creator: ["th-banjong-pisanthanakun"]
+    year: 2004
+    level: "B2"
+    wikidata: "Q1519981"
+    briefing: { en: "A 2004 Thai supernatural horror film directed by Banjong Pisanthanakun and Parkpoom Wongpoom. A photographer and his girlfriend hit a woman with their car, and white shadows then appear in his photographs." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the main character's job?" }, options: { en: ["Teacher", "Doctor", "Photographer"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What appears in his pictures?" }, options: { en: ["White shadows", "Old street signs", "Pictures of his family"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What do the couple do to a woman at the start?" }, options: { en: ["They rent her a room", "They hit her with their car", "They follow her home"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "th-rec-tears-of-the-black-tiger"
+    medium: "film"
+    title: { text: "ฟ้าทะลายโจร", reading: "fáa tá-laai joon", ipa: "faː˦˥ tʰa˦˥.laːj˧ tɕoːn˧" }
+    creator: ["th-wisit-sasanatieng"]
+    year: 2000
+    level: "B2"
+    wikidata: "Q3063172"
+    briefing: { en: "A 2000 Thai action-adventure film written and directed by Wisit Sasanatieng. It tells a tragic romance between Dum, a working-class outlaw, and Rumpoey, a governor's daughter, and it parodies Thai action films and melodramas of the 1950s and 1960s." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is Rumpoey?" }, options: { en: ["The upper-class daughter of a governor", "A working-class outlaw", "A Buddhist monk"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which festival picked it for competition in 2001, a first for a Thai film?" }, options: { en: ["The Berlin Film Festival", "The Venice Film Festival", "The Cannes Film Festival"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What do the film's makers poke fun at?" }, options: { en: ["Modern reality television", "Thai action films and melodramas of the 1950s and 1960s", "Hollywood musicals"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "th-rec-ong-bak"
+    medium: "film"
+    title: { text: "องค์บาก", reading: "ong bàak", ipa: "ʔoŋ˧ baːk̚˨˩" }
+    creator: ["th-prachya-pinkaew"]
+    year: 2003
+    level: "B1"
+    wikidata: "Q831437"
+    briefing: { en: "A 2003 Thai martial arts film directed by Prachya Pinkaew and starring Tony Jaa. Ting, a Muay Thai specialist from a village, travels to Bangkok to recover a stolen Buddha statue head." }
+    questions:
+      - { id: "q1", prompt: { en: "Who stars in the film?" }, options: { en: ["Tony Jaa", "Mario Maurer", "Tadanobu Asano"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Ting go to Bangkok to find?" }, options: { en: ["A lost brother", "A prize-winning buffalo", "The head of a stolen Buddha statue"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which martial art is Ting skilled in?" }, options: { en: ["Judo", "Muay Thai", "Capoeira"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "th-rec-tom-yum-goong"
+    medium: "film"
+    title: { text: "ต้มยำกุ้ง", reading: "dtôm-yam-gûng", ipa: "tom˥˩.jam˧.kuŋ˥˩" }
+    creator: ["th-prachya-pinkaew"]
+    year: 2005
+    level: "B1"
+    wikidata: "Q471911"
+    briefing: { en: "A 2005 Thai martial arts film directed by Prachya Pinkaew and starring Tony Jaa. It was released under other titles abroad, among them Warrior King in the UK and The Protector in the US." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed it?" }, options: { en: ["Nonzee Nimibutr", "Banjong Pisanthanakun", "Prachya Pinkaew"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What was it called in the US?" }, options: { en: ["The Protector", "Warrior King", "Tears of the Tiger"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which earlier Tony Jaa film was made by the same director?" }, options: { en: ["Shutter", "Ong-Bak", "Nang Nak"] }, answer: 2 }
+    tags: ["unreviewed"]
+  - id: "th-rec-bad-genius"
+    medium: "film"
+    title: { text: "ฉลาดเกมส์โกง", reading: "chà-làat geem goong", ipa: "tɕʰa˨˩.laːt̚˨˩ keːm˧ koːŋ˧" }
+    creator: ["th-nattawut-poonpiriya"]
+    year: 2017
+    level: "B2"
+    wikidata: "Q29465710"
+    briefing: { en: "A 2017 Thai heist thriller directed by Nattawut Poonpiriya. Lynn, a straight-A student, devises an exam-cheating scheme that grows to an international level, and the film was inspired by real reports of cheating on the SAT." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of film is it?" }, options: { en: ["A heist thriller", "A ghost story", "A musical"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does the student Lynn devise?" }, options: { en: ["A school newspaper", "An exam-cheating scheme", "A cooking contest"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which social subject does it explore?" }, options: { en: ["Space travel", "Sports betting", "Class inequality"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "th-rec-four-reigns"
+    medium: "book"
+    title: { text: "สี่แผ่นดิน", reading: "sìi pɛ̀ɛn-din", ipa: "siː˨˩ pʰɛːn˨˩.din˧" }
+    creator: ["th-kukrit-pramoj"]
+    year: 1953
+    level: "C1"
+    script: "thai"
+    wikidata: "Q4920006"
+    briefing: { en: "A Thai historical novel by Kukrit Pramoj, serialised in a newspaper in 1951 and 1952 and published as a book in 1953. It follows Phloi, a girl from a noble family brought up in the royal court, through the reigns of Rama V to Rama VIII." }
+    questions:
+      - { id: "q1", prompt: { en: "Which newspaper first printed it?" }, options: { en: ["Bangkok Post", "Siam Rath", "Thai Rath"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who is Phloi?" }, options: { en: ["A foreign diplomat", "A village schoolteacher", "A girl from a noble family who lives at the royal court"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "In which year does absolute monarchy end in the story?" }, options: { en: ["1932", "1782", "1868"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "th-rec-nang-nak"
+    medium: "film"
+    title: { text: "นางนาก", reading: "naang nâak", ipa: "naːŋ˧ naːk̚˥˩" }
+    creator: ["th-nonzee-nimibutr"]
+    year: 1999
+    level: "B2"
+    wikidata: "Q3091253"
+    briefing: { en: "A 1999 Thai supernatural horror film directed by Nonzee Nimibutr. It is based on the legend of Mae Nak Phra Khanong and shows a devoted ghost wife and her unsuspecting husband." }
+    questions:
+      - { id: "q1", prompt: { en: "Which legend is it based on?" }, options: { en: ["The Ramakien", "Mae Nak Phra Khanong", "Khun Chang Khun Phaen"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who is Nak?" }, options: { en: ["A devoted ghost wife", "A royal cook", "A buffalo farmer"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who directed it?" }, options: { en: ["Pen-Ek Ratanaruang", "Wisit Sasanatieng", "Nonzee Nimibutr"] }, answer: 3 }
+    tags: ["unreviewed"]

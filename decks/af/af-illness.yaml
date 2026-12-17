@@ -1,0 +1,430 @@
+schema: 1
+id: "af-illness"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "illness"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-4540"
+    target: "siek"
+    ipa: "sik"
+    phonetic: "[sik]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "My kat is siek.", ipa: "məi kat əs sik", source: "tatoeba:13017831", bases: [{ word: "My", base: "my" }, { word: "kat", base: "kat" }, { word: "is", base: "is" }, { word: "siek", base: "siek" }] }
+      - { target: "Ons is baie siek.", ipa: "ɔns əs ˈbɑjə sik", source: "tatoeba:11101112", bases: [{ word: "Ons", base: "ons" }, { word: "is", base: "is" }, { word: "baie", base: "baie" }, { word: "siek", base: "siek" }] }
+  - id: "af-4541"
+    target: "siekte"
+    ipa: "ˈsiktə"
+    phonetic: "[ˈsiktə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "siektes" }]
+  - id: "af-4542"
+    target: "pyn"
+    ipa: "pəin"
+    phonetic: "[pəi̯n]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pyne" }]
+  - id: "af-4543"
+    target: "hoofpyn"
+    ipa: "ˈɦuəfpəin"
+    phonetic: "[ˈɦuəfpəi̯n]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoofpyne" }]
+    examples:
+      - { target: "Wat 'n hoofpyn!", ipa: "vat ə ˈɦuəfpəin", source: "tatoeba:4873885", bases: [{ word: "Wat", base: "wat" }, { word: "n", base: "'n" }, { word: "hoofpyn", base: "hoofpyn" }] }
+  - id: "af-4544"
+    target: "tandpyn"
+    ipa: "ˈtantpəin"
+    phonetic: "[ˈtantpəi̯n]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tandpyne" }]
+  - id: "af-4545"
+    target: "koors"
+    ipa: "kuərs"
+    phonetic: "[kuərs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4546"
+    target: "verkoue"
+    ipa: "fərˈkœuə"
+    phonetic: "[fərˈkœu̯ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verkoues" }]
+    examples:
+      - { target: "Ek het verkoue gekry.", ipa: "ɛk ɦɛt fərˈkœuə xəˈkrəi", source: "tatoeba:2364372", bases: [{ word: "Ek", base: "ek" }, { word: "het", base: "het" }, { word: "verkoue", base: "verkoue" }, { word: "gekry", base: "kry" }] }
+  - id: "af-4547"
+    target: "wond"
+    ipa: "vɔnt"
+    phonetic: "[vɔnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wonde" }]
+  - id: "af-4548"
+    target: "breuk"
+    ipa: "briøk"
+    phonetic: "[briøk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "breuke" }]
+  - id: "af-4549"
+    target: "pil"
+    ipa: "pəl"
+    phonetic: "[pəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "pille" }]
+  - id: "af-4550"
+    target: "hartaanval"
+    ipa: "ˈɦartɑːnfal"
+    phonetic: "[ˈɦartɑːnfaɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hartaanvalle" }]
+  - id: "af-4551"
+    target: "kanker"
+    ipa: "ˈkaŋkər"
+    phonetic: "[ˈkaŋkər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kankers" }]
+  - id: "af-4552"
+    target: "asma"
+    ipa: "ˈasma"
+    phonetic: "[ˈasma]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4553"
+    target: "apteker"
+    ipa: "ˈaptəkər"
+    phonetic: "[ˈaptəkər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "aptekers" }]
+    examples:
+      - { target: "Hy is geen apteker nie.", ipa: "ɦəi əs xiən ˈaptəkər ni", source: "tatoeba:6005812", bases: [{ word: "Hy", base: "hy" }, { word: "is", base: "is" }, { word: "geen", base: "geen" }, { word: "apteker", base: "apteker" }, { word: "nie", base: "nie" }] }
+  - id: "af-4555"
+    target: "terapie"
+    ipa: "ˈtiərapi"
+    phonetic: "[ˈtiərapi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "terapieë" }]
+  - id: "af-4556"
+    target: "gesondheid"
+    ipa: "xəˈsɔndɦəit"
+    phonetic: "[χəˈsɔndɦəi̯t]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4557"
+    target: "gesond"
+    ipa: "xəˈsɔnt"
+    phonetic: "[χəˈsɔnt]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hulle het 'n gesonde kind en 'n sieke.", ipa: "ˈɦœlə ɦɛt ə xəˈsɔndə kənt ɛn ə ˈsikə", source: "wiktionary:sieke", bases: [{ word: "Hulle", base: "hulle" }, { word: "het", base: "het" }, { word: "n", base: "'n" }, { word: "gesonde", base: "gesond" }, { word: "kind", base: "kind" }, { word: "en", base: "en" }, { word: "sieke", base: "siek" }] }
+  - id: "af-4558"
+    target: "moeg"
+    ipa: "mux"
+    phonetic: "[muχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Is julle moeg?", ipa: "əs ˈjœlə mux", source: "tatoeba:11207921", bases: [{ word: "Is", base: "is" }, { word: "julle", base: "julle" }, { word: "moeg", base: "moeg" }] }
+      - { target: "Ek is moeg.", ipa: "ɛk əs mux", source: "tatoeba:12538840", bases: [{ word: "Ek", base: "ek" }, { word: "is", base: "is" }, { word: "moeg", base: "moeg" }] }
+  - id: "af-4559"
+    target: "sweet"
+    ipa: "sviət"
+    phonetic: "[swiət]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4560"
+    target: "bakterie"
+    ipa: "ˈbaktəri"
+    phonetic: "[ˈbaktəri]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bakterieë" }]
+  - id: "af-4561"
+    target: "entstof"
+    ipa: "ˈɛntstɔf"
+    phonetic: "[ˈɛntstɔf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "entstowwe" }]
+  - id: "af-4562"
+    target: "inenting"
+    ipa: "ˈənəntəŋ"
+    phonetic: "[ˈənəntəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "inentings" }]
+  - id: "af-4563"
+    target: "keel"
+    ipa: "kiəl"
+    phonetic: "[kiəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kele" }]
+  - id: "af-4564"
+    target: "kruk"
+    ipa: "krœk"
+    phonetic: "[krœk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "krukke" }]
+  - id: "af-4565"
+    target: "rolstoel"
+    ipa: "ˈrɔlstul"
+    phonetic: "[ˈrɔɫstuɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rolstoele" }]
+  - id: "af-4566"
+    target: "tandarts"
+    ipa: "ˈtandarts"
+    phonetic: "[ˈtandarts]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tandartse" }]
+  - id: "af-4567"
+    target: "verpleegkundige"
+    ipa: "fərˈpliəxkœndəxə"
+    phonetic: "[fərˈpɫiəχkœndəχə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verpleegkundiges" }]
+  - id: "af-4568"
+    target: "beseer"
+    ipa: "bəˈsiər"
+    phonetic: "[bəˈsiər]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Tom het my beseer.", ipa: "tɔm ɦɛt məi bəˈsiər", source: "tatoeba:6456481", bases: [{ word: "Tom", base: "Tom" }, { word: "het", base: "het" }, { word: "my", base: "my" }, { word: "beseer", base: "beseer" }] }
+  - id: "af-4569"
+    target: "medisyn"
+    ipa: "ˈmiədəsəin"
+    phonetic: "[ˈmiədəsəi̯n]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "medisyne" }]
+  - id: "af-4570"
+    target: "infeksie"
+    ipa: "ˈənfəksi"
+    phonetic: "[ˈənfəksi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "infeksies" }]
+  - id: "af-4571"
+    target: "siekehuis"
+    ipa: "ˈsikəɦœis"
+    phonetic: "[ˈsikəɦœi̯s]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "siekehuise" }]
+  - id: "af-4572"
+    target: "swangerskap"
+    ipa: "ˈsvaŋərskap"
+    phonetic: "[ˈswaŋərskap]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "swangerskappe" }]
+  - id: "af-4573"
+    target: "swanger"
+    ipa: "ˈsvaŋər"
+    phonetic: "[ˈswaŋər]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Sy is swanger.", ipa: "səi əs ˈsvaŋər", source: "tatoeba:5649873", bases: [{ word: "Sy", base: "sy" }, { word: "is", base: "is" }, { word: "swanger", base: "swanger" }] }
+      - { target: "Jy is swanger.", ipa: "jəi əs ˈsvaŋər", source: "tatoeba:1609305", bases: [{ word: "Jy", base: "jy" }, { word: "is", base: "is" }, { word: "swanger", base: "swanger" }] }
+  - id: "af-4574"
+    target: "bloedgroep"
+    ipa: "ˈblutxrup"
+    phonetic: "[ˈbɫutχrup]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bloedgroepe" }]
+  - id: "af-4575"
+    target: "bloedbank"
+    ipa: "ˈblutbaŋk"
+    phonetic: "[ˈbɫutbaŋk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bloedbanke" }]
+  - id: "af-4576"
+    target: "melktand"
+    ipa: "ˈmɛlktant"
+    phonetic: "[ˈmɛɫktant]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "melktande" }]
+  - id: "af-4577"
+    target: "ooginfeksie"
+    ipa: "ˈuəxənfəksi"
+    phonetic: "[ˈuəχənfəksi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ooginfeksies" }]
+  - id: "af-4578"
+    target: "farmasie"
+    ipa: "ˈfarmasi"
+    phonetic: "[ˈfarmasi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4579"
+    target: "bloeddrukmeter"
+    ipa: "ˈbludrœkmətər"
+    phonetic: "[ˈbɫudrœkmətər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bloeddrukmeters" }]
+  - id: "af-4580"
+    target: "bloedoortapping"
+    ipa: "ˈbluduərtapəŋ"
+    phonetic: "[ˈbɫuduərtapəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bloedoortappings" }]
+  - id: "af-4581"
+    target: "aar"
+    ipa: "ɑːr"
+    phonetic: "[ɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["illness"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "are" }]

@@ -13,3 +13,4 @@ Facets a deck builder doubts, for a Finnish reviewer. See [README](README.md). R
 | unit-level | fi-everyday-verbs, fi-more-verbs | meaning: olla, tehdä, pitää, näyttää, voida, osata and similar have many uses; the first one or two Wiktionary senses are taught; confirm | Sonnet builder (fi A1 wave 1) | 2026-12-12 |
 | unit-level | fi-adverbs, fi-location | meaning: many location words are adverbs and postpositions at once (alla, päällä, lähellä); the adverb sense is taught; confirm | Sonnet builder (fi A1 wave 1) | 2026-12-12 |
 | unit-level | fi-numbers-1-20 | meaning: kuusi also means spruce and toinen also means other; the number sense is taught; confirm | Sonnet builder (fi A1 wave 1) | 2026-12-12 |
+| course-wide | recommendations | meaning: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; Native check: confirm each is correct and a fair level | RECO-2 | 2026-12-17 |

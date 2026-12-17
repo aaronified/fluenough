@@ -1,0 +1,139 @@
+schema: 1
+id: "af-grammar-perfect-tense-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "Afrikaans sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org); participles from the Afrikaans entries of English Wiktionary (CC BY-SA 4.0)"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "af-4714"
+    target: "Ek het niks gesê nie."
+    ipa: "ɛk ɦɛt nəks xəˈsɛː ni"
+    phonetic: "[ɛk ɦɛt nəks χəˈsɛː ni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12817956" }
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "het", ref: "af-0465" }, { word: "niks", ref: "af-1384" }, { word: "gesê", base: "sê" }, { word: "nie", ref: "af-0640" }]
+  - id: "af-4715"
+    target: "Tom het alles gemaak."
+    ipa: "tɔm ɦɛt ˈaləs xəˈmɑːk"
+    phonetic: "[tɔm ɦɛt ˈaɫəs χəˈmɑːk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13578019" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "het", ref: "af-0465" }, { word: "alles", ref: "af-1379" }, { word: "gemaak", base: "maak" }]
+  - id: "af-4716"
+    target: "Hy het dit ook gesien."
+    ipa: "ɦəi ɦɛt dət uək xəˈsin"
+    phonetic: "[ɦəi̯ ɦɛt dət uək χəˈsin]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11327590" }
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "het", ref: "af-0465" }, { word: "dit", ref: "af-1376" }, { word: "ook", ref: "af-1733" }, { word: "gesien", base: "sien" }]
+  - id: "af-4717"
+    target: "Het jy van haar gehoor?"
+    ipa: "ɦɛt jəi fan ɦɑːr xəˈɦuər"
+    phonetic: "[ɦɛt jəi̯ fan ɦɑːr χəˈɦuər]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6456448" }
+    bases: [{ word: "Het", ref: "af-0465" }, { word: "jy", ref: "af-0104" }, { word: "van", base: "van" }, { word: "haar", ref: "af-1374" }, { word: "gehoor", base: "hoor" }]
+  - id: "af-4718"
+    target: "Tom het dit nie gedoen nie."
+    ipa: "tɔm ɦɛt dət ni xəˈdun ni"
+    phonetic: "[tɔm ɦɛt dət ni χəˈdun ni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1804139" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "het", ref: "af-0465" }, { word: "dit", ref: "af-1376" }, { word: "nie", ref: "af-0640" }, { word: "gedoen", base: "doen" }]
+  - id: "af-4719"
+    target: "Ziri het boeke gekoop."
+    ipa: "ˈzəri ɦɛt ˈbukə xəˈkuəp"
+    phonetic: "[ˈzəri ɦɛt ˈbukə χəˈkuəp]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13490275" }
+    bases: [{ word: "Ziri", base: "Ziri" }, { word: "het", ref: "af-0465" }, { word: "boeke", base: "boek" }, { word: "gekoop", base: "koop" }]
+  - id: "af-4720"
+    target: "Hy het die boek geskryf."
+    ipa: "ɦəi ɦɛt di buk xəˈskrəif"
+    phonetic: "[ɦəi̯ ɦɛt di buk χəˈskrəi̯f]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13490270" }
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "het", ref: "af-0465" }, { word: "die", ref: "af-0460" }, { word: "boek", ref: "af-2771" }, { word: "geskryf", base: "skryf" }]
+  - id: "af-4721"
+    target: "Hulle het vis geëet."
+    ipa: "ˈɦœlə ɦɛt fəs ˈxiəət"
+    phonetic: "[ˈɦœɫə ɦɛt fəs ˈχiəət]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7986610" }
+    bases: [{ word: "Hulle", ref: "af-0108" }, { word: "het", ref: "af-0465" }, { word: "vis", ref: "af-2308" }, { word: "geëet", base: "eet" }]
+  - id: "af-4722"
+    target: "Ons het wyn gedrink."
+    ipa: "ɔns ɦɛt vəin xəˈdrəŋk"
+    phonetic: "[ɔns ɦɛt vəi̯n χəˈdrəŋk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5529945" }
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "het", ref: "af-0465" }, { word: "wyn", ref: "af-2343" }, { word: "gedrink", base: "drink" }]
+  - id: "af-4723"
+    target: "Het jy alles gelees?"
+    ipa: "ɦɛt jəi ˈaləs xəˈliəs"
+    phonetic: "[ɦɛt jəi̯ ˈaɫəs χəˈɫiəs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3328054" }
+    bases: [{ word: "Het", ref: "af-0465" }, { word: "jy", ref: "af-0104" }, { word: "alles", ref: "af-1379" }, { word: "gelees", base: "lees" }]
+  - id: "af-4724"
+    target: "Wanneer het jy laas gesing?"
+    ipa: "ˈvaniər ɦɛt jəi lɑːs xəˈsəŋ"
+    phonetic: "[ˈvaniər ɦɛt jəi̯ ɫɑːs χəˈsəŋ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1747837" }
+    bases: [{ word: "Wanneer", ref: "af-1304" }, { word: "het", ref: "af-0465" }, { word: "jy", ref: "af-0104" }, { word: "laas", base: "laas" }, { word: "gesing", base: "sing" }]
+  - id: "af-4725"
+    target: "Tom het skaak gespeel met Mary."
+    ipa: "tɔm ɦɛt skɑːk xəˈspiəl mɛt ˈmɑːrəi"
+    phonetic: "[tɔm ɦɛt skɑːk χəˈspiəɫ mɛt ˈmɑːrəi̯]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5540427" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "het", ref: "af-0465" }, { word: "skaak", ref: "af-4665" }, { word: "gespeel", base: "speel" }, { word: "met", base: "met" }, { word: "Mary", base: "Mary" }]
+  - id: "af-4726"
+    target: "Kyk wat ek gevind het."
+    ipa: "kəik vat ɛk xəˈfənt ɦɛt"
+    phonetic: "[kəi̯k vat ɛk χəˈfənt ɦɛt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3514894" }
+    bases: [{ word: "Kyk", ref: "af-1658" }, { word: "wat", ref: "af-0129" }, { word: "ek", ref: "af-0103" }, { word: "gevind", base: "vind" }, { word: "het", ref: "af-0465" }]

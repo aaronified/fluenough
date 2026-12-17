@@ -1,0 +1,116 @@
+# Popular works of the Hungarian-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-hu"
+language: "hu"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "hu-rec-sorstalansag"
+    medium: "book"
+    title: { text: "Sorstalanság" }
+    creator: ["hu-imre-kertesz"]
+    year: 1975
+    level: "C1"
+    script: "latin"
+    wikidata: "Q655701"
+    briefing: { en: "The first novel of Imre Kertész, who won the 2002 Nobel Prize in Literature. He began writing it in the 1960s, but the communist regime rejected it, and it was finally published in 1975." }
+    questions:
+      - { id: "q1", prompt: { en: "Who rejected the book for publication at first?" }, options: { en: ["The Communist regime", "A Paris publisher", "The author's family"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it finally published?" }, options: { en: ["1965", "1975", "1985"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which prize did the author later win?" }, options: { en: ["The Booker Prize", "The Pulitzer Prize", "The Nobel Prize in Literature"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "hu-rec-az-ajto"
+    medium: "book"
+    title: { text: "Az ajtó" }
+    creator: ["hu-magda-szabo"]
+    year: 1987
+    level: "C1"
+    script: "latin"
+    wikidata: "Q7730683"
+    briefing: { en: "A novel by Magda Szabó, first published in Hungary in 1987. Its English translation by Len Rix of 2005 won the 2006 Oxford-Weidenfeld Translation Prize." }
+    questions:
+      - { id: "q1", prompt: { en: "In which year was it first published?" }, options: { en: ["1987", "1977", "1997"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who made the 2005 English translation?" }, options: { en: ["Stefan Draughon", "Len Rix", "Maureen Freely"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which prize did that translation win in 2006?" }, options: { en: ["The Booker Prize", "The Nobel Prize", "The Oxford-Weidenfeld Translation Prize"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "hu-rec-abigel"
+    medium: "book"
+    title: { text: "Abigél" }
+    creator: ["hu-magda-szabo"]
+    year: 1970
+    level: "B2"
+    script: "latin"
+    wikidata: "Q480270"
+    briefing: { en: "A 1970 young adult novel by Magda Szabó. It is an adventure story about a teenage girl at a Calvinist girls' school in eastern Hungary during the Second World War." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is the main character?" }, options: { en: ["A teenage girl", "A young teacher", "A soldier"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of school is it set in?" }, options: { en: ["A military academy", "A Calvinist girls' school", "A village school"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "During which war is it set?" }, options: { en: ["The First World War", "The 1956 uprising", "The Second World War"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "hu-rec-satantango"
+    medium: "film"
+    title: { text: "Sátántangó" }
+    creator: ["hu-bela-tarr"]
+    year: 1994
+    level: "C1"
+    wikidata: "Q53481"
+    briefing: { en: "A 1994 black-and-white epic by Béla Tarr, based on the 1985 novel by László Krasznahorkai, with whom Tarr co-wrote the screenplay. It runs for more than seven hours." }
+    questions:
+      - { id: "q1", prompt: { en: "What are the film's colours?" }, options: { en: ["Colour", "Black and white", "Sepia"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who co-wrote it with the director?" }, options: { en: ["Imre Kertész", "Péter Bacsó", "László Krasznahorkai"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "How long does it run?" }, options: { en: ["More than seven hours", "About ninety minutes", "About three hours"] }, answer: 1 }
+    tags: ["unreviewed"]
+  - id: "hu-rec-saul-fia"
+    medium: "film"
+    title: { text: "Saul fia" }
+    creator: ["hu-laszlo-nemes"]
+    year: 2015
+    level: "B2"
+    wikidata: "Q19816400"
+    briefing: { en: "A 2015 historical drama and the first feature film of László Nemes. It is set in the Auschwitz concentration camp and follows a day and a half in the life of Saul Ausländer, a Hungarian member of the Sonderkommando." }
+    questions:
+      - { id: "q1", prompt: { en: "Where is the film set?" }, options: { en: ["In Budapest", "In the Auschwitz concentration camp", "In a Siberian camp"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "How much time does the story cover?" }, options: { en: ["A day and a half", "A whole year", "A single hour"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who directed it?" }, options: { en: ["Béla Tarr", "Péter Bacsó", "László Nemes"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "hu-rec-a-tanu"
+    medium: "film"
+    title: { text: "A tanú" }
+    creator: ["hu-peter-bacso"]
+    year: 1969
+    level: "B2"
+    wikidata: "Q472007"
+    briefing: { en: "A Hungarian political satire directed by Péter Bacsó, co-written with János Újhegyi. The title of the film is Hungarian for The Witness." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of film is it?" }, options: { en: ["A political satire comedy", "A war drama", "A children's cartoon"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who directed it?" }, options: { en: ["Béla Tarr", "Péter Bacsó", "László Nemes"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does the title mean in English?" }, options: { en: ["The Teacher", "The Door", "The Witness"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "hu-rec-szomoru-vasarnap"
+    medium: "song"
+    title: { text: "Szomorú vasárnap" }
+    creator: ["hu-rezso-seress"]
+    year: 1933
+    level: "B1"
+    wikidata: "Q747869"
+    briefing: { en: "A song composed by the Hungarian pianist and composer Rezső Seress and published in 1933. It is known in English as Gloomy Sunday." }
+    questions:
+      - { id: "q1", prompt: { en: "Who composed it?" }, options: { en: ["Rezső Seress", "Béla Tarr", "Imre Kertész"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it published?" }, options: { en: ["1913", "1933", "1953"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is its English title?" }, options: { en: ["Sad Sunday Night", "Blue Monday", "Gloomy Sunday"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "hu-rec-vuk"
+    medium: "film"
+    title: { text: "Vuk" }
+    creator: ["hu-attila-dargay"]
+    year: 1981
+    level: "A2"
+    wikidata: "Q44817"
+    briefing: { en: "A 1981 Hungarian animated film made by Pannónia Filmstúdió and directed by Attila Dargay. It is based on the 1965 novel Vuk by István Fekete and is known in English as The Little Fox." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of film is it?" }, options: { en: ["A live-action drama", "An animated film", "A documentary"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "On whose novel is it based?" }, options: { en: ["Magda Szabó's", "Imre Kertész's", "István Fekete's"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Who directed it?" }, options: { en: ["Attila Dargay", "Péter Bacsó", "Béla Tarr"] }, answer: 1 }
+    tags: ["unreviewed"]
