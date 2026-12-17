@@ -1,0 +1,103 @@
+# Unit fa-grammar-relative-clauses, grammar topic relative-clauses. Sources read: en.wiktionary.org 'که' (that, which, when, where; attaches a relative clause to a noun phrase) and en.wikipedia.org 'Persian grammar' (ke, the subordinator) and 'Persian verbs' (indefinite relative clauses take the subjunctive). The rows are real Tatoeba sentences (CC BY 2.0 FR) cut at که (ke): nothing is composed.
+schema: 1
+id: "fa-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wiktionary.org/wiki/%DA%A9%D9%87"
+pattern:
+  slots: ["head", "relative"]
+  entries:
+    - lemma: "کار"
+      key: "kar"
+      reading: "kâr"
+      ipa: "kɒːɾ"
+      forms:
+        "head": "کاری"
+        "relative": "که او کرد"
+      readings:
+        "head": "kâri"
+        "relative": "ke u kard"
+      ipas:
+        "head": "kɒːˈɾi"
+        "relative": "ke u kæɾd"
+    - lemma: "کردن"
+      key: "kardan"
+      reading: "kardan"
+      ipa: "kæɾˈdæn"
+      forms:
+        "head": "کاری"
+        "relative": "که کرده است"
+      readings:
+        "head": "kâri"
+        "relative": "ke kardé ast"
+      ipas:
+        "head": "kɒːˈɾi"
+        "relative": "ke kæɾˈde æst"
+    - lemma: "انجام دادن"
+      key: "anjam-dadan"
+      reading: "anjâm dâdan"
+      ipa: "ænˈdʒɒːm dɒːˈdæn"
+      forms:
+        "head": "چیزی"
+        "relative": "که انجام داده‌ام"
+      readings:
+        "head": "čizi"
+        "relative": "ke anjâm dâdám"
+      ipas:
+        "head": "tʃiˈzi"
+        "relative": "ke ænˈdʒɒːm dɒːˈdæm"
+    - lemma: "داشتن"
+      key: "dashtan"
+      reading: "dâštan"
+      ipa: "dɒːʃˈtæn"
+      forms:
+        "head": "همه چیزی"
+        "relative": "که دارم"
+      readings:
+        "head": "hame čizi"
+        "relative": "ke dâram"
+      ipas:
+        "head": "hæˈme tʃiˈzi"
+        "relative": "ke dɒːˈɾæm"
+    - lemma: "خواستن"
+      key: "khastan"
+      reading: "xâstan"
+      ipa: "xɒːsˈtæn"
+      forms:
+        "head": "کسی نبود"
+        "relative": "که بخواهد به من آسیب بزند"
+      readings:
+        "head": "kasi nábud"
+        "relative": "ke béxâhad be man âsib bézanad"
+      ipas:
+        "head": "kæˈsi ˈnæbud"
+        "relative": "ke ˈbexɒːhæd be mæn ɒːˈsib ˈbezænæd"
+    - lemma: "گفتن"
+      key: "goftan"
+      reading: "goftan"
+      ipa: "ɡofˈtæn"
+      forms:
+        "head": "تام کسی است"
+        "relative": "که به من گفت چه کار کنم"
+      readings:
+        "head": "tâm kasi ast"
+        "relative": "ke be man goft če kâr kònam"
+      ipas:
+        "head": "tɒːm kæˈsi æst"
+        "relative": "ke be mæn ɡoft tʃe kɒːɾ konæm"
+    - lemma: "چیز"
+      key: "chiz"
+      reading: "čiz"
+      ipa: "tʃiz"
+      forms:
+        "head": "چیزی را"
+        "relative": "که او گفت"
+      readings:
+        "head": "čizi râ"
+        "relative": "ke u goft"
+      ipas:
+        "head": "tʃiˈzi ɾɒː"
+        "relative": "ke u ɡoft"

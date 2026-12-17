@@ -1,0 +1,153 @@
+# Sentences for the grammar topic simple-past. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-simple-past-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #506692, #640137, #667852, #918280, #1469343, #772529, #655582, #739824, #1010811, #1515585, #798656, #667982, #1527068; English sentence ids #506451, #258467, #255910, #256270, #46376, #244546, #72649, #299019, #296990, #1515586, #297645, #16500, #11393400. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8000"
+    target: "من دیروز آمدم اینجا."
+    reading: "man diruz âmádam injâ."
+    ipa: "mæn diˈɾuz ɒːˈmædæm inˈdʒɒː"
+    phonetic: "[mæn diˈɾuz ʔɒːˈmædæm ʔinˈdʒɒː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/506692" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "دیروز", ref: "fa-1732" }, { word: "آمدم", ref: "fa-1651" }, { word: "اینجا", ref: "fa-0126" }]
+  - id: "fa-8001"
+    target: "من یک جفت دستکش خریدم."
+    reading: "man yek joft dastkeš xarídam."
+    ipa: "mæn jek dʒoft dæstˈkeʃ xæˈɾidæm"
+    phonetic: "[mæn jec dʒoft dæstˈcʰeʃ xæˈɾidæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/640137" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "یک", ref: "fa-0108" }, { word: "جفت", ref: "fa-1806" }, { word: "دستکش", ref: "fa-2920" }, { word: "خریدم", ref: "fa-1666" }]
+  - id: "fa-8002"
+    target: "من این را از رادیو شنیدم."
+    reading: "man in râ az râdiyo šenídam."
+    ipa: "mæn in ɾɒː æz ɾɒːdiˈjo ʃeˈnidæm"
+    phonetic: "[mæn ʔin rɒː ʔæz rɒːdiˈjo ʃeˈnidæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/667852" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "این", ref: "fa-1372" }, { word: "را", base: "را", reading: "râ" }, { word: "از", base: "از", reading: "az" }, { word: "رادیو", ref: "fa-2787" }, { word: "شنیدم", ref: "fa-1657" }]
+  - id: "fa-8003"
+    target: "من به ایستگاه رفتم."
+    reading: "man be istgâh ráftam."
+    ipa: "mæn be istˈɡɒːh ˈɾæftæm"
+    phonetic: "[mæn be ʔistˈɡɒːh ˈræftæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/918280" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "به", base: "به", reading: "be" }, { word: "ایستگاه", ref: "fa-2496" }, { word: "رفتم", ref: "fa-1652" }]
+  - id: "fa-8004"
+    target: "پسر روی یک صندلی نشست."
+    reading: "pesar ruy-e yek sandali nešast."
+    ipa: "peˈsæɾ ˈɾuje jek sændæˈli neˈʃæst"
+    phonetic: "[pʰeˈsæɾ ˈruje jec sændæˈli neˈʃæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1469343" }
+    bases: [{ word: "پسر", ref: "fa-1444" }, { word: "روی", base: "روی", reading: "ruy" }, { word: "یک", ref: "fa-0108" }, { word: "صندلی", ref: "fa-2776" }, { word: "نشست", ref: "fa-1668" }]
+  - id: "fa-8005"
+    target: "همه دیروز به من خندیدند."
+    reading: "hame diruz be man xandídand."
+    ipa: "hæˈme diˈɾuz be mæn xænˈdidænd"
+    phonetic: "[hæˈme diˈɾuz be mæn xænˈdidænd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/772529" }
+    bases: [{ word: "همه", ref: "fa-1400" }, { word: "دیروز", ref: "fa-1732" }, { word: "به", base: "به", reading: "be" }, { word: "من", ref: "fa-0103" }, { word: "خندیدند", ref: "fa-1670" }]
+  - id: "fa-8006"
+    target: "او سه روز در آنجا ماند."
+    reading: "u se ruz dar ânjâ mând."
+    ipa: "u se ɾuz dæɾ ɒːnˈdʒɒː mɒːnd"
+    phonetic: "[ʔu se ruz dæɾ ʔɒːnˈdʒɒː mɒːnd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/655582" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "سه", ref: "fa-0110" }, { word: "روز", ref: "fa-1932" }, { word: "در", base: "در", reading: "dar" }, { word: "آنجا", ref: "fa-0127" }, { word: "ماند", ref: "fa-2070" }]
+  - id: "fa-8007"
+    target: "او با ماشین آمد."
+    reading: "u bâ mâšin âmad."
+    ipa: "u bɒː mɒːˈʃin ɒːˈmæd"
+    phonetic: "[ʔu bɒː mɒːˈʃin ʔɒːˈmæd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/739824" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "با", base: "با", reading: "bâ" }, { word: "ماشین", ref: "fa-2560" }, { word: "آمد", ref: "fa-1651" }]
+  - id: "fa-8008"
+    target: "او سه روز پیش از اینجا رفت."
+    reading: "u se ruz piš az injâ raft."
+    ipa: "u se ɾuz piʃ æz inˈdʒɒː ɾæft"
+    phonetic: "[ʔu se ruz pʰiʃ ʔæz ʔinˈdʒɒː ræft]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1010811" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "سه", ref: "fa-0110" }, { word: "روز", ref: "fa-1932" }, { word: "پیش", base: "پیش", reading: "piš" }, { word: "از", base: "از", reading: "az" }, { word: "اینجا", ref: "fa-0126" }, { word: "رفت", ref: "fa-1652" }]
+  - id: "fa-8009"
+    target: "آنها به کجا رفتند؟"
+    reading: "ânhâ be kojâ ráftand?"
+    ipa: "ɒːnˈhɒː be koˈdʒɒː ˈɾæftænd"
+    phonetic: "[ʔɒːnˈhɒː be kʰoˈdʒɒː ˈræftænd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1515585" }
+    bases: [{ word: "آنها", ref: "fa-0107" }, { word: "به", base: "به", reading: "be" }, { word: "کجا", ref: "fa-0130" }, { word: "رفتند", ref: "fa-1652" }]
+  - id: "fa-8010"
+    target: "او از من کمک خواست."
+    reading: "u az man komak xâst."
+    ipa: "u æz mæn koˈmæk xɒːst"
+    phonetic: "[ʔu ʔæz mæn kʰoˈmæc xɒːst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/798656" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "از", base: "از", reading: "az" }, { word: "من", ref: "fa-0103" }, { word: "کمک", base: "کمک", reading: "komak" }, { word: "خواست", ref: "fa-1671" }]
+  - id: "fa-8011"
+    target: "برای چه چنین چیزی گفتی؟"
+    reading: "barâ-ye če čonin čizi gófti?"
+    ipa: "bæˈɾɒːje tʃe tʃoˈnin tʃiˈzi ˈɡofti"
+    phonetic: "[bæˈɾɒːje tʃʰe tʃʰoˈnin tʃʰiˈzi ˈɡofti]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/667982" }
+    bases: [{ word: "برای", base: "برای", reading: "barâ-ye" }, { word: "چه", ref: "fa-0128" }, { word: "چنین", base: "چنین", reading: "čonin" }, { word: "چیزی", ref: "fa-1376" }, { word: "گفتی", base: "گفتن", reading: "goftan" }]
+  - id: "fa-8012"
+    target: "از کتابخانه آمدم."
+    reading: "az ketâbxâne âmádam."
+    ipa: "æz ketɒːbxɒːˈne ɒːˈmædæm"
+    phonetic: "[ʔæz cʰetɒːbxɒːˈne ʔɒːˈmædæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1527068" }
+    bases: [{ word: "از", base: "از", reading: "az" }, { word: "کتابخانه", ref: "fa-2704" }, { word: "آمدم", ref: "fa-1651" }]

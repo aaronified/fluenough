@@ -1,0 +1,109 @@
+# Sentences for the grammar topic future. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-future-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #510604, #705474, #773865, #915303, #916219, #1074710, #1527085, #1527101, #561473; English sentence ids #289040, #19664, #249105, #281845, #262300, #52335, #1526523, #507506, #278081. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8013"
+    target: "او برای همیشه عاشق او خواهد بود."
+    reading: "u barâ-ye hamiše âšeq-e u xâhád bud."
+    ipa: "u bæˈɾɒːje hæmiˈʃe ɒːˈʃeɢe u xɒːˈhæd bud"
+    phonetic: "[ʔu bæˈɾɒːje hæmiˈʃe ʔɒːˈʃeʁe ʔu xɒːˈhæd bud]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/510604" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "برای", base: "برای", reading: "barâ-ye" }, { word: "همیشه", ref: "fa-1724" }, { word: "عاشق", base: "عاشق", reading: "âšeq" }, { word: "خواهد", ref: "fa-1671" }, { word: "بود", base: "بودن", reading: "budan" }]
+  - id: "fa-8014"
+    target: "عجله کن، وگرنه دیر خواهی کرد."
+    reading: "ajale kon, vagarna dir xâhí kard."
+    ipa: "ædʒæˈle kon væɡæɾˈnæ diɾ xɒːˈhi kæɾd"
+    phonetic: "[ʔædʒæˈle kʰon ʋæɟæɾˈnæ diɾ xɒːˈhi cʰæɾd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/705474" }
+    bases: [{ word: "عجله", base: "عجله", reading: "ajale" }, { word: "کن", base: "کردن", reading: "kardan" }, { word: "وگرنه", base: "وگرنه", reading: "vagarna" }, { word: "دیر", ref: "fa-1735" }, { word: "خواهی", ref: "fa-1671" }, { word: "کرد", base: "کردن", reading: "kardan" }]
+  - id: "fa-8015"
+    target: "شب شنبه یک مهمانی خواهیم داشت."
+    reading: "šab-e šanbe yek mehmâni xâhím dâšt."
+    ipa: "ˈʃæbe ʃænˈbe jek mehmɒːˈni xɒːˈhim dɒːʃt"
+    phonetic: "[ˈʃæbe ʃæmˈbe jec mehmɒːˈni xɒːˈhim dɒːʃt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773865" }
+    bases: [{ word: "شب", ref: "fa-1935" }, { word: "شنبه", ref: "fa-1941" }, { word: "یک", ref: "fa-0108" }, { word: "مهمانی", base: "مهمانی", reading: "mehmâni" }, { word: "خواهیم", ref: "fa-1671" }, { word: "داشت", ref: "fa-1672" }]
+  - id: "fa-8016"
+    target: "یکشنبه ملاقات خواهیم کرد."
+    reading: "yekšanbe molâqât xâhím kard."
+    ipa: "jekʃænˈbe molɒːˈɢɒːt xɒːˈhim kæɾd"
+    phonetic: "[jecʃæmˈbe molɒːˈɢɒːt xɒːˈhim cʰæɾd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/915303" }
+    bases: [{ word: "یکشنبه", ref: "fa-1942" }, { word: "ملاقات", base: "ملاقات", reading: "molâqât" }, { word: "خواهیم", ref: "fa-1671" }, { word: "کرد", base: "کردن", reading: "kardan" }]
+  - id: "fa-8017"
+    target: "من حدود ساعت شش خواهم برگشت."
+    reading: "man hodud sâ'at-e šeš xâhám bargašt."
+    ipa: "mæn hoˈdud sɒːˈʔæte ʃeʃ xɒːˈhæm bæɾˈɡæʃt"
+    phonetic: "[mæn hoˈdud sɒːˈʔæte ʃeʃ xɒːˈhæm bæɾˈɟæʃt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/916219" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "حدود", base: "حد", reading: "hadd" }, { word: "ساعت", ref: "fa-1930" }, { word: "شش", ref: "fa-1512" }, { word: "خواهم", ref: "fa-1671" }, { word: "برگشت", ref: "fa-2071" }]
+  - id: "fa-8018"
+    target: "من کمی نمک در سوپ خواهم ریخت."
+    reading: "man kami namak dar sup xâhám rixt."
+    ipa: "mæn kæˈmi næˈmæk dæɾ sup xɒːˈhæm ɾixt"
+    phonetic: "[mæn cʰæˈmi næˈmæc dæɾ sup xɒːˈhæm rixt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1074710" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "کمی", ref: "fa-1723" }, { word: "نمک", ref: "fa-2315" }, { word: "در", base: "در", reading: "dar" }, { word: "سوپ", ref: "fa-2327" }, { word: "خواهم", ref: "fa-1671" }, { word: "ریخت", ref: "fa-2074" }]
+  - id: "fa-8019"
+    target: "ما بعد از فیلم ادامه خواهیم داد."
+    reading: "mâ ba'd az film edâme xâhím dâd."
+    ipa: "mɒː bæʔd æz film edɒːˈme xɒːˈhim dɒːd"
+    phonetic: "[mɒː bæʔd ʔæz film ʔedɒːˈme xɒːˈhim dɒːd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1527085" }
+    bases: [{ word: "ما", ref: "fa-0106" }, { word: "بعد", ref: "fa-1728" }, { word: "از", base: "از", reading: "az" }, { word: "فیلم", base: "فیلم", reading: "film" }, { word: "ادامه", base: "ادامه", reading: "edâme" }, { word: "خواهیم", ref: "fa-1671" }, { word: "داد", ref: "fa-1659" }]
+  - id: "fa-8020"
+    target: "ماه آینده کودک او متولد خواهد شد."
+    reading: "mâh-e âyande kudak-e u motavalled xâhád šod."
+    ipa: "ˈmɒːhe ɒːjænˈde kuˈdæke u motævælˈled xɒːˈhæd ʃod"
+    phonetic: "[ˈmɒːhe ʔɒːjænˈde kʰuˈdæce ʔu motæʋæˈlːed xɒːˈhæd ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1527101" }
+    bases: [{ word: "ماه", ref: "fa-1934" }, { word: "آینده", ref: "fa-1953" }, { word: "کودک", ref: "fa-1457" }, { word: "او", ref: "fa-0105" }, { word: "متولد", base: "متولد", reading: "motavalled" }, { word: "خواهد", ref: "fa-1671" }, { word: "شد", base: "شدن", reading: "šodan" }]
+  - id: "fa-8021"
+    target: "آیا طولانی خواهد شد؟"
+    reading: "âyâ tulâni xâhád šod?"
+    ipa: "ɒːˈjɒː tulɒːˈni xɒːˈhæd ʃod"
+    phonetic: "[ʔɒːˈjɒː tʰulɒːˈni xɒːˈhæd ʃod]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/561473" }
+    bases: [{ word: "آیا", ref: "fa-1306" }, { word: "طولانی", base: "طولانی", reading: "tulâni" }, { word: "خواهد", ref: "fa-1671" }, { word: "شد", base: "شدن", reading: "šodan" }]

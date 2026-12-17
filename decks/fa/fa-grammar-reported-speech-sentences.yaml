@@ -1,0 +1,120 @@
+# Sentences for the grammar topic reported-speech. Every target is a Tatoeba Persian sentence (CC BY 2.0 FR) with the English sentence linked to it; nothing is composed or translated here. Word readings are those of English Wiktionary (Iranian Persian) and the stress of finite verbs follows the Wiktionary tables and English Wikipedia, Persian verbs; the ezafe and the light verb of a compound verb are marked as English Wikipedia describes. Each word has its base, a card of the course or an English Wiktionary entry.
+schema: 1
+id: "fa-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+source: "Persian sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Persian sentence ids #1758658, #9865227, #12879066, #3843880, #3843882, #9865210, #9865226, #5117858, #9861012, #11022755; English sentence ids #304554, #7397263, #8221586, #3201796, #3201797, #7379425, #7179548, #2405872, #6519455, #7399851. Grammar statements in the notes: English Wikipedia (CC BY-SA) and English Wiktionary (CC BY-SA)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "fa-8096"
+    target: "او گفت که خواهد آمد و واقعاً آمد."
+    reading: "u goft ke xâhád âmad va vâqe'an âmad."
+    ipa: "u ɡoft ke xɒːˈhæd ɒːˈmæd væ vɒːɢeˈʔæn ɒːˈmæd"
+    phonetic: "[ʔu ɡoft cʰe xɒːˈhæd ʔɒːˈmæd ʋæ ʋɒːʁeˈʔæn ʔɒːˈmæd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1758658" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "خواهد", ref: "fa-1671" }, { word: "آمد", ref: "fa-1651" }, { word: "و", base: "و", reading: "va" }, { word: "واقعاً", ref: "fa-1743" }]
+  - id: "fa-8097"
+    target: "او گفت که برای ترک کردن آماده نیست."
+    reading: "u goft ke barâ-ye tark kárdan âmâde nist."
+    ipa: "u ɡoft ke bæˈɾɒːje tæɾk ˈkæɾdæn ɒːmɒːˈde nist"
+    phonetic: "[ʔu ɡoft cʰe bæˈɾɒːje tʰæɾc ˈcʰæɾdæn ʔɒːmɒːˈde nist]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9865227" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "برای", base: "برای", reading: "barâ-ye" }, { word: "ترک", base: "ترک", reading: "tark" }, { word: "کردن", base: "کردن", reading: "kardan" }, { word: "آماده", base: "آماده", reading: "âmâde" }, { word: "نیست", base: "بودن", reading: "budan" }]
+  - id: "fa-8098"
+    target: "او گفت که هر از گاهی اینجا می‌آید."
+    reading: "u goft ke har az gâhi injâ míâyad."
+    ipa: "u ɡoft ke hæɾ æz ɡɒːˈhi inˈdʒɒː ˈmiʔɒːjæd"
+    phonetic: "[ʔu ɡoft cʰe hæɾ ʔæz ɡɒːˈhi ʔinˈdʒɒː ˈmiʔɒːjæd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12879066" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "هر", ref: "fa-1377" }, { word: "از", base: "از", reading: "az" }, { word: "گاهی", ref: "fa-1725" }, { word: "اینجا", ref: "fa-0126" }, { word: "می‌آید", ref: "fa-1651" }]
+  - id: "fa-8099"
+    target: "تام به من گفت که سفر لغو شده است."
+    reading: "tâm be man goft ke safar laqv šodé ast."
+    ipa: "tɒːm be mæn ɡoft ke sæˈfæɾ læɢv ʃoˈde æst"
+    phonetic: "[tʰɒːm be mæn ɡoft cʰe sæˈfæɾ læɢv ʃoˈde ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3843880" }
+    bases: [{ word: "تام", base: "تام", reading: "tâm" }, { word: "به", base: "به", reading: "be" }, { word: "من", ref: "fa-0103" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "سفر", ref: "fa-2570" }, { word: "لغو", base: "لغو", reading: "laqv" }, { word: "شده", base: "شدن", reading: "šodan" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8100"
+    target: "تام به من گفت که سرش خیلی شلوغ است."
+    reading: "tâm be man goft ke saraš xeyli šoluq ast."
+    ipa: "tɒːm be mæn ɡoft ke sæˈɾæʃ xejˈli ʃoˈluɢ æst"
+    phonetic: "[tʰɒːm be mæn ɡoft cʰe sæˈɾæʃ xejˈli ʃoˈluɢ ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3843882" }
+    bases: [{ word: "تام", base: "تام", reading: "tâm" }, { word: "به", base: "به", reading: "be" }, { word: "من", ref: "fa-0103" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "سرش", base: "سر", reading: "sar" }, { word: "خیلی", ref: "fa-1720" }, { word: "شلوغ", base: "شلوغ", reading: "šoluq" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8101"
+    target: "ماری گفت که بسیار خوش‌حال است."
+    reading: "mâri goft ke besyâr xošhâl ast."
+    ipa: "mɒːˈɾi ɡoft ke besˈjɒːɾ xoʃˈhɒːl æst"
+    phonetic: "[mɒːˈɾi ɡoft cʰe besˈjɒːɾ xoʃˈhɒːl ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9865210" }
+    bases: [{ word: "ماری", base: "ماری", reading: "mâri" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "بسیار", base: "بسیار", reading: "besyâr" }, { word: "خوش‌حال", ref: "fa-1906" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8102"
+    target: "تام گفت که بازنشسته است."
+    reading: "tâm goft ke bâznešaste ast."
+    ipa: "tɒːm ɡoft ke bɒːzneʃæsˈte æst"
+    phonetic: "[tʰɒːm ɡoft cʰe bɒːzneʃæsˈtʰe ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9865226" }
+    bases: [{ word: "تام", base: "تام", reading: "tâm" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "بازنشسته", ref: "fa-2163" }, { word: "است", base: "بودن", reading: "budan" }]
+  - id: "fa-8103"
+    target: "من گفتم که متاسفم."
+    reading: "man góftam ke mota'assefam."
+    ipa: "mæn ˈɡoftæm ke motæʔæsseˈfæm"
+    phonetic: "[mæn ˈɡoftæm cʰe motæʔæsːeˈfæm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5117858" }
+    bases: [{ word: "من", ref: "fa-0103" }, { word: "گفتم", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "متاسفم", base: "متاسف", reading: "mota'assef" }]
+  - id: "fa-8104"
+    target: "تام و ماری به من گفتند که دارند کار می‌کنند."
+    reading: "tâm va mâri be man góftand ke dârand kâr míkonand."
+    ipa: "tɒːm væ mɒːˈɾi be mæn ˈɡoftænd ke dɒːˈɾænd kɒːɾ ˈmikonænd"
+    phonetic: "[tʰɒːm ʋæ mɒːˈɾi be mæn ˈɡoftænd cʰe dɒːˈɾænd kʰɒːɾ ˈmikonænd]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9861012" }
+    bases: [{ word: "تام", base: "تام", reading: "tâm" }, { word: "و", base: "و", reading: "va" }, { word: "ماری", base: "ماری", reading: "mâri" }, { word: "به", base: "به", reading: "be" }, { word: "من", ref: "fa-0103" }, { word: "گفتند", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "دارند", ref: "fa-1672" }, { word: "کار", ref: "fa-0412" }, { word: "می‌کنند", base: "کردن", reading: "kardan" }]
+  - id: "fa-8105"
+    target: "او گفت که همه‌ی آن را انجام داده است."
+    reading: "u goft ke hame-ye ân râ anjâm dâdé ast."
+    ipa: "u ɡoft ke hæˈmeje ɒːn ɾɒː ænˈdʒɒːm dɒːˈde æst"
+    phonetic: "[ʔu ɡoft cʰe hæˈmeje ʔɒːn rɒː ʔænˈdʒɒːm dɒːˈde ʔæst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11022755" }
+    bases: [{ word: "او", ref: "fa-0105" }, { word: "گفت", base: "گفتن", reading: "goftan" }, { word: "که", base: "که", reading: "ke" }, { word: "همه‌ی", ref: "fa-1400" }, { word: "آن", ref: "fa-1373" }, { word: "را", base: "را", reading: "râ" }, { word: "انجام", base: "انجام", reading: "anjâm" }, { word: "داده", ref: "fa-1659" }, { word: "است", base: "بودن", reading: "budan" }]

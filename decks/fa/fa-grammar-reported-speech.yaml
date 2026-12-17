@@ -1,0 +1,142 @@
+# Unit fa-grammar-reported-speech, grammar topic reported-speech. Sources read: en.wikipedia.org 'Persian verbs' (Forms in indirect speech: after a past-tense verb the present stays the present, an earlier event takes a perfect, an idea or a wish takes the subjunctive) and 'Persian grammar' (ke). The rows are real Tatoeba sentences (CC BY 2.0 FR) cut before که (ke): nothing is composed.
+schema: 1
+id: "fa-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "fa", iso639_3: "fas", name: "Persian", script: "perso_arabic", rtl: true, tts: "fa-IR", icon: "ف" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "https://en.wikipedia.org/wiki/Persian_verbs"
+pattern:
+  slots: ["main", "reported"]
+  entries:
+    - lemma: "آمدن"
+      key: "amadan"
+      reading: "âmadan"
+      ipa: "ɒːmæˈdæn"
+      forms:
+        "main": "او گفت"
+        "reported": "که خواهد آمد و واقعاً آمد"
+      readings:
+        "main": "u goft"
+        "reported": "ke xâhád âmad va vâqe'an âmad"
+      ipas:
+        "main": "u ɡoft"
+        "reported": "ke xɒːˈhæd ɒːˈmæd væ vɒːɢeˈʔæn ɒːˈmæd"
+    - lemma: "آماده بودن"
+      key: "amade-budan"
+      reading: "âmâde budan"
+      ipa: "ɒːmɒːˈde buˈdæn"
+      forms:
+        "main": "او گفت"
+        "reported": "که برای ترک کردن آماده نیست"
+      readings:
+        "main": "u goft"
+        "reported": "ke barâ-ye tark kárdan âmâde nist"
+      ipas:
+        "main": "u ɡoft"
+        "reported": "ke bæˈɾɒːje tæɾk ˈkæɾdæn ɒːmɒːˈde nist"
+    - lemma: "اینجا آمدن"
+      key: "inja-amadan"
+      reading: "injâ âmadan"
+      ipa: "inˈdʒɒː ɒːmæˈdæn"
+      forms:
+        "main": "او گفت"
+        "reported": "که هر از گاهی اینجا می‌آید"
+      readings:
+        "main": "u goft"
+        "reported": "ke har az gâhi injâ míâyad"
+      ipas:
+        "main": "u ɡoft"
+        "reported": "ke hæɾ æz ɡɒːˈhi inˈdʒɒː ˈmiʔɒːjæd"
+    - lemma: "لغو شدن"
+      key: "laqv-shodan"
+      reading: "laqv šodan"
+      ipa: "læɢv ʃoˈdæn"
+      forms:
+        "main": "تام به من گفت"
+        "reported": "که سفر لغو شده است"
+      readings:
+        "main": "tâm be man goft"
+        "reported": "ke safar laqv šodé ast"
+      ipas:
+        "main": "tɒːm be mæn ɡoft"
+        "reported": "ke sæˈfæɾ læɢv ʃoˈde æst"
+    - lemma: "شلوغ بودن"
+      key: "sholuq-budan"
+      reading: "šoluq budan"
+      ipa: "ʃoˈluɢ buˈdæn"
+      forms:
+        "main": "تام به من گفت"
+        "reported": "که سرش خیلی شلوغ است"
+      readings:
+        "main": "tâm be man goft"
+        "reported": "ke saraš xeyli šoluq ast"
+      ipas:
+        "main": "tɒːm be mæn ɡoft"
+        "reported": "ke sæˈɾæʃ xejˈli ʃoˈluɢ æst"
+    - lemma: "خوشحال بودن"
+      key: "khoshhal-budan"
+      reading: "xošhâl budan"
+      ipa: "xoʃˈhɒːl buˈdæn"
+      forms:
+        "main": "ماری گفت"
+        "reported": "که بسیار خوش‌حال است"
+      readings:
+        "main": "mâri goft"
+        "reported": "ke besyâr xošhâl ast"
+      ipas:
+        "main": "mɒːˈɾi ɡoft"
+        "reported": "ke besˈjɒːɾ xoʃˈhɒːl æst"
+    - lemma: "بازنشسته بودن"
+      key: "bazneshaste-budan"
+      reading: "bâznešaste budan"
+      ipa: "bɒːzneʃæsˈte buˈdæn"
+      forms:
+        "main": "تام گفت"
+        "reported": "که بازنشسته است"
+      readings:
+        "main": "tâm goft"
+        "reported": "ke bâznešaste ast"
+      ipas:
+        "main": "tɒːm ɡoft"
+        "reported": "ke bɒːzneʃæsˈte æst"
+    - lemma: "متاسف بودن"
+      key: "motaassef-budan"
+      reading: "mota'assef budan"
+      ipa: "motæʔæsˈsef buˈdæn"
+      forms:
+        "main": "من گفتم"
+        "reported": "که متاسفم"
+      readings:
+        "main": "man góftam"
+        "reported": "ke mota'assefam"
+      ipas:
+        "main": "mæn ˈɡoftæm"
+        "reported": "ke motæʔæsseˈfæm"
+    - lemma: "کار کردن"
+      key: "kar-kardan"
+      reading: "kâr kardan"
+      ipa: "kɒːɾ kæɾˈdæn"
+      forms:
+        "main": "تام و ماری به من گفتند"
+        "reported": "که دارند کار می‌کنند"
+      readings:
+        "main": "tâm va mâri be man góftand"
+        "reported": "ke dârand kâr míkonand"
+      ipas:
+        "main": "tɒːm væ mɒːˈɾi be mæn ˈɡoftænd"
+        "reported": "ke dɒːˈɾænd kɒːɾ ˈmikonænd"
+    - lemma: "انجام دادن"
+      key: "anjam-dadan"
+      reading: "anjâm dâdan"
+      ipa: "ænˈdʒɒːm dɒːˈdæn"
+      forms:
+        "main": "او گفت"
+        "reported": "که همه‌ی آن را انجام داده است"
+      readings:
+        "main": "u goft"
+        "reported": "ke hame-ye ân râ anjâm dâdé ast"
+      ipas:
+        "main": "u ɡoft"
+        "reported": "ke hæˈmeje ɒːn ɾɒː ænˈdʒɒːm dɒːˈde æst"

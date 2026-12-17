@@ -1,0 +1,24 @@
+schema: 1
+id: "fa-en-grammar-relative-clauses"
+kind: "layer"
+core: "fa-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Relative clauses: که (ke)"
+license: "CC-BY-SA-4.0"
+description: "Seven real Tatoeba sentences with a relative clause, each cut into its head, the noun phrase or clause before که (ke), and the relative clause from که (ke). Not yet checked by a Persian speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Relative clauses: که (ke)"
+  slot_name: "part"
+  slots:
+    "head": "the head: the noun phrase, or the clause, before که (ke)"
+    "relative": "the relative clause, from که (ke)"
+  entries:
+    "kar": "What he did wasn't wrong."
+    "kardan": "I don't like what she has done."
+    "anjam-dadan": "I am not satisfied with what I have done."
+    "dashtan": "All I have is one book."
+    "khastan": "No one would want to hurt me."
+    "goftan": "Tom is the one who told me what to do."
+    "chiz": "Whatever he said, it was wrong."
+  notes: "The word که (ke) attaches a relative clause to a noun phrase: it means that, which, who, when or where, and the clause follows the noun it describes (Wiktionary, که (ke)). The same word is the subordinator of reported speech: main clause first, then a subordinate clause with ke (English Wikipedia, Persian grammar). The head is often a general word with the ending -i: کاری (kâri), چیزی (čizi), کسی (kasi). When the whole noun phrase is a direct object, را (râ) follows it: Wiktionary's example آن کتابی را که به تو دادم (ân ketâbi râ ke be to dâdam), the book that I gave you, has râ before که (ke), and the relative clause may also come before it. An indefinite relative clause takes the present subjunctive: âyâ kasi hast ke fârsi balad bâšad, is there anyone who knows Persian (English Wikipedia, Persian verbs). Every row is a Tatoeba sentence, cut at که (ke): see the sentences deck for the full sentence and its translation (CC BY 2.0 FR). Rows are thin: the unit shows the pattern and does not cover every use of که (ke)."
