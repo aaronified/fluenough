@@ -96,3 +96,4 @@ Facets a deck builder doubts, for a Polish reviewer. See [README](README.md). Ro
 | pl-4212 | grammar-sentences | meaning | Sentence composed from the table forms; confirm it is natural. | Haiku builder | 2026-11-28 |
 | pl-4300 | grammar-sentences | meaning | Sentence composed from the table forms; confirm it is natural. | Haiku builder | 2026-11-28 |
 | pl-4405 | grammar-sentences | meaning | Sentence composed from the table forms; confirm it is natural. | Haiku builder | 2026-11-28 |
+| course-wide | recommendations | meaning | decks/recommendations/pl.yaml holds the 13 works, each written only from its English Wikipedia page (tags unreviewed): Are the briefings and quiz answers right, and are the levels (A2 to C1) fair for a learner? | Sonnet deck coder | 2026-12-17 |

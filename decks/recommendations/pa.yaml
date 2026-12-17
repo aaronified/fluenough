@@ -1,0 +1,89 @@
+# Popular works of Punjabi cinema and literature that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-pa"
+language: "pa"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Jatt & Juliet
+  - id: "pa-rec-jatt-and-juliet"
+    medium: "film"
+    title: { text: "ਜੱਟ ਐਂਡ ਜੂਲੀਅਟ", reading: "Jatt & Juliet" }
+    creator: ["pa-anurag-singh"]
+    year: 2012
+    level: "A2"
+    briefing: { en: "A Punjabi comedy about Fateh Singh, a Jat villager who wants to marry a Canadian woman to get Canadian citizenship, and Pooja, a modern city woman who hopes to go to Canada to study fashion design. They meet at a passport office and end up sharing an apartment." }
+    questions:
+      - { id: "q1", prompt: { en: "Why does Fateh want to marry a Canadian woman?" }, options: { en: ["To get Canadian citizenship", "To open a restaurant", "To become a singer"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Pooja hope to study in Canada?" }, options: { en: ["Medicine", "Fashion design", "Law"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where do Fateh and Pooja first meet?" }, options: { en: ["At a wedding", "At a school", "At a passport office"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Punjab 1984
+  - id: "pa-rec-punjab-1984"
+    medium: "film"
+    title: { text: "ਪੰਜਾਬ 1984", reading: "Punjab 1984" }
+    creator: ["pa-anurag-singh"]
+    year: 2014
+    level: "B2"
+    briefing: { en: "A Punjabi drama set in Punjab around Operation Blue Star in June 1984. In 1986 a mother, Satwant Kaur, waits every day outside a police station for news of her son Shiva, a college student who disappeared a year earlier." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the mother?" }, options: { en: ["Satwant Kaur", "Jeeti", "Kammo"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is her son Shiva?" }, options: { en: ["A farmer", "A college student", "A policeman"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where does she wait every day for news of her son?" }, options: { en: ["At a railway station", "At a temple", "Outside a police station"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Laung Laachi
+  - id: "pa-rec-laung-laachi"
+    medium: "film"
+    title: { text: "ਲੌਂਗ ਲਾਚੀ", reading: "Laung Laachi" }
+    creator: ["pa-amberdeep-singh"]
+    year: 2018
+    level: "A2"
+    briefing: { en: "A Punjabi film about Laachi, who loves to sing and dance. She marries Mehnga as her family wishes, but she asks him to pretend that they are strangers so that she can have the chance to fall in love first." }
+    questions:
+      - { id: "q1", prompt: { en: "What does Laachi love to do?" }, options: { en: ["Sing and dance", "Cook", "Paint"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of her husband?" }, options: { en: ["Ajitpal", "Mehnga", "Fateh"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does she ask him to pretend?" }, options: { en: ["That he is rich", "That he is a doctor", "That they are strangers"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: The Legend of Maula Jatt
+  - id: "pa-rec-the-legend-of-maula-jatt"
+    medium: "film"
+    title: { text: "The Legend of Maula Jatt" }
+    creator: ["pa-bilal-lashari"]
+    year: 2022
+    level: "B2"
+    briefing: { en: "A Punjabi action film set in a fictionalised Punjab. Maula, the only survivor of an attack on his family's haveli, is raised by a woman called Daani and grows up to be a famous wrestler, until he is given his father's gandasa and must face the Natt clan." }
+    questions:
+      - { id: "q1", prompt: { en: "What does Maula become as a young man?" }, options: { en: ["A wrestler", "A teacher", "A singer"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who raises Maula after the attack?" }, options: { en: ["His uncle", "Daani", "Noori Natt"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which weapon does Maula get from his father?" }, options: { en: ["A sword", "A bow", "A gandasa"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Chaar Sahibzaade
+  - id: "pa-rec-chaar-sahibzaade"
+    medium: "film"
+    title: { text: "ਚਾਰ ਸਾਹਿਬਜ਼ਾਦੇ", reading: "Chaar Sahibzaade" }
+    creator: ["pa-harry-baweja"]
+    year: 2014
+    level: "B2"
+    briefing: { en: "A film in Punjabi and Hindi about the history of Guru Gobind Singh and his four sons. It shows the Battle of Chamkaur in December 1704, in which forty-two Sikhs fought a much larger Mughal force." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose four sons does the film tell about?" }, options: { en: ["Guru Tegh Bahadur", "Guru Nanak", "Guru Gobind Singh"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "In which month and year is the Battle of Chamkaur?" }, options: { en: ["December 1704", "June 1984", "March 1849"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "How many Sikhs fought in the Battle of Chamkaur?" }, options: { en: ["Seventy", "Forty-two", "Four"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # Wikipedia: Pinjar (novel)
+  - id: "pa-rec-pinjar"
+    medium: "book"
+    title: { text: "ਪਿੰਜਰ", reading: "Pinjar" }
+    creator: ["pa-amrita-pritam"]
+    year: 1950
+    level: "B2"
+    script: "gurmukhi"
+    briefing: { en: "A Punjabi novel about Indian society during the partition of India in 1947. It tells the story of Puro, a Hindu woman who is abducted by a Muslim man called Rashid." }
+    questions:
+      - { id: "q1", prompt: { en: "During which event is the novel set?" }, options: { en: ["The partition of India", "The Second World War", "The Mughal wars"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who abducts Puro?" }, options: { en: ["Shiva", "Rashid", "Mehnga"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What do Puro's parents do when she escapes from him?" }, options: { en: ["They hide her", "They refuse to accept her", "They send her to London"] }, answer: 2 }
+    tags: ["unreviewed"]

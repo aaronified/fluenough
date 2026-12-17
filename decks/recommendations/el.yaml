@@ -1,0 +1,155 @@
+# Popular works of Greece that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-el"
+language: "el"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Stella (1955 film)
+  - id: "el-rec-stella"
+    medium: "film"
+    title: { text: "Στέλλα" }
+    creator: ["el-michael-cacoyannis"]
+    year: 1955
+    level: "B2"
+    briefing: { en: "A Greek film about Stella, a free-spirited rembetiko singer in a nightclub who values her freedom above everything. She falls for a young football player, Miltos, but she refuses to marry him, and he warns that he will kill her if she does not." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Stella's job?" }, options: { en: ["Rembetiko singer", "Teacher", "Nurse"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is Miltos's job?" }, options: { en: ["Soldier", "Football player", "Fisherman"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does Stella value above all?" }, options: { en: ["Money", "Her family", "Her freedom"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Dogtooth (film)
+  - id: "el-rec-kynodontas"
+    medium: "film"
+    title: { text: "Κυνόδοντας" }
+    creator: ["el-yorgos-lanthimos"]
+    year: 2009
+    level: "C1"
+    briefing: { en: "A dark drama about a couple who keep their three adult children inside a fenced compound. The parents tell them that they may leave only after they lose a dogtooth, and only by car." }
+    questions:
+      - { id: "q1", prompt: { en: "How many children does the couple have?" }, options: { en: ["Two", "Three", "Five"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "When are the children told they may leave?" }, options: { en: ["After they lose a dogtooth", "After they turn thirty", "After the father dies"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "How does the elder daughter finally try to escape?" }, options: { en: ["She climbs the fence", "She calls the police", "She hides in the boot of her father's car"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Alps (film)
+  - id: "el-rec-alpeis"
+    medium: "film"
+    title: { text: "Άλπεις" }
+    creator: ["el-yorgos-lanthimos"]
+    year: 2011
+    level: "C1"
+    briefing: { en: "A drama about a secretive group called Alps. For a fee, one of its members stands in for a recently dead person during visits with the grieving family." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the group called?" }, options: { en: ["The Alps", "The Olympians", "The Pindus"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does a member do for a fee?" }, options: { en: ["Guides tourists", "Stands in for a dead person for grieving relatives", "Trains athletes"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is the nurse's nickname?" }, options: { en: ["Mont Blanc", "Matterhorn", "Monte Rosa"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Landscape in the Mist
+  - id: "el-rec-topio-stin-omichli"
+    medium: "film"
+    title: { text: "Τοπίο στην ομίχλη" }
+    creator: ["el-theo-angelopoulos"]
+    year: 1988
+    level: "B2"
+    briefing: { en: "Two children, Voula and her five-year-old brother Alexandros, leave home in secret to look for the father they have never met, who they have been told lives in Germany. On the way they meet a young driver of a travelling theatre troupe." }
+    questions:
+      - { id: "q1", prompt: { en: "Where do the children believe their father lives?" }, options: { en: ["In Germany", "In Italy", "In America"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How old is Alexandros?" }, options: { en: ["Ten", "Five", "Fourteen"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does the young man Orestis work as?" }, options: { en: ["A fisherman", "A teacher", "A driver of a travelling theatre troupe"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Eternity and a Day
+  - id: "el-rec-mia-aioniotita-kai-mia-mera"
+    medium: "film"
+    title: { text: "Μια αιωνιότητα και μια μέρα" }
+    creator: ["el-theo-angelopoulos"]
+    year: 1998
+    level: "C1"
+    briefing: { en: "A middle-aged writer in Thessaloniki, Alexandros, learns that he is terminally ill and tries to settle his affairs. He helps a young Albanian boy and decides to take him across the border into Albania." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city does the writer live?" }, options: { en: ["Athens", "Thessaloniki", "Patras"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which country does Alexandros take the boy to the border of?" }, options: { en: ["Albania", "Turkey", "Bulgaria"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Whose unfinished poem does Alexandros want to complete?" }, options: { en: ["Seferis", "Kavafis", "Dionysios Solomos"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Rembetiko (film)
+  - id: "el-rec-rempetiko"
+    medium: "film"
+    title: { text: "Ρεμπέτικο" }
+    creator: ["el-costas-ferris"]
+    year: 1983
+    level: "B2"
+    briefing: { en: "A musical drama that follows the singer Marika over forty turbulent years of her life and of Greek history. She is born in Smyrna in 1917 and is deported to Greece as a child." }
+    questions:
+      - { id: "q1", prompt: { en: "Where is Marika born?" }, options: { en: ["In Athens", "In Smyrna", "In Thessaloniki"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "In which year is she born?" }, options: { en: ["1917", "1927", "1937"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is Babis's instrument?" }, options: { en: ["Violin", "Guitar", "Bouzouki"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: The Travelling Players
+  - id: "el-rec-o-thiasos"
+    medium: "film"
+    title: { text: "Ο Θίασος" }
+    creator: ["el-theo-angelopoulos"]
+    year: 1975
+    level: "C1"
+    briefing: { en: "A group of travelling players tours Greece performing a play, while the film follows the events of Greek history from 1939 to 1952. The story of the characters is linked to the ancient myth of the House of Atreus." }
+    questions:
+      - { id: "q1", prompt: { en: "Which period of Greek history does the film cover?" }, options: { en: ["1939 to 1952", "1821 to 1830", "1960 to 1975"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which play do the travelling players perform?" }, options: { en: ["Antigone", "Golfo the Shepherdess", "Electra"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which ancient myth is linked to the characters?" }, options: { en: ["The Trojan War", "The labours of Heracles", "The House of Atreus"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: The Beekeeper (1986 film)
+  - id: "el-rec-o-melissokomos"
+    medium: "film"
+    title: { text: "Ο Μελισσοκόμος" }
+    creator: ["el-theo-angelopoulos"]
+    year: 1986
+    level: "C1"
+    briefing: { en: "A recently retired teacher and beekeeper, Spyros, travels across Greece with his beehives after his daughter's wedding. A young girl climbs onto his truck and travels with him." }
+    questions:
+      - { id: "q1", prompt: { en: "What are Spyros's two jobs?" }, options: { en: ["Teacher and beekeeper", "Doctor and sailor", "Baker and driver"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Why does he set out on his journey?" }, options: { en: ["His daughter has married", "His house has burned", "He has lost his job"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does the girl do on the road?" }, options: { en: ["She sells his honey", "She hops onto his truck", "She teaches him to drive"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # Wikipedia: Zorba the Greek (novel)
+  - id: "el-rec-vios-kai-politeia-tou-alexi-zormpa"
+    medium: "book"
+    title: { text: "Βίος και Πολιτεία του Αλέξη Ζορμπά" }
+    creator: ["el-nikos-kazantzakis"]
+    year: 1946
+    level: "B2"
+    script: "greek"
+    briefing: { en: "A novel about a young Greek intellectual who goes to Crete to reopen an old lignite mine. He hires Alexis Zorba, a boisterous older man who plays the santouri, and Zorba's love of life slowly changes the narrator." }
+    questions:
+      - { id: "q1", prompt: { en: "On which island is the mine?" }, options: { en: ["Crete", "Corfu", "Rhodes"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which instrument does Zorba play?" }, options: { en: ["The bouzouki", "The santouri", "The lyra"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does Zorba's widow ask the narrator to take at the end?" }, options: { en: ["His letters", "His hat", "Zorba's santouri"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Christ Recrucified
+  - id: "el-rec-o-christos-xanastavronetai"
+    medium: "book"
+    title: { text: "Ο Χριστός ξανασταυρώνεται" }
+    creator: ["el-nikos-kazantzakis"]
+    year: 1948
+    level: "C1"
+    script: "greek"
+    briefing: { en: "A novel set in 1921 in a Greek village in Anatolia under Ottoman rule, where the villagers prepare a Passion Play. The shepherd Manolios is chosen to play Christ, and the arrival of starving refugees divides the village." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the village?" }, options: { en: ["Lycovrisi", "Smyrna", "Chora"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which role does Manolios play in the Passion Play?" }, options: { en: ["Judas", "Christ", "Peter"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who arrives in the village with starving refugees?" }, options: { en: ["A merchant", "A soldier", "Priest Fotis"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Zorba's Dance
+  - id: "el-rec-o-choros-tou-zormpa"
+    medium: "song"
+    title: { text: "Ο Χορός του Ζορμπά" }
+    creator: ["el-mikis-theodorakis"]
+    year: 1965
+    level: "A2"
+    briefing: { en: "An instrumental piece by Mikis Theodorakis from the film Zorba the Greek, where it accompanies the sirtaki dance. It was banned by the Greek junta from 1967 to 1974." }
+    questions:
+      - { id: "q1", prompt: { en: "Who composed the piece?" }, options: { en: ["Mikis Theodorakis", "Manos Hadjidakis", "Nikos Gatsos"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which film does it first appear?" }, options: { en: ["Z", "Zorba the Greek", "Never on Sunday"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which dance does it accompany in the film?" }, options: { en: ["The kalamatianos", "The tsamiko", "The sirtaki"] }, answer: 3 }
+    tags: ["unreviewed"]

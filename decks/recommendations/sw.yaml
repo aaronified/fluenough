@@ -1,0 +1,88 @@
+# Popular works of East Africa that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-sw"
+language: "sw"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Supa Modo
+  - id: "sw-rec-supa-modo"
+    medium: "film"
+    title: { text: "Supa Modo" }
+    creator: ["sw-likarion-wainaina"]
+    year: 2018
+    level: "A2"
+    briefing: { en: "A Kenyan film about Jo, a young girl in a small village who dreams of being a superhero. Her terminal illness stands in the way, so the whole village comes together to make her wish come true." }
+    questions:
+      - { id: "q1", prompt: { en: "In which country does Jo live?" }, options: { en: ["Tanzania", "Kenya", "Uganda"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What does Jo dream of being?" }, options: { en: ["A superhero", "A doctor", "A singer"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What stands in the way of her dream?" }, options: { en: ["Her parents", "The rain", "A terminal illness"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Rafiki (film)
+  - id: "sw-rec-rafiki"
+    medium: "film"
+    title: { text: "Rafiki" }
+    creator: ["sw-wanuri-kahiu"]
+    year: 2018
+    level: "B2"
+    briefing: { en: "A film set in Nairobi, in English and Swahili. Kena helps her father run a small shop while he campaigns in a local election, and she grows close to Ziki, the daughter of her father's political rival." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city is the film set?" }, options: { en: ["Mombasa", "Dar es Salaam", "Nairobi"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What does Kena help her father run?" }, options: { en: ["A small convenience store", "A school", "A farm"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is Kena's father doing in the film?" }, options: { en: ["Building a house", "Campaigning in a local election", "Teaching at a school"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # Wikipedia: Soul Boy
+  - id: "sw-rec-soul-boy"
+    medium: "film"
+    title: { text: "Soul Boy" }
+    creator: ["sw-hawa-essuman"]
+    year: 2010
+    level: "B1"
+    briefing: { en: "A Swahili-language film about Abila, a fourteen-year-old boy in Kibera in Nairobi. His father is ill and says that someone has stolen his soul, so Abila sets out to find a cure, and a witch gives him seven tasks." }
+    questions:
+      - { id: "q1", prompt: { en: "In which part of Nairobi does Abila live?" }, options: { en: ["Kibera", "Westlands", "Karen"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How many tasks does the witch give him?" }, options: { en: ["Three", "Seven", "Twelve"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does Abila's father say has been stolen?" }, options: { en: ["His money", "His house", "His soul"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Nairobi Half Life
+  - id: "sw-rec-nairobi-half-life"
+    medium: "film"
+    title: { text: "Nairobi Half Life" }
+    creator: ["sw-david-gitonga"]
+    year: 2012
+    level: "B2"
+    briefing: { en: "A Kenyan film about Mwas, a young man from the countryside who sells Western action films and wants to become an actor. He goes to Nairobi, where he is robbed on his first day, and he is pulled into a gang while he also wins a role in a play." }
+    questions:
+      - { id: "q1", prompt: { en: "What does Mwas want to become?" }, options: { en: ["A footballer", "An actor", "A policeman"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What does he sell in his village?" }, options: { en: ["Western action films", "Honey", "Newspapers"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does the gang he joins steal at first?" }, options: { en: ["Mobile phones", "Cattle", "Vehicle parts"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Ebrahim Hussein; Kinjikitile Ngwale
+  - id: "sw-rec-kinjeketile"
+    medium: "play"
+    title: { text: "Kinjeketile" }
+    creator: ["sw-ebrahim-hussein"]
+    year: 1969
+    level: "C1"
+    briefing: { en: "A play written in Swahili in 1969, the first full-length play of Ebrahim Hussein. It takes its subject from Kinjikitile Ngwale, a leader of the Maji Maji revolt against German rule, and it uses elements of Brecht's epic theatre." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose life does the play take as its subject?" }, options: { en: ["Julius Nyerere", "Kinjikitile Ngwale", "Fumo Liyongo"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Against which colonial rule was the Maji Maji revolt?" }, options: { en: ["German", "British", "Portuguese"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Whose theatre style does the play use elements of?" }, options: { en: ["Shakespeare", "Molière", "Bertolt Brecht"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Malaika (song)
+  - id: "sw-rec-malaika"
+    medium: "song"
+    title: { text: "Malaika" }
+    creator: ["sw-fadhili-william"]
+    year: 1945
+    level: "A2"
+    briefing: { en: "Possibly the most famous Swahili love song in East Africa, first recorded by Fadhili William. The word malaika means angel, and the song tells of a poor young man who cannot marry the girl he loves because of the bride price. Who wrote it is disputed." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the word malaika mean?" }, options: { en: ["Angel", "River", "Mountain"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What keeps the young man from marrying his beloved?" }, options: { en: ["Her father's refusal to meet him", "The bride price", "A long journey"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who was the first to record the song?" }, options: { en: ["Miriam Makeba", "Harry Belafonte", "Fadhili William"] }, answer: 3 }
+    tags: ["unreviewed"]
