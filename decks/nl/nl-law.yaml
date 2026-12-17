@@ -1,0 +1,661 @@
+schema: 1
+id: "nl-law"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Dutch entries (CC BY-SA 4.0), kaikki.org dump of 2026-12-17; word ranking by OpenSubtitles 2018 frequency (hermitdave FrequencyWords)"
+theme: "law"
+tags: ["unreviewed"]
+cards:
+  - id: "nl-6672"
+    target: "politie"
+    ipa: "poːˈlitsi"
+    phonetic: "[poːˈlitsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-6673"
+    target: "rechter"
+    ipa: "ˈrɛxtər"
+    phonetic: "[ˈrɛxtər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rechters" }]
+  - id: "nl-6674"
+    target: "getuige"
+    ipa: "ɣəˈtœyɣə"
+    phonetic: "[ɣəˈtœʏɣə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "getuigen" }]
+  - id: "nl-6675"
+    target: "proces"
+    ipa: "proːˈsɛs"
+    phonetic: "[proːˈsɛs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "processen" }]
+  - id: "nl-6676"
+    target: "rechtbank"
+    ipa: "ˈrɛxtbɑŋk"
+    phonetic: "[ˈrɛxtbɑŋk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rechtbanken" }]
+  - id: "nl-6677"
+    target: "aanklacht"
+    ipa: "ˈaːŋklɑxt"
+    phonetic: "[ˈaːŋklɑxt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "aanklachten" }]
+  - id: "nl-6678"
+    target: "rechtszaak"
+    ipa: "ˈrɛxtssaːk"
+    phonetic: "[ˈrɛxtssaːk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rechtszaken" }]
+  - id: "nl-6679"
+    target: "misdrijf"
+    ipa: "ˈmɪsdrɛif"
+    phonetic: "[ˈmɪsdrɛɪf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "misdrijven" }]
+  - id: "nl-6680"
+    target: "bewijsmateriaal"
+    ipa: "bəˈʋɛismaːteːriˌaːl"
+    phonetic: "[bəˈʋɛɪsmaːteːriˌaːlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bewijsmaterialen" }]
+  - id: "nl-6681"
+    target: "doodstraf"
+    ipa: "ˈdoːtstrɑf"
+    phonetic: "[ˈdoʊtstrɑf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "doodstraffen" }]
+  - id: "nl-6682"
+    target: "erfenis"
+    ipa: "ˈɛrfənɪs"
+    phonetic: "[ˈɛrfənɪs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "erfenissen" }]
+  - id: "nl-6683"
+    target: "executie"
+    ipa: "əksəˈkytsi"
+    phonetic: "[əksəˈkytsi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "executies" }]
+  - id: "nl-6684"
+    target: "voogdij"
+    ipa: "voːɣˈdɛi"
+    phonetic: "[voːɣˈdɛɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "voogdijen" }]
+  - id: "nl-6685"
+    target: "beschuldiging"
+    ipa: "bəˈsxʏldiɣɪŋ"
+    phonetic: "[bəˈsxʏlˤdiɣɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "beschuldigingen" }]
+  - id: "nl-6686"
+    target: "veroordeling"
+    ipa: "vəˈroːrdəlɪŋ"
+    phonetic: "[vəˈrʊːrdəlɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "veroordelingen" }]
+  - id: "nl-6687"
+    target: "vonnis"
+    ipa: "ˈvɔnɪs"
+    phonetic: "[ˈvɔnɪs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vonnissen" }]
+  - id: "nl-6688"
+    target: "voorwaardelijk"
+    ipa: "ˌvoːrˈʋaːrdələk"
+    phonetic: "[ˌvʊːrˈʋaːrdələk]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["law"]
+    bases: "self"
+  - id: "nl-6689"
+    target: "medeplichtig"
+    ipa: "ˌmeːdəˈplɪxtəx"
+    phonetic: "[ˌmeɪdəˈplɪxtəx]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["law"]
+    bases: "self"
+  - id: "nl-6690"
+    target: "arrestatiebevel"
+    ipa: "ɑrəˈstaːtsibəˌvɛl"
+    phonetic: "[ɑrəˈstaːtsibəˌvɛlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "arrestatiebevelen" }]
+  - id: "nl-6691"
+    target: "medeplichtige"
+    ipa: "ˈmeːdəplɪxtəɣə"
+    phonetic: "[ˈmeɪdəplɪxtəɣə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "medeplichtigen" }]
+  - id: "nl-6692"
+    target: "nalatenschap"
+    ipa: "naːˈlaːtənˌsxɑp"
+    phonetic: "[naːˈlaːtənˌsxɑp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "nalatenschappen" }]
+  - id: "nl-6693"
+    target: "dagvaarding"
+    ipa: "ˈdɑxvaːrdɪŋ"
+    phonetic: "[ˈdɑxvaːrdɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dagvaardingen" }]
+  - id: "nl-6694"
+    target: "hooggerechtshof"
+    ipa: "ˈɦoːɣərəxtsɦɔf"
+    phonetic: "[ˈɦoʊɣərəxtsɦɔf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hooggerechtshoven" }]
+  - id: "nl-6695"
+    target: "wetsvoorstel"
+    ipa: "ˈʋɛtsvoːrstəl"
+    phonetic: "[ˈʋɛtsvoːrstəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wetsvoorstellen" }]
+  - id: "nl-6696"
+    target: "gerechtshof"
+    ipa: "ɣəˈrɛxtsɦɔf"
+    phonetic: "[ɣəˈrɛxtsɦɔf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gerechtshoven" }]
+  - id: "nl-6697"
+    target: "rechtssysteem"
+    ipa: "ˈrɛxtsɪsteːm"
+    phonetic: "[ˈrɛxtsɪsteːm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rechtssystemen" }]
+  - id: "nl-6698"
+    target: "eiser"
+    ipa: "ˈɛizər"
+    phonetic: "[ˈɛɪzər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "eisers" }]
+  - id: "nl-6699"
+    target: "volmacht"
+    ipa: "ˈvɔlmɑxt"
+    phonetic: "[ˈvɔlˤmɑxt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "volmachten" }]
+  - id: "nl-6700"
+    target: "galg"
+    ipa: "ɣɑlx"
+    phonetic: "[ɣɑlˤx]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "galgen" }]
+  - id: "nl-6701"
+    target: "kruisverhoor"
+    ipa: "ˈkrœysvərɦoːr"
+    phonetic: "[ˈkrœʏsvərɦoːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kruisverhoren" }]
+  - id: "nl-6702"
+    target: "strafrecht"
+    ipa: "ˈstraːfrəxt"
+    phonetic: "[ˈstraːfrəxt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-6703"
+    target: "faillissement"
+    ipa: "fɑilɪsəˈmɛnt"
+    phonetic: "[fɑilɪsəˈmɛnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "faillissementen" }]
+  - id: "nl-6704"
+    target: "kroongetuige"
+    ipa: "ˈkroːŋətœyɣə"
+    phonetic: "[ˈkroʊŋətœʏɣə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kroongetuigen" }]
+  - id: "nl-6705"
+    target: "aansprakelijkheid"
+    ipa: "aːnˈspraːkələkˌɦɛit"
+    phonetic: "[aːnˈspraːkələkˌɦɛɪt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "aansprakelijkheden" }]
+  - id: "nl-6706"
+    target: "griffier"
+    ipa: "ɣrɪˈfiːr"
+    phonetic: "[ɣrɪˈfiːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "griffiers" }]
+  - id: "nl-6707"
+    target: "rechtspraak"
+    ipa: "ˈrɛxtspraːk"
+    phonetic: "[ˈrɛxtspraːk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rechtspraken" }]
+  - id: "nl-6708"
+    target: "verweerder"
+    ipa: "vərˈʋeːrdər"
+    phonetic: "[vərˈʋɪːrdər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "verweerders" }]
+  - id: "nl-6709"
+    target: "procederen"
+    ipa: "ˈproːsədərən"
+    phonetic: "[ˈproʊsədərən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "nl-6710"
+    target: "seponeren"
+    ipa: "ˌseːpoːˈneːrən"
+    phonetic: "[ˌseɪpoːˈnɪːrən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "nl-6711"
+    target: "moord"
+    ipa: "moːrt"
+    phonetic: "[mʊːrt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "moorden" }]
+  - id: "nl-6712"
+    target: "seriemoordenaar"
+    ipa: "ˈseːrimoːrdənaːr"
+    phonetic: "[ˈsɪːrimoːrdənaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "seriemoordenaars" }]
+  - id: "nl-6713"
+    target: "meineed"
+    ipa: "ˈmɛineːt"
+    phonetic: "[ˈmɛɪneːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-6714"
+    target: "zwendel"
+    ipa: "ˈzʋɛndəl"
+    phonetic: "[ˈzʋɛndəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-6715"
+    target: "omkoping"
+    ipa: "ˈɔmkoːpɪŋ"
+    phonetic: "[ˈɔmkoːpɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "omkopingen" }]
+  - id: "nl-6716"
+    target: "vrijspraak"
+    ipa: "ˈvrɛispraːk"
+    phonetic: "[ˈvrɛɪspraːk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vrijspraken" }]
+  - id: "nl-6717"
+    target: "dief"
+    ipa: "dif"
+    phonetic: "[dif]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "dieven" }]
+  - id: "nl-6718"
+    target: "boef"
+    ipa: "buf"
+    phonetic: "[buf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boeven" }]
+  - id: "nl-6719"
+    target: "mensenhandel"
+    ipa: "ˈmɛnsənɦɑndəl"
+    phonetic: "[ˈmɛnsənɦɑndəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "nl-6720"
+    target: "winkeldiefstal"
+    ipa: "ˈʋɪŋkəldifstɑl"
+    phonetic: "[ˈʋɪŋkəlˤdifstɑlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winkeldiefstallen" }]
+  - id: "nl-6721"
+    target: "gevangenis"
+    ipa: "ɣəˈvɑŋənɪs"
+    phonetic: "[ɣəˈvɑŋənɪs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "gevangenissen" }]
+  - id: "nl-6722"
+    target: "rechtszaal"
+    ipa: "ˈrɛxtssaːl"
+    phonetic: "[ˈrɛxtssaːlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "rechtszalen" }]
+  - id: "nl-6723"
+    target: "aanhoudingsbevel"
+    ipa: "ˈaːnɦɑudɪŋsbəvəl"
+    phonetic: "[ˈaːnɦɑʊdɪŋsbəvəlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "n"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "aanhoudingsbevelen" }]
+  - id: "nl-6724"
+    target: "huisvredebreuk"
+    ipa: "ˈɦœysvrədəbrøːk"
+    phonetic: "[ˈɦœʏsvrədəbrøːk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "huisvredebreuken" }]
+  - id: "nl-6725"
+    target: "beroving"
+    ipa: "bəˈroːvɪŋ"
+    phonetic: "[bəˈroʊvɪŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "berovingen" }]
+  - id: "nl-6726"
+    target: "roof"
+    ipa: "roːf"
+    phonetic: "[roʊf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "roven" }]
+  - id: "nl-6727"
+    target: "roofoverval"
+    ipa: "ˈroːfoːvərvɑl"
+    phonetic: "[ˈroʊfoːvərvɑlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "roofovervallen" }]
+  - id: "nl-6728"
+    target: "crimineel"
+    ipa: "ˌkrimiˈneːl"
+    phonetic: "[ˌkrimiˈneɪlˤ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "criminelen" }]
+  - id: "nl-6729"
+    target: "ontvoerder"
+    ipa: "ɔntˈvurdər"
+    phonetic: "[ɔntˈvurdər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ontvoerders" }]
+  - id: "nl-6730"
+    target: "fraudeur"
+    ipa: "ˈfrɑudøːr"
+    phonetic: "[ˈfrɑʊdøːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "fraudeurs" }]
+  - id: "nl-6731"
+    target: "uitleveren"
+    ipa: "ˈœytləvərən"
+    phonetic: "[ˈœʏtləvərən]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["law"]
+    bases: "self"
+  - id: "nl-6732"
+    target: "voogd"
+    ipa: "voːxt"
+    phonetic: "[voʊxt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "common"
+    tags: ["law"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "voogden" }]
