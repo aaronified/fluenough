@@ -1,0 +1,35 @@
+schema: 1
+id: "tr-en-grammar-possessive"
+kind: "layer"
+core: "tr-grammar-possessive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Possessive endings: my, your, his, our"
+description: "Everyday nouns with all six possessive endings, from the Wiktionary declension tables. Not yet checked by a Turkish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Possessive endings: my, your, his, our"
+  slot_name: "owner"
+  slots:
+    "my": "my"
+    "your": "your (singular)"
+    "his": "his, her, its"
+    "our": "our"
+    "your_pl": "your (plural or polite)"
+    "their": "their"
+  entries:
+    "ev": "house; home"
+    "kitap": "book"
+    "araba": "car"
+    "okul": "school"
+    "goz": "eye"
+    "arkadas": "friend"
+    "cocuk": "child"
+    "anne": "mother"
+    "baba": "father"
+    "oda": "room"
+    "kapi": "door"
+    "sehir": "city"
+    "ad": "name"
+    "kalem": "pen"
+  notes: "The possessive endings go on the thing that is owned: ev, house, becomes evim, my house; evin, your house; evi, his or her house; evimiz, our house; eviniz, your house (plural or polite); evleri, their house. Wikipedia's page on Turkish grammar says the possessive endings give the person and number of the possessor of what the noun names, and that the word for the possessor, if present, takes the genitive: benim evim, my house. The endings are -im, -in, -i, -imiz, -iniz, -leri with vowel harmony (-ım, -um, -üm and so on), and a noun that ends in a vowel drops the vowel of the ending (arabam, not arabaım) and adds an s in the third person (arabası). Several nouns also change their stem (kitap becomes kitabım; şehir becomes şehrim). Sources: Wiktionary's declension tables of the nouns; Wikipedia, Turkish grammar."
