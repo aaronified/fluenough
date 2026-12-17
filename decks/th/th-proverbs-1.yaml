@@ -1,0 +1,782 @@
+schema: 1
+id: "th-proverbs-1"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+genre: "proverbs"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "th-8800"
+    target: "สำเนียงส่อภาษา กิริยาส่อสกุล"
+    reading: "sǎm-niiang sɔ̀ɔ paa-sǎa gì-rí-yaa sɔ̀ɔ sà-gun"
+    ipa: "sam˩˩˦.nia̯ŋ˧ sɔː˨˩ pʰaː˧.saː˩˩˦ ki˨˩.ri˦˥.jaː˧ sɔː˨˩ sa˨˩.kun˧"
+    words: ["สำเนียง", "ส่อ", "ภาษา", "กิริยา", "ส่อ", "สกุล"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "สำเนียง", "base": "สำเนียง", "reading": "sǎm-niiang" }
+      - { "word": "ส่อ", "base": "ส่อ", "reading": "sɔ̀ɔ" }
+      - { "word": "ภาษา", "ref": "th-0145" }
+      - { "word": "กิริยา", "base": "กิริยา", "reading": "gì-rí-yaa" }
+      - { "word": "สกุล", "base": "สกุล", "reading": "sà-gun" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%AA%E0%B9%88%E0%B8%AD%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2_%E0%B8%81%E0%B8%B4%E0%B8%A3%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%81%E0%B8%B8%E0%B8%A5"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8801"
+    target: "ตามใจปากลำบากท้อง"
+    reading: "dtaam-jai bpàak lam-bàak tɔ́ɔng"
+    ipa: "taːm˧.tɕaj˧ paːk̚˨˩ lam˧.baːk̚˨˩ tʰɔːŋ˦˥"
+    words: ["ตามใจ", "ปาก", "ลำบาก", "ท้อง"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ตามใจ", "base": "ตามใจ", "reading": "dtaam-jai" }
+      - { "word": "ปาก", "ref": "th-0725" }
+      - { "word": "ลำบาก", "base": "ลำบาก", "reading": "lam-bàak" }
+      - { "word": "ท้อง", "ref": "th-0735" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B9%83%E0%B8%88%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%A5%E0%B8%B3%E0%B8%9A%E0%B8%B2%E0%B8%81%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8802"
+    target: "เล่นกับหมาหมาเลียปาก เล่นกับสากสากต่อยหัว"
+    reading: "lên gàp mǎa mǎa liia bpàak lên gàp sàak sàak dtɔ̀i hǔua"
+    ipa: "len˥˩ kap̚˨˩ maː˩˩˦ maː˩˩˦ lia̯˧ paːk̚˨˩ len˥˩ kap̚˨˩ saːk̚˨˩ saːk̚˨˩ tɔj˨˩ hua̯˩˩˦"
+    words: ["เล่น", "กับ", "หมา", "หมา", "เลีย", "ปาก", "เล่น", "กับ", "สาก", "สาก", "ต่อย", "หัว"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "เล่น", "ref": "th-0195" }
+      - { "word": "กับ", "base": "กับ", "reading": "gàp" }
+      - { "word": "หมา", "ref": "th-0923" }
+      - { "word": "เลีย", "base": "เลีย", "reading": "liia" }
+      - { "word": "ปาก", "ref": "th-0725" }
+      - { "word": "สาก", "base": "สาก", "reading": "sàak" }
+      - { "word": "ต่อย", "base": "ต่อย", "reading": "dtɔ̀i" }
+      - { "word": "หัว", "ref": "th-0722" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B8%A2%E0%B8%9B%E0%B8%B2%E0%B8%81_%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B2%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%81%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%AB%E0%B8%B1%E0%B8%A7"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8803"
+    target: "เล่นกับหมาหมาเลียปาก เล่นกับสากสากตีมือ"
+    reading: "lên gàp mǎa mǎa liia bpàak lên gàp sàak sàak dtii mʉʉ"
+    ipa: "len˥˩ kap̚˨˩ maː˩˩˦ maː˩˩˦ lia̯˧ paːk̚˨˩ len˥˩ kap̚˨˩ saːk̚˨˩ saːk̚˨˩ tiː˧ mɯː˧"
+    words: ["เล่น", "กับ", "หมา", "หมา", "เลีย", "ปาก", "เล่น", "กับ", "สาก", "สาก", "ตี", "มือ"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "เล่น", "ref": "th-0195" }
+      - { "word": "กับ", "base": "กับ", "reading": "gàp" }
+      - { "word": "หมา", "ref": "th-0923" }
+      - { "word": "เลีย", "base": "เลีย", "reading": "liia" }
+      - { "word": "ปาก", "ref": "th-0725" }
+      - { "word": "สาก", "base": "สาก", "reading": "sàak" }
+      - { "word": "ตี", "base": "ตี", "reading": "dtii" }
+      - { "word": "มือ", "ref": "th-0731" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B8%A2%E0%B8%9B%E0%B8%B2%E0%B8%81_%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B2%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%81%E0%B8%95%E0%B8%B5%E0%B8%A1%E0%B8%B7%E0%B8%AD"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8804"
+    target: "เล่นกับหมาหมาเลียปาก"
+    reading: "lên gàp mǎa mǎa liia bpàak"
+    ipa: "len˥˩ kap̚˨˩ maː˩˩˦ maː˩˩˦ lia̯˧ paːk̚˨˩"
+    words: ["เล่น", "กับ", "หมา", "หมา", "เลีย", "ปาก"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "เล่น", "ref": "th-0195" }
+      - { "word": "กับ", "base": "กับ", "reading": "gàp" }
+      - { "word": "หมา", "ref": "th-0923" }
+      - { "word": "เลีย", "base": "เลีย", "reading": "liia" }
+      - { "word": "ปาก", "ref": "th-0725" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B8%A2%E0%B8%9B%E0%B8%B2%E0%B8%81"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8805"
+    target: "ไฟในอย่านำออก ไฟนอกอย่านำเข้า"
+    reading: "fai nai yàa nam ɔ̀ɔk fai nɔ̂ɔk yàa nam-kâo"
+    ipa: "faj˧ naj˧ jaː˨˩ nam˧ ʔɔːk̚˨˩ faj˧ nɔːk̚˥˩ jaː˨˩ nam˧.kʰaw˥˩"
+    words: ["ไฟ", "ใน", "อย่า", "นำ", "ออก", "ไฟ", "นอก", "อย่า", "นำเข้า"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ไฟ", "ref": "th-0842" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "นำ", "base": "นำ", "reading": "nam" }
+      - { "word": "ออก", "ref": "th-0461" }
+      - { "word": "นอก", "ref": "th-0430" }
+      - { "word": "นำเข้า", "base": "นำเข้า", "reading": "nam-kâo" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B9%84%E0%B8%9F%E0%B9%83%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%B3%E0%B8%AD%E0%B8%AD%E0%B8%81_%E0%B9%84%E0%B8%9F%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%B3%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8806"
+    target: "ปลาเน่าตัวเดียวเหม็นทั้งข้อง"
+    reading: "bplaa nâo dtuua diao měn táng kɔ̂ng"
+    ipa: "plaː˧ naw˥˩ tua̯˧ dia̯w˧ men˩˩˦ tʰaŋ˦˥ kʰɔŋ˥˩"
+    words: ["ปลา", "เน่า", "ตัว", "เดียว", "เหม็น", "ทั้ง", "ข้อง"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ปลา", "ref": "th-0581" }
+      - { "word": "เน่า", "base": "เน่า", "reading": "nâo" }
+      - { "word": "ตัว", "ref": "th-0264" }
+      - { "word": "เดียว", "base": "เดียว", "reading": "diao" }
+      - { "word": "เหม็น", "base": "เหม็น", "reading": "měn" }
+      - { "word": "ทั้ง", "base": "ทั้ง", "reading": "táng" }
+      - { "word": "ข้อง", "base": "ข้อง", "reading": "kɔ̂ng" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B9%87%E0%B8%99%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%87"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8807"
+    target: "รำไม่ดีโทษปี่โทษกลอง"
+    reading: "ram mâi-dii tôot bpìi tôot glɔɔng"
+    ipa: "ram˧ maj˥˩.diː˧ tʰoːt̚˥˩ piː˨˩ tʰoːt̚˥˩ klɔːŋ˧"
+    words: ["รำ", "ไม่ดี", "โทษ", "ปี่", "โทษ", "กลอง"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "รำ", "base": "รำ", "reading": "ram" }
+      - { "word": "ไม่ดี", "base": "ไม่ดี", "reading": "mâi-dii" }
+      - { "word": "โทษ", "base": "โทษ", "reading": "tôot" }
+      - { "word": "ปี่", "base": "ปี่", "reading": "bpìi" }
+      - { "word": "กลอง", "base": "กลอง", "reading": "glɔɔng" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%A3%E0%B8%B3%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%94%E0%B8%B5%E0%B9%82%E0%B8%97%E0%B8%A9%E0%B8%9B%E0%B8%B5%E0%B9%88%E0%B9%82%E0%B8%97%E0%B8%A9%E0%B8%81%E0%B8%A5%E0%B8%AD%E0%B8%87"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8808"
+    target: "เสร็จนาฆ่าโคถึก"
+    reading: "sèt naa kâa koo tʉ̀k"
+    ipa: "set̚˨˩ naː˧ kʰaː˥˩ kʰoː˧ tʰɯk̚˨˩"
+    words: ["เสร็จ", "นา", "ฆ่า", "โค", "ถึก"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "เสร็จ", "ref": "th-0491" }
+      - { "word": "นา", "base": "นา", "reading": "naa" }
+      - { "word": "ฆ่า", "base": "ฆ่า", "reading": "kâa" }
+      - { "word": "โค", "base": "โค", "reading": "koo" }
+      - { "word": "ถึก", "base": "ถึก", "reading": "tʉ̀k" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B9%80%E0%B8%AA%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%99%E0%B8%B2%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B9%82%E0%B8%84%E0%B8%96%E0%B8%B6%E0%B8%81"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8809"
+    target: "ความวัวไม่ทันหาย ความควายเข้ามาแทรก"
+    reading: "kwaam wuua mâi-tan hǎai kwaam kwaai kâo-maa sɛ̂ɛk"
+    ipa: "kʰwaːm˧ wua̯˧ maj˥˩.tʰan˧ haːj˩˩˦ kʰwaːm˧ kʰwaːj˧ kʰaw˥˩.maː˧ sɛːk̚˥˩"
+    words: ["ความ", "วัว", "ไม่ทัน", "หาย", "ความ", "ควาย", "เข้ามา", "แทรก"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ความ", "base": "ความ", "reading": "kwaam" }
+      - { "word": "วัว", "ref": "th-0928" }
+      - { "word": "ไม่ทัน", "base": "ไม่ทัน", "reading": "mâi-tan" }
+      - { "word": "หาย", "base": "หาย", "reading": "hǎai" }
+      - { "word": "ควาย", "ref": "th-0929" }
+      - { "word": "เข้ามา", "base": "เข้ามา", "reading": "kâo-maa" }
+      - { "word": "แทรก", "base": "แทรก", "reading": "sɛ̂ɛk" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A7%E0%B8%B1%E0%B8%A7%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%97%E0%B8%B1%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%A2_%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B9%81%E0%B8%97%E0%B8%A3%E0%B8%81"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8810"
+    target: "กำขี้ดีกว่ากำตด"
+    reading: "gam kîi dii-gwàa gam dtòt"
+    ipa: "kam˧ kʰiː˥˩ diː˧.kwaː˨˩ kam˧ tot̚˨˩"
+    words: ["กำ", "ขี้", "ดีกว่า", "กำ", "ตด"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "กำ", "base": "กำ", "reading": "gam" }
+      - { "word": "ขี้", "base": "ขี้", "reading": "kîi" }
+      - { "word": "ดีกว่า", "base": "ดีกว่า", "reading": "dii-gwàa" }
+      - { "word": "ตด", "base": "ตด", "reading": "dtòt" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%81%E0%B8%B3%E0%B8%82%E0%B8%B5%E0%B9%89%E0%B8%94%E0%B8%B5%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%B3%E0%B8%95%E0%B8%94"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8811"
+    target: "สิบปากว่าไม่เท่าตาเห็น"
+    reading: "sìp bpàak wâa mâi tâo dtaa hěn"
+    ipa: "sip̚˨˩ paːk̚˨˩ waː˥˩ maj˥˩ tʰaw˥˩ taː˧ hen˩˩˦"
+    words: ["สิบ", "ปาก", "ว่า", "ไม่", "เท่า", "ตา", "เห็น"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "สิบ", "ref": "th-0116" }
+      - { "word": "ปาก", "ref": "th-0725" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "เท่า", "base": "เท่า", "reading": "tâo" }
+      - { "word": "ตา", "ref": "th-0079" }
+      - { "word": "เห็น", "ref": "th-0211" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%AA%E0%B8%B4%E0%B8%9A%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%95%E0%B8%B2%E0%B9%80%E0%B8%AB%E0%B9%87%E0%B8%99"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8812"
+    target: "ปากคนยาวกว่าปากกา"
+    reading: "bpàak kon yaao gwàa bpàak-gaa"
+    ipa: "paːk̚˨˩ kʰon˧ jaːw˧ kwaː˨˩ paːk̚˨˩.kaː˧"
+    words: ["ปาก", "คน", "ยาว", "กว่า", "ปากกา"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ปาก", "ref": "th-0725" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "ยาว", "ref": "th-0301" }
+      - { "word": "กว่า", "ref": "th-0241" }
+      - { "word": "ปากกา", "ref": "th-0813" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%84%E0%B8%99%E0%B8%A2%E0%B8%B2%E0%B8%A7%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%81%E0%B8%B2"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8813"
+    target: "ปากกาคมกว่าดาบ"
+    reading: "bpàak-gaa kom gwàa dàap"
+    ipa: "paːk̚˨˩.kaː˧ kʰom˧ kwaː˨˩ daːp̚˨˩"
+    words: ["ปากกา", "คม", "กว่า", "ดาบ"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ปากกา", "ref": "th-0813" }
+      - { "word": "คม", "base": "คม", "reading": "kom" }
+      - { "word": "กว่า", "ref": "th-0241" }
+      - { "word": "ดาบ", "base": "ดาบ", "reading": "dàap" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%9B%E0%B8%B2%E0%B8%81%E0%B8%81%E0%B8%B2%E0%B8%84%E0%B8%A1%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%94%E0%B8%B2%E0%B8%9A"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8814"
+    target: "หมากัดอย่ากัดตอบ"
+    reading: "mǎa gàt yàa gàt dtɔ̀ɔp"
+    ipa: "maː˩˩˦ kat̚˨˩ jaː˨˩ kat̚˨˩ tɔːp̚˨˩"
+    words: ["หมา", "กัด", "อย่า", "กัด", "ตอบ"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "หมา", "ref": "th-0923" }
+      - { "word": "กัด", "base": "กัด", "reading": "gàt" }
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "ตอบ", "base": "ตอบ", "reading": "dtɔ̀ɔp" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%B1%E0%B8%94%E0%B8%95%E0%B8%AD%E0%B8%9A"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8815"
+    target: "ผีซ้ำด้ำพลอย"
+    reading: "pǐi sám dâm plɔɔi"
+    ipa: "pʰiː˩˩˦ sam˦˥ dam˥˩ pʰlɔːj˧"
+    words: ["ผี", "ซ้ำ", "ด้ำ", "พลอย"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ผี", "base": "ผี", "reading": "pǐi" }
+      - { "word": "ซ้ำ", "base": "ซ้ำ", "reading": "sám" }
+      - { "word": "ด้ำ", "base": "ด้ำ", "reading": "dâm" }
+      - { "word": "พลอย", "base": "พลอย", "reading": "plɔɔi" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%9C%E0%B8%B5%E0%B8%8B%E0%B9%89%E0%B8%B3%E0%B8%94%E0%B9%89%E0%B8%B3%E0%B8%9E%E0%B8%A5%E0%B8%AD%E0%B8%A2"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8816"
+    target: "เคราะห์ซ้ำกรรมซัด"
+    reading: "krɔ́ sám gam sát"
+    ipa: "kʰrɔʔ˦˥ sam˦˥ kam˧ sat̚˦˥"
+    words: ["เคราะห์", "ซ้ำ", "กรรม", "ซัด"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "เคราะห์", "base": "เคราะห์", "reading": "krɔ́" }
+      - { "word": "ซ้ำ", "base": "ซ้ำ", "reading": "sám" }
+      - { "word": "กรรม", "base": "กรรม", "reading": "gam" }
+      - { "word": "ซัด", "base": "ซัด", "reading": "sát" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%8C%E0%B8%8B%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%8B%E0%B8%B1%E0%B8%94"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8817"
+    target: "บาปซ้ำกรรมซัด"
+    reading: "bàap sám gam sát"
+    ipa: "baːp̚˨˩ sam˦˥ kam˧ sat̚˦˥"
+    words: ["บาป", "ซ้ำ", "กรรม", "ซัด"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "บาป", "base": "บาป", "reading": "bàap" }
+      - { "word": "ซ้ำ", "base": "ซ้ำ", "reading": "sám" }
+      - { "word": "กรรม", "base": "กรรม", "reading": "gam" }
+      - { "word": "ซัด", "base": "ซัด", "reading": "sát" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%9A%E0%B8%B2%E0%B8%9B%E0%B8%8B%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%8B%E0%B8%B1%E0%B8%94"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8818"
+    target: "เวรซ้ำกรรมซัด"
+    reading: "ween sám gam sát"
+    ipa: "weːn˧ sam˦˥ kam˧ sat̚˦˥"
+    words: ["เวร", "ซ้ำ", "กรรม", "ซัด"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "เวร", "base": "เวร", "reading": "ween" }
+      - { "word": "ซ้ำ", "base": "ซ้ำ", "reading": "sám" }
+      - { "word": "กรรม", "base": "กรรม", "reading": "gam" }
+      - { "word": "ซัด", "base": "ซัด", "reading": "sát" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B9%80%E0%B8%A7%E0%B8%A3%E0%B8%8B%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%8B%E0%B8%B1%E0%B8%94"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8819"
+    target: "ผีซ้ำกรรมซัด"
+    reading: "pǐi sám gam sát"
+    ipa: "pʰiː˩˩˦ sam˦˥ kam˧ sat̚˦˥"
+    words: ["ผี", "ซ้ำ", "กรรม", "ซัด"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ผี", "base": "ผี", "reading": "pǐi" }
+      - { "word": "ซ้ำ", "base": "ซ้ำ", "reading": "sám" }
+      - { "word": "กรรม", "base": "กรรม", "reading": "gam" }
+      - { "word": "ซัด", "base": "ซัด", "reading": "sát" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%9C%E0%B8%B5%E0%B8%8B%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%8B%E0%B8%B1%E0%B8%94"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8820"
+    target: "ดูช้างให้ดูหาง ดูนางให้ดูแม่"
+    reading: "duu cháang hâi duu hǎang duu naang hâi duu mɛ̂ɛ"
+    ipa: "duː˧ tɕʰaːŋ˦˥ haj˥˩ duː˧ haːŋ˩˩˦ duː˧ naːŋ˧ haj˥˩ duː˧ mɛː˥˩"
+    words: ["ดู", "ช้าง", "ให้", "ดู", "หาง", "ดู", "นาง", "ให้", "ดู", "แม่"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ดู", "ref": "th-0177" }
+      - { "word": "ช้าง", "ref": "th-0930" }
+      - { "word": "ให้", "ref": "th-0180" }
+      - { "word": "หาง", "base": "หาง", "reading": "hǎang" }
+      - { "word": "นาง", "base": "นาง", "reading": "naang" }
+      - { "word": "แม่", "ref": "th-0073" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%94%E0%B8%B9%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%94%E0%B8%B9%E0%B8%AB%E0%B8%B2%E0%B8%87_%E0%B8%94%E0%B8%B9%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%94%E0%B8%B9%E0%B9%81%E0%B8%A1%E0%B9%88"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8821"
+    target: "คับที่อยู่ได้คับใจอยู่ยาก"
+    reading: "káp tîi-yùu dâai káp jai yùu yâak"
+    ipa: "kʰap̚˦˥ tʰiː˥˩.juː˨˩ daːj˥˩ kʰap̚˦˥ tɕaj˧ juː˨˩ jaːk̚˥˩"
+    words: ["คับ", "ที่อยู่", "ได้", "คับ", "ใจ", "อยู่", "ยาก"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "คับ", "base": "คับ", "reading": "káp" }
+      - { "word": "ที่อยู่", "ref": "th-0149" }
+      - { "word": "ได้", "ref": "th-0190" }
+      - { "word": "ใจ", "base": "ใจ", "reading": "jai" }
+      - { "word": "อยู่", "ref": "th-0139" }
+      - { "word": "ยาก", "ref": "th-0313" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%84%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%84%E0%B8%B1%E0%B8%9A%E0%B9%83%E0%B8%88%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B8%A2%E0%B8%B2%E0%B8%81"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8822"
+    target: "ไก่งามเพราะขน คนงามเพราะแต่ง"
+    reading: "gài ngaam prɔ́ kǒn kon ngaam prɔ́ dtɛ̀ng"
+    ipa: "kaj˨˩ ŋaːm˧ pʰrɔʔ˦˥ kʰon˩˩˦ kʰon˧ ŋaːm˧ pʰrɔʔ˦˥ tɛŋ˨˩"
+    words: ["ไก่", "งาม", "เพราะ", "ขน", "คน", "งาม", "เพราะ", "แต่ง"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ไก่", "ref": "th-0580" }
+      - { "word": "งาม", "base": "งาม", "reading": "ngaam" }
+      - { "word": "เพราะ", "ref": "th-0250" }
+      - { "word": "ขน", "ref": "th-0758" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "แต่ง", "base": "แต่ง", "reading": "dtɛ̀ng" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B9%84%E0%B8%81%E0%B9%88%E0%B8%87%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%99_%E0%B8%84%E0%B8%99%E0%B8%87%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8823"
+    target: "ผิดเป็นครู"
+    reading: "pìt bpen kruu"
+    ipa: "pʰit̚˨˩ pen˧ kʰruː˧"
+    words: ["ผิด", "เป็น", "ครู"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ผิด", "ref": "th-0340" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ครู", "ref": "th-0066" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%9C%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B9"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8824"
+    target: "กองทัพเดินด้วยท้อง"
+    reading: "gɔɔng-táp dəən dûai tɔ́ɔng"
+    ipa: "kɔːŋ˧.tʰap̚˦˥ dɤːn˧ dua̯j˥˩ tʰɔːŋ˦˥"
+    words: ["กองทัพ", "เดิน", "ด้วย", "ท้อง"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "กองทัพ", "base": "กองทัพ", "reading": "gɔɔng-táp" }
+      - { "word": "เดิน", "ref": "th-0169" }
+      - { "word": "ด้วย", "ref": "th-0220" }
+      - { "word": "ท้อง", "ref": "th-0735" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B1%E0%B8%9E%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8825"
+    target: "คนในอยากออก คนนอกอยากเข้า"
+    reading: "kon nai yàak ɔ̀ɔk kon nɔ̂ɔk yàak kâo"
+    ipa: "kʰon˧ naj˧ jaːk̚˨˩ ʔɔːk̚˨˩ kʰon˧ nɔːk̚˥˩ jaːk̚˨˩ kʰaw˥˩"
+    words: ["คน", "ใน", "อยาก", "ออก", "คน", "นอก", "อยาก", "เข้า"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "ออก", "ref": "th-0461" }
+      - { "word": "นอก", "ref": "th-0430" }
+      - { "word": "เข้า", "ref": "th-0460" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%84%E0%B8%99%E0%B9%83%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%AD%E0%B8%AD%E0%B8%81_%E0%B8%84%E0%B8%99%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8826"
+    target: "สันดอนขุดง่าย สันดานขุดยาก"
+    reading: "sǎn-dɔɔn kùt ngâai sǎn-daan kùt yâak"
+    ipa: "san˩˩˦.dɔːn˧ kʰut̚˨˩ ŋaːj˥˩ san˩˩˦.daːn˧ kʰut̚˨˩ jaːk̚˥˩"
+    words: ["สันดอน", "ขุด", "ง่าย", "สันดาน", "ขุด", "ยาก"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "สันดอน", "base": "สันดอน", "reading": "sǎn-dɔɔn" }
+      - { "word": "ขุด", "base": "ขุด", "reading": "kùt" }
+      - { "word": "ง่าย", "ref": "th-0312" }
+      - { "word": "สันดาน", "base": "สันดาน", "reading": "sǎn-daan" }
+      - { "word": "ยาก", "ref": "th-0313" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%AD%E0%B8%99%E0%B8%82%E0%B8%B8%E0%B8%94%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2_%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%B8%E0%B8%94%E0%B8%A2%E0%B8%B2%E0%B8%81"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8827"
+    target: "ยิ่งสูงยิ่งหนาว"
+    reading: "yîng sǔung yîng nǎao"
+    ipa: "jiŋ˥˩ suːŋ˩˩˦ jiŋ˥˩ naːw˩˩˦"
+    words: ["ยิ่ง", "สูง", "ยิ่ง", "หนาว"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ยิ่ง", "base": "ยิ่ง", "reading": "yîng" }
+      - { "word": "สูง", "ref": "th-0303" }
+      - { "word": "หนาว", "ref": "th-0307" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%A2%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B9%E0%B8%87%E0%B8%A2%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8828"
+    target: "ปลูกเรือนตามใจผู้อยู่"
+    reading: "bplùuk rʉʉan dtaam-jai pûu yùu"
+    ipa: "pluːk̚˨˩ rɯa̯n˧ taːm˧.tɕaj˧ pʰuː˥˩ juː˨˩"
+    words: ["ปลูก", "เรือน", "ตามใจ", "ผู้", "อยู่"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ปลูก", "base": "ปลูก", "reading": "bplùuk" }
+      - { "word": "เรือน", "base": "เรือน", "reading": "rʉʉan" }
+      - { "word": "ตามใจ", "base": "ตามใจ", "reading": "dtaam-jai" }
+      - { "word": "ผู้", "base": "ผู้", "reading": "pûu" }
+      - { "word": "อยู่", "ref": "th-0139" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B9%83%E0%B8%88%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8829"
+    target: "เสือสองตัวอยู่ถ้ำเดียวกันไม่ได้"
+    reading: "sʉ̌ʉa sɔ̌ɔng dtuua yùu tâm diao-gan mâi-dâi"
+    ipa: "sɯa̯˩˩˦ sɔːŋ˩˩˦ tua̯˧ juː˨˩ tʰam˥˩ dia̯w˧.kan˧ maj˥˩.daj˥˩"
+    words: ["เสือ", "สอง", "ตัว", "อยู่", "ถ้ำ", "เดียวกัน", "ไม่ได้"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "เสือ", "ref": "th-0935" }
+      - { "word": "สอง", "ref": "th-0108" }
+      - { "word": "ตัว", "ref": "th-0264" }
+      - { "word": "อยู่", "ref": "th-0139" }
+      - { "word": "ถ้ำ", "ref": "th-0799" }
+      - { "word": "เดียวกัน", "base": "เดียวกัน", "reading": "diao-gan" }
+      - { "word": "ไม่ได้", "base": "ไม่ได้", "reading": "mâi-dâi" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8830"
+    target: "ฟังหูไว้หู"
+    reading: "fang hǔu wái hǔu"
+    ipa: "faŋ˧ huː˩˩˦ waj˦˥ huː˩˩˦"
+    words: ["ฟัง", "หู", "ไว้", "หู"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ฟัง", "ref": "th-0176" }
+      - { "word": "หู", "ref": "th-0723" }
+      - { "word": "ไว้", "base": "ไว้", "reading": "wái" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%9F%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B9%E0%B9%84%E0%B8%A7%E0%B9%89%E0%B8%AB%E0%B8%B9"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
+  - id: "th-8831"
+    target: "ลูกไม้หล่นไม่ไกลต้น"
+    reading: "lûuk-máai lòn mâi glai dtôn"
+    ipa: "luːk̚˥˩.maːj˦˥ lon˨˩ maj˥˩ klaj˧ ton˥˩"
+    words: ["ลูกไม้", "หล่น", "ไม่", "ไกล", "ต้น"]
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    register: "neutral"
+    bases:
+      - { "word": "ลูกไม้", "base": "ลูกไม้", "reading": "lûuk-máai" }
+      - { "word": "หล่น", "base": "หล่น", "reading": "lòn" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ไกล", "ref": "th-0369" }
+      - { "word": "ต้น", "base": "ต้น", "reading": "dtôn" }
+    source:
+      author: "anonymous"
+      collection: "en.wiktionary.org: Thai proverb entries"
+      date: "2026"
+      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
+      url: "https://en.wiktionary.org/wiki/%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%81%E0%B8%A5%E0%B8%95%E0%B9%89%E0%B8%99"
+      basis: "oral-tradition"
+      jurisdiction: "TH"
+      rights_checked: "2026-12-17"
