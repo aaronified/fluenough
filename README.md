@@ -189,7 +189,7 @@ below is written from `decks/index.json` each time the decks change.
 | Classical Greek | Indo-European | Hellenic | Greek | in progress |
 | Classical Sanskrit | Indo-European | Indo-Aryan | Devanagari | B1 |
 | Dogri | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Dutch | Indo-European | Germanic | Latin | A1 |
+| Dutch | Indo-European | Germanic | Latin | B1 |
 | Egyptian | Afro-Asiatic | Egyptian | Egyptian hieroglyphs | in progress |
 | Esperanto | Constructed | Romance | Latin | in progress |
 | Filipino | Austronesian | Malayo-Polynesian | Latin | in progress |
@@ -206,24 +206,24 @@ below is written from `decks/index.json` each time the decks change.
 | Hindustani | Indo-European | Indo-Aryan | Devanagari, Perso-Arabic | B1 |
 | Hungarian | Uralic | Ugric | Latin | in progress |
 | Indian Sign Language | Sign language | — | SignWriting | in progress |
-| Indonesian | Austronesian | Malayo-Polynesian | Latin | A1 |
+| Indonesian | Austronesian | Malayo-Polynesian | Latin | B1 |
 | Interslavic | Constructed | Slavic | Latin, Cyrillic | in progress |
 | Irish | Indo-European | Celtic | Latin | in progress |
-| Italian | Indo-European | Romance | Latin | A2 |
+| Italian | Indo-European | Romance | Latin | B1 |
 | Japanese | Japonic | — | Kana, Kanji | B1 |
 | Kannada | Dravidian | South | Kannada | B1 |
 | Kashmiri | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | A1 |
 | Khasi | Austroasiatic | Khasian | Latin | in progress |
 | Koine Greek | Indo-European | Hellenic | Greek | in progress |
 | Konkani | Indo-European | Indo-Aryan | Devanagari, Kannada, Malayalam | A1 |
-| Korean | Koreanic | — | Hangul | A1 |
+| Korean | Koreanic | — | Hangul | B1 |
 | Kumaoni | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Latin | Indo-European | Italic | Latin | in progress |
 | Lojban | Constructed | None | Latin | in progress |
 | Magahi | Indo-European | Indo-Aryan | Devanagari, Kaithi | in progress |
 | Maithili | Indo-European | Indo-Aryan | Devanagari | A1 |
 | Malay | Austronesian | Malayo-Polynesian | Latin | in progress |
-| Malayalam | Dravidian | South | Malayalam | A1 |
+| Malayalam | Dravidian | South | Malayalam | B1 |
 | Mandarin Chinese | Sino-Tibetan | Sinitic | Simplified Hanzi, Traditional Hanzi | B1 |
 | Manipuri | Sino-Tibetan | Tibeto-Burman | Meitei Mayek, Eastern Nagari | in progress |
 | Marathi | Indo-European | Indo-Aryan | Devanagari | B1 |
@@ -236,14 +236,14 @@ below is written from `decks/index.json` each time the decks change.
 | Old English | Indo-European | Germanic | Latin | in progress |
 | Pali | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Pashto | Indo-European | Iranian | Perso-Arabic | A1 |
-| Persian | Indo-European | Iranian | Perso-Arabic | A1 |
+| Persian | Indo-European | Iranian | Perso-Arabic | B1 |
 | Polish | Indo-European | Slavic | Latin | A2 |
 | Portuguese | Indo-European | Romance | Latin | in progress |
 | Proto-Indo-European | Indo-European | — | Latin | in progress |
 | Punjabi | Indo-European | Indo-Aryan | Gurmukhi, Shahmukhi | A1 |
 | Quechua | Quechuan | — | Latin | in progress |
 | Rajasthani | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Russian | Indo-European | Slavic | Cyrillic | A2 |
+| Russian | Indo-European | Slavic | Cyrillic | B1 |
 | Santali | Austroasiatic | Munda | Ol Chiki, Latin, Devanagari, Eastern Nagari | in progress |
 | Serbo-Croatian | Indo-European | Slavic | Latin, Cyrillic | in progress |
 | Sindhi | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | A1 |
@@ -258,7 +258,7 @@ below is written from `decks/index.json` each time the decks change.
 | Toki Pona | Constructed | None | Latin, Sitelen pona | B1 |
 | Tulu | Dravidian | South | Kannada | in progress |
 | Turkish | Turkic | Oghuz | Latin | in progress |
-| Ukrainian | Indo-European | Slavic | Cyrillic | A1 |
+| Ukrainian | Indo-European | Slavic | Cyrillic | B1 |
 | Vedic Sanskrit | Indo-European | Indo-Aryan | Devanagari | A1 |
 | Vietnamese | Austroasiatic | Vietic | Latin | in progress |
 | Yiddish | Indo-European | Germanic | Hebrew | in progress |
