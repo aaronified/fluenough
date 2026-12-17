@@ -72,3 +72,25 @@ B1Progress after batch 2 (decks-live index): written words 1,168 of 2,849 (41.0%
 Source exhausted, left planned: `ga-cinema` (62 words) and `ga-abstract-words` (62): Wiktionary's Irish categories (Film, Theater, Philosophy, Ethics) leave no entry with a usable first sense once duplicates are removed. Thin units (cards of plan): phone 6 of 46, careers 1 of 56, technology 4 of 56, law 3 of 41, news 11 of 62, opinions 6 of 57.
 
 Still open, with the reason: the 18 grammar units (need Wiktionary conjugation and declension tables turned into grammar decks, one lemma once per deck, a separate tool); culture 0 of 72 (needs Wikipedia or Wikisource passages cut into cards; no tool built); situations, proverbs and topics (the app draws only 14 situation icons; Wiktionary's Irish proverb entries not yet extracted); sentence decks (Tatoeba has 3,042 Irish sentences and every word needs a base word).
+
+## 6. Completion session, non-word deliverables (2026-12-17)
+
+Merged to decks-live: #2222 grammar decks, #2223 proverbs, situations and topics, #2226 sentences. Everything comes from the kaikki.org Wiktionary dump (2026-12-12) or Tatoeba; nothing is composed. The converter and its scripts live only in the session scratch folder.
+
+| Deliverable | Built | Plan |
+|---|---|---|
+| Grammar units | 12 decks for 11 of the 17 planned topics: past tense 92 verbs, present 94, future 94, conditional 94, imperative 94, verbal nouns 83, genitive case 120 nouns, comparison 98 adjectives, lenition 120, eclipsis 120, prepositional pronouns 13, bí 3 | 18 topics in the path (12 now taught in the index) |
+| Proverbs | 29 of Wiktionary's 33 Irish proverb entries | 33 |
+| Situations | 13 sheets | 14 icons |
+| Topics | 12 grammar and 63 word topics | |
+| Sentences | 48 Tatoeba sentences whose words are all taught | |
+| Culture | 0 of 72 | 72 |
+
+Why anything is short or left out:
+
+- Grammar, not built: sound differences and broad/slender (Wiktionary has no table or pair list for Irish), VSO word order, relative clauses, subordinate clauses and reported speech (no table; Wiktionary gives none for these). Rows are only the verbs, nouns and adjectives the course already teaches; `ith`, `tabhair`, `faigh`, `déan` and `téigh` have no standard rows in some tenses (their Wiktionary tables list dialect or other-verb forms), mutations skip words that do not eclipse, and each cell is the first form Wiktionary lists.
+- Proverbs: four entries dropped (one vulgar, one with a doubtful gloss, one whose English only says "synonym of", one duplicate gloss).
+- Sentences: Tatoeba has 3,042 Irish sentences and 52 have every word as a taught lemma and an English translation; inflected words that are not cards keep the rest out. Two more were dropped for a wrong or multi-sentence English.
+- Situations: 13 of the app's 14 icons (no `post`: no letter or stamp card).
+- Culture: not built. English Wikipedia's API returned 429 for this container's shared address for over an hour, with backoff, on every endpoint (api, REST, Wikidata); only 24 food items (title, Irish title and first sentence) were fetched before the block. ga.wikipedia answers, but its first sentences are Irish, not the English the cards need. Method (as Basque): card = Irish Wikipedia title, English = first sentence of the English article, 4 decks of 18 (food, places, arts and sport, history and folklore). Retry when the limit lifts; item lists are in the session scratch folder.
+- Thin word units (not re-glossed from further senses): phone 6 of 46, careers 1 of 56, technology 4 of 56, law 3 of 41, news 11 of 62, opinions 6 of 57; cinema and abstract words stay planned.
