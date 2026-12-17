@@ -1,0 +1,31 @@
+# Layer for fa-proverbs-3: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "fa-en-proverbs-3"
+kind: "layer"
+core: "fa-proverbs-3"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 3"
+description: "2 Persian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Persian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "fa-7516":
+    native: "seek and ye shall find"
+    notes:
+      "origin": "Perhaps Biblical (Matthew 7:8) but attested very early in New Persian (Wiktionary's etymology line, shortened)."
+    bases:
+      "جوینده": "to search; to seek; to look for"
+      "یابنده": "to acquire, find"
+      "است": "to be (See the Usage Notes)"
+  "fa-7518":
+    native: "\"Whenever you catch a fish, it's fresh\"; better late than never"
+    bases:
+      "ماهی": "fish"
+      "را": "Used to mark certain noun phrases as the direct object. Since it is obligatory for all definite direct objects, it is often called the “definite object marker”, although it can be used for certain indefinite objects as well. See Usage notes."
+      "هر": "each"
+      "وقت": "time"
+      "از": "of, from"
+      "آب": "water"
+      "بگیری": "to grab"
+      "تازه": "newly produced or obtained:"
+      "است": "to be (See the Usage Notes)"

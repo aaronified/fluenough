@@ -1,0 +1,81 @@
+# Layer for fa-proverbs-2: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "fa-en-proverbs-2"
+kind: "layer"
+core: "fa-proverbs-2"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 2"
+description: "7 Persian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Persian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "fa-7507":
+    native: "An expediential lie is better than a truth that causes trouble"
+    notes:
+      "origin": "From the first story of Saadi's Gulistan (Wiktionary's etymology line)."
+    bases:
+      "دروغ": "lie"
+      "مصلحت": "interest, benefit, advantage"
+      "آمیز": "to mix, mingle"
+      "به": "good, excellent"
+      "از": "of, from"
+      "راست": "truth"
+      "فتنه": "sedition, riot, disturbance, revolt"
+      "انگیز": "to provoke; to instigate"
+  "fa-7508":
+    native: "the shoemaker's children go barefoot"
+    notes:
+      "literal": "Literally, “the potter drinks water from broken pots”."
+    bases:
+      "کوزه‌گر": "potter"
+      "از": "of, from"
+      "کوزه": "a pottery vase with a long neck"
+      "شکسته": "to break"
+      "آب": "water"
+      "می‌خورد": "to eat"
+  "fa-7510":
+    native: "dance to someone's tune"
+    bases:
+      "به": "Expresses the indirect object: to; for"
+      "ساز": "saz (musical instrument)"
+      "کسی": "someone, somebody"
+      "رقصیدن": "to dance"
+  "fa-7511":
+    native: "to beat a dead horse: to persist to do something pointless, to make a futile attempt, or to do something in vain beyond any reason."
+    notes:
+      "literal": "Literally, grinding water in a mortar."
+    bases:
+      "آب": "water"
+      "در": "at, in, inside, within"
+      "هاون": "mortar (tool used with pestle)"
+      "کوبیدن": "to beat, to pound, to thrash"
+  "fa-7512":
+    native: "you reap what you sow"
+    notes:
+      "literal": "Literally, “What falls upon us is from us.”"
+    bases:
+      "از": "of, from"
+      "ماست": "we, us; the first-person plural pronoun."
+      "که": "that; subordinates a clause to a main clause"
+      "بر": "on"
+  "fa-7514":
+    native: "it's a small world"
+    notes:
+      "literal": "Literally, “A mountain does not reach a mountain, but a person reaches a person.”"
+      "origin": "Wiktionary also glosses it: used to warn someone who has committed something wrong that their victims can eventually take revenge."
+    bases:
+      "کوه": "mountain"
+      "به": "Expresses the indirect object: to; for"
+      "نمی‌رسد": "to arrive, to reach"
+      "آدم": "human"
+      "می‌رسد": "to arrive, to reach"
+  "fa-7515":
+    native: "\"The grass should taste sweet to a goat\"; beauty is in the eye of the beholder"
+    bases:
+      "علف": "fodder, provender, grass, hay"
+      "باید": "Expresses an obligation or confident conjecture, equivalent to English must, have to, should, ought, etc."
+      "به": "Expresses the indirect object: to; for"
+      "دهان": "mouth (cavity in the face)"
+      "بزی": "goat"
+      "شیرین": "sweet"
+      "بیاید": "to come, to arrive"
