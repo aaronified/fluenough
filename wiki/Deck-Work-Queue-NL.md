@@ -45,3 +45,33 @@ Left for the owner:
 - Branches left to delete: `tools/nl-transcribe`, `tools/nl-transcribe-2`, `decks/nl-a1-wave1`, `decks/nl-phonetics-wave1`.
 
 Lessons: a Haiku worker given a bulk audit gives up, so give it to Sonnet; the shared integration branch plus one worktree per worker worked cleanly with two agents at a time; the validator catches homograph refs, source URL form and rule id characters, none of which a worker's own scan covered (read the validator source for each field a worker adds); a merge of main into an engine branch can drop an unrelated line (the registry's `untagged: false`), so read the conflict resolution; the review's claim about one reading (`ˈzɪxsɛlf`) was wrong against Wiktionary, so check reviewer claims against the dump before changing the engine.
+
+## 4. Completion pass, 2026-12-17
+
+Owner order (2026-12-16): "Complete = Wiktionary+Tatoeba maximum, or B1+culture, whichever is smaller; add situations wherever possible; no made-up content, everything from Wiktionary/Tatoeba." Computed with the `B1Progress.of` logic (`lib/core/decks/language_catalog.dart`, with `b1Units` and `_words` of `lib/app/language_offer.dart`) from `origin/decks-live` `decks/index.json` (86 path units; A1 mark unit 34, A2 mark unit 58, B1 mark unit 85). Section 3 above stops at A1 by the earlier order; this pass lifts that stop.
+
+### B1Progress before
+
+| Measure | Value |
+|---|---|
+| Stage | Beta (A1 written to its mark; 51 of the 85 units to B1 are still planned) |
+| Planned words to B1 | 2,949 |
+| Written words (each unit capped at its plan) | 849 (29 percent); A1 is 849 of 849, A2 and B1 are 0 |
+| Units written to B1 | 34 of 85, none short of plan |
+| Grammar topics written | 0 of 10 by the app measure (the written grammar units carry no `grammar` field in the index, so none counts as taught); planned and missing: `modal-verbs`, `perfect-tense`, `simple-past`, `imperative`, `comparison`, `subordinate-clause-order`, `passive`, `relative-clauses`, `conditional-clauses`, `reported-speech` |
+| Culture cards (genre `culture`, core) | 0 of 72 |
+| Situations file | none (`decks/nl/nl-situations.yaml` does not exist) |
+
+### Planned units still to write (planned words)
+
+Theme units: daily-life 8, weather 46, calendar 15, festivals 41, shopping 57, illness 51, eating-out 9, cooking 51, help 6, school 57, hobbies 57, chores 46, appearance 56, verbs-3 72, phone 46, journey 62, nature 56, adjectives-2 62, workplace 51 (units 35 to 57, ends before the A2 mark at unit 58, geography 51); then health 62, feelings 62, news 62, opinions 57, travel 62, services 51, government 46, technology 56, careers 56, environment 56, agriculture 56, cinema 62, arts 51, history 51, weddings 51, sports 46, relationships 51, housing 46, emergencies 41, law 41, verbs-4 72, abstract-words 62 (B1 mark, unit 85). Grammar units (no words): grammar-modals (unit 39), grammar-past (46), grammar-imperatives (51), grammar-comparison (55), grammar-subordinate-clauses (63), grammar-passive (68), grammar-relative-clauses (72), grammar-conditional-clauses (77), grammar-reported-speech (82).
+
+### Sources reachable through the proxy (2026-12-17)
+
+| Source | Status |
+|---|---|
+| kaikki.org/dictionary/Dutch/ and its `kaikki.org-dictionary-Dutch.jsonl` | 200 |
+| downloads.tatoeba.org: `links.tar.bz2`, `sentences_detailed.tar.bz2`, per-language `nld/nld_sentences_detailed.tsv.bz2` and `nld/nld-eng_links.tsv.bz2` | 200 |
+| en.wikisource.org | 200 |
+| www.gutenberg.org | 200 |
+| nl.wikipedia.org, en.wikipedia.org | 200 |
