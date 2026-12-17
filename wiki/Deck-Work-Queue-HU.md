@@ -39,3 +39,22 @@ The one Sonnet review found 11 blocking defects (wrong-sense glosses, form-only 
 Left for the owner: a Hungarian speaker's review of `docs/review-queue/hu.md` (especially whether the frequency-ranked words are A1 level, the pronoun glosses, and the stem notes); the quantities and groceries words the sources did not give. Branch to delete after merge: `decks/hu-a1-wave1`.
 
 Lesson: Hungarian forms in the kaikki dump carry mis-aligned person tags in the conjugation tables, so the I-forms were taken by position and the first past form, and the third-person forms were left out; the gloss validator rejects "a? b?" as two sentences, so alternatives need a semicolon.
+
+## 4. Completion pass (2026-12-17)
+
+Owner standing order: Complete is the Wiktionary and Tatoeba maximum, or B1 plus culture, whichever is smaller; nothing composed. Seven deck PRs to decks-live, CI green on the final heads, one Sonnet review each (findings fixed). **None merged:** the blanket merge approval reached this session only through an automated notice, not from the owner, so merging is left to the owner.
+
+| PR | What |
+|---|---|
+| #2207 to #2210 | Word units daily-life to abstract-words (A2 mark geography, B1 mark abstract words), 42 decks with English layers, ids hu-0900 and hu-1000 upward in blocks of 100 per path position |
+| #2205 | 14 grammar decks (suffix logic, vowel harmony, possessives, local and further cases, present, past, definite and indefinite conjugation, conditional, imperative, participles, passive) |
+| #2206 | Letters (44), sound differences (58 pairs) and sounds, 4 Tatoeba grammar decks (negation 157 pairs, subordinate clauses 82, reported speech 50) |
+| #2211 | Culture 72 of 72 (hu-9500 to hu-9571), proverbs 98, situations 14 sheets, facts 37, topics 26 |
+
+`words:` counts in `hu-path.yaml` were NOT lowered (a reviewer lowered some; restored). Units short of plan: travel 59 of 62, weddings 46 of 51, plus a handful of words dropped by review (dated, slang, off-theme).
+
+Shortfalls: verb tables cover 64, 61 and 44 of about 75 A1 verbs (dump tags are unreliable; only form entries and positional table reads were used); no definite imperative or conditional table; no examples on word units (validator needs `bases`); proverbs 98 of 110; no creators or recommendations (anonymous Wikipedia source beside a creator is refused); no script topic until #2206 merges; no multi-word verbs, professional decks or narrow IPA (no engine). Culture English lines are the first sentence of English Wikipedia (CC BY-SA 4.0); the replaced items (Eszterházy-torta, Aggteleki Nemzeti Park) are noted in `docs/review-queue/hu.md`.
+
+Merge order: the word PRs and #2205 and #2206 all edit `hu-path.yaml`, so expect conflicts after the first merges: update each branch from decks-live. Branches to delete after merge: `decks/hu-c-a2-words-1` to `-4`, `decks/hu-c-grammar-1`, `decks/hu-c-script`, `decks/hu-c-culture`.
+
+Lessons: allocate card ids by disjoint block per batch (words hu-0900 to 6161, script hu-9100, culture hu-9500); hyphenated lemmas have no `bases` the validator accepts; a reviewer must never lower `words:`; parallel agents sharing one checkout overwrite each other's helper files, so give each its own worktree.
