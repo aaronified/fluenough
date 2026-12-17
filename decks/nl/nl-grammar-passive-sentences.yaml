@@ -1,0 +1,219 @@
+schema: 1
+id: "nl-grammar-passive-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+source: "Dutch sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Dutch sentence ids #3154115, #11515488, #1308028, #12314827, #12767342, #13650268, #11957116, #7283874, #700467, #7036811, #7039856, #383998, #5046017, #13679333, #9009942, #10640843, #10636384, #10327508, #2918403, #12116666, #8445164; English sentence ids #3153889, #4494490, #296908, #18979, #12767343, #13649853, #3983767, #7283246, #5485542, #12172106, #3821329, #59084, #5045539, #6092599, #3272134, #8340773, #5858864, #10327464, #2918354, #9997543, #49332. Grammar statements in the notes: English Wiktionary (CC BY-SA 4.0), English Wikipedia \"Dutch grammar\" and Dutch Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "nl-6600"
+    target: "Mijn horloge werd gestolen."
+    ipa: "mɛin ˈɦɔrloːɣə ʋɛrt ɣəˈstoːlən"
+    phonetic: "[mɛɪn ˈɦɔrloːɣə ʋɛrt xəˈstoʊlən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3154115" }
+    bases: [{ word: "Mijn", ref: "nl-0830" }, { word: "horloge", ref: "nl-3408" }, { word: "werd", ref: "nl-2402" }, { word: "gestolen", base: "stelen" }]
+  - id: "nl-6601"
+    target: "Onze honden werden vergiftigd."
+    ipa: "ˈɔnzə ˈɦɔndən ˈʋɛrdən vərˈɣɪftɪxt"
+    phonetic: "[ˈɔnzə ˈɦɔndən ˈʋɛrdən vərˈɣɪftɪxt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11515488" }
+    bases: [{ word: "Onze", ref: "nl-1440" }, { word: "honden", ref: "nl-3738" }, { word: "werden", ref: "nl-2402" }, { word: "vergiftigd", base: "vergiftigen" }]
+  - id: "nl-6602"
+    target: "Hij werd gisteren geopereerd."
+    ipa: "ɦɛi ʋɛrt ˈɣɪstərən ˈɣeːoːpəreːrt"
+    phonetic: "[ɦɛɪ ʋɛrt ˈxɪstərən ˈɣeːoːpəreːrt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1308028" }
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "werd", ref: "nl-2402" }, { word: "gisteren", ref: "nl-1914" }, { word: "geopereerd", base: "opereren" }]
+  - id: "nl-6603"
+    target: "De brug wordt gerepareerd."
+    ipa: "də brʏx ʋɔrt ɣəˈreːpaːreːrt"
+    phonetic: "[də brʏx ʋɔrt xəˈreɪpaːreːrt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12314827" }
+    bases: [{ word: "De", ref: "nl-0820" }, { word: "brug", ref: "nl-3005" }, { word: "wordt", ref: "nl-2402" }, { word: "gerepareerd", base: "repareren" }]
+  - id: "nl-6604"
+    target: "Het huis wordt verbouwd."
+    ipa: "ɦɛt ɦœys ʋɔrt vərˈbɑut"
+    phonetic: "[ɦɛt ɦœʏs ʋɔrt fərˈbɑʊt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12767342" }
+    bases: [{ word: "Het", ref: "nl-0829" }, { word: "huis", ref: "nl-0123" }, { word: "wordt", ref: "nl-2402" }, { word: "verbouwd", base: "verbouwen" }]
+  - id: "nl-6605"
+    target: "De auto wordt gewassen."
+    ipa: "də ˈɑutoː ʋɔrt ɣəˈʋɑsən"
+    phonetic: "[də ˈɑʊtoː ʋɔrt xəˈʋɑsən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13650268" }
+    bases: [{ word: "De", ref: "nl-0820" }, { word: "auto", ref: "nl-3100" }, { word: "wordt", ref: "nl-2402" }, { word: "gewassen", ref: "nl-2436" }]
+  - id: "nl-6606"
+    target: "Ze wordt goed betaald."
+    ipa: "zə ʋɔrt ɣut bəˈtaːlt"
+    phonetic: "[zə ʋɔrt xut bəˈtaːlˤt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11957116" }
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "wordt", ref: "nl-2402" }, { word: "goed", ref: "nl-0124" }, { word: "betaald", ref: "nl-1823" }]
+  - id: "nl-6607"
+    target: "Wordt u al geholpen?"
+    ipa: "ʋɔrt y ɑl ɣəˈɦɔlpən"
+    phonetic: "[ʋɔrt y ɑlˤ ɣəˈɦɔlˤpən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7283874" }
+    bases: [{ word: "Wordt", ref: "nl-2402" }, { word: "u", ref: "nl-1405" }, { word: "al", ref: "nl-1900" }, { word: "geholpen", ref: "nl-1831" }]
+  - id: "nl-6608"
+    target: "Waarvoor wordt dit gebruikt?"
+    ipa: "ˈʋaːrvoːr ʋɔrt dɪt ɣəˈbrœykt"
+    phonetic: "[ˈʋaːrvoːr ʋɔrt dɪt xəˈbrœʏkt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/700467" }
+    bases: [{ word: "Waarvoor", ref: "nl-1313" }, { word: "wordt", ref: "nl-2402" }, { word: "dit", ref: "nl-0832" }, { word: "gebruikt", ref: "nl-2430" }]
+  - id: "nl-6609"
+    target: "Hoe wordt dat gespeld?"
+    ipa: "ɦu ʋɔrt dɑt ɣəˈspɛlt"
+    phonetic: "[ɦu ʋɔrt dɑt xəˈspɛlˤt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7036811" }
+    bases: [{ word: "Hoe", base: "hoe" }, { word: "wordt", ref: "nl-2402" }, { word: "dat", ref: "nl-0833" }, { word: "gespeld", base: "spellen" }]
+  - id: "nl-6610"
+    target: "Waar werd het gepubliceerd?"
+    ipa: "ʋaːr ʋɛrt ɦɛt ɣəˈpybliseːrt"
+    phonetic: "[ʋaːr ʋɛrt ɦɛt xəˈpybliseːrt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7039856" }
+    bases: [{ word: "Waar", ref: "nl-0836" }, { word: "werd", ref: "nl-2402" }, { word: "het", ref: "nl-0829" }, { word: "gepubliceerd", base: "publiceren" }]
+  - id: "nl-6611"
+    target: "Deze kinderen worden door hun ouders verwaarloosd."
+    ipa: "ˈdeːzə ˈkɪndərən ˈʋɔrdən doːr ɦʏn ˈɑudərs vərˈʋaːrloːst"
+    phonetic: "[ˈdeɪzə ˈkɪndərən ˈʋɔrdən dʊːr ɦʏn ˈɑʊdərs fərˈʋaːrloːst]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/383998" }
+    bases: [{ word: "Deze", ref: "nl-1410" }, { word: "kinderen", ref: "nl-1533" }, { word: "worden", ref: "nl-2402" }, { word: "door", ref: "nl-2319" }, { word: "hun", ref: "nl-1407" }, { word: "ouders", ref: "nl-1707" }, { word: "verwaarloosd", base: "verwaarlozen" }]
+  - id: "nl-6612"
+    target: "We werden bijna betrapt."
+    ipa: "ʋə ˈʋɛrdən ˈbɛinaː bəˈtrɑpt"
+    phonetic: "[ʋə ˈʋɛrdən ˈbɛɪnaː bəˈtrɑpt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5046017" }
+    bases: [{ word: "We", ref: "nl-1439" }, { word: "werden", ref: "nl-2402" }, { word: "bijna", ref: "nl-1928" }, { word: "betrapt", base: "betrappen" }]
+  - id: "nl-6613"
+    target: "Het meisje werd ontvoerd."
+    ipa: "ɦɛt ˈmɛiʃə ʋɛrt ɔntˈvurt"
+    phonetic: "[ɦɛt ˈmɛɪʃə ʋɛrt ɔntˈvuːrt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13679333" }
+    bases: [{ word: "Het", ref: "nl-0829" }, { word: "meisje", ref: "nl-1530" }, { word: "werd", ref: "nl-2402" }, { word: "ontvoerd", base: "ontvoeren" }]
+  - id: "nl-6614"
+    target: "Ze moeten worden vervangen."
+    ipa: "zə ˈmutən ˈʋɔrdən vərˈvɑŋən"
+    phonetic: "[zə ˈmutən ˈʋɔrdən vərˈvɑŋən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9009942" }
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "moeten", ref: "nl-1814" }, { word: "worden", ref: "nl-2402" }, { word: "vervangen", base: "vervangen" }]
+  - id: "nl-6615"
+    target: "Ik wil niet worden ontslagen."
+    ipa: "ɪk ʋɪl nit ˈʋɔrdən ɔntˈslaːɣən"
+    phonetic: "[ɪk ʋɪlˤ nit ˈʋɔrdən ɔntˈslaːɣən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10640843" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "wil", ref: "nl-1813" }, { word: "niet", ref: "nl-0834" }, { word: "worden", ref: "nl-2402" }, { word: "ontslagen", base: "ontslaan" }]
+  - id: "nl-6616"
+    target: "Ik moest worden geopereerd."
+    ipa: "ɪk must ˈʋɔrdən ˈɣeːoːpəreːrt"
+    phonetic: "[ɪk must ˈʋɔrdən ˈɣeːoːpəreːrt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10636384" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "moest", ref: "nl-2115" }, { word: "worden", ref: "nl-2402" }, { word: "geopereerd", base: "opereren" }]
+  - id: "nl-6617"
+    target: "Ik werd geboren in een taxi."
+    ipa: "ɪk ʋɛrt ɣəˈboːrən ɪn ən ˈtɑksi"
+    phonetic: "[ɪk ʋɛrt xəˈbʊːrən ɪn ən ˈtɑksi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10327508" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "werd", ref: "nl-2402" }, { word: "geboren", ref: "nl-1701" }, { word: "in", ref: "nl-0825" }, { word: "een", ref: "nl-0109" }, { word: "taxi", ref: "nl-3108" }]
+  - id: "nl-6618"
+    target: "Is dit restaurant geopend?"
+    ipa: "ɪs dɪt rɛstoːˈrɑnt ˈɣeːoːpənt"
+    phonetic: "[ɪs dɪt rɛstoːˈrɑnt ˈxeːoːpənt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2918403" }
+    bases: [{ word: "Is", ref: "nl-0837" }, { word: "dit", ref: "nl-0832" }, { word: "restaurant", ref: "nl-3302" }, { word: "geopend", ref: "nl-1824" }]
+  - id: "nl-6619"
+    target: "Is de deur gesloten?"
+    ipa: "ɪs də døːr ɣəˈsloːtən"
+    phonetic: "[ɪs də dʏːr ɣəˈsloʊtən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12116666" }
+    bases: [{ word: "Is", ref: "nl-0837" }, { word: "de", ref: "nl-0820" }, { word: "deur", ref: "nl-3505" }, { word: "gesloten", ref: "nl-1825" }]
+  - id: "nl-6620"
+    target: "Het huis is gekocht."
+    ipa: "ɦɛt ɦœys ɪs ɣəˈkɔxt"
+    phonetic: "[ɦɛt ɦœʏs ɪs xəˈkɔxt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8445164" }
+    bases: [{ word: "Het", ref: "nl-0829" }, { word: "huis", ref: "nl-0123" }, { word: "is", ref: "nl-0837" }, { word: "gekocht", ref: "nl-1822" }]

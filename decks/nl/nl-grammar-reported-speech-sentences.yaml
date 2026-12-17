@@ -1,0 +1,189 @@
+schema: 1
+id: "nl-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+source: "Dutch sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Dutch sentence ids #3610157, #765326, #9038249, #9350405, #7549169, #8302279, #10004058, #1490846, #8368937, #11593661, #11889441, #9256345, #1478955, #3832436, #11580454, #5460675, #1312587, #1478332; English sentence ids #2510448, #9435214, #5346621, #7398443, #7423479, #7473801, #3908064, #287947, #288154, #11593647, #3305890, #16297, #316439, #317007, #1687477, #3736200, #252673, #1460465. Grammar statements in the notes: English Wiktionary (CC BY-SA 4.0), English Wikipedia \"Dutch grammar\" and Dutch Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "nl-6900"
+    target: "Ze zegt dat ze morgen komt."
+    ipa: "zə zɛxt dɑt zə ˈmɔrɣən kɔmt"
+    phonetic: "[zə zɛxt dɑt sə ˈmɔrɣən kɔmt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3610157" }
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "zegt", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "morgen", ref: "nl-1913" }, { word: "komt", ref: "nl-0840" }]
+  - id: "nl-6901"
+    target: "Hij zegt dat hij niet komt."
+    ipa: "ɦɛi zɛxt dɑt ɦɛi nit kɔmt"
+    phonetic: "[ɦɛɪ zɛxt dɑt ɦɛɪ nit kɔmt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/765326" }
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "zegt", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "niet", ref: "nl-0834" }, { word: "komt", ref: "nl-0840" }]
+  - id: "nl-6902"
+    target: "Hij zegt dat hij met jou wil spreken."
+    ipa: "ɦɛi zɛxt dɑt ɦɛi mɛt jɑu ʋɪl ˈspreːkən"
+    phonetic: "[ɦɛɪ zɛxt dɑt ɦɛɪ mɛt jɑʊ ʋɪlˤ ˈspreɪkən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9038249" }
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "zegt", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "met", ref: "nl-0835" }, { word: "jou", ref: "nl-1403" }, { word: "wil", ref: "nl-1813" }, { word: "spreken", base: "spreken" }]
+  - id: "nl-6903"
+    target: "Ze zegt dat ze het al gedaan heeft."
+    ipa: "zə zɛxt dɑt zə ɦɛt ɑl ɣəˈdaːn ɦeːft"
+    phonetic: "[zə zɛxt dɑt sə ɦɛt ɑlˤ ɣəˈdaːn ɦeɪft]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9350405" }
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "zegt", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "het", ref: "nl-0829" }, { word: "al", ref: "nl-1900" }, { word: "gedaan", ref: "nl-1843" }, { word: "heeft", ref: "nl-0838" }]
+  - id: "nl-6904"
+    target: "Mijn man zegt dat hij haar nodig heeft."
+    ipa: "mɛin mɑn zɛxt dɑt ɦɛi ɦaːr ˈnoːdəx ɦeːft"
+    phonetic: "[mɛɪn mɑn zɛxt dɑt ɦɛɪ ɦaːr ˈnoʊdəx ɦeɪft]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7549169" }
+    bases: [{ word: "Mijn", ref: "nl-0830" }, { word: "man", ref: "nl-1512" }, { word: "zegt", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "hij", ref: "nl-0105" }, { word: "haar", ref: "nl-1405" }, { word: "nodig", ref: "nl-2156" }, { word: "heeft", ref: "nl-0838" }]
+  - id: "nl-6905"
+    target: "Ze zeggen dat ze niets te doen hebben."
+    ipa: "zə ˈzɛɣən dɑt zə nits tə dun ˈɦɛbən"
+    phonetic: "[zə ˈzɛɣən dɑt sə nits tə dun ˈɦɛbən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8302279" }
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "zeggen", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "niets", ref: "nl-1414" }, { word: "te", ref: "nl-1905" }, { word: "doen", ref: "nl-1843" }, { word: "hebben", ref: "nl-0838" }]
+  - id: "nl-6906"
+    target: "Zeg hem dat ik ziek ben."
+    ipa: "zɛx ɦɛm dɑt ɪk zik bɛn"
+    phonetic: "[zɛx ɦɛm dɑt ɪk siɡ bɛn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10004058" }
+    bases: [{ word: "Zeg", ref: "nl-1810" }, { word: "hem", ref: "nl-1404" }, { word: "dat", ref: "nl-0833" }, { word: "ik", ref: "nl-0103" }, { word: "ziek", ref: "nl-2114" }, { word: "ben", ref: "nl-0837" }]
+  - id: "nl-6907"
+    target: "Hij vroeg me waarom ik lachte."
+    ipa: "ɦɛi vrux mə ʋaːˈrɔm ɪk ˈlɑxtə"
+    phonetic: "[ɦɛɪ vrux mə ʋaːˈrɔm ɪk ˈlɑxtə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1490846" }
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "waarom", ref: "nl-1301" }, { word: "ik", ref: "nl-0103" }, { word: "lachte", base: "lachen" }]
+  - id: "nl-6908"
+    target: "Hij vroeg me wie ik was."
+    ipa: "ɦɛi vrux mə ʋi ɪk ʋɑs"
+    phonetic: "[ɦɛɪ vrux mə ʋi ɪk ʋɑs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8368937" }
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "wie", ref: "nl-1300" }, { word: "ik", ref: "nl-0103" }, { word: "was", ref: "nl-2436" }]
+  - id: "nl-6909"
+    target: "Ik vroeg hem of hij haar kende."
+    ipa: "ɪk vrux ɦɛm ɔf ɦɛi ɦaːr ˈkɛndə"
+    phonetic: "[ɪk frux ɦɛm ɔf ɦɛɪ ɦaːr ˈkɛndə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11593661" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "vroeg", ref: "nl-1940" }, { word: "hem", ref: "nl-1404" }, { word: "of", ref: "nl-0823" }, { word: "hij", ref: "nl-0105" }, { word: "haar", ref: "nl-1405" }, { word: "kende", ref: "nl-2431" }]
+  - id: "nl-6910"
+    target: "Hij vroeg me of ik wilde dansen."
+    ipa: "ɦɛi vrux mə ɔf ɪk ˈʋɪldə ˈdɑnsən"
+    phonetic: "[ɦɛɪ vrux mə ɔf ɪk ˈʋɪlˤdə ˈdɑnsən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11889441" }
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "of", ref: "nl-0823" }, { word: "ik", ref: "nl-0103" }, { word: "wilde", ref: "nl-1813" }, { word: "dansen", ref: "nl-2414" }]
+  - id: "nl-6911"
+    target: "Hij vroeg me of ik Engels kon spreken."
+    ipa: "ɦɛi vrux mə ɔf ɪk ˈɛŋəls kɔn ˈspreːkən"
+    phonetic: "[ɦɛɪ vrux mə ɔf ɪk ˈɛŋəlˤs kɔn ˈspreɪkən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9256345" }
+    bases: [{ word: "Hij", ref: "nl-0105" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "of", ref: "nl-0823" }, { word: "ik", ref: "nl-0103" }, { word: "Engels", base: "Engels" }, { word: "kon", base: "kunnen" }, { word: "spreken", base: "spreken" }]
+  - id: "nl-6912"
+    target: "Ze vroeg hoe het met zijn vader ging."
+    ipa: "zə vrux ɦu ɦɛt mɛt zɛin ˈvaːdər ɣɪŋ"
+    phonetic: "[zə vrux ɦu ɦɛt mɛt sɛɪn ˈvaːdər ɣɪŋ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1478955" }
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "vroeg", ref: "nl-1940" }, { word: "hoe", base: "hoe" }, { word: "het", ref: "nl-0829" }, { word: "met", ref: "nl-0835" }, { word: "zijn", ref: "nl-0837" }, { word: "vader", ref: "nl-0120" }, { word: "ging", ref: "nl-0841" }]
+  - id: "nl-6913"
+    target: "Ze vroeg me of ik haar adres kende."
+    ipa: "zə vrux mə ɔf ɪk ɦaːr aːˈdrɛs ˈkɛndə"
+    phonetic: "[zə vrux mə ɔf ɪk ɦaːr aːˈdrɛs ˈkɛndə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3832436" }
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "vroeg", ref: "nl-1940" }, { word: "me", ref: "nl-1402" }, { word: "of", ref: "nl-0823" }, { word: "ik", ref: "nl-0103" }, { word: "haar", ref: "nl-1405" }, { word: "adres", ref: "nl-3008" }, { word: "kende", ref: "nl-2431" }]
+  - id: "nl-6914"
+    target: "Ze weet dat je het weet."
+    ipa: "zə ʋeːt dɑt jə ɦɛt ʋeːt"
+    phonetic: "[zə ʋeɪt dɑt jə ɦɛt ʋeɪt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11580454" }
+    bases: [{ word: "Ze", ref: "nl-0108" }, { word: "weet", base: "weten" }, { word: "dat", ref: "nl-0833" }, { word: "je", ref: "nl-0831" }, { word: "het", ref: "nl-0829" }]
+  - id: "nl-6915"
+    target: "Ik heb horen zeggen dat je geen vlees at."
+    ipa: "ɪk ɦɛp ˈɦoːrən ˈzɛɣən dɑt jə ɣeːn vleːs ɑt"
+    phonetic: "[ɪk ɦɛp ˈɦʊːrən ˈzɛɣən dɑt jə ɣeɪn vleɪs ɑt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5460675" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "horen", ref: "nl-1804" }, { word: "zeggen", ref: "nl-1810" }, { word: "dat", ref: "nl-0833" }, { word: "je", ref: "nl-0831" }, { word: "geen", ref: "nl-2017" }, { word: "vlees", ref: "nl-2705" }, { word: "at", ref: "nl-0122" }]
+  - id: "nl-6916"
+    target: "Ik weet waar je woont."
+    ipa: "ɪk ʋeːt ʋaːr jə ʋoːnt"
+    phonetic: "[ɪk ʋeɪt ʋaːr jə ʋoʊnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1312587" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "weet", base: "weten" }, { word: "waar", ref: "nl-0836" }, { word: "je", ref: "nl-0831" }, { word: "woont", ref: "nl-1700" }]
+  - id: "nl-6917"
+    target: "Ik weet waar ze woont."
+    ipa: "ɪk ʋeːt ʋaːr zə ʋoːnt"
+    phonetic: "[ɪk ʋeɪt ʋaːr zə ʋoʊnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1478332" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "weet", base: "weten" }, { word: "waar", ref: "nl-0836" }, { word: "ze", ref: "nl-0108" }, { word: "woont", ref: "nl-1700" }]

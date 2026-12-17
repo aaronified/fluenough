@@ -1,0 +1,219 @@
+schema: 1
+id: "nl-grammar-subordinate-clause-order-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+source: "Dutch sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Dutch sentence ids #3564473, #2233473, #10666442, #10659862, #10783581, #1139308, #12250718, #791805, #1111254, #11570949, #13897676, #9631862, #741345, #10336596, #6275281, #10636567, #2124112, #7681056, #1497927, #8113507, #12301036; English sentence ids #3644710, #249353, #1647535, #252667, #5296319, #2330087, #10912693, #21346, #258425, #11570944, #9481742, #318513, #292152, #719332, #1873853, #1186477, #1224407, #19095, #1418482, #4132592, #9634527. Grammar statements in the notes: English Wiktionary (CC BY-SA 4.0), English Wikipedia \"Dutch grammar\" and Dutch Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "nl-6500"
+    target: "Ik kom niet omdat ik ziek ben."
+    ipa: "ɪk kɔm nit ɔmˈdɑt ɪk zik bɛn"
+    phonetic: "[ɪk kɔm nit ɔmˈdɑt ɪk siɡ bɛn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3564473" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "kom", ref: "nl-0840" }, { word: "niet", ref: "nl-0834" }, { word: "omdat", ref: "nl-0824" }, { word: "ziek", ref: "nl-2114" }, { word: "ben", ref: "nl-0837" }]
+  - id: "nl-6501"
+    target: "We gaan naar school omdat we willen leren."
+    ipa: "ʋə ɣaːn naːr sxoːl ɔmˈdɑt ʋə ˈʋɪlən ˈleːrən"
+    phonetic: "[ʋə ɣaːn naːr sxoʊl ɔmˈdɑt ʋə ˈʋɪlən ˈlɪːrən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2233473" }
+    bases: [{ word: "We", ref: "nl-1439" }, { word: "gaan", ref: "nl-0841" }, { word: "naar", ref: "nl-0826" }, { word: "school", ref: "nl-3353" }, { word: "omdat", ref: "nl-0824" }, { word: "willen", ref: "nl-1813" }, { word: "leren", ref: "nl-1830" }]
+  - id: "nl-6502"
+    target: "Ik kan het niet kopen omdat ik geen geld heb."
+    ipa: "ɪk kɑn ɦɛt nit ˈkoːpən ɔmˈdɑt ɪk ɣeːn ɣɛlt ɦɛp"
+    phonetic: "[ɪk kɑn ɦɛt nit ˈkoʊpən ɔmˈdɑt ɪk xeɪn ɣɛlˤt ɦɛp]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10666442" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "kan", base: "kunnen" }, { word: "het", ref: "nl-0829" }, { word: "niet", ref: "nl-0834" }, { word: "kopen", ref: "nl-1822" }, { word: "omdat", ref: "nl-0824" }, { word: "geen", ref: "nl-2017" }, { word: "geld", ref: "nl-2814" }, { word: "heb", ref: "nl-0838" }]
+  - id: "nl-6503"
+    target: "Ik weet dat je hier woont."
+    ipa: "ɪk ʋeːt dɑt jə ɦir ʋoːnt"
+    phonetic: "[ɪk ʋeɪt dɑt jə ɦiːr ʋoʊnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10659862" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "weet", base: "weten" }, { word: "dat", ref: "nl-0833" }, { word: "je", ref: "nl-0831" }, { word: "hier", ref: "nl-0127" }, { word: "woont", ref: "nl-1700" }]
+  - id: "nl-6504"
+    target: "Ik denk dat ik thuis blijf."
+    ipa: "ɪk dɛŋk dɑt ɪk tœys blɛif"
+    phonetic: "[ɪɡ dɛŋɡ dɑt ɪk tœʏs blɛɪf]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10783581" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "denk", ref: "nl-1811" }, { word: "dat", ref: "nl-0833" }, { word: "thuis", ref: "nl-0839" }, { word: "blijf", ref: "nl-2401" }]
+  - id: "nl-6505"
+    target: "Ik denk dat het waar is."
+    ipa: "ɪk dɛŋk dɑt ɦɛt ʋaːr ɪs"
+    phonetic: "[ɪɡ dɛŋɡ dɑt ɦɛt ʋaːr ɪs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1139308" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "denk", ref: "nl-1811" }, { word: "dat", ref: "nl-0833" }, { word: "het", ref: "nl-0829" }, { word: "waar", ref: "nl-0836" }, { word: "is", ref: "nl-0837" }]
+  - id: "nl-6506"
+    target: "Als ik moe ben, ga ik naar bed."
+    ipa: "ɑls ɪk mu bɛn ɣaː ɪk naːr bɛt"
+    phonetic: "[ɑlˤs ɪk mu bɛn ɣaː ɪk naːr bɛt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12250718" }
+    bases: [{ word: "Als", base: "als" }, { word: "ik", ref: "nl-0103" }, { word: "moe", ref: "nl-2115" }, { word: "ben", ref: "nl-0837" }, { word: "ga", ref: "nl-0841" }, { word: "naar", ref: "nl-0826" }, { word: "bed", ref: "nl-3512" }]
+  - id: "nl-6507"
+    target: "Ik heb hem leren kennen toen ik student was."
+    ipa: "ɪk ɦɛp ɦɛm ˈleːrən ˈkɛnən tun ɪk styˈdɛnt ʋɑs"
+    phonetic: "[ɪk ɦɛp ɦɛm ˈlɪːrən ˈkɛnən tun ɪk styˈdɛnt ʋɑs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/791805" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "heb", ref: "nl-0838" }, { word: "hem", ref: "nl-1404" }, { word: "leren", ref: "nl-1830" }, { word: "kennen", ref: "nl-2431" }, { word: "toen", ref: "nl-1948" }, { word: "student", base: "student" }, { word: "was", ref: "nl-2436" }]
+  - id: "nl-6508"
+    target: "Ik rookte toen ik jong was."
+    ipa: "ɪk ˈroːktə tun ɪk jɔŋ ʋɑs"
+    phonetic: "[ɪk ˈroʊktə tun ɪk jɔŋ ʋɑs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1111254" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "rookte", base: "roken" }, { word: "toen", ref: "nl-1948" }, { word: "jong", ref: "nl-2110" }, { word: "was", ref: "nl-2436" }]
+  - id: "nl-6509"
+    target: "Ik luister graag naar muziek terwijl ik werk."
+    ipa: "ɪk ˈlœystər ɣraːx naːr myˈzik ˈtɛrʋɛil ɪk ʋɛrk"
+    phonetic: "[ɪk ˈlœʏstər ɣraːx naːr myˈzik ˈtɛrʋɛɪl ɪk ʋɛrk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11570949" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "luister", ref: "nl-1805" }, { word: "graag", base: "graag" }, { word: "naar", ref: "nl-0826" }, { word: "muziek", ref: "nl-3412" }, { word: "terwijl", base: "terwijl" }, { word: "werk", ref: "nl-2501" }]
+  - id: "nl-6510"
+    target: "Ik luister naar de radio terwijl ik het eten klaarmaak."
+    ipa: "ɪk ˈlœystər naːr də ˈraːdioː ˈtɛrʋɛil ɪk ɦɛt ˈeːtən ˈklaːrmaːk"
+    phonetic: "[ɪk ˈlœʏstər naːr də ˈraːdioː ˈtɛrʋɛɪl ɪk ɦɛt ˈeɪtən ˈklaːrmaːk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13897676" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "luister", ref: "nl-1805" }, { word: "naar", ref: "nl-0826" }, { word: "de", ref: "nl-0820" }, { word: "radio", ref: "nl-3413" }, { word: "terwijl", base: "terwijl" }, { word: "het", ref: "nl-0829" }, { word: "eten", ref: "nl-0122" }, { word: "klaarmaak", base: "klaarmaken" }]
+  - id: "nl-6511"
+    target: "Hoewel ze arm is, is ze gelukkig."
+    ipa: "ˈɦuʋəl zə ɑrm ɪs ɪs zə ɣəˈlʏkəx"
+    phonetic: "[ˈɦuʋəlˤ zə ɑrm ɪs ɪs sə ɣəˈlʏkəx]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/9631862" }
+    bases: [{ word: "Hoewel", base: "hoewel" }, { word: "ze", ref: "nl-0108" }, { word: "arm", ref: "nl-3209" }, { word: "is", ref: "nl-0837" }, { word: "gelukkig", ref: "nl-2135" }]
+  - id: "nl-6512"
+    target: "Hoewel hij heel oud is, is hij sterk."
+    ipa: "ˈɦuʋəl ɦɛi ɦeːl ɑut ɪs ɪs ɦɛi stɛrk"
+    phonetic: "[ˈɦuʋəlˤ ɦɛɪ ɦeɪl ɑʊt ɪs ɪs ɦɛɪ stɛrk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/741345" }
+    bases: [{ word: "Hoewel", base: "hoewel" }, { word: "hij", ref: "nl-0105" }, { word: "heel", ref: "nl-1903" }, { word: "oud", ref: "nl-1707" }, { word: "is", ref: "nl-0837" }, { word: "sterk", ref: "nl-2153" }]
+  - id: "nl-6513"
+    target: "Ik lees graag voordat ik naar bed ga."
+    ipa: "ɪk leːs ɣraːx ˈvoːrdɑt ɪk naːr bɛt ɣaː"
+    phonetic: "[ɪk leɪs xraːx ˈfʊːrdɑt ɪk naːr bɛt xaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10336596" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "lees", ref: "nl-1806" }, { word: "graag", base: "graag" }, { word: "voordat", base: "voordat" }, { word: "naar", ref: "nl-0826" }, { word: "bed", ref: "nl-3512" }, { word: "ga", ref: "nl-0841" }]
+  - id: "nl-6514"
+    target: "Kijk links en rechts voordat je oversteekt."
+    ipa: "kɛik lɪŋks ɛn rɛxts ˈvoːrdɑt jə ˈoːvərsteːkt"
+    phonetic: "[kɛɪk lɪŋks ɛn rɛxts ˈfʊːrdɑt jə ˈoʊvərsteːkt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6275281" }
+    bases: [{ word: "Kijk", ref: "nl-1803" }, { word: "links", ref: "nl-3001" }, { word: "en", ref: "nl-0821" }, { word: "rechts", ref: "nl-3002" }, { word: "voordat", base: "voordat" }, { word: "je", ref: "nl-0831" }, { word: "oversteekt", ref: "nl-3010" }]
+  - id: "nl-6515"
+    target: "Ik ga naar mijn kamer zodat ik kan studeren."
+    ipa: "ɪk ɣaː naːr mɛin ˈkaːmər ˈzoːdɑt ɪk kɑn styˈdeːrən"
+    phonetic: "[ɪk xaː naːr mɛɪn ˈkaːmər ˈzoʊdɑt ɪk kɑn styˈdɪːrən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10636567" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "ga", ref: "nl-0841" }, { word: "naar", ref: "nl-0826" }, { word: "mijn", ref: "nl-0830" }, { word: "kamer", ref: "nl-3500" }, { word: "zodat", base: "zodat" }, { word: "kan", base: "kunnen" }, { word: "studeren", base: "studeren" }]
+  - id: "nl-6516"
+    target: "Ik kom zodra ik kan."
+    ipa: "ɪk kɔm ˈzoːdraː ɪk kɑn"
+    phonetic: "[ɪk kɔm ˈzoʊdraː ɪk kɑn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2124112" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "kom", ref: "nl-0840" }, { word: "zodra", base: "zodra" }, { word: "kan", base: "kunnen" }]
+  - id: "nl-6517"
+    target: "Ga rechtdoor tot je bij de kerk bent."
+    ipa: "ɣaː ˈrɛxtdoːr tɔt jə bɛi də kɛrk bɛnt"
+    phonetic: "[ɣaː ˈrɛxtdoːr tɔt jə bɛɪ də kɛrɡ bɛnt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7681056" }
+    bases: [{ word: "Ga", ref: "nl-0841" }, { word: "rechtdoor", ref: "nl-3000" }, { word: "tot", base: "tot" }, { word: "je", ref: "nl-0831" }, { word: "bij", ref: "nl-3718" }, { word: "de", ref: "nl-0820" }, { word: "kerk", ref: "nl-3308" }, { word: "bent", ref: "nl-0837" }]
+  - id: "nl-6518"
+    target: "Ik blijf hier tot je terugkomt."
+    ipa: "ɪk blɛif ɦir tɔt jə ˈteːrʏxkɔmt"
+    phonetic: "[ɪɡ blɛɪf ɦiːr tɔt jə ˈtɪːrʏxkɔmt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1497927" }
+    bases: [{ word: "Ik", ref: "nl-0103" }, { word: "blijf", ref: "nl-2401" }, { word: "hier", ref: "nl-0127" }, { word: "tot", base: "tot" }, { word: "je", ref: "nl-0831" }, { word: "terugkomt", base: "terugkomen" }]
+  - id: "nl-6519"
+    target: "Je kunt blijven zolang je wilt."
+    ipa: "jə kʏnt ˈblɛivən ˈzoːlɑŋ jə ʋɪlt"
+    phonetic: "[jə kʏnt ˈblɛɪvən ˈzoʊlɑŋ jə ʋɪlˤt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/8113507" }
+    bases: [{ word: "Je", ref: "nl-0831" }, { word: "kunt", base: "kunnen" }, { word: "blijven", ref: "nl-2401" }, { word: "zolang", base: "zolang" }, { word: "wilt", ref: "nl-1813" }]
+  - id: "nl-6520"
+    target: "Mijn opa overleed kort nadat ik geboren werd."
+    ipa: "mɛin ˈoːpaː ˈoːvərleːt kɔrt ˈnaːdɑt ɪk ɣəˈboːrən ʋɛrt"
+    phonetic: "[mɛɪn ˈoʊpaː ˈoʊvərleːt kɔrt ˈnaːdɑt ɪk xəˈbʊːrən ʋɛrt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12301036" }
+    bases: [{ word: "Mijn", ref: "nl-0830" }, { word: "opa", ref: "nl-1508" }, { word: "overleed", base: "overlijden" }, { word: "kort", ref: "nl-2101" }, { word: "nadat", base: "nadat" }, { word: "ik", ref: "nl-0103" }, { word: "geboren", ref: "nl-1701" }, { word: "werd", ref: "nl-2402" }]

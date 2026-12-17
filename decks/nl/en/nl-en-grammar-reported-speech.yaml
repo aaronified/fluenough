@@ -1,0 +1,23 @@
+schema: 1
+id: "nl-en-grammar-reported-speech"
+kind: "layer"
+core: "nl-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech"
+description: "6 ways to report what someone said, asked or knows (zeggen dat, vragen of, vragen waar, denken dat, hopen dat, weten wat), each with a real Tatoeba sentence. Not yet checked by a Dutch speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reported speech: dat, of and question words"
+  slot_name: "item"
+  slots:
+    "marker": "the verb of saying and its joining word"
+    "example": "a Tatoeba sentence that uses it"
+  entries:
+    "zeggen-dat": "dat is the conjunction that introduces reported speech in Dutch (Dutch Wikipedia, Indirecte rede); zeggen is to say (Wiktionary). Example from Tatoeba: They say that they're happy. (sentence 11520568, translation 7476329)."
+    "vragen-of": "of is whether, if, and introduces a reported yes-or-no question (Wiktionary, of, conjunction). Example from Tatoeba: He asked me if I was happy. (sentence 10790106, translation 1817746)."
+    "vragen-wh": "A reported question with a question word keeps it as the joining word: waar, wie, waarom, hoe (Wikipedia, Dutch grammar, Word order); the verb goes last. Example from Tatoeba: He asked me where my uncle lived. (sentence 2216799, translation 288158)."
+    "denken-dat": "denken is to think; dat introduces what is thought (Wiktionary, denken; Dutch Wikipedia, Indirecte rede). Example from Tatoeba: I guess that's true. (sentence 1139308, translation 2330087)."
+    "hopen-dat": "hopen is to hope; dat introduces what is hoped (Wiktionary, hopen). Example from Tatoeba: I hope he will come. (sentence 8579524, translation 538385)."
+    "weten-wh": "weten is to know (Wiktionary, weten); what is known is a clause with a question word, and its verb goes last. Example from Tatoeba: I know what you're thinking. (sentence 12415006, translation 1887513)."
+  notes: "There are two ways to give what someone said. The direct speech uses quotation marks; the indirect speech, in Dutch, works with the conjunction dat, that: Jan zegt dat hij bang is (Dutch Wikipedia, Indirecte rede). The reported clause is a subordinate clause, so the finite verb stands at the end: Jan said that he wanted to go and help his mother is Jan zei dat hij zijn moeder wilde gaan helpen (Wikipedia, Dutch grammar, Word order). A reported yes-or-no question is introduced by of (whether, if), a reported question with a question word by that word. The verbs of the reported clause may stand in a past form after a past verb of saying, as the Tatoeba sentences show (Hij vroeg me of ik gelukkig was); this page states no rule of its own for the tenses. Not yet checked by a Dutch speaker: please report any mistake."

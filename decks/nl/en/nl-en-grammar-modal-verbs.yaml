@@ -1,0 +1,28 @@
+schema: 1
+id: "nl-en-grammar-modal-verbs"
+kind: "layer"
+core: "nl-grammar-modal-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Modal verbs"
+description: "Five modal verbs (kunnen, willen, moeten, mogen, zullen) with the present for six persons and the simple past, from the Wiktionary tables. Not yet checked by a Dutch speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Modal verbs: can, want, must, may, will"
+  slot_name: "person"
+  slots:
+    "ik": "I (ik), present"
+    "jij": "you, one person (jij), present"
+    "hij-zij-het": "he, she, it, present"
+    "wij": "we, present"
+    "jullie": "you, more than one person, present"
+    "zij": "they, present"
+    "ik-past": "I, simple past (the one singular form)"
+    "wij-past": "we, simple past (the one plural form)"
+  entries:
+    "kunnen": "can; to be able to"
+    "willen": "to want"
+    "moeten": "must; to have to"
+    "mogen": "may; to be allowed to"
+    "zullen": "shall, will (the future)"
+  notes: "Dutch has modal verbs, kunnen (can), mogen (may), zullen (shall, will), moeten (must) and willen (want). They are irregular in the present and go with an infinitive (Wikipedia, Dutch grammar, Modal verbs). Their typical mark is that the third person singular has no -t: hij kan, hij wil, hij mag (Dutch Wikipedia, Modaal werkwoord). The other verb stays in the infinitive at the end of the clause: Jan wilde zijn moeder gaan helpen (Wikipedia, Dutch grammar, Word order). The forms are those of the Wiktionary conjugation tables of kunnen, willen, moeten, mogen and zullen; where Wiktionary lists two forms for jij (kunt, kan; wilt, wil; zult, zal) both are accepted, and willen has the past variant wou, wouden. The past of zullen, zou and zouden, is also the conditional (Wikipedia, Dutch grammar, Conditional). Not yet checked by a Dutch speaker: please report any mistake."

@@ -1,0 +1,59 @@
+schema: 1
+id: "nl-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and forms from English Wiktionary (CC BY-SA 4.0), English Wikipedia \"Dutch grammar\" and Dutch Wikipedia (CC BY-SA 4.0), read 2026-12-17. Examples from Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "zeggen dat"
+      key: "zeggen-dat"
+      forms:
+        "marker": "zeggen dat"
+        "example": "Ze zeggen dat ze gelukkig zijn."
+      ipas:
+        "marker": "ˈzɛɣən dɑt"
+        "example": "zə ˈzɛɣən dɑt zə ɣəˈlʏkəx zɛin"
+    - lemma: "vragen of"
+      key: "vragen-of"
+      forms:
+        "marker": "vragen of"
+        "example": "Hij vroeg me of ik gelukkig was."
+      ipas:
+        "marker": "ˈvraːɣən ɔf"
+        "example": "ɦɛi vrux mə ɔf ɪk ɣəˈlʏkəx ʋɑs"
+    - lemma: "vragen waar, wie, waarom"
+      key: "vragen-wh"
+      forms:
+        "marker": "vragen waar, wie, waarom"
+        "example": "Hij vroeg me waar mijn oom woonde."
+      ipas:
+        "marker": "ˈvraːɣən ʋaːr ʋi ʋaːˈrɔm"
+        "example": "ɦɛi vrux mə ʋaːr mɛin oːm ˈʋoːndə"
+    - lemma: "denken dat"
+      key: "denken-dat"
+      forms:
+        "marker": "denken dat"
+        "example": "Ik denk dat het waar is."
+      ipas:
+        "marker": "ˈdɛŋkən dɑt"
+        "example": "ɪk dɛŋk dɑt ɦɛt ʋaːr ɪs"
+    - lemma: "hopen dat"
+      key: "hopen-dat"
+      forms:
+        "marker": "hopen dat"
+        "example": "Ik hoop dat hij komt."
+      ipas:
+        "marker": "ˈɦoːpən dɑt"
+        "example": "ɪk ɦoːp dɑt ɦɛi kɔmt"
+    - lemma: "weten wat, wie, waar"
+      key: "weten-wh"
+      forms:
+        "marker": "weten wat, wie, waar"
+        "example": "Ik weet wat je denkt."
+      ipas:
+        "marker": "ˈʋeːtən ʋɑt ʋi ʋaːr"
+        "example": "ɪk ʋeːt ʋɑt jə dɛŋkt"

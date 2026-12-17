@@ -1,0 +1,229 @@
+schema: 1
+id: "nl-grammar-imperative-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nl", iso639_3: "nld", name: "Dutch", script: "latin", tts: "nl-NL", icon: "Nl" }
+license: "CC-BY-SA-4.0"
+source: "Dutch sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Dutch sentence ids #10044667, #10106001, #10351190, #10733787, #1081741, #11327934, #11290952, #12030787, #12216797, #12423884, #1316483, #1535942, #1622390, #1479678, #377355, #384254, #13972096, #667297, #4578380, #1710075, #4643020, #10734293; English sentence ids #2249752, #10062270, #3393201, #8207661, #56828, #2253853, #3903331, #11068888, #2764454, #12436924, #30121, #1841192, #2860594, #1479370, #478180, #1037170, #405379, #660423, #1894538, #39348, #2111911, #1860492. Grammar statements in the notes: English Wiktionary (CC BY-SA 4.0), English Wikipedia \"Dutch grammar\" and Dutch Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "nl-6300"
+    target: "Open deze deur."
+    ipa: "ˈoːpən ˈdeːzə døːr"
+    phonetic: "[ˈoʊpən ˈdeɪzə dʏːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10044667" }
+    bases: [{ word: "Open", ref: "nl-2141" }, { word: "deze", ref: "nl-1410" }, { word: "deur", ref: "nl-3505" }]
+  - id: "nl-6301"
+    target: "Ga nu slapen."
+    ipa: "ɣaː ny ˈslaːpən"
+    phonetic: "[ɣaː ny ˈslaːpən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10106001" }
+    bases: [{ word: "Ga", ref: "nl-0841" }, { word: "nu", ref: "nl-1915" }, { word: "slapen", ref: "nl-1833" }]
+  - id: "nl-6302"
+    target: "Kom even hier."
+    ipa: "kɔm ˈeːvən ɦir"
+    phonetic: "[kɔm ˈeɪvən ɦiːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10351190" }
+    bases: [{ word: "Kom", ref: "nl-0840" }, { word: "even", ref: "nl-1936" }, { word: "hier", ref: "nl-0127" }]
+  - id: "nl-6303"
+    target: "Open het boek."
+    ipa: "ˈoːpən ɦɛt buk"
+    phonetic: "[ˈoʊpən ɦɛt buk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10733787" }
+    bases: [{ word: "Open", ref: "nl-2141" }, { word: "het", ref: "nl-0829" }, { word: "boek", ref: "nl-3400" }]
+  - id: "nl-6304"
+    target: "Lees dit boek."
+    ipa: "leːs dɪt buk"
+    phonetic: "[leɪs dɪt buk]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1081741" }
+    bases: [{ word: "Lees", ref: "nl-1806" }, { word: "dit", ref: "nl-0832" }, { word: "boek", ref: "nl-3400" }]
+  - id: "nl-6305"
+    target: "Wacht op ons!"
+    ipa: "ʋɑxt ɔp ɔns"
+    phonetic: "[ʋɑxt ɔp ɔns]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11327934" }
+    bases: [{ word: "Wacht", ref: "nl-1818" }, { word: "op", ref: "nl-2322" }, { word: "ons", ref: "nl-1405" }]
+  - id: "nl-6306"
+    target: "Blijf bij hen."
+    ipa: "blɛif bɛi ɦɛn"
+    phonetic: "[blɛɪf bɛɪ ɦɛn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/11290952" }
+    bases: [{ word: "Blijf", ref: "nl-2401" }, { word: "bij", ref: "nl-3718" }, { word: "hen", ref: "nl-1406" }]
+  - id: "nl-6307"
+    target: "Denk aan mij."
+    ipa: "dɛŋk aːn mɛi"
+    phonetic: "[dɛŋk aːn mɛɪ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12030787" }
+    bases: [{ word: "Denk", ref: "nl-1811" }, { word: "aan", ref: "nl-2316" }, { word: "mij", ref: "nl-1401" }]
+  - id: "nl-6308"
+    target: "Sta alsjeblieft op."
+    ipa: "staː ɑlʃəˈblift ɔp"
+    phonetic: "[staː ɑlˤʃəˈblift ɔp]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12216797" }
+    bases: [{ word: "Sta", ref: "nl-1828" }, { word: "alsjeblieft", base: "alsjeblieft" }, { word: "op", ref: "nl-2322" }]
+  - id: "nl-6309"
+    target: "Doe het nu!"
+    ipa: "du ɦɛt ny"
+    phonetic: "[du ɦɛt ny]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/12423884" }
+    bases: [{ word: "Doe", ref: "nl-1843" }, { word: "het", ref: "nl-0829" }, { word: "nu", ref: "nl-1915" }]
+  - id: "nl-6310"
+    target: "Neem de tijd."
+    ipa: "neːm də tɛit"
+    phonetic: "[neɪm də tɛɪt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1316483" }
+    bases: [{ word: "Neem", ref: "nl-1801" }, { word: "de", ref: "nl-0820" }, { word: "tijd", ref: "nl-2205" }]
+  - id: "nl-6311"
+    target: "Doe dat niet."
+    ipa: "du dɑt nit"
+    phonetic: "[du dɑt nit]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1535942" }
+    bases: [{ word: "Doe", ref: "nl-1843" }, { word: "dat", ref: "nl-0833" }, { word: "niet", ref: "nl-0834" }]
+  - id: "nl-6312"
+    target: "Kijk geen televisie!"
+    ipa: "kɛik ɣeːn tələˈvizi"
+    phonetic: "[kɛɪk xeɪn tələˈvizi]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1622390" }
+    bases: [{ word: "Kijk", ref: "nl-1803" }, { word: "geen", ref: "nl-2017" }, { word: "televisie", ref: "nl-3414" }]
+  - id: "nl-6313"
+    target: "Luister naar me."
+    ipa: "ˈlœystər naːr mə"
+    phonetic: "[ˈlœʏstər naːr mə]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1479678" }
+    bases: [{ word: "Luister", ref: "nl-1805" }, { word: "naar", ref: "nl-0826" }, { word: "me", ref: "nl-1402" }]
+  - id: "nl-6314"
+    target: "Gaat u zitten."
+    ipa: "ɣaːt y ˈzɪtən"
+    phonetic: "[ɣaːt y ˈzɪtən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/377355" }
+    bases: [{ word: "Gaat", ref: "nl-0841" }, { word: "u", ref: "nl-1405" }, { word: "zitten", ref: "nl-1829" }]
+  - id: "nl-6315"
+    target: "Komt u binnen!"
+    ipa: "kɔmt y ˈbɪnən"
+    phonetic: "[kɔmt y ˈbɪnən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/384254" }
+    bases: [{ word: "Komt", ref: "nl-0840" }, { word: "u", ref: "nl-1405" }, { word: "binnen", ref: "nl-2307" }]
+  - id: "nl-6316"
+    target: "Doet u de deur dicht."
+    ipa: "dut y də døːr dɪxt"
+    phonetic: "[dut y də dʏːr dɪxt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13972096" }
+    bases: [{ word: "Doet", ref: "nl-1843" }, { word: "u", ref: "nl-1405" }, { word: "de", ref: "nl-0820" }, { word: "deur", ref: "nl-3505" }, { word: "dicht", ref: "nl-2142" }]
+  - id: "nl-6317"
+    target: "Geeft u me de sleutel."
+    ipa: "ɣeːft y mə də ˈsløːtəl"
+    phonetic: "[ɣeɪft y mə də ˈsløʏtəlˤ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/667297" }
+    bases: [{ word: "Geeft", ref: "nl-1834" }, { word: "u", ref: "nl-1405" }, { word: "me", ref: "nl-1402" }, { word: "de", ref: "nl-0820" }, { word: "sleutel", ref: "nl-3406" }]
+  - id: "nl-6318"
+    target: "Laten we gaan."
+    ipa: "ˈlaːtən ʋə ɣaːn"
+    phonetic: "[ˈlaːtən ʋə ɣaːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4578380" }
+    bases: [{ word: "Laten", ref: "nl-2404" }, { word: "we", ref: "nl-1439" }, { word: "gaan", ref: "nl-0841" }]
+  - id: "nl-6319"
+    target: "Laten we beginnen."
+    ipa: "ˈlaːtən ʋə bəˈɣɪnən"
+    phonetic: "[ˈlaːtən ʋə bəˈɣɪnən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1710075" }
+    bases: [{ word: "Laten", ref: "nl-2404" }, { word: "we", ref: "nl-1439" }, { word: "beginnen", ref: "nl-1826" }]
+  - id: "nl-6320"
+    target: "Niet bewegen."
+    ipa: "nit bəˈʋeːɣən"
+    phonetic: "[nit bəˈʋeɪɣən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4643020" }
+    bases: [{ word: "Niet", ref: "nl-0834" }, { word: "bewegen", ref: "nl-2428" }]
+  - id: "nl-6321"
+    target: "Niet drinken."
+    ipa: "nit ˈdrɪŋkən"
+    phonetic: "[nit ˈdrɪŋkən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10734293" }
+    bases: [{ word: "Niet", ref: "nl-0834" }, { word: "drinken", ref: "nl-1816" }]
