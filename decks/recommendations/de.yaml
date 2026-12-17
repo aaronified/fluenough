@@ -1,0 +1,209 @@
+# Popular works of the German-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each entry names the English Wikipedia page its briefing and questions are taken from.
+schema: 1
+kind: "recommendations"
+id: "recommendations-de"
+language: "de"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/Good_Bye,_Lenin!
+  - id: "de-rec-good-bye-lenin"
+    medium: "film"
+    title: { text: "Good Bye, Lenin!" }
+    creator: ["de-wolfgang-becker"]
+    year: 2003
+    level: "B1"
+    briefing: { en: "A comedy-drama set in East Berlin in 1989 and 1990. A young man tries to hide the fall of the Berlin Wall from his mother, who wakes from a coma and must not get a shock. He rebuilds the old East German world inside the family flat." }
+    questions:
+      - { id: "q1", prompt: { en: "What makes the mother fall into a coma?" }, options: { en: ["She sees her son beaten during an arrest", "She falls down the stairs", "She is hit by a tram"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does the main character do to keep the illusion alive after she wakes?" }, options: { en: ["He moves her to a village", "He makes fake news broadcasts with a friend", "He sends her abroad"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which fast-food company does his sister Ariane work for?" }, options: { en: ["McDonald's", "Subway", "Burger King"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Das_Boot_(film)
+  - id: "de-rec-das-boot"
+    medium: "film"
+    title: { text: "Das Boot" }
+    creator: ["de-wolfgang-petersen"]
+    year: 1981
+    level: "B2"
+    briefing: { en: "A war film about the crew of the German submarine U-96 in the Battle of the Atlantic in 1941. A war correspondent joins the crew on patrol and sees life inside the boat. It is based on a 1973 novel by Lothar-Günther Buchheim." }
+    questions:
+      - { id: "q1", prompt: { en: "From which French port does the boat sail?" }, options: { en: ["Brest", "La Rochelle", "Lorient"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is Lieutenant Werner's role on the trip?" }, options: { en: ["War correspondent", "Ship's doctor", "Navigator"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In which Spanish port does the boat secretly take supplies from an interned ship?" }, options: { en: ["Gibraltar", "Cádiz", "Vigo"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Lives_of_Others
+  - id: "de-rec-das-leben-der-anderen"
+    medium: "film"
+    title: { text: "Das Leben der Anderen" }
+    creator: ["de-florian-henckel-von-donnersmarck"]
+    year: 2006
+    level: "B2"
+    briefing: { en: "A drama set in East Berlin in 1984. A Stasi captain is ordered to listen in on a playwright and his girlfriend, an actress. As he listens, he begins to change and to protect them." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the job of the man the Stasi captain has to watch, Georg Dreyman?" }, options: { en: ["Doctor", "Musician", "Playwright"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Which West German magazine does Dreyman write an anonymous article for?" }, options: { en: ["Der Spiegel", "Die Zeit", "Stern"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does Wiesler buy for himself at the end of the film?" }, options: { en: ["A typewriter", "Dreyman's new novel", "A piece of sheet music"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Run_Lola_Run
+  - id: "de-rec-lola-rennt"
+    medium: "film"
+    title: { text: "Lola rennt" }
+    creator: ["de-tom-tykwer"]
+    year: 1998
+    level: "B1"
+    briefing: { en: "A fast thriller in which Lola has twenty minutes to find 100,000 marks to save her boyfriend Manni. The same story is told three times, and small changes lead to three different endings." }
+    questions:
+      - { id: "q1", prompt: { en: "Where does Manni lose the bag with the money?" }, options: { en: ["In a taxi", "In a casino", "On a U-Bahn train"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "How many minutes does Lola have?" }, options: { en: ["20", "60", "10"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "On which number does Lola bet her chip in the casino?" }, options: { en: ["7", "20", "36"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Dark_(TV_series)
+  - id: "de-rec-dark"
+    medium: "series"
+    title: { text: "Dark" }
+    creator: ["de-baran-bo-odar", "de-jantje-friese"]
+    year: 2017
+    level: "B2"
+    briefing: { en: "A science-fiction mystery set in the German town of Winden, where children go missing. Four families are linked across several decades through caves under a nuclear power plant and a wormhole." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the town where the story is set?" }, options: { en: ["Winden", "Heide", "Aachen"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which streaming service first showed the series?" }, options: { en: ["Sky", "Netflix", "Amazon"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In steps of how many years do characters travel through the wormhole?" }, options: { en: ["25", "40", "33"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Babylon_Berlin
+  - id: "de-rec-babylon-berlin"
+    medium: "series"
+    title: { text: "Babylon Berlin" }
+    creator: ["de-tom-tykwer"]
+    year: 2017
+    level: "B2"
+    briefing: { en: "A crime series set in Berlin in the late Weimar Republic, starting in 1929. A police inspector from Cologne and a young police clerk investigate crimes that are linked to a conspiracy against the Republic. It is based on novels by Volker Kutscher." }
+    questions:
+      - { id: "q1", prompt: { en: "From which city is the police inspector Gereon Rath transferred to Berlin?" }, options: { en: ["Hamburg", "Munich", "Cologne"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What addiction does Gereon Rath have?" }, options: { en: ["Morphine", "Alcohol", "Gambling"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Whose novels is the series based on?" }, options: { en: ["Bernhard Schlink", "Volker Kutscher", "Michael Ende"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Visit_(play)
+  - id: "de-rec-der-besuch-der-alten-dame"
+    medium: "play"
+    title: { text: "Der Besuch der alten Dame" }
+    creator: ["de-friedrich-duerrenmatt"]
+    year: 1956
+    level: "C1"
+    briefing: { en: "A play about a rich woman who returns to the poor town where she grew up. She offers the town a huge sum of money on one condition: that someone kills the man who once wronged her." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the town in the play?" }, options: { en: ["Güllen", "Winden", "Bern"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How much does Claire Zachanassian offer?" }, options: { en: ["One million", "One billion", "Ten million"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is Alfred Ill's job?" }, options: { en: ["Mayor", "Teacher", "Shopkeeper"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Metamorphosis
+  - id: "de-rec-die-verwandlung"
+    medium: "book"
+    title: { text: "Die Verwandlung" }
+    creator: ["de-franz-kafka"]
+    year: 1915
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A short story about a travelling salesman who wakes one morning to find that he has turned into a huge insect. His family, who depended on his income, slowly stops caring for him." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Gregor Samsa's job?" }, options: { en: ["Bank clerk", "Teacher", "Travelling salesman"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Who brings Gregor his food in his room?" }, options: { en: ["His sister Grete", "His mother", "The charwoman"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does his father throw at him?" }, options: { en: ["Books", "Apples", "Shoes"] }, answer: 2 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Reader_(novel)
+  - id: "de-rec-der-vorleser"
+    medium: "book"
+    title: { text: "Der Vorleser" }
+    creator: ["de-bernhard-schlink"]
+    year: 1995
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A novel about a fifteen-year-old boy in West Germany in 1958 who begins a secret affair with an older woman. Years later he sees her again as a defendant in a war crimes trial and learns her secret." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Hanna Schmitz's job when Michael meets her?" }, options: { en: ["Nurse", "Tram conductor", "Teacher"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What secret is Hanna hiding?" }, options: { en: ["She cannot read", "She is a spy", "She has a child"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does Michael send Hanna in prison?" }, options: { en: ["Letters", "Photographs", "Recordings of books read aloud"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Momo_(novel)
+  - id: "de-rec-momo"
+    medium: "book"
+    title: { text: "Momo" }
+    creator: ["de-michael-ende"]
+    year: 1973
+    level: "B1"
+    script: "latin"
+    briefing: { en: "A children's novel about a girl called Momo who lives in the ruins of an amphitheatre and helps people by listening to them. The Men in Grey persuade people to save time, but they are really stealing it." }
+    questions:
+      - { id: "q1", prompt: { en: "How does Momo help people?" }, options: { en: ["She tells stories", "She listens to them", "She cooks for them"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which animal is Cassiopeia?" }, options: { en: ["A tortoise", "A cat", "A bird"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What do the Men in Grey need to smoke to stay alive?" }, options: { en: ["Pipe tobacco", "Cigarettes from the bank", "Cigars made from hour-lilies"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Neverending_Story
+  - id: "de-rec-die-unendliche-geschichte"
+    medium: "book"
+    title: { text: "Die unendliche Geschichte" }
+    creator: ["de-michael-ende"]
+    year: 1979
+    level: "B1"
+    script: "latin"
+    briefing: { en: "A fantasy novel about a boy who steals a book and reads it in his school attic. The book tells of a magical land that is threatened by the Nothing, and soon the boy becomes part of the story." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the boy who reads the book?" }, options: { en: ["Atreyu", "Bastian Balthazar Bux", "Falkor"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the name of the magical land?" }, options: { en: ["Fantastica", "Fantasia", "Winden"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does each wish cost Bastian?" }, options: { en: ["A year of his life", "A friend", "A memory of his human life"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front
+  - id: "de-rec-im-westen-nichts-neues"
+    medium: "book"
+    title: { text: "Im Westen nichts Neues" }
+    creator: ["de-erich-maria-remarque"]
+    year: 1929
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A novel about a young German soldier in the First World War who volunteers with his schoolmates. It follows his time at the front, his leave at home and the death of his friends." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the narrator's name?" }, options: { en: ["Paul Bäumer", "Franz Kemmerich", "Albert Kropp"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which friend loses a leg and dies?" }, options: { en: ["Kat", "Franz Kemmerich", "Kantorek"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does the army report say on the day Paul dies?" }, options: { en: ["The battle is lost", "The war has ended", "All is quiet on the Western Front"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Max_and_Moritz
+  - id: "de-rec-max-und-moritz"
+    medium: "comic"
+    title: { text: "Max und Moritz" }
+    creator: ["de-wilhelm-busch"]
+    year: 1865
+    level: "B1"
+    briefing: { en: "An illustrated story in rhymed verse about two naughty boys and their seven pranks. They trick a widow, a tailor, a teacher and an uncle, and in the end they come to a bad end at a mill." }
+    questions:
+      - { id: "q1", prompt: { en: "How many pranks do the boys play?" }, options: { en: ["Seven", "Five", "Ten"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What do the boys put in the teacher Lämpel's pipe?" }, options: { en: ["Sand", "Gunpowder", "Pepper"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where do the boys end up at the end of the story?" }, options: { en: ["In prison", "In a pond", "In a mill"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/99_Luftballons
+  - id: "de-rec-99-luftballons"
+    medium: "song"
+    title: { text: "99 Luftballons" }
+    creator: ["de-nena"]
+    year: 1983
+    level: "A2"
+    briefing: { en: "A pop song from West Germany in 1983. In the song, 99 balloons are mistaken for UFOs, and the reaction of the military leads to a war that destroys the world. It was a number one in West Germany." }
+    questions:
+      - { id: "q1", prompt: { en: "What are the balloons mistaken for?" }, options: { en: ["Birds", "UFOs", "Planes"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "At whose concert in West Berlin did the lyricist get the idea for the song?" }, options: { en: ["The Rolling Stones", "Queen", "David Bowie"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does the singer do with the last balloon?" }, options: { en: ["Pops it", "Keeps it", "Lets it go"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Faust_(Goethe)
+  - id: "de-rec-faust"
+    medium: "play"
+    title: { text: "Faust" }
+    creator: ["de-johann-wolfgang-von-goethe"]
+    year: 1808
+    level: "C1"
+    briefing: { en: "A tragedy in two parts about the scholar Faust, who makes a pact with the devil Mephistopheles. The first part, published in 1808, tells of the love of Faust and a young woman called Gretchen." }
+    questions:
+      - { id: "q1", prompt: { en: "Who makes a wager with God about Faust?" }, options: { en: ["Mephistopheles", "Wagner", "Valentin"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Faust sign the pact with?" }, options: { en: ["Ink", "His own blood", "A ring"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In what form does Mephistopheles first follow Faust home?" }, options: { en: ["A cat", "A raven", "A poodle"] }, answer: 3 }
+    tags: ["unreviewed"]
