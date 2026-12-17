@@ -1,0 +1,198 @@
+# Arabic A2/B1 word unit ar-arts (theme arts). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-arts"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "arts"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6119"
+    target: "بيضاء"
+    reading: "bayḍāʾ"
+    ipa: "bajdˤaːʔ"
+    pos: "noun"
+    gender: "f"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1" }
+    bases: "self"
+  - id: "ar-6120"
+    target: "سوداء"
+    reading: "sawdāʾ"
+    ipa: "sawdaːʔ"
+    pos: "noun"
+    gender: "f"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%AF%D8%A7%D8%A1" }
+    bases: "self"
+  - id: "ar-6121"
+    target: "قصيدة"
+    reading: "qaṣīda"
+    ipa: "qasˤiːda"
+    pos: "noun"
+    gender: "f"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9" }
+    bases: "self"
+  - id: "ar-6122"
+    target: "فن"
+    reading: "fann"
+    ipa: "fann"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D9%86" }
+    bases: "self"
+  - id: "ar-6123"
+    target: "مسدس"
+    reading: "musaddas"
+    ipa: "musaddas"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%B3%D8%AF%D8%B3" }
+    bases: "self"
+  - id: "ar-6124"
+    target: "نظم"
+    reading: "naẓẓama"
+    ipa: "naðˤðˤama"
+    pos: "verb"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%B8%D9%85" }
+    bases: "self"
+  - id: "ar-6125"
+    target: "وزن"
+    reading: "wazn"
+    ipa: "wazn"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D8%B2%D9%86" }
+    bases: "self"
+  - id: "ar-6126"
+    target: "قوس"
+    reading: "qaws"
+    ipa: "qaws"
+    pos: "noun"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%B3" }
+    bases: "self"
+  - id: "ar-6127"
+    target: "ريشة"
+    reading: "rīsha"
+    ipa: "riːʃa"
+    pos: "noun"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D9%8A%D8%B4%D8%A9" }
+    bases: "self"
+  - id: "ar-6128"
+    target: "مقام"
+    reading: "maqām"
+    ipa: "maqaːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%82%D8%A7%D9%85" }
+    bases: "self"
+  - id: "ar-6129"
+    target: "تقسيم"
+    reading: "taqsīm"
+    ipa: "taqsiːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%82%D8%B3%D9%8A%D9%85" }
+    bases: "self"
+  - id: "ar-6130"
+    target: "كتم"
+    reading: "katam"
+    ipa: "katam"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%83%D8%AA%D9%85" }
+    bases: "self"
+  - id: "ar-6131"
+    target: "علية"
+    reading: "ʿilliyya"
+    ipa: "ʕillijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%84%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-6132"
+    target: "مدرج"
+    reading: "mudarraj"
+    ipa: "mudarradʒ"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D8%AF%D8%B1%D8%AC" }
+    bases: "self"
+  - id: "ar-6133"
+    target: "مقطع"
+    reading: "maqṭaʿ"
+    ipa: "maqtˤaʕ"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%82%D8%B7%D8%B9" }
+    bases: "self"
+  - id: "ar-6134"
+    target: "موال"
+    reading: "mawwāl"
+    ipa: "mawwaːl"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%A7%D9%84" }
+    bases: "self"
+  - id: "ar-6135"
+    target: "دعامة"
+    reading: "diʿāma"
+    ipa: "diʕaːma"
+    pos: "noun"
+    gender: "f"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B9%D8%A7%D9%85%D8%A9" }
+    bases: "self"
+  - id: "ar-6136"
+    target: "رباعي"
+    reading: "rubāʿiyy"
+    ipa: "rubaːʕijj"
+    pos: "noun"
+    gender: "m"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A" }
+    bases: "self"
+  - id: "ar-6137"
+    target: "فسيفساء"
+    reading: "fusayfisāʾ"
+    ipa: "fusajfisaːʔ"
+    pos: "noun"
+    gender: "f"
+    tags: ["arts"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1" }
+    bases: "self"

@@ -1,0 +1,159 @@
+# Arabic A2/B1 word unit ar-emergencies (theme emergencies). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-emergencies"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "emergencies"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6162"
+    target: "قتل"
+    reading: "qatl"
+    ipa: "qatl"
+    pos: "noun"
+    gender: "m"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%AA%D9%84" }
+    bases: "self"
+  - id: "ar-6163"
+    target: "جثة"
+    reading: "juththa"
+    ipa: "dʒuθθa"
+    pos: "noun"
+    gender: "f"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%AB%D8%A9" }
+    bases: "self"
+  - id: "ar-6164"
+    target: "وفاة"
+    reading: "wafāh"
+    ipa: "wafaːh"
+    pos: "noun"
+    gender: "f"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%88%D9%81%D8%A7%D8%A9" }
+    bases: "self"
+  - id: "ar-6165"
+    target: "فرد"
+    reading: "fard"
+    ipa: "fard"
+    pos: "noun"
+    gender: "m"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%AF" }
+    bases: "self"
+  - id: "ar-6166"
+    target: "قاتل"
+    reading: "qātil"
+    ipa: "qaːtil"
+    pos: "adj"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%A7%D8%AA%D9%84" }
+    bases: "self"
+  - id: "ar-6167"
+    target: "ميتة"
+    reading: "mīta"
+    ipa: "miːta"
+    pos: "noun"
+    gender: "f"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D8%AA%D8%A9" }
+    bases: "self"
+  - id: "ar-6168"
+    target: "موت"
+    reading: "mawt"
+    ipa: "mawt"
+    pos: "noun"
+    gender: "m"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%AA" }
+    bases: "self"
+  - id: "ar-6169"
+    target: "مقتل"
+    reading: "maqtal"
+    ipa: "maqtal"
+    pos: "noun"
+    gender: "m"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%82%D8%AA%D9%84" }
+    bases: "self"
+  - id: "ar-6170"
+    target: "جسد"
+    reading: "jasad"
+    ipa: "dʒasad"
+    pos: "noun"
+    gender: "m"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D8%B3%D8%AF" }
+    bases: "self"
+  - id: "ar-6171"
+    target: "ذبح"
+    reading: "dhabḥ"
+    ipa: "ðabħ"
+    pos: "noun"
+    gender: "m"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B0%D8%A8%D8%AD" }
+    bases: "self"
+  - id: "ar-6172"
+    target: "جيفة"
+    reading: "jīfa"
+    ipa: "dʒiːfa"
+    pos: "noun"
+    gender: "f"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AC%D9%8A%D9%81%D8%A9" }
+    bases: "self"
+  - id: "ar-6173"
+    target: "رشوة"
+    reading: "rashwa"
+    ipa: "raʃwa"
+    pos: "noun"
+    gender: "f"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%B4%D9%88%D8%A9" }
+    bases: "self"
+  - id: "ar-6174"
+    target: "إعدام"
+    reading: "iʿdām"
+    ipa: "ʔiʕdaːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A5%D8%B9%D8%AF%D8%A7%D9%85" }
+    bases: "self"
+  - id: "ar-6175"
+    target: "أرجوحة"
+    reading: "urjūḥa"
+    ipa: "ʔurdʒuːħa"
+    pos: "noun"
+    gender: "f"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B1%D8%AC%D9%88%D8%AD%D8%A9" }
+    bases: "self"
+  - id: "ar-6176"
+    target: "قتال"
+    reading: "qattāl"
+    ipa: "qattaːl"
+    pos: "adj"
+    tags: ["emergencies"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%82%D8%AA%D8%A7%D9%84" }
+    bases: "self"

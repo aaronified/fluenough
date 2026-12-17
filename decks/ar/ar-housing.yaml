@@ -1,0 +1,81 @@
+# Arabic A2/B1 word unit ar-housing (theme housing). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-housing"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "housing"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6155"
+    target: "أس"
+    reading: "uss"
+    ipa: "ʔuss"
+    pos: "noun"
+    gender: "m"
+    tags: ["housing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A3%D8%B3" }
+    bases: "self"
+  - id: "ar-6156"
+    target: "طاقة"
+    reading: "ṭāqa"
+    ipa: "tˤaːqa"
+    pos: "noun"
+    gender: "f"
+    tags: ["housing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D9%82%D8%A9" }
+    bases: "self"
+  - id: "ar-6157"
+    target: "عمود"
+    reading: "ʿamūd"
+    ipa: "ʕamuːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["housing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%88%D8%AF" }
+    bases: "self"
+  - id: "ar-6158"
+    target: "حظيرة"
+    reading: "ḥaẓīra"
+    ipa: "ħaðˤiːra"
+    pos: "noun"
+    gender: "f"
+    tags: ["housing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B8%D9%8A%D8%B1%D8%A9" }
+    bases: "self"
+  - id: "ar-6159"
+    target: "دكة"
+    reading: "dakka"
+    ipa: "dakka"
+    pos: "noun"
+    gender: "f"
+    tags: ["housing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D9%83%D8%A9" }
+    bases: "self"
+  - id: "ar-6160"
+    target: "شيد"
+    reading: "shīd"
+    ipa: "ʃiːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["housing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B4%D9%8A%D8%AF" }
+    bases: "self"
+  - id: "ar-6161"
+    target: "فراش"
+    reading: "firāsh"
+    ipa: "firaːʃ"
+    pos: "noun"
+    gender: "m"
+    tags: ["housing"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D8%A7%D8%B4" }
+    bases: "self"

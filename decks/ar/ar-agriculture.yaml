@@ -1,0 +1,100 @@
+# Arabic A2/B1 word unit ar-agriculture (theme agriculture). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-agriculture"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "agriculture"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6107"
+    target: "دراسة"
+    reading: "darrāsa"
+    ipa: "darraːsa"
+    pos: "noun"
+    gender: "f"
+    tags: ["agriculture"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9" }
+    bases: "self"
+  - id: "ar-6108"
+    target: "ذكر"
+    reading: "dhakkara"
+    ipa: "ðakkara"
+    pos: "verb"
+    tags: ["agriculture"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B0%D9%83%D8%B1" }
+    bases: "self"
+  - id: "ar-6109"
+    target: "رحل"
+    reading: "raḥl"
+    ipa: "raħl"
+    pos: "noun"
+    gender: "m"
+    tags: ["agriculture"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%AD%D9%84" }
+    bases: "self"
+  - id: "ar-6110"
+    target: "حرث"
+    reading: "ḥarth"
+    ipa: "ħarθ"
+    pos: "noun"
+    gender: "m"
+    tags: ["agriculture"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D8%B1%D8%AB" }
+    bases: "self"
+  - id: "ar-6111"
+    target: "صفة"
+    reading: "ṣuffa"
+    ipa: "sˤuffa"
+    pos: "noun"
+    gender: "f"
+    tags: ["agriculture"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B5%D9%81%D8%A9" }
+    bases: "self"
+  - id: "ar-6112"
+    target: "رز"
+    reading: "razz"
+    ipa: "razz"
+    pos: "noun"
+    gender: "m"
+    tags: ["agriculture"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B1%D8%B2" }
+    bases: "self"
+  - id: "ar-6113"
+    target: "حكمة"
+    reading: "ḥikma"
+    ipa: "ħikma"
+    pos: "noun"
+    gender: "f"
+    tags: ["agriculture"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AD%D9%83%D9%85%D8%A9" }
+    bases: "self"
+  - id: "ar-6114"
+    target: "لجنة"
+    reading: "lujna"
+    ipa: "ludʒna"
+    pos: "noun"
+    gender: "f"
+    tags: ["agriculture"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%84%D8%AC%D9%86%D8%A9" }
+    bases: "self"
+  - id: "ar-6115"
+    target: "إبزيم"
+    reading: "ibzīm"
+    ipa: "ʔibziːm"
+    pos: "noun"
+    gender: "m"
+    tags: ["agriculture"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A5%D8%A8%D8%B2%D9%8A%D9%85" }
+    bases: "self"

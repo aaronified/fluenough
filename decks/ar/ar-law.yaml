@@ -1,0 +1,79 @@
+# Arabic A2/B1 word unit ar-law (theme law). Sources: each word's own en.wiktionary.org entry (headword, part of speech, gender, plural, present stem and romanisation from the kaikki dump of 2026-12-17); words are picked from Wiktionary's own category for the theme and ranked by their frequency in Tatoeba's Arabic sentences. Readings are Wiktionary's romanisation in the pausal style of the course; the ipa comes from tools/transcribe.py (the ar engine, read from the reading), never by hand. No example is composed: the cards have none.
+schema: 1
+id: "ar-law"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-17; frequency from Tatoeba"
+theme: "law"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ar-6177"
+    target: "إكراه"
+    reading: "ikrāh"
+    ipa: "ʔikraːh"
+    pos: "noun"
+    gender: "m"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A5%D9%83%D8%B1%D8%A7%D9%87" }
+    bases: "self"
+  - id: "ar-6178"
+    target: "تقليد"
+    reading: "taqlīd"
+    ipa: "taqliːd"
+    pos: "noun"
+    gender: "m"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AA%D9%82%D9%84%D9%8A%D8%AF" }
+    bases: "self"
+  - id: "ar-6179"
+    target: "سابقة"
+    reading: "sābiqa"
+    ipa: "saːbiqa"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%A8%D9%82%D8%A9" }
+    bases: "self"
+  - id: "ar-6180"
+    target: "استفزاز"
+    reading: "istifzāz"
+    ipa: "ʔistifzaːz"
+    pos: "noun"
+    gender: "m"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AA%D9%81%D8%B2%D8%A7%D8%B2" }
+    bases: "self"
+  - id: "ar-6181"
+    target: "مواطنية"
+    reading: "muwāṭiniyya"
+    ipa: "muwaːtˤinijja"
+    pos: "noun"
+    gender: "f"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D8%A9" }
+    bases: "self"
+  - id: "ar-6182"
+    target: "عاقل"
+    reading: "ʿāqil"
+    ipa: "ʕaːqil"
+    pos: "adj"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D8%A7%D9%82%D9%84" }
+    bases: "self"
+  - id: "ar-6183"
+    target: "استدعى"
+    reading: "istadʿā"
+    ipa: "ʔistadʕaː"
+    pos: "verb"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%A7%D8%B3%D8%AA%D8%AF%D8%B9%D9%89" }
+    bases: "self"
