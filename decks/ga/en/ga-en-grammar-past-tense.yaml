@@ -1,14 +1,14 @@
 schema: 1
-id: "ga-en-grammar-present"
+id: "ga-en-grammar-past-tense"
 kind: "layer"
-core: "ga-grammar-present"
+core: "ga-grammar-past-tense"
 native: { code: "en", iso639_3: "eng", name: "English" }
-name: "Present tense"
+name: "Past tense"
 license: "CC-BY-SA-4.0"
-description: "Present tense: every form is copied from the tables of Wiktionary Irish entries (en.wiktionary.org via the kaikki.org dump fetched 2026-12-12, CC BY-SA), for the words the course already teaches. Not yet checked by an Irish speaker: please report any mistake."
+description: "Past tense: every form is copied from the tables of Wiktionary Irish entries (en.wiktionary.org via the kaikki.org dump fetched 2026-12-12, CC BY-SA), for the words the course already teaches. Not yet checked by an Irish speaker: please report any mistake."
 tags: ["unreviewed"]
 pattern:
-  name: "Present tense"
+  name: "Past tense"
   slot_name: "person"
   slots: { "mé": "I, mé", "tú": "you (one person), tú", "sé": "he, sé", "muid": "we, muid", "sibh": "you (more than one), sibh", "siad": "they, siad" }
   entries:
@@ -21,7 +21,6 @@ pattern:
     "rith": "to run"
     "fan": "to wait"
     "usaid": "to use"
-    "abair": "to say"
     "bi": "to be"
     "feach": "to look"
     "labhair": "to speak"
@@ -38,7 +37,6 @@ pattern:
     "oscail": "to open"
     "suigh": "to sit"
     "troid": "to fight"
-    "teigh": "to go"
     "aimsigh": "to find; to hit"
     "athraigh": "to change"
     "bailigh": "to collect"
