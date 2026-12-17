@@ -1,0 +1,197 @@
+# Popular works of the Chinese-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each entry names the English Wikipedia page its briefing and questions are taken from.
+schema: 1
+kind: "recommendations"
+id: "recommendations-zh"
+language: "zh"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber
+  - id: "zh-rec-hong-lou-meng"
+    medium: "book"
+    title: { text: "红楼梦", reading: "hónglóumèng" }
+    creator: ["zh-cao-xueqin"]
+    year: 1791
+    level: "C1"
+    script: "han_simplified"
+    briefing: { en: "A long novel about the rise and fall of the wealthy Jia family. At its centre is the young Jia Baoyu and his cousins Lin Daiyu and Xue Baochai. It has 120 chapters in the most widely read edition." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the young man at the centre of the story?" }, options: { en: ["Jia Baoyu", "Wu Cheng'en", "Lu Xun"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which cousin does he form a close bond with?" }, options: { en: ["Xue Baochai", "Lin Daiyu", "Wang Xifeng"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How many chapters does the widely read edition have?" }, options: { en: ["80", "100", "120"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Journey_to_the_West
+  - id: "zh-rec-xi-you-ji"
+    medium: "book"
+    title: { text: "西游记", reading: "xīyóujì" }
+    creator: ["zh-wu-chengen"]
+    year: 1592
+    level: "B2"
+    script: "han_simplified"
+    briefing: { en: "A long novel about the monk Xuanzang, who travels to India to bring back Buddhist scriptures. He is protected by the Monkey King Sun Wukong and other companions, who fight many demons on the way." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is the monkey who rebels against Heaven?" }, options: { en: ["Sun Wukong", "Zhu Bajie", "Sha Wujing"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "To which country does the monk travel to get the scriptures?" }, options: { en: ["Japan", "India", "Persia"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How many chapters does the novel have?" }, options: { en: ["50", "80", "100"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_True_Story_of_Ah_Q
+  - id: "zh-rec-a-q-zheng-zhuan"
+    medium: "book"
+    title: { text: "阿Q正传", reading: "Ā Q zhèngzhuàn" }
+    creator: ["zh-lu-xun"]
+    year: 1921
+    level: "B2"
+    script: "han_simplified"
+    briefing: { en: "A satirical story about Ah Q, a poor villager who tells himself that he wins even when he loses. It is set around the time of the Xinhai Revolution." }
+    questions:
+      - { id: "q1", prompt: { en: "In which village does Ah Q live?" }, options: { en: ["Weizhuang", "Luzhen", "Xianheng"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Ah Q do to cope with defeat?" }, options: { en: ["He runs away", "He imagines that he has won", "He asks for help"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How does Ah Q sign his confession?" }, options: { en: ["With his name", "With a fingerprint", "With a circle"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/To_Live_(novel)
+  - id: "zh-rec-huo-zhe"
+    medium: "book"
+    title: { text: "活着", reading: "huózhe" }
+    creator: ["zh-yu-hua"]
+    year: 1993
+    level: "B2"
+    script: "han_simplified"
+    briefing: { en: "A novel in which an old farmer tells a visitor the story of his life. He loses his fortune by gambling and then lives through war, famine and political campaigns, and loses many of those he loves." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the old farmer?" }, options: { en: ["Xu Fugui", "Long Er", "Chunsheng"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Fugui lose through gambling?" }, options: { en: ["His job", "His family's land and house", "His ox"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does Fugui name the old ox he buys at the end?" }, options: { en: ["Chunsheng", "Erxi", "Fugui"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Hero_(2002_film)
+  - id: "zh-rec-ying-xiong"
+    medium: "film"
+    title: { text: "英雄", reading: "yīngxióng" }
+    creator: ["zh-zhang-yimou"]
+    year: 2002
+    level: "B2"
+    briefing: { en: "A martial arts film set in the Warring States period. A man called Nameless goes to meet the King of Qin and says that he has killed the king's three greatest enemies. The film tells the story in several versions." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the main character called?" }, options: { en: ["Nameless", "Broken Sword", "Flying Snow"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "To which city does he travel to meet the king?" }, options: { en: ["Beijing", "Xianyang", "Chang'an"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which period is the film set in?" }, options: { en: ["The Tang dynasty", "The Han dynasty", "The Warring States period"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon
+  - id: "zh-rec-wo-hu-cang-long"
+    medium: "film"
+    title: { text: "卧虎藏龙", reading: "wòhǔ cánglóng" }
+    creator: ["zh-ang-lee"]
+    year: 2000
+    level: "B2"
+    briefing: { en: "A martial arts film set in Qing dynasty China. A famous swordsman wants to retire and gives his sword, Green Destiny, to a friend, but a thief steals it. The film follows the search for the thief." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the famous sword?" }, options: { en: ["Green Destiny", "Flying Snow", "Broken Sword"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who turns out to be the masked thief?" }, options: { en: ["Jade Fox", "Jen Yu", "Yu Shu Lien"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which novelist wrote the book that the film is based on?" }, options: { en: ["Jin Yong", "Gu Long", "Wang Dulu"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Farewell_My_Concubine_(film)
+  - id: "zh-rec-ba-wang-bie-ji"
+    medium: "film"
+    title: { text: "霸王别姬", reading: "bàwáng bié jī" }
+    creator: ["zh-chen-kaige"]
+    year: 1993
+    level: "C1"
+    briefing: { en: "A film about two Peking opera performers who are friends from childhood and become famous for the play Farewell My Concubine. Their friendship is tested through decades of war and political change." }
+    questions:
+      - { id: "q1", prompt: { en: "In which year does the story begin?" }, options: { en: ["1924", "1949", "1966"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which kind of roles does Douzi train to play in the troupe?" }, options: { en: ["Male roles", "Female roles", "Clown roles"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which period do Red Guards force the troupe into struggle sessions?" }, options: { en: ["The Great Leap Forward", "The Japanese occupation", "The Cultural Revolution"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)
+  - id: "zh-rec-san-ti"
+    medium: "book"
+    title: { text: "三体", reading: "sān tǐ" }
+    creator: ["zh-liu-cixin"]
+    year: 2008
+    level: "C1"
+    script: "han_simplified"
+    briefing: { en: "A science-fiction novel that begins during the Cultural Revolution. A scientist sends a message into space and receives an answer from the planet Trisolaris. Years later a researcher investigates strange events around a virtual reality game." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the astrophysicist who sends the message?" }, options: { en: ["Ye Wenjie", "Wang Miao", "Shi Qiang"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which planet answers the message?" }, options: { en: ["Mars", "Trisolaris", "Kepler"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What are the tiny supercomputers that disrupt experiments called?" }, options: { en: ["Robots", "Drones", "Sophons"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Moon_Represents_My_Heart
+  - id: "zh-rec-yue-liang-dai-biao-wo-de-xin"
+    medium: "song"
+    title: { text: "月亮代表我的心", reading: "yuèliang dàibiǎo wǒ de xīn" }
+    creator: ["zh-teresa-teng"]
+    year: 1977
+    level: "A2"
+    briefing: { en: "A well-known love song from Taiwan. It was first recorded by Chen Fen-lan in 1973, and the version that Teresa Teng recorded in 1977 became famous, including in mainland China." }
+    questions:
+      - { id: "q1", prompt: { en: "Who recorded the song first, in 1973?" }, options: { en: ["Chen Fen-lan", "Teresa Teng", "Liu Guan-lin"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year did Teresa Teng record her version?" }, options: { en: ["1973", "1977", "1990"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which place is the song from?" }, options: { en: ["Hong Kong", "Singapore", "Taiwan"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Teahouse_(play)
+  - id: "zh-rec-cha-guan"
+    medium: "play"
+    title: { text: "茶馆", reading: "cháguǎn" }
+    creator: ["zh-lao-she"]
+    year: 1957
+    level: "C1"
+    briefing: { en: "A play set in a Beijing teahouse over about fifty years of change, from the end of the Qing dynasty to the Second Sino-Japanese War. It shows how the history of the country touches the lives of ordinary people." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city is the teahouse?" }, options: { en: ["Beijing", "Shanghai", "Nanjing"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the teahouse boss?" }, options: { en: ["Lao She", "Wang Lifa", "Jiao Juyin"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who wrote the play?" }, options: { en: ["Lu Xun", "Qian Zhongshu", "Lao She"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Fortress_Besieged
+  - id: "zh-rec-wei-cheng"
+    medium: "book"
+    title: { text: "围城", reading: "wéichéng" }
+    creator: ["zh-qian-zhongshu"]
+    year: 1947
+    level: "C1"
+    script: "han_simplified"
+    briefing: { en: "A satirical novel set in the 1930s about a young man who returns to China from Europe with a fake degree. He falls in and out of love and takes a teaching job at a university in the countryside." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the main character's name?" }, options: { en: ["Fang Hongjian", "Zhao Xinmei", "Sun Roujia"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Whom does he marry?" }, options: { en: ["Su Wenwan", "Sun Roujia", "Tang Xiaofu"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was the novel published?" }, options: { en: ["1937", "1957", "1947"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Sanmao_(comics)
+  - id: "zh-rec-san-mao"
+    medium: "comic"
+    title: { text: "三毛", reading: "sānmáo" }
+    creator: ["zh-zhang-leping"]
+    year: 1935
+    level: "A2"
+    briefing: { en: "A comic about Sanmao, a poor boy who is always drawn with three hairs. The strips have no dialogue. They were created to show how the war affected society, especially orphans on the street." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the name Sanmao mean?" }, options: { en: ["Three hairs", "Three coins", "Three friends"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is special about the Sanmao strips?" }, options: { en: ["They are in colour", "They have no dialogue", "They are very long"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which event was Sanmao chosen as the mascot of in 2007?" }, options: { en: ["The Beijing Olympics", "The Asian Games", "The Special Olympics World Summer Games"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Old_Master_Q
+  - id: "zh-rec-lao-fu-zi"
+    medium: "comic"
+    title: { text: "老夫子", reading: "lǎo fūzǐ" }
+    creator: ["zh-alfonso-wong"]
+    year: 1962
+    level: "B1"
+    briefing: { en: "A humorous comic from Hong Kong about an old man in old-fashioned clothes who struggles to keep up with modern city life. His friends include Big Potato and Mr. Chin." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city did the comic first appear?" }, options: { en: ["Hong Kong", "Taipei", "Singapore"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How is the main character dressed?" }, options: { en: ["In a modern suit", "In Qing-dynasty-style clothes", "In a school uniform"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is the name of his short sidekick?" }, options: { en: ["Mr. Chin", "Mr. Chiu", "Big Potato"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Empresses_in_the_Palace
+  - id: "zh-rec-zhen-huan-zhuan"
+    medium: "series"
+    title: { text: "后宫·甄嬛传", reading: "hòugōng zhēn huán zhuàn" }
+    creator: ["zh-zheng-xiaolong"]
+    year: 2011
+    level: "B2"
+    briefing: { en: "A historical drama set in the Qing dynasty during the Yongzheng era. A young woman is chosen for the emperor's harem and learns to survive its rivalries. It has 76 episodes and is based on a novel by Liu Lianzi." }
+    questions:
+      - { id: "q1", prompt: { en: "During which era is the series set?" }, options: { en: ["The Yongzheng era", "The Kangxi era", "The Qianlong era"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How many episodes does the series have?" }, options: { en: ["36", "76", "100"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who wrote the novel the series is based on?" }, options: { en: ["Cao Xueqin", "Lao She", "Liu Lianzi"] }, answer: 3 }
+    tags: ["unreviewed"]

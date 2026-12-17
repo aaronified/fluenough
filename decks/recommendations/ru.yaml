@@ -1,0 +1,212 @@
+# Popular works of the Russian-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each entry names the English Wikipedia page its briefing and questions are taken from.
+schema: 1
+kind: "recommendations"
+id: "recommendations-ru"
+language: "ru"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/Dunno
+  - id: "ru-rec-priklyucheniya-neznayki-i-ego-druzey"
+    medium: "book"
+    title: { text: "Приключения Незнайки и его друзей" }
+    creator: ["ru-nikolay-nosov"]
+    year: 1954
+    level: "A2"
+    script: "cyrillic"
+    briefing: { en: "A children's book about Dunno (Neznaika), a lively little man from Flower Town, who gets into one mess after another. His friends build a hot air balloon for an adventure, but it crashes." }
+    questions:
+      - { id: "q1", prompt: { en: "In which town does Dunno live?" }, options: { en: ["Flower Town", "Sun City", "Green Town"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What do the friends build for their adventure?" }, options: { en: ["A boat", "A hot air balloon", "A rocket"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Near which town does the balloon crash, where only girl-Mites live?" }, options: { en: ["Cucumber River", "Flower Town", "Greenville"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Master_and_Margarita
+  - id: "ru-rec-master-i-margarita"
+    medium: "book"
+    title: { text: "Мастер и Маргарита" }
+    creator: ["ru-mikhail-bulgakov"]
+    year: 1967
+    level: "C1"
+    script: "cyrillic"
+    briefing: { en: "A novel about the devil, who comes to Moscow in the 1930s in the shape of a professor with a strange group of helpers. A second story, about Pontius Pilate in ancient Jerusalem, runs through the book." }
+    questions:
+      - { id: "q1", prompt: { en: "Under which name does the devil visit Moscow?" }, options: { en: ["Professor Woland", "Doctor Stravinsky", "Master Koroviev"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which animal is Behemoth?" }, options: { en: ["A dog", "A giant black cat", "A raven"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "About whom is the Master's novel?" }, options: { en: ["Napoleon", "Ivan the Terrible", "Pontius Pilate"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Crime_and_Punishment
+  - id: "ru-rec-prestuplenie-i-nakazanie"
+    medium: "book"
+    title: { text: "Преступление и наказание" }
+    creator: ["ru-fyodor-dostoevsky"]
+    year: 1866
+    level: "C1"
+    script: "cyrillic"
+    briefing: { en: "A novel about a poor former student in Saint Petersburg who kills an old pawnbroker. Afterwards he is tormented by guilt and by a detective who suspects him." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city does the story take place?" }, options: { en: ["Saint Petersburg", "Moscow", "Kyiv"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the job of Alyona Ivanovna, the victim?" }, options: { en: ["Teacher", "Pawnbroker", "Doctor"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How long is Raskolnikov's sentence in Siberia?" }, options: { en: ["Two years", "Twenty years", "Eight years"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/War_and_Peace
+  - id: "ru-rec-voyna-i-mir"
+    medium: "book"
+    title: { text: "Война и мир" }
+    creator: ["ru-lev-tolstoy"]
+    year: 1869
+    level: "C1"
+    script: "cyrillic"
+    briefing: { en: "A long novel about several aristocratic families in Russia during the Napoleonic era. It follows Pierre, Natasha and Andrei through love, war and Napoleon's invasion of Russia in 1812." }
+    questions:
+      - { id: "q1", prompt: { en: "Which Prince is engaged to Natasha Rostova?" }, options: { en: ["Prince Andrei Bolkonsky", "Pierre Bezukhov", "Nikolai Rostov"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which French emperor invades Russia in the story?" }, options: { en: ["Louis XIV", "Napoleon", "Charlemagne"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year does Napoleon take Moscow?" }, options: { en: ["1805", "1820", "1812"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Eugene_Onegin
+  - id: "ru-rec-evgeniy-onegin"
+    medium: "book"
+    title: { text: "Евгений Онегин" }
+    creator: ["ru-alexander-pushkin"]
+    year: 1833
+    level: "B2"
+    script: "cyrillic"
+    briefing: { en: "A novel in verse about a bored young man from Saint Petersburg who rejects the love of a country girl and later regrets it. The first complete edition appeared in 1833." }
+    questions:
+      - { id: "q1", prompt: { en: "What does Tatyana write to Onegin?" }, options: { en: ["A letter declaring her love", "A poem about Moscow", "A complaint"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who is killed in the duel?" }, options: { en: ["Onegin", "Lensky", "Prince Gremin"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Whom has Tatyana married when Onegin sees her again?" }, options: { en: ["A poet", "A soldier", "An elderly prince"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Dead_Souls
+  - id: "ru-rec-myortvye-dushi"
+    medium: "book"
+    title: { text: "Мёртвые души" }
+    creator: ["ru-nikolai-gogol"]
+    year: 1842
+    level: "C1"
+    script: "cyrillic"
+    briefing: { en: "A satirical novel about a man who travels from estate to estate to buy dead serfs who are still on the tax lists. He meets very different landowners, and his plan finally falls apart." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the main character?" }, options: { en: ["Chichikov", "Manilov", "Plyushkin"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does he want to buy?" }, options: { en: ["Horses", "Dead serfs", "Land"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "About how many souls does he collect?" }, options: { en: ["Ten", "Forty", "Four hundred"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Cherry_Orchard
+  - id: "ru-rec-vishnyovyy-sad"
+    medium: "play"
+    title: { text: "Вишнёвый сад" }
+    creator: ["ru-anton-chekhov"]
+    year: 1904
+    level: "B2"
+    briefing: { en: "A play about a landowner who comes home to her family estate and its cherry orchard, which must be sold to pay debts. A merchant has a plan, but the family cannot decide what to do." }
+    questions:
+      - { id: "q1", prompt: { en: "From which city does Ranevskaya return to the estate?" }, options: { en: ["Paris", "Berlin", "Rome"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does the merchant Lopakhin want to build on the land?" }, options: { en: ["Factories", "Summer cottages", "A school"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who is accidentally left locked in the house at the end?" }, options: { en: ["Gayev", "Yasha", "Firs"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Irony_of_Fate
+  - id: "ru-rec-ironiya-sudby"
+    medium: "film"
+    title: { text: "Ирония судьбы, или С лёгким паром!" }
+    creator: ["ru-eldar-ryazanov"]
+    year: 1975
+    level: "B1"
+    briefing: { en: "A New Year's comedy in which a man from Moscow drunkenly ends up on a plane to Leningrad. He finds a flat with the same address as his own, and his key fits the door. There he meets a woman." }
+    questions:
+      - { id: "q1", prompt: { en: "Where do Zhenya and his friends celebrate New Year's Eve at the start?" }, options: { en: ["In a banya", "In a restaurant", "At the airport"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "To which city does Zhenya fly by mistake?" }, options: { en: ["Kyiv", "Leningrad", "Minsk"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Whose flat does his key open?" }, options: { en: ["Galya's", "Pavlik's", "Nadya's"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Brother_(1997_film)
+  - id: "ru-rec-brat"
+    medium: "film"
+    title: { text: "Брат" }
+    creator: ["ru-aleksei-balabanov"]
+    year: 1997
+    level: "B2"
+    briefing: { en: "A crime film about a young man who comes back from the army and goes to Saint Petersburg to find his older brother. He learns that his brother works as a hired killer and gets pulled into his world." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the main character?" }, options: { en: ["Danila Bagrov", "Viktor Bagrov", "Krugly"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "To which city does Danila travel?" }, options: { en: ["Moscow", "Saint Petersburg", "Yekaterinburg"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is Viktor's secret job?" }, options: { en: ["Policeman", "Taxi driver", "Hired killer"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Nu,_pogodi!
+  - id: "ru-rec-nu-pogodi"
+    medium: "series"
+    title: { text: "Ну, погоди!" }
+    creator: ["ru-vyacheslav-kotyonochkin"]
+    year: 1969
+    level: "A2"
+    briefing: { en: "An animated series in which a wolf keeps trying to catch and eat a hare, and his plans usually fail. Each episode lasts about ten minutes." }
+    questions:
+      - { id: "q1", prompt: { en: "Who tries to catch the hare?" }, options: { en: ["The wolf", "The bear", "The fox"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Roughly how long is each episode?" }, options: { en: ["About five minutes", "About ten minutes", "About thirty minutes"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who directed most of the episodes?" }, options: { en: ["Eldar Ryazanov", "Roman Kachanov", "Vyacheslav Kotyonochkin"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Roadside_Picnic
+  - id: "ru-rec-piknik-na-obochine"
+    medium: "book"
+    title: { text: "Пикник на обочине" }
+    creator: ["ru-arkady-strugatsky", "ru-boris-strugatsky"]
+    year: 1972
+    level: "B2"
+    script: "cyrillic"
+    briefing: { en: "A science-fiction novel about zones on Earth that aliens have visited and left. Stalkers enter the dangerous zone near the town of Harmont to bring out strange objects and sell them." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the stalker's name?" }, options: { en: ["Redrick Schuhart", "Richard Noonan", "Arthur Burbridge"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the town near the Zone?" }, options: { en: ["Valmont", "Harmont", "Hartford"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What kills Arthur at the end?" }, options: { en: ["Hell slime", "A bullet", "The meatgrinder"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Seventeen_Moments_of_Spring
+  - id: "ru-rec-semnadtsat-mgnovenij-vesny"
+    medium: "series"
+    title: { text: "Семнадцать мгновений весны" }
+    creator: ["ru-tatyana-lioznova"]
+    year: 1973
+    level: "B2"
+    briefing: { en: "A spy series set in Germany in February 1945. A Soviet agent works inside the Nazi security service under the name Stierlitz and tries to stop a secret deal between the Germans and the Americans." }
+    questions:
+      - { id: "q1", prompt: { en: "Under which name does the Soviet agent work in Germany?" }, options: { en: ["Stierlitz", "Müller", "Himmler"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How many episodes does the series have?" }, options: { en: ["Seventeen", "Twelve", "Six"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which actor plays the lead role?" }, options: { en: ["Vasily Livanov", "Oleg Yankovsky", "Vyacheslav Tikhonov"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Gena_the_Crocodile
+  - id: "ru-rec-krokodil-gena-i-ego-druzya"
+    medium: "book"
+    title: { text: "Крокодил Гена и его друзья" }
+    creator: ["ru-eduard-uspensky"]
+    year: 1966
+    level: "A2"
+    script: "cyrillic"
+    briefing: { en: "A children's book about Gena, a friendly crocodile who works in a zoo. He plays the garmon, sings, and has a best friend called Cheburashka." }
+    questions:
+      - { id: "q1", prompt: { en: "Where does Gena work?" }, options: { en: ["In a zoo", "In a circus", "In a school"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which instrument does Gena play?" }, options: { en: ["Guitar", "Garmon", "Balalaika"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who is Gena's best friend?" }, options: { en: ["The wolf", "The hare", "Cheburashka"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Gruppa_krovi
+  - id: "ru-rec-gruppa-krovi"
+    medium: "song"
+    title: { text: "Группа крови" }
+    creator: ["ru-viktor-tsoi"]
+    year: 1988
+    level: "B1"
+    briefing: { en: "The title song of the 1988 album by the Soviet band Kino, written by Viktor Tsoi. It is widely described as an anti-war anthem and is often named among the best Russian songs." }
+    questions:
+      - { id: "q1", prompt: { en: "Which band recorded the album?" }, options: { en: ["Kino", "Aquarium", "DDT"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How is the title track widely described?" }, options: { en: ["A love song", "An anti-war anthem", "A lullaby"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does the title mean in English?" }, options: { en: ["Red Sun", "Soviet Night", "Blood Type"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Major_Grom
+  - id: "ru-rec-mayor-grom"
+    medium: "comic"
+    title: { text: "Майор Гром" }
+    creator: ["ru-artyom-gabrelyanov"]
+    year: 2012
+    level: "B2"
+    briefing: { en: "A Russian comic about an honest police officer in Saint Petersburg. In the first story he hunts a masked killer called the Plague Doctor." }
+    questions:
+      - { id: "q1", prompt: { en: "In which city is the comic set?" }, options: { en: ["Saint Petersburg", "Moscow", "Novosibirsk"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which publisher produces the comic?" }, options: { en: ["Marvel", "Bubble Comics", "Dark Horse"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is the masked killer called?" }, options: { en: ["The Joker", "The Phantom", "The Plague Doctor"] }, answer: 3 }
+    tags: ["unreviewed"]
