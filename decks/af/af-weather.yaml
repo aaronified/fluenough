@@ -1,0 +1,418 @@
+schema: 1
+id: "af-weather"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "weather"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-4424"
+    target: "reën"
+    ipa: "riən"
+    phonetic: "[riən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "reëns" }]
+  - id: "af-4425"
+    target: "sneeu"
+    ipa: "sniu"
+    phonetic: "[sniu]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4426"
+    target: "wind"
+    ipa: "vənt"
+    phonetic: "[vənt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winde" }]
+    examples:
+      - { target: "Die wind waai sterk.", ipa: "di vənt vɑːi stɛrk", source: "tatoeba:5443485", bases: [{ word: "Die", base: "die" }, { word: "wind", base: "wind" }, { word: "waai", base: "waai" }, { word: "sterk", base: "sterk" }] }
+      - { target: "Daar het 'n ligte wind gewaai.", ipa: "dɑːr ɦɛt ə ˈləxtə vənt xəˈvɑːi", source: "wiktionary:lig", bases: [{ word: "Daar", base: "daar" }, { word: "het", base: "het" }, { word: "n", base: "'n" }, { word: "ligte", base: "lig" }, { word: "wind", base: "wind" }, { word: "gewaai", base: "waai" }] }
+  - id: "af-4427"
+    target: "storm"
+    ipa: "stɔrm"
+    phonetic: "[stɔrm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "storms" }]
+  - id: "af-4428"
+    target: "wolk"
+    ipa: "vɔlk"
+    phonetic: "[vɔɫk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wolke" }]
+    examples:
+      - { target: "Agter die wolke is die lug altyd blou.", ipa: "ˈaxtər di ˈvɔlkə əs di lœx ˈaltəit blœu", source: "tatoeba:12782571", bases: [{ word: "Agter", base: "agter" }, { word: "die", base: "die" }, { word: "wolke", base: "wolk" }, { word: "is", base: "is" }, { word: "lug", base: "lug" }, { word: "altyd", base: "altyd" }, { word: "blou", base: "blou" }] }
+  - id: "af-4429"
+    target: "mis"
+    ipa: "məs"
+    phonetic: "[məs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4430"
+    target: "hael"
+    ipa: "ɦɑːəl"
+    phonetic: "[ɦɑːəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4431"
+    target: "bliksem"
+    ipa: "ˈbləksəm"
+    phonetic: "[ˈbɫəksəm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bliksems" }]
+  - id: "af-4432"
+    target: "weerlig"
+    ipa: "ˈviərləx"
+    phonetic: "[ˈviərɫəχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4433"
+    target: "koue"
+    ipa: "ˈkœuə"
+    phonetic: "[ˈkœu̯ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4434"
+    target: "droog"
+    ipa: "druəx"
+    phonetic: "[druəχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4435"
+    target: "son"
+    ipa: "sɔn"
+    phonetic: "[sɔn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ek sien die son en die maan", ipa: "ɛk sin di sɔn ɛn di mɑːn", source: "tatoeba:11346004", bases: [{ word: "Ek", base: "ek" }, { word: "sien", base: "sien" }, { word: "die", base: "die" }, { word: "son", base: "son" }, { word: "en", base: "en" }, { word: "maan", base: "maan" }] }
+  - id: "af-4436"
+    target: "ys"
+    ipa: "əis"
+    phonetic: "[əi̯s]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4437"
+    target: "vloed"
+    ipa: "flut"
+    phonetic: "[fɫut]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vloede" }]
+  - id: "af-4438"
+    target: "reënboog"
+    ipa: "ˈriənbuəx"
+    phonetic: "[ˈriənbuəχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "reënboë" }]
+    examples:
+      - { target: "Wat 'n mooi reënboog!", ipa: "vat ə moːi ˈriənbuəx", source: "tatoeba:1754863", bases: [{ word: "Wat", base: "wat" }, { word: "n", base: "'n" }, { word: "mooi", base: "mooi" }, { word: "reënboog", base: "reënboog" }] }
+  - id: "af-4439"
+    target: "temperatuur"
+    ipa: "ˈtɛmpəratyr"
+    phonetic: "[ˈtɛmpəratyːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "temperature" }]
+  - id: "af-4440"
+    target: "klimaat"
+    ipa: "ˈkləmɑːt"
+    phonetic: "[ˈkɫəmɑːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "klimate" }]
+  - id: "af-4441"
+    target: "weervoorspelling"
+    ipa: "ˈviərfuərspələŋ"
+    phonetic: "[ˈviərfuərspəɫəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "weervoorspellings" }]
+  - id: "af-4442"
+    target: "lente"
+    ipa: "ˈlɛntə"
+    phonetic: "[ˈɫɛntə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lentes" }]
+  - id: "af-4443"
+    target: "somer"
+    ipa: "ˈsuəmər"
+    phonetic: "[ˈsuəmər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "somers" }]
+  - id: "af-4444"
+    target: "herfs"
+    ipa: "ɦɛrfs"
+    phonetic: "[ɦɛrfs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "herfste" }]
+    examples:
+      - { target: "In herfs is die maan pragtig.", ipa: "ən ɦɛrfs əs di mɑːn ˈpraxtəx", source: "tatoeba:2364233", bases: [{ word: "In", base: "in" }, { word: "herfs", base: "herfs" }, { word: "is", base: "is" }, { word: "die", base: "die" }, { word: "maan", base: "maan" }, { word: "pragtig", base: "pragtig" }] }
+  - id: "af-4445"
+    target: "winter"
+    ipa: "ˈvəntər"
+    phonetic: "[ˈvəntər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "winters" }]
+  - id: "af-4446"
+    target: "reënval"
+    ipa: "ˈriənfal"
+    phonetic: "[ˈriənfaɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "reënvalle" }]
+  - id: "af-4447"
+    target: "donderstorm"
+    ipa: "ˈdɔndərstɔrm"
+    phonetic: "[ˈdɔndərstɔrm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "donderstorms" }]
+  - id: "af-4448"
+    target: "ysig"
+    ipa: "ˈəisəx"
+    phonetic: "[ˈəi̯səχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4449"
+    target: "skemer"
+    ipa: "ˈskiəmər"
+    phonetic: "[ˈskiəmər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skemers" }]
+  - id: "af-4450"
+    target: "helder"
+    ipa: "ˈɦɛldər"
+    phonetic: "[ˈɦɛɫdər]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Tom is 'n helder seuntjie.", ipa: "tɔm əs ə ˈɦɛldər ˈsiønki", source: "tatoeba:2784079", bases: [{ word: "Tom", base: "Tom" }, { word: "is", base: "is" }, { word: "n", base: "'n" }, { word: "helder", base: "helder" }, { word: "seuntjie", base: "seuntjie" }] }
+      - { target: "Jy is 'n helder seuntjie.", ipa: "jəi əs ə ˈɦɛldər ˈsiønki", source: "tatoeba:2783867", bases: [{ word: "Jy", base: "jy" }, { word: "is", base: "is" }, { word: "n", base: "'n" }, { word: "helder", base: "helder" }, { word: "seuntjie", base: "seuntjie" }] }
+  - id: "af-4451"
+    target: "dou"
+    ipa: "dœu"
+    phonetic: "[dœu̯]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4452"
+    target: "warmte"
+    ipa: "ˈvarmtə"
+    phonetic: "[ˈvarmtə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4453"
+    target: "reënjas"
+    ipa: "ˈriənjas"
+    phonetic: "[ˈriənjas]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "reënjasse" }]
+  - id: "af-4454"
+    target: "sonsondergang"
+    ipa: "ˈsɔnsɔndərxaŋ"
+    phonetic: "[ˈsɔnsɔndərχaŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sonsondergange" }]
+  - id: "af-4455"
+    target: "sonnig"
+    ipa: "ˈsɔnəx"
+    phonetic: "[ˈsɔnəχ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4456"
+    target: "kil"
+    ipa: "kəl"
+    phonetic: "[kəɫ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4457"
+    target: "guur"
+    ipa: "xyr"
+    phonetic: "[χyːr]"
+    phonetic_source: "rules"
+    pos: "adj"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4458"
+    target: "motreën"
+    ipa: "ˈmɔtriən"
+    phonetic: "[ˈmɔtriən]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "motreëns" }]
+  - id: "af-4459"
+    target: "kiesa"
+    ipa: "ˈkisa"
+    phonetic: "[ˈkisa]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4460"
+    target: "miskol"
+    ipa: "ˈməskɔl"
+    phonetic: "[ˈməskɔɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "miskolle" }]
+  - id: "af-4461"
+    target: "ysberg"
+    ipa: "ˈəisbərx"
+    phonetic: "[ˈəi̯sbərχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "ysberge" }]
+  - id: "af-4462"
+    target: "weerberig"
+    ipa: "ˈviərbərəx"
+    phonetic: "[ˈviərbərəχ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "weerberigte" }]
+  - id: "af-4463"
+    target: "weerprofeet"
+    ipa: "ˈviərprɔfiət"
+    phonetic: "[ˈviərprɔfiət]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "weerprofete" }]
+  - id: "af-4464"
+    target: "klimaatverandering"
+    ipa: "ˈkləmɑːtfərandərəŋ"
+    phonetic: "[ˈkɫəmɑːtfərandərəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["weather"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

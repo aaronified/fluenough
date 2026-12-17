@@ -1,0 +1,169 @@
+schema: 1
+id: "af-grammar-modal-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "Afrikaans sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org); grammar statements from the Afrikaans entries of English Wiktionary (CC BY-SA 4.0)"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "af-4698"
+    target: "Jy kan Engels praat."
+    ipa: "jəi kan ˈɛŋəls prɑːt"
+    phonetic: "[jəi̯ kan ˈɛŋəɫs prɑːt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1896387" }
+    bases: [{ word: "Jy", ref: "af-0104" }, { word: "kan", base: "kan" }, { word: "Engels", ref: "af-4633" }, { word: "praat", ref: "af-1660" }]
+  - id: "af-4699"
+    target: "Kan ek jou help?"
+    ipa: "kan ɛk jœu ɦɛlp"
+    phonetic: "[kan ɛk jœu̯ ɦɛɫp]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1765245" }
+    bases: [{ word: "Kan", base: "kan" }, { word: "ek", ref: "af-0103" }, { word: "jou", ref: "af-1371" }, { word: "help", ref: "af-1665" }]
+  - id: "af-4700"
+    target: "Tom kon dit nie glo nie."
+    ipa: "tɔm kɔn dət ni xluə ni"
+    phonetic: "[tɔm kɔn dət ni χɫuə ni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2783948" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "kon", base: "kan" }, { word: "dit", ref: "af-1376" }, { word: "nie", ref: "af-0640" }, { word: "glo", ref: "af-2079" }]
+  - id: "af-4701"
+    target: "Jy moet gaan."
+    ipa: "jəi mut xɑːn"
+    phonetic: "[jəi̯ mut χɑːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1775791" }
+    bases: [{ word: "Jy", ref: "af-0104" }, { word: "moet", base: "moet" }, { word: "gaan", ref: "af-1650" }]
+  - id: "af-4702"
+    target: "Ek moet gaan."
+    ipa: "ɛk mut xɑːn"
+    phonetic: "[ɛk mut χɑːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3514815" }
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "moet", base: "moet" }, { word: "gaan", ref: "af-1650" }]
+  - id: "af-4703"
+    target: "Tom moes gaan."
+    ipa: "tɔm mus xɑːn"
+    phonetic: "[tɔm mus χɑːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6456487" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "moes", base: "moet" }, { word: "gaan", ref: "af-1650" }]
+  - id: "af-4704"
+    target: "Ek moes 'n kar huur."
+    ipa: "ɛk mus ə kar ɦyr"
+    phonetic: "[ɛk mus ə kar ɦyːr]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4870707" }
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "moes", base: "moet" }, { word: "n", base: "'n" }, { word: "kar", base: "kar" }, { word: "huur", base: "huur" }]
+  - id: "af-4705"
+    target: "Ek wil dans."
+    ipa: "ɛk vəl dans"
+    phonetic: "[ɛk vəɫ dans]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1348670" }
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "wil", ref: "af-1664" }, { word: "dans", ref: "af-2074" }]
+  - id: "af-4706"
+    target: "Ek wil iets sê."
+    ipa: "ɛk vəl its sɛː"
+    phonetic: "[ɛk vəɫ its sɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1769357" }
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "wil", ref: "af-1664" }, { word: "iets", ref: "af-1382" }, { word: "sê", ref: "af-1661" }]
+  - id: "af-4707"
+    target: "Ek wou nie eintlik wen nie."
+    ipa: "ɛk vœu ni ˈəintlək vɛn ni"
+    phonetic: "[ɛk vœu̯ ni ˈəi̯ntɫək vɛn ni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/1810746" }
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "wou", base: "wil" }, { word: "nie", ref: "af-0640" }, { word: "eintlik", ref: "af-1748" }, { word: "wen", ref: "af-4688" }]
+  - id: "af-4708"
+    target: "Ons wou dit net nie doen nie."
+    ipa: "ɔns vœu dət nɛt ni dun ni"
+    phonetic: "[ɔns vœu̯ dət nɛt ni dun ni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5540646" }
+    bases: [{ word: "Ons", ref: "af-0107" }, { word: "wou", base: "wil" }, { word: "dit", ref: "af-1376" }, { word: "net", ref: "af-1734" }, { word: "nie", ref: "af-0640" }, { word: "doen", ref: "af-1652" }]
+  - id: "af-4709"
+    target: "Tom sal jou help."
+    ipa: "tɔm sal jœu ɦɛlp"
+    phonetic: "[tɔm saɫ jœu̯ ɦɛɫp]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4870724" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "sal", base: "sal" }, { word: "jou", ref: "af-1371" }, { word: "help", ref: "af-1665" }]
+  - id: "af-4710"
+    target: "Wie wil eerste wees?"
+    ipa: "vi vəl ˈiərstə viəs"
+    phonetic: "[vi vəɫ ˈiərstə viəs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2364374" }
+    bases: [{ word: "Wie", ref: "af-1305" }, { word: "wil", ref: "af-1664" }, { word: "eerste", ref: "af-4488" }, { word: "wees", ref: "af-1685" }]
+  - id: "af-4711"
+    target: "Jy sou dit nie glo nie."
+    ipa: "jəi sœu dət ni xluə ni"
+    phonetic: "[jəi̯ sœu̯ dət ni χɫuə ni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2783951" }
+    bases: [{ word: "Jy", ref: "af-0104" }, { word: "sou", base: "sal" }, { word: "dit", ref: "af-1376" }, { word: "nie", ref: "af-0640" }, { word: "glo", ref: "af-2079" }]
+  - id: "af-4712"
+    target: "Ek sou graag saam met jou gaan."
+    ipa: "ɛk sœu xrɑːx sɑːm mɛt jœu xɑːn"
+    phonetic: "[ɛk sœu̯ χrɑːχ sɑːm mɛt jœu̯ χɑːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/10472457" }
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "sou", base: "sal" }, { word: "graag", ref: "af-1737" }, { word: "saam", ref: "af-1752" }, { word: "met", base: "met" }, { word: "jou", ref: "af-1371" }, { word: "gaan", ref: "af-1650" }]
+  - id: "af-4713"
+    target: "Ek dink dit mag dalk reën."
+    ipa: "ɛk dəŋk dət max dalk riən"
+    phonetic: "[ɛk dəŋk dət maχ daɫk riən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/5541909" }
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "dink", ref: "af-1682" }, { word: "dit", ref: "af-1376" }, { word: "mag", base: "mag" }, { word: "dalk", ref: "af-1745" }, { word: "reën", ref: "af-4424" }]

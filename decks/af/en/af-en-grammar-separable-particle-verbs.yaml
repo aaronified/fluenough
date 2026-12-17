@@ -1,0 +1,30 @@
+schema: 1
+id: "af-en-grammar-separable-particle-verbs"
+kind: "layer"
+core: "af-grammar-separable-particle-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Separable particle verbs"
+description: "Twelve separable particle verbs with their present and past participle as English Wiktionary gives them. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Separable particle verbs"
+  slot_name: "form"
+  slots:
+    "infinitive": "dictionary form"
+    "present": "present"
+    "participle": "past participle"
+  entries:
+    "uitgaan": "go out: present gaan uit, past participle uitgegaan"
+    "ingaan": "go in: present gaan in, past participle ingegaan"
+    "aankom": "arrive: present kom aan, past participle aangekom"
+    "doodmaak": "to kill: present maak dood, past participle doodgemaak"
+    "asemhaal": "to breathe: present haal asem, past participle asemgehaal"
+    "oplos": "to resolve, to solve: present los op, past participle opgelos"
+    "opeet": "to eat up, to devour: present eet op, past participle opgeëet"
+    "uitvind": "find out: present vind uit, past participle uitgevind"
+    "bydra": "to contribute: present dra by, past participle bygedra"
+    "aanhê": "to wear: present het aan, past participle aangehad"
+    "dophou": "to keep an eye on, to watch: present hou dop, past participle dopgehou"
+    "aangaan": "to concern: present gaan aan, past participle aangegaan"
+  notes: "Twelve verbs with a separable particle. English Wiktionary marks them (its verb template has a sep particle) and gives each one's present and past participle: aankom, kom aan, aangekom; uitgaan, gaan uit, uitgegaan. In the present the particle (aan, uit, in, op, by, dop) goes to the end of the clause; in the past participle ge- comes between the particle and the stem. Forms from English Wiktionary (CC BY-SA); sentences from Tatoeba (CC BY 2.0 FR)."

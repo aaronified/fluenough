@@ -24,7 +24,7 @@ schema: 1
 kind: "path"
 id: "af-path"
 language: "af"
-description: "Afrikaans: the path to B1. The units to the A1 mark are written; the later ones are planned."
+description: "Afrikaans: the path to B1. The units to the A1 mark and units 32 to 45 are written; the later ones are planned."
 genders: []
 alphabet: []
 units:
@@ -215,72 +215,89 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Afrikaans on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "af-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["af-daily-life", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Afrikaans on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Afrikaans on the theme a day" } }
-  - planned: { id: "af-weather", theme: "weather", words: 46 }
+  - decks: ["af-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Afrikaans on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Afrikaans on the theme weather" } }
-  - planned: { id: "af-calendar", theme: "calendar", words: 15 }
+  - decks: ["af-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Afrikaans on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Afrikaans on the theme calendar" } }
-  - planned: { id: "af-festivals", theme: "festivals", words: 41 }
+  - decks: ["af-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Afrikaans on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Afrikaans on the theme festivals" } }
-  - planned: { id: "af-grammar-modals", grammar: ["modal-verbs"] }
+  - decks: ["af-grammar-modal-verbs", "af-grammar-modal-verbs-sentences"]
+    grammar: ["modal-verbs"]
+    words: 0
     listening_passages:
       - { id: "grammar-modals-heard", text: { "en": "A short spoken passage in Afrikaans showing modal verbs" } }
     reading_passages:
       - { id: "grammar-modals-text", text: { "en": "A short written text in Afrikaans showing modal verbs" } }
-  - planned: { id: "af-shopping", theme: "shopping", words: 57 }
+  - decks: ["af-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Afrikaans on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Afrikaans on the theme shopping" } }
-  - planned: { id: "af-illness", theme: "illness", words: 51 }
+  - decks: ["af-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Afrikaans on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Afrikaans on the theme illness" } }
-  - planned: { id: "af-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["af-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Afrikaans on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Afrikaans on the theme eating out" } }
-  - planned: { id: "af-grammar-past", grammar: ["perfect-tense"] }
+  - decks: ["af-grammar-perfect-tense", "af-grammar-perfect-tense-sentences"]
+    grammar: ["perfect-tense"]
+    words: 0
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Afrikaans showing perfect tense" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Afrikaans showing perfect tense" } }
-  - planned: { id: "af-cooking", theme: "cooking", words: 51 }
+  - decks: ["af-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Afrikaans on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Afrikaans on the theme cooking" } }
-  - planned: { id: "af-help", theme: "help", words: 6 }
+  - decks: ["af-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Afrikaans on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Afrikaans on the theme help" } }
-  - planned: { id: "af-school", theme: "school", words: 57 }
+  - decks: ["af-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Afrikaans on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Afrikaans on the theme school" } }
-  - planned: { id: "af-grammar-particle-verbs", grammar: ["separable-particle-verbs"] }
+  - decks: ["af-grammar-separable-particle-verbs", "af-grammar-separable-particle-verbs-sentences"]
+    grammar: ["separable-particle-verbs"]
+    words: 0
     listening_passages:
       - { id: "grammar-particle-verbs-heard", text: { "en": "A short spoken passage in Afrikaans showing separable particle verbs" } }
     reading_passages:
       - { id: "grammar-particle-verbs-text", text: { "en": "A short written text in Afrikaans showing separable particle verbs" } }
-  - planned: { id: "af-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["af-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Afrikaans on the theme hobbies" } }
     reading_passages:

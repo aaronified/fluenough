@@ -1,0 +1,317 @@
+schema: 1
+id: "af-school"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "school"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-4628"
+    target: "les"
+    ipa: "lɛs"
+    phonetic: "[ɫɛs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "lesse" }]
+  - id: "af-4629"
+    target: "wiskunde"
+    ipa: "ˈvəskœndə"
+    phonetic: "[ˈvəskœndə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4630"
+    target: "geskiedenis"
+    ipa: "xəˈskidənəs"
+    phonetic: "[χəˈskidənəs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geskiedenisse" }]
+  - id: "af-4631"
+    target: "wetenskap"
+    ipa: "ˈviətənskap"
+    phonetic: "[ˈviətənskap]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wetenskappe" }]
+  - id: "af-4632"
+    target: "taal"
+    ipa: "tɑːl"
+    phonetic: "[tɑːɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "tale" }]
+    examples:
+      - { target: "Een taal is nooit genoeg nie.", ipa: "iən tɑːl əs noːit xəˈnux ni", source: "tatoeba:2864469", bases: [{ word: "Een", base: "een" }, { word: "taal", base: "taal" }, { word: "is", base: "is" }, { word: "nooit", base: "nooit" }, { word: "genoeg", base: "genoeg" }, { word: "nie", base: "nie" }] }
+      - { target: "Hoe belangrik is dit dat kinders grootword met hierdie taal?", ipa: "ɦu bəˈlaŋrək əs dət dat ˈkəndərs ˈxruətvɔrt mɛt ˈɦirdi tɑːl", source: "tatoeba:12773978", bases: [{ word: "Hoe", base: "hoe" }, { word: "belangrik", base: "belangrik" }, { word: "is", base: "is" }, { word: "dit", base: "dit" }, { word: "dat", base: "dat" }, { word: "kinders", base: "kind" }, { word: "grootword", base: "grootword" }, { word: "met", base: "met" }, { word: "hierdie", base: "hierdie" }, { word: "taal", base: "taal" }] }
+  - id: "af-4633"
+    target: "Engels"
+    ipa: "ˈɛŋəls"
+    phonetic: "[ˈɛŋəɫs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Praat jy Engels?", ipa: "prɑːt jəi ˈɛŋəls", source: "tatoeba:871307", bases: [{ word: "Praat", base: "praat" }, { word: "jy", base: "jy" }, { word: "Engels", base: "engels" }] }
+      - { target: "Jy kan Engels praat.", ipa: "jəi kan ˈɛŋəls prɑːt", source: "tatoeba:1896387", bases: [{ word: "Jy", base: "jy" }, { word: "kan", base: "kan" }, { word: "Engels", base: "engels" }, { word: "praat", base: "praat" }] }
+  - id: "af-4634"
+    target: "kuns"
+    ipa: "kœns"
+    phonetic: "[kœns]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kunste" }]
+  - id: "af-4635"
+    target: "studeer"
+    ipa: "ˈstydiər"
+    phonetic: "[ˈstydiər]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4636"
+    target: "lessenaar"
+    ipa: "ˈlɛsənɑːr"
+    phonetic: "[ˈɫɛsənɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "My lessenaar is oud.", ipa: "məi ˈlɛsənɑːr əs œut", source: "tatoeba:2535556", bases: [{ word: "My", base: "my" }, { word: "lessenaar", base: "lessenaar" }, { word: "is", base: "is" }, { word: "oud", base: "oud" }] }
+      - { target: "Daar is 'n appel onder die lessenaar.", ipa: "dɑːr əs ə ˈapəl ˈɔndər di ˈlɛsənɑːr", source: "tatoeba:13368844", bases: [{ word: "Daar", base: "daar" }, { word: "is", base: "is" }, { word: "n", base: "'n" }, { word: "appel", base: "appel" }, { word: "onder", base: "onder" }, { word: "die", base: "die" }, { word: "lessenaar", base: "lessenaar" }] }
+  - id: "af-4637"
+    target: "kryt"
+    ipa: "krəit"
+    phonetic: "[krəi̯t]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4638"
+    target: "uitveër"
+    ipa: "ˈœitfiər"
+    phonetic: "[ˈœi̯tfiər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "uitveërs" }]
+  - id: "af-4639"
+    target: "skrif"
+    ipa: "skrəf"
+    phonetic: "[skrəf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skrifte" }]
+  - id: "af-4640"
+    target: "woordeboek"
+    ipa: "ˈvuərdəbuk"
+    phonetic: "[ˈvuərdəbuk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "woordeboeke" }]
+    examples:
+      - { target: "Hou die woordeboek by jou.", ipa: "ɦœu di ˈvuərdəbuk bəi jœu", source: "tatoeba:1974512", bases: [{ word: "Hou", base: "hou" }, { word: "die", base: "die" }, { word: "woordeboek", base: "woordeboek" }, { word: "by", base: "by" }, { word: "jou", base: "jou" }] }
+  - id: "af-4641"
+    target: "sertifikaat"
+    ipa: "ˈsɛrtəfəkɑːt"
+    phonetic: "[ˈsɛrtəfəkɑːt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sertifikate" }]
+  - id: "af-4642"
+    target: "student"
+    ipa: "ˈstydənt"
+    phonetic: "[ˈstydənt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "studente" }]
+    examples:
+      - { target: "Studente moet gebruik maak van die boeke in die biblioteek.", ipa: "ˈstydəntə mut xəˈbrœik mɑːk fan di ˈbukə ən di ˈbəbləɔtiək", source: "tatoeba:1920042", bases: [{ word: "Studente", base: "student" }, { word: "moet", base: "moet" }, { word: "gebruik", base: "gebruik" }, { word: "maak", base: "maak" }, { word: "van", base: "van" }, { word: "die", base: "die" }, { word: "boeke", base: "boek" }, { word: "in", base: "in" }, { word: "biblioteek", base: "biblioteek" }] }
+  - id: "af-4643"
+    target: "diploma"
+    ipa: "ˈdəplɔma"
+    phonetic: "[ˈdəpɫɔma]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "diplomas" }]
+  - id: "af-4644"
+    target: "vak"
+    ipa: "fak"
+    phonetic: "[fak]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vakke" }]
+  - id: "af-4645"
+    target: "onnie"
+    ipa: "ˈɔni"
+    phonetic: "[ˈɔni]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "onnies" }]
+  - id: "af-4646"
+    target: "boekery"
+    ipa: "ˈbukərəi"
+    phonetic: "[ˈbukərəi̯]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boekerye" }]
+  - id: "af-4647"
+    target: "hoërskool"
+    ipa: "ˈɦuərskuəl"
+    phonetic: "[ˈɦuərskuəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "hoërskole" }]
+  - id: "af-4648"
+    target: "vraestel"
+    ipa: "ˈfrɑːəstəl"
+    phonetic: "[ˈfrɑːəstəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vraestelle" }]
+  - id: "af-4649"
+    target: "onderwys"
+    ipa: "ˈɔndərvəis"
+    phonetic: "[ˈɔndərvəi̯s]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4650"
+    target: "kweekskool"
+    ipa: "ˈkviəkskuəl"
+    phonetic: "[ˈkwiəkskuəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kweekskole" }]
+  - id: "af-4651"
+    target: "buro"
+    ipa: "ˈbyruə"
+    phonetic: "[ˈbyruə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "buro's" }]
+  - id: "af-4652"
+    target: "druipeling"
+    ipa: "ˈdrœipələŋ"
+    phonetic: "[ˈdrœi̯pəɫəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "druipelinge" }]
+  - id: "af-4653"
+    target: "madressa"
+    ipa: "ˈmadrəsa"
+    phonetic: "[ˈmadrəsa]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "madressas" }]
+  - id: "af-4654"
+    target: "meisieskool"
+    ipa: "ˈməisiskuəl"
+    phonetic: "[ˈməi̯siskuəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "meisieskole" }]
+  - id: "af-4655"
+    target: "skryfskool"
+    ipa: "ˈskrəifskuəl"
+    phonetic: "[ˈskrəi̯fskuəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "skryfskole" }]
+  - id: "af-4656"
+    target: "skoolvoeding"
+    ipa: "ˈskuəlfudəŋ"
+    phonetic: "[ˈskuəɫfudəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4657"
+    target: "honneursstudent"
+    ipa: "ˈɦɔniørstœdənt"
+    phonetic: "[ˈɦɔniørstœdənt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["school"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "honneursstudente" }]

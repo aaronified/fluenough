@@ -1,0 +1,56 @@
+schema: 1
+id: "af-grammar-modal-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary (Afrikaans entries kan, moet, wil, sal, mag, read from the kaikki.org dump)"
+pattern:
+  slots: ["present", "past"]
+  entries:
+    - lemma: "kan"
+      key: "kan"
+      ipa: "kan"
+      forms:
+        "present": "kan"
+        "past": "kon"
+      ipas:
+        "present": "kan"
+        "past": "kɔn"
+    - lemma: "moet"
+      key: "moet"
+      ipa: "mut"
+      forms:
+        "present": "moet"
+        "past": "moes"
+      ipas:
+        "present": "mut"
+        "past": "mus"
+    - lemma: "wil"
+      key: "wil"
+      ipa: "vəl"
+      forms:
+        "present": "wil"
+        "past": "wou"
+      ipas:
+        "present": "vəl"
+        "past": "vœu"
+    - lemma: "sal"
+      key: "sal"
+      ipa: "sal"
+      forms:
+        "present": "sal"
+        "past": "sou"
+      ipas:
+        "present": "sal"
+        "past": "sœu"
+    - lemma: "mag"
+      key: "mag"
+      ipa: "max"
+      forms:
+        "present": "mag"
+        "past": "mog"
+      ipas:
+        "present": "max"
+        "past": "mɔx"

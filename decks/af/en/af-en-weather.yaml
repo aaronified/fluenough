@@ -1,0 +1,313 @@
+schema: 1
+id: "af-en-weather"
+kind: "layer"
+core: "af-weather"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Weather"
+license: "CC-BY-SA-4.0"
+description: "41 Afrikaans words for the theme weather, each with the meaning English Wiktionary gives for it; each note comes from the same Wiktionary entry (CC BY-SA). The IPA is written by the course tools. Example sentences, where a word has them, are real Tatoeba sentences with their English translations from Tatoeba (CC BY 2.0 FR). Not yet checked by an Afrikaans speaker: please report any mistake."
+tags: ["unreviewed"]
+
+cards:
+  "af-4424":
+    native: "rain"
+    wiktionary: true
+    notes:
+      "n1": "reën is a noun: rain. Plural: reëns. Etymology (Wiktionary): From Dutch regen, from Middle Dutch regen, from Old Dutch regan, from Proto-Germanic *regną."
+    forms: { "pl": "plural" }
+  "af-4425":
+    native: "snow"
+    wiktionary: true
+    notes:
+      "n1": "sneeu is a noun: snow. Etymology (Wiktionary): From Dutch sneeuw, from Middle Dutch snêe, from Old Dutch snēo, from Proto-Germanic *snaiwaz."
+  "af-4426":
+    native: "wind"
+    wiktionary: true
+    notes:
+      "n1": "wind is a noun: wind. Plural: winde."
+    forms: { "pl": "plural" }
+    examples:
+      "Die wind waai sterk.":
+        native: "The wind is blowing very hard."
+        bases:
+          "Die": "the"
+          "wind": "wind"
+          "waai": "to blow"
+          "sterk": "strong"
+      "Daar het 'n ligte wind gewaai.":
+        native: "A slight wind was blowing."
+        bases:
+          "Daar": "there"
+          "het": "have; has; (helper of the past)"
+          "n": "a"
+          "ligte": "slight"
+          "wind": "wind"
+          "gewaai": "to blow"
+  "af-4427":
+    native: "storm"
+    wiktionary: true
+    notes:
+      "n1": "storm is a noun: storm. Plural: storms. Etymology (Wiktionary): From Dutch storm."
+    forms: { "pl": "plural" }
+  "af-4428":
+    native: "cloud"
+    wiktionary: true
+    notes:
+      "n1": "wolk is a noun: cloud. Plural: wolke. Etymology (Wiktionary): From Dutch wolk, from Middle Dutch wolke, from Old Dutch wulko, from Proto-Germanic *wulkô."
+    forms: { "pl": "plural" }
+    examples:
+      "Agter die wolke is die lug altyd blou.":
+        native: "Behind the clouds, the sky is always blue."
+        bases:
+          "Agter": "behind"
+          "die": "the"
+          "wolke": "cloud"
+          "is": "am; are; is"
+          "lug": "air"
+          "altyd": "always"
+          "blou": "blue"
+  "af-4429":
+    native: "fog, mist"
+    wiktionary: true
+    notes:
+      "n1": "mis is a noun: fog, mist. Etymology (Wiktionary): From Dutch mist, from Middle Dutch mist, from Old Dutch *mist, from Proto-Germanic *mihstaz."
+  "af-4430":
+    native: "hail"
+    wiktionary: true
+    notes:
+      "n1": "hael is a noun: hail. Etymology (Wiktionary): From Dutch hagel."
+  "af-4431":
+    native: "lightning"
+    wiktionary: true
+    notes:
+      "n1": "bliksem is a noun: lightning. Plural: bliksems. Wiktionary also gives: bastard, arsehole, sod."
+    forms: { "pl": "plural" }
+  "af-4432":
+    native: "lightning"
+    wiktionary: true
+    notes:
+      "n1": "weerlig is a noun: lightning. Etymology (Wiktionary): From Dutch weerlicht."
+  "af-4433":
+    native: "cold"
+    wiktionary: true
+    notes:
+      "n1": "koue is a noun: cold. Etymology (Wiktionary): From Dutch kouwe, dialectal byform of kou, koude."
+  "af-4434":
+    native: "dry"
+    wiktionary: true
+    notes:
+      "n1": "droog is an adjective: dry. Comparative: droër. Superlative: droogste. Wiktionary also gives: arid. Etymology (Wiktionary): From Dutch droog, from Middle Dutch drôge, from Old Dutch *drōgi, from Proto-Germanic *draugiz."
+  "af-4435":
+    native: "sun"
+    wiktionary: true
+    notes:
+      "n1": "son is a noun: sun. Etymology (Wiktionary): From Dutch zon, from Middle Dutch sonne, from Old Dutch sunna, from Proto-Germanic *sunnǭ, from Proto-Indo-European *sh₂un-, *sóh₂wl̥."
+    examples:
+      "Ek sien die son en die maan":
+        native: "I see the sun and the moon."
+        bases:
+          "Ek": "I"
+          "sien": "to see"
+          "die": "the"
+          "son": "sun"
+          "en": "and"
+          "maan": "moon"
+  "af-4436":
+    native: "ice"
+    wiktionary: true
+    notes:
+      "n1": "ys is a noun: ice. Wiktionary also gives: ice, methamphetamine. Etymology (Wiktionary): From Dutch ijs."
+  "af-4437":
+    native: "flood"
+    wiktionary: true
+    notes:
+      "n1": "vloed is a noun: flood. Plural: vloede. Etymology (Wiktionary): From Dutch vloed, from Middle Dutch vloet, from Old Dutch fluot, from Proto-West Germanic *flōdu, from Proto-Germanic *flōduz."
+    forms: { "pl": "plural" }
+  "af-4438":
+    native: "rainbow"
+    wiktionary: true
+    notes:
+      "n1": "reënboog is a noun: rainbow. Plural: reënboë. Etymology (Wiktionary): From Dutch regenboog (“rainbow”), from Middle Dutch regenboge, from Old Dutch *reganbogo, from Proto-Germanic *regnabugô."
+    forms: { "pl": "plural" }
+    examples:
+      "Wat 'n mooi reënboog!":
+        native: "What a beautiful rainbow!"
+        bases:
+          "Wat": "what"
+          "n": "a"
+          "mooi": "beautiful; pretty"
+          "reënboog": "rainbow"
+  "af-4439":
+    native: "temperature"
+    wiktionary: true
+    notes:
+      "n1": "temperatuur is a noun: temperature. Plural: temperature. Etymology (Wiktionary): From Dutch temperatuur, probably from French température, from Latin temperātūra."
+    forms: { "pl": "plural" }
+  "af-4440":
+    native: "climate"
+    wiktionary: true
+    notes:
+      "n1": "klimaat is a noun: climate. Plural: klimate."
+    forms: { "pl": "plural" }
+  "af-4441":
+    native: "weather forecast"
+    wiktionary: true
+    notes:
+      "n1": "weervoorspelling is a noun: weather forecast. Plural: weervoorspellings. Etymology (Wiktionary): From Dutch weersvoorspelling. Equivalent to weer (“weather”) + voorspelling (“forecast, prediction”)."
+    forms: { "pl": "plural" }
+  "af-4442":
+    native: "spring"
+    wiktionary: true
+    notes:
+      "n1": "lente is a noun: spring. Plural: lentes. Etymology (Wiktionary): From Dutch lente."
+    forms: { "pl": "plural" }
+  "af-4443":
+    native: "summer"
+    wiktionary: true
+    notes:
+      "n1": "somer is a noun: summer. Plural: somers. Etymology (Wiktionary): From Dutch zomer."
+    forms: { "pl": "plural" }
+  "af-4444":
+    native: "autumn, fall"
+    wiktionary: true
+    notes:
+      "n1": "herfs is a noun: autumn, fall. Plural: herfste. Etymology (Wiktionary): From Dutch herfst, from Middle Dutch herfst, from Old Dutch *hervist, from Proto-Germanic *harbistaz, from Proto-Indo-European *kerp-."
+    forms: { "pl": "plural" }
+    examples:
+      "In herfs is die maan pragtig.":
+        native: "In autumn, the moon is very beautiful."
+        bases:
+          "In": "in; into"
+          "herfs": "autumn, fall"
+          "is": "am; are; is"
+          "die": "the"
+          "maan": "moon"
+          "pragtig": "beautiful; gorgeous"
+  "af-4445":
+    native: "winter"
+    wiktionary: true
+    notes:
+      "n1": "winter is a noun: winter. Plural: winters. Etymology (Wiktionary): From Dutch winter, from Middle Dutch winter, from Old Dutch winter, from Proto-Germanic *wintruz."
+    forms: { "pl": "plural" }
+  "af-4446":
+    native: "rainfall"
+    wiktionary: true
+    notes:
+      "n1": "reënval is a noun: rainfall. Plural: reënvalle. Etymology (Wiktionary): From Dutch regenval. Equivalent to reën + val."
+    forms: { "pl": "plural" }
+  "af-4447":
+    native: "thunderstorm"
+    wiktionary: true
+    notes:
+      "n1": "donderstorm is a noun: thunderstorm. Plural: donderstorms. Etymology (Wiktionary): From donder + storm, perhaps a calque of English thunderstorm."
+    forms: { "pl": "plural" }
+  "af-4448":
+    native: "icy"
+    wiktionary: true
+    notes:
+      "n1": "ysig is an adjective: icy. Comparative: ysiger. Superlative: ysigste. Etymology (Wiktionary): From Dutch ijzig, from Middle Dutch isich. Equivalent to ys + -ig."
+  "af-4449":
+    native: "twilight"
+    wiktionary: true
+    notes:
+      "n1": "skemer is a noun: twilight. Plural: skemers. Etymology (Wiktionary): From Dutch schemer."
+    forms: { "pl": "plural" }
+  "af-4450":
+    native: "clear, bright"
+    wiktionary: true
+    notes:
+      "n1": "helder is an adjective: clear, bright. Comparative: helderder. Superlative: helderste. Wiktionary also gives: clear, lucid, obvious; clear, transparent, lucid. Etymology (Wiktionary): From Dutch helder, from hel."
+    examples:
+      "Tom is 'n helder seuntjie.":
+        native: "Tom's a bright boy."
+        bases:
+          "Tom": "Tom (a name)"
+          "is": "am; are; is"
+          "n": "a"
+          "helder": "clear, bright"
+          "seuntjie": "small boy"
+      "Jy is 'n helder seuntjie.":
+        native: "You're a bright boy."
+        bases:
+          "Jy": "you"
+          "is": "am; are; is"
+          "n": "a"
+          "helder": "clear, bright"
+          "seuntjie": "small boy"
+  "af-4451":
+    native: "dew"
+    wiktionary: true
+    notes:
+      "n1": "dou is a noun: dew. Etymology (Wiktionary): From Dutch dauw."
+  "af-4452":
+    native: "warmth"
+    wiktionary: true
+    notes:
+      "n1": "warmte is a noun: warmth. Etymology (Wiktionary): From Dutch warmte, from Middle Dutch warmte. Equivalent to warm + -te."
+  "af-4453":
+    native: "raincoat"
+    wiktionary: true
+    notes:
+      "n1": "reënjas is a noun: raincoat. Plural: reënjasse."
+    forms: { "pl": "plural" }
+  "af-4454":
+    native: "sunset"
+    wiktionary: true
+    notes:
+      "n1": "sonsondergang is a noun: sunset. Plural: sonsondergange. Wiktionary also gives: dusk. Etymology (Wiktionary): From Dutch zonsondergang, from Middle Dutch sonne-onderganc. Compound of son + -s- + ondergang."
+    forms: { "pl": "plural" }
+  "af-4455":
+    native: "sunny"
+    wiktionary: true
+    notes:
+      "n1": "sonnig is an adjective: sunny. Comparative: sonniger. Superlative: sonnigste. Etymology (Wiktionary): From Dutch zonnig. Equivalent to son + -ig."
+  "af-4456":
+    native: "cold, chilly"
+    wiktionary: true
+    notes:
+      "n1": "kil is an adjective: cold, chilly. Comparative: kiler. Superlative: kilste. Wiktionary also gives: cold-hearted, cold-blooded. Etymology (Wiktionary): From Dutch kil, from Middle Dutch kille."
+  "af-4457":
+    native: "unpleasantly cold"
+    wiktionary: true
+    notes:
+      "n1": "guur is an adjective: unpleasantly cold. Comparative: guurder. Superlative: guurste. Etymology (Wiktionary): From Dutch guur."
+  "af-4458":
+    native: "drizzle"
+    wiktionary: true
+    notes:
+      "n1": "motreën is a noun: drizzle. Plural: motreëns."
+    forms: { "pl": "plural" }
+  "af-4459":
+    native: "to drizzle"
+    wiktionary: true
+    notes:
+      "n1": "kiesa is a verb: to drizzle. Past participle: gekiesa."
+  "af-4460":
+    native: "patch of fog"
+    wiktionary: true
+    notes:
+      "n1": "miskol is a noun: patch of fog. Plural: miskolle."
+    forms: { "pl": "plural" }
+  "af-4461":
+    native: "iceberg"
+    wiktionary: true
+    notes:
+      "n1": "ysberg is a noun: iceberg. Plural: ysberge. Etymology (Wiktionary): From Dutch ijsberg, from Middle Dutch ijsberch. Equivalent to ys (“ice”) + berg (“mountain”)."
+    forms: { "pl": "plural" }
+  "af-4462":
+    native: "weather report"
+    wiktionary: true
+    notes:
+      "n1": "weerberig is a noun: weather report. Plural: weerberigte. Etymology (Wiktionary): From weer (“weather”) + berig (“article, report”)."
+    forms: { "pl": "plural" }
+  "af-4463":
+    native: "weather forecaster"
+    wiktionary: true
+    notes:
+      "n1": "weerprofeet is a noun: weather forecaster. Plural: weerprofete. Etymology (Wiktionary): From weer (“weather”) + profeet (“prophet”)."
+    forms: { "pl": "plural" }
+  "af-4464":
+    native: "climate change"
+    wiktionary: true
+    notes:
+      "n1": "klimaatverandering is a noun: climate change. Plural: klimaatveranderings or klimaatveranderinge. Etymology (Wiktionary): From klimaat + verandering, calque of English climate change."

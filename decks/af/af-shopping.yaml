@@ -1,0 +1,229 @@
+schema: 1
+id: "af-shopping"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Afrikaans entries (CC BY-SA), kaikki.org dump; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "shopping"
+tags: ["unreviewed"]
+
+cards:
+  - id: "af-4519"
+    target: "winkelsentrum"
+    ipa: "ˈvəŋkəlsəntrœm"
+    phonetic: "[ˈvəŋkəɫsəntrœm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4520"
+    target: "afdelingswinkel"
+    ipa: "ˈafdələŋsvəŋkəl"
+    phonetic: "[ˈafdəɫəŋswəŋkəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "afdelingswinkels" }]
+  - id: "af-4521"
+    target: "boekwinkel"
+    ipa: "ˈbukvəŋkəl"
+    phonetic: "[ˈbukwəŋkəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "boekwinkels" }]
+  - id: "af-4522"
+    target: "vlooimark"
+    ipa: "ˈfloːimark"
+    phonetic: "[ˈfɫoːimark]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4523"
+    target: "bekostig"
+    ipa: "bəˈkɔstəx"
+    phonetic: "[bəˈkɔstəχ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4524"
+    target: "aanbod"
+    ipa: "ˈɑːnbɔt"
+    phonetic: "[ˈɑːnbɔt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Tom het ons aanbod aanvaar.", ipa: "tɔm ɦɛt ɔns ˈɑːnbɔt ˈɑːnfɑːr", source: "tatoeba:6456216", bases: [{ word: "Tom", base: "Tom" }, { word: "het", base: "het" }, { word: "ons", base: "ons" }, { word: "aanbod", base: "aanbod" }, { word: "aanvaar", base: "aanvaar" }] }
+      - { target: "Goed. Ek sal jou aanbod aanvaar.", ipa: "xut ɛk sal jœu ˈɑːnbɔt ˈɑːnfɑːr", source: "tatoeba:1974492", bases: [{ word: "Goed", base: "goed" }, { word: "Ek", base: "ek" }, { word: "sal", base: "sal" }, { word: "jou", base: "jou" }, { word: "aanbod", base: "aanbod" }, { word: "aanvaar", base: "aanvaar" }] }
+  - id: "af-4525"
+    target: "sakgeld"
+    ipa: "ˈsakxəlt"
+    phonetic: "[ˈsakχəɫt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "sakgelde" }]
+  - id: "af-4526"
+    target: "munt"
+    ipa: "mœnt"
+    phonetic: "[mœnt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "munte" }]
+  - id: "af-4527"
+    target: "geldeenheid"
+    ipa: "ˈxɛldiənɦəit"
+    phonetic: "[ˈχɛɫdiənɦəi̯t]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "geldeenhede" }]
+  - id: "af-4528"
+    target: "vertoonvenster"
+    ipa: "fərˈtuənfənstər"
+    phonetic: "[fərˈtuənfənstər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "vertoonvensters" }]
+  - id: "af-4529"
+    target: "kardoes"
+    ipa: "ˈkardus"
+    phonetic: "[ˈkardus]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "kardoese" }]
+  - id: "af-4530"
+    target: "stoor"
+    ipa: "stuər"
+    phonetic: "[stuər]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "af-4531"
+    target: "botjie"
+    ipa: "ˈbɔki"
+    phonetic: "[ˈbɔki]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "botjies" }]
+  - id: "af-4532"
+    target: "spaargeld"
+    ipa: "ˈspɑːrxəlt"
+    phonetic: "[ˈspɑːrχəɫt]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spaargelde" }]
+  - id: "af-4533"
+    target: "goudstuk"
+    ipa: "ˈxœutstœk"
+    phonetic: "[ˈχœu̯tstœk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "goudstukke" }]
+  - id: "af-4534"
+    target: "spaarvark"
+    ipa: "ˈspɑːrfark"
+    phonetic: "[ˈspɑːrfark]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "spaarvarke" }]
+  - id: "af-4535"
+    target: "prysverhoging"
+    ipa: "ˈprəisfərɦɔxəŋ"
+    phonetic: "[ˈprəi̯sfərɦɔχəŋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "prysverhogings" }]
+  - id: "af-4536"
+    target: "woefkardoes"
+    ipa: "ˈvufkardus"
+    phonetic: "[ˈvufkardus]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "woefkardoese" }]
+  - id: "af-4537"
+    target: "bloemistewinkel"
+    ipa: "ˈbluməstəvəŋkəl"
+    phonetic: "[ˈbɫuməstəvəŋkəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "bloemistewinkels" }]
+  - id: "af-4538"
+    target: "troeteldierwinkel"
+    ipa: "ˈtrutəldirvəŋkəl"
+    phonetic: "[ˈtrutəɫdiːrvəŋkəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "troeteldierwinkels" }]
+  - id: "af-4539"
+    target: "wolwinkel"
+    ipa: "ˈvɔlvəŋkəl"
+    phonetic: "[ˈvɔɫvəŋkəɫ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "wolwinkels" }]
+  - id: "af-4540"
+    target: "snoepie"
+    ipa: "ˈsnupi"
+    phonetic: "[ˈsnupi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    tags: ["shopping"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    forms: [{ id: "pl", kind: "plural", word: "snoepies" }]

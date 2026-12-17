@@ -1,0 +1,32 @@
+schema: 1
+id: "af-en-grammar-perfect-tense"
+kind: "layer"
+core: "af-grammar-perfect-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The perfect tense"
+description: "Fourteen verbs with their past participle and the perfect made with het. Not yet checked by an Afrikaans speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The perfect tense"
+  slot_name: "form"
+  slots:
+    "infinitive": "dictionary form"
+    "participle": "past participle"
+    "perfect": "perfect (het + participle)"
+  entries:
+    "koop": "to buy: past participle gekoop, perfect het gekoop"
+    "skryf": "to write: past participle geskryf, perfect het geskryf"
+    "eet": "to eat: past participle geëet, perfect het geëet"
+    "drink": "to drink: past participle gedrink, perfect het gedrink"
+    "speel": "to play: past participle gespeel, perfect het gespeel"
+    "sien": "to see: past participle gesien, perfect het gesien"
+    "hoor": "to hear: past participle gehoor, perfect het gehoor"
+    "doen": "to do: past participle gedoen, perfect het gedoen"
+    "praat": "to talk, to speak: past participle gepraat, perfect het gepraat"
+    "maak": "to make: past participle gemaak, perfect het gemaak"
+    "lees": "to read: past participle gelees, perfect het gelees"
+    "sing": "to sing: past participle gesing, perfect het gesing"
+    "sê": "to say: past participle gesê, perfect het gesê"
+    "vind": "to find: past participle gevind, perfect het gevind"
+  notes: "Fourteen verbs with the past participle that each English Wiktionary entry gives, and the perfect that het (Wiktionary: helper of the past) and that participle make: koop, gekoop, het gekoop. The perfect is how Afrikaans speaks of the past: Ek het gedink iets was vreemd. The real Tatoeba sentences of the next deck use it. Forms from English Wiktionary (CC BY-SA)."
