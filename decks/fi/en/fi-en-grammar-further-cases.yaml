@@ -1,0 +1,35 @@
+schema: 1
+id: "fi-en-grammar-further-cases"
+kind: "layer"
+core: "fi-grammar-further-cases"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Essive, translative, abessive and instructive"
+license: "CC-BY-SA-4.0"
+description: "Four further Finnish cases: as a ..., becoming a ..., without a ..., and by means of .... Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Essive, translative, abessive and instructive"
+  slot_name: "case"
+  slots:
+    "essive": "essive: as a ... (-na/-nä)"
+    "translative": "translative: becoming a ... (-ksi)"
+    "abessive": "abessive: without a ... (-tta/-ttä)"
+    "instructive": "instructive plural: by means of (-in), now only in set phrases"
+  entries:
+    "talo": "house"
+    "auto": "car"
+    "lapsi": "child"
+    "kirja": "book"
+    "ystava": "friend"
+    "tyo": "work"
+    "opettaja": "teacher"
+    "opiskelija": "student"
+    "laakari": "doctor; physician"
+    "poika": "boy; son"
+    "tytto": "girl"
+    "mies": "man; husband"
+    "nainen": "woman"
+    "ihminen": "human being"
+    "kieli": "language; tongue"
+    "vesi": "water"
+  notes: "The essive says what someone is or in what role (hän työskentelee opettajana, she works as a teacher). The translative says what something turns into or is made into (opettajaksi, into a teacher). The abessive means without. The instructive is rare and survives in fixed phrases. Stem changes appear as usual (nainen gives naisena). Forms are copied from Wiktionary's Finnish inflection tables."

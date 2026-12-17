@@ -1,0 +1,36 @@
+schema: 1
+id: "fi-en-grammar-participles"
+kind: "layer"
+core: "fi-grammar-participles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Finnish participles"
+license: "CC-BY-SA-4.0"
+description: "The present and past participles, active and passive, and the agent participle. Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Finnish participles"
+  slot_name: "participle"
+  slots:
+    "present active": "present active (-va/-vä): going"
+    "present passive": "present passive (-ttava/-ttävä)"
+    "past active": "past active (-nut/-nyt): gone"
+    "past passive": "past passive (-ttu/-tty)"
+    "agent": "agent (-ma/-mä): by someone"
+  entries:
+    "olla": "to be"
+    "tehda": "to do; to make"
+    "menna": "to go"
+    "tulla": "to come"
+    "puhua": "to speak; to talk"
+    "asua": "to live; to reside"
+    "syoda": "to eat"
+    "juoda": "to drink"
+    "nahda": "to see"
+    "lukea": "to read"
+    "ostaa": "to buy"
+    "antaa": "to give; to allow"
+    "kirjoittaa": "to write"
+    "kuulla": "to hear"
+    "katsoa": "to look"
+    "kysya": "to ask"
+  notes: "Participles are verb forms that work like adjectives. The present active ends in -va or -vä (menevä, going), the present passive in -ttava or -ttävä (mentävä), the past active in -nut or -nyt (mennyt, gone) and the past passive in -ttu or -tty (menty). The agent participle ends in -ma or -mä (menemä). Forms are copied from Wiktionary's conjugation tables."

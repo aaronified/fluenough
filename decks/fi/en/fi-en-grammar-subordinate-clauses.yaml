@@ -1,0 +1,35 @@
+schema: 1
+id: "fi-en-grammar-subordinate-clauses"
+kind: "layer"
+core: "fi-grammar-subordinate-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Subordinate clauses in Finnish"
+license: "CC-BY-SA-4.0"
+description: "Sentences with the conjunctions että, koska, kun, jos, vaikka, jotta and kunnes, each with the clause the conjunction opens. The sentences are Tatoeba sentences. Not yet checked by a Finnish speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Subordinate clauses in Finnish"
+  slot_name: "part"
+  slots:
+    "sentence": "the whole sentence"
+    "clause": "only the clause the conjunction opens"
+  entries:
+    "etta-1": "that: When can one say that a person has alcohol issues?"
+    "etta-2": "that: I telephoned to make sure that he was coming."
+    "koska-1": "because: He was removed from his post because he was idle."
+    "koska-2": "because: I am hungry because I did not eat lunch."
+    "koska-3": "because: He lost his position just because he refused to tell a lie."
+    "kun-2": "when: My wife telephones me often when I am abroad."
+    "kun-3": "when: I objected when the waiter tried to remove my plate."
+    "jos-1": "if: If it is nice weather tomorrow, let's go on a hike."
+    "jos-2": "if: What would you do if the world were to come to an end tomorrow?"
+    "jos-3": "if: If I knew his address, I would write to him."
+    "vaikka-1": "although: The boy opened the window, although his mother told him not to."
+    "vaikka-2": "although: Although it was very late, he kept working."
+    "vaikka-3": "although: Even though he was tired, he went on with his work."
+    "jotta-1": "so that: We threw the ball in turn so that everyone could have a try."
+    "jotta-2": "so that: We need to eat in order to live."
+    "kunnes-1": "until: John was a lazy person until he met you."
+    "kunnes-2": "until: I'm counting the minutes until I see you again."
+    "kunnes-3": "until: Please have a seat and wait until your name is called."
+  notes: "A subordinate clause starts with a conjunction: että (that), koska (because), kun (when), jos (if), vaikka (although), jotta (so that), kunnes (until). A comma always stands before it, or after the clause when the clause comes first: Tiedän, että hän tulee. The sentences are taken from Tatoeba; the second slot is the same text cut at the conjunction."
