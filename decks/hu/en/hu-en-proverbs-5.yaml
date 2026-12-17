@@ -1,0 +1,168 @@
+# Layer for hu-proverbs-5: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "hu-en-proverbs-5"
+kind: "layer"
+core: "hu-proverbs-5"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 5"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "18 Hungarian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Hungarian speaker: please report any mistake."
+cards:
+  "hu-9680":
+    native: "devil is in the details"
+    bases:
+      "ördög": "devil"
+      "a": "the"
+      "részletekben": "detail"
+      "rejlik": "to be hidden, to lie (e.g. behind something)"
+  "hu-9681":
+    native: "once bitten, twice shy"
+    notes:
+      "literal": "Literally, “who was bitten by the snake, is afraid even of the lizard”."
+    bases:
+      "akit": "who"
+      "a": "the"
+      "megmart": "to bite"
+      "gyíktól": "lizard"
+      "is": "also, too, as well"
+      "fél": "to fear, to be afraid of something (-tól/-től)"
+  "hu-9682":
+    native: "well begun is half done"
+    notes:
+      "literal": "Literally, “the good beginning is half success”."
+    bases:
+      "a": "the"
+      "kezdet": "beginning, start, outset, inception"
+      "fél": "to fear, to be afraid of something (-tól/-től)"
+      "siker": "success"
+  "hu-9683":
+    native: "it takes two to tango"
+    notes:
+      "literal": "Literally, “the bargain depends on two (it takes two to make a bargain)”."
+    bases:
+      "kettőn": "two"
+      "a": "the"
+      "vásár": "fair, market (smaller)"
+  "hu-9684":
+    native: "silence is consent (a lack of response to an action is a tacit approval of that action)"
+    notes:
+      "literal": "Literally, “the silence is consent”."
+    bases:
+      "a": "the"
+      "hallgatás": "silence (the act of refraining from speaking)"
+      "beleegyezés": "consent (voluntary agreement)"
+  "hu-9685":
+    native: "Decisions and actions made in anger will be later regretted."
+    notes:
+      "literal": "Literally, “anger is a bad advisor”."
+    bases:
+      "a": "the"
+      "harag": "anger"
+      "tanácsadó": "advisory, consultative"
+  "hu-9686":
+    native: "so many countries, so many customs (customs differ from community to community)"
+    notes:
+      "literal": "Literally, “as many house, that many custom, (there are different customs in every house)”."
+    bases:
+      "ahány": "as many"
+      "szokás": "custom"
+  "hu-9687":
+    native: "time heals all wounds, time is a great healer"
+    notes:
+      "literal": "Literally, “time heals all wounds”."
+    bases:
+      "sebet": "wound"
+      "begyógyít": "to heal, restore"
+  "hu-9688":
+    native: "if the shoe fits, wear it"
+    notes:
+      "literal": "Literally, “if it is not your shirt, don't wear it”."
+    bases:
+      "akinek": "who"
+      "inge": "shirt"
+      "vegye": "to take, grab (out of some food etc.: -ból/-ből)"
+      "magára": "you (formal, singular)"
+  "hu-9689":
+    native: "a promise made is a promise kept (the promise is only worthy if it is fulfilled)"
+    notes:
+      "literal": "Literally, “a promise is a nice word, it is good if it is kept”."
+    bases:
+      "ígéret": "promise"
+      "szó": "word"
+  "hu-9690":
+    native: "ill-gotten gains never prosper (wealth acquired by dishonest means is easily lost)"
+    notes:
+      "literal": "Literally, “dishonestly gained wealth is lost dishonestly”."
+    bases:
+      "ebül": "dog"
+      "szerzett": "acquired"
+      "jószág": "farm animal"
+      "vész": "disaster, catastrophe"
+      "el": "off"
+  "hu-9691":
+    native: "everyone has his/her own cross to bear (everybody has problems)"
+    notes:
+      "literal": "Literally, “everyone has his/her own cross”."
+    bases:
+      "mindenkinek": "everybody, everyone"
+      "megvan": "to [still] exist"
+      "a": "the"
+      "maga": "you (formal, singular)"
+      "keresztje": "cross"
+  "hu-9692":
+    native: "haste makes waste"
+    notes:
+      "literal": "Literally, “quick work is seldom good”."
+    bases:
+      "hamar": "soon (within a short time)"
+      "munka": "work, job"
+      "ritkán": "seldom"
+  "hu-9693":
+    native: "haste makes waste, slow and steady wins the race"
+    notes:
+      "literal": "Literally, “good work takes time”."
+    bases:
+      "munkához": "work, job"
+  "hu-9694":
+    native: "rest is sweet after labour"
+    notes:
+      "literal": "Literally, “rest is sweet after labour”."
+    bases:
+      "munka": "work, job"
+      "után": "after (following or subsequently to; in space)"
+      "édes": "sweet"
+      "a": "the"
+      "pihenés": "relaxation, rest"
+  "hu-9695":
+    native: "he who digs a pit for others falls in himself, he that mischief hatches, mischief catches, the biter bit, being hoisted by one's own petard"
+    notes:
+      "literal": "Literally, “whoever digs a pit for others falls in himself”."
+    bases:
+      "aki": "who"
+      "másnak": "someone else, something else (another person or thing)"
+      "vermet": "pit"
+      "ás": "to dig"
+      "maga": "you (formal, singular)"
+      "esik": "to fall"
+      "bele": "in/into him/her/it"
+  "hu-9696":
+    native: "no smoke without fire, where there's smoke, there's fire (most rumors have some basis)"
+    notes:
+      "literal": "Literally, “leaf litter won't rustle, if the wind doesn't blow them”."
+    bases:
+      "zörög": "to rattle, clatter"
+      "a": "the"
+      "haraszt": "leaf litter"
+      "ha": "if)"
+      "szél": "wind"
+      "fújja": "to blow"
+  "hu-9697":
+    native: "a rolling stone gathers no moss (a person must keep active in order to avoid stagnating)"
+    notes:
+      "literal": "Literally, “moss does not stick to a rolling stone”."
+    bases:
+      "guruló": "to roll (to move by turning on an axis)"
+      "kőre": "stone"
+      "tapad": "to cling, stick, be sticky"
+      "moha": "moss"

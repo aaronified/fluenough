@@ -1,0 +1,157 @@
+# Layer for hu-proverbs-4: each saying's English gloss from its Wiktionary entry, the entry's literal line where it has one, and Wiktionary glosses of its words.
+schema: 1
+id: "hu-en-proverbs-4"
+kind: "layer"
+core: "hu-proverbs-4"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Proverbs 4"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+description: "20 Hungarian sayings from English Wiktionary's proverb entries, each with the entry's English meaning and, where the entry gives one, its literal rendering. Not yet checked by a Hungarian speaker: please report any mistake."
+cards:
+  "hu-9660":
+    native: "grasp all, lose all"
+    notes:
+      "literal": "Literally, “whoever grasps too much holds on to little”."
+    bases:
+      "aki": "who"
+      "sokat": "many times, frequently, often, a lot"
+      "markol": "to grasp, grip"
+      "keveset": "synonym of ritkán (“seldom, rarely, infrequently”)"
+  "hu-9661":
+    native: "give as good as one gets, what goes around, comes around, tit for tat"
+    notes:
+      "literal": "Literally, “as one greets, so will one's greeting be returned”."
+    bases:
+      "amilyen": "such as, as"
+      "adjonisten": "good morning, good day, good evening"
+      "a": "the"
+      "fogadjisten": "Answer to the greeting adjonisten."
+  "hu-9662":
+    native: "man is a wolf to man"
+    notes:
+      "literal": "Literally, “man [is the] wolf of man”."
+    bases:
+      "embernek": "person"
+      "farkasa": "wolf"
+  "hu-9663":
+    native: "In the absence of the ideal, one might as well accept another option, putting up with and working with what one has."
+    notes:
+      "literal": "Literally, “if there’s no horse, a donkey will also do”."
+    bases:
+      "ha": "if)"
+      "a": "the"
+      "szamár": "donkey"
+      "is": "also, too, as well"
+  "hu-9664":
+    native: "let sleeping dogs lie"
+    notes:
+      "literal": "Literally, “don’t wake up the sleeping lion”."
+    bases:
+      "ébreszd": "to wake up somebody"
+      "fel": "up, upward, upwards"
+      "alvó": "asleep, sleeping, dormant, slumberous"
+      "oroszlánt": "lion (a big cat, Panthera leo)"
+  "hu-9665":
+    native: "one who mixes with bad company, will oneself become corrupted"
+    notes:
+      "literal": "Literally, “he who mixes with the bran, will be eaten by the pigs”."
+    bases:
+      "aki": "who"
+      "korpa": "bran (outside layer of a grain)"
+      "közé": "between"
+      "keveredik": "to mix, mingle, get into (into something -ba/-be)"
+      "megeszik": "to eat something, to eat up (to consume food completely)"
+      "a": "the"
+      "disznók": "swine, pig (mammal)"
+  "hu-9666":
+    native: "opportunity makes the thief"
+    notes:
+      "literal": "Literally, “[the] opportunity gives birth to [a] thief”."
+    bases:
+      "alkalom": "occasion, opportunity, chance"
+      "szüli": "to give birth, to bear"
+      "a": "the"
+      "tolvajt": "thief (one who carries out theft)"
+  "hu-9667":
+    native: "a bad penny always turns up (a person or thing which is unpleasant, dishonorable, or unwanted tends to appear)"
+    notes:
+      "literal": "Literally, “bad money is not lost”."
+    bases:
+      "vész": "disaster, catastrophe"
+      "el": "off"
+  "hu-9668":
+    native: "time is the best healer (mental and emotional pain will be healed over time)"
+    bases:
+      "legjobb": "good (good for something (can be used for) -ra/-re"
+  "hu-9669":
+    native: "you get what you pay for (a cheap merchandise will have cheap quality)"
+    bases:
+      "húsnak": "flesh"
+      "híg": "thin, watery, dilute, diluted, fluid, runny"
+      "a": "the"
+      "leve": "liquid"
+  "hu-9670":
+    native: "every man is the architect of his own fortune, life is what you make it"
+    bases:
+      "ki-ki": "each one, everybody, everyone (one by one, individually)"
+      "a": "the"
+      "maga": "you (formal, singular)"
+      "szerencséjének": "luck"
+      "kovácsa": "smith, blacksmith"
+  "hu-9671":
+    native: "live and learn (there is always a lesson in life)"
+    bases:
+      "holtig": "dead, deceased"
+  "hu-9672":
+    native: "live and learn (there is always a lesson in life)"
+  "hu-9673":
+    native: "live and learn (there is always a lesson in life)"
+    bases:
+      "pap": "priest (in Catholic terminology)"
+      "holtig": "dead, deceased"
+  "hu-9674":
+    native: "good wine needs no bush (something good does not need to be advertised)"
+    notes:
+      "literal": "Literally, “good wine doesn’t need a sign”."
+    bases:
+      "bornak": "wine"
+      "cégér": "cantilever sign, shop sign, nameplate, signboard"
+  "hu-9675":
+    native: "one can never be too careful (one always has to be attentive to potential dangers and temptations)"
+    notes:
+      "literal": "Literally, “the devil doesn't sleep”."
+    bases:
+      "ördög": "devil"
+  "hu-9676":
+    native: "an eye for an eye, a tooth for a tooth, tit for tat"
+    bases:
+      "szemet": "eye (visual organ in humans and animals)"
+      "szemért": "eye (visual organ in humans and animals)"
+      "fogat": "team (of animals drawing a carriage)"
+      "fogért": "tooth"
+  "hu-9677":
+    native: "the eyes are the window to the soul"
+    notes:
+      "literal": "Literally, “the eye [is] the mirror of the soul”."
+    bases:
+      "a": "the"
+      "lélek": "soul"
+      "tükre": "mirror"
+  "hu-9678":
+    native: "cobbler, keep to your last"
+    notes:
+      "literal": "Literally, “the cobbler should stay with the last”."
+    bases:
+      "a": "the"
+      "cipész": "shoemaker, cobbler"
+      "maradjon": "to stay, remain"
+      "kaptafánál": "last"
+  "hu-9679":
+    native: "even a blind squirrel can find a nut once in a while, a stopped clock is right twice a day"
+    notes:
+      "literal": "Literally, “even a blind hen finds grain”."
+    bases:
+      "vak": "blind"
+      "is": "also, too, as well"
+      "szemet": "eye (visual organ in humans and animals)"
