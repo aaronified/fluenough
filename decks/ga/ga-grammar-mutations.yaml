@@ -1,0 +1,293 @@
+schema: 1
+id: "ga-grammar-mutations"
+part: "core"
+kind: "grammar"
+language: { code: "ga", iso639_3: "gle", name: "Irish", script: "latin", tts: "ga-IE", icon: "Ga" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["lenition", "eclipsis"]
+  entries:
+    - lemma: "maith"
+      forms: { "lenition": "mhaith", "eclipsis": null }
+    - lemma: "duine"
+      forms: { "lenition": "dhuine", "eclipsis": "nduine" }
+    - lemma: "teach"
+      forms: { "lenition": "theach", "eclipsis": "dteach" }
+    - lemma: "foghlaim"
+      forms: { "lenition": "fhoghlaim", "eclipsis": "bhfoghlaim" }
+    - lemma: "fáth"
+      key: "fath"
+      forms: { "lenition": "fháth", "eclipsis": "bhfáth" }
+    - lemma: "fear"
+      forms: { "lenition": "fhear", "eclipsis": "bhfear" }
+    - lemma: "mór"
+      key: "mor"
+      forms: { "lenition": "mhór", "eclipsis": null }
+    - lemma: "cailín"
+      key: "cailin"
+      forms: { "lenition": "chailín", "eclipsis": "gcailín" }
+    - lemma: "carr"
+      forms: { "lenition": "charr", "eclipsis": "gcarr" }
+    - lemma: "cat"
+      forms: { "lenition": "chat", "eclipsis": "gcat" }
+    - lemma: "grá"
+      key: "gra"
+      forms: { "lenition": "ghrá", "eclipsis": "ngrá" }
+    - lemma: "tar"
+      forms: { "lenition": "thar", "eclipsis": "dtar" }
+    - lemma: "bia"
+      forms: { "lenition": "bhia", "eclipsis": "mbia" }
+    - lemma: "mac"
+      forms: { "lenition": "mhac", "eclipsis": null }
+    - lemma: "bás"
+      key: "bas"
+      forms: { "lenition": "bhás", "eclipsis": "mbás" }
+    - lemma: "cócaireacht"
+      key: "cocaireacht"
+      forms: { "lenition": "chócaireacht", "eclipsis": "gcócaireacht" }
+    - lemma: "múinteoir"
+      key: "muinteoir"
+      forms: { "lenition": "mhúinteoir", "eclipsis": null }
+    - lemma: "teanga"
+      forms: { "lenition": "theanga", "eclipsis": "dteanga" }
+    - lemma: "buachaill"
+      forms: { "lenition": "bhuachaill", "eclipsis": "mbuachaill" }
+    - lemma: "seomra"
+      forms: { "lenition": "sheomra", "eclipsis": null }
+    - lemma: "snámh"
+      key: "snamh"
+      forms: { "lenition": "shnámh", "eclipsis": null }
+    - lemma: "ceart"
+      forms: { "lenition": "cheart", "eclipsis": "gceart" }
+    - lemma: "doras"
+      forms: { "lenition": "dhoras", "eclipsis": "ndoras" }
+    - lemma: "déan"
+      key: "dean"
+      forms: { "lenition": "dhéan", "eclipsis": "ndéan" }
+    - lemma: "peann"
+      forms: { "lenition": "pheann", "eclipsis": "bpeann" }
+    - lemma: "ceann"
+      forms: { "lenition": "cheann", "eclipsis": "gceann" }
+    - lemma: "ceist"
+      forms: { "lenition": "cheist", "eclipsis": "gceist" }
+    - lemma: "dearg"
+      forms: { "lenition": "dhearg", "eclipsis": "ndearg" }
+    - lemma: "deireadh"
+      forms: { "lenition": "dheireadh", "eclipsis": "ndeireadh" }
+    - lemma: "fuar"
+      forms: { "lenition": "fhuar", "eclipsis": "bhfuar" }
+    - lemma: "príomhchathair"
+      key: "priomhchathair"
+      forms: { "lenition": "phríomhchathair", "eclipsis": "bpríomhchathair" }
+    - lemma: "sásta"
+      key: "sasta"
+      forms: { "lenition": "shásta", "eclipsis": null }
+    - lemma: "te"
+      forms: { "lenition": "the", "eclipsis": "dte" }
+    - lemma: "bainne"
+      forms: { "lenition": "bhainne", "eclipsis": "mbainne" }
+    - lemma: "bean"
+      forms: { "lenition": "bhean", "eclipsis": "mbean" }
+    - lemma: "bliain"
+      forms: { "lenition": "bhliain", "eclipsis": "mbliain" }
+    - lemma: "caife"
+      forms: { "lenition": "chaife", "eclipsis": "gcaife" }
+    - lemma: "díreach"
+      key: "direach"
+      forms: { "lenition": "dhíreach", "eclipsis": "ndíreach" }
+    - lemma: "fan"
+      forms: { "lenition": "fhan", "eclipsis": "bhfan" }
+    - lemma: "gorm"
+      forms: { "lenition": "ghorm", "eclipsis": "ngorm" }
+    - lemma: "siopa"
+      forms: { "lenition": "shiopa", "eclipsis": null }
+    - lemma: "deacair"
+      forms: { "lenition": "dheacair", "eclipsis": "ndeacair" }
+    - lemma: "dochtúir"
+      key: "dochtuir"
+      forms: { "lenition": "dhochtúir", "eclipsis": "ndochtúir" }
+    - lemma: "saor"
+      forms: { "lenition": "shaor", "eclipsis": null }
+    - lemma: "sneachta"
+      forms: { "lenition": "shneachta", "eclipsis": null }
+    - lemma: "tuirseach"
+      forms: { "lenition": "thuirseach", "eclipsis": "dtuirseach" }
+    - lemma: "beag"
+      forms: { "lenition": "bheag", "eclipsis": "mbeag" }
+    - lemma: "cónaí"
+      key: "conai"
+      forms: { "lenition": "chónaí", "eclipsis": "gcónaí" }
+    - lemma: "féach"
+      key: "feach"
+      forms: { "lenition": "fhéach", "eclipsis": "bhféach" }
+    - lemma: "mall"
+      forms: { "lenition": "mhall", "eclipsis": null }
+    - lemma: "tabhair"
+      forms: { "lenition": "thabhair", "eclipsis": "dtabhair" }
+    - lemma: "tae"
+      forms: { "lenition": "thae", "eclipsis": "dtae" }
+    - lemma: "teilifís"
+      key: "teilifis"
+      forms: { "lenition": "theilifís", "eclipsis": "dteilifís" }
+    - lemma: "tinn"
+      forms: { "lenition": "thinn", "eclipsis": "dtinn" }
+    - lemma: "bord"
+      forms: { "lenition": "bhord", "eclipsis": "mbord" }
+    - lemma: "cara"
+      forms: { "lenition": "chara", "eclipsis": "gcara" }
+    - lemma: "cúpla"
+      key: "cupla"
+      forms: { "lenition": "chúpla", "eclipsis": "gcúpla" }
+    - lemma: "dath"
+      forms: { "lenition": "dhath", "eclipsis": "ndath" }
+    - lemma: "dorcha"
+      forms: { "lenition": "dhorcha", "eclipsis": "ndorcha" }
+    - lemma: "fada"
+      forms: { "lenition": "fhada", "eclipsis": "bhfada" }
+    - lemma: "glaoigh"
+      forms: { "lenition": "ghlaoigh", "eclipsis": "nglaoigh" }
+    - lemma: "géar"
+      key: "gear"
+      forms: { "lenition": "ghéar", "eclipsis": "ngéar" }
+    - lemma: "gúna"
+      key: "guna"
+      forms: { "lenition": "ghúna", "eclipsis": "ngúna" }
+    - lemma: "mórán"
+      key: "moran"
+      forms: { "lenition": "mhórán", "eclipsis": null }
+    - lemma: "saibhir"
+      forms: { "lenition": "shaibhir", "eclipsis": null }
+    - lemma: "ticéad"
+      key: "ticead"
+      forms: { "lenition": "thicéad", "eclipsis": "dticéad" }
+    - lemma: "tinneas"
+      forms: { "lenition": "thinneas", "eclipsis": "dtinneas" }
+    - lemma: "caith"
+      forms: { "lenition": "chaith", "eclipsis": "gcaith" }
+    - lemma: "ceol"
+      forms: { "lenition": "cheol", "eclipsis": "gceol" }
+    - lemma: "cluiche"
+      forms: { "lenition": "chluiche", "eclipsis": "gcluiche" }
+    - lemma: "cuid"
+      forms: { "lenition": "chuid", "eclipsis": "gcuid" }
+    - lemma: "deoch"
+      forms: { "lenition": "dheoch", "eclipsis": "ndeoch" }
+    - lemma: "dún"
+      key: "dun"
+      forms: { "lenition": "dhún", "eclipsis": "ndún" }
+    - lemma: "fearg"
+      forms: { "lenition": "fhearg", "eclipsis": "bhfearg" }
+    - lemma: "feoil"
+      forms: { "lenition": "fheoil", "eclipsis": "bhfeoil" }
+    - lemma: "glan"
+      forms: { "lenition": "ghlan", "eclipsis": "nglan" }
+    - lemma: "maidin"
+      forms: { "lenition": "mhaidin", "eclipsis": null }
+    - lemma: "páipéar"
+      key: "paipear"
+      forms: { "lenition": "pháipéar", "eclipsis": "bpáipéar" }
+    - lemma: "saoire"
+      forms: { "lenition": "shaoire", "eclipsis": null }
+    - lemma: "sean"
+      forms: { "lenition": "shean", "eclipsis": null }
+    - lemma: "siúcra"
+      key: "siucra"
+      forms: { "lenition": "shiúcra", "eclipsis": null }
+    - lemma: "slaghdán"
+      key: "slaghdan"
+      forms: { "lenition": "shlaghdán", "eclipsis": null }
+    - lemma: "tart"
+      forms: { "lenition": "thart", "eclipsis": "dtart" }
+    - lemma: "tiarna"
+      forms: { "lenition": "thiarna", "eclipsis": "dtiarna" }
+    - lemma: "turas"
+      forms: { "lenition": "thuras", "eclipsis": "dturas" }
+    - lemma: "ball"
+      forms: { "lenition": "bhall", "eclipsis": "mball" }
+    - lemma: "bronntanas"
+      forms: { "lenition": "bhronntanas", "eclipsis": "mbronntanas" }
+    - lemma: "bus"
+      forms: { "lenition": "bhus", "eclipsis": "mbus" }
+    - lemma: "buí"
+      key: "bui"
+      forms: { "lenition": "bhuí", "eclipsis": "mbuí" }
+    - lemma: "buíochas"
+      key: "buiochas"
+      forms: { "lenition": "bhuíochas", "eclipsis": "mbuíochas" }
+    - lemma: "ceamara"
+      forms: { "lenition": "cheamara", "eclipsis": "gceamara" }
+    - lemma: "cinnte"
+      forms: { "lenition": "chinnte", "eclipsis": "gcinnte" }
+    - lemma: "cliste"
+      forms: { "lenition": "chliste", "eclipsis": "gcliste" }
+    - lemma: "cáca"
+      key: "caca"
+      forms: { "lenition": "cháca", "eclipsis": "gcáca" }
+    - lemma: "céile"
+      key: "ceile"
+      forms: { "lenition": "chéile", "eclipsis": "gcéile" }
+    - lemma: "deartháir"
+      key: "dearthair"
+      forms: { "lenition": "dheartháir", "eclipsis": "ndeartháir" }
+    - lemma: "deirfiúr"
+      key: "deirfiur"
+      forms: { "lenition": "dheirfiúr", "eclipsis": "ndeirfiúr" }
+    - lemma: "fás"
+      key: "fas"
+      forms: { "lenition": "fhás", "eclipsis": "bhfás" }
+    - lemma: "gabh"
+      forms: { "lenition": "ghabh", "eclipsis": "ngabh" }
+    - lemma: "gnóthach"
+      key: "gnothach"
+      forms: { "lenition": "ghnóthach", "eclipsis": "ngnóthach" }
+    - lemma: "mícheart"
+      key: "micheart"
+      forms: { "lenition": "mhícheart", "eclipsis": null }
+    - lemma: "páiste"
+      key: "paiste"
+      forms: { "lenition": "pháiste", "eclipsis": "bpáiste" }
+    - lemma: "súil"
+      key: "suil"
+      forms: { "lenition": "shúil", "eclipsis": null }
+    - lemma: "tacsaí"
+      key: "tacsai"
+      forms: { "lenition": "thacsaí", "eclipsis": "dtacsaí" }
+    - lemma: "tapa"
+      forms: { "lenition": "thapa", "eclipsis": "dtapa" }
+    - lemma: "tirim"
+      forms: { "lenition": "thirim", "eclipsis": "dtirim" }
+    - lemma: "tolg"
+      forms: { "lenition": "tholg", "eclipsis": "dtolg" }
+    - lemma: "tábla"
+      key: "tabla"
+      forms: { "lenition": "thábla", "eclipsis": "dtábla" }
+    - lemma: "tír"
+      key: "tir"
+      forms: { "lenition": "thír", "eclipsis": "dtír" }
+    - lemma: "tús"
+      key: "tus"
+      forms: { "lenition": "thús", "eclipsis": "dtús" }
+    - lemma: "Domhnach"
+      key: "domhnach"
+      forms: { "lenition": "Dhomhnach", "eclipsis": "nDomhnach" }
+    - lemma: "Sasanach"
+      key: "sasanach"
+      forms: { "lenition": "Shasanach", "eclipsis": null }
+    - lemma: "beach"
+      forms: { "lenition": "bheach", "eclipsis": "mbeach" }
+    - lemma: "beoir"
+      forms: { "lenition": "bheoir", "eclipsis": "mbeoir" }
+    - lemma: "bialann"
+      forms: { "lenition": "bhialann", "eclipsis": "mbialann" }
+    - lemma: "bocht"
+      forms: { "lenition": "bhocht", "eclipsis": "mbocht" }
+    - lemma: "bosca"
+      forms: { "lenition": "bhosca", "eclipsis": "mbosca" }
+    - lemma: "bóthar"
+      key: "bothar"
+      forms: { "lenition": "bhóthar", "eclipsis": "mbóthar" }
+    - lemma: "cabhair"
+      forms: { "lenition": "chabhair", "eclipsis": "gcabhair" }
+    - lemma: "capall"
+      forms: { "lenition": "chapall", "eclipsis": "gcapall" }

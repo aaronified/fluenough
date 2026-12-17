@@ -1,0 +1,28 @@
+schema: 1
+id: "ga-en-grammar-prepositional-pronouns"
+kind: "layer"
+core: "ga-grammar-prepositional-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Prepositional pronouns"
+license: "CC-BY-SA-4.0"
+description: "Prepositional pronouns: every form is copied from the tables of Wiktionary Irish entries (en.wiktionary.org via the kaikki.org dump fetched 2026-12-12, CC BY-SA), for the words the course already teaches. Not yet checked by an Irish speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Prepositional pronouns"
+  slot_name: "person"
+  slots: { "mé": "I, mé", "tú": "you (one person), tú", "sé": "he, sé", "sí": "she, sí", "muid": "we, muid", "sibh": "you (more than one), sibh", "siad": "they, siad" }
+  entries:
+    "ag": "at"
+    "ar": "on"
+    "le": "with"
+    "do": "to"
+    "as": "out of"
+    "o": "from; since"
+    "faoi": "under"
+    "tri": "three"
+    "de": "from"
+    "chuig": "to; towards"
+    "thar": "over; past"
+    "roimh": "before"
+    "idir": "between"
+  notes: "Forms are the first form Wiktionary lists for each cell; where it lists several (dialect or older forms) only the first is taught. A blank cell means Wiktionary gives no form."

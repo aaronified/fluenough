@@ -1,0 +1,38 @@
+schema: 1
+id: "ga-grammar-prepositional-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "ga", iso639_3: "gle", name: "Irish", script: "latin", tts: "ga-IE", icon: "Ga" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["mé", "tú", "sé", "sí", "muid", "sibh", "siad"]
+  entries:
+    - lemma: "ag"
+      forms: { "mé": "agam", "tú": "agat", "sé": "aige", "sí": "aici", "muid": "againn", "sibh": "agaibh", "siad": "acu" }
+    - lemma: "ar"
+      forms: { "mé": "orm", "tú": "ort", "sé": "air", "sí": "uirthi", "muid": "orainn", "sibh": "oraibh", "siad": "orthu" }
+    - lemma: "le"
+      forms: { "mé": "liom", "tú": "leat", "sé": "leis", "sí": "léi", "muid": "linn", "sibh": "libh", "siad": "leo" }
+    - lemma: "do"
+      forms: { "mé": "dom", "tú": "duit", "sé": "dó", "sí": "di", "muid": "dúinn", "sibh": "daoibh", "siad": "dóibh" }
+    - lemma: "as"
+      forms: { "mé": "asam", "tú": "asat", "sé": "as", "sí": "aisti", "muid": "asainn", "sibh": "asaibh", "siad": "astu" }
+    - lemma: "ó"
+      key: "o"
+      forms: { "mé": "uaim", "tú": "uait", "sé": "uaidh", "sí": "uaithi", "muid": "uainn", "sibh": "uaibh", "siad": "uathu" }
+    - lemma: "faoi"
+      forms: { "mé": "fúm", "tú": "fút", "sé": "faoi", "sí": "fúithi", "muid": "fúinn", "sibh": "fúibh", "siad": "fúthu" }
+    - lemma: "trí"
+      key: "tri"
+      forms: { "mé": "tríom", "tú": "tríot", "sé": "tríd", "sí": "tríthi", "muid": "trínn", "sibh": "tríbh", "siad": "tríothu" }
+    - lemma: "de"
+      forms: { "mé": "díom", "tú": "díot", "sé": "de", "sí": "di", "muid": "dínn", "sibh": "díbh", "siad": "díobh" }
+    - lemma: "chuig"
+      forms: { "mé": "chugam", "tú": "chugat", "sé": "chuige", "sí": "chuici", "muid": "chugainn", "sibh": "chugaibh", "siad": "chucu" }
+    - lemma: "thar"
+      forms: { "mé": "tharam", "tú": "tharat", "sé": "thairis", "sí": "thairsti", "muid": "tharainn", "sibh": "tharaibh", "siad": "tharstu" }
+    - lemma: "roimh"
+      forms: { "mé": "romham", "tú": "romhat", "sé": "roimhe", "sí": "roimpi", "muid": "romhainn", "sibh": "romhaibh", "siad": "rompu" }
+    - lemma: "idir"
+      forms: { "mé": "eadram", "tú": "eadrat", "sé": "idir é", "sí": "idir í", "muid": "eadrainn", "sibh": "eadraibh", "siad": "eatarthu" }

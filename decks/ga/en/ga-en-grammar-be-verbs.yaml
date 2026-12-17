@@ -1,0 +1,18 @@
+schema: 1
+id: "ga-en-grammar-be-verbs"
+kind: "layer"
+core: "ga-grammar-be-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The verb bí (to be)"
+license: "CC-BY-SA-4.0"
+description: "The verb bí (to be): every form is copied from the tables of Wiktionary Irish entries (en.wiktionary.org via the kaikki.org dump fetched 2026-12-12, CC BY-SA), for the words the course already teaches. Not yet checked by an Irish speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "The verb bí (to be)"
+  slot_name: "person"
+  slots: { "mé": "I, mé", "tú": "you (one person), tú", "sé": "he, sé", "muid": "we, muid", "sibh": "you (more than one), sibh", "siad": "they, siad" }
+  entries:
+    "ta": "is, am, are"
+    "bhi": "was, were"
+    "beidh": "will be"
+  notes: "Forms are the first form Wiktionary lists for each cell; where it lists several (dialect or older forms) only the first is taught. A blank cell means Wiktionary gives no form."
