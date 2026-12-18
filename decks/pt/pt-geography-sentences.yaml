@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-geography-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #2421716, #2830353, #2852195, #3247460, #3813264, #4726309, #4803994, #5175202, #8621715, #9041378, #10775576, #12071207; English sentence ids #2464222, #2268676, #497476, #3244235, #3812926, #2457492, #16071, #4499931, #4499745, #9041382, #8988307, #12071200"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9525"
+    target: "Você poderia me ensinar seu idioma?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "poderia", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "ensinar", ref: "pt-1376" }, { word: "seu", ref: "pt-0048" }, { word: "idioma", ref: "pt-1955" }]
+  - id: "pt-9526"
+    target: "Há apenas duas estações nos trópicos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "apenas", ref: "pt-0231" }, { word: "duas", ref: "pt-0096" }, { word: "estações", ref: "pt-0292" }, { word: "nos", base: "em" }, { word: "trópicos", ref: "pt-1936" }]
+  - id: "pt-9527"
+    target: "Essa região tem mudado completamente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Essa", ref: "pt-0057" }, { word: "região", ref: "pt-1925" }, { word: "tem", ref: "pt-0123" }, { word: "mudado", ref: "pt-0334" }, { word: "completamente", ref: "pt-0204" }]
+  - id: "pt-9528"
+    target: "Alguma nação já teve dois reis?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Alguma", ref: "pt-0215" }, { word: "nação", ref: "pt-1954" }, { word: "já", base: "já" }, { word: "teve", ref: "pt-0123" }, { word: "dois", ref: "pt-0096" }, { word: "reis", ref: "pt-1127" }]
+  - id: "pt-9529"
+    target: "O estado oprime o povo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "estado", ref: "pt-1921" }, { word: "oprime", base: "oprimir" }, { word: "povo", ref: "pt-1953" }]
+  - id: "pt-9530"
+    target: "O esporte não conhece fronteiras."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "esporte", ref: "pt-1392" }, { word: "não", ref: "pt-0002" }, { word: "conhece", ref: "pt-0148" }, { word: "fronteiras", ref: "pt-1927" }]
+  - id: "pt-9531"
+    target: "Você deve empregar bem seu capital."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "empregar", ref: "pt-1913" }, { word: "bem", ref: "pt-0159" }, { word: "seu", ref: "pt-0048" }, { word: "capital", ref: "pt-1922" }]
+  - id: "pt-9532"
+    target: "Eu conheço esta região."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "conheço", ref: "pt-0148" }, { word: "esta", ref: "pt-0053" }, { word: "região", ref: "pt-1925" }]
+  - id: "pt-9533"
+    target: "Eu conheço esse bairro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "conheço", ref: "pt-0148" }, { word: "esse", ref: "pt-0057" }, { word: "bairro", ref: "pt-1924" }]
+  - id: "pt-9534"
+    target: "Eu quero aprender muito mais idiomas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "aprender", ref: "pt-0154" }, { word: "muito", ref: "pt-0211" }, { word: "mais", ref: "pt-0158" }, { word: "idiomas", ref: "pt-1955" }]
+  - id: "pt-9535"
+    target: "Você vende bandeiras aqui?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "vende", ref: "pt-1167" }, { word: "bandeiras", ref: "pt-1956" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9536"
+    target: "Nosso bairro tem três avenidas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nosso", ref: "pt-0065" }, { word: "bairro", ref: "pt-1924" }, { word: "tem", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "avenidas", ref: "pt-0536" }]

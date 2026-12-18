@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-hobbies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1700998, #1799791, #2627834, #3145218, #4728209, #4866858, #5013884, #5338519, #5885138, #8195785, #8296526, #11234885; English sentence ids #1699601, #251132, #2767996, #3149946, #270867, #1886632, #2661821, #3826216, #5859798, #5448866, #8294658, #5180239"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9417"
+    target: "Meu pai adora tocar violão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }, { word: "adora", ref: "pt-2105" }, { word: "tocar", ref: "pt-1427" }, { word: "violão", ref: "pt-1438" }]
+  - id: "pt-9418"
+    target: "Meu hobby é tocar piano."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "hobby", ref: "pt-1390" }, { word: "é", base: "ser" }, { word: "tocar", ref: "pt-1427" }, { word: "piano", ref: "pt-1440" }]
+  - id: "pt-9419"
+    target: "Esta corrida já está ganha."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "corrida", ref: "pt-1397" }, { word: "já", ref: "pt-0160" }, { word: "está", ref: "pt-0122" }, { word: "ganha", ref: "pt-1600" }]
+  - id: "pt-9420"
+    target: "Eu corro, corro e corro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "corro", ref: "pt-1422" }, { word: "e", ref: "pt-0005" }]
+  - id: "pt-9421"
+    target: "Você pode ir nadar ou pescar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", base: "poder" }, { word: "ir", ref: "pt-0125" }, { word: "nadar", ref: "pt-1421" }, { word: "ou", ref: "pt-0006" }, { word: "pescar", ref: "pt-1423" }]
+  - id: "pt-9422"
+    target: "Onde você comprou essa guitarra?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "você", ref: "pt-0004" }, { word: "comprou", ref: "pt-0143" }, { word: "essa", ref: "pt-0057" }, { word: "guitarra", ref: "pt-1439" }]
+  - id: "pt-9423"
+    target: "Eu estava tocando violino."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estava", ref: "pt-0122" }, { word: "tocando", ref: "pt-1427" }, { word: "violino", ref: "pt-1441" }]
+  - id: "pt-9424"
+    target: "Quando você pintou sua bicicleta?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "você", ref: "pt-0004" }, { word: "pintou", ref: "pt-1424" }, { word: "sua", ref: "pt-0048" }, { word: "bicicleta", ref: "pt-0456" }]
+  - id: "pt-9425"
+    target: "Eu tocava flauta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tocava", ref: "pt-1427" }, { word: "flauta", ref: "pt-1442" }]
+  - id: "pt-9426"
+    target: "Eu quero te mostrar meus desenhos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "te", ref: "pt-0056" }, { word: "mostrar", ref: "pt-1183" }, { word: "meus", ref: "pt-0049" }, { word: "desenhos", ref: "pt-1404" }]
+  - id: "pt-9427"
+    target: "Eu queria comprar essa pintura."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "queria", ref: "pt-0128" }, { word: "comprar", ref: "pt-0143" }, { word: "essa", ref: "pt-0057" }, { word: "pintura", ref: "pt-1403" }]
+  - id: "pt-9428"
+    target: "Por qual time de futebol você torce?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Por", base: "por" }, { word: "qual", ref: "pt-0038" }, { word: "time", ref: "pt-1446" }, { word: "de", base: "de" }, { word: "futebol", ref: "pt-1393" }, { word: "você", ref: "pt-0004" }, { word: "torce", ref: "pt-2902" }]

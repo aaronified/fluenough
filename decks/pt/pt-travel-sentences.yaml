@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-travel-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #981979, #1249741, #1311588, #2385200, #3340412, #3854902, #5674586, #6388164, #11099260, #11718925, #11890796, #14107624; English sentence ids #7954279, #1166682, #58214, #516633, #2548389, #8543497, #4134771, #2229533, #434386, #2252656, #6924084, #35316"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9585"
+    target: "Você é minha estrela guia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "é", base: "ser" }, { word: "minha", ref: "pt-0049" }, { word: "estrela", ref: "pt-1776" }, { word: "guia", ref: "pt-2250" }]
+  - id: "pt-9586"
+    target: "Minha universidade tem dormitório."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "universidade", ref: "pt-1331" }, { word: "tem", ref: "pt-0123" }, { word: "dormitório", ref: "pt-2287" }]
+  - id: "pt-9587"
+    target: "Este assento está vazio?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "assento", ref: "pt-2248" }, { word: "está", ref: "pt-0122" }, { word: "vazio", ref: "pt-0247" }]
+  - id: "pt-9588"
+    target: "Janela ou corredor?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Janela", ref: "pt-0580" }, { word: "ou", ref: "pt-0006" }, { word: "corredor", ref: "pt-2249" }]
+  - id: "pt-9589"
+    target: "Eu estava apenas relaxando."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estava", ref: "pt-0122" }, { word: "apenas", ref: "pt-0231" }, { word: "relaxando", ref: "pt-2293" }]
+  - id: "pt-9590"
+    target: "Todos devem saber seu idioma nativo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Todos", ref: "pt-0214" }, { word: "devem", ref: "pt-0132" }, { word: "saber", ref: "pt-0129" }, { word: "seu", ref: "pt-0048" }, { word: "idioma", ref: "pt-1955" }, { word: "nativo", ref: "pt-2278" }]
+  - id: "pt-9591"
+    target: "Eu quero alugar um carro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "alugar", ref: "pt-2262" }, { word: "um", base: "um" }, { word: "carro", ref: "pt-0453" }]
+  - id: "pt-9592"
+    target: "Você teve um bom voo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "teve", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "bom", ref: "pt-0008" }, { word: "voo", ref: "pt-2247" }]
+  - id: "pt-9593"
+    target: "Eu posso ver seu passaporte?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "posso", ref: "pt-0126" }, { word: "ver", ref: "pt-0136" }, { word: "seu", ref: "pt-0048" }, { word: "passaporte", ref: "pt-2243" }]
+  - id: "pt-9594"
+    target: "Não há elevador."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "há", ref: "pt-0130" }, { word: "elevador", ref: "pt-2242" }]
+  - id: "pt-9595"
+    target: "Há muitos turistas aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "muitos", ref: "pt-0211" }, { word: "turistas", ref: "pt-2233" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9596"
+    target: "O ônibus estava muito lotado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "ônibus", ref: "pt-0454" }, { word: "estava", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "lotado", ref: "pt-2296" }]

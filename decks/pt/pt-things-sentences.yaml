@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-things-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #380265, #421955, #881340, #1249664, #2149186, #4770434, #5143234, #6143114, #8208444, #10598608, #11777150, #11883478; English sentence ids #60530, #415516, #881339, #61270, #528309, #57493, #12341793, #5936486, #3608109, #10598603, #4017329, #33344"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9249"
+    target: "Você pode usar essa caneta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "usar", ref: "pt-0307" }, { word: "essa", ref: "pt-0057" }, { word: "caneta", ref: "pt-0542" }]
+  - id: "pt-9250"
+    target: "Pedra, papel, tesoura."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pedra", ref: "pt-1769" }, { word: "papel", ref: "pt-0541" }, { word: "tesoura", ref: "pt-0563" }]
+  - id: "pt-9251"
+    target: "Eu e você adoramos jogos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "e", ref: "pt-0005" }, { word: "você", ref: "pt-0004" }, { word: "adoramos", ref: "pt-2105" }, { word: "jogos", ref: "pt-0561" }]
+  - id: "pt-9252"
+    target: "Essa boneca tem olhos grandes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Essa", ref: "pt-0057" }, { word: "boneca", ref: "pt-0567" }, { word: "tem", ref: "pt-0123" }, { word: "olhos", ref: "pt-0464" }, { word: "grandes", ref: "pt-0237" }]
+  - id: "pt-9253"
+    target: "Eles comem com garfo e faca."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "comem", ref: "pt-0144" }, { word: "com", base: "com" }, { word: "garfo", ref: "pt-0551" }, { word: "e", ref: "pt-0005" }, { word: "faca", ref: "pt-0550" }]
+  - id: "pt-9254"
+    target: "Esta caixa está cheia de livros."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "caixa", ref: "pt-0554" }, { word: "está", ref: "pt-0122" }, { word: "cheia", ref: "pt-0246" }, { word: "de", base: "de" }, { word: "livros", ref: "pt-0538" }]
+  - id: "pt-9255"
+    target: "Você deve responder essa carta imediatamente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "responder", ref: "pt-1575" }, { word: "essa", ref: "pt-0057" }, { word: "carta", ref: "pt-0544" }, { word: "imediatamente", ref: "pt-0207" }]
+  - id: "pt-9256"
+    target: "Comprei um caderno novo e alguns lápis."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Comprei", ref: "pt-0143" }, { word: "um", base: "um" }, { word: "caderno", ref: "pt-0566" }, { word: "novo", ref: "pt-0235" }, { word: "e", ref: "pt-0005" }, { word: "alguns", ref: "pt-0215" }, { word: "lápis", ref: "pt-0543" }]
+  - id: "pt-9257"
+    target: "Você sabe onde está minha chave?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "sabe", ref: "pt-0129" }, { word: "onde", ref: "pt-0036" }, { word: "está", ref: "pt-0122" }, { word: "minha", ref: "pt-0049" }, { word: "chave", ref: "pt-0539" }]
+  - id: "pt-9258"
+    target: "Esta bolsa custa o preço de dois computadores."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "bolsa", ref: "pt-0545" }, { word: "custa", ref: "pt-1169" }, { word: "o", base: "o" }, { word: "preço", ref: "pt-0437" }, { word: "de", base: "de" }, { word: "dois", ref: "pt-0096" }, { word: "computadores", ref: "pt-0556" }]
+  - id: "pt-9259"
+    target: "Eu poderia ver essas fotos novamente?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "poderia", ref: "pt-0126" }, { word: "ver", ref: "pt-0136" }, { word: "essas", ref: "pt-0057" }, { word: "fotos", ref: "pt-0559" }, { word: "novamente", ref: "pt-0198" }]
+  - id: "pt-9260"
+    target: "Garrafa ou copo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Garrafa", ref: "pt-0547" }, { word: "ou", ref: "pt-0006" }, { word: "copo", ref: "pt-0548" }]
