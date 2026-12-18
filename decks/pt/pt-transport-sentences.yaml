@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-transport-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #423955, #1352127, #4333087, #4667905, #4834348, #4982594, #5894491, #6007539, #10196920, #11735450, #12385972, #12719372; English sentence ids #423431, #251053, #2643474, #12540093, #806839, #35390, #5817694, #5788877, #387011, #60523, #6388057, #2195448"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9213"
+    target: "Um grande navio pede águas profundas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Um", base: "um" }, { word: "grande", ref: "pt-0237" }, { word: "navio", ref: "pt-0459" }, { word: "pede", ref: "pt-0305" }, { word: "águas", ref: "pt-0010" }, { word: "profundas", ref: "pt-1843" }]
+  - id: "pt-9214"
+    target: "Você pode usar minha bicicleta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "usar", ref: "pt-0307" }, { word: "minha", ref: "pt-0049" }, { word: "bicicleta", ref: "pt-0456" }]
+  - id: "pt-9215"
+    target: "Nós temos apenas três bicicletas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "apenas", ref: "pt-0231" }, { word: "três", ref: "pt-0097" }, { word: "bicicletas", ref: "pt-0456" }]
+  - id: "pt-9216"
+    target: "Eu tenho dois aviões."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "dois", ref: "pt-0096" }, { word: "aviões", ref: "pt-0457" }]
+  - id: "pt-9217"
+    target: "Havia duas pontes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Havia", ref: "pt-0130" }, { word: "duas", ref: "pt-0096" }, { word: "pontes", ref: "pt-0461" }]
+  - id: "pt-9218"
+    target: "Você vai de ônibus ou de carro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "vai", ref: "pt-0125" }, { word: "de", base: "de" }, { word: "ônibus", ref: "pt-0454" }, { word: "ou", ref: "pt-0006" }, { word: "carro", ref: "pt-0453" }]
+  - id: "pt-9219"
+    target: "Pode me mostrar seu carro novo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pode", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "mostrar", ref: "pt-1183" }, { word: "seu", ref: "pt-0048" }, { word: "carro", ref: "pt-0453" }, { word: "novo", ref: "pt-0235" }]
+  - id: "pt-9220"
+    target: "Nós temos de ir de táxi."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "de", base: "de" }, { word: "ir", ref: "pt-0125" }, { word: "táxi", ref: "pt-0460" }]
+  - id: "pt-9221"
+    target: "Nós temos três aviões."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "aviões", ref: "pt-0457" }]
+  - id: "pt-9222"
+    target: "Este barco tem seis remos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "barco", ref: "pt-0458" }, { word: "tem", ref: "pt-0123" }, { word: "seis", ref: "pt-0101" }, { word: "remos", ref: "pt-0572" }]
+  - id: "pt-9223"
+    target: "Você vai de ônibus ou de trem?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "vai", ref: "pt-0125" }, { word: "de", base: "de" }, { word: "ônibus", ref: "pt-0454" }, { word: "ou", ref: "pt-0006" }, { word: "trem", ref: "pt-0455" }]
+  - id: "pt-9224"
+    target: "Barcos podem afundar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Barcos", ref: "pt-0458" }, { word: "podem", ref: "pt-0126" }, { word: "afundar", ref: "pt-3046" }]

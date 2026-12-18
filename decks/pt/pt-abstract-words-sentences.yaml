@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-abstract-words-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1571512, #1609088, #3491549, #3782978, #4333068, #4372252, #4808991, #6475768, #6567431, #8405131, #11575975, #12823051; English sentence ids #262238, #273982, #2267218, #1110288, #2643476, #2245890, #2545693, #5515983, #2033421, #8400323, #11575965, #12823053"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9789"
+    target: "Prefiro qualidade a quantidade."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Prefiro", ref: "pt-1579" }, { word: "qualidade", ref: "pt-3177" }, { word: "a", base: "a" }, { word: "quantidade", ref: "pt-3178" }]
+  - id: "pt-9790"
+    target: "Eu usei minha imaginação."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "usei", ref: "pt-0307" }, { word: "minha", ref: "pt-0049" }, { word: "imaginação", ref: "pt-3231" }]
+  - id: "pt-9791"
+    target: "Vou tirar suas medidas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "tirar", ref: "pt-1468" }, { word: "suas", ref: "pt-0048" }, { word: "medidas", ref: "pt-3185" }]
+  - id: "pt-9792"
+    target: "Eu tenho duas condições."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "duas", ref: "pt-0096" }, { word: "condições", ref: "pt-3180" }]
+  - id: "pt-9793"
+    target: "Nós temos três possibilidades."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "possibilidades", ref: "pt-3203" }]
+  - id: "pt-9794"
+    target: "Eu tenho necessidades."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "necessidades", ref: "pt-3205" }]
+  - id: "pt-9795"
+    target: "Nós temos nossas diferenças."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "nossas", ref: "pt-0065" }, { word: "diferenças", ref: "pt-3189" }]
+  - id: "pt-9796"
+    target: "Eu só entendi muito tempo depois."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "só", ref: "pt-0229" }, { word: "entendi", ref: "pt-0314" }, { word: "muito", ref: "pt-0211" }, { word: "tempo", ref: "pt-3208" }, { word: "depois", ref: "pt-0177" }]
+  - id: "pt-9797"
+    target: "Eu só quero dizer boa sorte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "só", ref: "pt-0229" }, { word: "quero", ref: "pt-0128" }, { word: "dizer", ref: "pt-0127" }, { word: "boa", ref: "pt-0008" }, { word: "sorte", ref: "pt-3207" }]
+  - id: "pt-9798"
+    target: "Eu tive algum sucesso fazendo assim."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tive", ref: "pt-0123" }, { word: "algum", ref: "pt-0215" }, { word: "sucesso", ref: "pt-3218" }, { word: "fazendo", ref: "pt-0124" }, { word: "assim", ref: "pt-0173" }]
+  - id: "pt-9799"
+    target: "Você não tem consciência."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "não", ref: "pt-0002" }, { word: "tem", ref: "pt-0123" }, { word: "consciência", ref: "pt-3236" }]
+  - id: "pt-9800"
+    target: "Haja ordem e progresso."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Haja", ref: "pt-0130" }, { word: "ordem", ref: "pt-3192" }, { word: "e", ref: "pt-0005" }, { word: "progresso", ref: "pt-3220" }]

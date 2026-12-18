@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-sports-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #2036074, #2429104, #3428271, #4808988, #5333370, #5555140, #8176907, #8288403, #9016666, #9667585, #10064570, #11878207; English sentence ids #1611180, #1311864, #2732221, #2646244, #1167910, #5193561, #8176787, #8282152, #9016074, #270101, #10064955, #11878154"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9717"
+    target: "Eu vou saltar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vou", ref: "pt-0125" }, { word: "saltar", ref: "pt-2899" }]
+  - id: "pt-9718"
+    target: "Eu nunca joguei golfe."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nunca", ref: "pt-0162" }, { word: "joguei", ref: "pt-0319" }, { word: "golfe", ref: "pt-2890" }]
+  - id: "pt-9719"
+    target: "Eles competem em corridas de esqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "competem", ref: "pt-2893" }, { word: "em", base: "em" }, { word: "corridas", ref: "pt-1397" }, { word: "de", base: "de" }, { word: "esqui", ref: "pt-2889" }]
+  - id: "pt-9720"
+    target: "Nós estávamos jogando rúgbi."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "estávamos", ref: "pt-0122" }, { word: "jogando", ref: "pt-0319" }, { word: "rúgbi", ref: "pt-2891" }]
+  - id: "pt-9721"
+    target: "Eles sempre jogaram tênis aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "sempre", ref: "pt-0168" }, { word: "jogaram", ref: "pt-0319" }, { word: "tênis", ref: "pt-2883" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9722"
+    target: "Eu quero marcar mais gols."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "marcar", base: "marcar" }, { word: "mais", ref: "pt-0158" }, { word: "gols", ref: "pt-2872" }]
+  - id: "pt-9723"
+    target: "Eles empataram o jogo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "empataram", ref: "pt-2895" }, { word: "o", base: "o" }, { word: "jogo", ref: "pt-0561" }]
+  - id: "pt-9724"
+    target: "Eu quero comprar um carro esportivo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "comprar", ref: "pt-0143" }, { word: "um", base: "um" }, { word: "carro", ref: "pt-0453" }, { word: "esportivo", ref: "pt-2903" }]
+  - id: "pt-9725"
+    target: "Para qual time você está torcendo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Para", base: "para" }, { word: "qual", ref: "pt-0038" }, { word: "time", ref: "pt-1446" }, { word: "você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "torcendo", ref: "pt-2902" }]
+  - id: "pt-9726"
+    target: "Cada homem tem seus próprios pontos fortes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cada", ref: "pt-0217" }, { word: "homem", ref: "pt-0091" }, { word: "tem", ref: "pt-0123" }, { word: "seus", ref: "pt-0048" }, { word: "próprios", ref: "pt-1826" }, { word: "pontos", ref: "pt-2881" }, { word: "fortes", ref: "pt-0261" }]
+  - id: "pt-9727"
+    target: "Essa casa tem piscina?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Essa", ref: "pt-0057" }, { word: "casa", ref: "pt-0492" }, { word: "tem", ref: "pt-0123" }, { word: "piscina", ref: "pt-2869" }]
+  - id: "pt-9728"
+    target: "Quem chutou esta bola?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quem", base: "quem" }, { word: "chutou", ref: "pt-2896" }, { word: "esta", ref: "pt-0053" }, { word: "bola", ref: "pt-0560" }]

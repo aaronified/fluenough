@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-everyday-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #912241, #2064173, #2424010, #3389314, #3750435, #3900527, #5456265, #6396958, #7672698, #8700707, #8977510, #9974049; English sentence ids #251113, #2064171, #66719, #37905, #3749313, #3860831, #1895703, #6392869, #1890855, #8594663, #6870068, #9974298"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9058"
+    target: "Quero saber quando minha bagagem vai chegar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quero", ref: "pt-0128" }, { word: "saber", ref: "pt-0129" }, { word: "quando", ref: "pt-0034" }, { word: "minha", ref: "pt-0049" }, { word: "bagagem", ref: "pt-1705" }, { word: "vai", ref: "pt-0125" }, { word: "chegar", ref: "pt-0149" }]
+  - id: "pt-9059"
+    target: "Deve haver algo que possamos fazer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Deve", ref: "pt-0132" }, { word: "haver", ref: "pt-0130" }, { word: "algo", ref: "pt-0063" }, { word: "que", base: "que" }, { word: "possamos", ref: "pt-0126" }, { word: "fazer", ref: "pt-0124" }]
+  - id: "pt-9060"
+    target: "Parece estar ficando difícil conseguir um bom emprego."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Parece", ref: "pt-0142" }, { word: "estar", ref: "pt-0122" }, { word: "ficando", ref: "pt-0131" }, { word: "difícil", ref: "pt-0258" }, { word: "conseguir", ref: "pt-0141" }, { word: "um", base: "um" }, { word: "bom", ref: "pt-0008" }, { word: "emprego", ref: "pt-1867" }]
+  - id: "pt-9061"
+    target: "Achamos difícil decidir qual comprar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Achamos", ref: "pt-0137" }, { word: "difícil", ref: "pt-0258" }, { word: "decidir", ref: "pt-1578" }, { word: "qual", ref: "pt-0038" }, { word: "comprar", ref: "pt-0143" }]
+  - id: "pt-9062"
+    target: "Você deveria dizer o que pensa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deveria", ref: "pt-0132" }, { word: "dizer", ref: "pt-0127" }, { word: "o", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "pensa", ref: "pt-0146" }]
+  - id: "pt-9063"
+    target: "Se você não trabalhar, você não pode comer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Se", base: "se" }, { word: "você", ref: "pt-0004" }, { word: "não", base: "não" }, { word: "trabalhar", ref: "pt-0155" }, { word: "pode", ref: "pt-0126" }, { word: "comer", ref: "pt-0144" }]
+  - id: "pt-9064"
+    target: "Você precisa continuar tentando até conseguir."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "precisa", ref: "pt-0138" }, { word: "continuar", ref: "pt-1592" }, { word: "tentando", ref: "pt-0153" }, { word: "até", ref: "pt-0169" }, { word: "conseguir", ref: "pt-0141" }]
+  - id: "pt-9065"
+    target: "Sentia que algo ruim iria acontecer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sentia", ref: "pt-0151" }, { word: "que", base: "que" }, { word: "algo", ref: "pt-0063" }, { word: "ruim", base: "ruim" }, { word: "iria", ref: "pt-0125" }, { word: "acontecer", ref: "pt-0156" }]
+  - id: "pt-9066"
+    target: "Eu gostaria que você viesse conosco."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "gostaria", ref: "pt-0134" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "viesse", ref: "pt-0139" }, { word: "conosco", base: "conosco" }]
+  - id: "pt-9067"
+    target: "Só precisamos esperar e ver."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Só", ref: "pt-0229" }, { word: "precisamos", ref: "pt-0138" }, { word: "esperar", ref: "pt-0140" }, { word: "e", ref: "pt-0005" }, { word: "ver", ref: "pt-0136" }]
+  - id: "pt-9068"
+    target: "Eu queria poder ter te ajudado mais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "queria", ref: "pt-0128" }, { word: "poder", ref: "pt-0126" }, { word: "ter", ref: "pt-0123" }, { word: "te", ref: "pt-0056" }, { word: "ajudado", ref: "pt-0150" }, { word: "mais", ref: "pt-0158" }]
+  - id: "pt-9069"
+    target: "A criança está aprendendo a falar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "A", base: "a" }, { word: "criança", ref: "pt-0086" }, { word: "está", ref: "pt-0122" }, { word: "aprendendo", ref: "pt-0154" }, { word: "falar", ref: "pt-0135" }]
