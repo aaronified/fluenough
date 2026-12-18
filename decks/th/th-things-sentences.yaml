@@ -1,0 +1,140 @@
+schema: 1
+id: "th-things-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9432"
+    target: "ฉันขายร่ม"
+    reading: "chǎn kǎai rôm"
+    ipa: "tɕʰan˩˩˦ kʰaːj˩˩˦ rom˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ขาย", "ร่ม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669387" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ขาย", "ref": "th-0179" }
+      - { "word": "ร่ม", "ref": "th-0821" }
+  - id: "th-9433"
+    target: "นี่คือปากกา"
+    reading: "nîi kʉʉ bpàak-gaa"
+    ipa: "niː˥˩ kʰɯː˧ paːk̚˨˩.kaː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นี่", "คือ", "ปากกา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1157282" }
+    bases:
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "ปากกา", "ref": "th-0813" }
+  - id: "th-9434"
+    target: "นี้เป็นปากกา"
+    reading: "níi bpen bpàak-gaa"
+    ipa: "niː˦˥ pen˧ paːk̚˨˩.kaː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นี้", "เป็น", "ปากกา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/3257814" }
+    bases:
+      - { "word": "นี้", "ref": "th-0056" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ปากกา", "ref": "th-0813" }
+  - id: "th-9435"
+    target: "มันคือตุ๊กตา"
+    reading: "man kʉʉ dtúk-gà-dtaa"
+    ipa: "man˧ kʰɯː˧ tuk̚˦˥.ka˨˩.taː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มัน", "คือ", "ตุ๊กตา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7766167" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "ตุ๊กตา", "ref": "th-0863" }
+  - id: "th-9436"
+    target: "นั่นคือดินสอ"
+    reading: "nân kʉʉ din-sɔ̌ɔ"
+    ipa: "nan˥˩ kʰɯː˧ din˧.sɔː˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นั่น", "คือ", "ดินสอ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669072" }
+    bases:
+      - { "word": "นั่น", "ref": "th-0054" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "ดินสอ", "ref": "th-0814" }
+  - id: "th-9437"
+    target: "มีหนังสือไหม"
+    reading: "mii nǎng-sʉ̌ʉ mǎi"
+    ipa: "miː˧ naŋ˩˩˦.sɯː˩˩˦ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มี", "หนังสือ", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/9671133" }
+    bases:
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "หนังสือ", "ref": "th-0812" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9438"
+    target: "หนังสือดีไหม"
+    reading: "nǎng-sʉ̌ʉ dii mǎi"
+    ipa: "naŋ˩˩˦.sɯː˩˩˦ diː˧ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["หนังสือ", "ดี", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/9671141" }
+    bases:
+      - { "word": "หนังสือ", "ref": "th-0812" }
+      - { "word": "ดี", "base": "ดี", "reading": "dii" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9439"
+    target: "คุณมีดินสอไหม"
+    reading: "khun mii din-sɔ̌ɔ mǎi"
+    ipa: "kʰun˧ miː˧ din˧.sɔː˩˩˦ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "มี", "ดินสอ", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/718232" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ดินสอ", "ref": "th-0814" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9440"
+    target: "ฉันดูโทรทัศน์"
+    reading: "chǎn duu too-rá-tát"
+    ipa: "tɕʰan˩˩˦ duː˧ tʰoː˧.ra˦˥.tʰat̚˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ดู", "โทรทัศน์"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8681607" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ดู", "ref": "th-0177" }
+      - { "word": "โทรทัศน์", "ref": "th-0818" }
+  - id: "th-9441"
+    target: "หนังสือไม่ใหม่"
+    reading: "nǎng-sʉ̌ʉ mâi mài"
+    ipa: "naŋ˩˩˦.sɯː˩˩˦ maj˥˩ maj˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["หนังสือ", "ไม่", "ใหม่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/3962017" }
+    bases:
+      - { "word": "หนังสือ", "ref": "th-0812" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ใหม่", "base": "ใหม่", "reading": "mài" }
