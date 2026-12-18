@@ -6,7 +6,7 @@
 # olá 222, bom dia 162, boa noite 95, tchau 30, por favor 3350, obrigado 954, muito obrigado 114,
 # desculpe 428, com licença 106, não entendo 277, não falo português 6, fale mais devagar 8,
 # quanto custa 250, onde fica o banheiro 6, socorro 57, qual é o seu nome 23, meu nome é 131,
-# prazer 446, não sei 2405, pode repetir 13, tudo bem 239. Not built: traffic and post (no sourced phrases).
+# prazer 446, não sei 2405, pode repetir 13, tudo bem 239. Not built: post (no sourced phrases). The words are A1 and A2 cards; the traffic and work sheets have words only.
 schema: 1
 id: pt-situations
 name: "Portuguese situations"
@@ -25,53 +25,57 @@ situations:
     icon: "taxi"
     title: { en: "Taxi and directions" }
     phrases: ["pt-0023", "pt-0022", "pt-0015", "pt-0016"]
-    words: ["pt-0460", "pt-0519", "pt-0536", "pt-0444", "pt-0445", "pt-0446", "pt-0321", "pt-0497", "pt-0506", "pt-0437"]
+    words: ["pt-0460", "pt-0519", "pt-0536", "pt-0444", "pt-0445", "pt-0446", "pt-0321", "pt-0497", "pt-0506", "pt-0437", "pt-1686", "pt-1687", "pt-1716", "pt-1708"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Traffic and roads" }
+    words: ["pt-1685", "pt-1686", "pt-1687", "pt-1688", "pt-1689", "pt-1690", "pt-1682", "pt-1683", "pt-1684", "pt-1723", "pt-1725", "pt-0453", "pt-0456", "pt-1698", "pt-0321"]
   - id: "shops"
     icon: "shops"
     title: { en: "Shopping" }
     phrases: ["pt-0023", "pt-0015", "pt-0016"]
-    words: ["pt-0495", "pt-0496", "pt-0523", "pt-0427", "pt-0436", "pt-0437", "pt-0438", "pt-0443", "pt-0256", "pt-0257", "pt-0143"]
+    words: ["pt-0495", "pt-0496", "pt-0523", "pt-0436", "pt-0437", "pt-0256", "pt-0257", "pt-0143", "pt-1169", "pt-1168", "pt-1154", "pt-1011", "pt-1150", "pt-1151", "pt-1164"]
   - id: "eat"
     icon: "eat"
     title: { en: "Eating out" }
     phrases: ["pt-0015", "pt-0016", "pt-0024"]
-    words: ["pt-0505", "pt-0357", "pt-0010", "pt-0377", "pt-0389", "pt-0399", "pt-0393", "pt-0374", "pt-0386", "pt-0375", "pt-0411", "pt-0548", "pt-0305"]
+    words: ["pt-0505", "pt-0357", "pt-0010", "pt-0377", "pt-0389", "pt-0399", "pt-0393", "pt-0374", "pt-0411", "pt-0305", "pt-1261", "pt-1264", "pt-1263", "pt-1265", "pt-1267"]
   - id: "doctor"
     icon: "doctor"
     title: { en: "Doctor" }
     phrases: ["pt-0025"]
-    words: ["pt-0338", "pt-0502", "pt-0340", "pt-0354", "pt-0266", "pt-0462", "pt-0477", "pt-0491", "pt-0481", "pt-0482"]
+    words: ["pt-0338", "pt-0502", "pt-0340", "pt-0354", "pt-0266", "pt-0462", "pt-0477", "pt-0491", "pt-0481", "pt-0482", "pt-1204", "pt-1205", "pt-1208", "pt-1234", "pt-1250"]
   - id: "emergency"
     icon: "emergency"
     title: { en: "Emergency" }
     phrases: ["pt-0025", "pt-0020"]
-    words: ["pt-0341", "pt-0338", "pt-0502", "pt-0340", "pt-0150", "pt-0266", "pt-0482"]
+    words: ["pt-0341", "pt-0338", "pt-0502", "pt-0340", "pt-0150", "pt-0266", "pt-0482", "pt-1320", "pt-1321", "pt-1216", "pt-1208"]
   - id: "hotel"
     icon: "hotel"
     title: { en: "Hotel" }
     phrases: ["pt-0024", "pt-0015", "pt-0016"]
-    words: ["pt-0506", "pt-0582", "pt-0581", "pt-0584", "pt-0539", "pt-0579", "pt-0580", "pt-0546", "pt-0598", "pt-0437"]
+    words: ["pt-0506", "pt-0582", "pt-0581", "pt-0584", "pt-0539", "pt-0579", "pt-0580", "pt-0546", "pt-0598", "pt-0437", "pt-1705", "pt-1026", "pt-1025", "pt-1024"]
   - id: "travel"
     icon: "travel"
     title: { en: "Travel and airport" }
     phrases: ["pt-0023", "pt-0022"]
-    words: ["pt-0497", "pt-0457", "pt-0546", "pt-0460", "pt-0454", "pt-0455", "pt-0459", "pt-0499", "pt-0493", "pt-0125", "pt-0149"]
+    words: ["pt-0497", "pt-0457", "pt-0546", "pt-0460", "pt-0499", "pt-0493", "pt-0125", "pt-0149", "pt-1692", "pt-1705", "pt-1713", "pt-1714", "pt-1712", "pt-1708"]
   - id: "rail"
     icon: "rail"
     title: { en: "Bus and train" }
     phrases: ["pt-0023", "pt-0024"]
-    words: ["pt-0454", "pt-0455", "pt-0125", "pt-0149", "pt-0304", "pt-0140", "pt-0283", "pt-0034", "pt-0036", "pt-0037"]
+    words: ["pt-0454", "pt-0455", "pt-0125", "pt-0149", "pt-0304", "pt-0140", "pt-0283", "pt-0034", "pt-0036", "pt-1699", "pt-1692", "pt-1702", "pt-1715", "pt-1713", "pt-1714"]
   - id: "school"
     icon: "school"
     title: { en: "School" }
     phrases: ["pt-0020", "pt-0030"]
-    words: ["pt-0494", "pt-0337", "pt-0343", "pt-0342", "pt-0538", "pt-0566", "pt-0542", "pt-0507", "pt-0302", "pt-0154", "pt-0310", "pt-0157"]
+    words: ["pt-0494", "pt-0337", "pt-0343", "pt-0342", "pt-0538", "pt-0566", "pt-0542", "pt-0507", "pt-0302", "pt-0154", "pt-0310", "pt-0157", "pt-1333", "pt-1349", "pt-1368", "pt-1369"]
   - id: "work"
     icon: "work"
     title: { en: "Work" }
-    words: ["pt-0504", "pt-0155", "pt-0346", "pt-0344", "pt-0436", "pt-0441", "pt-0556", "pt-0540", "pt-0337", "pt-0338"]
+    words: ["pt-0504", "pt-0155", "pt-0346", "pt-0441", "pt-0556", "pt-0540", "pt-1867", "pt-1869", "pt-1878", "pt-1887", "pt-1889", "pt-1894"]
   - id: "bank"
     icon: "bank"
     title: { en: "Bank and money" }
     phrases: ["pt-0023"]
-    words: ["pt-0500", "pt-0436", "pt-0438", "pt-0439", "pt-0440", "pt-0437", "pt-0441", "pt-0442", "pt-0443"]
+    words: ["pt-0500", "pt-0436", "pt-0438", "pt-0439", "pt-0440", "pt-0437", "pt-0441", "pt-0442", "pt-0443", "pt-1154", "pt-1157", "pt-1158"]
