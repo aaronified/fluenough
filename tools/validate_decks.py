@@ -1358,6 +1358,7 @@ MEANING_ALL_REQUIRED = frozenset({
     "vi-12038",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
     "vi-12053",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
     "vi-12069",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-11827",   # Tatoeba pair: both sentences belong to the translation
 })
 _MEANING_BRACKETS = re.compile(r"\([^)]*\)|\[[^\]]*\]")
 # Abbreviations whose full stop is not a sentence end.
