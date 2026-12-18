@@ -1,0 +1,130 @@
+# Sources read: 17 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-animals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #11037793, #13638178, #13666199, #13582193, #13883040, #13896805, #14039267, #13599324, #13400347, #13341834, #13341833, #2507752, #13341102, #13598312, #8947124, #13334098, #13769876; English sentence ids #10016579, #2960898, #5313560, #13581935, #13882718, #259880, #14038069, #4684541, #13152327, #10510387, #10549854, #2507643, #3555587, #8499285, #6873254, #6824170, #395208; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "animals"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8286"
+    target: "Chim có thể bay."
+    ipa: "t͡ɕim˧˧ kɔ˧˦ tʰe˧˩ ʔɓaj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chim", ref: "vi-1094" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "bay", ref: "vi-0510" }]
+  - id: "vi-8287"
+    target: "Tôi yêu động vật."
+    ipa: "toi˧˧ ʔiəw˧˧ ʔɗəwŋ͡m˧˨ʔ vət̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "yêu", ref: "vi-0172" }, { word: "động", base: "động" }, { word: "vật", base: "vật" }]
+  - id: "vi-8288"
+    target: "Tôi không có ngựa."
+    ipa: "toi˧˧ xəwŋ˧˧ kɔ˧˦ ŋɨə˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "ngựa", ref: "vi-1084" }]
+  - id: "vi-8289"
+    target: "Chim thích hoa quả."
+    ipa: "t͡ɕim˧˧ tʰïk̟̚˧˦ hwaː˧˧ kwaː˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chim", ref: "vi-1094" }, { word: "thích", ref: "vi-0171" }, { word: "hoa", base: "hoa" }, { word: "quả", base: "quả" }]
+  - id: "vi-8290"
+    target: "Đừng ăn động vật!"
+    ipa: "ʔɗɨŋ˨˩ ʔan˧˧ ʔɗəwŋ͡m˧˨ʔ vət̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "ăn", ref: "vi-0161" }, { word: "động", base: "động" }, { word: "vật", base: "vật" }]
+  - id: "vi-8291"
+    target: "Tôi không có mèo."
+    ipa: "toi˧˧ xəwŋ˧˧ kɔ˧˦ mɛw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "mèo", ref: "vi-1078" }]
+  - id: "vi-8292"
+    target: "Tôi yêu động vật rất nhiều."
+    ipa: "toi˧˧ ʔiəw˧˧ ʔɗəwŋ͡m˧˨ʔ vət̚˧˨ʔ zət̚˧˦ ɲiəw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "yêu", ref: "vi-0172" }, { word: "động", base: "động" }, { word: "vật", base: "vật" }, { word: "rất", ref: "vi-0214" }, { word: "nhiều", ref: "vi-0251" }]
+  - id: "vi-8293"
+    target: "Hà mã thích nước."
+    ipa: "haː˨˩ maː˦ˀ˥ tʰïk̟̚˧˦ nɨək˧˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hà", base: "hà" }, { word: "mã", base: "mã" }, { word: "thích", ref: "vi-0171" }, { word: "nước", ref: "vi-0010" }]
+  - id: "vi-8294"
+    target: "Có những người ăn thịt mèo."
+    ipa: "kɔ˧˦ ɲɨŋ˦ˀ˥ ŋɨəj˨˩ ʔan˧˧ tʰit̚˧˨ʔ mɛw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", ref: "vi-0166" }, { word: "những", ref: "vi-0064" }, { word: "người", ref: "vi-0075" }, { word: "ăn", ref: "vi-0161" }, { word: "thịt", ref: "vi-0656" }, { word: "mèo", ref: "vi-1078" }]
+  - id: "vi-8295"
+    target: "Tôi thích chim."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ t͡ɕim˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "chim", ref: "vi-1094" }]
+  - id: "vi-8296"
+    target: "Tôi thích khỉ."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ xi˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "khỉ", ref: "vi-1091" }]
+  - id: "vi-8297"
+    target: "Chó đâu rồi?"
+    ipa: "t͡ɕɔ˧˦ ʔɗəw˧˧ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chó", ref: "vi-1077" }, { word: "đâu", ref: "vi-0035" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8298"
+    target: "Muỗi thích tôi."
+    ipa: "muəj˦ˀ˥ tʰïk̟̚˧˦ toi˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Muỗi", ref: "vi-1100" }, { word: "thích", ref: "vi-0171" }, { word: "tôi", ref: "vi-0003" }]
+  - id: "vi-8299"
+    target: "Voi ăn cỏ."
+    ipa: "vɔj˧˧ ʔan˧˧ kɔ˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Voi", ref: "vi-1087" }, { word: "ăn", ref: "vi-0161" }, { word: "cỏ", ref: "vi-0960" }]
+  - id: "vi-8300"
+    target: "Tôi sợ gấu."
+    ipa: "toi˧˧ səː˧˨ʔ ɣəw˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sợ", ref: "vi-0359" }, { word: "gấu", ref: "vi-1092" }]
+  - id: "vi-8301"
+    target: "Khỉ thích chuối."
+    ipa: "xi˧˩ tʰïk̟̚˧˦ t͡ɕuəj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Khỉ", ref: "vi-1091" }, { word: "thích", ref: "vi-0171" }, { word: "chuối", ref: "vi-0687" }]
+  - id: "vi-8302"
+    target: "Hươu cao cổ có cái cổ dài."
+    ipa: "hiəw˧˧ kaːw˧˧ ko˧˩ kɔ˧˦ kaːj˧˦ ko˧˩ zaːj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hươu", base: "hươu" }, { word: "cao", base: "cao" }, { word: "cổ", base: "cổ" }, { word: "có", ref: "vi-0166" }, { word: "cái", ref: "vi-0931" }, { word: "dài", ref: "vi-0316" }]

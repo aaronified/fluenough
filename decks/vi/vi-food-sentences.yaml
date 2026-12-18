@@ -1,0 +1,186 @@
+# Sources read: 25 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-food-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13341864, #13340269, #13859156, #13769932, #4786301, #13726795, #9006329, #13342809, #8957771, #13881419, #13271033, #490770, #11395184, #10267727, #13341163, #13344052, #13344053, #13598602, #13642914, #13333874, #13339818, #13437725, #13437772, #13598600, #13628470; English sentence ids #9870709, #8933564, #13858679, #6119720, #3826038, #1609265, #33536, #1840564, #7046386, #13879669, #8336311, #402802, #11395183, #10259108, #12630729, #9464070, #9464070, #5828948, #13642583, #6586603, #11885834, #9192645, #9268154, #5839914, #11892177; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "food"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8173"
+    target: "Chúng tôi bán trái cây."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɓaːn˧˦ t͡ɕaːj˧˦ kəj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "bán", ref: "vi-0186" }, { word: "trái", base: "trái" }, { word: "cây", base: "cây" }]
+  - id: "vi-8174"
+    target: "Tôi đã mua bánh mì."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ muə˧˧ ʔɓajŋ̟˧˦ mi˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "mua", ref: "vi-0185" }, { word: "bánh", base: "bánh" }, { word: "mì", base: "mì" }]
+  - id: "vi-8175"
+    target: "Tôi thích đồ ăn nhanh."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ʔɗo˨˩ ʔan˧˧ ɲajŋ̟˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "đồ", base: "đồ" }, { word: "ăn", base: "ăn" }, { word: "nhanh", ref: "vi-0240" }]
+  - id: "vi-8176"
+    target: "Tôi thích cà phê nóng."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ kaː˨˩ fe˧˧ nawŋ͡m˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "cà", base: "cà" }, { word: "phê", base: "phê" }, { word: "nóng", ref: "vi-0322" }]
+  - id: "vi-8177"
+    target: "Tôi không ăn bánh mì."
+    ipa: "toi˧˧ xəwŋ˧˧ ʔan˧˧ ʔɓajŋ̟˧˦ mi˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "ăn", ref: "vi-0161" }, { word: "bánh", base: "bánh" }, { word: "mì", base: "mì" }]
+  - id: "vi-8178"
+    target: "Tôi không uống rượu vang."
+    ipa: "toi˧˧ xəwŋ˧˧ ʔuəŋ˧˦ ziəw˧˨ʔ vaːŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "uống", ref: "vi-0162" }, { word: "rượu", base: "rượu" }, { word: "vang", base: "vang" }]
+  - id: "vi-8179"
+    target: "Tôi không thích cà phê."
+    ipa: "toi˧˧ xəwŋ˧˧ tʰïk̟̚˧˦ kaː˨˩ fe˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "thích", ref: "vi-0171" }, { word: "cà", base: "cà" }, { word: "phê", base: "phê" }]
+  - id: "vi-8180"
+    target: "Hôm qua tôi ăn cá."
+    ipa: "hom˧˧ kwaː˧˧ toi˧˧ ʔan˧˧ kaː˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hôm", base: "hôm" }, { word: "qua", base: "qua" }, { word: "tôi", ref: "vi-0003" }, { word: "ăn", ref: "vi-0161" }, { word: "cá", ref: "vi-0657" }]
+  - id: "vi-8181"
+    target: "Tôi cũng đã ăn kem."
+    ipa: "toi˧˧ kʊwŋ͡m˦ˀ˥ ʔɗaː˦ˀ˥ ʔan˧˧ kɛm˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cũng", ref: "vi-0217" }, { word: "đã", ref: "vi-0218" }, { word: "ăn", ref: "vi-0161" }, { word: "kem", ref: "vi-0681" }]
+  - id: "vi-8182"
+    target: "Dâu tây là hoa quả."
+    ipa: "zəw˧˧ təj˧˧ laː˨˩ hwaː˧˧ kwaː˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dâu", base: "dâu" }, { word: "tây", base: "tây" }, { word: "là", ref: "vi-0167" }, { word: "hoa", base: "hoa" }, { word: "quả", base: "quả" }]
+  - id: "vi-8183"
+    target: "Không có đủ thức ăn."
+    ipa: "xəwŋ˧˧ kɔ˧˦ ʔɗu˧˩ tʰɨk̚˧˦ ʔan˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "đủ", ref: "vi-0288" }, { word: "thức", base: "thức" }, { word: "ăn", base: "ăn" }]
+  - id: "vi-8184"
+    target: "Tôi thích ăn dưa hấu."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ʔan˧˧ zɨə˧˧ həw˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "ăn", ref: "vi-0161" }, { word: "dưa", base: "dưa" }, { word: "hấu", base: "hấu" }]
+  - id: "vi-8185"
+    target: "Tôi thích ăn súp nấm."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ʔan˧˧ sup̚˧˦ nəm˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "ăn", ref: "vi-0161" }, { word: "súp", ref: "vi-0700" }, { word: "nấm", ref: "vi-0733" }]
+  - id: "vi-8186"
+    target: "Tôi muốn đi ăn kem."
+    ipa: "toi˧˧ muən˧˦ ʔɗi˧˧ ʔan˧˧ kɛm˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "muốn", ref: "vi-0169" }, { word: "đi", ref: "vi-0163" }, { word: "ăn", ref: "vi-0161" }, { word: "kem", ref: "vi-0681" }]
+  - id: "vi-8187"
+    target: "Tôi thích thức ăn."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ tʰɨk̚˧˦ ʔan˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "thức", base: "thức" }, { word: "ăn", base: "ăn" }]
+  - id: "vi-8188"
+    target: "Chúng tôi ăn thịt."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔan˧˧ tʰit̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "ăn", ref: "vi-0161" }, { word: "thịt", ref: "vi-0656" }]
+  - id: "vi-8189"
+    target: "Chúng ta ăn thịt."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔan˧˧ tʰit̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "ăn", ref: "vi-0161" }, { word: "thịt", ref: "vi-0656" }]
+  - id: "vi-8190"
+    target: "Tôi thích rượu vang."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ziəw˧˨ʔ vaːŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "rượu", base: "rượu" }, { word: "vang", base: "vang" }]
+  - id: "vi-8191"
+    target: "Tôi thích đồ ăn."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ʔɗo˨˩ ʔan˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "đồ", base: "đồ" }, { word: "ăn", base: "ăn" }]
+  - id: "vi-8192"
+    target: "Đồ ăn đến rồi."
+    ipa: "ʔɗo˨˩ ʔan˧˧ ʔɗen˧˦ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đồ", base: "đồ" }, { word: "ăn", base: "ăn" }, { word: "đến", ref: "vi-0164" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8193"
+    target: "Tôi muốn nước ép."
+    ipa: "toi˧˧ muən˧˦ nɨək̚˧˦ ʔɛp̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "muốn", ref: "vi-0169" }, { word: "nước", base: "nước" }, { word: "ép", base: "ép" }]
+  - id: "vi-8194"
+    target: "Chúng tôi thích sữa."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ tʰïk̟̚˧˦ sɨə˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "thích", ref: "vi-0171" }, { word: "sữa", ref: "vi-0674" }]
+  - id: "vi-8195"
+    target: "Chúng tôi thích bia."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ tʰïk̟̚˧˦ ʔɓiə˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "thích", ref: "vi-0171" }, { word: "bia", ref: "vi-0678" }]
+  - id: "vi-8196"
+    target: "Tôi uống rượu vang."
+    ipa: "toi˧˧ ʔuəŋ˧˦ ziəw˧˨ʔ vaːŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "uống", ref: "vi-0162" }, { word: "rượu", base: "rượu" }, { word: "vang", base: "vang" }]
+  - id: "vi-8197"
+    target: "Tôi cần bột mì."
+    ipa: "toi˧˧ kən˨˩ ʔɓot̚˧˨ʔ mi˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cần", ref: "vi-0170" }, { word: "bột", ref: "vi-0725" }, { word: "mì", ref: "vi-0654" }]

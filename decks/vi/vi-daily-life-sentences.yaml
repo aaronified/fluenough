@@ -1,0 +1,53 @@
+# Sources read: 6 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-daily-life-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #9071629, #11267966, #9374913, #14034966, #13769775, #8958217; English sentence ids #2387712, #2544650, #1891192, #13976259, #255656, #8939501; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "daily-life"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8303"
+    target: "Tôi cần phải nghỉ ngơi."
+    ipa: "toi˧˧ kən˨˩ faːj˧˩ ŋi˧˩ ŋəːj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cần", ref: "vi-0170" }, { word: "phải", ref: "vi-0273" }, { word: "nghỉ", base: "nghỉ" }, { word: "ngơi", base: "ngơi" }]
+  - id: "vi-8304"
+    target: "Tôi đang nghỉ ăn trưa."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ ŋi˧˩ ʔan˧˧ t͡ɕɨə˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "nghỉ", ref: "vi-0543" }, { word: "ăn", base: "ăn" }, { word: "trưa", base: "trưa" }]
+  - id: "vi-8305"
+    target: "Tôi vừa ăn sáng xong."
+    ipa: "toi˧˧ vɨə˨˩ ʔan˧˧ saːŋ˧˦ sawŋ͡m˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "vừa", ref: "vi-0221" }, { word: "ăn", base: "ăn" }, { word: "sáng", base: "sáng" }, { word: "xong", ref: "vi-0244" }]
+  - id: "vi-8306"
+    target: "Tôi cũng nghỉ ngơi."
+    ipa: "toi˧˧ kʊwŋ͡m˦ˀ˥ ŋi˧˩ ŋəːj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cũng", ref: "vi-0217" }, { word: "nghỉ", base: "nghỉ" }, { word: "ngơi", base: "ngơi" }]
+  - id: "vi-8307"
+    target: "Tôi chưa ăn sáng."
+    ipa: "toi˧˧ t͡ɕɨə˧˧ ʔan˧˧ saːŋ˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "chưa", ref: "vi-0225" }, { word: "ăn", base: "ăn" }, { word: "sáng", base: "sáng" }]
+  - id: "vi-8308"
+    target: "Tôi thường không có thời gian ăn trưa."
+    ipa: "toi˧˧ tʰɨəŋ˨˩ xəwŋ˧˧ kɔ˧˦ tʰəːj˨˩ zaːn˧˧ ʔan˧˧ t͡ɕɨə˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thường", ref: "vi-0231" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "thời", base: "thời" }, { word: "gian", base: "gian" }, { word: "ăn", base: "ăn" }, { word: "trưa", base: "trưa" }]

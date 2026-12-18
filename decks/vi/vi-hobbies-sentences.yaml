@@ -1,0 +1,81 @@
+# Sources read: 10 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-hobbies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13666108, #13249747, #13510608, #13341173, #13338413, #13598592, #13642908, #13333916, #13859181, #10257824; English sentence ids #6547700, #5902895, #6790864, #12294742, #2111363, #5851859, #2427878, #5828674, #13857689, #4208065; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "hobbies"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8349"
+    target: "Bạn cần một sở thích."
+    ipa: "ɓan˨˩ kən˨˩ mot˨˩ səː˧˩ tʰïk̟̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "cần", ref: "vi-0170" }, { word: "một", ref: "vi-0009" }, { word: "sở", base: "sở" }, { word: "thích", base: "thích" }]
+  - id: "vi-8350"
+    target: "Tôi cũng chơi cờ vua."
+    ipa: "toi˧˧ kʊwŋ͡m˦ˀ˥ t͡ɕəːj˧˧ kəː˨˩ vuə˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cũng", ref: "vi-0217" }, { word: "chơi", ref: "vi-0515" }, { word: "cờ", base: "cờ" }, { word: "vua", base: "vua" }]
+  - id: "vi-8351"
+    target: "Chúng tôi đi dạo."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗi˧˧ zaːw˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đi", base: "đi" }, { word: "dạo", base: "dạo" }]
+  - id: "vi-8352"
+    target: "Chúng ta là vua."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ laː˨˩ vuə˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "là", ref: "vi-0167" }, { word: "vua", ref: "vi-3256" }]
+  - id: "vi-8353"
+    target: "Họ đã thư giãn."
+    ipa: "hɔ˧˨ʔ ʔɗaː˦ˀ˥ tʰɨ˧˧ zaːn˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "đã", ref: "vi-0218" }, { word: "thư", base: "thư" }, { word: "giãn", base: "giãn" }]
+  - id: "vi-8354"
+    target: "Tôi thích viết lách."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ viət̚˧˦ lajk̟̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "viết", base: "viết" }, { word: "lách", base: "lách" }]
+  - id: "vi-8355"
+    target: "Tôi thích làm vườn."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ laːm˨˩ vɨən˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "làm", base: "làm" }, { word: "vườn", base: "vườn" }]
+  - id: "vi-8356"
+    target: "Tôi thư giãn."
+    ipa: "toi˧˧ tʰɨ˧˧ zaːn˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thư", base: "thư" }, { word: "giãn", base: "giãn" }]
+  - id: "vi-8357"
+    target: "Tôi đã quyết định sưu tầm tem."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ kwiət̚˧˦ ʔɗïŋ˧˨ʔ siw˧˧ təm˨˩ tɛm˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "quyết", base: "quyết" }, { word: "định", base: "định" }, { word: "sưu", base: "sưu" }, { word: "tầm", base: "tầm" }, { word: "tem", ref: "vi-3213" }]
+  - id: "vi-8358"
+    target: "Bạn biết chơi bao nhiêu nhạc cụ?"
+    ipa: "ɓan˨˩ ʔɓiət̚˧˦ t͡ɕəːj˧˧ ʔɓaːw˧˧ ɲiəw˧˧ ɲaːk̚˧˨ʔ ku˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "biết", ref: "vi-0173" }, { word: "chơi", ref: "vi-0515" }, { word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }, { word: "nhạc", base: "nhạc" }, { word: "cụ", base: "cụ" }]

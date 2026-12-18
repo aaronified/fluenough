@@ -1,0 +1,60 @@
+# Sources read: 7 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-weather-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13379301, #13341083, #9741685, #11276057, #13896355, #11362871, #11325028; English sentence ids #2243662, #3818513, #1052358, #11276056, #2701432, #11362870, #11325027; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "weather"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8309"
+    target: "Họ đang dự báo mưa."
+    ipa: "hɔ˧˨ʔ ʔɗaːŋ˧˧ zɨ˧˨ʔ ʔɓaːw˧˦ mɨə˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "đang", ref: "vi-0219" }, { word: "dự", base: "dự" }, { word: "báo", base: "báo" }, { word: "mưa", ref: "vi-0966" }]
+  - id: "vi-8310"
+    target: "Tôi thích mùa đông."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ muə˨˩ ʔɗəwŋ͡m˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "mùa", base: "mùa" }, { word: "đông", base: "đông" }]
+  - id: "vi-8311"
+    target: "Mùa đông đang đến."
+    ipa: "muə˨˩ ʔɗəwŋ͡m˧˧ ʔɗaːŋ˧˧ ʔɗen˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mùa", base: "mùa" }, { word: "đông", base: "đông" }, { word: "đang", ref: "vi-0219" }, { word: "đến", ref: "vi-0164" }]
+  - id: "vi-8312"
+    target: "Có nhiều hoa vào mùa xuân."
+    ipa: "kɔ˧˦ ɲiəw˨˩ hwaː˧˧ vaːw˨˩ muə˨˩ swən˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", ref: "vi-0166" }, { word: "nhiều", ref: "vi-0251" }, { word: "hoa", ref: "vi-0958" }, { word: "vào", ref: "vi-0205" }, { word: "mùa", base: "mùa" }, { word: "xuân", base: "xuân" }]
+  - id: "vi-8313"
+    target: "Thời tiết xấu."
+    ipa: "tʰəːj˨˩ tiət̚˧˦ səw˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Thời", base: "thời" }, { word: "tiết", base: "tiết" }, { word: "xấu", ref: "vi-0311" }]
+  - id: "vi-8314"
+    target: "Mùa đông là một mùa lạnh giá."
+    ipa: "muə˨˩ ʔɗəwŋ͡m˧˧ laː˨˩ mot˨˩ muə˨˩ lajŋ̟˧˨ʔ zaː˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mùa", base: "mùa" }, { word: "đông", base: "đông" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "lạnh", base: "lạnh" }, { word: "giá", base: "giá" }]
+  - id: "vi-8315"
+    target: "Thời tiết rất khô vì không có mưa."
+    ipa: "tʰəːj˨˩ tiət̚˧˦ zət̚˧˦ xo˧˧ vi˨˩ xəwŋ˧˧ kɔ˧˦ mɨə˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Thời", base: "thời" }, { word: "tiết", base: "tiết" }, { word: "rất", ref: "vi-0214" }, { word: "khô", ref: "vi-0388" }, { word: "vì", ref: "vi-0257" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "mưa", ref: "vi-0966" }]
