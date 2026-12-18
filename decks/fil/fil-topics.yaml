@@ -1,0 +1,233 @@
+# Topics a learner of Filipino would search for: what each one is, and the decks that teach it (wiki/Plan-Deck-Kinds-And-Topics.md, D6). A topic holds no card text of its own; it names the decks that already teach it.
+# The language has no situations file on decks-live yet, so no topic names a situation sheet; add the `situations` lists when fil-situations lands.
+schema: 1
+kind: "topics"
+id: "fil-topics"
+language: "fil"
+license: "CC-BY-SA-4.0"
+topics:
+  - id: "fil-sound-differences"
+    name: { en: "Stress and glottal stop" }
+    summary: { en: "Pairs of words spelled alike but pronounced differently, with the pronunciations and glosses of separate Wiktionary entries." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["fil-grammar-sound-differences"]
+    grammar: ["sound-differences"]
+  - id: "fil-markers"
+    name: { en: "Case markers: ang, ng, sa" }
+    summary: { en: "The small words that mark the role of a noun in a sentence, with each marker's Wiktionary pronunciation, gloss and example, and sentences from Tatoeba." }
+    term: { text: "ang" }
+    kind: "grammar"
+    level: "A1"
+    decks: ["fil-grammar-ang-ng-sa-markers", "fil-grammar-ang-ng-sa-markers-sentences"]
+    grammar: ["ang-ng-sa-markers"]
+    topics: ["fil-focus-system", "fil-word-order"]
+  - id: "fil-word-order"
+    name: { en: "Word order and little particles" }
+    summary: { en: "The order of the parts of a Filipino sentence and the short particles that sit in it, as Wiktionary entries and Tatoeba sentences show them." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["fil-grammar-word-order", "fil-grammar-word-order-sentences"]
+    grammar: ["word-order"]
+    topics: ["fil-markers", "fil-negation"]
+  - id: "fil-negation"
+    name: { en: "Saying no" }
+    summary: { en: "The words that negate a sentence, such as hindi and wala, each with its Wiktionary gloss and example, and sentences from Tatoeba." }
+    term: { text: "hindi" }
+    kind: "grammar"
+    level: "A1"
+    decks: ["fil-grammar-negation", "fil-grammar-negation-sentences"]
+    grammar: ["negation"]
+    topics: ["fil-word-order", "fil-commands"]
+  - id: "fil-focus-system"
+    name: { en: "Focus: who or what the verb is about" }
+    summary: { en: "The focus affixes of a verb, with Wiktionary's gloss and example for each, and Tatoeba sentences whose verb forms Wiktionary tags objective, directional, locative or benefactive." }
+    kind: "grammar"
+    level: "A2"
+    decks: ["fil-grammar-focus-system", "fil-grammar-focus-system-sentences"]
+    grammar: ["focus-system"]
+    topics: ["fil-markers", "fil-aspect-affixes"]
+  - id: "fil-aspect-affixes"
+    name: { en: "Aspect: complete, progressive, contemplative" }
+    summary: { en: "The three forms of a verb as Wiktionary lists them in each entry's head line, for 40 verbs of the course, with Tatoeba sentences." }
+    kind: "grammar"
+    level: "A2"
+    decks: ["fil-grammar-aspect-affixes", "fil-grammar-aspect-affixes-sentences"]
+    grammar: ["aspect-affixes"]
+    topics: ["fil-focus-system", "fil-verbs-everyday"]
+  - id: "fil-linkers"
+    name: { en: "Linking words and joiners" }
+    summary: { en: "The words that join words and clauses, each with its Wiktionary gloss and example, and sentences from Tatoeba." }
+    kind: "grammar"
+    level: "A2"
+    decks: ["fil-grammar-linkers", "fil-grammar-linkers-sentences"]
+    grammar: ["linkers"]
+    topics: ["fil-subordinate-clauses"]
+  - id: "fil-commands"
+    name: { en: "Commands and polite requests" }
+    summary: { en: "The words and forms used to tell or ask someone to do something, with Wiktionary glosses and examples and sentences from Tatoeba." }
+    kind: "grammar"
+    level: "A2"
+    decks: ["fil-grammar-imperative", "fil-grammar-imperative-sentences"]
+    grammar: ["imperative"]
+    topics: ["fil-negation", "fil-verbs-everyday"]
+  - id: "fil-comparison"
+    name: { en: "Comparing" }
+    summary: { en: "The words that compare two things, such as kaysa, each with its Wiktionary gloss and example, and sentences from Tatoeba." }
+    term: { text: "kaysa" }
+    kind: "grammar"
+    level: "A2"
+    decks: ["fil-grammar-comparison", "fil-grammar-comparison-sentences"]
+    grammar: ["comparison"]
+    topics: ["fil-describing"]
+  - id: "fil-loanwords"
+    name: { en: "Loanwords: English and Spanish in Filipino" }
+    summary: { en: "37 course words whose Wiktionary etymology says they are borrowed from English or Spanish, each with a Tatoeba sentence. It teaches loanwords, not mixing English and Filipino in one sentence." }
+    kind: "grammar"
+    level: "B1"
+    decks: ["fil-grammar-code-switching", "fil-grammar-code-switching-sentences"]
+    grammar: ["code-switching"]
+  - id: "fil-subordinate-clauses"
+    name: { en: "Because, if, when" }
+    summary: { en: "The words that begin a clause of reason, condition or time, such as dahil, each with its Wiktionary gloss and example, and sentences from Tatoeba." }
+    term: { text: "dahil" }
+    kind: "grammar"
+    level: "B1"
+    decks: ["fil-grammar-subordinate-clauses", "fil-grammar-subordinate-clauses-sentences"]
+    grammar: ["subordinate-clauses"]
+    topics: ["fil-linkers", "fil-reported-speech"]
+  - id: "fil-reported-speech"
+    name: { en: "Saying what others said" }
+    summary: { en: "The words used to report what someone said, such as sabi, each with its Wiktionary gloss and example, and sentences from Tatoeba." }
+    term: { text: "sabi" }
+    kind: "grammar"
+    level: "B1"
+    decks: ["fil-grammar-reported-speech", "fil-grammar-reported-speech-sentences"]
+    grammar: ["reported-speech"]
+    topics: ["fil-subordinate-clauses"]
+  - id: "fil-verbs-everyday"
+    name: { en: "Everyday verbs" }
+    summary: { en: "Common action verbs, such as to eat, to drink, to sleep, to go, to wait and to ask, as Wiktionary glosses them." }
+    kind: "verbs"
+    level: "A1"
+    decks: ["fil-everyday-verbs", "fil-more-verbs"]
+    topics: ["fil-aspect-affixes", "fil-verbs-more"]
+  - id: "fil-verbs-more"
+    name: { en: "More daily actions" }
+    summary: { en: "A further set of verbs for daily actions and happenings, as Wiktionary glosses them." }
+    kind: "verbs"
+    level: "A2"
+    decks: ["fil-verbs-3"]
+    topics: ["fil-verbs-everyday", "fil-verbs-story"]
+  - id: "fil-verbs-story"
+    name: { en: "Story actions" }
+    summary: { en: "Verbs that turn up in stories and narration, as Wiktionary glosses them." }
+    kind: "verbs"
+    level: "B1"
+    decks: ["fil-verbs-4"]
+    topics: ["fil-verbs-more"]
+  - id: "fil-first-phrases"
+    name: { en: "First phrases and first words" }
+    summary: { en: "Twenty-one things to say from the first day, and the small words that answer, link and begin a sentence." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-phrasebook", "fil-first-words"]
+  - id: "fil-pronouns-questions"
+    name: { en: "Pronouns and question words" }
+    summary: { en: "Words for I, you, he, we and they, in their different forms, and the words for what, who, where, when, why and how." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-pronouns", "fil-questions"]
+    topics: ["fil-markers"]
+  - id: "fil-numbers"
+    name: { en: "Numbers" }
+    summary: { en: "Numbers from 1 to 20 with the first few ordinals, and the tens, hundreds, thousands and millions." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-numbers-1-20", "fil-numbers-big"]
+  - id: "fil-family-kinship"
+    name: { en: "Family and relationships" }
+    summary: { en: "Words for family members and relatives, and for neighbours, friends and other relationships." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-family", "fil-relationships"]
+  - id: "fil-food-cooking"
+    name: { en: "Food, shopping and cooking" }
+    summary: { en: "Words for food and drink, groceries, the market, eating out and cooking." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-food", "fil-groceries", "fil-market", "fil-eating-out", "fil-cooking"]
+  - id: "fil-describing"
+    name: { en: "Describing things and people" }
+    summary: { en: "Adjectives for describing things, how someone looks and how someone feels." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-describing", "fil-adjectives-2", "fil-appearance", "fil-feelings"]
+    topics: ["fil-comparison"]
+  - id: "fil-body-health"
+    name: { en: "Body, illness and health" }
+    summary: { en: "Words for the parts of the body, being ill, and health." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-body", "fil-illness", "fil-health"]
+  - id: "fil-getting-around"
+    name: { en: "Getting around and travel" }
+    summary: { en: "Words for where things are, directions, transport and journeys." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-location", "fil-directions", "fil-transport", "fil-journey", "fil-travel"]
+  - id: "fil-work-school"
+    name: { en: "Work, school and careers" }
+    summary: { en: "Words for work, the workplace, careers and school." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-work", "fil-workplace", "fil-careers", "fil-school"]
+  - id: "fil-festivals-weddings"
+    name: { en: "Festivals, celebrations and weddings" }
+    summary: { en: "Words for festivals and celebrations, and for weddings: the invitation, the rites and the guests." }
+    kind: "words"
+    level: "A2"
+    decks: ["fil-festivals", "fil-weddings"]
+  - id: "fil-time-calendar"
+    name: { en: "Time and the calendar" }
+    summary: { en: "Words for telling the time, the days and months, and the weather." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-time", "fil-calendar", "fil-weather"]
+  - id: "fil-home-things"
+    name: { en: "Home, things and clothes" }
+    summary: { en: "Words for the home, everyday objects, clothes and housing." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-home", "fil-things", "fil-clothes", "fil-housing"]
+  - id: "fil-nature-animals"
+    name: { en: "Nature, animals and the land" }
+    summary: { en: "Words for animals, nature, geography, the environment and agriculture." }
+    kind: "words"
+    level: "A1"
+    decks: ["fil-animals", "fil-nature", "fil-geography", "fil-environment", "fil-agriculture"]
+  - id: "fil-public-life"
+    name: { en: "Public life: news, services, government and law" }
+    summary: { en: "Words for the news, services, government, law and emergencies." }
+    kind: "words"
+    level: "A2"
+    decks: ["fil-news", "fil-services", "fil-government", "fil-law", "fil-emergencies", "fil-help"]
+  - id: "fil-leisure-media"
+    name: { en: "Hobbies, sport, media and technology" }
+    summary: { en: "Words for hobbies, sports, cinema, the arts, the phone, technology and history." }
+    kind: "words"
+    level: "A2"
+    decks: ["fil-hobbies", "fil-sports", "fil-cinema", "fil-arts", "fil-phone", "fil-technology", "fil-history"]
+  - id: "fil-proverbs"
+    name: { en: "Filipino proverbs (salawikain)" }
+    summary: { en: "28 Filipino proverbs with the meaning English Wiktionary gives each." }
+    kind: "other"
+    level: "B1"
+    decks: ["fil-proverbs-1", "fil-proverbs-2"]
+  - id: "fil-folk-tales-writers"
+    name: { en: "Writers, a song and folk tales" }
+    summary: { en: "Lines of Filipino writers and the song Bayan Ko, and folk tales told in 1917 and recorded by Leonard Bloomfield, each quoted from its source with the English that source gives." }
+    kind: "other"
+    level: "B1"
+    decks: ["fil-culture-1", "fil-culture-2", "fil-culture-3", "fil-culture-4"]
+    topics: ["fil-proverbs"]
