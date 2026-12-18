@@ -1,11 +1,11 @@
-# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+# Sources read: 11 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
 schema: 1
 id: "pt-adverbs-sentences"
 part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #719539, #1334873, #1455336, #1552810, #2440278, #2817243, #3805391, #4806076, #8006873, #8210700, #8877721, #9840071; English sentence ids #719429, #1334877, #40575, #1552498, #41471, #2635972, #3735362, #61955, #6667050, #8210696, #5217307, #2952706"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #719539, #1334873, #1455336, #1552810, #2440278, #3805391, #4806076, #8006873, #8210700, #8877721, #9840071; English sentence ids #719429, #1334877, #40575, #1552498, #41471, #3735362, #61955, #6667050, #8210696, #5217307, #2952706"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9070"
@@ -38,12 +38,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "terei", ref: "pt-0123" }, { word: "que", base: "que" }, { word: "demitir", ref: "pt-1912" }, { word: "você", ref: "pt-0004" }, { word: "se", ref: "pt-0004" }, { word: "chegar", base: "chegar" }, { word: "tarde", ref: "pt-0180" }, { word: "tão", ref: "pt-0166" }, { word: "frequentemente", ref: "pt-0209" }]
-  - id: "pt-9075"
-    target: "Vá embora, eu estava aqui primeiro."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "embora", ref: "pt-0184" }, { word: "eu", ref: "pt-0003" }, { word: "estava", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "primeiro", ref: "pt-0183" }]
   - id: "pt-9076"
     target: "Bem, talvez eu possa ajudar."
     pos: "phrase"
