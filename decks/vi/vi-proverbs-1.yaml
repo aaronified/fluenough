@@ -17,12 +17,11 @@ cards:
     modes: ["recognition", "listening"]
     register: "neutral"
     bases:
-      - { word: "con", ref: "vi-0066" }
       - { word: "trâu", ref: "vi-1083" }
       - { word: "là", ref: "vi-0167" }
       - { word: "đầu", ref: "vi-0810" }
-      - { word: "cơ", base: "cơ" }
-      - { word: "nghiệp", base: "nghiệp" }
+      - { word: "cơ", base: "cơ nghiệp" }
+      - { word: "nghiệp", base: "cơ nghiệp" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"
@@ -62,9 +61,7 @@ cards:
     register: "neutral"
     bases:
       - { word: "gừng", base: "gừng" }
-      - { word: "càng", base: "càng" }
       - { word: "già", ref: "vi-0327" }
-      - { word: "cay", base: "cay" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"
@@ -85,7 +82,6 @@ cards:
       - { word: "thuận", base: "thuận" }
       - { word: "vợ", ref: "vi-0098" }
       - { word: "chồng", ref: "vi-0097" }
-      - { word: "tát", base: "tát" }
       - { word: "Biển", ref: "vi-0886" }
       - { word: "Đông", ref: "vi-0770" }
       - { word: "cũng", ref: "vi-0217" }
@@ -131,7 +127,6 @@ cards:
       - { word: "lạt", base: "lạt" }
       - { word: "mềm", ref: "vi-0390" }
       - { word: "buộc", base: "buộc" }
-      - { word: "chặt", base: "chặt" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"
@@ -151,8 +146,6 @@ cards:
     bases:
       - { word: "năng", base: "năng" }
       - { word: "nhặt", base: "nhặt" }
-      - { word: "chặt", base: "chặt" }
-      - { word: "bị", base: "bị" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"
@@ -181,28 +174,6 @@ cards:
       date: "2026"
       edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
       url: "https://en.wiktionary.org/wiki/m%E1%BB%97i_c%C3%A2y_m%E1%BB%97i_hoa,_m%E1%BB%97i_nh%C3%A0_m%E1%BB%97i_c%E1%BA%A3nh"
-      basis: "oral-tradition"
-      jurisdiction: "VN"
-      rights_checked: "2026-12-18"
-  - id: "vi-13008"
-    target: "đứng núi này trông núi kia"
-    ipa: "ʔɗɨŋ˧˦ nuj˧˦ naj˨˩ t͡ɕəwŋ͡m˧˧ nuj˧˦ kiə˧˧"
-    pos: "phrase"
-    level: "B1"
-    modes: ["recognition", "listening"]
-    register: "neutral"
-    bases:
-      - { word: "đứng", ref: "vi-0183" }
-      - { word: "núi", ref: "vi-0888" }
-      - { word: "này", ref: "vi-0068" }
-      - { word: "trông", base: "trông" }
-      - { word: "kia", ref: "vi-0069" }
-    source:
-      author: "anonymous"
-      collection: "en.wiktionary.org: Vietnamese proverb entries"
-      date: "2026"
-      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
-      url: "https://en.wiktionary.org/wiki/%C4%91%E1%BB%A9ng_n%C3%BAi_n%C3%A0y_tr%C3%B4ng_n%C3%BAi_kia"
       basis: "oral-tradition"
       jurisdiction: "VN"
       rights_checked: "2026-12-18"
@@ -236,11 +207,9 @@ cards:
     modes: ["recognition", "listening"]
     register: "neutral"
     bases:
-      - { word: "thương", base: "thương" }
       - { word: "người", ref: "vi-0075" }
-      - { word: "như", base: "như" }
-      - { word: "thể", base: "thể" }
-      - { word: "thân", base: "thân" }
+      - { word: "như", base: "như thể" }
+      - { word: "thể", base: "như thể" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"
@@ -258,10 +227,8 @@ cards:
     modes: ["recognition", "listening"]
     register: "neutral"
     bases:
-      - { word: "khôn", base: "khôn" }
       - { word: "ba", ref: "vi-0124" }
-      - { word: "năm", ref: "vi-0126" }
-      - { word: "dại", base: "dại" }
+      - { word: "năm", base: "năm" }
       - { word: "một", ref: "vi-0009" }
       - { word: "giờ", ref: "vi-0416" }
     source:
@@ -282,11 +249,8 @@ cards:
     register: "neutral"
     bases:
       - { word: "một", ref: "vi-0009" }
-      - { word: "giọt", base: "giọt" }
       - { word: "máu", ref: "vi-0840" }
-      - { word: "đào", ref: "vi-0695" }
       - { word: "hơn", ref: "vi-0253" }
-      - { word: "ao", base: "ao" }
       - { word: "nước", ref: "vi-0010" }
       - { word: "lã", base: "lã" }
     source:
@@ -307,11 +271,9 @@ cards:
     register: "neutral"
     bases:
       - { word: "có", ref: "vi-0166" }
-      - { word: "công", ref: "vi-1118" }
       - { word: "mài", base: "mài" }
       - { word: "sắt", base: "sắt" }
       - { word: "ngày", ref: "vi-0419" }
-      - { word: "nên", ref: "vi-0258" }
       - { word: "kim", ref: "vi-0952" }
     source:
       author: "anonymous"
@@ -355,7 +317,6 @@ cards:
     register: "neutral"
     bases:
       - { word: "một", ref: "vi-0009" }
-      - { word: "công", ref: "vi-1118" }
       - { word: "đôi", ref: "vi-0291" }
       - { word: "việc", ref: "vi-0587" }
     source:
@@ -375,9 +336,6 @@ cards:
     modes: ["recognition", "listening"]
     register: "neutral"
     bases:
-      - { word: "nhất", base: "nhất" }
-      - { word: "tiễn", ref: "vi-0540" }
-      - { word: "song", base: "song" }
       - { word: "điêu", base: "điêu" }
     source:
       author: "anonymous"
@@ -397,7 +355,6 @@ cards:
     register: "neutral"
     bases:
       - { word: "một", ref: "vi-0009" }
-      - { word: "công", ref: "vi-1118" }
       - { word: "đôi", ref: "vi-0291" }
       - { word: "chuyện", ref: "vi-0988" }
     source:
@@ -438,13 +395,13 @@ cards:
     modes: ["recognition", "listening"]
     register: "neutral"
     bases:
-      - { word: "đàn", base: "đàn" }
-      - { word: "ông", ref: "vi-0055" }
+      - { word: "đàn", base: "đàn ông" }
+      - { word: "ông", base: "đàn ông" }
       - { word: "xây", ref: "vi-0554" }
       - { word: "nhà", ref: "vi-0871" }
-      - { word: "bà", ref: "vi-0056" }
-      - { word: "tổ", base: "tổ" }
-      - { word: "ấm", ref: "vi-0324" }
+      - { word: "bà", base: "đàn bà" }
+      - { word: "tổ", base: "tổ ấm" }
+      - { word: "ấm", base: "tổ ấm" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"

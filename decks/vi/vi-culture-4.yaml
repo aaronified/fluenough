@@ -20,17 +20,14 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Ước", base: "ước" }
-      - { word: "ao", base: "ao" }
+      - { word: "Ước", base: "ước ao" }
+      - { word: "ao", base: "ước ao" }
       - { word: "rằng", ref: "vi-0263" }
       - { word: "cái", ref: "vi-0931" }
-      - { word: "công", ref: "vi-1118" }
-      - { word: "phu", base: "phu" }
+      - { word: "công", base: "công phu" }
+      - { word: "phu", base: "công phu" }
       - { word: "này", ref: "vi-0068" }
       - { word: "không", ref: "vi-0002" }
-      - { word: "đến", ref: "vi-0164" }
-      - { word: "nỗi", base: "nỗi" }
-      - { word: "bỏ", base: "bỏ" }
       - { word: "uổng", base: "uổng" }
       - { word: "vậy", base: "vậy" }
     source:
@@ -52,21 +49,16 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Tự", ref: "vi-0254" }
       - { word: "đó", ref: "vi-0070" }
       - { word: "vua", base: "vua" }
-      - { word: "Chiêu", base: "chiêu" }
-      - { word: "thống", base: "thống" }
       - { word: "trong", ref: "vi-0465" }
       - { word: "bụng", ref: "vi-0819" }
       - { word: "buồn", ref: "vi-0339" }
-      - { word: "bã", base: "bã" }
-      - { word: "rầu", base: "rầu" }
+      - { word: "rầu", base: "rầu rĩ" }
       - { word: "rĩ", base: "rầu rĩ" }
       - { word: "không", ref: "vi-0002" }
       - { word: "dám", base: "dám" }
       - { word: "nói", ref: "vi-0175" }
-      - { word: "đến", ref: "vi-0164" }
       - { word: "việc", ref: "vi-0587" }
       - { word: "xin", base: "xin" }
       - { word: "binh", base: "binh" }
@@ -93,17 +85,16 @@ cards:
     bases:
       - { word: "Bắc", ref: "vi-0772" }
       - { word: "giáp", base: "giáp" }
-      - { word: "nước", ref: "vi-0010" }
-      - { word: "Tàu", base: "tàu" }
+      - { word: "nước", base: "nước" }
       - { word: "liền", base: "liền" }
       - { word: "với", base: "với" }
       - { word: "tỉnh", ref: "vi-0885" }
-      - { word: "Quảng", base: "Quảng" }
-      - { word: "đông", ref: "vi-0770" }
-      - { word: "tây", ref: "vi-0771" }
+      - { word: "Quảng", base: "Quảng Đông" }
+      - { word: "đông", base: "Quảng Đông" }
+      - { word: "tây", base: "Quảng Tây" }
       - { word: "và", ref: "vi-0005" }
-      - { word: "Vân", base: "vân" }
-      - { word: "nam", ref: "vi-0152" }
+      - { word: "Vân", base: "Vân Nam" }
+      - { word: "nam", base: "Vân Nam" }
     source:
       author: "Trần Trọng Kim"
       work: "Việt Nam sử lược, volume I"
@@ -125,10 +116,9 @@ cards:
       - { id: "n1", kind: "note" }
     bases:
       - { word: "Hai", ref: "vi-0123" }
-      - { word: "tiếng", ref: "vi-0157" }
       - { word: "cha", ref: "vi-0083" }
       - { word: "mẹ", ref: "vi-0084" }
-      - { word: "nước", ref: "vi-0010" }
+      - { word: "nước", base: "nước" }
       - { word: "ta", ref: "vi-0048" }
       - { word: "mỗi", ref: "vi-0255" }
       - { word: "nơi", ref: "vi-0480" }
@@ -140,9 +130,6 @@ cards:
       - { word: "thì", base: "thì" }
       - { word: "là", ref: "vi-0167" }
       - { word: "Bố", ref: "vi-0082" }
-      - { word: "Đẻ", base: "đẻ" }
-      - { word: "Thầy", ref: "vi-0067" }
-      - { word: "U", base: "u" }
     source:
       author: "Phan Kế Bính"
       work: "Việt Nam phong tục [Vietnamese customs]"
@@ -164,26 +151,25 @@ cards:
       - { id: "n1", kind: "note" }
     bases:
       - { word: "Cả", base: "cả" }
-      - { word: "thế", base: "thế" }
-      - { word: "giới", base: "giới" }
+      - { word: "thế", base: "thế giới" }
+      - { word: "giới", base: "thế giới" }
       - { word: "cũng", ref: "vi-0217" }
       - { word: "biết", ref: "vi-0173" }
       - { word: "rằng", ref: "vi-0263" }
       - { word: "người", ref: "vi-0075" }
-      - { word: "nước", ref: "vi-0010" }
+      - { word: "nước", base: "nước" }
       - { word: "Pháp", base: "Pháp" }
       - { word: "vẫn", ref: "vi-0224" }
       - { word: "có", ref: "vi-0166" }
-      - { word: "cảm", ref: "vi-0859" }
-      - { word: "tình", base: "tình" }
+      - { word: "cảm", base: "cảm tình" }
+      - { word: "tình", base: "cảm tình" }
       - { word: "riêng", base: "riêng" }
       - { word: "với", base: "với" }
-      - { word: "tổ", base: "tổ" }
+      - { word: "tổ", base: "tổ quốc" }
       - { word: "quốc", base: "tổ quốc" }
-      - { word: "ông", ref: "vi-0055" }
-      - { word: "Hoa", ref: "vi-0958" }
-      - { word: "thịnh", base: "thịnh" }
-      - { word: "đốn", base: "đốn" }
+      - { word: "Hoa", base: "Hoa Thịnh Đốn" }
+      - { word: "thịnh", base: "Hoa Thịnh Đốn" }
+      - { word: "đốn", base: "Hoa Thịnh Đốn" }
     source:
       author: "Phạm Quỳnh"
       work: "“Thời-đàm”, in Nam Phong tạp chí (Việc nhớn thế-giới), volume 1, number 1"
@@ -204,21 +190,20 @@ cards:
       - { id: "n1", kind: "note" }
     bases:
       - { word: "Như", base: "như" }
-      - { word: "nước", ref: "vi-0010" }
-      - { word: "Cao", ref: "vi-0318" }
-      - { word: "Ly", ref: "vi-0713" }
+      - { word: "nước", base: "nước" }
+      - { word: "Cao", base: "Cao Li" }
+      - { word: "Ly", base: "Cao Li" }
       - { word: "hễ", base: "hễ" }
-      - { word: "Mãn", base: "mãn" }
-      - { word: "Châu", base: "châu" }
+      - { word: "Mãn", base: "Mãn Châu" }
+      - { word: "Châu", base: "Mãn Châu" }
       - { word: "tới", ref: "vi-0482" }
       - { word: "thì", base: "thì" }
       - { word: "theo", ref: "vi-0485" }
-      - { word: "Mông", ref: "vi-0864" }
-      - { word: "Cổ", ref: "vi-0823" }
-      - { word: "đến", ref: "vi-0164" }
+      - { word: "Mông", base: "Mông Cổ" }
+      - { word: "Cổ", base: "Mông Cổ" }
       - { word: "khi", ref: "vi-0261" }
-      - { word: "Nhật", base: "Nhật" }
-      - { word: "Bản", base: "bản" }
+      - { word: "Nhật", base: "Nhật Bản" }
+      - { word: "Bản", base: "Nhật Bản" }
       - { word: "lấy", ref: "vi-0188" }
     source:
       author: "Phan Châu Trinh"
@@ -248,8 +233,8 @@ cards:
       - { word: "bậc", base: "bậc" }
       - { word: "cửa", ref: "vi-1011" }
       - { word: "e", base: "e" }
-      - { word: "thất", base: "thất" }
-      - { word: "lễ", base: "lễ" }
+      - { word: "thất", base: "thất lễ" }
+      - { word: "lễ", base: "thất lễ" }
     source:
       author: "Phan Kế Bính"
       work: "Việt Nam phong tục [Vietnamese customs]"
@@ -270,31 +255,19 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Gián", ref: "vi-1103" }
-      - { word: "hoặc", ref: "vi-0006" }
+      - { word: "Gián", base: "gián hoặc" }
+      - { word: "hoặc", base: "gián hoặc" }
       - { word: "có", ref: "vi-0166" }
-      - { word: "điều", base: "điều" }
       - { word: "gì", ref: "vi-0033" }
       - { word: "không", ref: "vi-0002" }
-      - { word: "được", base: "được" }
-      - { word: "chính", base: "chính" }
-      - { word: "đáng", base: "đáng" }
       - { word: "ấy", base: "ấy" }
       - { word: "cũng", ref: "vi-0217" }
       - { word: "là", ref: "vi-0167" }
-      - { word: "xuất", base: "xuất" }
-      - { word: "ư", base: "ư" }
-      - { word: "ý", base: "ý" }
-      - { word: "ngoại", base: "ngoại" }
       - { word: "xin", base: "xin" }
-      - { word: "độc", base: "độc" }
-      - { word: "giả", base: "giả" }
-      - { word: "thể", base: "thể" }
-      - { word: "tình", base: "tình" }
-      - { word: "mà", ref: "vi-0262" }
-      - { word: "dung", base: "dung" }
-      - { word: "thứ", ref: "vi-0987" }
-      - { word: "cho", ref: "vi-0187" }
+      - { word: "độc", base: "độc giả" }
+      - { word: "giả", base: "độc giả" }
+      - { word: "thể", base: "thể tình" }
+      - { word: "tình", base: "thể tình" }
     source:
       author: "Trần Trọng Kim"
       work: "“Tựa”, in Nho-giáo, volume I"
@@ -315,19 +288,12 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Hay", ref: "vi-0232" }
       - { word: "là", ref: "vi-0167" }
       - { word: "trước", ref: "vi-0429" }
       - { word: "học", ref: "vi-0159" }
-      - { word: "Tàu", base: "tàu" }
-      - { word: "anh", ref: "vi-0052" }
-      - { word: "đồ", ref: "vi-1057" }
       - { word: "hủ", base: "hủ nho" }
-      - { word: "nho", ref: "vi-0689" }
+      - { word: "nho", base: "hủ nho" }
       - { word: "nay", base: "nay" }
-      - { word: "Tây", ref: "vi-0771" }
-      - { word: "Âu", base: "âu" }
-      - { word: "mà", ref: "vi-0262" }
       - { word: "thôi", ref: "vi-0245" }
     source:
       author: "Phan Châu Trinh"
@@ -348,21 +314,15 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Phạm", base: "phạm" }
-      - { word: "ngô", ref: "vi-0721" }
-      - { word: "Cầu", ref: "vi-0780" }
       - { word: "là", ref: "vi-0167" }
       - { word: "người", ref: "vi-0075" }
-      - { word: "nhu", base: "nhu" }
+      - { word: "nhu", base: "nhu nhược" }
       - { word: "nhược", base: "nhu nhược" }
-      - { word: "vô", base: "vô" }
-      - { word: "mưu", base: "mưu" }
-      - { word: "mà", ref: "vi-0262" }
-      - { word: "lại", ref: "vi-0235" }
+      - { word: "vô", base: "vô mưu" }
+      - { word: "mưu", base: "vô mưu" }
       - { word: "có", ref: "vi-0166" }
-      - { word: "tính", base: "tính" }
-      - { word: "tham", base: "tham" }
-      - { word: "lam", base: "lam" }
+      - { word: "tham", base: "tham lam" }
+      - { word: "lam", base: "tham lam" }
       - { word: "chỉ", ref: "vi-0246" }
       - { word: "lo", ref: "vi-0586" }
       - { word: "việc", ref: "vi-0587" }
@@ -371,8 +331,6 @@ cards:
       - { word: "chứ", base: "chứ" }
       - { word: "không", ref: "vi-0002" }
       - { word: "nghĩ", ref: "vi-0202" }
-      - { word: "gì", ref: "vi-0033" }
-      - { word: "đến", ref: "vi-0164" }
       - { word: "binh", base: "binh" }
     source:
       author: "Trần Trọng Kim"
@@ -394,26 +352,21 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Đáng", base: "đáng" }
-      - { word: "lẽ", base: "lẽ" }
       - { word: "là", ref: "vi-0167" }
       - { word: "việc", ref: "vi-0587" }
-      - { word: "của", base: "của" }
       - { word: "những", ref: "vi-0064" }
       - { word: "người", ref: "vi-0075" }
       - { word: "đã", ref: "vi-0218" }
-      - { word: "sinh", ref: "vi-0151" }
-      - { word: "trưởng", base: "trưởng" }
       - { word: "trong", ref: "vi-0465" }
       - { word: "cái", ref: "vi-0931" }
-      - { word: "không", ref: "vi-0002" }
-      - { word: "khí", base: "khí" }
-      - { word: "Nho", ref: "vi-0689" }
-      - { word: "giáo", base: "giáo" }
-      - { word: "tiêm", base: "tiêm" }
-      - { word: "nhiễm", base: "nhiễm" }
-      - { word: "tinh", base: "tinh" }
-      - { word: "thần", base: "thần" }
+      - { word: "không", base: "không khí" }
+      - { word: "khí", base: "không khí" }
+      - { word: "Nho", base: "Nho giáo" }
+      - { word: "giáo", base: "Nho giáo" }
+      - { word: "tiêm", base: "tiêm nhiễm" }
+      - { word: "nhiễm", base: "tiêm nhiễm" }
+      - { word: "tinh", base: "tinh thần" }
+      - { word: "thần", base: "tinh thần" }
     source:
       author: "Trần Trọng Kim"
       work: "“Tựa”, in Nho-giáo, volume I"
@@ -434,20 +387,17 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Nước", ref: "vi-0010" }
-      - { word: "Nam", ref: "vi-0152" }
+      - { word: "Nước", base: "nước" }
       - { word: "ta", ref: "vi-0048" }
-      - { word: "xưa", base: "xưa" }
-      - { word: "kia", ref: "vi-0069" }
-      - { word: "tôn", base: "tôn" }
-      - { word: "sùng", base: "sùng" }
-      - { word: "Nho", ref: "vi-0689" }
-      - { word: "giáo", base: "giáo" }
-      - { word: "cho", ref: "vi-0187" }
+      - { word: "xưa", base: "xưa kia" }
+      - { word: "kia", base: "xưa kia" }
+      - { word: "tôn", base: "tôn sùng" }
+      - { word: "sùng", base: "tôn sùng" }
+      - { word: "Nho", base: "Nho giáo" }
+      - { word: "giáo", base: "Nho giáo" }
+      - { word: "cho", base: "cho" }
       - { word: "là", ref: "vi-0167" }
-      - { word: "chính", base: "chính" }
-      - { word: "đạo", base: "đạo" }
-      - { word: "độc", base: "độc" }
+      - { word: "độc", base: "độc tôn" }
     source:
       author: "Trần Trọng Kim"
       work: "“Lời phát đoan”, in Nho-giáo, volume I"
@@ -468,22 +418,13 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Cách", base: "cách" }
       - { word: "học", ref: "vi-0159" }
-      - { word: "tập", base: "tập" }
-      - { word: "của", base: "của" }
       - { word: "người", ref: "vi-0075" }
       - { word: "mình", ref: "vi-0047" }
-      - { word: "lại", ref: "vi-0235" }
       - { word: "chỉ", ref: "vi-0246" }
-      - { word: "vụ", base: "vụ" }
-      - { word: "lấy", ref: "vi-0188" }
-      - { word: "từ", ref: "vi-0483" }
-      - { word: "chương", base: "chương" }
       - { word: "chuyên", base: "chuyên" }
-      - { word: "về", ref: "vi-0165" }
-      - { word: "khoa", base: "khoa" }
-      - { word: "cử", base: "cử" }
+      - { word: "khoa", base: "khoa cử" }
+      - { word: "cử", base: "khoa cử" }
       - { word: "để", ref: "vi-0260" }
       - { word: "làm", ref: "vi-0160" }
       - { word: "cái", ref: "vi-0931" }
@@ -512,18 +453,16 @@ cards:
     bases:
       - { word: "Khi", ref: "vi-0261" }
       - { word: "đã", ref: "vi-0218" }
-      - { word: "đỗ", ref: "vi-0545" }
       - { word: "rồi", ref: "vi-0243" }
       - { word: "là", ref: "vi-0167" }
       - { word: "người", ref: "vi-0075" }
       - { word: "hiển", base: "hiển đạt" }
-      - { word: "đạt", base: "đạt" }
-      - { word: "có", ref: "vi-0166" }
-      - { word: "danh", base: "danh" }
-      - { word: "vọng", base: "vọng" }
+      - { word: "đạt", base: "hiển đạt" }
+      - { word: "danh", base: "danh vọng" }
+      - { word: "vọng", base: "danh vọng" }
       - { word: "trong", ref: "vi-0465" }
       - { word: "làng", ref: "vi-0881" }
-      - { word: "nước", ref: "vi-0010" }
+      - { word: "nước", base: "nước" }
     source:
       author: "Trần Trọng Kim"
       work: "“Lời phát đoan”, in Nho-giáo, volume I"
@@ -544,27 +483,22 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Dư", ref: "vi-0310" }
-      - { word: "luận", base: "luận" }
-      - { word: "bao", base: "bao" }
-      - { word: "giờ", ref: "vi-0416" }
+      - { word: "Dư", base: "dư luận" }
+      - { word: "luận", base: "dư luận" }
+      - { word: "bao", base: "bao giờ" }
+      - { word: "giờ", base: "bao giờ" }
       - { word: "cũng", ref: "vi-0217" }
-      - { word: "nên", ref: "vi-0258" }
       - { word: "có", ref: "vi-0166" }
       - { word: "nhưng", ref: "vi-0007" }
       - { word: "cái", ref: "vi-0931" }
-      - { word: "đồng", ref: "vi-0757" }
       - { word: "làm", ref: "vi-0160" }
       - { word: "một", ref: "vi-0009" }
       - { word: "thì", base: "thì" }
       - { word: "không", ref: "vi-0002" }
       - { word: "thật", ref: "vi-0248" }
       - { word: "vì", ref: "vi-0257" }
-      - { word: "tựu", base: "tựu trung" }
-      - { word: "trung", base: "tựu trung" }
       - { word: "người", ref: "vi-0075" }
       - { word: "thiện", base: "thiện" }
-      - { word: "kẻ", base: "kẻ" }
       - { word: "ác", base: "ác" }
     source:
       author: "Trần Trọng Kim"
@@ -586,22 +520,16 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Thứ", ref: "vi-0987" }
-      - { word: "định", base: "định" }
       - { word: "viết", ref: "vi-0180" }
-      - { word: "cho", ref: "vi-0187" }
-      - { word: "Đích", base: "đích" }
+      - { word: "cho", base: "cho" }
       - { word: "một", ref: "vi-0009" }
-      - { word: "bức", base: "bức" }
       - { word: "thư", ref: "vi-0946" }
-      - { word: "Y", base: "y" }
       - { word: "sẽ", ref: "vi-0220" }
       - { word: "thẳng", ref: "vi-0394" }
-      - { word: "băng", base: "băng" }
       - { word: "chẳng", ref: "vi-0226" }
       - { word: "cần", ref: "vi-0170" }
-      - { word: "nể", base: "nể" }
-      - { word: "nang", base: "nang" }
+      - { word: "nể", base: "nể nang" }
+      - { word: "nang", base: "nể nang" }
       - { word: "gì", ref: "vi-0033" }
     source:
       author: "Nam Cao"
@@ -623,13 +551,12 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases:
-      - { word: "Công", ref: "vi-1118" }
-      - { word: "việc", ref: "vi-0587" }
-      - { word: "của", base: "của" }
+      - { word: "Công", base: "công việc" }
+      - { word: "việc", base: "công việc" }
       - { word: "tôi", ref: "vi-0003" }
       - { word: "rất", ref: "vi-0214" }
-      - { word: "linh", base: "linh" }
-      - { word: "tinh", base: "tinh" }
+      - { word: "linh", base: "linh tinh" }
+      - { word: "tinh", base: "linh tinh" }
     source:
       author: "Nam Cao"
       work: "Cái mặt không chơi được"
@@ -654,8 +581,6 @@ cards:
       - { word: "cơm", ref: "vi-0649" }
       - { word: "trên", ref: "vi-0467" }
       - { word: "tay", ref: "vi-0817" }
-      - { word: "chị", ref: "vi-0053" }
-      - { word: "Dậu", base: "Dậu" }
       - { word: "đổ", base: "đổ" }
       - { word: "lật", base: "lật" }
       - { word: "xuống", ref: "vi-0207" }
@@ -663,7 +588,6 @@ cards:
       - { word: "đánh", ref: "vi-0564" }
       - { word: "xoảng", base: "xoảng" }
       - { word: "canh", ref: "vi-0701" }
-      - { word: "bắn", base: "bắn" }
       - { word: "tung", base: "tung" }
       - { word: "khắp", base: "khắp" }
       - { word: "nhà", ref: "vi-0871" }

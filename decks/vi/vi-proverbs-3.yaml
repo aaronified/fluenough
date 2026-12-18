@@ -19,7 +19,6 @@ cards:
     bases:
       - { word: "con", ref: "vi-0066" }
       - { word: "nhà", ref: "vi-0871" }
-      - { word: "tông", base: "tông" }
       - { word: "không", ref: "vi-0002" }
       - { word: "giống", ref: "vi-0336" }
       - { word: "lông", ref: "vi-0851" }
@@ -107,7 +106,6 @@ cards:
     register: "neutral"
     bases:
       - { word: "trâu", ref: "vi-1083" }
-      - { word: "bò", ref: "vi-0582" }
       - { word: "húc", base: "húc" }
       - { word: "nhau", ref: "vi-0074" }
       - { word: "ruồi", ref: "vi-1099" }
@@ -129,9 +127,6 @@ cards:
     level: "B1"
     modes: ["recognition", "listening"]
     register: "neutral"
-    bases:
-      - { word: "đùm", base: "đùm" }
-      - { word: "đề", base: "đề" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"
@@ -150,7 +145,7 @@ cards:
     register: "neutral"
     bases:
       - { word: "đói", ref: "vi-0341" }
-      - { word: "cho", ref: "vi-0187" }
+      - { word: "cho", base: "cho" }
       - { word: "sạch", ref: "vi-0344" }
       - { word: "rách", base: "rách" }
       - { word: "thơm", base: "thơm" }
@@ -160,29 +155,6 @@ cards:
       date: "2026"
       edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
       url: "https://en.wiktionary.org/wiki/%C4%91%C3%B3i_cho_s%E1%BA%A1ch,_r%C3%A1ch_cho_th%C6%A1m"
-      basis: "oral-tradition"
-      jurisdiction: "VN"
-      rights_checked: "2026-12-18"
-  - id: "vi-13049"
-    target: "ba mươi chưa phải là Tết"
-    ipa: "ʔɓaː˧˧ mɨəj˧˧ t͡ɕɨə˧˧ faːj˧˩ laː˨˩ tet̚˧˦"
-    pos: "phrase"
-    level: "B1"
-    modes: ["recognition", "listening"]
-    register: "neutral"
-    bases:
-      - { word: "ba", ref: "vi-0124" }
-      - { word: "mươi", base: "mươi" }
-      - { word: "chưa", ref: "vi-0225" }
-      - { word: "phải", ref: "vi-0273" }
-      - { word: "là", ref: "vi-0167" }
-      - { word: "Tết", base: "tết" }
-    source:
-      author: "anonymous"
-      collection: "en.wiktionary.org: Vietnamese proverb entries"
-      date: "2026"
-      edition: "English Wiktionary entry, read in the kaikki.org extract of 2026-10-30; community-edited, no named original collection; the wording and the English gloss are the entry's"
-      url: "https://en.wiktionary.org/wiki/ba_m%C6%B0%C6%A1i_ch%C6%B0a_ph%E1%BA%A3i_l%C3%A0_T%E1%BA%BFt"
       basis: "oral-tradition"
       jurisdiction: "VN"
       rights_checked: "2026-12-18"
@@ -198,7 +170,6 @@ cards:
       - { word: "mợ", base: "mợ" }
       - { word: "chợ", ref: "vi-0747" }
       - { word: "vẫn", ref: "vi-0224" }
-      - { word: "đông", ref: "vi-0770" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"
@@ -219,8 +190,8 @@ cards:
       - { word: "rảnh", ref: "vi-0361" }
       - { word: "rỗi", base: "rỗi" }
       - { word: "sinh", ref: "vi-0151" }
-      - { word: "nông", base: "nông" }
-      - { word: "nổi", base: "nổi" }
+      - { word: "nông", base: "nông nổi" }
+      - { word: "nổi", base: "nông nổi" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"
@@ -240,10 +211,8 @@ cards:
     bases:
       - { word: "không", ref: "vi-0002" }
       - { word: "có", ref: "vi-0166" }
-      - { word: "bông", base: "bông" }
       - { word: "tuyết", base: "tuyết" }
       - { word: "nào", ref: "vi-0034" }
-      - { word: "trong", ref: "vi-0465" }
       - { word: "sạch", ref: "vi-0344" }
     source:
       author: "anonymous"
@@ -289,10 +258,9 @@ cards:
       - { word: "dáng", base: "dáng" }
       - { word: "nhì", base: "nhì" }
       - { word: "da", ref: "vi-0835" }
-      - { word: "thứ", ref: "vi-0987" }
       - { word: "ba", ref: "vi-0124" }
-      - { word: "khuôn", base: "khuôn" }
-      - { word: "mặt", ref: "vi-0812" }
+      - { word: "khuôn", base: "khuôn mặt" }
+      - { word: "mặt", base: "khuôn mặt" }
     source:
       author: "anonymous"
       collection: "en.wiktionary.org: Vietnamese proverb entries"
@@ -311,9 +279,7 @@ cards:
     register: "neutral"
     bases:
       - { word: "thắng", ref: "vi-0557" }
-      - { word: "về", ref: "vi-0165" }
       - { word: "nội", base: "nội" }
-      - { word: "thối", base: "thối" }
       - { word: "ngoại", base: "ngoại" }
     source:
       author: "anonymous"
@@ -334,7 +300,6 @@ cards:
     bases:
       - { word: "khéo", base: "khéo" }
       - { word: "ăn", ref: "vi-0161" }
-      - { word: "thì", base: "thì" }
       - { word: "no", ref: "vi-0343" }
       - { word: "co", base: "co" }
       - { word: "ấm", ref: "vi-0324" }
