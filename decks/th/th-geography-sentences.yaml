@@ -1,0 +1,101 @@
+schema: 1
+id: "th-geography-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9241"
+    target: "เมืองหลวงของเฮติคืออะไร?"
+    reading: "mʉʉang-lǔuang kɔ̌ɔng hee-dtì kʉʉ à-rai"
+    ipa: "mɯa̯ŋ˧.lua̯ŋ˩˩˦ kʰɔːŋ˩˩˦ heː˧.tiʔ˨˩ kʰɯː˧ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เมืองหลวง", "ของ", "เฮติ", "คือ", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692128" }
+    bases:
+      - { "word": "เมืองหลวง", "ref": "th-5797" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "เฮติ", "base": "เฮติ", "reading": "hee-dtì" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-9242"
+    target: "กรุงเทพมหานครเป็นเมืองหลวงของประเทศไทย"
+    reading: "grung-têep-má-hǎa-ná-kɔɔn bpen mʉʉang-lǔuang kɔ̌ɔng bprà-têet tai"
+    ipa: "kruŋ˧.tʰeːp̚˥˩.ma˦˥.haː˩˩˦.na˦˥.kʰɔːn˧ pen˧ mɯa̯ŋ˧.lua̯ŋ˩˩˦ kʰɔːŋ˩˩˦ pra˨˩.tʰeːt̚˥˩ tʰaj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["กรุงเทพมหานคร", "เป็น", "เมืองหลวง", "ของ", "ประเทศ", "ไทย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1392633" }
+    bases:
+      - { "word": "กรุงเทพมหานคร", "base": "กรุงเทพมหานคร", "reading": "grung-têep-má-hǎa-ná-kɔɔn" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "เมืองหลวง", "ref": "th-5797" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "ประเทศ", "ref": "th-0148" }
+      - { "word": "ไทย", "ref": "th-0146" }
+  - id: "th-9243"
+    target: "เมืองหลวงของอิตาลีคือโรม"
+    reading: "mʉʉang-lǔuang kɔ̌ɔng ì-dtaa-lîi kʉʉ room"
+    ipa: "mɯa̯ŋ˧.lua̯ŋ˩˩˦ kʰɔːŋ˩˩˦ ʔi˨˩.taː˧.liː˥˩ kʰɯː˧ roːm˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เมืองหลวง", "ของ", "อิตาลี", "คือ", "โรม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8703153" }
+    bases:
+      - { "word": "เมืองหลวง", "ref": "th-5797" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "อิตาลี", "base": "อิตาลี", "reading": "ì-dtaa-lîi" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "โรม", "base": "โรม", "reading": "room" }
+  - id: "th-9244"
+    target: "พนมเปญเป็นเมืองหลวงของกัมพูชา"
+    reading: "pá-nom-bpeen bpen mʉʉang-lǔuang kɔ̌ɔng gam-puu-chaa"
+    ipa: "pʰa˦˥.nom˧.peːn˧ pen˧ mɯa̯ŋ˧.lua̯ŋ˩˩˦ kʰɔːŋ˩˩˦ kam˧.pʰuː˧.tɕʰaː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["พนมเปญ", "เป็น", "เมืองหลวง", "ของ", "กัมพูชา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8688292" }
+    bases:
+      - { "word": "พนมเปญ", "base": "พนมเปญ", "reading": "pá-nom-bpeen" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "เมืองหลวง", "ref": "th-5797" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "กัมพูชา", "base": "กัมพูชา", "reading": "gam-puu-chaa" }
+  - id: "th-9245"
+    target: "เวียงจันทน์เป็นเมืองหลวงของประเทศลาว"
+    reading: "wiiang-jan bpen mʉʉang-lǔuang kɔ̌ɔng bprà-têet laao"
+    ipa: "wia̯ŋ˧.tɕan˧ pen˧ mɯa̯ŋ˧.lua̯ŋ˩˩˦ kʰɔːŋ˩˩˦ pra˨˩.tʰeːt̚˥˩ laːw˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เวียงจันทน์", "เป็น", "เมืองหลวง", "ของ", "ประเทศ", "ลาว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8688289" }
+    bases:
+      - { "word": "เวียงจันทน์", "base": "เวียงจันทน์", "reading": "wiiang-jan" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "เมืองหลวง", "ref": "th-5797" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "ประเทศ", "ref": "th-0148" }
+      - { "word": "ลาว", "base": "ลาว", "reading": "laao" }
+  - id: "th-9246"
+    target: "อัมสเตอร์ดัมเป็นเมืองหลวงของเนเธอร์แลนด์"
+    reading: "am-sà-dtəə-dam bpen mʉʉang-lǔuang kɔ̌ɔng nee-tə̂ə-lɛɛn"
+    ipa: "ʔam˧.sa˨˩.tɤː˧.dam˧ pen˧ mɯa̯ŋ˧.lua̯ŋ˩˩˦ kʰɔːŋ˩˩˦ neː˧.tʰɤː˥˩.lɛːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["อัมสเตอร์ดัม", "เป็น", "เมืองหลวง", "ของ", "เนเธอร์แลนด์"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719769" }
+    bases:
+      - { "word": "อัมสเตอร์ดัม", "base": "อัมสเตอร์ดัม", "reading": "am-sà-dtəə-dam" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "เมืองหลวง", "ref": "th-5797" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "เนเธอร์แลนด์", "base": "เนเธอร์แลนด์", "reading": "nee-tə̂ə-lɛɛn" }

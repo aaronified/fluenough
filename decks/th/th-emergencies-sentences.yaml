@@ -1,0 +1,95 @@
+schema: 1
+id: "th-emergencies-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9192"
+    target: "พวกเขาทั้งหมดวิ่งหนีไป"
+    reading: "pûuak-kǎo táng-mòt wîng nǐi bpai"
+    ipa: "pʰua̯k̚˥˩.kʰaw˩˩˦ tʰaŋ˦˥.mot̚˨˩ wiŋ˥˩ niː˩˩˦ paj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["พวกเขา", "ทั้งหมด", "วิ่ง", "หนี", "ไป"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10647613" }
+    bases:
+      - { "word": "พวกเขา", "ref": "th-0050" }
+      - { "word": "ทั้งหมด", "ref": "th-0239" }
+      - { "word": "วิ่ง", "ref": "th-0170" }
+      - { "word": "หนี", "ref": "th-6738" }
+      - { "word": "ไป", "base": "ไป", "reading": "bpai" }
+  - id: "th-9193"
+    target: "กาบินหนีไป"
+    reading: "gaa bin nǐi bpai"
+    ipa: "kaː˧ bin˧ niː˩˩˦ paj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["กา", "บิน", "หนี", "ไป"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692147" }
+    bases:
+      - { "word": "กา", "base": "กา", "reading": "gaa" }
+      - { "word": "บิน", "ref": "th-0455" }
+      - { "word": "หนี", "ref": "th-6738" }
+      - { "word": "ไป", "base": "ไป", "reading": "bpai" }
+  - id: "th-9194"
+    target: "ฉันประสบอุบัติเหตุ"
+    reading: "chǎn bprà-sòp ù-bàt-dtì-hèet"
+    ipa: "tɕʰan˩˩˦ pra˨˩.sop̚˨˩ ʔu˨˩.bat̚˨˩.ti˨˩.heːt̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ประสบ", "อุบัติเหตุ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675754" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ประสบ", "base": "ประสบ", "reading": "bprà-sòp" }
+      - { "word": "อุบัติเหตุ", "ref": "th-6742" }
+  - id: "th-9195"
+    target: "คุณบาดเจ็บหรือเปล่า"
+    reading: "khun bàat-jèp rʉ̌ʉ-bplàao"
+    ipa: "kʰun˧ baːt̚˨˩.tɕep̚˨˩ rɯː˩˩˦.plaːw˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "บาดเจ็บ", "หรือเปล่า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10146968" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "บาดเจ็บ", "ref": "th-6748" }
+      - { "word": "หรือเปล่า", "base": "หรือเปล่า", "reading": "rʉ̌ʉ-bplàao" }
+  - id: "th-9196"
+    target: "แผ่นดินไหวและน้ำท่วมเป็นภัยธรรมชาติ"
+    reading: "pɛ̀n-din-wǎi láe náam-tûuam bpen pai tam-má-châat"
+    ipa: "pʰɛn˨˩.din˧.waj˩˩˦ lɛ˥ naːm˦˥.tʰua̯m˥˩ pen˧ pʰaj˧ tʰam˧.ma˦˥.tɕʰaːt̚˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["แผ่นดินไหว", "และ", "น้ำท่วม", "เป็น", "ภัย", "ธรรมชาติ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728826" }
+    bases:
+      - { "word": "แผ่นดินไหว", "ref": "th-6744" }
+      - { "word": "และ", "ref": "th-0005" }
+      - { "word": "น้ำท่วม", "ref": "th-6749" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ภัย", "base": "ภัย", "reading": "pai" }
+      - { "word": "ธรรมชาติ", "ref": "th-6316" }
+  - id: "th-9197"
+    target: "พืชเหล่านี้ล้วนมีพิษ"
+    reading: "pʉ̂ʉt lào-níi lúuan mii pít"
+    ipa: "pʰɯːt̚˥˩ law˨˩.niː˦˥ lua̯n˦˥ miː˧ pʰit̚˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["พืช", "เหล่านี้", "ล้วน", "มี", "พิษ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10365997" }
+    bases:
+      - { "word": "พืช", "ref": "th-7008" }
+      - { "word": "เหล่านี้", "base": "เหล่านี้", "reading": "lào-níi" }
+      - { "word": "ล้วน", "base": "ล้วน", "reading": "lúuan" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "พิษ", "ref": "th-6756" }

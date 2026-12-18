@@ -1,0 +1,154 @@
+schema: 1
+id: "th-transport-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9452"
+    target: "ฉันชอบรถไฟ"
+    reading: "chǎn chɔ̂ɔp rót-fai"
+    ipa: "tɕʰan˩˩˦ tɕʰɔːp̚˥˩ rot̚˦˥.faj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ชอบ", "รถไฟ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720249" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "รถไฟ", "ref": "th-0700" }
+  - id: "th-9453"
+    target: "ฉันมีรถยนต์"
+    reading: "chǎn mii rót-yon"
+    ipa: "tɕʰan˩˩˦ miː˧ rot̚˦˥.jon˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "มี", "รถยนต์"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7766158" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "รถยนต์", "ref": "th-0708" }
+  - id: "th-9454"
+    target: "ฉันมีจักรยานใหม่"
+    reading: "chǎn mii jàk-grà-yaan mài"
+    ipa: "tɕʰan˩˩˦ miː˧ tɕak̚˨˩.kra˨˩.jaːn˧ maj˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "มี", "จักรยาน", "ใหม่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/718219" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "จักรยาน", "ref": "th-0706" }
+      - { "word": "ใหม่", "base": "ใหม่", "reading": "mài" }
+  - id: "th-9455"
+    target: "นี่คือจักรยานของฉัน"
+    reading: "nîi kʉʉ jàk-grà-yaan kɔ̌ɔng chǎn"
+    ipa: "niː˥˩ kʰɯː˧ tɕak̚˨˩.kra˨˩.jaːn˧ kʰɔːŋ˩˩˦ tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นี่", "คือ", "จักรยาน", "ของ", "ฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8723161" }
+    bases:
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "จักรยาน", "ref": "th-0706" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+  - id: "th-9456"
+    target: "จักรยานนี้เป็นของฉัน"
+    reading: "jàk-grà-yaan níi bpen kɔ̌ɔng chǎn"
+    ipa: "tɕak̚˨˩.kra˨˩.jaːn˧ niː˦˥ pen˧ kʰɔːŋ˩˩˦ tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["จักรยาน", "นี้", "เป็น", "ของ", "ฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8681561" }
+    bases:
+      - { "word": "จักรยาน", "ref": "th-0706" }
+      - { "word": "นี้", "ref": "th-0056" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+  - id: "th-9457"
+    target: "นี่คือรถของคุณหรือไม่"
+    reading: "nîi kʉʉ rót kɔ̌ɔng khun rǔe mâi"
+    ipa: "niː˥˩ kʰɯː˧ rot̚˦˥ kʰɔːŋ˩˩˦ kʰun˧ rɯ˩˩˦ maj˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นี่", "คือ", "รถ", "ของ", "คุณ", "หรือ", "ไม่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878726" }
+    bases:
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "รถ", "ref": "th-0699" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "หรือ", "ref": "th-0006" }
+      - { "word": "ไม่", "ref": "th-0002" }
+  - id: "th-9458"
+    target: "จักรยานนั่นเป็นของฉัน"
+    reading: "jàk-grà-yaan nân bpen kɔ̌ɔng chǎn"
+    ipa: "tɕak̚˨˩.kra˨˩.jaːn˧ nan˥˩ pen˧ kʰɔːŋ˩˩˦ tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["จักรยาน", "นั่น", "เป็น", "ของ", "ฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669358" }
+    bases:
+      - { "word": "จักรยาน", "ref": "th-0706" }
+      - { "word": "นั่น", "ref": "th-0054" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+  - id: "th-9459"
+    target: "นั่นใช่รถยนต์ใหม่ไหม?"
+    reading: "nân châi rót-yon mài mǎi"
+    ipa: "nan˥˩ tɕʰaj˥˩ rot̚˦˥.jon˧ maj˨˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นั่น", "ใช่", "รถยนต์", "ใหม่", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671146" }
+    bases:
+      - { "word": "นั่น", "ref": "th-0054" }
+      - { "word": "ใช่", "ref": "th-0001" }
+      - { "word": "รถยนต์", "ref": "th-0708" }
+      - { "word": "ใหม่", "base": "ใหม่", "reading": "mài" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9460"
+    target: "รถไฟมาถึงในลอนดอน"
+    reading: "rót-fai maa-tʉ̌ng nai lɔn-dɔn"
+    ipa: "rot̚˦˥.faj˧ maː˧.tʰɯŋ˩˩˦ naj˧ lɔn˧.dɔn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["รถไฟ", "มาถึง", "ใน", "ลอนดอน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8703168" }
+    bases:
+      - { "word": "รถไฟ", "ref": "th-0700" }
+      - { "word": "มาถึง", "ref": "th-0464" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "ลอนดอน", "base": "ลอนดอน", "reading": "lɔn-dɔn" }
+  - id: "th-9461"
+    target: "รถไฟควรมาถึงตรงเวลา"
+    reading: "rót-fai kuuan maa-tʉ̌ng dtrong-wee-laa"
+    ipa: "rot̚˦˥.faj˧ kʰua̯n˧ maː˧.tʰɯŋ˩˩˦ troŋ˧.weː˧.laː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["รถไฟ", "ควร", "มาถึง", "ตรงเวลา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10692456" }
+    bases:
+      - { "word": "รถไฟ", "ref": "th-0700" }
+      - { "word": "ควร", "ref": "th-0510" }
+      - { "word": "มาถึง", "ref": "th-0464" }
+      - { "word": "ตรงเวลา", "base": "ตรงเวลา", "reading": "dtrong-wee-laa" }

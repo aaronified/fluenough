@@ -1,0 +1,52 @@
+# Sources read: 6 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-directions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13769748, #5763316, #13897659, #13565136, #13339789, #11832529; English sentence ids #2107332, #2276450, #13897363, #13292996, #464284, #13723835; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8201"
+    target: "Chúng tôi quay lại rồi."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ kwaj˧˧ laːj˧˨ʔ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "quay", base: "quay" }, { word: "lại", base: "lại" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8202"
+    target: "Tôi sẽ không quay lại."
+    ipa: "toi˧˧ sɛ˦ˀ˥ xəwŋ˧˧ kwaj˧˧ laːj˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "không", ref: "vi-0002" }, { word: "quay", base: "quay" }, { word: "lại", base: "lại" }]
+  - id: "vi-8203"
+    target: "Đèn giao thông đang xanh."
+    ipa: "ʔɗɛn˨˩ zaːw˧˧ tʰəwŋ͡m˧˧ ʔɗaːŋ˧˧ sajŋ̟˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đèn", base: "đèn" }, { word: "giao", base: "giao" }, { word: "thông", base: "thông" }, { word: "đang", ref: "vi-0219" }, { word: "xanh", ref: "vi-0375" }]
+  - id: "vi-8204"
+    target: "Tôi đang chờ đèn giao thông."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ t͡ɕəː˨˩ ʔɗɛn˨˩ zaːw˧˧ tʰəwŋ͡m˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "chờ", ref: "vi-0199" }, { word: "đèn", base: "đèn" }, { word: "giao", base: "giao" }, { word: "thông", base: "thông" }]
+  - id: "vi-8205"
+    target: "Rẽ trái đi."
+    ipa: "zɛ˦ˀ˥ t͡ɕaːj˧˦ ʔɗi˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Rẽ", ref: "vi-0768" }, { word: "trái", ref: "vi-0767" }, { word: "đi", base: "đi" }]
+  - id: "vi-8206"
+    target: "Quay lại sau!"
+    ipa: "kwaj˧˧ laːj˧˨ʔ saw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quay", base: "quay" }, { word: "lại", base: "lại" }, { word: "sau", ref: "vi-0430" }]

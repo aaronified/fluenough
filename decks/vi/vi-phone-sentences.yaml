@@ -1,0 +1,73 @@
+# Sources read: 9 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-phone-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13338475, #13338477, #13341187, #13769811, #11365352, #13657221, #13640320, #13340188, #10708381; English sentence ids #2107672, #2107672, #11879615, #2243333, #3917532, #5828639, #2878243, #9246474, #10708380; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8375"
+    target: "Chúng tôi đã nói chuyện."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaː˦ˀ˥ nɔj˧˦ t͡ɕwiən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đã", ref: "vi-0218" }, { word: "nói", base: "nói" }, { word: "chuyện", base: "chuyện" }]
+  - id: "vi-8376"
+    target: "Chúng ta đã nói chuyện."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔɗaː˦ˀ˥ nɔj˧˦ t͡ɕwiən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "đã", ref: "vi-0218" }, { word: "nói", base: "nói" }, { word: "chuyện", base: "chuyện" }]
+  - id: "vi-8377"
+    target: "Bạn có thể nói chuyện."
+    ipa: "ɓan˨˩ kɔ˧˦ tʰe˧˩ nɔj˧˦ t͡ɕwiən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "nói", base: "nói" }, { word: "chuyện", base: "chuyện" }]
+  - id: "vi-8378"
+    target: "Họ bắt đầu nói chuyện."
+    ipa: "hɔ˧˨ʔ ʔɓat̚˧˦ ʔɗəw˨˩ nɔj˧˦ t͡ɕwiən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "bắt", base: "bắt" }, { word: "đầu", base: "đầu" }, { word: "nói", base: "nói" }, { word: "chuyện", base: "chuyện" }]
+  - id: "vi-8379"
+    target: "Họ sẽ tìm kiếm bạn."
+    ipa: "hɔ˧˨ʔ sɛ˦ˀ˥ tim˨˩ kiəm˧˦ ɓan˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "sẽ", ref: "vi-0220" }, { word: "tìm", base: "tìm" }, { word: "kiếm", base: "kiếm" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-8380"
+    target: "Tôi đã nói chuyện."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ nɔj˧˦ t͡ɕwiən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "nói", base: "nói" }, { word: "chuyện", base: "chuyện" }]
+  - id: "vi-8381"
+    target: "Tôi sẽ nói chuyện."
+    ipa: "toi˧˧ sɛ˦ˀ˥ nɔj˧˦ t͡ɕwiən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "nói", base: "nói" }, { word: "chuyện", base: "chuyện" }]
+  - id: "vi-8382"
+    target: "Chúng tôi là lập trình viên."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ laː˨˩ ləp̚˧˨ʔ t͡ɕïŋ˨˩ viən˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "là", ref: "vi-0167" }, { word: "lập", base: "lập" }, { word: "trình", base: "trình" }, { word: "viên", base: "viên" }]
+  - id: "vi-8383"
+    target: "Tôi sẽ không xem kênh này."
+    ipa: "toi˧˧ sɛ˦ˀ˥ xəwŋ˧˧ sɛm˧˧ kəjŋ̟˧˧ naj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "không", ref: "vi-0002" }, { word: "xem", ref: "vi-0178" }, { word: "kênh", ref: "vi-3741" }, { word: "này", ref: "vi-0068" }]

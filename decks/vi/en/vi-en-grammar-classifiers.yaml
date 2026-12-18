@@ -1,0 +1,34 @@
+schema: 1
+id: "vi-en-grammar-classifiers"
+kind: "layer"
+core: "vi-grammar-classifiers"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Classifiers"
+description: "17 words for this topic, each with its Wiktionary gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Vietnamese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Classifiers"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "cai": "cái, Indicates an inanimate, tangible thing. I planted a tree."
+    "con": "con, Indicates animals. It's a small dog."
+    "chiec": "chiếc, Indicates generic inanimate tangible things. The Ivory Comb"
+    "nguoi": "người, person. Who's that woman?"
+    "qua": "quả, Refers to anything round, such as a piece of fruit. I ate a banana."
+    "trai": "trái, Refers to anything round, such as a piece of fruit. This apple is rotten."
+    "cay": "cây, Indicates stick/rod-like objects. I watered the garden."
+    "cuon": "cuốn, indicates books. I'm writing a book."
+    "buc": "bức, indicates walls, barriers, handwritten letters, drawings, paintings, photographs, sculptures or statues. Here is your letter."
+    "tam": "tấm, Used for small or seemingly insignificant things that are deemed valuable or worth cherishing. I never liked this photo."
+    "to": "tờ, Indicates paper sheet-based items, such as newspapers, magazines, political flyers, etc. This is a newspaper."
+    "ngoi": "ngôi, Indicates important structures, such as houses, buildings, markets, graves and stars. Is your house new?"
+    "can": "căn, indicates houses, apartments, rooms. Buy me a house."
+    "bai": "bài, used for compositions like songs, drawings, poems, essays, etc. I failed an exam."
+    "la": "lá, Used for thin and flat and/or leaf-like objects, such as letters, cards, flags, leaf-shaped organs, etc. The Amazon rainforest is the green lung of the Earth."
+    "hon": "hòn, Used for small, solid and roundish objects, such as rocks, pebbles, bricks, testicles, etc. There are islands in the sea."
+    "mon": "món, Indicates food dishes and valuable things, such as money, gifts, jewelry, etc. I have some gifts."
+  notes: "A noun is counted or pointed at with a classifier before it: a number, then the classifier, then the noun. Cái introduces most inanimate objects and con generally animals; more specific classifiers show shape or kind, such as quả or trái for round things like fruit, cây for stick-like objects, quyển or cuốn for books, tờ for sheets of paper and lá for smaller sheets. Classifiers are required when a quantifier is present, except for a few kinds of noun such as time units. Cái can also come before another classifier as a focus marker. Sources: Wikipedia, Vietnamese grammar; the Wiktionary classifier entries. Wiktionary glosses: cái = Indicates an inanimate, tangible thing; con = Indicates animals; chiếc = Indicates generic inanimate tangible things; người = person; quả = Refers to anything round, such as a piece of fruit; trái = Refers to anything round, such as a piece of fruit; cây = Indicates stick/rod-like objects; cuốn = indicates books; bức = indicates walls, barriers, handwritten letters, drawings, paintings, photographs, sculptures or statues; tấm = Used for small or seemingly insignificant things that are deemed valuable or worth cherishing; tờ = Indicates paper sheet-based items, such as newspapers, magazines, political flyers, etc; ngôi = Indicates important structures, such as houses, buildings, markets, graves and stars; căn = indicates houses, apartments, rooms; bài = used for compositions like songs, drawings, poems, essays, etc; lá = Used for thin and flat and/or leaf-like objects, such as letters, cards, flags, leaf-shaped organs, etc; hòn = Used for small, solid and roundish objects, such as rocks, pebbles, bricks, testicles, etc; món = Indicates food dishes and valuable things, such as money, gifts, jewelry, etc. Not checked by a native speaker."

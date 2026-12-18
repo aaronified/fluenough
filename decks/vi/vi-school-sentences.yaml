@@ -1,0 +1,136 @@
+# Sources read: 18 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-school-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13769936, #3606387, #13173382, #13904151, #5897, #14039308, #13608442, #14032827, #13769772, #13840934, #11584726, #8961932, #14039314, #8943099, #13565018, #13480534, #5767794, #5159511; English sentence ids #2241419, #1102521, #875588, #13791566, #2075, #13808585, #2318277, #13547310, #321846, #13838789, #1956046, #7452103, #10802900, #56849, #13564765, #13224345, #15921, #3043429; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8331"
+    target: "Chúng tôi cần âm nhạc."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ kən˨˩ ʔəm˧˧ ɲaːk̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "cần", ref: "vi-0170" }, { word: "âm", base: "âm" }, { word: "nhạc", base: "nhạc" }]
+  - id: "vi-8332"
+    target: "Tôi đã viết cuốn sách."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ viət̚˧˦ kuən˧˦ sajk̟̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "viết", ref: "vi-0180" }, { word: "cuốn", ref: "vi-3154" }, { word: "sách", ref: "vi-0934" }]
+  - id: "vi-8333"
+    target: "Tôi viết cuốn sách đó."
+    ipa: "toi˧˧ viət̚˧˦ kuən˧˦ sajk̟̚˧˦ ʔɗɔ˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "viết", ref: "vi-0180" }, { word: "cuốn", ref: "vi-3154" }, { word: "sách", ref: "vi-0934" }, { word: "đó", ref: "vi-0070" }]
+  - id: "vi-8334"
+    target: "Tôi nhớ cuốn sách này."
+    ipa: "toi˧˧ ɲəː˧˦ kuən˧˦ sajk̟̚˧˦ naj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "nhớ", ref: "vi-0194" }, { word: "cuốn", ref: "vi-3154" }, { word: "sách", ref: "vi-0934" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-8335"
+    target: "Tôi có lớp ngày mai."
+    ipa: "toi˧˧ kɔ˧˦ ləːp̚˧˦ ŋaj˨˩ maːj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "lớp", ref: "vi-3100" }, { word: "ngày", base: "ngày" }, { word: "mai", base: "mai" }]
+  - id: "vi-8336"
+    target: "Năm học đang bắt đầu."
+    ipa: "nam˧˧ hawk͡p̚˧˨ʔ ʔɗaːŋ˧˧ ʔɓat̚˧˦ ʔɗəw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Năm", base: "năm" }, { word: "học", base: "học" }, { word: "đang", ref: "vi-0219" }, { word: "bắt", base: "bắt" }, { word: "đầu", base: "đầu" }]
+  - id: "vi-8337"
+    target: "Tôi thích âm nhạc."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ʔəm˧˧ ɲaːk̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "âm", base: "âm" }, { word: "nhạc", base: "nhạc" }]
+  - id: "vi-8338"
+    target: "Xin chào, cô giáo."
+    ipa: "sin t͡ɕaːw˨˩ ko˧˧ zaːw˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Xin", base: "xin" }, { word: "chào", base: "chào" }, { word: "cô", base: "cô" }, { word: "giáo", base: "giáo" }]
+  - id: "vi-8339"
+    target: "Tôi có từ điển."
+    ipa: "toi˧˧ kɔ˧˦ tɨ˨˩ ʔɗiən˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "từ", base: "từ" }, { word: "điển", base: "điển" }]
+  - id: "vi-8340"
+    target: "Tôi là hiệu trưởng."
+    ipa: "toi˧˧ laː˨˩ hiəw˧˨ʔ t͡ɕɨəŋ˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "hiệu", base: "hiệu" }, { word: "trưởng", base: "trưởng" }]
+  - id: "vi-8341"
+    target: "Tôi chỉ có một câu hỏi."
+    ipa: "toi˧˧ t͡ɕi˧˩ kɔ˧˦ mot˨˩ kəw˧˧ hɔj˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "chỉ", ref: "vi-0246" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "câu", base: "câu" }, { word: "hỏi", base: "hỏi" }]
+  - id: "vi-8342"
+    target: "Tôi đang học hai ngoại ngữ."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ hawk͡p̚˧˨ʔ haːj˧˧ ŋwaːj˧˨ʔ ŋɨ˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "học", ref: "vi-0159" }, { word: "hai", ref: "vi-0123" }, { word: "ngoại", base: "ngoại" }, { word: "ngữ", base: "ngữ" }]
+  - id: "vi-8343"
+    target: "Một năm học mới đã bắt đầu."
+    ipa: "mot˨˩ nam˧˧ hawk͡p̚˧˨ʔ məːj˧˦ ʔɗaː˦ˀ˥ ʔɓat̚˧˦ ʔɗəw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Một", ref: "vi-0009" }, { word: "năm", base: "năm" }, { word: "học", base: "học" }, { word: "mới", base: "mới" }, { word: "đã", ref: "vi-0218" }, { word: "bắt", base: "bắt" }, { word: "đầu", base: "đầu" }]
+  - id: "vi-8344"
+    target: "Tôi sẽ cho bạn cuốn sách này."
+    ipa: "toi˧˧ sɛ˦ˀ˥ t͡ɕɔ˧˧ ɓan˨˩ kuən˧˦ sajk̟̚˧˦ naj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "cho", ref: "vi-0187" }, { word: "bạn", ref: "vi-0004" }, { word: "cuốn", ref: "vi-3154" }, { word: "sách", ref: "vi-0934" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-8345"
+    target: "Tôi đã viết ba chữ cái rồi."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ viət̚˧˦ ʔɓaː˧˧ t͡ɕɨ˦ˀ˥ kaːj˧˦ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "viết", ref: "vi-0180" }, { word: "ba", ref: "vi-0124" }, { word: "chữ", base: "chữ" }, { word: "cái", base: "cái" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8346"
+    target: "Tôi đã trả lời câu hỏi đó rồi."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ t͡ɕaː˧˩ ləːj˨˩ kəw˧˧ hɔj˧˩ ʔɗɔ˧˦ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "trả", base: "trả" }, { word: "lời", base: "lời" }, { word: "câu", base: "câu" }, { word: "hỏi", base: "hỏi" }, { word: "đó", ref: "vi-0070" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8347"
+    target: "Có thể bạn đã đọc cuốn này rồi."
+    ipa: "kɔ˧˦ tʰe˧˩ ɓan˨˩ ʔɗaː˦ˀ˥ ʔɗawk͡p̚˧˨ʔ kuən˧˦ naj˨˩ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", base: "có" }, { word: "thể", base: "thể" }, { word: "bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "đọc", ref: "vi-0179" }, { word: "cuốn", ref: "vi-3154" }, { word: "này", ref: "vi-0068" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8348"
+    target: "Làm ơn, tôi muốn cuốn sách đó"
+    ipa: "laːm˨˩ ʔəːn˧ toi˧˧ muən˧˦ kuən˧˦ sajk̟̚˧˦ ʔɗɔ˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Làm", base: "làm" }, { word: "ơn", base: "ơn" }, { word: "tôi", ref: "vi-0003" }, { word: "muốn", ref: "vi-0169" }, { word: "cuốn", ref: "vi-3154" }, { word: "sách", ref: "vi-0934" }, { word: "đó", ref: "vi-0070" }]

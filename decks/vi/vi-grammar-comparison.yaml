@@ -1,0 +1,105 @@
+# Sources read: 11 words, glosses and IPA from English Wiktionary entries; 2 Wiktionary examples, 9 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "hơn"
+      key: "hon"
+      ipa: "həːn˧˧"
+      forms:
+        "marker": "hơn"
+        "example": "Bạn sẽ cảm thấy tốt hơn."
+      ipas:
+        "marker": "həːn˧˧"
+        "example": "ɓan˨˩ sɛ˦ˀ˥ kaːm˧˩ tʰəj˧˦ tot˧˥ həːn˧˧"
+    - lemma: "nhất"
+      key: "nhat"
+      ipa: "ɲət̚˧˦"
+      forms:
+        "marker": "nhất"
+        "example": "Mẹ thương con nhất nhà."
+    - lemma: "bằng"
+      key: "bang"
+      ipa: "ʔɓaŋ˨˩"
+      forms:
+        "marker": "bằng"
+        "example": "Bây giờ họ cao bằng nhau."
+      ipas:
+        "marker": "ʔɓaŋ˨˩"
+        "example": "ʔɓəj˧˧ zəː˨˩ hɔ˧˨ʔ kaːw˧˧ ʔɓaŋ˨˩ ɲaw˧˧"
+    - lemma: "như"
+      key: "nhu"
+      ipa: "ɲɨ˧˧"
+      forms:
+        "marker": "như"
+        "example": "Bạn bơi được như Tôm không?"
+      ipas:
+        "marker": "ɲɨ˧˧"
+        "example": "ɓan˨˩ ʔɓəːj˧˧ ʔɗɨək̚˧˨ʔ ɲɨ˧˧ tom˧˧ xəwŋ˧˧"
+    - lemma: "giống"
+      key: "giong"
+      ipa: "zəwŋ͡m˧˦"
+      forms:
+        "marker": "giống"
+        "example": "Chúng tôi không giống bạn."
+      ipas:
+        "marker": "zəwŋ͡m˧˦"
+        "example": "t͡ɕʊwŋ͡m˧˦ toj˧˧ xəwŋ˧˧ zəwŋ͡m˧˦ ɓan˨˩"
+    - lemma: "kém"
+      key: "kem"
+      ipa: "kɛm˧˦"
+      forms:
+        "marker": "kém"
+        "example": "Một người với mắt kém không thể nhìn được xa."
+      ipas:
+        "marker": "kɛm˧˦"
+        "example": "mot˨˩ ŋɨəj˨˩ vəːj˧˦ mat̚˧˦ kɛm˧˦ xəwŋ˧˧ tʰe˧˩ ɲin˨˩ ʔɗɨək̚˧˨ʔ saː˧˧"
+    - lemma: "càng"
+      key: "cang"
+      ipa: "kaːŋ˨˩"
+      forms:
+        "marker": "càng"
+        "example": "Bản nhạc này càng nghe càng thấy hay."
+    - lemma: "quá"
+      key: "qua"
+      ipa: "kwaː˧˦"
+      forms:
+        "marker": "quá"
+        "example": "Đừng có mà làm quá lên."
+      ipas:
+        "marker": "kwaː˧˦"
+        "example": "ʔɗɨŋ˨˩ kɔ˧˦ maː˨˩ laːm˨˩ kwaː˧˦ len˧˧"
+    - lemma: "hơn nữa"
+      key: "hon-nua"
+      ipa: "həːn˧˧ nɨə˦ˀ˥"
+      forms:
+        "marker": "hơn nữa"
+        "example": "Xin nói to hơn nữa ạ."
+      ipas:
+        "marker": "həːn˧˧ nɨə˦ˀ˥"
+        "example": "sin˧˧ nɔj˧˦ tɔ˧˧ həːn˧˧ nɨə˦ˀ˥ ʔaː˧˨ʔ"
+    - lemma: "thua"
+      key: "thua"
+      ipa: "tʰuə˧˧"
+      forms:
+        "marker": "thua"
+        "example": "Nếu bạn cười, bạn thua."
+      ipas:
+        "marker": "tʰuə˧˧"
+        "example": "new˧˦ ɓan˨˩ kɨəj˨˩ ɓan˨˩ tʰuə˧˧"
+    - lemma: "khác"
+      key: "khac"
+      ipa: "xaːk̚˧˦"
+      forms:
+        "marker": "khác"
+        "example": "Hãy thử một cánh cửa khác."
+      ipas:
+        "marker": "xaːk̚˧˦"
+        "example": "haj˦ˀ˥ tʰɨ˧˩ mot˨˩ kajŋ̟˧˦ kɨə˧˩ xaːk̚˧˦"

@@ -1,0 +1,99 @@
+# Sources read: 10 words, glosses and IPA from English Wiktionary entries; 3 Wiktionary examples, 7 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "rằng"
+      key: "rang"
+      ipa: "zaŋ˨˩"
+      forms:
+        "marker": "rằng"
+        "example": "Chúng tôi nghĩ rằng ..."
+      ipas:
+        "marker": "zaŋ˨˩"
+        "example": "t͡ɕʊwŋ͡m˧˦ toj˧˧ ŋi˦ˀ˥ zaŋ˨˩"
+    - lemma: "nói"
+      key: "noi"
+      ipa: "nɔj˧˦"
+      forms:
+        "marker": "nói"
+        "example": "Bạn có nói tiếng Anh không?"
+      ipas:
+        "marker": "nɔj˧˦"
+        "example": "ɓan˨˩ kɔ˧˦ nɔj˧˦ tiəŋ˧˦ ʔajŋ̟˧˧ xəwŋ˧˧"
+    - lemma: "bảo"
+      key: "bao"
+      ipa: "ʔɓaːw˧˩"
+      forms:
+        "marker": "bảo"
+        "example": "Nó bảo thứ hai nghỉ."
+      ipas:
+        "marker": "ʔɓaːw˧˩"
+        "example": "nɔ˧˦ ʔɓaːw˧˩ tʰɨ˧˦ haːj˧˧ ŋi˧˩"
+    - lemma: "hỏi"
+      key: "hoi"
+      ipa: "hɔj˧˩"
+      forms:
+        "marker": "hỏi"
+        "example": "Tôi hỏi \"tên bạn là gì?\"."
+      ipas:
+        "marker": "hɔj˧˩"
+        "example": "toi˧˧ hɔj˧˩ ten˧˧ ɓan˨˩ laː˨˩ zi˨˩"
+    - lemma: "kể"
+      key: "ke"
+      ipa: "ke˧˩"
+      forms:
+        "marker": "kể"
+        "example": "Tôi và vợ kể cho nhau nghe mọi thứ."
+      ipas:
+        "marker": "ke˧˩"
+        "example": "toi˧˧ va˨˩ vəː˧˨ʔ ke˧˩ t͡ɕɔ˧˧ ɲaw˧˧ ŋɛ˧˧ mɔj˧˨ʔ tʰɨ˧˦"
+    - lemma: "nghe nói"
+      key: "nghe-noi"
+      ipa: "ŋɛ˧˧ nɔj˧˦"
+      forms:
+        "marker": "nghe nói"
+        "example": "Tôi nghe nói anh ta đã rất giàu."
+      ipas:
+        "marker": "ŋɛ˧˧ nɔj˧˦"
+        "example": "toi˧˧ ŋɛ˧˧ nɔj˧˦ ʔajŋ̟˧˧ taː˧˧ ʔɗaː˦ˀ˥ zət̚˧˦ zaw˨˩"
+    - lemma: "theo"
+      key: "theo"
+      ipa: "tʰɛw˧˧"
+      forms:
+        "marker": "theo"
+        "example": "Theo điều tra dân số Hoa Kỳ..."
+    - lemma: "trả lời"
+      key: "tra-loi"
+      ipa: "t͡ɕaː˧˩ ləːj˨˩"
+      forms:
+        "marker": "trả lời"
+        "example": "Anh ta trả lời ngắn gọn."
+      ipas:
+        "marker": "t͡ɕaː˧˩ ləːj˨˩"
+        "example": "ʔajŋ̟˧˧ taː˧˧ t͡ɕaː˧˩ ləːj˨˩ ŋan˧˦ ɣɔn˧˨ʔ"
+    - lemma: "hứa"
+      key: "hua"
+      ipa: "hɨə˧˦"
+      forms:
+        "marker": "hứa"
+        "example": "Cậu đã không giữ lời hứa."
+      ipas:
+        "marker": "hɨə˧˦"
+        "example": "kəw˧˨ʔ ʔɗaː˦ˀ˥ xəwŋ˧˧ zɨ˦ˀ˥ ləːj˨˩ hɨə˧˦"
+    - lemma: "yêu cầu"
+      key: "yeu-cau"
+      ipa: "ʔiəw˧˧ kəw˨˩"
+      forms:
+        "marker": "yêu cầu"
+        "example": "Vị trí này không yêu cầu bằng cấp."
+      ipas:
+        "marker": "ʔiəw˧˧ kəw˨˩"
+        "example": "vi˧˨ʔ t͡ɕi˧˦ naj˨˩ xəwŋ˧˧ ʔiəw˧˧ kəw˨˩ ʔɓaŋ˨˩ kəp̚˧˦"

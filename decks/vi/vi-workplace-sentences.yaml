@@ -1,0 +1,66 @@
+# Sources read: 8 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-workplace-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #11402446, #14039310, #14039311, #14039312, #11364078, #11266550, #11392785, #13858638; English sentence ids #9149546, #11369691, #11369690, #11369690, #8359732, #3722941, #11392783, #8958590; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8399"
+    target: "Tôi thích kế hoạch này."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ke˧˦ hwajk̟̚˧˨ʔ naj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "kế", base: "kế" }, { word: "hoạch", base: "hoạch" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-8400"
+    target: "Họ đã hoàn thành năm học."
+    ipa: "hɔ˧˨ʔ ʔɗaː˦ˀ˥ hwaːn˨˩ tʰajŋ̟˨˩ nam˧˧ hawk͡p̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "đã", ref: "vi-0218" }, { word: "hoàn", base: "hoàn" }, { word: "thành", base: "thành" }, { word: "năm", base: "năm" }, { word: "học", base: "học" }]
+  - id: "vi-8401"
+    target: "Chúng tôi đã hoàn thành năm học."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaː˦ˀ˥ hwaːn˨˩ tʰajŋ̟˨˩ nam˧˧ hawk͡p̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đã", ref: "vi-0218" }, { word: "hoàn", base: "hoàn" }, { word: "thành", base: "thành" }, { word: "năm", base: "năm" }, { word: "học", base: "học" }]
+  - id: "vi-8402"
+    target: "Chúng ta đã hoàn thành năm học."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔɗaː˦ˀ˥ hwaːn˨˩ tʰajŋ̟˨˩ nam˧˧ hawk͡p̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "đã", ref: "vi-0218" }, { word: "hoàn", base: "hoàn" }, { word: "thành", base: "thành" }, { word: "năm", base: "năm" }, { word: "học", base: "học" }]
+  - id: "vi-8403"
+    target: "Bạn cần hợp tác hơn một chút."
+    ipa: "ɓan˨˩ kən˨˩ həːp̚˧˨ʔ taːk̚˧˦ həːn˧˧ mot̚˧˨ʔ t͡ɕut̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "cần", ref: "vi-0170" }, { word: "hợp", base: "hợp" }, { word: "tác", base: "tác" }, { word: "hơn", ref: "vi-0253" }, { word: "một", base: "một" }, { word: "chút", base: "chút" }]
+  - id: "vi-8404"
+    target: "Bạn có thể hoàn thành nó ở nhà."
+    ipa: "ɓan˨˩ kɔ˧˦ tʰe˧˩ hwaːn˨˩ tʰajŋ̟˨˩ nɔ˧˦ ʔəː˧˩ ɲaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "hoàn", base: "hoàn" }, { word: "thành", base: "thành" }, { word: "nó", ref: "vi-0060" }, { word: "ở", base: "ở" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-8405"
+    target: "Tôi đã hoàn thành dự án quan trọng đó."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ hwaːn˨˩ tʰajŋ̟˨˩ zɨ˧˨ʔ ʔaːn˧˦ kwaːn˧˧ t͡ɕawŋ͡m˧˨ʔ ʔɗɔ˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "hoàn", base: "hoàn" }, { word: "thành", base: "thành" }, { word: "dự", base: "dự" }, { word: "án", base: "án" }, { word: "quan", base: "quan" }, { word: "trọng", base: "trọng" }, { word: "đó", ref: "vi-0070" }]
+  - id: "vi-8406"
+    target: "Có ca đêm"
+    ipa: "kɔ˧˦ kaː˧˧ ʔɗem˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", base: "có" }, { word: "ca", ref: "vi-4217" }, { word: "đêm", ref: "vi-0427" }]

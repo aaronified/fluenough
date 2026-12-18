@@ -1,0 +1,24 @@
+# Sources read: 2 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-market-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13666136, #13896412; English sentence ids #5791132, #13891184; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8198"
+    target: "Tôi thích cửa hàng này."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ kɨə˧˩ haːŋ˨˩ naj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "cửa", base: "cửa" }, { word: "hàng", base: "hàng" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-8199"
+    target: "Bạn sẽ đi ra cửa hàng nào?"
+    ipa: "ɓan˨˩ sɛ˦ˀ˥ ʔɗi˧˧ zaː˧˧ kɨə˧˩ haːŋ˨˩ naːw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "sẽ", ref: "vi-0220" }, { word: "đi", ref: "vi-0163" }, { word: "ra", ref: "vi-0204" }, { word: "cửa", base: "cửa" }, { word: "hàng", base: "hàng" }, { word: "nào", ref: "vi-0034" }]

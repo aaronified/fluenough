@@ -1,0 +1,108 @@
+# Sources read: 12 words, glosses and IPA from English Wiktionary entries; 5 Wiktionary examples, 7 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-imperative"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "hãy"
+      key: "hay"
+      ipa: "haj˦ˀ˥"
+      forms:
+        "marker": "hãy"
+        "example": "Hãy cho biết ..."
+      ipas:
+        "marker": "haj˦ˀ˥"
+        "example": "haj˦ˀ˥ t͡ɕɔ˧˧ ʔɓiət̚˧˦"
+    - lemma: "đừng"
+      key: "dung"
+      ipa: "ʔɗɨŋ˨˩"
+      forms:
+        "marker": "đừng"
+        "example": "Đừng cho chó vào bên trong."
+      ipas:
+        "marker": "ʔɗɨŋ˨˩"
+        "example": "ʔɗɨŋ˨˩ t͡ɕɔ˧˧ t͡ɕɔ˧˦ vaːw˨˩ ʔɓen˧˧ t͡ɕawŋ͡m˧˧"
+    - lemma: "chớ"
+      key: "cho"
+      ipa: "t͡ɕəː˧˦"
+      forms:
+        "marker": "chớ"
+        "example": "Chớ có chỉ tay năm ngón vô mặt thiên hạ."
+    - lemma: "đi"
+      key: "di"
+      ipa: "ʔɗi˧˧"
+      forms:
+        "marker": "đi"
+        "example": "Thôi dẹp đi!"
+    - lemma: "nào"
+      key: "nao"
+      ipa: "naːw˨˩"
+      forms:
+        "marker": "nào"
+        "example": "Nào anh em ơi !"
+    - lemma: "nhé"
+      key: "nhe"
+      ipa: "ɲɛ˧˦"
+      forms:
+        "marker": "nhé"
+        "example": "Tiện thể mua dùm tớ hộp sữa nhé !"
+    - lemma: "xin"
+      key: "xin"
+      ipa: "sin˧˧"
+      forms:
+        "marker": "xin"
+        "example": "Xin hãy dừng lại ở đây."
+      ipas:
+        "marker": "sin˧˧"
+        "example": "sin˧˧ haj˦ˀ˥ zɨŋ˨˩ laːj˧˨ʔ ʔəː˧˩ ʔɗəj˧˧"
+    - lemma: "làm ơn"
+      key: "lam-on"
+      ipa: "laːm˨˩ ʔəːn˧"
+      forms:
+        "marker": "làm ơn"
+        "example": "Làm ơn báo cho tôi biết."
+      ipas:
+        "marker": "laːm˨˩ ʔəːn˧"
+        "example": "laːm˨˩ ʔəːn˧ ʔɓaːw˧˦ t͡ɕɔ˧˧ toi˧˧ ʔɓiət̚˧˦"
+    - lemma: "mời"
+      key: "moi"
+      ipa: "məːj˨˩"
+      forms:
+        "marker": "mời"
+        "example": "Ai đã mời bạn đến đây?"
+      ipas:
+        "marker": "məːj˨˩"
+        "example": "ʔaːj˧˧ ʔɗaː˦ˀ˥ məːj˨˩ ɓan˨˩ ʔɗen˧˦ ʔɗəj˧˧"
+    - lemma: "cứ"
+      key: "cu"
+      ipa: "kɨ˧˦"
+      forms:
+        "marker": "cứ"
+        "example": "Cứ trả lời câu hỏi đi!"
+      ipas:
+        "marker": "kɨ˧˦"
+        "example": "kɨ˧˦ t͡ɕaː˧˩ ləːj˨˩ kəw˧˧ hɔj˧˩ ʔɗi˧˧"
+    - lemma: "thôi"
+      key: "thoi"
+      ipa: "tʰoj˧˧"
+      forms:
+        "marker": "thôi"
+        "example": "Tôi sẽ quay lại sớm thôi."
+      ipas:
+        "marker": "tʰoj˧˧"
+        "example": "toi˧˧ sɛ˦ˀ˥ kwaj˧˧ laːj˧˨ʔ səːm˧˦ tʰoj˧˧"
+    - lemma: "nhanh lên"
+      key: "nhanh-len"
+      ipa: "ɲajŋ̟˧˧ len˧˧"
+      forms:
+        "marker": "nhanh lên"
+        "example": "Chúng ta cần phải nhanh lên."
+      ipas:
+        "marker": "ɲajŋ̟˧˧ len˧˧"
+        "example": "t͡ɕʊwŋ͡m˧˦ taː˧˧ kən˨˩ faːj˧˩ ɲajŋ̟˧˧ len˧˧"

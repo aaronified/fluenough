@@ -1,0 +1,178 @@
+# Sources read: 24 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-everyday-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13340688, #13340692, #13634507, #13598371, #13598372, #13599483, #13640904, #9715082, #9715084, #13726692, #5150623, #5758794, #8978156, #9726029, #9734507, #13472323, #8982180, #13769905, #3839496, #14034873, #13344118, #8992788, #13344315, #13472280; English sentence ids #6874275, #6874275, #4397502, #7855547, #7855547, #4495273, #2549265, #2843432, #2843432, #263263, #2210900, #511852, #1886656, #3818735, #24435, #319344, #1124621, #1183190, #3835781, #14019500, #1797684, #444986, #9201096, #436791; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8005"
+    target: "Chúng ta là đàn ông."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ laː˨˩ ʔɗaːn˨˩ ʔəwŋ͡m˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "là", ref: "vi-0167" }, { word: "đàn", base: "đàn" }, { word: "ông", base: "ông" }]
+  - id: "vi-8006"
+    target: "Chúng tôi là đàn ông."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ laː˨˩ ʔɗaːn˨˩ ʔəwŋ͡m˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "là", ref: "vi-0167" }, { word: "đàn", base: "đàn" }, { word: "ông", base: "ông" }]
+  - id: "vi-8007"
+    target: "Chúng tôi là cha mẹ."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ laː˨˩ t͡ɕaː˧˧ mɛ˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "là", ref: "vi-0167" }, { word: "cha", base: "cha" }, { word: "mẹ", base: "mẹ" }]
+  - id: "vi-8008"
+    target: "Chúng ta là họ hàng."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ laː˨˩ hɔ˧˨ʔ haːŋ˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "là", ref: "vi-0167" }, { word: "họ", base: "họ" }, { word: "hàng", base: "hàng" }]
+  - id: "vi-8009"
+    target: "Chúng tôi là họ hàng."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ laː˨˩ hɔ˧˨ʔ haːŋ˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "là", ref: "vi-0167" }, { word: "họ", base: "họ" }, { word: "hàng", base: "hàng" }]
+  - id: "vi-8010"
+    target: "Gia đình là gia đình."
+    ipa: "zaː˧˧ ʔɗïŋ˨˩ laː˨˩ zaː˧˧ ʔɗïŋ˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Gia", base: "gia" }, { word: "đình", base: "đình" }, { word: "là", ref: "vi-0167" }]
+  - id: "vi-8011"
+    target: "Họ là anh em trai."
+    ipa: "hɔ˧˨ʔ laː˨˩ ʔajŋ̟˧˧ ʔɛm˧˧ t͡ɕaːj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "là", ref: "vi-0167" }, { word: "anh", base: "anh" }, { word: "em", base: "em" }, { word: "trai", base: "trai" }]
+  - id: "vi-8012"
+    target: "Chúng tôi không có nước."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ xəwŋ˧˧ kɔ˧˦ nɨək˧˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "nước", ref: "vi-0010" }]
+  - id: "vi-8013"
+    target: "Chúng ta không có nước."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ xəwŋ˧˧ kɔ˧˦ nɨək˧˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "nước", ref: "vi-0010" }]
+  - id: "vi-8014"
+    target: "Chúng ta là vợ chồng."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ laː˨˩ vəː˧˨ʔ t͡ɕəwŋ͡m˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "là", ref: "vi-0167" }, { word: "vợ", base: "vợ" }, { word: "chồng", base: "chồng" }]
+  - id: "vi-8015"
+    target: "Sao bạn không ở đây?"
+    ipa: "saːw˧˧ ɓan˨˩ xəwŋ˧˧ ʔəː˧˩ ʔɗəj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "bạn", ref: "vi-0004" }, { word: "không", ref: "vi-0002" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }]
+  - id: "vi-8016"
+    target: "Nó là em trai tôi."
+    ipa: "nɔ˧˦ laː˨˩ ʔɛm˧˧ t͡ɕaːj˧˧ toi˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "là", ref: "vi-0167" }, { word: "em", base: "em" }, { word: "trai", base: "trai" }, { word: "tôi", ref: "vi-0003" }]
+  - id: "vi-8017"
+    target: "Bạn muốn ăn khi nào?"
+    ipa: "ɓan˨˩ muən˧˦ ʔan˧˧ xi˧˧ naːw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "muốn", ref: "vi-0169" }, { word: "ăn", ref: "vi-0161" }, { word: "khi", base: "khi" }, { word: "nào", base: "nào" }]
+  - id: "vi-8018"
+    target: "Bạn nghĩ tôi muốn gì?"
+    ipa: "ɓan˨˩ ŋi˦ˀ˥ toi˧˧ muən˧˦ zi˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "nghĩ", ref: "vi-0202" }, { word: "tôi", ref: "vi-0003" }, { word: "muốn", ref: "vi-0169" }, { word: "gì", ref: "vi-0033" }]
+  - id: "vi-8019"
+    target: "Bạn nghĩ bạn là ai?"
+    ipa: "ɓan˨˩ ŋi˦ˀ˥ ɓan˨˩ laː˨˩ ʔaːj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "nghĩ", ref: "vi-0202" }, { word: "là", ref: "vi-0167" }, { word: "ai", ref: "vi-0032" }]
+  - id: "vi-8020"
+    target: "Bố tôi yêu mẹ tôi."
+    ipa: "ʔɓo˧˦ toi˧˧ ʔiəw˧˧ mɛ˧˨ʔ toi˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bố", ref: "vi-0082" }, { word: "tôi", ref: "vi-0003" }, { word: "yêu", ref: "vi-0172" }, { word: "mẹ", ref: "vi-0084" }]
+  - id: "vi-8021"
+    target: "Tôi không muốn kết hôn."
+    ipa: "toi˧˧ xəwŋ˧˧ muən˧˦ ket̚˧˦ hon˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "kết", base: "kết" }, { word: "hôn", base: "hôn" }]
+  - id: "vi-8022"
+    target: "Tôi không có em gái."
+    ipa: "toi˧˧ xəwŋ˧˧ kɔ˧˦ ʔɛm˧˧ ɣaːj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "em", base: "em" }, { word: "gái", base: "gái" }]
+  - id: "vi-8023"
+    target: "Tôi có ba em trai."
+    ipa: "toi˧˧ kɔ˧˦ ʔɓaː˧˧ ʔɛm˧˧ t͡ɕaːj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "ba", ref: "vi-0124" }, { word: "em", base: "em" }, { word: "trai", base: "trai" }]
+  - id: "vi-8024"
+    target: "Chúng tôi là một."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ laː˨˩ mot˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }]
+  - id: "vi-8025"
+    target: "Chúng tôi cần bạn."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ kən˨˩ ɓan˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "cần", ref: "vi-0170" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-8026"
+    target: "Tôi sống ở đây."
+    ipa: "toi˧˧ səwŋ͡m˧˦ ʔəː˧˩ ʔɗəj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sống", ref: "vi-0158" }, { word: "ở", base: "ở" }, { word: "đây", ref: "vi-0071" }]
+  - id: "vi-8028"
+    target: "Họ là phụ nữ."
+    ipa: "hɔ˧˨ʔ laː˨˩ fu˧˨ʔ nɨ˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "là", ref: "vi-0167" }, { word: "phụ", base: "phụ" }, { word: "nữ", base: "nữ" }]
+  - id: "vi-8029"
+    target: "Tôi yêu vợ tôi."
+    ipa: "toi˧˧ ʔiəw˧˧ vəː˧˨ʔ toi˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "yêu", ref: "vi-0172" }, { word: "vợ", ref: "vi-0098" }]

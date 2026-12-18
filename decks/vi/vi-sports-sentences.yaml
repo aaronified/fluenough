@@ -1,0 +1,59 @@
+# Sources read: 7 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-sports-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13340698, #13769849, #13897658, #11264879, #13903901, #13903902, #8978160; English sentence ids #6806516, #251644, #13897367, #6267980, #13903888, #13903888, #1295005; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8448"
+    target: "Tôi đã chơi đá bóng."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ t͡ɕəːj˧˧ ʔɗaː˧˦ ʔɓawŋ͡m˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "chơi", ref: "vi-0515" }, { word: "đá", base: "đá" }, { word: "bóng", base: "bóng" }]
+  - id: "vi-8449"
+    target: "Bố tôi thích quần vợt."
+    ipa: "ʔɓo˧˦ toi˧˧ tʰïk̟̚˧˦ kwən˨˩ vəːt̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bố", ref: "vi-0082" }, { word: "tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "quần", base: "quần" }, { word: "vợt", base: "vợt" }]
+  - id: "vi-8450"
+    target: "Tôi không chơi thể thao."
+    ipa: "toi˧˧ xəwŋ˧˧ t͡ɕəːj˧˧ tʰe˧˩ tʰaːw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "chơi", ref: "vi-0515" }, { word: "thể", base: "thể" }, { word: "thao", base: "thao" }]
+  - id: "vi-8451"
+    target: "Tôi biết chơi quần vợt."
+    ipa: "toi˧˧ ʔɓiət̚˧˦ t͡ɕəːj˧˧ kwən˨˩ vəːt̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "biết", ref: "vi-0173" }, { word: "chơi", ref: "vi-0515" }, { word: "quần", base: "quần" }, { word: "vợt", base: "vợt" }]
+  - id: "vi-8452"
+    target: "Chúng ta sẽ chơi bóng đá."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ sɛ˦ˀ˥ t͡ɕəːj˧˧ ʔɓawŋ͡m˧˦ ʔɗaː˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "sẽ", ref: "vi-0220" }, { word: "chơi", ref: "vi-0515" }, { word: "bóng", base: "bóng" }, { word: "đá", base: "đá" }]
+  - id: "vi-8453"
+    target: "Chúng tôi sẽ chơi bóng đá."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ sɛ˦ˀ˥ t͡ɕəːj˧˧ ʔɓawŋ͡m˧˦ ʔɗaː˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "sẽ", ref: "vi-0220" }, { word: "chơi", ref: "vi-0515" }, { word: "bóng", base: "bóng" }, { word: "đá", base: "đá" }]
+  - id: "vi-8454"
+    target: "Tôi yêu võ thuật!"
+    ipa: "toi˧˧ ʔiəw˧˧ vɔ˦ˀ˥ tʰwət̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "yêu", ref: "vi-0172" }, { word: "võ", base: "võ" }, { word: "thuật", base: "thuật" }]
