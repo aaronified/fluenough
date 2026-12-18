@@ -35,3 +35,41 @@ Decisions made by the builder:
 Left for the owner: a Thai speaker's review of `docs/review-queue/th.md` (which reading system to keep, whether the frequency-agnostic word list is A1). Branch to delete after merge: `decks/th-a1-wave1`.
 
 The one Sonnet review found a duplicate motorcycle card in the time unit, a wrong `pos` (สุนัข), and a few thin glosses; fixed on the branch.
+
+
+## 4. Completion pass, 2026-12-17/18
+
+Owner order: "Complete = Wiktionary+Tatoeba maximum, or B1 plan + culture (72 cards), whichever is smaller; add situations wherever possible; no made-up content". Method as for [Indonesian](Deck-Work-Queue-ID.md) and [Italian](Deck-Work-Queue-IT.md): words from the kaikki Thai dump (2026-10-30; Paiboon reading, IPA, gloss as one entry gives them), ordered with the hermitdave OpenSubtitles list; sentences only real Tatoeba tha-eng pairs (CC BY 2.0 FR) cut into Wiktionary words with a longest-match segmenter; nothing composed. Computed with the `B1Progress.of` logic from `decks/index.json` on decks-live.
+
+### B1Progress before and after
+
+| Measure | Before (2026-12-17) | After (2026-12-18) |
+|---|---|---|
+| Stage | Beta | Complete (every unit to B1 written; 14 units short of plan) |
+| Planned words to B1 | 3,047 | 3,065 (the path plan was raised in units where cards exceed it; none lowered) |
+| Written words (each unit capped at its plan) | 947 (31 percent) | 2,985 (97 percent) |
+| Grammar topics written | 0 of 18 (index counted 18) | 16 of 16 (index) |
+| Units written | 27 of 86 | 87 of 87 |
+| Culture cards (genre `culture`) | 0 of 72 | 3 of 72 (plus 32 proverbs, not counted) |
+| Situations | none | `th-situations.yaml`, 11 sheets, plus phrase cards from Tatoeba |
+
+### Merged on decks-live (each with CI green and one Sonnet review whose blocking findings were fixed)
+
+| PR | What |
+|---|---|
+| #2230 | 42 A2/B1 word units, th-5000 to th-6946 minus 80 removed (religious jargon, off-theme, wrong sense); review fixed wrong glosses and pos |
+| #2232 | 17 grammar and script decks (consonants 44, vowels 25, tones, tone rules, vowel length, aspiration), 12 sentences decks from Tatoeba (th-8000 range) |
+| #2234 | 11 situation sheets and Tatoeba phrase cards |
+| #2235 | 32 proverbs from Wiktionary (`th-proverbs-1`) |
+| #2238 | 173 more word cards (th-7000 to th-7172) |
+| #2240 | 55 Tatoeba sentences decks for the word units, 405 cards (th-9100 range), sense checked |
+| #2241 | `th-topics.yaml`, 17 topics over existing decks |
+| #2239 | culture: 3 cards, lines by long-dead authors quoted on Wiktionary |
+
+### Remaining gaps and exhausted sources
+
+- **Culture is 3 of 72.** The reachable pool was about 41 Wiktionary quotations by Damrong, Vajiravudh, Chulalongkorn and Thiphakorawong. About 40 did not match the dump's romanisation exactly, and 17 more failed the rule that every Thai word in `source.work` carries a reading (titles such as นิทานโบรานคดี do not split into Wiktionary words and no reading may be composed). Thai Wikisource has Thai originals only; English Wikisource has no aligned text; Gutenberg has no Thai-English text; the Ramkhamhaeng inscription's Thai is a modern rendition that does not split. Authors with no verified death year (Bidyalongkorn, Khun Samahan, Phra Wichian Pricha) were not used. Needs: a source for title readings, or the owner relaxing the `work` reading rule for Thai. Gutendex and the Wikipedia action APIs were not usable (429).
+- **Words:** 14 units are under plan, with the Wiktionary pool exhausted: weddings 36 of 51, travel 41 of 62, appearance 45 of 56, abstract-words 52 of 62, opinions 52 of 57, festivals 36 of 41, chores 42 of 46, environment 53 of 56, plus a few cards each in news, cinema, relationships, housing, emergencies and calendar. The remaining candidates were off-theme, wrong-sense, religious jargon or vulgar. Word cards carry no examples (Thai is not in `FILLED_LANGUAGES`); the sentences decks hold the real Tatoeba pairs.
+- **Grammar:** polite-particles, register and classifiers are thin (few Tatoeba pairs with clear markers); about 9 markers had no usable sentence (เมื่อไหร่, เท่าไหร่ lack readings in the dump); the situation phrase for "how do I get there" was dropped because the dump has no "how" sense for ยังไง.
+- **Readings:** the A1 cards mix Paiboon and RTGS-like spellings (th-0001 to th-0030 versus the rest); `docs/review-queue/th.md` lists this for a Thai reviewer. Nothing is checked by a Thai speaker. Five situation icons (hotel, post, bank, greeting, emergency) need app 0.10.3 or newer.
+- Branches left for the owner to delete: `decks/th-c-words`, `decks/th-c-words2`, `decks/th-c-grammar`, `decks/th-c-situations`, `decks/th-c-culture`, `decks/th-c-culture2`, `decks/th-c-sentences`, `decks/th-c-topics`.
