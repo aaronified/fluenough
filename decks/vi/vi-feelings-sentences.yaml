@@ -1,0 +1,45 @@
+# Sources read: 5 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-feelings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13493222, #5793, #9734325, #13888039, #13344051; English sentence ids #13490916, #1630, #2358403, #1356775, #9483418; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8411"
+    target: "Tôi cho họ hi vọng."
+    ipa: "toi˧˧ t͡ɕɔ˧˧ hɔ˧˨ʔ hi˧˧ vawŋ͡m˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cho", ref: "vi-0187" }, { word: "họ", ref: "vi-0061" }, { word: "hi", base: "hi" }, { word: "vọng", base: "vọng" }]
+  - id: "vi-8412"
+    target: "Tôi có ước mơ."
+    ipa: "toi˧˧ kɔ˧˦ ʔɨək̚˧˦ məː˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "ước", base: "ước" }, { word: "mơ", base: "mơ" }]
+  - id: "vi-8413"
+    target: "Bố mẹ rất yêu thương tôi."
+    ipa: "ʔɓo˧˦ mɛ˧˨ʔ zət̚˧˦ ʔiəw˧˧ tʰɨəŋ˧˧ toi˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bố", base: "bố" }, { word: "mẹ", base: "mẹ" }, { word: "rất", ref: "vi-0214" }, { word: "yêu", base: "yêu" }, { word: "thương", base: "thương" }, { word: "tôi", ref: "vi-0003" }]
+  - id: "vi-8414"
+    target: "Tôi thất vọng."
+    ipa: "toi˧˧ tʰət̚˧˦ vawŋ͡m˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thất", base: "thất" }, { word: "vọng", base: "vọng" }]
+  - id: "vi-8415"
+    target: "Điên rồi."
+    ipa: "ʔɗiən˧˧ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Điên", ref: "vi-4526" }, { word: "rồi", ref: "vi-0243" }]

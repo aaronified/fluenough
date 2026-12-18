@@ -1,0 +1,38 @@
+# Sources read: 4 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-pronouns-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #14032835, #13333975, #12017297, #5172055; English sentence ids #11864467, #2652938, #2111726, #2203695; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8000"
+    target: "Xin chào mọi người."
+    ipa: "sin t͡ɕaːw˨˩ mɔj˧˨ʔ ŋɨəj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Xin", base: "xin" }, { word: "chào", base: "chào" }, { word: "mọi", base: "mọi" }, { word: "người", base: "người" }]
+  - id: "vi-8001"
+    target: "Cảm ơn tất cả mọi người."
+    ipa: "kaːm˧˩ ʔəːn˧ tət̚˧˦ kaː˧˩ mɔj˧˨ʔ ŋɨəj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cảm", base: "cảm" }, { word: "ơn", base: "ơn" }, { word: "tất", base: "tất" }, { word: "cả", base: "cả" }, { word: "mọi", base: "mọi" }, { word: "người", base: "người" }]
+  - id: "vi-8003"
+    target: "Tôi đây."
+    ipa: "toi˧˧ ʔɗəj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đây", ref: "vi-0071" }]
+  - id: "vi-8004"
+    target: "Ai đây?"
+    ipa: "ʔaːj˧˧ ʔɗəj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ai", ref: "vi-0032" }, { word: "đây", ref: "vi-0071" }]

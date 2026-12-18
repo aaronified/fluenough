@@ -1,0 +1,185 @@
+# Sources read: 25 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-work-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13666132, #13896758, #13634632, #13634635, #13340833, #13431404, #13769794, #13271032, #13249716, #13980680, #592846, #14028724, #13769963, #13896757, #13339896, #13339897, #13430803, #13430805, #14032829, #13634631, #4604722, #13640365, #2712353, #13344127, #13173363; English sentence ids #5839984, #256018, #3143497, #3143497, #5858491, #12698238, #5166592, #2276129, #456443, #5707133, #1056859, #8975828, #3573699, #256018, #9943118, #9943118, #11381422, #11381422, #13405186, #3143502, #2855483, #2713754, #495717, #3151475, #872849; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8148"
+    target: "Tôi là một diễn viên."
+    ipa: "toi˧˧ laː˨˩ mot˨˩ ziən˦ˀ˥ viən˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "diễn", base: "diễn" }, { word: "viên", base: "viên" }]
+  - id: "vi-8149"
+    target: "Tôi là một bác sĩ."
+    ipa: "toi˧˧ laː˨˩ mot˨˩ ʔɓaːk̚˧˦ si˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
+  - id: "vi-8150"
+    target: "Chúng tôi là bác sĩ."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ laː˨˩ ʔɓaːk̚˧˦ si˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "là", ref: "vi-0167" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
+  - id: "vi-8151"
+    target: "Chúng ta là bác sĩ."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ laː˨˩ ʔɓaːk̚˧˦ si˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "là", ref: "vi-0167" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
+  - id: "vi-8152"
+    target: "Tôi bắt đầu công việc."
+    ipa: "toi˧˧ ʔɓat̚˧˦ ʔɗəw˨˩ kəwŋ͡m˧˧ viək̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "bắt", base: "bắt" }, { word: "đầu", base: "đầu" }, { word: "công", base: "công" }, { word: "việc", base: "việc" }]
+  - id: "vi-8153"
+    target: "Ai đưa tiền cho bạn?"
+    ipa: "ʔaːj˧˧ ʔɗɨə˧˧ tiən˨˩ t͡ɕɔ˧˧ ɓan˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ai", ref: "vi-0032" }, { word: "đưa", ref: "vi-0189" }, { word: "tiền", ref: "vi-0596" }, { word: "cho", base: "cho" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-8154"
+    target: "Tôi yêu công ty này."
+    ipa: "toi˧˧ ʔiəw˧˧ kəwŋ͡m˧˧ ti˧˧ naj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "yêu", ref: "vi-0172" }, { word: "công", base: "công" }, { word: "ty", base: "ty" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-8155"
+    target: "Tôi không cần luật sư."
+    ipa: "toi˧˧ xəwŋ˧˧ kən˨˩ lwət̚˧˨ʔ sɨ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "cần", ref: "vi-0170" }, { word: "luật", base: "luật" }, { word: "sư", base: "sư" }]
+  - id: "vi-8156"
+    target: "Mẹ tôi là giáo viên."
+    ipa: "mɛ˧˨ʔ toi˧˧ laː˨˩ zaːw˧˦ viən˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mẹ", ref: "vi-0084" }, { word: "tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "giáo", base: "giáo" }, { word: "viên", base: "viên" }]
+  - id: "vi-8157"
+    target: "Anh tôi là bác sĩ."
+    ipa: "ʔajŋ̟˧˧ toi˧˧ laː˨˩ ʔɓaːk̚˧˦ si˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
+  - id: "vi-8158"
+    target: "Anh tôi là giáo viên."
+    ipa: "ʔajŋ̟˧˧ toi˧˧ laː˨˩ zaːw˧˦ viən˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "giáo", base: "giáo" }, { word: "viên", base: "viên" }]
+  - id: "vi-8159"
+    target: "Tên giáo viên là gì?"
+    ipa: "ten˧˧ zaːw˧˦ viən˧˧ laː˨˩ zi˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tên", ref: "vi-0145" }, { word: "giáo", base: "giáo" }, { word: "viên", base: "viên" }, { word: "là", ref: "vi-0167" }, { word: "gì", ref: "vi-0033" }]
+  - id: "vi-8160"
+    target: "Tôi là luật sư."
+    ipa: "toi˧˧ laː˨˩ lwət̚˧˨ʔ sɨ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "luật", base: "luật" }, { word: "sư", base: "sư" }]
+  - id: "vi-8161"
+    target: "Tôi là bác sĩ."
+    ipa: "toi˧˧ laː˨˩ ʔɓaːk̚˧˦ si˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
+  - id: "vi-8162"
+    target: "Chúng tôi có tiền."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ kɔ˧˦ tiən˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "có", ref: "vi-0166" }, { word: "tiền", ref: "vi-0596" }]
+  - id: "vi-8163"
+    target: "Chúng ta có tiền."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ kɔ˧˦ tiən˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "có", ref: "vi-0166" }, { word: "tiền", ref: "vi-0596" }]
+  - id: "vi-8164"
+    target: "Chúng ta thích tiền."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ tʰïk̟̚˧˦ tiən˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "thích", ref: "vi-0171" }, { word: "tiền", ref: "vi-0596" }]
+  - id: "vi-8165"
+    target: "Chúng tôi thích tiền."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ tʰïk̟̚˧˦ tiən˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "thích", ref: "vi-0171" }, { word: "tiền", ref: "vi-0596" }]
+  - id: "vi-8166"
+    target: "Xin chào bác sĩ!"
+    ipa: "sin t͡ɕaːw˨˩ ʔɓaːk̚˧˦ si˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Xin", base: "xin" }, { word: "chào", base: "chào" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
+  - id: "vi-8167"
+    target: "Họ là bác sĩ."
+    ipa: "hɔ˧˨ʔ laː˨˩ ʔɓaːk̚˧˦ si˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "là", ref: "vi-0167" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
+  - id: "vi-8168"
+    target: "Chúng ta cần tiền."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ kən˨˩ tiən˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "cần", ref: "vi-0170" }, { word: "tiền", ref: "vi-0596" }]
+  - id: "vi-8169"
+    target: "Họ là giáo viên."
+    ipa: "hɔ˧˨ʔ laː˨˩ zaːw˧˦ viən˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "là", ref: "vi-0167" }, { word: "giáo", base: "giáo" }, { word: "viên", base: "viên" }]
+  - id: "vi-8170"
+    target: "Tôi là nhà báo."
+    ipa: "toi˧˧ laː˨˩ ɲaː˨˩ ʔɓaːw˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "nhà", base: "nhà" }, { word: "báo", base: "báo" }]
+  - id: "vi-8171"
+    target: "Đưa tiền cho tôi."
+    ipa: "ʔɗɨə˧˧ tiən˨˩ t͡ɕɔ˧˧ toi˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "tiền", ref: "vi-0596" }, { word: "cho", base: "cho" }, { word: "tôi", ref: "vi-0003" }]
+  - id: "vi-8172"
+    target: "Tôi xong việc rồi."
+    ipa: "toi˧˧ sawŋ͡m˧˧ viək̚˧˨ʔ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "xong", ref: "vi-0244" }, { word: "việc", ref: "vi-0587" }, { word: "rồi", ref: "vi-0243" }]

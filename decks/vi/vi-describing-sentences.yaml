@@ -1,0 +1,185 @@
+# Sources read: 25 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-describing-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #9018815, #9018816, #9010644, #11452022, #13480475, #13582190, #13870181, #13896223, #12069759, #13599412, #8961808, #9007260, #8984744, #13666175, #13249783, #8961966, #13916598, #5148898, #13668125, #13858637, #12132375, #12729585, #13173480, #14029005, #13896334; English sentence ids #2240676, #2240676, #2247565, #2218492, #13479604, #13581988, #2322, #13895470, #13723891, #4502456, #6815351, #9012084, #1454141, #5358554, #5916321, #253254, #13915883, #4494204, #8322917, #3385270, #904806, #13451454, #399608, #11421100, #8397840; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8065"
+    target: "Chúng tôi đã quá già."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaː˦ˀ˥ kwaː˧˦ zaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đã", ref: "vi-0218" }, { word: "quá", ref: "vi-0215" }, { word: "già", ref: "vi-0327" }]
+  - id: "vi-8066"
+    target: "Chúng ta đã quá già."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔɗaː˦ˀ˥ kwaː˧˦ zaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "đã", ref: "vi-0218" }, { word: "quá", ref: "vi-0215" }, { word: "già", ref: "vi-0327" }]
+  - id: "vi-8067"
+    target: "Tôi đã không lo lắng."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ xəwŋ˧˧ lɔ˧˧ laŋ˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "không", ref: "vi-0002" }, { word: "lo", base: "lo" }, { word: "lắng", base: "lắng" }]
+  - id: "vi-8068"
+    target: "Bạn đang rất cô đơn."
+    ipa: "ɓan˨˩ ʔɗaːŋ˧˧ zət̚˧˦ ko˧˧ ʔɗəːn˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đang", ref: "vi-0219" }, { word: "rất", ref: "vi-0214" }, { word: "cô", base: "cô" }, { word: "đơn", base: "đơn" }]
+  - id: "vi-8069"
+    target: "Đừng nghĩ là tôi giàu."
+    ipa: "ʔɗɨŋ˨˩ ŋi˦ˀ˥ laː˨˩ toi˧˧ zaw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "nghĩ", ref: "vi-0202" }, { word: "là", base: "là" }, { word: "tôi", ref: "vi-0003" }, { word: "giàu", ref: "vi-0354" }]
+  - id: "vi-8070"
+    target: "Tôi rất tức giận!"
+    ipa: "toi˧˧ zət̚˧˦ tɨk̚˧˦ zən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "rất", ref: "vi-0214" }, { word: "tức", base: "tức" }, { word: "giận", base: "giận" }]
+  - id: "vi-8071"
+    target: "Nó không quan trọng."
+    ipa: "nɔ˧˦ xəwŋ˧˧ kwaːn˧˧ t͡ɕawŋ͡m˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "không", ref: "vi-0002" }, { word: "quan", base: "quan" }, { word: "trọng", base: "trọng" }]
+  - id: "vi-8072"
+    target: "Tôi không quá đói."
+    ipa: "toi˧˧ xəwŋ˧˧ kwaː˧˦ ʔɗɔj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "quá", ref: "vi-0215" }, { word: "đói", ref: "vi-0341" }]
+  - id: "vi-8073"
+    target: "Tôi không quá mệt."
+    ipa: "toi˧˧ xəwŋ˧˧ kwaː˧˦ met̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "quá", ref: "vi-0215" }, { word: "mệt", ref: "vi-0340" }]
+  - id: "vi-8074"
+    target: "Họ đã ngạc nhiên."
+    ipa: "hɔ˧˨ʔ ʔɗaː˦ˀ˥ ŋaːk̚˧˨ʔ ɲiən˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "đã", ref: "vi-0218" }, { word: "ngạc", base: "ngạc" }, { word: "nhiên", base: "nhiên" }]
+  - id: "vi-8075"
+    target: "Nó không đủ to."
+    ipa: "nɔ˧˦ xəwŋ˧˧ ʔɗu˧˩ tɔ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "không", ref: "vi-0002" }, { word: "đủ", ref: "vi-0288" }, { word: "to", ref: "vi-0313" }]
+  - id: "vi-8076"
+    target: "Bây giờ tôi rất là mệt."
+    ipa: "ʔɓəj˧˧ zəː˨˩ toi˧˧ zət̚˧˦ laː˨˩ met̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "tôi", ref: "vi-0003" }, { word: "rất", ref: "vi-0214" }, { word: "là", base: "là" }, { word: "mệt", ref: "vi-0340" }]
+  - id: "vi-8077"
+    target: "Cậu bé đó rất thông minh."
+    ipa: "kəw˧˨ʔ ʔɓɛ˧˦ ʔɗɔ˧˦ zət̚˧˦ tʰəwŋ͡m˧˧ mïŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cậu", base: "cậu" }, { word: "bé", base: "bé" }, { word: "đó", ref: "vi-0070" }, { word: "rất", ref: "vi-0214" }, { word: "thông", base: "thông" }, { word: "minh", base: "minh" }]
+  - id: "vi-8078"
+    target: "Nước rất quan trọng."
+    ipa: "nɨək˧˥ zət̚˧˦ kwaːn˧˧ t͡ɕawŋ͡m˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nước", ref: "vi-0010" }, { word: "rất", ref: "vi-0214" }, { word: "quan", base: "quan" }, { word: "trọng", base: "trọng" }]
+  - id: "vi-8079"
+    target: "Tôi vẫn chưa đói."
+    ipa: "toi˧˧ vən˦ˀ˥ t͡ɕɨə˧˧ ʔɗɔj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "vẫn", ref: "vi-0224" }, { word: "chưa", ref: "vi-0225" }, { word: "đói", ref: "vi-0341" }]
+  - id: "vi-8080"
+    target: "Tôi rất thích cam."
+    ipa: "toi˧˧ zət̚˧˦ tʰïk̟̚˧˦ kaːm˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "rất", ref: "vi-0214" }, { word: "thích", ref: "vi-0171" }, { word: "cam", ref: "vi-0382" }]
+  - id: "vi-8081"
+    target: "Nước không lạnh lắm."
+    ipa: "nɨək˧˥ xəwŋ˧˧ lajŋ̟˧˨ʔ lam˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nước", ref: "vi-0010" }, { word: "không", ref: "vi-0002" }, { word: "lạnh", ref: "vi-0323" }, { word: "lắm", ref: "vi-0216" }]
+  - id: "vi-8082"
+    target: "Mọi người lại đói."
+    ipa: "mɔj˧˨ʔ ŋɨəj˨˩ laːj˧˨ʔ ʔɗɔj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mọi", base: "mọi" }, { word: "người", base: "người" }, { word: "lại", ref: "vi-0235" }, { word: "đói", ref: "vi-0341" }]
+  - id: "vi-8083"
+    target: "Tôi đẹp hơn bạn."
+    ipa: "toi˧˧ ʔɗɛp̚˧˨ʔ həːn˧˧ ɓan˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đẹp", ref: "vi-0329" }, { word: "hơn", ref: "vi-0253" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-8084"
+    target: "Không có đủ cam."
+    ipa: "xəwŋ˧˧ kɔ˧˦ ʔɗu˧˩ kaːm˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Không", ref: "vi-0002" }, { word: "có", base: "có" }, { word: "đủ", ref: "vi-0288" }, { word: "cam", ref: "vi-0382" }]
+  - id: "vi-8085"
+    target: "Tôi no rồi!"
+    ipa: "toi˧˧ nɔ˧˧ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "no", ref: "vi-0343" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8086"
+    target: "Quá thông minh!"
+    ipa: "kwaː˧˦ tʰəwŋ͡m˧˧ mïŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quá", ref: "vi-0215" }, { word: "thông", base: "thông" }, { word: "minh", base: "minh" }]
+  - id: "vi-8087"
+    target: "Tôi thông minh."
+    ipa: "toi˧˧ tʰəwŋ͡m˧˧ mïŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thông", base: "thông" }, { word: "minh", base: "minh" }]
+  - id: "vi-8088"
+    target: "Chúng tôi yếu."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔiəw˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "yếu", ref: "vi-0353" }]
+  - id: "vi-8089"
+    target: "Tôi không lạnh."
+    ipa: "toi˧˧ xəwŋ˧˧ lajŋ̟˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "lạnh", ref: "vi-0323" }]

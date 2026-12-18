@@ -1,0 +1,52 @@
+# Sources read: 6 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-appearance-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13340852, #13344103, #8997677, #8997690, #13485418, #9809952; English sentence ids #5850493, #2173911, #6006540, #656800, #687756, #1066758; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8359"
+    target: "Tôi có tàn nhang."
+    ipa: "toi˧˧ kɔ˧˦ taːn˨˩ ɲaːŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "tàn", base: "tàn" }, { word: "nhang", base: "nhang" }]
+  - id: "vi-8360"
+    target: "Tôi rất ấn tượng."
+    ipa: "toi˧˧ zət̚˧˦ ʔən˧˦ tɨəŋ˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "rất", ref: "vi-0214" }, { word: "ấn", base: "ấn" }, { word: "tượng", base: "tượng" }]
+  - id: "vi-8361"
+    target: "Tôi đã gội đầu."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ ɣoj˧˨ʔ ʔɗəw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "gội", base: "gội" }, { word: "đầu", base: "đầu" }]
+  - id: "vi-8362"
+    target: "Tôi muốn gội đầu."
+    ipa: "toi˧˧ muən˧˦ ɣoj˧˨ʔ ʔɗəw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "muốn", ref: "vi-0169" }, { word: "gội", base: "gội" }, { word: "đầu", base: "đầu" }]
+  - id: "vi-8363"
+    target: "Ai đeo kính râm?"
+    ipa: "ʔaːj˧˧ ʔɗɛw˧˧ kïŋ˧˦ zəm˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ai", ref: "vi-0032" }, { word: "đeo", ref: "vi-0494" }, { word: "kính", base: "kính" }, { word: "râm", base: "râm" }]
+  - id: "vi-8364"
+    target: "Tôi chưa gội đầu."
+    ipa: "toi˧˧ t͡ɕɨə˧˧ ɣoj˧˨ʔ ʔɗəw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "chưa", ref: "vi-0225" }, { word: "gội", base: "gội" }, { word: "đầu", base: "đầu" }]
