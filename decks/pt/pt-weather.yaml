@@ -1,0 +1,423 @@
+schema: 1
+id: "pt-weather"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Portuguese entries (CC BY-SA), kaikki.org dump downloaded 2026-12-18"
+theme: "weather"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pt-1031"
+    target: "chuva"
+    ipa: "ˈʃu.vɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1032"
+    target: "vento"
+    ipa: "ˈvẽ.tu"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1033"
+    target: "nuvem"
+    ipa: "ˈnu.vẽj̃"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1034"
+    target: "tempestade"
+    ipa: "tẽ.pesˈta.d͡ʒi"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1035"
+    target: "trovão"
+    ipa: "tɾoˈvɐ̃w̃"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1036"
+    target: "relâmpago"
+    ipa: "ʁeˈlɐ̃.pa.ɡu"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1037"
+    target: "raio"
+    ipa: "ˈʁaj.u"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1038"
+    target: "neve"
+    ipa: "ˈnɛ.vi"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1039"
+    target: "granizo"
+    ipa: "ɡɾaˈni.zu"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1040"
+    target: "neblina"
+    ipa: "neˈblĩ.nɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1041"
+    target: "nevoeiro"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1042"
+    target: "geada"
+    ipa: "ʒeˈa.dɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1043"
+    target: "orvalho"
+    ipa: "oʁˈva.ʎu"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1044"
+    target: "sol"
+    ipa: "ˈsɔw"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1045"
+    target: "calor"
+    ipa: "kaˈloʁ"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1046"
+    target: "temperatura"
+    ipa: "tẽ.pe.ɾaˈtu.ɾɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1047"
+    target: "clima"
+    ipa: "ˈklĩ.mɐ"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1048"
+    target: "céu"
+    ipa: "ˈsɛw"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1049"
+    target: "umidade"
+    ipa: "u.miˈda.d͡ʒi"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1050"
+    target: "seca"
+    ipa: "ˈse.kɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1051"
+    target: "furacão"
+    ipa: "fu.ɾaˈkɐ̃w̃"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1052"
+    target: "tornado"
+    ipa: "toʁˈna.du"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1053"
+    target: "ciclone"
+    ipa: "siˈklõ.ni"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1054"
+    target: "garoa"
+    ipa: "ɡaˈɾo.ɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1055"
+    target: "chuvisco"
+    ipa: "ʃuˈvis.ku"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1056"
+    target: "brisa"
+    ipa: "ˈbɾi.zɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1057"
+    target: "ventania"
+    ipa: "vẽ.taˈni.ɐ"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1058"
+    target: "enchente"
+    ipa: "ẽˈʃẽ.t͡ʃi"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1059"
+    target: "inundação"
+    ipa: "i.nũ.daˈsɐ̃w̃"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1060"
+    target: "previsão"
+    ipa: "pɾe.viˈzɐ̃w̃"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1061"
+    target: "termômetro"
+    ipa: "teʁˈmõ.me.tɾu"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1062"
+    target: "nublado"
+    ipa: "nuˈbla.du"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1063"
+    target: "chuvoso"
+    ipa: "ʃuˈvo.zu"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1064"
+    target: "ensolarado"
+    ipa: "ẽ.so.laˈɾa.du"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1065"
+    target: "úmido"
+    ipa: "ˈũ.mi.du"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1066"
+    target: "gelado"
+    ipa: "ʒeˈla.du"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1067"
+    target: "abafado"
+    ipa: "a.baˈfa.du"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1068"
+    target: "fresco"
+    ipa: "ˈfɾes.ku"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1069"
+    target: "molhado"
+    ipa: "moˈʎa.du"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1070"
+    target: "seco"
+    ipa: "ˈse.ku"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1071"
+    target: "nevar"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1072"
+    target: "chover"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1073"
+    target: "ventar"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1074"
+    target: "trovejar"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1075"
+    target: "esfriar"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1076"
+    target: "esquentar"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1077"
+    target: "amanhecer"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1078"
+    target: "anoitecer"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "pt-1079"
+    target: "relampejar"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

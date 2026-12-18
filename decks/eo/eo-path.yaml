@@ -564,7 +564,7 @@ units:
       - { id: "world-map-caption", text: { "en": "A map caption naming countries, their peoples and their languages" } }
     milestone: "A2"
   # B1: the themes and grammar of the CEFR's B1.
-  - decks: ["eo-health", "*"]
+  - decks: ["eo-health", "eo-health-sentences", "*"]
     words: 55
     listening_passages:
       - { id: "doctor-call", text: { "en": "Booking a doctor's appointment by phone" } }
@@ -577,7 +577,7 @@ units:
       - { id: "the-sleeping-child", text: { "en": "Describing people by what they are doing, have done and are about to do" } }
     reading_passages:
       - { id: "readers-and-travellers", text: { "en": "A club notice to its readers, travellers and newcomers" } }
-  - decks: ["eo-feelings", "*"]
+  - decks: ["eo-feelings", "eo-feelings-sentences", "*"]
     words: 55
     listening_passages:
       - { id: "a-hard-week", text: { "en": "A friend says how the week made them feel" } }
@@ -589,13 +589,13 @@ units:
       - { id: "done-and-to-be-done", text: { "en": "A list read aloud: what is being done, what was done, what is to be done" } }
     reading_passages:
       - { id: "repair-shop-ticket", text: { "en": "A repair shop's ticket: received, repaired, to be collected" } }
-  - decks: ["eo-news", "*"]
+  - decks: ["eo-news", "eo-news-sentences", "*"]
     words: 55
     listening_passages:
       - { id: "radio-news", text: { "en": "A short radio news bulletin" } }
     reading_passages:
       - { id: "headline-list", text: { "en": "A list of newspaper headlines" } }
-  - decks: ["eo-opinions", "*"]
+  - decks: ["eo-opinions", "eo-opinions-sentences", "*"]
     words: 50
     listening_passages:
       - { id: "agreeing-and-disagreeing", text: { "en": "Two friends agree and disagree politely over coffee" } }
@@ -608,7 +608,7 @@ units:
       - { id: "it-was-built", text: { "en": "A guide says when a bridge was built and by whom" } }
     reading_passages:
       - { id: "notice-board", text: { "en": "A notice board with announcements" } }
-  - decks: ["eo-travel", "*"]
+  - decks: ["eo-travel", "eo-travel-sentences", "*"]
     words: 55
     listening_passages:
       - { id: "hotel-booking", text: { "en": "Booking a room with a host over the phone" } }
@@ -620,13 +620,13 @@ units:
       - { id: "the-woman-who-came", text: { "en": "Describing people by what they did: the one who came, the one whose bag was lost" } }
     reading_passages:
       - { id: "shop-reviews", text: { "en": "Short reviews of a shop and its staff" } }
-  - decks: ["eo-services", "*"]
+  - decks: ["eo-services", "eo-services-sentences", "*"]
     words: 45
     listening_passages:
       - { id: "at-the-post-office", text: { "en": "Sending a parcel at the post office counter" } }
     reading_passages:
       - { id: "bank-form", text: { "en": "A simple bank form" } }
-  - decks: ["eo-government", "*"]
+  - decks: ["eo-government", "eo-government-sentences", "*"]
     words: 40
     listening_passages:
       - { id: "at-the-office", text: { "en": "Asking an officer which document is needed" } }
@@ -639,13 +639,13 @@ units:
       - { id: "goodness-and-sweets", text: { "en": "A talk about kindness, freedom and the sweets on the table" } }
     reading_passages:
       - { id: "school-poster", text: { "en": "A school poster on friendship and honesty" } }
-  - decks: ["eo-technology", "*"]
+  - decks: ["eo-technology", "eo-technology-sentences", "*"]
     words: 50
     listening_passages:
       - { id: "fixing-a-phone", text: { "en": "Asking a shop to fix a phone" } }
     reading_passages:
       - { id: "app-instructions", text: { "en": "Instructions inside a phone app" } }
-  - decks: ["eo-careers", "*"]
+  - decks: ["eo-careers", "eo-careers-sentences", "*"]
     words: 50
     listening_passages:
       - { id: "job-interview", text: { "en": "A short job interview" } }
@@ -657,13 +657,13 @@ units:
       - { id: "i-dont-know-if", text: { "en": "Saying what you do not know: whether, where and when" } }
     reading_passages:
       - { id: "faq-page", text: { "en": "A short page of questions a newcomer asks" } }
-  - decks: ["eo-environment", "*"]
+  - decks: ["eo-environment", "eo-environment-sentences", "*"]
     words: 50
     listening_passages:
       - { id: "recycling-talk", text: { "en": "Neighbours talk about recycling and the heat" } }
     reading_passages:
       - { id: "clean-up-notice", text: { "en": "A notice for a neighbourhood clean-up" } }
-  - decks: ["eo-cinema", "*"]
+  - decks: ["eo-cinema", "eo-cinema-sentences", "*"]
     words: 50
     listening_passages:
       - { id: "after-the-film", text: { "en": "Friends talk about a film they saw" } }
@@ -675,13 +675,13 @@ units:
       - { id: "having-eaten", text: { "en": "Telling the steps of an evening: having eaten, walking home, about to sleep" } }
     reading_passages:
       - { id: "travel-diary", text: { "en": "A travel diary written with -inte and -ante" } }
-  - decks: ["eo-arts", "*"]
+  - decks: ["eo-arts", "eo-arts-sentences", "*"]
     words: 45
     listening_passages:
       - { id: "a-music-class", text: { "en": "A teacher explains a music class" } }
     reading_passages:
       - { id: "exhibition-notice", text: { "en": "A notice for an art exhibition" } }
-  - decks: ["eo-history", "*"]
+  - decks: ["eo-history", "eo-history-sentences", "*"]
     words: 45
     listening_passages:
       - { id: "a-castle-visit", text: { "en": "A guide tells the story of an old castle" } }
@@ -694,7 +694,7 @@ units:
       - { id: "kittens-and-heads", text: { "en": "A head teacher hands out kittens born at the school" } }
     reading_passages:
       - { id: "club-committee", text: { "en": "A club's committee list: its head, its former head and its members" } }
-  - decks: ["eo-festivals", "*"]
+  - decks: ["eo-festivals", "eo-festivals-sentences", "*"]
     words: 40
     listening_passages:
       - { id: "festival-days", text: { "en": "Neighbours plan the days of a festival together" } }
@@ -706,13 +706,13 @@ units:
       - { id: "rain-plans", text: { "en": "A friend's plans if it rains, and what they would do if it did not" } }
     reading_passages:
       - { id: "late-train", text: { "en": "A message: if the train is late" } }
-  - decks: ["eo-sports", "*"]
+  - decks: ["eo-sports", "eo-sports-sentences", "*"]
     words: 40
     listening_passages:
       - { id: "football-talk", text: { "en": "Friends talk about a football match" } }
     reading_passages:
       - { id: "match-report", text: { "en": "A short match report" } }
-  - decks: ["eo-relationships", "*"]
+  - decks: ["eo-relationships", "eo-relationships-sentences", "*"]
     words: 45
     listening_passages:
       - { id: "neighbours-and-friends", text: { "en": "Talking about neighbours and old friends" } }
@@ -726,13 +726,13 @@ units:
       - { id: "guess-the-word", text: { "en": "A word game: guessing new words built from roots everyone knows" } }
     reading_passages:
       - { id: "new-words-column", text: { "en": "A magazine column explaining how three new words were built" } }
-  - decks: ["eo-housing", "*"]
+  - decks: ["eo-housing", "eo-housing-sentences", "*"]
     words: 40
     listening_passages:
       - { id: "renting-a-flat", text: { "en": "Asking an owner about a flat to rent" } }
     reading_passages:
       - { id: "rental-terms", text: { "en": "The terms of a rental" } }
-  - decks: ["eo-emergencies", "*"]
+  - decks: ["eo-emergencies", "eo-emergencies-sentences", "*"]
     words: 35
     listening_passages:
       - { id: "calling-for-help", text: { "en": "Calling for help after an accident" } }
@@ -744,13 +744,13 @@ units:
       - { id: "he-said-that", text: { "en": "Telling someone what a third person said" } }
     reading_passages:
       - { id: "message-thread", text: { "en": "A message thread passing on what someone said" } }
-  - decks: ["eo-law", "*"]
+  - decks: ["eo-law", "eo-law-sentences", "*"]
     words: 35
     listening_passages:
       - { id: "police-complaint", text: { "en": "Making a complaint at a police station" } }
     reading_passages:
       - { id: "rights-leaflet", text: { "en": "A leaflet on a tenant's rights" } }
-  - decks: ["eo-verbs-4", "*"]
+  - decks: ["eo-verbs-4", "eo-verbs-4-sentences", "*"]
     words: 55
     listening_passages:
       - { id: "a-long-story", text: { "en": "A story told in a sequence of events" } }
@@ -763,7 +763,7 @@ units:
       - { id: "worth-seeing", text: { "en": "Friends say which sights are worth seeing and which hotel was awful" } }
     reading_passages:
       - { id: "guidebook-tips", text: { "en": "A guidebook's tips: worth reading, worth a visit, best avoided" } }
-  - decks: ["eo-abstract-words", "*"]
+  - decks: ["eo-abstract-words", "eo-abstract-words-sentences", "*"]
     words: 55
     listening_passages:
       - { id: "a-discussion", text: { "en": "A short discussion of an idea" } }
@@ -776,19 +776,19 @@ units:
       - { id: "at-what-time", text: { "en": "Asking at what time things happen: je la tria" } }
     reading_passages:
       - { id: "song-verse", text: { "en": "A verse of a well-known song, with its elided words" } }
-  - decks: ["eo-money", "*"]
+  - decks: ["eo-money", "eo-money-sentences", "*"]
     words: 45
     listening_passages:
       - { id: "at-the-bank", text: { "en": "Opening an account at a bank counter" } }
     reading_passages:
       - { id: "bill-and-receipt", text: { "en": "A bill and a receipt" } }
-  - decks: ["eo-literature", "*"]
+  - decks: ["eo-literature", "eo-literature-sentences", "*"]
     words: 50
     listening_passages:
       - { id: "a-poem-read-aloud", text: { "en": "A teacher reads a short poem and explains it" } }
     reading_passages:
       - { id: "book-blurb", text: { "en": "The back-cover blurb of a novel" } }
-  - decks: ["eo-verbs-5", "*"]
+  - decks: ["eo-verbs-5", "eo-verbs-5-sentences", "*"]
     words: 45
     listening_passages:
       - { id: "what-happened-next", text: { "en": "Telling a long story with every step in order" } }
@@ -804,7 +804,7 @@ units:
   # The speakers' community: congresses, clubs, hosting (Pasporta Servo),
   # magazines, podcasts and Vikipedio, the scheme's "native-community
   # content".
-  - decks: ["eo-language-community", "*"]
+  - decks: ["eo-language-community", "eo-language-community-sentences", "*"]
     words: 40
     listening_passages:
       - { id: "at-a-congress", text: { "en": "Speakers from several countries meet on the first day of a congress" } }
