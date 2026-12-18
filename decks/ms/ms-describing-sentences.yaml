@@ -1,11 +1,11 @@
-# Sources read: 5 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+# Sources read: 4 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
 schema: 1
 id: "ms-describing-sentences"
 part: "core"
 kind: "vocab"
 language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
 license: "CC-BY-SA-4.0"
-source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #10512583, #2759794, #10656061, #723285, #10663675; English sentence ids #4650860, #28992, #15877, #371919, #6872845"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #10512583, #10656061, #723285, #10663675; English sentence ids #4650860, #15877, #371919, #6872845"
 tags: ["unreviewed"]
 cards:
   - id: "ms-8524"
@@ -14,12 +14,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Saya", ref: "ms-0003" }, { word: "suka", ref: "ms-0128" }, { word: "kuning", ref: "ms-0362" }]
-  - id: "ms-8525"
-    target: "Saya sangat gembira!"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "sangat", ref: "ms-0225" }, { word: "gembira", ref: "ms-0328" }]
   - id: "ms-8526"
     target: "Awak terlalu bekerja keras."
     pos: "phrase"
