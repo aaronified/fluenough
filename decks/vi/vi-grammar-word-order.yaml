@@ -1,0 +1,135 @@
+# Sources read: 14 words, glosses and IPA from English Wiktionary entries; 4 Wiktionary examples, 10 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-word-order"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "là"
+      key: "la"
+      ipa: "laː˨˩"
+      forms:
+        "marker": "là"
+        "example": "Hôm nay là thứ Hai à?"
+      ipas:
+        "marker": "laː˨˩"
+        "example": "hom˧˧ naj˧˧ laː˨˩ tʰɨ˧˦ haːj˧˧ ʔaː˨˩"
+    - lemma: "có"
+      key: "co"
+      ipa: "kɔ˧˦"
+      forms:
+        "marker": "có"
+        "example": "Cậu có bút chì không? Cho tớ mượn."
+      ipas:
+        "marker": "kɔ˧˦"
+        "example": "kəw˧˨ʔ kɔ˧˦ ʔɓut̚˧˦ t͡ɕi˨˩ xəwŋ˧˧ t͡ɕɔ˧˧ təː˧˦ mɨən˧˨ʔ"
+    - lemma: "ở"
+      key: "o"
+      ipa: "ʔəː˧˩"
+      forms:
+        "marker": "ở"
+        "example": "Có ai ở nhà không ạ?"
+      ipas:
+        "marker": "ʔəː˧˩"
+        "example": "kɔ˧˦ ʔaːj˧˧ ʔəː˧˩ ɲaː˨˩ xəwŋ˧˧ ʔaː˧˨ʔ"
+    - lemma: "của"
+      key: "cua"
+      ipa: "kuə˧˩"
+      forms:
+        "marker": "của"
+        "example": "Trả đây ! Cái đó của tao !"
+      ipas:
+        "marker": "kuə˧˩"
+        "example": "t͡ɕaː˧˩ ʔɗəj˧˧ kaːj˧˦ ʔɗɔ˧˦ kuə˧˩ taːw˧˧"
+    - lemma: "này"
+      key: "nay"
+      ipa: "naj˨˩"
+      forms:
+        "marker": "này"
+        "example": "Ông này là nha sĩ đó anh."
+    - lemma: "đó"
+      key: "do"
+      ipa: "ʔɗɔ˧˦"
+      forms:
+        "marker": "đó"
+        "example": "Đứng đó làm gì?"
+      ipas:
+        "marker": "ʔɗɔ˧˦"
+        "example": "ʔɗɨŋ˧˦ ʔɗɔ˧˦ laːm˨˩ zi˨˩"
+    - lemma: "kia"
+      key: "kia"
+      ipa: "kiə˧˧"
+      forms:
+        "marker": "kia"
+        "example": "Hãy cho tôi xem cái kia."
+      ipas:
+        "marker": "kiə˧˧"
+        "example": "haj˦ˀ˥ t͡ɕɔ˧˧ toi˧˧ sɛm˧˧ kaːj˧˦ kiə˧˧"
+    - lemma: "rất"
+      key: "rat"
+      ipa: "zət̚˧˦"
+      forms:
+        "marker": "rất"
+        "example": "Chúng ta đang làm rất tốt."
+      ipas:
+        "marker": "zət̚˧˦"
+        "example": "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔɗaːŋ˧˧ laːm˨˩ zət̚˧˦ tot˧˥"
+    - lemma: "lắm"
+      key: "lam"
+      ipa: "lam˧˦"
+      forms:
+        "marker": "lắm"
+        "example": "Cây cầu này không dài lắm."
+      ipas:
+        "marker": "lam˧˦"
+        "example": "kəj˧˧ kəw˨˩ naj˨˩ xəwŋ˧˧ zaːj˨˩ lam˧˦"
+    - lemma: "cũng"
+      key: "cung"
+      ipa: "kʊwŋ͡m˦ˀ˥"
+      forms:
+        "marker": "cũng"
+        "example": "Bạn đến lúc nào cũng được."
+      ipas:
+        "marker": "kʊwŋ͡m˦ˀ˥"
+        "example": "ɓan˨˩ ʔɗen˧˦ lʊwk͡p̚˧˦ naːw˨˩ kʊwŋ͡m˦ˀ˥ ʔɗɨək̚˧˨ʔ"
+    - lemma: "đều"
+      key: "deu"
+      ipa: "ʔɗew˨˩"
+      forms:
+        "marker": "đều"
+        "example": "Tất cả mọi người đều chết."
+      ipas:
+        "marker": "ʔɗew˨˩"
+        "example": "tət̚˧˦ kaː˧˩ mɔj˧˨ʔ ŋɨəj˨˩ ʔɗew˨˩ t͡ɕet̚˧˦"
+    - lemma: "và"
+      key: "va"
+      ipa: "va˨˩"
+      forms:
+        "marker": "và"
+        "example": "Hãy tha thứ và quên đi."
+      ipas:
+        "marker": "va˨˩"
+        "example": "haj˦ˀ˥ tʰaː˧˧ tʰɨ˧˦ va˨˩ kwen˧˧ ʔɗi˧˧"
+    - lemma: "với"
+      key: "voi"
+      ipa: "vəːj˧˦"
+      forms:
+        "marker": "với"
+        "example": "Tôi sống với một con mèo."
+      ipas:
+        "marker": "vəːj˧˦"
+        "example": "toi˧˧ səwŋ͡m˧˦ vəːj˧˦ mot˨˩ kɔn˧˧ mɛw˨˩"
+    - lemma: "nhưng"
+      key: "nhung"
+      ipa: "ɲɨŋ˧˧"
+      forms:
+        "marker": "nhưng"
+        "example": "Nhưng cái mùi gì đây?"
+      ipas:
+        "marker": "ɲɨŋ˧˧"
+        "example": "ɲɨŋ˧˧ kaːj˧˦ muj˨˩ zi˨˩ ʔɗəj˧˧"

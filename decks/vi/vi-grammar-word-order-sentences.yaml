@@ -1,0 +1,346 @@
+# Sources read: Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17), each word of which is a word the course teaches, or the topic word itself.
+schema: 1
+id: "vi-grammar-word-order-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "vi-11000"
+    target: "Đó là một cách chơi chữ."
+    ipa: "ʔɗɔ˧˦ laː˨˩ mot˨˩ kajk̟̚˧˦ t͡ɕəːj˧˧ t͡ɕɨ˦ˀ˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "cách", ref: "vi-3153" }, { word: "chơi", ref: "vi-0515" }, { word: "chữ", ref: "vi-3134" }]
+  - id: "vi-11001"
+    target: "Đó là chỗ ngồi của tôi."
+    ipa: "ʔɗɔ˧˦ laː˨˩ t͡ɕo˦ˀ˥ ŋoj˨˩ kuə˧˩ toi˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "chỗ", ref: "vi-0479" }, { word: "ngồi", ref: "vi-0182" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }]
+  - id: "vi-11002"
+    target: "Đúng, tôi là một con cáo."
+    ipa: "ʔɗʊwŋ͡m˧˦ toi˧˧ laː˨˩ mot˨˩ kɔn˧˧ kaːw˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đúng", ref: "vi-0268" }, { word: "tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "con", ref: "vi-0066" }, { word: "cáo", ref: "vi-1112" }]
+  - id: "vi-11003"
+    target: "Tôi có bài tập về nhà."
+    ipa: "toi˧˧ kɔ˧˦ ʔɓaːj˨˩ təp̚˧˨ʔ ve˨˩ ɲaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "bài", base: "bài" }, { word: "tập", base: "tập" }, { word: "về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-11004"
+    target: "Tôi có máy tính xách tay."
+    ipa: "toi˧˧ kɔ˧˦ maj˧˦ tïŋ˧˦ sajk̟̚˧˦ taj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "máy", base: "máy" }, { word: "tính", base: "tính" }, { word: "xách", ref: "vi-3608" }, { word: "tay", ref: "vi-0817" }]
+  - id: "vi-11005"
+    target: "Con người có hai bàn chân."
+    ipa: "kɔn˧˧ ŋɨəj˨˩ kɔ˧˦ haːj˧˧ ʔɓaːn˨˩ t͡ɕən˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Con", ref: "vi-0066" }, { word: "người", ref: "vi-0075" }, { word: "có", ref: "vi-0166" }, { word: "hai", ref: "vi-0123" }, { word: "bàn", base: "bàn" }, { word: "chân", base: "chân" }]
+  - id: "vi-11006"
+    target: "Tôi là người mới ở đây."
+    ipa: "toi˧˧ laː˨˩ ŋɨəj˨˩ məːj˧˦ ʔəː˧˩ ʔɗəj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "người", ref: "vi-0075" }, { word: "mới", ref: "vi-0222" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }]
+  - id: "vi-11007"
+    target: "Tôi sẽ đợi ở đây nhé."
+    ipa: "toi˧˧ sɛ˦ˀ˥ ʔɗəːj˧˨ʔ ʔəː˧˩ ʔɗəj˧˧ ɲɛ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "đợi", ref: "vi-0200" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }, { word: "nhé", base: "nhé" }]
+  - id: "vi-11008"
+    target: "Tôi sẽ chờ ở đây nhé."
+    ipa: "toi˧˧ sɛ˦ˀ˥ t͡ɕəː˨˩ ʔəː˧˩ ʔɗəj˧˧ ɲɛ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "chờ", ref: "vi-0199" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }, { word: "nhé", base: "nhé" }]
+  - id: "vi-11009"
+    target: "Con chó của tôi đã chết."
+    ipa: "kɔn˧˧ t͡ɕɔ˧˦ kuə˧˩ toi˧˧ ʔɗaː˦ˀ˥ t͡ɕet̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Con", ref: "vi-0066" }, { word: "chó", ref: "vi-1077" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "chết", ref: "vi-0203" }]
+  - id: "vi-11010"
+    target: "Đầu gối của tôi bị đau."
+    ipa: "ʔɗəw˨˩ ɣoj˧˦ kuə˧˩ toi˧˧ ʔɓi˧˨ʔ ʔɗaw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đầu", base: "đầu" }, { word: "gối", base: "gối" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", ref: "vi-3551" }, { word: "đau", ref: "vi-0855" }]
+  - id: "vi-11011"
+    target: "Con mèo của tôi đâu rồi?"
+    ipa: "kɔn˧˧ mɛw˨˩ kuə˧˩ toi˧˧ ʔɗəw˧˧ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Con", ref: "vi-0066" }, { word: "mèo", ref: "vi-1078" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }, { word: "đâu", ref: "vi-0035" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11012"
+    target: "Tôi thích chiếc xe hơi này."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ t͡ɕiək̚˧˦ sɛ˧˧ həːj˧˧ naj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "chiếc", base: "chiếc" }, { word: "xe", base: "xe" }, { word: "hơi", base: "hơi" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-11013"
+    target: "Cái này chẳng có gì vui."
+    ipa: "kaːj˧˦ naj˨˩ t͡ɕaŋ˧˩ kɔ˧˦ zi˨˩ vuj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }, { word: "chẳng", ref: "vi-0226" }, { word: "có", ref: "vi-0166" }, { word: "gì", ref: "vi-0033" }, { word: "vui", ref: "vi-0338" }]
+  - id: "vi-11014"
+    target: "Cái này có to quá không?"
+    ipa: "kaːj˧˦ naj˨˩ kɔ˧˦ tɔ˧˧ kwaː˧˦ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }, { word: "có", ref: "vi-0166" }, { word: "to", ref: "vi-0313" }, { word: "quá", ref: "vi-0215" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11015"
+    target: "Hãy đưa tôi tới nơi đó."
+    ipa: "haj˦ˀ˥ ʔɗɨə˧˧ toi˧˧ təːj˧˦ nəːj˧˧ ʔɗɔ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hãy", base: "hãy" }, { word: "đưa", ref: "vi-0189" }, { word: "tôi", ref: "vi-0003" }, { word: "tới", ref: "vi-0482" }, { word: "nơi", ref: "vi-0480" }, { word: "đó", ref: "vi-0070" }]
+  - id: "vi-11016"
+    target: "Đó là xe của anh ta."
+    ipa: "ʔɗɔ˧˦ laː˨˩ sɛ˧˧ kuə˧˩ ʔajŋ̟˧˧ taː˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "xe", ref: "vi-0781" }, { word: "của", base: "của" }, { word: "anh", ref: "vi-0052" }, { word: "ta", ref: "vi-0048" }]
+  - id: "vi-11017"
+    target: "Hãy cho tôi xem cái đó."
+    ipa: "haj˦ˀ˥ t͡ɕɔ˧˧ toi˧˧ sɛm˧˧ kaːj˧˦ ʔɗɔ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hãy", base: "hãy" }, { word: "cho", ref: "vi-0187" }, { word: "tôi", ref: "vi-0003" }, { word: "xem", ref: "vi-0178" }, { word: "cái", ref: "vi-0931" }, { word: "đó", ref: "vi-0070" }]
+  - id: "vi-11018"
+    target: "Đồng hồ kia có đúng không?"
+    ipa: "ʔɗəwŋ͡m˨˩ ho˨˩ kiə˧˧ kɔ˧˦ ʔɗʊwŋ͡m˧˦ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đồng", base: "đồng" }, { word: "hồ", base: "hồ" }, { word: "kia", ref: "vi-0069" }, { word: "có", ref: "vi-0166" }, { word: "đúng", ref: "vi-0268" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11019"
+    target: "Cái này dài bằng cái kia."
+    ipa: "kaːj˧˦ naj˨˩ zaːj˨˩ ʔɓaŋ˨˩ kaːj˧˦ kiə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }, { word: "dài", ref: "vi-0316" }, { word: "bằng", ref: "vi-3152" }, { word: "kia", ref: "vi-0069" }]
+  - id: "vi-11020"
+    target: "Kiểm tra cái kia đi."
+    ipa: "kiəm˧˩ t͡ɕaː˧˧ kaːj˧˦ kiə˧˧ ʔɗi˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kiểm", base: "kiểm" }, { word: "tra", base: "tra" }, { word: "cái", ref: "vi-0931" }, { word: "kia", ref: "vi-0069" }, { word: "đi", ref: "vi-0163" }]
+  - id: "vi-11021"
+    target: "Chúng tôi đã rất may mắn."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaː˦ˀ˥ zət̚˧˦ maj˧˧ man˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đã", ref: "vi-0218" }, { word: "rất", ref: "vi-0214" }, { word: "may", base: "may" }, { word: "mắn", base: "mắn" }]
+  - id: "vi-11022"
+    target: "Có rất nhiều thứ ở đó."
+    ipa: "kɔ˧˦ zət̚˧˦ ɲiəw˨˩ tʰɨ˧˦ ʔəː˧˩ ʔɗɔ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", ref: "vi-0166" }, { word: "rất", ref: "vi-0214" }, { word: "nhiều", ref: "vi-0251" }, { word: "thứ", ref: "vi-0987" }, { word: "ở", ref: "vi-0168" }, { word: "đó", ref: "vi-0070" }]
+  - id: "vi-11023"
+    target: "Làm rất tốt, bạn của tôi."
+    ipa: "laːm˨˩ zət̚˧˦ tot˧˥ ɓan˨˩ kuə˧˩ toi˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Làm", ref: "vi-0160" }, { word: "rất", ref: "vi-0214" }, { word: "tốt", ref: "vi-0008" }, { word: "bạn", ref: "vi-0004" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }]
+  - id: "vi-11024"
+    target: "Hôm qua trời mưa to lắm."
+    ipa: "hom˧˧ kwaː˧˧ t͡ɕəːj˨˩ mɨə˧˧ tɔ˧˧ lam˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hôm", base: "hôm" }, { word: "qua", base: "qua" }, { word: "trời", ref: "vi-0969" }, { word: "mưa", ref: "vi-0966" }, { word: "to", ref: "vi-0313" }, { word: "lắm", ref: "vi-0216" }]
+  - id: "vi-11025"
+    target: "Bạn lái xe không giỏi lắm."
+    ipa: "ɓan˨˩ laːj˧˦ sɛ˧˧ xəwŋ˧˧ zɔj˧˩ lam˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "lái", base: "lái" }, { word: "xe", base: "xe" }, { word: "không", ref: "vi-0002" }, { word: "giỏi", ref: "vi-0396" }, { word: "lắm", ref: "vi-0216" }]
+  - id: "vi-11026"
+    target: "Chó không thông minh cho lắm."
+    ipa: "t͡ɕɔ˧˦ xəwŋ˧˧ tʰəwŋ͡m˧˧ mïŋ˧˧ t͡ɕɔ˧˧ lam˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chó", ref: "vi-1077" }, { word: "không", ref: "vi-0002" }, { word: "thông", base: "thông" }, { word: "minh", base: "minh" }, { word: "cho", ref: "vi-0187" }, { word: "lắm", ref: "vi-0216" }]
+  - id: "vi-11027"
+    target: "Anh cũng là người mới à?"
+    ipa: "ʔajŋ̟˧˧ kʊwŋ͡m˦ˀ˥ laː˨˩ ŋɨəj˨˩ məːj˧˦ ʔaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "cũng", ref: "vi-0217" }, { word: "là", ref: "vi-0167" }, { word: "người", ref: "vi-0075" }, { word: "mới", ref: "vi-0222" }, { word: "à", ref: "vi-0045" }]
+  - id: "vi-11028"
+    target: "Tôi cũng không giải thích được."
+    ipa: "toi˧˧ kʊwŋ͡m˦ˀ˥ xəwŋ˧˧ zaːj˧˩ tʰïk̟̚˧˦ ʔɗɨək̚˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cũng", ref: "vi-0217" }, { word: "không", ref: "vi-0002" }, { word: "giải", base: "giải" }, { word: "thích", base: "thích" }, { word: "được", base: "được" }]
+  - id: "vi-11029"
+    target: "Cô gái cũng đã nhìn anh."
+    ipa: "ko˧˧ ɣaːj˧˦ kʊwŋ͡m˦ˀ˥ ʔɗaː˦ˀ˥ ɲin˨˩ ʔajŋ̟˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cô", base: "cô" }, { word: "gái", base: "gái" }, { word: "cũng", ref: "vi-0217" }, { word: "đã", ref: "vi-0218" }, { word: "nhìn", ref: "vi-0177" }, { word: "anh", ref: "vi-0052" }]
+  - id: "vi-11030"
+    target: "Chúng ta đều đã thay đổi."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔɗew˨˩ ʔɗaː˦ˀ˥ tʰaj˧˧ ʔɗoj˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "đều", base: "đều" }, { word: "đã", ref: "vi-0218" }, { word: "thay", base: "thay" }, { word: "đổi", base: "đổi" }]
+  - id: "vi-11031"
+    target: "Mọi người đều thích mùa đông."
+    ipa: "mɔj˧˨ʔ ŋɨəj˨˩ ʔɗew˨˩ tʰïk̟̚˧˦ muə˨˩ ʔɗəwŋ͡m˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mọi", base: "mọi" }, { word: "người", base: "người" }, { word: "đều", base: "đều" }, { word: "thích", ref: "vi-0171" }, { word: "mùa", base: "mùa" }, { word: "đông", base: "đông" }]
+  - id: "vi-11032"
+    target: "Hai chúng tôi đều rất đói."
+    ipa: "haːj˧˧ t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗew˨˩ zət̚˧˦ ʔɗɔj˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hai", ref: "vi-0123" }, { word: "chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đều", base: "đều" }, { word: "rất", ref: "vi-0214" }, { word: "đói", ref: "vi-0341" }]
+  - id: "vi-11033"
+    target: "Bạn và tôi đều không sai."
+    ipa: "ɓan˨˩ va˨˩ toi˧˧ ʔɗew˨˩ xəwŋ˧˧ saːj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "và", ref: "vi-0005" }, { word: "tôi", ref: "vi-0003" }, { word: "đều", base: "đều" }, { word: "không", ref: "vi-0002" }, { word: "sai", ref: "vi-0269" }]
+  - id: "vi-11034"
+    target: "Tôi thích ăn táo và cam."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ʔan˧˧ taːw˧˦ va˨˩ kaːm˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "ăn", ref: "vi-0161" }, { word: "táo", ref: "vi-0686" }, { word: "và", ref: "vi-0005" }, { word: "cam", ref: "vi-0382" }]
+  - id: "vi-11035"
+    target: "Tôi bị ho và sốt nhẹ."
+    ipa: "toi˧˧ ʔɓi˧˨ʔ hɔ˧˧ va˨˩ sot̚˧˦ ɲɛ˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "bị", ref: "vi-3551" }, { word: "ho", ref: "vi-0858" }, { word: "và", ref: "vi-0005" }, { word: "sốt", ref: "vi-0857" }, { word: "nhẹ", ref: "vi-0321" }]
+  - id: "vi-11036"
+    target: "Anh có thể nói với tôi."
+    ipa: "ʔajŋ̟˧˧ kɔ˧˦ tʰe˧˩ nɔj˧˦ vəːj˧˦ toi˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "nói", ref: "vi-0175" }, { word: "với", base: "với" }, { word: "tôi", ref: "vi-0003" }]
+  - id: "vi-11037"
+    target: "Bố, ở lại với con đi!"
+    ipa: "ʔɓo˧˦ ʔəː˧˩ laːj˧˨ʔ vəːj˧˦ kɔn˧˧ ʔɗi˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bố", ref: "vi-0082" }, { word: "ở", base: "ở" }, { word: "lại", base: "lại" }, { word: "với", base: "với" }, { word: "con", ref: "vi-0066" }, { word: "đi", ref: "vi-0163" }]
+  - id: "vi-11038"
+    target: "Tôi đang nói chuyện với ai"
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ nɔj˧˦ t͡ɕwiən˧˨ʔ vəːj˧˦ ʔaːj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "nói", base: "nói" }, { word: "chuyện", base: "chuyện" }, { word: "với", base: "với" }, { word: "ai", ref: "vi-0032" }]
+  - id: "vi-11039"
+    target: "Nó lùn nhưng rất giỏi môn bóng rổ."
+    ipa: "nɔ˧˦ lun˨˩ ɲɨŋ˧˧ zət̚˧˦ zɔj˧˩ mon˧˧ ʔɓawŋ͡m˧˦ zo˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "lùn", ref: "vi-3514" }, { word: "nhưng", ref: "vi-0007" }, { word: "rất", ref: "vi-0214" }, { word: "giỏi", ref: "vi-0396" }, { word: "môn", ref: "vi-3107" }, { word: "bóng", ref: "vi-0979" }, { word: "rổ", ref: "vi-2830" }]
+  - id: "vi-11040"
+    target: "Chú tôi gầy nhưng dì tôi lại béo."
+    ipa: "t͡ɕu˧˦ toi˧˧ ɣəj˨˩ ɲɨŋ˧˧ zi˨˩ toi˧˧ laːj˧˨ʔ ʔɓɛw˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chú", ref: "vi-0058" }, { word: "tôi", ref: "vi-0003" }, { word: "gầy", ref: "vi-0364" }, { word: "nhưng", ref: "vi-0007" }, { word: "dì", ref: "vi-0099" }, { word: "lại", ref: "vi-0235" }, { word: "béo", ref: "vi-0363" }]
+  - id: "vi-11041"
+    target: "Nhưng tôi không biết họ đến từ đâu."
+    ipa: "ɲɨŋ˧˧ toi˧˧ xəwŋ˧˧ ʔɓiət̚˧˦ hɔ˧˨ʔ ʔɗen˧˦ tɨ˨˩ ʔɗəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nhưng", ref: "vi-0007" }, { word: "tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "biết", ref: "vi-0173" }, { word: "họ", ref: "vi-0061" }, { word: "đến", ref: "vi-0164" }, { word: "từ", ref: "vi-0483" }, { word: "đâu", ref: "vi-0035" }]

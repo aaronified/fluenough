@@ -1,0 +1,146 @@
+# Sources read: Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17), each word of which is a word the course teaches, or the topic word itself.
+schema: 1
+id: "vi-grammar-negation-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "vi-11300"
+    target: "Tôi sẽ không ăn thịt đâu."
+    ipa: "toi˧˧ sɛ˦ˀ˥ xəwŋ˧˧ ʔan˧˧ tʰit̚˧˨ʔ ʔɗəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "không", ref: "vi-0002" }, { word: "ăn", ref: "vi-0161" }, { word: "thịt", ref: "vi-0656" }, { word: "đâu", ref: "vi-0035" }]
+  - id: "vi-11301"
+    target: "Tôi không phải là bác sĩ."
+    ipa: "toi˧˧ xəwŋ˧˧ faːj˧˩ laː˨˩ ʔɓaːk̚˧˦ si˦ˀ˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "phải", ref: "vi-0273" }, { word: "là", ref: "vi-0167" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
+  - id: "vi-11302"
+    target: "Sao anh ta không đến được?"
+    ipa: "saːw˧˧ ʔajŋ̟˧˧ taː˧˧ xəwŋ˧˧ ʔɗen˧˦ ʔɗɨək̚˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "anh", ref: "vi-0052" }, { word: "ta", ref: "vi-0048" }, { word: "không", ref: "vi-0002" }, { word: "đến", ref: "vi-0164" }, { word: "được", base: "được" }]
+  - id: "vi-11303"
+    target: "Chẳng có gió hôm nay."
+    ipa: "t͡ɕaŋ˧˩ kɔ˧˦ zɔ˧˦ hom˧˧ naj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chẳng", ref: "vi-0226" }, { word: "có", ref: "vi-0166" }, { word: "gió", ref: "vi-0965" }, { word: "hôm", base: "hôm" }, { word: "nay", base: "nay" }]
+  - id: "vi-11304"
+    target: "Chẳng vui chút nào."
+    ipa: "t͡ɕaŋ˧˩ vuj˧˧ t͡ɕut̚˧˦ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chẳng", ref: "vi-0226" }, { word: "vui", ref: "vi-0338" }, { word: "chút", ref: "vi-0297" }, { word: "nào", ref: "vi-0034" }]
+  - id: "vi-11305"
+    target: "Tôi chẳng biết ai trong thành phố này."
+    ipa: "toi˧˧ t͡ɕaŋ˧˩ ʔɓiət̚˧˦ ʔaːj˧˧ t͡ɕawŋ͡m˧˧ tʰajŋ̟˨˩ fo˧˦ naj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "chẳng", ref: "vi-0226" }, { word: "biết", ref: "vi-0173" }, { word: "ai", ref: "vi-0032" }, { word: "trong", ref: "vi-0465" }, { word: "thành", base: "thành" }, { word: "phố", base: "phố" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-11306"
+    target: "Tránh voi chả xấu mặt nào."
+    ipa: "t͡ɕajŋ̟˧˦ vɔj˧˧ t͡ɕaː˧˩ səw˧˦ mat̚˧˨ʔ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tránh", ref: "vi-3849" }, { word: "voi", ref: "vi-1087" }, { word: "chả", ref: "vi-0724" }, { word: "xấu", ref: "vi-0311" }, { word: "mặt", ref: "vi-0812" }, { word: "nào", ref: "vi-0034" }]
+  - id: "vi-11307"
+    target: "Chả biết đi đâu nữa."
+    ipa: "t͡ɕaː˧˩ ʔɓiət̚˧˦ ʔɗi˧˧ ʔɗəw˧˧ nɨə˦ˀ˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chả", ref: "vi-0724" }, { word: "biết", ref: "vi-0173" }, { word: "đi", ref: "vi-0163" }, { word: "đâu", ref: "vi-0035" }, { word: "nữa", ref: "vi-0236" }]
+  - id: "vi-11308"
+    target: "Giờ tôi chưa thể làm được."
+    ipa: "zəː˨˩ toi˧˧ t͡ɕɨə˧˧ tʰe˧˩ laːm˨˩ ʔɗɨək̚˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Giờ", ref: "vi-0416" }, { word: "tôi", ref: "vi-0003" }, { word: "chưa", ref: "vi-0225" }, { word: "thể", ref: "vi-3150" }, { word: "làm", ref: "vi-0160" }, { word: "được", base: "được" }]
+  - id: "vi-11309"
+    target: "Bạn vẫn chưa ăn trưa à?"
+    ipa: "ɓan˨˩ vən˦ˀ˥ t͡ɕɨə˧˧ ʔan˧˧ t͡ɕɨə˧˧ ʔaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "vẫn", ref: "vi-0224" }, { word: "chưa", ref: "vi-0225" }, { word: "ăn", base: "ăn" }, { word: "trưa", base: "trưa" }, { word: "à", ref: "vi-0045" }]
+  - id: "vi-11310"
+    target: "Anh chưa bao giờ quên em."
+    ipa: "ʔajŋ̟˧˧ t͡ɕɨə˧˧ ʔɓaːw˧˧ zəː˨˩ kwen˧˧ ʔɛm˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "chưa", ref: "vi-0225" }, { word: "bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "quên", ref: "vi-0195" }, { word: "em", ref: "vi-0054" }]
+  - id: "vi-11311"
+    target: "Tôi không muốn lái xe đâu."
+    ipa: "toi˧˧ xəwŋ˧˧ muən˧˦ laːj˧˦ sɛ˧˧ ʔɗəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "lái", base: "lái" }, { word: "xe", base: "xe" }, { word: "đâu", ref: "vi-0035" }]
+  - id: "vi-11312"
+    target: "Tôi không muốn ôm bạn đâu."
+    ipa: "toi˧˧ xəwŋ˧˧ muən˧˦ ʔom˧˧ ɓan˨˩ ʔɗəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "ôm", ref: "vi-0562" }, { word: "bạn", ref: "vi-0004" }, { word: "đâu", ref: "vi-0035" }]
+  - id: "vi-11313"
+    target: "Sếp à, không phải tôi đâu!"
+    ipa: "sep̚˧˦ ʔaː˨˩ xəwŋ˧˧ faːj˧˩ toi˧˧ ʔɗəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sếp", ref: "vi-0593" }, { word: "à", ref: "vi-0045" }, { word: "không", ref: "vi-0002" }, { word: "phải", ref: "vi-0273" }, { word: "tôi", ref: "vi-0003" }, { word: "đâu", ref: "vi-0035" }]
+  - id: "vi-11314"
+    target: "Họ không bao giờ kết hôn."
+    ipa: "hɔ˧˨ʔ xəwŋ͡m˧˧ ʔɓaːw˧˧ zəː˨˩ ket̚˧˦ hon˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "không", base: "không" }, { word: "bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "kết", base: "kết" }, { word: "hôn", base: "hôn" }]
+  - id: "vi-11315"
+    target: "Tôm sẽ không bao giờ biết."
+    ipa: "tom˧˧ sɛ˦ˀ˥ xəwŋ͡m˧˧ ʔɓaːw˧˧ zəː˨˩ ʔɓiət̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôm", ref: "vi-0658" }, { word: "sẽ", ref: "vi-0220" }, { word: "không", base: "không" }, { word: "bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "biết", ref: "vi-0173" }]
+  - id: "vi-11316"
+    target: "Tôi không bao giờ tin bạn."
+    ipa: "toi˧˧ xəwŋ͡m˧˧ ʔɓaːw˧˧ zəː˨˩ tin˧˧ ɓan˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", base: "không" }, { word: "bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "tin", ref: "vi-0971" }, { word: "bạn", ref: "vi-0004" }]

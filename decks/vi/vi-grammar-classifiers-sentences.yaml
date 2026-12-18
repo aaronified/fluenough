@@ -1,0 +1,394 @@
+# Sources read: Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17), each word of which is a word the course teaches, or the topic word itself.
+schema: 1
+id: "vi-grammar-classifiers-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "vi-11200"
+    target: "Tôi có một cái máy tính."
+    ipa: "toi˧˧ kɔ˧˦ mot˨˩ kaːj˧˦ maj˧˦ tïŋ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "cái", ref: "vi-0931" }, { word: "máy", base: "máy" }, { word: "tính", base: "tính" }]
+  - id: "vi-11201"
+    target: "Đưa tôi cái chai đó đi."
+    ipa: "ʔɗɨə˧˧ toi˧˧ kaːj˧˦ t͡ɕaːj˧˧ ʔɗɔ˧˦ ʔɗi˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "tôi", ref: "vi-0003" }, { word: "cái", ref: "vi-0931" }, { word: "chai", ref: "vi-0949" }, { word: "đó", ref: "vi-0070" }, { word: "đi", ref: "vi-0163" }]
+  - id: "vi-11202"
+    target: "Hãy đưa tôi cái chai đó."
+    ipa: "haj˦ˀ˥ ʔɗɨə˧˧ toi˧˧ kaːj˧˦ t͡ɕaːj˧˧ ʔɗɔ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hãy", base: "hãy" }, { word: "đưa", ref: "vi-0189" }, { word: "tôi", ref: "vi-0003" }, { word: "cái", ref: "vi-0931" }, { word: "chai", ref: "vi-0949" }, { word: "đó", ref: "vi-0070" }]
+  - id: "vi-11203"
+    target: "Con chó của cậu đâu rồi?"
+    ipa: "kɔn˧˧ t͡ɕɔ˧˦ kuə˧˩ kəw˧˨ʔ ʔɗəw˧˧ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Con", ref: "vi-0066" }, { word: "chó", ref: "vi-1077" }, { word: "của", base: "của" }, { word: "cậu", base: "cậu" }, { word: "đâu", ref: "vi-0035" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11204"
+    target: "Tôi có một con chó nhỏ."
+    ipa: "toi˧˧ kɔ˧˦ mot˨˩ kɔn˧˧ t͡ɕɔ˧˦ ɲɔ˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "con", ref: "vi-0066" }, { word: "chó", ref: "vi-1077" }, { word: "nhỏ", ref: "vi-0314" }]
+  - id: "vi-11205"
+    target: "Con mèo có hai cái tai."
+    ipa: "kɔn˧˧ mɛw˨˩ kɔ˧˦ haːj˧˧ kaːj˧˦ taːj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Con", ref: "vi-0066" }, { word: "mèo", ref: "vi-1078" }, { word: "có", ref: "vi-0166" }, { word: "hai", ref: "vi-0123" }, { word: "cái", ref: "vi-0931" }, { word: "tai", ref: "vi-0816" }]
+  - id: "vi-11206"
+    target: "Tôi có một chiếc xe đạp."
+    ipa: "toi˧˧ kɔ˧˦ mot˨˩ t͡ɕiək̚˧˦ sɛ˧˧ ʔɗaːp̚˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "chiếc", base: "chiếc" }, { word: "xe", base: "xe" }, { word: "đạp", base: "đạp" }]
+  - id: "vi-11207"
+    target: "Đó là một chiếc xe nhanh."
+    ipa: "ʔɗɔ˧˦ laː˨˩ mot˨˩ t͡ɕiək̚˧˦ sɛ˧˧ ɲajŋ̟˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "chiếc", base: "chiếc" }, { word: "xe", ref: "vi-0781" }, { word: "nhanh", ref: "vi-0240" }]
+  - id: "vi-11208"
+    target: "Tôi có một chiếc máy tính."
+    ipa: "toi˧˧ kɔ˧˦ mot˨˩ t͡ɕiək̚˧˦ maj˧˦ tïŋ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "chiếc", base: "chiếc" }, { word: "máy", base: "máy" }, { word: "tính", base: "tính" }]
+  - id: "vi-11209"
+    target: "Đồng tiền thay đổi con người."
+    ipa: "ʔɗəwŋ͡m˨˩ tiən˨˩ tʰaj˧˧ ʔɗoj˧˩ kɔn˧˧ ŋɨəj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đồng", ref: "vi-0757" }, { word: "tiền", ref: "vi-0596" }, { word: "thay", base: "thay" }, { word: "đổi", base: "đổi" }, { word: "con", ref: "vi-0066" }, { word: "người", ref: "vi-0075" }]
+  - id: "vi-11210"
+    target: "Anh ta không phải người xấu."
+    ipa: "ʔajŋ̟˧˧ taː˧˧ xəwŋ˧˧ faːj˧˩ ŋɨəj˨˩ səw˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "ta", ref: "vi-0048" }, { word: "không", ref: "vi-0002" }, { word: "phải", ref: "vi-0273" }, { word: "người", ref: "vi-0075" }, { word: "xấu", ref: "vi-0311" }]
+  - id: "vi-11211"
+    target: "Đừng bao giờ đánh người khác."
+    ipa: "ʔɗɨŋ˨˩ ʔɓaːw˧˧ zəː˨˩ ʔɗajŋ̟˧˦ ŋɨəj˨˩ xaːk̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "đánh", ref: "vi-0564" }, { word: "người", ref: "vi-0075" }, { word: "khác", ref: "vi-0337" }]
+  - id: "vi-11212"
+    target: "Tôi đã ăn một quả cam."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ ʔan˧˧ mot˨˩ kwaː˧˩ kaːm˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "ăn", ref: "vi-0161" }, { word: "một", ref: "vi-0009" }, { word: "quả", ref: "vi-4007" }, { word: "cam", ref: "vi-0382" }]
+  - id: "vi-11213"
+    target: "Tôi đang ăn một quả táo."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ ʔan˧˧ mot˨˩ kwaː˧˩ taːw˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "ăn", ref: "vi-0161" }, { word: "một", ref: "vi-0009" }, { word: "quả", ref: "vi-4007" }, { word: "táo", ref: "vi-0686" }]
+  - id: "vi-11214"
+    target: "Cậu bé đã đá quả bóng."
+    ipa: "kəw˧˨ʔ ʔɓɛ˧˦ ʔɗaː˦ˀ˥ ʔɗaː˧˦ kwaː˧˩ ʔɓawŋ͡m˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cậu", base: "cậu" }, { word: "bé", base: "bé" }, { word: "đã", ref: "vi-0218" }, { word: "đá", ref: "vi-0962" }, { word: "quả", ref: "vi-4007" }, { word: "bóng", ref: "vi-0979" }]
+  - id: "vi-11215"
+    target: "Trái táo vẫn chưa chín."
+    ipa: "t͡ɕaːj˧˦ taːw˧˦ vən˦ˀ˥ t͡ɕɨə˧˧ t͡ɕin˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Trái", ref: "vi-0767" }, { word: "táo", ref: "vi-0686" }, { word: "vẫn", ref: "vi-0224" }, { word: "chưa", ref: "vi-0225" }, { word: "chín", ref: "vi-0130" }]
+  - id: "vi-11216"
+    target: "Trái Đất quay xung quanh Mặt Trời."
+    ipa: "t͡ɕaːj˧˦ ʔɗət̚˧˦ kwaj˧˧ sʊwŋ͡m˧˧ kwajŋ̟˧˧ mat̚˧˨ʔ t͡ɕəːj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Trái", ref: "vi-0767" }, { word: "Đất", ref: "vi-0916" }, { word: "quay", ref: "vi-0769" }, { word: "xung", base: "xung" }, { word: "quanh", base: "quanh" }, { word: "Mặt", ref: "vi-0812" }, { word: "Trời", ref: "vi-0969" }]
+  - id: "vi-11217"
+    target: "Trái Đất đang tắm mưa sao băng."
+    ipa: "t͡ɕaːj˧˦ ʔɗət̚˧˦ ʔɗaːŋ˧˧ tam˧˦ mɨə˧˧ saːw˧˧ ʔɓaŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Trái", ref: "vi-0767" }, { word: "Đất", ref: "vi-0916" }, { word: "đang", ref: "vi-0219" }, { word: "tắm", ref: "vi-0211" }, { word: "mưa", ref: "vi-0966" }, { word: "sao", ref: "vi-0036" }, { word: "băng", ref: "vi-2108" }]
+  - id: "vi-11218"
+    target: "Cây táo mọc ra quả táo."
+    ipa: "kəj˧˧ taːw˧˦ mawk͡p̚˧˨ʔ zaː˧˧ kwaː˧˩ taːw˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cây", ref: "vi-0959" }, { word: "táo", ref: "vi-0686" }, { word: "mọc", ref: "vi-4040" }, { word: "ra", ref: "vi-0204" }, { word: "quả", ref: "vi-4007" }]
+  - id: "vi-11219"
+    target: "Những cây táo đang nở hoa."
+    ipa: "ɲɨŋ˦ˀ˥ kəj˧˧ taːw˧˦ ʔɗaːŋ˧˧ nəː˧˩ hwaː˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Những", ref: "vi-0064" }, { word: "cây", ref: "vi-0959" }, { word: "táo", ref: "vi-0686" }, { word: "đang", ref: "vi-0219" }, { word: "nở", ref: "vi-4039" }, { word: "hoa", ref: "vi-0958" }]
+  - id: "vi-11220"
+    target: "Có rất nhiều cây trong rừng."
+    ipa: "kɔ˧˦ zət̚˧˦ ɲiəw˨˩ kəj˧˧ t͡ɕawŋ͡m˧˧ zɨŋ˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", ref: "vi-0166" }, { word: "rất", ref: "vi-0214" }, { word: "nhiều", ref: "vi-0251" }, { word: "cây", ref: "vi-0959" }, { word: "trong", ref: "vi-0465" }, { word: "rừng", ref: "vi-0890" }]
+  - id: "vi-11221"
+    target: "Tôi không thích cuốn sách này."
+    ipa: "toi˧˧ xəwŋ˧˧ tʰïk̟̚˧˦ kuən˧˦ sajk̟̚˧˦ naj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "thích", ref: "vi-0171" }, { word: "cuốn", ref: "vi-3154" }, { word: "sách", ref: "vi-0934" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-11222"
+    target: "Tôi có một cuốn sách."
+    ipa: "toi˧˧ kɔ˧˦ mot˨˩ kuən˧˦ sajk̟̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "cuốn", ref: "vi-3154" }, { word: "sách", ref: "vi-0934" }]
+  - id: "vi-11223"
+    target: "Tôi có hai cuốn sách."
+    ipa: "toi˧˧ kɔ˧˦ haːj˧˧ kuən˧˦ sajk̟̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "hai", ref: "vi-0123" }, { word: "cuốn", ref: "vi-3154" }, { word: "sách", ref: "vi-0934" }]
+  - id: "vi-11224"
+    target: "Tôi đang viết một bức thư."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ viət̚˧˦ mot˨˩ ʔɓɨk̚˧˦ tʰɨ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "viết", ref: "vi-0180" }, { word: "một", ref: "vi-0009" }, { word: "bức", base: "bức" }, { word: "thư", ref: "vi-0946" }]
+  - id: "vi-11225"
+    target: "Tôi phải viết một bức thư."
+    ipa: "toi˧˧ faːj˧˩ viət̚˧˦ mot˨˩ ʔɓɨk̚˧˦ tʰɨ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "phải", ref: "vi-0273" }, { word: "viết", ref: "vi-0180" }, { word: "một", ref: "vi-0009" }, { word: "bức", base: "bức" }, { word: "thư", ref: "vi-0946" }]
+  - id: "vi-11226"
+    target: "Hãy vẽ một bức tranh."
+    ipa: "haj˦ˀ˥ vɛ˦ˀ˥ mot˨˩ ʔɓɨk̚˧˦ t͡ɕajŋ̟˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hãy", base: "hãy" }, { word: "vẽ", ref: "vi-0549" }, { word: "một", ref: "vi-0009" }, { word: "bức", base: "bức" }, { word: "tranh", ref: "vi-0944" }]
+  - id: "vi-11227"
+    target: "Tôi cần một tờ giấy."
+    ipa: "toi˧˧ kən˨˩ mot˨˩ təː˨˩ zəj˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cần", ref: "vi-0170" }, { word: "một", ref: "vi-0009" }, { word: "tờ", base: "tờ" }, { word: "giấy", ref: "vi-0936" }]
+  - id: "vi-11228"
+    target: "Tôi đang đọc một tờ báo to."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ ʔɗawk͡p̚˧˨ʔ mot˨˩ təː˨˩ ʔɓaːw˧˦ tɔ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "đọc", ref: "vi-0179" }, { word: "một", ref: "vi-0009" }, { word: "tờ", base: "tờ" }, { word: "báo", ref: "vi-0972" }, { word: "to", ref: "vi-0313" }]
+  - id: "vi-11229"
+    target: "Đây là một tờ một trăm Đô-la."
+    ipa: "ʔɗəj˧˧ laː˨˩ mot˨˩ təː˨˩ mot̚˧˨ʔ t͡ɕam˧˧ ʔɗo˧˧ laː˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "tờ", base: "tờ" }, { word: "trăm", base: "trăm" }, { word: "Đô", base: "đô" }, { word: "la", base: "la" }]
+  - id: "vi-11230"
+    target: "Mặt trời là một ngôi sao."
+    ipa: "mat̚˧˨ʔ t͡ɕəːj˨˩ laː˨˩ mot˨˩ ŋoj˧˧ saːw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mặt", ref: "vi-0812" }, { word: "trời", ref: "vi-0969" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "ngôi", ref: "vi-3156" }, { word: "sao", ref: "vi-0036" }]
+  - id: "vi-11231"
+    target: "Ngôi trường là của chúng ta."
+    ipa: "ŋoj˧˧ t͡ɕɨəŋ˨˩ laː˨˩ kuə˧˩ t͡ɕʊwŋ͡m˧˦ taː˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ngôi", ref: "vi-3156" }, { word: "trường", ref: "vi-0873" }, { word: "là", ref: "vi-0167" }, { word: "của", base: "của" }, { word: "chúng", base: "chúng" }, { word: "ta", base: "ta" }]
+  - id: "vi-11232"
+    target: "Ngôi nhà trắng đó đã cũ."
+    ipa: "ŋoj˧˧ ɲaː˨˩ t͡ɕaŋ˧˦ ʔɗɔ˧˦ ʔɗaː˦ˀ˥ ku˦ˀ˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ngôi", ref: "vi-3156" }, { word: "nhà", ref: "vi-0871" }, { word: "trắng", ref: "vi-0377" }, { word: "đó", ref: "vi-0070" }, { word: "đã", ref: "vi-0218" }, { word: "cũ", ref: "vi-0326" }]
+  - id: "vi-11233"
+    target: "Căn nhà này có sáu phòng."
+    ipa: "kan˧˧ ɲaː˨˩ naj˨˩ kɔ˧˦ saw˧˦ fawŋ͡m˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Căn", base: "căn" }, { word: "nhà", ref: "vi-0871" }, { word: "này", ref: "vi-0068" }, { word: "có", ref: "vi-0166" }, { word: "sáu", ref: "vi-0127" }, { word: "phòng", ref: "vi-0872" }]
+  - id: "vi-11234"
+    target: "Căn phòng đang bắt đầu quay."
+    ipa: "kan˧˧ fawŋ͡m˨˩ ʔɗaːŋ˧˧ ʔɓat̚˧˦ ʔɗəw˨˩ kwaj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Căn", base: "căn" }, { word: "phòng", ref: "vi-0872" }, { word: "đang", ref: "vi-0219" }, { word: "bắt", base: "bắt" }, { word: "đầu", base: "đầu" }, { word: "quay", ref: "vi-0769" }]
+  - id: "vi-11235"
+    target: "Căn phòng khá là rộng rãi."
+    ipa: "kan˧˧ fawŋ͡m˨˩ xaː˧˦ laː˨˩ zəwŋ͡m˧˨ʔ zaːj˦ˀ˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Căn", base: "căn" }, { word: "phòng", ref: "vi-0872" }, { word: "khá", ref: "vi-0229" }, { word: "là", ref: "vi-0167" }, { word: "rộng", base: "rộng" }, { word: "rãi", base: "rãi" }]
+  - id: "vi-11236"
+    target: "Bài kiểm tra thế nào rồi?"
+    ipa: "ʔɓaːj˨˩ kiəm˧˩ t͡ɕaː˧˧ tʰe˧˦ naːw˨˩ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bài", base: "bài" }, { word: "kiểm", base: "kiểm" }, { word: "tra", base: "tra" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11237"
+    target: "Tôi ghét bài kiểm tra."
+    ipa: "toi˧˧ ɣɛt̚˧˦ ʔɓaːj˨˩ kiəm˧˩ t͡ɕaː˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "ghét", ref: "vi-0518" }, { word: "bài", base: "bài" }, { word: "kiểm", base: "kiểm" }, { word: "tra", base: "tra" }]
+  - id: "vi-11238"
+    target: "Tôi lười làm bài quá."
+    ipa: "toi˧˧ lɨəj˨˩ laːm˨˩ ʔɓaːj˨˩ kwaː˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "lười", ref: "vi-0400" }, { word: "làm", ref: "vi-0160" }, { word: "bài", base: "bài" }, { word: "quá", ref: "vi-0215" }]
+  - id: "vi-11239"
+    target: "Đây là lá thư của bạn."
+    ipa: "ʔɗəj˧˧ laː˨˩ laː˧˦ tʰɨ˧˧ kuə˧˩ ɓan˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "lá", ref: "vi-0961" }, { word: "thư", ref: "vi-0946" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-11240"
+    target: "Tôi đang viết một lá thư."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ viət̚˧˦ mot˨˩ laː˧˦ tʰɨ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "viết", ref: "vi-0180" }, { word: "một", ref: "vi-0009" }, { word: "lá", ref: "vi-0961" }, { word: "thư", ref: "vi-0946" }]
+  - id: "vi-11241"
+    target: "Bạn có bao nhiêu lá thư?"
+    ipa: "ɓan˨˩ kɔ˧˦ ʔɓaːw˧˧ ɲiəw˧˧ laː˧˦ tʰɨ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }, { word: "lá", ref: "vi-0961" }, { word: "thư", ref: "vi-0946" }]
+  - id: "vi-11242"
+    target: "Nó ném hòn đá xuống hồ"
+    ipa: "nɔ˧˦ nɛm˧˦ hɔn˨˩ ʔɗaː˧˦ suəŋ˧˦ ho˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "ném", ref: "vi-0506" }, { word: "hòn", base: "hòn" }, { word: "đá", ref: "vi-0962" }, { word: "xuống", ref: "vi-0207" }, { word: "hồ", ref: "vi-0889" }]
+  - id: "vi-11243"
+    target: "Chúng tôi tới từ một hòn đảo rất xa."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ təːj˧˦ tɨ˨˩ mot˨˩ hɔn˨˩ ʔɗaːw˧˩ zət̚˧˦ saː˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "tới", ref: "vi-0482" }, { word: "từ", ref: "vi-0483" }, { word: "một", ref: "vi-0009" }, { word: "hòn", base: "hòn" }, { word: "đảo", ref: "vi-0891" }, { word: "rất", ref: "vi-0214" }, { word: "xa", ref: "vi-0473" }]
+  - id: "vi-11244"
+    target: "Cậu bé đã ném một hòn đá vào con ếch."
+    ipa: "kəw˧˨ʔ ʔɓɛ˧˦ ʔɗaː˦ˀ˥ nɛm˧˦ mot˨˩ hɔn˨˩ ʔɗaː˧˦ vaːw˨˩ kɔn˧˧ ʔəjk̟̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cậu", base: "cậu" }, { word: "bé", base: "bé" }, { word: "đã", ref: "vi-0218" }, { word: "ném", ref: "vi-0506" }, { word: "một", ref: "vi-0009" }, { word: "hòn", base: "hòn" }, { word: "đá", ref: "vi-0962" }, { word: "vào", ref: "vi-0205" }, { word: "con", ref: "vi-0066" }, { word: "ếch", ref: "vi-1095" }]
+  - id: "vi-11245"
+    target: "Tôi không thể nhận món quà này."
+    ipa: "toi˧˧ xəwŋ˧˧ tʰe˧˩ ɲən˧˨ʔ mɔn˧˦ kwaː˨˩ naj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "thể", ref: "vi-3150" }, { word: "nhận", ref: "vi-0537" }, { word: "món", ref: "vi-0705" }, { word: "quà", ref: "vi-0948" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-11246"
+    target: "Bạn có biết ai nấu món này không?"
+    ipa: "ɓan˨˩ kɔ˧˦ ʔɓiət̚˧˦ ʔaːj˧˧ nəw˧˦ mɔn˧˦ naj˨˩ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "biết", ref: "vi-0173" }, { word: "ai", ref: "vi-0032" }, { word: "nấu", ref: "vi-0496" }, { word: "món", ref: "vi-0705" }, { word: "này", ref: "vi-0068" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11247"
+    target: "Đây là món rẻ hơn trong hai món đồ."
+    ipa: "ʔɗəj˧˧ laː˨˩ mɔn˧˦ zɛ˧˩ həːn˧˧ t͡ɕawŋ͡m˧˧ haːj˧˧ mɔn˧˦ ʔɗo˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "món", ref: "vi-0705" }, { word: "rẻ", ref: "vi-0334" }, { word: "hơn", ref: "vi-0253" }, { word: "trong", ref: "vi-0465" }, { word: "hai", ref: "vi-0123" }, { word: "đồ", ref: "vi-1057" }]

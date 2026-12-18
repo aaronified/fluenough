@@ -1,0 +1,159 @@
+# Sources read: 17 words, glosses and IPA from English Wiktionary entries; 2 Wiktionary examples, 15 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-classifiers"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "cái"
+      key: "cai"
+      ipa: "kaːj˧˦"
+      forms:
+        "marker": "cái"
+        "example": "Tôi đã trồng một cái cây."
+      ipas:
+        "marker": "kaːj˧˦"
+        "example": "toi˧˧ ʔɗaː˦ˀ˥ t͡ɕəwŋ͡m˨˩ mot˨˩ kaːj˧˦ kəj˧˧"
+    - lemma: "con"
+      key: "con"
+      ipa: "kɔn˧˧"
+      forms:
+        "marker": "con"
+        "example": "Nó là một con chó nhỏ."
+      ipas:
+        "marker": "kɔn˧˧"
+        "example": "nɔ˧˦ laː˨˩ mot˨˩ kɔn˧˧ t͡ɕɔ˧˦ ɲɔ˧˩"
+    - lemma: "chiếc"
+      key: "chiec"
+      ipa: "t͡ɕiək̚˧˦"
+      forms:
+        "marker": "chiếc"
+        "example": "Chiếc lược ngà"
+    - lemma: "người"
+      key: "nguoi"
+      ipa: "ŋɨəj˨˩"
+      forms:
+        "marker": "người"
+        "example": "Người phụ nữ đó là ai?"
+      ipas:
+        "marker": "ŋɨəj˨˩"
+        "example": "ŋɨəj˨˩ fu˧˨ʔ nɨ˦ˀ˥ ʔɗɔ˧˦ laː˨˩ ʔaːj˧˧"
+    - lemma: "quả"
+      key: "qua"
+      ipa: "kwaː˧˩"
+      forms:
+        "marker": "quả"
+        "example": "Tôi đã ăn một quả chuối."
+      ipas:
+        "marker": "kwaː˧˩"
+        "example": "toi˧˧ ʔɗaː˦ˀ˥ ʔan˧˧ mot˨˩ kwaː˧˩ t͡ɕuəj˧˦"
+    - lemma: "trái"
+      key: "trai"
+      ipa: "t͡ɕaːj˧˦"
+      forms:
+        "marker": "trái"
+        "example": "Trái táo này bị hư rồi."
+      ipas:
+        "marker": "t͡ɕaːj˧˦"
+        "example": "t͡ɕaːj˧˦ taːw˧˦ naj˨˩ ʔɓi˧˨ʔ hɨ˧˧ zoj˨˩"
+    - lemma: "cây"
+      key: "cay"
+      ipa: "kəj˧˧"
+      forms:
+        "marker": "cây"
+        "example": "Tôi đã tưới cây trong vườn."
+      ipas:
+        "marker": "kəj˧˧"
+        "example": "toi˧˧ ʔɗaː˦ˀ˥ tɨəj˧˦ kəj˧˧ t͡ɕawŋ͡m˧˧ vɨən˨˩"
+    - lemma: "cuốn"
+      key: "cuon"
+      ipa: "kuən˧˦"
+      forms:
+        "marker": "cuốn"
+        "example": "Tôi đang viết một cuốn sách."
+      ipas:
+        "marker": "kuən˧˦"
+        "example": "toi˧˧ ʔɗaːŋ˧˧ viət̚˧˦ mot˨˩ kuən˧˦ sajk̟̚˧˦"
+    - lemma: "bức"
+      key: "buc"
+      ipa: "ʔɓɨk̚˧˦"
+      forms:
+        "marker": "bức"
+        "example": "Đây là bức thư của bạn."
+      ipas:
+        "marker": "ʔɓɨk̚˧˦"
+        "example": "ʔɗəj˧˧ laː˨˩ ʔɓɨk̚˧˦ tʰɨ˧˧ kuə˧˩ ɓan˨˩"
+    - lemma: "tấm"
+      key: "tam"
+      ipa: "təm˧˦"
+      forms:
+        "marker": "tấm"
+        "example": "Tôi chưa bao giờ thích tấm ảnh này."
+      ipas:
+        "marker": "təm˧˦"
+        "example": "toi˧˧ t͡ɕɨə˧˧ ʔɓaːw˧˧ zəː˨˩ tʰïk̟̚˧˦ təm˧˦ ʔajŋ̟˧˩ naj˨˩"
+    - lemma: "tờ"
+      key: "to"
+      ipa: "təː˨˩"
+      forms:
+        "marker": "tờ"
+        "example": "Đây là một tờ báo."
+      ipas:
+        "marker": "təː˨˩"
+        "example": "ʔɗəj˧˧ laː˨˩ mot˨˩ təː˨˩ ʔɓaːw˧˦"
+    - lemma: "ngôi"
+      key: "ngoi"
+      ipa: "ŋoj˧˧"
+      forms:
+        "marker": "ngôi"
+        "example": "Ngôi nhà này còn mới không?"
+      ipas:
+        "marker": "ŋoj˧˧"
+        "example": "ŋoj˧˧ ɲaː˨˩ naj˨˩ kɔn˨˩ məːj˧˦ xəwŋ˧˧"
+    - lemma: "căn"
+      key: "can"
+      ipa: "kan˧˧"
+      forms:
+        "marker": "căn"
+        "example": "Hãy mua tôi một căn nhà."
+      ipas:
+        "marker": "kan˧˧"
+        "example": "haj˦ˀ˥ muə˧˧ toi˧˧ mot˨˩ kan˧˧ ɲaː˨˩"
+    - lemma: "bài"
+      key: "bai"
+      ipa: "ʔɓaːj˨˩"
+      forms:
+        "marker": "bài"
+        "example": "Tôi đã trượt bài kiểm tra."
+      ipas:
+        "marker": "ʔɓaːj˨˩"
+        "example": "toi˧˧ ʔɗaː˦ˀ˥ t͡ɕɨət̚˧˨ʔ ʔɓaːj˨˩ kiəm˧˩ t͡ɕaː˧˧"
+    - lemma: "lá"
+      key: "la"
+      ipa: "laː˧˦"
+      forms:
+        "marker": "lá"
+        "example": "Rừng mưa A-ma-dôn là lá phổi xanh của Trái Đất."
+    - lemma: "hòn"
+      key: "hon"
+      ipa: "hɔn˨˩"
+      forms:
+        "marker": "hòn"
+        "example": "Trên biển có những hòn đảo."
+      ipas:
+        "marker": "hɔn˨˩"
+        "example": "t͡ɕen˧˧ ʔɓiən˧˩ kɔ˧˦ ɲɨŋ˦ˀ˥ hɔn˨˩ ʔɗaːw˧˩"
+    - lemma: "món"
+      key: "mon"
+      ipa: "mɔn˧˦"
+      forms:
+        "marker": "món"
+        "example": "Tôi có vài món quà."
+      ipas:
+        "marker": "mɔn˧˦"
+        "example": "toi˧˧ kɔ˧˦ vaːj˨˩ mɔn˧˦ kwaː˨˩"

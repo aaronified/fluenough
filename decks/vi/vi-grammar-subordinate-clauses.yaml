@@ -1,0 +1,162 @@
+# Sources read: 18 words, glosses and IPA from English Wiktionary entries; 6 Wiktionary examples, 12 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-subordinate-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "nếu"
+      key: "neu"
+      ipa: "new˧˦"
+      forms:
+        "marker": "nếu"
+        "example": "Nếu bạn không thể bay, hãy chạy."
+      ipas:
+        "marker": "new˧˦"
+        "example": "new˧˦ ɓan˨˩ xəwŋ˧˧ tʰe˧˩ ʔɓaj˧˧ haj˦ˀ˥ t͡ɕaj˧˨ʔ"
+    - lemma: "thì"
+      key: "thi"
+      ipa: "tʰi˨˩"
+      forms:
+        "marker": "thì"
+        "example": "Đói thì ăn gì cũng được."
+      ipas:
+        "marker": "tʰi˨˩"
+        "example": "ʔɗɔj˧˦ tʰi˨˩ ʔan˧˧ zi˨˩ kʊwŋ͡m˦ˀ˥ ʔɗɨək̚˧˨ʔ"
+    - lemma: "vì"
+      key: "vi"
+      ipa: "vi˨˩"
+      forms:
+        "marker": "vì"
+        "example": "Tôi ở nhà vì tôi bị ốm."
+      ipas:
+        "marker": "vi˨˩"
+        "example": "toi˧˧ ʔəː˧˩ ɲaː˨˩ vi˨˩ toi˧˧ ʔɓi˧˨ʔ ʔom˧˦"
+    - lemma: "nên"
+      key: "nen"
+      ipa: "nen˧˧"
+      forms:
+        "marker": "nên"
+        "example": "Tôi nghĩ, nên tôi nghĩ quá nhiều."
+      ipas:
+        "marker": "nen˧˧"
+        "example": "toi˧˧ ŋi˦ˀ˥ nen˧˧ toi˧˧ ŋi˦ˀ˥ kwaː˧˦ ɲiəw˨˩"
+    - lemma: "tuy"
+      key: "tuy"
+      ipa: "twi˧˧"
+      forms:
+        "marker": "tuy"
+        "example": "Nó tuy lùn nhưng chơi bóng rổ rất giỏi."
+      ipas:
+        "marker": "twi˧˧"
+        "example": "nɔ˧˦ twi˧˧ lun˨˩ ɲɨŋ˧˧ t͡ɕəːj˧˧ ʔɓawŋ͡m˧˦ zo˧˩ zət̚˧˦ zɔj˧˩"
+    - lemma: "nhưng"
+      key: "nhung"
+      ipa: "ɲɨŋ˧˧"
+      forms:
+        "marker": "nhưng"
+        "example": "Tôi lên giường, nhưng tôi không ngủ được."
+      ipas:
+        "marker": "ɲɨŋ˧˧"
+        "example": "toi˧˧ len˧˧ zɨəŋ˨˩ ɲɨŋ˧˧ toi˧˧ xəwŋ˧˧ ŋu˧˩ ʔɗɨək̚˧˨ʔ"
+    - lemma: "để"
+      key: "de"
+      ipa: "ʔɗe˧˩"
+      forms:
+        "marker": "để"
+        "example": "Họ dừng lại để nói chuyện."
+      ipas:
+        "marker": "ʔɗe˧˩"
+        "example": "hɔ˧˨ʔ zɨŋ˨˩ laːj˧˨ʔ ʔɗe˧˩ nɔj˧˦ t͡ɕwiən˧˨ʔ"
+    - lemma: "khi"
+      key: "khi"
+      ipa: "xi˧˧"
+      forms:
+        "marker": "khi"
+        "example": "Tôi ăn khi tôi đói."
+      ipas:
+        "marker": "xi˧˧"
+        "example": "toi˧˧ ʔan˧˧ xi˧˧ toi˧˧ ʔɗɔj˧˦"
+    - lemma: "trong khi"
+      key: "trong-khi"
+      ipa: "t͡ɕawŋ͡m˧˧ xi˧˧"
+      forms:
+        "marker": "trong khi"
+        "example": "Tôi đọc sách trong khi ăn"
+      ipas:
+        "marker": "t͡ɕawŋ͡m˧˧ xi˧˧"
+        "example": "toi˧˧ ʔɗawk͡p̚˧˨ʔ sajk̟̚˧˦ t͡ɕawŋ͡m˧˧ xi˧˧ ʔan˧˧"
+    - lemma: "trước khi"
+      key: "truoc-khi"
+      ipa: "t͡ɕɨək̚˧˦ xi˧˧"
+      forms:
+        "marker": "trước khi"
+        "example": "Trước khi ngủ phải chà răng nghe chưa."
+      ipas:
+        "marker": "t͡ɕɨək̚˧˦ xi˧˧"
+        "example": "t͡ɕɨək̚˧˦ xi˧˧ ŋu˧˩ faːj˧˩ t͡ɕaː˨˩ zaŋ˧˧ ŋɛ˧˧ t͡ɕɨə˧˧"
+    - lemma: "sau khi"
+      key: "sau-khi"
+      ipa: "saw˧˧ xi˧˧"
+      forms:
+        "marker": "sau khi"
+        "example": "Sau khi nghe xong câu chuyện, mặt nó buồn rười rượi."
+    - lemma: "mà"
+      key: "ma"
+      ipa: "maː˨˩"
+      forms:
+        "marker": "mà"
+        "example": "Cái này hay mà, đúng không?"
+      ipas:
+        "marker": "maː˨˩"
+        "example": "kaːj˧˦ naj˨˩ haj˧˧ maː˨˩ ʔɗʊwŋ͡m˧˦ xəwŋ˧˧"
+    - lemma: "rằng"
+      key: "rang"
+      ipa: "zaŋ˨˩"
+      forms:
+        "marker": "rằng"
+        "example": "Chúng tôi nghĩ rằng ..."
+      ipas:
+        "marker": "zaŋ˨˩"
+        "example": "t͡ɕʊwŋ͡m˧˦ toj˧˧ ŋi˦ˀ˥ zaŋ˨˩"
+    - lemma: "hoặc"
+      key: "hoac"
+      ipa: "hwak˨˩"
+      forms:
+        "marker": "hoặc"
+        "example": "Hoặc chịu phạt hoặc báo phụ huynh, chọn đi."
+    - lemma: "dù"
+      key: "du"
+      ipa: "zu˨˩"
+      forms:
+        "marker": "dù"
+        "example": "Cho dù trời mưa tôi vẫn sẽ đạp xe."
+      ipas:
+        "marker": "zu˨˩"
+        "example": "t͡ɕɔ˧˧ zu˨˩ t͡ɕəːj˨˩ mɨə˧˧ toi˧˧ vən˦ˀ˥ sɛ˦ˀ˥ ʔɗaːp̚˧˨ʔ sɛ˧˧"
+    - lemma: "càng"
+      key: "cang"
+      ipa: "kaːŋ˨˩"
+      forms:
+        "marker": "càng"
+        "example": "Bản nhạc này càng nghe càng thấy hay."
+    - lemma: "để cho"
+      key: "de-cho"
+      ipa: "ʔɗe˧˩ t͡ɕɔ˧˧"
+      forms:
+        "marker": "để cho"
+        "example": "Chúng ta sẽ để cho họ lựa chọn."
+      ipas:
+        "marker": "ʔɗe˧˩ t͡ɕɔ˧˧"
+        "example": "t͡ɕʊwŋ͡m˧˦ taː˧˧ sɛ˦ˀ˥ ʔɗe˧˩ t͡ɕɔ˧˧ hɔ˧˨ʔ lɨə˧˨ʔ t͡ɕɔn˧˨ʔ"
+    - lemma: "vì vậy"
+      key: "vi-vay"
+      ipa: "vi˨˩ vəj˧˨ʔ"
+      forms:
+        "marker": "vì vậy"
+        "example": "Sinh con bình thường là một quá trình tự nhiên, vì vậy không cần phải sợ hãi."

@@ -1,0 +1,250 @@
+# Sources read: Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17), each word of which is a word the course teaches, or the topic word itself.
+schema: 1
+id: "vi-grammar-comparison-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "vi-11600"
+    target: "Được rồi, tôi đã tốt hơn."
+    ipa: "ʔɗɨək̚˧˨ʔ zoj˨˩ toi˧˧ ʔɗaː˦ˀ˥ tot˧˥ həːn˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Được", base: "được" }, { word: "rồi", ref: "vi-0243" }, { word: "tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "tốt", ref: "vi-0008" }, { word: "hơn", ref: "vi-0253" }]
+  - id: "vi-11601"
+    target: "Chúng tôi thông minh hơn bạn."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ tʰəwŋ͡m˧˧ mïŋ˧˧ həːn˧˧ ɓan˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "thông", base: "thông" }, { word: "minh", base: "minh" }, { word: "hơn", ref: "vi-0253" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-11602"
+    target: "Làm ơn nói to hơn ạ."
+    ipa: "laːm˨˩ ʔəːn˧ nɔj˧˦ tɔ˧˧ həːn˧˧ ʔaː˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Làm", base: "làm" }, { word: "ơn", base: "ơn" }, { word: "nói", ref: "vi-0175" }, { word: "to", ref: "vi-0313" }, { word: "hơn", ref: "vi-0253" }, { word: "ạ", base: "ạ" }]
+  - id: "vi-11603"
+    target: "Tôi thích nhất là mùa xuân."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ɲət̚˧˦ laː˨˩ muə˨˩ swən˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "nhất", base: "nhất" }, { word: "là", ref: "vi-0167" }, { word: "mùa", base: "mùa" }, { word: "xuân", base: "xuân" }]
+  - id: "vi-11604"
+    target: "Phần này là phần sâu nhất."
+    ipa: "fən˨˩ naj˨˩ laː˨˩ fən˨˩ səw˧˧ ɲət̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Phần", ref: "vi-0295" }, { word: "này", ref: "vi-0068" }, { word: "là", ref: "vi-0167" }, { word: "sâu", ref: "vi-1123" }, { word: "nhất", base: "nhất" }]
+  - id: "vi-11605"
+    target: "Cửa hàng gần nhất ở đâu?"
+    ipa: "kɨə˧˩ haːŋ˨˩ ɣən˨˩ ɲət̚˧˦ ʔəː˧˩ ʔɗəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cửa", base: "cửa" }, { word: "hàng", base: "hàng" }, { word: "gần", ref: "vi-0472" }, { word: "nhất", base: "nhất" }, { word: "ở", base: "ở" }, { word: "đâu", base: "đâu" }]
+  - id: "vi-11606"
+    target: "Bây giờ thì họ cao bằng nhau."
+    ipa: "ʔɓəj˧˧ zəː˨˩ tʰi˨˩ hɔ˧˨ʔ kaːw˧˧ ʔɓaŋ˨˩ ɲaw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "thì", ref: "vi-3151" }, { word: "họ", ref: "vi-0061" }, { word: "cao", ref: "vi-0318" }, { word: "bằng", ref: "vi-3152" }, { word: "nhau", ref: "vi-0074" }]
+  - id: "vi-11607"
+    target: "Tôi bằng tuổi bạn."
+    ipa: "toi˧˧ ʔɓaŋ˨˩ tuəj˧˩ ɓan˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "bằng", ref: "vi-3152" }, { word: "tuổi", ref: "vi-0146" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-11608"
+    target: "Cái này có độ dài bằng cái kia."
+    ipa: "kaːj˧˦ naj˨˩ kɔ˧˦ ʔɗo˧˨ʔ zaːj˨˩ ʔɓaŋ˨˩ kaːj˧˦ kiə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }, { word: "có", ref: "vi-0166" }, { word: "độ", ref: "vi-4349" }, { word: "dài", ref: "vi-0316" }, { word: "bằng", ref: "vi-3152" }, { word: "kia", ref: "vi-0069" }]
+  - id: "vi-11609"
+    target: "Tôi sẽ làm như bạn yêu cầu."
+    ipa: "toi˧˧ sɛ˦ˀ˥ laːm˨˩ ɲɨ˧˧ ɓan˨˩ ʔiəw˧˧ kəw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "làm", ref: "vi-0160" }, { word: "như", base: "như" }, { word: "bạn", ref: "vi-0004" }, { word: "yêu", base: "yêu" }, { word: "cầu", base: "cầu" }]
+  - id: "vi-11610"
+    target: "Bạn đã trả lời như thế nào?"
+    ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ t͡ɕaː˧˩ ləːj˨˩ ɲɨ˧˧ tʰe˧˦ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "trả", base: "trả" }, { word: "lời", base: "lời" }, { word: "như", base: "như" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }]
+  - id: "vi-11611"
+    target: "Công việc của bạn như thế nào?"
+    ipa: "kəwŋ͡m˧˧ viək̚˧˨ʔ kuə˧˩ ɓan˨˩ ɲɨ˧˧ tʰe˧˦ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Công", base: "công" }, { word: "việc", base: "việc" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }, { word: "như", base: "như" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }]
+  - id: "vi-11612"
+    target: "Họ có giống nhau không"
+    ipa: "hɔ˧˨ʔ kɔ˧˦ zəwŋ͡m˧˦ ɲaw˧˧ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "có", ref: "vi-0166" }, { word: "giống", ref: "vi-0336" }, { word: "nhau", ref: "vi-0074" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11613"
+    target: "Nó giống như mưa."
+    ipa: "nɔ˧˦ zəwŋ͡m˧˦ ɲɨ˧˧ mɨə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "giống", ref: "vi-0336" }, { word: "như", base: "như" }, { word: "mưa", ref: "vi-0966" }]
+  - id: "vi-11614"
+    target: "Tôi không giống bạn!"
+    ipa: "toi˧˧ xəwŋ˧˧ zəwŋ͡m˧˦ ɓan˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "giống", ref: "vi-0336" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-11615"
+    target: "Đến càng sớm càng tốt."
+    ipa: "ʔɗen˧˦ kaːŋ˨˩ səːm˧˦ kaːŋ˨˩ tot˧˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đến", ref: "vi-0164" }, { word: "càng", base: "càng" }, { word: "sớm", ref: "vi-0238" }, { word: "tốt", ref: "vi-0008" }]
+  - id: "vi-11616"
+    target: "Tôi thường đến càng sớm càng tốt."
+    ipa: "toi˧˧ tʰɨəŋ˨˩ ʔɗen˧˦ kaːŋ˨˩ səːm˧˦ kaːŋ˨˩ tot˧˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thường", ref: "vi-0231" }, { word: "đến", ref: "vi-0164" }, { word: "càng", base: "càng" }, { word: "sớm", ref: "vi-0238" }, { word: "tốt", ref: "vi-0008" }]
+  - id: "vi-11617"
+    target: "Tiếng bước chân ngày càng to hơn."
+    ipa: "tiəŋ˧˦ ʔɓɨək̚˧˦ t͡ɕən˧˧ ŋaj˨˩ kaːŋ˨˩ tɔ˧˧ həːn˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tiếng", ref: "vi-0157" }, { word: "bước", ref: "vi-0561" }, { word: "chân", ref: "vi-0818" }, { word: "ngày", ref: "vi-0419" }, { word: "càng", base: "càng" }, { word: "to", ref: "vi-0313" }, { word: "hơn", ref: "vi-0253" }]
+  - id: "vi-11618"
+    target: "Bạn đã uống quá nhiều rồi."
+    ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ ʔuəŋ˧˦ kwaː˧˦ ɲiəw˨˩ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "uống", ref: "vi-0162" }, { word: "quá", ref: "vi-0215" }, { word: "nhiều", ref: "vi-0251" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11619"
+    target: "Bạn ăn quá nhiều bánh mì."
+    ipa: "ɓan˨˩ ʔan˧˧ kwaː˧˦ ɲiəw˨˩ ʔɓajŋ̟˧˦ mi˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "ăn", ref: "vi-0161" }, { word: "quá", ref: "vi-0215" }, { word: "nhiều", ref: "vi-0251" }, { word: "bánh", base: "bánh" }, { word: "mì", base: "mì" }]
+  - id: "vi-11620"
+    target: "Đừng làm cho nó quá cay."
+    ipa: "ʔɗɨŋ˨˩ laːm˨˩ t͡ɕɔ˧˧ nɔ˧˦ kwaː˧˦ kaj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "làm", ref: "vi-0160" }, { word: "cho", ref: "vi-0187" }, { word: "nó", ref: "vi-0060" }, { word: "quá", ref: "vi-0215" }, { word: "cay", ref: "vi-4157" }]
+  - id: "vi-11621"
+    target: "Bạn còn có thể muốn gì hơn nữa?"
+    ipa: "ɓan˨˩ kɔn˨˩ kɔ˧˦ tʰe˧˩ muən˧˦ zi˨˩ həːn˧˧ nɨə˦ˀ˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "còn", ref: "vi-0223" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "muốn", ref: "vi-0169" }, { word: "gì", ref: "vi-0033" }, { word: "hơn", base: "hơn" }, { word: "nữa", base: "nữa" }]
+  - id: "vi-11622"
+    target: "Nhanh hơn nữa!"
+    ipa: "ɲajŋ̟˧˧ həːn˧˧ nɨə˦ˀ˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nhanh", ref: "vi-0240" }, { word: "hơn", base: "hơn" }, { word: "nữa", base: "nữa" }]
+  - id: "vi-11623"
+    target: "Bạn còn có thể mong muốn gì hơn nữa?"
+    ipa: "ɓan˨˩ kɔn˨˩ kɔ˧˦ tʰe˧˩ mawŋ͡m˧˧ muən˧˦ zi˨˩ həːn˧˧ nɨə˦ˀ˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "còn", ref: "vi-0223" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "mong", ref: "vi-0520" }, { word: "muốn", ref: "vi-0169" }, { word: "gì", ref: "vi-0033" }, { word: "hơn", base: "hơn" }, { word: "nữa", base: "nữa" }]
+  - id: "vi-11624"
+    target: "Tôi không muốn thua bạn."
+    ipa: "toi˧˧ xəwŋ˧˧ muən˧˦ tʰuə˧˧ ɓan˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "thua", ref: "vi-0558" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-11625"
+    target: "Bạn chắc chắn sẽ thua."
+    ipa: "ɓan˨˩ t͡ɕak̚˧˦ t͡ɕan˧˦ sɛ˦ˀ˥ tʰuə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "chắc", base: "chắc" }, { word: "chắn", base: "chắn" }, { word: "sẽ", ref: "vi-0220" }, { word: "thua", ref: "vi-0558" }]
+  - id: "vi-11626"
+    target: "Tôi sẽ không thua"
+    ipa: "toi˧˧ sɛ˦ˀ˥ xəwŋ˧˧ tʰuə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "không", ref: "vi-0002" }, { word: "thua", ref: "vi-0558" }]
+  - id: "vi-11627"
+    target: "Tôi có một công việc khác."
+    ipa: "toi˧˧ kɔ˧˦ mot˨˩ kəwŋ͡m˧˧ viək̚˧˨ʔ xaːk̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "công", base: "công" }, { word: "việc", base: "việc" }, { word: "khác", ref: "vi-0337" }]
+  - id: "vi-11628"
+    target: "Đây là một câu hỏi khác."
+    ipa: "ʔɗəj˧˧ laː˨˩ mot˨˩ kəw˧˧ hɔj˧˩ xaːk̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "câu", base: "câu" }, { word: "hỏi", base: "hỏi" }, { word: "khác", ref: "vi-0337" }]
+  - id: "vi-11629"
+    target: "Cho nó cơ hội khác đi."
+    ipa: "t͡ɕɔ˧˧ nɔ˧˦ kəː˧˧ hoj˧˨ʔ xaːk̚˧˦ ʔɗi˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cho", ref: "vi-0187" }, { word: "nó", ref: "vi-0060" }, { word: "cơ", ref: "vi-3247" }, { word: "hội", ref: "vi-2301" }, { word: "khác", ref: "vi-0337" }, { word: "đi", ref: "vi-0163" }]

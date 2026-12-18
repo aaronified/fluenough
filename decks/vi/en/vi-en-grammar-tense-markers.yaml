@@ -1,0 +1,32 @@
+schema: 1
+id: "vi-en-grammar-tense-markers"
+kind: "layer"
+core: "vi-grammar-tense-markers"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Time words"
+description: "15 words for this topic, each with its Wiktionary gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Vietnamese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Time words"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "da": "đã, having completed this action, perfect aspect. I could do it."
+    "dang": "đang, marks the continuous, imperfect aspect of an action or state. I think she was playing in the yard."
+    "se": "sẽ, marks the future tense. The conference will be held at the city hall in August."
+    "vua": "vừa, just, recently, at this moment. The courier just arrived."
+    "moi": "mới, only after, only when, after that. Only when people have food can they learn."
+    "sap": "sắp, about to. Will anybody else come?"
+    "tung": "từng, once. I used to be a teacher."
+    "roi": "rồi, already. It's already noon."
+    "xong": "xong, finished, complete, done. I'm done in five minutes."
+    "van": "vẫn, still. He's still a kid."
+    "con": "còn, to remain. We have ten minutes left."
+    "truoc": "trước, before. It rained three days ago."
+    "sau": "sau, later. It's past midnight."
+    "luc": "lúc, moment, time. It's payback time."
+    "hay-gio": "bây giờ, Indicates an imminent possibility. Get your sandals, or else you might just step on glass shards."
+  notes: "A verb has no tense ending; small particles mark time when the context needs them, and they are optional. All of them go before the verb except rồi, which goes after it. Đã marks a completed action, sẽ the future, đang an action in progress, vừa or mới something that has just happened, sắp something about to happen, and rồi already. Sources: Wikipedia, Vietnamese grammar (Tense markers); the Wiktionary entry of each word. Wiktionary glosses: đã = having completed this action, perfect aspect; đang = marks the continuous, imperfect aspect of an action or state; sẽ = marks the future tense; vừa = just, recently, at this moment; mới = only after, only when, after that; sắp = about to; từng = once; rồi = already; xong = finished, complete, done; vẫn = still; còn = to remain; trước = before; sau = later; lúc = moment, time; bây giờ = Indicates an imminent possibility. Not checked by a native speaker."

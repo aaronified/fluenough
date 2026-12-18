@@ -1,0 +1,36 @@
+# Sources read: 3 words, glosses and IPA from English Wiktionary entries; 1 Wiktionary examples, 2 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-passive"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "bị"
+      key: "bi"
+      ipa: "ʔɓi˧˨ʔ"
+      forms:
+        "marker": "bị"
+        "example": "Ngôi nhà đã bị bán đi."
+      ipas:
+        "marker": "ʔɓi˧˨ʔ"
+        "example": "ŋoj˧˧ ɲaː˨˩ ʔɗaː˦ˀ˥ ʔɓi˧˨ʔ ʔɓaːn˧˦ ʔɗi˧˧"
+    - lemma: "được"
+      key: "duoc"
+      ipa: "ʔɗɨək̚˧˨ʔ"
+      forms:
+        "marker": "được"
+        "example": "Những cái rèm đã được mở."
+      ipas:
+        "marker": "ʔɗɨək̚˧˨ʔ"
+        "example": "ɲɨŋ˦ˀ˥ kaːj˧˦ zɛm˨˩ ʔɗaː˦ˀ˥ ʔɗɨək̚˧˨ʔ məː˧˩"
+    - lemma: "bởi"
+      key: "boi"
+      ipa: "ʔɓəːj˧˩"
+      forms:
+        "marker": "bởi"
+        "example": "Bởi chồng cờ bạc nên lòng không yêu."

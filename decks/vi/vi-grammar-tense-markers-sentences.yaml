@@ -1,0 +1,370 @@
+# Sources read: Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17), each word of which is a word the course teaches, or the topic word itself.
+schema: 1
+id: "vi-grammar-tense-markers-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "vi-11400"
+    target: "Chúng tôi đã ở bên nhau."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaː˦ˀ˥ ʔəː˧˩ ʔɓen˧˧ ɲaw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đã", ref: "vi-0218" }, { word: "ở", ref: "vi-0168" }, { word: "bên", ref: "vi-0481" }, { word: "nhau", ref: "vi-0074" }]
+  - id: "vi-11401"
+    target: "Tôi đã làm hỏng điện thoại."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ laːm˨˩ hawŋ͡m˧˩ ʔɗiən˧˨ʔ tʰwaːj˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "làm", ref: "vi-0160" }, { word: "hỏng", ref: "vi-2537" }, { word: "điện", base: "điện" }, { word: "thoại", base: "thoại" }]
+  - id: "vi-11402"
+    target: "Cô gái đã chạy đi rồi."
+    ipa: "ko˧˧ ɣaːj˧˦ ʔɗaː˦ˀ˥ t͡ɕaj˧˨ʔ ʔɗi˧˧ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cô", base: "cô" }, { word: "gái", base: "gái" }, { word: "đã", ref: "vi-0218" }, { word: "chạy", ref: "vi-0184" }, { word: "đi", ref: "vi-0163" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11403"
+    target: "Các cửa hàng đang mở cửa."
+    ipa: "kaːk̚˧˦ kɨə˧˩ haːŋ˨˩ ʔɗaːŋ˧˧ məː˧˩ kɨə˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Các", ref: "vi-0063" }, { word: "cửa", base: "cửa" }, { word: "hàng", base: "hàng" }, { word: "đang", ref: "vi-0219" }, { word: "mở", ref: "vi-0196" }]
+  - id: "vi-11404"
+    target: "Chúng tôi đang đi vào trong."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaːŋ˧˧ ʔɗi˧˧ vaːw˨˩ t͡ɕawŋ͡m˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đang", ref: "vi-0219" }, { word: "đi", ref: "vi-0163" }, { word: "vào", ref: "vi-0205" }, { word: "trong", ref: "vi-0465" }]
+  - id: "vi-11405"
+    target: "Tôi đang ở trong thư viện."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ ʔəː˧˩ t͡ɕawŋ͡m˧˧ tʰɨ˧˧ viən˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "ở", ref: "vi-0168" }, { word: "trong", ref: "vi-0465" }, { word: "thư", base: "thư" }, { word: "viện", base: "viện" }]
+  - id: "vi-11406"
+    target: "Tôi sẽ về nhà sớm thôi."
+    ipa: "toi˧˧ sɛ˦ˀ˥ ve˨˩ ɲaː˨˩ səːm˧˦ tʰoj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }, { word: "sớm", ref: "vi-0238" }, { word: "thôi", ref: "vi-0245" }]
+  - id: "vi-11407"
+    target: "Chúng ta sẽ chơi đá bóng."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ sɛ˦ˀ˥ t͡ɕəːj˧˧ ʔɗaː˧˦ ʔɓawŋ͡m˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "sẽ", ref: "vi-0220" }, { word: "chơi", ref: "vi-0515" }, { word: "đá", ref: "vi-0962" }, { word: "bóng", ref: "vi-0979" }]
+  - id: "vi-11408"
+    target: "Nó sẽ không thích cái này."
+    ipa: "nɔ˧˦ sɛ˦ˀ˥ xəwŋ˧˧ tʰïk̟̚˧˦ kaːj˧˦ naj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "sẽ", ref: "vi-0220" }, { word: "không", ref: "vi-0002" }, { word: "thích", ref: "vi-0171" }, { word: "cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-11409"
+    target: "Tôi vừa mới ăn tối xong."
+    ipa: "toi˧˧ vɨə˨˩ məːj˧˦ ʔan˧˧ toj˧˦ sawŋ͡m˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "vừa", ref: "vi-0221" }, { word: "mới", ref: "vi-0222" }, { word: "ăn", base: "ăn" }, { word: "tối", base: "tối" }, { word: "xong", ref: "vi-0244" }]
+  - id: "vi-11410"
+    target: "Tôi vừa ăn bữa sáng xong."
+    ipa: "toi˧˧ vɨə˨˩ ʔan˧˧ ʔɓɨə˦ˀ˥ saːŋ˧˦ sawŋ͡m˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "vừa", ref: "vi-0221" }, { word: "ăn", ref: "vi-0161" }, { word: "bữa", ref: "vi-2705" }, { word: "sáng", ref: "vi-0346" }, { word: "xong", ref: "vi-0244" }]
+  - id: "vi-11411"
+    target: "Trời vừa bắt đầu mưa nhỏ."
+    ipa: "t͡ɕəːj˨˩ vɨə˨˩ ʔɓat̚˧˦ ʔɗəw˨˩ mɨə˧˧ ɲɔ˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Trời", ref: "vi-0969" }, { word: "vừa", ref: "vi-0221" }, { word: "bắt", base: "bắt" }, { word: "đầu", base: "đầu" }, { word: "mưa", ref: "vi-0966" }, { word: "nhỏ", ref: "vi-0314" }]
+  - id: "vi-11412"
+    target: "Sao bây giờ bạn mới đến?"
+    ipa: "saːw˧˧ ʔɓəj˧˧ zəː˨˩ ɓan˨˩ məːj˧˦ ʔɗen˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "bạn", ref: "vi-0004" }, { word: "mới", ref: "vi-0222" }, { word: "đến", ref: "vi-0164" }]
+  - id: "vi-11413"
+    target: "Nó mới chỉ có tám tuổi."
+    ipa: "nɔ˧˦ məːj˧˦ t͡ɕi˧˩ kɔ˧˦ taːm˧˦ tuəj˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "mới", ref: "vi-0222" }, { word: "chỉ", ref: "vi-0246" }, { word: "có", ref: "vi-0166" }, { word: "tám", ref: "vi-0129" }, { word: "tuổi", ref: "vi-0146" }]
+  - id: "vi-11414"
+    target: "Tôi vừa mới về ăn cơm."
+    ipa: "toi˧˧ vɨə˨˩ məːj˧˦ ve˨˩ ʔan˧˧ kəːm˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "vừa", ref: "vi-0221" }, { word: "mới", ref: "vi-0222" }, { word: "về", ref: "vi-0165" }, { word: "ăn", ref: "vi-0161" }, { word: "cơm", ref: "vi-0649" }]
+  - id: "vi-11415"
+    target: "Có lẽ là trời sắp mưa."
+    ipa: "kɔ˧˦ lɛ˦ˀ˥ laː˨˩ t͡ɕəːj˨˩ sap̚˧˦ mɨə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", base: "có" }, { word: "lẽ", base: "lẽ" }, { word: "là", ref: "vi-0167" }, { word: "trời", ref: "vi-0969" }, { word: "sắp", base: "sắp" }, { word: "mưa", ref: "vi-0966" }]
+  - id: "vi-11416"
+    target: "Bộ phim sắp bắt đầu rồi."
+    ipa: "ʔɓo˧˨ʔ fim˧˧ sap̚˧˦ ʔɓat̚˧˦ ʔɗəw˨˩ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bộ", base: "bộ" }, { word: "phim", ref: "vi-0976" }, { word: "sắp", base: "sắp" }, { word: "bắt", base: "bắt" }, { word: "đầu", base: "đầu" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11417"
+    target: "Con mèo sắp ăn bữa sáng."
+    ipa: "kɔn˧˧ mɛw˨˩ sap̚˧˦ ʔan˧˧ ʔɓɨə˦ˀ˥ saːŋ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Con", ref: "vi-0066" }, { word: "mèo", ref: "vi-1078" }, { word: "sắp", base: "sắp" }, { word: "ăn", ref: "vi-0161" }, { word: "bữa", ref: "vi-2705" }, { word: "sáng", ref: "vi-0346" }]
+  - id: "vi-11418"
+    target: "Bạn đã từng trốn học chưa?"
+    ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ tɨŋ˨˩ t͡ɕon˧˦ hawk͡p̚˧˨ʔ t͡ɕɨə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "từng", base: "từng" }, { word: "trốn", ref: "vi-0570" }, { word: "học", ref: "vi-0159" }, { word: "chưa", ref: "vi-0225" }]
+  - id: "vi-11419"
+    target: "Chúng tôi từng đánh nhau."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ tɨŋ˨˩ ʔɗajŋ̟˧˦ ɲaw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "từng", base: "từng" }, { word: "đánh", ref: "vi-0564" }, { word: "nhau", ref: "vi-0074" }]
+  - id: "vi-11420"
+    target: "Chúng tôi đã từng đến đây rồi."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaː˦ˀ˥ tɨŋ˨˩ ʔɗen˧˦ ʔɗəj˧˧ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đã", ref: "vi-0218" }, { word: "từng", base: "từng" }, { word: "đến", ref: "vi-0164" }, { word: "đây", ref: "vi-0071" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11421"
+    target: "Bây giờ là mấy giờ rồi?"
+    ipa: "ʔɓəj˧˧ zəː˨˩ laː˨˩ məj˧˦ zəː˨˩ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "là", ref: "vi-0167" }, { word: "mấy", ref: "vi-0041" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11422"
+    target: "Tôi đã gặp mọi người rồi."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ ɣap̚˧˨ʔ mɔj˧˨ʔ ŋɨəj˨˩ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "gặp", ref: "vi-0538" }, { word: "mọi", base: "mọi" }, { word: "người", base: "người" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11423"
+    target: "\"Đóng cửa vào!\" \"Cửa đóng rồi.\""
+    ipa: "ʔɗawŋ͡m˧˦ kɨə˧˩ vaːw˨˩ kɨə˧˩ ʔɗawŋ͡m˧˦ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đóng", ref: "vi-0197" }, { word: "cửa", ref: "vi-1011" }, { word: "vào", ref: "vi-0205" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11424"
+    target: "Tôi phải làm xong bài tập."
+    ipa: "toi˧˧ faːj˧˩ laːm˨˩ sawŋ͡m˧˧ ʔɓaːj˨˩ təp̚˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "phải", ref: "vi-0273" }, { word: "làm", ref: "vi-0160" }, { word: "xong", ref: "vi-0244" }, { word: "bài", base: "bài" }, { word: "tập", base: "tập" }]
+  - id: "vi-11425"
+    target: "Chúng ta đã xong chưa?"
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔɗaː˦ˀ˥ sawŋ͡m˧˧ t͡ɕɨə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "đã", ref: "vi-0218" }, { word: "xong", ref: "vi-0244" }, { word: "chưa", ref: "vi-0225" }]
+  - id: "vi-11426"
+    target: "Khi nào xong thì gọi cho tôi."
+    ipa: "xi˧˧ naːw˨˩ sawŋ͡m˧˧ tʰi˨˩ ɣɔj˧˨ʔ t͡ɕɔ˧˧ toi˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Khi", base: "khi" }, { word: "nào", base: "nào" }, { word: "xong", ref: "vi-0244" }, { word: "thì", ref: "vi-3151" }, { word: "gọi", ref: "vi-0190" }, { word: "cho", ref: "vi-0187" }, { word: "tôi", ref: "vi-0003" }]
+  - id: "vi-11427"
+    target: "Sao bạn vẫn còn ở đây?"
+    ipa: "saːw˧˧ ɓan˨˩ vən˦ˀ˥ kɔn˨˩ ʔəː˧˩ ʔɗəj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "bạn", ref: "vi-0004" }, { word: "vẫn", ref: "vi-0224" }, { word: "còn", ref: "vi-0223" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }]
+  - id: "vi-11428"
+    target: "Bạn vẫn đang ở trường à?"
+    ipa: "ɓan˨˩ vən˦ˀ˥ ʔɗaːŋ˧˧ ʔəː˧˩ t͡ɕɨəŋ˨˩ ʔaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "vẫn", ref: "vi-0224" }, { word: "đang", ref: "vi-0219" }, { word: "ở", ref: "vi-0168" }, { word: "trường", ref: "vi-0873" }, { word: "à", ref: "vi-0045" }]
+  - id: "vi-11429"
+    target: "Đầu bạn vẫn còn đau à?"
+    ipa: "ʔɗəw˨˩ ɓan˨˩ vən˦ˀ˥ kɔn˨˩ ʔɗaw˧˧ ʔaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đầu", ref: "vi-0810" }, { word: "bạn", ref: "vi-0004" }, { word: "vẫn", ref: "vi-0224" }, { word: "còn", ref: "vi-0223" }, { word: "đau", ref: "vi-0855" }, { word: "à", ref: "vi-0045" }]
+  - id: "vi-11430"
+    target: "Bạn có còn kết hôn không?"
+    ipa: "ɓan˨˩ kɔ˧˦ kɔn˨˩ ket̚˧˦ hon˧˧ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "còn", ref: "vi-0223" }, { word: "kết", base: "kết" }, { word: "hôn", base: "hôn" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11431"
+    target: "Chỉ còn lại năm ngày thôi!"
+    ipa: "t͡ɕi˧˩ kɔn˨˩ laːj˧˨ʔ nam˧˧ ŋaj˨˩ tʰoj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chỉ", ref: "vi-0246" }, { word: "còn", ref: "vi-0223" }, { word: "lại", ref: "vi-0235" }, { word: "năm", ref: "vi-0126" }, { word: "ngày", ref: "vi-0419" }, { word: "thôi", ref: "vi-0245" }]
+  - id: "vi-11432"
+    target: "Lưng bạn có còn đau không?"
+    ipa: "lɨŋ˧˧ ɓan˨˩ kɔ˧˦ kɔn˨˩ ʔɗaw˧˧ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lưng", ref: "vi-0820" }, { word: "bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "còn", ref: "vi-0223" }, { word: "đau", ref: "vi-0855" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11433"
+    target: "Tôi thức dậy mười phút trước."
+    ipa: "toi˧˧ tʰɨk̚˧˦ zəj˧˨ʔ mɨəj˨˩ fut̚˧˦ t͡ɕɨək̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thức", base: "thức" }, { word: "dậy", base: "dậy" }, { word: "mười", ref: "vi-0131" }, { word: "phút", ref: "vi-0417" }, { word: "trước", ref: "vi-0429" }]
+  - id: "vi-11434"
+    target: "Tôi đã kết hôn tám năm trước."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ ket̚˧˦ hon˧˧ taːm˧˦ nam˧˧ t͡ɕɨək̚˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "kết", base: "kết" }, { word: "hôn", base: "hôn" }, { word: "tám", ref: "vi-0129" }, { word: "năm", ref: "vi-0126" }, { word: "trước", ref: "vi-0429" }]
+  - id: "vi-11435"
+    target: "Tôi về đến nhà trước nửa đêm."
+    ipa: "toi˧˧ ve˨˩ ʔɗen˧˦ ɲaː˨˩ t͡ɕɨək̚˧˦ nɨə˧˩ ʔɗem˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "về", ref: "vi-0165" }, { word: "đến", ref: "vi-0164" }, { word: "nhà", ref: "vi-0871" }, { word: "trước", ref: "vi-0429" }, { word: "nửa", base: "nửa" }, { word: "đêm", base: "đêm" }]
+  - id: "vi-11436"
+    target: "Tôi sẽ báo cho bạn sau."
+    ipa: "toi˧˧ sɛ˦ˀ˥ ʔɓaːw˧˦ t͡ɕɔ˧˧ ɓan˨˩ saw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "báo", ref: "vi-0972" }, { word: "cho", ref: "vi-0187" }, { word: "bạn", ref: "vi-0004" }, { word: "sau", ref: "vi-0430" }]
+  - id: "vi-11437"
+    target: "Tao sẽ báo cho mày sau."
+    ipa: "taːw˧˧ sɛ˦ˀ˥ ʔɓaːw˧˦ t͡ɕɔ˧˧ maj˨˩ saw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tao", base: "tao" }, { word: "sẽ", ref: "vi-0220" }, { word: "báo", ref: "vi-0972" }, { word: "cho", ref: "vi-0187" }, { word: "mày", base: "mày" }, { word: "sau", ref: "vi-0430" }]
+  - id: "vi-11438"
+    target: "Chúng tôi đến sau nửa đêm."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗen˧˦ saw˧˧ nɨə˧˩ ʔɗem˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đến", ref: "vi-0164" }, { word: "sau", ref: "vi-0430" }, { word: "nửa", base: "nửa" }, { word: "đêm", base: "đêm" }]
+  - id: "vi-11439"
+    target: "Tôi rời đi lúc nửa đêm."
+    ipa: "toi˧˧ zəːj˨˩ ʔɗi˧˧ lʊwk͡p̚˧˦ nɨə˧˩ ʔɗem˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "rời", ref: "vi-0559" }, { word: "đi", ref: "vi-0163" }, { word: "lúc", ref: "vi-0431" }, { word: "nửa", base: "nửa" }, { word: "đêm", base: "đêm" }]
+  - id: "vi-11440"
+    target: "Tôi tỉnh dậy lúc ba giờ."
+    ipa: "toi˧˧ tïŋ˧˩ zəj˧˨ʔ lʊwk͡p̚˧˦ ʔɓaː˧˧ zəː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "tỉnh", ref: "vi-0885" }, { word: "dậy", ref: "vi-0210" }, { word: "lúc", ref: "vi-0431" }, { word: "ba", ref: "vi-0124" }, { word: "giờ", ref: "vi-0416" }]
+  - id: "vi-11441"
+    target: "Tôi ăn sáng lúc bảy giờ."
+    ipa: "toi˧˧ ʔan˧˧ saːŋ˧˦ lʊwk͡p̚˧˦ ʔɓaj˧˩ zəː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "ăn", base: "ăn" }, { word: "sáng", base: "sáng" }, { word: "lúc", ref: "vi-0431" }, { word: "bảy", ref: "vi-0128" }, { word: "giờ", ref: "vi-0416" }]
+  - id: "vi-11442"
+    target: "Bây giờ là hai giờ rưỡi."
+    ipa: "ʔɓəj˧˧ zəː˨˩ laː˨˩ haːj˧˧ zəː˨˩ zɨəj˦ˀ˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "là", ref: "vi-0167" }, { word: "hai", ref: "vi-0123" }, { word: "rưỡi", ref: "vi-0449" }]
+  - id: "vi-11443"
+    target: "Bây giờ tôi sống ở đây."
+    ipa: "ʔɓəj˧˧ zəː˨˩ toi˧˧ səwŋ͡m˧˦ ʔəː˧˩ ʔɗəj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "tôi", ref: "vi-0003" }, { word: "sống", ref: "vi-0158" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }]
+  - id: "vi-11444"
+    target: "Tôi phải ngủ luôn bây giờ."
+    ipa: "toi˧˧ faːj˧˩ ŋu˧˩ luən˧˧ ʔɓəj˧˧ zəː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "phải", ref: "vi-0273" }, { word: "ngủ", ref: "vi-0181" }, { word: "luôn", ref: "vi-0230" }, { word: "bây", base: "bây" }, { word: "giờ", base: "giờ" }]

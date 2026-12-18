@@ -1,0 +1,210 @@
+# Sources read: 24 words, glosses and IPA from English Wiktionary entries; 8 Wiktionary examples, 16 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-kinship-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "tôi"
+      key: "toi"
+      ipa: "toi˧˧"
+      forms:
+        "marker": "tôi"
+        "example": "Không dám. Tôi sao sánh bằng chú được."
+    - lemma: "tao"
+      key: "tao"
+      ipa: "taːw˧˧"
+      forms:
+        "marker": "tao"
+        "example": "Tao có nên trả lời không?"
+      ipas:
+        "marker": "taːw˧˧"
+        "example": "taːw˧˧ kɔ˧˦ nen˧˧ t͡ɕaː˧˩ ləːj˨˩ xəwŋ˧˧"
+    - lemma: "tớ"
+      key: "to"
+      ipa: "təː˧˦"
+      forms:
+        "marker": "tớ"
+        "example": "Tớ có một vài người bạn."
+      ipas:
+        "marker": "təː˧˦"
+        "example": "təː˧˦ kɔ˧˦ mot̚˧˨ʔ vaːj˨˩ ŋɨəj˨˩ ɓan˨˩"
+    - lemma: "mình"
+      key: "minh"
+      ipa: "mïŋ˨˩"
+      forms:
+        "marker": "mình"
+        "example": "Biết mình biết người, trăm trận trăm thắng."
+    - lemma: "bạn"
+      key: "ban"
+      ipa: "ɓan˨˩"
+      forms:
+        "marker": "bạn"
+        "example": "Hai bạn sinh đôi đúng không?"
+      ipas:
+        "marker": "ɓan˨˩"
+        "example": "haːj˧˧ ɓan˨˩ sïŋ˧˧ ʔɗoj˧˧ ʔɗʊwŋ͡m˧˦ xəwŋ˧˧"
+    - lemma: "anh"
+      key: "anh"
+      ipa: "ʔajŋ̟˧˧"
+      forms:
+        "marker": "anh"
+        "example": "Không phải, tôi là người Anh."
+      ipas:
+        "marker": "ʔajŋ̟˧˧"
+        "example": "xəwŋ˧˧ faːj˧˩ toi˧˧ laː˨˩ ŋɨəj˨˩ ʔajŋ̟˧˧"
+    - lemma: "chị"
+      key: "chi"
+      ipa: "t͡ɕi˧˨ʔ"
+      forms:
+        "marker": "chị"
+        "example": "Tôi có ba chị em gái."
+      ipas:
+        "marker": "t͡ɕi˧˨ʔ"
+        "example": "toi˧˧ kɔ˧˦ ʔɓaː˧˧ t͡ɕi˧˨ʔ ʔɛm˧˧ ɣaːj˧˦"
+    - lemma: "em"
+      key: "em"
+      ipa: "ʔɛm˧˧"
+      forms:
+        "marker": "em"
+        "example": "Anh là ánh nắng của em."
+      ipas:
+        "marker": "ʔɛm˧˧"
+        "example": "ʔajŋ̟˧˧ laː˨˩ ʔajŋ̟˧˦ naŋ˧˦ kuə˧˩ ʔɛm˧˧"
+    - lemma: "ông"
+      key: "ong"
+      ipa: "ʔəwŋ͡m˧˧"
+      forms:
+        "marker": "ông"
+        "example": "Ông nghĩ sao vậy !?"
+    - lemma: "bà"
+      key: "ba"
+      ipa: "ʔɓaː˨˩"
+      forms:
+        "marker": "bà"
+        "example": "Hai Bà Trưng"
+    - lemma: "cô"
+      key: "co"
+      ipa: "ko˧˧"
+      forms:
+        "marker": "cô"
+        "example": "Xin chào, thầy/cô."
+      ipas:
+        "marker": "ko˧˧"
+        "example": "sin t͡ɕaːw˨˩ tʰəj˨˩ ko˧˧"
+    - lemma: "chú"
+      key: "chu"
+      ipa: "t͡ɕu˧˦"
+      forms:
+        "marker": "chú"
+        "example": "Chú gì ơi!"
+    - lemma: "bác"
+      key: "bac"
+      ipa: "ʔɓaːk̚˧˦"
+      forms:
+        "marker": "bác"
+        "example": "Bác có còn đói không ạ?"
+      ipas:
+        "marker": "ʔɓaːk̚˧˦"
+        "example": "ʔɓaːk̚˧˦ kɔ˧˦ kɔn˨˩ ʔɗɔj˧˦ xəwŋ˧˧ ʔaː˧˨ʔ"
+    - lemma: "cậu"
+      key: "cau"
+      ipa: "kəw˧˨ʔ"
+      forms:
+        "marker": "cậu"
+        "example": "Để tôi nói cho cậu biết."
+      ipas:
+        "marker": "kəw˧˨ʔ"
+        "example": "ʔɗe˧˩ toi˧˧ nɔj˧˦ t͡ɕɔ˧˧ kəw˧˨ʔ ʔɓiət̚˧˦"
+    - lemma: "con"
+      key: "con"
+      ipa: "kɔn˧˧"
+      forms:
+        "marker": "con"
+        "example": "Tôi có một con mèo béo."
+      ipas:
+        "marker": "kɔn˧˧"
+        "example": "toi˧˧ kɔ˧˦ mot˨˩ kɔn˧˧ mɛw˨˩ ʔɓɛw˧˦"
+    - lemma: "mày"
+      key: "may"
+      ipa: "maj˨˩"
+      forms:
+        "marker": "mày"
+        "example": "Mày chỉ sống được một lần."
+      ipas:
+        "marker": "maj˨˩"
+        "example": "maj˨˩ t͡ɕi˧˩ səwŋ͡m˧˦ ʔɗɨək̚˧˨ʔ mot˨˩ lən˨˩"
+    - lemma: "họ"
+      key: "ho"
+      ipa: "hɔ˧˨ʔ"
+      forms:
+        "marker": "họ"
+        "example": "Họ là chị em đúng không?"
+      ipas:
+        "marker": "hɔ˧˨ʔ"
+        "example": "hɔ˧˨ʔ laː˨˩ t͡ɕi˧˨ʔ ʔɛm˧˧ ʔɗʊwŋ͡m˧˦ xəwŋ˧˧"
+    - lemma: "nó"
+      key: "no"
+      ipa: "nɔ˧˦"
+      forms:
+        "marker": "nó"
+        "example": "Cái ghế này nó gãy rồi."
+      ipas:
+        "marker": "nɔ˧˦"
+        "example": "kaːj˧˦ ɣe˧˦ naj˨˩ nɔ˧˦ ɣaj˦ˀ˥ zoj˨˩"
+    - lemma: "ta"
+      key: "ta"
+      ipa: "taː˧˧"
+      forms:
+        "marker": "ta"
+        "example": "Reng ta núa mi không nghe?"
+    - lemma: "chúng tôi"
+      key: "chung-toi"
+      ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧"
+      forms:
+        "marker": "chúng tôi"
+        "example": "Chúng tôi muốn một chiếc xe."
+      ipas:
+        "marker": "t͡ɕʊwŋ͡m˧˦ toj˧˧"
+        "example": "t͡ɕʊwŋ͡m˧˦ toj˧˧ muən˧˦ mot˨˩ t͡ɕiək̚˧˦ sɛ˧˧"
+    - lemma: "chúng ta"
+      key: "chung-ta"
+      ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧"
+      forms:
+        "marker": "chúng ta"
+        "example": "Chúng ta có hiểu không ạ?"
+      ipas:
+        "marker": "t͡ɕʊwŋ͡m˧˦ taː˧˧"
+        "example": "t͡ɕʊwŋ͡m˧˦ taː˧˧ kɔ˧˦ hiəw˧˩ xəwŋ˧˧ ʔaː˧˨ʔ"
+    - lemma: "chúng nó"
+      key: "chung-no"
+      ipa: "t͡ɕʊwŋ͡m˧˦ nɔ˧˦"
+      forms:
+        "marker": "chúng nó"
+        "example": "Sao chúng nó lại ở đây?"
+      ipas:
+        "marker": "t͡ɕʊwŋ͡m˧˦ nɔ˧˦"
+        "example": "saːw˧˧ t͡ɕʊwŋ͡m˧˦ nɔ˧˦ laːj˧˨ʔ ʔəː˧˩ ʔɗəj˧˧"
+    - lemma: "dì"
+      key: "di"
+      ipa: "zi˨˩"
+      forms:
+        "marker": "dì"
+        "example": "Tôi đã sống cùng với dì của tôi."
+      ipas:
+        "marker": "zi˨˩"
+        "example": "toi˧˧ ʔɗaː˦ˀ˥ səwŋ͡m˧˦ kʊwŋ͡m˨˩ vəːj˧˦ zi˨˩ kuə˧˩ toi˧˧"
+    - lemma: "thầy"
+      key: "thay"
+      ipa: "tʰəj˨˩"
+      forms:
+        "marker": "thầy"
+        "example": "Tôi là thầy hiệu trưởng."
+      ipas:
+        "marker": "tʰəj˨˩"
+        "example": "toi˧˧ laː˨˩ tʰəj˨˩ hiəw˧˨ʔ t͡ɕɨəŋ˧˩"
