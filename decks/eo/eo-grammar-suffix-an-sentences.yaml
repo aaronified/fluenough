@@ -25,14 +25,6 @@ cards:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estas", ref: "eo-0126" }, { word: "franco", ref: "eo-0523" }, { word: "kaj", ref: "eo-0010" }, { word: "li", ref: "eo-0032" }, { word: "usonano", ref: "eo-0497" }]
   - id: "eo-11396"
-    target: "Mi ne estas irlandano."
-    ipa: "mi ne ˈestas irlanˈdano"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ne", ref: "eo-0002" }, { word: "estas", ref: "eo-0126" }, { word: "irlandano", ref: "eo-0518" }]
-  - id: "eo-11397"
     target: "Mi estas irlandano."
     ipa: "mi ˈestas irlanˈdano"
     pos: "phrase"
@@ -40,28 +32,28 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estas", ref: "eo-0126" }, { word: "irlandano", ref: "eo-0518" }]
-  - id: "eo-11398"
+  - id: "eo-11397"
     target: "Li aĉetis ovojn kaj lakton de kamparano."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Li", ref: "eo-0032" }, { word: "aĉetis", ref: "eo-0442" }, { word: "ovojn", ref: "eo-0467" }, { word: "kaj", ref: "eo-0010" }, { word: "lakton", ref: "eo-0469" }, { word: "de", ref: "eo-0298" }, { word: "kamparano", base: "kamparano" }]
-  - id: "eo-11399"
+  - id: "eo-11398"
     target: "Multaj eksterlandanoj venas al Japanio por labori."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Multaj", ref: "eo-0292" }, { word: "eksterlandanoj", base: "eksterlandano" }, { word: "venas", ref: "eo-0139" }, { word: "al", ref: "eo-0293" }, { word: "Japanio", ref: "eo-1812" }, { word: "por", ref: "eo-0312" }, { word: "labori", ref: "eo-0144" }]
-  - id: "eo-11400"
+  - id: "eo-11399"
     target: "En Usono aŭtobusoj por lernejanoj estas flavaj."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "En", ref: "eo-0303" }, { word: "Usono", ref: "eo-1813" }, { word: "aŭtobusoj", ref: "eo-0510" }, { word: "por", ref: "eo-0312" }, { word: "lernejanoj", base: "lernejano" }, { word: "estas", ref: "eo-0126" }, { word: "flavaj", ref: "eo-0272" }]
-  - id: "eo-11401"
+  - id: "eo-11400"
     target: "Kion faras fajrobrigadanoj, kiam ne okazas fajro?"
     ipa: "ˈkion ˈfaras fai̯robriɡaˈdanoi̯ ˈkiam ne oˈkazas ˈfai̯ro"
     pos: "phrase"
@@ -69,15 +61,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Kion", ref: "eo-0040" }, { word: "faras", ref: "eo-0130" }, { word: "fajrobrigadanoj", base: "fajrobrigadano" }, { word: "kiam", ref: "eo-0180" }, { word: "ne", ref: "eo-0002" }, { word: "okazas", ref: "eo-0129" }, { word: "fajro", ref: "eo-0542" }]
-  - id: "eo-11402"
-    target: "Ekzistas nenio pli bona ol bona romano."
-    ipa: "ekˈzistas neˈnio pli ˈbona ol ˈbona roˈmano"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Ekzistas", ref: "eo-1544" }, { word: "nenio", ref: "eo-0055" }, { word: "pli", ref: "eo-0173" }, { word: "bona", ref: "eo-0006" }, { word: "ol", ref: "eo-0181" }, { word: "romano", base: "romano" }]
-  - id: "eo-11403"
+  - id: "eo-11401"
     target: "Mi ĉiam pensis, ke vi estas kanadano."
     ipa: "mi ˈt͡ʃiam ˈpensis ke vi ˈestas kanaˈdano"
     pos: "phrase"
@@ -85,17 +69,34 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ĉiam", ref: "eo-0201" }, { word: "pensis", ref: "eo-0346" }, { word: "ke", ref: "eo-0172" }, { word: "vi", ref: "eo-0004" }, { word: "estas", ref: "eo-0126" }, { word: "kanadano", base: "kanadano" }]
-  - id: "eo-11404"
+  - id: "eo-11402"
     target: "Ĉu vi sciis, ke mi estas kanadano?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "vi", ref: "eo-0004" }, { word: "sciis", ref: "eo-0152" }, { word: "ke", ref: "eo-0172" }, { word: "mi", ref: "eo-0003" }, { word: "estas", ref: "eo-0126" }, { word: "kanadano", base: "kanadano" }]
-  - id: "eo-11405"
-    target: "Ŝi verkis kvin romanojn en kvin jaroj."
+  - id: "eo-11403"
+    target: "Li ne estas amerikano sed anglo."
+    ipa: "li ne ˈestas ameriˈkano sed ˈanɡlo"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ŝi", ref: "eo-0037" }, { word: "verkis", ref: "eo-0413" }, { word: "kvin", ref: "eo-0073" }, { word: "romanojn", base: "romano" }, { word: "en", ref: "eo-0303" }, { word: "jaroj", ref: "eo-0576" }]
+    bases: [{ word: "Li", ref: "eo-0032" }, { word: "ne", ref: "eo-0002" }, { word: "estas", ref: "eo-0126" }, { word: "amerikano", base: "amerikano" }, { word: "sed", ref: "eo-0174" }, { word: "anglo", ref: "eo-0506" }]
+  - id: "eo-11404"
+    target: "Mi estas nek atenano nek greko."
+    ipa: "mi ˈestas nek ateˈnano nek ˈɡreko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estas", ref: "eo-0126" }, { word: "nek", ref: "eo-0209" }, { word: "atenano", base: "atenano" }, { word: "greko", ref: "eo-0500" }]
+  - id: "eo-11405"
+    target: "Mi ne komprenas ion, kion tiu eksterlandano diras."
+    ipa: "mi ne komˈprenas ˈion ˈkion ˈtiu eksterlanˈdano ˈdiras"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ne", ref: "eo-0002" }, { word: "komprenas", ref: "eo-0335" }, { word: "ion", ref: "eo-0053" }, { word: "kion", ref: "eo-0040" }, { word: "tiu", ref: "eo-0033" }, { word: "eksterlandano", base: "eksterlandano" }, { word: "diras", ref: "eo-0142" }]

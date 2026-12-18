@@ -10,17 +10,6 @@ source: "Rules from English Wikipedia (Esperanto grammar, vocabulary, phonology 
 pattern:
   slots: ["affix", "base", "word"]
   entries:
-    - lemma: "judismo"
-      key: "judismo"
-      ipa: "juˈdismo"
-      forms:
-        "affix": "-ismo"
-        "base": "judo"
-        "word": "judismo"
-      ipas:
-        "affix": "ˈismo"
-        "base": "ˈjudo"
-        "word": "juˈdismo"
     - lemma: "rasismo"
       key: "rasismo"
       ipa: "raˈsismo"
@@ -32,6 +21,17 @@ pattern:
         "affix": "ˈismo"
         "base": "ˈraso"
         "word": "raˈsismo"
+    - lemma: "judismo"
+      key: "judismo"
+      ipa: "juˈdismo"
+      forms:
+        "affix": "-ismo"
+        "base": "judo"
+        "word": "judismo"
+      ipas:
+        "affix": "ˈismo"
+        "base": "ˈjudo"
+        "word": "juˈdismo"
     - lemma: "budhismo"
       key: "budhismo"
       ipa: "budˈhismo"
@@ -39,17 +39,6 @@ pattern:
         "affix": "-ismo"
         "base": "Budho"
         "word": "budhismo"
-    - lemma: "imperiismo"
-      key: "imperiismo"
-      ipa: "imperiˈismo"
-      forms:
-        "affix": "-ismo"
-        "base": "imperio"
-        "word": "imperiismo"
-      ipas:
-        "affix": "ˈismo"
-        "base": "impeˈrio"
-        "word": "imperiˈismo"
     - lemma: "materiismo"
       key: "materiismo"
       ipa: "materiˈismo"
@@ -149,3 +138,14 @@ pattern:
         "affix": "ˈismo"
         "base": "ˈkreo"
         "word": "kreˈismo"
+    - lemma: "naciismo"
+      key: "naciismo"
+      ipa: "nat͡siˈismo"
+      forms:
+        "affix": "-ismo"
+        "base": "nacio"
+        "word": "naciismo"
+      ipas:
+        "affix": "ˈismo"
+        "base": "naˈt͡sio"
+        "word": "nat͡siˈismo"
