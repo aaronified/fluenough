@@ -1,0 +1,434 @@
+schema: 1
+id: "vi-weather"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Vietnamese entries (CC BY-SA), kaikki.org dump of 2026-10-30"
+theme: "weather"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-2100"
+    target: "thời tiết"
+    ipa: "tʰəːj˨˩ tiət̚˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "thời", base: "thời" }
+      - { word: "tiết", base: "tiết" }
+  - id: "vi-2101"
+    target: "bão"
+    ipa: "ʔɓaːw˦ˀ˥"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2102"
+    target: "sấm"
+    ipa: "səm˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2103"
+    target: "sét"
+    ipa: "sɛt̚˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2104"
+    target: "chớp"
+    ipa: "t͡ɕəːp̚˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2105"
+    target: "sương"
+    ipa: "sɨəŋ˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2106"
+    target: "sương mù"
+    ipa: "sɨəŋ˧˧ mu˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "sương", base: "sương" }
+      - { word: "mù", base: "mù" }
+  - id: "vi-2107"
+    target: "tuyết"
+    ipa: "twiət̚˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2108"
+    target: "băng"
+    ipa: "ʔɓaŋ˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2109"
+    target: "mưa đá"
+    ipa: "mɨə˧˧ ʔɗaː˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mưa", base: "mưa" }
+      - { word: "đá", base: "đá" }
+  - id: "vi-2110"
+    target: "mưa phùn"
+    ipa: "mɨə˧˧ fun˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mưa", base: "mưa" }
+      - { word: "phùn", base: "phùn" }
+  - id: "vi-2111"
+    target: "mưa rào"
+    ipa: "mɨə˧˧ zaːw˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mưa", base: "mưa" }
+      - { word: "rào", base: "rào" }
+  - id: "vi-2112"
+    target: "rét"
+    ipa: "zɛt̚˧˦"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2113"
+    target: "oi"
+    ipa: "ʔɔj˧˧"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2114"
+    target: "oi bức"
+    ipa: "ʔɔj˧˧ ʔɓɨk̚˧˦"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "oi", base: "oi" }
+      - { word: "bức", base: "bức" }
+  - id: "vi-2115"
+    target: "ẩm"
+    ipa: "ʔəm˧˩"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2116"
+    target: "ẩm ướt"
+    ipa: "ʔəm˧˩ ʔɨət̚˧˦"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ẩm", base: "ẩm" }
+      - { word: "ướt", base: "ướt" }
+  - id: "vi-2117"
+    target: "hanh"
+    ipa: "hajŋ̟˧˧"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2118"
+    target: "nhiệt độ"
+    ipa: "ɲiət̚˧˨ʔ ʔɗo˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "nhiệt", base: "nhiệt" }
+      - { word: "độ", base: "độ" }
+  - id: "vi-2119"
+    target: "khí hậu"
+    ipa: "xi˧˦ həw˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "khí", base: "khí" }
+      - { word: "hậu", base: "hậu" }
+  - id: "vi-2120"
+    target: "dự báo"
+    ipa: "zɨ˧˨ʔ ʔɓaːw˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "dự", base: "dự" }
+      - { word: "báo", base: "báo" }
+  - id: "vi-2121"
+    target: "mùa xuân"
+    ipa: "muə˨˩ swən˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mùa", base: "mùa" }
+      - { word: "xuân", base: "xuân" }
+  - id: "vi-2122"
+    target: "mùa hạ"
+    ipa: "muə˨˩ haː˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mùa", base: "mùa" }
+      - { word: "hạ", base: "hạ" }
+  - id: "vi-2123"
+    target: "mùa thu"
+    ipa: "muə˨˩ tʰu˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mùa", base: "mùa" }
+      - { word: "thu", base: "thu" }
+  - id: "vi-2124"
+    target: "mùa đông"
+    ipa: "muə˨˩ ʔɗəwŋ͡m˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mùa", base: "mùa" }
+      - { word: "đông", base: "đông" }
+  - id: "vi-2125"
+    target: "mùa mưa"
+    ipa: "muə˨˩ mɨə˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mùa", base: "mùa" }
+      - { word: "mưa", base: "mưa" }
+  - id: "vi-2126"
+    target: "giá lạnh"
+    ipa: "zaː˧˦ lajŋ̟˧˨ʔ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "giá", base: "giá" }
+      - { word: "lạnh", base: "lạnh" }
+  - id: "vi-2127"
+    target: "lạnh giá"
+    ipa: "lajŋ̟˧˨ʔ zaː˧˦"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "lạnh", base: "lạnh" }
+      - { word: "giá", base: "giá" }
+  - id: "vi-2128"
+    target: "ngập"
+    ipa: "ŋəp̚˧˨ʔ"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2129"
+    target: "lũ"
+    ipa: "lu˦ˀ˥"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2130"
+    target: "lụt"
+    ipa: "lut̚˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2131"
+    target: "hạn hán"
+    ipa: "haːn˧˨ʔ haːn˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "hạn", base: "hạn" }
+      - { word: "hán", base: "hán" }
+  - id: "vi-2132"
+    target: "hạn"
+    ipa: "haːn˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2133"
+    target: "cầu vồng"
+    ipa: "kəw˨˩ vəwŋ͡m˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "cầu", base: "cầu" }
+      - { word: "vồng", base: "vồng" }
+  - id: "vi-2134"
+    target: "bầu trời"
+    ipa: "ʔɓəw˨˩ t͡ɕəːj˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "bầu", base: "bầu" }
+      - { word: "trời", base: "trời" }
+  - id: "vi-2135"
+    target: "u ám"
+    ipa: "ʔu˧˧ ʔaːm˧˦"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "u", base: "u" }
+      - { word: "ám", base: "ám" }
+  - id: "vi-2136"
+    target: "âm u"
+    ipa: "ʔəm˧˧ ʔu˧˧"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "âm", base: "âm" }
+      - { word: "u", base: "u" }
+  - id: "vi-2137"
+    target: "râm"
+    ipa: "zəm˧˧"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2138"
+    target: "mát mẻ"
+    ipa: "maːt̚˧˦ mɛ˧˩"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mát", base: "mát" }
+      - { word: "mẻ", base: "mẻ" }
+  - id: "vi-2139"
+    target: "dông"
+    ipa: "zəwŋ͡m˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2140"
+    target: "lốc"
+    ipa: "ləwk͡p̚˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-2141"
+    target: "gió mùa"
+    ipa: "zɔ˧˦ muə˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "gió", base: "gió" }
+      - { word: "mùa", base: "mùa" }
+  - id: "vi-2142"
+    target: "nhiệt đới"
+    ipa: "ɲiət̚˧˨ʔ ʔɗəːj˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "nhiệt", base: "nhiệt" }
+      - { word: "đới", base: "đới" }
+  - id: "vi-2143"
+    target: "băng giá"
+    ipa: "ʔɓaŋ˧˧ zaː˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "băng", base: "băng" }
+      - { word: "giá", base: "giá" }
+  - id: "vi-2144"
+    target: "độ ẩm"
+    ipa: "ʔɗo˧˨ʔ ʔəm˧˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "độ", base: "độ" }
+      - { word: "ẩm", base: "ẩm" }
+  - id: "vi-2145"
+    target: "mưa bão"
+    ipa: "mɨə˧˧ ʔɓaːw˦ˀ˥"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "mưa", base: "mưa" }
+      - { word: "bão", base: "bão" }
