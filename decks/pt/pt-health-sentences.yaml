@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-health-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1136167, #2865841, #4372243, #4372248, #5000180, #5015237, #5228851, #5599270, #7363212, #8649718, #8656456, #9997123; English sentence ids #436115, #270883, #2245875, #2245887, #51263, #11281243, #3825740, #5599159, #7113686, #8594778, #8656451, #9665164"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9537"
+    target: "Como se diz \"pulmão\"?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "se", base: "se" }, { word: "diz", ref: "pt-0127" }, { word: "pulmão", ref: "pt-1997" }]
+  - id: "pt-9538"
+    target: "Nadar desenvolverá muitos músculos diferentes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nadar", ref: "pt-1421" }, { word: "desenvolverá", ref: "pt-2443" }, { word: "muitos", ref: "pt-0211" }, { word: "músculos", ref: "pt-2001" }, { word: "diferentes", ref: "pt-1822" }]
+  - id: "pt-9539"
+    target: "Eu tenho câncer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "câncer", ref: "pt-2021" }]
+  - id: "pt-9540"
+    target: "Eu tenho imunidade."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "imunidade", ref: "pt-2035" }]
+  - id: "pt-9541"
+    target: "Me dá nos nervos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Me", ref: "pt-0047" }, { word: "dá", base: "dar" }, { word: "nos", base: "em" }, { word: "nervos", ref: "pt-2004" }]
+  - id: "pt-9542"
+    target: "Você precisa consultar um psiquiatra."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "precisa", ref: "pt-0138" }, { word: "consultar", ref: "pt-3116" }, { word: "um", base: "um" }, { word: "psiquiatra", ref: "pt-1981" }]
+  - id: "pt-9543"
+    target: "Eu tenho colesterol alto."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "colesterol", ref: "pt-2025" }, { word: "alto", base: "alto" }]
+  - id: "pt-9544"
+    target: "Como estão seus rins?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "estão", ref: "pt-0122" }, { word: "seus", ref: "pt-0048" }, { word: "rins", ref: "pt-1999" }]
+  - id: "pt-9545"
+    target: "Eu tomei alguns analgésicos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tomei", ref: "pt-0315" }, { word: "alguns", ref: "pt-0215" }, { word: "analgésicos", ref: "pt-2012" }]
+  - id: "pt-9546"
+    target: "Sua saúde deve vir primeiro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sua", ref: "pt-0048" }, { word: "saúde", ref: "pt-1977" }, { word: "deve", ref: "pt-0132" }, { word: "vir", ref: "pt-0139" }, { word: "primeiro", ref: "pt-0183" }]
+  - id: "pt-9547"
+    target: "Você tem que tomar antibióticos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "que", base: "que" }, { word: "tomar", ref: "pt-0315" }, { word: "antibióticos", ref: "pt-2011" }]
+  - id: "pt-9548"
+    target: "O enfermeiro me vacinou."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "enfermeiro", ref: "pt-0340" }, { word: "me", ref: "pt-0047" }, { word: "vacinou", ref: "pt-2040" }]

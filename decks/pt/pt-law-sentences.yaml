@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-law-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #770707, #1200211, #2363018, #2363020, #2453398, #2738816, #5377016, #8757398, #11026697, #11037538, #14047343, #893459; English sentence ids #36489, #10674261, #1901610, #1901611, #2247444, #2738815, #3909298, #8592820, #11026700, #1463427, #6912407, #16015"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9765"
+    target: "Por que você está as punindo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Por", base: "por" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "as", base: "as" }, { word: "punindo", ref: "pt-3087" }]
+  - id: "pt-9767"
+    target: "Tentei acompanhar o seu depoimento."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tentei", ref: "pt-0153" }, { word: "acompanhar", base: "acompanhar" }, { word: "o", base: "o" }, { word: "seu", ref: "pt-0048" }, { word: "depoimento", ref: "pt-3066" }]
+  - id: "pt-9768"
+    target: "Como eu pagarei minhas dívidas agora?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "eu", ref: "pt-0003" }, { word: "pagarei", ref: "pt-1168" }, { word: "minhas", ref: "pt-0049" }, { word: "dívidas", ref: "pt-3081" }, { word: "agora", ref: "pt-0164" }]
+  - id: "pt-9769"
+    target: "Como nós pagaremos nossas dívidas agora?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "nós", ref: "pt-0052" }, { word: "pagaremos", ref: "pt-1168" }, { word: "nossas", ref: "pt-0065" }, { word: "dívidas", ref: "pt-3081" }, { word: "agora", ref: "pt-0164" }]
+  - id: "pt-9770"
+    target: "Eu quero justiça."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "justiça", ref: "pt-3053" }]
+  - id: "pt-9771"
+    target: "Você me permitiu estar aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "me", ref: "pt-0047" }, { word: "permitiu", ref: "pt-3089" }, { word: "estar", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9772"
+    target: "Você processou eles?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "processou", ref: "pt-3082" }, { word: "eles", ref: "pt-0054" }]
+  - id: "pt-9773"
+    target: "Não faça algo ilegal."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", base: "não" }, { word: "faça", ref: "pt-0124" }, { word: "algo", ref: "pt-0063" }, { word: "ilegal", ref: "pt-3095" }]
+  - id: "pt-9774"
+    target: "Nos livros procuramos liberdade."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nos", base: "em" }, { word: "livros", ref: "pt-0538" }, { word: "procuramos", ref: "pt-1182" }, { word: "liberdade", ref: "pt-3073" }]
+  - id: "pt-9775"
+    target: "Se me permitirem falar, poderei explicar tudo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Se", base: "se" }, { word: "me", ref: "pt-0047" }, { word: "permitirem", ref: "pt-3089" }, { word: "falar", ref: "pt-0135" }, { word: "poderei", ref: "pt-0126" }, { word: "explicar", ref: "pt-1576" }, { word: "tudo", ref: "pt-0227" }]
+  - id: "pt-9776"
+    target: "Você tem um testamento?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "testamento", ref: "pt-3078" }]
+  - id: "pt-9812"
+    target: "Você devia pagar suas dívidas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "devia", ref: "pt-0132" }, { word: "pagar", ref: "pt-1168" }, { word: "suas", ref: "pt-0048" }, { word: "dívidas", ref: "pt-3081" }]

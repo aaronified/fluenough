@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-government-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #720888, #1177269, #1295981, #1622375, #2535817, #3456963, #3672838, #4887259, #6554525, #8904295, #12004796, #12236142; English sentence ids #25652, #237804, #370602, #306903, #10598480, #3257951, #806902, #2300589, #2801422, #8890095, #12004788, #12236141"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9609"
+    target: "O rei governava o país."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "rei", ref: "pt-1127" }, { word: "governava", ref: "pt-2390" }, { word: "país", ref: "pt-0499" }]
+  - id: "pt-9610"
+    target: "O exército avançou até o rio."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "exército", ref: "pt-2383" }, { word: "avançou", ref: "pt-3105" }, { word: "até", base: "até" }, { word: "rio", ref: "pt-0511" }]
+  - id: "pt-9611"
+    target: "O embaixador voltou."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "embaixador", ref: "pt-2386" }, { word: "voltou", ref: "pt-0308" }]
+  - id: "pt-9612"
+    target: "Estão tentando organizar um novo partido político."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estão", ref: "pt-0122" }, { word: "tentando", ref: "pt-0153" }, { word: "organizar", ref: "pt-1467" }, { word: "um", base: "um" }, { word: "novo", ref: "pt-0235" }, { word: "partido", ref: "pt-2374" }, { word: "político", ref: "pt-2379" }]
+  - id: "pt-9613"
+    target: "Abaixo a ditadura!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Abaixo", base: "abaixo" }, { word: "a", base: "a" }, { word: "ditadura", ref: "pt-2350" }]
+  - id: "pt-9614"
+    target: "O atual presidente tem muitos inimigos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "atual", ref: "pt-1814" }, { word: "presidente", ref: "pt-2359" }, { word: "tem", ref: "pt-0123" }, { word: "muitos", ref: "pt-0211" }, { word: "inimigos", ref: "pt-2908" }]
+  - id: "pt-9615"
+    target: "O governador estava furioso."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "governador", ref: "pt-2361" }, { word: "estava", ref: "pt-0122" }, { word: "furioso", ref: "pt-1861" }]
+  - id: "pt-9616"
+    target: "Eles falaram sobre política."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "falaram", ref: "pt-0135" }, { word: "sobre", base: "sobre" }, { word: "política", ref: "pt-2378" }]
+  - id: "pt-9617"
+    target: "Você deve obedecer a lei."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "obedecer", ref: "pt-3151" }, { word: "a", base: "a" }, { word: "lei", ref: "pt-2353" }]
+  - id: "pt-9618"
+    target: "Eu decidi chamar a polícia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "decidi", ref: "pt-1578" }, { word: "chamar", ref: "pt-0327" }, { word: "a", base: "a" }, { word: "polícia", ref: "pt-2382" }]
+  - id: "pt-9619"
+    target: "Meu pai é deputado, não ministro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }, { word: "é", base: "ser" }, { word: "deputado", ref: "pt-2364" }, { word: "não", base: "não" }, { word: "ministro", ref: "pt-2360" }]
+  - id: "pt-9620"
+    target: "Vá embora ou chamo a polícia!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "embora", ref: "pt-0184" }, { word: "ou", ref: "pt-0006" }, { word: "chamo", ref: "pt-0327" }, { word: "a", base: "a" }, { word: "polícia", ref: "pt-2382" }]
