@@ -23,7 +23,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nếu", ref: "vi-0259" }, { word: "dễ", ref: "vi-0332" }, { word: "thì", ref: "vi-3151" }, { word: "ai", ref: "vi-0032" }, { word: "cũng", ref: "vi-0217" }, { word: "làm", ref: "vi-0160" }, { word: "được", base: "được" }]
+    bases: [{ word: "Nếu", ref: "vi-0259" }, { word: "dễ", ref: "vi-0332" }, { word: "thì", base: "thì" }, { word: "ai", ref: "vi-0032" }, { word: "cũng", ref: "vi-0217" }, { word: "làm", ref: "vi-0160" }, { word: "được", base: "được" }]
   - id: "vi-11902"
     target: "Còn nếu không thì?"
     ipa: "kɔn˨˩ new˧˦ xəwŋ˧˧ tʰi˨˩"
@@ -31,7 +31,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Còn", ref: "vi-0223" }, { word: "nếu", ref: "vi-0259" }, { word: "không", ref: "vi-0002" }, { word: "thì", ref: "vi-3151" }]
+    bases: [{ word: "Còn", base: "còn" }, { word: "nếu", ref: "vi-0259" }, { word: "không", ref: "vi-0002" }, { word: "thì", base: "thì" }]
   - id: "vi-11903"
     target: "Nếu bạn đói thì hãy ăn gì đó."
     ipa: "new˧˦ ɓan˨˩ ʔɗɔj˧˦ tʰi˨˩ haj˦ˀ˥ ʔan˧˧ zi˨˩ ʔɗɔ˧˦"
@@ -39,7 +39,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nếu", ref: "vi-0259" }, { word: "bạn", ref: "vi-0004" }, { word: "đói", ref: "vi-0341" }, { word: "thì", ref: "vi-3151" }, { word: "hãy", base: "hãy" }, { word: "ăn", ref: "vi-0161" }, { word: "gì", ref: "vi-0033" }, { word: "đó", ref: "vi-0070" }]
+    bases: [{ word: "Nếu", ref: "vi-0259" }, { word: "bạn", ref: "vi-0004" }, { word: "đói", ref: "vi-0341" }, { word: "thì", base: "thì" }, { word: "hãy", base: "hãy" }, { word: "ăn", ref: "vi-0161" }, { word: "gì", ref: "vi-0033" }, { word: "đó", ref: "vi-0070" }]
   - id: "vi-11904"
     target: "Nếu đã hứa thì nên giữ lấy lời."
     ipa: "new˧˦ ʔɗaː˦ˀ˥ hɨə˧˦ tʰi˨˩ nen˧˧ zɨ˦ˀ˥ ləj˧˦ ləːj˨˩"
@@ -47,7 +47,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nếu", ref: "vi-0259" }, { word: "đã", ref: "vi-0218" }, { word: "hứa", base: "hứa" }, { word: "thì", ref: "vi-3151" }, { word: "nên", ref: "vi-0258" }, { word: "giữ", ref: "vi-0501" }, { word: "lấy", ref: "vi-0188" }, { word: "lời", ref: "vi-3246" }]
+    bases: [{ word: "Nếu", ref: "vi-0259" }, { word: "đã", ref: "vi-0218" }, { word: "hứa", base: "hứa" }, { word: "thì", base: "thì" }, { word: "nên", ref: "vi-0258" }, { word: "giữ", ref: "vi-0501" }, { word: "lấy", ref: "vi-0188" }, { word: "lời", ref: "vi-3246" }]
   - id: "vi-11905"
     target: "Cần gì thì cứ việc nói với tôi."
     ipa: "kən˨˩ zi˨˩ tʰi˨˩ kɨ˧˦ viək̚˧˨ʔ nɔj˧˦ vəːj˧˦ toi˧˧"
@@ -55,7 +55,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Cần", ref: "vi-0170" }, { word: "gì", ref: "vi-0033" }, { word: "thì", ref: "vi-3151" }, { word: "cứ", base: "cứ" }, { word: "việc", ref: "vi-0587" }, { word: "nói", ref: "vi-0175" }, { word: "với", base: "với" }, { word: "tôi", ref: "vi-0003" }]
+    bases: [{ word: "Cần", ref: "vi-0170" }, { word: "gì", ref: "vi-0033" }, { word: "thì", base: "thì" }, { word: "cứ", base: "cứ" }, { word: "việc", ref: "vi-0587" }, { word: "nói", ref: "vi-0175" }, { word: "với", base: "với" }, { word: "tôi", ref: "vi-0003" }]
   - id: "vi-11906"
     target: "Tôi ở trong nhà vì trời mưa."
     ipa: "toi˧˧ ʔəː˧˩ t͡ɕawŋ͡m˧˧ ɲaː˨˩ vi˨˩ t͡ɕəːj˨˩ mɨə˧˧"
@@ -71,7 +71,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "vắng", ref: "vi-4120" }, { word: "học", ref: "vi-0159" }, { word: "vì", ref: "vi-0257" }, { word: "bị", ref: "vi-3551" }, { word: "cảm", ref: "vi-0859" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "vắng", ref: "vi-4120" }, { word: "học", ref: "vi-0159" }, { word: "vì", ref: "vi-0257" }, { word: "bị", base: "bị" }, { word: "cảm", ref: "vi-0859" }]
   - id: "vi-11908"
     target: "Đó là vì bạn là một cô gái."
     ipa: "ʔɗɔ˧˦ laː˨˩ vi˨˩ ɓan˨˩ laː˨˩ mot˨˩ ko˧˧ ɣaːj˧˦"
@@ -111,7 +111,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nhưng", ref: "vi-0007" }, { word: "không", ref: "vi-0002" }, { word: "được", base: "được" }, { word: "để", ref: "vi-0260" }, { word: "lũ", ref: "vi-2129" }, { word: "trẻ", ref: "vi-0328" }, { word: "chết", ref: "vi-0203" }, { word: "đói", ref: "vi-0341" }]
+    bases: [{ word: "Nhưng", ref: "vi-0007" }, { word: "không", ref: "vi-0002" }, { word: "được", base: "được" }, { word: "để", ref: "vi-0260" }, { word: "lũ", base: "lũ" }, { word: "trẻ", ref: "vi-0328" }, { word: "chết", ref: "vi-0203" }, { word: "đói", ref: "vi-0341" }]
   - id: "vi-11913"
     target: "Xin lỗi, nhưng tôi không có tiền lẻ."
     ipa: "sin lo̞j˧˩ ɲɨŋ˧˧ toi˧˧ xəwŋ˧˧ kɔ˧˦ tiən˨˩ lɛ˧˩"
@@ -152,14 +152,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "muốn", ref: "vi-0169" }, { word: "một", ref: "vi-0009" }, { word: "người", ref: "vi-0075" }, { word: "để", ref: "vi-0260" }, { word: "yêu", ref: "vi-0172" }]
-  - id: "vi-11918"
-    target: "Hãy đóng của khi bạn rời đi"
-    ipa: "haj˦ˀ˥ ʔɗawŋ͡m˧˦ kuə˧˩ xi˧˧ ɓan˨˩ zəːj˨˩ ʔɗi˧˧"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Hãy", base: "hãy" }, { word: "đóng", ref: "vi-0197" }, { word: "của", base: "của" }, { word: "khi", ref: "vi-0261" }, { word: "bạn", ref: "vi-0004" }, { word: "rời", ref: "vi-0559" }, { word: "đi", ref: "vi-0163" }]
   - id: "vi-11919"
     target: "Khi mùa hạ qua, mùa thu đến."
     ipa: "xi˧˧ muə˨˩ haː˧˨ʔ kwaː˧˧ muə˨˩ tʰu˧˧ ʔɗen˧˦"
@@ -240,14 +232,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Sau", base: "sau" }, { word: "khi", base: "khi" }, { word: "ăn", ref: "vi-0161" }, { word: "chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đi", ref: "vi-0163" }, { word: "ngủ", ref: "vi-0181" }]
-  - id: "vi-11929"
-    target: "Tôi biết là bạn chưa ngủ mà."
-    ipa: "toi˧˧ ʔɓiət̚˧˦ laː˨˩ ɓan˨˩ t͡ɕɨə˧˧ ŋu˧˩ maː˨˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "biết", ref: "vi-0173" }, { word: "là", ref: "vi-0167" }, { word: "bạn", ref: "vi-0004" }, { word: "chưa", ref: "vi-0225" }, { word: "ngủ", ref: "vi-0181" }, { word: "mà", ref: "vi-0262" }]
   - id: "vi-11930"
     target: "Có nhiều từ mà tôi không hiểu."
     ipa: "kɔ˧˦ ɲiəw˨˩ tɨ˨˩ maː˨˩ toi˧˧ xəwŋ˧˧ hiəw˧˩"
@@ -255,7 +239,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Có", ref: "vi-0166" }, { word: "nhiều", ref: "vi-0251" }, { word: "từ", ref: "vi-0483" }, { word: "mà", ref: "vi-0262" }, { word: "tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "hiểu", ref: "vi-0174" }]
+    bases: [{ word: "Có", ref: "vi-0166" }, { word: "nhiều", ref: "vi-0251" }, { word: "từ", ref: "vi-0483" }, { word: "mà", base: "mà" }, { word: "tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "hiểu", ref: "vi-0174" }]
   - id: "vi-11931"
     target: "Đó là người mà tôi đang chờ đợi."
     ipa: "ʔɗɔ˧˦ laː˨˩ ŋɨəj˨˩ maː˨˩ toi˧˧ ʔɗaːŋ˧˧ t͡ɕəː˨˩ ʔɗəːj˧˨ʔ"
@@ -263,7 +247,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "người", ref: "vi-0075" }, { word: "mà", ref: "vi-0262" }, { word: "tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "chờ", ref: "vi-0199" }, { word: "đợi", ref: "vi-0200" }]
+    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "người", ref: "vi-0075" }, { word: "mà", base: "mà" }, { word: "tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "chờ", ref: "vi-0199" }, { word: "đợi", ref: "vi-0200" }]
   - id: "vi-11932"
     target: "Tôi nghĩ rằng bạn nên biết."
     ipa: "toi˧˧ ŋi˦ˀ˥ zaŋ˨˩ ɓan˨˩ nen˧˧ ʔɓiət̚˧˦"
@@ -311,7 +295,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Càng", base: "càng" }, { word: "đông", ref: "vi-0770" }, { word: "vui", ref: "vi-0338" }]
+    bases: [{ word: "Càng", base: "càng" }, { word: "đông", base: "đông" }, { word: "vui", ref: "vi-0338" }]
   - id: "vi-11938"
     target: "Thành phố của chúng tôi đang ngày càng lớn hơn."
     ipa: "tʰajŋ̟˨˩ fo˧˦ kuə˧˩ t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaːŋ˧˧ ŋaj˨˩ kaːŋ˨˩ ləːn˧˦ həːn˧˧"

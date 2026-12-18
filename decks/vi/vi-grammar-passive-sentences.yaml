@@ -15,7 +15,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hôm", base: "hôm" }, { word: "qua", base: "qua" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", ref: "vi-3551" }, { word: "đau", ref: "vi-0855" }, { word: "vai", ref: "vi-0822" }]
+    bases: [{ word: "Hôm", base: "hôm" }, { word: "qua", base: "qua" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", base: "bị" }, { word: "đau", ref: "vi-0855" }, { word: "vai", ref: "vi-0822" }]
   - id: "vi-11951"
     target: "Có ai bị đau không?"
     ipa: "kɔ˧˦ ʔaːj˧˧ ʔɓi˧˨ʔ ʔɗaw˧˧ xəwŋ˧˧"
@@ -23,7 +23,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Có", ref: "vi-0166" }, { word: "ai", ref: "vi-0032" }, { word: "bị", ref: "vi-3551" }, { word: "đau", ref: "vi-0855" }, { word: "không", ref: "vi-0002" }]
+    bases: [{ word: "Có", ref: "vi-0166" }, { word: "ai", ref: "vi-0032" }, { word: "bị", base: "bị" }, { word: "đau", ref: "vi-0855" }, { word: "không", ref: "vi-0002" }]
   - id: "vi-11952"
     target: "Chúng tôi bị sa thải."
     ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɓi˧˨ʔ saː˧˧ tʰaːj˧˩"
@@ -31,7 +31,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "bị", ref: "vi-3551" }, { word: "sa", base: "sa" }, { word: "thải", base: "thải" }]
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "bị", base: "bị" }, { word: "sa", base: "sa" }, { word: "thải", base: "thải" }]
   - id: "vi-11953"
     target: "Chúng ta bị sa thải."
     ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔɓi˧˨ʔ saː˧˧ tʰaːj˧˩"
@@ -39,7 +39,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "bị", ref: "vi-3551" }, { word: "sa", base: "sa" }, { word: "thải", base: "thải" }]
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "bị", base: "bị" }, { word: "sa", base: "sa" }, { word: "thải", base: "thải" }]
   - id: "vi-11954"
     target: "Bố tôi đã bị cho nghỉ việc."
     ipa: "ʔɓo˧˦ toi˧˧ ʔɗaː˦ˀ˥ ʔɓi˧˨ʔ t͡ɕɔ˧˧ ŋi˧˩ viək̚˧˨ʔ"
@@ -47,7 +47,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bố", ref: "vi-0082" }, { word: "tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "bị", ref: "vi-3551" }, { word: "cho", ref: "vi-0187" }, { word: "nghỉ", base: "nghỉ" }, { word: "việc", base: "việc" }]
+    bases: [{ word: "Bố", ref: "vi-0082" }, { word: "tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "bị", base: "bị" }, { word: "cho", ref: "vi-0187" }, { word: "nghỉ", base: "nghỉ" }, { word: "việc", base: "việc" }]
   - id: "vi-11955"
     target: "Chúng tôi bị đánh."
     ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɓi˧˨ʔ ʔɗajŋ̟˧˦"
@@ -55,15 +55,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "bị", ref: "vi-3551" }, { word: "đánh", ref: "vi-0564" }]
-  - id: "vi-11956"
-    target: "Đâu tôi bị đau."
-    ipa: "ʔɗəw˧˧ toi˧˧ ʔɓi˧˨ʔ ʔɗaw˧˧"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Đâu", ref: "vi-0035" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", ref: "vi-3551" }, { word: "đau", ref: "vi-0855" }]
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "bị", base: "bị" }, { word: "đánh", ref: "vi-0564" }]
   - id: "vi-11957"
     target: "Chân tôi bị đau."
     ipa: "t͡ɕən˧˧ toi˧˧ ʔɓi˧˨ʔ ʔɗaw˧˧"
@@ -71,7 +63,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Chân", ref: "vi-0818" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", ref: "vi-3551" }, { word: "đau", ref: "vi-0855" }]
+    bases: [{ word: "Chân", ref: "vi-0818" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", base: "bị" }, { word: "đau", ref: "vi-0855" }]
   - id: "vi-11958"
     target: "Mọi thứ đều được kết nối."
     ipa: "mɔj˧˨ʔ tʰɨ˧˦ ʔɗew˨˩ ʔɗɨək̚˧˨ʔ ket̚˧˦ noj˧˦"
@@ -87,15 +79,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Mẹ", ref: "vi-0084" }, { word: "tôi", ref: "vi-0003" }, { word: "được", base: "được" }, { word: "ba", ref: "vi-0124" }, { word: "yêu", ref: "vi-0172" }]
-  - id: "vi-11960"
-    target: "Tôi không lấy được nó."
-    ipa: "toi˧˧ xəwŋ˧˧ ləj˧˦ ʔɗɨək̚˧˨ʔ nɔ˧˦"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "lấy", ref: "vi-0188" }, { word: "được", base: "được" }, { word: "nó", ref: "vi-0060" }]
+    bases: [{ word: "Mẹ", ref: "vi-0084" }, { word: "tôi", ref: "vi-0003" }, { word: "được", base: "được" }, { word: "ba", base: "ba" }, { word: "yêu", ref: "vi-0172" }]
   - id: "vi-11961"
     target: "Đầm dạ hội luôn được mong chờ."
     ipa: "ʔɗəm˨˩ zaː˧˨ʔ hoj˧˨ʔ luən˧˧ ʔɗɨək̚˧˨ʔ mawŋ͡m˧˧ t͡ɕəː˨˩"
@@ -103,15 +87,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đầm", ref: "vi-1042" }, { word: "dạ", base: "dạ" }, { word: "hội", ref: "vi-2301" }, { word: "luôn", ref: "vi-0230" }, { word: "được", base: "được" }, { word: "mong", ref: "vi-0520" }, { word: "chờ", ref: "vi-0199" }]
-  - id: "vi-11962"
-    target: "Có thể nói cách khác được không?"
-    ipa: "kɔ˧˦ tʰe˧˩ nɔj˧˦ kajk̟̚˧˦ xaːk̚˧˦ ʔɗɨək̚˧˨ʔ xəwŋ˧˧"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Có", base: "có" }, { word: "thể", base: "thể" }, { word: "nói", ref: "vi-0175" }, { word: "cách", ref: "vi-3153" }, { word: "khác", ref: "vi-0337" }, { word: "được", base: "được" }, { word: "không", ref: "vi-0002" }]
+    bases: [{ word: "Đầm", ref: "vi-1042" }, { word: "dạ", base: "dạ" }, { word: "hội", base: "hội" }, { word: "luôn", ref: "vi-0230" }, { word: "được", base: "được" }, { word: "mong", ref: "vi-0520" }, { word: "chờ", ref: "vi-0199" }]
   - id: "vi-11963"
     target: "Người nghèo được nhà nước hỗ trợ."
     ipa: "ŋɨəj˨˩ ŋɛw˨˩ ʔɗɨək̚˧˨ʔ ɲaː˨˩ nɨək˧˥ ho˦ˀ˥ t͡ɕəː˧˨ʔ"
@@ -119,7 +95,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Người", ref: "vi-0075" }, { word: "nghèo", ref: "vi-0355" }, { word: "được", base: "được" }, { word: "nhà", ref: "vi-0871" }, { word: "nước", ref: "vi-0010" }, { word: "hỗ", base: "hỗ" }, { word: "trợ", base: "trợ" }]
+    bases: [{ word: "Người", ref: "vi-0075" }, { word: "nghèo", ref: "vi-0355" }, { word: "được", base: "được" }, { word: "nhà", base: "nhà" }, { word: "nước", base: "nước" }, { word: "hỗ", base: "hỗ" }, { word: "trợ", base: "trợ" }]
   - id: "vi-11964"
     target: "Anh được sinh ra là để yêu em."
     ipa: "ʔajŋ̟˧˧ ʔɗɨək̚˧˨ʔ sïŋ˧˧ zaː˧˧ laː˨˩ ʔɗe˧˩ ʔiəw˧˧ ʔɛm˧˧"
@@ -143,7 +119,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Thị", base: "thị" }, { word: "trấn", base: "trấn" }, { word: "này", ref: "vi-0068" }, { word: "bao", ref: "vi-3552" }, { word: "quanh", ref: "vi-0476" }, { word: "bởi", base: "bởi" }, { word: "núi", ref: "vi-0888" }]
+    bases: [{ word: "Thị", base: "thị" }, { word: "trấn", base: "trấn" }, { word: "này", ref: "vi-0068" }, { word: "bao", base: "bao" }, { word: "quanh", ref: "vi-0476" }, { word: "bởi", base: "bởi" }, { word: "núi", ref: "vi-0888" }]
   - id: "vi-11967"
     target: "Bánh mì bị ăn bởi những con chim."
     ipa: "ʔɓajŋ̟˧˦ mi˨˩ ʔɓi˧˨ʔ ʔan˧˧ ʔɓəːj˧˩ ɲɨŋ˦ˀ˥ kɔn˧˧ t͡ɕim˧˧"
@@ -151,4 +127,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bánh", base: "bánh" }, { word: "mì", base: "mì" }, { word: "bị", ref: "vi-3551" }, { word: "ăn", ref: "vi-0161" }, { word: "bởi", base: "bởi" }, { word: "những", ref: "vi-0064" }, { word: "con", ref: "vi-0066" }, { word: "chim", ref: "vi-1094" }]
+    bases: [{ word: "Bánh", base: "bánh" }, { word: "mì", base: "mì" }, { word: "bị", base: "bị" }, { word: "ăn", ref: "vi-0161" }, { word: "bởi", base: "bởi" }, { word: "những", ref: "vi-0064" }, { word: "con", base: "con" }, { word: "chim", ref: "vi-1094" }]

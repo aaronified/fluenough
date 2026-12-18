@@ -15,7 +15,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "cách", ref: "vi-3153" }, { word: "chơi", ref: "vi-0515" }, { word: "chữ", ref: "vi-3134" }]
+    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "cách", base: "cách" }, { word: "chơi", ref: "vi-0515" }, { word: "chữ", base: "chữ" }]
   - id: "vi-11001"
     target: "Đó là chỗ ngồi của tôi."
     ipa: "ʔɗɔ˧˦ laː˨˩ t͡ɕo˦ˀ˥ ŋoj˨˩ kuə˧˩ toi˧˧"
@@ -31,7 +31,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đúng", ref: "vi-0268" }, { word: "tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "con", ref: "vi-0066" }, { word: "cáo", ref: "vi-1112" }]
+    bases: [{ word: "Đúng", ref: "vi-0268" }, { word: "tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "con", base: "con" }, { word: "cáo", ref: "vi-1112" }]
   - id: "vi-11003"
     target: "Tôi có bài tập về nhà."
     ipa: "toi˧˧ kɔ˧˦ ʔɓaːj˨˩ təp̚˧˨ʔ ve˨˩ ɲaː˨˩"
@@ -39,7 +39,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "bài", base: "bài" }, { word: "tập", base: "tập" }, { word: "về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "bài", base: "bài" }, { word: "tập", base: "tập" }, { word: "về", base: "về" }, { word: "nhà", ref: "vi-0871" }]
   - id: "vi-11004"
     target: "Tôi có máy tính xách tay."
     ipa: "toi˧˧ kɔ˧˦ maj˧˦ tïŋ˧˦ sajk̟̚˧˦ taj˧˧"
@@ -47,7 +47,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "máy", base: "máy" }, { word: "tính", base: "tính" }, { word: "xách", ref: "vi-3608" }, { word: "tay", ref: "vi-0817" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "máy", base: "máy" }, { word: "tính", base: "tính" }, { word: "xách", ref: "vi-3608" }, { word: "tay", base: "tay" }]
   - id: "vi-11005"
     target: "Con người có hai bàn chân."
     ipa: "kɔn˧˧ ŋɨəj˨˩ kɔ˧˦ haːj˧˧ ʔɓaːn˨˩ t͡ɕən˧˧"
@@ -55,7 +55,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Con", ref: "vi-0066" }, { word: "người", ref: "vi-0075" }, { word: "có", ref: "vi-0166" }, { word: "hai", ref: "vi-0123" }, { word: "bàn", base: "bàn" }, { word: "chân", base: "chân" }]
+    bases: [{ word: "Con", base: "con" }, { word: "người", ref: "vi-0075" }, { word: "có", ref: "vi-0166" }, { word: "hai", ref: "vi-0123" }, { word: "bàn", base: "bàn" }, { word: "chân", base: "chân" }]
   - id: "vi-11006"
     target: "Tôi là người mới ở đây."
     ipa: "toi˧˧ laː˨˩ ŋɨəj˨˩ məːj˧˦ ʔəː˧˩ ʔɗəj˧˧"
@@ -63,7 +63,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "người", ref: "vi-0075" }, { word: "mới", ref: "vi-0222" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "người", ref: "vi-0075" }, { word: "mới", base: "mới" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }]
   - id: "vi-11007"
     target: "Tôi sẽ đợi ở đây nhé."
     ipa: "toi˧˧ sɛ˦ˀ˥ ʔɗəːj˧˨ʔ ʔəː˧˩ ʔɗəj˧˧ ɲɛ˧˦"
@@ -87,7 +87,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Con", ref: "vi-0066" }, { word: "chó", ref: "vi-1077" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "chết", ref: "vi-0203" }]
+    bases: [{ word: "Con", base: "con" }, { word: "chó", ref: "vi-1077" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "chết", ref: "vi-0203" }]
   - id: "vi-11010"
     target: "Đầu gối của tôi bị đau."
     ipa: "ʔɗəw˨˩ ɣoj˧˦ kuə˧˩ toi˧˧ ʔɓi˧˨ʔ ʔɗaw˧˧"
@@ -95,7 +95,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đầu", base: "đầu" }, { word: "gối", base: "gối" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", ref: "vi-3551" }, { word: "đau", ref: "vi-0855" }]
+    bases: [{ word: "Đầu", base: "đầu" }, { word: "gối", base: "gối" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", base: "bị" }, { word: "đau", ref: "vi-0855" }]
   - id: "vi-11011"
     target: "Con mèo của tôi đâu rồi?"
     ipa: "kɔn˧˧ mɛw˨˩ kuə˧˩ toi˧˧ ʔɗəw˧˧ zoj˨˩"
@@ -103,7 +103,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Con", ref: "vi-0066" }, { word: "mèo", ref: "vi-1078" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }, { word: "đâu", ref: "vi-0035" }, { word: "rồi", ref: "vi-0243" }]
+    bases: [{ word: "Con", base: "con" }, { word: "mèo", ref: "vi-1078" }, { word: "của", base: "của" }, { word: "tôi", ref: "vi-0003" }, { word: "đâu", ref: "vi-0035" }, { word: "rồi", ref: "vi-0243" }]
   - id: "vi-11012"
     target: "Tôi thích chiếc xe hơi này."
     ipa: "toi˧˧ tʰïk̟̚˧˦ t͡ɕiək̚˧˦ sɛ˧˧ həːj˧˧ naj˨˩"
@@ -127,7 +127,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }, { word: "có", ref: "vi-0166" }, { word: "to", ref: "vi-0313" }, { word: "quá", ref: "vi-0215" }, { word: "không", ref: "vi-0002" }]
+    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }, { word: "có", base: "có" }, { word: "to", ref: "vi-0313" }, { word: "quá", ref: "vi-0215" }, { word: "không", ref: "vi-0002" }]
   - id: "vi-11015"
     target: "Hãy đưa tôi tới nơi đó."
     ipa: "haj˦ˀ˥ ʔɗɨə˧˧ toi˧˧ təːj˧˦ nəːj˧˧ ʔɗɔ˧˦"
@@ -143,7 +143,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "xe", ref: "vi-0781" }, { word: "của", base: "của" }, { word: "anh", ref: "vi-0052" }, { word: "ta", ref: "vi-0048" }]
+    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "xe", ref: "vi-0781" }, { word: "của", base: "của" }, { word: "anh", ref: "vi-0052" }, { word: "ta", base: "ta" }]
   - id: "vi-11017"
     target: "Hãy cho tôi xem cái đó."
     ipa: "haj˦ˀ˥ t͡ɕɔ˧˧ toi˧˧ sɛm˧˧ kaːj˧˦ ʔɗɔ˧˦"
@@ -159,7 +159,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đồng", base: "đồng" }, { word: "hồ", base: "hồ" }, { word: "kia", ref: "vi-0069" }, { word: "có", ref: "vi-0166" }, { word: "đúng", ref: "vi-0268" }, { word: "không", ref: "vi-0002" }]
+    bases: [{ word: "Đồng", base: "đồng" }, { word: "hồ", base: "hồ" }, { word: "kia", ref: "vi-0069" }, { word: "có", base: "có" }, { word: "đúng", ref: "vi-0268" }, { word: "không", ref: "vi-0002" }]
   - id: "vi-11019"
     target: "Cái này dài bằng cái kia."
     ipa: "kaːj˧˦ naj˨˩ zaːj˨˩ ʔɓaŋ˨˩ kaːj˧˦ kiə˧˧"
@@ -175,7 +175,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Kiểm", base: "kiểm" }, { word: "tra", base: "tra" }, { word: "cái", ref: "vi-0931" }, { word: "kia", ref: "vi-0069" }, { word: "đi", ref: "vi-0163" }]
+    bases: [{ word: "Kiểm", base: "kiểm" }, { word: "tra", base: "tra" }, { word: "cái", ref: "vi-0931" }, { word: "kia", ref: "vi-0069" }, { word: "đi", base: "đi" }]
   - id: "vi-11021"
     target: "Chúng tôi đã rất may mắn."
     ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaː˦ˀ˥ zət̚˧˦ maj˧˧ man˧˦"
@@ -223,7 +223,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Chó", ref: "vi-1077" }, { word: "không", ref: "vi-0002" }, { word: "thông", base: "thông" }, { word: "minh", base: "minh" }, { word: "cho", ref: "vi-0187" }, { word: "lắm", ref: "vi-0216" }]
+    bases: [{ word: "Chó", ref: "vi-1077" }, { word: "không", ref: "vi-0002" }, { word: "thông", base: "thông" }, { word: "minh", base: "minh" }, { word: "cho", base: "cho" }, { word: "lắm", ref: "vi-0216" }]
   - id: "vi-11027"
     target: "Anh cũng là người mới à?"
     ipa: "ʔajŋ̟˧˧ kʊwŋ͡m˦ˀ˥ laː˨˩ ŋɨəj˨˩ məːj˧˦ ʔaː˨˩"
@@ -231,7 +231,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "cũng", ref: "vi-0217" }, { word: "là", ref: "vi-0167" }, { word: "người", ref: "vi-0075" }, { word: "mới", ref: "vi-0222" }, { word: "à", ref: "vi-0045" }]
+    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "cũng", ref: "vi-0217" }, { word: "là", ref: "vi-0167" }, { word: "người", ref: "vi-0075" }, { word: "mới", base: "mới" }, { word: "à", ref: "vi-0045" }]
   - id: "vi-11028"
     target: "Tôi cũng không giải thích được."
     ipa: "toi˧˧ kʊwŋ͡m˦ˀ˥ xəwŋ˧˧ zaːj˧˩ tʰïk̟̚˧˦ ʔɗɨək̚˧˨ʔ"
@@ -295,7 +295,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "bị", ref: "vi-3551" }, { word: "ho", ref: "vi-0858" }, { word: "và", ref: "vi-0005" }, { word: "sốt", ref: "vi-0857" }, { word: "nhẹ", ref: "vi-0321" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "bị", base: "bị" }, { word: "ho", ref: "vi-0858" }, { word: "và", ref: "vi-0005" }, { word: "sốt", ref: "vi-0857" }, { word: "nhẹ", ref: "vi-0321" }]
   - id: "vi-11036"
     target: "Anh có thể nói với tôi."
     ipa: "ʔajŋ̟˧˧ kɔ˧˦ tʰe˧˩ nɔj˧˦ vəːj˧˦ toi˧˧"
@@ -311,7 +311,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bố", ref: "vi-0082" }, { word: "ở", base: "ở" }, { word: "lại", base: "lại" }, { word: "với", base: "với" }, { word: "con", ref: "vi-0066" }, { word: "đi", ref: "vi-0163" }]
+    bases: [{ word: "Bố", ref: "vi-0082" }, { word: "ở", base: "ở" }, { word: "lại", base: "lại" }, { word: "với", base: "với" }, { word: "con", ref: "vi-0066" }, { word: "đi", base: "đi" }]
   - id: "vi-11038"
     target: "Tôi đang nói chuyện với ai"
     ipa: "toi˧˧ ʔɗaːŋ˧˧ nɔj˧˦ t͡ɕwiən˧˨ʔ vəːj˧˦ ʔaːj˧˧"

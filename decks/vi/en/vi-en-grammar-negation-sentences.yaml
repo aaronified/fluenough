@@ -4,12 +4,14 @@ kind: "layer"
 core: "vi-grammar-negation-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Saying no in sentences"
-description: "17 short sentences that use the words of the topic saying no. From Tatoeba, with its English translations. Not yet checked by a Vietnamese speaker: please report any mistake."
+description: "16 short sentences that use the words of the topic saying no. From Tatoeba, with its English translations. Not yet checked by a Vietnamese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
   "vi-11300":
     native: "I won't eat meat."
+    bases:
+      "đâu": "reinforces negation"
     notes:
       "n1": "Shows không, Negates the meaning of the modified verb or adjective: not (Wiktionary). Sourced: Tatoeba sentence 12543119 and its English translation 8412505, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11301":
@@ -32,12 +34,10 @@ cards:
     native: "I know no one in this city."
     notes:
       "n1": "Shows chẳng, not at all (Wiktionary). Sourced: Tatoeba sentence 1552334 and its English translation 1552287, CC BY 2.0 FR. Not checked by a native speaker."
-  "vi-11306":
-    native: "Never trouble till trouble troubles you."
-    notes:
-      "n1": "Shows chả, not at all (Wiktionary). Sourced: Tatoeba sentence 8994515 and its English translation 61545, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11307":
     native: "I had no idea where to go."
+    bases:
+      "Chả": "not at all"
     notes:
       "n1": "Shows chả, not at all (Wiktionary). Sourced: Tatoeba sentence 5404935 and its English translation 5401701, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11308":
@@ -54,14 +54,20 @@ cards:
       "n1": "Shows chưa, not yet (Wiktionary). Sourced: Tatoeba sentence 13480532 and its English translation 13478023, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11311":
     native: "I don't want to drive."
+    bases:
+      "đâu": "reinforces negation"
     notes:
       "n1": "Shows đâu, no (Wiktionary). Sourced: Tatoeba sentence 9735480 and its English translation 2323293, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11312":
     native: "I don't want to hug you."
+    bases:
+      "đâu": "reinforces negation"
     notes:
       "n1": "Shows đâu, no (Wiktionary). Sourced: Tatoeba sentence 8998200 and its English translation 8882549, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11313":
     native: "It wasn't me, commissioner!"
+    bases:
+      "đâu": "reinforces negation"
     notes:
       "n1": "Shows đâu, no (Wiktionary). Sourced: Tatoeba sentence 5763 and its English translation 1552, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11314":

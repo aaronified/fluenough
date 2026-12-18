@@ -23,7 +23,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "tôi", ref: "vi-0003" }, { word: "cái", ref: "vi-0931" }, { word: "chai", ref: "vi-0949" }, { word: "đó", ref: "vi-0070" }, { word: "đi", ref: "vi-0163" }]
+    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "tôi", ref: "vi-0003" }, { word: "cái", ref: "vi-0931" }, { word: "chai", ref: "vi-0949" }, { word: "đó", ref: "vi-0070" }, { word: "đi", base: "đi" }]
   - id: "vi-11202"
     target: "Hãy đưa tôi cái chai đó."
     ipa: "haj˦ˀ˥ ʔɗɨə˧˧ toi˧˧ kaːj˧˦ t͡ɕaːj˧˧ ʔɗɔ˧˦"
@@ -39,7 +39,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Con", ref: "vi-0066" }, { word: "chó", ref: "vi-1077" }, { word: "của", base: "của" }, { word: "cậu", base: "cậu" }, { word: "đâu", ref: "vi-0035" }, { word: "rồi", ref: "vi-0243" }]
+    bases: [{ word: "Con", base: "con" }, { word: "chó", ref: "vi-1077" }, { word: "của", base: "của" }, { word: "cậu", base: "cậu" }, { word: "đâu", ref: "vi-0035" }, { word: "rồi", ref: "vi-0243" }]
   - id: "vi-11204"
     target: "Tôi có một con chó nhỏ."
     ipa: "toi˧˧ kɔ˧˦ mot˨˩ kɔn˧˧ t͡ɕɔ˧˦ ɲɔ˧˩"
@@ -47,7 +47,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "con", ref: "vi-0066" }, { word: "chó", ref: "vi-1077" }, { word: "nhỏ", ref: "vi-0314" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "con", base: "con" }, { word: "chó", ref: "vi-1077" }, { word: "nhỏ", ref: "vi-0314" }]
   - id: "vi-11205"
     target: "Con mèo có hai cái tai."
     ipa: "kɔn˧˧ mɛw˨˩ kɔ˧˦ haːj˧˧ kaːj˧˦ taːj˧˧"
@@ -55,7 +55,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Con", ref: "vi-0066" }, { word: "mèo", ref: "vi-1078" }, { word: "có", ref: "vi-0166" }, { word: "hai", ref: "vi-0123" }, { word: "cái", ref: "vi-0931" }, { word: "tai", ref: "vi-0816" }]
+    bases: [{ word: "Con", base: "con" }, { word: "mèo", ref: "vi-1078" }, { word: "có", ref: "vi-0166" }, { word: "hai", ref: "vi-0123" }, { word: "cái", ref: "vi-0931" }, { word: "tai", ref: "vi-0816" }]
   - id: "vi-11206"
     target: "Tôi có một chiếc xe đạp."
     ipa: "toi˧˧ kɔ˧˦ mot˨˩ t͡ɕiək̚˧˦ sɛ˧˧ ʔɗaːp̚˧˨ʔ"
@@ -87,7 +87,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đồng", ref: "vi-0757" }, { word: "tiền", ref: "vi-0596" }, { word: "thay", base: "thay" }, { word: "đổi", base: "đổi" }, { word: "con", ref: "vi-0066" }, { word: "người", ref: "vi-0075" }]
+    bases: [{ word: "Đồng", ref: "vi-0757" }, { word: "tiền", ref: "vi-0596" }, { word: "thay", base: "thay" }, { word: "đổi", base: "đổi" }, { word: "con", base: "con" }, { word: "người", ref: "vi-0075" }]
   - id: "vi-11210"
     target: "Anh ta không phải người xấu."
     ipa: "ʔajŋ̟˧˧ taː˧˧ xəwŋ˧˧ faːj˧˩ ŋɨəj˨˩ səw˧˦"
@@ -95,7 +95,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "ta", ref: "vi-0048" }, { word: "không", ref: "vi-0002" }, { word: "phải", ref: "vi-0273" }, { word: "người", ref: "vi-0075" }, { word: "xấu", ref: "vi-0311" }]
+    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "ta", base: "ta" }, { word: "không", ref: "vi-0002" }, { word: "phải", base: "phải" }, { word: "người", ref: "vi-0075" }, { word: "xấu", ref: "vi-0311" }]
   - id: "vi-11211"
     target: "Đừng bao giờ đánh người khác."
     ipa: "ʔɗɨŋ˨˩ ʔɓaːw˧˧ zəː˨˩ ʔɗajŋ̟˧˦ ŋɨəj˨˩ xaːk̚˧˦"
@@ -127,7 +127,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Cậu", base: "cậu" }, { word: "bé", base: "bé" }, { word: "đã", ref: "vi-0218" }, { word: "đá", ref: "vi-0962" }, { word: "quả", ref: "vi-4007" }, { word: "bóng", ref: "vi-0979" }]
+    bases: [{ word: "Cậu", base: "cậu" }, { word: "bé", base: "bé" }, { word: "đã", ref: "vi-0218" }, { word: "đá", base: "đá" }, { word: "quả", ref: "vi-4007" }, { word: "bóng", ref: "vi-0979" }]
   - id: "vi-11215"
     target: "Trái táo vẫn chưa chín."
     ipa: "t͡ɕaːj˧˦ taːw˧˦ vən˦ˀ˥ t͡ɕɨə˧˧ t͡ɕin˧˦"
@@ -135,7 +135,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Trái", ref: "vi-0767" }, { word: "táo", ref: "vi-0686" }, { word: "vẫn", ref: "vi-0224" }, { word: "chưa", ref: "vi-0225" }, { word: "chín", ref: "vi-0130" }]
+    bases: [{ word: "Trái", base: "trái" }, { word: "táo", ref: "vi-0686" }, { word: "vẫn", ref: "vi-0224" }, { word: "chưa", ref: "vi-0225" }, { word: "chín", ref: "vi-0130" }]
   - id: "vi-11216"
     target: "Trái Đất quay xung quanh Mặt Trời."
     ipa: "t͡ɕaːj˧˦ ʔɗət̚˧˦ kwaj˧˧ sʊwŋ͡m˧˧ kwajŋ̟˧˧ mat̚˧˨ʔ t͡ɕəːj˨˩"
@@ -143,7 +143,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Trái", ref: "vi-0767" }, { word: "Đất", ref: "vi-0916" }, { word: "quay", ref: "vi-0769" }, { word: "xung", base: "xung" }, { word: "quanh", base: "quanh" }, { word: "Mặt", ref: "vi-0812" }, { word: "Trời", ref: "vi-0969" }]
+    bases: [{ word: "Trái", base: "trái" }, { word: "Đất", ref: "vi-0916" }, { word: "quay", ref: "vi-0769" }, { word: "xung", base: "xung" }, { word: "quanh", base: "quanh" }, { word: "Mặt", base: "mặt" }, { word: "Trời", ref: "vi-0969" }]
   - id: "vi-11217"
     target: "Trái Đất đang tắm mưa sao băng."
     ipa: "t͡ɕaːj˧˦ ʔɗət̚˧˦ ʔɗaːŋ˧˧ tam˧˦ mɨə˧˧ saːw˧˧ ʔɓaŋ˧˧"
@@ -151,7 +151,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Trái", ref: "vi-0767" }, { word: "Đất", ref: "vi-0916" }, { word: "đang", ref: "vi-0219" }, { word: "tắm", ref: "vi-0211" }, { word: "mưa", ref: "vi-0966" }, { word: "sao", ref: "vi-0036" }, { word: "băng", ref: "vi-2108" }]
+    bases: [{ word: "Trái", base: "trái" }, { word: "Đất", ref: "vi-0916" }, { word: "đang", ref: "vi-0219" }, { word: "tắm", ref: "vi-0211" }, { word: "mưa", ref: "vi-0966" }, { word: "sao", base: "sao" }, { word: "băng", base: "băng" }]
   - id: "vi-11218"
     target: "Cây táo mọc ra quả táo."
     ipa: "kəj˧˧ taːw˧˦ mawk͡p̚˧˨ʔ zaː˧˧ kwaː˧˩ taːw˧˦"
@@ -255,7 +255,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Mặt", ref: "vi-0812" }, { word: "trời", ref: "vi-0969" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "ngôi", ref: "vi-3156" }, { word: "sao", ref: "vi-0036" }]
+    bases: [{ word: "Mặt", base: "mặt" }, { word: "trời", ref: "vi-0969" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "ngôi", base: "ngôi" }, { word: "sao", base: "sao" }]
   - id: "vi-11231"
     target: "Ngôi trường là của chúng ta."
     ipa: "ŋoj˧˧ t͡ɕɨəŋ˨˩ laː˨˩ kuə˧˩ t͡ɕʊwŋ͡m˧˦ taː˧˧"
@@ -263,7 +263,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ngôi", ref: "vi-3156" }, { word: "trường", ref: "vi-0873" }, { word: "là", ref: "vi-0167" }, { word: "của", base: "của" }, { word: "chúng", base: "chúng" }, { word: "ta", base: "ta" }]
+    bases: [{ word: "Ngôi", base: "ngôi" }, { word: "trường", ref: "vi-0873" }, { word: "là", ref: "vi-0167" }, { word: "của", base: "của" }, { word: "chúng", base: "chúng" }, { word: "ta", base: "ta" }]
   - id: "vi-11232"
     target: "Ngôi nhà trắng đó đã cũ."
     ipa: "ŋoj˧˧ ɲaː˨˩ t͡ɕaŋ˧˦ ʔɗɔ˧˦ ʔɗaː˦ˀ˥ ku˦ˀ˥"
@@ -271,7 +271,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ngôi", ref: "vi-3156" }, { word: "nhà", ref: "vi-0871" }, { word: "trắng", ref: "vi-0377" }, { word: "đó", ref: "vi-0070" }, { word: "đã", ref: "vi-0218" }, { word: "cũ", ref: "vi-0326" }]
+    bases: [{ word: "Ngôi", base: "ngôi" }, { word: "nhà", ref: "vi-0871" }, { word: "trắng", ref: "vi-0377" }, { word: "đó", ref: "vi-0070" }, { word: "đã", ref: "vi-0218" }, { word: "cũ", ref: "vi-0326" }]
   - id: "vi-11233"
     target: "Căn nhà này có sáu phòng."
     ipa: "kan˧˧ ɲaː˨˩ naj˨˩ kɔ˧˦ saw˧˦ fawŋ͡m˨˩"
@@ -327,7 +327,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "lá", ref: "vi-0961" }, { word: "thư", ref: "vi-0946" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }]
+    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "lá", base: "lá" }, { word: "thư", ref: "vi-0946" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }]
   - id: "vi-11240"
     target: "Tôi đang viết một lá thư."
     ipa: "toi˧˧ ʔɗaːŋ˧˧ viət̚˧˦ mot˨˩ laː˧˦ tʰɨ˧˧"
@@ -335,7 +335,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "viết", ref: "vi-0180" }, { word: "một", ref: "vi-0009" }, { word: "lá", ref: "vi-0961" }, { word: "thư", ref: "vi-0946" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "viết", ref: "vi-0180" }, { word: "một", ref: "vi-0009" }, { word: "lá", base: "lá" }, { word: "thư", ref: "vi-0946" }]
   - id: "vi-11241"
     target: "Bạn có bao nhiêu lá thư?"
     ipa: "ɓan˨˩ kɔ˧˦ ʔɓaːw˧˧ ɲiəw˧˧ laː˧˦ tʰɨ˧˧"
@@ -343,7 +343,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }, { word: "lá", ref: "vi-0961" }, { word: "thư", ref: "vi-0946" }]
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }, { word: "lá", base: "lá" }, { word: "thư", ref: "vi-0946" }]
   - id: "vi-11242"
     target: "Nó ném hòn đá xuống hồ"
     ipa: "nɔ˧˦ nɛm˧˦ hɔn˨˩ ʔɗaː˧˦ suəŋ˧˦ ho˨˩"
@@ -367,7 +367,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Cậu", base: "cậu" }, { word: "bé", base: "bé" }, { word: "đã", ref: "vi-0218" }, { word: "ném", ref: "vi-0506" }, { word: "một", ref: "vi-0009" }, { word: "hòn", base: "hòn" }, { word: "đá", ref: "vi-0962" }, { word: "vào", ref: "vi-0205" }, { word: "con", ref: "vi-0066" }, { word: "ếch", ref: "vi-1095" }]
+    bases: [{ word: "Cậu", base: "cậu" }, { word: "bé", base: "bé" }, { word: "đã", ref: "vi-0218" }, { word: "ném", ref: "vi-0506" }, { word: "một", ref: "vi-0009" }, { word: "hòn", base: "hòn" }, { word: "đá", ref: "vi-0962" }, { word: "vào", ref: "vi-0205" }, { word: "con", base: "con" }, { word: "ếch", ref: "vi-1095" }]
   - id: "vi-11245"
     target: "Tôi không thể nhận món quà này."
     ipa: "toi˧˧ xəwŋ˧˧ tʰe˧˩ ɲən˧˨ʔ mɔn˧˦ kwaː˨˩ naj˨˩"
@@ -375,7 +375,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "thể", ref: "vi-3150" }, { word: "nhận", ref: "vi-0537" }, { word: "món", ref: "vi-0705" }, { word: "quà", ref: "vi-0948" }, { word: "này", ref: "vi-0068" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "thể", base: "thể" }, { word: "nhận", ref: "vi-0537" }, { word: "món", base: "món" }, { word: "quà", ref: "vi-0948" }, { word: "này", ref: "vi-0068" }]
   - id: "vi-11246"
     target: "Bạn có biết ai nấu món này không?"
     ipa: "ɓan˨˩ kɔ˧˦ ʔɓiət̚˧˦ ʔaːj˧˧ nəw˧˦ mɔn˧˦ naj˨˩ xəwŋ˧˧"
@@ -383,7 +383,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "biết", ref: "vi-0173" }, { word: "ai", ref: "vi-0032" }, { word: "nấu", ref: "vi-0496" }, { word: "món", ref: "vi-0705" }, { word: "này", ref: "vi-0068" }, { word: "không", ref: "vi-0002" }]
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", base: "có" }, { word: "biết", ref: "vi-0173" }, { word: "ai", ref: "vi-0032" }, { word: "nấu", ref: "vi-0496" }, { word: "món", ref: "vi-0705" }, { word: "này", ref: "vi-0068" }, { word: "không", ref: "vi-0002" }]
   - id: "vi-11247"
     target: "Đây là món rẻ hơn trong hai món đồ."
     ipa: "ʔɗəj˧˧ laː˨˩ mɔn˧˦ zɛ˧˩ həːn˧˧ t͡ɕawŋ͡m˧˧ haːj˧˧ mɔn˧˦ ʔɗo˨˩"
@@ -391,4 +391,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "món", ref: "vi-0705" }, { word: "rẻ", ref: "vi-0334" }, { word: "hơn", ref: "vi-0253" }, { word: "trong", ref: "vi-0465" }, { word: "hai", ref: "vi-0123" }, { word: "đồ", ref: "vi-1057" }]
+    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "món", base: "món" }, { word: "rẻ", ref: "vi-0334" }, { word: "hơn", ref: "vi-0253" }, { word: "trong", ref: "vi-0465" }, { word: "hai", ref: "vi-0123" }, { word: "đồ", ref: "vi-1057" }]

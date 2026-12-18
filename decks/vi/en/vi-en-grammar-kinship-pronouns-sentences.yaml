@@ -4,7 +4,7 @@ kind: "layer"
 core: "vi-grammar-kinship-pronouns-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Pronouns and kinship terms in sentences"
-description: "61 short sentences that use the words of the topic pronouns and kinship terms. From Tatoeba, with its English translations. Not yet checked by a Vietnamese speaker: please report any mistake."
+description: "59 short sentences that use the words of the topic pronouns and kinship terms. From Tatoeba, with its English translations. Not yet checked by a Vietnamese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
@@ -28,6 +28,8 @@ cards:
       "tao": "I/me"
   "vi-11104":
     native: "Does she like me?"
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows tao, I/me (Wiktionary). Sourced: Tatoeba sentence 9629992 and its English translation 1836328, CC BY 2.0 FR. Not checked by a native speaker."
     bases:
@@ -64,6 +66,8 @@ cards:
       "n1": "Shows mình, oneself (Wiktionary). Sourced: Tatoeba sentence 5760 and its English translation 1540, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11112":
     native: "Are you nearby?"
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows bạn, a friend, mate, buddy, ally, etc (Wiktionary). Sourced: Tatoeba sentence 13339817 and its English translation 11897820, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11113":
@@ -72,6 +76,8 @@ cards:
       "n1": "Shows bạn, a friend, mate, buddy, ally, etc (Wiktionary). Sourced: Tatoeba sentence 8958646 and its English translation 8417665, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11114":
     native: "Do as you like."
+    bases:
+      "thì": "as for ..., it is/does/will ..."
     notes:
       "n1": "Shows bạn, a friend, mate, buddy, ally, etc (Wiktionary). Sourced: Tatoeba sentence 9012120 and its English translation 17188, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11115":
@@ -92,6 +98,8 @@ cards:
       "n1": "Shows chị, an elder sister (Wiktionary). Sourced: Tatoeba sentence 1552947 and its English translation 16275, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11119":
     native: "Follow your sister's example."
+    bases:
+      "đi": "at the end of a sentence, conveys an urging or commanding tone"
     notes:
       "n1": "Shows chị, an elder sister (Wiktionary). Sourced: Tatoeba sentence 9769362 and its English translation 620391, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11120":
@@ -108,6 +116,9 @@ cards:
       "n1": "Shows em, younger sibling (Wiktionary). Sourced: Tatoeba sentence 5767785 and its English translation 2548356, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11123":
     native: "Do you love me or not?"
+    bases:
+      "có": "do, does, did"
+      "hay": "or"
     notes:
       "n1": "Shows em, younger sibling (Wiktionary). Sourced: Tatoeba sentence 11380402 and its English translation 3821996, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11124":
@@ -120,10 +131,14 @@ cards:
       "n1": "Shows ông, you, a dude (Wiktionary). Sourced: Tatoeba sentence 1573870 and its English translation 1110514, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11126":
     native: "Would you like to have another beer?"
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows ông, you, a dude (Wiktionary). Sourced: Tatoeba sentence 1574417 and its English translation 1406828, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11127":
     native: "My grandmother hurt her back."
+    bases:
+      "bị": "particle denoting the subject is negatively affected by the predicate"
     notes:
       "n1": "Shows bà, a lady, old or young (Wiktionary). Sourced: Tatoeba sentence 10669793 and its English translation 13724453, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11128":
@@ -152,18 +167,24 @@ cards:
       "n1": "Shows bác, an older adult (Wiktionary). Sourced: Tatoeba sentence 9081273 and its English translation 4144652, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11134":
     native: "I want you fired."
+    bases:
+      "bị": "particle denoting the subject is negatively affected by the predicate"
     notes:
       "n1": "Shows cậu, a maternal uncle (Wiktionary). Sourced: Tatoeba sentence 5159514 and its English translation 3904798, CC BY 2.0 FR. Not checked by a native speaker."
     bases:
       "cậu": "a maternal uncle"
   "vi-11135":
     native: "Tell them you're sick."
+    bases:
+      "bị": "particle denoting the subject is negatively affected by the predicate"
     notes:
       "n1": "Shows cậu, a maternal uncle (Wiktionary). Sourced: Tatoeba sentence 5159989 and its English translation 3907798, CC BY 2.0 FR. Not checked by a native speaker."
     bases:
       "cậu": "a maternal uncle"
   "vi-11136":
     native: "Do you like black cats?"
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows cậu, a maternal uncle (Wiktionary). Sourced: Tatoeba sentence 6639470 and its English translation 69436, CC BY 2.0 FR. Not checked by a native speaker."
     bases:
@@ -176,12 +197,10 @@ cards:
     native: "I have a white cat."
     notes:
       "n1": "Shows con, child (Wiktionary). Sourced: Tatoeba sentence 11141800 and its English translation 1523604, CC BY 2.0 FR. Not checked by a native speaker."
-  "vi-11139":
-    native: "You're my daughter."
-    notes:
-      "n1": "Shows con, child (Wiktionary). Sourced: Tatoeba sentence 13666087 and its English translation 7796865, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11140":
     native: "Keep your hand still."
+    bases:
+      "nào": "come on; come on now"
     notes:
       "n1": "Shows mày, you (Wiktionary). Sourced: Tatoeba sentence 1552931 and its English translation 265944, CC BY 2.0 FR. Not checked by a native speaker."
     bases:
@@ -204,6 +223,8 @@ cards:
       "n1": "Shows họ, they/them (Wiktionary). Sourced: Tatoeba sentence 14034938 and its English translation 13990771, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11144":
     native: "Do they work here?"
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows họ, they/them (Wiktionary). Sourced: Tatoeba sentence 13666240 and its English translation 4397658, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11145":
@@ -218,10 +239,6 @@ cards:
     native: "Her toe bleeds."
     notes:
       "n1": "Shows nó, it, used to refer to inanimate objects when accompanied by topic-comment structure (Wiktionary). Sourced: Tatoeba sentence 1554796 and its English translation 754070, CC BY 2.0 FR. Not checked by a native speaker."
-  "vi-11148":
-    native: "Her toe bleeds."
-    notes:
-      "n1": "Shows nó, it, used to refer to inanimate objects when accompanied by topic-comment structure (Wiktionary). Sourced: Tatoeba sentence 1554797 and its English translation 754070, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11149":
     native: "We have aged."
     notes:
@@ -248,10 +265,14 @@ cards:
       "n1": "Shows chúng tôi, we/us (Wiktionary). Sourced: Tatoeba sentence 13344107 and its English translation 2648743, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11155":
     native: "Now let's go."
+    bases:
+      "nào": "come on; come on now"
     notes:
       "n1": "Shows chúng ta, you guys (Wiktionary). Sourced: Tatoeba sentence 9126447 and its English translation 2249702, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11156":
     native: "Should we sing?"
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows chúng ta, you guys (Wiktionary). Sourced: Tatoeba sentence 13340763 and its English translation 6358427, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11157":

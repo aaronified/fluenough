@@ -15,7 +15,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "không", ref: "vi-0002" }, { word: "ăn", ref: "vi-0161" }, { word: "thịt", ref: "vi-0656" }, { word: "đâu", ref: "vi-0035" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "không", ref: "vi-0002" }, { word: "ăn", ref: "vi-0161" }, { word: "thịt", ref: "vi-0656" }, { word: "đâu", base: "đâu" }]
   - id: "vi-11301"
     target: "Tôi không phải là bác sĩ."
     ipa: "toi˧˧ xəwŋ˧˧ faːj˧˩ laː˨˩ ʔɓaːk̚˧˦ si˦ˀ˥"
@@ -23,7 +23,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "phải", ref: "vi-0273" }, { word: "là", ref: "vi-0167" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "phải", base: "phải" }, { word: "là", ref: "vi-0167" }, { word: "bác", base: "bác" }, { word: "sĩ", base: "sĩ" }]
   - id: "vi-11302"
     target: "Sao anh ta không đến được?"
     ipa: "saːw˧˧ ʔajŋ̟˧˧ taː˧˧ xəwŋ˧˧ ʔɗen˧˦ ʔɗɨək̚˧˨ʔ"
@@ -31,7 +31,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "anh", ref: "vi-0052" }, { word: "ta", ref: "vi-0048" }, { word: "không", ref: "vi-0002" }, { word: "đến", ref: "vi-0164" }, { word: "được", base: "được" }]
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "anh", ref: "vi-0052" }, { word: "ta", base: "ta" }, { word: "không", ref: "vi-0002" }, { word: "đến", ref: "vi-0164" }, { word: "được", base: "được" }]
   - id: "vi-11303"
     target: "Chẳng có gió hôm nay."
     ipa: "t͡ɕaŋ˧˩ kɔ˧˦ zɔ˧˦ hom˧˧ naj˧˧"
@@ -47,7 +47,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Chẳng", ref: "vi-0226" }, { word: "vui", ref: "vi-0338" }, { word: "chút", ref: "vi-0297" }, { word: "nào", ref: "vi-0034" }]
+    bases: [{ word: "Chẳng", ref: "vi-0226" }, { word: "vui", ref: "vi-0338" }, { word: "chút", ref: "vi-0297" }, { word: "nào", base: "nào" }]
   - id: "vi-11305"
     target: "Tôi chẳng biết ai trong thành phố này."
     ipa: "toi˧˧ t͡ɕaŋ˧˩ ʔɓiət̚˧˦ ʔaːj˧˧ t͡ɕawŋ͡m˧˧ tʰajŋ̟˨˩ fo˧˦ naj˨˩"
@@ -56,14 +56,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "chẳng", ref: "vi-0226" }, { word: "biết", ref: "vi-0173" }, { word: "ai", ref: "vi-0032" }, { word: "trong", ref: "vi-0465" }, { word: "thành", base: "thành" }, { word: "phố", base: "phố" }, { word: "này", ref: "vi-0068" }]
-  - id: "vi-11306"
-    target: "Tránh voi chả xấu mặt nào."
-    ipa: "t͡ɕajŋ̟˧˦ vɔj˧˧ t͡ɕaː˧˩ səw˧˦ mat̚˧˨ʔ naːw˨˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Tránh", ref: "vi-3849" }, { word: "voi", ref: "vi-1087" }, { word: "chả", ref: "vi-0724" }, { word: "xấu", ref: "vi-0311" }, { word: "mặt", ref: "vi-0812" }, { word: "nào", ref: "vi-0034" }]
   - id: "vi-11307"
     target: "Chả biết đi đâu nữa."
     ipa: "t͡ɕaː˧˩ ʔɓiət̚˧˦ ʔɗi˧˧ ʔɗəw˧˧ nɨə˦ˀ˥"
@@ -71,7 +63,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Chả", ref: "vi-0724" }, { word: "biết", ref: "vi-0173" }, { word: "đi", ref: "vi-0163" }, { word: "đâu", ref: "vi-0035" }, { word: "nữa", ref: "vi-0236" }]
+    bases: [{ word: "Chả", base: "chả" }, { word: "biết", ref: "vi-0173" }, { word: "đi", ref: "vi-0163" }, { word: "đâu", ref: "vi-0035" }, { word: "nữa", ref: "vi-0236" }]
   - id: "vi-11308"
     target: "Giờ tôi chưa thể làm được."
     ipa: "zəː˨˩ toi˧˧ t͡ɕɨə˧˧ tʰe˧˩ laːm˨˩ ʔɗɨək̚˧˨ʔ"
@@ -79,7 +71,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Giờ", ref: "vi-0416" }, { word: "tôi", ref: "vi-0003" }, { word: "chưa", ref: "vi-0225" }, { word: "thể", ref: "vi-3150" }, { word: "làm", ref: "vi-0160" }, { word: "được", base: "được" }]
+    bases: [{ word: "Giờ", ref: "vi-0416" }, { word: "tôi", ref: "vi-0003" }, { word: "chưa", ref: "vi-0225" }, { word: "thể", base: "thể" }, { word: "làm", ref: "vi-0160" }, { word: "được", base: "được" }]
   - id: "vi-11309"
     target: "Bạn vẫn chưa ăn trưa à?"
     ipa: "ɓan˨˩ vən˦ˀ˥ t͡ɕɨə˧˧ ʔan˧˧ t͡ɕɨə˧˧ ʔaː˨˩"
@@ -103,7 +95,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "lái", base: "lái" }, { word: "xe", base: "xe" }, { word: "đâu", ref: "vi-0035" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "lái", base: "lái" }, { word: "xe", base: "xe" }, { word: "đâu", base: "đâu" }]
   - id: "vi-11312"
     target: "Tôi không muốn ôm bạn đâu."
     ipa: "toi˧˧ xəwŋ˧˧ muən˧˦ ʔom˧˧ ɓan˨˩ ʔɗəw˧˧"
@@ -111,7 +103,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "ôm", ref: "vi-0562" }, { word: "bạn", ref: "vi-0004" }, { word: "đâu", ref: "vi-0035" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "ôm", ref: "vi-0562" }, { word: "bạn", ref: "vi-0004" }, { word: "đâu", base: "đâu" }]
   - id: "vi-11313"
     target: "Sếp à, không phải tôi đâu!"
     ipa: "sep̚˧˦ ʔaː˨˩ xəwŋ˧˧ faːj˧˩ toi˧˧ ʔɗəw˧˧"
@@ -119,7 +111,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sếp", ref: "vi-0593" }, { word: "à", ref: "vi-0045" }, { word: "không", ref: "vi-0002" }, { word: "phải", ref: "vi-0273" }, { word: "tôi", ref: "vi-0003" }, { word: "đâu", ref: "vi-0035" }]
+    bases: [{ word: "Sếp", ref: "vi-0593" }, { word: "à", base: "à" }, { word: "không", ref: "vi-0002" }, { word: "phải", base: "phải" }, { word: "tôi", ref: "vi-0003" }, { word: "đâu", base: "đâu" }]
   - id: "vi-11314"
     target: "Họ không bao giờ kết hôn."
     ipa: "hɔ˧˨ʔ xəwŋ͡m˧˧ ʔɓaːw˧˧ zəː˨˩ ket̚˧˦ hon˧˧"
@@ -143,4 +135,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", base: "không" }, { word: "bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "tin", ref: "vi-0971" }, { word: "bạn", ref: "vi-0004" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", base: "không" }, { word: "bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "tin", base: "tin" }, { word: "bạn", ref: "vi-0004" }]

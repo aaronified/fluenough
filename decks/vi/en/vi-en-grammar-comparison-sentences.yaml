@@ -4,7 +4,7 @@ kind: "layer"
 core: "vi-grammar-comparison-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Comparing in sentences"
-description: "30 short sentences that use the words of the topic comparing. From Tatoeba, with its English translations. Not yet checked by a Vietnamese speaker: please report any mistake."
+description: "27 short sentences that use the words of the topic comparing. From Tatoeba, with its English translations. Not yet checked by a Vietnamese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
@@ -40,6 +40,8 @@ cards:
       "nhất": "the most in"
   "vi-11606":
     native: "They are of the same height now."
+    bases:
+      "thì": "as for ..., it is/does/will ..."
     notes:
       "n1": "Shows bằng, equal to (Wiktionary). Sourced: Tatoeba sentence 13840912 and its English translation 13840396, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11607":
@@ -56,20 +58,10 @@ cards:
       "n1": "Shows như, like (Wiktionary). Sourced: Tatoeba sentence 14028392 and its English translation 2548794, CC BY 2.0 FR. Not checked by a native speaker."
     bases:
       "như": "like"
-  "vi-11610":
-    native: "What did you answer?"
-    notes:
-      "n1": "Shows như, like (Wiktionary). Sourced: Tatoeba sentence 8989041 and its English translation 1426, CC BY 2.0 FR. Not checked by a native speaker."
-    bases:
-      "như": "like"
-  "vi-11611":
-    native: "How are things at work?"
-    notes:
-      "n1": "Shows như, like (Wiktionary). Sourced: Tatoeba sentence 9003249 and its English translation 569277, CC BY 2.0 FR. Not checked by a native speaker."
-    bases:
-      "như": "like"
   "vi-11612":
     native: "Are they all the same?"
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows giống, to be alike, to be similar (Wiktionary). Sourced: Tatoeba sentence 12547724 and its English translation 1563, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11613":
@@ -122,10 +114,6 @@ cards:
     native: "What more could you want?"
     notes:
       "n1": "Shows hơn nữa, moreover, besides (Wiktionary). Sourced: Tatoeba sentence 8996792 and its English translation 886811, CC BY 2.0 FR. Not checked by a native speaker."
-  "vi-11624":
-    native: "I don't want to lose you."
-    notes:
-      "n1": "Shows thua, to lose (Wiktionary). Sourced: Tatoeba sentence 13769770 and its English translation 2012118, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11625":
     native: "You would definitely lose."
     notes:
@@ -144,5 +132,7 @@ cards:
       "n1": "Shows khác, different, other (Wiktionary). Sourced: Tatoeba sentence 10257513 and its English translation 8567932, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11629":
     native: "Give her another chance."
+    bases:
+      "đi": "at the end of a sentence, conveys an urging or commanding tone"
     notes:
       "n1": "Shows khác, different, other (Wiktionary). Sourced: Tatoeba sentence 3537937 and its English translation 3537532, CC BY 2.0 FR. Not checked by a native speaker."

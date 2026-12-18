@@ -47,7 +47,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Phần", ref: "vi-0295" }, { word: "này", ref: "vi-0068" }, { word: "là", ref: "vi-0167" }, { word: "sâu", ref: "vi-1123" }, { word: "nhất", base: "nhất" }]
+    bases: [{ word: "Phần", ref: "vi-0295" }, { word: "này", ref: "vi-0068" }, { word: "là", ref: "vi-0167" }, { word: "sâu", base: "sâu" }, { word: "nhất", base: "nhất" }]
   - id: "vi-11605"
     target: "Cửa hàng gần nhất ở đâu?"
     ipa: "kɨə˧˩ haːŋ˨˩ ɣən˨˩ ɲət̚˧˦ ʔəː˧˩ ʔɗəw˧˧"
@@ -63,7 +63,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "thì", ref: "vi-3151" }, { word: "họ", ref: "vi-0061" }, { word: "cao", ref: "vi-0318" }, { word: "bằng", ref: "vi-3152" }, { word: "nhau", ref: "vi-0074" }]
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "thì", base: "thì" }, { word: "họ", ref: "vi-0061" }, { word: "cao", ref: "vi-0318" }, { word: "bằng", ref: "vi-3152" }, { word: "nhau", ref: "vi-0074" }]
   - id: "vi-11607"
     target: "Tôi bằng tuổi bạn."
     ipa: "toi˧˧ ʔɓaŋ˨˩ tuəj˧˩ ɓan˨˩"
@@ -88,22 +88,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "làm", ref: "vi-0160" }, { word: "như", base: "như" }, { word: "bạn", ref: "vi-0004" }, { word: "yêu", base: "yêu" }, { word: "cầu", base: "cầu" }]
-  - id: "vi-11610"
-    target: "Bạn đã trả lời như thế nào?"
-    ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ t͡ɕaː˧˩ ləːj˨˩ ɲɨ˧˧ tʰe˧˦ naːw˨˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "trả", base: "trả" }, { word: "lời", base: "lời" }, { word: "như", base: "như" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }]
-  - id: "vi-11611"
-    target: "Công việc của bạn như thế nào?"
-    ipa: "kəwŋ͡m˧˧ viək̚˧˨ʔ kuə˧˩ ɓan˨˩ ɲɨ˧˧ tʰe˧˦ naːw˨˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Công", base: "công" }, { word: "việc", base: "việc" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }, { word: "như", base: "như" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }]
   - id: "vi-11612"
     target: "Họ có giống nhau không"
     ipa: "hɔ˧˨ʔ kɔ˧˦ zəwŋ͡m˧˦ ɲaw˧˧ xəwŋ˧˧"
@@ -111,7 +95,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "có", ref: "vi-0166" }, { word: "giống", ref: "vi-0336" }, { word: "nhau", ref: "vi-0074" }, { word: "không", ref: "vi-0002" }]
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "có", base: "có" }, { word: "giống", ref: "vi-0336" }, { word: "nhau", ref: "vi-0074" }, { word: "không", ref: "vi-0002" }]
   - id: "vi-11613"
     target: "Nó giống như mưa."
     ipa: "nɔ˧˦ zəwŋ͡m˧˦ ɲɨ˧˧ mɨə˧˧"
@@ -151,7 +135,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tiếng", ref: "vi-0157" }, { word: "bước", ref: "vi-0561" }, { word: "chân", ref: "vi-0818" }, { word: "ngày", ref: "vi-0419" }, { word: "càng", base: "càng" }, { word: "to", ref: "vi-0313" }, { word: "hơn", ref: "vi-0253" }]
+    bases: [{ word: "Tiếng", base: "tiếng" }, { word: "bước", ref: "vi-0561" }, { word: "chân", ref: "vi-0818" }, { word: "ngày", ref: "vi-0419" }, { word: "càng", base: "càng" }, { word: "to", ref: "vi-0313" }, { word: "hơn", ref: "vi-0253" }]
   - id: "vi-11618"
     target: "Bạn đã uống quá nhiều rồi."
     ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ ʔuəŋ˧˦ kwaː˧˦ ɲiəw˨˩ zoj˨˩"
@@ -200,14 +184,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "còn", ref: "vi-0223" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "mong", ref: "vi-0520" }, { word: "muốn", ref: "vi-0169" }, { word: "gì", ref: "vi-0033" }, { word: "hơn", base: "hơn" }, { word: "nữa", base: "nữa" }]
-  - id: "vi-11624"
-    target: "Tôi không muốn thua bạn."
-    ipa: "toi˧˧ xəwŋ˧˧ muən˧˦ tʰuə˧˧ ɓan˨˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "thua", ref: "vi-0558" }, { word: "bạn", ref: "vi-0004" }]
   - id: "vi-11625"
     target: "Bạn chắc chắn sẽ thua."
     ipa: "ɓan˨˩ t͡ɕak̚˧˦ t͡ɕan˧˦ sɛ˦ˀ˥ tʰuə˧˧"
@@ -247,4 +223,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Cho", ref: "vi-0187" }, { word: "nó", ref: "vi-0060" }, { word: "cơ", ref: "vi-3247" }, { word: "hội", ref: "vi-2301" }, { word: "khác", ref: "vi-0337" }, { word: "đi", ref: "vi-0163" }]
+    bases: [{ word: "Cho", ref: "vi-0187" }, { word: "nó", ref: "vi-0060" }, { word: "cơ", base: "cơ" }, { word: "hội", base: "hội" }, { word: "khác", ref: "vi-0337" }, { word: "đi", base: "đi" }]

@@ -23,7 +23,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "nên", ref: "vi-0258" }, { word: "trả", base: "trả" }, { word: "lời", base: "lời" }, { word: "không", ref: "vi-0002" }]
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", base: "có" }, { word: "nên", ref: "vi-0258" }, { word: "trả", base: "trả" }, { word: "lời", base: "lời" }, { word: "không", ref: "vi-0002" }]
   - id: "vi-11502"
     target: "Xe của bạn có mới không?"
     ipa: "sɛ˧˧ kuə˧˩ ɓan˨˩ kɔ˧˦ məːj˧˦ xəwŋ˧˧"
@@ -31,7 +31,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Xe", ref: "vi-0781" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "mới", ref: "vi-0222" }, { word: "không", ref: "vi-0002" }]
+    bases: [{ word: "Xe", ref: "vi-0781" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }, { word: "có", base: "có" }, { word: "mới", base: "mới" }, { word: "không", ref: "vi-0002" }]
   - id: "vi-11503"
     target: "Bạn đã nói với tôi à?"
     ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ nɔj˧˦ vəːj˧˦ toi˧˧ ʔaː˨˩"
@@ -47,7 +47,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đang", ref: "vi-0219" }, { word: "nói", ref: "vi-0175" }, { word: "về", ref: "vi-0165" }, { word: "tôi", ref: "vi-0003" }, { word: "à", ref: "vi-0045" }]
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đang", ref: "vi-0219" }, { word: "nói", ref: "vi-0175" }, { word: "về", base: "về" }, { word: "tôi", ref: "vi-0003" }, { word: "à", ref: "vi-0045" }]
   - id: "vi-11505"
     target: "Bạn không đọc biển báo à?"
     ipa: "ɓan˨˩ xəwŋ˧˧ ʔɗawk͡p̚˧˨ʔ ʔɓiən˧˩ ʔɓaːw˧˦ ʔaː˨˩"
@@ -56,14 +56,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "không", ref: "vi-0002" }, { word: "đọc", ref: "vi-0179" }, { word: "biển", base: "biển" }, { word: "báo", base: "báo" }, { word: "à", ref: "vi-0045" }]
-  - id: "vi-11506"
-    target: "Mày đã ngừng đánh vợ mày rồi hả ?"
-    ipa: "maj˨˩ ʔɗaː˦ˀ˥ ŋɨŋ˨˩ ʔɗajŋ̟˧˦ vəː˧˨ʔ maj˨˩ zoj˨˩ haː˧˩"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Mày", base: "mày" }, { word: "đã", ref: "vi-0218" }, { word: "ngừng", ref: "vi-3637" }, { word: "đánh", ref: "vi-0564" }, { word: "vợ", ref: "vi-0098" }, { word: "rồi", ref: "vi-0243" }, { word: "hả", base: "hả" }]
   - id: "vi-11507"
     target: "Không đúng hả?"
     ipa: "xəwŋ˧˧ ʔɗʊwŋ͡m˧˦ haː˧˩"
@@ -79,7 +71,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hôm", base: "hôm" }, { word: "qua", base: "qua" }, { word: "là", ref: "vi-0167" }, { word: "thứ", ref: "vi-0987" }, { word: "mấy", ref: "vi-0041" }, { word: "nhỉ", base: "nhỉ" }]
+    bases: [{ word: "Hôm", base: "hôm" }, { word: "qua", base: "qua" }, { word: "là", ref: "vi-0167" }, { word: "thứ", base: "thứ" }, { word: "mấy", ref: "vi-0041" }, { word: "nhỉ", base: "nhỉ" }]
   - id: "vi-11509"
     target: "Bạn giỏi nấu ăn nhỉ."
     ipa: "ɓan˨˩ zɔj˧˩ nəw˧˦ ʔan˧˧ ɲi˧˩"
@@ -111,7 +103,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "tin", ref: "vi-0971" }, { word: "anh", ref: "vi-0052" }, { word: "ta", ref: "vi-0048" }, { word: "đúng", ref: "vi-0268" }, { word: "chứ", base: "chứ" }]
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "tin", base: "tin" }, { word: "anh", ref: "vi-0052" }, { word: "ta", base: "ta" }, { word: "đúng", ref: "vi-0268" }, { word: "chứ", base: "chứ" }]
   - id: "vi-11513"
     target: "Cậu mang theo nhiều tiền chứ?"
     ipa: "kəw˧˨ʔ maːŋ˧˧ tʰɛw˧˧ ɲiəw˨˩ tiən˨˩ t͡ɕɨ˧˦"
@@ -127,7 +119,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "cũng", ref: "vi-0217" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "trong", ref: "vi-0465" }, { word: "số", ref: "vi-0144" }, { word: "những", ref: "vi-0064" }, { word: "người", ref: "vi-0075" }, { word: "đó", ref: "vi-0070" }, { word: "ư", base: "ư" }]
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "cũng", ref: "vi-0217" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "trong", ref: "vi-0465" }, { word: "số", base: "số" }, { word: "những", ref: "vi-0064" }, { word: "người", ref: "vi-0075" }, { word: "đó", ref: "vi-0070" }, { word: "ư", base: "ư" }]
   - id: "vi-11515"
     target: "Sao không ai báo cho tôi?"
     ipa: "saːw˧˧ xəwŋ˧˧ ʔaːj˧˧ ʔɓaːw˧˦ t͡ɕɔ˧˧ toi˧˧"
@@ -135,7 +127,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "không", ref: "vi-0002" }, { word: "ai", ref: "vi-0032" }, { word: "báo", ref: "vi-0972" }, { word: "cho", ref: "vi-0187" }, { word: "tôi", ref: "vi-0003" }]
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "không", ref: "vi-0002" }, { word: "ai", ref: "vi-0032" }, { word: "báo", base: "báo" }, { word: "cho", ref: "vi-0187" }, { word: "tôi", ref: "vi-0003" }]
   - id: "vi-11516"
     target: "Sao bạn không nhìn vào gương?"
     ipa: "saːw˧˧ ɓan˨˩ xəwŋ˧˧ ɲin˨˩ vaːw˨˩ ɣɨəŋ˧˧"
@@ -151,7 +143,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "cô", ref: "vi-0057" }, { word: "ta", ref: "vi-0048" }, { word: "lại", ref: "vi-0235" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }, { word: "chứ", base: "chứ" }]
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "cô", ref: "vi-0057" }, { word: "ta", base: "ta" }, { word: "lại", ref: "vi-0235" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }, { word: "chứ", base: "chứ" }]
   - id: "vi-11518"
     target: "Tôi biết cái gì sai rồi."
     ipa: "toi˧˧ ʔɓiət̚˧˦ kaːj˧˦ zi˨˩ saːj˧˧ zoj˨˩"
@@ -191,7 +183,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tối", ref: "vi-0347" }, { word: "qua", ref: "vi-0484" }, { word: "bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "đi", ref: "vi-0163" }, { word: "đâu", ref: "vi-0035" }]
+    bases: [{ word: "Tối", base: "tối" }, { word: "qua", ref: "vi-0484" }, { word: "bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "đi", ref: "vi-0163" }, { word: "đâu", ref: "vi-0035" }]
   - id: "vi-11523"
     target: "Con sông này chảy từ đâu?"
     ipa: "kɔn˧˧ səwŋ͡m˧˧ naj˨˩ t͡ɕaj˧˩ tɨ˨˩ ʔɗəw˧˧"
@@ -199,7 +191,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Con", ref: "vi-0066" }, { word: "sông", ref: "vi-0887" }, { word: "này", ref: "vi-0068" }, { word: "chảy", ref: "vi-4042" }, { word: "từ", ref: "vi-0483" }, { word: "đâu", ref: "vi-0035" }]
+    bases: [{ word: "Con", base: "con" }, { word: "sông", ref: "vi-0887" }, { word: "này", ref: "vi-0068" }, { word: "chảy", ref: "vi-4042" }, { word: "từ", ref: "vi-0483" }, { word: "đâu", ref: "vi-0035" }]
   - id: "vi-11524"
     target: "Ra bãi biển đi lối nào?"
     ipa: "zaː˧˧ ʔɓaːj˦ˀ˥ ʔɓiən˧˩ ʔɗi˧˧ loj˧˦ naːw˨˩"
@@ -215,7 +207,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Để", ref: "vi-0260" }, { word: "xem", ref: "vi-0178" }, { word: "bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "gì", ref: "vi-0033" }, { word: "nào", ref: "vi-0034" }]
+    bases: [{ word: "Để", ref: "vi-0260" }, { word: "xem", ref: "vi-0178" }, { word: "bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "gì", ref: "vi-0033" }, { word: "nào", base: "nào" }]
   - id: "vi-11526"
     target: "Mày biết những ngôn ngữ nào?"
     ipa: "maj˨˩ ʔɓiət̚˧˦ ɲɨŋ˦ˀ˥ ŋon˧˧ ŋɨ˦ˀ˥ naːw˨˩"
@@ -287,7 +279,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "học", ref: "vi-0159" }, { word: "bơi", ref: "vi-0511" }, { word: "năm", ref: "vi-0126" }, { word: "mấy", ref: "vi-0041" }, { word: "tuổi", ref: "vi-0146" }]
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "học", ref: "vi-0159" }, { word: "bơi", ref: "vi-0511" }, { word: "năm", base: "năm" }, { word: "mấy", ref: "vi-0041" }, { word: "tuổi", ref: "vi-0146" }]
   - id: "vi-11535"
     target: "Mấy cái đó màu vàng."
     ipa: "məj˧˦ kaːj˧˦ ʔɗɔ˧˦ maw˨˩ vaːŋ˨˩"
@@ -319,7 +311,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "thì", ref: "vi-3151" }, { word: "bạn", ref: "vi-0004" }, { word: "sẽ", ref: "vi-0220" }, { word: "làm", ref: "vi-0160" }, { word: "xong", ref: "vi-0244" }, { word: "việc", ref: "vi-0587" }, { word: "đó", ref: "vi-0070" }]
+    bases: [{ word: "Bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "thì", base: "thì" }, { word: "bạn", ref: "vi-0004" }, { word: "sẽ", ref: "vi-0220" }, { word: "làm", ref: "vi-0160" }, { word: "xong", ref: "vi-0244" }, { word: "việc", ref: "vi-0587" }, { word: "đó", ref: "vi-0070" }]
   - id: "vi-11539"
     target: "Khi nào thì trời lại mưa?"
     ipa: "xi˧˧ naːw˨˩ tʰi˨˩ t͡ɕəːj˨˩ laːj˧˨ʔ mɨə˧˧"
@@ -327,7 +319,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Khi", base: "khi" }, { word: "nào", base: "nào" }, { word: "thì", ref: "vi-3151" }, { word: "trời", ref: "vi-0969" }, { word: "lại", ref: "vi-0235" }, { word: "mưa", ref: "vi-0966" }]
+    bases: [{ word: "Khi", base: "khi" }, { word: "nào", base: "nào" }, { word: "thì", base: "thì" }, { word: "trời", ref: "vi-0969" }, { word: "lại", ref: "vi-0235" }, { word: "mưa", ref: "vi-0966" }]
   - id: "vi-11540"
     target: "Khi nào pháo hoa bắt đầu?"
     ipa: "xi˧˧ naːw˨˩ faːw˧˦ hwaː˧˧ ʔɓat̚˧˦ ʔɗəw˨˩"
@@ -383,7 +375,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Lớp", ref: "vi-3100" }, { word: "mới", ref: "vi-0222" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }]
+    bases: [{ word: "Lớp", ref: "vi-3100" }, { word: "mới", base: "mới" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }]
   - id: "vi-11547"
     target: "Bạn đã cảm thấy như thế nào?"
     ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ kaːm˧˩ tʰəj˧˦ ɲɨ˧˧ tʰe˧˦ naːw˨˩"
@@ -399,7 +391,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "đó", ref: "vi-0070" }, { word: "tốt", ref: "vi-0008" }, { word: "hay", ref: "vi-0232" }, { word: "xấu", ref: "vi-0311" }]
+    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "đó", ref: "vi-0070" }, { word: "tốt", ref: "vi-0008" }, { word: "hay", base: "hay" }, { word: "xấu", ref: "vi-0311" }]
   - id: "vi-11549"
     target: "Bạn có muốn cái này hay không?"
     ipa: "ɓan˨˩ kɔ˧˦ muən˧˦ kaːj˧˦ naj˨˩ haj˧˧ xəwŋ˧˧"
@@ -407,7 +399,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "muốn", ref: "vi-0169" }, { word: "cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }, { word: "hay", ref: "vi-0232" }, { word: "không", ref: "vi-0002" }]
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", base: "có" }, { word: "muốn", ref: "vi-0169" }, { word: "cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }, { word: "hay", base: "hay" }, { word: "không", ref: "vi-0002" }]
   - id: "vi-11550"
     target: "Bạn muốn uống trà hay cà phê?"
     ipa: "ɓan˨˩ muən˧˦ ʔuəŋ˧˦ t͡ɕaː˨˩ haj˧˧ kaː˨˩ fe˧˧"
@@ -415,7 +407,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "muốn", ref: "vi-0169" }, { word: "uống", ref: "vi-0162" }, { word: "trà", ref: "vi-0677" }, { word: "hay", ref: "vi-0232" }, { word: "cà", base: "cà" }, { word: "phê", base: "phê" }]
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "muốn", ref: "vi-0169" }, { word: "uống", ref: "vi-0162" }, { word: "trà", ref: "vi-0677" }, { word: "hay", base: "hay" }, { word: "cà", base: "cà" }, { word: "phê", base: "phê" }]
   - id: "vi-11551"
     target: "Mày tin nó, có phải không?"
     ipa: "maj˨˩ tin˧˧ nɔ˧˦ kɔ˧˦ faːj˧˩ xəwŋ͡m˧˧"
@@ -423,7 +415,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Mày", base: "mày" }, { word: "tin", ref: "vi-0971" }, { word: "nó", ref: "vi-0060" }, { word: "có", ref: "vi-0166" }, { word: "phải", base: "phải" }, { word: "không", base: "không" }]
+    bases: [{ word: "Mày", base: "mày" }, { word: "tin", base: "tin" }, { word: "nó", ref: "vi-0060" }, { word: "có", base: "có" }, { word: "phải", base: "phải" }, { word: "không", base: "không" }]
   - id: "vi-11552"
     target: "Bạn muốn tôi đi, phải không?"
     ipa: "ɓan˨˩ muən˧˦ toi˧˧ ʔɗi˧˧ faːj˧˩ xəwŋ͡m˧˧"
@@ -439,7 +431,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đang", ref: "vi-0219" }, { word: "buồn", base: "buồn" }, { word: "ngủ", base: "ngủ" }, { word: "có", ref: "vi-0166" }, { word: "phải", base: "phải" }, { word: "không", base: "không" }]
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đang", ref: "vi-0219" }, { word: "buồn", base: "buồn" }, { word: "ngủ", base: "ngủ" }, { word: "có", base: "có" }, { word: "phải", base: "phải" }, { word: "không", base: "không" }]
   - id: "vi-11554"
     target: "Ông ta hài lòng chưa?"
     ipa: "ʔəwŋ͡m˧˧ taː˧˧ haːj˨˩ lawŋ͡m˨˩ t͡ɕɨə˧˧"
@@ -447,15 +439,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ông", ref: "vi-0055" }, { word: "ta", ref: "vi-0048" }, { word: "hài", base: "hài" }, { word: "lòng", base: "lòng" }, { word: "chưa", ref: "vi-0225" }]
-  - id: "vi-11555"
-    target: "Người ta trả lời chưa?"
-    ipa: "ŋɨəj˨˩ taː˧˧ t͡ɕaː˧˩ ləːj˨˩ t͡ɕɨə˧˧"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Người", base: "người" }, { word: "ta", base: "ta" }, { word: "trả", base: "trả" }, { word: "lời", base: "lời" }, { word: "chưa", ref: "vi-0225" }]
+    bases: [{ word: "Ông", ref: "vi-0055" }, { word: "ta", base: "ta" }, { word: "hài", base: "hài" }, { word: "lòng", base: "lòng" }, { word: "chưa", ref: "vi-0225" }]
   - id: "vi-11556"
     target: "Bác sĩ đã ăn chưa?"
     ipa: "ʔɓaːk̚˧˦ si˦ˀ˥ ʔɗaː˦ˀ˥ ʔan˧˧ t͡ɕɨə˧˧"

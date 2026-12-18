@@ -4,7 +4,7 @@ kind: "layer"
 core: "vi-grammar-question-particles-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Asking questions in sentences"
-description: "57 short sentences that use the words of the topic asking questions. From Tatoeba, with its English translations. Not yet checked by a Vietnamese speaker: please report any mistake."
+description: "55 short sentences that use the words of the topic asking questions. From Tatoeba, with its English translations. Not yet checked by a Vietnamese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
@@ -14,10 +14,15 @@ cards:
       "n1": "Shows không, Used to form polar questions, placed at the end of a question (Wiktionary). Sourced: Tatoeba sentence 1547584 and its English translation 256787, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11501":
     native: "Should I reply?"
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows không, Used to form polar questions, placed at the end of a question (Wiktionary). Sourced: Tatoeba sentence 3335725 and its English translation 2249946, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11502":
     native: "Is your car new?"
+    bases:
+      "có": "do, does, did"
+      "mới": "new (recently made or created)"
     notes:
       "n1": "Shows không, Used to form polar questions, placed at the end of a question (Wiktionary). Sourced: Tatoeba sentence 13608602 and its English translation 3945079, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11503":
@@ -32,12 +37,6 @@ cards:
     native: "Didn't you read the sign?"
     notes:
       "n1": "Shows à, Question particle (Wiktionary). Sourced: Tatoeba sentence 8999114 and its English translation 5769620, CC BY 2.0 FR. Not checked by a native speaker."
-  "vi-11506":
-    native: "Have you stopped beating your wife?"
-    notes:
-      "n1": "Shows hả, interrogative particle: isn't it (Wiktionary). Sourced: Tatoeba sentence 1547580 and its English translation 869219, CC BY 2.0 FR. Not checked by a native speaker."
-    bases:
-      "hả": "interrogative particle: isn't it"
   "vi-11507":
     native: "Isn't it true?"
     notes:
@@ -128,6 +127,8 @@ cards:
       "n1": "Shows nào, which (Wiktionary). Sourced: Tatoeba sentence 510370 and its English translation 22175, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11525":
     native: "Let's see what you've got."
+    bases:
+      "nào": "come on; come on now"
     notes:
       "n1": "Shows nào, which (Wiktionary). Sourced: Tatoeba sentence 4580279 and its English translation 2007492, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11526":
@@ -180,10 +181,14 @@ cards:
       "n1": "Shows bao giờ, when, how long until (Wiktionary). Sourced: Tatoeba sentence 11578586 and its English translation 3824333, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11538":
     native: "When are you going to finish doing that?"
+    bases:
+      "thì": "as for ..., it is/does/will ..."
     notes:
       "n1": "Shows bao giờ, when, how long until (Wiktionary). Sourced: Tatoeba sentence 9011188 and its English translation 6242830, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11539":
     native: "When will it rain again?"
+    bases:
+      "thì": "as for ..., it is/does/will ..."
     notes:
       "n1": "Shows khi nào, when (Wiktionary). Sourced: Tatoeba sentence 13379329 and its English translation 8565284, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11540":
@@ -212,6 +217,8 @@ cards:
       "n1": "Shows thế nào, how (Wiktionary). Sourced: Tatoeba sentence 8989038 and its English translation 1426, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11546":
     native: "How is your new class?"
+    bases:
+      "mới": "new (recently made or created)"
     notes:
       "n1": "Shows thế nào, how (Wiktionary). Sourced: Tatoeba sentence 9002475 and its English translation 3643166, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11547":
@@ -220,18 +227,27 @@ cards:
       "n1": "Shows thế nào, how (Wiktionary). Sourced: Tatoeba sentence 12006930 and its English translation 2648245, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11548":
     native: "Is that good or bad?"
+    bases:
+      "hay": "or"
     notes:
       "n1": "Shows hay, or (Wiktionary). Sourced: Tatoeba sentence 4255208 and its English translation 3419815, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11549":
     native: "Do you want this or not?"
+    bases:
+      "có": "do, does, did"
+      "hay": "or"
     notes:
       "n1": "Shows hay, or (Wiktionary). Sourced: Tatoeba sentence 3484819 and its English translation 2011852, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11550":
     native: "Do you want tea or coffee?"
+    bases:
+      "hay": "or"
     notes:
       "n1": "Shows hay, or (Wiktionary). Sourced: Tatoeba sentence 4177958 and its English translation 3766649, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11551":
     native: "You believe him, don't you?"
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows phải không, is that true or not? (Wiktionary). Sourced: Tatoeba sentence 9712806 and its English translation 3919401, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11552":
@@ -240,16 +256,14 @@ cards:
       "n1": "Shows phải không, is that true or not? (Wiktionary). Sourced: Tatoeba sentence 5172057 and its English translation 3330892, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11553":
     native: "You must be sleepy."
+    bases:
+      "có": "do, does, did"
     notes:
       "n1": "Shows phải không, is that true or not? (Wiktionary). Sourced: Tatoeba sentence 9017205 and its English translation 2647751, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11554":
     native: "Is he satisfied?"
     notes:
       "n1": "Shows chưa, not yet (Wiktionary). Sourced: Tatoeba sentence 2820322 and its English translation 1651053, CC BY 2.0 FR. Not checked by a native speaker."
-  "vi-11555":
-    native: "Did you get a reply?"
-    notes:
-      "n1": "Shows chưa, not yet (Wiktionary). Sourced: Tatoeba sentence 11475773 and its English translation 8170364, CC BY 2.0 FR. Not checked by a native speaker."
   "vi-11556":
     native: "Has the doctor eaten?"
     notes:
