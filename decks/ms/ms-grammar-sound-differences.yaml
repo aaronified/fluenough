@@ -1,0 +1,212 @@
+# Sources read: 25 pairs of English Wiktionary Malay entries that differ in one sound (IPA and gloss each); en.wikipedia.org Malay phonology.
+schema: 1
+id: "ms-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Malay grammar and Malay phonology, CC BY-SA); glosses and IPA from English Wiktionary Malay entries (CC BY-SA; kaikki.org dump fetched 2026-12-11). Each set is two Wiktionary entries that differ in one sound; the IPA is the Literary Standard pronunciation the entry gives."
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "c and j"
+      key: "c-and-j"
+      forms:
+        "first": "cari"
+        "second": "jari"
+      ipas:
+        "first": "ˈt͡ʃari"
+        "second": "ˈd͡ʒari"
+    - lemma: "ng and n"
+      key: "ng-and-n"
+      forms:
+        "first": "hutang"
+        "second": "hutan"
+      ipas:
+        "first": "ˈhutaŋ"
+        "second": "ˈhutan"
+    - lemma: "ng and n 2"
+      key: "ng-and-n-2"
+      forms:
+        "first": "pinggang"
+        "second": "pinggan"
+      ipas:
+        "first": "ˈpiŋɡaŋ"
+        "second": "piŋɡan"
+    - lemma: "t and d"
+      key: "t-and-d"
+      forms:
+        "first": "pantai"
+        "second": "pandai"
+      ipas:
+        "first": "ˈpantaj"
+        "second": "ˈpandaj"
+    - lemma: "t and d 2"
+      key: "t-and-d-2"
+      forms:
+        "first": "jati"
+        "second": "jadi"
+      ipas:
+        "first": "ˈd͡ʒati"
+        "second": "ˈd͡ʒadi"
+    - lemma: "t and d 3"
+      key: "t-and-d-3"
+      forms:
+        "first": "utara"
+        "second": "udara"
+      ipas:
+        "first": "uˈtara"
+        "second": "uˈdara"
+    - lemma: "t and d 4"
+      key: "t-and-d-4"
+      forms:
+        "first": "tahan"
+        "second": "dahan"
+      ipas:
+        "first": "ˈtahan"
+        "second": "dahan"
+    - lemma: "p and b"
+      key: "p-and-b"
+      forms:
+        "first": "pagi"
+        "second": "bagi"
+      ipas:
+        "first": "ˈpaɡi"
+        "second": "ˈbaɡi"
+    - lemma: "p and b 2"
+      key: "p-and-b-2"
+      forms:
+        "first": "pekerja"
+        "second": "bekerja"
+      ipas:
+        "first": "pəkərˈd͡ʒa"
+        "second": "bəkərd͡ʒa"
+    - lemma: "p and b 3"
+      key: "p-and-b-3"
+      forms:
+        "first": "parang"
+        "second": "barang"
+      ipas:
+        "first": "paraŋ"
+        "second": "ˈbaraŋ"
+    - lemma: "p and b 4"
+      key: "p-and-b-4"
+      forms:
+        "first": "upah"
+        "second": "ubah"
+      ipas:
+        "first": "upah"
+        "second": "ubah"
+    - lemma: "r and l"
+      key: "r-and-l"
+      forms:
+        "first": "beri"
+        "second": "beli"
+      ipas:
+        "first": "bəˈri"
+        "second": "bəˈli"
+    - lemma: "r and l 2"
+      key: "r-and-l-2"
+      forms:
+        "first": "keras"
+        "second": "kelas"
+      ipas:
+        "first": "kəˈras"
+        "second": "kəˈlas"
+    - lemma: "r and l 3"
+      key: "r-and-l-3"
+      forms:
+        "first": "kari"
+        "second": "kali"
+      ipas:
+        "first": "kari"
+        "second": "ˈkali"
+    - lemma: "r and l 4"
+      key: "r-and-l-4"
+      forms:
+        "first": "beras"
+        "second": "belas"
+      ipas:
+        "first": "bəras"
+        "second": "bəˈlas"
+    - lemma: "a and e (pepet)"
+      key: "a-and-e-pepet"
+      forms:
+        "first": "sangat"
+        "second": "sengat"
+      ipas:
+        "first": "ˈsaŋat"
+        "second": "səˈŋat"
+    - lemma: "a and e (pepet) 2"
+      key: "a-and-e-pepet-2"
+      forms:
+        "first": "barat"
+        "second": "berat"
+      ipas:
+        "first": "ˈbarat"
+        "second": "bəˈrat"
+    - lemma: "a and e (pepet) 3"
+      key: "a-and-e-pepet-3"
+      forms:
+        "first": "balas"
+        "second": "belas"
+      ipas:
+        "first": "ˈbalas"
+        "second": "bəˈlas"
+    - lemma: "a and e (pepet) 4"
+      key: "a-and-e-pepet-4"
+      forms:
+        "first": "kapal"
+        "second": "kapel"
+      ipas:
+        "first": "ˈkapal"
+        "second": "ˈkapəl"
+    - lemma: "s and h"
+      key: "s-and-h"
+      forms:
+        "first": "asli"
+        "second": "ahli"
+      ipas:
+        "first": "ˈasli"
+        "second": "ˈahli"
+    - lemma: "s and h 2"
+      key: "s-and-h-2"
+      forms:
+        "first": "sangat"
+        "second": "hangat"
+      ipas:
+        "first": "ˈsaŋat"
+        "second": "ˈhaŋat"
+    - lemma: "s and h 3"
+      key: "s-and-h-3"
+      forms:
+        "first": "susu"
+        "second": "suhu"
+      ipas:
+        "first": "ˈsusu"
+        "second": "ˈsuhu"
+    - lemma: "s and h 4"
+      key: "s-and-h-4"
+      forms:
+        "first": "belas"
+        "second": "belah"
+      ipas:
+        "first": "bəˈlas"
+        "second": "bəˈlah"
+    - lemma: "h and k"
+      key: "h-and-k"
+      forms:
+        "first": "lemah"
+        "second": "lemak"
+      ipas:
+        "first": "ləmah"
+        "second": "ləmaʔ"
+    - lemma: "h and k 2"
+      key: "h-and-k-2"
+      forms:
+        "first": "salah"
+        "second": "salak"
+      ipas:
+        "first": "ˈsalah"
+        "second": "salaʔ"

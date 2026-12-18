@@ -1,0 +1,154 @@
+# Sources read: 24 marker words (English Wiktionary entries: glosses, Literary Standard IPA, examples); Tatoeba zsm sentences with English translations; en.wikipedia.org Malay grammar.
+schema: 1
+id: "ms-grammar-word-order"
+part: "core"
+kind: "grammar"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Malay grammar and Malay phonology, CC BY-SA); glosses and IPA from English Wiktionary Malay entries (CC BY-SA; kaikki.org dump fetched 2026-12-11). Example sentences from English Wiktionary where a word's entry gives one, otherwise from Tatoeba with their English translations. Some example sentences are from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-18."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "yang"
+      key: "yang"
+      forms:
+        "marker": "yang"
+        "example": "kapal yang besar"
+    - lemma: "itu"
+      key: "itu"
+      ipa: "itu"
+      forms:
+        "marker": "itu"
+        "example": "Buku itu kecil."
+    - lemma: "ini"
+      key: "ini"
+      ipa: "ˈini"
+      forms:
+        "marker": "ini"
+        "example": "Pensel ini putih."
+    - lemma: "punya"
+      key: "punya"
+      ipa: "ˈpuɲa"
+      forms:
+        "marker": "punya"
+        "example": "Adam punya buku"
+    - lemma: "adalah"
+      key: "adalah"
+      forms:
+        "marker": "adalah"
+        "example": "Ini adalah benar."
+    - lemma: "ialah"
+      key: "ialah"
+      ipa: "ˈjalah"
+      forms:
+        "marker": "ialah"
+        "example": "Saya ialah orang asing di sini."
+    - lemma: "merupakan"
+      key: "merupakan"
+      ipa: "məruˈpakan"
+      forms:
+        "marker": "merupakan"
+        "example": "Padi merupakan tanaman utama di Kedah."
+    - lemma: "ada"
+      key: "ada"
+      ipa: "ˈada"
+      forms:
+        "marker": "ada"
+        "example": "Ada dua jalan untuk ke sekolah."
+    - lemma: "-nya"
+      key: "nya"
+      ipa: "ɲa"
+      forms:
+        "marker": "-nya"
+        "example": "Adam kata ibunya di rumah."
+    - lemma: "buah"
+      key: "buah"
+      ipa: "ˈbuah"
+      forms:
+        "marker": "buah"
+        "example": "Ada tiga buah kereta di luar."
+    - lemma: "seorang"
+      key: "seorang"
+      ipa: "səˈoraŋ"
+      forms:
+        "marker": "seorang"
+        "example": "Seorang lelaki berdiri di pintu."
+    - lemma: "setiap"
+      key: "setiap"
+      ipa: "səˈtiap"
+      forms:
+        "marker": "setiap"
+        "example": "Setiap orang ada kelemahan."
+    - lemma: "semua"
+      key: "semua"
+      ipa: "səmua"
+      forms:
+        "marker": "semua"
+        "example": "Semua murid mesti hadir."
+    - lemma: "beberapa"
+      key: "beberapa"
+      ipa: "bəbəˈrapa"
+      forms:
+        "marker": "beberapa"
+        "example": null
+    - lemma: "sangat"
+      key: "sangat"
+      ipa: "ˈsaŋat"
+      forms:
+        "marker": "sangat"
+        "example": "Kenapa serius sangat?"
+    - lemma: "sekali"
+      key: "sekali"
+      ipa: "səˈkali"
+      forms:
+        "marker": "sekali"
+        "example": "Indah sekali pemandangan di sini."
+    - lemma: "juga"
+      key: "juga"
+      ipa: "ˈd͡ʒuɡa"
+      forms:
+        "marker": "juga"
+        "example": "Nene, juga dikenali sebagai angsa Hawaii,…"
+    - lemma: "sahaja"
+      key: "sahaja"
+      ipa: "saˈhad͡ʒa"
+      forms:
+        "marker": "sahaja"
+        "example": "Makanan ini untuk haiwan peliharaan sahaja."
+    - lemma: "di"
+      key: "di"
+      ipa: "di"
+      forms:
+        "marker": "di"
+        "example": "di Kuala Lumpur"
+    - lemma: "dari"
+      key: "dari"
+      ipa: "ˈdari"
+      forms:
+        "marker": "dari"
+        "example": "Dia datang dari Kanada."
+    - lemma: "untuk"
+      key: "untuk"
+      ipa: "ˈuntuk"
+      forms:
+        "marker": "untuk"
+        "example": "Hadiah ini untuk kamu."
+    - lemma: "dengan"
+      key: "dengan"
+      ipa: "dəˈŋan"
+      forms:
+        "marker": "dengan"
+        "example": "Dia ke pasar dengan ibunya."
+    - lemma: "kepada"
+      key: "kepada"
+      ipa: "kəˈpada"
+      forms:
+        "marker": "kepada"
+        "example": "Bola itu dibaling kepada Adam."
+    - lemma: "oleh"
+      key: "oleh"
+      ipa: "ˈoleh"
+      forms:
+        "marker": "oleh"
+        "example": "Surat ini ditulis oleh aku."

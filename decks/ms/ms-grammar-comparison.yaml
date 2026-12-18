@@ -1,0 +1,101 @@
+# Sources read: 15 marker words (English Wiktionary entries: glosses, Literary Standard IPA, examples); Tatoeba zsm sentences with English translations; en.wikipedia.org Malay grammar.
+schema: 1
+id: "ms-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Malay grammar and Malay phonology, CC BY-SA); glosses and IPA from English Wiktionary Malay entries (CC BY-SA; kaikki.org dump fetched 2026-12-11). Example sentences from English Wiktionary where a word's entry gives one, otherwise from Tatoeba with their English translations."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "lebih"
+      key: "lebih"
+      ipa: "ləˈbih"
+      forms:
+        "marker": "lebih"
+        "example": "Harga minyak di Malaysia jauh lebih rendah berbanding di Amerika."
+    - lemma: "paling"
+      key: "paling"
+      ipa: "ˈpaliŋ"
+      forms:
+        "marker": "paling"
+        "example": "paling laju"
+    - lemma: "kurang"
+      key: "kurang"
+      ipa: "ˈkuraŋ"
+      forms:
+        "marker": "kurang"
+        "example": "Uang ini terlalu kurang untuk membeli rumah."
+    - lemma: "seperti"
+      key: "seperti"
+      ipa: "səpərˈti"
+      forms:
+        "marker": "seperti"
+        "example": "Mereka berdua ni seperti anjing dengan kucing."
+    - lemma: "sama"
+      key: "sama"
+      ipa: "ˈsama"
+      forms:
+        "marker": "sama"
+        "example": "Bajunya sama dengan baju saya."
+    - lemma: "daripada"
+      key: "daripada"
+      ipa: "ˌdariˈpada"
+      forms:
+        "marker": "daripada"
+        "example": "Ini lebih baik daripada itu."
+    - lemma: "makin"
+      key: "makin"
+      ipa: "ˈmakin"
+      forms:
+        "marker": "makin"
+        "example": "Cuaca hari ini makin panas."
+    - lemma: "semakin"
+      key: "semakin"
+      ipa: "səˈmakin"
+      forms:
+        "marker": "semakin"
+        "example": "Kesihatannya semakin pulih."
+    - lemma: "sebagai"
+      key: "sebagai"
+      ipa: "səˈbaɡaj"
+      forms:
+        "marker": "sebagai"
+        "example": "Mariam diangkat sebagai pengerusi."
+    - lemma: "bagai"
+      key: "bagai"
+      ipa: "ˈbaɡaj"
+      forms:
+        "marker": "bagai"
+        "example": "Bagai anjing menyalak tidak menggigit"
+    - lemma: "umpama"
+      key: "umpama"
+      forms:
+        "marker": "umpama"
+        "example": "Ilmu yang kita memiliki umpama setitik air di laut."
+    - lemma: "macam"
+      key: "macam"
+      ipa: "ˈmat͡ʃam"
+      forms:
+        "marker": "macam"
+        "example": "Kecomelan amoi tu macam arnab."
+    - lemma: "amat"
+      key: "amat"
+      ipa: "ˈamat"
+      forms:
+        "marker": "amat"
+        "example": "Persembahan itu amat menakjubkan!"
+    - lemma: "sangat"
+      key: "sangat"
+      ipa: "ˈsaŋat"
+      forms:
+        "marker": "sangat"
+        "example": "Kenapa serius sangat?"
+    - lemma: "sekali"
+      key: "sekali"
+      ipa: "səˈkali"
+      forms:
+        "marker": "sekali"
+        "example": "Indah sekali pemandangan di sini."
