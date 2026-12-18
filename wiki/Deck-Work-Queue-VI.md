@@ -62,3 +62,20 @@ Gaps (each with its reason):
 - Passive has three entries (bị, được, bởi) and negation six: Wiktionary has no other function words for them in the course's vocabulary.
 - Wiktionary `Appendix:Vietnamese pronouns` and `Appendix:Vietnamese classifiers` do not exist (checked with the action API); Wikipedia's grammar and pronoun pages were used instead. api.wikipedia and en.wiktionary.org answered 429 for a short while; Retry-After was honoured and nothing was blocked.
 - Tatoeba translations are loose in places; they are copied unchanged. Review rows are in `docs/review-queue/vi.md`.
+
+## Completion pass 2026-12-17: sentences and situations
+
+Built on three branches, none merged yet:
+- `decks/vi-c-sentences` (PR #2250, to decks-live): 33 Tatoeba sentence decks (`vi-<unit>-sentences`, 411 sentences, ids vi-8000 to vi-8410) beside the A1 and A2 word decks, listed in each unit's `decks:` in `vi-path.yaml`. Their `words:` counts are unchanged.
+- `decks/vi-c-sentences-b1` (PR #2252, stacked on the B1 words PR #2243 and including #2250): 12 sentence decks for B1 units (73 sentences, ids vi-8411 to vi-8483). Retarget to decks-live once #2243 and #2250 have merged.
+- `decks/vi-c-situations` (PR #2251, to decks-live): `decks/vi/vi-situations.yaml`, 12 situations (greeting, taxi, rail, travel, hotel, shops, eat, doctor, emergency, post, work, school) of existing card ids only; `traffic` was left out (no sourced phrases) and post and bank share the `post` key.
+
+Method: Tatoeba `vie` sentences with an English translation (downloads.tatoeba.org, 2026-12-17). A sentence qualifies only if longest-match segmentation maps every word to a card of the course and the card's English gloss shares a keyword (stem match, with a small hand list of equivalents for function words such as một, này, rất) with the Tatoeba translation; markers with no English counterpart (đã, sẽ, đang, những, các, cái, ...) are accepted when the course has one card for them. A sentence is placed in the latest unit among its words, skipped if the grammar sentence decks already use it, capped at 25 per unit, preferring short, capitalised, punctuated sentences. Text and translation are copied unchanged. Each card's IPA is the Hà Nội IPA of its words joined by spaces; multi-word cards give their other tokens as inline `base` entries.
+
+Gaps and reasons:
+- Of 22,190 Tatoeba pairs only about 5,300 segment onto course cards (the rest use words, names or numbers the course does not teach), and only about 800 of those pass the gloss check; function words with abstract Wiktionary glosses (cái as classifier, bị as passive, có as question marker) cannot be checked by keyword, so such sentences were dropped as doubtful.
+- Units with fewer than 3 qualifying sentences have no sentence deck: A1 first-words, questions, family, about-me, calendar, festivals, help, nature, health, and numbers 1 to 20; B1 government, environment, agriculture, cinema, emergencies. Tatoeba has too few Vietnamese sentences for these themes.
+- The A1/A2 sentences use only cards on decks-live at the time; sentences that need the B1 top-up decks (`-more`) are not built.
+- Situations: no `traffic` or `bank` sheet (no sourced phrases; a bank word list is inside `post`); phrases are the phrasebook's, since the course has few whole phrases.
+
+Review rows are in `docs/review-queue/vi.md`.
