@@ -1,0 +1,36 @@
+schema: 1
+id: "pt-en-grammar-prepositions"
+kind: "layer"
+core: "pt-grammar-prepositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Prepositions"
+description: "19 prepositions, each with its gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Portuguese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Prepositions"
+  slot_name: "part"
+  slots:
+    "marker": "the preposition"
+    "example": "a sentence that uses it"
+  entries:
+    "a": "to, introduces the indirect object; to; towards, indicates destination. Example: My heart belongs to you."
+    "de": "of (in relation to); of (forms compounds; often untranslated). Example: Hermione's objection was interrupted by a loud little laugh."
+    "em": "in; inside; within (contained by); on; on top of (located just above the surface of). Example: The water got into various houses."
+    "por": "for (on behalf of); for (in order to obtain). Example: Do that for me."
+    "para": "for (directed at, intended to belong to or to be appropriate for); indicates application of an adjective; to. Example: Food for cats."
+    "com": "with; against; alongside; together with (in the company of). Example: I have more important things to discuss with you tonight."
+    "sem": "-less; without (not having, containing, characteristic of, etc.); without (not doing or not having done something). Example: a book without a cover"
+    "sobre": "on; atop; on top of (located on the top surface of); over; above (in or through the space above). Example: They left a book on the table."
+    "entre": "among (denotes a mingling or intermixing with distinct or separable objects); between (in the separating position or interval). Example: Is there anything between you?"
+    "ate": "until (up to the time of something happening); by (at some point before the given time). Example: The class lasts until ten o’clock."
+    "desde": "since; from. Example: since April 17th"
+    "contra": "against. Example: He is against the proposal."
+    "durante": "during (for all of a given time interval); during (at any point within a given time interval). Example: The price of apples rose during the war."
+    "sob": "under. Example: Is it all under control?"
+    "apos": "after (later in time); past (further in location). Example: We will have lunch after class."
+    "perante": "beside; before, in front of. Example: Tom kissed Mary in front of everyone."
+    "segundo": "according to (based on what is stated by). Example: According to the professor, there is no single “Tupi-Guarani language”."
+    "exceto": "except, other than. Example: Everybody went to the party, except me."
+    "salvo": "except, save. Example: There is no sin except stupidity."
+  notes: "“Simple prepositions consist of a single word, while compound prepositions are formed by a phrase.” “Portuguese generally uses de (\"of\") to indicate possession.” “Several prepositions form contractions with the definite article.” “The prepositions de and em form contractions with the third-person pronouns” Each row is a preposition: the cells ask for the word and for a sentence that uses it. The glosses are the first senses of the Wiktionary entries; the sentences are Wiktionary's usage examples or, where an entry has none that fits, Tatoeba sentences, unchanged. The contractions with the article (no, na, do, da, ao, pelo and the rest) are in the articles deck. Not checked by a native speaker."

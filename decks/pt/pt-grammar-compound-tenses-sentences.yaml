@@ -1,0 +1,290 @@
+# Sources read: Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches or a word with a Wiktionary entry given a meaning here.
+schema: 1
+id: "pt-grammar-compound-tenses-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "pt-8628"
+    target: "Teria feito isso."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Teria", ref: "pt-0123" }, { word: "feito", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+  - id: "pt-8629"
+    target: "Você teria me contado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "teria", ref: "pt-0123" }, { word: "me", ref: "pt-0047" }, { word: "contado", ref: "pt-0309" }]
+  - id: "pt-8630"
+    target: "Tenho ouvido falar disso."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "ouvido", ref: "pt-0303" }, { word: "falar", ref: "pt-0135" }, { word: "disso", base: "de" }]
+  - id: "pt-8631"
+    target: "Não tenho conseguido dormir."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "tenho", ref: "pt-0123" }, { word: "conseguido", ref: "pt-0141" }, { word: "dormir", ref: "pt-0318" }]
+  - id: "pt-8632"
+    target: "Isso já não havia acontecido antes?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Isso", ref: "pt-0050" }, { word: "já", ref: "pt-0160" }, { word: "não", ref: "pt-0002" }, { word: "havia", ref: "pt-0130" }, { word: "acontecido", ref: "pt-0156" }, { word: "antes", ref: "pt-0172" }]
+  - id: "pt-8633"
+    target: "Eu não teria ido lá."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "teria", ref: "pt-0123" }, { word: "ido", ref: "pt-0125" }, { word: "lá", ref: "pt-0171" }]
+  - id: "pt-8634"
+    target: "Temos tido muito azar."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Temos", ref: "pt-0123" }, { word: "tido", ref: "pt-0123" }, { word: "muito", ref: "pt-0211" }, { word: "azar", base: "azar" }]
+  - id: "pt-8635"
+    target: "Quanto tempo se terá passado?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quanto", ref: "pt-0037" }, { word: "tempo", ref: "pt-3208" }, { word: "se", base: "se" }, { word: "terá", ref: "pt-0123" }, { word: "passado", ref: "pt-0311" }]
+  - id: "pt-8636"
+    target: "Recebi um telegrama dizendo que meu tio tinha chegado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Recebi", ref: "pt-1186" }, { word: "um", ref: "pt-0009" }, { word: "telegrama", base: "telegrama" }, { word: "dizendo", ref: "pt-0127" }, { word: "que", ref: "pt-0032" }, { word: "meu", ref: "pt-0049" }, { word: "tio", ref: "pt-0079" }, { word: "tinha", ref: "pt-0123" }, { word: "chegado", ref: "pt-0149" }]
+  - id: "pt-8637"
+    target: "Não tenho estudado muito física este semestre."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "tenho", ref: "pt-0123" }, { word: "estudado", ref: "pt-0302" }, { word: "muito", ref: "pt-0211" }, { word: "física", base: "física" }, { word: "este", ref: "pt-0053" }, { word: "semestre", ref: "pt-1097" }]
+  - id: "pt-8638"
+    target: "Não sabia que tinhas vindo."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "sabia", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "tinhas", ref: "pt-0123" }, { word: "vindo", ref: "pt-0139" }]
+  - id: "pt-8639"
+    target: "Eu não tenho comido o suficiente."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "tenho", ref: "pt-0123" }, { word: "comido", ref: "pt-0144" }, { word: "o", ref: "pt-0044" }, { word: "suficiente", base: "suficiente" }]
+  - id: "pt-8640"
+    target: "Eu teria te ajudado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "teria", ref: "pt-0123" }, { word: "te", ref: "pt-0056" }, { word: "ajudado", ref: "pt-0150" }]
+  - id: "pt-8641"
+    target: "Eu o tinha encontrado uma vez antes."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "o", ref: "pt-0044" }, { word: "tinha", ref: "pt-0123" }, { word: "encontrado", ref: "pt-0147" }, { word: "uma", ref: "pt-0009" }, { word: "vez", base: "vez" }, { word: "antes", ref: "pt-0172" }]
+  - id: "pt-8642"
+    target: "Aos 25 anos, ela tinha morado em cinco países diferentes."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Aos", ref: "pt-0045" }, { word: "anos", ref: "pt-0285" }, { word: "ela", base: "ela" }, { word: "tinha", ref: "pt-0123" }, { word: "morado", ref: "pt-0323" }, { word: "em", ref: "pt-0296" }, { word: "cinco", ref: "pt-0098" }, { word: "países", ref: "pt-0499" }, { word: "diferentes", ref: "pt-1822" }]
+  - id: "pt-8643"
+    target: "O endereço que eles tinham escrito estava errado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", ref: "pt-0044" }, { word: "endereço", base: "endereço" }, { word: "que", ref: "pt-0032" }, { word: "eles", ref: "pt-0054" }, { word: "tinham", ref: "pt-0123" }, { word: "escrito", ref: "pt-0157" }, { word: "estava", ref: "pt-0122" }, { word: "errado", ref: "pt-0263" }]
+  - id: "pt-8644"
+    target: "Eu o teria deixado fazer isso."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "o", ref: "pt-0044" }, { word: "teria", ref: "pt-0123" }, { word: "deixado", ref: "pt-0145" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+  - id: "pt-8645"
+    target: "Têm pensado em mim?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Têm", ref: "pt-0123" }, { word: "pensado", ref: "pt-0146" }, { word: "em", ref: "pt-0296" }, { word: "mim", ref: "pt-0060" }]
+  - id: "pt-8646"
+    target: "Alguém havia aberto a janela."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Alguém", ref: "pt-0064" }, { word: "havia", ref: "pt-0130" }, { word: "aberto", ref: "pt-0328" }, { word: "a", ref: "pt-0045" }, { word: "janela", ref: "pt-0580" }]
+  - id: "pt-8647"
+    target: "Eu já tinha saído quando elas chegaram."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "já", ref: "pt-0160" }, { word: "tinha", ref: "pt-0123" }, { word: "saído", ref: "pt-0304" }, { word: "quando", ref: "pt-0034" }, { word: "elas", ref: "pt-0062" }, { word: "chegaram", base: "chegaram" }]
+  - id: "pt-8648"
+    target: "Temos trabalhado nisso."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Temos", ref: "pt-0123" }, { word: "trabalhado", ref: "pt-0155" }, { word: "nisso", ref: "pt-0296" }]
+  - id: "pt-8649"
+    target: "Espero que tenha aprendido a lição."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Espero", ref: "pt-0140" }, { word: "que", ref: "pt-0032" }, { word: "tenha", ref: "pt-0123" }, { word: "aprendido", ref: "pt-0154" }, { word: "a", ref: "pt-0045" }, { word: "lição", ref: "pt-1334" }]
+  - id: "pt-8650"
+    target: "Eu teria ficado mais feliz usando uma máscara."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "teria", ref: "pt-0123" }, { word: "ficado", ref: "pt-0131" }, { word: "mais", ref: "pt-0158" }, { word: "feliz", ref: "pt-0253" }, { word: "usando", ref: "pt-0307" }, { word: "uma", ref: "pt-0009" }, { word: "máscara", ref: "pt-1124" }]
+  - id: "pt-8651"
+    target: "Ele me trouxe café, quando eu tinha pedido chá."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ele", base: "ele" }, { word: "me", ref: "pt-0047" }, { word: "trouxe", ref: "pt-1571" }, { word: "café", ref: "pt-0377" }, { word: "quando", ref: "pt-0034" }, { word: "eu", ref: "pt-0003" }, { word: "tinha", ref: "pt-0123" }, { word: "pedido", ref: "pt-0305" }, { word: "chá", ref: "pt-0401" }]
+  - id: "pt-8652"
+    target: "Tom não sabia que Maria já havia comprado pão."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "não", ref: "pt-0002" }, { word: "sabia", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "Maria", base: "Maria" }, { word: "já", ref: "pt-0160" }, { word: "havia", ref: "pt-0130" }, { word: "comprado", ref: "pt-0143" }, { word: "pão", ref: "pt-0393" }]
+  - id: "pt-8653"
+    target: "Tenho tentado não ficar nervoso."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "tentado", ref: "pt-0153" }, { word: "não", ref: "pt-0002" }, { word: "ficar", ref: "pt-0131" }, { word: "nervoso", ref: "pt-1856" }]
+  - id: "pt-8654"
+    target: "Eu teria esperado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "teria", ref: "pt-0123" }, { word: "esperado", ref: "pt-0140" }]
+  - id: "pt-8655"
+    target: "Tom percebeu que havia falado demais."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "percebeu", ref: "pt-3159" }, { word: "que", ref: "pt-0032" }, { word: "havia", ref: "pt-0130" }, { word: "falado", ref: "pt-0135" }, { word: "demais", ref: "pt-0218" }]
+  - id: "pt-8656"
+    target: "Temo que tenha havido algum mal entendido."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Temo", base: "temer" }, { word: "que", ref: "pt-0032" }, { word: "tenha", ref: "pt-0123" }, { word: "havido", ref: "pt-0130" }, { word: "algum", ref: "pt-0215" }, { word: "mal", base: "mal" }, { word: "entendido", ref: "pt-0314" }]
+  - id: "pt-8657"
+    target: "Eu havia te perguntado isso antes."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "havia", ref: "pt-0130" }, { word: "te", ref: "pt-0056" }, { word: "perguntado", ref: "pt-0306" }, { word: "isso", ref: "pt-0050" }, { word: "antes", ref: "pt-0172" }]
+  - id: "pt-8658"
+    target: "Eu teria gostado disso."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "teria", ref: "pt-0123" }, { word: "gostado", ref: "pt-0134" }, { word: "disso", base: "de" }]
+  - id: "pt-8659"
+    target: "Nós nem tínhamos começado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "nem", ref: "pt-0175" }, { word: "tínhamos", ref: "pt-0123" }, { word: "começado", ref: "pt-0152" }]
+  - id: "pt-8660"
+    target: "Você não teria precisado pegar um táxi."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "não", ref: "pt-0002" }, { word: "teria", ref: "pt-0123" }, { word: "precisado", ref: "pt-0138" }, { word: "pegar", ref: "pt-0326" }, { word: "um", ref: "pt-0009" }, { word: "táxi", ref: "pt-0460" }]
+  - id: "pt-8661"
+    target: "Eu não sabia que você tinha voltado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "sabia", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "tinha", ref: "pt-0123" }, { word: "voltado", ref: "pt-0308" }]
+  - id: "pt-8662"
+    target: "Tom não teria querido isso de outra maneira."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "não", ref: "pt-0002" }, { word: "teria", ref: "pt-0123" }, { word: "querido", ref: "pt-0128" }, { word: "isso", ref: "pt-0050" }, { word: "de", base: "de" }, { word: "outra", ref: "pt-0221" }, { word: "maneira", base: "maneira" }]
+  - id: "pt-8663"
+    target: "Tom não teria sabido a diferença."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "não", ref: "pt-0002" }, { word: "teria", ref: "pt-0123" }, { word: "sabido", ref: "pt-0129" }, { word: "a", ref: "pt-0045" }, { word: "diferença", ref: "pt-3189" }]
+  - id: "pt-8664"
+    target: "Você teria amado Boston."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "teria", ref: "pt-0123" }, { word: "amado", ref: "pt-1580" }, { word: "Boston", base: "Boston" }]
+  - id: "pt-8665"
+    target: "Ele havia descoberto uma nova estrela."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ele", base: "ele" }, { word: "havia", ref: "pt-0130" }, { word: "descoberto", ref: "pt-1604" }, { word: "uma", ref: "pt-0009" }, { word: "nova", base: "nova" }, { word: "estrela", ref: "pt-1776" }]
+  - id: "pt-8666"
+    target: "Eu o teria feito."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "o", ref: "pt-0044" }, { word: "teria", ref: "pt-0123" }, { word: "feito", ref: "pt-0124" }]
+  - id: "pt-8667"
+    target: "Se eu soubesse disso, eu teria lhe contado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Se", base: "se" }, { word: "eu", ref: "pt-0003" }, { word: "soubesse", ref: "pt-0129" }, { word: "disso", base: "de" }, { word: "teria", ref: "pt-0123" }, { word: "lhe", base: "lhe" }, { word: "contado", ref: "pt-0309" }]

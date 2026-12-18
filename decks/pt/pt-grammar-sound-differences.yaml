@@ -1,0 +1,284 @@
+# Sources read: 34 pairs of words of the course whose Brazilian IPA in English Wiktionary differs in one sound; English Wikipedia (Portuguese phonology)
+schema: 1
+id: "pt-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Portuguese grammar and Portuguese phonology, CC BY-SA); glosses, Brazilian IPA and usage examples from English Wiktionary Portuguese entries (CC BY-SA; kaikki.org dump of 2026-10-30); some example sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-18."
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "b and p"
+      key: "b-and-p"
+      forms:
+        "first": "bênção"
+        "second": "pensão"
+      ipas:
+        "first": "ˈbẽ.sɐ̃w̃"
+        "second": "pẽˈsɐ̃w̃"
+    - lemma: "b and p 2"
+      key: "b-and-p-2"
+      forms:
+        "first": "habitar"
+        "second": "apitar"
+      ipas:
+        "first": "a.biˈta(ʁ)"
+        "second": "a.piˈta(ʁ)"
+    - lemma: "t and d"
+      key: "t-and-d"
+      forms:
+        "first": "quatro"
+        "second": "quadro"
+      ipas:
+        "first": "ˈkwa.tɾu"
+        "second": "ˈkwa.dɾu"
+    - lemma: "d and t"
+      key: "d-and-t"
+      forms:
+        "first": "gado"
+        "second": "gato"
+      ipas:
+        "first": "ˈɡa.du"
+        "second": "ˈɡa.tu"
+    - lemma: "k and ɡ"
+      key: "k-and"
+      forms:
+        "first": "vaca"
+        "second": "vaga"
+      ipas:
+        "first": "ˈva.kɐ"
+        "second": "ˈva.ɡɐ"
+    - lemma: "v and f"
+      key: "v-and-f"
+      forms:
+        "first": "voto"
+        "second": "foto"
+      ipas:
+        "first": "ˈvɔ.tu"
+        "second": "ˈfɔ.tu"
+    - lemma: "v and f 2"
+      key: "v-and-f-2"
+      forms:
+        "first": "voz"
+        "second": "foz"
+      ipas:
+        "first": "ˈvɔ(j)s"
+        "second": "ˈfɔ(j)s"
+    - lemma: "s and z"
+      key: "s-and-z"
+      forms:
+        "first": "caça"
+        "second": "casa"
+      ipas:
+        "first": "ˈka.sɐ"
+        "second": "ˈka.zɐ"
+    - lemma: "s and z 2"
+      key: "s-and-z-2"
+      forms:
+        "first": "calça"
+        "second": "causa"
+      ipas:
+        "first": "ˈkaw.sɐ"
+        "second": "ˈkaw.zɐ"
+    - lemma: "ʃ and ʒ"
+      key: "and"
+      forms:
+        "first": "queixo"
+        "second": "queijo"
+      ipas:
+        "first": "ˈke(j).ʃu"
+        "second": "ˈke(j).ʒu"
+    - lemma: "ɾ and ʁ"
+      key: "and-2"
+      forms:
+        "first": "carinho"
+        "second": "carrinho"
+      ipas:
+        "first": "kaˈɾĩ.ɲu"
+        "second": "kaˈʁĩ.ɲu"
+    - lemma: "ɾ and ʁ 2"
+      key: "and-2-2"
+      forms:
+        "first": "encerar"
+        "second": "encerrar"
+      ipas:
+        "first": "ẽ.seˈɾa(ʁ)"
+        "second": "ẽ.seˈʁa(ʁ)"
+    - lemma: "ʎ and l"
+      key: "and-l"
+      forms:
+        "first": "filha"
+        "second": "fila"
+      ipas:
+        "first": "ˈfi.ʎɐ"
+        "second": "ˈfi.lɐ"
+    - lemma: "n and ɲ"
+      key: "n-and"
+      forms:
+        "first": "cena"
+        "second": "senha"
+      ipas:
+        "first": "ˈsẽ.nɐ"
+        "second": "ˈsẽ.ɲɐ"
+    - lemma: "s and ʃ"
+      key: "s-and"
+      forms:
+        "first": "assar"
+        "second": "achar"
+      ipas:
+        "first": "aˈsa(ʁ)"
+        "second": "aˈʃa(ʁ)"
+    - lemma: "ʃ and s"
+      key: "and-s"
+      forms:
+        "first": "lixão"
+        "second": "lição"
+      ipas:
+        "first": "liˈʃɐ̃w̃"
+        "second": "liˈsɐ̃w̃"
+    - lemma: "n and m"
+      key: "n-and-m"
+      forms:
+        "first": "cana"
+        "second": "cama"
+      ipas:
+        "first": "ˈkɐ̃.nɐ"
+        "second": "ˈkɐ̃.mɐ"
+    - lemma: "n and m 2"
+      key: "n-and-m-2"
+      forms:
+        "first": "neta"
+        "second": "meta"
+      ipas:
+        "first": "ˈnɛ.tɐ"
+        "second": "ˈmɛ.tɐ"
+    - lemma: "ɛ and e"
+      key: "and-e"
+      forms:
+        "first": "mel"
+        "second": "meu"
+      ipas:
+        "first": "ˈmɛw"
+        "second": "mew"
+    - lemma: "e and ɛ"
+      key: "e-and"
+      forms:
+        "first": "seu"
+        "second": "céu"
+      ipas:
+        "first": "sew"
+        "second": "ˈsɛw"
+    - lemma: "o and ɔ"
+      key: "o-and"
+      forms:
+        "first": "avô"
+        "second": "avó"
+      ipas:
+        "first": "aˈvo"
+        "second": "aˈvɔ"
+    - lemma: "o and ɔ 2"
+      key: "o-and-2"
+      forms:
+        "first": "olho"
+        "second": "óleo"
+      ipas:
+        "first": "ˈo.ʎu"
+        "second": "ˈɔ.ʎu"
+    - lemma: "e and i"
+      key: "e-and-i"
+      forms:
+        "first": "ver"
+        "second": "vir"
+      ipas:
+        "first": "ˈve(ʁ)"
+        "second": "ˈvi(ʁ)"
+    - lemma: "e and i 2"
+      key: "e-and-i-2"
+      forms:
+        "first": "peso"
+        "second": "piso"
+      ipas:
+        "first": "ˈpe.zu"
+        "second": "ˈpi.zu"
+    - lemma: "u and o"
+      key: "u-and-o"
+      forms:
+        "first": "maio"
+        "second": "maiô"
+      ipas:
+        "first": "ˈmaj.u"
+        "second": "majˈo"
+    - lemma: "a and ɔ"
+      key: "a-and"
+      forms:
+        "first": "escala"
+        "second": "escola"
+      ipas:
+        "first": "isˈka.lɐ"
+        "second": "isˈkɔ.lɐ"
+    - lemma: "a and ɔ 2"
+      key: "a-and-2"
+      forms:
+        "first": "sal"
+        "second": "sol"
+      ipas:
+        "first": "ˈsaw"
+        "second": "ˈsɔw"
+    - lemma: "l and ɾ"
+      key: "l-and"
+      forms:
+        "first": "colagem"
+        "second": "coragem"
+      ipas:
+        "first": "koˈla.ʒẽj̃"
+        "second": "koˈɾa.ʒẽj̃"
+    - lemma: "ɾ and l"
+      key: "and-l-2"
+      forms:
+        "first": "decorar"
+        "second": "decolar"
+      ipas:
+        "first": "de.koˈɾa(ʁ)"
+        "second": "de.koˈla(ʁ)"
+    - lemma: "ʃ and t͡ʃ"
+      key: "and-t"
+      forms:
+        "first": "abacaxi"
+        "second": "abacate"
+      ipas:
+        "first": "a.ba.kaˈʃi"
+        "second": "a.baˈka.t͡ʃi"
+    - lemma: "d͡ʒ and ʒ"
+      key: "d-and"
+      forms:
+        "first": "estádio"
+        "second": "estágio"
+      ipas:
+        "first": "isˈta.d͡ʒju"
+        "second": "isˈta.ʒju"
+    - lemma: "ʁ and l"
+      key: "and-l-3"
+      forms:
+        "first": "terra"
+        "second": "tela"
+      ipas:
+        "first": "ˈtɛ.ʁɐ"
+        "second": "ˈtɛ.lɐ"
+    - lemma: "l and ʁ"
+      key: "l-and-2"
+      forms:
+        "first": "lua"
+        "second": "rua"
+      ipas:
+        "first": "ˈlu.ɐ"
+        "second": "ˈʁu.ɐ"
+    - lemma: "ɾ and ʁ 3"
+      key: "and-3"
+      forms:
+        "first": "caro"
+        "second": "carro"
+      ipas:
+        "first": "ˈka.ɾu"
+        "second": "ˈka.ʁu"

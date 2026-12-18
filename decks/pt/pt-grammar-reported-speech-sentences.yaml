@@ -1,0 +1,199 @@
+# Sources read: Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches or a word with a Wiktionary entry given a meaning here.
+schema: 1
+id: "pt-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "pt-8778"
+    target: "Disse que não."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Disse", ref: "pt-0127" }, { word: "que", ref: "pt-0032" }, { word: "não", ref: "pt-0002" }]
+  - id: "pt-8779"
+    target: "Não me pergunte se estou feliz."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "me", ref: "pt-0047" }, { word: "pergunte", ref: "pt-0306" }, { word: "se", base: "se" }, { word: "estou", ref: "pt-0122" }, { word: "feliz", ref: "pt-0253" }]
+  - id: "pt-8780"
+    target: "Sugiro que você coma."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sugiro", ref: "pt-2230" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "coma", ref: "pt-0144" }]
+  - id: "pt-8781"
+    target: "Eu prometo que vou."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "prometo", ref: "pt-2831" }, { word: "que", ref: "pt-0032" }, { word: "vou", ref: "pt-0125" }]
+  - id: "pt-8782"
+    target: "Ela gritou que estava em segurança."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ela", base: "ela" }, { word: "gritou", ref: "pt-1585" }, { word: "que", ref: "pt-0032" }, { word: "estava", ref: "pt-0122" }, { word: "em", ref: "pt-0296" }, { word: "segurança", ref: "pt-2415" }]
+  - id: "pt-8783"
+    target: "Pedimos que todos saíssem."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pedimos", ref: "pt-0305" }, { word: "que", ref: "pt-0032" }, { word: "todos", ref: "pt-0214" }, { word: "saíssem", ref: "pt-0304" }]
+  - id: "pt-8784"
+    target: "Eu concordei que deveríamos fazer isso."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "concordei", ref: "pt-1588" }, { word: "que", ref: "pt-0032" }, { word: "deveríamos", ref: "pt-0132" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+  - id: "pt-8785"
+    target: "Achava que você me contou que não falava francês."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Achava", ref: "pt-0137" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "me", ref: "pt-0047" }, { word: "contou", ref: "pt-0309" }, { word: "não", ref: "pt-0002" }, { word: "falava", ref: "pt-0135" }, { word: "francês", ref: "pt-0114" }]
+  - id: "pt-8786"
+    target: "Juro que atirarei em você."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Juro", ref: "pt-2832" }, { word: "que", ref: "pt-0032" }, { word: "atirarei", ref: "pt-1569" }, { word: "em", ref: "pt-0296" }, { word: "você", ref: "pt-0004" }]
+  - id: "pt-8787"
+    target: "Ela sempre repetiu que é inocente."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ela", base: "ela" }, { word: "sempre", ref: "pt-0168" }, { word: "repetiu", ref: "pt-1612" }, { word: "que", ref: "pt-0032" }, { word: "é", base: "ser" }, { word: "inocente", base: "inocente" }]
+  - id: "pt-8788"
+    target: "Eu te falei que não sei."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "falei", ref: "pt-0135" }, { word: "que", ref: "pt-0032" }, { word: "não", ref: "pt-0002" }, { word: "sei", ref: "pt-0129" }]
+  - id: "pt-8789"
+    target: "Garanto a você que eu posso fazer isso."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Garanto", ref: "pt-3136" }, { word: "a", ref: "pt-0045" }, { word: "você", ref: "pt-0004" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }, { word: "posso", ref: "pt-0126" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+  - id: "pt-8790"
+    target: "Tom nunca mencionou que tinha uma namorada."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "nunca", ref: "pt-0162" }, { word: "mencionou", ref: "pt-3148" }, { word: "que", ref: "pt-0032" }, { word: "tinha", ref: "pt-0123" }, { word: "uma", ref: "pt-0009" }, { word: "namorada", ref: "pt-2824" }]
+  - id: "pt-8791"
+    target: "Ele me explicou que não tinha dinheiro."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ele", base: "ele" }, { word: "me", ref: "pt-0047" }, { word: "explicou", ref: "pt-1576" }, { word: "que", ref: "pt-0032" }, { word: "não", ref: "pt-0002" }, { word: "tinha", ref: "pt-0123" }, { word: "dinheiro", ref: "pt-0436" }]
+  - id: "pt-8792"
+    target: "Te avisei que isso poderia acontecer."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Te", ref: "pt-0056" }, { word: "avisei", ref: "pt-3043" }, { word: "que", ref: "pt-0032" }, { word: "isso", ref: "pt-0050" }, { word: "poderia", ref: "pt-0126" }, { word: "acontecer", ref: "pt-0156" }]
+  - id: "pt-8793"
+    target: "Disse que virá."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Disse", ref: "pt-0127" }, { word: "que", ref: "pt-0032" }, { word: "virá", ref: "pt-0139" }]
+  - id: "pt-8794"
+    target: "Eu me pergunto se tudo ficará bem."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "pergunto", ref: "pt-0306" }, { word: "se", base: "se" }, { word: "tudo", ref: "pt-0227" }, { word: "ficará", ref: "pt-0131" }, { word: "bem", ref: "pt-0159" }]
+  - id: "pt-8795"
+    target: "Sugiro que você comece."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sugiro", ref: "pt-2230" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "comece", ref: "pt-0152" }]
+  - id: "pt-8796"
+    target: "Prometo que voltarei."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Prometo", ref: "pt-2831" }, { word: "que", ref: "pt-0032" }, { word: "voltarei", ref: "pt-0308" }]
+  - id: "pt-8797"
+    target: "Meu pai me pediu que abrisse a porta."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }, { word: "me", ref: "pt-0047" }, { word: "pediu", ref: "pt-0305" }, { word: "que", ref: "pt-0032" }, { word: "abrisse", ref: "pt-0328" }, { word: "a", ref: "pt-0045" }, { word: "porta", ref: "pt-0579" }]
+  - id: "pt-8798"
+    target: "Eu concordei que nós deveríamos fazer isso."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "concordei", ref: "pt-1588" }, { word: "que", ref: "pt-0032" }, { word: "nós", ref: "pt-0052" }, { word: "deveríamos", ref: "pt-0132" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+  - id: "pt-8799"
+    target: "Tom me contou que não venceu."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "me", ref: "pt-0047" }, { word: "contou", ref: "pt-0309" }, { word: "que", ref: "pt-0032" }, { word: "não", ref: "pt-0002" }, { word: "venceu", ref: "pt-2793" }]
+  - id: "pt-8800"
+    target: "Eu jurava que era verdade."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "jurava", ref: "pt-2832" }, { word: "que", ref: "pt-0032" }, { word: "era", ref: "pt-2753" }, { word: "verdade", ref: "pt-3199" }]
+  - id: "pt-8801"
+    target: "Tom falou que você era bom."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "falou", ref: "pt-0135" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "era", ref: "pt-2753" }, { word: "bom", ref: "pt-0008" }]
+  - id: "pt-8802"
+    target: "Garanto que isso não acontecerá novamente."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Garanto", ref: "pt-3136" }, { word: "que", ref: "pt-0032" }, { word: "isso", ref: "pt-0050" }, { word: "não", ref: "pt-0002" }, { word: "acontecerá", ref: "pt-0156" }, { word: "novamente", ref: "pt-0198" }]
+  - id: "pt-8803"
+    target: "O Tom mencionou que você gostaria de ir conosco."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", ref: "pt-0044" }, { word: "Tom", base: "Tom" }, { word: "mencionou", ref: "pt-3148" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "gostaria", ref: "pt-0134" }, { word: "de", base: "de" }, { word: "ir", ref: "pt-0125" }, { word: "conosco", base: "conosco" }]
+  - id: "pt-8804"
+    target: "Eu te avisei que isso poderia acontecer."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "avisei", ref: "pt-3043" }, { word: "que", ref: "pt-0032" }, { word: "isso", ref: "pt-0050" }, { word: "poderia", ref: "pt-0126" }, { word: "acontecer", ref: "pt-0156" }]
