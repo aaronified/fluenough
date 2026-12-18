@@ -4,7 +4,7 @@ Status: built 2026-12-18 on branch `decks/fil-c-culture` (to `decks-live`). Rule
 
 ## What was built
 
-72 culture cards (the target) and 34 proverbs.
+72 culture cards (the target) and 28 proverbs (34 built, 6 removed in review because their gloss was an explanation, not a meaning).
 
 | Deck | Cards | Content |
 |---|---|---|
@@ -12,9 +12,9 @@ Status: built 2026-12-18 on branch `decks/fil-c-culture` (to `decks-live`). Rule
 | `fil-culture-2` | 18 | 3 Tagalog folk tales: the deer and the snail, the hunchback and the blindman, the king with horns |
 | `fil-culture-3` | 18 | 2 tales: the seven dwarves, the pet monkey |
 | `fil-culture-4` | 18 | 3 tales of belief and the afterlife: sorcerers, Maria the miser, three souls and Saint Peter |
-| `fil-proverbs-1..2` | 34 (17, 17) | English Wiktionary's Tagalog proverb entries, basis `oral-tradition` |
+| `fil-proverbs-1..2` | 28 (15, 13) | English Wiktionary's Tagalog proverb entries, basis `oral-tradition` |
 
-Ids: culture `fil-12000` to `fil-12071`, proverbs `fil-13000` to `fil-13033`. Creators: 8 added to `decks/creators/fil.yaml`. Genre decks are not path units, so `fil-path.yaml` is unchanged.
+Ids: culture `fil-12000` to `fil-12071`, proverbs `fil-13000` to `fil-13033` (gaps at 13003, 13012, 13021, 13023, 13027, 13029). Creators: 8 added to `decks/creators/fil.yaml`. Genre decks are not path units, so `fil-path.yaml` is unchanged.
 
 ## Sources and rights basis
 
