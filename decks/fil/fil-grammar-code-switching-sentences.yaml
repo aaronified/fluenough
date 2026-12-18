@@ -15,7 +15,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Puwede", ref: "fil-2174" }, { word: "ba", ref: "fil-0044" }, { word: "tayong", ref: "fil-0058" }, { word: "magsalita", ref: "fil-0161" }, { word: "nang", ref: "fil-0225" }, { word: "pribado", ref: "fil-2297" }]
+    bases: [{ word: "Puwede", ref: "fil-2174" }, { word: "ba", ref: "fil-0044" }, { word: "tayong", ref: "fil-0058" }, { word: "magsalita", ref: "fil-0161" }, { word: "nang", base: "nang" }, { word: "pribado", ref: "fil-2297" }]
   - id: "fil-11321"
     target: "Unang beses kong lumangoy sa lawa."
     ipa: "ˈʔunaŋ ˈbeses koŋ lumaˈŋoj sa ˈlawaʔ"
@@ -79,7 +79,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Umulan", ref: "fil-2524" }, { word: "nang", ref: "fil-0225" }, { word: "tatlong", ref: "fil-0119" }, { word: "beses", ref: "fil-1885" }, { word: "sa", base: "sa" }, { word: "biyahe", ref: "fil-0527" }]
+    bases: [{ word: "Umulan", ref: "fil-2524" }, { word: "nang", base: "nang" }, { word: "tatlong", ref: "fil-0119" }, { word: "beses", ref: "fil-1885" }, { word: "sa", base: "sa" }, { word: "biyahe", ref: "fil-0527" }]
   - id: "fil-11329"
     target: "Wala ako ni pera ni kaibigan."
     ipa: "waˈlaʔ ˈa.ko ni ˈpeɾa ni kaʔiˈbiɡan"
@@ -126,7 +126,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "malinis", ref: "fil-0275" }, { word: "ang", base: "ang" }, { word: "tinidor", ref: "fil-0618" }, { word: "na", ref: "fil-0196" }, { word: "ito", ref: "fil-0059" }]
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "malinis", ref: "fil-0275" }, { word: "ang", base: "ang" }, { word: "tinidor", ref: "fil-0618" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]
   - id: "fil-11335"
     target: "Kailangan ko ng malinis na tinidor."
     ipa: "kaʔiˈlaŋan ko naŋ maˈlinis na tiniˈdoɾ"
@@ -134,7 +134,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "ko", ref: "fil-0052" }, { word: "ng", base: "ng" }, { word: "malinis", ref: "fil-0275" }, { word: "na", ref: "fil-0196" }, { word: "tinidor", ref: "fil-0618" }]
+    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "ko", ref: "fil-0052" }, { word: "ng", base: "ng" }, { word: "malinis", ref: "fil-0275" }, { word: "na", base: "na" }, { word: "tinidor", ref: "fil-0618" }]
   - id: "fil-11336"
     target: "Kailangan po ba ninyo ng tinidor?"
     ipa: "kaʔiˈlaŋan ˈpoʔ ba ninˈjo naŋ tiniˈdoɾ"
@@ -182,7 +182,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Kanino", ref: "fil-0041" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "sapatos", ref: "fil-0663" }, { word: "na", ref: "fil-0196" }, { word: "ito", ref: "fil-0059" }]
+    bases: [{ word: "Kanino", ref: "fil-0041" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "sapatos", ref: "fil-0663" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]
   - id: "fil-11342"
     target: "Magbasa ka ng isa pang libro."
     ipa: "maɡbaˈsa ka naŋ ˈi.sa paŋ libˈɾo"
@@ -299,25 +299,25 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "nang", ref: "fil-0225" }, { word: "natitirang", ref: "fil-1507" }, { word: "muwebles", ref: "fil-2864" }, { word: "sa", base: "sa" }, { word: "kuwarto", ref: "fil-0583" }]
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "nang", base: "nang" }, { word: "natitirang", ref: "fil-1507" }, { word: "muwebles", ref: "fil-2864" }, { word: "sa", base: "sa" }, { word: "kuwarto", ref: "fil-0583" }]
   - id: "fil-11357"
     target: "Wala nang natitirang muwebles sa silid."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "nang", ref: "fil-0225" }, { word: "natitirang", ref: "fil-1507" }, { word: "muwebles", ref: "fil-2864" }, { word: "sa", base: "sa" }, { word: "silid", ref: "fil-0643" }]
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "nang", base: "nang" }, { word: "natitirang", ref: "fil-1507" }, { word: "muwebles", ref: "fil-2864" }, { word: "sa", base: "sa" }, { word: "silid", ref: "fil-0643" }]
   - id: "fil-11358"
     target: "Wala nang natirang muwebles sa silid."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "nang", ref: "fil-0225" }, { word: "natirang", ref: "fil-1507" }, { word: "muwebles", ref: "fil-2864" }, { word: "sa", base: "sa" }, { word: "silid", ref: "fil-0643" }]
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "nang", base: "nang" }, { word: "natirang", ref: "fil-1507" }, { word: "muwebles", ref: "fil-2864" }, { word: "sa", base: "sa" }, { word: "silid", ref: "fil-0643" }]
   - id: "fil-11359"
     target: "Wala nang natirang muwebles sa kuwarto."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "nang", ref: "fil-0225" }, { word: "natirang", ref: "fil-1507" }, { word: "muwebles", ref: "fil-2864" }, { word: "sa", base: "sa" }, { word: "kuwarto", ref: "fil-0583" }]
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "nang", base: "nang" }, { word: "natirang", ref: "fil-1507" }, { word: "muwebles", ref: "fil-2864" }, { word: "sa", base: "sa" }, { word: "kuwarto", ref: "fil-0583" }]
