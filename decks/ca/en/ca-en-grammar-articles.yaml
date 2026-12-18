@@ -1,0 +1,26 @@
+schema: 1
+id: "ca-en-grammar-articles"
+kind: "layer"
+core: "ca-grammar-articles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Articles and determiners"
+description: "The definite and indefinite articles and the demonstrative and possessive determiners in the four forms Catalan gives them: masculine and feminine, singular and plural. Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Not yet checked by a Catalan speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Articles and determiners"
+  slot_name: "form"
+  slots:
+    "masculine singular": "masculine singular"
+    "feminine singular": "feminine singular"
+    "masculine plural": "masculine plural"
+    "feminine plural": "feminine plural"
+  entries:
+    "el": "el: definite article (the)."
+    "un": "un: indefinite article (a, an)."
+    "aquest": "aquest: this."
+    "aquell": "aquell: that."
+    "meu": "meu: my, mine."
+    "teu": "teu: your, yours (informal singular)."
+    "seu": "seu: his, her, its, your (formal)."
+  notes: "Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Catalan grammar (revision 1385864134), section Articles: \"Catalan has two types of article, definite and indefinite. They are declined for gender and number, and must agree with the noun they qualify. As with other Romance languages, Catalan articles are subject to complex elision and contraction processes.\" Section Definite: \"The masculine singular form is el. The initial vowel is elided before a vowel or h, yielding to l'.\" \"The feminine singular form is la. The final vowel is elided before a vowel or h, yielding l'.\" \"The feminine plural form is les.\" Section Indefinite: \"Indefinite articles are not elided nor contracted.\""

@@ -1,0 +1,34 @@
+schema: 1
+id: "ca-en-grammar-conditional-clauses"
+kind: "layer"
+core: "ca-grammar-conditional-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Conditional clauses with si"
+description: "Real Catalan sentences with a si (if) clause, before or after the main clause, split into the si clause and the main clause."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Conditional clauses with si"
+  slot_name: "part"
+  slots:
+    "si-clause": "the clause with si (if)"
+    "main clause": "the main clause (the result)"
+  entries:
+    "t9733690": "\"If you don't eat, you'll die.\" (Tatoeba sentence 9733690 by mialiesperantistas, translation 731366 by Eldad, CC BY 2.0 FR)."
+    "t14117402": "\"God willing, everything will be all right.\" (Tatoeba sentence 14117402 by Nimlise, translation 8200552 by josivangoncalves, CC BY 2.0 FR)."
+    "t8287498": "\"If need be, I'll go with you.\" (Tatoeba sentence 8287498 by Deskais, translation 5137187 by Joseph, CC BY 2.0 FR)."
+    "t13856964": "\"If they leave, they'll never be able to come back.\" (Tatoeba sentence 13856964 by carlosalberto, translation 13856962 by carlosalberto, CC BY 2.0 FR)."
+    "t467612": "\"Start now, and you will get there in time.\" (Tatoeba sentence 467612 by ynnck, translation 242134 (no author listed), CC BY 2.0 FR)."
+    "t8881468": "\"I'd like to go with you if you don't mind.\" (Tatoeba sentence 8881468 by mialiesperantistas, translation 1936461 by CK, CC BY 2.0 FR)."
+    "t1772133": "\"If you don't want to be alone, I can keep you company.\" (Tatoeba sentence 1772133 by guillembelmar, translation 2799525 by Cainntear, CC BY 2.0 FR)."
+    "t2731426": "\"If you prick us, do we not bleed?\" (Tatoeba sentence 2731426 by gonsalet, translation 2731128 by Adelpa, CC BY 2.0 FR)."
+    "t5161917": "\"If it's like that, then there's no problem, right?\" (Tatoeba sentence 5161917 by kballol, translation 9777938 by helloroto, CC BY 2.0 FR)."
+    "t1519028": "\"If only I knew, I would tell you all that I knew.\" (Tatoeba sentence 1519028 by calogero, translation 276988 by CM, CC BY 2.0 FR)."
+    "t9722588": "\"If planes are dangerous, then cars are even more so.\" (Tatoeba sentence 9722588 by mialiesperantistas, translation 9772423 by helloroto, CC BY 2.0 FR)."
+    "t12989800": "\"If someone is not envied, they don't have enviable qualities.\" (Tatoeba sentence 12989800 by carlosalberto, translation 12989791 by carlosalberto, CC BY 2.0 FR)."
+    "t1405514": "\"Contact her if you have any questions.\" (Tatoeba sentence 1405514 by joanvecord, translation 1110245 by Scott, CC BY 2.0 FR)."
+    "t1532352": "\"You can use my car if you like.\" (Tatoeba sentence 1532352 by calogero, translation 550928 by darinmex, CC BY 2.0 FR)."
+    "t12502584": "\"I'll be close by if you need me.\" (Tatoeba sentence 12502584 by Both6546, translation 3722617 by CM, CC BY 2.0 FR)."
+    "t12499564": "\"I'd do that if you asked me to.\" (Tatoeba sentence 12499564 by Both6546, translation 6350390 by CK, CC BY 2.0 FR)."
+    "t12499566": "\"I'd do that if I had more time.\" (Tatoeba sentence 12499566 by Both6546, translation 6350393 by CK, CC BY 2.0 FR)."
+  notes: "Rule text below is from English Wikipedia. Each sentence is a real Catalan sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-18), cut into its parts (the punctuation next to a cut may be left out of a cell) and not otherwise changed; its English is Tatoeba's translation. Cells left empty are not drilled. Not yet checked by a Catalan speaker: please report any mistake."

@@ -1,0 +1,45 @@
+schema: 1
+id: "ca-eating-out-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-8420"
+    target: "Val la pena tenir-ho en compte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12501671 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12501671)" }
+    bases: [{ word: "Val", ref: "ca-1553" }, { word: "la", ref: "ca-0041" }, { word: "pena", ref: "ca-1894" }, { word: "ho", ref: "ca-0041" }]
+  - id: "ca-8421"
+    target: "Tingui en compte l'opinió pública."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1772208 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1772208)" }
+    bases: [{ word: "Tingui", ref: "ca-0151" }, { word: "l'opinió", base: "opinió" }, { word: "pública", ref: "ca-1796" }]
+  - id: "ca-8422"
+    target: "Prefereixo fer-lo pel meu compte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #875483 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/875483)" }
+    bases: [{ word: "Prefereixo", ref: "ca-0403" }, { word: "lo", base: "lo" }, { word: "pel", ref: "ca-0344" }]
+  - id: "ca-8423"
+    target: "Tinc molts diners al meu compte d'estalvi."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #879421 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/879421)" }
+    bases: [{ word: "Tinc", ref: "ca-0151" }, { word: "molts", ref: "ca-0194" }, { word: "al", ref: "ca-0339" }, { word: "d'estalvi", base: "estalvi" }]
+  - id: "ca-8424"
+    target: "En comptes d'anar jo mateix, he enviat un missatger."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #859482 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/859482)" }
+    bases: [{ word: "comptes", ref: "ca-1236" }, { word: "d'anar", ref: "ca-0154" }, { word: "he", ref: "ca-0152" }, { word: "enviat", ref: "ca-0376" }, { word: "missatger", base: "missatger" }]
+  - id: "ca-8425"
+    target: "El secret de la longevitat és triar amb compte els pares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3805161 by jaumeortola, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3805161)" }
+    bases: [{ word: "El", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "longevitat", base: "longevitat" }, { word: "és", ref: "ca-0149" }, { word: "els", ref: "ca-0041" }]

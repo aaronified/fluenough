@@ -1,0 +1,62 @@
+# Catalan grammar topic compound-tenses. Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR).
+schema: 1
+id: "ca-grammar-compound-tenses"
+part: "core"
+kind: "grammar"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR)."
+pattern:
+  slots: ["jo", "tu", "ell/ella/vostè", "nosaltres", "vosaltres", "ells/elles/vostès"]
+  entries:
+    - lemma: "haver (present)"
+      key: "haver-present"
+      ipa: "əˈβɛ"
+      forms:
+        "jo": ["he", "hec", "hac"]
+        "tu": ["has", "heus", "haus"]
+        "ell/ella/vostè": ["ha", "heu", "hau"]
+        "nosaltres": ["hem", "havem"]
+        "vosaltres": ["heu", "haveu"]
+        "ells/elles/vostès": ["han", "heuen", "hauen"]
+    - lemma: "haver (imperfect)"
+      key: "haver-imperfect"
+      ipa: "əˈβɛ"
+      forms:
+        "jo": "havia"
+        "tu": "havies"
+        "ell/ella/vostè": "havia"
+        "nosaltres": "havíem"
+        "vosaltres": "havíeu"
+        "ells/elles/vostès": "havien"
+    - lemma: "haver (future)"
+      key: "haver-future"
+      ipa: "əˈβɛ"
+      forms:
+        "jo": "hauré"
+        "tu": "hauràs"
+        "ell/ella/vostè": "haurà"
+        "nosaltres": "haurem"
+        "vosaltres": "haureu"
+        "ells/elles/vostès": "hauran"
+    - lemma: "haver (conditional)"
+      key: "haver-conditional"
+      ipa: "əˈβɛ"
+      forms:
+        "jo": ["hauria", "haguera"]
+        "tu": ["hauries", "hagueres"]
+        "ell/ella/vostè": ["hauria", "haguera"]
+        "nosaltres": ["hauríem", "haguérem"]
+        "vosaltres": ["hauríeu", "haguéreu"]
+        "ells/elles/vostès": ["haurien", "hagueren"]
+    - lemma: "haver (present subjunctive)"
+      key: "haver-present-subjunctive"
+      ipa: "əˈβɛ"
+      forms:
+        "jo": ["hagi", "hegui"]
+        "tu": ["hagis", "heguis"]
+        "ell/ella/vostè": ["hagi", "hegui"]
+        "nosaltres": ["hàgim", "haguem"]
+        "vosaltres": ["hàgiu", "hagueu"]
+        "ells/elles/vostès": ["hagin", "heguin"]

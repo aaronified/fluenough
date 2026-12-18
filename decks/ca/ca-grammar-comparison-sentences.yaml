@@ -1,0 +1,87 @@
+# Catalan sentences for the topic comparison: Tatoeba cat-eng pairs, each word resolved to a course card or a Wiktionary lemma.
+schema: 1
+id: "ca-grammar-comparison-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "ca-2240"
+    target: "T'estimo més que ell."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "T'estimo", ref: "ca-0378" }, { word: "més", ref: "ca-0196" }, { word: "que", base: "que" }, { word: "ell", ref: "ca-0041" }]
+  - id: "ca-2241"
+    target: "Ets més alt que jo."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ets", ref: "ca-0149" }, { word: "més", ref: "ca-0196" }, { word: "alt", ref: "ca-0268" }, { word: "que", base: "que" }, { word: "jo", ref: "ca-0003" }]
+  - id: "ca-2242"
+    target: "Aquí no veig ningú més que tu."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Aquí", ref: "ca-0200" }, { word: "no", ref: "ca-0002" }, { word: "veig", ref: "ca-0160" }, { word: "ningú", ref: "ca-0062" }, { word: "més", ref: "ca-0196" }, { word: "que", base: "que" }, { word: "tu", ref: "ca-0004" }]
+  - id: "ca-2243"
+    target: "És més barat del que em vaig pensar."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "És", ref: "ca-0149" }, { word: "més", ref: "ca-0196" }, { word: "barat", ref: "ca-0306" }, { word: "del", ref: "ca-0340" }, { word: "que", base: "que" }, { word: "em", ref: "ca-0048" }, { word: "vaig", ref: "ca-0154" }, { word: "pensar", ref: "ca-0176" }]
+  - id: "ca-2244"
+    target: "Avui t'estimo més que ahir, però menys que demà."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Avui", ref: "ca-0210" }, { word: "t'estimo", ref: "ca-0378" }, { word: "més", ref: "ca-0196" }, { word: "que", base: "que" }, { word: "ahir", ref: "ca-0212" }, { word: "però", ref: "ca-0007" }, { word: "menys", ref: "ca-0197" }, { word: "demà", ref: "ca-0211" }]
+  - id: "ca-2245"
+    target: "Més val tard que mai."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Més", ref: "ca-0196" }, { word: "val", base: "val" }, { word: "tard", ref: "ca-0214" }, { word: "que", base: "que" }, { word: "mai", ref: "ca-0207" }]
+  - id: "ca-2246"
+    target: "Ho necessito tan aviat com sigui possible."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ho", base: "ho" }, { word: "necessito", ref: "ca-0185" }, { word: "tan", ref: "ca-0219" }, { word: "aviat", ref: "ca-0213" }, { word: "com", ref: "ca-0036" }, { word: "sigui", ref: "ca-0149" }, { word: "possible", base: "possible" }]
+  - id: "ca-2247"
+    target: "Hui no fa tan bon oratge com ahir."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hui", ref: "ca-0210" }, { word: "no", ref: "ca-0002" }, { word: "fa", ref: "ca-0153" }, { word: "tan", ref: "ca-0219" }, { word: "bon", base: "bon" }, { word: "oratge", base: "oratge" }, { word: "com", ref: "ca-0036" }, { word: "ahir", ref: "ca-0212" }]
+  - id: "ca-2248"
+    target: "És fins i tot pitjor del que es veu."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "És", ref: "ca-0149" }, { word: "fins", ref: "ca-0349" }, { word: "i", ref: "ca-0005" }, { word: "tot", ref: "ca-0239" }, { word: "pitjor", base: "pitjor" }, { word: "del", ref: "ca-0340" }, { word: "que", base: "que" }, { word: "es", base: "es" }, { word: "veu", ref: "ca-0160" }]
+  - id: "ca-2249"
+    target: "Ens vam perdre i, encara pitjor, ens va enxampar un xàfec."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ens", ref: "ca-0341" }, { word: "vam", ref: "ca-0154" }, { word: "perdre", ref: "ca-0402" }, { word: "i", ref: "ca-0005" }, { word: "encara", ref: "ca-0209" }, { word: "pitjor", base: "pitjor" }, { word: "va", ref: "ca-0154" }, { word: "enxampar", base: "enxampar" }, { word: "un", ref: "ca-0009" }, { word: "xàfec", ref: "ca-1046" }]
+  - id: "ca-2251"
+    target: "El músic és tan popular a l'estranger com al Japó."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "El", base: "el" }, { word: "músic", ref: "ca-0430" }, { word: "és", ref: "ca-0149" }, { word: "tan", ref: "ca-0219" }, { word: "popular", base: "popular" }, { word: "a", ref: "ca-0339" }, { word: "l'estranger", base: "estranger" }, { word: "com", ref: "ca-0036" }, { word: "al", ref: "ca-0339" }, { word: "Japó", base: "japó" }]
