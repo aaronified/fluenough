@@ -1345,6 +1345,20 @@ MEANING_ALL_REQUIRED = frozenset({
     "zh-0282",   # "I am a student. Are you a teacher?": the target says both
     "zh-0331",   # "We are eating a meal. Are you going home?": both
     "zh-0333",   # "The child finishes school. Shall we wait?": both
+    "vi-12001",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12003",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12004",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12005",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12020",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12023",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12031",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12032",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12036",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12037",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12038",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12053",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-12069",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "vi-11827",   # Tatoeba pair: both sentences belong to the translation
 })
 _MEANING_BRACKETS = re.compile(r"\([^)]*\)|\[[^\]]*\]")
 # Abbreviations whose full stop is not a sentence end.
