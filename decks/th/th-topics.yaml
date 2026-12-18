@@ -1,0 +1,128 @@
+schema: 1
+kind: "topics"
+id: "th-topics"
+language: "th"
+license: "CC-BY-SA-4.0"
+topics:
+  - id: "th-tones"
+    name: { "en": "The five tones" }
+    summary:
+      en: "Thai has five tones: mid, low, falling, high and rising. The full set exists only in syllables that end in a long vowel or a sonorant."
+    kind: "grammar"
+    level: "A1"
+    decks: ["th-grammar-tones", "th-grammar-tone-rules"]
+  - id: "th-consonant-classes"
+    name: { "en": "Consonant classes" }
+    summary:
+      en: "The 44 Thai consonant letters are divided into mid, high and low class, and the class of the first consonant of a syllable helps decide its tone."
+    kind: "script"
+    level: "A1"
+    decks: ["th-grammar-consonant-classes", "th-script-consonants"]
+  - id: "th-vowels"
+    name: { "en": "Vowels, short and long" }
+    summary:
+      en: "Thai vowel symbols are written around the consonant, and each vowel quality comes in a long and a short form that make different words."
+    kind: "script"
+    level: "A1"
+    decks: ["th-script-vowels", "th-grammar-vowel-length"]
+  - id: "th-aspiration"
+    name: { "en": "Aspirated and unaspirated sounds" }
+    summary:
+      en: "Thai tells apart unaspirated, aspirated and voiced sounds at the start of a syllable, which English does not do for p, t and k."
+    kind: "grammar"
+    level: "A1"
+    decks: ["th-grammar-sound-differences"]
+  - id: "th-classifiers"
+    name: { "en": "Classifiers" }
+    summary:
+      en: "A classifier is almost always used with a number or a demonstrative in Thai: noun, number, classifier."
+    kind: "grammar"
+    level: "A2"
+    decks: ["th-grammar-classifiers", "th-grammar-classifiers-sentences"]
+  - id: "th-polite-particles"
+    name: { "en": "Polite particles" }
+    summary:
+      en: "Sentence-final particles such as ครับ (kráp) and ค่ะ (kâ) show respect and soften a sentence; the choice depends on the speaker."
+    kind: "register"
+    level: "A1"
+    decks: ["th-grammar-polite-particles", "th-grammar-polite-particles-sentences"]
+  - id: "th-register-pronouns"
+    name: { "en": "Pronouns and register" }
+    summary:
+      en: "Thai pronouns are ranked by gender, age, politeness and status, and Central Thai has several registers for different social contexts."
+    kind: "register"
+    level: "B1"
+    decks: ["th-grammar-register", "th-grammar-register-sentences"]
+  - id: "th-negation"
+    name: { "en": "Saying no" }
+    summary: { "en": "Negation is shown by putting ไม่ (mâi) before the verb; verbs do not change." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["th-grammar-negation", "th-grammar-negation-sentences"]
+  - id: "th-questions"
+    name: { "en": "Asking questions" }
+    summary:
+      en: "Yes-or-no questions end in a particle; question words such as who, what, where and why stay where the answer would be."
+    kind: "grammar"
+    level: "A1"
+    decks: ["th-grammar-question-forms", "th-grammar-question-forms-sentences"]
+  - id: "th-time-aspect"
+    name: { "en": "Time and aspect markers" }
+    summary:
+      en: "Thai verbs do not change for tense; words such as กำลัง (gam-lang), แล้ว (lɛ́ɛo) and จะ (jà) show when or how an action happens, and are often left out."
+    kind: "grammar"
+    level: "A2"
+    decks: ["th-grammar-aspect-markers", "th-grammar-aspect-markers-sentences"]
+  - id: "th-comparison"
+    name: { "en": "Comparing things" }
+    summary:
+      en: "A comparison is made with กว่า (gwàa) after the adjective, and the superlative with ที่สุด (tîi-sùt)."
+    kind: "grammar"
+    level: "A2"
+    decks: ["th-grammar-comparison", "th-grammar-comparison-sentences"]
+  - id: "th-commands"
+    name: { "en": "Commands and requests" }
+    summary:
+      en: "Commands and polite requests are made with extra words such as อย่า (yàa), กรุณา (gà-rú-naa) and โปรด (bpròot), since the verb does not change."
+    kind: "grammar"
+    level: "A2"
+    decks: ["th-grammar-imperative", "th-grammar-imperative-sentences"]
+  - id: "th-clauses"
+    name: { "en": "Joining clauses" }
+    summary:
+      en: "Clauses are joined with linking words such as ที่ (tîi), ถ้า (tâa), เพราะ (prɔ́) and แต่ (dtɛ̀ɛ), and the verb does not change."
+    kind: "grammar"
+    level: "B1"
+    decks: ["th-grammar-subordinate-clauses", "th-grammar-subordinate-clauses-sentences"]
+  - id: "th-passive"
+    name: { "en": "The passive" }
+    summary:
+      en: "The passive is shown with a word placed before the verb: โดน (doon) makes the adversative passive, for something unwelcome that happens to the subject, and ได้รับ (dâi-ráp) means to get or receive."
+    kind: "grammar"
+    level: "B1"
+    decks: ["th-grammar-passive", "th-grammar-passive-sentences"]
+  - id: "th-reported-speech"
+    name: { "en": "Reported speech" }
+    summary:
+      en: "What someone said or thought follows the verb of saying or thinking and the word ว่า (wâa)."
+    kind: "grammar"
+    level: "B1"
+    decks: ["th-grammar-reported-speech", "th-grammar-reported-speech-sentences"]
+  - id: "th-word-order"
+    name: { "en": "Word order" }
+    summary: { "en": "Thai word order is subject, verb, object; adjectives and demonstratives follow the noun." }
+    kind: "grammar"
+    level: "A1"
+    decks: ["th-grammar-word-order", "th-grammar-word-order-sentences"]
+  - id: "th-travel-and-shopping"
+    name: { "en": "Travel, shops and food" }
+    summary: { "en": "The everyday moments of taxi, shopping, eating out, directions, trains and buses." }
+    kind: "other"
+    level: "A1"
+    situations: ["taxi", "shops", "eat", "traffic", "rail"]
+  - id: "th-proverbs"
+    name: { "en": "Proverbs" }
+    summary: { "en": "Thai sayings, with the meaning English Wiktionary gives each." }
+    kind: "other"
+    level: "B1"
+    decks: ["th-proverbs-1"]
