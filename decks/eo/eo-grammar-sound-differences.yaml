@@ -1,0 +1,122 @@
+# Sources read: 14 entries; glosses, IPA and etymology parts from English Wiktionary (kaikki.org dump of 2026-10-30); example sentences from Tatoeba (epo-eng pairs, downloaded 2026-12-18); rule text from English Wikipedia.
+schema: 1
+id: "eo-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Esperanto grammar, vocabulary, phonology and orthography) and glosses, IPA and etymology from English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, or from Wiktionary entries."
+pattern:
+  slots: ["letter", "word", "x_system"]
+  entries:
+    - lemma: "aĉeti"
+      key: "aceti"
+      ipa: "aˈt͡ʃeti"
+      forms:
+        "letter": "ĉ"
+        "word": "aĉeti"
+        "x_system": "acxeti"
+    - lemma: "ĉiam"
+      key: "ciam"
+      ipa: "ˈt͡ʃiam"
+      forms:
+        "letter": "ĉ"
+        "word": "ĉiam"
+        "x_system": "cxiam"
+    - lemma: "manĝi"
+      key: "mangi"
+      ipa: "ˈmand͡ʒi"
+      forms:
+        "letter": "ĝ"
+        "word": "manĝi"
+        "x_system": "mangxi"
+    - lemma: "loĝi"
+      key: "logi"
+      ipa: "ˈlod͡ʒi"
+      forms:
+        "letter": "ĝ"
+        "word": "loĝi"
+        "x_system": "logxi"
+    - lemma: "ĵus"
+      key: "jus"
+      ipa: "ʒus"
+      forms:
+        "letter": "ĵ"
+        "word": "ĵus"
+        "x_system": "jxus"
+    - lemma: "manĝaĵo"
+      key: "mangajo"
+      ipa: "manˈd͡ʒaʒo"
+      forms:
+        "letter": "ĵ"
+        "word": "manĝaĵo"
+        "x_system": "mangxajxo"
+    - lemma: "ŝati"
+      key: "sati"
+      ipa: "ˈʃati"
+      forms:
+        "letter": "ŝ"
+        "word": "ŝati"
+        "x_system": "sxati"
+    - lemma: "ŝajni"
+      key: "sajni"
+      ipa: "ˈʃai̯ni"
+      forms:
+        "letter": "ŝ"
+        "word": "ŝajni"
+        "x_system": "sxajni"
+    - lemma: "ankoraŭ"
+      key: "ankorau"
+      ipa: "anˈkorau̯"
+      forms:
+        "letter": "ŭ"
+        "word": "ankoraŭ"
+        "x_system": "ankoraux"
+    - lemma: "hodiaŭ"
+      key: "hodiau"
+      ipa: "hoˈdiau̯"
+      forms:
+        "letter": "ŭ"
+        "word": "hodiaŭ"
+        "x_system": "hodiaux"
+    - lemma: "scii"
+      key: "scii"
+      ipa: "ˈst͡sii"
+      forms:
+        "letter": "c"
+        "word": "scii"
+        "x_system": null
+      ipas:
+        "letter": "t͡s"
+        "word": "ˈst͡sii"
+    - lemma: "franca"
+      key: "franca"
+      ipa: "ˈfrant͡sa"
+      forms:
+        "letter": "c"
+        "word": "franca"
+        "x_system": null
+      ipas:
+        "letter": "t͡s"
+        "word": "ˈfrant͡sa"
+    - lemma: "plej"
+      key: "plej"
+      ipa: "plei̯"
+      forms:
+        "letter": "j"
+        "word": "plej"
+        "x_system": null
+      ipas:
+        "letter": "j"
+        "word": "plei̯"
+    - lemma: "jam"
+      key: "jam"
+      ipa: "jam"
+      forms:
+        "letter": "j"
+        "word": "jam"
+        "x_system": null
+      ipas:
+        "letter": "j"
+        "word": "jam"

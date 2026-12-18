@@ -1,0 +1,119 @@
+# Sources read: Tatoeba Esperanto sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word resolved to a course card or to a Wiktionary lemma.
+schema: 1
+id: "eo-grammar-suffix-estr-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "eo-12216"
+    target: "Mi estas lernejestro."
+    ipa: "mi ˈestas lerneˈjestro"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estas", ref: "eo-0126" }, { word: "lernejestro", ref: "eo-0432" }]
+  - id: "eo-12217"
+    target: "Pardonu, sed mi ne volas esti imperiestro."
+    ipa: "parˈdonu sed mi ne ˈvolas ˈesti imperiˈestro"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pardonu", ref: "eo-0393" }, { word: "sed", ref: "eo-0174" }, { word: "mi", ref: "eo-0003" }, { word: "ne", ref: "eo-0002" }, { word: "volas", ref: "eo-0149" }, { word: "esti", ref: "eo-0126" }, { word: "imperiestro", base: "imperiestro" }]
+  - id: "eo-12218"
+    target: "Kial ni elektu lin kiel urbestron?"
+    ipa: "ˈkial ni eˈlektu lin ˈkiel urˈbestron"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kial", ref: "eo-0220" }, { word: "ni", ref: "eo-0048" }, { word: "elektu", ref: "eo-0166" }, { word: "lin", ref: "eo-0032" }, { word: "kiel", ref: "eo-0171" }, { word: "urbestron", base: "urbestro" }]
+  - id: "eo-12219"
+    target: "Li devas esti la lernejestro."
+    ipa: "li ˈdevas ˈesti la lerneˈjestro"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Li", ref: "eo-0032" }, { word: "devas", ref: "eo-0132" }, { word: "esti", ref: "eo-0126" }, { word: "la", base: "la" }, { word: "lernejestro", ref: "eo-0432" }]
+  - id: "eo-12220"
+    target: "Ni elektis lin kiel urbestron."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ni", ref: "eo-0048" }, { word: "elektis", ref: "eo-0166" }, { word: "lin", ref: "eo-0032" }, { word: "kiel", ref: "eo-0171" }, { word: "urbestron", base: "urbestro" }]
+  - id: "eo-12221"
+    target: "Aŭ imperiestro, aŭ nenio."
+    ipa: "au̯ imperiˈestro au̯ neˈnio"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Aŭ", ref: "eo-0175" }, { word: "imperiestro", base: "imperiestro" }, { word: "nenio", ref: "eo-0055" }]
+  - id: "eo-12222"
+    target: "Li estas policestro."
+    ipa: "li ˈestas poliˈt͡sestro"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Li", ref: "eo-0032" }, { word: "estas", ref: "eo-0126" }, { word: "policestro", base: "policestro" }]
+  - id: "eo-12223"
+    target: "Li iĝis policestro."
+    ipa: "li ˈid͡ʒis poliˈt͡sestro"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Li", ref: "eo-0032" }, { word: "iĝis", ref: "eo-1549" }, { word: "policestro", base: "policestro" }]
+  - id: "eo-12224"
+    target: "Mi estas pli alta ol via ŝtatestro."
+    ipa: "mi ˈestas pli ˈalta ol ˈvia ʃtaˈtestro"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estas", ref: "eo-0126" }, { word: "pli", ref: "eo-0173" }, { word: "alta", ref: "eo-0243" }, { word: "ol", ref: "eo-0181" }, { word: "via", base: "via" }, { word: "ŝtatestro", base: "ŝtatestro" }]
+  - id: "eo-12225"
+    target: "Kie estas la ŝipestro?"
+    ipa: "ˈkie ˈestas la ʃiˈpestro"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kie", ref: "eo-0186" }, { word: "estas", ref: "eo-0126" }, { word: "la", base: "la" }, { word: "ŝipestro", base: "ŝipestro" }]
+  - id: "eo-12226"
+    target: "Li estas la domestro."
+    ipa: "li ˈestas la doˈmestro"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Li", ref: "eo-0032" }, { word: "estas", ref: "eo-0126" }, { word: "la", base: "la" }, { word: "domestro", base: "domestro" }]
+  - id: "eo-12227"
+    target: "Kie estas via ŝipestro?"
+    ipa: "ˈkie ˈestas ˈvia ʃiˈpestro"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kie", ref: "eo-0186" }, { word: "estas", ref: "eo-0126" }, { word: "via", base: "via" }, { word: "ŝipestro", base: "ŝipestro" }]
+  - id: "eo-12228"
+    target: "Ĉu vi iam disputis kun via laborestro?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "vi", ref: "eo-0004" }, { word: "iam", ref: "eo-0206" }, { word: "disputis", base: "disputi" }, { word: "kun", ref: "eo-0308" }, { word: "via", base: "via" }, { word: "laborestro", base: "laborestro" }]
+  - id: "eo-12229"
+    target: "La guberniestro deklaris krizostaton."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "La", base: "la" }, { word: "guberniestro", base: "guberniestro" }, { word: "deklaris", ref: "eo-0640" }, { word: "krizostaton", base: "krizostato" }]

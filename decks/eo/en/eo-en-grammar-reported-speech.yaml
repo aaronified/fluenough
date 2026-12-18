@@ -1,0 +1,23 @@
+schema: 1
+id: "eo-en-grammar-reported-speech"
+kind: "layer"
+core: "eo-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech"
+description: "6 entries for this topic, each with its Wiktionary gloss, IPA where Wiktionary gives one, and an example sentence with its English translation where one fits. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by an Esperanto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reported speech"
+  slot_name: "pattern"
+  slots:
+    "marker": "a verb of saying and its ke-clause"
+    "example": "a whole sentence that uses it"
+  entries:
+    "diras-ke-li": "diras, ke li: He is said to have been a good teacher. (diri: to say, tell)"
+    "kredas-ke-tiaj": "kredas, ke tiaj: I don't believe such things exist. (kredi: to believe)"
+    "audas-ke-vi": "aŭdas, ke vi: I hear that you're not well. (aŭdi: to hear (perceive sound))"
+    "sciigu-nin-ke-vi": "sciigu nin, ke vi: You should've let us know you were coming. (sciigi: to inform, let know)"
+    "asertos-ke-mi": "asertos, ke mi: I will attest that I did not hear that. (aserti: to assert)"
+    "respondis-ke-li": "respondis, ke li: He answered that he knew no French. (respondi: to reply, answer, respond)"
+  notes: "English Wikipedia, Esperanto grammar, section Tense: In indirect speech, Esperanto tense is relative. This differs from English absolute tense, where the tense is past, present, or future of the moment of speaking: In Esperanto, the tense of a subordinate verb is instead anterior or posterior to the time of the main verb. For example, \"John said that he would go\" is in Esperanto Johano diris, ke li iros (lit., \"John said that he will go\"); this does not mean that he will go at some point in the future from now (as \"John said that he will go\" means in English), but that at the time he said this, his going was still in the future. Wiktionary glosses are quoted from its Esperanto entries (kaikki.org dump of 2026-10-30), and IPA is Wiktionary's own. Example sentences: diras-ke-li: Tatoeba sentence #553230 by Ignatius881, translation #293226, CC BY 2.0 FR; kredas-ke-tiaj: Tatoeba sentence #609197 by Leono, translation #41437, CC BY 2.0 FR; audas-ke-vi: Tatoeba sentence #748532 by Dejo, translation #748535, CC BY 2.0 FR; sciigu-nin-ke-vi: Tatoeba sentence #3102764 by Pfirsichbaeumchen, translation #2720112, CC BY 2.0 FR; asertos-ke-mi: Tatoeba sentence #3693851 by al_ex_an_der, translation #3694556, CC BY 2.0 FR; respondis-ke-li: Tatoeba sentence #1643710 by al_ex_an_der, translation #292617, CC BY 2.0 FR. Not checked by a native speaker."

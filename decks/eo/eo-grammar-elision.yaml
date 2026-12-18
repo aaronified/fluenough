@@ -1,0 +1,81 @@
+# Sources read: 9 entries; glosses, IPA and etymology parts from English Wiktionary (kaikki.org dump of 2026-10-30); example sentences from Tatoeba (epo-eng pairs, downloaded 2026-12-18); rule text from English Wikipedia.
+schema: 1
+id: "eo-grammar-elision"
+part: "core"
+kind: "grammar"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Esperanto grammar, vocabulary, phonology and orthography) and glosses, IPA and etymology from English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, or from Wiktionary entries."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "l'"
+      key: "l"
+      ipa: "l"
+      forms:
+        "marker": "l'"
+        "example": "Ne falas frukto malproksime de l' arbo."
+      ipas:
+        "marker": "l"
+        "example": "ne ˈfalas ˈfrukto malprokˈsime de l ˈarbo"
+    - lemma: "de l'"
+      key: "del"
+      ipa: "del"
+      forms:
+        "marker": "de l'"
+        "example": "Putrado de fiŝo komenciĝas de l' kapo."
+    - lemma: "ĉe l'"
+      key: "cel"
+      ipa: "t͡ʃel"
+      forms:
+        "marker": "ĉe l'"
+        "example": "Mi kaptis lin ĉe l' freŝa far'."
+      ipas:
+        "marker": "t͡ʃel"
+        "example": "mi ˈkaptis lin t͡ʃe l ˈfreʃa far"
+    - lemma: "tra l'"
+      key: "tral"
+      ipa: "tral"
+      forms:
+        "marker": "tra l'"
+        "example": null
+      ipas:
+        "marker": "tral"
+    - lemma: "je l'"
+      key: "jel"
+      ipa: "jel"
+      forms:
+        "marker": "je l'"
+        "example": null
+      ipas:
+        "marker": "jel"
+    - lemma: "pri l'"
+      key: "pril"
+      ipa: "pril"
+      forms:
+        "marker": "pri l'"
+        "example": null
+      ipas:
+        "marker": "pril"
+    - lemma: "pro l'"
+      key: "prol"
+      ipa: "prol"
+      forms:
+        "marker": "pro l'"
+        "example": "Arto pro l' arto."
+      ipas:
+        "marker": "prol"
+        "example": "ˈarto pro l ˈarto"
+    - lemma: "un'"
+      key: "un"
+      ipa: "un"
+      forms:
+        "marker": "un'"
+        "example": "Al farun' malbonspeca ne helpos la spico."
+    - lemma: "dank' al"
+      key: "dankal"
+      ipa: "dank al"
+      forms:
+        "marker": "dank' al"
+        "example": "Ni ricevis ĝin dank' al ŝi."

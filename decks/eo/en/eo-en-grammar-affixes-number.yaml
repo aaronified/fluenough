@@ -1,0 +1,36 @@
+schema: 1
+id: "eo-en-grammar-affixes-number"
+kind: "layer"
+core: "eo-grammar-affixes-number"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Number affixes -obl-, -on-, -op-"
+description: "18 entries for this topic, each with its Wiktionary gloss, IPA where Wiktionary gives one, and an example sentence with its English translation where one fits. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by an Esperanto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Number affixes -obl-, -on-, -op-"
+  slot_name: "word"
+  slots:
+    "affix": "the affix"
+    "base": "the number"
+    "word": "the new word"
+  entries:
+    "duobla": "duobla: double; twofold; multiplied by two. From du (two (2)) + -obla (-fold)."
+    "triobla": "triobla: triple; multiplied by three. From tri (three (3)) + -obla (-fold)."
+    "dekobla": "dekobla: decuple; multiplied by ten. From dek (ten (10)) + -obla (-fold)."
+    "kvarobla": "kvarobla: quadruple; multiplied by four. From kvar (four (4)) + -obla (-fold)."
+    "kvinobla": "kvinobla: quintuple; multiplied by five. From kvin (five) + -obla (-fold)."
+    "nauobla": "naŭobla: nonuple; multiplied by nine. From naŭ (nine (9)) + -obla (-fold)."
+    "duono": "duono: half. From du (two (2)) + -ono (Marks fractions.)."
+    "kvarono": "kvarono: quarter (one of four equal parts), fourth. From kvar (four (4)) + -ono (Marks fractions.)."
+    "dekono": "dekono: a tenth (1/10). From dek (ten (10)) + -ono (Marks fractions.)."
+    "centono": "centono: a hundredth. From cent (hundred) + -ono (Marks fractions.)."
+    "duona": "duona: half of. From du (two (2)) + -ona (Marks fractions.)."
+    "triono": "triono: a third (⅓). From tri (three (3)) + -ono (Marks fractions.)."
+    "duopo": "duopo: duo, pair. From du (two (2)) + -opo (Marks collective numerals.)."
+    "triope": "triope: by threes. From tri (three (3)) + -ope (Marks collective numerals.)."
+    "duope": "duope: by twos. From du (two (2)) + -ope (Marks collective numerals.)."
+    "kvinope": "kvinope: by fives. From kvin (five) + -ope (Marks collective numerals.)."
+    "kvarope": "kvarope: by fours. From kvar (four (4)) + -ope (Marks collective numerals.)."
+    "triopo": "triopo: threesome, triad, trio, triplet. From tri (three (3)) + -opo (Marks collective numerals.)."
+  notes: "English Wikipedia, Esperanto grammar, section Compound numerals and derivatives: Tens and hundreds are pronounced and written together with their multipliers as one word, while all other parts of a number are pronounced and written separately (dudek 20, dek du 12, dudek du 22, dek du mil 12,000). Ordinals are formed with the adjectival suffix -a, quantities with the nominal suffix -o, multiples with -obl-, fractions with ‑on‑, collectives with ‑op‑, and repetitions with the root ‑foj‑. Wiktionary glosses are quoted from its Esperanto entries (kaikki.org dump of 2026-10-30), and IPA is Wiktionary's own. Not checked by a native speaker."
