@@ -1,0 +1,60 @@
+# Sources read: 8 relative words (English Wiktionary entries: glosses of the relative senses, Brazilian IPA, usage examples; Tatoeba por sentences with English translations); English Wikipedia (Portuguese grammar)
+schema: 1
+id: "pt-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Portuguese grammar and Portuguese phonology, CC BY-SA); glosses, Brazilian IPA and usage examples from English Wiktionary Portuguese entries (CC BY-SA; kaikki.org dump of 2026-10-30); some example sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-18."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "que"
+      key: "que"
+      ipa: "ki"
+      forms:
+        "marker": "que"
+        "example": "Li uma notícia que era muito desagradável."
+    - lemma: "quem"
+      key: "quem"
+      ipa: "ˈkẽj̃"
+      forms:
+        "marker": "quem"
+        "example": "Foi ele quem me falou de você."
+    - lemma: "onde"
+      key: "onde"
+      ipa: "ˈõ.d͡ʒi"
+      forms:
+        "marker": "onde"
+        "example": "Esta é a praia onde nos casamos."
+    - lemma: "cujo"
+      key: "cujo"
+      ipa: "ˈku.ʒu"
+      forms:
+        "marker": "cujo"
+        "example": "Tenho um amigo cujo pai é advogado."
+    - lemma: "quanto"
+      key: "quanto"
+      ipa: "ˈkʷɐ̃.tu"
+      forms:
+        "marker": "quanto"
+        "example": "Eu como quanto quiser."
+    - lemma: "qual"
+      key: "qual"
+      ipa: "ˈkwaw"
+      forms:
+        "marker": "qual"
+        "example": "Qual é maior?"
+    - lemma: "quando"
+      key: "quando"
+      ipa: "ˈkwɐ̃.du"
+      forms:
+        "marker": "quando"
+        "example": "Fico feliz quando encontro um bom livro."
+    - lemma: "como"
+      key: "como"
+      ipa: "ˈkõ.mu"
+      forms:
+        "marker": "como"
+        "example": "Ela não só leu o livro como escreveu uma crítica."

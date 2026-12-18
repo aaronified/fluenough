@@ -1,0 +1,28 @@
+schema: 1
+id: "pt-en-grammar-articles"
+kind: "layer"
+core: "pt-grammar-articles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Articles and their contractions"
+description: "9 sets of four forms: the definite and indefinite articles and their contractions with em, de, a, por and para. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Portuguese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Articles and their contractions"
+  slot_name: "form"
+  slots:
+    "masculine singular": "the masculine singular form"
+    "feminine singular": "the feminine singular form"
+    "masculine plural": "the masculine plural form"
+    "feminine plural": "the feminine plural form"
+  entries:
+    "o": "the definite article: the (Wiktionary: “the”)"
+    "um": "the indefinite article: a, an; in the plural some (Wiktionary: “a, an”)"
+    "no": "em + the definite article (in the, on the). Wiktionary: contraction of em + o, literally “in the, on the”"
+    "do": "de + the definite article (of the, from the). Wiktionary: contraction of de + o, literally “of the, from the, -'s (masculine singular)”"
+    "ao": "a + the definite article (to the, at the). Wiktionary: contraction of a (“to”) + o m sg (“the”)"
+    "pelo": "por + the definite article (by the, through the). Wiktionary: contraction of por + o; by the; for the; through the"
+    "num": "em + the indefinite article (in a, in some). Wiktionary: contraction of em + um, literally “in a (masculine)”"
+    "dum": "de + the indefinite article (of a, from a). Wiktionary: contraction of de + um, literally “of/from a (masculine)”"
+    "pro": "para + the definite article (for the, to the; colloquial). Wiktionary: contraction of pra + o, literally “for/to the (masculine singular)”"
+  notes: "“Portuguese has definite and indefinite articles, with different forms according to the gender and number of the noun to which they refer” “Several prepositions form contractions with the definite article.” “The contractions with de, em, por, and a are mandatory in all registers.” “The contractions with para are common in speech, but not used in formal writing.” Each row is a set of four forms: the cells ask for the masculine and feminine, singular and plural form. Forms and glosses are those of the English Wiktionary entries; the IPA is the Brazilian transcription the entry gives, shown only for rows where every form has one. Not checked by a native speaker."

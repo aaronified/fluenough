@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-groceries-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1394451, #1587017, #5161023, #6205927, #7261970, #7443417, #7901662, #8245557, #8437518, #8518679, #9705936, #10695653; English sentence ids #681858, #1580161, #1556548, #4190431, #3395551, #5852436, #7899942, #8244301, #5270371, #8518484, #5757784, #10695652"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9177"
+    target: "Você recebeu meu pacote?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "recebeu", ref: "pt-1186" }, { word: "meu", ref: "pt-0049" }, { word: "pacote", ref: "pt-1008" }]
+  - id: "pt-9178"
+    target: "Esta sacola não é pequena."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "sacola", ref: "pt-1002" }, { word: "não", base: "não" }, { word: "é", base: "ser" }, { word: "pequena", ref: "pt-0238" }]
+  - id: "pt-9179"
+    target: "Esta lata está vazia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "lata", ref: "pt-1007" }, { word: "está", ref: "pt-0122" }, { word: "vazia", ref: "pt-0247" }]
+  - id: "pt-9180"
+    target: "Esta mercearia vende apenas comida orgânica."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "mercearia", ref: "pt-1000" }, { word: "vende", ref: "pt-1167" }, { word: "apenas", ref: "pt-0231" }, { word: "comida", ref: "pt-0370" }, { word: "orgânica", ref: "pt-2549" }]
+  - id: "pt-9181"
+    target: "Quanto de desconto você recebeu?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quanto", ref: "pt-0037" }, { word: "de", base: "de" }, { word: "desconto", ref: "pt-1011" }, { word: "você", ref: "pt-0004" }, { word: "recebeu", ref: "pt-1186" }]
+  - id: "pt-9182"
+    target: "Eu fatiei o presunto."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "fatiei", ref: "pt-1308" }, { word: "o", base: "o" }, { word: "presunto", ref: "pt-1016" }]
+  - id: "pt-9183"
+    target: "Este pacote pesa três libras."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "pacote", ref: "pt-1008" }, { word: "pesa", ref: "pt-1608" }, { word: "três", ref: "pt-0097" }, { word: "libras", base: "libra" }]
+  - id: "pt-9184"
+    target: "Gostaria de três latas de tomate."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Gostaria", ref: "pt-0134" }, { word: "de", base: "de" }, { word: "três", ref: "pt-0097" }, { word: "latas", ref: "pt-1007" }, { word: "tomate", ref: "pt-0398" }]
+  - id: "pt-9185"
+    target: "Está em qual prateleira?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Está", ref: "pt-0122" }, { word: "em", base: "em" }, { word: "qual", ref: "pt-0038" }, { word: "prateleira", ref: "pt-1005" }]
+  - id: "pt-9186"
+    target: "Você pediu desconto?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pediu", ref: "pt-0305" }, { word: "desconto", ref: "pt-1011" }]
+  - id: "pt-9187"
+    target: "Todos nós adoramos listas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Todos", base: "todo" }, { word: "nós", ref: "pt-0052" }, { word: "adoramos", ref: "pt-2105" }, { word: "listas", ref: "pt-1010" }]
+  - id: "pt-9188"
+    target: "Vou lavar minha cesta de roupa amanhã."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "lavar", base: "lavar" }, { word: "minha", ref: "pt-0049" }, { word: "cesta", ref: "pt-1004" }, { word: "de", base: "de" }, { word: "roupa", ref: "pt-0600" }, { word: "amanhã", ref: "pt-0174" }]

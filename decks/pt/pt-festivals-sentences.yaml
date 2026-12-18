@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-festivals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1228073, #4794447, #5189965, #5382642, #5885132, #5979384, #6069196, #8290576, #8816015, #9488223, #10806028, #11101055; English sentence ids #1228071, #4665727, #3775301, #2790802, #5859797, #2648151, #2011974, #8276477, #8816014, #9634651, #10806017, #8509049"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9333"
+    target: "Quero aprender essas danças!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quero", ref: "pt-0128" }, { word: "aprender", ref: "pt-0154" }, { word: "essas", ref: "pt-0057" }, { word: "danças", ref: "pt-1113" }]
+  - id: "pt-9334"
+    target: "A orquestra começou a tocar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "A", base: "a" }, { word: "orquestra", ref: "pt-1116" }, { word: "começou", ref: "pt-0152" }, { word: "tocar", ref: "pt-1427" }]
+  - id: "pt-9335"
+    target: "Eles estavam bebendo champanhe."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "estavam", ref: "pt-0122" }, { word: "bebendo", ref: "pt-0322" }, { word: "champanhe", ref: "pt-1139" }]
+  - id: "pt-9336"
+    target: "Quando posso abrir meus presentes?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "posso", ref: "pt-0126" }, { word: "abrir", ref: "pt-0328" }, { word: "meus", ref: "pt-0049" }, { word: "presentes", ref: "pt-1120" }]
+  - id: "pt-9337"
+    target: "Eu tocava bateria."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tocava", ref: "pt-1427" }, { word: "bateria", ref: "pt-1125" }]
+  - id: "pt-9338"
+    target: "Você tem cartão?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "cartão", ref: "pt-1137" }]
+  - id: "pt-9339"
+    target: "Nós queremos ver o rei."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "queremos", ref: "pt-0128" }, { word: "ver", ref: "pt-0136" }, { word: "o", base: "o" }, { word: "rei", ref: "pt-1127" }]
+  - id: "pt-9340"
+    target: "Eu vejo que você comprou velas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vejo", ref: "pt-0136" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "comprou", ref: "pt-0143" }, { word: "velas", ref: "pt-1121" }]
+  - id: "pt-9341"
+    target: "Você recebeu meu convite?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "recebeu", ref: "pt-1186" }, { word: "meu", ref: "pt-0049" }, { word: "convite", ref: "pt-1119" }]
+  - id: "pt-9342"
+    target: "Você esqueceu sua máscara?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "esqueceu", ref: "pt-0320" }, { word: "sua", ref: "pt-0048" }, { word: "máscara", ref: "pt-1124" }]
+  - id: "pt-9343"
+    target: "Sua história não tem enredo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sua", ref: "pt-0048" }, { word: "história", base: "história" }, { word: "não", ref: "pt-0002" }, { word: "tem", ref: "pt-0123" }, { word: "enredo", ref: "pt-1105" }]
+  - id: "pt-9344"
+    target: "Eu conheço essa música."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "conheço", ref: "pt-0148" }, { word: "essa", ref: "pt-0057" }, { word: "música", ref: "pt-1114" }]

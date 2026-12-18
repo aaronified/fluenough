@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-adjectives-2-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #731516, #889221, #1231987, #1301504, #2780263, #4818369, #4819255, #4821660, #5203518, #8366365, #8366372, #9763215; English sentence ids #434674, #888423, #320832, #515562, #2780012, #2326022, #2326013, #2217621, #3825938, #2245748, #3728649, #2360105"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9501"
+    target: "Cada criança tem seu próprio quarto."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cada", ref: "pt-0217" }, { word: "criança", ref: "pt-0086" }, { word: "tem", ref: "pt-0123" }, { word: "seu", ref: "pt-0048" }, { word: "próprio", ref: "pt-1826" }, { word: "quarto", ref: "pt-0582" }]
+  - id: "pt-9502"
+    target: "Talvez esta opinião esteja correta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Talvez", ref: "pt-0186" }, { word: "esta", ref: "pt-0053" }, { word: "opinião", ref: "pt-2172" }, { word: "esteja", ref: "pt-0122" }, { word: "correta", ref: "pt-1829" }]
+  - id: "pt-9503"
+    target: "Minha mãe deve estar brava."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "mãe", ref: "pt-0071" }, { word: "deve", ref: "pt-0132" }, { word: "estar", ref: "pt-0122" }, { word: "brava", ref: "pt-1860" }]
+  - id: "pt-9504"
+    target: "Este livro estava fácil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "livro", ref: "pt-0538" }, { word: "estava", ref: "pt-0122" }, { word: "fácil", ref: "pt-1804" }]
+  - id: "pt-9505"
+    target: "Eu quero me sentir especial."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "me", ref: "pt-0047" }, { word: "sentir", ref: "pt-0151" }, { word: "especial", ref: "pt-1821" }]
+  - id: "pt-9506"
+    target: "Eu me sinto inútil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "sinto", ref: "pt-0151" }, { word: "inútil", ref: "pt-1810" }]
+  - id: "pt-9507"
+    target: "Eu me sinto seguro aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "sinto", ref: "pt-0151" }, { word: "seguro", ref: "pt-1808" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9508"
+    target: "Minha mãe estava furiosa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "mãe", ref: "pt-0071" }, { word: "estava", ref: "pt-0122" }, { word: "furiosa", ref: "pt-1861" }]
+  - id: "pt-9509"
+    target: "Como você fica tão calmo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "você", ref: "pt-0004" }, { word: "fica", ref: "pt-0131" }, { word: "tão", ref: "pt-0166" }, { word: "calmo", ref: "pt-1853" }]
+  - id: "pt-9510"
+    target: "Eu me sinto normal."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "sinto", ref: "pt-0151" }, { word: "normal", ref: "pt-1819" }]
+  - id: "pt-9511"
+    target: "Eu me sinto diferente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "sinto", ref: "pt-0151" }, { word: "diferente", ref: "pt-1822" }]
+  - id: "pt-9512"
+    target: "Eu nunca te vi tão nervoso."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nunca", ref: "pt-0162" }, { word: "te", ref: "pt-0056" }, { word: "vi", ref: "pt-0136" }, { word: "tão", ref: "pt-0166" }, { word: "nervoso", ref: "pt-1856" }]

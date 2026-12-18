@@ -1,0 +1,276 @@
+# Sources read: Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches or a word with a Wiktionary entry given a meaning here.
+schema: 1
+id: "pt-grammar-prepositions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "pt-8200"
+    target: "Há de tudo."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "de", base: "de" }, { word: "tudo", ref: "pt-0227" }]
+  - id: "pt-8201"
+    target: "Ouça a música."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ouça", ref: "pt-0303" }, { word: "a", ref: "pt-0044" }, { word: "música", ref: "pt-1114" }]
+  - id: "pt-8202"
+    target: "Em que rua?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Em", ref: "pt-0296" }, { word: "que", base: "que" }, { word: "rua", ref: "pt-0519" }]
+  - id: "pt-8203"
+    target: "Há algo entre vocês?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "algo", ref: "pt-0063" }, { word: "entre", ref: "pt-0332" }, { word: "vocês", ref: "pt-0055" }]
+  - id: "pt-8204"
+    target: "E para quê?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "E", ref: "pt-0005" }, { word: "para", base: "para" }, { word: "quê", ref: "pt-0040" }]
+  - id: "pt-8205"
+    target: "E com você?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "E", ref: "pt-0005" }, { word: "com", base: "com" }, { word: "você", ref: "pt-0004" }]
+  - id: "pt-8206"
+    target: "Venha até nós."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Venha", ref: "pt-0139" }, { word: "até", ref: "pt-0169" }, { word: "nós", ref: "pt-0052" }]
+  - id: "pt-8208"
+    target: "Que mudou desde então?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "mudou", ref: "pt-0334" }, { word: "desde", base: "desde" }, { word: "então", ref: "pt-0181" }]
+  - id: "pt-8209"
+    target: "Vá sem mim!"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "sem", base: "sem" }, { word: "mim", ref: "pt-0060" }]
+  - id: "pt-8210"
+    target: "Eu estou contra."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estou", ref: "pt-0122" }, { word: "contra", base: "contra" }]
+  - id: "pt-8211"
+    target: "Sobre o quê?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sobre", base: "sobre" }, { word: "o", base: "o" }, { word: "quê", ref: "pt-0040" }]
+  - id: "pt-8212"
+    target: "Te verei após o trabalho."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Te", ref: "pt-0056" }, { word: "verei", ref: "pt-0136" }, { word: "após", base: "após" }, { word: "o", ref: "pt-0044" }, { word: "trabalho", ref: "pt-0155" }]
+  - id: "pt-8213"
+    target: "Nevou durante a noite."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nevou", ref: "pt-1071" }, { word: "durante", base: "durante" }, { word: "a", ref: "pt-0044" }, { word: "noite", ref: "pt-0278" }]
+  - id: "pt-8214"
+    target: "Não veio de mim."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "veio", ref: "pt-0139" }, { word: "de", base: "de" }, { word: "mim", ref: "pt-0060" }]
+  - id: "pt-8215"
+    target: "Escute a chuva."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Escute", ref: "pt-1594" }, { word: "a", ref: "pt-0044" }, { word: "chuva", ref: "pt-1031" }]
+  - id: "pt-8216"
+    target: "Em qual rua?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Em", ref: "pt-0296" }, { word: "qual", ref: "pt-0038" }, { word: "rua", ref: "pt-0519" }]
+  - id: "pt-8217"
+    target: "Isto fica entre nós."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Isto", ref: "pt-0059" }, { word: "fica", ref: "pt-0131" }, { word: "entre", ref: "pt-0332" }, { word: "nós", ref: "pt-0052" }]
+  - id: "pt-8218"
+    target: "Vá para cama!"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "para", base: "para" }, { word: "cama", ref: "pt-0581" }]
+  - id: "pt-8219"
+    target: "Vá com eles!"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "com", base: "com" }, { word: "eles", ref: "pt-0054" }]
+  - id: "pt-8220"
+    target: "Conte até dez."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Conte", ref: "pt-0309" }, { word: "até", ref: "pt-0169" }, { word: "dez", ref: "pt-0099" }]
+  - id: "pt-8221"
+    target: "Há fogo sob a ponte."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "fogo", ref: "pt-1284" }, { word: "sob", ref: "pt-0297" }, { word: "a", ref: "pt-0044" }, { word: "ponte", ref: "pt-0461" }]
+  - id: "pt-8222"
+    target: "Estou aqui desde sábado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estou", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "desde", base: "desde" }, { word: "sábado", ref: "pt-0291" }]
+  - id: "pt-8224"
+    target: "Todos estão contra mim!"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Todos", ref: "pt-0214" }, { word: "estão", ref: "pt-0122" }, { word: "contra", base: "contra" }, { word: "mim", ref: "pt-0060" }]
+  - id: "pt-8225"
+    target: "Sei sobre você."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sei", ref: "pt-0129" }, { word: "sobre", base: "sobre" }, { word: "você", ref: "pt-0004" }]
+  - id: "pt-8226"
+    target: "Fica fresco após a chuva."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Fica", ref: "pt-0131" }, { word: "fresco", ref: "pt-1068" }, { word: "após", base: "após" }, { word: "a", ref: "pt-0044" }, { word: "chuva", ref: "pt-1031" }]
+  - id: "pt-8227"
+    target: "Choveu durante a noite."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Choveu", ref: "pt-1072" }, { word: "durante", base: "durante" }, { word: "a", ref: "pt-0044" }, { word: "noite", ref: "pt-0278" }]
+  - id: "pt-8228"
+    target: "Não fuja de nós."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "fuja", ref: "pt-3051" }, { word: "de", base: "de" }, { word: "nós", ref: "pt-0052" }]
+  - id: "pt-8229"
+    target: "Começou a nevar."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Começou", ref: "pt-0152" }, { word: "a", ref: "pt-0044" }, { word: "nevar", ref: "pt-1071" }]
+  - id: "pt-8230"
+    target: "Venho em paz."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Venho", ref: "pt-0139" }, { word: "em", ref: "pt-0296" }, { word: "paz", ref: "pt-2156" }]
+  - id: "pt-8231"
+    target: "Eles estão entre nós!"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "estão", ref: "pt-0122" }, { word: "entre", ref: "pt-0332" }, { word: "nós", ref: "pt-0052" }]
+  - id: "pt-8232"
+    target: "Traz para mim."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Traz", ref: "pt-1571" }, { word: "para", base: "para" }, { word: "mim", ref: "pt-0060" }]
+  - id: "pt-8233"
+    target: "Vá com elas!"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "com", base: "com" }, { word: "elas", ref: "pt-0062" }]
+  - id: "pt-8234"
+    target: "Conte até cem."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Conte", ref: "pt-0309" }, { word: "até", ref: "pt-0169" }, { word: "cem", ref: "pt-0358" }]
+  - id: "pt-8235"
+    target: "Há um gato sob a mesa?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "um", ref: "pt-0009" }, { word: "gato", ref: "pt-0641" }, { word: "sob", ref: "pt-0297" }, { word: "a", ref: "pt-0044" }, { word: "mesa", ref: "pt-0588" }]
+  - id: "pt-8236"
+    target: "Eu moro aqui desde 1990."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "moro", ref: "pt-0323" }, { word: "aqui", ref: "pt-0161" }, { word: "desde", base: "desde" }]
+  - id: "pt-8237"
+    target: "Agi sem pensar."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Agi", ref: "pt-3100" }, { word: "sem", base: "sem" }, { word: "pensar", ref: "pt-0146" }]
+  - id: "pt-8238"
+    target: "Estão todos contra mim."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estão", ref: "pt-0122" }, { word: "todos", ref: "pt-0214" }, { word: "contra", base: "contra" }, { word: "mim", ref: "pt-0060" }]
+  - id: "pt-8239"
+    target: "Está sobre a mesa."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Está", ref: "pt-0122" }, { word: "sobre", base: "sobre" }, { word: "a", ref: "pt-0044" }, { word: "mesa", ref: "pt-0588" }]

@@ -149,7 +149,8 @@ units:
       - { id: "grammar-present-regular-heard", text: { "en": "A short spoken passage in Catalan showing present regular" } }
     reading_passages:
       - { id: "grammar-present-regular-text", text: { "en": "A short written text in Catalan showing present regular" } }
-  - planned: { id: "ca-groceries", theme: "groceries", words: 17 }
+  - decks: ["ca-groceries", "ca-groceries-sentences", "*"]
+    words: 17
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Catalan on the theme groceries" } }
     reading_passages:
@@ -223,17 +224,20 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Catalan on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "ca-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["ca-daily-life", "ca-daily-life-sentences", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Catalan on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Catalan on the theme a day" } }
-  - planned: { id: "ca-weather", theme: "weather", words: 46 }
+  - decks: ["ca-weather", "ca-weather-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Catalan on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Catalan on the theme weather" } }
-  - planned: { id: "ca-calendar", theme: "calendar", words: 15 }
+  - decks: ["ca-calendar", "ca-calendar-sentences", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Catalan on the theme calendar" } }
     reading_passages:

@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-journey-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1362863, #2166954, #2750985, #3182945, #4249999, #4547234, #5161338, #5184629, #6696026, #11182772, #11324561, #11850081; English sentence ids #1362624, #2167312, #1582108, #58689, #931491, #26921, #4497091, #4012268, #6344293, #10904608, #7294908, #10176156"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9477"
+    target: "Minha avó pode voar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "avó", ref: "pt-0078" }, { word: "pode", ref: "pt-0126" }, { word: "voar", ref: "pt-1742" }]
+  - id: "pt-9478"
+    target: "Eu só tenho esta bagagem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "só", ref: "pt-0229" }, { word: "tenho", ref: "pt-0123" }, { word: "esta", ref: "pt-0053" }, { word: "bagagem", ref: "pt-1705" }]
+  - id: "pt-9479"
+    target: "Você está muito atrasada."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "atrasada", ref: "pt-1733" }]
+  - id: "pt-9480"
+    target: "Esta rodovia nos economiza muito tempo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "rodovia", ref: "pt-1682" }, { word: "nos", ref: "pt-0052" }, { word: "economiza", ref: "pt-1175" }, { word: "muito", ref: "pt-0211" }, { word: "tempo", ref: "pt-3208" }]
+  - id: "pt-9481"
+    target: "Você poderia me mostrar o caminho para o porto?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "poderia", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "mostrar", ref: "pt-1183" }, { word: "o", base: "o" }, { word: "caminho", ref: "pt-1681" }, { word: "para", base: "para" }, { word: "porto", ref: "pt-1700" }]
+  - id: "pt-9482"
+    target: "Evite atravessar esta rua quando estiver chovendo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Evite", ref: "pt-3133" }, { word: "atravessar", ref: "pt-1735" }, { word: "esta", ref: "pt-0053" }, { word: "rua", ref: "pt-0519" }, { word: "quando", ref: "pt-0034" }, { word: "estiver", ref: "pt-0122" }, { word: "chovendo", ref: "pt-1072" }]
+  - id: "pt-9483"
+    target: "Meus dedos estão cruzados."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meus", ref: "pt-0049" }, { word: "dedos", ref: "pt-0474" }, { word: "estão", ref: "pt-0122" }, { word: "cruzados", ref: "pt-1734" }]
+  - id: "pt-9484"
+    target: "Onde você estacionou o caminhão?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "você", ref: "pt-0004" }, { word: "estacionou", ref: "pt-1738" }, { word: "o", base: "o" }, { word: "caminhão", ref: "pt-1697" }]
+  - id: "pt-9485"
+    target: "Eu caminhei três quilômetros esta manhã."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "caminhei", ref: "pt-1431" }, { word: "três", ref: "pt-0097" }, { word: "quilômetros", ref: "pt-1717" }, { word: "esta", ref: "pt-0053" }, { word: "manhã", ref: "pt-0279" }]
+  - id: "pt-9486"
+    target: "Você pode rebocar meu carro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "rebocar", ref: "pt-1740" }, { word: "meu", ref: "pt-0049" }, { word: "carro", ref: "pt-0453" }]
+  - id: "pt-9487"
+    target: "Eu vou comprar três bilhetes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vou", ref: "pt-0125" }, { word: "comprar", ref: "pt-0143" }, { word: "três", ref: "pt-0097" }, { word: "bilhetes", ref: "pt-1692" }]
+  - id: "pt-9488"
+    target: "Onde você comprou essa moto?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "você", ref: "pt-0004" }, { word: "comprou", ref: "pt-0143" }, { word: "essa", ref: "pt-0057" }, { word: "moto", ref: "pt-1698" }]

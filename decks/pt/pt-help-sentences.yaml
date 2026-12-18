@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-help-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1718569, #2651429, #2777151, #2857158, #3174424, #3249385, #3408124, #5705460, #5872344, #9041433, #10133636, #1387710; English sentence ids #1716390, #4015959, #3822696, #39559, #272501, #2041668, #3331080, #2644509, #5859315, #5974986, #2891666, #3327503"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9393"
+    target: "Obrigado por me fazer este favor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Obrigado", ref: "pt-0016" }, { word: "por", base: "por" }, { word: "me", ref: "pt-0047" }, { word: "fazer", ref: "pt-0124" }, { word: "este", ref: "pt-0053" }, { word: "favor", ref: "pt-1324" }]
+  - id: "pt-9395"
+    target: "Você pode me fazer um favor?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "fazer", ref: "pt-0124" }, { word: "um", base: "um" }, { word: "favor", ref: "pt-1324" }]
+  - id: "pt-9396"
+    target: "Obrigado por me apoiar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Obrigado", ref: "pt-0016" }, { word: "por", base: "por" }, { word: "me", ref: "pt-0047" }, { word: "apoiar", ref: "pt-1326" }]
+  - id: "pt-9397"
+    target: "Eu te apoiarei o quanto eu puder."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "apoiarei", ref: "pt-1326" }, { word: "o", base: "o" }, { word: "quanto", ref: "pt-0037" }, { word: "puder", ref: "pt-0126" }]
+  - id: "pt-9398"
+    target: "Quero te pedir um grande favor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quero", ref: "pt-0128" }, { word: "te", ref: "pt-0056" }, { word: "pedir", ref: "pt-0305" }, { word: "um", base: "um" }, { word: "grande", ref: "pt-0237" }, { word: "favor", ref: "pt-1324" }]
+  - id: "pt-9399"
+    target: "Ninguém me apoiou."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ninguém", ref: "pt-0230" }, { word: "me", ref: "pt-0047" }, { word: "apoiou", ref: "pt-1326" }]
+  - id: "pt-9400"
+    target: "Você me deve um favor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "me", ref: "pt-0047" }, { word: "deve", ref: "pt-0132" }, { word: "um", base: "um" }, { word: "favor", ref: "pt-1324" }]
+  - id: "pt-9401"
+    target: "Obrigado por cooperar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Obrigado", ref: "pt-0016" }, { word: "por", base: "por" }, { word: "cooperar", ref: "pt-1328" }]
+  - id: "pt-9402"
+    target: "Gritei por socorro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Gritei", ref: "pt-1585" }, { word: "por", base: "por" }, { word: "socorro", ref: "pt-1321" }]
+  - id: "pt-9403"
+    target: "Eu poderia te pedir um favor?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "poderia", ref: "pt-0126" }, { word: "te", ref: "pt-0056" }, { word: "pedir", ref: "pt-0305" }, { word: "um", base: "um" }, { word: "favor", ref: "pt-1324" }]
+  - id: "pt-9404"
+    target: "Só me faça um favor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Só", ref: "pt-0229" }, { word: "me", ref: "pt-0047" }, { word: "faça", ref: "pt-0124" }, { word: "um", base: "um" }, { word: "favor", ref: "pt-1324" }]
+  - id: "pt-9808"
+    target: "Posso pedir um favor?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Posso", ref: "pt-0126" }, { word: "pedir", ref: "pt-0305" }, { word: "um", base: "um" }, { word: "favor", ref: "pt-1324" }]
