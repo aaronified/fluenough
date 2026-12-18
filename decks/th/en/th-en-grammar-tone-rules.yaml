@@ -1,0 +1,28 @@
+schema: 1
+id: "th-en-grammar-tone-rules"
+kind: "layer"
+core: "th-grammar-tone-rules"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Tone marks and tone rules"
+description: "Eight consonants, each written with the long vowel aa and then with the tone marks mai ek, mai tho, mai tri and mai chattawa, so the same letter shows how the class and the mark give the tone. Every word is a real word of English Wiktionary; the rules are from Wikipedia. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Tone marks and tone rules"
+  slot_name: "tone mark"
+  slots:
+    none: "no tone mark"
+    ek: "the mark mai ek"
+    tho: "the mark mai tho"
+    tri: "the mark mai tri"
+    chattawa: "the mark mai chattawa"
+  entries:
+    "bpo-mid": "One letter and one vowel, with each tone mark: ปา (bpaa) mid tone, ป่า (bpàa) low tone, ป้า (bpâa) falling tone, ป๊า (bpáa) high tone, ป๋า (bpǎa) rising tone."
+    "kho-high": "One letter and one vowel, with each tone mark: ขา (kǎa) rising tone, ข่า (kàa) low tone, ข้า (kâa) falling tone."
+    "pho-high": "One letter and one vowel, with each tone mark: ผา (pǎa) rising tone, ผ่า (pàa) low tone, ผ้า (pâa) falling tone."
+    "fo-high": "One letter and one vowel, with each tone mark: ฝา (fǎa) rising tone, ฝ่า (fàa) low tone, ฝ้า (fâa) falling tone."
+    "kho-low": "One letter and one vowel, with each tone mark: คา (kaa) mid tone, ค่า (kâa) falling tone, ค้า (káa) high tone."
+    "tho-low": "One letter and one vowel, with each tone mark: ทา (taa) mid tone, ท่า (tâa) falling tone, ท้า (táa) high tone."
+    "no-low": "One letter and one vowel, with each tone mark: นา (naa) mid tone, น่า (nâa) falling tone, น้า (náa) high tone."
+    "lo-low": "One letter and one vowel, with each tone mark: ลา (laa) mid tone, ล่า (lâa) falling tone, ล้า (láa) high tone."
+  notes: "The tone of a Thai syllable is shown by the class of the first consonant, the length of the vowel, the kind of ending (live or dead) and, if present, one of four tone marks: mai ek, mai tho, mai tri and mai chattawa (Wikipedia, Thai alphabet). With no mark, a live syllable with a long vowel is mid tone after a mid or low-class consonant and rising after a high-class one. Mai ek gives the low tone after a mid or high-class consonant and the falling tone after a low-class one; mai tho gives the falling tone after a mid or high-class consonant and the high tone after a low-class one. Mai tri (high tone) and mai chattawa (rising tone) are used only with mid-class consonants. Every row of the table keeps one consonant and the vowel อา (aa) and changes only the mark. A blank cell means Wiktionary has no such word. Sources: Wikipedia, Thai alphabet (Tone); Wiktionary entries for each word."

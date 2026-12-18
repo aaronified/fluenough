@@ -1,0 +1,22 @@
+schema: 1
+id: "th-en-grammar-reported-speech"
+kind: "layer"
+core: "th-grammar-reported-speech"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Reported speech"
+description: "How what someone said, asked or thought is reported with the word waa, with real Tatoeba sentences. Rules from Wikipedia and Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reported speech"
+  slot_name: "form"
+  slots: { "marker": "the word", "example": "a real sentence that uses it" }
+  entries:
+    "khit-waa": "To think that"
+    "bok-waa": "To tell that"
+    "phut-waa": "To say that"
+    "tham-waa": "To ask whether"
+    "ru-waa": "To know that"
+    "chuea-waa": "To believe that"
+    waa: "That"
+  notes: "Thai verbs do not change their tense, so a report has no special verb form. The word ว่า (wâa) follows the verb of saying or thinking and introduces what was said or thought. In Wiktionary ว่า (wâa) is a verb meaning to say, speak or tell, and a conjunction meaning that, as, or as follows; คิดว่า (kít-wâa) is to think that. The speaker's words do not shift tense or person markers the way English does. Sources: Wiktionary entries ว่า (wâa), คิดว่า (kít-wâa), บอก (bɔ̀ɔk), พูด (pûut), ถาม (tǎam); Wikipedia, Thai language (Verbs); Tatoeba (CC BY 2.0 FR)."

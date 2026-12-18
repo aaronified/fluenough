@@ -1,0 +1,311 @@
+schema: 1
+id: "th-grammar-register-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8037"
+    target: "ผมอาจจะมา"
+    reading: "pǒm àat-jà maa"
+    ipa: "pʰom˩˩˦ ʔaːt̚˨˩.tɕaʔ˨˩ maː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "อาจจะ", "มา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10351062" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "อาจจะ", "ref": "th-5461" }
+      - { "word": "มา", "ref": "th-0140" }
+  - id: "th-8038"
+    target: "ผมอยากรู้"
+    reading: "pǒm yàak rúu"
+    ipa: "pʰom˩˩˦ jaːk̚˨˩ ruː˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "อยาก", "รู้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/13125619" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "รู้", "ref": "th-0184" }
+  - id: "th-8039"
+    target: "ผมคือคนไทย"
+    reading: "pǒm kʉʉ kon tai"
+    ipa: "pʰom˩˩˦ kʰɯː˧ kʰon˧ tʰaj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "คือ", "คน", "ไทย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2718098" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "ไทย", "ref": "th-0146" }
+  - id: "th-8040"
+    target: "ฉันจะไป"
+    reading: "chǎn jà bpai"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ paj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "จะ", "ไป"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669203" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไป", "ref": "th-0141" }
+  - id: "th-8041"
+    target: "ฉันจะรอ"
+    reading: "chǎn jà rɔɔ"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ rɔː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "จะ", "รอ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692089" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "รอ", "ref": "th-0206" }
+  - id: "th-8042"
+    target: "ฉันทำชา"
+    reading: "chǎn tam chaa"
+    ipa: "tɕʰan˩˩˦ tʰam˧ tɕʰaː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ทำ", "ชา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8717373" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ทำ", "ref": "th-0182" }
+      - { "word": "ชา", "ref": "th-0570" }
+  - id: "th-8043"
+    target: "ดิฉันอยากรู้"
+    reading: "dì-chǎn yàak rúu"
+    ipa: "di˨˩.tɕʰan˩˩˦ jaːk̚˨˩ ruː˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ดิฉัน", "อยาก", "รู้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/13125620" }
+    bases:
+      - { "word": "ดิฉัน", "ref": "th-0044" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "รู้", "ref": "th-0184" }
+  - id: "th-8044"
+    target: "นี่คือเพื่อนของดิฉัน"
+    reading: "nîi kʉʉ pʉ̂ʉan kɔ̌ɔng dì-chǎn"
+    ipa: "niː˥˩ kʰɯː˧ pʰɯa̯n˥˩ kʰɔːŋ˩˩˦ di˨˩.tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["นี่", "คือ", "เพื่อน", "ของ", "ดิฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/13228524" }
+    bases:
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "เพื่อน", "ref": "th-0059" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "ดิฉัน", "ref": "th-0044" }
+  - id: "th-8046"
+    target: "หนูยุ่งมากเลย"
+    reading: "nǔu yûng mâak ləəi"
+    ipa: "nuː˩˩˦ juŋ˥˩ maːk̚˥˩ lɤːj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["หนู", "ยุ่ง", "มาก", "เลย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11533399" }
+    bases:
+      - { "word": "หนู", "ref": "th-0058" }
+      - { "word": "ยุ่ง", "ref": "th-5921" }
+      - { "word": "มาก", "ref": "th-0213" }
+      - { "word": "เลย", "ref": "th-0245" }
+  - id: "th-8048"
+    target: "เราจะสาย"
+    reading: "rao jà sǎai"
+    ipa: "raw˧ tɕaʔ˨˩ saːj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "จะ", "สาย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10300860" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "สาย", "ref": "th-0389" }
+  - id: "th-8049"
+    target: "เรารักคุณ"
+    reading: "rao rák khun"
+    ipa: "raw˧ rak̚˦˥ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "รัก", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2905811" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "รัก", "ref": "th-0187" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-8050"
+    target: "เรามีเวลา"
+    reading: "rao mii wee-laa"
+    ipa: "raw˧ miː˧ weː˧.laː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "มี", "เวลา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8817664" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "เวลา", "ref": "th-0385" }
+  - id: "th-8051"
+    target: "คุณดูโง่"
+    reading: "khun duu ngôo"
+    ipa: "kʰun˧ duː˧ ŋoː˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ดู", "โง่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878809" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ดู", "ref": "th-0177" }
+      - { "word": "โง่", "ref": "th-0377" }
+  - id: "th-8052"
+    target: "ฉันชอบคุณ"
+    reading: "chǎn chɔ̂ɔp khun"
+    ipa: "tɕʰan˩˩˦ tɕʰɔːp̚˥˩ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ชอบ", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7879005" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-8053"
+    target: "คุณสวยมาก"
+    reading: "khun sǔai mâak"
+    ipa: "kʰun˧ sua̯j˩˩˦ maːk̚˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "สวย", "มาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675854" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "สวย", "ref": "th-0293" }
+      - { "word": "มาก", "ref": "th-0213" }
+  - id: "th-8054"
+    target: "ฉันรักเธอ"
+    reading: "chǎn rák təə"
+    ipa: "tɕʰan˩˩˦ rak̚˦˥ tʰɤː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "รัก", "เธอ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/3473005" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "รัก", "ref": "th-0187" }
+      - { "word": "เธอ", "ref": "th-0046" }
+  - id: "th-8055"
+    target: "เธอชอบเขา"
+    reading: "təə chɔ̂ɔp kǎo"
+    ipa: "tʰɤː˧ tɕʰɔːp̚˥˩ kʰaw˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เธอ", "ชอบ", "เขา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669192" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "เขา", "ref": "th-0047" }
+  - id: "th-8056"
+    target: "เธอรักแมว"
+    reading: "təə rák mɛɛo"
+    ipa: "tʰɤː˧ rak̚˦˥ mɛːw˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เธอ", "รัก", "แมว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669491" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "รัก", "ref": "th-0187" }
+      - { "word": "แมว", "ref": "th-0925" }
+  - id: "th-8057"
+    target: "เรามีบางสิ่งที่พิเศษสำหรับคุณครับท่านสุภาพบุรุษ"
+    reading: "rao mii baang-sìng tîi pí-sèet sǎm-ràp khun kráp tâan sù-pâap-bù-rùt"
+    ipa: "raw˧ miː˧ baːŋ˧.siŋ˨˩ tʰiː˥˩ pʰi˦˥.seːt̚˨˩ sam˩˩˦.rap̚˨˩ kʰun˧ kʰrap̚˦˥ tʰaːn˥˩ su˨˩.pʰaːp̚˥˩.bu˨˩.rut̚˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "มี", "บางสิ่ง", "ที่", "พิเศษ", "สำหรับ", "คุณ", "ครับ", "ท่าน", "สุภาพบุรุษ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675792" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "บางสิ่ง", "base": "บางสิ่ง", "reading": "baang-sìng" }
+      - { "word": "ที่", "ref": "th-0253" }
+      - { "word": "พิเศษ", "ref": "th-5707" }
+      - { "word": "สำหรับ", "base": "สำหรับ", "reading": "sǎm-ràp" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ครับ", "ref": "th-0246" }
+      - { "word": "ท่าน", "ref": "th-0051" }
+      - { "word": "สุภาพบุรุษ", "base": "สุภาพบุรุษ", "reading": "sù-pâap-bù-rùt" }
+  - id: "th-8058"
+    target: "คุณอยากทานอะไร?"
+    reading: "khun yàak taan à-rai"
+    ipa: "kʰun˧ jaːk̚˨˩ tʰaːn˧ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "อยาก", "ทาน", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878706" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "ทาน", "base": "ทาน", "reading": "taan" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-8059"
+    target: "ฉันกำลังทานอาหารกลางวัน"
+    reading: "chǎn gam-lang taan aa-hǎan-glaang-wan"
+    ipa: "tɕʰan˩˩˦ kam˧.laŋ˧ tʰaːn˧ ʔaː˧.haːn˩˩˦.klaːŋ˧.wan˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "กำลัง", "ทาน", "อาหารกลางวัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8994564" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "กำลัง", "ref": "th-0224" }
+      - { "word": "ทาน", "base": "ทาน", "reading": "taan" }
+      - { "word": "อาหารกลางวัน", "ref": "th-0632" }
+  - id: "th-8060"
+    target: "คุณทานอาหารเช้าแล้วใช่ไหม"
+    reading: "khun taan aa-hǎan-cháao lɛ́ɛo châi mǎi"
+    ipa: "kʰun˧ tʰaːn˧ ʔaː˧.haːn˩˩˦.tɕʰaːw˦˥ lɛːw˦˥ tɕʰaj˥˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ทาน", "อาหารเช้า", "แล้ว", "ใช่", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10670503" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ทาน", "base": "ทาน", "reading": "taan" }
+      - { "word": "อาหารเช้า", "ref": "th-0630" }
+      - { "word": "แล้ว", "ref": "th-0222" }
+      - { "word": "ใช่", "ref": "th-0001" }
+      - { "word": "ไหม", "ref": "th-0039" }

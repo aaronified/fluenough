@@ -1,0 +1,867 @@
+schema: 1
+id: "th-script-consonants"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "script"]
+source: "Letters, classes and letter names from English Wikipedia (Thai alphabet) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+cards:
+  - id: "th-8500"
+    target: "ก"
+    reading: "gɔɔ"
+    ipa: "kɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ไก่"
+        reading: "gài"
+        ipa: "kaj˨˩"
+        words: ["ไก่"]
+        bases:
+          - { "word": "ไก่", "ref": "th-0580" }
+      - target: "ก็"
+        reading: "gɔ̂"
+        ipa: "kɔʔ˥˩"
+        words: ["ก็"]
+        bases:
+          - { "word": "ก็", "ref": "th-0233" }
+  - id: "th-8501"
+    target: "ข"
+    reading: "kɔ̌ɔ"
+    ipa: "kʰɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ไข่"
+        reading: "kài"
+        ipa: "kʰaj˨˩"
+        words: ["ไข่"]
+        bases:
+          - { "word": "ไข่", "ref": "th-0583" }
+      - target: "ขา"
+        reading: "kǎa"
+        ipa: "kʰaː˩˩˦"
+        words: ["ขา"]
+        bases:
+          - { "word": "ขา", "ref": "th-0737" }
+  - id: "th-8502"
+    target: "ฃ"
+    reading: "kɔ̌ɔ"
+    ipa: "kʰɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ขวด"
+        reading: "kùuat"
+        ipa: "kʰua̯t̚˨˩"
+        words: ["ขวด"]
+        bases:
+          - { "word": "ขวด", "ref": "th-0269" }
+  - id: "th-8503"
+    target: "ค"
+    reading: "kɔɔ"
+    ipa: "kʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ควาย"
+        reading: "kwaai"
+        ipa: "kʰwaːj˧"
+        words: ["ควาย"]
+        bases:
+          - { "word": "ควาย", "ref": "th-0929" }
+      - target: "คะ"
+        reading: "ká"
+        ipa: "kʰaʔ˦˥"
+        words: ["คะ"]
+        bases:
+          - { "word": "คะ", "ref": "th-0248" }
+  - id: "th-8504"
+    target: "ฅ"
+    reading: "kɔɔ"
+    ipa: "kʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "คน"
+        reading: "kon"
+        ipa: "kʰon˧"
+        words: ["คน"]
+        bases:
+          - { "word": "คน", "ref": "th-0060" }
+  - id: "th-8505"
+    target: "ฆ"
+    reading: "kɔɔ"
+    ipa: "kʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ระฆัง"
+        reading: "rá-kang"
+        ipa: "ra˦˥.kʰaŋ˧"
+        words: ["ระฆัง"]
+        bases:
+          - { "word": "ระฆัง", "base": "ระฆัง", "reading": "rá-kang" }
+      - target: "ฆ่า"
+        reading: "kâa"
+        ipa: "kʰaː˥˩"
+        words: ["ฆ่า"]
+        bases:
+          - { "word": "ฆ่า", "ref": "th-5476" }
+  - id: "th-8506"
+    target: "ง"
+    reading: "ngɔɔ"
+    ipa: "ŋɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "งู"
+        reading: "nguu"
+        ipa: "ŋuː˧"
+        words: ["งู"]
+        bases:
+          - { "word": "งู", "ref": "th-0939" }
+      - target: "งง"
+        reading: "ngong"
+        ipa: "ŋoŋ˧"
+        words: ["งง"]
+        bases:
+          - { "word": "งง", "ref": "th-5914" }
+  - id: "th-8507"
+    target: "จ"
+    reading: "jɔɔ"
+    ipa: "tɕɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "จาน"
+        reading: "jaan"
+        ipa: "tɕaːn˧"
+        words: ["จาน"]
+        bases:
+          - { "word": "จาน", "ref": "th-0272" }
+      - target: "จน"
+        reading: "jon"
+        ipa: "tɕon˧"
+        words: ["จน"]
+        bases:
+          - { "word": "จน", "ref": "th-5734" }
+  - id: "th-8508"
+    target: "ฉ"
+    reading: "chɔ̌ɔ"
+    ipa: "tɕʰɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ฉิ่ง"
+        reading: "chìng"
+        ipa: "tɕʰiŋ˨˩"
+        words: ["ฉิ่ง"]
+        bases:
+          - { "word": "ฉิ่ง", "base": "ฉิ่ง", "reading": "chìng" }
+      - target: "ฉาก"
+        reading: "chàak"
+        ipa: "tɕʰaːk̚˨˩"
+        words: ["ฉาก"]
+        bases:
+          - { "word": "ฉาก", "ref": "th-6422" }
+  - id: "th-8509"
+    target: "ช"
+    reading: "chɔɔ"
+    ipa: "tɕʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ช้าง"
+        reading: "cháang"
+        ipa: "tɕʰaːŋ˦˥"
+        words: ["ช้าง"]
+        bases:
+          - { "word": "ช้าง", "ref": "th-0930" }
+      - target: "ชา"
+        reading: "chaa"
+        ipa: "tɕʰaː˧"
+        words: ["ชา"]
+        bases:
+          - { "word": "ชา", "ref": "th-0570" }
+  - id: "th-8510"
+    target: "ซ"
+    reading: "sɔɔ"
+    ipa: "sɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "โซ่"
+        reading: "sôo"
+        ipa: "soː˥˩"
+        words: ["โซ่"]
+        bases:
+          - { "word": "โซ่", "base": "โซ่", "reading": "sôo" }
+      - target: "ซิป"
+        reading: "síp"
+        ipa: "sip̚˦˥"
+        words: ["ซิป"]
+        bases:
+          - { "word": "ซิป", "ref": "th-0921" }
+  - id: "th-8511"
+    target: "ฌ"
+    reading: "chɔɔ"
+    ipa: "tɕʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "เฌอ"
+        reading: "chəə"
+        ipa: "tɕʰɤː˧"
+        words: ["เฌอ"]
+        bases:
+          - { "word": "เฌอ", "base": "เฌอ", "reading": "chəə" }
+      - target: "ฌาน"
+        reading: "chaan"
+        ipa: "tɕʰaːn˧"
+        words: ["ฌาน"]
+        bases:
+          - { "word": "ฌาน", "base": "ฌาน", "reading": "chaan" }
+  - id: "th-8512"
+    target: "ญ"
+    reading: "yɔɔ"
+    ipa: "jɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "หญิง"
+        reading: "yǐng"
+        ipa: "jiŋ˩˩˦"
+        words: ["หญิง"]
+        bases:
+          - { "word": "หญิง", "ref": "th-0154" }
+      - target: "ญาติ"
+        reading: "yâat"
+        ipa: "jaːt̚˥˩"
+        words: ["ญาติ"]
+        bases:
+          - { "word": "ญาติ", "ref": "th-0095" }
+  - id: "th-8513"
+    target: "ฎ"
+    reading: "dɔɔ"
+    ipa: "dɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ชฎา"
+        reading: "chá-daa"
+        ipa: "tɕʰa˦˥.daː˧"
+        words: ["ชฎา"]
+        bases:
+          - { "word": "ชฎา", "base": "ชฎา", "reading": "chá-daa" }
+  - id: "th-8514"
+    target: "ฏ"
+    reading: "dtɔɔ"
+    ipa: "tɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples: []
+  - id: "th-8515"
+    target: "ฐ"
+    reading: "tɔ̌ɔ"
+    ipa: "tʰɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ฐาน"
+        reading: "tǎan"
+        ipa: "tʰaːn˩˩˦"
+        words: ["ฐาน"]
+        bases:
+          - { "word": "ฐาน", "base": "ฐาน", "reading": "tǎan" }
+      - target: "ฐานะ"
+        reading: "tǎa-ná"
+        ipa: "tʰaː˩˩˦.naʔ˦˥"
+        words: ["ฐานะ"]
+        bases:
+          - { "word": "ฐานะ", "ref": "th-6909" }
+  - id: "th-8516"
+    target: "ฑ"
+    reading: "tɔɔ"
+    ipa: "tʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "มณโฑ"
+        reading: "mon-too"
+        ipa: "mon˧.tʰoː˧"
+        words: ["มณโฑ"]
+        bases:
+          - { "word": "มณโฑ", "base": "มณโฑ", "reading": "mon-too" }
+  - id: "th-8517"
+    target: "ฒ"
+    reading: "tɔɔ"
+    ipa: "tʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ผู้เฒ่า"
+        reading: "pûu-tâo"
+        ipa: "pʰuː˥˩.tʰaw˥˩"
+        words: ["ผู้เฒ่า"]
+        bases:
+          - { "word": "ผู้เฒ่า", "base": "ผู้เฒ่า", "reading": "pûu-tâo" }
+  - id: "th-8518"
+    target: "ณ"
+    reading: "nɔɔ"
+    ipa: "nɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples: []
+  - id: "th-8519"
+    target: "ด"
+    reading: "dɔɔ"
+    ipa: "dɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "เด็ก"
+        reading: "dèk"
+        ipa: "dek̚˨˩"
+        words: ["เด็ก"]
+        bases:
+          - { "word": "เด็ก", "ref": "th-0063" }
+      - target: "ดำ"
+        reading: "dam"
+        ipa: "dam˧"
+        words: ["ดำ"]
+        bases:
+          - { "word": "ดำ", "ref": "th-0355" }
+  - id: "th-8520"
+    target: "ต"
+    reading: "dtɔɔ"
+    ipa: "tɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "เต่า"
+        reading: "dtào"
+        ipa: "taw˨˩"
+        words: ["เต่า"]
+        bases:
+          - { "word": "เต่า", "ref": "th-0947" }
+      - target: "ตา"
+        reading: "dtaa"
+        ipa: "taː˧"
+        words: ["ตา"]
+        bases:
+          - { "word": "ตา", "ref": "th-0079" }
+  - id: "th-8521"
+    target: "ถ"
+    reading: "tɔ̌ɔ"
+    ipa: "tʰɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ถุง"
+        reading: "tǔng"
+        ipa: "tʰuŋ˩˩˦"
+        words: ["ถุง"]
+        bases:
+          - { "word": "ถุง", "ref": "th-0271" }
+      - target: "ถู"
+        reading: "tǔu"
+        ipa: "tʰuː˩˩˦"
+        words: ["ถู"]
+        bases:
+          - { "word": "ถู", "ref": "th-0487" }
+  - id: "th-8522"
+    target: "ท"
+    reading: "tɔɔ"
+    ipa: "tʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ทหาร"
+        reading: "tá-hǎan"
+        ipa: "tʰa˦˥.haːn˩˩˦"
+        words: ["ทหาร"]
+        bases:
+          - { "word": "ทหาร", "ref": "th-0530" }
+      - target: "ทบ"
+        reading: "tóp"
+        ipa: "tʰop̚˦˥"
+        words: ["ทบ"]
+        bases:
+          - { "word": "ทบ", "ref": "th-5399" }
+  - id: "th-8523"
+    target: "ธ"
+    reading: "tɔɔ"
+    ipa: "tʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ธง"
+        reading: "tong"
+        ipa: "tʰoŋ˧"
+        words: ["ธง"]
+        bases:
+          - { "word": "ธง", "base": "ธง", "reading": "tong" }
+      - target: "ธน"
+        reading: "ton"
+        ipa: "tʰon˧"
+        words: ["ธน"]
+        bases:
+          - { "word": "ธน", "ref": "th-5155" }
+  - id: "th-8524"
+    target: "น"
+    reading: "nɔɔ"
+    ipa: "nɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "หนู"
+        reading: "nǔu"
+        ipa: "nuː˩˩˦"
+        words: ["หนู"]
+        bases:
+          - { "word": "หนู", "ref": "th-0058" }
+      - target: "นะ"
+        reading: "ná"
+        ipa: "naʔ˦˥"
+        words: ["นะ"]
+        bases:
+          - { "word": "นะ", "ref": "th-0249" }
+  - id: "th-8525"
+    target: "บ"
+    reading: "bɔɔ"
+    ipa: "bɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ใบไม้"
+        reading: "bai-máai"
+        ipa: "baj˧.maːj˦˥"
+        words: ["ใบไม้"]
+        bases:
+          - { "word": "ใบไม้", "base": "ใบไม้", "reading": "bai-máai" }
+      - target: "บน"
+        reading: "bon"
+        ipa: "bon˧"
+        words: ["บน"]
+        bases:
+          - { "word": "บน", "ref": "th-0427" }
+  - id: "th-8526"
+    target: "ป"
+    reading: "bpɔɔ"
+    ipa: "pɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ปลา"
+        reading: "bplaa"
+        ipa: "plaː˧"
+        words: ["ปลา"]
+        bases:
+          - { "word": "ปลา", "ref": "th-0581" }
+      - target: "ปี"
+        reading: "bpii"
+        ipa: "piː˧"
+        words: ["ปี"]
+        bases:
+          - { "word": "ปี", "ref": "th-0137" }
+  - id: "th-8527"
+    target: "ผ"
+    reading: "pɔ̌ɔ"
+    ipa: "pʰɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ผึ้ง"
+        reading: "pʉ̂ng"
+        ipa: "pʰɯŋ˥˩"
+        words: ["ผึ้ง"]
+        bases:
+          - { "word": "ผึ้ง", "ref": "th-0956" }
+      - target: "ผง"
+        reading: "pǒng"
+        ipa: "pʰoŋ˩˩˦"
+        words: ["ผง"]
+        bases:
+          - { "word": "ผง", "ref": "th-5398" }
+  - id: "th-8528"
+    target: "ฝ"
+    reading: "fɔ̌ɔ"
+    ipa: "fɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ฝา"
+        reading: "fǎa"
+        ipa: "faː˩˩˦"
+        words: ["ฝา"]
+        bases:
+          - { "word": "ฝา", "base": "ฝา", "reading": "fǎa" }
+      - target: "ฝน"
+        reading: "fǒn"
+        ipa: "fon˩˩˦"
+        words: ["ฝน"]
+        bases:
+          - { "word": "ฝน", "ref": "th-5008" }
+  - id: "th-8529"
+    target: "พ"
+    reading: "pɔɔ"
+    ipa: "pʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "พาน"
+        reading: "paan"
+        ipa: "pʰaːn˧"
+        words: ["พาน"]
+        bases:
+          - { "word": "พาน", "base": "พาน", "reading": "paan" }
+      - target: "พบ"
+        reading: "póp"
+        ipa: "pʰop̚˦˥"
+        words: ["พบ"]
+        bases:
+          - { "word": "พบ", "ref": "th-0467" }
+  - id: "th-8530"
+    target: "ฟ"
+    reading: "fɔɔ"
+    ipa: "fɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ฟัน"
+        reading: "fan"
+        ipa: "fan˧"
+        words: ["ฟัน"]
+        bases:
+          - { "word": "ฟัน", "ref": "th-0726" }
+      - target: "ฟอก"
+        reading: "fɔ̂ɔk"
+        ipa: "fɔːk̚˥˩"
+        words: ["ฟอก"]
+        bases:
+          - { "word": "ฟอก", "ref": "th-5396" }
+  - id: "th-8531"
+    target: "ภ"
+    reading: "pɔɔ"
+    ipa: "pʰɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "สำเภา"
+        reading: "sǎm-pao"
+        ipa: "sam˩˩˦.pʰaw˧"
+        words: ["สำเภา"]
+        bases:
+          - { "word": "สำเภา", "base": "สำเภา", "reading": "sǎm-pao" }
+      - target: "ภาพ"
+        reading: "pâap"
+        ipa: "pʰaːp̚˥˩"
+        words: ["ภาพ"]
+        bases:
+          - { "word": "ภาพ", "ref": "th-0825" }
+  - id: "th-8532"
+    target: "ม"
+    reading: "mɔɔ"
+    ipa: "mɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ม้า"
+        reading: "máa"
+        ipa: "maː˦˥"
+        words: ["ม้า"]
+        bases:
+          - { "word": "ม้า", "ref": "th-0931" }
+      - target: "มา"
+        reading: "maa"
+        ipa: "maː˧"
+        words: ["มา"]
+        bases:
+          - { "word": "มา", "ref": "th-0140" }
+  - id: "th-8533"
+    target: "ย"
+    reading: "yɔɔ"
+    ipa: "jɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ยักษ์"
+        reading: "yák"
+        ipa: "jak̚˦˥"
+        words: ["ยักษ์"]
+        bases:
+          - { "word": "ยักษ์", "base": "ยักษ์", "reading": "yák" }
+      - target: "ยำ"
+        reading: "yam"
+        ipa: "jam˧"
+        words: ["ยำ"]
+        bases:
+          - { "word": "ยำ", "ref": "th-5236" }
+  - id: "th-8534"
+    target: "ร"
+    reading: "rɔɔ"
+    ipa: "rɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "เรือ"
+        reading: "rʉʉa"
+        ipa: "rɯa̯˧"
+        words: ["เรือ"]
+        bases:
+          - { "word": "เรือ", "ref": "th-0705" }
+      - target: "รำ"
+        reading: "ram"
+        ipa: "ram˧"
+        words: ["รำ"]
+        bases:
+          - { "word": "รำ", "ref": "th-6493" }
+  - id: "th-8535"
+    target: "ล"
+    reading: "lɔɔ"
+    ipa: "lɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ลิง"
+        reading: "ling"
+        ipa: "liŋ˧"
+        words: ["ลิง"]
+        bases:
+          - { "word": "ลิง", "ref": "th-0934" }
+      - target: "ลง"
+        reading: "long"
+        ipa: "loŋ˧"
+        words: ["ลง"]
+        bases:
+          - { "word": "ลง", "ref": "th-0459" }
+  - id: "th-8536"
+    target: "ว"
+    reading: "wɔɔ"
+    ipa: "wɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "แหวน"
+        reading: "wɛ̌ɛn"
+        ipa: "wɛːn˩˩˦"
+        words: ["แหวน"]
+        bases:
+          - { "word": "แหวน", "ref": "th-0911" }
+      - target: "ว่า"
+        reading: "wâa"
+        ipa: "waː˥˩"
+        words: ["ว่า"]
+        bases:
+          - { "word": "ว่า", "ref": "th-0252" }
+  - id: "th-8537"
+    target: "ศ"
+    reading: "sɔ̌ɔ"
+    ipa: "sɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ศาลา"
+        reading: "sǎa-laa"
+        ipa: "saː˩˩˦.laː˧"
+        words: ["ศาลา"]
+        bases:
+          - { "word": "ศาลา", "base": "ศาลา", "reading": "sǎa-laa" }
+      - target: "ศอ"
+        reading: "sɔ̌ɔ"
+        ipa: "sɔː˩˩˦"
+        words: ["ศอ"]
+        bases:
+          - { "word": "ศอ", "ref": "th-5854" }
+  - id: "th-8538"
+    target: "ษ"
+    reading: "sɔ̌ɔ"
+    ipa: "sɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ฤๅษี"
+        reading: "rʉʉ-sǐi"
+        ipa: "rɯː˧.siː˩˩˦"
+        words: ["ฤๅษี"]
+        bases:
+          - { "word": "ฤๅษี", "base": "ฤๅษี", "reading": "rʉʉ-sǐi" }
+  - id: "th-8539"
+    target: "ส"
+    reading: "sɔ̌ɔ"
+    ipa: "sɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "เสือ"
+        reading: "sʉ̌ʉa"
+        ipa: "sɯa̯˩˩˦"
+        words: ["เสือ"]
+        bases:
+          - { "word": "เสือ", "ref": "th-0935" }
+      - target: "สี"
+        reading: "sǐi"
+        ipa: "siː˩˩˦"
+        words: ["สี"]
+        bases:
+          - { "word": "สี", "ref": "th-0361" }
+  - id: "th-8540"
+    target: "ห"
+    reading: "hɔ̌ɔ"
+    ipa: "hɔː˩˩˦"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "หีบ"
+        reading: "hìip"
+        ipa: "hiːp̚˨˩"
+        words: ["หีบ"]
+        bases:
+          - { "word": "หีบ", "base": "หีบ", "reading": "hìip" }
+      - target: "หู"
+        reading: "hǔu"
+        ipa: "huː˩˩˦"
+        words: ["หู"]
+        bases:
+          - { "word": "หู", "ref": "th-0723" }
+  - id: "th-8541"
+    target: "ฬ"
+    reading: "lɔɔ"
+    ipa: "lɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "จุฬา"
+        reading: "jù-laa"
+        ipa: "tɕu˨˩.laː˧"
+        words: ["จุฬา"]
+        bases:
+          - { "word": "จุฬา", "base": "จุฬา", "reading": "jù-laa" }
+  - id: "th-8542"
+    target: "อ"
+    reading: "ɔɔ"
+    ipa: "ʔɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "อ่าง"
+        reading: "àang"
+        ipa: "ʔaːŋ˨˩"
+        words: ["อ่าง"]
+        bases:
+          - { "word": "อ่าง", "ref": "th-5403" }
+      - target: "อบ"
+        reading: "òp"
+        ipa: "ʔop̚˨˩"
+        words: ["อบ"]
+        bases:
+          - { "word": "อบ", "ref": "th-5235" }
+  - id: "th-8543"
+    target: "ฮ"
+    reading: "hɔɔ"
+    ipa: "hɔː˧"
+    pos: "letter"
+    tags: ["script", "unreviewed"]
+    notes:
+      - { "id": "n1", "kind": "note" }
+    examples:
+      - target: "ฮีโร่"
+        reading: "hii-rôo"
+        ipa: "hiː˧.roː˥˩"
+        words: ["ฮีโร่"]
+        bases:
+          - { "word": "ฮีโร่", "ref": "th-6413" }
+      - target: "ฮาร์ป"
+        reading: "háap"
+        ipa: "haːp̚˦˥"
+        words: ["ฮาร์ป"]
+        bases:
+          - { "word": "ฮาร์ป", "ref": "th-5373" }

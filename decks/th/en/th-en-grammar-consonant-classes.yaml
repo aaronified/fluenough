@@ -1,0 +1,25 @@
+schema: 1
+id: "th-en-grammar-consonant-classes"
+kind: "layer"
+core: "th-grammar-consonant-classes"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "The three consonant classes"
+description: "Ten sounds and the Thai letters that write them, sorted into mid, high and low class. The class of the first letter decides the tone of a syllable. Classes from Wikipedia's table of the Thai alphabet; letter names and readings from English Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The three consonant classes"
+  slot_name: "class"
+  slots: { "mid": "the mid-class letter", "high": "the high-class letter", "low": "the low-class letter" }
+  entries:
+    k: "Letters for one sound, in the three classes: mid-class ก (gɔɔ), high-class ข (kɔ̌ɔ), low-class ค (kɔɔ)."
+    ch: "Letters for one sound, in the three classes: mid-class จ (jɔɔ), high-class ฉ (chɔ̌ɔ), low-class ช (chɔɔ)."
+    t: "Letters for one sound, in the three classes: mid-class ต (dtɔɔ), high-class ถ (tɔ̌ɔ), low-class ท (tɔɔ)."
+    p: "Letters for one sound, in the three classes: mid-class ป (bpɔɔ), high-class ผ (pɔ̌ɔ), low-class พ (pɔɔ)."
+    f: "Letters for one sound, in the three classes: high-class ฝ (fɔ̌ɔ), low-class ฟ (fɔɔ)."
+    s: "Letters for one sound, in the three classes: high-class ส (sɔ̌ɔ), low-class ซ (sɔɔ)."
+    h: "Letters for one sound, in the three classes: high-class ห (hɔ̌ɔ), low-class ฮ (hɔɔ)."
+    d: "Letters for one sound, in the three classes: mid-class ด (dɔɔ)."
+    b: "Letters for one sound, in the three classes: mid-class บ (bɔɔ)."
+    o: "Letters for one sound, in the three classes: mid-class อ (read ɔɔ)."
+  notes: "The 44 Thai consonant letters stand for 21 distinct sounds, so several letters share one sound. They are divided into three classes, middle (klang), high (sung) and low (tam), and the class of the first consonant of a syllable decides which tone it has (Wikipedia, Thai alphabet). In Old Thai, mid sounds were voiceless unaspirated stops, high sounds voiceless aspirated stops or voiceless fricatives, and low sounds were voiced. Today the class is just a property of the letter. A blank cell means no letter of that class writes the sound. The low-class letters that have no high-class match of their own (ง (ngɔɔ), ญ (yɔɔ), น (nɔɔ), ม (mɔɔ), ย (yɔɔ), ร (rɔɔ), ล (lɔɔ), ว (wɔɔ)) are led into high-class tone rules by a silent ห (hɔ̌ɔ) before them. The readings are the letters' names in Wiktionary. Sources: Wikipedia, Thai alphabet (Consonants); Wiktionary entries for each letter."

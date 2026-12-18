@@ -1,0 +1,61 @@
+schema: 1
+id: "th-grammar-consonant-classes"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and examples from English Wikipedia (Thai language; Thai alphabet) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["mid", "high", "low"]
+  entries:
+    - lemma: "k"
+      key: "k"
+      forms: { "mid": "ก", "high": "ข", "low": "ค" }
+      readings: { "mid": "gɔɔ", "high": "kɔ̌ɔ", "low": "kɔɔ" }
+      ipas: { "mid": "kɔː˧", "high": "kʰɔː˩˩˦", "low": "kʰɔː˧" }
+    - lemma: "ch"
+      key: "ch"
+      forms: { "mid": "จ", "high": "ฉ", "low": "ช" }
+      readings: { "mid": "jɔɔ", "high": "chɔ̌ɔ", "low": "chɔɔ" }
+      ipas: { "mid": "tɕɔː˧", "high": "tɕʰɔː˩˩˦", "low": "tɕʰɔː˧" }
+    - lemma: "t"
+      key: "t"
+      forms: { "mid": "ต", "high": "ถ", "low": "ท" }
+      readings: { "mid": "dtɔɔ", "high": "tɔ̌ɔ", "low": "tɔɔ" }
+      ipas: { "mid": "tɔː˧", "high": "tʰɔː˩˩˦", "low": "tʰɔː˧" }
+    - lemma: "p"
+      key: "p"
+      forms: { "mid": "ป", "high": "ผ", "low": "พ" }
+      readings: { "mid": "bpɔɔ", "high": "pɔ̌ɔ", "low": "pɔɔ" }
+      ipas: { "mid": "pɔː˧", "high": "pʰɔː˩˩˦", "low": "pʰɔː˧" }
+    - lemma: "f"
+      key: "f"
+      forms: { "mid": null, "high": "ฝ", "low": "ฟ" }
+      readings: { "high": "fɔ̌ɔ", "low": "fɔɔ" }
+      ipas: { "high": "fɔː˩˩˦", "low": "fɔː˧" }
+    - lemma: "s"
+      key: "s"
+      forms: { "mid": null, "high": "ส", "low": "ซ" }
+      readings: { "high": "sɔ̌ɔ", "low": "sɔɔ" }
+      ipas: { "high": "sɔː˩˩˦", "low": "sɔː˧" }
+    - lemma: "h"
+      key: "h"
+      forms: { "mid": null, "high": "ห", "low": "ฮ" }
+      readings: { "high": "hɔ̌ɔ", "low": "hɔɔ" }
+      ipas: { "high": "hɔː˩˩˦", "low": "hɔː˧" }
+    - lemma: "d"
+      key: "d"
+      forms: { "mid": "ด", "high": null, "low": null }
+      readings: { "mid": "dɔɔ" }
+      ipas: { "mid": "dɔː˧" }
+    - lemma: "b"
+      key: "b"
+      forms: { "mid": "บ", "high": null, "low": null }
+      readings: { "mid": "bɔɔ" }
+      ipas: { "mid": "bɔː˧" }
+    - lemma: "o"
+      key: "o"
+      forms: { "mid": "อ", "high": null, "low": null }
+      readings: { "mid": "ɔɔ" }
+      ipas: { "mid": "ʔɔː˧" }

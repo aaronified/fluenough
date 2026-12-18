@@ -1,0 +1,20 @@
+schema: 1
+id: "th-en-grammar-negation"
+kind: "layer"
+core: "th-grammar-negation"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Saying no"
+description: "The words that negate, with real Tatoeba sentences. Rules from Wikipedia and Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Saying no"
+  slot_name: "form"
+  slots: { "marker": "the word", "example": "a real sentence that uses it" }
+  entries:
+    mai: "Not: put before the verb"
+    "mai-dai": "Did not; cannot"
+    "mai-chai": "No; not"
+    "mai-mi": "To not have; without"
+    "mai-khoei": "Never"
+  notes: "Negation is shown by placing ไม่ (mâi) before the verb (Wikipedia, Thai language): เขา (kǎo) ไม่ (mâi) ตี (dtii) is he is not hitting or he does not hit. Thai verbs do not change for tense or person, so ไม่ (mâi) stays the same. ไม่ได้ (mâi-dâi) is did not or cannot, ไม่ใช่ (mâi-châi) is no or not, ไม่มี (mâi-mii) is to not have or without, and ไม่เคย (mâi-kəəi) is never (Wiktionary). Negative quantification, no children, is ไม่มี (mâi-mii) plus the noun, with no classifier (Wikipedia). Sources: Wikipedia, Thai language (Verbs, Nouns); Wiktionary entries for each word; Tatoeba (CC BY 2.0 FR)."

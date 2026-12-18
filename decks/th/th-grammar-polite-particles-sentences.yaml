@@ -1,0 +1,149 @@
+schema: 1
+id: "th-grammar-polite-particles-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8000"
+    target: "ผมสบายดีครับ"
+    reading: "pǒm sà-baai-dii kráp"
+    ipa: "pʰom˩˩˦ sa˨˩.baːj˧.diː˧ kʰrap̚˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "สบายดี", "ครับ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/9671117" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "สบายดี", "ref": "th-0162" }
+      - { "word": "ครับ", "ref": "th-0246" }
+  - id: "th-8001"
+    target: "มีโต๊ะไหมครับ"
+    reading: "mii dtó mǎi kráp"
+    ipa: "miː˧ toʔ˦˥ maj˩˩˦ kʰrap̚˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["มี", "โต๊ะ", "ไหม", "ครับ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/9671131" }
+    bases:
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "โต๊ะ", "ref": "th-0810" }
+      - { "word": "ไหม", "ref": "th-0039" }
+      - { "word": "ครับ", "ref": "th-0246" }
+  - id: "th-8002"
+    target: "เขาชื่ออะไรครับ"
+    reading: "kǎo chʉ̂ʉ à-rai kráp"
+    ipa: "kʰaw˩˩˦ tɕʰɯː˥˩ ʔa˨˩.raj˧ kʰrap̚˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เขา", "ชื่อ", "อะไร", "ครับ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/9671124" }
+    bases:
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "ชื่อ", "ref": "th-0135" }
+      - { "word": "อะไร", "ref": "th-0031" }
+      - { "word": "ครับ", "ref": "th-0246" }
+  - id: "th-8003"
+    target: "ขออภัยค่ะ"
+    reading: "kɔ̌ɔ à-pai kâ"
+    ipa: "kʰɔː˩˩˦ ʔa˨˩.pʰaj˧ kʰaʔ˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ขอ", "อภัย", "ค่ะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728871" }
+    bases:
+      - { "word": "ขอ", "ref": "th-0495" }
+      - { "word": "อภัย", "base": "อภัย", "reading": "à-pai" }
+      - { "word": "ค่ะ", "ref": "th-0247" }
+  - id: "th-8004"
+    target: "ขออนุญาตค่ะ"
+    reading: "kɔ̌ɔ à-nú-yâat kâ"
+    ipa: "kʰɔː˩˩˦ ʔa˨˩.nu˦˥.jaːt̚˥˩ kʰaʔ˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ขอ", "อนุญาต", "ค่ะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728868" }
+    bases:
+      - { "word": "ขอ", "ref": "th-0495" }
+      - { "word": "อนุญาต", "base": "อนุญาต", "reading": "à-nú-yâat" }
+      - { "word": "ค่ะ", "ref": "th-0247" }
+  - id: "th-8005"
+    target: "ฉันต้องกินยาแก้แพ้ค่ะ"
+    reading: "chǎn dtɔ̂ng gin yaa gɛ̂ɛ pɛ́ɛ kâ"
+    ipa: "tɕʰan˩˩˦ tɔŋ˥˩ kin˧ jaː˧ kɛː˥˩ pʰɛː˦˥ kʰaʔ˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ต้อง", "กิน", "ยา", "แก้", "แพ้", "ค่ะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11920148" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "กิน", "ref": "th-0165" }
+      - { "word": "ยา", "ref": "th-0860" }
+      - { "word": "แก้", "base": "แก้", "reading": "gɛ̂ɛ" }
+      - { "word": "แพ้", "ref": "th-5166" }
+      - { "word": "ค่ะ", "ref": "th-0247" }
+  - id: "th-8006"
+    target: "เขาอยู่ที่ไหนคะ"
+    reading: "kǎo yùu tîi-nǎi ká"
+    ipa: "kʰaw˩˩˦ juː˨˩ tʰiː˥˩.naj˩˩˦ kʰaʔ˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เขา", "อยู่", "ที่ไหน", "คะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1465963" }
+    bases:
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "อยู่", "ref": "th-0139" }
+      - { "word": "ที่ไหน", "ref": "th-0033" }
+      - { "word": "คะ", "ref": "th-0248" }
+  - id: "th-8007"
+    target: "ฉันรักพ่อนะ"
+    reading: "chǎn rák pɔ̂ɔ ná"
+    ipa: "tɕʰan˩˩˦ rak̚˦˥ pʰɔː˥˩ naʔ˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "รัก", "พ่อ", "นะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2235468" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "รัก", "ref": "th-0187" }
+      - { "word": "พ่อ", "ref": "th-0072" }
+      - { "word": "นะ", "ref": "th-0249" }
+  - id: "th-8008"
+    target: "ลองอ่านดูนะ"
+    reading: "lɔɔng àan duu ná"
+    ipa: "lɔːŋ˧ ʔaːn˨˩ duː˧ naʔ˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ลอง", "อ่าน", "ดู", "นะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10504632" }
+    bases:
+      - { "word": "ลอง", "ref": "th-0492" }
+      - { "word": "อ่าน", "ref": "th-0173" }
+      - { "word": "ดู", "ref": "th-0177" }
+      - { "word": "นะ", "ref": "th-0249" }
+  - id: "th-8009"
+    target: "คุณว่าอะไรนะ"
+    reading: "khun wâa à-rai ná"
+    ipa: "kʰun˧ waː˥˩ ʔa˨˩.raj˧ naʔ˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "ว่า", "อะไร", "นะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11533349" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ว่า", "ref": "th-0252" }
+      - { "word": "อะไร", "ref": "th-0031" }
+      - { "word": "นะ", "ref": "th-0249" }

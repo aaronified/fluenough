@@ -1,0 +1,20 @@
+schema: 1
+id: "th-en-grammar-word-order"
+kind: "layer"
+core: "th-grammar-word-order"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Word order"
+description: "The basic order of a Thai sentence, with real Tatoeba sentences. Rules from Wikipedia and Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Word order"
+  slot_name: "form"
+  slots: { "marker": "the word", "example": "a real sentence that uses it" }
+  entries:
+    svo: "Subject, verb, object: the basic order"
+    khong: "Of; the possessor follows it"
+    nan: "That: it follows the noun"
+    maak: "Very, much: it follows the word it modifies"
+    "thi-ni": "Here: place words follow the verb"
+  notes: "Thai is an analytic language whose word order is subject, verb, object, though the subject is often left out; verbs do not inflect, so the relationship between subject and object is shown by word order (Wikipedia, Thai language). Adjectives and adverbs follow the word they modify (คน (kon) อ้วน (ûuan), a fat person). Possession is shown by ของ (kɔ̌ɔng), belonging to, placed in front of the possessor and often left out: แม่ (mɛ̂ɛ) ของ (kɔ̌ɔng) ผม (pǒm), my mother. A demonstrative follows the noun: นี้ (níi) is this and นั้น (nán) is that, and with a classifier the pattern is noun, classifier, demonstrative. Sources: Wikipedia, Thai language (Grammar, Nouns); Wiktionary entries for each word; Tatoeba (CC BY 2.0 FR)."

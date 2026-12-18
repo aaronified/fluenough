@@ -1,0 +1,41 @@
+schema: 1
+id: "th-grammar-classifiers"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "kon"
+      key: "khon"
+      ipa: "kʰon˧"
+      forms: { "marker": "คน", "example": "พวกเขาคือคนแก่สามคน" }
+      readings: { "marker": "kon", "example": "pûuak-kǎo kʉʉ kon gɛ̀ɛ sǎam kon" }
+      ipas: { "marker": "kʰon˧", "example": "pʰua̯k̚˥˩.kʰaw˩˩˦ kʰɯː˧ kʰon˧ kɛː˨˩ saːm˩˩˦ kʰon˧" }
+    - lemma: "dtuua"
+      key: "tua"
+      ipa: "tua̯˧"
+      forms: { "marker": "ตัว", "example": "ฉันมีแมวสองตัว" }
+      readings: { "marker": "dtuua", "example": "chǎn mii mɛɛo sɔ̌ɔng dtuua" }
+      ipas: { "marker": "tua̯˧", "example": "tɕʰan˩˩˦ miː˧ mɛːw˧ sɔːŋ˩˩˦ tua̯˧" }
+    - lemma: "lêm"
+      key: "lem"
+      ipa: "lem˥˩"
+      forms: { "marker": "เล่ม", "example": "เขาให้ฉันยืมหนังสือสองเล่ม" }
+      readings: { "marker": "lêm", "example": "kǎo hâi chǎn yʉʉm nǎng-sʉ̌ʉ sɔ̌ɔng lêm" }
+      ipas: { "marker": "lem˥˩", "example": "kʰaw˩˩˦ haj˥˩ tɕʰan˩˩˦ jɯːm˧ naŋ˩˩˦.sɯː˩˩˦ sɔːŋ˩˩˦ lem˥˩" }
+    - lemma: "kan"
+      key: "khan"
+      ipa: "kʰan˧"
+      forms: { "marker": "คัน", "example": "เราต้องการแท็กซี่สองคัน" }
+      readings: { "marker": "kan", "example": "rao dtɔ̂ng-gaan tɛ́k-sîi sɔ̌ɔng kan" }
+      ipas: { "marker": "kʰan˧", "example": "raw˧ tɔŋ˥˩.kaːn˧ tʰɛk̚˦˥.siː˥˩ sɔːŋ˩˩˦ kʰan˧" }
+    - lemma: "kráng"
+      key: "other-cls"
+      ipa: "kʰraŋ˦˥"
+      forms: { "marker": "ครั้ง", "example": "กรุณาให้นมฉันหนึ่งถ้วย" }
+      readings: { "marker": "kráng", "example": "karunaa hâi nom chǎn nùeng tûai" }
+      ipas: { "marker": "kʰraŋ˦˥", "example": "kaː˧ ruː˧ naː˧ haj˥˩ nom˧ tɕʰan˩˩˦ nɯŋ˨˩ tʰua̯j˥˩" }

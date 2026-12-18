@@ -1,0 +1,61 @@
+schema: 1
+id: "th-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and examples from English Wikipedia (Thai language; Thai alphabet) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["unaspirated", "aspirated", "voiced"]
+  entries:
+    - lemma: "paa"
+      key: "paa"
+      forms: { "unaspirated": "ปา", "aspirated": "พา", "voiced": "บา" }
+      readings: { "unaspirated": "bpaa", "aspirated": "paa", "voiced": "baa" }
+      ipas: { "unaspirated": "paː˧", "aspirated": "pʰaː˧", "voiced": "baː˧" }
+    - lemma: "tii"
+      key: "ti"
+      forms: { "unaspirated": "ตี", "aspirated": "ที", "voiced": "ดี" }
+      readings: { "unaspirated": "dtii", "aspirated": "tii", "voiced": "dii" }
+      ipas: { "unaspirated": "tiː˧", "aspirated": "tʰiː˧", "voiced": "diː˧" }
+    - lemma: "tao"
+      key: "tao"
+      forms: { "unaspirated": "เตา", "aspirated": "เทา", "voiced": "เดา" }
+      readings: { "unaspirated": "dtao", "aspirated": "tao", "voiced": "dao" }
+      ipas: { "unaspirated": "taw˧", "aspirated": "tʰaw˧", "voiced": "daw˧" }
+    - lemma: "tong"
+      key: "tong"
+      forms: { "unaspirated": "ตอง", "aspirated": "ทอง", "voiced": "ดอง" }
+      readings: { "unaspirated": "dtɔɔng", "aspirated": "tɔɔng", "voiced": "dɔɔng" }
+      ipas: { "unaspirated": "tɔːŋ˧", "aspirated": "tʰɔːŋ˧", "voiced": "dɔːŋ˧" }
+    - lemma: "pit"
+      key: "pit"
+      forms: { "unaspirated": "ปิด", "aspirated": "ผิด", "voiced": "บิด" }
+      readings: { "unaspirated": "bpìt", "aspirated": "pìt", "voiced": "bìt" }
+      ipas: { "unaspirated": "pit̚˨˩", "aspirated": "pʰit̚˨˩", "voiced": "bit̚˨˩" }
+    - lemma: "paak"
+      key: "paak"
+      forms: { "unaspirated": "ปาก", "aspirated": "ผาก", "voiced": "บาก" }
+      readings: { "unaspirated": "bpàak", "aspirated": "pàak", "voiced": "bàak" }
+      ipas: { "unaspirated": "paːk̚˨˩", "aspirated": "pʰaːk̚˨˩", "voiced": "baːk̚˨˩" }
+    - lemma: "kao"
+      key: "kao"
+      forms: { "unaspirated": "เก่า", "aspirated": "เข่า", "voiced": null }
+      readings: { "unaspirated": "gào", "aspirated": "kào" }
+      ipas: { "unaspirated": "kaw˨˩", "aspirated": "kʰaw˨˩" }
+    - lemma: "klong"
+      key: "klong"
+      forms: { "unaspirated": "กลอง", "aspirated": "คลอง", "voiced": null }
+      readings: { "unaspirated": "glɔɔng", "aspirated": "klɔɔng" }
+      ipas: { "unaspirated": "klɔːŋ˧", "aspirated": "kʰlɔːŋ˧" }
+    - lemma: "kon"
+      key: "kon"
+      forms: { "unaspirated": "ก้น", "aspirated": "ข้น", "voiced": null }
+      readings: { "unaspirated": "gôn", "aspirated": "kôn" }
+      ipas: { "unaspirated": "kon˥˩", "aspirated": "kʰon˥˩" }
+    - lemma: "chong"
+      key: "chong"
+      forms: { "unaspirated": "จ้อง", "aspirated": "ช่อง", "voiced": null }
+      readings: { "unaspirated": "jɔ̂ng", "aspirated": "chɔ̂ng" }
+      ipas: { "unaspirated": "tɕɔŋ˥˩", "aspirated": "tɕʰɔŋ˥˩" }

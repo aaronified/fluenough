@@ -1,0 +1,316 @@
+schema: 1
+id: "th-situation-phrases"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "situations", "unreviewed"]
+cards:
+  - id: "th-8700"
+    target: "ผมต้องการแท็กซี่ไปสนามบิน"
+    reading: "pǒm dtɔ̂ng-gaan tɛ́k-sîi bpai sà-nǎam-bin"
+    ipa: "pʰom˩˩˦ tɔŋ˥˩.kaːn˧ tʰɛk̚˦˥.siː˥˩ paj˧ sa˨˩.naːm˩˩˦.bin˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "ต้องการ", "แท็กซี่", "ไป", "สนามบิน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10116406" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "แท็กซี่", "ref": "th-0703" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "สนามบิน", "ref": "th-0710" }
+  - id: "th-8701"
+    target: "ฉันจะหาแท็กซี่ได้ที่ไหน?"
+    reading: "chǎn jà hǎa tɛ́k-sîi dâai tîi-nǎi"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ haː˩˩˦ tʰɛk̚˦˥.siː˥˩ daːj˥˩ tʰiː˥˩.naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "จะ", "หา", "แท็กซี่", "ได้", "ที่ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669402" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "หา", "ref": "th-0207" }
+      - { "word": "แท็กซี่", "ref": "th-0703" }
+      - { "word": "ได้", "ref": "th-0190" }
+      - { "word": "ที่ไหน", "ref": "th-0033" }
+  - id: "th-8702"
+    target: "เราจะนั่งแท็กซี่กันไหม?"
+    reading: "rao jà nâng tɛ́k-sîi gan mǎi"
+    ipa: "raw˧ tɕaʔ˨˩ naŋ˥˩ tʰɛk̚˦˥.siː˥˩ kan˧ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "จะ", "นั่ง", "แท็กซี่", "กัน", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714324" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "นั่ง", "ref": "th-0171" }
+      - { "word": "แท็กซี่", "ref": "th-0703" }
+      - { "word": "กัน", "base": "กัน", "reading": "gan" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8703"
+    target: "ร้านอาหารอยู่ที่ไหน?"
+    reading: "ráan-aa-hǎan yùu tîi-nǎi"
+    ipa: "raːn˦˥.ʔaː˧.haːn˩˩˦ juː˨˩ tʰiː˥˩.naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ร้านอาหาร", "อยู่", "ที่ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8994541" }
+    bases:
+      - { "word": "ร้านอาหาร", "ref": "th-0678" }
+      - { "word": "อยู่", "ref": "th-0139" }
+      - { "word": "ที่ไหน", "ref": "th-0033" }
+  - id: "th-8705"
+    target: "ฉันหิว!"
+    reading: "chǎn hǐu"
+    ipa: "tɕʰan˩˩˦ hiw˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "หิว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878415" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "หิว", "ref": "th-0324" }
+  - id: "th-8706"
+    target: "ฉันกระหายน้ำ"
+    reading: "chǎn grà-hǎai nám"
+    ipa: "tɕʰan˩˩˦ kra˨˩.haːj˩˩˦ naːm˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "กระหาย", "น้ำ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878429" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "กระหาย", "base": "กระหาย", "reading": "grà-hǎai" }
+      - { "word": "น้ำ", "ref": "th-0010" }
+  - id: "th-8707"
+    target: "ขอกาแฟเพิ่มได้ไหม"
+    reading: "kɔ̌ɔ gaa-fɛɛ pə̂əm dâai mǎi"
+    ipa: "kʰɔː˩˩˦ kaː˧.fɛː˧ pʰɤːm˥˩ daːj˥˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ขอ", "กาแฟ", "เพิ่ม", "ได้", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8703195" }
+    bases:
+      - { "word": "ขอ", "ref": "th-0495" }
+      - { "word": "กาแฟ", "ref": "th-0571" }
+      - { "word": "เพิ่ม", "ref": "th-0283" }
+      - { "word": "ได้", "ref": "th-0190" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8708"
+    target: "ฉันป่วย"
+    reading: "chǎn bpùai"
+    ipa: "tɕʰan˩˩˦ pua̯j˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ป่วย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7784337" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ป่วย", "ref": "th-0328" }
+  - id: "th-8709"
+    target: "ฉันปวดหัว"
+    reading: "chǎn bpùuat-hǔua"
+    ipa: "tɕʰan˩˩˦ pua̯t̚˨˩.hua̯˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ปวดหัว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692081" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ปวดหัว", "base": "ปวดหัว", "reading": "bpùuat-hǔua" }
+  - id: "th-8710"
+    target: "ฉันปวดท้อง"
+    reading: "chǎn bpùuat tɔ́ɔng"
+    ipa: "tɕʰan˩˩˦ pua̯t̚˨˩ tʰɔːŋ˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ปวด", "ท้อง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878468" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ปวด", "base": "ปวด", "reading": "bpùuat" }
+      - { "word": "ท้อง", "ref": "th-0735" }
+  - id: "th-8711"
+    target: "โทรหาโรงพยาบาล"
+    reading: "too-hǎa roong-pá-yaa-baan"
+    ipa: "tʰoː˧.haː˩˩˦ roːŋ˧.pʰa˦˥.jaː˧.baːn˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["โทรหา", "โรงพยาบาล"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8722763" }
+    bases:
+      - { "word": "โทรหา", "base": "โทรหา", "reading": "too-hǎa" }
+      - { "word": "โรงพยาบาล", "ref": "th-0768" }
+  - id: "th-8712"
+    target: "เลี้ยวซ้าย"
+    reading: "líao sáai"
+    ipa: "lia̯w˦˥ saːj˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เลี้ยว", "ซ้าย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675741" }
+    bases:
+      - { "word": "เลี้ยว", "ref": "th-0683" }
+      - { "word": "ซ้าย", "ref": "th-0437" }
+  - id: "th-8713"
+    target: "ธนาคารอยู่ที่ไหน?"
+    reading: "tá-naa-kaan yùu tîi-nǎi"
+    ipa: "tʰa˦˥.naː˧.kʰaːn˧ juː˨˩ tʰiː˥˩.naj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ธนาคาร", "อยู่", "ที่ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8850915" }
+    bases:
+      - { "word": "ธนาคาร", "ref": "th-0770" }
+      - { "word": "อยู่", "ref": "th-0139" }
+      - { "word": "ที่ไหน", "ref": "th-0033" }
+  - id: "th-8714"
+    target: "พวกเราหลงทาง"
+    reading: "pûuak-rao lǒng-taang"
+    ipa: "pʰua̯k̚˥˩.raw˧ loŋ˩˩˦.tʰaːŋ˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["พวกเรา", "หลงทาง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8703150" }
+    bases:
+      - { "word": "พวกเรา", "ref": "th-0049" }
+      - { "word": "หลงทาง", "base": "หลงทาง", "reading": "lǒng-taang" }
+  - id: "th-8716"
+    target: "ฉันกำลังรอรถไฟ"
+    reading: "chǎn gam-lang rɔɔ rót-fai"
+    ipa: "tɕʰan˩˩˦ kam˧.laŋ˧ rɔː˧ rot̚˦˥.faj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "กำลัง", "รอ", "รถไฟ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714402" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "กำลัง", "ref": "th-0224" }
+      - { "word": "รอ", "ref": "th-0206" }
+      - { "word": "รถไฟ", "ref": "th-0700" }
+  - id: "th-8717"
+    target: "ฉันต้องการกุญแจ"
+    reading: "chǎn dtɔ̂ng-gaan gun-jɛɛ"
+    ipa: "tɕʰan˩˩˦ tɔŋ˥˩.kaːn˧ kun˧.tɕɛː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ต้องการ", "กุญแจ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8673162" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "กุญแจ", "ref": "th-0820" }
+  - id: "th-8718"
+    target: "ผมไม่มีกุญแจห้องนี้"
+    reading: "pǒm mâi-mii gun-jɛɛ hɔ̂ng níi"
+    ipa: "pʰom˩˩˦ maj˥˩.miː˧ kun˧.tɕɛː˧ hɔŋ˥˩ niː˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "ไม่มี", "กุญแจ", "ห้อง", "นี้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10531684" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ไม่มี", "base": "ไม่มี", "reading": "mâi-mii" }
+      - { "word": "กุญแจ", "ref": "th-0820" }
+      - { "word": "ห้อง", "ref": "th-0289" }
+      - { "word": "นี้", "ref": "th-0056" }
+  - id: "th-8719"
+    target: "มีจดหมายมาให้ฉันบ้างไหม?"
+    reading: "mii jòt-mǎai maa hâi chǎn bâng mǎi"
+    ipa: "miː˧ tɕot̚˨˩.maːj˩˩˦ maː˧ haj˥˩ tɕʰan˩˩˦ baŋ˥˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["มี", "จดหมาย", "มา", "ให้", "ฉัน", "บ้าง", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728810" }
+    bases:
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "จดหมาย", "ref": "th-0826" }
+      - { "word": "มา", "ref": "th-0140" }
+      - { "word": "ให้", "ref": "th-0180" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "บ้าง", "base": "บ้าง", "reading": "bâng" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8720"
+    target: "คุณมีเงินสดไหม?"
+    reading: "khun mii ngən-sòt mǎi"
+    ipa: "kʰun˧ miː˧ ŋɤn˧.sot̚˨˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "มี", "เงินสด", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8703092" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "เงินสด", "ref": "th-0675" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8722"
+    target: "ขอโทษค่ะ"
+    reading: "khǒo thôot kâ"
+    ipa: "kʰɔː˩˩˦ tʰoːt˥˩ kʰaʔ˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ขอโทษ", "ค่ะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728870" }
+    bases:
+      - { "word": "ขอโทษ", "base": "ขอโทษ", "reading": "khǒo thôot" }
+      - { "word": "ค่ะ", "ref": "th-0247" }
+  - id: "th-8723"
+    target: "ขอโทษครับ"
+    reading: "khǒo thôot kráp"
+    ipa: "kʰɔː˩˩˦ tʰoːt˥˩ kʰrap̚˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ขอโทษ", "ครับ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728869" }
+    bases:
+      - { "word": "ขอโทษ", "base": "ขอโทษ", "reading": "khǒo thôot" }
+      - { "word": "ครับ", "ref": "th-0246" }
+  - id: "th-8724"
+    target: "เจอกันพรุ่งนี้"
+    reading: "jəə-gan prûng-níi"
+    ipa: "tɕɤː˧.kan˧ pʰruŋ˥˩.niː˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เจอกัน", "พรุ่งนี้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8681567" }
+    bases:
+      - { "word": "เจอกัน", "base": "เจอกัน", "reading": "jəə-gan" }
+      - { "word": "พรุ่งนี้", "ref": "th-0402" }
+  - id: "th-8726"
+    target: "โทรหาตำรวจ!"
+    reading: "too-hǎa dtam-rùuat"
+    ipa: "tʰoː˧.haː˩˩˦ tam˧.rua̯t̚˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["โทรหา", "ตำรวจ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878487" }
+    bases:
+      - { "word": "โทรหา", "base": "โทรหา", "reading": "too-hǎa" }
+      - { "word": "ตำรวจ", "ref": "th-0529" }

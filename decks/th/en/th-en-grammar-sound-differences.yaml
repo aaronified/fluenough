@@ -1,0 +1,28 @@
+schema: 1
+id: "th-en-grammar-sound-differences"
+kind: "layer"
+core: "th-grammar-sound-differences"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Aspirated and unaspirated"
+description: "Ten sets of Thai words told apart by the first sound: unaspirated, aspirated or voiced. English has no unaspirated p, t or k at the start of a word. Every word and every reading is from English Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Aspirated and unaspirated"
+  slot_name: "onset"
+  slots:
+    unaspirated: "the unaspirated onset (p, t, k, ch)"
+    aspirated: "the aspirated onset (ph, th, kh, chh)"
+    voiced: "the voiced onset (b, d)"
+  entries:
+    paa: "Same place, a different onset: ปา (bpaa) to throw at; พา (paa) to lead; to bring; บา (baa) boy; young man."
+    ti: "Same place, a different onset: ตี (dtii) to hit; to strike; ที (tii) chance, occasion, opportunity, time; round, turn; ดี (dii) good:."
+    tao: "Same place, a different onset: เตา (dtao) cooking stove; oven; เทา (tao) grey; เดา (dao) to guess."
+    tong: "Same place, a different onset: ตอง (dtɔɔng) big leaf, especially banana leaf; ทอง (tɔɔng) gold; ดอง (dɔɔng) to pickle: to preserve or steep in brine or other liquid."
+    pit: "Same place, a different onset: ปิด (bpìt) to close; ผิด (pìt) wrong, incorrect; บิด (bìt) to twist."
+    paak: "Same place, a different onset: ปาก (bpàak) mouth; lip; ผาก (pàak) forehead; บาก (bàak) to bevel; to incise."
+    kao: "Same place, a different onset: เก่า (gào) old; เข่า (kào) knee."
+    klong: "Same place, a different onset: กลอง (glɔɔng) drum; คลอง (klɔɔng) watercourse, either natural or artificial."
+    kon: "Same place, a different onset: ก้น (gôn) buttocks, rear; ข้น (kôn) thick, concentrated."
+    chong: "Same place, a different onset: จ้อง (jɔ̂ng) to stare; to gaze; ช่อง (chɔ̂ng) opening; hole."
+  notes: "Standard Thai distinguishes three voice-onset times among plosive and affricate consonants: voiced, tenuis (unvoiced, unaspirated) and aspirated (Wikipedia, Thai language). English has a voiced b and an aspirated ph, but not the unaspirated p, which in English occurs only after an s, as in spin. The same holds for t and d (for example ตี (dtii) against ที (tii) against ดี (dii)), and for k and kh, and for ch. The Wiktionary readings write the unaspirated sounds bp, dt and g, the aspirated ones ph, th and kh, and the voiced ones b and d. A blank cell means there is no voiced sound in that place of the mouth for k and ch. Sources: Wikipedia, Thai language (Phonology); Wiktionary entries for each word."

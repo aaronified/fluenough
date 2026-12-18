@@ -1,0 +1,21 @@
+schema: 1
+id: "th-en-grammar-comparison"
+kind: "layer"
+core: "th-grammar-comparison"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Comparing things"
+description: "The words that compare, with real Tatoeba sentences. Rules from Wikipedia and Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Comparing things"
+  slot_name: "form"
+  slots: { "marker": "the word", "example": "a real sentence that uses it" }
+  entries:
+    kwaa: "More than: A adjective kwaa B"
+    "thi-sut": "The most: A adjective thi-sut"
+    "mak-kwaa": "More than"
+    thao: "To the extent of; equal"
+    muean: "Same, similar; like"
+    "koen-pai": "Too much"
+  notes: "Adjectives and adverbs follow the word they modify. A comparative takes the form A X กว่า (gwàa) B, A is more X than B; the superlative is A X ที่สุด (tîi-sùt), A is the most X (Wikipedia, Thai language): เขา (kǎo) อ้วน (ûuan) กว่า (gwàa) ฉัน (chǎn), he or she is fatter than me. Thai adjectives are complete predicates, so no word for to be is needed. เท่า (tâo) compares equal amounts, เหมือน (mʉ̌ʉan) means the same or like, and เกินไป (gəən-bpai) means too much (Wiktionary). Sources: Wikipedia, Thai language (Adjectives and adverbs); Wiktionary entries for each word; Tatoeba (CC BY 2.0 FR)."

@@ -1,0 +1,25 @@
+schema: 1
+id: "th-en-grammar-subordinate-clauses"
+kind: "layer"
+core: "th-grammar-subordinate-clauses"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Joining clauses"
+description: "The words that join a clause to another, with real Tatoeba sentences. Rules from Wikipedia and Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Joining clauses"
+  slot_name: "form"
+  slots: { "marker": "the word", "example": "a real sentence that uses it" }
+  entries:
+    thi: "That, which, who: the relative word"
+    sueng: "A relative word: which"
+    tha: "If"
+    phro: "Because"
+    muea: "When"
+    kon: "Before"
+    lang: "After"
+    tae: "But"
+    phuea: "For"
+    chon: "Until"
+  notes: "Thai joins clauses with linking words and does not change the verb. ที่ (tîi) is the relative pronoun: that, which, who, where or when; it can follow a noun, as in คน (kon) ที่ (tîi) อ้วน (ûuan) เร็ว (reo), a person who becomes fat quickly (Wikipedia, Thai language). ซึ่ง (sʉ̂ng) is another relative word. ถ้า (tâa) is if, เพราะ (prɔ́) is because, เมื่อ (mʉ̂ʉa) is when, ก่อน (gɔ̀ɔn) is before, หลัง (lǎng) is after, แต่ (tàe) is but, เพื่อ (pʉ̂ʉa) is for, and จน (jon) is until (Wiktionary). Sources: Wikipedia, Thai language (Adjectives and adverbs); Wiktionary entries for each word; Tatoeba (CC BY 2.0 FR)."

@@ -1,0 +1,41 @@
+schema: 1
+id: "th-grammar-word-order"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "pǒm"
+      key: "svo"
+      ipa: "pʰom˩˩˦"
+      forms: { "marker": "ผม", "example": "ฉันคือครู" }
+      readings: { "marker": "pǒm", "example": "chǎn kʉʉ kruu" }
+      ipas: { "marker": "pʰom˩˩˦", "example": "tɕʰan˩˩˦ kʰɯː˧ kʰruː˧" }
+    - lemma: "kɔ̌ɔng"
+      key: "khong"
+      ipa: "kʰɔːŋ˩˩˦"
+      forms: { "marker": "ของ", "example": "ของคุณดีกว่า" }
+      readings: { "marker": "kɔ̌ɔng", "example": "kɔ̌ɔng khun dii-gwàa" }
+      ipas: { "marker": "kʰɔːŋ˩˩˦", "example": "kʰɔːŋ˩˩˦ kʰun˧ diː˧.kwaː˨˩" }
+    - lemma: "nán"
+      key: "nan"
+      ipa: "nan˦˥"
+      forms: { "marker": "นั้น", "example": "แม่น้ำสายนั้นยาว" }
+      readings: { "marker": "nán", "example": "mɛ̂ɛ-náam sǎai nán yaao" }
+      ipas: { "marker": "nan˦˥", "example": "mɛː˥˩.naːm˦˥ saːj˩˩˦ nan˦˥ jaːw˧" }
+    - lemma: "mâak"
+      key: "maak"
+      ipa: "maːk̚˥˩"
+      forms: { "marker": "มาก", "example": "มันดีมาก" }
+      readings: { "marker": "mâak", "example": "man dii mâak" }
+      ipas: { "marker": "maːk̚˥˩", "example": "man˧ diː˧ maːk̚˥˩" }
+    - lemma: "tîi-nîi"
+      key: "thi-ni"
+      ipa: "tʰiː˥˩.niː˥˩"
+      forms: { "marker": "ที่นี่", "example": "เราจะไปที่นั่น" }
+      readings: { "marker": "tîi-nîi", "example": "rao jà bpai tîi-nân" }
+      ipas: { "marker": "tʰiː˥˩.niː˥˩", "example": "raw˧ tɕaʔ˨˩ paj˧ tʰiː˥˩.nan˥˩" }
