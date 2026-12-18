@@ -1,0 +1,87 @@
+schema: 1
+id: "ca-services-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-9560"
+    target: "Necessito un segell."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #875445 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/875445)" }
+    bases: [{ word: "Necessito", ref: "ca-0185" }]
+  - id: "ca-9561"
+    target: "Ara estic de servei."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1519294 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1519294)" }
+    bases: [{ word: "estic", ref: "ca-0150" }]
+  - id: "ca-9562"
+    target: "Ja hem pagat el lloguer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12495731 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495731)" }
+    bases: [{ word: "hem", ref: "ca-0152" }, { word: "pagat", ref: "ca-0370" }, { word: "el", ref: "ca-0041" }]
+  - id: "ca-9563"
+    target: "Passi-ho bé a la seva cita."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9808832 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9808832)" }
+    bases: [{ word: "Passi", ref: "ca-0396" }, { word: "ho", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }]
+  - id: "ca-9564"
+    target: "Passa-t'ho bé en la teva cita."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9808833 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9808833)" }
+    bases: [{ word: "Passa", ref: "ca-0396" }, { word: "t'ho", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "teva", ref: "ca-0053" }]
+  - id: "ca-9565"
+    target: "Passeu-vos-ho bé en la vostra cita."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9808834 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9808834)" }
+    bases: [{ word: "Passeu", ref: "ca-0396" }, { word: "vos", ref: "ca-0051" }, { word: "ho", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "vostra", ref: "ca-0056" }]
+  - id: "ca-9566"
+    target: "Teniu assegurança mèdica?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1527505 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1527505)" }
+    bases: [{ word: "Teniu", ref: "ca-0151" }, { word: "mèdica", base: "mèdic" }]
+  - id: "ca-9567"
+    target: "Pot pesar aquest paquet?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #877508 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/877508)" }
+    bases: [{ word: "Pot", ref: "ca-0157" }, { word: "pesar", base: "pesar" }]
+  - id: "ca-9568"
+    target: "Vaig comprar alguns segells."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #878112 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/878112)" }
+    bases: [{ word: "Vaig", ref: "ca-0154" }, { word: "alguns", base: "algun" }, { word: "segells", ref: "ca-6306" }]
+  - id: "ca-9569"
+    target: "Haig de comprar segells."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1448137 by el_vecino, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1448137)" }
+    bases: [{ word: "Haig", base: "he" }, { word: "segells", ref: "ca-6306" }]
+  - id: "ca-9570"
+    target: "M'estàs proposant una cita?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10041518 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10041518)" }
+    bases: [{ word: "M'estàs", ref: "ca-0150" }, { word: "proposant", base: "proposar" }, { word: "una", ref: "ca-0009" }]
+  - id: "ca-9571"
+    target: "No m'interessa la seva vida privada."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #878051 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/878051)" }
+    bases: [{ word: "m'interessa", base: "interessar" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }, { word: "vida", base: "vida" }, { word: "privada", ref: "ca-6334" }]
+  - id: "ca-9572"
+    target: "Quants paquets de cigarrets fuma al dia?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11444377 by Grst4Ntmlgystz485791, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11444377)" }
+    bases: [{ word: "Quants", ref: "ca-0038" }, { word: "paquets", ref: "ca-6305" }, { word: "cigarrets", base: "cigarret" }, { word: "fuma", base: "fumar" }, { word: "al", ref: "ca-0339" }]
