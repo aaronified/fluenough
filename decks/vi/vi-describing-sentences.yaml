@@ -43,7 +43,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "nghĩ", ref: "vi-0202" }, { word: "là", ref: "vi-0167" }, { word: "tôi", ref: "vi-0003" }, { word: "giàu", ref: "vi-0354" }]
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "nghĩ", ref: "vi-0202" }, { word: "là", base: "là" }, { word: "tôi", ref: "vi-0003" }, { word: "giàu", ref: "vi-0354" }]
   - id: "vi-8070"
     target: "Tôi rất tức giận!"
     ipa: "toi˧˧ zət̚˧˦ tɨk̚˧˦ zən˧˨ʔ"
@@ -92,7 +92,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "tôi", ref: "vi-0003" }, { word: "rất", ref: "vi-0214" }, { word: "là", ref: "vi-0167" }, { word: "mệt", ref: "vi-0340" }]
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "tôi", ref: "vi-0003" }, { word: "rất", ref: "vi-0214" }, { word: "là", base: "là" }, { word: "mệt", ref: "vi-0340" }]
   - id: "vi-8077"
     target: "Cậu bé đó rất thông minh."
     ipa: "kəw˧˨ʔ ʔɓɛ˧˦ ʔɗɔ˧˦ zət̚˧˦ tʰəwŋ͡m˧˧ mïŋ˧˧"
@@ -148,7 +148,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "đủ", ref: "vi-0288" }, { word: "cam", ref: "vi-0382" }]
+    bases: [{ word: "Không", ref: "vi-0002" }, { word: "có", base: "có" }, { word: "đủ", ref: "vi-0288" }, { word: "cam", ref: "vi-0382" }]
   - id: "vi-8085"
     target: "Tôi no rồi!"
     ipa: "toi˧˧ nɔ˧˧ zoj˨˩"

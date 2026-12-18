@@ -1,11 +1,11 @@
-# Sources read: 25 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+# Sources read: 24 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
 schema: 1
 id: "vi-things-sentences"
 part: "core"
 kind: "vocab"
 language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
 license: "CC-BY-SA-4.0"
-source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13339889, #13340159, #1558401, #9001471, #11395197, #13592510, #14028742, #13344264, #9007256, #9769385, #13840924, #5404943, #9865539, #9865541, #1574522, #1581632, #13173224, #11273296, #1584392, #13634543, #13901235, #14034948, #9183316, #8956545, #13634586; English sentence ids #10025450, #9480088, #289578, #2549424, #55767, #13592066, #8833746, #687752, #56215, #8106463, #13839751, #5401668, #4328913, #4328913, #242914, #13451452, #12319748, #5649273, #67878, #3821763, #2117539, #13985906, #413821, #5942226, #3374145; word glosses and IPA from English Wiktionary (CC BY-SA)"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13339889, #13340159, #1558401, #9001471, #11395197, #13592510, #14028742, #13344264, #9007256, #9769385, #13840924, #5404943, #9865539, #9865541, #1581632, #13173224, #11273296, #1584392, #13634543, #13901235, #14034948, #9183316, #8956545, #13634586; English sentence ids #10025450, #9480088, #289578, #2549424, #55767, #13592066, #8833746, #687752, #56215, #8106463, #13839751, #5401668, #4328913, #4328913, #13451452, #12319748, #5649273, #67878, #3821763, #2117539, #13985906, #413821, #5942226, #3374145; word glosses and IPA from English Wiktionary (CC BY-SA)"
 theme: "things"
 tags: ["unreviewed"]
 cards:
@@ -15,7 +15,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "cái", ref: "vi-0931" }, { word: "đó", ref: "vi-0070" }, { word: "cho", ref: "vi-0187" }, { word: "tôi", ref: "vi-0003" }]
+    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "cái", ref: "vi-0931" }, { word: "đó", ref: "vi-0070" }, { word: "cho", base: "cho" }, { word: "tôi", ref: "vi-0003" }]
   - id: "vi-8247"
     target: "Cái nào là cái nào?"
     ipa: "kaːj˧˦ naːw˨˩ laː˨˩ kaːj˧˦ naːw˨˩"
@@ -107,13 +107,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Cái", ref: "vi-0931" }, { word: "túi", ref: "vi-0754" }, { word: "này", ref: "vi-0068" }, { word: "nặng", ref: "vi-0320" }, { word: "quá", ref: "vi-0215" }]
-  - id: "vi-8260"
-    target: "Không có gió hôm nay."
-    ipa: "xəwŋ˧˧ kɔ˧˦ zɔ˧˦ hom˧˧ naj˧˧"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "gió", ref: "vi-0965" }, { word: "hôm", base: "hôm" }, { word: "nay", base: "nay" }]
   - id: "vi-8261"
     target: "Không, tôi không có báo."
     ipa: "xəwŋ˧˧ toi˧˧ xəwŋ˧˧ kɔ˧˦ ʔɓaːw˧˦"
@@ -127,7 +120,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "cho", ref: "vi-0187" }, { word: "tôi", ref: "vi-0003" }, { word: "ba", ref: "vi-0124" }, { word: "cái", ref: "vi-0931" }]
+    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "cho", base: "cho" }, { word: "tôi", ref: "vi-0003" }, { word: "ba", ref: "vi-0124" }, { word: "cái", ref: "vi-0931" }]
   - id: "vi-8263"
     target: "Tôi đọc báo mỗi ngày."
     ipa: "toi˧˧ ʔɗawk͡p̚˧˨ʔ ʔɓaːw˧˦ moj˦ˀ˥ ŋaj˨˩"
@@ -141,7 +134,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hôm", ref: "vi-0443" }, { word: "đó", ref: "vi-0070" }, { word: "có", ref: "vi-0166" }, { word: "gió", ref: "vi-0965" }, { word: "mạnh", ref: "vi-0352" }]
+    bases: [{ word: "Hôm", ref: "vi-0443" }, { word: "đó", ref: "vi-0070" }, { word: "có", base: "có" }, { word: "gió", ref: "vi-0965" }, { word: "mạnh", ref: "vi-0352" }]
   - id: "vi-8265"
     target: "Tôi muốn một cái."
     ipa: "toi˧˧ muən˧˦ mot˨˩ kaːj˧˦"
