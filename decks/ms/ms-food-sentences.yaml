@@ -1,12 +1,11 @@
-# Sources read: 7 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+# Sources read: 6 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
 schema: 1
 id: "ms-food-sentences"
 part: "core"
 kind: "vocab"
 language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
 license: "CC-BY-SA-4.0"
-source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #3936576, #720237, #3936575, #3936585, #3936590, #10156879, #10655085; English sentence ids #255926, #60350, #405769, #2635296, #252663, #2645021, #318572"
-theme: "food"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #3936576, #720237, #3936575, #3936585, #3936590, #10655085; English sentence ids #255926, #60350, #405769, #2635296, #252663, #318572"
 tags: ["unreviewed"]
 cards:
   - id: "ms-8532"
@@ -40,12 +39,6 @@ cards:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Saya", ref: "ms-0003" }, { word: "hendak", ref: "ms-0163" }, { word: "makan", ref: "ms-0149" }, { word: "pai", ref: "ms-0544" }, { word: "epal", ref: "ms-0515" }]
   - id: "ms-8537"
-    target: "Terima kasih untuk kopi ini."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Terima kasih", ref: "ms-0017" }, { word: "untuk", ref: "ms-0212" }, { word: "kopi", ref: "ms-0516" }, { word: "ini", ref: "ms-0048" }]
-  - id: "ms-8538"
     target: "Ada sedikit susu di dalam botol itu."
     pos: "phrase"
     notes:
