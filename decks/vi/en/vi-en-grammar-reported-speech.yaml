@@ -1,0 +1,27 @@
+schema: 1
+id: "vi-en-grammar-reported-speech"
+kind: "layer"
+core: "vi-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reporting what is said"
+description: "10 words for this topic, each with its Wiktionary gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Vietnamese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reporting what is said"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "rang": "rằng, that. We think that ..."
+    "noi": "nói, to speak, to talk, to say, to tell. Do you speak English?"
+    "bao": "bảo, to inform. She told me we don't need to come on Monday."
+    "hoi": "hỏi, to ask. \"What's your name?\" I asked."
+    "ke": "kể, to tell. My wife and I tell each other everything."
+    "nghe-noi": "nghe nói, to hear it said that. I heard that he was very rich."
+    "theo": "theo, according to. According to the US Census..."
+    "tra-loi": "trả lời, to answer. He answered briefly."
+    "hua": "hứa, to promise. You broke your promises."
+    "yeu-cau": "yêu cầu, to demand. This position doesn't require a degree."
+  notes: "A report of speech or thought is joined to what was said with rằng, that (Chúng tôi nghĩ rằng ..., we think that ...), or with là. Verbs that introduce it are nói, to say, bảo, to tell, hỏi, to ask, kể, to tell a story, trả lời, to answer, and thấy, to feel or think; theo means according to. Sources: the Wiktionary entry of each word. Wiktionary glosses: rằng = that; nói = to speak, to talk, to say, to tell; bảo = to inform; hỏi = to ask; kể = to tell; nghe nói = to hear it said that; theo = according to; trả lời = to answer; hứa = to promise; yêu cầu = to demand. Not checked by a native speaker."

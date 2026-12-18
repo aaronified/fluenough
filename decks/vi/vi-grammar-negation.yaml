@@ -1,0 +1,51 @@
+# Sources read: 6 words, glosses and IPA from English Wiktionary entries; 5 Wiktionary examples, 1 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-negation"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "không"
+      key: "khong"
+      ipa: "xəwŋ˧˧"
+      forms:
+        "marker": "không"
+        "example": "Tôi không phải là người Việt."
+    - lemma: "chẳng"
+      key: "chang"
+      ipa: "t͡ɕaŋ˧˩"
+      forms:
+        "marker": "chẳng"
+        "example": "Hôm nay chẳng có gió."
+      ipas:
+        "marker": "t͡ɕaŋ˧˩"
+        "example": "hom˧˧ naj˧˧ t͡ɕaŋ˧˩ kɔ˧˦ zɔ˧˦"
+    - lemma: "chả"
+      key: "cha"
+      ipa: "t͡ɕaː˧˩"
+      forms:
+        "marker": "chả"
+        "example": "Tau chả biết."
+    - lemma: "chưa"
+      key: "chua"
+      ipa: "t͡ɕɨə˧˧"
+      forms:
+        "marker": "chưa"
+        "example": "Mày chưa chết hử?"
+    - lemma: "đâu"
+      key: "dau"
+      ipa: "ʔɗəw˧˧"
+      forms:
+        "marker": "đâu"
+        "example": "Anh mày đâu có làm ba cái chuyện vặt này!"
+    - lemma: "không bao giờ"
+      key: "khong-bao-gio"
+      ipa: "xəwŋ͡m˧˧ ʔɓaːw˧˧ zəː˨˩"
+      forms:
+        "marker": "không bao giờ"
+        "example": "Nó không bao giờ nghe lời tôi cả."

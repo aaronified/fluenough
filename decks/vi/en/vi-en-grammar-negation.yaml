@@ -1,0 +1,23 @@
+schema: 1
+id: "vi-en-grammar-negation"
+kind: "layer"
+core: "vi-grammar-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying no"
+description: "6 words for this topic, each with its Wiktionary gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Vietnamese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Saying no"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "khong": "không, Negates the meaning of the modified verb or adjective: not. I am not a Vietnamese."
+    "chang": "chẳng, not at all. There is no wind today."
+    "cha": "chả, not at all. I haven't a clue."
+    "chua": "chưa, not yet. You're not dead yet, huh?"
+    "dau": "đâu, no. The hell you think I am? I ain't do this kinda crap!"
+    "khong-bao-gio": "không bao giờ, never. She never listens to me"
+  notes: "Vietnamese has several words for not. Wiktionary's entries give: không negates the verb or adjective it stands before; chẳng and chả mean not at all; chưa means not yet; đâu after a verb phrase can add a strong denial. Sources: the Wiktionary entries of these words. Wiktionary glosses: không = Negates the meaning of the modified verb or adjective: not; chẳng = not at all; chả = not at all; chưa = not yet; đâu = no; không bao giờ = never. Not checked by a native speaker."

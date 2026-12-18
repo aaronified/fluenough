@@ -1,0 +1,450 @@
+# Sources read: Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17), each word of which is a word the course teaches, or the topic word itself.
+schema: 1
+id: "vi-grammar-question-particles-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "vi-11500"
+    target: "Tôi có thể về nhà không?"
+    ipa: "toi˧˧ kɔ˧˦ tʰe˧˩ ve˨˩ ɲaː˨˩ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11501"
+    target: "Tôi có nên trả lời không?"
+    ipa: "toi˧˧ kɔ˧˦ nen˧˧ t͡ɕaː˧˩ ləːj˨˩ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", base: "có" }, { word: "nên", ref: "vi-0258" }, { word: "trả", base: "trả" }, { word: "lời", base: "lời" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11502"
+    target: "Xe của bạn có mới không?"
+    ipa: "sɛ˧˧ kuə˧˩ ɓan˨˩ kɔ˧˦ məːj˧˦ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Xe", ref: "vi-0781" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }, { word: "có", base: "có" }, { word: "mới", base: "mới" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11503"
+    target: "Bạn đã nói với tôi à?"
+    ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ nɔj˧˦ vəːj˧˦ toi˧˧ ʔaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "nói", ref: "vi-0175" }, { word: "với", base: "với" }, { word: "tôi", ref: "vi-0003" }, { word: "à", ref: "vi-0045" }]
+  - id: "vi-11504"
+    target: "Bạn đang nói về tôi à?"
+    ipa: "ɓan˨˩ ʔɗaːŋ˧˧ nɔj˧˦ ve˨˩ toi˧˧ ʔaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đang", ref: "vi-0219" }, { word: "nói", ref: "vi-0175" }, { word: "về", base: "về" }, { word: "tôi", ref: "vi-0003" }, { word: "à", ref: "vi-0045" }]
+  - id: "vi-11505"
+    target: "Bạn không đọc biển báo à?"
+    ipa: "ɓan˨˩ xəwŋ˧˧ ʔɗawk͡p̚˧˨ʔ ʔɓiən˧˩ ʔɓaːw˧˦ ʔaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "không", ref: "vi-0002" }, { word: "đọc", ref: "vi-0179" }, { word: "biển", base: "biển" }, { word: "báo", base: "báo" }, { word: "à", ref: "vi-0045" }]
+  - id: "vi-11507"
+    target: "Không đúng hả?"
+    ipa: "xəwŋ˧˧ ʔɗʊwŋ͡m˧˦ haː˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Không", ref: "vi-0002" }, { word: "đúng", ref: "vi-0268" }, { word: "hả", base: "hả" }]
+  - id: "vi-11508"
+    target: "Hôm qua là thứ mấy nhỉ?"
+    ipa: "hom˧˧ kwaː˧˧ laː˨˩ tʰɨ˧˦ məj˧˦ ɲi˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hôm", base: "hôm" }, { word: "qua", base: "qua" }, { word: "là", ref: "vi-0167" }, { word: "thứ", base: "thứ" }, { word: "mấy", ref: "vi-0041" }, { word: "nhỉ", base: "nhỉ" }]
+  - id: "vi-11509"
+    target: "Bạn giỏi nấu ăn nhỉ."
+    ipa: "ɓan˨˩ zɔj˧˩ nəw˧˦ ʔan˧˧ ɲi˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "giỏi", ref: "vi-0396" }, { word: "nấu", base: "nấu" }, { word: "ăn", base: "ăn" }, { word: "nhỉ", base: "nhỉ" }]
+  - id: "vi-11510"
+    target: "Các bạn thích mưa nhỉ."
+    ipa: "kaːk̚˧˦ ɓan˨˩ tʰïk̟̚˧˦ mɨə˧˧ ɲi˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Các", ref: "vi-0063" }, { word: "bạn", ref: "vi-0004" }, { word: "thích", ref: "vi-0171" }, { word: "mưa", ref: "vi-0966" }, { word: "nhỉ", base: "nhỉ" }]
+  - id: "vi-11511"
+    target: "Tại sao tôi phải sợ chứ?"
+    ipa: "taːj˧˨ʔ saːw˧˧ toi˧˧ faːj˧˩ səː˧˨ʔ t͡ɕɨ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tại", base: "tại" }, { word: "sao", base: "sao" }, { word: "tôi", ref: "vi-0003" }, { word: "phải", ref: "vi-0273" }, { word: "sợ", ref: "vi-0359" }, { word: "chứ", base: "chứ" }]
+  - id: "vi-11512"
+    target: "Bạn tin anh ta, đúng chứ?"
+    ipa: "ɓan˨˩ tin˧˧ ʔajŋ̟˧˧ taː˧˧ ʔɗʊwŋ͡m˧˦ t͡ɕɨ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "tin", base: "tin" }, { word: "anh", ref: "vi-0052" }, { word: "ta", base: "ta" }, { word: "đúng", ref: "vi-0268" }, { word: "chứ", base: "chứ" }]
+  - id: "vi-11513"
+    target: "Cậu mang theo nhiều tiền chứ?"
+    ipa: "kəw˧˨ʔ maːŋ˧˧ tʰɛw˧˧ ɲiəw˨˩ tiən˨˩ t͡ɕɨ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cậu", base: "cậu" }, { word: "mang", ref: "vi-0491" }, { word: "theo", ref: "vi-0485" }, { word: "nhiều", ref: "vi-0251" }, { word: "tiền", ref: "vi-0596" }, { word: "chứ", base: "chứ" }]
+  - id: "vi-11514"
+    target: "Bạn cũng là một trong số những người đó ư?"
+    ipa: "ɓan˨˩ kʊwŋ͡m˦ˀ˥ laː˨˩ mot˨˩ t͡ɕawŋ͡m˧˧ so˧˦ ɲɨŋ˦ˀ˥ ŋɨəj˨˩ ʔɗɔ˧˦ ʔɨ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "cũng", ref: "vi-0217" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "trong", ref: "vi-0465" }, { word: "số", base: "số" }, { word: "những", ref: "vi-0064" }, { word: "người", ref: "vi-0075" }, { word: "đó", ref: "vi-0070" }, { word: "ư", base: "ư" }]
+  - id: "vi-11515"
+    target: "Sao không ai báo cho tôi?"
+    ipa: "saːw˧˧ xəwŋ˧˧ ʔaːj˧˧ ʔɓaːw˧˦ t͡ɕɔ˧˧ toi˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "không", ref: "vi-0002" }, { word: "ai", ref: "vi-0032" }, { word: "báo", base: "báo" }, { word: "cho", ref: "vi-0187" }, { word: "tôi", ref: "vi-0003" }]
+  - id: "vi-11516"
+    target: "Sao bạn không nhìn vào gương?"
+    ipa: "saːw˧˧ ɓan˨˩ xəwŋ˧˧ ɲin˨˩ vaːw˨˩ ɣɨəŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "bạn", ref: "vi-0004" }, { word: "không", ref: "vi-0002" }, { word: "nhìn", ref: "vi-0177" }, { word: "vào", ref: "vi-0205" }, { word: "gương", ref: "vi-0942" }]
+  - id: "vi-11517"
+    target: "Sao cô ta lại ở đây chứ?"
+    ipa: "saːw˧˧ ko˧˧ taː˧˧ laːj˧˨ʔ ʔəː˧˩ ʔɗəj˧˧ t͡ɕɨ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "cô", ref: "vi-0057" }, { word: "ta", base: "ta" }, { word: "lại", ref: "vi-0235" }, { word: "ở", ref: "vi-0168" }, { word: "đây", ref: "vi-0071" }, { word: "chứ", base: "chứ" }]
+  - id: "vi-11518"
+    target: "Tôi biết cái gì sai rồi."
+    ipa: "toi˧˧ ʔɓiət̚˧˦ kaːj˧˦ zi˨˩ saːj˧˧ zoj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "biết", ref: "vi-0173" }, { word: "cái", ref: "vi-0931" }, { word: "gì", ref: "vi-0033" }, { word: "sai", ref: "vi-0269" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-11519"
+    target: "Bây giờ anh muốn cái gì?"
+    ipa: "ʔɓəj˧˧ zəː˨˩ ʔajŋ̟˧˧ muən˧˦ kaːj˧˦ zi˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "anh", ref: "vi-0052" }, { word: "muốn", ref: "vi-0169" }, { word: "cái", ref: "vi-0931" }, { word: "gì", ref: "vi-0033" }]
+  - id: "vi-11520"
+    target: "Tôi muốn thứ gì đó ngọt."
+    ipa: "toi˧˧ muən˧˦ tʰɨ˧˦ zi˨˩ ʔɗɔ˧˦ ŋɔt̚˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "muốn", ref: "vi-0169" }, { word: "thứ", ref: "vi-0987" }, { word: "gì", ref: "vi-0033" }, { word: "đó", ref: "vi-0070" }, { word: "ngọt", ref: "vi-0371" }]
+  - id: "vi-11521"
+    target: "Hôm qua nó đã đi đâu?"
+    ipa: "hom˧˧ kwaː˧˧ nɔ˧˦ ʔɗaː˦ˀ˥ ʔɗi˧˧ ʔɗəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hôm", base: "hôm" }, { word: "qua", base: "qua" }, { word: "nó", ref: "vi-0060" }, { word: "đã", ref: "vi-0218" }, { word: "đi", ref: "vi-0163" }, { word: "đâu", ref: "vi-0035" }]
+  - id: "vi-11522"
+    target: "Tối qua bạn đã đi đâu?"
+    ipa: "toj˧˦ kwaː˧˧ ɓan˨˩ ʔɗaː˦ˀ˥ ʔɗi˧˧ ʔɗəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tối", base: "tối" }, { word: "qua", ref: "vi-0484" }, { word: "bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "đi", ref: "vi-0163" }, { word: "đâu", ref: "vi-0035" }]
+  - id: "vi-11523"
+    target: "Con sông này chảy từ đâu?"
+    ipa: "kɔn˧˧ səwŋ͡m˧˧ naj˨˩ t͡ɕaj˧˩ tɨ˨˩ ʔɗəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Con", base: "con" }, { word: "sông", ref: "vi-0887" }, { word: "này", ref: "vi-0068" }, { word: "chảy", ref: "vi-4042" }, { word: "từ", ref: "vi-0483" }, { word: "đâu", ref: "vi-0035" }]
+  - id: "vi-11524"
+    target: "Ra bãi biển đi lối nào?"
+    ipa: "zaː˧˧ ʔɓaːj˦ˀ˥ ʔɓiən˧˩ ʔɗi˧˧ loj˧˦ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ra", ref: "vi-0204" }, { word: "bãi", base: "bãi" }, { word: "biển", base: "biển" }, { word: "đi", ref: "vi-0163" }, { word: "lối", ref: "vi-3856" }, { word: "nào", ref: "vi-0034" }]
+  - id: "vi-11525"
+    target: "Để xem bạn có gì nào."
+    ipa: "ʔɗe˧˩ sɛm˧˧ ɓan˨˩ kɔ˧˦ zi˨˩ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Để", ref: "vi-0260" }, { word: "xem", ref: "vi-0178" }, { word: "bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "gì", ref: "vi-0033" }, { word: "nào", base: "nào" }]
+  - id: "vi-11526"
+    target: "Mày biết những ngôn ngữ nào?"
+    ipa: "maj˨˩ ʔɓiət̚˧˦ ɲɨŋ˦ˀ˥ ŋon˧˧ ŋɨ˦ˀ˥ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mày", base: "mày" }, { word: "biết", ref: "vi-0173" }, { word: "những", ref: "vi-0064" }, { word: "ngôn", base: "ngôn" }, { word: "ngữ", base: "ngữ" }, { word: "nào", ref: "vi-0034" }]
+  - id: "vi-11527"
+    target: "Ai đã viết quyển sách này?"
+    ipa: "ʔaːj˧˧ ʔɗaː˦ˀ˥ viət̚˧˦ kwiən˧˩ sajk̟̚˧˦ naj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ai", ref: "vi-0032" }, { word: "đã", ref: "vi-0218" }, { word: "viết", ref: "vi-0180" }, { word: "quyển", base: "quyển" }, { word: "sách", ref: "vi-0934" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-11528"
+    target: "Ai đã bán nhà của họ?"
+    ipa: "ʔaːj˧˧ ʔɗaː˦ˀ˥ ʔɓaːn˧˦ ɲaː˨˩ kuə˧˩ hɔ˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ai", ref: "vi-0032" }, { word: "đã", ref: "vi-0218" }, { word: "bán", ref: "vi-0186" }, { word: "nhà", ref: "vi-0871" }, { word: "của", base: "của" }, { word: "họ", ref: "vi-0061" }]
+  - id: "vi-11529"
+    target: "Không có ai ở tầng dưới."
+    ipa: "xəwŋ˧˧ kɔ˧˦ ʔaːj˧˧ ʔəː˧˩ təŋ˨˩ zɨəj˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "ai", ref: "vi-0032" }, { word: "ở", ref: "vi-0168" }, { word: "tầng", ref: "vi-1017" }, { word: "dưới", ref: "vi-0468" }]
+  - id: "vi-11530"
+    target: "Cái nhẫn này bao nhiêu tiền?"
+    ipa: "kaːj˧˦ ɲən˦ˀ˥ naj˨˩ ʔɓaːw˧˧ ɲiəw˧˧ tiən˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "nhẫn", ref: "vi-1058" }, { word: "này", ref: "vi-0068" }, { word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }, { word: "tiền", ref: "vi-0596" }]
+  - id: "vi-11531"
+    target: "Cái nhẫn này giá bao nhiêu?"
+    ipa: "kaːj˧˦ ɲən˦ˀ˥ naj˨˩ zaː˧˦ ʔɓaːw˧˧ ɲiəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "nhẫn", ref: "vi-1058" }, { word: "này", ref: "vi-0068" }, { word: "giá", ref: "vi-0750" }, { word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }]
+  - id: "vi-11532"
+    target: "Chiếc áo len bao nhiêu tiền?"
+    ipa: "t͡ɕiək̚˧˦ ʔaːw˧˦ lɛn˧˧ ʔɓaːw˧˧ ɲiəw˧˧ tiən˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chiếc", base: "chiếc" }, { word: "áo", ref: "vi-1043" }, { word: "len", ref: "vi-1064" }, { word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }, { word: "tiền", ref: "vi-0596" }]
+  - id: "vi-11533"
+    target: "Bạn hay ngủ lúc mấy giờ?"
+    ipa: "ɓan˨˩ haj˧˧ ŋu˧˩ lʊwk͡p̚˧˦ məj˧˦ zəː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "hay", ref: "vi-0232" }, { word: "ngủ", ref: "vi-0181" }, { word: "lúc", ref: "vi-0431" }, { word: "mấy", ref: "vi-0041" }, { word: "giờ", ref: "vi-0416" }]
+  - id: "vi-11534"
+    target: "Bạn học bơi năm mấy tuổi?"
+    ipa: "ɓan˨˩ hawk͡p̚˧˨ʔ ʔɓəːj˧˧ nam˧˧ məj˧˦ tuəj˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "học", ref: "vi-0159" }, { word: "bơi", ref: "vi-0511" }, { word: "năm", base: "năm" }, { word: "mấy", ref: "vi-0041" }, { word: "tuổi", ref: "vi-0146" }]
+  - id: "vi-11535"
+    target: "Mấy cái đó màu vàng."
+    ipa: "məj˧˦ kaːj˧˦ ʔɗɔ˧˦ maw˨˩ vaːŋ˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mấy", ref: "vi-0041" }, { word: "cái", ref: "vi-0931" }, { word: "đó", ref: "vi-0070" }, { word: "màu", ref: "vi-0385" }, { word: "vàng", ref: "vi-0376" }]
+  - id: "vi-11536"
+    target: "Bao giờ bạn sẽ tốt nghiệp?"
+    ipa: "ʔɓaːw˧˧ zəː˨˩ ɓan˨˩ sɛ˦ˀ˥ tot̚˧˦ ŋiəp̚˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "bạn", ref: "vi-0004" }, { word: "sẽ", ref: "vi-0220" }, { word: "tốt", base: "tốt" }, { word: "nghiệp", base: "nghiệp" }]
+  - id: "vi-11537"
+    target: "Bao giờ bạn tốt nghiệp?"
+    ipa: "ʔɓaːw˧˧ zəː˨˩ ɓan˨˩ tot̚˧˦ ŋiəp̚˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "bạn", ref: "vi-0004" }, { word: "tốt", base: "tốt" }, { word: "nghiệp", base: "nghiệp" }]
+  - id: "vi-11538"
+    target: "Bao giờ thì bạn sẽ làm xong việc đó?"
+    ipa: "ʔɓaːw˧˧ zəː˨˩ tʰi˨˩ ɓan˨˩ sɛ˦ˀ˥ laːm˨˩ sawŋ͡m˧˧ viək̚˧˨ʔ ʔɗɔ˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bao", base: "bao" }, { word: "giờ", base: "giờ" }, { word: "thì", base: "thì" }, { word: "bạn", ref: "vi-0004" }, { word: "sẽ", ref: "vi-0220" }, { word: "làm", ref: "vi-0160" }, { word: "xong", ref: "vi-0244" }, { word: "việc", ref: "vi-0587" }, { word: "đó", ref: "vi-0070" }]
+  - id: "vi-11539"
+    target: "Khi nào thì trời lại mưa?"
+    ipa: "xi˧˧ naːw˨˩ tʰi˨˩ t͡ɕəːj˨˩ laːj˧˨ʔ mɨə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Khi", base: "khi" }, { word: "nào", base: "nào" }, { word: "thì", base: "thì" }, { word: "trời", ref: "vi-0969" }, { word: "lại", ref: "vi-0235" }, { word: "mưa", ref: "vi-0966" }]
+  - id: "vi-11540"
+    target: "Khi nào pháo hoa bắt đầu?"
+    ipa: "xi˧˧ naːw˨˩ faːw˧˦ hwaː˧˧ ʔɓat̚˧˦ ʔɗəw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Khi", base: "khi" }, { word: "nào", base: "nào" }, { word: "pháo", base: "pháo" }, { word: "hoa", base: "hoa" }, { word: "bắt", base: "bắt" }, { word: "đầu", base: "đầu" }]
+  - id: "vi-11541"
+    target: "Bạn hay nghe nhạc khi nào?"
+    ipa: "ɓan˨˩ haj˧˧ ŋɛ˧˧ ɲaːk̚˧˨ʔ xi˧˧ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "hay", ref: "vi-0232" }, { word: "nghe", ref: "vi-0176" }, { word: "nhạc", ref: "vi-0974" }, { word: "khi", base: "khi" }, { word: "nào", base: "nào" }]
+  - id: "vi-11542"
+    target: "Tại sao chúng ta lại nghèo?"
+    ipa: "taːj˧˨ʔ saːw˧˧ t͡ɕʊwŋ͡m˧˦ taː˧˧ laːj˧˨ʔ ŋɛw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tại", base: "tại" }, { word: "sao", base: "sao" }, { word: "chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "lại", ref: "vi-0235" }, { word: "nghèo", ref: "vi-0355" }]
+  - id: "vi-11543"
+    target: "Tại sao họ lại tức giận?"
+    ipa: "taːj˧˨ʔ saːw˧˧ hɔ˧˨ʔ laːj˧˨ʔ tɨk̚˧˦ zən˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tại", base: "tại" }, { word: "sao", base: "sao" }, { word: "họ", ref: "vi-0061" }, { word: "lại", ref: "vi-0235" }, { word: "tức", base: "tức" }, { word: "giận", base: "giận" }]
+  - id: "vi-11544"
+    target: "Tôi có thể hỏi tại sao không?"
+    ipa: "toi˧˧ kɔ˧˦ tʰe˧˩ hɔj˧˩ taːj˧˨ʔ saːw˧˧ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "hỏi", ref: "vi-0191" }, { word: "tại", base: "tại" }, { word: "sao", base: "sao" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11545"
+    target: "Bạn đã trả lời thế nào?"
+    ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ t͡ɕaː˧˩ ləːj˨˩ tʰe˧˦ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "trả", base: "trả" }, { word: "lời", base: "lời" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }]
+  - id: "vi-11546"
+    target: "Lớp mới của bạn thế nào?"
+    ipa: "ləːp̚˧˦ məːj˧˦ kuə˧˩ ɓan˨˩ tʰe˧˦ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lớp", ref: "vi-3100" }, { word: "mới", base: "mới" }, { word: "của", base: "của" }, { word: "bạn", ref: "vi-0004" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }]
+  - id: "vi-11547"
+    target: "Bạn đã cảm thấy như thế nào?"
+    ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ kaːm˧˩ tʰəj˧˦ ɲɨ˧˧ tʰe˧˦ naːw˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "cảm", base: "cảm" }, { word: "thấy", base: "thấy" }, { word: "như", base: "như" }, { word: "thế", base: "thế" }, { word: "nào", base: "nào" }]
+  - id: "vi-11548"
+    target: "Cái đó tốt hay xấu?"
+    ipa: "kaːj˧˦ ʔɗɔ˧˦ tot˧˥ haj˧˧ səw˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cái", ref: "vi-0931" }, { word: "đó", ref: "vi-0070" }, { word: "tốt", ref: "vi-0008" }, { word: "hay", base: "hay" }, { word: "xấu", ref: "vi-0311" }]
+  - id: "vi-11549"
+    target: "Bạn có muốn cái này hay không?"
+    ipa: "ɓan˨˩ kɔ˧˦ muən˧˦ kaːj˧˦ naj˨˩ haj˧˧ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", base: "có" }, { word: "muốn", ref: "vi-0169" }, { word: "cái", ref: "vi-0931" }, { word: "này", ref: "vi-0068" }, { word: "hay", base: "hay" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11550"
+    target: "Bạn muốn uống trà hay cà phê?"
+    ipa: "ɓan˨˩ muən˧˦ ʔuəŋ˧˦ t͡ɕaː˨˩ haj˧˧ kaː˨˩ fe˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "muốn", ref: "vi-0169" }, { word: "uống", ref: "vi-0162" }, { word: "trà", ref: "vi-0677" }, { word: "hay", base: "hay" }, { word: "cà", base: "cà" }, { word: "phê", base: "phê" }]
+  - id: "vi-11551"
+    target: "Mày tin nó, có phải không?"
+    ipa: "maj˨˩ tin˧˧ nɔ˧˦ kɔ˧˦ faːj˧˩ xəwŋ͡m˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mày", base: "mày" }, { word: "tin", base: "tin" }, { word: "nó", ref: "vi-0060" }, { word: "có", base: "có" }, { word: "phải", base: "phải" }, { word: "không", base: "không" }]
+  - id: "vi-11552"
+    target: "Bạn muốn tôi đi, phải không?"
+    ipa: "ɓan˨˩ muən˧˦ toi˧˧ ʔɗi˧˧ faːj˧˩ xəwŋ͡m˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "muốn", ref: "vi-0169" }, { word: "tôi", ref: "vi-0003" }, { word: "đi", ref: "vi-0163" }, { word: "phải", base: "phải" }, { word: "không", base: "không" }]
+  - id: "vi-11553"
+    target: "Bạn đang buồn ngủ có phải không?"
+    ipa: "ɓan˨˩ ʔɗaːŋ˧˧ ʔɓuən˨˩ ŋu˧˩ kɔ˧˦ faːj˧˩ xəwŋ͡m˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đang", ref: "vi-0219" }, { word: "buồn", base: "buồn" }, { word: "ngủ", base: "ngủ" }, { word: "có", base: "có" }, { word: "phải", base: "phải" }, { word: "không", base: "không" }]
+  - id: "vi-11554"
+    target: "Ông ta hài lòng chưa?"
+    ipa: "ʔəwŋ͡m˧˧ taː˧˧ haːj˨˩ lawŋ͡m˨˩ t͡ɕɨə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ông", ref: "vi-0055" }, { word: "ta", base: "ta" }, { word: "hài", base: "hài" }, { word: "lòng", base: "lòng" }, { word: "chưa", ref: "vi-0225" }]
+  - id: "vi-11556"
+    target: "Bác sĩ đã ăn chưa?"
+    ipa: "ʔɓaːk̚˧˦ si˦ˀ˥ ʔɗaː˦ˀ˥ ʔan˧˧ t͡ɕɨə˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bác", base: "bác" }, { word: "sĩ", base: "sĩ" }, { word: "đã", ref: "vi-0218" }, { word: "ăn", ref: "vi-0161" }, { word: "chưa", ref: "vi-0225" }]

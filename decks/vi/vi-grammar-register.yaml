@@ -1,0 +1,102 @@
+# Sources read: 11 words, glosses and IPA from English Wiktionary entries; 4 Wiktionary examples, 7 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-register"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "vâng"
+      key: "vang"
+      ipa: "vəŋ˨˩"
+      forms:
+        "marker": "vâng"
+        "example": "Vâng, tôi nhận được rồi!"
+      ipas:
+        "marker": "vəŋ˨˩"
+        "example": "vəŋ˨˩ toi˧˧ ɲən˧˨ʔ ʔɗɨək̚˧˨ʔ zoj˨˩"
+    - lemma: "ạ"
+      key: "a"
+      ipa: "ʔaː˧˨ʔ"
+      forms:
+        "marker": "ạ"
+        "example": "Chào cụ ạ!"
+    - lemma: "xin"
+      key: "xin"
+      ipa: "sin˧˧"
+      forms:
+        "marker": "xin"
+        "example": "Xin bạn hãy nói chậm lại."
+      ipas:
+        "marker": "sin˧˧"
+        "example": "sin˧˧ ɓan˨˩ haj˦ˀ˥ nɔj˧˦ t͡ɕəm˧˨ʔ laːj˧˨ʔ"
+    - lemma: "làm ơn"
+      key: "lam-on"
+      ipa: "laːm˨˩ ʔəːn˧"
+      forms:
+        "marker": "làm ơn"
+        "example": "Làm ơn vặn nhỏ nhạc xuống."
+      ipas:
+        "marker": "laːm˨˩ ʔəːn˧"
+        "example": "laːm˨˩ ʔəːn˧ van˧˨ʔ ɲɔ˧˩ ɲaːk̚˧˨ʔ suəŋ˧˦"
+    - lemma: "mời"
+      key: "moi"
+      ipa: "məːj˨˩"
+      forms:
+        "marker": "mời"
+        "example": "Bạn mời ai cũng được."
+      ipas:
+        "marker": "məːj˨˩"
+        "example": "ɓan˨˩ məːj˨˩ ʔaːj˧˧ kʊwŋ͡m˦ˀ˥ ʔɗɨək̚˧˨ʔ"
+    - lemma: "nhé"
+      key: "nhe"
+      ipa: "ɲɛ˧˦"
+      forms:
+        "marker": "nhé"
+        "example": "Tiện thể mua dùm tớ hộp sữa nhé !"
+    - lemma: "nhỉ"
+      key: "nhi"
+      ipa: "ɲi˧˩"
+      forms:
+        "marker": "nhỉ"
+        "example": "Chắc hay lắm nhỉ?"
+      ipas:
+        "marker": "ɲi˧˩"
+        "example": "t͡ɕak̚˧˦ haj˧˧ lam˧˦ ɲi˧˩"
+    - lemma: "ngài"
+      key: "ngai"
+      ipa: "ŋaːj˨˩"
+      forms:
+        "marker": "ngài"
+        "example": "Ngài có mấy chiếc xe ô tô?"
+      ipas:
+        "marker": "ŋaːj˨˩"
+        "example": "ŋaːj˨˩ kɔ˧˦ məj˧˦ t͡ɕiək̚˧˦ sɛ˧˧ ʔo˧˧ to˧˧"
+    - lemma: "xin lỗi"
+      key: "xin-loi"
+      ipa: "sin lo̞j˧˩"
+      forms:
+        "marker": "xin lỗi"
+        "example": "Xin lỗi, tớ không cố ý."
+    - lemma: "xin chào"
+      key: "xin-chao"
+      ipa: "sin t͡ɕaːw˨˩"
+      forms:
+        "marker": "xin chào"
+        "example": "Xin chào, bạn còn đó không?"
+      ipas:
+        "marker": "sin t͡ɕaːw˨˩"
+        "example": "sin t͡ɕaːw˨˩ ɓan˨˩ kɔn˨˩ ʔɗɔ˧˦ xəwŋ˧˧"
+    - lemma: "chào"
+      key: "chao"
+      ipa: "t͡ɕaːw˨˩"
+      forms:
+        "marker": "chào"
+        "example": "Tôi không bao giờ chào tạm biệt."
+      ipas:
+        "marker": "t͡ɕaːw˨˩"
+        "example": "toi˧˧ xəwŋ͡m˧˧ ʔɓaːw˧˧ zəː˨˩ t͡ɕaːw˨˩ taːm˧˩ ɓiət˨˩"
