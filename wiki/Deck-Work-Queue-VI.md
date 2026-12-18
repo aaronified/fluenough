@@ -41,3 +41,9 @@ The one Sonnet review found blocking defects (wrong-sense and definition glosses
 Left for the owner: a Vietnamese speaker's review of `docs/review-queue/vi.md` (especially whether the words are A1 level, the kinship-pronoun glosses, regional tags, and the sense picked for polysemous words). Branch to delete after merge: `decks/vi-a1-wave1`.
 
 Lesson: for an isolating language, Wiktionary's compound lemmas make hand-named lists workable but the glosses of the commonest words (pronouns, tense markers, báo, đường) are long or not the everyday sense, so a verbatim-substring override per word is needed.
+
+## Completion pass 2026-12-17: culture
+
+Built on `decks/vi-c-culture` (PR #2244): 72 culture cards in `vi-culture-1..4`, 57 proverbs in `vi-proverbs-1..3`, 16 creators. Details, sources and rights basis: [Plan-Culture-Vietnamese](Plan-Culture-Vietnamese.md).
+
+Gaps against the target of 72 culture cards: none in count. Gaps in quality: 50 of the 72 are not matched on Vietnamese Wikisource (the work is not there or the pages could not be fetched in the rate limit), and syllable meanings are defaults that can be the wrong sense in context. Sources tried: English Wiktionary (kaikki dump), Vietnamese Wikisource (api, one request per second, 429 honoured), English Wikipedia REST summaries, Wikidata. No host was blocked. Not built: cards by authors who died after 1955 (rights), translations of foreign works, lines whose words have no Wiktionary sense.
