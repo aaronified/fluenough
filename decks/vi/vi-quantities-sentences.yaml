@@ -1,11 +1,11 @@
-# Sources read: 10 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+# Sources read: 8 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
 schema: 1
 id: "vi-quantities-sentences"
 part: "core"
 kind: "vocab"
 language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
 license: "CC-BY-SA-4.0"
-source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #3486819, #8991254, #11364005, #5740, #5150474, #8991253, #11534960, #13173073, #12543184, #13935374; English sentence ids #2179032, #2246010, #11364004, #1476, #775922, #2246010, #434680, #12278507, #1476, #12278507; word glosses and IPA from English Wiktionary (CC BY-SA)"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #3486819, #8991254, #11364005, #5740, #5150474, #8991253, #11534960, #12543184; English sentence ids #2179032, #2246010, #11364004, #1476, #775922, #2246010, #434680, #1476; word glosses and IPA from English Wiktionary (CC BY-SA)"
 theme: "quantities"
 tags: ["unreviewed"]
 cards:
@@ -58,13 +58,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Đủ", ref: "vi-0288" }, { word: "rồi", ref: "vi-0243" }]
-  - id: "vi-8062"
-    target: "Đủ rồi."
-    ipa: "ʔɗu˧˩ zoj˨˩"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Đủ", ref: "vi-0288" }, { word: "rồi", ref: "vi-0243" }]
   - id: "vi-8063"
     target: "Bạn chưa đủ nhanh"
     ipa: "ɓan˨˩ t͡ɕɨə˧˧ ʔɗu˧˩ ɲajŋ̟˧˧"
@@ -72,10 +65,3 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "chưa", ref: "vi-0225" }, { word: "đủ", ref: "vi-0288" }, { word: "nhanh", ref: "vi-0240" }]
-  - id: "vi-8064"
-    target: "đủ rồi"
-    ipa: "ʔɗu˧˩ zoj˨˩"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "đủ", ref: "vi-0288" }, { word: "rồi", ref: "vi-0243" }]
