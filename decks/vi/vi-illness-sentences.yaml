@@ -1,0 +1,53 @@
+# Sources read: 6 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-illness-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13640304, #13640305, #13640902, #13657217, #13582198, #13249754; English sentence ids #4394818, #4394818, #2549409, #5828678, #13581900, #5909765; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "illness"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8320"
+    target: "Chúng tôi mệt mỏi."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ met̚˧˨ʔ mɔj˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "mệt", base: "mệt" }, { word: "mỏi", base: "mỏi" }]
+  - id: "vi-8321"
+    target: "Chúng ta mệt mỏi."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ met̚˧˨ʔ mɔj˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "mệt", base: "mệt" }, { word: "mỏi", base: "mỏi" }]
+  - id: "vi-8322"
+    target: "Bạn đang chảy máu."
+    ipa: "ɓan˨˩ ʔɗaːŋ˧˧ t͡ɕaj˧˩ maw˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đang", ref: "vi-0219" }, { word: "chảy", base: "chảy" }, { word: "máu", base: "máu" }]
+  - id: "vi-8323"
+    target: "Tôi hắt hơi."
+    ipa: "toi˧˧ hat̚˧˦ həːj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "hắt", base: "hắt" }, { word: "hơi", base: "hơi" }]
+  - id: "vi-8324"
+    target: "Nó tự gãy."
+    ipa: "nɔ˧˦ tɨ˧˨ʔ ɣaj˦ˀ˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "tự", ref: "vi-0254" }, { word: "gãy", ref: "vi-2619" }]
+  - id: "vi-8325"
+    target: "Tôi vẫn chưa hoàn toàn hồi phục."
+    ipa: "toi˧˧ vən˦ˀ˥ t͡ɕɨə˧˧ hwaːn˨˩ twaːn˨˩ hoj˨˩ fʊwk͡p̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "vẫn", ref: "vi-0224" }, { word: "chưa", ref: "vi-0225" }, { word: "hoàn", base: "hoàn" }, { word: "toàn", base: "toàn" }, { word: "hồi", base: "hồi" }, { word: "phục", base: "phục" }]

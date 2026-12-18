@@ -1,0 +1,186 @@
+# Sources read: 25 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-places-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13340942, #10669084, #10669085, #9722367, #13896368, #13173326, #13712825, #13351027, #1554967, #14032837, #4786144, #11373418, #13896439, #13333753, #9741695, #9002530, #1574392, #13351014, #9031479, #9704827, #13334019, #14109338, #9034114, #5767720, #11373423; English sentence ids #5221379, #4500136, #4500136, #1494827, #8926742, #868637, #13711433, #12568452, #1127943, #11144401, #29049, #11373417, #13895414, #13320607, #3178371, #696829, #293931, #12887905, #1814749, #6436473, #2230769, #14109271, #31403, #3909130, #11373422; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "places"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8221"
+    target: "Tôi đi bộ về nhà."
+    ipa: "toi˧˧ ʔɗi˧˧ ʔɓo˧˨ʔ ve˨˩ ɲaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đi", base: "đi" }, { word: "bộ", base: "bộ" }, { word: "về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-8222"
+    target: "Tôi yêu công viên này."
+    ipa: "toi˧˧ ʔiəw˧˧ kəwŋ͡m˧˧ viən˧˧ naj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "yêu", ref: "vi-0172" }, { word: "công", base: "công" }, { word: "viên", base: "viên" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-8223"
+    target: "Tôi thích công viên này."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ kəwŋ͡m˧˧ viən˧˧ naj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "công", base: "công" }, { word: "viên", base: "viên" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-8224"
+    target: "Thế giới đã thay đổi."
+    ipa: "tʰe˧˦ zəːj˧˦ ʔɗaː˦ˀ˥ tʰaj˧˧ ʔɗoj˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Thế", base: "thế" }, { word: "giới", base: "giới" }, { word: "đã", ref: "vi-0218" }, { word: "thay", base: "thay" }, { word: "đổi", base: "đổi" }]
+  - id: "vi-8225"
+    target: "Tôi sẽ đi ra vườn."
+    ipa: "toi˧˧ sɛ˦ˀ˥ ʔɗi˧˧ zaː˧˧ vɨən˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "đi", ref: "vi-0163" }, { word: "ra", ref: "vi-0204" }, { word: "vườn", ref: "vi-0878" }]
+  - id: "vi-8226"
+    target: "Khi nào bạn về nhà?"
+    ipa: "xi˧˧ naːw˨˩ ɓan˨˩ ve˨˩ ɲaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Khi", base: "khi" }, { word: "nào", base: "nào" }, { word: "bạn", ref: "vi-0004" }, { word: "về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-8227"
+    target: "Tôi đã đến trường sớm."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ ʔɗen˧˦ t͡ɕɨəŋ˨˩ səːm˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "đến", ref: "vi-0164" }, { word: "trường", ref: "vi-0873" }, { word: "sớm", ref: "vi-0238" }]
+  - id: "vi-8228"
+    target: "Tôi đang ở làng rồi."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ ʔəː˧˩ laːŋ˨˩ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "ở", ref: "vi-0168" }, { word: "làng", ref: "vi-0881" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8229"
+    target: "Vào phòng tôi rồi nói."
+    ipa: "vaːw˨˩ fawŋ͡m˨˩ toi˧˧ zoj˨˩ nɔj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vào", ref: "vi-0205" }, { word: "phòng", ref: "vi-0872" }, { word: "tôi", ref: "vi-0003" }, { word: "rồi", ref: "vi-0243" }, { word: "nói", ref: "vi-0175" }]
+  - id: "vi-8230"
+    target: "Xin chào thế giới!"
+    ipa: "sin t͡ɕaːw˨˩ tʰe˧˦ zəːj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Xin", base: "xin" }, { word: "chào", base: "chào" }, { word: "thế", base: "thế" }, { word: "giới", base: "giới" }]
+  - id: "vi-8231"
+    target: "Tôi đang ở nhà."
+    ipa: "toi˧˧ ʔɗaːŋ˧˧ ʔəː˧˩ ɲaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "ở", ref: "vi-0168" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-8232"
+    target: "Rạp chiếu phim nào?"
+    ipa: "zaːp̚˧˨ʔ t͡ɕiəw˧˦ fim˧˧ naːw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Rạp", base: "rạp" }, { word: "chiếu", base: "chiếu" }, { word: "phim", base: "phim" }, { word: "nào", ref: "vi-0034" }]
+  - id: "vi-8233"
+    target: "Nó có bốn phòng."
+    ipa: "nɔ˧˦ kɔ˧˦ ʔɓon˧˦ fawŋ͡m˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "có", ref: "vi-0166" }, { word: "bốn", ref: "vi-0125" }, { word: "phòng", ref: "vi-0872" }]
+  - id: "vi-8234"
+    target: "Trường học ở đâu?"
+    ipa: "t͡ɕɨəŋ˨˩ hawk͡p̚˧˨ʔ ʔəː˧˩ ʔɗəw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Trường", base: "trường" }, { word: "học", base: "học" }, { word: "ở", base: "ở" }, { word: "đâu", base: "đâu" }]
+  - id: "vi-8235"
+    target: "Bạn phải về nhà."
+    ipa: "ɓan˨˩ faːj˧˩ ve˨˩ ɲaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "phải", ref: "vi-0273" }, { word: "về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-8236"
+    target: "Hôm nay tôi sẽ ở nhà."
+    ipa: "hom˧˧ naj˧˧ toi˧˧ sɛ˦ˀ˥ ʔəː˧˩ ɲaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hôm", base: "hôm" }, { word: "nay", base: "nay" }, { word: "tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "ở", ref: "vi-0168" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-8237"
+    target: "Nó ra biển bơi."
+    ipa: "nɔ˧˦ zaː˧˧ ʔɓiən˧˩ ʔɓəːj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "ra", ref: "vi-0204" }, { word: "biển", ref: "vi-0886" }, { word: "bơi", ref: "vi-0511" }]
+  - id: "vi-8238"
+    target: "Thư viện ở đâu?"
+    ipa: "tʰɨ˧˧ viən˧˨ʔ ʔəː˧˩ ʔɗəw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Thư", base: "thư" }, { word: "viện", base: "viện" }, { word: "ở", base: "ở" }, { word: "đâu", base: "đâu" }]
+  - id: "vi-8239"
+    target: "Tôi muốn thay đổi thế giới."
+    ipa: "toi˧˧ muən˧˦ tʰaj˧˧ ʔɗoj˧˩ tʰe˧˦ zəːj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "muốn", ref: "vi-0169" }, { word: "thay", base: "thay" }, { word: "đổi", base: "đổi" }, { word: "thế", base: "thế" }, { word: "giới", base: "giới" }]
+  - id: "vi-8240"
+    target: "Bạn sẽ ở khách sạn nào?"
+    ipa: "ɓan˨˩ sɛ˦ˀ˥ ʔəː˧˩ xajk̟̚˧˦ saːn˧˨ʔ naːw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "sẽ", ref: "vi-0220" }, { word: "ở", ref: "vi-0168" }, { word: "khách", base: "khách" }, { word: "sạn", base: "sạn" }, { word: "nào", ref: "vi-0034" }]
+  - id: "vi-8241"
+    target: "Về nhà đi."
+    ipa: "ve˨˩ ɲaː˨˩ ʔɗi˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }, { word: "đi", ref: "vi-0163" }]
+  - id: "vi-8242"
+    target: "Tôi ở nhà."
+    ipa: "toi˧˧ ʔəː˧˩ ɲaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "ở", ref: "vi-0168" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-8243"
+    target: "Bây giờ bạn có thể về nhà."
+    ipa: "ʔɓəj˧˧ zəː˨˩ ɓan˨˩ kɔ˧˦ tʰe˧˩ ve˨˩ ɲaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "bạn", ref: "vi-0004" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-8244"
+    target: "Chúng tôi sẽ đưa bạn về nhà."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ sɛ˦ˀ˥ ʔɗɨə˧˧ ɓan˨˩ ve˨˩ ɲaː˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "sẽ", ref: "vi-0220" }, { word: "đưa", ref: "vi-0189" }, { word: "bạn", ref: "vi-0004" }, { word: "về", ref: "vi-0165" }, { word: "nhà", ref: "vi-0871" }]
+  - id: "vi-8245"
+    target: "Rạp chiếu phim này rất thú vị."
+    ipa: "zaːp̚˧˨ʔ t͡ɕiəw˧˦ fim˧˧ naj˨˩ zət̚˧˦ tʰu˧˦ vi˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Rạp", base: "rạp" }, { word: "chiếu", base: "chiếu" }, { word: "phim", base: "phim" }, { word: "này", ref: "vi-0068" }, { word: "rất", ref: "vi-0214" }, { word: "thú", base: "thú" }, { word: "vị", base: "vị" }]

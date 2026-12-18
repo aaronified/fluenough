@@ -1,0 +1,32 @@
+# Sources read: 3 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-clothes-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #12132321, #9151031, #11291332; English sentence ids #4496210, #18099, #11291330; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "clothes"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8283"
+    target: "Có ba cái nút."
+    ipa: "kɔ˧˦ ʔɓaː˧˧ kaːj˧˦ nut̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", ref: "vi-0166" }, { word: "ba", ref: "vi-0124" }, { word: "cái", ref: "vi-0931" }, { word: "nút", ref: "vi-1072" }]
+  - id: "vi-8284"
+    target: "Tôi đã mua một đôi giày."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ muə˧˧ mot˨˩ ʔɗoj˧˧ zaj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "mua", ref: "vi-0185" }, { word: "một", ref: "vi-0009" }, { word: "đôi", ref: "vi-0291" }, { word: "giày", ref: "vi-1048" }]
+  - id: "vi-8285"
+    target: "Chợ này bán quần áo rất rẻ."
+    ipa: "t͡ɕəː˧˨ʔ naj˨˩ ʔɓaːn˧˦ kwən˨˩ ʔaːw˧˦ zət̚˧˦ zɛ˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chợ", ref: "vi-0747" }, { word: "này", ref: "vi-0068" }, { word: "bán", ref: "vi-0186" }, { word: "quần", base: "quần" }, { word: "áo", base: "áo" }, { word: "rất", ref: "vi-0214" }, { word: "rẻ", ref: "vi-0334" }]

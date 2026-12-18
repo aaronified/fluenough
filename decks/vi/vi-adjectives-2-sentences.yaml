@@ -1,0 +1,46 @@
+# Sources read: 5 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-adjectives-2-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13896349, #13888041, #8987296, #5148695, #11426570; English sentence ids #13895268, #13887230, #6035480, #3029908, #1321685; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "adjectives-2"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8394"
+    target: "Nó có mùi nồng."
+    ipa: "nɔ˧˦ kɔ˧˦ muj˨˩ nəwŋ͡m˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "có", ref: "vi-0166" }, { word: "mùi", ref: "vi-2850" }, { word: "nồng", ref: "vi-4160" }]
+  - id: "vi-8395"
+    target: "Đây là một dự án tuyệt vời."
+    ipa: "ʔɗəj˧˧ laː˨˩ mot˨˩ zɨ˧˨ʔ ʔaːn˧˦ twiət̚˧˨ʔ vəːj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "dự", base: "dự" }, { word: "án", base: "án" }, { word: "tuyệt", base: "tuyệt" }, { word: "vời", base: "vời" }]
+  - id: "vi-8396"
+    target: "Mẹ tôi là một người tuyệt vời."
+    ipa: "mɛ˧˨ʔ toi˧˧ laː˨˩ mot˨˩ ŋɨəj˨˩ twiət̚˧˨ʔ vəːj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mẹ", ref: "vi-0084" }, { word: "tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "người", ref: "vi-0075" }, { word: "tuyệt", base: "tuyệt" }, { word: "vời", base: "vời" }]
+  - id: "vi-8397"
+    target: "Chúng tôi đã ngồi hoàn toàn im lặng."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaː˦ˀ˥ ŋoj˨˩ hwaːn˨˩ twaːn˨˩ ʔim˧˧ laŋ˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đã", ref: "vi-0218" }, { word: "ngồi", ref: "vi-0182" }, { word: "hoàn", base: "hoàn" }, { word: "toàn", base: "toàn" }, { word: "im", base: "im" }, { word: "lặng", base: "lặng" }]
+  - id: "vi-8398"
+    target: "Tôi hy vọng bạn đã có một ngày tuyệt vời."
+    ipa: "toi˧˧ hi˧˧ vawŋ͡m˧˨ʔ ɓan˨˩ ʔɗaː˦ˀ˥ kɔ˧˦ mot˨˩ ŋaj˨˩ twiət̚˧˨ʔ vəːj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "hy", base: "hy" }, { word: "vọng", base: "vọng" }, { word: "bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "ngày", ref: "vi-0419" }, { word: "tuyệt", base: "tuyệt" }, { word: "vời", base: "vời" }]

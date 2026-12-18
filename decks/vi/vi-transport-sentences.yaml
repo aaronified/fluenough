@@ -1,0 +1,81 @@
+# Sources read: 10 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-transport-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13769823, #13338418, #13634550, #1542191, #13769760, #8959199, #14109344, #13594876, #11303144, #5161415; English sentence ids #258401, #2111352, #3818760, #33126, #3012875, #8959187, #14109238, #13592970, #11303142, #254196; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "transport"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8207"
+    target: "Tôi không có ô tô."
+    ipa: "toi˧˧ xəwŋ˧˧ kɔ˧˦ ʔo˧˧ to˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "ô", base: "ô" }, { word: "tô", base: "tô" }]
+  - id: "vi-8208"
+    target: "Họ đã đi bộ."
+    ipa: "hɔ˧˨ʔ ʔɗaː˦ˀ˥ ʔɗi˧˧ ʔɓo˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "đã", ref: "vi-0218" }, { word: "đi", base: "đi" }, { word: "bộ", base: "bộ" }]
+  - id: "vi-8209"
+    target: "Tôi thích đi bộ."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ ʔɗi˧˧ ʔɓo˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "đi", base: "đi" }, { word: "bộ", base: "bộ" }]
+  - id: "vi-8210"
+    target: "Xe buýt đến rồi."
+    ipa: "sɛ˧˧ ʔɓwit̚˧˦ ʔɗen˧˦ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Xe", base: "xe" }, { word: "buýt", base: "buýt" }, { word: "đến", ref: "vi-0164" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8211"
+    target: "Tôi vừa đến ga."
+    ipa: "toi˧˧ vɨə˨˩ ʔɗen˧˦ ɣaː˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "vừa", ref: "vi-0221" }, { word: "đến", ref: "vi-0164" }, { word: "ga", ref: "vi-0791" }]
+  - id: "vi-8212"
+    target: "Đây là xăng."
+    ipa: "ʔɗəj˧˧ laː˨˩ saŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đây", ref: "vi-0071" }, { word: "là", ref: "vi-0167" }, { word: "xăng", ref: "vi-0807" }]
+  - id: "vi-8213"
+    target: "Cảng ở đâu?"
+    ipa: "kaːŋ˧˩ ʔəː˧˩ ʔɗəw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cảng", ref: "vi-0795" }, { word: "ở", base: "ở" }, { word: "đâu", base: "đâu" }]
+  - id: "vi-8214"
+    target: "Các bạn đã mua bao nhiêu vé?"
+    ipa: "kaːk̚˧˦ ɓan˨˩ ʔɗaː˦ˀ˥ muə˧˧ ʔɓaːw˧˧ ɲiəw˧˧ vɛ˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Các", ref: "vi-0063" }, { word: "bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "mua", ref: "vi-0185" }, { word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }, { word: "vé", ref: "vi-0793" }]
+  - id: "vi-8215"
+    target: "Xe buýt đã đến sớm năm phút."
+    ipa: "sɛ˧˧ ʔɓwit̚˧˦ ʔɗaː˦ˀ˥ ʔɗen˧˦ səːm˧˦ nam˧˧ fut̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Xe", base: "xe" }, { word: "buýt", base: "buýt" }, { word: "đã", ref: "vi-0218" }, { word: "đến", ref: "vi-0164" }, { word: "sớm", ref: "vi-0238" }, { word: "năm", ref: "vi-0126" }, { word: "phút", ref: "vi-0417" }]
+  - id: "vi-8216"
+    target: "Lúc đó tôi đang chờ xe buýt."
+    ipa: "lʊwk͡p̚˧˦ ʔɗɔ˧˦ toi˧˧ ʔɗaːŋ˧˧ t͡ɕəː˨˩ sɛ˧˧ ʔɓwit̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lúc", base: "lúc" }, { word: "đó", base: "đó" }, { word: "tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "chờ", ref: "vi-0199" }, { word: "xe", base: "xe" }, { word: "buýt", base: "buýt" }]
