@@ -1,0 +1,93 @@
+schema: 1
+id: "ca-relationships-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-10220"
+    target: "Necessito una abraçada."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12498281 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12498281)" }
+    bases: [{ word: "Necessito", ref: "ca-0185" }, { word: "una", ref: "ca-0009" }]
+  - id: "ca-10221"
+    target: "Ella s'havia enamorat d'ell."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8912145 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8912145)" }
+    bases: [{ word: "s'havia", ref: "ca-0152" }, { word: "d'ell", ref: "ca-0041" }]
+  - id: "ca-10222"
+    target: "No coneixem els nostres veïns."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2401405 by JepPower, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2401405)" }
+    bases: [{ word: "coneixem", ref: "ca-0178" }, { word: "els", ref: "ca-0041" }, { word: "nostres", ref: "ca-0055" }, { word: "veïns", ref: "ca-6899" }]
+  - id: "ca-10223"
+    target: "Tots els meus amics tenen xicotes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9722652 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9722652)" }
+    bases: [{ word: "els", ref: "ca-0041" }, { word: "meus", ref: "ca-0052" }, { word: "amics", ref: "ca-0077" }, { word: "tenen", ref: "ca-0151" }, { word: "xicotes", ref: "ca-6889" }]
+  - id: "ca-10224"
+    target: "Tinc molt bona relació amb els meus amics."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13238759 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13238759)" }
+    bases: [{ word: "Tinc", ref: "ca-0151" }, { word: "bona", ref: "ca-0008" }, { word: "els", ref: "ca-0041" }, { word: "meus", ref: "ca-0052" }, { word: "amics", ref: "ca-0077" }]
+  - id: "ca-10225"
+    target: "Els nens sovint es culpen quan els seus pares es divorcien."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13908577 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13908577)" }
+    bases: [{ word: "Els", ref: "ca-0041" }, { word: "nens", ref: "ca-0070" }, { word: "es", ref: "ca-0041" }, { word: "culpen", ref: "ca-7135" }, { word: "seus", ref: "ca-0054" }, { word: "divorcien", ref: "ca-6905" }]
+  - id: "ca-10226"
+    target: "Et puc abraçar, almenys?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #14117451 by Nimlise, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14117451)" }
+    bases: [{ word: "puc", ref: "ca-0157" }, { word: "almenys", base: "almenys" }]
+  - id: "ca-10227"
+    target: "Estimo el meu xicot bisexual!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9722751 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9722751)" }
+    bases: [{ word: "Estimo", ref: "ca-0378" }, { word: "el", ref: "ca-0041" }, { word: "bisexual", base: "bisexual" }]
+  - id: "ca-10228"
+    target: "Sóc feliç amb la meva xicota."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1957255 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1957255)" }
+    bases: [{ word: "Sóc", base: "soc" }, { word: "la", ref: "ca-0041" }, { word: "meva", ref: "ca-0052" }, { word: "xicota", ref: "ca-6889" }]
+  - id: "ca-10229"
+    target: "Per què va decidir divorciar-se?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12495914 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495914)" }
+    bases: [{ word: "va", ref: "ca-0154" }, { word: "se", base: "se" }]
+  - id: "ca-10230"
+    target: "Els mamífers cuiden de les seves cries."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13834404 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13834404)" }
+    bases: [{ word: "Els", ref: "ca-0041" }, { word: "mamífers", base: "mamífer" }, { word: "cuiden", ref: "ca-6897" }, { word: "les", ref: "ca-0041" }, { word: "seves", ref: "ca-0054" }, { word: "cries", base: "cria" }]
+  - id: "ca-10231"
+    target: "Cal molta paciència per a aprendre llengües foranes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723125 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723125)" }
+    bases: [{ word: "Cal", base: "ca" }, { word: "molta", ref: "ca-0194" }, { word: "llengües", ref: "ca-0133" }, { word: "foranes", base: "forà" }]
+  - id: "ca-10232"
+    target: "El xicot d'ella va admetre més tard que era bisexual."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9722769 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9722769)" }
+    bases: [{ word: "El", ref: "ca-0041" }, { word: "d'ella", ref: "ca-0042" }, { word: "va", ref: "ca-0154" }, { word: "admetre", base: "admetre" }, { word: "que", base: "que" }, { word: "era", ref: "ca-0149" }, { word: "bisexual", base: "bisexual" }]
+  - id: "ca-10233"
+    target: "Friso per posar punt i final a la nostra relació infeliç."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9808519 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9808519)" }
+    bases: [{ word: "Friso", base: "frisar" }, { word: "punt", base: "punt" }, { word: "la", ref: "ca-0041" }, { word: "nostra", ref: "ca-0055" }, { word: "infeliç", base: "infeliç" }]

@@ -1,0 +1,75 @@
+schema: 1
+id: "ca-cinema-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-9920"
+    target: "El sol és una estrella."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12502593 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12502593)" }
+    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }]
+  - id: "ca-9921"
+    target: "No hi ha ningú a l'entrada."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #875514 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/875514)" }
+    bases: [{ word: "hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "l'entrada", ref: "ca-6629" }]
+  - id: "ca-9922"
+    target: "T'agradaria veure el film amb mi?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9726587 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9726587)" }
+    bases: [{ word: "T'agradaria", ref: "ca-0379" }, { word: "el", ref: "ca-0041" }, { word: "mi", ref: "ca-0041" }]
+  - id: "ca-9923"
+    target: "Què t'ha semblat el film?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9730806 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9730806)" }
+    bases: [{ word: "t'ha", ref: "ca-0152" }, { word: "semblat", base: "semblar" }, { word: "el", ref: "ca-0041" }]
+  - id: "ca-9924"
+    target: "El cel és net i ple d'estrelles."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1917911 by zahurdias, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1917911)" }
+    bases: [{ word: "El", ref: "ca-0041" }, { word: "cel", base: "cel" }, { word: "és", ref: "ca-0149" }, { word: "d'estrelles", ref: "ca-6647" }]
+  - id: "ca-9925"
+    target: "Hi ha mil milions d'estrelles al cel."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8900536 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8900536)" }
+    bases: [{ word: "Hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "milions", ref: "ca-0456" }, { word: "d'estrelles", ref: "ca-6647" }, { word: "al", ref: "ca-0339" }, { word: "cel", base: "cel" }]
+  - id: "ca-9926"
+    target: "No em comparis amb una estrella de cinema."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #822964 by ynnck, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/822964)" }
+    bases: [{ word: "comparis", base: "comparar" }, { word: "una", ref: "ca-0009" }]
+  - id: "ca-9927"
+    target: "Sols les persones amb mal gust no aprecien una obra com aquesta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4940171 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4940171)" }
+    bases: [{ word: "Sols", ref: "ca-0250" }, { word: "les", ref: "ca-0041" }, { word: "persones", ref: "ca-0076" }, { word: "aprecien", base: "apreciar" }, { word: "una", ref: "ca-0009" }, { word: "aquesta", ref: "ca-0057" }]
+  - id: "ca-9928"
+    target: "Es va sentenciar amb cadena perpètua a tres persones."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9722373 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9722373)" }
+    bases: [{ word: "Es", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "sentenciar", base: "sentenciar" }, { word: "perpètua", base: "perpetu" }, { word: "persones", ref: "ca-0076" }]
+  - id: "ca-9929"
+    target: "La disfòria de gènere sol començar a la infància."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13972980 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13972980)" }
+    bases: [{ word: "La", ref: "ca-0041" }, { word: "disfòria", base: "disfòria" }, { word: "infància", base: "infància" }]
+  - id: "ca-9930"
+    target: "Els drames coreans consumeixen el meu temps d'estudi."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9731784 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9731784)" }
+    bases: [{ word: "Els", ref: "ca-0041" }, { word: "drames", ref: "ca-6646" }, { word: "coreans", base: "coreà" }, { word: "consumeixen", base: "consumir" }, { word: "el", ref: "ca-0041" }, { word: "d'estudi", base: "estudi" }]

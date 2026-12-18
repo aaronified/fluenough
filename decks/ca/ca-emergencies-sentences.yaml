@@ -1,0 +1,69 @@
+schema: 1
+id: "ca-emergencies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-10340"
+    target: "La seva casa està en flames."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1532264 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1532264)" }
+    bases: [{ word: "La", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }, { word: "està", ref: "ca-0150" }, { word: "flames", ref: "ca-7001" }]
+  - id: "ca-10341"
+    target: "Vaig veure l'home atropellat per un cotxe."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #780991 by Jormomo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/780991)" }
+    bases: [{ word: "Vaig", ref: "ca-0154" }, { word: "l'home", ref: "ca-0068" }, { word: "atropellat", ref: "ca-6997" }]
+  - id: "ca-10342"
+    target: "Avui mentider, demà lladre."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1527529 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1527529)" }
+    bases: [{ word: "mentider", base: "mentider" }]
+  - id: "ca-10343"
+    target: "Aquesta lesió és molt comú."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9972542 by txellgb, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9972542)" }
+    bases: [{ word: "Aquesta", ref: "ca-0057" }, { word: "és", ref: "ca-0149" }, { word: "comú", base: "comú" }]
+  - id: "ca-10344"
+    target: "La sirena es va convertir en escuma."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13916579 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13916579)" }
+    bases: [{ word: "La", ref: "ca-0041" }, { word: "es", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "escuma", base: "escuma" }]
+  - id: "ca-10345"
+    target: "Em pensava que estava tenint un atac de cor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723166 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723166)" }
+    bases: [{ word: "pensava", ref: "ca-0176" }, { word: "que", base: "que" }, { word: "estava", ref: "ca-0150" }, { word: "tenint", ref: "ca-0151" }]
+  - id: "ca-10346"
+    target: "La sirena es va convertir en escuma de mar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13916586 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13916586)" }
+    bases: [{ word: "La", ref: "ca-0041" }, { word: "es", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "escuma", base: "escuma" }]
+  - id: "ca-10347"
+    target: "Crec que no podem córrer aquest risc."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5163917 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5163917)" }
+    bases: [{ word: "Crec", base: "creure" }, { word: "que", base: "que" }, { word: "podem", ref: "ca-0157" }]
+  - id: "ca-10348"
+    target: "El circ va ser tancat per una denúncia de maltractament d'animals."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5073636 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073636)" }
+    bases: [{ word: "El", ref: "ca-0041" }, { word: "circ", base: "circ" }, { word: "va", ref: "ca-0154" }, { word: "una", ref: "ca-0009" }, { word: "d'animals", base: "animal" }]
+  - id: "ca-10349"
+    target: "Crec que no podem córrer eixe risc."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5163929 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5163929)" }
+    bases: [{ word: "Crec", base: "creure" }, { word: "que", base: "que" }, { word: "podem", ref: "ca-0157" }, { word: "eixe", base: "eixe" }]
