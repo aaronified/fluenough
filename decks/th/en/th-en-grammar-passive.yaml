@@ -1,0 +1,15 @@
+schema: 1
+id: "th-en-grammar-passive"
+kind: "layer"
+core: "th-grammar-passive"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "The passive"
+description: "The two words that make the passive, with real Tatoeba sentences. Rules from Wikipedia and Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The passive"
+  slot_name: "form"
+  slots: { "marker": "the word", "example": "a real sentence that uses it" }
+  entries: { "doon": "A passive for things that happen to you, usually bad", "dai-rap": "To get or receive" }
+  notes: "The passive voice is shown by putting ถูก (tùuk) before the verb (Wikipedia, Thai language). The ถูก (tùuk) construction was traditionally an adversative passive, used for unfavourable events (he was killed, but not he was rewarded); in current usage it is found with virtually all transitive verbs, a neutral use that first arose as an Anglicism in the early twentieth century. The adversative passive remains in the similar construction with โดน (doon). ได้รับ (dâi-ráp), to get or receive (Wiktionary), is the word for receiving something good. Verbs do not inflect, so only the extra word changes. Sources: Wikipedia, Thai language (Verbs); Wiktionary entries ถูก (tùuk), โดน (doon), ได้รับ (dâi-ráp); Tatoeba (CC BY 2.0 FR)."

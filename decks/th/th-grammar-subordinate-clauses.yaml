@@ -1,0 +1,75 @@
+schema: 1
+id: "th-grammar-subordinate-clauses"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "tîi"
+      key: "thi"
+      ipa: "tʰiː˥˩"
+      forms: { "marker": "ที่", "example": "ขอบคุณที่ถามผม" }
+      readings: { "marker": "tîi", "example": "khòp khun tîi tǎam pǒm" }
+      ipas: { "marker": "tʰiː˥˩", "example": "kʰɔp˨˩ kʰun˧ tʰiː˥˩ tʰaːm˩˩˦ pʰom˩˩˦" }
+    - lemma: "sʉ̂ng"
+      key: "sueng"
+      ipa: "sɯŋ˥˩"
+      forms: { "marker": "ซึ่ง", "example": "ฉันมีลูกพี่ลูกน้องซึ่งเป็นทนายความ" }
+      readings: { "marker": "sʉ̂ng", "example": "chǎn mii lûuk-pîi-lûuk-nɔ́ɔng sʉ̂ng bpen tá-naai-kwaam" }
+      ipas:
+        marker: "sɯŋ˥˩"
+        example: "tɕʰan˩˩˦ miː˧ luːk̚˥˩.pʰiː˥˩.luːk̚˥˩.nɔːŋ˦˥ sɯŋ˥˩ pen˧ tʰa˦˥.naːj˧.kʰwaːm˧"
+    - lemma: "tâa"
+      key: "tha"
+      ipa: "tʰaː˥˩"
+      forms: { "marker": "ถ้า", "example": "ถ้าผมรู้ผมจะบอกคุณ" }
+      readings: { "marker": "tâa", "example": "tâa pǒm rúu pǒm jà bɔ̀ɔk khun" }
+      ipas: { "marker": "tʰaː˥˩", "example": "tʰaː˥˩ pʰom˩˩˦ ruː˦˥ pʰom˩˩˦ tɕaʔ˨˩ bɔːk̚˨˩ kʰun˧" }
+    - lemma: "prɔ́"
+      key: "phro"
+      ipa: "pʰrɔʔ˦˥"
+      forms: { "marker": "เพราะ", "example": "วันนี้ผมอยากพักผ่อน เพราะผมเหนื่อยมาก" }
+      readings: { "marker": "prɔ́", "example": "wan-níi pǒm yàak pák-pɔ̀n prɔ́ pǒm nʉ̀ai mâak" }
+      ipas:
+        marker: "pʰrɔʔ˦˥"
+        example: "wan˧.niː˦˥ pʰom˩˩˦ jaːk̚˨˩ pʰak̚˦˥.pʰɔn˨˩ pʰrɔʔ˦˥ pʰom˩˩˦ nɯa̯j˨˩ maːk̚˥˩"
+    - lemma: "mʉ̂ʉa"
+      key: "muea"
+      ipa: "mɯa̯˥˩"
+      forms: { "marker": "เมื่อ", "example": "โทรหาผมเมื่อเสร็จแล้ว" }
+      readings: { "marker": "mʉ̂ʉa", "example": "too-hǎa pǒm mʉ̂ʉa sèt lɛ́ɛo" }
+      ipas: { "marker": "mɯa̯˥˩", "example": "tʰoː˧.haː˩˩˦ pʰom˩˩˦ mɯa̯˥˩ set̚˨˩ lɛːw˦˥" }
+    - lemma: "gɔ̀ɔn"
+      key: "kon"
+      ipa: "kɔːn˨˩"
+      forms: { "marker": "ก่อน", "example": "ฉันอาบน้ำก่อนนอนเสมอ" }
+      readings: { "marker": "gɔ̀ɔn", "example": "chǎn àap-náam gɔ̀ɔn nɔɔn sà-mə̌ə" }
+      ipas: { "marker": "kɔːn˨˩", "example": "tɕʰan˩˩˦ ʔaːp̚˨˩.naːm˦˥ kɔːn˨˩ nɔːn˧ sa˨˩.mɤː˩˩˦" }
+    - lemma: "lǎng"
+      key: "lang"
+      ipa: "laŋ˩˩˦"
+      forms: { "marker": "หลัง", "example": "คุณชอบบ้านหลังนี้ไหม" }
+      readings: { "marker": "lǎng", "example": "khun chɔ̂ɔp bâan lǎng níi mǎi" }
+      ipas: { "marker": "laŋ˩˩˦", "example": "kʰun˧ tɕʰɔːp̚˥˩ baːn˥˩ laŋ˩˩˦ niː˦˥ maj˩˩˦" }
+    - lemma: "tàe"
+      key: "tae"
+      ipa: "tɛ˨˩"
+      forms: { "marker": "แต่", "example": "แต่ฉันไม่อยาก" }
+      readings: { "marker": "tàe", "example": "tàe chǎn mâi yàak" }
+      ipas: { "marker": "tɛ˨˩", "example": "tɛ˨˩ tɕʰan˩˩˦ maj˥˩ jaːk̚˨˩" }
+    - lemma: "pʉ̂ʉa"
+      key: "phuea"
+      ipa: "pʰɯa̯˥˩"
+      forms: { "marker": "เพื่อ", "example": "ผมตื่นเช้าเพื่อไปตกปลา" }
+      readings: { "marker": "pʉ̂ʉa", "example": "pǒm dtʉ̀ʉn cháao pʉ̂ʉa bpai dtòk-bplaa" }
+      ipas: { "marker": "pʰɯa̯˥˩", "example": "pʰom˩˩˦ tɯːn˨˩ tɕʰaːw˦˥ pʰɯa̯˥˩ paj˧ tok̚˨˩.plaː˧" }
+    - lemma: "jon"
+      key: "chon"
+      ipa: "tɕon˧"
+      forms: { "marker": "จน", "example": "ฉันสนุกมากจนเต็มอิ่ม" }
+      readings: { "marker": "jon", "example": "chǎn sà-nùk mâak jon dtem ìm" }
+      ipas: { "marker": "tɕon˧", "example": "tɕʰan˩˩˦ sa˨˩.nuk̚˨˩ maːk̚˥˩ tɕon˧ tem˧ ʔim˨˩" }

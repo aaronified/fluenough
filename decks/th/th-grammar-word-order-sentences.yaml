@@ -1,0 +1,213 @@
+schema: 1
+id: "th-grammar-word-order-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8214"
+    target: "ฉันคือครู"
+    reading: "chǎn kʉʉ kruu"
+    ipa: "tɕʰan˩˩˦ kʰɯː˧ kʰruː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "คือ", "ครู"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692113" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "ครู", "ref": "th-0066" }
+  - id: "th-8215"
+    target: "เธอขายดอกไม้"
+    reading: "təə kǎai dɔ̀ɔk-máai"
+    ipa: "tʰɤː˧ kʰaːj˩˩˦ dɔːk̚˨˩.maːj˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เธอ", "ขาย", "ดอกไม้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669235" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "ขาย", "ref": "th-0179" }
+      - { "word": "ดอกไม้", "ref": "th-5638" }
+  - id: "th-8216"
+    target: "ฉันเกลียดป่า"
+    reading: "chǎn glìiat bpàa"
+    ipa: "tɕʰan˩˩˦ klia̯t̚˨˩ paː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "เกลียด", "ป่า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692334" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "เกลียด", "ref": "th-0468" }
+      - { "word": "ป่า", "ref": "th-0790" }
+  - id: "th-8217"
+    target: "ของคุณดีกว่า"
+    reading: "kɔ̌ɔng khun dii-gwàa"
+    ipa: "kʰɔːŋ˩˩˦ kʰun˧ diː˧.kwaː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ของ", "คุณ", "ดีกว่า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8673160" }
+    bases:
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ดีกว่า", "ref": "th-5694" }
+  - id: "th-8218"
+    target: "นั่นรถของฉัน"
+    reading: "nân rót kɔ̌ɔng chǎn"
+    ipa: "nan˥˩ rot̚˦˥ kʰɔːŋ˩˩˦ tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["นั่น", "รถ", "ของ", "ฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675697" }
+    bases:
+      - { "word": "นั่น", "ref": "th-0054" }
+      - { "word": "รถ", "ref": "th-0699" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+  - id: "th-8219"
+    target: "พ่อของคุณสูง"
+    reading: "pɔ̂ɔ kɔ̌ɔng khun sǔung"
+    ipa: "pʰɔː˥˩ kʰɔːŋ˩˩˦ kʰun˧ suːŋ˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["พ่อ", "ของ", "คุณ", "สูง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719805" }
+    bases:
+      - { "word": "พ่อ", "ref": "th-0072" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "สูง", "ref": "th-0303" }
+  - id: "th-8223"
+    target: "แม่น้ำสายนั้นยาว"
+    reading: "mɛ̂ɛ-náam sǎai nán yaao"
+    ipa: "mɛː˥˩.naːm˦˥ saːj˩˩˦ nan˦˥ jaːw˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["แม่น้ำ", "สาย", "นั้น", "ยาว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669226" }
+    bases:
+      - { "word": "แม่น้ำ", "ref": "th-0788" }
+      - { "word": "สาย", "ref": "th-0389" }
+      - { "word": "นั้น", "ref": "th-0057" }
+      - { "word": "ยาว", "ref": "th-0301" }
+  - id: "th-8224"
+    target: "ผมชอบประเพณีนั้น"
+    reading: "pǒm chɔ̂ɔp bprà-pee-nii nán"
+    ipa: "pʰom˩˩˦ tɕʰɔːp̚˥˩ pra˨˩.pʰeː˧.niː˧ nan˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "ชอบ", "ประเพณี", "นั้น"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10116200" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "ประเพณี", "ref": "th-6894" }
+      - { "word": "นั้น", "ref": "th-0057" }
+  - id: "th-8225"
+    target: "ฉันไม่ชอบชื่อนั้น"
+    reading: "chǎn mâi chɔ̂ɔp chʉ̂ʉ nán"
+    ipa: "tɕʰan˩˩˦ maj˥˩ tɕʰɔːp̚˥˩ tɕʰɯː˥˩ nan˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ไม่", "ชอบ", "ชื่อ", "นั้น"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7879036" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "ชื่อ", "ref": "th-0135" }
+      - { "word": "นั้น", "ref": "th-0057" }
+  - id: "th-8226"
+    target: "มันดีมาก"
+    reading: "man dii mâak"
+    ipa: "man˧ diː˧ maːk̚˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["มัน", "ดี", "มาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669432" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "ดี", "ref": "th-0008" }
+      - { "word": "มาก", "ref": "th-0213" }
+  - id: "th-8227"
+    target: "ฉันหิวมาก"
+    reading: "chǎn hǐu mâak"
+    ipa: "tɕʰan˩˩˦ hiw˩˩˦ maːk̚˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "หิว", "มาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675788" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "หิว", "ref": "th-0324" }
+      - { "word": "มาก", "ref": "th-0213" }
+  - id: "th-8228"
+    target: "คุณเมามาก"
+    reading: "khun mao mâak"
+    ipa: "kʰun˧ maw˧ maːk̚˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "เมา", "มาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675908" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "เมา", "ref": "th-5171" }
+      - { "word": "มาก", "ref": "th-0213" }
+  - id: "th-8229"
+    target: "เราจะไปที่นั่น"
+    reading: "rao jà bpai tîi-nân"
+    ipa: "raw˧ tɕaʔ˨˩ paj˧ tʰiː˥˩.nan˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "จะ", "ไป", "ที่นั่น"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720276" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "ที่นั่น", "ref": "th-0444" }
+  - id: "th-8230"
+    target: "ฉันจะนอนที่นี่"
+    reading: "chǎn jà nɔɔn tîi-nîi"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ nɔːn˧ tʰiː˥˩.niː˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "จะ", "นอน", "ที่นี่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8722697" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "นอน", "ref": "th-0167" }
+      - { "word": "ที่นี่", "ref": "th-0443" }
+  - id: "th-8231"
+    target: "ฉันจะไปที่นั่น"
+    reading: "chǎn jà bpai tîi-nân"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ paj˧ tʰiː˥˩.nan˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "จะ", "ไป", "ที่นั่น"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743323" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "ที่นั่น", "ref": "th-0444" }

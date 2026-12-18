@@ -1,0 +1,56 @@
+schema: 1
+id: "th-grammar-vowel-length"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Rules and examples from English Wikipedia (Thai language; Thai alphabet) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["long", "short"]
+  entries:
+    - lemma: "aa"
+      key: "aa"
+      forms: { "long": "ฝาน", "short": "ฝัน" }
+      readings: { "long": "fǎan", "short": "fǎn" }
+      ipas: { "long": "faːn˩˩˦", "short": "fan˩˩˦" }
+    - lemma: "ii"
+      key: "ii"
+      forms: { "long": "กรีด", "short": "กริช" }
+      readings: { "long": "grìit", "short": "grìt" }
+      ipas: { "long": "kriːt̚˨˩", "short": "krit̚˨˩" }
+    - lemma: "uu"
+      key: "uu"
+      forms: { "long": "สูด", "short": "สุด" }
+      readings: { "long": "sùut", "short": "sùt" }
+      ipas: { "long": "suːt̚˨˩", "short": "sut̚˨˩" }
+    - lemma: "ee"
+      key: "ee"
+      forms: { "long": "เอน", "short": "เอ็น" }
+      readings: { "long": "een", "short": "en" }
+      ipas: { "long": "ʔeːn˧", "short": "ʔen˧" }
+    - lemma: "ae"
+      key: "ae"
+      forms: { "long": "แพ้", "short": "แพะ" }
+      readings: { "long": "pɛ́ɛ", "short": "pɛ́" }
+      ipas: { "long": "pʰɛː˦˥", "short": "pʰɛʔ˦˥" }
+    - lemma: "ue"
+      key: "ue"
+      forms: { "long": "คลื่น", "short": "ขึ้น" }
+      readings: { "long": "klʉ̂ʉn", "short": "kʉ̂n" }
+      ipas: { "long": "kʰlɯːn˥˩", "short": "kʰɯn˥˩" }
+    - lemma: "oe"
+      key: "oe"
+      forms: { "long": "เดิน", "short": "เงิน" }
+      readings: { "long": "dəən", "short": "ngən" }
+      ipas: { "long": "dɤːn˧", "short": "ŋɤn˧" }
+    - lemma: "oo"
+      key: "oo"
+      forms: { "long": "โค่น", "short": "ข้น" }
+      readings: { "long": "kôon", "short": "kôn" }
+      ipas: { "long": "kʰoːn˥˩", "short": "kʰon˥˩" }
+    - lemma: "aw"
+      key: "aw"
+      forms: { "long": "กลอง", "short": "กล่อง" }
+      readings: { "long": "glɔɔng", "short": "glɔ̀ng" }
+      ipas: { "long": "klɔːŋ˧", "short": "klɔŋ˨˩" }

@@ -1,0 +1,35 @@
+schema: 1
+id: "th-grammar-polite-particles"
+part: "core"
+kind: "grammar"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "kráp"
+      key: "khrap"
+      ipa: "kʰrap̚˦˥"
+      forms: { "marker": "ครับ", "example": "ผมสบายดีครับ" }
+      readings: { "marker": "kráp", "example": "pǒm sà-baai-dii kráp" }
+      ipas: { "marker": "kʰrap̚˦˥", "example": "pʰom˩˩˦ sa˨˩.baːj˧.diː˧ kʰrap̚˦˥" }
+    - lemma: "kâ"
+      key: "kha"
+      ipa: "kʰaʔ˥˩"
+      forms: { "marker": "ค่ะ", "example": "ขออภัยค่ะ" }
+      readings: { "marker": "kâ", "example": "kɔ̌ɔ à-pai kâ" }
+      ipas: { "marker": "kʰaʔ˥˩", "example": "kʰɔː˩˩˦ ʔa˨˩.pʰaj˧ kʰaʔ˥˩" }
+    - lemma: "ká"
+      key: "kha-q"
+      ipa: "kʰaʔ˦˥"
+      forms: { "marker": "คะ", "example": "เขาอยู่ที่ไหนคะ" }
+      readings: { "marker": "ká", "example": "kǎo yùu tîi-nǎi ká" }
+      ipas: { "marker": "kʰaʔ˦˥", "example": "kʰaw˩˩˦ juː˨˩ tʰiː˥˩.naj˩˩˦ kʰaʔ˦˥" }
+    - lemma: "ná"
+      key: "na"
+      ipa: "naʔ˦˥"
+      forms: { "marker": "นะ", "example": "ฉันรักพ่อนะ" }
+      readings: { "marker": "ná", "example": "chǎn rák pɔ̂ɔ ná" }
+      ipas: { "marker": "naʔ˦˥", "example": "tɕʰan˩˩˦ rak̚˦˥ pʰɔː˥˩ naʔ˦˥" }

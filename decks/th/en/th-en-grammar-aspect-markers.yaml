@@ -1,0 +1,22 @@
+schema: 1
+id: "th-en-grammar-aspect-markers"
+kind: "layer"
+core: "th-grammar-aspect-markers"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Time and aspect markers"
+description: "The words that show when or how an action happens, with real Tatoeba sentences. Rules from Wikipedia and Wiktionary. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Time and aspect markers"
+  slot_name: "form"
+  slots: { "marker": "the word", "example": "a real sentence that uses it" }
+  entries:
+    kamlang: "In progress, before the verb"
+    yu: "Still doing; after the verb"
+    yang: "Still or yet"
+    laeo: "Already; the action is complete"
+    cha: "Will: before the verb it marks the future"
+    khoei: "To have done before"
+    phoeng: "Just now"
+  notes: "Thai verbs do not change with person, tense, voice or mood. Tense, aspect and mood are shown by auxiliaries, and these markers are not obligatory and are often left out in colloquial use; the meaning then comes from context (Wikipedia, Thai language). กำลัง (gam-lang) before the verb marks an action in progress, อยู่ (yùu) after the verb is the continuative, and ยัง (yang) is still. แล้ว (lɛ́ɛo) is already: the event is complete at the time of reference. จะ (jà) before the verb marks the future. ได้ (dâai) before a verb is usually analysed as a past marker, and after a verb it means possibility or success. เคย (kəəi) is ever, to have done before, and เพิ่ง (pə̂ng) is just now (Wiktionary). Sources: Wikipedia, Thai language (Verbs); Wiktionary entries for each word; Tatoeba (CC BY 2.0 FR)."

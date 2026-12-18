@@ -1,0 +1,106 @@
+schema: 1
+id: "th-grammar-passive-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8013"
+    target: "ฉันเกือบโดนรถชน"
+    reading: "chǎn gʉ̀ʉap doon rót chon"
+    ipa: "tɕʰan˩˩˦ kɯa̯p̚˨˩ doːn˧ rot̚˦˥ tɕʰon˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "เกือบ", "โดน", "รถ", "ชน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669443" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "เกือบ", "ref": "th-0242" }
+      - { "word": "โดน", "base": "โดน", "reading": "doon" }
+      - { "word": "รถ", "ref": "th-0699" }
+      - { "word": "ชน", "base": "ชน", "reading": "chon" }
+  - id: "th-8014"
+    target: "คุณจะไม่โดนไล่ออกใช่ไหม"
+    reading: "khun jà mâi doon lâi-ɔ̀ɔk châi mǎi"
+    ipa: "kʰun˧ tɕaʔ˨˩ maj˥˩ doːn˧ laj˥˩.ʔɔːk̚˨˩ tɕʰaj˥˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "จะ", "ไม่", "โดน", "ไล่ออก", "ใช่", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10189726" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "โดน", "base": "โดน", "reading": "doon" }
+      - { "word": "ไล่ออก", "ref": "th-6845" }
+      - { "word": "ใช่", "ref": "th-0001" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-8015"
+    target: "ผมหวังว่าผมจะไม่โดนพักงาน"
+    reading: "pǒm wǎng-wâa pǒm jà mâi doon pák ngaan"
+    ipa: "pʰom˩˩˦ waŋ˩˩˦.waː˥˩ pʰom˩˩˦ tɕaʔ˨˩ maj˥˩ doːn˧ pʰak̚˦˥ ŋaːn˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "หวังว่า", "ผม", "จะ", "ไม่", "โดน", "พัก", "งาน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10545581" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "หวังว่า", "ref": "th-5906" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "โดน", "base": "โดน", "reading": "doon" }
+      - { "word": "พัก", "ref": "th-0466" }
+      - { "word": "งาน", "ref": "th-0511" }
+  - id: "th-8016"
+    target: "ฉันได้รับคำเชิญ"
+    reading: "chǎn dâi-ráp kam chəən"
+    ipa: "tɕʰan˩˩˦ daj˥˩.rap̚˦˥ kʰam˧ tɕʰɤːn˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ได้รับ", "คำ", "เชิญ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8679142" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ได้รับ", "base": "ได้รับ", "reading": "dâi-ráp" }
+      - { "word": "คำ", "base": "คำ", "reading": "kam" }
+      - { "word": "เชิญ", "ref": "th-0496" }
+  - id: "th-8017"
+    target: "ฉันได้รับจดหมายจากเพื่อนของฉัน"
+    reading: "chǎn dâi-ráp jòt-mǎai jàak pʉ̂ʉan kɔ̌ɔng chǎn"
+    ipa: "tɕʰan˩˩˦ daj˥˩.rap̚˦˥ tɕot̚˨˩.maːj˩˩˦ tɕaːk̚˨˩ pʰɯa̯n˥˩ kʰɔːŋ˩˩˦ tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ได้รับ", "จดหมาย", "จาก", "เพื่อน", "ของ", "ฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728791" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ได้รับ", "base": "ได้รับ", "reading": "dâi-ráp" }
+      - { "word": "จดหมาย", "ref": "th-0826" }
+      - { "word": "จาก", "base": "จาก", "reading": "jàak" }
+      - { "word": "เพื่อน", "ref": "th-0059" }
+      - { "word": "ของ", "ref": "th-0254" }
+  - id: "th-8018"
+    target: "คุณเคยได้รับการถ่ายเลือดหรือไม่"
+    reading: "khun kəəi dâi-ráp gaan tàai lʉ̂ʉat rǔe mâi"
+    ipa: "kʰun˧ kʰɤːj˧ daj˥˩.rap̚˦˥ kaːn˧ tʰaːj˨˩ lɯa̯t̚˥˩ rɯ˩˩˦ maj˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["คุณ", "เคย", "ได้รับ", "การ", "ถ่าย", "เลือด", "หรือ", "ไม่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10681040" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "เคย", "ref": "th-0226" }
+      - { "word": "ได้รับ", "base": "ได้รับ", "reading": "dâi-ráp" }
+      - { "word": "การ", "base": "การ", "reading": "gaan" }
+      - { "word": "ถ่าย", "ref": "th-6424" }
+      - { "word": "เลือด", "ref": "th-0742" }
+      - { "word": "หรือ", "ref": "th-0006" }
+      - { "word": "ไม่", "ref": "th-0002" }

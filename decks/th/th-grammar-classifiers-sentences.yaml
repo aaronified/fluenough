@@ -1,0 +1,212 @@
+schema: 1
+id: "th-grammar-classifiers-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8061"
+    target: "พวกเขาคือคนแก่สามคน"
+    reading: "pûuak-kǎo kʉʉ kon gɛ̀ɛ sǎam kon"
+    ipa: "pʰua̯k̚˥˩.kʰaw˩˩˦ kʰɯː˧ kʰon˧ kɛː˨˩ saːm˩˩˦ kʰon˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["พวกเขา", "คือ", "คน", "แก่", "สาม", "คน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/6633661" }
+    bases:
+      - { "word": "พวกเขา", "ref": "th-0050" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "แก่", "ref": "th-0296" }
+      - { "word": "สาม", "ref": "th-0109" }
+  - id: "th-8062"
+    target: "ผมมีลูกสองคนในโรงเรียน"
+    reading: "pǒm mii lûuk sɔ̌ɔng kon nai roong-riian"
+    ipa: "pʰom˩˩˦ miː˧ luːk̚˥˩ sɔːŋ˩˩˦ kʰon˧ naj˧ roːŋ˧.ria̯n˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "มี", "ลูก", "สอง", "คน", "ใน", "โรงเรียน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10468769" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ลูก", "ref": "th-0074" }
+      - { "word": "สอง", "ref": "th-0108" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "โรงเรียน", "ref": "th-0767" }
+  - id: "th-8063"
+    target: "หนึ่งล้านคนเสียชีวิตในสงคราม"
+    reading: "nùeng láan kon sǐia-chii-wít nai sǒng-kraam"
+    ipa: "nɯŋ˨˩ laːn˦˥ kʰon˧ sia̯˩˩˦.tɕʰiː˧.wit̚˦˥ naj˧ soŋ˩˩˦.kʰraːm˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["หนึ่ง", "ล้าน", "คน", "เสียชีวิต", "ใน", "สงคราม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675825" }
+    bases:
+      - { "word": "หนึ่ง", "ref": "th-0009" }
+      - { "word": "ล้าน", "ref": "th-0555" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "เสียชีวิต", "ref": "th-5528" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "สงคราม", "ref": "th-6523" }
+  - id: "th-8064"
+    target: "ฉันมีแมวสองตัว"
+    reading: "chǎn mii mɛɛo sɔ̌ɔng dtuua"
+    ipa: "tɕʰan˩˩˦ miː˧ mɛːw˧ sɔːŋ˩˩˦ tua̯˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "มี", "แมว", "สอง", "ตัว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2905229" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "แมว", "ref": "th-0925" }
+      - { "word": "สอง", "ref": "th-0108" }
+      - { "word": "ตัว", "ref": "th-0264" }
+  - id: "th-8065"
+    target: "ฉันมีกล้องสามตัว"
+    reading: "chǎn mii glɔ̂ng sǎam dtuua"
+    ipa: "tɕʰan˩˩˦ miː˧ klɔŋ˥˩ saːm˩˩˦ tua̯˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "มี", "กล้อง", "สาม", "ตัว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692107" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "กล้อง", "ref": "th-0823" }
+      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "ตัว", "ref": "th-0264" }
+  - id: "th-8066"
+    target: "ทอมมีกล้องสามตัว"
+    reading: "tɔm mii glɔ̂ng sǎam dtuua"
+    ipa: "tʰɔm˧ miː˧ klɔŋ˥˩ saːm˩˩˦ tua̯˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ทอม", "มี", "กล้อง", "สาม", "ตัว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728782" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "กล้อง", "ref": "th-0823" }
+      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "ตัว", "ref": "th-0264" }
+  - id: "th-8067"
+    target: "เขาให้ฉันยืมหนังสือสองเล่ม"
+    reading: "kǎo hâi chǎn yʉʉm nǎng-sʉ̌ʉ sɔ̌ɔng lêm"
+    ipa: "kʰaw˩˩˦ haj˥˩ tɕʰan˩˩˦ jɯːm˧ naŋ˩˩˦.sɯː˩˩˦ sɔːŋ˩˩˦ lem˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เขา", "ให้", "ฉัน", "ยืม", "หนังสือ", "สอง", "เล่ม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719778" }
+    bases:
+      - { "word": "เขา", "ref": "th-0047" }
+      - { "word": "ให้", "ref": "th-0180" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ยืม", "ref": "th-0494" }
+      - { "word": "หนังสือ", "ref": "th-0812" }
+      - { "word": "สอง", "ref": "th-0108" }
+      - { "word": "เล่ม", "ref": "th-0266" }
+  - id: "th-8068"
+    target: "ทอมเขียนหนังสือสามเล่ม"
+    reading: "tɔm kǐian nǎng-sʉ̌ʉ sǎam lêm"
+    ipa: "tʰɔm˧ kʰia̯n˩˩˦ naŋ˩˩˦.sɯː˩˩˦ saːm˩˩˦ lem˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ทอม", "เขียน", "หนังสือ", "สาม", "เล่ม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8715726" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "เขียน", "ref": "th-0174" }
+      - { "word": "หนังสือ", "ref": "th-0812" }
+      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "เล่ม", "ref": "th-0266" }
+  - id: "th-8069"
+    target: "เราต้องการแท็กซี่สองคัน"
+    reading: "rao dtɔ̂ng-gaan tɛ́k-sîi sɔ̌ɔng kan"
+    ipa: "raw˧ tɔŋ˥˩.kaːn˧ tʰɛk̚˦˥.siː˥˩ sɔːŋ˩˩˦ kʰan˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เรา", "ต้องการ", "แท็กซี่", "สอง", "คัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10078038" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "แท็กซี่", "ref": "th-0703" }
+      - { "word": "สอง", "ref": "th-0108" }
+      - { "word": "คัน", "ref": "th-0267" }
+  - id: "th-8070"
+    target: "ทอมมีรถสามคัน"
+    reading: "tɔm mii rót sǎam kan"
+    ipa: "tʰɔm˧ miː˧ rot̚˦˥ saːm˩˩˦ kʰan˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ทอม", "มี", "รถ", "สาม", "คัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8850937" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "รถ", "ref": "th-0699" }
+      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "คัน", "ref": "th-0267" }
+  - id: "th-8071"
+    target: "กรุณาให้นมฉันหนึ่งถ้วย"
+    reading: "karunaa hâi nom chǎn nùeng tûai"
+    ipa: "kaː˧ ruː˧ naː˧ haj˥˩ nom˧ tɕʰan˩˩˦ nɯŋ˨˩ tʰua̯j˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["กรุณา", "ให้", "นม", "ฉัน", "หนึ่ง", "ถ้วย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720110" }
+    bases:
+      - { "word": "กรุณา", "base": "กรุณา", "reading": "karunaa" }
+      - { "word": "ให้", "ref": "th-0180" }
+      - { "word": "นม", "ref": "th-0572" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "หนึ่ง", "ref": "th-0009" }
+      - { "word": "ถ้วย", "ref": "th-0832" }
+  - id: "th-8072"
+    target: "ฉันใช้เงินแค่สามเหรียญเท่านั้น"
+    reading: "chǎn chái ngən kɛ̂ɛ sǎam rǐian tâo-nán"
+    ipa: "tɕʰan˩˩˦ tɕʰaj˦˥ ŋɤn˧ kʰɛː˥˩ saːm˩˩˦ ria̯n˩˩˦ tʰaw˥˩.nan˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ฉัน", "ใช้", "เงิน", "แค่", "สาม", "เหรียญ", "เท่านั้น"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743266" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ใช้", "ref": "th-0183" }
+      - { "word": "เงิน", "ref": "th-0657" }
+      - { "word": "แค่", "ref": "th-0234" }
+      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "เหรียญ", "ref": "th-0658" }
+      - { "word": "เท่านั้น", "ref": "th-0235" }
+  - id: "th-8073"
+    target: "ทอมมีรองเท้าสามคู่"
+    reading: "tɔm mii rɔɔng-táao sǎam kûu"
+    ipa: "tʰɔm˧ miː˧ rɔːŋ˧.tʰaːw˦˥ saːm˩˩˦ kʰuː˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ทอม", "มี", "รองเท้า", "สาม", "คู่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11113922" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "รองเท้า", "ref": "th-0901" }
+      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "คู่", "ref": "th-0261" }

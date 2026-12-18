@@ -1,0 +1,270 @@
+schema: 1
+id: "th-grammar-imperative-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17. Rules and glosses from English Wikipedia (Thai language) and English Wiktionary (CC BY-SA); readings and IPA from Wiktionary."
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "th-8074"
+    target: "อย่าอายเลย"
+    reading: "yàa aai ləəi"
+    ipa: "jaː˨˩ ʔaːj˧ lɤːj˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["อย่า", "อาย", "เลย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675857" }
+    bases:
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "อาย", "ref": "th-5912" }
+      - { "word": "เลย", "ref": "th-0245" }
+  - id: "th-8075"
+    target: "อย่าหยุดเขา"
+    reading: "yàa yùt kǎo"
+    ipa: "jaː˨˩ jut̚˨˩ kʰaw˩˩˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["อย่า", "หยุด", "เขา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714378" }
+    bases:
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "หยุด", "ref": "th-0489" }
+      - { "word": "เขา", "ref": "th-0047" }
+  - id: "th-8076"
+    target: "อย่าพูดเล่น"
+    reading: "yàa pûut lên"
+    ipa: "jaː˨˩ pʰuːt̚˥˩ len˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["อย่า", "พูด", "เล่น"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11533341" }
+    bases:
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "เล่น", "ref": "th-0195" }
+  - id: "th-8077"
+    target: "มาดูซิ"
+    reading: "maa duu sí"
+    ipa: "maː˧ duː˧ siʔ˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["มา", "ดู", "ซิ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7766152" }
+    bases:
+      - { "word": "มา", "ref": "th-0140" }
+      - { "word": "ดู", "ref": "th-0177" }
+      - { "word": "ซิ", "base": "ซิ", "reading": "sí" }
+  - id: "th-8078"
+    target: "ใช้นี่สิ"
+    reading: "chái nîi sì"
+    ipa: "tɕʰaj˦˥ niː˥˩ siʔ˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ใช้", "นี่", "สิ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878494" }
+    bases:
+      - { "word": "ใช้", "ref": "th-0183" }
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "สิ", "base": "สิ", "reading": "sì" }
+  - id: "th-8079"
+    target: "เชื่อฉันสิ!"
+    reading: "chʉ̂ʉa chǎn sì"
+    ipa: "tɕʰɯa̯˥˩ tɕʰan˩˩˦ siʔ˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["เชื่อ", "ฉัน", "สิ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/5344112" }
+    bases:
+      - { "word": "เชื่อ", "ref": "th-0470" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "สิ", "base": "สิ", "reading": "sì" }
+  - id: "th-8080"
+    target: "ขอเบอร์หน่อย"
+    reading: "kɔ̌ɔ bəə nɔ̀i"
+    ipa: "kʰɔː˩˩˦ bɤː˧ nɔj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ขอ", "เบอร์", "หน่อย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/13148738" }
+    bases:
+      - { "word": "ขอ", "ref": "th-0495" }
+      - { "word": "เบอร์", "ref": "th-0134" }
+      - { "word": "หน่อย", "ref": "th-0217" }
+  - id: "th-8081"
+    target: "ช่วยฉันดันหน่อย"
+    reading: "chûai chǎn dan nɔ̀i"
+    ipa: "tɕʰua̯j˥˩ tɕʰan˩˩˦ dan˧ nɔj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ช่วย", "ฉัน", "ดัน", "หน่อย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/13290381" }
+    bases:
+      - { "word": "ช่วย", "ref": "th-0205" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ดัน", "ref": "th-5494" }
+      - { "word": "หน่อย", "ref": "th-0217" }
+  - id: "th-8082"
+    target: "น้ำซุปเค็มไปหน่อย"
+    reading: "nám súp kem bpai nɔ̀i"
+    ipa: "naːm˥ sup̚˦˥ kʰem˧ paj˧ nɔj˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["น้ำ", "ซุป", "เค็ม", "ไป", "หน่อย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10487162" }
+    bases:
+      - { "word": "น้ำ", "ref": "th-0010" }
+      - { "word": "ซุป", "ref": "th-0604" }
+      - { "word": "เค็ม", "ref": "th-0344" }
+      - { "word": "ไป", "ref": "th-0141" }
+      - { "word": "หน่อย", "ref": "th-0217" }
+  - id: "th-8083"
+    target: "กรุณาปิดประตู"
+    reading: "karunaa bpìt bprà-dtuu"
+    ipa: "kaː˧ ruː˧ naː˧ pit̚˨˩ pra˨˩.tuː˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["กรุณา", "ปิด", "ประตู"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878693" }
+    bases:
+      - { "word": "กรุณา", "base": "กรุณา", "reading": "karunaa" }
+      - { "word": "ปิด", "ref": "th-0192" }
+      - { "word": "ประตู", "ref": "th-0867" }
+  - id: "th-8084"
+    target: "กรุณาปิดวิทยุ"
+    reading: "karunaa bpìt wít-tá-yú"
+    ipa: "kaː˧ ruː˧ naː˧ pit̚˨˩ wit̚˦˥.tʰa˦˥.juʔ˦˥"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["กรุณา", "ปิด", "วิทยุ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669423" }
+    bases:
+      - { "word": "กรุณา", "base": "กรุณา", "reading": "karunaa" }
+      - { "word": "ปิด", "ref": "th-0192" }
+      - { "word": "วิทยุ", "ref": "th-0819" }
+  - id: "th-8085"
+    target: "กรุณารอนอกบ้าน"
+    reading: "karunaa rɔɔ nɔ̂ɔk bâan"
+    ipa: "kaː˧ ruː˧ naː˧ rɔː˧ nɔːk̚˥˩ baːn˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["กรุณา", "รอ", "นอก", "บ้าน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720108" }
+    bases:
+      - { "word": "กรุณา", "base": "กรุณา", "reading": "karunaa" }
+      - { "word": "รอ", "ref": "th-0206" }
+      - { "word": "นอก", "ref": "th-0430" }
+      - { "word": "บ้าน", "ref": "th-0150" }
+  - id: "th-8086"
+    target: "โปรดรอนอกบ้าน"
+    reading: "bpròot rɔɔ nɔ̂ɔk bâan"
+    ipa: "proːt̚˨˩ rɔː˧ nɔːk̚˥˩ baːn˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["โปรด", "รอ", "นอก", "บ้าน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720107" }
+    bases:
+      - { "word": "โปรด", "base": "โปรด", "reading": "bpròot" }
+      - { "word": "รอ", "ref": "th-0206" }
+      - { "word": "นอก", "ref": "th-0430" }
+      - { "word": "บ้าน", "ref": "th-0150" }
+  - id: "th-8087"
+    target: "โปรดช่วยฉันด้วย"
+    reading: "bpròot chûai chǎn dûai"
+    ipa: "proːt̚˨˩ tɕʰua̯j˥˩ tɕʰan˩˩˦ dua̯j˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["โปรด", "ช่วย", "ฉัน", "ด้วย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8850935" }
+    bases:
+      - { "word": "โปรด", "base": "โปรด", "reading": "bpròot" }
+      - { "word": "ช่วย", "ref": "th-0205" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ด้วย", "ref": "th-0220" }
+  - id: "th-8088"
+    target: "โปรดทักทายครอบครัวของคุณ"
+    reading: "bpròot ták-taai krɔ̂ɔp-kruua kɔ̌ɔng khun"
+    ipa: "proːt̚˨˩ tʰak̚˦˥.tʰaːj˧ kʰrɔːp̚˥˩.kʰrua̯˧ kʰɔːŋ˩˩˦ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["โปรด", "ทักทาย", "ครอบครัว", "ของ", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719782" }
+    bases:
+      - { "word": "โปรด", "base": "โปรด", "reading": "bpròot" }
+      - { "word": "ทักทาย", "ref": "th-6876" }
+      - { "word": "ครอบครัว", "ref": "th-0085" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-8089"
+    target: "จงเคารพตัวเอง แล้วพวกเขาจะเคารพคุณ"
+    reading: "jong kao-róp dtuua-eeng lɛ́ɛo pûuak-kǎo jà kao-róp khun"
+    ipa: "tɕoŋ˧ kʰaw˧.rop̚˦˥ tua̯˧.ʔeːŋ˧ lɛːw˦˥ pʰua̯k̚˥˩.kʰaw˩˩˦ tɕaʔ˨˩ kʰaw˧.rop̚˦˥ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["จง", "เคารพ", "ตัวเอง", "แล้ว", "พวกเขา", "จะ", "เคารพ", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/4836304" }
+    bases:
+      - { "word": "จง", "base": "จง", "reading": "jong" }
+      - { "word": "เคารพ", "base": "เคารพ", "reading": "kao-róp" }
+      - { "word": "ตัวเอง", "ref": "th-0052" }
+      - { "word": "แล้ว", "base": "แล้ว", "reading": "lɛ́ɛo" }
+      - { "word": "พวกเขา", "ref": "th-0050" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-8090"
+    target: "ผมชอบช่วยคน"
+    reading: "pǒm chɔ̂ɔp chûai kon"
+    ipa: "pʰom˩˩˦ tɕʰɔːp̚˥˩ tɕʰua̯j˥˩ kʰon˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ผม", "ชอบ", "ช่วย", "คน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10351161" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "ช่วย", "ref": "th-0205" }
+      - { "word": "คน", "ref": "th-0060" }
+  - id: "th-8091"
+    target: "ช่วยฉันด้วย!"
+    reading: "chûai chǎn dûai"
+    ipa: "tɕʰua̯j˥˩ tɕʰan˩˩˦ dua̯j˥˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ช่วย", "ฉัน", "ด้วย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878462" }
+    bases:
+      - { "word": "ช่วย", "ref": "th-0205" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ด้วย", "ref": "th-0220" }
+  - id: "th-8092"
+    target: "ให้ฉันช่วยคุณ"
+    reading: "hâi chǎn chûai khun"
+    ipa: "haj˥˩ tɕʰan˩˩˦ tɕʰua̯j˥˩ kʰun˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    words: ["ให้", "ฉัน", "ช่วย", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8718045" }
+    bases:
+      - { "word": "ให้", "ref": "th-0180" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ช่วย", "ref": "th-0205" }
+      - { "word": "คุณ", "ref": "th-0004" }
