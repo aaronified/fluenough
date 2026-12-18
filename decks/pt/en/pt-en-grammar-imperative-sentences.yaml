@@ -4,7 +4,7 @@ kind: "layer"
 core: "pt-grammar-imperative-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Commands in sentences"
-description: "40 short sentences that use the words of the topic commands. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
+description: "38 short sentences that use the words of the topic commands. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
@@ -14,10 +14,14 @@ cards:
       "n1": "Shows fale (commands). Sourced: Tatoeba sentence 1145811 and its English translation 35175, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8477":
     native: "Read the text."
+    bases:
+      "o": "the"
     notes:
       "n1": "Shows leia (commands). Sourced: Tatoeba sentence 7238712 and its English translation 9265120, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8478":
     native: "Eat the bread!"
+    bases:
+      "o": "the"
     notes:
       "n1": "Shows coma (commands). Sourced: Tatoeba sentence 1116657 and its English translation 801146, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8479":
@@ -30,6 +34,8 @@ cards:
       "n1": "Shows tente (commands). Sourced: Tatoeba sentence 5806756 and its English translation 3732800, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8481":
     native: "Stop the train."
+    bases:
+      "o": "the"
     notes:
       "n1": "Shows pare (commands). Sourced: Tatoeba sentence 4915379 and its English translation 2250028, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8482":
@@ -38,6 +44,8 @@ cards:
       "n1": "Shows escreva (commands). Sourced: Tatoeba sentence 7351606 and its English translation 3258764, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8483":
     native: "Leave it."
+    bases:
+      "para": "for; to"
     notes:
       "n1": "Shows deixe (commands). Sourced: Tatoeba sentence 5699176 and its English translation 1954272, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8484":
@@ -71,6 +79,7 @@ cards:
   "pt-8491":
     native: "Help Tom."
     bases:
+      "o": "the"
       "Tom": "a diminutive of the male given name Antônio"
     notes:
       "n1": "Shows ajude (commands). Sourced: Tatoeba sentence 4597822 and its English translation 2203858, CC BY 2.0 FR. Not checked by a native speaker."
@@ -105,11 +114,14 @@ cards:
   "pt-8499":
     native: "See what she wants."
     bases:
+      "o": "the"
       "ela": "she; it"
     notes:
       "n1": "Shows veja (commands). Sourced: Tatoeba sentence 12361749 and its English translation 6958529, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8500":
     native: "Pass the salt."
+    bases:
+      "o": "the"
     notes:
       "n1": "Shows passe (commands). Sourced: Tatoeba sentence 2576891 and its English translation 2249757, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8501":
@@ -118,10 +130,14 @@ cards:
       "n1": "Shows entre (commands). Sourced: Tatoeba sentence 14010815 and its English translation 14010826, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8502":
     native: "Buy the book."
+    bases:
+      "o": "the"
     notes:
       "n1": "Shows compre (commands). Sourced: Tatoeba sentence 2187925 and its English translation 9969802, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8503":
     native: "Be there at noon."
+    bases:
+      "ao": "contraction of a (“to”) + o (“the”)"
     notes:
       "n1": "Shows esteja (commands). Sourced: Tatoeba sentence 7327759 and its English translation 2890972, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8504":
@@ -132,6 +148,8 @@ cards:
       "n1": "Shows saiam (commands). Sourced: Tatoeba sentence 2139349 and its English translation 2137345, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8505":
     native: "Learn French."
+    bases:
+      "o": "the"
     notes:
       "n1": "Shows aprendam (commands). Sourced: Tatoeba sentence 8442245 and its English translation 7966960, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8506":
@@ -150,17 +168,8 @@ cards:
       "n1": "Shows tenha (commands). Sourced: Tatoeba sentence 1158005 and its English translation 3326719, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8509":
     native: "Like it or not, we have to attend that meeting."
-    bases:
-      "essa": "catafalque"
     notes:
       "n1": "Shows goste (commands). Sourced: Tatoeba sentence 10779570 and its English translation 1898343, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8510":
-    native: "Die already!"
-    bases:
-      "de": "of"
-      "vez": "time; occasion"
-    notes:
-      "n1": "Shows morra (commands). Sourced: Tatoeba sentence 1201180 and its English translation 416405, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8511":
     native: "Don't lose that."
     notes:
@@ -177,11 +186,3 @@ cards:
     native: "Start running."
     notes:
       "n1": "Shows comece (commands). Sourced: Tatoeba sentence 4597591 and its English translation 2111521, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8515":
-    native: "Don't listen to K-Pop, it's bad for your health."
-    bases:
-      "K": "The eleventh letter of the Portuguese alphabet"
-      "Pop": "pop"
-      "mal": "have/had just; have/had barely"
-    notes:
-      "n1": "Shows ouça (commands). Sourced: Tatoeba sentence 10683671 and its English translation 10683670, CC BY 2.0 FR. Not checked by a native speaker."

@@ -28,14 +28,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tomaremos", ref: "pt-0315" }, { word: "o", ref: "pt-0044" }, { word: "ônibus", ref: "pt-0454" }, { word: "às", ref: "pt-0045" }, { word: "duas", ref: "pt-0096" }]
+    bases: [{ word: "Tomaremos", ref: "pt-0315" }, { word: "o", base: "o" }, { word: "ônibus", ref: "pt-0454" }, { word: "às", base: "às" }, { word: "duas", ref: "pt-0096" }]
   - id: "pt-8399"
     target: "A polícia virá?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "polícia", ref: "pt-2382" }, { word: "virá", ref: "pt-0139" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "polícia", ref: "pt-2382" }, { word: "virá", ref: "pt-0139" }]
   - id: "pt-8400"
     target: "Eu ficarei perto."
     pos: "phrase"
@@ -63,7 +63,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "terá", ref: "pt-0123" }]
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "terá", ref: "pt-0123" }]
   - id: "pt-8404"
     target: "Um dia, eu saberei."
     pos: "phrase"
@@ -77,7 +77,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "dirá", ref: "pt-0127" }]
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "dirá", ref: "pt-0127" }]
   - id: "pt-8406"
     target: "Não voltarei mais."
     pos: "phrase"
@@ -161,28 +161,28 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Contarei", ref: "pt-0309" }, { word: "ao", ref: "pt-0045" }, { word: "meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }]
+    bases: [{ word: "Contarei", ref: "pt-0309" }, { word: "ao", base: "ao" }, { word: "meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }]
   - id: "pt-8418"
     target: "O ano novo começará."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "ano", ref: "pt-0285" }, { word: "novo", ref: "pt-0235" }, { word: "começará", ref: "pt-0152" }]
+    bases: [{ word: "O", base: "o" }, { word: "ano", ref: "pt-0285" }, { word: "novo", ref: "pt-0235" }, { word: "começará", ref: "pt-0152" }]
   - id: "pt-8419"
     target: "Eu pedirei dinheiro ao meu pai."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "pedirei", ref: "pt-0305" }, { word: "dinheiro", ref: "pt-0436" }, { word: "ao", ref: "pt-0045" }, { word: "meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "pedirei", ref: "pt-0305" }, { word: "dinheiro", ref: "pt-0436" }, { word: "ao", base: "ao" }, { word: "meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }]
   - id: "pt-8420"
     target: "O que acontecerá?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "acontecerá", ref: "pt-0156" }]
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "acontecerá", ref: "pt-0156" }]
   - id: "pt-8421"
     target: "Nós trabalharemos nisso."
     pos: "phrase"
@@ -238,7 +238,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "chegarei", ref: "pt-0149" }, { word: "às", ref: "pt-0045" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "chegarei", ref: "pt-0149" }, { word: "às", base: "às" }]
   - id: "pt-8429"
     target: "Tentarei fazer isso."
     pos: "phrase"
@@ -273,7 +273,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Deixarei", ref: "pt-0145" }, { word: "a", ref: "pt-0045" }, { word: "escola", ref: "pt-0494" }]
+    bases: [{ word: "Deixarei", ref: "pt-0145" }, { word: "a", ref: "pt-0044" }, { word: "escola", ref: "pt-0494" }]
   - id: "pt-8434"
     target: "Eu acharei alguém."
     pos: "phrase"

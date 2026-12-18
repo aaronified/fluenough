@@ -21,14 +21,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Leia", ref: "pt-0310" }, { word: "o", ref: "pt-0044" }, { word: "texto", ref: "pt-1363" }]
+    bases: [{ word: "Leia", ref: "pt-0310" }, { word: "o", base: "o" }, { word: "texto", ref: "pt-1363" }]
   - id: "pt-8478"
     target: "Coma o pão!"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Coma", ref: "pt-0144" }, { word: "o", ref: "pt-0044" }, { word: "pão", ref: "pt-0393" }]
+    bases: [{ word: "Coma", ref: "pt-0144" }, { word: "o", base: "o" }, { word: "pão", ref: "pt-0393" }]
   - id: "pt-8479"
     target: "Venha me ver."
     pos: "phrase"
@@ -49,21 +49,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Pare", ref: "pt-0321" }, { word: "o", ref: "pt-0044" }, { word: "trem", ref: "pt-0455" }]
+    bases: [{ word: "Pare", ref: "pt-0321" }, { word: "o", base: "o" }, { word: "trem", ref: "pt-0455" }]
   - id: "pt-8482"
     target: "Escreva a tinta."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Escreva", ref: "pt-0157" }, { word: "a", ref: "pt-0045" }, { word: "tinta", ref: "pt-2700" }]
+    bases: [{ word: "Escreva", ref: "pt-0157" }, { word: "a", ref: "pt-0044" }, { word: "tinta", ref: "pt-2700" }]
   - id: "pt-8483"
     target: "Deixe para lá."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Deixe", ref: "pt-0145" }, { word: "para", ref: "pt-0321" }, { word: "lá", ref: "pt-0171" }]
+    bases: [{ word: "Deixe", ref: "pt-0145" }, { word: "para", base: "para" }, { word: "lá", ref: "pt-0171" }]
   - id: "pt-8484"
     target: "Não vá lá!"
     pos: "phrase"
@@ -105,7 +105,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Dê", ref: "pt-0133" }, { word: "dinheiro", ref: "pt-0436" }, { word: "a", ref: "pt-0045" }, { word: "eles", ref: "pt-0054" }]
+    bases: [{ word: "Dê", ref: "pt-0133" }, { word: "dinheiro", ref: "pt-0436" }, { word: "a", ref: "pt-0044" }, { word: "eles", ref: "pt-0054" }]
   - id: "pt-8490"
     target: "Espere bem aí."
     pos: "phrase"
@@ -119,7 +119,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ajude", ref: "pt-0150" }, { word: "o", ref: "pt-0044" }, { word: "Tom", base: "Tom" }]
+    bases: [{ word: "Ajude", ref: "pt-0150" }, { word: "o", base: "o" }, { word: "Tom", base: "Tom" }]
   - id: "pt-8492"
     target: "Não volte aqui."
     pos: "phrase"
@@ -133,14 +133,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Conte", ref: "pt-0309" }, { word: "a", ref: "pt-0045" }, { word: "verdade", ref: "pt-3199" }]
+    bases: [{ word: "Conte", ref: "pt-0309" }, { word: "a", ref: "pt-0044" }, { word: "verdade", ref: "pt-3199" }]
   - id: "pt-8494"
     target: "Pergunte a alguém."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Pergunte", ref: "pt-0306" }, { word: "a", ref: "pt-0045" }, { word: "alguém", ref: "pt-0064" }]
+    bases: [{ word: "Pergunte", ref: "pt-0306" }, { word: "a", ref: "pt-0044" }, { word: "alguém", ref: "pt-0064" }]
   - id: "pt-8495"
     target: "Acredite em mim."
     pos: "phrase"
@@ -154,7 +154,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Use", ref: "pt-0307" }, { word: "os", ref: "pt-0046" }, { word: "pés", ref: "pt-0480" }]
+    bases: [{ word: "Use", ref: "pt-0307" }, { word: "os", ref: "pt-0044" }, { word: "pés", ref: "pt-0480" }]
   - id: "pt-8497"
     target: "Tome um só."
     pos: "phrase"
@@ -175,14 +175,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Veja", ref: "pt-0136" }, { word: "o", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "ela", base: "ela" }, { word: "quer", ref: "pt-0128" }]
+    bases: [{ word: "Veja", ref: "pt-0136" }, { word: "o", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "ela", base: "ela" }, { word: "quer", ref: "pt-0128" }]
   - id: "pt-8500"
     target: "Passe o sal."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Passe", ref: "pt-0311" }, { word: "o", ref: "pt-0044" }, { word: "sal", ref: "pt-0378" }]
+    bases: [{ word: "Passe", ref: "pt-0311" }, { word: "o", base: "o" }, { word: "sal", ref: "pt-0378" }]
   - id: "pt-8501"
     target: "Não entre nunca nesse quarto."
     pos: "phrase"
@@ -196,14 +196,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Compre", ref: "pt-0143" }, { word: "o", ref: "pt-0044" }, { word: "livro", ref: "pt-0538" }]
+    bases: [{ word: "Compre", ref: "pt-0143" }, { word: "o", base: "o" }, { word: "livro", ref: "pt-0538" }]
   - id: "pt-8503"
     target: "Esteja lá ao meio-dia."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Esteja", ref: "pt-0122" }, { word: "lá", ref: "pt-0171" }, { word: "ao", ref: "pt-0045" }, { word: "meio", ref: "pt-0232" }, { word: "dia", ref: "pt-0277" }]
+    bases: [{ word: "Esteja", ref: "pt-0122" }, { word: "lá", ref: "pt-0171" }, { word: "ao", base: "ao" }, { word: "meio", ref: "pt-0232" }, { word: "dia", ref: "pt-0277" }]
   - id: "pt-8504"
     target: "Saiam todos daqui!"
     pos: "phrase"
@@ -217,7 +217,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Aprendam", ref: "pt-0154" }, { word: "o", ref: "pt-0044" }, { word: "Francês", ref: "pt-0114" }]
+    bases: [{ word: "Aprendam", ref: "pt-0154" }, { word: "o", base: "o" }, { word: "Francês", ref: "pt-0114" }]
   - id: "pt-8506"
     target: "Saiba quem você é."
     pos: "phrase"
@@ -245,14 +245,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Goste", ref: "pt-0134" }, { word: "ou", ref: "pt-0006" }, { word: "não", ref: "pt-0002" }, { word: "precisamos", ref: "pt-0138" }, { word: "ir", ref: "pt-0125" }, { word: "a", ref: "pt-0045" }, { word: "essa", base: "essa" }, { word: "reunião", ref: "pt-1878" }]
-  - id: "pt-8510"
-    target: "Morra de uma vez!"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Morra", ref: "pt-0312" }, { word: "de", base: "de" }, { word: "uma", ref: "pt-0009" }, { word: "vez", base: "vez" }]
+    bases: [{ word: "Goste", ref: "pt-0134" }, { word: "ou", ref: "pt-0006" }, { word: "não", ref: "pt-0002" }, { word: "precisamos", ref: "pt-0138" }, { word: "ir", ref: "pt-0125" }, { word: "a", ref: "pt-0044" }, { word: "essa", ref: "pt-0057" }, { word: "reunião", ref: "pt-1878" }]
   - id: "pt-8511"
     target: "Não perca isso."
     pos: "phrase"
@@ -273,18 +266,11 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Pegue", ref: "pt-0326" }, { word: "a", ref: "pt-0045" }, { word: "bola", ref: "pt-0560" }]
+    bases: [{ word: "Pegue", ref: "pt-0326" }, { word: "a", ref: "pt-0044" }, { word: "bola", ref: "pt-0560" }]
   - id: "pt-8514"
     target: "Comece a correr."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Comece", ref: "pt-0152" }, { word: "a", ref: "pt-0045" }, { word: "correr", ref: "pt-1422" }]
-  - id: "pt-8515"
-    target: "Não ouça K-Pop, faz mal para a saúde."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Não", ref: "pt-0002" }, { word: "ouça", ref: "pt-0303" }, { word: "K", base: "K" }, { word: "Pop", base: "pop" }, { word: "faz", ref: "pt-0124" }, { word: "mal", base: "mal" }, { word: "para", ref: "pt-0321" }, { word: "a", ref: "pt-0045" }, { word: "saúde", ref: "pt-1977" }]
+    bases: [{ word: "Comece", ref: "pt-0152" }, { word: "a", ref: "pt-0044" }, { word: "correr", ref: "pt-1422" }]

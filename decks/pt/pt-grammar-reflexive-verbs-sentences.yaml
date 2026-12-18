@@ -35,14 +35,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Meia", ref: "pt-0604" }, { word: "hora", ref: "pt-0283" }, { word: "se", base: "se" }, { word: "passou", ref: "pt-0311" }]
+    bases: [{ word: "Meia", ref: "pt-0232" }, { word: "hora", ref: "pt-0283" }, { word: "se", base: "se" }, { word: "passou", ref: "pt-0311" }]
   - id: "pt-8280"
     target: "O Natal se aproxima."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "Natal", base: "Natal" }, { word: "se", base: "se" }, { word: "aproxima", ref: "pt-2935" }]
+    bases: [{ word: "O", base: "o" }, { word: "Natal", base: "Natal" }, { word: "se", base: "se" }, { word: "aproxima", ref: "pt-2935" }]
   - id: "pt-8281"
     target: "Não me atrasarei."
     pos: "phrase"
@@ -98,7 +98,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Me", ref: "pt-0047" }, { word: "deitei", ref: "pt-1029" }, { word: "para", ref: "pt-0321" }, { word: "descansar", base: "descansar" }]
+    bases: [{ word: "Me", ref: "pt-0047" }, { word: "deitei", ref: "pt-1029" }, { word: "para", base: "para" }, { word: "descansar", base: "descansar" }]
   - id: "pt-8289"
     target: "Eu me entreguei."
     pos: "phrase"
@@ -112,7 +112,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Permita", ref: "pt-3089" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "apresente", ref: "pt-1631" }]
+    bases: [{ word: "Permita", ref: "pt-3089" }, { word: "que", base: "que" }, { word: "eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "apresente", ref: "pt-1631" }]
   - id: "pt-8291"
     target: "Eu não me formei."
     pos: "phrase"
@@ -120,13 +120,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "me", ref: "pt-0047" }, { word: "formei", ref: "pt-1385" }]
-  - id: "pt-8292"
-    target: "Eu lentamente me afastei."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "lentamente", base: "lentamente" }, { word: "me", ref: "pt-0047" }, { word: "afastei", ref: "pt-2936" }]
   - id: "pt-8293"
     target: "Não se levante."
     pos: "phrase"
@@ -168,28 +161,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Me", ref: "pt-0047" }, { word: "chame", ref: "pt-0327" }, { word: "às", ref: "pt-0045" }, { word: "oito", ref: "pt-0104" }]
+    bases: [{ word: "Me", ref: "pt-0047" }, { word: "chame", ref: "pt-0327" }, { word: "às", base: "às" }, { word: "oito", ref: "pt-0104" }]
   - id: "pt-8299"
     target: "A madeira flutuará e a pedra se afundará em água."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "madeira", base: "madeira" }, { word: "flutuará", base: "flutuar" }, { word: "e", ref: "pt-0005" }, { word: "pedra", ref: "pt-1769" }, { word: "se", base: "se" }, { word: "afundará", ref: "pt-3046" }, { word: "em", ref: "pt-0296" }, { word: "água", ref: "pt-0010" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "madeira", base: "madeira" }, { word: "flutuará", base: "flutuar" }, { word: "e", ref: "pt-0005" }, { word: "pedra", ref: "pt-1769" }, { word: "se", base: "se" }, { word: "afundará", ref: "pt-3046" }, { word: "em", ref: "pt-0296" }, { word: "água", ref: "pt-0010" }]
   - id: "pt-8300"
     target: "Não me parta o coração."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Não", ref: "pt-0002" }, { word: "me", ref: "pt-0047" }, { word: "parta", ref: "pt-1566" }, { word: "o", ref: "pt-0044" }, { word: "coração", ref: "pt-0481" }]
-  - id: "pt-8301"
-    target: "Eu conheço Sami desde que me entendo."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "conheço", ref: "pt-0148" }, { word: "Sami", base: "sami" }, { word: "desde", base: "desde" }, { word: "que", ref: "pt-0032" }, { word: "me", ref: "pt-0047" }, { word: "entendo", ref: "pt-0314" }]
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "me", ref: "pt-0047" }, { word: "parta", ref: "pt-1566" }, { word: "o", base: "o" }, { word: "coração", ref: "pt-0481" }]
   - id: "pt-8302"
     target: "Com quem você se encontrou?"
     pos: "phrase"
@@ -224,7 +210,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "desconhecido", ref: "pt-1817" }, { word: "se", base: "se" }, { word: "aproximou", ref: "pt-2935" }, { word: "de", base: "de" }, { word: "mim", ref: "pt-0060" }]
+    bases: [{ word: "O", base: "o" }, { word: "desconhecido", ref: "pt-1817" }, { word: "se", base: "se" }, { word: "aproximou", ref: "pt-2935" }, { word: "de", base: "de" }, { word: "mim", ref: "pt-0060" }]
   - id: "pt-8307"
     target: "Eu não me atrasarei."
     pos: "phrase"
@@ -252,7 +238,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "garoto", ref: "pt-0093" }, { word: "quase", ref: "pt-0179" }, { word: "se", base: "se" }, { word: "afogou", ref: "pt-3047" }]
+    bases: [{ word: "O", base: "o" }, { word: "garoto", ref: "pt-0093" }, { word: "quase", ref: "pt-0179" }, { word: "se", base: "se" }, { word: "afogou", ref: "pt-3047" }]
   - id: "pt-8311"
     target: "Eu me casei jovem."
     pos: "phrase"
@@ -266,7 +252,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Faz", ref: "pt-0124" }, { word: "três", ref: "pt-0097" }, { word: "anos", ref: "pt-0285" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "mudei", ref: "pt-0334" }, { word: "aqui", ref: "pt-0161" }]
+    bases: [{ word: "Faz", ref: "pt-0124" }, { word: "três", ref: "pt-0097" }, { word: "anos", ref: "pt-0285" }, { word: "que", base: "que" }, { word: "eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "mudei", ref: "pt-0334" }, { word: "aqui", ref: "pt-0161" }]
   - id: "pt-8313"
     target: "Ela se vestiu."
     pos: "phrase"
@@ -280,11 +266,11 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "deitei", ref: "pt-1029" }, { word: "para", ref: "pt-0321" }, { word: "descansar", base: "descansar" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "deitei", ref: "pt-1029" }, { word: "para", base: "para" }, { word: "descansar", base: "descansar" }]
   - id: "pt-8315"
     target: "Nunca se entregue ao desespero."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nunca", ref: "pt-0162" }, { word: "se", base: "se" }, { word: "entregue", ref: "pt-1178" }, { word: "ao", ref: "pt-0045" }, { word: "desespero", ref: "pt-2097" }]
+    bases: [{ word: "Nunca", ref: "pt-0162" }, { word: "se", base: "se" }, { word: "entregue", ref: "pt-1178" }, { word: "ao", base: "ao" }, { word: "desespero", ref: "pt-2097" }]

@@ -4,7 +4,7 @@ kind: "layer"
 core: "pt-grammar-gender-number-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Gender and number in sentences"
-description: "40 short sentences that use the words of the topic gender and number. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
+description: "39 short sentences that use the words of the topic gender and number. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
@@ -34,12 +34,12 @@ cards:
       "n1": "Shows irmãos (gender and number). Sourced: Tatoeba sentence 1218016 and its English translation 773503, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8046":
     native: "What about boys?"
+    bases:
+      "aos": "contraction of a (“to”) + os (“the”)"
     notes:
       "n1": "Shows garotos (gender and number). Sourced: Tatoeba sentence 2814866 and its English translation 2799052, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8047":
     native: "I have children."
-    bases:
-      "filhos": "children"
     notes:
       "n1": "Shows filhos (gender and number). Sourced: Tatoeba sentence 4820610 and its English translation 2359378, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8048":
@@ -50,18 +50,12 @@ cards:
     native: "I am tired."
     notes:
       "n1": "Shows cansada (gender and number). Sourced: Tatoeba sentence 1186939 and its English translation 397714, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8050":
-    native: "They hate women."
-    notes:
-      "n1": "Shows mulheres (gender and number). Sourced: Tatoeba sentence 5389184 and its English translation 2243140, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8051":
     native: "I love cats."
     notes:
       "n1": "Shows gatos (gender and number). Sourced: Tatoeba sentence 2199722 and its English translation 1056416, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8052":
     native: "The new moon came out."
-    bases:
-      "nova": "news"
     notes:
       "n1": "Shows nova (gender and number). Sourced: Tatoeba sentence 2490471 and its English translation 1223099, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8053":
@@ -71,12 +65,13 @@ cards:
   "pt-8054":
     native: "Where are these children's parents?"
     bases:
-      "pais": "parents"
       "dessas": "of"
     notes:
       "n1": "Shows pais (gender and number). Sourced: Tatoeba sentence 7349906 and its English translation 7349896, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8055":
     native: "I was a teacher."
+    bases:
+      "era": "to be"
     notes:
       "n1": "Shows professora (gender and number). Sourced: Tatoeba sentence 1236347 and its English translation 432340, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8056":
@@ -107,8 +102,6 @@ cards:
       "n1": "Shows homens (gender and number). Sourced: Tatoeba sentence 4833343 and its English translation 370730, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8062":
     native: "It is very small."
-    bases:
-      "pequena": "young lady, girl"
     notes:
       "n1": "Shows pequena (gender and number). Sourced: Tatoeba sentence 2144836 and its English translation 2144647, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8063":
@@ -132,7 +125,7 @@ cards:
   "pt-8067":
     native: "Do you think I'm too tall?"
     bases:
-      "alta": "discharge"
+      "acha": "to think"
     notes:
       "n1": "Shows alta (gender and number). Sourced: Tatoeba sentence 7222249 and its English translation 953229, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8068":
@@ -150,6 +143,7 @@ cards:
   "pt-8071":
     native: "Tom used to spend summers here."
     bases:
+      "O": "the"
       "Tom": "a diminutive of the male given name Antônio"
     notes:
       "n1": "Shows verões (gender and number). Sourced: Tatoeba sentence 7308982 and its English translation 3498821, CC BY 2.0 FR. Not checked by a native speaker."
@@ -163,6 +157,8 @@ cards:
       "n1": "Shows médicos (gender and number). Sourced: Tatoeba sentence 10696649 and its English translation 10696647, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8074":
     native: "For how many nights?"
+    bases:
+      "Para": "for; to"
     notes:
       "n1": "Shows noites (gender and number). Sourced: Tatoeba sentence 1081849 and its English translation 24456, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8075":

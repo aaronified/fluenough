@@ -85,13 +85,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "uso", ref: "pt-0307" }]
-  - id: "pt-8131"
-    target: "Eu a amo."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "a", ref: "pt-0045" }, { word: "amo", ref: "pt-1580" }]
   - id: "pt-8132"
     target: "Você fica aí."
     pos: "phrase"
@@ -105,7 +98,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "irmão", ref: "pt-0072" }, { word: "escreve", ref: "pt-0157" }]
+    bases: [{ word: "O", base: "o" }, { word: "irmão", ref: "pt-0072" }, { word: "escreve", ref: "pt-0157" }]
   - id: "pt-8134"
     target: "O encontro será em dez dias."
     pos: "phrase"
@@ -119,7 +112,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "ônibus", ref: "pt-0454" }, { word: "para", ref: "pt-0321" }, { word: "aqui", ref: "pt-0161" }]
+    bases: [{ word: "O", base: "o" }, { word: "ônibus", ref: "pt-0454" }, { word: "para", ref: "pt-0321" }, { word: "aqui", ref: "pt-0161" }]
   - id: "pt-8136"
     target: "Eles não ajudam."
     pos: "phrase"
@@ -140,7 +133,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nem", ref: "pt-0175" }, { word: "ando", ref: "pt-2965" }, { word: "corro", ref: "pt-1422" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nem", ref: "pt-0175" }, { word: "ando", base: "andar" }, { word: "corro", ref: "pt-1422" }]
   - id: "pt-8139"
     target: "Eu moro aqui."
     pos: "phrase"
@@ -155,13 +148,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Me", ref: "pt-0047" }, { word: "torno", ref: "pt-0335" }, { word: "mais", ref: "pt-0158" }, { word: "bonito", ref: "pt-0242" }, { word: "e", ref: "pt-0005" }, { word: "brilhante", ref: "pt-1847" }]
-  - id: "pt-8141"
-    target: "Eu o levo."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "o", ref: "pt-0044" }, { word: "levo", ref: "pt-0325" }]
   - id: "pt-8142"
     target: "Eu não bebo."
     pos: "phrase"
@@ -169,13 +155,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "bebo", ref: "pt-0322" }]
-  - id: "pt-8143"
-    target: "A mulher observa, o homem decide."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "mulher", ref: "pt-0090" }, { word: "observa", ref: "pt-3153" }, { word: "o", ref: "pt-0044" }, { word: "homem", ref: "pt-0091" }, { word: "decide", ref: "pt-1578" }]
   - id: "pt-8144"
     target: "Eu não acredito!"
     pos: "phrase"
@@ -190,13 +169,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "aprendo", ref: "pt-0154" }]
-  - id: "pt-8146"
-    target: "Sami não responde."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Sami", base: "sami" }, { word: "não", ref: "pt-0002" }, { word: "responde", ref: "pt-1575" }]
   - id: "pt-8147"
     target: "Isto precisa mudar."
     pos: "phrase"
@@ -210,7 +182,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Olha", ref: "pt-0330" }, { word: "o", ref: "pt-0044" }, { word: "fogo", ref: "pt-1284" }]
+    bases: [{ word: "Olha", ref: "pt-0330" }, { word: "o", base: "o" }, { word: "fogo", ref: "pt-1284" }]
   - id: "pt-8149"
     target: "Come e bebe."
     pos: "phrase"
@@ -224,7 +196,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "amor", ref: "pt-2045" }, { word: "não", ref: "pt-0002" }, { word: "morre", ref: "pt-0312" }]
+    bases: [{ word: "O", base: "o" }, { word: "amor", ref: "pt-2045" }, { word: "não", ref: "pt-0002" }, { word: "morre", ref: "pt-0312" }]
   - id: "pt-8151"
     target: "Me espera ali."
     pos: "phrase"
@@ -266,14 +238,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Abre", ref: "pt-0328" }, { word: "a", ref: "pt-0045" }, { word: "boca", ref: "pt-0466" }]
+    bases: [{ word: "Abre", ref: "pt-0328" }, { word: "a", ref: "pt-0044" }, { word: "boca", ref: "pt-0466" }]
   - id: "pt-8157"
     target: "O equador divide a Terra em dois hemisférios."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "equador", ref: "pt-1934" }, { word: "divide", ref: "pt-1610" }, { word: "a", ref: "pt-0045" }, { word: "Terra", ref: "pt-1771" }, { word: "em", ref: "pt-0296" }, { word: "dois", ref: "pt-0096" }, { word: "hemisférios", ref: "pt-1933" }]
+    bases: [{ word: "O", base: "o" }, { word: "equador", ref: "pt-1934" }, { word: "divide", ref: "pt-1610" }, { word: "a", ref: "pt-0044" }, { word: "Terra", ref: "pt-1771" }, { word: "em", ref: "pt-0296" }, { word: "dois", ref: "pt-0096" }, { word: "hemisférios", ref: "pt-1933" }]
   - id: "pt-8158"
     target: "Eu parto esta noite."
     pos: "phrase"

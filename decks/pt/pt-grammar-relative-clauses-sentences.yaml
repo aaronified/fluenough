@@ -14,7 +14,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "um", ref: "pt-0009" }, { word: "cavalo", ref: "pt-0621" }, { word: "que", ref: "pt-0032" }, { word: "fala", ref: "pt-0135" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "um", ref: "pt-0009" }, { word: "cavalo", ref: "pt-0621" }, { word: "que", base: "que" }, { word: "fala", ref: "pt-0135" }]
   - id: "pt-8669"
     target: "Faça onde você quiser."
     pos: "phrase"
@@ -35,21 +35,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Este", ref: "pt-0053" }, { word: "é", base: "ser" }, { word: "o", ref: "pt-0044" }, { word: "menino", ref: "pt-0087" }, { word: "cujo", base: "cujo" }, { word: "pai", ref: "pt-0070" }, { word: "médico", ref: "pt-0338" }]
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "é", base: "ser" }, { word: "o", base: "o" }, { word: "menino", ref: "pt-0087" }, { word: "cujo", base: "cujo" }, { word: "pai", ref: "pt-0070" }, { word: "médico", ref: "pt-0338" }]
   - id: "pt-8672"
     target: "Saímos quando era tarde."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Saímos", ref: "pt-0304" }, { word: "quando", ref: "pt-0034" }, { word: "era", ref: "pt-2753" }, { word: "tarde", ref: "pt-0180" }]
+    bases: [{ word: "Saímos", ref: "pt-0304" }, { word: "quando", ref: "pt-0034" }, { word: "era", base: "ser" }, { word: "tarde", ref: "pt-0180" }]
   - id: "pt-8673"
     target: "Eu não tinha a certeza sobre o qual eu deveria escolher."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "tinha", ref: "pt-0123" }, { word: "a", ref: "pt-0045" }, { word: "certeza", ref: "pt-2179" }, { word: "sobre", base: "sobre" }, { word: "o", ref: "pt-0044" }, { word: "qual", ref: "pt-0038" }, { word: "deveria", ref: "pt-0132" }, { word: "escolher", ref: "pt-1181" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "tinha", ref: "pt-0123" }, { word: "a", ref: "pt-0044" }, { word: "certeza", ref: "pt-2179" }, { word: "sobre", base: "sobre" }, { word: "o", base: "o" }, { word: "qual", ref: "pt-0038" }, { word: "deveria", ref: "pt-0132" }, { word: "escolher", ref: "pt-1181" }]
   - id: "pt-8674"
     target: "Coma quanto quiser."
     pos: "phrase"
@@ -63,7 +63,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "um", ref: "pt-0009" }, { word: "tio", ref: "pt-0079" }, { word: "que", ref: "pt-0032" }, { word: "faz", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "um", ref: "pt-0009" }, { word: "tio", ref: "pt-0079" }, { word: "que", base: "que" }, { word: "faz", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
   - id: "pt-8676"
     target: "Eu sei onde você mora."
     pos: "phrase"
@@ -98,21 +98,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eis", base: "eis" }, { word: "a", ref: "pt-0045" }, { word: "chave", ref: "pt-0539" }, { word: "com", base: "com" }, { word: "qual", ref: "pt-0038" }, { word: "abriu", ref: "pt-0328" }, { word: "porta", ref: "pt-0579" }]
+    bases: [{ word: "Eis", base: "eis" }, { word: "a", ref: "pt-0044" }, { word: "chave", ref: "pt-0539" }, { word: "com", base: "com" }, { word: "qual", ref: "pt-0038" }, { word: "abriu", ref: "pt-0328" }, { word: "porta", ref: "pt-0579" }]
   - id: "pt-8681"
     target: "Coma o quanto quiser."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Coma", ref: "pt-0144" }, { word: "o", ref: "pt-0044" }, { word: "quanto", ref: "pt-0037" }, { word: "quiser", ref: "pt-0128" }]
+    bases: [{ word: "Coma", ref: "pt-0144" }, { word: "o", base: "o" }, { word: "quanto", ref: "pt-0037" }, { word: "quiser", ref: "pt-0128" }]
   - id: "pt-8682"
     target: "Há uma teoria que explica isso."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Há", ref: "pt-0130" }, { word: "uma", ref: "pt-0009" }, { word: "teoria", ref: "pt-2182" }, { word: "que", ref: "pt-0032" }, { word: "explica", ref: "pt-1576" }, { word: "isso", ref: "pt-0050" }]
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "uma", ref: "pt-0009" }, { word: "teoria", ref: "pt-2182" }, { word: "que", base: "que" }, { word: "explica", ref: "pt-1576" }, { word: "isso", ref: "pt-0050" }]
   - id: "pt-8683"
     target: "Eu sei onde você está."
     pos: "phrase"
@@ -147,7 +147,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Há", ref: "pt-0130" }, { word: "pessoas", base: "pessoa" }, { word: "para", ref: "pt-0321" }, { word: "as", ref: "pt-0051" }, { word: "quais", ref: "pt-0038" }, { word: "o", ref: "pt-0044" }, { word: "zero", ref: "pt-0233" }, { word: "é", base: "ser" }, { word: "um", ref: "pt-0009" }, { word: "número", ref: "pt-1638" }, { word: "positivo", base: "positivo" }]
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "pessoas", base: "pessoa" }, { word: "para", base: "para" }, { word: "as", ref: "pt-0044" }, { word: "quais", ref: "pt-0038" }, { word: "o", base: "o" }, { word: "zero", ref: "pt-0233" }, { word: "é", base: "ser" }, { word: "um", ref: "pt-0009" }, { word: "número", ref: "pt-1638" }, { word: "positivo", base: "positivo" }]
   - id: "pt-8688"
     target: "Comam quanto quiserem."
     pos: "phrase"
@@ -161,7 +161,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Faz", ref: "pt-0124" }, { word: "tempo", ref: "pt-3208" }, { word: "que", ref: "pt-0032" }, { word: "não", ref: "pt-0002" }, { word: "fazemos", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+    bases: [{ word: "Faz", ref: "pt-0124" }, { word: "tempo", ref: "pt-3208" }, { word: "que", base: "que" }, { word: "não", ref: "pt-0002" }, { word: "fazemos", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
   - id: "pt-8690"
     target: "Sabemos onde você mora."
     pos: "phrase"
@@ -183,20 +183,13 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Veio", ref: "pt-0139" }, { word: "um", ref: "pt-0009" }, { word: "homem", ref: "pt-0091" }, { word: "cuja", base: "cujo" }, { word: "língua", ref: "pt-0485" }, { word: "não", ref: "pt-0002" }, { word: "compreendi", base: "compreender" }]
-  - id: "pt-8693"
-    target: "Eu gosto quando me beijas."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "gosto", ref: "pt-0134" }, { word: "quando", ref: "pt-0034" }, { word: "me", ref: "pt-0047" }, { word: "beijas", ref: "pt-1626" }]
   - id: "pt-8694"
     target: "Eu tenho um amigo que faz isso."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "um", ref: "pt-0009" }, { word: "amigo", ref: "pt-0089" }, { word: "que", ref: "pt-0032" }, { word: "faz", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "um", ref: "pt-0009" }, { word: "amigo", ref: "pt-0089" }, { word: "que", base: "que" }, { word: "faz", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
   - id: "pt-8695"
     target: "Eu sei onde achar água."
     pos: "phrase"
@@ -217,14 +210,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "mulher", ref: "pt-0090" }, { word: "com", base: "com" }, { word: "cuja", base: "cujo" }, { word: "filha", ref: "pt-0075" }, { word: "você", ref: "pt-0004" }, { word: "conversou", ref: "pt-1586" }, { word: "não", ref: "pt-0002" }, { word: "mora", ref: "pt-0323" }, { word: "aqui", ref: "pt-0161" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "mulher", ref: "pt-0090" }, { word: "com", base: "com" }, { word: "cuja", base: "cujo" }, { word: "filha", ref: "pt-0075" }, { word: "você", ref: "pt-0004" }, { word: "conversou", ref: "pt-1586" }, { word: "não", ref: "pt-0002" }, { word: "mora", ref: "pt-0323" }, { word: "aqui", ref: "pt-0161" }]
   - id: "pt-8698"
     target: "Tenho um irmão que fala francês."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "um", ref: "pt-0009" }, { word: "irmão", ref: "pt-0072" }, { word: "que", ref: "pt-0032" }, { word: "fala", ref: "pt-0135" }, { word: "francês", ref: "pt-0114" }]
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "um", ref: "pt-0009" }, { word: "irmão", ref: "pt-0072" }, { word: "que", base: "que" }, { word: "fala", ref: "pt-0135" }, { word: "francês", ref: "pt-0114" }]
   - id: "pt-8699"
     target: "Você sabe onde eu moro."
     pos: "phrase"
@@ -238,7 +231,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Não", ref: "pt-0002" }, { word: "sabia", ref: "pt-0129" }, { word: "quem", ref: "pt-0035" }, { word: "era", ref: "pt-2753" }]
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "sabia", ref: "pt-0129" }, { word: "quem", ref: "pt-0035" }, { word: "era", base: "ser" }]
   - id: "pt-8701"
     target: "Não há ninguém cuja saliva não fede."
     pos: "phrase"
@@ -252,7 +245,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "medo", ref: "pt-2057" }, { word: "que", ref: "pt-0032" }, { word: "sair", ref: "pt-0304" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "medo", ref: "pt-2057" }, { word: "que", base: "que" }, { word: "sair", ref: "pt-0304" }]
   - id: "pt-8703"
     target: "Não sei onde eles estão."
     pos: "phrase"
@@ -266,7 +259,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "mulher", ref: "pt-0090" }, { word: "que", ref: "pt-0032" }, { word: "ligou", ref: "pt-1559" }, { word: "ontem", ref: "pt-0176" }, { word: "já", ref: "pt-0160" }, { word: "veio", ref: "pt-0139" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "mulher", ref: "pt-0090" }, { word: "que", base: "que" }, { word: "ligou", ref: "pt-1559" }, { word: "ontem", ref: "pt-0176" }, { word: "já", ref: "pt-0160" }, { word: "veio", ref: "pt-0139" }]
   - id: "pt-8705"
     target: "Não sei onde elas estão."
     pos: "phrase"
@@ -280,11 +273,11 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "certeza", ref: "pt-2179" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "conseguirá", ref: "pt-0141" }]
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "certeza", ref: "pt-2179" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "conseguirá", ref: "pt-0141" }]
   - id: "pt-8707"
     target: "Eu tinha certeza que estava certa."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tinha", ref: "pt-0123" }, { word: "certeza", ref: "pt-2179" }, { word: "que", ref: "pt-0032" }, { word: "estava", ref: "pt-0122" }, { word: "certa", ref: "pt-0187" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tinha", ref: "pt-0123" }, { word: "certeza", ref: "pt-2179" }, { word: "que", base: "que" }, { word: "estava", ref: "pt-0122" }, { word: "certa", ref: "pt-0187" }]

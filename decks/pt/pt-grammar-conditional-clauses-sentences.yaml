@@ -21,28 +21,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vou", ref: "pt-0125" }, { word: "lá", ref: "pt-0171" }, { word: "mesmo", ref: "pt-0167" }, { word: "que", ref: "pt-0032" }, { word: "chova", ref: "pt-1072" }]
-  - id: "pt-8750"
-    target: "Nunca saberás, a menos que tentes."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Nunca", ref: "pt-0162" }, { word: "saberás", ref: "pt-0129" }, { word: "a", ref: "pt-0045" }, { word: "menos", ref: "pt-0219" }, { word: "que", ref: "pt-0032" }, { word: "tentes", ref: "pt-0153" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vou", ref: "pt-0125" }, { word: "lá", ref: "pt-0171" }, { word: "mesmo", ref: "pt-0167" }, { word: "que", base: "que" }, { word: "chova", ref: "pt-1072" }]
   - id: "pt-8751"
     target: "Que odeiem, desde que tenham medo."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Que", ref: "pt-0032" }, { word: "odeiem", ref: "pt-1581" }, { word: "desde", base: "desde" }, { word: "tenham", ref: "pt-0123" }, { word: "medo", ref: "pt-2057" }]
+    bases: [{ word: "Que", base: "que" }, { word: "odeiem", ref: "pt-1581" }, { word: "desde", base: "desde" }, { word: "tenham", ref: "pt-0123" }, { word: "medo", ref: "pt-2057" }]
   - id: "pt-8752"
     target: "A não ser que chova, vou também."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "não", ref: "pt-0002" }, { word: "ser", base: "ser" }, { word: "que", ref: "pt-0032" }, { word: "chova", ref: "pt-1072" }, { word: "vou", ref: "pt-0125" }, { word: "também", ref: "pt-0170" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "não", ref: "pt-0002" }, { word: "ser", base: "ser" }, { word: "que", base: "que" }, { word: "chova", ref: "pt-1072" }, { word: "vou", ref: "pt-0125" }, { word: "também", ref: "pt-0170" }]
   - id: "pt-8753"
     target: "Se tentar, conseguirá."
     pos: "phrase"
@@ -56,49 +49,42 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "não", ref: "pt-0002" }, { word: "vêm", ref: "pt-0139" }, { word: "mesmo", ref: "pt-0167" }, { word: "que", ref: "pt-0032" }, { word: "possam", ref: "pt-0126" }]
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "não", ref: "pt-0002" }, { word: "vêm", ref: "pt-0139" }, { word: "mesmo", ref: "pt-0167" }, { word: "que", base: "que" }, { word: "possam", ref: "pt-0126" }]
   - id: "pt-8755"
     target: "Você nunca vai saber, a menos que tente."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "nunca", ref: "pt-0162" }, { word: "vai", ref: "pt-0125" }, { word: "saber", ref: "pt-0129" }, { word: "a", ref: "pt-0045" }, { word: "menos", ref: "pt-0219" }, { word: "que", ref: "pt-0032" }, { word: "tente", ref: "pt-0153" }]
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "nunca", ref: "pt-0162" }, { word: "vai", ref: "pt-0125" }, { word: "saber", ref: "pt-0129" }, { word: "a", ref: "pt-0044" }, { word: "menos", ref: "pt-0219" }, { word: "que", base: "que" }, { word: "tente", ref: "pt-0153" }]
   - id: "pt-8756"
     target: "Desde que soube que existe a universidade, quero ir para lá."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Desde", base: "desde" }, { word: "que", ref: "pt-0032" }, { word: "soube", ref: "pt-0129" }, { word: "existe", ref: "pt-0336" }, { word: "a", ref: "pt-0045" }, { word: "universidade", ref: "pt-1331" }, { word: "quero", ref: "pt-0128" }, { word: "ir", ref: "pt-0125" }, { word: "para", ref: "pt-0321" }, { word: "lá", ref: "pt-0171" }]
-  - id: "pt-8757"
-    target: "Se comer isso, morrerá."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Se", base: "se" }, { word: "comer", ref: "pt-0144" }, { word: "isso", ref: "pt-0050" }, { word: "morrerá", ref: "pt-0312" }]
+    bases: [{ word: "Desde", base: "desde" }, { word: "que", base: "que" }, { word: "soube", ref: "pt-0129" }, { word: "existe", ref: "pt-0336" }, { word: "a", ref: "pt-0044" }, { word: "universidade", ref: "pt-1331" }, { word: "quero", ref: "pt-0128" }, { word: "ir", ref: "pt-0125" }, { word: "para", base: "para" }, { word: "lá", ref: "pt-0171" }]
   - id: "pt-8758"
     target: "Ainda vou ao parque mesmo que chover."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ainda", ref: "pt-0163" }, { word: "vou", ref: "pt-0125" }, { word: "ao", ref: "pt-0045" }, { word: "parque", ref: "pt-0498" }, { word: "mesmo", ref: "pt-0167" }, { word: "que", ref: "pt-0032" }, { word: "chover", ref: "pt-1072" }]
+    bases: [{ word: "Ainda", ref: "pt-0163" }, { word: "vou", ref: "pt-0125" }, { word: "ao", base: "ao" }, { word: "parque", ref: "pt-0498" }, { word: "mesmo", ref: "pt-0167" }, { word: "que", base: "que" }, { word: "chover", ref: "pt-1072" }]
   - id: "pt-8759"
     target: "Não vou contar para ninguém a menos que você queira."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Não", ref: "pt-0002" }, { word: "vou", ref: "pt-0125" }, { word: "contar", ref: "pt-0309" }, { word: "para", ref: "pt-0321" }, { word: "ninguém", ref: "pt-0230" }, { word: "a", ref: "pt-0045" }, { word: "menos", ref: "pt-0219" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "queira", ref: "pt-0128" }]
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "vou", ref: "pt-0125" }, { word: "contar", ref: "pt-0309" }, { word: "para", base: "para" }, { word: "ninguém", ref: "pt-0230" }, { word: "a", ref: "pt-0044" }, { word: "menos", ref: "pt-0219" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "queira", ref: "pt-0128" }]
   - id: "pt-8760"
     target: "Eu não me importo desde que você esteja feliz."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "me", ref: "pt-0047" }, { word: "importo", base: "importar" }, { word: "desde", base: "desde" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "esteja", ref: "pt-0122" }, { word: "feliz", ref: "pt-0253" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "me", ref: "pt-0047" }, { word: "importo", base: "importar" }, { word: "desde", base: "desde" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "esteja", ref: "pt-0122" }, { word: "feliz", ref: "pt-0253" }]
   - id: "pt-8761"
     target: "Se pudesse, eu o faria."
     pos: "phrase"
@@ -112,7 +98,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Se", base: "se" }, { word: "ao", ref: "pt-0045" }, { word: "menos", ref: "pt-0219" }, { word: "eu", ref: "pt-0003" }, { word: "soubesse", ref: "pt-0129" }]
+    bases: [{ word: "Se", base: "se" }, { word: "ao", base: "ao" }, { word: "menos", ref: "pt-0219" }, { word: "eu", ref: "pt-0003" }, { word: "soubesse", ref: "pt-0129" }]
   - id: "pt-8763"
     target: "Se você quer falar, fale."
     pos: "phrase"
@@ -120,13 +106,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Se", base: "se" }, { word: "você", ref: "pt-0004" }, { word: "quer", ref: "pt-0128" }, { word: "falar", ref: "pt-0135" }, { word: "fale", ref: "pt-0135" }]
-  - id: "pt-8764"
-    target: "Se não entender, pergunte."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Se", base: "se" }, { word: "não", ref: "pt-0002" }, { word: "entender", ref: "pt-0314" }, { word: "pergunte", ref: "pt-0306" }]
   - id: "pt-8765"
     target: "Se não chover, vamos sair."
     pos: "phrase"
@@ -134,13 +113,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Se", base: "se" }, { word: "não", ref: "pt-0002" }, { word: "chover", ref: "pt-1072" }, { word: "vamos", ref: "pt-0125" }, { word: "sair", ref: "pt-0304" }]
-  - id: "pt-8766"
-    target: "Se não se render, morrerá!"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Se", base: "se" }, { word: "não", ref: "pt-0002" }, { word: "render", ref: "pt-2795" }, { word: "morrerá", ref: "pt-0312" }]
   - id: "pt-8767"
     target: "Se isso acontecer, me fale."
     pos: "phrase"
@@ -176,13 +148,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Se", base: "se" }, { word: "você", ref: "pt-0004" }, { word: "quiser", ref: "pt-0128" }, { word: "eu", ref: "pt-0003" }, { word: "voltarei", ref: "pt-0308" }]
-  - id: "pt-8772"
-    target: "Se você não dormir, morrerá."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Se", base: "se" }, { word: "você", ref: "pt-0004" }, { word: "não", ref: "pt-0002" }, { word: "dormir", ref: "pt-0318" }, { word: "morrerá", ref: "pt-0312" }]
   - id: "pt-8773"
     target: "Se você quiser, eu pergunto."
     pos: "phrase"
@@ -211,10 +176,3 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Se", base: "se" }, { word: "você", ref: "pt-0004" }, { word: "não", ref: "pt-0002" }, { word: "gosta", ref: "pt-0134" }, { word: "coma", ref: "pt-0144" }]
-  - id: "pt-8777"
-    target: "Se não se renderem, morrerão!"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Se", base: "se" }, { word: "não", ref: "pt-0002" }, { word: "renderem", ref: "pt-2795" }, { word: "morrerão", ref: "pt-0312" }]

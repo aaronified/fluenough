@@ -4,7 +4,7 @@ kind: "layer"
 core: "pt-grammar-compound-tenses-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Compound tenses in sentences"
-description: "40 short sentences that use the words of the topic compound tenses. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
+description: "38 short sentences that use the words of the topic compound tenses. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
@@ -28,6 +28,8 @@ cards:
       "n1": "Shows conseguido (compound tenses). Sourced: Tatoeba sentence 10479804 and its English translation 10481859, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8632":
     native: "Hasn't this happened before?"
+    bases:
+      "havia": "to have (auxiliary of the compound tenses)"
     notes:
       "n1": "Shows acontecido (compound tenses). Sourced: Tatoeba sentence 7166867 and its English translation 6040229, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8633":
@@ -50,6 +52,7 @@ cards:
     native: "I received a telegram saying that my uncle had arrived."
     bases:
       "telegrama": "telegram; cable"
+      "que": "that"
     notes:
       "n1": "Shows chegado (compound tenses). Sourced: Tatoeba sentence 1275662 and its English translation 253222, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8637":
@@ -58,13 +61,10 @@ cards:
       "física": "physics"
     notes:
       "n1": "Shows estudado (compound tenses). Sourced: Tatoeba sentence 910775 and its English translation 257498, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8638":
-    native: "I didn't know you had come."
-    notes:
-      "n1": "Shows vindo (compound tenses). Sourced: Tatoeba sentence 11270648 and its English translation 11270606, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8639":
     native: "I haven't been eating enough."
     bases:
+      "o": "the"
       "suficiente": "sufficient; enough"
     notes:
       "n1": "Shows comido (compound tenses). Sourced: Tatoeba sentence 7253184 and its English translation 6352488, CC BY 2.0 FR. Not checked by a native speaker."
@@ -81,13 +81,16 @@ cards:
   "pt-8642":
     native: "By the age of 25, she had lived in five different countries."
     bases:
+      "Aos": "contraction of a (“to”) + os (“the”)"
       "ela": "she; it"
     notes:
       "n1": "Shows morado (compound tenses). Sourced: Tatoeba sentence 985245 and its English translation 72936, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8643":
     native: "The address they had written was wrong."
     bases:
+      "O": "the"
       "endereço": "address"
+      "que": "that"
     notes:
       "n1": "Shows escrito (compound tenses). Sourced: Tatoeba sentence 11533936 and its English translation 11533918, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8644":
@@ -100,6 +103,8 @@ cards:
       "n1": "Shows pensado (compound tenses). Sourced: Tatoeba sentence 7316051 and its English translation 5239362, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8646":
     native: "Somebody had opened the window."
+    bases:
+      "havia": "to have (auxiliary of the compound tenses)"
     notes:
       "n1": "Shows aberto (compound tenses). Sourced: Tatoeba sentence 1091257 and its English translation 2747432, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8647":
@@ -114,6 +119,8 @@ cards:
       "n1": "Shows trabalhado (compound tenses). Sourced: Tatoeba sentence 6475770 and its English translation 5851741, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8649":
     native: "I hope you've learned your lesson."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows aprendido (compound tenses). Sourced: Tatoeba sentence 1208948 and its English translation 1521952, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8650":
@@ -130,7 +137,9 @@ cards:
     native: "Tom didn't know that Mary had already bought bread."
     bases:
       "Tom": "a diminutive of the male given name Antônio"
+      "que": "that"
       "Maria": "Mary"
+      "havia": "to have (auxiliary of the compound tenses)"
     notes:
       "n1": "Shows comprado (compound tenses). Sourced: Tatoeba sentence 6446881 and its English translation 1094725, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8653":
@@ -145,17 +154,15 @@ cards:
     native: "Tom realized he'd said way too much."
     bases:
       "Tom": "a diminutive of the male given name Antônio"
+      "que": "that"
+      "havia": "to have (auxiliary of the compound tenses)"
+      "demais": "too much, too many"
     notes:
       "n1": "Shows falado (compound tenses). Sourced: Tatoeba sentence 4842121 and its English translation 3475101, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8656":
-    native: "I fear there has been some misunderstanding."
-    bases:
-      "Temo": "to fear"
-      "mal": "have/had just; have/had barely"
-    notes:
-      "n1": "Shows havido (compound tenses). Sourced: Tatoeba sentence 8427625 and its English translation 8427624, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8657":
     native: "I've asked you this question before."
+    bases:
+      "havia": "to have (auxiliary of the compound tenses)"
     notes:
       "n1": "Shows perguntado (compound tenses). Sourced: Tatoeba sentence 5945943 and its English translation 2361955, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8658":
@@ -174,6 +181,8 @@ cards:
       "n1": "Shows precisado (compound tenses). Sourced: Tatoeba sentence 4939980 and its English translation 4938176, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8661":
     native: "I didn't know that you had come back."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows voltado (compound tenses). Sourced: Tatoeba sentence 8290506 and its English translation 8277040, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8662":
@@ -200,7 +209,7 @@ cards:
     native: "He had discovered a new star."
     bases:
       "Ele": "he; it"
-      "nova": "news"
+      "havia": "to have (auxiliary of the compound tenses)"
     notes:
       "n1": "Shows descoberto (compound tenses). Sourced: Tatoeba sentence 8418826 and its English translation 717625, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8666":
@@ -212,6 +221,6 @@ cards:
     bases:
       "Se": "if"
       "disso": "of"
-      "lhe": "dative of ele and ela: him/her/it"
+      "lhe": "(to) him, her, it; (to) you"
     notes:
       "n1": "Shows contado (compound tenses). Sourced: Tatoeba sentence 341221 and its English translation 1461900, CC BY 2.0 FR. Not checked by a native speaker."

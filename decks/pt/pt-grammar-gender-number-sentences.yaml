@@ -14,7 +14,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Amo", ref: "pt-1580" }, { word: "a", ref: "pt-0045" }, { word: "língua", ref: "pt-0485" }, { word: "francesa", ref: "pt-0114" }]
+    bases: [{ word: "Amo", ref: "pt-1580" }, { word: "a", ref: "pt-0044" }, { word: "língua", ref: "pt-0485" }, { word: "francesa", ref: "pt-0114" }]
   - id: "pt-8041"
     target: "Quais países você visitou?"
     pos: "phrase"
@@ -28,7 +28,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "respeito", ref: "pt-2913" }, { word: "os", ref: "pt-0046" }, { word: "mais", ref: "pt-0158" }, { word: "velhos", ref: "pt-0236" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "respeito", ref: "pt-2913" }, { word: "os", ref: "pt-0044" }, { word: "mais", ref: "pt-0158" }, { word: "velhos", ref: "pt-0236" }]
   - id: "pt-8043"
     target: "Há livros aqui."
     pos: "phrase"
@@ -56,14 +56,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "E", ref: "pt-0005" }, { word: "quanto", ref: "pt-0037" }, { word: "aos", ref: "pt-0045" }, { word: "garotos", ref: "pt-0093" }]
+    bases: [{ word: "E", ref: "pt-0005" }, { word: "quanto", ref: "pt-0037" }, { word: "aos", base: "aos" }, { word: "garotos", ref: "pt-0093" }]
   - id: "pt-8047"
     target: "Eu tenho filhos."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "filhos", base: "filhos" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "filhos", ref: "pt-0074" }]
   - id: "pt-8048"
     target: "Isso levou meses."
     pos: "phrase"
@@ -78,13 +78,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estou", ref: "pt-0122" }, { word: "cansada", ref: "pt-0265" }]
-  - id: "pt-8050"
-    target: "Eles odeiam mulheres."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "odeiam", ref: "pt-1581" }, { word: "mulheres", ref: "pt-0090" }]
   - id: "pt-8051"
     target: "Eu amo gatos."
     pos: "phrase"
@@ -98,28 +91,28 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "lua", ref: "pt-1775" }, { word: "nova", base: "nova" }, { word: "saiu", ref: "pt-0304" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "lua", ref: "pt-1775" }, { word: "nova", ref: "pt-0235" }, { word: "saiu", ref: "pt-0304" }]
   - id: "pt-8053"
     target: "Tire as mãos!"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tire", ref: "pt-1468" }, { word: "as", ref: "pt-0051" }, { word: "mãos", ref: "pt-0473" }]
+    bases: [{ word: "Tire", ref: "pt-1468" }, { word: "as", ref: "pt-0044" }, { word: "mãos", ref: "pt-0473" }]
   - id: "pt-8054"
     target: "Onde estão os pais dessas crianças?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "estão", ref: "pt-0122" }, { word: "os", ref: "pt-0046" }, { word: "pais", base: "pais" }, { word: "dessas", base: "de" }, { word: "crianças", ref: "pt-0086" }]
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "estão", ref: "pt-0122" }, { word: "os", ref: "pt-0044" }, { word: "pais", ref: "pt-0070" }, { word: "dessas", base: "de" }, { word: "crianças", ref: "pt-0086" }]
   - id: "pt-8055"
     target: "Eu era professora."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "era", ref: "pt-2753" }, { word: "professora", ref: "pt-0337" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "era", base: "ser" }, { word: "professora", ref: "pt-0337" }]
   - id: "pt-8056"
     target: "Eu adoro cavalos."
     pos: "phrase"
@@ -140,7 +133,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Os", ref: "pt-0046" }, { word: "meninos", ref: "pt-0087" }, { word: "estão", ref: "pt-0122" }, { word: "bem", ref: "pt-0159" }]
+    bases: [{ word: "Os", ref: "pt-0044" }, { word: "meninos", ref: "pt-0087" }, { word: "estão", ref: "pt-0122" }, { word: "bem", ref: "pt-0159" }]
   - id: "pt-8059"
     target: "Eu tenho medo de hospitais."
     pos: "phrase"
@@ -168,7 +161,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Está", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "pequena", base: "pequena" }]
+    bases: [{ word: "Está", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "pequena", ref: "pt-0238" }]
   - id: "pt-8063"
     target: "Eu sou mais rápida."
     pos: "phrase"
@@ -182,7 +175,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Volto", ref: "pt-0308" }, { word: "em", ref: "pt-0296" }, { word: "meia", ref: "pt-0604" }, { word: "hora", ref: "pt-0283" }]
+    bases: [{ word: "Volto", ref: "pt-0308" }, { word: "em", ref: "pt-0296" }, { word: "meia", ref: "pt-0232" }, { word: "hora", ref: "pt-0283" }]
   - id: "pt-8065"
     target: "Tenho casas grandes."
     pos: "phrase"
@@ -203,14 +196,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "me", ref: "pt-0047" }, { word: "acha", ref: "pt-0137" }, { word: "muito", ref: "pt-0211" }, { word: "alta", base: "alta" }]
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "me", ref: "pt-0047" }, { word: "acha", base: "achar" }, { word: "muito", ref: "pt-0211" }, { word: "alta", ref: "pt-1526" }]
   - id: "pt-8068"
     target: "Os pássaros voam."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Os", ref: "pt-0046" }, { word: "pássaros", ref: "pt-0635" }, { word: "voam", ref: "pt-1742" }]
+    bases: [{ word: "Os", ref: "pt-0044" }, { word: "pássaros", ref: "pt-0635" }, { word: "voam", ref: "pt-1742" }]
   - id: "pt-8069"
     target: "Quantas estações há em um ano?"
     pos: "phrase"
@@ -231,35 +224,35 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "Tom", base: "Tom" }, { word: "costumava", ref: "pt-1593" }, { word: "passar", ref: "pt-0311" }, { word: "os", ref: "pt-0046" }, { word: "verões", ref: "pt-0286" }, { word: "aqui", ref: "pt-0161" }]
+    bases: [{ word: "O", base: "o" }, { word: "Tom", base: "Tom" }, { word: "costumava", ref: "pt-1593" }, { word: "passar", ref: "pt-0311" }, { word: "os", ref: "pt-0044" }, { word: "verões", ref: "pt-0286" }, { word: "aqui", ref: "pt-0161" }]
   - id: "pt-8072"
     target: "Os polvos têm três corações."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Os", ref: "pt-0046" }, { word: "polvos", ref: "pt-1796" }, { word: "têm", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "corações", ref: "pt-0481" }]
+    bases: [{ word: "Os", ref: "pt-0044" }, { word: "polvos", ref: "pt-1796" }, { word: "têm", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "corações", ref: "pt-0481" }]
   - id: "pt-8073"
     target: "Os médicos curam muitos doentes."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Os", ref: "pt-0046" }, { word: "médicos", ref: "pt-0338" }, { word: "curam", ref: "pt-1251" }, { word: "muitos", ref: "pt-0211" }, { word: "doentes", ref: "pt-0266" }]
+    bases: [{ word: "Os", ref: "pt-0044" }, { word: "médicos", ref: "pt-0338" }, { word: "curam", ref: "pt-1251" }, { word: "muitos", ref: "pt-0211" }, { word: "doentes", ref: "pt-0266" }]
   - id: "pt-8074"
     target: "Para quantas noites?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Para", ref: "pt-0321" }, { word: "quantas", ref: "pt-0037" }, { word: "noites", ref: "pt-0278" }]
+    bases: [{ word: "Para", base: "para" }, { word: "quantas", ref: "pt-0037" }, { word: "noites", ref: "pt-0278" }]
   - id: "pt-8075"
     target: "Os tempos mudam."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Os", ref: "pt-0046" }, { word: "tempos", ref: "pt-3208" }, { word: "mudam", ref: "pt-0334" }]
+    bases: [{ word: "Os", ref: "pt-0044" }, { word: "tempos", ref: "pt-3208" }, { word: "mudam", ref: "pt-0334" }]
   - id: "pt-8076"
     target: "Tenho muitos inimigos."
     pos: "phrase"
@@ -287,4 +280,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Os", ref: "pt-0046" }, { word: "russos", ref: "pt-0118" }, { word: "não", ref: "pt-0002" }, { word: "riem", ref: "pt-1582" }, { word: "nunca", ref: "pt-0162" }]
+    bases: [{ word: "Os", ref: "pt-0044" }, { word: "russos", ref: "pt-0118" }, { word: "não", ref: "pt-0002" }, { word: "riem", ref: "pt-1582" }, { word: "nunca", ref: "pt-0162" }]

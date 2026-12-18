@@ -21,7 +21,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "É", base: "ser" }, { word: "a", ref: "pt-0045" }, { word: "lei", ref: "pt-2353" }]
+    bases: [{ word: "É", base: "ser" }, { word: "a", ref: "pt-0044" }, { word: "lei", ref: "pt-2353" }]
   - id: "pt-8082"
     target: "Eu estou bem."
     pos: "phrase"
@@ -49,7 +49,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "É", base: "ser" }, { word: "a", ref: "pt-0045" }, { word: "chave", ref: "pt-0539" }]
+    bases: [{ word: "É", base: "ser" }, { word: "a", ref: "pt-0044" }, { word: "chave", ref: "pt-0539" }]
   - id: "pt-8086"
     target: "Não estão lá."
     pos: "phrase"
@@ -77,7 +77,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "É", base: "ser" }, { word: "o", ref: "pt-0044" }, { word: "outro", ref: "pt-0221" }]
+    bases: [{ word: "É", base: "ser" }, { word: "o", base: "o" }, { word: "outro", ref: "pt-0221" }]
   - id: "pt-8090"
     target: "Sim eu estou."
     pos: "phrase"
@@ -105,7 +105,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "É", base: "ser" }, { word: "o", ref: "pt-0044" }, { word: "mesmo", ref: "pt-0167" }]
+    bases: [{ word: "É", base: "ser" }, { word: "o", base: "o" }, { word: "mesmo", ref: "pt-0167" }]
   - id: "pt-8094"
     target: "Eu estou duro."
     pos: "phrase"
@@ -113,13 +113,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estou", ref: "pt-0122" }, { word: "duro", ref: "pt-0275" }]
-  - id: "pt-8095"
-    target: "Sou só eu."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Sou", base: "ser" }, { word: "só", ref: "pt-0229" }, { word: "eu", ref: "pt-0003" }]
   - id: "pt-8096"
     target: "Agora está só."
     pos: "phrase"
@@ -225,13 +218,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estou", ref: "pt-0122" }, { word: "fora", ref: "pt-0182" }]
-  - id: "pt-8111"
-    target: "Ver é crer."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Ver", ref: "pt-0136" }, { word: "é", base: "ser" }, { word: "crer", ref: "pt-2216" }]
   - id: "pt-8112"
     target: "Sim, está ali."
     pos: "phrase"

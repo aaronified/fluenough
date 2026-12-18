@@ -15,20 +15,13 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Nunca", ref: "pt-0162" }, { word: "foi", base: "ser" }, { word: "feito", ref: "pt-0124" }]
-  - id: "pt-8709"
-    target: "Tom foi deixado para morrer."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Tom", base: "Tom" }, { word: "foi", base: "ser" }, { word: "deixado", ref: "pt-0145" }, { word: "para", ref: "pt-0321" }, { word: "morrer", ref: "pt-0312" }]
   - id: "pt-8710"
     target: "Eu desejo que você seja amado."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "desejo", ref: "pt-2076" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "seja", base: "ser" }, { word: "amado", ref: "pt-1580" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "desejo", ref: "pt-2076" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "seja", base: "ser" }, { word: "amado", ref: "pt-1580" }]
   - id: "pt-8711"
     target: "Estou sendo usado."
     pos: "phrase"
@@ -42,7 +35,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "maior", base: "maior" }, { word: "parte", ref: "pt-1566" }, { word: "do", base: "de" }, { word: "nosso", ref: "pt-0065" }, { word: "comportamento", base: "comportamento" }, { word: "é", base: "ser" }, { word: "aprendido", ref: "pt-0154" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "maior", base: "maior" }, { word: "parte", ref: "pt-1566" }, { word: "do", base: "de" }, { word: "nosso", ref: "pt-0065" }, { word: "comportamento", base: "comportamento" }, { word: "é", base: "ser" }, { word: "aprendido", ref: "pt-0154" }]
   - id: "pt-8713"
     target: "Isso é permitido?"
     pos: "phrase"
@@ -56,21 +49,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tom", base: "Tom" }, { word: "foi", base: "ser" }, { word: "colocado", ref: "pt-3108" }, { word: "para", ref: "pt-0321" }, { word: "adoção", base: "adoção" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "foi", base: "ser" }, { word: "colocado", ref: "pt-3108" }, { word: "para", base: "para" }, { word: "adoção", base: "adoção" }]
   - id: "pt-8715"
     target: "O orçamento foi cortado até o osso."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "orçamento", ref: "pt-1905" }, { word: "foi", base: "ser" }, { word: "cortado", ref: "pt-1292" }, { word: "até", ref: "pt-0169" }, { word: "osso", ref: "pt-0484" }]
+    bases: [{ word: "O", base: "o" }, { word: "orçamento", ref: "pt-1905" }, { word: "foi", base: "ser" }, { word: "cortado", ref: "pt-1292" }, { word: "até", ref: "pt-0169" }, { word: "osso", ref: "pt-0484" }]
   - id: "pt-8716"
     target: "O médico foi chamado imediatamente."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "médico", ref: "pt-0338" }, { word: "foi", base: "ser" }, { word: "chamado", ref: "pt-0327" }, { word: "imediatamente", ref: "pt-0207" }]
+    bases: [{ word: "O", base: "o" }, { word: "médico", ref: "pt-0338" }, { word: "foi", base: "ser" }, { word: "chamado", ref: "pt-0327" }, { word: "imediatamente", ref: "pt-0207" }]
   - id: "pt-8717"
     target: "Algo foi levado."
     pos: "phrase"
@@ -105,14 +98,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "o", ref: "pt-0044" }, { word: "corpo", ref: "pt-0486" }, { word: "foi", base: "ser" }, { word: "encontrado", ref: "pt-0147" }]
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "o", base: "o" }, { word: "corpo", ref: "pt-0486" }, { word: "foi", base: "ser" }, { word: "encontrado", ref: "pt-0147" }]
   - id: "pt-8722"
     target: "Tiros foram ouvidos ao longe."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tiros", base: "tiro" }, { word: "foram", base: "ser" }, { word: "ouvidos", base: "ouvido" }, { word: "ao", ref: "pt-0045" }, { word: "longe", ref: "pt-0194" }]
+    bases: [{ word: "Tiros", base: "tiro" }, { word: "foram", base: "ser" }, { word: "ouvidos", base: "ouvido" }, { word: "ao", base: "ao" }, { word: "longe", ref: "pt-0194" }]
   - id: "pt-8723"
     target: "Ele foi mandado à prisão."
     pos: "phrase"
@@ -126,14 +119,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "As", ref: "pt-0051" }, { word: "cédulas", base: "cédula" }, { word: "estão", ref: "pt-0122" }, { word: "sendo", base: "ser" }, { word: "contadas", base: "contado" }]
+    bases: [{ word: "As", ref: "pt-0044" }, { word: "cédulas", base: "cédula" }, { word: "estão", ref: "pt-0122" }, { word: "sendo", base: "ser" }, { word: "contadas", base: "contar" }]
   - id: "pt-8725"
     target: "A rua foi fechada."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "rua", ref: "pt-0519" }, { word: "foi", base: "ser" }, { word: "fechada", base: "fechado" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "rua", ref: "pt-0519" }, { word: "foi", base: "ser" }, { word: "fechada", base: "fechado" }]
   - id: "pt-8726"
     target: "Você foi tomado refém."
     pos: "phrase"
@@ -147,42 +140,42 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Não", ref: "pt-0002" }, { word: "é", base: "ser" }, { word: "isso", ref: "pt-0050" }, { word: "que", ref: "pt-0032" }, { word: "foi", base: "ser" }, { word: "pedido", ref: "pt-0305" }]
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "é", base: "ser" }, { word: "isso", ref: "pt-0050" }, { word: "que", base: "que" }, { word: "foi", base: "ser" }, { word: "pedido", ref: "pt-0305" }]
   - id: "pt-8728"
     target: "Já foi explicado a você: uma batalha requer disciplina e coordenação."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Já", ref: "pt-0160" }, { word: "foi", base: "ser" }, { word: "explicado", ref: "pt-1576" }, { word: "a", ref: "pt-0045" }, { word: "você", ref: "pt-0004" }, { word: "uma", ref: "pt-0009" }, { word: "batalha", ref: "pt-2771" }, { word: "requer", ref: "pt-2339" }, { word: "disciplina", ref: "pt-1336" }, { word: "e", ref: "pt-0005" }, { word: "coordenação", base: "coordenação" }]
+    bases: [{ word: "Já", ref: "pt-0160" }, { word: "foi", base: "ser" }, { word: "explicado", ref: "pt-1576" }, { word: "a", ref: "pt-0044" }, { word: "você", ref: "pt-0004" }, { word: "uma", ref: "pt-0009" }, { word: "batalha", ref: "pt-2771" }, { word: "requer", ref: "pt-2339" }, { word: "disciplina", ref: "pt-1336" }, { word: "e", ref: "pt-0005" }, { word: "coordenação", base: "coordenação" }]
   - id: "pt-8729"
     target: "Eu não fazia ideia de que eu estava sendo assistido."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "fazia", ref: "pt-0124" }, { word: "ideia", ref: "pt-2174" }, { word: "de", base: "de" }, { word: "que", ref: "pt-0032" }, { word: "estava", ref: "pt-0122" }, { word: "sendo", base: "ser" }, { word: "assistido", ref: "pt-2675" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "fazia", ref: "pt-0124" }, { word: "ideia", ref: "pt-2174" }, { word: "de", base: "de" }, { word: "que", base: "que" }, { word: "estava", ref: "pt-0122" }, { word: "sendo", base: "ser" }, { word: "assistido", ref: "pt-2675" }]
   - id: "pt-8730"
     target: "O aquecedor ainda não foi ligado."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "aquecedor", base: "aquecedor" }, { word: "ainda", ref: "pt-0163" }, { word: "não", ref: "pt-0002" }, { word: "foi", base: "ser" }, { word: "ligado", ref: "pt-1559" }]
+    bases: [{ word: "O", base: "o" }, { word: "aquecedor", base: "aquecedor" }, { word: "ainda", ref: "pt-0163" }, { word: "não", ref: "pt-0002" }, { word: "foi", base: "ser" }, { word: "ligado", ref: "pt-1559" }]
   - id: "pt-8731"
     target: "O que foi feito?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "foi", base: "ser" }, { word: "feito", ref: "pt-0124" }]
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "foi", base: "ser" }, { word: "feito", ref: "pt-0124" }]
   - id: "pt-8732"
     target: "Pegue o livro que foi deixado sobre a mesa."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Pegue", ref: "pt-0326" }, { word: "o", ref: "pt-0044" }, { word: "livro", ref: "pt-0538" }, { word: "que", ref: "pt-0032" }, { word: "foi", base: "ser" }, { word: "deixado", ref: "pt-0145" }, { word: "sobre", base: "sobre" }, { word: "a", ref: "pt-0045" }, { word: "mesa", ref: "pt-0588" }]
+    bases: [{ word: "Pegue", ref: "pt-0326" }, { word: "o", base: "o" }, { word: "livro", ref: "pt-0538" }, { word: "que", base: "que" }, { word: "foi", base: "ser" }, { word: "deixado", ref: "pt-0145" }, { word: "sobre", base: "sobre" }, { word: "a", ref: "pt-0044" }, { word: "mesa", ref: "pt-0588" }]
   - id: "pt-8733"
     target: "Vocês serão amados."
     pos: "phrase"
@@ -196,7 +189,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ninguém", ref: "pt-0230" }, { word: "parece", ref: "pt-0142" }, { word: "saber", ref: "pt-0129" }, { word: "para", ref: "pt-0321" }, { word: "que", ref: "pt-0032" }, { word: "isso", ref: "pt-0050" }, { word: "é", base: "ser" }, { word: "usado", ref: "pt-0307" }]
+    bases: [{ word: "Ninguém", ref: "pt-0230" }, { word: "parece", ref: "pt-0142" }, { word: "saber", ref: "pt-0129" }, { word: "para", base: "para" }, { word: "que", base: "que" }, { word: "isso", ref: "pt-0050" }, { word: "é", base: "ser" }, { word: "usado", ref: "pt-0307" }]
   - id: "pt-8735"
     target: "Isso não é permitido."
     pos: "phrase"
@@ -210,14 +203,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tom", base: "Tom" }, { word: "foi", base: "ser" }, { word: "colocado", ref: "pt-3108" }, { word: "para", ref: "pt-0321" }, { word: "fora", ref: "pt-0182" }, { word: "do", base: "de" }, { word: "bar", ref: "pt-1257" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "foi", base: "ser" }, { word: "colocado", ref: "pt-3108" }, { word: "para", base: "para" }, { word: "fora", ref: "pt-0182" }, { word: "do", base: "de" }, { word: "bar", ref: "pt-1257" }]
   - id: "pt-8737"
     target: "A água foi cortada."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "água", ref: "pt-0010" }, { word: "foi", base: "ser" }, { word: "cortada", base: "cortado" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "água", ref: "pt-0010" }, { word: "foi", base: "ser" }, { word: "cortada", base: "cortado" }]
   - id: "pt-8738"
     target: "Ele foi chamado."
     pos: "phrase"
@@ -231,14 +224,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tom", base: "Tom" }, { word: "foi", base: "ser" }, { word: "levado", ref: "pt-0325" }, { word: "ao", ref: "pt-0045" }, { word: "hospital", ref: "pt-0502" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "foi", base: "ser" }, { word: "levado", ref: "pt-0325" }, { word: "ao", base: "ao" }, { word: "hospital", ref: "pt-0502" }]
   - id: "pt-8740"
     target: "O barco que você quer comprar já foi vendido."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "barco", ref: "pt-0458" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "quer", ref: "pt-0128" }, { word: "comprar", ref: "pt-0143" }, { word: "já", ref: "pt-0160" }, { word: "foi", base: "ser" }, { word: "vendido", ref: "pt-1167" }]
+    bases: [{ word: "O", base: "o" }, { word: "barco", ref: "pt-0458" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "quer", ref: "pt-0128" }, { word: "comprar", ref: "pt-0143" }, { word: "já", ref: "pt-0160" }, { word: "foi", base: "ser" }, { word: "vendido", ref: "pt-1167" }]
   - id: "pt-8741"
     target: "Eu era esperada aqui antes das dez."
     pos: "phrase"
@@ -252,39 +245,39 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Espero", ref: "pt-0140" }, { word: "que", ref: "pt-0032" }, { word: "meu", ref: "pt-0049" }, { word: "celular", ref: "pt-1632" }, { word: "seja", base: "ser" }, { word: "logo", ref: "pt-0189" }, { word: "encontrado", ref: "pt-0147" }]
+    bases: [{ word: "Espero", ref: "pt-0140" }, { word: "que", base: "que" }, { word: "meu", ref: "pt-0049" }, { word: "celular", ref: "pt-1632" }, { word: "seja", base: "ser" }, { word: "logo", ref: "pt-0189" }, { word: "encontrado", ref: "pt-0147" }]
   - id: "pt-8743"
     target: "O Tom foi mandado para a Austrália."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "Tom", base: "Tom" }, { word: "foi", base: "ser" }, { word: "mandado", ref: "pt-1572" }, { word: "para", ref: "pt-0321" }, { word: "a", ref: "pt-0045" }, { word: "Austrália", base: "Austrália" }]
+    bases: [{ word: "O", base: "o" }, { word: "Tom", base: "Tom" }, { word: "foi", base: "ser" }, { word: "mandado", ref: "pt-1572" }, { word: "para", base: "para" }, { word: "a", ref: "pt-0044" }, { word: "Austrália", base: "Austrália" }]
   - id: "pt-8744"
     target: "A fábrica foi fechada há dez anos."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "fábrica", ref: "pt-0527" }, { word: "foi", base: "ser" }, { word: "fechada", base: "fechado" }, { word: "há", ref: "pt-0130" }, { word: "dez", ref: "pt-0099" }, { word: "anos", ref: "pt-0285" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "fábrica", ref: "pt-0527" }, { word: "foi", base: "ser" }, { word: "fechada", base: "fechado" }, { word: "há", base: "haver" }, { word: "dez", ref: "pt-0099" }, { word: "anos", ref: "pt-0285" }]
   - id: "pt-8745"
     target: "Foi pedido a Tom para não fazer isso novamente."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Foi", base: "ser" }, { word: "pedido", ref: "pt-0305" }, { word: "a", ref: "pt-0045" }, { word: "Tom", base: "Tom" }, { word: "para", ref: "pt-0321" }, { word: "não", ref: "pt-0002" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }, { word: "novamente", ref: "pt-0198" }]
+    bases: [{ word: "Foi", base: "ser" }, { word: "pedido", ref: "pt-0305" }, { word: "a", ref: "pt-0044" }, { word: "Tom", base: "Tom" }, { word: "para", base: "para" }, { word: "não", ref: "pt-0002" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }, { word: "novamente", ref: "pt-0198" }]
   - id: "pt-8746"
     target: "Já te foi explicado que um combate exige disciplina e coordenação."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Já", ref: "pt-0160" }, { word: "te", ref: "pt-0056" }, { word: "foi", base: "ser" }, { word: "explicado", ref: "pt-1576" }, { word: "que", ref: "pt-0032" }, { word: "um", ref: "pt-0009" }, { word: "combate", base: "combate" }, { word: "exige", ref: "pt-3134" }, { word: "disciplina", ref: "pt-1336" }, { word: "e", ref: "pt-0005" }, { word: "coordenação", base: "coordenação" }]
+    bases: [{ word: "Já", ref: "pt-0160" }, { word: "te", ref: "pt-0056" }, { word: "foi", base: "ser" }, { word: "explicado", ref: "pt-1576" }, { word: "que", base: "que" }, { word: "um", ref: "pt-0009" }, { word: "combate", base: "combate" }, { word: "exige", ref: "pt-3134" }, { word: "disciplina", ref: "pt-1336" }, { word: "e", ref: "pt-0005" }, { word: "coordenação", base: "coordenação" }]
   - id: "pt-8747"
     target: "O aquecedor não foi ligado ainda."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "aquecedor", base: "aquecedor" }, { word: "não", ref: "pt-0002" }, { word: "foi", base: "ser" }, { word: "ligado", ref: "pt-1559" }, { word: "ainda", ref: "pt-0163" }]
+    bases: [{ word: "O", base: "o" }, { word: "aquecedor", base: "aquecedor" }, { word: "não", ref: "pt-0002" }, { word: "foi", base: "ser" }, { word: "ligado", ref: "pt-1559" }, { word: "ainda", ref: "pt-0163" }]

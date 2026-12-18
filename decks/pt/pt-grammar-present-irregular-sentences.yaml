@@ -8,13 +8,6 @@ license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
 cards:
-  - id: "pt-8160"
-    target: "Vou te dar."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "te", ref: "pt-0056" }, { word: "dar", ref: "pt-0133" }]
   - id: "pt-8161"
     target: "Não o vejo."
     pos: "phrase"
@@ -22,13 +15,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Não", ref: "pt-0002" }, { word: "o", ref: "pt-0044" }, { word: "vejo", ref: "pt-0136" }]
-  - id: "pt-8162"
-    target: "Eu a quero."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "a", ref: "pt-0045" }, { word: "quero", ref: "pt-0128" }]
   - id: "pt-8163"
     target: "Eu dirijo muito."
     pos: "phrase"
@@ -43,13 +29,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "dou", ref: "pt-0133" }, { word: "aulas", ref: "pt-1333" }]
-  - id: "pt-8165"
-    target: "O preço inclui imposto."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "preço", ref: "pt-0437" }, { word: "inclui", ref: "pt-3140" }, { word: "imposto", ref: "pt-0442" }]
   - id: "pt-8166"
     target: "Não parece justo."
     pos: "phrase"
@@ -99,13 +78,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Só", ref: "pt-0229" }, { word: "faço", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
-  - id: "pt-8173"
-    target: "Eu mantenho treze gatos."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "mantenho", ref: "pt-3147" }, { word: "treze", ref: "pt-0108" }, { word: "gatos", ref: "pt-0641" }]
   - id: "pt-8174"
     target: "Eu já sei."
     pos: "phrase"
@@ -133,7 +105,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "As", ref: "pt-0051" }, { word: "raízes", ref: "pt-1747" }, { word: "desta", base: "de" }, { word: "árvore", base: "árvore" }, { word: "descem", ref: "pt-1565" }, { word: "profundamente", base: "profundamente" }]
+    bases: [{ word: "As", ref: "pt-0044" }, { word: "raízes", ref: "pt-1747" }, { word: "desta", base: "de" }, { word: "árvore", base: "árvore" }, { word: "descem", ref: "pt-1565" }, { word: "profundamente", base: "profundamente" }]
   - id: "pt-8178"
     target: "Possuo um gato."
     pos: "phrase"
@@ -154,7 +126,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Prefiro", ref: "pt-1579" }, { word: "o", ref: "pt-0044" }, { word: "frio", ref: "pt-0245" }]
+    bases: [{ word: "Prefiro", ref: "pt-1579" }, { word: "o", base: "o" }, { word: "frio", ref: "pt-0245" }]
   - id: "pt-8181"
     target: "Isso acontece muito."
     pos: "phrase"
@@ -189,14 +161,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hoje", ref: "pt-0165" }, { word: "sigo", ref: "pt-1614" }, { word: "o", ref: "pt-0044" }, { word: "meu", ref: "pt-0049" }, { word: "coração", ref: "pt-0481" }]
-  - id: "pt-8186"
-    target: "O tempo voa."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "tempo", ref: "pt-3208" }, { word: "voa", ref: "pt-1742" }]
+    bases: [{ word: "Hoje", ref: "pt-0165" }, { word: "sigo", ref: "pt-1614" }, { word: "o", base: "o" }, { word: "meu", ref: "pt-0049" }, { word: "coração", ref: "pt-0481" }]
   - id: "pt-8187"
     target: "Você sempre esquece."
     pos: "phrase"
@@ -224,7 +189,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sugiro", ref: "pt-2230" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "cozinhe", ref: "pt-1268" }]
+    bases: [{ word: "Sugiro", ref: "pt-2230" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "cozinhe", ref: "pt-1268" }]
   - id: "pt-8191"
     target: "Peço tua opinião."
     pos: "phrase"
@@ -238,7 +203,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "vila", ref: "pt-1923" }, { word: "dorme", ref: "pt-0318" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "vila", ref: "pt-1923" }, { word: "dorme", ref: "pt-0318" }]
   - id: "pt-8193"
     target: "Escuta e repete cada frase."
     pos: "phrase"
@@ -266,7 +231,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "segredo", ref: "pt-2924" }, { word: "de", base: "de" }, { word: "um", ref: "pt-0009" }, { word: "casamento", ref: "pt-2806" }, { word: "feliz", ref: "pt-0253" }, { word: "permanece", ref: "pt-3160" }]
+    bases: [{ word: "O", base: "o" }, { word: "segredo", ref: "pt-2924" }, { word: "de", base: "de" }, { word: "um", ref: "pt-0009" }, { word: "casamento", ref: "pt-2806" }, { word: "feliz", ref: "pt-0253" }, { word: "permanece", ref: "pt-3160" }]
   - id: "pt-8197"
     target: "Não cresce grama aqui."
     pos: "phrase"
@@ -287,4 +252,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "amor", ref: "pt-2045" }, { word: "sempre", ref: "pt-0168" }, { word: "vence", ref: "pt-2793" }]
+    bases: [{ word: "O", base: "o" }, { word: "amor", ref: "pt-2045" }, { word: "sempre", ref: "pt-0168" }, { word: "vence", ref: "pt-2793" }]

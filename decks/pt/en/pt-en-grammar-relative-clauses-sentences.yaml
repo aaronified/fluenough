@@ -4,12 +4,14 @@ kind: "layer"
 core: "pt-grammar-relative-clauses-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Relative clauses in sentences"
-description: "40 short sentences that use the words of the topic relative clauses. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
+description: "39 short sentences that use the words of the topic relative clauses. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
   "pt-8668":
     native: "I have a horse that talks."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 12168856 and its English translation 12168891, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8669":
@@ -24,17 +26,21 @@ cards:
     native: "This is the boy whose father is a doctor."
     bases:
       "é": "to be"
+      "o": "the"
       "cujo": "whose"
     notes:
       "n1": "Shows cujo (relative clauses). Sourced: Tatoeba sentence 11300879 and its English translation 11300705, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8672":
     native: "We left when it was too late."
+    bases:
+      "era": "to be"
     notes:
       "n1": "Shows quando (relative clauses). Sourced: Tatoeba sentence 1838188 and its English translation 1838199, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8673":
     native: "I wasn't sure which one I should choose."
     bases:
       "sobre": "on; atop; on top of"
+      "o": "the"
     notes:
       "n1": "Shows qual (relative clauses). Sourced: Tatoeba sentence 6840232 and its English translation 6833105, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8674":
@@ -43,6 +49,8 @@ cards:
       "n1": "Shows quanto (relative clauses). Sourced: Tatoeba sentence 11304733 and its English translation 2011863, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8675":
     native: "I have an uncle who does that."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 7368521 and its English translation 6079146, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8676":
@@ -73,10 +81,14 @@ cards:
       "n1": "Shows qual (relative clauses). Sourced: Tatoeba sentence 1104877 and its English translation 9345731, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8681":
     native: "Eat as much as you like."
+    bases:
+      "o": "the"
     notes:
       "n1": "Shows quanto (relative clauses). Sourced: Tatoeba sentence 1265521 and its English translation 268626, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8682":
     native: "There's a theory that explains that."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 9524500 and its English translation 9524505, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8683":
@@ -102,6 +114,8 @@ cards:
     native: "There are people to whom null is a positive number."
     bases:
       "pessoas": "person"
+      "para": "for; to"
+      "o": "the"
       "é": "to be"
       "positivo": "affirmative"
     notes:
@@ -112,6 +126,8 @@ cards:
       "n1": "Shows quanto (relative clauses). Sourced: Tatoeba sentence 11304736 and its English translation 2011863, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8689":
     native: "It's been a long time since we've done that."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 11052222 and its English translation 11047483, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8690":
@@ -129,12 +145,10 @@ cards:
       "compreendi": "to understand; to comprehend"
     notes:
       "n1": "Shows cuja (relative clauses). Sourced: Tatoeba sentence 1145886 and its English translation 8563567, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8693":
-    native: "I like it when you kiss me."
-    notes:
-      "n1": "Shows quando (relative clauses). Sourced: Tatoeba sentence 11240326 and its English translation 11240316, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8694":
     native: "I have a friend who does that."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 5192679 and its English translation 5191981, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8695":
@@ -154,6 +168,8 @@ cards:
       "n1": "Shows cuja (relative clauses). Sourced: Tatoeba sentence 2144827 and its English translation 2144651, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8698":
     native: "I have a brother who's can speak French."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 11137487 and its English translation 6659650, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8699":
@@ -162,6 +178,8 @@ cards:
       "n1": "Shows onde (relative clauses). Sourced: Tatoeba sentence 6058430 and its English translation 3347143, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8700":
     native: "I didn't know who it was."
+    bases:
+      "era": "to be"
     notes:
       "n1": "Shows quem (relative clauses). Sourced: Tatoeba sentence 6984533 and its English translation 2290378, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8701":
@@ -174,6 +192,8 @@ cards:
       "n1": "Shows cuja (relative clauses). Sourced: Tatoeba sentence 4049564 and its English translation 4047004, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8702":
     native: "I'm afraid that I have to leave."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 8395471 and its English translation 8388899, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8703":
@@ -182,6 +202,8 @@ cards:
       "n1": "Shows onde (relative clauses). Sourced: Tatoeba sentence 1555596 and its English translation 436543, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8704":
     native: "The woman that called yesterday has already come."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 11470394 and its English translation 4466638, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8705":
@@ -190,9 +212,13 @@ cards:
       "n1": "Shows onde (relative clauses). Sourced: Tatoeba sentence 1555597 and its English translation 436543, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8706":
     native: "I'm sure that you'll succeed."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 1488223 and its English translation 1293311, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8707":
     native: "I felt pretty sure that I was right."
+    bases:
+      "que": "which; that; who"
     notes:
       "n1": "Shows que (relative clauses). Sourced: Tatoeba sentence 8301208 and its English translation 8257618, CC BY 2.0 FR. Not checked by a native speaker."

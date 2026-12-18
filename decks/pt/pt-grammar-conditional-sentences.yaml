@@ -21,7 +21,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sabia", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "voltaria", ref: "pt-0308" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sabia", ref: "pt-0129" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "voltaria", ref: "pt-0308" }]
   - id: "pt-8438"
     target: "Isso levaria anos."
     pos: "phrase"
@@ -63,7 +63,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sabíamos", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "viria", ref: "pt-0139" }]
+    bases: [{ word: "Sabíamos", ref: "pt-0129" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "viria", ref: "pt-0139" }]
   - id: "pt-8444"
     target: "Onde eles poderiam estar?"
     pos: "phrase"
@@ -77,7 +77,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "aconteceria", ref: "pt-0156" }]
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "aconteceria", ref: "pt-0156" }]
   - id: "pt-8446"
     target: "Eu deixaria uma mensagem."
     pos: "phrase"
@@ -98,14 +98,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Pensei", ref: "pt-0146" }, { word: "que", ref: "pt-0032" }, { word: "daria", ref: "pt-0133" }, { word: "um", ref: "pt-0009" }, { word: "tiro", ref: "pt-1468" }]
+    bases: [{ word: "Pensei", ref: "pt-0146" }, { word: "que", base: "que" }, { word: "daria", ref: "pt-0133" }, { word: "um", ref: "pt-0009" }, { word: "tiro", ref: "pt-1468" }]
   - id: "pt-8449"
     target: "Eu não achava que te encontraria aqui."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "achava", ref: "pt-0137" }, { word: "que", ref: "pt-0032" }, { word: "te", ref: "pt-0056" }, { word: "encontraria", ref: "pt-0147" }, { word: "aqui", ref: "pt-0161" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "achava", base: "achar" }, { word: "que", base: "que" }, { word: "te", ref: "pt-0056" }, { word: "encontraria", ref: "pt-0147" }, { word: "aqui", ref: "pt-0161" }]
   - id: "pt-8450"
     target: "Ninguém me ajudaria."
     pos: "phrase"
@@ -119,14 +119,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Em", ref: "pt-0296" }, { word: "quem", ref: "pt-0035" }, { word: "o", ref: "pt-0044" }, { word: "júri", ref: "pt-3060" }, { word: "acreditaria", ref: "pt-0317" }]
+    bases: [{ word: "Em", ref: "pt-0296" }, { word: "quem", ref: "pt-0035" }, { word: "o", base: "o" }, { word: "júri", ref: "pt-3060" }, { word: "acreditaria", ref: "pt-0317" }]
   - id: "pt-8452"
     target: "Estaria bem às três?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Estaria", ref: "pt-0122" }, { word: "bem", ref: "pt-0159" }, { word: "às", ref: "pt-0045" }, { word: "três", ref: "pt-0097" }]
+    bases: [{ word: "Estaria", ref: "pt-0122" }, { word: "bem", ref: "pt-0159" }, { word: "às", base: "às" }, { word: "três", ref: "pt-0097" }]
   - id: "pt-8453"
     target: "Eu não saberia onde olhar."
     pos: "phrase"
@@ -147,28 +147,28 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ele", base: "ele" }, { word: "disse", ref: "pt-0127" }, { word: "que", ref: "pt-0032" }, { word: "me", ref: "pt-0047" }, { word: "escreveria", ref: "pt-0157" }, { word: "mas", ref: "pt-0007" }, { word: "não", ref: "pt-0002" }, { word: "o", ref: "pt-0044" }, { word: "fez", ref: "pt-0124" }]
+    bases: [{ word: "Ele", base: "ele" }, { word: "disse", ref: "pt-0127" }, { word: "que", base: "que" }, { word: "me", ref: "pt-0047" }, { word: "escreveria", ref: "pt-0157" }, { word: "mas", ref: "pt-0007" }, { word: "não", ref: "pt-0002" }, { word: "o", ref: "pt-0044" }, { word: "fez", ref: "pt-0124" }]
   - id: "pt-8456"
     target: "Eu pensei que morreria rindo."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "pensei", ref: "pt-0146" }, { word: "que", ref: "pt-0032" }, { word: "morreria", ref: "pt-0312" }, { word: "rindo", ref: "pt-1582" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "pensei", ref: "pt-0146" }, { word: "que", base: "que" }, { word: "morreria", ref: "pt-0312" }, { word: "rindo", ref: "pt-1582" }]
   - id: "pt-8457"
     target: "Eu prometi que eu te contaria a verdade."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "prometi", ref: "pt-2831" }, { word: "que", ref: "pt-0032" }, { word: "te", ref: "pt-0056" }, { word: "contaria", ref: "pt-0309" }, { word: "a", ref: "pt-0045" }, { word: "verdade", ref: "pt-3199" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "prometi", ref: "pt-2831" }, { word: "que", base: "que" }, { word: "te", ref: "pt-0056" }, { word: "contaria", ref: "pt-0309" }, { word: "a", ref: "pt-0044" }, { word: "verdade", ref: "pt-3199" }]
   - id: "pt-8458"
     target: "Eu achei que tentaria fazer de novo."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "achei", ref: "pt-0137" }, { word: "que", ref: "pt-0032" }, { word: "tentaria", ref: "pt-0153" }, { word: "fazer", ref: "pt-0124" }, { word: "de", base: "de" }, { word: "novo", ref: "pt-0235" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "achei", base: "achar" }, { word: "que", base: "que" }, { word: "tentaria", ref: "pt-0153" }, { word: "fazer", ref: "pt-0124" }, { word: "de", base: "de" }, { word: "novo", ref: "pt-0235" }]
   - id: "pt-8459"
     target: "Eu não me sentiria tão mal sobre isso."
     pos: "phrase"
@@ -182,21 +182,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Achei", ref: "pt-0137" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "precisaria", ref: "pt-0138" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+    bases: [{ word: "Achei", base: "achar" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "precisaria", ref: "pt-0138" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
   - id: "pt-8461"
     target: "Eu sabia que você não ficaria."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sabia", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "não", ref: "pt-0002" }, { word: "ficaria", ref: "pt-0131" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sabia", ref: "pt-0129" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "não", ref: "pt-0002" }, { word: "ficaria", ref: "pt-0131" }]
   - id: "pt-8462"
     target: "Eu perguntaria a eles."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "perguntaria", ref: "pt-0306" }, { word: "a", ref: "pt-0045" }, { word: "eles", ref: "pt-0054" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "perguntaria", ref: "pt-0306" }, { word: "a", ref: "pt-0044" }, { word: "eles", ref: "pt-0054" }]
   - id: "pt-8463"
     target: "Tom não comeria."
     pos: "phrase"
@@ -217,7 +217,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "acho", ref: "pt-0137" }, { word: "que", ref: "pt-0032" }, { word: "o", ref: "pt-0044" }, { word: "Tom", base: "Tom" }, { word: "amaria", ref: "pt-1580" }, { word: "isso", ref: "pt-0050" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "acho", base: "achar" }, { word: "que", base: "que" }, { word: "o", base: "o" }, { word: "Tom", base: "Tom" }, { word: "amaria", ref: "pt-1580" }, { word: "isso", ref: "pt-0050" }]
   - id: "pt-8466"
     target: "Qualquer um acharia difícil correr em um dia tão quente."
     pos: "phrase"
@@ -238,21 +238,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "sabia", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "o", ref: "pt-0044" }, { word: "Tom", base: "Tom" }, { word: "quereria", ref: "pt-0128" }, { word: "ir", ref: "pt-0125" }, { word: "conosco", base: "conosco" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "sabia", ref: "pt-0129" }, { word: "que", base: "que" }, { word: "o", base: "o" }, { word: "Tom", base: "Tom" }, { word: "quereria", ref: "pt-0128" }, { word: "ir", ref: "pt-0125" }, { word: "conosco", base: "conosco" }]
   - id: "pt-8469"
     target: "Sabia que o Tom não sairia cedo."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sabia", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "o", ref: "pt-0044" }, { word: "Tom", base: "Tom" }, { word: "não", ref: "pt-0002" }, { word: "sairia", ref: "pt-0304" }, { word: "cedo", ref: "pt-0185" }]
+    bases: [{ word: "Sabia", ref: "pt-0129" }, { word: "que", base: "que" }, { word: "o", base: "o" }, { word: "Tom", base: "Tom" }, { word: "não", ref: "pt-0002" }, { word: "sairia", ref: "pt-0304" }, { word: "cedo", ref: "pt-0185" }]
   - id: "pt-8470"
     target: "Pensei que o Tom perderia a paciência."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Pensei", ref: "pt-0146" }, { word: "que", ref: "pt-0032" }, { word: "o", ref: "pt-0044" }, { word: "Tom", base: "Tom" }, { word: "perderia", ref: "pt-0313" }, { word: "a", ref: "pt-0045" }, { word: "paciência", ref: "pt-2100" }]
+    bases: [{ word: "Pensei", ref: "pt-0146" }, { word: "que", base: "que" }, { word: "o", base: "o" }, { word: "Tom", base: "Tom" }, { word: "perderia", ref: "pt-0313" }, { word: "a", ref: "pt-0044" }, { word: "paciência", ref: "pt-2100" }]
   - id: "pt-8471"
     target: "Eu não entraria aí."
     pos: "phrase"
@@ -273,18 +273,18 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nunca", ref: "pt-0162" }, { word: "pensei", ref: "pt-0146" }, { word: "que", ref: "pt-0032" }, { word: "o", ref: "pt-0044" }, { word: "veria", ref: "pt-0136" }, { word: "lá", ref: "pt-0171" }]
+    bases: [{ word: "Nunca", ref: "pt-0162" }, { word: "pensei", ref: "pt-0146" }, { word: "que", base: "que" }, { word: "o", ref: "pt-0044" }, { word: "veria", ref: "pt-0136" }, { word: "lá", ref: "pt-0171" }]
   - id: "pt-8474"
     target: "Você realmente achou que eu não aprenderia a verdade?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "realmente", ref: "pt-0178" }, { word: "achou", ref: "pt-0137" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "aprenderia", ref: "pt-0154" }, { word: "a", ref: "pt-0045" }, { word: "verdade", ref: "pt-3199" }]
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "realmente", ref: "pt-0178" }, { word: "achou", base: "achar" }, { word: "que", base: "que" }, { word: "eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "aprenderia", ref: "pt-0154" }, { word: "a", ref: "pt-0044" }, { word: "verdade", ref: "pt-3199" }]
   - id: "pt-8475"
     target: "Tom disse que esperaria."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tom", base: "Tom" }, { word: "disse", ref: "pt-0127" }, { word: "que", ref: "pt-0032" }, { word: "esperaria", ref: "pt-0140" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "disse", ref: "pt-0127" }, { word: "que", base: "que" }, { word: "esperaria", ref: "pt-0140" }]

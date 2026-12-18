@@ -21,14 +21,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Suba", ref: "pt-1564" }, { word: "a", ref: "pt-0045" }, { word: "rua", ref: "pt-0519" }]
+    bases: [{ word: "Suba", ref: "pt-1564" }, { word: "a", ref: "pt-0044" }, { word: "rua", ref: "pt-0519" }]
   - id: "pt-8002"
     target: "Amo o sol."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Amo", ref: "pt-1580" }, { word: "o", ref: "pt-0044" }, { word: "sol", ref: "pt-1044" }]
+    bases: [{ word: "Amo", ref: "pt-1580" }, { word: "o", base: "o" }, { word: "sol", ref: "pt-1044" }]
   - id: "pt-8003"
     target: "Um bom dia!"
     pos: "phrase"
@@ -42,14 +42,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "ao", ref: "pt-0045" }, { word: "campo", ref: "pt-0517" }]
+    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "ao", base: "ao" }, { word: "campo", ref: "pt-0517" }]
   - id: "pt-8005"
     target: "Onde você vai passar as férias?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "você", ref: "pt-0004" }, { word: "vai", ref: "pt-0125" }, { word: "passar", ref: "pt-0311" }, { word: "as", ref: "pt-0051" }, { word: "férias", ref: "pt-1883" }]
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "você", ref: "pt-0004" }, { word: "vai", ref: "pt-0125" }, { word: "passar", ref: "pt-0311" }, { word: "as", ref: "pt-0044" }, { word: "férias", ref: "pt-1883" }]
   - id: "pt-8006"
     target: "Olhe pra lua."
     pos: "phrase"
@@ -63,7 +63,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Os", ref: "pt-0046" }, { word: "ônibus", ref: "pt-0454" }, { word: "estão", ref: "pt-0122" }, { word: "partindo", ref: "pt-1566" }]
+    bases: [{ word: "Os", ref: "pt-0044" }, { word: "ônibus", ref: "pt-0454" }, { word: "estão", ref: "pt-0122" }, { word: "partindo", ref: "pt-1566" }]
   - id: "pt-8008"
     target: "Gosto do sol."
     pos: "phrase"
@@ -71,13 +71,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Gosto", ref: "pt-0134" }, { word: "do", base: "de" }, { word: "sol", ref: "pt-1044" }]
-  - id: "pt-8009"
-    target: "Vou à loja."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "à", base: "à" }, { word: "loja", ref: "pt-0495" }]
   - id: "pt-8010"
     target: "Um dos jovens gritou."
     pos: "phrase"
@@ -98,7 +91,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Morreu", ref: "pt-0312" }, { word: "aos", ref: "pt-0045" }, { word: "anos", ref: "pt-0285" }]
+    bases: [{ word: "Morreu", ref: "pt-0312" }, { word: "aos", base: "aos" }, { word: "anos", ref: "pt-0285" }]
   - id: "pt-8013"
     target: "Preciso das chaves."
     pos: "phrase"
@@ -112,7 +105,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Obedece", ref: "pt-3151" }, { word: "às", ref: "pt-0045" }, { word: "leis", ref: "pt-2353" }]
+    bases: [{ word: "Obedece", ref: "pt-3151" }, { word: "às", base: "às" }, { word: "leis", ref: "pt-2353" }]
   - id: "pt-8015"
     target: "Eu vi uns corpos."
     pos: "phrase"
@@ -120,13 +113,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vi", ref: "pt-0136" }, { word: "uns", base: "uns" }, { word: "corpos", ref: "pt-0486" }]
-  - id: "pt-8016"
-    target: "Vi a figura dum homem."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Vi", ref: "pt-0136" }, { word: "a", ref: "pt-0045" }, { word: "figura", ref: "pt-1554" }, { word: "dum", base: "de" }, { word: "homem", ref: "pt-0091" }]
   - id: "pt-8017"
     target: "Olhe pro relógio."
     pos: "phrase"
@@ -147,14 +133,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "A", ref: "pt-0045" }, { word: "lei", ref: "pt-2353" }, { word: "pune", ref: "pt-3087" }]
+    bases: [{ word: "A", ref: "pt-0044" }, { word: "lei", ref: "pt-2353" }, { word: "pune", ref: "pt-3087" }]
   - id: "pt-8020"
     target: "E o outro?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "E", ref: "pt-0005" }, { word: "o", ref: "pt-0044" }, { word: "outro", ref: "pt-0221" }]
+    bases: [{ word: "E", ref: "pt-0005" }, { word: "o", base: "o" }, { word: "outro", ref: "pt-0221" }]
   - id: "pt-8021"
     target: "Vi um avião."
     pos: "phrase"
@@ -168,14 +154,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "ao", ref: "pt-0045" }, { word: "banco", ref: "pt-0500" }]
+    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "ao", base: "ao" }, { word: "banco", ref: "pt-0500" }]
   - id: "pt-8023"
     target: "Estamos fazendo planos para as férias."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Estamos", ref: "pt-0122" }, { word: "fazendo", ref: "pt-0124" }, { word: "planos", ref: "pt-1655" }, { word: "para", ref: "pt-0321" }, { word: "as", ref: "pt-0051" }, { word: "férias", ref: "pt-1883" }]
+    bases: [{ word: "Estamos", ref: "pt-0122" }, { word: "fazendo", ref: "pt-0124" }, { word: "planos", ref: "pt-1655" }, { word: "para", base: "para" }, { word: "as", ref: "pt-0044" }, { word: "férias", ref: "pt-1883" }]
   - id: "pt-8024"
     target: "Olha pra lua."
     pos: "phrase"
@@ -189,7 +175,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Os", ref: "pt-0046" }, { word: "três", ref: "pt-0097" }, { word: "homens", ref: "pt-0091" }, { word: "grandes", ref: "pt-0237" }, { word: "comem", ref: "pt-0144" }]
+    bases: [{ word: "Os", ref: "pt-0044" }, { word: "três", ref: "pt-0097" }, { word: "homens", ref: "pt-0091" }, { word: "grandes", ref: "pt-0237" }, { word: "comem", ref: "pt-0144" }]
   - id: "pt-8026"
     target: "Gosto do calor."
     pos: "phrase"
@@ -224,7 +210,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Estou", ref: "pt-0122" }, { word: "indo", ref: "pt-0125" }, { word: "aos", ref: "pt-0045" }, { word: "Correios", ref: "pt-2302" }]
+    bases: [{ word: "Estou", ref: "pt-0122" }, { word: "indo", ref: "pt-0125" }, { word: "aos", base: "aos" }, { word: "Correios", ref: "pt-2302" }]
   - id: "pt-8031"
     target: "Eu gosto das cidades."
     pos: "phrase"
@@ -238,7 +224,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "trem", ref: "pt-0455" }, { word: "sai", ref: "pt-0304" }, { word: "às", ref: "pt-0045" }, { word: "seis", ref: "pt-0101" }]
+    bases: [{ word: "O", base: "o" }, { word: "trem", ref: "pt-0455" }, { word: "sai", ref: "pt-0304" }, { word: "às", base: "às" }, { word: "seis", ref: "pt-0101" }]
   - id: "pt-8033"
     target: "Quero comprar uns sapatos."
     pos: "phrase"
@@ -266,25 +252,18 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Comi", ref: "pt-0144" }, { word: "a", ref: "pt-0045" }, { word: "maçã", ref: "pt-0395" }]
-  - id: "pt-8037"
-    target: "Vês o céu?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Vês", ref: "pt-0136" }, { word: "o", ref: "pt-0044" }, { word: "céu", ref: "pt-1048" }]
+    bases: [{ word: "Comi", ref: "pt-0144" }, { word: "a", ref: "pt-0044" }, { word: "maçã", ref: "pt-0395" }]
   - id: "pt-8038"
     target: "Era um rato."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Era", ref: "pt-2753" }, { word: "um", ref: "pt-0009" }, { word: "rato", ref: "pt-0627" }]
+    bases: [{ word: "Era", base: "ser" }, { word: "um", ref: "pt-0009" }, { word: "rato", ref: "pt-0627" }]
   - id: "pt-8039"
     target: "Vou ao cinema."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "ao", ref: "pt-0045" }, { word: "cinema", ref: "pt-0509" }]
+    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "ao", base: "ao" }, { word: "cinema", ref: "pt-0509" }]

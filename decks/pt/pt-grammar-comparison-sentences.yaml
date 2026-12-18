@@ -14,14 +14,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Mais", ref: "pt-0158" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }]
+    bases: [{ word: "Mais", ref: "pt-0158" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }]
   - id: "pt-8517"
     target: "Comprei o mais barato."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Comprei", ref: "pt-0143" }, { word: "o", ref: "pt-0044" }, { word: "mais", ref: "pt-0158" }, { word: "barato", ref: "pt-0256" }]
+    bases: [{ word: "Comprei", ref: "pt-0143" }, { word: "o", base: "o" }, { word: "mais", ref: "pt-0158" }, { word: "barato", ref: "pt-0256" }]
   - id: "pt-8518"
     target: "Eu sei tão pouco quanto você."
     pos: "phrase"
@@ -35,14 +35,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "menos", ref: "pt-0219" }, { word: "livros", ref: "pt-0538" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }]
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "menos", ref: "pt-0219" }, { word: "livros", ref: "pt-0538" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }]
   - id: "pt-8520"
     target: "5 é menor que 8."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "é", base: "ser" }, { word: "menor", base: "menor" }, { word: "que", ref: "pt-0032" }]
+    bases: [{ word: "é", base: "ser" }, { word: "menor", base: "menor" }, { word: "que", base: "que" }]
   - id: "pt-8521"
     target: "Um pouco maior."
     pos: "phrase"
@@ -63,14 +63,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "mais", ref: "pt-0158" }, { word: "que", ref: "pt-0032" }, { word: "isso", ref: "pt-0050" }]
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "mais", ref: "pt-0158" }, { word: "que", base: "que" }, { word: "isso", ref: "pt-0050" }]
   - id: "pt-8524"
     target: "Vou comprar o mais caro."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "comprar", ref: "pt-0143" }, { word: "o", ref: "pt-0044" }, { word: "mais", ref: "pt-0158" }, { word: "caro", ref: "pt-0257" }]
+    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "comprar", ref: "pt-0143" }, { word: "o", base: "o" }, { word: "mais", ref: "pt-0158" }, { word: "caro", ref: "pt-0257" }]
   - id: "pt-8525"
     target: "Estou tão cansado quanto você."
     pos: "phrase"
@@ -84,7 +84,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hoje", ref: "pt-0165" }, { word: "está", ref: "pt-0122" }, { word: "menos", ref: "pt-0219" }, { word: "frio", ref: "pt-0245" }, { word: "que", ref: "pt-0032" }, { word: "ontem", ref: "pt-0176" }]
+    bases: [{ word: "Hoje", ref: "pt-0165" }, { word: "está", ref: "pt-0122" }, { word: "menos", ref: "pt-0219" }, { word: "frio", ref: "pt-0245" }, { word: "que", base: "que" }, { word: "ontem", ref: "pt-0176" }]
   - id: "pt-8527"
     target: "Este livro é menor."
     pos: "phrase"
@@ -112,14 +112,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "o", ref: "pt-0044" }, { word: "amo", ref: "pt-1580" }, { word: "mais", ref: "pt-0158" }, { word: "que", ref: "pt-0032" }, { word: "tudo", ref: "pt-0227" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "o", ref: "pt-0044" }, { word: "amo", ref: "pt-1580" }, { word: "mais", ref: "pt-0158" }, { word: "que", base: "que" }, { word: "tudo", ref: "pt-0227" }]
   - id: "pt-8531"
     target: "Eu sempre era o mais rápido."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sempre", ref: "pt-0168" }, { word: "era", ref: "pt-2753" }, { word: "o", ref: "pt-0044" }, { word: "mais", ref: "pt-0158" }, { word: "rápido", ref: "pt-0259" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sempre", ref: "pt-0168" }, { word: "era", base: "ser" }, { word: "o", base: "o" }, { word: "mais", ref: "pt-0158" }, { word: "rápido", ref: "pt-0259" }]
   - id: "pt-8532"
     target: "Posso ver tão bem quanto você."
     pos: "phrase"
@@ -133,14 +133,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "não", ref: "pt-0002" }, { word: "trabalha", ref: "pt-0155" }, { word: "menos", ref: "pt-0219" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }]
-  - id: "pt-8534"
-    target: "Esta câmera é a menor."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "câmera", ref: "pt-2369" }, { word: "é", base: "ser" }, { word: "a", ref: "pt-0045" }, { word: "menor", base: "menor" }]
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "não", ref: "pt-0002" }, { word: "trabalha", ref: "pt-0155" }, { word: "menos", ref: "pt-0219" }, { word: "que", base: "que" }, { word: "eu", ref: "pt-0003" }]
   - id: "pt-8535"
     target: "Deixe um pouco maior."
     pos: "phrase"
@@ -161,14 +154,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "merece", ref: "pt-3149" }, { word: "mais", ref: "pt-0158" }, { word: "que", ref: "pt-0032" }, { word: "isso", ref: "pt-0050" }]
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "merece", ref: "pt-3149" }, { word: "mais", ref: "pt-0158" }, { word: "que", base: "que" }, { word: "isso", ref: "pt-0050" }]
   - id: "pt-8538"
     target: "Vou comprar o mais caro mesmo."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "comprar", ref: "pt-0143" }, { word: "o", ref: "pt-0044" }, { word: "mais", ref: "pt-0158" }, { word: "caro", ref: "pt-0257" }, { word: "mesmo", ref: "pt-0167" }]
+    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "comprar", ref: "pt-0143" }, { word: "o", base: "o" }, { word: "mais", ref: "pt-0158" }, { word: "caro", ref: "pt-0257" }, { word: "mesmo", ref: "pt-0167" }]
   - id: "pt-8539"
     target: "Posso ver tão bem quanto vocês."
     pos: "phrase"
@@ -182,21 +175,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "menos", ref: "pt-0219" }, { word: "dinheiro", ref: "pt-0436" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "menos", ref: "pt-0219" }, { word: "dinheiro", ref: "pt-0436" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }]
   - id: "pt-8541"
     target: "Você trabalhou mais que eu."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "trabalhou", ref: "pt-0155" }, { word: "mais", ref: "pt-0158" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }]
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "trabalhou", ref: "pt-0155" }, { word: "mais", ref: "pt-0158" }, { word: "que", base: "que" }, { word: "eu", ref: "pt-0003" }]
   - id: "pt-8542"
     target: "Sou o mais velho."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sou", base: "ser" }, { word: "o", ref: "pt-0044" }, { word: "mais", ref: "pt-0158" }, { word: "velho", ref: "pt-0236" }]
+    bases: [{ word: "Sou", base: "ser" }, { word: "o", base: "o" }, { word: "mais", ref: "pt-0158" }, { word: "velho", ref: "pt-0236" }]
   - id: "pt-8543"
     target: "Corri tão rápido quanto eu pude."
     pos: "phrase"
@@ -204,31 +197,24 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Corri", ref: "pt-1422" }, { word: "tão", ref: "pt-0166" }, { word: "rápido", ref: "pt-0259" }, { word: "quanto", ref: "pt-0037" }, { word: "eu", ref: "pt-0003" }, { word: "pude", ref: "pt-0126" }]
-  - id: "pt-8544"
-    target: "Fizeste mais que o bastante."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Fizeste", ref: "pt-0124" }, { word: "mais", ref: "pt-0158" }, { word: "que", ref: "pt-0032" }, { word: "o", ref: "pt-0044" }, { word: "bastante", ref: "pt-0222" }]
   - id: "pt-8545"
     target: "Sou o mais jovem."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sou", base: "ser" }, { word: "o", ref: "pt-0044" }, { word: "mais", ref: "pt-0158" }, { word: "jovem", ref: "pt-0264" }]
+    bases: [{ word: "Sou", base: "ser" }, { word: "o", base: "o" }, { word: "mais", ref: "pt-0158" }, { word: "jovem", ref: "pt-0264" }]
   - id: "pt-8546"
     target: "Tom come mais que eu."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tom", base: "Tom" }, { word: "come", ref: "pt-0144" }, { word: "mais", ref: "pt-0158" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "come", ref: "pt-0144" }, { word: "mais", ref: "pt-0158" }, { word: "que", base: "que" }, { word: "eu", ref: "pt-0003" }]
   - id: "pt-8547"
     target: "Tom comeu mais que eu."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tom", base: "Tom" }, { word: "comeu", ref: "pt-0144" }, { word: "mais", ref: "pt-0158" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "comeu", ref: "pt-0144" }, { word: "mais", ref: "pt-0158" }, { word: "que", base: "que" }, { word: "eu", ref: "pt-0003" }]

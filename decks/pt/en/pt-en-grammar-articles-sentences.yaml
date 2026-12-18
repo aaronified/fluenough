@@ -4,7 +4,7 @@ kind: "layer"
 core: "pt-grammar-articles-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Articles and their contractions in sentences"
-description: "40 short sentences that use the words of the topic articles and their contractions. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
+description: "37 short sentences that use the words of the topic articles and their contractions. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
@@ -18,6 +18,8 @@ cards:
       "n1": "Shows a (articles and their contractions). Sourced: Tatoeba sentence 879108 and its English translation 434800, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8002":
     native: "I love the sun."
+    bases:
+      "o": "the"
     notes:
       "n1": "Shows o (articles and their contractions). Sourced: Tatoeba sentence 933825 and its English translation 567161, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8003":
@@ -26,6 +28,8 @@ cards:
       "n1": "Shows um (articles and their contractions). Sourced: Tatoeba sentence 1205211 and its English translation 30085, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8004":
     native: "Go in the field."
+    bases:
+      "ao": "contraction of a (“to”) + o (“the”)"
     notes:
       "n1": "Shows ao (articles and their contractions). Sourced: Tatoeba sentence 1220086 and its English translation 57609, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8005":
@@ -48,12 +52,6 @@ cards:
       "do": "of"
     notes:
       "n1": "Shows do (articles and their contractions). Sourced: Tatoeba sentence 1337806 and its English translation 4128358, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8009":
-    native: "I go into the store."
-    bases:
-      "à": "forms adverbs meaning \"in a manner related or resembling\""
-    notes:
-      "n1": "Shows à (articles and their contractions). Sourced: Tatoeba sentence 879631 and its English translation 879630, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8010":
     native: "One of the youngsters screamed."
     bases:
@@ -66,6 +64,8 @@ cards:
       "n1": "Shows numa (articles and their contractions). Sourced: Tatoeba sentence 1701180 and its English translation 774892, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8012":
     native: "He died at the age of 54."
+    bases:
+      "aos": "contraction of a (“to”) + os (“the”)"
     notes:
       "n1": "Shows aos (articles and their contractions). Sourced: Tatoeba sentence 2197654 and its English translation 1008793, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8013":
@@ -76,6 +76,8 @@ cards:
       "n1": "Shows das (articles and their contractions). Sourced: Tatoeba sentence 974315 and its English translation 436885, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8014":
     native: "Obey the law."
+    bases:
+      "às": "contraction of a (“to”) + as (“the”)"
     notes:
       "n1": "Shows às (articles and their contractions). Sourced: Tatoeba sentence 3996676 and its English translation 5758409, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8015":
@@ -84,16 +86,10 @@ cards:
       "uns": "about, some, more or less, around, approximately"
     notes:
       "n1": "Shows uns (articles and their contractions). Sourced: Tatoeba sentence 6542682 and its English translation 5757946, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8016":
-    native: "I saw the figure of a man."
-    bases:
-      "dum": "of"
-    notes:
-      "n1": "Shows dum (articles and their contractions). Sourced: Tatoeba sentence 2135110 and its English translation 259397, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8017":
     native: "Look at the clock."
     bases:
-      "pro": "contraction of para + a"
+      "pro": "contraction of pra + o, literally “for/to the (masculine singular)”"
     notes:
       "n1": "Shows pro (articles and their contractions). Sourced: Tatoeba sentence 8054807 and its English translation 3734177, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8018":
@@ -106,6 +102,8 @@ cards:
       "n1": "Shows a (articles and their contractions). Sourced: Tatoeba sentence 1123403 and its English translation 1137284, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8020":
     native: "What about the other one?"
+    bases:
+      "o": "the"
     notes:
       "n1": "Shows o (articles and their contractions). Sourced: Tatoeba sentence 1564599 and its English translation 1564541, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8021":
@@ -114,10 +112,14 @@ cards:
       "n1": "Shows um (articles and their contractions). Sourced: Tatoeba sentence 952634 and its English translation 317979, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8022":
     native: "I go into the bank."
+    bases:
+      "ao": "contraction of a (“to”) + o (“the”)"
     notes:
       "n1": "Shows ao (articles and their contractions). Sourced: Tatoeba sentence 879635 and its English translation 879633, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8023":
     native: "We're making plans for the holidays."
+    bases:
+      "para": "for; to"
     notes:
       "n1": "Shows as (articles and their contractions). Sourced: Tatoeba sentence 786842 and its English translation 3311091, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8024":
@@ -139,7 +141,7 @@ cards:
   "pt-8027":
     native: "Let's go to the beach."
     bases:
-      "à": "forms adverbs meaning \"in a manner related or resembling\""
+      "à": "contraction of a (“to”) + a (“the”)"
     notes:
       "n1": "Shows à (articles and their contractions). Sourced: Tatoeba sentence 956499 and its English translation 34867, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8028":
@@ -154,6 +156,8 @@ cards:
       "n1": "Shows numa (articles and their contractions). Sourced: Tatoeba sentence 3489608 and its English translation 2547924, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8030":
     native: "I am going to the post office."
+    bases:
+      "aos": "contraction of a (“to”) + os (“the”)"
     notes:
       "n1": "Shows aos (articles and their contractions). Sourced: Tatoeba sentence 10773887 and its English translation 1665353, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8031":
@@ -164,6 +168,9 @@ cards:
       "n1": "Shows das (articles and their contractions). Sourced: Tatoeba sentence 3448660 and its English translation 3447185, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8032":
     native: "The train leaves at six."
+    bases:
+      "O": "the"
+      "às": "contraction of a (“to”) + as (“the”)"
     notes:
       "n1": "Shows às (articles and their contractions). Sourced: Tatoeba sentence 1488573 and its English translation 1286887, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8033":
@@ -175,7 +182,7 @@ cards:
   "pt-8034":
     native: "Look at the clock."
     bases:
-      "pro": "contraction of para + a"
+      "pro": "contraction of pra + o, literally “for/to the (masculine singular)”"
     notes:
       "n1": "Shows pro (articles and their contractions). Sourced: Tatoeba sentence 8054808 and its English translation 3734177, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8035":
@@ -186,15 +193,15 @@ cards:
     native: "I ate the apple."
     notes:
       "n1": "Shows a (articles and their contractions). Sourced: Tatoeba sentence 983566 and its English translation 770172, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8037":
-    native: "Do you see the sky?"
-    notes:
-      "n1": "Shows o (articles and their contractions). Sourced: Tatoeba sentence 1914196 and its English translation 5935652, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8038":
     native: "It was a mouse."
+    bases:
+      "Era": "to be"
     notes:
       "n1": "Shows um (articles and their contractions). Sourced: Tatoeba sentence 1711244 and its English translation 35797, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8039":
     native: "I'm going to the cinema."
+    bases:
+      "ao": "contraction of a (“to”) + o (“the”)"
     notes:
       "n1": "Shows ao (articles and their contractions). Sourced: Tatoeba sentence 1058439 and its English translation 1055075, CC BY 2.0 FR. Not checked by a native speaker."

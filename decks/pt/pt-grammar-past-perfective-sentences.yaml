@@ -21,14 +21,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "rei", ref: "pt-1127" }, { word: "veio", ref: "pt-0139" }]
+    bases: [{ word: "O", base: "o" }, { word: "rei", ref: "pt-1127" }, { word: "veio", ref: "pt-0139" }]
   - id: "pt-8318"
     target: "O cão morreu."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "cão", ref: "pt-0643" }, { word: "morreu", ref: "pt-0312" }]
+    bases: [{ word: "O", base: "o" }, { word: "cão", ref: "pt-0643" }, { word: "morreu", ref: "pt-0312" }]
   - id: "pt-8319"
     target: "Eu o perdi."
     pos: "phrase"
@@ -42,7 +42,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "aconteceu", ref: "pt-0156" }]
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "aconteceu", ref: "pt-0156" }]
   - id: "pt-8321"
     target: "Eu não li."
     pos: "phrase"
@@ -133,14 +133,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Deixei", ref: "pt-0145" }, { word: "o", ref: "pt-0044" }, { word: "país", ref: "pt-0499" }]
+    bases: [{ word: "Deixei", ref: "pt-0145" }, { word: "o", base: "o" }, { word: "país", ref: "pt-0499" }]
   - id: "pt-8334"
     target: "Acho que você gostou."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Acho", ref: "pt-0137" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "gostou", ref: "pt-0134" }]
+    bases: [{ word: "Acho", base: "achar" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "gostou", ref: "pt-0134" }]
   - id: "pt-8335"
     target: "Quem te perguntou?"
     pos: "phrase"
@@ -182,7 +182,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Achei", ref: "pt-0137" }, { word: "o", ref: "pt-0044" }, { word: "site", ref: "pt-2405" }]
+    bases: [{ word: "Achei", ref: "pt-0137" }, { word: "o", base: "o" }, { word: "site", ref: "pt-2405" }]
   - id: "pt-8341"
     target: "Eu dei tudo."
     pos: "phrase"
@@ -210,14 +210,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Comecei", ref: "pt-0152" }, { word: "a", ref: "pt-0045" }, { word: "falar", ref: "pt-0135" }]
+    bases: [{ word: "Comecei", ref: "pt-0152" }, { word: "a", ref: "pt-0044" }, { word: "falar", ref: "pt-0135" }]
   - id: "pt-8345"
     target: "Eu falei demais."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "falei", ref: "pt-0135" }, { word: "demais", ref: "pt-0218" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "falei", ref: "pt-0135" }, { word: "demais", base: "demais" }]
   - id: "pt-8346"
     target: "Levou só uma hora."
     pos: "phrase"
@@ -231,7 +231,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "sentiu", ref: "pt-0151" }]
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "sentiu", ref: "pt-0151" }]
   - id: "pt-8348"
     target: "Eu trabalhei muito."
     pos: "phrase"
@@ -245,7 +245,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "trem", ref: "pt-0455" }, { word: "parou", ref: "pt-0321" }]
+    bases: [{ word: "O", base: "o" }, { word: "trem", ref: "pt-0455" }, { word: "parou", ref: "pt-0321" }]
   - id: "pt-8350"
     target: "Você me pegou."
     pos: "phrase"
@@ -266,14 +266,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "entrei", ref: "pt-0332" }, { word: "para", ref: "pt-0321" }, { word: "o", ref: "pt-0044" }, { word: "exército", ref: "pt-2383" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "entrei", ref: "pt-0332" }, { word: "para", base: "para" }, { word: "o", base: "o" }, { word: "exército", ref: "pt-2383" }]
   - id: "pt-8353"
     target: "Aprendi a lição."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Aprendi", ref: "pt-0154" }, { word: "a", ref: "pt-0045" }, { word: "lição", ref: "pt-1334" }]
+    bases: [{ word: "Aprendi", ref: "pt-0154" }, { word: "a", ref: "pt-0044" }, { word: "lição", ref: "pt-1334" }]
   - id: "pt-8354"
     target: "Eu me esqueci."
     pos: "phrase"
@@ -281,10 +281,3 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "esqueci", ref: "pt-0320" }]
-  - id: "pt-8355"
-    target: "Você pediu desconto?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pediu", ref: "pt-0305" }, { word: "desconto", ref: "pt-1011" }]

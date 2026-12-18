@@ -4,12 +4,14 @@ kind: "layer"
 core: "pt-grammar-reported-speech-sentences"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Reporting what was said in sentences"
-description: "27 short sentences that use the words of the topic reporting what was said. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
+description: "26 short sentences that use the words of the topic reporting what was said. From Tatoeba, with its English translations. Not yet checked by a Portuguese speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 cards:
   "pt-8778":
     native: "I said no."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows disse (reporting what was said). Sourced: Tatoeba sentence 2811971 and its English translation 2405884, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8779":
@@ -20,68 +22,87 @@ cards:
       "n1": "Shows pergunte (reporting what was said). Sourced: Tatoeba sentence 8757384 and its English translation 8592836, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8780":
     native: "I suggest you eat it."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows sugiro (reporting what was said). Sourced: Tatoeba sentence 8937728 and its English translation 8926291, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8781":
     native: "I promise that I'll come."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows prometo (reporting what was said). Sourced: Tatoeba sentence 11067354 and its English translation 3825662, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8782":
     native: "She shouted that she was safe."
     bases:
       "Ela": "she; it"
+      "que": "that"
     notes:
       "n1": "Shows gritou (reporting what was said). Sourced: Tatoeba sentence 789180 and its English translation 314605, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8783":
     native: "We asked everybody to leave."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows pedimos (reporting what was said). Sourced: Tatoeba sentence 4864091 and its English translation 4495792, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8784":
     native: "I agreed that we should do that."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows concordei (reporting what was said). Sourced: Tatoeba sentence 7328271 and its English translation 6710877, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8785":
     native: "I thought you told me you couldn't speak French."
+    bases:
+      "Achava": "to think"
+      "que": "that"
     notes:
       "n1": "Shows contou (reporting what was said). Sourced: Tatoeba sentence 3416525 and its English translation 3204848, CC BY 2.0 FR. Not checked by a native speaker."
-  "pt-8786":
-    native: "I swear I'll shoot you."
-    notes:
-      "n1": "Shows juro (reporting what was said). Sourced: Tatoeba sentence 1138801 and its English translation 1129645, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8787":
     native: "She has always repeated that she is innocent."
     bases:
       "Ela": "she; it"
+      "que": "that"
       "é": "to be"
       "inocente": "innocent"
     notes:
       "n1": "Shows repetiu (reporting what was said). Sourced: Tatoeba sentence 1597426 and its English translation 1597408, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8788":
     native: "I told you I don't know."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows falei (reporting what was said). Sourced: Tatoeba sentence 7288322 and its English translation 1887847, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8789":
     native: "I assure you that I can do that."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows garanto (reporting what was said). Sourced: Tatoeba sentence 5233950 and its English translation 5193196, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8790":
     native: "Tom never mentioned he had a girlfriend."
     bases:
       "Tom": "a diminutive of the male given name Antônio"
+      "que": "that"
     notes:
       "n1": "Shows mencionou (reporting what was said). Sourced: Tatoeba sentence 13461484 and its English translation 6523425, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8791":
     native: "He explained to me that he had no money."
     bases:
       "Ele": "he; it"
+      "que": "that"
     notes:
       "n1": "Shows explicou (reporting what was said). Sourced: Tatoeba sentence 4487535 and its English translation 297440, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8792":
     native: "I warned you this would happen."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows avisei (reporting what was said). Sourced: Tatoeba sentence 8912826 and its English translation 2542054, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8793":
     native: "He says he will come."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows disse (reporting what was said). Sourced: Tatoeba sentence 957784 and its English translation 304538, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8794":
@@ -92,49 +113,69 @@ cards:
       "n1": "Shows pergunto (reporting what was said). Sourced: Tatoeba sentence 8333648 and its English translation 8227133, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8795":
     native: "I suggest you get started."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows sugiro (reporting what was said). Sourced: Tatoeba sentence 6965809 and its English translation 3128002, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8796":
     native: "I promise that I'll be back."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows prometo (reporting what was said). Sourced: Tatoeba sentence 12345909 and its English translation 9176220, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8797":
     native: "My father asked me to open the door."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows pediu (reporting what was said). Sourced: Tatoeba sentence 1918313 and its English translation 779522, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8798":
     native: "I agreed that we should do that."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows concordei (reporting what was said). Sourced: Tatoeba sentence 7328272 and its English translation 6710877, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8799":
     native: "Tom told me that he didn't win."
     bases:
       "Tom": "a diminutive of the male given name Antônio"
+      "que": "that"
     notes:
       "n1": "Shows contou (reporting what was said). Sourced: Tatoeba sentence 7883045 and its English translation 7214159, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8800":
     native: "I swore it was true."
+    bases:
+      "que": "that"
+      "era": "to be"
     notes:
       "n1": "Shows jurava (reporting what was said). Sourced: Tatoeba sentence 10004489 and its English translation 10004490, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8801":
     native: "Tom said you were good."
     bases:
       "Tom": "a diminutive of the male given name Antônio"
+      "que": "that"
+      "era": "to be"
     notes:
       "n1": "Shows falou (reporting what was said). Sourced: Tatoeba sentence 6301123 and its English translation 2645775, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8802":
     native: "I promise that it won't happen again."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows garanto (reporting what was said). Sourced: Tatoeba sentence 7199956 and its English translation 7199787, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8803":
     native: "Tom mentioned that you'd like to go with us."
     bases:
+      "O": "the"
       "Tom": "a diminutive of the male given name Antônio"
+      "que": "that"
       "de": "of"
       "conosco": "with us"
     notes:
       "n1": "Shows mencionou (reporting what was said). Sourced: Tatoeba sentence 2990260 and its English translation 2957487, CC BY 2.0 FR. Not checked by a native speaker."
   "pt-8804":
     native: "I warned you this would happen."
+    bases:
+      "que": "that"
     notes:
       "n1": "Shows avisei (reporting what was said). Sourced: Tatoeba sentence 8912824 and its English translation 2542054, CC BY 2.0 FR. Not checked by a native speaker."

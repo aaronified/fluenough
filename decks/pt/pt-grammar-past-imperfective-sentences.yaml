@@ -28,7 +28,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Encontrei", ref: "pt-0147" }, { word: "tudo", ref: "pt-0227" }, { word: "o", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "precisava", ref: "pt-0138" }]
+    bases: [{ word: "Encontrei", ref: "pt-0147" }, { word: "tudo", ref: "pt-0227" }, { word: "o", base: "o" }, { word: "que", base: "que" }, { word: "precisava", ref: "pt-0138" }]
   - id: "pt-8359"
     target: "Queria ter um."
     pos: "phrase"
@@ -42,14 +42,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "vocês", ref: "pt-0055" }, { word: "iam", ref: "pt-0125" }, { word: "fazer", ref: "pt-0124" }]
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "vocês", ref: "pt-0055" }, { word: "iam", ref: "pt-0125" }, { word: "fazer", ref: "pt-0124" }]
   - id: "pt-8361"
     target: "O que eu podia fazer?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }, { word: "podia", ref: "pt-0126" }, { word: "fazer", ref: "pt-0124" }]
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "eu", ref: "pt-0003" }, { word: "podia", ref: "pt-0126" }, { word: "fazer", ref: "pt-0124" }]
   - id: "pt-8362"
     target: "Você o conhecia?"
     pos: "phrase"
@@ -70,14 +70,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sabia", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "era", ref: "pt-2753" }, { word: "você", ref: "pt-0004" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sabia", ref: "pt-0129" }, { word: "que", base: "que" }, { word: "era", base: "ser" }, { word: "você", ref: "pt-0004" }]
   - id: "pt-8365"
     target: "Cada carro que passava fazia uma nuvem de poeira."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Cada", ref: "pt-0217" }, { word: "carro", ref: "pt-0453" }, { word: "que", ref: "pt-0032" }, { word: "passava", ref: "pt-0311" }, { word: "fazia", ref: "pt-0124" }, { word: "uma", ref: "pt-0009" }, { word: "nuvem", ref: "pt-1033" }, { word: "de", base: "de" }, { word: "poeira", ref: "pt-1485" }]
+    bases: [{ word: "Cada", ref: "pt-0217" }, { word: "carro", ref: "pt-0453" }, { word: "que", base: "que" }, { word: "passava", ref: "pt-0311" }, { word: "fazia", ref: "pt-0124" }, { word: "uma", ref: "pt-0009" }, { word: "nuvem", ref: "pt-1033" }, { word: "de", base: "de" }, { word: "poeira", ref: "pt-1485" }]
   - id: "pt-8366"
     target: "Eu morava lá."
     pos: "phrase"
@@ -91,21 +91,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Aos", ref: "pt-0045" }, { word: "poucos", ref: "pt-0226" }, { word: "a", ref: "pt-0045" }, { word: "minha", ref: "pt-0049" }, { word: "avó", ref: "pt-0078" }, { word: "ficava", ref: "pt-0131" }, { word: "esquecida", base: "esquecido" }, { word: "e", ref: "pt-0005" }, { word: "fraca", ref: "pt-0262" }]
+    bases: [{ word: "Aos", base: "aos" }, { word: "poucos", ref: "pt-0226" }, { word: "a", ref: "pt-0044" }, { word: "minha", ref: "pt-0049" }, { word: "avó", ref: "pt-0078" }, { word: "ficava", ref: "pt-0131" }, { word: "esquecida", base: "esquecido" }, { word: "e", ref: "pt-0005" }, { word: "fraca", ref: "pt-0262" }]
   - id: "pt-8368"
     target: "Eu nunca falava francês quando era criança."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nunca", ref: "pt-0162" }, { word: "falava", ref: "pt-0135" }, { word: "francês", ref: "pt-0114" }, { word: "quando", ref: "pt-0034" }, { word: "era", ref: "pt-2753" }, { word: "criança", ref: "pt-0086" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nunca", ref: "pt-0162" }, { word: "falava", ref: "pt-0135" }, { word: "francês", ref: "pt-0114" }, { word: "quando", ref: "pt-0034" }, { word: "era", base: "ser" }, { word: "criança", ref: "pt-0086" }]
   - id: "pt-8369"
     target: "O pai tentava corrigir o seu erro."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", ref: "pt-0044" }, { word: "pai", ref: "pt-0070" }, { word: "tentava", ref: "pt-0153" }, { word: "corrigir", ref: "pt-1382" }, { word: "seu", ref: "pt-0048" }, { word: "erro", base: "erro" }]
+    bases: [{ word: "O", base: "o" }, { word: "pai", ref: "pt-0070" }, { word: "tentava", ref: "pt-0153" }, { word: "corrigir", ref: "pt-1382" }, { word: "seu", ref: "pt-0048" }, { word: "erro", base: "erro" }]
   - id: "pt-8370"
     target: "Você a amava?"
     pos: "phrase"
@@ -119,14 +119,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ele", base: "ele" }, { word: "tentou", ref: "pt-0153" }, { word: "anotar", base: "anotar" }, { word: "tudo", ref: "pt-0227" }, { word: "o", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "professor", ref: "pt-0337" }, { word: "escrevia", ref: "pt-0157" }]
+    bases: [{ word: "Ele", base: "ele" }, { word: "tentou", ref: "pt-0153" }, { word: "anotar", base: "anotar" }, { word: "tudo", ref: "pt-0227" }, { word: "o", base: "o" }, { word: "que", base: "que" }, { word: "professor", ref: "pt-0337" }, { word: "escrevia", ref: "pt-0157" }]
   - id: "pt-8372"
     target: "Começava a chover."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Começava", ref: "pt-0152" }, { word: "a", ref: "pt-0045" }, { word: "chover", ref: "pt-1072" }]
+    bases: [{ word: "Começava", ref: "pt-0152" }, { word: "a", ref: "pt-0044" }, { word: "chover", ref: "pt-1072" }]
   - id: "pt-8373"
     target: "Eu trabalhava em um banco."
     pos: "phrase"
@@ -147,14 +147,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ela", base: "ela" }, { word: "disse", ref: "pt-0127" }, { word: "que", ref: "pt-0032" }, { word: "sentia", ref: "pt-0151" }, { word: "precisava", ref: "pt-0138" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
+    bases: [{ word: "Ela", base: "ela" }, { word: "disse", ref: "pt-0127" }, { word: "que", base: "que" }, { word: "sentia", ref: "pt-0151" }, { word: "precisava", ref: "pt-0138" }, { word: "fazer", ref: "pt-0124" }, { word: "isso", ref: "pt-0050" }]
   - id: "pt-8376"
     target: "Tom não conseguia fazer tudo que precisava ser feito."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tom", base: "Tom" }, { word: "não", ref: "pt-0002" }, { word: "conseguia", ref: "pt-0141" }, { word: "fazer", ref: "pt-0124" }, { word: "tudo", ref: "pt-0227" }, { word: "que", ref: "pt-0032" }, { word: "precisava", ref: "pt-0138" }, { word: "ser", base: "ser" }, { word: "feito", ref: "pt-0124" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "não", ref: "pt-0002" }, { word: "conseguia", ref: "pt-0141" }, { word: "fazer", ref: "pt-0124" }, { word: "tudo", ref: "pt-0227" }, { word: "que", base: "que" }, { word: "precisava", ref: "pt-0138" }, { word: "ser", base: "ser" }, { word: "feito", ref: "pt-0124" }]
   - id: "pt-8377"
     target: "Eu comia carne."
     pos: "phrase"
@@ -182,14 +182,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "usava", ref: "pt-0307" }, { word: "gravata", ref: "pt-0609" }, { word: "para", ref: "pt-0321" }, { word: "trabalhar", ref: "pt-0155" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "usava", ref: "pt-0307" }, { word: "gravata", ref: "pt-0609" }, { word: "para", base: "para" }, { word: "trabalhar", ref: "pt-0155" }]
   - id: "pt-8381"
     target: "Eu acreditava em tudo o que você dizia."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "acreditava", ref: "pt-0317" }, { word: "em", ref: "pt-0296" }, { word: "tudo", ref: "pt-0227" }, { word: "o", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "dizia", ref: "pt-0127" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "acreditava", ref: "pt-0317" }, { word: "em", ref: "pt-0296" }, { word: "tudo", ref: "pt-0227" }, { word: "o", base: "o" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "dizia", ref: "pt-0127" }]
   - id: "pt-8382"
     target: "Nós fazíamos isso."
     pos: "phrase"
@@ -238,14 +238,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ela", base: "ela" }, { word: "me", ref: "pt-0047" }, { word: "disse", ref: "pt-0127" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "estudava", ref: "pt-0302" }, { word: "inglês", base: "inglês" }, { word: "sozinho", base: "sozinho" }]
+    bases: [{ word: "Ela", base: "ela" }, { word: "me", ref: "pt-0047" }, { word: "disse", ref: "pt-0127" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "estudava", ref: "pt-0302" }, { word: "inglês", base: "inglês" }, { word: "sozinho", base: "sozinho" }]
   - id: "pt-8389"
     target: "Isso acontecia todos os outonos."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Isso", ref: "pt-0050" }, { word: "acontecia", ref: "pt-0156" }, { word: "todos", ref: "pt-0214" }, { word: "os", ref: "pt-0046" }, { word: "outonos", ref: "pt-0289" }]
+    bases: [{ word: "Isso", ref: "pt-0050" }, { word: "acontecia", ref: "pt-0156" }, { word: "todos", ref: "pt-0214" }, { word: "os", ref: "pt-0044" }, { word: "outonos", ref: "pt-0289" }]
   - id: "pt-8390"
     target: "Você a via frequentemente?"
     pos: "phrase"
@@ -259,32 +259,32 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "cobrou", ref: "pt-1185" }, { word: "o", ref: "pt-0044" }, { word: "dinheiro", ref: "pt-0436" }, { word: "que", ref: "pt-0032" }, { word: "lhe", base: "lhe" }, { word: "deviam", ref: "pt-0132" }]
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "cobrou", ref: "pt-1185" }, { word: "o", base: "o" }, { word: "dinheiro", ref: "pt-0436" }, { word: "que", base: "que" }, { word: "lhe", base: "lhe" }, { word: "deviam", ref: "pt-0132" }]
   - id: "pt-8392"
     target: "Perguntava o que ele estava indo fazer."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Perguntava", ref: "pt-0306" }, { word: "o", ref: "pt-0044" }, { word: "que", ref: "pt-0032" }, { word: "ele", base: "ele" }, { word: "estava", ref: "pt-0122" }, { word: "indo", ref: "pt-0125" }, { word: "fazer", ref: "pt-0124" }]
+    bases: [{ word: "Perguntava", ref: "pt-0306" }, { word: "o", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "ele", base: "ele" }, { word: "estava", ref: "pt-0122" }, { word: "indo", ref: "pt-0125" }, { word: "fazer", ref: "pt-0124" }]
   - id: "pt-8393"
     target: "Quando era criança, meus pais sempre compravam brinquedos para mim."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "era", ref: "pt-2753" }, { word: "criança", ref: "pt-0086" }, { word: "meus", base: "meus" }, { word: "pais", base: "pais" }, { word: "sempre", ref: "pt-0168" }, { word: "compravam", ref: "pt-0143" }, { word: "brinquedos", ref: "pt-0562" }, { word: "para", ref: "pt-0321" }, { word: "mim", ref: "pt-0060" }]
+    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "era", base: "ser" }, { word: "criança", ref: "pt-0086" }, { word: "meus", ref: "pt-0049" }, { word: "pais", ref: "pt-0070" }, { word: "sempre", ref: "pt-0168" }, { word: "compravam", ref: "pt-0143" }, { word: "brinquedos", ref: "pt-0562" }, { word: "para", base: "para" }, { word: "mim", ref: "pt-0060" }]
   - id: "pt-8394"
     target: "Eu não pensei que vocês vinham."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "pensei", ref: "pt-0146" }, { word: "que", ref: "pt-0032" }, { word: "vocês", ref: "pt-0055" }, { word: "vinham", ref: "pt-0139" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "pensei", ref: "pt-0146" }, { word: "que", base: "que" }, { word: "vocês", ref: "pt-0055" }, { word: "vinham", ref: "pt-0139" }]
   - id: "pt-8395"
     target: "Eu sei que você dava dinheiro a Tom."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sei", ref: "pt-0129" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "dava", ref: "pt-0133" }, { word: "dinheiro", ref: "pt-0436" }, { word: "a", ref: "pt-0045" }, { word: "Tom", base: "Tom" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sei", ref: "pt-0129" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "dava", ref: "pt-0133" }, { word: "dinheiro", ref: "pt-0436" }, { word: "a", ref: "pt-0044" }, { word: "Tom", base: "Tom" }]

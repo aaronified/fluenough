@@ -21,14 +21,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ouça", ref: "pt-0303" }, { word: "a", ref: "pt-0045" }, { word: "música", ref: "pt-1114" }]
+    bases: [{ word: "Ouça", ref: "pt-0303" }, { word: "a", ref: "pt-0044" }, { word: "música", ref: "pt-1114" }]
   - id: "pt-8202"
     target: "Em que rua?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Em", ref: "pt-0296" }, { word: "que", ref: "pt-0032" }, { word: "rua", ref: "pt-0519" }]
+    bases: [{ word: "Em", ref: "pt-0296" }, { word: "que", base: "que" }, { word: "rua", ref: "pt-0519" }]
   - id: "pt-8203"
     target: "Há algo entre vocês?"
     pos: "phrase"
@@ -42,7 +42,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "E", ref: "pt-0005" }, { word: "para", ref: "pt-0321" }, { word: "quê", ref: "pt-0040" }]
+    bases: [{ word: "E", ref: "pt-0005" }, { word: "para", base: "para" }, { word: "quê", ref: "pt-0040" }]
   - id: "pt-8205"
     target: "E com você?"
     pos: "phrase"
@@ -57,13 +57,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Venha", ref: "pt-0139" }, { word: "até", ref: "pt-0169" }, { word: "nós", ref: "pt-0052" }]
-  - id: "pt-8207"
-    target: "Estamos sob cerco."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Estamos", ref: "pt-0122" }, { word: "sob", ref: "pt-0297" }, { word: "cerco", ref: "pt-3107" }]
   - id: "pt-8208"
     target: "Que mudou desde então?"
     pos: "phrase"
@@ -91,7 +84,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sobre", base: "sobre" }, { word: "o", ref: "pt-0044" }, { word: "quê", ref: "pt-0040" }]
+    bases: [{ word: "Sobre", base: "sobre" }, { word: "o", base: "o" }, { word: "quê", ref: "pt-0040" }]
   - id: "pt-8212"
     target: "Te verei após o trabalho."
     pos: "phrase"
@@ -105,7 +98,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nevou", ref: "pt-1071" }, { word: "durante", base: "durante" }, { word: "a", ref: "pt-0045" }, { word: "noite", ref: "pt-0278" }]
+    bases: [{ word: "Nevou", ref: "pt-1071" }, { word: "durante", base: "durante" }, { word: "a", ref: "pt-0044" }, { word: "noite", ref: "pt-0278" }]
   - id: "pt-8214"
     target: "Não veio de mim."
     pos: "phrase"
@@ -119,7 +112,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Escute", ref: "pt-1594" }, { word: "a", ref: "pt-0045" }, { word: "chuva", ref: "pt-1031" }]
+    bases: [{ word: "Escute", ref: "pt-1594" }, { word: "a", ref: "pt-0044" }, { word: "chuva", ref: "pt-1031" }]
   - id: "pt-8216"
     target: "Em qual rua?"
     pos: "phrase"
@@ -140,7 +133,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "para", ref: "pt-0321" }, { word: "cama", ref: "pt-0581" }]
+    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "para", base: "para" }, { word: "cama", ref: "pt-0581" }]
   - id: "pt-8219"
     target: "Vá com eles!"
     pos: "phrase"
@@ -161,7 +154,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Há", ref: "pt-0130" }, { word: "fogo", ref: "pt-1284" }, { word: "sob", ref: "pt-0297" }, { word: "a", ref: "pt-0045" }, { word: "ponte", ref: "pt-0461" }]
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "fogo", ref: "pt-1284" }, { word: "sob", ref: "pt-0297" }, { word: "a", ref: "pt-0044" }, { word: "ponte", ref: "pt-0461" }]
   - id: "pt-8222"
     target: "Estou aqui desde sábado."
     pos: "phrase"
@@ -169,13 +162,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Estou", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "desde", base: "desde" }, { word: "sábado", ref: "pt-0291" }]
-  - id: "pt-8223"
-    target: "Vá sem mim."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Vá", ref: "pt-0125" }, { word: "sem", base: "sem" }, { word: "mim", ref: "pt-0060" }]
   - id: "pt-8224"
     target: "Todos estão contra mim!"
     pos: "phrase"
@@ -196,14 +182,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Fica", ref: "pt-0131" }, { word: "fresco", ref: "pt-1068" }, { word: "após", base: "após" }, { word: "a", ref: "pt-0045" }, { word: "chuva", ref: "pt-1031" }]
+    bases: [{ word: "Fica", ref: "pt-0131" }, { word: "fresco", ref: "pt-1068" }, { word: "após", base: "após" }, { word: "a", ref: "pt-0044" }, { word: "chuva", ref: "pt-1031" }]
   - id: "pt-8227"
     target: "Choveu durante a noite."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Choveu", ref: "pt-1072" }, { word: "durante", base: "durante" }, { word: "a", ref: "pt-0045" }, { word: "noite", ref: "pt-0278" }]
+    bases: [{ word: "Choveu", ref: "pt-1072" }, { word: "durante", base: "durante" }, { word: "a", ref: "pt-0044" }, { word: "noite", ref: "pt-0278" }]
   - id: "pt-8228"
     target: "Não fuja de nós."
     pos: "phrase"
@@ -217,7 +203,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Começou", ref: "pt-0152" }, { word: "a", ref: "pt-0045" }, { word: "nevar", ref: "pt-1071" }]
+    bases: [{ word: "Começou", ref: "pt-0152" }, { word: "a", ref: "pt-0044" }, { word: "nevar", ref: "pt-1071" }]
   - id: "pt-8230"
     target: "Venho em paz."
     pos: "phrase"
@@ -238,7 +224,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Traz", ref: "pt-1571" }, { word: "para", ref: "pt-0321" }, { word: "mim", ref: "pt-0060" }]
+    bases: [{ word: "Traz", ref: "pt-1571" }, { word: "para", base: "para" }, { word: "mim", ref: "pt-0060" }]
   - id: "pt-8233"
     target: "Vá com elas!"
     pos: "phrase"
@@ -259,7 +245,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Há", ref: "pt-0130" }, { word: "um", ref: "pt-0009" }, { word: "gato", ref: "pt-0641" }, { word: "sob", ref: "pt-0297" }, { word: "a", ref: "pt-0045" }, { word: "mesa", ref: "pt-0588" }]
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "um", ref: "pt-0009" }, { word: "gato", ref: "pt-0641" }, { word: "sob", ref: "pt-0297" }, { word: "a", ref: "pt-0044" }, { word: "mesa", ref: "pt-0588" }]
   - id: "pt-8236"
     target: "Eu moro aqui desde 1990."
     pos: "phrase"
@@ -287,4 +273,4 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Está", ref: "pt-0122" }, { word: "sobre", base: "sobre" }, { word: "a", ref: "pt-0045" }, { word: "mesa", ref: "pt-0588" }]
+    bases: [{ word: "Está", ref: "pt-0122" }, { word: "sobre", base: "sobre" }, { word: "a", ref: "pt-0044" }, { word: "mesa", ref: "pt-0588" }]
