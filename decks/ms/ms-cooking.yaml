@@ -372,14 +372,6 @@ cards:
     bases:
       - { word: "goreng", ref: "ms-0563" }
       - { word: "kilas", base: "kilas" }
-  - id: "ms-4773"
-    target: "didih"
-    ipa: "ˈdidih"
-    pos: "verb"
-    tags: ["unreviewed"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
   - id: "ms-4774"
     target: "bancuh"
     pos: "verb"
@@ -417,7 +409,7 @@ cards:
       - { id: "n1", kind: "note" }
     bases:
       - { word: "gula", ref: "ms-0519" }
-      - { word: "perang", ref: "ms-4016" }
+      - { word: "perang", base: "perang" }
   - id: "ms-4778"
     target: "kicap ikan"
     pos: "noun"
