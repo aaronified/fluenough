@@ -73,7 +73,7 @@ cards:
     modes: ["recognition", "listening"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Crema", base: "cremar" }, { word: "cremada", base: "cremada" }]
+    bases: [{ word: "Crema", base: "crema" }, { word: "cremada", base: "cremada" }]
     source:
       author: "anonymous"
       work: "English Wikipedia: Crema catalana"
@@ -200,13 +200,13 @@ cards:
       jurisdiction: "US"
       rights_checked: "2026-12-18"
   - id: "ca-4160"
-    target: "Coca"
-    pos: "noun"
+    target: "Coca (pastís)"
+    pos: "phrase"
     level: "B1"
     modes: ["recognition", "listening"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Coca", base: "coca" }]
+    bases: [{ word: "Coca", base: "coca" }, { word: "pastís", ref: "ca-0506" }]
     source:
       author: "anonymous"
       work: "English Wikipedia: Coca (pastry)"
@@ -225,7 +225,7 @@ cards:
     modes: ["recognition", "listening"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Esqueixada", base: "esqueixar" }]
+    bases: [{ word: "Esqueixada", base: "esqueixada" }]
     source:
       author: "anonymous"
       work: "English Wikipedia: Esqueixada"
@@ -244,7 +244,7 @@ cards:
     modes: ["recognition", "listening"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Trinxat", base: "trinxar" }]
+    bases: [{ word: "Trinxat", base: "trinxat" }]
     source:
       author: "anonymous"
       work: "English Wikipedia: Trinxat"
