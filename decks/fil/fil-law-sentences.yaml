@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 22 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-law-sentences"
 part: "core"
@@ -9,13 +9,6 @@ source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-
 theme: "law"
 tags: ["unreviewed"]
 cards:
-  - id: "fil-15468"
-    target: "Paano po nag-umpisa ang away?"
-    ipa: "paˈʔano ˈpoʔ naŋ ʔumpiˈsa ʔaŋ ˈʔawaj"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Paano", ref: "fil-0037" }, { word: "po", ref: "fil-0045" }, { word: "nag", ref: "fil-0196" }, { word: "umpisa", ref: "fil-2588" }, { word: "ang", base: "ang" }, { word: "away", ref: "fil-2937" }]
   - id: "fil-15469"
     target: "Ako po ang nagsimula ng away."
     pos: "phrase"
@@ -46,49 +39,21 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sa", base: "Sa" }, { word: "susunod", ref: "fil-1678" }, { word: "na", ref: "fil-0196" }, { word: "Lunes", ref: "fil-1050" }, { word: "magsisimula", ref: "fil-0355" }, { word: "ang", base: "ang" }, { word: "paglilitis", ref: "fil-2946" }]
+    bases: [{ word: "Sa", base: "Sa" }, { word: "susunod", ref: "fil-1678" }, { word: "na", base: "na" }, { word: "Lunes", ref: "fil-1050" }, { word: "magsisimula", ref: "fil-0355" }, { word: "ang", base: "ang" }, { word: "paglilitis", ref: "fil-2946" }]
   - id: "fil-15474"
     target: "Wala akong sapat na katibayan."
     ipa: "waˈlaʔ ˈa.koŋ saˈpat na katiˈbajan"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", ref: "fil-0196" }, { word: "katibayan", ref: "fil-2938" }]
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", base: "na" }, { word: "katibayan", ref: "fil-2938" }]
   - id: "fil-15475"
     target: "Wala akong sapat na pruweba."
     ipa: "waˈlaʔ ˈa.koŋ saˈpat na pɾuˈweba"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", ref: "fil-0196" }, { word: "pruweba", ref: "fil-2972" }]
-  - id: "fil-15476"
-    target: "Wala po tayong kahit na anong pruweba."
-    ipa: "waˈlaʔ ˈpoʔ ˈtajoŋ ˈkahit na ʔaˈnoŋ pɾuˈweba"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "tayong", ref: "fil-0058" }, { word: "kahit", ref: "fil-0224" }, { word: "na", ref: "fil-0196" }, { word: "anong", ref: "fil-0032" }, { word: "pruweba", ref: "fil-2972" }]
-  - id: "fil-15477"
-    target: "Wala po kaming kahit na anong pruweba."
-    ipa: "waˈlaʔ ˈpoʔ kaˈmiŋ ˈkahit na ʔaˈnoŋ pɾuˈweba"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "kaming", ref: "fil-0055" }, { word: "kahit", ref: "fil-0224" }, { word: "na", ref: "fil-0196" }, { word: "anong", ref: "fil-0032" }, { word: "pruweba", ref: "fil-2972" }]
-  - id: "fil-15478"
-    target: "Wala po kaming kahit na anong katibayan."
-    ipa: "waˈlaʔ ˈpoʔ kaˈmiŋ ˈkahit na ʔaˈnoŋ katiˈbajan"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "kaming", ref: "fil-0055" }, { word: "kahit", ref: "fil-0224" }, { word: "na", ref: "fil-0196" }, { word: "anong", ref: "fil-0032" }, { word: "katibayan", ref: "fil-2938" }]
-  - id: "fil-15479"
-    target: "Wala po tayong kahit na anong katibayan."
-    ipa: "waˈlaʔ ˈpoʔ ˈtajoŋ ˈkahit na ʔaˈnoŋ katiˈbajan"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "tayong", ref: "fil-0058" }, { word: "kahit", ref: "fil-0224" }, { word: "na", ref: "fil-0196" }, { word: "anong", ref: "fil-0032" }, { word: "katibayan", ref: "fil-2938" }]
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", base: "na" }, { word: "pruweba", ref: "fil-2972" }]
   - id: "fil-15480"
     target: "Kailangan ko po ng pruweba."
     ipa: "kaʔiˈlaŋan ko ˈpoʔ naŋ pɾuˈweba"
@@ -130,13 +95,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Paano", ref: "fil-0037" }, { word: "po", ref: "fil-0045" }, { word: "nagsimula", ref: "fil-0355" }, { word: "ang", base: "ang" }, { word: "away", ref: "fil-2937" }]
-  - id: "fil-15486"
-    target: "Paano nag-umpisa ang away?"
-    ipa: "paˈʔano naŋ ʔumpiˈsa ʔaŋ ˈʔawaj"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Paano", ref: "fil-0037" }, { word: "nag", ref: "fil-0196" }, { word: "umpisa", ref: "fil-2588" }, { word: "ang", base: "ang" }, { word: "away", ref: "fil-2937" }]
   - id: "fil-15487"
     target: "Ako ang nagsimula ng away."
     pos: "phrase"
@@ -170,20 +128,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Bukas", ref: "fil-0194" }, { word: "magsisimula", ref: "fil-0355" }, { word: "ang", base: "ang" }, { word: "paglilitis", ref: "fil-2946" }]
-  - id: "fil-15492"
-    target: "Baka hindi na natin kailangang pumirma ng kontrata."
-    ipa: "ˈbaka hin.ˈdi na ˈnatin kaʔiˈlaŋanŋ pumiɾˈma naŋ konˈtɾata"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Baka", ref: "fil-0453" }, { word: "hindi", ref: "fil-0002" }, { word: "na", ref: "fil-0196" }, { word: "natin", ref: "fil-0069" }, { word: "kailangang", ref: "fil-2172" }, { word: "pumirma", ref: "fil-1740" }, { word: "ng", base: "ng" }, { word: "kontrata", ref: "fil-2949" }]
-  - id: "fil-15493"
-    target: "Baka hindi na namin kailangang pumirma ng kontrata."
-    ipa: "ˈbaka hin.ˈdi na ˈnamin kaʔiˈlaŋanŋ pumiɾˈma naŋ konˈtɾata"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Baka", ref: "fil-0453" }, { word: "hindi", ref: "fil-0002" }, { word: "na", ref: "fil-0196" }, { word: "namin", ref: "fil-0068" }, { word: "kailangang", ref: "fil-2172" }, { word: "pumirma", ref: "fil-1740" }, { word: "ng", base: "ng" }, { word: "kontrata", ref: "fil-2949" }]
   - id: "fil-15494"
     target: "Minura po nila tayo."
     pos: "phrase"

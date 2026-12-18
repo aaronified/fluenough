@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 26 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-adjectives-2-sentences"
 part: "core"
@@ -15,21 +15,14 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hawakan", ref: "fil-1470" }, { word: "mo", ref: "fil-0053" }, { word: "nang", ref: "fil-0225" }, { word: "mahigpit", ref: "fil-1697" }, { word: "ang", base: "ang" }, { word: "tali", ref: "fil-0632" }]
+    bases: [{ word: "Hawakan", ref: "fil-1470" }, { word: "mo", ref: "fil-0053" }, { word: "nang", base: "nang" }, { word: "mahigpit", ref: "fil-1697" }, { word: "ang", base: "ang" }, { word: "tali", ref: "fil-0632" }]
   - id: "fil-14919"
     target: "Hawakan mo nang mahigpit ang lubid."
     ipa: "haˈwakan mo naŋ mahiɡˈpit ʔaŋ ˈlubid"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hawakan", ref: "fil-1470" }, { word: "mo", ref: "fil-0053" }, { word: "nang", ref: "fil-0225" }, { word: "mahigpit", ref: "fil-1697" }, { word: "ang", base: "ang" }, { word: "lubid", ref: "fil-1319" }]
-  - id: "fil-14920"
-    target: "Parehong likido ang tubig at langis."
-    ipa: "paˈɾehoŋ ˈlikido ʔaŋ ˈtu.big at laˈŋis"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Parehong", ref: "fil-0245" }, { word: "likido", ref: "fil-1732" }, { word: "ang", base: "ang" }, { word: "tubig", ref: "fil-0010" }, { word: "at", ref: "fil-0005" }, { word: "langis", ref: "fil-1206" }]
+    bases: [{ word: "Hawakan", ref: "fil-1470" }, { word: "mo", ref: "fil-0053" }, { word: "nang", base: "nang" }, { word: "mahigpit", ref: "fil-1697" }, { word: "ang", base: "ang" }, { word: "lubid", ref: "fil-1319" }]
   - id: "fil-14921"
     target: "Masakit po ang mga braso ko."
     ipa: "masaˈkit ˈpoʔ ʔaŋ maˈŋa ˈbɾaso ko"
@@ -70,12 +63,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Mahilig", ref: "fil-1677" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "sumakay", ref: "fil-0348" }, { word: "ng", base: "ng" }, { word: "motorsiklo", ref: "fil-0521" }]
-  - id: "fil-14927"
-    target: "Maghahanda siya sa susunod na linggo."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Maghahanda", ref: "fil-1525" }, { word: "siya", ref: "fil-0050" }, { word: "sa", base: "sa" }, { word: "susunod", ref: "fil-1678" }, { word: "na", ref: "fil-0196" }, { word: "linggo", ref: "fil-1049" }]
   - id: "fil-14928"
     target: "Mahilig ang mga kuneho sa karot."
     ipa: "maˈhiliɡ ʔaŋ maˈŋa kuˈneho sa ˈkaɾot"
@@ -97,13 +84,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Mahilig", ref: "fil-1677" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "maligo", ref: "fil-0175" }, { word: "sa", base: "sa" }, { word: "gabi", ref: "fil-0316" }]
-  - id: "fil-14931"
-    target: "Mahilig po akong maligo nang gabi."
-    ipa: "maˈhiliɡ ˈpoʔ ˈa.koŋ maˈliɡoʔ naŋ ɡaˈbi"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Mahilig", ref: "fil-1677" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "maligo", ref: "fil-0175" }, { word: "nang", ref: "fil-0225" }, { word: "gabi", ref: "fil-0316" }]
   - id: "fil-14932"
     target: "Ano po ang paborito niyang panghimagas?"
     ipa: "ʔaˈno ˈpoʔ ʔaŋ paboˈɾito niˈjaŋ paŋhiˈmaɡas"
@@ -195,13 +175,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Ayaw", ref: "fil-1676" }, { word: "mo", ref: "fil-0053" }, { word: "ba", ref: "fil-0044" }, { word: "ng", base: "ng" }, { word: "asukal", ref: "fil-0433" }]
-  - id: "fil-14945"
-    target: "Bawal magtapon ng kahit ano sa bintana."
-    ipa: "ˈbawal maɡˈtapon naŋ ˈkahit ʔaˈno sa binˈtanaʔ"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Bawal", ref: "fil-1701" }, { word: "magtapon", ref: "fil-0359" }, { word: "ng", base: "ng" }, { word: "kahit", ref: "fil-0224" }, { word: "ano", ref: "fil-0032" }, { word: "sa", base: "sa" }, { word: "bintana", ref: "fil-0605" }]
   - id: "fil-14946"
     target: "Mahilig ka ba sa matamis?"
     ipa: "maˈhiliɡ ka ba sa mataˈmis"

@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 28 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-nature-sentences"
 part: "core"
@@ -62,21 +62,21 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Takot", ref: "fil-0270" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "mga", ref: "fil-0073" }, { word: "mababangis", ref: "fil-1635" }, { word: "na", ref: "fil-0196" }, { word: "hayop", ref: "fil-0712" }]
+    bases: [{ word: "Takot", ref: "fil-0270" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "mga", ref: "fil-0073" }, { word: "mababangis", ref: "fil-1635" }, { word: "na", base: "na" }, { word: "hayop", ref: "fil-0712" }]
   - id: "fil-14896"
     target: "Pula ang bulaklak na malaki."
     ipa: "puˈla ʔaŋ bulakˈlak na malaˈki"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Pula", ref: "fil-0673" }, { word: "ang", base: "ang" }, { word: "bulaklak", ref: "fil-1626" }, { word: "na", ref: "fil-0196" }, { word: "malaki", ref: "fil-0249" }]
+    bases: [{ word: "Pula", ref: "fil-0673" }, { word: "ang", base: "ang" }, { word: "bulaklak", ref: "fil-1626" }, { word: "na", base: "na" }, { word: "malaki", ref: "fil-0249" }]
   - id: "fil-14897"
     target: "Asul ang bulaklak na malaki."
     ipa: "ʔaˈsul ʔaŋ bulakˈlak na malaˈki"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Asul", ref: "fil-0674" }, { word: "ang", base: "ang" }, { word: "bulaklak", ref: "fil-1626" }, { word: "na", ref: "fil-0196" }, { word: "malaki", ref: "fil-0249" }]
+    bases: [{ word: "Asul", ref: "fil-0674" }, { word: "ang", base: "ang" }, { word: "bulaklak", ref: "fil-1626" }, { word: "na", base: "na" }, { word: "malaki", ref: "fil-0249" }]
   - id: "fil-14898"
     target: "Nagdadala ng mga sakit ang mga paniki."
     pos: "phrase"
@@ -124,20 +124,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "madalas", ref: "fil-0189" }, { word: "kumain", ref: "fil-0150" }, { word: "ng", base: "ng" }, { word: "kabute", ref: "fil-1636" }]
-  - id: "fil-14905"
-    target: "Hindi po kinakain ang mga kabuteng ito."
-    ipa: "hin.ˈdi ˈpoʔ kinaˈkaʔin ʔaŋ maˈŋa kabuˈteŋ ʔiˈto"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "po", ref: "fil-0045" }, { word: "kinakain", ref: "fil-0411" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "kabuteng", ref: "fil-1636" }, { word: "ito", ref: "fil-0059" }]
-  - id: "fil-14906"
-    target: "Pinuno ng bata ang balde ng buhangin."
-    ipa: "piˈnunoʔ naŋ ˈbataʔ ʔaŋ balˈde naŋ buˈhaŋin"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Pinuno", ref: "fil-0395" }, { word: "ng", base: "ng" }, { word: "bata", ref: "fil-0077" }, { word: "ang", base: "ang" }, { word: "balde", ref: "fil-1384" }, { word: "buhangin", ref: "fil-1639" }]
   - id: "fil-14907"
     target: "Hindi itim ang bulaklak."
     ipa: "hin.ˈdi ʔiˈtim ʔaŋ bulakˈlak"

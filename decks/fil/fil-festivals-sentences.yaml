@@ -1,4 +1,4 @@
-# Sources read: 15 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 14 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-festivals-sentences"
 part: "core"
@@ -27,7 +27,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "May", ref: "fil-0049" }, { word: "mga", ref: "fil-0073" }, { word: "bagay", ref: "fil-0642" }, { word: "na", ref: "fil-0196" }, { word: "sagrado", ref: "fil-1087" }]
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "mga", ref: "fil-0073" }, { word: "bagay", ref: "fil-0642" }, { word: "na", base: "na" }, { word: "sagrado", ref: "fil-1087" }]
   - id: "fil-14610"
     target: "Hindi ako nagdiriwang ng kaarawan."
     pos: "phrase"
@@ -39,19 +39,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nagdiwang", ref: "fil-1063" }, { word: "po", ref: "fil-0045" }, { word: "kami", ref: "fil-0055" }, { word: "nang", ref: "fil-0225" }, { word: "magdamag", ref: "fil-1003" }]
+    bases: [{ word: "Nagdiwang", ref: "fil-1063" }, { word: "po", ref: "fil-0045" }, { word: "kami", ref: "fil-0055" }, { word: "nang", base: "nang" }, { word: "magdamag", ref: "fil-1003" }]
   - id: "fil-14612"
     target: "Nagdiwang po tayo nang magdamag."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nagdiwang", ref: "fil-1063" }, { word: "po", ref: "fil-0045" }, { word: "tayo", ref: "fil-0058" }, { word: "nang", ref: "fil-0225" }, { word: "magdamag", ref: "fil-1003" }]
-  - id: "fil-14613"
-    target: "Nagsisimula palang ang handaan."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Nagsisimula", ref: "fil-0355" }, { word: "palang", ref: "fil-0218" }, { word: "ang", base: "ang" }, { word: "handaan", ref: "fil-1068" }]
+    bases: [{ word: "Nagdiwang", ref: "fil-1063" }, { word: "po", ref: "fil-0045" }, { word: "tayo", ref: "fil-0058" }, { word: "nang", base: "nang" }, { word: "magdamag", ref: "fil-1003" }]
   - id: "fil-14614"
     target: "Masayang okasyon po ito."
     ipa: "masaˈjaŋ ʔokasˈjon ˈpoʔ ʔiˈto"
@@ -70,13 +64,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nagdiwang", ref: "fil-1063" }, { word: "kami", ref: "fil-0055" }, { word: "nang", ref: "fil-0225" }, { word: "magdamag", ref: "fil-1003" }]
+    bases: [{ word: "Nagdiwang", ref: "fil-1063" }, { word: "kami", ref: "fil-0055" }, { word: "nang", base: "nang" }, { word: "magdamag", ref: "fil-1003" }]
   - id: "fil-14617"
     target: "Nagdiwang tayo nang magdamag."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nagdiwang", ref: "fil-1063" }, { word: "tayo", ref: "fil-0058" }, { word: "nang", ref: "fil-0225" }, { word: "magdamag", ref: "fil-1003" }]
+    bases: [{ word: "Nagdiwang", ref: "fil-1063" }, { word: "tayo", ref: "fil-0058" }, { word: "nang", base: "nang" }, { word: "magdamag", ref: "fil-1003" }]
   - id: "fil-14618"
     target: "Masayang okasyon ito."
     ipa: "masaˈjaŋ ʔokasˈjon ʔiˈto"

@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 27 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-more-verbs-sentences"
 part: "core"
@@ -69,25 +69,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Sino", ref: "fil-0033" }, { word: "ang", base: "ang" }, { word: "maniniwala", ref: "fil-0369" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }]
-  - id: "fil-14251"
-    target: "Hindi sila maniniwala sa atin kahit kailan."
-    ipa: "hin.ˈdi siˈla maˌniniˈwalaʔ sa ˈʔatin ˈkahit kaʔiˈlan"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "sila", ref: "fil-0057" }, { word: "maniniwala", ref: "fil-0369" }, { word: "sa", base: "sa" }, { word: "atin", ref: "fil-0065" }, { word: "kahit", ref: "fil-0224" }, { word: "kailan", ref: "fil-0035" }]
-  - id: "fil-14252"
-    target: "Naghanap kami kung saan-saan."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Naghanap", ref: "fil-0344" }, { word: "kami", ref: "fil-0055" }, { word: "kung", ref: "fil-0226" }, { word: "saan", ref: "fil-0034" }]
-  - id: "fil-14253"
-    target: "Naghanap tayo kung saan-saan."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Naghanap", ref: "fil-0344" }, { word: "tayo", ref: "fil-0058" }, { word: "kung", ref: "fil-0226" }, { word: "saan", ref: "fil-0034" }]
   - id: "fil-14254"
     target: "Sasama ba kayo sa amin?"
     ipa: "saˈsama ba kaˈjo sa ˈʔamin"
@@ -133,7 +114,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Magpahinga", ref: "fil-0363" }, { word: "po", ref: "fil-0045" }, { word: "tayo", ref: "fil-0058" }, { word: "nang", ref: "fil-0225" }, { word: "kaunti", ref: "fil-0231" }]
+    bases: [{ word: "Magpahinga", ref: "fil-0363" }, { word: "po", ref: "fil-0045" }, { word: "tayo", ref: "fil-0058" }, { word: "nang", base: "nang" }, { word: "kaunti", ref: "fil-0231" }]
   - id: "fil-14261"
     target: "Marami po ba kayong oras para magpahinga?"
     ipa: "maˈɾami ˈpoʔ ba kaˈjoŋ ˈʔoɾas ˈpaɾa maɡpahiˈŋa"

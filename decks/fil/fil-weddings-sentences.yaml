@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 28 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-weddings-sentences"
 part: "core"
@@ -42,7 +42,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nangako", ref: "fil-2726" }, { word: "siya", ref: "fil-0050" }, { word: "na", ref: "fil-0196" }, { word: "babalik", ref: "fil-1569" }, { word: "ulit", ref: "fil-0214" }]
+    bases: [{ word: "Nangako", ref: "fil-2726" }, { word: "siya", ref: "fil-0050" }, { word: "na", base: "na" }, { word: "babalik", ref: "fil-1569" }, { word: "ulit", ref: "fil-0214" }]
   - id: "fil-15327"
     target: "Di na umiiyak ang beybi."
     ipa: "ˈdiʔ na ʔuˌmiʔiˈjak ʔaŋ ˈbejbi"
@@ -50,13 +50,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Di", base: "Di" }, { word: "na", ref: "fil-0196" }, { word: "umiiyak", ref: "fil-0181" }, { word: "ang", base: "ang" }, { word: "beybi", ref: "fil-2749" }]
-  - id: "fil-15328"
-    target: "Hindi niya kinain ang lahat ng kakanin."
-    ipa: "hin.ˈdi niˈja kiˈnaʔin ʔaŋ laˈhat naŋ kakaˈnin"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "niya", ref: "fil-0054" }, { word: "kinain", ref: "fil-0411" }, { word: "ang", base: "ang" }, { word: "lahat", ref: "fil-0232" }, { word: "ng", base: "ng" }, { word: "kakanin", ref: "fil-2731" }]
   - id: "fil-15329"
     target: "Ang pangako ay isang pangako."
     ipa: "ʔaŋ paˈŋakoʔ ʔaj ˈi.saŋ paˈŋakoʔ"
@@ -120,19 +113,12 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Isang", ref: "fil-0009" }, { word: "piraso", ref: "fil-0241" }, { word: "iyon", ref: "fil-0061" }, { word: "ng", base: "ng" }, { word: "keyk", ref: "fil-2725" }]
-  - id: "fil-15338"
-    target: "Kinain ko ang keyk mo."
-    ipa: "kiˈnaʔin ko ʔaŋ ˈkejk mo"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Kinain", ref: "fil-0411" }, { word: "ko", ref: "fil-0052" }, { word: "ang", base: "ang" }, { word: "keyk", ref: "fil-2725" }, { word: "mo", ref: "fil-0053" }]
   - id: "fil-15339"
     target: "Nangako siya na babalik siya."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nangako", ref: "fil-2726" }, { word: "siya", ref: "fil-0050" }, { word: "na", ref: "fil-0196" }, { word: "babalik", ref: "fil-1569" }]
+    bases: [{ word: "Nangako", ref: "fil-2726" }, { word: "siya", ref: "fil-0050" }, { word: "na", base: "na" }, { word: "babalik", ref: "fil-1569" }]
   - id: "fil-15340"
     target: "Nangako akong gawin ito."
     pos: "phrase"

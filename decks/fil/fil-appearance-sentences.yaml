@@ -15,7 +15,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sana", ref: "fil-0216" }, { word: "mas", ref: "fil-0207" }, { word: "matangkad", ref: "fil-1422" }, { word: "ako", ref: "fil-0003" }, { word: "nang", ref: "fil-0225" }, { word: "kaunti", ref: "fil-0231" }]
+    bases: [{ word: "Sana", ref: "fil-0216" }, { word: "mas", ref: "fil-0207" }, { word: "matangkad", ref: "fil-1422" }, { word: "ako", ref: "fil-0003" }, { word: "nang", base: "nang" }, { word: "kaunti", ref: "fil-0231" }]
   - id: "fil-14769"
     target: "Ang lapad ng mga balikat mo."
     ipa: "ʔaŋ ˈlapad naŋ maˈŋa baˈlikat mo"
@@ -182,13 +182,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Naghintay", ref: "fil-0345" }, { word: "ako", ref: "fil-0003" }, { word: "nang", ref: "fil-0225" }, { word: "matagal", ref: "fil-1412" }]
+    bases: [{ word: "Naghintay", ref: "fil-0345" }, { word: "ako", ref: "fil-0003" }, { word: "nang", base: "nang" }, { word: "matagal", ref: "fil-1412" }]
   - id: "fil-14794"
     target: "Nakita niya ang isang matangkad na lalaki kahapon."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nakita", ref: "fil-0164" }, { word: "niya", ref: "fil-0054" }, { word: "ang", base: "ang" }, { word: "isang", ref: "fil-0009" }, { word: "matangkad", ref: "fil-1422" }, { word: "na", ref: "fil-0196" }, { word: "lalaki", ref: "fil-0075" }, { word: "kahapon", ref: "fil-0195" }]
+    bases: [{ word: "Nakita", ref: "fil-0164" }, { word: "niya", ref: "fil-0054" }, { word: "ang", base: "ang" }, { word: "isang", ref: "fil-0009" }, { word: "matangkad", ref: "fil-1422" }, { word: "na", base: "na" }, { word: "lalaki", ref: "fil-0075" }, { word: "kahapon", ref: "fil-0195" }]
   - id: "fil-14795"
     target: "Ang babae ay mataba."
     ipa: "ʔaŋ baˈbaʔe ʔaj mataˈbaʔ"

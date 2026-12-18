@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 27 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-emergencies-sentences"
 part: "core"
@@ -9,13 +9,6 @@ source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-
 theme: "emergencies"
 tags: ["unreviewed"]
 cards:
-  - id: "fil-15438"
-    target: "Patay na po ang parehong magkapatid."
-    ipa: "paˈtaj na ˈpoʔ ʔaŋ paˈɾehoŋ maɡkapaˈtid"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Patay", ref: "fil-2908" }, { word: "na", ref: "fil-0196" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "parehong", ref: "fil-0245" }, { word: "magkapatid", ref: "fil-2732" }]
   - id: "fil-15439"
     target: "Namatay po ang mga magulang niya."
     ipa: "namaˈtaj ˈpoʔ ʔaŋ maˈŋa maˈɡulaŋ niˈja"
@@ -69,13 +62,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Di", base: "Di" }, { word: "takot", ref: "fil-0270" }, { word: "mamatay", ref: "fil-2901" }, { word: "ang", base: "ang" }, { word: "sundalo", ref: "fil-2424" }]
-  - id: "fil-15447"
-    target: "Patay na siya nang sampung taon na."
-    ipa: "paˈtaj na siˈja naŋ samˈpuʔŋ taˈʔon na"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Patay", ref: "fil-2908" }, { word: "na", ref: "fil-0196" }, { word: "siya", ref: "fil-0050" }, { word: "nang", ref: "fil-0225" }, { word: "sampung", ref: "fil-0126" }, { word: "taon", ref: "fil-0312" }]
   - id: "fil-15448"
     target: "Sumasabog na ako ng ihi."
     pos: "phrase"
@@ -136,7 +122,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "May", ref: "fil-0049" }, { word: "patay", ref: "fil-2908" }, { word: "na", ref: "fil-0196" }, { word: "pusa", ref: "fil-0686" }, { word: "doon", ref: "fil-0209" }]
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "patay", ref: "fil-2908" }, { word: "na", base: "na" }, { word: "pusa", ref: "fil-0686" }, { word: "doon", ref: "fil-0209" }]
   - id: "fil-15457"
     target: "Inamin niyang isa siyang magnanakaw."
     pos: "phrase"
@@ -206,10 +192,3 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Patay", ref: "fil-2908" }, { word: "na", ref: "fil-0196" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "guwardiya", ref: "fil-2425" }]
-  - id: "fil-15467"
-    target: "Patay na ang parehong magkapatid."
-    ipa: "paˈtaj na ʔaŋ paˈɾehoŋ maɡkapaˈtid"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Patay", ref: "fil-2908" }, { word: "na", ref: "fil-0196" }, { word: "ang", base: "ang" }, { word: "parehong", ref: "fil-0245" }, { word: "magkapatid", ref: "fil-2732" }]

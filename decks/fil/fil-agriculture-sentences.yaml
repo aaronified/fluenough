@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 29 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-agriculture-sentences"
 part: "core"
@@ -54,7 +54,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "pa", ref: "fil-0197" }, { word: "umuulan", ref: "fil-2524" }, { word: "ngayong", ref: "fil-0229" }, { word: "buwan", ref: "fil-0311" }, { word: "na", ref: "fil-0196" }, { word: "ito", ref: "fil-0059" }]
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "pa", ref: "fil-0197" }, { word: "umuulan", ref: "fil-2524" }, { word: "ngayong", ref: "fil-0229" }, { word: "buwan", ref: "fil-0311" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]
   - id: "fil-15209"
     target: "May malalaking bato sa lupa."
     ipa: "maj malalaˈkiŋ baˈto sa ˈlupaʔ"
@@ -68,7 +68,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Hinog", ref: "fil-2572" }, { word: "na", ref: "fil-0196" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "saging", ref: "fil-0421" }, { word: "ito", ref: "fil-0059" }]
+    bases: [{ word: "Hinog", ref: "fil-2572" }, { word: "na", base: "na" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "saging", ref: "fil-0421" }, { word: "ito", ref: "fil-0059" }]
   - id: "fil-15211"
     target: "Nagtanim ako ng tatlong hilera ng patatas."
     pos: "phrase"
@@ -81,7 +81,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "May", ref: "fil-0049" }, { word: "malapit", ref: "fil-0337" }, { word: "ba", ref: "fil-0044" }, { word: "na", ref: "fil-0196" }, { word: "kapihan", ref: "fil-2558" }]
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "malapit", ref: "fil-0337" }, { word: "ba", ref: "fil-0044" }, { word: "na", base: "na" }, { word: "kapihan", ref: "fil-2558" }]
   - id: "fil-15213"
     target: "Bakit bibe ang tawag sa mga bibe?"
     ipa: "ˈbakit ˈbibe ʔaŋ ˈtawaɡ sa maˈŋa ˈbibe"
@@ -190,12 +190,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "ang", base: "ang" }, { word: "isang", ref: "fil-0009" }, { word: "bote", ref: "fil-0481" }, { word: "ng", base: "ng" }, { word: "katas", ref: "fil-2556" }, { word: "buko", ref: "fil-0467" }]
-  - id: "fil-15229"
-    target: "Umuulan nang linggo pa."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Umuulan", ref: "fil-2524" }, { word: "nang", ref: "fil-0225" }, { word: "linggo", ref: "fil-1049" }, { word: "pa", ref: "fil-0197" }]
   - id: "fil-15230"
     target: "Nangisda kami sa lawa."
     ipa: "naŋisˈdaʔ kaˈmi sa ˈlawaʔ"
@@ -209,4 +203,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Di", base: "Di" }, { word: "pa", ref: "fil-0197" }, { word: "hinog", ref: "fil-2572" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "saging", ref: "fil-0421" }, { word: "na", ref: "fil-0196" }, { word: "ito", ref: "fil-0059" }]
+    bases: [{ word: "Di", base: "Di" }, { word: "pa", ref: "fil-0197" }, { word: "hinog", ref: "fil-2572" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "saging", ref: "fil-0421" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]

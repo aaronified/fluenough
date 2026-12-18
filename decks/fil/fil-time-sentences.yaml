@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 25 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-time-sentences"
 part: "core"
@@ -21,12 +21,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Nagtatrabaho", ref: "fil-0167" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "sa", base: "sa" }, { word: "gabi", ref: "fil-0316" }]
-  - id: "fil-14203"
-    target: "Nagtatrabaho po ba kayo nang gabi?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Nagtatrabaho", ref: "fil-0167" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "nang", ref: "fil-0225" }, { word: "gabi", ref: "fil-0316" }]
   - id: "fil-14204"
     target: "Kaunti na ang oras natin."
     ipa: "kaʔunˈtiʔ na ʔaŋ ˈʔoɾas ˈnatin"
@@ -47,13 +41,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Buong", ref: "fil-0235" }, { word: "araw", ref: "fil-0309" }, { word: "akong", ref: "fil-0003" }, { word: "nagtrabaho", ref: "fil-0167" }, { word: "kahapon", ref: "fil-0195" }]
-  - id: "fil-14207"
-    target: "Guro ako nang labinlimang taon."
-    ipa: "ˈɡuɾoʔ ˈa.ko naŋ laˌbinliˈmaŋ taˈʔon"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Guro", ref: "fil-0084" }, { word: "ako", ref: "fil-0003" }, { word: "nang", ref: "fil-0225" }, { word: "labinlimang", ref: "fil-0129" }, { word: "taon", ref: "fil-0312" }]
   - id: "fil-14208"
     target: "Wala akong oras para magbasa."
     ipa: "waˈlaʔ ˈa.koŋ ˈʔoɾas ˈpaɾa maɡbaˈsa"
@@ -67,7 +54,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "ang", base: "ang" }, { word: "orasan", ref: "fil-0320" }, { word: "na", ref: "fil-0196" }, { word: "ito", ref: "fil-0059" }]
+    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "ang", base: "ang" }, { word: "orasan", ref: "fil-0320" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]
   - id: "fil-14210"
     target: "Wala akong oras para kumain."
     ipa: "waˈlaʔ ˈa.koŋ ˈʔoɾas ˈpaɾa kuˈmaʔin"
@@ -82,12 +69,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "oras", ref: "fil-0306" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "mga", ref: "fil-0073" }, { word: "babae", ref: "fil-0076" }]
-  - id: "fil-14212"
-    target: "Nagtatrabaho ako nang pang-umaga."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Nagtatrabaho", ref: "fil-0167" }, { word: "ako", ref: "fil-0003" }, { word: "nang", ref: "fil-0225" }, { word: "pang", ref: "fil-0197" }, { word: "umaga", ref: "fil-0313" }]
   - id: "fil-14213"
     target: "Tumatawa ka ba araw-araw?"
     pos: "phrase"
@@ -119,24 +100,12 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Nagtatrabaho", ref: "fil-0167" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "sa", base: "sa" }, { word: "gabi", ref: "fil-0316" }]
-  - id: "fil-14218"
-    target: "Nagtatrabaho ka ba nang gabi?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Nagtatrabaho", ref: "fil-0167" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "nang", ref: "fil-0225" }, { word: "gabi", ref: "fil-0316" }]
   - id: "fil-14219"
     target: "Nagtatrabaho ba kayo sa gabi?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Nagtatrabaho", ref: "fil-0167" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "sa", base: "sa" }, { word: "gabi", ref: "fil-0316" }]
-  - id: "fil-14220"
-    target: "Nagtatrabaho ba kayo nang gabi?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Nagtatrabaho", ref: "fil-0167" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "nang", ref: "fil-0225" }, { word: "gabi", ref: "fil-0316" }]
   - id: "fil-14221"
     target: "Wala po akong oras ngayon."
     ipa: "waˈlaʔ ˈpoʔ ˈa.koŋ ˈʔoɾas ŋaˈjon"

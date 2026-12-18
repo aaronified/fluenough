@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 29 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-government-sentences"
 part: "core"
@@ -22,7 +22,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Dilaw", ref: "fil-0676" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "watawat", ref: "fil-2366" }, { word: "na", ref: "fil-0196" }, { word: "ito", ref: "fil-0059" }]
+    bases: [{ word: "Dilaw", ref: "fil-0676" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "watawat", ref: "fil-2366" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]
   - id: "fil-15096"
     target: "Pula at itim ang watawat namin."
     ipa: "puˈla at ʔiˈtim ʔaŋ waˈtawat ˈnamin"
@@ -82,7 +82,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Dilaw", ref: "fil-0676" }, { word: "ang", base: "ang" }, { word: "watawat", ref: "fil-2366" }, { word: "na", ref: "fil-0196" }, { word: "ito", ref: "fil-0059" }]
+    bases: [{ word: "Dilaw", ref: "fil-0676" }, { word: "ang", base: "ang" }, { word: "watawat", ref: "fil-2366" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]
   - id: "fil-15105"
     target: "Ano ang mga patakaran nila?"
     ipa: "ʔaˈno ʔaŋ maˈŋa ˌpatakaˈɾan niˈla"
@@ -111,13 +111,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Ano", ref: "fil-0032" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "kasunduan", ref: "fil-2346" }]
-  - id: "fil-15109"
-    target: "Sino ang nag-utos?"
-    ipa: "ˈsino ʔaŋ naŋ ˈʔutos"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Sino", ref: "fil-0033" }, { word: "ang", base: "ang" }, { word: "nag", ref: "fil-0196" }, { word: "utos", ref: "fil-2350" }]
   - id: "fil-15110"
     target: "Bumoto po ba kayo?"
     ipa: "buˈmoto ˈpoʔ ba kaˈjo"

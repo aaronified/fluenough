@@ -1,4 +1,4 @@
-# Sources read: 30 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+# Sources read: 27 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
 schema: 1
 id: "fil-describing-sentences"
 part: "core"
@@ -63,13 +63,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ito", ref: "fil-0059" }, { word: "mura", ref: "fil-0272" }, { word: "ba", ref: "fil-0044" }]
-  - id: "fil-14179"
-    target: "Gutom na gutom na gutom na ako."
-    ipa: "ˈɡutom na ˈɡutom na ˈɡutom na ˈa.ko"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Gutom", ref: "fil-0266" }, { word: "na", ref: "fil-0196" }, { word: "ako", ref: "fil-0003" }]
   - id: "fil-14180"
     target: "Ikaw ay isang magandang babae."
     ipa: "ˈi.kaw ʔaj ˈi.saŋ maɡanˈdaŋ baˈbaʔe"
@@ -83,7 +76,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Pagod", ref: "fil-0265" }, { word: "na", ref: "fil-0196" }, { word: "nga", base: "nga" }, { word: "sila", ref: "fil-0057" }]
+    bases: [{ word: "Pagod", ref: "fil-0265" }, { word: "na", base: "na" }, { word: "nga", base: "nga" }, { word: "sila", ref: "fil-0057" }]
   - id: "fil-14182"
     target: "Isa po akong matandang lalaki."
     ipa: "ˈi.sa ˈpoʔ ˈa.koŋ matanˈdaʔŋ laˈlaki"
@@ -98,20 +91,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Pagod", ref: "fil-0265" }, { word: "na", ref: "fil-0196" }, { word: "po", ref: "fil-0045" }, { word: "siyang", ref: "fil-0050" }, { word: "magbasa", ref: "fil-0165" }]
-  - id: "fil-14184"
-    target: "Parehong matalino ang lalaki at ang babae."
-    ipa: "paˈɾehoŋ mataˈlino ʔaŋ laˈlaki at ʔaŋ baˈbaʔe"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Parehong", ref: "fil-0245" }, { word: "matalino", ref: "fil-0283" }, { word: "ang", base: "ang" }, { word: "lalaki", ref: "fil-0075" }, { word: "at", ref: "fil-0005" }, { word: "babae", ref: "fil-0076" }]
-  - id: "fil-14185"
-    target: "Higit na mas masaya na kami ngayon."
-    ipa: "hiˈɡit na ˈmas masaˈja na kaˈmi ŋaˈjon"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Higit", ref: "fil-0243" }, { word: "na", ref: "fil-0196" }, { word: "mas", ref: "fil-0207" }, { word: "masaya", ref: "fil-0262" }, { word: "kami", ref: "fil-0055" }, { word: "ngayon", ref: "fil-0229" }]
   - id: "fil-14186"
     target: "Mas masaya na ako ngayon."
     ipa: "ˈmas masaˈja na ˈa.ko ŋaˈjon"
@@ -171,7 +150,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Masaya", ref: "fil-0262" }, { word: "ako", ref: "fil-0003" }, { word: "na", ref: "fil-0196" }, { word: "ka", ref: "fil-0051" }]
+    bases: [{ word: "Masaya", ref: "fil-0262" }, { word: "ako", ref: "fil-0003" }, { word: "na", base: "na" }, { word: "ka", ref: "fil-0051" }]
   - id: "fil-14195"
     target: "Hindi ito totoo, hindi ba?"
     ipa: "hin.ˈdi ʔiˈto totoˈʔo hin.ˈdi ba"
