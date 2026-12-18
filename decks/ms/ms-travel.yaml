@@ -607,7 +607,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kapal", ref: "ms-0631" }
+      - { word: "terbang", ref: "ms-0450" }
   - id: "ms-3389"
     target: "kereta api"
     ipa: "kəˌretə ˈapi"
@@ -615,7 +617,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kereta", ref: "ms-0629" }
+      - { word: "api", ref: "ms-4293" }
   - id: "ms-3390"
     target: "kapal selam"
     ipa: "ˌkapal səˈlam"
@@ -623,14 +627,19 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kapal", ref: "ms-0631" }
+      - { word: "selam", ref: "ms-4129" }
   - id: "ms-3391"
     target: "bas dua tingkat"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bas", ref: "ms-0630" }
+      - { word: "dua", ref: "ms-0008" }
+      - { word: "tingkat", ref: "ms-1349" }
   - id: "ms-3392"
     target: "lebuh raya"
     ipa: "ləˌbuh ˈraja"
@@ -638,7 +647,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "lebuh", ref: "ms-1471" }
+      - { word: "raya", base: "raya" }
   - id: "ms-3393"
     target: "jalan raya"
     ipa: "d͡ʒalanrajə"
@@ -646,14 +657,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "jalan", ref: "ms-0157" }
+      - { word: "raya", base: "raya" }
   - id: "ms-3394"
     target: "jalan tol"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "jalan", ref: "ms-0157" }
+      - { word: "tol", ref: "ms-1491" }
   - id: "ms-3395"
     target: "lampu isyarat"
     ipa: "ˌlampu iˈʃarat"
@@ -661,7 +676,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "lampu", ref: "ms-0732" }
+      - { word: "isyarat", ref: "ms-1442" }
   - id: "ms-3396"
     target: "perhentian bas"
     ipa: "pərhənˌtian ˈbas"
@@ -669,7 +686,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "perhentian", ref: "ms-3324" }
+      - { word: "bas", ref: "ms-0630" }
   - id: "ms-3397"
     target: "lesen memandu"
     ipa: "ˌlesen məˈmandu"
@@ -677,7 +696,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "lesen", ref: "ms-1490" }
+      - { word: "memandu", ref: "ms-4467" }
   - id: "ms-3398"
     target: "bahu jalan"
     ipa: "ˌbahu ˈd͡ʒalan"
@@ -685,7 +706,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bahu", ref: "ms-0661" }
+      - { word: "jalan", ref: "ms-0157" }
   - id: "ms-3399"
     target: "kawasan rehat"
     ipa: "kaˌwasan ˈrehat"
@@ -693,35 +716,46 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kawasan", ref: "ms-0689" }
+      - { word: "rehat", ref: "ms-4146" }
   - id: "ms-3400"
     target: "padang terbang"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "padang", ref: "ms-0704" }
+      - { word: "terbang", ref: "ms-0450" }
   - id: "ms-3401"
     target: "pacuan empat roda"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pacuan", base: "pacuan" }
+      - { word: "empat", ref: "ms-0115" }
+      - { word: "roda", ref: "ms-1497" }
   - id: "ms-3402"
     target: "payung terjun"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "payung", ref: "ms-0740" }
+      - { word: "terjun", ref: "ms-4455" }
   - id: "ms-3403"
     target: "inap desa"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "inap", base: "inap" }
+      - { word: "desa", ref: "ms-1720" }
   - id: "ms-3404"
     target: "selamat jalan"
     ipa: "səˌlamat ˈd͡ʒalan"
@@ -729,7 +763,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "selamat", ref: "ms-1232" }
+      - { word: "jalan", ref: "ms-0157" }
   - id: "ms-3405"
     target: "selamat datang"
     ipa: "səˌlamat ˈdataŋ"
@@ -737,21 +773,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "selamat", ref: "ms-1232" }
+      - { word: "datang", ref: "ms-0151" }
   - id: "ms-3406"
     target: "selamat pulang"
     pos: "other"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "selamat", ref: "ms-1232" }
+      - { word: "pulang", ref: "ms-0158" }
   - id: "ms-3407"
     target: "balik kampung"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "balik", ref: "ms-1397" }
+      - { word: "kampung", ref: "ms-0682" }
   - id: "ms-3408"
     target: "stesen minyak"
     ipa: "ˌstesən ˈmiɲak"
@@ -759,7 +801,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "stesen", ref: "ms-0634" }
+      - { word: "minyak", ref: "ms-0535" }
   - id: "ms-3409"
     target: "lalu lintas"
     ipa: "ˌlalu ˈlintas"
@@ -767,21 +811,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "lalu", ref: "ms-1394" }
+      - { word: "lintas", ref: "ms-0465" }
   - id: "ms-3410"
     target: "mata angin"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mata", ref: "ms-0643" }
+      - { word: "angin", ref: "ms-1014" }
   - id: "ms-3411"
     target: "makan angin"
     pos: "verb"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "makan", ref: "ms-0149" }
+      - { word: "angin", ref: "ms-1014" }
   - id: "ms-3412"
     target: "jambatan gantung"
     ipa: "d͡ʒamˌbatan ˈɡantoŋ"
@@ -789,4 +839,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "jambatan", ref: "ms-0702" }
+      - { word: "gantung", base: "gantung" }

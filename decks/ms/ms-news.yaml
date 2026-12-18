@@ -201,7 +201,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "angin", ref: "ms-1014" }
   - id: "ms-3205"
     target: "kononnya"
     ipa: "koˈnonɲa"
@@ -395,7 +396,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "surat", ref: "ms-0725" }
+      - { word: "khabar", ref: "ms-3193" }
   - id: "ms-3231"
     target: "khabar angin"
     ipa: "ˌxabar ˈaŋin"
@@ -403,7 +406,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "khabar", ref: "ms-3193" }
+      - { word: "angin", ref: "ms-1014" }
   - id: "ms-3232"
     target: "temu bual"
     ipa: "təˌmu ˈbual"
@@ -411,14 +416,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "temu", ref: "ms-1434" }
+      - { word: "bual", ref: "ms-0460" }
   - id: "ms-3233"
     target: "maklum balas"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "maklum", ref: "ms-3423" }
+      - { word: "balas", ref: "ms-1451" }
   - id: "ms-3234"
     target: "tanya jawab"
     ipa: "ˌtaɲə ˈd͡ʒawab"
@@ -426,14 +435,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tanya", ref: "ms-0180" }
+      - { word: "jawab", ref: "ms-1267" }
   - id: "ms-3235"
     target: "media sosial"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "media", base: "media" }
+      - { word: "sosial", base: "sosial" }
   - id: "ms-3236"
     target: "ramalan cuaca"
     ipa: "raˌmalan ˈt͡ʃuat͡ʃə"
@@ -441,28 +454,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ramalan", base: "ramalan" }
+      - { word: "cuaca", ref: "ms-1015" }
   - id: "ms-3237"
     target: "tangkap layar"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tangkap", ref: "ms-1431" }
+      - { word: "layar", ref: "ms-1499" }
   - id: "ms-3238"
     target: "sohor kini"
     pos: "adj"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sohor", base: "sohor" }
+      - { word: "kini", ref: "ms-1603" }
   - id: "ms-3239"
     target: "audio siar"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "audio", base: "audio" }
+      - { word: "siar", base: "siar" }
   - id: "ms-3240"
     target: "tanda pagar"
     ipa: "ˌtanda ˈpaɡar"
@@ -470,11 +491,15 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tanda", ref: "ms-4557" }
+      - { word: "pagar", ref: "ms-0761" }
   - id: "ms-3241"
     target: "kain rentang"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kain", ref: "ms-0774" }
+      - { word: "rentang", base: "rentang" }

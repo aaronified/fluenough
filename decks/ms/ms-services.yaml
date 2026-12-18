@@ -462,7 +462,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kad", ref: "ms-0731" }
+      - { word: "kredit", base: "kredit" }
   - id: "ms-3474"
     target: "kad debit"
     ipa: "ˌkad ˈdebit"
@@ -470,21 +472,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kad", ref: "ms-0731" }
+      - { word: "debit", base: "debit" }
   - id: "ms-3475"
     target: "wang kertas"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "wang", ref: "ms-0474" }
+      - { word: "kertas", ref: "ms-0598" }
   - id: "ms-3476"
     target: "setem pos"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "setem", ref: "ms-1127" }
+      - { word: "pos", ref: "ms-0707" }
   - id: "ms-3477"
     target: "mesin juruwang automatik"
     ipa: "ˌmesin d͡ʒuˌruwaŋ ˌawtoˈmatik"
@@ -492,7 +500,10 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mesin", ref: "ms-1328" }
+      - { word: "juruwang", ref: "ms-0503" }
+      - { word: "automatik", base: "automatik" }
   - id: "ms-3478"
     target: "kedai serbaneka"
     ipa: "kəˌdaj sərbaˈneka"
@@ -500,7 +511,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kedai", ref: "ms-0476" }
+      - { word: "serbaneka", base: "serbaneka" }
   - id: "ms-3479"
     target: "kedai runcit"
     ipa: "kəˌdaj ˈrunt͡ʃit"
@@ -508,7 +521,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kedai", ref: "ms-0476" }
+      - { word: "runcit", base: "runcit" }
   - id: "ms-3480"
     target: "kedai buku"
     ipa: "kəˌdaj ˈbuku"
@@ -516,28 +531,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kedai", ref: "ms-0476" }
+      - { word: "buku", ref: "ms-0723" }
   - id: "ms-3481"
     target: "pasar raya"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pasar", ref: "ms-0481" }
+      - { word: "raya", base: "raya" }
   - id: "ms-3482"
     target: "pasar malam"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pasar", ref: "ms-0481" }
+      - { word: "malam", ref: "ms-0405" }
   - id: "ms-3483"
     target: "cukai pendapatan"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cukai", ref: "ms-0618" }
+      - { word: "pendapatan", ref: "ms-1633" }
   - id: "ms-3484"
     target: "ibu pejabat"
     ipa: "ˌibu pəˈd͡ʒabat"
@@ -545,7 +568,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ibu", ref: "ms-0082" }
+      - { word: "pejabat", ref: "ms-0478" }
   - id: "ms-3485"
     target: "mesin layan diri"
     ipa: "ˌmesin ˌlajan ˈdiri"
@@ -553,11 +578,16 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mesin", ref: "ms-1328" }
+      - { word: "layan", ref: "ms-0464" }
+      - { word: "diri", base: "diri" }
   - id: "ms-3486"
     target: "telefon bimbit"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "telefon", ref: "ms-0133" }
+      - { word: "bimbit", base: "bimbit" }

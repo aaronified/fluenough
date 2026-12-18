@@ -481,7 +481,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "perdana", ref: "ms-3536" }
+      - { word: "menteri", ref: "ms-1638" }
   - id: "ms-3550"
     target: "pilihan raya"
     ipa: "piˌlehan ˈrajə"
@@ -489,70 +491,92 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pilihan", ref: "ms-3490" }
+      - { word: "raya", base: "raya" }
   - id: "ms-3551"
     target: "pilihan raya umum"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pilihan", ref: "ms-3490" }
+      - { word: "raya", base: "raya" }
+      - { word: "umum", ref: "ms-3191" }
   - id: "ms-3552"
     target: "pilihan raya kecil"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pilihan", ref: "ms-3490" }
+      - { word: "raya", base: "raya" }
+      - { word: "kecil", ref: "ms-0327" }
   - id: "ms-3553"
     target: "parti politik"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "parti", ref: "ms-3492" }
+      - { word: "politik", ref: "ms-3506" }
   - id: "ms-3554"
     target: "parti kerajaan"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "parti", ref: "ms-3492" }
+      - { word: "kerajaan", ref: "ms-3487" }
   - id: "ms-3555"
     target: "parti pembangkang"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "parti", ref: "ms-3492" }
+      - { word: "pembangkang", base: "pembangkang" }
   - id: "ms-3556"
     target: "datuk bandar"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "datuk", ref: "ms-0093" }
+      - { word: "bandar", ref: "ms-1719" }
   - id: "ms-3557"
     target: "ketua negara"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ketua", ref: "ms-1609" }
+      - { word: "negara", ref: "ms-0132" }
   - id: "ms-3558"
     target: "gabenor jeneral"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "gabenor", ref: "ms-3502" }
+      - { word: "jeneral", base: "jeneral" }
   - id: "ms-3559"
     target: "rang undang-undang"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "rang", base: "rang" }
+      - { word: "undang", base: "undang" }
   - id: "ms-3560"
     target: "tanah air"
     ipa: "ˌtanah ˈair"
@@ -560,14 +584,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tanah", ref: "ms-1516" }
+      - { word: "air", ref: "ms-0005" }
   - id: "ms-3561"
     target: "bahasa kebangsaan"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bahasa", ref: "ms-0127" }
+      - { word: "kebangsaan", ref: "ms-4523" }
   - id: "ms-3562"
     target: "hak asasi manusia"
     ipa: "ˌhak aˌsasi maˈnusiə"
@@ -575,14 +603,19 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "hak", ref: "ms-4354" }
+      - { word: "asasi", base: "asasi" }
+      - { word: "manusia", ref: "ms-0070" }
   - id: "ms-3563"
     target: "peguam negara"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "peguam", ref: "ms-0482" }
+      - { word: "negara", ref: "ms-0132" }
   - id: "ms-3564"
     target: "ibu negara"
     ipa: "ˌibu nəˈɡarə"
@@ -590,7 +623,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ibu", ref: "ms-0082" }
+      - { word: "negara", ref: "ms-0132" }
   - id: "ms-3565"
     target: "bandar raya"
     ipa: "ˌbandar ˈraja"
@@ -598,7 +633,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bandar", ref: "ms-1719" }
+      - { word: "raya", base: "raya" }
   - id: "ms-3566"
     target: "keluarga diraja"
     ipa: "kəˌluarɡa diˈrad͡ʒa"
@@ -606,14 +643,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "keluarga", ref: "ms-0085" }
+      - { word: "diraja", base: "diraja" }
   - id: "ms-3567"
     target: "turun takhta"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "turun", ref: "ms-0170" }
+      - { word: "takhta", base: "takhta" }
   - id: "ms-3568"
     target: "rampasan kuasa"
     ipa: "ramˌpasan ˈkuasə"
@@ -621,28 +662,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "rampasan", base: "rampasan" }
+      - { word: "kuasa", ref: "ms-3592" }
   - id: "ms-3569"
     target: "sektor awam"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sektor", base: "sektor" }
+      - { word: "awam", ref: "ms-3540" }
   - id: "ms-3570"
     target: "sektor swasta"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sektor", base: "sektor" }
+      - { word: "swasta", ref: "ms-1634" }
   - id: "ms-3571"
     target: "parlimen tergantung"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "parlimen", ref: "ms-3488" }
+      - { word: "tergantung", base: "tergantung" }
   - id: "ms-3572"
     target: "perang saudara"
     ipa: "pəˌraŋ sawˈdarə"
@@ -650,7 +699,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "perang", ref: "ms-4016" }
+      - { word: "saudara", ref: "ms-0073" }
   - id: "ms-3573"
     target: "gencatan senjata"
     ipa: "ɡənˌt͡ʃatan sənˈd͡ʒatə"
@@ -658,11 +709,15 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "gencatan", base: "gencatan" }
+      - { word: "senjata", ref: "ms-4318" }
   - id: "ms-3574"
     target: "sekatan pergerakan"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sekatan", ref: "ms-4380" }
+      - { word: "pergerakan", ref: "ms-3330" }

@@ -304,7 +304,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kupu", base: "kupu-kupu" }
   - id: "ms-3762"
     target: "lumba-lumba"
     ipa: "ˌlumba ˈlumba"
@@ -312,7 +313,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "lumba", ref: "ms-4126" }
   - id: "ms-3763"
     target: "kelelawar"
     pos: "noun"
@@ -350,14 +352,16 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anai", base: "anai-anai" }
   - id: "ms-3768"
     target: "kelip-kelip"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kelip", base: "kelip-kelip" }
   - id: "ms-3769"
     target: "tiram"
     ipa: "ˈtiram"
@@ -511,7 +515,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "alam", ref: "ms-1521" }
+      - { word: "sekitar", base: "sekitar" }
   - id: "ms-3789"
     target: "semula jadi"
     ipa: "səˌmula ˈd͡ʒadi"
@@ -519,7 +525,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "semula", base: "semula" }
+      - { word: "jadi", ref: "ms-0156" }
   - id: "ms-3790"
     target: "perubahan iklim"
     ipa: "pərʔūˌbahan ˈiklim"
@@ -527,21 +535,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "perubahan", base: "perubahan" }
+      - { word: "iklim", ref: "ms-1025" }
   - id: "ms-3791"
     target: "hujan asid"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "hujan", ref: "ms-1013" }
+      - { word: "asid", base: "asid" }
   - id: "ms-3792"
     target: "hutan hujan"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "hutan", ref: "ms-0697" }
+      - { word: "hujan", ref: "ms-1013" }
   - id: "ms-3793"
     target: "hutan rimba"
     ipa: "hutan rimba"
@@ -549,14 +563,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "hutan", ref: "ms-0697" }
+      - { word: "rimba", ref: "ms-1509" }
   - id: "ms-3794"
     target: "gunung berapi"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "gunung", ref: "ms-0687" }
+      - { word: "berapi", base: "berapi" }
   - id: "ms-3795"
     target: "terumbu karang"
     ipa: "təˌrumbu ˈkaraŋ"
@@ -564,21 +582,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "terumbu", base: "terumbu" }
+      - { word: "karang", base: "karang" }
   - id: "ms-3796"
     target: "air terjun"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "air", ref: "ms-0005" }
+      - { word: "terjun", ref: "ms-4455" }
   - id: "ms-3797"
     target: "air laut"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "air", ref: "ms-0005" }
+      - { word: "laut", ref: "ms-0690" }
   - id: "ms-3798"
     target: "air bah"
     ipa: "ˌair ˈbah"
@@ -586,7 +610,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "air", ref: "ms-0005" }
+      - { word: "bah", ref: "ms-3745" }
   - id: "ms-3799"
     target: "cahaya matahari"
     ipa: "t͡ʃaˌhaja ˌmataˈhari"
@@ -594,28 +620,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cahaya", ref: "ms-3593" }
+      - { word: "matahari", ref: "ms-1016" }
   - id: "ms-3800"
     target: "puting beliung"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "puting", base: "puting" }
+      - { word: "beliung", base: "beliung" }
   - id: "ms-3801"
     target: "musim hujan"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "musim", ref: "ms-0412" }
+      - { word: "hujan", ref: "ms-1013" }
   - id: "ms-3802"
     target: "musim kemarau"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "musim", ref: "ms-0412" }
+      - { word: "kemarau", ref: "ms-1024" }
   - id: "ms-3803"
     target: "musim panas"
     ipa: "ˌmusim ˈpanas"
@@ -623,7 +657,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "musim", ref: "ms-0412" }
+      - { word: "panas", ref: "ms-0329" }
   - id: "ms-3804"
     target: "musim sejuk"
     ipa: "ˌmusim səˈd͡ʒuk"
@@ -631,14 +667,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "musim", ref: "ms-0412" }
+      - { word: "sejuk", ref: "ms-0330" }
   - id: "ms-3805"
     target: "musim gugur"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "musim", ref: "ms-0412" }
+      - { word: "gugur", base: "gugur" }
   - id: "ms-3806"
     target: "musim bunga"
     ipa: "ˌmusem ˈbuŋə"
@@ -646,28 +686,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "musim", ref: "ms-0412" }
+      - { word: "bunga", ref: "ms-1503" }
   - id: "ms-3807"
     target: "ribut petir"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ribut", ref: "ms-1019" }
+      - { word: "petir", ref: "ms-1020" }
   - id: "ms-3808"
     target: "hujan lebat"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "hujan", ref: "ms-1013" }
+      - { word: "lebat", ref: "ms-1588" }
   - id: "ms-3809"
     target: "hujan ribut"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "hujan", ref: "ms-1013" }
+      - { word: "ribut", ref: "ms-1019" }
   - id: "ms-3810"
     target: "bulan sabit"
     ipa: "ˌbulan ˈsabet"
@@ -675,21 +723,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bulan", ref: "ms-0411" }
+      - { word: "sabit", base: "sabit" }
   - id: "ms-3811"
     target: "bintang berekor"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bintang", ref: "ms-1519" }
+      - { word: "berekor", base: "berekor" }
   - id: "ms-3812"
     target: "tahi bintang"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tahi", base: "tahi" }
+      - { word: "bintang", ref: "ms-1519" }
   - id: "ms-3813"
     target: "tapak pelupusan sampah"
     ipa: "ˌtapak pəluˌpusan ˈsampah"
@@ -697,21 +751,28 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tapak", base: "tapak" }
+      - { word: "pelupusan", base: "pelupusan" }
+      - { word: "sampah", ref: "ms-1327" }
   - id: "ms-3814"
     target: "makhluk asing"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "makhluk", base: "makhluk" }
+      - { word: "asing", ref: "ms-1579" }
   - id: "ms-3815"
     target: "kaki langit"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kaki", ref: "ms-0644" }
+      - { word: "langit", ref: "ms-1017" }
   - id: "ms-3816"
     target: "mata air"
     ipa: "ˌmata ˈair"
@@ -719,7 +780,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mata", ref: "ms-0643" }
+      - { word: "air", ref: "ms-0005" }
   - id: "ms-3817"
     target: "batu karang"
     ipa: "ˌbatu ˈkaraŋ"
@@ -727,7 +790,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "batu", ref: "ms-1515" }
+      - { word: "karang", base: "karang" }
   - id: "ms-3818"
     target: "timun laut"
     ipa: "ˌtimun ˈlaut"
@@ -735,7 +800,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "timun", ref: "ms-0596" }
+      - { word: "laut", ref: "ms-0690" }
   - id: "ms-3819"
     target: "kuda laut"
     ipa: "ˌkudə ˈlaot"
@@ -743,7 +810,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kuda", ref: "ms-0788" }
+      - { word: "laut", ref: "ms-0690" }
   - id: "ms-3820"
     target: "landak laut"
     ipa: "ˌlandak ˈlaut"
@@ -751,14 +820,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "landak", ref: "ms-1540" }
+      - { word: "laut", ref: "ms-0690" }
   - id: "ms-3821"
     target: "paus biru"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "paus", ref: "ms-1526" }
+      - { word: "biru", ref: "ms-0349" }
   - id: "ms-3822"
     target: "burung hantu"
     ipa: "ˌburoŋ ˈhantu"
@@ -766,7 +839,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "burung", ref: "ms-0789" }
+      - { word: "hantu", base: "hantu" }
   - id: "ms-3823"
     target: "orang utan"
     ipa: "ˌoraŋ ˈutan"
@@ -774,14 +849,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "orang", ref: "ms-0051" }
+      - { word: "utan", base: "utan" }
   - id: "ms-3824"
     target: "beruang madu"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "beruang", ref: "ms-0801" }
+      - { word: "madu", base: "madu" }
   - id: "ms-3825"
     target: "beruang kutub"
     ipa: "bəˌruaŋ ˈkutub"
@@ -789,7 +868,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "beruang", ref: "ms-0801" }
+      - { word: "kutub", ref: "ms-3781" }
   - id: "ms-3826"
     target: "harimau belang"
     ipa: "harimau̯ bəlaŋ"
@@ -797,35 +878,45 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "harimau", ref: "ms-0805" }
+      - { word: "belang", base: "belang" }
   - id: "ms-3827"
     target: "anjing laut"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anjing", ref: "ms-0785" }
+      - { word: "laut", ref: "ms-0690" }
   - id: "ms-3828"
     target: "kuda belang"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kuda", ref: "ms-0788" }
+      - { word: "belang", base: "belang" }
   - id: "ms-3829"
     target: "badak air"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "badak", ref: "ms-1524" }
+      - { word: "air", ref: "ms-0005" }
   - id: "ms-3830"
     target: "rusa kutub"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "rusa", ref: "ms-0814" }
+      - { word: "kutub", ref: "ms-3781" }
   - id: "ms-3831"
     target: "taman haiwan"
     ipa: "taman hai̯wan"
@@ -833,7 +924,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "taman", ref: "ms-0683" }
+      - { word: "haiwan", ref: "ms-0787" }
   - id: "ms-3832"
     target: "burung unta"
     ipa: "ˌburoŋ ˈuntə"
@@ -841,14 +934,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "burung", ref: "ms-0789" }
+      - { word: "unta", ref: "ms-0816" }
   - id: "ms-3833"
     target: "burung camar"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "burung", ref: "ms-0789" }
+      - { word: "camar", base: "camar" }
   - id: "ms-3834"
     target: "kala jengking"
     ipa: "ˌkalə d͡ʒəŋˈkeŋ"
@@ -856,7 +953,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kala", base: "kala" }
+      - { word: "jengking", base: "jengking" }
   - id: "ms-3835"
     target: "cacing tanah"
     ipa: "ˌt͡ʃat͡ʃiŋ ˈtanah"
@@ -864,7 +963,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cacing", ref: "ms-0802" }
+      - { word: "tanah", ref: "ms-1516" }
   - id: "ms-3836"
     target: "ulat bulu"
     ipa: "ulat bulu"
@@ -872,28 +973,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ulat", ref: "ms-3773" }
+      - { word: "bulu", ref: "ms-0657" }
   - id: "ms-3837"
     target: "kincir angin"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kincir", base: "kincir" }
+      - { word: "angin", ref: "ms-1014" }
   - id: "ms-3838"
     target: "kincir air"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kincir", base: "kincir" }
+      - { word: "air", ref: "ms-0005" }
   - id: "ms-3839"
     target: "angin barat"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "angin", ref: "ms-1014" }
+      - { word: "barat", ref: "ms-0442" }
   - id: "ms-3840"
     target: "rumpai laut"
     ipa: "rumpajlaut"
@@ -901,4 +1010,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "rumpai", base: "rumpai" }
+      - { word: "laut", ref: "ms-0690" }

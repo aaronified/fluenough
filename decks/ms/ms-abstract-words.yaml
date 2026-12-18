@@ -240,7 +240,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cita", base: "cita-cita" }
   - id: "ms-4526"
     target: "angan-angan"
     ipa: "ˌaŋan ˈaŋan"
@@ -248,7 +249,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "angan", base: "angan-angan" }
   - id: "ms-4527"
     target: "hasrat"
     pos: "noun"
@@ -566,7 +568,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "masa", ref: "ms-0404" }
+      - { word: "depan", base: "depan" }
   - id: "ms-4569"
     target: "jati diri"
     ipa: "ˌd͡ʒati ˈdiri"
@@ -574,7 +578,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "jati", ref: "ms-1538" }
+      - { word: "diri", base: "diri" }
   - id: "ms-4570"
     target: "luar biasa"
     ipa: "ˌluar ˈbiasa"
@@ -582,11 +588,15 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "luar", ref: "ms-0432" }
+      - { word: "biasa", ref: "ms-1559" }
   - id: "ms-4571"
     target: "tumpang tindih"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tumpang", ref: "ms-1493" }
+      - { word: "tindih", base: "tindih" }

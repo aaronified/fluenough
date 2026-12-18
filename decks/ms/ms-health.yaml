@@ -112,7 +112,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "paru", base: "paru-paru" }
   - id: "ms-3014"
     target: "usus"
     ipa: "ˈusos"
@@ -555,7 +556,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "serangan", ref: "ms-1166" }
+      - { word: "jantung", ref: "ms-0663" }
   - id: "ms-3073"
     target: "buah pinggang"
     ipa: "ˌbuah ˈpiŋɡaŋ"
@@ -563,91 +566,117 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "buah", ref: "ms-0297" }
+      - { word: "pinggang", ref: "ms-0654" }
   - id: "ms-3074"
     target: "kencing manis"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kencing", base: "kencing" }
+      - { word: "manis", ref: "ms-0364" }
   - id: "ms-3075"
     target: "batuk kering"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "batuk", ref: "ms-1134" }
+      - { word: "kering", ref: "ms-0383" }
   - id: "ms-3076"
     target: "tulang belakang"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tulang", ref: "ms-0653" }
+      - { word: "belakang", ref: "ms-0434" }
   - id: "ms-3077"
     target: "pundi hempedu"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pundi", base: "pundi" }
+      - { word: "hempedu", base: "hempedu" }
   - id: "ms-3078"
     target: "radang telinga"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "radang", ref: "ms-3020" }
+      - { word: "telinga", ref: "ms-0655" }
   - id: "ms-3079"
     target: "buta warna"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "buta", ref: "ms-1591" }
+      - { word: "warna", ref: "ms-3973" }
   - id: "ms-3080"
     target: "gigi palsu"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "gigi", ref: "ms-1002" }
+      - { word: "palsu", ref: "ms-0393" }
   - id: "ms-3081"
     target: "rabun jauh"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "rabun", base: "rabun" }
+      - { word: "jauh", ref: "ms-0344" }
   - id: "ms-3082"
     target: "sakit kepala"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sakit", ref: "ms-0325" }
+      - { word: "kepala", ref: "ms-0647" }
   - id: "ms-3083"
     target: "sakit gigi"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sakit", ref: "ms-0325" }
+      - { word: "gigi", ref: "ms-1002" }
   - id: "ms-3084"
     target: "pening kepala"
     pos: "adj"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pening", ref: "ms-1142" }
+      - { word: "kepala", ref: "ms-0647" }
   - id: "ms-3085"
     target: "mabuk laut"
     pos: "adj"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mabuk", ref: "ms-3059" }
+      - { word: "laut", ref: "ms-0690" }
   - id: "ms-3086"
     target: "doktor gigi"
     ipa: "ˌdoktor ˈɡiɡi"
@@ -655,7 +684,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "doktor", ref: "ms-0475" }
+      - { word: "gigi", ref: "ms-1002" }
   - id: "ms-3087"
     target: "ubat gigi"
     ipa: "ˌubat ˈɡiɡi"
@@ -663,28 +694,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ubat", ref: "ms-0599" }
+      - { word: "gigi", ref: "ms-1002" }
   - id: "ms-3088"
     target: "berus gigi"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "berus", ref: "ms-0606" }
+      - { word: "gigi", ref: "ms-1002" }
   - id: "ms-3089"
     target: "ahli bedah"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ahli", ref: "ms-0480" }
+      - { word: "bedah", base: "bedah" }
   - id: "ms-3090"
     target: "ahli farmasi"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ahli", ref: "ms-0480" }
+      - { word: "farmasi", ref: "ms-0720" }
   - id: "ms-3091"
     target: "kerusi roda"
     ipa: "kəˌrusi ˈrodə"
@@ -692,35 +731,45 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kerusi", ref: "ms-0734" }
+      - { word: "roda", ref: "ms-1497" }
   - id: "ms-3092"
     target: "jenis darah"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "jenis", ref: "ms-4556" }
+      - { word: "darah", ref: "ms-0649" }
   - id: "ms-3093"
     target: "kumpulan darah"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kumpulan", base: "kumpulan" }
+      - { word: "darah", ref: "ms-0649" }
   - id: "ms-3094"
     target: "pemindahan darah"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pemindahan", base: "pemindahan" }
+      - { word: "darah", ref: "ms-0649" }
   - id: "ms-3095"
     target: "cacar air"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cacar", ref: "ms-3022" }
+      - { word: "air", ref: "ms-0005" }
   - id: "ms-3096"
     target: "gigi susu"
     ipa: "ɡiɡi susu"
@@ -728,7 +777,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "gigi", ref: "ms-1002" }
+      - { word: "susu", ref: "ms-0522" }
   - id: "ms-3097"
     target: "sindrom Down"
     ipa: "ˌsindrom ˈdawn"
@@ -736,4 +787,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sindrom", ref: "ms-3025" }
+      - { word: "Down", base: "Down" }

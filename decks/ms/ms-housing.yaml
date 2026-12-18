@@ -375,7 +375,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bilik", ref: "ms-0680" }
+      - { word: "tidur", ref: "ms-0155" }
   - id: "ms-4277"
     target: "bilik air"
     ipa: "bilik air"
@@ -383,14 +385,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bilik", ref: "ms-0680" }
+      - { word: "air", ref: "ms-0005" }
   - id: "ms-4278"
     target: "rumah agam"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "rumah", ref: "ms-0678" }
+      - { word: "agam", base: "agam" }
   - id: "ms-4279"
     target: "rumah panjang"
     ipa: "rumah pand͡ʒaŋ"
@@ -398,14 +404,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "rumah", ref: "ms-0678" }
+      - { word: "panjang", ref: "ms-0376" }
   - id: "ms-4280"
     target: "loceng pintu"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "loceng", ref: "ms-1261" }
+      - { word: "pintu", ref: "ms-0726" }
   - id: "ms-4281"
     target: "anak kunci"
     ipa: "ˌanak ˈkunt͡ʃi"
@@ -413,14 +423,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "kunci", ref: "ms-0733" }
   - id: "ms-4282"
     target: "ibu kunci"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ibu", ref: "ms-0082" }
+      - { word: "kunci", ref: "ms-0733" }
   - id: "ms-4283"
     target: "anak tangga"
     ipa: "ˌanak ˈtaŋɡa"
@@ -428,7 +442,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "tangga", ref: "ms-0760" }
   - id: "ms-4284"
     target: "tab mandi"
     ipa: "ˌtab ˈmandi"
@@ -436,7 +452,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tab", base: "tab" }
+      - { word: "mandi", ref: "ms-0182" }
   - id: "ms-4285"
     target: "batu bata"
     ipa: "ˌbatu ˈbatə"
@@ -444,14 +462,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "batu", ref: "ms-1515" }
+      - { word: "bata", base: "bata" }
   - id: "ms-4286"
     target: "pencakar langit"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pencakar", base: "pencakar" }
+      - { word: "langit", ref: "ms-1017" }
   - id: "ms-4287"
     target: "balai raya"
     ipa: "balai̯ rajə"
@@ -459,28 +481,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "balai", ref: "ms-0713" }
+      - { word: "raya", base: "raya" }
   - id: "ms-4288"
     target: "meja tulis"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "meja", ref: "ms-0727" }
+      - { word: "tulis", ref: "ms-0203" }
   - id: "ms-4289"
     target: "penyangkut baju"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "penyangkut", base: "penyangkut" }
+      - { word: "baju", ref: "ms-0770" }
   - id: "ms-4290"
     target: "periuk nasi"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "periuk", ref: "ms-0572" }
+      - { word: "nasi", ref: "ms-0526" }
   - id: "ms-4291"
     target: "minyak tanah"
     ipa: "ˌmiɲak ˈtanah"
@@ -488,4 +518,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "minyak", ref: "ms-0535" }
+      - { word: "tanah", ref: "ms-1516" }

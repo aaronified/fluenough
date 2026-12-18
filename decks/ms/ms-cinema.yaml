@@ -275,21 +275,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "alih", ref: "ms-1342" }
+      - { word: "suara", ref: "ms-1460" }
   - id: "ms-3954"
     target: "latar pentas"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "latar", base: "latar" }
+      - { word: "pentas", ref: "ms-3935" }
   - id: "ms-3955"
     target: "imbas kembali"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "imbas", base: "imbas" }
+      - { word: "kembali", ref: "ms-1392" }
   - id: "ms-3956"
     target: "uji bakat"
     ipa: "ˌud͡ʒi ˈbakat"
@@ -297,14 +303,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "uji", ref: "ms-1281" }
+      - { word: "bakat", ref: "ms-4552" }
   - id: "ms-3957"
     target: "cerita pendek"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cerita", ref: "ms-3217" }
+      - { word: "pendek", ref: "ms-0365" }
   - id: "ms-3958"
     target: "taman hiburan"
     ipa: "ˌtaman hiˈburan"
@@ -312,14 +322,19 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "taman", ref: "ms-0683" }
+      - { word: "hiburan", ref: "ms-3934" }
   - id: "ms-3959"
     target: "taman tema air"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "taman", ref: "ms-0683" }
+      - { word: "tema", base: "tema" }
+      - { word: "air", ref: "ms-0005" }
   - id: "ms-3960"
     target: "bintang filem"
     ipa: "ˌbintaŋ ˈfiləm"
@@ -327,4 +342,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bintang", ref: "ms-1519" }
+      - { word: "filem", ref: "ms-1295" }

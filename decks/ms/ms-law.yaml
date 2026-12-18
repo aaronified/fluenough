@@ -385,21 +385,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "hukuman", base: "hukuman" }
+      - { word: "mati", ref: "ms-0332" }
   - id: "ms-4398"
     target: "hak istimewa"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "hak", ref: "ms-4354" }
+      - { word: "istimewa", ref: "ms-4567" }
   - id: "ms-4399"
     target: "dilarang masuk"
     pos: "phrase"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "dilarang", ref: "ms-4371" }
+      - { word: "masuk", ref: "ms-0161" }
   - id: "ms-4400"
     target: "dilarang merokok"
     ipa: "diˌlaraŋ məˈrokok"
@@ -407,11 +413,15 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "dilarang", ref: "ms-4371" }
+      - { word: "merokok", ref: "ms-4412" }
   - id: "ms-4401"
     target: "kaki judi"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kaki", ref: "ms-0644" }
+      - { word: "judi", base: "judi" }

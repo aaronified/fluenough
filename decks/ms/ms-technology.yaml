@@ -448,42 +448,54 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "papan", ref: "ms-1248" }
+      - { word: "kekunci", base: "kekunci" }
   - id: "ms-3634"
     target: "kata laluan"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kata", ref: "ms-1390" }
+      - { word: "laluan", ref: "ms-0625" }
   - id: "ms-3635"
     target: "muat turun"
     pos: "verb"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "muat", ref: "ms-1466" }
+      - { word: "turun", ref: "ms-0170" }
   - id: "ms-3636"
     target: "muat naik"
     pos: "verb"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "muat", ref: "ms-1466" }
+      - { word: "naik", ref: "ms-0186" }
   - id: "ms-3637"
     target: "luar talian"
     pos: "adj"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "luar", ref: "ms-0432" }
+      - { word: "talian", ref: "ms-1441" }
   - id: "ms-3638"
     target: "dalam talian"
     pos: "adj"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "dalam", ref: "ms-0217" }
+      - { word: "talian", ref: "ms-1441" }
   - id: "ms-3639"
     target: "atas talian"
     ipa: "atas talian"
@@ -491,7 +503,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "atas", ref: "ms-0244" }
+      - { word: "talian", ref: "ms-1441" }
   - id: "ms-3640"
     target: "laman web"
     ipa: "ˌlaman ˈweb"
@@ -499,7 +513,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "laman", base: "laman" }
+      - { word: "web", base: "web" }
   - id: "ms-3641"
     target: "komputer riba"
     ipa: "komˌputər ˈriba"
@@ -507,14 +523,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "komputer", ref: "ms-0729" }
+      - { word: "riba", ref: "ms-3454" }
   - id: "ms-3642"
     target: "teknologi maklumat"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "teknologi", ref: "ms-3575" }
+      - { word: "maklumat", ref: "ms-3184" }
   - id: "ms-3643"
     target: "kecerdasan buatan"
     ipa: "kət͡ʃərˌdasan ˈbuatan"
@@ -522,14 +542,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kecerdasan", base: "kecerdasan" }
+      - { word: "buatan", base: "buatan" }
   - id: "ms-3644"
     target: "realiti maya"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "realiti", base: "realiti" }
+      - { word: "maya", base: "maya" }
   - id: "ms-3645"
     target: "warga maya"
     ipa: "ˌwarɡa ˈmaja"
@@ -537,14 +561,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "warga", base: "warga" }
+      - { word: "maya", base: "maya" }
   - id: "ms-3646"
     target: "sukan elektronik"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sukan", ref: "ms-1260" }
+      - { word: "elektronik", ref: "ms-3581" }
   - id: "ms-3647"
     target: "permainan video"
     ipa: "pərmaˌinan ˈvidio"
@@ -552,7 +580,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "permainan", ref: "ms-1297" }
+      - { word: "video", ref: "ms-1456" }
   - id: "ms-3648"
     target: "tembok api"
     ipa: "ˌtembok ˈapi"
@@ -560,56 +590,72 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tembok", ref: "ms-1346" }
+      - { word: "api", ref: "ms-4293" }
   - id: "ms-3649"
     target: "kod hasad"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kod", base: "kod" }
+      - { word: "hasad", base: "hasad" }
   - id: "ms-3650"
     target: "sistem pengendalian"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sistem", ref: "ms-4518" }
+      - { word: "pengendalian", base: "pengendalian" }
   - id: "ms-3651"
     target: "keselamatan siber"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "keselamatan", ref: "ms-4533" }
+      - { word: "siber", base: "siber" }
   - id: "ms-3652"
     target: "kemas kini"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kemas", ref: "ms-1009" }
+      - { word: "kini", ref: "ms-1603" }
   - id: "ms-3653"
     target: "naik taraf"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "naik", ref: "ms-0186" }
+      - { word: "taraf", base: "taraf" }
   - id: "ms-3654"
     target: "muat semula"
     pos: "verb"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "muat", ref: "ms-1466" }
+      - { word: "semula", base: "semula" }
   - id: "ms-3655"
     target: "pemboleh ubah"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pemboleh", base: "pemboleh" }
+      - { word: "ubah", ref: "ms-0468" }
   - id: "ms-3656"
     target: "mesin taip"
     ipa: "ˌmesin ˈtaip"
@@ -617,7 +663,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mesin", ref: "ms-1328" }
+      - { word: "taip", base: "taip" }
   - id: "ms-3657"
     target: "mesin kira"
     ipa: "ˌmesin ˈkira"
@@ -625,7 +673,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mesin", ref: "ms-1328" }
+      - { word: "kira", ref: "ms-1403" }
   - id: "ms-3658"
     target: "peti sejuk"
     ipa: "pəˌti səˈd͡ʒuk"
@@ -633,14 +683,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "peti", ref: "ms-0754" }
+      - { word: "sejuk", ref: "ms-0330" }
   - id: "ms-3659"
     target: "penyaman udara"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "penyaman", base: "penyaman" }
+      - { word: "udara", ref: "ms-1036" }
   - id: "ms-3660"
     target: "gelombang mikro"
     ipa: "ɡəˌlombaŋ ˈmajkro"
@@ -648,14 +702,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "gelombang", ref: "ms-3783" }
+      - { word: "mikro", ref: "ms-3625" }
   - id: "ms-3661"
     target: "pemproses mikro"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pemproses", base: "pemproses" }
+      - { word: "mikro", ref: "ms-3625" }
   - id: "ms-3662"
     target: "tahun cahaya"
     ipa: "ˌtahun t͡ʃaˈhaja"
@@ -663,14 +721,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tahun", ref: "ms-0129" }
+      - { word: "cahaya", ref: "ms-3593" }
   - id: "ms-3663"
     target: "reka bentuk"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "reka", ref: "ms-3585" }
+      - { word: "bentuk", ref: "ms-4555" }
   - id: "ms-3664"
     target: "hak cipta"
     ipa: "ˌhak ˈt͡ʃipta"
@@ -678,14 +740,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "hak", ref: "ms-4354" }
+      - { word: "cipta", base: "cipta" }
   - id: "ms-3665"
     target: "tenaga kinetik"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tenaga", ref: "ms-3587" }
+      - { word: "kinetik", base: "kinetik" }
   - id: "ms-3666"
     target: "elektrik statik"
     ipa: "eˌlektrik ˈstatik"
@@ -693,4 +759,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "elektrik", ref: "ms-3415" }
+      - { word: "statik", base: "statik" }

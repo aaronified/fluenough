@@ -491,7 +491,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "masuk", ref: "ms-0161" }
+      - { word: "akal", ref: "ms-3262" }
   - id: "ms-3305"
     target: "lebih suka"
     ipa: "ləˌbih ˈsuka"
@@ -499,35 +501,45 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "lebih", ref: "ms-0220" }
+      - { word: "suka", ref: "ms-0128" }
   - id: "ms-3306"
     target: "walau bagaimanapun"
     pos: "other"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "walau", base: "walau" }
+      - { word: "bagaimanapun", base: "bagaimanapun" }
   - id: "ms-3307"
     target: "tolak ansur"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tolak", ref: "ms-0471" }
+      - { word: "ansur", base: "ansur" }
   - id: "ms-3308"
     target: "bertolak ansur"
     pos: "adj"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bertolak", base: "bertolak" }
+      - { word: "ansur", base: "ansur" }
   - id: "ms-3309"
     target: "pungutan suara"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pungutan", base: "pungutan" }
+      - { word: "suara", ref: "ms-1460" }
   - id: "ms-3310"
     target: "campur tangan"
     ipa: "ˌt͡ʃampur ˈtaŋan"
@@ -535,4 +547,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "campur", ref: "ms-1209" }
+      - { word: "tangan", ref: "ms-0642" }

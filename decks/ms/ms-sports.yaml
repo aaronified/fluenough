@@ -377,7 +377,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bola", ref: "ms-1287" }
+      - { word: "sepak", ref: "ms-1288" }
   - id: "ms-4154"
     target: "bola keranjang"
     ipa: "ˌbola kəˈrand͡ʒaŋ"
@@ -385,7 +387,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bola", ref: "ms-1287" }
+      - { word: "keranjang", base: "keranjang" }
   - id: "ms-4155"
     target: "bola tampar"
     ipa: "ˌbola ˈtampar"
@@ -393,7 +397,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bola", ref: "ms-1287" }
+      - { word: "tampar", ref: "ms-4151" }
   - id: "ms-4156"
     target: "bulu tangkis"
     ipa: "bulu taŋkis"
@@ -401,7 +407,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bulu", ref: "ms-0657" }
+      - { word: "tangkis", base: "tangkis" }
   - id: "ms-4157"
     target: "lumba lari"
     ipa: "lumba lari"
@@ -409,14 +417,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "lumba", ref: "ms-4126" }
+      - { word: "lari", ref: "ms-0196" }
   - id: "ms-4158"
     target: "lontar peluru"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "lontar", ref: "ms-4116" }
+      - { word: "peluru", base: "peluru" }
   - id: "ms-4159"
     target: "tarik tali"
     ipa: "ˌtarik ˈtali"
@@ -424,7 +436,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tarik", ref: "ms-0462" }
+      - { word: "tali", base: "tali" }
   - id: "ms-4160"
     target: "tekan tubi"
     ipa: "təkan tubi"
@@ -432,14 +446,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tekan", ref: "ms-4463" }
+      - { word: "tubi", base: "tubi" }
   - id: "ms-4161"
     target: "bina badan"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bina", ref: "ms-4237" }
+      - { word: "badan", ref: "ms-0646" }
   - id: "ms-4162"
     target: "papan selaju"
     ipa: "papan səlad͡ʒu"
@@ -447,7 +465,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "papan", ref: "ms-1248" }
+      - { word: "selaju", base: "selaju" }
   - id: "ms-4163"
     target: "buah catur"
     ipa: "ˌbūah ˈt͡ʃatur"
@@ -455,4 +475,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "buah", ref: "ms-0297" }
+      - { word: "catur", ref: "ms-1312" }

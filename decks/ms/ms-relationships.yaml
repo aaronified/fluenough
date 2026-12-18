@@ -216,7 +216,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "adik", ref: "ms-0086" }
+      - { word: "beradik", base: "beradik" }
   - id: "ms-4191"
     target: "kanak-kanak"
     ipa: "ˌkanak ˈkanak"
@@ -224,7 +226,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kanak", ref: "ms-1371" }
   - id: "ms-4192"
     target: "bongsu"
     ipa: "ˈboŋsu"
@@ -343,14 +346,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "sulung", ref: "ms-4196" }
   - id: "ms-4208"
     target: "anak tunggal"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "tunggal", base: "tunggal" }
   - id: "ms-4209"
     target: "ibu bapa"
     ipa: "ibu bapa"
@@ -358,7 +365,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ibu", ref: "ms-0082" }
+      - { word: "bapa", ref: "ms-0084" }
   - id: "ms-4210"
     target: "datuk nenek"
     ipa: "datuk nenek"
@@ -366,7 +375,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "datuk", ref: "ms-0093" }
+      - { word: "nenek", ref: "ms-0090" }
   - id: "ms-4211"
     target: "nenek moyang"
     ipa: "ˌnenek ˈmojaŋ"
@@ -374,7 +385,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "nenek", ref: "ms-0090" }
+      - { word: "moyang", ref: "ms-4188" }
   - id: "ms-4212"
     target: "anak saudara"
     ipa: "ˌanak sawˈdarə"
@@ -382,7 +395,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "saudara", ref: "ms-0073" }
   - id: "ms-4213"
     target: "anak perempuan"
     ipa: "anaʔ pərəmpuan"
@@ -390,7 +405,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "perempuan", ref: "ms-0069" }
   - id: "ms-4214"
     target: "anak lelaki"
     ipa: "anaʔ ləlaki"
@@ -398,7 +415,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "lelaki", ref: "ms-0060" }
   - id: "ms-4215"
     target: "cucu lelaki"
     ipa: "t͡ʃut͡ʃu ləlaki"
@@ -406,7 +425,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cucu", ref: "ms-0097" }
+      - { word: "lelaki", ref: "ms-0060" }
   - id: "ms-4216"
     target: "cucu perempuan"
     ipa: "ˌt͡ʃut͡ʃu pərəmˈpuan"
@@ -414,7 +435,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cucu", ref: "ms-0097" }
+      - { word: "perempuan", ref: "ms-0069" }
   - id: "ms-4217"
     target: "ibu kandung"
     ipa: "ˌibu ˈkandoŋ"
@@ -422,7 +445,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ibu", ref: "ms-0082" }
+      - { word: "kandung", base: "kandung" }
   - id: "ms-4218"
     target: "bapa kandung"
     ipa: "ˌbapak ˈkandoŋ"
@@ -430,7 +455,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bapa", ref: "ms-0084" }
+      - { word: "kandung", base: "kandung" }
   - id: "ms-4219"
     target: "ibu angkat"
     ipa: "ibu aŋkat"
@@ -438,7 +465,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ibu", ref: "ms-0082" }
+      - { word: "angkat", ref: "ms-0463" }
   - id: "ms-4220"
     target: "bapa angkat"
     ipa: "ˌbapak ˈaŋkat"
@@ -446,7 +475,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bapa", ref: "ms-0084" }
+      - { word: "angkat", ref: "ms-0463" }
   - id: "ms-4221"
     target: "mak cik"
     ipa: "ˌmak ˈt͡ʃik"
@@ -454,7 +485,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mak", base: "mak" }
+      - { word: "cik", base: "cik" }
   - id: "ms-4222"
     target: "anak buah"
     ipa: "ˌanak ˈbuah"
@@ -462,14 +495,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "buah", ref: "ms-0297" }
   - id: "ms-4223"
     target: "rakan sekelas"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "rakan", ref: "ms-4165" }
+      - { word: "sekelas", base: "sekelas" }
   - id: "ms-4224"
     target: "teman wanita"
     ipa: "təˌman waˈnita"
@@ -477,7 +514,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "teman", ref: "ms-4173" }
+      - { word: "wanita", ref: "ms-0067" }
   - id: "ms-4225"
     target: "pokok keluarga"
     ipa: "ˌpokok kəˈluarɡə"
@@ -485,14 +524,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pokok", ref: "ms-1501" }
+      - { word: "keluarga", ref: "ms-0085" }
   - id: "ms-4226"
     target: "musuh ketat"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "musuh", ref: "ms-4170" }
+      - { word: "ketat", base: "ketat" }
   - id: "ms-4227"
     target: "orang tua"
     ipa: "ˌoraŋ ˈtuə"
@@ -500,7 +543,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "orang", ref: "ms-0051" }
+      - { word: "tua", ref: "ms-0336" }
   - id: "ms-4228"
     target: "anak muda"
     ipa: "anaʔ muda"
@@ -508,4 +553,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "muda", ref: "ms-0341" }

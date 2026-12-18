@@ -328,21 +328,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cerita", ref: "ms-3217" }
+      - { word: "rakyat", ref: "ms-0075" }
   - id: "ms-4003"
     target: "seni bina"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "seni", ref: "ms-1258" }
+      - { word: "bina", ref: "ms-4237" }
   - id: "ms-4004"
     target: "simpulan bahasa"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "simpulan", base: "simpulan" }
+      - { word: "bahasa", ref: "ms-0127" }
   - id: "ms-4005"
     target: "bunga bahasa"
     ipa: "buŋa bahasa"
@@ -350,14 +356,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bunga", ref: "ms-1503" }
+      - { word: "bahasa", ref: "ms-0127" }
   - id: "ms-4006"
     target: "papan nada"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "papan", ref: "ms-1248" }
+      - { word: "nada", ref: "ms-3951" }
   - id: "ms-4007"
     target: "gitar elektrik"
     ipa: "ˌɡitar eˈlektrik"
@@ -365,14 +375,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "gitar", ref: "ms-1299" }
+      - { word: "elektrik", ref: "ms-3415" }
   - id: "ms-4008"
     target: "barang kemas"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "barang", ref: "ms-0597" }
+      - { word: "kemas", ref: "ms-1009" }
   - id: "ms-4009"
     target: "budaya pop"
     ipa: "buˌdaja ˈpop"
@@ -380,4 +394,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "budaya", ref: "ms-3964" }
+      - { word: "pop", base: "pop" }

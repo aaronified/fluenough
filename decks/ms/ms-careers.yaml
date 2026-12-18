@@ -357,21 +357,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "temu", ref: "ms-1434" }
+      - { word: "duga", base: "duga" }
   - id: "ms-3714"
     target: "ahli sains"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ahli", ref: "ms-0480" }
+      - { word: "sains", ref: "ms-1255" }
   - id: "ms-3715"
     target: "ahli fikir"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ahli", ref: "ms-0480" }
+      - { word: "fikir", ref: "ms-1396" }
   - id: "ms-3716"
     target: "cikgu besar"
     ipa: "t͡ʃikɡu bəsar"
@@ -379,42 +385,54 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cikgu", ref: "ms-1244" }
+      - { word: "besar", ref: "ms-0324" }
   - id: "ms-3717"
     target: "ketua jurumasak"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ketua", ref: "ms-1609" }
+      - { word: "jurumasak", base: "jurumasak" }
   - id: "ms-3718"
     target: "sarjana muda"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sarjana", base: "sarjana" }
+      - { word: "muda", ref: "ms-0341" }
   - id: "ms-3719"
     target: "profesor madya"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "profesor", ref: "ms-0487" }
+      - { word: "madya", base: "madya" }
   - id: "ms-3720"
     target: "kolar putih"
     pos: "phrase"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kolar", ref: "ms-0783" }
+      - { word: "putih", ref: "ms-0354" }
   - id: "ms-3721"
     target: "anak kapal"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "anak", ref: "ms-0058" }
+      - { word: "kapal", ref: "ms-0631" }
   - id: "ms-3722"
     target: "jam kerja"
     ipa: "ˌd͡ʒam kərˈd͡ʒa"
@@ -422,11 +440,16 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "jam", ref: "ms-0406" }
+      - { word: "kerja", ref: "ms-0473" }
   - id: "ms-3723"
     target: "pegawai tidak tauliah"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pegawai", ref: "ms-1616" }
+      - { word: "tidak", ref: "ms-0002" }
+      - { word: "tauliah", base: "tauliah" }

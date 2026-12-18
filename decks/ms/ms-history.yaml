@@ -358,7 +358,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "abad", ref: "ms-1064" }
+      - { word: "keemasan", base: "keemasan" }
   - id: "ms-4056"
     target: "tentera laut"
     ipa: "təntəˌra ˈlaut"
@@ -366,7 +368,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tentera", ref: "ms-3675" }
+      - { word: "laut", ref: "ms-0690" }
   - id: "ms-4057"
     target: "kereta kebal"
     ipa: "kəˌretə kəˈbal"
@@ -374,14 +378,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kereta", ref: "ms-0629" }
+      - { word: "kebal", base: "kebal" }
   - id: "ms-4058"
     target: "bom atom"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bom", ref: "ms-4298" }
+      - { word: "atom", ref: "ms-3595" }
   - id: "ms-4059"
     target: "raja muda"
     ipa: "ˌrad͡ʒə ˈmudə"
@@ -389,21 +397,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "raja", ref: "ms-3498" }
+      - { word: "muda", ref: "ms-0341" }
   - id: "ms-4060"
     target: "Tahun Masihi"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "Tahun", ref: "ms-0129" }
+      - { word: "Masihi", base: "Masihi" }
   - id: "ms-4061"
     target: "kalendar Gregory"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kalendar", ref: "ms-1060" }
+      - { word: "Gregory", base: "Gregory" }
   - id: "ms-4062"
     target: "pesawat tempur"
     ipa: "pəˌsawat təmˈpur"
@@ -411,7 +425,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pesawat", base: "pesawat" }
+      - { word: "tempur", base: "tempur" }
   - id: "ms-4063"
     target: "peluru berpandu"
     ipa: "pəˌluru bərˈpandu"
@@ -419,4 +435,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "peluru", base: "peluru" }
+      - { word: "berpandu", base: "berpandu" }

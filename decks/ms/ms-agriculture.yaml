@@ -445,7 +445,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "sawah", ref: "ms-0712" }
+      - { word: "padi", ref: "ms-1533" }
   - id: "ms-3898"
     target: "ubi kayu"
     ipa: "ˈʊbi ˈkaju"
@@ -453,7 +455,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ubi", ref: "ms-0538" }
+      - { word: "kayu", ref: "ms-1537" }
   - id: "ms-3899"
     target: "ubi kentang"
     ipa: "ubi kəntaŋ"
@@ -461,56 +465,72 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ubi", ref: "ms-0538" }
+      - { word: "kentang", ref: "ms-0552" }
   - id: "ms-3900"
     target: "kacang tanah"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kacang", ref: "ms-0539" }
+      - { word: "tanah", ref: "ms-1516" }
   - id: "ms-3901"
     target: "kacang panjang"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kacang", ref: "ms-0539" }
+      - { word: "panjang", ref: "ms-0376" }
   - id: "ms-3902"
     target: "bawang merah"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bawang", ref: "ms-0580" }
+      - { word: "merah", ref: "ms-0353" }
   - id: "ms-3903"
     target: "bawang putih"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bawang", ref: "ms-0580" }
+      - { word: "putih", ref: "ms-0354" }
   - id: "ms-3904"
     target: "limau nipis"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "limau", ref: "ms-0542" }
+      - { word: "nipis", ref: "ms-0392" }
   - id: "ms-3905"
     target: "limau purut"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "limau", ref: "ms-0542" }
+      - { word: "purut", base: "purut" }
   - id: "ms-3906"
     target: "limau bali"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "limau", ref: "ms-0542" }
+      - { word: "bali", ref: "ms-1702" }
   - id: "ms-3907"
     target: "bunga raya"
     ipa: "ˌbuŋa ˈraja"
@@ -518,21 +538,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bunga", ref: "ms-1503" }
+      - { word: "raya", base: "raya" }
   - id: "ms-3908"
     target: "bunga matahari"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bunga", ref: "ms-1503" }
+      - { word: "matahari", ref: "ms-1016" }
   - id: "ms-3909"
     target: "daun bawang"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "daun", ref: "ms-1502" }
+      - { word: "bawang", ref: "ms-0580" }
   - id: "ms-3910"
     target: "kayu manis"
     ipa: "ˌkaju ˈmanes"
@@ -540,14 +566,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "kayu", ref: "ms-1537" }
+      - { word: "manis", ref: "ms-0364" }
   - id: "ms-3911"
     target: "pisang raja"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pisang", ref: "ms-0536" }
+      - { word: "raja", ref: "ms-3498" }
   - id: "ms-3912"
     target: "durian belanda"
     ipa: "ˌdurian bəˈlanda"
@@ -555,7 +585,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "durian", ref: "ms-0550" }
+      - { word: "belanda", ref: "ms-1668" }
   - id: "ms-3913"
     target: "terung ungu"
     ipa: "təˌroŋ ˈuŋɡu"
@@ -563,28 +595,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "terung", ref: "ms-3879" }
+      - { word: "ungu", ref: "ms-0397" }
   - id: "ms-3914"
     target: "lidah buaya"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "lidah", ref: "ms-0658" }
+      - { word: "buaya", ref: "ms-0809" }
   - id: "ms-3915"
     target: "pandan wangi"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pandan", ref: "ms-3862" }
+      - { word: "wangi", ref: "ms-1360" }
   - id: "ms-3916"
     target: "mata kail"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mata", ref: "ms-0643" }
+      - { word: "kail", base: "kail" }
   - id: "ms-3917"
     target: "ayam belanda"
     ipa: "ˌajam bəˈlanda"
@@ -592,7 +632,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ayam", ref: "ms-0517" }
+      - { word: "belanda", ref: "ms-1668" }
   - id: "ms-3918"
     target: "minyak masak"
     ipa: "miɲak masak̚"
@@ -600,4 +642,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "minyak", ref: "ms-0535" }
+      - { word: "masak", ref: "ms-0190" }

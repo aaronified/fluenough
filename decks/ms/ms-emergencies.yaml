@@ -280,7 +280,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mata", ref: "ms-0643" }
   - id: "ms-4328"
     target: "mayat"
     ipa: "ˈmajat"
@@ -334,14 +335,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "gempa", ref: "ms-4294" }
+      - { word: "bumi", ref: "ms-1520" }
   - id: "ms-4335"
     target: "pemadam api"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pemadam", ref: "ms-0747" }
+      - { word: "api", ref: "ms-4293" }
   - id: "ms-4336"
     target: "balai bomba"
     ipa: "ˌbalaj ˈbombə"
@@ -349,14 +354,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "balai", ref: "ms-0713" }
+      - { word: "bomba", ref: "ms-1243" }
   - id: "ms-4337"
     target: "pili bomba"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pili", base: "pili" }
+      - { word: "bomba", ref: "ms-1243" }
   - id: "ms-4338"
     target: "ahli bomba"
     ipa: "ˌahli ˈbomba"
@@ -364,7 +373,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ahli", ref: "ms-0480" }
+      - { word: "bomba", ref: "ms-1243" }
   - id: "ms-4339"
     target: "panggil ambulans"
     ipa: "ˌpaŋɡil amˈbulans"
@@ -372,7 +383,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "panggil", ref: "ms-0198" }
+      - { word: "ambulans", ref: "ms-1242" }
   - id: "ms-4340"
     target: "panggil polis"
     ipa: "ˌpaŋɡil ˈpolis"
@@ -380,14 +393,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "panggil", ref: "ms-0198" }
+      - { word: "polis", ref: "ms-0479" }
   - id: "ms-4341"
     target: "senjata api"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "senjata", ref: "ms-4318" }
+      - { word: "api", ref: "ms-4293" }
   - id: "ms-4342"
     target: "periuk api"
     ipa: "pəˌriuk ˈapi"
@@ -395,21 +412,27 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "periuk", ref: "ms-0572" }
+      - { word: "api", ref: "ms-4293" }
   - id: "ms-4343"
     target: "langgar lari"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "langgar", base: "langgar" }
+      - { word: "lari", ref: "ms-0196" }
   - id: "ms-4344"
     target: "penggera palsu"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "penggera", base: "penggera" }
+      - { word: "palsu", ref: "ms-0393" }
   - id: "ms-4345"
     target: "bunuh diri"
     ipa: "ˌbunoh ˈdiri"
@@ -417,14 +440,18 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "bunuh", ref: "ms-4367" }
+      - { word: "diri", base: "diri" }
   - id: "ms-4346"
     target: "tuna wisma"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "tuna", base: "tuna" }
+      - { word: "wisma", base: "wisma" }
   - id: "ms-4347"
     target: "serangan udara"
     ipa: "səˌraŋan uˈdarə"
@@ -432,4 +459,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "serangan", ref: "ms-1166" }
+      - { word: "udara", ref: "ms-1036" }

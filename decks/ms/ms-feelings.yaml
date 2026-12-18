@@ -601,28 +601,36 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "pedih", ref: "ms-3064" }
+      - { word: "hati", ref: "ms-3127" }
   - id: "ms-3175"
     target: "balas dendam"
     pos: "verb"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "balas", ref: "ms-1451" }
+      - { word: "dendam", ref: "ms-3104" }
   - id: "ms-3176"
     target: "mimpi ngeri"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "mimpi", ref: "ms-1003" }
+      - { word: "ngeri", base: "ngeri" }
   - id: "ms-3177"
     target: "cinta monyet"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "cinta", ref: "ms-1400" }
+      - { word: "monyet", ref: "ms-0790" }
   - id: "ms-3178"
     target: "jantung hati"
     ipa: "ˌd͡ʒantoŋ ˈhati"
@@ -630,4 +638,6 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "jantung", ref: "ms-0663" }
+      - { word: "hati", ref: "ms-3127" }
