@@ -42,19 +42,19 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #14117400 by Nimlise, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14117400)" }
-    bases: [{ word: "Quina", ref: "ca-0037" }, { word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }, { word: "millor", ref: "ca-0008" }]
+    bases: [{ word: "Quina", ref: "ca-0037" }, { word: "és", ref: "ca-0149" }, { word: "la", base: "el" }, { word: "millor", ref: "ca-0008" }]
   - id: "ca-8726"
     target: "Quan el veig ballar no puc parar de riure."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1525624 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1525624)" }
-    bases: [{ word: "el", ref: "ca-0041" }, { word: "veig", ref: "ca-0160" }, { word: "puc", ref: "ca-0157" }]
+    bases: [{ word: "el", base: "el" }, { word: "veig", ref: "ca-0160" }, { word: "puc", ref: "ca-0157" }]
   - id: "ca-8727"
     target: "La teva camisa està mal planxada i no és prou blanca."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12499553 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12499553)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "teva", ref: "ca-0053" }, { word: "està", ref: "ca-0150" }, { word: "planxada", ref: "ca-1417" }, { word: "és", ref: "ca-0149" }, { word: "blanca", ref: "ca-0312" }]
+    bases: [{ word: "La", base: "el" }, { word: "teva", ref: "ca-0053" }, { word: "està", ref: "ca-0150" }, { word: "planxada", ref: "ca-1417" }, { word: "és", ref: "ca-0149" }, { word: "blanca", ref: "ca-0312" }]
   - id: "ca-8728"
     target: "L'autobús para ací?"
     pos: "phrase"
@@ -66,31 +66,31 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6734275 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6734275)" }
-    bases: [{ word: "Som", ref: "ca-0149" }, { word: "el", ref: "ca-0041" }, { word: "que", base: "que" }]
+    bases: [{ word: "Som", ref: "ca-0149" }, { word: "el", base: "el" }, { word: "que", base: "que" }]
   - id: "ca-8730"
     target: "Jo sóc qui treu les escombraries."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3805131 by jaumeortola, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3805131)" }
-    bases: [{ word: "sóc", base: "soc" }, { word: "treu", ref: "ca-1534" }, { word: "les", ref: "ca-0041" }]
+    bases: [{ word: "sóc", base: "soc" }, { word: "treu", ref: "ca-1534" }, { word: "les", base: "el" }]
   - id: "ca-8731"
     target: "Neteja la finestra amb un drap humit."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12497999 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12497999)" }
-    bases: [{ word: "Neteja", ref: "ca-0369" }, { word: "la", ref: "ca-0041" }, { word: "humit", base: "humit" }]
+    bases: [{ word: "Neteja", ref: "ca-0369" }, { word: "la", base: "el" }, { word: "humit", base: "humit" }]
   - id: "ca-8732"
     target: "No puc parar el meu sagnat pel nas."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #859228 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/859228)" }
-    bases: [{ word: "puc", ref: "ca-0157" }, { word: "el", ref: "ca-0041" }, { word: "sagnat", base: "sagnar" }, { word: "pel", ref: "ca-0344" }]
+    bases: [{ word: "puc", ref: "ca-0157" }, { word: "el", base: "el" }, { word: "sagnat", base: "sagnar" }, { word: "pel", ref: "ca-0344" }]
   - id: "ca-8733"
     target: "Em vaig cremar els dits amb una planxa calenta."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1532311 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1532311)" }
-    bases: [{ word: "vaig", ref: "ca-0154" }, { word: "cremar", base: "cremar" }, { word: "els", ref: "ca-0041" }, { word: "dits", ref: "ca-0159" }, { word: "una", ref: "ca-0009" }, { word: "calenta", ref: "ca-0278" }]
+    bases: [{ word: "vaig", ref: "ca-0154" }, { word: "cremar", base: "cremar" }, { word: "els", base: "el" }, { word: "dits", ref: "ca-0159" }, { word: "una", ref: "ca-0009" }, { word: "calenta", ref: "ca-0278" }]
   - id: "ca-8734"
     target: "Et prego que paris de cridar."
     pos: "phrase"
@@ -102,4 +102,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1448146 by el_vecino, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1448146)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "mama", base: "mama" }, { word: "el", ref: "ca-0041" }, { word: "para", ref: "ca-1441" }, { word: "estan", ref: "ca-0150" }, { word: "nerviosos", base: "nerviós" }]
+    bases: [{ word: "La", base: "el" }, { word: "mama", base: "mama" }, { word: "el", base: "el" }, { word: "para", ref: "ca-1441" }, { word: "estan", ref: "ca-0150" }, { word: "nerviosos", base: "nerviós" }]

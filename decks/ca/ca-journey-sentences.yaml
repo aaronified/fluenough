@@ -24,7 +24,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1901897 by verver, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1901897)" }
-    bases: [{ word: "els", ref: "ca-0041" }, { word: "vols", ref: "ca-1645" }]
+    bases: [{ word: "els", base: "el" }, { word: "vols", ref: "ca-1645" }]
   - id: "ca-8963"
     target: "Què vols veure?"
     pos: "phrase"
@@ -48,7 +48,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #877563 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/877563)" }
-    bases: [{ word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "és", ref: "ca-0149" }, { word: "la", base: "el" }]
   - id: "ca-8967"
     target: "No parlo pas castellà."
     pos: "phrase"
@@ -84,37 +84,37 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12497290 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12497290)" }
-    bases: [{ word: "Tens", ref: "ca-0151" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "Tens", ref: "ca-0151" }, { word: "el", base: "el" }]
   - id: "ca-8973"
     target: "No ho he dit pas."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1519042 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1519042)" }
-    bases: [{ word: "ho", ref: "ca-0041" }, { word: "he", ref: "ca-0152" }]
+    bases: [{ word: "ho", base: "ho" }, { word: "he", ref: "ca-0152" }]
   - id: "ca-8974"
     target: "Aquest és el meu passaport."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13683408 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13683408)" }
-    bases: [{ word: "és", ref: "ca-0149" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "és", ref: "ca-0149" }, { word: "el", base: "el" }]
   - id: "ca-8975"
     target: "De què vols parlar amb mi?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1519288 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1519288)" }
-    bases: [{ word: "vols", ref: "ca-1645" }, { word: "mi", ref: "ca-0041" }]
+    bases: [{ word: "vols", ref: "ca-1645" }, { word: "mi", base: "jo" }]
   - id: "ca-8976"
     target: "No sabeu pas el seu nom?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1524297 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1524297)" }
-    bases: [{ word: "sabeu", ref: "ca-0158" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "sabeu", ref: "ca-0158" }, { word: "el", base: "el" }]
   - id: "ca-8977"
     target: "No he d'oblidar el meu passaport."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12498062 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12498062)" }
-    bases: [{ word: "he", ref: "ca-0152" }, { word: "d'oblidar", ref: "ca-0384" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "he", ref: "ca-0152" }, { word: "d'oblidar", ref: "ca-0384" }, { word: "el", base: "el" }]
   - id: "ca-8978"
     target: "L'autobús té un retard de deu minuts."
     pos: "phrase"
@@ -126,25 +126,19 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5073736 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073736)" }
-    bases: [{ word: "ha", ref: "ca-0152" }, { word: "passat", ref: "ca-0396" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "ha", ref: "ca-0152" }, { word: "passat", ref: "ca-0396" }, { word: "el", base: "el" }]
   - id: "ca-8980"
     target: "L'autobús va arribar amb deu minuts de retard."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5173793 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5173793)" }
     bases: [{ word: "L'autobús", ref: "ca-0562" }, { word: "va", ref: "ca-0154" }, { word: "minuts", ref: "ca-0325" }]
-  - id: "ca-8981"
-    target: "Si no vols estar sol, puc fer-te companyia."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1772133 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1772133)" }
-    bases: [{ word: "Si", ref: "ca-0041" }, { word: "vols", ref: "ca-1645" }, { word: "puc", ref: "ca-0157" }]
   - id: "ca-8982"
     target: "La democràcia és morta."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13903721 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13903721)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "democràcia", base: "democràcia" }, { word: "és", ref: "ca-0149" }]
+    bases: [{ word: "La", base: "el" }, { word: "democràcia", base: "democràcia" }, { word: "és", ref: "ca-0149" }]
   - id: "ca-8983"
     target: "Va decidir fer-se pilot."
     pos: "phrase"

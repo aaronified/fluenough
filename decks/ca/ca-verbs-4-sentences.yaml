@@ -7,12 +7,6 @@ license: "CC-BY-SA-4.0"
 source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
 tags: ["unreviewed"]
 cards:
-  - id: "ca-10460"
-    target: "Els dos nens van tirar de la corda fins que es va trencar."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #855240 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/855240)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "nens", ref: "ca-0070" }, { word: "van", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }, { word: "corda", ref: "ca-7123" }, { word: "que", base: "que" }, { word: "es", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "trencar", base: "trencar" }]
   - id: "ca-10461"
     target: "On vas papà?"
     pos: "phrase"
@@ -36,19 +30,19 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5158997 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5158997)" }
-    bases: [{ word: "alçà", ref: "ca-7094" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "alçà", ref: "ca-7094" }, { word: "la", base: "el" }]
   - id: "ca-10465"
     target: "Va alçar la mà."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5158999 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5158999)" }
-    bases: [{ word: "Va", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "Va", ref: "ca-0154" }, { word: "la", base: "el" }]
   - id: "ca-10466"
     target: "Puc prémer el botó?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6734201 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6734201)" }
-    bases: [{ word: "Puc", ref: "ca-0157" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "Puc", ref: "ca-0157" }, { word: "el", base: "el" }]
   - id: "ca-10467"
     target: "Aquella casa li pertany."
     pos: "phrase"
@@ -60,7 +54,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1405595 by joanvecord, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1405595)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "meva", ref: "ca-0052" }, { word: "prepara", ref: "ca-7099" }, { word: "l'esmorzar", ref: "ca-0392" }]
+    bases: [{ word: "La", base: "el" }, { word: "meva", ref: "ca-0052" }, { word: "prepara", ref: "ca-7099" }, { word: "l'esmorzar", ref: "ca-0392" }]
   - id: "ca-10469"
     target: "Hem de tirar una mà."
     pos: "phrase"
@@ -72,43 +66,37 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5158996 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5158996)" }
-    bases: [{ word: "va", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "va", ref: "ca-0154" }, { word: "la", base: "el" }]
   - id: "ca-10471"
     target: "Deixin-me prémer el botó."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6734240 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6734240)" }
-    bases: [{ word: "Deixin", ref: "ca-0188" }, { word: "me", ref: "ca-0048" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "Deixin", ref: "ca-0188" }, { word: "me", ref: "ca-0048" }, { word: "el", base: "el" }]
   - id: "ca-10472"
     target: "Mantén-te contra la paret!"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #8902479 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8902479)" }
-    bases: [{ word: "Mantén", ref: "ca-7079" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "Mantén", ref: "ca-7079" }, { word: "la", base: "el" }]
   - id: "ca-10473"
     target: "Ens vam convertir en actrius."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12499609 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12499609)" }
-    bases: [{ word: "Ens", ref: "ca-0041" }, { word: "vam", ref: "ca-0154" }, { word: "actrius", ref: "ca-0441" }]
+    bases: [{ word: "Ens", base: "nosaltres" }, { word: "vam", ref: "ca-0154" }, { word: "actrius", ref: "ca-0441" }]
   - id: "ca-10474"
     target: "Ja no ho puc suportar més."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1448169 by el_vecino, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1448169)" }
-    bases: [{ word: "ho", ref: "ca-0041" }, { word: "puc", ref: "ca-0157" }]
+    bases: [{ word: "ho", base: "ho" }, { word: "puc", ref: "ca-0157" }]
   - id: "ca-10475"
     target: "Potser et puc concedir set minuts."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1527549 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1527549)" }
     bases: [{ word: "puc", ref: "ca-0157" }, { word: "minuts", ref: "ca-0325" }]
-  - id: "ca-10476"
-    target: "Quan es va fundar aquesta universitat?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #12497402 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12497402)" }
-    bases: [{ word: "es", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "aquesta", ref: "ca-0057" }]
   - id: "ca-10477"
     target: "Vint dividit entre dos és deu."
     pos: "phrase"
@@ -120,13 +108,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5073723 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073723)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "El", base: "el" }, { word: "va", ref: "ca-0154" }, { word: "la", base: "el" }]
   - id: "ca-10479"
     target: "Ell no va robar la meva cartera."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10665461 by cristinae, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10665461)" }
-    bases: [{ word: "va", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }, { word: "meva", ref: "ca-0052" }]
+    bases: [{ word: "va", ref: "ca-0154" }, { word: "la", base: "el" }, { word: "meva", ref: "ca-0052" }]
   - id: "ca-10480"
     target: "No t'oblidis de recollir-me demà al matí."
     pos: "phrase"
@@ -138,22 +126,16 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1405512 by joanvecord, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1405512)" }
-    bases: [{ word: "Aquella", ref: "ca-0058" }, { word: "la", ref: "ca-0041" }, { word: "dirigeix", ref: "ca-7098" }]
+    bases: [{ word: "Aquella", ref: "ca-0058" }, { word: "la", base: "el" }, { word: "dirigeix", ref: "ca-7098" }]
   - id: "ca-10482"
     target: "No puc evitar riure quan el veig ballar."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1525626 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1525626)" }
-    bases: [{ word: "puc", ref: "ca-0157" }, { word: "el", ref: "ca-0041" }, { word: "veig", ref: "ca-0160" }]
+    bases: [{ word: "puc", ref: "ca-0157" }, { word: "el", base: "el" }, { word: "veig", ref: "ca-0160" }]
   - id: "ca-10483"
     target: "Encara em fa falta tallar-me els cabells."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #8901658 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8901658)" }
-    bases: [{ word: "fa", ref: "ca-0153" }, { word: "falta", ref: "ca-7120" }, { word: "me", ref: "ca-0048" }, { word: "els", ref: "ca-0041" }, { word: "cabells", ref: "ca-0588" }]
-  - id: "ca-10484"
-    target: "Ell es va oferir per portar els llibres."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9773025 by Deskais, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9773025)" }
-    bases: [{ word: "es", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "els", ref: "ca-0041" }, { word: "llibres", ref: "ca-0663" }]
+    bases: [{ word: "fa", ref: "ca-0153" }, { word: "falta", ref: "ca-7120" }, { word: "me", ref: "ca-0048" }, { word: "els", base: "el" }, { word: "cabells", ref: "ca-0588" }]

@@ -23,10 +23,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9727314 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9727314)" }
-    bases: [{ word: "M'agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }, { word: "pizza", base: "pizza" }]
-  - id: "ca-8003"
-    target: "El pa es fa amb farina, aigua i llevat."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1758592 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1758592)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "es", ref: "ca-0041" }, { word: "fa", ref: "ca-0153" }, { word: "llevat", base: "llevat" }]
+    bases: [{ word: "M'agrada", ref: "ca-0379" }, { word: "la", base: "el" }, { word: "pizza", base: "pizza" }]

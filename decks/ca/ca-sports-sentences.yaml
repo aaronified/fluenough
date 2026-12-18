@@ -12,7 +12,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1525629 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1525629)" }
-    bases: [{ word: "Estic", ref: "ca-0150" }, { word: "segur", base: "segur" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }, { word: "al", ref: "ca-0339" }]
+    bases: [{ word: "Estic", ref: "ca-0150" }, { word: "segur", base: "segur" }, { word: "la", base: "el" }, { word: "seva", ref: "ca-0054" }, { word: "al", ref: "ca-0339" }]
   - id: "ca-10161"
     target: "Jugarem a futbol."
     pos: "phrase"
@@ -24,7 +24,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1525610 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1525610)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "vaig", ref: "ca-0154" }]
+    bases: [{ word: "El", base: "el" }, { word: "vaig", ref: "ca-0154" }]
   - id: "ca-10163"
     target: "Vull aprendre a esquiar."
     pos: "phrase"
@@ -48,19 +48,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #780026 by Jormomo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/780026)" }
-    bases: [{ word: "vam", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "vam", ref: "ca-0154" }, { word: "la", base: "el" }]
   - id: "ca-10167"
     target: "Després de dinar vam anar-nos-en a esquiar."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9825837 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9825837)" }
     bases: [{ word: "vam", ref: "ca-0154" }, { word: "nos", ref: "ca-0002" }]
-  - id: "ca-10168"
-    target: "Els rebutjats es senten deprimits."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #875505 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/875505)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "rebutjats", ref: "ca-6882" }, { word: "es", ref: "ca-0041" }, { word: "senten", ref: "ca-0377" }, { word: "deprimits", base: "deprimir" }]
   - id: "ca-10169"
     target: "Ell és un bon atleta."
     pos: "phrase"
@@ -78,25 +72,25 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #854801 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/854801)" }
-    bases: [{ word: "sóc", base: "soc" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "sóc", base: "soc" }, { word: "el", base: "el" }]
   - id: "ca-10172"
     target: "Estic segur de guanyar el campionat."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1519032 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1519032)" }
-    bases: [{ word: "Estic", ref: "ca-0150" }, { word: "segur", base: "segur" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "Estic", ref: "ca-0150" }, { word: "segur", base: "segur" }, { word: "el", base: "el" }]
   - id: "ca-10173"
     target: "El tenis és molt popular entre els estudiants."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #856623 by kurisu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/856623)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "tenis", ref: "ca-6843" }, { word: "és", ref: "ca-0149" }, { word: "popular", base: "popular" }, { word: "els", ref: "ca-0041" }, { word: "estudiants", ref: "ca-0148" }]
+    bases: [{ word: "El", base: "el" }, { word: "tenis", ref: "ca-6843" }, { word: "és", ref: "ca-0149" }, { word: "popular", base: "popular" }, { word: "els", base: "el" }, { word: "estudiants", ref: "ca-0148" }]
   - id: "ca-10174"
     target: "A la meva mare li encanta el futbol."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12497982 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12497982)" }
-    bases: [{ word: "la", ref: "ca-0041" }, { word: "meva", ref: "ca-0052" }, { word: "encanta", base: "encantar" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "la", base: "el" }, { word: "meva", ref: "ca-0052" }, { word: "encanta", base: "encantar" }, { word: "el", base: "el" }]
   - id: "ca-10175"
     target: "Marqui l'afirmació correcta."
     pos: "phrase"
@@ -108,13 +102,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9731990 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9731990)" }
-    bases: [{ word: "L'islam", base: "islam" }, { word: "rebutja", ref: "ca-6882" }, { word: "el", ref: "ca-0041" }, { word: "racisme", base: "racisme" }]
+    bases: [{ word: "L'islam", base: "islam" }, { word: "rebutja", ref: "ca-6882" }, { word: "el", base: "el" }, { word: "racisme", base: "racisme" }]
   - id: "ca-10177"
     target: "Va lluitar contra la discriminació racial."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #467406 by ynnck, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/467406)" }
-    bases: [{ word: "Va", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }, { word: "discriminació", base: "discriminació" }, { word: "racial", base: "racial" }]
+    bases: [{ word: "Va", ref: "ca-0154" }, { word: "la", base: "el" }, { word: "discriminació", base: "discriminació" }, { word: "racial", base: "racial" }]
   - id: "ca-10178"
     target: "Sembla que va ser un gran atleta."
     pos: "phrase"
@@ -126,7 +120,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4997746 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4997746)" }
-    bases: [{ word: "L'or", base: "or" }, { word: "és", ref: "ca-0149" }, { word: "que", base: "que" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "L'or", base: "or" }, { word: "és", ref: "ca-0149" }, { word: "que", base: "que" }, { word: "el", base: "el" }]
   - id: "ca-10180"
     target: "És perillós saltar d'un tren en marxa."
     pos: "phrase"
@@ -138,4 +132,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9726336 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9726336)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "s'usa", base: "usar" }, { word: "la", ref: "ca-0041" }, { word: "construcció", base: "construcció" }, { word: "nàutica", base: "nàutica" }]
+    bases: [{ word: "El", base: "el" }, { word: "s'usa", base: "usar" }, { word: "la", base: "el" }, { word: "construcció", base: "construcció" }, { word: "nàutica", base: "nàutica" }]

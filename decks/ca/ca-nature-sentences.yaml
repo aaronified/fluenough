@@ -12,19 +12,19 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9726898 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9726898)" }
-    bases: [{ word: "Les", ref: "ca-0041" }, { word: "fulles", ref: "ca-1699" }, { word: "caigueren", ref: "ca-0365" }, { word: "dels", ref: "ca-0340" }, { word: "arbres", ref: "ca-1697" }]
+    bases: [{ word: "Les", base: "el" }, { word: "fulles", ref: "ca-1699" }, { word: "caigueren", ref: "ca-0365" }, { word: "dels", ref: "ca-0340" }, { word: "arbres", ref: "ca-1697" }]
   - id: "ca-9021"
     target: "Les fulles queien dels arbres."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9726900 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9726900)" }
-    bases: [{ word: "Les", ref: "ca-0041" }, { word: "fulles", ref: "ca-1699" }, { word: "queien", ref: "ca-0365" }, { word: "dels", ref: "ca-0340" }, { word: "arbres", ref: "ca-1697" }]
+    bases: [{ word: "Les", base: "el" }, { word: "fulles", ref: "ca-1699" }, { word: "queien", ref: "ca-0365" }, { word: "dels", ref: "ca-0340" }, { word: "arbres", ref: "ca-1697" }]
   - id: "ca-9022"
     target: "La flor té una llarga tija."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12497737 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12497737)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "té", ref: "ca-0151" }, { word: "una", ref: "ca-0009" }, { word: "llarga", ref: "ca-0270" }]
+    bases: [{ word: "La", base: "el" }, { word: "té", ref: "ca-0151" }, { word: "una", ref: "ca-0009" }, { word: "llarga", ref: "ca-0270" }]
   - id: "ca-9023"
     target: "Aquest animal només menja plantes."
     pos: "phrase"
@@ -36,7 +36,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13720637 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13720637)" }
-    bases: [{ word: "t'empassis", base: "empassar" }, { word: "llavors", ref: "ca-1748" }, { word: "creixerà", ref: "ca-0399" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "t'empassis", base: "empassar" }, { word: "llavors", ref: "ca-1748" }, { word: "creixerà", ref: "ca-0399" }, { word: "la", base: "el" }]
   - id: "ca-9025"
     target: "Tens dues flors."
     pos: "phrase"
@@ -66,13 +66,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13932194 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13932194)" }
-    bases: [{ word: "m'agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "m'agrada", ref: "ca-0379" }, { word: "la", base: "el" }]
   - id: "ca-9030"
     target: "La flor blava és petita."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4006832 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4006832)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "blava", ref: "ca-0315" }, { word: "és", ref: "ca-0149" }, { word: "petita", ref: "ca-0263" }]
+    bases: [{ word: "La", base: "el" }, { word: "blava", ref: "ca-0315" }, { word: "és", ref: "ca-0149" }, { word: "petita", ref: "ca-0263" }]
   - id: "ca-9031"
     target: "L'aigua d'aquest llac està neta."
     pos: "phrase"
@@ -90,7 +90,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1523495 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1523495)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "meus", ref: "ca-0052" }, { word: "seien", ref: "ca-0388" }]
+    bases: [{ word: "Els", base: "el" }, { word: "meus", ref: "ca-0052" }, { word: "seien", ref: "ca-0388" }]
   - id: "ca-9034"
     target: "Em costa molt ajudar-te i no sé què fer."
     pos: "phrase"
@@ -120,7 +120,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #7787485 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7787485)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "beduïns", base: "beduí" }, { word: "viuen", ref: "ca-0167" }, { word: "al", ref: "ca-0339" }]
+    bases: [{ word: "Els", base: "el" }, { word: "beduïns", base: "beduí" }, { word: "viuen", ref: "ca-0167" }, { word: "al", ref: "ca-0339" }]
   - id: "ca-9039"
     target: "L'aranya és un insecte verinós."
     pos: "phrase"
@@ -132,13 +132,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #14117442 by Nimlise, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14117442)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "animals", ref: "ca-1751" }, { word: "son", base: "son" }, { word: "amics", ref: "ca-0077" }, { word: "nostres", ref: "ca-0055" }]
-  - id: "ca-9041"
-    target: "Sense aigua les flors es panseixen."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1524434 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1524434)" }
-    bases: [{ word: "les", ref: "ca-0041" }, { word: "flors", ref: "ca-1698" }, { word: "es", ref: "ca-0041" }, { word: "panseixen", base: "pansir" }]
+    bases: [{ word: "Els", base: "el" }, { word: "animals", ref: "ca-1751" }, { word: "son", base: "son" }, { word: "amics", ref: "ca-0077" }, { word: "nostres", ref: "ca-0055" }]
   - id: "ca-9042"
     target: "He fet un escriptori de fusta."
     pos: "phrase"
@@ -156,4 +150,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #14117443 by Nimlise, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14117443)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "animals", ref: "ca-1751" }, { word: "son", base: "son" }, { word: "nostres", ref: "ca-0055" }, { word: "amics", ref: "ca-0077" }]
+    bases: [{ word: "Els", base: "el" }, { word: "animals", ref: "ca-1751" }, { word: "son", base: "son" }, { word: "nostres", ref: "ca-0055" }, { word: "amics", ref: "ca-0077" }]

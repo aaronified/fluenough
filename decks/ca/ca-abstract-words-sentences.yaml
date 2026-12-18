@@ -12,13 +12,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #8912153 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8912153)" }
-    bases: [{ word: "Has", ref: "ca-0152" }, { word: "trobat", ref: "ca-0187" }, { word: "la", ref: "ca-0041" }, { word: "aquella", ref: "ca-0058" }]
-  - id: "ca-10521"
-    target: "Aquesta es la meva resposta a la teva pregunta."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #855008 by prometeu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/855008)" }
-    bases: [{ word: "Aquesta", ref: "ca-0057" }, { word: "es", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "meva", ref: "ca-0052" }, { word: "teva", ref: "ca-0053" }]
+    bases: [{ word: "Has", ref: "ca-0152" }, { word: "trobat", ref: "ca-0187" }, { word: "la", base: "el" }, { word: "aquella", ref: "ca-0058" }]
   - id: "ca-10522"
     target: "Tinc una pregunta."
     pos: "phrase"
@@ -30,7 +24,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10665457 by cristinae, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10665457)" }
-    bases: [{ word: "Hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "preguntes", ref: "ca-7154" }]
+    bases: [{ word: "Hi", base: "hi" }, { word: "ha", ref: "ca-0152" }, { word: "preguntes", ref: "ca-7154" }]
   - id: "ca-10524"
     target: "Puc fer unes preguntes?"
     pos: "phrase"
@@ -60,7 +54,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9723104 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723104)" }
-    bases: [{ word: "Hi", ref: "ca-0041" }, { word: "trobaré", ref: "ca-0187" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "Hi", base: "hi" }, { word: "trobaré", ref: "ca-0187" }, { word: "la", base: "el" }]
   - id: "ca-10529"
     target: "Quantes preguntes has contestat?"
     pos: "phrase"
@@ -90,7 +84,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12495738 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495738)" }
-    bases: [{ word: "entenc", ref: "ca-0177" }, { word: "el", ref: "ca-0041" }, { word: "d'aquesta", ref: "ca-0057" }]
+    bases: [{ word: "entenc", ref: "ca-0177" }, { word: "el", base: "el" }, { word: "d'aquesta", ref: "ca-0057" }]
   - id: "ca-10534"
     target: "Puc fer-te una última pregunta?"
     pos: "phrase"
@@ -108,7 +102,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1976652 by camilou, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1976652)" }
-    bases: [{ word: "És", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }, { word: "nova", ref: "ca-0116" }, { word: "mi", ref: "ca-0041" }]
+    bases: [{ word: "És", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }, { word: "nova", ref: "ca-0116" }, { word: "mi", base: "jo" }]
   - id: "ca-10537"
     target: "No m'agrada gaire aquest tipus de música."
     pos: "phrase"
@@ -120,7 +114,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #780992 by Jormomo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/780992)" }
-    bases: [{ word: "era", ref: "ca-0149" }, { word: "el", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "mitja", ref: "ca-0242" }]
+    bases: [{ word: "era", ref: "ca-0149" }, { word: "el", base: "el" }, { word: "la", base: "el" }, { word: "mitja", ref: "ca-0242" }]
   - id: "ca-10539"
     target: "Fins i tot un nen pot respondre aquesta pregunta."
     pos: "phrase"
@@ -132,7 +126,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9825863 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9825863)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "feu", ref: "ca-0153" }, { word: "una", ref: "ca-0009" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }]
+    bases: [{ word: "El", base: "el" }, { word: "feu", ref: "ca-0153" }, { word: "una", ref: "ca-0009" }, { word: "la", base: "el" }, { word: "seva", ref: "ca-0054" }]
   - id: "ca-10541"
     target: "Virtut i vici."
     pos: "phrase"

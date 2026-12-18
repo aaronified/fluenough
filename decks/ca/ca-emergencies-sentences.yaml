@@ -12,7 +12,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1532264 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1532264)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }, { word: "està", ref: "ca-0150" }, { word: "flames", ref: "ca-7001" }]
+    bases: [{ word: "La", base: "el" }, { word: "seva", ref: "ca-0054" }, { word: "està", ref: "ca-0150" }, { word: "flames", ref: "ca-7001" }]
   - id: "ca-10341"
     target: "Vaig veure l'home atropellat per un cotxe."
     pos: "phrase"
@@ -31,24 +31,12 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9972542 by txellgb, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9972542)" }
     bases: [{ word: "Aquesta", ref: "ca-0057" }, { word: "és", ref: "ca-0149" }, { word: "comú", base: "comú" }]
-  - id: "ca-10344"
-    target: "La sirena es va convertir en escuma."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #13916579 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13916579)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "es", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "escuma", base: "escuma" }]
   - id: "ca-10345"
     target: "Em pensava que estava tenint un atac de cor."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9723166 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723166)" }
     bases: [{ word: "pensava", ref: "ca-0176" }, { word: "que", base: "que" }, { word: "estava", ref: "ca-0150" }, { word: "tenint", ref: "ca-0151" }]
-  - id: "ca-10346"
-    target: "La sirena es va convertir en escuma de mar."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #13916586 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13916586)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "es", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "escuma", base: "escuma" }]
   - id: "ca-10347"
     target: "Crec que no podem córrer aquest risc."
     pos: "phrase"
@@ -60,7 +48,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5073636 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073636)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "circ", base: "circ" }, { word: "va", ref: "ca-0154" }, { word: "una", ref: "ca-0009" }, { word: "d'animals", base: "animal" }]
+    bases: [{ word: "El", base: "el" }, { word: "circ", base: "circ" }, { word: "va", ref: "ca-0154" }, { word: "una", ref: "ca-0009" }, { word: "d'animals", base: "animal" }]
   - id: "ca-10349"
     target: "Crec que no podem córrer eixe risc."
     pos: "phrase"

@@ -12,13 +12,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9723136 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723136)" }
-    bases: [{ word: "Era", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "Era", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }, { word: "el", base: "el" }]
   - id: "ca-8241"
     target: "El vaig sentir cantant al concert."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1525606 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1525606)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "vaig", ref: "ca-0154" }, { word: "al", ref: "ca-0339" }]
+    bases: [{ word: "El", base: "el" }, { word: "vaig", ref: "ca-0154" }, { word: "al", ref: "ca-0339" }]
   - id: "ca-8242"
     target: "Ella fa una festa aquesta nit."
     pos: "phrase"
@@ -30,7 +30,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13393854 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13393854)" }
-    bases: [{ word: "M'ho", ref: "ca-0041" }, { word: "vaig", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "M'ho", ref: "ca-0041" }, { word: "vaig", ref: "ca-0154" }, { word: "la", base: "el" }]
   - id: "ca-8244"
     target: "Puc comprar aquí una entrada per al concert?"
     pos: "phrase"
@@ -42,13 +42,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2061472 by Kiraness, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2061472)" }
-    bases: [{ word: "Vull", ref: "ca-0156" }, { word: "quina", ref: "ca-0037" }, { word: "començarà", ref: "ca-0182" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "Vull", ref: "ca-0156" }, { word: "quina", ref: "ca-0037" }, { word: "començarà", ref: "ca-0182" }, { word: "el", base: "el" }]
   - id: "ca-8246"
     target: "El lleó és el rei de la selva."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2788650 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2788650)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "El", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "la", base: "el" }]
   - id: "ca-8247"
     target: "Vaig fer-me amic d'ells al festival escolar."
     pos: "phrase"
@@ -66,13 +66,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13903321 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13903321)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "babau", base: "babau" }]
+    bases: [{ word: "El", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "babau", base: "babau" }]
   - id: "ca-8250"
     target: "El rei és un imbècil."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13903322 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13903322)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "imbècil", base: "imbècil" }]
+    bases: [{ word: "El", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "imbècil", base: "imbècil" }]
   - id: "ca-8251"
     target: "No sembla que vulgui venir al concert."
     pos: "phrase"
@@ -90,4 +90,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12499488 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12499488)" }
-    bases: [{ word: "Quantes", ref: "ca-0038" }, { word: "persones", ref: "ca-0076" }, { word: "creus", ref: "ca-1517" }, { word: "que", base: "que" }, { word: "hauríem", ref: "ca-0152" }, { word: "convidar", base: "convidar" }, { word: "la", ref: "ca-0041" }, { word: "nostra", ref: "ca-0055" }]
+    bases: [{ word: "Quantes", ref: "ca-0038" }, { word: "persones", ref: "ca-0076" }, { word: "creus", ref: "ca-1517" }, { word: "que", base: "que" }, { word: "hauríem", ref: "ca-0152" }, { word: "convidar", base: "convidar" }, { word: "la", base: "el" }, { word: "nostra", ref: "ca-0055" }]
