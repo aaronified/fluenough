@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-arts-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #391321, #1056182, #1558871, #1651148, #3651397, #5282194, #5332587, #5545895, #10768052, #11472850, #11473250, #11983178; English sentence ids #21261, #1331161, #17290, #684772, #2376182, #4496200, #326809, #2819432, #10729300, #11472844, #11473244, #11983168"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9681"
+    target: "Alguns aprenderam a tocar instrumentos musicais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Alguns", ref: "pt-0215" }, { word: "aprenderam", ref: "pt-0154" }, { word: "a", base: "a" }, { word: "tocar", ref: "pt-1427" }, { word: "instrumentos", ref: "pt-2738" }, { word: "musicais", ref: "pt-2641" }]
+  - id: "pt-9682"
+    target: "Esta peça é um musical."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "peça", ref: "pt-2742" }, { word: "é", base: "ser" }, { word: "um", base: "um" }, { word: "musical", ref: "pt-2641" }]
+  - id: "pt-9683"
+    target: "Faça um esboço de sua casa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Faça", ref: "pt-0124" }, { word: "um", base: "um" }, { word: "esboço", ref: "pt-2705" }, { word: "de", base: "de" }, { word: "sua", ref: "pt-0048" }, { word: "casa", ref: "pt-0492" }]
+  - id: "pt-9684"
+    target: "É um conto muito triste."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "É", base: "ser" }, { word: "um", base: "um" }, { word: "conto", ref: "pt-2748" }, { word: "muito", ref: "pt-0211" }, { word: "triste", ref: "pt-0252" }]
+  - id: "pt-9685"
+    target: "Eu conheço esta canção."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "conheço", ref: "pt-0148" }, { word: "esta", ref: "pt-0053" }, { word: "canção", ref: "pt-2730" }]
+  - id: "pt-9686"
+    target: "Este edifício tem três andares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "edifício", ref: "pt-2729" }, { word: "tem", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "andares", ref: "pt-2965" }]
+  - id: "pt-9687"
+    target: "Usem tinta acrílica."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Usem", ref: "pt-0307" }, { word: "tinta", ref: "pt-2700" }, { word: "acrílica", base: "acrílico" }]
+  - id: "pt-9688"
+    target: "Eu escrevo poemas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "escrevo", ref: "pt-0157" }, { word: "poemas", ref: "pt-2746" }]
+  - id: "pt-9689"
+    target: "Eu vou a um concerto."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vou", ref: "pt-0125" }, { word: "a", base: "a" }, { word: "um", base: "um" }, { word: "concerto", ref: "pt-2740" }]
+  - id: "pt-9690"
+    target: "O pintor adora sua tela e seu pincel."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "pintor", ref: "pt-0356" }, { word: "adora", ref: "pt-2105" }, { word: "sua", ref: "pt-0048" }, { word: "tela", ref: "pt-0569" }, { word: "e", ref: "pt-0005" }, { word: "seu", ref: "pt-0048" }, { word: "pincel", ref: "pt-2701" }]
+  - id: "pt-9691"
+    target: "Literatura é diferente de poesia?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Literatura", ref: "pt-2744" }, { word: "é", base: "ser" }, { word: "diferente", ref: "pt-1822" }, { word: "de", base: "de" }, { word: "poesia", ref: "pt-2745" }]
+  - id: "pt-9692"
+    target: "O trompete tem um som forte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "trompete", ref: "pt-2739" }, { word: "tem", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "som", ref: "pt-1645" }, { word: "forte", ref: "pt-0261" }]

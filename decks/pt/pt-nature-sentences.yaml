@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-nature-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #393682, #1023096, #1341821, #1586930, #1926571, #2039551, #3434026, #4864243, #9988952, #10321623, #11524523, #13991325; English sentence ids #18254, #954547, #8350141, #1585459, #2117539, #2039384, #3430211, #4864227, #9473388, #1663480, #11524511, #13991329"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9489"
+    target: "Sem ar, nada poderia viver."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sem", base: "sem" }, { word: "ar", ref: "pt-1774" }, { word: "nada", ref: "pt-0228" }, { word: "poderia", ref: "pt-0126" }, { word: "viver", ref: "pt-0316" }]
+  - id: "pt-9490"
+    target: "Que insetos você comeu?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "insetos", ref: "pt-1784" }, { word: "você", ref: "pt-0004" }, { word: "comeu", ref: "pt-0144" }]
+  - id: "pt-9491"
+    target: "Cavalo, leão, cachorro e bode são animais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cavalo", ref: "pt-0621" }, { word: "leão", ref: "pt-0631" }, { word: "cachorro", base: "cachorro" }, { word: "e", ref: "pt-0005" }, { word: "bode", base: "bode" }, { word: "são", base: "ser" }, { word: "animais", ref: "pt-1783" }]
+  - id: "pt-9492"
+    target: "Eu construo casas de pedra."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "construo", ref: "pt-2996" }, { word: "casas", ref: "pt-0492" }, { word: "de", base: "de" }, { word: "pedra", ref: "pt-1769" }]
+  - id: "pt-9493"
+    target: "Eu comi areia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "comi", ref: "pt-0144" }, { word: "areia", ref: "pt-1770" }]
+  - id: "pt-9494"
+    target: "Você sabe cozinhar caranguejo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "sabe", ref: "pt-0129" }, { word: "cozinhar", ref: "pt-1268" }, { word: "caranguejo", ref: "pt-1797" }]
+  - id: "pt-9495"
+    target: "O gelo está frio?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "gelo", ref: "pt-1773" }, { word: "está", ref: "pt-0122" }, { word: "frio", ref: "pt-0245" }]
+  - id: "pt-9496"
+    target: "Esse planeta orbita duas estrelas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esse", ref: "pt-0057" }, { word: "planeta", ref: "pt-1777" }, { word: "orbita", base: "orbitar" }, { word: "duas", ref: "pt-0096" }, { word: "estrelas", ref: "pt-1776" }]
+  - id: "pt-9497"
+    target: "Filmes bons expandem nossos horizontes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Filmes", ref: "pt-2633" }, { word: "bons", ref: "pt-0008" }, { word: "expandem", base: "expandir" }, { word: "nossos", ref: "pt-0065" }, { word: "horizontes", ref: "pt-1781" }]
+  - id: "pt-9498"
+    target: "Raposas comem galinhas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Raposas", ref: "pt-1792" }, { word: "comem", ref: "pt-0144" }, { word: "galinhas", ref: "pt-0623" }]
+  - id: "pt-9499"
+    target: "O tubarão comeu o polvo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "tubarão", ref: "pt-1795" }, { word: "comeu", ref: "pt-0144" }, { word: "polvo", ref: "pt-1796" }]
+  - id: "pt-9500"
+    target: "Nossos prados têm mais flores."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nossos", ref: "pt-0065" }, { word: "prados", ref: "pt-1756" }, { word: "têm", ref: "pt-0123" }, { word: "mais", ref: "pt-0158" }, { word: "flores", ref: "pt-1744" }]

@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-describing-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1592838, #1608931, #2043882, #2836462, #3356663, #5705759, #6990836, #7770673, #9102777, #9966206, #10713148, #11065070; English sentence ids #23955, #1553428, #1987392, #2644179, #7954674, #3259170, #6990803, #25719, #9058319, #9964699, #7736928, #11065066"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9094"
+    target: "Se estiver livre, venha me ver."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Se", base: "se" }, { word: "estiver", ref: "pt-0122" }, { word: "livre", ref: "pt-0268" }, { word: "venha", ref: "pt-0139" }, { word: "me", ref: "pt-0047" }, { word: "ver", ref: "pt-0136" }]
+  - id: "pt-9095"
+    target: "É possível que você esteja errado?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "É", base: "ser" }, { word: "possível", ref: "pt-0270" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "esteja", ref: "pt-0122" }, { word: "errado", ref: "pt-0263" }]
+  - id: "pt-9096"
+    target: "Meu chá está muito doce."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "chá", ref: "pt-0401" }, { word: "está", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "doce", ref: "pt-0274" }]
+  - id: "pt-9097"
+    target: "Você deve estar muito ocupado agora."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "estar", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "ocupado", ref: "pt-0267" }, { word: "agora", ref: "pt-0164" }]
+  - id: "pt-9098"
+    target: "Algumas pessoas são ricas, outras são pobres."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Algumas", ref: "pt-0215" }, { word: "pessoas", base: "pessoa" }, { word: "são", base: "ser" }, { word: "ricas", ref: "pt-0250" }, { word: "outras", ref: "pt-0221" }, { word: "pobres", ref: "pt-0251" }]
+  - id: "pt-9099"
+    target: "Seu vestido novo é muito bonito."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Seu", ref: "pt-0048" }, { word: "vestido", ref: "pt-0606" }, { word: "novo", ref: "pt-0235" }, { word: "é", base: "ser" }, { word: "muito", ref: "pt-0211" }, { word: "bonito", ref: "pt-0242" }]
+  - id: "pt-9100"
+    target: "Eles estavam cansados, mas felizes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "estavam", ref: "pt-0122" }, { word: "cansados", ref: "pt-0265" }, { word: "mas", ref: "pt-0007" }, { word: "felizes", ref: "pt-0253" }]
+  - id: "pt-9101"
+    target: "Você deveria limpar seu quarto sujo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deveria", ref: "pt-0132" }, { word: "limpar", ref: "pt-1462" }, { word: "seu", ref: "pt-0048" }, { word: "quarto", ref: "pt-0582" }, { word: "sujo", ref: "pt-0249" }]
+  - id: "pt-9102"
+    target: "Peixes grandes comem peixes pequenos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Peixes", ref: "pt-0642" }, { word: "grandes", ref: "pt-0237" }, { word: "comem", ref: "pt-0144" }, { word: "pequenos", ref: "pt-0238" }]
+  - id: "pt-9103"
+    target: "Estava frio e escuro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estava", ref: "pt-0122" }, { word: "frio", ref: "pt-0245" }, { word: "e", ref: "pt-0005" }, { word: "escuro", ref: "pt-0271" }]
+  - id: "pt-9104"
+    target: "Eu me sinto jovem e cheio de energia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "sinto", ref: "pt-0151" }, { word: "jovem", ref: "pt-0264" }, { word: "e", ref: "pt-0005" }, { word: "cheio", ref: "pt-0246" }, { word: "de", base: "de" }, { word: "energia", ref: "pt-2314" }]
+  - id: "pt-9105"
+    target: "Estudos difíceis fazem cérebros fortes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estudos", base: "estudo" }, { word: "difíceis", ref: "pt-0258" }, { word: "fazem", ref: "pt-0124" }, { word: "cérebros", ref: "pt-0487" }, { word: "fortes", ref: "pt-0261" }]

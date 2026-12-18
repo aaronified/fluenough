@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-family-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #957200, #1236387, #1249828, #1603098, #4780342, #5602494, #5645242, #6014960, #8884836, #11130111, #11143033, #11194083; English sentence ids #64922, #249766, #285728, #407821, #3409192, #2563437, #4999693, #1958243, #8884847, #11130110, #11143031, #11194095"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9024"
+    target: "Minha tia me trouxe algumas flores."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "tia", ref: "pt-0080" }, { word: "me", ref: "pt-0047" }, { word: "trouxe", ref: "pt-1571" }, { word: "algumas", ref: "pt-0215" }, { word: "flores", ref: "pt-1744" }]
+  - id: "pt-9025"
+    target: "Eu tenho três primos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "primos", ref: "pt-0081" }]
+  - id: "pt-9026"
+    target: "Sua família está muito bem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sua", ref: "pt-0048" }, { word: "família", ref: "pt-0092" }, { word: "está", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "bem", ref: "pt-0159" }]
+  - id: "pt-9027"
+    target: "Eu conheço essa menina."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "conheço", ref: "pt-0148" }, { word: "essa", ref: "pt-0057" }, { word: "menina", ref: "pt-0088" }]
+  - id: "pt-9028"
+    target: "Este menino é meu filho."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "menino", ref: "pt-0087" }, { word: "é", base: "ser" }, { word: "meu", ref: "pt-0049" }, { word: "filho", ref: "pt-0074" }]
+  - id: "pt-9029"
+    target: "Este homem é seu amigo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "homem", ref: "pt-0091" }, { word: "é", base: "ser" }, { word: "seu", ref: "pt-0048" }, { word: "amigo", ref: "pt-0089" }]
+  - id: "pt-9030"
+    target: "Eu tenho três netas lindas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "netas", ref: "pt-0083" }, { word: "lindas", ref: "pt-1527" }]
+  - id: "pt-9031"
+    target: "Mulheres e crianças primeiro!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mulheres", ref: "pt-0090" }, { word: "e", ref: "pt-0005" }, { word: "crianças", ref: "pt-0086" }, { word: "primeiro", ref: "pt-0183" }]
+  - id: "pt-9032"
+    target: "Nossa avó tem muitos cães."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nossa", ref: "pt-0065" }, { word: "avó", ref: "pt-0078" }, { word: "tem", ref: "pt-0123" }, { word: "muitos", ref: "pt-0211" }, { word: "cães", ref: "pt-0643" }]
+  - id: "pt-9033"
+    target: "Meu pai e meu tio são irmãos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }, { word: "e", ref: "pt-0005" }, { word: "tio", ref: "pt-0079" }, { word: "são", base: "ser" }, { word: "irmãos", ref: "pt-0072" }]
+  - id: "pt-9034"
+    target: "Sua mãe é minha parente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sua", ref: "pt-0048" }, { word: "mãe", ref: "pt-0071" }, { word: "é", base: "ser" }, { word: "minha", ref: "pt-0049" }, { word: "parente", ref: "pt-0085" }]
+  - id: "pt-9035"
+    target: "Minha irmã tem três filhas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "irmã", ref: "pt-0073" }, { word: "tem", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "filhas", ref: "pt-0075" }]

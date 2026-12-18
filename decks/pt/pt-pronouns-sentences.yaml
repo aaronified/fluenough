@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-pronouns-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1268578, #1564635, #1707649, #2182291, #4809199, #5512827, #6151287, #7657837, #7854394, #8501950, #10610002, #13711251; English sentence ids #11619479, #1561902, #619823, #2182295, #4776458, #2549480, #6151067, #3200938, #10197852, #3151281, #7476770, #13711252"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9012"
+    target: "Eu te darei esse dinheiro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "darei", ref: "pt-0133" }, { word: "esse", ref: "pt-0057" }, { word: "dinheiro", ref: "pt-0436" }]
+  - id: "pt-9013"
+    target: "Este é meu e esse é seu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "é", base: "ser" }, { word: "meu", ref: "pt-0049" }, { word: "e", ref: "pt-0005" }, { word: "esse", ref: "pt-0057" }, { word: "seu", ref: "pt-0048" }]
+  - id: "pt-9014"
+    target: "Eles pareciam estar observando algo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "pareciam", ref: "pt-0142" }, { word: "estar", ref: "pt-0122" }, { word: "observando", ref: "pt-3153" }, { word: "algo", ref: "pt-0063" }]
+  - id: "pt-9015"
+    target: "Meu amigo esteve aqui esta semana."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "amigo", ref: "pt-0089" }, { word: "esteve", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "esta", ref: "pt-0053" }, { word: "semana", ref: "pt-0284" }]
+  - id: "pt-9016"
+    target: "Meu pai me deu muito dinheiro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }, { word: "me", ref: "pt-0047" }, { word: "deu", ref: "pt-0133" }, { word: "muito", ref: "pt-0211" }, { word: "dinheiro", ref: "pt-0436" }]
+  - id: "pt-9017"
+    target: "Elas mentiram para mim."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Elas", ref: "pt-0062" }, { word: "mentiram", ref: "pt-2930" }, { word: "para", base: "para" }, { word: "mim", ref: "pt-0060" }]
+  - id: "pt-9018"
+    target: "Alguém está em nossa garagem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Alguém", ref: "pt-0064" }, { word: "está", ref: "pt-0122" }, { word: "em", base: "em" }, { word: "nossa", ref: "pt-0065" }, { word: "garagem", ref: "pt-2972" }]
+  - id: "pt-9019"
+    target: "Nós temos algo para te contar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "algo", ref: "pt-0063" }, { word: "para", base: "para" }, { word: "te", ref: "pt-0056" }, { word: "contar", ref: "pt-0309" }]
+  - id: "pt-9020"
+    target: "Nós queremos te ajudar agora."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "queremos", ref: "pt-0128" }, { word: "te", ref: "pt-0056" }, { word: "ajudar", ref: "pt-0150" }, { word: "agora", ref: "pt-0164" }]
+  - id: "pt-9021"
+    target: "Elas não me deram escolha."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Elas", ref: "pt-0062" }, { word: "não", ref: "pt-0002" }, { word: "me", ref: "pt-0047" }, { word: "deram", ref: "pt-0133" }, { word: "escolha", ref: "pt-2203" }]
+  - id: "pt-9022"
+    target: "Eles me deram suas chaves."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "me", ref: "pt-0047" }, { word: "deram", ref: "pt-0133" }, { word: "suas", ref: "pt-0048" }, { word: "chaves", ref: "pt-0539" }]
+  - id: "pt-9023"
+    target: "E aqueles homens ali?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "E", ref: "pt-0005" }, { word: "aqueles", ref: "pt-0058" }, { word: "homens", ref: "pt-0091" }, { word: "ali", ref: "pt-0195" }]

@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-workplace-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #868870, #902449, #1143894, #1292711, #2029859, #4931868, #5236949, #5629257, #8769633, #11564237, #12658440, #12142758; English sentence ids #633597, #680234, #253381, #61821, #2755049, #4931716, #5195248, #4401069, #6273965, #11564236, #10684127, #9862247"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9513"
+    target: "Planejaram suas primeiras férias."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Planejaram", ref: "pt-1916" }, { word: "suas", ref: "pt-0048" }, { word: "primeiras", base: "primeiro" }, { word: "férias", ref: "pt-1883" }]
+  - id: "pt-9514"
+    target: "Eles aprovaram seu projeto?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "aprovaram", ref: "pt-1384" }, { word: "seu", ref: "pt-0048" }, { word: "projeto", ref: "pt-1880" }]
+  - id: "pt-9515"
+    target: "Eu comprei esta impressora ontem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "comprei", ref: "pt-0143" }, { word: "esta", ref: "pt-0053" }, { word: "impressora", ref: "pt-1874" }, { word: "ontem", ref: "pt-0176" }]
+  - id: "pt-9516"
+    target: "Você poderia assinar aqui?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "poderia", ref: "pt-0126" }, { word: "assinar", ref: "pt-1918" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9517"
+    target: "Onde está seu crachá?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "está", ref: "pt-0122" }, { word: "seu", ref: "pt-0048" }, { word: "crachá", ref: "pt-1908" }]
+  - id: "pt-9518"
+    target: "Nosso chefe aprovou nosso plano."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nosso", ref: "pt-0065" }, { word: "chefe", ref: "pt-1887" }, { word: "aprovou", ref: "pt-1384" }, { word: "plano", ref: "pt-1655" }]
+  - id: "pt-9519"
+    target: "Você pode imprimir este documento para mim?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "imprimir", ref: "pt-1920" }, { word: "este", ref: "pt-0053" }, { word: "documento", ref: "pt-1876" }, { word: "para", base: "para" }, { word: "mim", ref: "pt-0060" }]
+  - id: "pt-9520"
+    target: "Eu tenho dois empregos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "dois", ref: "pt-0096" }, { word: "empregos", ref: "pt-1867" }]
+  - id: "pt-9522"
+    target: "Eu escrevi este relatório."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "escrevi", ref: "pt-0157" }, { word: "este", ref: "pt-0053" }, { word: "relatório", ref: "pt-1877" }]
+  - id: "pt-9523"
+    target: "Devemos reduzir nossas despesas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Devemos", ref: "pt-0132" }, { word: "reduzir", ref: "pt-3170" }, { word: "nossas", ref: "pt-0065" }, { word: "despesas", ref: "pt-1907" }]
+  - id: "pt-9524"
+    target: "Você deve escolher este fornecedor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "escolher", ref: "pt-1181" }, { word: "este", ref: "pt-0053" }, { word: "fornecedor", ref: "pt-1891" }]
+  - id: "pt-9820"
+    target: "Meu tio me contratou."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "tio", ref: "pt-0079" }, { word: "me", ref: "pt-0047" }, { word: "contratou", ref: "pt-1911" }]
