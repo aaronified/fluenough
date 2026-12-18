@@ -215,14 +215,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
-  - id: "ms-3338"
-    target: "bahtera"
-    ipa: "ˈbahtərə"
-    pos: "noun"
-    tags: ["unreviewed"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
   - id: "ms-3339"
     target: "nakhoda"
     pos: "noun"
@@ -698,7 +690,7 @@ cards:
       - { id: "n1", kind: "note" }
     bases:
       - { word: "lesen", ref: "ms-1490" }
-      - { word: "memandu", ref: "ms-4467" }
+      - { word: "memandu", base: "memandu" }
   - id: "ms-3398"
     target: "bahu jalan"
     ipa: "ˌbahu ˈd͡ʒalan"
