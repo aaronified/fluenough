@@ -79,3 +79,21 @@ Gaps and reasons:
 - Situations: no `traffic` or `bank` sheet (no sourced phrases; a bank word list is inside `post`); phrases are the phrasebook's, since the course has few whole phrases.
 
 Review rows are in `docs/review-queue/vi.md`.
+
+## Completion pass 2026-12-17: result (architect)
+
+B1Progress (the app's own measure, computed from `decks/index.json` of decks-live, 83 path units, A1 mark unit 32, A2 56, B1 82):
+
+| Measure | Before | After |
+|---|---|---|
+| Stage | Beta | Complete (every unit to B1 written) |
+| Planned words to B1 | 3,235 | 3,235 |
+| Written words (each unit capped at plan) | 1,103 (34.1 percent) | 3,216 (99.4 percent) |
+| Grammar topics written | 0 of 14 | 14 of 14 |
+| Culture cards | 0 of 72 | 71 of 72 once #2244 merges (the 72nd, vi-12026, was dropped: its English is a published translation) |
+| Units short of plan | 46 | 4 (chores 37/46, services 47/51, environment 51/56, festivals 40/41) |
+| Situations | none | `vi-situations` (12 sheets) |
+
+PRs (all squash-merged to decks-live after one Sonnet review and green CI): #2242 A2 words (21 decks), #2243 B1 words (22 decks plus 3 top-ups), #2246 grammar (14 topics, 12 sentence decks), #2250 and #2252 Tatoeba sentence decks (33 plus 12), #2251 situations. #2244 (culture 71 cards, proverbs 55, creators) is the last open PR; it waits on #2248 (13 ids added to `MEANING_ALL_REQUIRED` on main, for culture meanings that are Wiktionary's translation of a multi-sentence quotation).
+
+Gaps and reasons: see the sections of this page for words, culture, grammar, sentences and situations. In short: the four short units ran out of clean everyday Wiktionary lemmas; only about 800 of 22,190 Tatoeba vie-eng pairs map to course cards with fitting senses; passive and negation grammar decks are thin because Wiktionary lists few markers; no Wiktionary appendix exists for Vietnamese pronouns or classifiers; culture stops at authors who died before 1955 with Wiktionary-given translations. Nothing is checked by a Vietnamese speaker. Known A1 follow-up: the Hà Nội IPA of tôi, một, không, bạn, xin, ơn, tốt, lỗi, vâng, và, hoặc, nước, tạm, biệt on the first-words and phrasebook cards differs from the current Wiktionary entry (needs its own fix PR).
