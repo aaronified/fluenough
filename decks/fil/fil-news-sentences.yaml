@@ -1,0 +1,182 @@
+# Sources read: 26 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-news-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+theme: "news"
+tags: ["unreviewed"]
+cards:
+  - id: "fil-15020"
+    target: "Nagtatrabaho ako para sa isang pahayagan."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagtatrabaho", ref: "fil-0167" }, { word: "ako", ref: "fil-0003" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "isang", ref: "fil-0009" }, { word: "pahayagan", ref: "fil-2121" }]
+  - id: "fil-15021"
+    target: "Nagtatrabaho ang mamamahayag para sa pahayagan."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagtatrabaho", ref: "fil-0167" }, { word: "ang", base: "ang" }, { word: "mamamahayag", ref: "fil-2144" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "pahayagan", ref: "fil-2121" }]
+  - id: "fil-15022"
+    target: "Nagsimula siyang manligaw sa akin."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagsimula", ref: "fil-0355" }, { word: "siyang", ref: "fil-0050" }, { word: "manligaw", ref: "fil-2138" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }]
+  - id: "fil-15023"
+    target: "Marami akong isinulat sa talaarawan ko kahapon."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Marami", ref: "fil-0230" }, { word: "akong", ref: "fil-0003" }, { word: "isinulat", ref: "fil-1472" }, { word: "sa", base: "sa" }, { word: "talaarawan", ref: "fil-2124" }, { word: "ko", ref: "fil-0052" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-15024"
+    target: "Mali halos lahat ng mga hula niya."
+    ipa: "maˈliʔ ˈhalos laˈhat naŋ maˈŋa ˈhulaʔ niˈja"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mali", ref: "fil-0304" }, { word: "halos", ref: "fil-0223" }, { word: "lahat", ref: "fil-0232" }, { word: "ng", base: "ng" }, { word: "mga", ref: "fil-0073" }, { word: "hula", ref: "fil-2131" }, { word: "niya", ref: "fil-0054" }]
+  - id: "fil-15025"
+    target: "Nakikinig ka ba sa balita?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nakikinig", ref: "fil-0162" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "sa", base: "sa" }, { word: "balita", ref: "fil-2116" }]
+  - id: "fil-15026"
+    target: "Nagwewelga ang mga manggagawa."
+    ipa: "naɡweˈwelɡa ʔaŋ maˈŋa maŋɡaˈɡawaʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagwewelga", ref: "fil-2134" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "manggagawa", ref: "fil-0379" }]
+  - id: "fil-15027"
+    target: "Nagwelga ang mga manggagawa."
+    ipa: "naɡˈwelɡa ʔaŋ maˈŋa maŋɡaˈɡawaʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagwelga", ref: "fil-2134" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "manggagawa", ref: "fil-0379" }]
+  - id: "fil-15028"
+    target: "Nasaan ang aking talaarawan?"
+    ipa: "ˌnasaˈʔan ʔaŋ ˈʔakinŋ taˌlaʔaɾaˈwan"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nasaan", ref: "fil-0042" }, { word: "ang", base: "ang" }, { word: "aking", ref: "fil-0062" }, { word: "talaarawan", ref: "fil-2124" }]
+  - id: "fil-15029"
+    target: "May isinulat ka ba sa talaarawan mo kahapon?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "isinulat", ref: "fil-1472" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "sa", base: "sa" }, { word: "talaarawan", ref: "fil-2124" }, { word: "mo", ref: "fil-0053" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-15030"
+    target: "May isinulat ba kayo sa talaarawan ninyo kahapon?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "isinulat", ref: "fil-1472" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "sa", base: "sa" }, { word: "talaarawan", ref: "fil-2124" }, { word: "ninyo", ref: "fil-0070" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-15031"
+    target: "Umoo na po siya."
+    ipa: "ʔuˈmoʔo na ˈpoʔ siˈja"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Umoo", ref: "fil-2169" }, { word: "na", ref: "fil-0196" }, { word: "po", ref: "fil-0045" }, { word: "siya", ref: "fil-0050" }]
+  - id: "fil-15032"
+    target: "Mali po halos lahat ng mga hula niya."
+    ipa: "maˈliʔ ˈpoʔ ˈhalos laˈhat naŋ maˈŋa ˈhulaʔ niˈja"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mali", ref: "fil-0304" }, { word: "po", ref: "fil-0045" }, { word: "halos", ref: "fil-0223" }, { word: "lahat", ref: "fil-0232" }, { word: "ng", base: "ng" }, { word: "mga", ref: "fil-0073" }, { word: "hula", ref: "fil-2131" }, { word: "niya", ref: "fil-0054" }]
+  - id: "fil-15033"
+    target: "May isinasagawa pong imbestigasyon."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "isinasagawa", ref: "fil-1498" }, { word: "pong", ref: "fil-0045" }, { word: "imbestigasyon", ref: "fil-2123" }]
+  - id: "fil-15034"
+    target: "Nakikinig ka sa balita?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nakikinig", ref: "fil-0162" }, { word: "ka", ref: "fil-0051" }, { word: "sa", base: "sa" }, { word: "balita", ref: "fil-2116" }]
+  - id: "fil-15035"
+    target: "Ako ay mamamahayag."
+    ipa: "ˈa.ko ʔaj ˌmamamahaˈjaɡ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ako", ref: "fil-0003" }, { word: "ay", base: "ay" }, { word: "mamamahayag", ref: "fil-2144" }]
+  - id: "fil-15036"
+    target: "May sira ba?"
+    ipa: "maj ˈsiɾaʔ ba"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "sira", ref: "fil-2120" }, { word: "ba", ref: "fil-0044" }]
+  - id: "fil-15037"
+    target: "Mapang-abuso siya."
+    ipa: "ˈmapaŋ ʔaˈbuso siˈja"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mapang", ref: "fil-0504" }, { word: "abuso", ref: "fil-2152" }, { word: "siya", ref: "fil-0050" }]
+  - id: "fil-15038"
+    target: "May isinulat po ba kayo sa talaarawan ninyo kahapon?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "isinulat", ref: "fil-1472" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "sa", base: "sa" }, { word: "talaarawan", ref: "fil-2124" }, { word: "ninyo", ref: "fil-0070" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-15039"
+    target: "Wala akong talaarawan."
+    ipa: "waˈlaʔ ˈa.koŋ taˌlaʔaɾaˈwan"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "talaarawan", ref: "fil-2124" }]
+  - id: "fil-15040"
+    target: "Sira ang kalan."
+    ipa: "ˈsiɾaʔ ʔaŋ kaˈlan"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sira", ref: "fil-2120" }, { word: "ang", base: "ang" }, { word: "kalan", ref: "fil-1208" }]
+  - id: "fil-15041"
+    target: "Sabi sa balita, kinain daw siya ng mga pating."
+    ipa: "ˈsabi sa baˈlitaʔ kiˈnaʔin daw siˈja naŋ maˈŋa paˈtiŋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabi", base: "Sabi" }, { word: "sa", base: "sa" }, { word: "balita", ref: "fil-2116" }, { word: "kinain", ref: "fil-0411" }, { word: "daw", ref: "fil-0217" }, { word: "siya", ref: "fil-0050" }, { word: "ng", base: "ng" }, { word: "mga", ref: "fil-0073" }, { word: "pating", ref: "fil-0722" }]
+  - id: "fil-15042"
+    target: "Umoo na siya."
+    ipa: "ʔuˈmoʔo na siˈja"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Umoo", ref: "fil-2169" }, { word: "na", ref: "fil-0196" }, { word: "siya", ref: "fil-0050" }]
+  - id: "fil-15043"
+    target: "May isinasagawang imbestigasyon."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "isinasagawang", ref: "fil-1498" }, { word: "imbestigasyon", ref: "fil-2123" }]
+  - id: "fil-15044"
+    target: "May balita ako."
+    ipa: "maj baˈlitaʔ ˈa.ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "balita", ref: "fil-2116" }, { word: "ako", ref: "fil-0003" }]
+  - id: "fil-15045"
+    target: "Sabi sa balita, kinain daw po siya ng mga pating."
+    ipa: "ˈsabi sa baˈlitaʔ kiˈnaʔin daw ˈpoʔ siˈja naŋ maˈŋa paˈtiŋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabi", base: "Sabi" }, { word: "sa", base: "sa" }, { word: "balita", ref: "fil-2116" }, { word: "kinain", ref: "fil-0411" }, { word: "daw", ref: "fil-0217" }, { word: "po", ref: "fil-0045" }, { word: "siya", ref: "fil-0050" }, { word: "ng", base: "ng" }, { word: "mga", ref: "fil-0073" }, { word: "pating", ref: "fil-0722" }]

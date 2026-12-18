@@ -1,0 +1,46 @@
+# Sources read: 5 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-questions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+theme: "questions"
+tags: ["unreviewed"]
+cards:
+  - id: "fil-14005"
+    target: "Sino ang wala?"
+    ipa: "ˈsino ʔaŋ waˈlaʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sino", ref: "fil-0033" }, { word: "ang", base: "ang" }, { word: "wala", ref: "fil-0047" }]
+  - id: "fil-14006"
+    target: "Sinong may sabi?"
+    ipa: "ˈsinoŋ maj ˈsabi"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sinong", ref: "fil-0033" }, { word: "may", ref: "fil-0049" }, { word: "sabi", base: "sabi" }]
+  - id: "fil-14007"
+    target: "Tubig nga po."
+    ipa: "ˈtu.big ˈŋaʔ ˈpoʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tubig", ref: "fil-0010" }, { word: "nga", base: "nga" }, { word: "po", ref: "fil-0045" }]
+  - id: "fil-14008"
+    target: "Walang-wala ako."
+    ipa: "waˈlaʔŋ waˈlaʔ ˈa.ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Walang", ref: "fil-0047" }, { word: "wala", ref: "fil-0047" }, { word: "ako", ref: "fil-0003" }]
+  - id: "fil-14009"
+    target: "Kailan po ba?"
+    ipa: "kaʔiˈlan ˈpoʔ ba"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kailan", ref: "fil-0035" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }]

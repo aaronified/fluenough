@@ -1,0 +1,57 @@
+# Sources read: 7 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-daily-life-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+theme: "daily-life"
+tags: ["unreviewed"]
+cards:
+  - id: "fil-14552"
+    target: "Kagabi, nakinig ako sa radyo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kagabi", ref: "fil-1000" }, { word: "nakinig", ref: "fil-0162" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "radyo", ref: "fil-0624" }]
+  - id: "fil-14553"
+    target: "Siya ay nagsasalita habang tulog."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Siya", ref: "fil-0050" }, { word: "ay", base: "ay" }, { word: "nagsasalita", ref: "fil-0161" }, { word: "habang", ref: "fil-0228" }, { word: "tulog", ref: "fil-1004" }]
+  - id: "fil-14554"
+    target: "Tulog ba siya?"
+    ipa: "ˈtuloɡ ba siˈja"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tulog", ref: "fil-1004" }, { word: "ba", ref: "fil-0044" }, { word: "siya", ref: "fil-0050" }]
+  - id: "fil-14555"
+    target: "Dumating ako kagabi."
+    ipa: "dumaˈtiŋ ˈa.ko kaɡaˈbi"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dumating", ref: "fil-0157" }, { word: "ako", ref: "fil-0003" }, { word: "kagabi", ref: "fil-1000" }]
+  - id: "fil-14556"
+    target: "Magdamag akong magtatrabaho."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Magdamag", ref: "fil-1003" }, { word: "akong", ref: "fil-0003" }, { word: "magtatrabaho", ref: "fil-0167" }]
+  - id: "fil-14557"
+    target: "Magdamag kaming sumayaw."
+    ipa: "maɡdaˈmaɡ kaˈmiŋ sumaˈjaw"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Magdamag", ref: "fil-1003" }, { word: "kaming", ref: "fil-0055" }, { word: "sumayaw", ref: "fil-0180" }]
+  - id: "fil-14558"
+    target: "Pangarap ko ito."
+    ipa: "paˈŋaɾap ko ʔiˈto"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pangarap", ref: "fil-1001" }, { word: "ko", ref: "fil-0052" }, { word: "ito", ref: "fil-0059" }]

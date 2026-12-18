@@ -1,0 +1,73 @@
+# Sources read: 9 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-travel-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+theme: "travel"
+tags: ["unreviewed"]
+cards:
+  - id: "fil-15076"
+    target: "Wala iyan sa iskedyul ko."
+    ipa: "waˈlaʔ ʔiˈjan sa ʔisˈkedjul ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "iyan", ref: "fil-0060" }, { word: "sa", base: "sa" }, { word: "iskedyul", ref: "fil-2228" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-15077"
+    target: "Wala iyon sa iskedyul ko."
+    ipa: "waˈlaʔ ʔiˈjon sa ʔisˈkedjul ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "iyon", ref: "fil-0061" }, { word: "sa", base: "sa" }, { word: "iskedyul", ref: "fil-2228" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-15078"
+    target: "Natulog kami sa tolda."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Natulog", ref: "fil-0152" }, { word: "kami", ref: "fil-0055" }, { word: "sa", base: "sa" }, { word: "tolda", ref: "fil-2243" }]
+  - id: "fil-15079"
+    target: "Ano ang iyong destinasyon?"
+    ipa: "ʔaˈno ʔaŋ ʔiˈjoŋ destinasˈjon"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ano", ref: "fil-0032" }, { word: "ang", base: "ang" }, { word: "iyong", ref: "fil-0063" }, { word: "destinasyon", ref: "fil-2241" }]
+  - id: "fil-15080"
+    target: "Walang gagabay sa amin."
+    ipa: "waˈlaʔŋ ˌɡaɡaˈbaj sa ˈʔamin"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Walang", ref: "fil-0047" }, { word: "gagabay", ref: "fil-2237" }, { word: "sa", base: "sa" }, { word: "amin", ref: "fil-0064" }]
+  - id: "fil-15081"
+    target: "Walang gagabay sa atin."
+    ipa: "waˈlaʔŋ ˌɡaɡaˈbaj sa ˈʔatin"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Walang", ref: "fil-0047" }, { word: "gagabay", ref: "fil-2237" }, { word: "sa", base: "sa" }, { word: "atin", ref: "fil-0065" }]
+  - id: "fil-15082"
+    target: "Walang gumagabay sa atin."
+    ipa: "waˈlaʔŋ ɡuˌmaɡaˈbaj sa ˈʔatin"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Walang", ref: "fil-0047" }, { word: "gumagabay", ref: "fil-2237" }, { word: "sa", base: "sa" }, { word: "atin", ref: "fil-0065" }]
+  - id: "fil-15083"
+    target: "Walang gumagabay sa amin."
+    ipa: "waˈlaʔŋ ɡuˌmaɡaˈbaj sa ˈʔamin"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Walang", ref: "fil-0047" }, { word: "gumagabay", ref: "fil-2237" }, { word: "sa", base: "sa" }, { word: "amin", ref: "fil-0064" }]
+  - id: "fil-15084"
+    target: "Magkano ang palitan?"
+    ipa: "maɡˈkano ʔaŋ paliˈtan"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "ang", base: "ang" }, { word: "palitan", ref: "fil-2226" }]

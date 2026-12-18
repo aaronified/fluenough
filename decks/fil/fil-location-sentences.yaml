@@ -1,0 +1,83 @@
+# Sources read: 11 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-location-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+theme: "location"
+tags: ["unreviewed"]
+cards:
+  - id: "fil-14231"
+    target: "Doon ka na lang sa likod umupo."
+    ipa: "doˈʔon ka na ˈlaŋ sa liˈkod ʔumuˈpoʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Doon", ref: "fil-0209" }, { word: "ka", ref: "fil-0051" }, { word: "na", ref: "fil-0196" }, { word: "lang", ref: "fil-0198" }, { word: "sa", base: "sa" }, { word: "likod", ref: "fil-0330" }, { word: "umupo", ref: "fil-0159" }]
+  - id: "fil-14232"
+    target: "Doon ako sa likod uupo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Doon", ref: "fil-0209" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "likod", ref: "fil-0330" }, { word: "uupo", ref: "fil-0159" }]
+  - id: "fil-14233"
+    target: "Nakikita mo ba ang gilid?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nakikita", ref: "fil-0164" }, { word: "mo", ref: "fil-0053" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "gilid", ref: "fil-0331" }]
+  - id: "fil-14234"
+    target: "Papasok po ako sa loob."
+    ipa: "paˈpasok ˈpoʔ ˈa.ko sa loˈʔob"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Papasok", ref: "fil-0186" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "loob", ref: "fil-0327" }]
+  - id: "fil-14235"
+    target: "Siya ay nagtatrabaho sa labas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Siya", ref: "fil-0050" }, { word: "ay", base: "ay" }, { word: "nagtatrabaho", ref: "fil-0167" }, { word: "sa", base: "sa" }, { word: "labas", ref: "fil-0328" }]
+  - id: "fil-14236"
+    target: "Talagang madilim sa labas."
+    ipa: "talaˈɡaŋ madiˈlim sa laˈbas"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Talagang", ref: "fil-0200" }, { word: "madilim", ref: "fil-0302" }, { word: "sa", base: "sa" }, { word: "labas", ref: "fil-0328" }]
+  - id: "fil-14237"
+    target: "Sa likod kami umupo."
+    ipa: "sa liˈkod kaˈmi ʔumuˈpoʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sa", base: "Sa" }, { word: "likod", ref: "fil-0330" }, { word: "kami", ref: "fil-0055" }, { word: "umupo", ref: "fil-0159" }]
+  - id: "fil-14238"
+    target: "Sa kanan ka lang!"
+    ipa: "sa ˈkanan ka ˈlaŋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sa", base: "Sa" }, { word: "kanan", ref: "fil-0333" }, { word: "ka", ref: "fil-0051" }, { word: "lang", ref: "fil-0198" }]
+  - id: "fil-14239"
+    target: "Nakikita ko ang gilid."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nakikita", ref: "fil-0164" }, { word: "ko", ref: "fil-0052" }, { word: "ang", base: "ang" }, { word: "gilid", ref: "fil-0331" }]
+  - id: "fil-14240"
+    target: "Papasok ako sa loob."
+    ipa: "paˈpasok ˈa.ko sa loˈʔob"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Papasok", ref: "fil-0186" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "loob", ref: "fil-0327" }]
+  - id: "fil-14241"
+    target: "Sa labas siya nagtatrabaho."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sa", base: "Sa" }, { word: "labas", ref: "fil-0328" }, { word: "siya", ref: "fil-0050" }, { word: "nagtatrabaho", ref: "fil-0167" }]

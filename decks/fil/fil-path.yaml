@@ -28,7 +28,7 @@ description: "Filipino: the planned path to B1. Written so far: the phrasebook, 
 genders: []
 alphabet: []
 units:
-  - decks: ["fil-phrasebook", "fil-first-words", "*"]
+  - decks: ["fil-phrasebook", "fil-first-words", "fil-phrasebook-sentences", "*"]
     words: 10
   - decks: ["fil-grammar-sound-differences"]
     words: 0
@@ -37,61 +37,61 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Filipino showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Filipino showing sound differences" } }
-  - decks: ["fil-questions", "*"]
+  - decks: ["fil-questions", "fil-questions-sentences", "*"]
     words: 18
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Filipino on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Filipino on the theme yes, no and questions" } }
-  - decks: ["fil-pronouns", "*"]
+  - decks: ["fil-pronouns", "fil-pronouns-sentences", "*"]
     words: 38
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Filipino on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Filipino on the theme pronouns and people words" } }
-  - decks: ["fil-family", "*"]
+  - decks: ["fil-family", "fil-family-sentences", "*"]
     words: 30
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Filipino on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Filipino on the theme family" } }
-  - decks: ["fil-numbers-1-20", "*"]
+  - decks: ["fil-numbers-1-20", "fil-numbers-1-20-sentences", "*"]
     words: 23
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Filipino on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Filipino on the theme numbers 1 to 20" } }
-  - decks: ["fil-about-me", "*"]
+  - decks: ["fil-about-me", "fil-about-me-sentences", "*"]
     words: 9
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Filipino on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Filipino on the theme talking about yourself" } }
-  - decks: ["fil-everyday-verbs", "*"]
+  - decks: ["fil-everyday-verbs", "fil-everyday-verbs-sentences", "*"]
     words: 38
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Filipino on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Filipino on the theme everyday verbs" } }
-  - decks: ["fil-adverbs", "*"]
+  - decks: ["fil-adverbs", "fil-adverbs-sentences", "*"]
     words: 42
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Filipino on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Filipino on the theme adverbs" } }
-  - decks: ["fil-quantities", "*"]
+  - decks: ["fil-quantities", "fil-quantities-sentences", "*"]
     words: 17
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Filipino on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Filipino on the theme quantities" } }
-  - decks: ["fil-describing", "*"]
+  - decks: ["fil-describing", "fil-describing-sentences", "*"]
     words: 59
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Filipino on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Filipino on the theme describing things and feelings" } }
-  - decks: ["fil-time", "*"]
+  - decks: ["fil-time", "fil-time-sentences", "*"]
     words: 18
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Filipino on the theme time" } }
@@ -104,19 +104,19 @@ units:
       - { id: "grammar-markers-heard", text: { "en": "A short spoken passage in Filipino showing ang ng sa markers" } }
     reading_passages:
       - { id: "grammar-markers-text", text: { "en": "A short written text in Filipino showing ang ng sa markers" } }
-  - decks: ["fil-location", "*"]
+  - decks: ["fil-location", "fil-location-sentences", "*"]
     words: 18
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Filipino on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Filipino on the theme location" } }
-  - decks: ["fil-more-verbs", "*"]
+  - decks: ["fil-more-verbs", "fil-more-verbs-sentences", "*"]
     words: 35
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Filipino on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Filipino on the theme more verbs" } }
-  - decks: ["fil-work", "*"]
+  - decks: ["fil-work", "fil-work-sentences", "*"]
     words: 20
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Filipino on the theme work" } }
@@ -128,7 +128,7 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Filipino on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Filipino on the theme tens and big numbers" } }
-  - decks: ["fil-food", "*"]
+  - decks: ["fil-food", "fil-food-sentences", "*"]
     words: 69
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Filipino on the theme food" } }
@@ -141,31 +141,31 @@ units:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Filipino showing word order" } }
     reading_passages:
       - { id: "grammar-word-order-text", text: { "en": "A short written text in Filipino showing word order" } }
-  - decks: ["fil-groceries", "*"]
+  - decks: ["fil-groceries", "fil-groceries-sentences", "*"]
     words: 12
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Filipino on the theme groceries" } }
     reading_passages:
       - { id: "groceries-text", text: { "en": "A short written text in Filipino on the theme groceries" } }
-  - decks: ["fil-market", "*"]
+  - decks: ["fil-market", "fil-market-sentences", "*"]
     words: 10
     listening_passages:
       - { id: "market-heard", text: { "en": "A short spoken passage in Filipino on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Filipino on the theme market" } }
-  - decks: ["fil-directions", "*"]
+  - decks: ["fil-directions", "fil-directions-sentences", "*"]
     words: 12
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Filipino on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Filipino on the theme directions" } }
-  - decks: ["fil-transport", "*"]
+  - decks: ["fil-transport", "fil-transport-sentences", "*"]
     words: 16
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Filipino on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Filipino on the theme transport" } }
-  - decks: ["fil-body", "*"]
+  - decks: ["fil-body", "fil-body-sentences", "*"]
     words: 34
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Filipino on the theme body" } }
@@ -178,56 +178,56 @@ units:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Filipino showing negation" } }
     reading_passages:
       - { id: "grammar-negation-text", text: { "en": "A short written text in Filipino showing negation" } }
-  - decks: ["fil-places", "*"]
+  - decks: ["fil-places", "fil-places-sentences", "*"]
     words: 35
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Filipino on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Filipino on the theme places" } }
-  - decks: ["fil-things", "*"]
+  - decks: ["fil-things", "fil-things-sentences", "*"]
     words: 45
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Filipino on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Filipino on the theme things" } }
-  - decks: ["fil-home", "*"]
+  - decks: ["fil-home", "fil-home-sentences", "*"]
     words: 16
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Filipino on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Filipino on the theme home" } }
-  - decks: ["fil-clothes", "*"]
+  - decks: ["fil-clothes", "fil-clothes-sentences", "*"]
     words: 26
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Filipino on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Filipino on the theme clothes" } }
-  - decks: ["fil-animals", "*"]
+  - decks: ["fil-animals", "fil-animals-sentences", "*"]
     words: 38
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Filipino on the theme animals" } }
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Filipino on the theme animals" } }
     milestone: "A1"
-  - decks: ["fil-daily-life", "*"]
+  - decks: ["fil-daily-life", "fil-daily-life-sentences", "*"]
     words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Filipino on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Filipino on the theme a day" } }
-  - decks: ["fil-weather", "*"]
+  - decks: ["fil-weather", "fil-weather-sentences", "*"]
     words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Filipino on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Filipino on the theme weather" } }
-  - decks: ["fil-calendar", "*"]
+  - decks: ["fil-calendar", "fil-calendar-sentences", "*"]
     words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Filipino on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Filipino on the theme calendar" } }
-  - decks: ["fil-festivals", "*"]
+  - decks: ["fil-festivals", "fil-festivals-sentences", "*"]
     words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Filipino on the theme festivals" } }
@@ -240,19 +240,19 @@ units:
       - { id: "grammar-focus-heard", text: { "en": "A short spoken passage in Filipino showing focus system" } }
     reading_passages:
       - { id: "grammar-focus-text", text: { "en": "A short written text in Filipino showing focus system" } }
-  - decks: ["fil-shopping", "*"]
+  - decks: ["fil-shopping", "fil-shopping-sentences", "*"]
     words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Filipino on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Filipino on the theme shopping" } }
-  - decks: ["fil-illness", "*"]
+  - decks: ["fil-illness", "fil-illness-sentences", "*"]
     words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Filipino on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Filipino on the theme illness" } }
-  - decks: ["fil-eating-out", "*"]
+  - decks: ["fil-eating-out", "fil-eating-out-sentences", "*"]
     words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Filipino on the theme eating out" } }
@@ -265,19 +265,19 @@ units:
       - { id: "grammar-aspect-affixes-heard", text: { "en": "A short spoken passage in Filipino showing aspect affixes" } }
     reading_passages:
       - { id: "grammar-aspect-affixes-text", text: { "en": "A short written text in Filipino showing aspect affixes" } }
-  - decks: ["fil-cooking", "*"]
+  - decks: ["fil-cooking", "fil-cooking-sentences", "*"]
     words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Filipino on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Filipino on the theme cooking" } }
-  - decks: ["fil-help", "*"]
+  - decks: ["fil-help", "fil-help-sentences", "*"]
     words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Filipino on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Filipino on the theme help" } }
-  - decks: ["fil-school", "*"]
+  - decks: ["fil-school", "fil-school-sentences", "*"]
     words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Filipino on the theme school" } }
@@ -290,25 +290,25 @@ units:
       - { id: "grammar-linkers-heard", text: { "en": "A short spoken passage in Filipino showing linkers" } }
     reading_passages:
       - { id: "grammar-linkers-text", text: { "en": "A short written text in Filipino showing linkers" } }
-  - decks: ["fil-hobbies", "*"]
+  - decks: ["fil-hobbies", "fil-hobbies-sentences", "*"]
     words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Filipino on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Filipino on the theme hobbies" } }
-  - decks: ["fil-chores", "*"]
+  - decks: ["fil-chores", "fil-chores-sentences", "*"]
     words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Filipino on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Filipino on the theme chores" } }
-  - decks: ["fil-appearance", "*"]
+  - decks: ["fil-appearance", "fil-appearance-sentences", "*"]
     words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Filipino on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Filipino on the theme appearance" } }
-  - decks: ["fil-verbs-3", "*"]
+  - decks: ["fil-verbs-3", "fil-verbs-3-sentences", "*"]
     words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Filipino on the theme more daily actions" } }
@@ -321,19 +321,19 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Filipino showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Filipino showing imperative" } }
-  - decks: ["fil-phone", "*"]
+  - decks: ["fil-phone", "fil-phone-sentences", "*"]
     words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Filipino on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Filipino on the theme phone" } }
-  - decks: ["fil-journey", "*"]
+  - decks: ["fil-journey", "fil-journey-sentences", "*"]
     words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Filipino on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Filipino on the theme journey" } }
-  - decks: ["fil-nature", "*"]
+  - decks: ["fil-nature", "fil-nature-sentences", "*"]
     words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Filipino on the theme nature" } }
@@ -346,56 +346,56 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Filipino showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Filipino showing comparison" } }
-  - decks: ["fil-adjectives-2", "*"]
+  - decks: ["fil-adjectives-2", "fil-adjectives-2-sentences", "*"]
     words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Filipino on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Filipino on the theme describing a room" } }
-  - decks: ["fil-workplace", "*"]
+  - decks: ["fil-workplace", "fil-workplace-sentences", "*"]
     words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Filipino on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Filipino on the theme workplace" } }
-  - decks: ["fil-geography", "*"]
+  - decks: ["fil-geography", "fil-geography-sentences", "*"]
     words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Filipino on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Filipino on the theme geography" } }
     milestone: "A2"
-  - decks: ["fil-health", "*"]
+  - decks: ["fil-health", "fil-health-sentences", "*"]
     words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Filipino on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Filipino on the theme health" } }
-  - decks: ["fil-feelings", "*"]
+  - decks: ["fil-feelings", "fil-feelings-sentences", "*"]
     words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Filipino on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Filipino on the theme feelings" } }
-  - decks: ["fil-news", "*"]
+  - decks: ["fil-news", "fil-news-sentences", "*"]
     words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Filipino on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Filipino on the theme news" } }
-  - decks: ["fil-opinions", "*"]
+  - decks: ["fil-opinions", "fil-opinions-sentences", "*"]
     words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Filipino on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Filipino on the theme opinions" } }
-  - decks: ["fil-travel", "*"]
+  - decks: ["fil-travel", "fil-travel-sentences", "*"]
     words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Filipino on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Filipino on the theme travel" } }
-  - decks: ["fil-services", "*"]
+  - decks: ["fil-services", "fil-services-sentences", "*"]
     words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Filipino on the theme services" } }
@@ -408,31 +408,31 @@ units:
       - { id: "grammar-code-switching-heard", text: { "en": "A short spoken passage in Filipino showing code switching" } }
     reading_passages:
       - { id: "grammar-code-switching-text", text: { "en": "A short written text in Filipino showing code switching" } }
-  - decks: ["fil-government", "*"]
+  - decks: ["fil-government", "fil-government-sentences", "*"]
     words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Filipino on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Filipino on the theme government" } }
-  - decks: ["fil-technology", "*"]
+  - decks: ["fil-technology", "fil-technology-sentences", "*"]
     words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Filipino on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Filipino on the theme technology" } }
-  - decks: ["fil-careers", "*"]
+  - decks: ["fil-careers", "fil-careers-sentences", "*"]
     words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Filipino on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Filipino on the theme careers" } }
-  - decks: ["fil-environment", "*"]
+  - decks: ["fil-environment", "fil-environment-sentences", "*"]
     words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Filipino on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Filipino on the theme environment" } }
-  - decks: ["fil-agriculture", "*"]
+  - decks: ["fil-agriculture", "fil-agriculture-sentences", "*"]
     words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Filipino on the theme agriculture" } }
@@ -445,37 +445,37 @@ units:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Filipino showing subordinate clauses" } }
     reading_passages:
       - { id: "grammar-subordinate-clauses-text", text: { "en": "A short written text in Filipino showing subordinate clauses" } }
-  - decks: ["fil-cinema", "*"]
+  - decks: ["fil-cinema", "fil-cinema-sentences", "*"]
     words: 62
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Filipino on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Filipino on the theme cinema" } }
-  - decks: ["fil-arts", "*"]
+  - decks: ["fil-arts", "fil-arts-sentences", "*"]
     words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Filipino on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Filipino on the theme arts" } }
-  - decks: ["fil-history", "*"]
+  - decks: ["fil-history", "fil-history-sentences", "*"]
     words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Filipino on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Filipino on the theme history" } }
-  - decks: ["fil-weddings", "*"]
+  - decks: ["fil-weddings", "fil-weddings-sentences", "*"]
     words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Filipino on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Filipino on the theme weddings" } }
-  - decks: ["fil-sports", "*"]
+  - decks: ["fil-sports", "fil-sports-sentences", "*"]
     words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Filipino on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Filipino on the theme sports" } }
-  - decks: ["fil-relationships", "*"]
+  - decks: ["fil-relationships", "fil-relationships-sentences", "*"]
     words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Filipino on the theme relationships" } }
@@ -488,31 +488,31 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Filipino showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Filipino showing reported speech" } }
-  - decks: ["fil-housing", "*"]
+  - decks: ["fil-housing", "fil-housing-sentences", "*"]
     words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Filipino on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Filipino on the theme housing" } }
-  - decks: ["fil-emergencies", "*"]
+  - decks: ["fil-emergencies", "fil-emergencies-sentences", "*"]
     words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Filipino on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Filipino on the theme emergencies" } }
-  - decks: ["fil-law", "*"]
+  - decks: ["fil-law", "fil-law-sentences", "*"]
     words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Filipino on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Filipino on the theme law" } }
-  - decks: ["fil-verbs-4", "*"]
+  - decks: ["fil-verbs-4", "fil-verbs-4-sentences", "*"]
     words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Filipino on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Filipino on the theme story actions" } }
-  - decks: ["fil-abstract-words", "*"]
+  - decks: ["fil-abstract-words", "fil-abstract-words-sentences", "*"]
     words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Filipino on the theme ideas and values" } }

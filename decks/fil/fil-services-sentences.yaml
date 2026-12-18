@@ -1,0 +1,73 @@
+# Sources read: 9 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-services-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+theme: "services"
+tags: ["unreviewed"]
+cards:
+  - id: "fil-15085"
+    target: "Siya ay nagbebenta ng gamot sa botika."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Siya", ref: "fil-0050" }, { word: "ay", base: "ay" }, { word: "nagbebenta", ref: "fil-0170" }, { word: "ng", base: "ng" }, { word: "gamot", ref: "fil-1155" }, { word: "sa", base: "sa" }, { word: "botika", ref: "fil-2308" }]
+  - id: "fil-15086"
+    target: "Hindi ka espiya, di ba?"
+    ipa: "hin.ˈdi ka ʔesˈpija ˈdiʔ ba"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ka", ref: "fil-0051" }, { word: "espiya", ref: "fil-2312" }, { word: "di", base: "di" }, { word: "ba", ref: "fil-0044" }]
+  - id: "fil-15087"
+    target: "Magkano ang dagdag na singil?"
+    ipa: "maɡˈkano ʔaŋ daɡˈdaɡ na siˈŋil"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "ang", base: "ang" }, { word: "dagdag", ref: "fil-1712" }, { word: "na", ref: "fil-0196" }, { word: "singil", ref: "fil-2286" }]
+  - id: "fil-15088"
+    target: "Magkano po ang dagdag-singil?"
+    ipa: "maɡˈkano ˈpoʔ ʔaŋ daɡˈdaɡ siˈŋil"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "dagdag", ref: "fil-1712" }, { word: "singil", ref: "fil-2286" }]
+  - id: "fil-15089"
+    target: "Nasaan ang may botika?"
+    ipa: "ˌnasaˈʔan ʔaŋ maj boˈtika"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nasaan", ref: "fil-0042" }, { word: "ang", base: "ang" }, { word: "may", ref: "fil-0049" }, { word: "botika", ref: "fil-2308" }]
+  - id: "fil-15090"
+    target: "Nasaan ang may parmasya?"
+    ipa: "ˌnasaˈʔan ʔaŋ maj paɾˈmasja"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nasaan", ref: "fil-0042" }, { word: "ang", base: "ang" }, { word: "may", ref: "fil-0049" }, { word: "parmasya", ref: "fil-2313" }]
+  - id: "fil-15091"
+    target: "Ahente ang trabaho ko."
+    ipa: "ʔaˈhente ʔaŋ tɾaˈbaho ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ahente", ref: "fil-2284" }, { word: "ang", base: "ang" }, { word: "trabaho", ref: "fil-0146" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-15092"
+    target: "Magkano ang dagdag-singil?"
+    ipa: "maɡˈkano ʔaŋ daɡˈdaɡ siˈŋil"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "ang", base: "ang" }, { word: "dagdag", ref: "fil-1712" }, { word: "singil", ref: "fil-2286" }]
+  - id: "fil-15093"
+    target: "Wala akong permiso."
+    ipa: "waˈlaʔ ˈa.koŋ peɾˈmiso"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "permiso", ref: "fil-2315" }]

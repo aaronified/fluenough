@@ -1,0 +1,75 @@
+# Filipino situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Filipino deck, so progress, audio and notes are the card's own.
+# Draft: the choice of cards needs a Filipino reviewer. Built only from cards that exist
+# (Wiktionary and Tatoeba sourced); phrases are few because the course has few whole phrases.
+schema: 1
+id: fil-situations
+name: "Filipino situations"
+kind: situations
+language: { code: fil, iso639_3: fil, name: Filipino, script: latin, tts: fil-PH, icon: "Fi" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Filipino speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["fil-0011", "fil-0012", "fil-0013", "fil-0014", "fil-0015", "fil-0016", "fil-0017", "fil-0018", "fil-0019", "fil-0020", "fil-0021", "fil-0022", "fil-0023", "fil-0027", "fil-0028", "fil-0029", "fil-0030", "fil-0031"]
+    words: ["fil-0001", "fil-0002", "fil-0003", "fil-0004", "fil-0008", "fil-1253"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["fil-0024"]
+    words: ["fil-0523", "fil-0528", "fil-0501", "fil-0502", "fil-0503", "fil-0505", "fil-0506", "fil-0507", "fil-0508", "fil-0509", "fil-0510", "fil-0504", "fil-0515", "fil-0522", "fil-0514", "fil-0494", "fil-0496"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Bus and train" }
+    phrases: ["fil-0024"]
+    words: ["fil-0516", "fil-0525", "fil-0526", "fil-0513", "fil-0528", "fil-0527", "fil-1593", "fil-1609", "fil-1594", "fil-1587"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Traffic and roads" }
+    words: ["fil-1579", "fil-1610", "fil-1604", "fil-1581", "fil-1606", "fil-1584", "fil-1585", "fil-0511", "fil-1587", "fil-1580", "fil-0505", "fil-2858", "fil-0506", "fil-1619", "fil-0515"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel and airport" }
+    words: ["fil-1582", "fil-1590", "fil-1597", "fil-1598", "fil-1600", "fil-0517", "fil-1576", "fil-1596", "fil-2252", "fil-2260", "fil-2228", "fil-2225", "fil-2232", "fil-2318", "fil-2241", "fil-2255"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["fil-0025"]
+    words: ["fil-1588", "fil-2235", "fil-2318", "fil-1590", "fil-1597", "fil-1582", "fil-2865", "fil-2876", "fil-2286", "fil-0494"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["fil-0024"]
+    words: ["fil-0491", "fil-0492", "fil-0493", "fil-0494", "fil-0495", "fil-0496", "fil-0497", "fil-0498", "fil-0499", "fil-0500", "fil-1101", "fil-1102", "fil-1105", "fil-1110", "fil-1115", "fil-1119", "fil-1133", "fil-1149", "fil-1143", "fil-0490", "fil-0479", "fil-1121", "fil-1106"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    words: ["fil-1198", "fil-1203", "fil-1200", "fil-1204", "fil-0444", "fil-0445", "fil-0446", "fil-0447", "fil-0442", "fil-0443", "fil-0410", "fil-0411", "fil-0437", "fil-0438", "fil-0439", "fil-0440", "fil-0010", "fil-0477", "fil-0478", "fil-0432", "fil-0460", "fil-1222", "fil-0436", "fil-0435"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    words: ["fil-1152", "fil-1194", "fil-1155", "fil-1157", "fil-1158", "fil-1159", "fil-1166", "fil-1176", "fil-1165", "fil-1169", "fil-1181", "fil-1183", "fil-2308", "fil-2313", "fil-2019", "fil-2036", "fil-0380", "fil-0381", "fil-2038", "fil-2030", "fil-2013", "fil-2014", "fil-2002", "fil-0544", "fil-0560"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["fil-0026"]
+    words: ["fil-2905", "fil-2903", "fil-2929", "fil-2931", "fil-2913", "fil-2917", "fil-2918", "fil-2933", "fil-2925", "fil-2923", "fil-1214", "fil-2912", "fil-2904", "fil-2921", "fil-0385", "fil-2916", "fil-2914", "fil-2919", "fil-2932", "fil-2900", "fil-2920"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post and delivery" }
+    words: ["fil-2305", "fil-2289", "fil-2311", "fil-1738"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money" }
+    words: ["fil-2287", "fil-2288", "fil-2301", "fil-2303", "fil-2317", "fil-1101", "fil-1106", "fil-1121", "fil-0499", "fil-0500", "fil-0495", "fil-2281", "fil-0494", "fil-1125", "fil-2286"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    words: ["fil-1266", "fil-1262", "fil-1257", "fil-1259", "fil-1260", "fil-1297", "fil-1263", "fil-1291", "fil-1292", "fil-1294", "fil-1258", "fil-1261", "fil-1264", "fil-1271", "fil-1290", "fil-1283", "fil-1288", "fil-1268", "fil-1275", "fil-1269"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    words: ["fil-0377", "fil-0378", "fil-0379", "fil-0391", "fil-0392", "fil-0389", "fil-0390", "fil-0394", "fil-0395", "fil-0396", "fil-1737", "fil-1742", "fil-1753", "fil-1764", "fil-1773", "fil-1740", "fil-0393"]
