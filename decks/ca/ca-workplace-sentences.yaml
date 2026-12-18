@@ -1,0 +1,93 @@
+schema: 1
+id: "ca-workplace-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-9140"
+    target: "Va al despatx amb cotxe."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #795083 by ynnck, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/795083)" }
+    bases: [{ word: "Va", ref: "ca-0154" }, { word: "al", ref: "ca-0339" }]
+  - id: "ca-9141"
+    target: "Quines són les meves tasques?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #859312 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/859312)" }
+    bases: [{ word: "Quines", ref: "ca-0037" }, { word: "són", ref: "ca-0149" }, { word: "les", ref: "ca-0041" }, { word: "meves", ref: "ca-0052" }, { word: "tasques", ref: "ca-1824" }]
+  - id: "ca-9142"
+    target: "No han tingut una reunió."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9926328 by Linguando, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9926328)" }
+    bases: [{ word: "han", ref: "ca-0152" }, { word: "tingut", ref: "ca-0151" }, { word: "una", ref: "ca-0009" }]
+  - id: "ca-9143"
+    target: "Vull saber quan comença la reunió."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6730471 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6730471)" }
+    bases: [{ word: "Vull", ref: "ca-0156" }, { word: "comença", ref: "ca-0182" }, { word: "la", ref: "ca-0041" }]
+  - id: "ca-9144"
+    target: "Guanyar és temporal, però aprendre és per sempre."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13532921 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13532921)" }
+    bases: [{ word: "és", ref: "ca-0149" }]
+  - id: "ca-9145"
+    target: "Assistiràs a la reunió?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12495466 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495466)" }
+    bases: [{ word: "Assistiràs", base: "assistir" }, { word: "la", ref: "ca-0041" }]
+  - id: "ca-9146"
+    target: "Voldria una còpia de l'informe."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8881549 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8881549)" }
+    bases: [{ word: "Voldria", ref: "ca-0156" }, { word: "una", ref: "ca-0009" }, { word: "còpia", base: "còpia" }, { word: "l'informe", ref: "ca-1837" }]
+  - id: "ca-9147"
+    target: "Et vaig dir que em van acomiadar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12498034 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12498034)" }
+    bases: [{ word: "vaig", ref: "ca-0154" }, { word: "que", base: "que" }, { word: "van", ref: "ca-0154" }]
+  - id: "ca-9148"
+    target: "Els vaig dir que em van acomiadar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12498035 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12498035)" }
+    bases: [{ word: "Els", ref: "ca-0041" }, { word: "vaig", ref: "ca-0154" }, { word: "que", base: "que" }, { word: "van", ref: "ca-0154" }]
+  - id: "ca-9149"
+    target: "Li vaig dir que em van acomiadar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12498036 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12498036)" }
+    bases: [{ word: "vaig", ref: "ca-0154" }, { word: "que", base: "que" }, { word: "van", ref: "ca-0154" }]
+  - id: "ca-9150"
+    target: "No tenia més que un gos per fer-li companyia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13238723 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13238723)" }
+    bases: [{ word: "tenia", ref: "ca-0151" }, { word: "que", base: "que" }]
+  - id: "ca-9151"
+    target: "No podem simplement acomiadar-lo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13043205 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13043205)" }
+    bases: [{ word: "podem", ref: "ca-0157" }, { word: "simplement", base: "simplement" }, { word: "lo", base: "lo" }]
+  - id: "ca-9152"
+    target: "El nostre equip va competir amb una forta competència"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #855177 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/855177)" }
+    bases: [{ word: "El", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "competir", base: "competir" }, { word: "una", ref: "ca-0009" }, { word: "forta", ref: "ca-0285" }, { word: "competència", base: "competència" }]
+  - id: "ca-9153"
+    target: "A la reunió, vam proposar un munt d'idees noves."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12498294 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12498294)" }
+    bases: [{ word: "la", ref: "ca-0041" }, { word: "vam", ref: "ca-0154" }, { word: "proposar", base: "proposar" }, { word: "munt", base: "munt" }, { word: "d'idees", ref: "ca-0694" }, { word: "noves", ref: "ca-0116" }]
