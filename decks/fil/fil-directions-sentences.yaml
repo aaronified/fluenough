@@ -1,0 +1,31 @@
+# Sources read: 3 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-directions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+tags: ["unreviewed"]
+cards:
+  - id: "fil-14365"
+    target: "Lumiko sa unang kanto sa kanan."
+    ipa: "lumiˈkoʔ sa ˈʔunaŋ ˈkanto sa ˈkanan"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lumiko", ref: "fil-0503" }, { word: "sa", base: "sa" }, { word: "unang", ref: "fil-0135" }, { word: "kanto", ref: "fil-0506" }, { word: "kanan", ref: "fil-0333" }]
+  - id: "fil-14366"
+    target: "May mapa ka ba?"
+    ipa: "maj ˈmapa ka ba"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "mapa", ref: "fil-0504" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }]
+  - id: "fil-14367"
+    target: "Lumiko ka diyan."
+    ipa: "lumiˈkoʔ ka diˈjan"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lumiko", ref: "fil-0503" }, { word: "ka", ref: "fil-0051" }, { word: "diyan", ref: "fil-0210" }]

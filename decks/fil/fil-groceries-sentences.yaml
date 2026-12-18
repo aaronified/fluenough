@@ -1,0 +1,52 @@
+# Sources read: 6 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-groceries-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+tags: ["unreviewed"]
+cards:
+  - id: "fil-14332"
+    target: "Ito ang supot ko."
+    ipa: "ʔiˈto ʔaŋ ˈsupot ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ito", ref: "fil-0059" }, { word: "ang", base: "ang" }, { word: "supot", ref: "fil-0479" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-14333"
+    target: "Nasaan po ang resibo?"
+    ipa: "ˌnasaˈʔan ˈpoʔ ʔaŋ ɾeˈsibo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nasaan", ref: "fil-0042" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "resibo", ref: "fil-0490" }]
+  - id: "fil-14334"
+    target: "Amin itong supot."
+    ipa: "ˈʔamin ʔiˈtoŋ ˈsupot"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Amin", ref: "fil-0064" }, { word: "itong", ref: "fil-0059" }, { word: "supot", ref: "fil-0479" }]
+  - id: "fil-14335"
+    target: "Akin itong supot."
+    ipa: "ˈʔakin ʔiˈtoŋ ˈsupot"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Akin", ref: "fil-0062" }, { word: "itong", ref: "fil-0059" }, { word: "supot", ref: "fil-0479" }]
+  - id: "fil-14336"
+    target: "May resibo ako."
+    ipa: "maj ɾeˈsibo ˈa.ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "resibo", ref: "fil-0490" }, { word: "ako", ref: "fil-0003" }]
+  - id: "fil-14337"
+    target: "Nasaan ang resibo?"
+    ipa: "ˌnasaˈʔan ʔaŋ ɾeˈsibo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nasaan", ref: "fil-0042" }, { word: "ang", base: "ang" }, { word: "resibo", ref: "fil-0490" }]

@@ -1,0 +1,45 @@
+# Sources read: 5 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-phrasebook-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+tags: ["unreviewed"]
+cards:
+  - id: "fil-14000"
+    target: "Mabuti naman, at ikaw?"
+    ipa: "ma.ˈbu.ti naˈman at ˈi.kaw"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mabuti", ref: "fil-0008" }, { word: "naman", base: "naman" }, { word: "at", ref: "fil-0005" }, { word: "ikaw", ref: "fil-0004" }]
+  - id: "fil-14001"
+    target: "Oo nga, pero hindi."
+    ipa: "ʔo ˈŋaʔ ˈpe.ro hin.ˈdi"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Oo", ref: "fil-0001" }, { word: "nga", base: "nga" }, { word: "pero", ref: "fil-0007" }, { word: "hindi", ref: "fil-0002" }]
+  - id: "fil-14002"
+    target: "Hindi ikaw, ako!"
+    ipa: "hin.ˈdi ˈi.kaw ˈa.ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ikaw", ref: "fil-0004" }, { word: "ako", ref: "fil-0003" }]
+  - id: "fil-14003"
+    target: "Mabuti naman, salamat."
+    ipa: "ma.ˈbu.ti naˈman sa.ˈla.mat"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mabuti", ref: "fil-0008" }, { word: "naman", base: "naman" }, { word: "salamat", ref: "fil-0015" }]
+  - id: "fil-14004"
+    target: "Mabuti naman ako."
+    ipa: "ma.ˈbu.ti naˈman ˈa.ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mabuti", ref: "fil-0008" }, { word: "naman", base: "naman" }, { word: "ako", ref: "fil-0003" }]

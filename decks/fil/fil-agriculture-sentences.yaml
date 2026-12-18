@@ -1,0 +1,205 @@
+# Sources read: 29 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-agriculture-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+tags: ["unreviewed"]
+cards:
+  - id: "fil-15202"
+    target: "Buong araw akong nagtanim ng mais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Buong", ref: "fil-0235" }, { word: "araw", ref: "fil-0309" }, { word: "akong", ref: "fil-0003" }, { word: "nagtanim", ref: "fil-2539" }, { word: "ng", base: "ng" }, { word: "mais", ref: "fil-0470" }]
+  - id: "fil-15203"
+    target: "Ang mga paruparo ay mga insekto."
+    ipa: "ʔaŋ maˈŋa paɾupaˈɾo ʔaj maˈŋa ʔinˈsekto"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "mga", ref: "fil-0073" }, { word: "paruparo", ref: "fil-0698" }, { word: "ay", base: "ay" }, { word: "insekto", ref: "fil-2549" }]
+  - id: "fil-15204"
+    target: "Hindi po ako mahilig sa melokoton."
+    ipa: "hin.ˈdi ˈpoʔ ˈa.ko maˈhiliɡ sa melokoˈton"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "mahilig", ref: "fil-1677" }, { word: "sa", base: "sa" }, { word: "melokoton", ref: "fil-2535" }]
+  - id: "fil-15205"
+    target: "Kumukulog po, pero hindi po umuulan."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kumukulog", ref: "fil-1015" }, { word: "po", ref: "fil-0045" }, { word: "pero", ref: "fil-0007" }, { word: "hindi", ref: "fil-0002" }, { word: "umuulan", ref: "fil-2524" }]
+  - id: "fil-15206"
+    target: "Mahilig po ako sa mga kuting."
+    ipa: "maˈhiliɡ ˈpoʔ ˈa.ko sa maˈŋa kuˈtiŋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mahilig", ref: "fil-1677" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "mga", ref: "fil-0073" }, { word: "kuting", ref: "fil-2537" }]
+  - id: "fil-15207"
+    target: "Kumakain ng insekto ang mga butiki."
+    ipa: "kumaˈkaʔin naŋ ʔinˈsekto ʔaŋ maˈŋa butiˈkiʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kumakain", ref: "fil-0150" }, { word: "ng", base: "ng" }, { word: "insekto", ref: "fil-2549" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "butiki", ref: "fil-0694" }]
+  - id: "fil-15208"
+    target: "Hindi pa umuulan ngayong buwan na ito."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "pa", ref: "fil-0197" }, { word: "umuulan", ref: "fil-2524" }, { word: "ngayong", ref: "fil-0229" }, { word: "buwan", ref: "fil-0311" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-15209"
+    target: "May malalaking bato sa lupa."
+    ipa: "maj malalaˈkiŋ baˈto sa ˈlupaʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "malalaking", ref: "fil-0249" }, { word: "bato", ref: "fil-0634" }, { word: "sa", base: "sa" }, { word: "lupa", ref: "fil-2528" }]
+  - id: "fil-15210"
+    target: "Hinog na ba ang saging na ito?"
+    ipa: "hiˈnoɡ na ba ʔaŋ ˈsaɡiŋ na ʔiˈto"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hinog", ref: "fil-2572" }, { word: "na", base: "na" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "saging", ref: "fil-0421" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-15211"
+    target: "Nagtanim ako ng tatlong hilera ng patatas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagtanim", ref: "fil-2539" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "tatlong", ref: "fil-0119" }, { word: "hilera", ref: "fil-1541" }, { word: "patatas", ref: "fil-0429" }]
+  - id: "fil-15212"
+    target: "May malapit ba na kapihan?"
+    ipa: "maj maˈlapit ba na kaˈpihan"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "malapit", ref: "fil-0337" }, { word: "ba", ref: "fil-0044" }, { word: "na", base: "na" }, { word: "kapihan", ref: "fil-2558" }]
+  - id: "fil-15213"
+    target: "Bakit bibe ang tawag sa mga bibe?"
+    ipa: "ˈbakit ˈbibe ʔaŋ ˈtawaɡ sa maˈŋa ˈbibe"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bakit", ref: "fil-0036" }, { word: "bibe", ref: "fil-2542" }, { word: "ang", base: "ang" }, { word: "tawag", ref: "fil-2006" }, { word: "sa", base: "sa" }, { word: "mga", ref: "fil-0073" }]
+  - id: "fil-15214"
+    target: "Maraming mga bibe sa parke."
+    ipa: "maˈɾamiŋ maˈŋa ˈbibe sa ˈpaɾke"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Maraming", ref: "fil-0230" }, { word: "mga", ref: "fil-0073" }, { word: "bibe", ref: "fil-2542" }, { word: "sa", base: "sa" }, { word: "parke", ref: "fil-0567" }]
+  - id: "fil-15215"
+    target: "Kumakain ba ng isda ang mga bibe?"
+    ipa: "kumaˈkaʔin ba naŋ ʔisˈdaʔ ʔaŋ maˈŋa ˈbibe"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kumakain", ref: "fil-0150" }, { word: "ba", ref: "fil-0044" }, { word: "ng", base: "ng" }, { word: "isda", ref: "fil-0417" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "bibe", ref: "fil-2542" }]
+  - id: "fil-15216"
+    target: "Buong araw po akong nagtanim ng mais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Buong", ref: "fil-0235" }, { word: "araw", ref: "fil-0309" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "nagtanim", ref: "fil-2539" }, { word: "ng", base: "ng" }, { word: "mais", ref: "fil-0470" }]
+  - id: "fil-15217"
+    target: "Sumisipsip ng tubig ang bulak."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sumisipsip", ref: "fil-1522" }, { word: "ng", base: "ng" }, { word: "tubig", ref: "fil-0010" }, { word: "ang", base: "ang" }, { word: "bulak", ref: "fil-2538" }]
+  - id: "fil-15218"
+    target: "Insekto po ang mga paruparo."
+    ipa: "ʔinˈsekto ˈpoʔ ʔaŋ maˈŋa paɾupaˈɾo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Insekto", ref: "fil-2549" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "paruparo", ref: "fil-0698" }]
+  - id: "fil-15219"
+    target: "Kyut po ang mga kuting."
+    ipa: "ˈkjut ˈpoʔ ʔaŋ maˈŋa kuˈtiŋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kyut", ref: "fil-1421" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "kuting", ref: "fil-2537" }]
+  - id: "fil-15220"
+    target: "Mahilig ako sa mga kuting."
+    ipa: "maˈhiliɡ ˈa.ko sa maˈŋa kuˈtiŋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mahilig", ref: "fil-1677" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "mga", ref: "fil-0073" }, { word: "kuting", ref: "fil-2537" }]
+  - id: "fil-15221"
+    target: "Bumili po ako ng kuting."
+    ipa: "bumiˈli ˈpoʔ ˈa.ko naŋ kuˈtiŋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bumili", ref: "fil-0169" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "kuting", ref: "fil-2537" }]
+  - id: "fil-15222"
+    target: "Lumaki po ang kanilang kita."
+    ipa: "lumaˈki ˈpoʔ ʔaŋ kaniˈlaŋ kiˈta"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lumaki", ref: "fil-2523" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "kanilang", ref: "fil-0067" }, { word: "kita", ref: "fil-0072" }]
+  - id: "fil-15223"
+    target: "Ang tataba lahat ng mga baka nila."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "tataba", ref: "fil-2543" }, { word: "lahat", ref: "fil-0232" }, { word: "ng", base: "ng" }, { word: "mga", ref: "fil-0073" }, { word: "baka", ref: "fil-0453" }, { word: "nila", ref: "fil-0071" }]
+  - id: "fil-15224"
+    target: "Tumatanda na ang nanay ko."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tumatanda", ref: "fil-2533" }, { word: "na", ref: "fil-0196" }, { word: "ang", base: "ang" }, { word: "nanay", ref: "fil-0088" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-15225"
+    target: "Ang mga butiki ay kumakain ng insekto."
+    ipa: "ʔaŋ maˈŋa butiˈkiʔ ʔaj kumaˈkaʔin naŋ ʔinˈsekto"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "mga", ref: "fil-0073" }, { word: "butiki", ref: "fil-0694" }, { word: "ay", base: "ay" }, { word: "kumakain", ref: "fil-0150" }, { word: "ng", base: "ng" }, { word: "insekto", ref: "fil-2549" }]
+  - id: "fil-15226"
+    target: "Bihira lang umulan dito."
+    ipa: "biˈhiɾaʔ ˈlaŋ ʔumuˈlan ˈdito"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bihira", ref: "fil-0191" }, { word: "lang", ref: "fil-0198" }, { word: "umulan", ref: "fil-2524" }, { word: "dito", ref: "fil-0208" }]
+  - id: "fil-15227"
+    target: "Narangha ang kurbata ko."
+    ipa: "naˈɾaŋha ʔaŋ kuɾˈbata ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Narangha", ref: "fil-2547" }, { word: "ang", base: "ang" }, { word: "kurbata", ref: "fil-1449" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-15228"
+    target: "Magkano ang isang bote ng katas ng buko?"
+    ipa: "maɡˈkano ʔaŋ ˈi.saŋ ˈbote naŋ kaˈtas naŋ ˈbuko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "ang", base: "ang" }, { word: "isang", ref: "fil-0009" }, { word: "bote", ref: "fil-0481" }, { word: "ng", base: "ng" }, { word: "katas", ref: "fil-2556" }, { word: "buko", ref: "fil-0467" }]
+  - id: "fil-15230"
+    target: "Nangisda kami sa lawa."
+    ipa: "naŋisˈdaʔ kaˈmi sa ˈlawaʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nangisda", ref: "fil-2540" }, { word: "kami", ref: "fil-0055" }, { word: "sa", base: "sa" }, { word: "lawa", ref: "fil-0577" }]
+  - id: "fil-15231"
+    target: "Di pa hinog ang mga saging na ito."
+    ipa: "ˈdiʔ pa hiˈnoɡ ʔaŋ maˈŋa ˈsaɡiŋ na ʔiˈto"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Di", base: "Di" }, { word: "pa", ref: "fil-0197" }, { word: "hinog", ref: "fil-2572" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "saging", ref: "fil-0421" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]
