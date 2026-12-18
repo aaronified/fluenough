@@ -1,0 +1,52 @@
+# Catalan grammar topic comparison. Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR).
+schema: 1
+id: "ca-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR)."
+pattern:
+  slots: ["word", "example"]
+  entries:
+    - lemma: "més"
+      key: "mes"
+      ipa: "ˈmes"
+      forms:
+        "word": "més"
+        "example": "Parla més alt!"
+    - lemma: "menys"
+      key: "menys"
+      ipa: "ˈmɛɲs"
+      forms:
+        "word": "menys"
+        "example": "Ho sap tothom menys jo."
+    - lemma: "tan"
+      key: "tan"
+      ipa: "ˈtan"
+      forms:
+        "word": "tan"
+        "example": "No és tan fàcil."
+    - lemma: "tant"
+      key: "tant"
+      ipa: "ˈtan"
+      forms:
+        "word": "tant"
+        "example": "Et vaig estranyar tant!"
+    - lemma: "pitjor"
+      key: "pitjor"
+      forms:
+        "word": "pitjor"
+        "example": "Demà serà pitjor."
+    - lemma: "com"
+      key: "com"
+      ipa: "ˈkɔm"
+      forms:
+        "word": "com"
+        "example": "Fes com ella."
+    - lemma: "que"
+      key: "que"
+      forms:
+        "word": "que"
+        "example": "Necessito algú que m'entengui."

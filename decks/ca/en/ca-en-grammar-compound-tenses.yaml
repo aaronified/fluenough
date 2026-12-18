@@ -1,0 +1,26 @@
+schema: 1
+id: "ca-en-grammar-compound-tenses"
+kind: "layer"
+core: "ca-grammar-compound-tenses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Compound tenses: the auxiliary haver"
+description: "The forms of the auxiliary haver that begin the Catalan compound tenses (he parlat, havia parlat): 5 rows. A second deck gives the past participles. Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Not yet checked by a Catalan speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Compound tenses: the auxiliary haver"
+  slot_name: "person"
+  slots:
+    "jo": "jo (I)"
+    "tu": "tu (you, informal singular)"
+    "ell/ella/vostè": "ell, ella, vostè (he, she, you formal)"
+    "nosaltres": "nosaltres (we)"
+    "vosaltres": "vosaltres (you, plural)"
+    "ells/elles/vostès": "ells, elles, vostès (they, you formal plural)"
+  entries:
+    "haver-present": "haver, present: he has done. Wiktionary: haver, to have (auxiliary verb)."
+    "haver-imperfect": "haver, imperfect: had done. Wiktionary: haver, to have (auxiliary verb)."
+    "haver-future": "haver, future: will have done. Wiktionary: haver, to have (auxiliary verb)."
+    "haver-conditional": "haver, conditional: would have done. Wiktionary: haver, to have (auxiliary verb)."
+    "haver-present-subjunctive": "haver, present subjunctive: have done. Wiktionary: haver, to have (auxiliary verb)."
+  notes: "Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Catalan grammar (revision 1385864134), section Verbs: \"The Catalan verbal system is basically common to all Western Romance, except that most dialects replace the analytic perfect indicative with a periphrastic tense composed of vaig, vas (vares), va, vam (vàrem), vau (vàreu), van (varen) and the infinitive.\""

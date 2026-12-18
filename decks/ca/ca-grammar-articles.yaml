@@ -1,0 +1,61 @@
+# Catalan grammar topic articles. Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR).
+schema: 1
+id: "ca-grammar-articles"
+part: "core"
+kind: "grammar"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR)."
+pattern:
+  slots: ["masculine singular", "feminine singular", "masculine plural", "feminine plural"]
+  entries:
+    - lemma: "el"
+      key: "el"
+      forms:
+        "masculine singular": "el"
+        "feminine singular": "la"
+        "masculine plural": "els"
+        "feminine plural": "les"
+    - lemma: "un"
+      key: "un"
+      forms:
+        "masculine singular": "un"
+        "feminine singular": "una"
+        "masculine plural": "uns"
+        "feminine plural": "unes"
+    - lemma: "aquest"
+      key: "aquest"
+      forms:
+        "masculine singular": "aquest"
+        "feminine singular": "aquesta"
+        "masculine plural": ["aquests", "aquestos"]
+        "feminine plural": "aquestes"
+    - lemma: "aquell"
+      key: "aquell"
+      forms:
+        "masculine singular": "aquell"
+        "feminine singular": "aquella"
+        "masculine plural": "aquells"
+        "feminine plural": "aquelles"
+    - lemma: "meu"
+      key: "meu"
+      forms:
+        "masculine singular": "meu"
+        "feminine singular": ["meva", "meua"]
+        "masculine plural": "meus"
+        "feminine plural": ["meves", "meues"]
+    - lemma: "teu"
+      key: "teu"
+      forms:
+        "masculine singular": "teu"
+        "feminine singular": ["teva", "teua"]
+        "masculine plural": "teus"
+        "feminine plural": ["teves", "teues"]
+    - lemma: "seu"
+      key: "seu"
+      forms:
+        "masculine singular": "seu"
+        "feminine singular": ["seva", "seua"]
+        "masculine plural": "seus"
+        "feminine plural": ["seves", "seues"]

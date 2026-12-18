@@ -1,0 +1,36 @@
+schema: 1
+id: "ca-en-grammar-weak-pronouns"
+kind: "layer"
+core: "ca-grammar-weak-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Combinations of weak pronouns"
+description: "Real Catalan sentences with two weak pronouns together (m'ho, s'hi, li ho, te'n and the like), split into what comes before, the pronouns, the verb and what follows."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Combinations of weak pronouns"
+  slot_name: "part"
+  slots:
+    "before": "what comes before"
+    "pronouns": "the combination of weak pronouns"
+    "verb": "the verb"
+    "after": "what follows"
+  entries:
+    "t4997755": "\"I left.\" (Tatoeba sentence 4997755 by isnamar, translation 2307509 by erikspen, CC BY 2.0 FR)."
+    "t8580572": "\"Did you have a good time?\" (Tatoeba sentence 8580572 by Eltabor, translation 21279 by CK, CC BY 2.0 FR)."
+    "t8881964": "\"They'll let her know.\" (Tatoeba sentence 8881964 by mialiesperantistas, translation 8406801 by shekitten, CC BY 2.0 FR)."
+    "t1532322": "\"You should've told me yesterday.\" (Tatoeba sentence 1532322 by calogero, translation 1495759 by CK, CC BY 2.0 FR)."
+    "t12497281": "\"Why did you not tell me this?\" (Tatoeba sentence 12497281 by Both6546, translation 3731570 by CM, CC BY 2.0 FR)."
+    "t12501106": "\"I wonder how many people believe that.\" (Tatoeba sentence 12501106 by Both6546, translation 5871038 by mailohilohi, CC BY 2.0 FR)."
+    "t9726388": "\"I love a girl, but I'll never tell her.\" (Tatoeba sentence 9726388 by mialiesperantistas, translation 9825459 by helloroto, CC BY 2.0 FR)."
+    "t14117457": "\"Don't try too hard.\" (Tatoeba sentence 14117457 by Nimlise, translation 4001757 by AlanF_US, CC BY 2.0 FR)."
+    "t6859537": "\"Why don't you ask me?\" (Tatoeba sentence 6859537 by GB3, translation 6858760 by Eccles17, CC BY 2.0 FR)."
+    "t6859538": "\"Why don't you ask me?\" (Tatoeba sentence 6859538 by GB3, translation 6858760 by Eccles17, CC BY 2.0 FR)."
+    "t6859539": "\"Why don't you ask me?\" (Tatoeba sentence 6859539 by GB3, translation 6858760 by Eccles17, CC BY 2.0 FR)."
+    "t467462": "\"It is nice and cool here.\" (Tatoeba sentence 467462 by ynnck, translation 61608 by CC, CC BY 2.0 FR)."
+    "t9723172": "\"I think we'll go with you.\" (Tatoeba sentence 9723172 by mialiesperantistas, translation 3736894 by CK, CC BY 2.0 FR)."
+    "t13393854": "\"I had a good time at the party.\" (Tatoeba sentence 13393854 by carlosalberto, translation 255359 by CK, CC BY 2.0 FR)."
+    "t12499564": "\"I'd do that if you asked me to.\" (Tatoeba sentence 12499564 by Both6546, translation 6350390 by CK, CC BY 2.0 FR)."
+    "t12499565": "\"I'd do that if you asked me to.\" (Tatoeba sentence 12499565 by Both6546, translation 6350390 by CK, CC BY 2.0 FR)."
+    "t9726901": "\"All the apples that fall are eaten by the pigs.\" (Tatoeba sentence 9726901 by mialiesperantistas, translation 323570 by Dejo, CC BY 2.0 FR)."
+  notes: "English Wikipedia, Catalan grammar (revision 1385864134), section Personal pronouns: \"The morphology of Catalan personal pronouns is complex, specially in unstressed forms, which are numerous (13 distinct forms, compared to 11 in Spanish or 9 in Italian; French has such a different system that comparisons are not feasible). Features include the neuter gender (ho) and the great degree of freedom when combining different unstressed pronouns (65 combinations).\" \"This flexibility allows Catalan to use extraposition extensively, much more than French or Spanish.\" Each sentence is a real Catalan sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-18), cut into its parts and not changed; its English is Tatoeba's translation. Cells left empty are not drilled. Not yet checked by a Catalan speaker: please report any mistake."

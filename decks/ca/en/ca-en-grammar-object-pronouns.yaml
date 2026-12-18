@@ -1,0 +1,25 @@
+schema: 1
+id: "ca-en-grammar-object-pronouns"
+kind: "layer"
+core: "ca-grammar-object-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Weak object pronouns"
+description: "The weak (clitic) object pronouns em, et, el, la, ens, us, els, les, li, ho and hi in their four written forms: before the verb, before a vowel (m', t', l'), after the verb joined with a hyphen, and after a verb ending in a vowel (-'m, -'t, -'l). Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Not yet checked by a Catalan speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Weak object pronouns"
+  slot_name: "form"
+  slots:
+    "proclitic": "proclitic"
+    "proclitic before a vowel": "proclitic before a vowel"
+    "enclitic": "enclitic"
+    "enclitic after a vowel": "enclitic after a vowel"
+  entries:
+    "em": "em: me (direct or indirect object)."
+    "et": "et: you (informal singular, direct or indirect object)."
+    "el": "el: him (direct object)."
+    "ens": "ens: us (direct or indirect object)."
+    "us": "us: you (plural, direct or indirect object)."
+    "els": "els: them (masculine, direct or indirect object)."
+  notes: "Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Catalan grammar (revision 1385864134), section Personal pronouns: \"The morphology of Catalan personal pronouns is complex, specially in unstressed forms, which are numerous (13 distinct forms, compared to 11 in Spanish or 9 in Italian; French has such a different system that comparisons are not feasible). Features include the neuter gender (ho) and the great degree of freedom when combining different unstressed pronouns (65 combinations).\""
