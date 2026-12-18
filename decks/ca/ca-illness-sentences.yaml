@@ -12,7 +12,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12031491 by HAGNi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12031491)" }
-    bases: [{ word: "Hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "una", ref: "ca-0009" }, { word: "diferència", base: "diferència" }, { word: "els", ref: "ca-0041" }, { word: "bacteris", ref: "ca-1208" }]
+    bases: [{ word: "Hi", base: "hi" }, { word: "ha", ref: "ca-0152" }, { word: "una", ref: "ca-0009" }, { word: "diferència", base: "diferència" }, { word: "els", base: "el" }, { word: "bacteris", ref: "ca-1208" }]
   - id: "ca-8361"
     target: "Metge, guareix-te tu mateix!"
     pos: "phrase"
@@ -24,55 +24,43 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1519296 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1519296)" }
-    bases: [{ word: "He", ref: "ca-0152" }, { word: "el", ref: "ca-0041" }, { word: "perdut", ref: "ca-0402" }]
+    bases: [{ word: "He", ref: "ca-0152" }, { word: "el", base: "el" }, { word: "perdut", ref: "ca-0402" }]
   - id: "ca-8363"
     target: "La fractura entre rics i pobres creix."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1917753 by zahurdias, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1917753)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "rics", ref: "ca-0283" }, { word: "pobres", ref: "ca-0284" }, { word: "creix", ref: "ca-0399" }]
-  - id: "ca-8364"
-    target: "Si us plau, ajudeu la persona ferida."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #13314261 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13314261)" }
-    bases: [{ word: "Si", ref: "ca-0041" }, { word: "plau", ref: "ca-1545" }, { word: "ajudeu", ref: "ca-0184" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "La", base: "el" }, { word: "rics", ref: "ca-0283" }, { word: "pobres", ref: "ca-0284" }, { word: "creix", ref: "ca-0399" }]
   - id: "ca-8365"
     target: "Ella està en el llit amb un refredat."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #855560 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/855560)" }
-    bases: [{ word: "està", ref: "ca-0150" }, { word: "el", ref: "ca-0041" }]
-  - id: "ca-8366"
-    target: "Es pot curar un cos amb un cor malalt?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #13527285 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13527285)" }
-    bases: [{ word: "Es", ref: "ca-0041" }]
+    bases: [{ word: "està", ref: "ca-0150" }, { word: "el", base: "el" }]
   - id: "ca-8367"
     target: "La meva mare va agafar la grip la setmana passada."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #875427 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/875427)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "meva", ref: "ca-0052" }, { word: "va", ref: "ca-0154" }, { word: "passada", ref: "ca-0396" }]
+    bases: [{ word: "La", base: "el" }, { word: "meva", ref: "ca-0052" }, { word: "va", ref: "ca-0154" }, { word: "passada", ref: "ca-0396" }]
   - id: "ca-8368"
     target: "El pacient està guarit."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9825876 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9825876)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "pacient", base: "pacient" }, { word: "està", ref: "ca-0150" }, { word: "guarit", ref: "ca-1200" }]
+    bases: [{ word: "El", base: "el" }, { word: "pacient", base: "pacient" }, { word: "està", ref: "ca-0150" }, { word: "guarit", ref: "ca-1200" }]
   - id: "ca-8369"
     target: "Vull recuperar els meus vint dòlars."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12497838 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12497838)" }
-    bases: [{ word: "Vull", ref: "ca-0156" }, { word: "els", ref: "ca-0041" }, { word: "meus", ref: "ca-0052" }, { word: "dòlars", base: "dòlar" }]
+    bases: [{ word: "Vull", ref: "ca-0156" }, { word: "els", base: "el" }, { word: "meus", ref: "ca-0052" }, { word: "dòlars", base: "dòlar" }]
   - id: "ca-8370"
     target: "La malaltia és una construcció social."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13903500 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13903500)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }, { word: "construcció", base: "construcció" }]
+    bases: [{ word: "La", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }, { word: "construcció", base: "construcció" }]
   - id: "ca-8371"
     target: "Em sembla que he agafat un constipat."
     pos: "phrase"
@@ -84,7 +72,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13907573 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13907573)" }
-    bases: [{ word: "Necessito", ref: "ca-0185" }, { word: "medicament", base: "medicament" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "Necessito", ref: "ca-0185" }, { word: "medicament", base: "medicament" }, { word: "la", base: "el" }]
   - id: "ca-8373"
     target: "He de tenir cura d'alguns negocis."
     pos: "phrase"
@@ -96,13 +84,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1448171 by el_vecino, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1448171)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "era", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }, { word: "turista", base: "turista" }, { word: "brasilera", base: "brasiler" }]
+    bases: [{ word: "La", base: "el" }, { word: "era", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }, { word: "turista", base: "turista" }, { word: "brasilera", base: "brasiler" }]
   - id: "ca-8375"
     target: "Jo he ferit els seus sentiments a propòsit"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #854824 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/854824)" }
-    bases: [{ word: "he", ref: "ca-0152" }, { word: "els", ref: "ca-0041" }, { word: "seus", ref: "ca-0054" }, { word: "sentiments", base: "sentiment" }, { word: "propòsit", base: "propòsit" }]
+    bases: [{ word: "he", ref: "ca-0152" }, { word: "els", base: "el" }, { word: "seus", ref: "ca-0054" }, { word: "sentiments", base: "sentiment" }, { word: "propòsit", base: "propòsit" }]
   - id: "ca-8376"
     target: "Desenes de persones van resultar greument ferides durant l'atac."
     pos: "phrase"

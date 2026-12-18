@@ -12,19 +12,19 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13553154 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13553154)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }, { word: "principal", base: "principal" }]
+    bases: [{ word: "El", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "la", base: "el" }, { word: "principal", base: "principal" }]
   - id: "ca-10101"
     target: "El matrimoni és un banquet que comença amb les postres."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13303976 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13303976)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "que", base: "que" }, { word: "comença", ref: "ca-0182" }, { word: "les", ref: "ca-0041" }]
+    bases: [{ word: "El", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "que", base: "que" }, { word: "comença", ref: "ca-0182" }, { word: "les", base: "el" }]
   - id: "ca-10102"
     target: "Són els meus convidats."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9851728 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9851728)" }
-    bases: [{ word: "Són", ref: "ca-0149" }, { word: "els", ref: "ca-0041" }, { word: "meus", ref: "ca-0052" }, { word: "convidats", ref: "ca-6793" }]
+    bases: [{ word: "Són", ref: "ca-0149" }, { word: "els", base: "el" }, { word: "meus", ref: "ca-0052" }, { word: "convidats", ref: "ca-6793" }]
   - id: "ca-10103"
     target: "Era una nit fosca, sense lluna."
     pos: "phrase"
@@ -36,25 +36,25 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1405574 by joanvecord, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1405574)" }
-    bases: [{ word: "Has", ref: "ca-0152" }, { word: "la", ref: "ca-0041" }, { word: "teva", ref: "ca-0053" }]
+    bases: [{ word: "Has", ref: "ca-0152" }, { word: "la", base: "el" }, { word: "teva", ref: "ca-0053" }]
   - id: "ca-10105"
     target: "La noia de blanc és la seva promesa."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9976283 by txellgb, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9976283)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "seva", ref: "ca-0054" }]
+    bases: [{ word: "La", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "seva", ref: "ca-0054" }]
   - id: "ca-10106"
     target: "Quant de temps passa vostè amb el seu cònjuge?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1772067 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1772067)" }
-    bases: [{ word: "passa", ref: "ca-0396" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "passa", ref: "ca-0396" }, { word: "el", base: "el" }]
   - id: "ca-10107"
     target: "Va presentar la seva promesa."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12495824 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495824)" }
-    bases: [{ word: "Va", ref: "ca-0154" }, { word: "presentar", base: "presentar" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }]
+    bases: [{ word: "Va", ref: "ca-0154" }, { word: "presentar", base: "presentar" }, { word: "la", base: "el" }, { word: "seva", ref: "ca-0054" }]
   - id: "ca-10108"
     target: "Ulls que no veuen, cor que no dol."
     pos: "phrase"
@@ -66,4 +66,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13586173 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13586173)" }
-    bases: [{ word: "hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "una", ref: "ca-0009" }, { word: "correcta", base: "correcte" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "hi", base: "hi" }, { word: "ha", ref: "ca-0152" }, { word: "una", ref: "ca-0009" }, { word: "correcta", base: "correcte" }, { word: "el", base: "el" }]

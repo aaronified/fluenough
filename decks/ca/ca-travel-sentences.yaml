@@ -36,31 +36,25 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1527515 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1527515)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "meus", ref: "ca-0052" }, { word: "dies", ref: "ca-0327" }, { word: "d'escola", ref: "ca-0628" }, { word: "seran", ref: "ca-0149" }, { word: "dels", ref: "ca-0340" }, { word: "records", ref: "ca-6274" }, { word: "feliços", ref: "ca-0287" }]
-  - id: "ca-9505"
-    target: "Ella es va estalviar cent dòlars."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9726574 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9726574)" }
-    bases: [{ word: "es", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "estalviar", base: "estalviar" }, { word: "dòlars", ref: "ca-6275" }]
+    bases: [{ word: "Els", base: "el" }, { word: "meus", ref: "ca-0052" }, { word: "dies", ref: "ca-0327" }, { word: "d'escola", ref: "ca-0628" }, { word: "seran", ref: "ca-0149" }, { word: "dels", ref: "ca-0340" }, { word: "records", ref: "ca-6274" }, { word: "feliços", ref: "ca-0287" }]
   - id: "ca-9506"
     target: "Hi ha alguna oficina postal per aquí?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #877125 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/877125)" }
-    bases: [{ word: "Hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "alguna", base: "algun" }]
+    bases: [{ word: "Hi", base: "hi" }, { word: "ha", ref: "ca-0152" }, { word: "alguna", base: "algun" }]
   - id: "ca-9507"
     target: "Va explorar la selva amazònica."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12497771 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12497771)" }
-    bases: [{ word: "Va", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }, { word: "selva", base: "selva" }, { word: "amazònica", base: "amazònic" }]
+    bases: [{ word: "Va", ref: "ca-0154" }, { word: "la", base: "el" }, { word: "selva", base: "selva" }, { word: "amazònica", base: "amazònic" }]
   - id: "ca-9508"
     target: "Val la pena explorar-ho."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12501667 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12501667)" }
-    bases: [{ word: "Val", base: "valer" }, { word: "la", ref: "ca-0041" }, { word: "pena", base: "pena" }, { word: "ho", ref: "ca-0041" }]
+    bases: [{ word: "Val", base: "valer" }, { word: "la", base: "el" }, { word: "pena", base: "pena" }, { word: "ho", base: "ho" }]
   - id: "ca-9509"
     target: "Este lloc em porta molts records."
     pos: "phrase"
@@ -78,4 +72,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5073678 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073678)" }
-    bases: [{ word: "Este", base: "este" }, { word: "lloc", base: "lloc" }, { word: "molts", ref: "ca-0194" }, { word: "records", ref: "ca-6274" }, { word: "la", ref: "ca-0041" }, { word: "meua", ref: "ca-0052" }, { word: "infància", base: "infància" }]
+    bases: [{ word: "Este", base: "este" }, { word: "lloc", base: "lloc" }, { word: "molts", ref: "ca-0194" }, { word: "records", ref: "ca-6274" }, { word: "la", base: "el" }, { word: "meua", ref: "ca-0052" }, { word: "infància", base: "infància" }]

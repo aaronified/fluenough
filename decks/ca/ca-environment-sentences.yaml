@@ -12,7 +12,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1527510 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1527510)" }
-    bases: [{ word: "Ets", ref: "ca-0149" }, { word: "el", ref: "ca-0041" }, { word: "solet", ref: "ca-6526" }]
+    bases: [{ word: "Ets", ref: "ca-0149" }, { word: "el", base: "el" }, { word: "solet", ref: "ca-6526" }]
   - id: "ca-9801"
     target: "Molt soroll per no res."
     pos: "phrase"
@@ -35,7 +35,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #876062 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/876062)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "sembla", base: "semblar" }]
+    bases: [{ word: "El", base: "el" }, { word: "sembla", base: "semblar" }]
   - id: "ca-9805"
     target: "No puc aguantar aquest soroll."
     pos: "phrase"
@@ -53,7 +53,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #859422 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/859422)" }
-    bases: [{ word: "puc", ref: "ca-0157" }, { word: "suportar", base: "suportar" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "puc", ref: "ca-0157" }, { word: "suportar", base: "suportar" }, { word: "el", base: "el" }]
   - id: "ca-9808"
     target: "Com més amunt anem, més fresc és l'aire."
     pos: "phrase"
@@ -65,13 +65,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9726814 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9726814)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "música", ref: "ca-0430" }, { word: "envolta", base: "envoltar" }, { word: "les", ref: "ca-0041" }, { word: "nostres", ref: "ca-0055" }, { word: "vides", base: "vida" }, { word: "ho", ref: "ca-0041" }, { word: "fa", ref: "ca-0153" }, { word: "l'aire", ref: "ca-6525" }]
+    bases: [{ word: "La", base: "el" }, { word: "música", ref: "ca-0430" }, { word: "envolta", base: "envoltar" }, { word: "les", base: "el" }, { word: "nostres", ref: "ca-0055" }, { word: "vides", base: "vida" }, { word: "ho", base: "ho" }, { word: "fa", ref: "ca-0153" }, { word: "l'aire", ref: "ca-6525" }]
   - id: "ca-9810"
     target: "Hem de reduir la despesa per tal d'estalviar diners."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2491621 by jpgine, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2491621)" }
-    bases: [{ word: "Hem", ref: "ca-0152" }, { word: "la", ref: "ca-0041" }, { word: "despesa", base: "despesa" }, { word: "tal", base: "tal" }, { word: "d'estalviar", base: "estalviar" }]
+    bases: [{ word: "Hem", ref: "ca-0152" }, { word: "la", base: "el" }, { word: "despesa", base: "despesa" }, { word: "tal", base: "tal" }, { word: "d'estalviar", base: "estalviar" }]
   - id: "ca-9811"
     target: "Fa temps que vull inhalar un poc d'aire pur."
     pos: "phrase"

@@ -12,13 +12,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2795310 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2795310)" }
-    bases: [{ word: "Les", ref: "ca-0041" }, { word: "estacions", ref: "ca-0571" }, { word: "l'any", ref: "ca-0330" }, { word: "són", ref: "ca-0149" }]
+    bases: [{ word: "Les", base: "el" }, { word: "estacions", ref: "ca-0571" }, { word: "l'any", ref: "ca-0330" }, { word: "són", ref: "ca-0149" }]
   - id: "ca-8121"
     target: "La primavera porta dies càlids i flors que fan goig."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1987451 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1987451)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "dies", ref: "ca-0327" }, { word: "càlids", ref: "ca-1065" }, { word: "flors", base: "flor" }, { word: "que", base: "que" }, { word: "fan", ref: "ca-0153" }, { word: "goig", base: "goig" }]
+    bases: [{ word: "La", base: "el" }, { word: "dies", ref: "ca-0327" }, { word: "càlids", ref: "ca-1065" }, { word: "flors", base: "flor" }, { word: "que", base: "que" }, { word: "fan", ref: "ca-0153" }, { word: "goig", base: "goig" }]
   - id: "ca-8122"
     target: "Començà a ploure."
     pos: "phrase"
@@ -36,7 +36,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2784259 by robbieheslop, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2784259)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "està", ref: "ca-0150" }]
+    bases: [{ word: "El", base: "el" }, { word: "està", ref: "ca-0150" }]
   - id: "ca-8125"
     target: "L'ocell és al cel."
     pos: "phrase"
@@ -72,7 +72,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1524433 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1524433)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "ocells", ref: "ca-0755" }, { word: "volen", ref: "ca-0390" }, { word: "pel", ref: "ca-0344" }]
+    bases: [{ word: "Els", base: "el" }, { word: "ocells", ref: "ca-0755" }, { word: "volen", ref: "ca-0390" }, { word: "pel", ref: "ca-0344" }]
   - id: "ca-8131"
     target: "Avui no fa gaire calor."
     pos: "phrase"
@@ -84,7 +84,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5161297 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5161297)" }
-    bases: [{ word: "és", ref: "ca-0149" }, { word: "blanca", ref: "ca-0312" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "és", ref: "ca-0149" }, { word: "blanca", ref: "ca-0312" }, { word: "la", base: "el" }]
   - id: "ca-8133"
     target: "Aquest any no està plovent gaire."
     pos: "phrase"
@@ -96,31 +96,25 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #467462 by ynnck, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/467462)" }
-    bases: [{ word: "fa", ref: "ca-0153" }, { word: "fresca", ref: "ca-1066" }, { word: "s'hi", ref: "ca-0041" }, { word: "està", ref: "ca-0150" }]
+    bases: [{ word: "fa", ref: "ca-0153" }, { word: "fresca", ref: "ca-1066" }, { word: "s'hi", base: "hi" }, { word: "està", ref: "ca-0150" }]
   - id: "ca-8135"
     target: "Els dies de pluja em posen trist."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1557191 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1557191)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "dies", ref: "ca-0327" }, { word: "posen", ref: "ca-0190" }]
-  - id: "ca-8136"
-    target: "Es pot beure l'aigua de la pluja?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #5091796 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5091796)" }
-    bases: [{ word: "Es", ref: "ca-0041" }, { word: "pot", ref: "ca-0157" }, { word: "l'aigua", ref: "ca-0010" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "Els", base: "el" }, { word: "dies", ref: "ca-0327" }, { word: "posen", ref: "ca-0190" }]
   - id: "ca-8137"
     target: "El meu avi té el cabell blanc com la neu."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1539114 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1539114)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "té", ref: "ca-0151" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "El", base: "el" }, { word: "té", ref: "ca-0151" }, { word: "la", base: "el" }]
   - id: "ca-8138"
     target: "Hi havia poca gent a la platja perquè hi havia plogut."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9722500 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9722500)" }
-    bases: [{ word: "Hi", ref: "ca-0041" }, { word: "havia", ref: "ca-0152" }, { word: "poca", ref: "ca-0195" }, { word: "la", ref: "ca-0041" }, { word: "plogut", ref: "ca-1034" }]
+    bases: [{ word: "Hi", base: "hi" }, { word: "havia", ref: "ca-0152" }, { word: "poca", ref: "ca-0195" }, { word: "la", base: "el" }, { word: "plogut", ref: "ca-1034" }]
   - id: "ca-8139"
     target: "M'estic dret a l'ombra."
     pos: "phrase"
@@ -132,25 +126,25 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13238742 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13238742)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "fals", base: "fals" }]
+    bases: [{ word: "El", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "fals", base: "fals" }]
   - id: "ca-8141"
     target: "Els pensaments són núvols."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13641880 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13641880)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "pensaments", base: "pensament" }, { word: "són", ref: "ca-0149" }, { word: "núvols", ref: "ca-1030" }]
+    bases: [{ word: "Els", base: "el" }, { word: "pensaments", base: "pensament" }, { word: "són", ref: "ca-0149" }, { word: "núvols", ref: "ca-1030" }]
   - id: "ca-8142"
     target: "Les vacances d'estiu arribaran aviat."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1448161 by el_vecino, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1448161)" }
-    bases: [{ word: "Les", ref: "ca-0041" }, { word: "vacances", base: "vacança" }, { word: "d'estiu", ref: "ca-1048" }, { word: "arribaran", ref: "ca-0181" }]
+    bases: [{ word: "Les", base: "el" }, { word: "vacances", base: "vacança" }, { word: "d'estiu", ref: "ca-1048" }, { word: "arribaran", ref: "ca-0181" }]
   - id: "ca-8143"
     target: "La seva temperatura és normal."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3496384 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3496384)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }, { word: "és", ref: "ca-0149" }, { word: "normal", base: "normal" }]
+    bases: [{ word: "La", base: "el" }, { word: "seva", ref: "ca-0054" }, { word: "és", ref: "ca-0149" }, { word: "normal", base: "normal" }]
   - id: "ca-8144"
     target: "Que fa calor a fora?"
     pos: "phrase"

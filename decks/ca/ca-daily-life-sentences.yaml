@@ -13,12 +13,6 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13977920 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13977920)" }
     bases: [{ word: "me", ref: "ca-0048" }, { word: "dutxo", ref: "ca-1018" }]
-  - id: "ca-8061"
-    target: "Ella es dutxa."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #6963152 by diegohn, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6963152)" }
-    bases: [{ word: "es", ref: "ca-0041" }, { word: "dutxa", ref: "ca-1018" }]
   - id: "ca-8062"
     target: "us heu adormit?"
     pos: "phrase"
@@ -60,25 +54,25 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5457331 by arudj, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5457331)" }
-    bases: [{ word: "Estava", ref: "ca-0150" }, { word: "la", ref: "ca-0041" }, { word: "dutxa", ref: "ca-1018" }, { word: "ha", ref: "ca-0152" }, { word: "sonat", base: "sonat" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "Estava", ref: "ca-0150" }, { word: "la", base: "el" }, { word: "dutxa", ref: "ca-1018" }, { word: "ha", ref: "ca-0152" }, { word: "sonat", base: "sonat" }, { word: "el", base: "el" }]
   - id: "ca-8069"
     target: "La noia vestida de blanc és la seva xicota."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9976284 by txellgb, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9976284)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "vestida", ref: "ca-1019" }, { word: "és", ref: "ca-0149" }, { word: "seva", ref: "ca-0054" }, { word: "xicota", base: "xicot" }]
+    bases: [{ word: "La", base: "el" }, { word: "vestida", ref: "ca-1019" }, { word: "és", ref: "ca-0149" }, { word: "seva", ref: "ca-0054" }, { word: "xicota", base: "xicot" }]
   - id: "ca-8070"
     target: "De vegades sento el meu pare cantar a la dutxa."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9825894 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9825894)" }
-    bases: [{ word: "vegades", base: "vegada" }, { word: "sento", ref: "ca-0377" }, { word: "el", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "dutxa", ref: "ca-1018" }]
+    bases: [{ word: "vegades", base: "vegada" }, { word: "sento", ref: "ca-0377" }, { word: "el", base: "el" }, { word: "la", base: "el" }, { word: "dutxa", ref: "ca-1018" }]
   - id: "ca-8071"
     target: "Tot el que hi ha a aquest món no és més que un somni."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1979342 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1979342)" }
-    bases: [{ word: "el", ref: "ca-0041" }, { word: "que", base: "que" }, { word: "hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "és", ref: "ca-0149" }]
+    bases: [{ word: "el", base: "el" }, { word: "que", base: "que" }, { word: "hi", base: "hi" }, { word: "ha", ref: "ca-0152" }, { word: "és", ref: "ca-0149" }]
   - id: "ca-8072"
     target: "S'ha despertat d'hora aquest matí."
     pos: "phrase"
@@ -90,19 +84,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1758552 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1758552)" }
-    bases: [{ word: "Fes", ref: "ca-0153" }, { word: "el", ref: "ca-0041" }, { word: "favor", base: "favor" }, { word: "que", base: "que" }, { word: "farem", ref: "ca-0153" }]
+    bases: [{ word: "Fes", ref: "ca-0153" }, { word: "el", base: "el" }, { word: "favor", base: "favor" }, { word: "que", base: "que" }, { word: "farem", ref: "ca-0153" }]
   - id: "ca-8074"
     target: "Crec que els somnis no sempre són falsos."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5091744 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5091744)" }
-    bases: [{ word: "Crec", base: "creure" }, { word: "que", base: "que" }, { word: "els", ref: "ca-0041" }, { word: "somnis", ref: "ca-1022" }, { word: "són", ref: "ca-0149" }, { word: "falsos", base: "fals" }]
-  - id: "ca-8075"
-    target: "Si us plau, interpreta els meus somnis estranys."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9812889 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9812889)" }
-    bases: [{ word: "Si", ref: "ca-0041" }, { word: "plau", base: "plaure" }, { word: "interpreta", base: "interpretar" }, { word: "els", ref: "ca-0041" }, { word: "meus", ref: "ca-0052" }, { word: "somnis", ref: "ca-1022" }, { word: "estranys", base: "estrany" }]
+    bases: [{ word: "Crec", base: "creure" }, { word: "que", base: "que" }, { word: "els", base: "el" }, { word: "somnis", ref: "ca-1022" }, { word: "són", ref: "ca-0149" }, { word: "falsos", base: "fals" }]
   - id: "ca-8076"
     target: "Cada dia que passa és un pas més cap al somni definitiu."
     pos: "phrase"

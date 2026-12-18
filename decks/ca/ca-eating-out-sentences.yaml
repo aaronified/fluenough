@@ -12,7 +12,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12501671 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12501671)" }
-    bases: [{ word: "Val", ref: "ca-1553" }, { word: "la", ref: "ca-0041" }, { word: "pena", ref: "ca-1894" }, { word: "ho", ref: "ca-0041" }]
+    bases: [{ word: "Val", ref: "ca-1553" }, { word: "la", base: "el" }, { word: "pena", ref: "ca-1894" }, { word: "ho", base: "ho" }]
   - id: "ca-8421"
     target: "Tingui en compte l'opinió pública."
     pos: "phrase"
@@ -42,4 +42,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3805161 by jaumeortola, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3805161)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "longevitat", base: "longevitat" }, { word: "és", ref: "ca-0149" }, { word: "els", ref: "ca-0041" }]
+    bases: [{ word: "El", base: "el" }, { word: "la", base: "el" }, { word: "longevitat", base: "longevitat" }, { word: "és", ref: "ca-0149" }, { word: "els", base: "el" }]

@@ -24,25 +24,25 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12495731 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495731)" }
-    bases: [{ word: "hem", ref: "ca-0152" }, { word: "pagat", ref: "ca-0370" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "hem", ref: "ca-0152" }, { word: "pagat", ref: "ca-0370" }, { word: "el", base: "el" }]
   - id: "ca-9563"
     target: "Passi-ho bé a la seva cita."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9808832 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9808832)" }
-    bases: [{ word: "Passi", ref: "ca-0396" }, { word: "ho", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }]
+    bases: [{ word: "Passi", ref: "ca-0396" }, { word: "ho", base: "ho" }, { word: "la", base: "el" }, { word: "seva", ref: "ca-0054" }]
   - id: "ca-9564"
     target: "Passa-t'ho bé en la teva cita."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9808833 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9808833)" }
-    bases: [{ word: "Passa", ref: "ca-0396" }, { word: "t'ho", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "teva", ref: "ca-0053" }]
+    bases: [{ word: "Passa", ref: "ca-0396" }, { word: "t'ho", base: "ho" }, { word: "la", base: "el" }, { word: "teva", ref: "ca-0053" }]
   - id: "ca-9565"
     target: "Passeu-vos-ho bé en la vostra cita."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9808834 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9808834)" }
-    bases: [{ word: "Passeu", ref: "ca-0396" }, { word: "vos", ref: "ca-0051" }, { word: "ho", ref: "ca-0041" }, { word: "la", ref: "ca-0041" }, { word: "vostra", ref: "ca-0056" }]
+    bases: [{ word: "Passeu", ref: "ca-0396" }, { word: "vos", ref: "ca-0051" }, { word: "ho", base: "ho" }, { word: "la", base: "el" }, { word: "vostra", ref: "ca-0056" }]
   - id: "ca-9566"
     target: "Teniu assegurança mèdica?"
     pos: "phrase"
@@ -78,7 +78,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #878051 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/878051)" }
-    bases: [{ word: "m'interessa", base: "interessar" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }, { word: "vida", base: "vida" }, { word: "privada", ref: "ca-6334" }]
+    bases: [{ word: "m'interessa", base: "interessar" }, { word: "la", base: "el" }, { word: "seva", ref: "ca-0054" }, { word: "vida", base: "vida" }, { word: "privada", ref: "ca-6334" }]
   - id: "ca-9572"
     target: "Quants paquets de cigarrets fuma al dia?"
     pos: "phrase"

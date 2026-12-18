@@ -18,13 +18,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #877442 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/877442)" }
-    bases: [{ word: "sap", ref: "ca-0158" }, { word: "greu", base: "greu" }, { word: "d'informar", ref: "ca-6150" }, { word: "la", ref: "ca-0041" }, { word: "mala", ref: "ca-0199" }]
+    bases: [{ word: "sap", ref: "ca-0158" }, { word: "greu", base: "greu" }, { word: "d'informar", ref: "ca-6150" }, { word: "la", base: "el" }, { word: "mala", ref: "ca-0199" }]
   - id: "ca-9382"
     target: "Sembla que ningú fa cas de les seves opinions."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #856427 by kurisu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/856427)" }
-    bases: [{ word: "Sembla", base: "semblar" }, { word: "que", base: "que" }, { word: "fa", ref: "ca-0153" }, { word: "les", ref: "ca-0041" }, { word: "seves", ref: "ca-0054" }, { word: "opinions", ref: "ca-6165" }]
+    bases: [{ word: "Sembla", base: "semblar" }, { word: "que", base: "que" }, { word: "fa", ref: "ca-0153" }, { word: "les", base: "el" }, { word: "seves", ref: "ca-0054" }, { word: "opinions", ref: "ca-6165" }]
   - id: "ca-9383"
     target: "Tens bones notícies?"
     pos: "phrase"
@@ -36,7 +36,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #865227 by jabujavi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/865227)" }
-    bases: [{ word: "Fes", ref: "ca-0153" }, { word: "la", ref: "ca-0041" }, { word: "teua", ref: "ca-0053" }]
+    bases: [{ word: "Fes", ref: "ca-0153" }, { word: "la", base: "el" }, { word: "teua", ref: "ca-0053" }]
   - id: "ca-9385"
     target: "És una bona notícia?"
     pos: "phrase"
@@ -60,25 +60,19 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9976213 by txellgb, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9976213)" }
-    bases: [{ word: "Ho", ref: "ca-0041" }, { word: "has", ref: "ca-0152" }]
+    bases: [{ word: "Ho", base: "ho" }, { word: "has", ref: "ca-0152" }]
   - id: "ca-9389"
     target: "Aquesta és la seva opinió."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1448142 by el_vecino, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1448142)" }
-    bases: [{ word: "Aquesta", ref: "ca-0057" }, { word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }]
+    bases: [{ word: "Aquesta", ref: "ca-0057" }, { word: "és", ref: "ca-0149" }, { word: "la", base: "el" }, { word: "seva", ref: "ca-0054" }]
   - id: "ca-9390"
     target: "Com s'han fet tan rics?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1524360 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1524360)" }
     bases: [{ word: "s'han", ref: "ca-0152" }, { word: "rics", ref: "ca-0283" }]
-  - id: "ca-9391"
-    target: "Segons la seva opinió, si."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1527501 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1527501)" }
-    bases: [{ word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }, { word: "si", ref: "ca-0041" }]
   - id: "ca-9392"
     target: "Va llegir ella aquest article?"
     pos: "phrase"
@@ -90,37 +84,37 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9976208 by txellgb, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9976208)" }
-    bases: [{ word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "és", ref: "ca-0149" }, { word: "la", base: "el" }]
   - id: "ca-9394"
     target: "No vull la teva opinió."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12497821 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12497821)" }
-    bases: [{ word: "vull", ref: "ca-0156" }, { word: "la", ref: "ca-0041" }, { word: "teva", ref: "ca-0053" }]
+    bases: [{ word: "vull", ref: "ca-0156" }, { word: "la", base: "el" }, { word: "teva", ref: "ca-0053" }]
   - id: "ca-9395"
     target: "Hi ha hagut un accident."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12498275 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12498275)" }
-    bases: [{ word: "Hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "hagut", ref: "ca-0152" }]
+    bases: [{ word: "Hi", base: "hi" }, { word: "ha", ref: "ca-0152" }, { word: "hagut", ref: "ca-0152" }]
   - id: "ca-9396"
     target: "La inundació va fer molt de mal."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1971605 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1971605)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }]
+    bases: [{ word: "La", base: "el" }, { word: "va", ref: "ca-0154" }]
   - id: "ca-9397"
     target: "Ell podria canviar la seva opinió després."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #8902470 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8902470)" }
-    bases: [{ word: "podria", ref: "ca-0157" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }]
+    bases: [{ word: "podria", ref: "ca-0157" }, { word: "la", base: "el" }, { word: "seva", ref: "ca-0054" }]
   - id: "ca-9398"
     target: "La teua opinió és important per a mi."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5073712 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073712)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "teua", ref: "ca-0053" }, { word: "és", ref: "ca-0149" }, { word: "mi", ref: "ca-0041" }]
+    bases: [{ word: "La", base: "el" }, { word: "teua", ref: "ca-0053" }, { word: "és", ref: "ca-0149" }, { word: "mi", base: "jo" }]
   - id: "ca-9399"
     target: "És bo per a nosaltres entendre altres cultures."
     pos: "phrase"
@@ -144,7 +138,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12495388 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495388)" }
-    bases: [{ word: "Has", ref: "ca-0152" }, { word: "els", ref: "ca-0041" }, { word: "entrepans", base: "entrepà" }]
+    bases: [{ word: "Has", ref: "ca-0152" }, { word: "els", base: "el" }, { word: "entrepans", base: "entrepà" }]
   - id: "ca-9403"
     target: "És un esdeveniment religiós."
     pos: "phrase"

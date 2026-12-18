@@ -18,25 +18,25 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9722388 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9722388)" }
-    bases: [{ word: "hi", ref: "ca-0041" }, { word: "hem", ref: "ca-0152" }]
+    bases: [{ word: "hi", base: "hi" }, { word: "hem", ref: "ca-0152" }]
   - id: "ca-9202"
     target: "El nostre planeta és bonic."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #11411011 by janTuki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11411011)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }]
+    bases: [{ word: "El", base: "el" }, { word: "és", ref: "ca-0149" }]
   - id: "ca-9203"
     target: "Quant de temps hi ha estat?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1539165 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1539165)" }
-    bases: [{ word: "hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }]
+    bases: [{ word: "hi", base: "hi" }, { word: "ha", ref: "ca-0152" }]
   - id: "ca-9204"
     target: "La gent sempre ha estat així."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13976953 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13976953)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }]
+    bases: [{ word: "La", base: "el" }, { word: "ha", ref: "ca-0152" }]
   - id: "ca-9205"
     target: "Ell no ha jugat mai al golf."
     pos: "phrase"
@@ -78,7 +78,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10665469 by cristinae, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10665469)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "identificat", base: "identificar" }]
+    bases: [{ word: "El", base: "el" }, { word: "ha", ref: "ca-0152" }, { word: "identificat", base: "identificar" }]
   - id: "ca-9212"
     target: "He estat bevent molta aigua últimament."
     pos: "phrase"
@@ -97,12 +97,6 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12495747 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495747)" }
     bases: [{ word: "He", ref: "ca-0152" }, { word: "pensant", ref: "ca-0176" }, { word: "negoci", base: "negoci" }]
-  - id: "ca-9215"
-    target: "Què tal si anem a jugar a golf aquesta tarda?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1758412 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1758412)" }
-    bases: [{ word: "tal", base: "tal" }, { word: "si", ref: "ca-0041" }, { word: "anem", ref: "ca-0154" }, { word: "aquesta", ref: "ca-0057" }]
   - id: "ca-9216"
     target: "He estat molt ocupat recentment."
     pos: "phrase"
@@ -114,4 +108,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2936741 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2936741)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "literatura", base: "literatura" }, { word: "és", ref: "ca-0149" }, { word: "el", ref: "ca-0041" }, { word: "futur", base: "futur" }, { word: "d'una", ref: "ca-0009" }]
+    bases: [{ word: "La", base: "el" }, { word: "literatura", base: "literatura" }, { word: "és", ref: "ca-0149" }, { word: "el", base: "el" }, { word: "futur", base: "futur" }, { word: "d'una", ref: "ca-0009" }]
