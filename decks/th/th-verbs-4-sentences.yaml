@@ -7,7 +7,20 @@ license: "CC-BY-SA-4.0"
 source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
 tags: ["beginner", "unreviewed"]
 cards:
-  - id: "th-9481"
+  - id: "th-9475"
+    target: "เธอบอกลา"
+    reading: "təə bɔ̀ɔk laa"
+    ipa: "tʰɤː˧ bɔːk̚˨˩ laː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เธอ", "บอก", "ลา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7879002" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "บอก", "ref": "th-0472" }
+      - { "word": "ลา", "ref": "th-7172" }
+  - id: "th-9476"
     target: "คุณบ่นตลอด"
     reading: "khun bòn dtà-lɔ̀ɔt"
     ipa: "kʰun˧ bon˨˩ ta˨˩.lɔːt̚˨˩"
@@ -20,7 +33,21 @@ cards:
       - { "word": "คุณ", "ref": "th-0004" }
       - { "word": "บ่น", "ref": "th-6861" }
       - { "word": "ตลอด", "ref": "th-0244" }
-  - id: "th-9482"
+  - id: "th-9477"
+    target: "ฉันจะไม่ตาย"
+    reading: "chǎn jà mâi dtaai"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ maj˥˩ taːj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "จะ", "ไม่", "ตาย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1792798" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ตาย", "ref": "th-7169" }
+  - id: "th-9478"
     target: "ฉันไม่ยอมแพ้"
     reading: "chǎn mâi yɔɔm-pɛ́ɛ"
     ipa: "tɕʰan˩˩˦ maj˥˩ jɔːm˧.pʰɛː˦˥"
@@ -33,7 +60,21 @@ cards:
       - { "word": "ฉัน", "ref": "th-0003" }
       - { "word": "ไม่", "ref": "th-0002" }
       - { "word": "ยอมแพ้", "ref": "th-6824" }
-  - id: "th-9483"
+  - id: "th-9479"
+    target: "ฉันจะไม่โกหก"
+    reading: "chǎn jà mâi goo-hòk"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ maj˥˩ koː˧.hok̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "จะ", "ไม่", "โกหก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720194" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "โกหก", "ref": "th-7171" }
+  - id: "th-9480"
     target: "คุณสร้างอะไร?"
     reading: "khun sâang à-rai"
     ipa: "kʰun˧ saːŋ˥˩ ʔa˨˩.raj˧"
@@ -46,7 +87,33 @@ cards:
       - { "word": "คุณ", "ref": "th-0004" }
       - { "word": "สร้าง", "ref": "th-6858" }
       - { "word": "อะไร", "ref": "th-0031" }
-  - id: "th-9484"
+  - id: "th-9481"
+    target: "พวกเขาโกหกคุณ"
+    reading: "pûuak-kǎo goo-hòk khun"
+    ipa: "pʰua̯k̚˥˩.kʰaw˩˩˦ koː˧.hok̚˨˩ kʰun˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["พวกเขา", "โกหก", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8718048" }
+    bases:
+      - { "word": "พวกเขา", "ref": "th-0050" }
+      - { "word": "โกหก", "ref": "th-7171" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-9482"
+    target: "ฉันไม่ได้โกหก"
+    reading: "chǎn mâi-dâi goo-hòk"
+    ipa: "tɕʰan˩˩˦ maj˥˩.daj˥˩ koː˧.hok̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ไม่ได้", "โกหก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720220" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่ได้", "ref": "th-5458" }
+      - { "word": "โกหก", "ref": "th-7171" }
+  - id: "th-9483"
     target: "เราจะแก้ไขมัน"
     reading: "rao jà gɛ̂ɛ-kǎi man"
     ipa: "raw˧ tɕaʔ˨˩ kɛː˥˩.kʰaj˩˩˦ man˧"
@@ -60,7 +127,7 @@ cards:
       - { "word": "จะ", "ref": "th-0225" }
       - { "word": "แก้ไข", "ref": "th-6877" }
       - { "word": "มัน", "ref": "th-0048" }
-  - id: "th-9485"
+  - id: "th-9484"
     target: "มันอาจเป็นจริง"
     reading: "man àat bpen jing"
     ipa: "man˧ ʔaːt̚˨˩ pen˧ tɕiŋ˧"
@@ -74,73 +141,3 @@ cards:
       - { "word": "อาจ", "ref": "th-6868" }
       - { "word": "เป็น", "ref": "th-0143" }
       - { "word": "จริง", "ref": "th-0256" }
-  - id: "th-9486"
-    target: "คุณจอดรถที่ไหน"
-    reading: "khun jɔ̀ɔt rót tîi-nǎi"
-    ipa: "kʰun˧ tɕɔːt̚˨˩ rot̚˦˥ tʰiː˥˩.naj˩˩˦"
-    pos: "phrase"
-    tags: ["sentences"]
-    words: ["คุณ", "จอด", "รถ", "ที่ไหน"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10239085" }
-    bases:
-      - { "word": "คุณ", "ref": "th-0004" }
-      - { "word": "จอด", "ref": "th-6827" }
-      - { "word": "รถ", "ref": "th-0699" }
-      - { "word": "ที่ไหน", "ref": "th-0033" }
-  - id: "th-9487"
-    target: "ฉันปฏิเสธไม่ได้"
-    reading: "chǎn bpà-dtì-sèet mâi-dâi"
-    ipa: "tɕʰan˩˩˦ pa˨˩.ti˨˩.seːt̚˨˩ maj˥˩.daj˥˩"
-    pos: "phrase"
-    tags: ["sentences"]
-    words: ["ฉัน", "ปฏิเสธ", "ไม่ได้"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8681592" }
-    bases:
-      - { "word": "ฉัน", "ref": "th-0003" }
-      - { "word": "ปฏิเสธ", "ref": "th-6817" }
-      - { "word": "ไม่ได้", "ref": "th-5458" }
-  - id: "th-9488"
-    target: "คุณต้องแก้ไขมัน"
-    reading: "khun dtɔ̂ng gɛ̂ɛ-kǎi man"
-    ipa: "kʰun˧ tɔŋ˥˩ kɛː˥˩.kʰaj˩˩˦ man˧"
-    pos: "phrase"
-    tags: ["sentences"]
-    words: ["คุณ", "ต้อง", "แก้ไข", "มัน"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10455729" }
-    bases:
-      - { "word": "คุณ", "ref": "th-0004" }
-      - { "word": "ต้อง", "ref": "th-0189" }
-      - { "word": "แก้ไข", "ref": "th-6877" }
-      - { "word": "มัน", "ref": "th-0048" }
-  - id: "th-9489"
-    target: "คุณควรจะพักผ่อนนะ"
-    reading: "khun kuuan jà pák-pɔ̀n ná"
-    ipa: "kʰun˧ kʰua̯n˧ tɕaʔ˨˩ pʰak̚˦˥.pʰɔn˨˩ naʔ˦˥"
-    pos: "phrase"
-    tags: ["sentences"]
-    words: ["คุณ", "ควร", "จะ", "พักผ่อน", "นะ"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10081801" }
-    bases:
-      - { "word": "คุณ", "ref": "th-0004" }
-      - { "word": "ควร", "ref": "th-0510" }
-      - { "word": "จะ", "ref": "th-0225" }
-      - { "word": "พักผ่อน", "ref": "th-6849" }
-      - { "word": "นะ", "ref": "th-0249" }
-  - id: "th-9490"
-    target: "คุณควรเริ่มต้นทันที"
-    reading: "khun kuuan rə̂əm-dtôn tan-tii"
-    ipa: "kʰun˧ kʰua̯n˧ rɤːm˥˩.ton˥˩ tʰan˧.tʰiː˧"
-    pos: "phrase"
-    tags: ["sentences"]
-    words: ["คุณ", "ควร", "เริ่มต้น", "ทันที"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8673154" }
-    bases:
-      - { "word": "คุณ", "ref": "th-0004" }
-      - { "word": "ควร", "ref": "th-0510" }
-      - { "word": "เริ่มต้น", "ref": "th-6829" }
-      - { "word": "ทันที", "ref": "th-0231" }

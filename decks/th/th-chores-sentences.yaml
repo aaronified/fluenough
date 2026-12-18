@@ -7,7 +7,7 @@ license: "CC-BY-SA-4.0"
 source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
 tags: ["beginner", "unreviewed"]
 cards:
-  - id: "th-9166"
+  - id: "th-9162"
     target: "เรายังไม่ได้ล้างมือ"
     reading: "rao yang mâi-dâi láang-mʉʉ"
     ipa: "raw˧ jaŋ˧ maj˥˩.daj˥˩ laːŋ˦˥.mɯː˧"
@@ -21,7 +21,7 @@ cards:
       - { "word": "ยัง", "base": "ยัง", "reading": "yang" }
       - { "word": "ไม่ได้", "ref": "th-5458" }
       - { "word": "ล้างมือ", "ref": "th-5410" }
-  - id: "th-9167"
+  - id: "th-9163"
     target: "ล้างหน้าและมือของคุณ"
     reading: "láang-nâa láe mʉʉ kɔ̌ɔng khun"
     ipa: "laːŋ˦˥.naː˥˩ lɛ˥ mɯː˧ kʰɔːŋ˩˩˦ kʰun˧"
@@ -34,9 +34,26 @@ cards:
       - { "word": "ล้างหน้า", "ref": "th-5414" }
       - { "word": "และ", "ref": "th-0005" }
       - { "word": "มือ", "ref": "th-0731" }
-      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
       - { "word": "คุณ", "ref": "th-0004" }
-  - id: "th-9168"
+  - id: "th-9164"
+    target: "คุณซักรีดเสื้อผ้าของตัวเองหรือไม่?"
+    reading: "khun sák-rîit sʉ̂ʉa-pâa kɔ̌ɔng dtuua-eeng rǔe mâi"
+    ipa: "kʰun˧ sak̚˦˥.riːt̚˥˩ sɯa̯˥˩.pʰaː˥˩ kʰɔːŋ˩˩˦ tua̯˧.ʔeːŋ˧ rɯ˩˩˦ maj˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ซักรีด", "เสื้อผ้า", "ของ", "ตัวเอง", "หรือ", "ไม่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7789806" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ซักรีด", "ref": "th-7098" }
+      - { "word": "เสื้อผ้า", "ref": "th-0907" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "ตัวเอง", "ref": "th-0052" }
+      - { "word": "หรือ", "ref": "th-0006" }
+      - { "word": "ไม่", "ref": "th-0002" }
+  - id: "th-9165"
     target: "อย่าลืมล้างมือนะ"
     reading: "yàa lʉʉm láang-mʉʉ ná"
     ipa: "jaː˨˩ lɯːm˧ laːŋ˦˥.mɯː˧ naʔ˦˥"

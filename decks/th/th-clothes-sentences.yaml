@@ -7,7 +7,7 @@ license: "CC-BY-SA-4.0"
 source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
 tags: ["beginner", "unreviewed"]
 cards:
-  - id: "th-9173"
+  - id: "th-9171"
     target: "ถอดหมวกของคุณ"
     reading: "tɔ̀ɔt mùuak kɔ̌ɔng khun"
     ipa: "tʰɔːt̚˨˩ mua̯k̚˨˩ kʰɔːŋ˩˩˦ kʰun˧"
@@ -19,9 +19,9 @@ cards:
     bases:
       - { "word": "ถอด", "ref": "th-0501" }
       - { "word": "หมวก", "ref": "th-0903" }
-      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
       - { "word": "คุณ", "ref": "th-0004" }
-  - id: "th-9174"
+  - id: "th-9172"
     target: "ถอดเสื้อของคุณ"
     reading: "tɔ̀ɔt sʉ̂ʉa kɔ̌ɔng khun"
     ipa: "tʰɔːt̚˨˩ sɯa̯˥˩ kʰɔːŋ˩˩˦ kʰun˧"
@@ -33,9 +33,9 @@ cards:
     bases:
       - { "word": "ถอด", "ref": "th-0501" }
       - { "word": "เสื้อ", "ref": "th-0898" }
-      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
       - { "word": "คุณ", "ref": "th-0004" }
-  - id: "th-9175"
+  - id: "th-9173"
     target: "ฉันชอบซื้อเสื้อผ้า"
     reading: "chǎn chɔ̂ɔp sʉ́ʉ sʉ̂ʉa-pâa"
     ipa: "tɕʰan˩˩˦ tɕʰɔːp̚˥˩ sɯː˦˥ sɯa̯˥˩.pʰaː˥˩"
@@ -49,7 +49,7 @@ cards:
       - { "word": "ชอบ", "ref": "th-0142" }
       - { "word": "ซื้อ", "ref": "th-0178" }
       - { "word": "เสื้อผ้า", "ref": "th-0907" }
-  - id: "th-9176"
+  - id: "th-9174"
     target: "กรุณาถอดถุงเท้าของคุณ"
     reading: "karunaa tɔ̀ɔt tǔng-táao kɔ̌ɔng khun"
     ipa: "kaː˧ ruː˧ naː˧ tʰɔːt̚˨˩ tʰuŋ˩˩˦.tʰaːw˦˥ kʰɔːŋ˩˩˦ kʰun˧"
@@ -62,9 +62,9 @@ cards:
       - { "word": "กรุณา", "base": "กรุณา", "reading": "karunaa" }
       - { "word": "ถอด", "ref": "th-0501" }
       - { "word": "ถุงเท้า", "ref": "th-0902" }
-      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
       - { "word": "คุณ", "ref": "th-0004" }
-  - id: "th-9177"
+  - id: "th-9175"
     target: "คุณใส่ผ้าพันคอบ่อยไหม"
     reading: "khun sài pâa-pan-kɔɔ bɔ̀i mǎi"
     ipa: "kʰun˧ saj˨˩ pʰaː˥˩.pʰan˧.kʰɔː˧ bɔj˨˩ maj˩˩˦"
@@ -78,18 +78,4 @@ cards:
       - { "word": "ใส่", "ref": "th-0500" }
       - { "word": "ผ้าพันคอ", "ref": "th-0904" }
       - { "word": "บ่อย", "ref": "th-0228" }
-      - { "word": "ไหม", "ref": "th-0039" }
-  - id: "th-9178"
-    target: "ทอมมีผ้าพันคอไหม"
-    reading: "tɔm mii pâa-pan-kɔɔ mǎi"
-    ipa: "tʰɔm˧ miː˧ pʰaː˥˩.pʰan˧.kʰɔː˧ maj˩˩˦"
-    pos: "phrase"
-    tags: ["sentences"]
-    words: ["ทอม", "มี", "ผ้าพันคอ", "ไหม"]
-    notes:
-      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671211" }
-    bases:
-      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
-      - { "word": "มี", "ref": "th-0144" }
-      - { "word": "ผ้าพันคอ", "ref": "th-0904" }
       - { "word": "ไหม", "ref": "th-0039" }
