@@ -120,12 +120,14 @@ units:
       - { id: "sounds-alike", text: { "en": "Pairs said one after the other: ĉu and ŝu, ĝi and ĵi, haro and ĥoro" } }
     reading_passages:
       - { id: "six-letters", text: { "en": "A short list of everyday words spelled with ĉ, ĝ, ĥ, ĵ, ŝ and ŭ, and the same words typed in the x-system" } }
-  - planned: { id: "eo-questions", theme: "questions", words: 15 }
+  - decks: ["eo-questions", "*"]
+    words: 15
     listening_passages:
       - { id: "asking-around", text: { "en": "Asking who, what, where and when at a station" } }
     reading_passages:
       - { id: "tourist-leaflet", text: { "en": "A leaflet answering the questions a visitor asks" } }
-  - planned: { id: "eo-addressing", theme: "addressing", words: 15 }
+  - decks: ["eo-addressing", "*"]
+    words: 15
     listening_passages:
       - { id: "meeting-a-neighbour", text: { "en": "Greeting a neighbour and an older stranger with vi, sinjoro and sinjorino" } }
     reading_passages:
@@ -172,7 +174,8 @@ units:
       - { id: "how-often", text: { "en": "Saying how often and how well things are done: jam, ankoraŭ, ofte, tre" } }
     reading_passages:
       - { id: "habit-survey", text: { "en": "A short survey about everyday habits" } }
-  - planned: { id: "eo-quantities", theme: "quantities", words: 25 }
+  - decks: ["eo-quantities", "*"]
+    words: 25
     listening_passages:
       - { id: "at-the-grocers", text: { "en": "Asking how much and how many at a grocer's" } }
     reading_passages:
@@ -247,7 +250,8 @@ units:
     reading_passages:
       - { id: "business-card", text: { "en": "A business card and a short job description" } }
   # Few roots (cent, mil, miliono); the rest is built: dudek, tricent.
-  - planned: { id: "eo-numbers-big", theme: "numbers-big", words: 20 }
+  - decks: ["eo-numbers-big", "*"]
+    words: 20
     listening_passages:
       - { id: "big-numbers", text: { "en": "Hearing prices, years and phone numbers" } }
     reading_passages:
@@ -263,7 +267,8 @@ units:
       - { id: "at-the-market", text: { "en": "Buying fruit and vegetables at a market stall" } }
     reading_passages:
       - { id: "market-price-board", text: { "en": "A price board at a market" } }
-  - planned: { id: "eo-groceries", theme: "groceries", words: 40 }
+  - decks: ["eo-groceries", "*"]
+    words: 40
     listening_passages:
       - { id: "shopping-list-aloud", text: { "en": "Two people go through a shopping list" } }
     reading_passages:
@@ -286,7 +291,8 @@ units:
       - { id: "bus-stop", text: { "en": "Asking which bus goes to the centre" } }
     reading_passages:
       - { id: "timetable", text: { "en": "A bus and tram timetable" } }
-  - planned: { id: "eo-directions", theme: "directions", words: 30 }
+  - decks: ["eo-directions", "*"]
+    words: 30
     listening_passages:
       - { id: "asking-the-way", text: { "en": "Asking the way to the station and being told" } }
     reading_passages:
@@ -340,7 +346,8 @@ units:
       - { id: "can-want-must", text: { "en": "Saying what you can, want and must do this weekend" } }
     reading_passages:
       - { id: "invitation-note", text: { "en": "A note inviting a friend, with what each can bring" } }
-  - planned: { id: "eo-help", theme: "help", words: 20 }
+  - decks: ["eo-help", "*"]
+    words: 20
     listening_passages:
       - { id: "lost-in-the-city", text: { "en": "Asking for help when lost" } }
     reading_passages:
@@ -373,7 +380,8 @@ units:
       - { id: "someone-everyone-no-one", text: { "en": "Looking for a lost cat: iu saw it somewhere, nobody saw it, everyone looked everywhere" } }
     reading_passages:
       - { id: "correlatives-table", text: { "en": "The whole correlatives table, five columns by nine rows" } }
-  - planned: { id: "eo-clothes", theme: "clothes", words: 40 }
+  - decks: ["eo-clothes", "*"]
+    words: 40
     listening_passages:
       - { id: "choosing-a-shirt", text: { "en": "Choosing a colour and a size in a clothes shop" } }
     reading_passages:
@@ -417,7 +425,8 @@ units:
       - { id: "what-is-it-for", text: { "en": "Naming kitchen things by what they do: tranĉilo, kombilo, sukerujo" } }
     reading_passages:
       - { id: "kitchen-labels", text: { "en": "Labels on kitchen drawers and jars" } }
-  - planned: { id: "eo-shopping", theme: "shopping", words: 45 }
+  - decks: ["eo-shopping", "*"]
+    words: 45
     listening_passages:
       - { id: "asking-the-price", text: { "en": "Asking about price and size at a shop" } }
     reading_passages:
@@ -428,12 +437,14 @@ units:
       - { id: "getting-ready", text: { "en": "Saying what each person does to themselves in the morning: wash, dress" } }
     reading_passages:
       - { id: "his-or-his-own", text: { "en": "Short notes where sia and lia tell whose bike someone took" } }
-  - planned: { id: "eo-eating-out", theme: "eating-out", words: 40 }
+  - decks: ["eo-eating-out", "*"]
+    words: 40
     listening_passages:
       - { id: "booking-a-table", text: { "en": "Booking a table and ordering" } }
     reading_passages:
       - { id: "restaurant-bill", text: { "en": "A restaurant bill and a tip" } }
-  - planned: { id: "eo-cooking", theme: "cooking", words: 40 }
+  - decks: ["eo-cooking", "*"]
+    words: 40
     listening_passages:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes a dish" } }
     reading_passages:
@@ -444,7 +455,8 @@ units:
       - { id: "which-is-better", text: { "en": "Two friends compare two phones" } }
     reading_passages:
       - { id: "two-cities", text: { "en": "A short text comparing two cities" } }
-  - planned: { id: "eo-school", theme: "school", words: 45 }
+  - decks: ["eo-school", "*"]
+    words: 45
     listening_passages:
       - { id: "school-day", text: { "en": "A child describes the school day" } }
     reading_passages:
@@ -467,7 +479,8 @@ units:
       - { id: "what-would-you-like", text: { "en": "Saying politely what you would like and what you would do" } }
     reading_passages:
       - { id: "polite-requests", text: { "en": "Polite requests written with -us" } }
-  - planned: { id: "eo-illness", theme: "illness", words: 40 }
+  - decks: ["eo-illness", "*"]
+    words: 40
     listening_passages:
       - { id: "a-cold-and-a-fever", text: { "en": "Telling a friend you have a cold and a fever" } }
     reading_passages:
@@ -480,12 +493,14 @@ units:
       - { id: "it-starts", text: { "en": "A concert: someone starts the music, and the music starts" } }
     reading_passages:
       - { id: "repair-notes", text: { "en": "Notes in a workshop: what was cleaned, fixed and made bigger" } }
-  - planned: { id: "eo-chores", theme: "chores", words: 35 }
+  - decks: ["eo-chores", "*"]
+    words: 35
     listening_passages:
       - { id: "cleaning-day", text: { "en": "Family members share the cleaning" } }
     reading_passages:
       - { id: "chore-list", text: { "en": "A weekly chore list on the wall" } }
-  - planned: { id: "eo-appearance", theme: "appearance", words: 40 }
+  - decks: ["eo-appearance", "*"]
+    words: 40
     listening_passages:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
     reading_passages:
@@ -498,17 +513,20 @@ units:
       - { id: "is-it-edible", text: { "en": "Children ask which mushrooms are edible and who is hard-working" } }
     reading_passages:
       - { id: "product-label", text: { "en": "A product label: washable, drinkable, half price" } }
-  - planned: { id: "eo-verbs-3", theme: "verbs-3", words: 50 }
+  - decks: ["eo-verbs-3", "*"]
+    words: 50
     listening_passages:
       - { id: "a-busy-day", text: { "en": "Someone lists everything they did in a day" } }
     reading_passages:
       - { id: "diary-entry", text: { "en": "A short diary entry" } }
-  - planned: { id: "eo-phone", theme: "phone", words: 35 }
+  - decks: ["eo-phone", "*"]
+    words: 35
     listening_passages:
       - { id: "phone-call", text: { "en": "A phone call to arrange a meeting" } }
     reading_passages:
       - { id: "text-messages", text: { "en": "A few text messages between friends" } }
-  - planned: { id: "eo-journey", theme: "journey", words: 45 }
+  - decks: ["eo-journey", "*"]
+    words: 45
     listening_passages:
       - { id: "ticket-counter", text: { "en": "Buying a train ticket at the counter" } }
     reading_passages:
@@ -525,18 +543,21 @@ units:
       - { id: "walk-by-the-river", text: { "en": "Two people describe a walk by the river at dusk" } }
     reading_passages:
       - { id: "park-signs", text: { "en": "Signs in a park" } }
-  - planned: { id: "eo-adjectives-2", theme: "adjectives-2", words: 40 }
+  - decks: ["eo-adjectives-2", "*"]
+    words: 40
     listening_passages:
       - { id: "describing-a-room", text: { "en": "Describing a rented room" } }
     reading_passages:
       - { id: "room-to-let", text: { "en": "A room-to-let advert" } }
-  - planned: { id: "eo-workplace", theme: "workplace", words: 40 }
+  - decks: ["eo-workplace", "*"]
+    words: 40
     listening_passages:
       - { id: "first-day-at-work", text: { "en": "A new colleague's first day" } }
     reading_passages:
       - { id: "office-notice", text: { "en": "An office notice about a meeting" } }
   # Countries and their people: Francio, Germanio or Germanujo, and -an-.
-  - planned: { id: "eo-geography", theme: "geography", words: 35 }
+  - decks: ["eo-geography", "*"]
+    words: 35
     listening_passages:
       - { id: "where-speakers-live", text: { "en": "Speakers at a congress say which countries and cities they come from" } }
     reading_passages:

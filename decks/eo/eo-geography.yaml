@@ -1,0 +1,530 @@
+schema: 1
+id: "eo-geography"
+part: "core"
+kind: "vocab"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Esperanto entries (CC BY-SA), read 2026-12-18; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "geography"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "eo-1769"
+    target: "kontinento"
+    ipa: "kontiˈnento"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Estas kvin kontinentoj.", bases: [{ word: "Estas", ref: "eo-0126" }, { word: "kvin", ref: "eo-0073" }, { word: "kontinentoj", base: "kontinento" }], source: "Tatoeba sentence #9018863 by Verdastelo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9018863)" }
+      - { target: "Inter kontinentoj estas oceanoj.", bases: [{ word: "Inter", ref: "eo-0304" }, { word: "kontinentoj", base: "kontinento" }, { word: "estas", ref: "eo-0126" }, { word: "oceanoj", ref: "eo-1775" }], source: "Tatoeba sentence #5293089 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5293089)" }
+  - id: "eo-1770"
+    target: "insulo"
+    ipa: "inˈsulo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Kiel bela insulo!", bases: [{ word: "Kiel", ref: "eo-0171" }, { word: "bela", ref: "eo-0258" }, { word: "insulo", base: "insulo" }], source: "Tatoeba sentence #12193787 by glavsaltulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12193787)" }
+      - { target: "Tio ne estas insulo.", bases: [{ word: "Tio", ref: "eo-0038" }, { word: "ne", ref: "eo-0002" }, { word: "estas", ref: "eo-0126" }, { word: "insulo", base: "insulo" }], source: "Tatoeba sentence #4986159 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4986159)" }
+  - id: "eo-1771"
+    target: "regiono"
+    ipa: "reɡiˈono"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĉu neĝas en via regiono?", bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "neĝas", base: "neĝi" }, { word: "en", ref: "eo-0303" }, { word: "via", base: "via" }, { word: "regiono", base: "regiono" }], source: "Tatoeba sentence #12389534 by Guybrush88, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12389534)" }
+      - { target: "Kies regiono, ties religio.", bases: [{ word: "Kies", ref: "eo-0045" }, { word: "regiono", base: "regiono" }, { word: "ties", base: "ties" }, { word: "religio", base: "religio" }], source: "Tatoeba sentence #6312369 by Objectivesea, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6312369)" }
+  - id: "eo-1772"
+    target: "provinco"
+    ipa: "proˈvint͡so"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Tiu estas mia provinco.", bases: [{ word: "Tiu", ref: "eo-0033" }, { word: "estas", ref: "eo-0126" }, { word: "mia", base: "mia" }, { word: "provinco", base: "provinco" }], source: "Tatoeba sentence #14035560 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14035560)" }
+      - { target: "Kiu el ĉi tiuj du provincoj estas pli malproksima?", bases: [{ word: "Kiu", ref: "eo-0031" }, { word: "el", ref: "eo-0302" }, { word: "ĉi", ref: "eo-0179" }, { word: "tiuj", ref: "eo-0033" }, { word: "du", ref: "eo-0008" }, { word: "provincoj", base: "provinco" }, { word: "estas", ref: "eo-0126" }, { word: "pli", ref: "eo-0173" }, { word: "malproksima", base: "malproksima" }], source: "Tatoeba sentence #13578240 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13578240)" }
+  - id: "eo-1773"
+    target: "loĝanto"
+    ipa: "loˈd͡ʒanto"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĝi estas vilaĝo kun ducent loĝantoj.", bases: [{ word: "Ĝi", ref: "eo-0034" }, { word: "estas", ref: "eo-0126" }, { word: "vilaĝo", ref: "eo-0553" }, { word: "kun", ref: "eo-0308" }, { word: "ducent", ref: "eo-1071" }, { word: "loĝantoj", base: "loĝanto" }], source: "Tatoeba sentence #2333625 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2333625)" }
+      - { target: "Estis granda aro da viroj inter la loĝantoj.", bases: [{ word: "Estis", ref: "eo-0126" }, { word: "granda", ref: "eo-0235" }, { word: "aro", base: "aro" }, { word: "da", ref: "eo-0297" }, { word: "viroj", ref: "eo-0062" }, { word: "inter", ref: "eo-0304" }, { word: "la", base: "la" }, { word: "loĝantoj", base: "loĝanto" }], source: "Tatoeba sentence #533403 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/533403)" }
+  - id: "eo-1774"
+    target: "ekvatoro"
+    ipa: "ekvaˈtoro"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Kiom longa estas la ekvatoro?", bases: [{ word: "Kiom", ref: "eo-0217" }, { word: "longa", ref: "eo-0244" }, { word: "estas", ref: "eo-0126" }, { word: "la", base: "la" }, { word: "ekvatoro", base: "ekvatoro" }], source: "Tatoeba sentence #13388910 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13388910)" }
+  - id: "eo-1775"
+    target: "oceano"
+    ipa: "ot͡seˈano"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi ŝategas la oceanon.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ŝategas", base: "ŝategi" }, { word: "la", base: "la" }, { word: "oceanon", base: "oceano" }], source: "Tatoeba sentence #4522978 by Raizin, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4522978)" }
+      - { target: "Vi naĝis en la oceano.", bases: [{ word: "Vi", ref: "eo-0004" }, { word: "naĝis", ref: "eo-0706" }, { word: "en", ref: "eo-0303" }, { word: "la", base: "la" }, { word: "oceano", base: "oceano" }], source: "Tatoeba sentence #11356709 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11356709)" }
+  - id: "eo-1776"
+    target: "lago"
+    ipa: "ˈlaɡo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi naĝas en lago.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "naĝas", ref: "eo-0706" }, { word: "en", ref: "eo-0303" }, { word: "lago", base: "lago" }], source: "Tatoeba sentence #13905197 by mhr, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13905197)" }
+      - { target: "Mi naĝis en la lago.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "naĝis", ref: "eo-0706" }, { word: "en", ref: "eo-0303" }, { word: "la", base: "la" }, { word: "lago", base: "lago" }], source: "Tatoeba sentence #7892403 by danepo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7892403)" }
+  - id: "eo-1777"
+    target: "ŝtato"
+    ipa: "ˈʃtato"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ne estu ŝtatoj.", bases: [{ word: "Ne", ref: "eo-0002" }, { word: "estu", ref: "eo-0126" }, { word: "ŝtatoj", base: "ŝtato" }], source: "Tatoeba sentence #12683856 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12683856)" }
+      - { target: "Mi estas la ŝtato!", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estas", ref: "eo-0126" }, { word: "la", base: "la" }, { word: "ŝtato", base: "ŝtato" }], source: "Tatoeba sentence #630309 by jxan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/630309)" }
+  - id: "eo-1778"
+    target: "landlimo"
+    ipa: "lanˈdlimo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "For la landlimojn!", bases: [{ word: "For", ref: "eo-0214" }, { word: "la", base: "la" }, { word: "landlimojn", base: "landlimo" }], source: "Tatoeba sentence #8235001 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8235001)" }
+      - { target: "Abolu la landlimojn!", bases: [{ word: "Abolu", base: "aboli" }, { word: "la", base: "la" }, { word: "landlimojn", base: "landlimo" }], source: "Tatoeba sentence #11543340 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11543340)" }
+  - id: "eo-1779"
+    target: "duoninsulo"
+    ipa: "duoninˈsulo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĉu vi jam vizitis la korean duoninsulon?", bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "vi", ref: "eo-0004" }, { word: "jam", ref: "eo-0183" }, { word: "vizitis", ref: "eo-1668" }, { word: "la", base: "la" }, { word: "korean", base: "korea" }, { word: "duoninsulon", base: "duoninsulo" }], source: "Tatoeba sentence #487663 by ludoviko, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/487663)" }
+  - id: "eo-1780"
+    target: "golfo"
+    ipa: "ˈɡolfo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-1781"
+    target: "marbordo"
+    ipa: "marˈbordo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Velu laŭ la marbordo.", bases: [{ word: "Velu", base: "veli" }, { word: "laŭ", ref: "eo-0309" }, { word: "la", base: "la" }, { word: "marbordo", base: "marbordo" }], source: "Tatoeba sentence #12429306 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12429306)" }
+      - { target: "Mi iris al la marbordo.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "iris", ref: "eo-0147" }, { word: "al", ref: "eo-0293" }, { word: "la", base: "la" }, { word: "marbordo", base: "marbordo" }], source: "Tatoeba sentence #13446373 by Guybrush88, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13446373)" }
+  - id: "eo-1782"
+    target: "valo"
+    ipa: "ˈvalo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Rivero fluas laŭ la valo.", bases: [{ word: "Rivero", ref: "eo-0085" }, { word: "fluas", base: "flui" }, { word: "laŭ", ref: "eo-0309" }, { word: "la", base: "la" }, { word: "valo", base: "valo" }], source: "Tatoeba sentence #1387154 by ismael_avila, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1387154)" }
+      - { target: "Kiel verda estis mia valo!", bases: [{ word: "Kiel", ref: "eo-0171" }, { word: "verda", ref: "eo-0261" }, { word: "estis", ref: "eo-0126" }, { word: "mia", base: "mia" }, { word: "valo", base: "valo" }], source: "Tatoeba sentence #13788504 by Just_Balls, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13788504)" }
+  - id: "eo-1783"
+    target: "dezerto"
+    ipa: "deˈzerto"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Tio estas dezerto.", bases: [{ word: "Tio", ref: "eo-0038" }, { word: "estas", ref: "eo-0126" }, { word: "dezerto", base: "dezerto" }], source: "Tatoeba sentence #6100837 by Raizin, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6100837)" }
+      - { target: "Mi malŝatas la dezerton.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "malŝatas", base: "malŝati" }, { word: "la", base: "la" }, { word: "dezerton", base: "dezerto" }], source: "Tatoeba sentence #12474106 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12474106)" }
+  - id: "eo-1784"
+    target: "arbaro"
+    ipa: "arˈbaro"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi estis arbaro.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estis", ref: "eo-0126" }, { word: "arbaro", base: "arbaro" }], source: "Tatoeba sentence #5772143 by J03D, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5772143)" }
+      - { target: "Gardu la arbaron!", bases: [{ word: "Gardu", base: "gardi" }, { word: "la", base: "la" }, { word: "arbaron", base: "arbaro" }], source: "Tatoeba sentence #1921329 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1921329)" }
+  - id: "eo-1785"
+    target: "ebenaĵo"
+    ipa: "ebeˈnaʒo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĉi tiu ebenaĵo estas plena de tulipoj, papavoj kaj rozoj.", bases: [{ word: "Ĉi", ref: "eo-0179" }, { word: "tiu", ref: "eo-0033" }, { word: "ebenaĵo", base: "ebenaĵo" }, { word: "estas", ref: "eo-0126" }, { word: "plena", ref: "eo-0256" }, { word: "de", ref: "eo-0298" }, { word: "tulipoj", base: "tulipo" }, { word: "papavoj", base: "papavo" }, { word: "kaj", ref: "eo-0010" }, { word: "rozoj", ref: "eo-0722" }], source: "Tatoeba sentence #11844935 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11844935)" }
+      - { target: "Nun estas nenio krom dezerto tie, kie kutime estis fekunda ebenaĵo.", bases: [{ word: "Nun", ref: "eo-0231" }, { word: "estas", ref: "eo-0126" }, { word: "nenio", ref: "eo-0055" }, { word: "krom", ref: "eo-0307" }, { word: "dezerto", ref: "eo-1783" }, { word: "tie", ref: "eo-0185" }, { word: "kie", ref: "eo-0186" }, { word: "kutime", base: "kutime" }, { word: "estis", ref: "eo-0126" }, { word: "fekunda", base: "fekunda" }, { word: "ebenaĵo", base: "ebenaĵo" }], source: "Tatoeba sentence #1745447 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1745447)" }
+  - id: "eo-1786"
+    target: "vulkano"
+    ipa: "vulˈkano"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Tio estas vulkano.", bases: [{ word: "Tio", ref: "eo-0038" }, { word: "estas", ref: "eo-0126" }, { word: "vulkano", base: "vulkano" }], source: "Tatoeba sentence #13249475 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13249475)" }
+      - { target: "Mi volas vidi vulkanon.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "volas", ref: "eo-0149" }, { word: "vidi", ref: "eo-0135" }, { word: "vulkanon", base: "vulkano" }], source: "Tatoeba sentence #1367605 by Tlustulimu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1367605)" }
+  - id: "eo-1787"
+    target: "klimato"
+    ipa: "kliˈmato"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Nia klimato ŝanĝiĝas.", bases: [{ word: "Nia", base: "nia" }, { word: "klimato", base: "klimato" }, { word: "ŝanĝiĝas", base: "ŝanĝiĝi" }], source: "Tatoeba sentence #8843032 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8843032)" }
+      - { target: "Ĉu la klimato ŝanĝiĝis?", bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "la", base: "la" }, { word: "klimato", base: "klimato" }, { word: "ŝanĝiĝis", base: "ŝanĝiĝi" }], source: "Tatoeba sentence #3578563 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3578563)" }
+  - id: "eo-1788"
+    target: "poluso"
+    ipa: "poˈluso"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĉe la norda poluso ne estas pingvenoj.", bases: [{ word: "Ĉe", ref: "eo-0323" }, { word: "la", base: "la" }, { word: "norda", ref: "eo-1134" }, { word: "poluso", base: "poluso" }, { word: "ne", ref: "eo-0002" }, { word: "estas", ref: "eo-0126" }, { word: "pingvenoj", base: "pingveno" }], source: "Tatoeba sentence #2235306 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2235306)" }
+      - { target: "Mi vidis en la gazeto, ke li revenis de la suda poluso.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "vidis", ref: "eo-0135" }, { word: "en", ref: "eo-0303" }, { word: "la", base: "la" }, { word: "gazeto", ref: "eo-0654" }, { word: "ke", ref: "eo-0172" }, { word: "li", ref: "eo-0032" }, { word: "revenis", ref: "eo-1667" }, { word: "de", ref: "eo-0298" }, { word: "suda", ref: "eo-1135" }, { word: "poluso", base: "poluso" }], source: "Tatoeba sentence #3496321 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3496321)" }
+  - id: "eo-1789"
+    target: "planedo"
+    ipa: "plaˈnedo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Sur kiu planedo?", bases: [{ word: "Sur", ref: "eo-0320" }, { word: "kiu", ref: "eo-0031" }, { word: "planedo", base: "planedo" }], source: "Tatoeba sentence #9743582 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9743582)" }
+      - { target: "Kiel bela planedo!", bases: [{ word: "Kiel", ref: "eo-0171" }, { word: "bela", ref: "eo-0258" }, { word: "planedo", base: "planedo" }], source: "Tatoeba sentence #12951603 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12951603)" }
+  - id: "eo-1790"
+    target: "teritorio"
+    ipa: "teritoˈrio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĝi estas danĝera teritorio.", bases: [{ word: "Ĝi", ref: "eo-0034" }, { word: "estas", ref: "eo-0126" }, { word: "danĝera", ref: "eo-1182" }, { word: "teritorio", base: "teritorio" }], source: "Tatoeba sentence #5073142 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073142)" }
+      - { target: "Ni eniras danĝeran teritorion.", bases: [{ word: "Ni", ref: "eo-0048" }, { word: "eniras", ref: "eo-1670" }, { word: "danĝeran", ref: "eo-1182" }, { word: "teritorion", base: "teritorio" }], source: "Tatoeba sentence #5241368 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5241368)" }
+  - id: "eo-1791"
+    target: "kolonio"
+    ipa: "koloˈnio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ni parolas pri brita kolonio.", bases: [{ word: "Ni", ref: "eo-0048" }, { word: "parolas", ref: "eo-0145" }, { word: "pri", ref: "eo-0315" }, { word: "brita", ref: "eo-0487" }, { word: "kolonio", base: "kolonio" }], source: "Tatoeba sentence #5760058 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5760058)" }
+      - { target: "Tie estas loko, kie pluraj kolonioj de birdoj nestas.", bases: [{ word: "Tie", ref: "eo-0185" }, { word: "estas", ref: "eo-0126" }, { word: "loko", ref: "eo-0672" }, { word: "kie", ref: "eo-0186" }, { word: "pluraj", base: "pluraj" }, { word: "kolonioj", base: "kolonio" }, { word: "de", ref: "eo-0298" }, { word: "birdoj", ref: "eo-0621" }, { word: "nestas", base: "nesti" }], source: "Tatoeba sentence #3122031 by Theocracy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3122031)" }
+  - id: "eo-1792"
+    target: "regno"
+    ipa: "ˈreɡno"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Lia regno estas via infero.", bases: [{ word: "Lia", base: "lia" }, { word: "regno", base: "regno" }, { word: "estas", ref: "eo-0126" }, { word: "via", base: "via" }, { word: "infero", base: "infero" }], source: "Tatoeba sentence #7063355 by Babilfrenzo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7063355)" }
+  - id: "eo-1793"
+    target: "respubliko"
+    ipa: "respuˈbliko"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-1794"
+    target: "pejzaĝo"
+    ipa: "pei̯ˈzad͡ʒo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĝi estis bela pejzaĝo.", bases: [{ word: "Ĝi", ref: "eo-0034" }, { word: "estis", ref: "eo-0126" }, { word: "bela", ref: "eo-0258" }, { word: "pejzaĝo", base: "pejzaĝo" }], source: "Tatoeba sentence #13395312 by Rovo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13395312)" }
+      - { target: "Mi admiras la pejzaĝon.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "admiras", base: "admiri" }, { word: "la", base: "la" }, { word: "pejzaĝon", base: "pejzaĝo" }], source: "Tatoeba sentence #2963143 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2963143)" }
+  - id: "eo-1795"
+    target: "roko"
+    ipa: "ˈroko"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Vi estas roko.", bases: [{ word: "Vi", ref: "eo-0004" }, { word: "estas", ref: "eo-0126" }, { word: "roko", base: "roko" }], source: "Tatoeba sentence #2762519 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2762519)" }
+      - { target: "Mi ricevis rokon.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ricevis", ref: "eo-0131" }, { word: "rokon", base: "roko" }], source: "Tatoeba sentence #14100517 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14100517)" }
+  - id: "eo-1796"
+    target: "sablo"
+    ipa: "ˈsablo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ĝi estas sablo.", bases: [{ word: "Ĝi", ref: "eo-0034" }, { word: "estas", ref: "eo-0126" }, { word: "sablo", base: "sablo" }], source: "Tatoeba sentence #2146280 by Koninda, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2146280)" }
+      - { target: "Varmis la sablo.", bases: [{ word: "Varmis", base: "varmi" }, { word: "la", base: "la" }, { word: "sablo", base: "sablo" }], source: "Tatoeba sentence #5147946 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5147946)" }
+  - id: "eo-1797"
+    target: "digo"
+    ipa: "ˈdiɡo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-1798"
+    target: "kanalo"
+    ipa: "kaˈnalo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Trapasante la kampon, ekzamenu la digon, la kanalon kaj la muron!", bases: [{ word: "Trapasante", base: "trapasi" }, { word: "la", base: "la" }, { word: "kampon", ref: "eo-0555" }, { word: "ekzamenu", base: "ekzameni" }, { word: "digon", ref: "eo-1797" }, { word: "kanalon", base: "kanalo" }, { word: "kaj", ref: "eo-0010" }, { word: "muron", ref: "eo-0567" }], source: "Tatoeba sentence #2162720 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2162720)" }
+  - id: "eo-1799"
+    target: "fonto"
+    ipa: "ˈfonto"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi boras fonton.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "boras", base: "bori" }, { word: "fonton", base: "fonto" }], source: "Tatoeba sentence #3901649 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3901649)" }
+      - { target: "En la arbaro estis fonto.", bases: [{ word: "En", ref: "eo-0303" }, { word: "la", base: "la" }, { word: "arbaro", ref: "eo-1784" }, { word: "estis", ref: "eo-0126" }, { word: "fonto", base: "fonto" }], source: "Tatoeba sentence #13859633 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13859633)" }
+  - id: "eo-1800"
+    target: "akvofalo"
+    ipa: "akvoˈfalo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi tie vidis belegan akvofalon.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "tie", ref: "eo-0185" }, { word: "vidis", ref: "eo-0135" }, { word: "belegan", base: "belega" }, { word: "akvofalon", base: "akvofalo" }], source: "Tatoeba sentence #12502905 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12502905)" }
+      - { target: "Ĉu estas akvofaloj en via lando?", bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "estas", ref: "eo-0126" }, { word: "akvofaloj", base: "akvofalo" }, { word: "en", ref: "eo-0303" }, { word: "via", base: "via" }, { word: "lando", ref: "eo-0549" }], source: "Tatoeba sentence #2144901 by Koninda, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2144901)" }
+  - id: "eo-1801"
+    target: "glacio"
+    ipa: "ɡlaˈt͡sio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Teon sen glacio.", bases: [{ word: "Teon", ref: "eo-0470" }, { word: "sen", ref: "eo-0317" }, { word: "glacio", base: "glacio" }], source: "Tatoeba sentence #595351 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/595351)" }
+      - { target: "Tio estas glacio.", bases: [{ word: "Tio", ref: "eo-0038" }, { word: "estas", ref: "eo-0126" }, { word: "glacio", base: "glacio" }], source: "Tatoeba sentence #9801979 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9801979)" }
+  - id: "eo-1802"
+    target: "altaĵo"
+    ipa: "alˈtaʒo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Sur la altaĵo estas kapelo.", bases: [{ word: "Sur", ref: "eo-0320" }, { word: "la", base: "la" }, { word: "altaĵo", base: "altaĵo" }, { word: "estas", ref: "eo-0126" }, { word: "kapelo", base: "kapelo" }], source: "Tatoeba sentence #12377545 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12377545)" }
+  - id: "eo-1803"
+    target: "pinto"
+    ipa: "ˈpinto"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Li grimpis al la pinto de la monto.", bases: [{ word: "Li", ref: "eo-0032" }, { word: "grimpis", base: "grimpi" }, { word: "al", ref: "eo-0293" }, { word: "la", base: "la" }, { word: "pinto", base: "pinto" }, { word: "de", ref: "eo-0298" }, { word: "monto", ref: "eo-0717" }], source: "Tatoeba sentence #2401945 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2401945)" }
+      - { target: "Ĉu vi povas vidi tiun monton kun la neĝe kovrita pinto?", bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "vi", ref: "eo-0004" }, { word: "povas", ref: "eo-0128" }, { word: "vidi", ref: "eo-0135" }, { word: "tiun", ref: "eo-0033" }, { word: "monton", ref: "eo-0717" }, { word: "kun", ref: "eo-0308" }, { word: "la", base: "la" }, { word: "neĝe", base: "neĝa" }, { word: "kovrita", ref: "eo-0345" }, { word: "pinto", base: "pinto" }], source: "Tatoeba sentence #1245665 by Tlustulimu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1245665)" }
+  - id: "eo-1804"
+    target: "deklivo"
+    ipa: "deˈklivo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-1805"
+    target: "arkipelago"
+    ipa: "arkipeˈlaɡo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "eo-1806"
+    target: "Francio"
+    ipa: "franˈt͡sio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi amas Francion.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "amas", ref: "eo-0360" }, { word: "Francion", base: "Francio" }], source: "Tatoeba sentence #5277545 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5277545)" }
+      - { target: "Ni iras al Francio.", bases: [{ word: "Ni", ref: "eo-0048" }, { word: "iras", ref: "eo-0147" }, { word: "al", ref: "eo-0293" }, { word: "Francio", base: "Francio" }], source: "Tatoeba sentence #11791702 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11791702)" }
+  - id: "eo-1807"
+    target: "Germanio"
+    ipa: "ɡermaˈnio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Iru al Germanio.", bases: [{ word: "Iru", ref: "eo-0147" }, { word: "al", ref: "eo-0293" }, { word: "Germanio", base: "Germanio" }], source: "Tatoeba sentence #13785704 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13785704)" }
+      - { target: "Mi ŝatas Germanion.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ŝatas", ref: "eo-1539" }, { word: "Germanion", base: "Germanio" }], source: "Tatoeba sentence #6203725 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6203725)" }
+  - id: "eo-1808"
+    target: "Hispanio"
+    ipa: "hispaˈnio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi loĝas en Hispanio.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "loĝas", ref: "eo-0148" }, { word: "en", ref: "eo-0303" }, { word: "Hispanio", base: "Hispanio" }], source: "Tatoeba sentence #12053457 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12053457)" }
+      - { target: "Mi estas en Hispanio.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estas", ref: "eo-0126" }, { word: "en", ref: "eo-0303" }, { word: "Hispanio", base: "Hispanio" }], source: "Tatoeba sentence #13424142 by Vortarulo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13424142)" }
+  - id: "eo-1809"
+    target: "Italio"
+    ipa: "itaˈlio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Tio estas Italio.", bases: [{ word: "Tio", ref: "eo-0038" }, { word: "estas", ref: "eo-0126" }, { word: "Italio", base: "Italio" }], source: "Tatoeba sentence #2132991 by Koninda, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2132991)" }
+      - { target: "Kie estas Italio?", bases: [{ word: "Kie", ref: "eo-0186" }, { word: "estas", ref: "eo-0126" }, { word: "Italio", base: "Italio" }], source: "Tatoeba sentence #5728231 by Hans07, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5728231)" }
+  - id: "eo-1810"
+    target: "Rusio"
+    ipa: "ruˈsio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Neĝas en Rusio.", bases: [{ word: "Neĝas", base: "neĝi" }, { word: "en", ref: "eo-0303" }, { word: "Rusio", base: "Rusio" }], source: "Tatoeba sentence #6201399 by RobinvanderVliet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6201399)" }
+      - { target: "Farita en Rusio.", bases: [{ word: "Farita", ref: "eo-0130" }, { word: "en", ref: "eo-0303" }, { word: "Rusio", base: "Rusio" }], source: "Tatoeba sentence #2103008 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2103008)" }
+  - id: "eo-1811"
+    target: "Ĉinio"
+    ipa: "t͡ʃiˈnio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi ŝatas Ĉinion.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ŝatas", ref: "eo-1539" }, { word: "Ĉinion", base: "Ĉinio" }], source: "Tatoeba sentence #2853551 by nimfeo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2853551)" }
+      - { target: "Mi venis el Ĉinio.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "venis", ref: "eo-0139" }, { word: "el", ref: "eo-0302" }, { word: "Ĉinio", base: "Ĉinio" }], source: "Tatoeba sentence #640216 by Maksimo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/640216)" }
+  - id: "eo-1812"
+    target: "Japanio"
+    ipa: "japaˈnio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi loĝas en Japanio.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "loĝas", ref: "eo-0148" }, { word: "en", ref: "eo-0303" }, { word: "Japanio", base: "Japanio" }], source: "Tatoeba sentence #551393 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/551393)" }
+      - { target: "Ŝi venas de Japanio.", bases: [{ word: "Ŝi", ref: "eo-0037" }, { word: "venas", ref: "eo-0139" }, { word: "de", ref: "eo-0298" }, { word: "Japanio", base: "Japanio" }], source: "Tatoeba sentence #5179432 by RobinvanderVliet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5179432)" }
+  - id: "eo-1813"
+    target: "Usono"
+    ipa: "uˈsono"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Usono, jen mi!", bases: [{ word: "Usono", base: "Usono" }, { word: "jen", ref: "eo-0199" }, { word: "mi", ref: "eo-0003" }], source: "Tatoeba sentence #2014176 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2014176)" }
+      - { target: "Matenas en Usono.", bases: [{ word: "Matenas", base: "mateni" }, { word: "en", ref: "eo-0303" }, { word: "Usono", base: "Usono" }], source: "Tatoeba sentence #14107349 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14107349)" }
+  - id: "eo-1814"
+    target: "Britio"
+    ipa: "briˈtio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Britio estas ankaŭ insulo.", bases: [{ word: "Britio", base: "Britio" }, { word: "estas", ref: "eo-0126" }, { word: "ankaŭ", ref: "eo-0176" }, { word: "insulo", ref: "eo-1770" }], source: "Tatoeba sentence #8832263 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8832263)" }
+      - { target: "Kiuj landoj konsistigas Brition?", bases: [{ word: "Kiuj", ref: "eo-0031" }, { word: "landoj", ref: "eo-0549" }, { word: "konsistigas", base: "konsistigi" }, { word: "Brition", base: "Britio" }], source: "Tatoeba sentence #6276898 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6276898)" }
+  - id: "eo-1815"
+    target: "Barato"
+    ipa: "baˈrato"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi amas Baraton.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "amas", ref: "eo-0360" }, { word: "Baraton", base: "Barato" }], source: "Tatoeba sentence #8305060 by shekitten, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8305060)" }
+      - { target: "Mi estis en Barato.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estis", ref: "eo-0126" }, { word: "en", ref: "eo-0303" }, { word: "Barato", base: "Barato" }], source: "Tatoeba sentence #560011 by Dejo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/560011)" }
+  - id: "eo-1816"
+    target: "Brazilo"
+    ipa: "braˈzilo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi venas el Brazilo.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "venas", ref: "eo-0139" }, { word: "el", ref: "eo-0302" }, { word: "Brazilo", base: "Brazilo" }], source: "Tatoeba sentence #864637 by sudastelaro, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/864637)" }
+      - { target: "Mi loĝas en Brazilo.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "loĝas", ref: "eo-0148" }, { word: "en", ref: "eo-0303" }, { word: "Brazilo", base: "Brazilo" }], source: "Tatoeba sentence #11247947 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11247947)" }
+  - id: "eo-1817"
+    target: "Kanado"
+    ipa: "kaˈnado"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi iris al Kanado.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "iris", ref: "eo-0147" }, { word: "al", ref: "eo-0293" }, { word: "Kanado", base: "Kanado" }], source: "Tatoeba sentence #3292550 by danepo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3292550)" }
+      - { target: "Mi vizitis Kanadon.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "vizitis", ref: "eo-1668" }, { word: "Kanadon", base: "Kanado" }], source: "Tatoeba sentence #565585 by martinod, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/565585)" }
+  - id: "eo-1818"
+    target: "Aŭstralio"
+    ipa: "awstraˈlio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Mi amas Aŭstralion.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "amas", ref: "eo-0360" }, { word: "Aŭstralion", base: "Aŭstralio" }], source: "Tatoeba sentence #2246387 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2246387)" }
+      - { target: "Ŝi amas Aŭstralion.", bases: [{ word: "Ŝi", ref: "eo-0037" }, { word: "amas", ref: "eo-0360" }, { word: "Aŭstralion", base: "Aŭstralio" }], source: "Tatoeba sentence #5595132 by Tov_Fatykhov, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5595132)" }
+  - id: "eo-1819"
+    target: "Eŭropo"
+    ipa: "ewˈropo"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Vi estas en Eŭropo!", bases: [{ word: "Vi", ref: "eo-0004" }, { word: "estas", ref: "eo-0126" }, { word: "en", ref: "eo-0303" }, { word: "Eŭropo", base: "Eŭropo" }], source: "Tatoeba sentence #1054943 by sigfrido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1054943)" }
+      - { target: "Mi vivas en Eŭropo.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "vivas", ref: "eo-0136" }, { word: "en", ref: "eo-0303" }, { word: "Eŭropo", base: "Eŭropo" }], source: "Tatoeba sentence #2637731 by Alois, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2637731)" }
+  - id: "eo-1820"
+    target: "Azio"
+    ipa: "aˈzio"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Kia estas Azio?", bases: [{ word: "Kia", ref: "eo-0050" }, { word: "estas", ref: "eo-0126" }, { word: "Azio", base: "Azio" }], source: "Tatoeba sentence #9762400 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9762400)" }
+      - { target: "Mi ne venas el Azio.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ne", ref: "eo-0002" }, { word: "venas", ref: "eo-0139" }, { word: "el", ref: "eo-0302" }, { word: "Azio", base: "Azio" }], source: "Tatoeba sentence #11133774 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11133774)" }
+  - id: "eo-1821"
+    target: "Afriko"
+    ipa: "aˈfriko"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "En Afriko varmas.", bases: [{ word: "En", ref: "eo-0303" }, { word: "Afriko", base: "Afriko" }, { word: "varmas", base: "varmi" }], source: "Tatoeba sentence #7677807 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7677807)" }
+      - { target: "Afriko estas hejmo.", bases: [{ word: "Afriko", base: "Afriko" }, { word: "estas", ref: "eo-0126" }, { word: "hejmo", ref: "eo-0568" }], source: "Tatoeba sentence #13636223 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13636223)" }
+  - id: "eo-1822"
+    target: "Ameriko"
+    ipa: "ameˈriko"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Ameriko estas bela.", bases: [{ word: "Ameriko", base: "Ameriko" }, { word: "estas", ref: "eo-0126" }, { word: "bela", ref: "eo-0258" }], source: "Tatoeba sentence #6128714 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6128714)" }
+      - { target: "Mi vivas en Ameriko.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "vivas", ref: "eo-0136" }, { word: "en", ref: "eo-0303" }, { word: "Ameriko", base: "Ameriko" }], source: "Tatoeba sentence #5488609 by Muelisto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5488609)" }
