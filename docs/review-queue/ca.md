@@ -4,6 +4,7 @@ Facets a deck builder doubts, for a Catalan reviewer. See [README](README.md). R
 
 | card id | unit | question for the reviewer | raised by | date |
 |---|---|---|---|---|
+| course-wide | A2 word units, festivals to geography (ca-1086 to ca-1916) | choice and meaning: lemmas named per unit and filled from Wiktionary sense categories ranked by Wikipedia and Tatoeba frequency (verbs-3 and adjectives-2 by frequency alone); each gloss is a Wiktionary sense (first, or the one matching the unit), not checked by a Catalan speaker; units below their planned size (see Deck-Work-Queue-CA) had no further sourced word that fits; confirm words suit A2 and glosses | Sonnet builder (ca completion words A2) | 2026-12-18 |
 | course-wide | all new units (ca-0032 to ca-0791) | meaning: every gloss is Wiktionary's sense of the word (parenthetical notes shortened, long glosses cut), not checked by a Catalan speaker; confirm each is the everyday meaning | Sonnet builder (ca A1 wave 1) | 2026-12-11 |
 | course-wide | all new units | variety: Central Catalan (tts ca-ES); IPA is the Central transcription Wiktionary gives (it writes it in [ ], narrow), shown without brackets; a word Wiktionary has no Central IPA for has none; confirm the transcriptions | Sonnet builder (ca A1 wave 1) | 2026-12-11 |
 | course-wide | all new units | selection: words were named per unit from everyday Catalan and kept only if Wiktionary has a lemma entry with a usable gloss; not a graded A1 list; confirm each is A1 level and say what is missing | Sonnet builder (ca A1 wave 1) | 2026-12-11 |
