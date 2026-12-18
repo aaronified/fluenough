@@ -4,22 +4,22 @@ Status: built 2026-12-18 on branch `decks/eo-c-culture` (PR to `decks-live`). Ru
 
 ## What was built
 
-76 culture cards (the app's `cultureCardTarget` is 72, counted over core decks of genre `culture`), 38 proverbs and 6 creators.
+73 culture cards (the app's `cultureCardTarget` is 72, counted over core decks of genre `culture`), 38 proverbs and 6 creators.
 
 | Deck | Cards | Level | Content |
 |---|---|---|---|
 | `eo-culture-1` | 19 | B1 | La Espero (four stanzas), the Fundamento preface, letters, articles and congress speeches of L. L. Zamenhof |
-| `eo-culture-2` | 19 | A2 | The first textbooks and reader (Dua Libro 1888, Ekzercaro 1893 and 1905, Fundamenta Krestomatio 1903) and four lines of Zamenhof's Bible translation |
-| `eo-culture-3` | 19 | B1 | Zamenhof's translations of Shakespeare, Goethe, Schiller, Gogol, Dickens, Orzeszkowa and Andersen |
+| `eo-culture-2` | 18 | A2 | The first textbooks and reader (Dua Libro 1888, Ekzercaro 1893 and 1905, Fundamenta Krestomatio 1903) and four lines of Zamenhof's Bible translation |
+| `eo-culture-3` | 17 | B1 | Zamenhof's translations of Shakespeare, Goethe, Schiller, Gogol, Dickens, Orzeszkowa and Andersen |
 | `eo-culture-4` | 19 | B1 | Original prose before 1955: Henri Vallienne (7), Heinrich August Luyken (5), Vladimir Varankin (2), Vasilij Eroŝenko (2), Eugène Lanti (3) |
 | `eo-proverbs-1`, `eo-proverbs-2` | 19 + 19 | B1 | 33 sayings of Zamenhof's Proverbaro Esperanta (1910) and 5 of English Wiktionary's Esperanto proverb entries |
 
-Ids: culture `eo-12000` to `eo-12075`, proverbs `eo-12500` to `eo-12537`. Creators: 6 added to `decks/creators/eo.yaml` (`eo-zamenhof`, `eo-lanti`, `eo-vallienne`, `eo-luyken`, `eo-varankin`, `eo-erosenko`) beside the three recommendation creators already there.
+Ids: culture `eo-12000` to `eo-12075` (eo-12037, eo-12045 and eo-12049 dropped in review), proverbs `eo-12500` to `eo-12537`. Creators: 6 added to `decks/creators/eo.yaml` (`eo-zamenhof`, `eo-lanti`, `eo-vallienne`, `eo-luyken`, `eo-varankin`, `eo-erosenko`) beside the three recommendation creators already there.
 
 ## Sources and rights basis
 
 - **Text:** a sentence, couplet or stanza quoted in an English Wiktionary entry (kaikki.org extract of 2026-10-30) of a work whose author died before 1955 (70-year floor of the validator, so `public-domain` with `author_died`). Zamenhof died in 1917 (jurisdiction PL), Lanti 1947 (FR), Vallienne 1908 (FR), Luyken 1947 (GB), Varankin 1938 (RU), Eroŝenko 1952 (RU). Where a work is a translation, the Esperanto words are the translator's (Zamenhof, died 1917) and the original author (Shakespeare, Goethe, Schiller, Gogol, Dickens, Orzeszkowa, Andersen) also died long before 1955; the card's `author` is the translator, its `work` names the original. Verse line breaks are written " / ".
-- **Checked on Esperanto Wikisource:** 59 of the 76 culture cards and 32 of the 38 proverbs were found there (a phrase search on eo.wikisource.org for the first words of the passage, the snippet compared with the words; the page is the card's `url` and is named in its note). The others are marked as quoted by Wiktionary only.
+- **Checked on Esperanto Wikisource:** 59 of the 73 culture cards and 32 of the 38 proverbs were found there (a phrase search on eo.wikisource.org for the first words of the passage, the snippet compared with the words; the page is the card's `url` and is named in its note). The others are marked as quoted by Wiktionary only.
 - **English:** the translation English Wiktionary gives for the quotation or the entry's own gloss (CC BY-SA); never written by the builder.
 - **Authors' details:** English Wikipedia leads (CC BY-SA), and Wikidata for Henri Vallienne (no English article); years from Wikidata.
 - **Proverbs:** Zamenhof's Proverbaro Esperanta (1910), public domain (`author_died` 1917), as Wiktionary quotes it under the entry of a word of the saying; the five Wiktionary entries are `oral-tradition`, anonymous, with Wiktionary's IPA.
