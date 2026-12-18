@@ -1,0 +1,262 @@
+# Sources read: Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches or a word with a Wiktionary entry given a meaning here.
+schema: 1
+id: "ms-grammar-negation-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "ms-8000"
+    target: "Usah pergi terlalu cepat."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Usah", base: "usah" }, { word: "pergi", ref: "ms-0144" }, { word: "terlalu", ref: "ms-0247" }, { word: "cepat", ref: "ms-0273" }]
+  - id: "ms-8001"
+    target: "Saya pergi tanpa dia."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "pergi", ref: "ms-0144" }, { word: "tanpa", ref: "ms-0257" }, { word: "dia", ref: "ms-0045" }]
+  - id: "ms-8002"
+    target: "Saya rasa takkan segera kembali."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "rasa", ref: "ms-1376" }, { word: "takkan", base: "takkan" }, { word: "segera", ref: "ms-0284" }, { word: "kembali", ref: "ms-1392" }]
+  - id: "ms-8003"
+    target: "Kerusi itu belum sampai."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kerusi", ref: "ms-0734" }, { word: "itu", ref: "ms-0047" }, { word: "belum", ref: "ms-0043" }, { word: "sampai", ref: "ms-0253" }]
+  - id: "ms-8004"
+    target: "Awak jangan risau."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Awak", ref: "ms-0046" }, { word: "jangan", ref: "ms-0229" }, { word: "risau", ref: "ms-0459" }]
+  - id: "ms-8005"
+    target: "Saya tak ingat!"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "tak", ref: "ms-0032" }, { word: "ingat", ref: "ms-0169" }]
+  - id: "ms-8006"
+    target: "Bukan salah saya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bukan", ref: "ms-0033" }, { word: "salah", ref: "ms-0044" }, { word: "saya", ref: "ms-0003" }]
+  - id: "ms-8007"
+    target: "Saya Tidak Faham."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "Tidak", ref: "ms-0002" }, { word: "Faham", ref: "ms-1398" }]
+  - id: "ms-8008"
+    target: "Pelajar itu pergi tanpa menyebut apa-apa."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pelajar", ref: "ms-0135" }, { word: "itu", ref: "ms-0047" }, { word: "pergi", ref: "ms-0144" }, { word: "tanpa", ref: "ms-0257" }, { word: "menyebut", base: "sebut" }, { word: "apa", ref: "ms-0031" }]
+  - id: "ms-8009"
+    target: "Takkan awak pandai cakap orang putih pun?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Takkan", base: "Takkan" }, { word: "awak", ref: "ms-0046" }, { word: "pandai", ref: "ms-0335" }, { word: "cakap", ref: "ms-0167" }, { word: "orang", ref: "ms-0051" }, { word: "putih", ref: "ms-0354" }, { word: "pun", ref: "ms-0237" }]
+  - id: "ms-8010"
+    target: "Masa mereka belum tiba."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masa", ref: "ms-0404" }, { word: "mereka", ref: "ms-0053" }, { word: "belum", ref: "ms-0043" }, { word: "tiba", ref: "ms-0446" }]
+  - id: "ms-8011"
+    target: "Jangan sedih sangat."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jangan", ref: "ms-0229" }, { word: "sedih", ref: "ms-0359" }, { word: "sangat", ref: "ms-0225" }]
+  - id: "ms-8012"
+    target: "Saya tak cantik."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "tak", ref: "ms-0032" }, { word: "cantik", ref: "ms-0334" }]
+  - id: "ms-8013"
+    target: "Ini bukan ayat."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ini", ref: "ms-0048" }, { word: "bukan", ref: "ms-0033" }, { word: "ayat", ref: "ms-1275" }]
+  - id: "ms-8014"
+    target: "Saya tidak tahu."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "tidak", ref: "ms-0002" }, { word: "tahu", ref: "ms-0146" }]
+  - id: "ms-8015"
+    target: "Saya belum tengok itu wayang."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "belum", ref: "ms-0043" }, { word: "tengok", ref: "ms-0183" }, { word: "itu", ref: "ms-0047" }, { word: "wayang", ref: "ms-1296" }]
+  - id: "ms-8016"
+    target: "Jangan jadi orang gila!"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jangan", ref: "ms-0229" }, { word: "jadi", ref: "ms-0156" }, { word: "orang", ref: "ms-0051" }, { word: "gila", ref: "ms-1599" }]
+  - id: "ms-8017"
+    target: "Tak perlu takut."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tak", ref: "ms-0032" }, { word: "perlu", ref: "ms-0148" }, { word: "takut", ref: "ms-0331" }]
+  - id: "ms-8018"
+    target: "Dia bosan, bukan?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "bosan", ref: "ms-1585" }, { word: "bukan", ref: "ms-0033" }]
+  - id: "ms-8019"
+    target: "Aku tidak berubah."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Aku", ref: "ms-0057" }, { word: "tidak", ref: "ms-0002" }, { word: "berubah", ref: "ms-1424" }]
+  - id: "ms-8020"
+    target: "Dia masih belum menjawab surat saya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "masih", ref: "ms-0236" }, { word: "belum", ref: "ms-0043" }, { word: "menjawab", ref: "ms-0457" }, { word: "surat", ref: "ms-0725" }, { word: "saya", ref: "ms-0003" }]
+  - id: "ms-8021"
+    target: "Jangan lupakan kami!"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jangan", ref: "ms-0229" }, { word: "lupakan", base: "lupa" }, { word: "kami", ref: "ms-0050" }]
+  - id: "ms-8022"
+    target: "Kita lama tak jumpa."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kita", ref: "ms-0049" }, { word: "lama", ref: "ms-0323" }, { word: "tak", ref: "ms-0032" }, { word: "jumpa", ref: "ms-0179" }]
+  - id: "ms-8023"
+    target: "Dia sedar itu, bukan?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "sedar", ref: "ms-1412" }, { word: "itu", ref: "ms-0047" }, { word: "bukan", ref: "ms-0033" }]
+  - id: "ms-8024"
+    target: "Kami tidak setuju."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kami", ref: "ms-0050" }, { word: "tidak", ref: "ms-0002" }, { word: "setuju", ref: "ms-1420" }]
+  - id: "ms-8025"
+    target: "Hasilnya belum keluar."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hasilnya", base: "hasil" }, { word: "belum", ref: "ms-0043" }, { word: "keluar", ref: "ms-0159" }]
+  - id: "ms-8026"
+    target: "Jangan buang peluang anda."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jangan", ref: "ms-0229" }, { word: "buang", ref: "ms-1330" }, { word: "peluang", base: "peluang" }, { word: "anda", ref: "ms-0004" }]
+  - id: "ms-8027"
+    target: "Awak tak nampak dia."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Awak", ref: "ms-0046" }, { word: "tak", ref: "ms-0032" }, { word: "nampak", ref: "ms-0162" }, { word: "dia", ref: "ms-0045" }]
+  - id: "ms-8028"
+    target: "Dia minum susu, bukan?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "minum", ref: "ms-0164" }, { word: "susu", ref: "ms-0522" }, { word: "bukan", ref: "ms-0033" }]
+  - id: "ms-8029"
+    target: "Mereka tidak berjalan."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mereka", ref: "ms-0053" }, { word: "tidak", ref: "ms-0002" }, { word: "berjalan", ref: "ms-1384" }]
+  - id: "ms-8030"
+    target: "Saya belum lagi menghabiskan makan."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "belum", ref: "ms-0043" }, { word: "lagi", ref: "ms-0222" }, { word: "menghabiskan", base: "menghabiskan" }, { word: "makan", ref: "ms-0149" }]
+  - id: "ms-8031"
+    target: "Jangan tulis dengan dakwat."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jangan", ref: "ms-0229" }, { word: "tulis", ref: "ms-0203" }, { word: "dengan", ref: "ms-0214" }, { word: "dakwat", base: "dakwat" }]
+  - id: "ms-8032"
+    target: "Dia tak suka saya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "tak", ref: "ms-0032" }, { word: "suka", ref: "ms-0128" }, { word: "saya", ref: "ms-0003" }]
+  - id: "ms-8033"
+    target: "Dia akan gagal, bukan?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "akan", ref: "ms-0213" }, { word: "gagal", ref: "ms-1251" }, { word: "bukan", ref: "ms-0033" }]
+  - id: "ms-8034"
+    target: "Mengapa dia tidak datang?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mengapa", ref: "ms-0038" }, { word: "dia", ref: "ms-0045" }, { word: "tidak", ref: "ms-0002" }, { word: "datang", ref: "ms-0151" }]
+  - id: "ms-8035"
+    target: "Dia sepatutnya belum tidur lagi."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "sepatutnya", base: "patut" }, { word: "belum", ref: "ms-0043" }, { word: "tidur", ref: "ms-0155" }, { word: "lagi", ref: "ms-0222" }]

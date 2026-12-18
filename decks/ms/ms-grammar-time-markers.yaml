@@ -1,0 +1,202 @@
+# Sources read: 32 marker words (English Wiktionary entries: glosses, Literary Standard IPA, examples); Tatoeba zsm sentences with English translations; en.wikipedia.org Malay grammar.
+schema: 1
+id: "ms-grammar-time-markers"
+part: "core"
+kind: "grammar"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Malay grammar and Malay phonology, CC BY-SA); glosses and IPA from English Wiktionary Malay entries (CC BY-SA; kaikki.org dump fetched 2026-12-11). Example sentences from English Wiktionary where a word's entry gives one, otherwise from Tatoeba with their English translations. Some example sentences are from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-18."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "sudah"
+      key: "sudah"
+      ipa: "ˈsudah"
+      forms:
+        "marker": "sudah"
+        "example": "Saya sudah makan."
+    - lemma: "telah"
+      key: "telah"
+      ipa: "təlah"
+      forms:
+        "marker": "telah"
+        "example": "Saya telah pergi ke sana."
+    - lemma: "sedang"
+      key: "sedang"
+      ipa: "səˈdaŋ"
+      forms:
+        "marker": "sedang"
+        "example": "Adam sedang makan."
+    - lemma: "akan"
+      key: "akan"
+      forms:
+        "marker": "akan"
+        "example": "Saya akan melawat datuk saya."
+    - lemma: "lagi"
+      key: "lagi"
+      ipa: "ˈlaɡi"
+      forms:
+        "marker": "lagi"
+        "example": null
+    - lemma: "masih"
+      key: "masih"
+      ipa: "ˈmasih"
+      forms:
+        "marker": "masih"
+        "example": "Kedai masih terbuka."
+    - lemma: "pernah"
+      key: "pernah"
+      ipa: "pərˈnah"
+      forms:
+        "marker": "pernah"
+        "example": "Saya pernah pergi ke London."
+    - lemma: "baru"
+      key: "baru"
+      ipa: "ˈbaru"
+      forms:
+        "marker": "baru"
+        "example": "Aku baru sampai di rumah."
+    - lemma: "tadi"
+      key: "tadi"
+      ipa: "ˈtadi"
+      forms:
+        "marker": "tadi"
+        "example": "Saya jumpa dia tadi."
+    - lemma: "nanti"
+      key: "nanti"
+      ipa: "ˈnanti"
+      forms:
+        "marker": "nanti"
+        "example": "Kalau kamu tak lulus peperiksaan, nanti kamu tak boleh pergi keluar dengan kawan lagi."
+    - lemma: "semalam"
+      key: "semalam"
+      ipa: "səˈmalam"
+      forms:
+        "marker": "semalam"
+        "example": "Kami tidak bercakap semalam"
+    - lemma: "esok"
+      key: "esok"
+      ipa: "ˈesok"
+      forms:
+        "marker": "esok"
+        "example": "Esok mungkin hujan."
+    - lemma: "lusa"
+      key: "lusa"
+      ipa: "ˈlusa"
+      forms:
+        "marker": "lusa"
+        "example": "Sekolah bermula pada hari lusa."
+    - lemma: "kelmarin"
+      key: "kelmarin"
+      ipa: "kəlˈmarin"
+      forms:
+        "marker": "kelmarin"
+        "example": null
+    - lemma: "sekarang"
+      key: "sekarang"
+      ipa: "səˈkaraŋ"
+      forms:
+        "marker": "sekarang"
+        "example": "Jam berapa sekarang?"
+    - lemma: "kini"
+      key: "kini"
+      ipa: "kini"
+      forms:
+        "marker": "kini"
+        "example": "masa kini"
+    - lemma: "kemudian"
+      key: "kemudian"
+      ipa: "kəˈmudian"
+      forms:
+        "marker": "kemudian"
+        "example": "Ingatkan saya kemudian."
+    - lemma: "dahulu"
+      key: "dahulu"
+      ipa: "daˈhulu"
+      forms:
+        "marker": "dahulu"
+        "example": null
+    - lemma: "dulu"
+      key: "dulu"
+      ipa: "ˈdulu"
+      forms:
+        "marker": "dulu"
+        "example": "Saya tinggal di London dulu."
+    - lemma: "sebentar"
+      key: "sebentar"
+      ipa: "səbənˈtar"
+      forms:
+        "marker": "sebentar"
+        "example": "Sila tunggu sebentar."
+    - lemma: "tengah"
+      key: "tengah"
+      ipa: "təˈŋah"
+      forms:
+        "marker": "tengah"
+        "example": "Adam tengah makan."
+    - lemma: "selepas"
+      key: "selepas"
+      forms:
+        "marker": "selepas"
+        "example": "Tom jarang keluar selepas gelap."
+    - lemma: "setelah"
+      key: "setelah"
+      ipa: "sətəˈlah"
+      forms:
+        "marker": "setelah"
+        "example": "Mereka pulang setelah majlis tamat."
+    - lemma: "sejak"
+      key: "sejak"
+      ipa: "səˈd͡ʒak"
+      forms:
+        "marker": "sejak"
+        "example": null
+    - lemma: "ketika"
+      key: "ketika"
+      ipa: "kəˈtika"
+      forms:
+        "marker": "ketika"
+        "example": "Dia terjatuh ketika sedang berlari."
+    - lemma: "waktu"
+      key: "waktu"
+      ipa: "ˈwaktu"
+      forms:
+        "marker": "waktu"
+        "example": "Waktu saya kecil, saya tinggal di kampung."
+    - lemma: "sering"
+      key: "sering"
+      ipa: "səˈriŋ"
+      forms:
+        "marker": "sering"
+        "example": "Dia sering datang lewat ke sekolah."
+    - lemma: "selalu"
+      key: "selalu"
+      ipa: "səlalu"
+      forms:
+        "marker": "selalu"
+        "example": "Saya selalu melancong."
+    - lemma: "jarang"
+      key: "jarang"
+      ipa: "d͡ʒaraŋ"
+      forms:
+        "marker": "jarang"
+        "example": "Dia jarang, jika pernah, pergi ke gereja."
+    - lemma: "kadang-kadang"
+      key: "kadang-kadang"
+      ipa: "ˌkadaŋ ˈkadaŋ"
+      forms:
+        "marker": "kadang-kadang"
+        "example": null
+    - lemma: "segera"
+      key: "segera"
+      ipa: "səɡəˈra"
+      forms:
+        "marker": "segera"
+        "example": "Saya rasa takkan segera kembali."
+    - lemma: "lama-lama"
+      key: "lama-lama"
+      ipa: "ˌlama ˈlama"
+      forms:
+        "marker": "lama-lama"
+        "example": "Lama-lama dia faham juga."

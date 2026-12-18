@@ -1,0 +1,27 @@
+schema: 1
+id: "ms-en-grammar-negation"
+kind: "layer"
+core: "ms-grammar-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying no"
+description: "10 words for this topic, each with its gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Malay speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Saying no"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "tidak": "no; not. Example: I don't want to eat."
+    "tak": "not. Example: I don't want to eat."
+    "bukan": "not. Example: This is not mine."
+    "jangan": "don't (negative imperative). Example: You don't worry."
+    "belum": "not yet. Example: I didn't know yet."
+    "usah": "it is not necessary; there is no need. Example: Don't go so fast."
+    "tidak-pernah": "never. Example: The accused claims that he never received any written instructions from his employer."
+    "tak-apa": "it’s okay; never mind; no problem. Example: It's okay, I can do it myself."
+    "tidak-akan": "never"
+    "tanpa": "without. Example: I went without her."
+  notes: "The rules are quoted from English Wikipedia (Malay grammar, CC BY-SA): “Four words are used for negation in Malay, namely tidak, bukan, jangan, and belum.” “Tidak (not) negates verbs and adjectives.” “Bukan (be-not) is used in the negation of a noun.” “Jangan (do not!) is used for negating imperatives or advising against certain actions.” “Bêlum is used with the sense that something has not yet been accomplished or experienced.”  Glosses are those of the Wiktionary entries; examples are Wiktionary's or Tatoeba's, unchanged. Not checked by a native speaker."
