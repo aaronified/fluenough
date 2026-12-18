@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #957172, #1007871, #1017775, #1249361, #1715404, #1795492, #2512748, #4719483, #5109137, #6448792, #10817554, #12339900; English sentence ids #464396, #1815582, #2747395, #258783, #1710429, #453679, #61138, #2485957, #3737577, #1531896, #10817519, #12328904"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #957172, #1007871, #1249361, #1715404, #1795492, #2512748, #5109137, #6448792, #10817554, #1190000, #1322824, #1571234; English sentence ids #464396, #1815582, #258783, #1710429, #453679, #61138, #3737577, #1531896, #10817519, #60761, #841835, #1570599"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9381"
@@ -20,12 +20,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Esta", ref: "pt-0053" }, { word: "laranja", ref: "pt-0396" }, { word: "está", ref: "pt-0122" }, { word: "azeda", ref: "pt-1319" }, { word: "demais", base: "demais" }]
-  - id: "pt-9383"
-    target: "Minha pele está descascando."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "pele", ref: "pt-0483" }, { word: "está", ref: "pt-0122" }, { word: "descascando", ref: "pt-1294" }]
   - id: "pt-9384"
     target: "Eu quero um novo forno."
     pos: "phrase"
@@ -50,12 +44,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Este", ref: "pt-0053" }, { word: "café", ref: "pt-0377" }, { word: "está", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "amargo", ref: "pt-1318" }]
-  - id: "pt-9388"
-    target: "Cortaram meu cabelo muito curto."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Cortaram", ref: "pt-1292" }, { word: "meu", ref: "pt-0049" }, { word: "cabelo", ref: "pt-0469" }, { word: "muito", ref: "pt-0211" }, { word: "curto", ref: "pt-0255" }]
   - id: "pt-9389"
     target: "Esta sopa está muito salgada."
     pos: "phrase"
@@ -74,9 +62,21 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Como", ref: "pt-0033" }, { word: "você", ref: "pt-0004" }, { word: "aquece", ref: "pt-1299" }, { word: "sua", ref: "pt-0048" }, { word: "casa", ref: "pt-0492" }]
-  - id: "pt-9392"
-    target: "Nossa fábrica pegou fogo."
+  - id: "pt-9802"
+    target: "Esta faca corta bem."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nossa", ref: "pt-0065" }, { word: "fábrica", ref: "pt-0527" }, { word: "pegou", ref: "pt-0326" }, { word: "fogo", ref: "pt-1284" }]
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "faca", ref: "pt-0550" }, { word: "corta", ref: "pt-1292" }, { word: "bem", ref: "pt-0159" }]
+  - id: "pt-9803"
+    target: "Comi três pedaços de bolo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Comi", ref: "pt-0144" }, { word: "três", ref: "pt-0097" }, { word: "pedaços", ref: "pt-1312" }, { word: "de", base: "de" }, { word: "bolo", ref: "pt-0400" }]
+  - id: "pt-9804"
+    target: "Sua filha fritou a carne."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sua", ref: "pt-0048" }, { word: "filha", ref: "pt-0075" }, { word: "fritou", ref: "pt-1286" }, { word: "a", base: "a" }, { word: "carne", ref: "pt-0374" }]

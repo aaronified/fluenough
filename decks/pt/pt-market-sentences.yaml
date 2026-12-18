@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #942464, #1001320, #1247784, #1537049, #2155667, #2342671, #4306346, #4794465, #4794467, #8392528, #10841491, #12385987; English sentence ids #45249, #497723, #847876, #944535, #2154854, #1229134, #397183, #4665576, #4665576, #8389075, #10841487, #11512629"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #942464, #1001320, #1247784, #1537049, #2155667, #2342671, #4306346, #4794465, #8392528, #10841491, #12385987, #952625; English sentence ids #45249, #497723, #847876, #944535, #2154854, #1229134, #397183, #4665576, #8389075, #10841487, #11512629, #61038"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9189"
@@ -56,12 +56,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Você", ref: "pt-0004" }, { word: "poderia", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "enviar", ref: "pt-1573" }, { word: "algum", ref: "pt-0215" }, { word: "dinheiro", ref: "pt-0436" }]
-  - id: "pt-9197"
-    target: "Você pode me mandar algum dinheiro?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "mandar", ref: "pt-1572" }, { word: "algum", ref: "pt-0215" }, { word: "dinheiro", ref: "pt-0436" }]
   - id: "pt-9198"
     target: "Você precisa pagar mais três dólares."
     pos: "phrase"
@@ -80,3 +74,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Você", ref: "pt-0004" }, { word: "também", ref: "pt-0170" }, { word: "coleciona", ref: "pt-1410" }, { word: "moedas", ref: "pt-0438" }]
+  - id: "pt-9813"
+    target: "Esta camisa custa dez dólares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "camisa", ref: "pt-0605" }, { word: "custa", ref: "pt-1169" }, { word: "dez", ref: "pt-0099" }, { word: "dólares", ref: "pt-0439" }]

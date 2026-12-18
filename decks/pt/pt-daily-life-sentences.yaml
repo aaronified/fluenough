@@ -43,7 +43,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Talvez", ref: "pt-0186" }, { word: "você", ref: "pt-0004" }, { word: "devesse", ref: "pt-0132" }, { word: "se", ref: "pt-0004" }, { word: "deitar", ref: "pt-1029" }]
+    bases: [{ word: "Talvez", ref: "pt-0186" }, { word: "você", ref: "pt-0004" }, { word: "devesse", ref: "pt-0132" }, { word: "se", base: "se" }, { word: "deitar", ref: "pt-1029" }]
   - id: "pt-9303"
     target: "Tentei me levantar, mas caí novamente."
     pos: "phrase"
@@ -67,7 +67,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Me", ref: "pt-0047" }, { word: "desculpe", ref: "pt-0018" }, { word: "se", ref: "pt-0004" }, { word: "eu", ref: "pt-0003" }, { word: "acordei", ref: "pt-1027" }, { word: "você", ref: "pt-0004" }]
+    bases: [{ word: "Me", ref: "pt-0047" }, { word: "desculpe", ref: "pt-0018" }, { word: "se", base: "se" }, { word: "eu", ref: "pt-0003" }, { word: "acordei", ref: "pt-1027" }, { word: "você", ref: "pt-0004" }]
   - id: "pt-9307"
     target: "Eu estava tomando banho."
     pos: "phrase"

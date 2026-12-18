@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #340976, #401342, #1412410, #1539766, #2450952, #3098679, #3429739, #5023409, #5071295, #5405509, #9669588, #13807646; English sentence ids #266120, #318979, #1594232, #842801, #261985, #2541428, #246472, #4597049, #8338551, #5069697, #9670056, #9705729"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #340976, #401342, #1412410, #1539766, #2450952, #3098679, #3429739, #5023409, #5071295, #5405509, #13807646, #10316889; English sentence ids #266120, #318979, #1594232, #842801, #261985, #2541428, #246472, #4597049, #8338551, #5069697, #9705729, #10316888"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9129"
@@ -31,7 +31,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Se", ref: "pt-0004" }, { word: "não", base: "não" }, { word: "entender", ref: "pt-0314" }, { word: "pergunte", ref: "pt-0306" }]
+    bases: [{ word: "Se", base: "se" }, { word: "não", base: "não" }, { word: "entender", ref: "pt-0314" }, { word: "pergunte", ref: "pt-0306" }]
   - id: "pt-9133"
     target: "Me pediram para abrir o portão."
     pos: "phrase"
@@ -68,15 +68,15 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Cada", ref: "pt-0217" }, { word: "estudante", ref: "pt-0342" }, { word: "usa", ref: "pt-0307" }, { word: "seu", ref: "pt-0048" }, { word: "próprio", ref: "pt-1826" }, { word: "computador", ref: "pt-0556" }]
-  - id: "pt-9139"
-    target: "Viver é fácil, morrer é barato."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Viver", ref: "pt-0316" }, { word: "é", base: "ser" }, { word: "fácil", ref: "pt-1804" }, { word: "morrer", ref: "pt-0312" }, { word: "barato", ref: "pt-0256" }]
   - id: "pt-9140"
     target: "Eu ia te contar, mas esqueci."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "ia", ref: "pt-0125" }, { word: "te", ref: "pt-0056" }, { word: "contar", ref: "pt-0309" }, { word: "mas", ref: "pt-0007" }, { word: "esqueci", ref: "pt-0320" }]
+  - id: "pt-9814"
+    target: "Você deve jogar xadrez como vive: com paixão!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "jogar", ref: "pt-0319" }, { word: "xadrez", ref: "pt-1417" }, { word: "como", base: "como" }, { word: "vive", ref: "pt-0316" }, { word: "com", base: "com" }, { word: "paixão", ref: "pt-2046" }]

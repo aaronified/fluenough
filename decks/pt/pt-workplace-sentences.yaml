@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #868870, #902449, #1143894, #1292711, #2029859, #4931868, #5236949, #5629257, #8069575, #8769633, #11564237, #12658440; English sentence ids #633597, #680234, #253381, #61821, #2755049, #4931716, #5195248, #4401069, #8069561, #6273965, #11564236, #10684127"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #868870, #902449, #1143894, #1292711, #2029859, #4931868, #5236949, #5629257, #8769633, #11564237, #12658440, #12142758; English sentence ids #633597, #680234, #253381, #61821, #2755049, #4931716, #5195248, #4401069, #6273965, #11564236, #10684127, #9862247"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9513"
@@ -56,12 +56,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "dois", ref: "pt-0096" }, { word: "empregos", ref: "pt-1867" }]
-  - id: "pt-9521"
-    target: "Nós precisamos contratar mais três motoristas."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "precisamos", ref: "pt-0138" }, { word: "contratar", ref: "pt-1911" }, { word: "mais", ref: "pt-0158" }, { word: "três", ref: "pt-0097" }, { word: "motoristas", ref: "pt-0347" }]
   - id: "pt-9522"
     target: "Eu escrevi este relatório."
     pos: "phrase"
@@ -80,3 +74,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "escolher", ref: "pt-1181" }, { word: "este", ref: "pt-0053" }, { word: "fornecedor", ref: "pt-1891" }]
+  - id: "pt-9820"
+    target: "Meu tio me contratou."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "tio", ref: "pt-0079" }, { word: "me", ref: "pt-0047" }, { word: "contratou", ref: "pt-1911" }]

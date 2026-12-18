@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #380396, #404759, #921970, #1063062, #1112705, #1322268, #4734422, #7346798, #8606459, #8735954, #8911734, #11406633; English sentence ids #29630, #54340, #680579, #8350097, #1112704, #1128746, #4734147, #5119634, #6356856, #8734699, #8890046, #8456617"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #380396, #921970, #1063062, #1112705, #1322268, #4734422, #7346798, #8606459, #8735954, #8911734, #11406633, #11651419; English sentence ids #29630, #680579, #8350097, #1112704, #1128746, #4734147, #5119634, #6356856, #8734699, #8890046, #8456617, #11651418"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9165"
@@ -14,12 +14,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Você", ref: "pt-0004" }, { word: "prefere", ref: "pt-1579" }, { word: "maçãs", ref: "pt-0395" }, { word: "ou", ref: "pt-0006" }, { word: "bananas", ref: "pt-0382" }]
-  - id: "pt-9166"
-    target: "Você prefere arroz ou pão?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "prefere", ref: "pt-1579" }, { word: "arroz", ref: "pt-0375" }, { word: "ou", ref: "pt-0006" }, { word: "pão", ref: "pt-0393" }]
   - id: "pt-9167"
     target: "Este bolo contém farinha, leite, ovos e açúcar."
     pos: "phrase"
@@ -80,3 +74,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Temos", ref: "pt-0123" }, { word: "vinho", ref: "pt-0399" }, { word: "cerveja", ref: "pt-0389" }, { word: "limonada", ref: "pt-0431" }, { word: "e", ref: "pt-0005" }, { word: "água", ref: "pt-0010" }]
+  - id: "pt-9807"
+    target: "Comemos todo o arroz, mas deixamos o feijão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Comemos", ref: "pt-0144" }, { word: "todo", base: "todo" }, { word: "o", base: "o" }, { word: "arroz", ref: "pt-0375" }, { word: "mas", ref: "pt-0007" }, { word: "deixamos", ref: "pt-0145" }, { word: "feijão", ref: "pt-0406" }]

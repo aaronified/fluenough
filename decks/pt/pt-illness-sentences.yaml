@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #404946, #1311465, #2138690, #2151382, #5165541, #5870503, #7770671, #8076496, #10223760, #10298540, #12384379, #13843733; English sentence ids #1453, #62049, #282101, #435201, #2650134, #5860551, #323693, #8075318, #6060896, #7857518, #12376985, #13843782"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #404946, #1311465, #2138690, #2151382, #5165541, #5870503, #7770671, #8076496, #10223760, #10298540, #13843733, #879814; English sentence ids #1453, #62049, #282101, #435201, #2650134, #5860551, #323693, #8075318, #6060896, #7857518, #13843782, #21189"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9357"
@@ -49,7 +49,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Sinto", ref: "pt-0151" }, { word: "coceira", ref: "pt-1222" }, { word: "nos", ref: "pt-0052" }, { word: "meus", ref: "pt-0049" }, { word: "olhos", ref: "pt-0464" }]
+    bases: [{ word: "Sinto", ref: "pt-0151" }, { word: "coceira", ref: "pt-1222" }, { word: "nos", base: "em" }, { word: "meus", ref: "pt-0049" }, { word: "olhos", ref: "pt-0464" }]
   - id: "pt-9364"
     target: "Precisamos melhorar nossos produtos."
     pos: "phrase"
@@ -68,15 +68,15 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "O", base: "o" }, { word: "paciente", ref: "pt-1242" }, { word: "agora", ref: "pt-0164" }, { word: "está", ref: "pt-0122" }, { word: "curado", ref: "pt-1251" }]
-  - id: "pt-9367"
-    target: "Minhas costas e meus ombros doem."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Minhas", ref: "pt-0049" }, { word: "costas", ref: "pt-0476" }, { word: "e", ref: "pt-0005" }, { word: "meus", ref: "pt-0049" }, { word: "ombros", ref: "pt-0471" }, { word: "doem", ref: "pt-1250" }]
   - id: "pt-9368"
     target: "Se você estiver resfriado, qual remédio você toma?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Se", ref: "pt-0004" }, { word: "você", ref: "pt-0004" }, { word: "estiver", base: "estar" }, { word: "resfriado", ref: "pt-1207" }, { word: "qual", ref: "pt-0038" }, { word: "remédio", ref: "pt-1234" }, { word: "toma", ref: "pt-0315" }]
+    bases: [{ word: "Se", base: "se" }, { word: "você", ref: "pt-0004" }, { word: "estiver", base: "estar" }, { word: "resfriado", ref: "pt-1207" }, { word: "qual", ref: "pt-0038" }, { word: "remédio", ref: "pt-1234" }, { word: "toma", ref: "pt-0315" }]
+  - id: "pt-9811"
+    target: "Quando eu mordo, este dente dói."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "eu", ref: "pt-0003" }, { word: "mordo", ref: "pt-1622" }, { word: "este", ref: "pt-0053" }, { word: "dente", ref: "pt-0468" }, { word: "dói", ref: "pt-1250" }]

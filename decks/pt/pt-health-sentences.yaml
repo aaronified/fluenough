@@ -13,7 +13,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Como", ref: "pt-0033" }, { word: "se", ref: "pt-0004" }, { word: "diz", ref: "pt-0127" }, { word: "pulmão", ref: "pt-1997" }]
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "se", base: "se" }, { word: "diz", ref: "pt-0127" }, { word: "pulmão", ref: "pt-1997" }]
   - id: "pt-9538"
     target: "Nadar desenvolverá muitos músculos diferentes."
     pos: "phrase"
@@ -37,7 +37,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Me", ref: "pt-0047" }, { word: "dá", base: "dar" }, { word: "nos", ref: "pt-0052" }, { word: "nervos", ref: "pt-2004" }]
+    bases: [{ word: "Me", ref: "pt-0047" }, { word: "dá", base: "dar" }, { word: "nos", base: "em" }, { word: "nervos", ref: "pt-2004" }]
   - id: "pt-9542"
     target: "Você precisa consultar um psiquiatra."
     pos: "phrase"

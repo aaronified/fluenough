@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #719539, #1334873, #1455336, #1552810, #2440278, #3805391, #4806076, #8006873, #8210700, #8877721, #9840071; English sentence ids #719429, #1334877, #40575, #1552498, #41471, #3735362, #61955, #6667050, #8210696, #5217307, #2952706"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #719539, #1334873, #1455336, #1552810, #2440278, #3805391, #4806076, #8006873, #8877721, #9840071, #1146030; English sentence ids #719429, #1334877, #40575, #1552498, #41471, #3735362, #61955, #6667050, #5217307, #2952706, #12051828"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9070"
@@ -37,7 +37,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "terei", ref: "pt-0123" }, { word: "que", base: "que" }, { word: "demitir", ref: "pt-1912" }, { word: "você", ref: "pt-0004" }, { word: "se", ref: "pt-0004" }, { word: "chegar", base: "chegar" }, { word: "tarde", ref: "pt-0180" }, { word: "tão", ref: "pt-0166" }, { word: "frequentemente", ref: "pt-0209" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "terei", ref: "pt-0123" }, { word: "que", base: "que" }, { word: "demitir", ref: "pt-1912" }, { word: "você", ref: "pt-0004" }, { word: "se", base: "se" }, { word: "chegar", base: "chegar" }, { word: "tarde", ref: "pt-0180" }, { word: "tão", ref: "pt-0166" }, { word: "frequentemente", ref: "pt-0209" }]
   - id: "pt-9076"
     target: "Bem, talvez eu possa ajudar."
     pos: "phrase"
@@ -56,12 +56,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estarei", ref: "pt-0122" }, { word: "lá", ref: "pt-0171" }, { word: "também", ref: "pt-0170" }]
-  - id: "pt-9079"
-    target: "Se você gosta, então se pronto!"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Se", ref: "pt-0004" }, { word: "você", ref: "pt-0004" }, { word: "gosta", ref: "pt-0134" }, { word: "então", ref: "pt-0181" }, { word: "pronto", ref: "pt-0200" }]
   - id: "pt-9080"
     target: "Eu ainda me sinto realmente cansado."
     pos: "phrase"
@@ -74,3 +68,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nunca", ref: "pt-0162" }, { word: "vi", ref: "pt-0136" }, { word: "algo", ref: "pt-0063" }, { word: "assim", ref: "pt-0173" }, { word: "antes", ref: "pt-0172" }]
+  - id: "pt-9801"
+    target: "Você devia falar mais claro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "devia", ref: "pt-0132" }, { word: "falar", ref: "pt-0135" }, { word: "mais", ref: "pt-0158" }, { word: "claro", ref: "pt-0201" }]

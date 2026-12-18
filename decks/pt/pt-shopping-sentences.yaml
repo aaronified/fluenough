@@ -5,15 +5,9 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #951983, #1149786, #1648671, #1693872, #5126808, #5234292, #6314128, #7196477, #7372478, #8649560, #11845756, #12901078; English sentence ids #944535, #1531003, #1648283, #1690598, #5898999, #437053, #6313356, #2036219, #4853699, #8594972, #5737829, #3129189"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1149786, #1648671, #1693872, #5126808, #5234292, #6314128, #7196477, #7372478, #8649560, #11845756, #12901078, #405239; English sentence ids #1531003, #1648283, #1690598, #5898999, #437053, #6313356, #2036219, #4853699, #8594972, #5737829, #3129189, #2967107"
 tags: ["unreviewed"]
 cards:
-  - id: "pt-9345"
-    target: "Esse chapéu custou dez dólares."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Esse", ref: "pt-0057" }, { word: "chapéu", ref: "pt-0607" }, { word: "custou", ref: "pt-1169" }, { word: "dez", ref: "pt-0099" }, { word: "dólares", ref: "pt-0439" }]
   - id: "pt-9346"
     target: "Tive muito dinheiro, mas gastei tudo."
     pos: "phrase"
@@ -80,3 +74,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "aceito", ref: "pt-3097" }, { word: "sua", ref: "pt-0048" }, { word: "oferta", ref: "pt-1147" }]
+  - id: "pt-9818"
+    target: "Quanto custa essa gravata?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quanto", ref: "pt-0037" }, { word: "custa", ref: "pt-1169" }, { word: "essa", ref: "pt-0057" }, { word: "gravata", ref: "pt-0609" }]

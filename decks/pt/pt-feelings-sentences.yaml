@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #341071, #381617, #1324231, #1576802, #1597466, #2104147, #3587705, #4437291, #5132135, #8843038, #11335473, #11631738; English sentence ids #281982, #72029, #54468, #1574208, #1574723, #1793767, #3587702, #4437220, #4496823, #10337184, #11335449, #11629688"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #341071, #381617, #1324231, #1597466, #2104147, #3587705, #4437291, #5132135, #8843038, #11335473, #11631738, #3547144; English sentence ids #281982, #72029, #54468, #1574723, #1793767, #3587702, #4437220, #4496823, #10337184, #11335449, #11629688, #2243308"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9549"
@@ -26,12 +26,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "desejo", ref: "pt-2076" }, { word: "sorte", ref: "pt-3207" }]
-  - id: "pt-9552"
-    target: "Não tem medo."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Não", ref: "pt-0002" }, { word: "tem", ref: "pt-0123" }, { word: "medo", ref: "pt-2057" }]
   - id: "pt-9553"
     target: "Eu ainda tenho algumas dúvidas."
     pos: "phrase"
@@ -80,3 +74,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Tristeza", ref: "pt-2064" }, { word: "e", ref: "pt-0005" }, { word: "felicidade", ref: "pt-2067" }, { word: "são", base: "ser" }, { word: "sentimentos", ref: "pt-2042" }, { word: "opostos", base: "oposto" }]
+  - id: "pt-9806"
+    target: "Elas parecem surpresas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Elas", ref: "pt-0062" }, { word: "parecem", ref: "pt-0142" }, { word: "surpresas", ref: "pt-2079" }]

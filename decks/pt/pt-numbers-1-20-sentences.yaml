@@ -61,13 +61,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "morei", ref: "pt-0323" }, { word: "lá", ref: "pt-0171" }, { word: "há", ref: "pt-0130" }, { word: "três", ref: "pt-0097" }, { word: "anos", ref: "pt-0285" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "morei", ref: "pt-0323" }, { word: "lá", ref: "pt-0171" }, { word: "há", base: "haver" }, { word: "três", ref: "pt-0097" }, { word: "anos", ref: "pt-0285" }]
   - id: "pt-9045"
     target: "Eu estive aqui há dois meses."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estive", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "há", ref: "pt-0130" }, { word: "dois", ref: "pt-0096" }, { word: "meses", ref: "pt-0280" }]
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estive", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "há", base: "haver" }, { word: "dois", ref: "pt-0096" }, { word: "meses", ref: "pt-0280" }]
   - id: "pt-9046"
     target: "Temos dois cachorros, três gatos e seis galinhas."
     pos: "phrase"

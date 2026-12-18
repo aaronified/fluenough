@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #377946, #913793, #1112739, #1469509, #4374550, #4489335, #4606640, #4954140, #6823551, #8285319, #11529191, #12957056; English sentence ids #278022, #4487332, #1112738, #802339, #2740421, #2111799, #4606508, #2020335, #2788031, #8282381, #11529178, #3722169"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #377946, #913793, #1469509, #4374550, #4489335, #4606640, #4954140, #6823551, #8285319, #11529191, #1021148, #5912605; English sentence ids #278022, #4487332, #802339, #2740421, #2111799, #4606508, #2020335, #2788031, #8282381, #11529178, #46221, #7050156"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9693"
@@ -13,19 +13,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "O", base: "o" }, { word: "homem", ref: "pt-0091" }, { word: "está", ref: "pt-0122" }, { word: "lutando", ref: "pt-2792" }, { word: "contra", base: "contra" }, { word: "doenças", ref: "pt-1202" }, { word: "há", ref: "pt-0130" }, { word: "eras", ref: "pt-2753" }]
+    bases: [{ word: "O", base: "o" }, { word: "homem", ref: "pt-0091" }, { word: "está", ref: "pt-0122" }, { word: "lutando", ref: "pt-2792" }, { word: "contra", base: "contra" }, { word: "doenças", ref: "pt-1202" }, { word: "há", base: "haver" }, { word: "eras", ref: "pt-2753" }]
   - id: "pt-9694"
     target: "Você já estudou arqueologia?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Você", ref: "pt-0004" }, { word: "já", base: "já" }, { word: "estudou", ref: "pt-0302" }, { word: "arqueologia", ref: "pt-2779" }]
-  - id: "pt-9695"
-    target: "Quantas vítimas houve?"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Quantas", ref: "pt-0037" }, { word: "vítimas", ref: "pt-2773" }, { word: "houve", ref: "pt-0130" }]
   - id: "pt-9696"
     target: "Eles tinham sido derrotados em batalha."
     pos: "phrase"
@@ -67,16 +61,22 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "se", ref: "pt-0004" }, { word: "render", ref: "pt-2795" }]
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "se", base: "se" }, { word: "render", ref: "pt-2795" }]
   - id: "pt-9703"
     target: "Que significa escravo?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Que", ref: "pt-0032" }, { word: "significa", base: "significar" }, { word: "escravo", ref: "pt-2764" }]
-  - id: "pt-9704"
-    target: "Já gastei todo minha herança."
+  - id: "pt-9809"
+    target: "O castelo está agora em ruínas."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Já", ref: "pt-0160" }, { word: "gastei", ref: "pt-1174" }, { word: "todo", base: "todo" }, { word: "minha", ref: "pt-0049" }, { word: "herança", ref: "pt-2783" }]
+    bases: [{ word: "O", base: "o" }, { word: "castelo", ref: "pt-0524" }, { word: "está", ref: "pt-0122" }, { word: "agora", ref: "pt-0164" }, { word: "em", base: "em" }, { word: "ruínas", ref: "pt-2781" }]
+  - id: "pt-9810"
+    target: "A revolução acabou."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "A", base: "a" }, { word: "revolução", ref: "pt-2770" }, { word: "acabou", base: "acabar" }]

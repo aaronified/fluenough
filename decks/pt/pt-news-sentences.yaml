@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1070388, #1196470, #2300836, #2564697, #2947991, #2973902, #4918620, #4997436, #4997660, #5098538, #5350372, #11509219; English sentence ids #974575, #277221, #2300738, #242022, #1461850, #2970422, #2011285, #4501651, #3823518, #306111, #263670, #11509215"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1070388, #1196470, #2300836, #2947991, #2973902, #4918620, #4997436, #4997660, #5098538, #5350372, #11509219, #868918; English sentence ids #974575, #277221, #2300738, #1461850, #2970422, #2011285, #4501651, #3823518, #306111, #263670, #11509215, #29175"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9561"
@@ -26,12 +26,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Eu", ref: "pt-0003" }, { word: "posso", ref: "pt-0126" }, { word: "te", ref: "pt-0056" }, { word: "dar", ref: "pt-0133" }, { word: "úteis", ref: "pt-1809" }, { word: "informações", ref: "pt-2128" }]
-  - id: "pt-9564"
-    target: "Houve dois assassinatos este mês."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Houve", ref: "pt-0130" }, { word: "dois", ref: "pt-0096" }, { word: "assassinatos", ref: "pt-2167" }, { word: "este", ref: "pt-0053" }, { word: "mês", ref: "pt-0280" }]
   - id: "pt-9565"
     target: "Há muitos crimes em cidades grandes."
     pos: "phrase"
@@ -80,3 +74,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Esta", ref: "pt-0053" }, { word: "loja", ref: "pt-0495" }, { word: "vende", ref: "pt-1167" }, { word: "jornais", ref: "pt-2108" }, { word: "e", ref: "pt-0005" }, { word: "revistas", ref: "pt-2109" }]
+  - id: "pt-9815"
+    target: "Nosso país está em crise."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nosso", ref: "pt-0065" }, { word: "país", ref: "pt-0499" }, { word: "está", ref: "pt-0122" }, { word: "em", base: "em" }, { word: "crise", ref: "pt-2134" }]

@@ -31,7 +31,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "estamos", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "há", ref: "pt-0130" }, { word: "três", ref: "pt-0097" }, { word: "semanas", ref: "pt-0284" }]
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "estamos", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "há", base: "haver" }, { word: "três", ref: "pt-0097" }, { word: "semanas", ref: "pt-0284" }]
   - id: "pt-9110"
     target: "Eu acordei cedo esta manhã."
     pos: "phrase"
@@ -79,4 +79,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Você", ref: "pt-0004" }, { word: "já", ref: "pt-0160" }, { word: "trabalha", ref: "pt-0155" }, { word: "há", ref: "pt-0130" }, { word: "duas", ref: "pt-0096" }, { word: "horas", ref: "pt-0283" }]
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "já", ref: "pt-0160" }, { word: "trabalha", ref: "pt-0155" }, { word: "há", base: "haver" }, { word: "duas", ref: "pt-0096" }, { word: "horas", ref: "pt-0283" }]

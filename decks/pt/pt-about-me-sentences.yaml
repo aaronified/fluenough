@@ -1,11 +1,11 @@
-# Sources read: 10 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+# Sources read: 7 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
 schema: 1
 id: "pt-about-me-sentences"
 part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #875873, #918072, #2796252, #4589992, #4989407, #5891362, #12823003, #12823004, #12823006, #12823008; English sentence ids #875821, #875821, #2739215, #2739215, #3937512, #462472, #12823002, #10127782, #12823005, #12823007"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #875873, #2796252, #4989407, #12823003, #12823004, #12823006, #12823008; English sentence ids #875821, #2739215, #3937512, #12823002, #10127782, #12823005, #12823007"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9048"
@@ -14,36 +14,18 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "O", base: "o" }, { word: "espanhol", ref: "pt-0119" }, { word: "é", base: "ser" }, { word: "fácil", ref: "pt-1804" }]
-  - id: "pt-9049"
-    target: "Espanhol é fácil."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Espanhol", ref: "pt-0119" }, { word: "é", base: "ser" }, { word: "fácil", ref: "pt-1804" }]
   - id: "pt-9050"
     target: "O francês é difícil."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "O", base: "o" }, { word: "francês", ref: "pt-0114" }, { word: "é", base: "ser" }, { word: "difícil", ref: "pt-0258" }]
-  - id: "pt-9051"
-    target: "Francês é difícil."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Francês", ref: "pt-0114" }, { word: "é", base: "ser" }, { word: "difícil", ref: "pt-0258" }]
   - id: "pt-9052"
     target: "É difícil aprender russo."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "É", base: "ser" }, { word: "difícil", ref: "pt-0258" }, { word: "aprender", ref: "pt-0154" }, { word: "russo", ref: "pt-0118" }]
-  - id: "pt-9053"
-    target: "Falamos espanhol aqui."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Falamos", ref: "pt-0135" }, { word: "espanhol", ref: "pt-0119" }, { word: "aqui", ref: "pt-0161" }]
   - id: "pt-9054"
     target: "Japonês é bonito."
     pos: "phrase"

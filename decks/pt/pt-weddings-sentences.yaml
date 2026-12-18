@@ -5,7 +5,7 @@ part: "core"
 kind: "vocab"
 language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
 license: "CC-BY-SA-4.0"
-source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #983609, #1249480, #1481717, #1646458, #3542937, #4278894, #4278911, #5307508, #5483091, #6322827, #8348577, #10745298; English sentence ids #280576, #38434, #256142, #1641875, #3390601, #4278192, #4275698, #3826046, #5483100, #5930393, #8345054, #10745255"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #983609, #1249480, #1481717, #1646458, #3542937, #4278894, #4278911, #5307508, #5483091, #6322827, #10745298, #1928968; English sentence ids #280576, #38434, #256142, #1641875, #3390601, #4278192, #4275698, #3826046, #5483100, #5930393, #10745255, #266659"
 tags: ["unreviewed"]
 cards:
   - id: "pt-9705"
@@ -68,15 +68,15 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Escute", ref: "pt-1594" }, { word: "essa", ref: "pt-0057" }, { word: "linda", ref: "pt-1527" }, { word: "valsa", ref: "pt-2819" }]
-  - id: "pt-9715"
-    target: "Muitos civis estavam feridos."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Muitos", ref: "pt-0211" }, { word: "civis", ref: "pt-2850" }, { word: "estavam", ref: "pt-0122" }, { word: "feridos", ref: "pt-3015" }]
   - id: "pt-9716"
     target: "Meu sogro tem cabelo escuro."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Meu", ref: "pt-0049" }, { word: "sogro", ref: "pt-2857" }, { word: "tem", ref: "pt-0123" }, { word: "cabelo", ref: "pt-0469" }, { word: "escuro", ref: "pt-0271" }]
+  - id: "pt-9819"
+    target: "Minha tia me deu um álbum."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "tia", ref: "pt-0080" }, { word: "me", ref: "pt-0047" }, { word: "deu", ref: "pt-0133" }, { word: "um", base: "um" }, { word: "álbum", ref: "pt-2847" }]
