@@ -1,0 +1,27 @@
+schema: 1
+id: "fil-en-grammar-focus-system"
+kind: "layer"
+core: "fil-grammar-focus-system"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Focus: who or what the verb is about"
+description: "10 entries for this topic, each with its Wiktionary pronunciation and gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Filipino speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Focus: who or what the verb is about"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "um": "-um-, actor trigger: to do something. I ate. (I is focused.)"
+    "mag": "mag-, actor trigger verb prefix. I will cook food."
+    "in": "-in, object trigger: to perform the action of the verb to someone or something. I will cook the fish"
+    "an": "-an, object trigger: to do something to a person or a thing. (You) open the door"
+    "i": "i-, object trigger: to do something to a person or a thing. Throw that to the garbage."
+    "maka": "maka-, refers to things to be potentially or unintentionally done. My son broke something in the mall (unintentionally)."
+    "maki": "maki-, actor trigger - to do something involving someone else’s possessions or personal space with their permission. Can I use your phone?"
+    "pinag": "pinag-, attaches to a noun or a root verb which. I cooked sinigang for him."
+    "ipa": "ipa-, to have or ask something done. Have him do that"
+    "paki": "paki-, adverbial prefix - Request someone to perform the action of the verb. Please throw this too to the trash can."
+  notes: "The central feature of verbs in Tagalog and other Philippine languages is the trigger system, often called voice or focus. (English Wikipedia, Tagalog grammar). Wiktionary glosses: -um- = actor trigger: to do something; mag- = actor trigger verb prefix; -in = object trigger: to perform the action of the verb to someone or something; -an = object trigger: to do something to a person or a thing; i- = object trigger: to do something to a person or a thing; maka- = refers to things to be potentially or unintentionally done; maki- = actor trigger - to do something involving someone else’s possessions or personal space with their permission; pinag- = attaches to a noun or a root verb which; ipa- = to have or ask something done; paki- = adverbial prefix - Request someone to perform the action of the verb. Not checked by a native speaker."

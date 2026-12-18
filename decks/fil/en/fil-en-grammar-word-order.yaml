@@ -1,0 +1,32 @@
+schema: 1
+id: "fil-en-grammar-word-order"
+kind: "layer"
+core: "fil-grammar-word-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order and little particles"
+description: "15 entries for this topic, each with its Wiktionary pronunciation and gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Filipino speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Word order and little particles"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "ay": "ay, Separates the subject and the predicate. I am Filipino."
+    "ba": "ba, marks a sentence as interrogative. Do you have money?"
+    "po": "po, marks respect toward the person the speaker is addressing. Come on in, Sir/Ma'am."
+    "ho": "ho, honorific particle used while speaking to one's superior. Where are you from, sir/madam?"
+    "na": "na, already. Finished already."
+    "pa": "pa, yet. He hasn't turned the rice cooker on yet."
+    "daw": "daw, indicates something said by another person or group: so they say. They say he is wise."
+    "naman": "naman, used to express dissimilarity or contrast between two situations. Miguel is going to school. On the other hand, Mark is heading to the office."
+    "nga": "nga, Used to emphasize affirmation. It's indeed correct."
+    "lang": "lang, only. He just went here yesterday."
+    "din": "din, finally. My job is finished at last."
+    "muna": "muna, for a while. Can you stand up for a while?"
+    "pala": "pala, expressing sudden realization. So it's you!"
+    "yata": "yata, maybe. I may not be able to go there."
+    "man": "man, even. Even the newborn has rights."
+  notes: "Tagalog has a flexible word order compared to English. While the verb always remains in the initial position, the order of noun phrase complements that follows is flexible. (English Wikipedia, Tagalog grammar). Wiktionary glosses: ay = Separates the subject and the predicate; ba = marks a sentence as interrogative; po = marks respect toward the person the speaker is addressing; ho = honorific particle used while speaking to one's superior; na = already; pa = yet; daw = indicates something said by another person or group: so they say; naman = used to express dissimilarity or contrast between two situations; nga = Used to emphasize affirmation; lang = only; din = finally; muna = for a while; pala = expressing sudden realization; yata = maybe; man = even. Examples from Tatoeba (CC BY 2.0 FR): lang (Tatoeba sentence 4687714, translation 12049559). All other examples are Wiktionary's own. Not checked by a native speaker."

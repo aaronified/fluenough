@@ -1,0 +1,326 @@
+# Sources read: Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-grammar-negation-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "fil-11080"
+    target: "Arkitekto ang tatay ko, hindi inhenyero."
+    ipa: "ʔaɾkiˈtekto ʔaŋ ˈtataj ko hin.ˈdi ʔinhenˈjeɾo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Arkitekto", ref: "fil-2438" }, { word: "ang", base: "ang" }, { word: "tatay", ref: "fil-0089" }, { word: "ko", ref: "fil-0052" }, { word: "hindi", ref: "fil-0002" }, { word: "inhenyero", ref: "fil-2430" }]
+  - id: "fil-11081"
+    target: "Dapat huwag kang lumabas sa gabi."
+    ipa: "ˈdapat huˈwaɡ kaŋ lumaˈbas sa ɡaˈbi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dapat", ref: "fil-1878" }, { word: "huwag", ref: "fil-2977" }, { word: "kang", ref: "fil-0051" }, { word: "lumabas", ref: "fil-0187" }, { word: "sa", base: "sa" }, { word: "gabi", ref: "fil-0316" }]
+  - id: "fil-11082"
+    target: "Hindi niya kailangan pumasok sa bagyo."
+    ipa: "hin.ˈdi niˈja kaʔiˈlaŋan puˈmasok sa baɡˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "niya", ref: "fil-0054" }, { word: "kailangan", ref: "fil-2172" }, { word: "pumasok", ref: "fil-0186" }, { word: "sa", base: "sa" }, { word: "bagyo", ref: "fil-2900" }]
+  - id: "fil-11083"
+    target: "Di sila pumalakpak para sa atin."
+    ipa: "ˈdiʔ siˈla pumalakˈpak ˈpaɾa sa ˈʔatin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Di", base: "Di" }, { word: "sila", ref: "fil-0057" }, { word: "pumalakpak", ref: "fil-2629" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "atin", ref: "fil-0065" }]
+  - id: "fil-11084"
+    target: "Di sila pumalakpak para sa amin."
+    ipa: "ˈdiʔ siˈla pumalakˈpak ˈpaɾa sa ˈʔamin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Di", base: "Di" }, { word: "sila", ref: "fil-0057" }, { word: "pumalakpak", ref: "fil-2629" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "amin", ref: "fil-0064" }]
+  - id: "fil-11085"
+    target: "Hindi ako mabubuhay nang walang telebisyon."
+    ipa: "hin.ˈdi ˈa.ko mabuˈbuhaj naŋ waˈlaʔŋ telebisˈjon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ako", ref: "fil-0003" }, { word: "mabubuhay", ref: "fil-1253" }, { word: "nang", ref: "fil-0225" }, { word: "walang", ref: "fil-0047" }, { word: "telebisyon", ref: "fil-0625" }]
+  - id: "fil-11086"
+    target: "Pusa ako. Wala pa akong pangalan."
+    ipa: "ˈpusaʔ ˈa.ko waˈlaʔ pa ˈa.koŋ paˈŋalan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pusa", ref: "fil-0686" }, { word: "ako", ref: "fil-0003" }, { word: "Wala", ref: "fil-0047" }, { word: "pa", ref: "fil-0197" }, { word: "akong", ref: "fil-0003" }, { word: "pangalan", ref: "fil-0141" }]
+  - id: "fil-11087"
+    target: "Di ako pupunta sa paaralan bukas."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Di", base: "Di" }, { word: "ako", ref: "fil-0003" }, { word: "pupunta", ref: "fil-0156" }, { word: "sa", base: "sa" }, { word: "paaralan", ref: "fil-0564" }, { word: "bukas", ref: "fil-0194" }]
+  - id: "fil-11088"
+    target: "Huwag kang masyadong kumain ng keyk."
+    ipa: "huˈwaɡ kaŋ masˈjadoŋ kuˈmaʔin naŋ ˈkejk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "kang", ref: "fil-0051" }, { word: "masyadong", ref: "fil-0204" }, { word: "kumain", ref: "fil-0150" }, { word: "ng", base: "ng" }, { word: "keyk", ref: "fil-2725" }]
+  - id: "fil-11089"
+    target: "Alam mong ayaw ko ng itlog."
+    ipa: "ʔaˈlam moŋ ˈʔajaw ko naŋ ʔitˈloɡ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Alam", ref: "fil-1877" }, { word: "mong", ref: "fil-0053" }, { word: "ayaw", ref: "fil-1676" }, { word: "ko", ref: "fil-0052" }, { word: "ng", base: "ng" }, { word: "itlog", ref: "fil-0414" }]
+  - id: "fil-11090"
+    target: "Wala bang buwis sa tindahang ito?"
+    ipa: "waˈlaʔ baŋ buˈwis sa tinˈdahanŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "bang", ref: "fil-0044" }, { word: "buwis", ref: "fil-2331" }, { word: "sa", base: "sa" }, { word: "tindahang", ref: "fil-0492" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11091"
+    target: "Hindi siya malupit sa mga hayop."
+    ipa: "hin.ˈdi siˈja maluˈpit sa maˈŋa ˈhajop"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "siya", ref: "fil-0050" }, { word: "malupit", ref: "fil-2062" }, { word: "sa", base: "sa" }, { word: "mga", ref: "fil-0073" }, { word: "hayop", ref: "fil-0712" }]
+  - id: "fil-11092"
+    target: "Hindi ako pumunta sa paaralan kahapon."
+    ipa: "hin.ˈdi ˈa.ko pumunˈta sa ˌpaʔaɾaˈlan kaˈhapon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ako", ref: "fil-0003" }, { word: "pumunta", ref: "fil-0156" }, { word: "sa", base: "sa" }, { word: "paaralan", ref: "fil-0564" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-11093"
+    target: "Akala ko hindi mo ako magugustuhan."
+    ipa: "ʔaˈkalaʔ ko hin.ˈdi mo ˈa.ko maˌɡuɡustuˈhan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Akala", ref: "fil-2173" }, { word: "ko", ref: "fil-0052" }, { word: "hindi", ref: "fil-0002" }, { word: "mo", ref: "fil-0053" }, { word: "ako", ref: "fil-0003" }, { word: "magugustuhan", ref: "fil-1920" }]
+  - id: "fil-11094"
+    target: "Hindi ako nakinig ng balita kahapon."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ako", ref: "fil-0003" }, { word: "nakinig", ref: "fil-0162" }, { word: "ng", base: "ng" }, { word: "balita", ref: "fil-2116" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-11095"
+    target: "Huwag kumain sa loob ng laboratoryo."
+    ipa: "huˈwaɡ kuˈmaʔin sa loˈʔob naŋ laboɾaˈtoɾjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "kumain", ref: "fil-0150" }, { word: "sa", base: "sa" }, { word: "loob", ref: "fil-0327" }, { word: "ng", base: "ng" }, { word: "laboratoryo", ref: "fil-2391" }]
+  - id: "fil-11096"
+    target: "Kung kaya hindi ako dumating kahapon."
+    ipa: "kuŋ ˈkaja hin.ˈdi ˈa.ko dumaˈtiŋ kaˈhapon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kung", ref: "fil-0226" }, { word: "kaya", ref: "fil-1100" }, { word: "hindi", ref: "fil-0002" }, { word: "ako", ref: "fil-0003" }, { word: "dumating", ref: "fil-0157" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-11097"
+    target: "Ayaw kong uminom ng tsaang malamig."
+    ipa: "ˈʔajaw koŋ ʔumiˈnom naŋ t͡ʃaˈʔaŋ malaˈmiɡ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ayaw", ref: "fil-1676" }, { word: "kong", ref: "fil-0052" }, { word: "uminom", ref: "fil-0151" }, { word: "ng", base: "ng" }, { word: "tsaang", ref: "fil-0439" }, { word: "malamig", ref: "fil-0258" }]
+  - id: "fil-11098"
+    target: "Hindi ka dapat pumunta sa paaralan."
+    ipa: "hin.ˈdi ka ˈdapat pumunˈta sa ˌpaʔaɾaˈlan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ka", ref: "fil-0051" }, { word: "dapat", ref: "fil-1878" }, { word: "pumunta", ref: "fil-0156" }, { word: "sa", base: "sa" }, { word: "paaralan", ref: "fil-0564" }]
+  - id: "fil-11099"
+    target: "Parang 'di siya masayang makita tayo."
+    ipa: "ˈpaɾaŋ ˈdiʔ siˈja masaˈjaŋ maˈkita ˈtajo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Parang", ref: "fil-0221" }, { word: "di", base: "di" }, { word: "siya", ref: "fil-0050" }, { word: "masayang", ref: "fil-0262" }, { word: "makita", ref: "fil-0164" }, { word: "tayo", ref: "fil-0058" }]
+  - id: "fil-11100"
+    target: "Ayaw kong magsalita sa wika mo."
+    ipa: "ˈʔajaw koŋ maɡsaliˈtaʔ sa ˈwikaʔ mo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ayaw", ref: "fil-1676" }, { word: "kong", ref: "fil-0052" }, { word: "magsalita", ref: "fil-0161" }, { word: "sa", base: "sa" }, { word: "wika", ref: "fil-0145" }, { word: "mo", ref: "fil-0053" }]
+  - id: "fil-11101"
+    target: "Bakit hindi ka kumakain ng gulay?"
+    ipa: "ˈbakit hin.ˈdi ka kumaˈkaʔin naŋ ˈɡulaj"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bakit", ref: "fil-0036" }, { word: "hindi", ref: "fil-0002" }, { word: "ka", ref: "fil-0051" }, { word: "kumakain", ref: "fil-0150" }, { word: "ng", base: "ng" }, { word: "gulay", ref: "fil-0418" }]
+  - id: "fil-11102"
+    target: "Di bagong agham talaga ang astronomiya."
+    ipa: "ˈdiʔ ˈbaɡoŋ ʔaɡˈham talaˈɡa ʔaŋ ʔastɾonoˈmija"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Di", base: "Di" }, { word: "bagong", ref: "fil-0259" }, { word: "agham", ref: "fil-1261" }, { word: "talaga", ref: "fil-0200" }, { word: "ang", base: "ang" }, { word: "astronomiya", ref: "fil-2377" }]
+  - id: "fil-11103"
+    target: "Hindi ko alam kung nasaan iyan."
+    ipa: "hin.ˈdi ko ʔaˈlam kuŋ ˌnasaˈʔan ʔiˈjan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ko", ref: "fil-0052" }, { word: "alam", ref: "fil-1877" }, { word: "kung", ref: "fil-0226" }, { word: "nasaan", ref: "fil-0042" }, { word: "iyan", ref: "fil-0060" }]
+  - id: "fil-11104"
+    target: "Huwag mong ulitin ang sarili mo!"
+    ipa: "huˈwaɡ moŋ ʔuˈlitin ʔaŋ saˈɾili mo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "mong", ref: "fil-0053" }, { word: "ulitin", ref: "fil-1519" }, { word: "ang", base: "ang" }, { word: "sarili", ref: "fil-0087" }, { word: "mo", ref: "fil-0053" }]
+  - id: "fil-11105"
+    target: "Hindi ko alam kung saan magsisimula."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ko", ref: "fil-0052" }, { word: "alam", ref: "fil-1877" }, { word: "kung", ref: "fil-0226" }, { word: "saan", ref: "fil-0034" }, { word: "magsisimula", ref: "fil-0355" }]
+  - id: "fil-11106"
+    target: "Bakit hindi ka maniwala sa amin?"
+    ipa: "ˈbakit hin.ˈdi ka maniˈwalaʔ sa ˈʔamin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bakit", ref: "fil-0036" }, { word: "hindi", ref: "fil-0002" }, { word: "ka", ref: "fil-0051" }, { word: "maniwala", ref: "fil-0369" }, { word: "sa", base: "sa" }, { word: "amin", ref: "fil-0064" }]
+  - id: "fil-11107"
+    target: "Hindi ka ba naniniwala sa akin?"
+    ipa: "hin.ˈdi ka ba naˌniniˈwalaʔ sa ˈʔakin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "naniniwala", ref: "fil-0369" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }]
+  - id: "fil-11108"
+    target: "Hindi pa ako kumakain ng hapunan."
+    ipa: "hin.ˈdi pa ˈa.ko kumaˈkaʔin naŋ haˈpunan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "pa", ref: "fil-0197" }, { word: "ako", ref: "fil-0003" }, { word: "kumakain", ref: "fil-0150" }, { word: "ng", base: "ng" }, { word: "hapunan", ref: "fil-0446" }]
+  - id: "fil-11109"
+    target: "Hindi ako mabubuhay kung wala ka."
+    ipa: "hin.ˈdi ˈa.ko mabuˈbuhaj kuŋ waˈlaʔ ka"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ako", ref: "fil-0003" }, { word: "mabubuhay", ref: "fil-1253" }, { word: "kung", ref: "fil-0226" }, { word: "wala", ref: "fil-0047" }, { word: "ka", ref: "fil-0051" }]
+  - id: "fil-11110"
+    target: "Hindi ako mabubuhay kung wala siya."
+    ipa: "hin.ˈdi ˈa.ko mabuˈbuhaj kuŋ waˈlaʔ siˈja"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ako", ref: "fil-0003" }, { word: "mabubuhay", ref: "fil-1253" }, { word: "kung", ref: "fil-0226" }, { word: "wala", ref: "fil-0047" }, { word: "siya", ref: "fil-0050" }]
+  - id: "fil-11111"
+    target: "Hindi ko alam kung sino siya."
+    ipa: "hin.ˈdi ko ʔaˈlam kuŋ ˈsino siˈja"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ko", ref: "fil-0052" }, { word: "alam", ref: "fil-1877" }, { word: "kung", ref: "fil-0226" }, { word: "sino", ref: "fil-0033" }, { word: "siya", ref: "fil-0050" }]
+  - id: "fil-11112"
+    target: "Hindi ko alam kung sino sila."
+    ipa: "hin.ˈdi ko ʔaˈlam kuŋ ˈsino siˈla"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ko", ref: "fil-0052" }, { word: "alam", ref: "fil-1877" }, { word: "kung", ref: "fil-0226" }, { word: "sino", ref: "fil-0033" }, { word: "sila", ref: "fil-0057" }]
+  - id: "fil-11113"
+    target: "Alam kong hindi niya ako gusto."
+    ipa: "ʔaˈlam koŋ hin.ˈdi niˈja ˈa.ko ɡusˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Alam", ref: "fil-1877" }, { word: "kong", ref: "fil-0052" }, { word: "hindi", ref: "fil-0002" }, { word: "niya", ref: "fil-0054" }, { word: "ako", ref: "fil-0003" }, { word: "gusto", ref: "fil-1876" }]
+  - id: "fil-11114"
+    target: "Alam nilang di ko sila gusto."
+    ipa: "ʔaˈlam niˈlaŋ ˈdiʔ ko siˈla ɡusˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Alam", ref: "fil-1877" }, { word: "nilang", ref: "fil-0071" }, { word: "di", base: "di" }, { word: "ko", ref: "fil-0052" }, { word: "sila", ref: "fil-0057" }, { word: "gusto", ref: "fil-1876" }]
+  - id: "fil-11115"
+    target: "Hindi lang iyon ang gusto ko."
+    ipa: "hin.ˈdi ˈlaŋ ʔiˈjon ʔaŋ ɡusˈto ko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "lang", ref: "fil-0198" }, { word: "iyon", ref: "fil-0061" }, { word: "ang", base: "ang" }, { word: "gusto", ref: "fil-1876" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-11116"
+    target: "Ayaw akong makita ng aking hipag."
+    ipa: "ˈʔajaw ˈa.koŋ maˈkita naŋ ˈʔakinŋ ˈhipaɡ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ayaw", ref: "fil-1676" }, { word: "akong", ref: "fil-0003" }, { word: "makita", ref: "fil-0164" }, { word: "ng", base: "ng" }, { word: "aking", ref: "fil-0062" }, { word: "hipag", ref: "fil-0105" }]
+  - id: "fil-11117"
+    target: "Wala akong pakialam sa nakaraan niya."
+    ipa: "waˈlaʔ ˈa.koŋ pakiʔaˈlam sa nakaɾaˈʔan niˈja"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "pakialam", ref: "fil-2061" }, { word: "sa", base: "sa" }, { word: "nakaraan", ref: "fil-2697" }, { word: "niya", ref: "fil-0054" }]
+  - id: "fil-11118"
+    target: "Wala akong nakitang mali sa kanila."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "nakitang", ref: "fil-0164" }, { word: "mali", ref: "fil-0304" }, { word: "sa", base: "sa" }, { word: "kanila", ref: "fil-0067" }]
+  - id: "fil-11119"
+    target: "Hindi ka maniniwala sa nangyari ngayon."
+    ipa: "hin.ˈdi ka maˌniniˈwalaʔ sa naŋˈjaɾi ŋaˈjon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "ka", ref: "fil-0051" }, { word: "maniniwala", ref: "fil-0369" }, { word: "sa", base: "sa" }, { word: "nangyari", ref: "fil-1458" }, { word: "ngayon", ref: "fil-0229" }]

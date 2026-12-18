@@ -1,0 +1,326 @@
+# Sources read: Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "fil-11400"
+    target: "Dapat sabihin mo na sa akin."
+    ipa: "ˈdapat saˈbihin mo na sa ˈʔakin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dapat", ref: "fil-1878" }, { word: "sabihin", base: "sabihin" }, { word: "mo", ref: "fil-0053" }, { word: "na", ref: "fil-0196" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }]
+  - id: "fil-11401"
+    target: "Lumiliit nang lumiliit daw ang daigdig."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lumiliit", ref: "fil-1495" }, { word: "nang", ref: "fil-0225" }, { word: "daw", ref: "fil-0217" }, { word: "ang", base: "ang" }, { word: "daigdig", ref: "fil-2476" }]
+  - id: "fil-11402"
+    target: "May tanong ako para sa iyo."
+    ipa: "maj taˈnoŋ ˈa.ko ˈpaɾa sa ʔiˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "tanong", ref: "fil-1909" }, { word: "ako", ref: "fil-0003" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "iyo", ref: "fil-0063" }]
+  - id: "fil-11403"
+    target: "Sabihin mo sa akin ang katotohanan."
+    ipa: "saˈbihin mo sa ˈʔakin ʔaŋ katotoˈhanan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabihin", base: "Sabihin" }, { word: "mo", ref: "fil-0053" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }, { word: "ang", base: "ang" }, { word: "katotohanan", ref: "fil-1901" }]
+  - id: "fil-11404"
+    target: "Bakit hindi mo sa akin sabihin?"
+    ipa: "ˈbakit hin.ˈdi mo sa ˈʔakin saˈbihin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bakit", ref: "fil-0036" }, { word: "hindi", ref: "fil-0002" }, { word: "mo", ref: "fil-0053" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }, { word: "sabihin", base: "sabihin" }]
+  - id: "fil-11405"
+    target: "May kailangan akong sabihin sa iyo."
+    ipa: "maj kaʔiˈlaŋan ˈa.koŋ saˈbihin sa ʔiˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "kailangan", ref: "fil-2172" }, { word: "akong", ref: "fil-0003" }, { word: "sabihin", base: "sabihin" }, { word: "sa", base: "sa" }, { word: "iyo", ref: "fil-0063" }]
+  - id: "fil-11406"
+    target: "Ang sabi mo may kontrata ka."
+    ipa: "ʔaŋ ˈsabi mo maj konˈtɾata ka"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "sabi", base: "sabi" }, { word: "mo", ref: "fil-0053" }, { word: "may", ref: "fil-0049" }, { word: "kontrata", ref: "fil-2949" }, { word: "ka", ref: "fil-0051" }]
+  - id: "fil-11407"
+    target: "Ang sabi mo may kontrata kayo."
+    ipa: "ʔaŋ ˈsabi mo maj konˈtɾata kaˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "sabi", base: "sabi" }, { word: "mo", ref: "fil-0053" }, { word: "may", ref: "fil-0049" }, { word: "kontrata", ref: "fil-2949" }, { word: "kayo", ref: "fil-0056" }]
+  - id: "fil-11408"
+    target: "Sabi sa radyo, uulan daw bukas."
+    ipa: "ˈsabi sa ˈɾadjo ˌʔuʔuˈlan daw ˈbukas"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabi", base: "Sabi" }, { word: "sa", base: "sa" }, { word: "radyo", ref: "fil-0624" }, { word: "uulan", ref: "fil-2524" }, { word: "daw", ref: "fil-0217" }, { word: "bukas", ref: "fil-0194" }]
+  - id: "fil-11409"
+    target: "Isa lang po ang tanong ko."
+    ipa: "ˈi.sa ˈlaŋ ˈpoʔ ʔaŋ taˈnoŋ ko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Isa", ref: "fil-0009" }, { word: "lang", ref: "fil-0198" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "tanong", ref: "fil-1909" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-11410"
+    target: "May isa lang po akong tanong."
+    ipa: "maj ˈi.sa ˈlaŋ ˈpoʔ ˈa.koŋ taˈnoŋ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "isa", ref: "fil-0009" }, { word: "lang", ref: "fil-0198" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "tanong", ref: "fil-1909" }]
+  - id: "fil-11411"
+    target: "Sabi nila na hindi sila gutom."
+    ipa: "ˈsabi niˈla na hin.ˈdi siˈla ˈɡutom"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabi", base: "Sabi" }, { word: "nila", ref: "fil-0071" }, { word: "na", ref: "fil-0196" }, { word: "hindi", ref: "fil-0002" }, { word: "sila", ref: "fil-0057" }, { word: "gutom", ref: "fil-0266" }]
+  - id: "fil-11412"
+    target: "Huwag mong sabihin ang pangalan niya."
+    ipa: "huˈwaɡ moŋ saˈbihin ʔaŋ paˈŋalan niˈja"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "mong", ref: "fil-0053" }, { word: "sabihin", base: "sabihin" }, { word: "ang", base: "ang" }, { word: "pangalan", ref: "fil-0141" }, { word: "niya", ref: "fil-0054" }]
+  - id: "fil-11413"
+    target: "Huwag ninyong sabihin ang pangalan niya."
+    ipa: "huˈwaɡ ninˈjoŋ saˈbihin ʔaŋ paˈŋalan niˈja"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "ninyong", ref: "fil-0070" }, { word: "sabihin", base: "sabihin" }, { word: "ang", base: "ang" }, { word: "pangalan", ref: "fil-0141" }, { word: "niya", ref: "fil-0054" }]
+  - id: "fil-11414"
+    target: "Lahat ng tanong ay may sagot."
+    ipa: "laˈhat naŋ taˈnoŋ ʔaj maj saˈɡot"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lahat", ref: "fil-0232" }, { word: "ng", base: "ng" }, { word: "tanong", ref: "fil-1909" }, { word: "ay", base: "ay" }, { word: "may", ref: "fil-0049" }, { word: "sagot", ref: "fil-1927" }]
+  - id: "fil-11415"
+    target: "May gusto ka bang sabihin sa akin?"
+    ipa: "maj ɡusˈto ka baŋ saˈbihin sa ˈʔakin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "gusto", ref: "fil-1876" }, { word: "ka", ref: "fil-0051" }, { word: "bang", ref: "fil-0044" }, { word: "sabihin", base: "sabihin" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }]
+  - id: "fil-11416"
+    target: "Maganda ako kahit ano pang sabihin nila."
+    ipa: "maɡanˈda ˈa.ko ˈkahit ʔaˈno paŋ saˈbihin niˈla"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Maganda", ref: "fil-0247" }, { word: "ako", ref: "fil-0003" }, { word: "kahit", ref: "fil-0224" }, { word: "ano", ref: "fil-0032" }, { word: "pang", ref: "fil-0197" }, { word: "sabihin", base: "sabihin" }, { word: "nila", ref: "fil-0071" }]
+  - id: "fil-11417"
+    target: "Huwag mong sabihin kanino man."
+    ipa: "huˈwaɡ moŋ saˈbihin kaˈnino ˈman"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "mong", ref: "fil-0053" }, { word: "sabihin", base: "sabihin" }, { word: "kanino", ref: "fil-0041" }, { word: "man", base: "man" }]
+  - id: "fil-11418"
+    target: "Huwag sabihin sa tatay ko."
+    ipa: "huˈwaɡ saˈbihin sa ˈtataj ko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "sabihin", base: "sabihin" }, { word: "sa", base: "sa" }, { word: "tatay", ref: "fil-0089" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-11419"
+    target: "Sabihin mo sa akin kung saan masakit."
+    ipa: "saˈbihin mo sa ˈʔakin kuŋ saˈʔan masaˈkit"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabihin", base: "Sabihin" }, { word: "mo", ref: "fil-0053" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }, { word: "kung", ref: "fil-0226" }, { word: "saan", ref: "fil-0034" }, { word: "masakit", ref: "fil-1696" }]
+  - id: "fil-11420"
+    target: "Paano mo sasagutin ang tanong na iyon?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Paano", ref: "fil-0037" }, { word: "mo", ref: "fil-0053" }, { word: "sasagutin", ref: "fil-1532" }, { word: "ang", base: "ang" }, { word: "tanong", ref: "fil-1909" }, { word: "na", ref: "fil-0196" }, { word: "iyon", ref: "fil-0061" }]
+  - id: "fil-11421"
+    target: "Sabi sa radyo, uulan daw po bukas."
+    ipa: "ˈsabi sa ˈɾadjo ˌʔuʔuˈlan daw ˈpoʔ ˈbukas"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabi", base: "Sabi" }, { word: "sa", base: "sa" }, { word: "radyo", ref: "fil-0624" }, { word: "uulan", ref: "fil-2524" }, { word: "daw", ref: "fil-0217" }, { word: "po", ref: "fil-0045" }, { word: "bukas", ref: "fil-0194" }]
+  - id: "fil-11422"
+    target: "Isa lang ang tanong ko."
+    ipa: "ˈi.sa ˈlaŋ ʔaŋ taˈnoŋ ko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Isa", ref: "fil-0009" }, { word: "lang", ref: "fil-0198" }, { word: "ang", base: "ang" }, { word: "tanong", ref: "fil-1909" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-11423"
+    target: "May isa lang akong tanong."
+    ipa: "maj ˈi.sa ˈlaŋ ˈa.koŋ taˈnoŋ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "isa", ref: "fil-0009" }, { word: "lang", ref: "fil-0198" }, { word: "akong", ref: "fil-0003" }, { word: "tanong", ref: "fil-1909" }]
+  - id: "fil-11424"
+    target: "Huwag po ninyong sabihin ang pangalan niya."
+    ipa: "huˈwaɡ ˈpoʔ ninˈjoŋ saˈbihin ʔaŋ paˈŋalan niˈja"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "po", ref: "fil-0045" }, { word: "ninyong", ref: "fil-0070" }, { word: "sabihin", base: "sabihin" }, { word: "ang", base: "ang" }, { word: "pangalan", ref: "fil-0141" }, { word: "niya", ref: "fil-0054" }]
+  - id: "fil-11425"
+    target: "Natatakot akong sabihin ang katotohanan."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Natatakot", ref: "fil-0374" }, { word: "akong", ref: "fil-0003" }, { word: "sabihin", base: "sabihin" }, { word: "ang", base: "ang" }, { word: "katotohanan", ref: "fil-1901" }]
+  - id: "fil-11426"
+    target: "Sabihin mo sa akin!"
+    ipa: "saˈbihin mo sa ˈʔakin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabihin", base: "Sabihin" }, { word: "mo", ref: "fil-0053" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }]
+  - id: "fil-11427"
+    target: "Ito ang tanong ko."
+    ipa: "ʔiˈto ʔaŋ taˈnoŋ ko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ito", ref: "fil-0059" }, { word: "ang", base: "ang" }, { word: "tanong", ref: "fil-1909" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-11428"
+    target: "Sabihin mo ang katotohanan."
+    ipa: "saˈbihin mo ʔaŋ katotoˈhanan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabihin", base: "Sabihin" }, { word: "mo", ref: "fil-0053" }, { word: "ang", base: "ang" }, { word: "katotohanan", ref: "fil-1901" }]
+  - id: "fil-11429"
+    target: "Para sa akin, imposibleng sagutin ang tanong ito."
+    ipa: "ˈpaɾa sa ˈʔakin ʔimpoˈsibleŋ ˌsaˈɡutin ʔaŋ taˈnoŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }, { word: "imposibleng", ref: "fil-2198" }, { word: "sagutin", ref: "fil-1532" }, { word: "ang", base: "ang" }, { word: "tanong", ref: "fil-1909" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11430"
+    target: "Tama ang sagot mo."
+    ipa: "ˈtamaʔ ʔaŋ saˈɡot mo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tama", ref: "fil-0303" }, { word: "ang", base: "ang" }, { word: "sagot", ref: "fil-1927" }, { word: "mo", ref: "fil-0053" }]
+  - id: "fil-11431"
+    target: "Sabihin mo sa lahat na uuwi na ako."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabihin", base: "Sabihin" }, { word: "mo", ref: "fil-0053" }, { word: "sa", base: "sa" }, { word: "lahat", ref: "fil-0232" }, { word: "na", ref: "fil-0196" }, { word: "uuwi", ref: "fil-0185" }, { word: "ako", ref: "fil-0003" }]
+  - id: "fil-11432"
+    target: "Ano ang tanong mo?"
+    ipa: "ʔaˈno ʔaŋ taˈnoŋ mo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ano", ref: "fil-0032" }, { word: "ang", base: "ang" }, { word: "tanong", ref: "fil-1909" }, { word: "mo", ref: "fil-0053" }]
+  - id: "fil-11433"
+    target: "Anong gusto mong sabihin?"
+    ipa: "ʔaˈnoŋ ɡusˈto moŋ saˈbihin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anong", ref: "fil-0032" }, { word: "gusto", ref: "fil-1876" }, { word: "mong", ref: "fil-0053" }, { word: "sabihin", base: "sabihin" }]
+  - id: "fil-11434"
+    target: "May dalawang tanong ako."
+    ipa: "maj dalaˈwaŋ taˈnoŋ ˈa.ko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "dalawang", ref: "fil-0118" }, { word: "tanong", ref: "fil-1909" }, { word: "ako", ref: "fil-0003" }]
+  - id: "fil-11435"
+    target: "Sabi mo masaya ka."
+    ipa: "ˈsabi mo masaˈja ka"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sabi", base: "Sabi" }, { word: "mo", ref: "fil-0053" }, { word: "masaya", ref: "fil-0262" }, { word: "ka", ref: "fil-0051" }]
+  - id: "fil-11436"
+    target: "May gusto akong sabihin."
+    ipa: "maj ɡusˈto ˈa.koŋ saˈbihin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "gusto", ref: "fil-1876" }, { word: "akong", ref: "fil-0003" }, { word: "sabihin", base: "sabihin" }]
+  - id: "fil-11437"
+    target: "May mga tanong pa ako para sa iyo."
+    ipa: "maj maˈŋa taˈnoŋ pa ˈa.ko ˈpaɾa sa ʔiˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "mga", ref: "fil-0073" }, { word: "tanong", ref: "fil-1909" }, { word: "pa", ref: "fil-0197" }, { word: "ako", ref: "fil-0003" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "iyo", ref: "fil-0063" }]
+  - id: "fil-11438"
+    target: "May mga tanong pa ako para sa inyo."
+    ipa: "maj maˈŋa taˈnoŋ pa ˈa.ko ˈpaɾa sa ʔinˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "mga", ref: "fil-0073" }, { word: "tanong", ref: "fil-1909" }, { word: "pa", ref: "fil-0197" }, { word: "ako", ref: "fil-0003" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "inyo", ref: "fil-0066" }]
+  - id: "fil-11439"
+    target: "Paano kung magkasakit ka?"
+    ipa: "paˈʔano kuŋ maɡkasaˈkit ka"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Paano", ref: "fil-0037" }, { word: "kung", ref: "fil-0226" }, { word: "magkasakit", ref: "fil-2995" }, { word: "ka", ref: "fil-0051" }]

@@ -1,0 +1,319 @@
+# Sources read: Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-grammar-word-order-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "fil-11040"
+    target: "Kailangan ko pa ng mga kumot."
+    ipa: "kaʔiˈlaŋan ko pa naŋ maˈŋa ˈkumot"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "ko", ref: "fil-0052" }, { word: "pa", ref: "fil-0197" }, { word: "ng", base: "ng" }, { word: "mga", ref: "fil-0073" }, { word: "kumot", ref: "fil-0641" }]
+  - id: "fil-11041"
+    target: "Malapit ka ba sa iyong pamilya?"
+    ipa: "maˈlapit ka ba sa ʔiˈjoŋ paˈmilja"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Malapit", ref: "fil-0337" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "sa", base: "sa" }, { word: "iyong", ref: "fil-0063" }, { word: "pamilya", ref: "fil-0110" }]
+  - id: "fil-11042"
+    target: "Malapit ba ang hotel sa paliparan?"
+    ipa: "maˈlapit ba ʔaŋ hoˈtel sa paliˈpaɾan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Malapit", ref: "fil-0337" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "hotel", ref: "fil-0571" }, { word: "sa", base: "sa" }, { word: "paliparan", ref: "fil-0570" }]
+  - id: "fil-11043"
+    target: "Kailangan mo ba ang mga susi?"
+    ipa: "kaʔiˈlaŋan mo ba ʔaŋ maˈŋa ˈsusiʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "mo", ref: "fil-0053" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "susi", ref: "fil-0609" }]
+  - id: "fil-11044"
+    target: "Ang bahay ay may tatlong palapag."
+    ipa: "ʔaŋ ˈbahaj ʔaj maj tatˈloŋ palaˈpaɡ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "bahay", ref: "fil-0563" }, { word: "ay", base: "ay" }, { word: "may", ref: "fil-0049" }, { word: "tatlong", ref: "fil-0119" }, { word: "palapag", ref: "fil-2876" }]
+  - id: "fil-11045"
+    target: "Masaya ka ba sa bigat mo?"
+    ipa: "masaˈja ka ba sa biˈɡat mo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masaya", ref: "fil-0262" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "sa", base: "sa" }, { word: "bigat", ref: "fil-2012" }, { word: "mo", ref: "fil-0053" }]
+  - id: "fil-11046"
+    target: "Sa iyo ba ang librong ito?"
+    ipa: "sa ʔiˈjo ba ʔaŋ libˈɾoŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sa", base: "Sa" }, { word: "iyo", ref: "fil-0063" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "librong", ref: "fil-0598" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11047"
+    target: "Ang aking paboritong kulay ay bughaw."
+    ipa: "ʔaŋ ˈʔakinŋ paboˈɾitoŋ ˈkulaj ʔaj buɡˈhaw"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "aking", ref: "fil-0062" }, { word: "paboritong", ref: "fil-1689" }, { word: "kulay", ref: "fil-0683" }, { word: "ay", base: "ay" }, { word: "bughaw", ref: "fil-1438" }]
+  - id: "fil-11048"
+    target: "Ang bahay namin ay bahay mo."
+    ipa: "ʔaŋ ˈbahaj ˈnamin ʔaj ˈbahaj mo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "bahay", ref: "fil-0563" }, { word: "namin", ref: "fil-0068" }, { word: "ay", base: "ay" }, { word: "mo", ref: "fil-0053" }]
+  - id: "fil-11049"
+    target: "May ubo ka ba o sipon?"
+    ipa: "maj ʔuˈbo ka ba o siˈpon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "ubo", ref: "fil-1176" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "o", ref: "fil-0006" }, { word: "sipon", ref: "fil-1159" }]
+  - id: "fil-11050"
+    target: "Maganda ba ako sa tingin mo?"
+    ipa: "maɡanˈda ba ˈa.ko sa tiˈŋin mo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Maganda", ref: "fil-0247" }, { word: "ba", ref: "fil-0044" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "tingin", ref: "fil-1883" }, { word: "mo", ref: "fil-0053" }]
+  - id: "fil-11051"
+    target: "Mataba ba ako sa tingin mo?"
+    ipa: "mataˈbaʔ ba ˈa.ko sa tiˈŋin mo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mataba", ref: "fil-1447" }, { word: "ba", ref: "fil-0044" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "tingin", ref: "fil-1883" }, { word: "mo", ref: "fil-0053" }]
+  - id: "fil-11052"
+    target: "Ang bahagi ng bubong ay nahulog."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "bahagi", ref: "fil-0240" }, { word: "ng", base: "ng" }, { word: "bubong", ref: "fil-0646" }, { word: "ay", base: "ay" }, { word: "nahulog", ref: "fil-1485" }]
+  - id: "fil-11053"
+    target: "Sino ba talaga ang may alam?"
+    ipa: "ˈsino ba talaˈɡa ʔaŋ maj ʔaˈlam"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sino", ref: "fil-0033" }, { word: "ba", ref: "fil-0044" }, { word: "talaga", ref: "fil-0200" }, { word: "ang", base: "ang" }, { word: "may", ref: "fil-0049" }, { word: "alam", ref: "fil-1877" }]
+  - id: "fil-11054"
+    target: "Ako ay may sakit sa puso."
+    ipa: "ˈa.ko ʔaj maj saˈkit sa ˈpusoʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ako", ref: "fil-0003" }, { word: "ay", base: "ay" }, { word: "may", ref: "fil-0049" }, { word: "sakit", ref: "fil-1152" }, { word: "sa", base: "sa" }, { word: "puso", ref: "fil-0549" }]
+  - id: "fil-11055"
+    target: "Ang mga asong ito ay pumapatay."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "mga", ref: "fil-0073" }, { word: "asong", ref: "fil-0685" }, { word: "ito", ref: "fil-0059" }, { word: "ay", base: "ay" }, { word: "pumapatay", ref: "fil-2902" }]
+  - id: "fil-11056"
+    target: "Ako ay masaya para sa iyo."
+    ipa: "ˈa.ko ʔaj masaˈja ˈpaɾa sa ʔiˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ako", ref: "fil-0003" }, { word: "ay", base: "ay" }, { word: "masaya", ref: "fil-0262" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "iyo", ref: "fil-0063" }]
+  - id: "fil-11057"
+    target: "Totoo ba ang mga akusasyong ito?"
+    ipa: "totoˈʔo ba ʔaŋ maˈŋa ʔakusasˈjonŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Totoo", ref: "fil-0305" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "akusasyong", ref: "fil-2956" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11058"
+    target: "Ang dahon ay parte ng halaman."
+    ipa: "ʔaŋ ˈdahon ʔaj paɾˈte naŋ haˈlaman"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "dahon", ref: "fil-1625" }, { word: "ay", base: "ay" }, { word: "parte", ref: "fil-2575" }, { word: "ng", base: "ng" }, { word: "halaman", ref: "fil-2472" }]
+  - id: "fil-11059"
+    target: "Hindi pa ako pumipirma ng kontrata."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "pa", ref: "fil-0197" }, { word: "ako", ref: "fil-0003" }, { word: "pumipirma", ref: "fil-1740" }, { word: "ng", base: "ng" }, { word: "kontrata", ref: "fil-2949" }]
+  - id: "fil-11060"
+    target: "Akala ko ba may kasunduan tayo."
+    ipa: "ʔaˈkalaʔ ko ba maj kasunˈduʔan ˈtajo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Akala", ref: "fil-2173" }, { word: "ko", ref: "fil-0052" }, { word: "ba", ref: "fil-0044" }, { word: "may", ref: "fil-0049" }, { word: "kasunduan", ref: "fil-2346" }, { word: "tayo", ref: "fil-0058" }]
+  - id: "fil-11061"
+    target: "Gusto mo ba ang bandang ito?"
+    ipa: "ɡusˈto mo ba ʔaŋ ˈbandaŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Gusto", ref: "fil-1876" }, { word: "mo", ref: "fil-0053" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "bandang", ref: "fil-2642" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11062"
+    target: "Gusto ba ninyo ang bandang ito?"
+    ipa: "ɡusˈto ba ninˈjo ʔaŋ ˈbandaŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Gusto", ref: "fil-1876" }, { word: "ba", ref: "fil-0044" }, { word: "ninyo", ref: "fil-0070" }, { word: "ang", base: "ang" }, { word: "bandang", ref: "fil-2642" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11063"
+    target: "Maliit iyon na kuwarto, hindi ba?"
+    ipa: "maliˈʔit ʔiˈjon na kuˈwaɾto hin.ˈdi ba"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Maliit", ref: "fil-0250" }, { word: "iyon", ref: "fil-0061" }, { word: "na", ref: "fil-0196" }, { word: "kuwarto", ref: "fil-0583" }, { word: "hindi", ref: "fil-0002" }, { word: "ba", ref: "fil-0044" }]
+  - id: "fil-11064"
+    target: "Maliit iyon na silid, hindi ba?"
+    ipa: "maliˈʔit ʔiˈjon na siˈlid hin.ˈdi ba"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Maliit", ref: "fil-0250" }, { word: "iyon", ref: "fil-0061" }, { word: "na", ref: "fil-0196" }, { word: "silid", ref: "fil-0643" }, { word: "hindi", ref: "fil-0002" }, { word: "ba", ref: "fil-0044" }]
+  - id: "fil-11065"
+    target: "Matagal ka na bang naninirahan dito?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Matagal", ref: "fil-1412" }, { word: "ka", ref: "fil-0051" }, { word: "na", ref: "fil-0196" }, { word: "bang", ref: "fil-0044" }, { word: "naninirahan", ref: "fil-0354" }, { word: "dito", ref: "fil-0208" }]
+  - id: "fil-11066"
+    target: "Natutulog siya na dalawa ang unan."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Natutulog", ref: "fil-0152" }, { word: "siya", ref: "fil-0050" }, { word: "na", ref: "fil-0196" }, { word: "dalawa", ref: "fil-0118" }, { word: "ang", base: "ang" }, { word: "unan", ref: "fil-0640" }]
+  - id: "fil-11067"
+    target: "Nakita mo ba ang kuya ko?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nakita", ref: "fil-0164" }, { word: "mo", ref: "fil-0053" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "kuya", ref: "fil-0095" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-11068"
+    target: "Nakita ba ninyo ang kuya ko?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nakita", ref: "fil-0164" }, { word: "ba", ref: "fil-0044" }, { word: "ninyo", ref: "fil-0070" }, { word: "ang", base: "ang" }, { word: "kuya", ref: "fil-0095" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-11069"
+    target: "Nagtatahi ka ba ng mga aklat?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagtatahi", ref: "fil-1383" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "ng", base: "ng" }, { word: "mga", ref: "fil-0073" }, { word: "aklat", ref: "fil-2633" }]
+  - id: "fil-11070"
+    target: "Nagtatahi ba kayo ng mga aklat?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagtatahi", ref: "fil-1383" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "ng", base: "ng" }, { word: "mga", ref: "fil-0073" }, { word: "aklat", ref: "fil-2633" }]
+  - id: "fil-11071"
+    target: "Wala tayong kahit na anong pruweba."
+    ipa: "waˈlaʔ ˈtajoŋ ˈkahit na ʔaˈnoŋ pɾuˈweba"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "tayong", ref: "fil-0058" }, { word: "kahit", ref: "fil-0224" }, { word: "na", ref: "fil-0196" }, { word: "anong", ref: "fil-0032" }, { word: "pruweba", ref: "fil-2972" }]
+  - id: "fil-11072"
+    target: "Wala kaming kahit na anong pruweba."
+    ipa: "waˈlaʔ kaˈmiŋ ˈkahit na ʔaˈnoŋ pɾuˈweba"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "kaming", ref: "fil-0055" }, { word: "kahit", ref: "fil-0224" }, { word: "na", ref: "fil-0196" }, { word: "anong", ref: "fil-0032" }, { word: "pruweba", ref: "fil-2972" }]
+  - id: "fil-11073"
+    target: "Wala kaming kahit na anong katibayan."
+    ipa: "waˈlaʔ kaˈmiŋ ˈkahit na ʔaˈnoŋ katiˈbajan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "kaming", ref: "fil-0055" }, { word: "kahit", ref: "fil-0224" }, { word: "na", ref: "fil-0196" }, { word: "anong", ref: "fil-0032" }, { word: "katibayan", ref: "fil-2938" }]
+  - id: "fil-11074"
+    target: "Wala tayong kahit na anong katibayan."
+    ipa: "waˈlaʔ ˈtajoŋ ˈkahit na ʔaˈnoŋ katiˈbajan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "tayong", ref: "fil-0058" }, { word: "kahit", ref: "fil-0224" }, { word: "na", ref: "fil-0196" }, { word: "anong", ref: "fil-0032" }, { word: "katibayan", ref: "fil-2938" }]
+  - id: "fil-11075"
+    target: "Ang tubig ay isa pong likido."
+    ipa: "ʔaŋ ˈtu.big ʔaj ˈi.sa ˈpoʔŋ ˈlikido"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "tubig", ref: "fil-0010" }, { word: "ay", base: "ay" }, { word: "isa", ref: "fil-0009" }, { word: "pong", ref: "fil-0045" }, { word: "likido", ref: "fil-1732" }]
+  - id: "fil-11076"
+    target: "May bumisita ba habang wala ako?"
+    ipa: "maj bumiˈsita ba ˈhabaŋ waˈlaʔ ˈa.ko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "bumisita", ref: "fil-1574" }, { word: "ba", ref: "fil-0044" }, { word: "habang", ref: "fil-0228" }, { word: "wala", ref: "fil-0047" }, { word: "ako", ref: "fil-0003" }]
+  - id: "fil-11077"
+    target: "Nagsabi na po siya ng oo."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagsabi", ref: "fil-1455" }, { word: "na", ref: "fil-0196" }, { word: "po", ref: "fil-0045" }, { word: "siya", ref: "fil-0050" }, { word: "ng", base: "ng" }, { word: "oo", ref: "fil-0001" }]
+  - id: "fil-11078"
+    target: "Binigyan niya po ako ng lapis."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Binigyan", ref: "fil-1252" }, { word: "niya", ref: "fil-0054" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "lapis", ref: "fil-0599" }]
+  - id: "fil-11079"
+    target: "Hindi po akin ang mga ito."
+    ipa: "hin.ˈdi ˈpoʔ ˈʔakin ʔaŋ maˈŋa ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "po", ref: "fil-0045" }, { word: "akin", ref: "fil-0062" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "ito", ref: "fil-0059" }]
