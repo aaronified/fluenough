@@ -14,7 +14,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "He", ref: "ca-0152" }, { word: "trobat", ref: "ca-0187" }, { word: "diners", ref: "ca-0414" }]
+    bases: [{ word: "He", base: "he" }, { word: "trobat", base: "trobat" }, { word: "diners", ref: "ca-0414" }]
   - id: "ca-2201"
     target: "Ja heu sopat?"
     pos: "phrase"
@@ -35,7 +35,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ja", ref: "ca-0208" }, { word: "he", ref: "ca-0152" }, { word: "menjat", ref: "ca-0163" }, { word: "prou", ref: "ca-0221" }]
+    bases: [{ word: "Ja", ref: "ca-0208" }, { word: "he", base: "he" }, { word: "menjat", ref: "ca-0163" }, { word: "prou", ref: "ca-0221" }]
   - id: "ca-2204"
     target: "Quin carrer has agafat?"
     pos: "phrase"
@@ -64,27 +64,20 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "No", ref: "ca-0002" }, { word: "hem", ref: "ca-0152" }, { word: "vist", ref: "ca-0160" }, { word: "res", ref: "ca-0063" }]
-  - id: "ca-2208"
-    target: "Què has fet avui?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Què", ref: "ca-0032" }, { word: "has", ref: "ca-0152" }, { word: "fet", ref: "ca-0153" }, { word: "avui", ref: "ca-0210" }]
   - id: "ca-2209"
     target: "No he preguntat això."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "he", ref: "ca-0152" }, { word: "preguntat", ref: "ca-0191" }, { word: "això", ref: "ca-0059" }]
+    bases: [{ word: "No", ref: "ca-0002" }, { word: "he", base: "he" }, { word: "preguntat", ref: "ca-0191" }, { word: "això", ref: "ca-0059" }]
   - id: "ca-2210"
     target: "He agafat un peix."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "He", ref: "ca-0152" }, { word: "agafat", ref: "ca-0162" }, { word: "un", ref: "ca-0009" }, { word: "peix", ref: "ca-0463" }]
+    bases: [{ word: "He", base: "he" }, { word: "agafat", ref: "ca-0162" }, { word: "un", ref: "ca-0009" }, { word: "peix", ref: "ca-0463" }]
   - id: "ca-2211"
     target: "Sempre ha sigut així."
     pos: "phrase"
@@ -105,7 +98,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "ens", ref: "ca-0341" }, { word: "hem", ref: "ca-0152" }, { word: "cansat", ref: "ca-0290" }]
+    bases: [{ word: "No", ref: "ca-0002" }, { word: "ens", base: "ens" }, { word: "hem", ref: "ca-0152" }, { word: "cansat", ref: "ca-0290" }]
   - id: "ca-2214"
     target: "Qui has vist al parc?"
     pos: "phrase"
@@ -126,25 +119,11 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Encara", ref: "ca-0209" }, { word: "no", ref: "ca-0002" }, { word: "he", ref: "ca-0152" }, { word: "acabat", ref: "ca-0183" }, { word: "d'esmorzar", ref: "ca-0392" }]
+    bases: [{ word: "Encara", ref: "ca-0209" }, { word: "no", ref: "ca-0002" }, { word: "he", base: "he" }, { word: "acabat", base: "acabat" }, { word: "d'esmorzar", ref: "ca-0392" }]
   - id: "ca-2217"
     target: "Qui us ha deixat entrar?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Qui", ref: "ca-0033" }, { word: "us", ref: "ca-0051" }, { word: "ha", ref: "ca-0152" }, { word: "deixat", ref: "ca-0188" }, { word: "entrar", ref: "ca-0180" }]
-  - id: "ca-2218"
-    target: "Qui us ha deixat passar?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Qui", ref: "ca-0033" }, { word: "us", ref: "ca-0051" }, { word: "ha", ref: "ca-0152" }, { word: "deixat", ref: "ca-0188" }, { word: "passar", ref: "ca-0396" }]
-  - id: "ca-2219"
-    target: "No sé què li ha passat."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "sé", ref: "ca-0158" }, { word: "què", ref: "ca-0032" }, { word: "li", ref: "ca-0050" }, { word: "ha", ref: "ca-0152" }, { word: "passat", ref: "ca-0396" }]
+    bases: [{ word: "Qui", ref: "ca-0033" }, { word: "us", ref: "ca-0051" }, { word: "ha", ref: "ca-0152" }, { word: "deixat", base: "deixat" }, { word: "entrar", ref: "ca-0180" }]

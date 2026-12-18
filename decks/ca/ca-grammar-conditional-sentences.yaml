@@ -92,20 +92,13 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Quant", ref: "ca-0038" }, { word: "costaria", ref: "ca-0371" }, { word: "arreglar", base: "arreglar" }, { word: "aquesta", ref: "ca-0057" }, { word: "cadira", ref: "ca-0671" }]
-  - id: "ca-2140"
-    target: "No et permetria mai fer això."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "et", ref: "ca-0049" }, { word: "permetria", base: "permetre" }, { word: "mai", ref: "ca-0207" }, { word: "fer", ref: "ca-0153" }, { word: "això", ref: "ca-0059" }]
   - id: "ca-2141"
     target: "Tu faries el mateix per mi."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Tu", ref: "ca-0004" }, { word: "faries", ref: "ca-0153" }, { word: "el", base: "el" }, { word: "mateix", ref: "ca-0067" }, { word: "per", ref: "ca-0344" }, { word: "mi", ref: "ca-0174" }]
+    bases: [{ word: "Tu", ref: "ca-0004" }, { word: "faries", ref: "ca-0153" }, { word: "el", base: "el" }, { word: "mateix", ref: "ca-0067" }, { word: "per", ref: "ca-0344" }, { word: "mi", base: "mi" }]
   - id: "ca-2142"
     target: "Series un bon diplomàtic."
     pos: "phrase"
@@ -113,38 +106,10 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Series", ref: "ca-0149" }, { word: "un", ref: "ca-0009" }, { word: "bon", base: "bon" }, { word: "diplomàtic", base: "diplomàtic" }]
-  - id: "ca-2143"
-    target: "No sabia que regressaries."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "sabia", ref: "ca-0158" }, { word: "que", base: "que" }, { word: "regressaries", base: "regressar" }]
   - id: "ca-2144"
     target: "Ens van dir que creien que guanyarien."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ens", ref: "ca-0341" }, { word: "van", ref: "ca-0154" }, { word: "dir", ref: "ca-0159" }, { word: "que", base: "que" }, { word: "creien", base: "creure" }, { word: "guanyarien", ref: "ca-0401" }]
-  - id: "ca-2145"
-    target: "Ens van dir que es pensaven que guanyarien."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Ens", ref: "ca-0341" }, { word: "van", ref: "ca-0154" }, { word: "dir", ref: "ca-0159" }, { word: "que", base: "que" }, { word: "es", base: "e" }, { word: "pensaven", ref: "ca-0176" }, { word: "guanyarien", ref: "ca-0401" }]
-  - id: "ca-2146"
-    target: "Ens agradaria veure alguns anells de compromís."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Ens", ref: "ca-0341" }, { word: "agradaria", ref: "ca-0379" }, { word: "veure", ref: "ca-0160" }, { word: "alguns", base: "algun" }, { word: "anells", base: "anell" }, { word: "de", ref: "ca-0340" }, { word: "compromís", base: "compromís" }]
-  - id: "ca-2147"
-    target: "El premi deuria ser per a mi!"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "El", base: "el" }, { word: "premi", base: "prémer" }, { word: "deuria", base: "deure" }, { word: "ser", ref: "ca-0149" }, { word: "per", ref: "ca-0344" }, { word: "a", ref: "ca-0339" }, { word: "mi", ref: "ca-0174" }]
+    bases: [{ word: "Ens", base: "ens" }, { word: "van", ref: "ca-0154" }, { word: "dir", ref: "ca-0159" }, { word: "que", base: "que" }, { word: "creien", base: "creure" }, { word: "guanyarien", ref: "ca-0401" }]

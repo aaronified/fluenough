@@ -8,13 +8,6 @@ license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
 cards:
-  - id: "ca-2168"
-    target: "Vine quan vulguis."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Vine", ref: "ca-0155" }, { word: "quan", ref: "ca-0035" }, { word: "vulguis", ref: "ca-0156" }]
   - id: "ca-2169"
     target: "Agafa tants préssecs com vulguis."
     pos: "phrase"
@@ -63,21 +56,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Recordeu", ref: "ca-0383" }, { word: "en", ref: "ca-0341" }, { word: "quin", ref: "ca-0037" }, { word: "any", ref: "ca-0330" }, { word: "va", ref: "ca-0154" }, { word: "passar", ref: "ca-0396" }]
+    bases: [{ word: "Recordeu", ref: "ca-0383" }, { word: "en", ref: "ca-0341" }, { word: "quin", ref: "ca-0037" }, { word: "any", ref: "ca-0330" }, { word: "va", base: "va" }, { word: "passar", ref: "ca-0396" }]
   - id: "ca-2176"
     target: "On ens podem tornar a veure?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "On", ref: "ca-0034" }, { word: "ens", ref: "ca-0341" }, { word: "podem", ref: "ca-0157" }, { word: "tornar", ref: "ca-0193" }, { word: "a", ref: "ca-0339" }, { word: "veure", ref: "ca-0160" }]
+    bases: [{ word: "On", ref: "ca-0034" }, { word: "ens", base: "ens" }, { word: "podem", ref: "ca-0157" }, { word: "tornar", ref: "ca-0193" }, { word: "a", ref: "ca-0339" }, { word: "veure", ref: "ca-0160" }]
   - id: "ca-2177"
     target: "Quina llengua parleu al vostre país?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Quina", ref: "ca-0037" }, { word: "llengua", ref: "ca-0133" }, { word: "parleu", ref: "ca-0166" }, { word: "al", ref: "ca-0339" }, { word: "vostre", ref: "ca-0056" }, { word: "país", ref: "ca-0131" }]
+    bases: [{ word: "Quina", base: "quina" }, { word: "llengua", ref: "ca-0133" }, { word: "parleu", ref: "ca-0166" }, { word: "al", ref: "ca-0339" }, { word: "vostre", ref: "ca-0056" }, { word: "país", ref: "ca-0131" }]
   - id: "ca-2178"
     target: "No li truquis per telèfon ara."
     pos: "phrase"
@@ -99,20 +92,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Per", ref: "ca-0344" }, { word: "què", ref: "ca-0032" }, { word: "no", ref: "ca-0002" }, { word: "deixem", ref: "ca-0188" }, { word: "de", ref: "ca-0340" }, { word: "parlar", ref: "ca-0166" }, { word: "francès", ref: "ca-0137" }, { word: "i", ref: "ca-0005" }, { word: "passem", ref: "ca-0396" }, { word: "a", ref: "ca-0339" }, { word: "l'anglès", ref: "ca-0136" }]
-  - id: "ca-2181"
-    target: "Sigui sempre franca."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Sigui", ref: "ca-0149" }, { word: "sempre", ref: "ca-0206" }, { word: "franca", base: "franc" }]
-  - id: "ca-2182"
-    target: "Siguin sempre francs."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Siguin", ref: "ca-0149" }, { word: "sempre", ref: "ca-0206" }, { word: "francs", base: "franc" }]
   - id: "ca-2183"
     target: "Necessitem més inflació?"
     pos: "phrase"
@@ -120,13 +99,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Necessitem", ref: "ca-0185" }, { word: "més", ref: "ca-0196" }, { word: "inflació", base: "inflació" }]
-  - id: "ca-2184"
-    target: "No marxin, estimats."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "marxin", base: "marxar" }, { word: "estimats", ref: "ca-0378" }]
   - id: "ca-2185"
     target: "Esperem fins que acabi."
     pos: "phrase"

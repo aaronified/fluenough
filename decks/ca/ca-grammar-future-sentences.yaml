@@ -50,13 +50,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Sempre", ref: "ca-0206" }, { word: "et", ref: "ca-0049" }, { word: "recordaré", ref: "ca-0383" }]
-  - id: "ca-2114"
-    target: "Sempre us recordaré."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Sempre", ref: "ca-0206" }, { word: "us", ref: "ca-0051" }, { word: "recordaré", ref: "ca-0383" }]
   - id: "ca-2115"
     target: "Sempre canviarem, sempre aprendrem."
     pos: "phrase"
@@ -120,13 +113,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Demà", ref: "ca-0211" }, { word: "tindrem", ref: "ca-0151" }, { word: "un", ref: "ca-0009" }, { word: "nou", ref: "ca-0116" }, { word: "professor", ref: "ca-0416" }]
-  - id: "ca-2124"
-    target: "Demà tindrem un professor nou."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Demà", ref: "ca-0211" }, { word: "tindrem", ref: "ca-0151" }, { word: "un", ref: "ca-0009" }, { word: "professor", ref: "ca-0416" }, { word: "nou", ref: "ca-0116" }]
   - id: "ca-2125"
     target: "Quant de temps et portarà?"
     pos: "phrase"
@@ -140,7 +126,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Potser", ref: "ca-0234" }, { word: "farem", ref: "ca-0153" }, { word: "tard", ref: "ca-0214" }, { word: "a", ref: "ca-0339" }, { word: "l'escola", ref: "ca-0628" }]
+    bases: [{ word: "Potser", ref: "ca-0234" }, { word: "farem", ref: "ca-0153" }, { word: "tard", ref: "ca-0214" }, { word: "a", ref: "ca-0339" }, { word: "l'escola", base: "escola" }]
   - id: "ca-2127"
     target: "Ja em diràs quan arriba."
     pos: "phrase"

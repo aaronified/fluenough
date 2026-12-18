@@ -28,7 +28,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Jo", ref: "ca-0003" }, { word: "estic", ref: "ca-0150" }, { word: "cansat", ref: "ca-0290" }]
+    bases: [{ word: "Jo", ref: "ca-0003" }, { word: "estic", base: "estic" }, { word: "cansat", ref: "ca-0290" }]
   - id: "ca-2023"
     target: "És molt fort."
     pos: "phrase"
@@ -36,13 +36,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "És", ref: "ca-0149" }, { word: "molt", ref: "ca-0194" }, { word: "fort", ref: "ca-0285" }]
-  - id: "ca-2024"
-    target: "Vols beure vi?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Vols", ref: "ca-0156" }, { word: "beure", ref: "ca-0164" }, { word: "vi", ref: "ca-0512" }]
   - id: "ca-2025"
     target: "No vull viure."
     pos: "phrase"
@@ -56,7 +49,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "sap", ref: "ca-0158" }, { word: "nedar", ref: "ca-0389" }]
+    bases: [{ word: "No", ref: "ca-0002" }, { word: "sap", base: "sap" }, { word: "nedar", ref: "ca-0389" }]
   - id: "ca-2027"
     target: "Tenim una patata."
     pos: "phrase"
@@ -77,14 +70,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ell", ref: "ca-0041" }, { word: "sap", ref: "ca-0158" }, { word: "nedar", ref: "ca-0389" }]
+    bases: [{ word: "Ell", ref: "ca-0041" }, { word: "sap", base: "sap" }, { word: "nedar", ref: "ca-0389" }]
   - id: "ca-2030"
     target: "Ja faig tard."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ja", ref: "ca-0208" }, { word: "faig", ref: "ca-0153" }, { word: "tard", ref: "ca-0214" }]
+    bases: [{ word: "Ja", ref: "ca-0208" }, { word: "faig", base: "faig" }, { word: "tard", ref: "ca-0214" }]
   - id: "ca-2031"
     target: "No anem enlloc."
     pos: "phrase"
@@ -120,13 +113,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Fas", ref: "ca-0153" }, { word: "bona", ref: "ca-0008" }, { word: "cara", ref: "ca-0589" }]
-  - id: "ca-2036"
-    target: "Veniu quan vulgueu."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Veniu", ref: "ca-0155" }, { word: "quan", ref: "ca-0035" }, { word: "vulgueu", ref: "ca-0156" }]
   - id: "ca-2037"
     target: "Vaig trucar abans."
     pos: "phrase"
@@ -162,13 +148,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Pots", ref: "ca-0157" }, { word: "pagar", ref: "ca-0370" }, { word: "aquesta", ref: "ca-0057" }, { word: "faldilla", ref: "ca-0726" }]
-  - id: "ca-2042"
-    target: "Veus què està passant?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Veus", ref: "ca-0160" }, { word: "què", ref: "ca-0032" }, { word: "està", ref: "ca-0150" }, { word: "passant", ref: "ca-0396" }]
   - id: "ca-2043"
     target: "En quin carrer vius?"
     pos: "phrase"

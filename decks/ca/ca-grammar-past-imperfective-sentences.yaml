@@ -29,13 +29,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Què", ref: "ca-0032" }, { word: "feia", ref: "ca-0153" }, { word: "allà", ref: "ca-0201" }]
-  - id: "ca-2091"
-    target: "Un gos corria."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Un", ref: "ca-0009" }, { word: "gos", ref: "ca-0747" }, { word: "corria", ref: "ca-0361" }]
   - id: "ca-2092"
     target: "Eres bona persona."
     pos: "phrase"
@@ -91,14 +84,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "va", ref: "ca-0154" }, { word: "dir", ref: "ca-0159" }, { word: "on", ref: "ca-0034" }, { word: "anava", ref: "ca-0154" }]
-  - id: "ca-2100"
-    target: "Ella tenia uns ulls bonics."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Ella", ref: "ca-0042" }, { word: "tenia", ref: "ca-0151" }, { word: "uns", ref: "ca-0009" }, { word: "ulls", ref: "ca-0590" }, { word: "bonics", ref: "ca-0265" }]
+    bases: [{ word: "No", ref: "ca-0002" }, { word: "va", base: "va" }, { word: "dir", ref: "ca-0159" }, { word: "on", ref: "ca-0034" }, { word: "anava", ref: "ca-0154" }]
   - id: "ca-2101"
     target: "No li agradava ser pobre."
     pos: "phrase"
@@ -119,7 +105,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "em", ref: "ca-0048" }, { word: "va", ref: "ca-0154" }, { word: "dir", ref: "ca-0159" }, { word: "on", ref: "ca-0034" }, { word: "vivia", ref: "ca-0167" }]
+    bases: [{ word: "No", ref: "ca-0002" }, { word: "em", ref: "ca-0048" }, { word: "va", base: "va" }, { word: "dir", ref: "ca-0159" }, { word: "on", ref: "ca-0034" }, { word: "vivia", ref: "ca-0167" }]
   - id: "ca-2104"
     target: "Al principi no vaig entendre què deia."
     pos: "phrase"

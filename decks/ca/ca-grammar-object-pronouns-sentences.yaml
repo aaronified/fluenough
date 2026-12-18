@@ -28,14 +28,14 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Què", ref: "ca-0032" }, { word: "et", ref: "ca-0049" }, { word: "passa", ref: "ca-0396" }]
+    bases: [{ word: "Què", ref: "ca-0032" }, { word: "et", ref: "ca-0049" }, { word: "passa", base: "passa" }]
   - id: "ca-2223"
     target: "Què li passa?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Què", ref: "ca-0032" }, { word: "li", ref: "ca-0050" }, { word: "passa", ref: "ca-0396" }]
+    bases: [{ word: "Què", ref: "ca-0032" }, { word: "li", ref: "ca-0050" }, { word: "passa", base: "passa" }]
   - id: "ca-2224"
     target: "M'agrada aquesta tassa."
     pos: "phrase"
@@ -50,27 +50,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Tu", ref: "ca-0004" }, { word: "l'has", ref: "ca-0152" }, { word: "d'ajudar", ref: "ca-0184" }]
-  - id: "ca-2226"
-    target: "T'agrada aquesta música?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "T'agrada", ref: "ca-0379" }, { word: "aquesta", ref: "ca-0057" }, { word: "música", ref: "ca-0430" }]
-  - id: "ca-2227"
-    target: "Et vols anar?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Et", ref: "ca-0049" }, { word: "vols", ref: "ca-0156" }, { word: "anar", ref: "ca-0154" }]
-  - id: "ca-2228"
-    target: "Ella m'està ajudant molt."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Ella", ref: "ca-0042" }, { word: "m'està", ref: "ca-0150" }, { word: "ajudant", ref: "ca-0184" }, { word: "molt", ref: "ca-0194" }]
   - id: "ca-2229"
     target: "M'ha comprat un rellotge."
     pos: "phrase"
@@ -78,13 +57,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "M'ha", ref: "ca-0152" }, { word: "comprat", ref: "ca-0168" }, { word: "un", ref: "ca-0009" }, { word: "rellotge", ref: "ca-0336" }]
-  - id: "ca-2230"
-    target: "M'agradaria sortir amb tu."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "M'agradaria", ref: "ca-0379" }, { word: "sortir", ref: "ca-0179" }, { word: "amb", ref: "ca-0342" }, { word: "tu", ref: "ca-0004" }]
   - id: "ca-2231"
     target: "M'agradaria oblidar tot allò."
     pos: "phrase"
@@ -92,27 +64,13 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "M'agradaria", ref: "ca-0379" }, { word: "oblidar", ref: "ca-0384" }, { word: "tot", ref: "ca-0239" }, { word: "allò", ref: "ca-0060" }]
-  - id: "ca-2232"
-    target: "Qui t'ha deixat entrar?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Qui", ref: "ca-0033" }, { word: "t'ha", ref: "ca-0152" }, { word: "deixat", ref: "ca-0188" }, { word: "entrar", ref: "ca-0180" }]
-  - id: "ca-2233"
-    target: "Qui t'ha deixat passar?"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Qui", ref: "ca-0033" }, { word: "t'ha", ref: "ca-0152" }, { word: "deixat", ref: "ca-0188" }, { word: "passar", ref: "ca-0396" }]
   - id: "ca-2234"
     target: "Em va vendre un pollastre."
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Em", ref: "ca-0048" }, { word: "va", ref: "ca-0154" }, { word: "vendre", ref: "ca-0372" }, { word: "un", ref: "ca-0009" }, { word: "pollastre", ref: "ca-0464" }]
+    bases: [{ word: "Em", ref: "ca-0048" }, { word: "va", base: "va" }, { word: "vendre", ref: "ca-0372" }, { word: "un", ref: "ca-0009" }, { word: "pollastre", ref: "ca-0464" }]
   - id: "ca-2235"
     target: "T'ensenyo un parell de fotos."
     pos: "phrase"
@@ -120,20 +78,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "T'ensenyo", ref: "ca-0356" }, { word: "un", ref: "ca-0009" }, { word: "parell", ref: "ca-0245" }, { word: "de", ref: "ca-0340" }, { word: "fotos", ref: "ca-0686" }]
-  - id: "ca-2236"
-    target: "Vaig a l'escola amb autobús."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Vaig", ref: "ca-0154" }, { word: "a", ref: "ca-0339" }, { word: "l'escola", ref: "ca-0628" }, { word: "amb", ref: "ca-0342" }, { word: "autobús", ref: "ca-0562" }]
-  - id: "ca-2237"
-    target: "Li va donar un regal."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Li", ref: "ca-0050" }, { word: "va", ref: "ca-0154" }, { word: "donar", ref: "ca-0161" }, { word: "un", ref: "ca-0009" }, { word: "regal", ref: "ca-0692" }]
   - id: "ca-2238"
     target: "T'has perdut, no és així?"
     pos: "phrase"

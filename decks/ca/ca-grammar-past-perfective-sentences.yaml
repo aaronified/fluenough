@@ -14,21 +14,21 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Quan", ref: "ca-0035" }, { word: "vas", ref: "ca-0154" }, { word: "arribar", ref: "ca-0181" }]
+    bases: [{ word: "Quan", ref: "ca-0035" }, { word: "vas", base: "vas" }, { word: "arribar", ref: "ca-0181" }]
   - id: "ca-2069"
     target: "Quan va néixer?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Quan", ref: "ca-0035" }, { word: "va", ref: "ca-0154" }, { word: "néixer", ref: "ca-0398" }]
+    bases: [{ word: "Quan", ref: "ca-0035" }, { word: "va", base: "va" }, { word: "néixer", ref: "ca-0398" }]
   - id: "ca-2070"
     target: "Què vas fer?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Què", ref: "ca-0032" }, { word: "vas", ref: "ca-0154" }, { word: "fer", ref: "ca-0153" }]
+    bases: [{ word: "Què", ref: "ca-0032" }, { word: "vas", base: "vas" }, { word: "fer", ref: "ca-0153" }]
   - id: "ca-2071"
     target: "Vaig esmorzar lleuger."
     pos: "phrase"
@@ -49,35 +49,28 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Va", ref: "ca-0154" }, { word: "agafar", ref: "ca-0162" }, { word: "una", ref: "ca-0009" }, { word: "moneda", ref: "ca-0689" }]
+    bases: [{ word: "Va", base: "va" }, { word: "agafar", ref: "ca-0162" }, { word: "una", ref: "ca-0009" }, { word: "moneda", ref: "ca-0689" }]
   - id: "ca-2074"
     target: "No va dir res!"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "va", ref: "ca-0154" }, { word: "dir", ref: "ca-0159" }, { word: "res", ref: "ca-0063" }]
+    bases: [{ word: "No", ref: "ca-0002" }, { word: "va", base: "va" }, { word: "dir", ref: "ca-0159" }, { word: "res", ref: "ca-0063" }]
   - id: "ca-2075"
     target: "No vas dir res!"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "No", ref: "ca-0002" }, { word: "vas", ref: "ca-0154" }, { word: "dir", ref: "ca-0159" }, { word: "res", ref: "ca-0063" }]
-  - id: "ca-2076"
-    target: "Un gos va córrer."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Un", ref: "ca-0009" }, { word: "gos", ref: "ca-0747" }, { word: "va", ref: "ca-0154" }, { word: "córrer", ref: "ca-0361" }]
+    bases: [{ word: "No", ref: "ca-0002" }, { word: "vas", base: "vas" }, { word: "dir", ref: "ca-0159" }, { word: "res", ref: "ca-0063" }]
   - id: "ca-2077"
     target: "Què vas aprendre d'això?"
     pos: "phrase"
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Què", ref: "ca-0032" }, { word: "vas", ref: "ca-0154" }, { word: "aprendre", ref: "ca-0355" }, { word: "d'això", ref: "ca-0059" }]
+    bases: [{ word: "Què", ref: "ca-0032" }, { word: "vas", base: "vas" }, { word: "aprendre", ref: "ca-0355" }, { word: "d'això", ref: "ca-0059" }]
   - id: "ca-2078"
     target: "Vaig escriure una carta."
     pos: "phrase"
@@ -140,7 +133,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Van", ref: "ca-0154" }, { word: "trobar", ref: "ca-0187" }, { word: "bones", ref: "ca-0008" }, { word: "feines", ref: "ca-0408" }, { word: "prop", ref: "ca-0347" }, { word: "de", ref: "ca-0340" }, { word: "casa", ref: "ca-0624" }, { word: "seva", ref: "ca-0054" }]
+    bases: [{ word: "Van", ref: "ca-0154" }, { word: "trobar", ref: "ca-0187" }, { word: "bones", ref: "ca-0008" }, { word: "feines", ref: "ca-0408" }, { word: "prop", ref: "ca-0347" }, { word: "de", ref: "ca-0340" }, { word: "casa", ref: "ca-0624" }, { word: "seva", base: "seva" }]
   - id: "ca-2087"
     target: "Vam veure un altre vaixell molt per davant."
     pos: "phrase"
