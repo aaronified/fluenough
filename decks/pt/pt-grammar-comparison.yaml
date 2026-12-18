@@ -1,0 +1,362 @@
+# Sources read: 50 adjectives of the course with the comparative and superlative forms of their English Wiktionary entries; English Wikipedia (Portuguese grammar)
+schema: 1
+id: "pt-grammar-comparison"
+part: "core"
+kind: "grammar"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Portuguese grammar and Portuguese phonology, CC BY-SA); glosses, Brazilian IPA and usage examples from English Wiktionary Portuguese entries (CC BY-SA; kaikki.org dump of 2026-10-30); some example sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-18."
+pattern:
+  slots: ["adjective", "comparative", "superlative"]
+  entries:
+    - lemma: "bom"
+      key: "bom"
+      ipa: "bõ"
+      forms:
+        "adjective": "bom"
+        "comparative": "melhor"
+        "superlative": ["o melhor", "ótimo", "boníssimo"]
+    - lemma: "novo"
+      key: "novo"
+      ipa: "ˈno.vu"
+      forms:
+        "adjective": "novo"
+        "comparative": "mais novo"
+        "superlative": ["o mais novo", "novíssimo"]
+    - lemma: "grande"
+      key: "grande"
+      ipa: "ˈɡɾɐ̃.d͡ʒi"
+      forms:
+        "adjective": "grande"
+        "comparative": "maior"
+        "superlative": null
+    - lemma: "feliz"
+      key: "feliz"
+      ipa: "feˈlis"
+      forms:
+        "adjective": "feliz"
+        "comparative": "mais feliz"
+        "superlative": ["o mais feliz", "felicíssimo"]
+    - lemma: "velho"
+      key: "velho"
+      ipa: "ˈvɛ.ʎu"
+      forms:
+        "adjective": "velho"
+        "comparative": "mais velho"
+        "superlative": ["o mais velho", "velhíssimo"]
+    - lemma: "alto"
+      key: "alto"
+      ipa: "ˈaw.tu"
+      forms:
+        "adjective": "alto"
+        "comparative": "mais alto"
+        "superlative": ["o mais alto", "altíssimo"]
+    - lemma: "errado"
+      key: "errado"
+      ipa: "eˈʁa.du"
+      forms:
+        "adjective": "errado"
+        "comparative": "mais errado"
+        "superlative": ["o mais errado", "erradíssimo"]
+    - lemma: "forte"
+      key: "forte"
+      ipa: "ˈfɔʁ.t͡ʃi"
+      forms:
+        "adjective": "forte"
+        "comparative": "mais forte"
+        "superlative": ["o mais forte", "fortíssimo"]
+    - lemma: "frio"
+      key: "frio"
+      ipa: "ˈfɾi.u"
+      forms:
+        "adjective": "frio"
+        "comparative": "mais frio"
+        "superlative": ["o mais frio", "friíssimo", "frigidíssimo"]
+    - lemma: "cansado"
+      key: "cansado"
+      ipa: "kɐ̃ˈsa.du"
+      forms:
+        "adjective": "cansado"
+        "comparative": "mais cansado"
+        "superlative": ["o mais cansado", "cansadíssimo"]
+    - lemma: "pequeno"
+      key: "pequeno"
+      ipa: "piˈkẽ.nu"
+      forms:
+        "adjective": "pequeno"
+        "comparative": ["menor", "mais pequeno"]
+        "superlative": "pequeníssimo"
+    - lemma: "direito"
+      key: "direito"
+      ipa: "d͡ʒiˈɾej.tu"
+      forms:
+        "adjective": "direito"
+        "comparative": "mais direito"
+        "superlative": ["o mais direito", "direitíssimo"]
+    - lemma: "rico"
+      key: "rico"
+      ipa: "ˈʁi.ku"
+      forms:
+        "adjective": "rico"
+        "comparative": "mais rico"
+        "superlative": ["o mais rico", "riquíssimo"]
+    - lemma: "estranho"
+      key: "estranho"
+      ipa: "isˈtɾɐ̃.ɲu"
+      forms:
+        "adjective": "estranho"
+        "comparative": "mais estranho"
+        "superlative": ["o mais estranho", "estranhíssimo"]
+    - lemma: "caro"
+      key: "caro"
+      ipa: "ˈka.ɾu"
+      forms:
+        "adjective": "caro"
+        "comparative": "mais caro"
+        "superlative": ["o mais caro", "caríssimo"]
+    - lemma: "triste"
+      key: "triste"
+      ipa: "ˈtɾis.t͡ʃi"
+      forms:
+        "adjective": "triste"
+        "comparative": "mais triste"
+        "superlative": ["o mais triste", "tristíssimo"]
+    - lemma: "bonito"
+      key: "bonito"
+      ipa: "buˈni.tu"
+      forms:
+        "adjective": "bonito"
+        "comparative": "mais bonito"
+        "superlative": ["o mais bonito", "bonitíssimo"]
+    - lemma: "diferente"
+      key: "diferente"
+      ipa: "d͡ʒi.feˈɾẽ.t͡ʃi"
+      forms:
+        "adjective": "diferente"
+        "comparative": "mais diferente"
+        "superlative": ["o mais diferente", "diferentíssimo"]
+    - lemma: "comum"
+      key: "comum"
+      ipa: "koˈmũ"
+      forms:
+        "adjective": "comum"
+        "comparative": "mais comum"
+        "superlative": ["o mais comum", "comuníssimo"]
+    - lemma: "mau"
+      key: "mau"
+      ipa: "ˈmaw"
+      forms:
+        "adjective": "mau"
+        "comparative": "pior"
+        "superlative": ["o pior", "péssimo"]
+    - lemma: "pobre"
+      key: "pobre"
+      ipa: "ˈpɔ.bɾi"
+      forms:
+        "adjective": "pobre"
+        "comparative": "mais pobre"
+        "superlative": ["o mais pobre", "pobríssimo", "paupérrimo"]
+    - lemma: "cheio"
+      key: "cheio"
+      ipa: "ˈʃej.u"
+      forms:
+        "adjective": "cheio"
+        "comparative": "mais cheio"
+        "superlative": ["o mais cheio", "cheiíssimo"]
+    - lemma: "legal"
+      key: "legal"
+      ipa: "leˈɡaw"
+      forms:
+        "adjective": "legal"
+        "comparative": "mais legal"
+        "superlative": ["o mais legal", "legalíssimo"]
+    - lemma: "seguro"
+      key: "seguro"
+      ipa: "siˈɡu.ɾu"
+      forms:
+        "adjective": "seguro"
+        "comparative": "mais seguro"
+        "superlative": ["o mais seguro", "seguríssimo"]
+    - lemma: "perigoso"
+      key: "perigoso"
+      ipa: "pe.ɾiˈɡo.zu"
+      forms:
+        "adjective": "perigoso"
+        "comparative": "mais perigoso"
+        "superlative": ["o mais perigoso", "perigosíssimo"]
+    - lemma: "escuro"
+      key: "escuro"
+      ipa: "isˈku.ɾu"
+      forms:
+        "adjective": "escuro"
+        "comparative": "mais escuro"
+        "superlative": ["o mais escuro", "escuríssimo"]
+    - lemma: "leve"
+      key: "leve"
+      ipa: "ˈlɛ.vi"
+      forms:
+        "adjective": "leve"
+        "comparative": "mais leve"
+        "superlative": ["o mais leve", "levíssimo"]
+    - lemma: "famoso"
+      key: "famoso"
+      ipa: "faˈmo.zu"
+      forms:
+        "adjective": "famoso"
+        "comparative": "mais famoso"
+        "superlative": ["o mais famoso", "famosíssimo"]
+    - lemma: "duro"
+      key: "duro"
+      ipa: "ˈdu.ɾu"
+      forms:
+        "adjective": "duro"
+        "comparative": "mais duro"
+        "superlative": ["o mais duro", "duríssimo"]
+    - lemma: "bravo"
+      key: "bravo"
+      ipa: "ˈbɾa.vu"
+      forms:
+        "adjective": "bravo"
+        "comparative": "mais bravo"
+        "superlative": ["o mais bravo", "bravíssimo"]
+    - lemma: "barato"
+      key: "barato"
+      ipa: "baˈɾa.tu"
+      forms:
+        "adjective": "barato"
+        "comparative": "mais barato"
+        "superlative": ["o mais barato", "baratíssimo"]
+    - lemma: "satisfeito"
+      key: "satisfeito"
+      ipa: "sa.t͡ʃisˈfej.tu"
+      forms:
+        "adjective": "satisfeito"
+        "comparative": "mais satisfeito"
+        "superlative": ["o mais satisfeito", "satisfeitíssimo"]
+    - lemma: "contente"
+      key: "contente"
+      ipa: "kõˈtẽ.t͡ʃi"
+      forms:
+        "adjective": "contente"
+        "comparative": "mais contente"
+        "superlative": ["o mais contente", "contentíssimo"]
+    - lemma: "semelhante"
+      key: "semelhante"
+      ipa: "se.meˈʎɐ̃.t͡ʃi"
+      forms:
+        "adjective": "semelhante"
+        "comparative": "mais semelhante"
+        "superlative": ["o mais semelhante", "semelhantíssimo"]
+    - lemma: "particular"
+      key: "particular"
+      ipa: "paʁ.t͡ʃi.kuˈlaʁ"
+      forms:
+        "adjective": "particular"
+        "comparative": "mais particular"
+        "superlative": ["o mais particular", "particularíssimo"]
+    - lemma: "justo"
+      key: "justo"
+      ipa: "ˈʒus.tu"
+      forms:
+        "adjective": "justo"
+        "comparative": "mais justo"
+        "superlative": ["o mais justo", "justíssimo"]
+    - lemma: "vazio"
+      key: "vazio"
+      ipa: "vaˈzi.u"
+      forms:
+        "adjective": "vazio"
+        "comparative": "mais vazio"
+        "superlative": ["o mais vazio", "vaziíssimo"]
+    - lemma: "lindo"
+      key: "lindo"
+      ipa: "ˈlĩ.du"
+      forms:
+        "adjective": "lindo"
+        "comparative": "mais lindo"
+        "superlative": ["o mais lindo", "lindíssimo"]
+    - lemma: "feio"
+      key: "feio"
+      ipa: "ˈfej.u"
+      forms:
+        "adjective": "feio"
+        "comparative": "mais feio"
+        "superlative": ["o mais feio", "feiíssimo"]
+    - lemma: "tímido"
+      key: "timido"
+      ipa: "ˈt͡ʃĩ.mi.du"
+      forms:
+        "adjective": "tímido"
+        "comparative": "mais tímido"
+        "superlative": ["o mais tímido", "timidíssimo"]
+    - lemma: "gordo"
+      key: "gordo"
+      ipa: "ˈɡoʁ.du"
+      forms:
+        "adjective": "gordo"
+        "comparative": "mais gordo"
+        "superlative": ["o mais gordo", "gordíssimo"]
+    - lemma: "pesado"
+      key: "pesado"
+      ipa: "peˈza.du"
+      forms:
+        "adjective": "pesado"
+        "comparative": "mais pesado"
+        "superlative": ["o mais pesado", "pesadíssimo"]
+    - lemma: "recente"
+      key: "recente"
+      ipa: "ʁeˈsẽ.t͡ʃi"
+      forms:
+        "adjective": "recente"
+        "comparative": "mais recente"
+        "superlative": ["o mais recente", "recentíssimo"]
+    - lemma: "limpo"
+      key: "limpo"
+      ipa: "ˈlĩ.pu"
+      forms:
+        "adjective": "limpo"
+        "comparative": "mais limpo"
+        "superlative": ["o mais limpo", "limpíssimo"]
+    - lemma: "lento"
+      key: "lento"
+      ipa: "ˈlẽ.tu"
+      forms:
+        "adjective": "lento"
+        "comparative": "mais lento"
+        "superlative": ["o mais lento", "lentíssimo"]
+    - lemma: "alegre"
+      key: "alegre"
+      ipa: "aˈlɛ.ɡɾi"
+      forms:
+        "adjective": "alegre"
+        "comparative": "mais alegre"
+        "superlative": ["o mais alegre", "alegríssimo"]
+    - lemma: "tranquilo"
+      key: "tranquilo"
+      ipa: "tɾɐ̃ˈkwi.lu"
+      forms:
+        "adjective": "tranquilo"
+        "comparative": "mais tranquilo"
+        "superlative": ["o mais tranquilo", "tranquilíssimo"]
+    - lemma: "esquerdo"
+      key: "esquerdo"
+      ipa: "isˈkeʁ.du"
+      forms:
+        "adjective": "esquerdo"
+        "comparative": "mais esquerdo"
+        "superlative": ["o mais esquerdo", "esquerdíssimo"]
+    - lemma: "sujo"
+      key: "sujo"
+      ipa: "ˈsu.ʒu"
+      forms:
+        "adjective": "sujo"
+        "comparative": "mais sujo"
+        "superlative": ["o mais sujo", "sujíssimo"]
+    - lemma: "comprido"
+      key: "comprido"
+      ipa: "kõˈpɾi.du"
+      forms:
+        "adjective": "comprido"
+        "comparative": "mais comprido"
+        "superlative": ["o mais comprido", "compridíssimo"]

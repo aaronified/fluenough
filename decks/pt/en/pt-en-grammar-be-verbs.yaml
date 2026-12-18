@@ -1,0 +1,38 @@
+schema: 1
+id: "pt-en-grammar-be-verbs"
+kind: "layer"
+core: "pt-grammar-be-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Ser and estar"
+description: "Three verbs for “to be”, ser, estar and ficar, each in five tenses. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Portuguese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Ser and estar"
+  slot_name: "tense and person"
+  slots:
+    "present: eu": "present tense, eu (I)"
+    "present: você / ele / ela": "present tense, você, ele, ela (you, he, she)"
+    "present: nós": "present tense, nós (we)"
+    "present: vocês / eles / elas": "present tense, vocês, eles, elas (you all, they)"
+    "preterite: eu": "preterite (simple past), eu (I)"
+    "preterite: você / ele / ela": "preterite (simple past), você, ele, ela (you, he, she)"
+    "preterite: nós": "preterite (simple past), nós (we)"
+    "preterite: vocês / eles / elas": "preterite (simple past), vocês, eles, elas (you all, they)"
+    "imperfect: eu": "imperfect, eu (I)"
+    "imperfect: você / ele / ela": "imperfect, você, ele, ela (you, he, she)"
+    "imperfect: nós": "imperfect, nós (we)"
+    "imperfect: vocês / eles / elas": "imperfect, vocês, eles, elas (you all, they)"
+    "future: eu": "future, eu (I)"
+    "future: você / ele / ela": "future, você, ele, ela (you, he, she)"
+    "future: nós": "future, nós (we)"
+    "future: vocês / eles / elas": "future, vocês, eles, elas (you all, they)"
+    "present subjunctive: eu": "present subjunctive, eu (I)"
+    "present subjunctive: você / ele / ela": "present subjunctive, você, ele, ela (you, he, she)"
+    "present subjunctive: nós": "present subjunctive, nós (we)"
+    "present subjunctive: vocês / eles / elas": "present subjunctive, vocês, eles, elas (you all, they)"
+  entries:
+    "ser": "to be (to have the given quality), especially a quality that is intrinsic or not expected to change, contrasting with estar which denotes a temporary quality; to be (to be an example or type of, or the same as)"
+    "estar": "to be (indicates location in space); to be (denotes a transient quality; a quality expected to change)"
+    "ficar": "to become; to get; to end up; to be, to be located"
+  notes: "“Portuguese has two main linking verbs: ser and estar (both translated \"to be\").” “Estou tonta = \"I'm dizzy\"” “Sou tonta = \"I'm silly\"” “As in Spanish, the states of life and death are expressed with estar: Está vivo (\"He is alive\").” Each row is one verb; the cells ask for its present, preterite, imperfect, future and present subjunctive forms. The forms are those of the conjugation tables of English Wiktionary (Brazilian forms; the tu and vós forms are left out). The glosses are the first two senses of the Wiktionary entries. Not checked by a native speaker."
