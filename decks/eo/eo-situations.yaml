@@ -1,0 +1,82 @@
+# Esperanto situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of an Esperanto deck, so progress, audio and notes are the card's own.
+# Draft: the choice of cards needs an Esperanto reviewer. Built only from cards that exist
+# (Wiktionary and Tatoeba sourced): phrases are the phrasebook's and Tatoeba sentence cards that fit the scene.
+schema: 1
+id: eo-situations
+name: "Esperanto situations"
+kind: situations
+language: { code: eo, iso639_3: epo, name: Esperanto, script: latin, tts: eo, icon: "Eo" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by an Esperanto speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["eo-0011", "eo-0012", "eo-0013", "eo-0014", "eo-0015", "eo-0016", "eo-0017", "eo-0018", "eo-0019", "eo-0028", "eo-0023", "eo-0024"]
+    words: ["eo-0001", "eo-0002", "eo-0066", "eo-1655", "eo-1654"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["eo-8989"]
+    words: ["eo-0516", "eo-0491", "eo-0504", "eo-1131", "eo-1133", "eo-1152", "eo-0556", "eo-0552", "eo-1156", "eo-1151", "eo-1676", "eo-0094", "eo-0445", "eo-0452", "eo-0440", "eo-0186"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Bus and train" }
+    phrases: ["eo-9018"]
+    words: ["eo-0492", "eo-1639", "eo-0559", "eo-0705", "eo-0521", "eo-0524", "eo-0509", "eo-1674", "eo-0495", "eo-1675", "eo-0520", "eo-1663", "eo-1664", "eo-1662", "eo-1676", "eo-1658", "eo-0510"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel and airport" }
+    phrases: ["eo-9009", "eo-8428"]
+    words: ["eo-0496", "eo-0493", "eo-1636", "eo-1635", "eo-1644", "eo-1645", "eo-1647", "eo-1661", "eo-1653", "eo-1666", "eo-1665", "eo-1634", "eo-0498"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["eo-8994"]
+    words: ["eo-1637", "eo-1640", "eo-0566", "eo-0102", "eo-0570", "eo-1635", "eo-1644", "eo-1292", "eo-1636", "eo-0094", "eo-1281"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["eo-0025", "eo-8752", "eo-8367", "eo-8761"]
+    words: ["eo-0455", "eo-1241", "eo-1230", "eo-0452", "eo-0442", "eo-0447", "eo-0445", "eo-0440", "eo-1233", "eo-1232", "eo-1234", "eo-1238", "eo-0453", "eo-0456", "eo-0458", "eo-1240", "eo-0451"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["eo-8773", "eo-8778", "eo-8399"]
+    words: ["eo-1279", "eo-1280", "eo-0473", "eo-1290", "eo-1291", "eo-1292", "eo-1281", "eo-1282", "eo-1283", "eo-1306", "eo-1285", "eo-1287", "eo-0378", "eo-0165", "eo-0005", "eo-0470", "eo-0469", "eo-0468", "eo-1302", "eo-1318", "eo-1319", "eo-1288"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    phrases: ["eo-8879", "eo-8881", "eo-8885"]
+    words: ["eo-1417", "eo-1418", "eo-1436", "eo-1435", "eo-1411", "eo-1412", "eo-1413", "eo-1414", "eo-1427", "eo-1428", "eo-0644", "eo-1442", "eo-1420", "eo-1430", "eo-1452", "eo-1448", "eo-1449", "eo-1416"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["eo-0027", "eo-8591", "eo-8573"]
+    words: ["eo-1164", "eo-1186", "eo-1434", "eo-1435", "eo-0494", "eo-1182", "eo-1167", "eo-1168", "eo-1165", "eo-0542", "eo-1180", "eo-1169", "eo-1171", "eo-1422", "eo-1597"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post and messages" }
+    words: ["eo-1259", "eo-1239", "eo-0666", "eo-0331", "eo-1599", "eo-1600", "eo-0094", "eo-1625", "eo-1258", "eo-1608"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money" }
+    phrases: ["eo-8746"]
+    words: ["eo-0558", "eo-0440", "eo-1249", "eo-1231", "eo-1250", "eo-1248", "eo-1260", "eo-1274", "eo-1275", "eo-0446", "eo-0450", "eo-1232", "eo-1234", "eo-0445", "eo-1247"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["eo-9069", "eo-9070", "eo-9076"]
+    words: ["eo-1724", "eo-1725", "eo-1726", "eo-1727", "eo-1728", "eo-1729", "eo-1731", "eo-1733", "eo-1747", "eo-1734", "eo-1743", "eo-1741", "eo-1764", "eo-1765", "eo-1767", "eo-1735"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School and study" }
+    phrases: ["eo-8824", "eo-8822", "eo-8821"]
+    words: ["eo-0410", "eo-1361", "eo-1362", "eo-1363", "eo-1366", "eo-1367", "eo-1365", "eo-1369", "eo-1370", "eo-0434", "eo-0414", "eo-0422", "eo-0408", "eo-0420", "eo-1372"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Traffic and roads" }
+    phrases: ["eo-8462"]
+    words: ["eo-1161", "eo-0532", "eo-1162", "eo-1163", "eo-1149", "eo-1150", "eo-1160", "eo-1677", "eo-0522", "eo-0517", "eo-0514", "eo-0510", "eo-1678", "eo-0494", "eo-1131"]

@@ -1,0 +1,103 @@
+# Sources read: Tatoeba Esperanto sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word resolved to a course card or to a Wiktionary lemma.
+schema: 1
+id: "eo-grammar-conjunctions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "eo-11622"
+    target: "Mi veturis du tagojn kaj unu nokton."
+    ipa: "mi veˈturis du ˈtaɡoi̯n kai̯ ˈunu ˈnokton"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "veturis", ref: "eo-0353" }, { word: "du", ref: "eo-0008" }, { word: "tagojn", ref: "eo-0578" }, { word: "kaj", ref: "eo-0010" }, { word: "unu", ref: "eo-0007" }, { word: "nokton", ref: "eo-0583" }]
+  - id: "eo-11623"
+    target: "Li promesis veni, sed ankoraŭ ne aperis."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Li", ref: "eo-0032" }, { word: "promesis", ref: "eo-1564" }, { word: "veni", ref: "eo-0139" }, { word: "sed", ref: "eo-0174" }, { word: "ankoraŭ", ref: "eo-0194" }, { word: "ne", ref: "eo-0002" }, { word: "aperis", ref: "eo-0133" }]
+  - id: "eo-11624"
+    target: "Ne dimanĉon ŝi vizitis min, sed lundon."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ne", ref: "eo-0002" }, { word: "dimanĉon", ref: "eo-0587" }, { word: "ŝi", ref: "eo-0037" }, { word: "vizitis", ref: "eo-1668" }, { word: "min", ref: "eo-0003" }, { word: "sed", ref: "eo-0174" }, { word: "lundon", ref: "eo-0590" }]
+  - id: "eo-11625"
+    target: "Ĉu vi aĉetis ĝin hodiaŭ aŭ hieraŭ?"
+    ipa: "t͡ʃu vi aˈt͡ʃetis d͡ʒin hoˈdiau̯ au̯ hiˈerau̯"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "vi", ref: "eo-0004" }, { word: "aĉetis", ref: "eo-0442" }, { word: "ĝin", ref: "eo-0034" }, { word: "hodiaŭ", ref: "eo-0204" }, { word: "aŭ", ref: "eo-0175" }, { word: "hieraŭ", ref: "eo-0229" }]
+  - id: "eo-11626"
+    target: "Oni ŝatas lin ĉar li estas ĝentila."
+    ipa: "ˈoni ˈʃatas lin t͡ʃar li ˈestas d͡ʒenˈtila"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Oni", ref: "eo-0036" }, { word: "ŝatas", ref: "eo-1539" }, { word: "lin", ref: "eo-0032" }, { word: "ĉar", ref: "eo-0182" }, { word: "li", ref: "eo-0032" }, { word: "estas", ref: "eo-0126" }, { word: "ĝentila", ref: "eo-1689" }]
+  - id: "eo-11627"
+    target: "Mi havas unu hundon kaj unu katon."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "havas", ref: "eo-0127" }, { word: "unu", ref: "eo-0007" }, { word: "hundon", ref: "eo-0597" }, { word: "kaj", ref: "eo-0010" }, { word: "katon", ref: "eo-0598" }]
+  - id: "eo-11628"
+    target: "Mi faras ĝin, ĉar mi volas ĝin."
+    ipa: "mi ˈfaras d͡ʒin t͡ʃar mi ˈvolas d͡ʒin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "faras", ref: "eo-0130" }, { word: "ĝin", ref: "eo-0034" }, { word: "ĉar", ref: "eo-0182" }, { word: "volas", ref: "eo-0149" }]
+  - id: "eo-11629"
+    target: "Mi estis laca, do mi ne iris."
+    ipa: "mi ˈestis ˈlat͡sa do mi ne ˈiris"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estis", ref: "eo-0126" }, { word: "laca", ref: "eo-0289" }, { word: "do", ref: "eo-0189" }, { word: "ne", ref: "eo-0002" }, { word: "iris", ref: "eo-0147" }]
+  - id: "eo-11630"
+    target: "Mi ne scias, ĉu iri aŭ resti."
+    ipa: "mi ne ˈst͡sias t͡ʃu ˈiri au̯ ˈresti"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ne", ref: "eo-0002" }, { word: "scias", ref: "eo-0152" }, { word: "ĉu", ref: "eo-0198" }, { word: "iri", ref: "eo-0147" }, { word: "aŭ", ref: "eo-0175" }, { word: "resti", ref: "eo-0134" }]
+  - id: "eo-11631"
+    target: "Ĉu vi do okupas vin per tio?"
+    ipa: "t͡ʃu vi do oˈkupas vin per ˈtio"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "vi", ref: "eo-0004" }, { word: "do", ref: "eo-0189" }, { word: "okupas", ref: "eo-0163" }, { word: "vin", ref: "eo-0004" }, { word: "per", ref: "eo-0310" }, { word: "tio", ref: "eo-0038" }]
+  - id: "eo-11632"
+    target: "Kvankam mi serĉis, mi ne trovis ĝin."
+    ipa: "ˈkvankam mi ˈsert͡ʃis mi ne ˈtrovis d͡ʒin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kvankam", ref: "eo-0195" }, { word: "mi", ref: "eo-0003" }, { word: "serĉis", ref: "eo-0339" }, { word: "ne", ref: "eo-0002" }, { word: "trovis", ref: "eo-1540" }, { word: "ĝin", ref: "eo-0034" }]
+  - id: "eo-11633"
+    target: "Tiu dungito scias nek skribi nek legi."
+    ipa: "ˈtiu dunˈɡito ˈst͡sias nek ˈskribi nek ˈleɡi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tiu", ref: "eo-0033" }, { word: "dungito", ref: "eo-1734" }, { word: "scias", ref: "eo-0152" }, { word: "nek", ref: "eo-0209" }, { word: "skribi", ref: "eo-0412" }, { word: "legi", ref: "eo-0328" }]
