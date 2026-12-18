@@ -12,7 +12,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4934381 by jaumeortola, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4934381)" }
-    bases: [{ word: "Va", ref: "ca-0154" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "Va", ref: "ca-0154" }, { word: "la", base: "el" }]
   - id: "ca-9681"
     target: "Pots esborrar aquesta foto?"
     pos: "phrase"
@@ -24,19 +24,19 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2977460 by Xasvie, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2977460)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }]
+    bases: [{ word: "El", base: "el" }, { word: "és", ref: "ca-0149" }]
   - id: "ca-9683"
     target: "El poble no té electricitat."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4969287 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4969287)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "té", ref: "ca-0151" }]
+    bases: [{ word: "El", base: "el" }, { word: "té", ref: "ca-0151" }]
   - id: "ca-9684"
     target: "El meu cosí està enganxat al cavall."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1406304 by enteka, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1406304)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "està", ref: "ca-0150" }, { word: "enganxat", ref: "ca-6412" }, { word: "al", ref: "ca-0339" }]
+    bases: [{ word: "El", base: "el" }, { word: "està", ref: "ca-0150" }, { word: "enganxat", ref: "ca-6412" }, { word: "al", ref: "ca-0339" }]
   - id: "ca-9685"
     target: "Sents algun so?"
     pos: "phrase"
@@ -48,19 +48,19 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12499596 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12499596)" }
-    bases: [{ word: "copiïs", ref: "ca-6411" }, { word: "les", ref: "ca-0041" }, { word: "meves", ref: "ca-0052" }, { word: "frases", base: "frase" }]
+    bases: [{ word: "copiïs", ref: "ca-6411" }, { word: "les", base: "el" }, { word: "meves", ref: "ca-0052" }, { word: "frases", base: "frase" }]
   - id: "ca-9687"
     target: "A l'hivern hem d'alimentar els ocells."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1957257 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1957257)" }
-    bases: [{ word: "l'hivern", base: "hivern" }, { word: "hem", ref: "ca-0152" }, { word: "d'alimentar", ref: "ca-6440" }, { word: "els", ref: "ca-0041" }, { word: "ocells", ref: "ca-0755" }]
+    bases: [{ word: "l'hivern", base: "hivern" }, { word: "hem", ref: "ca-0152" }, { word: "d'alimentar", ref: "ca-6440" }, { word: "els", base: "el" }, { word: "ocells", ref: "ca-0755" }]
   - id: "ca-9688"
     target: "Encara ho tinc fresc a la memòria."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1405571 by joanvecord, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1405571)" }
-    bases: [{ word: "ho", ref: "ca-0041" }, { word: "tinc", ref: "ca-0151" }, { word: "fresc", base: "fresc" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "ho", base: "ho" }, { word: "tinc", ref: "ca-0151" }, { word: "fresc", base: "fresc" }, { word: "la", base: "el" }]
   - id: "ca-9689"
     target: "Hem d'invertir en energia neta i renovable."
     pos: "phrase"
@@ -72,25 +72,19 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5114428 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5114428)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "viatja", ref: "ca-0366" }, { word: "que", base: "que" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "La", base: "el" }, { word: "viatja", ref: "ca-0366" }, { word: "que", base: "que" }, { word: "el", base: "el" }]
   - id: "ca-9691"
     target: "La mandra és la mare de la invenció."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13976135 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13976135)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "mandra", base: "mandra" }, { word: "és", ref: "ca-0149" }]
+    bases: [{ word: "La", base: "el" }, { word: "mandra", base: "mandra" }, { word: "és", ref: "ca-0149" }]
   - id: "ca-9692"
     target: "Voldria desar una cosa en la caixa forta de l'hotel."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9722351 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9722351)" }
-    bases: [{ word: "Voldria", ref: "ca-0156" }, { word: "una", ref: "ca-0009" }, { word: "cosa", base: "cosa" }, { word: "la", ref: "ca-0041" }, { word: "forta", ref: "ca-0285" }, { word: "l'hotel", ref: "ca-0640" }]
-  - id: "ca-9693"
-    target: "El calaix de la nevera està enganxat, no el puc obrir."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #12959932 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12959932)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "calaix", base: "calaix" }, { word: "la", ref: "ca-0041" }, { word: "està", ref: "ca-0150" }, { word: "enganxat", ref: "ca-6412" }, { word: "puc", ref: "ca-0157" }]
+    bases: [{ word: "Voldria", ref: "ca-0156" }, { word: "una", ref: "ca-0009" }, { word: "cosa", base: "cosa" }, { word: "la", base: "el" }, { word: "forta", ref: "ca-0285" }, { word: "l'hotel", ref: "ca-0640" }]
   - id: "ca-9694"
     target: "Que tens fil i agulla?"
     pos: "phrase"

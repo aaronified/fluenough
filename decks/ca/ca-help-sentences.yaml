@@ -18,7 +18,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9851714 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9851714)" }
-    bases: [{ word: "Ens", ref: "ca-0041" }, { word: "cal", ref: "ca-1528" }]
+    bases: [{ word: "Ens", base: "nosaltres" }, { word: "cal", ref: "ca-1528" }]
   - id: "ca-8542"
     target: "Això et posarà en perill."
     pos: "phrase"
@@ -30,37 +30,25 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6859537 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6859537)" }
-    bases: [{ word: "m'ho", ref: "ca-0041" }, { word: "demanes", ref: "ca-1300" }]
+    bases: [{ word: "m'ho", base: "ho" }, { word: "demanes", ref: "ca-1300" }]
   - id: "ca-8544"
     target: "Per què no m'ho demana?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6859538 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6859538)" }
-    bases: [{ word: "m'ho", ref: "ca-0041" }, { word: "demana", ref: "ca-1300" }]
+    bases: [{ word: "m'ho", base: "ho" }, { word: "demana", ref: "ca-1300" }]
   - id: "ca-8545"
     target: "Per què no m'ho demaneu?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6859539 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6859539)" }
-    bases: [{ word: "m'ho", ref: "ca-0041" }, { word: "demaneu", ref: "ca-1300" }]
-  - id: "ca-8546"
-    target: "Ho faria si m'ho demanéssiu."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #12499564 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12499564)" }
-    bases: [{ word: "Ho", ref: "ca-0041" }, { word: "faria", ref: "ca-0153" }, { word: "si", ref: "ca-0041" }, { word: "m'ho", ref: "ca-0041" }, { word: "demanéssiu", ref: "ca-1300" }]
-  - id: "ca-8547"
-    target: "Ho faria si m'ho demanessis."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #12499565 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12499565)" }
-    bases: [{ word: "Ho", ref: "ca-0041" }, { word: "faria", ref: "ca-0153" }, { word: "si", ref: "ca-0041" }, { word: "m'ho", ref: "ca-0041" }, { word: "demanessis", ref: "ca-1300" }]
+    bases: [{ word: "m'ho", base: "ho" }, { word: "demaneu", ref: "ca-1300" }]
   - id: "ca-8548"
     target: "El món està en perill."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13911606 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13911606)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "està", ref: "ca-0150" }]
+    bases: [{ word: "El", base: "el" }, { word: "està", ref: "ca-0150" }]
   - id: "ca-8549"
     target: "Demana un desig"
     pos: "phrase"
@@ -78,7 +66,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13238764 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13238764)" }
-    bases: [{ word: "L'organització", base: "organització" }, { word: "els", ref: "ca-0041" }, { word: "pobres", ref: "ca-0284" }]
+    bases: [{ word: "L'organització", base: "organització" }, { word: "els", base: "el" }, { word: "pobres", ref: "ca-0284" }]
   - id: "ca-8552"
     target: "Vull demanar-te un favor."
     pos: "phrase"
@@ -108,13 +96,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #8901690 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8901690)" }
-    bases: [{ word: "Has", ref: "ca-0152" }, { word: "portat", ref: "ca-0189" }, { word: "el", ref: "ca-0041" }, { word: "que", base: "que" }, { word: "vaig", ref: "ca-0154" }, { word: "portessis", ref: "ca-0189" }]
-  - id: "ca-8557"
-    target: "La meva mare em va demanar si podia portar-li una mica de llet."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1758364 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1758364)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "meva", ref: "ca-0052" }, { word: "va", ref: "ca-0154" }, { word: "si", ref: "ca-0041" }, { word: "podia", ref: "ca-0157" }, { word: "una", ref: "ca-0009" }, { word: "mica", base: "mica" }]
+    bases: [{ word: "Has", ref: "ca-0152" }, { word: "portat", ref: "ca-0189" }, { word: "el", base: "el" }, { word: "que", base: "que" }, { word: "vaig", ref: "ca-0154" }, { word: "portessis", ref: "ca-0189" }]
   - id: "ca-8558"
     target: "No tinc valor per demanar-te un préstec."
     pos: "phrase"
@@ -126,7 +108,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #8886387 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8886387)" }
-    bases: [{ word: "vaig", ref: "ca-0154" }, { word: "el", ref: "ca-0041" }, { word: "que", base: "que" }, { word: "se", base: "se" }, { word: "m'havia", ref: "ca-0152" }, { word: "demanat", ref: "ca-1300" }]
+    bases: [{ word: "vaig", ref: "ca-0154" }, { word: "el", base: "el" }, { word: "que", base: "que" }, { word: "se", base: "se" }, { word: "m'havia", ref: "ca-0152" }, { word: "demanat", ref: "ca-1300" }]
   - id: "ca-8560"
     target: "He rebut un article que no he demanat."
     pos: "phrase"
@@ -138,4 +120,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #875476 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/875476)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "traducció", base: "traducció" }, { word: "ens", ref: "ca-0041" }, { word: "millor", ref: "ca-0008" }, { word: "nostra", ref: "ca-0055" }, { word: "materna", base: "matern" }]
+    bases: [{ word: "La", base: "el" }, { word: "traducció", base: "traducció" }, { word: "ens", base: "nosaltres" }, { word: "millor", ref: "ca-0008" }, { word: "nostra", ref: "ca-0055" }, { word: "materna", base: "matern" }]

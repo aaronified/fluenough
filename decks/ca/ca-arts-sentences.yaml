@@ -12,19 +12,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9723052 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723052)" }
-    bases: [{ word: "M'agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "M'agrada", ref: "ca-0379" }, { word: "la", base: "el" }]
   - id: "ca-9981"
     target: "Què és la literatura?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9723051 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723051)" }
-    bases: [{ word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }]
-  - id: "ca-9982"
-    target: "Els agrada la literatura."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723053 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723053)" }
-    bases: [{ word: "Els", ref: "ca-0041" }, { word: "agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "és", ref: "ca-0149" }, { word: "la", base: "el" }]
   - id: "ca-9983"
     target: "No toco cap instrument."
     pos: "phrase"
@@ -48,13 +42,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #8989735 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8989735)" }
-    bases: [{ word: "Ens", ref: "ca-0041" }, { word: "agrada", ref: "ca-0379" }, { word: "anglesa", ref: "ca-0136" }]
+    bases: [{ word: "Ens", base: "nosaltres" }, { word: "agrada", ref: "ca-0379" }, { word: "anglesa", ref: "ca-0136" }]
   - id: "ca-9987"
     target: "A tu t'agrada la literatura?"
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9723058 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723058)" }
-    bases: [{ word: "t'agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "t'agrada", ref: "ca-0379" }, { word: "la", base: "el" }]
   - id: "ca-9988"
     target: "Ahir vaig sentir una cançó bonica."
     pos: "phrase"
@@ -102,7 +96,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9723057 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723057)" }
-    bases: [{ word: "Que", base: "que" }, { word: "agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }]
+    bases: [{ word: "Que", base: "que" }, { word: "agrada", ref: "ca-0379" }, { word: "la", base: "el" }]
   - id: "ca-9996"
     target: "Ella va estudiar literatura amaziga."
     pos: "phrase"
@@ -138,7 +132,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13977407 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13977407)" }
-    bases: [{ word: "L'amor", base: "amor" }, { word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }, { word: "dels", ref: "ca-0340" }, { word: "sentits", ref: "ca-0377" }]
+    bases: [{ word: "L'amor", base: "amor" }, { word: "és", ref: "ca-0149" }, { word: "la", base: "el" }, { word: "dels", ref: "ca-0340" }, { word: "sentits", ref: "ca-0377" }]
   - id: "ca-10002"
     target: "Penso que ell s'assembla d'alguna manera a un poeta."
     pos: "phrase"

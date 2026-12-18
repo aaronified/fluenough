@@ -1,0 +1,77 @@
+# Catalan situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Catalan deck, so progress, audio and notes are the card's own.
+# Draft: the choice of cards needs a Catalan reviewer. Built only from cards that exist
+# (Wiktionary sourced): phrases are the phrasebook's, words are those of the matching units.
+schema: 1
+id: "ca-situations"
+name: "Catalan situations"
+kind: situations
+language: { code: ca, iso639_3: cat, name: Catalan, script: latin, tts: ca-ES, icon: "Ca" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Catalan speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["ca-0011", "ca-0012", "ca-0013", "ca-0014", "ca-0015", "ca-0016", "ca-0017", "ca-0018", "ca-0019", "ca-0026", "ca-0027", "ca-0028", "ca-0031"]
+    words: ["ca-0001", "ca-0002"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["ca-0023"]
+    words: ["ca-0570", "ca-0543", "ca-0544", "ca-0546", "ca-0547", "ca-0548", "ca-0585"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Bus and train" }
+    phrases: ["ca-0023"]
+    words: ["ca-0562", "ca-0563", "ca-0564", "ca-0571", "ca-0572", "ca-0573", "ca-0579", "ca-0580", "ca-0584"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel and airport" }
+    phrases: ["ca-0020", "ca-0021"]
+    words: ["ca-0568", "ca-0574", "ca-0581", "ca-0582", "ca-0583", "ca-0575", "ca-0569"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["ca-0024", "ca-0023"]
+    words: ["ca-0640", "ca-0703", "ca-0704", "ca-0720", "ca-0721", "ca-0702"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["ca-0023", "ca-0017", "ca-0015"]
+    words: ["ca-0526", "ca-0527", "ca-0528", "ca-0529", "ca-0530", "ca-0531", "ca-0532", "ca-0533", "ca-0538", "ca-0539", "ca-0541", "ca-0723"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["ca-0017", "ca-0015", "ca-0016"]
+    words: ["ca-0010", "ca-0458", "ca-0459", "ca-0462", "ca-0463", "ca-0473", "ca-0475", "ca-0508", "ca-0509", "ca-0511", "ca-0512", "ca-0516", "ca-0517", "ca-0520", "ca-0521", "ca-0522", "ca-0515", "ca-0496", "ca-0497"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    phrases: ["ca-0025", "ca-0020", "ca-0030"]
+    words: ["ca-0418", "ca-0630", "ca-0631", "ca-0587", "ca-0590", "ca-0593", "ca-0603", "ca-0604", "ca-0622"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["ca-0025", "ca-0020", "ca-0021", "ca-0022"]
+    words: ["ca-0425", "ca-0426", "ca-0630", "ca-0658", "ca-0418"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Roads and traffic" }
+    words: ["ca-0547", "ca-0549", "ca-0576", "ca-0565", "ca-0585", "ca-0586", "ca-0543", "ca-0544", "ca-0546"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["ca-0030"]
+    words: ["ca-0628", "ca-0629", "ca-0416", "ca-0417", "ca-0637"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["ca-0026", "ca-0027"]
+    words: ["ca-0408", "ca-0409", "ca-0411", "ca-0412", "ca-0413", "ca-0415", "ca-0431"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money" }
+    phrases: ["ca-0023"]
+    words: ["ca-0530", "ca-0531", "ca-0539", "ca-0414"]

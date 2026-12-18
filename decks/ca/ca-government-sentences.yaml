@@ -7,12 +7,6 @@ license: "CC-BY-SA-4.0"
 source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
 tags: ["unreviewed"]
 cards:
-  - id: "ca-9620"
-    target: "És un dels candidats que es presenta per alcalde."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1532181 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1532181)" }
-    bases: [{ word: "És", ref: "ca-0149" }, { word: "dels", ref: "ca-0340" }, { word: "candidats", ref: "ca-6377" }, { word: "que", base: "que" }, { word: "es", ref: "ca-0041" }, { word: "presenta", base: "presentar" }]
   - id: "ca-9621"
     target: "He votat en contra teva."
     pos: "phrase"
@@ -36,13 +30,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3805126 by jaumeortola, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3805126)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "d'escoles", ref: "ca-0628" }, { word: "estan", ref: "ca-0150" }, { word: "tancades", ref: "ca-0170" }]
+    bases: [{ word: "La", base: "el" }, { word: "d'escoles", ref: "ca-0628" }, { word: "estan", ref: "ca-0150" }, { word: "tancades", ref: "ca-0170" }]
   - id: "ca-9625"
     target: "La llei és dura, però és la llei."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1532407 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1532407)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "dura", ref: "ca-0300" }]
+    bases: [{ word: "La", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "dura", ref: "ca-0300" }]
   - id: "ca-9626"
     target: "Hem d'obeir ordres."
     pos: "phrase"
@@ -54,13 +48,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5091764 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5091764)" }
-    bases: [{ word: "El", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "just", base: "just" }]
+    bases: [{ word: "El", base: "el" }, { word: "és", ref: "ca-0149" }, { word: "just", base: "just" }]
   - id: "ca-9628"
     target: "Ell va seguir el meu consell."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1405502 by joanvecord, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1405502)" }
-    bases: [{ word: "va", ref: "ca-0154" }, { word: "seguir", base: "seguir" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "va", ref: "ca-0154" }, { word: "seguir", base: "seguir" }, { word: "el", base: "el" }]
   - id: "ca-9630"
     target: "Ahir vam jugar un partit de beisbol."
     pos: "phrase"
@@ -72,13 +66,13 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12496233 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12496233)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "les", ref: "ca-0041" }, { word: "persones", ref: "ca-0076" }, { word: "són", ref: "ca-0149" }, { word: "dretanes", base: "dretà" }]
+    bases: [{ word: "La", base: "el" }, { word: "les", base: "el" }, { word: "persones", ref: "ca-0076" }, { word: "són", ref: "ca-0149" }, { word: "dretanes", base: "dretà" }]
   - id: "ca-9632"
     target: "La pròxima vegada guanyaré el partit."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #12499481 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12499481)" }
-    bases: [{ word: "La", ref: "ca-0041" }, { word: "pròxima", base: "pròxim" }, { word: "vegada", base: "vegada" }, { word: "guanyaré", ref: "ca-0401" }, { word: "el", ref: "ca-0041" }]
+    bases: [{ word: "La", base: "el" }, { word: "pròxima", base: "pròxim" }, { word: "vegada", base: "vegada" }, { word: "guanyaré", ref: "ca-0401" }, { word: "el", base: "el" }]
   - id: "ca-9633"
     target: "No tinc cap interès a anar al partit de beisbol."
     pos: "phrase"
@@ -91,9 +85,3 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #6452957 by diegohn, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6452957)" }
     bases: [{ word: "Espero", ref: "ca-0175" }, { word: "que", base: "que" }, { word: "triïn", base: "triar" }, { word: "bon", base: "bon" }]
-  - id: "ca-9635"
-    target: "Es van posar d'acord per triar-lo com president."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #8287482 by Deskais, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8287482)" }
-    bases: [{ word: "Es", ref: "ca-0041" }, { word: "van", ref: "ca-0154" }, { word: "d'acord", base: "d'acord" }, { word: "triar", base: "triar" }, { word: "lo", base: "lo" }]
