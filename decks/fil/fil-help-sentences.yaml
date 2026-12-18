@@ -1,0 +1,98 @@
+# Sources read: 13 Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-help-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+tags: ["unreviewed"]
+cards:
+  - id: "fil-14691"
+    target: "Bigyan mo ng karne ang pusa."
+    ipa: "biɡˈjan mo naŋ kaɾˈne ʔaŋ ˈpusaʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bigyan", ref: "fil-1252" }, { word: "mo", ref: "fil-0053" }, { word: "ng", base: "ng" }, { word: "karne", ref: "fil-0415" }, { word: "ang", base: "ang" }, { word: "pusa", ref: "fil-0686" }]
+  - id: "fil-14692"
+    target: "Bigyan mo nga ako ng resibo."
+    ipa: "biɡˈjan mo ˈŋaʔ ˈa.ko naŋ ɾeˈsibo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bigyan", ref: "fil-1252" }, { word: "mo", ref: "fil-0053" }, { word: "nga", base: "nga" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "resibo", ref: "fil-0490" }]
+  - id: "fil-14693"
+    target: "Bigyan nga ninyo ako ng resibo."
+    ipa: "biɡˈjan ˈŋaʔ ninˈjo ˈa.ko naŋ ɾeˈsibo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bigyan", ref: "fil-1252" }, { word: "nga", base: "nga" }, { word: "ninyo", ref: "fil-0070" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "resibo", ref: "fil-0490" }]
+  - id: "fil-14694"
+    target: "Bigyan po ninyo ako ng resibo."
+    ipa: "biɡˈjan ˈpoʔ ninˈjo ˈa.ko naŋ ɾeˈsibo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bigyan", ref: "fil-1252" }, { word: "po", ref: "fil-0045" }, { word: "ninyo", ref: "fil-0070" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "resibo", ref: "fil-0490" }]
+  - id: "fil-14695"
+    target: "Binigyan niya ang bawat isa ng lapis."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Binigyan", ref: "fil-1252" }, { word: "niya", ref: "fil-0054" }, { word: "ang", base: "ang" }, { word: "bawat", ref: "fil-0236" }, { word: "isa", ref: "fil-0009" }, { word: "ng", base: "ng" }, { word: "lapis", ref: "fil-0599" }]
+  - id: "fil-14696"
+    target: "Binigyan niya ako ng lapis."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Binigyan", ref: "fil-1252" }, { word: "niya", ref: "fil-0054" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "lapis", ref: "fil-0599" }]
+  - id: "fil-14697"
+    target: "Bigyan mo pa ako ng limang minuto."
+    ipa: "biɡˈjan mo pa ˈa.ko naŋ liˈmaŋ miˈnuto"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bigyan", ref: "fil-1252" }, { word: "mo", ref: "fil-0053" }, { word: "pa", ref: "fil-0197" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "limang", ref: "fil-0121" }, { word: "minuto", ref: "fil-0307" }]
+  - id: "fil-14698"
+    target: "Bigyan mo ako ng isang tasa ng kape."
+    ipa: "biɡˈjan mo ˈa.ko naŋ ˈi.saŋ ˈtasa naŋ kaˈpe"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bigyan", ref: "fil-1252" }, { word: "mo", ref: "fil-0053" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "isang", ref: "fil-0009" }, { word: "tasa", ref: "fil-0621" }, { word: "kape", ref: "fil-0438" }]
+  - id: "fil-14699"
+    target: "May isa akong hiling."
+    ipa: "maj ˈi.sa ˈa.koŋ hiˈliŋ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "isa", ref: "fil-0009" }, { word: "akong", ref: "fil-0003" }, { word: "hiling", ref: "fil-1256" }]
+  - id: "fil-14700"
+    target: "Bigyan mo ako ng isang dolyar para sa libro."
+    ipa: "biɡˈjan mo ˈa.ko naŋ ˈi.saŋ dolˈjaɾ ˈpaɾa sa libˈɾo"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bigyan", ref: "fil-1252" }, { word: "mo", ref: "fil-0053" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "isang", ref: "fil-0009" }, { word: "dolyar", ref: "fil-1101" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "libro", ref: "fil-0598" }]
+  - id: "fil-14701"
+    target: "Bigyan mo ako!"
+    ipa: "biɡˈjan mo ˈa.ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bigyan", ref: "fil-1252" }, { word: "mo", ref: "fil-0053" }, { word: "ako", ref: "fil-0003" }]
+  - id: "fil-14702"
+    target: "May hiling ako."
+    ipa: "maj hiˈliŋ ˈa.ko"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "hiling", ref: "fil-1256" }, { word: "ako", ref: "fil-0003" }]
+  - id: "fil-14703"
+    target: "Binigyan ako ng lolo ko ng regalo sa aking kaarawan."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Binigyan", ref: "fil-1252" }, { word: "ako", ref: "fil-0003" }, { word: "ng", base: "ng" }, { word: "lolo", ref: "fil-0096" }, { word: "ko", ref: "fil-0052" }, { word: "regalo", ref: "fil-0626" }, { word: "sa", base: "sa" }, { word: "aking", ref: "fil-0062" }, { word: "kaarawan", ref: "fil-0147" }]

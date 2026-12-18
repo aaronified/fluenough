@@ -1,5 +1,4 @@
 # Topics a learner of Filipino would search for: what each one is, and the decks that teach it (wiki/Plan-Deck-Kinds-And-Topics.md, D6). A topic holds no card text of its own; it names the decks that already teach it.
-# The language has no situations file on decks-live yet, so no topic names a situation sheet; add the `situations` lists when fil-situations lands.
 schema: 1
 kind: "topics"
 id: "fil-topics"
@@ -231,3 +230,9 @@ topics:
     level: "B1"
     decks: ["fil-culture-1", "fil-culture-2", "fil-culture-3", "fil-culture-4"]
     topics: ["fil-proverbs"]
+  - id: "fil-everyday-situations"
+    name: { en: "Everyday situations" }
+    summary: { en: "Key phrases and words for everyday moments, from the phrasebook and the word decks: taxis, shops, eating out, the doctor, traffic, trains, hotels, the post office, the bank, greetings, emergencies, school, work and travel." }
+    kind: "other"
+    level: "A1"
+    situations: ["greeting", "taxi", "rail", "traffic", "travel", "hotel", "shops", "eat", "doctor", "emergency", "post", "bank", "school", "work"]
