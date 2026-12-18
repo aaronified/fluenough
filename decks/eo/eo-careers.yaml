@@ -194,6 +194,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
+    examples:
+      - { target: "Li eksiĝis pro malsano.", bases: [{ word: "Li", ref: "eo-0032" }, { word: "eksiĝis", base: "eksiĝi" }, { word: "pro", ref: "eo-0316" }, { word: "malsano", base: "malsano" }], source: "Tatoeba sentence #512028 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/512028)" }
+      - { target: "Estas klare, ke li eksiĝos.", bases: [{ word: "Estas", ref: "eo-0126" }, { word: "klare", base: "klare" }, { word: "ke", ref: "eo-0172" }, { word: "li", ref: "eo-0032" }, { word: "eksiĝos", base: "eksiĝi" }], source: "Tatoeba sentence #12911103 by rul, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12911103)" }
   - id: "eo-2444"
     target: "eksigi"
     ipa: "ekˈsiɡi"
@@ -311,13 +314,6 @@ cards:
     examples:
       - { target: "Li estas ĝardenisto.", bases: [{ word: "Li", ref: "eo-0032" }, { word: "estas", ref: "eo-0126" }, { word: "ĝardenisto", base: "ĝardenisto" }], source: "Tatoeba sentence #1778578 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1778578)" }
       - { target: "Mi estis ĝardenisto.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estis", ref: "eo-0126" }, { word: "ĝardenisto", base: "ĝardenisto" }], source: "Tatoeba sentence #4893453 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4893453)" }
-  - id: "eo-2456"
-    target: "murdisto"
-    ipa: "murˈdisto"
-    pos: "noun"
-    tags: ["unreviewed"]
-    notes:
-      - { id: "n1", kind: "note" }
   - id: "eo-2457"
     target: "filozofo"
     ipa: "filoˈzofo"
@@ -356,8 +352,7 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     examples:
-      - { target: "Ŝi iĝis bestokuracisto.", bases: [{ word: "Ŝi", ref: "eo-0037" }, { word: "iĝis", ref: "eo-1549" }, { word: "bestokuracisto", base: "bestkuracisto" }], source: "Tatoeba sentence #9708278 by GrizaLeono, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9708278)" }
-      - { target: "Mi estas bestokuracisto.", bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estas", ref: "eo-0126" }, { word: "bestokuracisto", base: "bestkuracisto" }], source: "Tatoeba sentence #8401269 by danepo, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8401269)" }
+      - { target: "Tomo estas bestkuracisto.", bases: [{ word: "Tomo", base: "Tomo" }, { word: "estas", ref: "eo-0126" }, { word: "bestkuracisto", base: "bestkuracisto" }], source: "Tatoeba sentence #6291005 by PaulP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6291005)" }
   - id: "eo-2461"
     target: "ŝipestro"
     ipa: "ʃiˈpestro"
