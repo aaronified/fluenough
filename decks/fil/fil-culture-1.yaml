@@ -1,0 +1,386 @@
+# A culture deck of Filipino texts in the public domain: writers and a patriotic song. Each card has its source, its rights basis and its creator.
+# The Tagalog is quoted verbatim from the source named on the card (English Wiktionary quotations, the English Wikipedia article for Bayan Ko, or Project Gutenberg #50797); the English is the translation that source gives. No Tagalog or English here is written by the builder.
+schema: 1
+id: "fil-culture-1"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+genre: "culture"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "fil-12001"
+    target: "Pinigil ang lakad at nagtanaw-tanaw anaki'y ninita ng pagpahingahan."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-francisco-balagtas"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "at", ref: "fil-0005" }
+    source:
+      author: "Francisco Balagtas"
+      work: "Florante at Laura"
+      date: "1838"
+      edition: "Tagalog: the quotation in the English Wiktionary entry for “mita” (kaikki.org extract fetched 2026-12-18), as spelled in the 1933 edition \"Pinagdaanang buhay ni Florante at Laura sa kahariang Albania\". English: the translation Wiktionary gives for the same quotation (CC BY-SA)."
+      url: "https://en.wiktionary.org/wiki/mita"
+      basis: "public-domain"
+      author_died: 1862
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12002"
+    target: "Samantala ay naitanong ni Linares sa kura kung matatagpuan si Padre Damaso sa bagong destino niya . “Ang balita ko po ay di kalayuan dito ang bagong destino ni Padre Damaso."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-rizal"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "kung", ref: "fil-0226" }
+      - { word: "niya", ref: "fil-0054" }
+      - { word: "ko", ref: "fil-0052" }
+      - { word: "po", ref: "fil-0045" }
+      - { word: "dito", ref: "fil-0208" }
+    source:
+      author: "José Rizal"
+      work: "Noli me tangere, in the Tagalog translation by Pascual Poblete"
+      date: "1891"
+      edition: "Tagalog: the quotation in the English Wiktionary entry for “destino” (kaikki.org extract fetched 2026-12-18), as spelled in the Tagalog translation by Pascual Poblete, published 1906. English: the translation Wiktionary gives for the same quotation (CC BY-SA)."
+      url: "https://en.wiktionary.org/wiki/destino"
+      basis: "public-domain"
+      author_died: 1896
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12003"
+    target: "¡Hindî co po alám, guinoong babae, cung anó ang gágawin sa akin ng̃ Dios!—ang isinagót ni matandáng Tasio na nag-iísip-ísip."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-rizal"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "po", ref: "fil-0045" }
+      - { word: "babae", ref: "fil-0076" }
+      - { word: "akin", ref: "fil-0062" }
+      - { word: "Dios", base: "diyos" }
+      - { word: "na", ref: "fil-0196" }
+    source:
+      author: "José Rizal"
+      work: "Noli me tangere, in the Tagalog translation by Pascual Poblete, page 117"
+      date: "1891"
+      edition: "Tagalog: the quotation in the English Wiktionary entry for “hindi ko po alam” (kaikki.org extract fetched 2026-12-18), as spelled in the Tagalog translation by Pascual Poblete, published 1906. English: the translation Wiktionary gives for the same quotation (CC BY-SA)."
+      url: "https://en.wiktionary.org/wiki/hindi_ko_po_alam"
+      basis: "public-domain"
+      author_died: 1896
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12004"
+    target: "Hindi nangaglalaro ng tres-siete, ni nagtutugtugan ng piano..."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-rizal"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "Hindi", ref: "fil-0002" }
+    source:
+      author: "José Rizal"
+      work: "El Filibusterismo, chapter XXXVII, in the Tagalog translation by Patricio Mariano"
+      date: "1891"
+      edition: "Tagalog: the quotation in the English Wiktionary entry for “tres-siyete” (kaikki.org extract fetched 2026-12-18), as spelled in the Tagalog translation by Patricio Mariano. English: the translation Wiktionary gives for the same quotation (CC BY-SA)."
+      url: "https://en.wiktionary.org/wiki/tres-siyete"
+      basis: "public-domain"
+      author_died: 1896
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12005"
+    target: "Sa salitáng tagalog katutura’y ang lahát nang tumubo sa Sangkapuluáng itó; sa makatuid, bisaya man, iloko man, kapangpangan man, etc., ay tagalog din."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-emilio-jacinto"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tagalog", base: "Tagalog" }
+      - { word: "nang", ref: "fil-0225" }
+      - { word: "kapangpangan", base: "kapampangan" }
+      - { word: "din", ref: "fil-0199" }
+    source:
+      author: "Emilio Jacinto"
+      work: "Kartilya ng Katipunan"
+      date: "c. 1892"
+      edition: "Tagalog: the quotation in the English Wiktionary entry for “Iloko” (kaikki.org extract fetched 2026-12-18), as spelled in the text quoted in English Wiktionary. English: the translation Wiktionary gives for the same quotation (CC BY-SA)."
+      url: "https://en.wiktionary.org/wiki/Iloko"
+      basis: "public-domain"
+      author_died: 1899
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12006"
+    target: "Cum magsoot ang isang babaye nang barong nang̃ang̃aninag, ualang tapapecho ó panaquip sa dibdib, ay nacasusuclam tingnan..."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-modesto-de-castro"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "nang", ref: "fil-0225" }
+      - { word: "barong", ref: "fil-0669" }
+      - { word: "tapapecho", base: "tapapetso" }
+      - { word: "dibdib", ref: "fil-0543" }
+    source:
+      author: "Modesto de Castro"
+      work: "Pag susulatan nang dalauang binibini na si Urbana at ni Feliza"
+      date: "1902"
+      edition: "Tagalog: the quotation in the English Wiktionary entry for “tapapetso” (kaikki.org extract fetched 2026-12-18), as spelled in the 1902 edition published by J. Martinez. English: the translation Wiktionary gives for the same quotation (CC BY-SA)."
+      url: "https://en.wiktionary.org/wiki/tapapetso"
+      basis: "public-domain"
+      author_died: 1864
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12008"
+    target: "Isáng putók ang narinig. Sumunod ditó'y isang lagabog na tila sa tinibang pinutol na biglâ, sabáy sa isáng malumbay na ¡nakú!"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-faustino-aguilar"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "narinig", base: "marinig" }
+      - { word: "Sumunod", ref: "fil-0373" }
+      - { word: "na", ref: "fil-0196" }
+      - { word: "tila", ref: "fil-0222" }
+    source:
+      author: "Faustino Aguilar"
+      work: "Nang̃alunod sa katihan, page 572"
+      date: "1911"
+      edition: "Tagalog: the quotation in the English Wiktionary entry for “lagabog” (kaikki.org extract fetched 2026-12-18), as spelled in the 1911 text quoted in English Wiktionary. English: the translation Wiktionary gives for the same quotation (CC BY-SA)."
+      url: "https://en.wiktionary.org/wiki/lagabog"
+      basis: "public-domain"
+      author_died: 1955
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12009"
+    target: "Ang bayan kong Pilipinas, lupain ng ginto’t bulaklak."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-corazon-de-jesus"
+    notes:
+      - { id: "n1", kind: "note" }
+    source:
+      author: "José Corazón de Jesús"
+      work: "Bayan Ko, Tagalog lyrics"
+      date: "1929"
+      edition: "Tagalog: the lyrics table of the English Wikipedia article “Bayan Ko” (the 1929 Tagalog version attributed there to José Corazón de Jesús). English: the literal translation given in the same table (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Bayan_Ko"
+      basis: "public-domain"
+      author_died: 1932
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12010"
+    target: "Pag-ibig ang sa kaniyáng palad, nag-alay ng ganda’t dilág."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-corazon-de-jesus"
+    notes:
+      - { id: "n1", kind: "note" }
+    source:
+      author: "José Corazón de Jesús"
+      work: "Bayan Ko, Tagalog lyrics"
+      date: "1929"
+      edition: "Tagalog: the lyrics table of the English Wikipedia article “Bayan Ko” (the 1929 Tagalog version attributed there to José Corazón de Jesús). English: the literal translation given in the same table (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Bayan_Ko"
+      basis: "public-domain"
+      author_died: 1932
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12011"
+    target: "At sa kaniyáng yumi at ganda, dayuhan ay nahalina."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-corazon-de-jesus"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "At", ref: "fil-0005" }
+    source:
+      author: "José Corazón de Jesús"
+      work: "Bayan Ko, Tagalog lyrics"
+      date: "1929"
+      edition: "Tagalog: the lyrics table of the English Wikipedia article “Bayan Ko” (the 1929 Tagalog version attributed there to José Corazón de Jesús). English: the literal translation given in the same table (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Bayan_Ko"
+      basis: "public-domain"
+      author_died: 1932
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12012"
+    target: "Bayan ko, binihag ka, nasadlak sa dusa."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-corazon-de-jesus"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ko", ref: "fil-0052" }
+      - { word: "ka", ref: "fil-0051" }
+    source:
+      author: "José Corazón de Jesús"
+      work: "Bayan Ko, Tagalog lyrics"
+      date: "1929"
+      edition: "Tagalog: the lyrics table of the English Wikipedia article “Bayan Ko” (the 1929 Tagalog version attributed there to José Corazón de Jesús). English: the literal translation given in the same table (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Bayan_Ko"
+      basis: "public-domain"
+      author_died: 1932
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12013"
+    target: "Ibon mang may layang lumipad, kulungin mo at umiiyak!"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-corazon-de-jesus"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "Ibon", ref: "fil-0687" }
+      - { word: "may", ref: "fil-0049" }
+      - { word: "mo", ref: "fil-0053" }
+      - { word: "at", ref: "fil-0005" }
+      - { word: "umiiyak", base: "umiyak" }
+    source:
+      author: "José Corazón de Jesús"
+      work: "Bayan Ko, Tagalog lyrics"
+      date: "1929"
+      edition: "Tagalog: the lyrics table of the English Wikipedia article “Bayan Ko” (the 1929 Tagalog version attributed there to José Corazón de Jesús). English: the literal translation given in the same table (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Bayan_Ko"
+      basis: "public-domain"
+      author_died: 1932
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12014"
+    target: "Bayan pa kayáng sakdal-dilag, ang ‘di magnasang makaalpas?"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-corazon-de-jesus"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "pa", ref: "fil-0197" }
+    source:
+      author: "José Corazón de Jesús"
+      work: "Bayan Ko, Tagalog lyrics"
+      date: "1929"
+      edition: "Tagalog: the lyrics table of the English Wikipedia article “Bayan Ko” (the 1929 Tagalog version attributed there to José Corazón de Jesús). English: the literal translation given in the same table (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Bayan_Ko"
+      basis: "public-domain"
+      author_died: 1932
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12015"
+    target: "Pilipinas kong minumutya, pugad ng luhá ko’t dalita,"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-corazon-de-jesus"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "pugad", base: "pugad" }
+    source:
+      author: "José Corazón de Jesús"
+      work: "Bayan Ko, Tagalog lyrics"
+      date: "1929"
+      edition: "Tagalog: the lyrics table of the English Wikipedia article “Bayan Ko” (the 1929 Tagalog version attributed there to José Corazón de Jesús). English: the literal translation given in the same table (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Bayan_Ko"
+      basis: "public-domain"
+      author_died: 1932
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12016"
+    target: "aking adhika: makita kang sakdal laya!"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-jose-corazon-de-jesus"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "makita", ref: "fil-0164" }
+    source:
+      author: "José Corazón de Jesús"
+      work: "Bayan Ko, Tagalog lyrics"
+      date: "1929"
+      edition: "Tagalog: the lyrics table of the English Wikipedia article “Bayan Ko” (the 1929 Tagalog version attributed there to José Corazón de Jesús). English: the literal translation given in the same table (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Bayan_Ko"
+      basis: "public-domain"
+      author_died: 1932
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12017"
+    target: "Sa akala ko y patay ang tao ng iyan."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    creator: "fil-leonard-bloomfield"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ko", ref: "fil-0052" }
+      - { word: "tao", ref: "fil-0074" }
+      - { word: "iyan", ref: "fil-0060" }
+    source:
+      author: "Leonard Bloomfield"
+      work: "Tagalog Texts with Grammatical Analysis, text 3: “A good friday”"
+      date: "1917"
+      edition: "Tagalog: the phonetic transcription in Part I of the book, with its stress and length marks (accents and the grave mark) removed. English: Bloomfield’s own translation, printed with it (University of Illinois Studies in Language and Literature, vol. 3, nos. 2–4)."
+      url: "https://www.gutenberg.org/ebooks/50797"
+      basis: "public-domain"
+      author_died: 1949
+      jurisdiction: "US"
+      rights_checked: "2026-12-18"
+  - id: "fil-12072"
+    target: "Kung ayaw kang magpautang Uubusin ka ng langgam."
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    notes:
+      - { id: "n1", kind: "note" }
+    source:
+      author: "anonymous"
+      work: "Sitsiritsit, Filipino folk song"
+      collection: "en.wikipedia.org: Sitsiritsit"
+      date: "2026"
+      edition: "Tagalog: the verse translation table of the English Wikipedia article “Sitsiritsit” (fetched 2026-12-18), two lines of a verse joined with a space. English: the translation given in the same table for the same two lines (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Sitsiritsit"
+      basis: "oral-tradition"
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"
+  - id: "fil-12073"
+    target: "Mama, mama namamangka Pasakayin yaring bata"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    notes:
+      - { id: "n1", kind: "note" }
+    source:
+      author: "anonymous"
+      work: "Sitsiritsit, Filipino folk song"
+      collection: "en.wikipedia.org: Sitsiritsit"
+      date: "2026"
+      edition: "Tagalog: the verse translation table of the English Wikipedia article “Sitsiritsit” (fetched 2026-12-18), two lines of a verse joined with a space. English: the translation given in the same table for the same two lines (CC BY-SA)."
+      url: "https://en.wikipedia.org/wiki/Sitsiritsit"
+      basis: "oral-tradition"
+      jurisdiction: "PH"
+      rights_checked: "2026-12-18"

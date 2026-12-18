@@ -46,7 +46,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "po", ref: "fil-0045" }, { word: "ninyong", ref: "fil-0070" }, { word: "magbayad", ref: "fil-0360" }, { word: "nang", ref: "fil-0225" }, { word: "maaga", ref: "fil-1573" }]
+    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "po", ref: "fil-0045" }, { word: "ninyong", ref: "fil-0070" }, { word: "magbayad", ref: "fil-0360" }, { word: "nang", base: "nang" }, { word: "maaga", ref: "fil-1573" }]
   - id: "fil-11245"
     target: "May dahon po sa buhok ninyo."
     ipa: "maj ˈdahon ˈpoʔ sa buˈhok ninˈjo"
@@ -107,7 +107,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Subukan", ref: "fil-1882" }, { word: "mo", ref: "fil-0053" }, { word: "lang", ref: "fil-0198" }, { word: "na", ref: "fil-0196" }, { word: "huwag", ref: "fil-2977" }]
+    bases: [{ word: "Subukan", ref: "fil-1882" }, { word: "mo", ref: "fil-0053" }, { word: "lang", ref: "fil-0198" }, { word: "na", base: "na" }, { word: "huwag", ref: "fil-2977" }]
   - id: "fil-11253"
     target: "Subukan lang ninyo na huwag subukan."
     ipa: "suˈbukan ˈlaŋ ninˈjo na huˈwaɡ suˈbukan"
@@ -115,7 +115,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Subukan", ref: "fil-1882" }, { word: "lang", ref: "fil-0198" }, { word: "ninyo", ref: "fil-0070" }, { word: "na", ref: "fil-0196" }, { word: "huwag", ref: "fil-2977" }]
+    bases: [{ word: "Subukan", ref: "fil-1882" }, { word: "lang", ref: "fil-0198" }, { word: "ninyo", ref: "fil-0070" }, { word: "na", base: "na" }, { word: "huwag", ref: "fil-2977" }]
   - id: "fil-11254"
     target: "Naniniwala po ba kayong may buwan?"
     ipa: "naˌniniˈwalaʔ ˈpoʔ ba kaˈjoŋ maj buˈwan"
@@ -140,14 +140,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Gusto", ref: "fil-1876" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "ninyo", ref: "fil-0070" }, { word: "ng", base: "ng" }, { word: "mais", ref: "fil-0470" }]
-  - id: "fil-11257"
-    target: "Marami po akong kinain na mais."
-    ipa: "maˈɾami ˈpoʔ ˈa.koŋ kiˈnaʔin na maˈʔis"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Marami", ref: "fil-0230" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "kinain", ref: "fil-0411" }, { word: "na", ref: "fil-0196" }, { word: "mais", ref: "fil-0470" }]
   - id: "fil-11258"
     target: "Kalbo po ba ang tatay ninyo?"
     ipa: "kalˈbo ˈpoʔ ba ʔaŋ ˈtataj ninˈjo"
@@ -170,23 +162,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "dagdag", ref: "fil-1712" }, { word: "na", ref: "fil-0196" }, { word: "singil", ref: "fil-2286" }]
-  - id: "fil-11261"
-    target: "Sigurado ka ba? Bakit naman hindi?"
-    ipa: "siɡuˈɾado ka ba ˈbakit naˈman hin.ˈdi"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Sigurado", ref: "fil-2179" }, { word: "ka", ref: "fil-0051" }, { word: "ba", ref: "fil-0044" }, { word: "Bakit", ref: "fil-0036" }, { word: "naman", base: "naman" }, { word: "hindi", ref: "fil-0002" }]
-  - id: "fil-11262"
-    target: "Sigurado ba kayo? Bakit naman hindi?"
-    ipa: "siɡuˈɾado ba kaˈjo ˈbakit naˈman hin.ˈdi"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Sigurado", ref: "fil-2179" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "Bakit", ref: "fil-0036" }, { word: "naman", base: "naman" }, { word: "hindi", ref: "fil-0002" }]
+    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "dagdag", ref: "fil-1712" }, { word: "na", base: "na" }, { word: "singil", ref: "fil-2286" }]
   - id: "fil-11263"
     target: "Sasama po ba kayo sa amin?"
     ipa: "saˈsama ˈpoʔ ba kaˈjo sa ˈʔamin"
@@ -226,7 +202,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", ref: "fil-0196" }, { word: "katibayan", ref: "fil-2938" }]
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", base: "na" }, { word: "katibayan", ref: "fil-2938" }]
   - id: "fil-11268"
     target: "Wala po akong sapat na pruweba."
     ipa: "waˈlaʔ ˈpoʔ ˈa.koŋ saˈpat na pɾuˈweba"
@@ -234,7 +210,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", ref: "fil-0196" }, { word: "pruweba", ref: "fil-2972" }]
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", base: "na" }, { word: "pruweba", ref: "fil-2972" }]
   - id: "fil-11269"
     target: "Sumisipsip po ng likido ang espongha."
     pos: "phrase"

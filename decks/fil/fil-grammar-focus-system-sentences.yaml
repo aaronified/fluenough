@@ -15,7 +15,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "oras", ref: "fil-0306" }, { word: "na", ref: "fil-0196" }, { word: "sulatan", ref: "fil-1311" }, { word: "siya", ref: "fil-0050" }]
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "akong", ref: "fil-0003" }, { word: "oras", ref: "fil-0306" }, { word: "na", base: "na" }, { word: "sulatan", ref: "fil-1311" }, { word: "siya", ref: "fil-0050" }]
   - id: "fil-11121"
     target: "Ilan pa ang kailangan kong bilangin?"
     ipa: "ʔiˈlan pa ʔaŋ kaʔiˈlaŋan koŋ biˈlaŋin"
@@ -112,14 +112,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "mong", ref: "fil-0053" }, { word: "tawanan", ref: "fil-0182" }, { word: "ang", base: "ang" }, { word: "kabiguan", ref: "fil-2716" }, { word: "ka", ref: "fil-0051" }]
-  - id: "fil-11134"
-    target: "Huwag ninyong tawanan ang kabiguan ka."
-    ipa: "huˈwaɡ ninˈjoŋ taˈwanan ʔaŋ kaˌbiˈɡuʔan ka"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "ninyong", ref: "fil-0070" }, { word: "tawanan", ref: "fil-0182" }, { word: "ang", base: "ang" }, { word: "kabiguan", ref: "fil-2716" }, { word: "ka", ref: "fil-0051" }]
   - id: "fil-11135"
     target: "Sinisipsip ng tuyong buhangin ang tubig."
     pos: "phrase"
@@ -150,14 +142,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "puwedeng", ref: "fil-2174" }, { word: "kainin", ref: "fil-0150" }, { word: "ang", base: "ang" }, { word: "isdang", ref: "fil-0417" }, { word: "ito", ref: "fil-0059" }]
-  - id: "fil-11139"
-    target: "Malambot at kinakain po ang balat."
-    ipa: "malamˈbot at kinaˈkaʔin ˈpoʔ ʔaŋ baˈlat"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Malambot", ref: "fil-0294" }, { word: "at", ref: "fil-0005" }, { word: "kinakain", ref: "fil-0411" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "balat", ref: "fil-0548" }]
   - id: "fil-11140"
     target: "Hindi po ba ninyo ako nakikita?"
     pos: "phrase"
@@ -172,13 +156,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Nakikita", ref: "fil-0164" }, { word: "mo", ref: "fil-0053" }, { word: "na", ref: "fil-0196" }, { word: "siya", ref: "fil-0050" }, { word: "dapat", ref: "fil-1878" }, { word: "ngayon", ref: "fil-0229" }]
-  - id: "fil-11142"
-    target: "Baka matulungan ko po kayo bukas."
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Baka", ref: "fil-0453" }, { word: "matulungan", ref: "fil-0173" }, { word: "ko", ref: "fil-0052" }, { word: "po", ref: "fil-0045" }, { word: "kayo", ref: "fil-0056" }, { word: "bukas", ref: "fil-0194" }]
   - id: "fil-11143"
     target: "Puwedeng kainin ang sitaw nang hilaw."
     ipa: "puˈwedeŋ kaˈʔinin ʔaŋ ˈsitaw naŋ hiˈlaw"
@@ -186,7 +163,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Puwedeng", ref: "fil-2174" }, { word: "kainin", ref: "fil-0150" }, { word: "ang", base: "ang" }, { word: "sitaw", ref: "fil-0457" }, { word: "nang", ref: "fil-0225" }, { word: "hilaw", ref: "fil-1211" }]
+    bases: [{ word: "Puwedeng", ref: "fil-2174" }, { word: "kainin", ref: "fil-0150" }, { word: "ang", base: "ang" }, { word: "sitaw", ref: "fil-0457" }, { word: "nang", base: "nang" }, { word: "hilaw", ref: "fil-1211" }]
   - id: "fil-11144"
     target: "Binabantayan ng mga aso ang teritoryo."
     pos: "phrase"
@@ -208,14 +185,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Gusto", ref: "fil-1876" }, { word: "ko", ref: "fil-0052" }, { word: "pong", ref: "fil-0045" }, { word: "sisirin", ref: "fil-1318" }, { word: "ang", base: "ang" }, { word: "ilog", ref: "fil-0576" }]
-  - id: "fil-11147"
-    target: "Hindi kinakain ang mga kabuteng ito."
-    ipa: "hin.ˈdi kinaˈkaʔin ʔaŋ maˈŋa kabuˈteŋ ʔiˈto"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "kinakain", ref: "fil-0411" }, { word: "ang", base: "ang" }, { word: "mga", ref: "fil-0073" }, { word: "kabuteng", ref: "fil-1636" }, { word: "ito", ref: "fil-0059" }]
   - id: "fil-11148"
     target: "Iniipon ko ang mga resibo ko."
     pos: "phrase"
@@ -230,14 +199,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Puwede", ref: "fil-2174" }, { word: "ko", ref: "fil-0052" }, { word: "bang", ref: "fil-0044" }, { word: "sindihan", ref: "fil-1369" }, { word: "ang", base: "ang" }, { word: "ilaw", ref: "fil-0623" }]
-  - id: "fil-11150"
-    target: "Ano ang kinakain ng mga palaka?"
-    ipa: "ʔaˈno ʔaŋ kinaˈkaʔin naŋ maˈŋa palaˈkaʔ"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Ano", ref: "fil-0032" }, { word: "ang", base: "ang" }, { word: "kinakain", ref: "fil-0411" }, { word: "ng", base: "ng" }, { word: "mga", ref: "fil-0073" }, { word: "palaka", ref: "fil-0693" }]
   - id: "fil-11151"
     target: "Anong sinusubukan mong itago sa akin?"
     pos: "phrase"
@@ -245,14 +206,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Anong", ref: "fil-0032" }, { word: "sinusubukan", ref: "fil-1882" }, { word: "mong", ref: "fil-0053" }, { word: "itago", ref: "fil-2915" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }]
-  - id: "fil-11152"
-    target: "Wala siyang kinakain kundi prutas."
-    ipa: "waˈlaʔ siˈjaŋ kinaˈkaʔin kunˈdiʔ ˈpɾutas"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "siyang", ref: "fil-0050" }, { word: "kinakain", ref: "fil-0411" }, { word: "kundi", base: "kundi" }, { word: "prutas", ref: "fil-0419" }]
   - id: "fil-11153"
     target: "Nakikita ko sa mata mo."
     pos: "phrase"
@@ -260,14 +213,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Nakikita", ref: "fil-0164" }, { word: "ko", ref: "fil-0052" }, { word: "sa", base: "sa" }, { word: "mata", ref: "fil-0532" }, { word: "mo", ref: "fil-0053" }]
-  - id: "fil-11154"
-    target: "Kinakain nila itong mga bagay."
-    ipa: "kinaˈkaʔin niˈla ʔiˈtoŋ maˈŋa ˈbaɡaj"
-    pos: "phrase"
-    tags: ["grammar"]
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Kinakain", ref: "fil-0411" }, { word: "nila", ref: "fil-0071" }, { word: "itong", ref: "fil-0059" }, { word: "mga", ref: "fil-0073" }, { word: "bagay", ref: "fil-0642" }]
   - id: "fil-11155"
     target: "Ginagamit pa ang lumang orasan."
     pos: "phrase"
@@ -282,7 +227,7 @@ cards:
     tags: ["grammar"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "mong", ref: "fil-0053" }, { word: "kainin", ref: "fil-0150" }, { word: "ang", base: "ang" }, { word: "dilaw", ref: "fil-0676" }, { word: "na", ref: "fil-0196" }, { word: "niyebe", ref: "fil-1012" }]
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "mong", ref: "fil-0053" }, { word: "kainin", ref: "fil-0150" }, { word: "ang", base: "ang" }, { word: "dilaw", ref: "fil-0676" }, { word: "na", base: "na" }, { word: "niyebe", ref: "fil-1012" }]
   - id: "fil-11157"
     target: "Puwede ko bang hiramin ang bisikleta mo?"
     ipa: "puˈwede ko baŋ hiɾaˈmin ʔaŋ bisikˈleta mo"

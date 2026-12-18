@@ -12,7 +12,7 @@
 # deck is written (#959).
 #
 # Unit 1 is written: the phrasebook and the first words (10 words), and so are
-# 25 word units up to the A1 mark (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
+# 25 word units up to the A1 mark and 20 word units up to the A2 mark (Wiktionary only). Every other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
@@ -24,7 +24,7 @@ schema: 1
 kind: "path"
 id: "ms-path"
 language: "ms"
-description: "Malay: the planned path to B1. Written so far: the phrasebook, the first words and 25 word units that Wiktionary could fill."
+description: "Malay: the planned path to B1. Written so far: the phrasebook, the first words and 45 word units that Wiktionary could fill."
 genders: []
 alphabet: []
 units:
@@ -201,22 +201,26 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Malay on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "ms-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["ms-daily-life", "*"]
+    words: 13
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Malay on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Malay on the theme a day" } }
-  - planned: { id: "ms-weather", theme: "weather", words: 46 }
+  - decks: ["ms-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Malay on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Malay on the theme weather" } }
-  - planned: { id: "ms-calendar", theme: "calendar", words: 15 }
+  - decks: ["ms-calendar", "*"]
+    words: 22
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Malay on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Malay on the theme calendar" } }
-  - planned: { id: "ms-festivals", theme: "festivals", words: 41 }
+  - decks: ["ms-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Malay on the theme festivals" } }
     reading_passages:
@@ -226,17 +230,20 @@ units:
       - { id: "grammar-time-markers-heard", text: { "en": "A short spoken passage in Malay showing time markers" } }
     reading_passages:
       - { id: "grammar-time-markers-text", text: { "en": "A short written text in Malay showing time markers" } }
-  - planned: { id: "ms-shopping", theme: "shopping", words: 57 }
+  - decks: ["ms-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Malay on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Malay on the theme shopping" } }
-  - planned: { id: "ms-illness", theme: "illness", words: 51 }
+  - decks: ["ms-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Malay on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Malay on the theme illness" } }
-  - planned: { id: "ms-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["ms-eating-out", "*"]
+    words: 10
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Malay on the theme eating out" } }
     reading_passages:
@@ -246,17 +253,20 @@ units:
       - { id: "grammar-affixes-heard", text: { "en": "A short spoken passage in Malay showing affixes" } }
     reading_passages:
       - { id: "grammar-affixes-text", text: { "en": "A short written text in Malay showing affixes" } }
-  - planned: { id: "ms-cooking", theme: "cooking", words: 51 }
+  - decks: ["ms-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Malay on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Malay on the theme cooking" } }
-  - planned: { id: "ms-help", theme: "help", words: 6 }
+  - decks: ["ms-help", "*"]
+    words: 18
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Malay on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Malay on the theme help" } }
-  - planned: { id: "ms-school", theme: "school", words: 57 }
+  - decks: ["ms-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Malay on the theme school" } }
     reading_passages:
@@ -266,22 +276,26 @@ units:
       - { id: "grammar-reduplication-heard", text: { "en": "A short spoken passage in Malay showing reduplication" } }
     reading_passages:
       - { id: "grammar-reduplication-text", text: { "en": "A short written text in Malay showing reduplication" } }
-  - planned: { id: "ms-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["ms-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Malay on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Malay on the theme hobbies" } }
-  - planned: { id: "ms-chores", theme: "chores", words: 46 }
+  - decks: ["ms-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Malay on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Malay on the theme chores" } }
-  - planned: { id: "ms-appearance", theme: "appearance", words: 56 }
+  - decks: ["ms-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Malay on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Malay on the theme appearance" } }
-  - planned: { id: "ms-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["ms-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Malay on the theme more daily actions" } }
     reading_passages:
@@ -291,17 +305,20 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Malay showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Malay showing imperative" } }
-  - planned: { id: "ms-phone", theme: "phone", words: 46 }
+  - decks: ["ms-phone", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Malay on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Malay on the theme phone" } }
-  - planned: { id: "ms-journey", theme: "journey", words: 62 }
+  - decks: ["ms-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Malay on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Malay on the theme journey" } }
-  - planned: { id: "ms-nature", theme: "nature", words: 56 }
+  - decks: ["ms-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Malay on the theme nature" } }
     reading_passages:
@@ -311,17 +328,20 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Malay showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Malay showing comparison" } }
-  - planned: { id: "ms-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["ms-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Malay on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Malay on the theme describing a room" } }
-  - planned: { id: "ms-workplace", theme: "workplace", words: 51 }
+  - decks: ["ms-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Malay on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Malay on the theme workplace" } }
-  - planned: { id: "ms-geography", theme: "geography", words: 51 }
+  - decks: ["ms-geography", "*"]
+    words: 83
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Malay on the theme geography" } }
     reading_passages:
