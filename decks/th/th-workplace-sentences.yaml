@@ -1,0 +1,157 @@
+schema: 1
+id: "th-workplace-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9495"
+    target: "เราต้องการแผน"
+    reading: "rao dtɔ̂ng-gaan pɛ̌ɛn"
+    ipa: "raw˧ tɔŋ˥˩.kaːn˧ pʰɛːn˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เรา", "ต้องการ", "แผน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8717313" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "แผน", "ref": "th-7069" }
+  - id: "th-9496"
+    target: "คุณทำงานหนักไหม"
+    reading: "khun tam-ngaan-nàk mǎi"
+    ipa: "kʰun˧ tʰam˧.ŋaːn˧.nak̚˨˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ทำงานหนัก", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10725548" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ทำงานหนัก", "ref": "th-5751" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9497"
+    target: "หน้าที่ของคุณคืออะไร"
+    reading: "nâa-tîi kɔ̌ɔng khun kʉʉ à-rai"
+    ipa: "naː˥˩.tʰiː˥˩ kʰɔːŋ˩˩˦ kʰun˧ kʰɯː˧ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["หน้าที่", "ของ", "คุณ", "คือ", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10597737" }
+    bases:
+      - { "word": "หน้าที่", "ref": "th-5749" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-9498"
+    target: "ทอมทำงานหนักมาก"
+    reading: "tɔm tam-ngaan-nàk mâak"
+    ipa: "tʰɔm˧ tʰam˧.ŋaːn˧.nak̚˨˩ maːk̚˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "ทำงานหนัก", "มาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10486346" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "ทำงานหนัก", "ref": "th-5751" }
+      - { "word": "มาก", "ref": "th-0213" }
+  - id: "th-9499"
+    target: "มันไม่ใช่ธุระของคุณ"
+    reading: "man mâi-châi tú-rá kɔ̌ɔng khun"
+    ipa: "man˧ maj˥˩.tɕʰaj˥˩ tʰu˦˥.raʔ˦˥ kʰɔːŋ˩˩˦ kʰun˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มัน", "ไม่ใช่", "ธุระ", "ของ", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878521" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "ไม่ใช่", "base": "ไม่ใช่", "reading": "mâi-châi" }
+      - { "word": "ธุระ", "ref": "th-5758" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-9500"
+    target: "รายงานหลายฉบับหายไป"
+    reading: "raai-ngaan lǎai chà-bàp hǎai-bpai"
+    ipa: "raːj˧.ŋaːn˧ laːj˩˩˦ tɕʰa˨˩.bap̚˨˩ haːj˩˩˦.paj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["รายงาน", "หลาย", "ฉบับ", "หายไป"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10662327" }
+    bases:
+      - { "word": "รายงาน", "ref": "th-5747" }
+      - { "word": "หลาย", "ref": "th-0259" }
+      - { "word": "ฉบับ", "base": "ฉบับ", "reading": "chà-bàp" }
+      - { "word": "หายไป", "ref": "th-5471" }
+  - id: "th-9501"
+    target: "เราต้องวางแผนสำหรับอนาคต"
+    reading: "rao dtɔ̂ng waang-pɛ̌ɛn sǎm-ràp à-naa-kót"
+    ipa: "raw˧ tɔŋ˥˩ waːŋ˧.pʰɛːn˩˩˦ sam˩˩˦.rap̚˨˩ ʔa˨˩.naː˧.kʰot̚˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เรา", "ต้อง", "วางแผน", "สำหรับ", "อนาคต"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10144222" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "วางแผน", "ref": "th-5755" }
+      - { "word": "สำหรับ", "base": "สำหรับ", "reading": "sǎm-ràp" }
+      - { "word": "อนาคต", "ref": "th-5056" }
+  - id: "th-9502"
+    target: "ผมไม่สามารถอนุมัติแผนของคุณ"
+    reading: "pǒm mâi sǎa-mâat à-nú-mát pɛ̌ɛn kɔ̌ɔng khun"
+    ipa: "pʰom˩˩˦ maj˥˩ saː˩˩˦.maːt̚˥˩ ʔa˨˩.nu˦˥.mat̚˦˥ pʰɛːn˩˩˦ kʰɔːŋ˩˩˦ kʰun˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "ไม่", "สามารถ", "อนุมัติ", "แผน", "ของ", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10504803" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "สามารถ", "ref": "th-0509" }
+      - { "word": "อนุมัติ", "base": "อนุมัติ", "reading": "à-nú-mát" }
+      - { "word": "แผน", "ref": "th-7069" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-9503"
+    target: "กรุณาส่งเอกสารนี้ก่อนสิ้นเดือน"
+    reading: "karunaa sòng èek-gà-sǎan níi gɔ̀ɔn sîn dʉʉan"
+    ipa: "kaː˧ ruː˧ naː˧ soŋ˨˩ ʔeːk̚˨˩.ka˨˩.saːn˩˩˦ niː˦˥ kɔːn˨˩ sin˥˩ dɯa̯n˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["กรุณา", "ส่ง", "เอกสาร", "นี้", "ก่อน", "สิ้น", "เดือน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/936742" }
+    bases:
+      - { "word": "กรุณา", "base": "กรุณา", "reading": "karunaa" }
+      - { "word": "ส่ง", "ref": "th-0474" }
+      - { "word": "เอกสาร", "ref": "th-5750" }
+      - { "word": "นี้", "ref": "th-0056" }
+      - { "word": "ก่อน", "base": "ก่อน", "reading": "gɔ̀ɔn" }
+      - { "word": "สิ้น", "base": "สิ้น", "reading": "sîn" }
+      - { "word": "เดือน", "ref": "th-0400" }
+  - id: "th-9504"
+    target: "คุณมีแผนสำหรับคืนนี้ไหม"
+    reading: "khun mii pɛ̌ɛn sǎm-ràp kʉʉn-níi mǎi"
+    ipa: "kʰun˧ miː˧ pʰɛːn˩˩˦ sam˩˩˦.rap̚˨˩ kʰɯːn˧.niː˦˥ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "มี", "แผน", "สำหรับ", "คืนนี้", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11127298" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "แผน", "ref": "th-7069" }
+      - { "word": "สำหรับ", "base": "สำหรับ", "reading": "sǎm-ràp" }
+      - { "word": "คืนนี้", "base": "คืนนี้", "reading": "kʉʉn-níi" }
+      - { "word": "ไหม", "ref": "th-0039" }

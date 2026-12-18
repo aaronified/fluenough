@@ -1,0 +1,146 @@
+schema: 1
+id: "th-questions-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9397"
+    target: "คุณอายุเท่าไร"
+    reading: "khun aa-yú tâo-rai"
+    ipa: "kʰun˧ ʔaː˧.juʔ˦˥ tʰaw˥˩.raj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "อายุ", "เท่าไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/13117248" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "อายุ", "ref": "th-0136" }
+      - { "word": "เท่าไร", "ref": "th-0037" }
+  - id: "th-9398"
+    target: "คุณจะให้อะไรผม"
+    reading: "khun jà hâi à-rai pǒm"
+    ipa: "kʰun˧ tɕaʔ˨˩ haj˥˩ ʔa˨˩.raj˧ pʰom˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "จะ", "ให้", "อะไร", "ผม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10365778" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ให้", "base": "ให้", "reading": "hâi" }
+      - { "word": "อะไร", "ref": "th-0031" }
+      - { "word": "ผม", "ref": "th-0043" }
+  - id: "th-9399"
+    target: "คุณจะขอโทษทำไม?"
+    reading: "khun jà khǒo thôot tam-mai"
+    ipa: "kʰun˧ tɕaʔ˨˩ kʰɔː˩˩˦ tʰoːt˥˩ tʰam˧.maj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "จะ", "ขอโทษ", "ทำไม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669360" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ขอโทษ", "base": "ขอโทษ", "reading": "khǒo thôot" }
+      - { "word": "ทำไม", "ref": "th-0035" }
+  - id: "th-9400"
+    target: "อย่างนี้นับไหม?"
+    reading: "yàang níi náp mǎi"
+    ipa: "jaːŋ˨˩.niː˦˥ nap̚˦˥ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["อย่างนี้", "นับ", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8670331" }
+    bases:
+      - { "word": "อย่างนี้", "ref": "th-0042" }
+      - { "word": "นับ", "ref": "th-6818" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9401"
+    target: "คุณทำงานที่ไหน?"
+    reading: "khun tam-ngaan tîi-nǎi"
+    ipa: "kʰun˧ tʰam˧.ŋaːn˧ tʰiː˥˩.naj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ทำงาน", "ที่ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8722703" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ทำงาน", "ref": "th-0512" }
+      - { "word": "ที่ไหน", "ref": "th-0033" }
+  - id: "th-9402"
+    target: "ทำไมต้องเป็นฉัน?"
+    reading: "tam-mai dtɔ̂ng bpen chǎn"
+    ipa: "tʰam˧.maj˧ tɔŋ˥˩ pen˧ tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทำไม", "ต้อง", "เป็น", "ฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7784270" }
+    bases:
+      - { "word": "ทำไม", "ref": "th-0035" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+  - id: "th-9403"
+    target: "ทำไมคุณมาไม่ได้?"
+    reading: "tam-mai khun maa mâi-dâi"
+    ipa: "tʰam˧.maj˧ kʰun˧ maː˧ maj˥˩.daj˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทำไม", "คุณ", "มา", "ไม่ได้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878677" }
+    bases:
+      - { "word": "ทำไม", "ref": "th-0035" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "มา", "base": "มา", "reading": "maa" }
+      - { "word": "ไม่ได้", "ref": "th-5458" }
+  - id: "th-9404"
+    target: "คุณแต่งงานเมื่อไร?"
+    reading: "khun dtɛ̀ng-ngaan mʉ̂ʉa-rai"
+    ipa: "kʰun˧ tɛŋ˨˩.ŋaːn˧ mɯa̯˥˩.raj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "แต่งงาน", "เมื่อไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8850942" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "แต่งงาน", "ref": "th-0156" }
+      - { "word": "เมื่อไร", "ref": "th-0034" }
+  - id: "th-9405"
+    target: "คุณเป็นอย่างไรในโรงเรียน?"
+    reading: "khun bpen yàang-rai nai roong-riian"
+    ipa: "kʰun˧ pen˧ jaːŋ˨˩.raj˧ naj˧ roːŋ˧.ria̯n˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "เป็น", "อย่างไร", "ใน", "โรงเรียน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7879094" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "อย่างไร", "ref": "th-0036" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "โรงเรียน", "ref": "th-0767" }
+  - id: "th-9406"
+    target: "ใครจะชนะ?"
+    reading: "krai jà chá-ná"
+    ipa: "kʰraj˧ tɕaʔ˨˩ tɕʰa˦˥.naʔ˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ใคร", "จะ", "ชนะ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8717334" }
+    bases:
+      - { "word": "ใคร", "ref": "th-0032" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ชนะ", "base": "ชนะ", "reading": "chá-ná" }
