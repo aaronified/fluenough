@@ -1,0 +1,94 @@
+# Sources read: 12 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-home-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #3304586, #14109368, #13896227, #13841703, #13980667, #13666068, #4605235, #4653199, #13173367, #13896390, #12572708, #13858672; English sentence ids #2389577, #14109118, #13895419, #13841316, #13971607, #13665422, #2276125, #4652198, #872958, #13895412, #2136, #9192483; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8271"
+    target: "Tôi đã mở cửa sổ."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ məː˧˩ kɨə˧˩ so˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "mở", ref: "vi-0196" }, { word: "cửa", base: "cửa" }, { word: "sổ", base: "sổ" }]
+  - id: "vi-8272"
+    target: "Tôi cần một cái màn."
+    ipa: "toi˧˧ kən˨˩ mot˨˩ kaːj˧˦ maːn˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cần", ref: "vi-0170" }, { word: "một", ref: "vi-0009" }, { word: "cái", ref: "vi-0931" }, { word: "màn", ref: "vi-1023" }]
+  - id: "vi-8273"
+    target: "Có tám cái cửa sổ."
+    ipa: "kɔ˧˦ taːm˧˦ kaːj˧˦ kɨə˧˩ so˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", base: "có" }, { word: "tám", ref: "vi-0129" }, { word: "cái", ref: "vi-0931" }, { word: "cửa", base: "cửa" }, { word: "sổ", base: "sổ" }]
+  - id: "vi-8274"
+    target: "Tôi cần thay giường mới."
+    ipa: "toi˧˧ kən˨˩ tʰaj˧˧ zɨəŋ˨˩ məːj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cần", ref: "vi-0170" }, { word: "thay", ref: "vi-0532" }, { word: "giường", ref: "vi-1019" }, { word: "mới", base: "mới" }]
+  - id: "vi-8275"
+    target: "Cô gái đã mở cửa."
+    ipa: "ko˧˧ ɣaːj˧˦ ʔɗaː˦ˀ˥ məː˧˩ kɨə˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cô", base: "cô" }, { word: "gái", base: "gái" }, { word: "đã", ref: "vi-0218" }, { word: "mở", ref: "vi-0196" }, { word: "cửa", ref: "vi-1011" }]
+  - id: "vi-8276"
+    target: "Sao bạn không mở rèm?"
+    ipa: "saːw˧˧ ɓan˨˩ xəwŋ˧˧ məː˧˩ zɛm˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sao", ref: "vi-0036" }, { word: "bạn", ref: "vi-0004" }, { word: "không", ref: "vi-0002" }, { word: "mở", ref: "vi-0196" }, { word: "rèm", ref: "vi-1025" }]
+  - id: "vi-8277"
+    target: "Tôi không cần giường."
+    ipa: "toi˧˧ xəwŋ˧˧ kən˨˩ zɨəŋ˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "cần", ref: "vi-0170" }, { word: "giường", ref: "vi-1019" }]
+  - id: "vi-8278"
+    target: "Tôi sẽ mở cửa."
+    ipa: "toi˧˧ sɛ˦ˀ˥ məː˧˩ kɨə˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "mở", ref: "vi-0196" }, { word: "cửa", ref: "vi-1011" }]
+  - id: "vi-8279"
+    target: "Đừng mở cửa sổ!"
+    ipa: "ʔɗɨŋ˨˩ məː˧˩ kɨə˧˩ so˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "mở", ref: "vi-0196" }, { word: "cửa", base: "cửa" }, { word: "sổ", base: "sổ" }]
+  - id: "vi-8280"
+    target: "Nó chỉ có một phòng tắm."
+    ipa: "nɔ˧˦ t͡ɕi˧˩ kɔ˧˦ mot˨˩ fawŋ͡m˨˩ tam˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "chỉ", ref: "vi-0246" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "phòng", base: "phòng" }, { word: "tắm", base: "tắm" }]
+  - id: "vi-8281"
+    target: "Phòng tắm ở đâu"
+    ipa: "fawŋ͡m˨˩ tam˧˦ ʔəː˧˩ ʔɗəw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Phòng", base: "phòng" }, { word: "tắm", base: "tắm" }, { word: "ở", base: "ở" }, { word: "đâu", base: "đâu" }]
+  - id: "vi-8282"
+    target: "Bạn có thể mở cửa sổ nếu bạn muốn"
+    ipa: "ɓan˨˩ kɔ˧˦ tʰe˧˩ məː˧˩ kɨə˧˩ so˧˩ new˧˦ ɓan˨˩ muən˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "mở", ref: "vi-0196" }, { word: "cửa", base: "cửa" }, { word: "sổ", base: "sổ" }, { word: "nếu", ref: "vi-0259" }, { word: "muốn", ref: "vi-0169" }]

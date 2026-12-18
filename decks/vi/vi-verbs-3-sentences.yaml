@@ -1,0 +1,80 @@
+# Sources read: 10 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-verbs-3-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13666113, #9143875, #13510600, #13769773, #8962060, #13657218, #13510599, #13657187, #496389, #13333842; English sentence ids #6196161, #8818363, #7098874, #1786251, #8805797, #5828642, #7098874, #13654332, #305413, #9155686; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8365"
+    target: "Tại sao bạn làm việc?"
+    ipa: "taːj˧˨ʔ saːw˧˧ ɓan˨˩ laːm˨˩ viək̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tại", base: "tại" }, { word: "sao", base: "sao" }, { word: "bạn", ref: "vi-0004" }, { word: "làm", base: "làm" }, { word: "việc", base: "việc" }]
+  - id: "vi-8366"
+    target: "Tôi không cần làm việc."
+    ipa: "toi˧˧ xəwŋ˧˧ kən˨˩ laːm˨˩ viək̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "cần", ref: "vi-0170" }, { word: "làm", base: "làm" }, { word: "việc", base: "việc" }]
+  - id: "vi-8367"
+    target: "Chúng ta đã ngáp."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔɗaː˦ˀ˥ ŋaːp̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "đã", ref: "vi-0218" }, { word: "ngáp", ref: "vi-3629" }]
+  - id: "vi-8368"
+    target: "Tôi cần làm việc."
+    ipa: "toi˧˧ kən˨˩ laːm˨˩ viək̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "cần", ref: "vi-0170" }, { word: "làm", base: "làm" }, { word: "việc", base: "việc" }]
+  - id: "vi-8369"
+    target: "Bạn đã làm việc chăm chỉ."
+    ipa: "ɓan˨˩ ʔɗaː˦ˀ˥ laːm˨˩ viək̚˧˨ʔ t͡ɕam˧˧ t͡ɕi˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "làm", base: "làm" }, { word: "việc", base: "việc" }, { word: "chăm", base: "chăm" }, { word: "chỉ", base: "chỉ" }]
+  - id: "vi-8370"
+    target: "Tôi đã ngáp."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ ŋaːp̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "ngáp", ref: "vi-3629" }]
+  - id: "vi-8371"
+    target: "Chúng tôi ngáp."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ŋaːp̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "ngáp", ref: "vi-3629" }]
+  - id: "vi-8372"
+    target: "Bây giờ chúng tôi đang làm việc."
+    ipa: "ʔɓəj˧˧ zəː˨˩ t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗaːŋ˧˧ laːm˨˩ viək̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đang", ref: "vi-0219" }, { word: "làm", base: "làm" }, { word: "việc", base: "việc" }]
+  - id: "vi-8373"
+    target: "Họ làm việc tám giờ một ngày."
+    ipa: "hɔ˧˨ʔ laːm˨˩ viək̚˧˨ʔ taːm˧˦ zəː˨˩ mot˨˩ ŋaj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "làm", base: "làm" }, { word: "việc", base: "việc" }, { word: "tám", ref: "vi-0129" }, { word: "giờ", ref: "vi-0416" }, { word: "một", ref: "vi-0009" }, { word: "ngày", ref: "vi-0419" }]
+  - id: "vi-8374"
+    target: "Trèo lên."
+    ipa: "t͡ɕɛw˨˩ len˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Trèo", ref: "vi-3644" }, { word: "lên", ref: "vi-0206" }]

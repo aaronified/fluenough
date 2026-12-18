@@ -1,0 +1,80 @@
+# Sources read: 10 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-journey-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13351031, #13608507, #5150598, #13640321, #13351032, #1575847, #537042, #12060099, #13896750, #3333602; English sentence ids #12531629, #2549527, #2547162, #2878242, #12531632, #299583, #3362172, #9125729, #2111911, #3321173; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8384"
+    target: "Chúng tôi không di chuyển."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ xəwŋ˧˧ zi˧˧ t͡ɕwiən˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "không", ref: "vi-0002" }, { word: "di", base: "di" }, { word: "chuyển", base: "chuyển" }]
+  - id: "vi-8385"
+    target: "Tôi sẽ đi tắc xi."
+    ipa: "toi˧˧ sɛ˦ˀ˥ ʔɗi˧˧ tak̚˧˦ si˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "đi", ref: "vi-0163" }, { word: "tắc", base: "tắc" }, { word: "xi", base: "xi" }]
+  - id: "vi-8386"
+    target: "Tôi sẽ không dừng lại."
+    ipa: "toi˧˧ sɛ˦ˀ˥ xəwŋ˧˧ zɨŋ˨˩ laːj˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "không", ref: "vi-0002" }, { word: "dừng", base: "dừng" }, { word: "lại", base: "lại" }]
+  - id: "vi-8387"
+    target: "Tôi sẽ dừng lại."
+    ipa: "toi˧˧ sɛ˦ˀ˥ zɨŋ˨˩ laːj˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "dừng", base: "dừng" }, { word: "lại", base: "lại" }]
+  - id: "vi-8388"
+    target: "Họ không di chuyển."
+    ipa: "hɔ˧˨ʔ xəwŋ˧˧ zi˧˧ t͡ɕwiən˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "không", ref: "vi-0002" }, { word: "di", base: "di" }, { word: "chuyển", base: "chuyển" }]
+  - id: "vi-8389"
+    target: "Nó luôn di chuyển."
+    ipa: "nɔ˧˦ luən˧˧ zi˧˧ t͡ɕwiən˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "luôn", ref: "vi-0230" }, { word: "di", base: "di" }, { word: "chuyển", base: "chuyển" }]
+  - id: "vi-8390"
+    target: "Bạn có bằng lái xe không?"
+    ipa: "ɓan˨˩ kɔ˧˦ ʔɓaŋ˨˩ laːj˧˦ sɛ˧˧ xəwŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "bằng", base: "bằng" }, { word: "lái", base: "lái" }, { word: "xe", base: "xe" }, { word: "không", base: "không" }]
+  - id: "vi-8391"
+    target: "Tôi trở lại!"
+    ipa: "toi˧˧ t͡ɕəː˧˩ laːj˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "trở", base: "trở" }, { word: "lại", base: "lại" }]
+  - id: "vi-8392"
+    target: "Đừng di chuyển!"
+    ipa: "ʔɗɨŋ˨˩ zi˧˧ t͡ɕwiən˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "di", base: "di" }, { word: "chuyển", base: "chuyển" }]
+  - id: "vi-8393"
+    target: "Chúng ta phải di chuyển rất nhanh."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ faːj˧˩ zi˧˧ t͡ɕwiən˧˩ zət̚˧˦ ɲajŋ̟˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "phải", ref: "vi-0273" }, { word: "di", base: "di" }, { word: "chuyển", base: "chuyển" }, { word: "rất", ref: "vi-0214" }, { word: "nhanh", ref: "vi-0240" }]

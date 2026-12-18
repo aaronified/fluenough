@@ -1,0 +1,45 @@
+# Sources read: 5 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-cooking-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13640362, #13657236, #13599299, #13615280, #13615282; English sentence ids #2738418, #3825991, #5416407, #13264666, #13264666; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8326"
+    target: "Tôi thích nấu ăn."
+    ipa: "toi˧˧ tʰïk̟̚˧˦ nəw˧˦ ʔan˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thích", ref: "vi-0171" }, { word: "nấu", base: "nấu" }, { word: "ăn", base: "ăn" }]
+  - id: "vi-8327"
+    target: "Nó đã cháy."
+    ipa: "nɔ˧˦ ʔɗaː˦ˀ˥ t͡ɕaj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "đã", ref: "vi-0218" }, { word: "cháy", ref: "vi-2823" }]
+  - id: "vi-8328"
+    target: "Nó sẽ cháy."
+    ipa: "nɔ˧˦ sɛ˦ˀ˥ t͡ɕaj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "sẽ", ref: "vi-0220" }, { word: "cháy", ref: "vi-2823" }]
+  - id: "vi-8329"
+    target: "Chúng tôi không có lò vi sóng."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ xəwŋ˧˧ kɔ˧˦ lɔ˨˩ vi˧˧ sawŋ͡m˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "lò", base: "lò" }, { word: "vi", base: "vi" }, { word: "sóng", base: "sóng" }]
+  - id: "vi-8330"
+    target: "Chúng ta không có lò vi sóng."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ xəwŋ˧˧ kɔ˧˦ lɔ˨˩ vi˧˧ sawŋ͡m˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "lò", base: "lò" }, { word: "vi", base: "vi" }, { word: "sóng", base: "sóng" }]

@@ -1,0 +1,66 @@
+# Sources read: 8 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-location-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13634573, #5772434, #10670112, #1564055, #13333894, #11373389, #13892382, #12534035; English sentence ids #3732779, #1364142, #17150, #303965, #6383726, #11373388, #13891920, #1383; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8115"
+    target: "Chúng tôi chờ bên ngoài."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ t͡ɕəː˨˩ ʔɓen˧˧ ŋwaːj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "chờ", ref: "vi-0199" }, { word: "bên", base: "bên" }, { word: "ngoài", base: "ngoài" }]
+  - id: "vi-8116"
+    target: "Các bạn đến từ đâu?"
+    ipa: "kaːk̚˧˦ ɓan˨˩ ʔɗen˧˦ tɨ˨˩ ʔɗəw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Các", ref: "vi-0063" }, { word: "bạn", ref: "vi-0004" }, { word: "đến", ref: "vi-0164" }, { word: "từ", ref: "vi-0483" }, { word: "đâu", ref: "vi-0035" }]
+  - id: "vi-8117"
+    target: "Bạn từ đâu đến?"
+    ipa: "ɓan˨˩ tɨ˨˩ ʔɗəw˧˧ ʔɗen˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "từ", ref: "vi-0483" }, { word: "đâu", ref: "vi-0035" }, { word: "đến", ref: "vi-0164" }]
+  - id: "vi-8118"
+    target: "Nó tìm chỗ ngủ."
+    ipa: "nɔ˧˦ tim˨˩ t͡ɕo˦ˀ˥ ŋu˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "tìm", ref: "vi-0201" }, { word: "chỗ", ref: "vi-0479" }, { word: "ngủ", ref: "vi-0181" }]
+  - id: "vi-8119"
+    target: "Ra ngoài đi."
+    ipa: "zaː˧˧ ŋwaːj˨˩ ʔɗi˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ra", ref: "vi-0204" }, { word: "ngoài", ref: "vi-0466" }, { word: "đi", base: "đi" }]
+  - id: "vi-8120"
+    target: "Nó không xa."
+    ipa: "nɔ˧˦ xəwŋ˧˧ saː˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "không", ref: "vi-0002" }, { word: "xa", ref: "vi-0473" }]
+  - id: "vi-8121"
+    target: "Họ đã kết hôn từ năm ngoái."
+    ipa: "hɔ˧˨ʔ ʔɗaː˦ˀ˥ ket̚˧˦ hon˧˧ tɨ˨˩ nam˧˧ ŋwaːj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "đã", ref: "vi-0218" }, { word: "kết", base: "kết" }, { word: "hôn", base: "hôn" }, { word: "từ", ref: "vi-0483" }, { word: "năm", base: "năm" }, { word: "ngoái", base: "ngoái" }]
+  - id: "vi-8122"
+    target: "Tôi đã không biết nó đã đến từ đâu"
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ xəwŋ˧˧ ʔɓiət̚˧˦ nɔ˧˦ ʔɗaː˦ˀ˥ ʔɗen˧˦ tɨ˨˩ ʔɗəw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "không", ref: "vi-0002" }, { word: "biết", ref: "vi-0173" }, { word: "nó", ref: "vi-0060" }, { word: "đến", ref: "vi-0164" }, { word: "từ", ref: "vi-0483" }, { word: "đâu", ref: "vi-0035" }]
