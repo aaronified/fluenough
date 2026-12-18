@@ -1,0 +1,120 @@
+schema: 1
+id: "th-illness-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9284"
+    target: "ฉันมีลมพิษ"
+    reading: "chǎn mii lom-pít"
+    ipa: "tɕʰan˩˩˦ miː˧ lom˧.pʰit̚˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "มี", "ลมพิษ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720293" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ลมพิษ", "ref": "th-5198" }
+  - id: "th-9285"
+    target: "ฉันมีไข้สูง"
+    reading: "chǎn mii kâi sǔung"
+    ipa: "tɕʰan˩˩˦ miː˧ kʰaj˥˩ suːŋ˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "มี", "ไข้", "สูง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8709470" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ไข้", "ref": "th-5183" }
+      - { "word": "สูง", "ref": "th-0303" }
+  - id: "th-9286"
+    target: "มันจะเจ็บมากไหม?"
+    reading: "man jà jèp mâak mǎi"
+    ipa: "man˧ tɕaʔ˨˩ tɕep̚˨˩ maːk̚˥˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มัน", "จะ", "เจ็บ", "มาก", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671210" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "เจ็บ", "ref": "th-5163" }
+      - { "word": "มาก", "ref": "th-0213" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9287"
+    target: "ฉันเป็นโรคเบาหวาน"
+    reading: "chǎn bpen rôok bao-wǎan"
+    ipa: "tɕʰan˩˩˦ pen˧ roːk̚˥˩ baw˧.waːn˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "เป็น", "โรค", "เบาหวาน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/810204" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "โรค", "ref": "th-5176" }
+      - { "word": "เบาหวาน", "ref": "th-7031" }
+  - id: "th-9288"
+    target: "ทอมอาจเป็นมะเร็ง"
+    reading: "tɔm àat bpen má-reng"
+    ipa: "tʰɔm˧ ʔaːt̚˨˩ pen˧ ma˦˥.reŋ˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "อาจ", "เป็น", "มะเร็ง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8670359" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "อาจ", "ref": "th-6868" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "มะเร็ง", "ref": "th-5169" }
+  - id: "th-9289"
+    target: "ผมเป็นโรคลมบ้าหมู"
+    reading: "pǒm bpen rôok lom-bâa-mǔu"
+    ipa: "pʰom˩˩˦ pen˧ roːk̚˥˩ lom˧.baː˥˩.muː˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "เป็น", "โรค", "ลมบ้าหมู"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/5603214" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "โรค", "ref": "th-5176" }
+      - { "word": "ลมบ้าหมู", "base": "ลมบ้าหมู", "reading": "lom-bâa-mǔu" }
+  - id: "th-9290"
+    target: "ทอมเจ็บหรือเปล่า?"
+    reading: "tɔm jèp rʉ̌ʉ-bplàao"
+    ipa: "tʰɔm˧ tɕep̚˨˩ rɯː˩˩˦.plaːw˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "เจ็บ", "หรือเปล่า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714340" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "เจ็บ", "ref": "th-5163" }
+      - { "word": "หรือเปล่า", "base": "หรือเปล่า", "reading": "rʉ̌ʉ-bplàao" }
+  - id: "th-9291"
+    target: "ทุกอย่างทำให้ผมปวดหัว"
+    reading: "túk-yàang tam-hâi pǒm bpùuat-hǔua"
+    ipa: "tʰuk̚˦˥.jaːŋ˨˩ tʰam˧.haj˥˩ pʰom˩˩˦ pua̯t̚˨˩.hua̯˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทุกอย่าง", "ทำให้", "ผม", "ปวดหัว"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10335854" }
+    bases:
+      - { "word": "ทุกอย่าง", "base": "ทุกอย่าง", "reading": "túk-yàang" }
+      - { "word": "ทำให้", "base": "ทำให้", "reading": "tam-hâi" }
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ปวดหัว", "ref": "th-5170" }
