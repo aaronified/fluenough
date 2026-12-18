@@ -1,0 +1,67 @@
+# Vietnamese situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Vietnamese deck, so progress, audio and notes are the card's own.
+# Draft: the choice of cards needs a Vietnamese reviewer. Built only from cards that exist
+# (Wiktionary and Tatoeba sourced); phrases are few because the course has few whole phrases.
+schema: 1
+id: vi-situations
+name: "Vietnamese situations"
+kind: situations
+language: { code: vi, iso639_3: vie, name: Vietnamese, script: latin, tts: vi-VN, icon: "Vi" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Vietnamese speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["vi-0011", "vi-0012", "vi-0013", "vi-0014", "vi-0015", "vi-0016", "vi-0017", "vi-0018", "vi-0019", "vi-0020", "vi-0021", "vi-0022", "vi-0030", "vi-0031", "vi-0027", "vi-0028", "vi-0029"]
+    words: ["vi-0003", "vi-0004", "vi-0005", "vi-0001", "vi-0002"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["vi-0023"]
+    words: ["vi-3859", "vi-0774", "vi-0767", "vi-0394", "vi-0472", "vi-0473", "vi-0768", "vi-0775", "vi-0773", "vi-0163", "vi-0164", "vi-0042", "vi-0040", "vi-0750"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Bus and train" }
+    phrases: ["vi-0023"]
+    words: ["vi-0785", "vi-0786", "vi-0791", "vi-0793", "vi-0803", "vi-0804", "vi-0802", "vi-0416", "vi-0422", "vi-0424"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel and airport" }
+    words: ["vi-0955", "vi-3821", "vi-0790", "vi-0788", "vi-3832", "vi-0793", "vi-0794", "vi-3830", "vi-0900"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["vi-0025"]
+    words: ["vi-0900", "vi-0901", "vi-0872", "vi-0937", "vi-1019", "vi-1004", "vi-1003", "vi-0211", "vi-0921", "vi-0911", "vi-0955", "vi-0794", "vi-3716", "vi-0181", "vi-0427", "vi-0596"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["vi-0023", "vi-0024"]
+    words: ["vi-0747", "vi-0748", "vi-0749", "vi-0750", "vi-0334", "vi-0335", "vi-0185", "vi-0186", "vi-0751", "vi-0760", "vi-0753", "vi-0752", "vi-0754", "vi-0596", "vi-2521", "vi-0759"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    words: ["vi-0718", "vi-0705", "vi-0651", "vi-0649", "vi-0653", "vi-0676", "vi-0677", "vi-0678", "vi-0010", "vi-0709", "vi-0708", "vi-0710", "vi-0707", "vi-0712", "vi-0714", "vi-0341", "vi-0342", "vi-0331", "vi-0753", "vi-2706"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    words: ["vi-0861", "vi-0860", "vi-0855", "vi-0856", "vi-0857", "vi-0858", "vi-2602", "vi-0597", "vi-2636", "vi-2647", "vi-2614", "vi-2640"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["vi-0026"]
+    words: ["vi-3001", "vi-0613", "vi-0964", "vi-0412", "vi-0861", "vi-0597", "vi-0938", "vi-2647"]
+  - id: "post-bank"
+    icon: "post"
+    title: { en: "Post and bank" }
+    words: ["vi-0946", "vi-0536", "vi-3213", "vi-0875", "vi-0876", "vi-0596", "vi-0757", "vi-0758", "vi-0753", "vi-0759"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    words: ["vi-0587", "vi-0588", "vi-0589", "vi-0590", "vi-0591", "vi-0592", "vi-0594", "vi-0595", "vi-0620", "vi-0621", "vi-0623", "vi-0636"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    words: ["vi-0873", "vi-0874", "vi-0601", "vi-0602", "vi-0599", "vi-3131"]
