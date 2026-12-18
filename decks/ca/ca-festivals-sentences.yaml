@@ -13,12 +13,6 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #9723136 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723136)" }
     bases: [{ word: "Era", ref: "ca-0149" }, { word: "una", ref: "ca-0009" }, { word: "el", base: "el" }]
-  - id: "ca-8241"
-    target: "El vaig sentir cantant al concert."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1525606 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1525606)" }
-    bases: [{ word: "El", base: "el" }, { word: "vaig", ref: "ca-0154" }, { word: "al", ref: "ca-0339" }]
   - id: "ca-8242"
     target: "Ella fa una festa aquesta nit."
     pos: "phrase"
@@ -30,7 +24,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #13393854 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13393854)" }
-    bases: [{ word: "M'ho", ref: "ca-0041" }, { word: "vaig", ref: "ca-0154" }, { word: "la", base: "el" }]
+    bases: [{ word: "M'ho", base: "ho" }, { word: "vaig", ref: "ca-0154" }, { word: "la", base: "el" }]
   - id: "ca-8244"
     target: "Puc comprar aquí una entrada per al concert?"
     pos: "phrase"
