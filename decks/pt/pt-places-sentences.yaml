@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-places-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1122531, #1230125, #1799825, #2680714, #4724861, #5168083, #6759788, #7360320, #10790081, #11108507, #11683167, #13718316; English sentence ids #59250, #66036, #450752, #2680392, #57624, #3426307, #59930, #7360319, #6262636, #6841957, #7954938, #13718318"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9237"
+    target: "Este país tem quatro estações."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "país", ref: "pt-0499" }, { word: "tem", ref: "pt-0123" }, { word: "quatro", ref: "pt-0100" }, { word: "estações", ref: "pt-0292" }]
+  - id: "pt-9238"
+    target: "Quando você abriu sua nova loja?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "você", ref: "pt-0004" }, { word: "abriu", ref: "pt-0328" }, { word: "sua", ref: "pt-0048" }, { word: "nova", ref: "pt-0235" }, { word: "loja", ref: "pt-0495" }]
+  - id: "pt-9239"
+    target: "Este cinema tem dois andares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "cinema", ref: "pt-0509" }, { word: "tem", ref: "pt-0123" }, { word: "dois", ref: "pt-0096" }, { word: "andares", ref: "pt-2965" }]
+  - id: "pt-9240"
+    target: "Eles estavam seguindo ruas diferentes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "estavam", ref: "pt-0122" }, { word: "seguindo", ref: "pt-1614" }, { word: "ruas", ref: "pt-0519" }, { word: "diferentes", ref: "pt-1822" }]
+  - id: "pt-9241"
+    target: "Esta estrada vai até o parque."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "estrada", ref: "pt-0520" }, { word: "vai", ref: "pt-0125" }, { word: "até", base: "até" }, { word: "o", base: "o" }, { word: "parque", ref: "pt-0498" }]
+  - id: "pt-9242"
+    target: "Este hotel parece estar vazio."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "hotel", ref: "pt-0506" }, { word: "parece", ref: "pt-0142" }, { word: "estar", ref: "pt-0122" }, { word: "vazio", ref: "pt-0247" }]
+  - id: "pt-9243"
+    target: "Essa escola tem muitos estudantes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Essa", ref: "pt-0057" }, { word: "escola", ref: "pt-0494" }, { word: "tem", ref: "pt-0123" }, { word: "muitos", ref: "pt-0211" }, { word: "estudantes", ref: "pt-0342" }]
+  - id: "pt-9244"
+    target: "Esta cidade tem duas praias."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "cidade", ref: "pt-0493" }, { word: "tem", ref: "pt-0123" }, { word: "duas", ref: "pt-0096" }, { word: "praias", ref: "pt-0501" }]
+  - id: "pt-9245"
+    target: "Eu quero construir minha própria casa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "construir", ref: "pt-2996" }, { word: "minha", ref: "pt-0049" }, { word: "própria", ref: "pt-1826" }, { word: "casa", ref: "pt-0492" }]
+  - id: "pt-9246"
+    target: "Você deveria visitar esse museu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deveria", ref: "pt-0132" }, { word: "visitar", ref: "pt-1630" }, { word: "esse", ref: "pt-0057" }, { word: "museu", ref: "pt-0508" }]
+  - id: "pt-9247"
+    target: "Este restaurante nunca fecha."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "restaurante", ref: "pt-0505" }, { word: "nunca", ref: "pt-0162" }, { word: "fecha", ref: "pt-1557" }]
+  - id: "pt-9248"
+    target: "Não há nenhum banco aqui?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "há", ref: "pt-0130" }, { word: "nenhum", ref: "pt-0216" }, { word: "banco", ref: "pt-0500" }, { word: "aqui", ref: "pt-0161" }]

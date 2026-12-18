@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-market-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #942464, #1001320, #1247784, #1537049, #2155667, #2342671, #4306346, #4794465, #8392528, #10841491, #12385987, #952625; English sentence ids #45249, #497723, #847876, #944535, #2154854, #1229134, #397183, #4665576, #8389075, #10841487, #11512629, #61038"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9189"
+    target: "O preço inclui imposto."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "preço", ref: "pt-0437" }, { word: "inclui", ref: "pt-3140" }, { word: "imposto", ref: "pt-0442" }]
+  - id: "pt-9190"
+    target: "Você pode me dar algum dinheiro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "dar", ref: "pt-0133" }, { word: "algum", ref: "pt-0215" }, { word: "dinheiro", ref: "pt-0436" }]
+  - id: "pt-9191"
+    target: "Todos têm seu preço."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Todos", ref: "pt-0214" }, { word: "têm", ref: "pt-0123" }, { word: "seu", ref: "pt-0048" }, { word: "preço", ref: "pt-0437" }]
+  - id: "pt-9192"
+    target: "Este chapéu me custou dez dólares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "chapéu", ref: "pt-0607" }, { word: "me", ref: "pt-0047" }, { word: "custou", ref: "pt-1169" }, { word: "dez", ref: "pt-0099" }, { word: "dólares", ref: "pt-0439" }]
+  - id: "pt-9193"
+    target: "Você pode me dar um euro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "dar", ref: "pt-0133" }, { word: "um", base: "um" }, { word: "euro", ref: "pt-0440" }]
+  - id: "pt-9194"
+    target: "Onde está o recibo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "está", ref: "pt-0122" }, { word: "o", base: "o" }, { word: "recibo", ref: "pt-0443" }]
+  - id: "pt-9195"
+    target: "Onde você conseguiu essas moedas antigas?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "você", ref: "pt-0004" }, { word: "conseguiu", ref: "pt-0141" }, { word: "essas", ref: "pt-0057" }, { word: "moedas", ref: "pt-0438" }, { word: "antigas", ref: "pt-1811" }]
+  - id: "pt-9196"
+    target: "Você poderia me enviar algum dinheiro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "poderia", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "enviar", ref: "pt-1573" }, { word: "algum", ref: "pt-0215" }, { word: "dinheiro", ref: "pt-0436" }]
+  - id: "pt-9198"
+    target: "Você precisa pagar mais três dólares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "precisa", ref: "pt-0138" }, { word: "pagar", ref: "pt-1168" }, { word: "mais", ref: "pt-0158" }, { word: "três", ref: "pt-0097" }, { word: "dólares", ref: "pt-0439" }]
+  - id: "pt-9199"
+    target: "Você tem um bom salário?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "bom", ref: "pt-0008" }, { word: "salário", ref: "pt-0441" }]
+  - id: "pt-9200"
+    target: "Você também coleciona moedas?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "também", ref: "pt-0170" }, { word: "coleciona", ref: "pt-1410" }, { word: "moedas", ref: "pt-0438" }]
+  - id: "pt-9813"
+    target: "Esta camisa custa dez dólares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "camisa", ref: "pt-0605" }, { word: "custa", ref: "pt-1169" }, { word: "dez", ref: "pt-0099" }, { word: "dólares", ref: "pt-0439" }]

@@ -1,0 +1,32 @@
+schema: 1
+id: "ca-groceries-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-8000"
+    target: "Albergínia, pastanaga, tomàquet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #7319107 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7319107)" }
+  - id: "ca-8001"
+    target: "L'alvocat és ric en greixos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1772167 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1772167)" }
+    bases: [{ word: "L'alvocat", ref: "ca-1012" }, { word: "és", ref: "ca-0149" }, { word: "greixos", base: "greix" }]
+  - id: "ca-8002"
+    target: "M'agrada la pizza amb pinya."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9727314 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9727314)" }
+    bases: [{ word: "M'agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }, { word: "pizza", base: "pizza" }]
+  - id: "ca-8003"
+    target: "El pa es fa amb farina, aigua i llevat."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1758592 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1758592)" }
+    bases: [{ word: "El", ref: "ca-0041" }, { word: "es", ref: "ca-0041" }, { word: "fa", ref: "ca-0153" }, { word: "llevat", base: "llevat" }]

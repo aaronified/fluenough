@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-environment-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #882927, #904108, #978079, #1057103, #1268610, #5968156, #6790198, #8048377, #8841615, #10455622, #11804175, #13111676; English sentence ids #882925, #22804, #248541, #6699078, #60291, #5930436, #3412251, #2245772, #2534274, #8223257, #59247, #59927"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9645"
+    target: "O ozônio nos protege."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "ozônio", ref: "pt-2537" }, { word: "nos", ref: "pt-0052" }, { word: "protege", ref: "pt-2556" }]
+  - id: "pt-9646"
+    target: "Devemos tentar conservar nossos recursos naturais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Devemos", ref: "pt-0132" }, { word: "tentar", ref: "pt-0153" }, { word: "conservar", ref: "pt-2555" }, { word: "nossos", ref: "pt-0065" }, { word: "recursos", ref: "pt-2544" }, { word: "naturais", base: "natural" }]
+  - id: "pt-9647"
+    target: "Devemos tentar proteger o meio ambiente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Devemos", ref: "pt-0132" }, { word: "tentar", ref: "pt-0153" }, { word: "proteger", ref: "pt-2556" }, { word: "o", base: "o" }, { word: "meio", base: "meio" }, { word: "ambiente", ref: "pt-2515" }]
+  - id: "pt-9648"
+    target: "Onde há fumaça há fogo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "há", ref: "pt-0130" }, { word: "fumaça", ref: "pt-2534" }, { word: "fogo", ref: "pt-1284" }]
+  - id: "pt-9649"
+    target: "Esta cadeira é feita de plástico."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "cadeira", ref: "pt-0589" }, { word: "é", base: "ser" }, { word: "feita", ref: "pt-0124" }, { word: "de", base: "de" }, { word: "plástico", ref: "pt-2546" }]
+  - id: "pt-9650"
+    target: "Eu tenho painéis solares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "painéis", base: "painel" }, { word: "solares", ref: "pt-2538" }]
+  - id: "pt-9651"
+    target: "Onde há fumaça, há fogo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "há", ref: "pt-0130" }, { word: "fumaça", ref: "pt-2534" }, { word: "fogo", ref: "pt-1284" }]
+  - id: "pt-9652"
+    target: "Eu me senti ameaçado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "senti", ref: "pt-0151" }, { word: "ameaçado", ref: "pt-2559" }]
+  - id: "pt-9653"
+    target: "Que desperdício de tempo!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "desperdício", ref: "pt-2572" }, { word: "de", base: "de" }, { word: "tempo", ref: "pt-3208" }]
+  - id: "pt-9654"
+    target: "Eu posso comer vidro, não me machuca."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "posso", ref: "pt-0126" }, { word: "comer", ref: "pt-0144" }, { word: "vidro", ref: "pt-2547" }, { word: "não", base: "não" }, { word: "me", ref: "pt-0047" }, { word: "machuca", ref: "pt-3050" }]
+  - id: "pt-9655"
+    target: "Este país é rico em carvão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "país", ref: "pt-0499" }, { word: "é", base: "ser" }, { word: "rico", ref: "pt-0250" }, { word: "em", base: "em" }, { word: "carvão", ref: "pt-2540" }]
+  - id: "pt-9656"
+    target: "Esta escola não tem aquecimento."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "escola", ref: "pt-0494" }, { word: "não", ref: "pt-0002" }, { word: "tem", ref: "pt-0123" }, { word: "aquecimento", ref: "pt-2531" }]

@@ -1,0 +1,76 @@
+# Sources read: 11 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-adverbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #719539, #1334873, #1455336, #1552810, #2440278, #3805391, #4806076, #8006873, #8877721, #9840071, #1146030; English sentence ids #719429, #1334877, #40575, #1552498, #41471, #3735362, #61955, #6667050, #5217307, #2952706, #12051828"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9070"
+    target: "Quanto mais você fizer agora, menos você fará amanhã."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quanto", ref: "pt-0037" }, { word: "mais", ref: "pt-0158" }, { word: "você", ref: "pt-0004" }, { word: "fizer", ref: "pt-0124" }, { word: "agora", ref: "pt-0164" }, { word: "menos", ref: "pt-0219" }, { word: "fará", ref: "pt-0124" }, { word: "amanhã", ref: "pt-0174" }]
+  - id: "pt-9071"
+    target: "Você sempre esteve aí e eu nunca soube."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "sempre", ref: "pt-0168" }, { word: "esteve", ref: "pt-0122" }, { word: "aí", ref: "pt-0199" }, { word: "e", ref: "pt-0005" }, { word: "eu", ref: "pt-0003" }, { word: "nunca", ref: "pt-0162" }, { word: "soube", ref: "pt-0129" }]
+  - id: "pt-9072"
+    target: "Provavelmente virá logo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Provavelmente", ref: "pt-0197" }, { word: "virá", ref: "pt-0139" }, { word: "logo", ref: "pt-0189" }]
+  - id: "pt-9073"
+    target: "Ontem, hoje ainda era amanhã, mas amanhã, hoje já será ontem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ontem", ref: "pt-0176" }, { word: "hoje", ref: "pt-0165" }, { word: "ainda", ref: "pt-0163" }, { word: "era", base: "ser" }, { word: "amanhã", ref: "pt-0174" }, { word: "mas", ref: "pt-0007" }, { word: "já", ref: "pt-0160" }, { word: "será", base: "ser" }]
+  - id: "pt-9074"
+    target: "Eu terei que demitir você se você chegar tarde tão frequentemente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "terei", ref: "pt-0123" }, { word: "que", base: "que" }, { word: "demitir", ref: "pt-1912" }, { word: "você", ref: "pt-0004" }, { word: "se", base: "se" }, { word: "chegar", base: "chegar" }, { word: "tarde", ref: "pt-0180" }, { word: "tão", ref: "pt-0166" }, { word: "frequentemente", ref: "pt-0209" }]
+  - id: "pt-9076"
+    target: "Bem, talvez eu possa ajudar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bem", ref: "pt-0159" }, { word: "talvez", ref: "pt-0186" }, { word: "eu", ref: "pt-0003" }, { word: "possa", ref: "pt-0126" }, { word: "ajudar", ref: "pt-0150" }]
+  - id: "pt-9077"
+    target: "Quase nunca chove aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quase", ref: "pt-0179" }, { word: "nunca", ref: "pt-0162" }, { word: "chove", ref: "pt-1072" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9078"
+    target: "Eu estarei lá, também."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estarei", ref: "pt-0122" }, { word: "lá", ref: "pt-0171" }, { word: "também", ref: "pt-0170" }]
+  - id: "pt-9080"
+    target: "Eu ainda me sinto realmente cansado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "ainda", ref: "pt-0163" }, { word: "me", ref: "pt-0047" }, { word: "sinto", ref: "pt-0151" }, { word: "realmente", ref: "pt-0178" }, { word: "cansado", ref: "pt-0265" }]
+  - id: "pt-9081"
+    target: "Eu nunca vi algo assim antes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nunca", ref: "pt-0162" }, { word: "vi", ref: "pt-0136" }, { word: "algo", ref: "pt-0063" }, { word: "assim", ref: "pt-0173" }, { word: "antes", ref: "pt-0172" }]
+  - id: "pt-9801"
+    target: "Você devia falar mais claro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "devia", ref: "pt-0132" }, { word: "falar", ref: "pt-0135" }, { word: "mais", ref: "pt-0158" }, { word: "claro", ref: "pt-0201" }]

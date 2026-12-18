@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-weddings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #983609, #1249480, #1481717, #1646458, #3542937, #4278894, #4278911, #5307508, #5483091, #6322827, #10745298, #1928968; English sentence ids #280576, #38434, #256142, #1641875, #3390601, #4278192, #4275698, #3826046, #5483100, #5930393, #10745255, #266659"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9705"
+    target: "Você está solteiro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "solteiro", ref: "pt-2836" }]
+  - id: "pt-9706"
+    target: "Finalmente minha irmã noivou."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Finalmente", ref: "pt-0205" }, { word: "minha", ref: "pt-0049" }, { word: "irmã", ref: "pt-0073" }, { word: "noivou", ref: "pt-2830" }]
+  - id: "pt-9707"
+    target: "Eu sempre mantenho minhas promessas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sempre", ref: "pt-0168" }, { word: "mantenho", ref: "pt-3147" }, { word: "minhas", ref: "pt-0049" }, { word: "promessas", ref: "pt-2821" }]
+  - id: "pt-9708"
+    target: "Você me prometeu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "me", ref: "pt-0047" }, { word: "prometeu", ref: "pt-2831" }]
+  - id: "pt-9709"
+    target: "Seus convidados estão esperando."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Seus", ref: "pt-0048" }, { word: "convidados", ref: "pt-2812" }, { word: "estão", ref: "pt-0122" }, { word: "esperando", ref: "pt-0140" }]
+  - id: "pt-9710"
+    target: "Seu esposo teve muitos inimigos?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Seu", ref: "pt-0048" }, { word: "esposo", ref: "pt-2810" }, { word: "teve", ref: "pt-0123" }, { word: "muitos", ref: "pt-0211" }, { word: "inimigos", ref: "pt-2908" }]
+  - id: "pt-9711"
+    target: "Eu preferia me divorciar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "preferia", ref: "pt-1579" }, { word: "me", ref: "pt-0047" }, { word: "divorciar", ref: "pt-2834" }]
+  - id: "pt-9712"
+    target: "Você tem mesmo namorado?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "mesmo", ref: "pt-0167" }, { word: "namorado", ref: "pt-2824" }]
+  - id: "pt-9713"
+    target: "Ontem houve dois casamentos aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ontem", ref: "pt-0176" }, { word: "houve", ref: "pt-0130" }, { word: "dois", ref: "pt-0096" }, { word: "casamentos", ref: "pt-2806" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9714"
+    target: "Escute essa linda valsa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Escute", ref: "pt-1594" }, { word: "essa", ref: "pt-0057" }, { word: "linda", ref: "pt-1527" }, { word: "valsa", ref: "pt-2819" }]
+  - id: "pt-9716"
+    target: "Meu sogro tem cabelo escuro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "sogro", ref: "pt-2857" }, { word: "tem", ref: "pt-0123" }, { word: "cabelo", ref: "pt-0469" }, { word: "escuro", ref: "pt-0271" }]
+  - id: "pt-9819"
+    target: "Minha tia me deu um álbum."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "tia", ref: "pt-0080" }, { word: "me", ref: "pt-0047" }, { word: "deu", ref: "pt-0133" }, { word: "um", base: "um" }, { word: "álbum", ref: "pt-2847" }]

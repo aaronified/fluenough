@@ -1,0 +1,34 @@
+schema: 1
+id: "pt-en-grammar-reported-speech"
+kind: "layer"
+core: "pt-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reporting what was said"
+description: "16 verbs of saying and asking, each with its preterite form and a sentence that reports what was said, with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Portuguese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reporting what was said"
+  slot_name: "part"
+  slots:
+    "verb": "the verb of saying"
+    "past form": "its preterite form for você, ele, ela"
+    "example": "a sentence that reports what was said"
+  entries:
+    "dizer": "to say. Example: Tom says it hurts."
+    "falar": "to speak; to talk. Example: I told you I don't know."
+    "perguntar": "to ask. Example: I wonder if it will be fun..."
+    "responder": "to answer; to reply. Example: Smith replied that he was sorry."
+    "contar": "to tell. Example: Tom told me that he didn't win."
+    "explicar": "to explain. Example: He explained to me that he had no money."
+    "prometer": "to promise. Example: I promise that I'll try."
+    "pedir": "to ask for; to request. Example: She asked me to stay."
+    "garantir": "to guarantee. Example: I promise that it won't take long."
+    "avisar": "to notify, to warn. Example: I warned you this would happen."
+    "mencionar": "to mention. Example: Tom never mentioned he had a girlfriend."
+    "sugerir": "to suggest. Example: I suggest you eat it."
+    "gritar": "to shout, to scream, to yell. Example: She shouted that she was safe."
+    "jurar": "to swear. Example: I swear it wasn't me."
+    "repetir": "to repeat. Example: She has always repeated that she is innocent."
+    "concordar": "to agree. Example: I agree that it should be illegal."
+  notes: "“ele disse que ia cantar \"he said that he would sing\"” “esperávamos que cantasse (\"we hoped that he would sing\")” “eu mandei que cantassem (\"I ordered them to sing\")” “Yes/no questions have the same structure as declarative sentences” Wikipedia's Portuguese grammar page has no section on reported speech, so the rules quoted are its examples of a verb of saying followed by que and its note on the past subjunctive after a past wish or order. Each row is a verb of saying or asking that the course teaches; the cells ask for the verb, its preterite form for você, ele and ela (from the Wiktionary conjugation table) and for a Tatoeba sentence in which the verb is followed by que or se and the English translation has a matching verb of saying, unchanged. Not checked by a native speaker."

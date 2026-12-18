@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-services-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1143777, #2092142, #2569100, #2688696, #7441822, #8205513, #8242228, #8301115, #9816972, #11541833, #11694630, #11708297; English sentence ids #255405, #59405, #2569023, #13446302, #6256535, #2244962, #8242282, #8257798, #64025, #11541717, #7932678, #1016956"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9597"
+    target: "Eu devo renovar meu passaporte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "devo", ref: "pt-0132" }, { word: "renovar", ref: "pt-2342" }, { word: "meu", ref: "pt-0049" }, { word: "passaporte", ref: "pt-2243" }]
+  - id: "pt-9598"
+    target: "Esse guarda é muito forte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esse", ref: "pt-0057" }, { word: "guarda", ref: "pt-2329" }, { word: "é", base: "ser" }, { word: "muito", ref: "pt-0211" }, { word: "forte", ref: "pt-0261" }]
+  - id: "pt-9599"
+    target: "Quando eu crescer, quero ser bombeiro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "eu", ref: "pt-0003" }, { word: "crescer", ref: "pt-1589" }, { word: "quero", ref: "pt-0128" }, { word: "ser", base: "ser" }, { word: "bombeiro", ref: "pt-2328" }]
+  - id: "pt-9600"
+    target: "Esses aparelhos consomem muita energia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esses", ref: "pt-0057" }, { word: "aparelhos", ref: "pt-1633" }, { word: "consomem", base: "consumir" }, { word: "muita", ref: "pt-0211" }, { word: "energia", ref: "pt-2314" }]
+  - id: "pt-9601"
+    target: "Meu plano nos poupou muito dinheiro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "plano", ref: "pt-1655" }, { word: "nos", ref: "pt-0052" }, { word: "poupou", ref: "pt-2347" }, { word: "muito", ref: "pt-0211" }, { word: "dinheiro", ref: "pt-0436" }]
+  - id: "pt-9602"
+    target: "Você está registrada?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "registrada", ref: "pt-2340" }]
+  - id: "pt-9603"
+    target: "Não tenho contador."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "tenho", ref: "pt-0123" }, { word: "contador", ref: "pt-2331" }]
+  - id: "pt-9604"
+    target: "Eu não quero me tornar eletricista."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", base: "não" }, { word: "quero", ref: "pt-0128" }, { word: "me", ref: "pt-0047" }, { word: "tornar", ref: "pt-0335" }, { word: "eletricista", ref: "pt-2318" }]
+  - id: "pt-9605"
+    target: "Eu tenho gases."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "gases", ref: "pt-2312" }]
+  - id: "pt-9606"
+    target: "Com eletricidade, temos água quente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Com", base: "com" }, { word: "eletricidade", ref: "pt-2313" }, { word: "temos", ref: "pt-0123" }, { word: "água", ref: "pt-0010" }, { word: "quente", ref: "pt-0244" }]
+  - id: "pt-9607"
+    target: "Aprender um idioma requer muito tempo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Aprender", ref: "pt-0154" }, { word: "um", base: "um" }, { word: "idioma", ref: "pt-1955" }, { word: "requer", ref: "pt-2339" }, { word: "muito", ref: "pt-0211" }, { word: "tempo", ref: "pt-3208" }]
+  - id: "pt-9608"
+    target: "Perdi minha identidade."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Perdi", ref: "pt-0313" }, { word: "minha", ref: "pt-0049" }, { word: "identidade", ref: "pt-2306" }]

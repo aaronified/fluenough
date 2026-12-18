@@ -1,0 +1,70 @@
+# Sources read: 10 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-directions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1011184, #1322304, #1346548, #4372266, #6050060, #7048486, #8062181, #8493870, #8648954, #3153680; English sentence ids #243571, #280796, #481812, #2245897, #2361025, #7048485, #2891740, #7733711, #8595282, #17507"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9201"
+    target: "Meu pé esquerdo adormeceu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "pé", ref: "pt-0480" }, { word: "esquerdo", ref: "pt-0451" }, { word: "adormeceu", base: "adormecer" }]
+  - id: "pt-9202"
+    target: "Onde fica o terminal sul?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "fica", base: "ficar" }, { word: "o", base: "o" }, { word: "terminal", ref: "pt-1701" }, { word: "sul", ref: "pt-0448" }]
+  - id: "pt-9203"
+    target: "Meu ombro direito dói."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "ombro", ref: "pt-0471" }, { word: "direito", ref: "pt-0452" }, { word: "dói", ref: "pt-1250" }]
+  - id: "pt-9204"
+    target: "Eu tenho direitos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "direitos", ref: "pt-0452" }]
+  - id: "pt-9205"
+    target: "Eu machuquei o meu braço esquerdo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "machuquei", ref: "pt-3050" }, { word: "o", base: "o" }, { word: "meu", ref: "pt-0049" }, { word: "braço", ref: "pt-0472" }, { word: "esquerdo", ref: "pt-0451" }]
+  - id: "pt-9209"
+    target: "Você tem direitos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "direitos", ref: "pt-0452" }]
+  - id: "pt-9210"
+    target: "Ninguém tem esse direito."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ninguém", ref: "pt-0230" }, { word: "tem", ref: "pt-0123" }, { word: "esse", ref: "pt-0057" }, { word: "direito", ref: "pt-0452" }]
+  - id: "pt-9211"
+    target: "Machuquei meu pé direito."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Machuquei", ref: "pt-3050" }, { word: "meu", ref: "pt-0049" }, { word: "pé", ref: "pt-0480" }, { word: "direito", ref: "pt-0452" }]
+  - id: "pt-9212"
+    target: "Nós temos direitos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "direitos", ref: "pt-0452" }]
+  - id: "pt-9805"
+    target: "Você tem tanto direito quanto qualquer outro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "tanto", ref: "pt-0213" }, { word: "direito", ref: "pt-0452" }, { word: "quanto", ref: "pt-0037" }, { word: "qualquer", base: "qualquer" }, { word: "outro", base: "outro" }]

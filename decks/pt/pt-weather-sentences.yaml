@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-weather-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1151581, #1331427, #1409954, #1571272, #2447337, #4866793, #4905130, #5129372, #5218225, #11864614, #11864621, #14060230; English sentence ids #728739, #456163, #26522, #1567850, #1107946, #3071532, #2628663, #1656057, #3825787, #10558808, #10639662, #14059939"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9309"
+    target: "Quem semeia ventos, colhe tempestades."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quem", base: "quem" }, { word: "semeia", ref: "pt-2629" }, { word: "ventos", ref: "pt-1032" }, { word: "colhe", base: "colher" }, { word: "tempestades", ref: "pt-1034" }]
+  - id: "pt-9310"
+    target: "Estava nevando quando eu acordei."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estava", ref: "pt-0122" }, { word: "nevando", ref: "pt-1071" }, { word: "quando", ref: "pt-0034" }, { word: "eu", ref: "pt-0003" }, { word: "acordei", ref: "pt-1027" }]
+  - id: "pt-9311"
+    target: "Nuvens escondiam o sol."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nuvens", ref: "pt-1033" }, { word: "escondiam", ref: "pt-1605" }, { word: "o", base: "o" }, { word: "sol", ref: "pt-1044" }]
+  - id: "pt-9312"
+    target: "Meus pés estão gelados."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meus", ref: "pt-0049" }, { word: "pés", ref: "pt-0480" }, { word: "estão", ref: "pt-0122" }, { word: "gelados", ref: "pt-1066" }]
+  - id: "pt-9313"
+    target: "Meu gato está molhado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "gato", ref: "pt-0641" }, { word: "está", ref: "pt-0122" }, { word: "molhado", ref: "pt-1069" }]
+  - id: "pt-9314"
+    target: "O céu está nublado hoje."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "céu", ref: "pt-1048" }, { word: "está", ref: "pt-0122" }, { word: "nublado", ref: "pt-1062" }, { word: "hoje", ref: "pt-0165" }]
+  - id: "pt-9315"
+    target: "Estava ensolarado ontem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estava", ref: "pt-0122" }, { word: "ensolarado", ref: "pt-1064" }, { word: "ontem", ref: "pt-0176" }]
+  - id: "pt-9316"
+    target: "Nós tivemos muita chuva este mês."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "tivemos", ref: "pt-0123" }, { word: "muita", ref: "pt-0211" }, { word: "chuva", ref: "pt-1031" }, { word: "este", ref: "pt-0053" }, { word: "mês", ref: "pt-0280" }]
+  - id: "pt-9317"
+    target: "Nosso clima está mudando."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nosso", ref: "pt-0065" }, { word: "clima", ref: "pt-1047" }, { word: "está", ref: "pt-0122" }, { word: "mudando", ref: "pt-0334" }]
+  - id: "pt-9318"
+    target: "Há trovões e relâmpagos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "trovões", ref: "pt-1035" }, { word: "e", ref: "pt-0005" }, { word: "relâmpagos", ref: "pt-1036" }]
+  - id: "pt-9319"
+    target: "Há trovões, mas não chove."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "trovões", ref: "pt-1035" }, { word: "mas", ref: "pt-0007" }, { word: "não", ref: "pt-0002" }, { word: "chove", ref: "pt-1072" }]
+  - id: "pt-9320"
+    target: "Que comida você está esquentando?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "comida", ref: "pt-0370" }, { word: "você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "esquentando", ref: "pt-1076" }]

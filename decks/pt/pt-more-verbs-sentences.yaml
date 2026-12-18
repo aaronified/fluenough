@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-more-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #340976, #401342, #1412410, #1539766, #2450952, #3098679, #3429739, #5023409, #5071295, #5405509, #13807646, #10316889; English sentence ids #266120, #318979, #1594232, #842801, #261985, #2541428, #246472, #4597049, #8338551, #5069697, #9705729, #10316888"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9129"
+    target: "Beba menos e durma mais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Beba", ref: "pt-0322" }, { word: "menos", ref: "pt-0219" }, { word: "e", ref: "pt-0005" }, { word: "durma", ref: "pt-0318" }, { word: "mais", ref: "pt-0158" }]
+  - id: "pt-9130"
+    target: "Meu pai pegou três peixes ontem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }, { word: "pegou", ref: "pt-0326" }, { word: "três", ref: "pt-0097" }, { word: "peixes", ref: "pt-0642" }, { word: "ontem", ref: "pt-0176" }]
+  - id: "pt-9131"
+    target: "Essa mulher sabe onde eu moro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Essa", ref: "pt-0057" }, { word: "mulher", ref: "pt-0090" }, { word: "sabe", ref: "pt-0129" }, { word: "onde", ref: "pt-0036" }, { word: "eu", ref: "pt-0003" }, { word: "moro", ref: "pt-0323" }]
+  - id: "pt-9132"
+    target: "Se não entender, pergunte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Se", base: "se" }, { word: "não", base: "não" }, { word: "entender", ref: "pt-0314" }, { word: "pergunte", ref: "pt-0306" }]
+  - id: "pt-9133"
+    target: "Me pediram para abrir o portão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Me", ref: "pt-0047" }, { word: "pediram", ref: "pt-0305" }, { word: "para", base: "para" }, { word: "abrir", ref: "pt-0328" }, { word: "o", base: "o" }, { word: "portão", ref: "pt-2975" }]
+  - id: "pt-9134"
+    target: "Eu te contarei quando você voltar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "contarei", ref: "pt-0309" }, { word: "quando", ref: "pt-0034" }, { word: "você", ref: "pt-0004" }, { word: "voltar", ref: "pt-0308" }]
+  - id: "pt-9135"
+    target: "Levei três dias para ler este livro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Levei", ref: "pt-0325" }, { word: "três", ref: "pt-0097" }, { word: "dias", ref: "pt-0277" }, { word: "para", base: "para" }, { word: "ler", ref: "pt-0310" }, { word: "este", ref: "pt-0053" }, { word: "livro", ref: "pt-0538" }]
+  - id: "pt-9136"
+    target: "Você realmente acredita que fantasmas existem?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "realmente", ref: "pt-0178" }, { word: "acredita", ref: "pt-0317" }, { word: "que", base: "que" }, { word: "fantasmas", base: "fantasma" }, { word: "existem", ref: "pt-0336" }]
+  - id: "pt-9137"
+    target: "Eu ouvi alguém chamando meu nome."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "ouvi", ref: "pt-0303" }, { word: "alguém", ref: "pt-0064" }, { word: "chamando", ref: "pt-0327" }, { word: "meu", ref: "pt-0049" }, { word: "nome", base: "nome" }]
+  - id: "pt-9138"
+    target: "Cada estudante usa seu próprio computador."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cada", ref: "pt-0217" }, { word: "estudante", ref: "pt-0342" }, { word: "usa", ref: "pt-0307" }, { word: "seu", ref: "pt-0048" }, { word: "próprio", ref: "pt-1826" }, { word: "computador", ref: "pt-0556" }]
+  - id: "pt-9140"
+    target: "Eu ia te contar, mas esqueci."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "ia", ref: "pt-0125" }, { word: "te", ref: "pt-0056" }, { word: "contar", ref: "pt-0309" }, { word: "mas", ref: "pt-0007" }, { word: "esqueci", ref: "pt-0320" }]
+  - id: "pt-9814"
+    target: "Você deve jogar xadrez como vive: com paixão!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "jogar", ref: "pt-0319" }, { word: "xadrez", ref: "pt-1417" }, { word: "como", base: "como" }, { word: "vive", ref: "pt-0316" }, { word: "com", base: "com" }, { word: "paixão", ref: "pt-2046" }]
