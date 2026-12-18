@@ -1,0 +1,31 @@
+# Sources read: 3 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-news-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13232180, #13177433, #14028371; English sentence ids #13089773, #12369578, #14026018; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8416"
+    target: "Cảm ơn bạn đã phản hồi."
+    ipa: "kaːm˧˩ ʔəːn˧ ɓan˨˩ ʔɗaː˦ˀ˥ faːn˧˩ hoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cảm", base: "cảm" }, { word: "ơn", base: "ơn" }, { word: "bạn", ref: "vi-0004" }, { word: "đã", ref: "vi-0218" }, { word: "phản", base: "phản" }, { word: "hồi", base: "hồi" }]
+  - id: "vi-8417"
+    target: "Nhà xuất bản xuất bản sách."
+    ipa: "ɲaː˨˩ swət̚˧˦ ʔɓaːn˧˩ swət̚˧˦ ʔɓaːn˧˩ sajk̟̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nhà", base: "nhà" }, { word: "xuất", base: "xuất" }, { word: "bản", base: "bản" }, { word: "sách", ref: "vi-0934" }]
+  - id: "vi-8418"
+    target: "Đó là những thông tin rất thú vị."
+    ipa: "ʔɗɔ˧˦ laː˨˩ ɲɨŋ˦ˀ˥ tʰəwŋ͡m˧˧ tin˧˧ zət̚˧˦ tʰu˧˦ vi˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đó", ref: "vi-0070" }, { word: "là", ref: "vi-0167" }, { word: "những", ref: "vi-0064" }, { word: "thông", base: "thông" }, { word: "tin", base: "tin" }, { word: "rất", ref: "vi-0214" }, { word: "thú", base: "thú" }, { word: "vị", base: "vị" }]

@@ -1,0 +1,31 @@
+# Sources read: 3 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-services-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #4305268, #13510801, #9734042; English sentence ids #4302590, #3825626, #2094851; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8431"
+    target: "Đừng than phiền, đừng giải thích."
+    ipa: "ʔɗɨŋ˨˩ tʰaːn˧˧ fiən˨˩ ʔɗɨŋ˨˩ zaːj˧˩ tʰïk̟̚˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "than", base: "than" }, { word: "phiền", base: "phiền" }, { word: "giải", base: "giải" }, { word: "thích", base: "thích" }]
+  - id: "vi-8432"
+    target: "Ai phàn nàn?"
+    ipa: "ʔaːj˧˧ faːn˨˩ naːn˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ai", ref: "vi-0032" }, { word: "phàn", base: "phàn" }, { word: "nàn", base: "nàn" }]
+  - id: "vi-8433"
+    target: "Tất cả mọi người đã chờ đợi."
+    ipa: "tət̚˧˦ kaː˧˩ mɔj˧˨ʔ ŋɨəj˨˩ ʔɗaː˦ˀ˥ t͡ɕəː˨˩ ʔɗəːj˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tất", base: "tất" }, { word: "cả", base: "cả" }, { word: "mọi", base: "mọi" }, { word: "người", base: "người" }, { word: "đã", ref: "vi-0218" }, { word: "chờ", base: "chờ" }, { word: "đợi", base: "đợi" }]

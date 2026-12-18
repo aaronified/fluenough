@@ -1,0 +1,38 @@
+# Sources read: 4 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-shopping-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #1571461, #13853014, #13508477, #13603251; English sentence ids #1235962, #12747348, #13505798, #11939084; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8316"
+    target: "Bạn thích kiểu tóc nào?"
+    ipa: "ɓan˨˩ tʰïk̟̚˧˦ kiəw˧˩ tawk͡p̚˧˦ naːw˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "thích", ref: "vi-0171" }, { word: "kiểu", ref: "vi-2531" }, { word: "tóc", ref: "vi-0811" }, { word: "nào", ref: "vi-0034" }]
+  - id: "vi-8317"
+    target: "Mẹ tôi đi mua sắm rồi."
+    ipa: "mɛ˧˨ʔ toi˧˧ ʔɗi˧˧ muə˧˧ sam˧˦ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mẹ", ref: "vi-0084" }, { word: "tôi", ref: "vi-0003" }, { word: "đi", ref: "vi-0163" }, { word: "mua", base: "mua" }, { word: "sắm", base: "sắm" }, { word: "rồi", ref: "vi-0243" }]
+  - id: "vi-8318"
+    target: "Bạn không có thẻ."
+    ipa: "ɓan˨˩ xəwŋ˧˧ kɔ˧˦ tʰɛ˧˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "thẻ", ref: "vi-2521" }]
+  - id: "vi-8319"
+    target: "Thuế là gì?"
+    ipa: "tʰwe˧˦ laː˨˩ zi˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Thuế", ref: "vi-2541" }, { word: "là", ref: "vi-0167" }, { word: "gì", ref: "vi-0033" }]
