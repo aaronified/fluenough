@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-appearance-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #455391, #1646556, #1862142, #2809145, #3577747, #4479644, #4981549, #5557306, #5913744, #6050073, #9685382, #10336149; English sentence ids #454758, #1637885, #309513, #2807626, #2695886, #3419588, #258760, #3821225, #5245396, #5850493, #9679743, #10245197"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9441"
+    target: "Até cabras têm barbas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Até", ref: "pt-0169" }, { word: "cabras", ref: "pt-1791" }, { word: "têm", ref: "pt-0123" }, { word: "barbas", ref: "pt-1506" }]
+  - id: "pt-9442"
+    target: "Este idoso disse algo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "idoso", ref: "pt-1529" }, { word: "disse", ref: "pt-0127" }, { word: "algo", ref: "pt-0063" }]
+  - id: "pt-9443"
+    target: "Sua voz era suave e linda."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sua", ref: "pt-0048" }, { word: "voz", ref: "pt-1551" }, { word: "era", base: "ser" }, { word: "suave", base: "suave" }, { word: "e", ref: "pt-0005" }, { word: "linda", ref: "pt-1527" }]
+  - id: "pt-9444"
+    target: "Eu tenho cabelo muito comprido."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "cabelo", ref: "pt-0469" }, { word: "muito", ref: "pt-0211" }, { word: "comprido", ref: "pt-1525" }]
+  - id: "pt-9445"
+    target: "Onde você conseguiu esse bronzeado?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "você", ref: "pt-0004" }, { word: "conseguiu", ref: "pt-0141" }, { word: "esse", ref: "pt-0057" }, { word: "bronzeado", ref: "pt-1535" }]
+  - id: "pt-9446"
+    target: "Tenho cabelo crespo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "cabelo", ref: "pt-0469" }, { word: "crespo", ref: "pt-1523" }]
+  - id: "pt-9447"
+    target: "Mordi meu lábio."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mordi", ref: "pt-1622" }, { word: "meu", ref: "pt-0049" }, { word: "lábio", ref: "pt-1503" }]
+  - id: "pt-9448"
+    target: "Você conhece alguma ruiva?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "conhece", ref: "pt-0148" }, { word: "alguma", ref: "pt-0215" }, { word: "ruiva", ref: "pt-1518" }]
+  - id: "pt-9449"
+    target: "Eu estava tentando perder peso."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estava", ref: "pt-0122" }, { word: "tentando", ref: "pt-0153" }, { word: "perder", ref: "pt-0313" }, { word: "peso", ref: "pt-1515" }]
+  - id: "pt-9450"
+    target: "Eu tenho sardas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "sardas", ref: "pt-1511" }]
+  - id: "pt-9451"
+    target: "Algumas mulheres têm bigode."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Algumas", ref: "pt-0215" }, { word: "mulheres", ref: "pt-0090" }, { word: "têm", ref: "pt-0123" }, { word: "bigode", ref: "pt-1507" }]
+  - id: "pt-9452"
+    target: "Eu estava mostrando minhas cicatrizes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estava", ref: "pt-0122" }, { word: "mostrando", ref: "pt-1183" }, { word: "minhas", ref: "pt-0049" }, { word: "cicatrizes", ref: "pt-1510" }]

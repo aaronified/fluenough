@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-agriculture-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1227825, #1276948, #4949981, #5170775, #5422987, #5527858, #6555448, #6893017, #6953033, #8329770, #11595483, #11917137; English sentence ids #19486, #319336, #262116, #2267587, #4498265, #807059, #6555166, #2440029, #2719880, #8240883, #8915660, #11062629"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9657"
+    target: "Eu crio gado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "crio", base: "criar" }, { word: "gado", ref: "pt-2607" }]
+  - id: "pt-9658"
+    target: "Meu pai cultiva arroz."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }, { word: "cultiva", ref: "pt-2630" }, { word: "arroz", ref: "pt-0375" }]
+  - id: "pt-9659"
+    target: "Eu vi um rebanho de ovelhas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vi", ref: "pt-0136" }, { word: "um", base: "um" }, { word: "rebanho", ref: "pt-2608" }, { word: "de", base: "de" }, { word: "ovelhas", ref: "pt-0625" }]
+  - id: "pt-9660"
+    target: "O meu pai me deixou algumas propriedades."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }, { word: "me", ref: "pt-0047" }, { word: "deixou", ref: "pt-0145" }, { word: "algumas", ref: "pt-0215" }, { word: "propriedades", ref: "pt-2605" }]
+  - id: "pt-9661"
+    target: "O celeiro está vazio."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "celeiro", ref: "pt-2591" }, { word: "está", ref: "pt-0122" }, { word: "vazio", ref: "pt-0247" }]
+  - id: "pt-9662"
+    target: "Muitos agricultores perderam suas fazendas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Muitos", ref: "pt-0211" }, { word: "agricultores", ref: "pt-0355" }, { word: "perderam", ref: "pt-0313" }, { word: "suas", ref: "pt-0048" }, { word: "fazendas", ref: "pt-2600" }]
+  - id: "pt-9663"
+    target: "Quantas árvores há em seu pomar?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quantas", ref: "pt-0037" }, { word: "árvores", base: "árvore" }, { word: "há", ref: "pt-0130" }, { word: "em", base: "em" }, { word: "seu", ref: "pt-0048" }, { word: "pomar", ref: "pt-2594" }]
+  - id: "pt-9664"
+    target: "Eles têm um produtor talentoso."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "têm", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "produtor", ref: "pt-2621" }, { word: "talentoso", base: "talentoso" }]
+  - id: "pt-9665"
+    target: "Você semeou trigo em seu campo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "semeou", ref: "pt-2629" }, { word: "trigo", ref: "pt-0420" }, { word: "em", base: "em" }, { word: "seu", ref: "pt-0048" }, { word: "campo", base: "campo" }]
+  - id: "pt-9666"
+    target: "Eu queria três abacaxis."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "queria", ref: "pt-0128" }, { word: "três", ref: "pt-0097" }, { word: "abacaxis", ref: "pt-2628" }]
+  - id: "pt-9667"
+    target: "Eu vejo um trator."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vejo", ref: "pt-0136" }, { word: "um", base: "um" }, { word: "trator", ref: "pt-2585" }]
+  - id: "pt-9668"
+    target: "A estufa precisa ser aquecida."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "A", base: "a" }, { word: "estufa", ref: "pt-2593" }, { word: "precisa", ref: "pt-0138" }, { word: "ser", base: "ser" }, { word: "aquecida", ref: "pt-1299" }]

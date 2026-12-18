@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-quantities-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #905984, #1421463, #1430807, #2469345, #4959597, #5297291, #5452078, #5973313, #6140035, #8276226, #11123011, #12085664; English sentence ids #39375, #1420367, #868526, #2389592, #3151414, #464753, #5448783, #3037751, #3536236, #2545078, #9706416, #5735626"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9082"
+    target: "Alguns meninos jogam tênis e outros jogam futebol."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Alguns", ref: "pt-0215" }, { word: "meninos", ref: "pt-0087" }, { word: "jogam", ref: "pt-0319" }, { word: "tênis", ref: "pt-2883" }, { word: "e", ref: "pt-0005" }, { word: "outros", ref: "pt-0221" }, { word: "futebol", ref: "pt-1393" }]
+  - id: "pt-9083"
+    target: "Há apenas alguns erros, ou talvez nenhum."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "apenas", ref: "pt-0231" }, { word: "alguns", ref: "pt-0215" }, { word: "erros", base: "erro" }, { word: "ou", ref: "pt-0006" }, { word: "talvez", ref: "pt-0186" }, { word: "nenhum", ref: "pt-0216" }]
+  - id: "pt-9084"
+    target: "Ninguém pode saber tudo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ninguém", ref: "pt-0230" }, { word: "pode", ref: "pt-0126" }, { word: "saber", ref: "pt-0129" }, { word: "tudo", ref: "pt-0227" }]
+  - id: "pt-9085"
+    target: "Eu devo bastante dinheiro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "devo", ref: "pt-0132" }, { word: "bastante", ref: "pt-0222" }, { word: "dinheiro", ref: "pt-0436" }]
+  - id: "pt-9086"
+    target: "Eu já te dei metade."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "já", ref: "pt-0160" }, { word: "te", ref: "pt-0056" }, { word: "dei", ref: "pt-0133" }, { word: "metade", ref: "pt-0223" }]
+  - id: "pt-9087"
+    target: "Eu te ajudarei tanto quanto puder."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "ajudarei", ref: "pt-0150" }, { word: "tanto", ref: "pt-0213" }, { word: "quanto", ref: "pt-0037" }, { word: "puder", ref: "pt-0126" }]
+  - id: "pt-9088"
+    target: "Estávamos ambos muito ocupados."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estávamos", ref: "pt-0122" }, { word: "ambos", ref: "pt-0225" }, { word: "muito", ref: "pt-0211" }, { word: "ocupados", ref: "pt-0267" }]
+  - id: "pt-9089"
+    target: "Só quero te fazer muito feliz!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Só", ref: "pt-0229" }, { word: "quero", ref: "pt-0128" }, { word: "te", ref: "pt-0056" }, { word: "fazer", ref: "pt-0124" }, { word: "muito", ref: "pt-0211" }, { word: "feliz", ref: "pt-0253" }]
+  - id: "pt-9090"
+    target: "Quanto menos você souber, melhor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quanto", ref: "pt-0037" }, { word: "menos", ref: "pt-0219" }, { word: "você", ref: "pt-0004" }, { word: "souber", ref: "pt-0129" }, { word: "melhor", ref: "pt-0008" }]
+  - id: "pt-9091"
+    target: "Nós temos muito pouco tempo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "muito", ref: "pt-0211" }, { word: "pouco", ref: "pt-0212" }, { word: "tempo", ref: "pt-3208" }]
+  - id: "pt-9092"
+    target: "Todos estão muito ocupados."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Todos", ref: "pt-0214" }, { word: "estão", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "ocupados", ref: "pt-0267" }]
+  - id: "pt-9093"
+    target: "Nada está realmente garantido."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nada", ref: "pt-0228" }, { word: "está", ref: "pt-0122" }, { word: "realmente", ref: "pt-0178" }, { word: "garantido", ref: "pt-3136" }]

@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-work-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #886735, #972832, #1175486, #1900223, #2599132, #5012983, #5080634, #8069577, #8218931, #8629251, #10700427, #11110109; English sentence ids #256017, #573999, #807261, #1898327, #2595791, #2545079, #11101569, #8069561, #8218932, #8599178, #10700425, #9250908"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9141"
+    target: "Quero ser médico, enfermeiro ou professor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quero", ref: "pt-0128" }, { word: "ser", base: "ser" }, { word: "médico", ref: "pt-0338" }, { word: "enfermeiro", ref: "pt-0340" }, { word: "ou", ref: "pt-0006" }, { word: "professor", ref: "pt-0337" }]
+  - id: "pt-9142"
+    target: "Cada estudante tem seu próprio computador."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cada", ref: "pt-0217" }, { word: "estudante", ref: "pt-0342" }, { word: "tem", ref: "pt-0123" }, { word: "seu", ref: "pt-0048" }, { word: "próprio", ref: "pt-1826" }, { word: "computador", ref: "pt-0556" }]
+  - id: "pt-9143"
+    target: "Milhões de trabalhadores perderam seus empregos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Milhões", ref: "pt-0366" }, { word: "de", base: "de" }, { word: "trabalhadores", ref: "pt-0344" }, { word: "perderam", ref: "pt-0313" }, { word: "seus", ref: "pt-0048" }, { word: "empregos", ref: "pt-1867" }]
+  - id: "pt-9144"
+    target: "Talvez devesse me tornar pintor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Talvez", ref: "pt-0186" }, { word: "devesse", ref: "pt-0132" }, { word: "me", ref: "pt-0047" }, { word: "tornar", ref: "pt-0335" }, { word: "pintor", ref: "pt-0356" }]
+  - id: "pt-9145"
+    target: "Eu quero me tornar músico."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "me", ref: "pt-0047" }, { word: "tornar", ref: "pt-0335" }, { word: "músico", ref: "pt-0351" }]
+  - id: "pt-9146"
+    target: "Nós temos trinta empregados."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "trinta", ref: "pt-0361" }, { word: "empregados", ref: "pt-0346" }]
+  - id: "pt-9147"
+    target: "Meu pai é engenheiro e minha mãe é enfermeira."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "pai", ref: "pt-0070" }, { word: "é", base: "ser" }, { word: "engenheiro", ref: "pt-0349" }, { word: "e", ref: "pt-0005" }, { word: "minha", ref: "pt-0049" }, { word: "mãe", ref: "pt-0071" }, { word: "enfermeira", ref: "pt-0340" }]
+  - id: "pt-9148"
+    target: "Precisamos contratar mais três motoristas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Precisamos", ref: "pt-0138" }, { word: "contratar", ref: "pt-1911" }, { word: "mais", ref: "pt-0158" }, { word: "três", ref: "pt-0097" }, { word: "motoristas", ref: "pt-0347" }]
+  - id: "pt-9149"
+    target: "O ator e o médico estão doentes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "ator", ref: "pt-0352" }, { word: "e", ref: "pt-0005" }, { word: "médico", ref: "pt-0338" }, { word: "estão", ref: "pt-0122" }, { word: "doentes", ref: "pt-0266" }]
+  - id: "pt-9150"
+    target: "Nós costumávamos ter mais alunos aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "costumávamos", ref: "pt-1593" }, { word: "ter", ref: "pt-0123" }, { word: "mais", ref: "pt-0158" }, { word: "alunos", ref: "pt-0343" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9151"
+    target: "O papagaio acorda o cozinheiro cedo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "papagaio", ref: "pt-0647" }, { word: "acorda", ref: "pt-1027" }, { word: "cozinheiro", ref: "pt-0348" }, { word: "cedo", ref: "pt-0185" }]
+  - id: "pt-9152"
+    target: "Esse advogado tem muitos clientes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esse", ref: "pt-0057" }, { word: "advogado", ref: "pt-0339" }, { word: "tem", ref: "pt-0123" }, { word: "muitos", ref: "pt-0211" }, { word: "clientes", ref: "pt-1145" }]

@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-daily-life-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #404874, #1227715, #1311474, #1594013, #2923928, #4031497, #5254614, #5959400, #6715033, #8392485, #8591687, #8639311; English sentence ids #1361, #323809, #64041, #1598082, #2980746, #4016151, #2335898, #62598, #51874, #8389178, #1887937, #8567397"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9297"
+    target: "Quando eu acordei, eu estava triste."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "eu", ref: "pt-0003" }, { word: "acordei", ref: "pt-1027" }, { word: "estava", ref: "pt-0122" }, { word: "triste", ref: "pt-0252" }]
+  - id: "pt-9298"
+    target: "Desligue o despertador."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Desligue", ref: "pt-1560" }, { word: "o", base: "o" }, { word: "despertador", ref: "pt-1023" }]
+  - id: "pt-9299"
+    target: "Seu banho está pronto."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Seu", ref: "pt-0048" }, { word: "banho", ref: "pt-1024" }, { word: "está", ref: "pt-0122" }, { word: "pronto", ref: "pt-0200" }]
+  - id: "pt-9300"
+    target: "Quero um quarto com chuveiro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quero", ref: "pt-0128" }, { word: "um", base: "um" }, { word: "quarto", ref: "pt-0582" }, { word: "com", base: "com" }, { word: "chuveiro", ref: "pt-1025" }]
+  - id: "pt-9301"
+    target: "Nós nos vestimos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "nos", ref: "pt-0052" }, { word: "vestimos", ref: "pt-1030" }]
+  - id: "pt-9302"
+    target: "Talvez você devesse se deitar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Talvez", ref: "pt-0186" }, { word: "você", ref: "pt-0004" }, { word: "devesse", ref: "pt-0132" }, { word: "se", base: "se" }, { word: "deitar", ref: "pt-1029" }]
+  - id: "pt-9303"
+    target: "Tentei me levantar, mas caí novamente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tentei", ref: "pt-0153" }, { word: "me", ref: "pt-0047" }, { word: "levantar", ref: "pt-1028" }, { word: "mas", ref: "pt-0007" }, { word: "caí", ref: "pt-1617" }, { word: "novamente", ref: "pt-0198" }]
+  - id: "pt-9304"
+    target: "Eu me levantei cedo esta manhã."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "levantei", ref: "pt-1028" }, { word: "cedo", ref: "pt-0185" }, { word: "esta", ref: "pt-0053" }, { word: "manhã", ref: "pt-0279" }]
+  - id: "pt-9305"
+    target: "Onde posso comprar lanches?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "posso", ref: "pt-0126" }, { word: "comprar", ref: "pt-0143" }, { word: "lanches", ref: "pt-1022" }]
+  - id: "pt-9306"
+    target: "Me desculpe se eu acordei você."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Me", ref: "pt-0047" }, { word: "desculpe", ref: "pt-0018" }, { word: "se", base: "se" }, { word: "eu", ref: "pt-0003" }, { word: "acordei", ref: "pt-1027" }, { word: "você", ref: "pt-0004" }]
+  - id: "pt-9307"
+    target: "Eu estava tomando banho."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estava", ref: "pt-0122" }, { word: "tomando", ref: "pt-0315" }, { word: "banho", ref: "pt-1024" }]
+  - id: "pt-9308"
+    target: "Essa toalha absorve um pouco melhor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Essa", ref: "pt-0057" }, { word: "toalha", ref: "pt-1026" }, { word: "absorve", base: "absorver" }, { word: "um", base: "um" }, { word: "pouco", ref: "pt-0212" }, { word: "melhor", ref: "pt-0008" }]

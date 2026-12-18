@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-home-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #375168, #871364, #957786, #989911, #1417306, #3448022, #5242024, #5552704, #6095744, #7363170, #12036336, #12278561; English sentence ids #305493, #871363, #251764, #989912, #60175, #3327803, #1622694, #2245182, #36092, #528123, #11926591, #12277025"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9261"
+    target: "Eles não usam cadeiras ou mesas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "não", base: "não" }, { word: "usam", ref: "pt-0307" }, { word: "cadeiras", ref: "pt-0589" }, { word: "ou", ref: "pt-0006" }, { word: "mesas", ref: "pt-0588" }]
+  - id: "pt-9262"
+    target: "Esta cama está fria."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "cama", ref: "pt-0581" }, { word: "está", ref: "pt-0122" }, { word: "fria", ref: "pt-0245" }]
+  - id: "pt-9263"
+    target: "Meu quarto tem duas janelas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "quarto", ref: "pt-0582" }, { word: "tem", ref: "pt-0123" }, { word: "duas", ref: "pt-0096" }, { word: "janelas", ref: "pt-0580" }]
+  - id: "pt-9264"
+    target: "Casa suja, chão sujo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Casa", ref: "pt-0492" }, { word: "suja", ref: "pt-0249" }, { word: "chão", ref: "pt-0587" }, { word: "sujo", ref: "pt-0249" }]
+  - id: "pt-9265"
+    target: "Esta casa tem dois banheiros."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "casa", ref: "pt-0492" }, { word: "tem", ref: "pt-0123" }, { word: "dois", ref: "pt-0096" }, { word: "banheiros", ref: "pt-0584" }]
+  - id: "pt-9266"
+    target: "Você pode abrir essa porta?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "abrir", ref: "pt-0328" }, { word: "essa", ref: "pt-0057" }, { word: "porta", ref: "pt-0579" }]
+  - id: "pt-9267"
+    target: "Essa parede está fria."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Essa", ref: "pt-0057" }, { word: "parede", ref: "pt-0586" }, { word: "está", ref: "pt-0122" }, { word: "fria", ref: "pt-0245" }]
+  - id: "pt-9268"
+    target: "Fecha essa gaveta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Fecha", ref: "pt-1557" }, { word: "essa", ref: "pt-0057" }, { word: "gaveta", ref: "pt-0594" }]
+  - id: "pt-9269"
+    target: "Que escada estreita!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "escada", ref: "pt-0599" }, { word: "estreita", ref: "pt-1841" }]
+  - id: "pt-9270"
+    target: "Precisamos comprar um novo tapete para esta sala."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Precisamos", ref: "pt-0138" }, { word: "comprar", ref: "pt-0143" }, { word: "um", base: "um" }, { word: "novo", ref: "pt-0235" }, { word: "tapete", ref: "pt-0597" }, { word: "para", base: "para" }, { word: "esta", ref: "pt-0053" }, { word: "sala", ref: "pt-0583" }]
+  - id: "pt-9271"
+    target: "Este quarto tem cortinas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "quarto", ref: "pt-0582" }, { word: "tem", ref: "pt-0123" }, { word: "cortinas", ref: "pt-0593" }]
+  - id: "pt-9272"
+    target: "Não há luz."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "há", ref: "pt-0130" }, { word: "luz", ref: "pt-0598" }]

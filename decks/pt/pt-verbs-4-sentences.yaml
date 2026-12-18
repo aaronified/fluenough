@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-verbs-4-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1382069, #2403569, #2669172, #3542661, #3805545, #5450961, #7530886, #8208429, #8288619, #8339653, #8497682, #8622059; English sentence ids #12082075, #2402233, #12549274, #3542660, #3730509, #5450512, #5001421, #8208437, #8279958, #8226831, #8456779, #8599843"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9777"
+    target: "Eu só posso oferecer pouco."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "só", ref: "pt-0229" }, { word: "posso", ref: "pt-0126" }, { word: "oferecer", ref: "pt-3156" }, { word: "pouco", ref: "pt-0212" }]
+  - id: "pt-9778"
+    target: "Você deveria ter me consultado primeiro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deveria", ref: "pt-0132" }, { word: "ter", ref: "pt-0123" }, { word: "me", ref: "pt-0047" }, { word: "consultado", ref: "pt-3116" }, { word: "primeiro", ref: "pt-0183" }]
+  - id: "pt-9779"
+    target: "Você pede, eu obedeço."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pede", ref: "pt-0305" }, { word: "eu", ref: "pt-0003" }, { word: "obedeço", ref: "pt-3151" }]
+  - id: "pt-9780"
+    target: "Quanto mais temos, menos possuímos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quanto", ref: "pt-0037" }, { word: "mais", ref: "pt-0158" }, { word: "temos", ref: "pt-0123" }, { word: "menos", ref: "pt-0219" }, { word: "possuímos", ref: "pt-3162" }]
+  - id: "pt-9781"
+    target: "Você está tentando me provocar?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "tentando", ref: "pt-0153" }, { word: "me", ref: "pt-0047" }, { word: "provocar", ref: "pt-3167" }]
+  - id: "pt-9782"
+    target: "Obtivemos o que merecíamos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Obtivemos", ref: "pt-3154" }, { word: "o", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "merecíamos", ref: "pt-3149" }]
+  - id: "pt-9783"
+    target: "Nós precisamos estar preparados."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "precisamos", ref: "pt-0138" }, { word: "estar", ref: "pt-0122" }, { word: "preparados", ref: "pt-3163" }]
+  - id: "pt-9784"
+    target: "Você sabe onde coloquei minha chave?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "sabe", ref: "pt-0129" }, { word: "onde", ref: "pt-0036" }, { word: "coloquei", ref: "pt-3108" }, { word: "minha", ref: "pt-0049" }, { word: "chave", ref: "pt-0539" }]
+  - id: "pt-9785"
+    target: "Eu percebi que estava sendo observado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "percebi", ref: "pt-3159" }, { word: "que", base: "que" }, { word: "estava", ref: "pt-0122" }, { word: "sendo", base: "ser" }, { word: "observado", ref: "pt-3153" }]
+  - id: "pt-9786"
+    target: "Eu só quero te manter seguro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "só", ref: "pt-0229" }, { word: "quero", ref: "pt-0128" }, { word: "te", ref: "pt-0056" }, { word: "manter", ref: "pt-3147" }, { word: "seguro", ref: "pt-1808" }]
+  - id: "pt-9787"
+    target: "Como você adquiriu esses livros?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "você", ref: "pt-0004" }, { word: "adquiriu", ref: "pt-3099" }, { word: "esses", ref: "pt-0057" }, { word: "livros", ref: "pt-0538" }]
+  - id: "pt-9788"
+    target: "Planejamos permanecer abertos até vendermos tudo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Planejamos", ref: "pt-1916" }, { word: "permanecer", ref: "pt-3160" }, { word: "abertos", ref: "pt-0328" }, { word: "até", ref: "pt-0169" }, { word: "vendermos", ref: "pt-1167" }, { word: "tudo", ref: "pt-0227" }]

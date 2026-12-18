@@ -1,0 +1,76 @@
+# Sources read: 11 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-eating-out-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #341266, #1394551, #1649390, #2594805, #2634442, #3706131, #4897231, #5025039, #8763349, #8831720, #11177252; English sentence ids #2423, #325782, #435098, #2583340, #2632977, #2549344, #3424166, #2543282, #2254655, #8831718, #11177246"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9369"
+    target: "Você deixou gorjeta?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deixou", ref: "pt-0145" }, { word: "gorjeta", ref: "pt-1265" }]
+  - id: "pt-9370"
+    target: "Você tem alguma pergunta sobre o cardápio?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "alguma", ref: "pt-0215" }, { word: "pergunta", ref: "pt-1368" }, { word: "sobre", base: "sobre" }, { word: "o", base: "o" }, { word: "cardápio", ref: "pt-1261" }]
+  - id: "pt-9371"
+    target: "Aqui está o seu cardápio."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Aqui", ref: "pt-0161" }, { word: "está", ref: "pt-0122" }, { word: "o", base: "o" }, { word: "seu", ref: "pt-0048" }, { word: "cardápio", ref: "pt-1261" }]
+  - id: "pt-9372"
+    target: "O bar fecha logo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "bar", ref: "pt-1257" }, { word: "fecha", ref: "pt-1557" }, { word: "logo", ref: "pt-0189" }]
+  - id: "pt-9373"
+    target: "Eles foram a um bar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "foram", ref: "pt-0125" }, { word: "a", base: "a" }, { word: "um", base: "um" }, { word: "bar", ref: "pt-1257" }]
+  - id: "pt-9374"
+    target: "Eu pagarei minha conta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "pagarei", ref: "pt-1168" }, { word: "minha", ref: "pt-0049" }, { word: "conta", ref: "pt-1264" }]
+  - id: "pt-9375"
+    target: "O bar está lotado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "bar", ref: "pt-1257" }, { word: "está", ref: "pt-0122" }, { word: "lotado", ref: "pt-2296" }]
+  - id: "pt-9376"
+    target: "Quem vai pagar a conta?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quem", base: "quem" }, { word: "vai", ref: "pt-0125" }, { word: "pagar", ref: "pt-1168" }, { word: "a", base: "a" }, { word: "conta", ref: "pt-1264" }]
+  - id: "pt-9377"
+    target: "Cadê minha gorjeta?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cadê", base: "cadê" }, { word: "minha", ref: "pt-0049" }, { word: "gorjeta", ref: "pt-1265" }]
+  - id: "pt-9378"
+    target: "Poderia nos trazer o menu?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Poderia", ref: "pt-0126" }, { word: "nos", ref: "pt-0052" }, { word: "trazer", ref: "pt-1571" }, { word: "o", base: "o" }, { word: "menu", ref: "pt-1262" }]
+  - id: "pt-9379"
+    target: "O que inclui o menu?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "inclui", ref: "pt-3140" }, { word: "menu", ref: "pt-1262" }]

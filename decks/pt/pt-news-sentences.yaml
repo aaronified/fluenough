@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-news-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1070388, #1196470, #2300836, #2947991, #2973902, #4918620, #4997436, #4997660, #5098538, #5350372, #11509219, #868918; English sentence ids #974575, #277221, #2300738, #1461850, #2970422, #2011285, #4501651, #3823518, #306111, #263670, #11509215, #29175"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9561"
+    target: "Tive maus resultados este ano."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tive", ref: "pt-0123" }, { word: "maus", ref: "pt-0234" }, { word: "resultados", ref: "pt-2151" }, { word: "este", ref: "pt-0053" }, { word: "ano", ref: "pt-0285" }]
+  - id: "pt-9562"
+    target: "Terremotos e enchentes são desastres naturais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Terremotos", ref: "pt-2141" }, { word: "e", ref: "pt-0005" }, { word: "enchentes", ref: "pt-1058" }, { word: "são", base: "ser" }, { word: "desastres", ref: "pt-2138" }, { word: "naturais", base: "natural" }]
+  - id: "pt-9563"
+    target: "Eu posso te dar úteis informações."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "posso", ref: "pt-0126" }, { word: "te", ref: "pt-0056" }, { word: "dar", ref: "pt-0133" }, { word: "úteis", ref: "pt-1809" }, { word: "informações", ref: "pt-2128" }]
+  - id: "pt-9565"
+    target: "Há muitos crimes em cidades grandes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "muitos", ref: "pt-0211" }, { word: "crimes", ref: "pt-2161" }, { word: "em", base: "em" }, { word: "cidades", ref: "pt-0493" }, { word: "grandes", ref: "pt-0237" }]
+  - id: "pt-9566"
+    target: "Eu li este artigo ontem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "li", ref: "pt-0310" }, { word: "este", ref: "pt-0053" }, { word: "artigo", ref: "pt-2113" }, { word: "ontem", ref: "pt-0176" }]
+  - id: "pt-9567"
+    target: "Nós queremos paz."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "queremos", ref: "pt-0128" }, { word: "paz", ref: "pt-2156" }]
+  - id: "pt-9568"
+    target: "Nós recebemos algumas más notícias hoje."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "recebemos", ref: "pt-1186" }, { word: "algumas", ref: "pt-0215" }, { word: "más", ref: "pt-0234" }, { word: "notícias", ref: "pt-2107" }, { word: "hoje", ref: "pt-0165" }]
+  - id: "pt-9569"
+    target: "Não houve investigação."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "houve", ref: "pt-0130" }, { word: "investigação", ref: "pt-2170" }]
+  - id: "pt-9570"
+    target: "Eles estavam escutando rádio."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "estavam", ref: "pt-0122" }, { word: "escutando", ref: "pt-1594" }, { word: "rádio", ref: "pt-2121" }]
+  - id: "pt-9571"
+    target: "Você sabe como o acidente aconteceu?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "sabe", ref: "pt-0129" }, { word: "como", ref: "pt-0033" }, { word: "o", base: "o" }, { word: "acidente", ref: "pt-2135" }, { word: "aconteceu", ref: "pt-0156" }]
+  - id: "pt-9572"
+    target: "Esta loja vende jornais e revistas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "loja", ref: "pt-0495" }, { word: "vende", ref: "pt-1167" }, { word: "jornais", ref: "pt-2108" }, { word: "e", ref: "pt-0005" }, { word: "revistas", ref: "pt-2109" }]
+  - id: "pt-9815"
+    target: "Nosso país está em crise."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nosso", ref: "pt-0065" }, { word: "país", ref: "pt-0499" }, { word: "está", ref: "pt-0122" }, { word: "em", base: "em" }, { word: "crise", ref: "pt-2134" }]
