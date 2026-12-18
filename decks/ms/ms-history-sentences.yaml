@@ -1,0 +1,46 @@
+# Sources read: 6 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-history-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #9502108, #4563373, #4626473, #2912861, #8927096, #8927099; English sentence ids #8480563, #16289, #4625620, #3936217, #261833, #261834"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8589"
+    target: "Dia menjadi wira."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "menjadi", ref: "ms-1375" }, { word: "wira", ref: "ms-4041" }]
+  - id: "ms-8590"
+    target: "Awak belajar bahasa Inggeris?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Awak", ref: "ms-0046" }, { word: "belajar", ref: "ms-0152" }, { word: "bahasa", ref: "ms-0127" }, { word: "Inggeris", ref: "ms-4022" }]
+  - id: "ms-8591"
+    target: "Dia mengajar kita bahasa Inggeris."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "mengajar", ref: "ms-1253" }, { word: "kita", ref: "ms-0049" }, { word: "bahasa", ref: "ms-0127" }, { word: "Inggeris", ref: "ms-4022" }]
+  - id: "ms-8592"
+    target: "Kami belajar Bahasa Inggeris setiap hari."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kami", ref: "ms-0050" }, { word: "belajar", ref: "ms-0152" }, { word: "Bahasa", ref: "ms-0127" }, { word: "Inggeris", ref: "ms-4022" }, { word: "setiap", ref: "ms-0059" }, { word: "hari", ref: "ms-0403" }]
+  - id: "ms-8593"
+    target: "Saya belajar bahasa Inggeris setiap hari."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "belajar", ref: "ms-0152" }, { word: "bahasa", ref: "ms-0127" }, { word: "Inggeris", ref: "ms-4022" }, { word: "setiap", ref: "ms-0059" }, { word: "hari", ref: "ms-0403" }]
+  - id: "ms-8594"
+    target: "Saya belajar Bahasa Inggeris setengah jam setiap hari."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "belajar", ref: "ms-0152" }, { word: "Bahasa", ref: "ms-0127" }, { word: "Inggeris", ref: "ms-4022" }, { word: "setengah", ref: "ms-0121" }, { word: "jam", ref: "ms-0406" }, { word: "setiap", ref: "ms-0059" }, { word: "hari", ref: "ms-0403" }]
