@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-housing-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #2998185, #3389903, #3551325, #3755640, #4908098, #8547186, #8832416, #9937932, #10062754, #10100852, #11196507, #14023075; English sentence ids #255804, #3331083, #2268160, #2376144, #2308001, #8546044, #6330465, #9937699, #8257086, #8580028, #8080323, #14023109"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9741"
+    target: "Eu prefiro mobília moderna."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "prefiro", ref: "pt-1579" }, { word: "mobília", ref: "pt-2993" }, { word: "moderna", ref: "pt-1812" }]
+  - id: "pt-9742"
+    target: "Você nos despejou."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "nos", ref: "pt-0052" }, { word: "despejou", ref: "pt-3000" }]
+  - id: "pt-9743"
+    target: "O térreo estava inundado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "térreo", ref: "pt-2966" }, { word: "estava", ref: "pt-0122" }, { word: "inundado", base: "inundar" }]
+  - id: "pt-9744"
+    target: "Conheço o proprietário."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Conheço", ref: "pt-0148" }, { word: "o", base: "o" }, { word: "proprietário", ref: "pt-2989" }]
+  - id: "pt-9745"
+    target: "Eu fechei o portão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "fechei", ref: "pt-1557" }, { word: "o", base: "o" }, { word: "portão", ref: "pt-2975" }]
+  - id: "pt-9746"
+    target: "Eu limpei meu apartamento ontem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "limpei", ref: "pt-1462" }, { word: "meu", ref: "pt-0049" }, { word: "apartamento", ref: "pt-2963" }, { word: "ontem", ref: "pt-0176" }]
+  - id: "pt-9747"
+    target: "Minha casa tem duas despensas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "casa", ref: "pt-0492" }, { word: "tem", ref: "pt-0123" }, { word: "duas", ref: "pt-0096" }, { word: "despensas", ref: "pt-3004" }]
+  - id: "pt-9748"
+    target: "Devemos construir pontes, não muros."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Devemos", ref: "pt-0132" }, { word: "construir", ref: "pt-2996" }, { word: "pontes", ref: "pt-0461" }, { word: "não", base: "não" }, { word: "muros", ref: "pt-2976" }]
+  - id: "pt-9749"
+    target: "Esta casa tem porão?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "casa", ref: "pt-0492" }, { word: "tem", ref: "pt-0123" }, { word: "porão", ref: "pt-2973" }]
+  - id: "pt-9750"
+    target: "Eu vou para a garagem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "vou", ref: "pt-0125" }, { word: "para", base: "para" }, { word: "a", base: "a" }, { word: "garagem", ref: "pt-2972" }]
+  - id: "pt-9751"
+    target: "Pinte o teto primeiro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pinte", ref: "pt-1424" }, { word: "o", base: "o" }, { word: "teto", ref: "pt-2978" }, { word: "primeiro", ref: "pt-0183" }]
+  - id: "pt-9752"
+    target: "Em que andar fica seu apartamento?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Em", base: "em" }, { word: "que", ref: "pt-0032" }, { word: "andar", ref: "pt-2965" }, { word: "fica", base: "ficar" }, { word: "seu", ref: "pt-0048" }, { word: "apartamento", ref: "pt-2963" }]

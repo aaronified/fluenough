@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-body-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #405596, #406523, #931950, #963525, #2434024, #2871424, #3464074, #4351178, #8222114, #9483630, #12390762, #13600305; English sentence ids #6136, #395208, #268673, #6684658, #2429867, #2871394, #322341, #4351152, #8222226, #9483644, #12376985, #2226329"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9225"
+    target: "Olho por olho, dente por dente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Olho", ref: "pt-0464" }, { word: "por", base: "por" }, { word: "dente", ref: "pt-0468" }]
+  - id: "pt-9226"
+    target: "Girafas têm pescoços muito longos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Girafas", ref: "pt-0650" }, { word: "têm", ref: "pt-0123" }, { word: "pescoços", ref: "pt-0470" }, { word: "muito", ref: "pt-0211" }, { word: "longos", ref: "pt-0254" }]
+  - id: "pt-9227"
+    target: "Minha garganta dói quando eu engulo algo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "garganta", ref: "pt-0491" }, { word: "dói", ref: "pt-1250" }, { word: "quando", ref: "pt-0034" }, { word: "eu", ref: "pt-0003" }, { word: "engulo", ref: "pt-1624" }, { word: "algo", ref: "pt-0063" }]
+  - id: "pt-9228"
+    target: "Boca fechada não entra mosca."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Boca", ref: "pt-0466" }, { word: "fechada", ref: "pt-1557" }, { word: "não", ref: "pt-0002" }, { word: "entra", ref: "pt-0332" }, { word: "mosca", ref: "pt-0639" }]
+  - id: "pt-9229"
+    target: "Eu quero segurar sua mão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "segurar", ref: "pt-1568" }, { word: "sua", ref: "pt-0048" }, { word: "mão", ref: "pt-0473" }]
+  - id: "pt-9230"
+    target: "Meu cabelo ainda está molhado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "cabelo", ref: "pt-0469" }, { word: "ainda", ref: "pt-0163" }, { word: "está", ref: "pt-0122" }, { word: "molhado", ref: "pt-1069" }]
+  - id: "pt-9231"
+    target: "Minha irmã tem pernas compridas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "irmã", ref: "pt-0073" }, { word: "tem", ref: "pt-0123" }, { word: "pernas", ref: "pt-0478" }, { word: "compridas", ref: "pt-1525" }]
+  - id: "pt-9232"
+    target: "Meus pés estão sempre frios."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meus", ref: "pt-0049" }, { word: "pés", ref: "pt-0480" }, { word: "estão", ref: "pt-0122" }, { word: "sempre", ref: "pt-0168" }, { word: "frios", ref: "pt-0245" }]
+  - id: "pt-9233"
+    target: "Meu corpo tem sua própria sabedoria."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "corpo", ref: "pt-0486" }, { word: "tem", ref: "pt-0123" }, { word: "sua", ref: "pt-0048" }, { word: "própria", ref: "pt-1826" }, { word: "sabedoria", ref: "pt-3233" }]
+  - id: "pt-9234"
+    target: "Minha cabeça está doendo muito."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "cabeça", ref: "pt-0462" }, { word: "está", ref: "pt-0122" }, { word: "doendo", ref: "pt-1250" }, { word: "muito", ref: "pt-0211" }]
+  - id: "pt-9235"
+    target: "Minhas costas e ombros doem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minhas", ref: "pt-0049" }, { word: "costas", ref: "pt-0476" }, { word: "e", ref: "pt-0005" }, { word: "ombros", ref: "pt-0471" }, { word: "doem", ref: "pt-1250" }]
+  - id: "pt-9236"
+    target: "Eu mordi minha lingua."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "mordi", ref: "pt-1622" }, { word: "minha", ref: "pt-0049" }, { word: "lingua", ref: "pt-0485" }]

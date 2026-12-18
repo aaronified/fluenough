@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-chores-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1470086, #1648758, #1926934, #2594728, #7308497, #7449647, #8283810, #10756169, #11435968, #11915457, #12218269, #13397883; English sentence ids #1155828, #1647759, #260438, #2594169, #680972, #7325350, #8282453, #7407227, #64843, #8127699, #7308507, #12479792"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9429"
+    target: "Deveríamos nos organizar mais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Deveríamos", ref: "pt-0132" }, { word: "nos", ref: "pt-0052" }, { word: "organizar", ref: "pt-1467" }, { word: "mais", ref: "pt-0158" }]
+  - id: "pt-9430"
+    target: "Limpe sua própria bagunça."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Limpe", ref: "pt-1462" }, { word: "sua", ref: "pt-0048" }, { word: "própria", ref: "pt-1826" }, { word: "bagunça", ref: "pt-1483" }]
+  - id: "pt-9431"
+    target: "Eu o fiz varrer o chão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "o", base: "o" }, { word: "fiz", ref: "pt-0124" }, { word: "varrer", ref: "pt-1463" }, { word: "chão", ref: "pt-0587" }]
+  - id: "pt-9432"
+    target: "Eles dormem em camas separadas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "dormem", ref: "pt-0318" }, { word: "em", base: "em" }, { word: "camas", ref: "pt-0581" }, { word: "separadas", ref: "pt-1497" }]
+  - id: "pt-9433"
+    target: "Você pode consertar nossa pia?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "consertar", ref: "pt-1477" }, { word: "nossa", ref: "pt-0065" }, { word: "pia", ref: "pt-1459" }]
+  - id: "pt-9434"
+    target: "Você está carregando muito dinheiro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "carregando", ref: "pt-1478" }, { word: "muito", ref: "pt-0211" }, { word: "dinheiro", ref: "pt-0436" }]
+  - id: "pt-9435"
+    target: "Eu queria polir meus sapatos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "queria", ref: "pt-0128" }, { word: "polir", ref: "pt-1473" }, { word: "meus", ref: "pt-0049" }, { word: "sapatos", ref: "pt-0601" }]
+  - id: "pt-9436"
+    target: "Eles tiraram seus casacos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "tiraram", ref: "pt-1468" }, { word: "seus", ref: "pt-0048" }, { word: "casacos", ref: "pt-0608" }]
+  - id: "pt-9437"
+    target: "Guarde seus brinquedos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Guarde", ref: "pt-1465" }, { word: "seus", ref: "pt-0048" }, { word: "brinquedos", ref: "pt-0562" }]
+  - id: "pt-9438"
+    target: "Meu teclado está cheio de sujeira."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "teclado", ref: "pt-0568" }, { word: "está", ref: "pt-0122" }, { word: "cheio", ref: "pt-0246" }, { word: "de", base: "de" }, { word: "sujeira", ref: "pt-1484" }]
+  - id: "pt-9439"
+    target: "Nossa aldeia está afogada em lixo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nossa", ref: "pt-0065" }, { word: "aldeia", ref: "pt-0510" }, { word: "está", ref: "pt-0122" }, { word: "afogada", ref: "pt-3047" }, { word: "em", base: "em" }, { word: "lixo", ref: "pt-1456" }]
+  - id: "pt-9440"
+    target: "Até o sol tem manchas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Até", ref: "pt-0169" }, { word: "o", base: "o" }, { word: "sol", ref: "pt-1044" }, { word: "tem", ref: "pt-0123" }, { word: "manchas", ref: "pt-1487" }]

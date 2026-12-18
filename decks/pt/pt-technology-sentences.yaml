@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-technology-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1557795, #1926726, #3186221, #3394067, #3430085, #4899958, #5471725, #7094006, #7448311, #7730124, #10974152, #14011612; English sentence ids #69506, #45368, #247418, #14014937, #3261051, #2954564, #4665391, #8912294, #51627, #2240853, #10974148, #10969260"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9621"
+    target: "Você tem boa memória."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "boa", ref: "pt-0008" }, { word: "memória", ref: "pt-2421" }]
+  - id: "pt-9622"
+    target: "O homem tentou instalar sua própria antena."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "homem", ref: "pt-0091" }, { word: "tentou", ref: "pt-0153" }, { word: "instalar", ref: "pt-1664" }, { word: "sua", ref: "pt-0048" }, { word: "própria", ref: "pt-1826" }, { word: "antena", ref: "pt-2424" }]
+  - id: "pt-9623"
+    target: "Nosso foguete está sendo construído."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nosso", ref: "pt-0065" }, { word: "foguete", ref: "pt-2430" }, { word: "está", ref: "pt-0122" }, { word: "sendo", base: "ser" }, { word: "construído", ref: "pt-2996" }]
+  - id: "pt-9624"
+    target: "Você está estudando em quais sites?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "estudando", ref: "pt-0302" }, { word: "em", base: "em" }, { word: "quais", ref: "pt-0038" }, { word: "sites", ref: "pt-2405" }]
+  - id: "pt-9625"
+    target: "O servidor caiu novamente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "servidor", ref: "pt-2404" }, { word: "caiu", ref: "pt-1617" }, { word: "novamente", ref: "pt-0198" }]
+  - id: "pt-9626"
+    target: "Você insulta minha inteligência."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "insulta", base: "insultar" }, { word: "minha", ref: "pt-0049" }, { word: "inteligência", ref: "pt-2453" }]
+  - id: "pt-9627"
+    target: "Nós precisamos mudar o sistema."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "precisamos", ref: "pt-0138" }, { word: "mudar", ref: "pt-0334" }, { word: "o", base: "o" }, { word: "sistema", ref: "pt-2411" }]
+  - id: "pt-9628"
+    target: "Leia esta página."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Leia", ref: "pt-0310" }, { word: "esta", ref: "pt-0053" }, { word: "página", ref: "pt-2406" }]
+  - id: "pt-9629"
+    target: "Esportes ajudam a desenvolver nossos músculos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esportes", ref: "pt-1392" }, { word: "ajudam", ref: "pt-0150" }, { word: "a", base: "a" }, { word: "desenvolver", ref: "pt-2443" }, { word: "nossos", ref: "pt-0065" }, { word: "músculos", ref: "pt-2001" }]
+  - id: "pt-9630"
+    target: "Eu tentei te salvar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tentei", ref: "pt-0153" }, { word: "te", ref: "pt-0056" }, { word: "salvar", ref: "pt-2440" }]
+  - id: "pt-9631"
+    target: "Você aprenderá a usar esses dispositivos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "aprenderá", ref: "pt-0154" }, { word: "a", base: "a" }, { word: "usar", ref: "pt-0307" }, { word: "esses", ref: "pt-0057" }, { word: "dispositivos", ref: "pt-2400" }]
+  - id: "pt-9632"
+    target: "Esqueceu sua senha?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esqueceu", ref: "pt-0320" }, { word: "sua", ref: "pt-0048" }, { word: "senha", ref: "pt-2408" }]

@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-numbers-big-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #730802, #1232179, #2422119, #3274553, #3672836, #4256091, #4899690, #5150086, #6790186, #6958185, #7372111, #8923099; English sentence ids #622303, #1232174, #2415133, #3276060, #806898, #1181022, #2646680, #4496957, #6790060, #5483652, #6064903, #8923096"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9153"
+    target: "Dez, vinte, trinta, quarenta, cinquenta, sessenta, setenta, oitenta, noventa, cem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dez", ref: "pt-0099" }, { word: "vinte", ref: "pt-0103" }, { word: "trinta", ref: "pt-0361" }, { word: "quarenta", ref: "pt-0363" }, { word: "cinquenta", ref: "pt-0362" }, { word: "sessenta", ref: "pt-0365" }, { word: "setenta", ref: "pt-0368" }, { word: "oitenta", ref: "pt-0364" }, { word: "noventa", ref: "pt-0367" }, { word: "cem", ref: "pt-0358" }]
+  - id: "pt-9154"
+    target: "Agora somos sete bilhões."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Agora", ref: "pt-0164" }, { word: "somos", base: "ser" }, { word: "sete", ref: "pt-0102" }, { word: "bilhões", ref: "pt-0369" }]
+  - id: "pt-9155"
+    target: "Há dois mil livros."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "dois", ref: "pt-0096" }, { word: "mil", ref: "pt-0359" }, { word: "livros", ref: "pt-0538" }]
+  - id: "pt-9156"
+    target: "Você poderia me emprestar três mil dólares?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "poderia", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "emprestar", ref: "pt-1574" }, { word: "três", ref: "pt-0097" }, { word: "mil", ref: "pt-0359" }, { word: "dólares", ref: "pt-0439" }]
+  - id: "pt-9157"
+    target: "Sessenta museus novos abriram."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sessenta", ref: "pt-0365" }, { word: "museus", ref: "pt-0508" }, { word: "novos", ref: "pt-0235" }, { word: "abriram", ref: "pt-0328" }]
+  - id: "pt-9158"
+    target: "Há cinquenta estrelas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "cinquenta", ref: "pt-0362" }, { word: "estrelas", ref: "pt-1776" }]
+  - id: "pt-9159"
+    target: "Você tem trinta dias."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "trinta", ref: "pt-0361" }, { word: "dias", ref: "pt-0277" }]
+  - id: "pt-9160"
+    target: "Custa exatamente três mil dólares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Custa", ref: "pt-1169" }, { word: "exatamente", ref: "pt-0202" }, { word: "três", ref: "pt-0097" }, { word: "mil", ref: "pt-0359" }, { word: "dólares", ref: "pt-0439" }]
+  - id: "pt-9161"
+    target: "Este livro me custou trinta dólares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "livro", ref: "pt-0538" }, { word: "me", ref: "pt-0047" }, { word: "custou", ref: "pt-1169" }, { word: "trinta", ref: "pt-0361" }, { word: "dólares", ref: "pt-0439" }]
+  - id: "pt-9162"
+    target: "Poderia valer milhões."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Poderia", ref: "pt-0126" }, { word: "valer", ref: "pt-1599" }, { word: "milhões", ref: "pt-0366" }]
+  - id: "pt-9163"
+    target: "Você poderia me emprestar trinta dólares?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "poderia", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "emprestar", ref: "pt-1574" }, { word: "trinta", ref: "pt-0361" }, { word: "dólares", ref: "pt-0439" }]
+  - id: "pt-9164"
+    target: "Você disse setenta ou dezessete?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "disse", ref: "pt-0127" }, { word: "setenta", ref: "pt-0368" }, { word: "ou", ref: "pt-0006" }, { word: "dezessete", ref: "pt-0113" }]

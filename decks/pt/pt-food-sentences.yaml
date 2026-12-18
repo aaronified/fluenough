@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-food-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #380396, #921970, #1063062, #1112705, #1322268, #4734422, #7346798, #8606459, #8735954, #8911734, #11406633, #11651419; English sentence ids #29630, #680579, #8350097, #1112704, #1128746, #4734147, #5119634, #6356856, #8734699, #8890046, #8456617, #11651418"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9165"
+    target: "Você prefere maçãs ou bananas?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "prefere", ref: "pt-1579" }, { word: "maçãs", ref: "pt-0395" }, { word: "ou", ref: "pt-0006" }, { word: "bananas", ref: "pt-0382" }]
+  - id: "pt-9167"
+    target: "Este bolo contém farinha, leite, ovos e açúcar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "bolo", ref: "pt-0400" }, { word: "contém", base: "conter" }, { word: "farinha", ref: "pt-0407" }, { word: "leite", ref: "pt-0376" }, { word: "ovos", ref: "pt-0394" }, { word: "e", ref: "pt-0005" }, { word: "açúcar", ref: "pt-0379" }]
+  - id: "pt-9168"
+    target: "Prefiro refrigerante a suco."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Prefiro", ref: "pt-1579" }, { word: "refrigerante", ref: "pt-0412" }, { word: "a", base: "a" }, { word: "suco", ref: "pt-0390" }]
+  - id: "pt-9169"
+    target: "Vou comprar carne, queijo e tomates."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vou", ref: "pt-0125" }, { word: "comprar", ref: "pt-0143" }, { word: "carne", ref: "pt-0374" }, { word: "queijo", ref: "pt-0392" }, { word: "e", ref: "pt-0005" }, { word: "tomates", ref: "pt-0398" }]
+  - id: "pt-9170"
+    target: "Traga pizza e cerveja!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Traga", ref: "pt-1571" }, { word: "pizza", ref: "pt-0403" }, { word: "e", ref: "pt-0005" }, { word: "cerveja", ref: "pt-0389" }]
+  - id: "pt-9171"
+    target: "Você pode servir esta refeição sem sal?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "servir", base: "servir" }, { word: "esta", ref: "pt-0053" }, { word: "refeição", ref: "pt-0371" }, { word: "sem", base: "sem" }, { word: "sal", ref: "pt-0378" }]
+  - id: "pt-9172"
+    target: "Eu comprei legumes, carne e manteiga."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "comprei", ref: "pt-0143" }, { word: "legumes", ref: "pt-0405" }, { word: "carne", base: "carne" }, { word: "e", ref: "pt-0005" }, { word: "manteiga", ref: "pt-0388" }]
+  - id: "pt-9173"
+    target: "Eu comi bife e salada."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "comi", ref: "pt-0144" }, { word: "bife", ref: "pt-0425" }, { word: "e", ref: "pt-0005" }, { word: "salada", ref: "pt-0381" }]
+  - id: "pt-9174"
+    target: "Eu quero beber chá ou café."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "beber", ref: "pt-0322" }, { word: "chá", ref: "pt-0401" }, { word: "ou", ref: "pt-0006" }, { word: "café", ref: "pt-0377" }]
+  - id: "pt-9175"
+    target: "Eu comprei comida para o almoço."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "comprei", ref: "pt-0143" }, { word: "comida", ref: "pt-0370" }, { word: "para", base: "para" }, { word: "o", base: "o" }, { word: "almoço", ref: "pt-0372" }]
+  - id: "pt-9176"
+    target: "Temos vinho, cerveja, limonada e água."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Temos", ref: "pt-0123" }, { word: "vinho", ref: "pt-0399" }, { word: "cerveja", ref: "pt-0389" }, { word: "limonada", ref: "pt-0431" }, { word: "e", ref: "pt-0005" }, { word: "água", ref: "pt-0010" }]
+  - id: "pt-9807"
+    target: "Comemos todo o arroz, mas deixamos o feijão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Comemos", ref: "pt-0144" }, { word: "todo", base: "todo" }, { word: "o", base: "o" }, { word: "arroz", ref: "pt-0375" }, { word: "mas", ref: "pt-0007" }, { word: "deixamos", ref: "pt-0145" }, { word: "feijão", ref: "pt-0406" }]
