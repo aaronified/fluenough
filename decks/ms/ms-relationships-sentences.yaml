@@ -1,0 +1,28 @@
+# Sources read: 3 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-relationships-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #10586335, #1465659, #10727809; English sentence ids #6537505, #337076, #3129732"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8595"
+    target: "Saya yang bongsu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "yang", ref: "ms-0210" }, { word: "bongsu", ref: "ms-4192" }]
+  - id: "ms-8596"
+    target: "Dia seorang yang degil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "seorang", ref: "ms-0292" }, { word: "yang", ref: "ms-0210" }, { word: "degil", ref: "ms-4205" }]
+  - id: "ms-8597"
+    target: "Kebetulan berlaku setiap hari."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kebetulan", ref: "ms-4181" }, { word: "berlaku", ref: "ms-1382" }, { word: "setiap", ref: "ms-0059" }, { word: "hari", ref: "ms-0403" }]

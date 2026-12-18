@@ -1,0 +1,28 @@
+# Sources read: 3 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-everyday-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #9186385, #13683401, #661225; English sentence ids #4397518, #37659, #314270"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8500"
+    target: "Kita boleh buat."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kita", ref: "ms-0049" }, { word: "boleh", ref: "ms-0143" }, { word: "buat", ref: "ms-0153" }]
+  - id: "ms-8501"
+    target: "Makan dan minum."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Makan", ref: "ms-0149" }, { word: "dan", ref: "ms-0010" }, { word: "minum", ref: "ms-0164" }]
+  - id: "ms-8502"
+    target: "Dia mahu saya datang."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "mahu", ref: "ms-0147" }, { word: "saya", ref: "ms-0003" }, { word: "datang", ref: "ms-0151" }]

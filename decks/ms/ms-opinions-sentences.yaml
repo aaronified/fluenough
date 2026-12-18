@@ -1,0 +1,28 @@
+# Sources read: 3 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-opinions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #10302214, #10862339, #972192; English sentence ids #2413452, #20435, #40695"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8586"
+    target: "Saya boleh baca fikiran."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "boleh", ref: "ms-0143" }, { word: "baca", ref: "ms-0185" }, { word: "fikiran", ref: "ms-3261" }]
+  - id: "ms-8587"
+    target: "Bukan niat saya untuk kembali."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bukan", ref: "ms-0033" }, { word: "niat", ref: "ms-3300" }, { word: "saya", ref: "ms-0003" }, { word: "untuk", ref: "ms-0212" }, { word: "kembali", ref: "ms-1392" }]
+  - id: "ms-8588"
+    target: "Sekalipun dia sibuk, dia akan datang."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sekalipun", ref: "ms-3291" }, { word: "dia", ref: "ms-0045" }, { word: "sibuk", ref: "ms-1558" }, { word: "akan", ref: "ms-0213" }, { word: "datang", ref: "ms-0151" }]

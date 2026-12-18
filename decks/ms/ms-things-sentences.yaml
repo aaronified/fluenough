@@ -1,0 +1,46 @@
+# Sources read: 6 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-things-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #10176050, #5900281, #992056, #661215, #5996281, #5102802; English sentence ids #39636, #7593099, #16675, #314234, #39607, #1821021"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8545"
+    target: "Meja ada empat kaki."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meja", ref: "ms-0727" }, { word: "ada", ref: "ms-0145" }, { word: "empat", ref: "ms-0115" }, { word: "kaki", ref: "ms-0644" }]
+  - id: "ms-8546"
+    target: "Buku itu ada di sana."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Buku", ref: "ms-0723" }, { word: "itu", ref: "ms-0047" }, { word: "ada", ref: "ms-0145" }, { word: "di", ref: "ms-0211" }, { word: "sana", ref: "ms-0064" }]
+  - id: "ms-8547"
+    target: "Anda telah baca buku ini?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anda", ref: "ms-0004" }, { word: "telah", ref: "ms-0216" }, { word: "baca", ref: "ms-0185" }, { word: "buku", ref: "ms-0723" }, { word: "ini", ref: "ms-0048" }]
+  - id: "ms-8548"
+    target: "Dia minta saya buka tingkap."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "minta", ref: "ms-0454" }, { word: "saya", ref: "ms-0003" }, { word: "buka", ref: "ms-0191" }, { word: "tingkap", ref: "ms-0735" }]
+  - id: "ms-8549"
+    target: "Ada berapa buku di atas meja?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ada", ref: "ms-0145" }, { word: "berapa", ref: "ms-0037" }, { word: "buku", ref: "ms-0723" }, { word: "di", ref: "ms-0211" }, { word: "atas", ref: "ms-0244" }, { word: "meja", ref: "ms-0727" }]
+  - id: "ms-8550"
+    target: "Berapa pintu yang ada di rumah ini?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Berapa", ref: "ms-0037" }, { word: "pintu", ref: "ms-0726" }, { word: "yang", ref: "ms-0210" }, { word: "ada", ref: "ms-0145" }, { word: "di", ref: "ms-0211" }, { word: "rumah", ref: "ms-0678" }, { word: "ini", ref: "ms-0048" }]

@@ -1,0 +1,34 @@
+# Sources read: 4 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-geography-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #8989357, #635161, #2391755, #1230298; English sentence ids #8989321, #690540, #4210204, #407860"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8579"
+    target: "Saya mahu ke Sepanyol."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "mahu", ref: "ms-0147" }, { word: "ke", ref: "ms-0215" }, { word: "Sepanyol", ref: "ms-1670" }]
+  - id: "ms-8580"
+    target: "Keluarga saya dari Malaysia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Keluarga", ref: "ms-0085" }, { word: "saya", ref: "ms-0003" }, { word: "dari", ref: "ms-0221" }, { word: "Malaysia", ref: "ms-1652" }]
+  - id: "ms-8581"
+    target: "Isteri saya berasal dari Kedah."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Isteri", ref: "ms-0089" }, { word: "saya", ref: "ms-0003" }, { word: "berasal", ref: "ms-1426" }, { word: "dari", ref: "ms-0221" }, { word: "Kedah", ref: "ms-1680" }]
+  - id: "ms-8582"
+    target: "Makanan Korea biasanya sangat pedas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Makanan", ref: "ms-0514" }, { word: "Korea", ref: "ms-1660" }, { word: "biasanya", ref: "ms-0277" }, { word: "sangat", ref: "ms-0225" }, { word: "pedas", ref: "ms-0394" }]
