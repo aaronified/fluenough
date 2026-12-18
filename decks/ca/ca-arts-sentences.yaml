@@ -1,0 +1,147 @@
+schema: 1
+id: "ca-arts-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-9980"
+    target: "M'agrada la literatura."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723052 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723052)" }
+    bases: [{ word: "M'agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }]
+  - id: "ca-9981"
+    target: "Què és la literatura?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723051 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723051)" }
+    bases: [{ word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }]
+  - id: "ca-9982"
+    target: "Els agrada la literatura."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723053 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723053)" }
+    bases: [{ word: "Els", ref: "ca-0041" }, { word: "agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }]
+  - id: "ca-9983"
+    target: "No toco cap instrument."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13365066 by glossboss, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13365066)" }
+    bases: [{ word: "toco", ref: "ca-0400" }]
+  - id: "ca-9984"
+    target: "Qui compra aquest tipus d'art?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #876165 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/876165)" }
+    bases: [{ word: "compra", ref: "ca-0168" }, { word: "d'art", ref: "ca-6688" }]
+  - id: "ca-9985"
+    target: "Hem d'escriure amb tinta, mestre?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1527499 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1527499)" }
+    bases: [{ word: "Hem", ref: "ca-0152" }, { word: "d'escriure", ref: "ca-0172" }]
+  - id: "ca-9986"
+    target: "Ens agrada llegir literatura anglesa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8989735 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8989735)" }
+    bases: [{ word: "Ens", ref: "ca-0041" }, { word: "agrada", ref: "ca-0379" }, { word: "anglesa", ref: "ca-0136" }]
+  - id: "ca-9987"
+    target: "A tu t'agrada la literatura?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723058 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723058)" }
+    bases: [{ word: "t'agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }]
+  - id: "ca-9988"
+    target: "Ahir vaig sentir una cançó bonica."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1529330 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1529330)" }
+    bases: [{ word: "vaig", ref: "ca-0154" }, { word: "una", ref: "ca-0009" }, { word: "bonica", ref: "ca-0265" }]
+  - id: "ca-9989"
+    target: "No sé qui va pintar aquest quadre."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1764579 by guillembelmar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1764579)" }
+    bases: [{ word: "sé", ref: "ca-0158" }, { word: "va", ref: "ca-0154" }]
+  - id: "ca-9990"
+    target: "A ella li agrada llegir literatura anglesa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723066 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723066)" }
+    bases: [{ word: "agrada", ref: "ca-0379" }, { word: "anglesa", ref: "ca-0136" }]
+  - id: "ca-9991"
+    target: "Ell estudia literatura contemporània."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723054 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723054)" }
+    bases: [{ word: "estudia", ref: "ca-0357" }, { word: "contemporània", base: "contemporani" }]
+  - id: "ca-9992"
+    target: "Jo estudio literatura llatina."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723064 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723064)" }
+    bases: [{ word: "estudio", ref: "ca-0357" }, { word: "llatina", base: "llatí" }]
+  - id: "ca-9993"
+    target: "Ell estudia literatura moderna."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723069 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723069)" }
+    bases: [{ word: "estudia", ref: "ca-0357" }, { word: "moderna", base: "modern" }]
+  - id: "ca-9994"
+    target: "L'art no té límits."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12495374 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495374)" }
+    bases: [{ word: "L'art", ref: "ca-6688" }, { word: "té", ref: "ca-0151" }, { word: "límits", base: "límit" }]
+  - id: "ca-9995"
+    target: "Que us agrada la literatura?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723057 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723057)" }
+    bases: [{ word: "Que", base: "que" }, { word: "agrada", ref: "ca-0379" }, { word: "la", ref: "ca-0041" }]
+  - id: "ca-9996"
+    target: "Ella va estudiar literatura amaziga."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723060 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723060)" }
+    bases: [{ word: "va", ref: "ca-0154" }, { word: "amaziga", base: "amazic" }]
+  - id: "ca-9997"
+    target: "Jo vaig estudiar literatura amaziga."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723065 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723065)" }
+    bases: [{ word: "vaig", ref: "ca-0154" }, { word: "amaziga", base: "amazic" }]
+  - id: "ca-9998"
+    target: "Faré una conferència sobre literatura."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723068 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723068)" }
+    bases: [{ word: "Faré", ref: "ca-0153" }, { word: "una", ref: "ca-0009" }, { word: "conferència", base: "conferència" }]
+  - id: "ca-9999"
+    target: "Ell s'especialitza en literatura francesa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9723073 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9723073)" }
+    bases: [{ word: "s'especialitza", base: "especialitzar" }, { word: "francesa", ref: "ca-0137" }]
+  - id: "ca-10000"
+    target: "Vull que ell canti una cançó."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1524336 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1524336)" }
+    bases: [{ word: "Vull", ref: "ca-0156" }, { word: "que", base: "que" }, { word: "canti", ref: "ca-0358" }, { word: "una", ref: "ca-0009" }]
+  - id: "ca-10001"
+    target: "L'amor és la poesia dels sentits."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13977407 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13977407)" }
+    bases: [{ word: "L'amor", base: "amor" }, { word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }, { word: "dels", ref: "ca-0340" }, { word: "sentits", ref: "ca-0377" }]
+  - id: "ca-10002"
+    target: "Penso que ell s'assembla d'alguna manera a un poeta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8882000 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8882000)" }
+    bases: [{ word: "Penso", ref: "ca-0176" }, { word: "que", base: "que" }, { word: "s'assembla", base: "assemblar-se" }, { word: "d'alguna", base: "algun" }]

@@ -1,0 +1,33 @@
+schema: 1
+id: "ca-housing-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-10280"
+    target: "Aquesta escola no té calefacció."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13111679 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13111679)" }
+    bases: [{ word: "Aquesta", ref: "ca-0057" }, { word: "té", ref: "ca-0151" }]
+  - id: "ca-10281"
+    target: "La cambra és força petita."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9811908 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9811908)" }
+    bases: [{ word: "La", ref: "ca-0041" }, { word: "és", ref: "ca-0149" }, { word: "força", base: "força" }, { word: "petita", ref: "ca-0263" }]
+  - id: "ca-10282"
+    target: "Mon pare és a la seva cambra."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1525684 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1525684)" }
+    bases: [{ word: "Mon", base: "mon" }, { word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }]
+  - id: "ca-10283"
+    target: "Estic atrapat fora de la meva cambra."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9722362 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9722362)" }
+    bases: [{ word: "Estic", ref: "ca-0150" }, { word: "atrapat", base: "atrapar" }, { word: "la", ref: "ca-0041" }, { word: "meva", ref: "ca-0052" }]
