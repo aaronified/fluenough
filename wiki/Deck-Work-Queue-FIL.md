@@ -38,3 +38,34 @@ Where the source ran out against the plan: pronouns and people words run over (3
 Left for the owner: a Filipino speaker's review of `docs/review-queue/fil.md`. Branch to delete after merge: `decks/fil-a1-wave1`.
 
 Lesson: Wiktionary's Tagalog first sense is often a rare homograph (bata: robe, siya: saddle, tayo: act of standing, kilo: bent), so every word was resolved by part of speech and entry number and the result read before it was written.
+
+## Completion pass 2026-12-18
+
+Owner order: take Filipino to Complete (Wiktionary and Tatoeba maximum, or the B1 plan and 72 culture cards, whichever is smaller). Everything is sourced; nothing was composed. Sources: the kaikki.org English Wiktionary Tagalog extract (fetched 2026-12-18), Tatoeba `tgl` with English translations (downloads.tatoeba.org, 2026-12-18), Project Gutenberg (Bloomfield 1917), English Wikipedia and Wikidata. 429s from Wikimedia hosts were honoured (Retry-After); nothing was blocked.
+
+B1Progress (language_catalog.dart, from the decks-live index): before 701 of 2,801 planned words (25.0%), grammar 0/12, culture 0/72, stage Alpha (the A1 grammar units were unwritten). After: 2,801 of 2,801 (100.0%), grammar 12/12, culture 72/72, stage Complete. The index at `13714b40` already showed 100.0% and 12/12; the culture count is read from the decks (72 cards in `fil-culture-1..4`).
+
+| PR | What |
+|---|---|
+| #2254 | 20 A2 word units (fil-1000 to fil-1828) |
+| #2256 | 22 B1 word units (the review replaced about 50 wrong-sense glosses and deleted 3 cards) |
+| #2255 | culture 72 cards, 28 proverbs, 7 creators ([Plan-Culture-Filipino](Plan-Culture-Filipino.md)) |
+| #2260 | 12 grammar decks (186 entries) and 11 sentence decks (407 sentences) |
+| #2263 | `fil-topics.yaml` (32 topics) and four word cards to bring cooking, news, services and weddings to plan |
+| #2262 | 67 sentence decks (1,487 Tatoeba sentences), `fil-situations.yaml` (14 situations), a situations topic |
+| #2257 | tools PR to main, NOT merged: the merge was refused; superseded because the cards it allowed were dropped (see below). Close it |
+
+Method for the word units: lemmas chosen by tool from the dump by Wiktionary topical category (only where the page's category weights point at the sense), by gloss head match with the unit theme, ranked by Tatoeba and Tagalog Wikipedia frequency (the Wikipedia dump was used only to rank), about 900 wrong lemmas denied by hand after reading the printed lists; verbatim first usable gloss or another verbatim sense where the first is a rare homograph. verbs-3, verbs-4 and adjectives-2 are frequency lists (no theme).
+
+Grammar: 12 topics (sound-differences, ang-ng-sa-markers, word-order, negation, focus-system, aspect-affixes, linkers, imperative, comparison, code-switching, subordinate-clauses, reported-speech). Aspect forms are the head lines of Wiktionary's verb entries; the linkers na and nang and the grammar words ang, ng, sa, ay are inline bases with their Wiktionary gloss because they are not cards.
+
+Gaps and reasons:
+- Words: all units reach plan. Wiktionary's Tagalog entries are thin per theme, so the last third of many units is weak filler; a Filipino reader should review `docs/review-queue/fil.md`.
+- Culture: Florante at Laura, Bonifacio's works, the Kartilya, Liwanag at Dilim, Rizal's Malolos letter and Mabini exist only in Tagalog (tl.wikisource, Gutenberg #15845 and #17116); no source gives an English translation, and none was written, so no cards. Gutenberg #6737 and #10676 translate the Spanish originals, not the Tagalog. Marangal na Dalit (Nakpil d. 1960) and Lupang Hinirang (1956 government text) fail the 70-year floor. 55 of the 72 cards are Bloomfield 1917 sentences in his phonetic spelling (public domain, his own English): the spelling is not today's standard. The Wikiquote proverb pages were throttled (429) and left unfetched, so proverbs are 28 (six explanation-only glosses were deleted in review).
+- Two culture cards (fil-12000, fil-12007) were replaced by two Sitsiritsit couplets (fil-12072, fil-12073) because their English had two sentences, which the validator rejects; ids are not reused.
+- Grammar: no sentence deck for sound-differences (single words; no sourced sentence shows the contrast). Imperative verb-form table not built (Wiktionary's imperative forms are informal or dialectal). Entries dropped for lack of a Wiktionary entry or a qualifying example: rin, hindi ba, nag-, mapa-, ngunit, subalit, saka, samantala, pag-, parang, tulad, labis, mahigit, kasi, habang, bago, sapagkat, raw, ani, and 25 loanwords. Code-switching teaches loanwords, not Taglish mixing (no sourced sentences). 27 grammar sentences with wrong-sense card references were deleted in review.
+- Sentences: only about 4,300 of 40,112 Tatoeba pairs map fully onto course cards (unknown word 21,116, sense mismatch 9,427, length 2,674, multi-sentence meaning 511). fil-numbers-big has no sentence deck (one qualifying sentence; digits excluded). Small decks: directions 3, phrasebook 5, questions 5, groceries 6, daily-life 7, geography 7, services 9, travel 9. Some sentences have no IPA because Wiktionary gives none for inflected forms. Borderline cards left for the native reviewer: kapag as "when", pa/pang as "another", dapat as "should".
+- Situations: 14 sheets, one per icon the app draws (the maximum, each icon once per file); phrases come from the 21 phrasebook cards; post is thin (4 cards). Nine of the icons need a newer app than the released one (the validator sets the minimum version).
+- Not built: script decks (Baybayin is not in the language entry), recommendations and creators beyond what is on decks-live, anything beyond B1.
+
+Lesson: a sentence deck takes no `theme` (the word deck owns it); an entry key may not be the word `ipa`; a layer meaning with two sentences needs `;` or a MEANING_ALL_REQUIRED entry, so build such pairs out. Stacked PRs whose base was squash-merged need `git merge origin/decks-live` with the earlier files taken from decks-live.
