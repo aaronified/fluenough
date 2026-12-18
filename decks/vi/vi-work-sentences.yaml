@@ -50,7 +50,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Ai", ref: "vi-0032" }, { word: "đưa", ref: "vi-0189" }, { word: "tiền", ref: "vi-0596" }, { word: "cho", ref: "vi-0187" }, { word: "bạn", ref: "vi-0004" }]
+    bases: [{ word: "Ai", ref: "vi-0032" }, { word: "đưa", ref: "vi-0189" }, { word: "tiền", ref: "vi-0596" }, { word: "cho", base: "cho" }, { word: "bạn", ref: "vi-0004" }]
   - id: "vi-8154"
     target: "Tôi yêu công ty này."
     ipa: "toi˧˧ ʔiəw˧˧ kəwŋ͡m˧˧ ti˧˧ naj˨˩"
@@ -176,7 +176,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note" }
-    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "tiền", ref: "vi-0596" }, { word: "cho", ref: "vi-0187" }, { word: "tôi", ref: "vi-0003" }]
+    bases: [{ word: "Đưa", ref: "vi-0189" }, { word: "tiền", ref: "vi-0596" }, { word: "cho", base: "cho" }, { word: "tôi", ref: "vi-0003" }]
   - id: "vi-8172"
     target: "Tôi xong việc rồi."
     ipa: "toi˧˧ sawŋ͡m˧˧ viək̚˧˨ʔ zoj˨˩"
