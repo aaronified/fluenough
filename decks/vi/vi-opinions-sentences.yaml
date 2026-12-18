@@ -1,0 +1,74 @@
+# Sources read: 9 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-opinions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13840928, #5763311, #13603179, #1542893, #13897649, #9677670, #13519015, #13510739, #13896246; English sentence ids #13839583, #28705, #13603039, #8414992, #13897466, #321323, #13518013, #5828654, #13895179; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "opinions"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8419"
+    target: "Chúng tôi sẽ phản đối!"
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ sɛ˦ˀ˥ faːn˧˩ ʔɗoj˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "sẽ", ref: "vi-0220" }, { word: "phản", base: "phản" }, { word: "đối", base: "đối" }]
+  - id: "vi-8420"
+    target: "Chấp nhận yêu một người."
+    ipa: "t͡ɕəp̚˧˦ ɲən˧˨ʔ ʔiəw˧˧ mot˨˩ ŋɨəj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chấp", base: "chấp" }, { word: "nhận", base: "nhận" }, { word: "yêu", ref: "vi-0172" }, { word: "một", ref: "vi-0009" }, { word: "người", ref: "vi-0075" }]
+  - id: "vi-8421"
+    target: "Họ đã chấp nhận."
+    ipa: "hɔ˧˨ʔ ʔɗaː˦ˀ˥ t͡ɕəp̚˧˦ ɲən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "đã", ref: "vi-0218" }, { word: "chấp", base: "chấp" }, { word: "nhận", base: "nhận" }]
+  - id: "vi-8422"
+    target: "Tôi ủng hộ bạn."
+    ipa: "toi˧˧ ʔʊwŋ͡m˧˩ ho˧˨ʔ ɓan˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "ủng", base: "ủng" }, { word: "hộ", base: "hộ" }, { word: "bạn", ref: "vi-0004" }]
+  - id: "vi-8423"
+    target: "Bạn phải thừa nhận."
+    ipa: "ɓan˨˩ faːj˧˩ tʰɨə˨˩ ɲən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "phải", ref: "vi-0273" }, { word: "thừa", base: "thừa" }, { word: "nhận", base: "nhận" }]
+  - id: "vi-8424"
+    target: "Tôi thừa nhận là tôi sai."
+    ipa: "toi˧˧ tʰɨə˨˩ ɲən˧˨ʔ laː˨˩ toi˧˧ saːj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "thừa", base: "thừa" }, { word: "nhận", base: "nhận" }, { word: "là", ref: "vi-0167" }, { word: "sai", ref: "vi-0269" }]
+  - id: "vi-8425"
+    target: "Họ không ủng hộ chúng tôi."
+    ipa: "hɔ˧˨ʔ xəwŋ˧˧ ʔʊwŋ͡m˧˩ ho˧˨ʔ t͡ɕʊwŋ͡m˧˦ toj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "không", ref: "vi-0002" }, { word: "ủng", base: "ủng" }, { word: "hộ", base: "hộ" }, { word: "chúng", base: "chúng" }, { word: "tôi", base: "tôi" }]
+  - id: "vi-8426"
+    target: "Tôi chấp thuận."
+    ipa: "toi˧˧ t͡ɕəp̚˧˦ tʰwən˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "chấp", base: "chấp" }, { word: "thuận", base: "thuận" }]
+  - id: "vi-8427"
+    target: "Họ vẫn đang tìm kiếm bằng chứng."
+    ipa: "hɔ˧˨ʔ vən˦ˀ˥ ʔɗaːŋ˧˧ tim˨˩ kiəm˧˦ ʔɓaŋ˨˩ t͡ɕɨŋ˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "vẫn", ref: "vi-0224" }, { word: "đang", ref: "vi-0219" }, { word: "tìm", base: "tìm" }, { word: "kiếm", base: "kiếm" }, { word: "bằng", base: "bằng" }, { word: "chứng", base: "chứng" }]

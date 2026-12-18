@@ -1,0 +1,81 @@
+# Sources read: 10 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-abstract-words-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #8994396, #13342771, #13860692, #14083183, #13855672, #8978303, #12572722, #14032248, #8978307, #9933040; English sentence ids #277046, #5765446, #13860589, #14080753, #13855430, #528511, #2159, #14027367, #528511, #2290842; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "abstract-words"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8474"
+    target: "Tri thức là sức mạnh."
+    ipa: "t͡ɕi˧˧ tʰɨk̚˧˦ laː˨˩ sɨk̚˧˦ majŋ̟˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tri", base: "tri" }, { word: "thức", base: "thức" }, { word: "là", ref: "vi-0167" }, { word: "sức", base: "sức" }, { word: "mạnh", base: "mạnh" }]
+  - id: "vi-8475"
+    target: "Tôi không biết sự thật."
+    ipa: "toi˧˧ xəwŋ˧˧ ʔɓiət̚˧˦ sɨ˧˨ʔ tʰət̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "biết", ref: "vi-0173" }, { word: "sự", base: "sự" }, { word: "thật", base: "thật" }]
+  - id: "vi-8476"
+    target: "Tôi muốn biết sự thật!"
+    ipa: "toi˧˧ muən˧˦ ʔɓiət̚˧˦ sɨ˧˨ʔ tʰət̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "muốn", ref: "vi-0169" }, { word: "biết", ref: "vi-0173" }, { word: "sự", base: "sự" }, { word: "thật", base: "thật" }]
+  - id: "vi-8477"
+    target: "Bạn biết sự thật."
+    ipa: "ɓan˨˩ ʔɓiət̚˧˦ sɨ˧˨ʔ tʰət̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "biết", ref: "vi-0173" }, { word: "sự", base: "sự" }, { word: "thật", base: "thật" }]
+  - id: "vi-8478"
+    target: "Tôi sẽ chỉ nói sự thật."
+    ipa: "toi˧˧ sɛ˦ˀ˥ t͡ɕi˧˩ nɔj˧˦ sɨ˧˨ʔ tʰət̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "sẽ", ref: "vi-0220" }, { word: "chỉ", ref: "vi-0246" }, { word: "nói", ref: "vi-0175" }, { word: "sự", base: "sự" }, { word: "thật", base: "thật" }]
+  - id: "vi-8479"
+    target: "Anh trai tôi có trí nhớ tốt."
+    ipa: "ʔajŋ̟˧˧ t͡ɕaːj˧˧ toi˧˧ kɔ˧˦ t͡ɕi˧˦ ɲəː˧˦ tot˧˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anh", base: "anh" }, { word: "trai", base: "trai" }, { word: "tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "trí", base: "trí" }, { word: "nhớ", base: "nhớ" }, { word: "tốt", ref: "vi-0008" }]
+  - id: "vi-8480"
+    target: "Tự do không miễn phí"
+    ipa: "tɨ˧˨ʔ zɔ˧˧ xəwŋ˧˧ miən˦ˀ˥ fi˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tự", base: "tự" }, { word: "do", base: "do" }, { word: "không", ref: "vi-0002" }, { word: "miễn", base: "miễn" }, { word: "phí", base: "phí" }]
+  - id: "vi-8481"
+    target: "Bây giờ mọi người đã biết sự thật."
+    ipa: "ʔɓəj˧˧ zəː˨˩ mɔj˧˨ʔ ŋɨəj˨˩ ʔɗaː˦ˀ˥ ʔɓiət̚˧˦ sɨ˧˨ʔ tʰət̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "mọi", base: "mọi" }, { word: "người", base: "người" }, { word: "đã", ref: "vi-0218" }, { word: "biết", ref: "vi-0173" }, { word: "sự", base: "sự" }, { word: "thật", base: "thật" }]
+  - id: "vi-8482"
+    target: "Anh trai tôi có một trí nhớ tốt."
+    ipa: "ʔajŋ̟˧˧ t͡ɕaːj˧˧ toi˧˧ kɔ˧˦ mot˨˩ t͡ɕi˧˦ ɲəː˧˦ tot˧˥"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anh", base: "anh" }, { word: "trai", base: "trai" }, { word: "tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "một", ref: "vi-0009" }, { word: "trí", base: "trí" }, { word: "nhớ", base: "nhớ" }, { word: "tốt", ref: "vi-0008" }]
+  - id: "vi-8483"
+    target: "Có những lúc chúng ta phải che giấu sự thật."
+    ipa: "kɔ˧˦ ɲɨŋ˦ˀ˥ lʊwk͡p̚˧˦ t͡ɕʊwŋ͡m˧˦ taː˧˧ faːj˧˩ t͡ɕɛ˧˧ zəw˧˦ sɨ˧˨ʔ tʰət̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", ref: "vi-0166" }, { word: "những", ref: "vi-0064" }, { word: "lúc", ref: "vi-0431" }, { word: "chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "phải", ref: "vi-0273" }, { word: "che", base: "che" }, { word: "giấu", base: "giấu" }, { word: "sự", base: "sự" }, { word: "thật", base: "thật" }]

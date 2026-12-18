@@ -1,0 +1,53 @@
+# Sources read: 6 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-weddings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13598309, #9052599, #13582217, #13333812, #13842702, #13888081; English sentence ids #9359671, #630611, #13581714, #11787831, #13841828, #13886689; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "weddings"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8442"
+    target: "Tình yêu là gì?"
+    ipa: "tïŋ˨˩ ʔiəw˧˧ laː˨˩ zi˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tình", base: "tình" }, { word: "yêu", base: "yêu" }, { word: "là", ref: "vi-0167" }, { word: "gì", ref: "vi-0033" }]
+  - id: "vi-8443"
+    target: "Tôi đã li hôn."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ li˧˧ hon˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "li", base: "li" }, { word: "hôn", base: "hôn" }]
+  - id: "vi-8444"
+    target: "Tôi không muốn cưới quá sớm."
+    ipa: "toi˧˧ xəwŋ˧˧ muən˧˦ kɨəj˧˦ kwaː˧˦ səːm˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "muốn", ref: "vi-0169" }, { word: "cưới", ref: "vi-6100" }, { word: "quá", ref: "vi-0215" }, { word: "sớm", ref: "vi-0238" }]
+  - id: "vi-8445"
+    target: "Chào mọi người!"
+    ipa: "t͡ɕaːw˨˩ mɔj˧˨ʔ ŋɨəj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chào", ref: "vi-6144" }, { word: "mọi", base: "mọi" }, { word: "người", base: "người" }]
+  - id: "vi-8446"
+    target: "Hôn nhân là một bước quan trọng."
+    ipa: "hon˧˧ ɲən˧˧ laː˨˩ mot˨˩ ʔɓɨək̚˧˦ kwaːn˧˧ t͡ɕawŋ͡m˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hôn", base: "hôn" }, { word: "nhân", base: "nhân" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "bước", ref: "vi-0561" }, { word: "quan", base: "quan" }, { word: "trọng", base: "trọng" }]
+  - id: "vi-8447"
+    target: "Tôi đã có nhẫn đính hôn rồi."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ kɔ˧˦ ɲən˦ˀ˥ ʔɗïŋ˧˦ hon˧˧ zoj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "có", ref: "vi-0166" }, { word: "nhẫn", ref: "vi-1058" }, { word: "đính", base: "đính" }, { word: "hôn", base: "hôn" }, { word: "rồi", ref: "vi-0243" }]

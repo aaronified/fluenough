@@ -1,0 +1,95 @@
+# Sources read: 12 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-verbs-4-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #6546650, #13351048, #11264833, #13916462, #3304638, #13640334, #13334016, #13599295, #9163539, #13334010, #8992737, #11262298; English sentence ids #2241595, #12235281, #2300651, #13916251, #43779, #2863162, #2246291, #5859503, #1744880, #2246292, #2111915, #11223961; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "verbs-4"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8462"
+    target: "Chúng tôi sẽ giấu nó."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ sɛ˦ˀ˥ zəw˧˦ nɔ˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "sẽ", ref: "vi-0220" }, { word: "giấu", ref: "vi-6814" }, { word: "nó", ref: "vi-0060" }]
+  - id: "vi-8463"
+    target: "Tôi tìm thấy cái hang."
+    ipa: "toi˧˧ tim˨˩ tʰəj˧˦ kaːj˧˦ haːŋ˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "tìm", base: "tìm" }, { word: "thấy", base: "thấy" }, { word: "cái", ref: "vi-0931" }, { word: "hang", ref: "vi-4813" }]
+  - id: "vi-8464"
+    target: "Tôi có thể tự vệ."
+    ipa: "toi˧˧ kɔ˧˦ tʰe˧˩ tɨ˧˨ʔ ve˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", base: "có" }, { word: "thể", base: "thể" }, { word: "tự", base: "tự" }, { word: "vệ", base: "vệ" }]
+  - id: "vi-8465"
+    target: "Tôi tìm thấy ít nấm."
+    ipa: "toi˧˧ tim˨˩ tʰəj˧˦ ʔit̚˧˦ nəm˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "tìm", base: "tìm" }, { word: "thấy", base: "thấy" }, { word: "ít", ref: "vi-0252" }, { word: "nấm", ref: "vi-0733" }]
+  - id: "vi-8466"
+    target: "Đừng chặt những cây đó."
+    ipa: "ʔɗɨŋ˨˩ t͡ɕat̚˧˨ʔ ɲɨŋ˦ˀ˥ kəj˧˧ ʔɗɔ˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "chặt", ref: "vi-6866" }, { word: "những", ref: "vi-0064" }, { word: "cây", ref: "vi-0959" }, { word: "đó", ref: "vi-0070" }]
+  - id: "vi-8467"
+    target: "Tôi đã bỏ cuộc."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ ʔɓɔ˧˩ kuək̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "bỏ", base: "bỏ" }, { word: "cuộc", base: "cuộc" }]
+  - id: "vi-8468"
+    target: "Chúng tôi đầu hàng."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɗəw˨˩ haːŋ˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "đầu", base: "đầu" }, { word: "hàng", base: "hàng" }]
+  - id: "vi-8469"
+    target: "Tôi đã tự vệ."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ tɨ˧˨ʔ ve˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "tự", base: "tự" }, { word: "vệ", base: "vệ" }]
+  - id: "vi-8470"
+    target: "Tôi phải giấu cái túi này."
+    ipa: "toi˧˧ faːj˧˩ zəw˧˦ kaːj˧˦ tuj˧˦ naj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "phải", ref: "vi-0273" }, { word: "giấu", ref: "vi-6814" }, { word: "cái", ref: "vi-0931" }, { word: "túi", ref: "vi-0754" }, { word: "này", ref: "vi-0068" }]
+  - id: "vi-8471"
+    target: "Tôi đầu hàng."
+    ipa: "toi˧˧ ʔɗəw˨˩ haːŋ˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đầu", base: "đầu" }, { word: "hàng", base: "hàng" }]
+  - id: "vi-8472"
+    target: "Đừng đánh nhau."
+    ipa: "ʔɗɨŋ˨˩ ʔɗajŋ̟˧˦ ɲaw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đừng", ref: "vi-0227" }, { word: "đánh", base: "đánh" }, { word: "nhau", base: "nhau" }]
+  - id: "vi-8473"
+    target: "Nó đã là một khám phá rất thú vị."
+    ipa: "nɔ˧˦ ʔɗaː˦ˀ˥ laː˨˩ mot˨˩ xaːm˧˦ faː˧˦ zət̚˧˦ tʰu˧˦ vi˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nó", ref: "vi-0060" }, { word: "đã", ref: "vi-0218" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "khám", base: "khám" }, { word: "phá", base: "phá" }, { word: "rất", ref: "vi-0214" }, { word: "thú", base: "thú" }, { word: "vị", base: "vị" }]

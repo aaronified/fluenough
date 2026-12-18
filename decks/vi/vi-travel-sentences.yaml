@@ -1,0 +1,32 @@
+# Sources read: 3 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-travel-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13769894, #9559487, #12538166; English sentence ids #2111288, #1439, #1439; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "travel"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8428"
+    target: "Họ là người nước ngoài."
+    ipa: "hɔ˧˨ʔ laː˨˩ ŋɨəj˨˩ nɨək̚˧˦ ŋwaːj˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "là", ref: "vi-0167" }, { word: "người", base: "người" }, { word: "nước", base: "nước" }, { word: "ngoài", base: "ngoài" }]
+  - id: "vi-8429"
+    target: "Tại sao bạn không đến thăm chúng tôi?"
+    ipa: "taːj˧˨ʔ saːw˧˧ ɓan˨˩ xəwŋ˧˧ ʔɗen˧˦ tʰam˧˧ t͡ɕʊwŋ͡m˧˦ toj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tại", base: "tại" }, { word: "sao", base: "sao" }, { word: "bạn", ref: "vi-0004" }, { word: "không", ref: "vi-0002" }, { word: "đến", ref: "vi-0164" }, { word: "thăm", ref: "vi-4820" }, { word: "chúng", base: "chúng" }, { word: "tôi", base: "tôi" }]
+  - id: "vi-8430"
+    target: "Tại sao bạn không đến thăm chúng tôi"
+    ipa: "taːj˧˨ʔ saːw˧˧ ɓan˨˩ xəwŋ˧˧ ʔɗen˧˦ tʰam˧˧ t͡ɕʊwŋ͡m˧˦ toj˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tại", base: "tại" }, { word: "sao", base: "sao" }, { word: "bạn", ref: "vi-0004" }, { word: "không", ref: "vi-0002" }, { word: "đến", ref: "vi-0164" }, { word: "thăm", ref: "vi-4820" }, { word: "chúng", base: "chúng" }, { word: "tôi", base: "tôi" }]

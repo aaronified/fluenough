@@ -1,0 +1,32 @@
+# Sources read: 3 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-careers-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #11037823, #2047889, #13881432; English sentence ids #5828675, #1890955, #13879224; word glosses and IPA from English Wiktionary (CC BY-SA)"
+theme: "careers"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8434"
+    target: "Tôi đã nghỉ hưu."
+    ipa: "toi˧˧ ʔɗaː˦ˀ˥ ŋi˧˩ hiw˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "nghỉ", base: "nghỉ" }, { word: "hưu", base: "hưu" }]
+  - id: "vi-8435"
+    target: "Tôi là một nhiếp ảnh gia."
+    ipa: "toi˧˧ laː˨˩ mot˨˩ ɲiəp̚˧˦ ʔajŋ̟˧˩ zaː˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "là", ref: "vi-0167" }, { word: "một", ref: "vi-0009" }, { word: "nhiếp", base: "nhiếp" }, { word: "ảnh", base: "ảnh" }, { word: "gia", base: "gia" }]
+  - id: "vi-8436"
+    target: "Bây giờ tôi đang thực tập."
+    ipa: "ʔɓəj˧˧ zəː˨˩ toi˧˧ ʔɗaːŋ˧˧ tʰɨk̚˧˨ʔ təp̚˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bây", base: "bây" }, { word: "giờ", base: "giờ" }, { word: "tôi", ref: "vi-0003" }, { word: "đang", ref: "vi-0219" }, { word: "thực", base: "thực" }, { word: "tập", base: "tập" }]
