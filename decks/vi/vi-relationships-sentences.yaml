@@ -1,0 +1,59 @@
+# Sources read: 7 Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "vi-relationships-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "Vietnamese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; Vietnamese sentence ids #13924484, #13769919, #14032847, #13341032, #13344248, #13910334, #5698; English sentence ids #262058, #2896776, #9715988, #4494999, #1970154, #13910163, #1354; word glosses and IPA from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-8455"
+    target: "Tôi không có bạn bè."
+    ipa: "toi˧˧ xəwŋ˧˧ kɔ˧˦ ʔɓaːn˧˨ʔ ʔɓɛ˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "bạn", base: "bạn" }, { word: "bè", base: "bè" }]
+  - id: "vi-8456"
+    target: "Tôi có bạn bè."
+    ipa: "toi˧˧ kɔ˧˦ ʔɓaːn˧˨ʔ ʔɓɛ˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "có", ref: "vi-0166" }, { word: "bạn", base: "bạn" }, { word: "bè", base: "bè" }]
+  - id: "vi-8457"
+    target: "Xin chào người lạ."
+    ipa: "sin t͡ɕaːw˨˩ ŋɨəj˨˩ laː˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Xin", base: "xin" }, { word: "chào", base: "chào" }, { word: "người", base: "người" }, { word: "lạ", base: "lạ" }]
+  - id: "vi-8458"
+    target: "Họ là hàng xóm."
+    ipa: "hɔ˧˨ʔ laː˨˩ haːŋ˨˩ sɔm˧˦"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Họ", ref: "vi-0061" }, { word: "là", ref: "vi-0167" }, { word: "hàng", base: "hàng" }, { word: "xóm", base: "xóm" }]
+  - id: "vi-8459"
+    target: "Tôi không có nhiều bạn bè."
+    ipa: "toi˧˧ xəwŋ˧˧ kɔ˧˦ ɲiəw˨˩ ʔɓaːn˧˨ʔ ʔɓɛ˨˩"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "không", ref: "vi-0002" }, { word: "có", ref: "vi-0166" }, { word: "nhiều", ref: "vi-0251" }, { word: "bạn", base: "bạn" }, { word: "bè", base: "bè" }]
+  - id: "vi-8460"
+    target: "Các đồng chí rất quan trọng."
+    ipa: "kaːk̚˧˦ ʔɗəwŋ͡m˨˩ t͡ɕi˧˦ zət̚˧˦ kwaːn˧˧ t͡ɕawŋ͡m˧˨ʔ"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Các", ref: "vi-0063" }, { word: "đồng", base: "đồng" }, { word: "chí", base: "chí" }, { word: "rất", ref: "vi-0214" }, { word: "quan", base: "quan" }, { word: "trọng", base: "trọng" }]
+  - id: "vi-8461"
+    target: "Bạn có bao nhiêu bạn thân?"
+    ipa: "ɓan˨˩ kɔ˧˦ ʔɓaːw˧˧ ɲiəw˧˧ ʔɓaːn˧˨ʔ tʰən˧˧"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bạn", ref: "vi-0004" }, { word: "có", ref: "vi-0166" }, { word: "bao", base: "bao" }, { word: "nhiêu", base: "nhiêu" }, { word: "thân", base: "thân" }]
