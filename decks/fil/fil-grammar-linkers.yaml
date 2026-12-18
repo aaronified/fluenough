@@ -1,0 +1,66 @@
+# Sources read: 9 entries; Wiktionary entries and their example sentences (en.wiktionary.org via the kaikki.org extract, fetched 2026-12-18), Tatoeba sentences where an entry has no example (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-18); English Wikipedia, Tagalog grammar.
+schema: 1
+id: "fil-grammar-linkers"
+part: "core"
+kind: "grammar"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules, glosses, pronunciations and examples from Wiktionary entries and their example sentences (en.wiktionary.org via the kaikki.org extract, fetched 2026-12-18), Tatoeba sentences where an entry has no example (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-18); English Wikipedia, Tagalog grammar. Not checked by a Filipino speaker."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "na"
+      key: "na"
+      ipa: "na"
+      forms:
+        "marker": "na"
+        "example": "May matinis na boses siya."
+    - lemma: "-ng"
+      key: "ng"
+      ipa: "ŋ"
+      forms:
+        "marker": "-ng"
+        "example": "Magandang bulaklak"
+    - lemma: "nang"
+      key: "nang"
+      ipa: "naŋ"
+      forms:
+        "marker": "nang"
+        "example": "Tumakbo nang mabilis ang bata."
+    - lemma: "at"
+      key: "at"
+      ipa: "ʔat"
+      forms:
+        "marker": "at"
+        "example": "Bilisan mo at ako'y aalis na."
+    - lemma: "o"
+      key: "o"
+      ipa: "ʔo"
+      forms:
+        "marker": "o"
+        "example": "Sasama ka ba o dito ka lang?"
+    - lemma: "pero"
+      key: "pero"
+      ipa: "ˈpeɾo"
+      forms:
+        "marker": "pero"
+        "example": "Kumain na ako pero hindi pa sila."
+    - lemma: "tapos"
+      key: "tapos"
+      ipa: "taˈpos"
+      forms:
+        "marker": "tapos"
+        "example": "Kumain lang kami tapos bumili kami ng mga pasalubong."
+    - lemma: "kaya"
+      key: "kaya"
+      ipa: "kaˈjaʔ"
+      forms:
+        "marker": "kaya"
+        "example": "Marami siyang ginawang trabaho, kaya pag-uwi niya'y nakatulog siya agad."
+    - lemma: "kundi"
+      key: "kundi"
+      ipa: "kunˈdiʔ"
+      forms:
+        "marker": "kundi"
+        "example": "Walang natira kundi siya."

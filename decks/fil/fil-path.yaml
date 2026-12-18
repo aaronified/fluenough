@@ -24,13 +24,15 @@ schema: 1
 kind: "path"
 id: "fil-path"
 language: "fil"
-description: "Filipino: the planned path to B1. Written so far: the phrasebook, the first words 25 A1 word units the 20 A2 word units and the 22 B1 word units that Wiktionary could fill (2026-12-18)."
+description: "Filipino: the planned path to B1. Written so far: the phrasebook, the first words 25 A1 word units the 20 A2 word units and the 22 B1 word units that Wiktionary could fill, and the 12 grammar units (2026-12-18)."
 genders: []
 alphabet: []
 units:
   - decks: ["fil-phrasebook", "fil-first-words", "*"]
     words: 10
-  - planned: { id: "fil-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["fil-grammar-sound-differences"]
+    words: 0
+    grammar: ["sound-differences"]
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Filipino showing sound differences" } }
     reading_passages:
@@ -95,7 +97,9 @@ units:
       - { id: "time-heard", text: { "en": "A short spoken passage in Filipino on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Filipino on the theme time" } }
-  - planned: { id: "fil-grammar-markers", grammar: ["ang-ng-sa-markers"] }
+  - decks: ["fil-grammar-ang-ng-sa-markers", "fil-grammar-ang-ng-sa-markers-sentences"]
+    words: 0
+    grammar: ["ang-ng-sa-markers"]
     listening_passages:
       - { id: "grammar-markers-heard", text: { "en": "A short spoken passage in Filipino showing ang ng sa markers" } }
     reading_passages:
@@ -130,7 +134,9 @@ units:
       - { id: "food-heard", text: { "en": "A short spoken passage in Filipino on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Filipino on the theme food" } }
-  - planned: { id: "fil-grammar-word-order", grammar: ["word-order"] }
+  - decks: ["fil-grammar-word-order", "fil-grammar-word-order-sentences"]
+    words: 0
+    grammar: ["word-order"]
     listening_passages:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Filipino showing word order" } }
     reading_passages:
@@ -165,7 +171,9 @@ units:
       - { id: "body-heard", text: { "en": "A short spoken passage in Filipino on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Filipino on the theme body" } }
-  - planned: { id: "fil-grammar-negation", grammar: ["negation"] }
+  - decks: ["fil-grammar-negation", "fil-grammar-negation-sentences"]
+    words: 0
+    grammar: ["negation"]
     listening_passages:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Filipino showing negation" } }
     reading_passages:
@@ -225,7 +233,9 @@ units:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Filipino on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Filipino on the theme festivals" } }
-  - planned: { id: "fil-grammar-focus", grammar: ["focus-system"] }
+  - decks: ["fil-grammar-focus-system", "fil-grammar-focus-system-sentences"]
+    words: 0
+    grammar: ["focus-system"]
     listening_passages:
       - { id: "grammar-focus-heard", text: { "en": "A short spoken passage in Filipino showing focus system" } }
     reading_passages:
@@ -248,7 +258,9 @@ units:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Filipino on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Filipino on the theme eating out" } }
-  - planned: { id: "fil-grammar-aspect-affixes", grammar: ["aspect-affixes"] }
+  - decks: ["fil-grammar-aspect-affixes", "fil-grammar-aspect-affixes-sentences"]
+    words: 0
+    grammar: ["aspect-affixes"]
     listening_passages:
       - { id: "grammar-aspect-affixes-heard", text: { "en": "A short spoken passage in Filipino showing aspect affixes" } }
     reading_passages:
@@ -271,7 +283,9 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Filipino on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Filipino on the theme school" } }
-  - planned: { id: "fil-grammar-linkers", grammar: ["linkers"] }
+  - decks: ["fil-grammar-linkers", "fil-grammar-linkers-sentences"]
+    words: 0
+    grammar: ["linkers"]
     listening_passages:
       - { id: "grammar-linkers-heard", text: { "en": "A short spoken passage in Filipino showing linkers" } }
     reading_passages:
@@ -300,7 +314,9 @@ units:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Filipino on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Filipino on the theme more daily actions" } }
-  - planned: { id: "fil-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["fil-grammar-imperative", "fil-grammar-imperative-sentences"]
+    words: 0
+    grammar: ["imperative"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Filipino showing imperative" } }
     reading_passages:
@@ -323,7 +339,9 @@ units:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Filipino on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Filipino on the theme nature" } }
-  - planned: { id: "fil-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["fil-grammar-comparison", "fil-grammar-comparison-sentences"]
+    words: 0
+    grammar: ["comparison"]
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Filipino showing comparison" } }
     reading_passages:
@@ -383,7 +401,9 @@ units:
       - { id: "services-heard", text: { "en": "A short spoken passage in Filipino on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Filipino on the theme services" } }
-  - planned: { id: "fil-grammar-code-switching", grammar: ["code-switching"] }
+  - decks: ["fil-grammar-code-switching", "fil-grammar-code-switching-sentences"]
+    words: 0
+    grammar: ["code-switching"]
     listening_passages:
       - { id: "grammar-code-switching-heard", text: { "en": "A short spoken passage in Filipino showing code switching" } }
     reading_passages:
@@ -418,7 +438,9 @@ units:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Filipino on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Filipino on the theme agriculture" } }
-  - planned: { id: "fil-grammar-subordinate-clauses", grammar: ["subordinate-clauses"] }
+  - decks: ["fil-grammar-subordinate-clauses", "fil-grammar-subordinate-clauses-sentences"]
+    words: 0
+    grammar: ["subordinate-clauses"]
     listening_passages:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Filipino showing subordinate clauses" } }
     reading_passages:
@@ -459,7 +481,9 @@ units:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Filipino on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Filipino on the theme relationships" } }
-  - planned: { id: "fil-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["fil-grammar-reported-speech", "fil-grammar-reported-speech-sentences"]
+    words: 0
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Filipino showing reported speech" } }
     reading_passages:
