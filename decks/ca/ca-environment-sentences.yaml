@@ -1,0 +1,80 @@
+schema: 1
+id: "ca-environment-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-9800"
+    target: "Ets el meu solet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1527510 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1527510)" }
+    bases: [{ word: "Ets", ref: "ca-0149" }, { word: "el", ref: "ca-0041" }, { word: "solet", ref: "ca-6526" }]
+  - id: "ca-9801"
+    target: "Molt soroll per no res."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #824532 by Espi, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/824532)" }
+  - id: "ca-9802"
+    target: "Li vaig fer moltes preguntes sobre ecologia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #467565 by ynnck, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/467565)" }
+    bases: [{ word: "vaig", ref: "ca-0154" }, { word: "moltes", ref: "ca-0194" }, { word: "preguntes", ref: "ca-0191" }]
+  - id: "ca-9803"
+    target: "Tots necessitem aire i aigua per viure."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2809387 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2809387)" }
+    bases: [{ word: "necessitem", ref: "ca-0185" }]
+  - id: "ca-9804"
+    target: "El sòl sembla mullat."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #876062 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/876062)" }
+    bases: [{ word: "El", ref: "ca-0041" }, { word: "sembla", base: "semblar" }]
+  - id: "ca-9805"
+    target: "No puc aguantar aquest soroll."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1539025 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1539025)" }
+    bases: [{ word: "puc", ref: "ca-0157" }, { word: "aguantar", base: "aguantar" }]
+  - id: "ca-9806"
+    target: "Massa soroll per tan pocs resultats."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1982146 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1982146)" }
+    bases: [{ word: "pocs", ref: "ca-0195" }, { word: "resultats", base: "resultar" }]
+  - id: "ca-9807"
+    target: "No puc suportar el soroll per més temps."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #859422 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/859422)" }
+    bases: [{ word: "puc", ref: "ca-0157" }, { word: "suportar", base: "suportar" }, { word: "el", ref: "ca-0041" }]
+  - id: "ca-9808"
+    target: "Com més amunt anem, més fresc és l'aire."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1532191 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1532191)" }
+    bases: [{ word: "amunt", base: "amunt" }, { word: "anem", ref: "ca-0154" }, { word: "fresc", base: "fresc" }, { word: "és", ref: "ca-0149" }, { word: "l'aire", ref: "ca-6525" }]
+  - id: "ca-9809"
+    target: "La música envolta les nostres vides com ho fa l'aire."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9726814 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9726814)" }
+    bases: [{ word: "La", ref: "ca-0041" }, { word: "música", ref: "ca-0430" }, { word: "envolta", base: "envoltar" }, { word: "les", ref: "ca-0041" }, { word: "nostres", ref: "ca-0055" }, { word: "vides", base: "vida" }, { word: "ho", ref: "ca-0041" }, { word: "fa", ref: "ca-0153" }, { word: "l'aire", ref: "ca-6525" }]
+  - id: "ca-9810"
+    target: "Hem de reduir la despesa per tal d'estalviar diners."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2491621 by jpgine, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2491621)" }
+    bases: [{ word: "Hem", ref: "ca-0152" }, { word: "la", ref: "ca-0041" }, { word: "despesa", base: "despesa" }, { word: "tal", base: "tal" }, { word: "d'estalviar", base: "estalviar" }]
+  - id: "ca-9811"
+    target: "Fa temps que vull inhalar un poc d'aire pur."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4936664 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4936664)" }
+    bases: [{ word: "Fa", ref: "ca-0153" }, { word: "que", base: "que" }, { word: "vull", ref: "ca-0156" }, { word: "inhalar", base: "inhalar" }, { word: "d'aire", ref: "ca-6525" }, { word: "pur", base: "pur" }]
