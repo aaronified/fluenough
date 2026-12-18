@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-cooking-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #957172, #1007871, #1017775, #1249361, #1715404, #1795492, #2512748, #4719483, #5109137, #6448792, #10817554, #12339900; English sentence ids #464396, #1815582, #2747395, #258783, #1710429, #453679, #61138, #2485957, #3737577, #1531896, #10817519, #12328904"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9381"
+    target: "Temos porções pequenas e grandes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Temos", ref: "pt-0123" }, { word: "porções", ref: "pt-1313" }, { word: "pequenas", ref: "pt-0238" }, { word: "e", ref: "pt-0005" }, { word: "grandes", ref: "pt-0237" }]
+  - id: "pt-9382"
+    target: "Esta laranja está azeda demais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "laranja", ref: "pt-0396" }, { word: "está", ref: "pt-0122" }, { word: "azeda", ref: "pt-1319" }, { word: "demais", base: "demais" }]
+  - id: "pt-9383"
+    target: "Minha pele está descascando."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "pele", ref: "pt-0483" }, { word: "está", ref: "pt-0122" }, { word: "descascando", ref: "pt-1294" }]
+  - id: "pt-9384"
+    target: "Eu quero um novo forno."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "um", base: "um" }, { word: "novo", ref: "pt-0235" }, { word: "forno", ref: "pt-1272" }]
+  - id: "pt-9385"
+    target: "Você ferve água para cozinhar ovos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "ferve", ref: "pt-1287" }, { word: "água", ref: "pt-0010" }, { word: "para", base: "para" }, { word: "cozinhar", ref: "pt-1268" }, { word: "ovos", ref: "pt-0394" }]
+  - id: "pt-9386"
+    target: "Nós frequentemente comemos peixe cru."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "frequentemente", ref: "pt-0209" }, { word: "comemos", ref: "pt-0144" }, { word: "peixe", ref: "pt-0642" }, { word: "cru", ref: "pt-1314" }]
+  - id: "pt-9387"
+    target: "Este café está muito amargo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "café", ref: "pt-0377" }, { word: "está", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "amargo", ref: "pt-1318" }]
+  - id: "pt-9388"
+    target: "Cortaram meu cabelo muito curto."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Cortaram", ref: "pt-1292" }, { word: "meu", ref: "pt-0049" }, { word: "cabelo", ref: "pt-0469" }, { word: "muito", ref: "pt-0211" }, { word: "curto", ref: "pt-0255" }]
+  - id: "pt-9389"
+    target: "Esta sopa está muito salgada."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "sopa", ref: "pt-0380" }, { word: "está", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "salgada", ref: "pt-1306" }]
+  - id: "pt-9390"
+    target: "Esta sopa está muito picante."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "sopa", ref: "pt-0380" }, { word: "está", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "picante", ref: "pt-1317" }]
+  - id: "pt-9391"
+    target: "Como você aquece sua casa?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "você", ref: "pt-0004" }, { word: "aquece", ref: "pt-1299" }, { word: "sua", ref: "pt-0048" }, { word: "casa", ref: "pt-0492" }]
+  - id: "pt-9392"
+    target: "Nossa fábrica pegou fogo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nossa", ref: "pt-0065" }, { word: "fábrica", ref: "pt-0527" }, { word: "pegou", ref: "pt-0326" }, { word: "fogo", ref: "pt-1284" }]

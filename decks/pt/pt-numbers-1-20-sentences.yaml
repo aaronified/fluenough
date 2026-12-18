@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-numbers-1-20-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #375033, #393116, #421914, #875800, #957820, #992301, #1207201, #1307026, #2168917, #2772995, #4363541, #10251820; English sentence ids #259881, #413731, #416627, #875801, #351742, #63307, #1205465, #252634, #2169049, #2264290, #2810737, #10251834"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9036"
+    target: "Eu mantenho treze gatos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "mantenho", ref: "pt-3147" }, { word: "treze", ref: "pt-0108" }, { word: "gatos", ref: "pt-0641" }]
+  - id: "pt-9037"
+    target: "Um, dois, três, quatro, cinco, seis, sete, oito, nove, dez."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Um", base: "um" }, { word: "dois", ref: "pt-0096" }, { word: "três", ref: "pt-0097" }, { word: "quatro", ref: "pt-0100" }, { word: "cinco", ref: "pt-0098" }, { word: "seis", ref: "pt-0101" }, { word: "sete", ref: "pt-0102" }, { word: "oito", ref: "pt-0104" }, { word: "nove", ref: "pt-0105" }, { word: "dez", ref: "pt-0099" }]
+  - id: "pt-9038"
+    target: "Eu provavelmente posso te dar sete minutos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "provavelmente", ref: "pt-0197" }, { word: "posso", ref: "pt-0126" }, { word: "te", ref: "pt-0056" }, { word: "dar", ref: "pt-0133" }, { word: "sete", ref: "pt-0102" }, { word: "minutos", ref: "pt-0281" }]
+  - id: "pt-9039"
+    target: "Talvez você queira quinze queijos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Talvez", ref: "pt-0186" }, { word: "você", ref: "pt-0004" }, { word: "queira", ref: "pt-0128" }, { word: "quinze", ref: "pt-0106" }, { word: "queijos", ref: "pt-0392" }]
+  - id: "pt-9040"
+    target: "Dez, onze, doze, treze, quatorze, quinze, dezesseis, dezessete, dezoito, dezenove, vinte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dez", ref: "pt-0099" }, { word: "onze", ref: "pt-0109" }, { word: "doze", ref: "pt-0107" }, { word: "treze", ref: "pt-0108" }, { word: "quatorze", ref: "pt-0112" }, { word: "quinze", ref: "pt-0106" }, { word: "dezesseis", ref: "pt-0111" }, { word: "dezessete", ref: "pt-0113" }, { word: "dezoito", ref: "pt-0110" }, { word: "dezenove", base: "dezanove" }, { word: "vinte", ref: "pt-0103" }]
+  - id: "pt-9041"
+    target: "Dormi doze horas ontem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dormi", ref: "pt-0318" }, { word: "doze", ref: "pt-0107" }, { word: "horas", ref: "pt-0283" }, { word: "ontem", ref: "pt-0176" }]
+  - id: "pt-9042"
+    target: "Eu te devo cinco dólares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "devo", ref: "pt-0132" }, { word: "cinco", ref: "pt-0098" }, { word: "dólares", ref: "pt-0439" }]
+  - id: "pt-9043"
+    target: "Eu dormi nove horas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "dormi", ref: "pt-0318" }, { word: "nove", ref: "pt-0105" }, { word: "horas", ref: "pt-0283" }]
+  - id: "pt-9044"
+    target: "Eu morei lá há três anos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "morei", ref: "pt-0323" }, { word: "lá", ref: "pt-0171" }, { word: "há", ref: "pt-0130" }, { word: "três", ref: "pt-0097" }, { word: "anos", ref: "pt-0285" }]
+  - id: "pt-9045"
+    target: "Eu estive aqui há dois meses."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "estive", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "há", ref: "pt-0130" }, { word: "dois", ref: "pt-0096" }, { word: "meses", ref: "pt-0280" }]
+  - id: "pt-9046"
+    target: "Temos dois cachorros, três gatos e seis galinhas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Temos", ref: "pt-0123" }, { word: "dois", ref: "pt-0096" }, { word: "cachorros", base: "cachorro" }, { word: "três", ref: "pt-0097" }, { word: "gatos", ref: "pt-0641" }, { word: "e", ref: "pt-0005" }, { word: "seis", ref: "pt-0101" }, { word: "galinhas", ref: "pt-0623" }]
+  - id: "pt-9047"
+    target: "Tenho quatro primos e cinco primas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "quatro", ref: "pt-0100" }, { word: "primos", ref: "pt-0081" }, { word: "e", ref: "pt-0005" }, { word: "cinco", ref: "pt-0098" }, { word: "primas", ref: "pt-0081" }]

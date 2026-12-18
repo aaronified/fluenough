@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-feelings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #341071, #381617, #1324231, #1576802, #1597466, #2104147, #3587705, #4437291, #5132135, #8843038, #11335473, #11631738; English sentence ids #281982, #72029, #54468, #1574208, #1574723, #1793767, #3587702, #4437220, #4496823, #10337184, #11335449, #11629688"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9549"
+    target: "Eu não tenho paciência."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "tenho", ref: "pt-0123" }, { word: "paciência", ref: "pt-2100" }]
+  - id: "pt-9550"
+    target: "Eu testarei sua coragem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "testarei", ref: "pt-1606" }, { word: "sua", ref: "pt-0048" }, { word: "coragem", ref: "pt-2092" }]
+  - id: "pt-9551"
+    target: "Eu te desejo sorte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "desejo", ref: "pt-2076" }, { word: "sorte", ref: "pt-3207" }]
+  - id: "pt-9552"
+    target: "Não tem medo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "tem", ref: "pt-0123" }, { word: "medo", ref: "pt-2057" }]
+  - id: "pt-9553"
+    target: "Eu ainda tenho algumas dúvidas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "ainda", ref: "pt-0163" }, { word: "tenho", ref: "pt-0123" }, { word: "algumas", ref: "pt-0215" }, { word: "dúvidas", ref: "pt-2082" }]
+  - id: "pt-9554"
+    target: "Eu não tenho arrependimentos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "tenho", ref: "pt-0123" }, { word: "arrependimentos", ref: "pt-2074" }]
+  - id: "pt-9555"
+    target: "O amor adora amar o amor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "amor", ref: "pt-2045" }, { word: "adora", ref: "pt-2105" }, { word: "amar", ref: "pt-1580" }]
+  - id: "pt-9556"
+    target: "Você traiu minha confiança."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "traiu", ref: "pt-2929" }, { word: "minha", ref: "pt-0049" }, { word: "confiança", ref: "pt-2081" }]
+  - id: "pt-9557"
+    target: "Nós temos algumas preocupações."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "temos", ref: "pt-0123" }, { word: "algumas", ref: "pt-0215" }, { word: "preocupações", ref: "pt-2063" }]
+  - id: "pt-9558"
+    target: "Devemos sempre ter esperança e acreditar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Devemos", ref: "pt-0132" }, { word: "sempre", ref: "pt-0168" }, { word: "ter", ref: "pt-0123" }, { word: "esperança", ref: "pt-2075" }, { word: "e", ref: "pt-0005" }, { word: "acreditar", ref: "pt-0317" }]
+  - id: "pt-9559"
+    target: "Minha filha me dá muita alegria."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "filha", ref: "pt-0075" }, { word: "me", ref: "pt-0047" }, { word: "dá", ref: "pt-0133" }, { word: "muita", ref: "pt-0211" }, { word: "alegria", ref: "pt-2066" }]
+  - id: "pt-9560"
+    target: "Tristeza e felicidade são sentimentos opostos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tristeza", ref: "pt-2064" }, { word: "e", ref: "pt-0005" }, { word: "felicidade", ref: "pt-2067" }, { word: "são", base: "ser" }, { word: "sentimentos", ref: "pt-2042" }, { word: "opostos", base: "oposto" }]

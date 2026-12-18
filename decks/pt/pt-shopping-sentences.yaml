@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-shopping-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #951983, #1149786, #1648671, #1693872, #5126808, #5234292, #6314128, #7196477, #7372478, #8649560, #11845756, #12901078; English sentence ids #944535, #1531003, #1648283, #1690598, #5898999, #437053, #6313356, #2036219, #4853699, #8594972, #5737829, #3129189"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9345"
+    target: "Esse chapéu custou dez dólares."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esse", ref: "pt-0057" }, { word: "chapéu", ref: "pt-0607" }, { word: "custou", ref: "pt-1169" }, { word: "dez", ref: "pt-0099" }, { word: "dólares", ref: "pt-0439" }]
+  - id: "pt-9346"
+    target: "Tive muito dinheiro, mas gastei tudo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tive", ref: "pt-0123" }, { word: "muito", ref: "pt-0211" }, { word: "dinheiro", ref: "pt-0436" }, { word: "mas", ref: "pt-0007" }, { word: "gastei", ref: "pt-1174" }, { word: "tudo", ref: "pt-0227" }]
+  - id: "pt-9347"
+    target: "Eles não vendem mais o produto."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "não", ref: "pt-0002" }, { word: "vendem", ref: "pt-1167" }, { word: "mais", base: "mais" }, { word: "o", base: "o" }, { word: "produto", ref: "pt-1191" }]
+  - id: "pt-9348"
+    target: "Nós amamos nossos clientes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "amamos", ref: "pt-1580" }, { word: "nossos", ref: "pt-0065" }, { word: "clientes", ref: "pt-1145" }]
+  - id: "pt-9349"
+    target: "Você precisa experimentar este bolo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "precisa", ref: "pt-0138" }, { word: "experimentar", ref: "pt-1172" }, { word: "este", ref: "pt-0053" }, { word: "bolo", ref: "pt-0400" }]
+  - id: "pt-9350"
+    target: "Quero pagar à prestação."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quero", ref: "pt-0128" }, { word: "pagar", ref: "pt-1168" }, { word: "à", base: "à" }, { word: "prestação", ref: "pt-1156" }]
+  - id: "pt-9351"
+    target: "Quando você vai me devolver meu livro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "você", ref: "pt-0004" }, { word: "vai", ref: "pt-0125" }, { word: "me", ref: "pt-0047" }, { word: "devolver", ref: "pt-1171" }, { word: "meu", ref: "pt-0049" }, { word: "livro", ref: "pt-0538" }]
+  - id: "pt-9352"
+    target: "Como posso te mostrar meu amor?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "posso", ref: "pt-0126" }, { word: "te", ref: "pt-0056" }, { word: "mostrar", ref: "pt-1183" }, { word: "meu", ref: "pt-0049" }, { word: "amor", ref: "pt-2045" }]
+  - id: "pt-9353"
+    target: "Que tamanho você está procurando?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "tamanho", ref: "pt-1150" }, { word: "você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "procurando", ref: "pt-1182" }]
+  - id: "pt-9354"
+    target: "Qual filme você escolheu ver?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Qual", ref: "pt-0038" }, { word: "filme", ref: "pt-2633" }, { word: "você", ref: "pt-0004" }, { word: "escolheu", ref: "pt-1181" }, { word: "ver", ref: "pt-0136" }]
+  - id: "pt-9355"
+    target: "Não há almoço grátis aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "há", ref: "pt-0130" }, { word: "almoço", ref: "pt-0372" }, { word: "grátis", ref: "pt-1166" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9356"
+    target: "Eu aceito sua oferta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "aceito", ref: "pt-3097" }, { word: "sua", ref: "pt-0048" }, { word: "oferta", ref: "pt-1147" }]

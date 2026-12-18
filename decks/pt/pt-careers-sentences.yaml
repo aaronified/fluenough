@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-careers-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1487936, #2779091, #4278959, #4866365, #5856231, #6597158, #7730126, #8051196, #8162167, #8983779, #10711291, #13963518; English sentence ids #807097, #2778432, #2331582, #44107, #5422647, #4502256, #5852212, #2054015, #8160977, #8983721, #6049441, #9190986"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9633"
+    target: "Apenas alguns marinheiros podem ser vistos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Apenas", ref: "pt-0231" }, { word: "alguns", ref: "pt-0215" }, { word: "marinheiros", ref: "pt-2493" }, { word: "podem", ref: "pt-0126" }, { word: "ser", base: "ser" }, { word: "vistos", ref: "pt-0136" }]
+  - id: "pt-9634"
+    target: "Eu decidi me tornar um cientista."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "decidi", ref: "pt-1578" }, { word: "me", ref: "pt-0047" }, { word: "tornar", ref: "pt-0335" }, { word: "um", base: "um" }, { word: "cientista", ref: "pt-2470" }]
+  - id: "pt-9635"
+    target: "Eu tive um bom treinador."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tive", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "bom", ref: "pt-0008" }, { word: "treinador", ref: "pt-2500" }]
+  - id: "pt-9636"
+    target: "O soldado me deu água."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "soldado", ref: "pt-2489" }, { word: "me", ref: "pt-0047" }, { word: "deu", ref: "pt-0133" }, { word: "água", ref: "pt-0010" }]
+  - id: "pt-9637"
+    target: "Meu técnico me ajudou."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "técnico", ref: "pt-2499" }, { word: "me", ref: "pt-0047" }, { word: "ajudou", ref: "pt-0150" }]
+  - id: "pt-9638"
+    target: "Atletas profissionais passam horas treinando."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Atletas", ref: "pt-2498" }, { word: "profissionais", ref: "pt-2508" }, { word: "passam", base: "passar" }, { word: "horas", ref: "pt-0283" }, { word: "treinando", base: "treinar" }]
+  - id: "pt-9639"
+    target: "Eu sempre quis ser escritor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "sempre", ref: "pt-0168" }, { word: "quis", ref: "pt-0128" }, { word: "ser", base: "ser" }, { word: "escritor", ref: "pt-2475" }]
+  - id: "pt-9640"
+    target: "Minha profissão é minha paixão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "profissão", ref: "pt-2456" }, { word: "é", base: "ser" }, { word: "paixão", ref: "pt-2046" }]
+  - id: "pt-9641"
+    target: "Sou carpinteiro há dez anos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sou", base: "ser" }, { word: "carpinteiro", ref: "pt-2485" }, { word: "há", ref: "pt-0130" }, { word: "dez", ref: "pt-0099" }, { word: "anos", ref: "pt-0285" }]
+  - id: "pt-9642"
+    target: "Há muitos benefícios."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "muitos", ref: "pt-0211" }, { word: "benefícios", ref: "pt-2464" }]
+  - id: "pt-9643"
+    target: "Eu não tenho habilidades sociais."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "tenho", ref: "pt-0123" }, { word: "habilidades", ref: "pt-2460" }, { word: "sociais", base: "social" }]
+  - id: "pt-9644"
+    target: "Tivemos bons mentores."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tivemos", ref: "pt-0123" }, { word: "bons", ref: "pt-0008" }, { word: "mentores", ref: "pt-2463" }]

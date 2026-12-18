@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-phone-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #902437, #1312555, #2092148, #2634431, #2715240, #3455609, #3707609, #8129675, #8208449, #8288536, #10871442, #12379365; English sentence ids #320667, #2869433, #36776, #2633329, #1895741, #2392555, #1862563, #1723111, #8208452, #8282077, #10871371, #10579713"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9465"
+    target: "Minha mãe finalmente aprovou nosso plano."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minha", ref: "pt-0049" }, { word: "mãe", ref: "pt-0071" }, { word: "finalmente", ref: "pt-0205" }, { word: "aprovou", ref: "pt-1384" }, { word: "nosso", ref: "pt-0065" }, { word: "plano", ref: "pt-1655" }]
+  - id: "pt-9466"
+    target: "Tudo tem seu som."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tudo", ref: "pt-0227" }, { word: "tem", ref: "pt-0123" }, { word: "seu", ref: "pt-0048" }, { word: "som", ref: "pt-1645" }]
+  - id: "pt-9467"
+    target: "Quais esportes você curte?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quais", ref: "pt-0038" }, { word: "esportes", ref: "pt-1392" }, { word: "você", ref: "pt-0004" }, { word: "curte", ref: "pt-1672" }]
+  - id: "pt-9468"
+    target: "O primeiro e segundo volumes estão disponíveis online."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "primeiro", ref: "pt-0183" }, { word: "e", ref: "pt-0005" }, { word: "segundo", ref: "pt-0193" }, { word: "volumes", ref: "pt-1646" }, { word: "estão", ref: "pt-0122" }, { word: "disponíveis", base: "disponível" }, { word: "online", ref: "pt-1676" }]
+  - id: "pt-9469"
+    target: "Você tem três mensagens."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "três", ref: "pt-0097" }, { word: "mensagens", ref: "pt-1636" }]
+  - id: "pt-9470"
+    target: "Eu gravei nossa conversa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "gravei", ref: "pt-1669" }, { word: "nossa", ref: "pt-0065" }, { word: "conversa", ref: "pt-1650" }]
+  - id: "pt-9471"
+    target: "Deslize para desbloquear."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Deslize", ref: "pt-1674" }, { word: "para", base: "para" }, { word: "desbloquear", ref: "pt-1666" }]
+  - id: "pt-9472"
+    target: "Eu compartilho sua opinião."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "compartilho", ref: "pt-1670" }, { word: "sua", ref: "pt-0048" }, { word: "opinião", ref: "pt-2172" }]
+  - id: "pt-9473"
+    target: "Você sabe onde está meu celular?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "sabe", ref: "pt-0129" }, { word: "onde", ref: "pt-0036" }, { word: "está", ref: "pt-0122" }, { word: "meu", ref: "pt-0049" }, { word: "celular", ref: "pt-1632" }]
+  - id: "pt-9474"
+    target: "Eu posso digitar muito rápido."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "posso", ref: "pt-0126" }, { word: "digitar", ref: "pt-1662" }, { word: "muito", ref: "pt-0211" }, { word: "rápido", ref: "pt-0259" }]
+  - id: "pt-9475"
+    target: "Você pode baixar este vídeo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "baixar", ref: "pt-1663" }, { word: "este", ref: "pt-0053" }, { word: "vídeo", ref: "pt-1651" }]
+  - id: "pt-9476"
+    target: "Você discou o número errado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "discou", ref: "pt-1660" }, { word: "o", base: "o" }, { word: "número", ref: "pt-1638" }, { word: "errado", ref: "pt-0263" }]

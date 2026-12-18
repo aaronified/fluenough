@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-cinema-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1920362, #2403499, #2849715, #4530968, #4819352, #4861554, #5119798, #5170746, #6795363, #8329793, #10010749, #12386445; English sentence ids #1913095, #2403395, #2628698, #4530936, #2358836, #4665732, #5040698, #5170743, #6794994, #8240444, #10009026, #12345855"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9669"
+    target: "Que cena linda!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "cena", ref: "pt-2643" }, { word: "linda", ref: "pt-1527" }]
+  - id: "pt-9670"
+    target: "Onde se podem conseguir ingressos?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "se", ref: "pt-0004" }, { word: "podem", ref: "pt-0126" }, { word: "conseguir", ref: "pt-0141" }, { word: "ingressos", ref: "pt-2656" }]
+  - id: "pt-9671"
+    target: "Eu nunca assisto documentários."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nunca", ref: "pt-0162" }, { word: "assisto", ref: "pt-2675" }, { word: "documentários", ref: "pt-2635" }]
+  - id: "pt-9672"
+    target: "Esta canção é muito comovente."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esta", ref: "pt-0053" }, { word: "canção", ref: "pt-2730" }, { word: "é", base: "ser" }, { word: "muito", ref: "pt-0211" }, { word: "comovente", ref: "pt-2680" }]
+  - id: "pt-9673"
+    target: "Eu tenho um trailer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "trailer", ref: "pt-2666" }]
+  - id: "pt-9674"
+    target: "A plateia começou a rir."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "A", base: "a" }, { word: "plateia", ref: "pt-2662" }, { word: "começou", ref: "pt-0152" }, { word: "rir", ref: "pt-1582" }]
+  - id: "pt-9675"
+    target: "Ainda produzem fitas cassete?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ainda", ref: "pt-0163" }, { word: "produzem", ref: "pt-2669" }, { word: "fitas", ref: "pt-2634" }, { word: "cassete", base: "cassete" }]
+  - id: "pt-9676"
+    target: "Você está filmando?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "filmando", ref: "pt-2668" }]
+  - id: "pt-9677"
+    target: "Como eu desligo o projetor?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "eu", ref: "pt-0003" }, { word: "desligo", ref: "pt-1560" }, { word: "o", base: "o" }, { word: "projetor", ref: "pt-2695" }]
+  - id: "pt-9678"
+    target: "Eu quero assistir esse filme."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "assistir", ref: "pt-2675" }, { word: "esse", ref: "pt-0057" }, { word: "filme", ref: "pt-2633" }]
+  - id: "pt-9679"
+    target: "Eu ainda não editei este vídeo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "ainda", ref: "pt-0163" }, { word: "não", base: "não" }, { word: "editei", ref: "pt-2670" }, { word: "este", ref: "pt-0053" }, { word: "vídeo", ref: "pt-1651" }]
+  - id: "pt-9680"
+    target: "Estávamos esperando algo emocionante acontecer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estávamos", ref: "pt-0122" }, { word: "esperando", base: "esperar" }, { word: "algo", ref: "pt-0063" }, { word: "emocionante", ref: "pt-2678" }, { word: "acontecer", ref: "pt-0156" }]

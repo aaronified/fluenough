@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-calendar-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1296199, #2036369, #2962611, #3489638, #3689627, #4822740, #4912243, #5203519, #11164765, #11169072, #11466079, #11967201; English sentence ids #323278, #2756977, #2961517, #2547942, #2474190, #1345341, #2267351, #3825945, #11164761, #11169067, #11466081, #11967197"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9321"
+    target: "Amanhã é feriado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Amanhã", ref: "pt-0174" }, { word: "é", base: "ser" }, { word: "feriado", ref: "pt-1082" }]
+  - id: "pt-9322"
+    target: "Amanhã será feriado!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Amanhã", ref: "pt-0174" }, { word: "será", base: "ser" }, { word: "feriado", ref: "pt-1082" }]
+  - id: "pt-9323"
+    target: "Que é que você está estudando este semestre?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "é", base: "ser" }, { word: "você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "estudando", ref: "pt-0302" }, { word: "este", ref: "pt-0053" }, { word: "semestre", ref: "pt-1097" }]
+  - id: "pt-9324"
+    target: "Tive um bom feriado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tive", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "bom", ref: "pt-0008" }, { word: "feriado", ref: "pt-1082" }]
+  - id: "pt-9325"
+    target: "Você tem um calendário?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "calendário", ref: "pt-1080" }]
+  - id: "pt-9326"
+    target: "Hoje é feriado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hoje", ref: "pt-0165" }, { word: "é", base: "ser" }, { word: "feriado", ref: "pt-1082" }]
+  - id: "pt-9327"
+    target: "Amanhã é feriado?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Amanhã", ref: "pt-0174" }, { word: "é", base: "ser" }, { word: "feriado", ref: "pt-1082" }]
+  - id: "pt-9328"
+    target: "Eu comprarei um calendário."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "comprarei", ref: "pt-0143" }, { word: "um", base: "um" }, { word: "calendário", ref: "pt-1080" }]
+  - id: "pt-9329"
+    target: "Fevereiro não tem trinta dias."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Fevereiro", ref: "pt-1084" }, { word: "não", base: "não" }, { word: "tem", ref: "pt-0123" }, { word: "trinta", ref: "pt-0361" }, { word: "dias", ref: "pt-0277" }]
+  - id: "pt-9330"
+    target: "Dezembro tem noites longas e dias curtos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dezembro", ref: "pt-1094" }, { word: "tem", ref: "pt-0123" }, { word: "noites", ref: "pt-0278" }, { word: "longas", ref: "pt-0254" }, { word: "e", ref: "pt-0005" }, { word: "dias", ref: "pt-0277" }, { word: "curtos", ref: "pt-0255" }]
+  - id: "pt-9331"
+    target: "Janeiro é o meu mês."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Janeiro", ref: "pt-1083" }, { word: "é", base: "ser" }, { word: "o", base: "o" }, { word: "meu", ref: "pt-0049" }, { word: "mês", ref: "pt-0280" }]
+  - id: "pt-9332"
+    target: "Este semestre temos duas novas matérias."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "semestre", ref: "pt-1097" }, { word: "temos", ref: "pt-0123" }, { word: "duas", ref: "pt-0096" }, { word: "novas", ref: "pt-0235" }, { word: "matérias", ref: "pt-1335" }]

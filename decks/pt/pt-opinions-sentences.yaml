@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-opinions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #879714, #893420, #947182, #1011951, #1511632, #2112256, #2984106, #4670367, #5307133, #5946630, #7353752, #7560008; English sentence ids #879711, #15809, #284823, #12549324, #1511570, #17971, #2983968, #2953840, #4846784, #3151118, #3384589, #3142918"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9573"
+    target: "Sim, há duas razões importantes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sim", ref: "pt-0001" }, { word: "há", ref: "pt-0130" }, { word: "duas", ref: "pt-0096" }, { word: "razões", ref: "pt-2184" }, { word: "importantes", ref: "pt-0269" }]
+  - id: "pt-9574"
+    target: "Você devia ter aceitado seu conselho."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "devia", ref: "pt-0132" }, { word: "ter", ref: "pt-0123" }, { word: "aceitado", ref: "pt-3097" }, { word: "seu", ref: "pt-0048" }, { word: "conselho", ref: "pt-2209" }]
+  - id: "pt-9575"
+    target: "Seus pensamentos são ideias vazias."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Seus", ref: "pt-0048" }, { word: "pensamentos", ref: "pt-2175" }, { word: "são", base: "ser" }, { word: "ideias", ref: "pt-2174" }, { word: "vazias", ref: "pt-0247" }]
+  - id: "pt-9576"
+    target: "Como você avalia minha receita?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "você", ref: "pt-0004" }, { word: "avalia", ref: "pt-2221" }, { word: "minha", ref: "pt-0049" }, { word: "receita", ref: "pt-0418" }]
+  - id: "pt-9577"
+    target: "Essa flor tentou me atacar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Essa", ref: "pt-0057" }, { word: "flor", ref: "pt-1744" }, { word: "tentou", ref: "pt-0153" }, { word: "me", ref: "pt-0047" }, { word: "atacar", ref: "pt-2226" }]
+  - id: "pt-9578"
+    target: "Posso imaginar como se sentiu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Posso", ref: "pt-0126" }, { word: "imaginar", ref: "pt-2218" }, { word: "como", ref: "pt-0033" }, { word: "se", ref: "pt-0004" }, { word: "sentiu", ref: "pt-0151" }]
+  - id: "pt-9579"
+    target: "Eu te darei minha opinião."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "te", ref: "pt-0056" }, { word: "darei", ref: "pt-0133" }, { word: "minha", ref: "pt-0049" }, { word: "opinião", ref: "pt-2172" }]
+  - id: "pt-9580"
+    target: "Nós continuaremos essa discussão depois."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "continuaremos", ref: "pt-1592" }, { word: "essa", ref: "pt-0057" }, { word: "discussão", ref: "pt-2196" }, { word: "depois", ref: "pt-0177" }]
+  - id: "pt-9581"
+    target: "Algumas pessoas criticaram nossa decisão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Algumas", ref: "pt-0215" }, { word: "pessoas", base: "pessoa" }, { word: "criticaram", ref: "pt-2222" }, { word: "nossa", ref: "pt-0065" }, { word: "decisão", ref: "pt-2202" }]
+  - id: "pt-9582"
+    target: "Você não me deu escolha."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "não", ref: "pt-0002" }, { word: "me", ref: "pt-0047" }, { word: "deu", ref: "pt-0133" }, { word: "escolha", ref: "pt-2203" }]
+  - id: "pt-9583"
+    target: "Eles rejeitaram minha proposta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "rejeitaram", ref: "pt-2224" }, { word: "minha", ref: "pt-0049" }, { word: "proposta", ref: "pt-2208" }]
+  - id: "pt-9584"
+    target: "Você tem alguma pergunta ou comentário?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "alguma", ref: "pt-0215" }, { word: "pergunta", ref: "pt-1368" }, { word: "ou", ref: "pt-0006" }, { word: "comentário", ref: "pt-2206" }]

@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-questions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #404761, #3276030, #3444817, #4727079, #5126810, #5366242, #6559924, #6560338, #7059451, #7760227, #11373054, #13420715; English sentence ids #54340, #1638587, #3444823, #3592220, #5899000, #3826358, #2818754, #4757678, #4500503, #36061, #11373042, #13323520"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9000"
+    target: "Qual você prefere: arroz ou pão?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Qual", ref: "pt-0038" }, { word: "você", ref: "pt-0004" }, { word: "prefere", ref: "pt-1579" }, { word: "arroz", ref: "pt-0375" }, { word: "ou", ref: "pt-0006" }, { word: "pão", ref: "pt-0393" }]
+  - id: "pt-9001"
+    target: "Você pode me ensinar o quê?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "me", ref: "pt-0047" }, { word: "ensinar", ref: "pt-1376" }, { word: "o", base: "o" }, { word: "quê", ref: "pt-0040" }]
+  - id: "pt-9002"
+    target: "Quanto mais vivemos, mais queremos viver."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quanto", ref: "pt-0037" }, { word: "mais", ref: "pt-0158" }, { word: "vivemos", ref: "pt-0316" }, { word: "queremos", ref: "pt-0128" }, { word: "viver", ref: "pt-0316" }]
+  - id: "pt-9003"
+    target: "Como você sabe onde eu moro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "você", ref: "pt-0004" }, { word: "sabe", ref: "pt-0129" }, { word: "onde", ref: "pt-0036" }, { word: "eu", ref: "pt-0003" }, { word: "moro", ref: "pt-0323" }]
+  - id: "pt-9004"
+    target: "Quem você está procurando?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quem", ref: "pt-0035" }, { word: "você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "procurando", ref: "pt-1182" }]
+  - id: "pt-9005"
+    target: "Como você sabia onde eu estaria?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Como", ref: "pt-0033" }, { word: "você", ref: "pt-0004" }, { word: "sabia", ref: "pt-0129" }, { word: "onde", ref: "pt-0036" }, { word: "eu", ref: "pt-0003" }, { word: "estaria", ref: "pt-0122" }]
+  - id: "pt-9006"
+    target: "Eu só respondo quando me perguntam."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "só", ref: "pt-0229" }, { word: "respondo", ref: "pt-1575" }, { word: "quando", ref: "pt-0034" }, { word: "me", ref: "pt-0047" }, { word: "perguntam", ref: "pt-0306" }]
+  - id: "pt-9007"
+    target: "Qual livro você está lendo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Qual", ref: "pt-0038" }, { word: "livro", ref: "pt-0538" }, { word: "você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "lendo", ref: "pt-0310" }]
+  - id: "pt-9008"
+    target: "Agora sabeis porquê."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Agora", ref: "pt-0164" }, { word: "sabeis", ref: "pt-0129" }, { word: "porquê", ref: "pt-0043" }]
+  - id: "pt-9009"
+    target: "Que olhos bonitos que você têm!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "olhos", ref: "pt-0464" }, { word: "bonitos", ref: "pt-0242" }, { word: "você", ref: "pt-0004" }, { word: "têm", ref: "pt-0123" }]
+  - id: "pt-9010"
+    target: "O que você sentiu quando ganhou?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "que", ref: "pt-0032" }, { word: "você", ref: "pt-0004" }, { word: "sentiu", ref: "pt-0151" }, { word: "quando", ref: "pt-0034" }, { word: "ganhou", ref: "pt-1600" }]
+  - id: "pt-9011"
+    target: "Você come tanto arroz quanto eu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "come", ref: "pt-0144" }, { word: "tanto", ref: "pt-0213" }, { word: "arroz", ref: "pt-0375" }, { word: "quanto", ref: "pt-0037" }, { word: "eu", ref: "pt-0003" }]

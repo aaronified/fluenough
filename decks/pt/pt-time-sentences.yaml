@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-time-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #481183, #1315081, #1782906, #2168809, #2466705, #2933412, #5204448, #5397891, #5486391, #8218880, #8943652, #11529424; English sentence ids #73060, #243083, #1782706, #2168968, #2465503, #57661, #266914, #660442, #1112468, #8218878, #9849479, #5986579"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9106"
+    target: "Um ano tem doze meses."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Um", base: "um" }, { word: "ano", ref: "pt-0285" }, { word: "tem", ref: "pt-0123" }, { word: "doze", ref: "pt-0107" }, { word: "meses", ref: "pt-0280" }]
+  - id: "pt-9107"
+    target: "Tivemos um verão muito quente este ano."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tivemos", ref: "pt-0123" }, { word: "um", base: "um" }, { word: "verão", ref: "pt-0286" }, { word: "muito", ref: "pt-0211" }, { word: "quente", ref: "pt-0244" }, { word: "este", ref: "pt-0053" }, { word: "ano", ref: "pt-0285" }]
+  - id: "pt-9108"
+    target: "Posso caminhar dia e noite."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Posso", ref: "pt-0126" }, { word: "caminhar", ref: "pt-1431" }, { word: "dia", ref: "pt-0277" }, { word: "e", ref: "pt-0005" }, { word: "noite", ref: "pt-0278" }]
+  - id: "pt-9109"
+    target: "Nós estamos aqui há três semanas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "estamos", ref: "pt-0122" }, { word: "aqui", ref: "pt-0161" }, { word: "há", ref: "pt-0130" }, { word: "três", ref: "pt-0097" }, { word: "semanas", ref: "pt-0284" }]
+  - id: "pt-9110"
+    target: "Eu acordei cedo esta manhã."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "acordei", ref: "pt-1027" }, { word: "cedo", ref: "pt-0185" }, { word: "esta", ref: "pt-0053" }, { word: "manhã", ref: "pt-0279" }]
+  - id: "pt-9111"
+    target: "Este inverno nevou cedo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Este", ref: "pt-0053" }, { word: "inverno", ref: "pt-0287" }, { word: "nevou", ref: "pt-1071" }, { word: "cedo", ref: "pt-0185" }]
+  - id: "pt-9112"
+    target: "O que você prefere: primavera ou outono?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "que", base: "que" }, { word: "você", ref: "pt-0004" }, { word: "prefere", ref: "pt-1579" }, { word: "primavera", ref: "pt-0288" }, { word: "ou", ref: "pt-0006" }, { word: "outono", ref: "pt-0289" }]
+  - id: "pt-9113"
+    target: "Meu relógio está cinco minutos adiantado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "relógio", ref: "pt-0293" }, { word: "está", ref: "pt-0122" }, { word: "cinco", ref: "pt-0098" }, { word: "minutos", ref: "pt-0281" }, { word: "adiantado", base: "adiantado" }]
+  - id: "pt-9114"
+    target: "Não tenho futuro."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Não", ref: "pt-0002" }, { word: "tenho", ref: "pt-0123" }, { word: "futuro", ref: "pt-0294" }]
+  - id: "pt-9115"
+    target: "Mas esperem um momento."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "pt-0007" }, { word: "esperem", ref: "pt-0140" }, { word: "um", base: "um" }, { word: "momento", ref: "pt-0282" }]
+  - id: "pt-9116"
+    target: "Em que estação nós estamos?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Em", base: "em" }, { word: "que", ref: "pt-0032" }, { word: "estação", ref: "pt-0292" }, { word: "nós", ref: "pt-0052" }, { word: "estamos", ref: "pt-0122" }]
+  - id: "pt-9117"
+    target: "Você já trabalha há duas horas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "já", ref: "pt-0160" }, { word: "trabalha", ref: "pt-0155" }, { word: "há", ref: "pt-0130" }, { word: "duas", ref: "pt-0096" }, { word: "horas", ref: "pt-0283" }]

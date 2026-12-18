@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-school-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #901032, #902402, #937373, #997555, #1289407, #2747420, #4531097, #5033104, #6164953, #6310488, #6485218, #9039447; English sentence ids #40278, #251539, #247459, #272959, #1195233, #2258778, #3930985, #1989673, #484670, #1552270, #2954177, #9039450"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9405"
+    target: "Você me ensinaria como fazer queijo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "me", ref: "pt-0047" }, { word: "ensinaria", ref: "pt-1376" }, { word: "como", ref: "pt-0033" }, { word: "fazer", ref: "pt-0124" }, { word: "queijo", ref: "pt-0392" }]
+  - id: "pt-9406"
+    target: "Você pode aprovar minha proposta?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "aprovar", ref: "pt-1384" }, { word: "minha", ref: "pt-0049" }, { word: "proposta", ref: "pt-2208" }]
+  - id: "pt-9407"
+    target: "Nossa escola tem nove turmas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nossa", ref: "pt-0065" }, { word: "escola", ref: "pt-0494" }, { word: "tem", ref: "pt-0123" }, { word: "nove", ref: "pt-0105" }, { word: "turmas", ref: "pt-1373" }]
+  - id: "pt-9408"
+    target: "O professor corrige nossos exercícios."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "professor", ref: "pt-0337" }, { word: "corrige", ref: "pt-1382" }, { word: "nossos", ref: "pt-0065" }, { word: "exercícios", ref: "pt-1370" }]
+  - id: "pt-9409"
+    target: "Meu novo curso começa hoje."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Meu", ref: "pt-0049" }, { word: "novo", ref: "pt-0235" }, { word: "curso", ref: "pt-1375" }, { word: "começa", ref: "pt-0152" }, { word: "hoje", ref: "pt-0165" }]
+  - id: "pt-9410"
+    target: "Tenho apenas duas aulas este ano."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "apenas", ref: "pt-0231" }, { word: "duas", ref: "pt-0096" }, { word: "aulas", ref: "pt-1333" }, { word: "este", ref: "pt-0053" }, { word: "ano", ref: "pt-0285" }]
+  - id: "pt-9411"
+    target: "Estão nos faltando dois homens."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estão", ref: "pt-0122" }, { word: "nos", ref: "pt-0052" }, { word: "faltando", ref: "pt-1387" }, { word: "dois", ref: "pt-0096" }, { word: "homens", ref: "pt-0091" }]
+  - id: "pt-9412"
+    target: "Eu aprendi minha lição."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "aprendi", ref: "pt-0154" }, { word: "minha", ref: "pt-0049" }, { word: "lição", ref: "pt-1334" }]
+  - id: "pt-9413"
+    target: "Eu tenho prova amanhã."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "prova", ref: "pt-1349" }, { word: "amanhã", ref: "pt-0174" }]
+  - id: "pt-9414"
+    target: "Nós já cobrimos essa matéria."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "já", ref: "pt-0160" }, { word: "cobrimos", ref: "pt-1603" }, { word: "essa", ref: "pt-0057" }, { word: "matéria", ref: "pt-1335" }]
+  - id: "pt-9415"
+    target: "Quando você se formou?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quando", ref: "pt-0034" }, { word: "você", ref: "pt-0004" }, { word: "se", ref: "pt-0004" }, { word: "formou", ref: "pt-1385" }]
+  - id: "pt-9416"
+    target: "Tantas perguntas e tão poucas respostas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tantas", ref: "pt-0213" }, { word: "perguntas", ref: "pt-1368" }, { word: "e", ref: "pt-0005" }, { word: "tão", ref: "pt-0166" }, { word: "poucas", ref: "pt-0212" }, { word: "respostas", ref: "pt-1369" }]

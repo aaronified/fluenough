@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-relationships-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1197473, #1573303, #2471707, #3853319, #4415432, #5863795, #6958918, #7589738, #7744291, #8288442, #8630483, #14018241; English sentence ids #26653, #16360, #1893839, #3852971, #4397516, #5860552, #2547875, #5852089, #7134755, #8282099, #5938434, #14018139"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9729"
+    target: "Você está mentindo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "mentindo", ref: "pt-2930" }]
+  - id: "pt-9730"
+    target: "Você deveria se cuidar melhor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deveria", ref: "pt-0132" }, { word: "se", ref: "pt-0004" }, { word: "cuidar", ref: "pt-2926" }, { word: "melhor", ref: "pt-0008" }]
+  - id: "pt-9731"
+    target: "Nós não temos segredos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "não", ref: "pt-0002" }, { word: "temos", ref: "pt-0123" }, { word: "segredos", ref: "pt-2924" }]
+  - id: "pt-9732"
+    target: "Abandonei meus planos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Abandonei", ref: "pt-2931" }, { word: "meus", ref: "pt-0049" }, { word: "planos", ref: "pt-1655" }]
+  - id: "pt-9733"
+    target: "Nós brigamos muito."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "brigamos", ref: "pt-2927" }, { word: "muito", ref: "pt-0211" }]
+  - id: "pt-9734"
+    target: "Eu tenho muitos inimigos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "muitos", ref: "pt-0211" }, { word: "inimigos", ref: "pt-2908" }]
+  - id: "pt-9735"
+    target: "Eu nunca te trairia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "nunca", ref: "pt-0162" }, { word: "te", ref: "pt-0056" }, { word: "trairia", ref: "pt-2929" }]
+  - id: "pt-9736"
+    target: "Eu tenho companhia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "companhia", ref: "pt-2923" }]
+  - id: "pt-9737"
+    target: "Eu quero te pedir perdão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "te", ref: "pt-0056" }, { word: "pedir", ref: "pt-0305" }, { word: "perdão", ref: "pt-2916" }]
+  - id: "pt-9738"
+    target: "Eu realmente respeito muito meu professor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "realmente", ref: "pt-0178" }, { word: "respeito", ref: "pt-2913" }, { word: "muito", ref: "pt-0211" }, { word: "meu", ref: "pt-0049" }, { word: "professor", ref: "pt-0337" }]
+  - id: "pt-9739"
+    target: "Eu lentamente me afastei."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "lentamente", base: "lentamente" }, { word: "me", ref: "pt-0047" }, { word: "afastei", ref: "pt-2936" }]
+  - id: "pt-9740"
+    target: "Você nunca mereceu minha gentileza."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "nunca", ref: "pt-0162" }, { word: "mereceu", ref: "pt-3149" }, { word: "minha", ref: "pt-0049" }, { word: "gentileza", ref: "pt-2947" }]

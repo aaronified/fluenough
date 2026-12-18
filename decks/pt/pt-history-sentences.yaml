@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-history-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #377946, #913793, #1112739, #1469509, #4374550, #4489335, #4606640, #4954140, #6823551, #8285319, #11529191, #12957056; English sentence ids #278022, #4487332, #1112738, #802339, #2740421, #2111799, #4606508, #2020335, #2788031, #8282381, #11529178, #3722169"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9693"
+    target: "O homem está lutando contra doenças há eras."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "homem", ref: "pt-0091" }, { word: "está", ref: "pt-0122" }, { word: "lutando", ref: "pt-2792" }, { word: "contra", base: "contra" }, { word: "doenças", ref: "pt-1202" }, { word: "há", ref: "pt-0130" }, { word: "eras", ref: "pt-2753" }]
+  - id: "pt-9694"
+    target: "Você já estudou arqueologia?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "já", base: "já" }, { word: "estudou", ref: "pt-0302" }, { word: "arqueologia", ref: "pt-2779" }]
+  - id: "pt-9695"
+    target: "Quantas vítimas houve?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quantas", ref: "pt-0037" }, { word: "vítimas", ref: "pt-2773" }, { word: "houve", ref: "pt-0130" }]
+  - id: "pt-9696"
+    target: "Eles tinham sido derrotados em batalha."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "tinham", ref: "pt-0123" }, { word: "sido", base: "ser" }, { word: "derrotados", ref: "pt-2794" }, { word: "em", base: "em" }, { word: "batalha", ref: "pt-2771" }]
+  - id: "pt-9697"
+    target: "Que nobre coração tem esse bom homem!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "nobre", ref: "pt-2762" }, { word: "coração", ref: "pt-0481" }, { word: "tem", ref: "pt-0123" }, { word: "esse", ref: "pt-0057" }, { word: "bom", ref: "pt-0008" }, { word: "homem", ref: "pt-0091" }]
+  - id: "pt-9698"
+    target: "Eu me recordo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "me", ref: "pt-0047" }, { word: "recordo", ref: "pt-2800" }]
+  - id: "pt-9699"
+    target: "O príncipe está esperando."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "príncipe", ref: "pt-2760" }, { word: "está", ref: "pt-0122" }, { word: "esperando", ref: "pt-0140" }]
+  - id: "pt-9700"
+    target: "Você precisa salvar a princesa!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "precisa", ref: "pt-0138" }, { word: "salvar", ref: "pt-2440" }, { word: "a", base: "a" }, { word: "princesa", ref: "pt-2761" }]
+  - id: "pt-9701"
+    target: "Nós ainda podemos vencer esse jogo."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nós", ref: "pt-0052" }, { word: "ainda", ref: "pt-0163" }, { word: "podemos", ref: "pt-0126" }, { word: "vencer", ref: "pt-2793" }, { word: "esse", ref: "pt-0057" }, { word: "jogo", ref: "pt-0561" }]
+  - id: "pt-9702"
+    target: "Você deve se render."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "deve", ref: "pt-0132" }, { word: "se", ref: "pt-0004" }, { word: "render", ref: "pt-2795" }]
+  - id: "pt-9703"
+    target: "Que significa escravo?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "significa", base: "significar" }, { word: "escravo", ref: "pt-2764" }]
+  - id: "pt-9704"
+    target: "Já gastei todo minha herança."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Já", ref: "pt-0160" }, { word: "gastei", ref: "pt-1174" }, { word: "todo", base: "todo" }, { word: "minha", ref: "pt-0049" }, { word: "herança", ref: "pt-2783" }]

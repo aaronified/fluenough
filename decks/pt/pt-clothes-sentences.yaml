@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-clothes-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1130063, #3245492, #4587444, #5230870, #5370582, #5556873, #6078362, #8129929, #11126348, #11189577, #11701288, #12440670; English sentence ids #434584, #2270173, #4288348, #3825688, #687604, #1495771, #4502620, #2646189, #11126353, #6274274, #11701023, #37590"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9273"
+    target: "Você tem sapatos e meias?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "tem", ref: "pt-0123" }, { word: "sapatos", ref: "pt-0601" }, { word: "e", ref: "pt-0005" }, { word: "meias", ref: "pt-0604" }]
+  - id: "pt-9274"
+    target: "Onde estão meu chapéu e minhas luvas?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "estão", ref: "pt-0122" }, { word: "meu", ref: "pt-0049" }, { word: "chapéu", ref: "pt-0607" }, { word: "e", ref: "pt-0005" }, { word: "minhas", ref: "pt-0049" }, { word: "luvas", ref: "pt-0610" }]
+  - id: "pt-9275"
+    target: "Eu quero comprar essa jaqueta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "quero", ref: "pt-0128" }, { word: "comprar", ref: "pt-0143" }, { word: "essa", ref: "pt-0057" }, { word: "jaqueta", ref: "pt-0615" }]
+  - id: "pt-9276"
+    target: "Onde eu coloquei meu casaco?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "eu", ref: "pt-0003" }, { word: "coloquei", ref: "pt-3108" }, { word: "meu", ref: "pt-0049" }, { word: "casaco", ref: "pt-0608" }]
+  - id: "pt-9277"
+    target: "Onde você comprou esse vestido?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "você", ref: "pt-0004" }, { word: "comprou", ref: "pt-0143" }, { word: "esse", ref: "pt-0057" }, { word: "vestido", ref: "pt-0606" }]
+  - id: "pt-9278"
+    target: "Eu comprei este suéter ontem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "comprei", ref: "pt-0143" }, { word: "este", ref: "pt-0053" }, { word: "suéter", ref: "pt-0620" }, { word: "ontem", ref: "pt-0176" }]
+  - id: "pt-9279"
+    target: "Onde está sua gravata?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "está", ref: "pt-0122" }, { word: "sua", ref: "pt-0048" }, { word: "gravata", ref: "pt-0609" }]
+  - id: "pt-9280"
+    target: "Onde estão meus chinelos?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "estão", ref: "pt-0122" }, { word: "meus", ref: "pt-0049" }, { word: "chinelos", ref: "pt-0619" }]
+  - id: "pt-9281"
+    target: "Onde estão meus anéis?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "estão", ref: "pt-0122" }, { word: "meus", ref: "pt-0049" }, { word: "anéis", ref: "pt-0617" }]
+  - id: "pt-9282"
+    target: "Minhas roupas estão molhadas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minhas", ref: "pt-0049" }, { word: "roupas", ref: "pt-0600" }, { word: "estão", ref: "pt-0122" }, { word: "molhadas", ref: "pt-1069" }]
+  - id: "pt-9283"
+    target: "Eu uso calça, camisa e sapatos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "uso", base: "uso" }, { word: "calça", ref: "pt-0602" }, { word: "camisa", ref: "pt-0605" }, { word: "e", ref: "pt-0005" }, { word: "sapatos", ref: "pt-0601" }]
+  - id: "pt-9284"
+    target: "Qual saia você gosta?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Qual", ref: "pt-0038" }, { word: "saia", ref: "pt-0603" }, { word: "você", ref: "pt-0004" }, { word: "gosta", ref: "pt-0134" }]

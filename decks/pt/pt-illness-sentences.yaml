@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-illness-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #404946, #1311465, #2138690, #2151382, #5165541, #5870503, #7770671, #8076496, #10223760, #10298540, #12384379, #13843733; English sentence ids #1453, #62049, #282101, #435201, #2650134, #5860551, #323693, #8075318, #6060896, #7857518, #12376985, #13843782"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9357"
+    target: "Todos têm forças e fraquezas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Todos", ref: "pt-0214" }, { word: "têm", ref: "pt-0123" }, { word: "forças", ref: "pt-3196" }, { word: "e", ref: "pt-0005" }, { word: "fraquezas", ref: "pt-1230" }]
+  - id: "pt-9358"
+    target: "Eu tenho dor aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }, { word: "dor", ref: "pt-1208" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9359"
+    target: "Febre indica enfermidade."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Febre", ref: "pt-1204" }, { word: "indica", ref: "pt-3141" }, { word: "enfermidade", ref: "pt-1203" }]
+  - id: "pt-9360"
+    target: "Que doença eu tenho?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "doença", ref: "pt-1202" }, { word: "eu", ref: "pt-0003" }, { word: "tenho", ref: "pt-0123" }]
+  - id: "pt-9361"
+    target: "Você pode coçar minhas costas?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Você", ref: "pt-0004" }, { word: "pode", ref: "pt-0126" }, { word: "coçar", ref: "pt-1249" }, { word: "minhas", ref: "pt-0049" }, { word: "costas", ref: "pt-0476" }]
+  - id: "pt-9362"
+    target: "Eu não tenho alergias."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", ref: "pt-0002" }, { word: "tenho", ref: "pt-0123" }, { word: "alergias", ref: "pt-1212" }]
+  - id: "pt-9363"
+    target: "Sinto coceira nos meus olhos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sinto", ref: "pt-0151" }, { word: "coceira", ref: "pt-1222" }, { word: "nos", ref: "pt-0052" }, { word: "meus", ref: "pt-0049" }, { word: "olhos", ref: "pt-0464" }]
+  - id: "pt-9364"
+    target: "Precisamos melhorar nossos produtos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Precisamos", ref: "pt-0138" }, { word: "melhorar", ref: "pt-1252" }, { word: "nossos", ref: "pt-0065" }, { word: "produtos", ref: "pt-1191" }]
+  - id: "pt-9365"
+    target: "Que tratamento você está seguindo agora?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "tratamento", ref: "pt-1233" }, { word: "você", ref: "pt-0004" }, { word: "está", ref: "pt-0122" }, { word: "seguindo", ref: "pt-1614" }, { word: "agora", ref: "pt-0164" }]
+  - id: "pt-9366"
+    target: "O paciente agora está curado."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "paciente", ref: "pt-1242" }, { word: "agora", ref: "pt-0164" }, { word: "está", ref: "pt-0122" }, { word: "curado", ref: "pt-1251" }]
+  - id: "pt-9367"
+    target: "Minhas costas e meus ombros doem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minhas", ref: "pt-0049" }, { word: "costas", ref: "pt-0476" }, { word: "e", ref: "pt-0005" }, { word: "meus", ref: "pt-0049" }, { word: "ombros", ref: "pt-0471" }, { word: "doem", ref: "pt-1250" }]
+  - id: "pt-9368"
+    target: "Se você estiver resfriado, qual remédio você toma?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Se", ref: "pt-0004" }, { word: "você", ref: "pt-0004" }, { word: "estiver", base: "estar" }, { word: "resfriado", ref: "pt-1207" }, { word: "qual", ref: "pt-0038" }, { word: "remédio", ref: "pt-1234" }, { word: "toma", ref: "pt-0315" }]

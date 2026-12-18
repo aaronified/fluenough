@@ -1,0 +1,76 @@
+# Sources read: 11 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-location-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1129413, #1694059, #2102572, #2583519, #4810315, #5370585, #5376077, #6050974, #6077959, #8831574, #8831575; English sentence ids #1127839, #1689094, #436123, #2583371, #4694881, #4016578, #2268760, #1992494, #6077739, #5964365, #6033920"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9118"
+    target: "Tenho tudo sob controle."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tenho", ref: "pt-0123" }, { word: "tudo", ref: "pt-0227" }, { word: "sob", ref: "pt-0297" }, { word: "controle", ref: "pt-3118" }]
+  - id: "pt-9119"
+    target: "Temos tudo sob controle."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Temos", ref: "pt-0123" }, { word: "tudo", ref: "pt-0227" }, { word: "sob", ref: "pt-0297" }, { word: "controle", ref: "pt-3118" }]
+  - id: "pt-9120"
+    target: "Quão distante é?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quão", base: "quão" }, { word: "distante", ref: "pt-0299" }, { word: "é", base: "ser" }]
+  - id: "pt-9121"
+    target: "Eu não quero trabalhar sob essas condições."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eu", ref: "pt-0003" }, { word: "não", base: "não" }, { word: "quero", ref: "pt-0128" }, { word: "trabalhar", ref: "pt-0155" }, { word: "sob", ref: "pt-0297" }, { word: "essas", ref: "pt-0057" }, { word: "condições", ref: "pt-3180" }]
+  - id: "pt-9122"
+    target: "Eles têm tudo sob controle."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "têm", ref: "pt-0123" }, { word: "tudo", ref: "pt-0227" }, { word: "sob", ref: "pt-0297" }, { word: "controle", ref: "pt-3118" }]
+  - id: "pt-9123"
+    target: "Está tudo sob controle?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Está", ref: "pt-0122" }, { word: "tudo", base: "tudo" }, { word: "sob", ref: "pt-0297" }, { word: "controle", ref: "pt-3118" }]
+  - id: "pt-9124"
+    target: "Eles estão muito distantes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "estão", ref: "pt-0122" }, { word: "muito", ref: "pt-0211" }, { word: "distantes", ref: "pt-0299" }]
+  - id: "pt-9125"
+    target: "O povo está sob pressão."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "povo", ref: "pt-1953" }, { word: "está", ref: "pt-0122" }, { word: "sob", ref: "pt-0297" }, { word: "pressão", ref: "pt-1225" }]
+  - id: "pt-9126"
+    target: "Um desastre está acontecendo diante de nossos olhos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Um", base: "um" }, { word: "desastre", ref: "pt-2138" }, { word: "está", ref: "pt-0122" }, { word: "acontecendo", ref: "pt-0156" }, { word: "diante", ref: "pt-0298" }, { word: "de", base: "de" }, { word: "nossos", ref: "pt-0065" }, { word: "olhos", ref: "pt-0464" }]
+  - id: "pt-9127"
+    target: "Estamos sob cerco."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Estamos", ref: "pt-0122" }, { word: "sob", ref: "pt-0297" }, { word: "cerco", base: "cerco" }]
+  - id: "pt-9128"
+    target: "O castelo está sob cerco."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "castelo", ref: "pt-0524" }, { word: "está", ref: "pt-0122" }, { word: "sob", ref: "pt-0297" }, { word: "cerco", base: "cerco" }]

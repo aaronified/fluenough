@@ -1,0 +1,82 @@
+# Sources read: 12 Tatoeba Portuguese (por) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, or has a base given from Wiktionary (at most two such words per sentence), with a sense that fits the translation.
+schema: 1
+id: "pt-animals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pt", iso639_3: "por", name: "Portuguese", script: "latin", tts: "pt-BR", icon: "Pt" }
+license: "CC-BY-SA-4.0"
+source: "Portuguese sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Portuguese sentence ids #1022860, #1312469, #4573664, #4580016, #4801857, #7903986, #8758398, #9443226, #9670081, #11664476, #11698983, #12606838; English sentence ids #36071, #7779325, #4478609, #1826229, #3348129, #7238996, #619902, #9442882, #9669940, #11664470, #6346972, #9755927"
+tags: ["unreviewed"]
+cards:
+  - id: "pt-9285"
+    target: "Que cavalo rápido, esse!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Que", ref: "pt-0032" }, { word: "cavalo", ref: "pt-0621" }, { word: "rápido", ref: "pt-0259" }, { word: "esse", ref: "pt-0057" }]
+  - id: "pt-9286"
+    target: "O gato comeu o rato."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "O", base: "o" }, { word: "gato", ref: "pt-0641" }, { word: "comeu", ref: "pt-0144" }, { word: "rato", ref: "pt-0627" }]
+  - id: "pt-9287"
+    target: "Onde posso estacionar meu elefante?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Onde", ref: "pt-0036" }, { word: "posso", ref: "pt-0126" }, { word: "estacionar", ref: "pt-1738" }, { word: "meu", ref: "pt-0049" }, { word: "elefante", ref: "pt-0633" }]
+  - id: "pt-9288"
+    target: "Eles pegaram cinco borboletas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Eles", ref: "pt-0054" }, { word: "pegaram", ref: "pt-0326" }, { word: "cinco", ref: "pt-0098" }, { word: "borboletas", ref: "pt-0644" }]
+  - id: "pt-9289"
+    target: "Quem tem abelhas também tem mel."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Quem", base: "quem" }, { word: "tem", ref: "pt-0123" }, { word: "abelhas", ref: "pt-0636" }, { word: "também", ref: "pt-0170" }, { word: "mel", ref: "pt-0415" }]
+  - id: "pt-9290"
+    target: "Macacos amam bananas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Macacos", ref: "pt-0628" }, { word: "amam", ref: "pt-1580" }, { word: "bananas", ref: "pt-0382" }]
+  - id: "pt-9291"
+    target: "Vacas dão leite."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vacas", ref: "pt-0622" }, { word: "dão", ref: "pt-0133" }, { word: "leite", ref: "pt-0376" }]
+  - id: "pt-9292"
+    target: "Há um urso lá fora."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "um", base: "um" }, { word: "urso", ref: "pt-0629" }, { word: "lá", ref: "pt-0171" }, { word: "fora", ref: "pt-0182" }]
+  - id: "pt-9293"
+    target: "Leão come peixe?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Leão", ref: "pt-0631" }, { word: "come", ref: "pt-0144" }, { word: "peixe", ref: "pt-0642" }]
+  - id: "pt-9294"
+    target: "Rãs e pássaros comem insetos."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Rãs", base: "rã" }, { word: "e", ref: "pt-0005" }, { word: "pássaros", ref: "pt-0635" }, { word: "comem", ref: "pt-0144" }, { word: "insetos", ref: "pt-1784" }]
+  - id: "pt-9295"
+    target: "Há muitos mosquitos aqui."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Há", ref: "pt-0130" }, { word: "muitos", ref: "pt-0211" }, { word: "mosquitos", ref: "pt-0640" }, { word: "aqui", ref: "pt-0161" }]
+  - id: "pt-9296"
+    target: "Muitos amigos meus têm cães."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Muitos", ref: "pt-0211" }, { word: "amigos", ref: "pt-0089" }, { word: "meus", ref: "pt-0049" }, { word: "têm", ref: "pt-0123" }, { word: "cães", ref: "pt-0643" }]
