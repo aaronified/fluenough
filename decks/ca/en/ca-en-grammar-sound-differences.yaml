@@ -1,0 +1,29 @@
+schema: 1
+id: "ca-en-grammar-sound-differences"
+kind: "layer"
+core: "ca-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Spelling and sound"
+description: "12 pairs of Catalan words that sound alike or differ in one vowel, from Wiktionary's Central Catalan IPA: pairs spelled differently but said alike (b and v are not told apart in Central Catalan) and pairs told apart only by a closed or open e or o. Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Not yet checked by a Catalan speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Spelling and sound"
+  slot_name: "word"
+  slots:
+    "first": "the first word of the pair"
+    "second": "the second word of the pair"
+  entries:
+    "buit-vuit": "first: vacant; second: eight. The two words are said alike in Central Catalan (Wiktionary gives the same IPA for both); they are spelled differently."
+    "quan-quant": "first: when; second: how many; how much. The two words are said alike in Central Catalan (Wiktionary gives the same IPA for both); they are spelled differently."
+    "mes-mes": "first: month; second: more (used to form comparatives). The two words are said alike in Central Catalan (Wiktionary gives the same IPA for both); they are spelled differently."
+    "sogra-sogre": "first: mother-in-law; second: father-in-law, parent-in-law. The two words are said alike in Central Catalan (Wiktionary gives the same IPA for both); they are spelled differently."
+    "sol-sol": "first: sun; second: soil (dirt, earth). The two words are said alike in Central Catalan (Wiktionary gives the same IPA for both); they are spelled differently."
+    "tan-tant": "first: so, such; second: so much, as much. The two words are said alike in Central Catalan (Wiktionary gives the same IPA for both); they are spelled differently."
+    "despres-despres": "first: later; second: kind, generous. The two words differ by one vowel: Wiktionary's IPA has a closed e or o in one and an open e or o in the other."
+    "adeu-deu": "first: an utterance of goodbye; second: ten. The two words differ by one vowel: Wiktionary's IPA has a closed e or o in one and an open e or o in the other."
+    "deu-deu": "first: god; second: ten. The two words differ by one vowel: Wiktionary's IPA has a closed e or o in one and an open e or o in the other."
+    "fer-fe": "first: to do, execute; second: faith. The two words differ by one vowel: Wiktionary's IPA has a closed e or o in one and an open e or o in the other."
+    "sobre-sobra": "first: top, upper part of an object; second: excess (too much). The two words differ by one vowel: Wiktionary's IPA has a closed e or o in one and an open e or o in the other."
+    "gent-gen": "first: people, folk; second: gene. The two words differ by one vowel: Wiktionary's IPA has a closed e or o in one and an open e or o in the other."
+  notes: "Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Catalan phonology (revision 1391840092), section Plosives: \"In non-betacist dialects (those who do not merge /b/ with /v/), /b/ remains unlenited\" Section Stressed vowels: \"Most varieties of Catalan contrast seven stressed vowel phonemes.\" \"Central Catalan sec /ˈsɛk/ vs. Western Catalan sec /ˈsek/ ('dry').\""

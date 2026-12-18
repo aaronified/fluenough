@@ -1,0 +1,132 @@
+# Catalan grammar topic be-verbs. Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR).
+schema: 1
+id: "ca-grammar-be-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR)."
+pattern:
+  slots: ["jo", "tu", "ell/ella/vostè", "nosaltres", "vosaltres", "ells/elles/vostès"]
+  entries:
+    - lemma: "ser (present)"
+      key: "ser-present"
+      ipa: "ˈse"
+      forms:
+        "jo": "soc"
+        "tu": "ets"
+        "ell/ella/vostè": "és"
+        "nosaltres": "som"
+        "vosaltres": "sou"
+        "ells/elles/vostès": "són"
+    - lemma: "ser (imperfect)"
+      key: "ser-imperfect"
+      ipa: "ˈse"
+      forms:
+        "jo": "era"
+        "tu": "eres"
+        "ell/ella/vostè": "era"
+        "nosaltres": "érem"
+        "vosaltres": "éreu"
+        "ells/elles/vostès": "eren"
+    - lemma: "ser (simple past)"
+      key: "ser-simple-past"
+      ipa: "ˈse"
+      forms:
+        "jo": "fui"
+        "tu": "fores"
+        "ell/ella/vostè": "fou"
+        "nosaltres": "fórem"
+        "vosaltres": "fóreu"
+        "ells/elles/vostès": "foren"
+    - lemma: "ser (future)"
+      key: "ser-future"
+      ipa: "ˈse"
+      forms:
+        "jo": "seré"
+        "tu": "seràs"
+        "ell/ella/vostè": "serà"
+        "nosaltres": "serem"
+        "vosaltres": "sereu"
+        "ells/elles/vostès": "seran"
+    - lemma: "ser (conditional)"
+      key: "ser-conditional"
+      ipa: "ˈse"
+      forms:
+        "jo": ["seria", "fora"]
+        "tu": ["series", "fores"]
+        "ell/ella/vostè": ["seria", "fora"]
+        "nosaltres": ["seríem", "fórem"]
+        "vosaltres": ["seríeu", "fóreu"]
+        "ells/elles/vostès": ["serien", "foren"]
+    - lemma: "ser (present subjunctive)"
+      key: "ser-present-subjunctive"
+      ipa: "ˈse"
+      forms:
+        "jo": "sigui"
+        "tu": "siguis"
+        "ell/ella/vostè": "sigui"
+        "nosaltres": "siguem"
+        "vosaltres": "sigueu"
+        "ells/elles/vostès": "siguin"
+    - lemma: "estar (present)"
+      key: "estar-present"
+      ipa: "əsˈta"
+      forms:
+        "jo": "estic"
+        "tu": "estàs"
+        "ell/ella/vostè": "està"
+        "nosaltres": "estem"
+        "vosaltres": "esteu"
+        "ells/elles/vostès": "estan"
+    - lemma: "estar (imperfect)"
+      key: "estar-imperfect"
+      ipa: "əsˈta"
+      forms:
+        "jo": "estava"
+        "tu": "estaves"
+        "ell/ella/vostè": "estava"
+        "nosaltres": "estàvem"
+        "vosaltres": "estàveu"
+        "ells/elles/vostès": "estaven"
+    - lemma: "estar (simple past)"
+      key: "estar-simple-past"
+      ipa: "əsˈta"
+      forms:
+        "jo": "estiguí"
+        "tu": "estigueres"
+        "ell/ella/vostè": "estigué"
+        "nosaltres": "estiguérem"
+        "vosaltres": "estiguéreu"
+        "ells/elles/vostès": "estigueren"
+    - lemma: "estar (future)"
+      key: "estar-future"
+      ipa: "əsˈta"
+      forms:
+        "jo": "estaré"
+        "tu": "estaràs"
+        "ell/ella/vostè": "estarà"
+        "nosaltres": "estarem"
+        "vosaltres": "estareu"
+        "ells/elles/vostès": "estaran"
+    - lemma: "estar (conditional)"
+      key: "estar-conditional"
+      ipa: "əsˈta"
+      forms:
+        "jo": "estaria"
+        "tu": "estaries"
+        "ell/ella/vostè": "estaria"
+        "nosaltres": "estaríem"
+        "vosaltres": "estaríeu"
+        "ells/elles/vostès": "estarien"
+    - lemma: "estar (present subjunctive)"
+      key: "estar-present-subjunctive"
+      ipa: "əsˈta"
+      forms:
+        "jo": "estigui"
+        "tu": "estiguis"
+        "ell/ella/vostè": "estigui"
+        "nosaltres": "estiguem"
+        "vosaltres": "estigueu"
+        "ells/elles/vostès": "estiguin"

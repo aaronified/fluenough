@@ -12,10 +12,10 @@
 # deck is written (#959).
 #
 # Unit 1 is written: the phrasebook and the first words (10 words), and 24
-# word units that Wiktionary could fill (760 cards, A1 wave 1). Every
-# other unit is planned, so the course teaches each as "Coming" until its
-# deck is written. The passages are placeholders: each describes its unit's
-# theme or grammar and is reworded when the passage is written.
+# word units that Wiktionary could fill (760 cards, A1 wave 1). A unit still
+# marked `planned` is taught as "Coming" until its deck is written. The
+# passages are placeholders: each describes its unit's theme or grammar and
+# is reworded when the passage is written.
 #
 # From the scheme, for this language: Weak pronouns (pronoms febles); faster after Spanish/French.
 #
@@ -31,7 +31,9 @@ alphabet: []
 units:
   - decks: ["ca-phrasebook", "ca-first-words", "*"]
     words: 10
-  - planned: { id: "ca-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["ca-grammar-sound-differences"]
+    grammar: ["sound-differences"]
+    words: 0
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Catalan showing sound differences" } }
     reading_passages:
@@ -84,7 +86,9 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Catalan on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Catalan on the theme quantities" } }
-  - planned: { id: "ca-grammar-articles-gender", grammar: ["articles", "gender-number"] }
+  - decks: ["ca-grammar-articles", "ca-grammar-gender-number", "ca-grammar-gender-number-nouns"]
+    grammar: ["articles", "gender-number"]
+    words: 0
     listening_passages:
       - { id: "grammar-articles-gender-heard", text: { "en": "A short spoken passage in Catalan showing articles, gender number" } }
     reading_passages:
@@ -107,7 +111,9 @@ units:
       - { id: "location-heard", text: { "en": "A short spoken passage in Catalan on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Catalan on the theme location" } }
-  - planned: { id: "ca-grammar-be-verbs", grammar: ["be-verbs"] }
+  - decks: ["ca-grammar-be-verbs", "ca-grammar-be-verbs-sentences"]
+    grammar: ["be-verbs"]
+    words: 0
     listening_passages:
       - { id: "grammar-be-verbs-heard", text: { "en": "A short spoken passage in Catalan showing be verbs" } }
     reading_passages:
@@ -136,7 +142,9 @@ units:
       - { id: "food-heard", text: { "en": "A short spoken passage in Catalan on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Catalan on the theme food" } }
-  - planned: { id: "ca-grammar-present-regular", grammar: ["present-regular"] }
+  - decks: ["ca-grammar-present-regular", "ca-grammar-present-regular-sentences"]
+    grammar: ["present-regular"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-regular-heard", text: { "en": "A short spoken passage in Catalan showing present regular" } }
     reading_passages:
@@ -159,7 +167,9 @@ units:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Catalan on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Catalan on the theme directions" } }
-  - planned: { id: "ca-grammar-present-irregular", grammar: ["present-irregular"] }
+  - decks: ["ca-grammar-present-irregular", "ca-grammar-present-irregular-sentences"]
+    grammar: ["present-irregular"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-irregular-heard", text: { "en": "A short spoken passage in Catalan showing present irregular" } }
     reading_passages:
@@ -188,7 +198,9 @@ units:
       - { id: "things-heard", text: { "en": "A short spoken passage in Catalan on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Catalan on the theme things" } }
-  - planned: { id: "ca-grammar-prepositions", grammar: ["prepositions"] }
+  - decks: ["ca-grammar-prepositions"]
+    grammar: ["prepositions"]
+    words: 0
     listening_passages:
       - { id: "grammar-prepositions-heard", text: { "en": "A short spoken passage in Catalan showing prepositions" } }
     reading_passages:
@@ -230,193 +242,241 @@ units:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Catalan on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Catalan on the theme calendar" } }
-  - planned: { id: "ca-grammar-object-pronouns", grammar: ["object-pronouns"] }
+  - decks: ["ca-grammar-object-pronouns", "ca-grammar-object-pronouns-sentences"]
+    grammar: ["object-pronouns"]
+    words: 0
     listening_passages:
       - { id: "grammar-object-pronouns-heard", text: { "en": "A short spoken passage in Catalan showing object pronouns" } }
     reading_passages:
       - { id: "grammar-object-pronouns-text", text: { "en": "A short written text in Catalan showing object pronouns" } }
-  - planned: { id: "ca-festivals", theme: "festivals", words: 41 }
+  - decks: ["ca-festivals", "ca-festivals-sentences", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Catalan on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Catalan on the theme festivals" } }
-  - planned: { id: "ca-shopping", theme: "shopping", words: 57 }
+  - decks: ["ca-shopping", "ca-shopping-sentences", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Catalan on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Catalan on the theme shopping" } }
-  - planned: { id: "ca-grammar-reflexives", grammar: ["reflexive-verbs"] }
+  - decks: ["ca-grammar-reflexive-verbs"]
+    grammar: ["reflexive-verbs"]
+    words: 0
     listening_passages:
       - { id: "grammar-reflexives-heard", text: { "en": "A short spoken passage in Catalan showing reflexive verbs" } }
     reading_passages:
       - { id: "grammar-reflexives-text", text: { "en": "A short written text in Catalan showing reflexive verbs" } }
-  - planned: { id: "ca-illness", theme: "illness", words: 51 }
+  - decks: ["ca-illness", "ca-illness-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Catalan on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Catalan on the theme illness" } }
-  - planned: { id: "ca-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["ca-eating-out", "ca-eating-out-sentences", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Catalan on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Catalan on the theme eating out" } }
-  - planned: { id: "ca-cooking", theme: "cooking", words: 51 }
+  - decks: ["ca-cooking", "ca-cooking-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Catalan on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Catalan on the theme cooking" } }
-  - planned: { id: "ca-grammar-past", grammar: ["past-perfective", "past-imperfective"] }
+  - decks: ["ca-grammar-past-perfective", "ca-grammar-past-perfective-sentences", "ca-grammar-past-imperfective", "ca-grammar-past-imperfective-sentences"]
+    grammar: ["past-perfective", "past-imperfective"]
+    words: 0
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Catalan showing past perfective, past imperfective" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Catalan showing past perfective, past imperfective" } }
-  - planned: { id: "ca-help", theme: "help", words: 6 }
+  - decks: ["ca-help", "ca-help-sentences", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Catalan on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Catalan on the theme help" } }
-  - planned: { id: "ca-school", theme: "school", words: 57 }
+  - decks: ["ca-school", "ca-school-sentences", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Catalan on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Catalan on the theme school" } }
-  - planned: { id: "ca-grammar-future-conditional", grammar: ["future", "conditional"] }
+  - decks: ["ca-grammar-future", "ca-grammar-future-sentences", "ca-grammar-conditional", "ca-grammar-conditional-sentences"]
+    grammar: ["future", "conditional"]
+    words: 0
     listening_passages:
       - { id: "grammar-future-conditional-heard", text: { "en": "A short spoken passage in Catalan showing future, conditional" } }
     reading_passages:
       - { id: "grammar-future-conditional-text", text: { "en": "A short written text in Catalan showing future, conditional" } }
-  - planned: { id: "ca-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["ca-hobbies", "ca-hobbies-sentences", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Catalan on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Catalan on the theme hobbies" } }
-  - planned: { id: "ca-chores", theme: "chores", words: 46 }
+  - decks: ["ca-chores", "ca-chores-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Catalan on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Catalan on the theme chores" } }
-  - planned: { id: "ca-appearance", theme: "appearance", words: 56 }
+  - decks: ["ca-appearance", "ca-appearance-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Catalan on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Catalan on the theme appearance" } }
-  - planned: { id: "ca-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["ca-grammar-imperative", "ca-grammar-imperative-sentences"]
+    grammar: ["imperative"]
+    words: 0
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Catalan showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Catalan showing imperative" } }
-  - planned: { id: "ca-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["ca-verbs-3", "ca-verbs-3-sentences", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Catalan on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Catalan on the theme more daily actions" } }
-  - planned: { id: "ca-phone", theme: "phone", words: 46 }
+  - decks: ["ca-phone", "ca-phone-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Catalan on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Catalan on the theme phone" } }
-  - planned: { id: "ca-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["ca-grammar-comparison", "ca-grammar-comparison-sentences"]
+    grammar: ["comparison"]
+    words: 0
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Catalan showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Catalan showing comparison" } }
-  - planned: { id: "ca-journey", theme: "journey", words: 62 }
+  - decks: ["ca-journey", "ca-journey-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Catalan on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Catalan on the theme journey" } }
-  - planned: { id: "ca-nature", theme: "nature", words: 56 }
+  - decks: ["ca-nature", "ca-nature-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Catalan on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Catalan on the theme nature" } }
-  - planned: { id: "ca-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["ca-adjectives-2", "ca-adjectives-2-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Catalan on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Catalan on the theme describing a room" } }
-  - planned: { id: "ca-grammar-weak-pronouns", grammar: ["weak-pronouns"] }
+  - decks: ["ca-grammar-weak-pronouns"]
+    grammar: ["weak-pronouns"]
+    words: 0
     listening_passages:
       - { id: "grammar-weak-pronouns-heard", text: { "en": "A short spoken passage in Catalan showing weak pronouns" } }
     reading_passages:
       - { id: "grammar-weak-pronouns-text", text: { "en": "A short written text in Catalan showing weak pronouns" } }
-  - planned: { id: "ca-workplace", theme: "workplace", words: 51 }
+  - decks: ["ca-workplace", "ca-workplace-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Catalan on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Catalan on the theme workplace" } }
-  - planned: { id: "ca-geography", theme: "geography", words: 51 }
+  - decks: ["ca-geography", "ca-geography-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Catalan on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Catalan on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "ca-health", theme: "health", words: 62 }
+  - decks: ["ca-health", "ca-health-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Catalan on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Catalan on the theme health" } }
-  - planned: { id: "ca-feelings", theme: "feelings", words: 62 }
+  - decks: ["ca-feelings", "ca-feelings-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Catalan on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Catalan on the theme feelings" } }
-  - planned: { id: "ca-news", theme: "news", words: 62 }
+  - decks: ["ca-news", "ca-news-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Catalan on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Catalan on the theme news" } }
-  - planned: { id: "ca-opinions", theme: "opinions", words: 57 }
+  - decks: ["ca-opinions", "ca-opinions-sentences", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Catalan on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Catalan on the theme opinions" } }
-  - planned: { id: "ca-grammar-subjunctive", grammar: ["subjunctive-present", "subjunctive-past"] }
+  - decks: ["ca-grammar-subjunctive-present", "ca-grammar-subjunctive-present-sentences", "ca-grammar-subjunctive-past", "ca-grammar-subjunctive-past-sentences"]
+    grammar: ["subjunctive-present", "subjunctive-past"]
+    words: 0
     listening_passages:
       - { id: "grammar-subjunctive-heard", text: { "en": "A short spoken passage in Catalan showing subjunctive present, subjunctive past" } }
     reading_passages:
       - { id: "grammar-subjunctive-text", text: { "en": "A short written text in Catalan showing subjunctive present, subjunctive past" } }
-  - planned: { id: "ca-travel", theme: "travel", words: 62 }
+  - decks: ["ca-travel", "ca-travel-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Catalan on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Catalan on the theme travel" } }
-  - planned: { id: "ca-services", theme: "services", words: 51 }
+  - decks: ["ca-services", "ca-services-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Catalan on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Catalan on the theme services" } }
-  - planned: { id: "ca-government", theme: "government", words: 46 }
+  - decks: ["ca-government", "ca-government-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Catalan on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Catalan on the theme government" } }
-  - planned: { id: "ca-grammar-compound-tenses", grammar: ["compound-tenses"] }
+  - decks: ["ca-grammar-compound-tenses", "ca-grammar-compound-tenses-participles", "ca-grammar-compound-tenses-sentences"]
+    grammar: ["compound-tenses"]
+    words: 0
     listening_passages:
       - { id: "grammar-compound-tenses-heard", text: { "en": "A short spoken passage in Catalan showing compound tenses" } }
     reading_passages:
       - { id: "grammar-compound-tenses-text", text: { "en": "A short written text in Catalan showing compound tenses" } }
-  - planned: { id: "ca-technology", theme: "technology", words: 56 }
+  - decks: ["ca-technology", "ca-technology-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Catalan on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Catalan on the theme technology" } }
-  - planned: { id: "ca-careers", theme: "careers", words: 56 }
+  - decks: ["ca-careers", "ca-careers-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Catalan on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Catalan on the theme careers" } }
-  - planned: { id: "ca-environment", theme: "environment", words: 56 }
+  - decks: ["ca-environment", "ca-environment-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Catalan on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Catalan on the theme environment" } }
-  - planned: { id: "ca-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["ca-grammar-relative-clauses"]
+    grammar: ["relative-clauses"]
+    words: 0
     listening_passages:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Catalan showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Catalan showing relative clauses" } }
-  - planned: { id: "ca-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["ca-agriculture", "ca-agriculture-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Catalan on the theme agriculture" } }
     reading_passages:
@@ -431,7 +491,9 @@ units:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Catalan on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Catalan on the theme arts" } }
-  - planned: { id: "ca-grammar-passive", grammar: ["passive"] }
+  - decks: ["ca-grammar-passive"]
+    grammar: ["passive"]
+    words: 0
     listening_passages:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Catalan showing passive" } }
     reading_passages:
@@ -451,7 +513,9 @@ units:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Catalan on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Catalan on the theme sports" } }
-  - planned: { id: "ca-grammar-conditional-clauses", grammar: ["conditional-clauses"] }
+  - decks: ["ca-grammar-conditional-clauses"]
+    grammar: ["conditional-clauses"]
+    words: 0
     listening_passages:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Catalan showing conditional clauses" } }
     reading_passages:
@@ -471,7 +535,9 @@ units:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Catalan on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Catalan on the theme emergencies" } }
-  - planned: { id: "ca-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["ca-grammar-reported-speech"]
+    grammar: ["reported-speech"]
+    words: 0
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Catalan showing reported speech" } }
     reading_passages:

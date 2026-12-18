@@ -1,0 +1,51 @@
+schema: 1
+id: "ca-careers-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-9740"
+    target: "Jo sóc fotògraf professional."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2631133 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2631133)" }
+    bases: [{ word: "sóc", base: "soc" }]
+  - id: "ca-9741"
+    target: "Què farem ara, capità?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5073739 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073739)" }
+    bases: [{ word: "farem", ref: "ca-0153" }]
+  - id: "ca-9742"
+    target: "Ella m'està ajudant molt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10090593 by jrbellido, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10090593)" }
+    bases: [{ word: "m'està", ref: "ca-0150" }]
+  - id: "ca-9743"
+    target: "Molts mariners no saben nedar,"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1523404 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1523404)" }
+    bases: [{ word: "Molts", ref: "ca-0194" }, { word: "mariners", ref: "ca-6504" }, { word: "saben", ref: "ca-0158" }]
+  - id: "ca-9744"
+    target: "Està aprenent a conduir un cotxe."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12499534 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12499534)" }
+    bases: [{ word: "Està", ref: "ca-0150" }]
+  - id: "ca-9745"
+    target: "Aquest intèrpret és un mestre de cinc idiomes."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #859510 by cdani, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/859510)" }
+    bases: [{ word: "és", ref: "ca-0149" }, { word: "idiomes", base: "idioma" }]
+  - id: "ca-9746"
+    target: "El forner va omplir els panets amb flam."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13108782 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13108782)" }
+    bases: [{ word: "El", ref: "ca-0041" }, { word: "va", ref: "ca-0154" }, { word: "omplir", base: "omplir" }, { word: "els", ref: "ca-0041" }, { word: "panets", base: "panet" }, { word: "flam", base: "flam" }]
