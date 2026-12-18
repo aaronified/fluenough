@@ -1,0 +1,66 @@
+schema: 1
+id: "vi-help"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Vietnamese entries (CC BY-SA), kaikki.org dump of 2026-10-30"
+theme: "help"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-3000"
+    target: "giúp đỡ"
+    ipa: "zup̚˧˦ ʔɗəː˦ˀ˥"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "giúp", base: "giúp" }
+      - { word: "đỡ", base: "đỡ" }
+  - id: "vi-3001"
+    target: "cứu"
+    ipa: "kiw˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-3002"
+    target: "hỗ trợ"
+    ipa: "ho˦ˀ˥ t͡ɕəː˧˨ʔ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "hỗ", base: "hỗ" }
+      - { word: "trợ", base: "trợ" }
+  - id: "vi-3003"
+    target: "trợ giúp"
+    ipa: "t͡ɕəː˧˨ʔ zup̚˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "trợ", base: "trợ" }
+      - { word: "giúp", base: "giúp" }
+  - id: "vi-3004"
+    target: "nhờ"
+    ipa: "ɲəː˨˩"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-3005"
+    target: "nhờ vả"
+    ipa: "ɲəː˨˩ vaː˧˩"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "nhờ", base: "nhờ" }
+      - { word: "vả", base: "vả" }
