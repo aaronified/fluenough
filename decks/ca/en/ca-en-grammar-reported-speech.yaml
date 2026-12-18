@@ -1,0 +1,27 @@
+schema: 1
+id: "ca-en-grammar-reported-speech"
+kind: "layer"
+core: "ca-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reported speech with que"
+description: "Real Catalan sentences that report what someone said, split into the speech clause (with dir, explicar, preguntar, respondre, contestar or comentar), que and the reported clause."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Reported speech with que"
+  slot_name: "part"
+  slots:
+    "speech clause": "the clause with the speech verb"
+    "que": "que (that)"
+    "reported clause": "the reported clause"
+  entries:
+    "t12499514": "\"He didn't tell me he was married.\" (Tatoeba sentence 12499514 by Both6546, translation 7396502 by CH, CC BY 2.0 FR)."
+    "t8881956": "\"They say he's competent.\" (Tatoeba sentence 8881956 by mialiesperantistas, translation 7794476 by shekitten, CC BY 2.0 FR)."
+    "t8912123": "\"They say that he's a multimillionaire.\" (Tatoeba sentence 8912123 by mialiesperantistas, translation 8998490 by helloroto, CC BY 2.0 FR)."
+    "t12498031": "\"I told you I had plans.\" (Tatoeba sentence 12498031 by Both6546, translation 3905684 by CH, CC BY 2.0 FR)."
+    "t9723200": "\"He said that he liked to do that.\" (Tatoeba sentence 9723200 by mialiesperantistas, translation 7395857 by CH, CC BY 2.0 FR)."
+    "t12497963": "\"When I was young, people always told me I was ugly.\" (Tatoeba sentence 12497963 by Both6546, translation 3204942 by CK, CC BY 2.0 FR)."
+    "t9808810": "\"They told me that they never did that.\" (Tatoeba sentence 9808810 by mialiesperantistas, translation 7444357 by CH, CC BY 2.0 FR)."
+    "t10665459": "\"The doctor says that I'll never be able to swim again.\" (Tatoeba sentence 10665459 by cristinae, translation 5597066 by CK, CC BY 2.0 FR)."
+    "t5091708": "\"They say that love is blind.\" (Tatoeba sentence 5091708 by isnamar, translation 6921711 by hadawayman, CC BY 2.0 FR)."
+  notes: "Each sentence is a real Catalan sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-18), cut into its parts (the punctuation next to a cut may be left out of a cell) and not otherwise changed; its English is Tatoeba's translation. Cells left empty are not drilled. Not yet checked by a Catalan speaker: please report any mistake."

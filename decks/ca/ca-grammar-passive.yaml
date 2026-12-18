@@ -1,0 +1,61 @@
+# Catalan grammar topic passive. Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR).
+schema: 1
+id: "ca-grammar-passive"
+part: "core"
+kind: "grammar"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Forms from the English Wiktionary Catalan entries (kaikki.org dump of 2026-10-30; CC BY-SA 4.0); lemma IPA from the same entries (Central Catalan); sentences from Tatoeba (cat-eng pairs, downloaded 2026-12-18; CC BY 2.0 FR)."
+pattern:
+  slots: ["before", "ser", "participle", "after"]
+  entries:
+    - lemma: "Tatoeba 2977446"
+      key: "t2977446"
+      forms:
+        "before": "El supermercat"
+        "ser": "és"
+        "participle": "obert"
+        "after": null
+    - lemma: "Tatoeba 12472894"
+      key: "t12472894"
+      forms:
+        "before": "L'avió"
+        "ser": "era"
+        "participle": "pilotat"
+        "after": "per dos micos."
+    - lemma: "Tatoeba 4958434"
+      key: "t4958434"
+      forms:
+        "before": "El seu fill"
+        "ser": "va ser"
+        "participle": "expulsat"
+        "after": "de l'escola."
+    - lemma: "Tatoeba 5091779"
+      key: "t5091779"
+      forms:
+        "before": "L'exèrcit dels gals"
+        "ser": "va ser"
+        "participle": "vençut"
+        "after": null
+    - lemma: "Tatoeba 9825879"
+      key: "t9825879"
+      forms:
+        "before": "La seva ira no"
+        "ser": "era"
+        "participle": "fingida"
+        "after": null
+    - lemma: "Tatoeba 5091728"
+      key: "t5091728"
+      forms:
+        "before": "El gos"
+        "ser": "va ser"
+        "participle": "devorat"
+        "after": "per la serp."
+    - lemma: "Tatoeba 5073636"
+      key: "t5073636"
+      forms:
+        "before": "El circ"
+        "ser": "va ser"
+        "participle": "tancat"
+        "after": "per una denúncia de maltractament d'animals."

@@ -1,0 +1,26 @@
+schema: 1
+id: "ca-en-grammar-passive"
+kind: "layer"
+core: "ca-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Passive with ser"
+description: "Real Catalan sentences with ser and a past participle, split into what comes before, ser, the participle and what follows."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Passive with ser"
+  slot_name: "part"
+  slots:
+    "before": "what comes before (the subject)"
+    "ser": "the form of ser (is, was)"
+    "participle": "the past participle"
+    "after": "what follows (often per, the agent)"
+  entries:
+    "t2977446": "\"The supermarket is open.\" (Tatoeba sentence 2977446 by Xasvie, translation 462940 by lukaszpp, CC BY 2.0 FR)."
+    "t12472894": "\"The airplane was flown by two monkeys.\" (Tatoeba sentence 12472894 by Balamax, translation 12413097 by maaster, CC BY 2.0 FR)."
+    "t4958434": "\"His son was thrown out of school.\" (Tatoeba sentence 4958434 by isnamar, translation 9801835 by helloroto, CC BY 2.0 FR)."
+    "t5091779": "\"The Gauls' army was defeated.\" (Tatoeba sentence 5091779 by isnamar, translation 9801839 by helloroto, CC BY 2.0 FR)."
+    "t9825879": "\"His anger wasn't feigned.\" (Tatoeba sentence 9825879 by mialiesperantistas, translation 9832893 by helloroto, CC BY 2.0 FR)."
+    "t5091728": "\"The dog was devoured by the snake.\" (Tatoeba sentence 5091728 by isnamar, translation 9772422 by helloroto, CC BY 2.0 FR)."
+    "t5073636": "\"The circus was closed by a report of animal abuse.\" (Tatoeba sentence 5073636 by isnamar, translation 9815478 by helloroto, CC BY 2.0 FR)."
+  notes: "English Wikipedia, Catalan grammar (revision 1385864134), section Verbs: \"Voice: active or passive.\" Each sentence is a real Catalan sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-18), cut into its parts (the punctuation next to a cut may be left out of a cell) and not otherwise changed; its English is Tatoeba's translation. Cells left empty are not drilled. Not yet checked by a Catalan speaker: please report any mistake."

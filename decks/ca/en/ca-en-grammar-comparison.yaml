@@ -1,0 +1,24 @@
+schema: 1
+id: "ca-en-grammar-comparison"
+kind: "layer"
+core: "ca-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Comparison"
+description: "Words that make comparisons in Catalan: més, menys, tan, tant, millor, pitjor, major, menor, and the words que and com that follow them. 7 entries, each with its Wiktionary gloss and a real example sentence from Tatoeba. Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Not yet checked by a Catalan speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Comparison"
+  slot_name: "word"
+  slots:
+    "word": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "mes": "més: more (used to form comparatives). Example: \"Speak louder!\""
+    "menys": "menys: less (not as much). Example: \"Today I love you more than yesterday, but less than tomorrow.\""
+    "tan": "tan: so, such. Example: \"The weather's not as good today as it was yesterday.\""
+    "tant": "tant: so much, as much. Example: \"I missed you so much!\""
+    "pitjor": "pitjor: worst. Example: \"It will be worse tomorrow.\""
+    "com": "com: how. Example: \"I need that as soon as possible.\""
+    "que": "que: that, which. Example: \"You're taller than me.\""
+  notes: "Forms and glosses: English Wiktionary Catalan entries and conjugation tables (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Catalan grammar (revision 1385864134), section Degrees of comparison: \"Degrees of comparison are expressed with a construction implying the adverb més \"more\" or menys \"less\".\" Examples given there: \"Sóc més alt que tu.\" ('I am taller than you.'), \"Sóc el més alt de tots\" ('I am the tallest of all'), \"Sóc menys alt que tu.\" ('I am less tall than you.'). Example sentences: més: Tatoeba sentence #1758640 by guillembelmar, translation #4755153 by garborg, CC BY 2.0 FR; menys: Tatoeba sentence #1911744 by verver, translation #8742423 by RobOwenKing, CC BY 2.0 FR; tan: Tatoeba sentence #1902095 by verver, translation #3656386 by VCatmur, CC BY 2.0 FR; tant: Tatoeba sentence #2793571 by carlosalberto, translation #1078009 by keira_n, CC BY 2.0 FR; pitjor: Tatoeba sentence #10056802 by glossboss, translation #10012918 by sundown, CC BY 2.0 FR; com: Tatoeba sentence #10767164 by cristinae, translation #3492679 by _undertoad, CC BY 2.0 FR; que: Tatoeba sentence #1532325 by calogero, translation #477195 by CM, CC BY 2.0 FR. Not yet checked by a Catalan speaker: please report any mistake."
