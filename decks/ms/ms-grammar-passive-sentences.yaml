@@ -1,0 +1,227 @@
+# Sources read: Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches or a word with a Wiktionary entry given a meaning here.
+schema: 1
+id: "ms-grammar-passive-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "ms-8123"
+    target: "Basikal saya telah dicuri semalam."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Basikal", ref: "ms-0633" }, { word: "saya", ref: "ms-0003" }, { word: "telah", ref: "ms-0216" }, { word: "dicuri", base: "curi" }, { word: "semalam", ref: "ms-0409" }]
+  - id: "ms-8124"
+    target: "Perkataan ini dipinjam daripada Bahasa Perancis."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Perkataan", ref: "ms-1274" }, { word: "ini", ref: "ms-0048" }, { word: "dipinjam", base: "pinjam" }, { word: "daripada", ref: "ms-0227" }, { word: "Bahasa", ref: "ms-0127" }, { word: "Perancis", ref: "ms-1669" }]
+  - id: "ms-8125"
+    target: "Jam tangan ini perlu dipasang."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jam", ref: "ms-0406" }, { word: "tangan", ref: "ms-0642" }, { word: "ini", ref: "ms-0048" }, { word: "perlu", ref: "ms-0148" }, { word: "dipasang", base: "pasang" }]
+  - id: "ms-8126"
+    target: "Saya telah digigit nyamuk di seluruh tangan saya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "telah", ref: "ms-0216" }, { word: "digigit", base: "gigit" }, { word: "nyamuk", ref: "ms-0797" }, { word: "di", ref: "ms-0211" }, { word: "seluruh", ref: "ms-0302" }, { word: "tangan", ref: "ms-0642" }]
+  - id: "ms-8127"
+    target: "Dia dididik oleh datuknya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "dididik", base: "didik" }, { word: "oleh", ref: "ms-0239" }, { word: "datuknya", base: "datuk" }]
+  - id: "ms-8128"
+    target: "Ini tidak boleh disebut kehidupan."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ini", ref: "ms-0048" }, { word: "tidak", ref: "ms-0002" }, { word: "boleh", ref: "ms-0143" }, { word: "disebut", base: "sebut" }, { word: "kehidupan", base: "kehidupan" }]
+  - id: "ms-8129"
+    target: "Dia ditipu aku di kad."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "ditipu", base: "tipu" }, { word: "aku", ref: "ms-0057" }, { word: "di", ref: "ms-0211" }, { word: "kad", ref: "ms-0731" }]
+  - id: "ms-8130"
+    target: "Saya dijemput ke majlis ini."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "dijemput", base: "jemput" }, { word: "ke", ref: "ms-0215" }, { word: "majlis", ref: "ms-1622" }, { word: "ini", ref: "ms-0048" }]
+  - id: "ms-8131"
+    target: "Dia dihalau dari rumah."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "dihalau", base: "halau" }, { word: "dari", ref: "ms-0221" }, { word: "rumah", ref: "ms-0678" }]
+  - id: "ms-8132"
+    target: "Saya dilahirkan pada 20 Oktober 2013."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "dilahirkan", base: "lahirkan" }, { word: "pada", ref: "ms-0218" }, { word: "Oktober", ref: "ms-1057" }]
+  - id: "ms-8133"
+    target: "Pintu itu dihalang."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pintu", ref: "ms-0726" }, { word: "itu", ref: "ms-0047" }, { word: "dihalang", base: "halang" }]
+  - id: "ms-8134"
+    target: "Kami telah dirompak."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kami", ref: "ms-0050" }, { word: "telah", ref: "ms-0216" }, { word: "dirompak", base: "rompak" }]
+  - id: "ms-8135"
+    target: "Dia tidak ada apa-apa untuk dikatakan kepadanya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "tidak", ref: "ms-0002" }, { word: "ada", ref: "ms-0145" }, { word: "apa", ref: "ms-0031" }, { word: "untuk", ref: "ms-0212" }, { word: "dikatakan", base: "katakan" }, { word: "kepadanya", base: "pada" }]
+  - id: "ms-8136"
+    target: "Bukan semua benda yang awak mahukan boleh dibeli dengan wang."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bukan", ref: "ms-0033" }, { word: "semua", ref: "ms-0054" }, { word: "benda", ref: "ms-0724" }, { word: "yang", ref: "ms-0210" }, { word: "awak", ref: "ms-0046" }, { word: "mahukan", base: "mahu" }, { word: "boleh", ref: "ms-0143" }, { word: "dibeli", base: "beli" }, { word: "dengan", ref: "ms-0214" }, { word: "wang", ref: "ms-0474" }]
+  - id: "ms-8137"
+    target: "Beliau dipenjara kerana merompak."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Beliau", ref: "ms-0056" }, { word: "dipenjara", base: "penjara" }, { word: "kerana", ref: "ms-0224" }, { word: "merompak", base: "merompak" }]
+  - id: "ms-8138"
+    target: "Buku ini patut dibaca."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Buku", ref: "ms-0723" }, { word: "ini", ref: "ms-0048" }, { word: "patut", ref: "ms-1399" }, { word: "dibaca", base: "baca" }]
+  - id: "ms-8139"
+    target: "Saya diberi jam tangan ini oleh bapa saudara saya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "diberi", base: "beri" }, { word: "jam", ref: "ms-0406" }, { word: "tangan", ref: "ms-0642" }, { word: "ini", ref: "ms-0048" }, { word: "oleh", ref: "ms-0239" }, { word: "bapa", ref: "ms-0084" }, { word: "saudara", ref: "ms-0073" }]
+  - id: "ms-8140"
+    target: "Minyak wangi yang saya suka tidak dijual di sini."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Minyak", ref: "ms-0535" }, { word: "wangi", ref: "ms-1360" }, { word: "yang", ref: "ms-0210" }, { word: "saya", ref: "ms-0003" }, { word: "suka", ref: "ms-0128" }, { word: "tidak", ref: "ms-0002" }, { word: "dijual", base: "jual" }, { word: "di", ref: "ms-0211" }, { word: "sini", ref: "ms-0009" }]
+  - id: "ms-8141"
+    target: "Pastikan pintu sudah dikunci sebelum kamu pergi."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pastikan", base: "pasti" }, { word: "pintu", ref: "ms-0726" }, { word: "sudah", ref: "ms-0226" }, { word: "dikunci", base: "kunci" }, { word: "sebelum", ref: "ms-0238" }, { word: "kamu", ref: "ms-0052" }, { word: "pergi", ref: "ms-0144" }]
+  - id: "ms-8142"
+    target: "Awak mungkin pernah dilihat."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Awak", ref: "ms-0046" }, { word: "mungkin", ref: "ms-0035" }, { word: "pernah", ref: "ms-0228" }, { word: "dilihat", base: "lihat" }]
+  - id: "ms-8143"
+    target: "Saya diberitahu untuk pulang dan menunggu."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "diberitahu", base: "beritahu" }, { word: "untuk", ref: "ms-0212" }, { word: "pulang", ref: "ms-0158" }, { word: "dan", ref: "ms-0010" }, { word: "menunggu", base: "tunggu" }]
+  - id: "ms-8144"
+    target: "Dia mesti dibawa ke hospital."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "mesti", ref: "ms-0246" }, { word: "dibawa", base: "bawa" }, { word: "ke", ref: "ms-0215" }, { word: "hospital", ref: "ms-0688" }]
+  - id: "ms-8145"
+    target: "Awak tidak perlu beritahu saya apa yang perlu dilakukan."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Awak", ref: "ms-0046" }, { word: "tidak", ref: "ms-0002" }, { word: "perlu", ref: "ms-0148" }, { word: "beritahu", ref: "ms-0448" }, { word: "saya", ref: "ms-0003" }, { word: "apa", ref: "ms-0031" }, { word: "yang", ref: "ms-0210" }, { word: "dilakukan", base: "lakukan" }]
+  - id: "ms-8146"
+    target: "Sami tidak dibenarkan bercakap."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sami", base: "sami" }, { word: "tidak", ref: "ms-0002" }, { word: "dibenarkan", base: "benarkan" }, { word: "bercakap", ref: "ms-1377" }]
+  - id: "ms-8147"
+    target: "Sami tidak mahu dilihat."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sami", base: "sami" }, { word: "tidak", ref: "ms-0002" }, { word: "mahu", ref: "ms-0147" }, { word: "dilihat", base: "lihat" }]
+  - id: "ms-8148"
+    target: "Mengapa saya tidak pernah diberitahu tentang perkara ini?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mengapa", ref: "ms-0038" }, { word: "saya", ref: "ms-0003" }, { word: "tidak", ref: "ms-0002" }, { word: "pernah", ref: "ms-0228" }, { word: "diberitahu", base: "beritahu" }, { word: "tentang", ref: "ms-0235" }, { word: "perkara", base: "perkara" }, { word: "ini", ref: "ms-0048" }]
+  - id: "ms-8149"
+    target: "Dia mesti dibawa ke rumah sakit."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "mesti", ref: "ms-0246" }, { word: "dibawa", base: "bawa" }, { word: "ke", ref: "ms-0215" }, { word: "rumah", ref: "ms-0678" }, { word: "sakit", ref: "ms-0325" }]
+  - id: "ms-8150"
+    target: "Sangat sukar untuk mendapatkan apa-apa yang dilakukan di sini."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sangat", ref: "ms-0225" }, { word: "sukar", ref: "ms-0337" }, { word: "untuk", ref: "ms-0212" }, { word: "mendapatkan", base: "mendapat" }, { word: "apa", ref: "ms-0031" }, { word: "yang", ref: "ms-0210" }, { word: "dilakukan", base: "lakukan" }, { word: "di", ref: "ms-0211" }, { word: "sini", ref: "ms-0009" }]
+  - id: "ms-8151"
+    target: "Awak tidak dibenarkan beredar."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Awak", ref: "ms-0046" }, { word: "tidak", ref: "ms-0002" }, { word: "dibenarkan", base: "benarkan" }, { word: "beredar", base: "beredar" }]
+  - id: "ms-8152"
+    target: "Apa yang harus dilakukan kalau kita hendak mencari pasangan hidup kamu?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Apa", ref: "ms-0031" }, { word: "yang", ref: "ms-0210" }, { word: "harus", ref: "ms-0258" }, { word: "dilakukan", base: "lakukan" }, { word: "kalau", ref: "ms-0252" }, { word: "kita", ref: "ms-0049" }, { word: "hendak", ref: "ms-0163" }, { word: "mencari", ref: "ms-1387" }, { word: "pasangan", base: "pasang" }, { word: "hidup", ref: "ms-1388" }, { word: "kamu", ref: "ms-0052" }]
+  - id: "ms-8153"
+    target: "Saya seorang sahaja yang dibenarkan untuk melakukan perkara ini."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "seorang", ref: "ms-0292" }, { word: "sahaja", ref: "ms-0241" }, { word: "yang", ref: "ms-0210" }, { word: "dibenarkan", base: "benarkan" }, { word: "untuk", ref: "ms-0212" }, { word: "melakukan", ref: "ms-1381" }, { word: "perkara", base: "perkara" }, { word: "ini", ref: "ms-0048" }]

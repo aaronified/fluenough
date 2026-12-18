@@ -1,0 +1,181 @@
+# Sources read: 23 marker words (English Wiktionary entries: glosses, Literary Standard IPA, examples); Tatoeba zsm sentences with English translations; en.wikipedia.org Malay grammar.
+schema: 1
+id: "ms-grammar-subordinate-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Malay grammar and Malay phonology, CC BY-SA); glosses and IPA from English Wiktionary Malay entries (CC BY-SA; kaikki.org dump fetched 2026-12-11). Example sentences from English Wiktionary where a word's entry gives one, otherwise from Tatoeba with their English translations. Some example sentences are from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-18."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "yang"
+      key: "yang"
+      forms:
+        "marker": "yang"
+        "example": "kapal yang besar"
+    - lemma: "bahawa"
+      key: "bahawa"
+      ipa: "baˈhawa"
+      forms:
+        "marker": "bahawa"
+        "example": "Saya tahu bahawa dialah orangnya."
+      ipas:
+        "marker": "baˈhawa"
+    - lemma: "kerana"
+      key: "kerana"
+      ipa: "kərana"
+      forms:
+        "marker": "kerana"
+        "example": "Kita pergi ke sekolah kerana kita mahu belajar."
+      ipas:
+        "marker": "kərana"
+    - lemma: "sebab"
+      key: "sebab"
+      ipa: "səˈbab"
+      forms:
+        "marker": "sebab"
+        "example": "Dia pergi sebab kena paksa saja."
+      ipas:
+        "marker": "səˈbab"
+    - lemma: "jika"
+      key: "jika"
+      ipa: "ˈd͡ʒika"
+      forms:
+        "marker": "jika"
+        "example": "Dia jarang, jika pernah, pergi ke gereja."
+      ipas:
+        "marker": "ˈd͡ʒika"
+    - lemma: "kalau"
+      key: "kalau"
+      ipa: "ˈkalaw"
+      forms:
+        "marker": "kalau"
+        "example": "Kalau boleh, saya ingin berjumpa dengan awak malam ini."
+      ipas:
+        "marker": "ˈkalaw"
+    - lemma: "supaya"
+      key: "supaya"
+      ipa: "suˈpaja"
+      forms:
+        "marker": "supaya"
+        "example": "Saya memerlukan peta supaya saya tidak sesat."
+      ipas:
+        "marker": "suˈpaja"
+    - lemma: "agar"
+      key: "agar"
+      forms:
+        "marker": "agar"
+        "example": "Tom telah mencadangkan agar kita menunggu di sini."
+    - lemma: "apabila"
+      key: "apabila"
+      ipa: "ˌapaˈbila"
+      forms:
+        "marker": "apabila"
+        "example": "Apabila kamu bergerak ke sekolah, jangan lupa bawa fon sekali."
+      ipas:
+        "marker": "ˌapaˈbila"
+    - lemma: "bila"
+      key: "bila"
+      ipa: "ˈbila"
+      forms:
+        "marker": "bila"
+        "example": "Muka dia mesti menjadi merah bila dia mabuk."
+      ipas:
+        "marker": "ˈbila"
+    - lemma: "ketika"
+      key: "ketika"
+      ipa: "kəˈtika"
+      forms:
+        "marker": "ketika"
+        "example": "Dia terjatuh ketika sedang berlari."
+      ipas:
+        "marker": "kəˈtika"
+    - lemma: "semasa"
+      key: "semasa"
+      forms:
+        "marker": "semasa"
+        "example": "Semasa saya membaca komik ini, saya tidak tahu bahawa watak ini merupakan ciptaan Gerrard Way."
+    - lemma: "walaupun"
+      key: "walaupun"
+      ipa: "wäläupʊn"
+      forms:
+        "marker": "walaupun"
+        "example": "Macam mana saya kesiangan walaupun saya masuk tidur awal?!"
+      ipas:
+        "marker": "wäläupʊn"
+    - lemma: "meskipun"
+      key: "meskipun"
+      ipa: "məsˈkipun"
+      forms:
+        "marker": "meskipun"
+        "example": "Meskipun hujan, mereka tetap pergi ke pasar."
+      ipas:
+        "marker": "məsˈkipun"
+    - lemma: "sehingga"
+      key: "sehingga"
+      ipa: "səˈhiŋɡa"
+      forms:
+        "marker": "sehingga"
+        "example": "Dia bekerja sehingga lewat malam."
+      ipas:
+        "marker": "səˈhiŋɡa"
+    - lemma: "hingga"
+      key: "hingga"
+      ipa: "ˈhiŋɡa"
+      forms:
+        "marker": "hingga"
+        "example": "Dia berlari pantas hingga sesak nafas."
+      ipas:
+        "marker": "ˈhiŋɡa"
+    - lemma: "sebelum"
+      key: "sebelum"
+      forms:
+        "marker": "sebelum"
+        "example": "Awak tiba dahulu di sana sebelum beliau."
+    - lemma: "selepas"
+      key: "selepas"
+      forms:
+        "marker": "selepas"
+        "example": "Tom jarang keluar selepas gelap."
+    - lemma: "setelah"
+      key: "setelah"
+      ipa: "sətəˈlah"
+      forms:
+        "marker": "setelah"
+        "example": "Mereka pulang setelah majlis tamat."
+      ipas:
+        "marker": "sətəˈlah"
+    - lemma: "sejak"
+      key: "sejak"
+      ipa: "səˈd͡ʒak"
+      forms:
+        "marker": "sejak"
+        "example": "Dia telah tinggal di Kuala Lumpur sejak tahun 2010."
+      ipas:
+        "marker": "səˈd͡ʒak"
+    - lemma: "sambil"
+      key: "sambil"
+      ipa: "ˈsambil"
+      forms:
+        "marker": "sambil"
+        "example": "Saya seorang CEO yang menyamar sambil belajar forensik."
+      ipas:
+        "marker": "ˈsambil"
+    - lemma: "jikalau"
+      key: "jikalau"
+      ipa: "d͡ʒikalau̯"
+      forms:
+        "marker": "jikalau"
+        "example": "Bagaimana kamu tahu ianya benar jikalau kamu sendiri tidak pernah melihatnya?"
+      ipas:
+        "marker": "d͡ʒikalau̯"
+    - lemma: "tetapi"
+      key: "tetapi"
+      ipa: "təˈtapi"
+      forms:
+        "marker": "tetapi"
+        "example": "Rumah itu kecil, tetapi sangat selesa."
+      ipas:
+        "marker": "təˈtapi"

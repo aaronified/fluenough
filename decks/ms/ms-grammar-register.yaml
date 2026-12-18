@@ -1,0 +1,192 @@
+# Sources read: 24 marker words (English Wiktionary entries: glosses, Literary Standard IPA, examples); Tatoeba zsm sentences with English translations; en.wikipedia.org Malay grammar.
+schema: 1
+id: "ms-grammar-register"
+part: "core"
+kind: "grammar"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Malay grammar and Malay phonology, CC BY-SA); glosses and IPA from English Wiktionary Malay entries (CC BY-SA; kaikki.org dump fetched 2026-12-11). Example sentences from English Wiktionary where a word's entry gives one, otherwise from Tatoeba with their English translations. Some example sentences are from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-18."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "aku"
+      key: "aku"
+      ipa: "ˈaku"
+      forms:
+        "marker": "aku"
+        "example": "Aku tengah makan."
+      ipas:
+        "marker": "ˈaku"
+    - lemma: "saya"
+      key: "saya"
+      ipa: "ˈsaja"
+      forms:
+        "marker": "saya"
+        "example": "Saya di sekolah sekarang."
+      ipas:
+        "marker": "ˈsaja"
+    - lemma: "kau"
+      key: "kau"
+      ipa: "ˈkaw"
+      forms:
+        "marker": "kau"
+        "example": "Jam berapa kau biasanya bangun?"
+      ipas:
+        "marker": "ˈkaw"
+    - lemma: "awak"
+      key: "awak"
+      ipa: "ˈawak"
+      forms:
+        "marker": "awak"
+        "example": "Awak di mana sekarang?"
+      ipas:
+        "marker": "ˈawak"
+    - lemma: "anda"
+      key: "anda"
+      ipa: "ˈanda"
+      forms:
+        "marker": "anda"
+        "example": "Jangan sia-siakan nyawa anda dengan merokok!"
+      ipas:
+        "marker": "ˈanda"
+    - lemma: "engkau"
+      key: "engkau"
+      ipa: "əŋkau̯"
+      forms:
+        "marker": "engkau"
+        "example": "Engkau mahu pergi ke penjarakah?"
+      ipas:
+        "marker": "əŋkau̯"
+    - lemma: "kamu"
+      key: "kamu"
+      ipa: "kamu"
+      forms:
+        "marker": "kamu"
+        "example": "Kamu tunggu siapa?"
+      ipas:
+        "marker": "kamu"
+    - lemma: "dia"
+      key: "dia"
+      ipa: "ˈdija"
+      forms:
+        "marker": "dia"
+        "example": "Dia adik lelaki saya."
+      ipas:
+        "marker": "ˈdija"
+    - lemma: "ia"
+      key: "ia"
+      forms:
+        "marker": "ia"
+        "example": "Ia merupakan Perdana Menteri Kanada."
+    - lemma: "beliau"
+      key: "beliau"
+      ipa: "bəliau̯"
+      forms:
+        "marker": "beliau"
+        "example": "Beliau terus bekerja."
+      ipas:
+        "marker": "bəliau̯"
+    - lemma: "kami"
+      key: "kami"
+      ipa: "ˈkami"
+      forms:
+        "marker": "kami"
+        "example": "Kami tidak setuju."
+      ipas:
+        "marker": "ˈkami"
+    - lemma: "kita"
+      key: "kita"
+      ipa: "ˈkita"
+      forms:
+        "marker": "kita"
+        "example": "Kita akan pergi ke sana esok."
+      ipas:
+        "marker": "ˈkita"
+    - lemma: "mereka"
+      key: "mereka"
+      ipa: "məˈreka"
+      forms:
+        "marker": "mereka"
+        "example": "Mereka diberi amaran sahaja."
+      ipas:
+        "marker": "məˈreka"
+    - lemma: "beta"
+      key: "beta"
+      forms:
+        "marker": "beta"
+        "example": null
+    - lemma: "patik"
+      key: "patik"
+      ipa: "ˈpatik"
+      forms:
+        "marker": "patik"
+        "example": null
+      ipas:
+        "marker": "ˈpatik"
+    - lemma: "tuan"
+      key: "tuan"
+      ipa: "tuan"
+      forms:
+        "marker": "tuan"
+        "example": "Tuan nak pergi mana?"
+      ipas:
+        "marker": "tuan"
+    - lemma: "puan"
+      key: "puan"
+      ipa: "puan"
+      forms:
+        "marker": "puan"
+        "example": "Puan Thomas mengajar kami sejarah."
+      ipas:
+        "marker": "puan"
+    - lemma: "encik"
+      key: "encik"
+      ipa: "ənˈt͡ʃik"
+      forms:
+        "marker": "encik"
+        "example": "Encik mahu minum apa?"
+      ipas:
+        "marker": "ənˈt͡ʃik"
+    - lemma: "cik"
+      key: "cik"
+      ipa: "ˈt͡ʃik"
+      forms:
+        "marker": "cik"
+        "example": null
+      ipas:
+        "marker": "ˈt͡ʃik"
+    - lemma: "tuanku"
+      key: "tuanku"
+      forms:
+        "marker": "tuanku"
+        "example": "Daulat tuanku!"
+    - lemma: "baginda"
+      key: "baginda"
+      ipa: "baˈɡinda"
+      forms:
+        "marker": "baginda"
+        "example": null
+      ipas:
+        "marker": "baˈɡinda"
+    - lemma: "abang"
+      key: "abang"
+      forms:
+        "marker": "abang"
+        "example": "Abang saya lapan tahun lebih tua daripada saya."
+    - lemma: "kakak"
+      key: "kakak"
+      ipa: "kakaʔ"
+      forms:
+        "marker": "kakak"
+        "example": "Kakak saya paling suka kalau ada sesiapa yang mahu meminangnya."
+      ipas:
+        "marker": "kakaʔ"
+    - lemma: "adik"
+      key: "adik"
+      ipa: "ˈadik"
+      forms:
+        "marker": "adik"
+        "example": "Saya ingin beli baju untuk adik saya."
+      ipas:
+        "marker": "ˈadik"

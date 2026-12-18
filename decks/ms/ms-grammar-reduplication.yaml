@@ -1,0 +1,207 @@
+# Sources read: 34 entries of English Wiktionary (plural forms of nouns; entries built by reduplication); Tatoeba zsm sentences; en.wikipedia.org Malay grammar.
+schema: 1
+id: "ms-grammar-reduplication"
+part: "core"
+kind: "grammar"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Malay grammar and Malay phonology, CC BY-SA); glosses and IPA from English Wiktionary Malay entries (CC BY-SA; kaikki.org dump fetched 2026-12-11). Plurals are those Wiktionary's noun entries list; the other repeated words are Wiktionary entries whose etymology is reduplication. Some example sentences are from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-18."
+pattern:
+  slots: ["reduplicated", "example"]
+  entries:
+    - lemma: "angin"
+      key: "angin"
+      ipa: "ˈaŋin"
+      forms:
+        "reduplicated": "angin-angin"
+        "example": "Jangan mudah mempercayai angin-angin yang disebarkan oleh media massa."
+    - lemma: "benda"
+      key: "benda"
+      ipa: "bənˈda"
+      forms:
+        "reduplicated": "benda-benda"
+        "example": "Saya agak mahir dengan benda-benda mekanikal."
+    - lemma: "buku"
+      key: "buku"
+      ipa: "ˈbuku"
+      forms:
+        "reduplicated": "buku-buku"
+        "example": "Ini buku-buku siapa?"
+    - lemma: "bunga"
+      key: "bunga"
+      ipa: "ˈbuŋa"
+      forms:
+        "reduplicated": "bunga-bunga"
+        "example": "Ayah saya menyiram bunga-bunga itu."
+    - lemma: "ibu"
+      key: "ibu"
+      ipa: "ˈibu"
+      forms:
+        "reduplicated": "ibu-ibu"
+        "example": "Ibu, ibu, engkaulah ratu hatiku."
+    - lemma: "lagu"
+      key: "lagu"
+      ipa: "ˈlaɡu"
+      forms:
+        "reduplicated": "lagu-lagu"
+        "example": "Saya suka lagu-lagu di Esperanto."
+    - lemma: "telur"
+      key: "telur"
+      ipa: "təˈlur"
+      forms:
+        "reduplicated": "telur-telur"
+        "example": "Awak mesti berhati-hati dan jangan jatuhkan telur-telur itu."
+    - lemma: "anak"
+      key: "anak"
+      ipa: "ˈanak"
+      forms:
+        "reduplicated": "anak-anak"
+        "example": "Itu adalah anak-anak lelaki saya."
+    - lemma: "ayat"
+      key: "ayat"
+      ipa: "ˈajat"
+      forms:
+        "reduplicated": "ayat-ayat"
+        "example": "Kami mahu ayat-ayat yang lengkap."
+    - lemma: "barang"
+      key: "barang"
+      ipa: "ˈbaraŋ"
+      forms:
+        "reduplicated": "barang-barang"
+        "example": "Saya tidak suka orang lain menyentuh barang-barang saya."
+    - lemma: "bas"
+      key: "bas"
+      ipa: "bas"
+      forms:
+        "reduplicated": "bas-bas"
+        "example": "Mana satukah antara bas-bas ini yang pergi ke pusat bandar?"
+    - lemma: "daun"
+      key: "daun"
+      ipa: "ˈdaun"
+      forms:
+        "reduplicated": "daun-daun"
+        "example": "Daun-daun di pokok itu telah bertukar menjadi kuning."
+    - lemma: "epal"
+      key: "epal"
+      forms:
+        "reduplicated": "epal-epal"
+        "example": "Mereka sedang makan epal-epal itu."
+    - lemma: "filem"
+      key: "filem"
+      ipa: "filəm"
+      forms:
+        "reduplicated": "filem-filem"
+        "example": "Ini merupakan salah satu daripada filem-filem kegemaran saya."
+    - lemma: "gadis"
+      key: "gadis"
+      forms:
+        "reduplicated": "gadis-gadis"
+        "example": "Gadis-gadis lain itu cemburu pada Lily kerana dia sangat cantik."
+    - lemma: "gambar"
+      key: "gambar"
+      ipa: "ˈɡambar"
+      forms:
+        "reduplicated": "gambar-gambar"
+        "example": "Mari saya lihat gambar-gambar itu"
+    - lemma: "guru"
+      key: "guru"
+      forms:
+        "reduplicated": "guru-guru"
+        "example": "Guru-guru juga belajar dari para pelajar mereka."
+    - lemma: "kanak"
+      key: "kanak"
+      ipa: "ˈkanak"
+      forms:
+        "reduplicated": "kanak-kanak"
+        "example": "Beliau tidak lagi kanak-kanak."
+    - lemma: "kasut"
+      key: "kasut"
+      ipa: "ˈkasut"
+      forms:
+        "reduplicated": "kasut-kasut"
+        "example": "Kasut-kasut ini tidak cukup besar untuk saya."
+    - lemma: "nombor"
+      key: "nombor"
+      ipa: "ˈnombor"
+      forms:
+        "reduplicated": "nombor-nombor"
+        "example": "Satu, tiga dan lima adalah nombor-nombor ganjil."
+    - lemma: "pintu"
+      key: "pintu"
+      ipa: "ˈpintu"
+      forms:
+        "reduplicated": "pintu-pintu"
+        "example": "Buka semua pintu-pintu ini."
+    - lemma: "syarikat"
+      key: "syarikat"
+      forms:
+        "reduplicated": "syarikat-syarikat"
+        "example": "Algeria sedang menarik banyak syarikat-syarikat dari China."
+    - lemma: "pemain"
+      key: "pemain"
+      forms:
+        "reduplicated": "pemain-pemain"
+        "example": "Pasukan kami memiliki pemain-pemain yang hebat."
+    - lemma: "askar"
+      key: "askar"
+      forms:
+        "reduplicated": "askar-askar"
+        "example": "Askar-askar berarak dengan pakaian seragam penyamaran."
+    - lemma: "istana"
+      key: "istana"
+      forms:
+        "reduplicated": "istana-istana"
+        "example": "Terdapat banyak istana-istana di Castile."
+    - lemma: "pelayan"
+      key: "pelayan"
+      forms:
+        "reduplicated": "pelayan-pelayan"
+        "example": "Dan mula berkawan dengan salah seorang dari pelayan-pelayan itu."
+    - lemma: "cepat"
+      key: "cepat"
+      ipa: "t͡ʃəˌpat t͡ʃəˈpat"
+      forms:
+        "reduplicated": "cepat-cepat"
+        "example": "Dia berlari cepat-cepat ke arah rumah."
+    - lemma: "elok"
+      key: "elok"
+      ipa: "ˌelok ˈelok"
+      forms:
+        "reduplicated": "elok-elok"
+        "example": "Baca skrip kau elok-elok."
+    - lemma: "lama"
+      key: "lama"
+      ipa: "ˌlama ˈlama"
+      forms:
+        "reduplicated": "lama-lama"
+        "example": "Lama-lama dia faham juga."
+    - lemma: "tajam"
+      key: "tajam"
+      ipa: "ˌtad͡ʒam ˈtad͡ʒam"
+      forms:
+        "reduplicated": "tajam-tajam"
+        "example": "Pisau itu tajam-tajam."
+    - lemma: "tua"
+      key: "tua"
+      ipa: "tua tua"
+      forms:
+        "reduplicated": "tua-tua"
+        "example": "Siapakah tua-tua kamu?"
+    - lemma: "cita"
+      key: "cita"
+      ipa: "ˌt͡ʃita ˈt͡ʃita"
+      forms:
+        "reduplicated": "cita-cita"
+        "example": "Cita-cita kita yang mulia, berjaya Singapura."
+    - lemma: "gula"
+      key: "gula"
+      forms:
+        "reduplicated": "gula-gula"
+        "example": "Saya sedang membeli gula-gula dan biskut."
+    - lemma: "hati"
+      key: "hati"
+      ipa: "berhatihati"
+      forms:
+        "reduplicated": "berhati-hati"
+        "example": "Dia berhati-hati, bukan?"

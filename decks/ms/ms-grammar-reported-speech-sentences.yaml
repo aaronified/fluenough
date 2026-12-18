@@ -1,0 +1,157 @@
+# Sources read: Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches or a word with a Wiktionary entry given a meaning here.
+schema: 1
+id: "ms-grammar-reported-speech-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "ms-8102"
+    target: "Boleh saya mengatakan sesuatu?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Boleh", ref: "ms-0143" }, { word: "saya", ref: "ms-0003" }, { word: "mengatakan", base: "mengatakan" }, { word: "sesuatu", ref: "ms-0063" }]
+  - id: "ms-8103"
+    target: "Dia telah mengaku bahawa dia telah bersilap."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "telah", ref: "ms-0216" }, { word: "mengaku", base: "mengaku" }, { word: "bahawa", ref: "ms-0223" }, { word: "bersilap", base: "silap" }]
+  - id: "ms-8104"
+    target: "Saya baru sahaja menyatakan perkara yang sama."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "baru", ref: "ms-1556" }, { word: "sahaja", ref: "ms-0241" }, { word: "menyatakan", base: "menyatakan" }, { word: "perkara", base: "perkara" }, { word: "yang", ref: "ms-0210" }, { word: "sama", ref: "ms-0231" }]
+  - id: "ms-8105"
+    target: "Boleh saya tanya soalan?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Boleh", ref: "ms-0143" }, { word: "saya", ref: "ms-0003" }, { word: "tanya", ref: "ms-0180" }, { word: "soalan", ref: "ms-1269" }]
+  - id: "ms-8106"
+    target: "Dia cakap bahawa dia risau."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "cakap", ref: "ms-0167" }, { word: "bahawa", ref: "ms-0223" }, { word: "risau", ref: "ms-0459" }]
+  - id: "ms-8107"
+    target: "Dia bertanya tentang emak saya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "bertanya", ref: "ms-1393" }, { word: "tentang", ref: "ms-0235" }, { word: "emak", ref: "ms-0088" }, { word: "saya", ref: "ms-0003" }]
+  - id: "ms-8108"
+    target: "Saya tahu awak akan kata tak boleh."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "tahu", ref: "ms-0146" }, { word: "awak", ref: "ms-0046" }, { word: "akan", ref: "ms-0213" }, { word: "kata", ref: "ms-1390" }, { word: "tak", ref: "ms-0032" }, { word: "boleh", ref: "ms-0143" }]
+  - id: "ms-8109"
+    target: "Setiausaha anda berkata untuk masuk."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Setiausaha", ref: "ms-0488" }, { word: "anda", ref: "ms-0004" }, { word: "berkata", ref: "ms-0150" }, { word: "untuk", ref: "ms-0212" }, { word: "masuk", ref: "ms-0161" }]
+  - id: "ms-8110"
+    target: "Ada sesuatu yang kamu mahu tanya pada saya?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ada", ref: "ms-0145" }, { word: "sesuatu", ref: "ms-0063" }, { word: "yang", ref: "ms-0210" }, { word: "kamu", ref: "ms-0052" }, { word: "mahu", ref: "ms-0147" }, { word: "tanya", ref: "ms-0180" }, { word: "pada", ref: "ms-0218" }, { word: "saya", ref: "ms-0003" }]
+  - id: "ms-8111"
+    target: "Dia bertanya kepada saya siapa yang sampai dahulu."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "bertanya", ref: "ms-1393" }, { word: "kepada", base: "kepada" }, { word: "saya", ref: "ms-0003" }, { word: "siapa", ref: "ms-0036" }, { word: "yang", ref: "ms-0210" }, { word: "sampai", ref: "ms-0253" }, { word: "dahulu", ref: "ms-0263" }]
+  - id: "ms-8112"
+    target: "Apa kata saya belanja awak makan malam?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Apa", ref: "ms-0031" }, { word: "kata", ref: "ms-1390" }, { word: "saya", ref: "ms-0003" }, { word: "belanja", ref: "ms-1113" }, { word: "awak", ref: "ms-0046" }, { word: "makan", ref: "ms-0149" }, { word: "malam", ref: "ms-0405" }]
+  - id: "ms-8113"
+    target: "Anda tidak perlu menjadi seorang pintar untuk mengetahui siapa yang berkata itu."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anda", ref: "ms-0004" }, { word: "tidak", ref: "ms-0002" }, { word: "perlu", ref: "ms-0148" }, { word: "menjadi", ref: "ms-1375" }, { word: "seorang", ref: "ms-0292" }, { word: "pintar", ref: "ms-1576" }, { word: "untuk", ref: "ms-0212" }, { word: "mengetahui", ref: "ms-1410" }, { word: "siapa", ref: "ms-0036" }, { word: "yang", ref: "ms-0210" }, { word: "berkata", ref: "ms-0150" }, { word: "itu", ref: "ms-0047" }]
+  - id: "ms-8114"
+    target: "Saya bertanya sama ada saya boleh membaca bukunya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "bertanya", ref: "ms-1393" }, { word: "sama", ref: "ms-0231" }, { word: "ada", ref: "ms-0145" }, { word: "boleh", ref: "ms-0143" }, { word: "membaca", ref: "ms-1389" }, { word: "bukunya", base: "buku" }]
+  - id: "ms-8115"
+    target: "Dia kata dia percaya dia boleh menang."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "kata", ref: "ms-1390" }, { word: "percaya", ref: "ms-1601" }, { word: "boleh", ref: "ms-0143" }, { word: "menang", ref: "ms-1306" }]
+  - id: "ms-8116"
+    target: "Mereka berkata mereka tersilap."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mereka", ref: "ms-0053" }, { word: "berkata", ref: "ms-0150" }, { word: "tersilap", base: "silap" }]
+  - id: "ms-8117"
+    target: "Dia bertanya kepada saya sama ada dia boleh memegang tangan saya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "bertanya", ref: "ms-1393" }, { word: "kepada", base: "kepada" }, { word: "saya", ref: "ms-0003" }, { word: "sama", ref: "ms-0231" }, { word: "ada", ref: "ms-0145" }, { word: "boleh", ref: "ms-0143" }, { word: "memegang", base: "pegang" }, { word: "tangan", ref: "ms-0642" }]
+  - id: "ms-8118"
+    target: "Apa kata kamu semua beritahu kami serba sedikit tentang diri kamu?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Apa", ref: "ms-0031" }, { word: "kata", ref: "ms-1390" }, { word: "kamu", ref: "ms-0052" }, { word: "semua", ref: "ms-0054" }, { word: "beritahu", ref: "ms-0448" }, { word: "kami", ref: "ms-0050" }, { word: "serba", base: "serba" }, { word: "sedikit", ref: "ms-0295" }, { word: "tentang", ref: "ms-0235" }, { word: "diri", base: "diri" }]
+  - id: "ms-8119"
+    target: "Adakah kita patut berkata sesuatu?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Adakah", base: "adakah" }, { word: "kita", ref: "ms-0049" }, { word: "patut", ref: "ms-1399" }, { word: "berkata", ref: "ms-0150" }, { word: "sesuatu", ref: "ms-0063" }]
+  - id: "ms-8120"
+    target: "Dia berkata dia melakukannya untuk wang."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "berkata", ref: "ms-0150" }, { word: "melakukannya", base: "melakukan" }, { word: "untuk", ref: "ms-0212" }, { word: "wang", ref: "ms-0474" }]
+  - id: "ms-8121"
+    target: "Dia berkata bahawa dia tidak akan melakukannya hari ini."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "berkata", ref: "ms-0150" }, { word: "bahawa", ref: "ms-0223" }, { word: "tidak", ref: "ms-0002" }, { word: "akan", ref: "ms-0213" }, { word: "melakukannya", base: "melakukan" }, { word: "hari", ref: "ms-0403" }, { word: "ini", ref: "ms-0048" }]
+  - id: "ms-8122"
+    target: "Dia berkata bahawa duit itu telah dipinjamkan kepada saya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Dia", ref: "ms-0045" }, { word: "berkata", ref: "ms-0150" }, { word: "bahawa", ref: "ms-0223" }, { word: "duit", ref: "ms-1092" }, { word: "itu", ref: "ms-0047" }, { word: "telah", ref: "ms-0216" }, { word: "dipinjamkan", base: "pinjam" }, { word: "kepada", base: "kepada" }, { word: "saya", ref: "ms-0003" }]

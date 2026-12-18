@@ -1,0 +1,31 @@
+schema: 1
+id: "ms-en-grammar-reported-speech"
+kind: "layer"
+core: "ms-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying what someone said"
+description: "14 words for this topic, each with its gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Malay speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Saying what someone said"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "kata": "to say. Example: He/She said we can't."
+    "berkata": "to say. Example: Adam said no one is as strong as he is."
+    "bilang": "to say"
+    "mengatakan": "To say. Example: May I say something?"
+    "bahawa": "that. Example: I know that he is the one."
+    "ujar": "to say; to speak; to utter. Example: \"I will come,\" said Ali."
+    "tanya": "to ask. Example: What did Foong ask Mr. Ali?"
+    "bertanya": "to ask; to inquire. Example: He asked about the future of the project."
+    "menjawab": "to answer. Example: How did you answer question number 10?"
+    "dengar": "to hear. Example: I did not hear what you said."
+    "konon": "supposedly; allegedly; reportedly. Example: He is rich, supposedly."
+    "kononnya": "allegedly; supposedly; reportedly. Example: Allegedly he has migrated abroad."
+    "mengaku": "to claim oneself to be, to say something about oneself. Example: Adam claims he's smart."
+    "menjelaskan": "Formal active of jelaskan. Example: He tried to explain everything to her."
+  notes: "English Wikipedia's Malay grammar page has no section on this topic, so no rule is quoted: only what Wiktionary says of each word is given.  Glosses are those of the Wiktionary entries; examples are Wiktionary's or Tatoeba's, unchanged. Not checked by a native speaker."
