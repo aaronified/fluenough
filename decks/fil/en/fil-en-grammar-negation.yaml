@@ -1,0 +1,23 @@
+schema: 1
+id: "fil-en-grammar-negation"
+kind: "layer"
+core: "fil-grammar-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying no"
+description: "6 entries for this topic, each with its Wiktionary pronunciation and gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Filipino speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Saying no"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "hindi": "hindi, no. She went out without saying good-bye."
+    "wala": "wala, nothing. There's no people there."
+    "huwag": "huwag, do not. You should refrain from smoking."
+    "ayaw": "ayaw, to not want. I don't want any sugar."
+    "di": "di, no. I should ask, shouldn't I?"
+    "ni": "ni, not even. I didn't ask not even for a single grain of rice."
+  notes: "There are three negation words: hindî, walâ, and huwág. (English Wikipedia, Tagalog grammar). Wiktionary glosses: hindi = no; wala = nothing; huwag = do not; ayaw = to not want; di = no; ni = not even. Examples from Tatoeba (CC BY 2.0 FR): hindi (Tatoeba sentence 2431177, translation 310883); huwag (Tatoeba sentence 1875454, translation 69504); ayaw (Tatoeba sentence 1881251, translation 1105360); di (Tatoeba sentence 1454984, translation 1454974). All other examples are Wiktionary's own. Not checked by a native speaker."

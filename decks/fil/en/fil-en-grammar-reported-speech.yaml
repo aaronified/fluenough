@@ -1,0 +1,25 @@
+schema: 1
+id: "fil-en-grammar-reported-speech"
+kind: "layer"
+core: "fil-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying what others said"
+description: "8 entries for this topic, each with its Wiktionary pronunciation and gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Filipino speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Saying what others said"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "daw": "daw, indicates something said by another person or group: so they say. They say he is wise."
+    "umano": "umano, allegedly. They allegedly did the crime."
+    "sabi": "sabi, something said. I thought you said nothing happened."
+    "sabihin": "sabihin, to be said. You tell them what to do."
+    "kuwento": "kuwento, story. I really like these stories."
+    "tanong": "tanong, question. The question was followed by another question."
+    "sagot": "sagot, reply. My answer is yes."
+    "kung": "kung, introduces embedded or indirect questions. Ask how much (is it)."
+  notes: "daw (after a vowel: raw): a reporting particle that indicates the preceding information as secondhand; they say, he said, reportedly, supposedly, etc. (English Wikipedia, Tagalog grammar). Wiktionary glosses: daw = indicates something said by another person or group: so they say; umano = allegedly; sabi = something said; sabihin = to be said; kuwento = story; tanong = question; sagot = reply; kung = introduces embedded or indirect questions. Examples from Tatoeba (CC BY 2.0 FR): sabi (Tatoeba sentence 10170127, translation 2539885); kuwento (Tatoeba sentence 1814080, translation 995286); tanong (Tatoeba sentence 1363082, translation 2793664); sagot (Tatoeba sentence 11273209, translation 4495645). All other examples are Wiktionary's own. Not checked by a native speaker."

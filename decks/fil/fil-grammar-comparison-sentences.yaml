@@ -1,0 +1,323 @@
+# Sources read: Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-grammar-comparison-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "fil-11280"
+    target: "Mas sikat ka sa akala mo."
+    ipa: "ˈmas ˈsikat ka sa ʔaˈkalaʔ mo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "sikat", ref: "fil-2584" }, { word: "ka", ref: "fil-0051" }, { word: "sa", base: "sa" }, { word: "akala", ref: "fil-2173" }, { word: "mo", ref: "fil-0053" }]
+  - id: "fil-11281"
+    target: "Kailangan mong maglakad nang mas madalas."
+    ipa: "kaʔiˈlaŋan moŋ maɡlaˈkad naŋ ˈmas madaˈlas"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "mong", ref: "fil-0053" }, { word: "maglakad", ref: "fil-0154" }, { word: "nang", base: "nang" }, { word: "mas", ref: "fil-0207" }, { word: "madalas", ref: "fil-0189" }]
+  - id: "fil-11282"
+    target: "Kailangan ninyong maglakad nang mas madalas."
+    ipa: "kaʔiˈlaŋan ninˈjoŋ maɡlaˈkad naŋ ˈmas madaˈlas"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "ninyong", ref: "fil-0070" }, { word: "maglakad", ref: "fil-0154" }, { word: "nang", base: "nang" }, { word: "mas", ref: "fil-0207" }, { word: "madalas", ref: "fil-0189" }]
+  - id: "fil-11283"
+    target: "Mas mainit po ngayon kaysa kahapon."
+    ipa: "ˈmas maˈʔinit ˈpoʔ ŋaˈjon kajˈsa kaˈhapon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "mainit", ref: "fil-0257" }, { word: "po", ref: "fil-0045" }, { word: "ngayon", ref: "fil-0229" }, { word: "kaysa", base: "kaysa" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-11284"
+    target: "Mas maganda ako kaysa sa iyo."
+    ipa: "ˈmas maɡanˈda ˈa.ko kajˈsa sa ʔiˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "maganda", ref: "fil-0247" }, { word: "ako", ref: "fil-0003" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "iyo", ref: "fil-0063" }]
+  - id: "fil-11285"
+    target: "Mas maganda ako kaysa sa inyo."
+    ipa: "ˈmas maɡanˈda ˈa.ko kajˈsa sa ʔinˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "maganda", ref: "fil-0247" }, { word: "ako", ref: "fil-0003" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "inyo", ref: "fil-0066" }]
+  - id: "fil-11286"
+    target: "Higit dalawang oras po akong naghintay."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Higit", ref: "fil-0243" }, { word: "dalawang", ref: "fil-0118" }, { word: "oras", ref: "fil-0306" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "naghintay", ref: "fil-0345" }]
+  - id: "fil-11287"
+    target: "Masyado kang maraming inilagay na paminta."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "kang", ref: "fil-0051" }, { word: "maraming", ref: "fil-0230" }, { word: "inilagay", ref: "fil-1467" }, { word: "na", base: "na" }, { word: "paminta", ref: "fil-0461" }]
+  - id: "fil-11288"
+    target: "Masyado kayong maraming inilagay na paminta."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "kayong", ref: "fil-0056" }, { word: "maraming", ref: "fil-0230" }, { word: "inilagay", ref: "fil-1467" }, { word: "na", base: "na" }, { word: "paminta", ref: "fil-0461" }]
+  - id: "fil-11289"
+    target: "Masyado pong madilim ang kuwartong ito."
+    ipa: "masˈjado ˈpoʔŋ madiˈlim ʔaŋ kuˈwaɾtoŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "pong", ref: "fil-0045" }, { word: "madilim", ref: "fil-0302" }, { word: "ang", base: "ang" }, { word: "kuwartong", ref: "fil-0583" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11290"
+    target: "Ang dilim masyado ng kuwartong ito."
+    ipa: "ʔaŋ diˈlim masˈjado naŋ kuˈwaɾtoŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "dilim", ref: "fil-1415" }, { word: "masyado", ref: "fil-0204" }, { word: "ng", base: "ng" }, { word: "kuwartong", ref: "fil-0583" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11291"
+    target: "Medyo madilim po masyado ang kulay."
+    ipa: "ˈmedjo madiˈlim ˈpoʔ masˈjado ʔaŋ ˈkulaj"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Medyo", ref: "fil-0205" }, { word: "madilim", ref: "fil-0302" }, { word: "po", ref: "fil-0045" }, { word: "masyado", ref: "fil-0204" }, { word: "ang", base: "ang" }, { word: "kulay", ref: "fil-0683" }]
+  - id: "fil-11292"
+    target: "Mas malamig ngayong umaga kaysa sa kahapon."
+    ipa: "ˈmas malaˈmiɡ ŋaˈjonŋ ʔuˈmaɡa kajˈsa sa kaˈhapon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "malamig", ref: "fil-0258" }, { word: "ngayong", ref: "fil-0229" }, { word: "umaga", ref: "fil-0313" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-11293"
+    target: "Mas mabilis siyang tumakbo kaysa sa akin."
+    ipa: "ˈmas mabiˈlis siˈjaŋ tumakˈbo kajˈsa sa ˈʔakin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "mabilis", ref: "fil-2771" }, { word: "siyang", ref: "fil-0050" }, { word: "tumakbo", ref: "fil-0155" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "akin", ref: "fil-0062" }]
+  - id: "fil-11294"
+    target: "Mas mabilis kaysa sa malakas ang usa."
+    ipa: "ˈmas mabiˈlis kajˈsa sa malaˈkas ʔaŋ ʔuˈsa"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "mabilis", ref: "fil-2771" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "malakas", ref: "fil-0281" }, { word: "ang", base: "ang" }, { word: "usa", ref: "fil-0706" }]
+  - id: "fil-11295"
+    target: "Masyado ang kape ko ngayon."
+    ipa: "masˈjado ʔaŋ kaˈpe ko ŋaˈjon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "ang", base: "ang" }, { word: "kape", ref: "fil-0438" }, { word: "ko", ref: "fil-0052" }, { word: "ngayon", ref: "fil-0229" }]
+  - id: "fil-11296"
+    target: "Masyado akong antok para magmaneho."
+    ipa: "masˈjado ˈa.koŋ ʔanˈtok ˈpaɾa maɡmaˈneho"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "akong", ref: "fil-0003" }, { word: "antok", ref: "fil-0269" }, { word: "para", ref: "fil-0221" }, { word: "magmaneho", ref: "fil-0352" }]
+  - id: "fil-11297"
+    target: "Masyado akong maganda para sa mundong ito."
+    ipa: "masˈjado ˈa.koŋ maɡanˈda ˈpaɾa sa munˈdoŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "akong", ref: "fil-0003" }, { word: "maganda", ref: "fil-0247" }, { word: "para", ref: "fil-0221" }, { word: "sa", base: "sa" }, { word: "mundong", ref: "fil-2473" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11298"
+    target: "Huwag kang uminom ng sobra-sobrang kape."
+    ipa: "huˈwaɡ kaŋ ʔumiˈnom naŋ ˈsobɾa ˈsobɾaŋ kaˈpe"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwag", ref: "fil-2977" }, { word: "kang", ref: "fil-0051" }, { word: "uminom", ref: "fil-0151" }, { word: "ng", base: "ng" }, { word: "sobra", ref: "fil-0203" }, { word: "sobrang", ref: "fil-0203" }, { word: "kape", ref: "fil-0438" }]
+  - id: "fil-11299"
+    target: "Kailangan po ninyong maglakad nang mas madalas."
+    ipa: "kaʔiˈlaŋan ˈpoʔ ninˈjoŋ maɡlaˈkad naŋ ˈmas madaˈlas"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "po", ref: "fil-0045" }, { word: "ninyong", ref: "fil-0070" }, { word: "maglakad", ref: "fil-0154" }, { word: "nang", base: "nang" }, { word: "mas", ref: "fil-0207" }, { word: "madalas", ref: "fil-0189" }]
+  - id: "fil-11300"
+    target: "Mas mahalaga ang karunungan kaysa sa kayamanan."
+    ipa: "ˈmas mahalaˈɡa ʔaŋ kaɾuˈnuŋan kajˈsa sa kajaˈmanan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "mahalaga", ref: "fil-2176" }, { word: "ang", base: "ang" }, { word: "karunungan", ref: "fil-1888" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "kayamanan", ref: "fil-1912" }]
+  - id: "fil-11301"
+    target: "Mas importante ang karunungan kaysa sa kayamanan."
+    ipa: "ˈmas ʔimpoɾˈtante ʔaŋ kaɾuˈnuŋan kajˈsa sa kajaˈmanan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "importante", ref: "fil-2189" }, { word: "ang", base: "ang" }, { word: "karunungan", ref: "fil-1888" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "kayamanan", ref: "fil-1912" }]
+  - id: "fil-11302"
+    target: "Mas mainit ngayon kaysa kahapon."
+    ipa: "ˈmas maˈʔinit ŋaˈjon kajˈsa kaˈhapon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "mainit", ref: "fil-0257" }, { word: "ngayon", ref: "fil-0229" }, { word: "kaysa", base: "kaysa" }, { word: "kahapon", ref: "fil-0195" }]
+  - id: "fil-11303"
+    target: "Pareho pong likido ang tubig at langis."
+    ipa: "paˈɾeho ˈpoʔŋ ˈlikido ʔaŋ ˈtu.big at laˈŋis"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pareho", ref: "fil-0245" }, { word: "pong", ref: "fil-0045" }, { word: "likido", ref: "fil-1732" }, { word: "ang", base: "ang" }, { word: "tubig", ref: "fil-0010" }, { word: "at", ref: "fil-0005" }, { word: "langis", ref: "fil-1206" }]
+  - id: "fil-11304"
+    target: "Mas maganda po ako kaysa sa inyo."
+    ipa: "ˈmas maɡanˈda ˈpoʔ ˈa.ko kajˈsa sa ʔinˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "maganda", ref: "fil-0247" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "inyo", ref: "fil-0066" }]
+  - id: "fil-11305"
+    target: "Higit dalawang oras akong naghintay."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Higit", ref: "fil-0243" }, { word: "dalawang", ref: "fil-0118" }, { word: "oras", ref: "fil-0306" }, { word: "akong", ref: "fil-0003" }, { word: "naghintay", ref: "fil-0345" }]
+  - id: "fil-11306"
+    target: "Masyado pong mabigat ang bag na ito."
+    ipa: "masˈjado ˈpoʔŋ mabiˈɡat ʔaŋ ˈbaɡ na ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "pong", ref: "fil-0045" }, { word: "mabigat", ref: "fil-0255" }, { word: "ang", base: "ang" }, { word: "bag", ref: "fil-0610" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11307"
+    target: "Masyado po kayong maraming inilagay na paminta."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "po", ref: "fil-0045" }, { word: "kayong", ref: "fil-0056" }, { word: "maraming", ref: "fil-0230" }, { word: "inilagay", ref: "fil-1467" }, { word: "na", base: "na" }, { word: "paminta", ref: "fil-0461" }]
+  - id: "fil-11308"
+    target: "Masyado pong mainit ang kawali."
+    ipa: "masˈjado ˈpoʔŋ maˈʔinit ʔaŋ kaˈwaliʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "pong", ref: "fil-0045" }, { word: "mainit", ref: "fil-0257" }, { word: "ang", base: "ang" }, { word: "kawali", ref: "fil-1365" }]
+  - id: "fil-11309"
+    target: "Ang dilim po masyado ng kuwartong ito."
+    ipa: "ʔaŋ diˈlim ˈpoʔ masˈjado naŋ kuˈwaɾtoŋ ʔiˈto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "dilim", ref: "fil-1415" }, { word: "po", ref: "fil-0045" }, { word: "masyado", ref: "fil-0204" }, { word: "ng", base: "ng" }, { word: "kuwartong", ref: "fil-0583" }, { word: "ito", ref: "fil-0059" }]
+  - id: "fil-11310"
+    target: "Medyo madilim masyado ang kulay."
+    ipa: "ˈmedjo madiˈlim masˈjado ʔaŋ ˈkulaj"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Medyo", ref: "fil-0205" }, { word: "madilim", ref: "fil-0302" }, { word: "masyado", ref: "fil-0204" }, { word: "ang", base: "ang" }, { word: "kulay", ref: "fil-0683" }]
+  - id: "fil-11311"
+    target: "Masyado pang sariwa ang sugat."
+    ipa: "masˈjado paŋ saˈɾiwaʔ ʔaŋ ˈsuɡat"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "pang", ref: "fil-0197" }, { word: "sariwa", ref: "fil-2501" }, { word: "ang", base: "ang" }, { word: "sugat", ref: "fil-1210" }]
+  - id: "fil-11312"
+    target: "Masyado siyang maagang dumating."
+    ipa: "masˈjado siˈjaŋ maˈʔaɡaŋ dumaˈtiŋ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Masyado", ref: "fil-0204" }, { word: "siyang", ref: "fil-0050" }, { word: "maagang", ref: "fil-1573" }, { word: "dumating", ref: "fil-0157" }]
+  - id: "fil-11313"
+    target: "Walang mas importante sa buhay kundi ang kalusugan."
+    ipa: "waˈlaʔŋ ˈmas ʔimpoɾˈtante sa ˈbuhaj kunˈdiʔ ʔaŋ kaluˈsuɡan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Walang", ref: "fil-0047" }, { word: "mas", ref: "fil-0207" }, { word: "importante", ref: "fil-2189" }, { word: "sa", base: "sa" }, { word: "buhay", ref: "fil-1879" }, { word: "kundi", base: "kundi" }, { word: "ang", base: "ang" }, { word: "kalusugan", ref: "fil-2002" }]
+  - id: "fil-11314"
+    target: "Mas mahal ang orasan na ito kaysa doon."
+    ipa: "ˈmas maˈhal ʔaŋ ʔoɾaˈsan na ʔiˈto kajˈsa doˈʔon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "mahal", ref: "fil-0271" }, { word: "ang", base: "ang" }, { word: "orasan", ref: "fil-0320" }, { word: "na", base: "na" }, { word: "ito", ref: "fil-0059" }, { word: "kaysa", base: "kaysa" }, { word: "doon", ref: "fil-0209" }]
+  - id: "fil-11315"
+    target: "May kotse ako, pero 'di ko ginagamit masyado."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "kotse", ref: "fil-0515" }, { word: "ako", ref: "fil-0003" }, { word: "pero", ref: "fil-0007" }, { word: "di", base: "di" }, { word: "ko", ref: "fil-0052" }, { word: "ginagamit", ref: "fil-2978" }, { word: "masyado", ref: "fil-0204" }]
+  - id: "fil-11316"
+    target: "Mas mahalaga po ang karunungan kaysa sa kayamanan."
+    ipa: "ˈmas mahalaˈɡa ˈpoʔ ʔaŋ kaɾuˈnuŋan kajˈsa sa kajaˈmanan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "mahalaga", ref: "fil-2176" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "karunungan", ref: "fil-1888" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "kayamanan", ref: "fil-1912" }]
+  - id: "fil-11317"
+    target: "Mas importante po ang karunungan kaysa sa kayamanan."
+    ipa: "ˈmas ʔimpoɾˈtante ˈpoʔ ʔaŋ kaɾuˈnuŋan kajˈsa sa kajaˈmanan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mas", ref: "fil-0207" }, { word: "importante", ref: "fil-2189" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "karunungan", ref: "fil-1888" }, { word: "kaysa", base: "kaysa" }, { word: "sa", base: "sa" }, { word: "kayamanan", ref: "fil-1912" }]
+  - id: "fil-11318"
+    target: "Kumapit ako sa lubid para hindi ako mahulog."
+    ipa: "kuˈmapit ˈa.ko sa ˈlubid ˈpaɾa hin.ˈdi ˈa.ko maˈhuloɡ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kumapit", ref: "fil-1835" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "lubid", ref: "fil-1319" }, { word: "para", ref: "fil-0221" }, { word: "hindi", ref: "fil-0002" }, { word: "mahulog", ref: "fil-1485" }]
+  - id: "fil-11319"
+    target: "Pareho po kaming nagsakripisyo."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Pareho", ref: "fil-0245" }, { word: "po", ref: "fil-0045" }, { word: "kaming", ref: "fil-0055" }, { word: "nagsakripisyo", ref: "fil-1511" }]

@@ -1,0 +1,48 @@
+# Sources read: 6 entries; Wiktionary entries and their example sentences (en.wiktionary.org via the kaikki.org extract, fetched 2026-12-18), Tatoeba sentences where an entry has no example (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-18); English Wikipedia, Tagalog grammar.
+schema: 1
+id: "fil-grammar-negation"
+part: "core"
+kind: "grammar"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules, glosses, pronunciations and examples from Wiktionary entries and their example sentences (en.wiktionary.org via the kaikki.org extract, fetched 2026-12-18), Tatoeba sentences where an entry has no example (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-18); English Wikipedia, Tagalog grammar. Not checked by a Filipino speaker."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "hindi"
+      key: "hindi"
+      ipa: "hinˈdiʔ"
+      forms:
+        "marker": "hindi"
+        "example": "Umalis siya nang hindi nagpapaalam."
+    - lemma: "wala"
+      key: "wala"
+      ipa: "waˈlaʔ"
+      forms:
+        "marker": "wala"
+        "example": "Walang tao diyan."
+    - lemma: "huwag"
+      key: "huwag"
+      ipa: "huˈwaɡ"
+      forms:
+        "marker": "huwag"
+        "example": "Dapat huwag ka nang manigarilyo."
+    - lemma: "ayaw"
+      key: "ayaw"
+      ipa: "ˈʔajaw"
+      forms:
+        "marker": "ayaw"
+        "example": "Ayaw ko ng may asukal."
+    - lemma: "di"
+      key: "di"
+      ipa: "ˈdiʔ"
+      forms:
+        "marker": "di"
+        "example": "Dapat magtanong ako, di ba?"
+    - lemma: "ni"
+      key: "ni"
+      ipa: "ni"
+      forms:
+        "marker": "ni"
+        "example": "Hindi ako humingi ni isang butil ng bigas."

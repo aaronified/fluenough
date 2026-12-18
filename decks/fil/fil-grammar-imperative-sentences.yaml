@@ -1,0 +1,297 @@
+# Sources read: Tatoeba Tagalog sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word of which is a word the course teaches as a card, an inflected or ligatured form of one (by Wiktionary's own forms), or a word of the grammar decks.
+schema: 1
+id: "fil-grammar-imperative-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "fil", iso639_3: "fil", name: "Filipino", script: "latin", tts: "fil-PH", icon: "Fi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "fil-11240"
+    target: "Ang numero ng kuwarto ninyo, po."
+    ipa: "ʔaŋ ˈnumeɾo naŋ kuˈwaɾto ninˈjo ˈpoʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "numero", ref: "fil-1533" }, { word: "ng", base: "ng" }, { word: "kuwarto", ref: "fil-0583" }, { word: "ninyo", ref: "fil-0070" }, { word: "po", ref: "fil-0045" }]
+  - id: "fil-11241"
+    target: "May sakit po kayo sa puso."
+    ipa: "maj saˈkit ˈpoʔ kaˈjo sa ˈpusoʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "sakit", ref: "fil-1152" }, { word: "po", ref: "fil-0045" }, { word: "kayo", ref: "fil-0056" }, { word: "sa", base: "sa" }, { word: "puso", ref: "fil-0549" }]
+  - id: "fil-11242"
+    target: "Inahit po ninyo ang balbas ninyo."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Inahit", ref: "fil-1860" }, { word: "po", ref: "fil-0045" }, { word: "ninyo", ref: "fil-0070" }, { word: "ang", base: "ang" }, { word: "balbas", ref: "fil-1405" }]
+  - id: "fil-11243"
+    target: "Ang ganda nga naman talaga niya."
+    ipa: "ʔaŋ ɡanˈda ˈŋaʔ naˈman talaˈɡa niˈja"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ang", base: "Ang" }, { word: "ganda", ref: "fil-2655" }, { word: "nga", base: "nga" }, { word: "naman", base: "naman" }, { word: "talaga", ref: "fil-0200" }, { word: "niya", ref: "fil-0054" }]
+  - id: "fil-11244"
+    target: "Kailangan po ninyong magbayad nang maaga."
+    ipa: "kaʔiˈlaŋan ˈpoʔ ninˈjoŋ maɡˈbajad naŋ maˈʔaɡa"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kailangan", ref: "fil-2172" }, { word: "po", ref: "fil-0045" }, { word: "ninyong", ref: "fil-0070" }, { word: "magbayad", ref: "fil-0360" }, { word: "nang", base: "nang" }, { word: "maaga", ref: "fil-1573" }]
+  - id: "fil-11245"
+    target: "May dahon po sa buhok ninyo."
+    ipa: "maj ˈdahon ˈpoʔ sa buˈhok ninˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "dahon", ref: "fil-1625" }, { word: "po", ref: "fil-0045" }, { word: "sa", base: "sa" }, { word: "buhok", ref: "fil-0530" }, { word: "ninyo", ref: "fil-0070" }]
+  - id: "fil-11246"
+    target: "Nagsuklay po ba kayo ng buhok?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagsuklay", ref: "fil-1829" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "ng", base: "ng" }, { word: "buhok", ref: "fil-0530" }]
+  - id: "fil-11247"
+    target: "Nagustuhan po ba ninyo ang palabas?"
+    ipa: "naɡustuˈhan ˈpoʔ ba ninˈjo ʔaŋ palaˈbas"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nagustuhan", ref: "fil-1920" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "ninyo", ref: "fil-0070" }, { word: "ang", base: "ang" }, { word: "palabas", ref: "fil-2634" }]
+  - id: "fil-11248"
+    target: "Namamaga po ba ang lalamunan ninyo?"
+    ipa: "naˌmamaˈɡaʔ ˈpoʔ ba ʔaŋ lalaˈmunan ninˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Namamaga", ref: "fil-1870" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "lalamunan", ref: "fil-1425" }, { word: "ninyo", ref: "fil-0070" }]
+  - id: "fil-11249"
+    target: "Tatawag po ako sa inyo mamaya."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tatawag", ref: "fil-0184" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "inyo", ref: "fil-0066" }, { word: "mamaya", ref: "fil-0193" }]
+  - id: "fil-11250"
+    target: "Akala ko po nagbibiro lang kayo."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Akala", ref: "fil-2173" }, { word: "ko", ref: "fil-0052" }, { word: "po", ref: "fil-0045" }, { word: "nagbibiro", ref: "fil-1833" }, { word: "lang", ref: "fil-0198" }, { word: "kayo", ref: "fil-0056" }]
+  - id: "fil-11251"
+    target: "May sapat po ba kayong pagkain?"
+    ipa: "maj saˈpat ˈpoʔ ba kaˈjoŋ paɡˈkaʔin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "May", ref: "fil-0049" }, { word: "sapat", ref: "fil-0233" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "kayong", ref: "fil-0056" }, { word: "pagkain", ref: "fil-0410" }]
+  - id: "fil-11252"
+    target: "Subukan mo lang na huwag subukan."
+    ipa: "suˈbukan mo ˈlaŋ na huˈwaɡ suˈbukan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Subukan", ref: "fil-1882" }, { word: "mo", ref: "fil-0053" }, { word: "lang", ref: "fil-0198" }, { word: "na", base: "na" }, { word: "huwag", ref: "fil-2977" }]
+  - id: "fil-11253"
+    target: "Subukan lang ninyo na huwag subukan."
+    ipa: "suˈbukan ˈlaŋ ninˈjo na huˈwaɡ suˈbukan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Subukan", ref: "fil-1882" }, { word: "lang", ref: "fil-0198" }, { word: "ninyo", ref: "fil-0070" }, { word: "na", base: "na" }, { word: "huwag", ref: "fil-2977" }]
+  - id: "fil-11254"
+    target: "Naniniwala po ba kayong may buwan?"
+    ipa: "naˌniniˈwalaʔ ˈpoʔ ba kaˈjoŋ maj buˈwan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Naniniwala", ref: "fil-0369" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "kayong", ref: "fil-0056" }, { word: "may", ref: "fil-0049" }, { word: "buwan", ref: "fil-0311" }]
+  - id: "fil-11255"
+    target: "Hanga po ako sa determinasyon ninyo."
+    ipa: "ˈhaŋaʔ ˈpoʔ ˈa.ko sa deteɾminasˈjon ninˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hanga", ref: "fil-1713" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "determinasyon", ref: "fil-2201" }, { word: "ninyo", ref: "fil-0070" }]
+  - id: "fil-11256"
+    target: "Gusto po ba ninyo ng mais?"
+    ipa: "ɡusˈto ˈpoʔ ba ninˈjo naŋ maˈʔis"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Gusto", ref: "fil-1876" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "ninyo", ref: "fil-0070" }, { word: "ng", base: "ng" }, { word: "mais", ref: "fil-0470" }]
+  - id: "fil-11258"
+    target: "Kalbo po ba ang tatay ninyo?"
+    ipa: "kalˈbo ˈpoʔ ba ʔaŋ ˈtataj ninˈjo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kalbo", ref: "fil-1428" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "ang", base: "ang" }, { word: "tatay", ref: "fil-0089" }, { word: "ninyo", ref: "fil-0070" }]
+  - id: "fil-11259"
+    target: "Sumisipsip po ng tubig ang bulak."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sumisipsip", ref: "fil-1522" }, { word: "po", ref: "fil-0045" }, { word: "ng", base: "ng" }, { word: "tubig", ref: "fil-0010" }, { word: "ang", base: "ang" }, { word: "bulak", ref: "fil-2538" }]
+  - id: "fil-11260"
+    target: "Magkano po ang dagdag na singil?"
+    ipa: "maɡˈkano ˈpoʔ ʔaŋ daɡˈdaɡ na siˈŋil"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Magkano", ref: "fil-0040" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "dagdag", ref: "fil-1712" }, { word: "na", base: "na" }, { word: "singil", ref: "fil-2286" }]
+  - id: "fil-11263"
+    target: "Sasama po ba kayo sa amin?"
+    ipa: "saˈsama ˈpoʔ ba kaˈjo sa ˈʔamin"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sasama", ref: "fil-0372" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "kayo", ref: "fil-0056" }, { word: "sa", base: "sa" }, { word: "amin", ref: "fil-0064" }]
+  - id: "fil-11264"
+    target: "Nasaan po ang isa pang tornilyo?"
+    ipa: "ˌnasaˈʔan ˈpoʔ ʔaŋ ˈi.sa paŋ toɾˈniljo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nasaan", ref: "fil-0042" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "isa", ref: "fil-0009" }, { word: "pang", ref: "fil-0197" }, { word: "tornilyo", ref: "fil-1373" }]
+  - id: "fil-11265"
+    target: "Huwebes o Biyernes po ba ngayon?"
+    ipa: "huˈwebes o biˈjeɾnes ˈpoʔ ba ŋaˈjon"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Huwebes", ref: "fil-1051" }, { word: "o", ref: "fil-0006" }, { word: "Biyernes", ref: "fil-1056" }, { word: "po", ref: "fil-0045" }, { word: "ba", ref: "fil-0044" }, { word: "ngayon", ref: "fil-0229" }]
+  - id: "fil-11266"
+    target: "Mahilig po kaming maglaro sa putik."
+    ipa: "maˈhiliɡ ˈpoʔ kaˈmiŋ maɡlaˈɾoʔ sa ˈputik"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mahilig", ref: "fil-1677" }, { word: "po", ref: "fil-0045" }, { word: "kaming", ref: "fil-0055" }, { word: "maglaro", ref: "fil-0168" }, { word: "sa", base: "sa" }, { word: "putik", ref: "fil-1630" }]
+  - id: "fil-11267"
+    target: "Wala po akong sapat na katibayan."
+    ipa: "waˈlaʔ ˈpoʔ ˈa.koŋ saˈpat na katiˈbajan"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", base: "na" }, { word: "katibayan", ref: "fil-2938" }]
+  - id: "fil-11268"
+    target: "Wala po akong sapat na pruweba."
+    ipa: "waˈlaʔ ˈpoʔ ˈa.koŋ saˈpat na pɾuˈweba"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Wala", ref: "fil-0047" }, { word: "po", ref: "fil-0045" }, { word: "akong", ref: "fil-0003" }, { word: "sapat", ref: "fil-0233" }, { word: "na", base: "na" }, { word: "pruweba", ref: "fil-2972" }]
+  - id: "fil-11269"
+    target: "Sumisipsip po ng likido ang espongha."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Sumisipsip", ref: "fil-1522" }, { word: "po", ref: "fil-0045" }, { word: "ng", base: "ng" }, { word: "likido", ref: "fil-1732" }, { word: "ang", base: "ang" }, { word: "espongha", ref: "fil-1400" }]
+  - id: "fil-11270"
+    target: "Lulutang po ang langis sa tubig."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lulutang", ref: "fil-1514" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "langis", ref: "fil-1206" }, { word: "sa", base: "sa" }, { word: "tubig", ref: "fil-0010" }]
+  - id: "fil-11271"
+    target: "Lumulutang po ang langis sa tubig."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Lumulutang", ref: "fil-1514" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "langis", ref: "fil-1206" }, { word: "sa", base: "sa" }, { word: "tubig", ref: "fil-0010" }]
+  - id: "fil-11272"
+    target: "Malinis po palagi ang kuwarto ko."
+    ipa: "maˈlinis ˈpoʔ paˈlaɡiʔ ʔaŋ kuˈwaɾto ko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Malinis", ref: "fil-0275" }, { word: "po", ref: "fil-0045" }, { word: "palagi", ref: "fil-0192" }, { word: "ang", base: "ang" }, { word: "kuwarto", ref: "fil-0583" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-11273"
+    target: "Malinis po palagi ang silid ko."
+    ipa: "maˈlinis ˈpoʔ paˈlaɡiʔ ʔaŋ siˈlid ko"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Malinis", ref: "fil-0275" }, { word: "po", ref: "fil-0045" }, { word: "palagi", ref: "fil-0192" }, { word: "ang", base: "ang" }, { word: "silid", ref: "fil-0643" }, { word: "ko", ref: "fil-0052" }]
+  - id: "fil-11274"
+    target: "Hindi po ako mahilig sa bawang."
+    ipa: "hin.ˈdi ˈpoʔ ˈa.ko maˈhiliɡ sa ˈbawaŋ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hindi", ref: "fil-0002" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "mahilig", ref: "fil-1677" }, { word: "sa", base: "sa" }, { word: "bawang", ref: "fil-0428" }]
+  - id: "fil-11275"
+    target: "Gustong-gusto ko po ang bawang."
+    ipa: "ɡusˈtoŋ ɡusˈto ko ˈpoʔ ʔaŋ ˈbawaŋ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Gustong", ref: "fil-1876" }, { word: "gusto", ref: "fil-1876" }, { word: "ko", ref: "fil-0052" }, { word: "po", ref: "fil-0045" }, { word: "ang", base: "ang" }, { word: "bawang", ref: "fil-0428" }]
+  - id: "fil-11276"
+    target: "Mahilig po talaga ako sa bawang."
+    ipa: "maˈhiliɡ ˈpoʔ talaˈɡa ˈa.ko sa ˈbawaŋ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mahilig", ref: "fil-1677" }, { word: "po", ref: "fil-0045" }, { word: "talaga", ref: "fil-0200" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "bawang", ref: "fil-0428" }]
+  - id: "fil-11277"
+    target: "Naninirahan po ako sa isang kuweba."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Naninirahan", ref: "fil-0354" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "isang", ref: "fil-0009" }, { word: "kuweba", ref: "fil-0588" }]
+  - id: "fil-11278"
+    target: "Bakit naman po kayo tuwang-tuwa?"
+    ipa: "ˈbakit naˈman ˈpoʔ kaˈjo tuˈwaʔŋ tuˈwaʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bakit", ref: "fil-0036" }, { word: "naman", base: "naman" }, { word: "po", ref: "fil-0045" }, { word: "kayo", ref: "fil-0056" }, { word: "tuwang", ref: "fil-2082" }, { word: "tuwa", ref: "fil-2082" }]
+  - id: "fil-11279"
+    target: "Umupo po ako sa isang troso."
+    ipa: "ʔumuˈpoʔ ˈpoʔ ˈa.ko sa ˈi.saŋ ˈtɾoso"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Umupo", ref: "fil-0159" }, { word: "po", ref: "fil-0045" }, { word: "ako", ref: "fil-0003" }, { word: "sa", base: "sa" }, { word: "isang", ref: "fil-0009" }, { word: "troso", ref: "fil-1637" }]

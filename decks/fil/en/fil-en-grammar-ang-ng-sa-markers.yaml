@@ -1,0 +1,27 @@
+schema: 1
+id: "fil-en-grammar-ang-ng-sa-markers"
+kind: "layer"
+core: "fil-grammar-ang-ng-sa-markers"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Case markers: ang, ng, sa"
+description: "10 entries for this topic, each with its Wiktionary pronunciation and gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Filipino speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Case markers: ang, ng, sa"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "ang": "ang, marks a noun or noun phrase as the clause’s pivot or focused argument. The men ran."
+    "ng": "ng, marks the core participant/s within a clause that is not otherwise focused using the case marker \"ang\". The woman bought the/a house."
+    "sa": "sa, marks oblique participant/s within a clause that are not otherwise focused using the case marker \"ang\". I already gave everything to my friends."
+    "si": "si, direct marker placed before names or terms of address of people. Juan ran."
+    "sina": "sina, plural direct marker placed before names or terms of address of people. Pedro and Juan are already there."
+    "ni": "ni, of. Juan's bicycle"
+    "nina": "nina, possessive particle. Juan and Juana's bicycles"
+    "kay": "kay, Used to mark oblique cases of personal nouns. This song is for Father."
+    "kina": "kina, Used to mark oblique cases of personal nouns. This song is for (my) father and (my) mother."
+    "mga": "mga, used to pluralize nouns: -s. dogs"
+  notes: "Grammatical roles are expressed not by case endings but by a three-way article system (ang, ng, sa) placed directly before the noun clause, distinguishing topic, non-topic, and oblique arguments. (English Wikipedia, Tagalog grammar). Wiktionary glosses: ang = marks a noun or noun phrase as the clause’s pivot or focused argument; ng = marks the core participant/s within a clause that is not otherwise focused using the case marker \"ang\"; sa = marks oblique participant/s within a clause that are not otherwise focused using the case marker \"ang\"; si = direct marker placed before names or terms of address of people; sina = plural direct marker placed before names or terms of address of people; ni = of; nina = possessive particle; kay = Used to mark oblique cases of personal nouns; kina = Used to mark oblique cases of personal nouns; mga = used to pluralize nouns: -s. Not checked by a native speaker."

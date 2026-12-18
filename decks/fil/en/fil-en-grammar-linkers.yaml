@@ -1,0 +1,26 @@
+schema: 1
+id: "fil-en-grammar-linkers"
+kind: "layer"
+core: "fil-grammar-linkers"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Linking words and joiners"
+description: "9 entries for this topic, each with its Wiktionary pronunciation and gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Filipino speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Linking words and joiners"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "na": "na, Connects words. He/she has a piercing voice."
+    "ng": "-ng, Enclitic suffix. Pretty flower"
+    "nang": "nang, used to connect adverbs of manner or degree to the word they modify. The child ran fast."
+    "at": "at, as. Do it faster, as I'm leaving soon."
+    "o": "o, or. Are you coming along or will you just be here?"
+    "pero": "pero, but. I already ate but they haven't yet."
+    "tapos": "tapos, then. We just ate, then we bought some souvenirs."
+    "kaya": "kaya, so. He'd done a lot of work, so as soon as he got home, he fell asleep instantly."
+    "kundi": "kundi, except. There's no one left except him/her."
+  notes: "The ligature (pang-angkóp) connects, or links, modifiers (like adjectives and adverbs) to the words that they are modifying. (English Wikipedia, Tagalog grammar). Wiktionary glosses: na = Connects words; -ng = Enclitic suffix; nang = used to connect adverbs of manner or degree to the word they modify; at = as; o = or; pero = but; tapos = then; kaya = so; kundi = except. Not checked by a native speaker."
