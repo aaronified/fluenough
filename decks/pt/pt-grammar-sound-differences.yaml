@@ -1,4 +1,4 @@
-# Sources read: 34 pairs of words of the course whose Brazilian IPA in English Wiktionary differs in one sound; English Wikipedia (Portuguese phonology)
+# Sources read: 29 pairs of words of the course whose Brazilian IPA in English Wiktionary differs in one sound; English Wikipedia (Portuguese phonology)
 schema: 1
 id: "pt-grammar-sound-differences"
 part: "core"
@@ -18,14 +18,6 @@ pattern:
       ipas:
         "first": "ˈbẽ.sɐ̃w̃"
         "second": "pẽˈsɐ̃w̃"
-    - lemma: "b and p 2"
-      key: "b-and-p-2"
-      forms:
-        "first": "habitar"
-        "second": "apitar"
-      ipas:
-        "first": "a.biˈta(ʁ)"
-        "second": "a.piˈta(ʁ)"
     - lemma: "t and d"
       key: "t-and-d"
       forms:
@@ -61,11 +53,11 @@ pattern:
     - lemma: "v and f 2"
       key: "v-and-f-2"
       forms:
-        "first": "voz"
-        "second": "foz"
+        "first": "vila"
+        "second": "fila"
       ipas:
-        "first": "ˈvɔ(j)s"
-        "second": "ˈfɔ(j)s"
+        "first": "ˈvi.lɐ"
+        "second": "ˈfi.lɐ"
     - lemma: "s and z"
       key: "s-and-z"
       forms:
@@ -82,16 +74,8 @@ pattern:
       ipas:
         "first": "ˈkaw.sɐ"
         "second": "ˈkaw.zɐ"
-    - lemma: "ʃ and ʒ"
-      key: "and"
-      forms:
-        "first": "queixo"
-        "second": "queijo"
-      ipas:
-        "first": "ˈke(j).ʃu"
-        "second": "ˈke(j).ʒu"
     - lemma: "ɾ and ʁ"
-      key: "and-2"
+      key: "and"
       forms:
         "first": "carinho"
         "second": "carrinho"
@@ -99,21 +83,13 @@ pattern:
         "first": "kaˈɾĩ.ɲu"
         "second": "kaˈʁĩ.ɲu"
     - lemma: "ɾ and ʁ 2"
-      key: "and-2-2"
+      key: "and-2"
       forms:
-        "first": "encerar"
-        "second": "encerrar"
+        "first": "caro"
+        "second": "carro"
       ipas:
-        "first": "ẽ.seˈɾa(ʁ)"
-        "second": "ẽ.seˈʁa(ʁ)"
-    - lemma: "ʎ and l"
-      key: "and-l"
-      forms:
-        "first": "filha"
-        "second": "fila"
-      ipas:
-        "first": "ˈfi.ʎɐ"
-        "second": "ˈfi.lɐ"
+        "first": "ˈka.ɾu"
+        "second": "ˈka.ʁu"
     - lemma: "n and ɲ"
       key: "n-and"
       forms:
@@ -122,14 +98,6 @@ pattern:
       ipas:
         "first": "ˈsẽ.nɐ"
         "second": "ˈsẽ.ɲɐ"
-    - lemma: "s and ʃ"
-      key: "s-and"
-      forms:
-        "first": "assar"
-        "second": "achar"
-      ipas:
-        "first": "aˈsa(ʁ)"
-        "second": "aˈʃa(ʁ)"
     - lemma: "ʃ and s"
       key: "and-s"
       forms:
@@ -138,6 +106,14 @@ pattern:
       ipas:
         "first": "liˈʃɐ̃w̃"
         "second": "liˈsɐ̃w̃"
+    - lemma: "ʃ and s 2"
+      key: "and-s-2"
+      forms:
+        "first": "taxa"
+        "second": "taça"
+      ipas:
+        "first": "ˈta.ʃɐ"
+        "second": "ˈta.sɐ"
     - lemma: "n and m"
       key: "n-and-m"
       forms:
@@ -189,19 +165,19 @@ pattern:
     - lemma: "e and i"
       key: "e-and-i"
       forms:
-        "first": "ver"
-        "second": "vir"
-      ipas:
-        "first": "ˈve(ʁ)"
-        "second": "ˈvi(ʁ)"
-    - lemma: "e and i 2"
-      key: "e-and-i-2"
-      forms:
         "first": "peso"
         "second": "piso"
       ipas:
         "first": "ˈpe.zu"
         "second": "ˈpi.zu"
+    - lemma: "i and e"
+      key: "i-and-e"
+      forms:
+        "first": "que"
+        "second": "quê"
+      ipas:
+        "first": "ki"
+        "second": "ˈke"
     - lemma: "u and o"
       key: "u-and-o"
       forms:
@@ -234,14 +210,6 @@ pattern:
       ipas:
         "first": "koˈla.ʒẽj̃"
         "second": "koˈɾa.ʒẽj̃"
-    - lemma: "ɾ and l"
-      key: "and-l-2"
-      forms:
-        "first": "decorar"
-        "second": "decolar"
-      ipas:
-        "first": "de.koˈɾa(ʁ)"
-        "second": "de.koˈla(ʁ)"
     - lemma: "ʃ and t͡ʃ"
       key: "and-t"
       forms:
@@ -259,7 +227,7 @@ pattern:
         "first": "isˈta.d͡ʒju"
         "second": "isˈta.ʒju"
     - lemma: "ʁ and l"
-      key: "and-l-3"
+      key: "and-l"
       forms:
         "first": "terra"
         "second": "tela"
@@ -274,11 +242,3 @@ pattern:
       ipas:
         "first": "ˈlu.ɐ"
         "second": "ˈʁu.ɐ"
-    - lemma: "ɾ and ʁ 3"
-      key: "and-3"
-      forms:
-        "first": "caro"
-        "second": "carro"
-      ipas:
-        "first": "ˈka.ɾu"
-        "second": "ˈka.ʁu"
