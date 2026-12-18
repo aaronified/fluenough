@@ -1,0 +1,31 @@
+schema: 1
+id: "eo-en-grammar-adjective-agreement"
+kind: "layer"
+core: "eo-grammar-adjective-agreement"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adjectives agree with the noun"
+description: "12 entries for this topic, each with its Wiktionary gloss, IPA where Wiktionary gives one, and an example sentence with its English translation where one fits. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by an Esperanto speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Adjectives agree with the noun"
+  slot_name: "word"
+  slots:
+    "singular": "one, subject"
+    "plural": "more than one"
+    "accusative": "one, object"
+    "accusative_plural": "more than one, object"
+  entries:
+    "alia": "alia: other, another. Forms from Wiktionary: aliaj, alian, aliajn."
+    "granda": "granda: big, large. Forms from Wiktionary: grandaj, grandan, grandajn."
+    "nova": "nova: new. Forms from Wiktionary: novaj, novan, novajn."
+    "bela": "bela: beautiful, pretty. Forms from Wiktionary: belaj, belan, belajn."
+    "franca": "franca: French (of or pertaining to France, the French people, or the French language). Forms from Wiktionary: francaj, francan, francajn."
+    "sola": "sola: lone, alone, only, sole. Forms from Wiktionary: solaj, solan, solajn."
+    "angla": "angla: English (of or pertaining to England, the English people, or the English language). Forms from Wiktionary: anglaj, anglan, anglajn."
+    "tuta": "tuta: whole, entire. Forms from Wiktionary: tutaj, tutan, tutajn."
+    "multa": "multa: much, a lot. Forms from Wiktionary: multaj, multan, multajn."
+    "felica": "feliĉa: full of well-being, happy. Forms from Wiktionary: feliĉaj, feliĉan, feliĉajn."
+    "juna": "juna: young. Forms from Wiktionary: junaj, junan, junajn."
+    "grava": "grava: important. Forms from Wiktionary: gravaj, gravan, gravajn."
+  notes: "English Wikipedia, Esperanto grammar, section Nouns and adjectives: Names may be pluralized when there is more than one person of that name being referenced: la fratoj Felikso kaj Leono Zamenhofoj (the brothers Felix and Leon Zamenhof) Adjectives agree with nouns. That is, they are generally plural if the noun that they modify is plural, and accusative if the noun is accusative. Compare bona tago; bonaj tagoj; bonan tagon; bonajn tagojn (good day/days). (The sequence -ajn rhymes with English fine.) This requirement allows for the word orders adjective–noun and noun–adjective, even when two noun phrases are adjacent in subject–object–verb or verb–subject–object clauses: la knabino feliĉan knabon kisis (the girl kissed a happy boy) Wiktionary glosses are quoted from its Esperanto entries (kaikki.org dump of 2026-10-30), and IPA is Wiktionary's own. Not checked by a native speaker."

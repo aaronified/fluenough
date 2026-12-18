@@ -1,0 +1,99 @@
+# Sources read: Tatoeba Esperanto sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word resolved to a course card or to a Wiktionary lemma.
+schema: 1
+id: "eo-grammar-suffix-ist-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "eo-11370"
+    target: "Mi estis instruisto dum dek kvin jaroj."
+    ipa: "mi ˈestis instruˈisto dum dek kvin ˈjaroi̯"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "estis", ref: "eo-0126" }, { word: "instruisto", ref: "eo-1020" }, { word: "dum", ref: "eo-0300" }, { word: "dek", ref: "eo-0074" }, { word: "kvin", ref: "eo-0073" }, { word: "jaroj", ref: "eo-0576" }]
+  - id: "eo-11371"
+    target: "Mi pensas, ke mi ŝatus iĝi instruisto."
+    ipa: "mi ˈpensas ke mi ˈʃatus ˈid͡ʒi instruˈisto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "pensas", ref: "eo-0346" }, { word: "ke", ref: "eo-0172" }, { word: "ŝatus", ref: "eo-1539" }, { word: "iĝi", ref: "eo-1549" }, { word: "instruisto", ref: "eo-1020" }]
+  - id: "eo-11372"
+    target: "Mi scias, ke vi ne estas kuracisto."
+    ipa: "mi ˈst͡sias ke vi ne ˈestas kuraˈt͡sisto"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "scias", ref: "eo-0152" }, { word: "ke", ref: "eo-0172" }, { word: "vi", ref: "eo-0004" }, { word: "ne", ref: "eo-0002" }, { word: "estas", ref: "eo-0126" }, { word: "kuracisto", ref: "eo-1417" }]
+  - id: "eo-11373"
+    target: "Se mi estus vi, mi alvokus kuraciston."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Se", ref: "eo-0191" }, { word: "mi", ref: "eo-0003" }, { word: "estus", ref: "eo-0126" }, { word: "vi", ref: "eo-0004" }, { word: "alvokus", ref: "eo-1598" }, { word: "kuraciston", ref: "eo-1417" }]
+  - id: "eo-11374"
+    target: "Ili kondukis multajn laboristojn al tiu punkto."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ili", ref: "eo-0035" }, { word: "kondukis", ref: "eo-0154" }, { word: "multajn", ref: "eo-0237" }, { word: "laboristojn", ref: "eo-1733" }, { word: "al", ref: "eo-0293" }, { word: "tiu", ref: "eo-0033" }, { word: "punkto", ref: "eo-0689" }]
+  - id: "eo-11375"
+    target: "Ni havas multajn taŭgajn laboristojn ĉi tie."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ni", ref: "eo-0048" }, { word: "havas", ref: "eo-0127" }, { word: "multajn", ref: "eo-0237" }, { word: "taŭgajn", ref: "eo-1690" }, { word: "laboristojn", ref: "eo-1733" }, { word: "ĉi", ref: "eo-0179" }, { word: "tie", ref: "eo-0185" }]
+  - id: "eo-11376"
+    target: "Vi ja ankoraŭ estas dentisto, ĉu ne?"
+    ipa: "vi ja anˈkorau̯ ˈestas denˈtisto t͡ʃu ne"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vi", ref: "eo-0004" }, { word: "ja", ref: "eo-0207" }, { word: "ankoraŭ", ref: "eo-0194" }, { word: "estas", ref: "eo-0126" }, { word: "dentisto", ref: "eo-1452" }, { word: "ĉu", ref: "eo-0198" }, { word: "ne", ref: "eo-0002" }]
+  - id: "eo-11377"
+    target: "Esperantisto estas tiu, kiu scias kaj uzas Esperanton."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Esperantisto", ref: "eo-1031" }, { word: "estas", ref: "eo-0126" }, { word: "tiu", ref: "eo-0033" }, { word: "kiu", ref: "eo-0031" }, { word: "scias", ref: "eo-0152" }, { word: "kaj", ref: "eo-0010" }, { word: "uzas", ref: "eo-0137" }, { word: "Esperanton", ref: "eo-0373" }]
+  - id: "eo-11378"
+    target: "Ĉiu esperantisto skribu frazojn ĉi tie."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ĉiu", ref: "eo-0039" }, { word: "esperantisto", ref: "eo-1031" }, { word: "skribu", ref: "eo-0412" }, { word: "frazojn", ref: "eo-0653" }, { word: "ĉi", ref: "eo-0179" }, { word: "tie", ref: "eo-0185" }]
+  - id: "eo-11379"
+    target: "Ŝi konsilis al li viziti dentiston."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ŝi", ref: "eo-0037" }, { word: "konsilis", ref: "eo-0663" }, { word: "al", ref: "eo-0293" }, { word: "li", ref: "eo-0032" }, { word: "viziti", ref: "eo-1668" }, { word: "dentiston", ref: "eo-1452" }]
+  - id: "eo-11380"
+    target: "Mi ne sciis ke vi estas tiom bona kuiristo."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "ne", ref: "eo-0002" }, { word: "sciis", ref: "eo-0152" }, { word: "ke", ref: "eo-0172" }, { word: "vi", ref: "eo-0004" }, { word: "estas", ref: "eo-0126" }, { word: "tiom", ref: "eo-0208" }, { word: "bona", ref: "eo-0006" }, { word: "kuiristo", ref: "eo-1314" }]
+  - id: "eo-11381"
+    target: "Ŝi ne estas bona kuiristo."
+    ipa: "ʃi ne ˈestas ˈbona kuiˈristo"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ŝi", ref: "eo-0037" }, { word: "ne", ref: "eo-0002" }, { word: "estas", ref: "eo-0126" }, { word: "bona", ref: "eo-0006" }, { word: "kuiristo", ref: "eo-1314" }]
