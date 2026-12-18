@@ -1,0 +1,31 @@
+schema: 1
+id: "vi-en-grammar-tones"
+kind: "layer"
+core: "vi-grammar-tones"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The six tones"
+description: "Ten sets of six words that differ only in the tone, with the Hà Nội IPA and the Wiktionary gloss of each. Taken from English Wiktionary and Wikipedia. Not yet checked by a Vietnamese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The six tones"
+  slot_name: "tone"
+  slots:
+    "ngang": "level tone, no mark"
+    "huyền": "falling tone, grave accent"
+    "sắc": "rising tone, acute accent"
+    "hỏi": "dipping or short falling tone, hook above"
+    "ngã": "rising tone with creak, tilde"
+    "nặng": "short heavy tone, dot below"
+  entries:
+    "tones-ma": "Six words from the letters ma: ma (ghost), mà (but), má (cheek), mả (tomb), mã (code), mạ (rice seedlings)"
+    "tones-ba": "Six words from the letters ba: ba (father), bà (a grandmother), bá (to crash into), bả (she), bã (residue), bạ (to do randomly or indiscriminately)"
+    "tones-ga": "Six words from the letters ga: ga (train station), gà (chicken), gá (to make someone temporarily have a shelter), gả (to get a spouse for one's offspring), gã (lad), gạ (to entice, to trick with words)"
+    "tones-la": "Six words from the letters la: la (to cry, to shout), là (fine silk), lá (leaf), lả (to droop), lã (cold, unboiled), lạ (strange)"
+    "tones-ta": "Six words from the letters ta: ta (I), tà (crooked, wicked, dishonest, unjust, heretical, evil), tá (dozen), tả (left), tã (diaper), tạ (quintal)"
+    "tones-tai": "Six words from the letters tai: tai (ear), tài (talent), tái (rare), tải (to transport, to convey, to carry), tãi (to extend, to spread out), tại (to be located at)"
+    "tones-bao": "Six words from the letters bao: bao (bag), bào (to plane), báo (leopard), bảo (to inform), bão (storm), bạo (bold)"
+    "tones-vai": "Six words from the letters vai: vai (shoulder), vài (some, an indefinite quantity greater than one), vái (instance of such an expression, a wai), vải (cloth, fabric), vãi (to spill all over), vại (kind of earthenware jar)"
+    "tones-day": "Six words from the letters đây: đây (this place here), đầy (full, filled), đấy (there, that place, that), đẩy (to push, to shove, to thrust), đẫy (fat), đậy (to cover)"
+    "tones-me": "Six words from the letters me: me (tamarind), mè (bamboo rod used as purlin or batten of a thatched roof), mé (a side), mẻ (chipped), mẽ (outward show), mẹ (mother)"
+  notes: "Vietnamese has six tones and each is part of the word: the same letters with a different tone are a different word. In the order shown: ngang is level and has no mark; huyền (a grave accent) starts low-mid and falls; sắc (an acute accent) starts mid and rises; hỏi (a hook above) starts mid and falls, and is relatively short; ngã (a tilde) is a rising tone, which in Hanoi starts higher than sắc and often has a creaky voice; nặng (a dot below) starts mid or low-mid and falls rapidly, is the shortest tone and ends in a glottal stop. The tone letters in the IPA (for example ˧˧ for ngang) are the Hà Nội values Wiktionary gives for each word. A syllable that ends in p, t, c or ch can only have the sắc or nặng tone. Each row is one set of syllables that are spelled alike but for the tone mark. Sources: Wikipedia, Vietnamese phonology (Tone); the Wiktionary entry of each syllable. Not checked by a native speaker."

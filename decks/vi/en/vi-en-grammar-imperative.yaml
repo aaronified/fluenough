@@ -1,0 +1,29 @@
+schema: 1
+id: "vi-en-grammar-imperative"
+kind: "layer"
+core: "vi-grammar-imperative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Commands and requests"
+description: "12 words for this topic, each with its Wiktionary gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Vietnamese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Commands and requests"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "hay": "hãy, do. Tell me ..."
+    "dung": "đừng, do not. Keep the dog out."
+    "cho": "chớ, do not. Don't conceitedly point your finger at people."
+    "di": "đi, at the end of a sentence, conveys an urging or commanding tone. Cut it out!"
+    "nao": "nào, come on. Hey y'all!"
+    "nhe": "nhé, alright?. While you're at it, buy some milk for me, okay?"
+    "xin": "xin, to ask for. Please stop here."
+    "lam-on": "làm ơn, to do a favour. Please keep me informed."
+    "moi": "mời, to invite. Who invited you here?"
+    "cu": "cứ, no matter what. Just answer the questions!"
+    "thoi": "thôi, that's all. I will be back soon."
+    "nhanh-len": "nhanh lên, hurry up. We need to hurry."
+  notes: "Hãy goes before a verb of action to give a command or request (Anh hãy ăn đi!, Go ahead and eat!), and not before a describing word. Đi at the end of a sentence urges or commands, nào means come on, nhé asks for agreement, and xin and mời make a request or an invitation polite. Đừng means do not. Sources: Wikipedia, Vietnamese grammar (Functive verbs); the Wiktionary entry of each word. Wiktionary glosses: hãy = do; đừng = do not; chớ = do not; đi = at the end of a sentence, conveys an urging or commanding tone; nào = come on; nhé = alright?; xin = to ask for; làm ơn = to do a favour; mời = to invite; cứ = no matter what; thôi = that's all; nhanh lên = hurry up. Not checked by a native speaker."

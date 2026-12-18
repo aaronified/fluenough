@@ -1,0 +1,20 @@
+schema: 1
+id: "vi-en-grammar-passive"
+kind: "layer"
+core: "vi-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Passive: bị and được"
+description: "3 words for this topic, each with its Wiktionary gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Vietnamese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Passive: bị and được"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "bi": "bị, to be (used to form the passive voice if the subject is negatively affected by the action). The house has been sold."
+    "duoc": "được, to be (used to form passive tense, positive outcome). The curtains are open."
+    "boi": "bởi, from. The bread was eaten by the birds."
+  notes: "The active voice is made passive by putting được before the main verb if the action is good for the subject, and bị if it is bad for the subject. An agent, if there is one, goes between the particle and the verb. Trà được trồng ở Nhật Bản means tea is grown in Japan; Anh ta bị chóng mặt means he is feeling dizzy. Do and bởi mean by or because of. Sources: Wikipedia, Vietnamese grammar (Passivization); the Wiktionary entry of each word. Wiktionary glosses: bị = to be (used to form the passive voice if the subject is negatively affected by the action); được = to be (used to form passive tense, positive outcome); bởi = from. Not checked by a native speaker."

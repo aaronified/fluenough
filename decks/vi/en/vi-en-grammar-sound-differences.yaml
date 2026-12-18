@@ -1,0 +1,36 @@
+schema: 1
+id: "vi-en-grammar-sound-differences"
+kind: "layer"
+core: "vi-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Spelling and sound"
+description: "Eighteen small sets of words that show how Vietnamese spelling and Hà Nội sound differ: d, gi and r, ch and tr, x and s, d and đ, and the endings n, ng, nh and t, c, ch. Taken from English Wiktionary and Wikipedia. Not yet checked by a Vietnamese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Spelling and sound"
+  slot_name: "word"
+  slots:
+    "first": "the first word of the set"
+    "second": "the second word of the set"
+    "third": "the third word of the set, where there is one"
+  entries:
+    "d-gi": "D and gi sound the same: dữ (ferocious), zɨ˦ˀ˥; giữ (to keep), zɨ˦ˀ˥. D and gi are both said /z/ in Hanoi (Wikipedia, Vietnamese phonology)."
+    "d-r": "D and r sound the same: dễ (easy), ze˦ˀ˥; rễ (root), ze˦ˀ˥. D and r are both said /z/ in Hanoi (Wikipedia, Vietnamese phonology)."
+    "gi-r": "Gi and r sound the same: giá (price), zaː˧˦; rá (bamboo basket), zaː˧˦. Gi and r are both said /z/ in Hanoi (Wikipedia, Vietnamese phonology)."
+    "ch-tr": "Ch and tr sound the same: chai (bottle), t͡ɕaːj˧˧; trai (boys and men), t͡ɕaːj˧˧. Ch and tr are both said /tɕ/ in Hanoi (Wikipedia, Vietnamese phonology)."
+    "ch-tr-2": "Ch and tr, a second pair: che (to cover), t͡ɕɛ˧˧; tre (bamboo), t͡ɕɛ˧˧. Ch and tr are both said /tɕ/ in Hanoi (Wikipedia, Vietnamese phonology)."
+    "ch-tr-3": "Ch and tr, a third pair: chẻ (to split, to cleave), t͡ɕɛ˧˩; trẻ (young), t͡ɕɛ˧˩. Ch and tr are both said /tɕ/ in Hanoi (Wikipedia, Vietnamese phonology)."
+    "x-s": "X and s sound the same: xa (far), saː˧˧; sa (to be caught), saː˧˧. X and s are both said /s/ in Hanoi (Wikipedia, Vietnamese phonology)."
+    "x-s-2": "X and s, a second pair: xôi (steamed glutinous rice), soj˧˧; sôi (be boiling), soj˧˧. X and s are both said /s/ in Hanoi (Wikipedia, Vietnamese phonology)."
+    "x-s-3": "X and s, a third pair: xử (to treat), sɨ˧˩; sử (history), sɨ˧˩. X and s are both said /s/ in Hanoi (Wikipedia, Vietnamese phonology)."
+    "d-dd": "D and đ are different sounds: da (skin), zaː˧˧; đa (banyan), ʔɗaː˧˧. D is /z/ and đ is a preglottalized stop in Hanoi (Wikipedia, Vietnamese phonology)."
+    "d-dd-2": "D and đ, a second pair: dẹp (be flattened), zɛp̚˧˨ʔ; đẹp (beautiful), ʔɗɛp̚˧˨ʔ. D is /z/ and đ is a preglottalized stop in Hanoi (Wikipedia, Vietnamese phonology)."
+    "d-dd-3": "D and đ, a third pair: do (by), zɔ˧˧; đo (to measure), ʔɗɔ˧˧. D is /z/ and đ is a preglottalized stop in Hanoi (Wikipedia, Vietnamese phonology)."
+    "n-ng-nh": "Final n, ng and nh: ban (shift), ʔɓaːn˧˧; bang (state), ʔɓaːŋ˧˧; banh (ball), ʔɓajŋ̟˧˧. Final n, ng and nh are three different endings; nh is a front velar nasal after a short a-glide in Hanoi (Wikipedia, Vietnamese phonology)."
+    "n-ng-nh-2": "Final n, ng and nh, a second set: tan (to melt), taːn˧˧; tang (tangent), taːŋ˧˧; tanh (fishy, ichthyic), tajŋ̟˧˧. Final n, ng and nh are three different endings (Wikipedia, Vietnamese phonology)."
+    "n-ng-nh-3": "Final n, ng and nh, a third set: san (to flatten), saːn˧˧; sang (expensive, luxurious), saːŋ˧˧; sanh (to give birth), sajŋ̟˧˧. Final n, ng and nh are three different endings (Wikipedia, Vietnamese phonology)."
+    "t-c-ch": "Final t, c and ch: bát (bowl), ʔɓaːt̚˧˦; bác (an older adult), ʔɓaːk̚˧˦; bách (cypress, cypress tree), ʔɓajk̟̚˧˦. Final t, c and ch are three different endings; ch is a front velar stop after a short a-glide in Hanoi (Wikipedia, Vietnamese phonology)."
+    "t-c-ch-2": "Final t, c and ch, a second set: cát (sand), kaːt̚˧˦; các (Plural marker), kaːk̚˧˦; cách (way, manner, fashion), kajk̟̚˧˦. Final t, c and ch are three different endings (Wikipedia, Vietnamese phonology)."
+    "t-c-ch-3": "Final t, c and ch, a third set: rát (burning, stinging pain), zaːt̚˧˦; rác (trash, garbage, rubbish), zaːk̚˧˦; rách (torn), zajk̟̚˧˦. Final t, c and ch are three different endings (Wikipedia, Vietnamese phonology)."
+  notes: "Spelling and sound do not match one to one in the Hanoi variety this course teaches. The letters d, gi and r are all said /z/, so da, gia and ra begin with the same sound; ch and tr are both said /tɕ/, and x and s are both said /s/. The letter đ is a different sound from d: d is /z/ and đ is a preglottalized stop, as the IPA of da and đa shows. At the end of a syllable, n, ng and nh are three different endings, and so are t, c and ch; in Hanoi a final nh and ch follow a short a-glide and are made at the front of the velar area, as the IPA of ban, bang, banh and bát, bác, bách shows. In the speech of many people in the Red River Delta n and l are not told apart (Wikipedia). Each row pairs words that show one of these points, with the Hà Nội IPA and the Wiktionary gloss of each. Sources: Wikipedia, Vietnamese phonology (Initial consonants, Hanoi initials, Hanoi finals); the Wiktionary entry of each word. Not checked by a native speaker."
