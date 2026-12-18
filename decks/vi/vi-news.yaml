@@ -1,0 +1,627 @@
+schema: 1
+id: "vi-news"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Vietnamese entries (CC BY-SA), kaikki.org dump of 2026-10-30"
+theme: "news"
+tags: ["unreviewed"]
+cards:
+  - id: "vi-4600"
+    target: "tin tức"
+    ipa: "tin˧˧ tɨk̚˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tin", base: "tin" }
+      - { word: "tức", base: "tức" }
+  - id: "vi-4601"
+    target: "thời sự"
+    ipa: "tʰəːj˨˩ sɨ˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "thời", base: "thời" }
+      - { word: "sự", base: "sự" }
+  - id: "vi-4602"
+    target: "bản tin"
+    ipa: "ʔɓaːn˧˩ tin˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "bản", base: "bản" }
+      - { word: "tin", base: "tin" }
+  - id: "vi-4603"
+    target: "thông tin"
+    ipa: "tʰəwŋ͡m˧˧ tin˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "thông", base: "thông" }
+      - { word: "tin", base: "tin" }
+  - id: "vi-4604"
+    target: "tin đồn"
+    ipa: "tin˧˧ ʔɗon˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tin", base: "tin" }
+      - { word: "đồn", base: "đồn" }
+  - id: "vi-4605"
+    target: "báo chí"
+    ipa: "ʔɓaːw˧˦ t͡ɕi˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "báo", base: "báo" }
+      - { word: "chí", base: "chí" }
+  - id: "vi-4606"
+    target: "nhật báo"
+    ipa: "ɲət̚˧˨ʔ ʔɓaːw˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "nhật", base: "nhật" }
+      - { word: "báo", base: "báo" }
+  - id: "vi-4607"
+    target: "phóng viên"
+    ipa: "fawŋ͡m˧˦ viən˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "phóng", base: "phóng" }
+      - { word: "viên", base: "viên" }
+  - id: "vi-4608"
+    target: "biên tập"
+    ipa: "ʔɓiən˧˧ təp̚˧˨ʔ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "biên", base: "biên" }
+      - { word: "tập", base: "tập" }
+  - id: "vi-4609"
+    target: "biên tập viên"
+    ipa: "ʔɓiən˧˧ təp̚˧˨ʔ viən˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "biên", base: "biên" }
+      - { word: "tập", base: "tập" }
+      - { word: "viên", base: "viên" }
+  - id: "vi-4610"
+    target: "tổng biên tập"
+    ipa: "təwŋ͡m˧˩ ʔɓiən˧˧ təp̚˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tổng", base: "tổng" }
+      - { word: "biên", base: "biên" }
+      - { word: "tập", base: "tập" }
+  - id: "vi-4611"
+    target: "bài viết"
+    ipa: "ʔɓaːj˨˩ viət̚˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "bài", base: "bài" }
+      - { word: "viết", base: "viết" }
+  - id: "vi-4612"
+    target: "phỏng vấn"
+    ipa: "fawŋ͡m˧˩ vən˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "phỏng", base: "phỏng" }
+      - { word: "vấn", base: "vấn" }
+  - id: "vi-4613"
+    target: "tiêu đề"
+    ipa: "tiəw˧˧ ʔɗe˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tiêu", base: "tiêu" }
+      - { word: "đề", base: "đề" }
+  - id: "vi-4614"
+    target: "tít"
+    ipa: "tit̚˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-4615"
+    target: "chuyên mục"
+    ipa: "t͡ɕwiən˧˧ mʊwk͡p̚˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "chuyên", base: "chuyên" }
+      - { word: "mục", base: "mục" }
+  - id: "vi-4616"
+    target: "bìa"
+    ipa: "ʔɓiə˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-4617"
+    target: "phát thanh"
+    ipa: "faːt̚˧˦ tʰajŋ̟˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "phát", base: "phát" }
+      - { word: "thanh", base: "thanh" }
+  - id: "vi-4618"
+    target: "phát thanh viên"
+    ipa: "faːt̚˧˦ tʰajŋ̟˧˧ viən˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "phát", base: "phát" }
+      - { word: "thanh", base: "thanh" }
+      - { word: "viên", base: "viên" }
+  - id: "vi-4619"
+    target: "đài"
+    ipa: "ʔɗaːj˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-4620"
+    target: "đài phát thanh"
+    ipa: "ʔɗaːj˨˩ faːt̚˧˦ tʰajŋ̟˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "đài", base: "đài" }
+      - { word: "phát", base: "phát" }
+      - { word: "thanh", base: "thanh" }
+  - id: "vi-4621"
+    target: "đài truyền hình"
+    ipa: "ʔɗaːj˨˩ t͡ɕwiən˨˩ hïŋ˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "đài", base: "đài" }
+      - { word: "truyền", base: "truyền" }
+      - { word: "hình", base: "hình" }
+  - id: "vi-4622"
+    target: "truyền hình"
+    ipa: "t͡ɕwiən˨˩ hïŋ˨˩"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "truyền", base: "truyền" }
+      - { word: "hình", base: "hình" }
+  - id: "vi-4623"
+    target: "truyền thanh"
+    ipa: "t͡ɕwiən˨˩ tʰajŋ̟˧˧"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "truyền", base: "truyền" }
+      - { word: "thanh", base: "thanh" }
+  - id: "vi-4624"
+    target: "phát sóng"
+    ipa: "faːt̚˧˦ sawŋ͡m˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "phát", base: "phát" }
+      - { word: "sóng", base: "sóng" }
+  - id: "vi-4625"
+    target: "trực tiếp"
+    ipa: "t͡ɕɨk̚˧˨ʔ tiəp̚˧˦"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "trực", base: "trực" }
+      - { word: "tiếp", base: "tiếp" }
+  - id: "vi-4626"
+    target: "truyền thông"
+    ipa: "t͡ɕwiən˨˩ tʰəwŋ͡m˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "truyền", base: "truyền" }
+      - { word: "thông", base: "thông" }
+  - id: "vi-4627"
+    target: "thông cáo"
+    ipa: "tʰəwŋ͡m˧˧ kaːw˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "thông", base: "thông" }
+      - { word: "cáo", base: "cáo" }
+  - id: "vi-4628"
+    target: "họp báo"
+    ipa: "hɔp̚˧˨ʔ ʔɓaːw˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "họp", base: "họp" }
+      - { word: "báo", base: "báo" }
+  - id: "vi-4629"
+    target: "công bố"
+    ipa: "kəwŋ͡m˧˧ ʔɓo˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "công", base: "công" }
+      - { word: "bố", base: "bố" }
+  - id: "vi-4630"
+    target: "tuyên bố"
+    ipa: "twiən˧˧ ʔɓo˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tuyên", base: "tuyên" }
+      - { word: "bố", base: "bố" }
+  - id: "vi-4631"
+    target: "tuyên truyền"
+    ipa: "twiən˧˧ t͡ɕwiən˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tuyên", base: "tuyên" }
+      - { word: "truyền", base: "truyền" }
+  - id: "vi-4632"
+    target: "đăng báo"
+    ipa: "ʔɗaŋ˧˧ ʔɓaːw˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "đăng", base: "đăng" }
+      - { word: "báo", base: "báo" }
+  - id: "vi-4633"
+    target: "xuất bản"
+    ipa: "swət̚˧˦ ʔɓaːn˧˩"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "xuất", base: "xuất" }
+      - { word: "bản", base: "bản" }
+  - id: "vi-4634"
+    target: "nhà xuất bản"
+    ipa: "ɲaː˨˩ swət̚˧˦ ʔɓaːn˧˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "nhà", base: "nhà" }
+      - { word: "xuất", base: "xuất" }
+      - { word: "bản", base: "bản" }
+  - id: "vi-4635"
+    target: "in ấn"
+    ipa: "ʔin˧˧ ʔən˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "in", base: "in" }
+      - { word: "ấn", base: "ấn" }
+  - id: "vi-4636"
+    target: "phát hành"
+    ipa: "faːt̚˧˦ hajŋ̟˨˩"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "phát", base: "phát" }
+      - { word: "hành", base: "hành" }
+  - id: "vi-4637"
+    target: "nghe nói"
+    ipa: "ŋɛ˧˧ nɔj˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "nghe", base: "nghe" }
+      - { word: "nói", base: "nói" }
+  - id: "vi-4638"
+    target: "tin cậy"
+    ipa: "tin˧˧ kəj˧˨ʔ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tin", base: "tin" }
+      - { word: "cậy", base: "cậy" }
+  - id: "vi-4639"
+    target: "dư luận"
+    ipa: "zɨ˧˧ lwən˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "dư", base: "dư" }
+      - { word: "luận", base: "luận" }
+  - id: "vi-4640"
+    target: "thính giả"
+    ipa: "tʰïŋ˧˦ zaː˧˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "thính", base: "thính" }
+      - { word: "giả", base: "giả" }
+  - id: "vi-4641"
+    target: "độc giả"
+    ipa: "ʔɗəwk͡p̚˧˨ʔ zaː˧˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "độc", base: "độc" }
+      - { word: "giả", base: "giả" }
+  - id: "vi-4642"
+    target: "kiểm duyệt"
+    ipa: "kiəm˧˩ zwiət̚˧˨ʔ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "kiểm", base: "kiểm" }
+      - { word: "duyệt", base: "duyệt" }
+  - id: "vi-4643"
+    target: "sự kiện"
+    ipa: "sɨ˧˨ʔ kiən˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "sự", base: "sự" }
+      - { word: "kiện", base: "kiện" }
+  - id: "vi-4644"
+    target: "vụ việc"
+    ipa: "vu˧˨ʔ viək̚˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "vụ", base: "vụ" }
+      - { word: "việc", base: "việc" }
+  - id: "vi-4645"
+    target: "biến cố"
+    ipa: "ʔɓiən˧˦ ko˧˦"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "biến", base: "biến" }
+      - { word: "cố", base: "cố" }
+  - id: "vi-4646"
+    target: "diễn biến"
+    ipa: "ziən˦ˀ˥ ʔɓiən˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "diễn", base: "diễn" }
+      - { word: "biến", base: "biến" }
+  - id: "vi-4647"
+    target: "nóng hổi"
+    ipa: "nawŋ͡m˧˦ hoj˧˩"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "nóng", base: "nóng" }
+      - { word: "hổi", base: "hổi" }
+  - id: "vi-4648"
+    target: "bình luận"
+    ipa: "ʔɓïŋ˨˩ lwən˧˨ʔ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "bình", base: "bình" }
+      - { word: "luận", base: "luận" }
+  - id: "vi-4649"
+    target: "bình luận viên"
+    ipa: "ʔɓïŋ˨˩ lwən˧˨ʔ viən˧˧"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "bình", base: "bình" }
+      - { word: "luận", base: "luận" }
+      - { word: "viên", base: "viên" }
+  - id: "vi-4650"
+    target: "phóng sự"
+    ipa: "fawŋ͡m˧˦ sɨ˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "phóng", base: "phóng" }
+      - { word: "sự", base: "sự" }
+  - id: "vi-4651"
+    target: "điều tra"
+    ipa: "ʔɗiəw˨˩ t͡ɕaː˧˧"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "điều", base: "điều" }
+      - { word: "tra", base: "tra" }
+  - id: "vi-4652"
+    target: "bí mật"
+    ipa: "ʔɓi˧˦ mət̚˧˨ʔ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "bí", base: "bí" }
+      - { word: "mật", base: "mật" }
+  - id: "vi-4653"
+    target: "tiết lộ"
+    ipa: "tiət̚˧˦ lo˧˨ʔ"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "tiết", base: "tiết" }
+      - { word: "lộ", base: "lộ" }
+  - id: "vi-4654"
+    target: "rò rỉ"
+    ipa: "zɔ˨˩ zi˧˩"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "rò", base: "rò" }
+      - { word: "rỉ", base: "rỉ" }
+  - id: "vi-4655"
+    target: "đính chính"
+    ipa: "ʔɗïŋ˧˦ t͡ɕïŋ˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "đính", base: "đính" }
+      - { word: "chính", base: "chính" }
+  - id: "vi-4656"
+    target: "cải chính"
+    ipa: "kaːj˧˩ t͡ɕïŋ˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "cải", base: "cải" }
+      - { word: "chính", base: "chính" }
+  - id: "vi-4657"
+    target: "phản hồi"
+    ipa: "faːn˧˩ hoj˨˩"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "phản", base: "phản" }
+      - { word: "hồi", base: "hồi" }
+  - id: "vi-4658"
+    target: "phản ánh"
+    ipa: "faːn˧˩ ʔajŋ̟˧˦"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "phản", base: "phản" }
+      - { word: "ánh", base: "ánh" }
+  - id: "vi-4659"
+    target: "trích dẫn"
+    ipa: "t͡ɕïk̟̚˧˦ zən˦ˀ˥"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "trích", base: "trích" }
+      - { word: "dẫn", base: "dẫn" }
+  - id: "vi-4660"
+    target: "bản"
+    ipa: "ʔɓaːn˧˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "vi-4661"
+    target: "hồi"
+    ipa: "hoj˨˩"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
