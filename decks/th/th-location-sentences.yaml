@@ -1,0 +1,151 @@
+schema: 1
+id: "th-location-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9298"
+    target: "ฉันจะอยู่ที่นี่"
+    reading: "chǎn jà yùu tîi-nîi"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ juː˨˩ tʰiː˥˩.niː˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "จะ", "อยู่", "ที่นี่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8679081" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "อยู่", "base": "อยู่", "reading": "yùu" }
+      - { "word": "ที่นี่", "ref": "th-0443" }
+  - id: "th-9299"
+    target: "มีโรงแรมตรงนั้น"
+    reading: "mii roong-rɛɛm dtrong-nán"
+    ipa: "miː˧ roːŋ˧.rɛːm˧ troŋ˧.nan˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มี", "โรงแรม", "ตรงนั้น"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/9670961" }
+    bases:
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "โรงแรม", "ref": "th-0769" }
+      - { "word": "ตรงนั้น", "ref": "th-0442" }
+  - id: "th-9300"
+    target: "ขาขวาของฉันเจ็บ"
+    reading: "kǎa kwǎa kɔ̌ɔng chǎn jèp"
+    ipa: "kʰaː˩˩˦ kʰwaː˩˩˦ kʰɔːŋ˩˩˦ tɕʰan˩˩˦ tɕep̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ขา", "ขวา", "ของ", "ฉัน", "เจ็บ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11084462" }
+    bases:
+      - { "word": "ขา", "base": "ขา", "reading": "kǎa" }
+      - { "word": "ขวา", "ref": "th-0438" }
+      - { "word": "ของ", "base": "ของ", "reading": "kɔ̌ɔng" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "เจ็บ", "ref": "th-5163" }
+  - id: "th-9301"
+    target: "ฉันอยากนั่งตรงกลาง"
+    reading: "chǎn yàak nâng dtrong-glaang"
+    ipa: "tɕʰan˩˩˦ jaːk̚˨˩ naŋ˥˩ troŋ˧.klaːŋ˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "อยาก", "นั่ง", "ตรงกลาง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8817612" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "นั่ง", "ref": "th-0171" }
+      - { "word": "ตรงกลาง", "ref": "th-0452" }
+  - id: "th-9302"
+    target: "ผมอยู่ที่นี่ไม่ได้"
+    reading: "pǒm yùu tîi-nîi mâi-dâi"
+    ipa: "pʰom˩˩˦ juː˨˩ tʰiː˥˩.niː˥˩ maj˥˩.daj˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "อยู่", "ที่นี่", "ไม่ได้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10669231" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "อยู่", "base": "อยู่", "reading": "yùu" }
+      - { "word": "ที่นี่", "ref": "th-0443" }
+      - { "word": "ไม่ได้", "ref": "th-5458" }
+  - id: "th-9303"
+    target: "ผมไม่อยากเห็นหน้าคุณอีก"
+    reading: "pǒm mâi yàak hěn nâa khun ìik"
+    ipa: "pʰom˩˩˦ maj˥˩ jaːk̚˨˩ hen˩˩˦ naː˥˩ kʰun˧ ʔiːk̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "ไม่", "อยาก", "เห็น", "หน้า", "คุณ", "อีก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10647636" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "เห็น", "ref": "th-0211" }
+      - { "word": "หน้า", "ref": "th-0436" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "อีก", "ref": "th-0221" }
+  - id: "th-9304"
+    target: "นักเรียนจำนวนมากทำงานนอกเวลา"
+    reading: "nák-riian jam-nuuan mâak tam-ngaan nɔ̂ɔk wee-laa"
+    ipa: "nak̚˦˥.ria̯n˧ tɕam˧.nua̯n˧ maːk̚˥˩ tʰam˧.ŋaːn˧ nɔːk̚˥˩ weː˧.laː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นักเรียน", "จำนวน", "มาก", "ทำงาน", "นอก", "เวลา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671153" }
+    bases:
+      - { "word": "นักเรียน", "ref": "th-0067" }
+      - { "word": "จำนวน", "ref": "th-0132" }
+      - { "word": "มาก", "ref": "th-0213" }
+      - { "word": "ทำงาน", "ref": "th-0512" }
+      - { "word": "นอก", "ref": "th-0430" }
+      - { "word": "เวลา", "ref": "th-0385" }
+  - id: "th-9305"
+    target: "เราพบกันที่นี่"
+    reading: "rao póp-gan tîi-nîi"
+    ipa: "raw˧ pʰop̚˦˥.kan˧ tʰiː˥˩.niː˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เรา", "พบกัน", "ที่นี่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10531610" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "พบกัน", "base": "พบกัน", "reading": "póp-gan" }
+      - { "word": "ที่นี่", "ref": "th-0443" }
+  - id: "th-9306"
+    target: "อย่าเข้าไปข้างใน"
+    reading: "yàa kâo-bpai kâang-nai"
+    ipa: "jaː˨˩ kʰaw˥˩.paj˧ kʰaːŋ˥˩.naj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["อย่า", "เข้าไป", "ข้างใน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669105" }
+    bases:
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "เข้าไป", "ref": "th-5464" }
+      - { "word": "ข้างใน", "ref": "th-0432" }
+  - id: "th-9307"
+    target: "ฉันกินข้าวที่นี่"
+    reading: "chǎn gin-kâao tîi-nîi"
+    ipa: "tɕʰan˩˩˦ kin˧.kʰaːw˥˩ tʰiː˥˩.niː˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "กินข้าว", "ที่นี่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669119" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "กินข้าว", "base": "กินข้าว", "reading": "gin-kâao" }
+      - { "word": "ที่นี่", "ref": "th-0443" }

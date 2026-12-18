@@ -1,0 +1,97 @@
+schema: 1
+id: "th-calendar-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9156"
+    target: "คุณไม่ควรกลัวอนาคต"
+    reading: "khun mâi kuuan gluua à-naa-kót"
+    ipa: "kʰun˧ maj˥˩ kʰua̯n˧ klua̯˧ ʔa˨˩.naː˧.kʰot̚˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ไม่", "ควร", "กลัว", "อนาคต"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8679100" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ควร", "ref": "th-0510" }
+      - { "word": "กลัว", "ref": "th-0332" }
+      - { "word": "อนาคต", "ref": "th-5056" }
+  - id: "th-9157"
+    target: "ฉันมาถึงเมื่อวานนี้"
+    reading: "chǎn maa-tʉ̌ng mʉ̂ʉa-waan-níi"
+    ipa: "tɕʰan˩˩˦ maː˧.tʰɯŋ˩˩˦ mɯa̯˥˩.waːn˧.niː˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "มาถึง", "เมื่อวานนี้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8817568" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มาถึง", "ref": "th-0464" }
+      - { "word": "เมื่อวานนี้", "ref": "th-5055" }
+  - id: "th-9158"
+    target: "ผมมีลูกชายอายุสามขวบ"
+    reading: "pǒm mii lûuk-chaai aa-yú sǎam kùuap"
+    ipa: "pʰom˩˩˦ miː˧ luːk̚˥˩.tɕʰaːj˧ ʔaː˧.juʔ˦˥ saːm˩˩˦ kʰua̯p̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "มี", "ลูกชาย", "อายุ", "สาม", "ขวบ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10504820" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ลูกชาย", "ref": "th-0090" }
+      - { "word": "อายุ", "ref": "th-0136" }
+      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "ขวบ", "ref": "th-5053" }
+  - id: "th-9159"
+    target: "วันนี้เป็นวันที่อากาศร้อน"
+    reading: "wan-níi bpen wan-tîi aa-gàat rɔ́ɔn"
+    ipa: "wan˧.niː˦˥ pen˧ wan˧.tʰiː˥˩ ʔaː˧.kaːt̚˨˩ rɔːn˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["วันนี้", "เป็น", "วันที่", "อากาศ", "ร้อน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11127490" }
+    bases:
+      - { "word": "วันนี้", "ref": "th-0401" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "วันที่", "ref": "th-5054" }
+      - { "word": "อากาศ", "ref": "th-5637" }
+      - { "word": "ร้อน", "ref": "th-0306" }
+  - id: "th-9160"
+    target: "ฉันทำงานทั้งวันเมื่อวานนี้"
+    reading: "chǎn tam-ngaan táng-wan mʉ̂ʉa-waan-níi"
+    ipa: "tɕʰan˩˩˦ tʰam˧.ŋaːn˧ tʰaŋ˦˥.wan˧ mɯa̯˥˩.waːn˧.niː˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ทำงาน", "ทั้งวัน", "เมื่อวานนี้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720196" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ทำงาน", "ref": "th-0512" }
+      - { "word": "ทั้งวัน", "base": "ทั้งวัน", "reading": "táng-wan" }
+      - { "word": "เมื่อวานนี้", "ref": "th-5055" }
+  - id: "th-9161"
+    target: "ทอมมักจะว่างในตอนบ่าย"
+    reading: "tɔm mák-jà wâang nai dtɔɔn-bàai"
+    ipa: "tʰɔm˧ mak̚˦˥.tɕaʔ˨˩ waːŋ˥˩ naj˧ tɔːn˧.baːj˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "มักจะ", "ว่าง", "ใน", "ตอนบ่าย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10365953" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "มักจะ", "base": "มักจะ", "reading": "mák-jà" }
+      - { "word": "ว่าง", "ref": "th-0338" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "ตอนบ่าย", "ref": "th-5060" }

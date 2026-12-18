@@ -1,0 +1,51 @@
+schema: 1
+id: "th-directions-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9189"
+    target: "ผมเลี้ยวผิด"
+    reading: "pǒm líao pìt"
+    ipa: "pʰom˩˩˦ lia̯w˦˥ pʰit̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "เลี้ยว", "ผิด"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10554240" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "เลี้ยว", "ref": "th-0683" }
+      - { "word": "ผิด", "ref": "th-0340" }
+  - id: "th-9190"
+    target: "คุณมีแผนที่ไหมครับ"
+    reading: "khun mii pɛ̌ɛn-tîi mǎi kráp"
+    ipa: "kʰun˧ miː˧ pʰɛːn˩˩˦.tʰiː˥˩ maj˩˩˦ kʰrap̚˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "มี", "แผนที่", "ไหม", "ครับ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/9671138" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "แผนที่", "ref": "th-0691" }
+      - { "word": "ไหม", "ref": "th-0039" }
+      - { "word": "ครับ", "ref": "th-0246" }
+  - id: "th-9191"
+    target: "ดูเหมือนเป็นแผนที่ดี"
+    reading: "duu-mʉ̌ʉan bpen pɛ̌ɛn-tîi dii"
+    ipa: "duː˧.mɯa̯n˩˩˦ pen˧ pʰɛːn˩˩˦.tʰiː˥˩ diː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ดูเหมือน", "เป็น", "แผนที่", "ดี"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10662313" }
+    bases:
+      - { "word": "ดูเหมือน", "base": "ดูเหมือน", "reading": "duu-mʉ̌ʉan" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "แผนที่", "ref": "th-0691" }
+      - { "word": "ดี", "base": "ดี", "reading": "dii" }
