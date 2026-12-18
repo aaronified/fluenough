@@ -1,0 +1,153 @@
+schema: 1
+id: "th-time-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "time"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9450"
+    target: "ฉันมีเวลา"
+    reading: "chǎn mii wee-laa"
+    ipa: "tɕʰan˩˩˦ miː˧ weː˧.laː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "มี", "เวลา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/4558382" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "เวลา", "ref": "th-0385" }
+  - id: "th-9451"
+    target: "ตอนเย็นนี้ผมว่าง"
+    reading: "dtɔɔn-yen níi pǒm wâang"
+    ipa: "tɔːn˧.jen˧ niː˦˥ pʰom˩˩˦ waːŋ˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ตอนเย็น", "นี้", "ผม", "ว่าง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1123458" }
+    bases:
+      - { "word": "ตอนเย็น", "ref": "th-0422" }
+      - { "word": "นี้", "ref": "th-0056" }
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ว่าง", "ref": "th-0338" }
+  - id: "th-9452"
+    target: "ตอนนี้เวลากี่โมง?"
+    reading: "dtɔɔn-níi wee-laa gìi-moong"
+    ipa: "tɔːn˧.niː˦˥ weː˧.laː˧ kiː˨˩.moːŋ˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ตอนนี้", "เวลา", "กี่โมง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878454" }
+    bases:
+      - { "word": "ตอนนี้", "ref": "th-0404" }
+      - { "word": "เวลา", "ref": "th-0385" }
+      - { "word": "กี่โมง", "base": "กี่โมง", "reading": "gìi-moong" }
+  - id: "th-9453"
+    target: "ให้เวลาเราสามนาที"
+    reading: "hâi wee-laa rao sǎam naa-tii"
+    ipa: "haj˥˩ weː˧.laː˧ raw˧ saːm˩˩˦ naː˧.tʰiː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ให้", "เวลา", "เรา", "สาม", "นาที"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10469440" }
+    bases:
+      - { "word": "ให้", "base": "ให้", "reading": "hâi" }
+      - { "word": "เวลา", "ref": "th-0385" }
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "นาที", "ref": "th-0396" }
+  - id: "th-9454"
+    target: "เมื่อวานอากาศดีมาก"
+    reading: "mʉ̂ʉa-waan aa-gàat dii mâak"
+    ipa: "mɯa̯˥˩.waːn˧ ʔaː˧.kaːt̚˨˩ diː˧ maːk̚˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เมื่อวาน", "อากาศ", "ดี", "มาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/1794225" }
+    bases:
+      - { "word": "เมื่อวาน", "ref": "th-0403" }
+      - { "word": "อากาศ", "ref": "th-5637" }
+      - { "word": "ดี", "base": "ดี", "reading": "dii" }
+      - { "word": "มาก", "ref": "th-0213" }
+  - id: "th-9455"
+    target: "ให้เวลาฉันสามเดือน"
+    reading: "hâi wee-laa chǎn sǎam dʉʉan"
+    ipa: "haj˥˩ weː˧.laː˧ tɕʰan˩˩˦ saːm˩˩˦ dɯa̯n˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ให้", "เวลา", "ฉัน", "สาม", "เดือน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728783" }
+    bases:
+      - { "word": "ให้", "base": "ให้", "reading": "hâi" }
+      - { "word": "เวลา", "ref": "th-0385" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "สาม", "ref": "th-0109" }
+      - { "word": "เดือน", "ref": "th-0400" }
+  - id: "th-9456"
+    target: "มันยังไม่สายเกินไป"
+    reading: "man yang mâi sǎai gəən-bpai"
+    ipa: "man˧ jaŋ˧ maj˥˩ saːj˩˩˦ kɤːn˧.paj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มัน", "ยัง", "ไม่", "สาย", "เกินไป"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10662293" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "ยัง", "base": "ยัง", "reading": "yang" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "สาย", "ref": "th-0389" }
+      - { "word": "เกินไป", "ref": "th-0215" }
+  - id: "th-9457"
+    target: "ฉันจะอยู่บ้านวันนี้"
+    reading: "chǎn jà yùu bâan wan-níi"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ juː˨˩ baːn˥˩ wan˧.niː˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "จะ", "อยู่", "บ้าน", "วันนี้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8670341" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "อยู่", "base": "อยู่", "reading": "yùu" }
+      - { "word": "บ้าน", "ref": "th-0150" }
+      - { "word": "วันนี้", "ref": "th-0401" }
+  - id: "th-9458"
+    target: "ฉันดื่มกาแฟในตอนเช้า"
+    reading: "chǎn dʉ̀ʉm gaa-fɛɛ nai dtɔɔn-cháao"
+    ipa: "tɕʰan˩˩˦ dɯːm˨˩ kaː˧.fɛː˧ naj˧ tɔːn˧.tɕʰaːw˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ดื่ม", "กาแฟ", "ใน", "ตอนเช้า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671227" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ดื่ม", "ref": "th-0166" }
+      - { "word": "กาแฟ", "ref": "th-0571" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "ตอนเช้า", "ref": "th-0421" }
+  - id: "th-9459"
+    target: "เมื่อวานฉันมีความสุข"
+    reading: "mʉ̂ʉa-waan chǎn mii kwaam-sùk"
+    ipa: "mɯa̯˥˩.waːn˧ tɕʰan˩˩˦ miː˧ kʰwaːm˧.suk̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เมื่อวาน", "ฉัน", "มี", "ความสุข"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692108" }
+    bases:
+      - { "word": "เมื่อวาน", "ref": "th-0403" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ความสุข", "ref": "th-5910" }

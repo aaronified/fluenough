@@ -1,0 +1,149 @@
+schema: 1
+id: "th-home-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "home"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9281"
+    target: "นอนลงบนโซฟา"
+    reading: "nɔɔn long bon soo-faa"
+    ipa: "nɔːn˧ loŋ˧ bon˧ soː˧.faː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นอน", "ลง", "บน", "โซฟา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/4284514" }
+    bases:
+      - { "word": "นอน", "ref": "th-0167" }
+      - { "word": "ลง", "base": "ลง", "reading": "long" }
+      - { "word": "บน", "ref": "th-0427" }
+      - { "word": "โซฟา", "ref": "th-0874" }
+  - id: "th-9282"
+    target: "พัดลมไม่ทำงาน"
+    reading: "pát-lom mâi tam-ngaan"
+    ipa: "pʰat̚˦˥.lom˧ maj˥˩ tʰam˧.ŋaːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["พัดลม", "ไม่", "ทำงาน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720237" }
+    bases:
+      - { "word": "พัดลม", "ref": "th-0878" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ทำงาน", "ref": "th-0512" }
+  - id: "th-9283"
+    target: "บนโต๊ะคือโคมไฟ"
+    reading: "bon dtó kʉʉ koom-fai"
+    ipa: "bon˧ toʔ˦˥ kʰɯː˧ kʰoːm˧.faj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["บน", "โต๊ะ", "คือ", "โคมไฟ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/6633698" }
+    bases:
+      - { "word": "บน", "ref": "th-0427" }
+      - { "word": "โต๊ะ", "ref": "th-0810" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "โคมไฟ", "ref": "th-0893" }
+  - id: "th-9284"
+    target: "พวกเขาเปิดประตู"
+    reading: "pûuak-kǎo bpə̀ət bprà-dtuu"
+    ipa: "pʰua̯k̚˥˩.kʰaw˩˩˦ pɤːt̚˨˩ pra˨˩.tuː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["พวกเขา", "เปิด", "ประตู"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2928699" }
+    bases:
+      - { "word": "พวกเขา", "ref": "th-0050" }
+      - { "word": "เปิด", "ref": "th-0191" }
+      - { "word": "ประตู", "ref": "th-0867" }
+  - id: "th-9285"
+    target: "เด็กป่วยนั่งบนเตียง"
+    reading: "dèk bpùai nâng bon dtiiang"
+    ipa: "dek̚˨˩ pua̯j˨˩ naŋ˥˩ bon˧ tia̯ŋ˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เด็ก", "ป่วย", "นั่ง", "บน", "เตียง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10468537" }
+    bases:
+      - { "word": "เด็ก", "ref": "th-0063" }
+      - { "word": "ป่วย", "ref": "th-0328" }
+      - { "word": "นั่ง", "ref": "th-0171" }
+      - { "word": "บน", "ref": "th-0427" }
+      - { "word": "เตียง", "ref": "th-0872" }
+  - id: "th-9286"
+    target: "ทอมเปิดหน้าต่าง"
+    reading: "tɔm bpə̀ət nâa-dtàang"
+    ipa: "tʰɔm˧ pɤːt̚˨˩ naː˥˩.taːŋ˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "เปิด", "หน้าต่าง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720340" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "เปิด", "ref": "th-0191" }
+      - { "word": "หน้าต่าง", "ref": "th-0868" }
+  - id: "th-9287"
+    target: "อย่าพูดในห้องเรียน"
+    reading: "yàa pûut nai hɔ̂ng-riian"
+    ipa: "jaː˨˩ pʰuːt̚˥˩ naj˧ hɔŋ˥˩.ria̯n˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["อย่า", "พูด", "ใน", "ห้องเรียน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675887" }
+    bases:
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "ห้องเรียน", "ref": "th-0890" }
+  - id: "th-9288"
+    target: "มันไม่ใช่ห้องเรียน"
+    reading: "man mâi-châi hɔ̂ng-riian"
+    ipa: "man˧ maj˥˩.tɕʰaj˥˩ hɔŋ˥˩.ria̯n˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มัน", "ไม่ใช่", "ห้องเรียน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719783" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "ไม่ใช่", "base": "ไม่ใช่", "reading": "mâi-châi" }
+      - { "word": "ห้องเรียน", "ref": "th-0890" }
+  - id: "th-9289"
+    target: "มีคนกำลังเคาะประตู"
+    reading: "mii kon gam-lang kɔ́ bprà-dtuu"
+    ipa: "miː˧ kʰon˧ kam˧.laŋ˧ kʰɔʔ˦˥ pra˨˩.tuː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มี", "คน", "กำลัง", "เคาะ", "ประตู"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8817730" }
+    bases:
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "กำลัง", "ref": "th-0224" }
+      - { "word": "เคาะ", "base": "เคาะ", "reading": "kɔ́" }
+      - { "word": "ประตู", "ref": "th-0867" }
+  - id: "th-9290"
+    target: "ห้องมีหน้าต่างสองบาน"
+    reading: "hɔ̂ng mii nâa-dtàang sɔ̌ɔng baan"
+    ipa: "hɔŋ˥˩ miː˧ naː˥˩.taːŋ˨˩ sɔːŋ˩˩˦ baːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ห้อง", "มี", "หน้าต่าง", "สอง", "บาน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2928673" }
+    bases:
+      - { "word": "ห้อง", "ref": "th-0289" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "หน้าต่าง", "ref": "th-0868" }
+      - { "word": "สอง", "ref": "th-0108" }
+      - { "word": "บาน", "base": "บาน", "reading": "baan" }

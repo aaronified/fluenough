@@ -1,0 +1,145 @@
+schema: 1
+id: "th-about-me-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "about-me"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9100"
+    target: "ฉันชอบมัน"
+    reading: "chǎn chɔ̂ɔp man"
+    ipa: "tɕʰan˩˩˦ tɕʰɔːp̚˥˩ man˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ชอบ", "มัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669200" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "มัน", "ref": "th-0048" }
+  - id: "th-9101"
+    target: "คุณชื่ออะไร"
+    reading: "khun chʉ̂ʉ à-rai"
+    ipa: "kʰun˧ tɕʰɯː˥˩ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ชื่อ", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/6633670" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ชื่อ", "ref": "th-0135" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-9102"
+    target: "ฉันจะสบายดี"
+    reading: "chǎn jà sà-baai-dii"
+    ipa: "tɕʰan˩˩˦ tɕaʔ˨˩ sa˨˩.baːj˧.diː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "จะ", "สบายดี"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7879104" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "สบายดี", "ref": "th-0162" }
+  - id: "th-9103"
+    target: "คุณชื่ออะไร?"
+    reading: "khun chʉ̂ʉ à-rai"
+    ipa: "kʰun˧ tɕʰɯː˥˩ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ชื่อ", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878401" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ชื่อ", "ref": "th-0135" }
+      - { "word": "อะไร", "ref": "th-0031" }
+  - id: "th-9104"
+    target: "ฉันไม่ชอบเธอ"
+    reading: "chǎn mâi chɔ̂ɔp təə"
+    ipa: "tɕʰan˩˩˦ maj˥˩ tɕʰɔːp̚˥˩ tʰɤː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ไม่", "ชอบ", "เธอ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8681576" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "เธอ", "ref": "th-0046" }
+  - id: "th-9105"
+    target: "คุณชอบมันไหม?"
+    reading: "khun chɔ̂ɔp man mǎi"
+    ipa: "kʰun˧ tɕʰɔːp̚˥˩ man˧ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ชอบ", "มัน", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8850953" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9106"
+    target: "คุณชอบเธอไหม?"
+    reading: "khun chɔ̂ɔp təə mǎi"
+    ipa: "kʰun˧ tɕʰɔːp̚˥˩ tʰɤː˧ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ชอบ", "เธอ", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8850957" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9107"
+    target: "ผมเป็นคนอังกฤษ"
+    reading: "pǒm bpen kon ang-grìt"
+    ipa: "pʰom˩˩˦ pen˧ kʰon˧ ʔaŋ˧.krit̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "เป็น", "คน", "อังกฤษ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/4566009" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "อังกฤษ", "ref": "th-0147" }
+  - id: "th-9108"
+    target: "ฉันรักประเทศไทย"
+    reading: "chǎn rák bprà-têet tai"
+    ipa: "tɕʰan˩˩˦ rak̚˦˥ pra˨˩.tʰeːt̚˥˩ tʰaj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "รัก", "ประเทศ", "ไทย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7784232" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "รัก", "ref": "th-0187" }
+      - { "word": "ประเทศ", "ref": "th-0148" }
+      - { "word": "ไทย", "ref": "th-0146" }
+  - id: "th-9109"
+    target: "ใครเรียกพวกเขา?"
+    reading: "krai rîiak pûuak-kǎo"
+    ipa: "kʰraj˧ ria̯k̚˥˩ pʰua̯k̚˥˩.kʰaw˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ใคร", "เรียก", "พวกเขา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743341" }
+    bases:
+      - { "word": "ใคร", "ref": "th-0032" }
+      - { "word": "เรียก", "ref": "th-0161" }
+      - { "word": "พวกเขา", "ref": "th-0050" }

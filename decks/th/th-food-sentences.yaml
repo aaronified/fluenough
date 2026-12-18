@@ -1,0 +1,141 @@
+schema: 1
+id: "th-food-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "food"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9238"
+    target: "ฉันชอบชา"
+    reading: "chǎn chɔ̂ɔp chaa"
+    ipa: "tɕʰan˩˩˦ tɕʰɔːp̚˥˩ tɕʰaː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ชอบ", "ชา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878721" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "ชา", "ref": "th-0570" }
+  - id: "th-9239"
+    target: "ฉันดื่มนม"
+    reading: "chǎn dʉ̀ʉm nom"
+    ipa: "tɕʰan˩˩˦ dɯːm˨˩ nom˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ดื่ม", "นม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675810" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ดื่ม", "ref": "th-0166" }
+      - { "word": "นม", "ref": "th-0572" }
+  - id: "th-9240"
+    target: "เธอซื้อไก่"
+    reading: "təə sʉ́ʉ gài"
+    ipa: "tʰɤː˧ sɯː˦˥ kaj˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เธอ", "ซื้อ", "ไก่"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8703199" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "ซื้อ", "ref": "th-0178" }
+      - { "word": "ไก่", "ref": "th-0580" }
+  - id: "th-9241"
+    target: "ฉันไม่ชอบชา"
+    reading: "chǎn mâi chɔ̂ɔp chaa"
+    ipa: "tɕʰan˩˩˦ maj˥˩ tɕʰɔːp̚˥˩ tɕʰaː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ไม่", "ชอบ", "ชา"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675696" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "ชา", "ref": "th-0570" }
+  - id: "th-9242"
+    target: "ฉันชอบผลไม้"
+    reading: "chǎn chɔ̂ɔp pǒn-lá-máai"
+    ipa: "tɕʰan˩˩˦ tɕʰɔːp̚˥˩ pʰon˩˩˦.la˦˥.maːj˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ชอบ", "ผลไม้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8681611" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "ผลไม้", "ref": "th-0585" }
+  - id: "th-9243"
+    target: "ฉันชอบแตงโม"
+    reading: "chǎn chɔ̂ɔp dtɛɛng-moo"
+    ipa: "tɕʰan˩˩˦ tɕʰɔːp̚˥˩ tɛːŋ˧.moː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ชอบ", "แตงโม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692072" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "แตงโม", "ref": "th-0590" }
+  - id: "th-9244"
+    target: "นี่คืออาหาร"
+    reading: "nîi kʉʉ aa-hǎan"
+    ipa: "niː˥˩ kʰɯː˧ ʔaː˧.haːn˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นี่", "คือ", "อาหาร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692079" }
+    bases:
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "อาหาร", "ref": "th-0629" }
+  - id: "th-9245"
+    target: "มันคืออาหาร"
+    reading: "man kʉʉ aa-hǎan"
+    ipa: "man˧ kʰɯː˧ ʔaː˧.haːn˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มัน", "คือ", "อาหาร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720168" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "คือ", "ref": "th-5457" }
+      - { "word": "อาหาร", "ref": "th-0629" }
+  - id: "th-9246"
+    target: "ฉันเป็นกล้วย"
+    reading: "chǎn bpen glûai"
+    ipa: "tɕʰan˩˩˦ pen˧ klua̯j˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "เป็น", "กล้วย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/3682688" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "กล้วย", "ref": "th-0587" }
+  - id: "th-9247"
+    target: "ฉันชอบเบียร์"
+    reading: "chǎn chɔ̂ɔp biia"
+    ipa: "tɕʰan˩˩˦ tɕʰɔːp̚˥˩ bia̯˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ชอบ", "เบียร์"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8671165" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ชอบ", "ref": "th-0142" }
+      - { "word": "เบียร์", "ref": "th-0573" }

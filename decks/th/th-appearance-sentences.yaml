@@ -1,0 +1,51 @@
+schema: 1
+id: "th-appearance-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "appearance"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9147"
+    target: "ทอมไม่ยิ้ม"
+    reading: "tɔm mâi yím"
+    ipa: "tʰɔm˧ maj˥˩ jim˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "ไม่", "ยิ้ม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720177" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ยิ้ม", "ref": "th-5416" }
+  - id: "th-9148"
+    target: "อเมริกานั้นสวยงาม"
+    reading: "à-mee-rí-gaa nán sǔai-ngaam"
+    ipa: "ʔa˨˩.meː˧.ri˦˥.kaː˧ nan˦˥ sua̯j˩˩˦.ŋaːm˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["อเมริกา", "นั้น", "สวยงาม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8722740" }
+    bases:
+      - { "word": "อเมริกา", "base": "อเมริกา", "reading": "à-mee-rí-gaa" }
+      - { "word": "นั้น", "ref": "th-0057" }
+      - { "word": "สวยงาม", "ref": "th-5418" }
+  - id: "th-9149"
+    target: "ทอมเป็นชายร่างสูง"
+    reading: "tɔm bpen chaai râang sǔung"
+    ipa: "tʰɔm˧ pen˧ tɕʰaːj˧ raːŋ˥˩ suːŋ˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "เป็น", "ชาย", "ร่าง", "สูง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743278" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ชาย", "ref": "th-0153" }
+      - { "word": "ร่าง", "ref": "th-5424" }
+      - { "word": "สูง", "ref": "th-0303" }

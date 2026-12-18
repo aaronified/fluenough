@@ -1,0 +1,124 @@
+schema: 1
+id: "th-groceries-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "groceries"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9258"
+    target: "เหรียญเป็นเงิน"
+    reading: "rǐian bpen ngən"
+    ipa: "ria̯n˩˩˦ pen˧ ŋɤn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เหรียญ", "เป็น", "เงิน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2905397" }
+    bases:
+      - { "word": "เหรียญ", "ref": "th-0658" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "เงิน", "ref": "th-0657" }
+  - id: "th-9259"
+    target: "ร้านค้าเปิดกี่โมง?"
+    reading: "ráan-káa bpə̀ət gìi-moong"
+    ipa: "raːn˦˥.kʰaː˦˥ pɤːt̚˨˩ kiː˨˩.moːŋ˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ร้านค้า", "เปิด", "กี่โมง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8850965" }
+    bases:
+      - { "word": "ร้านค้า", "ref": "th-0653" }
+      - { "word": "เปิด", "ref": "th-0191" }
+      - { "word": "กี่โมง", "base": "กี่โมง", "reading": "gìi-moong" }
+  - id: "th-9260"
+    target: "ทำไมผมต้องให้เงินคุณ"
+    reading: "tam-mai pǒm dtɔ̂ng hâi ngən khun"
+    ipa: "tʰam˧.maj˧ pʰom˩˩˦ tɔŋ˥˩ haj˥˩ ŋɤn˧ kʰun˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทำไม", "ผม", "ต้อง", "ให้", "เงิน", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10577338" }
+    bases:
+      - { "word": "ทำไม", "ref": "th-0035" }
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "ให้", "base": "ให้", "reading": "hâi" }
+      - { "word": "เงิน", "ref": "th-0657" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-9261"
+    target: "เงินนี่สำหรับใคร"
+    reading: "ngən nîi sǎm-ràp krai"
+    ipa: "ŋɤn˧ niː˥˩ sam˩˩˦.rap̚˨˩ kʰraj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เงิน", "นี่", "สำหรับ", "ใคร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10300910" }
+    bases:
+      - { "word": "เงิน", "ref": "th-0657" }
+      - { "word": "นี่", "ref": "th-0053" }
+      - { "word": "สำหรับ", "base": "สำหรับ", "reading": "sǎm-ràp" }
+      - { "word": "ใคร", "ref": "th-0032" }
+  - id: "th-9262"
+    target: "ผมต้องขอยืมเงินคุณ"
+    reading: "pǒm dtɔ̂ng kɔ̌ɔ-yʉʉm ngən khun"
+    ipa: "pʰom˩˩˦ tɔŋ˥˩ kʰɔː˩˩˦.jɯːm˧ ŋɤn˧ kʰun˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "ต้อง", "ขอยืม", "เงิน", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10579025" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "ขอยืม", "base": "ขอยืม", "reading": "kɔ̌ɔ-yʉʉm" }
+      - { "word": "เงิน", "ref": "th-0657" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-9263"
+    target: "มันเป็นสินค้านำเข้า"
+    reading: "man bpen sǐn-káa nam-kâo"
+    ipa: "man˧ pen˧ sin˩˩˦.kʰaː˦˥ nam˧.kʰaw˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มัน", "เป็น", "สินค้า", "นำเข้า"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10469132" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "สินค้า", "ref": "th-0664" }
+      - { "word": "นำเข้า", "base": "นำเข้า", "reading": "nam-kâo" }
+  - id: "th-9264"
+    target: "ทอมใส่เหรียญลงในกล่อง"
+    reading: "tɔm sài rǐian long nai glɔ̀ng"
+    ipa: "tʰɔm˧ saj˨˩ ria̯n˩˩˦ loŋ˧ naj˧ klɔŋ˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "ใส่", "เหรียญ", "ลง", "ใน", "กล่อง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10300680" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "ใส่", "ref": "th-0500" }
+      - { "word": "เหรียญ", "ref": "th-0658" }
+      - { "word": "ลง", "base": "ลง", "reading": "long" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "กล่อง", "ref": "th-0270" }
+  - id: "th-9265"
+    target: "เงินบันดาลทุกสิ่ง"
+    reading: "ngən ban-daan túk-sìng"
+    ipa: "ŋɤn˧ ban˧.daːn˧ tʰuk̚˦˥.siŋ˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เงิน", "บันดาล", "ทุกสิ่ง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878675" }
+    bases:
+      - { "word": "เงิน", "ref": "th-0657" }
+      - { "word": "บันดาล", "base": "บันดาล", "reading": "ban-daan" }
+      - { "word": "ทุกสิ่ง", "base": "ทุกสิ่ง", "reading": "túk-sìng" }

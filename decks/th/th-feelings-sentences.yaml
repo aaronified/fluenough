@@ -1,0 +1,140 @@
+schema: 1
+id: "th-feelings-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "feelings"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9228"
+    target: "ลมสงบลง"
+    reading: "lom sà-ngòp long"
+    ipa: "lom˧ sa˨˩.ŋop̚˨˩ loŋ˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ลม", "สงบ", "ลง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8681558" }
+    bases:
+      - { "word": "ลม", "ref": "th-0843" }
+      - { "word": "สงบ", "ref": "th-5926" }
+      - { "word": "ลง", "base": "ลง", "reading": "long" }
+  - id: "th-9229"
+    target: "คุณดูยุ่ง"
+    reading: "khun duu yûng"
+    ipa: "kʰun˧ duː˧ juŋ˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ดู", "ยุ่ง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8728796" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ดู", "ref": "th-0177" }
+      - { "word": "ยุ่ง", "ref": "th-5921" }
+  - id: "th-9230"
+    target: "เธอยุ่งมาก"
+    reading: "təə yûng mâak"
+    ipa: "tʰɤː˧ juŋ˥˩ maːk̚˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เธอ", "ยุ่ง", "มาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8717407" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "ยุ่ง", "ref": "th-5921" }
+      - { "word": "มาก", "ref": "th-0213" }
+  - id: "th-9231"
+    target: "ฉันรู้สึกดี"
+    reading: "chǎn rúu-sʉ̀k dii"
+    ipa: "tɕʰan˩˩˦ ruː˦˥.sɯk̚˨˩ diː˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "รู้สึก", "ดี"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8743317" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "รู้สึก", "ref": "th-5908" }
+      - { "word": "ดี", "base": "ดี", "reading": "dii" }
+  - id: "th-9232"
+    target: "ฉันคิดถึงคุณ"
+    reading: "chǎn kít-tʉ̌ng khun"
+    ipa: "tɕʰan˩˩˦ kʰit̚˦˥.tʰɯŋ˩˩˦ kʰun˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "คิดถึง", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/4287160" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "คิดถึง", "ref": "th-5936" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-9233"
+    target: "ไม่ต้องกังวล"
+    reading: "mâi dtɔ̂ng gang-won"
+    ipa: "maj˥˩ tɔŋ˥˩ kaŋ˧.won˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ไม่", "ต้อง", "กังวล"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878434" }
+    bases:
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "กังวล", "ref": "th-5913" }
+  - id: "th-9234"
+    target: "ฉันคิดถึงมัน"
+    reading: "chǎn kít-tʉ̌ng man"
+    ipa: "tɕʰan˩˩˦ kʰit̚˦˥.tʰɯŋ˩˩˦ man˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "คิดถึง", "มัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669204" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "คิดถึง", "ref": "th-5936" }
+      - { "word": "มัน", "ref": "th-0048" }
+  - id: "th-9235"
+    target: "เธอมีความสุข"
+    reading: "təə mii kwaam-sùk"
+    ipa: "tʰɤː˧ miː˧ kʰwaːm˧.suk̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เธอ", "มี", "ความสุข"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675689" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ความสุข", "ref": "th-5910" }
+  - id: "th-9236"
+    target: "ฉันมีความสุข"
+    reading: "chǎn mii kwaam-sùk"
+    ipa: "tɕʰan˩˩˦ miː˧ kʰwaːm˧.suk̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "มี", "ความสุข"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692160" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ความสุข", "ref": "th-5910" }
+  - id: "th-9237"
+    target: "ฉันภูมิใจมาก"
+    reading: "chǎn puum-jai mâak"
+    ipa: "tɕʰan˩˩˦ pʰuːm˧.tɕaj˧ maːk̚˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ภูมิใจ", "มาก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8737958" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ภูมิใจ", "ref": "th-5932" }
+      - { "word": "มาก", "ref": "th-0213" }

@@ -1,0 +1,53 @@
+schema: 1
+id: "th-cooking-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "cooking"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9179"
+    target: "คุณต้องทำอาหารไหม"
+    reading: "khun dtɔ̂ng tam-aa-hǎan mǎi"
+    ipa: "kʰun˧ tɔŋ˥˩ tʰam˧.ʔaː˧.haːn˩˩˦ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ต้อง", "ทำอาหาร", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10680267" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "ทำอาหาร", "ref": "th-5226" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9180"
+    target: "ฉันไม่ต้องการน้ำตาล"
+    reading: "chǎn mâi dtɔ̂ng-gaan nám-dtaan"
+    ipa: "tɕʰan˩˩˦ maj˥˩ tɔŋ˥˩.kaːn˧ nam˦˥.taːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ไม่", "ต้องการ", "น้ำตาล"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8722737" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "น้ำตาล", "ref": "th-5223" }
+  - id: "th-9181"
+    target: "ทอมใช้น้ำผึ้งแทนน้ำตาล"
+    reading: "tɔm chái nám-pʉ̂ng tɛɛn nám-dtaan"
+    ipa: "tʰɔm˧ tɕʰaj˦˥ nam˦˥.pʰɯŋ˥˩ tʰɛːn˧ nam˦˥.taːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "ใช้", "น้ำผึ้ง", "แทน", "น้ำตาล"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10335954" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "ใช้", "ref": "th-0183" }
+      - { "word": "น้ำผึ้ง", "ref": "th-5221" }
+      - { "word": "แทน", "base": "แทน", "reading": "tɛɛn" }
+      - { "word": "น้ำตาล", "ref": "th-5223" }

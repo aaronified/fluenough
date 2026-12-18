@@ -1,0 +1,52 @@
+schema: 1
+id: "th-help-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "help"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9266"
+    target: "ผมคิดว่าเราต้องการความช่วยเหลือ"
+    reading: "pǒm kít-wâa rao dtɔ̂ng-gaan kwaam-chûai-lʉ̌ʉa"
+    ipa: "pʰom˩˩˦ kʰit̚˦˥.waː˥˩ raw˧ tɔŋ˥˩.kaːn˧ kʰwaːm˧.tɕʰua̯j˥˩.lɯa̯˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "คิดว่า", "เรา", "ต้องการ", "ความช่วยเหลือ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10078055" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "คิดว่า", "ref": "th-6027" }
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "ความช่วยเหลือ", "ref": "th-5274" }
+  - id: "th-9267"
+    target: "ทอมต้องการความช่วยเหลือ"
+    reading: "tɔm dtɔ̂ng-gaan kwaam-chûai-lʉ̌ʉa"
+    ipa: "tʰɔm˧ tɔŋ˥˩.kaːn˧ kʰwaːm˧.tɕʰua̯j˥˩.lɯa̯˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "ต้องการ", "ความช่วยเหลือ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719731" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "ความช่วยเหลือ", "ref": "th-5274" }
+  - id: "th-9268"
+    target: "ทอมจะต้องการความช่วยเหลือ"
+    reading: "tɔm jà dtɔ̂ng-gaan kwaam-chûai-lʉ̌ʉa"
+    ipa: "tʰɔm˧ tɕaʔ˨˩ tɔŋ˥˩.kaːn˧ kʰwaːm˧.tɕʰua̯j˥˩.lɯa̯˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "จะ", "ต้องการ", "ความช่วยเหลือ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720136" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "ความช่วยเหลือ", "ref": "th-5274" }

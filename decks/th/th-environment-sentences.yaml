@@ -1,0 +1,70 @@
+schema: 1
+id: "th-environment-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "environment"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9204"
+    target: "มันเปลืองเวลาและเงิน"
+    reading: "man bplʉʉang wee-laa láe ngən"
+    ipa: "man˧ plɯa̯ŋ˧ weː˧.laː˧ lɛ˥ ŋɤn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มัน", "เปลือง", "เวลา", "และ", "เงิน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8681596" }
+    bases:
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "เปลือง", "ref": "th-6344" }
+      - { "word": "เวลา", "ref": "th-0385" }
+      - { "word": "และ", "ref": "th-0005" }
+      - { "word": "เงิน", "ref": "th-0657" }
+  - id: "th-9205"
+    target: "ที่ไหนมีควันที่นั่นมีไฟ"
+    reading: "tîi-nǎi mii kwan tîi-nân mii fai"
+    ipa: "tʰiː˥˩.naj˩˩˦ miː˧ kʰwan˧ tʰiː˥˩.nan˥˩ miː˧ faj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ที่ไหน", "มี", "ควัน", "ที่นั่น", "มี", "ไฟ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10487145" }
+    bases:
+      - { "word": "ที่ไหน", "ref": "th-0033" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "ควัน", "ref": "th-6322" }
+      - { "word": "ที่นั่น", "ref": "th-0444" }
+      - { "word": "ไฟ", "ref": "th-0842" }
+  - id: "th-9206"
+    target: "เราจำเป็นต้องปกป้องทอม"
+    reading: "rao jam-bpen dtɔ̂ng bpòk-bpɔ̂ng tɔm"
+    ipa: "raw˧ tɕam˧.pen˧ tɔŋ˥˩ pok̚˨˩.pɔŋ˥˩ tʰɔm˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เรา", "จำเป็น", "ต้อง", "ปกป้อง", "ทอม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714355" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "จำเป็น", "ref": "th-6050" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "ปกป้อง", "ref": "th-6318" }
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+  - id: "th-9207"
+    target: "อย่าประมาทพลังของฉัน"
+    reading: "yàa bprà-màat pá-lang kɔ̌ɔng chǎn"
+    ipa: "jaː˨˩ pra˨˩.maːt̚˨˩ pʰa˦˥.laŋ˧ kʰɔːŋ˩˩˦ tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["อย่า", "ประมาท", "พลัง", "ของ", "ฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8679133" }
+    bases:
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "ประมาท", "base": "ประมาท", "reading": "bprà-màat" }
+      - { "word": "พลัง", "ref": "th-6314" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "ฉัน", "ref": "th-0003" }

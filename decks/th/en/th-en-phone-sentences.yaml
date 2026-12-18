@@ -1,0 +1,32 @@
+schema: 1
+id: "th-en-phone-sentences"
+kind: "layer"
+core: "th-phone-sentences"
+native: { "code": "en", "iso639_3": "eng", "name": "English" }
+name: "Sentences: phone"
+description: "6 real Thai sentences from Tatoeba with their English translations, each using words of the phone unit. Not yet checked by a Thai speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "th-9372":
+    native: "I called you."
+    notes: { "n1": "Sentence from Tatoeba, #8719754; translation #2245636." }
+  "th-9373":
+    native: "Call me tomorrow."
+    notes: { "n1": "Sentence from Tatoeba, #8715672; translation #1493515." }
+  "th-9374":
+    native: "I called in sick."
+    notes: { "n1": "Sentence from Tatoeba, #10531857; translation #5852871." }
+    bases: { "คนไข้": "patient" }
+  "th-9375":
+    native: "Leave a message."
+    notes: { "n1": "Sentence from Tatoeba, #8719750; translation #1844211." }
+    bases: { "ไว้": "to leave: to let remain; to have remaining behind" }
+  "th-9376":
+    native: "I'll call you later."
+    notes: { "n1": "Sentence from Tatoeba, #10101454; translation #71680." }
+    bases: { "ทีหลัง": "later" }
+  "th-9377":
+    native: "This website is very useful."
+    notes: { "n1": "Sentence from Tatoeba, #8692177; translation #440110." }
+    bases: { "ประโยชน์": "purpose; objective" }

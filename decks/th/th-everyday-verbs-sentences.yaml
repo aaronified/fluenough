@@ -1,0 +1,142 @@
+schema: 1
+id: "th-everyday-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "everyday-verbs"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9208"
+    target: "ฉันพูดมัน"
+    reading: "chǎn pûut man"
+    ipa: "tɕʰan˩˩˦ pʰuːt̚˥˩ man˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "พูด", "มัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7879006" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "มัน", "ref": "th-0048" }
+  - id: "th-9209"
+    target: "เราพูดถูก"
+    reading: "rao pûut tùuk"
+    ipa: "raw˧ pʰuːt̚˥˩ tʰuːk̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เรา", "พูด", "ถูก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669127" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "ถูก", "base": "ถูก", "reading": "tùuk" }
+  - id: "th-9210"
+    target: "ใช่ฉันรู้"
+    reading: "châi chǎn rúu"
+    ipa: "tɕʰaj˥˩ tɕʰan˩˩˦ ruː˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ใช่", "ฉัน", "รู้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8679137" }
+    bases:
+      - { "word": "ใช่", "ref": "th-0001" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "รู้", "ref": "th-0184" }
+  - id: "th-9211"
+    target: "ฉันอยากกิน"
+    reading: "chǎn yàak gin"
+    ipa: "tɕʰan˩˩˦ jaːk̚˨˩ kin˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "อยาก", "กิน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8670348" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "กิน", "ref": "th-0165" }
+  - id: "th-9212"
+    target: "ฉันต้องนอน"
+    reading: "chǎn dtɔ̂ng nɔɔn"
+    ipa: "tɕʰan˩˩˦ tɔŋ˥˩ nɔːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ต้อง", "นอน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675851" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "นอน", "ref": "th-0167" }
+  - id: "th-9213"
+    target: "เราอยากรู้"
+    reading: "rao yàak rúu"
+    ipa: "raw˧ jaːk̚˨˩ ruː˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เรา", "อยาก", "รู้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8719793" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "รู้", "ref": "th-0184" }
+  - id: "th-9214"
+    target: "ฉันซื้อมัน"
+    reading: "chǎn sʉ́ʉ man"
+    ipa: "tɕʰan˩˩˦ sɯː˦˥ man˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ซื้อ", "มัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720100" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ซื้อ", "ref": "th-0178" }
+      - { "word": "มัน", "ref": "th-0048" }
+  - id: "th-9215"
+    target: "คุณควรจะนอน"
+    reading: "khun kuuan jà nɔɔn"
+    ipa: "kʰun˧ kʰua̯n˧ tɕaʔ˨˩ nɔːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ควร", "จะ", "นอน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/4284484" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ควร", "ref": "th-0510" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "นอน", "ref": "th-0167" }
+  - id: "th-9216"
+    target: "เธอควรจะนอน"
+    reading: "təə kuuan jà nɔɔn"
+    ipa: "tʰɤː˧ kʰua̯n˧ tɕaʔ˨˩ nɔːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เธอ", "ควร", "จะ", "นอน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/4287156" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "ควร", "ref": "th-0510" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "นอน", "ref": "th-0167" }
+  - id: "th-9217"
+    target: "คุณพูดอะไร?"
+    reading: "khun pûut à-rai"
+    ipa: "kʰun˧ pʰuːt̚˥˩ ʔa˨˩.raj˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "พูด", "อะไร"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878425" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "พูด", "ref": "th-0175" }
+      - { "word": "อะไร", "ref": "th-0031" }

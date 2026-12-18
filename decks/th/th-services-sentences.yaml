@@ -1,0 +1,84 @@
+schema: 1
+id: "th-services-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "services"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9429"
+    target: "เราต้องจ้างคนกี่คน"
+    reading: "rao dtɔ̂ng jâang kon gìi kon"
+    ipa: "raw˧ tɔŋ˥˩ tɕaːŋ˥˩ kʰon˧ kiː˨˩ kʰon˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เรา", "ต้อง", "จ้าง", "คน", "กี่", "คน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10081797" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ต้อง", "ref": "th-0189" }
+      - { "word": "จ้าง", "ref": "th-6121" }
+      - { "word": "คน", "ref": "th-0060" }
+      - { "word": "กี่", "ref": "th-0038" }
+  - id: "th-9430"
+    target: "คุณช่วยซ่อมมันได้ไหม"
+    reading: "khun chûai sɔ̂m man dâai mǎi"
+    ipa: "kʰun˧ tɕʰua̯j˥˩ sɔm˥˩ man˧ daːj˥˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ช่วย", "ซ่อม", "มัน", "ได้", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8675797" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ช่วย", "ref": "th-0205" }
+      - { "word": "ซ่อม", "ref": "th-6118" }
+      - { "word": "มัน", "ref": "th-0048" }
+      - { "word": "ได้", "base": "ได้", "reading": "dâai" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9431"
+    target: "ไม่มีใครจะจ้างคุณ"
+    reading: "mâi-mii-krai jà jâang khun"
+    ipa: "maj˥˩.miː˧.kʰraj˧ tɕaʔ˨˩ tɕaːŋ˥˩ kʰun˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ไม่มีใคร", "จะ", "จ้าง", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8669459" }
+    bases:
+      - { "word": "ไม่มีใคร", "base": "ไม่มีใคร", "reading": "mâi-mii-krai" }
+      - { "word": "จะ", "ref": "th-0225" }
+      - { "word": "จ้าง", "ref": "th-6121" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-9432"
+    target: "ทอมซ่อมคอมพิวเตอร์ของฉัน"
+    reading: "tɔm sɔ̂m kɔm-piu-dtə̂ə kɔ̌ɔng chǎn"
+    ipa: "tʰɔm˧ sɔm˥˩ kʰɔm˧.pʰiw˧.tɤː˥˩ kʰɔːŋ˩˩˦ tɕʰan˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "ซ่อม", "คอมพิวเตอร์", "ของ", "ฉัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10692716" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "ซ่อม", "ref": "th-6118" }
+      - { "word": "คอมพิวเตอร์", "ref": "th-0817" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+  - id: "th-9433"
+    target: "ทอมต้องการจ้างนักสืบ"
+    reading: "tɔm dtɔ̂ng-gaan jâang nák-sʉ̀ʉp"
+    ipa: "tʰɔm˧ tɔŋ˥˩.kaːn˧ tɕaːŋ˥˩ nak̚˦˥.sɯːp̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "ต้องการ", "จ้าง", "นักสืบ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10567487" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "จ้าง", "ref": "th-6121" }
+      - { "word": "นักสืบ", "base": "นักสืบ", "reading": "nák-sʉ̀ʉp" }

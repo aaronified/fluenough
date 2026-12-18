@@ -1,0 +1,49 @@
+schema: 1
+id: "th-technology-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "technology"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9437"
+    target: "เซิร์ฟเวอร์หยุดทำงาน"
+    reading: "sə́əp-wə̂ə yùt tam-ngaan"
+    ipa: "sɤːp̚˦˥.wɤː˥˩ jut̚˨˩ tʰam˧.ŋaːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เซิร์ฟเวอร์", "หยุด", "ทำงาน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8720207" }
+    bases:
+      - { "word": "เซิร์ฟเวอร์", "ref": "th-6234" }
+      - { "word": "หยุด", "ref": "th-0489" }
+      - { "word": "ทำงาน", "ref": "th-0512" }
+  - id: "th-9438"
+    target: "เครื่องพิมพ์ต้องการกระดาษ"
+    reading: "krʉ̂ʉang-pim dtɔ̂ng-gaan grà-dàat"
+    ipa: "kʰrɯa̯ŋ˥˩.pʰim˧ tɔŋ˥˩.kaːn˧ kra˨˩.daːt̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เครื่องพิมพ์", "ต้องการ", "กระดาษ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8715708" }
+    bases:
+      - { "word": "เครื่องพิมพ์", "ref": "th-6241" }
+      - { "word": "ต้องการ", "ref": "th-0507" }
+      - { "word": "กระดาษ", "ref": "th-0815" }
+  - id: "th-9439"
+    target: "ฉันไม่ใช่หุ่นยนต์"
+    reading: "chǎn mâi-châi hùn-yon"
+    ipa: "tɕʰan˩˩˦ maj˥˩.tɕʰaj˥˩ hun˨˩.jon˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ไม่ใช่", "หุ่นยนต์"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714373" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่ใช่", "base": "ไม่ใช่", "reading": "mâi-châi" }
+      - { "word": "หุ่นยนต์", "ref": "th-6210" }

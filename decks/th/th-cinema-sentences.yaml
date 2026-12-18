@@ -1,0 +1,69 @@
+schema: 1
+id: "th-cinema-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "cinema"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9169"
+    target: "พวกเขาเป็นนักแสดง"
+    reading: "pûuak-kǎo bpen nák-sà-dɛɛng"
+    ipa: "pʰua̯k̚˥˩.kʰaw˩˩˦ pen˧ nak̚˦˥.sa˨˩.dɛːŋ˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["พวกเขา", "เป็น", "นักแสดง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8695470" }
+    bases:
+      - { "word": "พวกเขา", "ref": "th-0050" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "นักแสดง", "ref": "th-6414" }
+  - id: "th-9170"
+    target: "ผมยังไม่ได้ดูวิดีโอนั้น"
+    reading: "pǒm yang mâi-dâi duu wí-dii-oo nán"
+    ipa: "pʰom˩˩˦ jaŋ˧ maj˥˩.daj˥˩ duː˧ wi˦˥.diː˧.ʔoː˧ nan˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผม", "ยัง", "ไม่ได้", "ดู", "วิดีโอ", "นั้น"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10162159" }
+    bases:
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ยัง", "base": "ยัง", "reading": "yang" }
+      - { "word": "ไม่ได้", "ref": "th-5458" }
+      - { "word": "ดู", "ref": "th-0177" }
+      - { "word": "วิดีโอ", "ref": "th-6419" }
+      - { "word": "นั้น", "ref": "th-0057" }
+  - id: "th-9171"
+    target: "คุณอ่านหนังสือการ์ตูนบ่อยแค่ไหน"
+    reading: "khun àan nǎng-sʉ̌ʉ-gaa-dtuun bɔ̀i kɛ̂ɛ nǎi"
+    ipa: "kʰun˧ ʔaːn˨˩ naŋ˩˩˦.sɯː˩˩˦.kaː˧.tuːn˧ bɔj˨˩ kʰɛː˥˩ naj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "อ่าน", "หนังสือการ์ตูน", "บ่อย", "แค่", "ไหน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10669186" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "อ่าน", "ref": "th-0173" }
+      - { "word": "หนังสือการ์ตูน", "ref": "th-6427" }
+      - { "word": "บ่อย", "ref": "th-0228" }
+      - { "word": "แค่", "ref": "th-0234" }
+      - { "word": "ไหน", "ref": "th-0040" }
+  - id: "th-9172"
+    target: "ทอมไม่ได้สังเกตกล้องวงจรปิด"
+    reading: "tɔm mâi-dâi sǎng-gèet glɔ̂ng-wong-jɔɔn-bpìt"
+    ipa: "tʰɔm˧ maj˥˩.daj˥˩ saŋ˩˩˦.keːt̚˨˩ klɔŋ˥˩.woŋ˧.tɕɔːn˧.pit̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ทอม", "ไม่ได้", "สังเกต", "กล้องวงจรปิด"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/11113893" }
+    bases:
+      - { "word": "ทอม", "base": "ทอม", "reading": "tɔm" }
+      - { "word": "ไม่ได้", "ref": "th-5458" }
+      - { "word": "สังเกต", "base": "สังเกต", "reading": "sǎng-gèet" }
+      - { "word": "กล้องวงจรปิด", "ref": "th-6416" }

@@ -1,0 +1,70 @@
+schema: 1
+id: "th-housing-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "housing"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9291"
+    target: "ฉันไม่อยากเข้านอน"
+    reading: "chǎn mâi yàak kâo-nɔɔn"
+    ipa: "tɕʰan˩˩˦ maj˥˩ jaːk̚˨˩ kʰaw˥˩.nɔːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ฉัน", "ไม่", "อยาก", "เข้านอน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8714370" }
+    bases:
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "อยาก", "ref": "th-0188" }
+      - { "word": "เข้านอน", "ref": "th-6706" }
+  - id: "th-9292"
+    target: "เราทุกคนอยู่ในหอพักเดียวกัน"
+    reading: "rao túk-kon yùu nai hɔ̌ɔ-pák diao-gan"
+    ipa: "raw˧ tʰuk̚˦˥.kʰon˧ juː˨˩ naj˧ hɔː˩˩˦.pʰak̚˦˥ dia̯w˧.kan˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เรา", "ทุกคน", "อยู่", "ใน", "หอพัก", "เดียวกัน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10241125" }
+    bases:
+      - { "word": "เรา", "ref": "th-0045" }
+      - { "word": "ทุกคน", "ref": "th-0071" }
+      - { "word": "อยู่", "base": "อยู่", "reading": "yùu" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "หอพัก", "ref": "th-6714" }
+      - { "word": "เดียวกัน", "ref": "th-5740" }
+  - id: "th-9293"
+    target: "มีเฟอร์นิเจอร์มากเกินไปในบ้าน"
+    reading: "mii fəə-ní-jə̂ə mâak gəən-bpai nai bâan"
+    ipa: "miː˧ fɤː˧.ni˦˥.tɕɤː˥˩ maːk̚˥˩ kɤːn˧.paj˧ naj˧ baːn˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["มี", "เฟอร์นิเจอร์", "มาก", "เกินไป", "ใน", "บ้าน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10189705" }
+    bases:
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "เฟอร์นิเจอร์", "ref": "th-6702" }
+      - { "word": "มาก", "ref": "th-0213" }
+      - { "word": "เกินไป", "ref": "th-0215" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "บ้าน", "ref": "th-0150" }
+  - id: "th-9294"
+    target: "อย่าพิงกำแพงนี้"
+    reading: "yàa ping gam-pɛɛng níi"
+    ipa: "jaː˨˩ pʰiŋ˧ kam˧.pʰɛːŋ˧ niː˦˥"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["อย่า", "พิง", "กำแพง", "นี้"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8722712" }
+    bases:
+      - { "word": "อย่า", "base": "อย่า", "reading": "yàa" }
+      - { "word": "พิง", "base": "พิง", "reading": "ping" }
+      - { "word": "กำแพง", "ref": "th-6700" }
+      - { "word": "นี้", "ref": "th-0056" }

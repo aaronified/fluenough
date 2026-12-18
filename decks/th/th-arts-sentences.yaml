@@ -1,0 +1,57 @@
+schema: 1
+id: "th-arts-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "arts"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9150"
+    target: "แม่ของฉันเกลียดการเขียนจดหมาย"
+    reading: "mɛ̂ɛ kɔ̌ɔng chǎn glìiat gaan-kǐian jòt-mǎai"
+    ipa: "mɛː˥˩ kʰɔːŋ˩˩˦ tɕʰan˩˩˦ klia̯t̚˨˩ kaːn˧.kʰia̯n˩˩˦ tɕot̚˨˩.maːj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["แม่", "ของ", "ฉัน", "เกลียด", "การเขียน", "จดหมาย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8692170" }
+    bases:
+      - { "word": "แม่", "ref": "th-0073" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "ฉัน", "ref": "th-0003" }
+      - { "word": "เกลียด", "ref": "th-0468" }
+      - { "word": "การเขียน", "ref": "th-6507" }
+      - { "word": "จดหมาย", "ref": "th-0826" }
+  - id: "th-9151"
+    target: "คุณอ่านนิยายจบแล้วหรือยัง?"
+    reading: "khun àan ní-yaai jòp lɛ́ɛo rʉ̌ʉ-yang"
+    ipa: "kʰun˧ ʔaːn˨˩ ni˦˥.jaːj˧ tɕop̚˨˩ lɛːw˦˥ rɯː˩˩˦.jaŋ˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "อ่าน", "นิยาย", "จบ", "แล้ว", "หรือยัง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8679058" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "อ่าน", "ref": "th-0173" }
+      - { "word": "นิยาย", "ref": "th-6498" }
+      - { "word": "จบ", "ref": "th-0490" }
+      - { "word": "แล้ว", "base": "แล้ว", "reading": "lɛ́ɛo" }
+      - { "word": "หรือยัง", "base": "หรือยัง", "reading": "rʉ̌ʉ-yang" }
+  - id: "th-9152"
+    target: "เธอแสดงละครเป็นครั้งแรก"
+    reading: "təə sà-dɛɛng lá-kɔɔn bpen kráng-rɛ̂ɛk"
+    ipa: "tʰɤː˧ sa˨˩.dɛːŋ˧ la˦˥.kʰɔːn˧ pen˧ kʰraŋ˦˥.rɛːk̚˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["เธอ", "แสดง", "ละคร", "เป็น", "ครั้งแรก"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8673111" }
+    bases:
+      - { "word": "เธอ", "ref": "th-0046" }
+      - { "word": "แสดง", "ref": "th-6469" }
+      - { "word": "ละคร", "base": "ละคร", "reading": "lá-kɔɔn" }
+      - { "word": "เป็น", "ref": "th-0143" }
+      - { "word": "ครั้งแรก", "base": "ครั้งแรก", "reading": "kráng-rɛ̂ɛk" }

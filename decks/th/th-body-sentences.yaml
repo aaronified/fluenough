@@ -1,0 +1,112 @@
+schema: 1
+id: "th-body-sentences"
+part: "core"
+kind: "vocab"
+language: { "code": "th", "iso639_3": "tha", "name": "Thai", "script": "thai", "tts": "th-TH", "icon": "ภา" }
+license: "CC-BY-SA-4.0"
+source: "Thai sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; readings and IPA from English Wiktionary (CC BY-SA)."
+theme: "body"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "th-9153"
+    target: "ผู้หญิงมีแก้มสวย"
+    reading: "pûu-yǐng mii gɛ̂ɛm sǔai"
+    ipa: "pʰuː˥˩.jiŋ˩˩˦ miː˧ kɛːm˥˩ sua̯j˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["ผู้หญิง", "มี", "แก้ม", "สวย"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/2125853" }
+    bases:
+      - { "word": "ผู้หญิง", "ref": "th-0062" }
+      - { "word": "มี", "ref": "th-0144" }
+      - { "word": "แก้ม", "ref": "th-0750" }
+      - { "word": "สวย", "ref": "th-0293" }
+  - id: "th-9154"
+    target: "หัวของคุณเจ็บไหม?"
+    reading: "hǔua kɔ̌ɔng khun jèp mǎi"
+    ipa: "hua̯˩˩˦ kʰɔːŋ˩˩˦ kʰun˧ tɕep̚˨˩ maj˩˩˦"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["หัว", "ของ", "คุณ", "เจ็บ", "ไหม"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/8715723" }
+    bases:
+      - { "word": "หัว", "ref": "th-0722" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "เจ็บ", "ref": "th-5163" }
+      - { "word": "ไหม", "ref": "th-0039" }
+  - id: "th-9155"
+    target: "แขนผมยังปวด"
+    reading: "kɛ̌ɛn pǒm yang bpùuat"
+    ipa: "kʰɛːn˩˩˦ pʰom˩˩˦ jaŋ˧ pua̯t̚˨˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["แขน", "ผม", "ยัง", "ปวด"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10660334" }
+    bases:
+      - { "word": "แขน", "ref": "th-0730" }
+      - { "word": "ผม", "ref": "th-0043" }
+      - { "word": "ยัง", "base": "ยัง", "reading": "yang" }
+      - { "word": "ปวด", "base": "ปวด", "reading": "bpùuat" }
+  - id: "th-9156"
+    target: "อ้าปากของคุณ!"
+    reading: "âa bpàak kɔ̌ɔng khun"
+    ipa: "ʔaː˥˩ paːk̚˨˩ kʰɔːŋ˩˩˦ kʰun˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["อ้า", "ปาก", "ของ", "คุณ"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/7878684" }
+    bases:
+      - { "word": "อ้า", "base": "อ้า", "reading": "âa" }
+      - { "word": "ปาก", "ref": "th-0725" }
+      - { "word": "ของ", "ref": "th-0254" }
+      - { "word": "คุณ", "ref": "th-0004" }
+  - id: "th-9157"
+    target: "นั่นดูเหมือนเลือด"
+    reading: "nân duu-mʉ̌ʉan lʉ̂ʉat"
+    ipa: "nan˥˩ duː˧.mɯa̯n˩˩˦ lɯa̯t̚˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["นั่น", "ดูเหมือน", "เลือด"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10202194" }
+    bases:
+      - { "word": "นั่น", "ref": "th-0054" }
+      - { "word": "ดูเหมือน", "base": "ดูเหมือน", "reading": "duu-mʉ̌ʉan" }
+      - { "word": "เลือด", "ref": "th-0742" }
+  - id: "th-9158"
+    target: "แปรงฟันก่อนเข้านอน"
+    reading: "bprɛɛng fan gɔ̀ɔn kâo-nɔɔn"
+    ipa: "prɛːŋ˧ fan˧ kɔːn˨˩ kʰaw˥˩.nɔːn˧"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["แปรง", "ฟัน", "ก่อน", "เข้านอน"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10334004" }
+    bases:
+      - { "word": "แปรง", "base": "แปรง", "reading": "bprɛɛng" }
+      - { "word": "ฟัน", "ref": "th-0726" }
+      - { "word": "ก่อน", "base": "ก่อน", "reading": "gɔ̀ɔn" }
+      - { "word": "เข้านอน", "ref": "th-6706" }
+  - id: "th-9159"
+    target: "คุณไม่ควรดื่มในขณะท้องว่าง"
+    reading: "khun mâi kuuan dʉ̀ʉm nai kà-nà tɔ́ɔng wâang"
+    ipa: "kʰun˧ maj˥˩ kʰua̯n˧ dɯːm˨˩ naj˧ kʰa˨˩.naʔ˨˩ tʰɔːŋ˦˥ waːŋ˥˩"
+    pos: "phrase"
+    tags: ["sentences"]
+    words: ["คุณ", "ไม่", "ควร", "ดื่ม", "ใน", "ขณะ", "ท้อง", "ว่าง"]
+    notes:
+      - { "id": "n1", "kind": "note", "source": "https://tatoeba.org/en/sentences/show/10469196" }
+    bases:
+      - { "word": "คุณ", "ref": "th-0004" }
+      - { "word": "ไม่", "ref": "th-0002" }
+      - { "word": "ควร", "ref": "th-0510" }
+      - { "word": "ดื่ม", "ref": "th-0166" }
+      - { "word": "ใน", "ref": "th-0429" }
+      - { "word": "ขณะ", "base": "ขณะ", "reading": "kà-nà" }
+      - { "word": "ท้อง", "ref": "th-0735" }
+      - { "word": "ว่าง", "ref": "th-0338" }
