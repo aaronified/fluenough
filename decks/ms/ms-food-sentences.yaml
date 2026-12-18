@@ -1,0 +1,53 @@
+# Sources read: 7 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-food-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #3936576, #720237, #3936575, #3936585, #3936590, #10156879, #10655085; English sentence ids #255926, #60350, #405769, #2635296, #252663, #2645021, #318572"
+theme: "food"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8532"
+    target: "Saya suka makan epal."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "suka", ref: "ms-0128" }, { word: "makan", ref: "ms-0149" }, { word: "epal", ref: "ms-0515" }]
+  - id: "ms-8533"
+    target: "Epal itu sangat merah."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Epal", ref: "ms-0515" }, { word: "itu", ref: "ms-0047" }, { word: "sangat", ref: "ms-0225" }, { word: "merah", ref: "ms-0353" }]
+  - id: "ms-8534"
+    target: "Kami sedang makan epal."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kami", ref: "ms-0050" }, { word: "sedang", ref: "ms-0219" }, { word: "makan", ref: "ms-0149" }, { word: "epal", ref: "ms-0515" }]
+  - id: "ms-8535"
+    target: "Saya akan makan epal itu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "akan", ref: "ms-0213" }, { word: "makan", ref: "ms-0149" }, { word: "epal", ref: "ms-0515" }, { word: "itu", ref: "ms-0047" }]
+  - id: "ms-8536"
+    target: "Saya hendak makan pai epal."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "hendak", ref: "ms-0163" }, { word: "makan", ref: "ms-0149" }, { word: "pai", ref: "ms-0544" }, { word: "epal", ref: "ms-0515" }]
+  - id: "ms-8537"
+    target: "Terima kasih untuk kopi ini."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Terima kasih", ref: "ms-0017" }, { word: "untuk", ref: "ms-0212" }, { word: "kopi", ref: "ms-0516" }, { word: "ini", ref: "ms-0048" }]
+  - id: "ms-8538"
+    target: "Ada sedikit susu di dalam botol itu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ada", ref: "ms-0145" }, { word: "sedikit", ref: "ms-0295" }, { word: "susu", ref: "ms-0522" }, { word: "di", ref: "ms-0211" }, { word: "dalam", ref: "ms-0217" }, { word: "botol", ref: "ms-0307" }, { word: "itu", ref: "ms-0047" }]

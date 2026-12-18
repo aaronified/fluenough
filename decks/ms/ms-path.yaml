@@ -69,13 +69,13 @@ units:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Malay on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Malay on the theme talking about yourself" } }
-  - decks: ["ms-everyday-verbs", "*"]
+  - decks: ["ms-everyday-verbs", "ms-everyday-verbs-sentences", "*"]
     words: 67
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Malay on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Malay on the theme everyday verbs" } }
-  - decks: ["ms-adverbs", "*"]
+  - decks: ["ms-adverbs", "ms-adverbs-sentences", "*"]
     words: 82
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Malay on the theme adverbs" } }
@@ -87,13 +87,13 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Malay on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Malay on the theme quantities" } }
-  - decks: ["ms-describing", "*"]
+  - decks: ["ms-describing", "ms-describing-sentences", "*"]
     words: 82
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Malay on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Malay on the theme describing things and feelings" } }
-  - decks: ["ms-time", "*"]
+  - decks: ["ms-time", "ms-time-sentences", "*"]
     words: 29
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Malay on the theme time" } }
@@ -130,7 +130,7 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Malay on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Malay on the theme tens and big numbers" } }
-  - decks: ["ms-food", "*"]
+  - decks: ["ms-food", "ms-food-sentences", "*"]
     words: 84
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Malay on the theme food" } }
@@ -180,13 +180,13 @@ units:
       - { id: "grammar-questions-heard", text: { "en": "A short spoken passage in Malay showing question forms" } }
     reading_passages:
       - { id: "grammar-questions-text", text: { "en": "A short written text in Malay showing question forms" } }
-  - decks: ["ms-places", "*"]
+  - decks: ["ms-places", "ms-places-sentences", "*"]
     words: 45
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Malay on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Malay on the theme places" } }
-  - decks: ["ms-things", "*"]
+  - decks: ["ms-things", "ms-things-sentences", "*"]
     words: 29
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Malay on the theme things" } }
@@ -204,7 +204,7 @@ units:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Malay on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Malay on the theme clothes" } }
-  - decks: ["ms-animals", "*"]
+  - decks: ["ms-animals", "ms-animals-sentences", "*"]
     words: 32
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Malay on the theme animals" } }
@@ -310,7 +310,7 @@ units:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Malay on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Malay on the theme appearance" } }
-  - decks: ["ms-verbs-3", "*"]
+  - decks: ["ms-verbs-3", "ms-verbs-3-sentences", "*"]
     words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Malay on the theme more daily actions" } }
@@ -360,20 +360,20 @@ units:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Malay on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Malay on the theme workplace" } }
-  - decks: ["ms-geography", "*"]
+  - decks: ["ms-geography", "ms-geography-sentences", "*"]
     words: 83
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Malay on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Malay on the theme geography" } }
     milestone: "A2"
-  - decks: ["ms-health", "*"]
+  - decks: ["ms-health", "ms-health-sentences", "*"]
     words: 98
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Malay on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Malay on the theme health" } }
-  - decks: ["ms-feelings", "*"]
+  - decks: ["ms-feelings", "ms-feelings-sentences", "*"]
     words: 81
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Malay on the theme feelings" } }
@@ -385,7 +385,7 @@ units:
       - { id: "news-heard", text: { "en": "A short spoken passage in Malay on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Malay on the theme news" } }
-  - decks: ["ms-opinions", "*"]
+  - decks: ["ms-opinions", "ms-opinions-sentences", "*"]
     words: 69
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Malay on the theme opinions" } }
@@ -459,7 +459,7 @@ units:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Malay on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Malay on the theme arts" } }
-  - decks: ["ms-history", "*"]
+  - decks: ["ms-history", "ms-history-sentences", "*"]
     words: 54
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Malay on the theme history" } }
@@ -484,7 +484,7 @@ units:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Malay on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Malay on the theme sports" } }
-  - decks: ["ms-relationships", "*"]
+  - decks: ["ms-relationships", "ms-relationships-sentences", "*"]
     words: 65
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Malay on the theme relationships" } }
@@ -515,7 +515,7 @@ units:
       - { id: "law-heard", text: { "en": "A short spoken passage in Malay on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Malay on the theme law" } }
-  - decks: ["ms-verbs-4", "*"]
+  - decks: ["ms-verbs-4", "ms-verbs-4-sentences", "*"]
     words: 93
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Malay on the theme story actions" } }

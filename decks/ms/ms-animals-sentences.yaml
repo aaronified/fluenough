@@ -1,0 +1,29 @@
+# Sources read: 3 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-animals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #6458278, #9689167, #10989436; English sentence ids #6458279, #8995493, #10989419"
+theme: "animals"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8552"
+    target: "Kucing makan roti."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kucing", ref: "ms-0786" }, { word: "makan", ref: "ms-0149" }, { word: "roti", ref: "ms-0520" }]
+  - id: "ms-8553"
+    target: "Itu anjing saya di sana."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Itu", ref: "ms-0047" }, { word: "anjing", ref: "ms-0785" }, { word: "saya", ref: "ms-0003" }, { word: "di", ref: "ms-0211" }, { word: "sana", ref: "ms-0064" }]
+  - id: "ms-8554"
+    target: "Anjing kami sangat besar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anjing", ref: "ms-0785" }, { word: "kami", ref: "ms-0050" }, { word: "sangat", ref: "ms-0225" }, { word: "besar", ref: "ms-0324" }]

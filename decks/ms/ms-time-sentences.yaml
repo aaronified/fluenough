@@ -1,0 +1,29 @@
+# Sources read: 3 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-time-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #5900236, #8927113, #11170999; English sentence ids #4799237, #261838, #1841698"
+theme: "time"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8529"
+    target: "Boleh awak tunggu sebentar?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Boleh", ref: "ms-0143" }, { word: "awak", ref: "ms-0046" }, { word: "tunggu", ref: "ms-0187" }, { word: "sebentar", ref: "ms-0417" }]
+  - id: "ms-8530"
+    target: "Saya pergi bekerja setiap hari."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "pergi", ref: "ms-0144" }, { word: "bekerja", ref: "ms-0154" }, { word: "setiap", ref: "ms-0059" }, { word: "hari", ref: "ms-0403" }]
+  - id: "ms-8531"
+    target: "Saya datang ke sini setiap Isnin."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Saya", ref: "ms-0003" }, { word: "datang", ref: "ms-0151" }, { word: "ke", ref: "ms-0215" }, { word: "sini", ref: "ms-0009" }, { word: "setiap", ref: "ms-0059" }, { word: "Isnin", ref: "ms-0415" }]

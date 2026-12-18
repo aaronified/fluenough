@@ -1,0 +1,53 @@
+# Sources read: 7 Tatoeba Malay (zsm) sentences with an English translation (downloads.tatoeba.org, 2026-12-18); every word is a word the course teaches as a card, with a sense that fits the translation.
+schema: 1
+id: "ms-places-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ms", iso639_3: "zsm", name: "Malay", script: "latin", tts: "ms-MY", icon: "Ms" }
+license: "CC-BY-SA-4.0"
+source: "Malay sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; Malay sentence ids #8626626, #3774240, #5900191, #10656057, #11015550, #3276526, #10669878; English sentence ids #8624434, #3663249, #7593072, #801147, #69392, #3347415, #21588"
+theme: "places"
+tags: ["unreviewed"]
+cards:
+  - id: "ms-8539"
+    target: "Duduk di rumah."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Duduk", ref: "ms-0160" }, { word: "di", ref: "ms-0211" }, { word: "rumah", ref: "ms-0678" }]
+  - id: "ms-8540"
+    target: "Di laut ada pulau."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Di", ref: "ms-0211" }, { word: "laut", ref: "ms-0690" }, { word: "ada", ref: "ms-0145" }, { word: "pulau", ref: "ms-0692" }]
+  - id: "ms-8541"
+    target: "Siapa ada di rumah?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Siapa", ref: "ms-0036" }, { word: "ada", ref: "ms-0145" }, { word: "di", ref: "ms-0211" }, { word: "rumah", ref: "ms-0678" }]
+  - id: "ms-8542"
+    target: "Rumah saya sangat sejuk."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Rumah", ref: "ms-0678" }, { word: "saya", ref: "ms-0003" }, { word: "sangat", ref: "ms-0225" }, { word: "sejuk", ref: "ms-0330" }]
+  - id: "ms-8543"
+    target: "Awak ada di rumah semalam?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Awak", ref: "ms-0046" }, { word: "ada", ref: "ms-0145" }, { word: "di", ref: "ms-0211" }, { word: "rumah", ref: "ms-0678" }, { word: "semalam", ref: "ms-0409" }]
+  - id: "ms-8544"
+    target: "Hari ini, saya tidak mahu pergi ke sekolah."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hari", ref: "ms-0403" }, { word: "ini", ref: "ms-0048" }, { word: "saya", ref: "ms-0003" }, { word: "tidak", ref: "ms-0002" }, { word: "mahu", ref: "ms-0147" }, { word: "pergi", ref: "ms-0144" }, { word: "ke", ref: "ms-0215" }, { word: "sekolah", ref: "ms-0679" }]
+  - id: "ms-8545"
+    target: "Ada di antara pelajar yang lewat ke sekolah."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ada", ref: "ms-0145" }, { word: "di", ref: "ms-0211" }, { word: "antara", ref: "ms-0262" }, { word: "pelajar", ref: "ms-0135" }, { word: "yang", ref: "ms-0210" }, { word: "lewat", ref: "ms-0418" }, { word: "ke", ref: "ms-0215" }, { word: "sekolah", ref: "ms-0679" }]
