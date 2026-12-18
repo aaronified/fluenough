@@ -1,0 +1,25 @@
+schema: 1
+id: "pt-en-grammar-relative-clauses"
+kind: "layer"
+core: "pt-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Relative clauses"
+description: "8 words that introduce a relative clause (que, quem, onde, cujo and others), each with its gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Portuguese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Relative clauses"
+  slot_name: "part"
+  slots:
+    "marker": "the relative word"
+    "example": "a sentence that uses it"
+  entries:
+    "que": "which; that; who (of those mentioned); whose. Example: I read news that was very unpleasant."
+    "quem": "who; whom; that (the person who[m] or that). Example: It was he who told me about you."
+    "onde": "where (the place in or at which). Example: This is the beach where we got married."
+    "cujo": "whose (of whom). Example: I have a friend whose father is a lawyer."
+    "quanto": "as much as. Example: I eat as much as I want."
+    "qual": "which; which (what one). Example: Which is bigger?"
+    "quando": "when (at such time); when (whilst on the contrary). Example: I become happy when I find a good book."
+    "como": "but also; as well as (introduces an exceptional characteristic); like; as (in the same way that; according to what). Example: She didn’t only read the book, but also wrote a review."
+  notes: "“In relative clauses, the option between indicative and subjunctive depends on whether the speaker does or does not identify a single object with the property expressed by the relative clause” “Ando à procura de um cão que fala! (\"I'm looking for a certain dog which can speak!\")” “Ando à procura de um cão que fale! (\"I'm looking for any dog that speaks!\")” “The interrogative pronouns quem, o que and qual can be preceded by any preposition” Each row is a word that introduces a relative clause; the gloss is the sense its Wiktionary entry tags relative (the first senses of the entry where it has no such tag), and the sentence is a usage example of it. Wikipedia's Portuguese grammar page has no section on relative clauses, so the rule quoted is its note on mood in them. Not checked by a native speaker."

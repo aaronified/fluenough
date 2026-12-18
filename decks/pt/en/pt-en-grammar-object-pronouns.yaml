@@ -1,0 +1,33 @@
+schema: 1
+id: "pt-en-grammar-object-pronouns"
+kind: "layer"
+core: "pt-grammar-object-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Object pronouns"
+description: "16 object pronouns (direct, indirect, reflexive and after a preposition), each with its gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Portuguese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Object pronouns"
+  slot_name: "part"
+  slots:
+    "marker": "the pronoun"
+    "example": "a sentence that uses it"
+  entries:
+    "me": "first-person singular objective direct personal pronoun; me; first-person singular objective indirect personal pronoun; (to) me. Example: My friends called me."
+    "te": "you (singular), thee. Example: I saw you on TV."
+    "lhe": "dative of ele and ela: (to) him/her/it; dative of você, o senhor, and a senhora: (to) you. Example: We bought a dog and gave him quite a bath."
+    "nos": "inflection of nós; accusative; dative. Example: He would tell us the name of the individual."
+    "lhes": "indirect object of eles and elas; indirect object of vocês, os senhores, and as senhoras. Example: I already told you."
+    "o": "him, it (as a direct object; as an indirect object, see lhe; after prepositions, see ele). Example: She didn't forgive him for abandoning his service instead of following you."
+    "a": "her, it (as a direct object; as an indirect object, see lhe; after prepositions, see ela). Example: I already saw it."
+    "os": "third-person plural direct objective personal pronoun; them. Example: I don't use them."
+    "as": "them (as a direct object; the corresponding indirect object is lhes; the form used after prepositions is elas). Example: I don't lose them."
+    "se": "third-person singular and plural reflexive pronoun; himself; herself; itself; themselves; third-person singular and plural reciprocal pronoun; each other; one another. Example: She saw herself in the mirror."
+    "mim": "first-person singular prepositional pronoun. Example: And how many will be foolish enough to stay away from me?"
+    "si": "oneself, yourself, himself, herself, itself, yourselves, themselves. Example: Laugh at yourself!"
+    "ele": "third-person masculine singular nominative personal pronoun; he; it; third-person masculine singular prepositional pronoun; him. Example: He walked towards me."
+    "ela": "third-person feminine singular nominative pronoun she; it; third-person feminine singular prepositional pronoun her. Example: She is nearby."
+    "eles": "masculine third-person plural nominative personal pronoun; they; masculine third-person plural prepositional pronoun; them. Example: They walked towards me."
+    "elas": "they (a group of people other than the speaker, entirely female); third-person feminine plural personal pronoun used in all positions; they; them; it. Example: I saw them singing."
+  notes: "“Personal pronouns are inflected according to their syntactic role.” “They have three main types of forms: for the subject, for the object of a verb, and for the object of a preposition.” “In the third person, a distinction is also made between simple direct objects, simple indirect objects, and reflexive objects.” Each row is a pronoun: the cells ask for the word and for a sentence that uses it. The glosses are the first senses of the Wiktionary entries (the entry for ele, ela, eles and elas gives the form used after a preposition); the sentences are Wiktionary's usage examples or, where an entry has none that fits, Tatoeba sentences with the pronoun before a verb, unchanged. Not checked by a native speaker."

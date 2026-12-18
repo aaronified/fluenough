@@ -14,7 +14,8 @@
 # Unit 1 is written: the phrasebook and the first words (10 words), 24
 # word units that Wiktionary could fill (621 cards, A1 wave 1), 21 word
 # units up to the A2 mark (975 cards) and 22 word units from the A2 mark
-# to the B1 mark (1260 cards), both completion pass 2026-12-18. Every
+# to the B1 mark (1260 cards), and the 18 grammar units (23 topics, with
+# their Tatoeba sentence decks), all completion pass 2026-12-18. Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -27,13 +28,15 @@ schema: 1
 kind: "path"
 id: "pt-path"
 language: "pt"
-description: "Portuguese: the planned path to B1. Written so far: the phrasebook, the first words and 46 word units that Wiktionary could fill, up to the B1 mark (Brazilian Portuguese)."
+description: "Portuguese: the planned path to B1. Written so far: the phrasebook, the first words, 46 word units that Wiktionary could fill, up to the B1 mark, and the 18 grammar units (Brazilian Portuguese)."
 genders: ["m", "f"]
 alphabet: []
 units:
   - decks: ["pt-phrasebook", "pt-first-words", "*"]
     words: 10
-  - planned: { id: "pt-sound-differences", grammar: ["sound-differences", "nasal-vowels"] }
+  - decks: ["pt-grammar-sound-differences", "pt-grammar-nasal-vowels"]
+    words: 0
+    grammar: ["sound-differences", "nasal-vowels"]
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Portuguese showing sound differences, nasal vowels" } }
     reading_passages:
@@ -86,7 +89,9 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Portuguese on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Portuguese on the theme quantities" } }
-  - planned: { id: "pt-grammar-articles-gender", grammar: ["articles", "gender-number"] }
+  - decks: ["pt-grammar-articles", "pt-grammar-articles-sentences", "pt-grammar-gender-number", "pt-grammar-gender-number-sentences"]
+    words: 0
+    grammar: ["articles", "gender-number"]
     listening_passages:
       - { id: "grammar-articles-gender-heard", text: { "en": "A short spoken passage in Portuguese showing articles, gender number" } }
     reading_passages:
@@ -109,7 +114,9 @@ units:
       - { id: "location-heard", text: { "en": "A short spoken passage in Portuguese on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Portuguese on the theme location" } }
-  - planned: { id: "pt-grammar-be-verbs", grammar: ["be-verbs"] }
+  - decks: ["pt-grammar-be-verbs", "pt-grammar-be-verbs-sentences"]
+    words: 0
+    grammar: ["be-verbs"]
     listening_passages:
       - { id: "grammar-be-verbs-heard", text: { "en": "A short spoken passage in Portuguese showing be verbs" } }
     reading_passages:
@@ -138,7 +145,9 @@ units:
       - { id: "food-heard", text: { "en": "A short spoken passage in Portuguese on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Portuguese on the theme food" } }
-  - planned: { id: "pt-grammar-present-regular", grammar: ["present-regular"] }
+  - decks: ["pt-grammar-present-regular", "pt-grammar-present-regular-sentences"]
+    words: 0
+    grammar: ["present-regular"]
     listening_passages:
       - { id: "grammar-present-regular-heard", text: { "en": "A short spoken passage in Portuguese showing present regular" } }
     reading_passages:
@@ -161,7 +170,9 @@ units:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Portuguese on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Portuguese on the theme directions" } }
-  - planned: { id: "pt-grammar-present-irregular", grammar: ["present-irregular"] }
+  - decks: ["pt-grammar-present-irregular", "pt-grammar-present-irregular-sentences"]
+    words: 0
+    grammar: ["present-irregular"]
     listening_passages:
       - { id: "grammar-present-irregular-heard", text: { "en": "A short spoken passage in Portuguese showing present irregular" } }
     reading_passages:
@@ -190,7 +201,9 @@ units:
       - { id: "things-heard", text: { "en": "A short spoken passage in Portuguese on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Portuguese on the theme things" } }
-  - planned: { id: "pt-grammar-prepositions", grammar: ["prepositions"] }
+  - decks: ["pt-grammar-prepositions", "pt-grammar-prepositions-sentences"]
+    words: 0
+    grammar: ["prepositions"]
     listening_passages:
       - { id: "grammar-prepositions-heard", text: { "en": "A short spoken passage in Portuguese showing prepositions" } }
     reading_passages:
@@ -232,7 +245,9 @@ units:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Portuguese on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Portuguese on the theme calendar" } }
-  - planned: { id: "pt-grammar-object-pronouns", grammar: ["object-pronouns"] }
+  - decks: ["pt-grammar-object-pronouns", "pt-grammar-object-pronouns-sentences"]
+    words: 0
+    grammar: ["object-pronouns"]
     listening_passages:
       - { id: "grammar-object-pronouns-heard", text: { "en": "A short spoken passage in Portuguese showing object pronouns" } }
     reading_passages:
@@ -255,7 +270,9 @@ units:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Portuguese on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Portuguese on the theme illness" } }
-  - planned: { id: "pt-grammar-reflexives", grammar: ["reflexive-verbs"] }
+  - decks: ["pt-grammar-reflexive-verbs", "pt-grammar-reflexive-verbs-sentences"]
+    words: 0
+    grammar: ["reflexive-verbs"]
     listening_passages:
       - { id: "grammar-reflexives-heard", text: { "en": "A short spoken passage in Portuguese showing reflexive verbs" } }
     reading_passages:
@@ -278,7 +295,9 @@ units:
       - { id: "help-heard", text: { "en": "A short spoken passage in Portuguese on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Portuguese on the theme help" } }
-  - planned: { id: "pt-grammar-past", grammar: ["past-perfective", "past-imperfective"] }
+  - decks: ["pt-grammar-past-perfective", "pt-grammar-past-perfective-sentences", "pt-grammar-past-imperfective", "pt-grammar-past-imperfective-sentences"]
+    words: 0
+    grammar: ["past-perfective", "past-imperfective"]
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Portuguese showing past perfective, past imperfective" } }
     reading_passages:
@@ -301,7 +320,9 @@ units:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Portuguese on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Portuguese on the theme chores" } }
-  - planned: { id: "pt-grammar-future-conditional", grammar: ["future", "conditional"] }
+  - decks: ["pt-grammar-future", "pt-grammar-future-sentences", "pt-grammar-conditional", "pt-grammar-conditional-sentences"]
+    words: 0
+    grammar: ["future", "conditional"]
     listening_passages:
       - { id: "grammar-future-conditional-heard", text: { "en": "A short spoken passage in Portuguese showing future, conditional" } }
     reading_passages:
@@ -324,7 +345,9 @@ units:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Portuguese on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Portuguese on the theme phone" } }
-  - planned: { id: "pt-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["pt-grammar-imperative", "pt-grammar-imperative-sentences"]
+    words: 0
+    grammar: ["imperative"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Portuguese showing imperative" } }
     reading_passages:
@@ -347,7 +370,9 @@ units:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Portuguese on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Portuguese on the theme describing a room" } }
-  - planned: { id: "pt-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["pt-grammar-comparison", "pt-grammar-comparison-sentences"]
+    words: 0
+    grammar: ["comparison"]
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Portuguese showing comparison" } }
     reading_passages:
@@ -389,7 +414,9 @@ units:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Portuguese on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Portuguese on the theme opinions" } }
-  - planned: { id: "pt-grammar-subjunctive", grammar: ["subjunctive-present", "subjunctive-past"] }
+  - decks: ["pt-grammar-subjunctive-present", "pt-grammar-subjunctive-present-sentences", "pt-grammar-subjunctive-past", "pt-grammar-subjunctive-past-sentences"]
+    words: 0
+    grammar: ["subjunctive-present", "subjunctive-past"]
     listening_passages:
       - { id: "grammar-subjunctive-heard", text: { "en": "A short spoken passage in Portuguese showing subjunctive present, subjunctive past" } }
     reading_passages:
@@ -412,7 +439,9 @@ units:
       - { id: "government-heard", text: { "en": "A short spoken passage in Portuguese on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Portuguese on the theme government" } }
-  - planned: { id: "pt-grammar-compound-tenses", grammar: ["compound-tenses"] }
+  - decks: ["pt-grammar-compound-tenses", "pt-grammar-compound-tenses-sentences"]
+    words: 0
+    grammar: ["compound-tenses"]
     listening_passages:
       - { id: "grammar-compound-tenses-heard", text: { "en": "A short spoken passage in Portuguese showing compound tenses" } }
     reading_passages:
@@ -435,7 +464,9 @@ units:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Portuguese on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Portuguese on the theme environment" } }
-  - planned: { id: "pt-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["pt-grammar-relative-clauses", "pt-grammar-relative-clauses-sentences"]
+    words: 0
+    grammar: ["relative-clauses"]
     listening_passages:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Portuguese showing relative clauses" } }
     reading_passages:
@@ -458,7 +489,9 @@ units:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Portuguese on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Portuguese on the theme arts" } }
-  - planned: { id: "pt-grammar-passive", grammar: ["passive"] }
+  - decks: ["pt-grammar-passive", "pt-grammar-passive-sentences"]
+    words: 0
+    grammar: ["passive"]
     listening_passages:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Portuguese showing passive" } }
     reading_passages:
@@ -481,7 +514,9 @@ units:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Portuguese on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Portuguese on the theme sports" } }
-  - planned: { id: "pt-grammar-conditional-clauses", grammar: ["conditional-clauses"] }
+  - decks: ["pt-grammar-conditional-clauses", "pt-grammar-conditional-clauses-sentences"]
+    words: 0
+    grammar: ["conditional-clauses"]
     listening_passages:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Portuguese showing conditional clauses" } }
     reading_passages:
@@ -504,7 +539,9 @@ units:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Portuguese on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Portuguese on the theme emergencies" } }
-  - planned: { id: "pt-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["pt-grammar-reported-speech", "pt-grammar-reported-speech-sentences"]
+    words: 0
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Portuguese showing reported speech" } }
     reading_passages:
