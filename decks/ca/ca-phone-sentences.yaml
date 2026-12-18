@@ -1,0 +1,111 @@
+schema: 1
+id: "ca-phone-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ca", iso639_3: "cat", name: "Catalan", script: "latin", tts: "ca-ES", icon: "Ca" }
+license: "CC-BY-SA-4.0"
+source: "Catalan sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "ca-8900"
+    target: "On és la bústia de correus?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6741443 by GB3, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6741443)" }
+    bases: [{ word: "és", ref: "ca-0149" }, { word: "la", ref: "ca-0041" }, { word: "correus", ref: "ca-1591" }]
+  - id: "ca-8901"
+    target: "Com es diu la vostra pàgina web?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1525658 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1525658)" }
+    bases: [{ word: "es", ref: "ca-0041" }, { word: "diu", ref: "ca-0159" }, { word: "la", ref: "ca-0041" }, { word: "vostra", ref: "ca-0056" }]
+  - id: "ca-8902"
+    target: "Els seus comentaris van ser distorsionats en les xarxes socials."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5073682 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073682)" }
+    bases: [{ word: "Els", ref: "ca-0041" }, { word: "seus", ref: "ca-0054" }, { word: "comentaris", base: "comentari" }, { word: "van", ref: "ca-0154" }, { word: "distorsionats", base: "distorsionar" }, { word: "les", ref: "ca-0041" }, { word: "xarxes", ref: "ca-1595" }, { word: "socials", ref: "ca-1633" }]
+  - id: "ca-8903"
+    target: "Eixe text va tindre gran repercussió en les xarxes socials."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5073670 by isnamar, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5073670)" }
+    bases: [{ word: "Eixe", base: "eixe" }, { word: "text", base: "text" }, { word: "va", ref: "ca-0154" }, { word: "tindre", ref: "ca-0151" }, { word: "repercussió", base: "repercussió" }, { word: "les", ref: "ca-0041" }, { word: "xarxes", ref: "ca-1595" }, { word: "socials", ref: "ca-1633" }]
+  - id: "ca-8904"
+    target: "T'estàs penjant de mi?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10041511 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10041511)" }
+    bases: [{ word: "T'estàs", ref: "ca-0150" }, { word: "penjant", ref: "ca-1599" }, { word: "mi", ref: "ca-0041" }]
+  - id: "ca-8905"
+    target: "Veus què està passant?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13649246 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13649246)" }
+    bases: [{ word: "Veus", ref: "ca-1623" }, { word: "està", ref: "ca-0150" }, { word: "passant", ref: "ca-0396" }]
+  - id: "ca-8906"
+    target: "Li vaig enviar un missatge."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12495973 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495973)" }
+    bases: [{ word: "vaig", ref: "ca-0154" }]
+  - id: "ca-8907"
+    target: "Vaig enviar-li un missatge."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12495974 by Both6546, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12495974)" }
+    bases: [{ word: "Vaig", ref: "ca-0154" }]
+  - id: "ca-8908"
+    target: "Em posaré en contacte amb tu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #877201 by ziggsmith, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/877201)" }
+    bases: [{ word: "posaré", ref: "ca-0190" }]
+  - id: "ca-8909"
+    target: "Dóna-li aquest missatge quan arribi."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1527495 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1527495)" }
+    bases: [{ word: "Dóna", ref: "ca-0069" }, { word: "arribi", ref: "ca-0181" }]
+  - id: "ca-8910"
+    target: "Veus la caseta d'allà?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1965896 by calogero, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1965896)" }
+    bases: [{ word: "Veus", ref: "ca-1623" }, { word: "la", ref: "ca-0041" }, { word: "caseta", base: "caseta" }, { word: "d'allà", ref: "ca-0201" }]
+  - id: "ca-8911"
+    target: "Fa veure que no el veu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13238715 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13238715)" }
+    bases: [{ word: "Fa", ref: "ca-0153" }, { word: "que", base: "que" }, { word: "el", ref: "ca-0041" }]
+  - id: "ca-8912"
+    target: "A aquest llibre li falten dues pàgines."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #467435 by ynnck, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/467435)" }
+    bases: [{ word: "falten", base: "faltar" }, { word: "dues", ref: "ca-0109" }, { word: "pàgines", ref: "ca-1597" }]
+  - id: "ca-8913"
+    target: "La seva veu em fon el cor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #13674942 by carlosalberto, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13674942)" }
+    bases: [{ word: "La", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }, { word: "fon", base: "fon" }, { word: "el", ref: "ca-0041" }]
+  - id: "ca-8914"
+    target: "Hi ha alguna oficina de correus prop d'ací?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5173838 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5173838)" }
+    bases: [{ word: "Hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "alguna", base: "algun" }, { word: "correus", ref: "ca-1591" }, { word: "d'ací", base: "ací" }]
+  - id: "ca-8915"
+    target: "Hi ha per ací alguna oficina de correus?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5173840 by gonsalet, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5173840)" }
+    bases: [{ word: "Hi", ref: "ca-0041" }, { word: "ha", ref: "ca-0152" }, { word: "ací", base: "ací" }, { word: "alguna", base: "algun" }, { word: "correus", ref: "ca-1591" }]
+  - id: "ca-8916"
+    target: "Ella va escriure per missatge de text a la seva xicota."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8901657 by mialiesperantistas, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8901657)" }
+    bases: [{ word: "va", ref: "ca-0154" }, { word: "text", base: "text" }, { word: "la", ref: "ca-0041" }, { word: "seva", ref: "ca-0054" }, { word: "xicota", base: "xicot" }]

@@ -1,0 +1,34 @@
+schema: 1
+id: "pt-en-grammar-nasal-vowels"
+kind: "layer"
+core: "pt-grammar-nasal-vowels"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Nasal and oral vowels"
+description: "17 small sets of two words whose Brazilian IPA contrasts a nasal and an oral vowel, each with its IPA. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Portuguese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Nasal and oral vowels"
+  slot_name: "word"
+  slots:
+    "first": "the first word"
+    "second": "the second word"
+  entries:
+    "algo-and-algum": "algo = something; algum = some, any"
+    "teto-and-tanto": "teto = ceiling; tanto = so much / so many"
+    "fora-and-forum": "fora = outside; fórum = justice court"
+    "logo-and-longo": "logo = soon; longo = long"
+    "suco-and-cinco": "suco = juice; cinco = five"
+    "campo-and-copo": "campo = country; countryside; copo = glass"
+    "pronto-and-prato": "pronto = ready; prato = plate"
+    "concha-and-caixa": "concha = ladle; caixa = box"
+    "pato-and-ponto": "pato = duck; ponto = point, a full stop or period"
+    "maca-and-massa": "maçã = apple; massa = dough"
+    "voto-and-vento": "voto = vote; vento = wind"
+    "massagem-and-mensagem": "massagem = massage; mensagem = message"
+    "pote-and-ponte": "pote = pot, moderately large open container; ponte = bridge"
+    "instante-and-estante": "instante = instant; moment; estante = shelf"
+    "mentor-and-motor": "mentor = mentor; motor = engine"
+    "dente-and-dote": "dente = tooth; dote = dowry"
+    "habitat-and-habitante": "habitat = habitat; habitante = inhabitant"
+  notes: "“Portuguese also has a series of nasalized vowels.” “the nasal consonants represented by the letters ⟨m n⟩ are deleted in coda position, and in that case the preceding vowel becomes phonemically nasal” “a nasal consonant subsists when it is followed by a plosive” “When in the -am form (unstressed) they are always the 3rd person of the plural of a verb” Each row is two words of the course whose Brazilian IPA in English Wiktionary contrasts a vowel that is nasal in one word with one that is oral in the other (a tilde marks a nasal vowel in the IPA). The pairs were found by comparing the Wiktionary transcriptions; they are pairs that contrast the sounds, not curated minimal pairs (the rest of the word can differ). Not checked by a native speaker."
