@@ -12,8 +12,9 @@
 # deck is written (#959).
 #
 # Unit 1 is written: the phrasebook and the first words (10 words), 24
-# word units that Wiktionary could fill (621 cards, A1 wave 1) and 21 word
-# units up to the A2 mark (975 cards, completion pass 2026-12-18). Every
+# word units that Wiktionary could fill (621 cards, A1 wave 1), 21 word
+# units up to the A2 mark (975 cards) and 22 word units from the A2 mark
+# to the B1 mark (1260 cards), both completion pass 2026-12-18. Every
 # other unit is planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
@@ -26,7 +27,7 @@ schema: 1
 kind: "path"
 id: "pt-path"
 language: "pt"
-description: "Portuguese: the planned path to B1. Written so far: the phrasebook, the first words and 45 word units that Wiktionary could fill, up to the A2 mark (Brazilian Portuguese)."
+description: "Portuguese: the planned path to B1. Written so far: the phrasebook, the first words and 46 word units that Wiktionary could fill, up to the B1 mark (Brazilian Portuguese)."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -364,22 +365,26 @@ units:
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Portuguese on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "pt-health", theme: "health", words: 62 }
+  - decks: ["pt-health", "*"]
+    words: 65
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Portuguese on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Portuguese on the theme health" } }
-  - planned: { id: "pt-feelings", theme: "feelings", words: 62 }
+  - decks: ["pt-feelings", "*"]
+    words: 65
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Portuguese on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Portuguese on the theme feelings" } }
-  - planned: { id: "pt-news", theme: "news", words: 62 }
+  - decks: ["pt-news", "*"]
+    words: 65
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Portuguese on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Portuguese on the theme news" } }
-  - planned: { id: "pt-opinions", theme: "opinions", words: 57 }
+  - decks: ["pt-opinions", "*"]
+    words: 60
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Portuguese on the theme opinions" } }
     reading_passages:
@@ -389,17 +394,20 @@ units:
       - { id: "grammar-subjunctive-heard", text: { "en": "A short spoken passage in Portuguese showing subjunctive present, subjunctive past" } }
     reading_passages:
       - { id: "grammar-subjunctive-text", text: { "en": "A short written text in Portuguese showing subjunctive present, subjunctive past" } }
-  - planned: { id: "pt-travel", theme: "travel", words: 62 }
+  - decks: ["pt-travel", "*"]
+    words: 65
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Portuguese on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Portuguese on the theme travel" } }
-  - planned: { id: "pt-services", theme: "services", words: 51 }
+  - decks: ["pt-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Portuguese on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Portuguese on the theme services" } }
-  - planned: { id: "pt-government", theme: "government", words: 46 }
+  - decks: ["pt-government", "*"]
+    words: 49
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Portuguese on the theme government" } }
     reading_passages:
@@ -409,17 +417,20 @@ units:
       - { id: "grammar-compound-tenses-heard", text: { "en": "A short spoken passage in Portuguese showing compound tenses" } }
     reading_passages:
       - { id: "grammar-compound-tenses-text", text: { "en": "A short written text in Portuguese showing compound tenses" } }
-  - planned: { id: "pt-technology", theme: "technology", words: 56 }
+  - decks: ["pt-technology", "*"]
+    words: 59
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Portuguese on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Portuguese on the theme technology" } }
-  - planned: { id: "pt-careers", theme: "careers", words: 56 }
+  - decks: ["pt-careers", "*"]
+    words: 59
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Portuguese on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Portuguese on the theme careers" } }
-  - planned: { id: "pt-environment", theme: "environment", words: 56 }
+  - decks: ["pt-environment", "*"]
+    words: 59
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Portuguese on the theme environment" } }
     reading_passages:
@@ -429,17 +440,20 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Portuguese showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Portuguese showing relative clauses" } }
-  - planned: { id: "pt-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["pt-agriculture", "*"]
+    words: 59
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Portuguese on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Portuguese on the theme agriculture" } }
-  - planned: { id: "pt-cinema", theme: "cinema", words: 62 }
+  - decks: ["pt-cinema", "*"]
+    words: 65
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Portuguese on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Portuguese on the theme cinema" } }
-  - planned: { id: "pt-arts", theme: "arts", words: 51 }
+  - decks: ["pt-arts", "*"]
+    words: 54
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Portuguese on the theme arts" } }
     reading_passages:
@@ -449,17 +463,20 @@ units:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Portuguese showing passive" } }
     reading_passages:
       - { id: "grammar-passive-text", text: { "en": "A short written text in Portuguese showing passive" } }
-  - planned: { id: "pt-history", theme: "history", words: 51 }
+  - decks: ["pt-history", "*"]
+    words: 54
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Portuguese on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Portuguese on the theme history" } }
-  - planned: { id: "pt-weddings", theme: "weddings", words: 51 }
+  - decks: ["pt-weddings", "*"]
+    words: 54
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Portuguese on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Portuguese on the theme weddings" } }
-  - planned: { id: "pt-sports", theme: "sports", words: 46 }
+  - decks: ["pt-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Portuguese on the theme sports" } }
     reading_passages:
@@ -469,17 +486,20 @@ units:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Portuguese showing conditional clauses" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Portuguese showing conditional clauses" } }
-  - planned: { id: "pt-relationships", theme: "relationships", words: 51 }
+  - decks: ["pt-relationships", "*"]
+    words: 54
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Portuguese on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Portuguese on the theme relationships" } }
-  - planned: { id: "pt-housing", theme: "housing", words: 46 }
+  - decks: ["pt-housing", "*"]
+    words: 49
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Portuguese on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Portuguese on the theme housing" } }
-  - planned: { id: "pt-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["pt-emergencies", "*"]
+    words: 44
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Portuguese on the theme emergencies" } }
     reading_passages:
@@ -489,17 +509,20 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Portuguese showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Portuguese showing reported speech" } }
-  - planned: { id: "pt-law", theme: "law", words: 41 }
+  - decks: ["pt-law", "*"]
+    words: 44
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Portuguese on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Portuguese on the theme law" } }
-  - planned: { id: "pt-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["pt-verbs-4", "*"]
+    words: 75
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Portuguese on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Portuguese on the theme story actions" } }
-  - planned: { id: "pt-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["pt-abstract-words", "*"]
+    words: 65
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Portuguese on the theme ideas and values" } }
     reading_passages:

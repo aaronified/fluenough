@@ -115,7 +115,9 @@ units:
   # j said y, the tapped or rolled r, the five pure vowels, every letter
   # read as written (rule 9) and the stress always on the next-to-last
   # syllable (rule 10).
-  - planned: { id: "eo-sound-differences", grammar: ["sound-differences", "penultimate-stress"], words: 12 }
+  - decks: ["eo-sound-differences-words", "eo-grammar-sound-differences", "eo-grammar-sound-differences-sentences", "eo-grammar-penultimate-stress"]
+    words: 16
+    grammar: ["sound-differences", "penultimate-stress"]
     listening_passages:
       - { id: "sounds-alike", text: { "en": "Pairs said one after the other: ĉu and ŝu, ĝi and ĵi, haro and ĥoro" } }
     reading_passages:
@@ -202,33 +204,45 @@ units:
   # endings over every known root, the article and the plural, the
   # present, negation and questions, the accusative, the possessives,
   # then the first affixes.
-  - planned: { id: "eo-grammar-word-endings", grammar: ["noun-o", "adjective-a", "adverb-e", "infinitive-i"] }
+  - decks: ["eo-grammar-noun-o", "eo-grammar-noun-o-sentences", "eo-grammar-adjective-a", "eo-grammar-adjective-a-sentences", "eo-grammar-adverb-e", "eo-grammar-adverb-e-sentences", "eo-grammar-infinitive-i", "eo-grammar-infinitive-i-sentences"]
+    words: 0
+    grammar: ["noun-o", "adjective-a", "adverb-e", "infinitive-i"]
     listening_passages:
       - { id: "one-root-four-words", text: { "en": "A teacher turns one root into a noun, an adjective, an adverb and a verb: bel-o, bel-a, bel-e, bel-i" } }
     reading_passages:
       - { id: "word-family-chart", text: { "en": "A chart of known roots, each with its -o, -a, -e and -i word" } }
-  - planned: { id: "eo-grammar-article-plural", grammar: ["article-la", "plural-j", "adjective-agreement"] }
+  - decks: ["eo-grammar-article-la", "eo-grammar-article-la-sentences", "eo-grammar-plural-j", "eo-grammar-plural-j-sentences", "eo-grammar-adjective-agreement", "eo-grammar-adjective-agreement-sentences"]
+    words: 0
+    grammar: ["article-la", "plural-j", "adjective-agreement"]
     listening_passages:
       - { id: "the-red-apples", text: { "en": "A child counts the apples on a table: la ruĝa pomo, la ruĝaj pomoj" } }
     reading_passages:
       - { id: "fruit-labels", text: { "en": "Labels on boxes of fruit, one and many" } }
-  - planned: { id: "eo-grammar-present", grammar: ["present-as", "esti"] }
+  - decks: ["eo-grammar-present-as", "eo-grammar-present-as-sentences", "eo-grammar-esti", "eo-grammar-esti-sentences"]
+    words: 0
+    grammar: ["present-as", "esti"]
     listening_passages:
       - { id: "what-we-do-now", text: { "en": "Friends say what they do and where they are now, every verb in -as" } }
     reading_passages:
       - { id: "status-messages", text: { "en": "Short status messages: who is where, doing what" } }
   # Rule 12: one negative in a clause.
-  - planned: { id: "eo-grammar-negation-questions", grammar: ["negation-ne", "chu-questions"] }
+  - decks: ["eo-grammar-negation-ne", "eo-grammar-negation-ne-sentences", "eo-grammar-chu-questions", "eo-grammar-chu-questions-sentences"]
+    words: 0
+    grammar: ["negation-ne", "chu-questions"]
     listening_passages:
       - { id: "yes-or-no", text: { "en": "Asking ĉu questions and answering jes and ne" } }
     reading_passages:
       - { id: "quiz-card", text: { "en": "A short yes-or-no quiz on a café table" } }
-  - planned: { id: "eo-grammar-accusative", grammar: ["accusative-n"] }
+  - decks: ["eo-grammar-accusative-n", "eo-grammar-accusative-n-sentences"]
+    words: 0
+    grammar: ["accusative-n"]
     listening_passages:
       - { id: "who-sees-whom", text: { "en": "Saying who sees, eats and buys what, where the -n shows the object" } }
     reading_passages:
       - { id: "word-order-notes", text: { "en": "The same short sentences in three word orders, all meaning the same" } }
-  - planned: { id: "eo-grammar-possessives", grammar: ["possessive-a"] }
+  - decks: ["eo-grammar-possessive-a", "eo-grammar-possessive-a-sentences"]
+    words: 0
+    grammar: ["possessive-a"]
     listening_passages:
       - { id: "whose-is-it", text: { "en": "Sorting out whose bag, whose book and whose keys are on a table" } }
     reading_passages:
@@ -236,7 +250,9 @@ units:
   # The first affixes, each a table over the roots known: mal- over
   # adjectives and verbs (bona, malbona; fermi, malfermi), -in- over people
   # words (patro, patrino).
-  - planned: { id: "eo-grammar-affixes-mal-in", grammar: ["prefix-mal", "suffix-in"] }
+  - decks: ["eo-grammar-prefix-mal", "eo-grammar-prefix-mal-sentences", "eo-grammar-suffix-in", "eo-grammar-suffix-in-sentences"]
+    words: 0
+    grammar: ["prefix-mal", "suffix-in"]
     listening_passages:
       - { id: "opposites-game", text: { "en": "A game of opposites: one player says a word, the other adds mal-" } }
     reading_passages:
@@ -256,7 +272,9 @@ units:
       - { id: "big-numbers", text: { "en": "Hearing prices, years and phone numbers" } }
     reading_passages:
       - { id: "price-tags", text: { "en": "Price tags and a bus-route number board" } }
-  - planned: { id: "eo-grammar-numbers", grammar: ["number-compounds", "ordinal-a"] }
+  - decks: ["eo-grammar-number-compounds", "eo-grammar-number-compounds-sentences", "eo-grammar-ordinal-a", "eo-grammar-ordinal-a-sentences"]
+    words: 0
+    grammar: ["number-compounds", "ordinal-a"]
     listening_passages:
       - { id: "first-second-third", text: { "en": "A race is announced: who came first, second and third" } }
     reading_passages:
@@ -280,7 +298,9 @@ units:
     reading_passages:
       - { id: "menu-card", text: { "en": "A restaurant menu card with dishes and prices" } }
   # The two other tenses, as regular as the present: -is and -os.
-  - planned: { id: "eo-grammar-past-future", grammar: ["past-is", "future-os"] }
+  - decks: ["eo-grammar-past-is", "eo-grammar-past-is-sentences", "eo-grammar-future-os", "eo-grammar-future-os-sentences"]
+    words: 0
+    grammar: ["past-is", "future-os"]
     listening_passages:
       - { id: "yesterday-and-tomorrow", text: { "en": "Saying what you did yesterday and what you will do tomorrow" } }
     reading_passages:
@@ -298,7 +318,9 @@ units:
     reading_passages:
       - { id: "simple-map", text: { "en": "A simple map with a route in words" } }
   # Rule 8: a preposition takes the nominative.
-  - planned: { id: "eo-grammar-prepositions", grammar: ["prepositions"] }
+  - decks: ["eo-grammar-prepositions", "eo-grammar-prepositions-sentences"]
+    words: 0
+    grammar: ["prepositions"]
     listening_passages:
       - { id: "where-it-is", text: { "en": "Saying where things are: en, sur, sub, apud, antaŭ, malantaŭ" } }
     reading_passages:
@@ -317,7 +339,9 @@ units:
       - { id: "street-signs", text: { "en": "Signs along a street: pharmacy, school, bank, post office" } }
   # The correlatives' first half: the ki- (what, which, where) and ti-
   # (that, there, then) columns, each row of the table a rule cell.
-  - planned: { id: "eo-grammar-correlatives-ki-ti", grammar: ["correlatives-ki", "correlatives-ti"] }
+  - decks: ["eo-grammar-correlatives-ki", "eo-grammar-correlatives-ki-sentences", "eo-grammar-correlatives-ti", "eo-grammar-correlatives-ti-sentences"]
+    words: 0
+    grammar: ["correlatives-ki", "correlatives-ti"]
     listening_passages:
       - { id: "kie-tie", text: { "en": "Questions with kio, kie, kiam and kiu answered with tio, tie, tiam and tiu" } }
     reading_passages:
@@ -329,7 +353,9 @@ units:
     reading_passages:
       - { id: "flat-advert", text: { "en": "A short advert for a flat to rent" } }
   # -et- and -eg- over known nouns and adjectives: domo, dometo, domego.
-  - planned: { id: "eo-grammar-affixes-et-eg", grammar: ["suffix-et", "suffix-eg"] }
+  - decks: ["eo-grammar-suffix-et", "eo-grammar-suffix-et-sentences", "eo-grammar-suffix-eg", "eo-grammar-suffix-eg-sentences"]
+    words: 0
+    grammar: ["suffix-et", "suffix-eg"]
     listening_passages:
       - { id: "little-and-huge", text: { "en": "A child describes a tiny house and a huge dog: dometo, hundego" } }
     reading_passages:
@@ -341,7 +367,9 @@ units:
     reading_passages:
       - { id: "opening-hours", text: { "en": "The opening hours on a shop door" } }
   # povi, voli and devi with an infinitive.
-  - planned: { id: "eo-grammar-modal-verbs", grammar: ["modal-infinitive"] }
+  - decks: ["eo-grammar-modal-infinitive", "eo-grammar-modal-infinitive-sentences"]
+    words: 0
+    grammar: ["modal-infinitive"]
     listening_passages:
       - { id: "can-want-must", text: { "en": "Saying what you can, want and must do this weekend" } }
     reading_passages:
@@ -362,7 +390,9 @@ units:
     reading_passages:
       - { id: "daily-timetable", text: { "en": "A timetable for a day: wake, work, eat, sleep" } }
   # The volitive -u: commands, wishes and ke with -u.
-  - planned: { id: "eo-grammar-volitive", grammar: ["volitive-u"] }
+  - decks: ["eo-grammar-volitive-u", "eo-grammar-volitive-u-sentences"]
+    words: 0
+    grammar: ["volitive-u"]
     listening_passages:
       - { id: "class-instructions", text: { "en": "A teacher gives short instructions in class: sidu, aŭskultu, skribu" } }
     reading_passages:
@@ -375,7 +405,9 @@ units:
       - { id: "wall-calendar", text: { "en": "A wall calendar with appointments" } }
   # The correlatives' other three columns: i- (some), ĉi- (every) and
   # neni- (no), completing the table.
-  - planned: { id: "eo-grammar-correlatives-full", grammar: ["correlatives-i", "correlatives-chi", "correlatives-neni"] }
+  - decks: ["eo-grammar-correlatives-i", "eo-grammar-correlatives-i-sentences", "eo-grammar-correlatives-chi", "eo-grammar-correlatives-chi-sentences", "eo-grammar-correlatives-neni", "eo-grammar-correlatives-neni-sentences"]
+    words: 0
+    grammar: ["correlatives-i", "correlatives-chi", "correlatives-neni"]
     listening_passages:
       - { id: "someone-everyone-no-one", text: { "en": "Looking for a lost cat: iu saw it somewhere, nobody saw it, everyone looked everywhere" } }
     reading_passages:
@@ -388,7 +420,9 @@ units:
       - { id: "shop-offer-sign", text: { "en": "A clothes shop's sign with its offers" } }
   # Places and people from known roots: lerni, lernejo; vendi, vendisto;
   # juna, junulo; Kanado, kanadano.
-  - planned: { id: "eo-grammar-affixes-place-person", grammar: ["suffix-ej", "suffix-ist", "suffix-ul", "suffix-an"] }
+  - decks: ["eo-grammar-suffix-ej", "eo-grammar-suffix-ej-sentences", "eo-grammar-suffix-ist", "eo-grammar-suffix-ist-sentences", "eo-grammar-suffix-ul", "eo-grammar-suffix-ul-sentences", "eo-grammar-suffix-an", "eo-grammar-suffix-an-sentences"]
+    words: 0
+    grammar: ["suffix-ej", "suffix-ist", "suffix-ul", "suffix-an"]
     listening_passages:
       - { id: "who-works-where", text: { "en": "Children guess who works where: the baker in the bakery, the teacher in the school" } }
     reading_passages:
@@ -407,7 +441,9 @@ units:
       - { id: "weather-message", text: { "en": "A message to a friend about the weather" } }
   # Rule 13: the accusative of direction, en la domo (in) and en la domon
   # (into); hejmen, Parizon.
-  - planned: { id: "eo-grammar-direction-accusative", grammar: ["direction-accusative"] }
+  - decks: ["eo-grammar-direction-accusative", "eo-grammar-direction-accusative-sentences"]
+    words: 0
+    grammar: ["direction-accusative"]
     listening_passages:
       - { id: "in-or-into", text: { "en": "A cat runs in the garden, then into the house" } }
     reading_passages:
@@ -420,7 +456,9 @@ units:
       - { id: "lost-property-list", text: { "en": "A lost-property list at a railway station" } }
   # Tools, groups and holders from known roots: tranĉi, tranĉilo; arbo,
   # arbaro; mono, monujo.
-  - planned: { id: "eo-grammar-affixes-tool-group", grammar: ["suffix-il", "suffix-ar", "suffix-uj"] }
+  - decks: ["eo-grammar-suffix-il", "eo-grammar-suffix-il-sentences", "eo-grammar-suffix-ar", "eo-grammar-suffix-ar-sentences", "eo-grammar-suffix-uj", "eo-grammar-suffix-uj-sentences"]
+    words: 0
+    grammar: ["suffix-il", "suffix-ar", "suffix-uj"]
     listening_passages:
       - { id: "what-is-it-for", text: { "en": "Naming kitchen things by what they do: tranĉilo, kombilo, sukerujo" } }
     reading_passages:
@@ -432,7 +470,9 @@ units:
     reading_passages:
       - { id: "price-list", text: { "en": "A shop's price list and its offers" } }
   # si and sia, the reflexive, against li and lia.
-  - planned: { id: "eo-grammar-reflexive", grammar: ["reflexive-si", "possessive-sia"] }
+  - decks: ["eo-grammar-reflexive-si", "eo-grammar-reflexive-si-sentences", "eo-grammar-possessive-sia", "eo-grammar-possessive-sia-sentences"]
+    words: 0
+    grammar: ["reflexive-si", "possessive-sia"]
     listening_passages:
       - { id: "getting-ready", text: { "en": "Saying what each person does to themselves in the morning: wash, dress" } }
     reading_passages:
@@ -450,7 +490,9 @@ units:
     reading_passages:
       - { id: "recipe-card", text: { "en": "A recipe card with its steps" } }
   # Rule 3: pli, plej and ol.
-  - planned: { id: "eo-grammar-comparison", grammar: ["comparison-pli-ol", "superlative-plej"] }
+  - decks: ["eo-grammar-comparison-pli-ol", "eo-grammar-comparison-pli-ol-sentences", "eo-grammar-superlative-plej", "eo-grammar-superlative-plej-sentences"]
+    words: 0
+    grammar: ["comparison-pli-ol", "superlative-plej"]
     listening_passages:
       - { id: "which-is-better", text: { "en": "Two friends compare two phones" } }
     reading_passages:
@@ -462,7 +504,9 @@ units:
     reading_passages:
       - { id: "class-timetable", text: { "en": "A school timetable" } }
   # ge- (both sexes), re- (again, back) and ek- (start) over known roots.
-  - planned: { id: "eo-grammar-affixes-ge-re-ek", grammar: ["prefix-ge", "prefix-re", "prefix-ek"] }
+  - decks: ["eo-grammar-prefix-ge", "eo-grammar-prefix-ge-sentences", "eo-grammar-prefix-re", "eo-grammar-prefix-re-sentences", "eo-grammar-prefix-ek", "eo-grammar-prefix-ek-sentences"]
+    words: 0
+    grammar: ["prefix-ge", "prefix-re", "prefix-ek"]
     listening_passages:
       - { id: "coming-back", text: { "en": "Parents and children come back home and start to eat: gepatroj, reveni, ekmanĝi" } }
     reading_passages:
@@ -474,7 +518,9 @@ units:
     reading_passages:
       - { id: "club-poster", text: { "en": "A poster for a sports and music club" } }
   # The conditional -us, on its own; se with -us comes in B1.
-  - planned: { id: "eo-grammar-conditional", grammar: ["conditional-us"] }
+  - decks: ["eo-grammar-conditional-us", "eo-grammar-conditional-us-sentences"]
+    words: 0
+    grammar: ["conditional-us"]
     listening_passages:
       - { id: "what-would-you-like", text: { "en": "Saying politely what you would like and what you would do" } }
     reading_passages:
@@ -488,7 +534,9 @@ units:
   # -ig- (make, cause) and -iĝ- (become, get), over known verbs and
   # adjectives: the transitive and intransitive pairs (komenci,
   # komenciĝi; pura, purigi).
-  - planned: { id: "eo-grammar-ig-igh", grammar: ["suffix-ig", "suffix-igh"] }
+  - decks: ["eo-grammar-suffix-ig", "eo-grammar-suffix-ig-sentences", "eo-grammar-suffix-igh", "eo-grammar-suffix-igh-sentences"]
+    words: 0
+    grammar: ["suffix-ig", "suffix-igh"]
     listening_passages:
       - { id: "it-starts", text: { "en": "A concert: someone starts the music, and the music starts" } }
     reading_passages:
@@ -508,7 +556,9 @@ units:
   # The action, the possible and the inclined, over known verbs: kuri,
   # kurado; manĝi, manĝebla; labori, laborema. With the number suffixes
   # of rule 4: duobla, duono, duope.
-  - planned: { id: "eo-grammar-affixes-ad-ebl-em", grammar: ["suffix-ad", "suffix-ebl", "suffix-em", "affixes-number"] }
+  - decks: ["eo-grammar-suffix-ad", "eo-grammar-suffix-ad-sentences", "eo-grammar-suffix-ebl", "eo-grammar-suffix-ebl-sentences", "eo-grammar-suffix-em", "eo-grammar-suffix-em-sentences", "eo-grammar-affixes-number", "eo-grammar-affixes-number-sentences"]
+    words: 0
+    grammar: ["suffix-ad", "suffix-ebl", "suffix-em", "affixes-number"]
     listening_passages:
       - { id: "is-it-edible", text: { "en": "Children ask which mushrooms are edible and who is hard-working" } }
     reading_passages:
@@ -532,7 +582,9 @@ units:
     reading_passages:
       - { id: "train-timetable", text: { "en": "A train timetable and a platform notice" } }
   # kaj, sed, aŭ, ĉar, se, kvankam, and ke clauses.
-  - planned: { id: "eo-grammar-conjunctions", grammar: ["conjunctions", "ke-clauses"] }
+  - decks: ["eo-grammar-conjunctions", "eo-grammar-conjunctions-sentences", "eo-grammar-ke-clauses", "eo-grammar-ke-clauses-sentences"]
+    words: 0
+    grammar: ["conjunctions", "ke-clauses"]
     listening_passages:
       - { id: "because-and-but", text: { "en": "Saying why you are late, and that you are sorry" } }
     reading_passages:
@@ -572,7 +624,9 @@ units:
       - { id: "clinic-notice", text: { "en": "A notice at the clinic" } }
   # The active participles: -ant- (doing), -int- (having done) and -ont-
   # (about to do), as adjectives and nouns (leganto).
-  - planned: { id: "eo-grammar-participles-active", grammar: ["participle-ant", "participle-int", "participle-ont"] }
+  - decks: ["eo-grammar-participle-ant", "eo-grammar-participle-ant-sentences", "eo-grammar-participle-int", "eo-grammar-participle-int-sentences", "eo-grammar-participle-ont", "eo-grammar-participle-ont-sentences"]
+    words: 0
+    grammar: ["participle-ant", "participle-int", "participle-ont"]
     listening_passages:
       - { id: "the-sleeping-child", text: { "en": "Describing people by what they are doing, have done and are about to do" } }
     reading_passages:
@@ -584,7 +638,9 @@ units:
     reading_passages:
       - { id: "letter-to-a-friend", text: { "en": "A letter to a friend about worries and hopes" } }
   # The passive participles: -at-, -it- and -ot-.
-  - planned: { id: "eo-grammar-participles-passive", grammar: ["participle-at", "participle-it", "participle-ot"] }
+  - decks: ["eo-grammar-participle-at", "eo-grammar-participle-at-sentences", "eo-grammar-participle-it", "eo-grammar-participle-it-sentences", "eo-grammar-participle-ot", "eo-grammar-participle-ot-sentences"]
+    words: 0
+    grammar: ["participle-at", "participle-it", "participle-ot"]
     listening_passages:
       - { id: "done-and-to-be-done", text: { "en": "A list read aloud: what is being done, what was done, what is to be done" } }
     reading_passages:
@@ -603,7 +659,9 @@ units:
       - { id: "readers-letters", text: { "en": "Two short letters to a magazine" } }
   # esti with a participle: estas farita, estis farata, estos farinta;
   # the passive with de.
-  - planned: { id: "eo-grammar-compound-tenses", grammar: ["compound-tenses", "passive-esti"] }
+  - decks: ["eo-grammar-compound-tenses", "eo-grammar-compound-tenses-sentences", "eo-grammar-passive-esti", "eo-grammar-passive-esti-sentences"]
+    words: 0
+    grammar: ["compound-tenses", "passive-esti"]
     listening_passages:
       - { id: "it-was-built", text: { "en": "A guide says when a bridge was built and by whom" } }
     reading_passages:
@@ -615,7 +673,9 @@ units:
     reading_passages:
       - { id: "itinerary", text: { "en": "A two-day trip itinerary" } }
   # kiu, kiun, kies, kie and kiam as relatives, with their ti- partners.
-  - planned: { id: "eo-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["eo-grammar-relative-clauses", "eo-grammar-relative-clauses-sentences"]
+    words: 0
+    grammar: ["relative-clauses"]
     listening_passages:
       - { id: "the-woman-who-came", text: { "en": "Describing people by what they did: the one who came, the one whose bag was lost" } }
     reading_passages:
@@ -634,7 +694,9 @@ units:
       - { id: "form-instructions", text: { "en": "Instructions on an application form" } }
   # Abstract nouns and things from known roots: bona, boneco; trinki,
   # trinkaĵo; and -ism-.
-  - planned: { id: "eo-grammar-affixes-ec-ajh", grammar: ["suffix-ec", "suffix-ajh", "suffix-ism"] }
+  - decks: ["eo-grammar-suffix-ec", "eo-grammar-suffix-ec-sentences", "eo-grammar-suffix-ajh", "eo-grammar-suffix-ajh-sentences", "eo-grammar-suffix-ism", "eo-grammar-suffix-ism-sentences"]
+    words: 0
+    grammar: ["suffix-ec", "suffix-ajh", "suffix-ism"]
     listening_passages:
       - { id: "goodness-and-sweets", text: { "en": "A talk about kindness, freedom and the sweets on the table" } }
     reading_passages:
@@ -652,7 +714,9 @@ units:
     reading_passages:
       - { id: "job-advert", text: { "en": "A job advert" } }
   # ĉu in an indirect question: Mi ne scias, ĉu li venos.
-  - planned: { id: "eo-grammar-indirect-questions", grammar: ["indirect-questions"] }
+  - decks: ["eo-grammar-indirect-questions", "eo-grammar-indirect-questions-sentences"]
+    words: 0
+    grammar: ["indirect-questions"]
     listening_passages:
       - { id: "i-dont-know-if", text: { "en": "Saying what you do not know: whether, where and when" } }
     reading_passages:
@@ -670,7 +734,9 @@ units:
     reading_passages:
       - { id: "film-review", text: { "en": "A short film review" } }
   # The participles as adverbs: -ante, -inte, -onte (Manĝinte, li foriris).
-  - planned: { id: "eo-grammar-adverbial-participles", grammar: ["participle-adverbs"] }
+  - decks: ["eo-grammar-participle-adverbs", "eo-grammar-participle-adverbs-sentences"]
+    words: 0
+    grammar: ["participle-adverbs"]
     listening_passages:
       - { id: "having-eaten", text: { "en": "Telling the steps of an evening: having eaten, walking home, about to sleep" } }
     reading_passages:
@@ -689,7 +755,9 @@ units:
       - { id: "museum-card", text: { "en": "A museum card about a ruler" } }
   # Rank, offspring and the undoing prefixes over known roots: lernejo,
   # lernejestro; kato, katido; edzo, eksedzo; doni, disdoni.
-  - planned: { id: "eo-grammar-affixes-estr-id-eks-dis", grammar: ["suffix-estr", "suffix-id", "prefix-eks", "prefix-dis"] }
+  - decks: ["eo-grammar-suffix-estr", "eo-grammar-suffix-estr-sentences", "eo-grammar-suffix-id", "eo-grammar-suffix-id-sentences", "eo-grammar-prefix-eks", "eo-grammar-prefix-eks-sentences", "eo-grammar-prefix-dis", "eo-grammar-prefix-dis-sentences"]
+    words: 0
+    grammar: ["suffix-estr", "suffix-id", "prefix-eks", "prefix-dis"]
     listening_passages:
       - { id: "kittens-and-heads", text: { "en": "A head teacher hands out kittens born at the school" } }
     reading_passages:
@@ -701,7 +769,9 @@ units:
     reading_passages:
       - { id: "festival-invitation", text: { "en": "An invitation to a festival meal" } }
   # se with -us for what is not so: Se mi havus tempon, mi venus.
-  - planned: { id: "eo-grammar-se-clauses", grammar: ["se-clauses"] }
+  - decks: ["eo-grammar-se-clauses", "eo-grammar-se-clauses-sentences"]
+    words: 0
+    grammar: ["se-clauses"]
     listening_passages:
       - { id: "rain-plans", text: { "en": "A friend's plans if it rains, and what they would do if it did not" } }
     reading_passages:
@@ -721,7 +791,9 @@ units:
   # Rule 11, word building in full: compounds of known roots (vaporŝipo,
   # fervojo), prepositions as prefixes (eniri, elpreni), and a root taking
   # the ending its sense needs.
-  - planned: { id: "eo-grammar-word-building", grammar: ["compound-words", "preposition-prefixes"] }
+  - decks: ["eo-grammar-compound-words", "eo-grammar-compound-words-sentences", "eo-grammar-preposition-prefixes", "eo-grammar-preposition-prefixes-sentences"]
+    words: 0
+    grammar: ["compound-words", "preposition-prefixes"]
     listening_passages:
       - { id: "guess-the-word", text: { "en": "A word game: guessing new words built from roots everyone knows" } }
     reading_passages:
@@ -739,7 +811,9 @@ units:
     reading_passages:
       - { id: "safety-notice", text: { "en": "A safety notice in a building" } }
   # Esperanto keeps the tense of what was said: Li diris, ke li venos.
-  - planned: { id: "eo-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["eo-grammar-reported-speech", "eo-grammar-reported-speech-sentences"]
+    words: 0
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "he-said-that", text: { "en": "Telling someone what a third person said" } }
     reading_passages:
@@ -758,7 +832,9 @@ units:
       - { id: "short-story", text: { "en": "A short story with a turn" } }
   # The attitude suffixes over known roots: leginda, domaĉo, and the
   # free -um- (kolumo, plenumi).
-  - planned: { id: "eo-grammar-affixes-ind-ach-um", grammar: ["suffix-ind", "suffix-ach", "suffix-um"] }
+  - decks: ["eo-grammar-suffix-ind", "eo-grammar-suffix-ind-sentences", "eo-grammar-suffix-ach", "eo-grammar-suffix-ach-sentences", "eo-grammar-suffix-um", "eo-grammar-suffix-um-sentences"]
+    words: 0
+    grammar: ["suffix-ind", "suffix-ach", "suffix-um"]
     listening_passages:
       - { id: "worth-seeing", text: { "en": "Friends say which sights are worth seeing and which hotel was awful" } }
     reading_passages:
@@ -771,7 +847,9 @@ units:
       - { id: "opinion-column", text: { "en": "A short opinion column" } }
   # Rules 14 and 16: je, the preposition of no fixed meaning, and the
   # elided l' and -o' of songs and poems.
-  - planned: { id: "eo-grammar-je-elision", grammar: ["preposition-je", "elision"] }
+  - decks: ["eo-grammar-preposition-je", "eo-grammar-preposition-je-sentences", "eo-grammar-elision"]
+    words: 0
+    grammar: ["preposition-je", "elision"]
     listening_passages:
       - { id: "at-what-time", text: { "en": "Asking at what time things happen: je la tria" } }
     reading_passages:
@@ -796,7 +874,9 @@ units:
       - { id: "newspaper-feature", text: { "en": "A newspaper feature with a short interview" } }
   # Rule 15: a foreign word takes Esperanto spelling and endings (teatro,
   # komputilo), and a proper name may keep its own.
-  - planned: { id: "eo-grammar-foreign-words", grammar: ["foreign-words"] }
+  - decks: ["eo-grammar-foreign-words"]
+    words: 0
+    grammar: ["foreign-words"]
     listening_passages:
       - { id: "international-words", text: { "en": "Spotting international words in a radio talk: teatro, telefono, kafo" } }
     reading_passages:

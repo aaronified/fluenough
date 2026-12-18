@@ -1,0 +1,78 @@
+# Sources read: 8 entries; glosses, IPA and etymology parts from English Wiktionary (kaikki.org dump of 2026-10-30); example sentences from Tatoeba (epo-eng pairs, downloaded 2026-12-18); rule text from English Wikipedia.
+schema: 1
+id: "eo-grammar-possessive-a"
+part: "core"
+kind: "grammar"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Esperanto grammar, vocabulary, phonology and orthography) and glosses, IPA and etymology from English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, or from Wiktionary entries."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "mia"
+      key: "mia"
+      ipa: "ˈmia"
+      forms:
+        "marker": "mia"
+        "example": "Mia patro ne manĝas multe da fruktoj."
+    - lemma: "via"
+      key: "via"
+      ipa: "ˈvia"
+      forms:
+        "marker": "via"
+        "example": "Vi ambaŭ eraras - vi kaj via frato."
+    - lemma: "lia"
+      key: "lia"
+      ipa: "ˈlia"
+      forms:
+        "marker": "lia"
+        "example": "Pasis unu jaro de post lia alveno."
+      ipas:
+        "marker": "ˈlia"
+        "example": "ˈpasis ˈunu ˈjaro de post ˈlia alˈveno"
+    - lemma: "ŝia"
+      key: "sia"
+      ipa: "ˈʃia"
+      forms:
+        "marker": "ŝia"
+        "example": "Sen ŝia helpo, mi ne povus sukcesi."
+      ipas:
+        "marker": "ˈʃia"
+        "example": "sen ˈʃia ˈhelpo mi ne ˈpovus sukˈt͡sesi"
+    - lemma: "ĝia"
+      key: "gia"
+      ipa: "ˈd͡ʒia"
+      forms:
+        "marker": "ĝia"
+        "example": "Ĝia koloro estas flava."
+      ipas:
+        "marker": "ˈd͡ʒia"
+        "example": "ˈd͡ʒia koˈloro ˈestas ˈflava"
+    - lemma: "nia"
+      key: "nia"
+      ipa: "ˈnia"
+      forms:
+        "marker": "nia"
+        "example": "Ili ne bezonis paroli pri nia lernejo."
+      ipas:
+        "marker": "ˈnia"
+        "example": "ˈili ne beˈzonis paˈroli pri ˈnia lerˈnejo"
+    - lemma: "ilia"
+      key: "ilia"
+      ipa: "iˈlia"
+      forms:
+        "marker": "ilia"
+        "example": "Vi ne povas kalkuli je ilia helpo."
+      ipas:
+        "marker": "iˈlia"
+        "example": "vi ne ˈpovas kalˈkuli je iˈlia ˈhelpo"
+    - lemma: "onia"
+      key: "onia"
+      ipa: "oˈnia"
+      forms:
+        "marker": "onia"
+        "example": "Tiu kanto restas en onia kapo."
+      ipas:
+        "marker": "oˈnia"
+        "example": "ˈtiu ˈkanto ˈrestas en oˈnia ˈkapo"

@@ -1,0 +1,100 @@
+# Sources read: Tatoeba Esperanto sentences with an English translation (downloads.tatoeba.org, 2026-12-18), each word resolved to a course card or to a Wiktionary lemma.
+schema: 1
+id: "eo-grammar-prefix-re-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "eo-11514"
+    target: "Atendu min ĉi tie, ĝis mi revenos."
+    ipa: "aˈtendu min t͡ʃi ˈtie d͡ʒis mi reˈvenos"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Atendu", ref: "eo-0355" }, { word: "min", ref: "eo-0003" }, { word: "ĉi", ref: "eo-0179" }, { word: "tie", ref: "eo-0185" }, { word: "ĝis", ref: "eo-0325" }, { word: "mi", ref: "eo-0003" }, { word: "revenos", ref: "eo-1667" }]
+  - id: "eo-11515"
+    target: "Mi kredas ke li neniam plu revenos."
+    ipa: "mi ˈkredas ke li neˈniam plu reˈvenos"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "kredas", ref: "eo-0169" }, { word: "ke", ref: "eo-0172" }, { word: "li", ref: "eo-0032" }, { word: "neniam", ref: "eo-0205" }, { word: "plu", ref: "eo-0200" }, { word: "revenos", ref: "eo-1667" }]
+  - id: "eo-11516"
+    target: "Mi petas, ĉu vi povas tion rediri?"
+    ipa: "mi ˈpetas t͡ʃu vi ˈpovas ˈtion reˈdiri"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "petas", ref: "eo-0332" }, { word: "ĉu", ref: "eo-0198" }, { word: "vi", ref: "eo-0004" }, { word: "povas", ref: "eo-0128" }, { word: "tion", ref: "eo-0038" }, { word: "rediri", base: "rediri" }]
+  - id: "eo-11517"
+    target: "Surprizis min, ke ŝi tuj rekonis min."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Surprizis", ref: "eo-1579" }, { word: "min", ref: "eo-0003" }, { word: "ke", ref: "eo-0172" }, { word: "ŝi", ref: "eo-0037" }, { word: "tuj", ref: "eo-0203" }, { word: "rekonis", base: "rekoni" }]
+  - id: "eo-11518"
+    target: "Kion vi diris, vi ne povas repreni."
+    ipa: "ˈkion vi ˈdiris vi ne ˈpovas reˈpreni"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kion", ref: "eo-0040" }, { word: "vi", ref: "eo-0004" }, { word: "diris", ref: "eo-0142" }, { word: "ne", ref: "eo-0002" }, { word: "povas", ref: "eo-0128" }, { word: "repreni", base: "repreni" }]
+  - id: "eo-11519"
+    target: "Kaj mi rekonstruos ĝin post tri tagoj."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kaj", ref: "eo-0010" }, { word: "mi", ref: "eo-0003" }, { word: "rekonstruos", base: "rekonstrui" }, { word: "ĝin", ref: "eo-0034" }, { word: "post", ref: "eo-0313" }, { word: "tri", ref: "eo-0071" }, { word: "tagoj", ref: "eo-0578" }]
+  - id: "eo-11520"
+    target: "Vi ne povas reteni min ĉi tie."
+    ipa: "vi ne ˈpovas reˈteni min t͡ʃi ˈtie"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vi", ref: "eo-0004" }, { word: "ne", ref: "eo-0002" }, { word: "povas", ref: "eo-0128" }, { word: "reteni", base: "reteni" }, { word: "min", ref: "eo-0003" }, { word: "ĉi", ref: "eo-0179" }, { word: "tie", ref: "eo-0185" }]
+  - id: "eo-11521"
+    target: "Mi petas, ĉu vi povas rediri tion?"
+    ipa: "mi ˈpetas t͡ʃu vi ˈpovas reˈdiri ˈtion"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "petas", ref: "eo-0332" }, { word: "ĉu", ref: "eo-0198" }, { word: "vi", ref: "eo-0004" }, { word: "povas", ref: "eo-0128" }, { word: "rediri", base: "rediri" }, { word: "tion", ref: "eo-0038" }]
+  - id: "eo-11522"
+    target: "Nun, ni reiru tien, kie ni estis."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nun", ref: "eo-0192" }, { word: "ni", ref: "eo-0048" }, { word: "reiru", base: "reiri" }, { word: "tien", ref: "eo-1145" }, { word: "kie", ref: "eo-0186" }, { word: "estis", ref: "eo-0126" }]
+  - id: "eo-11523"
+    target: "Ĉu vi ankoraŭ ne redonis tiujn librojn?"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ĉu", ref: "eo-0198" }, { word: "vi", ref: "eo-0004" }, { word: "ankoraŭ", ref: "eo-0194" }, { word: "ne", ref: "eo-0002" }, { word: "redonis", base: "redoni" }, { word: "tiujn", ref: "eo-0033" }, { word: "librojn", ref: "eo-0701" }]
+  - id: "eo-11524"
+    target: "Mi tiel ĝojas, ke mi revidas vin."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mi", ref: "eo-0003" }, { word: "tiel", ref: "eo-0188" }, { word: "ĝojas", ref: "eo-0395" }, { word: "ke", ref: "eo-0172" }, { word: "revidas", base: "revidi" }, { word: "vin", ref: "eo-0004" }]
+  - id: "eo-11525"
+    target: "Redonu al mi unu dolaron, mi petas."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Redonu", base: "redoni" }, { word: "al", ref: "eo-0293" }, { word: "mi", ref: "eo-0003" }, { word: "unu", ref: "eo-0007" }, { word: "dolaron", ref: "eo-0446" }, { word: "petas", ref: "eo-0332" }]

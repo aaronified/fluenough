@@ -1,0 +1,81 @@
+# Sources read: 9 entries; glosses, IPA and etymology parts from English Wiktionary (kaikki.org dump of 2026-10-30); example sentences from Tatoeba (epo-eng pairs, downloaded 2026-12-18); rule text from English Wikipedia.
+schema: 1
+id: "eo-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "eo", iso639_3: "epo", name: "Esperanto", script: "latin", tts: "eo", icon: "Eo" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules from English Wikipedia (Esperanto grammar, vocabulary, phonology and orthography) and glosses, IPA and etymology from English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-18, or from Wiktionary entries."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "homoj, kiuj atendis"
+      key: "homoj-kiuj-atendis"
+      forms:
+        "marker": "homoj, kiuj atendis"
+        "example": "Estis tri homoj, kiuj atendis antaŭ mi."
+      ipas:
+        "marker": "ˈhomoi̯ ˈkiui̯ aˈtendis"
+        "example": "ˈestis tri ˈhomoi̯ ˈkiui̯ aˈtendis ˈantau̯ mi"
+    - lemma: "muziko, kion mi"
+      key: "muziko-kion-mi"
+      forms:
+        "marker": "muziko, kion mi"
+        "example": "Ĉu tio estas muziko, kion mi aŭdas?"
+      ipas:
+        "marker": "muˈziko ˈkion mi"
+        "example": "t͡ʃu ˈtio ˈestas muˈziko ˈkion mi ˈau̯das"
+    - lemma: "viro, kiu parolas"
+      key: "viro-kiu-parolas"
+      forms:
+        "marker": "viro, kiu parolas"
+        "example": "Li estas viro, kiu parolas kun neniu."
+      ipas:
+        "marker": "ˈviro ˈkiu paˈrolas"
+        "example": "li ˈestas ˈviro ˈkiu paˈrolas kun neˈniu"
+    - lemma: "viro, kia estas"
+      key: "viro-kia-estas"
+      forms:
+        "marker": "viro, kia estas"
+        "example": "Tia viro, kia estas mi, bezonas ĉapelon."
+      ipas:
+        "marker": "ˈviro ˈkia ˈestas"
+        "example": "ˈtia ˈviro ˈkia ˈestas mi beˈzonas t͡ʃaˈpelon"
+    - lemma: "okulojn, kiajn neniu"
+      key: "okulojn-kiajn-neniu"
+      forms:
+        "marker": "okulojn, kiajn neniu"
+        "example": "Ŝi havas okulojn, kiajn neniu iam vidis."
+      ipas:
+        "marker": "oˈkuloi̯n ˈkiai̯n neˈniu"
+        "example": "ʃi ˈhavas oˈkuloi̯n ˈkiai̯n neˈniu ˈiam ˈvidis"
+    - lemma: "amikon, kies patro"
+      key: "amikon-kies-patro"
+      forms:
+        "marker": "amikon, kies patro"
+        "example": "Mi havas amikon, kies patro estas kuracisto."
+      ipas:
+        "marker": "aˈmikon ˈkies ˈpatro"
+        "example": "mi ˈhavas aˈmikon ˈkies ˈpatro ˈestas kuraˈt͡sisto"
+    - lemma: "persono, kian vi"
+      key: "persono-kian-vi"
+      forms:
+        "marker": "persono, kian vi"
+        "example": "Li estis tia persono, kian vi povas fidi."
+      ipas:
+        "marker": "perˈsono ˈkian vi"
+        "example": "li ˈestis ˈtia perˈsono ˈkian vi ˈpovas ˈfidi"
+    - lemma: "ideon, kio sekvos"
+      key: "ideon-kio-sekvos"
+      forms:
+        "marker": "ideon, kio sekvos"
+        "example": "Mi ne havis ian ajn ideon, kio sekvos."
+      ipas:
+        "marker": "iˈdeon ˈkio ˈsekvos"
+        "example": "mi ne ˈhavis ˈian ai̯n iˈdeon ˈkio ˈsekvos"
+    - lemma: "librojn, kiaj estas"
+      key: "librojn-kiaj-estas"
+      forms:
+        "marker": "librojn, kiaj estas"
+        "example": "Legu tiajn librojn, kiaj estas utilaj al vi."
