@@ -1,0 +1,141 @@
+# Sources read: 15 words, glosses and IPA from English Wiktionary entries; 4 Wiktionary examples, 11 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-tense-markers"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "đã"
+      key: "da"
+      ipa: "ʔɗaː˦ˀ˥"
+      forms:
+        "marker": "đã"
+        "example": "Tôi đã có thể làm được."
+      ipas:
+        "marker": "ʔɗaː˦ˀ˥"
+        "example": "toi˧˧ ʔɗaː˦ˀ˥ kɔ˧˦ tʰe˧˩ laːm˨˩ ʔɗɨək̚˧˨ʔ"
+    - lemma: "đang"
+      key: "dang"
+      ipa: "ʔɗaːŋ˧˧"
+      forms:
+        "marker": "đang"
+        "example": "Tao nhớ lúc đó nó đang chơi ngoài sân."
+      ipas:
+        "marker": "ʔɗaːŋ˧˧"
+        "example": "taːw˧˧ ɲəː˧˦ lʊwk͡p̚˧˦ ʔɗɔ˧˦ nɔ˧˦ ʔɗaːŋ˧˧ t͡ɕəːj˧˧ ŋwaːj˨˩ sən˧˧"
+    - lemma: "sẽ"
+      key: "se"
+      ipa: "sɛ˦ˀ˥"
+      forms:
+        "marker": "sẽ"
+        "example": "Hội nghị sẽ diễn ra vào tháng 8 tại toà thị chính."
+    - lemma: "vừa"
+      key: "vua"
+      ipa: "vɨə˨˩"
+      forms:
+        "marker": "vừa"
+        "example": "Người đưa thư vừa mới đến."
+      ipas:
+        "marker": "vɨə˨˩"
+        "example": "ŋɨəj˨˩ ʔɗɨə˧˧ tʰɨ˧˧ vɨə˨˩ məːj˧˦ ʔɗen˧˦"
+    - lemma: "mới"
+      key: "moi"
+      ipa: "məːj˧˦"
+      forms:
+        "marker": "mới"
+        "example": "Có thực mới vực được đạo."
+    - lemma: "sắp"
+      key: "sap"
+      ipa: "sap̚˧˦"
+      forms:
+        "marker": "sắp"
+        "example": "Còn ai khác sắp tới không?"
+      ipas:
+        "marker": "sap̚˧˦"
+        "example": "kɔn˨˩ ʔaːj˧˧ xaːk̚˧˦ sap̚˧˦ təːj˧˦ xəwŋ˧˧"
+    - lemma: "từng"
+      key: "tung"
+      ipa: "tɨŋ˨˩"
+      forms:
+        "marker": "từng"
+        "example": "Tôi đã từng là giáo viên."
+      ipas:
+        "marker": "tɨŋ˨˩"
+        "example": "toi˧˧ ʔɗaː˦ˀ˥ tɨŋ˨˩ laː˨˩ zaːw˧˦ viən˧˧"
+    - lemma: "rồi"
+      key: "roi"
+      ipa: "zoj˨˩"
+      forms:
+        "marker": "rồi"
+        "example": "Giờ đã là buổi trưa rồi."
+      ipas:
+        "marker": "zoj˨˩"
+        "example": "zəː˨˩ ʔɗaː˦ˀ˥ laː˨˩ ʔɓuəj˧˩ t͡ɕɨə˧˧ zoj˨˩"
+    - lemma: "xong"
+      key: "xong"
+      ipa: "sawŋ͡m˧˧"
+      forms:
+        "marker": "xong"
+        "example": "Tôi sẽ xong trong năm phút."
+      ipas:
+        "marker": "sawŋ͡m˧˧"
+        "example": "toi˧˧ sɛ˦ˀ˥ sawŋ͡m˧˧ t͡ɕawŋ͡m˧˧ nam˧˧ fut̚˧˦"
+    - lemma: "vẫn"
+      key: "van"
+      ipa: "vən˦ˀ˥"
+      forms:
+        "marker": "vẫn"
+        "example": "Nó vẫn còn là trẻ con."
+      ipas:
+        "marker": "vən˦ˀ˥"
+        "example": "nɔ˧˦ vən˦ˀ˥ kɔn˨˩ laː˨˩ t͡ɕɛ˧˩ kɔn˧˧"
+    - lemma: "còn"
+      key: "con"
+      ipa: "kɔn˨˩"
+      forms:
+        "marker": "còn"
+        "example": "Chúng ta còn mười phút nữa."
+      ipas:
+        "marker": "kɔn˨˩"
+        "example": "t͡ɕʊwŋ͡m˧˦ taː˧˧ kɔn˨˩ mɨəj˨˩ fut̚˧˦ nɨə˦ˀ˥"
+    - lemma: "trước"
+      key: "truoc"
+      ipa: "t͡ɕɨək̚˧˦"
+      forms:
+        "marker": "trước"
+        "example": "Trời mưa vào ba ngày trước."
+      ipas:
+        "marker": "t͡ɕɨək̚˧˦"
+        "example": "t͡ɕəːj˨˩ mɨə˧˧ vaːw˨˩ ʔɓaː˧˧ ŋaj˨˩ t͡ɕɨək̚˧˦"
+    - lemma: "sau"
+      key: "sau"
+      ipa: "saw˧˧"
+      forms:
+        "marker": "sau"
+        "example": "Bây giờ là sau nửa đêm."
+      ipas:
+        "marker": "saw˧˧"
+        "example": "ʔɓəj˧˧ zəː˨˩ laː˨˩ saw˧˧ nɨə˧˩ ʔɗem˧˧"
+    - lemma: "lúc"
+      key: "luc"
+      ipa: "lʊwk͡p̚˧˦"
+      forms:
+        "marker": "lúc"
+        "example": "Đã đến lúc trả đũa rồi."
+      ipas:
+        "marker": "lʊwk͡p̚˧˦"
+        "example": "ʔɗaː˦ˀ˥ ʔɗen˧˦ lʊwk͡p̚˧˦ t͡ɕaː˧˩ ʔɗuə˦ˀ˥ zoj˨˩"
+    - lemma: "bây giờ"
+      key: "hay-gio"
+      ipa: "ʔɓəj˧˧ zəː˨˩"
+      forms:
+        "marker": "bây giờ"
+        "example": "Bây giờ là hai giờ rưỡi."
+      ipas:
+        "marker": "ʔɓəj˧˧ zəː˨˩"
+        "example": "ʔɓəj˧˧ zəː˨˩ laː˨˩ haːj˧˧ zəː˨˩ zɨəj˦ˀ˥"

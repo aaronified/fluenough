@@ -1,0 +1,180 @@
+# Sources read: 18 sets of syllables, each a Wiktionary entry with a Hà Nội IPA and a gloss; en.wikipedia.org Vietnamese phonology.
+schema: 1
+id: "vi-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tone letters and glosses from English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30): the Hà Nội pronunciation of each syllable. Facts on the tones from English Wikipedia (Vietnamese phonology)."
+pattern:
+  slots: ["first", "second", "third"]
+  entries:
+    - lemma: "d and gi"
+      key: "d-gi"
+      forms:
+        "first": "dữ"
+        "second": "giữ"
+        "third": null
+      ipas:
+        "first": "zɨ˦ˀ˥"
+        "second": "zɨ˦ˀ˥"
+    - lemma: "d and r"
+      key: "d-r"
+      forms:
+        "first": "dễ"
+        "second": "rễ"
+        "third": null
+      ipas:
+        "first": "ze˦ˀ˥"
+        "second": "ze˦ˀ˥"
+    - lemma: "gi and r"
+      key: "gi-r"
+      forms:
+        "first": "giá"
+        "second": "rá"
+        "third": null
+      ipas:
+        "first": "zaː˧˦"
+        "second": "zaː˧˦"
+    - lemma: "ch and tr"
+      key: "ch-tr"
+      forms:
+        "first": "chai"
+        "second": "trai"
+        "third": null
+      ipas:
+        "first": "t͡ɕaːj˧˧"
+        "second": "t͡ɕaːj˧˧"
+    - lemma: "ch and tr 2"
+      key: "ch-tr-2"
+      forms:
+        "first": "che"
+        "second": "tre"
+        "third": null
+      ipas:
+        "first": "t͡ɕɛ˧˧"
+        "second": "t͡ɕɛ˧˧"
+    - lemma: "ch and tr 3"
+      key: "ch-tr-3"
+      forms:
+        "first": "chẻ"
+        "second": "trẻ"
+        "third": null
+      ipas:
+        "first": "t͡ɕɛ˧˩"
+        "second": "t͡ɕɛ˧˩"
+    - lemma: "x and s"
+      key: "x-s"
+      forms:
+        "first": "xa"
+        "second": "sa"
+        "third": null
+      ipas:
+        "first": "saː˧˧"
+        "second": "saː˧˧"
+    - lemma: "x and s 2"
+      key: "x-s-2"
+      forms:
+        "first": "xôi"
+        "second": "sôi"
+        "third": null
+      ipas:
+        "first": "soj˧˧"
+        "second": "soj˧˧"
+    - lemma: "x and s 3"
+      key: "x-s-3"
+      forms:
+        "first": "xử"
+        "second": "sử"
+        "third": null
+      ipas:
+        "first": "sɨ˧˩"
+        "second": "sɨ˧˩"
+    - lemma: "d and đ"
+      key: "d-dd"
+      forms:
+        "first": "da"
+        "second": "đa"
+        "third": null
+      ipas:
+        "first": "zaː˧˧"
+        "second": "ʔɗaː˧˧"
+    - lemma: "d and đ 2"
+      key: "d-dd-2"
+      forms:
+        "first": "dẹp"
+        "second": "đẹp"
+        "third": null
+      ipas:
+        "first": "zɛp̚˧˨ʔ"
+        "second": "ʔɗɛp̚˧˨ʔ"
+    - lemma: "d and đ 3"
+      key: "d-dd-3"
+      forms:
+        "first": "do"
+        "second": "đo"
+        "third": null
+      ipas:
+        "first": "zɔ˧˧"
+        "second": "ʔɗɔ˧˧"
+    - lemma: "final n, ng and nh"
+      key: "n-ng-nh"
+      forms:
+        "first": "ban"
+        "second": "bang"
+        "third": "banh"
+      ipas:
+        "first": "ʔɓaːn˧˧"
+        "second": "ʔɓaːŋ˧˧"
+        "third": "ʔɓajŋ̟˧˧"
+    - lemma: "final n, ng and nh 2"
+      key: "n-ng-nh-2"
+      forms:
+        "first": "tan"
+        "second": "tang"
+        "third": "tanh"
+      ipas:
+        "first": "taːn˧˧"
+        "second": "taːŋ˧˧"
+        "third": "tajŋ̟˧˧"
+    - lemma: "final n, ng and nh 3"
+      key: "n-ng-nh-3"
+      forms:
+        "first": "san"
+        "second": "sang"
+        "third": "sanh"
+      ipas:
+        "first": "saːn˧˧"
+        "second": "saːŋ˧˧"
+        "third": "sajŋ̟˧˧"
+    - lemma: "final t, c and ch"
+      key: "t-c-ch"
+      forms:
+        "first": "bát"
+        "second": "bác"
+        "third": "bách"
+      ipas:
+        "first": "ʔɓaːt̚˧˦"
+        "second": "ʔɓaːk̚˧˦"
+        "third": "ʔɓajk̟̚˧˦"
+    - lemma: "final t, c and ch 2"
+      key: "t-c-ch-2"
+      forms:
+        "first": "cát"
+        "second": "các"
+        "third": "cách"
+      ipas:
+        "first": "kaːt̚˧˦"
+        "second": "kaːk̚˧˦"
+        "third": "kajk̟̚˧˦"
+    - lemma: "final t, c and ch 3"
+      key: "t-c-ch-3"
+      forms:
+        "first": "rát"
+        "second": "rác"
+        "third": "rách"
+      ipas:
+        "first": "zaːt̚˧˦"
+        "second": "zaːk̚˧˦"
+        "third": "zajk̟̚˧˦"

@@ -1,0 +1,130 @@
+# Sources read: Tatoeba Vietnamese sentences with an English translation (downloads.tatoeba.org, 2026-12-17), each word of which is a word the course teaches, or the topic word itself.
+schema: 1
+id: "vi-grammar-passive-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-17; word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "vi-11950"
+    target: "Hôm qua tôi bị đau vai."
+    ipa: "hom˧˧ kwaː˧˧ toi˧˧ ʔɓi˧˨ʔ ʔɗaw˧˧ vaːj˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hôm", base: "hôm" }, { word: "qua", base: "qua" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", base: "bị" }, { word: "đau", ref: "vi-0855" }, { word: "vai", ref: "vi-0822" }]
+  - id: "vi-11951"
+    target: "Có ai bị đau không?"
+    ipa: "kɔ˧˦ ʔaːj˧˧ ʔɓi˧˨ʔ ʔɗaw˧˧ xəwŋ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Có", ref: "vi-0166" }, { word: "ai", ref: "vi-0032" }, { word: "bị", base: "bị" }, { word: "đau", ref: "vi-0855" }, { word: "không", ref: "vi-0002" }]
+  - id: "vi-11952"
+    target: "Chúng tôi bị sa thải."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɓi˧˨ʔ saː˧˧ tʰaːj˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "bị", base: "bị" }, { word: "sa", base: "sa" }, { word: "thải", base: "thải" }]
+  - id: "vi-11953"
+    target: "Chúng ta bị sa thải."
+    ipa: "t͡ɕʊwŋ͡m˧˦ taː˧˧ ʔɓi˧˨ʔ saː˧˧ tʰaːj˧˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "ta", base: "ta" }, { word: "bị", base: "bị" }, { word: "sa", base: "sa" }, { word: "thải", base: "thải" }]
+  - id: "vi-11954"
+    target: "Bố tôi đã bị cho nghỉ việc."
+    ipa: "ʔɓo˧˦ toi˧˧ ʔɗaː˦ˀ˥ ʔɓi˧˨ʔ t͡ɕɔ˧˧ ŋi˧˩ viək̚˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bố", ref: "vi-0082" }, { word: "tôi", ref: "vi-0003" }, { word: "đã", ref: "vi-0218" }, { word: "bị", base: "bị" }, { word: "cho", ref: "vi-0187" }, { word: "nghỉ", base: "nghỉ" }, { word: "việc", base: "việc" }]
+  - id: "vi-11955"
+    target: "Chúng tôi bị đánh."
+    ipa: "t͡ɕʊwŋ͡m˧˦ toj˧˧ ʔɓi˧˨ʔ ʔɗajŋ̟˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chúng", base: "chúng" }, { word: "tôi", base: "tôi" }, { word: "bị", base: "bị" }, { word: "đánh", ref: "vi-0564" }]
+  - id: "vi-11957"
+    target: "Chân tôi bị đau."
+    ipa: "t͡ɕən˧˧ toi˧˧ ʔɓi˧˨ʔ ʔɗaw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Chân", ref: "vi-0818" }, { word: "tôi", ref: "vi-0003" }, { word: "bị", base: "bị" }, { word: "đau", ref: "vi-0855" }]
+  - id: "vi-11958"
+    target: "Mọi thứ đều được kết nối."
+    ipa: "mɔj˧˨ʔ tʰɨ˧˦ ʔɗew˨˩ ʔɗɨək̚˧˨ʔ ket̚˧˦ noj˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mọi", ref: "vi-0284" }, { word: "thứ", ref: "vi-0987" }, { word: "đều", base: "đều" }, { word: "được", base: "được" }, { word: "kết", base: "kết" }, { word: "nối", base: "nối" }]
+  - id: "vi-11959"
+    target: "Mẹ tôi được ba tôi yêu."
+    ipa: "mɛ˧˨ʔ toi˧˧ ʔɗɨək̚˧˨ʔ ʔɓaː˧˧ toi˧˧ ʔiəw˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Mẹ", ref: "vi-0084" }, { word: "tôi", ref: "vi-0003" }, { word: "được", base: "được" }, { word: "ba", base: "ba" }, { word: "yêu", ref: "vi-0172" }]
+  - id: "vi-11961"
+    target: "Đầm dạ hội luôn được mong chờ."
+    ipa: "ʔɗəm˨˩ zaː˧˨ʔ hoj˧˨ʔ luən˧˧ ʔɗɨək̚˧˨ʔ mawŋ͡m˧˧ t͡ɕəː˨˩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Đầm", ref: "vi-1042" }, { word: "dạ", base: "dạ" }, { word: "hội", base: "hội" }, { word: "luôn", ref: "vi-0230" }, { word: "được", base: "được" }, { word: "mong", ref: "vi-0520" }, { word: "chờ", ref: "vi-0199" }]
+  - id: "vi-11963"
+    target: "Người nghèo được nhà nước hỗ trợ."
+    ipa: "ŋɨəj˨˩ ŋɛw˨˩ ʔɗɨək̚˧˨ʔ ɲaː˨˩ nɨək˧˥ ho˦ˀ˥ t͡ɕəː˧˨ʔ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Người", ref: "vi-0075" }, { word: "nghèo", ref: "vi-0355" }, { word: "được", base: "được" }, { word: "nhà", base: "nhà" }, { word: "nước", base: "nước" }, { word: "hỗ", base: "hỗ" }, { word: "trợ", base: "trợ" }]
+  - id: "vi-11964"
+    target: "Anh được sinh ra là để yêu em."
+    ipa: "ʔajŋ̟˧˧ ʔɗɨək̚˧˨ʔ sïŋ˧˧ zaː˧˧ laː˨˩ ʔɗe˧˩ ʔiəw˧˧ ʔɛm˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Anh", ref: "vi-0052" }, { word: "được", base: "được" }, { word: "sinh", base: "sinh" }, { word: "ra", base: "ra" }, { word: "là", ref: "vi-0167" }, { word: "để", ref: "vi-0260" }, { word: "yêu", ref: "vi-0172" }, { word: "em", ref: "vi-0054" }]
+  - id: "vi-11965"
+    target: "Tôi được em gái tôi cắt tóc cho."
+    ipa: "toi˧˧ ʔɗɨək̚˧˨ʔ ʔɛm˧˧ ɣaːj˧˦ toi˧˧ kat̚˧˦ tawk͡p̚˧˦ t͡ɕɔ˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tôi", ref: "vi-0003" }, { word: "được", base: "được" }, { word: "em", base: "em" }, { word: "gái", base: "gái" }, { word: "cắt", base: "cắt" }, { word: "tóc", base: "tóc" }, { word: "cho", ref: "vi-0187" }]
+  - id: "vi-11966"
+    target: "Thị trấn này bao quanh bởi núi."
+    ipa: "tʰi˧˨ʔ t͡ɕən˧˦ naj˨˩ ʔɓaːw˧˧ kwajŋ̟˧˧ ʔɓəːj˧˩ nuj˧˦"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Thị", base: "thị" }, { word: "trấn", base: "trấn" }, { word: "này", ref: "vi-0068" }, { word: "bao", base: "bao" }, { word: "quanh", ref: "vi-0476" }, { word: "bởi", base: "bởi" }, { word: "núi", ref: "vi-0888" }]
+  - id: "vi-11967"
+    target: "Bánh mì bị ăn bởi những con chim."
+    ipa: "ʔɓajŋ̟˧˦ mi˨˩ ʔɓi˧˨ʔ ʔan˧˧ ʔɓəːj˧˩ ɲɨŋ˦ˀ˥ kɔn˧˧ t͡ɕim˧˧"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bánh", base: "bánh" }, { word: "mì", base: "mì" }, { word: "bị", base: "bị" }, { word: "ăn", ref: "vi-0161" }, { word: "bởi", base: "bởi" }, { word: "những", ref: "vi-0064" }, { word: "con", base: "con" }, { word: "chim", ref: "vi-1094" }]

@@ -1,0 +1,31 @@
+schema: 1
+id: "vi-en-grammar-word-order"
+kind: "layer"
+core: "vi-grammar-word-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order"
+description: "14 words for this topic, each with its Wiktionary gloss and an example sentence with its English translation. Taken from English Wiktionary, Tatoeba and Wikipedia. Not yet checked by a Vietnamese speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Word order"
+  slot_name: "part"
+  slots:
+    "marker": "the word"
+    "example": "a sentence that uses it"
+  entries:
+    "la": "là, to be. Is it Monday?"
+    "co": "có, to have, to possess. Do you have a pencil? May I borrow it?"
+    "o": "ở, at, in. Anybody home?"
+    "cua": "của, of. Give it back! It's mine!"
+    "nay": "này, this. This man is a dentist."
+    "do": "đó, that place over there. Whatcha doin' over there?"
+    "kia": "kia, that, over there. Can I see that one?"
+    "rat": "rất, very. We're doing well."
+    "lam": "lắm, very. That bridge isn't long."
+    "cung": "cũng, also. Come anytime you like."
+    "deu": "đều, always. Everybody dies."
+    "va": "và, and. Forgive and forget."
+    "voi": "với, with. I live with a cat."
+    "nhung": "nhưng, but. But what's this smell?"
+  notes: "Vietnamese is an analytic language: grammar is carried by word order and small words, not by endings. The basic order is subject, verb, object, and the head of a phrase usually comes first, so a noun is followed by its modifiers, for example a demonstrative (này, đó, kia). The copula là, to be, goes before a noun (Mai là sinh viên, Mai is a student) and not before an adjective (Mai cao, Mai is tall). A degree word such as rất, very, goes before a describing word. Sources: Wikipedia, Vietnamese grammar; the Wiktionary entry of each word. Wiktionary glosses: là = to be; có = to have, to possess; ở = at, in; của = of; này = this; đó = that place over there; kia = that, over there; rất = very; lắm = very; cũng = also; đều = always; và = and; với = with; nhưng = but. Not checked by a native speaker."

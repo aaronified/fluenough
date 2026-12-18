@@ -1,0 +1,180 @@
+# Sources read: 20 words, glosses and IPA from English Wiktionary entries; 13 Wiktionary examples, 7 Tatoeba examples; en.wikipedia.org Vietnamese grammar.
+schema: 1
+id: "vi-grammar-question-particles"
+part: "core"
+kind: "grammar"
+language: { code: "vi", iso639_3: "vie", name: "Vietnamese", script: "latin", tts: "vi-VN", icon: "Vi" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Rules and glosses from English Wikipedia (Vietnamese grammar) and English Wiktionary (CC BY-SA; kaikki.org dump of 2026-10-30). Example sentences from English Wiktionary where a word's entry gives one, and from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations, downloaded 2026-12-17."
+pattern:
+  slots: ["marker", "example"]
+  entries:
+    - lemma: "không"
+      key: "khong"
+      ipa: "xəwŋ˧˧"
+      forms:
+        "marker": "không"
+        "example": "Bạn chưa làm phải không?"
+      ipas:
+        "marker": "xəwŋ˧˧"
+        "example": "ɓan˨˩ t͡ɕɨə˧˧ laːm˨˩ faːj˧˩ xəwŋ͡m˧˧"
+    - lemma: "à"
+      key: "a"
+      ipa: "ʔaː˨˩"
+      forms:
+        "marker": "à"
+        "example": "Các bạn là giáo viên à?"
+      ipas:
+        "marker": "ʔaː˨˩"
+        "example": "kaːk̚˧˦ ɓan˨˩ laː˨˩ zaːw˧˦ viən˧˧ ʔaː˨˩"
+    - lemma: "hả"
+      key: "ha"
+      ipa: "haː˧˩"
+      forms:
+        "marker": "hả"
+        "example": "Ở gần đây hả?"
+      ipas:
+        "marker": "haː˧˩"
+        "example": "ʔəː˧˩ ɣən˨˩ ʔɗəj˧˧ haː˧˩"
+    - lemma: "nhỉ"
+      key: "nhi"
+      ipa: "ɲi˧˩"
+      forms:
+        "marker": "nhỉ"
+        "example": "Chắc hay lắm nhỉ?"
+      ipas:
+        "marker": "ɲi˧˩"
+        "example": "t͡ɕak̚˧˦ haj˧˧ lam˧˦ ɲi˧˩"
+    - lemma: "chứ"
+      key: "chu"
+      ipa: "t͡ɕɨ˧˦"
+      forms:
+        "marker": "chứ"
+        "example": "Nó thà chết chứ không khai."
+    - lemma: "ư"
+      key: "u"
+      ipa: "ʔɨ˧˧"
+      forms:
+        "marker": "ư"
+        "example": "Không phải ư?"
+      ipas:
+        "marker": "ʔɨ˧˧"
+        "example": "xəwŋ˧˧ faːj˧˩ ʔɨ˧˧"
+    - lemma: "sao"
+      key: "sao"
+      ipa: "saːw˧˧"
+      forms:
+        "marker": "sao"
+        "example": "Sao nó bảo không đến?"
+      ipas:
+        "marker": "saːw˧˧"
+        "example": "saːw˧˧ nɔ˧˦ ʔɓaːw˧˩ xəwŋ˧˧ ʔɗen˧˦"
+    - lemma: "gì"
+      key: "gi"
+      ipa: "zi˨˩"
+      forms:
+        "marker": "gì"
+        "example": "Bạn nợ anh ta cái gì?"
+      ipas:
+        "marker": "zi˨˩"
+        "example": "ɓan˨˩ nəː˧˨ʔ ʔajŋ̟˧˧ taː˧˧ kaːj˧˦ zi˨˩"
+    - lemma: "đâu"
+      key: "dau"
+      ipa: "ʔɗəw˧˧"
+      forms:
+        "marker": "đâu"
+        "example": "Nó ở đâu?"
+      ipas:
+        "marker": "ʔɗəw˧˧"
+        "example": "nɔ˧˦ ʔəː˧˩ ʔɗəw˧˧"
+    - lemma: "nào"
+      key: "nao"
+      ipa: "naːw˨˩"
+      forms:
+        "marker": "nào"
+        "example": "Đi đường nào đây?"
+      ipas:
+        "marker": "naːw˨˩"
+        "example": "ʔɗi˧˧ ʔɗɨəŋ˨˩ naːw˨˩ ʔɗəj˧˧"
+    - lemma: "ai"
+      key: "ai"
+      ipa: "ʔaːj˧˧"
+      forms:
+        "marker": "ai"
+        "example": "Có ai ở quanh đây không?"
+      ipas:
+        "marker": "ʔaːj˧˧"
+        "example": "kɔ˧˦ ʔaːj˧˧ ʔəː˧˩ kwajŋ̟˧˧ ʔɗəj˧˧ xəwŋ˧˧"
+    - lemma: "bao nhiêu"
+      key: "bao-nhieu"
+      ipa: "ʔɓaːw˧˧ ɲiəw˧˧"
+      forms:
+        "marker": "bao nhiêu"
+        "example": "Những cái đó bao nhiêu tiền?"
+      ipas:
+        "marker": "ʔɓaːw˧˧ ɲiəw˧˧"
+        "example": "ɲɨŋ˦ˀ˥ kaːj˧˦ ʔɗɔ˧˦ ʔɓaːw˧˧ ɲiəw˧˧ tiən˨˩"
+    - lemma: "mấy"
+      key: "may"
+      ipa: "məj˧˦"
+      forms:
+        "marker": "mấy"
+        "example": "Mấy giờ rồi?"
+      ipas:
+        "marker": "məj˧˦"
+        "example": "məj˧˦ zəː˨˩ zoj˨˩"
+    - lemma: "bao giờ"
+      key: "bao-gio"
+      ipa: "ʔɓaːw˧˧ zəː˨˩"
+      forms:
+        "marker": "bao giờ"
+        "example": "Bao giờ bạn về?"
+      ipas:
+        "marker": "ʔɓaːw˧˧ zəː˨˩"
+        "example": "ʔɓaːw˧˧ zəː˨˩ ɓan˨˩ ve˨˩"
+    - lemma: "khi nào"
+      key: "khi-nao"
+      ipa: "xi˧˧ naːw˨˩"
+      forms:
+        "marker": "khi nào"
+        "example": "Bạn sẽ tốt nghiệp khi nào?"
+      ipas:
+        "marker": "xi˧˧ naːw˨˩"
+        "example": "ɓan˨˩ sɛ˦ˀ˥ tot̚˧˦ ŋiəp̚˧˨ʔ xi˧˧ naːw˨˩"
+    - lemma: "tại sao"
+      key: "tai-sao"
+      ipa: "taːj˧˨ʔ saːw˧˧"
+      forms:
+        "marker": "tại sao"
+        "example": "Tại sao mày làm vậy?"
+    - lemma: "thế nào"
+      key: "the-nao"
+      ipa: "tʰe˧˦ naːw˨˩"
+      forms:
+        "marker": "thế nào"
+        "example": "Tôi nghe thiên hạ nói vậy nên tò mò muốn về VN một chuyến xem đời sống thay đổi thế nào."
+    - lemma: "hay"
+      key: "hay"
+      ipa: "haj˧˧"
+      forms:
+        "marker": "hay"
+        "example": "Chọn cái này, hay chọn cái kia"
+      ipas:
+        "marker": "haj˧˧"
+        "example": "t͡ɕɔn˧˨ʔ kaːj˧˦ naj˨˩ haj˧˧ t͡ɕɔn˧˨ʔ kaːj˧˦ kiə˧˧"
+    - lemma: "phải không"
+      key: "phai-khong"
+      ipa: "faːj˧˩ xəwŋ͡m˧˧"
+      forms:
+        "marker": "phải không"
+        "example": "Hôm qua không làm bài tập phải không ?"
+      ipas:
+        "marker": "faːj˧˩ xəwŋ͡m˧˧"
+        "example": "hom˧˧ kwaː˧˧ xəwŋ˧˧ laːm˨˩ ʔɓaːj˨˩ təp̚˧˨ʔ faːj˧˩ xəwŋ͡m˧˧"
+    - lemma: "chưa"
+      key: "chua"
+      ipa: "t͡ɕɨə˧˧"
+      forms:
+        "marker": "chưa"
+        "example": "Mày chưa chết hử?"
