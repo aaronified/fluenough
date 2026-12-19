@@ -184,14 +184,14 @@ below is written from `decks/index.json` each time the decks change.
 | Bhojpuri | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Bodo | Sino-Tibetan | Tibeto-Burman | Devanagari | in progress |
 | Cantonese | Sino-Tibetan | Sinitic | Traditional Hanzi | A2 |
-| Catalan | Indo-European | Romance | Latin | in progress |
+| Catalan | Indo-European | Romance | Latin | B1 |
 | Chhattisgarhi | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Classical Greek | Indo-European | Hellenic | Greek | in progress |
 | Classical Sanskrit | Indo-European | Indo-Aryan | Devanagari | B1 |
 | Dogri | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Dutch | Indo-European | Germanic | Latin | B1 |
 | Egyptian | Afro-Asiatic | Egyptian | Egyptian hieroglyphs | in progress |
-| Esperanto | Constructed | Romance | Latin | in progress |
+| Esperanto | Constructed | Romance | Latin | B1 |
 | Filipino | Austronesian | Malayo-Polynesian | Latin | B1 |
 | Finnish | Uralic | Finnic | Latin | B1 |
 | French | Indo-European | Romance | Latin | B1 |
@@ -238,7 +238,7 @@ below is written from `decks/index.json` each time the decks change.
 | Pashto | Indo-European | Iranian | Perso-Arabic | A1 |
 | Persian | Indo-European | Iranian | Perso-Arabic | B1 |
 | Polish | Indo-European | Slavic | Latin | A2 |
-| Portuguese | Indo-European | Romance | Latin | in progress |
+| Portuguese | Indo-European | Romance | Latin | B1 |
 | Proto-Indo-European | Indo-European | — | Latin | in progress |
 | Punjabi | Indo-European | Indo-Aryan | Gurmukhi, Shahmukhi | A1 |
 | Quechua | Quechuan | — | Latin | in progress |
