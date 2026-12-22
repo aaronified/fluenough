@@ -52,3 +52,33 @@ Left for the owner:
 - Branches to delete after merge: `tools/sd-transcribe`, `phonetics/sd-registry`, `tools/words-keep-sindhi-men`, `decks/sd-a1-wave1`, `decks/sd-a1-wave2a`, `decks/sd-a1-wave2b`, `decks/sd-a1-wave2c`, `decks/sd-a1-all`, `decks/sd-a1-grammar`, `decks/sd-a1-grammar2`, `phonetics/sd-wave1`, `phonetics/sd-wave2`.
 
 Lessons: build the candidate lists from the pack's own fields and check one entry by hand first (the gender tag misread cost a round); run a self-check that every example word is in `bases`, that multi-word targets have explicit bases and that no symbol-category character (U+06FE) sits in a target before pushing; write the English frame by part of speech, not one frame for all; a confusable is wrong only if the English contradicts it, so check each against the pack's glosses.
+
+## 4. Completion pass, 2026-12-22
+
+Goal: the smaller of the Wiktionary + Tatoeba maximum and B1 with culture, plus situations and sourced genre decks. This section replaces section 3's "out of scope" lines.
+
+| PR (base `decks-live`) | What | State |
+|---|---|---|
+| #2325 | 625 word cards, `sd-grammar-oblique-case`, units to B1 | Reviewed, CI green, open |
+| #2326 | 72 culture cards, 49 proverbs, 14 situation sheets, 16 creators, 1 recommendation | Reviewed, CI green, open |
+
+| `B1Progress` | Before | With both PRs (computed from the branches) |
+|---|---|---|
+| Planned words written up to B1 | 598 / 2866 (20.9%) | 1235 / 3041 (40.6%) |
+| Grammar topics | 5 / 16 | 6 / 16 |
+| Culture | 0 / 72 | 72 / 72 |
+| Stage | Beta | Beta |
+
+Planned words rose on overfull units (build-deck step 5); none was lowered.
+
+Gaps:
+
+- **Words:** the sources are exhausted short of B1. Words with unvowelled or unreliable romanisations, incomplete vowelled spellings, or doubtful glosses were left out. Tatoeba has 7 Sindhi sentences and added nothing.
+- **Grammar:** past tense and ergative agreement, future and subjunctive have romanised copula forms only. Compound verbs, comparison, passive, conditional clauses and reported speech have no forms in the sources. Relative clauses was dropped because جو and سو have no word card.
+- **Readings:** most culture cards and all proverbs have none, because print omits short vowels.
+- **Creators and recommendations:** films with no dated director or disagreeing sources were left out. Verse has no free English translation.
+- **Speaker review:** nothing is checked by a Sindhi speaker.
+
+Open tool bug: `sindhi()` in `tools/transcribe.py` reads ک as `k`; Wiktionary reads it as `kh`. It affects Perso-Arabic input with no reading hint. The new cards were corrected; a fix needs its own PR to main.
+
+Branches to delete after merge: `decks/sd-c-words`, `decks/sd-c-culture`.
