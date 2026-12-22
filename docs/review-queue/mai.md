@@ -51,6 +51,10 @@ Questions about a unit or the whole course:
 | course-wide | all units | unit: No set cards (pronouns, question words, numbers, days, conjunctions, postpositions) are written yet | MAI-wave1b | 2026-12-04 |
 | course-wide | mai-pronouns, mai-grammar-needs | note: The form of तोँ with verbs (छह or छेँ) is not confirmed, so examples with तोँ avoid a verb for it | MAI-wave1b | 2026-12-04 |
 
+## Full text of shortened or merged concerns
+
+- mai-0761 word (2026-12-04): कए, कऽ or करि for the short form of करब is not settled; the verified facts choose कऽ रहल, but the engine has no reading for the avagraha ऽ, so the card teaches कए रहल
+
 Facets of single cards:
 
 | card id | unit | facet | concern (optional) | raised by | date |
@@ -63,7 +67,7 @@ Facets of single cards:
 | mai-0727 | mai-grammar-nouns | word | Using लग for "I have" is composed from the grammar, not found in a source | MAI-wave1b | 2026-12-04 |
 | mai-0689 | mai-grammar-be | word | छल for the plain past and छलाह for a respected man are confirmed; the first-person past is not taught | MAI-wave1b | 2026-12-04 |
 | mai-0758 | mai-grammar-continuous | word | The short form in -इ before रहल comes from a grammar book and Wikipedia, not from speech | MAI-wave1b | 2026-12-04 |
-| mai-0761 | mai-grammar-continuous | word | कए, कऽ or करि for the short form of करब is not settled; the verified facts choose कऽ रहल, but the engine has no reading for the avagraha ऽ, so the card teaches कए रहल | MAI-wave1b | 2026-12-04 |
+| mai-0761 | mai-grammar-continuous | word | short form of करब (कए, कऽ, करि) unsettled; facts say कऽ रहल but engine can't read ऽ, so card has कए रहल | MAI-wave1b | 2026-12-04 |
 | mai-0655 | mai-grammar-classifiers | meaning | गोट and गोटे are both seen; confirm which counts people | MAI-wave1b | 2026-12-04 |
 | mai-0656 | mai-grammar-classifiers | meaning | Seen once after a number in Wikipedia; confirm the use | MAI-wave1b | 2026-12-04 |
 | mai-0600 | mai-script-letters | ipa | The engine reads श and ष as s; confirm for standard Maithili | MAI-wave1b | 2026-12-04 |

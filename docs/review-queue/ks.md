@@ -2,6 +2,27 @@
 
 Facets a deck builder doubts, for a Kashmiri reviewer. See [README](README.md). Rows are removed when a reviewer settles the card. Rows from wave 2a (describing, time, location, more verbs, work, big numbers, food, groceries, market).
 
+## Full text of shortened or merged concerns
+
+- ks-0005 reading (2026-12-06): the engine reads this word as ạs' (a central vowel, əsʲ) while the card has as'; the grammar sentences use the engine's reading; check the vowel
+- ks-1350 note (2026-12-06): the be-verb table lists two forms for the feminine we and you (more than one person): Wikipedia (Koul and Wali) has چھےٚ and چھَو, the dictionary pack has چھِ and چھِو; check which is standard, and supply the negative and past forms, which no source gave
+- ks-4008 word (2026-12-06): I am well with اۆر (healthy) is derived by the builder, not from a source: check that it is how a man says it, and whether the feminine أر is right
+- ks-4016 word (2026-12-06): He is in the village is derived from the pair گامَس مَنٛز seen in a Wiktionary sentence: check that it is natural and that the dative -as is right for a masculine noun before مَنٛز
+- ks-2063 word (2026-12-06): مَنٛزٕ (from within) takes the ablative noun, as in کُٹھِ مَنٛزٕ, but کُٹھ is not a course word, so it has no cell in the postpositions table; give a course noun with it
+- ks-2064 word (2026-12-06): تھِے (in front of) is seen only in a sentence with میٚے, not with a course noun, so it has no cell in the postpositions table; give a course example
+- ks-0016 word (2026-12-06): the card is زَنان but Wikipedia and the pack's headword have زَنانہٕ for woman; the gender table accepts both: check which is the usual spelling
+- ks-3120 word (2026-12-06): the pack gives ہوٗنؠ as the plural of ہوٗن (dog) while Wikipedia gives ہوٗنؠ as the feminine, bitch; the gender table leaves dog out: check which is right
+- ks-4028 word (2026-12-06): The trees are big uses کُلؠ and the masculine plural بٔڈؠ from the pack; check both forms and that چھِ is the verb for a masculine plural subject
+- ks-4043 word (2026-12-06): چھُنٕہ is the only negative present of the verb to be seen (in a Wiktionary sentence); check its spelling and supply the other negative forms
+- ks-4058 note (2026-12-06): the polite command to one person (ending -tụ) and to more than one person (a second word تَو) come from the pack's generated paradigm; check that they are polite commands and what the polite plural means
+- ks-4056 word (2026-12-06): the commands are derived by the builder from the pack's command forms with a course noun as the object; check that each is natural, e.g. آب اَن for bring water
+
+## Where rows were first filed
+
+- Filed under `example`, which the card does not have: ks-4008 (now word), ks-4016 (now word), ks-4022 (now word), ks-4028 (now word), ks-4044 (now word), ks-4054 (now word), ks-4056 (now word)
+
+## Facet rows (add new rows to this table)
+
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
 | ks-2001 | describing | meaning | the pack gives thin and weak; only thin is taught, because another word here is weak | deck builder, wave 2a | 2026-12-06 |
@@ -457,22 +478,22 @@ Facets a deck builder doubts, for a Kashmiri reviewer. See [README](README.md). 
 | ks-3157 | animals | word | the pack gives another word for monkey; check which word is the common one | Sonnet deck builder, wave 2b | 2026-12-06 |
 | ks-3159 | animals | meaning | the pack glosses this word as bird; check the meaning | Sonnet deck builder, wave 2b | 2026-12-06 |
 | ks-3159 | animals | reading | the pack headword has no vowel marks; the reading comes from the pack's Devanagari spelling, check the vowels | Sonnet deck builder, wave 2b | 2026-12-06 |
-| ks-0005 | grammar-be-verb | reading | the engine reads this word as ạs' (a central vowel, əsʲ) while the card has as'; the grammar sentences use the engine's reading; check the vowel | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-1350 | grammar-be-verb | note | the be-verb table lists two forms for the feminine we and you (more than one person): Wikipedia (Koul and Wali) has چھےٚ and چھَو, the dictionary pack has چھِ and چھِو; check which is standard, and supply the negative and past forms, which no source gave | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-4008 | grammar-be-verb | example | I am well with اۆر (healthy) is derived by the builder, not from a source: check that it is how a man says it, and whether the feminine أر is right | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-4016 | grammar-postpositions | example | He is in the village is derived from the pair گامَس مَنٛز seen in a Wiktionary sentence: check that it is natural and that the dative -as is right for a masculine noun before مَنٛز | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-4022 | grammar-postpositions | example | He is with me is derived from مےٚ سٟتؠ (with me): check that بہٕ becomes مےٚ before سٟتؠ and that the sentence is natural | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-2063 | grammar-postpositions | word | مَنٛزٕ (from within) takes the ablative noun, as in کُٹھِ مَنٛزٕ, but کُٹھ is not a course word, so it has no cell in the postpositions table; give a course noun with it | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-2064 | grammar-postpositions | word | تھِے (in front of) is seen only in a sentence with میٚے, not with a course noun, so it has no cell in the postpositions table; give a course example | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-0016 | grammar-gender-agreement | word | the card is زَنان but Wikipedia and the pack's headword have زَنانہٕ for woman; the gender table accepts both: check which is the usual spelling | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-3120 | grammar-gender-agreement | word | the pack gives ہوٗنؠ as the plural of ہوٗن (dog) while Wikipedia gives ہوٗنؠ as the feminine, bitch; the gender table leaves dog out: check which is right | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-4028 | grammar-gender-agreement | example | The trees are big uses کُلؠ and the masculine plural بٔڈؠ from the pack; check both forms and that چھِ is the verb for a masculine plural subject | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-0005 | grammar-be-verb | reading | engine reads əsʲ (ạs', central vowel), the card has as'; grammar sentences use the engine's; check the vowel | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-1350 | grammar-be-verb | note | fem. we/you pl.: Wikipedia has چھےٚ, چھَو, the pack چھِ, چھِو; check standard; no source for negative, past | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-4008 | grammar-be-verb | word | 'I am well' with اۆر is builder-derived: check a man says it so, and whether feminine أر is right | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-4016 | grammar-postpositions | word | 'He is in the village', from a Wiktionary pair گامَس مَنٛز: check it is natural and dative -as fits | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-4022 | grammar-postpositions | word | He is with me is derived from مےٚ سٟتؠ (with me): check that بہٕ becomes مےٚ before سٟتؠ and that the sentence is natural | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-2063 | grammar-postpositions | word | مَنٛزٕ takes the ablative (کُٹھِ مَنٛزٕ), but کُٹھ is not a course word; give a course noun for the table | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-2064 | grammar-postpositions | word | تھِے (in front of) is seen only with میٚے, not a course noun, so no table cell; give a course example | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-0016 | grammar-gender-agreement | word | card has زَنان, Wikipedia and the pack headword زَنانہٕ (woman); the table accepts both; check usual spelling | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-3120 | grammar-gender-agreement | word | ہوٗنؠ: pack says plural of dog, Wikipedia feminine (bitch); the table leaves dog out; check which | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-4028 | grammar-gender-agreement | word | 'The trees are big': check کُلؠ, masculine plural بٔڈؠ (from the pack) and verb چھِ | Sonnet deck builder, grammar | 2026-12-06 |
 | ks-4038 | grammar-gender-agreement | word | پرٛٲنؠ is the feminine singular of old in the pack and also its masculine plural; check that both are right | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-4043 | grammar-present | word | چھُنٕہ is the only negative present of the verb to be seen (in a Wiktionary sentence); check its spelling and supply the other negative forms | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-4044 | grammar-present | example | I am working with کٲم کَران is derived by the builder: check that a man says it like this and that the -ān form needs no other change | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-4054 | grammar-present | example | I am walking with پَکان is derived from the pack's sentence about boats on a lake: check that the sentence is natural for a person | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-4058 | grammar-imperatives | note | the polite command to one person (ending -tụ) and to more than one person (a second word تَو) come from the pack's generated paradigm; check that they are polite commands and what the polite plural means | Sonnet deck builder, grammar | 2026-12-06 |
-| ks-4056 | grammar-imperatives | example | the commands are derived by the builder from the pack's command forms with a course noun as the object; check that each is natural, e.g. آب اَن for bring water | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-4043 | grammar-present | word | چھُنٕہ is the only negative present of 'be' seen (Wiktionary); check spelling, supply other negatives | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-4044 | grammar-present | word | I am working with کٲم کَران is derived by the builder: check that a man says it like this and that the -ān form needs no other change | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-4054 | grammar-present | word | I am walking with پَکان is derived from the pack's sentence about boats on a lake: check that the sentence is natural for a person | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-4058 | grammar-imperatives | note | imperatives -tụ (one person) and with تَو (several) are from generated paradigm; check polite sense | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-4056 | grammar-imperatives | word | commands built from the pack's forms plus a course noun; check each is natural, e.g. آب اَن (bring water) | Sonnet deck builder, grammar | 2026-12-06 |
 
 Questions about a whole unit or the course, and words left out (old table; never asked of one card):
 
