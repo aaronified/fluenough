@@ -1,0 +1,773 @@
+# Punjabi rules: subjunctive. Verb forms follow the en.wiktionary pa-conj tables of each verb; readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-subjunctive"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-10331", "pa-10336", "pa-0010", "pa-1181", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10487", "pa-10488", "pa-11345", "pa-11510", "pa-11532", "pa-11535", "pa-1021"]
+  slots: ["main", "tu", "oh", "asi", "tusi", "ohpl"]
+  rows:
+    - word: "pa-10332"
+      forms: { main: "ਬੰਨ੍ਹਾਂ", tu: "ਬੰਨ੍ਹੇਂ", oh: "ਬੰਨ੍ਹੇ", asi: "ਬੰਨ੍ਹਾਂ", tusi: "ਬੰਨ੍ਹੋ", ohpl: "ਬੰਨ੍ਹਣ" }
+      readings: { main: "bannhāṁ", tu: "bannheṁ", oh: "bannhe", asi: "bannhāṁ", tusi: "bannho", ohpl: "bannhaṇ" }
+    - word: "pa-10334"
+      forms: { main: "ਪੁੱਟਾਂ", tu: "ਪੁੱਟੇਂ", oh: "ਪੁੱਟੇ", asi: "ਪੁੱਟਾਂ", tusi: "ਪੁੱਟੋ", ohpl: "ਪੁੱਟਣ" }
+      readings: { main: "puṭṭāṁ", tu: "puṭṭeṁ", oh: "puṭṭe", asi: "puṭṭāṁ", tusi: "puṭṭo", ohpl: "puṭṭaṇ" }
+    - word: "pa-10335"
+      forms: { main: "ਪਾੜਾਂ", tu: "ਪਾੜੇਂ", oh: "ਪਾੜੇ", asi: "ਪਾੜਾਂ", tusi: "ਪਾੜੋ", ohpl: "ਪਾੜਣ" }
+      readings: { main: "pāṛāṁ", tu: "pāṛeṁ", oh: "pāṛe", asi: "pāṛāṁ", tusi: "pāṛo", ohpl: "pāṛaṇ" }
+    - word: "pa-10337"
+      forms: { main: "ਘਟਾਵਾਂ", tu: "ਘਟਾਵੇਂ", oh: "ਘਟਾਵੇ", asi: "ਘਟਾਵਾਂ", tusi: "ਘਟਾਓ", ohpl: "ਘਟਾਉਣ" }
+      readings: { main: "ghaṭāvāṁ", tu: "ghaṭāveṁ", oh: "ghaṭāve", asi: "ghaṭāvāṁ", tusi: "ghaṭāo", ohpl: "ghaṭāuṇ" }
+    - word: "pa-10338"
+      forms: { main: "ਵਿਛੋੜਾਂ", tu: "ਵਿਛੋੜੇਂ", oh: "ਵਿਛੋੜੇ", asi: "ਵਿਛੋੜਾਂ", tusi: "ਵਿਛੋੜੋ", ohpl: "ਵਿਛੋੜਣ" }
+      readings: { main: "vichoṛāṁ", tu: "vichoṛeṁ", oh: "vichoṛe", asi: "vichoṛāṁ", tusi: "vichoṛo", ohpl: "vichoṛaṇ" }
+    - word: "pa-10339"
+      forms: { main: "ਤਾਣਾਂ", tu: "ਤਾਣੇਂ", oh: "ਤਾਣੇ", asi: "ਤਾਣਾਂ", tusi: "ਤਾਣੋ", ohpl: "ਤਾਣਨ" }
+      readings: { main: "tāṇāṁ", tu: "tāṇeṁ", oh: "tāṇe", asi: "tāṇāṁ", tusi: "tāṇo", ohpl: "tāṇan" }
+    - word: "pa-10340"
+      forms: { main: "ਤਣਾਂ", tu: "ਤਣੇਂ", oh: "ਤਣੇ", asi: "ਤਣਾਂ", tusi: "ਤਣੋ", ohpl: "ਤਣਨ" }
+      readings: { main: "taṇāṁ", tu: "taṇeṁ", oh: "taṇe", asi: "taṇāṁ", tusi: "taṇo", ohpl: "taṇan" }
+    - word: "pa-10341"
+      forms: { main: "ਸੜਾਂ", tu: "ਸੜੇਂ", oh: "ਸੜੇ", asi: "ਸੜਾਂ", tusi: "ਸੜੋ", ohpl: "ਸੜਣ" }
+      readings: { main: "saṛāṁ", tu: "saṛeṁ", oh: "saṛe", asi: "saṛāṁ", tusi: "saṛo", ohpl: "saṛaṇ" }
+    - word: "pa-10342"
+      forms: { main: "ਧੁਪਾਂ", tu: "ਧੁਪੇਂ", oh: "ਧੁਪੇ", asi: "ਧੁਪਾਂ", tusi: "ਧੁਪੋ", ohpl: "ਧੁਪਣ" }
+      readings: { main: "dhupāṁ", tu: "dhupeṁ", oh: "dhupe", asi: "dhupāṁ", tusi: "dhupo", ohpl: "dhupaṇ" }
+    - word: "pa-10343"
+      forms: { main: "ਪੂੰਝਾਂ", tu: "ਪੂੰਝੇਂ", oh: "ਪੂੰਝੇ", asi: "ਪੂੰਝਾਂ", tusi: "ਪੂੰਝੋ", ohpl: "ਪੂੰਝਣ" }
+      readings: { main: "pūñjhāṁ", tu: "pūñjheṁ", oh: "pūñjhe", asi: "pūñjhāṁ", tusi: "pūñjho", ohpl: "pūñjhaṇ" }
+    - word: "pa-10346"
+      forms: { main: "ਸਿਊਆਂ", tu: "ਸਿਊਏਂ", oh: "ਸਿਊਏ", asi: "ਸਿਊਆਂ", tusi: "ਸਿਊਓ", ohpl: "ਸਿਊਣ" }
+      readings: { main: "siūāṁ", tu: "siūeṁ", oh: "siūe", asi: "siūāṁ", tusi: "siūo", ohpl: "siūṇ" }
+    - word: "pa-10347"
+      forms: { main: "ਤਲ਼ਾਂ", tu: "ਤਲ਼ੇਂ", oh: "ਤਲ਼ੇ", asi: "ਤਲ਼ਾਂ", tusi: "ਤਲ਼ੋ", ohpl: "ਤਲ਼ਣ" }
+      readings: { main: "taḷāṁ", tu: "taḷeṁ", oh: "taḷe", asi: "taḷāṁ", tusi: "taḷo", ohpl: "taḷaṇ" }
+    - word: "pa-10348"
+      forms: { main: "ਨਿਤਾਰਾਂ", tu: "ਨਿਤਾਰੇਂ", oh: "ਨਿਤਾਰੇ", asi: "ਨਿਤਾਰਾਂ", tusi: "ਨਿਤਾਰੋ", ohpl: "ਨਿਤਾਰਨ" }
+      readings: { main: "nitārāṁ", tu: "nitāreṁ", oh: "nitāre", asi: "nitārāṁ", tusi: "nitāro", ohpl: "nitāran" }
+    - word: "pa-10350"
+      forms: { main: "ਡੁੱਲ੍ਹਾਂ", tu: "ਡੁੱਲ੍ਹੇਂ", oh: "ਡੁੱਲ੍ਹੇ", asi: "ਡੁੱਲ੍ਹਾਂ", tusi: "ਡੁੱਲ੍ਹੋ", ohpl: "ਡੁੱਲ੍ਹਣ" }
+      readings: { main: "ḍullhāṁ", tu: "ḍullheṁ", oh: "ḍullhe", asi: "ḍullhāṁ", tusi: "ḍullho", ohpl: "ḍullhaṇ" }
+    - word: "pa-10351"
+      forms: { main: "ਲਾਵਾਂ", tu: "ਲਾਵੇਂ", oh: "ਲਾਵੇ", asi: "ਲਾਵਾਂ", tusi: "ਲਾਓ", ohpl: "ਲਾਉਣ" }
+      readings: { main: "lāvāṁ", tu: "lāveṁ", oh: "lāve", asi: "lāvāṁ", tusi: "lāo", ohpl: "lāuṇ" }
+    - word: "pa-10352"
+      forms: { main: "ਭੁਕਾਂ", tu: "ਭੁਕੇਂ", oh: "ਭੁਕੇ", asi: "ਭੁਕਾਂ", tusi: "ਭੁਕੋ", ohpl: "ਭੁਕਣ" }
+      readings: { main: "bhukāṁ", tu: "bhukeṁ", oh: "bhuke", asi: "bhukāṁ", tusi: "bhuko", ohpl: "bhukaṇ" }
+    - word: "pa-10355"
+      forms: { main: "ਸੁੱਕਾਂ", tu: "ਸੁੱਕੇਂ", oh: "ਸੁੱਕੇ", asi: "ਸੁੱਕਾਂ", tusi: "ਸੁੱਕੋ", ohpl: "ਸੁੱਕਣ" }
+      readings: { main: "sukkāṁ", tu: "sukkeṁ", oh: "sukke", asi: "sukkāṁ", tusi: "sukko", ohpl: "sukkaṇ" }
+    - word: "pa-10356"
+      forms: { main: "ਜੋੜਾਂ", tu: "ਜੋੜੇਂ", oh: "ਜੋੜੇ", asi: "ਜੋੜਾਂ", tusi: "ਜੋੜੋ", ohpl: "ਜੋੜਣ" }
+      readings: { main: "joṛāṁ", tu: "joṛeṁ", oh: "joṛe", asi: "joṛāṁ", tusi: "joṛo", ohpl: "joṛaṇ" }
+    - word: "pa-10357"
+      forms: { main: "ਭੇੜਾਂ", tu: "ਭੇੜੇਂ", oh: "ਭੇੜੇ", asi: "ਭੇੜਾਂ", tusi: "ਭੇੜੋ", ohpl: "ਭੇੜਣ" }
+      readings: { main: "bheṛāṁ", tu: "bheṛeṁ", oh: "bheṛe", asi: "bheṛāṁ", tusi: "bheṛo", ohpl: "bheṛaṇ" }
+    - word: "pa-10359"
+      forms: { main: "ਕੱਜਾਂ", tu: "ਕੱਜੇਂ", oh: "ਕੱਜੇ", asi: "ਕੱਜਾਂ", tusi: "ਕੱਜੋ", ohpl: "ਕੱਜਣ" }
+      readings: { main: "kajjāṁ", tu: "kajjeṁ", oh: "kajje", asi: "kajjāṁ", tusi: "kajjo", ohpl: "kajjaṇ" }
+    - word: "pa-10364"
+      forms: { main: "ਘੋਟਾਂ", tu: "ਘੋਟੇਂ", oh: "ਘੋਟੇ", asi: "ਘੋਟਾਂ", tusi: "ਘੋਟੋ", ohpl: "ਘੋਟਣ" }
+      readings: { main: "ghoṭāṁ", tu: "ghoṭeṁ", oh: "ghoṭe", asi: "ghoṭāṁ", tusi: "ghoṭo", ohpl: "ghoṭaṇ" }
+    - word: "pa-10365"
+      forms: { main: "ਸਜਾਵਾਂ", tu: "ਸਜਾਵੇਂ", oh: "ਸਜਾਵੇ", asi: "ਸਜਾਵਾਂ", tusi: "ਸਜਾਓ", ohpl: "ਸਜਾਉਣ" }
+      readings: { main: "sajāvāṁ", tu: "sajāveṁ", oh: "sajāve", asi: "sajāvāṁ", tusi: "sajāo", ohpl: "sajāuṇ" }
+    - word: "pa-10368"
+      forms: { main: "ਚੱਬਾਂ", tu: "ਚੱਬੇਂ", oh: "ਚੱਬੇ", asi: "ਚੱਬਾਂ", tusi: "ਚੱਬੋ", ohpl: "ਚੱਬਣ" }
+      readings: { main: "cabbāṁ", tu: "cabbeṁ", oh: "cabbe", asi: "cabbāṁ", tusi: "cabbo", ohpl: "cabbaṇ" }
+    - word: "pa-10369"
+      forms: { main: "ਚਬਾਵਾਂ", tu: "ਚਬਾਵੇਂ", oh: "ਚਬਾਵੇ", asi: "ਚਬਾਵਾਂ", tusi: "ਚਬਾਓ", ohpl: "ਚਬਾਉਣ" }
+      readings: { main: "cabāvāṁ", tu: "cabāveṁ", oh: "cabāve", asi: "cabāvāṁ", tusi: "cabāo", ohpl: "cabāuṇ" }
+    - word: "pa-10371"
+      forms: { main: "ਟੁੱਟਾਂ", tu: "ਟੁੱਟੇਂ", oh: "ਟੁੱਟੇ", asi: "ਟੁੱਟਾਂ", tusi: "ਟੁੱਟੋ", ohpl: "ਟੁੱਟਣ" }
+      readings: { main: "ṭuṭṭāṁ", tu: "ṭuṭṭeṁ", oh: "ṭuṭṭe", asi: "ṭuṭṭāṁ", tusi: "ṭuṭṭo", ohpl: "ṭuṭṭaṇ" }
+    - word: "pa-10372"
+      forms: { main: "ਸਾਂਭਾਂ", tu: "ਸਾਂਭੇਂ", oh: "ਸਾਂਭੇ", asi: "ਸਾਂਭਾਂ", tusi: "ਸਾਂਭੋ", ohpl: "ਸਾਂਭਣ" }
+      readings: { main: "sāṁbhāṁ", tu: "sāṁbheṁ", oh: "sāṁbhe", asi: "sāṁbhāṁ", tusi: "sāṁbho", ohpl: "sāṁbhaṇ" }
+    - word: "pa-10373"
+      forms: { main: "ਬੀਜਾਂ", tu: "ਬੀਜੇਂ", oh: "ਬੀਜੇ", asi: "ਬੀਜਾਂ", tusi: "ਬੀਜੋ", ohpl: "ਬੀਜਣ" }
+      readings: { main: "bījāṁ", tu: "bījeṁ", oh: "bīje", asi: "bījāṁ", tusi: "bījo", ohpl: "bījaṇ" }
+    - word: "pa-10007"
+      forms: { main: "ਸੇਕਾਂ", tu: "ਸੇਕੇਂ", oh: "ਸੇਕੇ", asi: "ਸੇਕਾਂ", tusi: "ਸੇਕੋ", ohpl: "ਸੇਕਣ" }
+      readings: { main: "sekāṁ", tu: "sekeṁ", oh: "seke", asi: "sekāṁ", tusi: "seko", ohpl: "sekaṇ" }
+    - word: "pa-10009"
+      forms: { main: "ਰੁੱਸਾਂ", tu: "ਰੁੱਸੇਂ", oh: "ਰੁੱਸੇ", asi: "ਰੁੱਸਾਂ", tusi: "ਰੁੱਸੋ", ohpl: "ਰੁੱਸਣ" }
+      readings: { main: "russāṁ", tu: "russeṁ", oh: "russe", asi: "russāṁ", tusi: "russo", ohpl: "russaṇ" }
+    - word: "pa-4405"
+      forms: { main: "ਫਿਰਾਂ", tu: "ਫਿਰੇਂ", oh: "ਫਿਰੇ", asi: "ਫਿਰਾਂ", tusi: "ਫਿਰੋ", ohpl: "ਫਿਰਨ" }
+      readings: { main: "phirāṁ", tu: "phireṁ", oh: "phire", asi: "phirāṁ", tusi: "phiro", ohpl: "phiran" }
+    - word: "pa-9000"
+      forms: { main: "ਮੁੜਾਂ", tu: "ਮੁੜੇਂ", oh: "ਮੁੜੇ", asi: "ਮੁੜਾਂ", tusi: "ਮੁੜੋ", ohpl: "ਮੁੜਣ" }
+      readings: { main: "muṛāṁ", tu: "muṛeṁ", oh: "muṛe", asi: "muṛāṁ", tusi: "muṛo", ohpl: "muṛaṇ" }
+    - word: "pa-9001"
+      forms: { main: "ਤੁਰਾਂ", tu: "ਤੁਰੇਂ", oh: "ਤੁਰੇ", asi: "ਤੁਰਾਂ", tusi: "ਤੁਰੋ", ohpl: "ਤੁਰਨ" }
+      readings: { main: "turāṁ", tu: "tureṁ", oh: "ture", asi: "turāṁ", tusi: "turo", ohpl: "turan" }
+    - word: "pa-1174"
+      forms: { main: "ਖੇਡਾਂ", tu: "ਖੇਡੇਂ", oh: "ਖੇਡੇ", asi: "ਖੇਡਾਂ", tusi: "ਖੇਡੋ", ohpl: "ਖੇਡਣ" }
+      readings: { main: "kheḍāṁ", tu: "kheḍeṁ", oh: "kheḍe", asi: "kheḍāṁ", tusi: "kheḍo", ohpl: "kheḍaṇ" }
+    - word: "pa-1175"
+      forms: { main: "ਪਕਾਵਾਂ", tu: "ਪਕਾਵੇਂ", oh: "ਪਕਾਵੇ", asi: "ਪਕਾਵਾਂ", tusi: "ਪਕਾਓ", ohpl: "ਪਕਾਉਣ" }
+      readings: { main: "pakāvāṁ", tu: "pakāveṁ", oh: "pakāve", asi: "pakāvāṁ", tusi: "pakāo", ohpl: "pakāuṇ" }
+    - word: "pa-1176"
+      forms: { main: "ਧੋਵਾਂ", tu: "ਧੋਵੇਂ", oh: "ਧੋਵੇ", asi: "ਧੋਵਾਂ", tusi: "ਧੋਵੋ", ohpl: "ਧੋਣ" }
+      readings: { main: "dhovāṁ", tu: "dhoveṁ", oh: "dhove", asi: "dhovāṁ", tusi: "dhovo", ohpl: "dhoṇ" }
+    - word: "pa-1177"
+      forms: { main: "ਪਹਿਨਾਂ", tu: "ਪਹਿਨੇਂ", oh: "ਪਹਿਨੇ", asi: "ਪਹਿਨਾਂ", tusi: "ਪਹਿਨੋ", ohpl: "ਪਹਿਨਣ" }
+      readings: { main: "pahināṁ", tu: "pahineṁ", oh: "pahine", asi: "pahināṁ", tusi: "pahino", ohpl: "pahinaṇ" }
+    - word: "pa-1178"
+      forms: { main: "ਖ਼ਰੀਦਾਂ", tu: "ਖ਼ਰੀਦੇਂ", oh: "ਖ਼ਰੀਦੇ", asi: "ਖ਼ਰੀਦਾਂ", tusi: "ਖ਼ਰੀਦੋ", ohpl: "ਖ਼ਰੀਦਣ" }
+      readings: { main: "k͟harīdāṁ", tu: "k͟harīdeṁ", oh: "k͟harīde", asi: "k͟harīdāṁ", tusi: "k͟harīdo", ohpl: "k͟harīdaṇ" }
+    - word: "pa-1179"
+      forms: { main: "ਵੇਚਾਂ", tu: "ਵੇਚੇਂ", oh: "ਵੇਚੇ", asi: "ਵੇਚਾਂ", tusi: "ਵੇਚੋ", ohpl: "ਵੇਚਣ" }
+      readings: { main: "vecāṁ", tu: "veceṁ", oh: "vece", asi: "vecāṁ", tusi: "veco", ohpl: "vecaṇ" }
+    - word: "pa-1180"
+      forms: { main: "ਫੜਾਂ", tu: "ਫੜੇਂ", oh: "ਫੜੇ", asi: "ਫੜਾਂ", tusi: "ਫੜੋ", ohpl: "ਫੜਣ" }
+      readings: { main: "phaṛāṁ", tu: "phaṛeṁ", oh: "phaṛe", asi: "phaṛāṁ", tusi: "phaṛo", ohpl: "phaṛaṇ" }
+    - word: "pa-1182"
+      forms: { main: "ਡਿੱਗਾਂ", tu: "ਡਿੱਗੇਂ", oh: "ਡਿੱਗੇ", asi: "ਡਿੱਗਾਂ", tusi: "ਡਿੱਗੋ", ohpl: "ਡਿੱਗਣ" }
+      readings: { main: "ḍiggāṁ", tu: "ḍiggeṁ", oh: "ḍigge", asi: "ḍiggāṁ", tusi: "ḍiggo", ohpl: "ḍiggaṇ" }
+    - word: "pa-1183"
+      forms: { main: "ਚੁੱਕਾਂ", tu: "ਚੁੱਕੇਂ", oh: "ਚੁੱਕੇ", asi: "ਚੁੱਕਾਂ", tusi: "ਚੁੱਕੋ", ohpl: "ਚੁੱਕਣ" }
+      readings: { main: "cukkāṁ", tu: "cukkeṁ", oh: "cukke", asi: "cukkāṁ", tusi: "cukko", ohpl: "cukkaṇ" }
+    - word: "pa-1184"
+      forms: { main: "ਖਿੱਚਾਂ", tu: "ਖਿੱਚੇਂ", oh: "ਖਿੱਚੇ", asi: "ਖਿੱਚਾਂ", tusi: "ਖਿੱਚੋ", ohpl: "ਖਿੱਚਣ" }
+      readings: { main: "khiccāṁ", tu: "khicceṁ", oh: "khicce", asi: "khiccāṁ", tusi: "khicco", ohpl: "khiccaṇ" }
+    - word: "pa-1185"
+      forms: { main: "ਧੱਕਾਂ", tu: "ਧੱਕੇਂ", oh: "ਧੱਕੇ", asi: "ਧੱਕਾਂ", tusi: "ਧੱਕੋ", ohpl: "ਧੱਕਣ" }
+      readings: { main: "dhakkāṁ", tu: "dhakkeṁ", oh: "dhakke", asi: "dhakkāṁ", tusi: "dhakko", ohpl: "dhakkaṇ" }
+    - word: "pa-1186"
+      forms: { main: "ਕੱਟਾਂ", tu: "ਕੱਟੇਂ", oh: "ਕੱਟੇ", asi: "ਕੱਟਾਂ", tusi: "ਕੱਟੋ", ohpl: "ਕੱਟਣ" }
+      readings: { main: "kaṭṭāṁ", tu: "kaṭṭeṁ", oh: "kaṭṭe", asi: "kaṭṭāṁ", tusi: "kaṭṭo", ohpl: "kaṭṭaṇ" }
+    - word: "pa-1187"
+      forms: { main: "ਤੋੜਾਂ", tu: "ਤੋੜੇਂ", oh: "ਤੋੜੇ", asi: "ਤੋੜਾਂ", tusi: "ਤੋੜੋ", ohpl: "ਤੋੜਣ" }
+      readings: { main: "toṛāṁ", tu: "toṛeṁ", oh: "toṛe", asi: "toṛāṁ", tusi: "toṛo", ohpl: "toṛaṇ" }
+    - word: "pa-1188"
+      forms: { main: "ਬਣਾਵਾਂ", tu: "ਬਣਾਵੇਂ", oh: "ਬਣਾਵੇ", asi: "ਬਣਾਵਾਂ", tusi: "ਬਣਾਓ", ohpl: "ਬਣਾਉਣ" }
+      readings: { main: "baṇāvāṁ", tu: "baṇāveṁ", oh: "baṇāve", asi: "baṇāvāṁ", tusi: "baṇāo", ohpl: "baṇāuṇ" }
+    - word: "pa-1189"
+      forms: { main: "ਲੱਭਾਂ", tu: "ਲੱਭੇਂ", oh: "ਲੱਭੇ", asi: "ਲੱਭਾਂ", tusi: "ਲੱਭੋ", ohpl: "ਲੱਭਣ" }
+      readings: { main: "labbhāṁ", tu: "labbheṁ", oh: "labbhe", asi: "labbhāṁ", tusi: "labbho", ohpl: "labbhaṇ" }
+    - word: "pa-1190"
+      forms: { main: "ਗੁਆਵਾਂ", tu: "ਗੁਆਵੇਂ", oh: "ਗੁਆਵੇ", asi: "ਗੁਆਵਾਂ", tusi: "ਗੁਆਓ", ohpl: "ਗੁਆਉਣ" }
+      readings: { main: "guāvāṁ", tu: "guāveṁ", oh: "guāve", asi: "guāvāṁ", tusi: "guāo", ohpl: "guāuṇ" }
+    - word: "pa-1191"
+      forms: { main: "ਉਡੀਕਾਂ", tu: "ਉਡੀਕੇਂ", oh: "ਉਡੀਕੇ", asi: "ਉਡੀਕਾਂ", tusi: "ਉਡੀਕੋ", ohpl: "ਉਡੀਕਣ" }
+      readings: { main: "uḍīkāṁ", tu: "uḍīkeṁ", oh: "uḍīke", asi: "uḍīkāṁ", tusi: "uḍīko", ohpl: "uḍīkaṇ" }
+    - word: "pa-1192"
+      forms: { main: "ਰੁਕਾਂ", tu: "ਰੁਕੇਂ", oh: "ਰੁਕੇ", asi: "ਰੁਕਾਂ", tusi: "ਰੁਕੋ", ohpl: "ਰੁਕਣ" }
+      readings: { main: "rukāṁ", tu: "rukeṁ", oh: "ruke", asi: "rukāṁ", tusi: "ruko", ohpl: "rukaṇ" }
+    - word: "pa-1193"
+      forms: { main: "ਪਹੁੰਚਾਂ", tu: "ਪਹੁੰਚੇਂ", oh: "ਪਹੁੰਚੇ", asi: "ਪਹੁੰਚਾਂ", tusi: "ਪਹੁੰਚੋ", ohpl: "ਪਹੁੰਚਣ" }
+      readings: { main: "pahuñcāṁ", tu: "pahuñceṁ", oh: "pahuñce", asi: "pahuñcāṁ", tusi: "pahuñco", ohpl: "pahuñcaṇ" }
+    - word: "pa-1194"
+      forms: { main: "ਵਰਤਾਂ", tu: "ਵਰਤੇਂ", oh: "ਵਰਤੇ", asi: "ਵਰਤਾਂ", tusi: "ਵਰਤੋ", ohpl: "ਵਰਤਣ" }
+      readings: { main: "vartāṁ", tu: "varteṁ", oh: "varte", asi: "vartāṁ", tusi: "varto", ohpl: "vartaṇ" }
+    - word: "pa-1195"
+      forms: { main: "ਬੁਲਾਵਾਂ", tu: "ਬੁਲਾਵੇਂ", oh: "ਬੁਲਾਵੇ", asi: "ਬੁਲਾਵਾਂ", tusi: "ਬੁਲਾਓ", ohpl: "ਬੁਲਾਉਣ" }
+      readings: { main: "bulāvāṁ", tu: "bulāveṁ", oh: "bulāve", asi: "bulāvāṁ", tusi: "bulāo", ohpl: "bulāuṇ" }
+    - word: "pa-1196"
+      forms: { main: "ਜਿੱਤਾਂ", tu: "ਜਿੱਤੇਂ", oh: "ਜਿੱਤੇ", asi: "ਜਿੱਤਾਂ", tusi: "ਜਿੱਤੋ", ohpl: "ਜਿੱਤਣ" }
+      readings: { main: "jittāṁ", tu: "jitteṁ", oh: "jitte", asi: "jittāṁ", tusi: "jitto", ohpl: "jittaṇ" }
+    - word: "pa-1197"
+      forms: { main: "ਹਾਰਾਂ", tu: "ਹਾਰੇਂ", oh: "ਹਾਰੇ", asi: "ਹਾਰਾਂ", tusi: "ਹਾਰੋ", ohpl: "ਹਾਰਨ" }
+      readings: { main: "hārāṁ", tu: "hāreṁ", oh: "hāre", asi: "hārāṁ", tusi: "hāro", ohpl: "hāran" }
+    - word: "pa-1198"
+      forms: { main: "ਮੰਗਾਂ", tu: "ਮੰਗੇਂ", oh: "ਮੰਗੇ", asi: "ਮੰਗਾਂ", tusi: "ਮੰਗੋ", ohpl: "ਮੰਗਣ" }
+      readings: { main: "maṅgāṁ", tu: "maṅgeṁ", oh: "maṅge", asi: "maṅgāṁ", tusi: "maṅgo", ohpl: "maṅgaṇ" }
+    - word: "pa-1199"
+      forms: { main: "ਖੜ੍ਹਾਂ", tu: "ਖੜ੍ਹੇਂ", oh: "ਖੜ੍ਹੇ", asi: "ਖੜ੍ਹਾਂ", tusi: "ਖੜ੍ਹੋ", ohpl: "ਖੜ੍ਹਣ" }
+      readings: { main: "khaṛhāṁ", tu: "khaṛheṁ", oh: "khaṛhe", asi: "khaṛhāṁ", tusi: "khaṛho", ohpl: "khaṛhaṇ" }
+    - word: "pa-11241"
+      forms: { main: "ਨੱਠਾਂ", tu: "ਨੱਠੇਂ", oh: "ਨੱਠੇ", asi: "ਨੱਠਾਂ", tusi: "ਨੱਠੋ", ohpl: "ਨੱਠਣ" }
+      readings: { main: "naṭṭhāṁ", tu: "naṭṭheṁ", oh: "naṭṭhe", asi: "naṭṭhāṁ", tusi: "naṭṭho", ohpl: "naṭṭhaṇ" }
+    - word: "pa-0054"
+      forms: { main: "ਭੱਜਾਂ", tu: "ਭੱਜੇਂ", oh: "ਭੱਜੇ", asi: "ਭੱਜਾਂ", tusi: "ਭੱਜੋ", ohpl: "ਭੱਜਣ" }
+      readings: { main: "bhajjāṁ", tu: "bhajjeṁ", oh: "bhajje", asi: "bhajjāṁ", tusi: "bhajjo", ohpl: "bhajjaṇ" }
+    - word: "pa-0060"
+      forms: { main: "ਪੜ੍ਹਾਂ", tu: "ਪੜ੍ਹੇਂ", oh: "ਪੜ੍ਹੇ", asi: "ਪੜ੍ਹਾਂ", tusi: "ਪੜ੍ਹੋ", ohpl: "ਪੜ੍ਹਣ" }
+      readings: { main: "paṛhāṁ", tu: "paṛheṁ", oh: "paṛhe", asi: "paṛhāṁ", tusi: "paṛho", ohpl: "paṛhaṇ" }
+    - word: "pa-10440"
+      forms: { main: "ਜਾਗਾਂ", tu: "ਜਾਗੇਂ", oh: "ਜਾਗੇ", asi: "ਜਾਗਾਂ", tusi: "ਜਾਗੋ", ohpl: "ਜਾਗਣ" }
+      readings: { main: "jāgāṁ", tu: "jāgeṁ", oh: "jāge", asi: "jāgāṁ", tusi: "jāgo", ohpl: "jāgaṇ" }
+    - word: "pa-10441"
+      forms: { main: "ਠਾਕਾਂ", tu: "ਠਾਕੇਂ", oh: "ਠਾਕੇ", asi: "ਠਾਕਾਂ", tusi: "ਠਾਕੋ", ohpl: "ਠਾਕਣ" }
+      readings: { main: "ṭhākāṁ", tu: "ṭhākeṁ", oh: "ṭhāke", asi: "ṭhākāṁ", tusi: "ṭhāko", ohpl: "ṭhākaṇ" }
+    - word: "pa-10442"
+      forms: { main: "ਤੱਕਾਂ", tu: "ਤੱਕੇਂ", oh: "ਤੱਕੇ", asi: "ਤੱਕਾਂ", tusi: "ਤੱਕੋ", ohpl: "ਤੱਕਣ" }
+      readings: { main: "takkāṁ", tu: "takkeṁ", oh: "takke", asi: "takkāṁ", tusi: "takko", ohpl: "takkaṇ" }
+    - word: "pa-10444"
+      forms: { main: "ਉਡਾਂ", tu: "ਉਡੇਂ", oh: "ਉਡੇ", asi: "ਉਡਾਂ", tusi: "ਉਡੋ", ohpl: "ਉਡਣ" }
+      readings: { main: "uḍāṁ", tu: "uḍeṁ", oh: "uḍe", asi: "uḍāṁ", tusi: "uḍo", ohpl: "uḍaṇ" }
+    - word: "pa-10445"
+      forms: { main: "ਸੁਣਾਵਾਂ", tu: "ਸੁਣਾਵੇਂ", oh: "ਸੁਣਾਵੇ", asi: "ਸੁਣਾਵਾਂ", tusi: "ਸੁਣਾਓ", ohpl: "ਸੁਣਾਉਣ" }
+      readings: { main: "suṇāvāṁ", tu: "suṇāveṁ", oh: "suṇāve", asi: "suṇāvāṁ", tusi: "suṇāo", ohpl: "suṇāuṇ" }
+    - word: "pa-10446"
+      forms: { main: "ਲੋਚਾਂ", tu: "ਲੋਚੇਂ", oh: "ਲੋਚੇ", asi: "ਲੋਚਾਂ", tusi: "ਲੋਚੋ", ohpl: "ਲੋਚਣ" }
+      readings: { main: "locāṁ", tu: "loceṁ", oh: "loce", asi: "locāṁ", tusi: "loco", ohpl: "locaṇ" }
+    - word: "pa-10447"
+      forms: { main: "ਪਾਵਾਂ", tu: "ਪਾਵੇਂ", oh: "ਪਾਵੇ", asi: "ਪਾਵਾਂ", tusi: "ਪਾਓ", ohpl: "ਪਾਉਣ" }
+      readings: { main: "pāvāṁ", tu: "pāveṁ", oh: "pāve", asi: "pāvāṁ", tusi: "pāo", ohpl: "pāuṇ" }
+    - word: "pa-10449"
+      forms: { main: "ਮੰਨਾਂ", tu: "ਮੰਨੇਂ", oh: "ਮੰਨੇ", asi: "ਮੰਨਾਂ", tusi: "ਮੰਨੋ", ohpl: "ਮੰਨਣ" }
+      readings: { main: "mannāṁ", tu: "manneṁ", oh: "manne", asi: "mannāṁ", tusi: "manno", ohpl: "mannaṇ" }
+    - word: "pa-10450"
+      forms: { main: "ਬਚਾਵਾਂ", tu: "ਬਚਾਵੇਂ", oh: "ਬਚਾਵੇ", asi: "ਬਚਾਵਾਂ", tusi: "ਬਚਾਓ", ohpl: "ਬਚਾਉਣ" }
+      readings: { main: "bacāvāṁ", tu: "bacāveṁ", oh: "bacāve", asi: "bacāvāṁ", tusi: "bacāo", ohpl: "bacāuṇ" }
+    - word: "pa-10451"
+      forms: { main: "ਬੀਤਾਂ", tu: "ਬੀਤੇਂ", oh: "ਬੀਤੇ", asi: "ਬੀਤਾਂ", tusi: "ਬੀਤੋ", ohpl: "ਬੀਤਣ" }
+      readings: { main: "bītāṁ", tu: "bīteṁ", oh: "bīte", asi: "bītāṁ", tusi: "bīto", ohpl: "bītaṇ" }
+    - word: "pa-10452"
+      forms: { main: "ਛੱਡਾਂ", tu: "ਛੱਡੇਂ", oh: "ਛੱਡੇ", asi: "ਛੱਡਾਂ", tusi: "ਛੱਡੋ", ohpl: "ਛੱਡਣ" }
+      readings: { main: "chaḍḍāṁ", tu: "chaḍḍeṁ", oh: "chaḍḍe", asi: "chaḍḍāṁ", tusi: "chaḍḍo", ohpl: "chaḍḍaṇ" }
+    - word: "pa-10453"
+      forms: { main: "ਜਿਊਆਂ", tu: "ਜਿਊਏਂ", oh: "ਜਿਊਏ", asi: "ਜਿਊਆਂ", tusi: "ਜਿਊਓ", ohpl: "ਜਿਊਣ" }
+      readings: { main: "jiūāṁ", tu: "jiūeṁ", oh: "jiūe", asi: "jiūāṁ", tusi: "jiūo", ohpl: "jiūṇ" }
+    - word: "pa-10454"
+      forms: { main: "ਬਹਾਂ", tu: "ਬਹੇਂ", oh: "ਬਹੇ", asi: "ਬਹਾਂ", tusi: "ਬਹੋ", ohpl: "ਬਹਿਣ" }
+      readings: { main: "bahāṁ", tu: "baheṁ", oh: "bahe", asi: "bahāṁ", tusi: "baho", ohpl: "bahiṇ" }
+    - word: "pa-10455"
+      forms: { main: "ਪੁਆਵਾਂ", tu: "ਪੁਆਵੇਂ", oh: "ਪੁਆਵੇ", asi: "ਪੁਆਵਾਂ", tusi: "ਪੁਆਓ", ohpl: "ਪੁਆਉਣ" }
+      readings: { main: "puāvāṁ", tu: "puāveṁ", oh: "puāve", asi: "puāvāṁ", tusi: "puāo", ohpl: "puāuṇ" }
+    - word: "pa-10456"
+      forms: { main: "ਘੱਲਾਂ", tu: "ਘੱਲੇਂ", oh: "ਘੱਲੇ", asi: "ਘੱਲਾਂ", tusi: "ਘੱਲੋ", ohpl: "ਘੱਲਣ" }
+      readings: { main: "ghallāṁ", tu: "ghalleṁ", oh: "ghalle", asi: "ghallāṁ", tusi: "ghallo", ohpl: "ghallaṇ" }
+    - word: "pa-10457"
+      forms: { main: "ਦੁਖਾਂ", tu: "ਦੁਖੇਂ", oh: "ਦੁਖੇ", asi: "ਦੁਖਾਂ", tusi: "ਦੁਖੋ", ohpl: "ਦੁਖਣ" }
+      readings: { main: "dukhāṁ", tu: "dukheṁ", oh: "dukhe", asi: "dukhāṁ", tusi: "dukho", ohpl: "dukhaṇ" }
+    - word: "pa-10458"
+      forms: { main: "ਵਧਾਂ", tu: "ਵਧੇਂ", oh: "ਵਧੇ", asi: "ਵਧਾਂ", tusi: "ਵਧੋ", ohpl: "ਵਧਣ" }
+      readings: { main: "vadhāṁ", tu: "vadheṁ", oh: "vadhe", asi: "vadhāṁ", tusi: "vadho", ohpl: "vadhaṇ" }
+    - word: "pa-10459"
+      forms: { main: "ਪਵਾਂ", tu: "ਪਵੇਂ", oh: "ਪਵੇ", asi: "ਪਵਾਂ", tusi: "ਪਓ", ohpl: "ਪੈਣ" }
+      readings: { main: "pavāṁ", tu: "paveṁ", oh: "pave", asi: "pavāṁ", tusi: "pao", ohpl: "paiṇ" }
+    - word: "pa-10460"
+      forms: { main: "ਛੂਹਾਂ", tu: "ਛੂਹੇਂ", oh: "ਛੂਹੇ", asi: "ਛੂਹਾਂ", tusi: "ਛੂਹੋ", ohpl: "ਛੂਹਣ" }
+      readings: { main: "chūhāṁ", tu: "chūheṁ", oh: "chūhe", asi: "chūhāṁ", tusi: "chūho", ohpl: "chūhṇ" }
+    - word: "pa-10461"
+      forms: { main: "ਜਰਾਂ", tu: "ਜਰੇਂ", oh: "ਜਰੇ", asi: "ਜਰਾਂ", tusi: "ਜਰੋ", ohpl: "ਜਰਨ" }
+      readings: { main: "jarāṁ", tu: "jareṁ", oh: "jare", asi: "jarāṁ", tusi: "jaro", ohpl: "jaran" }
+    - word: "pa-10462"
+      forms: { main: "ਪਰਤਾਂ", tu: "ਪਰਤੇਂ", oh: "ਪਰਤੇ", asi: "ਪਰਤਾਂ", tusi: "ਪਰਤੋ", ohpl: "ਪਰਤਣ" }
+      readings: { main: "partāṁ", tu: "parteṁ", oh: "parte", asi: "partāṁ", tusi: "parto", ohpl: "partaṇ" }
+    - word: "pa-10463"
+      forms: { main: "ਸਿੰਜਾਂ", tu: "ਸਿੰਜੇਂ", oh: "ਸਿੰਜੇ", asi: "ਸਿੰਜਾਂ", tusi: "ਸਿੰਜੋ", ohpl: "ਸਿੰਜਣ" }
+      readings: { main: "siñjāṁ", tu: "siñjeṁ", oh: "siñje", asi: "siñjāṁ", tusi: "siñjo", ohpl: "siñjaṇ" }
+    - word: "pa-10465"
+      forms: { main: "ਕਰਾਵਾਂ", tu: "ਕਰਾਵੇਂ", oh: "ਕਰਾਵੇ", asi: "ਕਰਾਵਾਂ", tusi: "ਕਰਾਓ", ohpl: "ਕਰਾਉਣ" }
+      readings: { main: "karāvāṁ", tu: "karāveṁ", oh: "karāve", asi: "karāvāṁ", tusi: "karāo", ohpl: "karāuṇ" }
+    - word: "pa-10466"
+      forms: { main: "ਵੱਢਾਂ", tu: "ਵੱਢੇਂ", oh: "ਵੱਢੇ", asi: "ਵੱਢਾਂ", tusi: "ਵੱਢੋ", ohpl: "ਵੱਢਣ" }
+      readings: { main: "vaḍḍhāṁ", tu: "vaḍḍheṁ", oh: "vaḍḍhe", asi: "vaḍḍhāṁ", tusi: "vaḍḍho", ohpl: "vaḍḍhaṇ" }
+    - word: "pa-10467"
+      forms: { main: "ਚੂਸਾਂ", tu: "ਚੂਸੇਂ", oh: "ਚੂਸੇ", asi: "ਚੂਸਾਂ", tusi: "ਚੂਸੋ", ohpl: "ਚੂਸਣ" }
+      readings: { main: "cūsāṁ", tu: "cūseṁ", oh: "cūse", asi: "cūsāṁ", tusi: "cūso", ohpl: "cūsaṇ" }
+    - word: "pa-10468"
+      forms: { main: "ਥੁੱਕਾਂ", tu: "ਥੁੱਕੇਂ", oh: "ਥੁੱਕੇ", asi: "ਥੁੱਕਾਂ", tusi: "ਥੁੱਕੋ", ohpl: "ਥੁੱਕਣ" }
+      readings: { main: "thukkāṁ", tu: "thukkeṁ", oh: "thukke", asi: "thukkāṁ", tusi: "thukko", ohpl: "thukkaṇ" }
+    - word: "pa-10469"
+      forms: { main: "ਮਰਾਂ", tu: "ਮਰੇਂ", oh: "ਮਰੇ", asi: "ਮਰਾਂ", tusi: "ਮਰੋ", ohpl: "ਮਰਨ" }
+      readings: { main: "marāṁ", tu: "mareṁ", oh: "mare", asi: "marāṁ", tusi: "maro", ohpl: "maran" }
+    - word: "pa-10470"
+      forms: { main: "ਮਾਰਾਂ", tu: "ਮਾਰੇਂ", oh: "ਮਾਰੇ", asi: "ਮਾਰਾਂ", tusi: "ਮਾਰੋ", ohpl: "ਮਾਰਨ" }
+      readings: { main: "mārāṁ", tu: "māreṁ", oh: "māre", asi: "mārāṁ", tusi: "māro", ohpl: "māran" }
+    - word: "pa-10471"
+      forms: { main: "ਲੜਾਂ", tu: "ਲੜੇਂ", oh: "ਲੜੇ", asi: "ਲੜਾਂ", tusi: "ਲੜੋ", ohpl: "ਲੜਣ" }
+      readings: { main: "laṛāṁ", tu: "laṛeṁ", oh: "laṛe", asi: "laṛāṁ", tusi: "laṛo", ohpl: "laṛaṇ" }
+    - word: "pa-10472"
+      forms: { main: "ਸੁੰਘਾਂ", tu: "ਸੁੰਘੇਂ", oh: "ਸੁੰਘੇ", asi: "ਸੁੰਘਾਂ", tusi: "ਸੁੰਘੋ", ohpl: "ਸੁੰਘਣ" }
+      readings: { main: "suṅghāṁ", tu: "suṅgheṁ", oh: "suṅghe", asi: "suṅghāṁ", tusi: "suṅgho", ohpl: "suṅghaṇ" }
+    - word: "pa-10473"
+      forms: { main: "ਡਰਾਂ", tu: "ਡਰੇਂ", oh: "ਡਰੇ", asi: "ਡਰਾਂ", tusi: "ਡਰੋ", ohpl: "ਡਰਨ" }
+      readings: { main: "ḍarāṁ", tu: "ḍareṁ", oh: "ḍare", asi: "ḍarāṁ", tusi: "ḍaro", ohpl: "ḍaran" }
+    - word: "pa-10474"
+      forms: { main: "ਫੂਕਾਂ", tu: "ਫੂਕੇਂ", oh: "ਫੂਕੇ", asi: "ਫੂਕਾਂ", tusi: "ਫੂਕੋ", ohpl: "ਫੂਕਣ" }
+      readings: { main: "phūkāṁ", tu: "phūkeṁ", oh: "phūke", asi: "phūkāṁ", tusi: "phūko", ohpl: "phūkaṇ" }
+    - word: "pa-10475"
+      forms: { main: "ਗਿਣਾਂ", tu: "ਗਿਣੇਂ", oh: "ਗਿਣੇ", asi: "ਗਿਣਾਂ", tusi: "ਗਿਣੋ", ohpl: "ਗਿਣਨ" }
+      readings: { main: "giṇāṁ", tu: "giṇeṁ", oh: "giṇe", asi: "giṇāṁ", tusi: "giṇo", ohpl: "giṇan" }
+    - word: "pa-10476"
+      forms: { main: "ਤਾਰਾਂ", tu: "ਤਾਰੇਂ", oh: "ਤਾਰੇ", asi: "ਤਾਰਾਂ", tusi: "ਤਾਰੋ", ohpl: "ਤਾਰਨ" }
+      readings: { main: "tārāṁ", tu: "tāreṁ", oh: "tāre", asi: "tārāṁ", tusi: "tāro", ohpl: "tāran" }
+    - word: "pa-10477"
+      forms: { main: "ਵਗਾਂ", tu: "ਵਗੇਂ", oh: "ਵਗੇ", asi: "ਵਗਾਂ", tusi: "ਵਗੋ", ohpl: "ਵਗਣ" }
+      readings: { main: "vagāṁ", tu: "vageṁ", oh: "vage", asi: "vagāṁ", tusi: "vago", ohpl: "vagaṇ" }
+    - word: "pa-10485"
+      forms: { main: "ਸਾੜਾਂ", tu: "ਸਾੜੇਂ", oh: "ਸਾੜੇ", asi: "ਸਾੜਾਂ", tusi: "ਸਾੜੋ", ohpl: "ਸਾੜਣ" }
+      readings: { main: "sāṛāṁ", tu: "sāṛeṁ", oh: "sāṛe", asi: "sāṛāṁ", tusi: "sāṛo", ohpl: "sāṛaṇ" }
+    - word: "pa-10486"
+      forms: { main: "ਮਲ਼ਾਂ", tu: "ਮਲ਼ੇਂ", oh: "ਮਲ਼ੇ", asi: "ਮਲ਼ਾਂ", tusi: "ਮਲ਼ੋ", ohpl: "ਮਲ਼ਣ" }
+      readings: { main: "maḷāṁ", tu: "maḷeṁ", oh: "maḷe", asi: "maḷāṁ", tusi: "maḷo", ohpl: "maḷaṇ" }
+    - word: "pa-10489"
+      forms: { main: "ਕੁੱਟਾਂ", tu: "ਕੁੱਟੇਂ", oh: "ਕੁੱਟੇ", asi: "ਕੁੱਟਾਂ", tusi: "ਕੁੱਟੋ", ohpl: "ਕੁੱਟਣ" }
+      readings: { main: "kuṭṭāṁ", tu: "kuṭṭeṁ", oh: "kuṭṭe", asi: "kuṭṭāṁ", tusi: "kuṭṭo", ohpl: "kuṭṭaṇ" }
+    - word: "pa-10490"
+      forms: { main: "ਚੱਟਾਂ", tu: "ਚੱਟੇਂ", oh: "ਚੱਟੇ", asi: "ਚੱਟਾਂ", tusi: "ਚੱਟੋ", ohpl: "ਚੱਟਣ" }
+      readings: { main: "caṭṭāṁ", tu: "caṭṭeṁ", oh: "caṭṭe", asi: "caṭṭāṁ", tusi: "caṭṭo", ohpl: "caṭṭaṇ" }
+    - word: "pa-10492"
+      forms: { main: "ਵੜਾਂ", tu: "ਵੜੇਂ", oh: "ਵੜੇ", asi: "ਵੜਾਂ", tusi: "ਵੜੋ", ohpl: "ਵੜਣ" }
+      readings: { main: "vaṛāṁ", tu: "vaṛeṁ", oh: "vaṛe", asi: "vaṛāṁ", tusi: "vaṛo", ohpl: "vaṛaṇ" }
+    - word: "pa-10494"
+      forms: { main: "ਲੱਗਾਂ", tu: "ਲੱਗੇਂ", oh: "ਲੱਗੇ", asi: "ਲੱਗਾਂ", tusi: "ਲੱਗੋ", ohpl: "ਲੱਗਣ" }
+      readings: { main: "laggāṁ", tu: "laggeṁ", oh: "lagge", asi: "laggāṁ", tusi: "laggo", ohpl: "laggaṇ" }
+    - word: "pa-10495"
+      forms: { main: "ਖੁਲ੍ਹਾਂ", tu: "ਖੁਲ੍ਹੇਂ", oh: "ਖੁਲ੍ਹੇ", asi: "ਖੁਲ੍ਹਾਂ", tusi: "ਖੁਲ੍ਹੋ", ohpl: "ਖੁਲ੍ਹਣ" }
+      readings: { main: "khulhāṁ", tu: "khulheṁ", oh: "khulhe", asi: "khulhāṁ", tusi: "khulho", ohpl: "khulhaṇ" }
+    - word: "pa-10496"
+      forms: { main: "ਪੱਕਾਂ", tu: "ਪੱਕੇਂ", oh: "ਪੱਕੇ", asi: "ਪੱਕਾਂ", tusi: "ਪੱਕੋ", ohpl: "ਪੱਕਣ" }
+      readings: { main: "pakkāṁ", tu: "pakkeṁ", oh: "pakke", asi: "pakkāṁ", tusi: "pakko", ohpl: "pakkaṇ" }
+    - word: "pa-10497"
+      forms: { main: "ਬਣਾਂ", tu: "ਬਣੇਂ", oh: "ਬਣੇ", asi: "ਬਣਾਂ", tusi: "ਬਣੋ", ohpl: "ਬਣਨ" }
+      readings: { main: "baṇāṁ", tu: "baṇeṁ", oh: "baṇe", asi: "baṇāṁ", tusi: "baṇo", ohpl: "baṇan" }
+    - word: "pa-10498"
+      forms: { main: "ਲੋੜਾਂ", tu: "ਲੋੜੇਂ", oh: "ਲੋੜੇ", asi: "ਲੋੜਾਂ", tusi: "ਲੋੜੋ", ohpl: "ਲੋੜਣ" }
+      readings: { main: "loṛāṁ", tu: "loṛeṁ", oh: "loṛe", asi: "loṛāṁ", tusi: "loṛo", ohpl: "loṛaṇ" }
+    - word: "pa-10499"
+      forms: { main: "ਦਿੱਸਾਂ", tu: "ਦਿੱਸੇਂ", oh: "ਦਿੱਸੇ", asi: "ਦਿੱਸਾਂ", tusi: "ਦਿੱਸੋ", ohpl: "ਦਿੱਸਣ" }
+      readings: { main: "dissāṁ", tu: "disseṁ", oh: "disse", asi: "dissāṁ", tusi: "disso", ohpl: "dissaṇ" }
+    - word: "pa-11339"
+      forms: { main: "ਸੁਧਾਰਾਂ", tu: "ਸੁਧਾਰੇਂ", oh: "ਸੁਧਾਰੇ", asi: "ਸੁਧਾਰਾਂ", tusi: "ਸੁਧਾਰੋ", ohpl: "ਸੁਧਾਰਨ" }
+      readings: { main: "sudhārāṁ", tu: "sudhāreṁ", oh: "sudhāre", asi: "sudhārāṁ", tusi: "sudhāro", ohpl: "sudhāran" }
+    - word: "pa-11340"
+      forms: { main: "ਸੁਧਰਾਂ", tu: "ਸੁਧਰੇਂ", oh: "ਸੁਧਰੇ", asi: "ਸੁਧਰਾਂ", tusi: "ਸੁਧਰੋ", ohpl: "ਸੁਧਰਨ" }
+      readings: { main: "sudhrāṁ", tu: "sudhreṁ", oh: "sudhre", asi: "sudhrāṁ", tusi: "sudhro", ohpl: "sudhran" }
+    - word: "pa-11341"
+      forms: { main: "ਵੱਜਾਂ", tu: "ਵੱਜੇਂ", oh: "ਵੱਜੇ", asi: "ਵੱਜਾਂ", tusi: "ਵੱਜੋ", ohpl: "ਵੱਜਣ" }
+      readings: { main: "vajjāṁ", tu: "vajjeṁ", oh: "vajje", asi: "vajjāṁ", tusi: "vajjo", ohpl: "vajjaṇ" }
+    - word: "pa-11342"
+      forms: { main: "ਵਜਾਵਾਂ", tu: "ਵਜਾਵੇਂ", oh: "ਵਜਾਵੇ", asi: "ਵਜਾਵਾਂ", tusi: "ਵਜਾਓ", ohpl: "ਵਜਾਉਣ" }
+      readings: { main: "vajāvāṁ", tu: "vajāveṁ", oh: "vajāve", asi: "vajāvāṁ", tusi: "vajāo", ohpl: "vajāuṇ" }
+    - word: "pa-11343"
+      forms: { main: "ਵਢਾਵਾਂ", tu: "ਵਢਾਵੇਂ", oh: "ਵਢਾਵੇ", asi: "ਵਢਾਵਾਂ", tusi: "ਵਢਾਓ", ohpl: "ਵਢਾਉਣ" }
+      readings: { main: "vaḍhāvāṁ", tu: "vaḍhāveṁ", oh: "vaḍhāve", asi: "vaḍhāvāṁ", tusi: "vaḍhāo", ohpl: "vaḍhāuṇ" }
+    - word: "pa-11344"
+      forms: { main: "ਵਾੜਾਂ", tu: "ਵਾੜੇਂ", oh: "ਵਾੜੇ", asi: "ਵਾੜਾਂ", tusi: "ਵਾੜੋ", ohpl: "ਵਾੜਣ" }
+      readings: { main: "vāṛāṁ", tu: "vāṛeṁ", oh: "vāṛe", asi: "vāṛāṁ", tusi: "vāṛo", ohpl: "vāṛaṇ" }
+    - word: "pa-11346"
+      forms: { main: "ਛਕਾਵਾਂ", tu: "ਛਕਾਵੇਂ", oh: "ਛਕਾਵੇ", asi: "ਛਕਾਵਾਂ", tusi: "ਛਕਾਓ", ohpl: "ਛਕਾਉਣ" }
+      readings: { main: "chakāvāṁ", tu: "chakāveṁ", oh: "chakāve", asi: "chakāvāṁ", tusi: "chakāo", ohpl: "chakāuṇ" }
+    - word: "pa-11347"
+      forms: { main: "ਛਕਾਂ", tu: "ਛਕੇਂ", oh: "ਛਕੇ", asi: "ਛਕਾਂ", tusi: "ਛਕੋ", ohpl: "ਛਕਣ" }
+      readings: { main: "chakāṁ", tu: "chakeṁ", oh: "chake", asi: "chakāṁ", tusi: "chako", ohpl: "chakaṇ" }
+    - word: "pa-11349"
+      forms: { main: "ਝਾੜਾਂ", tu: "ਝਾੜੇਂ", oh: "ਝਾੜੇ", asi: "ਝਾੜਾਂ", tusi: "ਝਾੜੋ", ohpl: "ਝਾੜਣ" }
+      readings: { main: "jhāṛāṁ", tu: "jhāṛeṁ", oh: "jhāṛe", asi: "jhāṛāṁ", tusi: "jhāṛo", ohpl: "jhāṛaṇ" }
+    - word: "pa-11350"
+      forms: { main: "ਸੁਆਰਾਂ", tu: "ਸੁਆਰੇਂ", oh: "ਸੁਆਰੇ", asi: "ਸੁਆਰਾਂ", tusi: "ਸੁਆਰੋ", ohpl: "ਸੁਆਰਨ" }
+      readings: { main: "suārāṁ", tu: "suāreṁ", oh: "suāre", asi: "suārāṁ", tusi: "suāro", ohpl: "suāran" }
+    - word: "pa-11351"
+      forms: { main: "ਸਿਕਾਂ", tu: "ਸਿਕੇਂ", oh: "ਸਿਕੇ", asi: "ਸਿਕਾਂ", tusi: "ਸਿਕੋ", ohpl: "ਸਿਕਣ" }
+      readings: { main: "sikāṁ", tu: "sikeṁ", oh: "sike", asi: "sikāṁ", tusi: "siko", ohpl: "sikaṇ" }
+    - word: "pa-11352"
+      forms: { main: "ਮਾਂਜਾਂ", tu: "ਮਾਂਜੇਂ", oh: "ਮਾਂਜੇ", asi: "ਮਾਂਜਾਂ", tusi: "ਮਾਂਜੋ", ohpl: "ਮਾਂਜਣ" }
+      readings: { main: "māṁjāṁ", tu: "māṁjeṁ", oh: "māṁje", asi: "māṁjāṁ", tusi: "māṁjo", ohpl: "māṁjaṇ" }
+    - word: "pa-11354"
+      forms: { main: "ਅੱਡਾਂ", tu: "ਅੱਡੇਂ", oh: "ਅੱਡੇ", asi: "ਅੱਡਾਂ", tusi: "ਅੱਡੋ", ohpl: "ਅੱਡਣ" }
+      readings: { main: "aḍḍāṁ", tu: "aḍḍeṁ", oh: "aḍḍe", asi: "aḍḍāṁ", tusi: "aḍḍo", ohpl: "aḍḍaṇ" }
+    - word: "pa-11355"
+      forms: { main: "ਚਗਲ਼ਾਂ", tu: "ਚਗਲ਼ੇਂ", oh: "ਚਗਲ਼ੇ", asi: "ਚਗਲ਼ਾਂ", tusi: "ਚਗਲ਼ੋ", ohpl: "ਚਗਲ਼ਣ" }
+      readings: { main: "cagḷāṁ", tu: "cagḷeṁ", oh: "cagḷe", asi: "cagḷāṁ", tusi: "cagḷo", ohpl: "cagḷaṇ" }
+    - word: "pa-11357"
+      forms: { main: "ਖਿਡਾਵਾਂ", tu: "ਖਿਡਾਵੇਂ", oh: "ਖਿਡਾਵੇ", asi: "ਖਿਡਾਵਾਂ", tusi: "ਖਿਡਾਓ", ohpl: "ਖਿਡਾਉਣ" }
+      readings: { main: "khiḍāvāṁ", tu: "khiḍāveṁ", oh: "khiḍāve", asi: "khiḍāvāṁ", tusi: "khiḍāo", ohpl: "khiḍāuṇ" }
+    - word: "pa-11358"
+      forms: { main: "ਘਲਵਾਵਾਂ", tu: "ਘਲਵਾਵੇਂ", oh: "ਘਲਵਾਵੇ", asi: "ਘਲਵਾਵਾਂ", tusi: "ਘਲਵਾਓ", ohpl: "ਘਲਵਾਉਣ" }
+      readings: { main: "ghalvāvāṁ", tu: "ghalvāveṁ", oh: "ghalvāve", asi: "ghalvāvāṁ", tusi: "ghalvāo", ohpl: "ghalvāuṇ" }
+    - word: "pa-11359"
+      forms: { main: "ਖੋਤਾਂ", tu: "ਖੋਤੇਂ", oh: "ਖੋਤੇ", asi: "ਖੋਤਾਂ", tusi: "ਖੋਤੋ", ohpl: "ਖੋਤਣ" }
+      readings: { main: "khotāṁ", tu: "khoteṁ", oh: "khote", asi: "khotāṁ", tusi: "khoto", ohpl: "khotaṇ" }
+    - word: "pa-11360"
+      forms: { main: "ਢੋਵਾਂ", tu: "ਢੋਵੇਂ", oh: "ਢੋਵੇ", asi: "ਢੋਵਾਂ", tusi: "ਢੋਵੋ", ohpl: "ਢੋਣ" }
+      readings: { main: "ḍhovāṁ", tu: "ḍhoveṁ", oh: "ḍhove", asi: "ḍhovāṁ", tusi: "ḍhovo", ohpl: "ḍhoṇ" }
+    - word: "pa-11361"
+      forms: { main: "ਹਿਲਾਵਾਂ", tu: "ਹਿਲਾਵੇਂ", oh: "ਹਿਲਾਵੇ", asi: "ਹਿਲਾਵਾਂ", tusi: "ਹਿਲਾਓ", ohpl: "ਹਿਲਾਉਣ" }
+      readings: { main: "hilāvāṁ", tu: "hilāveṁ", oh: "hilāve", asi: "hilāvāṁ", tusi: "hilāo", ohpl: "hilāuṇ" }
+    - word: "pa-11362"
+      forms: { main: "ਹਿੱਲਾਂ", tu: "ਹਿੱਲੇਂ", oh: "ਹਿੱਲੇ", asi: "ਹਿੱਲਾਂ", tusi: "ਹਿੱਲੋ", ohpl: "ਹਿੱਲਣ" }
+      readings: { main: "hillāṁ", tu: "hilleṁ", oh: "hille", asi: "hillāṁ", tusi: "hillo", ohpl: "hillaṇ" }
+    - word: "pa-11363"
+      forms: { main: "ਹਿਲ਼ਾਂ", tu: "ਹਿਲ਼ੇਂ", oh: "ਹਿਲ਼ੇ", asi: "ਹਿਲ਼ਾਂ", tusi: "ਹਿਲ਼ੋ", ohpl: "ਹਿਲ਼ਣ" }
+      readings: { main: "hiḷāṁ", tu: "hiḷeṁ", oh: "hiḷe", asi: "hiḷāṁ", tusi: "hiḷo", ohpl: "hiḷaṇ" }
+    - word: "pa-11364"
+      forms: { main: "ਕੁੱਦਾਂ", tu: "ਕੁੱਦੇਂ", oh: "ਕੁੱਦੇ", asi: "ਕੁੱਦਾਂ", tusi: "ਕੁੱਦੋ", ohpl: "ਕੁੱਦਣ" }
+      readings: { main: "kuddāṁ", tu: "kuddeṁ", oh: "kudde", asi: "kuddāṁ", tusi: "kuddo", ohpl: "kuddaṇ" }
+    - word: "pa-11365"
+      forms: { main: "ਨਿਭਾਵਾਂ", tu: "ਨਿਭਾਵੇਂ", oh: "ਨਿਭਾਵੇ", asi: "ਨਿਭਾਵਾਂ", tusi: "ਨਿਭਾਓ", ohpl: "ਨਿਭਾਉਣ" }
+      readings: { main: "nibhāvāṁ", tu: "nibhāveṁ", oh: "nibhāve", asi: "nibhāvāṁ", tusi: "nibhāo", ohpl: "nibhāuṇ" }
+    - word: "pa-11366"
+      forms: { main: "ਡੁੱਬਾਂ", tu: "ਡੁੱਬੇਂ", oh: "ਡੁੱਬੇ", asi: "ਡੁੱਬਾਂ", tusi: "ਡੁੱਬੋ", ohpl: "ਡੁੱਬਣ" }
+      readings: { main: "ḍubbāṁ", tu: "ḍubbeṁ", oh: "ḍubbe", asi: "ḍubbāṁ", tusi: "ḍubbo", ohpl: "ḍubbaṇ" }
+    - word: "pa-11367"
+      forms: { main: "ਸਹਾਰਾਂ", tu: "ਸਹਾਰੇਂ", oh: "ਸਹਾਰੇ", asi: "ਸਹਾਰਾਂ", tusi: "ਸਹਾਰੋ", ohpl: "ਸਹਾਰਨ" }
+      readings: { main: "sahārāṁ", tu: "sahāreṁ", oh: "sahāre", asi: "sahārāṁ", tusi: "sahāro", ohpl: "sahāran" }
+    - word: "pa-11368"
+      forms: { main: "ਬੁਲਵਾਵਾਂ", tu: "ਬੁਲਵਾਵੇਂ", oh: "ਬੁਲਵਾਵੇ", asi: "ਬੁਲਵਾਵਾਂ", tusi: "ਬੁਲਵਾਓ", ohpl: "ਬੁਲਵਾਉਣ" }
+      readings: { main: "bulvāvāṁ", tu: "bulvāveṁ", oh: "bulvāve", asi: "bulvāvāṁ", tusi: "bulvāo", ohpl: "bulvāuṇ" }
+    - word: "pa-11369"
+      forms: { main: "ਤਰਾਂ", tu: "ਤਰੇਂ", oh: "ਤਰੇ", asi: "ਤਰਾਂ", tusi: "ਤਰੋ", ohpl: "ਤਰਨ" }
+      readings: { main: "tarāṁ", tu: "tareṁ", oh: "tare", asi: "tarāṁ", tusi: "taro", ohpl: "taran" }
+    - word: "pa-11370"
+      forms: { main: "ਵੱਸਾਂ", tu: "ਵੱਸੇਂ", oh: "ਵੱਸੇ", asi: "ਵੱਸਾਂ", tusi: "ਵੱਸੋ", ohpl: "ਵੱਸਣ" }
+      readings: { main: "vassāṁ", tu: "vasseṁ", oh: "vasse", asi: "vassāṁ", tusi: "vasso", ohpl: "vassaṇ" }
+    - word: "pa-11371"
+      forms: { main: "ਭਰਾਂ", tu: "ਭਰੇਂ", oh: "ਭਰੇ", asi: "ਭਰਾਂ", tusi: "ਭਰੋ", ohpl: "ਭਰਨ" }
+      readings: { main: "bharāṁ", tu: "bhareṁ", oh: "bhare", asi: "bharāṁ", tusi: "bharo", ohpl: "bharan" }
+    - word: "pa-11372"
+      forms: { main: "ਝੁੱਲਾਂ", tu: "ਝੁੱਲੇਂ", oh: "ਝੁੱਲੇ", asi: "ਝੁੱਲਾਂ", tusi: "ਝੁੱਲੋ", ohpl: "ਝੁੱਲਣ" }
+      readings: { main: "jhullāṁ", tu: "jhulleṁ", oh: "jhulle", asi: "jhullāṁ", tusi: "jhullo", ohpl: "jhullaṇ" }
+    - word: "pa-11373"
+      forms: { main: "ਦੱਬਾਂ", tu: "ਦੱਬੇਂ", oh: "ਦੱਬੇ", asi: "ਦੱਬਾਂ", tusi: "ਦੱਬੋ", ohpl: "ਦੱਬਣ" }
+      readings: { main: "dabbāṁ", tu: "dabbeṁ", oh: "dabbe", asi: "dabbāṁ", tusi: "dabbo", ohpl: "dabbaṇ" }
+    - word: "pa-11374"
+      forms: { main: "ਚੁੰਮਾਂ", tu: "ਚੁੰਮੇਂ", oh: "ਚੁੰਮੇ", asi: "ਚੁੰਮਾਂ", tusi: "ਚੁੰਮੋ", ohpl: "ਚੁੰਮਣ" }
+      readings: { main: "cummāṁ", tu: "cummeṁ", oh: "cumme", asi: "cummāṁ", tusi: "cummo", ohpl: "cummaṇ" }
+    - word: "pa-11375"
+      forms: { main: "ਸੋਖਾਂ", tu: "ਸੋਖੇਂ", oh: "ਸੋਖੇ", asi: "ਸੋਖਾਂ", tusi: "ਸੋਖੋ", ohpl: "ਸੋਖਣ" }
+      readings: { main: "sokhāṁ", tu: "sokheṁ", oh: "sokhe", asi: "sokhāṁ", tusi: "sokho", ohpl: "sokhaṇ" }
+    - word: "pa-11376"
+      forms: { main: "ਗੰਢਾਂ", tu: "ਗੰਢੇਂ", oh: "ਗੰਢੇ", asi: "ਗੰਢਾਂ", tusi: "ਗੰਢੋ", ohpl: "ਗੰਢਣ" }
+      readings: { main: "gaṇḍhāṁ", tu: "gaṇḍheṁ", oh: "gaṇḍhe", asi: "gaṇḍhāṁ", tusi: "gaṇḍho", ohpl: "gaṇḍhaṇ" }
+    - word: "pa-11377"
+      forms: { main: "ਫ਼ਰਮਾਵਾਂ", tu: "ਫ਼ਰਮਾਵੇਂ", oh: "ਫ਼ਰਮਾਵੇ", asi: "ਫ਼ਰਮਾਵਾਂ", tusi: "ਫ਼ਰਮਾਓ", ohpl: "ਫ਼ਰਮਾਉਣ" }
+      readings: { main: "farmāvāṁ", tu: "farmāveṁ", oh: "farmāve", asi: "farmāvāṁ", tusi: "farmāo", ohpl: "farmāuṇ" }
+    - word: "pa-11378"
+      forms: { main: "ਭਾਲ਼ਾਂ", tu: "ਭਾਲ਼ੇਂ", oh: "ਭਾਲ਼ੇ", asi: "ਭਾਲ਼ਾਂ", tusi: "ਭਾਲ਼ੋ", ohpl: "ਭਾਲ਼ਣ" }
+      readings: { main: "bhāḷāṁ", tu: "bhāḷeṁ", oh: "bhāḷe", asi: "bhāḷāṁ", tusi: "bhāḷo", ohpl: "bhāḷaṇ" }
+    - word: "pa-11379"
+      forms: { main: "ਬਲ਼ਾਂ", tu: "ਬਲ਼ੇਂ", oh: "ਬਲ਼ੇ", asi: "ਬਲ਼ਾਂ", tusi: "ਬਲ਼ੋ", ohpl: "ਬਲ਼ਣ" }
+      readings: { main: "baḷāṁ", tu: "baḷeṁ", oh: "baḷe", asi: "baḷāṁ", tusi: "baḷo", ohpl: "baḷaṇ" }
+    - word: "pa-11380"
+      forms: { main: "ਪੁਣਾਂ", tu: "ਪੁਣੇਂ", oh: "ਪੁਣੇ", asi: "ਪੁਣਾਂ", tusi: "ਪੁਣੋ", ohpl: "ਪੁਣਨ" }
+      readings: { main: "puṇāṁ", tu: "puṇeṁ", oh: "puṇe", asi: "puṇāṁ", tusi: "puṇo", ohpl: "puṇan" }
+    - word: "pa-11381"
+      forms: { main: "ਖੱਟਾਂ", tu: "ਖੱਟੇਂ", oh: "ਖੱਟੇ", asi: "ਖੱਟਾਂ", tusi: "ਖੱਟੋ", ohpl: "ਖੱਟਣ" }
+      readings: { main: "khaṭṭāṁ", tu: "khaṭṭeṁ", oh: "khaṭṭe", asi: "khaṭṭāṁ", tusi: "khaṭṭo", ohpl: "khaṭṭaṇ" }
+    - word: "pa-11382"
+      forms: { main: "ਪੱਘਰਾਂ", tu: "ਪੱਘਰੇਂ", oh: "ਪੱਘਰੇ", asi: "ਪੱਘਰਾਂ", tusi: "ਪੱਘਰੋ", ohpl: "ਪੱਘਰਨ" }
+      readings: { main: "paggharāṁ", tu: "pagghareṁ", oh: "pagghare", asi: "paggharāṁ", tusi: "paggharo", ohpl: "paggharan" }
+    - word: "pa-11383"
+      forms: { main: "ਤਪਾਂ", tu: "ਤਪੇਂ", oh: "ਤਪੇ", asi: "ਤਪਾਂ", tusi: "ਤਪੋ", ohpl: "ਤਪਣ" }
+      readings: { main: "tapāṁ", tu: "tapeṁ", oh: "tape", asi: "tapāṁ", tusi: "tapo", ohpl: "tapaṇ" }
+    - word: "pa-11384"
+      forms: { main: "ਝੂਟਾਂ", tu: "ਝੂਟੇਂ", oh: "ਝੂਟੇ", asi: "ਝੂਟਾਂ", tusi: "ਝੂਟੋ", ohpl: "ਝੂਟਣ" }
+      readings: { main: "jhūṭāṁ", tu: "jhūṭeṁ", oh: "jhūṭe", asi: "jhūṭāṁ", tusi: "jhūṭo", ohpl: "jhūṭaṇ" }
+    - word: "pa-11385"
+      forms: { main: "ਸਿੱਕਾਂ", tu: "ਸਿੱਕੇਂ", oh: "ਸਿੱਕੇ", asi: "ਸਿੱਕਾਂ", tusi: "ਸਿੱਕੋ", ohpl: "ਸਿੱਕਣ" }
+      readings: { main: "sikkāṁ", tu: "sikkeṁ", oh: "sikke", asi: "sikkāṁ", tusi: "sikko", ohpl: "sikkaṇ" }
+    - word: "pa-11386"
+      forms: { main: "ਉਬਾਕਾਂ", tu: "ਉਬਾਕੇਂ", oh: "ਉਬਾਕੇ", asi: "ਉਬਾਕਾਂ", tusi: "ਉਬਾਕੋ", ohpl: "ਉਬਾਕਣ" }
+      readings: { main: "ubākāṁ", tu: "ubākeṁ", oh: "ubāke", asi: "ubākāṁ", tusi: "ubāko", ohpl: "ubākaṇ" }
+    - word: "pa-11387"
+      forms: { main: "ਪਰਖਾਂ", tu: "ਪਰਖੇਂ", oh: "ਪਰਖੇ", asi: "ਪਰਖਾਂ", tusi: "ਪਰਖੋ", ohpl: "ਪਰਖਣ" }
+      readings: { main: "parkhāṁ", tu: "parkheṁ", oh: "parkhe", asi: "parkhāṁ", tusi: "parkho", ohpl: "parkhaṇ" }
+    - word: "pa-11388"
+      forms: { main: "ਫੁਲਾਵਾਂ", tu: "ਫੁਲਾਵੇਂ", oh: "ਫੁਲਾਵੇ", asi: "ਫੁਲਾਵਾਂ", tusi: "ਫੁਲਾਓ", ohpl: "ਫੁਲਾਉਣ" }
+      readings: { main: "phulāvāṁ", tu: "phulāveṁ", oh: "phulāve", asi: "phulāvāṁ", tusi: "phulāo", ohpl: "phulāuṇ" }
+    - word: "pa-11389"
+      forms: { main: "ਤਭਕਾਂ", tu: "ਤਭਕੇਂ", oh: "ਤਭਕੇ", asi: "ਤਭਕਾਂ", tusi: "ਤਭਕੋ", ohpl: "ਤਭਕਣ" }
+      readings: { main: "tabhkāṁ", tu: "tabhkeṁ", oh: "tabhke", asi: "tabhkāṁ", tusi: "tabhko", ohpl: "tabhkaṇ" }
+    - word: "pa-11390"
+      forms: { main: "ਚੌਂਕਾਂ", tu: "ਚੌਂਕੇਂ", oh: "ਚੌਂਕੇ", asi: "ਚੌਂਕਾਂ", tusi: "ਚੌਂਕੋ", ohpl: "ਚੌਂਕਣ" }
+      readings: { main: "cauṁkāṁ", tu: "cauṁkeṁ", oh: "cauṁke", asi: "cauṁkāṁ", tusi: "cauṁko", ohpl: "cauṁkaṇ" }
+    - word: "pa-11391"
+      forms: { main: "ਚਮਕਾਂ", tu: "ਚਮਕੇਂ", oh: "ਚਮਕੇ", asi: "ਚਮਕਾਂ", tusi: "ਚਮਕੋ", ohpl: "ਚਮਕਣ" }
+      readings: { main: "camkāṁ", tu: "camkeṁ", oh: "camke", asi: "camkāṁ", tusi: "camko", ohpl: "camkaṇ" }
+    - word: "pa-11392"
+      forms: { main: "ਥਰਕਾਂ", tu: "ਥਰਕੇਂ", oh: "ਥਰਕੇ", asi: "ਥਰਕਾਂ", tusi: "ਥਰਕੋ", ohpl: "ਥਰਕਣ" }
+      readings: { main: "tharkāṁ", tu: "tharkeṁ", oh: "tharke", asi: "tharkāṁ", tusi: "tharko", ohpl: "tharkaṇ" }
+    - word: "pa-11393"
+      forms: { main: "ਉੱਗਲ਼ਾਂ", tu: "ਉੱਗਲ਼ੇਂ", oh: "ਉੱਗਲ਼ੇ", asi: "ਉੱਗਲ਼ਾਂ", tusi: "ਉੱਗਲ਼ੋ", ohpl: "ਉੱਗਲ਼ਣ" }
+      readings: { main: "uggaḷāṁ", tu: "uggaḷeṁ", oh: "uggaḷe", asi: "uggaḷāṁ", tusi: "uggaḷo", ohpl: "uggaḷaṇ" }
+    - word: "pa-11394"
+      forms: { main: "ਪਹਿਨਾਵਾਂ", tu: "ਪਹਿਨਾਵੇਂ", oh: "ਪਹਿਨਾਵੇ", asi: "ਪਹਿਨਾਵਾਂ", tusi: "ਪਹਿਨਾਓ", ohpl: "ਪਹਿਨਾਉਣ" }
+      readings: { main: "pahināvāṁ", tu: "pahināveṁ", oh: "pahināve", asi: "pahināvāṁ", tusi: "pahināo", ohpl: "pahināuṇ" }
+    - word: "pa-11395"
+      forms: { main: "ਗੋਡਾਂ", tu: "ਗੋਡੇਂ", oh: "ਗੋਡੇ", asi: "ਗੋਡਾਂ", tusi: "ਗੋਡੋ", ohpl: "ਗੋਡਣ" }
+      readings: { main: "goḍāṁ", tu: "goḍeṁ", oh: "goḍe", asi: "goḍāṁ", tusi: "goḍo", ohpl: "goḍaṇ" }
+    - word: "pa-11396"
+      forms: { main: "ਰੱਜਾਂ", tu: "ਰੱਜੇਂ", oh: "ਰੱਜੇ", asi: "ਰੱਜਾਂ", tusi: "ਰੱਜੋ", ohpl: "ਰੱਜਣ" }
+      readings: { main: "rajjāṁ", tu: "rajjeṁ", oh: "rajje", asi: "rajjāṁ", tusi: "rajjo", ohpl: "rajjaṇ" }
+    - word: "pa-11397"
+      forms: { main: "ਸੁੰਗੜਾਂ", tu: "ਸੁੰਗੜੇਂ", oh: "ਸੁੰਗੜੇ", asi: "ਸੁੰਗੜਾਂ", tusi: "ਸੁੰਗੜੋ", ohpl: "ਸੁੰਗੜਣ" }
+      readings: { main: "suṅgṛāṁ", tu: "suṅgṛeṁ", oh: "suṅgṛe", asi: "suṅgṛāṁ", tusi: "suṅgṛo", ohpl: "suṅgṛaṇ" }
+    - word: "pa-11398"
+      forms: { main: "ਛੁਪਾਂ", tu: "ਛੁਪੇਂ", oh: "ਛੁਪੇ", asi: "ਛੁਪਾਂ", tusi: "ਛੁਪੋ", ohpl: "ਛੁਪਣ" }
+      readings: { main: "chupāṁ", tu: "chupeṁ", oh: "chupe", asi: "chupāṁ", tusi: "chupo", ohpl: "chupaṇ" }
+    - word: "pa-11399"
+      forms: { main: "ਲੁੱਟਾਂ", tu: "ਲੁੱਟੇਂ", oh: "ਲੁੱਟੇ", asi: "ਲੁੱਟਾਂ", tusi: "ਲੁੱਟੋ", ohpl: "ਲੁੱਟਣ" }
+      readings: { main: "luṭṭāṁ", tu: "luṭṭeṁ", oh: "luṭṭe", asi: "luṭṭāṁ", tusi: "luṭṭo", ohpl: "luṭṭaṇ" }
+    - word: "pa-11400"
+      forms: { main: "ਲੁਟਾਵਾਂ", tu: "ਲੁਟਾਵੇਂ", oh: "ਲੁਟਾਵੇ", asi: "ਲੁਟਾਵਾਂ", tusi: "ਲੁਟਾਓ", ohpl: "ਲੁਟਾਉਣ" }
+      readings: { main: "luṭāvāṁ", tu: "luṭāveṁ", oh: "luṭāve", asi: "luṭāvāṁ", tusi: "luṭāo", ohpl: "luṭāuṇ" }
+    - word: "pa-11401"
+      forms: { main: "ਪਛਾਣਾਂ", tu: "ਪਛਾਣੇਂ", oh: "ਪਛਾਣੇ", asi: "ਪਛਾਣਾਂ", tusi: "ਪਛਾਣੋ", ohpl: "ਪਛਾਣਨ" }
+      readings: { main: "pachāṇāṁ", tu: "pachāṇeṁ", oh: "pachāṇe", asi: "pachāṇāṁ", tusi: "pachāṇo", ohpl: "pachāṇan" }
+    - word: "pa-11402"
+      forms: { main: "ਰਾਹਾਂ", tu: "ਰਾਹੇਂ", oh: "ਰਾਹੇ", asi: "ਰਾਹਾਂ", tusi: "ਰਾਹੋ", ohpl: "ਰਾਹਣ" }
+      readings: { main: "rāhāṁ", tu: "rāheṁ", oh: "rāhe", asi: "rāhāṁ", tusi: "rāho", ohpl: "rāhṇ" }
+    - word: "pa-11403"
+      forms: { main: "ਜੂਝਾਂ", tu: "ਜੂਝੇਂ", oh: "ਜੂਝੇ", asi: "ਜੂਝਾਂ", tusi: "ਜੂਝੋ", ohpl: "ਜੂਝਣ" }
+      readings: { main: "jūjhāṁ", tu: "jūjheṁ", oh: "jūjhe", asi: "jūjhāṁ", tusi: "jūjho", ohpl: "jūjhaṇ" }
+    - word: "pa-11404"
+      forms: { main: "ਨੱਥਾਂ", tu: "ਨੱਥੇਂ", oh: "ਨੱਥੇ", asi: "ਨੱਥਾਂ", tusi: "ਨੱਥੋ", ohpl: "ਨੱਥਣ" }
+      readings: { main: "natthāṁ", tu: "nattheṁ", oh: "natthe", asi: "natthāṁ", tusi: "nattho", ohpl: "natthaṇ" }
+    - word: "pa-11405"
+      forms: { main: "ਉਮਡਾਂ", tu: "ਉਮਡੇਂ", oh: "ਉਮਡੇ", asi: "ਉਮਡਾਂ", tusi: "ਉਮਡੋ", ohpl: "ਉਮਡਣ" }
+      readings: { main: "umaḍāṁ", tu: "umaḍeṁ", oh: "umaḍe", asi: "umaḍāṁ", tusi: "umaḍo", ohpl: "umaḍaṇ" }
+    - word: "pa-11406"
+      forms: { main: "ਛਾਪਾਂ", tu: "ਛਾਪੇਂ", oh: "ਛਾਪੇ", asi: "ਛਾਪਾਂ", tusi: "ਛਾਪੋ", ohpl: "ਛਾਪਣ" }
+      readings: { main: "chāpāṁ", tu: "chāpeṁ", oh: "chāpe", asi: "chāpāṁ", tusi: "chāpo", ohpl: "chāpaṇ" }
+    - word: "pa-11407"
+      forms: { main: "ਛਿਪਾਂ", tu: "ਛਿਪੇਂ", oh: "ਛਿਪੇ", asi: "ਛਿਪਾਂ", tusi: "ਛਿਪੋ", ohpl: "ਛਿਪਣ" }
+      readings: { main: "chipāṁ", tu: "chipeṁ", oh: "chipe", asi: "chipāṁ", tusi: "chipo", ohpl: "chipaṇ" }
+    - word: "pa-11408"
+      forms: { main: "ਠੱਗਾਂ", tu: "ਠੱਗੇਂ", oh: "ਠੱਗੇ", asi: "ਠੱਗਾਂ", tusi: "ਠੱਗੋ", ohpl: "ਠੱਗਣ" }
+      readings: { main: "ṭhaggāṁ", tu: "ṭhaggeṁ", oh: "ṭhagge", asi: "ṭhaggāṁ", tusi: "ṭhaggo", ohpl: "ṭhaggaṇ" }
+    - word: "pa-11496"
+      forms: { main: "ਛੁੱਟਾਂ", tu: "ਛੁੱਟੇਂ", oh: "ਛੁੱਟੇ", asi: "ਛੁੱਟਾਂ", tusi: "ਛੁੱਟੋ", ohpl: "ਛੁੱਟਣ" }
+      readings: { main: "chuṭṭāṁ", tu: "chuṭṭeṁ", oh: "chuṭṭe", asi: "chuṭṭāṁ", tusi: "chuṭṭo", ohpl: "chuṭṭaṇ" }
+    - word: "pa-11498"
+      forms: { main: "ਸਾਧਾਂ", tu: "ਸਾਧੇਂ", oh: "ਸਾਧੇ", asi: "ਸਾਧਾਂ", tusi: "ਸਾਧੋ", ohpl: "ਸਾਧਣ" }
+      readings: { main: "sādhāṁ", tu: "sādheṁ", oh: "sādhe", asi: "sādhāṁ", tusi: "sādho", ohpl: "sādhaṇ" }
+    - word: "pa-11499"
+      forms: { main: "ਘਸਾਂ", tu: "ਘਸੇਂ", oh: "ਘਸੇ", asi: "ਘਸਾਂ", tusi: "ਘਸੋ", ohpl: "ਘਸਣ" }
+      readings: { main: "ghasāṁ", tu: "ghaseṁ", oh: "ghase", asi: "ghasāṁ", tusi: "ghaso", ohpl: "ghasaṇ" }
+    - word: "pa-11501"
+      forms: { main: "ਕਿਰਾਵਾਂ", tu: "ਕਿਰਾਵੇਂ", oh: "ਕਿਰਾਵੇ", asi: "ਕਿਰਾਵਾਂ", tusi: "ਕਿਰਾਓ", ohpl: "ਕਿਰਾਉਣ" }
+      readings: { main: "kirāvāṁ", tu: "kirāveṁ", oh: "kirāve", asi: "kirāvāṁ", tusi: "kirāo", ohpl: "kirāuṇ" }
+    - word: "pa-11502"
+      forms: { main: "ਕਿਰਾਂ", tu: "ਕਿਰੇਂ", oh: "ਕਿਰੇ", asi: "ਕਿਰਾਂ", tusi: "ਕਿਰੋ", ohpl: "ਕਿਰਨ" }
+      readings: { main: "kirāṁ", tu: "kireṁ", oh: "kire", asi: "kirāṁ", tusi: "kiro", ohpl: "kiran" }
+    - word: "pa-11503"
+      forms: { main: "ਛਡਾਵਾਂ", tu: "ਛਡਾਵੇਂ", oh: "ਛਡਾਵੇ", asi: "ਛਡਾਵਾਂ", tusi: "ਛਡਾਓ", ohpl: "ਛਡਾਉਣ" }
+      readings: { main: "chaḍāvāṁ", tu: "chaḍāveṁ", oh: "chaḍāve", asi: "chaḍāvāṁ", tusi: "chaḍāo", ohpl: "chaḍāuṇ" }
+    - word: "pa-11504"
+      forms: { main: "ਕਤਰਾਂ", tu: "ਕਤਰੇਂ", oh: "ਕਤਰੇ", asi: "ਕਤਰਾਂ", tusi: "ਕਤਰੋ", ohpl: "ਕਤਰਨ" }
+      readings: { main: "katrāṁ", tu: "katreṁ", oh: "katre", asi: "katrāṁ", tusi: "katro", ohpl: "katran" }
+    - word: "pa-11505"
+      forms: { main: "ਚੂਰਾਂ", tu: "ਚੂਰੇਂ", oh: "ਚੂਰੇ", asi: "ਚੂਰਾਂ", tusi: "ਚੂਰੋ", ohpl: "ਚੂਰਨ" }
+      readings: { main: "cūrāṁ", tu: "cūreṁ", oh: "cūre", asi: "cūrāṁ", tusi: "cūro", ohpl: "cūran" }
+    - word: "pa-11506"
+      forms: { main: "ਜਤਾਵਾਂ", tu: "ਜਤਾਵੇਂ", oh: "ਜਤਾਵੇ", asi: "ਜਤਾਵਾਂ", tusi: "ਜਤਾਓ", ohpl: "ਜਤਾਉਣ" }
+      readings: { main: "jatāvāṁ", tu: "jatāveṁ", oh: "jatāve", asi: "jatāvāṁ", tusi: "jatāo", ohpl: "jatāuṇ" }
+    - word: "pa-11507"
+      forms: { main: "ਨੱਸਾਂ", tu: "ਨੱਸੇਂ", oh: "ਨੱਸੇ", asi: "ਨੱਸਾਂ", tusi: "ਨੱਸੋ", ohpl: "ਨੱਸਣ" }
+      readings: { main: "nassāṁ", tu: "nasseṁ", oh: "nasse", asi: "nassāṁ", tusi: "nasso", ohpl: "nassaṇ" }
+    - word: "pa-11508"
+      forms: { main: "ਛਿੱਕਾਂ", tu: "ਛਿੱਕੇਂ", oh: "ਛਿੱਕੇ", asi: "ਛਿੱਕਾਂ", tusi: "ਛਿੱਕੋ", ohpl: "ਛਿੱਕਣ" }
+      readings: { main: "chikkāṁ", tu: "chikkeṁ", oh: "chikke", asi: "chikkāṁ", tusi: "chikko", ohpl: "chikkaṇ" }
+    - word: "pa-11509"
+      forms: { main: "ਵਖਾਣਾਂ", tu: "ਵਖਾਣੇਂ", oh: "ਵਖਾਣੇ", asi: "ਵਖਾਣਾਂ", tusi: "ਵਖਾਣੋ", ohpl: "ਵਖਾਣਨ" }
+      readings: { main: "vakhāṇāṁ", tu: "vakhāṇeṁ", oh: "vakhāṇe", asi: "vakhāṇāṁ", tusi: "vakhāṇo", ohpl: "vakhāṇan" }
+    - word: "pa-11511"
+      forms: { main: "ਜਮਾਵਾਂ", tu: "ਜਮਾਵੇਂ", oh: "ਜਮਾਵੇ", asi: "ਜਮਾਵਾਂ", tusi: "ਜਮਾਓ", ohpl: "ਜਮਾਉਣ" }
+      readings: { main: "jamāvāṁ", tu: "jamāveṁ", oh: "jamāve", asi: "jamāvāṁ", tusi: "jamāo", ohpl: "jamāuṇ" }
+    - word: "pa-11512"
+      forms: { main: "ਸਿੱਜਾਂ", tu: "ਸਿੱਜੇਂ", oh: "ਸਿੱਜੇ", asi: "ਸਿੱਜਾਂ", tusi: "ਸਿੱਜੋ", ohpl: "ਸਿੱਜਣ" }
+      readings: { main: "sijjāṁ", tu: "sijjeṁ", oh: "sijje", asi: "sijjāṁ", tusi: "sijjo", ohpl: "sijjaṇ" }
+    - word: "pa-11513"
+      forms: { main: "ਧਾਵਾਂ", tu: "ਧਾਵੇਂ", oh: "ਧਾਵੇ", asi: "ਧਾਵਾਂ", tusi: "ਧਾਓ", ohpl: "ਧਾਉਣ" }
+      readings: { main: "dhāvāṁ", tu: "dhāveṁ", oh: "dhāve", asi: "dhāvāṁ", tusi: "dhāo", ohpl: "dhāuṇ" }
+    - word: "pa-11514"
+      forms: { main: "ਪਾਲਾਂ", tu: "ਪਾਲੇਂ", oh: "ਪਾਲੇ", asi: "ਪਾਲਾਂ", tusi: "ਪਾਲੋ", ohpl: "ਪਾਲਣ" }
+      readings: { main: "pālāṁ", tu: "pāleṁ", oh: "pāle", asi: "pālāṁ", tusi: "pālo", ohpl: "pālaṇ" }
+    - word: "pa-11515"
+      forms: { main: "ਗਿੱਝਾਂ", tu: "ਗਿੱਝੇਂ", oh: "ਗਿੱਝੇ", asi: "ਗਿੱਝਾਂ", tusi: "ਗਿੱਝੋ", ohpl: "ਗਿੱਝਣ" }
+      readings: { main: "gijjhāṁ", tu: "gijjheṁ", oh: "gijjhe", asi: "gijjhāṁ", tusi: "gijjho", ohpl: "gijjhaṇ" }
+    - word: "pa-11516"
+      forms: { main: "ਕਰਾਹਾਂ", tu: "ਕਰਾਹੇਂ", oh: "ਕਰਾਹੇ", asi: "ਕਰਾਹਾਂ", tusi: "ਕਰਾਹੋ", ohpl: "ਕਰਾਹਣ" }
+      readings: { main: "karāhāṁ", tu: "karāheṁ", oh: "karāhe", asi: "karāhāṁ", tusi: "karāho", ohpl: "karāhṇ" }
+    - word: "pa-11517"
+      forms: { main: "ਗੱਜਾਂ", tu: "ਗੱਜੇਂ", oh: "ਗੱਜੇ", asi: "ਗੱਜਾਂ", tusi: "ਗੱਜੋ", ohpl: "ਗੱਜਣ" }
+      readings: { main: "gajjāṁ", tu: "gajjeṁ", oh: "gajje", asi: "gajjāṁ", tusi: "gajjo", ohpl: "gajjaṇ" }
+    - word: "pa-11519"
+      forms: { main: "ਕੰਬਾਂ", tu: "ਕੰਬੇਂ", oh: "ਕੰਬੇ", asi: "ਕੰਬਾਂ", tusi: "ਕੰਬੋ", ohpl: "ਕੰਬਣ" }
+      readings: { main: "kambāṁ", tu: "kambeṁ", oh: "kambe", asi: "kambāṁ", tusi: "kambo", ohpl: "kambaṇ" }
+    - word: "pa-11520"
+      forms: { main: "ਤੱਛਾਂ", tu: "ਤੱਛੇਂ", oh: "ਤੱਛੇ", asi: "ਤੱਛਾਂ", tusi: "ਤੱਛੋ", ohpl: "ਤੱਛਣ" }
+      readings: { main: "tacchāṁ", tu: "taccheṁ", oh: "tacche", asi: "tacchāṁ", tusi: "taccho", ohpl: "tacchaṇ" }
+    - word: "pa-11521"
+      forms: { main: "ਸੱਦਾਂ", tu: "ਸੱਦੇਂ", oh: "ਸੱਦੇ", asi: "ਸੱਦਾਂ", tusi: "ਸੱਦੋ", ohpl: "ਸੱਦਣ" }
+      readings: { main: "saddāṁ", tu: "saddeṁ", oh: "sadde", asi: "saddāṁ", tusi: "saddo", ohpl: "saddaṇ" }
+    - word: "pa-11522"
+      forms: { main: "ਸਦਾਵਾਂ", tu: "ਸਦਾਵੇਂ", oh: "ਸਦਾਵੇ", asi: "ਸਦਾਵਾਂ", tusi: "ਸਦਾਓ", ohpl: "ਸਦਾਉਣ" }
+      readings: { main: "sadāvāṁ", tu: "sadāveṁ", oh: "sadāve", asi: "sadāvāṁ", tusi: "sadāo", ohpl: "sadāuṇ" }
+    - word: "pa-11523"
+      forms: { main: "ਧਿੱਕਾਰਾਂ", tu: "ਧਿੱਕਾਰੇਂ", oh: "ਧਿੱਕਾਰੇ", asi: "ਧਿੱਕਾਰਾਂ", tusi: "ਧਿੱਕਾਰੋ", ohpl: "ਧਿੱਕਾਰਨ" }
+      readings: { main: "dhikkārāṁ", tu: "dhikkāreṁ", oh: "dhikkāre", asi: "dhikkārāṁ", tusi: "dhikkāro", ohpl: "dhikkāran" }
+    - word: "pa-11524"
+      forms: { main: "ਅਜ਼ਮਾਵਾਂ", tu: "ਅਜ਼ਮਾਵੇਂ", oh: "ਅਜ਼ਮਾਵੇ", asi: "ਅਜ਼ਮਾਵਾਂ", tusi: "ਅਜ਼ਮਾਓ", ohpl: "ਅਜ਼ਮਾਉਣ" }
+      readings: { main: "azamāvāṁ", tu: "azamāveṁ", oh: "azamāve", asi: "azamāvāṁ", tusi: "azamāo", ohpl: "azamāuṇ" }
+    - word: "pa-11525"
+      forms: { main: "ਜਲਾਂ", tu: "ਜਲੇਂ", oh: "ਜਲੇ", asi: "ਜਲਾਂ", tusi: "ਜਲੋ", ohpl: "ਜਲਣ" }
+      readings: { main: "jalāṁ", tu: "jaleṁ", oh: "jale", asi: "jalāṁ", tusi: "jalo", ohpl: "jalaṇ" }
+    - word: "pa-11526"
+      forms: { main: "ਲਖਾਂ", tu: "ਲਖੇਂ", oh: "ਲਖੇ", asi: "ਲਖਾਂ", tusi: "ਲਖੋ", ohpl: "ਲਖਣ" }
+      readings: { main: "lakhāṁ", tu: "lakheṁ", oh: "lakhe", asi: "lakhāṁ", tusi: "lakho", ohpl: "lakhaṇ" }
+    - word: "pa-11527"
+      forms: { main: "ਅੱਕਾਂ", tu: "ਅੱਕੇਂ", oh: "ਅੱਕੇ", asi: "ਅੱਕਾਂ", tusi: "ਅੱਕੋ", ohpl: "ਅੱਕਣ" }
+      readings: { main: "akkāṁ", tu: "akkeṁ", oh: "akke", asi: "akkāṁ", tusi: "akko", ohpl: "akkaṇ" }
+    - word: "pa-11528"
+      forms: { main: "ਨਿਭਾਂ", tu: "ਨਿਭੇਂ", oh: "ਨਿਭੇ", asi: "ਨਿਭਾਂ", tusi: "ਨਿਭੋ", ohpl: "ਨਿਭਣ" }
+      readings: { main: "nibhāṁ", tu: "nibheṁ", oh: "nibhe", asi: "nibhāṁ", tusi: "nibho", ohpl: "nibhaṇ" }
+    - word: "pa-11529"
+      forms: { main: "ਡੰਗਾਂ", tu: "ਡੰਗੇਂ", oh: "ਡੰਗੇ", asi: "ਡੰਗਾਂ", tusi: "ਡੰਗੋ", ohpl: "ਡੰਗਣ" }
+      readings: { main: "ḍaṅgāṁ", tu: "ḍaṅgeṁ", oh: "ḍaṅge", asi: "ḍaṅgāṁ", tusi: "ḍaṅgo", ohpl: "ḍaṅgaṇ" }
+    - word: "pa-11530"
+      forms: { main: "ਵੰਡਾਂ", tu: "ਵੰਡੇਂ", oh: "ਵੰਡੇ", asi: "ਵੰਡਾਂ", tusi: "ਵੰਡੋ", ohpl: "ਵੰਡਣ" }
+      readings: { main: "vaṇḍāṁ", tu: "vaṇḍeṁ", oh: "vaṇḍe", asi: "vaṇḍāṁ", tusi: "vaṇḍo", ohpl: "vaṇḍaṇ" }
+    - word: "pa-11531"
+      forms: { main: "ਵਿਹਾਜਾਂ", tu: "ਵਿਹਾਜੇਂ", oh: "ਵਿਹਾਜੇ", asi: "ਵਿਹਾਜਾਂ", tusi: "ਵਿਹਾਜੋ", ohpl: "ਵਿਹਾਜਣ" }
+      readings: { main: "vihājāṁ", tu: "vihājeṁ", oh: "vihāje", asi: "vihājāṁ", tusi: "vihājo", ohpl: "vihājaṇ" }
+    - word: "pa-11533"
+      forms: { main: "ਹਿਚਕਾਂ", tu: "ਹਿਚਕੇਂ", oh: "ਹਿਚਕੇ", asi: "ਹਿਚਕਾਂ", tusi: "ਹਿਚਕੋ", ohpl: "ਹਿਚਕਣ" }
+      readings: { main: "hickāṁ", tu: "hickeṁ", oh: "hicke", asi: "hickāṁ", tusi: "hicko", ohpl: "hickaṇ" }
+    - word: "pa-11534"
+      forms: { main: "ਘੁਸਾਂ", tu: "ਘੁਸੇਂ", oh: "ਘੁਸੇ", asi: "ਘੁਸਾਂ", tusi: "ਘੁਸੋ", ohpl: "ਘੁਸਣ" }
+      readings: { main: "ghusāṁ", tu: "ghuseṁ", oh: "ghuse", asi: "ghusāṁ", tusi: "ghuso", ohpl: "ghusaṇ" }
+    - word: "pa-11536"
+      forms: { main: "ਸੋਧਾਂ", tu: "ਸੋਧੇਂ", oh: "ਸੋਧੇ", asi: "ਸੋਧਾਂ", tusi: "ਸੋਧੋ", ohpl: "ਸੋਧਣ" }
+      readings: { main: "sodhāṁ", tu: "sodheṁ", oh: "sodhe", asi: "sodhāṁ", tusi: "sodho", ohpl: "sodhaṇ" }
+    - word: "pa-11539"
+      forms: { main: "ਠਹਿਰਾਂ", tu: "ਠਹਿਰੇਂ", oh: "ਠਹਿਰੇ", asi: "ਠਹਿਰਾਂ", tusi: "ਠਹਿਰੋ", ohpl: "ਠਹਿਰਨ" }
+      readings: { main: "ṭhahirāṁ", tu: "ṭhahireṁ", oh: "ṭhahire", asi: "ṭhahirāṁ", tusi: "ṭhahiro", ohpl: "ṭhahiran" }
+    - word: "pa-11540"
+      forms: { main: "ਸਜਾਂ", tu: "ਸਜੇਂ", oh: "ਸਜੇ", asi: "ਸਜਾਂ", tusi: "ਸਜੋ", ohpl: "ਸਜਣ" }
+      readings: { main: "sajāṁ", tu: "sajeṁ", oh: "saje", asi: "sajāṁ", tusi: "sajo", ohpl: "sajaṇ" }
+    - word: "pa-11542"
+      forms: { main: "ਚੰਭਲ਼ਾਂ", tu: "ਚੰਭਲ਼ੇਂ", oh: "ਚੰਭਲ਼ੇ", asi: "ਚੰਭਲ਼ਾਂ", tusi: "ਚੰਭਲ਼ੋ", ohpl: "ਚੰਭਲ਼ਣ" }
+      readings: { main: "cambhḷāṁ", tu: "cambhḷeṁ", oh: "cambhḷe", asi: "cambhḷāṁ", tusi: "cambhḷo", ohpl: "cambhḷaṇ" }
+    - word: "pa-11543"
+      forms: { main: "ਸਿਖਾਵਾਂ", tu: "ਸਿਖਾਵੇਂ", oh: "ਸਿਖਾਵੇ", asi: "ਸਿਖਾਵਾਂ", tusi: "ਸਿਖਾਓ", ohpl: "ਸਿਖਾਉਣ" }
+      readings: { main: "sikhāvāṁ", tu: "sikhāveṁ", oh: "sikhāve", asi: "sikhāvāṁ", tusi: "sikhāo", ohpl: "sikhāuṇ" }
+    - word: "pa-11544"
+      forms: { main: "ਲੁੜ੍ਹਕਾਂ", tu: "ਲੁੜ੍ਹਕੇਂ", oh: "ਲੁੜ੍ਹਕੇ", asi: "ਲੁੜ੍ਹਕਾਂ", tusi: "ਲੁੜ੍ਹਕੋ", ohpl: "ਲੁੜ੍ਹਕਣ" }
+      readings: { main: "luṛhkāṁ", tu: "luṛhkeṁ", oh: "luṛhke", asi: "luṛhkāṁ", tusi: "luṛhko", ohpl: "luṛhkaṇ" }
+    - word: "pa-11545"
+      forms: { main: "ਪੁਕਾਰਾਂ", tu: "ਪੁਕਾਰੇਂ", oh: "ਪੁਕਾਰੇ", asi: "ਪੁਕਾਰਾਂ", tusi: "ਪੁਕਾਰੋ", ohpl: "ਪੁਕਾਰਨ" }
+      readings: { main: "pukārāṁ", tu: "pukāreṁ", oh: "pukāre", asi: "pukārāṁ", tusi: "pukāro", ohpl: "pukāran" }
+    - word: "pa-11546"
+      forms: { main: "ਨਿੱਕਲਾਂ", tu: "ਨਿੱਕਲੇਂ", oh: "ਨਿੱਕਲੇ", asi: "ਨਿੱਕਲਾਂ", tusi: "ਨਿੱਕਲੋ", ohpl: "ਨਿੱਕਲਣ" }
+      readings: { main: "nikkalāṁ", tu: "nikkaleṁ", oh: "nikkale", asi: "nikkalāṁ", tusi: "nikkalo", ohpl: "nikkalaṇ" }
+    - word: "pa-11547"
+      forms: { main: "ਉਗਰਾਹਾਂ", tu: "ਉਗਰਾਹੇਂ", oh: "ਉਗਰਾਹੇ", asi: "ਉਗਰਾਹਾਂ", tusi: "ਉਗਰਾਹੋ", ohpl: "ਉਗਰਾਹੁਣ" }
+      readings: { main: "ugarāhāṁ", tu: "ugarāheṁ", oh: "ugarāhe", asi: "ugarāhāṁ", tusi: "ugarāho", ohpl: "ugarāhuṇ" }
+    - word: "pa-11548"
+      forms: { main: "ਉੱਗਰਾਂ", tu: "ਉੱਗਰੇਂ", oh: "ਉੱਗਰੇ", asi: "ਉੱਗਰਾਂ", tusi: "ਉੱਗਰੋ", ohpl: "ਉੱਗਰਨ" }
+      readings: { main: "uggarāṁ", tu: "uggareṁ", oh: "uggare", asi: "uggarāṁ", tusi: "uggaro", ohpl: "uggaran" }
+    - word: "pa-11549"
+      forms: { main: "ਉਗਮਾਂ", tu: "ਉਗਮੇਂ", oh: "ਉਗਮੇ", asi: "ਉਗਮਾਂ", tusi: "ਉਗਮੋ", ohpl: "ਉਗਮਣ" }
+      readings: { main: "ugamāṁ", tu: "ugameṁ", oh: "ugame", asi: "ugamāṁ", tusi: "ugamo", ohpl: "ugamaṇ" }
+    - word: "pa-11550"
+      forms: { main: "ਉੱਗਾਂ", tu: "ਉੱਗੇਂ", oh: "ਉੱਗੇ", asi: "ਉੱਗਾਂ", tusi: "ਉੱਗੋ", ohpl: "ਉੱਗਣ" }
+      readings: { main: "uggāṁ", tu: "uggeṁ", oh: "ugge", asi: "uggāṁ", tusi: "uggo", ohpl: "uggaṇ" }
+    - word: "pa-1015"
+      forms: { main: "ਕਰਾਂ", tu: "ਕਰੇਂ", oh: "ਕਰੇ", asi: "ਕਰਾਂ", tusi: "ਕਰੋ", ohpl: "ਕਰਨ" }
+      readings: { main: "karāṁ", tu: "kareṁ", oh: "kare", asi: "karāṁ", tusi: "karo", ohpl: "karan" }
+    - word: "pa-1016"
+      forms: { main: "ਹੋਵਾਂ", tu: "ਹੋਵੇਂ", oh: "ਹੋਵੇ", asi: "ਹੋਵਾਂ", tusi: "ਹੋਵੋ", ohpl: "ਹੋਣ" }
+      readings: { main: "hovāṁ", tu: "hoveṁ", oh: "hove", asi: "hovāṁ", tusi: "hovo", ohpl: "hoṇ" }
+    - word: "pa-1017"
+      forms: { main: "ਜਾਵਾਂ", tu: "ਜਾਵੇਂ", oh: "ਜਾਵੇ", asi: "ਜਾਵਾਂ", tusi: "ਜਾਓ", ohpl: "ਜਾਣ" }
+      readings: { main: "jāvāṁ", tu: "jāveṁ", oh: "jāve", asi: "jāvāṁ", tusi: "jāo", ohpl: "jāṇ" }
+    - word: "pa-1018"
+      forms: { main: "ਆਵਾਂ", tu: "ਆਵੇਂ", oh: "ਆਵੇ", asi: "ਆਵਾਂ", tusi: "ਆਓ", ohpl: "ਆਉਣ" }
+      readings: { main: "āvāṁ", tu: "āveṁ", oh: "āve", asi: "āvāṁ", tusi: "āo", ohpl: "āuṇ" }
+    - word: "pa-1019"
+      forms: { main: "ਖਾਵਾਂ", tu: "ਖਾਵੇਂ", oh: "ਖਾਵੇ", asi: "ਖਾਵਾਂ", tusi: "ਖਾਓ", ohpl: "ਖਾਣ" }
+      readings: { main: "khāvāṁ", tu: "khāveṁ", oh: "khāve", asi: "khāvāṁ", tusi: "khāo", ohpl: "khāṇ" }
+    - word: "pa-1020"
+      forms: { main: "ਪੀਆਂ", tu: "ਪੀਏਂ", oh: "ਪੀਏ", asi: "ਪੀਆਂ", tusi: "ਪੀਓ", ohpl: "ਪੀਣ" }
+      readings: { main: "pīāṁ", tu: "pīeṁ", oh: "pīe", asi: "pīāṁ", tusi: "pīo", ohpl: "pīṇ" }
+    - word: "pa-1022"
+      forms: { main: "ਲਵਾਂ", tu: "ਲਵੇਂ", oh: "ਲਵੇ", asi: "ਲਵਾਂ", tusi: "ਲਓ", ohpl: "ਲੈਣ" }
+      readings: { main: "lavāṁ", tu: "laveṁ", oh: "lave", asi: "lavāṁ", tusi: "lao", ohpl: "laiṇ" }
+    - word: "pa-1023"
+      forms: { main: "ਦੇਖਾਂ", tu: "ਦੇਖੇਂ", oh: "ਦੇਖੇ", asi: "ਦੇਖਾਂ", tusi: "ਦੇਖੋ", ohpl: "ਦੇਖਣ" }
+      readings: { main: "dekhāṁ", tu: "dekheṁ", oh: "dekhe", asi: "dekhāṁ", tusi: "dekho", ohpl: "dekhaṇ" }
+    - word: "pa-1024"
+      forms: { main: "ਸੁਣਾਂ", tu: "ਸੁਣੇਂ", oh: "ਸੁਣੇ", asi: "ਸੁਣਾਂ", tusi: "ਸੁਣੋ", ohpl: "ਸੁਣਨ" }
+      readings: { main: "suṇāṁ", tu: "suṇeṁ", oh: "suṇe", asi: "suṇāṁ", tusi: "suṇo", ohpl: "suṇan" }
+    - word: "pa-1025"
+      forms: { main: "ਬੋਲਾਂ", tu: "ਬੋਲੇਂ", oh: "ਬੋਲੇ", asi: "ਬੋਲਾਂ", tusi: "ਬੋਲੋ", ohpl: "ਬੋਲਣ" }
+      readings: { main: "bolāṁ", tu: "boleṁ", oh: "bole", asi: "bolāṁ", tusi: "bolo", ohpl: "bolaṇ" }
+    - word: "pa-1026"
+      forms: { main: "ਕਹਾਂ", tu: "ਕਹੇਂ", oh: "ਕਹੇ", asi: "ਕਹਾਂ", tusi: "ਕਹੋ", ohpl: "ਕਹਿਣ" }
+      readings: { main: "kahāṁ", tu: "kaheṁ", oh: "kahe", asi: "kahāṁ", tusi: "kaho", ohpl: "kahiṇ" }
+    - word: "pa-1027"
+      forms: { main: "ਪੁੱਛਾਂ", tu: "ਪੁੱਛੇਂ", oh: "ਪੁੱਛੇ", asi: "ਪੁੱਛਾਂ", tusi: "ਪੁੱਛੋ", ohpl: "ਪੁੱਛਣ" }
+      readings: { main: "pucchāṁ", tu: "puccheṁ", oh: "pucche", asi: "pucchāṁ", tusi: "puccho", ohpl: "pucchaṇ" }
+    - word: "pa-1028"
+      forms: { main: "ਜਾਣਾਂ", tu: "ਜਾਣੇਂ", oh: "ਜਾਣੇ", asi: "ਜਾਣਾਂ", tusi: "ਜਾਣੋ", ohpl: "ਜਾਣਨ" }
+      readings: { main: "jāṇāṁ", tu: "jāṇeṁ", oh: "jāṇe", asi: "jāṇāṁ", tusi: "jāṇo", ohpl: "jāṇan" }
+    - word: "pa-1029"
+      forms: { main: "ਸਮਝਾਂ", tu: "ਸਮਝੇਂ", oh: "ਸਮਝੇ", asi: "ਸਮਝਾਂ", tusi: "ਸਮਝੋ", ohpl: "ਸਮਝਣ" }
+      readings: { main: "samjhāṁ", tu: "samjheṁ", oh: "samjhe", asi: "samjhāṁ", tusi: "samjho", ohpl: "samjhaṇ" }
+    - word: "pa-1030"
+      forms: { main: "ਚਾਹਾਂ", tu: "ਚਾਹੇਂ", oh: "ਚਾਹੇ", asi: "ਚਾਹਾਂ", tusi: "ਚਾਹੋ", ohpl: "ਚਾਹੁਣ" }
+      readings: { main: "cāhāṁ", tu: "cāheṁ", oh: "cāhe", asi: "cāhāṁ", tusi: "cāho", ohpl: "cāhuṇ" }
+    - word: "pa-1031"
+      forms: { main: "ਰਹਾਂ", tu: "ਰਹੇਂ", oh: "ਰਹੇ", asi: "ਰਹਾਂ", tusi: "ਰਹੋ", ohpl: "ਰਹਿਣ" }
+      readings: { main: "rahāṁ", tu: "raheṁ", oh: "rahe", asi: "rahāṁ", tusi: "raho", ohpl: "rahiṇ" }
+    - word: "pa-1032"
+      forms: { main: "ਬੈਠਾਂ", tu: "ਬੈਠੇਂ", oh: "ਬੈਠੇ", asi: "ਬੈਠਾਂ", tusi: "ਬੈਠੋ", ohpl: "ਬੈਠਣ" }
+      readings: { main: "baiṭhāṁ", tu: "baiṭheṁ", oh: "baiṭhe", asi: "baiṭhāṁ", tusi: "baiṭho", ohpl: "baiṭhaṇ" }
+    - word: "pa-1033"
+      forms: { main: "ਉੱਠਾਂ", tu: "ਉੱਠੇਂ", oh: "ਉੱਠੇ", asi: "ਉੱਠਾਂ", tusi: "ਉੱਠੋ", ohpl: "ਉੱਠਣ" }
+      readings: { main: "uṭṭhāṁ", tu: "uṭṭheṁ", oh: "uṭṭhe", asi: "uṭṭhāṁ", tusi: "uṭṭho", ohpl: "uṭṭhaṇ" }
+    - word: "pa-1034"
+      forms: { main: "ਸੌਆਂ", tu: "ਸੌਏਂ", oh: "ਸੌਏ", asi: "ਸੌਆਂ", tusi: "ਸੌਓ", ohpl: "ਸੌਣ" }
+      readings: { main: "sauāṁ", tu: "saueṁ", oh: "saue", asi: "sauāṁ", tusi: "sauo", ohpl: "sauṇ" }
+    - word: "pa-1035"
+      forms: { main: "ਚੱਲਾਂ", tu: "ਚੱਲੇਂ", oh: "ਚੱਲੇ", asi: "ਚੱਲਾਂ", tusi: "ਚੱਲੋ", ohpl: "ਚੱਲਣ" }
+      readings: { main: "callāṁ", tu: "calleṁ", oh: "calle", asi: "callāṁ", tusi: "callo", ohpl: "callaṇ" }
+    - word: "pa-1036"
+      forms: { main: "ਲਿਖਾਂ", tu: "ਲਿਖੇਂ", oh: "ਲਿਖੇ", asi: "ਲਿਖਾਂ", tusi: "ਲਿਖੋ", ohpl: "ਲਿਖਣ" }
+      readings: { main: "likhāṁ", tu: "likheṁ", oh: "likhe", asi: "likhāṁ", tusi: "likho", ohpl: "likhaṇ" }
+    - word: "pa-1037"
+      forms: { main: "ਸਿੱਖਾਂ", tu: "ਸਿੱਖੇਂ", oh: "ਸਿੱਖੇ", asi: "ਸਿੱਖਾਂ", tusi: "ਸਿੱਖੋ", ohpl: "ਸਿੱਖਣ" }
+      readings: { main: "sikkhāṁ", tu: "sikkheṁ", oh: "sikkhe", asi: "sikkhāṁ", tusi: "sikkho", ohpl: "sikkhaṇ" }
+    - word: "pa-1038"
+      forms: { main: "ਮਿਲਾਂ", tu: "ਮਿਲੇਂ", oh: "ਮਿਲੇ", asi: "ਮਿਲਾਂ", tusi: "ਮਿਲੋ", ohpl: "ਮਿਲਣ" }
+      readings: { main: "milāṁ", tu: "mileṁ", oh: "mile", asi: "milāṁ", tusi: "milo", ohpl: "milaṇ" }
+    - word: "pa-1039"
+      forms: { main: "ਰੱਖਾਂ", tu: "ਰੱਖੇਂ", oh: "ਰੱਖੇ", asi: "ਰੱਖਾਂ", tusi: "ਰੱਖੋ", ohpl: "ਰੱਖਣ" }
+      readings: { main: "rakkhāṁ", tu: "rakkheṁ", oh: "rakkhe", asi: "rakkhāṁ", tusi: "rakkho", ohpl: "rakkhaṇ" }
+    - word: "pa-1040"
+      forms: { main: "ਹੱਸਾਂ", tu: "ਹੱਸੇਂ", oh: "ਹੱਸੇ", asi: "ਹੱਸਾਂ", tusi: "ਹੱਸੋ", ohpl: "ਹੱਸਣ" }
+      readings: { main: "hassāṁ", tu: "hasseṁ", oh: "hasse", asi: "hassāṁ", tusi: "hasso", ohpl: "hassaṇ" }
+    - word: "pa-1041"
+      forms: { main: "ਰੋਵਾਂ", tu: "ਰੋਵੇਂ", oh: "ਰੋਵੇ", asi: "ਰੋਵਾਂ", tusi: "ਰੋਵੋ", ohpl: "ਰੋਣ" }
+      readings: { main: "rovāṁ", tu: "roveṁ", oh: "rove", asi: "rovāṁ", tusi: "rovo", ohpl: "roṇ" }
+    - word: "pa-1042"
+      forms: { main: "ਗਾਵਾਂ", tu: "ਗਾਵੇਂ", oh: "ਗਾਵੇ", asi: "ਗਾਵਾਂ", tusi: "ਗਾਓ", ohpl: "ਗਾਉਣ" }
+      readings: { main: "gāvāṁ", tu: "gāveṁ", oh: "gāve", asi: "gāvāṁ", tusi: "gāo", ohpl: "gāuṇ" }
+    - word: "pa-1043"
+      forms: { main: "ਨੱਚਾਂ", tu: "ਨੱਚੇਂ", oh: "ਨੱਚੇ", asi: "ਨੱਚਾਂ", tusi: "ਨੱਚੋ", ohpl: "ਨੱਚਣ" }
+      readings: { main: "naccāṁ", tu: "nacceṁ", oh: "nacce", asi: "naccāṁ", tusi: "nacco", ohpl: "naccaṇ" }
+    - word: "pa-1044"
+      forms: { main: "ਸੋਚਾਂ", tu: "ਸੋਚੇਂ", oh: "ਸੋਚੇ", asi: "ਸੋਚਾਂ", tusi: "ਸੋਚੋ", ohpl: "ਸੋਚਣ" }
+      readings: { main: "socāṁ", tu: "soceṁ", oh: "soce", asi: "socāṁ", tusi: "soco", ohpl: "socaṇ" }
+    - word: "pa-1045"
+      forms: { main: "ਭੁੱਲਾਂ", tu: "ਭੁੱਲੇਂ", oh: "ਭੁੱਲੇ", asi: "ਭੁੱਲਾਂ", tusi: "ਭੁੱਲੋ", ohpl: "ਭੁੱਲਣ" }
+      readings: { main: "bhullāṁ", tu: "bhulleṁ", oh: "bhulle", asi: "bhullāṁ", tusi: "bhullo", ohpl: "bhullaṇ" }
+    - word: "pa-1046"
+      forms: { main: "ਦੱਸਾਂ", tu: "ਦੱਸੇਂ", oh: "ਦੱਸੇ", asi: "ਦੱਸਾਂ", tusi: "ਦੱਸੋ", ohpl: "ਦੱਸਣ" }
+      readings: { main: "dassāṁ", tu: "dasseṁ", oh: "dasse", asi: "dassāṁ", tusi: "dasso", ohpl: "dassaṇ" }
+    - word: "pa-1047"
+      forms: { main: "ਦੌੜਾਂ", tu: "ਦੌੜੇਂ", oh: "ਦੌੜੇ", asi: "ਦੌੜਾਂ", tusi: "ਦੌੜੋ", ohpl: "ਦੌੜਣ" }
+      readings: { main: "dauṛāṁ", tu: "dauṛeṁ", oh: "dauṛe", asi: "dauṛāṁ", tusi: "dauṛo", ohpl: "dauṛaṇ" }
+    - word: "pa-9020"
+      forms: { main: "ਕਮਾਵਾਂ", tu: "ਕਮਾਵੇਂ", oh: "ਕਮਾਵੇ", asi: "ਕਮਾਵਾਂ", tusi: "ਕਮਾਓ", ohpl: "ਕਮਾਉਣ" }
+      readings: { main: "kamāvāṁ", tu: "kamāveṁ", oh: "kamāve", asi: "kamāvāṁ", tusi: "kamāo", ohpl: "kamāuṇ" }
+rules:
+  - id: "pa-rule-subjunctive"
+    slots: ["main", "tu", "oh", "asi", "tusi", "ohpl"]
+    words: [{ word: "ਚੱਲੀਏ", reading: "callīe" }]

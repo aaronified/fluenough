@@ -1,0 +1,35 @@
+# Sentences for the unit weather, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-weather-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-11554"
+    target: "ਮੂਸਲਾਧਾਰ ਮੀਂਹ ਪੈਣਾ"
+    reading: "mūslādhār mīṁh paiṇā"
+    ipa: "muːslaː˥d̪aːɾ mĩː˥ pɛːɳaː"
+    phonetic: "[muːsläː˥d̪äːɾ mĩː˥ pɛːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਮੂਸਲਾਧਾਰ", base: "ਮੂਸਲਾਧਾਰ", reading: "mūslādhār" }]
+  - id: "pa-11561"
+    target: "ਦਰਵਾਜ਼ਾ ਬੰਦ ਕਰ ਦਿਓ, ਵਾਛੜ ਅੰਦਰ ਆ ਰਹੀ ਹੈ।"
+    reading: "darvāzā band kar dio, vāchaṛ andar ā rahī hai."
+    ipa: "d̪əɾʋaːzaː bənd̪ kəɾ d̪ɪoː ʋaːtʃʰəɽ ənd̪əɾ aː ɾəɦiː ɦɛː"
+    phonetic: "[d̪əɾʋäːzäː bən̪d̪ kəɾ d̪ɪoː ʋäːtʃʰəɽ ən̪d̪əɾ äː ɾəɦiː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਬੰਦ", base: "ਬੰਦ", reading: "band" }, { word: "ਕਰ", ref: "pa-1015" }, { word: "ਦਿਓ", ref: "pa-3006" }, { word: "ਰਹੀ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-11562"
+    target: "ਅੱਜ ਗੜੇ ਪਏ ਸਨ।"
+    reading: "ajj gaṛe pae san."
+    ipa: "ədʒː ɡəɽeː pəeː sən"
+    phonetic: "[ədʒː ɡəɽeː pəeː sən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਗੜੇ", ref: "pa-10028" }, { word: "ਪਏ", ref: "pa-10459" }, { word: "ਸਨ", ref: "pa-1016" }]

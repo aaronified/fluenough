@@ -1,0 +1,75 @@
+# Sentences for emphasis, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-emphasis"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11687"
+    target: "ਮੈਂ ਵੀ ਗੱਲ ਸੁਣਨਾ ਚਾਹੁੰਦਾ ਹਾਂ।"
+    reading: "maiṁ vī gall suṇnā cāhundā hāṁ."
+    ipa: "mɛ̃ː ʋiː ɡəlː sʊɳnaː tʃaːɦʊnd̪aː ɦãː"
+    phonetic: "[mɛ̃ː ʋiː ɡəlː sʊɳnäː tʃäːɦʊn̪d̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਚਾਹੁੰਦਾ", ref: "pa-1030" }]
+  - id: "pa-11688"
+    target: "ਉਹ ਵੀ ਇਹ ਕੰਮ ਨਹੀਂ ਕਰ ਸਕਿਆ।"
+    reading: "uh vī ih kamm nahīṁ kar sakiā."
+    ipa: "oː˥ ʋiː eː˥ kəmː nəɦĩː kəɾ səkɪaː"
+    phonetic: "[oː˥ ʋiː eː˥ kəmː nəɦĩː kəɾ səkɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਕਰ", ref: "pa-1015" }, { word: "ਸਕਿਆ", base: "ਸਕਣਾ", reading: "sakaṇā" }]
+  - id: "pa-11689"
+    target: "ਉਹ ਹੀ ਆਇਆ।"
+    reading: "uh hī āiā."
+    ipa: "oː˥ ɦiː aːɪaː"
+    phonetic: "[oː˥ ɦiː äːɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਆਇਆ", ref: "pa-1018" }]
+  - id: "pa-11690"
+    target: "ਇਹ ਹੋਣਾ ਹੀ ਸੀ।"
+    reading: "ih hoṇā hī sī."
+    ipa: "eː˥ ɦoːɳaː ɦiː siː"
+    phonetic: "[eː˥ ɦoːɳäː ɦiː siː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਸੀ", ref: "pa-1016" }]
+  - id: "pa-11691"
+    target: "ਦੋਵੇਂ ਹੀ ਠੀਕ ਹਨ।"
+    reading: "doveṁ hī ṭhīk han."
+    ipa: "d̪oːʋẽː ɦiː ʈʰiːk ɦən"
+    phonetic: "[d̪oːʋẽː ɦiː ʈʰiːk ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹਨ", ref: "pa-1016" }]
+  - id: "pa-11692"
+    target: "ਮਿਲ ਗਿਆ ਸਾਨੂੰ ਵੀ ਕੋਈ ਹਾਣ ਦਾ।"
+    reading: "mil giā sānūṁ vī koī hāṇ dā."
+    ipa: "mɪl ɡɪaː saːnũː ʋiː koːiː ɦaːɳ d̪aː"
+    phonetic: "[mɪl ɡɪäː säːnũː ʋiː koːiː ɦäːɳ d̪äː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਮਿਲ", ref: "pa-1038" }, { word: "ਗਿਆ", ref: "pa-1017" }, { word: "ਹਾਣ", base: "ਹਾਣ", reading: "hāṇ" }]
+  - id: "pa-11693"
+    target: "ਇਸ ਤਸਵੀਰ ਨੂੰ ਇਵੇਂ ਹੀ ਰਹਿਣ ਦਿਓ।"
+    reading: "is tasvīr nūṁ iveṁ hī rahiṇ dio."
+    ipa: "ɪs t̪əsʋiːɾ nũː ɪʋẽː ɦiː ɾɛː˥ɳ d̪ɪoː"
+    phonetic: "[ɪs t̪əsʋiːɾ nũː ɪʋẽː ɦiː ɾɛː˥ɳ d̪ɪoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਇਸ", ref: "pa-0078" }, { word: "ਇਵੇਂ", base: "ਇਵੇਂ", reading: "iveṁ" }, { word: "ਰਹਿਣ", ref: "pa-1031" }, { word: "ਦਿਓ", ref: "pa-3006" }]
+  - id: "pa-11694"
+    target: "ਅਲਮਾਰੀ ਵਿੱਚ ਅਜੇ ਵੀ ਅਣਲੱਗ ਭਾਂਡੇ ਪਏ ਹਨ।"
+    reading: "alamārī vicc aje vī aṇlagg bhāṁḍe pae han."
+    ipa: "ələmaːɾiː ʋɪtʃː ədʒeː ʋiː əɳləɡː paː˥˩ɳɖeː pəeː ɦən"
+    phonetic: "[ələmäːɾiː ʋɪtʃː ədʒeː ʋiː əɳləɡː päː˥˩ɳɖeː pəeː ɦən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਅਣਲੱਗ", base: "ਅਣਲੱਗ", reading: "aṇlagg" }, { word: "ਭਾਂਡੇ", ref: "pa-4209" }, { word: "ਪਏ", ref: "pa-10459" }, { word: "ਹਨ", ref: "pa-1016" }]

@@ -1,0 +1,43 @@
+# Sentences for irregular, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-irregular"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11714"
+    target: "ਉਹ ਸੱਪ ਵੇਖ ਦਹਿਲ ਗਿਆ."
+    reading: "uh sapp vekh dahil giā."
+    ipa: "oː˥ səpː ʋeːkʰ d̪ɛː˥l ɡɪaː"
+    phonetic: "[oː˥ səpː ʋeːkʰ d̪ɛː˥l ɡɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵੇਖ", ref: "pa-1023" }, { word: "ਦਹਿਲ", base: "ਦਹਿਲ", reading: "dahil" }, { word: "ਗਿਆ", ref: "pa-1017" }]
+  - id: "pa-11715"
+    target: "ਮੇਰਾ ਤੌਲੀਆ ਕਿੱਥੇ ਗਿਆ?"
+    reading: "merā taulīā kitthe giā?"
+    ipa: "meːɾaː t̪ɔːliːaː kɪt̪ʰːeː ɡɪaː"
+    phonetic: "[meːɾäː t̪ɔːliːäː kɪt̪ʰːeː ɡɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਗਿਆ", ref: "pa-1017" }]
+  - id: "pa-11716"
+    target: "ਇੱਥੇ ਕੀ ਹੋ ਗਿਆ?"
+    reading: "itthe kī ho giā?"
+    ipa: "ɪt̪ʰːeː kiː ɦoː ɡɪaː"
+    phonetic: "[ɪt̪ʰːeː kiː ɦoː ɡɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੋ", ref: "pa-1016" }, { word: "ਗਿਆ", ref: "pa-1017" }]
+  - id: "pa-11717"
+    target: "ਅਤੇ ਮੁੰਡਾ ਵੱਡਾ ਹੁੰਦਾ ਗਿਆ।"
+    reading: "ate muṇḍā vaḍḍā hundā giā."
+    ipa: "ət̪eː mʊɳɖaː ʋəɖːaː ɦʊnd̪aː ɡɪaː"
+    phonetic: "[ət̪eː mʊɳɖäː ʋəɖːäː ɦʊn̪d̪äː ɡɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੁੰਦਾ", ref: "pa-1016" }, { word: "ਗਿਆ", ref: "pa-1017" }]

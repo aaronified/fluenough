@@ -1,0 +1,227 @@
+# Punjabi unit literature. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py, never by hand. Examples are en.wiktionary usage examples and Tatoeba sentences, with their source.
+schema: 1
+id: "pa-literature"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+theme: "literature"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-11469"
+    target: "ਨਿੱਕੀ ਕਹਾਣੀ"
+    target_scripts: { shahmukhi: "نکی کہانی" }
+    reading: "nikkī kahāṇī"
+    ipa: "nɪkːiː kəaː˥˩ɳiː"
+    phonetic: "[nɪkːiː kəäː˥˩ɳiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਨਿੱਕੀ", ref: "pa-10393" }]
+  - id: "pa-11470"
+    target: "ਅਫ਼ਸਾਨਾ"
+    target_scripts: { shahmukhi: "افسانہ" }
+    reading: "afasānā"
+    ipa: "əfəsaːnaː"
+    phonetic: "[əfəsäːnäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11472"
+    target: "ਉਪਨਿਆਸ"
+    reading: "upaniās"
+    ipa: "ʊpənɪaːs"
+    phonetic: "[ʊpənɪäːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11474"
+    target: "ਸਾਹਿਤ"
+    target_scripts: { shahmukhi: "ساہت" }
+    reading: "sāhit"
+    ipa: "saːɦɪt̪"
+    phonetic: "[säːɦɪt̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11476"
+    target: "ਵਡਿਆਈ"
+    reading: "vaḍiāī"
+    ipa: "ʋəɖɪaːiː"
+    phonetic: "[ʋəɖɪäːiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11478"
+    target: "ਪਿਛੋਕੜ"
+    reading: "pichokaṛ"
+    ipa: "pɪtʃʰoːkəɽ"
+    phonetic: "[pɪtʃʰoːkəɽ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11480"
+    target: "ਪੁਸਤਕ"
+    target_scripts: { shahmukhi: "پستک" }
+    reading: "pustak"
+    ipa: "pʊst̪ək"
+    phonetic: "[pʊst̪ək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11481"
+    target: "ਬੋਲੀ"
+    target_scripts: { shahmukhi: "بولی" }
+    reading: "bolī"
+    ipa: "boːliː"
+    phonetic: "[boːliː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਮਾਂ ਬੋਲੀ", reading: "māṁ bolī", ipa: "mãː boːliː", source: "https://en.wiktionary.org/wiki/ਬੋਲੀ" }
+  - id: "pa-11482"
+    target: "ਪਾਠੀ"
+    target_scripts: { shahmukhi: "پاٹھی" }
+    reading: "pāṭhī"
+    ipa: "paːʈʰiː"
+    phonetic: "[päːʈʰiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11483"
+    target: "ਵਰਕ"
+    target_scripts: { shahmukhi: "ورق" }
+    reading: "varak"
+    ipa: "ʋəɾək"
+    phonetic: "[ʋəɾək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11485"
+    target: "ਕਿਤਾਬੀ ਕੀੜਾ"
+    reading: "kitābī kīṛā"
+    ipa: "kɪt̪aːbiː kiːɽaː"
+    phonetic: "[kɪt̪äːbiː kiːɽäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੀੜਾ", base: "ਕੀੜਾ", reading: "kīṛā" }]
+  - id: "pa-11487"
+    target: "ਗ਼ਜ਼ਲ"
+    target_scripts: { shahmukhi: "غزل" }
+    reading: "ġazal"
+    ipa: "ɣəzəl"
+    phonetic: "[ɣəzəl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11488"
+    target: "ਗ੍ਰੰਥ"
+    target_scripts: { shahmukhi: "گرنتھ" }
+    reading: "granth"
+    ipa: "ɡɾənt̪ʰ"
+    phonetic: "[ɡɾən̪t̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11489"
+    target: "ਜਿਲਦ"
+    target_scripts: { shahmukhi: "جلد" }
+    reading: "jild"
+    ipa: "dʒɪld̪"
+    phonetic: "[dʒɪld̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11490"
+    target: "ਕਿਤਾਬੀ"
+    target_scripts: { shahmukhi: "كتابی" }
+    reading: "kitābī"
+    ipa: "kɪt̪aːbiː"
+    phonetic: "[kɪt̪äːbiː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11491"
+    target: "ਲਫ਼ਜ਼"
+    target_scripts: { shahmukhi: "لفظ" }
+    reading: "lafaz"
+    ipa: "ləfəz"
+    phonetic: "[ləfəz]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11492"
+    target: "ਅਰਬੀ"
+    target_scripts: { shahmukhi: "عربی" }
+    reading: "arabī"
+    ipa: "əɾəbiː"
+    phonetic: "[əɾəbiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11493"
+    target: "ਮਲਿਆਲਮ"
+    reading: "maliālam"
+    ipa: "məlɪaːləm"
+    phonetic: "[məlɪäːləm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11494"
+    target: "ਤੇਲੁਗੂ ਭਾਸ਼ਾ"
+    reading: "telugū bhāśā"
+    ipa: "t̪eːlʊɡuː paː˥˩ʃaː"
+    phonetic: "[t̪eːlʊɡuː päː˥˩ʃäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਤੇਲੁਗੂ", base: "ਤੇਲੁਗੂ", reading: "telugū" }]
+  - id: "pa-11495"
+    target: "ਬਲੋਚੀ"
+    target_scripts: { shahmukhi: "بلوچی" }
+    reading: "balocī"
+    ipa: "bəloːtʃiː"
+    phonetic: "[bəloːtʃiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

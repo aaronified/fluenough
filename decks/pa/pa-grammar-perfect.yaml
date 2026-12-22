@@ -1,0 +1,767 @@
+# Punjabi rules: perfect. Verb forms follow the en.wiktionary pa-conj tables of each verb; readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-perfect"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-10331", "pa-10336", "pa-0010", "pa-1181", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10487", "pa-10488", "pa-11345", "pa-11510", "pa-11532", "pa-11535", "pa-10453", "pa-10454", "pa-10469"]
+  slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+  rows:
+    - word: "pa-10332"
+      forms: { "m-sg": "ਬੰਨ੍ਹਿਆ ਹੈ", "f-sg": "ਬੰਨ੍ਹੀ ਹੈ", "m-pl": "ਬੰਨ੍ਹੇ ਹਨ", "f-pl": "ਬੰਨ੍ਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "bannhiā hai", "f-sg": "bannhī hai", "m-pl": "bannhe han", "f-pl": "bannhīāṁ han" }
+    - word: "pa-10334"
+      forms: { "m-sg": "ਪੁੱਟਿਆ ਹੈ", "f-sg": "ਪੁੱਟੀ ਹੈ", "m-pl": "ਪੁੱਟੇ ਹਨ", "f-pl": "ਪੁੱਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "puṭṭiā hai", "f-sg": "puṭṭī hai", "m-pl": "puṭṭe han", "f-pl": "puṭṭīāṁ han" }
+    - word: "pa-10335"
+      forms: { "m-sg": "ਪਾੜਿਆ ਹੈ", "f-sg": "ਪਾੜੀ ਹੈ", "m-pl": "ਪਾੜੇ ਹਨ", "f-pl": "ਪਾੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pāṛiā hai", "f-sg": "pāṛī hai", "m-pl": "pāṛe han", "f-pl": "pāṛīāṁ han" }
+    - word: "pa-10337"
+      forms: { "m-sg": "ਘਟਾਇਆ ਹੈ", "f-sg": "ਘਟਾਈ ਹੈ", "m-pl": "ਘਟਾਏ ਹਨ", "f-pl": "ਘਟਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "ghaṭāiā hai", "f-sg": "ghaṭāī hai", "m-pl": "ghaṭāe han", "f-pl": "ghaṭāīāṁ han" }
+    - word: "pa-10338"
+      forms: { "m-sg": "ਵਿਛੋੜਿਆ ਹੈ", "f-sg": "ਵਿਛੋੜੀ ਹੈ", "m-pl": "ਵਿਛੋੜੇ ਹਨ", "f-pl": "ਵਿਛੋੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vichoṛiā hai", "f-sg": "vichoṛī hai", "m-pl": "vichoṛe han", "f-pl": "vichoṛīāṁ han" }
+    - word: "pa-10339"
+      forms: { "m-sg": "ਤਾਣਿਆ ਹੈ", "f-sg": "ਤਾਣੀ ਹੈ", "m-pl": "ਤਾਣੇ ਹਨ", "f-pl": "ਤਾਣੀਆਂ ਹਨ" }
+      readings: { "m-sg": "tāṇiā hai", "f-sg": "tāṇī hai", "m-pl": "tāṇe han", "f-pl": "tāṇīāṁ han" }
+    - word: "pa-10340"
+      forms: { "m-sg": "ਤਣਿਆ ਹੈ", "f-sg": "ਤਣੀ ਹੈ", "m-pl": "ਤਣੇ ਹਨ", "f-pl": "ਤਣੀਆਂ ਹਨ" }
+      readings: { "m-sg": "taṇiā hai", "f-sg": "taṇī hai", "m-pl": "taṇe han", "f-pl": "taṇīāṁ han" }
+    - word: "pa-10341"
+      forms: { "m-sg": "ਸੜਿਆ ਹੈ", "f-sg": "ਸੜੀ ਹੈ", "m-pl": "ਸੜੇ ਹਨ", "f-pl": "ਸੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "saṛiā hai", "f-sg": "saṛī hai", "m-pl": "saṛe han", "f-pl": "saṛīāṁ han" }
+    - word: "pa-10342"
+      forms: { "m-sg": "ਧੁਪਿਆ ਹੈ", "f-sg": "ਧੁਪੀ ਹੈ", "m-pl": "ਧੁਪੇ ਹਨ", "f-pl": "ਧੁਪੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dhupiā hai", "f-sg": "dhupī hai", "m-pl": "dhupe han", "f-pl": "dhupīāṁ han" }
+    - word: "pa-10343"
+      forms: { "m-sg": "ਪੂੰਝਿਆ ਹੈ", "f-sg": "ਪੂੰਝੀ ਹੈ", "m-pl": "ਪੂੰਝੇ ਹਨ", "f-pl": "ਪੂੰਝੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pūñjhiā hai", "f-sg": "pūñjhī hai", "m-pl": "pūñjhe han", "f-pl": "pūñjhīāṁ han" }
+    - word: "pa-10346"
+      forms: { "m-sg": "ਸੀਤਾ ਹੈ", "f-sg": "ਸੀਤੀ ਹੈ", "m-pl": "ਸੀਤੇ ਹਨ", "f-pl": "ਸੀਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sītā hai", "f-sg": "sītī hai", "m-pl": "sīte han", "f-pl": "sītīāṁ han" }
+    - word: "pa-10347"
+      forms: { "m-sg": "ਤਲ਼ਿਆ ਹੈ", "f-sg": "ਤਲ਼ੀ ਹੈ", "m-pl": "ਤਲ਼ੇ ਹਨ", "f-pl": "ਤਲ਼ੀਆਂ ਹਨ" }
+      readings: { "m-sg": "taḷiā hai", "f-sg": "taḷī hai", "m-pl": "taḷe han", "f-pl": "taḷīāṁ han" }
+    - word: "pa-10348"
+      forms: { "m-sg": "ਨਿਤਾਰਿਆ ਹੈ", "f-sg": "ਨਿਤਾਰੀ ਹੈ", "m-pl": "ਨਿਤਾਰੇ ਹਨ", "f-pl": "ਨਿਤਾਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "nitāriā hai", "f-sg": "nitārī hai", "m-pl": "nitāre han", "f-pl": "nitārīāṁ han" }
+    - word: "pa-10350"
+      forms: { "m-sg": "ਡੁੱਲ੍ਹਿਆ ਹੈ", "f-sg": "ਡੁੱਲ੍ਹੀ ਹੈ", "m-pl": "ਡੁੱਲ੍ਹੇ ਹਨ", "f-pl": "ਡੁੱਲ੍ਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ḍullhiā hai", "f-sg": "ḍullhī hai", "m-pl": "ḍullhe han", "f-pl": "ḍullhīāṁ han" }
+    - word: "pa-10351"
+      forms: { "m-sg": "ਲਾਇਆ ਹੈ", "f-sg": "ਲਾਈ ਹੈ", "m-pl": "ਲਾਏ ਹਨ", "f-pl": "ਲਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "lāiā hai", "f-sg": "lāī hai", "m-pl": "lāe han", "f-pl": "lāīāṁ han" }
+    - word: "pa-10352"
+      forms: { "m-sg": "ਭੁਕਿਆ ਹੈ", "f-sg": "ਭੁਕੀ ਹੈ", "m-pl": "ਭੁਕੇ ਹਨ", "f-pl": "ਭੁਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "bhukiā hai", "f-sg": "bhukī hai", "m-pl": "bhuke han", "f-pl": "bhukīāṁ han" }
+    - word: "pa-10355"
+      forms: { "m-sg": "ਸੁੱਕਿਆ ਹੈ", "f-sg": "ਸੁੱਕੀ ਹੈ", "m-pl": "ਸੁੱਕੇ ਹਨ", "f-pl": "ਸੁੱਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sukkiā hai", "f-sg": "sukkī hai", "m-pl": "sukke han", "f-pl": "sukkīāṁ han" }
+    - word: "pa-10356"
+      forms: { "m-sg": "ਜੋੜਿਆ ਹੈ", "f-sg": "ਜੋੜੀ ਹੈ", "m-pl": "ਜੋੜੇ ਹਨ", "f-pl": "ਜੋੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "joṛiā hai", "f-sg": "joṛī hai", "m-pl": "joṛe han", "f-pl": "joṛīāṁ han" }
+    - word: "pa-10357"
+      forms: { "m-sg": "ਭੇੜਿਆ ਹੈ", "f-sg": "ਭੇੜੀ ਹੈ", "m-pl": "ਭੇੜੇ ਹਨ", "f-pl": "ਭੇੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "bheṛiā hai", "f-sg": "bheṛī hai", "m-pl": "bheṛe han", "f-pl": "bheṛīāṁ han" }
+    - word: "pa-10359"
+      forms: { "m-sg": "ਕੱਜਿਆ ਹੈ", "f-sg": "ਕੱਜੀ ਹੈ", "m-pl": "ਕੱਜੇ ਹਨ", "f-pl": "ਕੱਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "kajjiā hai", "f-sg": "kajjī hai", "m-pl": "kajje han", "f-pl": "kajjīāṁ han" }
+    - word: "pa-10364"
+      forms: { "m-sg": "ਘੋਟਿਆ ਹੈ", "f-sg": "ਘੋਟੀ ਹੈ", "m-pl": "ਘੋਟੇ ਹਨ", "f-pl": "ਘੋਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ghoṭiā hai", "f-sg": "ghoṭī hai", "m-pl": "ghoṭe han", "f-pl": "ghoṭīāṁ han" }
+    - word: "pa-10365"
+      forms: { "m-sg": "ਸਜਾਇਆ ਹੈ", "f-sg": "ਸਜਾਈ ਹੈ", "m-pl": "ਸਜਾਏ ਹਨ", "f-pl": "ਸਜਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "sajāiā hai", "f-sg": "sajāī hai", "m-pl": "sajāe han", "f-pl": "sajāīāṁ han" }
+    - word: "pa-10368"
+      forms: { "m-sg": "ਚੱਬਿਆ ਹੈ", "f-sg": "ਚੱਬੀ ਹੈ", "m-pl": "ਚੱਬੇ ਹਨ", "f-pl": "ਚੱਬੀਆਂ ਹਨ" }
+      readings: { "m-sg": "cabbiā hai", "f-sg": "cabbī hai", "m-pl": "cabbe han", "f-pl": "cabbīāṁ han" }
+    - word: "pa-10369"
+      forms: { "m-sg": "ਚਬਾਇਆ ਹੈ", "f-sg": "ਚਬਾਈ ਹੈ", "m-pl": "ਚਬਾਏ ਹਨ", "f-pl": "ਚਬਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "cabāiā hai", "f-sg": "cabāī hai", "m-pl": "cabāe han", "f-pl": "cabāīāṁ han" }
+    - word: "pa-10371"
+      forms: { "m-sg": "ਟੁੱਟਿਆ ਹੈ", "f-sg": "ਟੁੱਟੀ ਹੈ", "m-pl": "ਟੁੱਟੇ ਹਨ", "f-pl": "ਟੁੱਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ṭuṭṭiā hai", "f-sg": "ṭuṭṭī hai", "m-pl": "ṭuṭṭe han", "f-pl": "ṭuṭṭīāṁ han" }
+    - word: "pa-10372"
+      forms: { "m-sg": "ਸਾਂਭਿਆ ਹੈ", "f-sg": "ਸਾਂਭੀ ਹੈ", "m-pl": "ਸਾਂਭੇ ਹਨ", "f-pl": "ਸਾਂਭੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sāṁbhiā hai", "f-sg": "sāṁbhī hai", "m-pl": "sāṁbhe han", "f-pl": "sāṁbhīāṁ han" }
+    - word: "pa-10373"
+      forms: { "m-sg": "ਬੀਜਿਆ ਹੈ", "f-sg": "ਬੀਜੀ ਹੈ", "m-pl": "ਬੀਜੇ ਹਨ", "f-pl": "ਬੀਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "bījiā hai", "f-sg": "bījī hai", "m-pl": "bīje han", "f-pl": "bījīāṁ han" }
+    - word: "pa-10007"
+      forms: { "m-sg": "ਸੇਕਿਆ ਹੈ", "f-sg": "ਸੇਕੀ ਹੈ", "m-pl": "ਸੇਕੇ ਹਨ", "f-pl": "ਸੇਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sekiā hai", "f-sg": "sekī hai", "m-pl": "seke han", "f-pl": "sekīāṁ han" }
+    - word: "pa-10009"
+      forms: { "m-sg": "ਰੁੱਸਿਆ ਹੈ", "f-sg": "ਰੁੱਸੀ ਹੈ", "m-pl": "ਰੁੱਸੇ ਹਨ", "f-pl": "ਰੁੱਸੀਆਂ ਹਨ" }
+      readings: { "m-sg": "russiā hai", "f-sg": "russī hai", "m-pl": "russe han", "f-pl": "russīāṁ han" }
+    - word: "pa-4405"
+      forms: { "m-sg": "ਫਿਰਿਆ ਹੈ", "f-sg": "ਫਿਰੀ ਹੈ", "m-pl": "ਫਿਰੇ ਹਨ", "f-pl": "ਫਿਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "phiriā hai", "f-sg": "phirī hai", "m-pl": "phire han", "f-pl": "phirīāṁ han" }
+    - word: "pa-9000"
+      forms: { "m-sg": "ਮੁੜਿਆ ਹੈ", "f-sg": "ਮੁੜੀ ਹੈ", "m-pl": "ਮੁੜੇ ਹਨ", "f-pl": "ਮੁੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "muṛiā hai", "f-sg": "muṛī hai", "m-pl": "muṛe han", "f-pl": "muṛīāṁ han" }
+    - word: "pa-9001"
+      forms: { "m-sg": "ਤੁਰਿਆ ਹੈ", "f-sg": "ਤੁਰੀ ਹੈ", "m-pl": "ਤੁਰੇ ਹਨ", "f-pl": "ਤੁਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "turiā hai", "f-sg": "turī hai", "m-pl": "ture han", "f-pl": "turīāṁ han" }
+    - word: "pa-1174"
+      forms: { "m-sg": "ਖੇਡਿਆ ਹੈ", "f-sg": "ਖੇਡੀ ਹੈ", "m-pl": "ਖੇਡੇ ਹਨ", "f-pl": "ਖੇਡੀਆਂ ਹਨ" }
+      readings: { "m-sg": "kheḍiā hai", "f-sg": "kheḍī hai", "m-pl": "kheḍe han", "f-pl": "kheḍīāṁ han" }
+    - word: "pa-1175"
+      forms: { "m-sg": "ਪਕਾਇਆ ਹੈ", "f-sg": "ਪਕਾਈ ਹੈ", "m-pl": "ਪਕਾਏ ਹਨ", "f-pl": "ਪਕਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "pakāiā hai", "f-sg": "pakāī hai", "m-pl": "pakāe han", "f-pl": "pakāīāṁ han" }
+    - word: "pa-1176"
+      forms: { "m-sg": "ਧੋਤਾ ਹੈ", "f-sg": "ਧੋਤੀ ਹੈ", "m-pl": "ਧੋਤੇ ਹਨ", "f-pl": "ਧੋਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dhotā hai", "f-sg": "dhotī hai", "m-pl": "dhote han", "f-pl": "dhotīāṁ han" }
+    - word: "pa-1177"
+      forms: { "m-sg": "ਪਹਿਨਿਆ ਹੈ", "f-sg": "ਪਹਿਨੀ ਹੈ", "m-pl": "ਪਹਿਨੇ ਹਨ", "f-pl": "ਪਹਿਨੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pahiniā hai", "f-sg": "pahinī hai", "m-pl": "pahine han", "f-pl": "pahinīāṁ han" }
+    - word: "pa-1178"
+      forms: { "m-sg": "ਖ਼ਰੀਦਿਆ ਹੈ", "f-sg": "ਖ਼ਰੀਦੀ ਹੈ", "m-pl": "ਖ਼ਰੀਦੇ ਹਨ", "f-pl": "ਖ਼ਰੀਦੀਆਂ ਹਨ" }
+      readings: { "m-sg": "k͟harīdiā hai", "f-sg": "k͟harīdī hai", "m-pl": "k͟harīde han", "f-pl": "k͟harīdīāṁ han" }
+    - word: "pa-1179"
+      forms: { "m-sg": "ਵੇਚਿਆ ਹੈ", "f-sg": "ਵੇਚੀ ਹੈ", "m-pl": "ਵੇਚੇ ਹਨ", "f-pl": "ਵੇਚੀਆਂ ਹਨ" }
+      readings: { "m-sg": "veciā hai", "f-sg": "vecī hai", "m-pl": "vece han", "f-pl": "vecīāṁ han" }
+    - word: "pa-1180"
+      forms: { "m-sg": "ਫੜਿਆ ਹੈ", "f-sg": "ਫੜੀ ਹੈ", "m-pl": "ਫੜੇ ਹਨ", "f-pl": "ਫੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "phaṛiā hai", "f-sg": "phaṛī hai", "m-pl": "phaṛe han", "f-pl": "phaṛīāṁ han" }
+    - word: "pa-1182"
+      forms: { "m-sg": "ਡਿੱਗਿਆ ਹੈ", "f-sg": "ਡਿੱਗੀ ਹੈ", "m-pl": "ਡਿੱਗੇ ਹਨ", "f-pl": "ਡਿੱਗੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ḍiggiā hai", "f-sg": "ḍiggī hai", "m-pl": "ḍigge han", "f-pl": "ḍiggīāṁ han" }
+    - word: "pa-1183"
+      forms: { "m-sg": "ਚੁੱਕਿਆ ਹੈ", "f-sg": "ਚੁੱਕੀ ਹੈ", "m-pl": "ਚੁੱਕੇ ਹਨ", "f-pl": "ਚੁੱਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "cukkiā hai", "f-sg": "cukkī hai", "m-pl": "cukke han", "f-pl": "cukkīāṁ han" }
+    - word: "pa-1184"
+      forms: { "m-sg": "ਖਿੱਚਿਆ ਹੈ", "f-sg": "ਖਿੱਚੀ ਹੈ", "m-pl": "ਖਿੱਚੇ ਹਨ", "f-pl": "ਖਿੱਚੀਆਂ ਹਨ" }
+      readings: { "m-sg": "khicciā hai", "f-sg": "khiccī hai", "m-pl": "khicce han", "f-pl": "khiccīāṁ han" }
+    - word: "pa-1185"
+      forms: { "m-sg": "ਧੱਕਿਆ ਹੈ", "f-sg": "ਧੱਕੀ ਹੈ", "m-pl": "ਧੱਕੇ ਹਨ", "f-pl": "ਧੱਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dhakkiā hai", "f-sg": "dhakkī hai", "m-pl": "dhakke han", "f-pl": "dhakkīāṁ han" }
+    - word: "pa-1186"
+      forms: { "m-sg": "ਕੱਟਿਆ ਹੈ", "f-sg": "ਕੱਟੀ ਹੈ", "m-pl": "ਕੱਟੇ ਹਨ", "f-pl": "ਕੱਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "kaṭṭiā hai", "f-sg": "kaṭṭī hai", "m-pl": "kaṭṭe han", "f-pl": "kaṭṭīāṁ han" }
+    - word: "pa-1187"
+      forms: { "m-sg": "ਤੋੜਿਆ ਹੈ", "f-sg": "ਤੋੜੀ ਹੈ", "m-pl": "ਤੋੜੇ ਹਨ", "f-pl": "ਤੋੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "toṛiā hai", "f-sg": "toṛī hai", "m-pl": "toṛe han", "f-pl": "toṛīāṁ han" }
+    - word: "pa-1188"
+      forms: { "m-sg": "ਬਣਾਇਆ ਹੈ", "f-sg": "ਬਣਾਈ ਹੈ", "m-pl": "ਬਣਾਏ ਹਨ", "f-pl": "ਬਣਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "baṇāiā hai", "f-sg": "baṇāī hai", "m-pl": "baṇāe han", "f-pl": "baṇāīāṁ han" }
+    - word: "pa-1189"
+      forms: { "m-sg": "ਲੱਭਿਆ ਹੈ", "f-sg": "ਲੱਭੀ ਹੈ", "m-pl": "ਲੱਭੇ ਹਨ", "f-pl": "ਲੱਭੀਆਂ ਹਨ" }
+      readings: { "m-sg": "labbhiā hai", "f-sg": "labbhī hai", "m-pl": "labbhe han", "f-pl": "labbhīāṁ han" }
+    - word: "pa-1190"
+      forms: { "m-sg": "ਗੁਆਇਆ ਹੈ", "f-sg": "ਗੁਆਈ ਹੈ", "m-pl": "ਗੁਆਏ ਹਨ", "f-pl": "ਗੁਆਈਆਂ ਹਨ" }
+      readings: { "m-sg": "guāiā hai", "f-sg": "guāī hai", "m-pl": "guāe han", "f-pl": "guāīāṁ han" }
+    - word: "pa-1191"
+      forms: { "m-sg": "ਉਡੀਕਿਆ ਹੈ", "f-sg": "ਉਡੀਕੀ ਹੈ", "m-pl": "ਉਡੀਕੇ ਹਨ", "f-pl": "ਉਡੀਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "uḍīkiā hai", "f-sg": "uḍīkī hai", "m-pl": "uḍīke han", "f-pl": "uḍīkīāṁ han" }
+    - word: "pa-1192"
+      forms: { "m-sg": "ਰੁਕਿਆ ਹੈ", "f-sg": "ਰੁਕੀ ਹੈ", "m-pl": "ਰੁਕੇ ਹਨ", "f-pl": "ਰੁਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "rukiā hai", "f-sg": "rukī hai", "m-pl": "ruke han", "f-pl": "rukīāṁ han" }
+    - word: "pa-1193"
+      forms: { "m-sg": "ਪਹੁੰਚਿਆ ਹੈ", "f-sg": "ਪਹੁੰਚੀ ਹੈ", "m-pl": "ਪਹੁੰਚੇ ਹਨ", "f-pl": "ਪਹੁੰਚੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pahuñciā hai", "f-sg": "pahuñcī hai", "m-pl": "pahuñce han", "f-pl": "pahuñcīāṁ han" }
+    - word: "pa-1194"
+      forms: { "m-sg": "ਵਰਤਿਆ ਹੈ", "f-sg": "ਵਰਤੀ ਹੈ", "m-pl": "ਵਰਤੇ ਹਨ", "f-pl": "ਵਰਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vartiā hai", "f-sg": "vartī hai", "m-pl": "varte han", "f-pl": "vartīāṁ han" }
+    - word: "pa-1195"
+      forms: { "m-sg": "ਬੁਲਾਇਆ ਹੈ", "f-sg": "ਬੁਲਾਈ ਹੈ", "m-pl": "ਬੁਲਾਏ ਹਨ", "f-pl": "ਬੁਲਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "bulāiā hai", "f-sg": "bulāī hai", "m-pl": "bulāe han", "f-pl": "bulāīāṁ han" }
+    - word: "pa-1196"
+      forms: { "m-sg": "ਜਿੱਤਿਆ ਹੈ", "f-sg": "ਜਿੱਤੀ ਹੈ", "m-pl": "ਜਿੱਤੇ ਹਨ", "f-pl": "ਜਿੱਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "jittiā hai", "f-sg": "jittī hai", "m-pl": "jitte han", "f-pl": "jittīāṁ han" }
+    - word: "pa-1197"
+      forms: { "m-sg": "ਹਾਰਿਆ ਹੈ", "f-sg": "ਹਾਰੀ ਹੈ", "m-pl": "ਹਾਰੇ ਹਨ", "f-pl": "ਹਾਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "hāriā hai", "f-sg": "hārī hai", "m-pl": "hāre han", "f-pl": "hārīāṁ han" }
+    - word: "pa-1198"
+      forms: { "m-sg": "ਮੰਗਿਆ ਹੈ", "f-sg": "ਮੰਗੀ ਹੈ", "m-pl": "ਮੰਗੇ ਹਨ", "f-pl": "ਮੰਗੀਆਂ ਹਨ" }
+      readings: { "m-sg": "maṅgiā hai", "f-sg": "maṅgī hai", "m-pl": "maṅge han", "f-pl": "maṅgīāṁ han" }
+    - word: "pa-1199"
+      forms: { "m-sg": "ਖੜ੍ਹਿਆ ਹੈ", "f-sg": "ਖੜ੍ਹੀ ਹੈ", "m-pl": "ਖੜ੍ਹੇ ਹਨ", "f-pl": "ਖੜ੍ਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "khaṛhiā hai", "f-sg": "khaṛhī hai", "m-pl": "khaṛhe han", "f-pl": "khaṛhīāṁ han" }
+    - word: "pa-11241"
+      forms: { "m-sg": "ਨੱਠਿਆ ਹੈ", "f-sg": "ਨੱਠੀ ਹੈ", "m-pl": "ਨੱਠੇ ਹਨ", "f-pl": "ਨੱਠੀਆਂ ਹਨ" }
+      readings: { "m-sg": "naṭṭhiā hai", "f-sg": "naṭṭhī hai", "m-pl": "naṭṭhe han", "f-pl": "naṭṭhīāṁ han" }
+    - word: "pa-0054"
+      forms: { "m-sg": "ਭੱਜਿਆ ਹੈ", "f-sg": "ਭੱਜੀ ਹੈ", "m-pl": "ਭੱਜੇ ਹਨ", "f-pl": "ਭੱਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "bhajjiā hai", "f-sg": "bhajjī hai", "m-pl": "bhajje han", "f-pl": "bhajjīāṁ han" }
+    - word: "pa-0060"
+      forms: { "m-sg": "ਪੜ੍ਹਿਆ ਹੈ", "f-sg": "ਪੜ੍ਹੀ ਹੈ", "m-pl": "ਪੜ੍ਹੇ ਹਨ", "f-pl": "ਪੜ੍ਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "paṛhiā hai", "f-sg": "paṛhī hai", "m-pl": "paṛhe han", "f-pl": "paṛhīāṁ han" }
+    - word: "pa-10440"
+      forms: { "m-sg": "ਜਾਗਿਆ ਹੈ", "f-sg": "ਜਾਗੀ ਹੈ", "m-pl": "ਜਾਗੇ ਹਨ", "f-pl": "ਜਾਗੀਆਂ ਹਨ" }
+      readings: { "m-sg": "jāgiā hai", "f-sg": "jāgī hai", "m-pl": "jāge han", "f-pl": "jāgīāṁ han" }
+    - word: "pa-10441"
+      forms: { "m-sg": "ਠਾਕਿਆ ਹੈ", "f-sg": "ਠਾਕੀ ਹੈ", "m-pl": "ਠਾਕੇ ਹਨ", "f-pl": "ਠਾਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ṭhākiā hai", "f-sg": "ṭhākī hai", "m-pl": "ṭhāke han", "f-pl": "ṭhākīāṁ han" }
+    - word: "pa-10442"
+      forms: { "m-sg": "ਤੱਕਿਆ ਹੈ", "f-sg": "ਤੱਕੀ ਹੈ", "m-pl": "ਤੱਕੇ ਹਨ", "f-pl": "ਤੱਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "takkiā hai", "f-sg": "takkī hai", "m-pl": "takke han", "f-pl": "takkīāṁ han" }
+    - word: "pa-10444"
+      forms: { "m-sg": "ਉਡਿਆ ਹੈ", "f-sg": "ਉਡੀ ਹੈ", "m-pl": "ਉਡੇ ਹਨ", "f-pl": "ਉਡੀਆਂ ਹਨ" }
+      readings: { "m-sg": "uḍiā hai", "f-sg": "uḍī hai", "m-pl": "uḍe han", "f-pl": "uḍīāṁ han" }
+    - word: "pa-10445"
+      forms: { "m-sg": "ਸੁਣਾਇਆ ਹੈ", "f-sg": "ਸੁਣਾਈ ਹੈ", "m-pl": "ਸੁਣਾਏ ਹਨ", "f-pl": "ਸੁਣਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "suṇāiā hai", "f-sg": "suṇāī hai", "m-pl": "suṇāe han", "f-pl": "suṇāīāṁ han" }
+    - word: "pa-10446"
+      forms: { "m-sg": "ਲੋਚਿਆ ਹੈ", "f-sg": "ਲੋਚੀ ਹੈ", "m-pl": "ਲੋਚੇ ਹਨ", "f-pl": "ਲੋਚੀਆਂ ਹਨ" }
+      readings: { "m-sg": "lociā hai", "f-sg": "locī hai", "m-pl": "loce han", "f-pl": "locīāṁ han" }
+    - word: "pa-10447"
+      forms: { "m-sg": "ਪਾਇਆ ਹੈ", "f-sg": "ਪਾਈ ਹੈ", "m-pl": "ਪਾਏ ਹਨ", "f-pl": "ਪਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "pāiā hai", "f-sg": "pāī hai", "m-pl": "pāe han", "f-pl": "pāīāṁ han" }
+    - word: "pa-10449"
+      forms: { "m-sg": "ਮੰਨਿਆ ਹੈ", "f-sg": "ਮੰਨੀ ਹੈ", "m-pl": "ਮੰਨੇ ਹਨ", "f-pl": "ਮੰਨੀਆਂ ਹਨ" }
+      readings: { "m-sg": "manniā hai", "f-sg": "mannī hai", "m-pl": "manne han", "f-pl": "mannīāṁ han" }
+    - word: "pa-10450"
+      forms: { "m-sg": "ਬਚਾਇਆ ਹੈ", "f-sg": "ਬਚਾਈ ਹੈ", "m-pl": "ਬਚਾਏ ਹਨ", "f-pl": "ਬਚਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "bacāiā hai", "f-sg": "bacāī hai", "m-pl": "bacāe han", "f-pl": "bacāīāṁ han" }
+    - word: "pa-10451"
+      forms: { "m-sg": "ਬੀਤਿਆ ਹੈ", "f-sg": "ਬੀਤੀ ਹੈ", "m-pl": "ਬੀਤੇ ਹਨ", "f-pl": "ਬੀਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "bītiā hai", "f-sg": "bītī hai", "m-pl": "bīte han", "f-pl": "bītīāṁ han" }
+    - word: "pa-10452"
+      forms: { "m-sg": "ਛੱਡਿਆ ਹੈ", "f-sg": "ਛੱਡੀ ਹੈ", "m-pl": "ਛੱਡੇ ਹਨ", "f-pl": "ਛੱਡੀਆਂ ਹਨ" }
+      readings: { "m-sg": "chaḍḍiā hai", "f-sg": "chaḍḍī hai", "m-pl": "chaḍḍe han", "f-pl": "chaḍḍīāṁ han" }
+    - word: "pa-10455"
+      forms: { "m-sg": "ਪੁਆਇਆ ਹੈ", "f-sg": "ਪੁਆਈ ਹੈ", "m-pl": "ਪੁਆਏ ਹਨ", "f-pl": "ਪੁਆਈਆਂ ਹਨ" }
+      readings: { "m-sg": "puāiā hai", "f-sg": "puāī hai", "m-pl": "puāe han", "f-pl": "puāīāṁ han" }
+    - word: "pa-10456"
+      forms: { "m-sg": "ਘੱਲਿਆ ਹੈ", "f-sg": "ਘੱਲੀ ਹੈ", "m-pl": "ਘੱਲੇ ਹਨ", "f-pl": "ਘੱਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ghalliā hai", "f-sg": "ghallī hai", "m-pl": "ghalle han", "f-pl": "ghallīāṁ han" }
+    - word: "pa-10457"
+      forms: { "m-sg": "ਦੁਖਿਆ ਹੈ", "f-sg": "ਦੁਖੀ ਹੈ", "m-pl": "ਦੁਖੇ ਹਨ", "f-pl": "ਦੁਖੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dukhiā hai", "f-sg": "dukhī hai", "m-pl": "dukhe han", "f-pl": "dukhīāṁ han" }
+    - word: "pa-10458"
+      forms: { "m-sg": "ਵਧਿਆ ਹੈ", "f-sg": "ਵਧੀ ਹੈ", "m-pl": "ਵਧੇ ਹਨ", "f-pl": "ਵਧੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vadhiā hai", "f-sg": "vadhī hai", "m-pl": "vadhe han", "f-pl": "vadhīāṁ han" }
+    - word: "pa-10459"
+      forms: { "m-sg": "ਪਿਆ ਹੈ", "f-sg": "ਪਈ ਹੈ", "m-pl": "ਪਏ ਹਨ", "f-pl": "ਪਈਆਂ ਹਨ" }
+      readings: { "m-sg": "piā hai", "f-sg": "paī hai", "m-pl": "pae han", "f-pl": "paīāṁ han" }
+    - word: "pa-10460"
+      forms: { "m-sg": "ਛੂਹਿਆ ਹੈ", "f-sg": "ਛੂਹੀ ਹੈ", "m-pl": "ਛੂਹੇ ਹਨ", "f-pl": "ਛੂਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "chūhiā hai", "f-sg": "chūhī hai", "m-pl": "chūhe han", "f-pl": "chūhīāṁ han" }
+    - word: "pa-10461"
+      forms: { "m-sg": "ਜਰਿਆ ਹੈ", "f-sg": "ਜਰੀ ਹੈ", "m-pl": "ਜਰੇ ਹਨ", "f-pl": "ਜਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "jariā hai", "f-sg": "jarī hai", "m-pl": "jare han", "f-pl": "jarīāṁ han" }
+    - word: "pa-10462"
+      forms: { "m-sg": "ਪਰਤਿਆ ਹੈ", "f-sg": "ਪਰਤੀ ਹੈ", "m-pl": "ਪਰਤੇ ਹਨ", "f-pl": "ਪਰਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "partiā hai", "f-sg": "partī hai", "m-pl": "parte han", "f-pl": "partīāṁ han" }
+    - word: "pa-10463"
+      forms: { "m-sg": "ਸਿੰਜਿਆ ਹੈ", "f-sg": "ਸਿੰਜੀ ਹੈ", "m-pl": "ਸਿੰਜੇ ਹਨ", "f-pl": "ਸਿੰਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "siñjiā hai", "f-sg": "siñjī hai", "m-pl": "siñje han", "f-pl": "siñjīāṁ han" }
+    - word: "pa-10465"
+      forms: { "m-sg": "ਕਰਾਇਆ ਹੈ", "f-sg": "ਕਰਾਈ ਹੈ", "m-pl": "ਕਰਾਏ ਹਨ", "f-pl": "ਕਰਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "karāiā hai", "f-sg": "karāī hai", "m-pl": "karāe han", "f-pl": "karāīāṁ han" }
+    - word: "pa-10466"
+      forms: { "m-sg": "ਵੱਢਿਆ ਹੈ", "f-sg": "ਵੱਢੀ ਹੈ", "m-pl": "ਵੱਢੇ ਹਨ", "f-pl": "ਵੱਢੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vaḍḍhiā hai", "f-sg": "vaḍḍhī hai", "m-pl": "vaḍḍhe han", "f-pl": "vaḍḍhīāṁ han" }
+    - word: "pa-10467"
+      forms: { "m-sg": "ਚੂਸਿਆ ਹੈ", "f-sg": "ਚੂਸੀ ਹੈ", "m-pl": "ਚੂਸੇ ਹਨ", "f-pl": "ਚੂਸੀਆਂ ਹਨ" }
+      readings: { "m-sg": "cūsiā hai", "f-sg": "cūsī hai", "m-pl": "cūse han", "f-pl": "cūsīāṁ han" }
+    - word: "pa-10468"
+      forms: { "m-sg": "ਥੁੱਕਿਆ ਹੈ", "f-sg": "ਥੁੱਕੀ ਹੈ", "m-pl": "ਥੁੱਕੇ ਹਨ", "f-pl": "ਥੁੱਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "thukkiā hai", "f-sg": "thukkī hai", "m-pl": "thukke han", "f-pl": "thukkīāṁ han" }
+    - word: "pa-10470"
+      forms: { "m-sg": "ਮਾਰਿਆ ਹੈ", "f-sg": "ਮਾਰੀ ਹੈ", "m-pl": "ਮਾਰੇ ਹਨ", "f-pl": "ਮਾਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "māriā hai", "f-sg": "mārī hai", "m-pl": "māre han", "f-pl": "mārīāṁ han" }
+    - word: "pa-10471"
+      forms: { "m-sg": "ਲੜਿਆ ਹੈ", "f-sg": "ਲੜੀ ਹੈ", "m-pl": "ਲੜੇ ਹਨ", "f-pl": "ਲੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "laṛiā hai", "f-sg": "laṛī hai", "m-pl": "laṛe han", "f-pl": "laṛīāṁ han" }
+    - word: "pa-10472"
+      forms: { "m-sg": "ਸੁੰਘਿਆ ਹੈ", "f-sg": "ਸੁੰਘੀ ਹੈ", "m-pl": "ਸੁੰਘੇ ਹਨ", "f-pl": "ਸੁੰਘੀਆਂ ਹਨ" }
+      readings: { "m-sg": "suṅghiā hai", "f-sg": "suṅghī hai", "m-pl": "suṅghe han", "f-pl": "suṅghīāṁ han" }
+    - word: "pa-10473"
+      forms: { "m-sg": "ਡਰਿਆ ਹੈ", "f-sg": "ਡਰੀ ਹੈ", "m-pl": "ਡਰੇ ਹਨ", "f-pl": "ਡਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ḍariā hai", "f-sg": "ḍarī hai", "m-pl": "ḍare han", "f-pl": "ḍarīāṁ han" }
+    - word: "pa-10474"
+      forms: { "m-sg": "ਫੂਕਿਆ ਹੈ", "f-sg": "ਫੂਕੀ ਹੈ", "m-pl": "ਫੂਕੇ ਹਨ", "f-pl": "ਫੂਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "phūkiā hai", "f-sg": "phūkī hai", "m-pl": "phūke han", "f-pl": "phūkīāṁ han" }
+    - word: "pa-10475"
+      forms: { "m-sg": "ਗਿਣਿਆ ਹੈ", "f-sg": "ਗਿਣੀ ਹੈ", "m-pl": "ਗਿਣੇ ਹਨ", "f-pl": "ਗਿਣੀਆਂ ਹਨ" }
+      readings: { "m-sg": "giṇiā hai", "f-sg": "giṇī hai", "m-pl": "giṇe han", "f-pl": "giṇīāṁ han" }
+    - word: "pa-10476"
+      forms: { "m-sg": "ਤਾਰਿਆ ਹੈ", "f-sg": "ਤਾਰੀ ਹੈ", "m-pl": "ਤਾਰੇ ਹਨ", "f-pl": "ਤਾਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "tāriā hai", "f-sg": "tārī hai", "m-pl": "tāre han", "f-pl": "tārīāṁ han" }
+    - word: "pa-10477"
+      forms: { "m-sg": "ਵਗਿਆ ਹੈ", "f-sg": "ਵਗੀ ਹੈ", "m-pl": "ਵਗੇ ਹਨ", "f-pl": "ਵਗੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vagiā hai", "f-sg": "vagī hai", "m-pl": "vage han", "f-pl": "vagīāṁ han" }
+    - word: "pa-10485"
+      forms: { "m-sg": "ਸਾੜਿਆ ਹੈ", "f-sg": "ਸਾੜੀ ਹੈ", "m-pl": "ਸਾੜੇ ਹਨ", "f-pl": "ਸਾੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sāṛiā hai", "f-sg": "sāṛī hai", "m-pl": "sāṛe han", "f-pl": "sāṛīāṁ han" }
+    - word: "pa-10486"
+      forms: { "m-sg": "ਮਲ਼ਿਆ ਹੈ", "f-sg": "ਮਲ਼ੀ ਹੈ", "m-pl": "ਮਲ਼ੇ ਹਨ", "f-pl": "ਮਲ਼ੀਆਂ ਹਨ" }
+      readings: { "m-sg": "maḷiā hai", "f-sg": "maḷī hai", "m-pl": "maḷe han", "f-pl": "maḷīāṁ han" }
+    - word: "pa-10489"
+      forms: { "m-sg": "ਕੁੱਟਿਆ ਹੈ", "f-sg": "ਕੁੱਟੀ ਹੈ", "m-pl": "ਕੁੱਟੇ ਹਨ", "f-pl": "ਕੁੱਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "kuṭṭiā hai", "f-sg": "kuṭṭī hai", "m-pl": "kuṭṭe han", "f-pl": "kuṭṭīāṁ han" }
+    - word: "pa-10490"
+      forms: { "m-sg": "ਚੱਟਿਆ ਹੈ", "f-sg": "ਚੱਟੀ ਹੈ", "m-pl": "ਚੱਟੇ ਹਨ", "f-pl": "ਚੱਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "caṭṭiā hai", "f-sg": "caṭṭī hai", "m-pl": "caṭṭe han", "f-pl": "caṭṭīāṁ han" }
+    - word: "pa-10492"
+      forms: { "m-sg": "ਵੜਿਆ ਹੈ", "f-sg": "ਵੜੀ ਹੈ", "m-pl": "ਵੜੇ ਹਨ", "f-pl": "ਵੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vaṛiā hai", "f-sg": "vaṛī hai", "m-pl": "vaṛe han", "f-pl": "vaṛīāṁ han" }
+    - word: "pa-10494"
+      forms: { "m-sg": "ਲੱਗਿਆ ਹੈ", "f-sg": "ਲੱਗੀ ਹੈ", "m-pl": "ਲੱਗੇ ਹਨ", "f-pl": "ਲੱਗੀਆਂ ਹਨ" }
+      readings: { "m-sg": "laggiā hai", "f-sg": "laggī hai", "m-pl": "lagge han", "f-pl": "laggīāṁ han" }
+    - word: "pa-10495"
+      forms: { "m-sg": "ਖੁਲ੍ਹਿਆ ਹੈ", "f-sg": "ਖੁਲ੍ਹੀ ਹੈ", "m-pl": "ਖੁਲ੍ਹੇ ਹਨ", "f-pl": "ਖੁਲ੍ਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "khulhiā hai", "f-sg": "khulhī hai", "m-pl": "khulhe han", "f-pl": "khulhīāṁ han" }
+    - word: "pa-10496"
+      forms: { "m-sg": "ਪੱਕਿਆ ਹੈ", "f-sg": "ਪੱਕੀ ਹੈ", "m-pl": "ਪੱਕੇ ਹਨ", "f-pl": "ਪੱਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pakkiā hai", "f-sg": "pakkī hai", "m-pl": "pakke han", "f-pl": "pakkīāṁ han" }
+    - word: "pa-10497"
+      forms: { "m-sg": "ਬਣਿਆ ਹੈ", "f-sg": "ਬਣੀ ਹੈ", "m-pl": "ਬਣੇ ਹਨ", "f-pl": "ਬਣੀਆਂ ਹਨ" }
+      readings: { "m-sg": "baṇiā hai", "f-sg": "baṇī hai", "m-pl": "baṇe han", "f-pl": "baṇīāṁ han" }
+    - word: "pa-10498"
+      forms: { "m-sg": "ਲੋੜਿਆ ਹੈ", "f-sg": "ਲੋੜੀ ਹੈ", "m-pl": "ਲੋੜੇ ਹਨ", "f-pl": "ਲੋੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "loṛiā hai", "f-sg": "loṛī hai", "m-pl": "loṛe han", "f-pl": "loṛīāṁ han" }
+    - word: "pa-10499"
+      forms: { "m-sg": "ਦਿੱਸਿਆ ਹੈ", "f-sg": "ਦਿੱਸੀ ਹੈ", "m-pl": "ਦਿੱਸੇ ਹਨ", "f-pl": "ਦਿੱਸੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dissiā hai", "f-sg": "dissī hai", "m-pl": "disse han", "f-pl": "dissīāṁ han" }
+    - word: "pa-11339"
+      forms: { "m-sg": "ਸੁਧਾਰਿਆ ਹੈ", "f-sg": "ਸੁਧਾਰੀ ਹੈ", "m-pl": "ਸੁਧਾਰੇ ਹਨ", "f-pl": "ਸੁਧਾਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sudhāriā hai", "f-sg": "sudhārī hai", "m-pl": "sudhāre han", "f-pl": "sudhārīāṁ han" }
+    - word: "pa-11340"
+      forms: { "m-sg": "ਸੁਧਰਿਆ ਹੈ", "f-sg": "ਸੁਧਰੀ ਹੈ", "m-pl": "ਸੁਧਰੇ ਹਨ", "f-pl": "ਸੁਧਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sudhriā hai", "f-sg": "sudhrī hai", "m-pl": "sudhre han", "f-pl": "sudhrīāṁ han" }
+    - word: "pa-11341"
+      forms: { "m-sg": "ਵੱਜਿਆ ਹੈ", "f-sg": "ਵੱਜੀ ਹੈ", "m-pl": "ਵੱਜੇ ਹਨ", "f-pl": "ਵੱਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vajjiā hai", "f-sg": "vajjī hai", "m-pl": "vajje han", "f-pl": "vajjīāṁ han" }
+    - word: "pa-11342"
+      forms: { "m-sg": "ਵਜਾਇਆ ਹੈ", "f-sg": "ਵਜਾਈ ਹੈ", "m-pl": "ਵਜਾਏ ਹਨ", "f-pl": "ਵਜਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "vajāiā hai", "f-sg": "vajāī hai", "m-pl": "vajāe han", "f-pl": "vajāīāṁ han" }
+    - word: "pa-11343"
+      forms: { "m-sg": "ਵਢਾਇਆ ਹੈ", "f-sg": "ਵਢਾਈ ਹੈ", "m-pl": "ਵਢਾਏ ਹਨ", "f-pl": "ਵਢਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "vaḍhāiā hai", "f-sg": "vaḍhāī hai", "m-pl": "vaḍhāe han", "f-pl": "vaḍhāīāṁ han" }
+    - word: "pa-11344"
+      forms: { "m-sg": "ਵਾੜਿਆ ਹੈ", "f-sg": "ਵਾੜੀ ਹੈ", "m-pl": "ਵਾੜੇ ਹਨ", "f-pl": "ਵਾੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vāṛiā hai", "f-sg": "vāṛī hai", "m-pl": "vāṛe han", "f-pl": "vāṛīāṁ han" }
+    - word: "pa-11346"
+      forms: { "m-sg": "ਛਕਾਇਆ ਹੈ", "f-sg": "ਛਕਾਈ ਹੈ", "m-pl": "ਛਕਾਏ ਹਨ", "f-pl": "ਛਕਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "chakāiā hai", "f-sg": "chakāī hai", "m-pl": "chakāe han", "f-pl": "chakāīāṁ han" }
+    - word: "pa-11347"
+      forms: { "m-sg": "ਛਕਿਆ ਹੈ", "f-sg": "ਛਕੀ ਹੈ", "m-pl": "ਛਕੇ ਹਨ", "f-pl": "ਛਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "chakiā hai", "f-sg": "chakī hai", "m-pl": "chake han", "f-pl": "chakīāṁ han" }
+    - word: "pa-11349"
+      forms: { "m-sg": "ਝਾੜਿਆ ਹੈ", "f-sg": "ਝਾੜੀ ਹੈ", "m-pl": "ਝਾੜੇ ਹਨ", "f-pl": "ਝਾੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "jhāṛiā hai", "f-sg": "jhāṛī hai", "m-pl": "jhāṛe han", "f-pl": "jhāṛīāṁ han" }
+    - word: "pa-11350"
+      forms: { "m-sg": "ਸੁਆਰਿਆ ਹੈ", "f-sg": "ਸੁਆਰੀ ਹੈ", "m-pl": "ਸੁਆਰੇ ਹਨ", "f-pl": "ਸੁਆਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "suāriā hai", "f-sg": "suārī hai", "m-pl": "suāre han", "f-pl": "suārīāṁ han" }
+    - word: "pa-11351"
+      forms: { "m-sg": "ਸਿਕਿਆ ਹੈ", "f-sg": "ਸਿਕੀ ਹੈ", "m-pl": "ਸਿਕੇ ਹਨ", "f-pl": "ਸਿਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sikiā hai", "f-sg": "sikī hai", "m-pl": "sike han", "f-pl": "sikīāṁ han" }
+    - word: "pa-11352"
+      forms: { "m-sg": "ਮਾਂਜਿਆ ਹੈ", "f-sg": "ਮਾਂਜੀ ਹੈ", "m-pl": "ਮਾਂਜੇ ਹਨ", "f-pl": "ਮਾਂਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "māṁjiā hai", "f-sg": "māṁjī hai", "m-pl": "māṁje han", "f-pl": "māṁjīāṁ han" }
+    - word: "pa-11354"
+      forms: { "m-sg": "ਅੱਡਿਆ ਹੈ", "f-sg": "ਅੱਡੀ ਹੈ", "m-pl": "ਅੱਡੇ ਹਨ", "f-pl": "ਅੱਡੀਆਂ ਹਨ" }
+      readings: { "m-sg": "aḍḍiā hai", "f-sg": "aḍḍī hai", "m-pl": "aḍḍe han", "f-pl": "aḍḍīāṁ han" }
+    - word: "pa-11355"
+      forms: { "m-sg": "ਚਗਲ਼ਿਆ ਹੈ", "f-sg": "ਚਗਲ਼ੀ ਹੈ", "m-pl": "ਚਗਲ਼ੇ ਹਨ", "f-pl": "ਚਗਲ਼ੀਆਂ ਹਨ" }
+      readings: { "m-sg": "cagḷiā hai", "f-sg": "cagḷī hai", "m-pl": "cagḷe han", "f-pl": "cagḷīāṁ han" }
+    - word: "pa-11357"
+      forms: { "m-sg": "ਖਿਡਾਇਆ ਹੈ", "f-sg": "ਖਿਡਾਈ ਹੈ", "m-pl": "ਖਿਡਾਏ ਹਨ", "f-pl": "ਖਿਡਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "khiḍāiā hai", "f-sg": "khiḍāī hai", "m-pl": "khiḍāe han", "f-pl": "khiḍāīāṁ han" }
+    - word: "pa-11358"
+      forms: { "m-sg": "ਘਲਵਾਇਆ ਹੈ", "f-sg": "ਘਲਵਾਈ ਹੈ", "m-pl": "ਘਲਵਾਏ ਹਨ", "f-pl": "ਘਲਵਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "ghalvāiā hai", "f-sg": "ghalvāī hai", "m-pl": "ghalvāe han", "f-pl": "ghalvāīāṁ han" }
+    - word: "pa-11359"
+      forms: { "m-sg": "ਖੋਤਿਆ ਹੈ", "f-sg": "ਖੋਤੀ ਹੈ", "m-pl": "ਖੋਤੇ ਹਨ", "f-pl": "ਖੋਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "khotiā hai", "f-sg": "khotī hai", "m-pl": "khote han", "f-pl": "khotīāṁ han" }
+    - word: "pa-11360"
+      forms: { "m-sg": "ਢੋਇਆ ਹੈ", "f-sg": "ਢੋਈ ਹੈ", "m-pl": "ਢੋਵੇ ਹਨ", "f-pl": "ਢੋਈਆਂ ਹਨ" }
+      readings: { "m-sg": "ḍhoiā hai", "f-sg": "ḍhoī hai", "m-pl": "ḍhove han", "f-pl": "ḍhoīāṁ han" }
+    - word: "pa-11361"
+      forms: { "m-sg": "ਹਿਲਾਇਆ ਹੈ", "f-sg": "ਹਿਲਾਈ ਹੈ", "m-pl": "ਹਿਲਾਏ ਹਨ", "f-pl": "ਹਿਲਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "hilāiā hai", "f-sg": "hilāī hai", "m-pl": "hilāe han", "f-pl": "hilāīāṁ han" }
+    - word: "pa-11362"
+      forms: { "m-sg": "ਹਿੱਲਿਆ ਹੈ", "f-sg": "ਹਿੱਲੀ ਹੈ", "m-pl": "ਹਿੱਲੇ ਹਨ", "f-pl": "ਹਿੱਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "hilliā hai", "f-sg": "hillī hai", "m-pl": "hille han", "f-pl": "hillīāṁ han" }
+    - word: "pa-11363"
+      forms: { "m-sg": "ਹਿਲ਼ਿਆ ਹੈ", "f-sg": "ਹਿਲ਼ੀ ਹੈ", "m-pl": "ਹਿਲ਼ੇ ਹਨ", "f-pl": "ਹਿਲ਼ੀਆਂ ਹਨ" }
+      readings: { "m-sg": "hiḷiā hai", "f-sg": "hiḷī hai", "m-pl": "hiḷe han", "f-pl": "hiḷīāṁ han" }
+    - word: "pa-11364"
+      forms: { "m-sg": "ਕੁੱਦਿਆ ਹੈ", "f-sg": "ਕੁੱਦੀ ਹੈ", "m-pl": "ਕੁੱਦੇ ਹਨ", "f-pl": "ਕੁੱਦੀਆਂ ਹਨ" }
+      readings: { "m-sg": "kuddiā hai", "f-sg": "kuddī hai", "m-pl": "kudde han", "f-pl": "kuddīāṁ han" }
+    - word: "pa-11365"
+      forms: { "m-sg": "ਨਿਭਾਇਆ ਹੈ", "f-sg": "ਨਿਭਾਈ ਹੈ", "m-pl": "ਨਿਭਾਏ ਹਨ", "f-pl": "ਨਿਭਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "nibhāiā hai", "f-sg": "nibhāī hai", "m-pl": "nibhāe han", "f-pl": "nibhāīāṁ han" }
+    - word: "pa-11366"
+      forms: { "m-sg": "ਡੁੱਬਿਆ ਹੈ", "f-sg": "ਡੁੱਬੀ ਹੈ", "m-pl": "ਡੁੱਬੇ ਹਨ", "f-pl": "ਡੁੱਬੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ḍubbiā hai", "f-sg": "ḍubbī hai", "m-pl": "ḍubbe han", "f-pl": "ḍubbīāṁ han" }
+    - word: "pa-11367"
+      forms: { "m-sg": "ਸਹਾਰਿਆ ਹੈ", "f-sg": "ਸਹਾਰੀ ਹੈ", "m-pl": "ਸਹਾਰੇ ਹਨ", "f-pl": "ਸਹਾਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sahāriā hai", "f-sg": "sahārī hai", "m-pl": "sahāre han", "f-pl": "sahārīāṁ han" }
+    - word: "pa-11368"
+      forms: { "m-sg": "ਬੁਲਵਾਇਆ ਹੈ", "f-sg": "ਬੁਲਵਾਈ ਹੈ", "m-pl": "ਬੁਲਵਾਏ ਹਨ", "f-pl": "ਬੁਲਵਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "bulvāiā hai", "f-sg": "bulvāī hai", "m-pl": "bulvāe han", "f-pl": "bulvāīāṁ han" }
+    - word: "pa-11369"
+      forms: { "m-sg": "ਤਰਿਆ ਹੈ", "f-sg": "ਤਰੀ ਹੈ", "m-pl": "ਤਰੇ ਹਨ", "f-pl": "ਤਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "tariā hai", "f-sg": "tarī hai", "m-pl": "tare han", "f-pl": "tarīāṁ han" }
+    - word: "pa-11370"
+      forms: { "m-sg": "ਵੱਸਿਆ ਹੈ", "f-sg": "ਵੱਸੀ ਹੈ", "m-pl": "ਵੱਸੇ ਹਨ", "f-pl": "ਵੱਸੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vassiā hai", "f-sg": "vassī hai", "m-pl": "vasse han", "f-pl": "vassīāṁ han" }
+    - word: "pa-11371"
+      forms: { "m-sg": "ਭਰਿਆ ਹੈ", "f-sg": "ਭਰੀ ਹੈ", "m-pl": "ਭਰੇ ਹਨ", "f-pl": "ਭਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "bhariā hai", "f-sg": "bharī hai", "m-pl": "bhare han", "f-pl": "bharīāṁ han" }
+    - word: "pa-11372"
+      forms: { "m-sg": "ਝੁੱਲਿਆ ਹੈ", "f-sg": "ਝੁੱਲੀ ਹੈ", "m-pl": "ਝੁੱਲੇ ਹਨ", "f-pl": "ਝੁੱਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "jhulliā hai", "f-sg": "jhullī hai", "m-pl": "jhulle han", "f-pl": "jhullīāṁ han" }
+    - word: "pa-11373"
+      forms: { "m-sg": "ਦੱਬਿਆ ਹੈ", "f-sg": "ਦੱਬੀ ਹੈ", "m-pl": "ਦੱਬੇ ਹਨ", "f-pl": "ਦੱਬੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dabbiā hai", "f-sg": "dabbī hai", "m-pl": "dabbe han", "f-pl": "dabbīāṁ han" }
+    - word: "pa-11374"
+      forms: { "m-sg": "ਚੁੰਮਿਆ ਹੈ", "f-sg": "ਚੁੰਮੀ ਹੈ", "m-pl": "ਚੁੰਮੇ ਹਨ", "f-pl": "ਚੁੰਮੀਆਂ ਹਨ" }
+      readings: { "m-sg": "cummiā hai", "f-sg": "cummī hai", "m-pl": "cumme han", "f-pl": "cummīāṁ han" }
+    - word: "pa-11375"
+      forms: { "m-sg": "ਸੋਖਿਆ ਹੈ", "f-sg": "ਸੋਖੀ ਹੈ", "m-pl": "ਸੋਖੇ ਹਨ", "f-pl": "ਸੋਖੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sokhiā hai", "f-sg": "sokhī hai", "m-pl": "sokhe han", "f-pl": "sokhīāṁ han" }
+    - word: "pa-11376"
+      forms: { "m-sg": "ਗੰਢਿਆ ਹੈ", "f-sg": "ਗੰਢੀ ਹੈ", "m-pl": "ਗੰਢੇ ਹਨ", "f-pl": "ਗੰਢੀਆਂ ਹਨ" }
+      readings: { "m-sg": "gaṇḍhiā hai", "f-sg": "gaṇḍhī hai", "m-pl": "gaṇḍhe han", "f-pl": "gaṇḍhīāṁ han" }
+    - word: "pa-11377"
+      forms: { "m-sg": "ਫ਼ਰਮਾਇਆ ਹੈ", "f-sg": "ਫ਼ਰਮਾਈ ਹੈ", "m-pl": "ਫ਼ਰਮਾਏ ਹਨ", "f-pl": "ਫ਼ਰਮਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "farmāiā hai", "f-sg": "farmāī hai", "m-pl": "farmāe han", "f-pl": "farmāīāṁ han" }
+    - word: "pa-11378"
+      forms: { "m-sg": "ਭਾਲ਼ਿਆ ਹੈ", "f-sg": "ਭਾਲ਼ੀ ਹੈ", "m-pl": "ਭਾਲ਼ੇ ਹਨ", "f-pl": "ਭਾਲ਼ੀਆਂ ਹਨ" }
+      readings: { "m-sg": "bhāḷiā hai", "f-sg": "bhāḷī hai", "m-pl": "bhāḷe han", "f-pl": "bhāḷīāṁ han" }
+    - word: "pa-11379"
+      forms: { "m-sg": "ਬਲ਼ਿਆ ਹੈ", "f-sg": "ਬਲ਼ੀ ਹੈ", "m-pl": "ਬਲ਼ੇ ਹਨ", "f-pl": "ਬਲ਼ੀਆਂ ਹਨ" }
+      readings: { "m-sg": "baḷiā hai", "f-sg": "baḷī hai", "m-pl": "baḷe han", "f-pl": "baḷīāṁ han" }
+    - word: "pa-11380"
+      forms: { "m-sg": "ਪੁਣਿਆ ਹੈ", "f-sg": "ਪੁਣੀ ਹੈ", "m-pl": "ਪੁਣੇ ਹਨ", "f-pl": "ਪੁਣੀਆਂ ਹਨ" }
+      readings: { "m-sg": "puṇiā hai", "f-sg": "puṇī hai", "m-pl": "puṇe han", "f-pl": "puṇīāṁ han" }
+    - word: "pa-11381"
+      forms: { "m-sg": "ਖੱਟਿਆ ਹੈ", "f-sg": "ਖੱਟੀ ਹੈ", "m-pl": "ਖੱਟੇ ਹਨ", "f-pl": "ਖੱਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "khaṭṭiā hai", "f-sg": "khaṭṭī hai", "m-pl": "khaṭṭe han", "f-pl": "khaṭṭīāṁ han" }
+    - word: "pa-11382"
+      forms: { "m-sg": "ਪੱਘਰਿਆ ਹੈ", "f-sg": "ਪੱਘਰੀ ਹੈ", "m-pl": "ਪੱਘਰੇ ਹਨ", "f-pl": "ਪੱਘਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pagghariā hai", "f-sg": "paggharī hai", "m-pl": "pagghare han", "f-pl": "paggharīāṁ han" }
+    - word: "pa-11383"
+      forms: { "m-sg": "ਤਪਿਆ ਹੈ", "f-sg": "ਤਪੀ ਹੈ", "m-pl": "ਤਪੇ ਹਨ", "f-pl": "ਤਪੀਆਂ ਹਨ" }
+      readings: { "m-sg": "tapiā hai", "f-sg": "tapī hai", "m-pl": "tape han", "f-pl": "tapīāṁ han" }
+    - word: "pa-11384"
+      forms: { "m-sg": "ਝੂਟਿਆ ਹੈ", "f-sg": "ਝੂਟੀ ਹੈ", "m-pl": "ਝੂਟੇ ਹਨ", "f-pl": "ਝੂਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "jhūṭiā hai", "f-sg": "jhūṭī hai", "m-pl": "jhūṭe han", "f-pl": "jhūṭīāṁ han" }
+    - word: "pa-11385"
+      forms: { "m-sg": "ਸਿੱਕਿਆ ਹੈ", "f-sg": "ਸਿੱਕੀ ਹੈ", "m-pl": "ਸਿੱਕੇ ਹਨ", "f-pl": "ਸਿੱਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sikkiā hai", "f-sg": "sikkī hai", "m-pl": "sikke han", "f-pl": "sikkīāṁ han" }
+    - word: "pa-11386"
+      forms: { "m-sg": "ਉਬਾਕਿਆ ਹੈ", "f-sg": "ਉਬਾਕੀ ਹੈ", "m-pl": "ਉਬਾਕੇ ਹਨ", "f-pl": "ਉਬਾਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ubākiā hai", "f-sg": "ubākī hai", "m-pl": "ubāke han", "f-pl": "ubākīāṁ han" }
+    - word: "pa-11387"
+      forms: { "m-sg": "ਪਰਖਿਆ ਹੈ", "f-sg": "ਪਰਖੀ ਹੈ", "m-pl": "ਪਰਖੇ ਹਨ", "f-pl": "ਪਰਖੀਆਂ ਹਨ" }
+      readings: { "m-sg": "parkhiā hai", "f-sg": "parkhī hai", "m-pl": "parkhe han", "f-pl": "parkhīāṁ han" }
+    - word: "pa-11388"
+      forms: { "m-sg": "ਫੁਲਾਇਆ ਹੈ", "f-sg": "ਫੁਲਾਈ ਹੈ", "m-pl": "ਫੁਲਾਏ ਹਨ", "f-pl": "ਫੁਲਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "phulāiā hai", "f-sg": "phulāī hai", "m-pl": "phulāe han", "f-pl": "phulāīāṁ han" }
+    - word: "pa-11389"
+      forms: { "m-sg": "ਤਭਕਿਆ ਹੈ", "f-sg": "ਤਭਕੀ ਹੈ", "m-pl": "ਤਭਕੇ ਹਨ", "f-pl": "ਤਭਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "tabhkiā hai", "f-sg": "tabhkī hai", "m-pl": "tabhke han", "f-pl": "tabhkīāṁ han" }
+    - word: "pa-11390"
+      forms: { "m-sg": "ਚੌਂਕਿਆ ਹੈ", "f-sg": "ਚੌਂਕੀ ਹੈ", "m-pl": "ਚੌਂਕੇ ਹਨ", "f-pl": "ਚੌਂਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "cauṁkiā hai", "f-sg": "cauṁkī hai", "m-pl": "cauṁke han", "f-pl": "cauṁkīāṁ han" }
+    - word: "pa-11391"
+      forms: { "m-sg": "ਚਮਕਿਆ ਹੈ", "f-sg": "ਚਮਕੀ ਹੈ", "m-pl": "ਚਮਕੇ ਹਨ", "f-pl": "ਚਮਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "camkiā hai", "f-sg": "camkī hai", "m-pl": "camke han", "f-pl": "camkīāṁ han" }
+    - word: "pa-11392"
+      forms: { "m-sg": "ਥਰਕਿਆ ਹੈ", "f-sg": "ਥਰਕੀ ਹੈ", "m-pl": "ਥਰਕੇ ਹਨ", "f-pl": "ਥਰਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "tharkiā hai", "f-sg": "tharkī hai", "m-pl": "tharke han", "f-pl": "tharkīāṁ han" }
+    - word: "pa-11393"
+      forms: { "m-sg": "ਉੱਗਲ਼ਿਆ ਹੈ", "f-sg": "ਉੱਗਲ਼ੀ ਹੈ", "m-pl": "ਉੱਗਲ਼ੇ ਹਨ", "f-pl": "ਉੱਗਲ਼ੀਆਂ ਹਨ" }
+      readings: { "m-sg": "uggaḷiā hai", "f-sg": "uggaḷī hai", "m-pl": "uggaḷe han", "f-pl": "uggaḷīāṁ han" }
+    - word: "pa-11394"
+      forms: { "m-sg": "ਪਹਿਨਾਇਆ ਹੈ", "f-sg": "ਪਹਿਨਾਈ ਹੈ", "m-pl": "ਪਹਿਨਾਏ ਹਨ", "f-pl": "ਪਹਿਨਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "pahināiā hai", "f-sg": "pahināī hai", "m-pl": "pahināe han", "f-pl": "pahināīāṁ han" }
+    - word: "pa-11395"
+      forms: { "m-sg": "ਗੋਡਿਆ ਹੈ", "f-sg": "ਗੋਡੀ ਹੈ", "m-pl": "ਗੋਡੇ ਹਨ", "f-pl": "ਗੋਡੀਆਂ ਹਨ" }
+      readings: { "m-sg": "goḍiā hai", "f-sg": "goḍī hai", "m-pl": "goḍe han", "f-pl": "goḍīāṁ han" }
+    - word: "pa-11396"
+      forms: { "m-sg": "ਰੱਜਿਆ ਹੈ", "f-sg": "ਰੱਜੀ ਹੈ", "m-pl": "ਰੱਜੇ ਹਨ", "f-pl": "ਰੱਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "rajjiā hai", "f-sg": "rajjī hai", "m-pl": "rajje han", "f-pl": "rajjīāṁ han" }
+    - word: "pa-11397"
+      forms: { "m-sg": "ਸੁੰਗੜਿਆ ਹੈ", "f-sg": "ਸੁੰਗੜੀ ਹੈ", "m-pl": "ਸੁੰਗੜੇ ਹਨ", "f-pl": "ਸੁੰਗੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "suṅgṛiā hai", "f-sg": "suṅgṛī hai", "m-pl": "suṅgṛe han", "f-pl": "suṅgṛīāṁ han" }
+    - word: "pa-11398"
+      forms: { "m-sg": "ਛੁਪਿਆ ਹੈ", "f-sg": "ਛੁਪੀ ਹੈ", "m-pl": "ਛੁਪੇ ਹਨ", "f-pl": "ਛੁਪੀਆਂ ਹਨ" }
+      readings: { "m-sg": "chupiā hai", "f-sg": "chupī hai", "m-pl": "chupe han", "f-pl": "chupīāṁ han" }
+    - word: "pa-11399"
+      forms: { "m-sg": "ਲੁੱਟਿਆ ਹੈ", "f-sg": "ਲੁੱਟੀ ਹੈ", "m-pl": "ਲੁੱਟੇ ਹਨ", "f-pl": "ਲੁੱਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "luṭṭiā hai", "f-sg": "luṭṭī hai", "m-pl": "luṭṭe han", "f-pl": "luṭṭīāṁ han" }
+    - word: "pa-11400"
+      forms: { "m-sg": "ਲੁਟਾਇਆ ਹੈ", "f-sg": "ਲੁਟਾਈ ਹੈ", "m-pl": "ਲੁਟਾਏ ਹਨ", "f-pl": "ਲੁਟਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "luṭāiā hai", "f-sg": "luṭāī hai", "m-pl": "luṭāe han", "f-pl": "luṭāīāṁ han" }
+    - word: "pa-11401"
+      forms: { "m-sg": "ਪਛਾਣਿਆ ਹੈ", "f-sg": "ਪਛਾਣੀ ਹੈ", "m-pl": "ਪਛਾਣੇ ਹਨ", "f-pl": "ਪਛਾਣੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pachāṇiā hai", "f-sg": "pachāṇī hai", "m-pl": "pachāṇe han", "f-pl": "pachāṇīāṁ han" }
+    - word: "pa-11402"
+      forms: { "m-sg": "ਰਾਹਿਆ ਹੈ", "f-sg": "ਰਾਹੀ ਹੈ", "m-pl": "ਰਾਹੇ ਹਨ", "f-pl": "ਰਾਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "rāhiā hai", "f-sg": "rāhī hai", "m-pl": "rāhe han", "f-pl": "rāhīāṁ han" }
+    - word: "pa-11403"
+      forms: { "m-sg": "ਜੂਝਿਆ ਹੈ", "f-sg": "ਜੂਝੀ ਹੈ", "m-pl": "ਜੂਝੇ ਹਨ", "f-pl": "ਜੂਝੀਆਂ ਹਨ" }
+      readings: { "m-sg": "jūjhiā hai", "f-sg": "jūjhī hai", "m-pl": "jūjhe han", "f-pl": "jūjhīāṁ han" }
+    - word: "pa-11404"
+      forms: { "m-sg": "ਨੱਥਿਆ ਹੈ", "f-sg": "ਨੱਥੀ ਹੈ", "m-pl": "ਨੱਥੇ ਹਨ", "f-pl": "ਨੱਥੀਆਂ ਹਨ" }
+      readings: { "m-sg": "natthiā hai", "f-sg": "natthī hai", "m-pl": "natthe han", "f-pl": "natthīāṁ han" }
+    - word: "pa-11405"
+      forms: { "m-sg": "ਉਮਡਿਆ ਹੈ", "f-sg": "ਉਮਡੀ ਹੈ", "m-pl": "ਉਮਡੇ ਹਨ", "f-pl": "ਉਮਡੀਆਂ ਹਨ" }
+      readings: { "m-sg": "umaḍiā hai", "f-sg": "umaḍī hai", "m-pl": "umaḍe han", "f-pl": "umaḍīāṁ han" }
+    - word: "pa-11406"
+      forms: { "m-sg": "ਛਾਪਿਆ ਹੈ", "f-sg": "ਛਾਪੀ ਹੈ", "m-pl": "ਛਾਪੇ ਹਨ", "f-pl": "ਛਾਪੀਆਂ ਹਨ" }
+      readings: { "m-sg": "chāpiā hai", "f-sg": "chāpī hai", "m-pl": "chāpe han", "f-pl": "chāpīāṁ han" }
+    - word: "pa-11407"
+      forms: { "m-sg": "ਛਿਪਿਆ ਹੈ", "f-sg": "ਛਿਪੀ ਹੈ", "m-pl": "ਛਿਪੇ ਹਨ", "f-pl": "ਛਿਪੀਆਂ ਹਨ" }
+      readings: { "m-sg": "chipiā hai", "f-sg": "chipī hai", "m-pl": "chipe han", "f-pl": "chipīāṁ han" }
+    - word: "pa-11408"
+      forms: { "m-sg": "ਠੱਗਿਆ ਹੈ", "f-sg": "ਠੱਗੀ ਹੈ", "m-pl": "ਠੱਗੇ ਹਨ", "f-pl": "ਠੱਗੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ṭhaggiā hai", "f-sg": "ṭhaggī hai", "m-pl": "ṭhagge han", "f-pl": "ṭhaggīāṁ han" }
+    - word: "pa-11496"
+      forms: { "m-sg": "ਛੁੱਟਿਆ ਹੈ", "f-sg": "ਛੁੱਟੀ ਹੈ", "m-pl": "ਛੁੱਟੇ ਹਨ", "f-pl": "ਛੁੱਟੀਆਂ ਹਨ" }
+      readings: { "m-sg": "chuṭṭiā hai", "f-sg": "chuṭṭī hai", "m-pl": "chuṭṭe han", "f-pl": "chuṭṭīāṁ han" }
+    - word: "pa-11498"
+      forms: { "m-sg": "ਸਾਧਿਆ ਹੈ", "f-sg": "ਸਾਧੀ ਹੈ", "m-pl": "ਸਾਧੇ ਹਨ", "f-pl": "ਸਾਧੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sādhiā hai", "f-sg": "sādhī hai", "m-pl": "sādhe han", "f-pl": "sādhīāṁ han" }
+    - word: "pa-11499"
+      forms: { "m-sg": "ਘਸਿਆ ਹੈ", "f-sg": "ਘਸੀ ਹੈ", "m-pl": "ਘਸੇ ਹਨ", "f-pl": "ਘਸੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ghasiā hai", "f-sg": "ghasī hai", "m-pl": "ghase han", "f-pl": "ghasīāṁ han" }
+    - word: "pa-11501"
+      forms: { "m-sg": "ਕਿਰਾਇਆ ਹੈ", "f-sg": "ਕਿਰਾਈ ਹੈ", "m-pl": "ਕਿਰਾਏ ਹਨ", "f-pl": "ਕਿਰਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "kirāiā hai", "f-sg": "kirāī hai", "m-pl": "kirāe han", "f-pl": "kirāīāṁ han" }
+    - word: "pa-11502"
+      forms: { "m-sg": "ਕਿਰਿਆ ਹੈ", "f-sg": "ਕਿਰੀ ਹੈ", "m-pl": "ਕਿਰੇ ਹਨ", "f-pl": "ਕਿਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "kiriā hai", "f-sg": "kirī hai", "m-pl": "kire han", "f-pl": "kirīāṁ han" }
+    - word: "pa-11503"
+      forms: { "m-sg": "ਛਡਾਇਆ ਹੈ", "f-sg": "ਛਡਾਈ ਹੈ", "m-pl": "ਛਡਾਏ ਹਨ", "f-pl": "ਛਡਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "chaḍāiā hai", "f-sg": "chaḍāī hai", "m-pl": "chaḍāe han", "f-pl": "chaḍāīāṁ han" }
+    - word: "pa-11504"
+      forms: { "m-sg": "ਕਤਰਿਆ ਹੈ", "f-sg": "ਕਤਰੀ ਹੈ", "m-pl": "ਕਤਰੇ ਹਨ", "f-pl": "ਕਤਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "katriā hai", "f-sg": "katrī hai", "m-pl": "katre han", "f-pl": "katrīāṁ han" }
+    - word: "pa-11505"
+      forms: { "m-sg": "ਚੂਰਿਆ ਹੈ", "f-sg": "ਚੂਰੀ ਹੈ", "m-pl": "ਚੂਰੇ ਹਨ", "f-pl": "ਚੂਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "cūriā hai", "f-sg": "cūrī hai", "m-pl": "cūre han", "f-pl": "cūrīāṁ han" }
+    - word: "pa-11506"
+      forms: { "m-sg": "ਜਤਾਇਆ ਹੈ", "f-sg": "ਜਤਾਈ ਹੈ", "m-pl": "ਜਤਾਏ ਹਨ", "f-pl": "ਜਤਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "jatāiā hai", "f-sg": "jatāī hai", "m-pl": "jatāe han", "f-pl": "jatāīāṁ han" }
+    - word: "pa-11507"
+      forms: { "m-sg": "ਨੱਸਿਆ ਹੈ", "f-sg": "ਨੱਸੀ ਹੈ", "m-pl": "ਨੱਸੇ ਹਨ", "f-pl": "ਨੱਸੀਆਂ ਹਨ" }
+      readings: { "m-sg": "nassiā hai", "f-sg": "nassī hai", "m-pl": "nasse han", "f-pl": "nassīāṁ han" }
+    - word: "pa-11508"
+      forms: { "m-sg": "ਛਿੱਕਿਆ ਹੈ", "f-sg": "ਛਿੱਕੀ ਹੈ", "m-pl": "ਛਿੱਕੇ ਹਨ", "f-pl": "ਛਿੱਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "chikkiā hai", "f-sg": "chikkī hai", "m-pl": "chikke han", "f-pl": "chikkīāṁ han" }
+    - word: "pa-11509"
+      forms: { "m-sg": "ਵਖਾਣਿਆ ਹੈ", "f-sg": "ਵਖਾਣੀ ਹੈ", "m-pl": "ਵਖਾਣੇ ਹਨ", "f-pl": "ਵਖਾਣੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vakhāṇiā hai", "f-sg": "vakhāṇī hai", "m-pl": "vakhāṇe han", "f-pl": "vakhāṇīāṁ han" }
+    - word: "pa-11511"
+      forms: { "m-sg": "ਜਮਾਇਆ ਹੈ", "f-sg": "ਜਮਾਈ ਹੈ", "m-pl": "ਜਮਾਏ ਹਨ", "f-pl": "ਜਮਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "jamāiā hai", "f-sg": "jamāī hai", "m-pl": "jamāe han", "f-pl": "jamāīāṁ han" }
+    - word: "pa-11512"
+      forms: { "m-sg": "ਸਿੱਜਿਆ ਹੈ", "f-sg": "ਸਿੱਜੀ ਹੈ", "m-pl": "ਸਿੱਜੇ ਹਨ", "f-pl": "ਸਿੱਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sijjiā hai", "f-sg": "sijjī hai", "m-pl": "sijje han", "f-pl": "sijjīāṁ han" }
+    - word: "pa-11513"
+      forms: { "m-sg": "ਧਾਇਆ ਹੈ", "f-sg": "ਧਾਈ ਹੈ", "m-pl": "ਧਾਏ ਹਨ", "f-pl": "ਧਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "dhāiā hai", "f-sg": "dhāī hai", "m-pl": "dhāe han", "f-pl": "dhāīāṁ han" }
+    - word: "pa-11514"
+      forms: { "m-sg": "ਪਾਲਿਆ ਹੈ", "f-sg": "ਪਾਲੀ ਹੈ", "m-pl": "ਪਾਲੇ ਹਨ", "f-pl": "ਪਾਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pāliā hai", "f-sg": "pālī hai", "m-pl": "pāle han", "f-pl": "pālīāṁ han" }
+    - word: "pa-11515"
+      forms: { "m-sg": "ਗਿੱਝਿਆ ਹੈ", "f-sg": "ਗਿੱਝੀ ਹੈ", "m-pl": "ਗਿੱਝੇ ਹਨ", "f-pl": "ਗਿੱਝੀਆਂ ਹਨ" }
+      readings: { "m-sg": "gijjhiā hai", "f-sg": "gijjhī hai", "m-pl": "gijjhe han", "f-pl": "gijjhīāṁ han" }
+    - word: "pa-11516"
+      forms: { "m-sg": "ਕਰਾਹਿਆ ਹੈ", "f-sg": "ਕਰਾਹੀ ਹੈ", "m-pl": "ਕਰਾਹੇ ਹਨ", "f-pl": "ਕਰਾਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "karāhiā hai", "f-sg": "karāhī hai", "m-pl": "karāhe han", "f-pl": "karāhīāṁ han" }
+    - word: "pa-11517"
+      forms: { "m-sg": "ਗੱਜਿਆ ਹੈ", "f-sg": "ਗੱਜੀ ਹੈ", "m-pl": "ਗੱਜੇ ਹਨ", "f-pl": "ਗੱਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "gajjiā hai", "f-sg": "gajjī hai", "m-pl": "gajje han", "f-pl": "gajjīāṁ han" }
+    - word: "pa-11519"
+      forms: { "m-sg": "ਕੰਬਿਆ ਹੈ", "f-sg": "ਕੰਬੀ ਹੈ", "m-pl": "ਕੰਬੇ ਹਨ", "f-pl": "ਕੰਬੀਆਂ ਹਨ" }
+      readings: { "m-sg": "kambiā hai", "f-sg": "kambī hai", "m-pl": "kambe han", "f-pl": "kambīāṁ han" }
+    - word: "pa-11520"
+      forms: { "m-sg": "ਤੱਛਿਆ ਹੈ", "f-sg": "ਤੱਛੀ ਹੈ", "m-pl": "ਤੱਛੇ ਹਨ", "f-pl": "ਤੱਛੀਆਂ ਹਨ" }
+      readings: { "m-sg": "tacchiā hai", "f-sg": "tacchī hai", "m-pl": "tacche han", "f-pl": "tacchīāṁ han" }
+    - word: "pa-11521"
+      forms: { "m-sg": "ਸੱਦਿਆ ਹੈ", "f-sg": "ਸੱਦੀ ਹੈ", "m-pl": "ਸੱਦੇ ਹਨ", "f-pl": "ਸੱਦੀਆਂ ਹਨ" }
+      readings: { "m-sg": "saddiā hai", "f-sg": "saddī hai", "m-pl": "sadde han", "f-pl": "saddīāṁ han" }
+    - word: "pa-11522"
+      forms: { "m-sg": "ਸਦਾਇਆ ਹੈ", "f-sg": "ਸਦਾਈ ਹੈ", "m-pl": "ਸਦਾਏ ਹਨ", "f-pl": "ਸਦਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "sadāiā hai", "f-sg": "sadāī hai", "m-pl": "sadāe han", "f-pl": "sadāīāṁ han" }
+    - word: "pa-11523"
+      forms: { "m-sg": "ਧਿੱਕਾਰਿਆ ਹੈ", "f-sg": "ਧਿੱਕਾਰੀ ਹੈ", "m-pl": "ਧਿੱਕਾਰੇ ਹਨ", "f-pl": "ਧਿੱਕਾਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dhikkāriā hai", "f-sg": "dhikkārī hai", "m-pl": "dhikkāre han", "f-pl": "dhikkārīāṁ han" }
+    - word: "pa-11524"
+      forms: { "m-sg": "ਅਜ਼ਮਾਇਆ ਹੈ", "f-sg": "ਅਜ਼ਮਾਈ ਹੈ", "m-pl": "ਅਜ਼ਮਾਏ ਹਨ", "f-pl": "ਅਜ਼ਮਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "azamāiā hai", "f-sg": "azamāī hai", "m-pl": "azamāe han", "f-pl": "azamāīāṁ han" }
+    - word: "pa-11525"
+      forms: { "m-sg": "ਜਲਿਆ ਹੈ", "f-sg": "ਜਲੀ ਹੈ", "m-pl": "ਜਲੇ ਹਨ", "f-pl": "ਜਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "jaliā hai", "f-sg": "jalī hai", "m-pl": "jale han", "f-pl": "jalīāṁ han" }
+    - word: "pa-11526"
+      forms: { "m-sg": "ਲਖਿਆ ਹੈ", "f-sg": "ਲਖੀ ਹੈ", "m-pl": "ਲਖੇ ਹਨ", "f-pl": "ਲਖੀਆਂ ਹਨ" }
+      readings: { "m-sg": "lakhiā hai", "f-sg": "lakhī hai", "m-pl": "lakhe han", "f-pl": "lakhīāṁ han" }
+    - word: "pa-11527"
+      forms: { "m-sg": "ਅੱਕਿਆ ਹੈ", "f-sg": "ਅੱਕੀ ਹੈ", "m-pl": "ਅੱਕੇ ਹਨ", "f-pl": "ਅੱਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "akkiā hai", "f-sg": "akkī hai", "m-pl": "akke han", "f-pl": "akkīāṁ han" }
+    - word: "pa-11528"
+      forms: { "m-sg": "ਨਿਭਿਆ ਹੈ", "f-sg": "ਨਿਭੀ ਹੈ", "m-pl": "ਨਿਭੇ ਹਨ", "f-pl": "ਨਿਭੀਆਂ ਹਨ" }
+      readings: { "m-sg": "nibhiā hai", "f-sg": "nibhī hai", "m-pl": "nibhe han", "f-pl": "nibhīāṁ han" }
+    - word: "pa-11529"
+      forms: { "m-sg": "ਡੰਗਿਆ ਹੈ", "f-sg": "ਡੰਗੀ ਹੈ", "m-pl": "ਡੰਗੇ ਹਨ", "f-pl": "ਡੰਗੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ḍaṅgiā hai", "f-sg": "ḍaṅgī hai", "m-pl": "ḍaṅge han", "f-pl": "ḍaṅgīāṁ han" }
+    - word: "pa-11530"
+      forms: { "m-sg": "ਵੰਡਿਆ ਹੈ", "f-sg": "ਵੰਡੀ ਹੈ", "m-pl": "ਵੰਡੇ ਹਨ", "f-pl": "ਵੰਡੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vaṇḍiā hai", "f-sg": "vaṇḍī hai", "m-pl": "vaṇḍe han", "f-pl": "vaṇḍīāṁ han" }
+    - word: "pa-11531"
+      forms: { "m-sg": "ਵਿਹਾਜਿਆ ਹੈ", "f-sg": "ਵਿਹਾਜੀ ਹੈ", "m-pl": "ਵਿਹਾਜੇ ਹਨ", "f-pl": "ਵਿਹਾਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "vihājiā hai", "f-sg": "vihājī hai", "m-pl": "vihāje han", "f-pl": "vihājīāṁ han" }
+    - word: "pa-11533"
+      forms: { "m-sg": "ਹਿਚਕਿਆ ਹੈ", "f-sg": "ਹਿਚਕੀ ਹੈ", "m-pl": "ਹਿਚਕੇ ਹਨ", "f-pl": "ਹਿਚਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "hickiā hai", "f-sg": "hickī hai", "m-pl": "hicke han", "f-pl": "hickīāṁ han" }
+    - word: "pa-11534"
+      forms: { "m-sg": "ਘੁਸਿਆ ਹੈ", "f-sg": "ਘੁਸੀ ਹੈ", "m-pl": "ਘੁਸੇ ਹਨ", "f-pl": "ਘੁਸੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ghusiā hai", "f-sg": "ghusī hai", "m-pl": "ghuse han", "f-pl": "ghusīāṁ han" }
+    - word: "pa-11536"
+      forms: { "m-sg": "ਸੋਧਿਆ ਹੈ", "f-sg": "ਸੋਧੀ ਹੈ", "m-pl": "ਸੋਧੇ ਹਨ", "f-pl": "ਸੋਧੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sodhiā hai", "f-sg": "sodhī hai", "m-pl": "sodhe han", "f-pl": "sodhīāṁ han" }
+    - word: "pa-11539"
+      forms: { "m-sg": "ਠਹਿਰਿਆ ਹੈ", "f-sg": "ਠਹਿਰੀ ਹੈ", "m-pl": "ਠਹਿਰੇ ਹਨ", "f-pl": "ਠਹਿਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ṭhahiriā hai", "f-sg": "ṭhahirī hai", "m-pl": "ṭhahire han", "f-pl": "ṭhahirīāṁ han" }
+    - word: "pa-11540"
+      forms: { "m-sg": "ਸਜਿਆ ਹੈ", "f-sg": "ਸਜੀ ਹੈ", "m-pl": "ਸਜੇ ਹਨ", "f-pl": "ਸਜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sajiā hai", "f-sg": "sajī hai", "m-pl": "saje han", "f-pl": "sajīāṁ han" }
+    - word: "pa-11542"
+      forms: { "m-sg": "ਚੰਭਲ਼ਿਆ ਹੈ", "f-sg": "ਚੰਭਲ਼ੀ ਹੈ", "m-pl": "ਚੰਭਲ਼ੇ ਹਨ", "f-pl": "ਚੰਭਲ਼ੀਆਂ ਹਨ" }
+      readings: { "m-sg": "cambhḷiā hai", "f-sg": "cambhḷī hai", "m-pl": "cambhḷe han", "f-pl": "cambhḷīāṁ han" }
+    - word: "pa-11543"
+      forms: { "m-sg": "ਸਿਖਾਇਆ ਹੈ", "f-sg": "ਸਿਖਾਈ ਹੈ", "m-pl": "ਸਿਖਾਏ ਹਨ", "f-pl": "ਸਿਖਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "sikhāiā hai", "f-sg": "sikhāī hai", "m-pl": "sikhāe han", "f-pl": "sikhāīāṁ han" }
+    - word: "pa-11544"
+      forms: { "m-sg": "ਲੁੜ੍ਹਕਿਆ ਹੈ", "f-sg": "ਲੁੜ੍ਹਕੀ ਹੈ", "m-pl": "ਲੁੜ੍ਹਕੇ ਹਨ", "f-pl": "ਲੁੜ੍ਹਕੀਆਂ ਹਨ" }
+      readings: { "m-sg": "luṛhkiā hai", "f-sg": "luṛhkī hai", "m-pl": "luṛhke han", "f-pl": "luṛhkīāṁ han" }
+    - word: "pa-11545"
+      forms: { "m-sg": "ਪੁਕਾਰਿਆ ਹੈ", "f-sg": "ਪੁਕਾਰੀ ਹੈ", "m-pl": "ਪੁਕਾਰੇ ਹਨ", "f-pl": "ਪੁਕਾਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pukāriā hai", "f-sg": "pukārī hai", "m-pl": "pukāre han", "f-pl": "pukārīāṁ han" }
+    - word: "pa-11546"
+      forms: { "m-sg": "ਨਿੱਕਲਿਆ ਹੈ", "f-sg": "ਨਿੱਕਲੀ ਹੈ", "m-pl": "ਨਿੱਕਲੇ ਹਨ", "f-pl": "ਨਿੱਕਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "nikkaliā hai", "f-sg": "nikkalī hai", "m-pl": "nikkale han", "f-pl": "nikkalīāṁ han" }
+    - word: "pa-11547"
+      forms: { "m-sg": "ਉਗਰਾਹਿਆ ਹੈ", "f-sg": "ਉਗਰਾਹੀ ਹੈ", "m-pl": "ਉਗਰਾਹੇ ਹਨ", "f-pl": "ਉਗਰਾਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ugarāhiā hai", "f-sg": "ugarāhī hai", "m-pl": "ugarāhe han", "f-pl": "ugarāhīāṁ han" }
+    - word: "pa-11548"
+      forms: { "m-sg": "ਉੱਗਰਿਆ ਹੈ", "f-sg": "ਉੱਗਰੀ ਹੈ", "m-pl": "ਉੱਗਰੇ ਹਨ", "f-pl": "ਉੱਗਰੀਆਂ ਹਨ" }
+      readings: { "m-sg": "uggariā hai", "f-sg": "uggarī hai", "m-pl": "uggare han", "f-pl": "uggarīāṁ han" }
+    - word: "pa-11549"
+      forms: { "m-sg": "ਉਗਮਿਆ ਹੈ", "f-sg": "ਉਗਮੀ ਹੈ", "m-pl": "ਉਗਮੇ ਹਨ", "f-pl": "ਉਗਮੀਆਂ ਹਨ" }
+      readings: { "m-sg": "ugamiā hai", "f-sg": "ugamī hai", "m-pl": "ugame han", "f-pl": "ugamīāṁ han" }
+    - word: "pa-11550"
+      forms: { "m-sg": "ਉੱਗਿਆ ਹੈ", "f-sg": "ਉੱਗੀ ਹੈ", "m-pl": "ਉੱਗੇ ਹਨ", "f-pl": "ਉੱਗੀਆਂ ਹਨ" }
+      readings: { "m-sg": "uggiā hai", "f-sg": "uggī hai", "m-pl": "ugge han", "f-pl": "uggīāṁ han" }
+    - word: "pa-1015"
+      forms: { "m-sg": "ਕੀਤਾ ਹੈ", "f-sg": "ਕੀਤੀ ਹੈ", "m-pl": "ਕੀਤੇ ਹਨ", "f-pl": "ਕੀਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "kītā hai", "f-sg": "kītī hai", "m-pl": "kīte han", "f-pl": "kītīāṁ han" }
+    - word: "pa-1016"
+      forms: { "m-sg": "ਹੋਇਆ ਹੈ", "f-sg": "ਹੋਈ ਹੈ", "m-pl": "ਹੋਵੇ ਹਨ", "f-pl": "ਹੋਈਆਂ ਹਨ" }
+      readings: { "m-sg": "hoiā hai", "f-sg": "hoī hai", "m-pl": "hove han", "f-pl": "hoīāṁ han" }
+    - word: "pa-1017"
+      forms: { "m-sg": "ਗਿਆ ਹੈ", "f-sg": "ਗਈ ਹੈ", "m-pl": "ਗਏ ਹਨ", "f-pl": "ਗਈਆਂ ਹਨ" }
+      readings: { "m-sg": "giā hai", "f-sg": "gaī hai", "m-pl": "gae han", "f-pl": "gaīāṁ han" }
+    - word: "pa-1018"
+      forms: { "m-sg": "ਆਇਆ ਹੈ", "f-sg": "ਆਈ ਹੈ", "m-pl": "ਆਏ ਹਨ", "f-pl": "ਆਈਆਂ ਹਨ" }
+      readings: { "m-sg": "āiā hai", "f-sg": "āī hai", "m-pl": "āe han", "f-pl": "āīāṁ han" }
+    - word: "pa-1019"
+      forms: { "m-sg": "ਖਾਦਾ ਹੈ", "f-sg": "ਖਾਦੀ ਹੈ", "m-pl": "ਖਾਦੇ ਹਨ", "f-pl": "ਖਾਦੀਆਂ ਹਨ" }
+      readings: { "m-sg": "khādā hai", "f-sg": "khādī hai", "m-pl": "khāde han", "f-pl": "khādīāṁ han" }
+    - word: "pa-1020"
+      forms: { "m-sg": "ਪੀਤਾ ਹੈ", "f-sg": "ਪੀਤੀ ਹੈ", "m-pl": "ਪੀਤੇ ਹਨ", "f-pl": "ਪੀਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pītā hai", "f-sg": "pītī hai", "m-pl": "pīte han", "f-pl": "pītīāṁ han" }
+    - word: "pa-1021"
+      forms: { "m-sg": "ਦਿੱਤਾ ਹੈ", "f-sg": "ਦਿੱਤੀ ਹੈ", "m-pl": "ਦਿੱਤੇ ਹਨ", "f-pl": "ਦਿੱਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dittā hai", "f-sg": "dittī hai", "m-pl": "ditte han", "f-pl": "dittīāṁ han" }
+    - word: "pa-1022"
+      forms: { "m-sg": "ਲਿਆ ਹੈ", "f-sg": "ਲਈ ਹੈ", "m-pl": "ਲਏ ਹਨ", "f-pl": "ਲਈਆਂ ਹਨ" }
+      readings: { "m-sg": "liā hai", "f-sg": "laī hai", "m-pl": "lae han", "f-pl": "laīāṁ han" }
+    - word: "pa-1023"
+      forms: { "m-sg": "ਦੇਖਿਆ ਹੈ", "f-sg": "ਦੇਖੀ ਹੈ", "m-pl": "ਦੇਖੇ ਹਨ", "f-pl": "ਦੇਖੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dekhiā hai", "f-sg": "dekhī hai", "m-pl": "dekhe han", "f-pl": "dekhīāṁ han" }
+    - word: "pa-1024"
+      forms: { "m-sg": "ਸੁਣਿਆ ਹੈ", "f-sg": "ਸੁਣੀ ਹੈ", "m-pl": "ਸੁਣੇ ਹਨ", "f-pl": "ਸੁਣੀਆਂ ਹਨ" }
+      readings: { "m-sg": "suṇiā hai", "f-sg": "suṇī hai", "m-pl": "suṇe han", "f-pl": "suṇīāṁ han" }
+    - word: "pa-1025"
+      forms: { "m-sg": "ਬੋਲਿਆ ਹੈ", "f-sg": "ਬੋਲੀ ਹੈ", "m-pl": "ਬੋਲੇ ਹਨ", "f-pl": "ਬੋਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "boliā hai", "f-sg": "bolī hai", "m-pl": "bole han", "f-pl": "bolīāṁ han" }
+    - word: "pa-1026"
+      forms: { "m-sg": "ਕਿਹਾ ਹੈ", "f-sg": "ਕਹੀ ਹੈ", "m-pl": "ਕਹੇ ਹਨ", "f-pl": "ਕਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "kihā hai", "f-sg": "kahī hai", "m-pl": "kahe han", "f-pl": "kahīāṁ han" }
+    - word: "pa-1027"
+      forms: { "m-sg": "ਪੁੱਛਿਆ ਹੈ", "f-sg": "ਪੁੱਛੀ ਹੈ", "m-pl": "ਪੁੱਛੇ ਹਨ", "f-pl": "ਪੁੱਛੀਆਂ ਹਨ" }
+      readings: { "m-sg": "pucchiā hai", "f-sg": "pucchī hai", "m-pl": "pucche han", "f-pl": "pucchīāṁ han" }
+    - word: "pa-1028"
+      forms: { "m-sg": "ਜਾਣਿਆ ਹੈ", "f-sg": "ਜਾਣੀ ਹੈ", "m-pl": "ਜਾਣੇ ਹਨ", "f-pl": "ਜਾਣੀਆਂ ਹਨ" }
+      readings: { "m-sg": "jāṇiā hai", "f-sg": "jāṇī hai", "m-pl": "jāṇe han", "f-pl": "jāṇīāṁ han" }
+    - word: "pa-1029"
+      forms: { "m-sg": "ਸਮਝਿਆ ਹੈ", "f-sg": "ਸਮਝੀ ਹੈ", "m-pl": "ਸਮਝੇ ਹਨ", "f-pl": "ਸਮਝੀਆਂ ਹਨ" }
+      readings: { "m-sg": "samjhiā hai", "f-sg": "samjhī hai", "m-pl": "samjhe han", "f-pl": "samjhīāṁ han" }
+    - word: "pa-1030"
+      forms: { "m-sg": "ਚਾਹਿਆ ਹੈ", "f-sg": "ਚਾਹੀ ਹੈ", "m-pl": "ਚਾਹੇ ਹਨ", "f-pl": "ਚਾਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "cāhiā hai", "f-sg": "cāhī hai", "m-pl": "cāhe han", "f-pl": "cāhīāṁ han" }
+    - word: "pa-1031"
+      forms: { "m-sg": "ਰਿਹਾ ਹੈ", "f-sg": "ਰਹੀ ਹੈ", "m-pl": "ਰਹੇ ਹਨ", "f-pl": "ਰਹੀਆਂ ਹਨ" }
+      readings: { "m-sg": "rihā hai", "f-sg": "rahī hai", "m-pl": "rahe han", "f-pl": "rahīāṁ han" }
+    - word: "pa-1032"
+      forms: { "m-sg": "ਬੈਠਿਆ ਹੈ", "f-sg": "ਬੈਠੀ ਹੈ", "m-pl": "ਬੈਠੇ ਹਨ", "f-pl": "ਬੈਠੀਆਂ ਹਨ" }
+      readings: { "m-sg": "baiṭhiā hai", "f-sg": "baiṭhī hai", "m-pl": "baiṭhe han", "f-pl": "baiṭhīāṁ han" }
+    - word: "pa-1033"
+      forms: { "m-sg": "ਉੱਠਿਆ ਹੈ", "f-sg": "ਉੱਠੀ ਹੈ", "m-pl": "ਉੱਠੇ ਹਨ", "f-pl": "ਉੱਠੀਆਂ ਹਨ" }
+      readings: { "m-sg": "uṭṭhiā hai", "f-sg": "uṭṭhī hai", "m-pl": "uṭṭhe han", "f-pl": "uṭṭhīāṁ han" }
+    - word: "pa-1034"
+      forms: { "m-sg": "ਸੁੱਤਾ ਹੈ", "f-sg": "ਸੁੱਤੀ ਹੈ", "m-pl": "ਸੁੱਤੇ ਹਨ", "f-pl": "ਸੁੱਤੀਆਂ ਹਨ" }
+      readings: { "m-sg": "suttā hai", "f-sg": "suttī hai", "m-pl": "sutte han", "f-pl": "suttīāṁ han" }
+    - word: "pa-1035"
+      forms: { "m-sg": "ਚੱਲਿਆ ਹੈ", "f-sg": "ਚੱਲੀ ਹੈ", "m-pl": "ਚੱਲੇ ਹਨ", "f-pl": "ਚੱਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "calliā hai", "f-sg": "callī hai", "m-pl": "calle han", "f-pl": "callīāṁ han" }
+    - word: "pa-1036"
+      forms: { "m-sg": "ਲਿਖਿਆ ਹੈ", "f-sg": "ਲਿਖੀ ਹੈ", "m-pl": "ਲਿਖੇ ਹਨ", "f-pl": "ਲਿਖੀਆਂ ਹਨ" }
+      readings: { "m-sg": "likhiā hai", "f-sg": "likhī hai", "m-pl": "likhe han", "f-pl": "likhīāṁ han" }
+    - word: "pa-1037"
+      forms: { "m-sg": "ਸਿੱਖਿਆ ਹੈ", "f-sg": "ਸਿੱਖੀ ਹੈ", "m-pl": "ਸਿੱਖੇ ਹਨ", "f-pl": "ਸਿੱਖੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sikkhiā hai", "f-sg": "sikkhī hai", "m-pl": "sikkhe han", "f-pl": "sikkhīāṁ han" }
+    - word: "pa-1038"
+      forms: { "m-sg": "ਮਿਲਿਆ ਹੈ", "f-sg": "ਮਿਲੀ ਹੈ", "m-pl": "ਮਿਲੇ ਹਨ", "f-pl": "ਮਿਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "miliā hai", "f-sg": "milī hai", "m-pl": "mile han", "f-pl": "milīāṁ han" }
+    - word: "pa-1039"
+      forms: { "m-sg": "ਰੱਖਿਆ ਹੈ", "f-sg": "ਰੱਖੀ ਹੈ", "m-pl": "ਰੱਖੇ ਹਨ", "f-pl": "ਰੱਖੀਆਂ ਹਨ" }
+      readings: { "m-sg": "rakkhiā hai", "f-sg": "rakkhī hai", "m-pl": "rakkhe han", "f-pl": "rakkhīāṁ han" }
+    - word: "pa-1040"
+      forms: { "m-sg": "ਹੱਸਿਆ ਹੈ", "f-sg": "ਹੱਸੀ ਹੈ", "m-pl": "ਹੱਸੇ ਹਨ", "f-pl": "ਹੱਸੀਆਂ ਹਨ" }
+      readings: { "m-sg": "hassiā hai", "f-sg": "hassī hai", "m-pl": "hasse han", "f-pl": "hassīāṁ han" }
+    - word: "pa-1041"
+      forms: { "m-sg": "ਰੋਇਆ ਹੈ", "f-sg": "ਰੋਈ ਹੈ", "m-pl": "ਰੋਵੇ ਹਨ", "f-pl": "ਰੋਈਆਂ ਹਨ" }
+      readings: { "m-sg": "roiā hai", "f-sg": "roī hai", "m-pl": "rove han", "f-pl": "roīāṁ han" }
+    - word: "pa-1042"
+      forms: { "m-sg": "ਗਾਇਆ ਹੈ", "f-sg": "ਗਾਈ ਹੈ", "m-pl": "ਗਾਏ ਹਨ", "f-pl": "ਗਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "gāiā hai", "f-sg": "gāī hai", "m-pl": "gāe han", "f-pl": "gāīāṁ han" }
+    - word: "pa-1043"
+      forms: { "m-sg": "ਨੱਚਿਆ ਹੈ", "f-sg": "ਨੱਚੀ ਹੈ", "m-pl": "ਨੱਚੇ ਹਨ", "f-pl": "ਨੱਚੀਆਂ ਹਨ" }
+      readings: { "m-sg": "nacciā hai", "f-sg": "naccī hai", "m-pl": "nacce han", "f-pl": "naccīāṁ han" }
+    - word: "pa-1044"
+      forms: { "m-sg": "ਸੋਚਿਆ ਹੈ", "f-sg": "ਸੋਚੀ ਹੈ", "m-pl": "ਸੋਚੇ ਹਨ", "f-pl": "ਸੋਚੀਆਂ ਹਨ" }
+      readings: { "m-sg": "sociā hai", "f-sg": "socī hai", "m-pl": "soce han", "f-pl": "socīāṁ han" }
+    - word: "pa-1045"
+      forms: { "m-sg": "ਭੁੱਲਿਆ ਹੈ", "f-sg": "ਭੁੱਲੀ ਹੈ", "m-pl": "ਭੁੱਲੇ ਹਨ", "f-pl": "ਭੁੱਲੀਆਂ ਹਨ" }
+      readings: { "m-sg": "bhulliā hai", "f-sg": "bhullī hai", "m-pl": "bhulle han", "f-pl": "bhullīāṁ han" }
+    - word: "pa-1046"
+      forms: { "m-sg": "ਦੱਸਿਆ ਹੈ", "f-sg": "ਦੱਸੀ ਹੈ", "m-pl": "ਦੱਸੇ ਹਨ", "f-pl": "ਦੱਸੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dassiā hai", "f-sg": "dassī hai", "m-pl": "dasse han", "f-pl": "dassīāṁ han" }
+    - word: "pa-1047"
+      forms: { "m-sg": "ਦੌੜਿਆ ਹੈ", "f-sg": "ਦੌੜੀ ਹੈ", "m-pl": "ਦੌੜੇ ਹਨ", "f-pl": "ਦੌੜੀਆਂ ਹਨ" }
+      readings: { "m-sg": "dauṛiā hai", "f-sg": "dauṛī hai", "m-pl": "dauṛe han", "f-pl": "dauṛīāṁ han" }
+    - word: "pa-9020"
+      forms: { "m-sg": "ਕਮਾਇਆ ਹੈ", "f-sg": "ਕਮਾਈ ਹੈ", "m-pl": "ਕਮਾਏ ਹਨ", "f-pl": "ਕਮਾਈਆਂ ਹਨ" }
+      readings: { "m-sg": "kamāiā hai", "f-sg": "kamāī hai", "m-pl": "kamāe han", "f-pl": "kamāīāṁ han" }
+rules:
+  - id: "pa-rule-perfect"
+    slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+    words: [{ word: "ਹੈ", reading: "hai" }, { word: "ਹਨ", reading: "han" }]

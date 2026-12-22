@@ -1,0 +1,27 @@
+# Sentences for the unit appearance, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-appearance-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-11572"
+    target: "ਉਸ ਦਾ ਕੋਈ ਪੱਕਾ ਟਿਕਾਣਾ ਨਹੀਂ ਹੈ।"
+    reading: "us dā koī pakkā ṭikāṇā nahīṁ hai."
+    ipa: "ʊs d̪aː koːiː pəkːaː ʈɪkaːɳaː nəɦĩː ɦɛː"
+    phonetic: "[ʊs d̪äː koːiː pəkːäː ʈɪkäːɳäː nəɦĩː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਪੱਕਾ", base: "ਪੱਕਾ", reading: "pakkā" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-11573"
+    target: "ਉਹ ਪੱਕਾ ਫਲ ਖਾਣ ਵਿੱਚ ਚੰਗਾ ਸੀ।"
+    reading: "uh pakkā phal khāṇ vicc caṅgā sī."
+    ipa: "oː˥ pəkːaː pʰəl kʰaːɳ ʋɪtʃː tʃəŋɡaː siː"
+    phonetic: "[oː˥ pəkːäː pʰəl kʰäːɳ ʋɪtʃː tʃəŋɡäː siː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਪੱਕਾ", base: "ਪੱਕਾ", reading: "pakkā" }, { word: "ਖਾਣ", ref: "pa-1019" }, { word: "ਸੀ", ref: "pa-1016" }]

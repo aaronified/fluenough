@@ -1,0 +1,67 @@
+# Sentences for imperatives, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-imperatives-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11740"
+    target: "ਮੈਨੂੰ ਇੱਕ ਹੋਰ ਦਿਓ।"
+    reading: "mainūṁ ikk hor dio."
+    ipa: "mɛːnũː ɪkː ɦoːɾ d̪ɪoː"
+    phonetic: "[mɛːnũː ɪkː ɦoːɾ d̪ɪoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਦਿਓ", ref: "pa-3006" }]
+  - id: "pa-11741"
+    target: "ਖਿੜਕੀ ਬੰਦ ਕਰੋ."
+    reading: "khiṛkī band karo."
+    ipa: "kʰɪɽkiː bənd̪ kəɾoː"
+    phonetic: "[kʰɪɽkiː bən̪d̪ kəɾoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਬੰਦ", base: "ਬੰਦ", reading: "band" }, { word: "ਕਰੋ", ref: "pa-1015" }]
+  - id: "pa-11744"
+    target: "ਮੈਨੂੰ ਤੌਲੀਆ ਦੇ ਦਿਓ."
+    reading: "mainūṁ taulīā de dio."
+    ipa: "mɛːnũː t̪ɔːliːaː d̪eː d̪ɪoː"
+    phonetic: "[mɛːnũː t̪ɔːliːäː d̪eː d̪ɪoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਦੇ", ref: "pa-1021" }, { word: "ਦਿਓ", ref: "pa-3006" }]
+  - id: "pa-11745"
+    target: "ਨਿਆਣਿਆਂ ਨੂੰ ਖਾਣਾ ਦਿਓ!"
+    reading: "niāṇiāṁ nūṁ khāṇā dio!"
+    ipa: "nɪaːɳɪãː nũː kʰaːɳaː d̪ɪoː"
+    phonetic: "[nɪäːɳɪä̃ː nũː kʰäːɳäː d̪ɪoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਨਿਆਣਿਆਂ", base: "ਨਿਆਣਾ", reading: "niāṇā" }, { word: "ਦਿਓ", ref: "pa-3006" }]
+  - id: "pa-11747"
+    target: "ਪਾਣੀ ਪੀਕੇ ਅੰਦਰ ਆਓ।"
+    reading: "pāṇī pīke andar āo."
+    ipa: "paːɳiː piːkeː ənd̪əɾ aːoː"
+    phonetic: "[päːɳiː piːkeː ən̪d̪əɾ äːoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਪੀਕੇ", ref: "pa-1020" }]
+  - id: "pa-11748"
+    target: "ਗੱਡੀ ਅੱਗੇ ਤੋਰ ਲਓ।"
+    reading: "gaḍḍī agge tor lao."
+    ipa: "ɡəɖːiː əɡːeː t̪oːɾ ləoː"
+    phonetic: "[ɡəɖːiː əɡːeː t̪oːɾ ləoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਤੋਰ", base: "ਤੋਰਨਾ", reading: "tornā" }, { word: "ਲਓ", ref: "pa-1022" }]
+  - id: "pa-11749"
+    target: "ਉਰਲੇ ਪਾਸੇ ਆ ਜਾਓ।"
+    reading: "urale pāse ā jāo."
+    ipa: "ʊɾəleː paːseː aː dʒaːoː"
+    phonetic: "[ʊɾəleː päːseː äː dʒäːoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਉਰਲੇ", base: "ਉਰਲਾ", reading: "uralā" }, { word: "ਪਾਸੇ", ref: "pa-1160" }, { word: "ਜਾਓ", ref: "pa-1017" }]

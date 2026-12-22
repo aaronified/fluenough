@@ -1,0 +1,87 @@
+# Punjabi unit emergencies. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py, never by hand. Examples are en.wiktionary usage examples and Tatoeba sentences, with their source.
+schema: 1
+id: "pa-emergencies"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+theme: "emergencies"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-11298"
+    target: "ਹਮਲਾ"
+    target_scripts: { shahmukhi: "حملہ" }
+    reading: "hamlā"
+    ipa: "ɦəmlaː"
+    phonetic: "[ɦəmläː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11299"
+    target: "ਹੜ੍ਹ"
+    target_scripts: { shahmukhi: "ہڑھ" }
+    reading: "haṛh"
+    ipa: "ɦə˥ɽ"
+    phonetic: "[ɦə˥ɽ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11300"
+    target: "ਸੱਟ"
+    reading: "saṭṭ"
+    ipa: "səʈː"
+    phonetic: "[səʈː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਕੰਮ ਕਰਨ ਤੋਂ ਸੱਟ ਲੱਗੀ।", reading: "kamm karan toṁ saṭṭ laggī.", ipa: "kəmː kəɾən t̪õː səʈː ləɡːiː", bases: [{ word: "ਕਰਨ", ref: "pa-1015" }, { word: "ਲੱਗੀ", ref: "pa-10494" }], source: "https://en.wiktionary.org/wiki/ਕਰਨ" }
+  - id: "pa-11301"
+    target: "ਰੌਲ਼ਾ"
+    reading: "rauḷā"
+    ipa: "ɾɔːɭaː"
+    phonetic: "[ɾɔːɭäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11302"
+    target: "ਕਸ਼ਟ"
+    reading: "kaśaṭ"
+    ipa: "kəʃəʈ"
+    phonetic: "[kəʃəʈ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11304"
+    target: "ਘੜਮੱਸ"
+    reading: "ghaṛmass"
+    ipa: "kə˥˩ɽməsː"
+    phonetic: "[kə˥˩ɽməsː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11306"
+    target: "ਹਕੀਮ"
+    target_scripts: { shahmukhi: "حکیم" }
+    reading: "hakīm"
+    ipa: "ɦəkiːm"
+    phonetic: "[ɦəkiːm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

@@ -1,0 +1,147 @@
+# Punjabi unit sports. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py, never by hand. Examples are en.wiktionary usage examples and Tatoeba sentences, with their source.
+schema: 1
+id: "pa-sports"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+theme: "sports"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-11225"
+    target: "ਖੂੰਡੀ"
+    reading: "khūṇḍī"
+    ipa: "kʰuːɳɖiː"
+    phonetic: "[kʰuːɳɖiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11226"
+    target: "ਭਾਂਜ"
+    reading: "bhāṁj"
+    ipa: "paː˥˩ɲdʒ"
+    phonetic: "[päː˥˩ɲdʒ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11228"
+    target: "ਸਟੇਜ"
+    reading: "saṭej"
+    ipa: "səʈeːdʒ"
+    phonetic: "[səʈeːdʒ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11234"
+    target: "ਜੈ"
+    target_scripts: { shahmukhi: "جے" }
+    reading: "jai"
+    ipa: "dʒɛː"
+    phonetic: "[dʒɛː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11235"
+    target: "ਜਿੱਤ"
+    reading: "jitt"
+    ipa: "dʒɪt̪ː"
+    phonetic: "[dʒɪt̪ː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਜਿੱਤ ਚੁੱਕਣੀ", reading: "jitt cukkaṇī", ipa: "dʒɪt̪ː tʃʊkːəɳiː", bases: [{ word: "ਚੁੱਕਣੀ", ref: "pa-1183" }], source: "https://en.wiktionary.org/wiki/ਚੁੱਕਣਾ" }
+      - { target: "ਦੁੱਖ ਨੇ ਉਹਨੂੰ ਜਿੱਤ ਲਿਆ", reading: "dukkh ne uhnūṁ jitt liā", ipa: "d̪ʊkʰː neː oː˥nũː dʒɪt̪ː lɪaː", bases: [{ word: "ਨੇ", base: "ਨੇ", reading: "ne" }, { word: "ਲਿਆ", ref: "pa-1022" }], source: "https://en.wiktionary.org/wiki/ਦੁੱਖ" }
+  - id: "pa-11236"
+    target: "ਪੱਖ"
+    reading: "pakkh"
+    ipa: "pəkʰː"
+    phonetic: "[pəkʰː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11237"
+    target: "ਬਾਜ਼ੀ"
+    target_scripts: { shahmukhi: "بازی" }
+    reading: "bāzī"
+    ipa: "baːziː"
+    phonetic: "[bäːziː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11238"
+    target: "ਤਾਸ਼"
+    target_scripts: { shahmukhi: "تاش" }
+    reading: "tāś"
+    ipa: "t̪aːʃ"
+    phonetic: "[t̪äːʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11239"
+    target: "ਛਾਲ਼"
+    target_scripts: { shahmukhi: "چھال" }
+    reading: "chāḷ"
+    ipa: "tʃʰaːɭ"
+    phonetic: "[tʃʰäːɭ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11240"
+    target: "ਤਰਾਕ"
+    reading: "tarāk"
+    ipa: "t̪əɾaːk"
+    phonetic: "[t̪əɾäːk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11241"
+    target: "ਨੱਠਣਾ"
+    reading: "naṭṭhaṇā"
+    ipa: "nəʈʰːəɳaː"
+    phonetic: "[nəʈʰːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11242"
+    target: "ਬੇਮਿਸਾਲ"
+    reading: "bemisāl"
+    ipa: "beːmɪsaːl"
+    phonetic: "[beːmɪsäːl]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11243"
+    target: "ਪੌਂ ਬਾਰਾਂ"
+    reading: "pauṁ bārāṁ"
+    ipa: "pɔ̃ː baːɾãː"
+    phonetic: "[pɔ̃ː bäːɾä̃ː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਪੌਂ", base: "ਪੌਂ", reading: "pauṁ" }]
