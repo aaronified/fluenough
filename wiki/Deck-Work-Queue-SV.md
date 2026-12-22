@@ -35,3 +35,32 @@ The planned count of about 690 was exceeded.
 Left for the owner: a Swedish speaker's review of `docs/review-queue/sv.md`. Branch to delete after merge: `decks/sv-a1-wave1`.
 
 Review (one Sonnet review): wrong or definition-like glosses (helg, före, nog, god, av, polis, gå and others) were fixed from other Wiktionary senses; make, maka, hurdan and glädja dropped as formal or rare; pos fixed for en and quantity words; four IPA strings fixed or dropped.
+
+## Completion pass (2026-12-22)
+
+Swedish meets the app's measure of Complete. Everything is from Wiktionary (kaikki dump), Tatoeba, Wikipedia or Wikidata; nothing composed. Each PR had one review.
+
+| B1Progress (decks-live index) | Before | After |
+|---|---|---|
+| Planned words written | 754 of 2,871 | 2,872 of 2,872 |
+| Grammar topics | 0 of 19 | 19 of 19 |
+| Culture cards | 0 of 72 | 106 |
+| Units unwritten up to B1 | not counted | 0 |
+| Stage | Alpha | Complete |
+
+| PR | What |
+|---|---|
+| #2290 | Word units groceries to geography, sentences |
+| #2291 | All 19 grammar topics |
+| #2293 | Word units health to abstract words, preposition `i` |
+| #2295 | Culture cards, 14 creators |
+| #2296 | 91 proverbs, 203 multi-word cards |
+| #2297 | 14 situation sheets |
+
+Gaps:
+
+- Recommendations not extended: each needs a composed briefing and quiz.
+- No sentence drill for sound differences, pitch accent, particle verbs, the clause topics and passive.
+- Text-to-speech is unlikely to sound the two pitch accents (inference).
+- Culture: translations into Swedish and passages with a named or evidently copyrighted English translation left out; other quote translations not fully verified as free.
+- No Swedish speaker has reviewed any of it (`docs/review-queue/sv.md`).

@@ -38,3 +38,32 @@ Where the source ran out against the plan: quantities 15 of 33 (determiners are 
 Left for the owner: a Yiddish speaker's review of `docs/review-queue/yi.md` (especially the spelling style, whether the frequency-guided words are A1 level, and the glosses); the quantities and groceries words the source did not give. Branch to delete after merge: `decks/yi-a1-wave1`.
 
 Lesson: Wiktionary's Yiddish pages give the romanisation and head line for almost every entry, but IPA for under half and in several dialects; the standard spelling in the dump differs from the older cards' ligature style, and two different words can differ only by a point (pasekh against komets), so duplicates must be checked on the pointed spelling, not the bare letters.
+
+## Completion pass (2026-12-22)
+
+All units up to B1 are written, so Yiddish is at stage Complete on the app's measure. Words are at 99% and culture is short. Everything is from Wiktionary (kaikki dump), English Wikipedia or Wikiquote; nothing composed. One review per PR.
+
+| B1Progress (decks-live index) | Before | After |
+|---|---|---|
+| Planned words written | 716 of 2,833 | 2,897 of 2,906 |
+| Grammar topics | 0 of 19 | 19 of 19 |
+| Culture cards | 0 of 72 | 42 of 72 |
+| Stage | Alpha | Complete |
+
+The planned total rose because 11 A1 units that wave 1 had lowered are back at the template's figures.
+
+| PR | What |
+|---|---|
+| #2299 | B1 word units |
+| #2300 | All 19 grammar topics |
+| #2303 | Culture lines, 18 proverbs, 269 multi-word cards, 14 situation sheets, 5 creators |
+
+Gaps:
+
+- Words: 9 short of plan; no matching Wiktionary entry was picked.
+- Words were matched from English concept lists, then reviewed; a speaker's check is still needed.
+- Culture 30 short: Wiktionary quotations from public-domain authors and three song pages were all that had a sourced translation. The 11 lines of Khanike oy Khanike were left out because Mordkhe Rivesman's death year could not be sourced (Wikipedia rate limit); Oyfn Pripetshik and Mayn Rue Platz pages could not be fetched.
+- Recommendations: not extended.
+- Proverbs: only what Wikiquote and Wiktionary list.
+- No Yiddish speaker has reviewed any of it (`docs/review-queue/yi.md`).
+- Branches to delete: `decks/yi-c-words`, `decks/yi-c-grammar`, `decks/yi-c-genres`, if they were not removed at merge.

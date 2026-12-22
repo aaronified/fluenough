@@ -35,3 +35,36 @@ The planned count of about 690 was exceeded.
 Left for the owner: a Norwegian speaker's review of `docs/review-queue/nb.md`. Branch to delete after merge: `decks/nb-a1-wave1`.
 
 Review (one Sonnet review): no blocking defects; fixed svin ("pig, swine"), rydde, beklage, annen IPA; dropped rett and lakk. Left as Wiktionary gives them: some feminine-leaning words (søster, datter, hånd) taught with m first, the two-gender entries noted in the card.
+
+## Completion pass (2026-12-22)
+
+Sources: the kaikki.org Wiktionary Norwegian Bokmål dump, Tatoeba nob/eng, English Wiktionary quotations, English Wikiquote, English Wikipedia (enwiki dump). Nothing composed. One Sonnet review per PR; findings fixed before merge.
+
+### B1Progress (from decks-live)
+
+| Measure | Before | After |
+|---|---|---|
+| B1 planned words written | 997 of 3,114 (32%) | 3,114 of 3,114 (100%) |
+| Grammar topics | 0 of 19 | 19 of 19 |
+| Culture cards | 0 of 72 | 75 (bar full) |
+| Planned units unwritten up to B1 | 59 | 0 |
+| Stage | Alpha or Beta | Complete |
+
+### PRs merged to decks-live
+
+| PR | What |
+|---|---|
+| #2292 | 2,493 words, 422 sentences |
+| #2294 | Grammar: table decks from Wiktionary forms, about 235 Tatoeba sentences, ids nb-12000 up |
+| #2298 | 75 culture passages, 34 proverbs, 163 multi-word cards, 14 situation sheets, 44 situation phrases (own deck), 16 creators |
+
+### Gaps and caveats
+
+- Thin grammar: pitch accent 3 pairs, modals 4 (`burde` is not a course card), particle verbs 5 (only those with forms on Wiktionary), v2 split table 4 sentences.
+- Grammar sentences were sorted by word forms, not parsed.
+- No sentence decks for questions, pronouns, family, numbers, adverbs, quantities, location.
+- No card for the preposition `i` (no dump entry). Proper names left out (no noun gender).
+- Culture: no Wikipedia title items (the passages pass 72). Quotations are as Wiktionary gives them, not compared with printed editions.
+- Wikimedia APIs returned 429 for about two hours; author bios and years came from the official enwiki dump on dumps.wikimedia.org, so those creators have no Wikidata id.
+- Recommendations and the first creators were already built (2026-12-17).
+- Left for the owner: a Norwegian speaker's review of `docs/review-queue/nb.md`. Branches to delete if still present: `decks/nb-c-words`, `decks/nb-c-grammar`, `decks/nb-c-extras`.

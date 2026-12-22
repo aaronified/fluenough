@@ -37,3 +37,41 @@ The planned count of about 690 was exceeded; where a unit is below its plan (loc
 Left for the owner: a Catalan speaker's review of `docs/review-queue/ca.md` (especially whether the words are A1 level, and the pronoun glosses). Branch to delete after merge: `decks/ca-a1-wave1`.
 
 Review (one Sonnet review): wrong senses taken as first gloss (cargol, front, barba, estació, porta, cotxe, mòbil and others) and adjective senses for job and object nouns were fixed by choosing the noun sense, or dropping the word (treballar, fam, cargol).
+
+## Completion pass (2026-12-18)
+
+Owner order: take Catalan to Complete (Wiktionary + Tatoeba maximum, or B1 + culture, whichever is smaller; owner blanket approval for merging, 2026-12-16). Everything sourced, nothing composed. Sources: kaikki.org Wiktionary Catalan dump, Wiktionary frequency list, Tatoeba cat/eng (sentences, links, authors), English Wikipedia (grammar rules, article leads), English Wikiquote (proverbs), Wikidata (author dates, labels). Each PR had one Sonnet review; findings were fixed before merge.
+
+### B1Progress (from decks-live)
+
+| Measure | Before | After |
+|---|---|---|
+| B1 planned words written | 770 of 2,887 (26.7%) | 2,778 of 2,887 (96.2%), counted from the words decks of the path units; the index at its last regeneration showed 2,564 (88.8%) before the top-up |
+| Grammar topics taught | 0 of 23 | 23 of 23 |
+| Culture cards | 0 of 72 | 76 (bar full) |
+| Planned units still unwritten up to B1 | 62 | 0 |
+
+### PRs merged to decks-live
+
+| PR | What |
+|---|---|
+| #2279 | A1 gaps: groceries, daily-life, weather, calendar (86 words, 53 sentences) |
+| #2283 | A2 word units, festivals to geography (17 units) |
+| #2284, #2285 | B1 word units, health to abstract-words (22 units) |
+| #2288 | Top-up: 214 more words, 6 sentences |
+| #2289 | Fix: 400 wrong sentence bases (articles and weak pronouns pointed at `ell`), 50 ambiguous sentences dropped |
+| #2282 | Grammar: all 23 topics (table decks from Wiktionary forms, Tatoeba sentence decks, split-slot decks, 12 common sound pairs) |
+| #2286 | Culture: 4 decks, 76 cards, 14 creators (27 public-domain passages quoted from Wiktionary, 49 Wikipedia title and first sentence) |
+| #2287 | 47 proverbs, 71 multi-word cards, 13 situations sheets |
+
+Ids: words ca-1000..1916, 6000..7199, 11000..11334; grammar sentences ca-2000..2251; culture, proverbs and multi-word ca-4000..4423; word sentences ca-8000..10559, 11200..11206.
+
+### Gaps and reasons
+
+- 109 planned words still unbuilt (planned `words` never lowered). Per unit: festivals 10, shopping 9, illness 4, eating-out 2, cooking 1, school 3, hobbies 3, chores 8, appearance 7, verbs-3 1, journey 9, workplace 1, health 1, feelings 2, news 2, travel 15, government 1, technology 4, cinema 4, arts 6, weddings 9, emergencies 6. Tried: Wiktionary sense categories at a looser bar, Wikidata Catalan labels by class, Catalan Wikipedia categories, the frequency list, all Tatoeba forms. The rest are obscure or without a usable gloss. Wikisource and Gutenberg frequency lists add no new glossed lemma.
+- Recommendations not extended: the format needs a briefing and 3 to 8 quiz questions per entry; the questions could only be generated mechanically from Wikidata facts and Wikimedia was rate-limiting (429). Retry when the limit eases.
+- Passive (7 sentences) and conditional-clauses (17) are thin: the Tatoeba cat-eng pool is about 2,900 usable pairs. Wikisource and Gutenberg texts have no English translation, so a card cannot be made without composing one.
+- No grammar deck for articles-in-sentences or gender-in-sentences: agreement cannot be detected from sources by form matching.
+- Culture: Correfoc, Sant Jordi, Montserrat, Cava and three folklore titles left out (no usable English page); five authors who died 1946 to 1955 left out by the plan's 1945 floor; eight creator bios are built from Wikidata descriptions, not Wikipedia.
+- Left for the owner: a Catalan speaker's review of `docs/review-queue/ca.md`; the Spanish 80-year term for authors who died before 1987 should be confirmed before the culture decks ship. Branches left to delete: none known (merged PRs delete their head).
+- Lessons: Wiktionary's pronoun table lists all weak pronouns under one lemma, so resolve articles and clitics by hand-checked map; a phrasebook card is not a taught word for the `bases` check; Wikimedia hosts rate-limit hard (429), request sequentially.

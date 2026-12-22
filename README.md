@@ -171,7 +171,7 @@ below is written from `decks/index.json` each time the decks change.
 
 | Language | Family | Subfamily | Scripts | Level reached |
 |---|---|---|---|---|
-| Afrikaans | Indo-European | Germanic | Latin | A1 |
+| Afrikaans | Indo-European | Germanic | Latin | A2 |
 | American Sign Language | Sign language | French Sign Language | SignWriting | in progress |
 | Arabic | Afro-Asiatic | Semitic | Arabic | A1 |
 | Aramaic (Imperial) | Afro-Asiatic | Semitic | Hebrew | in progress |
@@ -179,21 +179,21 @@ below is written from `decks/index.json` each time the decks change.
 | Ashokan Prakrit | Indo-European | Indo-Aryan | Devanagari, Brahmi | in progress |
 | Assamese | Indo-European | Indo-Aryan | Eastern Nagari | B1 |
 | Awadhi | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Basque | Isolate | — | Latin | in progress |
+| Basque | Isolate | — | Latin | B1 |
 | Bengali | Indo-European | Indo-Aryan | Eastern Nagari | B1 |
 | Bhojpuri | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Bodo | Sino-Tibetan | Tibeto-Burman | Devanagari | in progress |
-| Cantonese | Sino-Tibetan | Sinitic | Traditional Hanzi | in progress |
-| Catalan | Indo-European | Romance | Latin | in progress |
+| Cantonese | Sino-Tibetan | Sinitic | Traditional Hanzi | A2 |
+| Catalan | Indo-European | Romance | Latin | B1 |
 | Chhattisgarhi | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Classical Greek | Indo-European | Hellenic | Greek | in progress |
 | Classical Sanskrit | Indo-European | Indo-Aryan | Devanagari | B1 |
 | Dogri | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Dutch | Indo-European | Germanic | Latin | B1 |
 | Egyptian | Afro-Asiatic | Egyptian | Egyptian hieroglyphs | in progress |
-| Esperanto | Constructed | Romance | Latin | in progress |
-| Filipino | Austronesian | Malayo-Polynesian | Latin | in progress |
-| Finnish | Uralic | Finnic | Latin | in progress |
+| Esperanto | Constructed | Romance | Latin | B1 |
+| Filipino | Austronesian | Malayo-Polynesian | Latin | B1 |
+| Finnish | Uralic | Finnic | Latin | B1 |
 | French | Indo-European | Romance | Latin | B1 |
 | Garhwali | Indo-European | Indo-Aryan | Devanagari | in progress |
 | German | Indo-European | Germanic | Latin | B1 |
@@ -222,7 +222,7 @@ below is written from `decks/index.json` each time the decks change.
 | Lojban | Constructed | None | Latin | in progress |
 | Magahi | Indo-European | Indo-Aryan | Devanagari, Kaithi | in progress |
 | Maithili | Indo-European | Indo-Aryan | Devanagari | A1 |
-| Malay | Austronesian | Malayo-Polynesian | Latin | in progress |
+| Malay | Austronesian | Malayo-Polynesian | Latin | B1 |
 | Malayalam | Dravidian | South | Malayalam | B1 |
 | Mandarin Chinese | Sino-Tibetan | Sinitic | Simplified Hanzi, Traditional Hanzi | B1 |
 | Manipuri | Sino-Tibetan | Tibeto-Burman | Meitei Mayek, Eastern Nagari | in progress |
@@ -238,7 +238,7 @@ below is written from `decks/index.json` each time the decks change.
 | Pashto | Indo-European | Iranian | Perso-Arabic | A1 |
 | Persian | Indo-European | Iranian | Perso-Arabic | B1 |
 | Polish | Indo-European | Slavic | Latin | A2 |
-| Portuguese | Indo-European | Romance | Latin | in progress |
+| Portuguese | Indo-European | Romance | Latin | B1 |
 | Proto-Indo-European | Indo-European | — | Latin | in progress |
 | Punjabi | Indo-European | Indo-Aryan | Gurmukhi, Shahmukhi | A1 |
 | Quechua | Quechuan | — | Latin | in progress |
@@ -254,13 +254,13 @@ below is written from `decks/index.json` each time the decks change.
 | Swedish | Indo-European | Germanic | Latin | in progress |
 | Tamil | Dravidian | South | Tamil | B1 |
 | Telugu | Dravidian | South-Central | Telugu | B1 |
-| Thai | Kra-Dai | Tai | Thai | in progress |
+| Thai | Kra-Dai | Tai | Thai | B1 |
 | Toki Pona | Constructed | None | Latin, Sitelen pona | B1 |
 | Tulu | Dravidian | South | Kannada | in progress |
-| Turkish | Turkic | Oghuz | Latin | in progress |
+| Turkish | Turkic | Oghuz | Latin | B1 |
 | Ukrainian | Indo-European | Slavic | Cyrillic | B1 |
 | Vedic Sanskrit | Indo-European | Indo-Aryan | Devanagari | A1 |
-| Vietnamese | Austroasiatic | Vietic | Latin | in progress |
+| Vietnamese | Austroasiatic | Vietic | Latin | B1 |
 | Yiddish | Indo-European | Germanic | Hebrew | in progress |
 <!-- languages:end -->
 
