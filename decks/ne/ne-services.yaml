@@ -1,0 +1,76 @@
+# Nepali unit services. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py nepali(), phonetic from decks/ne/ne-phonetics.yaml.
+schema: 1
+id: "ne-services"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "services"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-4144"
+    target: "सोधपुछ"
+    reading: "sodhpuch"
+    ipa: "sod̪ʱput͡sʰ"
+    phonetic: "[sod̪ʱput͡sʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    bases: "self"
+  - id: "ne-4202"
+    target: "मर्मत"
+    reading: "marmat"
+    ipa: "mʌrmʌt̪"
+    phonetic: "[mʌrmʌt̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ne-4203"
+    target: "मर्मत गर्नु"
+    reading: "marmat garnu"
+    ipa: "mʌrmʌt̪ ɡʌrnu"
+    phonetic: "[mʌrmʌt̪ ɡʌrnu]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "मर्मत", ref: "ne-4202" }
+      - { word: "गर्नु", ref: "ne-4601" }
+  - id: "ne-4464"
+    target: "पत्र"
+    reading: "patra"
+    ipa: "pʌt̪rʌ"
+    phonetic: "[pʌt̪rʌ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ne-4465"
+    target: "चिठि"
+    reading: "ciṭhi"
+    ipa: "t͡siʈʰi"
+    phonetic: "[t͡siʈʰi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ne-4466"
+    target: "हुण्डि"
+    reading: "huṇḍi"
+    ipa: "ɦunɖi"
+    phonetic: "[ɦunɖi]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ne-4467"
+    target: "अनुबादक"
+    reading: "anubādak"
+    ipa: "ʌnubaːd̪ʌk"
+    phonetic: "[ʌnubaːd̪ʌk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    bases: "self"

@@ -1,0 +1,102 @@
+# Sentences for unit daily-life: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-daily-life-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "daily-life"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7000"
+    target: "शौचालय कहाँ छ?"
+    reading: "śaucālay kahām̐ cha?"
+    ipa: "sʌut͡saːlʌj kʌɦãː t͡sʰʌ"
+    phonetic: "[sʌut͡saːlʌj kʌɦãː t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/12056154"
+    bases:
+      - { word: "शौचालय", ref: "ne-4006" }
+      - { word: "कहाँ", ref: "ne-0137" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7001"
+    target: "मलाई भोक लाग्यो।"
+    reading: "malāī bhok lāgyo."
+    ipa: "mʌlaːi bʱok laːɡjo"
+    phonetic: "[mʌlaːi bʱok laːɡjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11763993"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "भोक", ref: "ne-4009" }
+      - { word: "लाग्यो", ref: "ne-1524" }
+  - id: "ne-7002"
+    target: "मलाई भोक लागेको छ।"
+    reading: "malāī bhok lāgeko cha."
+    ipa: "mʌlaːi bʱok laːɡeko t͡sʰʌ"
+    phonetic: "[mʌlaːi bʱok laːɡeko t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11940178"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "भोक", ref: "ne-4009" }
+      - { word: "लागेको", ref: "ne-1524" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7003"
+    target: "मलाई धेरै भोक लागेको छ।"
+    reading: "malāī dherai bhok lāgeko cha."
+    ipa: "mʌlaːi d̪ʱerʌi bʱok laːɡeko t͡sʰʌ"
+    phonetic: "[mʌlaːi d̪ʱeɾʌi bʱok laːɡeko t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/12208739"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "धेरै", ref: "ne-1700" }
+      - { word: "भोक", ref: "ne-4009" }
+      - { word: "लागेको", ref: "ne-1524" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7004"
+    target: "म आराम गर्न पिउँछु।"
+    reading: "ma ārām garna piũchu."
+    ipa: "mʌ aːraːm ɡʌrnʌ piũt͡sʰu"
+    phonetic: "[mʌ aːɾaːm ɡʌrnʌ piũt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11763571"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "आराम", ref: "ne-4000" }
+      - { word: "गर्न", ref: "ne-4601" }
+      - { word: "पिउँछु", ref: "ne-1502" }
+  - id: "ne-7005"
+    target: "मलाई अझै केही मिनेट चाहिन्छ।"
+    reading: "malāī ajhai kehī mineṭ cāhincha."
+    ipa: "mʌlaːi ʌd͡zʱʌi keɦi mineʈ t͡saːɦint͡sʰʌ"
+    phonetic: "[mʌlaːi ʌd͡zʱʌi keɦi mineʈ t͡saːɦint͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11823350"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "अझै", base: "अझै", reading: "ajhai" }
+      - { word: "केही", ref: "ne-1133" }
+      - { word: "मिनेट", ref: "ne-4008" }
+      - { word: "चाहिन्छ", ref: "ne-1523" }
+  - id: "ne-7006"
+    target: "के तपाईलाई निद्रा लागेको छ?"
+    reading: "ke tapāīlāī nidrā lāgeko cha?"
+    ipa: "ke t̪ʌpaːilaːi nid̪raː laːɡeko t͡sʰʌ"
+    phonetic: "[ke t̪ʌpaːilaːi nid̪raː laːɡeko t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11973428"
+    bases:
+      - { word: "के", ref: "ne-0135" }
+      - { word: "तपाईलाई", ref: "ne-0104" }
+      - { word: "निद्रा", ref: "ne-4001" }
+      - { word: "लागेको", ref: "ne-1524" }
+      - { word: "छ", ref: "ne-4602" }

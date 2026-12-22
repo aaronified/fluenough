@@ -1,0 +1,66 @@
+# Nepali unit environment. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py nepali(), phonetic from decks/ne/ne-phonetics.yaml.
+schema: 1
+id: "ne-environment"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "environment"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-4502"
+    target: "प्रकृति"
+    reading: "prakriti"
+    ipa: "prʌkrit̪i"
+    phonetic: "[prʌkrit̪i]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ne-4503"
+    target: "मानव"
+    reading: "mānav"
+    ipa: "maːnʌw"
+    phonetic: "[maːnʌw]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ne-4505"
+    target: "वन्य"
+    reading: "vanya"
+    ipa: "wʌnjʌ"
+    phonetic: "[wʌnjʌ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ne-4506"
+    target: "मास्नु"
+    reading: "māsnu"
+    ipa: "maːsnu"
+    phonetic: "[maːsnu]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ne-4507"
+    target: "गनाउनु"
+    reading: "ganāunu"
+    ipa: "ɡʌnaːunu"
+    phonetic: "[ɡʌnaːunu]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases: "self"
+  - id: "ne-4508"
+    target: "गन्ध"
+    reading: "gandha"
+    ipa: "ɡʌnd̪ʱʌ"
+    phonetic: "[ɡʌnd̪ʱʌ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    bases: "self"

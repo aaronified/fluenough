@@ -1,0 +1,28 @@
+schema: 1
+id: "ne-en-weather-sentences"
+kind: "layer"
+core: "ne-weather-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Weather: short sentences"
+license: "CC-BY-SA-4.0"
+description: "Short sentences from Tatoeba with words of this unit. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ne-7007":
+    native: "Spring is the season of flowers."
+  "ne-7008":
+    native: "It will be hot tomorrow."
+  "ne-7009":
+    native: "It was hot yesterday."
+  "ne-7010":
+    native: "How will the weather be tomorrow?"
+  "ne-7011":
+    native: "I hate going outside in the winter."
+  "ne-7012":
+    native: "I hate going outside in the winter."
+  "ne-7013":
+    native: "How was your winter?"
+  "ne-7014":
+    native: "If the weather's fine, let's do that."
+    bases:
+      "त्यसो": { meaning: "so, that way" }

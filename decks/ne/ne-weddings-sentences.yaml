@@ -1,0 +1,65 @@
+# Sentences for unit weddings: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-weddings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "weddings"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7102"
+    target: "तिम्री श्रीमतीको नाम के हो?"
+    reading: "timrī śrīmtīko nām ke ho?"
+    ipa: "t̪imri srimt̪iko naːm ke ɦo"
+    phonetic: "[t̪imri srimt̪iko naːm ke ɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/12170726"
+    bases:
+      - { word: "तिम्री", ref: "ne-1100" }
+      - { word: "श्रीमतीको", ref: "ne-4541" }
+      - { word: "नाम", ref: "ne-0129" }
+      - { word: "के", ref: "ne-0135" }
+      - { word: "हो", ref: "ne-4602" }
+  - id: "ne-7103"
+    target: "उसले मेरो भाइसँग विवाह गर्यो।"
+    reading: "usle mero bhāisam̐g vivāh garyo."
+    ipa: "usle mero bʱaːisʌ̃ɡ biwaːɦ ɡʌrjo"
+    phonetic: "[usle meɾo bʱaːisʌ̃ɡ biwaːɦ ɡʌrjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11864564"
+    bases:
+      - { word: "उसले", ref: "ne-1129" }
+      - { word: "मेरो", ref: "ne-0103" }
+      - { word: "भाइसँग", ref: "ne-0120" }
+      - { word: "विवाह", ref: "ne-4535" }
+      - { word: "गर्यो", ref: "ne-4601" }
+  - id: "ne-7104"
+    target: "मेरी श्रीमतीको नाम मेरी हो।"
+    reading: "merī śrīmtīko nām merī ho."
+    ipa: "meri srimt̪iko naːm meri ɦo"
+    phonetic: "[meɾi srimt̪iko naːm meɾi ɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/12170727"
+    bases:
+      - { word: "मेरी", ref: "ne-0103" }
+      - { word: "श्रीमतीको", ref: "ne-4541" }
+      - { word: "नाम", ref: "ne-0129" }
+      - { word: "हो", ref: "ne-4602" }
+  - id: "ne-7105"
+    target: "मैले टमकी श्रीमतीको नाम बिर्सिए।"
+    reading: "maile ṭamkī śrīmtīko nām birsie."
+    ipa: "mʌile ʈʌmki srimt̪iko naːm birsie"
+    phonetic: "[mʌile ʈʌmki srimt̪iko naːm birsie]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/12170731"
+    bases:
+      - { word: "मैले", ref: "ne-1125" }
+      - { word: "टमकी", base: "टम", reading: "ṭam" }
+      - { word: "श्रीमतीको", ref: "ne-4541" }
+      - { word: "नाम", ref: "ne-0129" }
+      - { word: "बिर्सिए", ref: "ne-2124" }

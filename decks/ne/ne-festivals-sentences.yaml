@@ -1,0 +1,92 @@
+# Sentences for unit festivals: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-festivals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "festivals"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7039"
+    target: "बुबाको दिनको शुभकामना!"
+    reading: "bubāko dinko śubhkāmnā!"
+    ipa: "bubaːko d̪inko subʱkaːmnaː"
+    phonetic: "[bubaːko d̪inko subʱkaːmnaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11855670"
+    bases:
+      - { word: "बुबाको", ref: "ne-0119" }
+      - { word: "दिनको", ref: "ne-1904" }
+      - { word: "शुभकामना", ref: "ne-4049" }
+  - id: "ne-7040"
+    target: "जन्मदिनको शुभकामना!"
+    reading: "janmadinko śubhkāmnā!"
+    ipa: "d͡zʌnmʌd̪inko subʱkaːmnaː"
+    phonetic: "[d͡zʌnmʌd̪inko subʱkaːmnaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11864822"
+    bases:
+      - { word: "जन्मदिनको", ref: "ne-1406" }
+      - { word: "शुभकामना", ref: "ne-4049" }
+  - id: "ne-7041"
+    target: "जन्मदिनको शुभकामना बुबा।"
+    reading: "janmadinko śubhkāmnā bubā."
+    ipa: "d͡zʌnmʌd̪inko subʱkaːmnaː bubaː"
+    phonetic: "[d͡zʌnmʌd̪inko subʱkaːmnaː bubaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11864825"
+    bases:
+      - { word: "जन्मदिनको", ref: "ne-1406" }
+      - { word: "शुभकामना", ref: "ne-4049" }
+      - { word: "बुबा", ref: "ne-0119" }
+  - id: "ne-7042"
+    target: "जन्मदिनको शुभकामना, आमा।"
+    reading: "janmadinko śubhkāmnā, āmā."
+    ipa: "d͡zʌnmʌd̪inko subʱkaːmnaː aːmaː"
+    phonetic: "[d͡zʌnmʌd̪inko subʱkaːmnaː aːmaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11864826"
+    bases:
+      - { word: "जन्मदिनको", ref: "ne-1406" }
+      - { word: "शुभकामना", ref: "ne-4049" }
+      - { word: "आमा", ref: "ne-0118" }
+  - id: "ne-7043"
+    target: "शुभ प्रभात!"
+    reading: "śubh prabhāt!"
+    ipa: "subʱ prʌbʱaːt̪"
+    phonetic: "[subʱ prʌbʱaːt̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/1897956"
+    bases:
+      - { word: "शुभ", ref: "ne-4048" }
+      - { word: "प्रभात", base: "प्रभात", reading: "prabhāt" }
+  - id: "ne-7044"
+    target: "सबैलाई शुभ रात्री!"
+    reading: "sabailāī śubh rātrī!"
+    ipa: "sʌbʌilaːi subʱ raːt̪ri"
+    phonetic: "[sʌbʌilaːi subʱ raːt̪ri]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11846244"
+    bases:
+      - { word: "सबैलाई", ref: "ne-1134" }
+      - { word: "शुभ", ref: "ne-4048" }
+      - { word: "रात्री", base: "रात्री", reading: "rātrī" }
+  - id: "ne-7045"
+    target: "शुभ रात्रि, आमा।"
+    reading: "śubh rātri, āmā."
+    ipa: "subʱ raːt̪ri aːmaː"
+    phonetic: "[subʱ raːt̪ri aːmaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11846246"
+    bases:
+      - { word: "शुभ", ref: "ne-4048" }
+      - { word: "रात्रि", base: "रात्रि", reading: "rātri" }
+      - { word: "आमा", ref: "ne-0118" }

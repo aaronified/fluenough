@@ -1,0 +1,47 @@
+# Sentences for unit shopping: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-shopping-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+theme: "shopping"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7099"
+    target: "त्यो नक्कली हो।"
+    reading: "tyo nakkalī ho."
+    ipa: "t̪jo nʌkkʌli ɦo"
+    phonetic: "[t̪jo nʌkkʌli ɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/12130424"
+    bases:
+      - { word: "त्यो", ref: "ne-1106" }
+      - { word: "नक्कली", ref: "ne-4072" }
+      - { word: "हो", ref: "ne-4602" }
+  - id: "ne-7100"
+    target: "म चीज खान्छु।"
+    reading: "ma cīj khānchu."
+    ipa: "mʌ t͡sid͡z kʰaːnt͡sʰu"
+    phonetic: "[mʌ t͡sid͡z kʰaːnt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11929516"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "चीज", ref: "ne-4071" }
+      - { word: "खान्छु", ref: "ne-4603" }
+  - id: "ne-7101"
+    target: "बिस्तारै, चीजहरू राम्रो हुँदैछन्।"
+    reading: "bistārai, cījharū rāmro hũdaichan."
+    ipa: "bist̪aːrʌi t͡sid͡zɦʌru raːmro ɦũd̪ʌit͡sʰʌn"
+    phonetic: "[bist̪aːɾʌi t͡sid͡zɦʌɾu raːmro ɦũd̪ʌit͡sʰʌn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11866386"
+    bases:
+      - { word: "बिस्तारै", base: "बिस्तारै", reading: "bistārai" }
+      - { word: "चीजहरू", ref: "ne-4071" }
+      - { word: "राम्रो", ref: "ne-0130" }
+      - { word: "हुँदैछन्", ref: "ne-4602" }
