@@ -1,0 +1,70 @@
+schema: 1
+id: "sv-shopping-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+theme: "shopping"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10039"
+    target: "Jag har lånat en bil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #880461 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/880461)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "har", ref: "sv-0159" }, { word: "lånat", ref: "sv-1167" }, { word: "en", base: "en" }, { word: "bil", ref: "sv-0572" }]
+  - id: "sv-10040"
+    target: "Den här tidningen är gratis."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3846254 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3846254)" }
+    bases: [{ word: "Den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "tidningen", ref: "sv-0673" }, { word: "är", ref: "sv-0158" }, { word: "gratis", ref: "sv-1140" }]
+  - id: "sv-10041"
+    target: "Detta handlar inte om dig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3869729 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3869729)" }
+    bases: [{ word: "Detta", ref: "sv-0064" }, { word: "handlar", ref: "sv-1149" }, { word: "inte", ref: "sv-0269" }, { word: "om", ref: "sv-0425" }, { word: "dig", ref: "sv-0051" }]
+  - id: "sv-10042"
+    target: "Lampan måste fyllas med olja."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4335567 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4335567)" }
+    bases: [{ word: "Lampan", ref: "sv-0686" }, { word: "måste", ref: "sv-0170" }, { word: "fyllas", ref: "sv-1168" }, { word: "med", ref: "sv-0423" }, { word: "olja", ref: "sv-0512" }]
+  - id: "sv-10043"
+    target: "Jag har en lista här."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4343639 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4343639)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "har", ref: "sv-0159" }, { word: "en", base: "en" }, { word: "lista", ref: "sv-1159" }, { word: "här", ref: "sv-0252" }]
+  - id: "sv-10044"
+    target: "Du måste prova det här."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4343723 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4343723)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "måste", ref: "sv-0170" }, { word: "prova", ref: "sv-1141" }, { word: "det", ref: "sv-0044" }, { word: "här", ref: "sv-0252" }]
+  - id: "sv-10045"
+    target: "Jag måste byta om nu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4445986 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4445986)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "måste", ref: "sv-0170" }, { word: "byta", ref: "sv-1142" }, { word: "om", ref: "sv-0425" }, { word: "nu", ref: "sv-0256" }]
+  - id: "sv-10046"
+    target: "Jag behöver en kartong ägg."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10601232 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10601232)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "behöver", ref: "sv-0181" }, { word: "en", base: "en" }, { word: "kartong", ref: "sv-1157" }, { word: "ägg", ref: "sv-0477" }]
+  - id: "sv-10047"
+    target: "Tom behöver en större storlek."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10692794 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10692794)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "behöver", ref: "sv-0181" }, { word: "en", base: "en" }, { word: "större", ref: "sv-0324" }, { word: "storlek", ref: "sv-1139" }]
+  - id: "sv-10048"
+    target: "Jag gav alltid Tom rabatt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12097088 by johanrhg, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12097088)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "gav", ref: "sv-0173" }, { word: "alltid", ref: "sv-0260" }, { word: "Tom", ref: "sv-0356" }, { word: "rabatt", ref: "sv-1131" }]

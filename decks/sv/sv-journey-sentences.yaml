@@ -1,0 +1,70 @@
+schema: 1
+id: "sv-journey-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+theme: "journey"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10139"
+    target: "Är den här platsen upptagen?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #899362 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/899362)" }
+    bases: [{ word: "Är", ref: "sv-0158" }, { word: "den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "platsen", ref: "sv-1656" }, { word: "upptagen", ref: "sv-1594" }]
+  - id: "sv-10140"
+    target: "Tåget avgår om tio minuter."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1125869 by Spraaksugen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1125869)" }
+    bases: [{ word: "Tåget", ref: "sv-0574" }, { word: "avgår", ref: "sv-1640" }, { word: "om", ref: "sv-0425" }, { word: "tio", ref: "sv-0117" }, { word: "minuter", ref: "sv-0394" }]
+  - id: "sv-10141"
+    target: "Vi går tillbaka till skeppet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1963880 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1963880)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "går", ref: "sv-0161" }, { word: "tillbaka", ref: "sv-0559" }, { word: "till", ref: "sv-0420" }, { word: "skeppet", ref: "sv-1644" }]
+  - id: "sv-10142"
+    target: "Han är en dålig chaufför."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2502133 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2502133)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "dålig", ref: "sv-0332" }, { word: "chaufför", ref: "sv-1645" }]
+  - id: "sv-10143"
+    target: "Jag hade en bra semester."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4343537 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4343537)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "hade", ref: "sv-0159" }, { word: "en", base: "en" }, { word: "bra", ref: "sv-0008" }, { word: "semester", ref: "sv-1689" }]
+  - id: "sv-10144"
+    target: "Kan jag köra dig hem?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4347249 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4347249)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "jag", ref: "sv-0003" }, { word: "köra", ref: "sv-1681" }, { word: "dig", ref: "sv-0051" }, { word: "hem", ref: "sv-0286" }]
+  - id: "sv-10145"
+    target: "Jag hjälpte Tom en gång."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4349382 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4349382)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "hjälpte", ref: "sv-0200" }, { word: "Tom", ref: "sv-0356" }, { word: "en", base: "en" }, { word: "gång", ref: "sv-1657" }]
+  - id: "sv-10146"
+    target: "Du har gått över gränsen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5120815 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5120815)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "har", ref: "sv-0159" }, { word: "gått", ref: "sv-0161" }, { word: "över", ref: "sv-0427" }, { word: "gränsen", ref: "sv-1690" }]
+  - id: "sv-10147"
+    target: "En bil har fyra hjul."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9715615 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9715615)" }
+    bases: [{ word: "En", base: "en" }, { word: "bil", ref: "sv-0572" }, { word: "har", ref: "sv-0159" }, { word: "fyra", ref: "sv-0111" }, { word: "hjul", ref: "sv-1676" }]
+  - id: "sv-10148"
+    target: "Nu är det min tur."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11908702 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11908702)" }
+    bases: [{ word: "Nu", ref: "sv-0256" }, { word: "är", ref: "sv-0158" }, { word: "det", ref: "sv-0044" }, { word: "min", ref: "sv-0057" }, { word: "tur", ref: "sv-1637" }]

@@ -1,0 +1,70 @@
+schema: 1
+id: "sv-hobbies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+theme: "hobbies"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10089"
+    target: "Hon har en fin docka."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #929925 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/929925)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "har", ref: "sv-0159" }, { word: "en", base: "en" }, { word: "fin", ref: "sv-0377" }, { word: "docka", ref: "sv-1394" }]
+  - id: "sv-10090"
+    target: "Hon spelade piano tillräckligt bra."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1135416 by arahlen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1135416)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "spelade", ref: "sv-0212" }, { word: "piano", ref: "sv-1400" }, { word: "tillräckligt", ref: "sv-0323" }, { word: "bra", ref: "sv-0008" }]
+  - id: "sv-10091"
+    target: "Jag är dålig på tennis."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1498044 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1498044)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "är", ref: "sv-0158" }, { word: "dålig", ref: "sv-0332" }, { word: "på", ref: "sv-0418" }, { word: "tennis", ref: "sv-1363" }]
+  - id: "sv-10092"
+    target: "Jag vill ha en gitarr."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1996397 by Ribon, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1996397)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "vill", ref: "sv-0168" }, { word: "ha", ref: "sv-0159" }, { word: "en", base: "en" }, { word: "gitarr", ref: "sv-1399" }]
+  - id: "sv-10093"
+    target: "Hade du roligt på matchen?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2001601 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2001601)" }
+    bases: [{ word: "Hade", ref: "sv-0159" }, { word: "du", ref: "sv-0004" }, { word: "roligt", ref: "sv-0373" }, { word: "på", ref: "sv-0418" }, { word: "matchen", ref: "sv-1386" }]
+  - id: "sv-10094"
+    target: "Jag gillade den där filmen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2043757 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2043757)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "gillade", ref: "sv-0183" }, { word: "den", ref: "sv-0043" }, { word: "där", ref: "sv-0253" }, { word: "filmen", ref: "sv-1396" }]
+  - id: "sv-10095"
+    target: "Vad mer kan jag förlora?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4328474 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4328474)" }
+    bases: [{ word: "Vad", ref: "sv-0031" }, { word: "mer", ref: "sv-0270" }, { word: "kan", ref: "sv-0169" }, { word: "jag", ref: "sv-0003" }, { word: "förlora", ref: "sv-1390" }]
+  - id: "sv-10096"
+    target: "Han tycker mycket om fotboll."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4328520 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4328520)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "tycker", ref: "sv-0177" }, { word: "mycket", ref: "sv-0270" }, { word: "om", ref: "sv-0425" }, { word: "fotboll", ref: "sv-1361" }]
+  - id: "sv-10097"
+    target: "Vad tyckte du om konserten?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4371323 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4371323)" }
+    bases: [{ word: "Vad", ref: "sv-0031" }, { word: "tyckte", ref: "sv-0177" }, { word: "du", ref: "sv-0004" }, { word: "om", ref: "sv-0425" }, { word: "konserten", ref: "sv-1398" }]
+  - id: "sv-10098"
+    target: "Hon kan sy mycket bra."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10670584 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10670584)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "kan", ref: "sv-0169" }, { word: "sy", ref: "sv-1414" }, { word: "mycket", ref: "sv-0270" }, { word: "bra", ref: "sv-0008" }]

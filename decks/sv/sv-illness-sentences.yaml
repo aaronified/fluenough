@@ -1,0 +1,70 @@
+schema: 1
+id: "sv-illness-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+theme: "illness"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10049"
+    target: "Jag hade väldigt hög feber."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #403465 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/403465)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "hade", ref: "sv-0159" }, { word: "väldigt", ref: "sv-0272" }, { word: "hög", ref: "sv-0388" }, { word: "feber", ref: "sv-1185" }]
+  - id: "sv-10050"
+    target: "Det är inte en sjukdom."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3009052 by ajje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3009052)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "en", base: "en" }, { word: "sjukdom", ref: "sv-1184" }]
+  - id: "sv-10051"
+    target: "Du är en bra doktor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3840622 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3840622)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "bra", ref: "sv-0008" }, { word: "doktor", ref: "sv-1212" }]
+  - id: "sv-10052"
+    target: "Jag började svettas om händerna."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3942752 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3942752)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "började", ref: "sv-0204" }, { word: "svettas", ref: "sv-1219" }, { word: "om", ref: "sv-0425" }, { word: "händerna", ref: "sv-0610" }]
+  - id: "sv-10053"
+    target: "Jag behöver den där medicinen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4354257 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4354257)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "behöver", ref: "sv-0181" }, { word: "den", ref: "sv-0043" }, { word: "där", ref: "sv-0253" }, { word: "medicinen", ref: "sv-1206" }]
+  - id: "sv-10054"
+    target: "Det är inte ett virus."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9865668 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9865668)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "ett", base: "en" }, { word: "virus", ref: "sv-1226" }]
+  - id: "sv-10055"
+    target: "Vi behöver en ambulans."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #489489 by adjusting, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/489489)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "behöver", ref: "sv-0181" }, { word: "en", base: "en" }, { word: "ambulans", ref: "sv-1214" }]
+  - id: "sv-10056"
+    target: "Jag blöder om knät."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1669997 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1669997)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "blöder", ref: "sv-1202" }, { word: "om", ref: "sv-0425" }, { word: "knät", ref: "sv-0618" }]
+  - id: "sv-10057"
+    target: "Vi måste operera med det samma."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3718759 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3718759)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "måste", ref: "sv-0170" }, { word: "operera", ref: "sv-1217" }, { word: "med", ref: "sv-0423" }, { word: "det", ref: "sv-0044" }, { word: "samma", ref: "sv-0302" }]
+  - id: "sv-10058"
+    target: "Är du fortfarande yr?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4317388 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4317388)" }
+    bases: [{ word: "Är", ref: "sv-0158" }, { word: "du", ref: "sv-0004" }, { word: "fortfarande", ref: "sv-0267" }, { word: "yr", ref: "sv-1218" }]

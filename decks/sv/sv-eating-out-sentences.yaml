@@ -1,0 +1,40 @@
+schema: 1
+id: "sv-eating-out-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+theme: "eating-out"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10059"
+    target: "Hur smakar den här soppan?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #892792 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/892792)" }
+    bases: [{ word: "Hur", ref: "sv-0038" }, { word: "smakar", ref: "sv-1243" }, { word: "den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "soppan", ref: "sv-0486" }]
+  - id: "sv-10060"
+    target: "Kan jag få se på matsedeln?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #880543 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/880543)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "jag", ref: "sv-0003" }, { word: "få", ref: "sv-0171" }, { word: "se", ref: "sv-0163" }, { word: "på", ref: "sv-0418" }, { word: "matsedeln", ref: "sv-1236" }]
+  - id: "sv-10061"
+    target: "Det är en meny."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10687036 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10687036)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "meny", ref: "sv-1235" }]
+  - id: "sv-10062"
+    target: "Tom vill ha efterrätt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11852645 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11852645)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "vill", ref: "sv-0168" }, { word: "ha", ref: "sv-0159" }, { word: "efterrätt", ref: "sv-1241" }]
+  - id: "sv-10063"
+    target: "Fick du notan?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10080226 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10080226)" }
+    bases: [{ word: "Fick", ref: "sv-0171" }, { word: "du", ref: "sv-0004" }, { word: "notan", ref: "sv-1238" }]
