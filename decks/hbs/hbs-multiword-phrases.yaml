@@ -75,15 +75,6 @@ cards:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "dobar", ref: "hbs-0009" }, { word: "dan", ref: "hbs-0332" }]
   - id: "hbs-6307"
-    target: "dobra večer"
-    pos: "phrase"
-    level: "B1"
-    target_scripts: { cyrillic: "добра вечер" }
-    modes: ["recognition", "listening", "production"]
-    notes:
-      - { id: "u1", kind: "usage" }
-    bases: [{ word: "dobra", ref: "hbs-0218" }, { word: "večer", ref: "hbs-0336" }]
-  - id: "hbs-6308"
     target: "dobro jutro"
     ipa: "dǒbro jûtro"
     pos: "phrase"
@@ -92,8 +83,8 @@ cards:
     modes: ["recognition", "listening", "production"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "dobro", ref: "hbs-0218" }, { word: "jutro", ref: "hbs-0334" }]
-  - id: "hbs-6309"
+    bases: [{ word: "dobro", ref: "hbs-0009" }, { word: "jutro", ref: "hbs-0334" }]
+  - id: "hbs-6308"
     target: "dobro veče"
     pos: "phrase"
     level: "B1"
@@ -101,8 +92,8 @@ cards:
     modes: ["recognition", "listening", "production"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "dobro", ref: "hbs-0218" }, { word: "veče", ref: "hbs-0336" }]
-  - id: "hbs-6310"
+    bases: [{ word: "dobro", ref: "hbs-0009" }, { word: "veče", ref: "hbs-0336" }]
+  - id: "hbs-6309"
     target: "dođoh, videh, pobedih"
     pos: "phrase"
     level: "B1"
@@ -111,7 +102,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "dođoh", ref: "hbs-0165" }, { word: "videh", ref: "hbs-0166" }, { word: "pobedih", ref: "hbs-2777" }]
-  - id: "hbs-6311"
+  - id: "hbs-6310"
     target: "džaba ste krečili"
     pos: "phrase"
     level: "B1"
@@ -120,7 +111,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "džaba", base: "džaba" }, { word: "ste", ref: "hbs-0162" }, { word: "krečili", base: "krečiti" }]
-  - id: "hbs-6312"
+  - id: "hbs-6311"
     target: "gde je Bog rekao laku noć"
     pos: "phrase"
     level: "B1"
@@ -129,7 +120,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "gde", ref: "hbs-0033" }, { word: "je", ref: "hbs-0162" }, { word: "Bog", base: "bog" }, { word: "rekao", ref: "hbs-0176" }, { word: "laku", ref: "hbs-0278" }, { word: "noć", ref: "hbs-0333" }]
-  - id: "hbs-6313"
+  - id: "hbs-6312"
     target: "imam pitanje"
     pos: "phrase"
     level: "B1"
@@ -138,7 +129,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "imam", ref: "hbs-0163" }, { word: "pitanje", ref: "hbs-1337" }]
-  - id: "hbs-6314"
+  - id: "hbs-6313"
     target: "ja te volim"
     pos: "phrase"
     level: "B1"
@@ -147,16 +138,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "ja", ref: "hbs-0006" }, { word: "te", ref: "hbs-0007" }, { word: "volim", ref: "hbs-0180" }]
-  - id: "hbs-6315"
-    target: "jesti komu iz ruke"
-    pos: "phrase"
-    level: "B1"
-    target_scripts: { cyrillic: "јести кому из руке" }
-    modes: ["recognition", "listening", "production"]
-    notes:
-      - { id: "u1", kind: "usage" }
-    bases: [{ word: "jesti", ref: "hbs-0172" }, { word: "komu", ref: "hbs-0031" }, { word: "iz", ref: "hbs-0366" }, { word: "ruke", ref: "hbs-0599" }]
-  - id: "hbs-6316"
+  - id: "hbs-6314"
     target: "još kako"
     pos: "phrase"
     level: "B1"
@@ -165,7 +147,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "još", ref: "hbs-0211" }, { word: "kako", ref: "hbs-0035" }]
-  - id: "hbs-6317"
+  - id: "hbs-6315"
     target: "kad na vrbi rodi grožđe"
     pos: "phrase"
     level: "B1"
@@ -174,7 +156,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "kad", ref: "hbs-0034" }, { word: "na", ref: "hbs-0362" }, { word: "vrbi", ref: "hbs-1749" }, { word: "rodi", ref: "hbs-2168" }, { word: "grožđe", ref: "hbs-0496" }]
-  - id: "hbs-6318"
+  - id: "hbs-6316"
     target: "kako da ne"
     pos: "phrase"
     level: "B1"
@@ -183,7 +165,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "kako", ref: "hbs-0035" }, { word: "da", base: "da" }, { word: "ne", ref: "hbs-0002" }]
-  - id: "hbs-6319"
+  - id: "hbs-6317"
     target: "kako si"
     pos: "phrase"
     level: "B1"
@@ -192,7 +174,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "kako", ref: "hbs-0035" }, { word: "si", ref: "hbs-0162" }]
-  - id: "hbs-6320"
+  - id: "hbs-6318"
     target: "kako ste"
     pos: "phrase"
     level: "B1"
@@ -201,7 +183,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "kako", ref: "hbs-0035" }, { word: "ste", ref: "hbs-0162" }]
-  - id: "hbs-6321"
+  - id: "hbs-6319"
     target: "kao grom iz vedra neba"
     pos: "phrase"
     level: "B1"
@@ -210,16 +192,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "kao", base: "kao" }, { word: "grom", base: "grom" }, { word: "iz", ref: "hbs-0366" }, { word: "vedra", ref: "hbs-1051" }, { word: "neba", ref: "hbs-1030" }]
-  - id: "hbs-6322"
-    target: "kapu krojiti"
-    pos: "phrase"
-    level: "B1"
-    target_scripts: { cyrillic: "капу кројити" }
-    modes: ["recognition", "listening", "production"]
-    notes:
-      - { id: "u1", kind: "usage" }
-    bases: [{ word: "kapu", ref: "hbs-0712" }, { word: "krojiti", base: "krojiti" }]
-  - id: "hbs-6323"
+  - id: "hbs-6320"
     target: "klin se klinom izbija"
     ipa: "klîn se klînom ǐzbiːjaː"
     pos: "phrase"
@@ -229,7 +202,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "klin", base: "klin" }, { word: "se", ref: "hbs-0062" }, { word: "klinom", base: "klin" }, { word: "izbija", base: "izbijati" }]
-  - id: "hbs-6324"
+  - id: "hbs-6321"
     target: "koliko dugo"
     pos: "phrase"
     level: "B1"
@@ -237,8 +210,8 @@ cards:
     modes: ["recognition", "listening", "production"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "koliko", ref: "hbs-0038" }, { word: "dugo", ref: "hbs-1174" }]
-  - id: "hbs-6325"
+    bases: [{ word: "koliko", ref: "hbs-0038" }, { word: "dugo", base: "dug" }]
+  - id: "hbs-6322"
     target: "laku noć"
     pos: "phrase"
     level: "B1"
@@ -247,7 +220,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "laku", ref: "hbs-0278" }, { word: "noć", ref: "hbs-0333" }]
-  - id: "hbs-6326"
+  - id: "hbs-6323"
     target: "malo sutra"
     pos: "phrase"
     level: "B1"
@@ -256,7 +229,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "malo", ref: "hbs-0217" }, { word: "sutra", ref: "hbs-0203" }]
-  - id: "hbs-6327"
+  - id: "hbs-6324"
     target: "mirna Bosna"
     pos: "phrase"
     level: "B1"
@@ -265,7 +238,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "mirna", ref: "hbs-1776" }, { word: "Bosna", ref: "hbs-1909" }]
-  - id: "hbs-6328"
+  - id: "hbs-6325"
     target: "na kraju krajeva"
     pos: "phrase"
     level: "B1"
@@ -274,7 +247,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "na", ref: "hbs-0362" }, { word: "kraju", ref: "hbs-0387" }, { word: "krajeva", ref: "hbs-0387" }]
-  - id: "hbs-6329"
+  - id: "hbs-6326"
     target: "na primer"
     pos: "phrase"
     level: "B1"
@@ -283,16 +256,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "na", ref: "hbs-0362" }, { word: "primer", ref: "hbs-2207" }]
-  - id: "hbs-6330"
-    target: "na primjer"
-    pos: "phrase"
-    level: "B1"
-    target_scripts: { cyrillic: "на примјер" }
-    modes: ["recognition", "listening", "production"]
-    notes:
-      - { id: "u1", kind: "usage" }
-    bases: [{ word: "na", ref: "hbs-0362" }, { word: "primjer", base: "primjer" }]
-  - id: "hbs-6331"
+  - id: "hbs-6327"
     target: "nije šija nego vrat"
     pos: "phrase"
     level: "B1"
@@ -301,7 +265,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "nije", ref: "hbs-0162" }, { word: "šija", base: "šija" }, { word: "nego", base: "nego" }, { word: "vrat", ref: "hbs-0597" }]
-  - id: "hbs-6332"
+  - id: "hbs-6328"
     target: "od megdana"
     pos: "phrase"
     level: "B1"
@@ -310,7 +274,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "od", ref: "hbs-0365" }, { word: "megdana", base: "megdan" }]
-  - id: "hbs-6333"
+  - id: "hbs-6329"
     target: "oko za oko, zub za zub"
     ipa: "ôko za ôko | zûːb za zûːb"
     pos: "phrase"
@@ -320,7 +284,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "oko", ref: "hbs-0592" }, { word: "za", ref: "hbs-0368" }, { word: "zub", ref: "hbs-0596" }]
-  - id: "hbs-6334"
+  - id: "hbs-6330"
     target: "promašiti ceo fudbal"
     pos: "phrase"
     level: "B1"
@@ -329,7 +293,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "promašiti", base: "promašiti" }, { word: "ceo", ref: "hbs-0243" }, { word: "fudbal", ref: "hbs-2873" }]
-  - id: "hbs-6335"
+  - id: "hbs-6331"
     target: "pun kao oko"
     pos: "phrase"
     level: "B1"
@@ -338,25 +302,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "pun", ref: "hbs-0254" }, { word: "kao", base: "kao" }, { word: "oko", ref: "hbs-0592" }]
-  - id: "hbs-6336"
-    target: "ravno do Kosova"
-    pos: "phrase"
-    level: "B1"
-    target_scripts: { cyrillic: "равно до Косова" }
-    modes: ["recognition", "listening", "production"]
-    notes:
-      - { id: "u1", kind: "usage" }
-    bases: [{ word: "ravno", base: "ravno" }, { word: "do", ref: "hbs-0364" }, { word: "Kosova", base: "kos" }]
-  - id: "hbs-6337"
-    target: "ravno do mora"
-    pos: "phrase"
-    level: "B1"
-    target_scripts: { cyrillic: "равно до мора" }
-    modes: ["recognition", "listening", "production"]
-    notes:
-      - { id: "u1", kind: "usage" }
-    bases: [{ word: "ravno", base: "ravno" }, { word: "do", ref: "hbs-0364" }, { word: "mora", ref: "hbs-0170" }]
-  - id: "hbs-6338"
+  - id: "hbs-6332"
     target: "srećan put"
     pos: "phrase"
     level: "B1"
@@ -365,7 +311,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "srećan", ref: "hbs-0293" }, { word: "put", ref: "hbs-0560" }]
-  - id: "hbs-6339"
+  - id: "hbs-6333"
     target: "srećan rođendan"
     pos: "phrase"
     level: "B1"
@@ -374,7 +320,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "srećan", ref: "hbs-0293" }, { word: "rođendan", ref: "hbs-1094" }]
-  - id: "hbs-6340"
+  - id: "hbs-6334"
     target: "takav je život"
     pos: "phrase"
     level: "B1"
@@ -383,7 +329,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "takav", base: "takav" }, { word: "je", ref: "hbs-0162" }, { word: "život", ref: "hbs-3140" }]
-  - id: "hbs-6341"
+  - id: "hbs-6335"
     target: "to jest"
     pos: "phrase"
     level: "B1"
@@ -391,8 +337,8 @@ cards:
     modes: ["recognition", "listening", "production"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "to", base: "to" }, { word: "jest", ref: "hbs-0162" }]
-  - id: "hbs-6342"
+    bases: [{ word: "to", base: "taj" }, { word: "jest", ref: "hbs-0162" }]
+  - id: "hbs-6336"
     target: "u međuvremenu"
     pos: "phrase"
     level: "B1"
@@ -401,7 +347,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "u", ref: "hbs-0361" }, { word: "međuvremenu", base: "međuvreme" }]
-  - id: "hbs-6343"
+  - id: "hbs-6337"
     target: "u najmanju ruku"
     ipa: "u nǎjmaɲu rǔːku"
     pos: "phrase"
@@ -411,7 +357,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "u", ref: "hbs-0361" }, { word: "najmanju", ref: "hbs-0265" }, { word: "ruku", ref: "hbs-0599" }]
-  - id: "hbs-6344"
+  - id: "hbs-6338"
     target: "u potpunosti"
     pos: "phrase"
     level: "B1"
@@ -420,7 +366,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "u", ref: "hbs-0361" }, { word: "potpunosti", base: "potpunost" }]
-  - id: "hbs-6345"
+  - id: "hbs-6339"
     target: "volim te"
     pos: "phrase"
     level: "B1"
@@ -429,7 +375,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "volim", ref: "hbs-0180" }, { word: "te", ref: "hbs-0007" }]
-  - id: "hbs-6346"
+  - id: "hbs-6340"
     target: "za sada"
     pos: "phrase"
     level: "B1"
@@ -438,7 +384,7 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "za", ref: "hbs-0368" }, { word: "sada", ref: "hbs-0200" }]
-  - id: "hbs-6347"
+  - id: "hbs-6341"
     target: "zdravo đaci"
     pos: "phrase"
     level: "B1"
@@ -447,13 +393,3 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "zdravo", ref: "hbs-0003" }, { word: "đaci", base: "đak" }]
-  - id: "hbs-6348"
-    target: "čovječe ne ljuti se"
-    ipa: "t͡ʃôʋjet͡ʃe ne‿ʎǔːti‿se"
-    pos: "phrase"
-    level: "B1"
-    target_scripts: { cyrillic: "човјече не љути се" }
-    modes: ["recognition", "listening", "production"]
-    notes:
-      - { id: "u1", kind: "usage" }
-    bases: [{ word: "čovječe", base: "ljudi" }, { word: "ne", ref: "hbs-0002" }, { word: "ljuti", ref: "hbs-0301" }, { word: "se", ref: "hbs-0062" }]
