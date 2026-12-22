@@ -1,0 +1,185 @@
+schema: 1
+id: "pa-multiword-idioms"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", scripts: ["gurmukhi", "shahmukhi"], tts: "pa-IN", icon: "ਪੰ" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Punjabi entries (CC BY-SA), kaikki.org dump of 2026-12-22"
+genre: "multiword"
+pattern_family: "phrasal"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "pa-22039"
+    target: "ਖਿਆਲੀ ਪੁਲਾਉ"
+    reading: "khiālī pulāu"
+    ipa: "kʰɪaːliː pʊlaːʊ"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਖਿਆਲੀ", base: "ਖਿਆਲੀ", reading: "khiālī" }, { word: "ਪੁਲਾਉ", base: "ਪੁਲਾਉ", reading: "pulāu" }]
+  - id: "pa-22040"
+    target: "ਕਿਤਾਬੀ ਕੀੜਾ"
+    reading: "kitābī kīṛā"
+    ipa: "kɪt̪aːbiː kiːɽaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਕਿਤਾਬੀ", base: "ਕਿਤਾਬੀ", reading: "kitābī" }, { word: "ਕੀੜਾ", base: "ਕੀੜਾ", reading: "kīṛā" }]
+  - id: "pa-22041"
+    target: "ਸਫ਼ੈਦ ਹਾਥੀ"
+    reading: "safaid hāthī"
+    ipa: "səfɛːd̪ ɦaːt̪ʰiː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸਫ਼ੈਦ", base: "ਸਫ਼ੈਦ", reading: "safaid" }, { word: "ਹਾਥੀ", ref: "pa-5616" }]
+  - id: "pa-22042"
+    target: "ਫਸਲੀ ਬਟੇਰਾ"
+    reading: "phaslī baṭerā"
+    ipa: "pʰəsliː bəʈeːɾaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਬਟੇਰਾ", base: "ਬਟੇਰਾ", reading: "baṭerā" }]
+  - id: "pa-22043"
+    target: "ਭਾੜੇ ਦੇ ਟੱਟੂ"
+    reading: "bhāṛe de ṭaṭṭū"
+    ipa: "paː˥˩ɽeː d̪eː ʈəʈːuː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਟੱਟੂ", base: "ਟੱਟੂ", reading: "ṭaṭṭū" }]
+  - id: "pa-22044"
+    target: "ਹਿਰਸੀ ਟੱਟੂ"
+    target_scripts:
+      shahmukhi: "حرصی ٹٹو"
+    reading: "hirsī ṭaṭṭū"
+    ipa: "ɦɪɾsiː ʈəʈːuː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਹਿਰਸੀ", base: "ਹਿਰਸੀ", reading: "hirsī" }, { word: "ਟੱਟੂ", base: "ਟੱਟੂ", reading: "ṭaṭṭū" }]
+  - id: "pa-22045"
+    target: "ਪੌਂ ਬਾਰਾਂ"
+    reading: "pauṁ bārāṁ"
+    ipa: "pɔ̃ː baːɾãː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪੌਂ", base: "ਪੌਂ", reading: "pauṁ" }, { word: "ਬਾਰਾਂ", ref: "pa-0317" }]
+  - id: "pa-22046"
+    target: "ਸਤਰੰਗੀ ਪੀਂਘ"
+    target_scripts:
+      shahmukhi: "ست رنگی پینگھ"
+    reading: "satraṅgī pīṁgh"
+    ipa: "sət̪ɾəŋɡiː piː˥ŋɡ"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪੀਂਘ", base: "ਪੀਂਘ", reading: "pīṁgh" }]
+  - id: "pa-22047"
+    target: "ਉੱਘ ਸੁੱਘ"
+    reading: "uggh suggh"
+    ipa: "ʊ˥ɡː sʊ˥ɡː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22048"
+    target: "ਭੀੜ ਭਾੜ"
+    reading: "bhīṛ bhāṛ"
+    ipa: "piː˥˩ɽ paː˥˩ɽ"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਭੀੜ", base: "ਭੀੜ", reading: "bhīṛ" }]
+  - id: "pa-22049"
+    target: "ਗੱਲ ਕੱਥ"
+    reading: "gall katth"
+    ipa: "ɡəlː kət̪ʰː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਗੱਲ", ref: "pa-0037" }]
+  - id: "pa-22050"
+    target: "ਕਿਣ ਮਿਣ"
+    reading: "kiṇ miṇ"
+    ipa: "kɪɳ mɪɳ"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22051"
+    target: "ਲੁਕਣ ਛਿਪਣ"
+    reading: "lukaṇ chipaṇ"
+    ipa: "lʊkəɳ tʃʰɪpəɳ"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22052"
+    target: "ਗੁੱਲੀ ਡੰਡਾ"
+    target_scripts:
+      shahmukhi: "گلی ڈنڈا"
+    reading: "gullī ḍaṇḍā"
+    ipa: "ɡʊlːiː ɖəɳɖaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਡੰਡਾ", base: "ਡੰਡਾ", reading: "ḍaṇḍā" }]
+  - id: "pa-22053"
+    target: "ਖਿੱਦੋ ਖੂੰਡੀ"
+    reading: "khiddo khūṇḍī"
+    ipa: "kʰɪd̪ːoː kʰuːɳɖiː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਖੂੰਡੀ", base: "ਖੂੰਡੀ", reading: "khūṇḍī" }]
+  - id: "pa-22054"
+    target: "ਸੱਪ ਪੌੜੀ"
+    reading: "sapp pauṛī"
+    ipa: "səpː pɔːɽiː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸੱਪ", ref: "pa-0034" }, { word: "ਪੌੜੀ", ref: "pa-5408" }]
+  - id: "pa-22055"
+    target: "ਊੜਾ ਐੜਾ"
+    reading: "ūṛā aiṛā"
+    ipa: "uːɽaː ɛːɽaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਊੜਾ", base: "ਊੜਾ", reading: "ūṛā" }, { word: "ਐੜਾ", base: "ਐੜਾ", reading: "aiṛā" }]

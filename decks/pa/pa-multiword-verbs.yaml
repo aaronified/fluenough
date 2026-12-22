@@ -1,0 +1,106 @@
+schema: 1
+id: "pa-multiword-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", scripts: ["gurmukhi", "shahmukhi"], tts: "pa-IN", icon: "ਪੰ" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Punjabi entries (CC BY-SA), kaikki.org dump of 2026-12-22"
+genre: "multiword"
+pattern_family: "phrasal"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "pa-22000"
+    target: "ਸਾਹ ਲੈਣਾ"
+    target_scripts:
+      shahmukhi: "ساہ لینا"
+    reading: "sāh laiṇā"
+    ipa: "saː˥ lɛːɳaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸਾਹ", base: "ਸਾਹ", reading: "sāh" }, { word: "ਲੈਣਾ", ref: "pa-1022" }]
+  - id: "pa-22001"
+    target: "ਉਲਟੀ ਕਰਨਾ"
+    reading: "ulṭī karnā"
+    ipa: "ʊlʈiː kəɾnaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਉਲਟੀ", base: "ਉਲਟੀ", reading: "ulṭī" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22002"
+    target: "ਸਾਫ਼ ਕਰਨਾ"
+    reading: "sāf karnā"
+    ipa: "saːf kəɾnaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸਾਫ਼", ref: "pa-1119" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22003"
+    target: "ਚਾਹ ਛਕਾਉਣਾ"
+    reading: "cāh chakāuṇā"
+    ipa: "tʃaː˥ tʃʰəkaːʊɳaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਚਾਹ", ref: "pa-0055" }, { word: "ਛਕਾਉਣਾ", base: "ਛਕਾਉਣਾ", reading: "chakāuṇā" }]
+  - id: "pa-22004"
+    target: "ਹੋ ਜਾਣਾ"
+    reading: "ho jāṇā"
+    ipa: "ɦoː dʒaːɳaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜਾਣਾ", ref: "pa-1017" }]
+  - id: "pa-22005"
+    target: "ਕਰੰਟ ਲੱਗਣਾ"
+    target_scripts:
+      shahmukhi: "کرنٹ لگݨا"
+    reading: "karaṇṭ laggaṇā"
+    ipa: "kəɾəɳʈ ləɡːəɳaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਕਰੰਟ", base: "ਕਰੰਟ", reading: "karaṇṭ" }, { word: "ਲੱਗਣਾ", base: "ਲੱਗਣਾ", reading: "laggaṇā" }]
+  - id: "pa-22006"
+    target: "ਉੱਚਾ ਕਰਨਾ"
+    reading: "uccā karnā"
+    ipa: "ʊtʃːaː kəɾnaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਉੱਚਾ", ref: "pa-1106" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22007"
+    target: "ਖਿਆਲੀ ਪੁਲਾਉ ਪਕਾਉਣਾ"
+    reading: "khiālī pulāu pakāuṇā"
+    ipa: "kʰɪaːliː pʊlaːʊ pəkaːʊɳaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਖਿਆਲੀ", base: "ਖਿਆਲੀ", reading: "khiālī" }, { word: "ਪੁਲਾਉ", base: "ਪੁਲਾਉ", reading: "pulāu" }, { word: "ਪਕਾਉਣਾ", ref: "pa-1175" }]
+  - id: "pa-22008"
+    target: "ਰਾਈ ਦਾ ਪਹਾੜ ਬਣਾਉਣਾ"
+    reading: "rāī dā pahāṛ baṇāuṇā"
+    ipa: "ɾaːiː d̪aː pəaː˥˩ɽ bəɳaːʊɳaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਰਾਈ", base: "ਰਾਈ", reading: "rāī" }, { word: "ਦਾ", ref: "pa-3006" }, { word: "ਪਹਾੜ", ref: "pa-5221" }, { word: "ਬਣਾਉਣਾ", ref: "pa-1188" }]

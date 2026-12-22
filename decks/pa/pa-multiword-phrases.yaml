@@ -1,0 +1,338 @@
+schema: 1
+id: "pa-multiword-phrases"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", scripts: ["gurmukhi", "shahmukhi"], tts: "pa-IN", icon: "ਪੰ" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Punjabi entries (CC BY-SA), kaikki.org dump of 2026-12-22"
+genre: "multiword"
+pattern_family: "phrasal"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "pa-22009"
+    target: "ਤੁਹਾਡਾ ਕੀ ਹਾਲ ਹੈ"
+    target_scripts:
+      shahmukhi: "تہاڈا کیہہ حال اے"
+    reading: "tuhāḍā kī hāl hai"
+    ipa: "t̪ʊaː˥˩ɖaː kiː ɦaːl ɦɛː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਤੁਹਾਡਾ", ref: "pa-0088" }, { word: "ਕੀ", ref: "pa-0066" }, { word: "ਹਾਲ", base: "ਹਾਲ", reading: "hāl" }]
+  - id: "pa-22010"
+    target: "ਜੀ ਆਇਆਂ ਨੂੰ"
+    target_scripts:
+      shahmukhi: "جی آیاں نوں"
+    reading: "jī āiāṁ nūṁ"
+    ipa: "dʒiː aːɪãː nũː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਨੂੰ", ref: "pa-3000" }]
+  - id: "pa-22011"
+    target: "ਕਿਹੋ ਜਿਹਾ"
+    reading: "kiho jihā"
+    ipa: "kɪɦoː dʒɪaː˥˩"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜਿਹਾ", base: "ਜਿਹਾ", reading: "jihā" }]
+  - id: "pa-22012"
+    target: "ਐਧਰ ਓਧਰ"
+    target_scripts:
+      shahmukhi: "ایدھر اودھر"
+    reading: "aidhar odhar"
+    ipa: "ɛː˥d̪əɾ oː˥d̪əɾ"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22013"
+    target: "ਨਤੀਜੇ ਵਜੋਂ"
+    target_scripts:
+      shahmukhi: "نتیجے وجوں"
+    reading: "natīje vajoṁ"
+    ipa: "nət̪iːdʒeː ʋədʒõː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਵਜੋਂ", base: "ਵਜੋਂ", reading: "vajoṁ" }]
+  - id: "pa-22014"
+    target: "ਖ਼ਾਸ ਕਰਕੇ"
+    reading: "k͟hās karke"
+    ipa: "xaːs kəɾkeː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਖ਼ਾਸ", base: "ਖ਼ਾਸ", reading: "k͟hās" }]
+  - id: "pa-22015"
+    target: "ਵਕਤੀ ਤੌਰ ਤੇ"
+    reading: "vaktī taur te"
+    ipa: "ʋəkt̪iː t̪ɔːɾ t̪eː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਵਕਤੀ", base: "ਵਕਤੀ", reading: "vaktī" }, { word: "ਤੌਰ", base: "ਤੌਰ", reading: "taur" }, { word: "ਤੇ", ref: "pa-3009" }]
+  - id: "pa-22016"
+    target: "ਠੀਕ ਠਾਕ"
+    target_scripts:
+      shahmukhi: "ٹھیک ٹھاک"
+    reading: "ṭhīk ṭhāk"
+    ipa: "ʈʰiːk ʈʰaːk"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਠੀਕ", ref: "pa-1127" }]
+  - id: "pa-22017"
+    target: "ਘੜੀ ਨੂੰ"
+    reading: "ghaṛī nūṁ"
+    ipa: "kə˥˩ɽiː nũː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਘੜੀ", ref: "pa-1154" }, { word: "ਨੂੰ", ref: "pa-3000" }]
+  - id: "pa-22018"
+    target: "ਵਾਸਤਵ ਵਿਚ"
+    reading: "vāstav vic"
+    ipa: "ʋaːst̪əʋ ʋɪtʃ"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਵਾਸਤਵ", base: "ਵਾਸਤਵ", reading: "vāstav" }]
+  - id: "pa-22019"
+    target: "ਮੂੰਹ ਜ਼ਬਾਨੀ"
+    reading: "mūṁh zabānī"
+    ipa: "mũː˥ zəbaːniː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮੂੰਹ", ref: "pa-0056" }]
+  - id: "pa-22020"
+    target: "ਤੌਰ ਤੇ"
+    target_scripts:
+      shahmukhi: "طور تے"
+    reading: "taur te"
+    ipa: "t̪ɔːɾ t̪eː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਤੌਰ", base: "ਤੌਰ", reading: "taur" }, { word: "ਤੇ", ref: "pa-3009" }]
+  - id: "pa-22021"
+    target: "ਪੱਬਾਂ ਭਾਰ"
+    reading: "pabbāṁ bhār"
+    ipa: "pəbːãː paː˥˩ɾ"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22022"
+    target: "ਰੱਬ ਰਾਖਾ"
+    reading: "rabb rākhā"
+    ipa: "ɾəbː ɾaːkʰaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਰਾਖਾ", base: "ਰਾਖਾ", reading: "rākhā" }]
+  - id: "pa-22023"
+    target: "ਹਾਂ ਜੀ"
+    target_scripts:
+      shahmukhi: "ہاں جی"
+    reading: "hāṁ jī"
+    ipa: "ɦãː dʒiː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਹਾਂ", ref: "pa-0001" }]
+  - id: "pa-22024"
+    target: "ਜੀ ਸਦਕੇ"
+    target_scripts:
+      shahmukhi: "جی صدقے"
+    reading: "jī sadke"
+    ipa: "dʒiː səd̪keː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22025"
+    target: "ਭੱਲਾ ਹੋਵੇ"
+    reading: "bhallā hove"
+    ipa: "pə˥˩lːaː ɦoːʋeː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22026"
+    target: "ਬੋਲੇ ਸੋ ਨਿਹਾਲ"
+    reading: "bole so nihāl"
+    ipa: "boːleː soː nɪaː˥˩l"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22027"
+    target: "ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਿਹ"
+    target_scripts:
+      shahmukhi: "واہگرو جی کا خالصہ واہگرو جی کی فتح"
+    reading: "vāhigurū jī kā k͟hālsā vāhigurū jī kī fatih"
+    ipa: "ʋaːɦɪɡʊɾuː dʒiː kaː xaːlsaː ʋaːɦɪɡʊɾuː dʒiː kiː fət̪eː˥"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਕਾ", ref: "pa-0187" }, { word: "ਖ਼ਾਲਸਾ", base: "ਖ਼ਾਲਸਾ", reading: "k͟hālsā" }, { word: "ਕੀ", ref: "pa-0066" }, { word: "ਫ਼ਤਿਹ", base: "ਫ਼ਤਿਹ", reading: "fatih" }]
+  - id: "pa-22028"
+    target: "ਵਾਰੇ ਜਾਵਾਂ"
+    target_scripts:
+      shahmukhi: "وارے جاواں"
+    reading: "vāre jāvāṁ"
+    ipa: "ʋaːɾeː dʒaːʋãː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22029"
+    target: "ਫਿੱਟੇ ਮੂੰਹ"
+    target_scripts:
+      shahmukhi: "فٹے مونہہ"
+    reading: "phiṭṭe mūṁh"
+    ipa: "pʰɪʈːeː mũː˥"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    register: "informal"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮੂੰਹ", ref: "pa-0056" }]
+  - id: "pa-22030"
+    target: "ਦਫ਼ਾ ਹੋ ਜਾ"
+    target_scripts:
+      shahmukhi: "دفع ہو جا"
+    reading: "dafā ho jā"
+    ipa: "d̪əfaː ɦoː dʒaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    register: "informal"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਦਫ਼ਾ", base: "ਦਫ਼ਾ", reading: "dafā" }]
+  - id: "pa-22031"
+    target: "ਛੀ ਛੀ"
+    target_scripts:
+      shahmukhi: "چھی چھی"
+    reading: "chī chī"
+    ipa: "tʃʰiː tʃʰiː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    register: "informal"
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22032"
+    target: "ਚੂਰ ਚੂਰ"
+    target_scripts:
+      shahmukhi: "چور چور"
+    reading: "cūr cūr"
+    ipa: "tʃuːɾ tʃuːɾ"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਚੂਰ", base: "ਚੂਰ", reading: "cūr" }]
+  - id: "pa-22033"
+    target: "ਸਰੂ ਕੱਦ"
+    target_scripts:
+      shahmukhi: "سرو قد"
+    reading: "sarū kadd"
+    ipa: "səɾuː kəd̪ː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸਰੂ", base: "ਸਰੂ", reading: "sarū" }]
+  - id: "pa-22034"
+    target: "ਵਿਹੁ ਵਰਗਾ"
+    reading: "vihu vargā"
+    ipa: "ʋɪɦʊ ʋəɾɡaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਵਰਗਾ", base: "ਵਰਗਾ", reading: "vargā" }]
+  - id: "pa-22035"
+    target: "ਬਦ ਤਮੀਜ਼"
+    reading: "bad tamīz"
+    ipa: "bəd̪ t̪əmiːz"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਤਮੀਜ਼", base: "ਤਮੀਜ਼", reading: "tamīz" }]
+  - id: "pa-22036"
+    target: "ਸੇਮ ਮਾਰਿਆ"
+    reading: "sem māriā"
+    ipa: "seːm maːɾɪaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸੇਮ", base: "ਸੇਮ", reading: "sem" }]
+  - id: "pa-22037"
+    target: "ਅਜ਼ਾਦ ਖਿਆਲ"
+    reading: "azād khiāl"
+    ipa: "əzaːd̪ kʰɪaːl"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਅਜ਼ਾਦ", base: "ਅਜ਼ਾਦ", reading: "azād" }, { word: "ਖਿਆਲ", base: "ਖਿਆਲ", reading: "khiāl" }]
+  - id: "pa-22038"
+    target: "ਉੱਕਾ ਪੁੱਕਾ"
+    reading: "ukkā pukkā"
+    ipa: "ʊkːaː pʊkːaː"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਉੱਕਾ", base: "ਉੱਕਾ", reading: "ukkā" }]
