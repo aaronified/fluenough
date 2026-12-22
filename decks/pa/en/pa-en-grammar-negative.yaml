@@ -1,0 +1,20 @@
+schema: 1
+id: "pa-en-grammar-negative"
+kind: "layer"
+core: "pa-grammar-negative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs: not"
+description: "Every verb the course teaches: not. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "form"
+  slots:
+    "m-sg": "does not: one man or a masculine thing"
+    "f-sg": "does not: one woman or a feminine thing"
+    "m-pl": "does not: men or a mixed group"
+    "f-pl": "does not: women or feminine things"
+rules:
+  "pa-rule-negative":
+    name: "not: ਨਹੀਂ (nahīṁ) before the verb"
+    explanation: "To say something does not happen, put {1} before the habitual form; the form of ਹੋਣਾ (hoṇā) is usually left out."

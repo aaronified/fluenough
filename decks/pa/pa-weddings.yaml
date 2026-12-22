@@ -1,0 +1,176 @@
+# Punjabi unit weddings. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py, never by hand. Examples are en.wiktionary usage examples and Tatoeba sentences, with their source.
+schema: 1
+id: "pa-weddings"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+theme: "weddings"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-11200"
+    target: "ਕੁੜਮ"
+    reading: "kuṛam"
+    ipa: "kʊɽəm"
+    phonetic: "[kʊɽəm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11201"
+    target: "ਵਿਆਹ"
+    target_scripts: { shahmukhi: "ویاہ" }
+    reading: "viāh"
+    ipa: "ʋɪaː˥"
+    phonetic: "[ʋɪäː˥]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11202"
+    target: "ਸ਼ਾਦੀ"
+    target_scripts: { shahmukhi: "شادی" }
+    reading: "śādī"
+    ipa: "ʃaːd̪iː"
+    phonetic: "[ʃäːd̪iː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11205"
+    target: "ਦਾਜ"
+    target_scripts: { shahmukhi: "داج" }
+    reading: "dāj"
+    ipa: "d̪aːdʒ"
+    phonetic: "[d̪äːdʒ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11207"
+    target: "ਭਣੇਵਾਂ"
+    reading: "bhaṇevāṁ"
+    ipa: "pə˥˩ɳeːʋãː"
+    phonetic: "[pə˥˩ɳeːʋä̃ː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11208"
+    target: "ਫੁੱਫੀ"
+    target_scripts: { shahmukhi: "پھپھی" }
+    reading: "phupphī"
+    ipa: "pʰʊpʰːiː"
+    phonetic: "[pʰʊpʰːiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11212"
+    target: "ਮਮੇਰਾ"
+    target_scripts: { shahmukhi: "ممیرا" }
+    reading: "mamerā"
+    ipa: "məmeːɾaː"
+    phonetic: "[məmeːɾäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਮਮੇਰਾ ਭਰਾ", reading: "mamerā bharā", ipa: "məmeːɾaː pə˥˩ɾaː", source: "https://en.wiktionary.org/wiki/ਮਮੇਰਾ" }
+      - { target: "ਮਮੇਰੀ ਭੈਣ", reading: "mamerī bhaiṇ", ipa: "məmeːɾiː pɛː˥˩ɳ", bases: [{ word: "ਮਮੇਰੀ", base: "ਮਮੇਰਾ", reading: "mamerā" }], source: "https://en.wiktionary.org/wiki/ਮਮੇਰਾ" }
+  - id: "pa-11213"
+    target: "ਮਸੇਰਾ"
+    target_scripts: { shahmukhi: "مسیرا" }
+    reading: "maserā"
+    ipa: "məseːɾaː"
+    phonetic: "[məseːɾäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਮਸੇਰਾ ਭਰਾ", reading: "maserā bharā", ipa: "məseːɾaː pə˥˩ɾaː", source: "https://en.wiktionary.org/wiki/ਮਸੇਰਾ" }
+      - { target: "ਮਸੇਰੀ ਭੈਣ", reading: "maserī bhaiṇ", ipa: "məseːɾiː pɛː˥˩ɳ", bases: [{ word: "ਮਸੇਰੀ", base: "ਮਸੇਰਾ", reading: "maserā" }], source: "https://en.wiktionary.org/wiki/ਮਸੇਰਾ" }
+  - id: "pa-11218"
+    target: "ਪੋਤਰਾ"
+    target_scripts: { shahmukhi: "پوترا" }
+    reading: "potrā"
+    ipa: "poːt̪ɾaː"
+    phonetic: "[poːt̪ɾäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11219"
+    target: "ਪੋਤਰੀ"
+    reading: "potrī"
+    ipa: "poːt̪ɾiː"
+    phonetic: "[poːt̪ɾiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11220"
+    target: "ਪਰਾਹੁਣਾ"
+    reading: "parāhuṇā"
+    ipa: "pəɾaːɦʊɳaː"
+    phonetic: "[pəɾäːɦʊɳäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11221"
+    target: "ਦਾਮਾਦ"
+    target_scripts: { shahmukhi: "داماد" }
+    reading: "dāmād"
+    ipa: "d̪aːmaːd̪"
+    phonetic: "[d̪äːmäːd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11222"
+    target: "ਕੁਆਰਾ"
+    reading: "kuārā"
+    ipa: "kʊaːɾaː"
+    phonetic: "[kʊäːɾäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11223"
+    target: "ਕੁਆਰੀ"
+    reading: "kuārī"
+    ipa: "kʊaːɾiː"
+    phonetic: "[kʊäːɾiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11224"
+    target: "ਕੁਆਰਪਣ"
+    reading: "kuārapaṇ"
+    ipa: "kʊaːɾəpəɳ"
+    phonetic: "[kʊäːɾəpəɳ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

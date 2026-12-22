@@ -1,0 +1,80 @@
+# Punjabi unit cinema. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py, never by hand. Examples are en.wiktionary usage examples and Tatoeba sentences, with their source.
+schema: 1
+id: "pa-cinema"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+theme: "cinema"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-11133"
+    target: "ਫ਼ਿਲਮ"
+    target_scripts: { shahmukhi: "فلم" }
+    reading: "filam"
+    ipa: "fɪləm"
+    phonetic: "[fɪləm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11136"
+    target: "ਨੁਮਾਇਸ਼"
+    target_scripts: { shahmukhi: "نمائش" }
+    reading: "numāiś"
+    ipa: "nʊmaːɪʃ"
+    phonetic: "[nʊmäːɪʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11137"
+    target: "ਚਿੱਤਰ"
+    target_scripts: { shahmukhi: "چتر" }
+    reading: "cittar"
+    ipa: "tʃɪt̪ːəɾ"
+    phonetic: "[tʃɪt̪ːəɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11139"
+    target: "ਮਹਿਫ਼ਲ"
+    target_scripts: { shahmukhi: "محفل" }
+    reading: "mahifal"
+    ipa: "mɛː˥fəl"
+    phonetic: "[mɛː˥fəl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11141"
+    target: "ਨਗ਼ਮਾ"
+    target_scripts: { shahmukhi: "نغمہ" }
+    reading: "naġmā"
+    ipa: "nəɣmaː"
+    phonetic: "[nəɣmäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-11148"
+    target: "ਸਟੋਰੀ"
+    target_scripts: { shahmukhi: "سٹوری" }
+    reading: "saṭorī"
+    ipa: "səʈoːɾiː"
+    phonetic: "[səʈoːɾiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਸਟੋਰੀ ਲਾਉਣੀ", reading: "saṭorī lāuṇī", ipa: "səʈoːɾiː laːʊɳiː", bases: [{ word: "ਲਾਉਣੀ", ref: "pa-10351" }], source: "https://en.wiktionary.org/wiki/ਸਟੋਰੀ" }

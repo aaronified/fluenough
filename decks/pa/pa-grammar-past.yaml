@@ -1,0 +1,767 @@
+# Punjabi rules: past. Verb forms follow the en.wiktionary pa-conj tables of each verb; readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-past"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-10331", "pa-10336", "pa-0010", "pa-1181", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10487", "pa-10488", "pa-11345", "pa-11510", "pa-11532", "pa-11535", "pa-10453", "pa-10454", "pa-10469"]
+  slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+  rows:
+    - word: "pa-10332"
+      forms: { "m-sg": "ਬੰਨ੍ਹਿਆ", "f-sg": "ਬੰਨ੍ਹੀ", "m-pl": "ਬੰਨ੍ਹੇ", "f-pl": "ਬੰਨ੍ਹੀਆਂ" }
+      readings: { "m-sg": "bannhiā", "f-sg": "bannhī", "m-pl": "bannhe", "f-pl": "bannhīāṁ" }
+    - word: "pa-10334"
+      forms: { "m-sg": "ਪੁੱਟਿਆ", "f-sg": "ਪੁੱਟੀ", "m-pl": "ਪੁੱਟੇ", "f-pl": "ਪੁੱਟੀਆਂ" }
+      readings: { "m-sg": "puṭṭiā", "f-sg": "puṭṭī", "m-pl": "puṭṭe", "f-pl": "puṭṭīāṁ" }
+    - word: "pa-10335"
+      forms: { "m-sg": "ਪਾੜਿਆ", "f-sg": "ਪਾੜੀ", "m-pl": "ਪਾੜੇ", "f-pl": "ਪਾੜੀਆਂ" }
+      readings: { "m-sg": "pāṛiā", "f-sg": "pāṛī", "m-pl": "pāṛe", "f-pl": "pāṛīāṁ" }
+    - word: "pa-10337"
+      forms: { "m-sg": "ਘਟਾਇਆ", "f-sg": "ਘਟਾਈ", "m-pl": "ਘਟਾਏ", "f-pl": "ਘਟਾਈਆਂ" }
+      readings: { "m-sg": "ghaṭāiā", "f-sg": "ghaṭāī", "m-pl": "ghaṭāe", "f-pl": "ghaṭāīāṁ" }
+    - word: "pa-10338"
+      forms: { "m-sg": "ਵਿਛੋੜਿਆ", "f-sg": "ਵਿਛੋੜੀ", "m-pl": "ਵਿਛੋੜੇ", "f-pl": "ਵਿਛੋੜੀਆਂ" }
+      readings: { "m-sg": "vichoṛiā", "f-sg": "vichoṛī", "m-pl": "vichoṛe", "f-pl": "vichoṛīāṁ" }
+    - word: "pa-10339"
+      forms: { "m-sg": "ਤਾਣਿਆ", "f-sg": "ਤਾਣੀ", "m-pl": "ਤਾਣੇ", "f-pl": "ਤਾਣੀਆਂ" }
+      readings: { "m-sg": "tāṇiā", "f-sg": "tāṇī", "m-pl": "tāṇe", "f-pl": "tāṇīāṁ" }
+    - word: "pa-10340"
+      forms: { "m-sg": "ਤਣਿਆ", "f-sg": "ਤਣੀ", "m-pl": "ਤਣੇ", "f-pl": "ਤਣੀਆਂ" }
+      readings: { "m-sg": "taṇiā", "f-sg": "taṇī", "m-pl": "taṇe", "f-pl": "taṇīāṁ" }
+    - word: "pa-10341"
+      forms: { "m-sg": "ਸੜਿਆ", "f-sg": "ਸੜੀ", "m-pl": "ਸੜੇ", "f-pl": "ਸੜੀਆਂ" }
+      readings: { "m-sg": "saṛiā", "f-sg": "saṛī", "m-pl": "saṛe", "f-pl": "saṛīāṁ" }
+    - word: "pa-10342"
+      forms: { "m-sg": "ਧੁਪਿਆ", "f-sg": "ਧੁਪੀ", "m-pl": "ਧੁਪੇ", "f-pl": "ਧੁਪੀਆਂ" }
+      readings: { "m-sg": "dhupiā", "f-sg": "dhupī", "m-pl": "dhupe", "f-pl": "dhupīāṁ" }
+    - word: "pa-10343"
+      forms: { "m-sg": "ਪੂੰਝਿਆ", "f-sg": "ਪੂੰਝੀ", "m-pl": "ਪੂੰਝੇ", "f-pl": "ਪੂੰਝੀਆਂ" }
+      readings: { "m-sg": "pūñjhiā", "f-sg": "pūñjhī", "m-pl": "pūñjhe", "f-pl": "pūñjhīāṁ" }
+    - word: "pa-10346"
+      forms: { "m-sg": "ਸੀਤਾ", "f-sg": "ਸੀਤੀ", "m-pl": "ਸੀਤੇ", "f-pl": "ਸੀਤੀਆਂ" }
+      readings: { "m-sg": "sītā", "f-sg": "sītī", "m-pl": "sīte", "f-pl": "sītīāṁ" }
+    - word: "pa-10347"
+      forms: { "m-sg": "ਤਲ਼ਿਆ", "f-sg": "ਤਲ਼ੀ", "m-pl": "ਤਲ਼ੇ", "f-pl": "ਤਲ਼ੀਆਂ" }
+      readings: { "m-sg": "taḷiā", "f-sg": "taḷī", "m-pl": "taḷe", "f-pl": "taḷīāṁ" }
+    - word: "pa-10348"
+      forms: { "m-sg": "ਨਿਤਾਰਿਆ", "f-sg": "ਨਿਤਾਰੀ", "m-pl": "ਨਿਤਾਰੇ", "f-pl": "ਨਿਤਾਰੀਆਂ" }
+      readings: { "m-sg": "nitāriā", "f-sg": "nitārī", "m-pl": "nitāre", "f-pl": "nitārīāṁ" }
+    - word: "pa-10350"
+      forms: { "m-sg": "ਡੁੱਲ੍ਹਿਆ", "f-sg": "ਡੁੱਲ੍ਹੀ", "m-pl": "ਡੁੱਲ੍ਹੇ", "f-pl": "ਡੁੱਲ੍ਹੀਆਂ" }
+      readings: { "m-sg": "ḍullhiā", "f-sg": "ḍullhī", "m-pl": "ḍullhe", "f-pl": "ḍullhīāṁ" }
+    - word: "pa-10351"
+      forms: { "m-sg": "ਲਾਇਆ", "f-sg": "ਲਾਈ", "m-pl": "ਲਾਏ", "f-pl": "ਲਾਈਆਂ" }
+      readings: { "m-sg": "lāiā", "f-sg": "lāī", "m-pl": "lāe", "f-pl": "lāīāṁ" }
+    - word: "pa-10352"
+      forms: { "m-sg": "ਭੁਕਿਆ", "f-sg": "ਭੁਕੀ", "m-pl": "ਭੁਕੇ", "f-pl": "ਭੁਕੀਆਂ" }
+      readings: { "m-sg": "bhukiā", "f-sg": "bhukī", "m-pl": "bhuke", "f-pl": "bhukīāṁ" }
+    - word: "pa-10355"
+      forms: { "m-sg": "ਸੁੱਕਿਆ", "f-sg": "ਸੁੱਕੀ", "m-pl": "ਸੁੱਕੇ", "f-pl": "ਸੁੱਕੀਆਂ" }
+      readings: { "m-sg": "sukkiā", "f-sg": "sukkī", "m-pl": "sukke", "f-pl": "sukkīāṁ" }
+    - word: "pa-10356"
+      forms: { "m-sg": "ਜੋੜਿਆ", "f-sg": "ਜੋੜੀ", "m-pl": "ਜੋੜੇ", "f-pl": "ਜੋੜੀਆਂ" }
+      readings: { "m-sg": "joṛiā", "f-sg": "joṛī", "m-pl": "joṛe", "f-pl": "joṛīāṁ" }
+    - word: "pa-10357"
+      forms: { "m-sg": "ਭੇੜਿਆ", "f-sg": "ਭੇੜੀ", "m-pl": "ਭੇੜੇ", "f-pl": "ਭੇੜੀਆਂ" }
+      readings: { "m-sg": "bheṛiā", "f-sg": "bheṛī", "m-pl": "bheṛe", "f-pl": "bheṛīāṁ" }
+    - word: "pa-10359"
+      forms: { "m-sg": "ਕੱਜਿਆ", "f-sg": "ਕੱਜੀ", "m-pl": "ਕੱਜੇ", "f-pl": "ਕੱਜੀਆਂ" }
+      readings: { "m-sg": "kajjiā", "f-sg": "kajjī", "m-pl": "kajje", "f-pl": "kajjīāṁ" }
+    - word: "pa-10364"
+      forms: { "m-sg": "ਘੋਟਿਆ", "f-sg": "ਘੋਟੀ", "m-pl": "ਘੋਟੇ", "f-pl": "ਘੋਟੀਆਂ" }
+      readings: { "m-sg": "ghoṭiā", "f-sg": "ghoṭī", "m-pl": "ghoṭe", "f-pl": "ghoṭīāṁ" }
+    - word: "pa-10365"
+      forms: { "m-sg": "ਸਜਾਇਆ", "f-sg": "ਸਜਾਈ", "m-pl": "ਸਜਾਏ", "f-pl": "ਸਜਾਈਆਂ" }
+      readings: { "m-sg": "sajāiā", "f-sg": "sajāī", "m-pl": "sajāe", "f-pl": "sajāīāṁ" }
+    - word: "pa-10368"
+      forms: { "m-sg": "ਚੱਬਿਆ", "f-sg": "ਚੱਬੀ", "m-pl": "ਚੱਬੇ", "f-pl": "ਚੱਬੀਆਂ" }
+      readings: { "m-sg": "cabbiā", "f-sg": "cabbī", "m-pl": "cabbe", "f-pl": "cabbīāṁ" }
+    - word: "pa-10369"
+      forms: { "m-sg": "ਚਬਾਇਆ", "f-sg": "ਚਬਾਈ", "m-pl": "ਚਬਾਏ", "f-pl": "ਚਬਾਈਆਂ" }
+      readings: { "m-sg": "cabāiā", "f-sg": "cabāī", "m-pl": "cabāe", "f-pl": "cabāīāṁ" }
+    - word: "pa-10371"
+      forms: { "m-sg": "ਟੁੱਟਿਆ", "f-sg": "ਟੁੱਟੀ", "m-pl": "ਟੁੱਟੇ", "f-pl": "ਟੁੱਟੀਆਂ" }
+      readings: { "m-sg": "ṭuṭṭiā", "f-sg": "ṭuṭṭī", "m-pl": "ṭuṭṭe", "f-pl": "ṭuṭṭīāṁ" }
+    - word: "pa-10372"
+      forms: { "m-sg": "ਸਾਂਭਿਆ", "f-sg": "ਸਾਂਭੀ", "m-pl": "ਸਾਂਭੇ", "f-pl": "ਸਾਂਭੀਆਂ" }
+      readings: { "m-sg": "sāṁbhiā", "f-sg": "sāṁbhī", "m-pl": "sāṁbhe", "f-pl": "sāṁbhīāṁ" }
+    - word: "pa-10373"
+      forms: { "m-sg": "ਬੀਜਿਆ", "f-sg": "ਬੀਜੀ", "m-pl": "ਬੀਜੇ", "f-pl": "ਬੀਜੀਆਂ" }
+      readings: { "m-sg": "bījiā", "f-sg": "bījī", "m-pl": "bīje", "f-pl": "bījīāṁ" }
+    - word: "pa-10007"
+      forms: { "m-sg": "ਸੇਕਿਆ", "f-sg": "ਸੇਕੀ", "m-pl": "ਸੇਕੇ", "f-pl": "ਸੇਕੀਆਂ" }
+      readings: { "m-sg": "sekiā", "f-sg": "sekī", "m-pl": "seke", "f-pl": "sekīāṁ" }
+    - word: "pa-10009"
+      forms: { "m-sg": "ਰੁੱਸਿਆ", "f-sg": "ਰੁੱਸੀ", "m-pl": "ਰੁੱਸੇ", "f-pl": "ਰੁੱਸੀਆਂ" }
+      readings: { "m-sg": "russiā", "f-sg": "russī", "m-pl": "russe", "f-pl": "russīāṁ" }
+    - word: "pa-4405"
+      forms: { "m-sg": "ਫਿਰਿਆ", "f-sg": "ਫਿਰੀ", "m-pl": "ਫਿਰੇ", "f-pl": "ਫਿਰੀਆਂ" }
+      readings: { "m-sg": "phiriā", "f-sg": "phirī", "m-pl": "phire", "f-pl": "phirīāṁ" }
+    - word: "pa-9000"
+      forms: { "m-sg": "ਮੁੜਿਆ", "f-sg": "ਮੁੜੀ", "m-pl": "ਮੁੜੇ", "f-pl": "ਮੁੜੀਆਂ" }
+      readings: { "m-sg": "muṛiā", "f-sg": "muṛī", "m-pl": "muṛe", "f-pl": "muṛīāṁ" }
+    - word: "pa-9001"
+      forms: { "m-sg": "ਤੁਰਿਆ", "f-sg": "ਤੁਰੀ", "m-pl": "ਤੁਰੇ", "f-pl": "ਤੁਰੀਆਂ" }
+      readings: { "m-sg": "turiā", "f-sg": "turī", "m-pl": "ture", "f-pl": "turīāṁ" }
+    - word: "pa-1174"
+      forms: { "m-sg": "ਖੇਡਿਆ", "f-sg": "ਖੇਡੀ", "m-pl": "ਖੇਡੇ", "f-pl": "ਖੇਡੀਆਂ" }
+      readings: { "m-sg": "kheḍiā", "f-sg": "kheḍī", "m-pl": "kheḍe", "f-pl": "kheḍīāṁ" }
+    - word: "pa-1175"
+      forms: { "m-sg": "ਪਕਾਇਆ", "f-sg": "ਪਕਾਈ", "m-pl": "ਪਕਾਏ", "f-pl": "ਪਕਾਈਆਂ" }
+      readings: { "m-sg": "pakāiā", "f-sg": "pakāī", "m-pl": "pakāe", "f-pl": "pakāīāṁ" }
+    - word: "pa-1176"
+      forms: { "m-sg": "ਧੋਤਾ", "f-sg": "ਧੋਤੀ", "m-pl": "ਧੋਤੇ", "f-pl": "ਧੋਤੀਆਂ" }
+      readings: { "m-sg": "dhotā", "f-sg": "dhotī", "m-pl": "dhote", "f-pl": "dhotīāṁ" }
+    - word: "pa-1177"
+      forms: { "m-sg": "ਪਹਿਨਿਆ", "f-sg": "ਪਹਿਨੀ", "m-pl": "ਪਹਿਨੇ", "f-pl": "ਪਹਿਨੀਆਂ" }
+      readings: { "m-sg": "pahiniā", "f-sg": "pahinī", "m-pl": "pahine", "f-pl": "pahinīāṁ" }
+    - word: "pa-1178"
+      forms: { "m-sg": "ਖ਼ਰੀਦਿਆ", "f-sg": "ਖ਼ਰੀਦੀ", "m-pl": "ਖ਼ਰੀਦੇ", "f-pl": "ਖ਼ਰੀਦੀਆਂ" }
+      readings: { "m-sg": "k͟harīdiā", "f-sg": "k͟harīdī", "m-pl": "k͟harīde", "f-pl": "k͟harīdīāṁ" }
+    - word: "pa-1179"
+      forms: { "m-sg": "ਵੇਚਿਆ", "f-sg": "ਵੇਚੀ", "m-pl": "ਵੇਚੇ", "f-pl": "ਵੇਚੀਆਂ" }
+      readings: { "m-sg": "veciā", "f-sg": "vecī", "m-pl": "vece", "f-pl": "vecīāṁ" }
+    - word: "pa-1180"
+      forms: { "m-sg": "ਫੜਿਆ", "f-sg": "ਫੜੀ", "m-pl": "ਫੜੇ", "f-pl": "ਫੜੀਆਂ" }
+      readings: { "m-sg": "phaṛiā", "f-sg": "phaṛī", "m-pl": "phaṛe", "f-pl": "phaṛīāṁ" }
+    - word: "pa-1182"
+      forms: { "m-sg": "ਡਿੱਗਿਆ", "f-sg": "ਡਿੱਗੀ", "m-pl": "ਡਿੱਗੇ", "f-pl": "ਡਿੱਗੀਆਂ" }
+      readings: { "m-sg": "ḍiggiā", "f-sg": "ḍiggī", "m-pl": "ḍigge", "f-pl": "ḍiggīāṁ" }
+    - word: "pa-1183"
+      forms: { "m-sg": "ਚੁੱਕਿਆ", "f-sg": "ਚੁੱਕੀ", "m-pl": "ਚੁੱਕੇ", "f-pl": "ਚੁੱਕੀਆਂ" }
+      readings: { "m-sg": "cukkiā", "f-sg": "cukkī", "m-pl": "cukke", "f-pl": "cukkīāṁ" }
+    - word: "pa-1184"
+      forms: { "m-sg": "ਖਿੱਚਿਆ", "f-sg": "ਖਿੱਚੀ", "m-pl": "ਖਿੱਚੇ", "f-pl": "ਖਿੱਚੀਆਂ" }
+      readings: { "m-sg": "khicciā", "f-sg": "khiccī", "m-pl": "khicce", "f-pl": "khiccīāṁ" }
+    - word: "pa-1185"
+      forms: { "m-sg": "ਧੱਕਿਆ", "f-sg": "ਧੱਕੀ", "m-pl": "ਧੱਕੇ", "f-pl": "ਧੱਕੀਆਂ" }
+      readings: { "m-sg": "dhakkiā", "f-sg": "dhakkī", "m-pl": "dhakke", "f-pl": "dhakkīāṁ" }
+    - word: "pa-1186"
+      forms: { "m-sg": "ਕੱਟਿਆ", "f-sg": "ਕੱਟੀ", "m-pl": "ਕੱਟੇ", "f-pl": "ਕੱਟੀਆਂ" }
+      readings: { "m-sg": "kaṭṭiā", "f-sg": "kaṭṭī", "m-pl": "kaṭṭe", "f-pl": "kaṭṭīāṁ" }
+    - word: "pa-1187"
+      forms: { "m-sg": "ਤੋੜਿਆ", "f-sg": "ਤੋੜੀ", "m-pl": "ਤੋੜੇ", "f-pl": "ਤੋੜੀਆਂ" }
+      readings: { "m-sg": "toṛiā", "f-sg": "toṛī", "m-pl": "toṛe", "f-pl": "toṛīāṁ" }
+    - word: "pa-1188"
+      forms: { "m-sg": "ਬਣਾਇਆ", "f-sg": "ਬਣਾਈ", "m-pl": "ਬਣਾਏ", "f-pl": "ਬਣਾਈਆਂ" }
+      readings: { "m-sg": "baṇāiā", "f-sg": "baṇāī", "m-pl": "baṇāe", "f-pl": "baṇāīāṁ" }
+    - word: "pa-1189"
+      forms: { "m-sg": "ਲੱਭਿਆ", "f-sg": "ਲੱਭੀ", "m-pl": "ਲੱਭੇ", "f-pl": "ਲੱਭੀਆਂ" }
+      readings: { "m-sg": "labbhiā", "f-sg": "labbhī", "m-pl": "labbhe", "f-pl": "labbhīāṁ" }
+    - word: "pa-1190"
+      forms: { "m-sg": "ਗੁਆਇਆ", "f-sg": "ਗੁਆਈ", "m-pl": "ਗੁਆਏ", "f-pl": "ਗੁਆਈਆਂ" }
+      readings: { "m-sg": "guāiā", "f-sg": "guāī", "m-pl": "guāe", "f-pl": "guāīāṁ" }
+    - word: "pa-1191"
+      forms: { "m-sg": "ਉਡੀਕਿਆ", "f-sg": "ਉਡੀਕੀ", "m-pl": "ਉਡੀਕੇ", "f-pl": "ਉਡੀਕੀਆਂ" }
+      readings: { "m-sg": "uḍīkiā", "f-sg": "uḍīkī", "m-pl": "uḍīke", "f-pl": "uḍīkīāṁ" }
+    - word: "pa-1192"
+      forms: { "m-sg": "ਰੁਕਿਆ", "f-sg": "ਰੁਕੀ", "m-pl": "ਰੁਕੇ", "f-pl": "ਰੁਕੀਆਂ" }
+      readings: { "m-sg": "rukiā", "f-sg": "rukī", "m-pl": "ruke", "f-pl": "rukīāṁ" }
+    - word: "pa-1193"
+      forms: { "m-sg": "ਪਹੁੰਚਿਆ", "f-sg": "ਪਹੁੰਚੀ", "m-pl": "ਪਹੁੰਚੇ", "f-pl": "ਪਹੁੰਚੀਆਂ" }
+      readings: { "m-sg": "pahuñciā", "f-sg": "pahuñcī", "m-pl": "pahuñce", "f-pl": "pahuñcīāṁ" }
+    - word: "pa-1194"
+      forms: { "m-sg": "ਵਰਤਿਆ", "f-sg": "ਵਰਤੀ", "m-pl": "ਵਰਤੇ", "f-pl": "ਵਰਤੀਆਂ" }
+      readings: { "m-sg": "vartiā", "f-sg": "vartī", "m-pl": "varte", "f-pl": "vartīāṁ" }
+    - word: "pa-1195"
+      forms: { "m-sg": "ਬੁਲਾਇਆ", "f-sg": "ਬੁਲਾਈ", "m-pl": "ਬੁਲਾਏ", "f-pl": "ਬੁਲਾਈਆਂ" }
+      readings: { "m-sg": "bulāiā", "f-sg": "bulāī", "m-pl": "bulāe", "f-pl": "bulāīāṁ" }
+    - word: "pa-1196"
+      forms: { "m-sg": "ਜਿੱਤਿਆ", "f-sg": "ਜਿੱਤੀ", "m-pl": "ਜਿੱਤੇ", "f-pl": "ਜਿੱਤੀਆਂ" }
+      readings: { "m-sg": "jittiā", "f-sg": "jittī", "m-pl": "jitte", "f-pl": "jittīāṁ" }
+    - word: "pa-1197"
+      forms: { "m-sg": "ਹਾਰਿਆ", "f-sg": "ਹਾਰੀ", "m-pl": "ਹਾਰੇ", "f-pl": "ਹਾਰੀਆਂ" }
+      readings: { "m-sg": "hāriā", "f-sg": "hārī", "m-pl": "hāre", "f-pl": "hārīāṁ" }
+    - word: "pa-1198"
+      forms: { "m-sg": "ਮੰਗਿਆ", "f-sg": "ਮੰਗੀ", "m-pl": "ਮੰਗੇ", "f-pl": "ਮੰਗੀਆਂ" }
+      readings: { "m-sg": "maṅgiā", "f-sg": "maṅgī", "m-pl": "maṅge", "f-pl": "maṅgīāṁ" }
+    - word: "pa-1199"
+      forms: { "m-sg": "ਖੜ੍ਹਿਆ", "f-sg": "ਖੜ੍ਹੀ", "m-pl": "ਖੜ੍ਹੇ", "f-pl": "ਖੜ੍ਹੀਆਂ" }
+      readings: { "m-sg": "khaṛhiā", "f-sg": "khaṛhī", "m-pl": "khaṛhe", "f-pl": "khaṛhīāṁ" }
+    - word: "pa-11241"
+      forms: { "m-sg": "ਨੱਠਿਆ", "f-sg": "ਨੱਠੀ", "m-pl": "ਨੱਠੇ", "f-pl": "ਨੱਠੀਆਂ" }
+      readings: { "m-sg": "naṭṭhiā", "f-sg": "naṭṭhī", "m-pl": "naṭṭhe", "f-pl": "naṭṭhīāṁ" }
+    - word: "pa-0054"
+      forms: { "m-sg": "ਭੱਜਿਆ", "f-sg": "ਭੱਜੀ", "m-pl": "ਭੱਜੇ", "f-pl": "ਭੱਜੀਆਂ" }
+      readings: { "m-sg": "bhajjiā", "f-sg": "bhajjī", "m-pl": "bhajje", "f-pl": "bhajjīāṁ" }
+    - word: "pa-0060"
+      forms: { "m-sg": "ਪੜ੍ਹਿਆ", "f-sg": "ਪੜ੍ਹੀ", "m-pl": "ਪੜ੍ਹੇ", "f-pl": "ਪੜ੍ਹੀਆਂ" }
+      readings: { "m-sg": "paṛhiā", "f-sg": "paṛhī", "m-pl": "paṛhe", "f-pl": "paṛhīāṁ" }
+    - word: "pa-10440"
+      forms: { "m-sg": "ਜਾਗਿਆ", "f-sg": "ਜਾਗੀ", "m-pl": "ਜਾਗੇ", "f-pl": "ਜਾਗੀਆਂ" }
+      readings: { "m-sg": "jāgiā", "f-sg": "jāgī", "m-pl": "jāge", "f-pl": "jāgīāṁ" }
+    - word: "pa-10441"
+      forms: { "m-sg": "ਠਾਕਿਆ", "f-sg": "ਠਾਕੀ", "m-pl": "ਠਾਕੇ", "f-pl": "ਠਾਕੀਆਂ" }
+      readings: { "m-sg": "ṭhākiā", "f-sg": "ṭhākī", "m-pl": "ṭhāke", "f-pl": "ṭhākīāṁ" }
+    - word: "pa-10442"
+      forms: { "m-sg": "ਤੱਕਿਆ", "f-sg": "ਤੱਕੀ", "m-pl": "ਤੱਕੇ", "f-pl": "ਤੱਕੀਆਂ" }
+      readings: { "m-sg": "takkiā", "f-sg": "takkī", "m-pl": "takke", "f-pl": "takkīāṁ" }
+    - word: "pa-10444"
+      forms: { "m-sg": "ਉਡਿਆ", "f-sg": "ਉਡੀ", "m-pl": "ਉਡੇ", "f-pl": "ਉਡੀਆਂ" }
+      readings: { "m-sg": "uḍiā", "f-sg": "uḍī", "m-pl": "uḍe", "f-pl": "uḍīāṁ" }
+    - word: "pa-10445"
+      forms: { "m-sg": "ਸੁਣਾਇਆ", "f-sg": "ਸੁਣਾਈ", "m-pl": "ਸੁਣਾਏ", "f-pl": "ਸੁਣਾਈਆਂ" }
+      readings: { "m-sg": "suṇāiā", "f-sg": "suṇāī", "m-pl": "suṇāe", "f-pl": "suṇāīāṁ" }
+    - word: "pa-10446"
+      forms: { "m-sg": "ਲੋਚਿਆ", "f-sg": "ਲੋਚੀ", "m-pl": "ਲੋਚੇ", "f-pl": "ਲੋਚੀਆਂ" }
+      readings: { "m-sg": "lociā", "f-sg": "locī", "m-pl": "loce", "f-pl": "locīāṁ" }
+    - word: "pa-10447"
+      forms: { "m-sg": "ਪਾਇਆ", "f-sg": "ਪਾਈ", "m-pl": "ਪਾਏ", "f-pl": "ਪਾਈਆਂ" }
+      readings: { "m-sg": "pāiā", "f-sg": "pāī", "m-pl": "pāe", "f-pl": "pāīāṁ" }
+    - word: "pa-10449"
+      forms: { "m-sg": "ਮੰਨਿਆ", "f-sg": "ਮੰਨੀ", "m-pl": "ਮੰਨੇ", "f-pl": "ਮੰਨੀਆਂ" }
+      readings: { "m-sg": "manniā", "f-sg": "mannī", "m-pl": "manne", "f-pl": "mannīāṁ" }
+    - word: "pa-10450"
+      forms: { "m-sg": "ਬਚਾਇਆ", "f-sg": "ਬਚਾਈ", "m-pl": "ਬਚਾਏ", "f-pl": "ਬਚਾਈਆਂ" }
+      readings: { "m-sg": "bacāiā", "f-sg": "bacāī", "m-pl": "bacāe", "f-pl": "bacāīāṁ" }
+    - word: "pa-10451"
+      forms: { "m-sg": "ਬੀਤਿਆ", "f-sg": "ਬੀਤੀ", "m-pl": "ਬੀਤੇ", "f-pl": "ਬੀਤੀਆਂ" }
+      readings: { "m-sg": "bītiā", "f-sg": "bītī", "m-pl": "bīte", "f-pl": "bītīāṁ" }
+    - word: "pa-10452"
+      forms: { "m-sg": "ਛੱਡਿਆ", "f-sg": "ਛੱਡੀ", "m-pl": "ਛੱਡੇ", "f-pl": "ਛੱਡੀਆਂ" }
+      readings: { "m-sg": "chaḍḍiā", "f-sg": "chaḍḍī", "m-pl": "chaḍḍe", "f-pl": "chaḍḍīāṁ" }
+    - word: "pa-10455"
+      forms: { "m-sg": "ਪੁਆਇਆ", "f-sg": "ਪੁਆਈ", "m-pl": "ਪੁਆਏ", "f-pl": "ਪੁਆਈਆਂ" }
+      readings: { "m-sg": "puāiā", "f-sg": "puāī", "m-pl": "puāe", "f-pl": "puāīāṁ" }
+    - word: "pa-10456"
+      forms: { "m-sg": "ਘੱਲਿਆ", "f-sg": "ਘੱਲੀ", "m-pl": "ਘੱਲੇ", "f-pl": "ਘੱਲੀਆਂ" }
+      readings: { "m-sg": "ghalliā", "f-sg": "ghallī", "m-pl": "ghalle", "f-pl": "ghallīāṁ" }
+    - word: "pa-10457"
+      forms: { "m-sg": "ਦੁਖਿਆ", "f-sg": "ਦੁਖੀ", "m-pl": "ਦੁਖੇ", "f-pl": "ਦੁਖੀਆਂ" }
+      readings: { "m-sg": "dukhiā", "f-sg": "dukhī", "m-pl": "dukhe", "f-pl": "dukhīāṁ" }
+    - word: "pa-10458"
+      forms: { "m-sg": "ਵਧਿਆ", "f-sg": "ਵਧੀ", "m-pl": "ਵਧੇ", "f-pl": "ਵਧੀਆਂ" }
+      readings: { "m-sg": "vadhiā", "f-sg": "vadhī", "m-pl": "vadhe", "f-pl": "vadhīāṁ" }
+    - word: "pa-10459"
+      forms: { "m-sg": "ਪਿਆ", "f-sg": "ਪਈ", "m-pl": "ਪਏ", "f-pl": "ਪਈਆਂ" }
+      readings: { "m-sg": "piā", "f-sg": "paī", "m-pl": "pae", "f-pl": "paīāṁ" }
+    - word: "pa-10460"
+      forms: { "m-sg": "ਛੂਹਿਆ", "f-sg": "ਛੂਹੀ", "m-pl": "ਛੂਹੇ", "f-pl": "ਛੂਹੀਆਂ" }
+      readings: { "m-sg": "chūhiā", "f-sg": "chūhī", "m-pl": "chūhe", "f-pl": "chūhīāṁ" }
+    - word: "pa-10461"
+      forms: { "m-sg": "ਜਰਿਆ", "f-sg": "ਜਰੀ", "m-pl": "ਜਰੇ", "f-pl": "ਜਰੀਆਂ" }
+      readings: { "m-sg": "jariā", "f-sg": "jarī", "m-pl": "jare", "f-pl": "jarīāṁ" }
+    - word: "pa-10462"
+      forms: { "m-sg": "ਪਰਤਿਆ", "f-sg": "ਪਰਤੀ", "m-pl": "ਪਰਤੇ", "f-pl": "ਪਰਤੀਆਂ" }
+      readings: { "m-sg": "partiā", "f-sg": "partī", "m-pl": "parte", "f-pl": "partīāṁ" }
+    - word: "pa-10463"
+      forms: { "m-sg": "ਸਿੰਜਿਆ", "f-sg": "ਸਿੰਜੀ", "m-pl": "ਸਿੰਜੇ", "f-pl": "ਸਿੰਜੀਆਂ" }
+      readings: { "m-sg": "siñjiā", "f-sg": "siñjī", "m-pl": "siñje", "f-pl": "siñjīāṁ" }
+    - word: "pa-10465"
+      forms: { "m-sg": "ਕਰਾਇਆ", "f-sg": "ਕਰਾਈ", "m-pl": "ਕਰਾਏ", "f-pl": "ਕਰਾਈਆਂ" }
+      readings: { "m-sg": "karāiā", "f-sg": "karāī", "m-pl": "karāe", "f-pl": "karāīāṁ" }
+    - word: "pa-10466"
+      forms: { "m-sg": "ਵੱਢਿਆ", "f-sg": "ਵੱਢੀ", "m-pl": "ਵੱਢੇ", "f-pl": "ਵੱਢੀਆਂ" }
+      readings: { "m-sg": "vaḍḍhiā", "f-sg": "vaḍḍhī", "m-pl": "vaḍḍhe", "f-pl": "vaḍḍhīāṁ" }
+    - word: "pa-10467"
+      forms: { "m-sg": "ਚੂਸਿਆ", "f-sg": "ਚੂਸੀ", "m-pl": "ਚੂਸੇ", "f-pl": "ਚੂਸੀਆਂ" }
+      readings: { "m-sg": "cūsiā", "f-sg": "cūsī", "m-pl": "cūse", "f-pl": "cūsīāṁ" }
+    - word: "pa-10468"
+      forms: { "m-sg": "ਥੁੱਕਿਆ", "f-sg": "ਥੁੱਕੀ", "m-pl": "ਥੁੱਕੇ", "f-pl": "ਥੁੱਕੀਆਂ" }
+      readings: { "m-sg": "thukkiā", "f-sg": "thukkī", "m-pl": "thukke", "f-pl": "thukkīāṁ" }
+    - word: "pa-10470"
+      forms: { "m-sg": "ਮਾਰਿਆ", "f-sg": "ਮਾਰੀ", "m-pl": "ਮਾਰੇ", "f-pl": "ਮਾਰੀਆਂ" }
+      readings: { "m-sg": "māriā", "f-sg": "mārī", "m-pl": "māre", "f-pl": "mārīāṁ" }
+    - word: "pa-10471"
+      forms: { "m-sg": "ਲੜਿਆ", "f-sg": "ਲੜੀ", "m-pl": "ਲੜੇ", "f-pl": "ਲੜੀਆਂ" }
+      readings: { "m-sg": "laṛiā", "f-sg": "laṛī", "m-pl": "laṛe", "f-pl": "laṛīāṁ" }
+    - word: "pa-10472"
+      forms: { "m-sg": "ਸੁੰਘਿਆ", "f-sg": "ਸੁੰਘੀ", "m-pl": "ਸੁੰਘੇ", "f-pl": "ਸੁੰਘੀਆਂ" }
+      readings: { "m-sg": "suṅghiā", "f-sg": "suṅghī", "m-pl": "suṅghe", "f-pl": "suṅghīāṁ" }
+    - word: "pa-10473"
+      forms: { "m-sg": "ਡਰਿਆ", "f-sg": "ਡਰੀ", "m-pl": "ਡਰੇ", "f-pl": "ਡਰੀਆਂ" }
+      readings: { "m-sg": "ḍariā", "f-sg": "ḍarī", "m-pl": "ḍare", "f-pl": "ḍarīāṁ" }
+    - word: "pa-10474"
+      forms: { "m-sg": "ਫੂਕਿਆ", "f-sg": "ਫੂਕੀ", "m-pl": "ਫੂਕੇ", "f-pl": "ਫੂਕੀਆਂ" }
+      readings: { "m-sg": "phūkiā", "f-sg": "phūkī", "m-pl": "phūke", "f-pl": "phūkīāṁ" }
+    - word: "pa-10475"
+      forms: { "m-sg": "ਗਿਣਿਆ", "f-sg": "ਗਿਣੀ", "m-pl": "ਗਿਣੇ", "f-pl": "ਗਿਣੀਆਂ" }
+      readings: { "m-sg": "giṇiā", "f-sg": "giṇī", "m-pl": "giṇe", "f-pl": "giṇīāṁ" }
+    - word: "pa-10476"
+      forms: { "m-sg": "ਤਾਰਿਆ", "f-sg": "ਤਾਰੀ", "m-pl": "ਤਾਰੇ", "f-pl": "ਤਾਰੀਆਂ" }
+      readings: { "m-sg": "tāriā", "f-sg": "tārī", "m-pl": "tāre", "f-pl": "tārīāṁ" }
+    - word: "pa-10477"
+      forms: { "m-sg": "ਵਗਿਆ", "f-sg": "ਵਗੀ", "m-pl": "ਵਗੇ", "f-pl": "ਵਗੀਆਂ" }
+      readings: { "m-sg": "vagiā", "f-sg": "vagī", "m-pl": "vage", "f-pl": "vagīāṁ" }
+    - word: "pa-10485"
+      forms: { "m-sg": "ਸਾੜਿਆ", "f-sg": "ਸਾੜੀ", "m-pl": "ਸਾੜੇ", "f-pl": "ਸਾੜੀਆਂ" }
+      readings: { "m-sg": "sāṛiā", "f-sg": "sāṛī", "m-pl": "sāṛe", "f-pl": "sāṛīāṁ" }
+    - word: "pa-10486"
+      forms: { "m-sg": "ਮਲ਼ਿਆ", "f-sg": "ਮਲ਼ੀ", "m-pl": "ਮਲ਼ੇ", "f-pl": "ਮਲ਼ੀਆਂ" }
+      readings: { "m-sg": "maḷiā", "f-sg": "maḷī", "m-pl": "maḷe", "f-pl": "maḷīāṁ" }
+    - word: "pa-10489"
+      forms: { "m-sg": "ਕੁੱਟਿਆ", "f-sg": "ਕੁੱਟੀ", "m-pl": "ਕੁੱਟੇ", "f-pl": "ਕੁੱਟੀਆਂ" }
+      readings: { "m-sg": "kuṭṭiā", "f-sg": "kuṭṭī", "m-pl": "kuṭṭe", "f-pl": "kuṭṭīāṁ" }
+    - word: "pa-10490"
+      forms: { "m-sg": "ਚੱਟਿਆ", "f-sg": "ਚੱਟੀ", "m-pl": "ਚੱਟੇ", "f-pl": "ਚੱਟੀਆਂ" }
+      readings: { "m-sg": "caṭṭiā", "f-sg": "caṭṭī", "m-pl": "caṭṭe", "f-pl": "caṭṭīāṁ" }
+    - word: "pa-10492"
+      forms: { "m-sg": "ਵੜਿਆ", "f-sg": "ਵੜੀ", "m-pl": "ਵੜੇ", "f-pl": "ਵੜੀਆਂ" }
+      readings: { "m-sg": "vaṛiā", "f-sg": "vaṛī", "m-pl": "vaṛe", "f-pl": "vaṛīāṁ" }
+    - word: "pa-10494"
+      forms: { "m-sg": "ਲੱਗਿਆ", "f-sg": "ਲੱਗੀ", "m-pl": "ਲੱਗੇ", "f-pl": "ਲੱਗੀਆਂ" }
+      readings: { "m-sg": "laggiā", "f-sg": "laggī", "m-pl": "lagge", "f-pl": "laggīāṁ" }
+    - word: "pa-10495"
+      forms: { "m-sg": "ਖੁਲ੍ਹਿਆ", "f-sg": "ਖੁਲ੍ਹੀ", "m-pl": "ਖੁਲ੍ਹੇ", "f-pl": "ਖੁਲ੍ਹੀਆਂ" }
+      readings: { "m-sg": "khulhiā", "f-sg": "khulhī", "m-pl": "khulhe", "f-pl": "khulhīāṁ" }
+    - word: "pa-10496"
+      forms: { "m-sg": "ਪੱਕਿਆ", "f-sg": "ਪੱਕੀ", "m-pl": "ਪੱਕੇ", "f-pl": "ਪੱਕੀਆਂ" }
+      readings: { "m-sg": "pakkiā", "f-sg": "pakkī", "m-pl": "pakke", "f-pl": "pakkīāṁ" }
+    - word: "pa-10497"
+      forms: { "m-sg": "ਬਣਿਆ", "f-sg": "ਬਣੀ", "m-pl": "ਬਣੇ", "f-pl": "ਬਣੀਆਂ" }
+      readings: { "m-sg": "baṇiā", "f-sg": "baṇī", "m-pl": "baṇe", "f-pl": "baṇīāṁ" }
+    - word: "pa-10498"
+      forms: { "m-sg": "ਲੋੜਿਆ", "f-sg": "ਲੋੜੀ", "m-pl": "ਲੋੜੇ", "f-pl": "ਲੋੜੀਆਂ" }
+      readings: { "m-sg": "loṛiā", "f-sg": "loṛī", "m-pl": "loṛe", "f-pl": "loṛīāṁ" }
+    - word: "pa-10499"
+      forms: { "m-sg": "ਦਿੱਸਿਆ", "f-sg": "ਦਿੱਸੀ", "m-pl": "ਦਿੱਸੇ", "f-pl": "ਦਿੱਸੀਆਂ" }
+      readings: { "m-sg": "dissiā", "f-sg": "dissī", "m-pl": "disse", "f-pl": "dissīāṁ" }
+    - word: "pa-11339"
+      forms: { "m-sg": "ਸੁਧਾਰਿਆ", "f-sg": "ਸੁਧਾਰੀ", "m-pl": "ਸੁਧਾਰੇ", "f-pl": "ਸੁਧਾਰੀਆਂ" }
+      readings: { "m-sg": "sudhāriā", "f-sg": "sudhārī", "m-pl": "sudhāre", "f-pl": "sudhārīāṁ" }
+    - word: "pa-11340"
+      forms: { "m-sg": "ਸੁਧਰਿਆ", "f-sg": "ਸੁਧਰੀ", "m-pl": "ਸੁਧਰੇ", "f-pl": "ਸੁਧਰੀਆਂ" }
+      readings: { "m-sg": "sudhriā", "f-sg": "sudhrī", "m-pl": "sudhre", "f-pl": "sudhrīāṁ" }
+    - word: "pa-11341"
+      forms: { "m-sg": "ਵੱਜਿਆ", "f-sg": "ਵੱਜੀ", "m-pl": "ਵੱਜੇ", "f-pl": "ਵੱਜੀਆਂ" }
+      readings: { "m-sg": "vajjiā", "f-sg": "vajjī", "m-pl": "vajje", "f-pl": "vajjīāṁ" }
+    - word: "pa-11342"
+      forms: { "m-sg": "ਵਜਾਇਆ", "f-sg": "ਵਜਾਈ", "m-pl": "ਵਜਾਏ", "f-pl": "ਵਜਾਈਆਂ" }
+      readings: { "m-sg": "vajāiā", "f-sg": "vajāī", "m-pl": "vajāe", "f-pl": "vajāīāṁ" }
+    - word: "pa-11343"
+      forms: { "m-sg": "ਵਢਾਇਆ", "f-sg": "ਵਢਾਈ", "m-pl": "ਵਢਾਏ", "f-pl": "ਵਢਾਈਆਂ" }
+      readings: { "m-sg": "vaḍhāiā", "f-sg": "vaḍhāī", "m-pl": "vaḍhāe", "f-pl": "vaḍhāīāṁ" }
+    - word: "pa-11344"
+      forms: { "m-sg": "ਵਾੜਿਆ", "f-sg": "ਵਾੜੀ", "m-pl": "ਵਾੜੇ", "f-pl": "ਵਾੜੀਆਂ" }
+      readings: { "m-sg": "vāṛiā", "f-sg": "vāṛī", "m-pl": "vāṛe", "f-pl": "vāṛīāṁ" }
+    - word: "pa-11346"
+      forms: { "m-sg": "ਛਕਾਇਆ", "f-sg": "ਛਕਾਈ", "m-pl": "ਛਕਾਏ", "f-pl": "ਛਕਾਈਆਂ" }
+      readings: { "m-sg": "chakāiā", "f-sg": "chakāī", "m-pl": "chakāe", "f-pl": "chakāīāṁ" }
+    - word: "pa-11347"
+      forms: { "m-sg": "ਛਕਿਆ", "f-sg": "ਛਕੀ", "m-pl": "ਛਕੇ", "f-pl": "ਛਕੀਆਂ" }
+      readings: { "m-sg": "chakiā", "f-sg": "chakī", "m-pl": "chake", "f-pl": "chakīāṁ" }
+    - word: "pa-11349"
+      forms: { "m-sg": "ਝਾੜਿਆ", "f-sg": "ਝਾੜੀ", "m-pl": "ਝਾੜੇ", "f-pl": "ਝਾੜੀਆਂ" }
+      readings: { "m-sg": "jhāṛiā", "f-sg": "jhāṛī", "m-pl": "jhāṛe", "f-pl": "jhāṛīāṁ" }
+    - word: "pa-11350"
+      forms: { "m-sg": "ਸੁਆਰਿਆ", "f-sg": "ਸੁਆਰੀ", "m-pl": "ਸੁਆਰੇ", "f-pl": "ਸੁਆਰੀਆਂ" }
+      readings: { "m-sg": "suāriā", "f-sg": "suārī", "m-pl": "suāre", "f-pl": "suārīāṁ" }
+    - word: "pa-11351"
+      forms: { "m-sg": "ਸਿਕਿਆ", "f-sg": "ਸਿਕੀ", "m-pl": "ਸਿਕੇ", "f-pl": "ਸਿਕੀਆਂ" }
+      readings: { "m-sg": "sikiā", "f-sg": "sikī", "m-pl": "sike", "f-pl": "sikīāṁ" }
+    - word: "pa-11352"
+      forms: { "m-sg": "ਮਾਂਜਿਆ", "f-sg": "ਮਾਂਜੀ", "m-pl": "ਮਾਂਜੇ", "f-pl": "ਮਾਂਜੀਆਂ" }
+      readings: { "m-sg": "māṁjiā", "f-sg": "māṁjī", "m-pl": "māṁje", "f-pl": "māṁjīāṁ" }
+    - word: "pa-11354"
+      forms: { "m-sg": "ਅੱਡਿਆ", "f-sg": "ਅੱਡੀ", "m-pl": "ਅੱਡੇ", "f-pl": "ਅੱਡੀਆਂ" }
+      readings: { "m-sg": "aḍḍiā", "f-sg": "aḍḍī", "m-pl": "aḍḍe", "f-pl": "aḍḍīāṁ" }
+    - word: "pa-11355"
+      forms: { "m-sg": "ਚਗਲ਼ਿਆ", "f-sg": "ਚਗਲ਼ੀ", "m-pl": "ਚਗਲ਼ੇ", "f-pl": "ਚਗਲ਼ੀਆਂ" }
+      readings: { "m-sg": "cagḷiā", "f-sg": "cagḷī", "m-pl": "cagḷe", "f-pl": "cagḷīāṁ" }
+    - word: "pa-11357"
+      forms: { "m-sg": "ਖਿਡਾਇਆ", "f-sg": "ਖਿਡਾਈ", "m-pl": "ਖਿਡਾਏ", "f-pl": "ਖਿਡਾਈਆਂ" }
+      readings: { "m-sg": "khiḍāiā", "f-sg": "khiḍāī", "m-pl": "khiḍāe", "f-pl": "khiḍāīāṁ" }
+    - word: "pa-11358"
+      forms: { "m-sg": "ਘਲਵਾਇਆ", "f-sg": "ਘਲਵਾਈ", "m-pl": "ਘਲਵਾਏ", "f-pl": "ਘਲਵਾਈਆਂ" }
+      readings: { "m-sg": "ghalvāiā", "f-sg": "ghalvāī", "m-pl": "ghalvāe", "f-pl": "ghalvāīāṁ" }
+    - word: "pa-11359"
+      forms: { "m-sg": "ਖੋਤਿਆ", "f-sg": "ਖੋਤੀ", "m-pl": "ਖੋਤੇ", "f-pl": "ਖੋਤੀਆਂ" }
+      readings: { "m-sg": "khotiā", "f-sg": "khotī", "m-pl": "khote", "f-pl": "khotīāṁ" }
+    - word: "pa-11360"
+      forms: { "m-sg": "ਢੋਇਆ", "f-sg": "ਢੋਈ", "m-pl": "ਢੋਵੇ", "f-pl": "ਢੋਈਆਂ" }
+      readings: { "m-sg": "ḍhoiā", "f-sg": "ḍhoī", "m-pl": "ḍhove", "f-pl": "ḍhoīāṁ" }
+    - word: "pa-11361"
+      forms: { "m-sg": "ਹਿਲਾਇਆ", "f-sg": "ਹਿਲਾਈ", "m-pl": "ਹਿਲਾਏ", "f-pl": "ਹਿਲਾਈਆਂ" }
+      readings: { "m-sg": "hilāiā", "f-sg": "hilāī", "m-pl": "hilāe", "f-pl": "hilāīāṁ" }
+    - word: "pa-11362"
+      forms: { "m-sg": "ਹਿੱਲਿਆ", "f-sg": "ਹਿੱਲੀ", "m-pl": "ਹਿੱਲੇ", "f-pl": "ਹਿੱਲੀਆਂ" }
+      readings: { "m-sg": "hilliā", "f-sg": "hillī", "m-pl": "hille", "f-pl": "hillīāṁ" }
+    - word: "pa-11363"
+      forms: { "m-sg": "ਹਿਲ਼ਿਆ", "f-sg": "ਹਿਲ਼ੀ", "m-pl": "ਹਿਲ਼ੇ", "f-pl": "ਹਿਲ਼ੀਆਂ" }
+      readings: { "m-sg": "hiḷiā", "f-sg": "hiḷī", "m-pl": "hiḷe", "f-pl": "hiḷīāṁ" }
+    - word: "pa-11364"
+      forms: { "m-sg": "ਕੁੱਦਿਆ", "f-sg": "ਕੁੱਦੀ", "m-pl": "ਕੁੱਦੇ", "f-pl": "ਕੁੱਦੀਆਂ" }
+      readings: { "m-sg": "kuddiā", "f-sg": "kuddī", "m-pl": "kudde", "f-pl": "kuddīāṁ" }
+    - word: "pa-11365"
+      forms: { "m-sg": "ਨਿਭਾਇਆ", "f-sg": "ਨਿਭਾਈ", "m-pl": "ਨਿਭਾਏ", "f-pl": "ਨਿਭਾਈਆਂ" }
+      readings: { "m-sg": "nibhāiā", "f-sg": "nibhāī", "m-pl": "nibhāe", "f-pl": "nibhāīāṁ" }
+    - word: "pa-11366"
+      forms: { "m-sg": "ਡੁੱਬਿਆ", "f-sg": "ਡੁੱਬੀ", "m-pl": "ਡੁੱਬੇ", "f-pl": "ਡੁੱਬੀਆਂ" }
+      readings: { "m-sg": "ḍubbiā", "f-sg": "ḍubbī", "m-pl": "ḍubbe", "f-pl": "ḍubbīāṁ" }
+    - word: "pa-11367"
+      forms: { "m-sg": "ਸਹਾਰਿਆ", "f-sg": "ਸਹਾਰੀ", "m-pl": "ਸਹਾਰੇ", "f-pl": "ਸਹਾਰੀਆਂ" }
+      readings: { "m-sg": "sahāriā", "f-sg": "sahārī", "m-pl": "sahāre", "f-pl": "sahārīāṁ" }
+    - word: "pa-11368"
+      forms: { "m-sg": "ਬੁਲਵਾਇਆ", "f-sg": "ਬੁਲਵਾਈ", "m-pl": "ਬੁਲਵਾਏ", "f-pl": "ਬੁਲਵਾਈਆਂ" }
+      readings: { "m-sg": "bulvāiā", "f-sg": "bulvāī", "m-pl": "bulvāe", "f-pl": "bulvāīāṁ" }
+    - word: "pa-11369"
+      forms: { "m-sg": "ਤਰਿਆ", "f-sg": "ਤਰੀ", "m-pl": "ਤਰੇ", "f-pl": "ਤਰੀਆਂ" }
+      readings: { "m-sg": "tariā", "f-sg": "tarī", "m-pl": "tare", "f-pl": "tarīāṁ" }
+    - word: "pa-11370"
+      forms: { "m-sg": "ਵੱਸਿਆ", "f-sg": "ਵੱਸੀ", "m-pl": "ਵੱਸੇ", "f-pl": "ਵੱਸੀਆਂ" }
+      readings: { "m-sg": "vassiā", "f-sg": "vassī", "m-pl": "vasse", "f-pl": "vassīāṁ" }
+    - word: "pa-11371"
+      forms: { "m-sg": "ਭਰਿਆ", "f-sg": "ਭਰੀ", "m-pl": "ਭਰੇ", "f-pl": "ਭਰੀਆਂ" }
+      readings: { "m-sg": "bhariā", "f-sg": "bharī", "m-pl": "bhare", "f-pl": "bharīāṁ" }
+    - word: "pa-11372"
+      forms: { "m-sg": "ਝੁੱਲਿਆ", "f-sg": "ਝੁੱਲੀ", "m-pl": "ਝੁੱਲੇ", "f-pl": "ਝੁੱਲੀਆਂ" }
+      readings: { "m-sg": "jhulliā", "f-sg": "jhullī", "m-pl": "jhulle", "f-pl": "jhullīāṁ" }
+    - word: "pa-11373"
+      forms: { "m-sg": "ਦੱਬਿਆ", "f-sg": "ਦੱਬੀ", "m-pl": "ਦੱਬੇ", "f-pl": "ਦੱਬੀਆਂ" }
+      readings: { "m-sg": "dabbiā", "f-sg": "dabbī", "m-pl": "dabbe", "f-pl": "dabbīāṁ" }
+    - word: "pa-11374"
+      forms: { "m-sg": "ਚੁੰਮਿਆ", "f-sg": "ਚੁੰਮੀ", "m-pl": "ਚੁੰਮੇ", "f-pl": "ਚੁੰਮੀਆਂ" }
+      readings: { "m-sg": "cummiā", "f-sg": "cummī", "m-pl": "cumme", "f-pl": "cummīāṁ" }
+    - word: "pa-11375"
+      forms: { "m-sg": "ਸੋਖਿਆ", "f-sg": "ਸੋਖੀ", "m-pl": "ਸੋਖੇ", "f-pl": "ਸੋਖੀਆਂ" }
+      readings: { "m-sg": "sokhiā", "f-sg": "sokhī", "m-pl": "sokhe", "f-pl": "sokhīāṁ" }
+    - word: "pa-11376"
+      forms: { "m-sg": "ਗੰਢਿਆ", "f-sg": "ਗੰਢੀ", "m-pl": "ਗੰਢੇ", "f-pl": "ਗੰਢੀਆਂ" }
+      readings: { "m-sg": "gaṇḍhiā", "f-sg": "gaṇḍhī", "m-pl": "gaṇḍhe", "f-pl": "gaṇḍhīāṁ" }
+    - word: "pa-11377"
+      forms: { "m-sg": "ਫ਼ਰਮਾਇਆ", "f-sg": "ਫ਼ਰਮਾਈ", "m-pl": "ਫ਼ਰਮਾਏ", "f-pl": "ਫ਼ਰਮਾਈਆਂ" }
+      readings: { "m-sg": "farmāiā", "f-sg": "farmāī", "m-pl": "farmāe", "f-pl": "farmāīāṁ" }
+    - word: "pa-11378"
+      forms: { "m-sg": "ਭਾਲ਼ਿਆ", "f-sg": "ਭਾਲ਼ੀ", "m-pl": "ਭਾਲ਼ੇ", "f-pl": "ਭਾਲ਼ੀਆਂ" }
+      readings: { "m-sg": "bhāḷiā", "f-sg": "bhāḷī", "m-pl": "bhāḷe", "f-pl": "bhāḷīāṁ" }
+    - word: "pa-11379"
+      forms: { "m-sg": "ਬਲ਼ਿਆ", "f-sg": "ਬਲ਼ੀ", "m-pl": "ਬਲ਼ੇ", "f-pl": "ਬਲ਼ੀਆਂ" }
+      readings: { "m-sg": "baḷiā", "f-sg": "baḷī", "m-pl": "baḷe", "f-pl": "baḷīāṁ" }
+    - word: "pa-11380"
+      forms: { "m-sg": "ਪੁਣਿਆ", "f-sg": "ਪੁਣੀ", "m-pl": "ਪੁਣੇ", "f-pl": "ਪੁਣੀਆਂ" }
+      readings: { "m-sg": "puṇiā", "f-sg": "puṇī", "m-pl": "puṇe", "f-pl": "puṇīāṁ" }
+    - word: "pa-11381"
+      forms: { "m-sg": "ਖੱਟਿਆ", "f-sg": "ਖੱਟੀ", "m-pl": "ਖੱਟੇ", "f-pl": "ਖੱਟੀਆਂ" }
+      readings: { "m-sg": "khaṭṭiā", "f-sg": "khaṭṭī", "m-pl": "khaṭṭe", "f-pl": "khaṭṭīāṁ" }
+    - word: "pa-11382"
+      forms: { "m-sg": "ਪੱਘਰਿਆ", "f-sg": "ਪੱਘਰੀ", "m-pl": "ਪੱਘਰੇ", "f-pl": "ਪੱਘਰੀਆਂ" }
+      readings: { "m-sg": "pagghariā", "f-sg": "paggharī", "m-pl": "pagghare", "f-pl": "paggharīāṁ" }
+    - word: "pa-11383"
+      forms: { "m-sg": "ਤਪਿਆ", "f-sg": "ਤਪੀ", "m-pl": "ਤਪੇ", "f-pl": "ਤਪੀਆਂ" }
+      readings: { "m-sg": "tapiā", "f-sg": "tapī", "m-pl": "tape", "f-pl": "tapīāṁ" }
+    - word: "pa-11384"
+      forms: { "m-sg": "ਝੂਟਿਆ", "f-sg": "ਝੂਟੀ", "m-pl": "ਝੂਟੇ", "f-pl": "ਝੂਟੀਆਂ" }
+      readings: { "m-sg": "jhūṭiā", "f-sg": "jhūṭī", "m-pl": "jhūṭe", "f-pl": "jhūṭīāṁ" }
+    - word: "pa-11385"
+      forms: { "m-sg": "ਸਿੱਕਿਆ", "f-sg": "ਸਿੱਕੀ", "m-pl": "ਸਿੱਕੇ", "f-pl": "ਸਿੱਕੀਆਂ" }
+      readings: { "m-sg": "sikkiā", "f-sg": "sikkī", "m-pl": "sikke", "f-pl": "sikkīāṁ" }
+    - word: "pa-11386"
+      forms: { "m-sg": "ਉਬਾਕਿਆ", "f-sg": "ਉਬਾਕੀ", "m-pl": "ਉਬਾਕੇ", "f-pl": "ਉਬਾਕੀਆਂ" }
+      readings: { "m-sg": "ubākiā", "f-sg": "ubākī", "m-pl": "ubāke", "f-pl": "ubākīāṁ" }
+    - word: "pa-11387"
+      forms: { "m-sg": "ਪਰਖਿਆ", "f-sg": "ਪਰਖੀ", "m-pl": "ਪਰਖੇ", "f-pl": "ਪਰਖੀਆਂ" }
+      readings: { "m-sg": "parkhiā", "f-sg": "parkhī", "m-pl": "parkhe", "f-pl": "parkhīāṁ" }
+    - word: "pa-11388"
+      forms: { "m-sg": "ਫੁਲਾਇਆ", "f-sg": "ਫੁਲਾਈ", "m-pl": "ਫੁਲਾਏ", "f-pl": "ਫੁਲਾਈਆਂ" }
+      readings: { "m-sg": "phulāiā", "f-sg": "phulāī", "m-pl": "phulāe", "f-pl": "phulāīāṁ" }
+    - word: "pa-11389"
+      forms: { "m-sg": "ਤਭਕਿਆ", "f-sg": "ਤਭਕੀ", "m-pl": "ਤਭਕੇ", "f-pl": "ਤਭਕੀਆਂ" }
+      readings: { "m-sg": "tabhkiā", "f-sg": "tabhkī", "m-pl": "tabhke", "f-pl": "tabhkīāṁ" }
+    - word: "pa-11390"
+      forms: { "m-sg": "ਚੌਂਕਿਆ", "f-sg": "ਚੌਂਕੀ", "m-pl": "ਚੌਂਕੇ", "f-pl": "ਚੌਂਕੀਆਂ" }
+      readings: { "m-sg": "cauṁkiā", "f-sg": "cauṁkī", "m-pl": "cauṁke", "f-pl": "cauṁkīāṁ" }
+    - word: "pa-11391"
+      forms: { "m-sg": "ਚਮਕਿਆ", "f-sg": "ਚਮਕੀ", "m-pl": "ਚਮਕੇ", "f-pl": "ਚਮਕੀਆਂ" }
+      readings: { "m-sg": "camkiā", "f-sg": "camkī", "m-pl": "camke", "f-pl": "camkīāṁ" }
+    - word: "pa-11392"
+      forms: { "m-sg": "ਥਰਕਿਆ", "f-sg": "ਥਰਕੀ", "m-pl": "ਥਰਕੇ", "f-pl": "ਥਰਕੀਆਂ" }
+      readings: { "m-sg": "tharkiā", "f-sg": "tharkī", "m-pl": "tharke", "f-pl": "tharkīāṁ" }
+    - word: "pa-11393"
+      forms: { "m-sg": "ਉੱਗਲ਼ਿਆ", "f-sg": "ਉੱਗਲ਼ੀ", "m-pl": "ਉੱਗਲ਼ੇ", "f-pl": "ਉੱਗਲ਼ੀਆਂ" }
+      readings: { "m-sg": "uggaḷiā", "f-sg": "uggaḷī", "m-pl": "uggaḷe", "f-pl": "uggaḷīāṁ" }
+    - word: "pa-11394"
+      forms: { "m-sg": "ਪਹਿਨਾਇਆ", "f-sg": "ਪਹਿਨਾਈ", "m-pl": "ਪਹਿਨਾਏ", "f-pl": "ਪਹਿਨਾਈਆਂ" }
+      readings: { "m-sg": "pahināiā", "f-sg": "pahināī", "m-pl": "pahināe", "f-pl": "pahināīāṁ" }
+    - word: "pa-11395"
+      forms: { "m-sg": "ਗੋਡਿਆ", "f-sg": "ਗੋਡੀ", "m-pl": "ਗੋਡੇ", "f-pl": "ਗੋਡੀਆਂ" }
+      readings: { "m-sg": "goḍiā", "f-sg": "goḍī", "m-pl": "goḍe", "f-pl": "goḍīāṁ" }
+    - word: "pa-11396"
+      forms: { "m-sg": "ਰੱਜਿਆ", "f-sg": "ਰੱਜੀ", "m-pl": "ਰੱਜੇ", "f-pl": "ਰੱਜੀਆਂ" }
+      readings: { "m-sg": "rajjiā", "f-sg": "rajjī", "m-pl": "rajje", "f-pl": "rajjīāṁ" }
+    - word: "pa-11397"
+      forms: { "m-sg": "ਸੁੰਗੜਿਆ", "f-sg": "ਸੁੰਗੜੀ", "m-pl": "ਸੁੰਗੜੇ", "f-pl": "ਸੁੰਗੜੀਆਂ" }
+      readings: { "m-sg": "suṅgṛiā", "f-sg": "suṅgṛī", "m-pl": "suṅgṛe", "f-pl": "suṅgṛīāṁ" }
+    - word: "pa-11398"
+      forms: { "m-sg": "ਛੁਪਿਆ", "f-sg": "ਛੁਪੀ", "m-pl": "ਛੁਪੇ", "f-pl": "ਛੁਪੀਆਂ" }
+      readings: { "m-sg": "chupiā", "f-sg": "chupī", "m-pl": "chupe", "f-pl": "chupīāṁ" }
+    - word: "pa-11399"
+      forms: { "m-sg": "ਲੁੱਟਿਆ", "f-sg": "ਲੁੱਟੀ", "m-pl": "ਲੁੱਟੇ", "f-pl": "ਲੁੱਟੀਆਂ" }
+      readings: { "m-sg": "luṭṭiā", "f-sg": "luṭṭī", "m-pl": "luṭṭe", "f-pl": "luṭṭīāṁ" }
+    - word: "pa-11400"
+      forms: { "m-sg": "ਲੁਟਾਇਆ", "f-sg": "ਲੁਟਾਈ", "m-pl": "ਲੁਟਾਏ", "f-pl": "ਲੁਟਾਈਆਂ" }
+      readings: { "m-sg": "luṭāiā", "f-sg": "luṭāī", "m-pl": "luṭāe", "f-pl": "luṭāīāṁ" }
+    - word: "pa-11401"
+      forms: { "m-sg": "ਪਛਾਣਿਆ", "f-sg": "ਪਛਾਣੀ", "m-pl": "ਪਛਾਣੇ", "f-pl": "ਪਛਾਣੀਆਂ" }
+      readings: { "m-sg": "pachāṇiā", "f-sg": "pachāṇī", "m-pl": "pachāṇe", "f-pl": "pachāṇīāṁ" }
+    - word: "pa-11402"
+      forms: { "m-sg": "ਰਾਹਿਆ", "f-sg": "ਰਾਹੀ", "m-pl": "ਰਾਹੇ", "f-pl": "ਰਾਹੀਆਂ" }
+      readings: { "m-sg": "rāhiā", "f-sg": "rāhī", "m-pl": "rāhe", "f-pl": "rāhīāṁ" }
+    - word: "pa-11403"
+      forms: { "m-sg": "ਜੂਝਿਆ", "f-sg": "ਜੂਝੀ", "m-pl": "ਜੂਝੇ", "f-pl": "ਜੂਝੀਆਂ" }
+      readings: { "m-sg": "jūjhiā", "f-sg": "jūjhī", "m-pl": "jūjhe", "f-pl": "jūjhīāṁ" }
+    - word: "pa-11404"
+      forms: { "m-sg": "ਨੱਥਿਆ", "f-sg": "ਨੱਥੀ", "m-pl": "ਨੱਥੇ", "f-pl": "ਨੱਥੀਆਂ" }
+      readings: { "m-sg": "natthiā", "f-sg": "natthī", "m-pl": "natthe", "f-pl": "natthīāṁ" }
+    - word: "pa-11405"
+      forms: { "m-sg": "ਉਮਡਿਆ", "f-sg": "ਉਮਡੀ", "m-pl": "ਉਮਡੇ", "f-pl": "ਉਮਡੀਆਂ" }
+      readings: { "m-sg": "umaḍiā", "f-sg": "umaḍī", "m-pl": "umaḍe", "f-pl": "umaḍīāṁ" }
+    - word: "pa-11406"
+      forms: { "m-sg": "ਛਾਪਿਆ", "f-sg": "ਛਾਪੀ", "m-pl": "ਛਾਪੇ", "f-pl": "ਛਾਪੀਆਂ" }
+      readings: { "m-sg": "chāpiā", "f-sg": "chāpī", "m-pl": "chāpe", "f-pl": "chāpīāṁ" }
+    - word: "pa-11407"
+      forms: { "m-sg": "ਛਿਪਿਆ", "f-sg": "ਛਿਪੀ", "m-pl": "ਛਿਪੇ", "f-pl": "ਛਿਪੀਆਂ" }
+      readings: { "m-sg": "chipiā", "f-sg": "chipī", "m-pl": "chipe", "f-pl": "chipīāṁ" }
+    - word: "pa-11408"
+      forms: { "m-sg": "ਠੱਗਿਆ", "f-sg": "ਠੱਗੀ", "m-pl": "ਠੱਗੇ", "f-pl": "ਠੱਗੀਆਂ" }
+      readings: { "m-sg": "ṭhaggiā", "f-sg": "ṭhaggī", "m-pl": "ṭhagge", "f-pl": "ṭhaggīāṁ" }
+    - word: "pa-11496"
+      forms: { "m-sg": "ਛੁੱਟਿਆ", "f-sg": "ਛੁੱਟੀ", "m-pl": "ਛੁੱਟੇ", "f-pl": "ਛੁੱਟੀਆਂ" }
+      readings: { "m-sg": "chuṭṭiā", "f-sg": "chuṭṭī", "m-pl": "chuṭṭe", "f-pl": "chuṭṭīāṁ" }
+    - word: "pa-11498"
+      forms: { "m-sg": "ਸਾਧਿਆ", "f-sg": "ਸਾਧੀ", "m-pl": "ਸਾਧੇ", "f-pl": "ਸਾਧੀਆਂ" }
+      readings: { "m-sg": "sādhiā", "f-sg": "sādhī", "m-pl": "sādhe", "f-pl": "sādhīāṁ" }
+    - word: "pa-11499"
+      forms: { "m-sg": "ਘਸਿਆ", "f-sg": "ਘਸੀ", "m-pl": "ਘਸੇ", "f-pl": "ਘਸੀਆਂ" }
+      readings: { "m-sg": "ghasiā", "f-sg": "ghasī", "m-pl": "ghase", "f-pl": "ghasīāṁ" }
+    - word: "pa-11501"
+      forms: { "m-sg": "ਕਿਰਾਇਆ", "f-sg": "ਕਿਰਾਈ", "m-pl": "ਕਿਰਾਏ", "f-pl": "ਕਿਰਾਈਆਂ" }
+      readings: { "m-sg": "kirāiā", "f-sg": "kirāī", "m-pl": "kirāe", "f-pl": "kirāīāṁ" }
+    - word: "pa-11502"
+      forms: { "m-sg": "ਕਿਰਿਆ", "f-sg": "ਕਿਰੀ", "m-pl": "ਕਿਰੇ", "f-pl": "ਕਿਰੀਆਂ" }
+      readings: { "m-sg": "kiriā", "f-sg": "kirī", "m-pl": "kire", "f-pl": "kirīāṁ" }
+    - word: "pa-11503"
+      forms: { "m-sg": "ਛਡਾਇਆ", "f-sg": "ਛਡਾਈ", "m-pl": "ਛਡਾਏ", "f-pl": "ਛਡਾਈਆਂ" }
+      readings: { "m-sg": "chaḍāiā", "f-sg": "chaḍāī", "m-pl": "chaḍāe", "f-pl": "chaḍāīāṁ" }
+    - word: "pa-11504"
+      forms: { "m-sg": "ਕਤਰਿਆ", "f-sg": "ਕਤਰੀ", "m-pl": "ਕਤਰੇ", "f-pl": "ਕਤਰੀਆਂ" }
+      readings: { "m-sg": "katriā", "f-sg": "katrī", "m-pl": "katre", "f-pl": "katrīāṁ" }
+    - word: "pa-11505"
+      forms: { "m-sg": "ਚੂਰਿਆ", "f-sg": "ਚੂਰੀ", "m-pl": "ਚੂਰੇ", "f-pl": "ਚੂਰੀਆਂ" }
+      readings: { "m-sg": "cūriā", "f-sg": "cūrī", "m-pl": "cūre", "f-pl": "cūrīāṁ" }
+    - word: "pa-11506"
+      forms: { "m-sg": "ਜਤਾਇਆ", "f-sg": "ਜਤਾਈ", "m-pl": "ਜਤਾਏ", "f-pl": "ਜਤਾਈਆਂ" }
+      readings: { "m-sg": "jatāiā", "f-sg": "jatāī", "m-pl": "jatāe", "f-pl": "jatāīāṁ" }
+    - word: "pa-11507"
+      forms: { "m-sg": "ਨੱਸਿਆ", "f-sg": "ਨੱਸੀ", "m-pl": "ਨੱਸੇ", "f-pl": "ਨੱਸੀਆਂ" }
+      readings: { "m-sg": "nassiā", "f-sg": "nassī", "m-pl": "nasse", "f-pl": "nassīāṁ" }
+    - word: "pa-11508"
+      forms: { "m-sg": "ਛਿੱਕਿਆ", "f-sg": "ਛਿੱਕੀ", "m-pl": "ਛਿੱਕੇ", "f-pl": "ਛਿੱਕੀਆਂ" }
+      readings: { "m-sg": "chikkiā", "f-sg": "chikkī", "m-pl": "chikke", "f-pl": "chikkīāṁ" }
+    - word: "pa-11509"
+      forms: { "m-sg": "ਵਖਾਣਿਆ", "f-sg": "ਵਖਾਣੀ", "m-pl": "ਵਖਾਣੇ", "f-pl": "ਵਖਾਣੀਆਂ" }
+      readings: { "m-sg": "vakhāṇiā", "f-sg": "vakhāṇī", "m-pl": "vakhāṇe", "f-pl": "vakhāṇīāṁ" }
+    - word: "pa-11511"
+      forms: { "m-sg": "ਜਮਾਇਆ", "f-sg": "ਜਮਾਈ", "m-pl": "ਜਮਾਏ", "f-pl": "ਜਮਾਈਆਂ" }
+      readings: { "m-sg": "jamāiā", "f-sg": "jamāī", "m-pl": "jamāe", "f-pl": "jamāīāṁ" }
+    - word: "pa-11512"
+      forms: { "m-sg": "ਸਿੱਜਿਆ", "f-sg": "ਸਿੱਜੀ", "m-pl": "ਸਿੱਜੇ", "f-pl": "ਸਿੱਜੀਆਂ" }
+      readings: { "m-sg": "sijjiā", "f-sg": "sijjī", "m-pl": "sijje", "f-pl": "sijjīāṁ" }
+    - word: "pa-11513"
+      forms: { "m-sg": "ਧਾਇਆ", "f-sg": "ਧਾਈ", "m-pl": "ਧਾਏ", "f-pl": "ਧਾਈਆਂ" }
+      readings: { "m-sg": "dhāiā", "f-sg": "dhāī", "m-pl": "dhāe", "f-pl": "dhāīāṁ" }
+    - word: "pa-11514"
+      forms: { "m-sg": "ਪਾਲਿਆ", "f-sg": "ਪਾਲੀ", "m-pl": "ਪਾਲੇ", "f-pl": "ਪਾਲੀਆਂ" }
+      readings: { "m-sg": "pāliā", "f-sg": "pālī", "m-pl": "pāle", "f-pl": "pālīāṁ" }
+    - word: "pa-11515"
+      forms: { "m-sg": "ਗਿੱਝਿਆ", "f-sg": "ਗਿੱਝੀ", "m-pl": "ਗਿੱਝੇ", "f-pl": "ਗਿੱਝੀਆਂ" }
+      readings: { "m-sg": "gijjhiā", "f-sg": "gijjhī", "m-pl": "gijjhe", "f-pl": "gijjhīāṁ" }
+    - word: "pa-11516"
+      forms: { "m-sg": "ਕਰਾਹਿਆ", "f-sg": "ਕਰਾਹੀ", "m-pl": "ਕਰਾਹੇ", "f-pl": "ਕਰਾਹੀਆਂ" }
+      readings: { "m-sg": "karāhiā", "f-sg": "karāhī", "m-pl": "karāhe", "f-pl": "karāhīāṁ" }
+    - word: "pa-11517"
+      forms: { "m-sg": "ਗੱਜਿਆ", "f-sg": "ਗੱਜੀ", "m-pl": "ਗੱਜੇ", "f-pl": "ਗੱਜੀਆਂ" }
+      readings: { "m-sg": "gajjiā", "f-sg": "gajjī", "m-pl": "gajje", "f-pl": "gajjīāṁ" }
+    - word: "pa-11519"
+      forms: { "m-sg": "ਕੰਬਿਆ", "f-sg": "ਕੰਬੀ", "m-pl": "ਕੰਬੇ", "f-pl": "ਕੰਬੀਆਂ" }
+      readings: { "m-sg": "kambiā", "f-sg": "kambī", "m-pl": "kambe", "f-pl": "kambīāṁ" }
+    - word: "pa-11520"
+      forms: { "m-sg": "ਤੱਛਿਆ", "f-sg": "ਤੱਛੀ", "m-pl": "ਤੱਛੇ", "f-pl": "ਤੱਛੀਆਂ" }
+      readings: { "m-sg": "tacchiā", "f-sg": "tacchī", "m-pl": "tacche", "f-pl": "tacchīāṁ" }
+    - word: "pa-11521"
+      forms: { "m-sg": "ਸੱਦਿਆ", "f-sg": "ਸੱਦੀ", "m-pl": "ਸੱਦੇ", "f-pl": "ਸੱਦੀਆਂ" }
+      readings: { "m-sg": "saddiā", "f-sg": "saddī", "m-pl": "sadde", "f-pl": "saddīāṁ" }
+    - word: "pa-11522"
+      forms: { "m-sg": "ਸਦਾਇਆ", "f-sg": "ਸਦਾਈ", "m-pl": "ਸਦਾਏ", "f-pl": "ਸਦਾਈਆਂ" }
+      readings: { "m-sg": "sadāiā", "f-sg": "sadāī", "m-pl": "sadāe", "f-pl": "sadāīāṁ" }
+    - word: "pa-11523"
+      forms: { "m-sg": "ਧਿੱਕਾਰਿਆ", "f-sg": "ਧਿੱਕਾਰੀ", "m-pl": "ਧਿੱਕਾਰੇ", "f-pl": "ਧਿੱਕਾਰੀਆਂ" }
+      readings: { "m-sg": "dhikkāriā", "f-sg": "dhikkārī", "m-pl": "dhikkāre", "f-pl": "dhikkārīāṁ" }
+    - word: "pa-11524"
+      forms: { "m-sg": "ਅਜ਼ਮਾਇਆ", "f-sg": "ਅਜ਼ਮਾਈ", "m-pl": "ਅਜ਼ਮਾਏ", "f-pl": "ਅਜ਼ਮਾਈਆਂ" }
+      readings: { "m-sg": "azamāiā", "f-sg": "azamāī", "m-pl": "azamāe", "f-pl": "azamāīāṁ" }
+    - word: "pa-11525"
+      forms: { "m-sg": "ਜਲਿਆ", "f-sg": "ਜਲੀ", "m-pl": "ਜਲੇ", "f-pl": "ਜਲੀਆਂ" }
+      readings: { "m-sg": "jaliā", "f-sg": "jalī", "m-pl": "jale", "f-pl": "jalīāṁ" }
+    - word: "pa-11526"
+      forms: { "m-sg": "ਲਖਿਆ", "f-sg": "ਲਖੀ", "m-pl": "ਲਖੇ", "f-pl": "ਲਖੀਆਂ" }
+      readings: { "m-sg": "lakhiā", "f-sg": "lakhī", "m-pl": "lakhe", "f-pl": "lakhīāṁ" }
+    - word: "pa-11527"
+      forms: { "m-sg": "ਅੱਕਿਆ", "f-sg": "ਅੱਕੀ", "m-pl": "ਅੱਕੇ", "f-pl": "ਅੱਕੀਆਂ" }
+      readings: { "m-sg": "akkiā", "f-sg": "akkī", "m-pl": "akke", "f-pl": "akkīāṁ" }
+    - word: "pa-11528"
+      forms: { "m-sg": "ਨਿਭਿਆ", "f-sg": "ਨਿਭੀ", "m-pl": "ਨਿਭੇ", "f-pl": "ਨਿਭੀਆਂ" }
+      readings: { "m-sg": "nibhiā", "f-sg": "nibhī", "m-pl": "nibhe", "f-pl": "nibhīāṁ" }
+    - word: "pa-11529"
+      forms: { "m-sg": "ਡੰਗਿਆ", "f-sg": "ਡੰਗੀ", "m-pl": "ਡੰਗੇ", "f-pl": "ਡੰਗੀਆਂ" }
+      readings: { "m-sg": "ḍaṅgiā", "f-sg": "ḍaṅgī", "m-pl": "ḍaṅge", "f-pl": "ḍaṅgīāṁ" }
+    - word: "pa-11530"
+      forms: { "m-sg": "ਵੰਡਿਆ", "f-sg": "ਵੰਡੀ", "m-pl": "ਵੰਡੇ", "f-pl": "ਵੰਡੀਆਂ" }
+      readings: { "m-sg": "vaṇḍiā", "f-sg": "vaṇḍī", "m-pl": "vaṇḍe", "f-pl": "vaṇḍīāṁ" }
+    - word: "pa-11531"
+      forms: { "m-sg": "ਵਿਹਾਜਿਆ", "f-sg": "ਵਿਹਾਜੀ", "m-pl": "ਵਿਹਾਜੇ", "f-pl": "ਵਿਹਾਜੀਆਂ" }
+      readings: { "m-sg": "vihājiā", "f-sg": "vihājī", "m-pl": "vihāje", "f-pl": "vihājīāṁ" }
+    - word: "pa-11533"
+      forms: { "m-sg": "ਹਿਚਕਿਆ", "f-sg": "ਹਿਚਕੀ", "m-pl": "ਹਿਚਕੇ", "f-pl": "ਹਿਚਕੀਆਂ" }
+      readings: { "m-sg": "hickiā", "f-sg": "hickī", "m-pl": "hicke", "f-pl": "hickīāṁ" }
+    - word: "pa-11534"
+      forms: { "m-sg": "ਘੁਸਿਆ", "f-sg": "ਘੁਸੀ", "m-pl": "ਘੁਸੇ", "f-pl": "ਘੁਸੀਆਂ" }
+      readings: { "m-sg": "ghusiā", "f-sg": "ghusī", "m-pl": "ghuse", "f-pl": "ghusīāṁ" }
+    - word: "pa-11536"
+      forms: { "m-sg": "ਸੋਧਿਆ", "f-sg": "ਸੋਧੀ", "m-pl": "ਸੋਧੇ", "f-pl": "ਸੋਧੀਆਂ" }
+      readings: { "m-sg": "sodhiā", "f-sg": "sodhī", "m-pl": "sodhe", "f-pl": "sodhīāṁ" }
+    - word: "pa-11539"
+      forms: { "m-sg": "ਠਹਿਰਿਆ", "f-sg": "ਠਹਿਰੀ", "m-pl": "ਠਹਿਰੇ", "f-pl": "ਠਹਿਰੀਆਂ" }
+      readings: { "m-sg": "ṭhahiriā", "f-sg": "ṭhahirī", "m-pl": "ṭhahire", "f-pl": "ṭhahirīāṁ" }
+    - word: "pa-11540"
+      forms: { "m-sg": "ਸਜਿਆ", "f-sg": "ਸਜੀ", "m-pl": "ਸਜੇ", "f-pl": "ਸਜੀਆਂ" }
+      readings: { "m-sg": "sajiā", "f-sg": "sajī", "m-pl": "saje", "f-pl": "sajīāṁ" }
+    - word: "pa-11542"
+      forms: { "m-sg": "ਚੰਭਲ਼ਿਆ", "f-sg": "ਚੰਭਲ਼ੀ", "m-pl": "ਚੰਭਲ਼ੇ", "f-pl": "ਚੰਭਲ਼ੀਆਂ" }
+      readings: { "m-sg": "cambhḷiā", "f-sg": "cambhḷī", "m-pl": "cambhḷe", "f-pl": "cambhḷīāṁ" }
+    - word: "pa-11543"
+      forms: { "m-sg": "ਸਿਖਾਇਆ", "f-sg": "ਸਿਖਾਈ", "m-pl": "ਸਿਖਾਏ", "f-pl": "ਸਿਖਾਈਆਂ" }
+      readings: { "m-sg": "sikhāiā", "f-sg": "sikhāī", "m-pl": "sikhāe", "f-pl": "sikhāīāṁ" }
+    - word: "pa-11544"
+      forms: { "m-sg": "ਲੁੜ੍ਹਕਿਆ", "f-sg": "ਲੁੜ੍ਹਕੀ", "m-pl": "ਲੁੜ੍ਹਕੇ", "f-pl": "ਲੁੜ੍ਹਕੀਆਂ" }
+      readings: { "m-sg": "luṛhkiā", "f-sg": "luṛhkī", "m-pl": "luṛhke", "f-pl": "luṛhkīāṁ" }
+    - word: "pa-11545"
+      forms: { "m-sg": "ਪੁਕਾਰਿਆ", "f-sg": "ਪੁਕਾਰੀ", "m-pl": "ਪੁਕਾਰੇ", "f-pl": "ਪੁਕਾਰੀਆਂ" }
+      readings: { "m-sg": "pukāriā", "f-sg": "pukārī", "m-pl": "pukāre", "f-pl": "pukārīāṁ" }
+    - word: "pa-11546"
+      forms: { "m-sg": "ਨਿੱਕਲਿਆ", "f-sg": "ਨਿੱਕਲੀ", "m-pl": "ਨਿੱਕਲੇ", "f-pl": "ਨਿੱਕਲੀਆਂ" }
+      readings: { "m-sg": "nikkaliā", "f-sg": "nikkalī", "m-pl": "nikkale", "f-pl": "nikkalīāṁ" }
+    - word: "pa-11547"
+      forms: { "m-sg": "ਉਗਰਾਹਿਆ", "f-sg": "ਉਗਰਾਹੀ", "m-pl": "ਉਗਰਾਹੇ", "f-pl": "ਉਗਰਾਹੀਆਂ" }
+      readings: { "m-sg": "ugarāhiā", "f-sg": "ugarāhī", "m-pl": "ugarāhe", "f-pl": "ugarāhīāṁ" }
+    - word: "pa-11548"
+      forms: { "m-sg": "ਉੱਗਰਿਆ", "f-sg": "ਉੱਗਰੀ", "m-pl": "ਉੱਗਰੇ", "f-pl": "ਉੱਗਰੀਆਂ" }
+      readings: { "m-sg": "uggariā", "f-sg": "uggarī", "m-pl": "uggare", "f-pl": "uggarīāṁ" }
+    - word: "pa-11549"
+      forms: { "m-sg": "ਉਗਮਿਆ", "f-sg": "ਉਗਮੀ", "m-pl": "ਉਗਮੇ", "f-pl": "ਉਗਮੀਆਂ" }
+      readings: { "m-sg": "ugamiā", "f-sg": "ugamī", "m-pl": "ugame", "f-pl": "ugamīāṁ" }
+    - word: "pa-11550"
+      forms: { "m-sg": "ਉੱਗਿਆ", "f-sg": "ਉੱਗੀ", "m-pl": "ਉੱਗੇ", "f-pl": "ਉੱਗੀਆਂ" }
+      readings: { "m-sg": "uggiā", "f-sg": "uggī", "m-pl": "ugge", "f-pl": "uggīāṁ" }
+    - word: "pa-1015"
+      forms: { "m-sg": "ਕੀਤਾ", "f-sg": "ਕੀਤੀ", "m-pl": "ਕੀਤੇ", "f-pl": "ਕੀਤੀਆਂ" }
+      readings: { "m-sg": "kītā", "f-sg": "kītī", "m-pl": "kīte", "f-pl": "kītīāṁ" }
+    - word: "pa-1016"
+      forms: { "m-sg": "ਹੋਇਆ", "f-sg": "ਹੋਈ", "m-pl": "ਹੋਵੇ", "f-pl": "ਹੋਈਆਂ" }
+      readings: { "m-sg": "hoiā", "f-sg": "hoī", "m-pl": "hove", "f-pl": "hoīāṁ" }
+    - word: "pa-1017"
+      forms: { "m-sg": "ਗਿਆ", "f-sg": "ਗਈ", "m-pl": "ਗਏ", "f-pl": "ਗਈਆਂ" }
+      readings: { "m-sg": "giā", "f-sg": "gaī", "m-pl": "gae", "f-pl": "gaīāṁ" }
+    - word: "pa-1018"
+      forms: { "m-sg": "ਆਇਆ", "f-sg": "ਆਈ", "m-pl": "ਆਏ", "f-pl": "ਆਈਆਂ" }
+      readings: { "m-sg": "āiā", "f-sg": "āī", "m-pl": "āe", "f-pl": "āīāṁ" }
+    - word: "pa-1019"
+      forms: { "m-sg": "ਖਾਦਾ", "f-sg": "ਖਾਦੀ", "m-pl": "ਖਾਦੇ", "f-pl": "ਖਾਦੀਆਂ" }
+      readings: { "m-sg": "khādā", "f-sg": "khādī", "m-pl": "khāde", "f-pl": "khādīāṁ" }
+    - word: "pa-1020"
+      forms: { "m-sg": "ਪੀਤਾ", "f-sg": "ਪੀਤੀ", "m-pl": "ਪੀਤੇ", "f-pl": "ਪੀਤੀਆਂ" }
+      readings: { "m-sg": "pītā", "f-sg": "pītī", "m-pl": "pīte", "f-pl": "pītīāṁ" }
+    - word: "pa-1021"
+      forms: { "m-sg": "ਦਿੱਤਾ", "f-sg": "ਦਿੱਤੀ", "m-pl": "ਦਿੱਤੇ", "f-pl": "ਦਿੱਤੀਆਂ" }
+      readings: { "m-sg": "dittā", "f-sg": "dittī", "m-pl": "ditte", "f-pl": "dittīāṁ" }
+    - word: "pa-1022"
+      forms: { "m-sg": "ਲਿਆ", "f-sg": "ਲਈ", "m-pl": "ਲਏ", "f-pl": "ਲਈਆਂ" }
+      readings: { "m-sg": "liā", "f-sg": "laī", "m-pl": "lae", "f-pl": "laīāṁ" }
+    - word: "pa-1023"
+      forms: { "m-sg": "ਦੇਖਿਆ", "f-sg": "ਦੇਖੀ", "m-pl": "ਦੇਖੇ", "f-pl": "ਦੇਖੀਆਂ" }
+      readings: { "m-sg": "dekhiā", "f-sg": "dekhī", "m-pl": "dekhe", "f-pl": "dekhīāṁ" }
+    - word: "pa-1024"
+      forms: { "m-sg": "ਸੁਣਿਆ", "f-sg": "ਸੁਣੀ", "m-pl": "ਸੁਣੇ", "f-pl": "ਸੁਣੀਆਂ" }
+      readings: { "m-sg": "suṇiā", "f-sg": "suṇī", "m-pl": "suṇe", "f-pl": "suṇīāṁ" }
+    - word: "pa-1025"
+      forms: { "m-sg": "ਬੋਲਿਆ", "f-sg": "ਬੋਲੀ", "m-pl": "ਬੋਲੇ", "f-pl": "ਬੋਲੀਆਂ" }
+      readings: { "m-sg": "boliā", "f-sg": "bolī", "m-pl": "bole", "f-pl": "bolīāṁ" }
+    - word: "pa-1026"
+      forms: { "m-sg": "ਕਿਹਾ", "f-sg": "ਕਹੀ", "m-pl": "ਕਹੇ", "f-pl": "ਕਹੀਆਂ" }
+      readings: { "m-sg": "kihā", "f-sg": "kahī", "m-pl": "kahe", "f-pl": "kahīāṁ" }
+    - word: "pa-1027"
+      forms: { "m-sg": "ਪੁੱਛਿਆ", "f-sg": "ਪੁੱਛੀ", "m-pl": "ਪੁੱਛੇ", "f-pl": "ਪੁੱਛੀਆਂ" }
+      readings: { "m-sg": "pucchiā", "f-sg": "pucchī", "m-pl": "pucche", "f-pl": "pucchīāṁ" }
+    - word: "pa-1028"
+      forms: { "m-sg": "ਜਾਣਿਆ", "f-sg": "ਜਾਣੀ", "m-pl": "ਜਾਣੇ", "f-pl": "ਜਾਣੀਆਂ" }
+      readings: { "m-sg": "jāṇiā", "f-sg": "jāṇī", "m-pl": "jāṇe", "f-pl": "jāṇīāṁ" }
+    - word: "pa-1029"
+      forms: { "m-sg": "ਸਮਝਿਆ", "f-sg": "ਸਮਝੀ", "m-pl": "ਸਮਝੇ", "f-pl": "ਸਮਝੀਆਂ" }
+      readings: { "m-sg": "samjhiā", "f-sg": "samjhī", "m-pl": "samjhe", "f-pl": "samjhīāṁ" }
+    - word: "pa-1030"
+      forms: { "m-sg": "ਚਾਹਿਆ", "f-sg": "ਚਾਹੀ", "m-pl": "ਚਾਹੇ", "f-pl": "ਚਾਹੀਆਂ" }
+      readings: { "m-sg": "cāhiā", "f-sg": "cāhī", "m-pl": "cāhe", "f-pl": "cāhīāṁ" }
+    - word: "pa-1031"
+      forms: { "m-sg": "ਰਿਹਾ", "f-sg": "ਰਹੀ", "m-pl": "ਰਹੇ", "f-pl": "ਰਹੀਆਂ" }
+      readings: { "m-sg": "rihā", "f-sg": "rahī", "m-pl": "rahe", "f-pl": "rahīāṁ" }
+    - word: "pa-1032"
+      forms: { "m-sg": "ਬੈਠਿਆ", "f-sg": "ਬੈਠੀ", "m-pl": "ਬੈਠੇ", "f-pl": "ਬੈਠੀਆਂ" }
+      readings: { "m-sg": "baiṭhiā", "f-sg": "baiṭhī", "m-pl": "baiṭhe", "f-pl": "baiṭhīāṁ" }
+    - word: "pa-1033"
+      forms: { "m-sg": "ਉੱਠਿਆ", "f-sg": "ਉੱਠੀ", "m-pl": "ਉੱਠੇ", "f-pl": "ਉੱਠੀਆਂ" }
+      readings: { "m-sg": "uṭṭhiā", "f-sg": "uṭṭhī", "m-pl": "uṭṭhe", "f-pl": "uṭṭhīāṁ" }
+    - word: "pa-1034"
+      forms: { "m-sg": "ਸੁੱਤਾ", "f-sg": "ਸੁੱਤੀ", "m-pl": "ਸੁੱਤੇ", "f-pl": "ਸੁੱਤੀਆਂ" }
+      readings: { "m-sg": "suttā", "f-sg": "suttī", "m-pl": "sutte", "f-pl": "suttīāṁ" }
+    - word: "pa-1035"
+      forms: { "m-sg": "ਚੱਲਿਆ", "f-sg": "ਚੱਲੀ", "m-pl": "ਚੱਲੇ", "f-pl": "ਚੱਲੀਆਂ" }
+      readings: { "m-sg": "calliā", "f-sg": "callī", "m-pl": "calle", "f-pl": "callīāṁ" }
+    - word: "pa-1036"
+      forms: { "m-sg": "ਲਿਖਿਆ", "f-sg": "ਲਿਖੀ", "m-pl": "ਲਿਖੇ", "f-pl": "ਲਿਖੀਆਂ" }
+      readings: { "m-sg": "likhiā", "f-sg": "likhī", "m-pl": "likhe", "f-pl": "likhīāṁ" }
+    - word: "pa-1037"
+      forms: { "m-sg": "ਸਿੱਖਿਆ", "f-sg": "ਸਿੱਖੀ", "m-pl": "ਸਿੱਖੇ", "f-pl": "ਸਿੱਖੀਆਂ" }
+      readings: { "m-sg": "sikkhiā", "f-sg": "sikkhī", "m-pl": "sikkhe", "f-pl": "sikkhīāṁ" }
+    - word: "pa-1038"
+      forms: { "m-sg": "ਮਿਲਿਆ", "f-sg": "ਮਿਲੀ", "m-pl": "ਮਿਲੇ", "f-pl": "ਮਿਲੀਆਂ" }
+      readings: { "m-sg": "miliā", "f-sg": "milī", "m-pl": "mile", "f-pl": "milīāṁ" }
+    - word: "pa-1039"
+      forms: { "m-sg": "ਰੱਖਿਆ", "f-sg": "ਰੱਖੀ", "m-pl": "ਰੱਖੇ", "f-pl": "ਰੱਖੀਆਂ" }
+      readings: { "m-sg": "rakkhiā", "f-sg": "rakkhī", "m-pl": "rakkhe", "f-pl": "rakkhīāṁ" }
+    - word: "pa-1040"
+      forms: { "m-sg": "ਹੱਸਿਆ", "f-sg": "ਹੱਸੀ", "m-pl": "ਹੱਸੇ", "f-pl": "ਹੱਸੀਆਂ" }
+      readings: { "m-sg": "hassiā", "f-sg": "hassī", "m-pl": "hasse", "f-pl": "hassīāṁ" }
+    - word: "pa-1041"
+      forms: { "m-sg": "ਰੋਇਆ", "f-sg": "ਰੋਈ", "m-pl": "ਰੋਵੇ", "f-pl": "ਰੋਈਆਂ" }
+      readings: { "m-sg": "roiā", "f-sg": "roī", "m-pl": "rove", "f-pl": "roīāṁ" }
+    - word: "pa-1042"
+      forms: { "m-sg": "ਗਾਇਆ", "f-sg": "ਗਾਈ", "m-pl": "ਗਾਏ", "f-pl": "ਗਾਈਆਂ" }
+      readings: { "m-sg": "gāiā", "f-sg": "gāī", "m-pl": "gāe", "f-pl": "gāīāṁ" }
+    - word: "pa-1043"
+      forms: { "m-sg": "ਨੱਚਿਆ", "f-sg": "ਨੱਚੀ", "m-pl": "ਨੱਚੇ", "f-pl": "ਨੱਚੀਆਂ" }
+      readings: { "m-sg": "nacciā", "f-sg": "naccī", "m-pl": "nacce", "f-pl": "naccīāṁ" }
+    - word: "pa-1044"
+      forms: { "m-sg": "ਸੋਚਿਆ", "f-sg": "ਸੋਚੀ", "m-pl": "ਸੋਚੇ", "f-pl": "ਸੋਚੀਆਂ" }
+      readings: { "m-sg": "sociā", "f-sg": "socī", "m-pl": "soce", "f-pl": "socīāṁ" }
+    - word: "pa-1045"
+      forms: { "m-sg": "ਭੁੱਲਿਆ", "f-sg": "ਭੁੱਲੀ", "m-pl": "ਭੁੱਲੇ", "f-pl": "ਭੁੱਲੀਆਂ" }
+      readings: { "m-sg": "bhulliā", "f-sg": "bhullī", "m-pl": "bhulle", "f-pl": "bhullīāṁ" }
+    - word: "pa-1046"
+      forms: { "m-sg": "ਦੱਸਿਆ", "f-sg": "ਦੱਸੀ", "m-pl": "ਦੱਸੇ", "f-pl": "ਦੱਸੀਆਂ" }
+      readings: { "m-sg": "dassiā", "f-sg": "dassī", "m-pl": "dasse", "f-pl": "dassīāṁ" }
+    - word: "pa-1047"
+      forms: { "m-sg": "ਦੌੜਿਆ", "f-sg": "ਦੌੜੀ", "m-pl": "ਦੌੜੇ", "f-pl": "ਦੌੜੀਆਂ" }
+      readings: { "m-sg": "dauṛiā", "f-sg": "dauṛī", "m-pl": "dauṛe", "f-pl": "dauṛīāṁ" }
+    - word: "pa-9020"
+      forms: { "m-sg": "ਕਮਾਇਆ", "f-sg": "ਕਮਾਈ", "m-pl": "ਕਮਾਏ", "f-pl": "ਕਮਾਈਆਂ" }
+      readings: { "m-sg": "kamāiā", "f-sg": "kamāī", "m-pl": "kamāe", "f-pl": "kamāīāṁ" }
+rules:
+  - id: "pa-rule-past"
+    slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+    words: [{ word: "ਗਿਆ", reading: "giā" }, { word: "ਗਈ", reading: "gaī" }, { word: "ਗਏ", reading: "gae" }, { word: "ਗਈਆਂ", reading: "gaīāṁ" }]

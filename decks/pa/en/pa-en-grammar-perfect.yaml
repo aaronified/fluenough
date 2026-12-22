@@ -1,0 +1,20 @@
+schema: 1
+id: "pa-en-grammar-perfect"
+kind: "layer"
+core: "pa-grammar-perfect"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs: the perfect"
+description: "Every verb the course teaches: the perfect. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "form"
+  slots:
+    "m-sg": "has done: one man or a masculine thing"
+    "f-sg": "has done: one woman or a feminine thing"
+    "m-pl": "has done: men or a mixed group"
+    "f-pl": "has done: women or feminine things"
+rules:
+  "pa-rule-perfect":
+    name: "the perfect: the past form and ਹੈ (hai) or ਹਨ (han)"
+    explanation: "To say something has happened, add {1} for one, or {2} for more than one, after the past form."

@@ -1,0 +1,51 @@
+# Sentences for the unit chores, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-chores-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-11567"
+    target: "ਸੜਕ ਵਿੱਚੋਂ ਲੰਘਣਾ"
+    reading: "saṛak viccoṁ laṅghṇā"
+    ipa: "səɽək ʋɪtʃːõː lə˥ŋɡɳaː"
+    phonetic: "[səɽək ʋɪtʃːõː lə˥ŋɡɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਵਿੱਚੋਂ", base: "ਵਿੱਚੋਂ", reading: "viccoṁ" }, { word: "ਲੰਘਣਾ", base: "ਲੰਘਣਾ", reading: "laṅghṇā" }]
+  - id: "pa-11568"
+    target: "ਪੂਰਾ ਸਾਲ ਲੰਘ ਗਿਆ।"
+    reading: "pūrā sāl laṅgh giā."
+    ipa: "puːɾaː saːl lə˥ŋɡ ɡɪaː"
+    phonetic: "[puːɾäː säːl lə˥ŋɡ ɡɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਲੰਘ", base: "ਲੰਘਣਾ", reading: "laṅghṇā" }, { word: "ਗਿਆ", ref: "pa-1017" }]
+  - id: "pa-11569"
+    target: "ਪਾਪੜ ਤੇਲ ਵਿੱਚ ਤਲ਼ੀਦੇ ਨੇ"
+    reading: "pāpaṛ tel vicc taḷīde ne"
+    ipa: "paːpəɽ t̪eːl ʋɪtʃː t̪əɭiːd̪eː neː"
+    phonetic: "[päːpəɽ t̪eːl ʋɪtʃː t̪əɭiːd̪eː neː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਪਾਪੜ", base: "ਪਾਪੜ", reading: "pāpaṛ" }, { word: "ਤਲ਼ੀਦੇ", ref: "pa-10347" }, { word: "ਨੇ", base: "ਨੇ", reading: "ne" }]
+  - id: "pa-11570"
+    target: "ਬਸ ਇੱਕ ਬੁਰਕੀ ਖਾ ਲਾਓ ਬੇਟਾ।"
+    reading: "bas ikk burkī khā lāo beṭā."
+    ipa: "bəs ɪkː bʊɾkiː kʰaː laːoː beːʈaː"
+    phonetic: "[bəs ɪkː bʊɾkiː kʰäː läːoː beːʈäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਬੁਰਕੀ", base: "ਬੁਰਕੀ", reading: "burkī" }, { word: "ਖਾ", ref: "pa-1019" }, { word: "ਲਾਓ", ref: "pa-10351" }, { word: "ਬੇਟਾ", base: "ਬੇਟਾ", reading: "beṭā" }]
+  - id: "pa-11571"
+    target: "ਪਾਣੀ ਤੁਰਤ ਸੁੱਕ ਗਿਆ।"
+    reading: "pāṇī turat sukk giā."
+    ipa: "paːɳiː t̪ʊɾət̪ sʊkː ɡɪaː"
+    phonetic: "[päːɳiː t̪ʊɾət̪ sʊkː ɡɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਸੁੱਕ", ref: "pa-10355" }, { word: "ਗਿਆ", ref: "pa-1017" }]

@@ -1,0 +1,35 @@
+# Sentences for conjunct-verbs, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-conjunct-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11665"
+    target: "ਖਾਣਾ ਖ਼ਤਮ ਕਰ ਲਏ"
+    reading: "khāṇā k͟hatam kar lae"
+    ipa: "kʰaːɳaː xət̪əm kəɾ ləeː"
+    phonetic: "[kʰäːɳäː xət̪əm kəɾ ləeː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਖ਼ਤਮ", base: "ਖ਼ਤਮ", reading: "k͟hatam" }, { word: "ਕਰ", ref: "pa-1015" }, { word: "ਲਏ", ref: "pa-1022" }]
+  - id: "pa-11666"
+    target: "ਮੈਂ ਸਕੂਲੇ ਕੰਮ ਕਰਦਾ ਹਾਂ।"
+    reading: "maiṁ sakūle kamm kardā hāṁ."
+    ipa: "mɛ̃ː səkuːleː kəmː kəɾd̪aː ɦãː"
+    phonetic: "[mɛ̃ː səkuːleː kəmː kəɾd̪äː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਸਕੂਲੇ", ref: "pa-5206" }, { word: "ਕਰਦਾ", ref: "pa-1015" }]
+  - id: "pa-11667"
+    target: "ਆਪਣੇ ਕਮਰੇ ਨੂੰ ਸਾਫ਼ ਕਰੋ!"
+    reading: "āpaṇe kamre nūṁ sāf karo!"
+    ipa: "aːpəɳeː kəmɾeː nũː saːf kəɾoː"
+    phonetic: "[äːpəɳeː kəmɾeː nũː säːf kəɾoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਆਪਣੇ", ref: "pa-0083" }, { word: "ਕਮਰੇ", ref: "pa-5228" }, { word: "ਕਰੋ", ref: "pa-1015" }]

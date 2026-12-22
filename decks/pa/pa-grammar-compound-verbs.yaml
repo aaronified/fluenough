@@ -1,0 +1,35 @@
+# Sentences for compound-verbs, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-compound-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11681"
+    target: "ਪੜ੍ਹ ਲਿਆ ਹਾਂ"
+    reading: "paṛh liā hāṁ"
+    ipa: "pə˥ɽ lɪaː ɦãː"
+    phonetic: "[pə˥ɽ lɪäː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਲਿਆ", ref: "pa-1022" }]
+  - id: "pa-11682"
+    target: "ਉਸ ਨੂੰ ਮਾਰ ਦਿੱਤਾ।"
+    reading: "us nūṁ mār dittā."
+    ipa: "ʊs nũː maːɾ d̪ɪt̪ːaː"
+    phonetic: "[ʊs nũː mäːɾ d̪ɪt̪ːäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਮਾਰ", ref: "pa-10470" }, { word: "ਦਿੱਤਾ", ref: "pa-1021" }]
+  - id: "pa-11685"
+    target: "ਅੱਖਾਂ ਮੀਟ ਜਾਣਾ"
+    reading: "akkhāṁ mīṭ jāṇā"
+    ipa: "əkʰːãː miːʈ dʒaːɳaː"
+    phonetic: "[əkʰːä̃ː miːʈ dʒäːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਅੱਖਾਂ", ref: "pa-5103" }, { word: "ਮੀਟ", base: "ਮੀਟਣਾ", reading: "mīṭṇā" }]

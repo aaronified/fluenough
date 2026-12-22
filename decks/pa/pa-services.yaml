@@ -1,0 +1,173 @@
+# Punjabi unit services. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py, never by hand. Examples are en.wiktionary usage examples and Tatoeba sentences, with their source.
+schema: 1
+id: "pa-services"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+theme: "services"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-10950"
+    target: "ਡਾਕ"
+    target_scripts: { shahmukhi: "ڈاک" }
+    reading: "ḍāk"
+    ipa: "ɖaːk"
+    phonetic: "[ɖäːk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10951"
+    target: "ਕਸਾਈ"
+    target_scripts: { shahmukhi: "کسائی" }
+    reading: "kasāī"
+    ipa: "kəsaːiː"
+    phonetic: "[kəsäːiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10953"
+    target: "ਨਲ਼ਕਾ"
+    reading: "naḷkā"
+    ipa: "nəɭkaː"
+    phonetic: "[nəɭkäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10955"
+    target: "ਲੁਹਾਰ"
+    target_scripts: { shahmukhi: "لوہار" }
+    reading: "luhār"
+    ipa: "lʊaː˥˩ɾ"
+    phonetic: "[lʊäː˥˩ɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10958"
+    target: "ਝੀਵਰ"
+    target_scripts: { shahmukhi: "جھیور" }
+    reading: "jhīvar"
+    ipa: "tʃiː˥˩ʋəɾ"
+    phonetic: "[tʃiː˥˩ʋəɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10959"
+    target: "ਬਾਗ਼ਬਾਨ"
+    target_scripts: { shahmukhi: "باغبان" }
+    reading: "bāġbān"
+    ipa: "baːɣbaːn"
+    phonetic: "[bäːɣbäːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10960"
+    target: "ਸਰਾਫ਼"
+    reading: "sarāf"
+    ipa: "səɾaːf"
+    phonetic: "[səɾäːf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10961"
+    target: "ਮੁਰੰਮਤ"
+    reading: "murammat"
+    ipa: "mʊɾəmːət̪"
+    phonetic: "[mʊɾəmːət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਮੁਰੰਮਤ ਦਾ ਕੰਮ ਹਾਲੇ ਜਾਰੀ ਏ।", reading: "murammat dā kamm hāle jārī e.", ipa: "mʊɾəmːət̪ d̪aː kəmː ɦaːleː dʒaːɾiː eː", bases: [{ word: "ਹਾਲੇ", base: "ਹਾਲੇ", reading: "hāle" }, { word: "ਜਾਰੀ", base: "ਜਾਰੀ", reading: "jārī" }], source: "https://en.wiktionary.org/wiki/ਹਾਲੇ" }
+  - id: "pa-10962"
+    target: "ਵਣਜਾਰਾ"
+    target_scripts: { shahmukhi: "ونجارا" }
+    reading: "vaṇjārā"
+    ipa: "ʋəɳdʒaːɾaː"
+    phonetic: "[ʋəɳdʒäːɾäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10965"
+    target: "ਪਨਸਾਰੀ"
+    target_scripts: { shahmukhi: "پنساری" }
+    reading: "pansārī"
+    ipa: "pənsaːɾiː"
+    phonetic: "[pənsäːɾiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10966"
+    target: "ਹਥੇਲ਼ੀ"
+    reading: "hatheḷī"
+    ipa: "ɦət̪ʰeːɭiː"
+    phonetic: "[ɦət̪ʰeːɭiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10967"
+    target: "ਕੇਂਦਰੀ ਬੈਂਕ"
+    reading: "keṁdrī baiṁk"
+    ipa: "keːnd̪ɾiː bɛːŋk"
+    phonetic: "[keːn̪d̪ɾiː bɛːŋk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: [{ word: "ਕੇਂਦਰੀ", base: "ਕੇਂਦਰੀ", reading: "keṁdrī" }]
+  - id: "pa-10968"
+    target: "ਅਮਾਨਤ"
+    target_scripts: { shahmukhi: "امانت" }
+    reading: "amānat"
+    ipa: "əmaːnət̪"
+    phonetic: "[əmäːnət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10969"
+    target: "ਸੇਵਾ"
+    target_scripts: { shahmukhi: "سیوا" }
+    reading: "sevā"
+    ipa: "seːʋaː"
+    phonetic: "[seːʋäː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10974"
+    target: "ਖ਼ਤ"
+    reading: "k͟hat"
+    ipa: "xət̪"
+    phonetic: "[xət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
