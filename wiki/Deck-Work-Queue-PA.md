@@ -66,3 +66,7 @@ Left out for want of a source (no en.wiktionary page or dump entry): ਚੌਕ, 
 Owner decision, relayed by the orchestrator (2026-12-22): asked "Do you want to allow sessions to use the official Wikimedia dumps when the API rate-limits them?", the owner answered "Yes". After a 429, the same content may be taken from dumps.wikimedia.org; the rate-limited API is left alone, no mirrors or other hosts, sources and licences as before.
 
 #2306 (merged): units 48 to 120 from Wiktionary and Tatoeba, 1,115 word cards. Review dropped 509 cards (wrong sense, gender, form or theme). Units short of plan stay at their planned sizes; comparison, conditional, while, causative, concessive and passive stay planned (no usable sentences).
+
+#2307 (merged): culture 10 of 72, proverbs 10, multi-word expressions 193, situations 14 sheets (one per icon), poets in `decks/creators/pa.yaml`. Modern translators' English was removed from culture (not public domain); Macauliffe 1909 on Wikisource could not be matched under the rate limit, and the archive.org scan servers are blocked here.
+
+B1Progress for `pa`: 784/2875 words (27.3%) before, 1,898/2,913 (65.2%) after #2306, grammar 48/54. A second word pass is running.
