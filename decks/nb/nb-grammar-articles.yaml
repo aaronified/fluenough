@@ -1,0 +1,89 @@
+# Norwegian (Bokmål) grammar table: Articles and determiners. English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22.
+schema: 1
+id: "nb-grammar-articles"
+part: "core"
+kind: "grammar"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22."
+pattern:
+  slots: ["masculine", "feminine", "neuter", "plural"]
+  entries:
+    - lemma: "en"
+      key: "en"
+      forms:
+        "masculine": "en"
+        "feminine": "ei"
+        "neuter": "et"
+        "plural": null
+    - lemma: "denne"
+      key: "denne"
+      forms:
+        "masculine": "denne"
+        "feminine": null
+        "neuter": "dette"
+        "plural": "disse"
+    - lemma: "min"
+      key: "min"
+      forms:
+        "masculine": "min"
+        "feminine": "mi"
+        "neuter": "mitt"
+        "plural": "mine"
+    - lemma: "din"
+      key: "din"
+      forms:
+        "masculine": "din"
+        "feminine": "di"
+        "neuter": "ditt"
+        "plural": "dine"
+    - lemma: "sin"
+      key: "sin"
+      forms:
+        "masculine": "sin"
+        "feminine": "si"
+        "neuter": "sitt"
+        "plural": "sine"
+    - lemma: "vår"
+      key: "vaar"
+      forms:
+        "masculine": "vår"
+        "feminine": null
+        "neuter": "vårt"
+        "plural": "våre"
+    - lemma: "hvilken"
+      key: "hvilken"
+      forms:
+        "masculine": "hvilken"
+        "feminine": null
+        "neuter": "hvilket"
+        "plural": "hvilke"
+    - lemma: "annen"
+      key: "annen"
+      forms:
+        "masculine": "annen"
+        "feminine": "anna"
+        "neuter": "annet"
+        "plural": "andre"
+    - lemma: "egen"
+      key: "egen"
+      forms:
+        "masculine": "egen"
+        "feminine": null
+        "neuter": "eget"
+        "plural": "egne"
+    - lemma: "all"
+      key: "all"
+      forms:
+        "masculine": "all"
+        "feminine": null
+        "neuter": "alt"
+        "plural": "alle"
+    - lemma: "slik"
+      key: "slik"
+      forms:
+        "masculine": "slik"
+        "feminine": null
+        "neuter": "slikt"
+        "plural": "slike"

@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-government-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10249"
+    target: "Jag är en god medborgare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9192725 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9192725)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "god", ref: "sv-0331" }, { word: "medborgare", ref: "sv-2301" }]
+  - id: "sv-10250"
+    target: "Du har en vacker röst."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9819403 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9819403)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "har", ref: "sv-0159" }, { word: "en", base: "en" }, { word: "vacker", ref: "sv-0370" }, { word: "röst", ref: "sv-2284" }]
+  - id: "sv-10251"
+    target: "De är en högljudd minoritet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11910851 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11910851)" }
+    bases: [{ word: "De", ref: "sv-0047" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "högljudd", ref: "sv-1617" }, { word: "minoritet", ref: "sv-2286" }]
+  - id: "sv-10252"
+    target: "Det är din rättighet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1999676 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1999676)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "din", ref: "sv-0058" }, { word: "rättighet", ref: "sv-2303" }]
+  - id: "sv-10253"
+    target: "Tom vill ha rättvisa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3844014 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3844014)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "vill", ref: "sv-0168" }, { word: "ha", ref: "sv-0159" }, { word: "rättvisa", ref: "sv-2308" }]
+  - id: "sv-10254"
+    target: "Vi måste betala skatt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4328525 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4328525)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "måste", ref: "sv-0170" }, { word: "betala", ref: "sv-0192" }, { word: "skatt", ref: "sv-2309" }]
+  - id: "sv-10255"
+    target: "Frihet är inte gratis."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8925031 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8925031)" }
+    bases: [{ word: "Frihet", ref: "sv-2305" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "gratis", ref: "sv-1140" }]
+  - id: "sv-10256"
+    target: "Jag hatar politik."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1996382 by Ribon, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1996382)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "hatar", ref: "sv-2024" }, { word: "politik", ref: "sv-2279" }]
+  - id: "sv-10257"
+    target: "Pengar är makt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5285586 by KatKoba, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5285586)" }
+    bases: [{ word: "Pengar", ref: "sv-0552" }, { word: "är", ref: "sv-0158" }, { word: "makt", ref: "sv-2300" }]
+  - id: "sv-10258"
+    target: "Vad är demokrati?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10711981 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10711981)" }
+    bases: [{ word: "Vad", ref: "sv-0031" }, { word: "är", ref: "sv-0158" }, { word: "demokrati", ref: "sv-2288" }]

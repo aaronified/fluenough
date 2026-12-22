@@ -11,12 +11,12 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words), and every
-# word unit to the B1 milestone, filled from Wiktionary (3482 word cards),
-# with Tatoeba sentence decks where the pool allows. The grammar and sound
-# units are planned, so the course teaches each as "Coming" until its deck is
-# written. The passages are placeholders: each describes its unit's
-# theme or grammar and is reworded when the passage is written.
+# Unit 1 is written: the phrasebook and the first words (10 words), every word
+# unit to the B1 milestone, filled from Wiktionary (3482 word cards) with
+# Tatoeba sentence decks where the pool allows, and every grammar unit, as
+# tables from Wiktionary forms and Tatoeba sentence decks. The passages are
+# placeholders: each describes its unit's theme or grammar and is reworded when
+# the passage is written.
 #
 # From the scheme, for this language: Choose Bokmål; pitch accent; definite suffix; dialect listening late.
 #
@@ -26,13 +26,14 @@ schema: 1
 kind: "path"
 id: "nb-path"
 language: "nb"
-description: "Norwegian (Bokmål): the path to B1. Written so far: the phrasebook, the first words, the word units to B1 and Tatoeba sentence decks. Grammar and sound units are planned."
+description: "Norwegian (Bokmål): the path to B1: the phrasebook, the first words, the word units, sentence decks and grammar to B1."
 genders: ["m", "f", "n"]
 alphabet: []
 units:
   - decks: ["nb-phrasebook", "nb-first-words", "*"]
     words: 10
-  - planned: { id: "nb-sound-differences", grammar: ["sound-differences", "pitch-accent"] }
+  - decks: ["nb-grammar-sound-differences", "nb-grammar-pitch-accent"]
+    grammar: ["sound-differences", "pitch-accent"]
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing sound differences, pitch accent" } }
     reading_passages:
@@ -85,7 +86,8 @@ units:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme quantities" } }
-  - planned: { id: "nb-grammar-articles-gender", grammar: ["articles", "gender-number"] }
+  - decks: ["nb-grammar-articles", "nb-grammar-articles-sentences", "nb-grammar-gender-number", "nb-grammar-gender-number-sentences"]
+    grammar: ["articles", "gender-number"]
     listening_passages:
       - { id: "grammar-articles-gender-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing articles, gender number" } }
     reading_passages:
@@ -108,7 +110,8 @@ units:
       - { id: "location-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme location" } }
-  - planned: { id: "nb-grammar-word-order", grammar: ["v2-word-order"] }
+  - decks: ["nb-grammar-v2-word-order", "nb-grammar-v2-word-order-sentences"]
+    grammar: ["v2-word-order"]
     listening_passages:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing v2 word order" } }
     reading_passages:
@@ -137,7 +140,8 @@ units:
       - { id: "food-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme food" } }
-  - planned: { id: "nb-grammar-present", grammar: ["present-tense"] }
+  - decks: ["nb-grammar-present-tense", "nb-grammar-present-tense-sentences"]
+    grammar: ["present-tense"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing present tense" } }
     reading_passages:
@@ -160,7 +164,8 @@ units:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme directions" } }
-  - planned: { id: "nb-grammar-be-and-have", grammar: ["be-and-have"] }
+  - decks: ["nb-grammar-be-and-have", "nb-grammar-be-and-have-sentences"]
+    grammar: ["be-and-have"]
     listening_passages:
       - { id: "grammar-be-and-have-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing be and have" } }
     reading_passages:
@@ -189,7 +194,8 @@ units:
       - { id: "things-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme things" } }
-  - planned: { id: "nb-grammar-definite-suffix", grammar: ["definite-suffix"] }
+  - decks: ["nb-grammar-definite-suffix", "nb-grammar-definite-suffix-sentences"]
+    grammar: ["definite-suffix"]
     listening_passages:
       - { id: "grammar-definite-suffix-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing definite suffix" } }
     reading_passages:
@@ -237,7 +243,8 @@ units:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme festivals" } }
-  - planned: { id: "nb-grammar-modals", grammar: ["modal-verbs"] }
+  - decks: ["nb-grammar-modal-verbs", "nb-grammar-modal-verbs-sentences"]
+    grammar: ["modal-verbs"]
     listening_passages:
       - { id: "grammar-modals-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing modal verbs" } }
     reading_passages:
@@ -260,7 +267,8 @@ units:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme eating out" } }
-  - planned: { id: "nb-grammar-particle-verbs", grammar: ["separable-particle-verbs"] }
+  - decks: ["nb-grammar-separable-particle-verbs", "nb-grammar-separable-particle-verbs-sentences"]
+    grammar: ["separable-particle-verbs"]
     listening_passages:
       - { id: "grammar-particle-verbs-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing separable particle verbs" } }
     reading_passages:
@@ -283,7 +291,8 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme school" } }
-  - planned: { id: "nb-grammar-past", grammar: ["perfect-tense", "simple-past"] }
+  - decks: ["nb-grammar-perfect-tense", "nb-grammar-perfect-tense-sentences", "nb-grammar-simple-past", "nb-grammar-simple-past-sentences"]
+    grammar: ["perfect-tense", "simple-past"]
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing perfect tense, simple past" } }
     reading_passages:
@@ -312,7 +321,8 @@ units:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme more daily actions" } }
-  - planned: { id: "nb-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["nb-grammar-imperative", "nb-grammar-imperative-sentences"]
+    grammar: ["imperative"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing imperative" } }
     reading_passages:
@@ -335,7 +345,8 @@ units:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme nature" } }
-  - planned: { id: "nb-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["nb-grammar-comparison", "nb-grammar-comparison-sentences"]
+    grammar: ["comparison"]
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing comparison" } }
     reading_passages:
@@ -383,7 +394,8 @@ units:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme opinions" } }
-  - planned: { id: "nb-grammar-subordinate-clauses", grammar: ["subordinate-clause-order"] }
+  - decks: ["nb-grammar-subordinate-clause-order"]
+    grammar: ["subordinate-clause-order"]
     listening_passages:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing subordinate clause order" } }
     reading_passages:
@@ -412,7 +424,8 @@ units:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme technology" } }
-  - planned: { id: "nb-grammar-passive", grammar: ["passive"] }
+  - decks: ["nb-grammar-passive", "nb-grammar-passive-sentences"]
+    grammar: ["passive"]
     listening_passages:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing passive" } }
     reading_passages:
@@ -435,7 +448,8 @@ units:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme agriculture" } }
-  - planned: { id: "nb-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["nb-grammar-relative-clauses"]
+    grammar: ["relative-clauses"]
     listening_passages:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing relative clauses" } }
     reading_passages:
@@ -464,7 +478,8 @@ units:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme weddings" } }
-  - planned: { id: "nb-grammar-conditional-clauses", grammar: ["conditional-clauses"] }
+  - decks: ["nb-grammar-conditional-clauses"]
+    grammar: ["conditional-clauses"]
     listening_passages:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing conditional clauses" } }
     reading_passages:
@@ -493,7 +508,8 @@ units:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Norwegian (Bokmål) on the theme emergencies" } }
-  - planned: { id: "nb-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["nb-grammar-reported-speech"]
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Norwegian (Bokmål) showing reported speech" } }
     reading_passages:

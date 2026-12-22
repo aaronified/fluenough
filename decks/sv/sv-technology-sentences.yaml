@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-technology-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10259"
+    target: "Han förklarade varför experimentet misslyckades."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1138503 by arahlen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1138503)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "förklarade", ref: "sv-1338" }, { word: "varför", ref: "sv-0039" }, { word: "experimentet", ref: "sv-2351" }, { word: "misslyckades", ref: "sv-1528" }]
+  - id: "sv-10260"
+    target: "Det kommer inte att fungera."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1405802 by Fargy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1405802)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "kommer", ref: "sv-0162" }, { word: "inte", ref: "sv-0269" }, { word: "att", ref: "sv-2103" }, { word: "fungera", ref: "sv-2360" }]
+  - id: "sv-10261"
+    target: "Och om han har fel?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2110596 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2110596)" }
+    bases: [{ word: "Och", ref: "sv-0005" }, { word: "om", ref: "sv-0425" }, { word: "han", ref: "sv-0041" }, { word: "har", ref: "sv-0159" }, { word: "fel", ref: "sv-2361" }]
+  - id: "sv-10262"
+    target: "Gå och hämta lite verktyg."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4340384 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4340384)" }
+    bases: [{ word: "Gå", ref: "sv-0161" }, { word: "och", ref: "sv-0005" }, { word: "hämta", ref: "sv-1549" }, { word: "lite", ref: "sv-0271" }, { word: "verktyg", ref: "sv-2339" }]
+  - id: "sv-10263"
+    target: "Det är ett bra system."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11854514 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11854514)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "ett", base: "en" }, { word: "bra", ref: "sv-0008" }, { word: "system", ref: "sv-2325" }]
+  - id: "sv-10264"
+    target: "Vem uppfanns telefonen av?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1960103 by Coedwig, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1960103)" }
+    bases: [{ word: "Vem", ref: "sv-0032" }, { word: "uppfanns", ref: "sv-2348" }, { word: "telefonen", ref: "sv-0666" }, { word: "av", ref: "sv-0422" }]
+  - id: "sv-10265"
+    target: "Hon är orolig över din säkerhet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2022992 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2022992)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "är", ref: "sv-0158" }, { word: "orolig", ref: "sv-2003" }, { word: "över", ref: "sv-0427" }, { word: "din", ref: "sv-0058" }, { word: "säkerhet", ref: "sv-2363" }]
+  - id: "sv-10266"
+    target: "Tycker du om robotar?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2040673 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2040673)" }
+    bases: [{ word: "Tycker", ref: "sv-0177" }, { word: "du", ref: "sv-0004" }, { word: "om", ref: "sv-0425" }, { word: "robotar", ref: "sv-2340" }]
+  - id: "sv-10267"
+    target: "Du behöver koppla av."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2192503 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2192503)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "behöver", ref: "sv-0181" }, { word: "koppla", ref: "sv-2371" }, { word: "av", ref: "sv-0422" }]
+  - id: "sv-10268"
+    target: "Hon kopierade en mening."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2875399 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2875399)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "kopierade", ref: "sv-2368" }, { word: "en", base: "en" }, { word: "mening", ref: "sv-1347" }]

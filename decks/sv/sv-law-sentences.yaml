@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-law-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10375"
+    target: "Han är skyldig till stöld."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1138605 by arahlen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1138605)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "är", ref: "sv-0158" }, { word: "skyldig", ref: "sv-2962" }, { word: "till", ref: "sv-0420" }, { word: "stöld", ref: "sv-2087" }]
+  - id: "sv-10376"
+    target: "De är alla oskyldiga barn."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2051144 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2051144)" }
+    bases: [{ word: "De", ref: "sv-0047" }, { word: "är", ref: "sv-0158" }, { word: "alla", ref: "sv-0311" }, { word: "oskyldiga", ref: "sv-2963" }, { word: "barn", ref: "sv-0072" }]
+  - id: "sv-10377"
+    target: "Det är inte en muta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3009046 by ajje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3009046)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "en", base: "en" }, { word: "muta", ref: "sv-2975" }]
+  - id: "sv-10378"
+    target: "Tom fälldes aldrig för brottet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4371247 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4371247)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "fälldes", ref: "sv-2961" }, { word: "aldrig", ref: "sv-0261" }, { word: "för", ref: "sv-0435" }, { word: "brottet", ref: "sv-2084" }]
+  - id: "sv-10379"
+    target: "Polisen lyckades hitta brottslingen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1137543 by arahlen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1137543)" }
+    bases: [{ word: "Polisen", ref: "sv-0449" }, { word: "lyckades", ref: "sv-1527" }, { word: "hitta", ref: "sv-0184" }, { word: "brottslingen", ref: "sv-2964" }]
+  - id: "sv-10380"
+    target: "Du är en fånge."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3685598 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3685598)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "fånge", ref: "sv-2958" }]
+  - id: "sv-10381"
+    target: "Jag har två villkor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4337297 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4337297)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "har", ref: "sv-0159" }, { word: "två", ref: "sv-0109" }, { word: "villkor", ref: "sv-2981" }]
+  - id: "sv-10382"
+    target: "Jag kommer att straffas."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4843099 by Nour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4843099)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "kommer", ref: "sv-0162" }, { word: "att", ref: "sv-2103" }, { word: "straffas", ref: "sv-2956" }]
+  - id: "sv-10383"
+    target: "Vad tänker du göra, arrestera mig?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6392193 by SilasNordgren, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6392193)" }
+    bases: [{ word: "Vad", ref: "sv-0031" }, { word: "tänker", ref: "sv-0179" }, { word: "du", ref: "sv-0004" }, { word: "göra", ref: "sv-0160" }, { word: "arrestera", ref: "sv-2959" }, { word: "mig", ref: "sv-0050" }]
+  - id: "sv-10384"
+    target: "Danmark är ett fängelse."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8770244 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8770244)" }
+    bases: [{ word: "Danmark", ref: "sv-1906" }, { word: "är", ref: "sv-0158" }, { word: "ett", base: "en" }, { word: "fängelse", ref: "sv-2957" }]

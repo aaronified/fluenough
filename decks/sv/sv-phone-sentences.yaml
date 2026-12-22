@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-phone-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10129"
+    target: "Du har ett meddelande här."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1137586 by arahlen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1137586)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "har", ref: "sv-0159" }, { word: "ett", base: "en" }, { word: "meddelande", ref: "sv-1592" }, { word: "här", ref: "sv-0252" }]
+  - id: "sv-10130"
+    target: "Har du skrivit upp telefonnumret?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1411294 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1411294)" }
+    bases: [{ word: "Har", ref: "sv-0159" }, { word: "du", ref: "sv-0004" }, { word: "skrivit", ref: "sv-0194" }, { word: "upp", ref: "sv-0291" }, { word: "telefonnumret", ref: "sv-1634" }]
+  - id: "sv-10131"
+    target: "Min mor är alltid upptagen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1583141 by viorayli, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1583141)" }
+    bases: [{ word: "Min", ref: "sv-0057" }, { word: "mor", ref: "sv-0082" }, { word: "är", ref: "sv-0158" }, { word: "alltid", ref: "sv-0260" }, { word: "upptagen", ref: "sv-1594" }]
+  - id: "sv-10132"
+    target: "Denna mobiltelefon är verkligen dyr."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3959087 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3959087)" }
+    bases: [{ word: "Denna", ref: "sv-0064" }, { word: "mobiltelefon", ref: "sv-1633" }, { word: "är", ref: "sv-0158" }, { word: "verkligen", ref: "sv-0279" }, { word: "dyr", ref: "sv-0351" }]
+  - id: "sv-10133"
+    target: "Jag kan slå ett samtal."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4320165 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4320165)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "kan", ref: "sv-0169" }, { word: "slå", ref: "sv-1546" }, { word: "ett", base: "en" }, { word: "samtal", ref: "sv-1590" }]
+  - id: "sv-10134"
+    target: "Rita en linje med linjal."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4334638 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4334638)" }
+    bases: [{ word: "Rita", ref: "sv-0231" }, { word: "en", base: "en" }, { word: "linje", ref: "sv-1625" }, { word: "med", ref: "sv-0423" }, { word: "linjal", ref: "sv-1316" }]
+  - id: "sv-10135"
+    target: "Min mormor har inte internet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10660640 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10660640)" }
+    bases: [{ word: "Min", ref: "sv-0057" }, { word: "mormor", ref: "sv-0093" }, { word: "har", ref: "sv-0159" }, { word: "inte", ref: "sv-0269" }, { word: "internet", ref: "sv-1606" }]
+  - id: "sv-10136"
+    target: "Jag handlar ofta på nätet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10928780 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10928780)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "handlar", ref: "sv-1149" }, { word: "ofta", ref: "sv-0262" }, { word: "på", ref: "sv-0418" }, { word: "nätet", ref: "sv-1607" }]
+  - id: "sv-10137"
+    target: "Jag har inte en laddare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11277137 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11277137)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "har", ref: "sv-0159" }, { word: "inte", ref: "sv-0269" }, { word: "en", base: "en" }, { word: "laddare", ref: "sv-1599" }]
+  - id: "sv-10138"
+    target: "Datorn söker efter uppdateringar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1971033 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1971033)" }
+    bases: [{ word: "Datorn", ref: "sv-0667" }, { word: "söker", ref: "sv-1551" }, { word: "efter", ref: "sv-0436" }, { word: "uppdateringar", ref: "sv-1631" }]

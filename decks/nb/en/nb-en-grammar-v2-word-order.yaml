@@ -1,0 +1,23 @@
+schema: 1
+id: "nb-en-grammar-v2-word-order"
+kind: "layer"
+core: "nb-grammar-v2-word-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verb second, part by part"
+description: "Real Norwegian sentences split into what comes first, the verb, the subject and what follows. Not yet checked by a Norwegian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Verb second, part by part"
+  slot_name: "part"
+  slots:
+    "first": "what comes first"
+    "verb": "the verb, in second place"
+    "subject": "the subject, after the verb"
+    "rest": "what follows"
+  entries:
+    "t2886116": "\"Today is your daughter's birthday.\" (Tatoeba sentence 2886116 by pergpau, translation 2854979 by ddnktr, CC BY 2.0 FR)."
+    "t2935184": "\"Yesterday was Sunday, not Saturday.\" (Tatoeba sentence 2935184 by eirik174, translation 244532 by CK, CC BY 2.0 FR)."
+    "t3304560": "\"Enough, already!\" (Tatoeba sentence 3304560 by neron, translation 2064507 by halfb1t, CC BY 2.0 FR)."
+    "t12576089": "\"Today I have seen a big pig.\" (Tatoeba sentence 12576089 by elithyia, translation 11266128 by Aghanim, CC BY 2.0 FR)."
+  notes: "English Wikipedia, \"Norwegian language\", retrieved 2026-12-22 (CC BY-SA 4.0), section Word order: \"Like many other Germanic languages, it follows the V2 rule, which means that the finite verb is invariably the second element in a sentence.\" Each sentence is a Tatoeba sentence (CC BY 2.0 FR, https://tatoeba.org, downloaded 2026-12-22) cut into its parts, not otherwise changed; punctuation next to a cut may be left out. Empty cells are not drilled. Forms: English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22. Not yet checked by a Norwegian speaker: please report any mistake."

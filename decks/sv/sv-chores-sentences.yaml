@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-chores-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10099"
+    target: "Jag måste stryka min skjorta."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2135532 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2135532)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "måste", ref: "sv-0170" }, { word: "stryka", ref: "sv-1419" }, { word: "min", ref: "sv-0057" }, { word: "skjorta", ref: "sv-0718" }]
+  - id: "sv-10100"
+    target: "De köpte en ny dammsugare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2193652 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2193652)" }
+    bases: [{ word: "De", ref: "sv-0047" }, { word: "köpte", ref: "sv-0191" }, { word: "en", base: "en" }, { word: "ny", ref: "sv-0328" }, { word: "dammsugare", ref: "sv-1422" }]
+  - id: "sv-10101"
+    target: "Kan jag få en kudde?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2699428 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2699428)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "jag", ref: "sv-0003" }, { word: "få", ref: "sv-0171" }, { word: "en", base: "en" }, { word: "kudde", ref: "sv-1431" }]
+  - id: "sv-10102"
+    target: "Kan du reparera den här?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4320835 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4320835)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "du", ref: "sv-0004" }, { word: "reparera", ref: "sv-1447" }, { word: "den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }]
+  - id: "sv-10103"
+    target: "Ge mig den där kvasten."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4343568 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4343568)" }
+    bases: [{ word: "Ge", ref: "sv-0173" }, { word: "mig", ref: "sv-0050" }, { word: "den", ref: "sv-0043" }, { word: "där", ref: "sv-0253" }, { word: "kvasten", ref: "sv-1425" }]
+  - id: "sv-10104"
+    target: "Jag rengjorde den här nyss."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4350360 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4350360)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "rengjorde", ref: "sv-1457" }, { word: "den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "nyss", ref: "sv-0282" }]
+  - id: "sv-10105"
+    target: "Vad matade du hunden med?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4445088 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4445088)" }
+    bases: [{ word: "Vad", ref: "sv-0031" }, { word: "matade", ref: "sv-1456" }, { word: "du", ref: "sv-0004" }, { word: "hunden", ref: "sv-0737" }, { word: "med", ref: "sv-0423" }]
+  - id: "sv-10106"
+    target: "Jag måste bädda min säng."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6302976 by JanErikJ, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6302976)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "måste", ref: "sv-0170" }, { word: "bädda", ref: "sv-1429" }, { word: "min", ref: "sv-0057" }, { word: "säng", ref: "sv-0708" }]
+  - id: "sv-10107"
+    target: "Den är inte tillräckligt vattnad."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10689550 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10689550)" }
+    bases: [{ word: "Den", ref: "sv-0043" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "tillräckligt", ref: "sv-0323" }, { word: "vattnad", ref: "sv-1454" }]
+  - id: "sv-10108"
+    target: "Jag klippte nyss naglarna."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3842124 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3842124)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "klippte", ref: "sv-1449" }, { word: "nyss", ref: "sv-0282" }, { word: "naglarna", ref: "sv-0613" }]

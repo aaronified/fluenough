@@ -1,0 +1,29 @@
+schema: 1
+id: "nb-en-grammar-sound-differences"
+kind: "layer"
+core: "nb-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Spelled differently, said alike"
+description: "12 pairs of words that Wiktionary transcribes with the same IPA but that are spelled differently. Not yet checked by a Norwegian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Spelled differently, said alike"
+  slot_name: "word"
+  slots:
+    "first": "the first word of the pair"
+    "second": "the second word of the pair"
+  entries:
+    "jul-hjul": "first: Christmas, also Yule; second: wheel. Said alike: Wiktionary gives /jʉːl/ for both."
+    "hver-vaer": "first: each, every; second: weather. Said alike: Wiktionary gives /ʋæːr/ for both."
+    "man-mann": "first: one, you (in general); second: man. Said alike: Wiktionary gives /mɑnː/ for both."
+    "hjemme-gjemme": "first: at home; second: to conceal or hide. Said alike: Wiktionary gives /²jɛmːə/ for both."
+    "og-aa": "first: and; second: to (infinitive marker). Said alike: Wiktionary gives /ɔ/ for both."
+    "slott-slaatt": "first: palace; second: haymaking. Said alike: Wiktionary gives /slot/ for both."
+    "seil-segl": "first: sail; second: seal. Said alike: Wiktionary gives /sɛi̯l/ for both."
+    "ful-fugl": "first: clever, sly; second: bird. Said alike: Wiktionary gives /fʉːl/ for both."
+    "hun-hunn": "first: she; second: a female. Said alike: Wiktionary gives /hʉn/ for both."
+    "doe-doed": "first: to die; second: dead, deceased. Said alike: Wiktionary gives /døː/ for both."
+    "flo-flod": "first: high tide; second: large river. Said alike: Wiktionary gives /fluː/ for both."
+    "gjest-jest": "first: guest; second: yeast. Said alike: Wiktionary gives /jest/ for both."
+  notes: "The pairs are those whose Wiktionary entries give the same broad IPA transcription. Forms: English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22. Not yet checked by a Norwegian speaker: please report any mistake."

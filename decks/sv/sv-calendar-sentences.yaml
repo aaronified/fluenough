@@ -1,0 +1,45 @@
+schema: 1
+id: "sv-calendar-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10023"
+    target: "Januari är årets första månad."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #7889922 by Matteusmauritz, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7889922)" }
+    bases: [{ word: "Januari", ref: "sv-1071" }, { word: "är", ref: "sv-0158" }, { word: "årets", ref: "sv-0399" }, { word: "första", ref: "sv-0139" }, { word: "månad", ref: "sv-0398" }]
+  - id: "sv-10024"
+    target: "Det är den första april."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11908688 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11908688)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "den", ref: "sv-0043" }, { word: "första", ref: "sv-0139" }, { word: "april", ref: "sv-1074" }]
+  - id: "sv-10025"
+    target: "Maj kommer efter april."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4457035 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4457035)" }
+    bases: [{ word: "Maj", ref: "sv-1075" }, { word: "kommer", ref: "sv-0162" }, { word: "efter", ref: "sv-0436" }, { word: "april", ref: "sv-1074" }]
+  - id: "sv-10026"
+    target: "Är det redan juni?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #7895295 by Matteusmauritz, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7895295)" }
+    bases: [{ word: "Är", ref: "sv-0158" }, { word: "det", ref: "sv-0044" }, { word: "redan", ref: "sv-0265" }, { word: "juni", ref: "sv-1076" }]
+  - id: "sv-10027"
+    target: "Idag är det den femte mars."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #7895333 by Matteusmauritz, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7895333)" }
+    bases: [{ word: "Idag", ref: "sv-0416" }, { word: "är", ref: "sv-0158" }, { word: "det", ref: "sv-0044" }, { word: "den", ref: "sv-0043" }, { word: "femte", ref: "sv-0143" }, { word: "mars", ref: "sv-1073" }]
+  - id: "sv-10028"
+    target: "Jag har varit här sedan juli."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11946718 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11946718)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "har", ref: "sv-0159" }, { word: "varit", ref: "sv-0158" }, { word: "här", ref: "sv-0252" }, { word: "sedan", ref: "sv-0259" }, { word: "juli", ref: "sv-1077" }]

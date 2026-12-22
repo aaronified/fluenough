@@ -105,7 +105,7 @@ units:
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Swedish on the theme time" } }
   - decks: ["sv-location", "*"]
-    words: 23
+    words: 24
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Swedish on the theme location" } }
     reading_passages:
@@ -146,7 +146,8 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Swedish showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Swedish showing present tense" } }
-  - planned: { id: "sv-groceries", theme: "groceries", words: 17 }
+  - decks: ["sv-groceries", "sv-groceries-sentences", "*"]
+    words: 17
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Swedish on the theme groceries" } }
     reading_passages:
@@ -218,22 +219,26 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Swedish on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "sv-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["sv-daily-life", "sv-daily-life-sentences", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Swedish on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Swedish on the theme a day" } }
-  - planned: { id: "sv-weather", theme: "weather", words: 46 }
+  - decks: ["sv-weather", "sv-weather-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Swedish on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Swedish on the theme weather" } }
-  - planned: { id: "sv-calendar", theme: "calendar", words: 15 }
+  - decks: ["sv-calendar", "sv-calendar-sentences", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Swedish on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Swedish on the theme calendar" } }
-  - planned: { id: "sv-festivals", theme: "festivals", words: 41 }
+  - decks: ["sv-festivals", "sv-festivals-sentences", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Swedish on the theme festivals" } }
     reading_passages:
@@ -244,17 +249,20 @@ units:
       - { id: "grammar-modals-heard", text: { "en": "A short spoken passage in Swedish showing modal verbs" } }
     reading_passages:
       - { id: "grammar-modals-text", text: { "en": "A short written text in Swedish showing modal verbs" } }
-  - planned: { id: "sv-shopping", theme: "shopping", words: 57 }
+  - decks: ["sv-shopping", "sv-shopping-sentences", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Swedish on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Swedish on the theme shopping" } }
-  - planned: { id: "sv-illness", theme: "illness", words: 51 }
+  - decks: ["sv-illness", "sv-illness-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Swedish on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Swedish on the theme illness" } }
-  - planned: { id: "sv-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["sv-eating-out", "sv-eating-out-sentences", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Swedish on the theme eating out" } }
     reading_passages:
@@ -265,17 +273,20 @@ units:
       - { id: "grammar-particle-verbs-heard", text: { "en": "A short spoken passage in Swedish showing separable particle verbs" } }
     reading_passages:
       - { id: "grammar-particle-verbs-text", text: { "en": "A short written text in Swedish showing separable particle verbs" } }
-  - planned: { id: "sv-cooking", theme: "cooking", words: 51 }
+  - decks: ["sv-cooking", "sv-cooking-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Swedish on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Swedish on the theme cooking" } }
-  - planned: { id: "sv-help", theme: "help", words: 6 }
+  - decks: ["sv-help", "sv-help-sentences", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Swedish on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Swedish on the theme help" } }
-  - planned: { id: "sv-school", theme: "school", words: 57 }
+  - decks: ["sv-school", "sv-school-sentences", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Swedish on the theme school" } }
     reading_passages:
@@ -286,22 +297,26 @@ units:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Swedish showing perfect tense, simple past" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Swedish showing perfect tense, simple past" } }
-  - planned: { id: "sv-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["sv-hobbies", "sv-hobbies-sentences", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Swedish on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Swedish on the theme hobbies" } }
-  - planned: { id: "sv-chores", theme: "chores", words: 46 }
+  - decks: ["sv-chores", "sv-chores-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Swedish on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Swedish on the theme chores" } }
-  - planned: { id: "sv-appearance", theme: "appearance", words: 56 }
+  - decks: ["sv-appearance", "sv-appearance-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Swedish on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Swedish on the theme appearance" } }
-  - planned: { id: "sv-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["sv-verbs-3", "sv-verbs-3-sentences", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Swedish on the theme more daily actions" } }
     reading_passages:
@@ -312,17 +327,20 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Swedish showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Swedish showing imperative" } }
-  - planned: { id: "sv-phone", theme: "phone", words: 46 }
+  - decks: ["sv-phone", "sv-phone-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Swedish on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Swedish on the theme phone" } }
-  - planned: { id: "sv-journey", theme: "journey", words: 62 }
+  - decks: ["sv-journey", "sv-journey-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Swedish on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Swedish on the theme journey" } }
-  - planned: { id: "sv-nature", theme: "nature", words: 56 }
+  - decks: ["sv-nature", "sv-nature-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Swedish on the theme nature" } }
     reading_passages:
@@ -333,38 +351,45 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Swedish showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Swedish showing comparison" } }
-  - planned: { id: "sv-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["sv-adjectives-2", "sv-adjectives-2-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Swedish on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Swedish on the theme describing a room" } }
-  - planned: { id: "sv-workplace", theme: "workplace", words: 51 }
+  - decks: ["sv-workplace", "sv-workplace-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Swedish on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Swedish on the theme workplace" } }
-  - planned: { id: "sv-geography", theme: "geography", words: 51 }
+  - decks: ["sv-geography", "sv-geography-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Swedish on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Swedish on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "sv-health", theme: "health", words: 62 }
+  - decks: ["sv-health", "sv-health-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Swedish on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Swedish on the theme health" } }
-  - planned: { id: "sv-feelings", theme: "feelings", words: 62 }
+  - decks: ["sv-feelings", "sv-feelings-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Swedish on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Swedish on the theme feelings" } }
-  - planned: { id: "sv-news", theme: "news", words: 62 }
+  - decks: ["sv-news", "sv-news-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Swedish on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Swedish on the theme news" } }
-  - planned: { id: "sv-opinions", theme: "opinions", words: 57 }
+  - decks: ["sv-opinions", "sv-opinions-sentences", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Swedish on the theme opinions" } }
     reading_passages:
@@ -375,22 +400,26 @@ units:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Swedish showing subordinate clause order" } }
     reading_passages:
       - { id: "grammar-subordinate-clauses-text", text: { "en": "A short written text in Swedish showing subordinate clause order" } }
-  - planned: { id: "sv-travel", theme: "travel", words: 62 }
+  - decks: ["sv-travel", "sv-travel-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Swedish on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Swedish on the theme travel" } }
-  - planned: { id: "sv-services", theme: "services", words: 51 }
+  - decks: ["sv-services", "sv-services-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Swedish on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Swedish on the theme services" } }
-  - planned: { id: "sv-government", theme: "government", words: 46 }
+  - decks: ["sv-government", "sv-government-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Swedish on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Swedish on the theme government" } }
-  - planned: { id: "sv-technology", theme: "technology", words: 56 }
+  - decks: ["sv-technology", "sv-technology-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Swedish on the theme technology" } }
     reading_passages:
@@ -401,17 +430,20 @@ units:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Swedish showing passive" } }
     reading_passages:
       - { id: "grammar-passive-text", text: { "en": "A short written text in Swedish showing passive" } }
-  - planned: { id: "sv-careers", theme: "careers", words: 56 }
+  - decks: ["sv-careers", "sv-careers-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Swedish on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Swedish on the theme careers" } }
-  - planned: { id: "sv-environment", theme: "environment", words: 56 }
+  - decks: ["sv-environment", "sv-environment-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Swedish on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Swedish on the theme environment" } }
-  - planned: { id: "sv-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["sv-agriculture", "sv-agriculture-sentences", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Swedish on the theme agriculture" } }
     reading_passages:
@@ -422,22 +454,26 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Swedish showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Swedish showing relative clauses" } }
-  - planned: { id: "sv-cinema", theme: "cinema", words: 62 }
+  - decks: ["sv-cinema", "sv-cinema-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Swedish on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Swedish on the theme cinema" } }
-  - planned: { id: "sv-arts", theme: "arts", words: 51 }
+  - decks: ["sv-arts", "sv-arts-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Swedish on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Swedish on the theme arts" } }
-  - planned: { id: "sv-history", theme: "history", words: 51 }
+  - decks: ["sv-history", "sv-history-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Swedish on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Swedish on the theme history" } }
-  - planned: { id: "sv-weddings", theme: "weddings", words: 51 }
+  - decks: ["sv-weddings", "sv-weddings-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Swedish on the theme weddings" } }
     reading_passages:
@@ -448,22 +484,26 @@ units:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Swedish showing conditional clauses" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Swedish showing conditional clauses" } }
-  - planned: { id: "sv-sports", theme: "sports", words: 46 }
+  - decks: ["sv-sports", "sv-sports-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Swedish on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Swedish on the theme sports" } }
-  - planned: { id: "sv-relationships", theme: "relationships", words: 51 }
+  - decks: ["sv-relationships", "sv-relationships-sentences", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Swedish on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Swedish on the theme relationships" } }
-  - planned: { id: "sv-housing", theme: "housing", words: 46 }
+  - decks: ["sv-housing", "sv-housing-sentences", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Swedish on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Swedish on the theme housing" } }
-  - planned: { id: "sv-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["sv-emergencies", "sv-emergencies-sentences", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Swedish on the theme emergencies" } }
     reading_passages:
@@ -474,17 +514,20 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Swedish showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Swedish showing reported speech" } }
-  - planned: { id: "sv-law", theme: "law", words: 41 }
+  - decks: ["sv-law", "sv-law-sentences", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Swedish on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Swedish on the theme law" } }
-  - planned: { id: "sv-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["sv-verbs-4", "sv-verbs-4-sentences", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Swedish on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Swedish on the theme story actions" } }
-  - planned: { id: "sv-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["sv-abstract-words", "sv-abstract-words-sentences", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Swedish on the theme ideas and values" } }
     reading_passages:
