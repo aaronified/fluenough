@@ -38,3 +38,28 @@ Left for the owner:
 - Branches to delete after merge: `decks/mai-a1-wave1`, `tools/mai-transcribe`, `phonetics/mai-registry`, `phonetics/mai-wave1`.
 
 Lessons: kaikki has no Maithili dump (404), so the raw wiktextract dump and Maithili Wikipedia counts were the only usable sources. The engine's weak-schwa ᵊ was not in the validator's IPA set: check the validator before choosing IPA symbols. State the honorific rule in the builder brief, since frame sentences otherwise gave छथि to a speaker's own children.
+
+## 4. Completion pass (2026-12-22)
+
+| B1Progress (from decks-live) | Before | After |
+|---|---|---|
+| Planned words written (to B1) | 556 / 2645 (21%) | 625 / 2645 (23%) |
+| Grammar topics taught | 18 / 52 | 18 / 52 |
+| Culture cards | 0 / 72 | 72 / 72 |
+| Path units written | 47 / 121 | 68 / 121 |
+| Stage | Beta (A1) | Beta (A1) |
+
+Merged to decks-live: #2318 (69 word cards from the Wiktionary pack in the A2/B1 units, 13 situation sheets), #2319 (4 culture decks, 8 creators).
+
+The target was "the Wiktionary and Tatoeba maximum, or B1 and culture, whichever is smaller": the source maximum is reached, far short of B1.
+
+| Gap | Reason |
+|---|---|
+| Words, 2020 short of B1 | The Wiktionary Maithili pack has 155 entries; all suitable ones are on cards. Many new units are very thin (as little as 1 word of 16) |
+| Grammar, sentence decks | No sourced material: Tatoeba has 8 Maithili sentences |
+| Proverbs | No sourced list with an English meaning found in the maiwiki dump; Wikisource was not searched |
+| Situations | Built from existing cards only; no new sourced phrases |
+| Recommendations | Unchanged at 2: no sourced birth year for Nitin Chandra, publication year for Chanda Jha's Ramayana or printed script for Varna Ratnakara (Wikidata not searched) |
+| Culture | No pictures; the 8 new creators are cited by no card (the sources are anonymous articles) |
+
+Speaker checks are in `docs/review-queue/mai.md`. Wikimedia APIs rate-limited this session, so culture was built from the official dumps (dumps.wikimedia.org, owner-approved 2026-12-22).
