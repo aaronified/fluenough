@@ -36,3 +36,35 @@ The planned count of about 690 was exceeded. One Sonnet review: kamo, svekar, ta
 | #2025 | decks-live | 24 word decks and English layers, the path, `docs/review-queue/hbs.md` |
 
 Left for the owner: a Serbo-Croatian speaker's review of `docs/review-queue/hbs.md` (especially the Ekavian headword choice, whether the words are A1 level, and the pronoun glosses). Branch to delete after merge: `decks/hbs-a1-wave1`.
+
+## Completion pass (2026-12-22)
+
+Sources: kaikki.org Wiktionary Serbo-Croatian dump, Tatoeba (srp, hrv, bos with English). One Sonnet review per PR; findings fixed before merge.
+
+### B1Progress (from decks-live)
+
+| Measure | Before | After |
+|---|---|---|
+| B1 planned words written | 743 of 2,860 | 2,860 of 2,860 |
+| Grammar topics taught | 0 of 25 | 25 of 25 |
+| Planned units left up to B1 | yes | 0 |
+| Culture cards | 0 of 72 | 0 of 72 |
+
+### PRs merged to decks-live
+
+| PR | What |
+|---|---|
+| #2301 | A2 word units |
+| #2302 | B1 word units |
+| #2304 | Grammar: all 25 topics |
+| #2305 | 12 proverbs, 58 multi-word expressions, 14 situations |
+
+#2302 was merged while its "Decks: validate" job was still running; the job then passed.
+
+### Gaps
+
+- Culture: 0 cards. English Wikipedia's API returned 429 on every attempt, including after more than 30 minutes of quiet. The Wiktionary dump alone gives 1 usable card (folk quotations use archaic words with no sourced gloss; named authors need creator bios). Retry `Wikipedia titles with the English first sentence` when the limit lifts.
+- Recommendations: not built, same limit.
+- Creators: the 5 existing entries only, same limit.
+- Word-sentence decks (outside grammar), script decks and IPA engine: not built.
+- For a Serbo-Croatian speaker: `docs/review-queue/hbs.md`.
