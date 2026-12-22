@@ -1,0 +1,75 @@
+# Konkani situation sheets (#724, #1145): lists of card ids, never card text. Every id is a card of a Konkani deck.
+schema: 1
+id: "kok-situations"
+name: "Konkani situations"
+kind: situations
+language: { code: kok, iso639_3: kok, name: Konkani, script: devanagari, tts: kok-IN, icon: "को" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Konkani speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["kok-0001", "kok-0002", "kok-0003", "kok-0004", "kok-0005", "kok-0006", "kok-0007", "kok-0008", "kok-0009", "kok-0010", "kok-0011", "kok-0012", "kok-0013", "kok-0014", "kok-0015", "kok-0016", "kok-0017", "kok-0018"]
+    words: ["kok-0101", "kok-0102"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["kok-0006", "kok-0019"]
+    words: ["kok-2023", "kok-2024", "kok-2030", "kok-2032", "kok-2025", "kok-2026", "kok-2027", "kok-2028", "kok-0138", "kok-0134", "kok-0135"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "On the road" }
+    phrases: ["kok-0010", "kok-0020"]
+    words: ["kok-2032", "kok-2023", "kok-2024", "kok-2030", "kok-2039", "kok-1006", "kok-1007"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Getting around" }
+    phrases: ["kok-0019", "kok-0011"]
+    words: ["kok-2037", "kok-2038", "kok-0154", "kok-1124", "kok-1144", "kok-1143"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Home and rooms" }
+    phrases: ["kok-0019", "kok-0013"]
+    words: ["kok-0129", "kok-2145", "kok-2146", "kok-2150", "kok-2152", "kok-2148", "kok-2149", "kok-2162", "kok-2163", "kok-0126"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["kok-0006", "kok-0007"]
+    words: ["kok-0127", "kok-0126", "kok-0128", "kok-1001", "kok-1002", "kok-1255", "kok-1252", "kok-1257", "kok-1261", "kok-1262", "kok-1068", "kok-1069", "kok-1071", "kok-1287", "kok-2007"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["kok-0006", "kok-0007"]
+    words: ["kok-2017", "kok-2018", "kok-2019", "kok-2020", "kok-2021", "kok-1076", "kok-4054", "kok-2118", "kok-0109", "kok-0110"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Money" }
+    phrases: ["kok-0006"]
+    words: ["kok-2019", "kok-2021", "kok-2022", "kok-4058", "kok-0110", "kok-0118", "kok-1244"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    phrases: ["kok-0020", "kok-0011"]
+    words: ["kok-1227", "kok-2105", "kok-2072", "kok-2071", "kok-4064", "kok-4278", "kok-2064", "kok-2067", "kok-2060", "kok-1065", "kok-1066"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["kok-0020", "kok-0019", "kok-0011"]
+    words: ["kok-1231", "kok-1243", "kok-1227", "kok-4413", "kok-4088", "kok-4409"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["kok-0013", "kok-0011"]
+    words: ["kok-2073", "kok-4092", "kok-4103", "kok-2107", "kok-2106", "kok-4106", "kok-4107", "kok-4109", "kok-4110", "kok-1232", "kok-2081"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["kok-0017", "kok-0018"]
+    words: ["kok-1237", "kok-1220", "kok-1221", "kok-1223", "kok-1238", "kok-4255"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Places to visit" }
+    phrases: ["kok-0015", "kok-0019"]
+    words: ["kok-2083", "kok-2084", "kok-2087", "kok-2095", "kok-2096", "kok-2093", "kok-2089", "kok-2079", "kok-2075", "kok-2094"]
