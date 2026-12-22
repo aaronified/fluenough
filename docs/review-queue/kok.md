@@ -1154,3 +1154,4 @@ Facets a deck builder doubts, for a Konkani reviewer. See [README](README.md). R
 | kok-0122 | kok-first-words | reading | stored reading bhayṇ differs from the engine reading bhayaṇ of भयण; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
 | kok-0132 | kok-first-words | reading | stored reading vhoḍ differs from the engine reading vhaḍ of व्हड; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
 | kok-0006 | kok-phrasebook | reading | stored reading kṛpayā differs from the engine reading krupayā of कृपया; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
+| course-wide | all units | meaning | kok-4000 to 4494: first Wiktionary sense, unit chosen by the builder; check unit fit, register and everyday use | Sonnet architect | 2026-12-22 |
