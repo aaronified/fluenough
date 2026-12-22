@@ -183,7 +183,9 @@ cards:
     phonetic: "[naːt̪inaːt̪inaː]"
     phonetic_source: "rules"
     pos: "noun"
-    bases: "self"
+    bases:
+      - { word: "नाति", base: "नाति", reading: "nāti" }
+      - { word: "नातिना", base: "नातिना", reading: "nātinā" }
   - id: "ne-4572"
     target: "पनातिनि"
     reading: "panātini"
