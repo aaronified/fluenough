@@ -1,0 +1,28 @@
+schema: 1
+id: "yi-en-grammar-v2-word-order"
+kind: "layer"
+core: "yi-grammar-v2-word-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order: the verb comes second"
+license: "CC-BY-SA-4.0"
+description: "The conjugated verb is the second part of a clause. Real example sentences from Wiktionary, cut into their parts. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Word order: the verb comes second"
+  slot_name: "part"
+  slots:
+    "first": "first part"
+    "verb": "the verb: second place"
+    "rest": "the rest"
+  entries:
+    "v2-word-order-1": "\"He is my brother.\" (usage example in the Wiktionary entry for מײַן)"
+    "v2-word-order-2": "\"He has a lot of money.\" (usage example in the Wiktionary entry for אַ סך)"
+    "v2-word-order-3": "\"today is his birthday\" (usage example in the Wiktionary entry for יערן)"
+    "v2-word-order-4": "\"He has no brothers.\" (usage example in the Wiktionary entry for קיין)"
+    "v2-word-order-5": "\"The big dog is mine.\" (usage example in the Wiktionary entry for גרויס)"
+    "v2-word-order-6": "\"My brothers are twins.\" (usage example in the Wiktionary entry for צווילינג)"
+    "v2-word-order-7": "\"The dog is not big.\" (usage example in the Wiktionary entry for גרויס)"
+    "v2-word-order-8": "\"That family has three sets of twins.\" (usage example in the Wiktionary entry for צווילינג)"
+    "v2-word-order-9": "\"Mother prays to God for better health.\" (usage example in the Wiktionary entry for בעטן)"
+    "v2-word-order-10": "\"Veganism spreads in Israel\" (usage example in the Wiktionary entry for וועגאַניזם)"
+  notes: "English Wikipedia, Yiddish grammar (revision 1388806739), section Syntax: \"Like most Germanic languages, Yiddish generally follows the V2 word order: the second constituent of any clause is a finite verb, regardless of whether the first constituent is the subject, an adverb, or another topicalized element.\" The parts are cut from the sentence and not otherwise changed (punctuation next to a cut may be left out). Not yet checked by a Yiddish speaker: please report any mistake."

@@ -1,0 +1,47 @@
+schema: 1
+id: "yi-grammar-articles"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["m", "n", "f", "pl"]
+  entries:
+    - lemma: "nominative"
+      key: "nominative"
+      forms:
+        "m": "דער"
+        "n": "דאָס"
+        "f": "די"
+        "pl": "די"
+      readings:
+        "m": "der"
+        "n": "dos"
+        "f": "di"
+        "pl": "di"
+    - lemma: "accusative"
+      key: "accusative"
+      forms:
+        "m": "דעם"
+        "n": "דאָס"
+        "f": "די"
+        "pl": "די"
+      readings:
+        "m": "dem"
+        "n": "dos"
+        "f": "di"
+        "pl": "di"
+    - lemma: "dative"
+      key: "dative"
+      forms:
+        "m": "דעם"
+        "n": "דעם"
+        "f": "דער"
+        "pl": "די"
+      readings:
+        "m": "dem"
+        "n": "dem"
+        "f": "der"
+        "pl": "di"

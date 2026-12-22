@@ -1,0 +1,111 @@
+schema: 1
+id: "yi-grammar-v2-word-order"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["first", "verb", "rest"]
+  entries:
+    - lemma: "ער איז מײַן ברודער."
+      key: "v2-word-order-1"
+      forms:
+        "first": "ער"
+        "verb": "איז"
+        "rest": "מײַן ברודער."
+      readings:
+        "first": "er"
+        "verb": "iz"
+        "rest": "mayn bruder."
+    - lemma: "ער האָט אַ סך געלט."
+      key: "v2-word-order-2"
+      forms:
+        "first": "ער"
+        "verb": "האָט"
+        "rest": "אַ סך געלט."
+      readings:
+        "first": "er"
+        "verb": "hot"
+        "rest": "a sakh gelt."
+    - lemma: "הײַנט יערט ער זיך"
+      key: "v2-word-order-3"
+      forms:
+        "first": "הײַנט"
+        "verb": "יערט"
+        "rest": "ער זיך"
+      readings:
+        "first": "haynt"
+        "verb": "yert"
+        "rest": "er zikh"
+    - lemma: "קיין ברידער האָט ער נישט."
+      key: "v2-word-order-4"
+      forms:
+        "first": "קיין ברידער"
+        "verb": "האָט"
+        "rest": "ער נישט."
+      readings:
+        "first": "keyn brider"
+        "verb": "hot"
+        "rest": "er nisht."
+    - lemma: "דער גרויסער הונט איז מײַנער."
+      key: "v2-word-order-5"
+      forms:
+        "first": "דער גרויסער הונט"
+        "verb": "איז"
+        "rest": "מײַנער."
+      readings:
+        "first": "der groyser hunt"
+        "verb": "iz"
+        "rest": "mayner."
+    - lemma: "מײַנע ברידער זענען אַ צווילינג."
+      key: "v2-word-order-6"
+      forms:
+        "first": "מײַנע ברידער"
+        "verb": "זענען"
+        "rest": "אַ צווילינג."
+      readings:
+        "first": "mayne brider"
+        "verb": "zenen"
+        "rest": "a tsviling."
+    - lemma: "דער הונט איז ניט גרויס."
+      key: "v2-word-order-7"
+      forms:
+        "first": "דער הונט"
+        "verb": "איז"
+        "rest": "ניט גרויס."
+      readings:
+        "first": "der hunt"
+        "verb": "iz"
+        "rest": "nit groys."
+    - lemma: "יענע משפּחה האָט דרײַ צווילינגען."
+      key: "v2-word-order-8"
+      forms:
+        "first": "יענע משפּחה"
+        "verb": "האָט"
+        "rest": "דרײַ צווילינגען."
+      readings:
+        "first": "yene mishpokhe"
+        "verb": "hot"
+        "rest": "dray tsvilingen."
+    - lemma: "מאַמע בעט צו גאָט פֿאַר בעסער געזונט."
+      key: "v2-word-order-9"
+      forms:
+        "first": "מאַמע"
+        "verb": "בעט"
+        "rest": "צו גאָט פֿאַר בעסער געזונט."
+      readings:
+        "first": "mame"
+        "verb": "bet"
+        "rest": "tsu got far beser gezunt."
+    - lemma: "וועגאַניזם פֿאַרשפּרייט זיך אין ישׂראל"
+      key: "v2-word-order-10"
+      forms:
+        "first": "וועגאַניזם"
+        "verb": "פֿאַרשפּרייט"
+        "rest": "זיך אין ישׂראל"
+      readings:
+        "first": "veganizm"
+        "verb": "farshpreyt"
+        "rest": "zikh in yisroel"

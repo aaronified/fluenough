@@ -1,0 +1,27 @@
+schema: 1
+id: "yi-en-grammar-modal-verbs"
+kind: "layer"
+core: "yi-grammar-modal-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Modal verbs"
+license: "CC-BY-SA-4.0"
+description: "Can, must, will, should, may and need to, in the present tense. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Modal verbs"
+  slot_name: "person"
+  slots:
+    "ikh": "I (ikh)"
+    "du": "you (du)"
+    "er": "he (er)"
+    "mir": "we (mir)"
+    "ir": "you (ir)"
+    "zey": "they (zey)"
+  entries:
+    "kenen": "kenen: can, to be able to"
+    "muzn": "muzn: must, have to"
+    "veln": "veln: to want"
+    "zoln": "zoln: should, ought to"
+    "megn": "megn: may, to be possible that"
+    "darfn": "darfn: to need, must"
+  notes: "English Wikipedia, Yiddish grammar (revision 1388806739), section Auxiliary-verb constructions: \"The future tense in Yiddish is formed with a special auxiliary verb װעלן veln followed by the infinitive.\" Not yet checked by a Yiddish speaker: please report any mistake."

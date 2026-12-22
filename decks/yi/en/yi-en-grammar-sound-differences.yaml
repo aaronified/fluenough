@@ -1,0 +1,23 @@
+schema: 1
+id: "yi-en-grammar-sound-differences"
+kind: "layer"
+core: "yi-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sounds to listen for"
+license: "CC-BY-SA-4.0"
+description: "Sounds of Yiddish that need care from an English speaker, each in two course words with Wiktionary's pronunciation. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Sounds to listen for"
+  slot_name: "word"
+  slots:
+    "first": "first word"
+    "second": "second word"
+  entries:
+    "kh": "the sound kh [x]: oykh: also; bukh: book"
+    "r": "the sound r [ʀ]: ver: who; redn: to speak"
+    "ts": "the sound ts [t͡s]: tsayt: time; tseyn: tooth"
+    "ey": "the sound ey [ɛj]: zey: they; sheyn: beautiful, pretty"
+    "ay": "the sound ay [aj]: zayn: to be; zayt: side"
+    "oy": "the sound oy [ɔj]: azoy: so, thus; oykh: also"
+  notes: "English Wikipedia, Yiddish orthography (revision 1390656209), section Yiddish alphabet: \"The IPA transcriptions correspond to the examples provided by YIVO.\" Not yet checked by a Yiddish speaker: please report any mistake."

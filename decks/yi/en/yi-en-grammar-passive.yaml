@@ -1,0 +1,21 @@
+schema: 1
+id: "yi-en-grammar-passive"
+kind: "layer"
+core: "yi-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive with vern"
+license: "CC-BY-SA-4.0"
+description: "vern (to become) with a past participle says what happens to someone. Real example sentences from Wiktionary, cut into their parts. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The passive with vern"
+  slot_name: "part"
+  slots:
+    "before": "before"
+    "vern": "form of vern"
+    "after": "after"
+  entries:
+    "passive-1": "\"Every human being is born free and equal in dignity and rights.\" (usage example in the Wiktionary entry for מענטש)"
+    "passive-2": "\"I am seen by you\" (usage example in the Wiktionary entry for ווערן)"
+    "passive-3": "\"Aramaic is a Semitic language that was spoken thousands of years ago.\" (usage example in the Wiktionary entry for אַראַמיש)"
+  notes: "English Wikipedia, Yiddish grammar (revision 1388806739), section Separable verbs: \"present participles of passive Hebrew verbs accompany the light verb װערן (vern 'become')\" In these sentences vern stands with a past participle. The parts are cut from the sentence and not otherwise changed (punctuation next to a cut may be left out). Not yet checked by a Yiddish speaker: please report any mistake."

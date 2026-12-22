@@ -1,0 +1,24 @@
+schema: 1
+id: "yi-en-grammar-reported-speech"
+kind: "layer"
+core: "yi-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Reporting what is said"
+license: "CC-BY-SA-4.0"
+description: "zogn, fregn and their clauses. Real example sentences from Wiktionary, cut into their parts. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Reporting what is said"
+  slot_name: "part"
+  slots:
+    "before": "before"
+    "say": "say or ask"
+    "after": "after"
+  entries:
+    "reported-speech-1": "\"He says that he is in love with me.\" (usage example in the Wiktionary entry for פֿאַרליבט)"
+    "reported-speech-2": "\"Do you understand what he's saying?\" (usage example in the Wiktionary entry for זאָגן)"
+    "reported-speech-3": "\"And what if he says no?\" (usage example in the Wiktionary entry for טאָמער)"
+    "reported-speech-4": "\"I forgot what he said.\" (usage example in the Wiktionary entry for פֿאַרגעסן)"
+    "reported-speech-5": "\"I don't know how to say it in Yiddish.\" (usage example in the Wiktionary entry for ווי)"
+    "reported-speech-6": "\"I don't even understand what I'm saying.\" (usage example in the Wiktionary entry for זאָגן)"
+  notes: "English Wikipedia, Yiddish grammar (revision 1388806739), section Syntax: \"Yiddish uses V2 word order in subordinate clauses as well as main clauses, while in German only main clauses exhibit V2.\" The parts are cut from the sentence and not otherwise changed (punctuation next to a cut may be left out). Not yet checked by a Yiddish speaker: please report any mistake."

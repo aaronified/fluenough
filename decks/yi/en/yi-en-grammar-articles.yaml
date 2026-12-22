@@ -1,0 +1,22 @@
+schema: 1
+id: "yi-en-grammar-articles"
+kind: "layer"
+core: "yi-grammar-articles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Articles"
+license: "CC-BY-SA-4.0"
+description: "The definite article by gender, number and case. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Articles"
+  slot_name: "gender"
+  slots:
+    "m": "masculine"
+    "n": "neuter"
+    "f": "feminine"
+    "pl": "plural"
+  entries:
+    "nominative": "nominative: the subject"
+    "accusative": "accusative: the direct object"
+    "dative": "dative: the indirect object, or after a preposition"
+  notes: "English Wikipedia, Yiddish grammar (revision 1388806739), section Articles: \"The definite article agrees in gender, number and case with the noun it is used with.\" The indefinite article is אַ (a), which becomes אַן (an) before a word beginning with a vowel sound. Not yet checked by a Yiddish speaker: please report any mistake."

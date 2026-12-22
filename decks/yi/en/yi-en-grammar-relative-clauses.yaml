@@ -1,0 +1,20 @@
+schema: 1
+id: "yi-en-grammar-relative-clauses"
+kind: "layer"
+core: "yi-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Relative clauses with vos"
+license: "CC-BY-SA-4.0"
+description: "vos joins a clause to the word it says more about. Real example sentences from Wiktionary, cut into their parts. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Relative clauses with vos"
+  slot_name: "part"
+  slots:
+    "main": "main part"
+    "vos": "vos (who, which, that)"
+    "rest": "relative clause"
+  entries:
+    "relative-clauses-1": "\"Aramaic is a Semitic language that was spoken thousands of years ago.\" (usage example in the Wiktionary entry for אַראַמיש)"
+    "relative-clauses-2": "\"Good thing that I caught you\" (usage example in the Wiktionary entry for אָנכאַפּן)"
+  notes: "English Wikipedia, Yiddish grammar (revision 1388806739), section Syntax: \"Yiddish uses V2 word order in subordinate clauses as well as main clauses, while in German only main clauses exhibit V2.\" The parts are cut from the sentence and not otherwise changed (punctuation next to a cut may be left out). Not yet checked by a Yiddish speaker: please report any mistake."

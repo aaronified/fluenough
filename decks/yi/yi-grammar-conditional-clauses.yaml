@@ -1,0 +1,51 @@
+schema: 1
+id: "yi-grammar-conditional-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["before", "marker", "after"]
+  entries:
+    - lemma: "אויב די באָבע וואָלט געהאַט רעדער, וואָלט זי געווען אַ וואָגן."
+      key: "conditional-clauses-1"
+      forms:
+        "before": "אויב די באָבע"
+        "marker": "וואָלט"
+        "after": "געהאַט רעדער, וואָלט זי געווען אַ וואָגן."
+      readings:
+        "before": "oyb di bobe"
+        "marker": "volt"
+        "after": "gehat reder, volt zi geven a vogn."
+    - lemma: "און אז דער איד האט א מיליאן דאלער, איז מה בכך?"
+      key: "conditional-clauses-2"
+      forms:
+        "before": "און"
+        "marker": "אז"
+        "after": "דער איד האט א מיליאן דאלער, איז מה בכך?"
+      readings:
+        "before": "un"
+        "marker": "az"
+        "after": "der yid hot a milyon doler, iz ma bekakh?"
+    - lemma: "זי וואָלט ליבערשט שטודירט סאָציאָלאָגיע."
+      key: "conditional-clauses-3"
+      forms:
+        "before": "זי"
+        "marker": "וואָלט"
+        "after": "ליבערשט שטודירט סאָציאָלאָגיע."
+      readings:
+        "before": "zi"
+        "marker": "volt"
+        "after": "libersht shtudirt sotsyologye."
+    - lemma: "„און אַז איך וועל בענקען, קענסטו זיך שטענדיק האַלטן אָן מיין פֿאַרטעך?“"
+      key: "conditional-clauses-4"
+      forms:
+        "before": "און"
+        "marker": "אַז"
+        "after": "איך וועל בענקען, קענסטו זיך שטענדיק האַלטן אָן מיין פֿאַרטעך?"
+      readings:
+        "before": "un"
+        "marker": "az"
+        "after": "ikh vel benken, kenstu zikh shtendik haltn on mayn fartekh?"

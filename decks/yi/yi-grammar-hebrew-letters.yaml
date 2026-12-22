@@ -1,0 +1,203 @@
+schema: 1
+id: "yi-grammar-hebrew-letters"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["letter", "word"]
+  entries:
+    - lemma: "א shtumer alef"
+      key: "shtumer-alef"
+      forms:
+        "letter": "א"
+        "word": "איך"
+      readings:
+        "letter": "silent"
+        "word": "ikh"
+    - lemma: "אַ pasekh alef"
+      key: "pasekh-alef"
+      forms:
+        "letter": "אַ"
+        "word": "אַזוי"
+      readings:
+        "letter": "a"
+        "word": "azoy"
+    - lemma: "אָ komets alef"
+      key: "komets-alef"
+      forms:
+        "letter": "אָ"
+        "word": "אָט"
+      readings:
+        "letter": "o"
+        "word": "ot"
+    - lemma: "ב beys"
+      key: "beys"
+      forms:
+        "letter": "ב"
+        "word": "בין"
+      readings:
+        "letter": "b"
+        "word": "bin"
+    - lemma: "ג giml"
+      key: "giml"
+      forms:
+        "letter": "ג"
+        "word": "גוט"
+      readings:
+        "letter": "g"
+        "word": "gut"
+    - lemma: "ד daled"
+      key: "daled"
+      forms:
+        "letter": "ד"
+        "word": "דאָס"
+      readings:
+        "letter": "d"
+        "word": "dos"
+    - lemma: "ה hey"
+      key: "hey"
+      forms:
+        "letter": "ה"
+        "word": "האָב"
+      readings:
+        "letter": "h"
+        "word": "hob"
+    - lemma: "ו vov"
+      key: "vov"
+      forms:
+        "letter": "ו"
+        "word": "וואָס"
+      readings:
+        "letter": "u"
+        "word": "vos"
+    - lemma: "ז zayen"
+      key: "zayen"
+      forms:
+        "letter": "ז"
+        "word": "זיך"
+      readings:
+        "letter": "z"
+        "word": "zikh"
+    - lemma: "ח khes"
+      key: "khes"
+      forms:
+        "letter": "ח"
+        "word": "חבֿר"
+      readings:
+        "letter": "kh"
+        "word": "khaver"
+    - lemma: "ט tes"
+      key: "tes"
+      forms:
+        "letter": "ט"
+        "word": "טאָן"
+      readings:
+        "letter": "t"
+        "word": "ton"
+    - lemma: "י yud"
+      key: "yud"
+      forms:
+        "letter": "י"
+        "word": "יאָ"
+      readings:
+        "letter": "y, i"
+        "word": "yo"
+    - lemma: "כ khof"
+      key: "khof"
+      forms:
+        "letter": "כ"
+        "word": "כאַפּן"
+      readings:
+        "letter": "kh"
+        "word": "khapn"
+    - lemma: "ל lamed"
+      key: "lamed"
+      forms:
+        "letter": "ל"
+        "word": "ליב"
+      readings:
+        "letter": "l"
+        "word": "lib"
+    - lemma: "מ mem"
+      key: "mem"
+      forms:
+        "letter": "מ"
+        "word": "מיר"
+      readings:
+        "letter": "m"
+        "word": "mir"
+    - lemma: "נ nun"
+      key: "nun"
+      forms:
+        "letter": "נ"
+        "word": "נאָך"
+      readings:
+        "letter": "n"
+        "word": "nokh"
+    - lemma: "ס samekh"
+      key: "samekh"
+      forms:
+        "letter": "ס"
+        "word": "סוף"
+      readings:
+        "letter": "s"
+        "word": "sof"
+    - lemma: "ע ayin"
+      key: "ayin"
+      forms:
+        "letter": "ע"
+        "word": "ער"
+      readings:
+        "letter": "e"
+        "word": "er"
+    - lemma: "פּ pey"
+      key: "pey"
+      forms:
+        "letter": "פּ"
+        "word": "פּאָר"
+      readings:
+        "letter": "p"
+        "word": "por"
+    - lemma: "פֿ fey"
+      key: "fey"
+      forms:
+        "letter": "פֿ"
+        "word": "פֿאָרן"
+      readings:
+        "letter": "f"
+        "word": "forn"
+    - lemma: "צ tsadik"
+      key: "tsadik"
+      forms:
+        "letter": "צ"
+        "word": "צו"
+      readings:
+        "letter": "ts"
+        "word": "tsu"
+    - lemma: "ק kuf"
+      key: "kuf"
+      forms:
+        "letter": "ק"
+        "word": "קאַץ"
+      readings:
+        "letter": "k"
+        "word": "kats"
+    - lemma: "ר reysh"
+      key: "reysh"
+      forms:
+        "letter": "ר"
+        "word": "רעדן"
+      readings:
+        "letter": "r"
+        "word": "redn"
+    - lemma: "ש shin"
+      key: "shin"
+      forms:
+        "letter": "ש"
+        "word": "שוין"
+      readings:
+        "letter": "sh"
+        "word": "shoyn"

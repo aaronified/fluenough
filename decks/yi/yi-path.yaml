@@ -33,7 +33,8 @@ alphabet: []
 units:
   - decks: ["yi-phrasebook", "yi-first-words", "*"]
     words: 10
-  - planned: { id: "yi-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["yi-grammar-sound-differences"]
+    grammar: ["sound-differences"]
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Yiddish showing sound differences" } }
     reading_passages:
@@ -62,12 +63,14 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Yiddish on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Yiddish on the theme numbers 1 to 20" } }
-  - planned: { id: "yi-script-letters", grammar: ["hebrew-letters"] }
+  - decks: ["yi-grammar-hebrew-letters"]
+    grammar: ["hebrew-letters"]
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Yiddish showing hebrew letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Yiddish showing hebrew letters" } }
-  - planned: { id: "yi-script-spelling", grammar: ["yiddish-spelling"] }
+  - decks: ["yi-grammar-yiddish-spelling"]
+    grammar: ["yiddish-spelling"]
     listening_passages:
       - { id: "script-spelling-heard", text: { "en": "A short spoken passage in Yiddish showing yiddish spelling" } }
     reading_passages:
@@ -102,7 +105,8 @@ units:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Yiddish on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Yiddish on the theme describing things and feelings" } }
-  - planned: { id: "yi-grammar-articles-gender", grammar: ["articles", "gender-number"] }
+  - decks: ["yi-grammar-articles", "yi-grammar-gender-number"]
+    grammar: ["articles", "gender-number"]
     listening_passages:
       - { id: "grammar-articles-gender-heard", text: { "en": "A short spoken passage in Yiddish showing articles, gender number" } }
     reading_passages:
@@ -131,7 +135,8 @@ units:
       - { id: "work-heard", text: { "en": "A short spoken passage in Yiddish on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Yiddish on the theme work" } }
-  - planned: { id: "yi-grammar-word-order", grammar: ["v2-word-order"] }
+  - decks: ["yi-grammar-v2-word-order"]
+    grammar: ["v2-word-order"]
     listening_passages:
       - { id: "grammar-word-order-heard", text: { "en": "A short spoken passage in Yiddish showing v2 word order" } }
     reading_passages:
@@ -160,7 +165,8 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Yiddish on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Yiddish on the theme market" } }
-  - planned: { id: "yi-grammar-present", grammar: ["present-tense"] }
+  - decks: ["yi-grammar-present-tense"]
+    grammar: ["present-tense"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Yiddish showing present tense" } }
     reading_passages:
@@ -189,7 +195,8 @@ units:
       - { id: "places-heard", text: { "en": "A short spoken passage in Yiddish on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Yiddish on the theme places" } }
-  - planned: { id: "yi-grammar-be-and-have", grammar: ["be-and-have"] }
+  - decks: ["yi-grammar-be-and-have"]
+    grammar: ["be-and-have"]
     listening_passages:
       - { id: "grammar-be-and-have-heard", text: { "en": "A short spoken passage in Yiddish showing be and have" } }
     reading_passages:
@@ -243,7 +250,8 @@ units:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Yiddish on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Yiddish on the theme festivals" } }
-  - planned: { id: "yi-grammar-modals", grammar: ["modal-verbs"] }
+  - decks: ["yi-grammar-modal-verbs"]
+    grammar: ["modal-verbs"]
     listening_passages:
       - { id: "grammar-modals-heard", text: { "en": "A short spoken passage in Yiddish showing modal verbs" } }
     reading_passages:
@@ -266,7 +274,8 @@ units:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Yiddish on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Yiddish on the theme eating out" } }
-  - planned: { id: "yi-grammar-particle-verbs", grammar: ["separable-particle-verbs"] }
+  - decks: ["yi-grammar-separable-particle-verbs"]
+    grammar: ["separable-particle-verbs"]
     listening_passages:
       - { id: "grammar-particle-verbs-heard", text: { "en": "A short spoken passage in Yiddish showing separable particle verbs" } }
     reading_passages:
@@ -289,7 +298,8 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Yiddish on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Yiddish on the theme school" } }
-  - planned: { id: "yi-grammar-past", grammar: ["perfect-tense", "simple-past"] }
+  - decks: ["yi-grammar-perfect-tense", "yi-grammar-simple-past"]
+    grammar: ["perfect-tense", "simple-past"]
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Yiddish showing perfect tense, simple past" } }
     reading_passages:
@@ -318,7 +328,8 @@ units:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Yiddish on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Yiddish on the theme more daily actions" } }
-  - planned: { id: "yi-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["yi-grammar-imperative"]
+    grammar: ["imperative"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Yiddish showing imperative" } }
     reading_passages:
@@ -341,7 +352,8 @@ units:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Yiddish on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Yiddish on the theme nature" } }
-  - planned: { id: "yi-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["yi-grammar-comparison"]
+    grammar: ["comparison"]
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Yiddish showing comparison" } }
     reading_passages:
@@ -389,7 +401,8 @@ units:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Yiddish on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Yiddish on the theme opinions" } }
-  - planned: { id: "yi-grammar-subordinate-clauses", grammar: ["subordinate-clause-order"] }
+  - decks: ["yi-grammar-subordinate-clause-order"]
+    grammar: ["subordinate-clause-order"]
     listening_passages:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Yiddish showing subordinate clause order" } }
     reading_passages:
@@ -418,7 +431,8 @@ units:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Yiddish on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Yiddish on the theme technology" } }
-  - planned: { id: "yi-grammar-passive", grammar: ["passive"] }
+  - decks: ["yi-grammar-passive"]
+    grammar: ["passive"]
     listening_passages:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Yiddish showing passive" } }
     reading_passages:
@@ -441,7 +455,8 @@ units:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Yiddish on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Yiddish on the theme agriculture" } }
-  - planned: { id: "yi-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["yi-grammar-relative-clauses"]
+    grammar: ["relative-clauses"]
     listening_passages:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Yiddish showing relative clauses" } }
     reading_passages:
@@ -470,7 +485,8 @@ units:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Yiddish on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Yiddish on the theme weddings" } }
-  - planned: { id: "yi-grammar-conditional-clauses", grammar: ["conditional-clauses"] }
+  - decks: ["yi-grammar-conditional-clauses"]
+    grammar: ["conditional-clauses"]
     listening_passages:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Yiddish showing conditional clauses" } }
     reading_passages:
@@ -499,7 +515,8 @@ units:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Yiddish on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Yiddish on the theme emergencies" } }
-  - planned: { id: "yi-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["yi-grammar-reported-speech"]
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Yiddish showing reported speech" } }
     reading_passages:
