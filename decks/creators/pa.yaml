@@ -1,6 +1,7 @@
 # The people behind the Punjabi culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
 # Dates are the years of birth and death. Each bio is taken from the English Wikipedia article named above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added;
 # a year is circa where the article disagrees with its own categories. No Gurmukhi or Shahmukhi name is given: no Wikipedia page read gives one.
+# The poets of the culture deck: Wikipedia leads read 2026-12-22 (CC BY-SA 4.0).
 # No pictures: none has a licence checked yet.
 schema: 1
 kind: "creators"
@@ -8,6 +9,10 @@ id: "creators-pa"
 language: "pa"
 license: "CC-BY-SA-4.0"
 eras:
+  - id: "bhakti-sufi"
+    name: { en: "The age of the Gurus and Sufi poets" }
+    from: 1250
+    to: 1800
   - id: "xx"
     name: { en: "Twentieth century" }
     from: 1900
@@ -58,3 +63,107 @@ creators:
     era: "xx"
     bio:
       en: "Harjaspal Baweja, known as Harry Baweja, is an Indian film director and producer who comes from Ludhiana in Punjab. He directed Chaar Sahibzaade and founded the production company Baweja Studios."
+  # Wikipedia: Namdev
+  - id: "pa-namdev"
+    name:
+      en: { text: "Namdev" }
+    born: { year: 1270, circa: true }
+    died: { year: 1350, circa: true }
+    era: "bhakti-sufi"
+    bio:
+      en: "Namdev was a Marathi Vaishnava saint from Narsi in Maharashtra, within the Varkari tradition, and a devotee of the deity Vithoba of Pandharpur. The details of his life are unclear."
+  # Wikipedia: Guru_Nanak
+  - id: "pa-guru-nanak"
+    name:
+      pa: { text: "ਗੁਰੂ ਨਾਨਕ", reading: "gurū nānak" }
+      en: { text: "Guru Nanak" }
+    born: 1469
+    died: 1539
+    era: "bhakti-sufi"
+    bio:
+      en: "Guru Nanak was an Indian spiritual teacher, mystic and poet, regarded as the founder of Sikhism and the first of the ten Sikh Gurus."
+  # Wikipedia: Guru_Amar_Das
+  - id: "pa-guru-amar-das"
+    name:
+      pa: { text: "ਗੁਰੂ ਅਮਰ ਦਾਸ", reading: "gurū amar dās" }
+      en: { text: "Guru Amar Das" }
+    born: 1479
+    died: 1574
+    era: "bhakti-sufi"
+    bio:
+      en: "Guru Amar Das was the third Guru of Sikhism. He became Sikh Guru in 1552 at age 73."
+  # Wikipedia: Guru_Ram_Das
+  - id: "pa-guru-ram-das"
+    name:
+      pa: { text: "ਗੁਰੂ ਰਾਮ ਦਾਸ", reading: "gurū rām dās" }
+      en: { text: "Guru Ram Das" }
+    born: 1534
+    died: 1581
+    era: "bhakti-sufi"
+    bio:
+      en: "Guru Ram Das was the fourth of the ten Sikh Gurus. He was born to a family based in Lahore."
+  # Wikipedia: Shah_Hussain
+  - id: "pa-shah-hussain"
+    name:
+      en: { text: "Shah Hussain" }
+    born: 1538
+    died: 1599
+    era: "bhakti-sufi"
+    bio:
+      en: "Shah Hussain was a 16th-century Punjabi Sufi poet, regarded as a pioneer of the kafi form in Punjabi poetry."
+  # Wikipedia: Bhai_Gurdas
+  - id: "pa-bhai-gurdas"
+    name:
+      en: { text: "Bhai Gurdas" }
+    born: 1551
+    died: 1636
+    era: "bhakti-sufi"
+    bio:
+      en: "Bhai Gurdas was a Sikh writer, historian and preacher, the original scribe of the early version of the Guru Granth Sahib."
+  # Wikipedia: Guru_Arjan
+  - id: "pa-guru-arjan"
+    name:
+      pa: { text: "ਗੁਰੂ ਅਰਜਨ", reading: "gurū arjan" }
+      en: { text: "Guru Arjan" }
+    born: 1563
+    died: 1606
+    era: "bhakti-sufi"
+    bio:
+      en: "Guru Arjan was the fifth of the ten Sikh Gurus. He compiled the first official edition of the Sikh scripture, the Adi Granth."
+  # Wikipedia: Bhai_Nand_Lal
+  - id: "pa-bhai-nand-lal"
+    name:
+      pa: { text: "ਭਾਈ ਨੰਦ ਲਾਲ", reading: "bhāī nand lāl" }
+      en: { text: "Bhai Nand Lal" }
+    born: 1633
+    died: 1713
+    era: "bhakti-sufi"
+    bio:
+      en: "Bhai Nand Lal, also known by his pen name Goya, was a 17th-century Sikh poet in the Punjab region. The article gives his death as 1713 or 1720."
+  # Wikipedia: Guru_Gobind_Singh
+  - id: "pa-guru-gobind-singh"
+    name:
+      en: { text: "Guru Gobind Singh" }
+    born: 1666
+    died: 1708
+    era: "bhakti-sufi"
+    bio:
+      en: "Guru Gobind Singh was the tenth and last human Sikh Guru, a warrior, poet and philosopher."
+  # Wikipedia: Bulleh_Shah
+  - id: "pa-bulleh-shah"
+    name:
+      en: { text: "Bulleh Shah" }
+    born: { year: 1680, circa: true }
+    died: 1757
+    era: "bhakti-sufi"
+    bio:
+      en: "Bulleh Shah was a Punjabi philosopher, reformer and poet, regarded as one of the greatest poets of the Punjabi language."
+  # Wikipedia: Waris_Shah
+  - id: "pa-waris-shah"
+    name:
+      en: { text: "Waris Shah" }
+    born: 1722
+    died: 1798
+    era: "bhakti-sufi"
+    bio:
+      en: "Waris Shah was an 18th-century Punjabi Sufi poet of the Chishti order, known as the author of the best known rendition of Heer Ranjha."
