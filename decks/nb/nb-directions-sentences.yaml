@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-directions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8063"
+    target: "En gutt går over veien."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #375455 by maja, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/375455)" }
+    bases: [{ word: "En", base: "en" }, { word: "går", ref: "nb-0180" }, { word: "veien", ref: "nb-0717" }]
+  - id: "nb-8064"
+    target: "Hun kan ikke stoppe dem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1683665 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1683665)" }
+    bases: [{ word: "kan", ref: "nb-0189" }]
+  - id: "nb-8065"
+    target: "Nå kan du krysse veien."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1763687 by Heipaadeg, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1763687)" }
+    bases: [{ word: "kan", ref: "nb-0189" }, { word: "veien", ref: "nb-0717" }]
+  - id: "nb-8066"
+    target: "Jeg liker å bygge broer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1763838 by Heipaadeg, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1763838)" }
+    bases: [{ word: "liker", ref: "nb-0198" }, { word: "å", base: "å" }, { word: "broer", ref: "nb-0722" }]
+  - id: "nb-8067"
+    target: "Gå tilbake til plassen din."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2895340 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2895340)" }
+    bases: [{ word: "plassen", ref: "nb-0723" }]
+  - id: "nb-8068"
+    target: "Det var mørkt under broen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2907202 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2907202)" }
+    bases: [{ word: "var", ref: "nb-0177" }, { word: "mørkt", ref: "nb-0407" }, { word: "broen", ref: "nb-0722" }]
+  - id: "nb-8069"
+    target: "Hun kan ikke stoppe ham."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2927204 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2927204)" }
+    bases: [{ word: "kan", ref: "nb-0189" }]
+  - id: "nb-8070"
+    target: "Hun snudde seg og smilte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2948975 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2948975)" }
+    bases: [{ word: "snudde", ref: "nb-0729" }, { word: "smilte", ref: "nb-0517" }]

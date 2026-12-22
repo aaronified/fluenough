@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-places-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8087"
+    target: "Det var ingen i hagen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1683667 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1683667)" }
+    bases: [{ word: "var", ref: "nb-0177" }, { word: "i", base: "i" }, { word: "hagen", ref: "nb-0822" }]
+  - id: "nb-8088"
+    target: "Skolen vår er nær stasjonen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1724776 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1724776)" }
+    bases: [{ word: "Skolen", ref: "nb-0823" }, { word: "er", ref: "nb-0177" }, { word: "stasjonen", ref: "nb-0749" }]
+  - id: "nb-8089"
+    target: "Tom har en vakker hage."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2392852 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2392852)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "har", ref: "nb-0178" }, { word: "en", base: "en" }]
+  - id: "nb-8090"
+    target: "Du skulle vært på skolen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2923143 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2923143)" }
+    bases: [{ word: "vært", ref: "nb-0177" }, { word: "skolen", ref: "nb-0823" }]
+  - id: "nb-8091"
+    target: "Hvorfor var du i fengsel?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3845887 by Meggie, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3845887)" }
+    bases: [{ word: "var", ref: "nb-0177" }, { word: "i", base: "i" }]
+  - id: "nb-8092"
+    target: "Hun har aldri sett havet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4991922 by Improbably, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4991922)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "sett", ref: "nb-0182" }, { word: "havet", ref: "nb-0815" }]
+  - id: "nb-8093"
+    target: "Det der er ingen øy."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4994847 by Improbably, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4994847)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8094"
+    target: "Det er en restaurant her."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6068398 by Meggie, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6068398)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "en", base: "en" }]

@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-shopping-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8152"
+    target: "Hvor må jeg bytte tog?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1707517 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1707517)" }
+    bases: [{ word: "må", ref: "nb-0191" }]
+  - id: "nb-8153"
+    target: "Han vurderer å bli sjømann."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2707822 by pergpau, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2707822)" }
+    bases: [{ word: "vurderer", ref: "nb-2196" }, { word: "å", base: "å" }]
+  - id: "nb-8154"
+    target: "Tom hadde ikke vurdert det."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2818017 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2818017)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "hadde", ref: "nb-0178" }, { word: "vurdert", ref: "nb-2196" }]
+  - id: "nb-8155"
+    target: "Kan jeg betale med kredittkort?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2875582 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2875582)" }
+    bases: [{ word: "Kan", ref: "nb-0189" }]
+  - id: "nb-8156"
+    target: "Vi tar alle større kredittkort."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2941312 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2941312)" }
+    bases: [{ word: "tar", ref: "nb-0193" }, { word: "større", ref: "nb-0341" }]
+  - id: "nb-8157"
+    target: "Hvor mye er det verdt?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5005807 by User71743, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5005807)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8158"
+    target: "Ingen har klagd på det."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5007612 by User71743, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5007612)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "klagd", ref: "nb-2199" }]
+  - id: "nb-8159"
+    target: "Disse slipsene er til salgs."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5280664 by Meggie, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5280664)" }
+    bases: [{ word: "slipsene", ref: "nb-0947" }, { word: "er", ref: "nb-0177" }, { word: "salgs", ref: "nb-2132" }]

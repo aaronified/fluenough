@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-weather-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8131"
+    target: "Hvor vil dere dra til sommeren?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #386542 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/386542)" }
+    bases: [{ word: "vil", ref: "nb-0188" }, { word: "sommeren", ref: "nb-2057" }]
+  - id: "nb-8132"
+    target: "Det er sterk vind i dag."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #533368 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/533368)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "i", base: "i" }]
+  - id: "nb-8133"
+    target: "Hvorfor er himmelen blå?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1428345 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1428345)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "himmelen", ref: "nb-2051" }]
+  - id: "nb-8134"
+    target: "Himmelen ble mørkere og mørkere."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2907148 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2907148)" }
+    bases: [{ word: "Himmelen", ref: "nb-2051" }, { word: "ble", ref: "nb-0236" }, { word: "mørkere", ref: "nb-0407" }]
+  - id: "nb-8135"
+    target: "Det blåser fra nord."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3458430 by danieljtah, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3458430)" }
+    bases: [{ word: "blåser", ref: "nb-2062" }]
+  - id: "nb-8136"
+    target: "Vinden blåser fra nord."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3458431 by danieljtah, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3458431)" }
+    bases: [{ word: "Vinden", ref: "nb-2030" }, { word: "blåser", ref: "nb-2062" }]
+  - id: "nb-8137"
+    target: "Det blåser fra vest."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3458434 by danieljtah, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3458434)" }
+    bases: [{ word: "blåser", ref: "nb-2062" }]
+  - id: "nb-8138"
+    target: "Det var storm den natten."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #7195789 by Crash, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7195789)" }
+    bases: [{ word: "var", ref: "nb-0177" }, { word: "natten", ref: "nb-0449" }]

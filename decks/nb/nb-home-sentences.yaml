@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-home-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8103"
+    target: "Hvem sitt rom er dette?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #516113 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/516113)" }
+    bases: [{ word: "sitt", ref: "nb-0058" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8104"
+    target: "Ta appelsinene ut av kjøleskapet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1983768 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1983768)" }
+    bases: [{ word: "appelsinene", ref: "nb-0658" }, { word: "kjøleskapet", ref: "nb-0917" }]
+  - id: "nb-8105"
+    target: "Hvem er mine nye naboer?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2895931 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2895931)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "mine", ref: "nb-0053" }, { word: "nye", ref: "nb-0349" }, { word: "naboer", ref: "nb-0925" }]
+  - id: "nb-8106"
+    target: "Har du et ledig rom?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2907177 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2907177)" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "et", base: "en" }]
+  - id: "nb-8107"
+    target: "Mitt hus er ditt hus."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2907677 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2907677)" }
+    bases: [{ word: "Mitt", ref: "nb-0053" }, { word: "er", ref: "nb-0177" }, { word: "ditt", ref: "nb-0054" }]
+  - id: "nb-8108"
+    target: "Det er kaker i ovnen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2946090 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2946090)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "kaker", ref: "nb-0676" }, { word: "i", base: "i" }, { word: "ovnen", ref: "nb-0931" }]
+  - id: "nb-8109"
+    target: "Hun sover med to puter."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2948571 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2948571)" }
+    bases: [{ word: "sover", ref: "nb-0208" }, { word: "puter", ref: "nb-0914" }]
+  - id: "nb-8110"
+    target: "Hun prøvde for tredje gang."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2948967 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2948967)" }
+    bases: [{ word: "prøvde", ref: "nb-0233" }]

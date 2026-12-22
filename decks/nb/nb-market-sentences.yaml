@@ -1,0 +1,39 @@
+schema: 1
+id: "nb-market-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8058"
+    target: "Hun går til markedet hver dag."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1943611 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1943611)" }
+    bases: [{ word: "går", ref: "nb-0180" }, { word: "markedet", ref: "nb-0706" }]
+  - id: "nb-8059"
+    target: "Det er et bra tilbud."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2866908 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2866908)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "et", base: "en" }]
+  - id: "nb-8060"
+    target: "Jeg liker ikke den butikken."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5151121 by Yomawaru, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5151121)" }
+    bases: [{ word: "liker", ref: "nb-0198" }, { word: "butikken", ref: "nb-0707" }]
+  - id: "nb-8061"
+    target: "Jeg skal gi deg en god pris."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5826475 by Meggie, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5826475)" }
+    bases: [{ word: "skal", ref: "nb-0190" }, { word: "en", base: "en" }]
+  - id: "nb-8062"
+    target: "Er butikkene åpen på lørdag?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11806983 by vebjsand, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11806983)" }
+    bases: [{ word: "Er", ref: "nb-0177" }, { word: "butikkene", ref: "nb-0707" }]
