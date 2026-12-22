@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-adjectives-2-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8248"
+    target: "Det er virkelig et problem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #342224 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/342224)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "et", base: "en" }]
+  - id: "nb-8249"
+    target: "Dette er et merkelig brev."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #386566 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/386566)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "et", base: "en" }]
+  - id: "nb-8250"
+    target: "Dette er et forferdelig klima."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #501654 by testdog, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/501654)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "et", base: "en" }]
+  - id: "nb-8251"
+    target: "Jeg har fri i dag."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #515243 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/515243)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "i", base: "i" }]
+  - id: "nb-8252"
+    target: "Tom er ikke ferdig enda."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1688912 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1688912)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8253"
+    target: "Skriv så pent som mulig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2480547 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2480547)" }
+    bases: [{ word: "Skriv", ref: "nb-0210" }, { word: "pent", ref: "nb-0354" }]
+  - id: "nb-8254"
+    target: "Jeg hørte en merkelig lyd."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2875572 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2875572)" }
+    bases: [{ word: "hørte", ref: "nb-0183" }, { word: "en", base: "en" }]
+  - id: "nb-8255"
+    target: "Har du gjort det ferdig?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2879653 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2879653)" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "gjort", ref: "nb-0179" }]

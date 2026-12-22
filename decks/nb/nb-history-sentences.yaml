@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-history-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8365"
+    target: "Jeg vil ha et sverd!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1362044 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1362044)" }
+    bases: [{ word: "vil", ref: "nb-0188" }, { word: "et", base: "en" }]
+  - id: "nb-8366"
+    target: "Jeg har noen mektige venner som kan hjelpe deg."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1971279 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1971279)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "mektige", ref: "nb-4036" }, { word: "venner", ref: "nb-0076" }, { word: "kan", ref: "nb-0189" }]
+  - id: "nb-8367"
+    target: "Språk og ord går i arv."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2674834 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2674834)" }
+    bases: [{ word: "går", ref: "nb-0180" }, { word: "i", base: "i" }]
+  - id: "nb-8368"
+    target: "Jeg er arkeolog."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2916845 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2916845)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8369"
+    target: "Gutten ble solgt som slave."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2925530 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2925530)" }
+    bases: [{ word: "Gutten", ref: "nb-0071" }, { word: "ble", ref: "nb-0236" }, { word: "solgt", ref: "nb-0212" }]
+  - id: "nb-8370"
+    target: "Dette er din seier."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5339528 by pergpau, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5339528)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8371"
+    target: "Tom ble truffet av ei pil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6379280 by RudeGuyGames, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6379280)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "ble", ref: "nb-0236" }, { word: "truffet", ref: "nb-0231" }, { word: "ei", base: "en" }]
+  - id: "nb-8372"
+    target: "Gi meg det skjoldet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10943249 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10943249)" }
+    bases: [{ word: "skjoldet", ref: "nb-3992" }]

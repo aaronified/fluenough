@@ -1,0 +1,56 @@
+schema: 1
+id: "nb-festivals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8144"
+    target: "Jeg inviterte dem til festen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #363475 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/363475)" }
+    bases: [{ word: "inviterte", ref: "nb-0549" }, { word: "festen", ref: "nb-2098" }]
+  - id: "nb-8145"
+    target: "Kan du komme på festen?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #613761 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/613761)" }
+    bases: [{ word: "Kan", ref: "nb-0189" }, { word: "festen", ref: "nb-2098" }]
+  - id: "nb-8146"
+    target: "Hvorfor vente til jul?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1724777 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1724777)" }
+  - id: "nb-8147"
+    target: "Konserten har ikke begynt enda."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1974078 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1974078)" }
+    bases: [{ word: "Konserten", ref: "nb-2115" }, { word: "har", ref: "nb-0178" }, { word: "begynt", ref: "nb-0204" }]
+  - id: "nb-8148"
+    target: "Mange folk kom på konserten."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2827392 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2827392)" }
+    bases: [{ word: "kom", ref: "nb-0181" }, { word: "konserten", ref: "nb-2115" }]
+  - id: "nb-8149"
+    target: "Hvor skal du i ferien?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2907623 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2907623)" }
+    bases: [{ word: "skal", ref: "nb-0190" }, { word: "i", base: "i" }, { word: "ferien", ref: "nb-2120" }]
+  - id: "nb-8150"
+    target: "Det er et fint flagg."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6996261 by RudeGuyGames, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6996261)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "et", base: "en" }, { word: "fint", ref: "nb-0356" }]
+  - id: "nb-8151"
+    target: "Jeg er i godt selskap."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10947016 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10947016)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "i", base: "i" }, { word: "godt", ref: "nb-0352" }]

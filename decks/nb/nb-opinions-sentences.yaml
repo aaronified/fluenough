@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-opinions-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8291"
+    target: "Løsningen på problemet var nær."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #815921 by heranje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/815921)" }
+    bases: [{ word: "Løsningen", ref: "nb-3302" }, { word: "problemet", ref: "nb-2342" }, { word: "var", ref: "nb-0177" }]
+  - id: "nb-8292"
+    target: "Har du en annen idé?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2465366 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2465366)" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "en", base: "en" }]
+  - id: "nb-8293"
+    target: "Foretrekker du te eller kaffe?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2607279 by aslakg, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2607279)" }
+    bases: [{ word: "Foretrekker", ref: "nb-3327" }]
+  - id: "nb-8294"
+    target: "Jeg vil ha din mening."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2879679 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2879679)" }
+    bases: [{ word: "vil", ref: "nb-0188" }]
+  - id: "nb-8295"
+    target: "Jeg antar du er sulten."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2881810 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2881810)" }
+    bases: [{ word: "antar", ref: "nb-3337" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8296"
+    target: "Jeg har en god idé."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2950170 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2950170)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "en", base: "en" }]
+  - id: "nb-8297"
+    target: "Mine råd ble ikke fulgt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3014138 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3014138)" }
+    bases: [{ word: "Mine", ref: "nb-0053" }, { word: "ble", ref: "nb-0236" }, { word: "fulgt", ref: "nb-2655" }]
+  - id: "nb-8298"
+    target: "Vanskelige problemer krever fantasifulle løsninger."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4866312 by VegBerg, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4866312)" }
+    bases: [{ word: "Vanskelige", ref: "nb-0392" }, { word: "problemer", ref: "nb-2342" }, { word: "krever", ref: "nb-2197" }, { word: "fantasifulle", ref: "nb-2606" }, { word: "løsninger", ref: "nb-3302" }]

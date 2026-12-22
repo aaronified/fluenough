@@ -1,0 +1,56 @@
+schema: 1
+id: "nb-everyday-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8006"
+    target: "Du får ikke komme inn."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #342399 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/342399)" }
+    bases: [{ word: "får", ref: "nb-0192" }]
+  - id: "nb-8007"
+    target: "Jeg kjenner ingen av dem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #354648 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/354648)" }
+    bases: [{ word: "kjenner", ref: "nb-0185" }]
+  - id: "nb-8008"
+    target: "Jeg glemte å spørre ham."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #354650 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/354650)" }
+    bases: [{ word: "glemte", ref: "nb-0229" }, { word: "å", base: "å" }]
+  - id: "nb-8009"
+    target: "Han er litt over førti."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #363480 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/363480)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8010"
+    target: "Det går bra med meg."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #375448 by maja, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/375448)" }
+    bases: [{ word: "går", ref: "nb-0180" }]
+  - id: "nb-8011"
+    target: "Hvorfor kunne han ikke komme?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #386975 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/386975)" }
+  - id: "nb-8012"
+    target: "Jeg går sammen med henne."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #394811 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/394811)" }
+    bases: [{ word: "går", ref: "nb-0180" }]
+  - id: "nb-8013"
+    target: "Når kommer hun hjem igjen?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #406948 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/406948)" }
+    bases: [{ word: "kommer", ref: "nb-0181" }]

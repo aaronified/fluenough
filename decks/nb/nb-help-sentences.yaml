@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-help-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8176"
+    target: "Da har vi et problem..."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2925994 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2925994)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "et", base: "en" }]
+  - id: "nb-8177"
+    target: "Jeg må advare dem."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2943237 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2943237)" }
+    bases: [{ word: "må", ref: "nb-0191" }]
+  - id: "nb-8178"
+    target: "Problemet her er ikke meg."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2943616 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2943616)" }
+    bases: [{ word: "Problemet", ref: "nb-2342" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8179"
+    target: "Jeg trenger hjelpen din."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3495552 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3495552)" }
+    bases: [{ word: "trenger", ref: "nb-0200" }, { word: "hjelpen", ref: "nb-2340" }]
+  - id: "nb-8180"
+    target: "Jeg har fått så mye støtte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4994930 by Improbably, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4994930)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "fått", ref: "nb-0192" }]
+  - id: "nb-8181"
+    target: "Jeg vil bare støtte deg."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5164651 by sotolf, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5164651)" }
+    bases: [{ word: "vil", ref: "nb-0188" }]
+  - id: "nb-8182"
+    target: "Hun reddet oss alle."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10940826 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10940826)" }
+    bases: [{ word: "reddet", ref: "nb-2346" }]
+  - id: "nb-8183"
+    target: "Hun reddet ham."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10942906 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10942906)" }
+    bases: [{ word: "reddet", ref: "nb-2346" }]

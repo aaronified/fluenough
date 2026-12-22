@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-sports-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8381"
+    target: "Vi nøt å se kampen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #815798 by heranje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/815798)" }
+    bases: [{ word: "nøt", ref: "nb-2473" }, { word: "å", base: "å" }, { word: "kampen", ref: "nb-4090" }]
+  - id: "nb-8382"
+    target: "Kampen er snart over."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1686438 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1686438)" }
+    bases: [{ word: "Kampen", ref: "nb-4090" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8383"
+    target: "Hun pleide å spille basketball."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2948988 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2948988)" }
+    bases: [{ word: "pleide", ref: "nb-2682" }, { word: "å", base: "å" }]
+  - id: "nb-8384"
+    target: "Du har hjelmen min."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3547429 by danieljtah, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3547429)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "hjelmen", ref: "nb-4128" }]
+  - id: "nb-8385"
+    target: "Tom liker å bokse."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5145158 by sotolf, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5145158)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "liker", ref: "nb-0198" }, { word: "å", base: "å" }]
+  - id: "nb-8386"
+    target: "Hvor lærte han karate?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10982030 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10982030)" }
+    bases: [{ word: "lærte", ref: "nb-0226" }]
+  - id: "nb-8387"
+    target: "Hvor lærte dere karate?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10982034 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10982034)" }
+    bases: [{ word: "lærte", ref: "nb-0226" }]
+  - id: "nb-8388"
+    target: "Tom spilte fotball og basketball."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12576223 by elithyia, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12576223)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "spilte", ref: "nb-0502" }]

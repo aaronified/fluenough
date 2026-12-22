@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-abstract-words-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8429"
+    target: "Ulykken skapte kaos i trafikken."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #734444 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/734444)" }
+    bases: [{ word: "Ulykken", ref: "nb-2771" }, { word: "skapte", ref: "nb-4387" }, { word: "i", base: "i" }, { word: "trafikken", ref: "nb-2769" }]
+  - id: "nb-8430"
+    target: "Dine svakheter er også styrker."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2440314 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2440314)" }
+    bases: [{ word: "Dine", ref: "nb-0054" }, { word: "svakheter", ref: "nb-4434" }, { word: "er", ref: "nb-0177" }, { word: "styrker", ref: "nb-4409" }]
+  - id: "nb-8431"
+    target: "Nei, du har ingen sjanse."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2665591 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2665591)" }
+    bases: [{ word: "har", ref: "nb-0178" }]
+  - id: "nb-8432"
+    target: "Livet har lært meg mye."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2681817 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2681817)" }
+    bases: [{ word: "Livet", ref: "nb-4466" }, { word: "har", ref: "nb-0178" }, { word: "lært", ref: "nb-0226" }]
+  - id: "nb-8433"
+    target: "Jeg tror ikke på skjebnen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2739872 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2739872)" }
+    bases: [{ word: "tror", ref: "nb-0186" }, { word: "skjebnen", ref: "nb-4441" }]
+  - id: "nb-8434"
+    target: "Det var ikke min hensikt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2866668 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2866668)" }
+    bases: [{ word: "var", ref: "nb-0177" }]
+  - id: "nb-8435"
+    target: "Alle fortjener en ny sjanse."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2881988 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2881988)" }
+    bases: [{ word: "fortjener", ref: "nb-4365" }, { word: "en", base: "en" }]
+  - id: "nb-8436"
+    target: "Mitt liv er i fare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2895874 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2895874)" }
+    bases: [{ word: "Mitt", ref: "nb-0053" }, { word: "er", ref: "nb-0177" }, { word: "i", base: "i" }]
