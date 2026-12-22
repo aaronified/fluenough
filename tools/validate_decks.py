@@ -1345,6 +1345,13 @@ MEANING_ALL_REQUIRED = frozenset({
     "zh-0282",   # "I am a student. Are you a teacher?": the target says both
     "zh-0331",   # "We are eating a meal. Are you going home?": both
     "zh-0333",   # "The child finishes school. Shall we wait?": both
+    "fil-11086",   # Tatoeba pair: both sentences belong to the translation
+    "fil-11205",   # Tatoeba pair: both sentences belong to the translation
+    "fil-11207",   # Tatoeba pair: both sentences belong to the translation
+    "fil-11261",   # Tatoeba pair: both sentences belong to the translation
+    "fil-11262",   # Tatoeba pair: both sentences belong to the translation
+    "fil-12000",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
+    "fil-12007",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
     "vi-12001",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
     "vi-12003",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
     "vi-12004",   # culture quotation: Wiktionary's translation of the whole passage, every sentence belongs
