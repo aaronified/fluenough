@@ -12,7 +12,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #3894239 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3894239)" }
-    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "måste", ref: "sv-0170" }, { word: "varna", ref: "sv-1298" }, { word: "Tom", ref: "sv-0356" }]
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "måste", ref: "sv-0170" }, { word: "varna", ref: "sv-1298" }, { word: "Tom", base: "Tom" }]
   - id: "sv-10075"
     target: "Det är inte akut."
     pos: "phrase"
@@ -24,7 +24,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5799642 by suedenjin, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5799642)" }
-    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "vill", ref: "sv-0168" }, { word: "bli", ref: "sv-0186" }, { word: "brandman", ref: "sv-1297" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "vill", ref: "sv-0168" }, { word: "bli", ref: "sv-0186" }, { word: "brandman", ref: "sv-1297" }]
   - id: "sv-10077"
     target: "Ropa på mig."
     pos: "phrase"
@@ -36,4 +36,4 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4441783 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4441783)" }
-    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "räddade", ref: "sv-1296" }, { word: "mig", ref: "sv-0050" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "räddade", ref: "sv-1296" }, { word: "mig", ref: "sv-0050" }]
