@@ -1,0 +1,588 @@
+schema: 1
+id: "pa-multiword-compounds"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", scripts: ["gurmukhi", "shahmukhi"], tts: "pa-IN", icon: "ਪੰ" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Punjabi entries (CC BY-SA), kaikki.org dump of 2026-12-22"
+genre: "multiword"
+pattern_family: "phrasal"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "pa-22153"
+    target: "ਸੋਸ਼ਲ ਮੀਡੀਆ"
+    reading: "sośal mīḍīā"
+    ipa: "soːʃəl miːɖiːaː"
+    phonetic: "[soːʃəl miːɖiːäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22154"
+    target: "ਲਾਲ ਲੂੰਬੜੀ"
+    target_scripts:
+      shahmukhi: "لال لومبڑی"
+    reading: "lāl lūmbṛī"
+    ipa: "laːl luːmbɽiː"
+    phonetic: "[läːl luːmbɽiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਲਾਲ", ref: "pa-5521" }, { word: "ਲੂੰਬੜੀ", ref: "pa-5619" }]
+  - id: "pa-22155"
+    target: "ਆਈਸ ਕਰੀਮ"
+    target_scripts:
+      shahmukhi: "آئیس کریم"
+    reading: "āīs karīm"
+    ipa: "aːiːs kəɾiːm"
+    phonetic: "[äːiːs kəɾiːm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22156"
+    target: "ਰੁਮਾਲੀ ਰੋਟੀ"
+    reading: "rumālī roṭī"
+    ipa: "ɾʊmaːliː ɾoːʈiː"
+    phonetic: "[ɾʊmäːliː ɾoːʈiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਰੋਟੀ", ref: "pa-4100" }]
+  - id: "pa-22157"
+    target: "ਪਨੀਰ ਪਾਣੀ"
+    reading: "panīr pāṇī"
+    ipa: "pəniːɾ paːɳiː"
+    phonetic: "[pəniːɾ päːɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪਨੀਰ", ref: "pa-4106" }, { word: "ਪਾਣੀ", ref: "pa-0005" }]
+  - id: "pa-22158"
+    target: "ਕਾਲ਼ੀ ਮਿਰਚ"
+    reading: "kāḷī mirac"
+    ipa: "kaːɭiː mɪɾətʃ"
+    phonetic: "[käːɭiː mɪɾətʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮਿਰਚ", ref: "pa-4110" }]
+  - id: "pa-22159"
+    target: "ਫੁੱਲ ਗੋਭੀ"
+    reading: "phull gobhī"
+    ipa: "pʰʊlː ɡoː˥biː"
+    phonetic: "[pʰʊlː ɡoː˥biː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਫੁੱਲ", ref: "pa-10593" }, { word: "ਗੋਭੀ", ref: "pa-4123" }]
+  - id: "pa-22160"
+    target: "ਇਲਾਚੀ ਛੋਟੀ"
+    reading: "ilācī choṭī"
+    ipa: "ɪlaːtʃiː tʃʰoːʈiː"
+    phonetic: "[ɪläːtʃiː tʃʰoːʈiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਇਲਾਚੀ", base: "ਇਲਾਚੀ", reading: "ilācī" }]
+  - id: "pa-22161"
+    target: "ਇਲਾਚੀ ਵੱਡੀ"
+    reading: "ilācī vaḍḍī"
+    ipa: "ɪlaːtʃiː ʋəɖːiː"
+    phonetic: "[ɪläːtʃiː ʋəɖːiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਇਲਾਚੀ", base: "ਇਲਾਚੀ", reading: "ilācī" }]
+  - id: "pa-22162"
+    target: "ਮੁਰਗੇ ਦਾ ਮੀਟ"
+    reading: "murge dā mīṭ"
+    ipa: "mʊɾɡeː d̪aː miːʈ"
+    phonetic: "[mʊɾɡeː d̪äː miːʈ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਦਾ", ref: "pa-3006" }]
+  - id: "pa-22163"
+    target: "ਚਕਲਾ ਵੇਲਣਾ"
+    reading: "caklā velṇā"
+    ipa: "tʃəklaː ʋeːlɳaː"
+    phonetic: "[tʃəkläː ʋeːlɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਚਕਲਾ", ref: "pa-10382" }]
+  - id: "pa-22164"
+    target: "ਡੰਡਾ ਕੂੰਡਾ"
+    target_scripts:
+      shahmukhi: "ڈنڈا کونڈا"
+    reading: "ḍaṇḍā kūṇḍā"
+    ipa: "ɖəɳɖaː kuːɳɖaː"
+    phonetic: "[ɖəɳɖäː kuːɳɖäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਡੰਡਾ", base: "ਡੰਡਾ", reading: "ḍaṇḍā" }, { word: "ਕੂੰਡਾ", base: "ਕੂੰਡਾ", reading: "kūṇḍā" }]
+  - id: "pa-22165"
+    target: "ਮੋਬਾਈਲ ਫ਼ੋਨ"
+    target_scripts:
+      shahmukhi: "موبائل فون"
+    reading: "mobāīl fon"
+    ipa: "moːbaːiːl foːn"
+    phonetic: "[moːbäːiːl foːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22166"
+    target: "ਸਿਮ ਕਾਰਡ"
+    reading: "sim kāraḍ"
+    ipa: "sɪm kaːɾəɖ"
+    phonetic: "[sɪm käːɾəɖ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਕਾਰਡ", ref: "pa-10509" }]
+  - id: "pa-22167"
+    target: "ਸਿਲਾਈ ਮਸ਼ੀਨ"
+    target_scripts:
+      shahmukhi: "سلائی مشین"
+    reading: "silāī maśīn"
+    ipa: "sɪlaːiː məʃiːn"
+    phonetic: "[sɪläːiː məʃiːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮਸ਼ੀਨ", ref: "pa-11016" }]
+  - id: "pa-22168"
+    target: "ਜਵਾਰ ਭਾਟਾ"
+    reading: "javār bhāṭā"
+    ipa: "dʒəʋaːɾ paː˥˩ʈaː"
+    phonetic: "[dʒəʋäːɾ päː˥˩ʈäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜਵਾਰ", base: "ਜਵਾਰ", reading: "javār" }]
+  - id: "pa-22169"
+    target: "ਜਲ ਸੈਨਾ"
+    reading: "jal sainā"
+    ipa: "dʒəl sɛːnaː"
+    phonetic: "[dʒəl sɛːnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜਲ", ref: "pa-0184" }, { word: "ਸੈਨਾ", base: "ਸੈਨਾ", reading: "sainā" }]
+  - id: "pa-22170"
+    target: "ਗ੍ਰਹਿ ਪੰਧ"
+    reading: "grahi pandh"
+    ipa: "ɡɾɛː˥ pə˥nd̪"
+    phonetic: "[ɡɾɛː˥ pə˥n̪d̪]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਗ੍ਰਹਿ", base: "ਗ੍ਰਹਿ", reading: "grahi" }, { word: "ਪੰਧ", ref: "pa-10940" }]
+  - id: "pa-22171"
+    target: "ਰੰਗ ਮੰਚ"
+    reading: "raṅg mañc"
+    ipa: "ɾəŋɡ məɲtʃ"
+    phonetic: "[ɾəŋɡ məɲtʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਰੰਗ", ref: "pa-5520" }]
+  - id: "pa-22172"
+    target: "ਜੰਗੀ ਕਲਾ"
+    reading: "jaṅgī kalā"
+    ipa: "dʒəŋɡiː kəlaː"
+    phonetic: "[dʒəŋɡiː kəläː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜੰਗੀ", base: "ਜੰਗੀ", reading: "jaṅgī" }, { word: "ਕਲਾ", ref: "pa-10310" }]
+  - id: "pa-22173"
+    target: "ਜੰਗ ਦਾ ਮੈਦਾਨ"
+    reading: "jaṅg dā maidān"
+    ipa: "dʒəŋɡ d̪aː mɛːd̪aːn"
+    phonetic: "[dʒəŋɡ d̪äː mɛːd̪äːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜੰਗ", base: "ਜੰਗ", reading: "jaṅg" }, { word: "ਦਾ", ref: "pa-3006" }, { word: "ਮੈਦਾਨ", ref: "pa-5227" }]
+  - id: "pa-22174"
+    target: "ਤੀਰ ਅੰਦਾਜ਼"
+    target_scripts:
+      shahmukhi: "تیرانداز"
+    reading: "tīr andāz"
+    ipa: "t̪iːɾ ənd̪aːz"
+    phonetic: "[t̪iːɾ ən̪d̪äːz]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਤੀਰ", base: "ਤੀਰ", reading: "tīr" }, { word: "ਅੰਦਾਜ਼", base: "ਅੰਦਾਜ਼", reading: "andāz" }]
+  - id: "pa-22175"
+    target: "ਚੱਕੀ ਰਾਹਾ"
+    target_scripts:
+      shahmukhi: "چکی راہا"
+    reading: "cakkī rāhā"
+    ipa: "tʃəkːiː ɾaːɦaː"
+    phonetic: "[tʃəkːiː ɾäːɦäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22177"
+    target: "ਨੀਲ ਗਾਂ"
+    reading: "nīl gāṁ"
+    ipa: "niːl ɡãː"
+    phonetic: "[niːl ɡä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਗਾਂ", ref: "pa-5602" }]
+  - id: "pa-22178"
+    target: "ਦਰਿਆਈ ਘੋੜਾ"
+    target_scripts:
+      shahmukhi: "دریائی گھوڑا"
+    reading: "dariāī ghoṛā"
+    ipa: "d̪əɾɪaːiː koː˥˩ɽaː"
+    phonetic: "[d̪əɾɪäːiː koː˥˩ɽäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਦਰਿਆਈ", ref: "pa-10679" }, { word: "ਘੋੜਾ", ref: "pa-0045" }]
+  - id: "pa-22179"
+    target: "ਬੀਰ ਵਹੁਟੀ"
+    target_scripts:
+      shahmukhi: "بیر بہوٹی"
+    reading: "bīr vahuṭī"
+    ipa: "biːɾ ʋɔː˥ʈiː"
+    phonetic: "[biːɾ ʋɔː˥ʈiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਵਹੁਟੀ", ref: "pa-0113" }]
+  - id: "pa-22180"
+    target: "ਮੱਖੀ ਪਾਲਣ"
+    reading: "makkhī pālaṇ"
+    ipa: "məkʰːiː paːləɳ"
+    phonetic: "[məkʰːiː päːləɳ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮੱਖੀ", ref: "pa-5625" }, { word: "ਪਾਲਣ", base: "ਪਾਲਣ", reading: "pālaṇ" }]
+  - id: "pa-22181"
+    target: "ਬਣਾਉ ਸ਼ਿੰਗਾਰ"
+    reading: "baṇāu śiṅgār"
+    ipa: "bəɳaːʊ ʃɪŋɡaːɾ"
+    phonetic: "[bəɳäːʊ ʃɪŋɡäːɾ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸ਼ਿੰਗਾਰ", base: "ਸ਼ਿੰਗਾਰ", reading: "śiṅgār" }]
+  - id: "pa-22182"
+    target: "ਮੁੱਖ ਕਾਰਨ"
+    reading: "mukkh kāran"
+    ipa: "mʊkʰː kaːɾən"
+    phonetic: "[mʊkʰː käːɾən]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮੁੱਖ", ref: "pa-10648" }, { word: "ਕਾਰਨ", ref: "pa-11414" }]
+  - id: "pa-22183"
+    target: "ਗ੍ਰਹਿ ਸਕੱਤਰ"
+    reading: "grahi sakattar"
+    ipa: "ɡɾɛː˥ səkət̪ːəɾ"
+    phonetic: "[ɡɾɛː˥ səkət̪ːəɾ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਗ੍ਰਹਿ", base: "ਗ੍ਰਹਿ", reading: "grahi" }, { word: "ਸਕੱਤਰ", base: "ਸਕੱਤਰ", reading: "sakattar" }]
+  - id: "pa-22184"
+    target: "ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼"
+    reading: "keṁdar śāsit pradeś"
+    ipa: "keːnd̪əɾ ʃaːsɪt̪ pɾəd̪eːʃ"
+    phonetic: "[keːn̪d̪əɾ ʃäːsɪt̪ pɾəd̪eːʃ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਕੇਂਦਰ", ref: "pa-1172" }, { word: "ਪ੍ਰਦੇਸ਼", ref: "pa-10718" }]
+  - id: "pa-22185"
+    target: "ਪ੍ਰਸ਼ਨ ਚਿੰਨ੍ਹ"
+    reading: "praśan cinnh"
+    ipa: "pɾəʃən tʃɪ˥nː"
+    phonetic: "[pɾəʃən tʃɪ˥nː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪ੍ਰਸ਼ਨ", base: "ਪ੍ਰਸ਼ਨ", reading: "praśan" }, { word: "ਚਿੰਨ੍ਹ", base: "ਚਿੰਨ੍ਹ", reading: "cinnh" }]
+  - id: "pa-22186"
+    target: "ਪਗ ਟਿੱਪਣੀ"
+    target_scripts:
+      shahmukhi: "پگ ٹپݨی"
+    reading: "pag ṭippaṇī"
+    ipa: "pəɡ ʈɪpːəɳiː"
+    phonetic: "[pəɡ ʈɪpːəɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪਗ", base: "ਪਗ", reading: "pag" }]
+  - id: "pa-22187"
+    target: "ਪਗ ਚਿੰਨ੍ਹ"
+    target_scripts:
+      shahmukhi: "پگ چنھ"
+    reading: "pag cinnh"
+    ipa: "pəɡ tʃɪ˥nː"
+    phonetic: "[pəɡ tʃɪ˥nː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪਗ", base: "ਪਗ", reading: "pag" }, { word: "ਚਿੰਨ੍ਹ", base: "ਚਿੰਨ੍ਹ", reading: "cinnh" }]
+  - id: "pa-22188"
+    target: "ਅਖਬਾਰ ਨਵੀਸ"
+    target_scripts:
+      shahmukhi: "اخبار نویس"
+    reading: "akhbār navīs"
+    ipa: "əkʰbaːɾ nəʋiːs"
+    phonetic: "[əkʰbäːɾ nəʋiːs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਅਖਬਾਰ", ref: "pa-10861" }]
+  - id: "pa-22189"
+    target: "ਕਾਲਮ ਨਵੀਸ"
+    reading: "kālam navīs"
+    ipa: "kaːləm nəʋiːs"
+    phonetic: "[käːləm nəʋiːs]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਕਾਲਮ", ref: "pa-10863" }]
+  - id: "pa-22190"
+    target: "ਭੌਤਿਕ ਵਿਗਿਆਨ"
+    reading: "bhautik vigiān"
+    ipa: "pɔː˥˩t̪ɪk ʋɪɡɪaːn"
+    phonetic: "[pɔː˥˩t̪ɪk ʋɪɡɪäːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਵਿਗਿਆਨ", base: "ਵਿਗਿਆਨ", reading: "vigiān" }]
+  - id: "pa-22191"
+    target: "ਮਨੋ ਵਿਗਿਆਨ"
+    reading: "mano vigiān"
+    ipa: "mənoː ʋɪɡɪaːn"
+    phonetic: "[mənoː ʋɪɡɪäːn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਵਿਗਿਆਨ", base: "ਵਿਗਿਆਨ", reading: "vigiān" }]
+  - id: "pa-22192"
+    target: "ਸੂਰਜ ਮੰਡਲ"
+    reading: "sūraj maṇḍal"
+    ipa: "suːɾədʒ məɳɖəl"
+    phonetic: "[suːɾədʒ məɳɖəl]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸੂਰਜ", ref: "pa-11078" }, { word: "ਮੰਡਲ", base: "ਮੰਡਲ", reading: "maṇḍal" }]
+  - id: "pa-22193"
+    target: "ਪੂਛਲ ਤਾਰਾ"
+    reading: "pūchal tārā"
+    ipa: "puːtʃʰəl t̪aːɾaː"
+    phonetic: "[puːtʃʰəl t̪äːɾäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਤਾਰਾ", base: "ਤਾਰਾ", reading: "tārā" }]
+  - id: "pa-22194"
+    target: "ਪਣ ਬਿਜਲੀ"
+    target_scripts:
+      shahmukhi: "پن بجلی"
+    reading: "paṇ bijlī"
+    ipa: "pəɳ bɪdʒliː"
+    phonetic: "[pəɳ bɪdʒliː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਬਿਜਲੀ", ref: "pa-5324" }]
+  - id: "pa-22195"
+    target: "ਭੂ-ਮੱਧ ਰੇਖਾ"
+    reading: "bhū-maddh rekhā"
+    ipa: "puː˥˩mə˥d̪ː ɾeːkʰaː"
+    phonetic: "[puː˥˩mə˥d̪ː ɾeːkʰäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਰੇਖਾ", base: "ਰੇਖਾ", reading: "rekhā" }]
+  - id: "pa-22196"
+    target: "ਬੁੱਧ ਧਰਮ"
+    reading: "buddh dharam"
+    ipa: "bʊ˥d̪ː t̪ə˥˩ɾəm"
+    phonetic: "[bʊ˥d̪ː t̪ə˥˩ɾəm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਬੁੱਧ", base: "ਬੁੱਧ", reading: "buddh" }, { word: "ਧਰਮ", base: "ਧਰਮ", reading: "dharam" }]
+  - id: "pa-22197"
+    target: "ਪਾਰਸੀ ਧਰਮ"
+    reading: "pārsī dharam"
+    ipa: "paːɾsiː t̪ə˥˩ɾəm"
+    phonetic: "[päːɾsiː t̪ə˥˩ɾəm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪਾਰਸੀ", base: "ਪਾਰਸੀ", reading: "pārsī" }, { word: "ਧਰਮ", base: "ਧਰਮ", reading: "dharam" }]
+  - id: "pa-22198"
+    target: "ਇਸਾਈ ਧਰਮ"
+    reading: "isāī dharam"
+    ipa: "ɪsaːiː t̪ə˥˩ɾəm"
+    phonetic: "[ɪsäːiː t̪ə˥˩ɾəm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਇਸਾਈ", base: "ਇਸਾਈ", reading: "isāī" }, { word: "ਧਰਮ", base: "ਧਰਮ", reading: "dharam" }]
+  - id: "pa-22199"
+    target: "ਯਹੂਦੀ ਧਰਮ"
+    target_scripts:
+      shahmukhi: "یہودی دھرم"
+    reading: "yahūdī dharam"
+    ipa: "jəɦuːd̪iː t̪ə˥˩ɾəm"
+    phonetic: "[jəɦuːd̪iː t̪ə˥˩ɾəm]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਯਹੂਦੀ", base: "ਯਹੂਦੀ", reading: "yahūdī" }, { word: "ਧਰਮ", base: "ਧਰਮ", reading: "dharam" }]

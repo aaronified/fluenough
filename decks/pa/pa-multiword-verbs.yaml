@@ -1,0 +1,879 @@
+schema: 1
+id: "pa-multiword-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", scripts: ["gurmukhi", "shahmukhi"], tts: "pa-IN", icon: "ਪੰ" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Punjabi entries (CC BY-SA), kaikki.org dump of 2026-12-22"
+genre: "multiword"
+pattern_family: "phrasal"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "pa-22000"
+    target: "ਉੱਚਾ ਕਰਨਾ"
+    reading: "uccā karnā"
+    ipa: "ʊtʃːaː kəɾnaː"
+    phonetic: "[ʊtʃːäː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਉੱਚਾ", ref: "pa-1106" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22001"
+    target: "ਖਿਆਲੀ ਪੁਲਾਉ ਪਕਾਉਣਾ"
+    reading: "khiālī pulāu pakāuṇā"
+    ipa: "kʰɪaːliː pʊlaːʊ pəkaːʊɳaː"
+    phonetic: "[kʰɪäːliː pʊläːʊ pəkäːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਖਿਆਲੀ", ref: "pa-10671" }, { word: "ਪੁਲਾਉ", base: "ਪੁਲਾਉ", reading: "pulāu" }, { word: "ਪਕਾਉਣਾ", ref: "pa-1175" }]
+  - id: "pa-22002"
+    target: "ਰਾਈ ਦਾ ਪਹਾੜ ਬਣਾਉਣਾ"
+    reading: "rāī dā pahāṛ baṇāuṇā"
+    ipa: "ɾaːiː d̪aː pəaː˥˩ɽ bəɳaːʊɳaː"
+    phonetic: "[ɾäːiː d̪äː pəäː˥˩ɽ bəɳäːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਰਾਈ", base: "ਰਾਈ", reading: "rāī" }, { word: "ਦਾ", ref: "pa-3006" }, { word: "ਪਹਾੜ", ref: "pa-5221" }, { word: "ਬਣਾਉਣਾ", ref: "pa-1188" }]
+  - id: "pa-22003"
+    target: "ਜੀਅ ਕਰਨਾ"
+    reading: "jīa karnā"
+    ipa: "dʒiːə kəɾnaː"
+    phonetic: "[dʒiːə kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22004"
+    target: "ਜੀਅ ਲੱਗਣਾ"
+    reading: "jīa laggaṇā"
+    ipa: "dʒiːə ləɡːəɳaː"
+    phonetic: "[dʒiːə ləɡːəɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਲੱਗਣਾ", ref: "pa-10494" }]
+  - id: "pa-22005"
+    target: "ਜੀਅ ਰੱਖਣਾ"
+    reading: "jīa rakkhaṇā"
+    ipa: "dʒiːə ɾəkʰːəɳaː"
+    phonetic: "[dʒiːə ɾəkʰːəɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਰੱਖਣਾ", ref: "pa-1039" }]
+  - id: "pa-22006"
+    target: "ਬੂਟਾ ਲੱਗਣਾ"
+    reading: "būṭā laggaṇā"
+    ipa: "buːʈaː ləɡːəɳaː"
+    phonetic: "[buːʈäː ləɡːəɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਬੂਟਾ", ref: "pa-10562" }, { word: "ਲੱਗਣਾ", ref: "pa-10494" }]
+  - id: "pa-22007"
+    target: "ਉਂਗਲੀ ਕਰਨੀ"
+    reading: "uṁglī karnī"
+    ipa: "ʊŋɡliː kəɾniː"
+    phonetic: "[ʊŋɡliː kəɾniː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22009"
+    target: "ਉਂਗਲੀ ਧਰਨੀ"
+    reading: "uṁglī dharnī"
+    ipa: "ʊŋɡliː t̪ə˥˩ɾniː"
+    phonetic: "[ʊŋɡliː t̪ə˥˩ɾniː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22010"
+    target: "ਉਂਗਲੀ ਨਾ ਚੁੱਕਣਾ"
+    reading: "uṁglī nā cukkaṇā"
+    ipa: "ʊŋɡliː naː tʃʊkːəɳaː"
+    phonetic: "[ʊŋɡliː näː tʃʊkːəɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਨਾ", base: "ਨਾ", reading: "nā" }, { word: "ਚੁੱਕਣਾ", ref: "pa-1183" }]
+  - id: "pa-22012"
+    target: "ਉਂਗਲੀ ਮੂੰਹ ਵਿਚ ਪਾਉਣੀ"
+    reading: "uṁglī mūṁh vic pāuṇī"
+    ipa: "ʊŋɡliː mũː˥ ʋɪtʃ paːʊɳiː"
+    phonetic: "[ʊŋɡliː mũː˥ ʋɪtʃ päːʊɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮੂੰਹ", ref: "pa-0056" }]
+  - id: "pa-22013"
+    target: "ਉਂਗਲੀ ਲੈਣੀ"
+    reading: "uṁglī laiṇī"
+    ipa: "ʊŋɡliː lɛːɳiː"
+    phonetic: "[ʊŋɡliː lɛːɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22014"
+    target: "ਥੜ੍ਹੇ ਬਹਿਣਾ"
+    reading: "thaṛhe bahiṇā"
+    ipa: "t̪ʰə˥ɽeː bɛː˥ɳaː"
+    phonetic: "[t̪ʰə˥ɽeː bɛː˥ɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਬਹਿਣਾ", ref: "pa-10454" }]
+  - id: "pa-22015"
+    target: "ਦੰਦੀ ਵੱਢਣੀ"
+    reading: "dandī vaḍḍhaṇī"
+    ipa: "d̪ənd̪iː ʋə˥ɖːəɳiː"
+    phonetic: "[d̪ən̪d̪iː ʋə˥ɖːəɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22016"
+    target: "ਦੰਦ ਕੱਢਣੇ"
+    reading: "dand kaḍḍhaṇe"
+    ipa: "d̪ənd̪ kə˥ɖːəɳeː"
+    phonetic: "[d̪ən̪d̪ kə˥ɖːəɳeː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਦੰਦ", ref: "pa-5107" }]
+  - id: "pa-22017"
+    target: "ਦੰਦ ਝੜਣੇ"
+    reading: "dand jhaṛṇe"
+    ipa: "d̪ənd̪ tʃə˥˩ɽɳeː"
+    phonetic: "[d̪ən̪d̪ tʃə˥˩ɽɳeː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਦੰਦ", ref: "pa-5107" }]
+  - id: "pa-22018"
+    target: "ਦੰਦ ਖੱਟੇ ਹੋਣਾ"
+    reading: "dand khaṭṭe hoṇā"
+    ipa: "d̪ənd̪ kʰəʈːeː ɦoːɳaː"
+    phonetic: "[d̪ən̪d̪ kʰəʈːeː ɦoːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਦੰਦ", ref: "pa-5107" }, { word: "ਹੋਣਾ", ref: "pa-1016" }]
+  - id: "pa-22019"
+    target: "ਦੰਦ ਖੱਟੇ ਕਰਨਾ"
+    reading: "dand khaṭṭe karnā"
+    ipa: "d̪ənd̪ kʰəʈːeː kəɾnaː"
+    phonetic: "[d̪ən̪d̪ kʰəʈːeː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਦੰਦ", ref: "pa-5107" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22020"
+    target: "ਦੰਦ ਪੀਹਣੇ"
+    reading: "dand pīhṇe"
+    ipa: "d̪ənd̪ piː˥ɳeː"
+    phonetic: "[d̪ən̪d̪ piː˥ɳeː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਦੰਦ", ref: "pa-5107" }]
+  - id: "pa-22021"
+    target: "ਦੰਦ ਵੱਜਣੇ"
+    reading: "dand vajjaṇe"
+    ipa: "d̪ənd̪ ʋədʒːəɳeː"
+    phonetic: "[d̪ən̪d̪ ʋədʒːəɳeː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਦੰਦ", ref: "pa-5107" }]
+  - id: "pa-22022"
+    target: "ਮੀਂਹ ਪੈਣਾ"
+    reading: "mīṁh paiṇā"
+    ipa: "mĩː˥ pɛːɳaː"
+    phonetic: "[mĩː˥ pɛːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮੀਂਹ", ref: "pa-10034" }, { word: "ਪੈਣਾ", ref: "pa-10459" }]
+  - id: "pa-22023"
+    target: "ਨੀਰ ਵਹਾਉਣਾ"
+    reading: "nīr vahāuṇā"
+    ipa: "niːɾ ʋəaː˥˩ʊɳaː"
+    phonetic: "[niːɾ ʋəäː˥˩ʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਨੀਰ", base: "ਨੀਰ", reading: "nīr" }]
+  - id: "pa-22024"
+    target: "ਝੁਰਮਟ ਪਾਉਣਾ"
+    reading: "jhurmaṭ pāuṇā"
+    ipa: "tʃʊ˥˩ɾməʈ paːʊɳaː"
+    phonetic: "[tʃʊ˥˩ɾməʈ päːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਝੁਰਮਟ", base: "ਝੁਰਮਟ", reading: "jhurmaṭ" }, { word: "ਪਾਉਣਾ", ref: "pa-10447" }]
+  - id: "pa-22025"
+    target: "ਸਹੁੰ ਖਾਣੀ"
+    reading: "sahuṁ khāṇī"
+    ipa: "sɔ̃ː˥ kʰaːɳiː"
+    phonetic: "[sɔ̃ː˥ kʰäːɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸਹੁੰ", base: "ਸਹੁੰ", reading: "sahuṁ" }]
+  - id: "pa-22027"
+    target: "ਸਹੁੰ ਦੇਣੀ"
+    reading: "sahuṁ deṇī"
+    ipa: "sɔ̃ː˥ d̪eːɳiː"
+    phonetic: "[sɔ̃ː˥ d̪eːɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸਹੁੰ", base: "ਸਹੁੰ", reading: "sahuṁ" }]
+  - id: "pa-22028"
+    target: "ਸਹੁੰ ਪਾਉਣੀ"
+    reading: "sahuṁ pāuṇī"
+    ipa: "sɔ̃ː˥ paːʊɳiː"
+    phonetic: "[sɔ̃ː˥ päːʊɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸਹੁੰ", base: "ਸਹੁੰ", reading: "sahuṁ" }]
+  - id: "pa-22029"
+    target: "ਗੰਦਾ ਕਰਨਾ"
+    reading: "gandā karnā"
+    ipa: "ɡənd̪aː kəɾnaː"
+    phonetic: "[ɡən̪d̪äː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਗੰਦਾ", ref: "pa-1120" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22030"
+    target: "ਕੱਪੜੇ ਪਾਉਣਾ"
+    reading: "kappaṛe pāuṇā"
+    ipa: "kəpːəɽeː paːʊɳaː"
+    phonetic: "[kəpːəɽeː päːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪਾਉਣਾ", ref: "pa-10447" }]
+  - id: "pa-22031"
+    target: "ਹੱਥ ਮਲ਼ਨਾ"
+    reading: "hatth maḷnā"
+    ipa: "ɦət̪ʰː məɭnaː"
+    phonetic: "[ɦət̪ʰː məɭnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਹੱਥ", ref: "pa-0061" }, { word: "ਮਲ਼ਨਾ", ref: "pa-10486" }]
+  - id: "pa-22033"
+    target: "ਤਾਜ਼ਾ ਕਰਨਾ"
+    reading: "tāzā karnā"
+    ipa: "t̪aːzaː kəɾnaː"
+    phonetic: "[t̪äːzäː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਤਾਜ਼ਾ", ref: "pa-1133" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22034"
+    target: "ਭੁਲਾਵਾ ਪਾਉਣਾ"
+    reading: "bhulāvā pāuṇā"
+    ipa: "pʊ˥˩laːʋaː paːʊɳaː"
+    phonetic: "[pʊ˥˩läːʋäː päːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਭੁਲਾਵਾ", base: "ਭੁਲਾਵਾ", reading: "bhulāvā" }, { word: "ਪਾਉਣਾ", ref: "pa-10447" }]
+  - id: "pa-22035"
+    target: "ਭੁਲਾਵਾ ਪੈਣਾ"
+    reading: "bhulāvā paiṇā"
+    ipa: "pʊ˥˩laːʋaː pɛːɳaː"
+    phonetic: "[pʊ˥˩läːʋäː pɛːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਭੁਲਾਵਾ", base: "ਭੁਲਾਵਾ", reading: "bhulāvā" }, { word: "ਪੈਣਾ", ref: "pa-10459" }]
+  - id: "pa-22036"
+    target: "ਪੈਦਾ ਹੋਣਾ"
+    reading: "paidā hoṇā"
+    ipa: "pɛːd̪aː ɦoːɳaː"
+    phonetic: "[pɛːd̪äː ɦoːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪੈਦਾ", base: "ਪੈਦਾ", reading: "paidā" }, { word: "ਹੋਣਾ", ref: "pa-1016" }]
+  - id: "pa-22037"
+    target: "ਪੈਦਾ ਕਰਨਾ"
+    reading: "paidā karnā"
+    ipa: "pɛːd̪aː kəɾnaː"
+    phonetic: "[pɛːd̪äː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪੈਦਾ", base: "ਪੈਦਾ", reading: "paidā" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22038"
+    target: "ਚੂਰ ਚੂਰ ਕਰਨਾ"
+    reading: "cūr cūr karnā"
+    ipa: "tʃuːɾ tʃuːɾ kəɾnaː"
+    phonetic: "[tʃuːɾ tʃuːɾ kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਚੂਰ", base: "ਚੂਰ", reading: "cūr" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22039"
+    target: "ਖਿਆਲ ਕਰਨਾ"
+    reading: "khiāl karnā"
+    ipa: "kʰɪaːl kəɾnaː"
+    phonetic: "[kʰɪäːl kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਖਿਆਲ", base: "ਖਿਆਲ", reading: "khiāl" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22040"
+    target: "ਹਵਾਲਾ ਦੇਣਾ"
+    reading: "havālā deṇā"
+    ipa: "ɦəʋaːlaː d̪eːɳaː"
+    phonetic: "[ɦəʋäːläː d̪eːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਹਵਾਲਾ", base: "ਹਵਾਲਾ", reading: "havālā" }, { word: "ਦੇਣਾ", ref: "pa-1021" }]
+  - id: "pa-22041"
+    target: "ਮਾਰ ਸੁੱਟਣਾ"
+    reading: "mār suṭṭaṇā"
+    ipa: "maːɾ sʊʈːəɳaː"
+    phonetic: "[mäːɾ sʊʈːəɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮਾਰ", base: "ਮਾਰ", reading: "mār" }, { word: "ਸੁੱਟਣਾ", ref: "pa-1181" }]
+  - id: "pa-22042"
+    target: "ਤਰਜਮਾ ਕਰਨਾ"
+    reading: "tarjmā karnā"
+    ipa: "t̪əɾdʒmaː kəɾnaː"
+    phonetic: "[t̪əɾdʒmäː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਤਰਜਮਾ", base: "ਤਰਜਮਾ", reading: "tarjmā" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22043"
+    target: "ਕਰਾਰ ਆਉਣਾ"
+    reading: "karār āuṇā"
+    ipa: "kəɾaːɾ aːʊɳaː"
+    phonetic: "[kəɾäːɾ äːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਕਰਾਰ", base: "ਕਰਾਰ", reading: "karār" }, { word: "ਆਉਣਾ", ref: "pa-1018" }]
+  - id: "pa-22044"
+    target: "ਜੋਤਸ਼ ਲਾਉਣਾ"
+    reading: "jotaś lāuṇā"
+    ipa: "dʒoːt̪əʃ laːʊɳaː"
+    phonetic: "[dʒoːt̪əʃ läːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜੋਤਸ਼", base: "ਜੋਤਸ਼", reading: "jotaś" }, { word: "ਲਾਉਣਾ", ref: "pa-10351" }]
+  - id: "pa-22045"
+    target: "ਹਲਫ਼ ਚੁੱਕਣੀ"
+    reading: "halaf cukkaṇī"
+    ipa: "ɦələf tʃʊkːəɳiː"
+    phonetic: "[ɦələf tʃʊkːəɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਹਲਫ਼", base: "ਹਲਫ਼", reading: "halaf" }]
+  - id: "pa-22047"
+    target: "ਬੰਦੀ ਬਣਾਉਣਾ"
+    reading: "bandī baṇāuṇā"
+    ipa: "bənd̪iː bəɳaːʊɳaː"
+    phonetic: "[bən̪d̪iː bəɳäːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਬੰਦੀ", ref: "pa-11315" }, { word: "ਬਣਾਉਣਾ", ref: "pa-1188" }]
+  - id: "pa-22048"
+    target: "ਪਾਲ਼ਾ ਹੋਣਾ"
+    reading: "pāḷā hoṇā"
+    ipa: "paːɭaː ɦoːɳaː"
+    phonetic: "[päːɭäː ɦoːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪਾਲ਼ਾ", base: "ਪਾਲ਼ਾ", reading: "pāḷā" }, { word: "ਹੋਣਾ", ref: "pa-1016" }]
+  - id: "pa-22049"
+    target: "ਪਾਲ਼ਾ ਪੈਣਾ"
+    reading: "pāḷā paiṇā"
+    ipa: "paːɭaː pɛːɳaː"
+    phonetic: "[päːɭäː pɛːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪਾਲ਼ਾ", base: "ਪਾਲ਼ਾ", reading: "pāḷā" }, { word: "ਪੈਣਾ", ref: "pa-10459" }]
+  - id: "pa-22050"
+    target: "ਛਕ ਜਾਣਾ"
+    reading: "chak jāṇā"
+    ipa: "tʃʰək dʒaːɳaː"
+    phonetic: "[tʃʰək dʒäːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜਾਣਾ", ref: "pa-1017" }]
+  - id: "pa-22051"
+    target: "ਸ਼ੋਕ ਕਰਨਾ"
+    reading: "śok karnā"
+    ipa: "ʃoːk kəɾnaː"
+    phonetic: "[ʃoːk kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸ਼ੋਕ", base: "ਸ਼ੋਕ", reading: "śok" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22052"
+    target: "ਰੁਚੀ ਰੱਖਣੀ"
+    reading: "rucī rakkhaṇī"
+    ipa: "ɾʊtʃiː ɾəkʰːəɳiː"
+    phonetic: "[ɾʊtʃiː ɾəkʰːəɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਰੁਚੀ", base: "ਰੁਚੀ", reading: "rucī" }]
+  - id: "pa-22053"
+    target: "ਉਲੰਘਣਾ ਕਰਨੀ"
+    reading: "ulaṅghṇā karnī"
+    ipa: "ʊlə˥ŋɡɳaː kəɾniː"
+    phonetic: "[ʊlə˥ŋɡɳäː kəɾniː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਉਲੰਘਣਾ", base: "ਉਲੰਘਣਾ", reading: "ulaṅghṇā" }]
+  - id: "pa-22054"
+    target: "ਤਾਕ ਰੱਖਣੀ"
+    reading: "tāk rakkhaṇī"
+    ipa: "t̪aːk ɾəkʰːəɳiː"
+    phonetic: "[t̪äːk ɾəkʰːəɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22055"
+    target: "ਤਾਕ ਲਾਉਣੀ"
+    reading: "tāk lāuṇī"
+    ipa: "t̪aːk laːʊɳiː"
+    phonetic: "[t̪äːk läːʊɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22056"
+    target: "ਹਿੱਕ ਤਾਣਨਾ"
+    reading: "hikk tāṇnā"
+    ipa: "ɦɪkː t̪aːɳnaː"
+    phonetic: "[ɦɪkː t̪äːɳnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਹਿੱਕ", ref: "pa-10786" }, { word: "ਤਾਣਨਾ", ref: "pa-10339" }]
+  - id: "pa-22057"
+    target: "ਬਾਜ਼ੀ ਤੇ ਲਾਉਣਾ"
+    reading: "bāzī te lāuṇā"
+    ipa: "baːziː t̪eː laːʊɳaː"
+    phonetic: "[bäːziː t̪eː läːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਬਾਜ਼ੀ", ref: "pa-11237" }, { word: "ਤੇ", ref: "pa-3009" }, { word: "ਲਾਉਣਾ", ref: "pa-10351" }]
+  - id: "pa-22058"
+    target: "ਜੂਆ ਖੇਡਣਾ"
+    reading: "jūā kheḍṇā"
+    ipa: "dʒuːaː kʰeːɖɳaː"
+    phonetic: "[dʒuːäː kʰeːɖɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜੂਆ", base: "ਜੂਆ", reading: "jūā" }, { word: "ਖੇਡਣਾ", ref: "pa-1174" }]
+  - id: "pa-22059"
+    target: "ਢੋਹ ਲਾਉਣੀ"
+    reading: "ḍhoh lāuṇī"
+    ipa: "ʈoː˥ laːʊɳiː"
+    phonetic: "[ʈoː˥ läːʊɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22060"
+    target: "ਢੋ ਢੁੱਕਣਾ"
+    reading: "ḍho ḍhukkaṇā"
+    ipa: "ʈoː˥˩ ʈʊ˥˩kːəɳaː"
+    phonetic: "[ʈoː˥˩ ʈʊ˥˩kːəɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22061"
+    target: "ਘਿਰਨਾ ਕਰਨਾ"
+    reading: "ghirnā karnā"
+    ipa: "kɪ˥˩ɾnaː kəɾnaː"
+    phonetic: "[kɪ˥˩ɾnäː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਘਿਰਨਾ", ref: "pa-10829" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22062"
+    target: "ਰਾਜ਼ੀ ਹੋ ਜਾਣਾ"
+    reading: "rāzī ho jāṇā"
+    ipa: "ɾaːziː ɦoː dʒaːɳaː"
+    phonetic: "[ɾäːziː ɦoː dʒäːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਰਾਜ਼ੀ", base: "ਰਾਜ਼ੀ", reading: "rāzī" }, { word: "ਜਾਣਾ", ref: "pa-1017" }]
+  - id: "pa-22063"
+    target: "ਸਾਂਗ ਲਾਉਣਾ"
+    reading: "sāṁg lāuṇā"
+    ipa: "saːŋɡ laːʊɳaː"
+    phonetic: "[säːŋɡ läːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸਾਂਗ", base: "ਸਾਂਗ", reading: "sāṁg" }, { word: "ਲਾਉਣਾ", ref: "pa-10351" }]
+  - id: "pa-22064"
+    target: "ਉੱਠ ਜਾਣਾ"
+    reading: "uṭṭh jāṇā"
+    ipa: "ʊʈʰː dʒaːɳaː"
+    phonetic: "[ʊʈʰː dʒäːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜਾਣਾ", ref: "pa-1017" }]
+  - id: "pa-22065"
+    target: "ਵੰਡ ਕਰਨੀ"
+    reading: "vaṇḍ karnī"
+    ipa: "ʋəɳɖ kəɾniː"
+    phonetic: "[ʋəɳɖ kəɾniː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਵੰਡ", base: "ਵੰਡ", reading: "vaṇḍ" }]
+  - id: "pa-22066"
+    target: "ਝੱਖੜ ਝੁੱਲਣਾ"
+    reading: "jhakkhaṛ jhullaṇā"
+    ipa: "tʃə˥˩kʰːəɽ tʃʊ˥˩lːəɳaː"
+    phonetic: "[tʃə˥˩kʰːəɽ tʃʊ˥˩lːəɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਝੱਖੜ", ref: "pa-10029" }, { word: "ਝੁੱਲਣਾ", ref: "pa-11372" }]
+  - id: "pa-22067"
+    target: "ਭਾਂਜ ਖਾਣੀ"
+    reading: "bhāṁj khāṇī"
+    ipa: "paː˥˩ɲdʒ kʰaːɳiː"
+    phonetic: "[päː˥˩ɲdʒ kʰäːɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਭਾਂਜ", ref: "pa-11226" }]
+  - id: "pa-22068"
+    target: "ਭਾਂਜ ਦੇਣੀ"
+    reading: "bhāṁj deṇī"
+    ipa: "paː˥˩ɲdʒ d̪eːɳiː"
+    phonetic: "[päː˥˩ɲdʒ d̪eːɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਭਾਂਜ", ref: "pa-11226" }]
+  - id: "pa-22069"
+    target: "ਜਫਾ ਕਰਨਾ"
+    reading: "japhā karnā"
+    ipa: "dʒəpʰaː kəɾnaː"
+    phonetic: "[dʒəpʰäː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਜਫਾ", base: "ਜਫਾ", reading: "japhā" }, { word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22070"
+    target: "ਸੱਰ ਸੱਰ ਕਰਨਾ"
+    reading: "sarr sarr karnā"
+    ipa: "səɾː səɾː kəɾnaː"
+    phonetic: "[səɾː səɾː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਕਰਨਾ", ref: "pa-1015" }]
+  - id: "pa-22071"
+    target: "ਸਮਾਂ ਗਵਾਉਣਾ"
+    reading: "samāṁ gavāuṇā"
+    ipa: "səmãː ɡəʋaːʊɳaː"
+    phonetic: "[səmä̃ː ɡəʋäːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਸਮਾਂ", ref: "pa-1143" }]
+  - id: "pa-22072"
+    target: "ਫ਼ਰਮਾਇਸ਼ ਪਾਉਣੀ"
+    reading: "farmāiś pāuṇī"
+    ipa: "fəɾmaːɪʃ paːʊɳiː"
+    phonetic: "[fəɾmäːɪʃ päːʊɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਫ਼ਰਮਾਇਸ਼", base: "ਫ਼ਰਮਾਇਸ਼", reading: "farmāiś" }]
+  - id: "pa-22073"
+    target: "ਭਾਫ ਕੱਢਣੀ"
+    reading: "bhāph kaḍḍhaṇī"
+    ipa: "paː˥˩pʰ kə˥ɖːəɳiː"
+    phonetic: "[päː˥˩pʰ kə˥ɖːəɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਭਾਫ", base: "ਭਾਫ", reading: "bhāph" }]
+  - id: "pa-22074"
+    target: "ਮੰਤਰ ਮਾਰਨਾ"
+    reading: "mantar mārnā"
+    ipa: "mənt̪əɾ maːɾnaː"
+    phonetic: "[mən̪t̪əɾ mäːɾnäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਮੰਤਰ", base: "ਮੰਤਰ", reading: "mantar" }, { word: "ਮਾਰਨਾ", ref: "pa-10470" }]
+  - id: "pa-22075"
+    target: "ਪੁੱਠ ਚਾੜ੍ਹਨੀ"
+    reading: "puṭṭh cāṛhanī"
+    ipa: "pʊʈʰː tʃaː˥ɽəniː"
+    phonetic: "[pʊʈʰː tʃäː˥ɽəniː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਪੁੱਠ", base: "ਪੁੱਠ", reading: "puṭṭh" }]
+  - id: "pa-22076"
+    target: "ਉੱਘ ਸੁੱਘ ਮਿਲਣੀ"
+    reading: "uggh suggh milṇī"
+    ipa: "ʊ˥ɡː sʊ˥ɡː mɪlɳiː"
+    phonetic: "[ʊ˥ɡː sʊ˥ɡː mɪlɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "pa-22077"
+    target: "ਉੱਘ ਸੁੱਘ ਨਾ ਮਿਲਣੀ"
+    reading: "uggh suggh nā milṇī"
+    ipa: "ʊ˥ɡː sʊ˥ɡː naː mɪlɳiː"
+    phonetic: "[ʊ˥ɡː sʊ˥ɡː näː mɪlɳiː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ਨਾ", base: "ਨਾ", reading: "nā" }]
