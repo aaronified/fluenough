@@ -1,0 +1,78 @@
+# Sentences for unit illness: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-illness-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7056"
+    target: "ऊ बिरामी छ।"
+    reading: "ū birāmī cha."
+    ipa: "u biraːmi t͡sʰʌ"
+    phonetic: "[u biɾaːmi t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ऊ", ref: "ne-1102" }
+      - { word: "बिरामी", ref: "ne-4087" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7057"
+    target: "म बिरामी छु।"
+    reading: "ma birāmī chu."
+    ipa: "mʌ biraːmi t͡sʰu"
+    phonetic: "[mʌ biɾaːmi t͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "बिरामी", ref: "ne-4087" }
+      - { word: "छु", ref: "ne-4602" }
+  - id: "ne-7058"
+    target: "उहाँ बिरामी हुनुहुन्छ।"
+    reading: "uhām̐ birāmī hunuhuncha."
+    ipa: "uɦãː biraːmi ɦunuɦunt͡sʰʌ"
+    phonetic: "[uɦãː biɾaːmi ɦunuɦunt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "उहाँ", ref: "ne-0105" }
+      - { word: "बिरामी", ref: "ne-4087" }
+      - { word: "हुनुहुन्छ", ref: "ne-4602" }
+  - id: "ne-7059"
+    target: "हामी बिरामी छौं।"
+    reading: "hāmī birāmī chauṁ."
+    ipa: "ɦaːmi biraːmi t͡sʰʌũ"
+    phonetic: "[ɦaːmi biɾaːmi t͡sʰʌũ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "हामी", ref: "ne-0106" }
+      - { word: "बिरामी", ref: "ne-4087" }
+      - { word: "छौं", ref: "ne-4602" }
+  - id: "ne-7060"
+    target: "ऊ बिरामी देखिन्छ।"
+    reading: "ū birāmī dekhincha."
+    ipa: "u biraːmi d̪ekʰint͡sʰʌ"
+    phonetic: "[u biɾaːmi d̪ekʰint͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ऊ", ref: "ne-1102" }
+      - { word: "बिरामी", ref: "ne-4087" }
+      - { word: "देखिन्छ", ref: "ne-4586" }
+  - id: "ne-7061"
+    target: "मलाई लाग्छ उहाँ बिरामी हुनुहुन्छ।"
+    reading: "malāī lāgcha uhām̐ birāmī hunuhuncha."
+    ipa: "mʌlaːi laːɡt͡sʰʌ uɦãː biraːmi ɦunuɦunt͡sʰʌ"
+    phonetic: "[mʌlaːi laːɡt͡sʰʌ uɦãː biɾaːmi ɦunuɦunt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "लाग्छ", ref: "ne-1524" }
+      - { word: "उहाँ", ref: "ne-0105" }
+      - { word: "बिरामी", ref: "ne-4087" }
+      - { word: "हुनुहुन्छ", ref: "ne-4602" }

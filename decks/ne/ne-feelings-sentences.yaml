@@ -1,0 +1,85 @@
+# Sentences for unit feelings: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-feelings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7032"
+    target: "ऊ अल्छी छ।"
+    reading: "ū alchī cha."
+    ipa: "u ʌlt͡sʰi t͡sʰʌ"
+    phonetic: "[u ʌlt͡sʰi t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ऊ", ref: "ne-1102" }
+      - { word: "अल्छी", ref: "ne-4427" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7033"
+    target: "मसँग एउटा सपना छ।"
+    reading: "masam̐g euṭā sapnā cha."
+    ipa: "mʌsʌ̃ɡ euʈaː sʌpnaː t͡sʰʌ"
+    phonetic: "[mʌsʌ̃ɡ euʈaː sʌpnaː t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मसँग", ref: "ne-0103" }
+      - { word: "एउटा", ref: "ne-1312" }
+      - { word: "सपना", ref: "ne-4430" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7035"
+    target: "म तिमीलाई माया गर्छु।"
+    reading: "ma timīlāī māyā garchu."
+    ipa: "mʌ t̪imilaːi maːjaː ɡʌrt͡sʰu"
+    phonetic: "[mʌ t̪imilaːi maːjaː ɡʌrt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "तिमीलाई", ref: "ne-1118" }
+      - { word: "माया", ref: "ne-4422" }
+      - { word: "गर्छु", ref: "ne-4601" }
+  - id: "ne-7036"
+    target: "त्यो सुन्दा मलाई दुःख लाग्यो।"
+    reading: "tyo sundā malāī duḥkha lāgyo."
+    ipa: "t̪jo sund̪aː mʌlaːi d̪ukkʰʌ laːɡjo"
+    phonetic: "[t̪jo sund̪aː mʌlaːi d̪ukkʰʌ laːɡjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "त्यो", ref: "ne-1106" }
+      - { word: "सुन्दा", ref: "ne-1506" }
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "दुःख", ref: "ne-4423" }
+      - { word: "लाग्यो", ref: "ne-1524" }
+  - id: "ne-7037"
+    target: "म साँच्चै यसको कदर गर्छु।"
+    reading: "ma sām̐ccai yasko kadar garchu."
+    ipa: "mʌ sãːt͡st͡sʌi jʌsko kʌd̪ʌr ɡʌrt͡sʰu"
+    phonetic: "[mʌ sãːt͡st͡sʌi jʌsko kʌd̪ʌr ɡʌrt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "साँच्चै", base: "साँच्चै", reading: "sām̐ccai" }
+      - { word: "यसको", ref: "ne-1105" }
+      - { word: "कदर", ref: "ne-4428" }
+      - { word: "गर्छु", ref: "ne-4601" }
+  - id: "ne-7038"
+    target: "हामी तपाईंको सहयोगको साँच्चै कदर गर्छौं।"
+    reading: "hāmī tapāīṁko sahayogko sām̐ccai kadar garchauṁ."
+    ipa: "ɦaːmi t̪ʌpaːĩko sʌɦʌjoɡko sãːt͡st͡sʌi kʌd̪ʌr ɡʌrt͡sʰʌũ"
+    phonetic: "[ɦaːmi t̪ʌpaːĩko sʌɦʌjoɡko sãːt͡st͡sʌi kʌd̪ʌr ɡʌrt͡sʰʌũ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "हामी", ref: "ne-0106" }
+      - { word: "तपाईंको", ref: "ne-1112" }
+      - { word: "सहयोगको", ref: "ne-4140" }
+      - { word: "साँच्चै", base: "साँच्चै", reading: "sām̐ccai" }
+      - { word: "कदर", ref: "ne-4428" }
+      - { word: "गर्छौं", ref: "ne-4601" }

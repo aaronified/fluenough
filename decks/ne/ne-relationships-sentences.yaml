@@ -1,0 +1,43 @@
+# Sentences for unit relationships: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-relationships-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7095"
+    target: "जन्मदिनको शुभकामना, हजुरआमा।"
+    reading: "janmadinko śubhkāmnā, hajuraāmā."
+    ipa: "d͡zʌnmʌd̪inko subʱkaːmnaː ɦʌd͡zurʌaːmaː"
+    phonetic: "[d͡zʌnmʌd̪inko subʱkaːmnaː ɦʌd͡zuɾʌaːmaː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "जन्मदिनको", ref: "ne-1406" }
+      - { word: "शुभकामना", ref: "ne-4049" }
+      - { word: "हजुरआमा", ref: "ne-4558" }
+  - id: "ne-7096"
+    target: "हजुरआमा बित्नुभयो।"
+    reading: "hajuraāmā bitnubhayo."
+    ipa: "ɦʌd͡zurʌaːmaː bit̪nubʱʌjo"
+    phonetic: "[ɦʌd͡zuɾʌaːmaː bit̪nubʱʌjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "हजुरआमा", ref: "ne-4558" }
+      - { word: "बित्नुभयो", base: "बित्नु", reading: "bitnu" }
+  - id: "ne-7097"
+    target: "मेरो छ वर्षको छोरो छ।"
+    reading: "mero cha varṣako choro cha."
+    ipa: "mero t͡sʰʌ wʌrsʌko t͡sʰoro t͡sʰʌ"
+    phonetic: "[meɾo t͡sʰʌ wʌrsʌko t͡sʰoɾo t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मेरो", ref: "ne-0103" }
+      - { word: "छ", ref: "ne-4602" }
+      - { word: "वर्षको", base: "वर्ष", reading: "varṣa" }
+      - { word: "छोरो", ref: "ne-1227" }

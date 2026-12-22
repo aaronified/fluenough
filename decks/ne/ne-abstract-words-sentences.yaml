@@ -1,0 +1,49 @@
+# Sentences for unit abstract-words: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-abstract-words-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7114"
+    target: "तपाईंसँग ठूलो क्षमता छ।"
+    reading: "tapāīṁsam̐g ṭhūlo kṣamtā cha."
+    ipa: "t̪ʌpaːĩsʌ̃ɡ ʈʰulo t͡sʰʌmt̪aː t͡sʰʌ"
+    phonetic: "[t̪ʌpaːĩsʌ̃ɡ ʈʰulo t͡sʰʌmt̪aː t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "तपाईंसँग", ref: "ne-0104" }
+      - { word: "ठूलो", ref: "ne-0131" }
+      - { word: "क्षमता", ref: "ne-4191" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7115"
+    target: "म एउटा ढाँचा देख्न सक्छु।"
+    reading: "ma euṭā ḍhām̐cā dekhna sakchu."
+    ipa: "mʌ euʈaː ɖʱãːt͡saː d̪ekʰnʌ sʌkt͡sʰu"
+    phonetic: "[mʌ euʈaː ɖʱãːt͡saː d̪ekʰnʌ sʌkt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "एउटा", ref: "ne-1312" }
+      - { word: "ढाँचा", ref: "ne-4610" }
+      - { word: "देख्न", ref: "ne-1519" }
+      - { word: "सक्छु", ref: "ne-1522" }
+  - id: "ne-7116"
+    target: "मेरो घरलाई ठूलो मर्मतको आवश्यकता छ।"
+    reading: "mero gharlāī ṭhūlo marmatko āvaśyaktā cha."
+    ipa: "mero ɡʱʌrlaːi ʈʰulo mʌrmʌt̪ko aːwʌsjʌkt̪aː t͡sʰʌ"
+    phonetic: "[meɾo ɡʱʌrlaːi ʈʰulo mʌrmʌt̪ko aːwʌsjʌkt̪aː t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मेरो", ref: "ne-0103" }
+      - { word: "घरलाई", ref: "ne-0128" }
+      - { word: "ठूलो", ref: "ne-0131" }
+      - { word: "मर्मतको", ref: "ne-4202" }
+      - { word: "आवश्यकता", ref: "ne-4432" }
+      - { word: "छ", ref: "ne-4602" }

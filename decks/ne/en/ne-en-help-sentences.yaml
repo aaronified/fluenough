@@ -1,0 +1,20 @@
+schema: 1
+id: "ne-en-help-sentences"
+kind: "layer"
+core: "ne-help-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Help: short sentences"
+license: "CC-BY-SA-4.0"
+description: "Short sentences from Tatoeba with words of this unit. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ne-7046":
+    native: "I am sorry."
+  "ne-7047":
+    native: "I need a few suggestions."
+  "ne-7049":
+    native: "I'm sorry; I forgot."
+  "ne-7050":
+    native: "Excuse me, which way is the station?"
+    bases:
+      "स्टेशन": { meaning: "station" }

@@ -1,0 +1,71 @@
+# Sentences for unit nature: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-nature-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7062"
+    target: "चरा आकाशमा छ।"
+    reading: "carā ākāśmā cha."
+    ipa: "t͡sʌraː aːkaːsmaː t͡sʰʌ"
+    phonetic: "[t͡sʌɾaː aːkaːsmaː t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "चरा", ref: "ne-4329" }
+      - { word: "आकाशमा", ref: "ne-3037" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7063"
+    target: "बिरालो रूखमा चढ्यो।"
+    reading: "birālo rūkhmā caḍhyo."
+    ipa: "biraːlo rukʰmaː t͡sʌɖʱjo"
+    phonetic: "[biɾaːlo rukʰmaː t͡sʌɖʱjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "बिरालो", ref: "ne-3401" }
+      - { word: "रूखमा", ref: "ne-4321" }
+      - { word: "चढ्यो", ref: "ne-4192" }
+  - id: "ne-7064"
+    target: "जनावरहरू हाम्रा साथी हुन्।"
+    reading: "janāvarharū hāmrā sāthī hun."
+    ipa: "d͡zʌnaːwʌrɦʌru ɦaːmraː saːt̪ʰi ɦun"
+    phonetic: "[d͡zʌnaːwʌrɦʌɾu ɦaːmraː saːt̪ʰi ɦun]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "जनावरहरू", ref: "ne-4330" }
+      - { word: "हाम्रा", ref: "ne-0106" }
+      - { word: "साथी", ref: "ne-0410" }
+      - { word: "हुन्", ref: "ne-4602" }
+  - id: "ne-7065"
+    target: "मलाई एउटा पाल्तु जनावर चाहिन्छ।"
+    reading: "malāī euṭā pāltu janāvar cāhincha."
+    ipa: "mʌlaːi euʈaː paːlt̪u d͡zʌnaːwʌr t͡saːɦint͡sʰʌ"
+    phonetic: "[mʌlaːi euʈaː paːlt̪u d͡zʌnaːwʌr t͡saːɦint͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "एउटा", ref: "ne-1312" }
+      - { word: "पाल्तु", base: "पाल्तु", reading: "pāltu" }
+      - { word: "जनावर", ref: "ne-4330" }
+      - { word: "चाहिन्छ", ref: "ne-1523" }
+  - id: "ne-7066"
+    target: "तपाईं त्यो चरालाई फ्रेन्चमा कसरी भन्नुहुन्छ?"
+    reading: "tapāīṁ tyo carālāī phrencamā kasarī bhannuhuncha?"
+    ipa: "t̪ʌpaːĩ t̪jo t͡sʌraːlaːi pʰrent͡sʌmaː kʌsʌri bʱʌnnuɦunt͡sʰʌ"
+    phonetic: "[t̪ʌpaːĩ t̪jo t͡sʌɾaːlaːi pʰrent͡sʌmaː kʌsʌɾi bʱʌnnuɦunt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "तपाईं", ref: "ne-0104" }
+      - { word: "त्यो", ref: "ne-1106" }
+      - { word: "चरालाई", ref: "ne-4329" }
+      - { word: "फ्रेन्चमा", base: "फ्रेन्च", reading: "phrenca" }
+      - { word: "कसरी", ref: "ne-1002" }
+      - { word: "भन्नुहुन्छ", ref: "ne-0403" }

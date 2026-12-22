@@ -1,0 +1,45 @@
+# Sentences for unit hobbies: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-hobbies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7051"
+    target: "ऊ उपन्यासहरू पढ्छ।"
+    reading: "ū upanyāsharū paḍhcha."
+    ipa: "u upʌnjaːsɦʌru pʌɖʱt͡sʰʌ"
+    phonetic: "[u upʌnjaːsɦʌɾu pʌɖʱt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ऊ", ref: "ne-1102" }
+      - { word: "उपन्यासहरू", ref: "ne-4187" }
+      - { word: "पढ्छ", ref: "ne-1503" }
+  - id: "ne-7052"
+    target: "उनी उपन्यासहरू पढ्छन्।"
+    reading: "unī upanyāsharū paḍhchan."
+    ipa: "uni upʌnjaːsɦʌru pʌɖʱt͡sʰʌn"
+    phonetic: "[uni upʌnjaːsɦʌɾu pʌɖʱt͡sʰʌn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "उनी", ref: "ne-1103" }
+      - { word: "उपन्यासहरू", ref: "ne-4187" }
+      - { word: "पढ्छन्", ref: "ne-1503" }
+  - id: "ne-7053"
+    target: "ऊ हरेक बिहान पत्रिका पढ्छ।"
+    reading: "ū harek bihān patrikā paḍhcha."
+    ipa: "u ɦʌrek biɦaːn pʌt̪rikaː pʌɖʱt͡sʰʌ"
+    phonetic: "[u ɦʌɾek biɦaːn pʌt̪rikaː pʌɖʱt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ऊ", ref: "ne-1102" }
+      - { word: "हरेक", ref: "ne-4366" }
+      - { word: "बिहान", ref: "ne-1900" }
+      - { word: "पत्रिका", ref: "ne-4189" }
+      - { word: "पढ्छ", ref: "ne-1503" }
