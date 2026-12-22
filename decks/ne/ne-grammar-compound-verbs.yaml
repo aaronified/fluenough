@@ -1,0 +1,157 @@
+# Sentences for the compound-verbs topic, from Tatoeba and en.wiktionary usage examples only; nothing composed.
+schema: 1
+id: "ne-grammar-compound-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ne-7222"
+    target: "म खाना खाइरहेको छु"
+    reading: "ma khānā khāirheko chu"
+    ipa: "mʌ kʰaːnaː kʰaːirɦeko t͡sʰu"
+    phonetic: "[mʌ kʰaːnaː kʰaːirɦeko t͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/6402002"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "खाना", ref: "ne-0126" }
+      - { word: "खाइरहेको", ref: "ne-4603" }
+      - { word: "छु", ref: "ne-4602" }
+  - id: "ne-7223"
+    target: "म पढिरहेको छु।"
+    reading: "ma paḍhirheko chu."
+    ipa: "mʌ pʌɖʱirɦeko t͡sʰu"
+    phonetic: "[mʌ pʌɖʱirɦeko t͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11763962"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "पढिरहेको", ref: "ne-1503" }
+      - { word: "छु", ref: "ne-4602" }
+  - id: "ne-7224"
+    target: "म सुनिरहेको थिएँ।"
+    reading: "ma sunirheko thiẽ."
+    ipa: "mʌ sunirɦeko t̪ʰiẽ"
+    phonetic: "[mʌ sunirɦeko t̪ʰiẽ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11848349"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "सुनिरहेको", ref: "ne-1506" }
+      - { word: "थिएँ", ref: "ne-4602" }
+  - id: "ne-7225"
+    target: "मैले मेरो कोठा सफा गरिसकेको छु।"
+    reading: "maile mero koṭhā saphā gariskeko chu."
+    ipa: "mʌile mero koʈʰaː sʌpʰaː ɡʌriskeko t͡sʰu"
+    phonetic: "[mʌile meɾo koʈʰaː sʌpʰaː ɡʌɾiskeko t͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11848410"
+    bases:
+      - { word: "मैले", ref: "ne-1125" }
+      - { word: "मेरो", ref: "ne-0103" }
+      - { word: "कोठा", ref: "ne-3028" }
+      - { word: "सफा", ref: "ne-4199" }
+      - { word: "गरिसकेको", ref: "ne-4601" }
+      - { word: "छु", ref: "ne-4602" }
+  - id: "ne-7226"
+    target: "चन्द्रमा निस्किसकेको छ।"
+    reading: "candramā niskiskeko cha."
+    ipa: "t͡sʌnd̪rʌmaː niskiskeko t͡sʰʌ"
+    phonetic: "[t͡sʌnd̪rʌmaː niskiskeko t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11876303"
+    bases:
+      - { word: "चन्द्रमा", ref: "ne-3039" }
+      - { word: "निस्किसकेको", ref: "ne-4003" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7227"
+    target: "तिमी पर्खँदा म एक कप चिया ल्याइदिन्छु।"
+    reading: "timī parkham̐dā ma ek kap ciyā lyāidinchu."
+    ipa: "t̪imi pʌrkʰʌ̃d̪aː mʌ ek kʌp t͡sijaː ljaːid̪int͡sʰu"
+    phonetic: "[t̪imi pʌrkʰʌ̃d̪aː mʌ ek kʌp t͡sijaː ljaːid̪int͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11919607"
+    bases:
+      - { word: "तिमी", ref: "ne-1100" }
+      - { word: "पर्खँदा", ref: "ne-1529" }
+      - { word: "म", ref: "ne-0103" }
+      - { word: "एक", ref: "ne-0108" }
+      - { word: "कप", base: "कप", reading: "kap" }
+      - { word: "चिया", ref: "ne-0127" }
+      - { word: "ल्याइदिन्छु", base: "ल्याउनु", reading: "lyāunu" }
+  - id: "ne-7228"
+    target: "म काम गरिरहेको छु।"
+    reading: "ma kām garirheko chu."
+    ipa: "mʌ kaːm ɡʌrirɦeko t͡sʰu"
+    phonetic: "[mʌ kaːm ɡʌɾirɦeko t͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11929428"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "काम", ref: "ne-0421" }
+      - { word: "गरिरहेको", ref: "ne-4601" }
+      - { word: "छु", ref: "ne-4602" }
+  - id: "ne-7229"
+    target: "ऊ सुतिरहेको छ।"
+    reading: "ū sutirheko cha."
+    ipa: "u sut̪irɦeko t͡sʰʌ"
+    phonetic: "[u sut̪irɦeko t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11929458"
+    bases:
+      - { word: "ऊ", ref: "ne-1102" }
+      - { word: "सुतिरहेको", ref: "ne-1510" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7230"
+    target: "म सुतिरहेको थिए।"
+    reading: "ma sutirheko thie."
+    ipa: "mʌ sut̪irɦeko t̪ʰie"
+    phonetic: "[mʌ sut̪irɦeko t̪ʰie]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11875730"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "सुतिरहेको", ref: "ne-1510" }
+      - { word: "थिए", ref: "ne-4602" }
+  - id: "ne-7231"
+    target: "बाहिर कोही मलाई पर्खिरहेको छ।"
+    reading: "bāhir kohī malāī parkhirheko cha."
+    ipa: "baːɦir koɦi mʌlaːi pʌrkʰirɦeko t͡sʰʌ"
+    phonetic: "[baːɦir koɦi mʌlaːi pʌrkʰirɦeko t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11790977"
+    bases:
+      - { word: "बाहिर", ref: "ne-1635" }
+      - { word: "कोही", base: "कोही", reading: "kohī" }
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "पर्खिरहेको", ref: "ne-1529" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7232"
+    target: "म अझै पनि त्यही गरिरहेको छु।"
+    reading: "ma ajhai pani tyahī garirheko chu."
+    ipa: "mʌ ʌd͡zʱʌi pʌni t̪jʌɦi ɡʌrirɦeko t͡sʰu"
+    phonetic: "[mʌ ʌd͡zʱʌi pʌni t̪jʌɦi ɡʌɾirɦeko t͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/11924211"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "अझै", base: "अझै", reading: "ajhai" }
+      - { word: "पनि", ref: "ne-1601" }
+      - { word: "त्यही", base: "त्यही", reading: "tyahī" }
+      - { word: "गरिरहेको", ref: "ne-4601" }
+      - { word: "छु", ref: "ne-4602" }

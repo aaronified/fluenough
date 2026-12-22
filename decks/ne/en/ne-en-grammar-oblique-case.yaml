@@ -1,0 +1,29 @@
+schema: 1
+id: "ne-en-grammar-oblique-case"
+kind: "layer"
+core: "ne-grammar-oblique-case"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns with endings"
+license: "CC-BY-SA-4.0"
+description: "How the pronouns change before the endings ले, लाई, को and मा. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Pronouns with endings"
+  slot_name: "ending"
+  slots:
+    "direct": "the one who is"
+    "ले": "by (doer in the past)"
+    "लाई": "to; the one acted on"
+    "को": "of (my, your)"
+    "मा": "in, on"
+  entries:
+    "ma": "I"
+    "haami": "we"
+    "ta": "you (plain)"
+    "timi": "you (friendly)"
+    "tapaain": "you (very respectful)"
+    "u": "he, she"
+    "uniharu": "they"
+    "ko": "who"
+    "jo": "who (the one who)"
+  notes: "Endings join the pronoun, and several pronouns change first: म (ma) gives मेरो (mero) and मैले (maile); ऊ (ū) gives उसको (usko); को (ko) who gives कसको (kasko) whose."

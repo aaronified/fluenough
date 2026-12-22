@@ -1,0 +1,53 @@
+schema: 1
+id: "ne-en-grammar-reported-speech"
+kind: "layer"
+core: "ne-grammar-reported-speech"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "What someone said"
+license: "CC-BY-SA-4.0"
+description: "Sentences that pass on what was said or thought. Taken from Tatoeba and English Wiktionary. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ne-7247":
+    native: "He just told me he wasn't at home."
+    notes:
+      "n1": "भनेर (bhanera) and भन्ने (bhanne) mark words or thoughts being passed on."
+    bases:
+      "भर्खरै": { meaning: "just now" }
+  "ne-7248":
+    native: "She was not sure what to do."
+  "ne-7249":
+    native: "It is said that he was very rich."
+    bases:
+      "निकै": { meaning: "very" }
+      "धनी": { meaning: "rich" }
+  "ne-7250":
+    native: "Mary was told she shouldn't do that."
+    bases:
+      "मेरीलाई": { meaning: "Mary" }
+      "त्यसो": { meaning: "so, that way" }
+  "ne-7251":
+    native: "Dad asked me to open the door."
+  "ne-7252":
+    native: "I didn't know what to say."
+  "ne-7253":
+    native: "I still haven't decided where to go."
+    bases:
+      "अझै": { meaning: "still, yet" }
+      "निर्णय": { meaning: "decision" }
+  "ne-7254":
+    native: "I haven't decided what to do."
+    bases:
+      "निर्णय": { meaning: "decision" }
+  "ne-7255":
+    native: "I think I do good work."
+  "ne-7256":
+    native: "I'm glad I could be useful to you."
+    bases:
+      "उपयोगी": { meaning: "useful" }
+      "खुशी": { meaning: "happy, glad" }
+  "ne-7257":
+    native: "It is rumored that he has gone bankrupt."
+    bases:
+      "टाट": { meaning: "bankrupt, ruined (in टाट पल्टिनु)" }
+      "हल्ला": { meaning: "rumour" }
