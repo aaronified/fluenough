@@ -1,0 +1,24 @@
+schema: 1
+id: "ne-en-grammar-passive"
+kind: "layer"
+core: "ne-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "When it is done: the passive"
+license: "CC-BY-SA-4.0"
+description: "The passive of five verbs, in the impersonal form. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "When it is done: the passive"
+  slot_name: "time"
+  slots:
+    "now": "happens now"
+    "past": "happened"
+    "future": "will happen"
+    "not-now": "does not happen"
+    "not-past": "did not happen"
+  entries:
+    "lekhinu": "to be written"
+    "painu": "to be found, to be obtained"
+    "dekhinu": "to be seen"
+    "bhaninu": "to be said, to be called"
+  notes: "A verb with -इनु (-inu) is passive: लेख्नु (lekhnu) to write gives लेखिनु (lekhinu) to be written. The form with -न्छ (-ncha) says what is done or can be done: पाइन्छ (pāincha) it is available."

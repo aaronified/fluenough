@@ -1,0 +1,31 @@
+schema: 1
+id: "ne-en-grammar-relative-clauses"
+kind: "layer"
+core: "ne-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The one who, when"
+license: "CC-BY-SA-4.0"
+description: "Sentences with जब (jab), जुन (jun) and जे (je). Taken from Tatoeba and English Wiktionary. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ne-7233":
+    native: "I want to be with you whenever I can."
+    notes:
+      "n1": "जब (jab) is when, and जुन (jun) is which or that."
+    bases:
+      "जब": { meaning: "when" }
+      "साथ": { meaning: "company" }
+  "ne-7235":
+    native: "This is a list of products that we don't make anymore."
+    bases:
+      "उत्पादनहरूको": { meaning: "product" }
+      "सूची": { meaning: "list" }
+      "जुन": { meaning: "which, that" }
+  "ne-7236":
+    native: "When women are together, they always laugh."
+    bases:
+      "जब": { meaning: "when" }
+      "महिलाहरू": { meaning: "woman" }
+      "सँगै": { meaning: "together" }
+      "तिनीहरू": { meaning: "they" }
+      "सधैं": { meaning: "always" }
