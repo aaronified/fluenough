@@ -72,3 +72,6 @@ Facets of single cards:
 | mai-0074 | mai-family | word | छथि is used for my sister, who may be younger than the speaker; confirm अछि or छथि | MAI-wave1 | 2026-12-04 |
 | mai-0086 | mai-family | word | छथि is used for my wife; confirm अछि or छथि | MAI-wave1 | 2026-12-04 |
 | mai-0045 | mai-pronouns | word | अहाँकेँ is written joined here but अहाँ केँ apart in the grammar decks; confirm one spelling | MAI-wave1 | 2026-12-04 |
+| mai-1200 | mai-culture-1 to 4 | word | The 72 culture cards (mai-1200 to mai-1271) use Maithili Wikipedia article titles as the word; confirm each title is natural Maithili, not a Hindi or Nepali spelling | MAI-culture | 2026-12-22 |
+| mai-1211 | mai-culture-1 | meaning | बरसाति is linked to the English article Vata Purnima, whose first sentence does not mention Mithila; confirm the link | MAI-culture | 2026-12-22 |
+| mai-1257 | mai-culture-4 | word | The title is the sub-metropolitan city's name (जनकपुर उपमहानगरपालिका); confirm whether to teach जनकपुर alone | MAI-culture | 2026-12-22 |
