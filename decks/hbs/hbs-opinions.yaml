@@ -233,14 +233,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "hbs-2209"
-    target: "protiviti"
-    ipa: "protǐːʋiti"
+    target: "protiviti se"
     pos: "verb"
-    target_scripts: { cyrillic: "противити" }
+    target_scripts: { cyrillic: "противити се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "protiviti", base: "protiviti" }, { word: "se", base: "se" }]
   - id: "hbs-2210"
     target: "predlog"
     ipa: "prěːdloɡ"

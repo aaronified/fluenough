@@ -174,14 +174,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "hbs-2807"
-    target: "zaljubiti"
-    ipa: "zaʎǔːbiti"
+    target: "zaljubiti se"
     pos: "verb"
-    target_scripts: { cyrillic: "заљубити" }
+    target_scripts: { cyrillic: "заљубити се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "zaljubiti", base: "zaljubiti" }, { word: "se", base: "se" }]
   - id: "hbs-2808"
     target: "ljubiti"
     ipa: "ʎǔːbiti"

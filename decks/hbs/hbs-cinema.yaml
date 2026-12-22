@@ -518,14 +518,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "hbs-2679"
-    target: "smejati"
-    ipa: "smějati"
+    target: "smejati se"
     pos: "verb"
-    target_scripts: { cyrillic: "смејати" }
+    target_scripts: { cyrillic: "смејати се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "smejati", base: "smejati" }, { word: "se", base: "se" }]
   - id: "hbs-2680"
     target: "dosaditi"
     ipa: "dosǎːditi"

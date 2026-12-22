@@ -148,23 +148,21 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "hbs-2901"
-    target: "sastati"
-    ipa: "sǎstati"
+    target: "sastati se"
     pos: "verb"
-    target_scripts: { cyrillic: "састати" }
+    target_scripts: { cyrillic: "састати се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "sastati", base: "sastati" }, { word: "se", base: "se" }]
   - id: "hbs-2902"
-    target: "družiti"
-    ipa: "drǔːʒiti"
+    target: "družiti se"
     pos: "verb"
-    target_scripts: { cyrillic: "дружити" }
+    target_scripts: { cyrillic: "дружити се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "družiti", base: "družiti" }, { word: "se", base: "se" }]
   - id: "hbs-2903"
     target: "poveriti"
     ipa: "pǒʋeriti"
@@ -428,14 +426,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "hbs-2931"
-    target: "rastati"
-    ipa: "rǎstati"
+    target: "rastati se"
     pos: "verb"
-    target_scripts: { cyrillic: "растати" }
+    target_scripts: { cyrillic: "растати се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "rastati", base: "rastati" }, { word: "se", base: "se" }]
   - id: "hbs-2932"
     target: "raskid"
     pos: "noun"

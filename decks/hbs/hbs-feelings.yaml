@@ -212,14 +212,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "hbs-2083"
-    target: "bojati"
-    ipa: "bǒjati"
+    target: "bojati se"
     pos: "verb"
-    target_scripts: { cyrillic: "бојати" }
+    target_scripts: { cyrillic: "бојати се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "bojati", base: "bojati" }, { word: "se", base: "se" }]
   - id: "hbs-2084"
     target: "užas"
     ipa: "ûʒaːs"
@@ -356,14 +355,13 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "hbs-2098"
-    target: "stideti"
-    ipa: "stǐːdeti"
+    target: "stideti se"
     pos: "verb"
-    target_scripts: { cyrillic: "стидети" }
+    target_scripts: { cyrillic: "стидети се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "stideti", base: "stideti" }, { word: "se", base: "se" }]
   - id: "hbs-2099"
     target: "sramota"
     ipa: "sramǒta"

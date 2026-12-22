@@ -128,7 +128,7 @@ cards:
   - id: "hbs-2136"
     target: "urednik"
     pos: "noun"
-    gender: "f"
+    gender: "m"
     target_scripts: { cyrillic: "уредник" }
     tags: ["unreviewed"]
     notes:
@@ -329,23 +329,21 @@ cards:
       - { id: "n1", kind: "note" }
     bases: "self"
   - id: "hbs-2157"
-    target: "dogoditi"
-    ipa: "doɡǒditi"
+    target: "dogoditi se"
     pos: "verb"
-    target_scripts: { cyrillic: "догодити" }
+    target_scripts: { cyrillic: "догодити се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "dogoditi", base: "dogoditi" }, { word: "se", base: "se" }]
   - id: "hbs-2158"
-    target: "desiti"
-    ipa: "dêsiti"
+    target: "desiti se"
     pos: "verb"
-    target_scripts: { cyrillic: "десити" }
+    target_scripts: { cyrillic: "десити се" }
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases: [{ word: "desiti", base: "desiti" }, { word: "se", base: "se" }]
   - id: "hbs-2159"
     target: "nesreća"
     ipa: "něsret͡ɕa"
