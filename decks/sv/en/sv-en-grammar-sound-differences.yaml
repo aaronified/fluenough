@@ -1,0 +1,29 @@
+schema: 1
+id: "sv-en-grammar-sound-differences"
+kind: "layer"
+core: "sv-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sounds English speakers mix up"
+description: "12 pairs of Swedish words that differ in one sound: long or short vowel, i or y, y or u, and the sj-sound. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Sounds English speakers mix up"
+  slot_name: "word"
+  slots:
+    "first": "the first word of the pair"
+    "second": "the second word of the pair"
+  entries:
+    "tak-tack": "first: roof, ceiling; second: thank you."
+    "mat-matt": "first: food; second: weak, listless."
+    "vis-viss": "first: wise; second: certain."
+    "ful-full": "first: ugly; second: full."
+    "glas-glass": "first: glass (the material); second: ice cream."
+    "hat-hatt": "first: hate; second: hat."
+    "vaeg-vaegg": "first: road; second: wall."
+    "by-bi": "first: village; second: bee."
+    "ny-nu": "first: new; second: now."
+    "syl-sil": "first: awl; second: strainer."
+    "sjoe-koe": "first: lake; second: queue."
+    "sjal-skal": "first: shawl; second: shell, peel."
+  notes: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Swedish phonology (revision 1389475975), section Vowels: \"Swedish has nine vowels that, as in many other Germanic languages, exist in pairs of long and short versions.\" \"The length is generally viewed as the primary distinction, with quality being secondary.\" Section Fricatives: \"The Swedish fricatives /ɕ/ and /ɧ/ are often considered to be the most difficult aspects of Swedish pronunciation for foreign students.\" Not yet checked by a Swedish speaker: please report any mistake."
