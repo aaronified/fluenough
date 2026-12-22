@@ -7,6 +7,7 @@ Facets a deck builder doubts, for a Konkani reviewer. See [README](README.md). R
 | course-wide | all units | meaning: The gloss of every word is the dictionary pack gloss (Wiktionary), not checked by a Konkani speaker; check each for the everyday learner sense | Sonnet builder (kok wave 1) | 2026-12-06 |
 | course-wide | all units | example: Example sentences are derived frames from the pack and the first-words sentences, not from a corpus; check each is plain and natural, and that आसा (āsā) is right with every subject used | Sonnet builder (kok wave 1) | 2026-12-06 |
 | course-wide | all units | reading: Readings and IPA come from the Konkani engine (Wikipedia Phonology table); the inherent vowel is written ɵ, vowel length is not marked in IPA, and च छ ज झ are palatal affricates: confirm | Sonnet builder (kok wave 1) | 2026-12-06 |
+| course-wide | completion words | meaning: kok-4000 to 4494 take the first Wiktionary sense; check unit fit, register and everyday use | Sonnet architect (kok completion) | 2026-12-22 |
 | kok-0138 | kok-first-words | spelling: the first words write where as खैं (khaĩ) but the dictionary and phrasebook have खंय (khaṁy); are both used? | Sonnet builder (kok wave 1) | 2026-12-06 |
 | kok-0136 | kok-first-words | reading: first-words readings such as kidẽ and haya use another convention than the engine (kidēṁ): which should the course keep? | Sonnet builder (kok wave 1) | 2026-12-06 |
 | unit-level | kok-numbers-1-20 | missing: 14, 15, 17, 18 and 21 onward are not in the dictionary pack (only 11, 12, 13, 16, 19, 20); please supply them with a source | Sonnet builder (kok wave 1) | 2026-12-06 |
@@ -1154,4 +1155,3 @@ Facets a deck builder doubts, for a Konkani reviewer. See [README](README.md). R
 | kok-0122 | kok-first-words | reading | stored reading bhayṇ differs from the engine reading bhayaṇ of भयण; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
 | kok-0132 | kok-first-words | reading | stored reading vhoḍ differs from the engine reading vhaḍ of व्हड; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
 | kok-0006 | kok-phrasebook | reading | stored reading kṛpayā differs from the engine reading krupayā of कृपया; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
-| course-wide | all units | meaning | kok-4000 to 4494: first Wiktionary sense, unit chosen by the builder; check unit fit, register and everyday use | Sonnet architect | 2026-12-22 |
