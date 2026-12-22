@@ -1,0 +1,97 @@
+schema: 1
+id: "sd-agriculture"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "agriculture"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2875"
+    target: "مٽي"
+    reading: "miṭī"
+    ipa: "mɪʈiː"
+    phonetic: "[mɪʈˑiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2876"
+    target: "چارو"
+    reading: "cāro"
+    ipa: "t͡ɕɑːroː"
+    phonetic: "[t͡ɕɑːroː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2877"
+    target: "گاه"
+    reading: "gāhu"
+    ipa: "ɡɑːhʊ"
+    phonetic: "[ɡɑːhʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2878"
+    target: "مڃٺ"
+    reading: "majiṭh"
+    ipa: "məd͡ʑɪʈʰ"
+    phonetic: "[məd͡ʑˑɪʈʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2879"
+    target: "ڦار"
+    reading: "phāru"
+    ipa: "pʰɑːrʊ"
+    phonetic: "[pʰɑːrʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ڦار آهي"
+        reading: "hī phāru āhe"
+        ipa: "hiː pʰɑːrʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو ڦار آهي"
+        reading: "hī muṁhiñjo phāru āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː pʰɑːrʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2880"
+    target: "جوئر"
+    reading: "jor"
+    ipa: "d͡ʑoːr"
+    phonetic: "[d͡ʑoːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2881"
+    target: "کوٽڻ"
+    reading: "khoṭaṇu"
+    ipa: "kʰoːʈəɳʊ"
+    phonetic: "[kʰoːʈəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

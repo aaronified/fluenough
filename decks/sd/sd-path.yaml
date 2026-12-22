@@ -53,7 +53,7 @@ units:
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Sindhi on the theme pronouns and people words" } }
   - decks: ["sd-family", "*"]
-    words: 27
+    words: 40
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Sindhi on the theme family" } }
     reading_passages:
@@ -83,9 +83,9 @@ units:
     reading_passages:
       - { id: "script-vowel-marks-text", text: { "en": "A short written text in Sindhi showing vowel marks" } }
   - decks: ["sd-about-me", "*"]
-    words: 8
+    words: 26
   - decks: ["sd-everyday-verbs", "*"]
-    words: 36
+    words: 41
   - decks: ["sd-adverbs", "*"]
     words: 54
   - decks: ["sd-quantities", "*"]
@@ -98,11 +98,11 @@ units:
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Sindhi showing be verb" } }
   - decks: ["sd-describing", "*"]
-    words: 43
+    words: 66
   - decks: ["sd-time", "*"]
-    words: 19
+    words: 28
   - decks: ["sd-location", "*"]
-    words: 15
+    words: 17
   - decks: ["sd-grammar-postpositions", "sd-grammar-postpositions-sentences"]
     words: 0
     grammar: ["postpositions"]
@@ -111,13 +111,13 @@ units:
     reading_passages:
       - { id: "grammar-postpositions-text", text: { "en": "A short written text in Sindhi showing postpositions" } }
   - decks: ["sd-more-verbs", "*"]
-    words: 35
+    words: 42
   - decks: ["sd-work", "*"]
-    words: 21
+    words: 22
   - decks: ["sd-numbers-big", "*"]
-    words: 14
+    words: 17
   - decks: ["sd-food", "*"]
-    words: 69
+    words: 81
   - decks: ["sd-grammar-gender-agreement", "sd-grammar-gender-agreement-sentences"]
     words: 0
     grammar: ["gender-agreement"]
@@ -126,7 +126,7 @@ units:
     reading_passages:
       - { id: "grammar-gender-agreement-text", text: { "en": "A short written text in Sindhi showing gender agreement" } }
   - decks: ["sd-groceries", "*"]
-    words: 17
+    words: 26
   - decks: ["sd-market", "*"]
     words: 8
   - decks: ["sd-directions", "*"]
@@ -141,11 +141,11 @@ units:
   - decks: ["sd-transport", "*"]
     words: 9
   - decks: ["sd-body", "*"]
-    words: 30
+    words: 52
   - decks: ["sd-places", "*"]
     words: 46
   - decks: ["sd-things", "*"]
-    words: 42
+    words: 54
   - decks: ["sd-grammar-imperatives", "sd-grammar-imperatives-sentences"]
     words: 0
     grammar: ["imperatives"]
@@ -154,28 +154,32 @@ units:
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Sindhi showing imperative" } }
   - decks: ["sd-home", "*"]
-    words: 21
+    words: 42
   - decks: ["sd-clothes", "*"]
     words: 28
   - decks: ["sd-animals", "*"]
-    words: 32
+    words: 59
     milestone: "A1"
-  - planned: { id: "sd-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["sd-daily-life", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Sindhi on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Sindhi on the theme a day" } }
-  - planned: { id: "sd-weather", theme: "weather", words: 46 }
+  - decks: ["sd-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Sindhi on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Sindhi on the theme weather" } }
-  - planned: { id: "sd-calendar", theme: "calendar", words: 15 }
+  - decks: ["sd-calendar", "*"]
+    words: 35
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Sindhi on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Sindhi on the theme calendar" } }
-  - planned: { id: "sd-festivals", theme: "festivals", words: 41 }
+  - decks: ["sd-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Sindhi on the theme festivals" } }
     reading_passages:
@@ -185,12 +189,14 @@ units:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Sindhi showing past tense, ergative agreement" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Sindhi showing past tense, ergative agreement" } }
-  - planned: { id: "sd-shopping", theme: "shopping", words: 57 }
+  - decks: ["sd-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Sindhi on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Sindhi on the theme shopping" } }
-  - planned: { id: "sd-illness", theme: "illness", words: 51 }
+  - decks: ["sd-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Sindhi on the theme illness" } }
     reading_passages:
@@ -205,17 +211,20 @@ units:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Sindhi showing future" } }
     reading_passages:
       - { id: "grammar-future-text", text: { "en": "A short written text in Sindhi showing future" } }
-  - planned: { id: "sd-cooking", theme: "cooking", words: 51 }
+  - decks: ["sd-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Sindhi on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Sindhi on the theme cooking" } }
-  - planned: { id: "sd-help", theme: "help", words: 6 }
+  - decks: ["sd-help", "*"]
+    words: 9
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Sindhi on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Sindhi on the theme help" } }
-  - planned: { id: "sd-school", theme: "school", words: 57 }
+  - decks: ["sd-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Sindhi on the theme school" } }
     reading_passages:
@@ -225,22 +234,26 @@ units:
       - { id: "grammar-oblique-case-heard", text: { "en": "A short spoken passage in Sindhi showing oblique case" } }
     reading_passages:
       - { id: "grammar-oblique-case-text", text: { "en": "A short written text in Sindhi showing oblique case" } }
-  - planned: { id: "sd-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["sd-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Sindhi on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Sindhi on the theme hobbies" } }
-  - planned: { id: "sd-chores", theme: "chores", words: 46 }
+  - decks: ["sd-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Sindhi on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Sindhi on the theme chores" } }
-  - planned: { id: "sd-appearance", theme: "appearance", words: 56 }
+  - decks: ["sd-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Sindhi on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Sindhi on the theme appearance" } }
-  - planned: { id: "sd-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["sd-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Sindhi on the theme more daily actions" } }
     reading_passages:
@@ -250,17 +263,20 @@ units:
       - { id: "grammar-compound-verbs-heard", text: { "en": "A short spoken passage in Sindhi showing compound verbs" } }
     reading_passages:
       - { id: "grammar-compound-verbs-text", text: { "en": "A short written text in Sindhi showing compound verbs" } }
-  - planned: { id: "sd-phone", theme: "phone", words: 46 }
+  - decks: ["sd-phone", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Sindhi on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Sindhi on the theme phone" } }
-  - planned: { id: "sd-journey", theme: "journey", words: 62 }
+  - decks: ["sd-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Sindhi on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Sindhi on the theme journey" } }
-  - planned: { id: "sd-nature", theme: "nature", words: 56 }
+  - decks: ["sd-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Sindhi on the theme nature" } }
     reading_passages:
@@ -270,38 +286,45 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Sindhi showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Sindhi showing comparison" } }
-  - planned: { id: "sd-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["sd-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Sindhi on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Sindhi on the theme describing a room" } }
-  - planned: { id: "sd-workplace", theme: "workplace", words: 51 }
+  - decks: ["sd-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Sindhi on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Sindhi on the theme workplace" } }
-  - planned: { id: "sd-geography", theme: "geography", words: 51 }
+  - decks: ["sd-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Sindhi on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Sindhi on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "sd-health", theme: "health", words: 62 }
+  - decks: ["sd-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Sindhi on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Sindhi on the theme health" } }
-  - planned: { id: "sd-feelings", theme: "feelings", words: 62 }
+  - decks: ["sd-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Sindhi on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Sindhi on the theme feelings" } }
-  - planned: { id: "sd-news", theme: "news", words: 62 }
+  - decks: ["sd-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Sindhi on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Sindhi on the theme news" } }
-  - planned: { id: "sd-opinions", theme: "opinions", words: 57 }
+  - decks: ["sd-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Sindhi on the theme opinions" } }
     reading_passages:
@@ -311,22 +334,26 @@ units:
       - { id: "grammar-subjunctive-heard", text: { "en": "A short spoken passage in Sindhi showing subjunctive" } }
     reading_passages:
       - { id: "grammar-subjunctive-text", text: { "en": "A short written text in Sindhi showing subjunctive" } }
-  - planned: { id: "sd-travel", theme: "travel", words: 62 }
+  - decks: ["sd-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Sindhi on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Sindhi on the theme travel" } }
-  - planned: { id: "sd-services", theme: "services", words: 51 }
+  - decks: ["sd-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Sindhi on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Sindhi on the theme services" } }
-  - planned: { id: "sd-government", theme: "government", words: 46 }
+  - decks: ["sd-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Sindhi on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Sindhi on the theme government" } }
-  - planned: { id: "sd-technology", theme: "technology", words: 56 }
+  - decks: ["sd-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Sindhi on the theme technology" } }
     reading_passages:
@@ -336,17 +363,20 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Sindhi showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Sindhi showing relative clauses" } }
-  - planned: { id: "sd-careers", theme: "careers", words: 56 }
+  - decks: ["sd-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Sindhi on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Sindhi on the theme careers" } }
-  - planned: { id: "sd-environment", theme: "environment", words: 56 }
+  - decks: ["sd-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Sindhi on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Sindhi on the theme environment" } }
-  - planned: { id: "sd-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["sd-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Sindhi on the theme agriculture" } }
     reading_passages:
@@ -356,22 +386,26 @@ units:
       - { id: "grammar-passive-heard", text: { "en": "A short spoken passage in Sindhi showing passive" } }
     reading_passages:
       - { id: "grammar-passive-text", text: { "en": "A short written text in Sindhi showing passive" } }
-  - planned: { id: "sd-cinema", theme: "cinema", words: 62 }
+  - decks: ["sd-cinema", "*"]
+    words: 62
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Sindhi on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Sindhi on the theme cinema" } }
-  - planned: { id: "sd-arts", theme: "arts", words: 51 }
+  - decks: ["sd-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Sindhi on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Sindhi on the theme arts" } }
-  - planned: { id: "sd-history", theme: "history", words: 51 }
+  - decks: ["sd-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Sindhi on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Sindhi on the theme history" } }
-  - planned: { id: "sd-weddings", theme: "weddings", words: 51 }
+  - decks: ["sd-weddings", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Sindhi on the theme weddings" } }
     reading_passages:
@@ -381,22 +415,26 @@ units:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Sindhi showing conditional clauses" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Sindhi showing conditional clauses" } }
-  - planned: { id: "sd-sports", theme: "sports", words: 46 }
+  - decks: ["sd-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Sindhi on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Sindhi on the theme sports" } }
-  - planned: { id: "sd-relationships", theme: "relationships", words: 51 }
+  - decks: ["sd-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Sindhi on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Sindhi on the theme relationships" } }
-  - planned: { id: "sd-housing", theme: "housing", words: 46 }
+  - decks: ["sd-housing", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Sindhi on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Sindhi on the theme housing" } }
-  - planned: { id: "sd-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["sd-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Sindhi on the theme emergencies" } }
     reading_passages:
@@ -406,17 +444,20 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Sindhi showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Sindhi showing reported speech" } }
-  - planned: { id: "sd-law", theme: "law", words: 41 }
+  - decks: ["sd-law", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Sindhi on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Sindhi on the theme law" } }
-  - planned: { id: "sd-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["sd-verbs-4", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Sindhi on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Sindhi on the theme story actions" } }
-  - planned: { id: "sd-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["sd-abstract-words", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Sindhi on the theme ideas and values" } }
     reading_passages:

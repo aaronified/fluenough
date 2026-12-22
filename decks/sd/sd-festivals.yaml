@@ -1,0 +1,610 @@
+schema: 1
+id: "sd-festivals"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "festivals"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2586"
+    target: "ڳڀڻ"
+    reading: "ḡabhiṇi"
+    ipa: "ɠəbʱɪɳɪ"
+    phonetic: "[ɠəbʱˑɪɳˑɪ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2587"
+    target: "عيد"
+    reading: "īd"
+    ipa: "iːd̪"
+    phonetic: "[iːd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2588"
+    target: "خدا"
+    reading: "k͟hudā"
+    ipa: "xʊd̪ɑː"
+    phonetic: "[xʊd̪ˑɑː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2589"
+    target: "هولي"
+    reading: "holī"
+    ipa: "hoːliː"
+    phonetic: "[hoːliː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2590"
+    target: "اسلام"
+    reading: "islāmu"
+    ipa: "ɪslɑːmʊ"
+    phonetic: "[ɪslɑːmʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2591"
+    target: "قرآن"
+    reading: "qurānu"
+    ipa: "qʊrɑːnʊ"
+    phonetic: "[qʊrˑɑːnʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2592"
+    target: "شو"
+    reading: "śio"
+    ipa: "ʃɪoː"
+    phonetic: "[ʃɪoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2593"
+    target: "تهاڙو"
+    reading: "tihāṛo"
+    ipa: "t̪ɪhɑːɽoː"
+    phonetic: "[t̪ɪhˑɑːɽoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي تهاڙو آهي"
+        reading: "hī tihāṛo āhe"
+        ipa: "hiː t̪ɪhɑːɽoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو تهاڙو آهي"
+        reading: "hī muṁhiñjo tihāṛo āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː t̪ɪhɑːɽoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2594"
+    target: "اوتار"
+    reading: "otār"
+    ipa: "oːt̪ɑːr"
+    phonetic: "[oːt̪ɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي اوتار آهي"
+        reading: "hī otār āhe"
+        ipa: "hiː oːt̪ɑːr ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2595"
+    target: "ڄم"
+    reading: "j̄amu"
+    ipa: "ʄəmʊ"
+    phonetic: "[ʄəmˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2596"
+    target: "تاجپوشي"
+    reading: "tājapośī"
+    ipa: "t̪ɑːd͡ʑəpoːʃiː"
+    phonetic: "[t̪ɑːd͡ʑəpˑoːʃiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2597"
+    target: "ريت"
+    reading: "rīti"
+    ipa: "riːt̪ɪ"
+    phonetic: "[riːt̪ɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2598"
+    target: "راڪس"
+    reading: "rākasu"
+    ipa: "rɑːkəsʊ"
+    phonetic: "[rɑːkəsˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي راڪس آهي"
+        reading: "hī rākasu āhe"
+        ipa: "hiː rɑːkəsʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو راڪس آهي"
+        reading: "hī muṁhiñjo rākasu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː rɑːkəsʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2599"
+    target: "ڏياري"
+    reading: "d̄iyārī"
+    ipa: "ɗɪjɑːriː"
+    phonetic: "[ɗɪjˑɑːriː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2600"
+    target: "روزو"
+    reading: "rozo"
+    ipa: "roːzoː"
+    phonetic: "[roːzoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي روزو آهي"
+        reading: "hī rozo āhe"
+        ipa: "hiː roːzoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو روزو آهي"
+        reading: "hī muṁhiñjo rozo āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː roːzoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2601"
+    target: "ضيافت"
+    reading: "ziyafat"
+    ipa: "zɪjəfət̪"
+    phonetic: "[zɪjˑəfˑət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ضيافت آهي"
+        reading: "hī ziyafat āhe"
+        ipa: "hiː zɪjəfət̪ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي ضيافت آهي"
+        reading: "hī muṁhiñjī ziyafat āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː zɪjəfət̪ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2602"
+    target: "جنازو"
+    reading: "janāzo"
+    ipa: "d͡ʑənɑːzoː"
+    phonetic: "[d͡ʑənˑɑːzoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي جنازو آهي"
+        reading: "hī janāzo āhe"
+        ipa: "hiː d͡ʑənɑːzoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو جنازو آهي"
+        reading: "hī muṁhiñjo janāzo āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː d͡ʑənɑːzoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2603"
+    target: "ڀڳوان"
+    reading: "bhaḡavānu"
+    ipa: "bʱəɠəʋɑːnʊ"
+    phonetic: "[bʱəɠˑəʋɑːnʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ڀڳوان آهي"
+        reading: "hī bhaḡavānu āhe"
+        ipa: "hiː bʱəɠəʋɑːnʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو ڀڳوان آهي"
+        reading: "hī muṁhiñjo bhaḡavānu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː bʱəɠəʋɑːnʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2604"
+    target: "پرڀو"
+    reading: "prabhū"
+    ipa: "prəbʱuː"
+    phonetic: "[prəbʱˑuː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي پرڀو آهي"
+        reading: "hī prabhū āhe"
+        ipa: "hiː prəbʱuː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو پرڀو آهي"
+        reading: "hī muṁhiñjo prabhū āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː prəbʱuː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2605"
+    target: "ايشور"
+    reading: "īśvaru"
+    ipa: "iːʃʋərʊ"
+    phonetic: "[iːʃʋərˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ايشور آهي"
+        reading: "hī īśvaru āhe"
+        ipa: "hiː iːʃʋərʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو ايشور آهي"
+        reading: "hī muṁhiñjo īśvaru āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː iːʃʋərʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2606"
+    target: "ديوي"
+    reading: "devī"
+    ipa: "d̪eːʋiː"
+    phonetic: "[d̪eːʋiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ديوي آهي"
+        reading: "hī devī āhe"
+        ipa: "hiː d̪eːʋiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي ديوي آهي"
+        reading: "hī muṁhiñjī devī āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː d̪eːʋiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2607"
+    target: "جنت"
+    reading: "janat"
+    ipa: "d͡ʑənət̪"
+    phonetic: "[d͡ʑənˑət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2608"
+    target: "بت"
+    reading: "butu"
+    ipa: "bʊt̪ʊ"
+    phonetic: "[bʊt̪ˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي بت آهي"
+        reading: "hī butu āhe"
+        ipa: "hiː bʊt̪ʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو بت آهي"
+        reading: "hī muṁhiñjo butu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː bʊt̪ʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2609"
+    target: "امام"
+    reading: "imāmu"
+    ipa: "ɪmɑːmʊ"
+    phonetic: "[ɪmˑɑːmʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي امام آهي"
+        reading: "hī imāmu āhe"
+        ipa: "hiː ɪmɑːmʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو امام آهي"
+        reading: "hī muṁhiñjo imāmu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː ɪmɑːmʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2610"
+    target: "يسوع"
+    reading: "yasū"
+    ipa: "jəsuː"
+    phonetic: "[jəsˑuː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2611"
+    target: "يهودي"
+    reading: "yahūdī"
+    ipa: "jəhuːd̪iː"
+    phonetic: "[jəhˑuːd̪iː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي يهودي آهي"
+        reading: "hī yahūdī āhe"
+        ipa: "hiː jəhuːd̪iː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو يهودي آهي"
+        reading: "hī muṁhiñjo yahūdī āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː jəhuːd̪iː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2612"
+    target: "معجزو"
+    reading: "mujizo"
+    ipa: "mʊd͡ʑɪzoː"
+    phonetic: "[mʊd͡ʑˑɪzˑoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي معجزو آهي"
+        reading: "hī mujizo āhe"
+        ipa: "hiː mʊd͡ʑɪzoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو معجزو آهي"
+        reading: "hī muṁhiñjo mujizo āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː mʊd͡ʑɪzoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2613"
+    target: "دعا"
+    reading: "duā"
+    ipa: "d̪ʊɑː"
+    phonetic: "[d̪ʊɑː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي دعا آهي"
+        reading: "hī duā āhe"
+        ipa: "hiː d̪ʊɑː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي دعا آهي"
+        reading: "hī muṁhiñjī duā āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː d̪ʊɑː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2614"
+    target: "نماز"
+    reading: "nimāz"
+    ipa: "nɪmɑːz"
+    phonetic: "[nɪmˑɑːz]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي نماز آهي"
+        reading: "hī nimāz āhe"
+        ipa: "hiː nɪmɑːz ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي نماز آهي"
+        reading: "hī muṁhiñjī nimāz āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː nɪmɑːz ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2615"
+    target: "ثواب"
+    reading: "savābu"
+    ipa: "səʋɑːbʊ"
+    phonetic: "[səʋɑːbʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2616"
+    target: "ٻل"
+    reading: "b̄ali"
+    ipa: "ɓəlɪ"
+    phonetic: "[ɓəlˑɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2617"
+    target: "قربان"
+    reading: "qurabānu"
+    ipa: "qʊrəbɑːnʊ"
+    phonetic: "[qʊrˑəbˑɑːnʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي قربان آهي"
+        reading: "hī qurabānu āhe"
+        ipa: "hiː qʊrəbɑːnʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو قربان آهي"
+        reading: "hī muṁhiñjo qurabānu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː qʊrəbɑːnʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2618"
+    target: "سحري"
+    reading: "sahrī"
+    ipa: "səhriː"
+    phonetic: "[səhriː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2619"
+    target: "عبادت"
+    reading: "ibādat"
+    ipa: "ɪbɑːd̪ət̪"
+    phonetic: "[ɪbˑɑːd̪ət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

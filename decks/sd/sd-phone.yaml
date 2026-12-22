@@ -1,0 +1,70 @@
+schema: 1
+id: "sd-phone"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "phone"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2867"
+    target: "سنيهو"
+    reading: "saneho"
+    ipa: "səneːhoː"
+    phonetic: "[sənˑeːhoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي سنيهو آهي"
+        reading: "hī saneho āhe"
+        ipa: "hiː səneːhoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو سنيهو آهي"
+        reading: "hī muṁhiñjo saneho āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː səneːhoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2868"
+    target: "فون"
+    reading: "fonu"
+    ipa: "foːnʊ"
+    phonetic: "[foːnʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي فون آهي"
+        reading: "hī fonu āhe"
+        ipa: "hiː foːnʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو فون آهي"
+        reading: "hī muṁhiñjo fonu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː foːnʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2869"
+    target: "ڳالهه"
+    reading: "ḡālhi"
+    ipa: "ɠɑːlʱɪ"
+    phonetic: "[ɠɑːlʱɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

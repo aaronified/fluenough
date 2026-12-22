@@ -1,0 +1,136 @@
+schema: 1
+id: "sd-illness"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "illness"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2280"
+    target: "چيچڪ"
+    reading: "cīcak"
+    ipa: "t͡ɕiːt͡ɕək"
+    phonetic: "[t͡ɕiːt͡ɕək]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2281"
+    target: "پيپ"
+    reading: "pīp"
+    ipa: "piːp"
+    phonetic: "[piːp]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2282"
+    target: "طبو"
+    reading: "tibo"
+    ipa: "t̪ɪboː"
+    phonetic: "[t̪ɪbˑoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2283"
+    target: "دوا"
+    reading: "davā"
+    ipa: "d̪əʋɑː"
+    phonetic: "[d̪əʋɑː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2284"
+    target: "سور"
+    reading: "sor"
+    ipa: "soːr"
+    phonetic: "[soːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2285"
+    target: "گوري"
+    reading: "gorī"
+    ipa: "ɡoːriː"
+    phonetic: "[ɡoːriː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي گوري آهي"
+        reading: "hī gorī āhe"
+        ipa: "hiː ɡoːriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي گوري آهي"
+        reading: "hī muṁhiñjī gorī āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː ɡoːriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2286"
+    target: "علاج"
+    reading: "'ilāju"
+    ipa: "ʔɪlɑːd͡ʑʊ"
+    phonetic: "[ʔɪlˑɑːd͡ʑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي علاج آهي"
+        reading: "hī 'ilāju āhe"
+        ipa: "hiː ʔɪlɑːd͡ʑʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو علاج آهي"
+        reading: "hī muṁhiñjo 'ilāju āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː ʔɪlɑːd͡ʑʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2287"
+    target: "تدارڪ"
+    reading: "utadāruk"
+    ipa: "ʊt̪əd̪ɑːrʊk"
+    phonetic: "[ʊt̪ˑəd̪ˑɑːrʊk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي تدارڪ آهي"
+        reading: "hī utadāruk āhe"
+        ipa: "hiː ʊt̪əd̪ɑːrʊk ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو تدارڪ آهي"
+        reading: "hī muṁhiñjo utadāruk āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː ʊt̪əd̪ɑːrʊk ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }

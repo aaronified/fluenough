@@ -1,0 +1,59 @@
+schema: 1
+id: "sd-cinema"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "cinema"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2891"
+    target: "فلم"
+    reading: "film"
+    ipa: "fɪlm"
+    phonetic: "[fɪlm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي فلم آهي"
+        reading: "hī film āhe"
+        ipa: "hiː fɪlm ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي فلم آهي"
+        reading: "hī muṁhiñjī film āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː fɪlm ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2892"
+    target: "جادوگر"
+    reading: "jādūgaru"
+    ipa: "d͡ʑɑːd̪uːɡərʊ"
+    phonetic: "[d͡ʑɑːd̪uːɡərˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي جادوگر آهي"
+        reading: "hī jādūgaru āhe"
+        ipa: "hiː d͡ʑɑːd̪uːɡərʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو جادوگر آهي"
+        reading: "hī muṁhiñjo jādūgaru āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː d͡ʑɑːd̪uːɡərʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }

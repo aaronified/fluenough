@@ -1,0 +1,44 @@
+schema: 1
+id: "sd-technology"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "technology"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2870"
+    target: "اعداد"
+    reading: "ā'dād"
+    ipa: "ɑːʔd̪ɑːd̪"
+    phonetic: "[ɑːʔd̪ɑːd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2871"
+    target: "اعدادخانو"
+    reading: "ā'dādk͟hāno"
+    ipa: "ɑːʔd̪ɑːd̪xɑːnoː"
+    phonetic: "[ɑːʔd̪ɑːd̪xɑːnoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي اعدادخانو آهي"
+        reading: "hī ā'dādk͟hāno āhe"
+        ipa: "hiː ɑːʔd̪ɑːd̪xɑːnoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو اعدادخانو آهي"
+        reading: "hī muṁhiñjo ā'dādk͟hāno āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː ɑːʔd̪ɑːd̪xɑːnoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }

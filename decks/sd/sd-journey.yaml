@@ -1,0 +1,73 @@
+schema: 1
+id: "sd-journey"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "journey"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2629"
+    target: "سمنڊ بيزار"
+    reading: "samuṇḍ bīzār"
+    ipa: "səmʊɳɖ biːzɑːr"
+    phonetic: "[səmˑʊɳɖ biːzɑːr]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "سمنڊ", ref: "sd-3121" }
+      - { word: "بيزار", base: "بيزار", reading: "bīzār" }
+  - id: "sd-2630"
+    target: "ڪاروان"
+    reading: "kārvāṁ"
+    ipa: "kɑːrʋɑ̃ː"
+    phonetic: "[kɑːrʋɑ̃ː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ڪاروان آهي"
+        reading: "hī kārvāṁ āhe"
+        ipa: "hiː kɑːrʋɑ̃ː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2631"
+    target: "اڏام"
+    reading: "ud̄ām"
+    ipa: "ʊɗɑːm"
+    phonetic: "[ʊɗˑɑːm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي اڏام آهي"
+        reading: "hī ud̄ām āhe"
+        ipa: "hiː ʊɗɑːm ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي اڏام آهي"
+        reading: "hī muṁhiñjī ud̄ām āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː ʊɗɑːm ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2632"
+    target: "حج"
+    reading: "haj"
+    ipa: "həd͡ʑ"
+    phonetic: "[həd͡ʑ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

@@ -1,0 +1,176 @@
+schema: 1
+id: "sd-government"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "government"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2237"
+    target: "اتاشي"
+    reading: "ātāśī"
+    ipa: "ɑːt̪ɑːʃiː"
+    phonetic: "[ɑːt̪ɑːʃiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2238"
+    target: "ٻڌي"
+    reading: "b̄udhī"
+    ipa: "ɓʊd̪ʱiː"
+    phonetic: "[ɓʊd̪ʱˑiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2239"
+    target: "اقتصادي"
+    reading: "iqtisādī"
+    ipa: "ɪqt̪ɪsɑːd̪iː"
+    phonetic: "[ɪqt̪ɪsˑɑːd̪iː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2240"
+    target: "سياسي"
+    reading: "siyāsī"
+    ipa: "sɪjɑːsiː"
+    phonetic: "[sɪjˑɑːsiː]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2241"
+    target: "انتظاميه"
+    reading: "āṁtzāme"
+    ipa: "ɑ̃ːt̪zɑːmeː"
+    phonetic: "[ɑ̃ːt̪zɑːmeː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2242"
+    target: "بيگ"
+    reading: "begu"
+    ipa: "beːɡʊ"
+    phonetic: "[beːɡʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي بيگ آهي"
+        reading: "hī begu āhe"
+        ipa: "hiː beːɡʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو بيگ آهي"
+        reading: "hī muṁhiñjo begu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː beːɡʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2243"
+    target: "معيشت"
+    reading: "ma'īśita"
+    ipa: "məʔiːʃɪt̪ə"
+    phonetic: "[məʔiːʃɪt̪ˑə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2244"
+    target: "سفارت"
+    reading: "sifārat"
+    ipa: "sɪfɑːrət̪"
+    phonetic: "[sɪfˑɑːrət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي سفارت آهي"
+        reading: "hī sifārat āhe"
+        ipa: "hiː sɪfɑːrət̪ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2245"
+    target: "آزادي"
+    reading: "āzādī"
+    ipa: "ɑːzɑːd̪iː"
+    phonetic: "[ɑːzɑːd̪iː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2246"
+    target: "حڪومت"
+    reading: "hukūmata"
+    ipa: "hʊkuːmət̪ə"
+    phonetic: "[hʊkˑuːmət̪ˑə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2247"
+    target: "پرڌان منتري"
+    reading: "pradhān mantrī"
+    ipa: "prəd̪ʱɑːn mənt̪riː"
+    phonetic: "[prəd̪ʱˑɑːn mənt̪riː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "پرڌان", base: "پرڌان", reading: "pradhān" }
+      - { word: "منتري", base: "منتري", reading: "mantrī" }
+    examples:
+      - target: "هي پرڌان منتري آهي"
+        reading: "hī pradhān mantrī āhe"
+        ipa: "hiː prəd̪ʱɑːn mənt̪riː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "پرڌان", base: "پرڌان", reading: "pradhān" }
+          - { word: "منتري", base: "منتري", reading: "mantrī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو پرڌان منتري آهي"
+        reading: "hī muṁhiñjo pradhān mantrī āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː prəd̪ʱɑːn mənt̪riː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "پرڌان", base: "پرڌان", reading: "pradhān" }
+          - { word: "منتري", base: "منتري", reading: "mantrī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2248"
+    target: "ايڪتا"
+    reading: "ekitā"
+    ipa: "eːkɪt̪ɑː"
+    phonetic: "[eːkɪt̪ˑɑː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
