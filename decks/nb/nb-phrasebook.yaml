@@ -316,22 +316,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "er", ref: "nb-0177" }, { word: "på", ref: "nb-0464" }, { word: "ferie", base: "ferie" }]
-  - id: "nb-14626"
-    target: "Jeg mistet nøkkelen min."
-    pos: "phrase"
-    tags: ["situation"]
-    phrasebook: true
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "mistet", base: "miste" }, { word: "nøkkelen", ref: "nb-0857" }, { word: "min", ref: "nb-0053" }]
-  - id: "nb-14627"
-    target: "Jeg har en dobbeltseng."
-    pos: "phrase"
-    tags: ["situation"]
-    phrasebook: true
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "har", ref: "nb-0178" }, { word: "en", ref: "nb-0125" }, { word: "dobbeltseng", base: "dobbeltseng" }]
   - id: "nb-14628"
     target: "Jeg trenger et frimerke."
     pos: "phrase"
@@ -452,14 +436,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Kan", ref: "nb-0189" }, { word: "du", ref: "nb-0004" }, { word: "hjelpe", ref: "nb-0202" }, { word: "oss", ref: "nb-0051" }]
-  - id: "nb-14643"
-    target: "Jeg forstår ikke."
-    pos: "phrase"
-    tags: ["situation"]
-    phrasebook: true
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "forstår", ref: "nb-0227" }, { word: "ikke", ref: "nb-0253" }]
   - id: "nb-14644"
     target: "Hva betyr det?"
     pos: "phrase"
@@ -500,3 +476,27 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: [{ word: "Bra", ref: "nb-0008" }, { word: "jobbet", ref: "nb-0214" }]
+  - id: "nb-14649"
+    target: "Har du et ledig rom?"
+    pos: "phrase"
+    tags: ["situation"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "du", ref: "nb-0004" }, { word: "et", ref: "nb-0125" }, { word: "ledig", ref: "nb-0397" }, { word: "rom", ref: "nb-0896" }]
+  - id: "nb-14650"
+    target: "Jeg trenger et dobbeltrom."
+    pos: "phrase"
+    tags: ["situation"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "trenger", ref: "nb-0200" }, { word: "et", ref: "nb-0125" }, { word: "dobbeltrom", base: "dobbeltrom" }]
+  - id: "nb-14651"
+    target: "Når bør vi sjekke ut?"
+    pos: "phrase"
+    tags: ["situation"]
+    phrasebook: true
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Når", ref: "nb-0035" }, { word: "bør", base: "burde" }, { word: "vi", ref: "nb-0043" }, { word: "sjekke", ref: "nb-2782" }, { word: "ut", ref: "nb-0279" }]

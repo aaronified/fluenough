@@ -105,7 +105,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "en", ref: "nb-0125" }, { word: "gang", ref: "nb-0901" }]
+    bases: [{ word: "en", ref: "nb-0125" }, { word: "gang", base: "gang" }]
   - id: "nb-14368"
     target: "der borte"
     pos: "phrase"
@@ -208,7 +208,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "og", ref: "nb-0005" }, { word: "grunn", ref: "nb-0406" }]
+    bases: [{ word: "og", ref: "nb-0005" }, { word: "grunn", base: "grunn" }]
   - id: "nb-14381"
     target: "på nytt"
     pos: "phrase"
@@ -311,7 +311,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "den", ref: "nb-0041" }, { word: "gang", ref: "nb-0901" }]
+    bases: [{ word: "den", ref: "nb-0041" }, { word: "gang", base: "gang" }]
   - id: "nb-14394"
     target: "i land"
     pos: "phrase"
@@ -451,7 +451,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "gang", ref: "nb-0901" }, { word: "på", ref: "nb-0464" }]
+    bases: [{ word: "gang", base: "gang" }, { word: "på", ref: "nb-0464" }]
   - id: "nb-14412"
     target: "med en gang"
     pos: "phrase"
@@ -459,7 +459,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "med", ref: "nb-0300" }, { word: "en", ref: "nb-0125" }, { word: "gang", ref: "nb-0901" }]
+    bases: [{ word: "med", ref: "nb-0300" }, { word: "en", ref: "nb-0125" }, { word: "gang", base: "gang" }]
   - id: "nb-14413"
     target: "opp ned"
     pos: "phrase"
@@ -523,7 +523,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "gang", ref: "nb-0901" }]
+    bases: [{ word: "gang", base: "gang" }]
   - id: "nb-14421"
     target: "i overmorgen"
     pos: "phrase"
@@ -705,7 +705,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "for", ref: "nb-0301" }, { word: "den", ref: "nb-0041" }, { word: "saks", ref: "nb-0886" }, { word: "skyld", base: "skyld" }]
+    bases: [{ word: "for", ref: "nb-0301" }, { word: "den", ref: "nb-0041" }, { word: "saks", ref: "nb-0871" }, { word: "skyld", base: "skyld" }]
   - id: "nb-14444"
     target: "døgnet rundt"
     pos: "phrase"

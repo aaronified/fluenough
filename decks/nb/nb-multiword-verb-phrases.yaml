@@ -233,7 +233,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "ta", ref: "nb-0193" }, { word: "vare", ref: "nb-0715" }, { word: "på", ref: "nb-0464" }]
+    bases: [{ word: "ta", ref: "nb-0193" }, { word: "vare", base: "vare" }, { word: "på", ref: "nb-0464" }]
   - id: "nb-14331"
     target: "ta på alvor"
     pos: "phrase"
@@ -401,7 +401,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "komme", ref: "nb-0181" }, { word: "gang", ref: "nb-0901" }]
+    bases: [{ word: "komme", ref: "nb-0181" }, { word: "gang", base: "gang" }]
   - id: "nb-14354"
     target: "ha det godt"
     pos: "phrase"
