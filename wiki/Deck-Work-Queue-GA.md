@@ -94,3 +94,19 @@ Why anything is short or left out:
 - Situations: 13 of the app's 14 icons (no `post`: no letter or stamp card).
 - Culture: not built. English Wikipedia's API returned 429 for this container's shared address for over an hour, with backoff, on every endpoint (api, REST, Wikidata); only 24 food items (title, Irish title and first sentence) were fetched before the block. ga.wikipedia answers, but its first sentences are Irish, not the English the cards need. Method (as Basque): card = Irish Wikipedia title, English = first sentence of the English article, 4 decks of 18 (food, places, arts and sport, history and folklore). Retry when the limit lifts; item lists are in the session scratch folder.
 - Thin word units (not re-glossed from further senses): phone 6 of 46, careers 1 of 56, technology 4 of 56, law 3 of 41, news 11 of 62, opinions 6 of 57; cinema and abstract words stay planned.
+
+## 7. Culture (2026-12-22)
+
+**Wikimedia dumps (owner, 2026-12-22: "Yes")** to "Do you want to allow sessions to use the official Wikimedia dumps when the API rate-limits them?" (relayed by the orchestrator session). Sources: enwiki multistream of 2026-12-03 (by byte range) and gawiki `page` and `langlinks` of 2026-12-01, from dumps.wikimedia.org; no mirrors.
+
+Merged: #2310, 4 culture decks of 18 cards (`ga-6500` to `ga-6571`: food and drink, places, sport/music/crafts, history and folklore) and 9 creators. Card = Irish Wikipedia title; meaning = first sentence of the English article.
+
+| Measure | Before | After |
+|---|---|---|
+| Culture cards | 0 of 72 | 72 of 72 |
+| B1 planned words written | 1,168 of 2,849 | 1,168 of 2,849 |
+| Grammar topics taught | 12 of 18 | 12 of 18 |
+
+`B1Progress` does not count culture, so its figures do not change.
+
+Left out: articles with no Irish title (Champ, white pudding, Irish whiskey, full breakfast, Burren, Beltane and others), sentences that did not strip cleanly from the markup (Newgrange, Skellig Michael, Aran Islands, Croagh Patrick, River Shannon, bodhrán and others), and the creator Tomás Ó Criomhthain (first sentence lost its subject). For an Irish speaker: `docs/review-queue/ga.md`.
