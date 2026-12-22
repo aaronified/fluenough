@@ -1,0 +1,20 @@
+schema: 1
+id: "ne-en-relationships-sentences"
+kind: "layer"
+core: "ne-relationships-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Relationships: neighbours, friends and thank-you notes: short sentences"
+license: "CC-BY-SA-4.0"
+description: "Short sentences from Tatoeba with words of this unit. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ne-7095":
+    native: "Happy birthday, Grandma."
+  "ne-7096":
+    native: "Grandma passed away."
+    bases:
+      "बित्नुभयो": { meaning: "to pass away" }
+  "ne-7097":
+    native: "I've got a six-year-old son."
+    bases:
+      "वर्षको": { meaning: "year" }

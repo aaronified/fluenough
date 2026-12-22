@@ -1,0 +1,86 @@
+# Sentences for unit verbs-4: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-verbs-4-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7106"
+    target: "खाना खानु अघि आफ्नो हात धुनुहोस्।"
+    reading: "khānā khānu aghi āphno hāt dhunuhos."
+    ipa: "kʰaːnaː kʰaːnu ʌɡʱi aːpʰno ɦaːt̪ d̪ʱunuɦos"
+    phonetic: "[kʰaːnaː kʰaːnu ʌɡʱi aːpʰno ɦaːt̪ d̪ʱunuɦos]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "खाना", ref: "ne-0126" }
+      - { word: "खानु", ref: "ne-4603" }
+      - { word: "अघि", ref: "ne-1608" }
+      - { word: "आफ्नो", ref: "ne-1132" }
+      - { word: "हात", ref: "ne-2905" }
+      - { word: "धुनुहोस्", ref: "ne-2103" }
+  - id: "ne-7107"
+    target: "म बाहिर जानु पर्छ।"
+    reading: "ma bāhir jānu parcha."
+    ipa: "mʌ baːɦir d͡zaːnu pʌrt͡sʰʌ"
+    phonetic: "[mʌ baːɦir d͡zaːnu pʌrt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "बाहिर", ref: "ne-1635" }
+      - { word: "जानु", ref: "ne-4604" }
+      - { word: "पर्छ", ref: "ne-1525" }
+  - id: "ne-7108"
+    target: "हामी तयार हुनु राम्रो हुन्छ।"
+    reading: "hāmī tayār hunu rāmro huncha."
+    ipa: "ɦaːmi t̪ʌjaːr ɦunu raːmro ɦunt͡sʰʌ"
+    phonetic: "[ɦaːmi t̪ʌjaːr ɦunu raːmro ɦunt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "हामी", ref: "ne-0106" }
+      - { word: "तयार", base: "तयार", reading: "tayār" }
+      - { word: "हुनु", ref: "ne-4602" }
+      - { word: "राम्रो", ref: "ne-0130" }
+      - { word: "हुन्छ", ref: "ne-4602" }
+  - id: "ne-7110"
+    target: "तपाईं व्यस्त हुनु पर्छ।"
+    reading: "tapāīṁ vyasta hunu parcha."
+    ipa: "t̪ʌpaːĩ wjʌst̪ʌ ɦunu pʌrt͡sʰʌ"
+    phonetic: "[t̪ʌpaːĩ wjʌst̪ʌ ɦunu pʌrt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "तपाईं", ref: "ne-0104" }
+      - { word: "व्यस्त", base: "व्यस्त", reading: "vyasta" }
+      - { word: "हुनु", ref: "ne-4602" }
+      - { word: "पर्छ", ref: "ne-1525" }
+  - id: "ne-7111"
+    target: "तपाईंले त्यो फेरि गर्नु राम्रो हुन्छ।"
+    reading: "tapāīṁle tyo pheri garnu rāmro huncha."
+    ipa: "t̪ʌpaːĩle t̪jo pʰeri ɡʌrnu raːmro ɦunt͡sʰʌ"
+    phonetic: "[t̪ʌpaːĩle t̪jo pʰeɾi ɡʌrnu raːmro ɦunt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "तपाईंले", ref: "ne-1127" }
+      - { word: "त्यो", ref: "ne-1106" }
+      - { word: "फेरि", base: "फेरि", reading: "pheri" }
+      - { word: "गर्नु", ref: "ne-4601" }
+      - { word: "राम्रो", ref: "ne-0130" }
+      - { word: "हुन्छ", ref: "ne-4602" }
+  - id: "ne-7112"
+    target: "हतार गर्नु पर्यो।"
+    reading: "hatār garnu paryo."
+    ipa: "ɦʌt̪aːr ɡʌrnu pʌrjo"
+    phonetic: "[ɦʌt̪aːr ɡʌrnu pʌrjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "हतार", base: "हतार", reading: "hatār" }
+      - { word: "गर्नु", ref: "ne-4601" }
+      - { word: "पर्यो", ref: "ne-1525" }

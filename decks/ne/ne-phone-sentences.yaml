@@ -1,0 +1,45 @@
+# Sentences for unit phone: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-phone-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7117"
+    target: "तपाईंलाई एउटा सन्देश छ।"
+    reading: "tapāīṁlāī euṭā sandeś cha."
+    ipa: "t̪ʌpaːĩlaːi euʈaː sʌnd̪es t͡sʰʌ"
+    phonetic: "[t̪ʌpaːĩlaːi euʈaː sʌnd̪es t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "तपाईंलाई", ref: "ne-1119" }
+      - { word: "एउटा", ref: "ne-1312" }
+      - { word: "सन्देश", ref: "ne-4301" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7118"
+    target: "मलाई कुनै गुनासो छैन।"
+    reading: "malāī kunai gunāso chaina."
+    ipa: "mʌlaːi kunʌi ɡunaːso t͡sʰʌinʌ"
+    phonetic: "[mʌlaːi kunʌi ɡunaːso t͡sʰʌinʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "कुनै", ref: "ne-4367" }
+      - { word: "गुनासो", ref: "ne-4308" }
+      - { word: "छैन", ref: "ne-4602" }
+  - id: "ne-7119"
+    target: "उनले सन्देश छोडिन्।"
+    reading: "unle sandeś choḍin."
+    ipa: "unle sʌnd̪es t͡sʰoɖin"
+    phonetic: "[unle sʌnd̪es t͡sʰoɽin]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "उनले", ref: "ne-1103" }
+      - { word: "सन्देश", ref: "ne-4301" }
+      - { word: "छोडिन्", ref: "ne-4266" }

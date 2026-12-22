@@ -1,0 +1,89 @@
+# Sentences for unit workplace: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-workplace-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7088"
+    target: "म कुनै समस्या चाहन्न।"
+    reading: "ma kunai samasyā cāhanna."
+    ipa: "mʌ kunʌi sʌmʌsjaː t͡saːɦʌnnʌ"
+    phonetic: "[mʌ kunʌi sʌmʌsjaː t͡saːɦʌnnʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "कुनै", ref: "ne-4367" }
+      - { word: "समस्या", ref: "ne-4389" }
+      - { word: "चाहन्न", ref: "ne-1528" }
+  - id: "ne-7089"
+    target: "म भोलि बिदामा छु।"
+    reading: "ma bholi bidāmā chu."
+    ipa: "mʌ bʱoli bid̪aːmaː t͡sʰu"
+    phonetic: "[mʌ bʱoli bid̪aːmaː t͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "भोलि", ref: "ne-1632" }
+      - { word: "बिदामा", ref: "ne-4386" }
+      - { word: "छु", ref: "ne-4602" }
+  - id: "ne-7090"
+    target: "उहाँ बिरामी बिदामा हुनुहुन्थ्यो।"
+    reading: "uhām̐ birāmī bidāmā hunuhunthyo."
+    ipa: "uɦãː biraːmi bid̪aːmaː ɦunuɦunt̪ʰjo"
+    phonetic: "[uɦãː biɾaːmi bid̪aːmaː ɦunuɦunt̪ʰjo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "उहाँ", ref: "ne-0105" }
+      - { word: "बिरामी", ref: "ne-4087" }
+      - { word: "बिदामा", ref: "ne-4386" }
+      - { word: "हुनुहुन्थ्यो", ref: "ne-4602" }
+  - id: "ne-7092"
+    target: "के म तिम्रो शौचालय प्रयोग गर्न सक्छु?"
+    reading: "ke ma timro śaucālay prayog garna sakchu?"
+    ipa: "ke mʌ t̪imro sʌut͡saːlʌj prʌjoɡ ɡʌrnʌ sʌkt͡sʰu"
+    phonetic: "[ke mʌ t̪imro sʌut͡saːlʌj prʌjoɡ ɡʌrnʌ sʌkt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "के", ref: "ne-0135" }
+      - { word: "म", ref: "ne-0103" }
+      - { word: "तिम्रो", ref: "ne-1109" }
+      - { word: "शौचालय", ref: "ne-4006" }
+      - { word: "प्रयोग", ref: "ne-4392" }
+      - { word: "गर्न", ref: "ne-4601" }
+      - { word: "सक्छु", ref: "ne-1522" }
+  - id: "ne-7093"
+    target: "संसारको सबैभन्दा ठूलो समस्या के हो?"
+    reading: "saṁsārko sabaibhandā ṭhūlo samasyā ke ho?"
+    ipa: "sʌ̃saːrko sʌbʌibʱʌnd̪aː ʈʰulo sʌmʌsjaː ke ɦo"
+    phonetic: "[sʌ̃saːrko sʌbʌibʱʌnd̪aː ʈʰulo sʌmʌsjaː ke ɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "संसारको", base: "संसार", reading: "saṁsār" }
+      - { word: "सबैभन्दा", ref: "ne-1134" }
+      - { word: "ठूलो", ref: "ne-0131" }
+      - { word: "समस्या", ref: "ne-4389" }
+      - { word: "के", ref: "ne-0135" }
+      - { word: "हो", ref: "ne-4602" }
+  - id: "ne-7094"
+    target: "मलाई नयाँ कारहरू प्रयोग गर्न मनपर्छ।"
+    reading: "malāī nayām̐ kārharū prayog garna manparcha."
+    ipa: "mʌlaːi nʌjãː kaːrɦʌru prʌjoɡ ɡʌrnʌ mʌnpʌrt͡sʰʌ"
+    phonetic: "[mʌlaːi nʌjãː kaːrɦʌɾu prʌjoɡ ɡʌrnʌ mʌnpʌrt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "नयाँ", ref: "ne-1803" }
+      - { word: "कारहरू", ref: "ne-2801" }
+      - { word: "प्रयोग", ref: "ne-4392" }
+      - { word: "गर्न", ref: "ne-4601" }
+      - { word: "मनपर्छ", base: "मनपर्नु", reading: "manparnu" }

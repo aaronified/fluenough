@@ -868,91 +868,6 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5911 | future | word | ସକାଳୁ for early in the morning is ସକାଳ with a final ୁ; composed sentence, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5912 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5913 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
-
-Course-wide and unit-level doubts, in the older table.
-
-| card id | unit | question for the reviewer | raised by | date |
-|---|---|---|---|---|
-| course-wide | all units | Every reading and ipa comes from tools/transcribe.py or (PR 1861): the inherent vowel is said everywhere, ଶ ଷ ସ are all s, ଞ is a dental n, the nasal marks nasalise the vowel. A speaker should confirm the choices | OR-wave1 | 2026-12-04 |
-| course-wide | all units | The 30 older cards (phrasebook and first words) have the engine's reading and ipa in place of the hand-written ones; some readings changed (muṁ to mũ, yibā to jibā). Confirm there is no regression | OR-wave1 | 2026-12-04 |
-| course-wide | all word units | Every example sentence is composed by the builder from fixed frames of taught words (Ē mo X, mo X ghare achanti or achi, X kete, ehā X ṭaṅkā), not from a corpus. Check each is plain, natural coastal Odia | OR-wave1 | 2026-12-04 |
-| course-wide | family and pronouns | The frames pick the plain verb achi for juniors and the respectful achanti for elders and adults; confirm the choice for each family word and for the pronouns | OR-wave1 | 2026-12-04 |
-| course-wide | all units | Standard coastal Odia is assumed throughout, as in the path: confirm, and say which words differ in Northern, Southern or Western Odia | OR-wave1 | 2026-12-04 |
-| course-wide | all units | Glosses are read from the en.wiktionary (kaikki) Odia entries, with the dump's wrong glosses corrected (ଆସିବା to come, ଯୁବା, ଘାଟ, ପାଦ and others left out). A speaker should check each for the everyday learner sense | OR-wave1 | 2026-12-04 |
-| course-wide | all units | Set cards are written for you (three words), the persons, my and your, this and that, the question words and the numbers 1 to 10; question words have no picture and no picture_ask yet because the released app may not read it | OR-wave1 | 2026-12-04 |
-| unit-level | pronouns | Not written: ଆପଣଙ୍କ (polite your), ତାହା (that thing), ଏମାନେ (these people), ଆପେ and ସ୍ୱୟଂ (self), ମାନବ and ଯେ; none is in the dump or all are rare. A speaker could say which to add | OR-wave1 | 2026-12-04 |
-| unit-level | family | Not written: ସାଙ୍ଗ (everyday friend), ମାଁ, ଜେଜେମା and ମାଇକିନା (not in the dump or marked), and the caste-linked occupation names left out on purpose. A speaker could confirm ସାଙ୍ଗ and the grandmother words | OR-wave1 | 2026-12-04 |
-| unit-level | questions | Not written as cards: କେ (who) and କିଅଣ, କିସ, କୋଉ, କିଆଁ (spoken variants in the dump) and କେତେବେଳେ (when, not in the dump). A speaker could say which are everyday | OR-wave1 | 2026-12-04 |
-| unit-level | numbers-1-20 | ଗୋଟିଏ is taught as one for things and ଜଣେ is only in examples; the classifiers ଟା ଟି ଜଣ ଖଣ୍ଡ come in a later unit. The numerals 1 to 4 with ଟା or ଟି need a speaker | OR-wave1 | 2026-12-04 |
-| unit-level | sound-differences | The pairs ବାତ and ଭାତ, କଳା and କଲା, ଛେଳି and ଛେଲି, ଗଦା and ଗଧା were left out: the dump glosses କଳା banana and କଲା black, which look swapped, and ବାତ as wind. A speaker could confirm the meanings | OR-wave1 | 2026-12-04 |
-| unit-level | script-letters | Not written: the obsolete letters ଌ ୠ ୡ, the loan-word letters with a nukta (ଜ଼ କ଼ ଖ଼ ଗ଼ ଫ଼ ଝ଼), the avagraha ଽ and the danda, which the engine cannot read. A speaker could say which a learner needs | OR-wave1 | 2026-12-04 |
-| unit-level | script-letters | The consonant notes describe each sound for an English learner (k of skin, the tongue curled back, breathy voice): a phonetician or speaker should check the descriptions | OR-wave1 | 2026-12-04 |
-| all verb cards | verbs and more-verbs | The examples use only the frame ମୋତେ ... ବାକୁ ଭଲ ଲାଗେ (I like to ...) and ତୁମକୁ ... ବାକୁ ଭଲ ଲାଗେ କି (do you like to ...?), since the Wiktionary data has no present or future verb forms and only these are attested: ଖାଅ, ଜାଣେ, ଯାଉଛି, ରାନ୍ଧୁଛି, ଲାଗୁଛି, ସାରିଛ, ବୁଝିପାରିଲି (these are used in the examples of their own cards). The ending କୁ on the listed form, and ଲାଗେ, are from the architect's knowledge: confirm the frame is natural for every verb, and whether ବାକୁ or a bare ବା is usual | OR-wave2 | 2026-12-04 |
-| verbs, adverbs | verbs, adverbs, time | Some examples use ଯାଉଛି, ଆସୁଛି, ଆସିବି, ଯିବି, ଆସିଲେ and ଥିଲି, ଥିଲ, ଥିଲେ, which the data does not attest; they are forms any speaker knows but from the architect's knowledge: confirm each | OR-wave2 | 2026-12-04 |
-| verbs | verbs | The stem changes in the notes (ଯା and ଗ, କର and କ, ହେ and ହୁ, ଦେ and ଦି, ନେ and ନି, ଶୋ and ଶୁ, କହ and କୁହ) are from the architect's knowledge, not from the data; confirm them | OR-wave2 | 2026-12-04 |
-| all word cards | wave 2 | Every example sentence is again composed by the builder from fixed frames of taught words, not from a corpus; every one needs a native speaker's check, and the standard coastal Odia is assumed | OR-wave2 | 2026-12-04 |
-| verbs | verbs | Not written: ଦଉଡ଼ିବା (run, named in the note of ଧାଇଁବା), ମରିବା and ବଞ୍ଚିବା; the verb of being ଅଛ is taught through ଅଛି in the first words | OR-wave2 | 2026-12-04 |
-| more-verbs | more-verbs | Not written: ଖୋଳିବା, ପିଟିବା, ଲୁଚିବା, ବାଛିବା, ଗଢ଼ିବା, ଜାଳିବା, ଜଳିବା, ଝୁଲିବା, ଡେଇଁବା, ଛୁଇଁବା, ବଦଳିବା, ଭରିବା, ପିନ୍ଧିବା (clothes unit) and ଚଲାଇବା, whose spelling with ଲ or ଳ the data gives both ways | OR-wave2 | 2026-12-04 |
-| adverbs | adverbs | Not written: ଅଧୁନା (formal now, named in the note of ଏବେ), ପରା and ସିନା (Odia emphatic particles whose glosses in the data are poor), ବେଳେ, ଆଗୁଁ, ବିଲ୍କୁଲ୍; ପାଖ and ଆଗ are here, so the location unit teaches ପାଖରେ and ଆଗରେ | OR-wave2 | 2026-12-04 |
-| quantities | quantities | Not written: ସବୁ (taught in the pronouns), ଖଣ୍ଡ (the classifiers unit), ଶହ, ହଜାର, ଲକ୍ଷ and କୋଟି (the big numbers unit), ଅଧ, which the data says only joins other words, and the fraction signs; ଟିକିଏ, ଅଳ୍ପ, କମ୍, ବେଶି, ଅଧିକ and ପ୍ରତ୍ୟେକ are in the adverbs unit, where they come first | OR-wave2 | 2026-12-04 |
-| describing | describing | Not written: ବଡ଼ and ଭଲ (the first words), ନୂତନ, ବୁରା, ତୀକ୍ଷ୍ଣ, ଅନ୍ଧ, ବଧିର, ମୂକ, ଯୁବକ, ଦୀର୍ଘ, ପଚା, ଆଧୁନିକ and ଚିକ୍କଣ; colours are in the adjectives unit | OR-wave2 | 2026-12-04 |
-| time | time | Not written: ସନ୍ଧ୍ୟା (named in the note of ସଞ୍ଜ), the months, the seasons, ଯୁଗ and ଦିବସ, and the clock-time construction; ଆଜି, ଗତକାଲି and କାଲି are in the adverbs unit, where they come first | OR-wave2 | 2026-12-04 |
-| location | location | Not written: ବାମ and ଡାହାଣ (the directions unit), କୂଳ, and ଦୂର and ନିକଟ (the describing unit, where they come first); the examples use only people, a house, a village and a city, since the things unit comes later | OR-wave2 | 2026-12-04 |
-| unit-level | time | The word ସମୟ (time) is not taught yet; ବେଳ is taught first and the notes and examples avoid ସମୟ, though it may be the more usual word in some uses; confirm the order | OR-wave2 | 2026-12-04 |
-| unit-level | noun-forms | Every cell is built by rule from the noun and the ending, not read from a source: only ଘରେ, ଗାଁରୁ and ବେଳୁ are in the data. Check each ending on each noun, especially ମାନେ on kin words such as ମାମୁଁ and ଜ୍ୱାଇଁ, and ଙ୍କ on the elders chosen | OR-wave3 | 2026-12-04 |
-| unit-level | noun-forms | The ରୁ forms of consonant-final nouns (ସହରରୁ, ଦେଶରୁ, ପରିବାରରୁ, ଦିନରୁ, ମାସରୁ and others) are built by rule; the data shows a contraction (ବେଳ + ରୁ = ବେଳୁ), so confirm each | OR-wave3 | 2026-12-04 |
-| unit-level | noun-forms | ସକାଳେ is used in a sentence and ସକାଳରେ is in the table; say which one is usual for in the morning | OR-wave3 | 2026-12-04 |
-| unit-level | postpositions | The place words, ପାଇଁ, ସଙ୍ଗେ, ପରି and ବିନା are written as separate words after the noun (ଘର ଭିତରେ); say whether standard writing joins any of them. The short possessives ଆମ and ତୁମ before ପାଇଁ and ସଙ୍ଗେ are not in the data | OR-wave3 | 2026-12-04 |
-| unit-level | postpositions | ବିନା is not in the data. ପ୍ରତି for being good to someone takes the genitive (ମାଙ୍କ ପ୍ରତି); from the architect's knowledge, confirm | OR-wave3 | 2026-12-04 |
-| unit-level | postpositions | The row ଆପଣ uses ଆପଣଙ୍କ before ପାଇଁ, ସଙ୍ଗେ, ପରି and ବିନା, built by rule; confirm | OR-wave3 | 2026-12-04 |
-| unit-level | conjunctions | Which and is everyday, ଆଉ or ଏବଂ, and whether ଓ between nouns should be taught; ହେଲେ, ମାତ୍ର and ବୋଲି are not written. କିନ୍ତୁ, ତେବେ and ତେଣୁ are not in the data | OR-wave3 | 2026-12-04 |
-| unit-level | pronoun-forms | Only ମୋ, ମୋତେ, ତୋ, ତା, ତାଙ୍କ, ତାକୁ and ତୁମକୁ are in the data. The rest are from the architect's knowledge: ଆମ, ଆମର, ଆମକୁ, ତୋର, ତୋତେ, ତୁମ, ଆପଣଙ୍କ, ଆପଣଙ୍କୁ, ତାର, ତାଙ୍କୁ, ସେମାନଙ୍କ, ସେମାନଙ୍କୁ, and the with phrases built on them | OR-wave3 | 2026-12-04 |
-| unit-level | pronoun-forms | The long possessives ଆପଣଙ୍କର, ତାଙ୍କର and ସେମାନଙ୍କର are built from the short ones by adding ର; confirm they are in use | OR-wave3 | 2026-12-04 |
-| unit-level | be | Every filled cell except ସେ ଅଛି is from the architect's knowledge, as are ନାହାନ୍ତି, ନୁହନ୍ତି and the respectful ସେ with ଅଛନ୍ତି | OR-wave3 | 2026-12-04 |
-| unit-level | be | The cells ନାହିଁ for ଆମେ, ତୁ and ତୁମେ, ନୁହେଁ for ଆମେ and ତୁ, ନୁହ for ତୁମେ and ଅଟୁ for ତୁ are built by rule; confirm them | OR-wave3 | 2026-12-04 |
-| unit-level | verb-present | Every cell is built by rule from the stem: only ଯାଏ, ଖାଅ and ଜାଣେ are in the data. Confirm the ତୁ form (ଖାଉ) and the forms of stems in ଆ such as ଓହ୍ଲା and ପଠା | OR-wave3 | 2026-12-04 |
-| unit-level | verb-present | Stem-changing verbs (ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା and more) wait for a later unit. ପିଏ and ଦିଅ in the sentences are from the architect's knowledge | OR-wave3 | 2026-12-04 |
-| unit-level | demonstratives | ଏହି, ସେହି and କେଉଁ are taught; the everyday ଏଇ, ସେଇ and କୋଉ are not. Confirm which are usual in speech | OR-wave3 | 2026-12-04 |
-| unit-level | adjectives | ଠାରୁ is written as a separate word, with ସବୁ ଠାରୁ for most, though ମୋଠାରୁ and ସବୁଠାରୁ are often joined; confirm. ନୀଳ and ଗୋଲାପୀ are not in the data | OR-wave3 | 2026-12-04 |
-| unit-level | adjectives | Corrected: black is କଳା (retroflex ଳ); କଲା (ଲ) is 'did'. The colour cards and the degrees row use କଳା; confirm the spelling and the notes | OR-wave3 | 2026-12-04 |
-| unit-level | adjectives | Every gradable adjective, colours included, has all four forms; confirm each makes sense. ଗୋଲ, ସିଧା and ଶୁଖିଲା are left out | OR-wave3 | 2026-12-04 |
-| unit-level | all grammar units | The grammar sentences use ଅଛି, ଅଟେ, ନାହିଁ, ନୁହେଁ and ଠାରୁ with inline bases, since no word card teaches them; the be and postposition units teach them as table rows | OR-wave3 | 2026-12-04 |
-| unit-level | needs | Every cell is built by rule from the frame, not from a source: the person with ତେ or କୁ, the thing, ଦରକାର. Check the frame, ଚାହେଁ as the plain form, and ମୁଁ X ଚାହୁଁଛି or X ଦରକାର for wanting now | OR-wave4 | 2026-12-04 |
-| unit-level | nouns | The bare noun after a number or ଅନେକ is from the architect's knowledge, not the data. ଗୋଟିଏ with things, and its empty cells for people and for grains and dishes: confirm | OR-wave4 | 2026-12-04 |
-| unit-level | nouns | The male and female pairs include ମଉସା and ମାଉସୀ, ପିଉସା and ପିଉସୀ as pairs; confirm they are natural pairs and that ଛାତ୍ରୀ and ନାତୁଣୀ are usual | OR-wave4 | 2026-12-04 |
-| unit-level | questions | Every cell is built by rule: କେଉଁ and କେତେ before the noun, କେଉଁଠି and କେତେ after it. Check the order, and the empty cells for mass nouns and for people; no କେତେ for ସ୍ୱାମୀ, ସ୍ତ୍ରୀ, ମା | OR-wave4 | 2026-12-04 |
-| unit-level | questions | The verb table uses the ତୁମେ form of the present with each question word; confirm the position of କେବେ and କାହିଁକି, and କୁଆଡ଼େ for verbs of going | OR-wave4 | 2026-12-04 |
-| unit-level | likes | Three ways of liking are given: ଭଲ ଲାଗେ, ଭଲ ପାଏ, ପସନ୍ଦ କରେ. Confirm all three are natural, which is most usual, and whether ଭଲ ପାଏ is too strong for food | OR-wave4 | 2026-12-04 |
-| unit-level | likes | The ସେମାନେ row is labelled they; a respected single person takes ସେ with ଆନ୍ତି. The intimate ମୋତେ and ତୋତେ forms and the polite ଆପଣଙ୍କୁ are from the pronoun table of the earlier unit; confirm the verb agreement of ପାଇବା | OR-wave4 | 2026-12-04 |
-| unit-level | sentences | Every cell is built by rule: place with କୁ or ରେ, ଆଜି before the place, ନାହିଁ after the verb, କି at the end. Check the joining of the endings after ଅଫିସ୍ and ବ୍ୟାଙ୍କ୍ | OR-wave4 | 2026-12-04 |
-| unit-level | continuous | Every cell is built by rule from the stem with ଉଛି or ୁଛି. Stative verbs such as ଜାଣିବା are left out of the table; confirm. Check ତୁ and ଆମେ, and the stems of ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା and ଗାଧୋଇବା | OR-wave4 | 2026-12-04 |
-| unit-level | continuous | ଖାଉନାହିଁ for I am not eating, with the negative joined, is from the architect's knowledge; confirm it and say whether a separate ନାହିଁ is also usual | OR-wave4 | 2026-12-04 |
-| unit-level | food | The foods and fruits not in the data are from the architect's knowledge; confirm the spelling of ଦହି, ଘିଅ, ଲଙ୍କା, ବାଇଗଣ, ଟମାଟୋ, ମସଲା, ରସଗୋଲା, ଖିରି, ମୁଢ଼ି and ଗୁଡ଼ | OR-wave4 | 2026-12-04 |
-| unit-level | work | ଚାଷୀ, ନର୍ସ and ଛାତ୍ରୀ are not in the data; caste-linked trade names were left out on purpose. Confirm the list is fit for a first course | OR-wave4 | 2026-12-04 |
-| unit-level | directions | ମୋଡ଼, ଛକ and ଘୁରିବା are not in the data; ସୋଜା and ସିଧା both mean straight. Confirm which is usual in giving directions | OR-wave4 | 2026-12-04 |
-| unit-level | transport | ଅଟୋ, ସାଇକେଲ, ବିମାନ, ଷ୍ଟେସନ, ଭଡ଼ା and ଚଢ଼ିବା are not in the data; ବସ, ଟ୍ରେନ and ଷ୍ଟେସନ are spelled without the final halanta. Confirm the list and the spellings | OR-wave5 | 2026-12-04 |
-| unit-level | body | ଯନ୍ତ୍ରଣା, pain, is not in the data; ହେଉଛି is used for pain and cough, ହୋଇଛି for fever, as in ମୋତେ ଜ୍ୱର ହୋଇଛି. Confirm these are the usual patterns | OR-wave5 | 2026-12-04 |
-| unit-level | body | ପାଦ and ଗୋଡ଼ are both given as foot and leg; the data glosses ପାଦ wrongly. Confirm the split of leg and foot, and ବାଳ against କେଶ for hair | OR-wave5 | 2026-12-04 |
-| unit-level | places | The city names ଭୁବନେଶ୍ୱର, କଟକ, ପୁରୀ and ସମ୍ବଲପୁର are given as nouns. Confirm that names belong in a word deck, and that ପୁରୀ and the spelling of the others are right | OR-wave5 | 2026-12-04 |
-| unit-level | places | ହୋଟେଲ, ପାର୍କ, ଡାକଘର, ମସଜିଦ and ଗିର୍ଜା are not in the data; confirm the spellings and that ହୋଟେଲ also means a small eating place | OR-wave5 | 2026-12-04 |
-| unit-level | things | ସାବୁନ, ଚଷମା, ବୋତଲ, ମୋବାଇଲ୍ and ଘଡ଼ି are not in the data. The data glosses ଘଡ଼ି only as gong. Confirm the spellings, and ଛତା with the short vowel | OR-wave5 | 2026-12-04 |
-| unit-level | home | ରୋଷେଇଘର, ଚୁଲି, ବାଥରୁମ, ପଙ୍ଖା, ଦୀପ and ଆଲୋକ: the first four are not in the data; ଦୀପ is spelled with the long ī, the data has ଦିପ. Confirm | OR-wave5 | 2026-12-04 |
-| unit-level | differences | The table is built by rule: ତାହା ପରି for as, ତାହାଠାରୁ with ଅଧିକ and କମ୍ for more and less, and ସେ ତାଙ୍କ for ବୁଢ଼ା. Confirm the cells and ତାହା for that on its own | OR-wave5 | 2026-12-04 |
-| unit-level | differences | ସମାନ, ଭିନ୍ନ and ଅଲଗା are not in the data; confirm them, and ଟିକିଏ ଅଧିକ and ମୋ ସମାନ ଲମ୍ବା as natural | OR-wave5 | 2026-12-04 |
-| unit-level | classifiers | Counting with ଜଣେ, ଦୁଇ ଜଣ, ଦୁଇଟା, ଏକ ଖଣ୍ଡ and the plurals ମାନେ and ଗୁଡ଼ିକ is built by rule. Confirm each cell, and whether ଟିଏ joins every noun | OR-wave5 | 2026-12-04 |
-| unit-level | classifiers | ମାମୁଁମାନେ, uncles, is built by rule and looks like ମାମାନେ, mothers, from ମା; confirm ମାମୁଁମାନେ is the plural used | OR-wave5 | 2026-12-04 |
-| unit-level | classifiers | ଟି against ଟା, and ଗୋଟା as a counting word, are from the architect's knowledge and the data glosses only. Confirm the use of each | OR-wave5 | 2026-12-04 |
-| unit-level | clothes | ପ୍ୟାଣ୍ଟ, ଧୋତି, ଟୋପି, ଚପଲ, ଚୁଡ଼ି, ମାଳା, ବେଲ୍ଟ and ସାଇଜ are not in the data; confirm. ଅଞ୍ଚଳ is glossed end of cloth in the data; confirm end of a sari | OR-wave5 | 2026-12-04 |
-| unit-level | animals | ବାନର, ମଶା, ବେଙ୍ଗ and ଭେଡ଼ା are not in the data; the data has ଭେଡ଼ for sheep, and ଭେଡ଼ି is the ewe in the note. The data's କାଉ and the taught କାକ are one bird; confirm both are said | OR-wave5 | 2026-12-04 |
-| unit-level | future | Every cell is built by rule: the stem plus ି ୁ ୁ none େ none େ. Check ଆମେ and ତୁ with ୁ, ସେ with none, and the stems of ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା | OR-wave5 | 2026-12-04 |
-| unit-level | future | ମୁଁ କାଲି ଯିବି, with କାଲି for tomorrow, and the negative with ନାହିଁ after the verb are from the architect's knowledge; confirm the word order and ସେ ଯିବ against ସେ ଯିବେ | OR-wave5 | 2026-12-04 |
-| course-wide | all units | Narrow [ ] forms are the broad ipa in brackets: all 5 rules in or-phonetics.yaml fire on no card; native speaker to check the rules | OR-phonetics | 2026-12-04 |
-| course-wide | all units | or-flap, or-flap-breathy: confirm intervocalic ɖ is [ɽ] in standard Odia and how to spot a morpheme boundary | OR-phonetics | 2026-12-04 |
-| course-wide | all units | Rules left out: deaspiration after s, ɛ allophone, gemination, h/ɦ, affricates; phonetician to confirm | OR-phonetics | 2026-12-04 |
-| course-wide | recommendations | meaning | Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
-| creators-or | recommendations | dates | Dates are Wikidata's; Mrinal Sen is a Bengali-language director listed for Matira Manisha. Hello Arsi and Daman left out: no birth year found for their directors | RECO-2 | 2026-12-17 |
-| or-rec-maya-miriga, or-rec-kalira-atita, or-rec-amrutara-santana | recommendations | title | No Odia spelling on Wikidata or in the articles, so the titles are Latin; add the Odia titles if wanted. Amrutara Santana has no English Wikipedia article: its facts come from the Gopinath Mohanty article, so its questions are few | RECO-2 | 2026-12-17 |
-| or-rec-matira-manisha, or-rec-chha-mana-atha-guntha, or-rec-kathantara | recommendations | reading | Odia titles are Wikidata labels; readings come from the transcribe engine of main (decks-live has none for or); check them | RECO-2 | 2026-12-17 |
 | or-6014 | calendar | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6015 | calendar | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6016 | calendar | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
@@ -966,11 +881,9 @@ Course-wide and unit-level doubts, in the older table.
 | or-6060 | festivals | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6061 | festivals | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6071 | shopping | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6072 | shopping | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6073 | shopping | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6074 | shopping | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6075 | shopping | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6094 | illness | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6095 | illness | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6096 | illness | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6097 | illness | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
@@ -1005,7 +918,6 @@ Course-wide and unit-level doubts, in the older table.
 | or-6192 | hobbies | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6193 | hobbies | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6194 | hobbies | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6301 | verbs-5 | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6306 | phone | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6307 | phone | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6314 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
@@ -1014,7 +926,6 @@ Course-wide and unit-level doubts, in the older table.
 | or-6317 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6318 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6319 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6320 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6321 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6373 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6374 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
@@ -1100,8 +1011,6 @@ Course-wide and unit-level doubts, in the older table.
 | or-6541 | technology | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6542 | technology | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6543 | technology | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6544 | technology | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6545 | technology | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6548 | environment | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6549 | environment | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6550 | environment | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
@@ -1116,20 +1025,15 @@ Course-wide and unit-level doubts, in the older table.
 | or-6567 | arts | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6568 | arts | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6572 | history | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6573 | history | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6574 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6575 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6576 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6577 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6578 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6579 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6580 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6581 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6582 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6583 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6593 | relationships | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6594 | relationships | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6595 | relationships | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6596 | relationships | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6597 | relationships | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6598 | relationships | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
@@ -1142,7 +1046,6 @@ Course-wide and unit-level doubts, in the older table.
 | or-6615 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6616 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6617 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6630 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6631 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6632 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6633 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
@@ -1157,7 +1060,6 @@ Course-wide and unit-level doubts, in the older table.
 | or-6642 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6643 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6644 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
-| or-6645 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6650 | money | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6651 | money | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
 | or-6652 | money | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
@@ -1178,3 +1080,91 @@ Course-wide and unit-level doubts, in the older table.
 | or-9027 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
 | or-9028 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
 | or-9029 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+
+Course-wide and unit-level doubts, in the older table.
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| course-wide | all units | Every reading and ipa comes from tools/transcribe.py or (PR 1861): the inherent vowel is said everywhere, ଶ ଷ ସ are all s, ଞ is a dental n, the nasal marks nasalise the vowel. A speaker should confirm the choices | OR-wave1 | 2026-12-04 |
+| course-wide | all units | The 30 older cards (phrasebook and first words) have the engine's reading and ipa in place of the hand-written ones; some readings changed (muṁ to mũ, yibā to jibā). Confirm there is no regression | OR-wave1 | 2026-12-04 |
+| course-wide | all word units | Every example sentence is composed by the builder from fixed frames of taught words (Ē mo X, mo X ghare achanti or achi, X kete, ehā X ṭaṅkā), not from a corpus. Check each is plain, natural coastal Odia | OR-wave1 | 2026-12-04 |
+| course-wide | family and pronouns | The frames pick the plain verb achi for juniors and the respectful achanti for elders and adults; confirm the choice for each family word and for the pronouns | OR-wave1 | 2026-12-04 |
+| course-wide | all units | Standard coastal Odia is assumed throughout, as in the path: confirm, and say which words differ in Northern, Southern or Western Odia | OR-wave1 | 2026-12-04 |
+| course-wide | all units | Glosses are read from the en.wiktionary (kaikki) Odia entries, with the dump's wrong glosses corrected (ଆସିବା to come, ଯୁବା, ଘାଟ, ପାଦ and others left out). A speaker should check each for the everyday learner sense | OR-wave1 | 2026-12-04 |
+| course-wide | all units | Set cards are written for you (three words), the persons, my and your, this and that, the question words and the numbers 1 to 10; question words have no picture and no picture_ask yet because the released app may not read it | OR-wave1 | 2026-12-04 |
+| unit-level | pronouns | Not written: ଆପଣଙ୍କ (polite your), ତାହା (that thing), ଏମାନେ (these people), ଆପେ and ସ୍ୱୟଂ (self), ମାନବ and ଯେ; none is in the dump or all are rare. A speaker could say which to add | OR-wave1 | 2026-12-04 |
+| unit-level | family | Not written: ସାଙ୍ଗ (everyday friend), ମାଁ, ଜେଜେମା and ମାଇକିନା (not in the dump or marked), and the caste-linked occupation names left out on purpose. A speaker could confirm ସାଙ୍ଗ and the grandmother words | OR-wave1 | 2026-12-04 |
+| unit-level | questions | Not written as cards: କେ (who) and କିଅଣ, କିସ, କୋଉ, କିଆଁ (spoken variants in the dump) and କେତେବେଳେ (when, not in the dump). A speaker could say which are everyday | OR-wave1 | 2026-12-04 |
+| unit-level | numbers-1-20 | ଗୋଟିଏ is taught as one for things and ଜଣେ is only in examples; the classifiers ଟା ଟି ଜଣ ଖଣ୍ଡ come in a later unit. The numerals 1 to 4 with ଟା or ଟି need a speaker | OR-wave1 | 2026-12-04 |
+| unit-level | sound-differences | The pairs ବାତ and ଭାତ, କଳା and କଲା, ଛେଳି and ଛେଲି, ଗଦା and ଗଧା were left out: the dump glosses କଳା banana and କଲା black, which look swapped, and ବାତ as wind. A speaker could confirm the meanings | OR-wave1 | 2026-12-04 |
+| unit-level | script-letters | Not written: the obsolete letters ଌ ୠ ୡ, the loan-word letters with a nukta (ଜ଼ କ଼ ଖ଼ ଗ଼ ଫ଼ ଝ଼), the avagraha ଽ and the danda, which the engine cannot read. A speaker could say which a learner needs | OR-wave1 | 2026-12-04 |
+| unit-level | script-letters | The consonant notes describe each sound for an English learner (k of skin, the tongue curled back, breathy voice): a phonetician or speaker should check the descriptions | OR-wave1 | 2026-12-04 |
+| all verb cards | verbs and more-verbs | The examples use only the frame ମୋତେ ... ବାକୁ ଭଲ ଲାଗେ (I like to ...) and ତୁମକୁ ... ବାକୁ ଭଲ ଲାଗେ କି (do you like to ...?), since the Wiktionary data has no present or future verb forms and only these are attested: ଖାଅ, ଜାଣେ, ଯାଉଛି, ରାନ୍ଧୁଛି, ଲାଗୁଛି, ସାରିଛ, ବୁଝିପାରିଲି (these are used in the examples of their own cards). The ending କୁ on the listed form, and ଲାଗେ, are from the architect's knowledge: confirm the frame is natural for every verb, and whether ବାକୁ or a bare ବା is usual | OR-wave2 | 2026-12-04 |
+| verbs, adverbs | verbs, adverbs, time | Some examples use ଯାଉଛି, ଆସୁଛି, ଆସିବି, ଯିବି, ଆସିଲେ and ଥିଲି, ଥିଲ, ଥିଲେ, which the data does not attest; they are forms any speaker knows but from the architect's knowledge: confirm each | OR-wave2 | 2026-12-04 |
+| verbs | verbs | The stem changes in the notes (ଯା and ଗ, କର and କ, ହେ and ହୁ, ଦେ and ଦି, ନେ and ନି, ଶୋ and ଶୁ, କହ and କୁହ) are from the architect's knowledge, not from the data; confirm them | OR-wave2 | 2026-12-04 |
+| all word cards | wave 2 | Every example sentence is again composed by the builder from fixed frames of taught words, not from a corpus; every one needs a native speaker's check, and the standard coastal Odia is assumed | OR-wave2 | 2026-12-04 |
+| verbs | verbs | Not written: ଦଉଡ଼ିବା (run, named in the note of ଧାଇଁବା), ମରିବା and ବଞ୍ଚିବା; the verb of being ଅଛ is taught through ଅଛି in the first words | OR-wave2 | 2026-12-04 |
+| more-verbs | more-verbs | Not written: ଖୋଳିବା, ପିଟିବା, ଲୁଚିବା, ବାଛିବା, ଗଢ଼ିବା, ଜାଳିବା, ଜଳିବା, ଝୁଲିବା, ଡେଇଁବା, ଛୁଇଁବା, ବଦଳିବା, ଭରିବା, ପିନ୍ଧିବା (clothes unit) and ଚଲାଇବା, whose spelling with ଲ or ଳ the data gives both ways | OR-wave2 | 2026-12-04 |
+| adverbs | adverbs | Not written: ଅଧୁନା (formal now, named in the note of ଏବେ), ପରା and ସିନା (Odia emphatic particles whose glosses in the data are poor), ବେଳେ, ଆଗୁଁ, ବିଲ୍କୁଲ୍; ପାଖ and ଆଗ are here, so the location unit teaches ପାଖରେ and ଆଗରେ | OR-wave2 | 2026-12-04 |
+| quantities | quantities | Not written: ସବୁ (taught in the pronouns), ଖଣ୍ଡ (the classifiers unit), ଶହ, ହଜାର, ଲକ୍ଷ and କୋଟି (the big numbers unit), ଅଧ, which the data says only joins other words, and the fraction signs; ଟିକିଏ, ଅଳ୍ପ, କମ୍, ବେଶି, ଅଧିକ and ପ୍ରତ୍ୟେକ are in the adverbs unit, where they come first | OR-wave2 | 2026-12-04 |
+| describing | describing | Not written: ବଡ଼ and ଭଲ (the first words), ନୂତନ, ବୁରା, ତୀକ୍ଷ୍ଣ, ଅନ୍ଧ, ବଧିର, ମୂକ, ଯୁବକ, ଦୀର୍ଘ, ପଚା, ଆଧୁନିକ and ଚିକ୍କଣ; colours are in the adjectives unit | OR-wave2 | 2026-12-04 |
+| time | time | Not written: ସନ୍ଧ୍ୟା (named in the note of ସଞ୍ଜ), the months, the seasons, ଯୁଗ and ଦିବସ, and the clock-time construction; ଆଜି, ଗତକାଲି and କାଲି are in the adverbs unit, where they come first | OR-wave2 | 2026-12-04 |
+| location | location | Not written: ବାମ and ଡାହାଣ (the directions unit), କୂଳ, and ଦୂର and ନିକଟ (the describing unit, where they come first); the examples use only people, a house, a village and a city, since the things unit comes later | OR-wave2 | 2026-12-04 |
+| unit-level | time | The word ସମୟ (time) is not taught yet; ବେଳ is taught first and the notes and examples avoid ସମୟ, though it may be the more usual word in some uses; confirm the order | OR-wave2 | 2026-12-04 |
+| unit-level | noun-forms | Every cell is built by rule from the noun and the ending, not read from a source: only ଘରେ, ଗାଁରୁ and ବେଳୁ are in the data. Check each ending on each noun, especially ମାନେ on kin words such as ମାମୁଁ and ଜ୍ୱାଇଁ, and ଙ୍କ on the elders chosen | OR-wave3 | 2026-12-04 |
+| unit-level | noun-forms | The ରୁ forms of consonant-final nouns (ସହରରୁ, ଦେଶରୁ, ପରିବାରରୁ, ଦିନରୁ, ମାସରୁ and others) are built by rule; the data shows a contraction (ବେଳ + ରୁ = ବେଳୁ), so confirm each | OR-wave3 | 2026-12-04 |
+| unit-level | noun-forms | ସକାଳେ is used in a sentence and ସକାଳରେ is in the table; say which one is usual for in the morning | OR-wave3 | 2026-12-04 |
+| unit-level | postpositions | The place words, ପାଇଁ, ସଙ୍ଗେ, ପରି and ବିନା are written as separate words after the noun (ଘର ଭିତରେ); say whether standard writing joins any of them. The short possessives ଆମ and ତୁମ before ପାଇଁ and ସଙ୍ଗେ are not in the data | OR-wave3 | 2026-12-04 |
+| unit-level | postpositions | ବିନା is not in the data. ପ୍ରତି for being good to someone takes the genitive (ମାଙ୍କ ପ୍ରତି); from the architect's knowledge, confirm | OR-wave3 | 2026-12-04 |
+| unit-level | postpositions | The row ଆପଣ uses ଆପଣଙ୍କ before ପାଇଁ, ସଙ୍ଗେ, ପରି and ବିନା, built by rule; confirm | OR-wave3 | 2026-12-04 |
+| unit-level | conjunctions | Which and is everyday, ଆଉ or ଏବଂ, and whether ଓ between nouns should be taught; ହେଲେ, ମାତ୍ର and ବୋଲି are not written. କିନ୍ତୁ, ତେବେ and ତେଣୁ are not in the data | OR-wave3 | 2026-12-04 |
+| unit-level | pronoun-forms | Only ମୋ, ମୋତେ, ତୋ, ତା, ତାଙ୍କ, ତାକୁ and ତୁମକୁ are in the data. The rest are from the architect's knowledge: ଆମ, ଆମର, ଆମକୁ, ତୋର, ତୋତେ, ତୁମ, ଆପଣଙ୍କ, ଆପଣଙ୍କୁ, ତାର, ତାଙ୍କୁ, ସେମାନଙ୍କ, ସେମାନଙ୍କୁ, and the with phrases built on them | OR-wave3 | 2026-12-04 |
+| unit-level | pronoun-forms | The long possessives ଆପଣଙ୍କର, ତାଙ୍କର and ସେମାନଙ୍କର are built from the short ones by adding ର; confirm they are in use | OR-wave3 | 2026-12-04 |
+| unit-level | be | Every filled cell except ସେ ଅଛି is from the architect's knowledge, as are ନାହାନ୍ତି, ନୁହନ୍ତି and the respectful ସେ with ଅଛନ୍ତି | OR-wave3 | 2026-12-04 |
+| unit-level | be | The cells ନାହିଁ for ଆମେ, ତୁ and ତୁମେ, ନୁହେଁ for ଆମେ and ତୁ, ନୁହ for ତୁମେ and ଅଟୁ for ତୁ are built by rule; confirm them | OR-wave3 | 2026-12-04 |
+| unit-level | verb-present | Every cell is built by rule from the stem: only ଯାଏ, ଖାଅ and ଜାଣେ are in the data. Confirm the ତୁ form (ଖାଉ) and the forms of stems in ଆ such as ଓହ୍ଲା and ପଠା | OR-wave3 | 2026-12-04 |
+| unit-level | verb-present | Stem-changing verbs (ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା and more) wait for a later unit. ପିଏ and ଦିଅ in the sentences are from the architect's knowledge | OR-wave3 | 2026-12-04 |
+| unit-level | demonstratives | ଏହି, ସେହି and କେଉଁ are taught; the everyday ଏଇ, ସେଇ and କୋଉ are not. Confirm which are usual in speech | OR-wave3 | 2026-12-04 |
+| unit-level | adjectives | ଠାରୁ is written as a separate word, with ସବୁ ଠାରୁ for most, though ମୋଠାରୁ and ସବୁଠାରୁ are often joined; confirm. ନୀଳ and ଗୋଲାପୀ are not in the data | OR-wave3 | 2026-12-04 |
+| unit-level | adjectives | Corrected: black is କଳା (retroflex ଳ); କଲା (ଲ) is 'did'. The colour cards and the degrees row use କଳା; confirm the spelling and the notes | OR-wave3 | 2026-12-04 |
+| unit-level | adjectives | Every gradable adjective, colours included, has all four forms; confirm each makes sense. ଗୋଲ, ସିଧା and ଶୁଖିଲା are left out | OR-wave3 | 2026-12-04 |
+| unit-level | all grammar units | The grammar sentences use ଅଛି, ଅଟେ, ନାହିଁ, ନୁହେଁ and ଠାରୁ with inline bases, since no word card teaches them; the be and postposition units teach them as table rows | OR-wave3 | 2026-12-04 |
+| unit-level | needs | Every cell is built by rule from the frame, not from a source: the person with ତେ or କୁ, the thing, ଦରକାର. Check the frame, ଚାହେଁ as the plain form, and ମୁଁ X ଚାହୁଁଛି or X ଦରକାର for wanting now | OR-wave4 | 2026-12-04 |
+| unit-level | nouns | The bare noun after a number or ଅନେକ is from the architect's knowledge, not the data. ଗୋଟିଏ with things, and its empty cells for people and for grains and dishes: confirm | OR-wave4 | 2026-12-04 |
+| unit-level | nouns | The male and female pairs include ମଉସା and ମାଉସୀ, ପିଉସା and ପିଉସୀ as pairs; confirm they are natural pairs and that ଛାତ୍ରୀ and ନାତୁଣୀ are usual | OR-wave4 | 2026-12-04 |
+| unit-level | questions | Every cell is built by rule: କେଉଁ and କେତେ before the noun, କେଉଁଠି and କେତେ after it. Check the order, and the empty cells for mass nouns and for people; no କେତେ for ସ୍ୱାମୀ, ସ୍ତ୍ରୀ, ମା | OR-wave4 | 2026-12-04 |
+| unit-level | questions | The verb table uses the ତୁମେ form of the present with each question word; confirm the position of କେବେ and କାହିଁକି, and କୁଆଡ଼େ for verbs of going | OR-wave4 | 2026-12-04 |
+| unit-level | likes | Three ways of liking are given: ଭଲ ଲାଗେ, ଭଲ ପାଏ, ପସନ୍ଦ କରେ. Confirm all three are natural, which is most usual, and whether ଭଲ ପାଏ is too strong for food | OR-wave4 | 2026-12-04 |
+| unit-level | likes | The ସେମାନେ row is labelled they; a respected single person takes ସେ with ଆନ୍ତି. The intimate ମୋତେ and ତୋତେ forms and the polite ଆପଣଙ୍କୁ are from the pronoun table of the earlier unit; confirm the verb agreement of ପାଇବା | OR-wave4 | 2026-12-04 |
+| unit-level | sentences | Every cell is built by rule: place with କୁ or ରେ, ଆଜି before the place, ନାହିଁ after the verb, କି at the end. Check the joining of the endings after ଅଫିସ୍ and ବ୍ୟାଙ୍କ୍ | OR-wave4 | 2026-12-04 |
+| unit-level | continuous | Every cell is built by rule from the stem with ଉଛି or ୁଛି. Stative verbs such as ଜାଣିବା are left out of the table; confirm. Check ତୁ and ଆମେ, and the stems of ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା and ଗାଧୋଇବା | OR-wave4 | 2026-12-04 |
+| unit-level | continuous | ଖାଉନାହିଁ for I am not eating, with the negative joined, is from the architect's knowledge; confirm it and say whether a separate ନାହିଁ is also usual | OR-wave4 | 2026-12-04 |
+| unit-level | food | The foods and fruits not in the data are from the architect's knowledge; confirm the spelling of ଦହି, ଘିଅ, ଲଙ୍କା, ବାଇଗଣ, ଟମାଟୋ, ମସଲା, ରସଗୋଲା, ଖିରି, ମୁଢ଼ି and ଗୁଡ଼ | OR-wave4 | 2026-12-04 |
+| unit-level | work | ଚାଷୀ, ନର୍ସ and ଛାତ୍ରୀ are not in the data; caste-linked trade names were left out on purpose. Confirm the list is fit for a first course | OR-wave4 | 2026-12-04 |
+| unit-level | directions | ମୋଡ଼, ଛକ and ଘୁରିବା are not in the data; ସୋଜା and ସିଧା both mean straight. Confirm which is usual in giving directions | OR-wave4 | 2026-12-04 |
+| unit-level | transport | ଅଟୋ, ସାଇକେଲ, ବିମାନ, ଷ୍ଟେସନ, ଭଡ଼ା and ଚଢ଼ିବା are not in the data; ବସ, ଟ୍ରେନ and ଷ୍ଟେସନ are spelled without the final halanta. Confirm the list and the spellings | OR-wave5 | 2026-12-04 |
+| unit-level | body | ଯନ୍ତ୍ରଣା, pain, is not in the data; ହେଉଛି is used for pain and cough, ହୋଇଛି for fever, as in ମୋତେ ଜ୍ୱର ହୋଇଛି. Confirm these are the usual patterns | OR-wave5 | 2026-12-04 |
+| unit-level | body | ପାଦ and ଗୋଡ଼ are both given as foot and leg; the data glosses ପାଦ wrongly. Confirm the split of leg and foot, and ବାଳ against କେଶ for hair | OR-wave5 | 2026-12-04 |
+| unit-level | places | The city names ଭୁବନେଶ୍ୱର, କଟକ, ପୁରୀ and ସମ୍ବଲପୁର are given as nouns. Confirm that names belong in a word deck, and that ପୁରୀ and the spelling of the others are right | OR-wave5 | 2026-12-04 |
+| unit-level | places | ହୋଟେଲ, ପାର୍କ, ଡାକଘର, ମସଜିଦ and ଗିର୍ଜା are not in the data; confirm the spellings and that ହୋଟେଲ also means a small eating place | OR-wave5 | 2026-12-04 |
+| unit-level | things | ସାବୁନ, ଚଷମା, ବୋତଲ, ମୋବାଇଲ୍ and ଘଡ଼ି are not in the data. The data glosses ଘଡ଼ି only as gong. Confirm the spellings, and ଛତା with the short vowel | OR-wave5 | 2026-12-04 |
+| unit-level | home | ରୋଷେଇଘର, ଚୁଲି, ବାଥରୁମ, ପଙ୍ଖା, ଦୀପ and ଆଲୋକ: the first four are not in the data; ଦୀପ is spelled with the long ī, the data has ଦିପ. Confirm | OR-wave5 | 2026-12-04 |
+| unit-level | differences | The table is built by rule: ତାହା ପରି for as, ତାହାଠାରୁ with ଅଧିକ and କମ୍ for more and less, and ସେ ତାଙ୍କ for ବୁଢ଼ା. Confirm the cells and ତାହା for that on its own | OR-wave5 | 2026-12-04 |
+| unit-level | differences | ସମାନ, ଭିନ୍ନ and ଅଲଗା are not in the data; confirm them, and ଟିକିଏ ଅଧିକ and ମୋ ସମାନ ଲମ୍ବା as natural | OR-wave5 | 2026-12-04 |
+| unit-level | classifiers | Counting with ଜଣେ, ଦୁଇ ଜଣ, ଦୁଇଟା, ଏକ ଖଣ୍ଡ and the plurals ମାନେ and ଗୁଡ଼ିକ is built by rule. Confirm each cell, and whether ଟିଏ joins every noun | OR-wave5 | 2026-12-04 |
+| unit-level | classifiers | ମାମୁଁମାନେ, uncles, is built by rule and looks like ମାମାନେ, mothers, from ମା; confirm ମାମୁଁମାନେ is the plural used | OR-wave5 | 2026-12-04 |
+| unit-level | classifiers | ଟି against ଟା, and ଗୋଟା as a counting word, are from the architect's knowledge and the data glosses only. Confirm the use of each | OR-wave5 | 2026-12-04 |
+| unit-level | clothes | ପ୍ୟାଣ୍ଟ, ଧୋତି, ଟୋପି, ଚପଲ, ଚୁଡ଼ି, ମାଳା, ବେଲ୍ଟ and ସାଇଜ are not in the data; confirm. ଅଞ୍ଚଳ is glossed end of cloth in the data; confirm end of a sari | OR-wave5 | 2026-12-04 |
+| unit-level | animals | ବାନର, ମଶା, ବେଙ୍ଗ and ଭେଡ଼ା are not in the data; the data has ଭେଡ଼ for sheep, and ଭେଡ଼ି is the ewe in the note. The data's କାଉ and the taught କାକ are one bird; confirm both are said | OR-wave5 | 2026-12-04 |
+| unit-level | future | Every cell is built by rule: the stem plus ି ୁ ୁ none େ none େ. Check ଆମେ and ତୁ with ୁ, ସେ with none, and the stems of ହେବା, ଦେବା, ନେବା, ପିଇବା, ଶୋଇବା, ଧୋଇବା | OR-wave5 | 2026-12-04 |
+| unit-level | future | ମୁଁ କାଲି ଯିବି, with କାଲି for tomorrow, and the negative with ନାହିଁ after the verb are from the architect's knowledge; confirm the word order and ସେ ଯିବ against ସେ ଯିବେ | OR-wave5 | 2026-12-04 |
+| course-wide | all units | Narrow [ ] forms are the broad ipa in brackets: all 5 rules in or-phonetics.yaml fire on no card; native speaker to check the rules | OR-phonetics | 2026-12-04 |
+| course-wide | all units | or-flap, or-flap-breathy: confirm intervocalic ɖ is [ɽ] in standard Odia and how to spot a morpheme boundary | OR-phonetics | 2026-12-04 |
+| course-wide | all units | Rules left out: deaspiration after s, ɛ allophone, gemination, h/ɦ, affricates; phonetician to confirm | OR-phonetics | 2026-12-04 |
+| course-wide | recommendations | meaning | Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
+| creators-or | recommendations | dates | Dates are Wikidata's; Mrinal Sen is a Bengali-language director listed for Matira Manisha. Hello Arsi and Daman left out: no birth year found for their directors | RECO-2 | 2026-12-17 |
+| or-rec-maya-miriga, or-rec-kalira-atita, or-rec-amrutara-santana | recommendations | title | No Odia spelling on Wikidata or in the articles, so the titles are Latin; add the Odia titles if wanted. Amrutara Santana has no English Wikipedia article: its facts come from the Gopinath Mohanty article, so its questions are few | RECO-2 | 2026-12-17 |
+| or-rec-matira-manisha, or-rec-chha-mana-atha-guntha, or-rec-kathantara | recommendations | reading | Odia titles are Wikidata labels; readings come from the transcribe engine of main (decks-live has none for or); check them | RECO-2 | 2026-12-17 |
+| course-wide | or-culture-1 to or-culture-4 | source: each card is an Odia Wikipedia article title (through the interlanguage link) with the first sentence of the English article; confirm each title is the usual Odia name | Sonnet builder (or culture) | 2026-12-22 |
+| course-wide | or-proverbs-1 | meaning: proverbs and their English meanings come from Odia Wiktionary entries (old dictionary English, obvious typos corrected); confirm each saying is current and the meaning fits | Sonnet builder (or culture) | 2026-12-22 |
+| course-wide | or-situations, or-topics | choice: confirm the phrases and words chosen for each sheet and the topic summaries | Sonnet builder (or culture) | 2026-12-22 |

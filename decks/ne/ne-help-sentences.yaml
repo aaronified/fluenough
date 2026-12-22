@@ -1,0 +1,59 @@
+# Sentences for unit help: Tatoeba only, nothing composed. Readings and IPA come from tools/transcribe.py nepali().
+schema: 1
+id: "ne-help-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "ne-7046"
+    target: "मलाई माफ गर्नुहोस्।"
+    reading: "malāī māph garnuhos."
+    ipa: "mʌlaːi maːpʰ ɡʌrnuɦos"
+    phonetic: "[mʌlaːi maːpʰ ɡʌrnuɦos]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "माफ", ref: "ne-4142" }
+      - { word: "गर्नुहोस्", ref: "ne-4601" }
+  - id: "ne-7047"
+    target: "मलाई केही सुझावहरू चाहिन्छ।"
+    reading: "malāī kehī sujhāvharū cāhincha."
+    ipa: "mʌlaːi keɦi sud͡zʱaːwɦʌru t͡saːɦint͡sʰʌ"
+    phonetic: "[mʌlaːi keɦi sud͡zʱaːwɦʌɾu t͡saːɦint͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "केही", ref: "ne-1133" }
+      - { word: "सुझावहरू", ref: "ne-4143" }
+      - { word: "चाहिन्छ", ref: "ne-1523" }
+  - id: "ne-7049"
+    target: "माफ गर्नुहोस्, मैले बिर्सिएँ।"
+    reading: "māph garnuhos, maile birsiẽ."
+    ipa: "maːpʰ ɡʌrnuɦos mʌile birsiẽ"
+    phonetic: "[maːpʰ ɡʌrnuɦos mʌile birsiẽ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "माफ", ref: "ne-4142" }
+      - { word: "गर्नुहोस्", ref: "ne-4601" }
+      - { word: "मैले", ref: "ne-1125" }
+      - { word: "बिर्सिएँ", ref: "ne-2124" }
+  - id: "ne-7050"
+    target: "माफ गर्नुहोस्, स्टेशन कुन दिशातिर छ?"
+    reading: "māph garnuhos, sṭeśan kun diśātir cha?"
+    ipa: "maːpʰ ɡʌrnuɦos sʈesʌn kun d̪isaːt̪ir t͡sʰʌ"
+    phonetic: "[maːpʰ ɡʌrnuɦos sʈesʌn kun d̪isaːt̪ir t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "माफ", ref: "ne-4142" }
+      - { word: "गर्नुहोस्", ref: "ne-4601" }
+      - { word: "स्टेशन", base: "स्टेशन", reading: "sṭeśan" }
+      - { word: "कुन", ref: "ne-1005" }
+      - { word: "दिशातिर", ref: "ne-2006" }
+      - { word: "छ", ref: "ne-4602" }
