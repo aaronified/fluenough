@@ -208,7 +208,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "ਜਵਾਰ", ref: "pa-10212" }]
+    bases: [{ word: "ਜਵਾਰ", base: "ਜਵਾਰ", reading: "javār" }]
   - id: "pa-22169"
     target: "ਜਲ ਸੈਨਾ"
     reading: "jal sainā"
@@ -282,7 +282,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "ਤੀਰ", base: "ਤੀਰ", reading: "tīr" }, { word: "ਅੰਦਾਜ਼", ref: "pa-11161" }]
+    bases: [{ word: "ਤੀਰ", base: "ਤੀਰ", reading: "tīr" }, { word: "ਅੰਦਾਜ਼", base: "ਅੰਦਾਜ਼", reading: "andāz" }]
   - id: "pa-22175"
     target: "ਚੱਕੀ ਰਾਹਾ"
     target_scripts:
@@ -296,20 +296,6 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-  - id: "pa-22176"
-    target: "ਸ਼ੁਤਰ ਮੁਰਗ"
-    target_scripts:
-      shahmukhi: "شترمرغ"
-    reading: "śutar murag"
-    ipa: "ʃʊt̪əɾ mʊɾəɡ"
-    phonetic: "[ʃʊt̪əɾ mʊɾəɡ]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    level: "B1"
-    modes: ["recognition", "production", "listening"]
-    notes:
-      - { id: "u1", kind: "usage" }
-    bases: [{ word: "ਸ਼ੁਤਰ", base: "ਸ਼ੁਤਰ", reading: "śutar" }, { word: "ਮੁਰਗ", base: "ਮੁਰਗ", reading: "murag" }]
   - id: "pa-22177"
     target: "ਨੀਲ ਗਾਂ"
     reading: "nīl gāṁ"
@@ -321,7 +307,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "ਨੀਲ", base: "ਨੀਲ", reading: "nīl" }, { word: "ਗਾਂ", ref: "pa-5602" }]
+    bases: [{ word: "ਗਾਂ", ref: "pa-5602" }]
   - id: "pa-22178"
     target: "ਦਰਿਆਈ ਘੋੜਾ"
     target_scripts:
