@@ -1,0 +1,58 @@
+# Sentences for the relative-clauses topic, from Tatoeba and en.wiktionary usage examples only; nothing composed.
+schema: 1
+id: "ne-grammar-relative-clauses"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ne-7233"
+    target: "जब म सक्छु म तिम्रो साथ हुन चाहन्छु।"
+    reading: "jaba ma sakchu ma timro sāth hun cāhanchu."
+    ipa: "d͡zʌbʌ mʌ sʌkt͡sʰu mʌ t̪imro saːt̪ʰ ɦun t͡saːɦʌnt͡sʰu"
+    phonetic: "[d͡zʌbʌ mʌ sʌkt͡sʰu mʌ t̪imro saːt̪ʰ ɦun t͡saːɦʌnt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "जब", base: "जब", reading: "jaba" }
+      - { word: "म", ref: "ne-0103" }
+      - { word: "सक्छु", ref: "ne-1522" }
+      - { word: "तिम्रो", ref: "ne-1109" }
+      - { word: "साथ", base: "साथ", reading: "sāth" }
+      - { word: "हुन", ref: "ne-4602" }
+      - { word: "चाहन्छु", ref: "ne-1528" }
+  - id: "ne-7235"
+    target: "यो उत्पादनहरूको सूची हो जुन हामीले अब बनाउँदैनौं।"
+    reading: "yo utpādanharūko sūcī ho jun hāmīle aba banāũdainauṁ."
+    ipa: "jo ut̪paːd̪ʌnɦʌruko sut͡si ɦo d͡zun ɦaːmile ʌbʌ bʌnaːũd̪ʌinʌũ"
+    phonetic: "[jo ut̪paːd̪ʌnɦʌɾuko sut͡si ɦo d͡zun ɦaːmile ʌbʌ bʌnaːũd̪ʌinʌũ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "यो", ref: "ne-1105" }
+      - { word: "उत्पादनहरूको", base: "उत्पादन", reading: "utpādan" }
+      - { word: "सूची", base: "सूची", reading: "sūcī" }
+      - { word: "हो", ref: "ne-4602" }
+      - { word: "जुन", base: "जुन", reading: "jun" }
+      - { word: "हामीले", ref: "ne-1128" }
+      - { word: "अब", ref: "ne-1600" }
+      - { word: "बनाउँदैनौं", ref: "ne-1530" }
+  - id: "ne-7236"
+    target: "जब महिलाहरू सँगै हुन्छन्, तिनीहरू सधैं हाँस्छन्।"
+    reading: "jaba mahilāharū sam̐gai hunchan, tinīharū sadhaiṁ hām̐schan."
+    ipa: "d͡zʌbʌ mʌɦilaːɦʌru sʌ̃ɡʌi ɦunt͡sʰʌn t̪iniɦʌru sʌd̪ʱʌĩ ɦãːst͡sʰʌn"
+    phonetic: "[d͡zʌbʌ mʌɦilaːɦʌɾu sʌ̃ɡʌi ɦunt͡sʰʌn t̪iniɦʌɾu sʌd̪ʱʌĩ ɦãːst͡sʰʌn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "जब", base: "जब", reading: "jaba" }
+      - { word: "महिलाहरू", base: "महिला", reading: "mahilā" }
+      - { word: "सँगै", base: "सँगै", reading: "sam̐gai" }
+      - { word: "हुन्छन्", ref: "ne-4602" }
+      - { word: "तिनीहरू", base: "तिनी", reading: "tinī" }
+      - { word: "सधैं", base: "सधैं", reading: "sadhaiṁ" }
+      - { word: "हाँस्छन्", ref: "ne-2106" }

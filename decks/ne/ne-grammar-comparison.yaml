@@ -1,0 +1,183 @@
+# Sentences for the comparison topic, from Tatoeba and en.wiktionary usage examples only; nothing composed.
+schema: 1
+id: "ne-grammar-comparison"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ne-7210"
+    target: "म सबैभन्दा धनी हुँ।"
+    reading: "ma sabaibhandā dhanī hũ."
+    ipa: "mʌ sʌbʌibʱʌnd̪aː d̪ʱʌni ɦũ"
+    phonetic: "[mʌ sʌbʌibʱʌnd̪aː d̪ʱʌni ɦũ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "सबैभन्दा", ref: "ne-1134" }
+      - { word: "धनी", base: "धनी", reading: "dhanī" }
+      - { word: "हुँ", ref: "ne-4602" }
+  - id: "ne-7211"
+    target: "संसारको सबैभन्दा अग्लो हिमाल नेपालमा पर्दछ।"
+    reading: "saṁsārko sabaibhandā aglo himāl nepālmā pardacha."
+    ipa: "sʌ̃saːrko sʌbʌibʱʌnd̪aː ʌɡlo ɦimaːl nepaːlmaː pʌrd̪ʌt͡sʰʌ"
+    phonetic: "[sʌ̃saːrko sʌbʌibʱʌnd̪aː ʌɡlo ɦimaːl nepaːlmaː pʌrd̪ʌt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "संसारको", base: "संसार", reading: "saṁsār" }
+      - { word: "सबैभन्दा", ref: "ne-1134" }
+      - { word: "अग्लो", ref: "ne-1807" }
+      - { word: "हिमाल", ref: "ne-3011" }
+      - { word: "नेपालमा", base: "नेपाल", reading: "nepāl" }
+      - { word: "पर्दछ", ref: "ne-1525" }
+  - id: "ne-7212"
+    target: "मलाई खैरो चामल भन्दा सेतो चामल खान राम्रो लाग्छ।"
+    reading: "malāī khairo cāmal bhandā seto cāmal khān rāmro lāgcha."
+    ipa: "mʌlaːi kʰʌiro t͡saːmʌl bʱʌnd̪aː set̪o t͡saːmʌl kʰaːn raːmro laːɡt͡sʰʌ"
+    phonetic: "[mʌlaːi kʰʌiɾo t͡saːmʌl bʱʌnd̪aː set̪o t͡saːmʌl kʰaːn raːmro laːɡt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "खैरो", ref: "ne-1833" }
+      - { word: "चामल", base: "चामल", reading: "cāmal" }
+      - { word: "भन्दा", ref: "ne-2011" }
+      - { word: "सेतो", ref: "ne-1827" }
+      - { word: "खान", ref: "ne-4603" }
+      - { word: "राम्रो", ref: "ne-0130" }
+      - { word: "लाग्छ", ref: "ne-1524" }
+  - id: "ne-7213"
+    target: "हिजो भन्दा आज चिसो बढेको छ।"
+    reading: "hijo bhandā āj ciso baḍheko cha."
+    ipa: "ɦid͡zo bʱʌnd̪aː aːd͡z t͡siso bʌɖʱeko t͡sʰʌ"
+    phonetic: "[ɦid͡zo bʱʌnd̪aː aːd͡z t͡siso bʌɖʱeko t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "हिजो", ref: "ne-1633" }
+      - { word: "भन्दा", ref: "ne-2011" }
+      - { word: "आज", ref: "ne-0139" }
+      - { word: "चिसो", ref: "ne-1812" }
+      - { word: "बढेको", base: "बढ्नु", reading: "baḍhnu" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7214"
+    target: "म चलचित्र हेर्न जानु भन्दा घरमै बस्न रुचाउँछु।"
+    reading: "ma calcitra herna jānu bhandā gharmai basna rucāũchu."
+    ipa: "mʌ t͡sʌlt͡sit̪rʌ ɦernʌ d͡zaːnu bʱʌnd̪aː ɡʱʌrmʌi bʌsnʌ rut͡saːũt͡sʰu"
+    phonetic: "[mʌ t͡sʌlt͡sit̪rʌ ɦernʌ d͡zaːnu bʱʌnd̪aː ɡʱʌrmʌi bʌsnʌ rut͡saːũt͡sʰu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "म", ref: "ne-0103" }
+      - { word: "चलचित्र", ref: "ne-4518" }
+      - { word: "हेर्न", ref: "ne-1505" }
+      - { word: "जानु", ref: "ne-4604" }
+      - { word: "भन्दा", ref: "ne-2011" }
+      - { word: "घरमै", ref: "ne-0128" }
+      - { word: "बस्न", ref: "ne-1508" }
+      - { word: "रुचाउँछु", base: "रुचाउनु", reading: "rucāunu" }
+  - id: "ne-7215"
+    target: "मलाई सुनको भन्दा चाँदीको औंठी मनपर्छ।"
+    reading: "malāī sunko bhandā cām̐dīko auṁṭhī manparcha."
+    ipa: "mʌlaːi sunko bʱʌnd̪aː t͡sãːd̪iko ʌũʈʰi mʌnpʌrt͡sʰʌ"
+    phonetic: "[mʌlaːi sunko bʱʌnd̪aː t͡sãːd̪iko ʌũʈʰi mʌnpʌrt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "सुनको", base: "सुन", reading: "sun" }
+      - { word: "भन्दा", ref: "ne-2011" }
+      - { word: "चाँदीको", base: "चाँदी", reading: "cām̐dī" }
+      - { word: "औंठी", ref: "ne-3308" }
+      - { word: "मनपर्छ", base: "मनपर्नु", reading: "manparnu" }
+  - id: "ne-7216"
+    target: "सत्य झूट भन्दा धेरै पीडादायी हुन सक्छ।"
+    reading: "satya jhūṭ bhandā dherai pīḍādāyī hun sakcha."
+    ipa: "sʌt̪jʌ d͡zʱuʈ bʱʌnd̪aː d̪ʱerʌi piɖaːd̪aːji ɦun sʌkt͡sʰʌ"
+    phonetic: "[sʌt̪jʌ d͡zʱuʈ bʱʌnd̪aː d̪ʱeɾʌi piɽaːd̪aːji ɦun sʌkt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "सत्य", base: "सत्य", reading: "satya" }
+      - { word: "झूट", base: "झूट", reading: "jhūṭ" }
+      - { word: "भन्दा", ref: "ne-2011" }
+      - { word: "धेरै", ref: "ne-1700" }
+      - { word: "पीडादायी", base: "पीडादायी", reading: "pīḍādāyī" }
+      - { word: "हुन", ref: "ne-4602" }
+      - { word: "सक्छ", ref: "ne-1522" }
+  - id: "ne-7217"
+    target: "उसलाई चियाभन्दा कफी मन पर्छ।"
+    reading: "uslāī ciyābhandā kaphī man parcha."
+    ipa: "uslaːi t͡sijaːbʱʌnd̪aː kʌpʰi mʌn pʌrt͡sʰʌ"
+    phonetic: "[uslaːi t͡sijaːbʱʌnd̪aː kʌpʰi mʌn pʌrt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "उसलाई", ref: "ne-1122" }
+      - { word: "चियाभन्दा", ref: "ne-0127" }
+      - { word: "कफी", ref: "ne-2429" }
+      - { word: "मन", ref: "ne-0422" }
+      - { word: "पर्छ", ref: "ne-1525" }
+  - id: "ne-7218"
+    target: "माउन्ट एभरेष्ट संसारको सबैभन्दा अग्लो चुचुरो हो।"
+    reading: "māunṭa ebhareṣṭa saṁsārko sabaibhandā aglo cucuro ho."
+    ipa: "maːunʈʌ ebʱʌresʈʌ sʌ̃saːrko sʌbʌibʱʌnd̪aː ʌɡlo t͡sut͡suro ɦo"
+    phonetic: "[maːunʈʌ ebʱʌɾesʈʌ sʌ̃saːrko sʌbʌibʱʌnd̪aː ʌɡlo t͡sut͡suɾo ɦo]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "माउन्ट", base: "माउन्ट", reading: "māunṭa" }
+      - { word: "एभरेष्ट", base: "एभरेष्ट", reading: "ebhareṣṭa" }
+      - { word: "संसारको", base: "संसार", reading: "saṁsār" }
+      - { word: "सबैभन्दा", ref: "ne-1134" }
+      - { word: "अग्लो", ref: "ne-1807" }
+      - { word: "चुचुरो", base: "चुचुरो", reading: "cucuro" }
+      - { word: "हो", ref: "ne-4602" }
+  - id: "ne-7219"
+    target: "मेरो एक भन्दा बढी प्रेमिका छन्।"
+    reading: "mero ek bhandā baḍhī premikā chan."
+    ipa: "mero ek bʱʌnd̪aː bʌɖʱi premikaː t͡sʰʌn"
+    phonetic: "[meɾo ek bʱʌnd̪aː bʌɖʱi premikaː t͡sʰʌn]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मेरो", ref: "ne-0103" }
+      - { word: "एक", ref: "ne-0108" }
+      - { word: "भन्दा", ref: "ne-2011" }
+      - { word: "बढी", base: "बढी", reading: "baḍhī" }
+      - { word: "प्रेमिका", base: "प्रेमिका", reading: "premikā" }
+      - { word: "छन्", ref: "ne-4602" }
+  - id: "ne-7220"
+    target: "जोन अरू भन्दा अग्लो छ।"
+    reading: "jon arū bhandā aglo cha."
+    ipa: "d͡zon ʌru bʱʌnd̪aː ʌɡlo t͡sʰʌ"
+    phonetic: "[d͡zon ʌɾu bʱʌnd̪aː ʌɡlo t͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "जोन", base: "जोन", reading: "jon" }
+      - { word: "अरू", base: "अरू", reading: "arū" }
+      - { word: "भन्दा", ref: "ne-2011" }
+      - { word: "अग्लो", ref: "ne-1807" }
+      - { word: "छ", ref: "ne-4602" }
+  - id: "ne-7221"
+    target: "मलाई रातो गुलाब भन्दा सेतो गुलाब मन पर्छ।"
+    reading: "malāī rāto gulāb bhandā seto gulāb man parcha."
+    ipa: "mʌlaːi raːt̪o ɡulaːb bʱʌnd̪aː set̪o ɡulaːb mʌn pʌrt͡sʰʌ"
+    phonetic: "[mʌlaːi raːt̪o ɡulaːb bʱʌnd̪aː set̪o ɡulaːb mʌn pʌrt͡sʰʌ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "मलाई", ref: "ne-1117" }
+      - { word: "रातो", ref: "ne-1829" }
+      - { word: "गुलाब", base: "गुलाब", reading: "gulāb" }
+      - { word: "भन्दा", ref: "ne-2011" }
+      - { word: "सेतो", ref: "ne-1827" }
+      - { word: "मन", ref: "ne-0422" }
+      - { word: "पर्छ", ref: "ne-1525" }
