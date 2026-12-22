@@ -1,0 +1,139 @@
+# Norwegian multi-word linking-phrases: Norwegian Bokmål entries of English Wiktionary (kaikki.org extract) made of two or more words, with their glosses. Nothing is written by the builder.
+schema: 1
+id: "nb-multiword-linking-phrases"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+genre: "multiword"
+pattern_family: "linking-phrases"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-14452"
+    target: "på grunn av"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "på", ref: "nb-0464" }, { word: "grunn", ref: "nb-0406" }, { word: "av", ref: "nb-0302" }]
+  - id: "nb-14453"
+    target: "i stedet for"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "stedet", ref: "nb-0842" }, { word: "for", ref: "nb-0301" }]
+  - id: "nb-14454"
+    target: "selv om"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "selv", ref: "nb-0060" }, { word: "om", ref: "nb-0303" }]
+  - id: "nb-14455"
+    target: "bortsett fra"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "fra", ref: "nb-0305" }]
+  - id: "nb-14456"
+    target: "på vegne av"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "på", ref: "nb-0464" }, { word: "vegne", base: "vegne" }, { word: "av", ref: "nb-0302" }]
+  - id: "nb-14457"
+    target: "i tilfelle"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "tilfelle", base: "tilfelle" }]
+  - id: "nb-14458"
+    target: "tvers over"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "tvers", base: "tvers" }, { word: "over", ref: "nb-0466" }]
+  - id: "nb-14459"
+    target: "med hensyn til"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "med", ref: "nb-0300" }, { word: "hensyn", base: "hensyn" }, { word: "til", ref: "nb-0304" }]
+  - id: "nb-14460"
+    target: "som om"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "som", ref: "nb-0068" }, { word: "om", ref: "nb-0303" }]
+  - id: "nb-14461"
+    target: "til tross for"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "til", ref: "nb-0304" }, { word: "for", ref: "nb-0301" }]
+  - id: "nb-14462"
+    target: "til bords"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "til", ref: "nb-0304" }]
+  - id: "nb-14463"
+    target: "i alt"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "nb-14464"
+    target: "inn i"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "inn", ref: "nb-0278" }]
+  - id: "nb-14465"
+    target: "om enn"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "om", ref: "nb-0303" }, { word: "enn", base: "enn" }]
+  - id: "nb-14466"
+    target: "med mindre"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "med", ref: "nb-0300" }]
+  - id: "nb-14467"
+    target: "i kraft av"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "kraft", base: "kraft" }, { word: "av", ref: "nb-0302" }]

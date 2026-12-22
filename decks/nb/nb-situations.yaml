@@ -1,0 +1,82 @@
+# Norwegian (Bokmål) situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Norwegian deck. Phrases are the phrasebook's (Tatoeba sentences and first phrases),
+# words those of the word units. Draft: the choice of cards needs a Norwegian reviewer.
+schema: 1
+id: "nb-situations"
+name: "Norwegian (Bokmål) situations"
+kind: situations
+language: { code: nb, iso639_3: nob, name: "Norwegian (Bokmål)", script: latin, tts: nb-NO, icon: "Nb" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Norwegian speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["nb-0011", "nb-0012", "nb-0013", "nb-0014", "nb-0015", "nb-0016", "nb-0017", "nb-0018", "nb-0019", "nb-0020", "nb-0026", "nb-0027", "nb-0028", "nb-14634", "nb-14635", "nb-14636", "nb-14637"]
+    words: ["nb-0001", "nb-0002"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["nb-14600", "nb-14601"]
+    words: ["nb-0747", "nb-0748", "nb-0718", "nb-0719", "nb-0720", "nb-0482", "nb-0483", "nb-0732"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Bus and train" }
+    phrases: ["nb-14618", "nb-14619", "nb-14620", "nb-14621", "nb-14622", "nb-14623"]
+    words: ["nb-0739", "nb-0740", "nb-0741", "nb-0749", "nb-0750", "nb-0753", "nb-0762", "nb-0763", "nb-0764"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel and airport" }
+    phrases: ["nb-14624", "nb-14625", "nb-14626"]
+    words: ["nb-0742", "nb-0751", "nb-0755", "nb-0756", "nb-0757", "nb-0216", "nb-0718"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["nb-14627", "nb-14628"]
+    words: ["nb-0832", "nb-0896", "nb-0900", "nb-0854", "nb-0857", "nb-0899", "nb-0921", "nb-0923", "nb-0920"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["nb-0023", "nb-14602", "nb-14603", "nb-14604", "nb-14605", "nb-14606"]
+    words: ["nb-0706", "nb-0707", "nb-0708", "nb-0709", "nb-0710", "nb-0711", "nb-0712", "nb-0715", "nb-0599", "nb-0211", "nb-0213"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["nb-0017", "nb-0015", "nb-0016", "nb-14607", "nb-14608", "nb-14609"]
+    words: ["nb-0830", "nb-0831", "nb-0617", "nb-0684", "nb-0685", "nb-0686", "nb-0687", "nb-0679", "nb-0680", "nb-0682", "nb-0683", "nb-0010", "nb-0671", "nb-0876", "nb-0875", "nb-0874", "nb-0877", "nb-0878", "nb-0879", "nb-0598"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    phrases: ["nb-14610", "nb-14611", "nb-14612", "nb-14613", "nb-14614", "nb-14615"]
+    words: ["nb-0576", "nb-0577", "nb-0834", "nb-0604", "nb-0766", "nb-0767", "nb-0785", "nb-0773", "nb-0381", "nb-0888"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["nb-0025", "nb-14638", "nb-14639", "nb-14640", "nb-14641", "nb-14642", "nb-14643"]
+    words: ["nb-0584", "nb-0585", "nb-0824", "nb-0576", "nb-0202"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Roads and traffic" }
+    phrases: ["nb-0024", "nb-14616", "nb-14617"]
+    words: ["nb-0717", "nb-0718", "nb-0719", "nb-0720", "nb-0722", "nb-0725", "nb-0726", "nb-0731", "nb-0734", "nb-0738", "nb-0730"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["nb-0022", "nb-0021", "nb-0030", "nb-14644", "nb-14645", "nb-14646", "nb-14647"]
+    words: ["nb-0823", "nb-0578", "nb-0579", "nb-0580", "nb-0209", "nb-0210", "nb-0226", "nb-0849", "nb-0850", "nb-0839"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["nb-14648", "nb-14649"]
+    words: ["nb-0574", "nb-0575", "nb-0595", "nb-0591", "nb-0592", "nb-0593", "nb-0596", "nb-0214"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money" }
+    phrases: ["nb-14631", "nb-14632", "nb-14633"]
+    words: ["nb-0833", "nb-0712", "nb-0213", "nb-0599", "nb-0598", "nb-0866"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post office" }
+    phrases: ["nb-14629", "nb-14630"]
+    words: ["nb-0835", "nb-0863", "nb-0240", "nb-0851", "nb-0850", "nb-0873"]
