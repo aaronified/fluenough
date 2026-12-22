@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-travel-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10229"
+    target: "Vill du göra mig sällskap?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1965583 by Coedwig, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1965583)" }
+    bases: [{ word: "Vill", ref: "sv-0168" }, { word: "du", ref: "sv-0004" }, { word: "göra", ref: "sv-0160" }, { word: "mig", ref: "sv-0050" }, { word: "sällskap", ref: "sv-2197" }]
+  - id: "sv-10230"
+    target: "Jag har aldrig varit utomlands."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3684811 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3684811)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "har", ref: "sv-0159" }, { word: "aldrig", ref: "sv-0261" }, { word: "varit", ref: "sv-0158" }, { word: "utomlands", ref: "sv-2174" }]
+  - id: "sv-10231"
+    target: "Du har ett bra minne."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4455642 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4455642)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "har", ref: "sv-0159" }, { word: "ett", base: "en" }, { word: "bra", ref: "sv-0008" }, { word: "minne", ref: "sv-2196" }]
+  - id: "sv-10232"
+    target: "Att studera språk är fantastiskt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10675651 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10675651)" }
+    bases: [{ word: "Att", ref: "sv-2103" }, { word: "studera", ref: "sv-1336" }, { word: "språk", ref: "sv-0147" }, { word: "är", ref: "sv-0158" }, { word: "fantastiskt", ref: "sv-2202" }]
+  - id: "sv-10233"
+    target: "Detta är en dålig översättning."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11189333 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11189333)" }
+    bases: [{ word: "Detta", ref: "sv-0064" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "dålig", ref: "sv-0332" }, { word: "översättning", ref: "sv-2195" }]
+  - id: "sv-10234"
+    target: "Tom måste ansöka om visum."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12023490 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12023490)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "måste", ref: "sv-0170" }, { word: "ansöka", ref: "sv-1848" }, { word: "om", ref: "sv-0425" }, { word: "visum", ref: "sv-2171" }]
+  - id: "sv-10235"
+    target: "Oroa dig inte om kostnaden."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12347480 by SilasNordgren, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12347480)" }
+    bases: [{ word: "Oroa", ref: "sv-2033" }, { word: "dig", ref: "sv-0051" }, { word: "inte", ref: "sv-0269" }, { word: "om", ref: "sv-0425" }, { word: "kostnaden", ref: "sv-2169" }]
+  - id: "sv-10236"
+    target: "Kan jag avboka den här biljetten?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #647349 by sanda, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/647349)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "jag", ref: "sv-0003" }, { word: "avboka", ref: "sv-2167" }, { word: "den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "biljetten", ref: "sv-0586" }]
+  - id: "sv-10237"
+    target: "Hon har en stuga vid havet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1134762 by arahlen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1134762)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "har", ref: "sv-0159" }, { word: "en", base: "en" }, { word: "stuga", ref: "sv-2162" }, { word: "vid", ref: "sv-0419" }, { word: "havet", ref: "sv-0643" }]
+  - id: "sv-10238"
+    target: "Jag behöver en tolk."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1389776 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1389776)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "behöver", ref: "sv-0181" }, { word: "en", base: "en" }, { word: "tolk", ref: "sv-2193" }]
