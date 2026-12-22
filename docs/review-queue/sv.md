@@ -4,6 +4,8 @@ Facets a deck builder doubts, for a Swedish reviewer. See [README](README.md). R
 
 | card id | unit | question for the reviewer | raised by | date |
 |---|---|---|---|---|
+| course-wide | A2 word units (sv-1000 to sv-1916) | meaning: each word was named by the builder for its theme and takes one Wiktionary sense, sometimes shortened; 917 glosses not checked by a Swedish speaker; confirm the everyday meaning and level | Sonnet builder (sv word units) | 2026-12-22 |
+| course-wide | A2 sentence decks | sentences: 187 Tatoeba sentences; base words were resolved by form matching and read through once; en and ett are given as the article; confirm the bases | Sonnet builder (sv word units) | 2026-12-22 |
 | course-wide | grammar units | grammar: table forms are Wiktionary's; dialectal and dated variants (gifvit, gaf, tager and the like) were left out; confirm the forms shown | Sonnet builder (sv grammar) | 2026-12-22 |
 | course-wide | grammar sentences (sv-6000 to sv-6137) | naturalness: Tatoeba sentences matched to course cards by word form; confirm each is natural Swedish, its English fits, and each base word is the right one | Sonnet builder (sv grammar) | 2026-12-22 |
 | sv-grammar-sound-differences | sound differences | pronunciation: the pairs and their IPA are Wiktionary's; confirm the sj-sound and vowel pairs are good contrasts | Sonnet builder (sv grammar) | 2026-12-22 |

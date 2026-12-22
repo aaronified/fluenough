@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-geography-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10179"
+    target: "Det här landet heter Ryssland."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #999081 by ellasevia, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/999081)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "här", ref: "sv-0252" }, { word: "landet", ref: "sv-0148" }, { word: "heter", ref: "sv-0155" }, { word: "Ryssland", ref: "sv-1915" }]
+  - id: "sv-10180"
+    target: "Han har en utländsk bil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1433326 by arahlen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1433326)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "har", ref: "sv-0159" }, { word: "en", base: "en" }, { word: "utländsk", ref: "sv-1899" }, { word: "bil", ref: "sv-0572" }]
+  - id: "sv-10181"
+    target: "Jag vill åka till Sverige."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3254445 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3254445)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "vill", ref: "sv-0168" }, { word: "åka", ref: "sv-0207" }, { word: "till", ref: "sv-0420" }, { word: "Sverige", ref: "sv-1904" }]
+  - id: "sv-10182"
+    target: "Kan folk köpa de här?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4320659 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4320659)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "folk", ref: "sv-1895" }, { word: "köpa", ref: "sv-0191" }, { word: "de", ref: "sv-0047" }, { word: "här", ref: "sv-0252" }]
+  - id: "sv-10183"
+    target: "Invånarna på ön är vänliga."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4391757 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4391757)" }
+    bases: [{ word: "Invånarna", ref: "sv-1894" }, { word: "på", ref: "sv-0418" }, { word: "ön", ref: "sv-0646" }, { word: "är", ref: "sv-0158" }, { word: "vänliga", ref: "sv-1797" }]
+  - id: "sv-10184"
+    target: "Frankrike ligger söder om England."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8764669 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8764669)" }
+    bases: [{ word: "Frankrike", ref: "sv-1910" }, { word: "ligger", ref: "sv-0188" }, { word: "söder", ref: "sv-0561" }, { word: "om", ref: "sv-0425" }, { word: "England", ref: "sv-1911" }]
+  - id: "sv-10185"
+    target: "Varför stannade du bara utlänningarna?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11061933 by SilasNordgren, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11061933)" }
+    bases: [{ word: "Varför", ref: "sv-0039" }, { word: "stannade", ref: "sv-1525" }, { word: "du", ref: "sv-0004" }, { word: "bara", ref: "sv-0276" }, { word: "utlänningarna", ref: "sv-1900" }]
+  - id: "sv-10186"
+    target: "Vem är världens äldsta person?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11911697 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11911697)" }
+    bases: [{ word: "Vem", ref: "sv-0032" }, { word: "är", ref: "sv-0158" }, { word: "världens", ref: "sv-1867" }, { word: "äldsta", ref: "sv-0329" }, { word: "person", ref: "sv-0074" }]
+  - id: "sv-10187"
+    target: "Den här boken handlar om Kina."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #372426 by ilayde, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/372426)" }
+    bases: [{ word: "Den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "boken", ref: "sv-0660" }, { word: "handlar", ref: "sv-1149" }, { word: "om", ref: "sv-0425" }, { word: "Kina", ref: "sv-1916" }]
+  - id: "sv-10188"
+    target: "Jag kommer från Norge."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #999069 by ellasevia, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/999069)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "kommer", ref: "sv-0162" }, { word: "från", ref: "sv-0421" }, { word: "Norge", ref: "sv-1905" }]
