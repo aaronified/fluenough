@@ -4,6 +4,7 @@ Facets a deck builder doubts, for a Swedish reviewer. See [README](README.md). R
 
 | card id | unit | question for the reviewer | raised by | date |
 |---|---|---|---|---|
+| course-wide | sv-situations (14 sheets) | selection: sheets list only existing card ids (phrasebook phrases and word cards of the matching units), chosen by hand; confirm each phrase is something a learner would say in that scene and say what is missing | Sonnet builder (sv culture pass) | 2026-12-22 |
 | course-wide | B1 word units (sv-1917 to sv-3116) | meaning: each word was named by the builder for its theme and takes one Wiktionary sense, sometimes shortened; 1200 glosses not checked by a Swedish speaker; confirm the everyday meaning and level | Sonnet builder (sv word units) | 2026-12-22 |
 | course-wide | B1 sentence decks | sentences: 215 Tatoeba sentences; base words were resolved by form matching and read through once; en and ett are given as the article; confirm the bases | Sonnet builder (sv word units) | 2026-12-22 |
 | course-wide | A2 word units (sv-1000 to sv-1916) | meaning: each word was named by the builder for its theme and takes one Wiktionary sense, sometimes shortened; 917 glosses not checked by a Swedish speaker; confirm the everyday meaning and level | Sonnet builder (sv word units) | 2026-12-22 |
