@@ -3,12 +3,12 @@ id: "hbs-en-grammar-sound-differences"
 kind: "layer"
 core: "hbs-grammar-sound-differences"
 native: { code: "en", iso639_3: "eng", name: "English" }
-name: "Sounds English lacks: č, ć, dž, đ"
+name: "Sounds English lacks: č, ć, dž, đ, lj, nj"
 description: "Pairs of words told apart by one sound. Forms and glosses: English Wiktionary. Not yet checked by a Serbo-Croatian speaker: please report any mistake."
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 pattern:
-  name: "Sounds English lacks: č, ć, dž, đ"
+  name: "Sounds English lacks: č, ć, dž, đ, lj, nj"
   slot_name: "word"
   slots:
     "first": "the first word of the pair"
@@ -27,7 +27,3 @@ pattern:
     "konjak-and-konak": "first: cognac; second: inn, hostel. They differ in nj and n."
     "lipanj-and-lipan": "first: June; second: grayling. They differ in nj and n."
     "jednjak-and-jednak": "first: gullet, oesophagus; second: equal, identical, same. They differ in nj and n."
-    "los-and-los": "first: bad, malicious; second: moose. They differ in š and s."
-    "vas-and-vas": "first: your, yours; second: of you. They differ in š and s."
-    "suma-and-suma": "first: forest, woods; second: sum, total. They differ in š and s."
-    "resiti-and-resiti": "first: to solve; second: to decorate, adorn. They differ in š and s."

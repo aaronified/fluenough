@@ -8,22 +8,6 @@ tags: ["grammar", "unreviewed"]
 source: "Forms from the English Wiktionary Serbo-Croatian entries (kaikki.org dump of 2026-12-22; CC BY-SA 4.0); sentences from Tatoeba (srp, hrv and bos with English, downloaded 2026-12-22; CC BY 2.0 FR)."
 cards:
   - id: "hbs-5000"
-    target: "Izaberi bilo koju kartu."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Изабери било коју карту." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #12414799 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12414799)" }
-    bases: [{ word: "Izaberi", ref: "hbs-1153" }, { word: "bilo", ref: "hbs-0162" }, { word: "koju", ref: "hbs-0037" }, { word: "kartu", ref: "hbs-0585" }]
-  - id: "hbs-5001"
-    target: "Izaberite bilo koju kartu."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Изаберите било коју карту." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #12414802 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12414802)" }
-    bases: [{ word: "Izaberite", ref: "hbs-1153" }, { word: "bilo", ref: "hbs-0162" }, { word: "koju", ref: "hbs-0037" }, { word: "kartu", ref: "hbs-0585" }]
-  - id: "hbs-5002"
     target: "Ja sam taj koji plaća."
     pos: "phrase"
     target_scripts: { cyrillic: "Ја сам тај који плаћа." }
@@ -31,23 +15,7 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Sentence: Tatoeba #5557525 by Dimitrije, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5557525)" }
     bases: [{ word: "Ja", ref: "hbs-0006" }, { word: "sam", ref: "hbs-0162" }, { word: "taj", ref: "hbs-0059" }, { word: "koji", ref: "hbs-0037" }, { word: "plaća", ref: "hbs-1130" }]
-  - id: "hbs-5003"
-    target: "Ne znam koji da kupim."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Не знам који да купим." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8822100 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8822100)" }
-    bases: [{ word: "Ne", ref: "hbs-0002" }, { word: "znam", ref: "hbs-0167" }, { word: "koji", ref: "hbs-0037" }, { word: "da", ref: "hbs-0001" }, { word: "kupim", ref: "hbs-0195" }]
-  - id: "hbs-5004"
-    target: "Ne znam koju da kupim."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Не знам коју да купим." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8822101 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8822101)" }
-    bases: [{ word: "Ne", ref: "hbs-0002" }, { word: "znam", ref: "hbs-0167" }, { word: "koju", ref: "hbs-0037" }, { word: "da", ref: "hbs-0001" }, { word: "kupim", ref: "hbs-0195" }]
-  - id: "hbs-5005"
+  - id: "hbs-5001"
     target: "Pokaži mi knjigu koju čitaš."
     pos: "phrase"
     target_scripts: { cyrillic: "Покажи ми књигу коју читаш." }
@@ -55,63 +23,7 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8869038 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8869038)" }
     bases: [{ word: "Pokaži", ref: "hbs-0410" }, { word: "mi", ref: "hbs-0006" }, { word: "knjigu", ref: "hbs-0677" }, { word: "koju", ref: "hbs-0037" }, { word: "čitaš", ref: "hbs-0183" }]
-  - id: "hbs-5006"
-    target: "Imam utakmicu koju treba da igram."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Имам утакмицу коју треба да играм." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #4255063 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4255063)" }
-    bases: [{ word: "Imam", ref: "hbs-2505" }, { word: "utakmicu", ref: "hbs-2853" }, { word: "koju", ref: "hbs-0037" }, { word: "treba", ref: "hbs-0192" }, { word: "da", ref: "hbs-0001" }, { word: "igram", ref: "hbs-0416" }]
-  - id: "hbs-5007"
-    target: "Ima stvari koje treba da uradim."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Има ствари које треба да урадим." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8849011 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8849011)" }
-    bases: [{ word: "Ima", ref: "hbs-0163" }, { word: "stvari", ref: "hbs-0697" }, { word: "koje", ref: "hbs-0037" }, { word: "treba", ref: "hbs-0192" }, { word: "da", ref: "hbs-0001" }, { word: "uradim", ref: "hbs-3081" }]
-  - id: "hbs-5008"
-    target: "Ima stvari koje moram da uradim."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Има ствари које морам да урадим." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8849012 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8849012)" }
-    bases: [{ word: "Ima", ref: "hbs-0163" }, { word: "stvari", ref: "hbs-0697" }, { word: "koje", ref: "hbs-0037" }, { word: "moram", ref: "hbs-0170" }, { word: "da", ref: "hbs-0001" }, { word: "uradim", ref: "hbs-3081" }]
-  - id: "hbs-5009"
-    target: "Ima stvari koje želim da uradim."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Има ствари које желим да урадим." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8849504 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8849504)" }
-    bases: [{ word: "Ima", ref: "hbs-0163" }, { word: "stvari", ref: "hbs-0697" }, { word: "koje", ref: "hbs-0037" }, { word: "želim", ref: "hbs-0430" }, { word: "da", ref: "hbs-0001" }, { word: "uradim", ref: "hbs-3081" }]
-  - id: "hbs-5010"
-    target: "Ti si ta koju sam čekao."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Ти си та коју сам чекао." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8907231 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8907231)" }
-    bases: [{ word: "Ti", ref: "hbs-0007" }, { word: "si", ref: "hbs-0162" }, { word: "ta", ref: "hbs-0059" }, { word: "koju", ref: "hbs-0037" }, { word: "sam", ref: "hbs-0162" }, { word: "čekao", ref: "hbs-0190" }]
-  - id: "hbs-5011"
-    target: "Ti si ta koju sam čekala."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Ти си та коју сам чекала." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8907233 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8907233)" }
-    bases: [{ word: "Ti", ref: "hbs-0007" }, { word: "si", ref: "hbs-0162" }, { word: "ta", ref: "hbs-0059" }, { word: "koju", ref: "hbs-0037" }, { word: "sam", ref: "hbs-0162" }, { word: "čekala", ref: "hbs-0190" }]
-  - id: "hbs-5012"
-    target: "Pokaži tačno mesto na koje misliš."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Покажи тачно место на које мислиш." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #10976313 by Duki_Simon, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10976313)" }
-    bases: [{ word: "Pokaži", ref: "hbs-0410" }, { word: "tačno", ref: "hbs-0317" }, { word: "mesto", ref: "hbs-1655" }, { word: "na", ref: "hbs-0362" }, { word: "koje", ref: "hbs-0037" }, { word: "misliš", ref: "hbs-0187" }]
-  - id: "hbs-5013"
+  - id: "hbs-5002"
     target: "Dobio sam stvar koju nisam naručio."
     pos: "phrase"
     target_scripts: { cyrillic: "Добио сам ствар коју нисам наручио." }
@@ -119,7 +31,7 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Sentence: Tatoeba #13576655 by cafoc64474, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/13576655)" }
     bases: [{ word: "Dobio", ref: "hbs-3075" }, { word: "sam", ref: "hbs-0162" }, { word: "stvar", ref: "hbs-0697" }, { word: "koju", ref: "hbs-0037" }, { word: "nisam", ref: "hbs-0162" }, { word: "naručio", ref: "hbs-1240" }]
-  - id: "hbs-5014"
+  - id: "hbs-5003"
     target: "Na stolu su mi knjige koje tražiš."
     pos: "phrase"
     target_scripts: { cyrillic: "На столу су ми књиге које тражиш." }
@@ -127,39 +39,63 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8820626 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8820626)" }
     bases: [{ word: "Na", ref: "hbs-0362" }, { word: "stolu", ref: "hbs-0663" }, { word: "su", ref: "hbs-0162" }, { word: "mi", ref: "hbs-0006" }, { word: "knjige", ref: "hbs-0677" }, { word: "koje", ref: "hbs-0037" }, { word: "tražiš", ref: "hbs-0399" }]
-  - id: "hbs-5015"
-    target: "Ima previše stvari koje mogu da radim!"
-    pos: "phrase"
-    target_scripts: { cyrillic: "Има превише ствари које могу да радим!" }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8894340 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8894340)" }
-    bases: [{ word: "Ima", ref: "hbs-0163" }, { word: "previše", ref: "hbs-0250" }, { word: "stvari", ref: "hbs-0697" }, { word: "koje", ref: "hbs-0037" }, { word: "mogu", ref: "hbs-0169" }, { word: "da", ref: "hbs-0001" }, { word: "radim", ref: "hbs-0171" }]
-  - id: "hbs-5016"
-    target: "Cenim svu pomoć koju mogu da dobijem."
-    pos: "phrase"
-    target_scripts: { cyrillic: "Ценим сву помоћ коју могу да добијем." }
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #11072915 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11072915)" }
-    bases: [{ word: "Cenim", ref: "hbs-3137" }, { word: "svu", ref: "hbs-0242" }, { word: "pomoć", ref: "hbs-1295" }, { word: "koju", ref: "hbs-0037" }, { word: "mogu", ref: "hbs-0169" }, { word: "da", ref: "hbs-0001" }, { word: "dobijem", ref: "hbs-3075" }]
-  - id: "hbs-5017"
+  - id: "hbs-5004"
     target: "Video sam dečaka koji nosi smeđe cipele."
     pos: "phrase"
     target_scripts: { cyrillic: "Видео сам дечака који носи смеђе ципеле." }
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Sentence: Tatoeba #12394349 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12394349)" }
-    bases: [{ word: "Video", ref: "hbs-2669" }, { word: "sam", ref: "hbs-0162" }, { word: "dečaka", ref: "hbs-0073" }, { word: "koji", ref: "hbs-0037" }, { word: "nosi", ref: "hbs-0391" }, { word: "smeđe", ref: "hbs-1477" }, { word: "cipele", ref: "hbs-0709" }]
-  - id: "hbs-5018"
-    target: "Evo restorana u kojem često jedem."
+    bases: [{ word: "Video", ref: "hbs-0166" }, { word: "sam", ref: "hbs-0162" }, { word: "dečaka", ref: "hbs-0073" }, { word: "koji", ref: "hbs-0037" }, { word: "nosi", ref: "hbs-0391" }, { word: "smeđe", ref: "hbs-1477" }, { word: "cipele", ref: "hbs-0709" }]
+  - id: "hbs-5005"
+    target: "Imam utakmicu koju treba da igram."
     pos: "phrase"
-    target_scripts: { cyrillic: "Ево ресторана у којем често једем." }
+    target_scripts: { cyrillic: "Имам утакмицу коју треба да играм." }
     tags: ["grammar", "unreviewed"]
     notes:
-      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #655448 by billy_boomo_2, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/655448)" }
-    bases: [{ word: "Evo", base: "evo" }, { word: "restorana", ref: "hbs-0622" }, { word: "u", ref: "hbs-0361" }, { word: "kojem", ref: "hbs-0037" }, { word: "često", ref: "hbs-0208" }, { word: "jedem", ref: "hbs-0172" }]
-  - id: "hbs-5019"
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #4255063 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4255063)" }
+    bases: [{ word: "Imam", ref: "hbs-0163" }, { word: "utakmicu", ref: "hbs-2853" }, { word: "koju", ref: "hbs-0037" }, { word: "treba", ref: "hbs-0192" }, { word: "da", base: "da" }, { word: "igram", ref: "hbs-0416" }]
+  - id: "hbs-5006"
+    target: "Ima stvari koje treba da uradim."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Има ствари које треба да урадим." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8849011 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8849011)" }
+    bases: [{ word: "Ima", ref: "hbs-0163" }, { word: "stvari", ref: "hbs-0697" }, { word: "koje", ref: "hbs-0037" }, { word: "treba", ref: "hbs-0192" }, { word: "da", base: "da" }, { word: "uradim", ref: "hbs-3081" }]
+  - id: "hbs-5007"
+    target: "Ima stvari koje moram da uradim."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Има ствари које морам да урадим." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8849012 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8849012)" }
+    bases: [{ word: "Ima", ref: "hbs-0163" }, { word: "stvari", ref: "hbs-0697" }, { word: "koje", ref: "hbs-0037" }, { word: "moram", ref: "hbs-0170" }, { word: "da", base: "da" }, { word: "uradim", ref: "hbs-3081" }]
+  - id: "hbs-5008"
+    target: "Ima stvari koje želim da uradim."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Има ствари које желим да урадим." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8849504 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8849504)" }
+    bases: [{ word: "Ima", ref: "hbs-0163" }, { word: "stvari", ref: "hbs-0697" }, { word: "koje", ref: "hbs-0037" }, { word: "želim", ref: "hbs-0430" }, { word: "da", base: "da" }, { word: "uradim", ref: "hbs-3081" }]
+  - id: "hbs-5009"
+    target: "Ovo je paket koji sam čekao."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Ово је пакет који сам чекао." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8907234 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8907234)" }
+    bases: [{ word: "Ovo", base: "ovo" }, { word: "je", ref: "hbs-0162" }, { word: "paket", ref: "hbs-1016" }, { word: "koji", ref: "hbs-0037" }, { word: "sam", ref: "hbs-0162" }, { word: "čekao", ref: "hbs-0190" }]
+  - id: "hbs-5010"
+    target: "Ovo je paket koji sam čekala."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Ово је пакет који сам чекала." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8907236 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8907236)" }
+    bases: [{ word: "Ovo", base: "ovo" }, { word: "je", ref: "hbs-0162" }, { word: "paket", ref: "hbs-1016" }, { word: "koji", ref: "hbs-0037" }, { word: "sam", ref: "hbs-0162" }, { word: "čekala", ref: "hbs-0190" }]
+  - id: "hbs-5011"
     target: "To je knjiga koju sam kupio juče."
     pos: "phrase"
     target_scripts: { cyrillic: "То је књига коју сам купио јуче." }
@@ -167,3 +103,35 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Sentence: Tatoeba #7785647 by bokalabocca, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7785647)" }
     bases: [{ word: "To", base: "to" }, { word: "je", ref: "hbs-0162" }, { word: "knjiga", ref: "hbs-0677" }, { word: "koju", ref: "hbs-0037" }, { word: "sam", ref: "hbs-0162" }, { word: "kupio", ref: "hbs-0195" }, { word: "juče", ref: "hbs-0204" }]
+  - id: "hbs-5012"
+    target: "Ima previše stvari koje mogu da radim!"
+    pos: "phrase"
+    target_scripts: { cyrillic: "Има превише ствари које могу да радим!" }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8894340 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8894340)" }
+    bases: [{ word: "Ima", ref: "hbs-0163" }, { word: "previše", ref: "hbs-0250" }, { word: "stvari", ref: "hbs-0697" }, { word: "koje", ref: "hbs-0037" }, { word: "mogu", ref: "hbs-0169" }, { word: "da", base: "da" }, { word: "radim", ref: "hbs-0171" }]
+  - id: "hbs-5013"
+    target: "Cenim svu pomoć koju mogu da dobijem."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Ценим сву помоћ коју могу да добијем." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #11072915 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11072915)" }
+    bases: [{ word: "Cenim", ref: "hbs-3137" }, { word: "svu", ref: "hbs-0242" }, { word: "pomoć", ref: "hbs-1295" }, { word: "koju", ref: "hbs-0037" }, { word: "mogu", ref: "hbs-0169" }, { word: "da", base: "da" }, { word: "dobijem", ref: "hbs-3075" }]
+  - id: "hbs-5014"
+    target: "Evo spiska stvari koje želim da uradim."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Ево списка ствари које желим да урадим." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8870000 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8870000)" }
+    bases: [{ word: "Evo", base: "evo" }, { word: "spiska", ref: "hbs-1865" }, { word: "stvari", ref: "hbs-0697" }, { word: "koje", ref: "hbs-0037" }, { word: "želim", ref: "hbs-0430" }, { word: "da", base: "da" }, { word: "uradim", ref: "hbs-3081" }]
+  - id: "hbs-5015"
+    target: "Oni su to koji hoće da idu."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Они су то који хоће да иду." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8882073 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8882073)" }
+    bases: [{ word: "Oni", ref: "hbs-0048" }, { word: "su", ref: "hbs-0162" }, { word: "to", base: "to" }, { word: "koji", ref: "hbs-0037" }, { word: "hoće", ref: "hbs-0168" }, { word: "da", base: "da" }, { word: "idu", ref: "hbs-0164" }]
