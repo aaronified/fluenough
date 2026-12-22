@@ -493,13 +493,15 @@ units:
       - { id: "negative-heard", text: { "en": "A short exchange that uses negative, after the daily life unit" } }
     reading_passages:
       - { id: "negative-read", text: { "en": "A short text that uses negative, after the daily life unit" } }
-  - planned: { id: "or-weather", theme: "weather", words: 45 }
+  - decks: ["or-weather", "*"]
+    words: 45
     listening_passages:
       - { id: "weather-forecast", text: { "en": "A radio forecast: sun, rain and wind" } }
     reading_passages:
       - { id: "weather-message", text: { "en": "A message to a friend about the monsoon" } }
   # or-grammar-past follows this unit.
-  - planned: { id: "or-calendar", theme: "calendar", words: 16 }
+  - decks: ["or-calendar", "*"]
+    words: 19
     listening_passages:
       - { id: "what-i-did", text: { "en": "Saying what you did last week" } }
     reading_passages:
@@ -514,7 +516,8 @@ units:
       - { id: "which-floor", text: { "en": "Finding a flat: the first floor, the second, the third" } }
     reading_passages:
       - { id: "event-calendar", text: { "en": "A calendar of events: the first, second and third week" } }
-  - planned: { id: "or-festivals", theme: "festivals", words: 40 }
+  - decks: ["or-festivals", "*"]
+    words: 40
     listening_passages:
       - { id: "festival-plans", text: { "en": "Neighbours plan the days of Raja, the swing festival, together" } }
     reading_passages:
@@ -525,7 +528,8 @@ units:
       - { id: "what-has-happened", text: { "en": "A neighbour says what has already been done and what is still left" } }
     reading_passages:
       - { id: "checklist-done", text: { "en": "A ticked checklist: what has been done and what has not" } }
-  - planned: { id: "or-shopping", theme: "shopping", words: 55 }
+  - decks: ["or-shopping", "*"]
+    words: 55
     listening_passages:
       - { id: "bargaining", text: { "en": "Bargaining politely at a market stall" } }
     reading_passages:
@@ -535,7 +539,8 @@ units:
       - { id: "had-already", text: { "en": "Saying what had already happened" } }
     reading_passages:
       - { id: "missed-meeting", text: { "en": "A message about a missed meeting" } }
-  - planned: { id: "or-illness", theme: "illness", words: 50 }
+  - decks: ["or-illness", "*"]
+    words: 50
     listening_passages:
       - { id: "a-cold-and-a-fever", text: { "en": "Telling a friend you have a cold and a fever" } }
     reading_passages:
@@ -552,12 +557,14 @@ units:
       - { id: "it-got-done", text: { "en": "Saying a thing is finished, or done for someone else" } }
     reading_passages:
       - { id: "finished-list", text: { "en": "A list of jobs, each ticked off" } }
-  - planned: { id: "or-eating-out", theme: "eating-out", words: 10 }
+  - decks: ["or-eating-out", "*"]
+    words: 10
     listening_passages:
       - { id: "ordering-a-meal", text: { "en": "Ordering a meal at a roadside hotel" } }
     reading_passages:
       - { id: "restaurant-bill", text: { "en": "A restaurant bill" } }
-  - planned: { id: "or-cooking", theme: "cooking", words: 50 }
+  - decks: ["or-cooking", "*"]
+    words: 50
     listening_passages:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes dalma" } }
     reading_passages:
@@ -568,7 +575,8 @@ units:
     reading_passages:
       - { id: "two-cities", text: { "en": "A short text comparing Cuttack and Bhubaneswar" } }
   # or-grammar-irregular and or-grammar-pitfalls follow this unit.
-  - planned: { id: "or-help", theme: "help", words: 7 }
+  - decks: ["or-help", "*"]
+    words: 7
     listening_passages:
       - { id: "asking-for-help", text: { "en": "Asking a passer-by for help" } }
     reading_passages:
@@ -583,23 +591,29 @@ units:
       - { id: "pitfalls-heard", text: { "en": "A short exchange that uses pitfalls, after the help unit" } }
     reading_passages:
       - { id: "pitfalls-read", text: { "en": "A short text that uses pitfalls, after the help unit" } }
-  - planned: { id: "or-grammar-conjunct-verbs", grammar: "conjunct-verbs", words: 4 }
+  - decks: ["or-grammar-conjunct-verbs", "or-grammar-conjunct-verbs-sentences"]
+    words: 13
+    grammar: ["conjunct-verbs"]
     listening_passages:
       - { id: "doing-a-favour", text: { "en": "Asking someone to do a favour or make a call" } }
     reading_passages:
       - { id: "office-tasks", text: { "en": "A list of office tasks to do" } }
-  - planned: { id: "or-school", theme: "school", words: 55 }
+  - decks: ["or-school", "*"]
+    words: 55
     listening_passages:
       - { id: "school-day", text: { "en": "A child describes the school day" } }
     reading_passages:
       - { id: "class-timetable", text: { "en": "A school timetable" } }
-  - planned: { id: "or-hobbies", theme: "hobbies", words: 55 }
+  - decks: ["or-hobbies", "*"]
+    words: 55
     listening_passages:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they do at weekends" } }
     reading_passages:
       - { id: "club-poster", text: { "en": "A poster for a sports and music club" } }
   # The imperative at each honorific level: kar, kara and karantu.
-  - planned: { id: "or-grammar-imperatives", grammar: "imperatives" }
+  - decks: ["or-grammar-imperatives", "or-grammar-imperatives-sentences"]
+    words: 0
+    grammar: ["imperatives"]
     listening_passages:
       - { id: "class-instructions", text: { "en": "A teacher gives short instructions in class, and a pupil asks an elder politely" } }
     reading_passages:
@@ -610,47 +624,56 @@ units:
       - { id: "when-i-was-small", text: { "en": "Telling what you used to do when you were small, and what you were doing when the lights went out" } }
     reading_passages:
       - { id: "power-cut-story", text: { "en": "A short story of an evening during a power cut" } }
-  - planned: { id: "or-chores", theme: "chores", words: 45 }
+  - decks: ["or-chores", "*"]
+    words: 45
     listening_passages:
       - { id: "cleaning-day", text: { "en": "Family members share the cleaning" } }
     reading_passages:
       - { id: "chore-list", text: { "en": "A weekly chore list on the wall" } }
-  - planned: { id: "or-appearance", theme: "appearance", words: 55 }
+  - decks: ["or-appearance", "*"]
+    words: 55
     listening_passages:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
     reading_passages:
       - { id: "lost-and-found", text: { "en": "A lost-and-found notice describing a bag" } }
-  - planned: { id: "or-verbs-3", theme: "verbs-3", words: 65 }
+  - decks: ["or-verbs-3", "*"]
+    words: 65
     listening_passages:
       - { id: "a-busy-day", text: { "en": "Someone lists everything they did in a day" } }
     reading_passages:
       - { id: "diary-entry", text: { "en": "A short diary entry" } }
-  - planned: { id: "or-phone", theme: "phone", words: 45 }
+  - decks: ["or-phone", "*"]
+    words: 45
     listening_passages:
       - { id: "phone-call", text: { "en": "A phone call to arrange a meeting" } }
     reading_passages:
       - { id: "text-messages", text: { "en": "A few text messages between friends" } }
-  - planned: { id: "or-journey", theme: "journey", words: 60 }
+  - decks: ["or-journey", "*"]
+    words: 60
     listening_passages:
       - { id: "ticket-counter", text: { "en": "Buying a train ticket at the counter" } }
     reading_passages:
       - { id: "train-timetable", text: { "en": "A train timetable and a platform notice" } }
-  - planned: { id: "or-nature", theme: "nature", words: 55 }
+  - decks: ["or-nature", "*"]
+    words: 59
     listening_passages:
       - { id: "by-chilika-lake", text: { "en": "Two people describe a boat ride on Chilika lake at dusk" } }
     reading_passages:
       - { id: "park-signs", text: { "en": "Signs in a park" } }
-  - planned: { id: "or-adjectives-2", theme: "adjectives-2", words: 60 }
+  - decks: ["or-adjectives-2", "*"]
+    words: 60
     listening_passages:
       - { id: "describing-a-room", text: { "en": "Describing a rented room" } }
     reading_passages:
       - { id: "room-to-let", text: { "en": "A room-to-let advert" } }
-  - planned: { id: "or-workplace", theme: "workplace", words: 50 }
+  - decks: ["or-workplace", "*"]
+    words: 50
     listening_passages:
       - { id: "first-day-at-work", text: { "en": "A new colleague's first day" } }
     reading_passages:
       - { id: "office-notice", text: { "en": "An office notice about a meeting" } }
-  - planned: { id: "or-geography", theme: "geography", words: 50 }
+  - decks: ["or-geography", "*"]
+    words: 52
     listening_passages:
       - { id: "where-in-india", text: { "en": "Naming the states and cities of India, and Odisha's neighbours" } }
     reading_passages:
@@ -664,12 +687,14 @@ units:
       - { id: "news-and-chat", text: { "en": "The same news read on the radio, then told to a friend" } }
     reading_passages:
       - { id: "written-notice", text: { "en": "A written notice and how it would be said aloud" } }
-  - planned: { id: "or-health", theme: "health", words: 55 }
+  - decks: ["or-health", "*"]
+    words: 55
     listening_passages:
       - { id: "doctor-call", text: { "en": "Booking a doctor's appointment by phone" } }
     reading_passages:
       - { id: "clinic-notice", text: { "en": "A notice at the clinic" } }
-  - planned: { id: "or-feelings", theme: "feelings", words: 55 }
+  - decks: ["or-feelings", "*"]
+    words: 55
     listening_passages:
       - { id: "a-hard-week", text: { "en": "A friend says how the week made them feel" } }
     reading_passages:
@@ -680,12 +705,14 @@ units:
       - { id: "the-man-who-came", text: { "en": "Describing people by what they did: the one who came, the one who left" } }
     reading_passages:
       - { id: "shop-reviews", text: { "en": "Short reviews of a shop and its staff" } }
-  - planned: { id: "or-news", theme: "news", words: 55 }
+  - decks: ["or-news", "*"]
+    words: 55
     listening_passages:
       - { id: "radio-news", text: { "en": "A short radio news bulletin" } }
     reading_passages:
       - { id: "headline-list", text: { "en": "A list of newspaper headlines" } }
-  - planned: { id: "or-opinions", theme: "opinions", words: 50 }
+  - decks: ["or-opinions", "*"]
+    words: 50
     listening_passages:
       - { id: "agreeing-and-disagreeing", text: { "en": "Two friends agree and disagree politely over tea" } }
     reading_passages:
@@ -717,7 +744,8 @@ units:
       - { id: "at-the-post-office", text: { "en": "Sending a parcel at the post office counter" } }
     reading_passages:
       - { id: "bank-form", text: { "en": "A simple bank form" } }
-  - planned: { id: "or-government", theme: "government", words: 45 }
+  - decks: ["or-government", "*"]
+    words: 45
     listening_passages:
       - { id: "at-the-office", text: { "en": "Asking an officer which document is needed" } }
     reading_passages:
@@ -727,12 +755,14 @@ units:
       - { id: "why-are-you-going", text: { "en": "Saying what you are going somewhere to do" } }
     reading_passages:
       - { id: "course-advert", text: { "en": "An advert for a course: what it is for" } }
-  - planned: { id: "or-technology", theme: "technology", words: 50 }
+  - decks: ["or-technology", "*"]
+    words: 50
     listening_passages:
       - { id: "fixing-a-phone", text: { "en": "Asking a shop to fix a phone" } }
     reading_passages:
       - { id: "app-instructions", text: { "en": "Instructions inside a phone app" } }
-  - planned: { id: "or-careers", theme: "careers", words: 50 }
+  - decks: ["or-careers", "*"]
+    words: 50
     listening_passages:
       - { id: "job-interview", text: { "en": "A short job interview" } }
     reading_passages:
@@ -742,12 +772,14 @@ units:
       - { id: "order-of-events", text: { "en": "Saying what happens before and after what" } }
     reading_passages:
       - { id: "event-schedule", text: { "en": "A schedule of an event day" } }
-  - planned: { id: "or-environment", theme: "environment", words: 50 }
+  - decks: ["or-environment", "*"]
+    words: 50
     listening_passages:
       - { id: "after-the-cyclone", text: { "en": "Neighbours talk about the cyclone warning and the shelters" } }
     reading_passages:
       - { id: "clean-up-notice", text: { "en": "A notice for a neighbourhood clean-up" } }
-  - planned: { id: "or-agriculture", theme: "agriculture", words: 50 }
+  - decks: ["or-agriculture", "*"]
+    words: 50
     listening_passages:
       - { id: "a-farmer-talks", text: { "en": "A farmer talks about the season's paddy" } }
     reading_passages:
@@ -762,7 +794,8 @@ units:
       - { id: "after-the-film", text: { "en": "Friends talk about an Odia film they saw" } }
     reading_passages:
       - { id: "film-review", text: { "en": "A short film review" } }
-  - planned: { id: "or-arts", theme: "arts", words: 45 }
+  - decks: ["or-arts", "*"]
+    words: 45
     listening_passages:
       - { id: "a-dance-class", text: { "en": "A teacher explains an Odissi dance class" } }
     reading_passages:
@@ -772,7 +805,8 @@ units:
       - { id: "having-things-done", text: { "en": "Asking someone to get things done: have it made, have it repaired" } }
     reading_passages:
       - { id: "service-request", text: { "en": "A written service request" } }
-  - planned: { id: "or-history", theme: "history", words: 45 }
+  - decks: ["or-history", "*"]
+    words: 45
     listening_passages:
       - { id: "a-temple-visit", text: { "en": "A guide tells the story of the Sun Temple at Konark" } }
     reading_passages:
@@ -792,7 +826,8 @@ units:
       - { id: "hockey-talk", text: { "en": "Friends talk about a hockey match in Bhubaneswar" } }
     reading_passages:
       - { id: "match-report", text: { "en": "A short match report" } }
-  - planned: { id: "or-relationships", theme: "relationships", words: 40 }
+  - decks: ["or-relationships", "*"]
+    words: 40
     listening_passages:
       - { id: "neighbours-and-friends", text: { "en": "Talking about neighbours and old friends" } }
     reading_passages:
@@ -802,12 +837,14 @@ units:
       - { id: "someone-somewhere", text: { "en": "Talking about someone, something and somewhere" } }
     reading_passages:
       - { id: "lost-property-notice", text: { "en": "A notice about something someone lost" } }
-  - planned: { id: "or-housing", theme: "housing", words: 40 }
+  - decks: ["or-housing", "*"]
+    words: 40
     listening_passages:
       - { id: "renting-a-flat", text: { "en": "Asking an owner about a flat to rent" } }
     reading_passages:
       - { id: "rental-terms", text: { "en": "The terms of a rental" } }
-  - planned: { id: "or-emergencies", theme: "emergencies", words: 40 }
+  - decks: ["or-emergencies", "*"]
+    words: 40
     listening_passages:
       - { id: "calling-for-help", text: { "en": "Calling for help after an accident" } }
     reading_passages:
@@ -818,12 +855,14 @@ units:
       - { id: "only-this-one", text: { "en": "Insisting on one choice" } }
     reading_passages:
       - { id: "advert-slogans", text: { "en": "Short advert slogans" } }
-  - planned: { id: "or-law", theme: "law", words: 35 }
+  - decks: ["or-law", "*"]
+    words: 35
     listening_passages:
       - { id: "police-complaint", text: { "en": "Making a complaint at a police station" } }
     reading_passages:
       - { id: "rights-leaflet", text: { "en": "A leaflet on a tenant's rights" } }
-  - planned: { id: "or-verbs-4", theme: "verbs-4", words: 60 }
+  - decks: ["or-verbs-4", "*"]
+    words: 60
     listening_passages:
       - { id: "a-long-story", text: { "en": "A story told in a sequence of events" } }
     reading_passages:
@@ -833,12 +872,14 @@ units:
       - { id: "it-was-done", text: { "en": "Saying what was done, without saying by whom" } }
     reading_passages:
       - { id: "notice-board", text: { "en": "A notice board with announcements" } }
-  - planned: { id: "or-abstract-words", theme: "abstract-words", words: 50 }
+  - decks: ["or-abstract-words", "*"]
+    words: 50
     listening_passages:
       - { id: "a-discussion", text: { "en": "A short discussion of an idea" } }
     reading_passages:
       - { id: "opinion-column", text: { "en": "A short opinion column" } }
-  - planned: { id: "or-money", theme: "money", words: 40 }
+  - decks: ["or-money", "*"]
+    words: 40
     listening_passages:
       - { id: "at-the-bank", text: { "en": "Opening an account at a bank counter" } }
     reading_passages:
@@ -854,7 +895,8 @@ units:
       - { id: "a-poem-read-aloud", text: { "en": "A teacher reads a short poem and explains it" } }
     reading_passages:
       - { id: "book-blurb", text: { "en": "The back-cover blurb of a novel" } }
-  - planned: { id: "or-verbs-5", theme: "verbs-5", words: 45 }
+  - decks: ["or-verbs-5", "*"]
+    words: 45
     listening_passages:
       - { id: "what-happened-next", text: { "en": "Telling a long story with every step in order" } }
     reading_passages:

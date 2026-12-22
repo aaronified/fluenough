@@ -1,0 +1,28 @@
+schema: 1
+id: "or-en-help"
+kind: "layer"
+core: "or-help"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Help"
+license: "CC-BY-SA-4.0"
+description: "Short calls for help and warnings. Not yet checked by an Odia speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "or-10511":
+    native: "Help!"
+  "or-10512":
+    native: "Attention, please!"
+    bases:
+      "ଧ୍ୟାନ": "attention"
+  "or-10513":
+    native: "Caution."
+    bases:
+      "ସାବଧାନ": "caution"
+  "or-10514":
+    native: "Fire! Run!"
+    bases:
+      "ଦୌଡ଼": "to run"
+  "or-10515":
+    native: "Look out!"
+    bases:
+      "ବାହାରକୁ": "outside"

@@ -1,0 +1,65 @@
+schema: 1
+id: "or-grammar-conjunct-verbs-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+source: "Odia sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22; Odia sentence ids #8159913, #8159916, #8160337, #8163486, #8159831."
+tags: ["beginner", "grammar", "unreviewed"]
+
+cards:
+  - id: "or-10506"
+    target: "ଅପେକ୍ଷା କର!"
+    reading: "apekṣā kara!"
+    ipa: "ɔpeksa kɔɾɔ"
+    phonetic: "[ɔpeksa kɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/8159913"
+    bases:
+      - { word: "ଅପେକ୍ଷା", ref: "or-6489" }
+      - { word: "କର", ref: "or-1007" }
+  - id: "or-10507"
+    target: "ଆରମ୍ଭ କର!"
+    reading: "ārambha kara!"
+    ipa: "aɾɔmbʱɔ kɔɾɔ"
+    phonetic: "[aɾɔmbʱɔ kɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/8159916"
+    bases:
+      - { word: "ଆରମ୍ଭ", ref: "or-6618" }
+      - { word: "କର", ref: "or-1007" }
+  - id: "or-10508"
+    target: "କାମ କର।"
+    reading: "kāma kara."
+    ipa: "kamɔ kɔɾɔ"
+    phonetic: "[kamɔ kɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/8160337"
+    bases:
+      - { word: "କାମ", ref: "or-0605" }
+      - { word: "କର", ref: "or-1007" }
+  - id: "or-10509"
+    target: "ମଜା କର।"
+    reading: "majā kara."
+    ipa: "mɔd͡ʒa kɔɾɔ"
+    phonetic: "[mɔd͡ʒa kɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/8163486"
+    bases:
+      - { word: "ମଜା", base: "ମଜା", reading: "majā" }
+      - { word: "କର", ref: "or-1007" }
+  - id: "or-10510"
+    target: "ପ୍ରବେଶ କର!"
+    reading: "prabeśa kara!"
+    ipa: "pɾɔbesɔ kɔɾɔ"
+    phonetic: "[pɾɔbesɔ kɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    source: "https://tatoeba.org/en/sentences/show/8159831"
+    bases:
+      - { word: "ପ୍ରବେଶ", base: "ପ୍ରବେଶ", reading: "prabeśa" }
+      - { word: "କର", ref: "or-1007" }

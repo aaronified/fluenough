@@ -1,0 +1,140 @@
+schema: 1
+id: "or-grammar-conjunct-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+source: "Verbs made of a word and a helper verb (କରିବା, ହେବା, ଦେବା), with meanings from English Wiktionary (CC BY-SA 4.0, kaikki.org, 2026-12-22) and Tatoeba (CC BY 2.0 FR)."
+tags: ["beginner", "grammar", "unreviewed"]
+
+cards:
+  - id: "or-9000"
+    target: "ଗରମ ହେବା"
+    reading: "garama hebā"
+    ipa: "ɡɔɾɔmɔ ɦeba"
+    phonetic: "[ɡɔɾɔmɔ ɦeba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ଗରମ", ref: "or-1311" }
+      - { word: "ହେବା", ref: "or-1008" }
+  - id: "or-9001"
+    target: "ଯୁଦ୍ଧ କରିବା"
+    reading: "juddha karibā"
+    ipa: "d͡ʒud̪d̪ʱɔ kɔɾiba"
+    phonetic: "[d͡ʒud̪d̪ʱɔ kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ଯୁଦ୍ଧ", ref: "or-6506" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9002"
+    target: "ଶିକ୍ଷା ଦେବା"
+    reading: "śikṣā debā"
+    ipa: "siksa d̪eba"
+    phonetic: "[siksa d̪eba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ଶିକ୍ଷା", ref: "or-6155" }
+      - { word: "ଦେବା", ref: "or-1009" }
+  - id: "or-9003"
+    target: "ଶିକାର କରିବା"
+    reading: "śikāra karibā"
+    ipa: "sikaɾɔ kɔɾiba"
+    phonetic: "[sikaɾɔ kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ଶିକାର", base: "ଶିକାର", reading: "śikāra" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9004"
+    target: "ସାହାଯ୍ୟ କରିବା"
+    reading: "sāhājya karibā"
+    ipa: "saɦad͡ʒjɔ kɔɾiba"
+    phonetic: "[saɦad͡ʒjɔ kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ସାହାଯ୍ୟ", ref: "or-6604" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9005"
+    target: "ପ୍ରବେଶ କରିବା"
+    reading: "prabeśa karibā"
+    ipa: "pɾɔbesɔ kɔɾiba"
+    phonetic: "[pɾɔbesɔ kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ପ୍ରବେଶ", base: "ପ୍ରବେଶ", reading: "prabeśa" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9006"
+    target: "ମଜା କରିବା"
+    reading: "majā karibā"
+    ipa: "mɔd͡ʒa kɔɾiba"
+    phonetic: "[mɔd͡ʒa kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ମଜା", base: "ମଜା", reading: "majā" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9007"
+    target: "ଅପେକ୍ଷା କରିବା"
+    reading: "apekṣā karibā"
+    ipa: "ɔpeksa kɔɾiba"
+    phonetic: "[ɔpeksa kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ଅପେକ୍ଷା", ref: "or-6489" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9008"
+    target: "ଆରମ୍ଭ କରିବା"
+    reading: "ārambha karibā"
+    ipa: "aɾɔmbʱɔ kɔɾiba"
+    phonetic: "[aɾɔmbʱɔ kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ଆରମ୍ଭ", ref: "or-6618" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9009"
+    target: "କାମ କରିବା"
+    reading: "kāma karibā"
+    ipa: "kamɔ kɔɾiba"
+    phonetic: "[kamɔ kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "କାମ", ref: "or-0605" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9010"
+    target: "ବିଚାର କରିବା"
+    reading: "bicāra karibā"
+    ipa: "bit͡ʃaɾɔ kɔɾiba"
+    phonetic: "[bit͡ʃaɾɔ kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ବିଚାର", base: "ବିଚାର", reading: "bicāra" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9011"
+    target: "ଚିନ୍ତା କରିବା"
+    reading: "cintā karibā"
+    ipa: "t͡ʃin̪t̪a kɔɾiba"
+    phonetic: "[t͡ʃin̪t̪a kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ଚିନ୍ତା", base: "ଚିନ୍ତା", reading: "cintā" }
+      - { word: "କରିବା", ref: "or-1007" }
+  - id: "or-9012"
+    target: "ନକଲ କରିବା"
+    reading: "nakala karibā"
+    ipa: "n̪ɔkɔlɔ kɔɾiba"
+    phonetic: "[n̪ɔkɔlɔ kɔɾiba]"
+    phonetic_source: "rules"
+    pos: "verb"
+    bases:
+      - { word: "ନକଲ", base: "ନକଲ", reading: "nakala" }
+      - { word: "କରିବା", ref: "or-1007" }
