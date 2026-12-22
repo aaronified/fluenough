@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-emergencies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10365"
+    target: "Tom är omöjlig att stoppa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2048639 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2048639)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "är", ref: "sv-0158" }, { word: "omöjlig", ref: "sv-1754" }, { word: "att", ref: "sv-2103" }, { word: "stoppa", ref: "sv-2925" }]
+  - id: "sv-10366"
+    target: "Det är inte en bomb."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3009040 by ajje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3009040)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "en", base: "en" }, { word: "bomb", ref: "sv-2939" }]
+  - id: "sv-10367"
+    target: "Det är inte ett vapen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3009050 by ajje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3009050)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "ett", base: "en" }, { word: "vapen", ref: "sv-2940" }]
+  - id: "sv-10368"
+    target: "Jag brände mig på tungan."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9127058 by yanders, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9127058)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "brände", ref: "sv-2929" }, { word: "mig", ref: "sv-0050" }, { word: "på", ref: "sv-0418" }, { word: "tungan", ref: "sv-0604" }]
+  - id: "sv-10369"
+    target: "Hon räddade mig från faran."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9703829 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9703829)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "räddade", ref: "sv-1296" }, { word: "mig", ref: "sv-0050" }, { word: "från", ref: "sv-0421" }, { word: "faran", ref: "sv-2917" }]
+  - id: "sv-10370"
+    target: "Det är risk för livet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9788208 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9788208)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "risk", ref: "sv-2918" }, { word: "för", ref: "sv-0435" }, { word: "livet", ref: "sv-1968" }]
+  - id: "sv-10371"
+    target: "Vi förhandlar inte med terrorister."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11350717 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11350717)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "förhandlar", ref: "sv-1862" }, { word: "inte", ref: "sv-0269" }, { word: "med", ref: "sv-0423" }, { word: "terrorister", ref: "sv-2938" }]
+  - id: "sv-10372"
+    target: "Glöm inte att släcka elden."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12025389 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12025389)" }
+    bases: [{ word: "Glöm", ref: "sv-0226" }, { word: "inte", ref: "sv-0269" }, { word: "att", ref: "sv-2103" }, { word: "släcka", ref: "sv-2905" }, { word: "elden", ref: "sv-1744" }]
+  - id: "sv-10373"
+    target: "Tom är vid medvetande."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2114756 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2114756)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "är", ref: "sv-0158" }, { word: "vid", ref: "sv-0419" }, { word: "medvetande", ref: "sv-2923" }]
+  - id: "sv-10374"
+    target: "De räddade pojken från att drunkna."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3009257 by ajje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3009257)" }
+    bases: [{ word: "De", ref: "sv-0047" }, { word: "räddade", ref: "sv-1296" }, { word: "pojken", ref: "sv-0070" }, { word: "från", ref: "sv-0421" }, { word: "att", ref: "sv-2103" }, { word: "drunkna", ref: "sv-2927" }]

@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-health-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10189"
+    target: "Din dotter går på droger."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #921308 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/921308)" }
+    bases: [{ word: "Din", ref: "sv-0058" }, { word: "dotter", ref: "sv-0088" }, { word: "går", ref: "sv-0161" }, { word: "på", ref: "sv-0418" }, { word: "droger", ref: "sv-1942" }]
+  - id: "sv-10190"
+    target: "Tom föddes på ett skepp."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1963833 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1963833)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "föddes", ref: "sv-1964" }, { word: "på", ref: "sv-0418" }, { word: "ett", base: "en" }, { word: "skepp", ref: "sv-1644" }]
+  - id: "sv-10191"
+    target: "Paret hade ett lyckligt liv."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1988955 by Ribon, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1988955)" }
+    bases: [{ word: "Paret", ref: "sv-0313" }, { word: "hade", ref: "sv-0159" }, { word: "ett", base: "en" }, { word: "lyckligt", ref: "sv-0380" }, { word: "liv", ref: "sv-1968" }]
+  - id: "sv-10192"
+    target: "Varför slutar du inte röka?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2000122 by Siljan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2000122)" }
+    bases: [{ word: "Varför", ref: "sv-0039" }, { word: "slutar", ref: "sv-0205" }, { word: "du", ref: "sv-0004" }, { word: "inte", ref: "sv-0269" }, { word: "röka", ref: "sv-1940" }]
+  - id: "sv-10193"
+    target: "Du går mig på nerverna!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5105099 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5105099)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "går", ref: "sv-0161" }, { word: "mig", ref: "sv-0050" }, { word: "på", ref: "sv-0418" }, { word: "nerverna", ref: "sv-1924" }]
+  - id: "sv-10194"
+    target: "Jag behöver ta din puls."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9807142 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9807142)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "behöver", ref: "sv-0181" }, { word: "ta", ref: "sv-0172" }, { word: "din", ref: "sv-0058" }, { word: "puls", ref: "sv-1926" }]
+  - id: "sv-10195"
+    target: "Tom vill inte bli veterinär."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10849876 by janTuki, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10849876)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "vill", ref: "sv-0168" }, { word: "inte", ref: "sv-0269" }, { word: "bli", ref: "sv-0186" }, { word: "veterinär", ref: "sv-1961" }]
+  - id: "sv-10196"
+    target: "Hon är kirurg, eller hur?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12107215 by johanrhg, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12107215)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "är", ref: "sv-0158" }, { word: "kirurg", ref: "sv-1959" }, { word: "eller", ref: "sv-0006" }, { word: "hur", ref: "sv-0038" }]
+  - id: "sv-10197"
+    target: "Musik är bra för hälsan."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12535347 by Adelpa, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12535347)" }
+    bases: [{ word: "Musik", ref: "sv-1332" }, { word: "är", ref: "sv-0158" }, { word: "bra", ref: "sv-0008" }, { word: "för", ref: "sv-0435" }, { word: "hälsan", ref: "sv-1917" }]
+  - id: "sv-10198"
+    target: "Spädbarnet log mot mig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #891714 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/891714)" }
+    bases: [{ word: "Spädbarnet", ref: "sv-1966" }, { word: "log", ref: "sv-1495" }, { word: "mot", ref: "sv-0433" }, { word: "mig", ref: "sv-0050" }]

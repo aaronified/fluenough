@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-services-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10239"
+    target: "Det är inte ett lån."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3009045 by ajje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3009045)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "ett", base: "en" }, { word: "lån", ref: "sv-2234" }]
+  - id: "sv-10240"
+    target: "Hon lyckades avsluta arbetet själv."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3057283 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3057283)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "lyckades", ref: "sv-1527" }, { word: "avsluta", ref: "sv-2263" }, { word: "arbetet", ref: "sv-0441" }, { word: "själv", ref: "sv-0067" }]
+  - id: "sv-10241"
+    target: "Ge mig det där kuvertet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4452812 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4452812)" }
+    bases: [{ word: "Ge", ref: "sv-0173" }, { word: "mig", ref: "sv-0050" }, { word: "det", ref: "sv-0044" }, { word: "där", ref: "sv-0253" }, { word: "kuvertet", ref: "sv-2226" }]
+  - id: "sv-10242"
+    target: "Hur kan vi stå till tjänst?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4320718 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4320718)" }
+    bases: [{ word: "Hur", ref: "sv-0038" }, { word: "kan", ref: "sv-0169" }, { word: "vi", ref: "sv-0045" }, { word: "stå", ref: "sv-0190" }, { word: "till", ref: "sv-0420" }, { word: "tjänst", ref: "sv-2223" }]
+  - id: "sv-10243"
+    target: "Har du en kopia?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4328515 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4328515)" }
+    bases: [{ word: "Har", ref: "sv-0159" }, { word: "du", ref: "sv-0004" }, { word: "en", base: "en" }, { word: "kopia", ref: "sv-2270" }]
+  - id: "sv-10244"
+    target: "Min brevlåda är full."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4446105 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4446105)" }
+    bases: [{ word: "Min", ref: "sv-0057" }, { word: "brevlåda", ref: "sv-2229" }, { word: "är", ref: "sv-0158" }, { word: "full", ref: "sv-0355" }]
+  - id: "sv-10245"
+    target: "Jag känner många målare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10692791 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10692791)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "känner", ref: "sv-1517" }, { word: "många", ref: "sv-0303" }, { word: "målare", ref: "sv-2243" }]
+  - id: "sv-10246"
+    target: "Vad gör en rörmokare?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10749534 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10749534)" }
+    bases: [{ word: "Vad", ref: "sv-0031" }, { word: "gör", ref: "sv-0160" }, { word: "en", base: "en" }, { word: "rörmokare", ref: "sv-2242" }]
+  - id: "sv-10247"
+    target: "Din beställning har skickats."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11916137 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11916137)" }
+    bases: [{ word: "Din", ref: "sv-0058" }, { word: "beställning", ref: "sv-2253" }, { word: "har", ref: "sv-0159" }, { word: "skickats", ref: "sv-0240" }]
+  - id: "sv-10248"
+    target: "Du har post."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8831985 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8831985)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "har", ref: "sv-0159" }, { word: "post", ref: "sv-2224" }]

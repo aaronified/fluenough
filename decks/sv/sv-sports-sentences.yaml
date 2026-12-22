@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-sports-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10335"
+    target: "Han är en god simmare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1966913 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1966913)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "god", ref: "sv-0331" }, { word: "simmare", ref: "sv-2785" }]
+  - id: "sv-10336"
+    target: "Det här är ingen tävling."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2239079 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2239079)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "här", ref: "sv-0252" }, { word: "är", ref: "sv-0158" }, { word: "ingen", ref: "sv-0066" }, { word: "tävling", ref: "sv-2763" }]
+  - id: "sv-10337"
+    target: "Vi måste alltid följa reglerna."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4839864 by Nour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4839864)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "måste", ref: "sv-0170" }, { word: "alltid", ref: "sv-0260" }, { word: "följa", ref: "sv-1566" }, { word: "reglerna", ref: "sv-2771" }]
+  - id: "sv-10338"
+    target: "Jag ville anställa en tränare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8838513 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8838513)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "ville", ref: "sv-0168" }, { word: "anställa", ref: "sv-1817" }, { word: "en", base: "en" }, { word: "tränare", ref: "sv-2759" }]
+  - id: "sv-10339"
+    target: "Tom är en idrottare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1998308 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1998308)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "idrottare", ref: "sv-2758" }]
+  - id: "sv-10340"
+    target: "Jag kan inte tävla."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2005648 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2005648)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "kan", ref: "sv-0169" }, { word: "inte", ref: "sv-0269" }, { word: "tävla", ref: "sv-2764" }]
+  - id: "sv-10341"
+    target: "De kommer att anfalla."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2328322 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2328322)" }
+    bases: [{ word: "De", ref: "sv-0047" }, { word: "kommer", ref: "sv-0162" }, { word: "att", ref: "sv-2103" }, { word: "anfalla", ref: "sv-2768" }]
+  - id: "sv-10342"
+    target: "Jag har en segelbåt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4347957 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4347957)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "har", ref: "sv-0159" }, { word: "en", base: "en" }, { word: "segelbåt", ref: "sv-2794" }]
+  - id: "sv-10343"
+    target: "Tom älskar basket."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8969732 by mr_vile, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8969732)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "älskar", ref: "sv-0182" }, { word: "basket", ref: "sv-2803" }]
+  - id: "sv-10344"
+    target: "Kan du ro?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10689499 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10689499)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "du", ref: "sv-0004" }, { word: "ro", ref: "sv-2790" }]

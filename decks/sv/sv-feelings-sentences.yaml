@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-feelings-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10199"
+    target: "Jag vill inte bo ensam."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #822613 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/822613)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "vill", ref: "sv-0168" }, { word: "inte", ref: "sv-0269" }, { word: "bo", ref: "sv-0156" }, { word: "ensam", ref: "sv-2010" }]
+  - id: "sv-10200"
+    target: "Jag hatar dig väldigt mycket."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1960896 by Coedwig, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1960896)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "hatar", ref: "sv-2024" }, { word: "dig", ref: "sv-0051" }, { word: "väldigt", ref: "sv-0272" }, { word: "mycket", ref: "sv-0270" }]
+  - id: "sv-10201"
+    target: "Jag tror fortfarande på kärleken."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1962455 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1962455)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "tror", ref: "sv-0178" }, { word: "fortfarande", ref: "sv-0267" }, { word: "på", ref: "sv-0418" }, { word: "kärleken", ref: "sv-1987" }]
+  - id: "sv-10202"
+    target: "Jag önskar dig lycka till."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2009985 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2009985)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "önskar", ref: "sv-1519" }, { word: "dig", ref: "sv-0051" }, { word: "lycka", ref: "sv-1981" }, { word: "till", ref: "sv-0420" }]
+  - id: "sv-10203"
+    target: "Lägger du skulden på Tom?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2015715 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2015715)" }
+    bases: [{ word: "Lägger", ref: "sv-0234" }, { word: "du", ref: "sv-0004" }, { word: "skulden", ref: "sv-1992" }, { word: "på", ref: "sv-0418" }, { word: "Tom", ref: "sv-0356" }]
+  - id: "sv-10204"
+    target: "Jag saknar Tom så mycket."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2043765 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2043765)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "saknar", ref: "sv-2022" }, { word: "Tom", ref: "sv-0356" }, { word: "så", ref: "sv-0274" }, { word: "mycket", ref: "sv-0270" }]
+  - id: "sv-10205"
+    target: "Njöt du av det där?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2049545 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2049545)" }
+    bases: [{ word: "Njöt", ref: "sv-2037" }, { word: "du", ref: "sv-0004" }, { word: "av", ref: "sv-0422" }, { word: "det", ref: "sv-0044" }, { word: "där", ref: "sv-0253" }]
+  - id: "sv-10206"
+    target: "Du kan inte köpa respekt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2122635 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2122635)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "kan", ref: "sv-0169" }, { word: "inte", ref: "sv-0269" }, { word: "köpa", ref: "sv-0191" }, { word: "respekt", ref: "sv-2029" }]
+  - id: "sv-10207"
+    target: "Du vet den där känslan?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2266754 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2266754)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "vet", ref: "sv-0176" }, { word: "den", ref: "sv-0043" }, { word: "där", ref: "sv-0253" }, { word: "känslan", ref: "sv-1979" }]
+  - id: "sv-10208"
+    target: "Du är min enda glädje."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2301985 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2301985)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "är", ref: "sv-0158" }, { word: "min", ref: "sv-0057" }, { word: "enda", ref: "sv-0305" }, { word: "glädje", ref: "sv-1980" }]

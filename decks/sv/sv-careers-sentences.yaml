@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-careers-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10269"
+    target: "Du är en soldat nu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3833752 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3833752)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "soldat", ref: "sv-2387" }, { word: "nu", ref: "sv-0256" }]
+  - id: "sv-10270"
+    target: "Du är en bra sångare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3840621 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3840621)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "bra", ref: "sv-0008" }, { word: "sångare", ref: "sv-2395" }]
+  - id: "sv-10271"
+    target: "Vi är de nya ägarna."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10753481 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10753481)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "är", ref: "sv-0158" }, { word: "de", ref: "sv-0047" }, { word: "nya", ref: "sv-0328" }, { word: "ägarna", ref: "sv-2430" }]
+  - id: "sv-10272"
+    target: "Tom är ingen bra trädgårdsmästare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11061865 by SilasNordgren, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11061865)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "är", ref: "sv-0158" }, { word: "ingen", ref: "sv-0066" }, { word: "bra", ref: "sv-0008" }, { word: "trädgårdsmästare", ref: "sv-2423" }]
+  - id: "sv-10273"
+    target: "Är du skådespelare eller inte?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11907290 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11907290)" }
+    bases: [{ word: "Är", ref: "sv-0158" }, { word: "du", ref: "sv-0004" }, { word: "skådespelare", ref: "sv-2397" }, { word: "eller", ref: "sv-0006" }, { word: "inte", ref: "sv-0269" }]
+  - id: "sv-10274"
+    target: "Min karriär står på spel."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11938545 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11938545)" }
+    bases: [{ word: "Min", ref: "sv-0057" }, { word: "karriär", ref: "sv-2375" }, { word: "står", ref: "sv-0190" }, { word: "på", ref: "sv-0418" }, { word: "spel", ref: "sv-0675" }]
+  - id: "sv-10275"
+    target: "Din utbildning är viktig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6389411 by SilasNordgren, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6389411)" }
+    bases: [{ word: "Din", ref: "sv-0058" }, { word: "utbildning", ref: "sv-2377" }, { word: "är", ref: "sv-0158" }, { word: "viktig", ref: "sv-0376" }]
+  - id: "sv-10276"
+    target: "Jag känner en präst."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10664855 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10664855)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "känner", ref: "sv-1517" }, { word: "en", base: "en" }, { word: "präst", ref: "sv-2389" }]
+  - id: "sv-10277"
+    target: "Han är poet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #409885 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/409885)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "är", ref: "sv-0158" }, { word: "poet", ref: "sv-2392" }]
+  - id: "sv-10278"
+    target: "Han är författare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1992725 by Ribon, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1992725)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "är", ref: "sv-0158" }, { word: "författare", ref: "sv-2391" }]

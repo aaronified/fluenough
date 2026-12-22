@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-verbs-4-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10385"
+    target: "Vet du vad det betyder?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1602605 by viorayli, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1602605)" }
+    bases: [{ word: "Vet", ref: "sv-0176" }, { word: "du", ref: "sv-0004" }, { word: "vad", ref: "sv-0031" }, { word: "det", ref: "sv-0044" }, { word: "betyder", ref: "sv-3012" }]
+  - id: "sv-10386"
+    target: "Vilken ordbok syftade du på?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1960163 by Coedwig, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1960163)" }
+    bases: [{ word: "Vilken", ref: "sv-0033" }, { word: "ordbok", ref: "sv-1352" }, { word: "syftade", ref: "sv-3010" }, { word: "du", ref: "sv-0004" }, { word: "på", ref: "sv-0418" }]
+  - id: "sv-10387"
+    target: "Han fick ett undvikande svar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1964126 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1964126)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "fick", ref: "sv-0171" }, { word: "ett", base: "en" }, { word: "undvikande", ref: "sv-2991" }, { word: "svar", ref: "sv-1340" }]
+  - id: "sv-10388"
+    target: "De erbjöd gästerna lite kaffe."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1967442 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1967442)" }
+    bases: [{ word: "De", ref: "sv-0047" }, { word: "erbjöd", ref: "sv-2988" }, { word: "gästerna", ref: "sv-0078" }, { word: "lite", ref: "sv-0271" }, { word: "kaffe", ref: "sv-0521" }]
+  - id: "sv-10389"
+    target: "Tom är omöjlig att hindra."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2048638 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2048638)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "är", ref: "sv-0158" }, { word: "omöjlig", ref: "sv-1754" }, { word: "att", ref: "sv-2103" }, { word: "hindra", ref: "sv-2992" }]
+  - id: "sv-10390"
+    target: "Det påminde mig om dig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2111039 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2111039)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "påminde", ref: "sv-3043" }, { word: "mig", ref: "sv-0050" }, { word: "om", ref: "sv-0425" }, { word: "dig", ref: "sv-0051" }]
+  - id: "sv-10391"
+    target: "Tom försvann utan ett spår."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2255728 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2255728)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "försvann", ref: "sv-3019" }, { word: "utan", ref: "sv-0424" }, { word: "ett", base: "en" }, { word: "spår", ref: "sv-1642" }]
+  - id: "sv-10392"
+    target: "Jag behöver förbättra min franska."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3008969 by Davellan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3008969)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "behöver", ref: "sv-0181" }, { word: "förbättra", ref: "sv-2984" }, { word: "min", ref: "sv-0057" }, { word: "franska", ref: "sv-1329" }]
+  - id: "sv-10393"
+    target: "Jag försöker att nå Tom."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3881403 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3881403)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "försöker", ref: "sv-0250" }, { word: "att", ref: "sv-2103" }, { word: "nå", ref: "sv-2995" }, { word: "Tom", ref: "sv-0356" }]
+  - id: "sv-10394"
+    target: "Tom vet vad som pågår."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4451028 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4451028)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "vet", ref: "sv-0176" }, { word: "vad", ref: "sv-0031" }, { word: "som", ref: "sv-2104" }, { word: "pågår", ref: "sv-3023" }]

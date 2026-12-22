@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-housing-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10355"
+    target: "Det är en våning upp."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3713880 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3713880)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "våning", ref: "sv-2858" }, { word: "upp", ref: "sv-0291" }]
+  - id: "sv-10356"
+    target: "En hund sitter på mattan."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4903263 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4903263)" }
+    bases: [{ word: "En", base: "en" }, { word: "hund", ref: "sv-0737" }, { word: "sitter", ref: "sv-0189" }, { word: "på", ref: "sv-0418" }, { word: "mattan", ref: "sv-2873" }]
+  - id: "sv-10357"
+    target: "Varje byggnad har ett namn."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5943972 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5943972)" }
+    bases: [{ word: "Varje", ref: "sv-0300" }, { word: "byggnad", ref: "sv-2857" }, { word: "har", ref: "sv-0159" }, { word: "ett", base: "en" }, { word: "namn", ref: "sv-0144" }]
+  - id: "sv-10358"
+    target: "Den skorstenen är mycket hög."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9715636 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9715636)" }
+    bases: [{ word: "Den", ref: "sv-0043" }, { word: "skorstenen", ref: "sv-2881" }, { word: "är", ref: "sv-0158" }, { word: "mycket", ref: "sv-0270" }, { word: "hög", ref: "sv-0388" }]
+  - id: "sv-10359"
+    target: "Du kan alltid ta hissen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9812524 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9812524)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "kan", ref: "sv-0169" }, { word: "alltid", ref: "sv-0260" }, { word: "ta", ref: "sv-0172" }, { word: "hissen", ref: "sv-2860" }]
+  - id: "sv-10360"
+    target: "Skrivbordet är av trä."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #891105 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/891105)" }
+    bases: [{ word: "Skrivbordet", ref: "sv-1828" }, { word: "är", ref: "sv-0158" }, { word: "av", ref: "sv-0422" }, { word: "trä", ref: "sv-2897" }]
+  - id: "sv-10361"
+    target: "Har rummet ett badkar?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1988940 by Ribon, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1988940)" }
+    bases: [{ word: "Har", ref: "sv-0159" }, { word: "rummet", ref: "sv-0695" }, { word: "ett", base: "en" }, { word: "badkar", ref: "sv-2885" }]
+  - id: "sv-10362"
+    target: "Hur hög är hyran?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4363792 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4363792)" }
+    bases: [{ word: "Hur", ref: "sv-0038" }, { word: "hög", ref: "sv-0388" }, { word: "är", ref: "sv-0158" }, { word: "hyran", ref: "sv-2887" }]
+  - id: "sv-10363"
+    target: "Tom lämnade kranen på."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5118892 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5118892)" }
+    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "lämnade", ref: "sv-0222" }, { word: "kranen", ref: "sv-2882" }, { word: "på", ref: "sv-0418" }]
+  - id: "sv-10364"
+    target: "Den gamla byggnaden renoverades."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10946336 by Sprakify, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10946336)" }
+    bases: [{ word: "Den", ref: "sv-0043" }, { word: "gamla", ref: "sv-0329" }, { word: "byggnaden", ref: "sv-2857" }, { word: "renoverades", ref: "sv-2892" }]
