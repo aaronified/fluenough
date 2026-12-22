@@ -55,3 +55,40 @@ Owner asked for a thin Wiktionary-only A1 of Goan Konkani. Nothing built; the ga
 - Kannada-script Konkani is a script of `kok`, not `gom`: 1,004 pack entries carry a Kannada spelling, kept only as typed notes in the `kok` decks. A Kannada-script `kok` deck set would be a separate owner decision (needs a reading engine; none exists).
 - No source gives Goan Roman sentences, so no sentence decks either.
 
+
+## 5. Completion pass (2026-12-22)
+
+Target: the Wiktionary and Tatoeba maximum (smaller than B1's 2,707 planned words), plus culture. Sources: kaikki.org Konkani dump, the Konkani Wikipedia, and the official Wikimedia dumps (the APIs returned 429; dumps approved by the owner, 2026-12-22). Nothing composed. One Sonnet review per PR; findings fixed before merge.
+
+### B1Progress (from decks-live's index)
+
+| Measure | Before | After |
+|---|---|---|
+| B1 planned words written | 607 of 2,707 | 1,092 of 2,707 |
+| Grammar topics taught | 5 of 16 | 6 of 16 |
+| Culture cards | 0 of 72 | 79 (bar full) |
+| Stage | Beta | Beta |
+
+### Merged to decks-live
+
+| PR | What |
+|---|---|
+| #2322 | About 490 Wiktionary words in 41 planned units |
+| #2323 | 4 culture decks (79 cards) |
+| #2324 | 19 proverbs from the Konkani Wikipedia |
+| #2327 | 13 situation sheets; oblique-case grammar unit |
+
+### Gaps
+
+| Gap | Reason |
+|---|---|
+| Planned words (1,615 short) | Every usable Wiktionary headword is carded; vulgar, slur and inflected-form entries left out |
+| 10 grammar topics | Wiktionary has no verb conjugation tables; no other source found with the forms |
+| Travel unit | No Wiktionary word left for it |
+| Post office situation | No post words |
+| Tatoeba | No `kok` export; `gom` has 10 sentences, not used |
+| Facts | They are written prose, so they would be composed |
+| Creators, recommendations | Already present; none added |
+| Speaker review | `docs/review-queue/kok.md` |
+
+Branches to delete: `decks/kok-c-words`, `decks/kok-c-culture`, `decks/kok-c-proverbs`, `decks/kok-c-grammar` (if merged branches were not deleted automatically).
