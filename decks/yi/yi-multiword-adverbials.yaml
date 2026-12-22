@@ -1,0 +1,720 @@
+schema: 1
+id: "yi-multiword-adverbials"
+part: "core"
+kind: "vocab"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Yiddish entries (CC BY-SA), kaikki.org dump of 2026-10-30"
+genre: "multiword"
+pattern_family: "phrasal"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "yi-9209"
+    target: "מיט אַ מאָל"
+    reading: "mit a mol"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "מיט", ref: "yi-0342" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "מאָל", base: "מאָל", reading: "mol" }]
+  - id: "yi-9210"
+    target: "אַ צײַט"
+    reading: "a tsayt"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "צײַט", ref: "yi-0312" }]
+  - id: "yi-9211"
+    target: "אויף שפּיץ צונג"
+    reading: "oyf shpits tsung"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אויף", ref: "yi-0331" }, { word: "שפּיץ", ref: "yi-1893" }, { word: "צונג", ref: "yi-0556" }]
+  - id: "yi-9212"
+    target: "דורך און דורך"
+    reading: "durkh un durkh"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "דורך", ref: "yi-0343" }, { word: "און", ref: "yi-0005" }]
+  - id: "yi-9213"
+    target: "אַ פּנים"
+    reading: "a ponem"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "פּנים", ref: "yi-0568" }]
+  - id: "yi-9214"
+    target: "אויג אויף אויג"
+    reading: "oyg oyf oyg"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אויג", ref: "yi-0551" }, { word: "אויף", ref: "yi-0331" }]
+  - id: "yi-9215"
+    target: "אחרון אחרון חבֿיבֿ"
+    reading: "akhren akhren khovev"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "yi-9216"
+    target: "אַ כּלל"
+    reading: "a klal"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "כּלל", ref: "yi-2291" }]
+  - id: "yi-9217"
+    target: "אַ סך מאָל"
+    reading: "a sakh mol"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "מאָל", base: "מאָל", reading: "mol" }]
+  - id: "yi-9218"
+    target: "ווי אַ פֿיש אין וואַסער"
+    reading: "vi a fish in vaser"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "פֿיש", ref: "yi-0464" }, { word: "אין", ref: "yi-0330" }, { word: "וואַסער", ref: "yi-0010" }]
+  - id: "yi-9219"
+    target: "צווישן האַמער און קאָוואַדלע"
+    reading: "tsvishn hamer un kovadle"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "צווישן", ref: "yi-0335" }, { word: "האַמער", ref: "yi-1441" }, { word: "און", ref: "yi-0005" }, { word: "קאָוואַדלע", ref: "yi-2253" }]
+  - id: "yi-9220"
+    target: "אויף צו להכעיס"
+    reading: "oyf tsu lehakhes"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אויף", ref: "yi-0331" }, { word: "להכעיס", base: "להכעיס", reading: "lehakhes" }]
+  - id: "yi-9221"
+    target: "צו גאַסט"
+    reading: "tsu gast"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "גאַסט", ref: "yi-0081" }]
+  - id: "yi-9222"
+    target: "יעדער מאָנטיק און דאָנערשטיק"
+    reading: "yeder montik un donershtik"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "יעדער", ref: "yi-0054" }, { word: "מאָנטיק", base: "מאָנטיק", reading: "montik" }, { word: "און", ref: "yi-0005" }, { word: "דאָנערשטיק", base: "דאָנערשטיק", reading: "donershtik" }]
+  - id: "yi-9223"
+    target: "אַן ערך"
+    reading: "an erekh"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַן", base: "אַן", reading: "an" }]
+  - id: "yi-9224"
+    target: "דער עיקר"
+    reading: "der iker"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "דער", base: "דער", reading: "der" }, { word: "עיקר", base: "עיקר", reading: "iker" }]
+  - id: "yi-9225"
+    target: "בײַ צײַטנס"
+    reading: "bay tsaytns"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "בײַ", ref: "yi-0336" }]
+  - id: "yi-9226"
+    target: "אַ מאָל"
+    reading: "a mol"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "מאָל", base: "מאָל", reading: "mol" }]
+  - id: "yi-9228"
+    target: "אין כּעס"
+    reading: "in kas"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אין", ref: "yi-0330" }, { word: "כּעס", ref: "yi-1979" }]
+  - id: "yi-9229"
+    target: "אַ ביסל"
+    reading: "a bisl"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "ביסל", ref: "yi-0224" }]
+  - id: "yi-9230"
+    target: "איבער דער טבֿע"
+    reading: "iber der teyve"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "איבער", ref: "yi-0333" }, { word: "דער", base: "דער", reading: "der" }, { word: "טבֿע", ref: "yi-2413" }]
+  - id: "yi-9231"
+    target: "אין איינעם"
+    reading: "in eynem"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אין", ref: "yi-0330" }, { word: "איינעם", ref: "yi-0109" }]
+  - id: "yi-9232"
+    target: "מער ווייניקער"
+    reading: "mer veyniker"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "מער", ref: "yi-0223" }, { word: "ווייניקער", ref: "yi-0222" }]
+  - id: "yi-9233"
+    target: "סײַ ווי סײַ"
+    reading: "say vi say"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ווי", ref: "yi-0037" }]
+  - id: "yi-9234"
+    target: "אַ קיצור"
+    reading: "a kitser"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "קיצור", base: "קיצור", reading: "kitser" }]
+  - id: "yi-9235"
+    target: "אין דער אמתן"
+    reading: "in der emesn"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אין", ref: "yi-0330" }, { word: "דער", base: "דער", reading: "der" }, { word: "אמתן", ref: "yi-2046" }]
+  - id: "yi-9236"
+    target: "אויף להבא"
+    reading: "oyf lehabe"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אויף", ref: "yi-0331" }]
+  - id: "yi-9237"
+    target: "נאָך דעם וואָס"
+    reading: "nokh dem vos"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "דעם", base: "דער", reading: "der" }, { word: "וואָס", ref: "yi-0032" }]
+  - id: "yi-9238"
+    target: "צוליב דעם וואָס"
+    reading: "tsulib dem vos"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "צוליב", base: "צוליב", reading: "tsulib" }, { word: "דעם", base: "דער", reading: "der" }, { word: "וואָס", ref: "yi-0032" }]
+  - id: "yi-9239"
+    target: "נאָך דעם ווי"
+    reading: "nokh dem vi"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "דעם", base: "דער", reading: "der" }, { word: "ווי", ref: "yi-0037" }]
+  - id: "yi-9240"
+    target: "טראָץ דעם וואָס"
+    reading: "trots dem vos"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "דעם", base: "דער", reading: "der" }, { word: "וואָס", ref: "yi-0032" }]
+  - id: "yi-9241"
+    target: "ווי באַלד"
+    reading: "vi bald"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ווי", ref: "yi-0037" }, { word: "באַלד", ref: "yi-0194" }]
+  - id: "yi-9242"
+    target: "פֿון דער ווײַטנס"
+    reading: "fun der vaytns"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "פֿון", ref: "yi-0341" }, { word: "דער", base: "דער", reading: "der" }]
+  - id: "yi-9243"
+    target: "אַ זייגער"
+    reading: "a zeyger"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "זייגער", ref: "yi-0323" }]
+  - id: "yi-9244"
+    target: "מער נישט"
+    reading: "mer nisht"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "מער", ref: "yi-0223" }, { word: "נישט", base: "נישט", reading: "nisht" }]
+  - id: "yi-9245"
+    target: "צום גליק"
+    reading: "tsum glik"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "גליק", ref: "yi-2031" }]
+  - id: "yi-9246"
+    target: "צום שפּעטסטן"
+    reading: "tsum shpetstn"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "yi-9247"
+    target: "אין גאַנצן"
+    reading: "in gantsn"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אין", ref: "yi-0330" }, { word: "גאַנצן", ref: "yi-0235" }]
+  - id: "yi-9248"
+    target: "נאָך אַלץ"
+    reading: "nokh alts"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "נאָך", ref: "yi-0183" }, { word: "אַלץ", ref: "yi-0055" }]
+  - id: "yi-9249"
+    target: "צום בײַשפּיל"
+    reading: "tsum bayshpil"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "בײַשפּיל", ref: "yi-3092" }]
+  - id: "yi-9250"
+    target: "אויף אייביק"
+    reading: "oyf eybik"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אויף", ref: "yi-0331" }, { word: "אייביק", ref: "yi-1808" }]
+  - id: "yi-9251"
+    target: "יעדן טאָג"
+    reading: "yedn tog"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "טאָג", ref: "yi-0316" }]
+  - id: "yi-9252"
+    target: "ווי אַזוי"
+    reading: "vi azoy"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ווי", ref: "yi-0037" }, { word: "אַזוי", ref: "yi-0187" }]
+  - id: "yi-9253"
+    target: "אין מיטן"
+    reading: "in mitn"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אין", ref: "yi-0330" }, { word: "מיטן", ref: "yi-0351" }]
+  - id: "yi-9254"
+    target: "נעכטן בײַנאַכט"
+    reading: "nekhtn baynakht"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "נעכטן", ref: "yi-0180" }, { word: "בײַנאַכט", base: "בײַנאַכט", reading: "baynakht" }]
+  - id: "yi-9255"
+    target: "ווי איך בין אַ ייִד"
+    reading: "vi ikh bin a yid"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ווי", ref: "yi-0037" }, { word: "איך", ref: "yi-0003" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "ייִד", base: "ייִד", reading: "yid" }]
+  - id: "yi-9256"
+    target: "אַקעגן איבער"
+    reading: "akegn iber"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַקעגן", base: "אַקעגן", reading: "akegn" }, { word: "איבער", ref: "yi-0333" }]
+  - id: "yi-9257"
+    target: "צום באַדויערן"
+    reading: "tsum badoyern"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "באַדויערן", ref: "yi-2007" }]
+  - id: "yi-9258"
+    target: "צו צוויי"
+    reading: "tsu tsvey"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "צוויי", ref: "yi-0110" }]
+  - id: "yi-9259"
+    target: "אין צווייען"
+    reading: "in tsveyen"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אין", ref: "yi-0330" }]
+  - id: "yi-9260"
+    target: "דאָס הייסט"
+    reading: "dos heyst"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "דאָס", ref: "yi-0068" }, { word: "הייסט", ref: "yi-0414" }]
+  - id: "yi-9261"
+    target: "תּוך כּדי דיבור"
+    reading: "tokh kedey diber"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "תּוך", base: "תּוך", reading: "tokh" }, { word: "כּדי", base: "כּדי", reading: "kedey" }]
+  - id: "yi-9262"
+    target: "פֿון א׳ ביז תּ׳"
+    reading: "fun alef biz tof"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "פֿון", ref: "yi-0341" }, { word: "ביז", ref: "yi-0345" }]
+  - id: "yi-9263"
+    target: "פֿון דער העלער הויט"
+    reading: "fun der heler hoyt"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "פֿון", ref: "yi-0341" }, { word: "דער", base: "דער", reading: "der" }, { word: "העלער", ref: "yi-1752" }, { word: "הויט", ref: "yi-0570" }]
+  - id: "yi-9264"
+    target: "טייל מאָל"
+    reading: "teyl mol"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "טייל", ref: "yi-0227" }, { word: "מאָל", base: "מאָל", reading: "mol" }]
+  - id: "yi-9265"
+    target: "אויף אַ מאָל"
+    reading: "oyf a mol"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אויף", ref: "yi-0331" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "מאָל", base: "מאָל", reading: "mol" }]
+  - id: "yi-9266"
+    target: "אין סך־הכּל"
+    reading: "in sakhakl"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אין", ref: "yi-0330" }]
+  - id: "yi-9267"
+    target: "אונטער פֿיר אויגן"
+    reading: "unter fir oygn"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אונטער", ref: "yi-0332" }, { word: "פֿיר", ref: "yi-0112" }]
+  - id: "yi-9268"
+    target: "צום וויפֿלטן מאָל"
+    reading: "tsum vifltn mol"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "וויפֿלטן", base: "וויפֿלט", reading: "viflt" }, { word: "מאָל", base: "מאָל", reading: "mol" }]
+  - id: "yi-9269"
+    target: "אַזוי ווי"
+    reading: "azoy vi"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַזוי", ref: "yi-0187" }, { word: "ווי", ref: "yi-0037" }]
+  - id: "yi-9270"
+    target: "בפֿני כּל עם ועדה"
+    reading: "bifney kol am veeyde"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "עם", ref: "yi-2272" }]
+  - id: "yi-9271"
+    target: "פֿאַר דער צײַט"
+    reading: "far der tsayt"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "פֿאַר", base: "פֿאַר", reading: "far" }, { word: "דער", base: "דער", reading: "der" }, { word: "צײַט", ref: "yi-0312" }]
+  - id: "yi-9272"
+    target: "משבת לשבת"
+    reading: "mishabes leshabes"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+  - id: "yi-9273"
+    target: "ווי ווויל"
+    reading: "vi voyl"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ווי", ref: "yi-0037" }, { word: "ווויל", ref: "yi-1768" }]
+  - id: "yi-9274"
+    target: "אַחוץ דעם"
+    reading: "akhuts dem"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אַחוץ", base: "אַחוץ", reading: "akhuts" }, { word: "דעם", base: "דער", reading: "der" }]
+  - id: "yi-9275"
+    target: "אויף די שפּיץ פֿינגער"
+    reading: "oyf di shpits finger"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אויף", ref: "yi-0331" }, { word: "די", base: "די", reading: "di" }, { word: "שפּיץ", ref: "yi-1893" }, { word: "פֿינגער", ref: "yi-0559" }]
+  - id: "yi-9276"
+    target: "צו לעצט"
+    reading: "tsu letst"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "לעצט", base: "לעצט", reading: "letst" }]
+  - id: "yi-9277"
+    target: "אויף ס׳נײַ"
+    reading: "oyf s'nay"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אויף", ref: "yi-0331" }]
+  - id: "yi-9278"
+    target: "איינמאָל פֿאַר אַלעמאָל"
+    reading: "eynmol far alemol"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "איינמאָל", base: "איינמאָל", reading: "eynmol" }, { word: "פֿאַר", base: "פֿאַר", reading: "far" }, { word: "אַלעמאָל", ref: "yi-0214" }]
+  - id: "yi-9279"
+    target: "איבער אַ יאָר"
+    reading: "iber a yor"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "איבער", ref: "yi-0333" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "יאָר", ref: "yi-0131" }]
+  - id: "yi-9280"
+    target: "אָן אַ ספֿק"
+    reading: "on a sofek"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אָן", base: "אָן", reading: "on" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "ספֿק", ref: "yi-2011" }]
+  - id: "yi-9281"
+    target: "על־פּי טעות"
+    reading: "al-pi toes"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "טעות", base: "טעות", reading: "toes" }]
+  - id: "yi-9282"
+    target: "גלײַך ווי"
+    reading: "glaykh vi"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "גלײַך", ref: "yi-0254" }, { word: "ווי", ref: "yi-0037" }]
+  - id: "yi-9283"
+    target: "אָט אַזוי"
+    reading: "ot azoy"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אָט", ref: "yi-3096" }, { word: "אַזוי", ref: "yi-0187" }]
+  - id: "yi-9284"
+    target: "ווי אויך"
+    reading: "vi oykh"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ווי", ref: "yi-0037" }, { word: "אויך", ref: "yi-0185" }]
+  - id: "yi-9285"
+    target: "פֿון וואַנען"
+    reading: "fun vanen"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "פֿון", ref: "yi-0341" }]
+  - id: "yi-9286"
+    target: "בשום אופֿן"
+    reading: "beshum oyfn"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "אופֿן", base: "אופֿן", reading: "oyfn" }]
+  - id: "yi-9287"
+    target: "צווישן פֿיר אויגן"
+    reading: "tsvishn fir oygn"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "צווישן", ref: "yi-0335" }, { word: "פֿיר", ref: "yi-0112" }]
+  - id: "yi-9288"
+    target: "צו וואָס"
+    reading: "tsu vos"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "וואָס", ref: "yi-0032" }]
