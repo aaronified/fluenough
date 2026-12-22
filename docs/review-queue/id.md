@@ -56,7 +56,7 @@ Facets a deck builder doubts, for an Indonesian reviewer. See [README](README.md
 | id-1748 | adverbs | example | sekitar: Dia tinggal di sekitar sana. | ID-wave1 | 2026-12-01 |
 | id-1767 | adverbs | note | tetapi and agar: the notes that tapi and supaya are the spoken forms | ID-wave1 | 2026-12-01 |
 | id-1811 | quantities | example | jarak: Jarak rumah ini dua puluh meter. | ID-wave1 | 2026-12-01 |
-| id-1822 | quantities | meaning | panjang, kebanyakan, sejumlah, mayoritas (kebanyakan to 1822): register claims and examples | ID-wave1 | 2026-12-01 |
+| id-1822 | quantities | meaning | panjang, kebanyakan, sejumlah, mayoritas (kebanyakan to panjang): register claims and examples | ID-wave1 | 2026-12-01 |
 | id-1906 | describing | meaning | enak: delicious, pleasant; check whether the e is ɛ | ID-wave1 | 2026-12-01 |
 | id-1873 | describing | example | buruk: Rumah itu buruk. and the tidak enak note | ID-wave1 | 2026-12-01 |
 | id-1949 | time | meaning | sudah, akan, sedang, pernah, tadi (id-1949 to 1954): the aspect glosses are the builder's rendering of Wiktionary's grammatical terms | ID-wave1 | 2026-12-01 |

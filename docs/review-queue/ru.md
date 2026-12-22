@@ -49,7 +49,7 @@ Facets a deck builder doubts, for a Russian reviewer. See [README](README.md). R
 | ru-1586 | about-me | meaning | национальность glossed nationality; the candidate gloss was ethnic group | RU-wave1 | 2026-11-28 |
 | ru-1650 | everyday-verbs | note | The aspect partner съесть has no stress mark in the source; stress of the partners съесть, сесть, лечь and брать is unverified | RU-wave1 | 2026-11-28 |
 | ru-2501 | directions | meaning | выход glossed exit; the candidate gloss listed several senses | RU-wave1 | 2026-11-28 |
-| ru-2563 | transport | note | метро: gender n from the template; the note does not say the word is indeclinable (also такси такси, кино кино, кафе кафе, пальто пальто) | RU-wave1 | 2026-11-28 |
+| ru-2563 | transport | note | метро: gender n from the template; the note does not say the word is indeclinable (also такси, кино, кафе, пальто) | RU-wave1 | 2026-11-28 |
 | ru-2291 | food | meaning | апельсин glossed orange; the candidate gloss was orange tree | RU-wave1 | 2026-11-28 |
 | ru-2331 | food | meaning | гриб glossed mushroom; the candidate gloss was fungus | RU-wave1 | 2026-11-28 |
 | ru-2156 | work | meaning | врач glossed doctor; the candidate gloss was therapist | RU-wave1 | 2026-11-28 |

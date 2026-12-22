@@ -117,7 +117,7 @@ Facets a deck builder doubts, for a Nepali reviewer. See [README](README.md). Ro
 | ne-1611 | adverbs | meaning | पुनः is glossed from the extract: confirm the gloss and the register (formal or written) | NE-wave1 | 2026-12-03 |
 | ne-1701 | quantities | meaning | अलि, साढे and पौने are glossed as a little, plus a half and minus a quarter: confirm the glosses and how they are used with numbers | NE-wave1 | 2026-12-03 |
 | ne-2432 | food | meaning | मम (momo dumpling), ढिँडो, छुर्पी, काफल, बदाम्, खीर, रक्सी, सर्सिउँ: confirm the glosses, the spellings and that each is plainly Nepali food | NE-wave1 | 2026-12-03 |
-| ne-2400 | food | note | The notes on भात (rice, also the meal) and मासु (मासु, meat): confirm the senses and the wording | NE-wave1 | 2026-12-03 |
+| ne-2400 | food | note | The notes on भात (rice, also the meal) and मासु (meat): confirm the senses and the wording | NE-wave1 | 2026-12-03 |
 | ne-2504 | groceries | meaning | सलाई (ne-2504), सुत्लि, रसी, बस्तु, किराना, सामान: confirm the glosses and the everyday sense of each | NE-wave1 | 2026-12-03 |
 | ne-2602 | market | meaning | पैसा (ne-2602), भाडा, बैंक, रसिद, रुपियाँ: confirm the glosses, the spellings and the plural-like form रुपियाँ | NE-wave1 | 2026-12-03 |
 | ne-2707 | directions | meaning | उत्तर (ne-2707), दाहिने, सोजो, बिसौनी: confirm the glosses and that each is current everyday Nepali | NE-wave1 | 2026-12-03 |
