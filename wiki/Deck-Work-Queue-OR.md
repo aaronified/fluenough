@@ -58,3 +58,34 @@ Left for the owner:
 - Branches `tools/or-transcribe`, `phonetics/or-registry`, `decks/or-a1-wave1` to `-wave5` and `decks/or-phonetics-wave1` are left to delete after their PRs merge.
 
 Lessons: a researched candidate list per unit (JSON), built before the first wave, fed every builder; a Haiku builder correctly stopped when examples were missing, so a Sonnet builder composed them from frames and queued them all; the validator wants an ISO reading beside every Odia word in a note, `pos` limited to its list, no `bases` entry whose base is not inside the target, and no topic without a deck; builder doubt belongs in the review queue, never in learner notes; a script scan of every deck through the engine (`tools/transcribe_decks.py --check`) caught reading drift; stacked branches must be re-merged after each fix push.
+
+## 5. Completion pass, 2026-12-22
+
+Owner order (relayed by the orchestrator): Complete = the Wiktionary and Tatoeba maximum, or B1 plus culture, whichever is smaller, with situations, proverbs, creators and recommendations where sourced. This replaces the A1 stop of section 4. Each PR had one Sonnet review and green CI.
+
+| B1Progress (decks-live index) | Before | After |
+|---|---|---|
+| Planned words written | 732 of 2,821 (25.9%) | 1,366 of 2,852 (47.9%) |
+| Units written | 46 of 119 | 86 of 119 |
+| Grammar topics | 17 of 48 | 19 of 48 |
+| Culture cards | 0 of 72 | 72 of 72 |
+| Stage | Beta | Beta |
+
+Planned words rose because calendar, geography, conjunct verbs and imperatives got more cards than planned; none was lowered.
+
+| PR | What |
+|---|---|
+| #2316 | 649 cards: A2 and B1 word units, conjunct verbs, imperatives, help phrases (ids or-6000..) |
+| #2317 | 72 culture cards, 31 proverbs, 14 situation sheets, 8 topics, facts, 9 more creators (ids or-12000..) |
+
+Gaps and reasons:
+
+| Gap | Reason |
+|---|---|
+| Theme units daily-life, travel, services, cinema, weddings, sports, literature; many others short of plan | Too little sourced vocabulary (Odia and English Wiktionary, translation tables, Tatoeba) |
+| 29 grammar topics | The kaikki Odia dump has no inflection tables or ordinals; Tatoeba has about 370 English-linked Odia sentences |
+| Sentence decks, examples and notes for word themes | Not in the sources; nothing is composed |
+| Creator images | No licences checked |
+| Native review | None yet: `docs/review-queue/or.md` |
+
+Sources were the kaikki dumps, Tatoeba and the official Wikimedia dumps of 2026-12-01. The Odia Wiktionary dump was used to check words, proverbs and the review, not as a general word source.
