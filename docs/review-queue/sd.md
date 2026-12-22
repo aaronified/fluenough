@@ -318,7 +318,6 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | course | [reading] readings added from Wiktionary romanisation or vowelled spelling, not from Devanagari: check the short vowels | SD-words | 2026-12-22 |
 | unit-level | course | [word] glosses from English translation tables and Sindhi Wiktionary are single-source: check each word is current Sindhi | SD-words | 2026-12-22 |
 | unit-level | grammar-oblique-case | [word] forms copied from one Wikipedia table, without short-vowel marks; no sentence deck: confirm the plurals | SD-words | 2026-12-22 |
-| unit-level | grammar-relative-clauses | [word] only the relative and answering pronoun forms are sourced, no sentences: confirm the oblique forms | SD-words | 2026-12-22 |
 
 ## Full text of shortened or merged concerns
 

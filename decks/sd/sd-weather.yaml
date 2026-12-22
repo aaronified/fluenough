@@ -7,16 +7,6 @@ license: "CC-BY-SA-4.0"
 theme: "weather"
 tags: ["unreviewed"]
 cards:
-  - id: "sd-2762"
-    target: "ھوا"
-    reading: "havā"
-    ipa: "həʋɑː"
-    phonetic: "[həʋɑː]"
-    phonetic_source: "rules"
-    pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
   - id: "sd-2763"
     target: "هوا"
     reading: "havā"
@@ -53,19 +43,6 @@ cards:
       - { word: "آب", ref: "sd-3000" }
       - { word: "و", ref: "sd-0190" }
       - { word: "هوا", base: "هوا", reading: "havā" }
-  - id: "sd-2766"
-    target: "آب هوا"
-    reading: "āb vā"
-    ipa: "ɑːb ʋɑː"
-    phonetic: "[ɑːb ʋɑː]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "f"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases:
-      - { word: "آب", ref: "sd-3000" }
-      - { word: "هوا", base: "هوا", reading: "vā" }
   - id: "sd-2767"
     target: "ڪڪر"
     reading: "kakaru"
@@ -138,23 +115,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
-  - id: "sd-2771"
-    target: "ڦڙو"
-    reading: "phurro"
-    ipa: "pʰʊrːoː"
-    phonetic: "[pʰʊrːoː]"
-    phonetic_source: "rules"
-    pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-    examples:
-      - target: "هي ڦڙو آهي"
-        reading: "hī phurro āhe"
-        ipa: "hiː pʰʊrːoː ɑːheː"
-        bases:
-          - { word: "هي", ref: "sd-0008" }
-          - { word: "آهي", base: "آهي", reading: "āhe" }
   - id: "sd-2772"
     target: "بجلي"
     reading: "bijilī"
@@ -221,31 +181,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
-  - id: "sd-2778"
-    target: "انڊلٺ"
-    reading: "indlath"
-    ipa: "ɪnd̪lət̪ʰ"
-    phonetic: "[ɪnd̪lət̪ʰ]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "f"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-    examples:
-      - target: "هي انڊلٺ آهي"
-        reading: "hī indlath āhe"
-        ipa: "hiː ɪnd̪lət̪ʰ ɑːheː"
-        bases:
-          - { word: "هي", ref: "sd-0008" }
-          - { word: "آهي", base: "آهي", reading: "āhe" }
-      - target: "هي منهنجي انڊلٺ آهي"
-        reading: "hī muṁhiñjī indlath āhe"
-        ipa: "hiː mʊ̃hɪɲd͡ʑiː ɪnd̪lət̪ʰ ɑːheː"
-        bases:
-          - { word: "هي", ref: "sd-0008" }
-          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
-          - { word: "آهي", base: "آهي", reading: "āhe" }
   - id: "sd-2779"
     target: "برف"
     reading: "barf"
@@ -265,16 +200,6 @@ cards:
     phonetic_source: "rules"
     pos: "noun"
     gender: "m"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-  - id: "sd-2781"
-    target: "بہار"
-    reading: "bahāra"
-    ipa: "bəhɑːrə"
-    phonetic: "[bəhˑɑːrə]"
-    phonetic_source: "rules"
-    pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
