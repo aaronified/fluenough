@@ -1,6 +1,6 @@
 # The people behind the Sindhi culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
 # Dates are the years of birth and death. Each bio is taken from the English Wikipedia article named above the entry (read 2026-12-17 or, for the later entries, from the official dump of 2026-12-01; CC BY-SA 4.0), nothing added;
-# a year is circa where the article does not settle it (Bhittai: 1689 or 1690).
+# a year is circa where the article does not settle it (Bhittai: 1689 or 1690; Sachal's death: 1825 or 1827).
 # No Sindhi name is given: no Wikipedia page read gives one in a form checked here. No pictures: none has a licence checked yet.
 schema: 1
 kind: "creators"
@@ -8,14 +8,14 @@ id: "creators-sd"
 language: "sd"
 license: "CC-BY-SA-4.0"
 eras:
-  - id: "xviii"
-    name: { en: "Eighteenth century" }
-    from: 1700
-    to: 1800
   - id: "xvi"
     name: { en: "Sixteenth century" }
     from: 1500
     to: 1600
+  - id: "xviii"
+    name: { en: "Eighteenth century" }
+    from: 1700
+    to: 1800
   - id: "xix"
     name: { en: "Nineteenth century" }
     from: 1800
@@ -57,7 +57,7 @@ creators:
     name:
       en: { text: "Sachal Sarmast" }
     born: { year: 1739, circa: true }
-    died: 1825
+    died: { year: 1825, circa: true }
     era: "xviii"
     bio:
       en: "Sachal Sarmast or Sacho Sarmast, was an 18th and 19th century Sindhi Sufi mystic and poet. He is regarded as an important figure in the Sindhi literature."
