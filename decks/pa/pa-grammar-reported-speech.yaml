@@ -1,0 +1,35 @@
+# Sentences for reported-speech, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-reported-speech"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11659"
+    target: "ਉਸ ਨੇ ਵੀ ਕੁਝ ਨਹੀਂ ਕਿਹਾ।"
+    reading: "us ne vī kujh nahīṁ kihā."
+    ipa: "ʊs neː ʋiː kʊ˥dʒ nəɦĩː kɪaː˥˩"
+    phonetic: "[ʊs neː ʋiː kʊ˥dʒ nəɦĩː kɪäː˥˩]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਨੇ", base: "ਨੇ", reading: "ne" }, { word: "ਕਿਹਾ", ref: "pa-1026" }]
+  - id: "pa-11660"
+    target: "ਸੁਰਜੀਤ ਨੇ ਤੈਨੂੰ ਕੀ ਆਖਿਆ?"
+    reading: "surjīt ne tainūṁ kī ākhiā?"
+    ipa: "sʊɾdʒiːt̪ neː t̪ɛːnũː kiː aːkʰɪaː"
+    phonetic: "[sʊɾdʒiːt̪ neː t̪ɛːnũː kiː äːkʰɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਸੁਰਜੀਤ", base: "ਸੁਰਜੀਤ", reading: "surjīt" }, { word: "ਨੇ", base: "ਨੇ", reading: "ne" }, { word: "ਆਖਿਆ", base: "ਆਖਣਾ", reading: "ākhaṇā" }]
+  - id: "pa-11661"
+    target: "ਮੇਰੇ ਸਾਹਿਬ ਚਾਹੁੰਦੇ ਹਨ ਕਿ ਅਸੀਂ ਜਹਾਜ਼ ਰਾਹੀਂ ਸਫ਼ਰ ਕਰੀਏ।"
+    reading: "mere sāhib cāhunde han ki asīṁ jahāz rāhīṁ safar karīe."
+    ipa: "meːɾeː saːɦɪb tʃaːɦʊnd̪eː ɦən kɪ əsĩː dʒəaː˥˩z ɾaːɦĩː səfəɾ kəɾiːeː"
+    phonetic: "[meːɾeː säːɦɪb tʃäːɦʊn̪d̪eː ɦən kɪ əsĩː dʒəäː˥˩z ɾäːɦĩː səfəɾ kəɾiːeː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਸਾਹਿਬ", base: "ਸਾਹਿਬ", reading: "sāhib" }, { word: "ਚਾਹੁੰਦੇ", ref: "pa-1030" }, { word: "ਹਨ", ref: "pa-1016" }, { word: "ਰਾਹੀਂ", base: "ਰਾਹੀਂ", reading: "rāhīṁ" }, { word: "ਕਰੀਏ", ref: "pa-1015" }]

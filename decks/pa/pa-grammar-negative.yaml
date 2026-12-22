@@ -1,0 +1,851 @@
+# Punjabi rules: negative. Verb forms follow the en.wiktionary pa-conj tables of each verb; readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-negative"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-10331", "pa-10333", "pa-10336", "pa-0010", "pa-1181", "pa-10464", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10484", "pa-10487", "pa-10488", "pa-11345", "pa-11510", "pa-11532", "pa-11535", "pa-11537", "pa-11538", "pa-11541"]
+  slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+  rows:
+    - word: "pa-10332"
+      forms: { "m-sg": "ਨਹੀਂ ਬੰਨ੍ਹਦਾ", "f-sg": "ਨਹੀਂ ਬੰਨ੍ਹਦੀ", "m-pl": "ਨਹੀਂ ਬੰਨ੍ਹਦੇ", "f-pl": "ਨਹੀਂ ਬੰਨ੍ਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bannhdā", "f-sg": "nahīṁ bannhdī", "m-pl": "nahīṁ bannhde", "f-pl": "nahīṁ bannhdīāṁ" }
+    - word: "pa-10334"
+      forms: { "m-sg": "ਨਹੀਂ ਪੁੱਟਦਾ", "f-sg": "ਨਹੀਂ ਪੁੱਟਦੀ", "m-pl": "ਨਹੀਂ ਪੁੱਟਦੇ", "f-pl": "ਨਹੀਂ ਪੁੱਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ puṭṭadā", "f-sg": "nahīṁ puṭṭadī", "m-pl": "nahīṁ puṭṭade", "f-pl": "nahīṁ puṭṭadīāṁ" }
+    - word: "pa-10335"
+      forms: { "m-sg": "ਨਹੀਂ ਪਾੜਦਾ", "f-sg": "ਨਹੀਂ ਪਾੜਦੀ", "m-pl": "ਨਹੀਂ ਪਾੜਦੇ", "f-pl": "ਨਹੀਂ ਪਾੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pāṛdā", "f-sg": "nahīṁ pāṛdī", "m-pl": "nahīṁ pāṛde", "f-pl": "nahīṁ pāṛdīāṁ" }
+    - word: "pa-10337"
+      forms: { "m-sg": "ਨਹੀਂ ਘਟਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਘਟਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਘਟਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਘਟਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ghaṭāuṁdā", "f-sg": "nahīṁ ghaṭāuṁdī", "m-pl": "nahīṁ ghaṭāuṁde", "f-pl": "nahīṁ ghaṭāuṁdīāṁ" }
+    - word: "pa-10338"
+      forms: { "m-sg": "ਨਹੀਂ ਵਿਛੋੜਦਾ", "f-sg": "ਨਹੀਂ ਵਿਛੋੜਦੀ", "m-pl": "ਨਹੀਂ ਵਿਛੋੜਦੇ", "f-pl": "ਨਹੀਂ ਵਿਛੋੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vichoṛdā", "f-sg": "nahīṁ vichoṛdī", "m-pl": "nahīṁ vichoṛde", "f-pl": "nahīṁ vichoṛdīāṁ" }
+    - word: "pa-10339"
+      forms: { "m-sg": "ਨਹੀਂ ਤਾਣਦਾ", "f-sg": "ਨਹੀਂ ਤਾਣਦੀ", "m-pl": "ਨਹੀਂ ਤਾਣਦੇ", "f-pl": "ਨਹੀਂ ਤਾਣਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ tāṇdā", "f-sg": "nahīṁ tāṇdī", "m-pl": "nahīṁ tāṇde", "f-pl": "nahīṁ tāṇdīāṁ" }
+    - word: "pa-10340"
+      forms: { "m-sg": "ਨਹੀਂ ਤਣਦਾ", "f-sg": "ਨਹੀਂ ਤਣਦੀ", "m-pl": "ਨਹੀਂ ਤਣਦੇ", "f-pl": "ਨਹੀਂ ਤਣਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ taṇdā", "f-sg": "nahīṁ taṇdī", "m-pl": "nahīṁ taṇde", "f-pl": "nahīṁ taṇdīāṁ" }
+    - word: "pa-10341"
+      forms: { "m-sg": "ਨਹੀਂ ਸੜਦਾ", "f-sg": "ਨਹੀਂ ਸੜਦੀ", "m-pl": "ਨਹੀਂ ਸੜਦੇ", "f-pl": "ਨਹੀਂ ਸੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ saṛdā", "f-sg": "nahīṁ saṛdī", "m-pl": "nahīṁ saṛde", "f-pl": "nahīṁ saṛdīāṁ" }
+    - word: "pa-10342"
+      forms: { "m-sg": "ਨਹੀਂ ਧੁਪਦਾ", "f-sg": "ਨਹੀਂ ਧੁਪਦੀ", "m-pl": "ਨਹੀਂ ਧੁਪਦੇ", "f-pl": "ਨਹੀਂ ਧੁਪਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dhupdā", "f-sg": "nahīṁ dhupdī", "m-pl": "nahīṁ dhupde", "f-pl": "nahīṁ dhupdīāṁ" }
+    - word: "pa-10343"
+      forms: { "m-sg": "ਨਹੀਂ ਪੂੰਝਦਾ", "f-sg": "ਨਹੀਂ ਪੂੰਝਦੀ", "m-pl": "ਨਹੀਂ ਪੂੰਝਦੇ", "f-pl": "ਨਹੀਂ ਪੂੰਝਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pūñjhdā", "f-sg": "nahīṁ pūñjhdī", "m-pl": "nahīṁ pūñjhde", "f-pl": "nahīṁ pūñjhdīāṁ" }
+    - word: "pa-10344"
+      forms: { "m-sg": "ਨਹੀਂ ਥੱਪਦਾ", "f-sg": "ਨਹੀਂ ਥੱਪਦੀ", "m-pl": "ਨਹੀਂ ਥੱਪਦੇ", "f-pl": "ਨਹੀਂ ਥੱਪਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ thappadā", "f-sg": "nahīṁ thappadī", "m-pl": "nahīṁ thappade", "f-pl": "nahīṁ thappadīāṁ" }
+    - word: "pa-10345"
+      forms: { "m-sg": "ਨਹੀਂ ਚੂੰਡਦਾ", "f-sg": "ਨਹੀਂ ਚੂੰਡਦੀ", "m-pl": "ਨਹੀਂ ਚੂੰਡਦੇ", "f-pl": "ਨਹੀਂ ਚੂੰਡਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cūṇḍdā", "f-sg": "nahīṁ cūṇḍdī", "m-pl": "nahīṁ cūṇḍde", "f-pl": "nahīṁ cūṇḍdīāṁ" }
+    - word: "pa-10346"
+      forms: { "m-sg": "ਨਹੀਂ ਸਿਊਂਦਾ", "f-sg": "ਨਹੀਂ ਸਿਊਂਦੀ", "m-pl": "ਨਹੀਂ ਸਿਊਂਦੇ", "f-pl": "ਨਹੀਂ ਸਿਊਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ siūṁdā", "f-sg": "nahīṁ siūṁdī", "m-pl": "nahīṁ siūṁde", "f-pl": "nahīṁ siūṁdīāṁ" }
+    - word: "pa-10347"
+      forms: { "m-sg": "ਨਹੀਂ ਤਲ਼ਦਾ", "f-sg": "ਨਹੀਂ ਤਲ਼ਦੀ", "m-pl": "ਨਹੀਂ ਤਲ਼ਦੇ", "f-pl": "ਨਹੀਂ ਤਲ਼ਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ taḷdā", "f-sg": "nahīṁ taḷdī", "m-pl": "nahīṁ taḷde", "f-pl": "nahīṁ taḷdīāṁ" }
+    - word: "pa-10348"
+      forms: { "m-sg": "ਨਹੀਂ ਨਿਤਾਰਦਾ", "f-sg": "ਨਹੀਂ ਨਿਤਾਰਦੀ", "m-pl": "ਨਹੀਂ ਨਿਤਾਰਦੇ", "f-pl": "ਨਹੀਂ ਨਿਤਾਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ nitārdā", "f-sg": "nahīṁ nitārdī", "m-pl": "nahīṁ nitārde", "f-pl": "nahīṁ nitārdīāṁ" }
+    - word: "pa-10349"
+      forms: { "m-sg": "ਨਹੀਂ ਭਿੱਜਦਾ", "f-sg": "ਨਹੀਂ ਭਿੱਜਦੀ", "m-pl": "ਨਹੀਂ ਭਿੱਜਦੇ", "f-pl": "ਨਹੀਂ ਭਿੱਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bhijjadā", "f-sg": "nahīṁ bhijjadī", "m-pl": "nahīṁ bhijjade", "f-pl": "nahīṁ bhijjadīāṁ" }
+    - word: "pa-10350"
+      forms: { "m-sg": "ਨਹੀਂ ਡੁੱਲ੍ਹਦਾ", "f-sg": "ਨਹੀਂ ਡੁੱਲ੍ਹਦੀ", "m-pl": "ਨਹੀਂ ਡੁੱਲ੍ਹਦੇ", "f-pl": "ਨਹੀਂ ਡੁੱਲ੍ਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ḍullhdā", "f-sg": "nahīṁ ḍullhdī", "m-pl": "nahīṁ ḍullhde", "f-pl": "nahīṁ ḍullhdīāṁ" }
+    - word: "pa-10351"
+      forms: { "m-sg": "ਨਹੀਂ ਲਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਲਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਲਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਲਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ lāuṁdā", "f-sg": "nahīṁ lāuṁdī", "m-pl": "nahīṁ lāuṁde", "f-pl": "nahīṁ lāuṁdīāṁ" }
+    - word: "pa-10352"
+      forms: { "m-sg": "ਨਹੀਂ ਭੁਕਦਾ", "f-sg": "ਨਹੀਂ ਭੁਕਦੀ", "m-pl": "ਨਹੀਂ ਭੁਕਦੇ", "f-pl": "ਨਹੀਂ ਭੁਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bhukdā", "f-sg": "nahīṁ bhukdī", "m-pl": "nahīṁ bhukde", "f-pl": "nahīṁ bhukdīāṁ" }
+    - word: "pa-10353"
+      forms: { "m-sg": "ਨਹੀਂ ਅਟਕਦਾ", "f-sg": "ਨਹੀਂ ਅਟਕਦੀ", "m-pl": "ਨਹੀਂ ਅਟਕਦੇ", "f-pl": "ਨਹੀਂ ਅਟਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ aṭakdā", "f-sg": "nahīṁ aṭakdī", "m-pl": "nahīṁ aṭakde", "f-pl": "nahīṁ aṭakdīāṁ" }
+    - word: "pa-10354"
+      forms: { "m-sg": "ਨਹੀਂ ਪੁੱਜਦਾ", "f-sg": "ਨਹੀਂ ਪੁੱਜਦੀ", "m-pl": "ਨਹੀਂ ਪੁੱਜਦੇ", "f-pl": "ਨਹੀਂ ਪੁੱਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pujjadā", "f-sg": "nahīṁ pujjadī", "m-pl": "nahīṁ pujjade", "f-pl": "nahīṁ pujjadīāṁ" }
+    - word: "pa-10355"
+      forms: { "m-sg": "ਨਹੀਂ ਸੁੱਕਦਾ", "f-sg": "ਨਹੀਂ ਸੁੱਕਦੀ", "m-pl": "ਨਹੀਂ ਸੁੱਕਦੇ", "f-pl": "ਨਹੀਂ ਸੁੱਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sukkadā", "f-sg": "nahīṁ sukkadī", "m-pl": "nahīṁ sukkade", "f-pl": "nahīṁ sukkadīāṁ" }
+    - word: "pa-10356"
+      forms: { "m-sg": "ਨਹੀਂ ਜੋੜਦਾ", "f-sg": "ਨਹੀਂ ਜੋੜਦੀ", "m-pl": "ਨਹੀਂ ਜੋੜਦੇ", "f-pl": "ਨਹੀਂ ਜੋੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ joṛdā", "f-sg": "nahīṁ joṛdī", "m-pl": "nahīṁ joṛde", "f-pl": "nahīṁ joṛdīāṁ" }
+    - word: "pa-10357"
+      forms: { "m-sg": "ਨਹੀਂ ਭੇੜਦਾ", "f-sg": "ਨਹੀਂ ਭੇੜਦੀ", "m-pl": "ਨਹੀਂ ਭੇੜਦੇ", "f-pl": "ਨਹੀਂ ਭੇੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bheṛdā", "f-sg": "nahīṁ bheṛdī", "m-pl": "nahīṁ bheṛde", "f-pl": "nahīṁ bheṛdīāṁ" }
+    - word: "pa-10358"
+      forms: { "m-sg": "ਨਹੀਂ ਠਰਦਾ", "f-sg": "ਨਹੀਂ ਠਰਦੀ", "m-pl": "ਨਹੀਂ ਠਰਦੇ", "f-pl": "ਨਹੀਂ ਠਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ṭhardā", "f-sg": "nahīṁ ṭhardī", "m-pl": "nahīṁ ṭharde", "f-pl": "nahīṁ ṭhardīāṁ" }
+    - word: "pa-10359"
+      forms: { "m-sg": "ਨਹੀਂ ਕੱਜਦਾ", "f-sg": "ਨਹੀਂ ਕੱਜਦੀ", "m-pl": "ਨਹੀਂ ਕੱਜਦੇ", "f-pl": "ਨਹੀਂ ਕੱਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kajjadā", "f-sg": "nahīṁ kajjadī", "m-pl": "nahīṁ kajjade", "f-pl": "nahīṁ kajjadīāṁ" }
+    - word: "pa-10360"
+      forms: { "m-sg": "ਨਹੀਂ ਵਹਿੰਦਾ", "f-sg": "ਨਹੀਂ ਵਹਿੰਦੀ", "m-pl": "ਨਹੀਂ ਵਹਿੰਦੇ", "f-pl": "ਨਹੀਂ ਵਹਿੰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vahindā", "f-sg": "nahīṁ vahindī", "m-pl": "nahīṁ vahinde", "f-pl": "nahīṁ vahindīāṁ" }
+    - word: "pa-10361"
+      forms: { "m-sg": "ਨਹੀਂ ਥੰਮ੍ਹਦਾ", "f-sg": "ਨਹੀਂ ਥੰਮ੍ਹਦੀ", "m-pl": "ਨਹੀਂ ਥੰਮ੍ਹਦੇ", "f-pl": "ਨਹੀਂ ਥੰਮ੍ਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ thammhdā", "f-sg": "nahīṁ thammhdī", "m-pl": "nahīṁ thammhde", "f-pl": "nahīṁ thammhdīāṁ" }
+    - word: "pa-10362"
+      forms: { "m-sg": "ਨਹੀਂ ਉੱਤਰਦਾ", "f-sg": "ਨਹੀਂ ਉੱਤਰਦੀ", "m-pl": "ਨਹੀਂ ਉੱਤਰਦੇ", "f-pl": "ਨਹੀਂ ਉੱਤਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ uttardā", "f-sg": "nahīṁ uttardī", "m-pl": "nahīṁ uttarde", "f-pl": "nahīṁ uttardīāṁ" }
+    - word: "pa-10363"
+      forms: { "m-sg": "ਨਹੀਂ ਉਤਾਰਦਾ", "f-sg": "ਨਹੀਂ ਉਤਾਰਦੀ", "m-pl": "ਨਹੀਂ ਉਤਾਰਦੇ", "f-pl": "ਨਹੀਂ ਉਤਾਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ utārdā", "f-sg": "nahīṁ utārdī", "m-pl": "nahīṁ utārde", "f-pl": "nahīṁ utārdīāṁ" }
+    - word: "pa-10364"
+      forms: { "m-sg": "ਨਹੀਂ ਘੋਟਦਾ", "f-sg": "ਨਹੀਂ ਘੋਟਦੀ", "m-pl": "ਨਹੀਂ ਘੋਟਦੇ", "f-pl": "ਨਹੀਂ ਘੋਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ghoṭdā", "f-sg": "nahīṁ ghoṭdī", "m-pl": "nahīṁ ghoṭde", "f-pl": "nahīṁ ghoṭdīāṁ" }
+    - word: "pa-10365"
+      forms: { "m-sg": "ਨਹੀਂ ਸਜਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਸਜਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਸਜਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਸਜਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sajāuṁdā", "f-sg": "nahīṁ sajāuṁdī", "m-pl": "nahīṁ sajāuṁde", "f-pl": "nahīṁ sajāuṁdīāṁ" }
+    - word: "pa-10366"
+      forms: { "m-sg": "ਨਹੀਂ ਲੰਘਦਾ", "f-sg": "ਨਹੀਂ ਲੰਘਦੀ", "m-pl": "ਨਹੀਂ ਲੰਘਦੇ", "f-pl": "ਨਹੀਂ ਲੰਘਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ laṅghdā", "f-sg": "nahīṁ laṅghdī", "m-pl": "nahīṁ laṅghde", "f-pl": "nahīṁ laṅghdīāṁ" }
+    - word: "pa-10367"
+      forms: { "m-sg": "ਨਹੀਂ ਘੌਂਦਾ", "f-sg": "ਨਹੀਂ ਘੌਂਦੀ", "m-pl": "ਨਹੀਂ ਘੌਂਦੇ", "f-pl": "ਨਹੀਂ ਘੌਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ghauṁdā", "f-sg": "nahīṁ ghauṁdī", "m-pl": "nahīṁ ghauṁde", "f-pl": "nahīṁ ghauṁdīāṁ" }
+    - word: "pa-10368"
+      forms: { "m-sg": "ਨਹੀਂ ਚੱਬਦਾ", "f-sg": "ਨਹੀਂ ਚੱਬਦੀ", "m-pl": "ਨਹੀਂ ਚੱਬਦੇ", "f-pl": "ਨਹੀਂ ਚੱਬਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cabbadā", "f-sg": "nahīṁ cabbadī", "m-pl": "nahīṁ cabbade", "f-pl": "nahīṁ cabbadīāṁ" }
+    - word: "pa-10369"
+      forms: { "m-sg": "ਨਹੀਂ ਚਬਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਚਬਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਚਬਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਚਬਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cabāuṁdā", "f-sg": "nahīṁ cabāuṁdī", "m-pl": "nahīṁ cabāuṁde", "f-pl": "nahīṁ cabāuṁdīāṁ" }
+    - word: "pa-10370"
+      forms: { "m-sg": "ਨਹੀਂ ਲਹਿੰਦਾ", "f-sg": "ਨਹੀਂ ਲਹਿੰਦੀ", "m-pl": "ਨਹੀਂ ਲਹਿੰਦੇ", "f-pl": "ਨਹੀਂ ਲਹਿੰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ lahindā", "f-sg": "nahīṁ lahindī", "m-pl": "nahīṁ lahinde", "f-pl": "nahīṁ lahindīāṁ" }
+    - word: "pa-10371"
+      forms: { "m-sg": "ਨਹੀਂ ਟੁੱਟਦਾ", "f-sg": "ਨਹੀਂ ਟੁੱਟਦੀ", "m-pl": "ਨਹੀਂ ਟੁੱਟਦੇ", "f-pl": "ਨਹੀਂ ਟੁੱਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ṭuṭṭadā", "f-sg": "nahīṁ ṭuṭṭadī", "m-pl": "nahīṁ ṭuṭṭade", "f-pl": "nahīṁ ṭuṭṭadīāṁ" }
+    - word: "pa-10372"
+      forms: { "m-sg": "ਨਹੀਂ ਸਾਂਭਦਾ", "f-sg": "ਨਹੀਂ ਸਾਂਭਦੀ", "m-pl": "ਨਹੀਂ ਸਾਂਭਦੇ", "f-pl": "ਨਹੀਂ ਸਾਂਭਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sāṁbhdā", "f-sg": "nahīṁ sāṁbhdī", "m-pl": "nahīṁ sāṁbhde", "f-pl": "nahīṁ sāṁbhdīāṁ" }
+    - word: "pa-10373"
+      forms: { "m-sg": "ਨਹੀਂ ਬੀਜਦਾ", "f-sg": "ਨਹੀਂ ਬੀਜਦੀ", "m-pl": "ਨਹੀਂ ਬੀਜਦੇ", "f-pl": "ਨਹੀਂ ਬੀਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bījdā", "f-sg": "nahīṁ bījdī", "m-pl": "nahīṁ bījde", "f-pl": "nahīṁ bījdīāṁ" }
+    - word: "pa-10007"
+      forms: { "m-sg": "ਨਹੀਂ ਸੇਕਦਾ", "f-sg": "ਨਹੀਂ ਸੇਕਦੀ", "m-pl": "ਨਹੀਂ ਸੇਕਦੇ", "f-pl": "ਨਹੀਂ ਸੇਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sekdā", "f-sg": "nahīṁ sekdī", "m-pl": "nahīṁ sekde", "f-pl": "nahīṁ sekdīāṁ" }
+    - word: "pa-10008"
+      forms: { "m-sg": "ਨਹੀਂ ਦਰੜਦਾ", "f-sg": "ਨਹੀਂ ਦਰੜਦੀ", "m-pl": "ਨਹੀਂ ਦਰੜਦੇ", "f-pl": "ਨਹੀਂ ਦਰੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ darṛadā", "f-sg": "nahīṁ darṛadī", "m-pl": "nahīṁ darṛade", "f-pl": "nahīṁ darṛadīāṁ" }
+    - word: "pa-10009"
+      forms: { "m-sg": "ਨਹੀਂ ਰੁੱਸਦਾ", "f-sg": "ਨਹੀਂ ਰੁੱਸਦੀ", "m-pl": "ਨਹੀਂ ਰੁੱਸਦੇ", "f-pl": "ਨਹੀਂ ਰੁੱਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ russadā", "f-sg": "nahīṁ russadī", "m-pl": "nahīṁ russade", "f-pl": "nahīṁ russadīāṁ" }
+    - word: "pa-4405"
+      forms: { "m-sg": "ਨਹੀਂ ਫਿਰਦਾ", "f-sg": "ਨਹੀਂ ਫਿਰਦੀ", "m-pl": "ਨਹੀਂ ਫਿਰਦੇ", "f-pl": "ਨਹੀਂ ਫਿਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ phirdā", "f-sg": "nahīṁ phirdī", "m-pl": "nahīṁ phirde", "f-pl": "nahīṁ phirdīāṁ" }
+    - word: "pa-9000"
+      forms: { "m-sg": "ਨਹੀਂ ਮੁੜਦਾ", "f-sg": "ਨਹੀਂ ਮੁੜਦੀ", "m-pl": "ਨਹੀਂ ਮੁੜਦੇ", "f-pl": "ਨਹੀਂ ਮੁੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ muṛdā", "f-sg": "nahīṁ muṛdī", "m-pl": "nahīṁ muṛde", "f-pl": "nahīṁ muṛdīāṁ" }
+    - word: "pa-9001"
+      forms: { "m-sg": "ਨਹੀਂ ਤੁਰਦਾ", "f-sg": "ਨਹੀਂ ਤੁਰਦੀ", "m-pl": "ਨਹੀਂ ਤੁਰਦੇ", "f-pl": "ਨਹੀਂ ਤੁਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ turdā", "f-sg": "nahīṁ turdī", "m-pl": "nahīṁ turde", "f-pl": "nahīṁ turdīāṁ" }
+    - word: "pa-10559"
+      forms: { "m-sg": "ਨਹੀਂ ਪਾਟਦਾ", "f-sg": "ਨਹੀਂ ਪਾਟਦੀ", "m-pl": "ਨਹੀਂ ਪਾਟਦੇ", "f-pl": "ਨਹੀਂ ਪਾਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pāṭdā", "f-sg": "nahīṁ pāṭdī", "m-pl": "nahīṁ pāṭde", "f-pl": "nahīṁ pāṭdīāṁ" }
+    - word: "pa-1174"
+      forms: { "m-sg": "ਨਹੀਂ ਖੇਡਦਾ", "f-sg": "ਨਹੀਂ ਖੇਡਦੀ", "m-pl": "ਨਹੀਂ ਖੇਡਦੇ", "f-pl": "ਨਹੀਂ ਖੇਡਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kheḍdā", "f-sg": "nahīṁ kheḍdī", "m-pl": "nahīṁ kheḍde", "f-pl": "nahīṁ kheḍdīāṁ" }
+    - word: "pa-1175"
+      forms: { "m-sg": "ਨਹੀਂ ਪਕਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਪਕਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਪਕਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਪਕਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pakāuṁdā", "f-sg": "nahīṁ pakāuṁdī", "m-pl": "nahīṁ pakāuṁde", "f-pl": "nahīṁ pakāuṁdīāṁ" }
+    - word: "pa-1176"
+      forms: { "m-sg": "ਨਹੀਂ ਧੋਦਾ", "f-sg": "ਨਹੀਂ ਧੋਦੀ", "m-pl": "ਨਹੀਂ ਧੋਦੇ", "f-pl": "ਨਹੀਂ ਧੋਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dhodā", "f-sg": "nahīṁ dhodī", "m-pl": "nahīṁ dhode", "f-pl": "nahīṁ dhodīāṁ" }
+    - word: "pa-1177"
+      forms: { "m-sg": "ਨਹੀਂ ਪਹਿਨਦਾ", "f-sg": "ਨਹੀਂ ਪਹਿਨਦੀ", "m-pl": "ਨਹੀਂ ਪਹਿਨਦੇ", "f-pl": "ਨਹੀਂ ਪਹਿਨਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pahindā", "f-sg": "nahīṁ pahindī", "m-pl": "nahīṁ pahinde", "f-pl": "nahīṁ pahindīāṁ" }
+    - word: "pa-1178"
+      forms: { "m-sg": "ਨਹੀਂ ਖ਼ਰੀਦਦਾ", "f-sg": "ਨਹੀਂ ਖ਼ਰੀਦਦੀ", "m-pl": "ਨਹੀਂ ਖ਼ਰੀਦਦੇ", "f-pl": "ਨਹੀਂ ਖ਼ਰੀਦਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ k͟harīddā", "f-sg": "nahīṁ k͟harīddī", "m-pl": "nahīṁ k͟harīdde", "f-pl": "nahīṁ k͟harīddīāṁ" }
+    - word: "pa-1179"
+      forms: { "m-sg": "ਨਹੀਂ ਵੇਚਦਾ", "f-sg": "ਨਹੀਂ ਵੇਚਦੀ", "m-pl": "ਨਹੀਂ ਵੇਚਦੇ", "f-pl": "ਨਹੀਂ ਵੇਚਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vecdā", "f-sg": "nahīṁ vecdī", "m-pl": "nahīṁ vecde", "f-pl": "nahīṁ vecdīāṁ" }
+    - word: "pa-1180"
+      forms: { "m-sg": "ਨਹੀਂ ਫੜਦਾ", "f-sg": "ਨਹੀਂ ਫੜਦੀ", "m-pl": "ਨਹੀਂ ਫੜਦੇ", "f-pl": "ਨਹੀਂ ਫੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ phaṛdā", "f-sg": "nahīṁ phaṛdī", "m-pl": "nahīṁ phaṛde", "f-pl": "nahīṁ phaṛdīāṁ" }
+    - word: "pa-1182"
+      forms: { "m-sg": "ਨਹੀਂ ਡਿੱਗਦਾ", "f-sg": "ਨਹੀਂ ਡਿੱਗਦੀ", "m-pl": "ਨਹੀਂ ਡਿੱਗਦੇ", "f-pl": "ਨਹੀਂ ਡਿੱਗਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ḍiggadā", "f-sg": "nahīṁ ḍiggadī", "m-pl": "nahīṁ ḍiggade", "f-pl": "nahīṁ ḍiggadīāṁ" }
+    - word: "pa-1183"
+      forms: { "m-sg": "ਨਹੀਂ ਚੁੱਕਦਾ", "f-sg": "ਨਹੀਂ ਚੁੱਕਦੀ", "m-pl": "ਨਹੀਂ ਚੁੱਕਦੇ", "f-pl": "ਨਹੀਂ ਚੁੱਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cukkadā", "f-sg": "nahīṁ cukkadī", "m-pl": "nahīṁ cukkade", "f-pl": "nahīṁ cukkadīāṁ" }
+    - word: "pa-1184"
+      forms: { "m-sg": "ਨਹੀਂ ਖਿੱਚਦਾ", "f-sg": "ਨਹੀਂ ਖਿੱਚਦੀ", "m-pl": "ਨਹੀਂ ਖਿੱਚਦੇ", "f-pl": "ਨਹੀਂ ਖਿੱਚਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ khiccadā", "f-sg": "nahīṁ khiccadī", "m-pl": "nahīṁ khiccade", "f-pl": "nahīṁ khiccadīāṁ" }
+    - word: "pa-1185"
+      forms: { "m-sg": "ਨਹੀਂ ਧੱਕਦਾ", "f-sg": "ਨਹੀਂ ਧੱਕਦੀ", "m-pl": "ਨਹੀਂ ਧੱਕਦੇ", "f-pl": "ਨਹੀਂ ਧੱਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dhakkadā", "f-sg": "nahīṁ dhakkadī", "m-pl": "nahīṁ dhakkade", "f-pl": "nahīṁ dhakkadīāṁ" }
+    - word: "pa-1186"
+      forms: { "m-sg": "ਨਹੀਂ ਕੱਟਦਾ", "f-sg": "ਨਹੀਂ ਕੱਟਦੀ", "m-pl": "ਨਹੀਂ ਕੱਟਦੇ", "f-pl": "ਨਹੀਂ ਕੱਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kaṭṭadā", "f-sg": "nahīṁ kaṭṭadī", "m-pl": "nahīṁ kaṭṭade", "f-pl": "nahīṁ kaṭṭadīāṁ" }
+    - word: "pa-1187"
+      forms: { "m-sg": "ਨਹੀਂ ਤੋੜਦਾ", "f-sg": "ਨਹੀਂ ਤੋੜਦੀ", "m-pl": "ਨਹੀਂ ਤੋੜਦੇ", "f-pl": "ਨਹੀਂ ਤੋੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ toṛdā", "f-sg": "nahīṁ toṛdī", "m-pl": "nahīṁ toṛde", "f-pl": "nahīṁ toṛdīāṁ" }
+    - word: "pa-1188"
+      forms: { "m-sg": "ਨਹੀਂ ਬਣਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਬਣਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਬਣਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਬਣਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ baṇāuṁdā", "f-sg": "nahīṁ baṇāuṁdī", "m-pl": "nahīṁ baṇāuṁde", "f-pl": "nahīṁ baṇāuṁdīāṁ" }
+    - word: "pa-1189"
+      forms: { "m-sg": "ਨਹੀਂ ਲੱਭਦਾ", "f-sg": "ਨਹੀਂ ਲੱਭਦੀ", "m-pl": "ਨਹੀਂ ਲੱਭਦੇ", "f-pl": "ਨਹੀਂ ਲੱਭਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ labbhadā", "f-sg": "nahīṁ labbhadī", "m-pl": "nahīṁ labbhade", "f-pl": "nahīṁ labbhadīāṁ" }
+    - word: "pa-1190"
+      forms: { "m-sg": "ਨਹੀਂ ਗੁਆਉਂਦਾ", "f-sg": "ਨਹੀਂ ਗੁਆਉਂਦੀ", "m-pl": "ਨਹੀਂ ਗੁਆਉਂਦੇ", "f-pl": "ਨਹੀਂ ਗੁਆਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ guāuṁdā", "f-sg": "nahīṁ guāuṁdī", "m-pl": "nahīṁ guāuṁde", "f-pl": "nahīṁ guāuṁdīāṁ" }
+    - word: "pa-1191"
+      forms: { "m-sg": "ਨਹੀਂ ਉਡੀਕਦਾ", "f-sg": "ਨਹੀਂ ਉਡੀਕਦੀ", "m-pl": "ਨਹੀਂ ਉਡੀਕਦੇ", "f-pl": "ਨਹੀਂ ਉਡੀਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ uḍīkdā", "f-sg": "nahīṁ uḍīkdī", "m-pl": "nahīṁ uḍīkde", "f-pl": "nahīṁ uḍīkdīāṁ" }
+    - word: "pa-1192"
+      forms: { "m-sg": "ਨਹੀਂ ਰੁਕਦਾ", "f-sg": "ਨਹੀਂ ਰੁਕਦੀ", "m-pl": "ਨਹੀਂ ਰੁਕਦੇ", "f-pl": "ਨਹੀਂ ਰੁਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ rukdā", "f-sg": "nahīṁ rukdī", "m-pl": "nahīṁ rukde", "f-pl": "nahīṁ rukdīāṁ" }
+    - word: "pa-1193"
+      forms: { "m-sg": "ਨਹੀਂ ਪਹੁੰਚਦਾ", "f-sg": "ਨਹੀਂ ਪਹੁੰਚਦੀ", "m-pl": "ਨਹੀਂ ਪਹੁੰਚਦੇ", "f-pl": "ਨਹੀਂ ਪਹੁੰਚਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pahuñcdā", "f-sg": "nahīṁ pahuñcdī", "m-pl": "nahīṁ pahuñcde", "f-pl": "nahīṁ pahuñcdīāṁ" }
+    - word: "pa-1194"
+      forms: { "m-sg": "ਨਹੀਂ ਵਰਤਦਾ", "f-sg": "ਨਹੀਂ ਵਰਤਦੀ", "m-pl": "ਨਹੀਂ ਵਰਤਦੇ", "f-pl": "ਨਹੀਂ ਵਰਤਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vartadā", "f-sg": "nahīṁ vartadī", "m-pl": "nahīṁ vartade", "f-pl": "nahīṁ vartadīāṁ" }
+    - word: "pa-1195"
+      forms: { "m-sg": "ਨਹੀਂ ਬੁਲਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਬੁਲਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਬੁਲਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਬੁਲਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bulāuṁdā", "f-sg": "nahīṁ bulāuṁdī", "m-pl": "nahīṁ bulāuṁde", "f-pl": "nahīṁ bulāuṁdīāṁ" }
+    - word: "pa-1196"
+      forms: { "m-sg": "ਨਹੀਂ ਜਿੱਤਦਾ", "f-sg": "ਨਹੀਂ ਜਿੱਤਦੀ", "m-pl": "ਨਹੀਂ ਜਿੱਤਦੇ", "f-pl": "ਨਹੀਂ ਜਿੱਤਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jittadā", "f-sg": "nahīṁ jittadī", "m-pl": "nahīṁ jittade", "f-pl": "nahīṁ jittadīāṁ" }
+    - word: "pa-1197"
+      forms: { "m-sg": "ਨਹੀਂ ਹਾਰਦਾ", "f-sg": "ਨਹੀਂ ਹਾਰਦੀ", "m-pl": "ਨਹੀਂ ਹਾਰਦੇ", "f-pl": "ਨਹੀਂ ਹਾਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ hārdā", "f-sg": "nahīṁ hārdī", "m-pl": "nahīṁ hārde", "f-pl": "nahīṁ hārdīāṁ" }
+    - word: "pa-1198"
+      forms: { "m-sg": "ਨਹੀਂ ਮੰਗਦਾ", "f-sg": "ਨਹੀਂ ਮੰਗਦੀ", "m-pl": "ਨਹੀਂ ਮੰਗਦੇ", "f-pl": "ਨਹੀਂ ਮੰਗਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ maṅgdā", "f-sg": "nahīṁ maṅgdī", "m-pl": "nahīṁ maṅgde", "f-pl": "nahīṁ maṅgdīāṁ" }
+    - word: "pa-1199"
+      forms: { "m-sg": "ਨਹੀਂ ਖੜ੍ਹਦਾ", "f-sg": "ਨਹੀਂ ਖੜ੍ਹਦੀ", "m-pl": "ਨਹੀਂ ਖੜ੍ਹਦੇ", "f-pl": "ਨਹੀਂ ਖੜ੍ਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ khaṛhdā", "f-sg": "nahīṁ khaṛhdī", "m-pl": "nahīṁ khaṛhde", "f-pl": "nahīṁ khaṛhdīāṁ" }
+    - word: "pa-11241"
+      forms: { "m-sg": "ਨਹੀਂ ਨੱਠਦਾ", "f-sg": "ਨਹੀਂ ਨੱਠਦੀ", "m-pl": "ਨਹੀਂ ਨੱਠਦੇ", "f-pl": "ਨਹੀਂ ਨੱਠਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ naṭṭhadā", "f-sg": "nahīṁ naṭṭhadī", "m-pl": "nahīṁ naṭṭhade", "f-pl": "nahīṁ naṭṭhadīāṁ" }
+    - word: "pa-0054"
+      forms: { "m-sg": "ਨਹੀਂ ਭੱਜਦਾ", "f-sg": "ਨਹੀਂ ਭੱਜਦੀ", "m-pl": "ਨਹੀਂ ਭੱਜਦੇ", "f-pl": "ਨਹੀਂ ਭੱਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bhajjadā", "f-sg": "nahīṁ bhajjadī", "m-pl": "nahīṁ bhajjade", "f-pl": "nahīṁ bhajjadīāṁ" }
+    - word: "pa-0060"
+      forms: { "m-sg": "ਨਹੀਂ ਪੜ੍ਹਦਾ", "f-sg": "ਨਹੀਂ ਪੜ੍ਹਦੀ", "m-pl": "ਨਹੀਂ ਪੜ੍ਹਦੇ", "f-pl": "ਨਹੀਂ ਪੜ੍ਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ paṛhdā", "f-sg": "nahīṁ paṛhdī", "m-pl": "nahīṁ paṛhde", "f-pl": "nahīṁ paṛhdīāṁ" }
+    - word: "pa-10440"
+      forms: { "m-sg": "ਨਹੀਂ ਜਾਗਦਾ", "f-sg": "ਨਹੀਂ ਜਾਗਦੀ", "m-pl": "ਨਹੀਂ ਜਾਗਦੇ", "f-pl": "ਨਹੀਂ ਜਾਗਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jāgdā", "f-sg": "nahīṁ jāgdī", "m-pl": "nahīṁ jāgde", "f-pl": "nahīṁ jāgdīāṁ" }
+    - word: "pa-10441"
+      forms: { "m-sg": "ਨਹੀਂ ਠਾਕਦਾ", "f-sg": "ਨਹੀਂ ਠਾਕਦੀ", "m-pl": "ਨਹੀਂ ਠਾਕਦੇ", "f-pl": "ਨਹੀਂ ਠਾਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ṭhākdā", "f-sg": "nahīṁ ṭhākdī", "m-pl": "nahīṁ ṭhākde", "f-pl": "nahīṁ ṭhākdīāṁ" }
+    - word: "pa-10442"
+      forms: { "m-sg": "ਨਹੀਂ ਤੱਕਦਾ", "f-sg": "ਨਹੀਂ ਤੱਕਦੀ", "m-pl": "ਨਹੀਂ ਤੱਕਦੇ", "f-pl": "ਨਹੀਂ ਤੱਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ takkadā", "f-sg": "nahīṁ takkadī", "m-pl": "nahīṁ takkade", "f-pl": "nahīṁ takkadīāṁ" }
+    - word: "pa-10443"
+      forms: { "m-sg": "ਨਹੀਂ ਪੜ੍ਹਦਾ", "f-sg": "ਨਹੀਂ ਪੜ੍ਹਦੀ", "m-pl": "ਨਹੀਂ ਪੜ੍ਹਦੇ", "f-pl": "ਨਹੀਂ ਪੜ੍ਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ paṛhdā", "f-sg": "nahīṁ paṛhdī", "m-pl": "nahīṁ paṛhde", "f-pl": "nahīṁ paṛhdīāṁ" }
+    - word: "pa-10444"
+      forms: { "m-sg": "ਨਹੀਂ ਉਡਦਾ", "f-sg": "ਨਹੀਂ ਉਡਦੀ", "m-pl": "ਨਹੀਂ ਉਡਦੇ", "f-pl": "ਨਹੀਂ ਉਡਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ uḍadā", "f-sg": "nahīṁ uḍadī", "m-pl": "nahīṁ uḍade", "f-pl": "nahīṁ uḍadīāṁ" }
+    - word: "pa-10445"
+      forms: { "m-sg": "ਨਹੀਂ ਸੁਣਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਸੁਣਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਸੁਣਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਸੁਣਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ suṇāuṁdā", "f-sg": "nahīṁ suṇāuṁdī", "m-pl": "nahīṁ suṇāuṁde", "f-pl": "nahīṁ suṇāuṁdīāṁ" }
+    - word: "pa-10446"
+      forms: { "m-sg": "ਨਹੀਂ ਲੋਚਦਾ", "f-sg": "ਨਹੀਂ ਲੋਚਦੀ", "m-pl": "ਨਹੀਂ ਲੋਚਦੇ", "f-pl": "ਨਹੀਂ ਲੋਚਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ locdā", "f-sg": "nahīṁ locdī", "m-pl": "nahīṁ locde", "f-pl": "nahīṁ locdīāṁ" }
+    - word: "pa-10447"
+      forms: { "m-sg": "ਨਹੀਂ ਪਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਪਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਪਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਪਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pāuṁdā", "f-sg": "nahīṁ pāuṁdī", "m-pl": "nahīṁ pāuṁde", "f-pl": "nahīṁ pāuṁdīāṁ" }
+    - word: "pa-10448"
+      forms: { "m-sg": "ਨਹੀਂ ਕਟਦਾ", "f-sg": "ਨਹੀਂ ਕਟਦੀ", "m-pl": "ਨਹੀਂ ਕਟਦੇ", "f-pl": "ਨਹੀਂ ਕਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kaṭdā", "f-sg": "nahīṁ kaṭdī", "m-pl": "nahīṁ kaṭde", "f-pl": "nahīṁ kaṭdīāṁ" }
+    - word: "pa-10449"
+      forms: { "m-sg": "ਨਹੀਂ ਮੰਨਦਾ", "f-sg": "ਨਹੀਂ ਮੰਨਦੀ", "m-pl": "ਨਹੀਂ ਮੰਨਦੇ", "f-pl": "ਨਹੀਂ ਮੰਨਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ manndā", "f-sg": "nahīṁ manndī", "m-pl": "nahīṁ mannde", "f-pl": "nahīṁ manndīāṁ" }
+    - word: "pa-10450"
+      forms: { "m-sg": "ਨਹੀਂ ਬਚਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਬਚਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਬਚਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਬਚਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bacāuṁdā", "f-sg": "nahīṁ bacāuṁdī", "m-pl": "nahīṁ bacāuṁde", "f-pl": "nahīṁ bacāuṁdīāṁ" }
+    - word: "pa-10451"
+      forms: { "m-sg": "ਨਹੀਂ ਬੀਤਦਾ", "f-sg": "ਨਹੀਂ ਬੀਤਦੀ", "m-pl": "ਨਹੀਂ ਬੀਤਦੇ", "f-pl": "ਨਹੀਂ ਬੀਤਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bītdā", "f-sg": "nahīṁ bītdī", "m-pl": "nahīṁ bītde", "f-pl": "nahīṁ bītdīāṁ" }
+    - word: "pa-10452"
+      forms: { "m-sg": "ਨਹੀਂ ਛੱਡਦਾ", "f-sg": "ਨਹੀਂ ਛੱਡਦੀ", "m-pl": "ਨਹੀਂ ਛੱਡਦੇ", "f-pl": "ਨਹੀਂ ਛੱਡਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chaḍḍadā", "f-sg": "nahīṁ chaḍḍadī", "m-pl": "nahīṁ chaḍḍade", "f-pl": "nahīṁ chaḍḍadīāṁ" }
+    - word: "pa-10453"
+      forms: { "m-sg": "ਨਹੀਂ ਜਿਊਂਦਾ", "f-sg": "ਨਹੀਂ ਜਿਊਂਦੀ", "m-pl": "ਨਹੀਂ ਜਿਊਂਦੇ", "f-pl": "ਨਹੀਂ ਜਿਊਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jiūṁdā", "f-sg": "nahīṁ jiūṁdī", "m-pl": "nahīṁ jiūṁde", "f-pl": "nahīṁ jiūṁdīāṁ" }
+    - word: "pa-10454"
+      forms: { "m-sg": "ਨਹੀਂ ਬਹਿੰਦਾ", "f-sg": "ਨਹੀਂ ਬਹਿੰਦੀ", "m-pl": "ਨਹੀਂ ਬਹਿੰਦੇ", "f-pl": "ਨਹੀਂ ਬਹਿੰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bahindā", "f-sg": "nahīṁ bahindī", "m-pl": "nahīṁ bahinde", "f-pl": "nahīṁ bahindīāṁ" }
+    - word: "pa-10455"
+      forms: { "m-sg": "ਨਹੀਂ ਪੁਆਉਂਦਾ", "f-sg": "ਨਹੀਂ ਪੁਆਉਂਦੀ", "m-pl": "ਨਹੀਂ ਪੁਆਉਂਦੇ", "f-pl": "ਨਹੀਂ ਪੁਆਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ puāuṁdā", "f-sg": "nahīṁ puāuṁdī", "m-pl": "nahīṁ puāuṁde", "f-pl": "nahīṁ puāuṁdīāṁ" }
+    - word: "pa-10456"
+      forms: { "m-sg": "ਨਹੀਂ ਘੱਲਦਾ", "f-sg": "ਨਹੀਂ ਘੱਲਦੀ", "m-pl": "ਨਹੀਂ ਘੱਲਦੇ", "f-pl": "ਨਹੀਂ ਘੱਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ghalladā", "f-sg": "nahīṁ ghalladī", "m-pl": "nahīṁ ghallade", "f-pl": "nahīṁ ghalladīāṁ" }
+    - word: "pa-10457"
+      forms: { "m-sg": "ਨਹੀਂ ਦੁਖਦਾ", "f-sg": "ਨਹੀਂ ਦੁਖਦੀ", "m-pl": "ਨਹੀਂ ਦੁਖਦੇ", "f-pl": "ਨਹੀਂ ਦੁਖਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dukhdā", "f-sg": "nahīṁ dukhdī", "m-pl": "nahīṁ dukhde", "f-pl": "nahīṁ dukhdīāṁ" }
+    - word: "pa-10458"
+      forms: { "m-sg": "ਨਹੀਂ ਵਧਦਾ", "f-sg": "ਨਹੀਂ ਵਧਦੀ", "m-pl": "ਨਹੀਂ ਵਧਦੇ", "f-pl": "ਨਹੀਂ ਵਧਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vadhdā", "f-sg": "nahīṁ vadhdī", "m-pl": "nahīṁ vadhde", "f-pl": "nahīṁ vadhdīāṁ" }
+    - word: "pa-10459"
+      forms: { "m-sg": "ਨਹੀਂ ਪੈਂਦਾ", "f-sg": "ਨਹੀਂ ਪੈਂਦੀ", "m-pl": "ਨਹੀਂ ਪੈਂਦੇ", "f-pl": "ਨਹੀਂ ਪੈਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ paiṁdā", "f-sg": "nahīṁ paiṁdī", "m-pl": "nahīṁ paiṁde", "f-pl": "nahīṁ paiṁdīāṁ" }
+    - word: "pa-10460"
+      forms: { "m-sg": "ਨਹੀਂ ਛੂਹਦਾ", "f-sg": "ਨਹੀਂ ਛੂਹਦੀ", "m-pl": "ਨਹੀਂ ਛੂਹਦੇ", "f-pl": "ਨਹੀਂ ਛੂਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chūhdā", "f-sg": "nahīṁ chūhdī", "m-pl": "nahīṁ chūhde", "f-pl": "nahīṁ chūhdīāṁ" }
+    - word: "pa-10461"
+      forms: { "m-sg": "ਨਹੀਂ ਜਰਦਾ", "f-sg": "ਨਹੀਂ ਜਰਦੀ", "m-pl": "ਨਹੀਂ ਜਰਦੇ", "f-pl": "ਨਹੀਂ ਜਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jardā", "f-sg": "nahīṁ jardī", "m-pl": "nahīṁ jarde", "f-pl": "nahīṁ jardīāṁ" }
+    - word: "pa-10462"
+      forms: { "m-sg": "ਨਹੀਂ ਪਰਤਦਾ", "f-sg": "ਨਹੀਂ ਪਰਤਦੀ", "m-pl": "ਨਹੀਂ ਪਰਤਦੇ", "f-pl": "ਨਹੀਂ ਪਰਤਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ partadā", "f-sg": "nahīṁ partadī", "m-pl": "nahīṁ partade", "f-pl": "nahīṁ partadīāṁ" }
+    - word: "pa-10463"
+      forms: { "m-sg": "ਨਹੀਂ ਸਿੰਜਦਾ", "f-sg": "ਨਹੀਂ ਸਿੰਜਦੀ", "m-pl": "ਨਹੀਂ ਸਿੰਜਦੇ", "f-pl": "ਨਹੀਂ ਸਿੰਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ siñjdā", "f-sg": "nahīṁ siñjdī", "m-pl": "nahīṁ siñjde", "f-pl": "nahīṁ siñjdīāṁ" }
+    - word: "pa-10465"
+      forms: { "m-sg": "ਨਹੀਂ ਕਰਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਕਰਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਕਰਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਕਰਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ karāuṁdā", "f-sg": "nahīṁ karāuṁdī", "m-pl": "nahīṁ karāuṁde", "f-pl": "nahīṁ karāuṁdīāṁ" }
+    - word: "pa-10466"
+      forms: { "m-sg": "ਨਹੀਂ ਵੱਢਦਾ", "f-sg": "ਨਹੀਂ ਵੱਢਦੀ", "m-pl": "ਨਹੀਂ ਵੱਢਦੇ", "f-pl": "ਨਹੀਂ ਵੱਢਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vaḍḍhadā", "f-sg": "nahīṁ vaḍḍhadī", "m-pl": "nahīṁ vaḍḍhade", "f-pl": "nahīṁ vaḍḍhadīāṁ" }
+    - word: "pa-10467"
+      forms: { "m-sg": "ਨਹੀਂ ਚੂਸਦਾ", "f-sg": "ਨਹੀਂ ਚੂਸਦੀ", "m-pl": "ਨਹੀਂ ਚੂਸਦੇ", "f-pl": "ਨਹੀਂ ਚੂਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cūsdā", "f-sg": "nahīṁ cūsdī", "m-pl": "nahīṁ cūsde", "f-pl": "nahīṁ cūsdīāṁ" }
+    - word: "pa-10468"
+      forms: { "m-sg": "ਨਹੀਂ ਥੁੱਕਦਾ", "f-sg": "ਨਹੀਂ ਥੁੱਕਦੀ", "m-pl": "ਨਹੀਂ ਥੁੱਕਦੇ", "f-pl": "ਨਹੀਂ ਥੁੱਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ thukkadā", "f-sg": "nahīṁ thukkadī", "m-pl": "nahīṁ thukkade", "f-pl": "nahīṁ thukkadīāṁ" }
+    - word: "pa-10469"
+      forms: { "m-sg": "ਨਹੀਂ ਮਰਦਾ", "f-sg": "ਨਹੀਂ ਮਰਦੀ", "m-pl": "ਨਹੀਂ ਮਰਦੇ", "f-pl": "ਨਹੀਂ ਮਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ mardā", "f-sg": "nahīṁ mardī", "m-pl": "nahīṁ marde", "f-pl": "nahīṁ mardīāṁ" }
+    - word: "pa-10470"
+      forms: { "m-sg": "ਨਹੀਂ ਮਾਰਦਾ", "f-sg": "ਨਹੀਂ ਮਾਰਦੀ", "m-pl": "ਨਹੀਂ ਮਾਰਦੇ", "f-pl": "ਨਹੀਂ ਮਾਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ mārdā", "f-sg": "nahīṁ mārdī", "m-pl": "nahīṁ mārde", "f-pl": "nahīṁ mārdīāṁ" }
+    - word: "pa-10471"
+      forms: { "m-sg": "ਨਹੀਂ ਲੜਦਾ", "f-sg": "ਨਹੀਂ ਲੜਦੀ", "m-pl": "ਨਹੀਂ ਲੜਦੇ", "f-pl": "ਨਹੀਂ ਲੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ laṛdā", "f-sg": "nahīṁ laṛdī", "m-pl": "nahīṁ laṛde", "f-pl": "nahīṁ laṛdīāṁ" }
+    - word: "pa-10472"
+      forms: { "m-sg": "ਨਹੀਂ ਸੁੰਘਦਾ", "f-sg": "ਨਹੀਂ ਸੁੰਘਦੀ", "m-pl": "ਨਹੀਂ ਸੁੰਘਦੇ", "f-pl": "ਨਹੀਂ ਸੁੰਘਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ suṅghdā", "f-sg": "nahīṁ suṅghdī", "m-pl": "nahīṁ suṅghde", "f-pl": "nahīṁ suṅghdīāṁ" }
+    - word: "pa-10473"
+      forms: { "m-sg": "ਨਹੀਂ ਡਰਦਾ", "f-sg": "ਨਹੀਂ ਡਰਦੀ", "m-pl": "ਨਹੀਂ ਡਰਦੇ", "f-pl": "ਨਹੀਂ ਡਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ḍardā", "f-sg": "nahīṁ ḍardī", "m-pl": "nahīṁ ḍarde", "f-pl": "nahīṁ ḍardīāṁ" }
+    - word: "pa-10474"
+      forms: { "m-sg": "ਨਹੀਂ ਫੂਕਦਾ", "f-sg": "ਨਹੀਂ ਫੂਕਦੀ", "m-pl": "ਨਹੀਂ ਫੂਕਦੇ", "f-pl": "ਨਹੀਂ ਫੂਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ phūkdā", "f-sg": "nahīṁ phūkdī", "m-pl": "nahīṁ phūkde", "f-pl": "nahīṁ phūkdīāṁ" }
+    - word: "pa-10475"
+      forms: { "m-sg": "ਨਹੀਂ ਗਿਣਦਾ", "f-sg": "ਨਹੀਂ ਗਿਣਦੀ", "m-pl": "ਨਹੀਂ ਗਿਣਦੇ", "f-pl": "ਨਹੀਂ ਗਿਣਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ giṇdā", "f-sg": "nahīṁ giṇdī", "m-pl": "nahīṁ giṇde", "f-pl": "nahīṁ giṇdīāṁ" }
+    - word: "pa-10476"
+      forms: { "m-sg": "ਨਹੀਂ ਤਾਰਦਾ", "f-sg": "ਨਹੀਂ ਤਾਰਦੀ", "m-pl": "ਨਹੀਂ ਤਾਰਦੇ", "f-pl": "ਨਹੀਂ ਤਾਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ tārdā", "f-sg": "nahīṁ tārdī", "m-pl": "nahīṁ tārde", "f-pl": "nahīṁ tārdīāṁ" }
+    - word: "pa-10477"
+      forms: { "m-sg": "ਨਹੀਂ ਵਗਦਾ", "f-sg": "ਨਹੀਂ ਵਗਦੀ", "m-pl": "ਨਹੀਂ ਵਗਦੇ", "f-pl": "ਨਹੀਂ ਵਗਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vagdā", "f-sg": "nahīṁ vagdī", "m-pl": "nahīṁ vagde", "f-pl": "nahīṁ vagdīāṁ" }
+    - word: "pa-10485"
+      forms: { "m-sg": "ਨਹੀਂ ਸਾੜਦਾ", "f-sg": "ਨਹੀਂ ਸਾੜਦੀ", "m-pl": "ਨਹੀਂ ਸਾੜਦੇ", "f-pl": "ਨਹੀਂ ਸਾੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sāṛdā", "f-sg": "nahīṁ sāṛdī", "m-pl": "nahīṁ sāṛde", "f-pl": "nahīṁ sāṛdīāṁ" }
+    - word: "pa-10486"
+      forms: { "m-sg": "ਨਹੀਂ ਮਲ਼ਦਾ", "f-sg": "ਨਹੀਂ ਮਲ਼ਦੀ", "m-pl": "ਨਹੀਂ ਮਲ਼ਦੇ", "f-pl": "ਨਹੀਂ ਮਲ਼ਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ maḷdā", "f-sg": "nahīṁ maḷdī", "m-pl": "nahīṁ maḷde", "f-pl": "nahīṁ maḷdīāṁ" }
+    - word: "pa-10489"
+      forms: { "m-sg": "ਨਹੀਂ ਕੁੱਟਦਾ", "f-sg": "ਨਹੀਂ ਕੁੱਟਦੀ", "m-pl": "ਨਹੀਂ ਕੁੱਟਦੇ", "f-pl": "ਨਹੀਂ ਕੁੱਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kuṭṭadā", "f-sg": "nahīṁ kuṭṭadī", "m-pl": "nahīṁ kuṭṭade", "f-pl": "nahīṁ kuṭṭadīāṁ" }
+    - word: "pa-10490"
+      forms: { "m-sg": "ਨਹੀਂ ਚੱਟਦਾ", "f-sg": "ਨਹੀਂ ਚੱਟਦੀ", "m-pl": "ਨਹੀਂ ਚੱਟਦੇ", "f-pl": "ਨਹੀਂ ਚੱਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ caṭṭadā", "f-sg": "nahīṁ caṭṭadī", "m-pl": "nahīṁ caṭṭade", "f-pl": "nahīṁ caṭṭadīāṁ" }
+    - word: "pa-10491"
+      forms: { "m-sg": "ਨਹੀਂ ਖੱਸਦਾ", "f-sg": "ਨਹੀਂ ਖੱਸਦੀ", "m-pl": "ਨਹੀਂ ਖੱਸਦੇ", "f-pl": "ਨਹੀਂ ਖੱਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ khassadā", "f-sg": "nahīṁ khassadī", "m-pl": "nahīṁ khassade", "f-pl": "nahīṁ khassadīāṁ" }
+    - word: "pa-10492"
+      forms: { "m-sg": "ਨਹੀਂ ਵੜਦਾ", "f-sg": "ਨਹੀਂ ਵੜਦੀ", "m-pl": "ਨਹੀਂ ਵੜਦੇ", "f-pl": "ਨਹੀਂ ਵੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vaṛdā", "f-sg": "nahīṁ vaṛdī", "m-pl": "nahīṁ vaṛde", "f-pl": "nahīṁ vaṛdīāṁ" }
+    - word: "pa-10493"
+      forms: { "m-sg": "ਨਹੀਂ ਦਿੱਸਦਾ", "f-sg": "ਨਹੀਂ ਦਿੱਸਦੀ", "m-pl": "ਨਹੀਂ ਦਿੱਸਦੇ", "f-pl": "ਨਹੀਂ ਦਿੱਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dissadā", "f-sg": "nahīṁ dissadī", "m-pl": "nahīṁ dissade", "f-pl": "nahīṁ dissadīāṁ" }
+    - word: "pa-10494"
+      forms: { "m-sg": "ਨਹੀਂ ਲੱਗਦਾ", "f-sg": "ਨਹੀਂ ਲੱਗਦੀ", "m-pl": "ਨਹੀਂ ਲੱਗਦੇ", "f-pl": "ਨਹੀਂ ਲੱਗਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ laggadā", "f-sg": "nahīṁ laggadī", "m-pl": "nahīṁ laggade", "f-pl": "nahīṁ laggadīāṁ" }
+    - word: "pa-10495"
+      forms: { "m-sg": "ਨਹੀਂ ਖੁਲ੍ਹਦਾ", "f-sg": "ਨਹੀਂ ਖੁਲ੍ਹਦੀ", "m-pl": "ਨਹੀਂ ਖੁਲ੍ਹਦੇ", "f-pl": "ਨਹੀਂ ਖੁਲ੍ਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ khulhdā", "f-sg": "nahīṁ khulhdī", "m-pl": "nahīṁ khulhde", "f-pl": "nahīṁ khulhdīāṁ" }
+    - word: "pa-10496"
+      forms: { "m-sg": "ਨਹੀਂ ਪੱਕਦਾ", "f-sg": "ਨਹੀਂ ਪੱਕਦੀ", "m-pl": "ਨਹੀਂ ਪੱਕਦੇ", "f-pl": "ਨਹੀਂ ਪੱਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pakkadā", "f-sg": "nahīṁ pakkadī", "m-pl": "nahīṁ pakkade", "f-pl": "nahīṁ pakkadīāṁ" }
+    - word: "pa-10497"
+      forms: { "m-sg": "ਨਹੀਂ ਬਣਦਾ", "f-sg": "ਨਹੀਂ ਬਣਦੀ", "m-pl": "ਨਹੀਂ ਬਣਦੇ", "f-pl": "ਨਹੀਂ ਬਣਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ baṇdā", "f-sg": "nahīṁ baṇdī", "m-pl": "nahīṁ baṇde", "f-pl": "nahīṁ baṇdīāṁ" }
+    - word: "pa-10498"
+      forms: { "m-sg": "ਨਹੀਂ ਲੋੜਦਾ", "f-sg": "ਨਹੀਂ ਲੋੜਦੀ", "m-pl": "ਨਹੀਂ ਲੋੜਦੇ", "f-pl": "ਨਹੀਂ ਲੋੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ loṛdā", "f-sg": "nahīṁ loṛdī", "m-pl": "nahīṁ loṛde", "f-pl": "nahīṁ loṛdīāṁ" }
+    - word: "pa-10499"
+      forms: { "m-sg": "ਨਹੀਂ ਦਿੱਸਦਾ", "f-sg": "ਨਹੀਂ ਦਿੱਸਦੀ", "m-pl": "ਨਹੀਂ ਦਿੱਸਦੇ", "f-pl": "ਨਹੀਂ ਦਿੱਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dissadā", "f-sg": "nahīṁ dissadī", "m-pl": "nahīṁ dissade", "f-pl": "nahīṁ dissadīāṁ" }
+    - word: "pa-11339"
+      forms: { "m-sg": "ਨਹੀਂ ਸੁਧਾਰਦਾ", "f-sg": "ਨਹੀਂ ਸੁਧਾਰਦੀ", "m-pl": "ਨਹੀਂ ਸੁਧਾਰਦੇ", "f-pl": "ਨਹੀਂ ਸੁਧਾਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sudhārdā", "f-sg": "nahīṁ sudhārdī", "m-pl": "nahīṁ sudhārde", "f-pl": "nahīṁ sudhārdīāṁ" }
+    - word: "pa-11340"
+      forms: { "m-sg": "ਨਹੀਂ ਸੁਧਰਦਾ", "f-sg": "ਨਹੀਂ ਸੁਧਰਦੀ", "m-pl": "ਨਹੀਂ ਸੁਧਰਦੇ", "f-pl": "ਨਹੀਂ ਸੁਧਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sudhradā", "f-sg": "nahīṁ sudhradī", "m-pl": "nahīṁ sudhrade", "f-pl": "nahīṁ sudhradīāṁ" }
+    - word: "pa-11341"
+      forms: { "m-sg": "ਨਹੀਂ ਵੱਜਦਾ", "f-sg": "ਨਹੀਂ ਵੱਜਦੀ", "m-pl": "ਨਹੀਂ ਵੱਜਦੇ", "f-pl": "ਨਹੀਂ ਵੱਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vajjadā", "f-sg": "nahīṁ vajjadī", "m-pl": "nahīṁ vajjade", "f-pl": "nahīṁ vajjadīāṁ" }
+    - word: "pa-11342"
+      forms: { "m-sg": "ਨਹੀਂ ਵਜਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਵਜਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਵਜਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਵਜਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vajāuṁdā", "f-sg": "nahīṁ vajāuṁdī", "m-pl": "nahīṁ vajāuṁde", "f-pl": "nahīṁ vajāuṁdīāṁ" }
+    - word: "pa-11343"
+      forms: { "m-sg": "ਨਹੀਂ ਵਢਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਵਢਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਵਢਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਵਢਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vaḍhāuṁdā", "f-sg": "nahīṁ vaḍhāuṁdī", "m-pl": "nahīṁ vaḍhāuṁde", "f-pl": "nahīṁ vaḍhāuṁdīāṁ" }
+    - word: "pa-11344"
+      forms: { "m-sg": "ਨਹੀਂ ਵਾੜਦਾ", "f-sg": "ਨਹੀਂ ਵਾੜਦੀ", "m-pl": "ਨਹੀਂ ਵਾੜਦੇ", "f-pl": "ਨਹੀਂ ਵਾੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vāṛdā", "f-sg": "nahīṁ vāṛdī", "m-pl": "nahīṁ vāṛde", "f-pl": "nahīṁ vāṛdīāṁ" }
+    - word: "pa-11346"
+      forms: { "m-sg": "ਨਹੀਂ ਛਕਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਛਕਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਛਕਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਛਕਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chakāuṁdā", "f-sg": "nahīṁ chakāuṁdī", "m-pl": "nahīṁ chakāuṁde", "f-pl": "nahīṁ chakāuṁdīāṁ" }
+    - word: "pa-11347"
+      forms: { "m-sg": "ਨਹੀਂ ਛਕਦਾ", "f-sg": "ਨਹੀਂ ਛਕਦੀ", "m-pl": "ਨਹੀਂ ਛਕਦੇ", "f-pl": "ਨਹੀਂ ਛਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chakdā", "f-sg": "nahīṁ chakdī", "m-pl": "nahīṁ chakde", "f-pl": "nahīṁ chakdīāṁ" }
+    - word: "pa-11348"
+      forms: { "m-sg": "ਨਹੀਂ ਪੱਛਦਾ", "f-sg": "ਨਹੀਂ ਪੱਛਦੀ", "m-pl": "ਨਹੀਂ ਪੱਛਦੇ", "f-pl": "ਨਹੀਂ ਪੱਛਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pacchadā", "f-sg": "nahīṁ pacchadī", "m-pl": "nahīṁ pacchade", "f-pl": "nahīṁ pacchadīāṁ" }
+    - word: "pa-11349"
+      forms: { "m-sg": "ਨਹੀਂ ਝਾੜਦਾ", "f-sg": "ਨਹੀਂ ਝਾੜਦੀ", "m-pl": "ਨਹੀਂ ਝਾੜਦੇ", "f-pl": "ਨਹੀਂ ਝਾੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jhāṛdā", "f-sg": "nahīṁ jhāṛdī", "m-pl": "nahīṁ jhāṛde", "f-pl": "nahīṁ jhāṛdīāṁ" }
+    - word: "pa-11350"
+      forms: { "m-sg": "ਨਹੀਂ ਸੁਆਰਦਾ", "f-sg": "ਨਹੀਂ ਸੁਆਰਦੀ", "m-pl": "ਨਹੀਂ ਸੁਆਰਦੇ", "f-pl": "ਨਹੀਂ ਸੁਆਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ suāradā", "f-sg": "nahīṁ suāradī", "m-pl": "nahīṁ suārade", "f-pl": "nahīṁ suāradīāṁ" }
+    - word: "pa-11351"
+      forms: { "m-sg": "ਨਹੀਂ ਸਿਕਦਾ", "f-sg": "ਨਹੀਂ ਸਿਕਦੀ", "m-pl": "ਨਹੀਂ ਸਿਕਦੇ", "f-pl": "ਨਹੀਂ ਸਿਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sikdā", "f-sg": "nahīṁ sikdī", "m-pl": "nahīṁ sikde", "f-pl": "nahīṁ sikdīāṁ" }
+    - word: "pa-11352"
+      forms: { "m-sg": "ਨਹੀਂ ਮਾਂਜਦਾ", "f-sg": "ਨਹੀਂ ਮਾਂਜਦੀ", "m-pl": "ਨਹੀਂ ਮਾਂਜਦੇ", "f-pl": "ਨਹੀਂ ਮਾਂਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ māṁjdā", "f-sg": "nahīṁ māṁjdī", "m-pl": "nahīṁ māṁjde", "f-pl": "nahīṁ māṁjdīāṁ" }
+    - word: "pa-11353"
+      forms: { "m-sg": "ਨਹੀਂ ਮਰਵਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਮਰਵਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਮਰਵਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਮਰਵਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ marvāuṁdā", "f-sg": "nahīṁ marvāuṁdī", "m-pl": "nahīṁ marvāuṁde", "f-pl": "nahīṁ marvāuṁdīāṁ" }
+    - word: "pa-11354"
+      forms: { "m-sg": "ਨਹੀਂ ਅੱਡਦਾ", "f-sg": "ਨਹੀਂ ਅੱਡਦੀ", "m-pl": "ਨਹੀਂ ਅੱਡਦੇ", "f-pl": "ਨਹੀਂ ਅੱਡਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ aḍḍadā", "f-sg": "nahīṁ aḍḍadī", "m-pl": "nahīṁ aḍḍade", "f-pl": "nahīṁ aḍḍadīāṁ" }
+    - word: "pa-11355"
+      forms: { "m-sg": "ਨਹੀਂ ਚਗਲ਼ਦਾ", "f-sg": "ਨਹੀਂ ਚਗਲ਼ਦੀ", "m-pl": "ਨਹੀਂ ਚਗਲ਼ਦੇ", "f-pl": "ਨਹੀਂ ਚਗਲ਼ਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cagḷadā", "f-sg": "nahīṁ cagḷadī", "m-pl": "nahīṁ cagḷade", "f-pl": "nahīṁ cagḷadīāṁ" }
+    - word: "pa-11356"
+      forms: { "m-sg": "ਨਹੀਂ ਮੰਡਦਾ", "f-sg": "ਨਹੀਂ ਮੰਡਦੀ", "m-pl": "ਨਹੀਂ ਮੰਡਦੇ", "f-pl": "ਨਹੀਂ ਮੰਡਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ maṇḍdā", "f-sg": "nahīṁ maṇḍdī", "m-pl": "nahīṁ maṇḍde", "f-pl": "nahīṁ maṇḍdīāṁ" }
+    - word: "pa-11357"
+      forms: { "m-sg": "ਨਹੀਂ ਖਿਡਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਖਿਡਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਖਿਡਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਖਿਡਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ khiḍāuṁdā", "f-sg": "nahīṁ khiḍāuṁdī", "m-pl": "nahīṁ khiḍāuṁde", "f-pl": "nahīṁ khiḍāuṁdīāṁ" }
+    - word: "pa-11358"
+      forms: { "m-sg": "ਨਹੀਂ ਘਲਵਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਘਲਵਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਘਲਵਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਘਲਵਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ghalvāuṁdā", "f-sg": "nahīṁ ghalvāuṁdī", "m-pl": "nahīṁ ghalvāuṁde", "f-pl": "nahīṁ ghalvāuṁdīāṁ" }
+    - word: "pa-11359"
+      forms: { "m-sg": "ਨਹੀਂ ਖੋਤਦਾ", "f-sg": "ਨਹੀਂ ਖੋਤਦੀ", "m-pl": "ਨਹੀਂ ਖੋਤਦੇ", "f-pl": "ਨਹੀਂ ਖੋਤਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ khotdā", "f-sg": "nahīṁ khotdī", "m-pl": "nahīṁ khotde", "f-pl": "nahīṁ khotdīāṁ" }
+    - word: "pa-11360"
+      forms: { "m-sg": "ਨਹੀਂ ਢੋਂਦਾ", "f-sg": "ਨਹੀਂ ਢੋਂਦੀ", "m-pl": "ਨਹੀਂ ਢੋਂਦੇ", "f-pl": "ਨਹੀਂ ਢੋਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ḍhoṁdā", "f-sg": "nahīṁ ḍhoṁdī", "m-pl": "nahīṁ ḍhoṁde", "f-pl": "nahīṁ ḍhoṁdīāṁ" }
+    - word: "pa-11361"
+      forms: { "m-sg": "ਨਹੀਂ ਹਿਲਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਹਿਲਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਹਿਲਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਹਿਲਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ hilāuṁdā", "f-sg": "nahīṁ hilāuṁdī", "m-pl": "nahīṁ hilāuṁde", "f-pl": "nahīṁ hilāuṁdīāṁ" }
+    - word: "pa-11362"
+      forms: { "m-sg": "ਨਹੀਂ ਹਿੱਲਦਾ", "f-sg": "ਨਹੀਂ ਹਿੱਲਦੀ", "m-pl": "ਨਹੀਂ ਹਿੱਲਦੇ", "f-pl": "ਨਹੀਂ ਹਿੱਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ hilladā", "f-sg": "nahīṁ hilladī", "m-pl": "nahīṁ hillade", "f-pl": "nahīṁ hilladīāṁ" }
+    - word: "pa-11363"
+      forms: { "m-sg": "ਨਹੀਂ ਹਿਲ਼ਦਾ", "f-sg": "ਨਹੀਂ ਹਿਲ਼ਦੀ", "m-pl": "ਨਹੀਂ ਹਿਲ਼ਦੇ", "f-pl": "ਨਹੀਂ ਹਿਲ਼ਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ hiḷdā", "f-sg": "nahīṁ hiḷdī", "m-pl": "nahīṁ hiḷde", "f-pl": "nahīṁ hiḷdīāṁ" }
+    - word: "pa-11364"
+      forms: { "m-sg": "ਨਹੀਂ ਕੁੱਦਦਾ", "f-sg": "ਨਹੀਂ ਕੁੱਦਦੀ", "m-pl": "ਨਹੀਂ ਕੁੱਦਦੇ", "f-pl": "ਨਹੀਂ ਕੁੱਦਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kuddadā", "f-sg": "nahīṁ kuddadī", "m-pl": "nahīṁ kuddade", "f-pl": "nahīṁ kuddadīāṁ" }
+    - word: "pa-11365"
+      forms: { "m-sg": "ਨਹੀਂ ਨਿਭਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਨਿਭਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਨਿਭਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਨਿਭਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ nibhāuṁdā", "f-sg": "nahīṁ nibhāuṁdī", "m-pl": "nahīṁ nibhāuṁde", "f-pl": "nahīṁ nibhāuṁdīāṁ" }
+    - word: "pa-11366"
+      forms: { "m-sg": "ਨਹੀਂ ਡੁੱਬਦਾ", "f-sg": "ਨਹੀਂ ਡੁੱਬਦੀ", "m-pl": "ਨਹੀਂ ਡੁੱਬਦੇ", "f-pl": "ਨਹੀਂ ਡੁੱਬਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ḍubbadā", "f-sg": "nahīṁ ḍubbadī", "m-pl": "nahīṁ ḍubbade", "f-pl": "nahīṁ ḍubbadīāṁ" }
+    - word: "pa-11367"
+      forms: { "m-sg": "ਨਹੀਂ ਸਹਾਰਦਾ", "f-sg": "ਨਹੀਂ ਸਹਾਰਦੀ", "m-pl": "ਨਹੀਂ ਸਹਾਰਦੇ", "f-pl": "ਨਹੀਂ ਸਹਾਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sahārdā", "f-sg": "nahīṁ sahārdī", "m-pl": "nahīṁ sahārde", "f-pl": "nahīṁ sahārdīāṁ" }
+    - word: "pa-11368"
+      forms: { "m-sg": "ਨਹੀਂ ਬੁਲਵਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਬੁਲਵਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਬੁਲਵਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਬੁਲਵਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bulvāuṁdā", "f-sg": "nahīṁ bulvāuṁdī", "m-pl": "nahīṁ bulvāuṁde", "f-pl": "nahīṁ bulvāuṁdīāṁ" }
+    - word: "pa-11369"
+      forms: { "m-sg": "ਨਹੀਂ ਤਰਦਾ", "f-sg": "ਨਹੀਂ ਤਰਦੀ", "m-pl": "ਨਹੀਂ ਤਰਦੇ", "f-pl": "ਨਹੀਂ ਤਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ tardā", "f-sg": "nahīṁ tardī", "m-pl": "nahīṁ tarde", "f-pl": "nahīṁ tardīāṁ" }
+    - word: "pa-11370"
+      forms: { "m-sg": "ਨਹੀਂ ਵੱਸਦਾ", "f-sg": "ਨਹੀਂ ਵੱਸਦੀ", "m-pl": "ਨਹੀਂ ਵੱਸਦੇ", "f-pl": "ਨਹੀਂ ਵੱਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vassadā", "f-sg": "nahīṁ vassadī", "m-pl": "nahīṁ vassade", "f-pl": "nahīṁ vassadīāṁ" }
+    - word: "pa-11371"
+      forms: { "m-sg": "ਨਹੀਂ ਭਰਦਾ", "f-sg": "ਨਹੀਂ ਭਰਦੀ", "m-pl": "ਨਹੀਂ ਭਰਦੇ", "f-pl": "ਨਹੀਂ ਭਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bhardā", "f-sg": "nahīṁ bhardī", "m-pl": "nahīṁ bharde", "f-pl": "nahīṁ bhardīāṁ" }
+    - word: "pa-11372"
+      forms: { "m-sg": "ਨਹੀਂ ਝੁੱਲਦਾ", "f-sg": "ਨਹੀਂ ਝੁੱਲਦੀ", "m-pl": "ਨਹੀਂ ਝੁੱਲਦੇ", "f-pl": "ਨਹੀਂ ਝੁੱਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jhulladā", "f-sg": "nahīṁ jhulladī", "m-pl": "nahīṁ jhullade", "f-pl": "nahīṁ jhulladīāṁ" }
+    - word: "pa-11373"
+      forms: { "m-sg": "ਨਹੀਂ ਦੱਬਦਾ", "f-sg": "ਨਹੀਂ ਦੱਬਦੀ", "m-pl": "ਨਹੀਂ ਦੱਬਦੇ", "f-pl": "ਨਹੀਂ ਦੱਬਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dabbadā", "f-sg": "nahīṁ dabbadī", "m-pl": "nahīṁ dabbade", "f-pl": "nahīṁ dabbadīāṁ" }
+    - word: "pa-11374"
+      forms: { "m-sg": "ਨਹੀਂ ਚੁੰਮਦਾ", "f-sg": "ਨਹੀਂ ਚੁੰਮਦੀ", "m-pl": "ਨਹੀਂ ਚੁੰਮਦੇ", "f-pl": "ਨਹੀਂ ਚੁੰਮਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cummdā", "f-sg": "nahīṁ cummdī", "m-pl": "nahīṁ cummde", "f-pl": "nahīṁ cummdīāṁ" }
+    - word: "pa-11375"
+      forms: { "m-sg": "ਨਹੀਂ ਸੋਖਦਾ", "f-sg": "ਨਹੀਂ ਸੋਖਦੀ", "m-pl": "ਨਹੀਂ ਸੋਖਦੇ", "f-pl": "ਨਹੀਂ ਸੋਖਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sokhdā", "f-sg": "nahīṁ sokhdī", "m-pl": "nahīṁ sokhde", "f-pl": "nahīṁ sokhdīāṁ" }
+    - word: "pa-11376"
+      forms: { "m-sg": "ਨਹੀਂ ਗੰਢਦਾ", "f-sg": "ਨਹੀਂ ਗੰਢਦੀ", "m-pl": "ਨਹੀਂ ਗੰਢਦੇ", "f-pl": "ਨਹੀਂ ਗੰਢਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ gaṇḍhdā", "f-sg": "nahīṁ gaṇḍhdī", "m-pl": "nahīṁ gaṇḍhde", "f-pl": "nahīṁ gaṇḍhdīāṁ" }
+    - word: "pa-11377"
+      forms: { "m-sg": "ਨਹੀਂ ਫ਼ਰਮਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਫ਼ਰਮਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਫ਼ਰਮਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਫ਼ਰਮਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ farmāuṁdā", "f-sg": "nahīṁ farmāuṁdī", "m-pl": "nahīṁ farmāuṁde", "f-pl": "nahīṁ farmāuṁdīāṁ" }
+    - word: "pa-11378"
+      forms: { "m-sg": "ਨਹੀਂ ਭਾਲ਼ਦਾ", "f-sg": "ਨਹੀਂ ਭਾਲ਼ਦੀ", "m-pl": "ਨਹੀਂ ਭਾਲ਼ਦੇ", "f-pl": "ਨਹੀਂ ਭਾਲ਼ਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bhāḷdā", "f-sg": "nahīṁ bhāḷdī", "m-pl": "nahīṁ bhāḷde", "f-pl": "nahīṁ bhāḷdīāṁ" }
+    - word: "pa-11379"
+      forms: { "m-sg": "ਨਹੀਂ ਬਲ਼ਦਾ", "f-sg": "ਨਹੀਂ ਬਲ਼ਦੀ", "m-pl": "ਨਹੀਂ ਬਲ਼ਦੇ", "f-pl": "ਨਹੀਂ ਬਲ਼ਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ baḷdā", "f-sg": "nahīṁ baḷdī", "m-pl": "nahīṁ baḷde", "f-pl": "nahīṁ baḷdīāṁ" }
+    - word: "pa-11380"
+      forms: { "m-sg": "ਨਹੀਂ ਪੁਣਦਾ", "f-sg": "ਨਹੀਂ ਪੁਣਦੀ", "m-pl": "ਨਹੀਂ ਪੁਣਦੇ", "f-pl": "ਨਹੀਂ ਪੁਣਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ puṇdā", "f-sg": "nahīṁ puṇdī", "m-pl": "nahīṁ puṇde", "f-pl": "nahīṁ puṇdīāṁ" }
+    - word: "pa-11381"
+      forms: { "m-sg": "ਨਹੀਂ ਖੱਟਦਾ", "f-sg": "ਨਹੀਂ ਖੱਟਦੀ", "m-pl": "ਨਹੀਂ ਖੱਟਦੇ", "f-pl": "ਨਹੀਂ ਖੱਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ khaṭṭadā", "f-sg": "nahīṁ khaṭṭadī", "m-pl": "nahīṁ khaṭṭade", "f-pl": "nahīṁ khaṭṭadīāṁ" }
+    - word: "pa-11382"
+      forms: { "m-sg": "ਨਹੀਂ ਪੱਘਰਦਾ", "f-sg": "ਨਹੀਂ ਪੱਘਰਦੀ", "m-pl": "ਨਹੀਂ ਪੱਘਰਦੇ", "f-pl": "ਨਹੀਂ ਪੱਘਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pagghardā", "f-sg": "nahīṁ pagghardī", "m-pl": "nahīṁ paggharde", "f-pl": "nahīṁ pagghardīāṁ" }
+    - word: "pa-11383"
+      forms: { "m-sg": "ਨਹੀਂ ਤਪਦਾ", "f-sg": "ਨਹੀਂ ਤਪਦੀ", "m-pl": "ਨਹੀਂ ਤਪਦੇ", "f-pl": "ਨਹੀਂ ਤਪਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ tapdā", "f-sg": "nahīṁ tapdī", "m-pl": "nahīṁ tapde", "f-pl": "nahīṁ tapdīāṁ" }
+    - word: "pa-11384"
+      forms: { "m-sg": "ਨਹੀਂ ਝੂਟਦਾ", "f-sg": "ਨਹੀਂ ਝੂਟਦੀ", "m-pl": "ਨਹੀਂ ਝੂਟਦੇ", "f-pl": "ਨਹੀਂ ਝੂਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jhūṭdā", "f-sg": "nahīṁ jhūṭdī", "m-pl": "nahīṁ jhūṭde", "f-pl": "nahīṁ jhūṭdīāṁ" }
+    - word: "pa-11385"
+      forms: { "m-sg": "ਨਹੀਂ ਸਿੱਕਦਾ", "f-sg": "ਨਹੀਂ ਸਿੱਕਦੀ", "m-pl": "ਨਹੀਂ ਸਿੱਕਦੇ", "f-pl": "ਨਹੀਂ ਸਿੱਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sikkadā", "f-sg": "nahīṁ sikkadī", "m-pl": "nahīṁ sikkade", "f-pl": "nahīṁ sikkadīāṁ" }
+    - word: "pa-11386"
+      forms: { "m-sg": "ਨਹੀਂ ਉਬਾਕਦਾ", "f-sg": "ਨਹੀਂ ਉਬਾਕਦੀ", "m-pl": "ਨਹੀਂ ਉਬਾਕਦੇ", "f-pl": "ਨਹੀਂ ਉਬਾਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ubākdā", "f-sg": "nahīṁ ubākdī", "m-pl": "nahīṁ ubākde", "f-pl": "nahīṁ ubākdīāṁ" }
+    - word: "pa-11387"
+      forms: { "m-sg": "ਨਹੀਂ ਪਰਖਦਾ", "f-sg": "ਨਹੀਂ ਪਰਖਦੀ", "m-pl": "ਨਹੀਂ ਪਰਖਦੇ", "f-pl": "ਨਹੀਂ ਪਰਖਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ parkhadā", "f-sg": "nahīṁ parkhadī", "m-pl": "nahīṁ parkhade", "f-pl": "nahīṁ parkhadīāṁ" }
+    - word: "pa-11388"
+      forms: { "m-sg": "ਨਹੀਂ ਫੁਲਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਫੁਲਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਫੁਲਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਫੁਲਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ phulāuṁdā", "f-sg": "nahīṁ phulāuṁdī", "m-pl": "nahīṁ phulāuṁde", "f-pl": "nahīṁ phulāuṁdīāṁ" }
+    - word: "pa-11389"
+      forms: { "m-sg": "ਨਹੀਂ ਤਭਕਦਾ", "f-sg": "ਨਹੀਂ ਤਭਕਦੀ", "m-pl": "ਨਹੀਂ ਤਭਕਦੇ", "f-pl": "ਨਹੀਂ ਤਭਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ tabhkadā", "f-sg": "nahīṁ tabhkadī", "m-pl": "nahīṁ tabhkade", "f-pl": "nahīṁ tabhkadīāṁ" }
+    - word: "pa-11390"
+      forms: { "m-sg": "ਨਹੀਂ ਚੌਂਕਦਾ", "f-sg": "ਨਹੀਂ ਚੌਂਕਦੀ", "m-pl": "ਨਹੀਂ ਚੌਂਕਦੇ", "f-pl": "ਨਹੀਂ ਚੌਂਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cauṁkdā", "f-sg": "nahīṁ cauṁkdī", "m-pl": "nahīṁ cauṁkde", "f-pl": "nahīṁ cauṁkdīāṁ" }
+    - word: "pa-11391"
+      forms: { "m-sg": "ਨਹੀਂ ਚਮਕਦਾ", "f-sg": "ਨਹੀਂ ਚਮਕਦੀ", "m-pl": "ਨਹੀਂ ਚਮਕਦੇ", "f-pl": "ਨਹੀਂ ਚਮਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ camkadā", "f-sg": "nahīṁ camkadī", "m-pl": "nahīṁ camkade", "f-pl": "nahīṁ camkadīāṁ" }
+    - word: "pa-11392"
+      forms: { "m-sg": "ਨਹੀਂ ਥਰਕਦਾ", "f-sg": "ਨਹੀਂ ਥਰਕਦੀ", "m-pl": "ਨਹੀਂ ਥਰਕਦੇ", "f-pl": "ਨਹੀਂ ਥਰਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ tharkadā", "f-sg": "nahīṁ tharkadī", "m-pl": "nahīṁ tharkade", "f-pl": "nahīṁ tharkadīāṁ" }
+    - word: "pa-11393"
+      forms: { "m-sg": "ਨਹੀਂ ਉੱਗਲ਼ਦਾ", "f-sg": "ਨਹੀਂ ਉੱਗਲ਼ਦੀ", "m-pl": "ਨਹੀਂ ਉੱਗਲ਼ਦੇ", "f-pl": "ਨਹੀਂ ਉੱਗਲ਼ਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ uggaḷdā", "f-sg": "nahīṁ uggaḷdī", "m-pl": "nahīṁ uggaḷde", "f-pl": "nahīṁ uggaḷdīāṁ" }
+    - word: "pa-11394"
+      forms: { "m-sg": "ਨਹੀਂ ਪਹਿਨਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਪਹਿਨਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਪਹਿਨਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਪਹਿਨਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pahināuṁdā", "f-sg": "nahīṁ pahināuṁdī", "m-pl": "nahīṁ pahināuṁde", "f-pl": "nahīṁ pahināuṁdīāṁ" }
+    - word: "pa-11395"
+      forms: { "m-sg": "ਨਹੀਂ ਗੋਡਦਾ", "f-sg": "ਨਹੀਂ ਗੋਡਦੀ", "m-pl": "ਨਹੀਂ ਗੋਡਦੇ", "f-pl": "ਨਹੀਂ ਗੋਡਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ goḍdā", "f-sg": "nahīṁ goḍdī", "m-pl": "nahīṁ goḍde", "f-pl": "nahīṁ goḍdīāṁ" }
+    - word: "pa-11396"
+      forms: { "m-sg": "ਨਹੀਂ ਰੱਜਦਾ", "f-sg": "ਨਹੀਂ ਰੱਜਦੀ", "m-pl": "ਨਹੀਂ ਰੱਜਦੇ", "f-pl": "ਨਹੀਂ ਰੱਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ rajjadā", "f-sg": "nahīṁ rajjadī", "m-pl": "nahīṁ rajjade", "f-pl": "nahīṁ rajjadīāṁ" }
+    - word: "pa-11397"
+      forms: { "m-sg": "ਨਹੀਂ ਸੁੰਗੜਦਾ", "f-sg": "ਨਹੀਂ ਸੁੰਗੜਦੀ", "m-pl": "ਨਹੀਂ ਸੁੰਗੜਦੇ", "f-pl": "ਨਹੀਂ ਸੁੰਗੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ suṅgṛadā", "f-sg": "nahīṁ suṅgṛadī", "m-pl": "nahīṁ suṅgṛade", "f-pl": "nahīṁ suṅgṛadīāṁ" }
+    - word: "pa-11398"
+      forms: { "m-sg": "ਨਹੀਂ ਛੁਪਦਾ", "f-sg": "ਨਹੀਂ ਛੁਪਦੀ", "m-pl": "ਨਹੀਂ ਛੁਪਦੇ", "f-pl": "ਨਹੀਂ ਛੁਪਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chupdā", "f-sg": "nahīṁ chupdī", "m-pl": "nahīṁ chupde", "f-pl": "nahīṁ chupdīāṁ" }
+    - word: "pa-11399"
+      forms: { "m-sg": "ਨਹੀਂ ਲੁੱਟਦਾ", "f-sg": "ਨਹੀਂ ਲੁੱਟਦੀ", "m-pl": "ਨਹੀਂ ਲੁੱਟਦੇ", "f-pl": "ਨਹੀਂ ਲੁੱਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ luṭṭadā", "f-sg": "nahīṁ luṭṭadī", "m-pl": "nahīṁ luṭṭade", "f-pl": "nahīṁ luṭṭadīāṁ" }
+    - word: "pa-11400"
+      forms: { "m-sg": "ਨਹੀਂ ਲੁਟਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਲੁਟਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਲੁਟਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਲੁਟਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ luṭāuṁdā", "f-sg": "nahīṁ luṭāuṁdī", "m-pl": "nahīṁ luṭāuṁde", "f-pl": "nahīṁ luṭāuṁdīāṁ" }
+    - word: "pa-11401"
+      forms: { "m-sg": "ਨਹੀਂ ਪਛਾਣਦਾ", "f-sg": "ਨਹੀਂ ਪਛਾਣਦੀ", "m-pl": "ਨਹੀਂ ਪਛਾਣਦੇ", "f-pl": "ਨਹੀਂ ਪਛਾਣਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pachāṇdā", "f-sg": "nahīṁ pachāṇdī", "m-pl": "nahīṁ pachāṇde", "f-pl": "nahīṁ pachāṇdīāṁ" }
+    - word: "pa-11402"
+      forms: { "m-sg": "ਨਹੀਂ ਰਾਹਦਾ", "f-sg": "ਨਹੀਂ ਰਾਹਦੀ", "m-pl": "ਨਹੀਂ ਰਾਹਦੇ", "f-pl": "ਨਹੀਂ ਰਾਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ rāhdā", "f-sg": "nahīṁ rāhdī", "m-pl": "nahīṁ rāhde", "f-pl": "nahīṁ rāhdīāṁ" }
+    - word: "pa-11403"
+      forms: { "m-sg": "ਨਹੀਂ ਜੂਝਦਾ", "f-sg": "ਨਹੀਂ ਜੂਝਦੀ", "m-pl": "ਨਹੀਂ ਜੂਝਦੇ", "f-pl": "ਨਹੀਂ ਜੂਝਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jūjhdā", "f-sg": "nahīṁ jūjhdī", "m-pl": "nahīṁ jūjhde", "f-pl": "nahīṁ jūjhdīāṁ" }
+    - word: "pa-11404"
+      forms: { "m-sg": "ਨਹੀਂ ਨੱਥਦਾ", "f-sg": "ਨਹੀਂ ਨੱਥਦੀ", "m-pl": "ਨਹੀਂ ਨੱਥਦੇ", "f-pl": "ਨਹੀਂ ਨੱਥਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ natthadā", "f-sg": "nahīṁ natthadī", "m-pl": "nahīṁ natthade", "f-pl": "nahīṁ natthadīāṁ" }
+    - word: "pa-11405"
+      forms: { "m-sg": "ਨਹੀਂ ਉਮਡਦਾ", "f-sg": "ਨਹੀਂ ਉਮਡਦੀ", "m-pl": "ਨਹੀਂ ਉਮਡਦੇ", "f-pl": "ਨਹੀਂ ਉਮਡਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ umaḍdā", "f-sg": "nahīṁ umaḍdī", "m-pl": "nahīṁ umaḍde", "f-pl": "nahīṁ umaḍdīāṁ" }
+    - word: "pa-11406"
+      forms: { "m-sg": "ਨਹੀਂ ਛਾਪਦਾ", "f-sg": "ਨਹੀਂ ਛਾਪਦੀ", "m-pl": "ਨਹੀਂ ਛਾਪਦੇ", "f-pl": "ਨਹੀਂ ਛਾਪਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chāpdā", "f-sg": "nahīṁ chāpdī", "m-pl": "nahīṁ chāpde", "f-pl": "nahīṁ chāpdīāṁ" }
+    - word: "pa-11407"
+      forms: { "m-sg": "ਨਹੀਂ ਛਿਪਦਾ", "f-sg": "ਨਹੀਂ ਛਿਪਦੀ", "m-pl": "ਨਹੀਂ ਛਿਪਦੇ", "f-pl": "ਨਹੀਂ ਛਿਪਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chipdā", "f-sg": "nahīṁ chipdī", "m-pl": "nahīṁ chipde", "f-pl": "nahīṁ chipdīāṁ" }
+    - word: "pa-11408"
+      forms: { "m-sg": "ਨਹੀਂ ਠੱਗਦਾ", "f-sg": "ਨਹੀਂ ਠੱਗਦੀ", "m-pl": "ਨਹੀਂ ਠੱਗਦੇ", "f-pl": "ਨਹੀਂ ਠੱਗਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ṭhaggadā", "f-sg": "nahīṁ ṭhaggadī", "m-pl": "nahīṁ ṭhaggade", "f-pl": "nahīṁ ṭhaggadīāṁ" }
+    - word: "pa-11496"
+      forms: { "m-sg": "ਨਹੀਂ ਛੁੱਟਦਾ", "f-sg": "ਨਹੀਂ ਛੁੱਟਦੀ", "m-pl": "ਨਹੀਂ ਛੁੱਟਦੇ", "f-pl": "ਨਹੀਂ ਛੁੱਟਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chuṭṭadā", "f-sg": "nahīṁ chuṭṭadī", "m-pl": "nahīṁ chuṭṭade", "f-pl": "nahīṁ chuṭṭadīāṁ" }
+    - word: "pa-11497"
+      forms: { "m-sg": "ਨਹੀਂ ਗਹਿੰਦਾ", "f-sg": "ਨਹੀਂ ਗਹਿੰਦੀ", "m-pl": "ਨਹੀਂ ਗਹਿੰਦੇ", "f-pl": "ਨਹੀਂ ਗਹਿੰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ gahindā", "f-sg": "nahīṁ gahindī", "m-pl": "nahīṁ gahinde", "f-pl": "nahīṁ gahindīāṁ" }
+    - word: "pa-11498"
+      forms: { "m-sg": "ਨਹੀਂ ਸਾਧਦਾ", "f-sg": "ਨਹੀਂ ਸਾਧਦੀ", "m-pl": "ਨਹੀਂ ਸਾਧਦੇ", "f-pl": "ਨਹੀਂ ਸਾਧਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sādhdā", "f-sg": "nahīṁ sādhdī", "m-pl": "nahīṁ sādhde", "f-pl": "nahīṁ sādhdīāṁ" }
+    - word: "pa-11499"
+      forms: { "m-sg": "ਨਹੀਂ ਘਸਦਾ", "f-sg": "ਨਹੀਂ ਘਸਦੀ", "m-pl": "ਨਹੀਂ ਘਸਦੇ", "f-pl": "ਨਹੀਂ ਘਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ghasdā", "f-sg": "nahīṁ ghasdī", "m-pl": "nahīṁ ghasde", "f-pl": "nahīṁ ghasdīāṁ" }
+    - word: "pa-11500"
+      forms: { "m-sg": "ਨਹੀਂ ਕੱਪਦਾ", "f-sg": "ਨਹੀਂ ਕੱਪਦੀ", "m-pl": "ਨਹੀਂ ਕੱਪਦੇ", "f-pl": "ਨਹੀਂ ਕੱਪਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kappadā", "f-sg": "nahīṁ kappadī", "m-pl": "nahīṁ kappade", "f-pl": "nahīṁ kappadīāṁ" }
+    - word: "pa-11501"
+      forms: { "m-sg": "ਨਹੀਂ ਕਿਰਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਕਿਰਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਕਿਰਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਕਿਰਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kirāuṁdā", "f-sg": "nahīṁ kirāuṁdī", "m-pl": "nahīṁ kirāuṁde", "f-pl": "nahīṁ kirāuṁdīāṁ" }
+    - word: "pa-11502"
+      forms: { "m-sg": "ਨਹੀਂ ਕਿਰਦਾ", "f-sg": "ਨਹੀਂ ਕਿਰਦੀ", "m-pl": "ਨਹੀਂ ਕਿਰਦੇ", "f-pl": "ਨਹੀਂ ਕਿਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kirdā", "f-sg": "nahīṁ kirdī", "m-pl": "nahīṁ kirde", "f-pl": "nahīṁ kirdīāṁ" }
+    - word: "pa-11503"
+      forms: { "m-sg": "ਨਹੀਂ ਛਡਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਛਡਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਛਡਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਛਡਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chaḍāuṁdā", "f-sg": "nahīṁ chaḍāuṁdī", "m-pl": "nahīṁ chaḍāuṁde", "f-pl": "nahīṁ chaḍāuṁdīāṁ" }
+    - word: "pa-11504"
+      forms: { "m-sg": "ਨਹੀਂ ਕਤਰਦਾ", "f-sg": "ਨਹੀਂ ਕਤਰਦੀ", "m-pl": "ਨਹੀਂ ਕਤਰਦੇ", "f-pl": "ਨਹੀਂ ਕਤਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ katradā", "f-sg": "nahīṁ katradī", "m-pl": "nahīṁ katrade", "f-pl": "nahīṁ katradīāṁ" }
+    - word: "pa-11505"
+      forms: { "m-sg": "ਨਹੀਂ ਚੂਰਦਾ", "f-sg": "ਨਹੀਂ ਚੂਰਦੀ", "m-pl": "ਨਹੀਂ ਚੂਰਦੇ", "f-pl": "ਨਹੀਂ ਚੂਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cūrdā", "f-sg": "nahīṁ cūrdī", "m-pl": "nahīṁ cūrde", "f-pl": "nahīṁ cūrdīāṁ" }
+    - word: "pa-11506"
+      forms: { "m-sg": "ਨਹੀਂ ਜਤਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਜਤਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਜਤਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਜਤਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jatāuṁdā", "f-sg": "nahīṁ jatāuṁdī", "m-pl": "nahīṁ jatāuṁde", "f-pl": "nahīṁ jatāuṁdīāṁ" }
+    - word: "pa-11507"
+      forms: { "m-sg": "ਨਹੀਂ ਨੱਸਦਾ", "f-sg": "ਨਹੀਂ ਨੱਸਦੀ", "m-pl": "ਨਹੀਂ ਨੱਸਦੇ", "f-pl": "ਨਹੀਂ ਨੱਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ nassadā", "f-sg": "nahīṁ nassadī", "m-pl": "nahīṁ nassade", "f-pl": "nahīṁ nassadīāṁ" }
+    - word: "pa-11508"
+      forms: { "m-sg": "ਨਹੀਂ ਛਿੱਕਦਾ", "f-sg": "ਨਹੀਂ ਛਿੱਕਦੀ", "m-pl": "ਨਹੀਂ ਛਿੱਕਦੇ", "f-pl": "ਨਹੀਂ ਛਿੱਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ chikkadā", "f-sg": "nahīṁ chikkadī", "m-pl": "nahīṁ chikkade", "f-pl": "nahīṁ chikkadīāṁ" }
+    - word: "pa-11509"
+      forms: { "m-sg": "ਨਹੀਂ ਵਖਾਣਦਾ", "f-sg": "ਨਹੀਂ ਵਖਾਣਦੀ", "m-pl": "ਨਹੀਂ ਵਖਾਣਦੇ", "f-pl": "ਨਹੀਂ ਵਖਾਣਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vakhāṇdā", "f-sg": "nahīṁ vakhāṇdī", "m-pl": "nahīṁ vakhāṇde", "f-pl": "nahīṁ vakhāṇdīāṁ" }
+    - word: "pa-11511"
+      forms: { "m-sg": "ਨਹੀਂ ਜਮਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਜਮਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਜਮਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਜਮਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jamāuṁdā", "f-sg": "nahīṁ jamāuṁdī", "m-pl": "nahīṁ jamāuṁde", "f-pl": "nahīṁ jamāuṁdīāṁ" }
+    - word: "pa-11512"
+      forms: { "m-sg": "ਨਹੀਂ ਸਿੱਜਦਾ", "f-sg": "ਨਹੀਂ ਸਿੱਜਦੀ", "m-pl": "ਨਹੀਂ ਸਿੱਜਦੇ", "f-pl": "ਨਹੀਂ ਸਿੱਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sijjadā", "f-sg": "nahīṁ sijjadī", "m-pl": "nahīṁ sijjade", "f-pl": "nahīṁ sijjadīāṁ" }
+    - word: "pa-11513"
+      forms: { "m-sg": "ਨਹੀਂ ਧਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਧਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਧਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਧਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dhāuṁdā", "f-sg": "nahīṁ dhāuṁdī", "m-pl": "nahīṁ dhāuṁde", "f-pl": "nahīṁ dhāuṁdīāṁ" }
+    - word: "pa-11514"
+      forms: { "m-sg": "ਨਹੀਂ ਪਾਲਦਾ", "f-sg": "ਨਹੀਂ ਪਾਲਦੀ", "m-pl": "ਨਹੀਂ ਪਾਲਦੇ", "f-pl": "ਨਹੀਂ ਪਾਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pāldā", "f-sg": "nahīṁ pāldī", "m-pl": "nahīṁ pālde", "f-pl": "nahīṁ pāldīāṁ" }
+    - word: "pa-11515"
+      forms: { "m-sg": "ਨਹੀਂ ਗਿੱਝਦਾ", "f-sg": "ਨਹੀਂ ਗਿੱਝਦੀ", "m-pl": "ਨਹੀਂ ਗਿੱਝਦੇ", "f-pl": "ਨਹੀਂ ਗਿੱਝਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ gijjhadā", "f-sg": "nahīṁ gijjhadī", "m-pl": "nahīṁ gijjhade", "f-pl": "nahīṁ gijjhadīāṁ" }
+    - word: "pa-11516"
+      forms: { "m-sg": "ਨਹੀਂ ਕਰਾਹਦਾ", "f-sg": "ਨਹੀਂ ਕਰਾਹਦੀ", "m-pl": "ਨਹੀਂ ਕਰਾਹਦੇ", "f-pl": "ਨਹੀਂ ਕਰਾਹਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ karāhdā", "f-sg": "nahīṁ karāhdī", "m-pl": "nahīṁ karāhde", "f-pl": "nahīṁ karāhdīāṁ" }
+    - word: "pa-11517"
+      forms: { "m-sg": "ਨਹੀਂ ਗੱਜਦਾ", "f-sg": "ਨਹੀਂ ਗੱਜਦੀ", "m-pl": "ਨਹੀਂ ਗੱਜਦੇ", "f-pl": "ਨਹੀਂ ਗੱਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ gajjadā", "f-sg": "nahīṁ gajjadī", "m-pl": "nahīṁ gajjade", "f-pl": "nahīṁ gajjadīāṁ" }
+    - word: "pa-11518"
+      forms: { "m-sg": "ਨਹੀਂ ਗਰਜਦਾ", "f-sg": "ਨਹੀਂ ਗਰਜਦੀ", "m-pl": "ਨਹੀਂ ਗਰਜਦੇ", "f-pl": "ਨਹੀਂ ਗਰਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ garjadā", "f-sg": "nahīṁ garjadī", "m-pl": "nahīṁ garjade", "f-pl": "nahīṁ garjadīāṁ" }
+    - word: "pa-11519"
+      forms: { "m-sg": "ਨਹੀਂ ਕੰਬਦਾ", "f-sg": "ਨਹੀਂ ਕੰਬਦੀ", "m-pl": "ਨਹੀਂ ਕੰਬਦੇ", "f-pl": "ਨਹੀਂ ਕੰਬਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kambdā", "f-sg": "nahīṁ kambdī", "m-pl": "nahīṁ kambde", "f-pl": "nahīṁ kambdīāṁ" }
+    - word: "pa-11520"
+      forms: { "m-sg": "ਨਹੀਂ ਤੱਛਦਾ", "f-sg": "ਨਹੀਂ ਤੱਛਦੀ", "m-pl": "ਨਹੀਂ ਤੱਛਦੇ", "f-pl": "ਨਹੀਂ ਤੱਛਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ tacchadā", "f-sg": "nahīṁ tacchadī", "m-pl": "nahīṁ tacchade", "f-pl": "nahīṁ tacchadīāṁ" }
+    - word: "pa-11521"
+      forms: { "m-sg": "ਨਹੀਂ ਸੱਦਦਾ", "f-sg": "ਨਹੀਂ ਸੱਦਦੀ", "m-pl": "ਨਹੀਂ ਸੱਦਦੇ", "f-pl": "ਨਹੀਂ ਸੱਦਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ saddadā", "f-sg": "nahīṁ saddadī", "m-pl": "nahīṁ saddade", "f-pl": "nahīṁ saddadīāṁ" }
+    - word: "pa-11522"
+      forms: { "m-sg": "ਨਹੀਂ ਸਦਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਸਦਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਸਦਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਸਦਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sadāuṁdā", "f-sg": "nahīṁ sadāuṁdī", "m-pl": "nahīṁ sadāuṁde", "f-pl": "nahīṁ sadāuṁdīāṁ" }
+    - word: "pa-11523"
+      forms: { "m-sg": "ਨਹੀਂ ਧਿੱਕਾਰਦਾ", "f-sg": "ਨਹੀਂ ਧਿੱਕਾਰਦੀ", "m-pl": "ਨਹੀਂ ਧਿੱਕਾਰਦੇ", "f-pl": "ਨਹੀਂ ਧਿੱਕਾਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dhikkārdā", "f-sg": "nahīṁ dhikkārdī", "m-pl": "nahīṁ dhikkārde", "f-pl": "nahīṁ dhikkārdīāṁ" }
+    - word: "pa-11524"
+      forms: { "m-sg": "ਨਹੀਂ ਅਜ਼ਮਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਅਜ਼ਮਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਅਜ਼ਮਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਅਜ਼ਮਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ azamāuṁdā", "f-sg": "nahīṁ azamāuṁdī", "m-pl": "nahīṁ azamāuṁde", "f-pl": "nahīṁ azamāuṁdīāṁ" }
+    - word: "pa-11525"
+      forms: { "m-sg": "ਨਹੀਂ ਜਲਦਾ", "f-sg": "ਨਹੀਂ ਜਲਦੀ", "m-pl": "ਨਹੀਂ ਜਲਦੇ", "f-pl": "ਨਹੀਂ ਜਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jaldā", "f-sg": "nahīṁ jaldī", "m-pl": "nahīṁ jalde", "f-pl": "nahīṁ jaldīāṁ" }
+    - word: "pa-11526"
+      forms: { "m-sg": "ਨਹੀਂ ਲਖਦਾ", "f-sg": "ਨਹੀਂ ਲਖਦੀ", "m-pl": "ਨਹੀਂ ਲਖਦੇ", "f-pl": "ਨਹੀਂ ਲਖਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ lakhdā", "f-sg": "nahīṁ lakhdī", "m-pl": "nahīṁ lakhde", "f-pl": "nahīṁ lakhdīāṁ" }
+    - word: "pa-11527"
+      forms: { "m-sg": "ਨਹੀਂ ਅੱਕਦਾ", "f-sg": "ਨਹੀਂ ਅੱਕਦੀ", "m-pl": "ਨਹੀਂ ਅੱਕਦੇ", "f-pl": "ਨਹੀਂ ਅੱਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ akkadā", "f-sg": "nahīṁ akkadī", "m-pl": "nahīṁ akkade", "f-pl": "nahīṁ akkadīāṁ" }
+    - word: "pa-11528"
+      forms: { "m-sg": "ਨਹੀਂ ਨਿਭਦਾ", "f-sg": "ਨਹੀਂ ਨਿਭਦੀ", "m-pl": "ਨਹੀਂ ਨਿਭਦੇ", "f-pl": "ਨਹੀਂ ਨਿਭਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ nibhdā", "f-sg": "nahīṁ nibhdī", "m-pl": "nahīṁ nibhde", "f-pl": "nahīṁ nibhdīāṁ" }
+    - word: "pa-11529"
+      forms: { "m-sg": "ਨਹੀਂ ਡੰਗਦਾ", "f-sg": "ਨਹੀਂ ਡੰਗਦੀ", "m-pl": "ਨਹੀਂ ਡੰਗਦੇ", "f-pl": "ਨਹੀਂ ਡੰਗਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ḍaṅgdā", "f-sg": "nahīṁ ḍaṅgdī", "m-pl": "nahīṁ ḍaṅgde", "f-pl": "nahīṁ ḍaṅgdīāṁ" }
+    - word: "pa-11530"
+      forms: { "m-sg": "ਨਹੀਂ ਵੰਡਦਾ", "f-sg": "ਨਹੀਂ ਵੰਡਦੀ", "m-pl": "ਨਹੀਂ ਵੰਡਦੇ", "f-pl": "ਨਹੀਂ ਵੰਡਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vaṇḍdā", "f-sg": "nahīṁ vaṇḍdī", "m-pl": "nahīṁ vaṇḍde", "f-pl": "nahīṁ vaṇḍdīāṁ" }
+    - word: "pa-11531"
+      forms: { "m-sg": "ਨਹੀਂ ਵਿਹਾਜਦਾ", "f-sg": "ਨਹੀਂ ਵਿਹਾਜਦੀ", "m-pl": "ਨਹੀਂ ਵਿਹਾਜਦੇ", "f-pl": "ਨਹੀਂ ਵਿਹਾਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ vihājdā", "f-sg": "nahīṁ vihājdī", "m-pl": "nahīṁ vihājde", "f-pl": "nahīṁ vihājdīāṁ" }
+    - word: "pa-11533"
+      forms: { "m-sg": "ਨਹੀਂ ਹਿਚਕਦਾ", "f-sg": "ਨਹੀਂ ਹਿਚਕਦੀ", "m-pl": "ਨਹੀਂ ਹਿਚਕਦੇ", "f-pl": "ਨਹੀਂ ਹਿਚਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ hickadā", "f-sg": "nahīṁ hickadī", "m-pl": "nahīṁ hickade", "f-pl": "nahīṁ hickadīāṁ" }
+    - word: "pa-11534"
+      forms: { "m-sg": "ਨਹੀਂ ਘੁਸਦਾ", "f-sg": "ਨਹੀਂ ਘੁਸਦੀ", "m-pl": "ਨਹੀਂ ਘੁਸਦੇ", "f-pl": "ਨਹੀਂ ਘੁਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ghusdā", "f-sg": "nahīṁ ghusdī", "m-pl": "nahīṁ ghusde", "f-pl": "nahīṁ ghusdīāṁ" }
+    - word: "pa-11536"
+      forms: { "m-sg": "ਨਹੀਂ ਸੋਧਦਾ", "f-sg": "ਨਹੀਂ ਸੋਧਦੀ", "m-pl": "ਨਹੀਂ ਸੋਧਦੇ", "f-pl": "ਨਹੀਂ ਸੋਧਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sodhdā", "f-sg": "nahīṁ sodhdī", "m-pl": "nahīṁ sodhde", "f-pl": "nahīṁ sodhdīāṁ" }
+    - word: "pa-11539"
+      forms: { "m-sg": "ਨਹੀਂ ਠਹਿਰਦਾ", "f-sg": "ਨਹੀਂ ਠਹਿਰਦੀ", "m-pl": "ਨਹੀਂ ਠਹਿਰਦੇ", "f-pl": "ਨਹੀਂ ਠਹਿਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ṭhahirdā", "f-sg": "nahīṁ ṭhahirdī", "m-pl": "nahīṁ ṭhahirde", "f-pl": "nahīṁ ṭhahirdīāṁ" }
+    - word: "pa-11540"
+      forms: { "m-sg": "ਨਹੀਂ ਸਜਦਾ", "f-sg": "ਨਹੀਂ ਸਜਦੀ", "m-pl": "ਨਹੀਂ ਸਜਦੇ", "f-pl": "ਨਹੀਂ ਸਜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sajdā", "f-sg": "nahīṁ sajdī", "m-pl": "nahīṁ sajde", "f-pl": "nahīṁ sajdīāṁ" }
+    - word: "pa-11542"
+      forms: { "m-sg": "ਨਹੀਂ ਚੰਭਲ਼ਦਾ", "f-sg": "ਨਹੀਂ ਚੰਭਲ਼ਦੀ", "m-pl": "ਨਹੀਂ ਚੰਭਲ਼ਦੇ", "f-pl": "ਨਹੀਂ ਚੰਭਲ਼ਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cambhḷadā", "f-sg": "nahīṁ cambhḷadī", "m-pl": "nahīṁ cambhḷade", "f-pl": "nahīṁ cambhḷadīāṁ" }
+    - word: "pa-11543"
+      forms: { "m-sg": "ਨਹੀਂ ਸਿਖਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਸਿਖਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਸਿਖਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਸਿਖਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sikhāuṁdā", "f-sg": "nahīṁ sikhāuṁdī", "m-pl": "nahīṁ sikhāuṁde", "f-pl": "nahīṁ sikhāuṁdīāṁ" }
+    - word: "pa-11544"
+      forms: { "m-sg": "ਨਹੀਂ ਲੁੜ੍ਹਕਦਾ", "f-sg": "ਨਹੀਂ ਲੁੜ੍ਹਕਦੀ", "m-pl": "ਨਹੀਂ ਲੁੜ੍ਹਕਦੇ", "f-pl": "ਨਹੀਂ ਲੁੜ੍ਹਕਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ luṛhkadā", "f-sg": "nahīṁ luṛhkadī", "m-pl": "nahīṁ luṛhkade", "f-pl": "nahīṁ luṛhkadīāṁ" }
+    - word: "pa-11545"
+      forms: { "m-sg": "ਨਹੀਂ ਪੁਕਾਰਦਾ", "f-sg": "ਨਹੀਂ ਪੁਕਾਰਦੀ", "m-pl": "ਨਹੀਂ ਪੁਕਾਰਦੇ", "f-pl": "ਨਹੀਂ ਪੁਕਾਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pukārdā", "f-sg": "nahīṁ pukārdī", "m-pl": "nahīṁ pukārde", "f-pl": "nahīṁ pukārdīāṁ" }
+    - word: "pa-11546"
+      forms: { "m-sg": "ਨਹੀਂ ਨਿੱਕਲਦਾ", "f-sg": "ਨਹੀਂ ਨਿੱਕਲਦੀ", "m-pl": "ਨਹੀਂ ਨਿੱਕਲਦੇ", "f-pl": "ਨਹੀਂ ਨਿੱਕਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ nikkaldā", "f-sg": "nahīṁ nikkaldī", "m-pl": "nahīṁ nikkalde", "f-pl": "nahīṁ nikkaldīāṁ" }
+    - word: "pa-11547"
+      forms: { "m-sg": "ਨਹੀਂ ਉਗਰਾਹੁੰਦਾ", "f-sg": "ਨਹੀਂ ਉਗਰਾਹੁੰਦੀ", "m-pl": "ਨਹੀਂ ਉਗਰਾਹੁੰਦੇ", "f-pl": "ਨਹੀਂ ਉਗਰਾਹੁੰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ugarāhundā", "f-sg": "nahīṁ ugarāhundī", "m-pl": "nahīṁ ugarāhunde", "f-pl": "nahīṁ ugarāhundīāṁ" }
+    - word: "pa-11548"
+      forms: { "m-sg": "ਨਹੀਂ ਉੱਗਰਦਾ", "f-sg": "ਨਹੀਂ ਉੱਗਰਦੀ", "m-pl": "ਨਹੀਂ ਉੱਗਰਦੇ", "f-pl": "ਨਹੀਂ ਉੱਗਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ uggardā", "f-sg": "nahīṁ uggardī", "m-pl": "nahīṁ uggarde", "f-pl": "nahīṁ uggardīāṁ" }
+    - word: "pa-11549"
+      forms: { "m-sg": "ਨਹੀਂ ਉਗਮਦਾ", "f-sg": "ਨਹੀਂ ਉਗਮਦੀ", "m-pl": "ਨਹੀਂ ਉਗਮਦੇ", "f-pl": "ਨਹੀਂ ਉਗਮਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ ugamdā", "f-sg": "nahīṁ ugamdī", "m-pl": "nahīṁ ugamde", "f-pl": "nahīṁ ugamdīāṁ" }
+    - word: "pa-11550"
+      forms: { "m-sg": "ਨਹੀਂ ਉੱਗਦਾ", "f-sg": "ਨਹੀਂ ਉੱਗਦੀ", "m-pl": "ਨਹੀਂ ਉੱਗਦੇ", "f-pl": "ਨਹੀਂ ਉੱਗਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ uggadā", "f-sg": "nahīṁ uggadī", "m-pl": "nahīṁ uggade", "f-pl": "nahīṁ uggadīāṁ" }
+    - word: "pa-1015"
+      forms: { "m-sg": "ਨਹੀਂ ਕਰਦਾ", "f-sg": "ਨਹੀਂ ਕਰਦੀ", "m-pl": "ਨਹੀਂ ਕਰਦੇ", "f-pl": "ਨਹੀਂ ਕਰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kardā", "f-sg": "nahīṁ kardī", "m-pl": "nahīṁ karde", "f-pl": "nahīṁ kardīāṁ" }
+    - word: "pa-1016"
+      forms: { "m-sg": "ਨਹੀਂ ਹੁੰਦਾ", "f-sg": "ਨਹੀਂ ਹੁੰਦੀ", "m-pl": "ਨਹੀਂ ਹੁੰਦੇ", "f-pl": "ਨਹੀਂ ਹੁੰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ hundā", "f-sg": "nahīṁ hundī", "m-pl": "nahīṁ hunde", "f-pl": "nahīṁ hundīāṁ" }
+    - word: "pa-1017"
+      forms: { "m-sg": "ਨਹੀਂ ਜਾਂਦਾ", "f-sg": "ਨਹੀਂ ਜਾਂਦੀ", "m-pl": "ਨਹੀਂ ਜਾਂਦੇ", "f-pl": "ਨਹੀਂ ਜਾਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jāṁdā", "f-sg": "nahīṁ jāṁdī", "m-pl": "nahīṁ jāṁde", "f-pl": "nahīṁ jāṁdīāṁ" }
+    - word: "pa-1018"
+      forms: { "m-sg": "ਨਹੀਂ ਆਉਂਦਾ", "f-sg": "ਨਹੀਂ ਆਉਂਦੀ", "m-pl": "ਨਹੀਂ ਆਉਂਦੇ", "f-pl": "ਨਹੀਂ ਆਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ āuṁdā", "f-sg": "nahīṁ āuṁdī", "m-pl": "nahīṁ āuṁde", "f-pl": "nahīṁ āuṁdīāṁ" }
+    - word: "pa-1019"
+      forms: { "m-sg": "ਨਹੀਂ ਖਾਂਦਾ", "f-sg": "ਨਹੀਂ ਖਾਂਦੀ", "m-pl": "ਨਹੀਂ ਖਾਂਦੇ", "f-pl": "ਨਹੀਂ ਖਾਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ khāṁdā", "f-sg": "nahīṁ khāṁdī", "m-pl": "nahīṁ khāṁde", "f-pl": "nahīṁ khāṁdīāṁ" }
+    - word: "pa-1020"
+      forms: { "m-sg": "ਨਹੀਂ ਪੀਂਦਾ", "f-sg": "ਨਹੀਂ ਪੀਂਦੀ", "m-pl": "ਨਹੀਂ ਪੀਂਦੇ", "f-pl": "ਨਹੀਂ ਪੀਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pīṁdā", "f-sg": "nahīṁ pīṁdī", "m-pl": "nahīṁ pīṁde", "f-pl": "nahīṁ pīṁdīāṁ" }
+    - word: "pa-1021"
+      forms: { "m-sg": "ਨਹੀਂ ਦੇਂਦਾ", "f-sg": "ਨਹੀਂ ਦੇਂਦੀ", "m-pl": "ਨਹੀਂ ਦੇਂਦੇ", "f-pl": "ਨਹੀਂ ਦੇਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ deṁdā", "f-sg": "nahīṁ deṁdī", "m-pl": "nahīṁ deṁde", "f-pl": "nahīṁ deṁdīāṁ" }
+    - word: "pa-1022"
+      forms: { "m-sg": "ਨਹੀਂ ਲੈਂਦਾ", "f-sg": "ਨਹੀਂ ਲੈਂਦੀ", "m-pl": "ਨਹੀਂ ਲੈਂਦੇ", "f-pl": "ਨਹੀਂ ਲੈਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ laiṁdā", "f-sg": "nahīṁ laiṁdī", "m-pl": "nahīṁ laiṁde", "f-pl": "nahīṁ laiṁdīāṁ" }
+    - word: "pa-1023"
+      forms: { "m-sg": "ਨਹੀਂ ਦੇਖਦਾ", "f-sg": "ਨਹੀਂ ਦੇਖਦੀ", "m-pl": "ਨਹੀਂ ਦੇਖਦੇ", "f-pl": "ਨਹੀਂ ਦੇਖਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dekhdā", "f-sg": "nahīṁ dekhdī", "m-pl": "nahīṁ dekhde", "f-pl": "nahīṁ dekhdīāṁ" }
+    - word: "pa-1024"
+      forms: { "m-sg": "ਨਹੀਂ ਸੁਣਦਾ", "f-sg": "ਨਹੀਂ ਸੁਣਦੀ", "m-pl": "ਨਹੀਂ ਸੁਣਦੇ", "f-pl": "ਨਹੀਂ ਸੁਣਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ suṇdā", "f-sg": "nahīṁ suṇdī", "m-pl": "nahīṁ suṇde", "f-pl": "nahīṁ suṇdīāṁ" }
+    - word: "pa-1025"
+      forms: { "m-sg": "ਨਹੀਂ ਬੋਲਦਾ", "f-sg": "ਨਹੀਂ ਬੋਲਦੀ", "m-pl": "ਨਹੀਂ ਬੋਲਦੇ", "f-pl": "ਨਹੀਂ ਬੋਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ boldā", "f-sg": "nahīṁ boldī", "m-pl": "nahīṁ bolde", "f-pl": "nahīṁ boldīāṁ" }
+    - word: "pa-1026"
+      forms: { "m-sg": "ਨਹੀਂ ਕਹਿੰਦਾ", "f-sg": "ਨਹੀਂ ਕਹਿੰਦੀ", "m-pl": "ਨਹੀਂ ਕਹਿੰਦੇ", "f-pl": "ਨਹੀਂ ਕਹਿੰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kahindā", "f-sg": "nahīṁ kahindī", "m-pl": "nahīṁ kahinde", "f-pl": "nahīṁ kahindīāṁ" }
+    - word: "pa-1027"
+      forms: { "m-sg": "ਨਹੀਂ ਪੁੱਛਦਾ", "f-sg": "ਨਹੀਂ ਪੁੱਛਦੀ", "m-pl": "ਨਹੀਂ ਪੁੱਛਦੇ", "f-pl": "ਨਹੀਂ ਪੁੱਛਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ pucchadā", "f-sg": "nahīṁ pucchadī", "m-pl": "nahīṁ pucchade", "f-pl": "nahīṁ pucchadīāṁ" }
+    - word: "pa-1028"
+      forms: { "m-sg": "ਨਹੀਂ ਜਾਣਦਾ", "f-sg": "ਨਹੀਂ ਜਾਣਦੀ", "m-pl": "ਨਹੀਂ ਜਾਣਦੇ", "f-pl": "ਨਹੀਂ ਜਾਣਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ jāṇdā", "f-sg": "nahīṁ jāṇdī", "m-pl": "nahīṁ jāṇde", "f-pl": "nahīṁ jāṇdīāṁ" }
+    - word: "pa-1029"
+      forms: { "m-sg": "ਨਹੀਂ ਸਮਝਦਾ", "f-sg": "ਨਹੀਂ ਸਮਝਦੀ", "m-pl": "ਨਹੀਂ ਸਮਝਦੇ", "f-pl": "ਨਹੀਂ ਸਮਝਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ samjhadā", "f-sg": "nahīṁ samjhadī", "m-pl": "nahīṁ samjhade", "f-pl": "nahīṁ samjhadīāṁ" }
+    - word: "pa-1030"
+      forms: { "m-sg": "ਨਹੀਂ ਚਾਹੁੰਦਾ", "f-sg": "ਨਹੀਂ ਚਾਹੁੰਦੀ", "m-pl": "ਨਹੀਂ ਚਾਹੁੰਦੇ", "f-pl": "ਨਹੀਂ ਚਾਹੁੰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ cāhundā", "f-sg": "nahīṁ cāhundī", "m-pl": "nahīṁ cāhunde", "f-pl": "nahīṁ cāhundīāṁ" }
+    - word: "pa-1031"
+      forms: { "m-sg": "ਨਹੀਂ ਰਹਿੰਦਾ", "f-sg": "ਨਹੀਂ ਰਹਿੰਦੀ", "m-pl": "ਨਹੀਂ ਰਹਿੰਦੇ", "f-pl": "ਨਹੀਂ ਰਹਿੰਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ rahindā", "f-sg": "nahīṁ rahindī", "m-pl": "nahīṁ rahinde", "f-pl": "nahīṁ rahindīāṁ" }
+    - word: "pa-1032"
+      forms: { "m-sg": "ਨਹੀਂ ਬੈਠਦਾ", "f-sg": "ਨਹੀਂ ਬੈਠਦੀ", "m-pl": "ਨਹੀਂ ਬੈਠਦੇ", "f-pl": "ਨਹੀਂ ਬੈਠਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ baiṭhdā", "f-sg": "nahīṁ baiṭhdī", "m-pl": "nahīṁ baiṭhde", "f-pl": "nahīṁ baiṭhdīāṁ" }
+    - word: "pa-1033"
+      forms: { "m-sg": "ਨਹੀਂ ਉੱਠਦਾ", "f-sg": "ਨਹੀਂ ਉੱਠਦੀ", "m-pl": "ਨਹੀਂ ਉੱਠਦੇ", "f-pl": "ਨਹੀਂ ਉੱਠਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ uṭṭhadā", "f-sg": "nahīṁ uṭṭhadī", "m-pl": "nahīṁ uṭṭhade", "f-pl": "nahīṁ uṭṭhadīāṁ" }
+    - word: "pa-1034"
+      forms: { "m-sg": "ਨਹੀਂ ਸੌਂਦਾ", "f-sg": "ਨਹੀਂ ਸੌਂਦੀ", "m-pl": "ਨਹੀਂ ਸੌਂਦੇ", "f-pl": "ਨਹੀਂ ਸੌਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sauṁdā", "f-sg": "nahīṁ sauṁdī", "m-pl": "nahīṁ sauṁde", "f-pl": "nahīṁ sauṁdīāṁ" }
+    - word: "pa-1035"
+      forms: { "m-sg": "ਨਹੀਂ ਚੱਲਦਾ", "f-sg": "ਨਹੀਂ ਚੱਲਦੀ", "m-pl": "ਨਹੀਂ ਚੱਲਦੇ", "f-pl": "ਨਹੀਂ ਚੱਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ calladā", "f-sg": "nahīṁ calladī", "m-pl": "nahīṁ callade", "f-pl": "nahīṁ calladīāṁ" }
+    - word: "pa-1036"
+      forms: { "m-sg": "ਨਹੀਂ ਲਿਖਦਾ", "f-sg": "ਨਹੀਂ ਲਿਖਦੀ", "m-pl": "ਨਹੀਂ ਲਿਖਦੇ", "f-pl": "ਨਹੀਂ ਲਿਖਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ likhdā", "f-sg": "nahīṁ likhdī", "m-pl": "nahīṁ likhde", "f-pl": "nahīṁ likhdīāṁ" }
+    - word: "pa-1037"
+      forms: { "m-sg": "ਨਹੀਂ ਸਿੱਖਦਾ", "f-sg": "ਨਹੀਂ ਸਿੱਖਦੀ", "m-pl": "ਨਹੀਂ ਸਿੱਖਦੇ", "f-pl": "ਨਹੀਂ ਸਿੱਖਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ sikkhadā", "f-sg": "nahīṁ sikkhadī", "m-pl": "nahīṁ sikkhade", "f-pl": "nahīṁ sikkhadīāṁ" }
+    - word: "pa-1038"
+      forms: { "m-sg": "ਨਹੀਂ ਮਿਲਦਾ", "f-sg": "ਨਹੀਂ ਮਿਲਦੀ", "m-pl": "ਨਹੀਂ ਮਿਲਦੇ", "f-pl": "ਨਹੀਂ ਮਿਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ mildā", "f-sg": "nahīṁ mildī", "m-pl": "nahīṁ milde", "f-pl": "nahīṁ mildīāṁ" }
+    - word: "pa-1039"
+      forms: { "m-sg": "ਨਹੀਂ ਰੱਖਦਾ", "f-sg": "ਨਹੀਂ ਰੱਖਦੀ", "m-pl": "ਨਹੀਂ ਰੱਖਦੇ", "f-pl": "ਨਹੀਂ ਰੱਖਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ rakkhadā", "f-sg": "nahīṁ rakkhadī", "m-pl": "nahīṁ rakkhade", "f-pl": "nahīṁ rakkhadīāṁ" }
+    - word: "pa-1040"
+      forms: { "m-sg": "ਨਹੀਂ ਹੱਸਦਾ", "f-sg": "ਨਹੀਂ ਹੱਸਦੀ", "m-pl": "ਨਹੀਂ ਹੱਸਦੇ", "f-pl": "ਨਹੀਂ ਹੱਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ hassadā", "f-sg": "nahīṁ hassadī", "m-pl": "nahīṁ hassade", "f-pl": "nahīṁ hassadīāṁ" }
+    - word: "pa-1041"
+      forms: { "m-sg": "ਨਹੀਂ ਰੋਂਦਾ", "f-sg": "ਨਹੀਂ ਰੋਂਦੀ", "m-pl": "ਨਹੀਂ ਰੋਂਦੇ", "f-pl": "ਨਹੀਂ ਰੋਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ roṁdā", "f-sg": "nahīṁ roṁdī", "m-pl": "nahīṁ roṁde", "f-pl": "nahīṁ roṁdīāṁ" }
+    - word: "pa-1042"
+      forms: { "m-sg": "ਨਹੀਂ ਗਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਗਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਗਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਗਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ gāuṁdā", "f-sg": "nahīṁ gāuṁdī", "m-pl": "nahīṁ gāuṁde", "f-pl": "nahīṁ gāuṁdīāṁ" }
+    - word: "pa-1043"
+      forms: { "m-sg": "ਨਹੀਂ ਨੱਚਦਾ", "f-sg": "ਨਹੀਂ ਨੱਚਦੀ", "m-pl": "ਨਹੀਂ ਨੱਚਦੇ", "f-pl": "ਨਹੀਂ ਨੱਚਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ naccadā", "f-sg": "nahīṁ naccadī", "m-pl": "nahīṁ naccade", "f-pl": "nahīṁ naccadīāṁ" }
+    - word: "pa-1044"
+      forms: { "m-sg": "ਨਹੀਂ ਸੋਚਦਾ", "f-sg": "ਨਹੀਂ ਸੋਚਦੀ", "m-pl": "ਨਹੀਂ ਸੋਚਦੇ", "f-pl": "ਨਹੀਂ ਸੋਚਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ socdā", "f-sg": "nahīṁ socdī", "m-pl": "nahīṁ socde", "f-pl": "nahīṁ socdīāṁ" }
+    - word: "pa-1045"
+      forms: { "m-sg": "ਨਹੀਂ ਭੁੱਲਦਾ", "f-sg": "ਨਹੀਂ ਭੁੱਲਦੀ", "m-pl": "ਨਹੀਂ ਭੁੱਲਦੇ", "f-pl": "ਨਹੀਂ ਭੁੱਲਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ bhulladā", "f-sg": "nahīṁ bhulladī", "m-pl": "nahīṁ bhullade", "f-pl": "nahīṁ bhulladīāṁ" }
+    - word: "pa-1046"
+      forms: { "m-sg": "ਨਹੀਂ ਦੱਸਦਾ", "f-sg": "ਨਹੀਂ ਦੱਸਦੀ", "m-pl": "ਨਹੀਂ ਦੱਸਦੇ", "f-pl": "ਨਹੀਂ ਦੱਸਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dassadā", "f-sg": "nahīṁ dassadī", "m-pl": "nahīṁ dassade", "f-pl": "nahīṁ dassadīāṁ" }
+    - word: "pa-1047"
+      forms: { "m-sg": "ਨਹੀਂ ਦੌੜਦਾ", "f-sg": "ਨਹੀਂ ਦੌੜਦੀ", "m-pl": "ਨਹੀਂ ਦੌੜਦੇ", "f-pl": "ਨਹੀਂ ਦੌੜਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ dauṛdā", "f-sg": "nahīṁ dauṛdī", "m-pl": "nahīṁ dauṛde", "f-pl": "nahīṁ dauṛdīāṁ" }
+    - word: "pa-9020"
+      forms: { "m-sg": "ਨਹੀਂ ਕਮਾਉਂਦਾ", "f-sg": "ਨਹੀਂ ਕਮਾਉਂਦੀ", "m-pl": "ਨਹੀਂ ਕਮਾਉਂਦੇ", "f-pl": "ਨਹੀਂ ਕਮਾਉਂਦੀਆਂ" }
+      readings: { "m-sg": "nahīṁ kamāuṁdā", "f-sg": "nahīṁ kamāuṁdī", "m-pl": "nahīṁ kamāuṁde", "f-pl": "nahīṁ kamāuṁdīāṁ" }
+rules:
+  - id: "pa-rule-negative"
+    slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+    words: [{ word: "ਨਹੀਂ", reading: "nahīṁ" }]

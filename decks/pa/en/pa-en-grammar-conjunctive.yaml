@@ -1,0 +1,18 @@
+schema: 1
+id: "pa-en-grammar-conjunctive"
+kind: "layer"
+core: "pa-grammar-conjunctive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs: having done"
+description: "Every verb the course teaches: having done. Not yet checked by a Punjabi speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "form"
+  slots:
+    "stem": "the stem of the verb"
+    "ke": "having done it (stem and ਕੇ (ke))"
+rules:
+  "pa-rule-conjunctive":
+    name: "having done: the stem and ਕੇ (ke)"
+    explanation: "To join two actions of one doer, take the stem of the first verb and add {1}."

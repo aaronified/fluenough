@@ -1,0 +1,851 @@
+# Punjabi rules: imperatives. Verb forms follow the en.wiktionary pa-conj tables of each verb; readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-imperatives"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-10331", "pa-10333", "pa-10336", "pa-0010", "pa-1181", "pa-10464", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10484", "pa-10487", "pa-10488", "pa-11345", "pa-11510", "pa-11532", "pa-11535", "pa-11537", "pa-11538", "pa-11541"]
+  slots: ["tu", "tusi"]
+  rows:
+    - word: "pa-10332"
+      forms: { tu: "ਬੰਨ੍ਹ", tusi: "ਬੰਨ੍ਹੋ" }
+      readings: { tu: "bannh", tusi: "bannho" }
+    - word: "pa-10334"
+      forms: { tu: "ਪੁੱਟ", tusi: "ਪੁੱਟੋ" }
+      readings: { tu: "puṭṭ", tusi: "puṭṭo" }
+    - word: "pa-10335"
+      forms: { tu: "ਪਾੜ", tusi: "ਪਾੜੋ" }
+      readings: { tu: "pāṛ", tusi: "pāṛo" }
+    - word: "pa-10337"
+      forms: { tu: "ਘਟਾ", tusi: "ਘਟਾਓ" }
+      readings: { tu: "ghaṭā", tusi: "ghaṭāo" }
+    - word: "pa-10338"
+      forms: { tu: "ਵਿਛੋੜ", tusi: "ਵਿਛੋੜੋ" }
+      readings: { tu: "vichoṛ", tusi: "vichoṛo" }
+    - word: "pa-10339"
+      forms: { tu: "ਤਾਣ", tusi: "ਤਾਣੋ" }
+      readings: { tu: "tāṇ", tusi: "tāṇo" }
+    - word: "pa-10340"
+      forms: { tu: "ਤਣ", tusi: "ਤਣੋ" }
+      readings: { tu: "taṇ", tusi: "taṇo" }
+    - word: "pa-10341"
+      forms: { tu: "ਸੜ", tusi: "ਸੜੋ" }
+      readings: { tu: "saṛ", tusi: "saṛo" }
+    - word: "pa-10342"
+      forms: { tu: "ਧੁਪ", tusi: "ਧੁਪੋ" }
+      readings: { tu: "dhup", tusi: "dhupo" }
+    - word: "pa-10343"
+      forms: { tu: "ਪੂੰਝ", tusi: "ਪੂੰਝੋ" }
+      readings: { tu: "pūñjh", tusi: "pūñjho" }
+    - word: "pa-10344"
+      forms: { tu: "ਥੱਪ", tusi: "ਥੱਪੋ" }
+      readings: { tu: "thapp", tusi: "thappo" }
+    - word: "pa-10345"
+      forms: { tu: "ਚੂੰਡ", tusi: "ਚੂੰਡੋ" }
+      readings: { tu: "cūṇḍ", tusi: "cūṇḍo" }
+    - word: "pa-10346"
+      forms: { tu: "ਸਿਊ", tusi: "ਸਿਊਓ" }
+      readings: { tu: "siū", tusi: "siūo" }
+    - word: "pa-10347"
+      forms: { tu: "ਤਲ਼", tusi: "ਤਲ਼ੋ" }
+      readings: { tu: "taḷ", tusi: "taḷo" }
+    - word: "pa-10348"
+      forms: { tu: "ਨਿਤਾਰ", tusi: "ਨਿਤਾਰੋ" }
+      readings: { tu: "nitār", tusi: "nitāro" }
+    - word: "pa-10349"
+      forms: { tu: "ਭਿੱਜ", tusi: "ਭਿੱਜੋ" }
+      readings: { tu: "bhijj", tusi: "bhijjo" }
+    - word: "pa-10350"
+      forms: { tu: "ਡੁੱਲ੍ਹ", tusi: "ਡੁੱਲ੍ਹੋ" }
+      readings: { tu: "ḍullh", tusi: "ḍullho" }
+    - word: "pa-10351"
+      forms: { tu: "ਲਾ", tusi: "ਲਾਓ" }
+      readings: { tu: "lā", tusi: "lāo" }
+    - word: "pa-10352"
+      forms: { tu: "ਭੁਕ", tusi: "ਭੁਕੋ" }
+      readings: { tu: "bhuk", tusi: "bhuko" }
+    - word: "pa-10353"
+      forms: { tu: "ਅਟਕ", tusi: "ਅਟਕੋ" }
+      readings: { tu: "aṭak", tusi: "aṭako" }
+    - word: "pa-10354"
+      forms: { tu: "ਪੁੱਜ", tusi: "ਪੁੱਜੋ" }
+      readings: { tu: "pujj", tusi: "pujjo" }
+    - word: "pa-10355"
+      forms: { tu: "ਸੁੱਕ", tusi: "ਸੁੱਕੋ" }
+      readings: { tu: "sukk", tusi: "sukko" }
+    - word: "pa-10356"
+      forms: { tu: "ਜੋੜ", tusi: "ਜੋੜੋ" }
+      readings: { tu: "joṛ", tusi: "joṛo" }
+    - word: "pa-10357"
+      forms: { tu: "ਭੇੜ", tusi: "ਭੇੜੋ" }
+      readings: { tu: "bheṛ", tusi: "bheṛo" }
+    - word: "pa-10358"
+      forms: { tu: "ਠਰ", tusi: "ਠਰੋ" }
+      readings: { tu: "ṭhar", tusi: "ṭharo" }
+    - word: "pa-10359"
+      forms: { tu: "ਕੱਜ", tusi: "ਕੱਜੋ" }
+      readings: { tu: "kajj", tusi: "kajjo" }
+    - word: "pa-10360"
+      forms: { tu: "ਵਹਿ", tusi: "ਵਹੋ" }
+      readings: { tu: "vahi", tusi: "vaho" }
+    - word: "pa-10361"
+      forms: { tu: "ਥੰਮ੍ਹ", tusi: "ਥੰਮ੍ਹੋ" }
+      readings: { tu: "thammh", tusi: "thammho" }
+    - word: "pa-10362"
+      forms: { tu: "ਉੱਤਰ", tusi: "ਉੱਤਰੋ" }
+      readings: { tu: "uttar", tusi: "uttaro" }
+    - word: "pa-10363"
+      forms: { tu: "ਉਤਾਰ", tusi: "ਉਤਾਰੋ" }
+      readings: { tu: "utār", tusi: "utāro" }
+    - word: "pa-10364"
+      forms: { tu: "ਘੋਟ", tusi: "ਘੋਟੋ" }
+      readings: { tu: "ghoṭ", tusi: "ghoṭo" }
+    - word: "pa-10365"
+      forms: { tu: "ਸਜਾ", tusi: "ਸਜਾਓ" }
+      readings: { tu: "sajā", tusi: "sajāo" }
+    - word: "pa-10366"
+      forms: { tu: "ਲੰਘ", tusi: "ਲੰਘੋ" }
+      readings: { tu: "laṅgh", tusi: "laṅgho" }
+    - word: "pa-10367"
+      forms: { tu: "ਘੌ", tusi: "ਘੌਓ" }
+      readings: { tu: "ghau", tusi: "ghauo" }
+    - word: "pa-10368"
+      forms: { tu: "ਚੱਬ", tusi: "ਚੱਬੋ" }
+      readings: { tu: "cabb", tusi: "cabbo" }
+    - word: "pa-10369"
+      forms: { tu: "ਚਬਾ", tusi: "ਚਬਾਓ" }
+      readings: { tu: "cabā", tusi: "cabāo" }
+    - word: "pa-10370"
+      forms: { tu: "ਲਹਿ", tusi: "ਲਹੋ" }
+      readings: { tu: "lahi", tusi: "laho" }
+    - word: "pa-10371"
+      forms: { tu: "ਟੁੱਟ", tusi: "ਟੁੱਟੋ" }
+      readings: { tu: "ṭuṭṭ", tusi: "ṭuṭṭo" }
+    - word: "pa-10372"
+      forms: { tu: "ਸਾਂਭ", tusi: "ਸਾਂਭੋ" }
+      readings: { tu: "sāṁbh", tusi: "sāṁbho" }
+    - word: "pa-10373"
+      forms: { tu: "ਬੀਜ", tusi: "ਬੀਜੋ" }
+      readings: { tu: "bīj", tusi: "bījo" }
+    - word: "pa-10007"
+      forms: { tu: "ਸੇਕ", tusi: "ਸੇਕੋ" }
+      readings: { tu: "sek", tusi: "seko" }
+    - word: "pa-10008"
+      forms: { tu: "ਦਰੜ", tusi: "ਦਰੜੋ" }
+      readings: { tu: "daraṛ", tusi: "darṛo" }
+    - word: "pa-10009"
+      forms: { tu: "ਰੁੱਸ", tusi: "ਰੁੱਸੋ" }
+      readings: { tu: "russ", tusi: "russo" }
+    - word: "pa-4405"
+      forms: { tu: "ਫਿਰ", tusi: "ਫਿਰੋ" }
+      readings: { tu: "phir", tusi: "phiro" }
+    - word: "pa-9000"
+      forms: { tu: "ਮੁੜ", tusi: "ਮੁੜੋ" }
+      readings: { tu: "muṛ", tusi: "muṛo" }
+    - word: "pa-9001"
+      forms: { tu: "ਤੁਰ", tusi: "ਤੁਰੋ" }
+      readings: { tu: "tur", tusi: "turo" }
+    - word: "pa-10559"
+      forms: { tu: "ਪਾਟ", tusi: "ਪਾਟੋ" }
+      readings: { tu: "pāṭ", tusi: "pāṭo" }
+    - word: "pa-1174"
+      forms: { tu: "ਖੇਡ", tusi: "ਖੇਡੋ" }
+      readings: { tu: "kheḍ", tusi: "kheḍo" }
+    - word: "pa-1175"
+      forms: { tu: "ਪਕਾ", tusi: "ਪਕਾਓ" }
+      readings: { tu: "pakā", tusi: "pakāo" }
+    - word: "pa-1176"
+      forms: { tu: "ਧੋ", tusi: "ਧੋਵੋ" }
+      readings: { tu: "dho", tusi: "dhovo" }
+    - word: "pa-1177"
+      forms: { tu: "ਪਹਿਨ", tusi: "ਪਹਿਨੋ" }
+      readings: { tu: "pahin", tusi: "pahino" }
+    - word: "pa-1178"
+      forms: { tu: "ਖ਼ਰੀਦ", tusi: "ਖ਼ਰੀਦੋ" }
+      readings: { tu: "k͟harīd", tusi: "k͟harīdo" }
+    - word: "pa-1179"
+      forms: { tu: "ਵੇਚ", tusi: "ਵੇਚੋ" }
+      readings: { tu: "vec", tusi: "veco" }
+    - word: "pa-1180"
+      forms: { tu: "ਫੜ", tusi: "ਫੜੋ" }
+      readings: { tu: "phaṛ", tusi: "phaṛo" }
+    - word: "pa-1182"
+      forms: { tu: "ਡਿੱਗ", tusi: "ਡਿੱਗੋ" }
+      readings: { tu: "ḍigg", tusi: "ḍiggo" }
+    - word: "pa-1183"
+      forms: { tu: "ਚੁੱਕ", tusi: "ਚੁੱਕੋ" }
+      readings: { tu: "cukk", tusi: "cukko" }
+    - word: "pa-1184"
+      forms: { tu: "ਖਿੱਚ", tusi: "ਖਿੱਚੋ" }
+      readings: { tu: "khicc", tusi: "khicco" }
+    - word: "pa-1185"
+      forms: { tu: "ਧੱਕ", tusi: "ਧੱਕੋ" }
+      readings: { tu: "dhakk", tusi: "dhakko" }
+    - word: "pa-1186"
+      forms: { tu: "ਕੱਟ", tusi: "ਕੱਟੋ" }
+      readings: { tu: "kaṭṭ", tusi: "kaṭṭo" }
+    - word: "pa-1187"
+      forms: { tu: "ਤੋੜ", tusi: "ਤੋੜੋ" }
+      readings: { tu: "toṛ", tusi: "toṛo" }
+    - word: "pa-1188"
+      forms: { tu: "ਬਣਾ", tusi: "ਬਣਾਓ" }
+      readings: { tu: "baṇā", tusi: "baṇāo" }
+    - word: "pa-1189"
+      forms: { tu: "ਲੱਭ", tusi: "ਲੱਭੋ" }
+      readings: { tu: "labbh", tusi: "labbho" }
+    - word: "pa-1190"
+      forms: { tu: "ਗੁਆ", tusi: "ਗੁਆਓ" }
+      readings: { tu: "guā", tusi: "guāo" }
+    - word: "pa-1191"
+      forms: { tu: "ਉਡੀਕ", tusi: "ਉਡੀਕੋ" }
+      readings: { tu: "uḍīk", tusi: "uḍīko" }
+    - word: "pa-1192"
+      forms: { tu: "ਰੁਕ", tusi: "ਰੁਕੋ" }
+      readings: { tu: "ruk", tusi: "ruko" }
+    - word: "pa-1193"
+      forms: { tu: "ਪਹੁੰਚ", tusi: "ਪਹੁੰਚੋ" }
+      readings: { tu: "pahuñc", tusi: "pahuñco" }
+    - word: "pa-1194"
+      forms: { tu: "ਵਰਤ", tusi: "ਵਰਤੋ" }
+      readings: { tu: "varat", tusi: "varto" }
+    - word: "pa-1195"
+      forms: { tu: "ਬੁਲਾ", tusi: "ਬੁਲਾਓ" }
+      readings: { tu: "bulā", tusi: "bulāo" }
+    - word: "pa-1196"
+      forms: { tu: "ਜਿੱਤ", tusi: "ਜਿੱਤੋ" }
+      readings: { tu: "jitt", tusi: "jitto" }
+    - word: "pa-1197"
+      forms: { tu: "ਹਾਰ", tusi: "ਹਾਰੋ" }
+      readings: { tu: "hār", tusi: "hāro" }
+    - word: "pa-1198"
+      forms: { tu: "ਮੰਗ", tusi: "ਮੰਗੋ" }
+      readings: { tu: "maṅg", tusi: "maṅgo" }
+    - word: "pa-1199"
+      forms: { tu: "ਖੜ੍ਹ", tusi: "ਖੜ੍ਹੋ" }
+      readings: { tu: "khaṛh", tusi: "khaṛho" }
+    - word: "pa-11241"
+      forms: { tu: "ਨੱਠ", tusi: "ਨੱਠੋ" }
+      readings: { tu: "naṭṭh", tusi: "naṭṭho" }
+    - word: "pa-0054"
+      forms: { tu: "ਭੱਜ", tusi: "ਭੱਜੋ" }
+      readings: { tu: "bhajj", tusi: "bhajjo" }
+    - word: "pa-0060"
+      forms: { tu: "ਪੜ੍ਹ", tusi: "ਪੜ੍ਹੋ" }
+      readings: { tu: "paṛh", tusi: "paṛho" }
+    - word: "pa-10440"
+      forms: { tu: "ਜਾਗ", tusi: "ਜਾਗੋ" }
+      readings: { tu: "jāg", tusi: "jāgo" }
+    - word: "pa-10441"
+      forms: { tu: "ਠਾਕ", tusi: "ਠਾਕੋ" }
+      readings: { tu: "ṭhāk", tusi: "ṭhāko" }
+    - word: "pa-10442"
+      forms: { tu: "ਤੱਕ", tusi: "ਤੱਕੋ" }
+      readings: { tu: "takk", tusi: "takko" }
+    - word: "pa-10443"
+      forms: { tu: "ਪੜ੍ਹ", tusi: "ਪੜ੍ਹੋ" }
+      readings: { tu: "paṛh", tusi: "paṛho" }
+    - word: "pa-10444"
+      forms: { tu: "ਉਡ", tusi: "ਉਡੋ" }
+      readings: { tu: "uḍ", tusi: "uḍo" }
+    - word: "pa-10445"
+      forms: { tu: "ਸੁਣਾ", tusi: "ਸੁਣਾਓ" }
+      readings: { tu: "suṇā", tusi: "suṇāo" }
+    - word: "pa-10446"
+      forms: { tu: "ਲੋਚ", tusi: "ਲੋਚੋ" }
+      readings: { tu: "loc", tusi: "loco" }
+    - word: "pa-10447"
+      forms: { tu: "ਪਾ", tusi: "ਪਾਓ" }
+      readings: { tu: "pā", tusi: "pāo" }
+    - word: "pa-10448"
+      forms: { tu: "ਕਟ", tusi: "ਕਟੋ" }
+      readings: { tu: "kaṭ", tusi: "kaṭo" }
+    - word: "pa-10449"
+      forms: { tu: "ਮੰਨ", tusi: "ਮੰਨੋ" }
+      readings: { tu: "mann", tusi: "manno" }
+    - word: "pa-10450"
+      forms: { tu: "ਬਚਾ", tusi: "ਬਚਾਓ" }
+      readings: { tu: "bacā", tusi: "bacāo" }
+    - word: "pa-10451"
+      forms: { tu: "ਬੀਤ", tusi: "ਬੀਤੋ" }
+      readings: { tu: "bīt", tusi: "bīto" }
+    - word: "pa-10452"
+      forms: { tu: "ਛੱਡ", tusi: "ਛੱਡੋ" }
+      readings: { tu: "chaḍḍ", tusi: "chaḍḍo" }
+    - word: "pa-10453"
+      forms: { tu: "ਜਿਊ", tusi: "ਜਿਊਓ" }
+      readings: { tu: "jiū", tusi: "jiūo" }
+    - word: "pa-10454"
+      forms: { tu: "ਬਹਿ", tusi: "ਬਹੋ" }
+      readings: { tu: "bahi", tusi: "baho" }
+    - word: "pa-10455"
+      forms: { tu: "ਪੁਆ", tusi: "ਪੁਆਓ" }
+      readings: { tu: "puā", tusi: "puāo" }
+    - word: "pa-10456"
+      forms: { tu: "ਘੱਲ", tusi: "ਘੱਲੋ" }
+      readings: { tu: "ghall", tusi: "ghallo" }
+    - word: "pa-10457"
+      forms: { tu: "ਦੁਖ", tusi: "ਦੁਖੋ" }
+      readings: { tu: "dukh", tusi: "dukho" }
+    - word: "pa-10458"
+      forms: { tu: "ਵਧ", tusi: "ਵਧੋ" }
+      readings: { tu: "vadh", tusi: "vadho" }
+    - word: "pa-10459"
+      forms: { tu: "ਪੈ", tusi: "ਪਓ" }
+      readings: { tu: "pai", tusi: "pao" }
+    - word: "pa-10460"
+      forms: { tu: "ਛੂਹ", tusi: "ਛੂਹੋ" }
+      readings: { tu: "chūh", tusi: "chūho" }
+    - word: "pa-10461"
+      forms: { tu: "ਜਰ", tusi: "ਜਰੋ" }
+      readings: { tu: "jar", tusi: "jaro" }
+    - word: "pa-10462"
+      forms: { tu: "ਪਰਤ", tusi: "ਪਰਤੋ" }
+      readings: { tu: "parat", tusi: "parto" }
+    - word: "pa-10463"
+      forms: { tu: "ਸਿੰਜ", tusi: "ਸਿੰਜੋ" }
+      readings: { tu: "siñj", tusi: "siñjo" }
+    - word: "pa-10465"
+      forms: { tu: "ਕਰਾ", tusi: "ਕਰਾਓ" }
+      readings: { tu: "karā", tusi: "karāo" }
+    - word: "pa-10466"
+      forms: { tu: "ਵੱਢ", tusi: "ਵੱਢੋ" }
+      readings: { tu: "vaḍḍh", tusi: "vaḍḍho" }
+    - word: "pa-10467"
+      forms: { tu: "ਚੂਸ", tusi: "ਚੂਸੋ" }
+      readings: { tu: "cūs", tusi: "cūso" }
+    - word: "pa-10468"
+      forms: { tu: "ਥੁੱਕ", tusi: "ਥੁੱਕੋ" }
+      readings: { tu: "thukk", tusi: "thukko" }
+    - word: "pa-10469"
+      forms: { tu: "ਮਰ", tusi: "ਮਰੋ" }
+      readings: { tu: "mar", tusi: "maro" }
+    - word: "pa-10470"
+      forms: { tu: "ਮਾਰ", tusi: "ਮਾਰੋ" }
+      readings: { tu: "mār", tusi: "māro" }
+    - word: "pa-10471"
+      forms: { tu: "ਲੜ", tusi: "ਲੜੋ" }
+      readings: { tu: "laṛ", tusi: "laṛo" }
+    - word: "pa-10472"
+      forms: { tu: "ਸੁੰਘ", tusi: "ਸੁੰਘੋ" }
+      readings: { tu: "suṅgh", tusi: "suṅgho" }
+    - word: "pa-10473"
+      forms: { tu: "ਡਰ", tusi: "ਡਰੋ" }
+      readings: { tu: "ḍar", tusi: "ḍaro" }
+    - word: "pa-10474"
+      forms: { tu: "ਫੂਕ", tusi: "ਫੂਕੋ" }
+      readings: { tu: "phūk", tusi: "phūko" }
+    - word: "pa-10475"
+      forms: { tu: "ਗਿਣ", tusi: "ਗਿਣੋ" }
+      readings: { tu: "giṇ", tusi: "giṇo" }
+    - word: "pa-10476"
+      forms: { tu: "ਤਾਰ", tusi: "ਤਾਰੋ" }
+      readings: { tu: "tār", tusi: "tāro" }
+    - word: "pa-10477"
+      forms: { tu: "ਵਗ", tusi: "ਵਗੋ" }
+      readings: { tu: "vag", tusi: "vago" }
+    - word: "pa-10485"
+      forms: { tu: "ਸਾੜ", tusi: "ਸਾੜੋ" }
+      readings: { tu: "sāṛ", tusi: "sāṛo" }
+    - word: "pa-10486"
+      forms: { tu: "ਮਲ਼", tusi: "ਮਲ਼ੋ" }
+      readings: { tu: "maḷ", tusi: "maḷo" }
+    - word: "pa-10489"
+      forms: { tu: "ਕੁੱਟ", tusi: "ਕੁੱਟੋ" }
+      readings: { tu: "kuṭṭ", tusi: "kuṭṭo" }
+    - word: "pa-10490"
+      forms: { tu: "ਚੱਟ", tusi: "ਚੱਟੋ" }
+      readings: { tu: "caṭṭ", tusi: "caṭṭo" }
+    - word: "pa-10491"
+      forms: { tu: "ਖੱਸ", tusi: "ਖੱਸੋ" }
+      readings: { tu: "khass", tusi: "khasso" }
+    - word: "pa-10492"
+      forms: { tu: "ਵੜ", tusi: "ਵੜੋ" }
+      readings: { tu: "vaṛ", tusi: "vaṛo" }
+    - word: "pa-10493"
+      forms: { tu: "ਦਿੱਸ", tusi: "ਦਿੱਸੋ" }
+      readings: { tu: "diss", tusi: "disso" }
+    - word: "pa-10494"
+      forms: { tu: "ਲੱਗ", tusi: "ਲੱਗੋ" }
+      readings: { tu: "lagg", tusi: "laggo" }
+    - word: "pa-10495"
+      forms: { tu: "ਖੁਲ੍ਹ", tusi: "ਖੁਲ੍ਹੋ" }
+      readings: { tu: "khulh", tusi: "khulho" }
+    - word: "pa-10496"
+      forms: { tu: "ਪੱਕ", tusi: "ਪੱਕੋ" }
+      readings: { tu: "pakk", tusi: "pakko" }
+    - word: "pa-10497"
+      forms: { tu: "ਬਣ", tusi: "ਬਣੋ" }
+      readings: { tu: "baṇ", tusi: "baṇo" }
+    - word: "pa-10498"
+      forms: { tu: "ਲੋੜ", tusi: "ਲੋੜੋ" }
+      readings: { tu: "loṛ", tusi: "loṛo" }
+    - word: "pa-10499"
+      forms: { tu: "ਦਿੱਸ", tusi: "ਦਿੱਸੋ" }
+      readings: { tu: "diss", tusi: "disso" }
+    - word: "pa-11339"
+      forms: { tu: "ਸੁਧਾਰ", tusi: "ਸੁਧਾਰੋ" }
+      readings: { tu: "sudhār", tusi: "sudhāro" }
+    - word: "pa-11340"
+      forms: { tu: "ਸੁਧਰ", tusi: "ਸੁਧਰੋ" }
+      readings: { tu: "sudhar", tusi: "sudhro" }
+    - word: "pa-11341"
+      forms: { tu: "ਵੱਜ", tusi: "ਵੱਜੋ" }
+      readings: { tu: "vajj", tusi: "vajjo" }
+    - word: "pa-11342"
+      forms: { tu: "ਵਜਾ", tusi: "ਵਜਾਓ" }
+      readings: { tu: "vajā", tusi: "vajāo" }
+    - word: "pa-11343"
+      forms: { tu: "ਵਢਾ", tusi: "ਵਢਾਓ" }
+      readings: { tu: "vaḍhā", tusi: "vaḍhāo" }
+    - word: "pa-11344"
+      forms: { tu: "ਵਾੜ", tusi: "ਵਾੜੋ" }
+      readings: { tu: "vāṛ", tusi: "vāṛo" }
+    - word: "pa-11346"
+      forms: { tu: "ਛਕਾ", tusi: "ਛਕਾਓ" }
+      readings: { tu: "chakā", tusi: "chakāo" }
+    - word: "pa-11347"
+      forms: { tu: "ਛਕ", tusi: "ਛਕੋ" }
+      readings: { tu: "chak", tusi: "chako" }
+    - word: "pa-11348"
+      forms: { tu: "ਪੱਛ", tusi: "ਪੱਛੋ" }
+      readings: { tu: "pacch", tusi: "paccho" }
+    - word: "pa-11349"
+      forms: { tu: "ਝਾੜ", tusi: "ਝਾੜੋ" }
+      readings: { tu: "jhāṛ", tusi: "jhāṛo" }
+    - word: "pa-11350"
+      forms: { tu: "ਸੁਆਰ", tusi: "ਸੁਆਰੋ" }
+      readings: { tu: "suār", tusi: "suāro" }
+    - word: "pa-11351"
+      forms: { tu: "ਸਿਕ", tusi: "ਸਿਕੋ" }
+      readings: { tu: "sik", tusi: "siko" }
+    - word: "pa-11352"
+      forms: { tu: "ਮਾਂਜ", tusi: "ਮਾਂਜੋ" }
+      readings: { tu: "māṁj", tusi: "māṁjo" }
+    - word: "pa-11353"
+      forms: { tu: "ਮਰਵਾ", tusi: "ਮਰਵਾਓ" }
+      readings: { tu: "marvā", tusi: "marvāo" }
+    - word: "pa-11354"
+      forms: { tu: "ਅੱਡ", tusi: "ਅੱਡੋ" }
+      readings: { tu: "aḍḍ", tusi: "aḍḍo" }
+    - word: "pa-11355"
+      forms: { tu: "ਚਗਲ਼", tusi: "ਚਗਲ਼ੋ" }
+      readings: { tu: "cagaḷ", tusi: "cagḷo" }
+    - word: "pa-11356"
+      forms: { tu: "ਮੰਡ", tusi: "ਮੰਡੋ" }
+      readings: { tu: "maṇḍ", tusi: "maṇḍo" }
+    - word: "pa-11357"
+      forms: { tu: "ਖਿਡਾ", tusi: "ਖਿਡਾਓ" }
+      readings: { tu: "khiḍā", tusi: "khiḍāo" }
+    - word: "pa-11358"
+      forms: { tu: "ਘਲਵਾ", tusi: "ਘਲਵਾਓ" }
+      readings: { tu: "ghalvā", tusi: "ghalvāo" }
+    - word: "pa-11359"
+      forms: { tu: "ਖੋਤ", tusi: "ਖੋਤੋ" }
+      readings: { tu: "khot", tusi: "khoto" }
+    - word: "pa-11360"
+      forms: { tu: "ਢੋ", tusi: "ਢੋਵੋ" }
+      readings: { tu: "ḍho", tusi: "ḍhovo" }
+    - word: "pa-11361"
+      forms: { tu: "ਹਿਲਾ", tusi: "ਹਿਲਾਓ" }
+      readings: { tu: "hilā", tusi: "hilāo" }
+    - word: "pa-11362"
+      forms: { tu: "ਹਿੱਲ", tusi: "ਹਿੱਲੋ" }
+      readings: { tu: "hill", tusi: "hillo" }
+    - word: "pa-11363"
+      forms: { tu: "ਹਿਲ਼", tusi: "ਹਿਲ਼ੋ" }
+      readings: { tu: "hiḷ", tusi: "hiḷo" }
+    - word: "pa-11364"
+      forms: { tu: "ਕੁੱਦ", tusi: "ਕੁੱਦੋ" }
+      readings: { tu: "kudd", tusi: "kuddo" }
+    - word: "pa-11365"
+      forms: { tu: "ਨਿਭਾ", tusi: "ਨਿਭਾਓ" }
+      readings: { tu: "nibhā", tusi: "nibhāo" }
+    - word: "pa-11366"
+      forms: { tu: "ਡੁੱਬ", tusi: "ਡੁੱਬੋ" }
+      readings: { tu: "ḍubb", tusi: "ḍubbo" }
+    - word: "pa-11367"
+      forms: { tu: "ਸਹਾਰ", tusi: "ਸਹਾਰੋ" }
+      readings: { tu: "sahār", tusi: "sahāro" }
+    - word: "pa-11368"
+      forms: { tu: "ਬੁਲਵਾ", tusi: "ਬੁਲਵਾਓ" }
+      readings: { tu: "bulvā", tusi: "bulvāo" }
+    - word: "pa-11369"
+      forms: { tu: "ਤਰ", tusi: "ਤਰੋ" }
+      readings: { tu: "tar", tusi: "taro" }
+    - word: "pa-11370"
+      forms: { tu: "ਵੱਸ", tusi: "ਵੱਸੋ" }
+      readings: { tu: "vass", tusi: "vasso" }
+    - word: "pa-11371"
+      forms: { tu: "ਭਰ", tusi: "ਭਰੋ" }
+      readings: { tu: "bhar", tusi: "bharo" }
+    - word: "pa-11372"
+      forms: { tu: "ਝੁੱਲ", tusi: "ਝੁੱਲੋ" }
+      readings: { tu: "jhull", tusi: "jhullo" }
+    - word: "pa-11373"
+      forms: { tu: "ਦੱਬ", tusi: "ਦੱਬੋ" }
+      readings: { tu: "dabb", tusi: "dabbo" }
+    - word: "pa-11374"
+      forms: { tu: "ਚੁੰਮ", tusi: "ਚੁੰਮੋ" }
+      readings: { tu: "cumm", tusi: "cummo" }
+    - word: "pa-11375"
+      forms: { tu: "ਸੋਖ", tusi: "ਸੋਖੋ" }
+      readings: { tu: "sokh", tusi: "sokho" }
+    - word: "pa-11376"
+      forms: { tu: "ਗੰਢ", tusi: "ਗੰਢੋ" }
+      readings: { tu: "gaṇḍh", tusi: "gaṇḍho" }
+    - word: "pa-11377"
+      forms: { tu: "ਫ਼ਰਮਾ", tusi: "ਫ਼ਰਮਾਓ" }
+      readings: { tu: "farmā", tusi: "farmāo" }
+    - word: "pa-11378"
+      forms: { tu: "ਭਾਲ਼", tusi: "ਭਾਲ਼ੋ" }
+      readings: { tu: "bhāḷ", tusi: "bhāḷo" }
+    - word: "pa-11379"
+      forms: { tu: "ਬਲ਼", tusi: "ਬਲ਼ੋ" }
+      readings: { tu: "baḷ", tusi: "baḷo" }
+    - word: "pa-11380"
+      forms: { tu: "ਪੁਣ", tusi: "ਪੁਣੋ" }
+      readings: { tu: "puṇ", tusi: "puṇo" }
+    - word: "pa-11381"
+      forms: { tu: "ਖੱਟ", tusi: "ਖੱਟੋ" }
+      readings: { tu: "khaṭṭ", tusi: "khaṭṭo" }
+    - word: "pa-11382"
+      forms: { tu: "ਪੱਘਰ", tusi: "ਪੱਘਰੋ" }
+      readings: { tu: "pagghar", tusi: "paggharo" }
+    - word: "pa-11383"
+      forms: { tu: "ਤਪ", tusi: "ਤਪੋ" }
+      readings: { tu: "tap", tusi: "tapo" }
+    - word: "pa-11384"
+      forms: { tu: "ਝੂਟ", tusi: "ਝੂਟੋ" }
+      readings: { tu: "jhūṭ", tusi: "jhūṭo" }
+    - word: "pa-11385"
+      forms: { tu: "ਸਿੱਕ", tusi: "ਸਿੱਕੋ" }
+      readings: { tu: "sikk", tusi: "sikko" }
+    - word: "pa-11386"
+      forms: { tu: "ਉਬਾਕ", tusi: "ਉਬਾਕੋ" }
+      readings: { tu: "ubāk", tusi: "ubāko" }
+    - word: "pa-11387"
+      forms: { tu: "ਪਰਖ", tusi: "ਪਰਖੋ" }
+      readings: { tu: "parakh", tusi: "parkho" }
+    - word: "pa-11388"
+      forms: { tu: "ਫੁਲਾ", tusi: "ਫੁਲਾਓ" }
+      readings: { tu: "phulā", tusi: "phulāo" }
+    - word: "pa-11389"
+      forms: { tu: "ਤਭਕ", tusi: "ਤਭਕੋ" }
+      readings: { tu: "tabhak", tusi: "tabhko" }
+    - word: "pa-11390"
+      forms: { tu: "ਚੌਂਕ", tusi: "ਚੌਂਕੋ" }
+      readings: { tu: "cauṁk", tusi: "cauṁko" }
+    - word: "pa-11391"
+      forms: { tu: "ਚਮਕ", tusi: "ਚਮਕੋ" }
+      readings: { tu: "camak", tusi: "camko" }
+    - word: "pa-11392"
+      forms: { tu: "ਥਰਕ", tusi: "ਥਰਕੋ" }
+      readings: { tu: "tharak", tusi: "tharko" }
+    - word: "pa-11393"
+      forms: { tu: "ਉੱਗਲ਼", tusi: "ਉੱਗਲ਼ੋ" }
+      readings: { tu: "uggaḷ", tusi: "uggaḷo" }
+    - word: "pa-11394"
+      forms: { tu: "ਪਹਿਨਾ", tusi: "ਪਹਿਨਾਓ" }
+      readings: { tu: "pahinā", tusi: "pahināo" }
+    - word: "pa-11395"
+      forms: { tu: "ਗੋਡ", tusi: "ਗੋਡੋ" }
+      readings: { tu: "goḍ", tusi: "goḍo" }
+    - word: "pa-11396"
+      forms: { tu: "ਰੱਜ", tusi: "ਰੱਜੋ" }
+      readings: { tu: "rajj", tusi: "rajjo" }
+    - word: "pa-11397"
+      forms: { tu: "ਸੁੰਗੜ", tusi: "ਸੁੰਗੜੋ" }
+      readings: { tu: "suṅgaṛ", tusi: "suṅgṛo" }
+    - word: "pa-11398"
+      forms: { tu: "ਛੁਪ", tusi: "ਛੁਪੋ" }
+      readings: { tu: "chup", tusi: "chupo" }
+    - word: "pa-11399"
+      forms: { tu: "ਲੁੱਟ", tusi: "ਲੁੱਟੋ" }
+      readings: { tu: "luṭṭ", tusi: "luṭṭo" }
+    - word: "pa-11400"
+      forms: { tu: "ਲੁਟਾ", tusi: "ਲੁਟਾਓ" }
+      readings: { tu: "luṭā", tusi: "luṭāo" }
+    - word: "pa-11401"
+      forms: { tu: "ਪਛਾਣ", tusi: "ਪਛਾਣੋ" }
+      readings: { tu: "pachāṇ", tusi: "pachāṇo" }
+    - word: "pa-11402"
+      forms: { tu: "ਰਾਹ", tusi: "ਰਾਹੋ" }
+      readings: { tu: "rāh", tusi: "rāho" }
+    - word: "pa-11403"
+      forms: { tu: "ਜੂਝ", tusi: "ਜੂਝੋ" }
+      readings: { tu: "jūjh", tusi: "jūjho" }
+    - word: "pa-11404"
+      forms: { tu: "ਨੱਥ", tusi: "ਨੱਥੋ" }
+      readings: { tu: "natth", tusi: "nattho" }
+    - word: "pa-11405"
+      forms: { tu: "ਉਮਡ", tusi: "ਉਮਡੋ" }
+      readings: { tu: "umaḍ", tusi: "umaḍo" }
+    - word: "pa-11406"
+      forms: { tu: "ਛਾਪ", tusi: "ਛਾਪੋ" }
+      readings: { tu: "chāp", tusi: "chāpo" }
+    - word: "pa-11407"
+      forms: { tu: "ਛਿਪ", tusi: "ਛਿਪੋ" }
+      readings: { tu: "chip", tusi: "chipo" }
+    - word: "pa-11408"
+      forms: { tu: "ਠੱਗ", tusi: "ਠੱਗੋ" }
+      readings: { tu: "ṭhagg", tusi: "ṭhaggo" }
+    - word: "pa-11496"
+      forms: { tu: "ਛੁੱਟ", tusi: "ਛੁੱਟੋ" }
+      readings: { tu: "chuṭṭ", tusi: "chuṭṭo" }
+    - word: "pa-11497"
+      forms: { tu: "ਗਹਿ", tusi: "ਗਹੋ" }
+      readings: { tu: "gahi", tusi: "gaho" }
+    - word: "pa-11498"
+      forms: { tu: "ਸਾਧ", tusi: "ਸਾਧੋ" }
+      readings: { tu: "sādh", tusi: "sādho" }
+    - word: "pa-11499"
+      forms: { tu: "ਘਸ", tusi: "ਘਸੋ" }
+      readings: { tu: "ghas", tusi: "ghaso" }
+    - word: "pa-11500"
+      forms: { tu: "ਕੱਪ", tusi: "ਕੱਪੋ" }
+      readings: { tu: "kapp", tusi: "kappo" }
+    - word: "pa-11501"
+      forms: { tu: "ਕਿਰਾ", tusi: "ਕਿਰਾਓ" }
+      readings: { tu: "kirā", tusi: "kirāo" }
+    - word: "pa-11502"
+      forms: { tu: "ਕਿਰ", tusi: "ਕਿਰੋ" }
+      readings: { tu: "kir", tusi: "kiro" }
+    - word: "pa-11503"
+      forms: { tu: "ਛਡਾ", tusi: "ਛਡਾਓ" }
+      readings: { tu: "chaḍā", tusi: "chaḍāo" }
+    - word: "pa-11504"
+      forms: { tu: "ਕਤਰ", tusi: "ਕਤਰੋ" }
+      readings: { tu: "katar", tusi: "katro" }
+    - word: "pa-11505"
+      forms: { tu: "ਚੂਰ", tusi: "ਚੂਰੋ" }
+      readings: { tu: "cūr", tusi: "cūro" }
+    - word: "pa-11506"
+      forms: { tu: "ਜਤਾ", tusi: "ਜਤਾਓ" }
+      readings: { tu: "jatā", tusi: "jatāo" }
+    - word: "pa-11507"
+      forms: { tu: "ਨੱਸ", tusi: "ਨੱਸੋ" }
+      readings: { tu: "nass", tusi: "nasso" }
+    - word: "pa-11508"
+      forms: { tu: "ਛਿੱਕ", tusi: "ਛਿੱਕੋ" }
+      readings: { tu: "chikk", tusi: "chikko" }
+    - word: "pa-11509"
+      forms: { tu: "ਵਖਾਣ", tusi: "ਵਖਾਣੋ" }
+      readings: { tu: "vakhāṇ", tusi: "vakhāṇo" }
+    - word: "pa-11511"
+      forms: { tu: "ਜਮਾ", tusi: "ਜਮਾਓ" }
+      readings: { tu: "jamā", tusi: "jamāo" }
+    - word: "pa-11512"
+      forms: { tu: "ਸਿੱਜ", tusi: "ਸਿੱਜੋ" }
+      readings: { tu: "sijj", tusi: "sijjo" }
+    - word: "pa-11513"
+      forms: { tu: "ਧਾ", tusi: "ਧਾਓ" }
+      readings: { tu: "dhā", tusi: "dhāo" }
+    - word: "pa-11514"
+      forms: { tu: "ਪਾਲ", tusi: "ਪਾਲੋ" }
+      readings: { tu: "pāl", tusi: "pālo" }
+    - word: "pa-11515"
+      forms: { tu: "ਗਿੱਝ", tusi: "ਗਿੱਝੋ" }
+      readings: { tu: "gijjh", tusi: "gijjho" }
+    - word: "pa-11516"
+      forms: { tu: "ਕਰਾਹ", tusi: "ਕਰਾਹੋ" }
+      readings: { tu: "karāh", tusi: "karāho" }
+    - word: "pa-11517"
+      forms: { tu: "ਗੱਜ", tusi: "ਗੱਜੋ" }
+      readings: { tu: "gajj", tusi: "gajjo" }
+    - word: "pa-11518"
+      forms: { tu: "ਗਰਜ", tusi: "ਗਰਜੋ" }
+      readings: { tu: "garaj", tusi: "garjo" }
+    - word: "pa-11519"
+      forms: { tu: "ਕੰਬ", tusi: "ਕੰਬੋ" }
+      readings: { tu: "kamb", tusi: "kambo" }
+    - word: "pa-11520"
+      forms: { tu: "ਤੱਛ", tusi: "ਤੱਛੋ" }
+      readings: { tu: "tacch", tusi: "taccho" }
+    - word: "pa-11521"
+      forms: { tu: "ਸੱਦ", tusi: "ਸੱਦੋ" }
+      readings: { tu: "sadd", tusi: "saddo" }
+    - word: "pa-11522"
+      forms: { tu: "ਸਦਾ", tusi: "ਸਦਾਓ" }
+      readings: { tu: "sadā", tusi: "sadāo" }
+    - word: "pa-11523"
+      forms: { tu: "ਧਿੱਕਾਰ", tusi: "ਧਿੱਕਾਰੋ" }
+      readings: { tu: "dhikkār", tusi: "dhikkāro" }
+    - word: "pa-11524"
+      forms: { tu: "ਅਜ਼ਮਾ", tusi: "ਅਜ਼ਮਾਓ" }
+      readings: { tu: "azamā", tusi: "azamāo" }
+    - word: "pa-11525"
+      forms: { tu: "ਜਲ", tusi: "ਜਲੋ" }
+      readings: { tu: "jal", tusi: "jalo" }
+    - word: "pa-11526"
+      forms: { tu: "ਲਖ", tusi: "ਲਖੋ" }
+      readings: { tu: "lakh", tusi: "lakho" }
+    - word: "pa-11527"
+      forms: { tu: "ਅੱਕ", tusi: "ਅੱਕੋ" }
+      readings: { tu: "akk", tusi: "akko" }
+    - word: "pa-11528"
+      forms: { tu: "ਨਿਭ", tusi: "ਨਿਭੋ" }
+      readings: { tu: "nibh", tusi: "nibho" }
+    - word: "pa-11529"
+      forms: { tu: "ਡੰਗ", tusi: "ਡੰਗੋ" }
+      readings: { tu: "ḍaṅg", tusi: "ḍaṅgo" }
+    - word: "pa-11530"
+      forms: { tu: "ਵੰਡ", tusi: "ਵੰਡੋ" }
+      readings: { tu: "vaṇḍ", tusi: "vaṇḍo" }
+    - word: "pa-11531"
+      forms: { tu: "ਵਿਹਾਜ", tusi: "ਵਿਹਾਜੋ" }
+      readings: { tu: "vihāj", tusi: "vihājo" }
+    - word: "pa-11533"
+      forms: { tu: "ਹਿਚਕ", tusi: "ਹਿਚਕੋ" }
+      readings: { tu: "hicak", tusi: "hicko" }
+    - word: "pa-11534"
+      forms: { tu: "ਘੁਸ", tusi: "ਘੁਸੋ" }
+      readings: { tu: "ghus", tusi: "ghuso" }
+    - word: "pa-11536"
+      forms: { tu: "ਸੋਧ", tusi: "ਸੋਧੋ" }
+      readings: { tu: "sodh", tusi: "sodho" }
+    - word: "pa-11539"
+      forms: { tu: "ਠਹਿਰ", tusi: "ਠਹਿਰੋ" }
+      readings: { tu: "ṭhahir", tusi: "ṭhahiro" }
+    - word: "pa-11540"
+      forms: { tu: "ਸਜ", tusi: "ਸਜੋ" }
+      readings: { tu: "saj", tusi: "sajo" }
+    - word: "pa-11542"
+      forms: { tu: "ਚੰਭਲ਼", tusi: "ਚੰਭਲ਼ੋ" }
+      readings: { tu: "cambhaḷ", tusi: "cambhḷo" }
+    - word: "pa-11543"
+      forms: { tu: "ਸਿਖਾ", tusi: "ਸਿਖਾਓ" }
+      readings: { tu: "sikhā", tusi: "sikhāo" }
+    - word: "pa-11544"
+      forms: { tu: "ਲੁੜ੍ਹਕ", tusi: "ਲੁੜ੍ਹਕੋ" }
+      readings: { tu: "luṛhak", tusi: "luṛhko" }
+    - word: "pa-11545"
+      forms: { tu: "ਪੁਕਾਰ", tusi: "ਪੁਕਾਰੋ" }
+      readings: { tu: "pukār", tusi: "pukāro" }
+    - word: "pa-11546"
+      forms: { tu: "ਨਿੱਕਲ", tusi: "ਨਿੱਕਲੋ" }
+      readings: { tu: "nikkal", tusi: "nikkalo" }
+    - word: "pa-11547"
+      forms: { tu: "ਉਗਰਾਹ", tusi: "ਉਗਰਾਹੋ" }
+      readings: { tu: "ugarāh", tusi: "ugarāho" }
+    - word: "pa-11548"
+      forms: { tu: "ਉੱਗਰ", tusi: "ਉੱਗਰੋ" }
+      readings: { tu: "uggar", tusi: "uggaro" }
+    - word: "pa-11549"
+      forms: { tu: "ਉਗਮ", tusi: "ਉਗਮੋ" }
+      readings: { tu: "ugam", tusi: "ugamo" }
+    - word: "pa-11550"
+      forms: { tu: "ਉੱਗ", tusi: "ਉੱਗੋ" }
+      readings: { tu: "ugg", tusi: "uggo" }
+    - word: "pa-1015"
+      forms: { tu: "ਕਰ", tusi: "ਕਰੋ" }
+      readings: { tu: "kar", tusi: "karo" }
+    - word: "pa-1016"
+      forms: { tu: "ਹੋ", tusi: "ਹੋਵੋ" }
+      readings: { tu: "ho", tusi: "hovo" }
+    - word: "pa-1017"
+      forms: { tu: "ਜਾ", tusi: "ਜਾਓ" }
+      readings: { tu: "jā", tusi: "jāo" }
+    - word: "pa-1018"
+      forms: { tu: "ਆ", tusi: "ਆਓ" }
+      readings: { tu: "ā", tusi: "āo" }
+    - word: "pa-1019"
+      forms: { tu: "ਖਾ", tusi: "ਖਾਓ" }
+      readings: { tu: "khā", tusi: "khāo" }
+    - word: "pa-1020"
+      forms: { tu: "ਪੀ", tusi: "ਪੀਓ" }
+      readings: { tu: "pī", tusi: "pīo" }
+    - word: "pa-1021"
+      forms: { tu: "ਦੇ", tusi: "ਦੇਓ" }
+      readings: { tu: "de", tusi: "deo" }
+    - word: "pa-1022"
+      forms: { tu: "ਲੈ", tusi: "ਲਓ" }
+      readings: { tu: "lai", tusi: "lao" }
+    - word: "pa-1023"
+      forms: { tu: "ਦੇਖ", tusi: "ਦੇਖੋ" }
+      readings: { tu: "dekh", tusi: "dekho" }
+    - word: "pa-1024"
+      forms: { tu: "ਸੁਣ", tusi: "ਸੁਣੋ" }
+      readings: { tu: "suṇ", tusi: "suṇo" }
+    - word: "pa-1025"
+      forms: { tu: "ਬੋਲ", tusi: "ਬੋਲੋ" }
+      readings: { tu: "bol", tusi: "bolo" }
+    - word: "pa-1026"
+      forms: { tu: "ਕਹਿ", tusi: "ਕਹੋ" }
+      readings: { tu: "kahi", tusi: "kaho" }
+    - word: "pa-1027"
+      forms: { tu: "ਪੁੱਛ", tusi: "ਪੁੱਛੋ" }
+      readings: { tu: "pucch", tusi: "puccho" }
+    - word: "pa-1028"
+      forms: { tu: "ਜਾਣ", tusi: "ਜਾਣੋ" }
+      readings: { tu: "jāṇ", tusi: "jāṇo" }
+    - word: "pa-1029"
+      forms: { tu: "ਸਮਝ", tusi: "ਸਮਝੋ" }
+      readings: { tu: "samajh", tusi: "samjho" }
+    - word: "pa-1030"
+      forms: { tu: "ਚਾਹ", tusi: "ਚਾਹੋ" }
+      readings: { tu: "cāh", tusi: "cāho" }
+    - word: "pa-1031"
+      forms: { tu: "ਰਹਿ", tusi: "ਰਹੋ" }
+      readings: { tu: "rahi", tusi: "raho" }
+    - word: "pa-1032"
+      forms: { tu: "ਬੈਠ", tusi: "ਬੈਠੋ" }
+      readings: { tu: "baiṭh", tusi: "baiṭho" }
+    - word: "pa-1033"
+      forms: { tu: "ਉੱਠ", tusi: "ਉੱਠੋ" }
+      readings: { tu: "uṭṭh", tusi: "uṭṭho" }
+    - word: "pa-1034"
+      forms: { tu: "ਸੌ", tusi: "ਸੌਓ" }
+      readings: { tu: "sau", tusi: "sauo" }
+    - word: "pa-1035"
+      forms: { tu: "ਚੱਲ", tusi: "ਚੱਲੋ" }
+      readings: { tu: "call", tusi: "callo" }
+    - word: "pa-1036"
+      forms: { tu: "ਲਿਖ", tusi: "ਲਿਖੋ" }
+      readings: { tu: "likh", tusi: "likho" }
+    - word: "pa-1037"
+      forms: { tu: "ਸਿੱਖ", tusi: "ਸਿੱਖੋ" }
+      readings: { tu: "sikkh", tusi: "sikkho" }
+    - word: "pa-1038"
+      forms: { tu: "ਮਿਲ", tusi: "ਮਿਲੋ" }
+      readings: { tu: "mil", tusi: "milo" }
+    - word: "pa-1039"
+      forms: { tu: "ਰੱਖ", tusi: "ਰੱਖੋ" }
+      readings: { tu: "rakkh", tusi: "rakkho" }
+    - word: "pa-1040"
+      forms: { tu: "ਹੱਸ", tusi: "ਹੱਸੋ" }
+      readings: { tu: "hass", tusi: "hasso" }
+    - word: "pa-1041"
+      forms: { tu: "ਰੋ", tusi: "ਰੋਵੋ" }
+      readings: { tu: "ro", tusi: "rovo" }
+    - word: "pa-1042"
+      forms: { tu: "ਗਾ", tusi: "ਗਾਓ" }
+      readings: { tu: "gā", tusi: "gāo" }
+    - word: "pa-1043"
+      forms: { tu: "ਨੱਚ", tusi: "ਨੱਚੋ" }
+      readings: { tu: "nacc", tusi: "nacco" }
+    - word: "pa-1044"
+      forms: { tu: "ਸੋਚ", tusi: "ਸੋਚੋ" }
+      readings: { tu: "soc", tusi: "soco" }
+    - word: "pa-1045"
+      forms: { tu: "ਭੁੱਲ", tusi: "ਭੁੱਲੋ" }
+      readings: { tu: "bhull", tusi: "bhullo" }
+    - word: "pa-1046"
+      forms: { tu: "ਦੱਸ", tusi: "ਦੱਸੋ" }
+      readings: { tu: "dass", tusi: "dasso" }
+    - word: "pa-1047"
+      forms: { tu: "ਦੌੜ", tusi: "ਦੌੜੋ" }
+      readings: { tu: "dauṛ", tusi: "dauṛo" }
+    - word: "pa-9020"
+      forms: { tu: "ਕਮਾ", tusi: "ਕਮਾਓ" }
+      readings: { tu: "kamā", tusi: "kamāo" }
+rules:
+  - id: "pa-rule-imperatives"
+    slots: ["tu", "tusi"]
+    words: [{ word: "ਕਰ", reading: "kar" }, { word: "ਕਰੋ", reading: "karo" }]

@@ -1,0 +1,66 @@
+# Sentences for indefinites, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-indefinites"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11695"
+    target: "ਕੀ ਇੱਥੇ ਕੋਈ ਚਰਚ ਹੈ?"
+    reading: "kī itthe koī carac hai?"
+    ipa: "kiː ɪt̪ʰːeː koːiː tʃəɾətʃ ɦɛː"
+    phonetic: "[kiː ɪt̪ʰːeː koːiː tʃəɾətʃ ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਚਰਚ", base: "ਚਰਚ", reading: "carac" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-11696"
+    target: "ਮੇਰੇ ਭਰਾ ਨੂੰ ਕੁਝ ਪਾਣੀ ਦਿਓ।"
+    reading: "mere bharā nūṁ kujh pāṇī dio."
+    ipa: "meːɾeː pə˥˩ɾaː nũː kʊ˥dʒ paːɳiː d̪ɪoː"
+    phonetic: "[meːɾeː pə˥˩ɾäː nũː kʊ˥dʒ päːɳiː d̪ɪoː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਦਿਓ", ref: "pa-3006" }]
+  - id: "pa-11697"
+    target: "ਕੋਈ ਗੱਲ ਨਹੀਂ!"
+    reading: "koī gall nahīṁ!"
+    ipa: "koːiː ɡəlː nəɦĩː"
+    phonetic: "[koːiː ɡəlː nəɦĩː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+  - id: "pa-11698"
+    target: "ਹਰ ਕੋਈ ਬਣ ਗਿਆ ਉਹਦਾ ਮਤਵਾਲਾ ਏ।"
+    reading: "har koī baṇ giā uhdā matvālā e."
+    ipa: "ɦəɾ koːiː bəɳ ɡɪaː oː˥d̪aː mət̪ʋaːlaː eː"
+    phonetic: "[ɦəɾ koːiː bəɳ ɡɪäː oː˥d̪äː mət̪ʋäːläː eː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਬਣ", base: "ਬਣ", reading: "baṇ" }, { word: "ਗਿਆ", ref: "pa-1017" }, { word: "ਉਹਦਾ", ref: "pa-0079" }, { word: "ਮਤਵਾਲਾ", base: "ਮਤਵਾਲਾ", reading: "matvālā" }]
+  - id: "pa-11699"
+    target: "ਇੱਕ ਦਮ ਸਭ ਕੁਝ ਬਦਲ ਗਿਆ।"
+    reading: "ikk dam sabh kujh badal giā."
+    ipa: "ɪkː d̪əm sə˥b kʊ˥dʒ bəd̪əl ɡɪaː"
+    phonetic: "[ɪkː d̪əm sə˥b kʊ˥dʒ bəd̪əl ɡɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਦਮ", base: "ਦਮ", reading: "dam" }, { word: "ਬਦਲ", base: "ਬਦਲ", reading: "badal" }, { word: "ਗਿਆ", ref: "pa-1017" }]
+  - id: "pa-11700"
+    target: "ਮੇਰੇ ਪੱਲੇ ਕੁਝ ਨਹੀਂ।"
+    reading: "mere palle kujh nahīṁ."
+    ipa: "meːɾeː pəlːeː kʊ˥dʒ nəɦĩː"
+    phonetic: "[meːɾeː pəlːeː kʊ˥dʒ nəɦĩː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਪੱਲੇ", base: "ਪੱਲੇ", reading: "palle" }]
+  - id: "pa-11701"
+    target: "ਕੁਝ ਨਹੀਂ ਹੋਇਆ।"
+    reading: "kujh nahīṁ hoiā."
+    ipa: "kʊ˥dʒ nəɦĩː ɦoːɪaː"
+    phonetic: "[kʊ˥dʒ nəɦĩː ɦoːɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੋਇਆ", ref: "pa-1016" }]

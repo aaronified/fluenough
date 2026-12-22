@@ -1,0 +1,35 @@
+# Sentences for relative, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-relative"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11656"
+    target: "ਉਹ ਜਿਵੇਂ ਗਾਉਂਦੀ ਹੈ, ਕੋਈ ਹੋਰ ਨਹੀਂ ਗਾ ਸਕਦਾ।"
+    reading: "uh jiveṁ gāuṁdī hai, koī hor nahīṁ gā sakdā."
+    ipa: "oː˥ dʒɪʋẽː ɡaːʊnd̪iː ɦɛː koːiː ɦoːɾ nəɦĩː ɡaː səkd̪aː"
+    phonetic: "[oː˥ dʒɪʋẽː ɡäːʊn̪d̪iː ɦɛː koːiː ɦoːɾ nəɦĩː ɡäː səkd̪äː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਜਿਵੇਂ", base: "ਜਿਵੇਂ", reading: "jiveṁ" }, { word: "ਗਾਉਂਦੀ", ref: "pa-1042" }, { word: "ਹੈ", ref: "pa-1016" }, { word: "ਗਾ", ref: "pa-1042" }, { word: "ਸਕਦਾ", base: "ਸਕਣਾ", reading: "sakaṇā" }]
+  - id: "pa-11657"
+    target: "ਮੈਨੂੰ ਫਲ ਪਸੰਦ ਹਨ, ਜਿਵੇਂ ਕਿ ਸੇਬ ਅਤੇ ਕੇਲੇ।"
+    reading: "mainūṁ phal pasand han, jiveṁ ki seb ate kele."
+    ipa: "mɛːnũː pʰəl pəsənd̪ ɦən dʒɪʋẽː kɪ seːb ət̪eː keːleː"
+    phonetic: "[mɛːnũː pʰəl pəsən̪d̪ ɦən dʒɪʋẽː kɪ seːb ət̪eː keːleː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹਨ", ref: "pa-1016" }, { word: "ਜਿਵੇਂ", base: "ਜਿਵੇਂ", reading: "jiveṁ" }, { word: "ਕੇਲੇ", ref: "pa-4128" }]
+  - id: "pa-11658"
+    target: "ਜਿਸ ਪਿੰਡ ਵਿੱਚ ਉਹ ਰਹਿੰਦਾ ਹੈ, ਉਹ ਬਹੁਤ ਸੋਹਣਾ ਹੈ।"
+    reading: "jis piṇḍ vicc uh rahindā hai, uh bahut sohṇā hai."
+    ipa: "dʒɪs pɪɳɖ ʋɪtʃː oː˥ ɾɛː˥nd̪aː ɦɛː oː˥ bɔː˥t̪ soː˥ɳaː ɦɛː"
+    phonetic: "[dʒɪs pɪɳɖ ʋɪtʃː oː˥ ɾɛː˥n̪d̪äː ɦɛː oː˥ bɔː˥t̪ soː˥ɳäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਜਿਸ", base: "ਜਿਸ", reading: "jis" }, { word: "ਰਹਿੰਦਾ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]

@@ -1,0 +1,67 @@
+# Sentences for compound-verbs, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-compound-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11680"
+    target: "ਮੈਂ ਨਹੀਂ ਜਾਵਾਂਗਾ!"
+    reading: "maiṁ nahīṁ jāvāṁgā!"
+    ipa: "mɛ̃ː nəɦĩː dʒaːʋaːŋɡaː"
+    phonetic: "[mɛ̃ː nəɦĩː dʒäːʋäːŋɡäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਜਾਵਾਂਗਾ", ref: "pa-1017" }]
+  - id: "pa-11681"
+    target: "ਪੜ੍ਹ ਲਿਆ ਹਾਂ"
+    reading: "paṛh liā hāṁ"
+    ipa: "pə˥ɽ lɪaː ɦãː"
+    phonetic: "[pə˥ɽ lɪäː ɦä̃ː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਲਿਆ", ref: "pa-1022" }]
+  - id: "pa-11682"
+    target: "ਉਸ ਨੂੰ ਮਾਰ ਦਿੱਤਾ।"
+    reading: "us nūṁ mār dittā."
+    ipa: "ʊs nũː maːɾ d̪ɪt̪ːaː"
+    phonetic: "[ʊs nũː mäːɾ d̪ɪt̪ːäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਮਾਰ", base: "ਮਾਰ", reading: "mār" }, { word: "ਦਿੱਤਾ", ref: "pa-1021" }]
+  - id: "pa-11683"
+    target: "ਮੈਂ ਨਈਂ ਜਾਵਾਂਗਾ!"
+    reading: "maiṁ naīṁ jāvāṁgā!"
+    ipa: "mɛ̃ː nəĩː dʒaːʋaːŋɡaː"
+    phonetic: "[mɛ̃ː nəĩː dʒäːʋäːŋɡäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਨਈਂ", base: "ਨਈਂ", reading: "naīṁ" }, { word: "ਜਾਵਾਂਗਾ", ref: "pa-1017" }]
+  - id: "pa-11684"
+    target: "ਉਹਦਾ ਨਾਮ ਭੁੱਲਿਆ।"
+    reading: "uhdā nām bhulliā."
+    ipa: "oː˥d̪aː naːm pʊ˥˩lːɪaː"
+    phonetic: "[oː˥d̪äː näːm pʊ˥˩lːɪäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਉਹਦਾ", ref: "pa-0079" }, { word: "ਭੁੱਲਿਆ", ref: "pa-1045" }]
+  - id: "pa-11685"
+    target: "ਅੱਖਾਂ ਮੀਟ ਜਾਣਾ"
+    reading: "akkhāṁ mīṭ jāṇā"
+    ipa: "əkʰːãː miːʈ dʒaːɳaː"
+    phonetic: "[əkʰːä̃ː miːʈ dʒäːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਅੱਖਾਂ", ref: "pa-5103" }, { word: "ਮੀਟ", base: "ਮੀਟਣਾ", reading: "mīṭṇā" }]
+  - id: "pa-11686"
+    target: "ਕਿਰਪਾ ਕਰਕੇ ਦੋ ਸੇਬ ਰਸ ਦੇ ਗਲਾਸ ਦੇਣਾ।"
+    reading: "kirpā karke do seb ras de galās deṇā."
+    ipa: "kɪɾpaː kəɾkeː d̪oː seːb ɾəs d̪eː ɡəlaːs d̪eːɳaː"
+    phonetic: "[kɪɾpäː kəɾkeː d̪oː seːb ɾəs d̪eː ɡəläːs d̪eːɳäː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਕਿਰਪਾ", base: "ਕਿਰਪਾ", reading: "kirpā" }, { word: "ਕਰਕੇ", base: "ਕਰਕੇ", reading: "karke" }, { word: "ਰਸ", base: "ਰਸ", reading: "ras" }, { word: "ਦੇ", ref: "pa-3006" }]

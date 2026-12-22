@@ -1,0 +1,43 @@
+# Sentences for passive, from en.wiktionary usage examples and Tatoeba only; nothing is composed. Readings and IPA come from tools/transcribe.py.
+schema: 1
+id: "pa-grammar-passive"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "pa-11669"
+    target: "ਮੇਰਾ ਸਾਰਾ ਕੰਮ ਨਿੱਬੜ ਗਿਆ ਹੈ।"
+    reading: "merā sārā kamm nibbaṛ giā hai."
+    ipa: "meːɾaː saːɾaː kəmː nɪbːəɽ ɡɪaː ɦɛː"
+    phonetic: "[meːɾäː säːɾäː kəmː nɪbːəɽ ɡɪäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਨਿੱਬੜ", base: "ਨਿੱਬੜਨਾ", reading: "nibbaṛnā" }, { word: "ਗਿਆ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-11670"
+    target: "ਉਪਰੋਕਤ ਕਾਰਨਾਂ ਕਰਕੇ ਅਰਜ਼ੀ ਰੱਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
+    reading: "uparokat kārnāṁ karke arazī radd kītī jāṁdī hai."
+    ipa: "ʊpəɾoːkət̪ kaːɾnãː kəɾkeː əɾəziː ɾəd̪ː kiːt̪iː dʒaːnd̪iː ɦɛː"
+    phonetic: "[ʊpəɾoːkət̪ käːɾnä̃ː kəɾkeː əɾəziː ɾəd̪ː kiːt̪iː dʒäːn̪d̪iː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਉਪਰੋਕਤ", base: "ਉਪਰੋਕਤ", reading: "uparokat" }, { word: "ਕਾਰਨਾਂ", ref: "pa-11414" }, { word: "ਕਰਕੇ", base: "ਕਰਕੇ", reading: "karke" }, { word: "ਰੱਦ", base: "ਰੱਦ", reading: "radd" }, { word: "ਕੀਤੀ", ref: "pa-1015" }, { word: "ਜਾਂਦੀ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-11671"
+    target: "ਇਹ ਰਸ ਕਾਫ਼ੀ ਸੰਘਣਾ ਹੋ ਗਿਆ ਹੈ।"
+    reading: "ih ras kāfī saṅghṇā ho giā hai."
+    ipa: "eː˥ ɾəs kaːfiː sə˥ŋɡɳaː ɦoː ɡɪaː ɦɛː"
+    phonetic: "[eː˥ ɾəs käːfiː sə˥ŋɡɳäː ɦoː ɡɪäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਰਸ", base: "ਰਸ", reading: "ras" }, { word: "ਸੰਘਣਾ", base: "ਸੰਘਣਾ", reading: "saṅghṇā" }, { word: "ਹੋ", ref: "pa-1016" }, { word: "ਗਿਆ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]
+  - id: "pa-11672"
+    target: "ਹੁਣ ਉੱਪਰ ਜਾਣ ਦਾ ਸਮਾਂ ਹੋ ਗਿਆ ਹੈ।"
+    reading: "huṇ uppar jāṇ dā samāṁ ho giā hai."
+    ipa: "ɦʊɳ ʊpːəɾ dʒaːɳ d̪aː səmãː ɦoː ɡɪaː ɦɛː"
+    phonetic: "[ɦʊɳ ʊpːəɾ dʒäːɳ d̪äː səmä̃ː ɦoː ɡɪäː ɦɛː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases: [{ word: "ਹੋ", ref: "pa-1016" }, { word: "ਗਿਆ", ref: "pa-1017" }, { word: "ਹੈ", ref: "pa-1016" }]

@@ -1,0 +1,851 @@
+# Punjabi rules: past-more. Verb forms follow the en.wiktionary pa-conj tables of each verb; readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-past-more"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-10331", "pa-10333", "pa-10336", "pa-0010", "pa-1181", "pa-10464", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10484", "pa-10487", "pa-10488", "pa-11345", "pa-11510", "pa-11532", "pa-11535", "pa-11537", "pa-11538", "pa-11541"]
+  slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+  rows:
+    - word: "pa-10332"
+      forms: { "m-sg": "ਬੰਨ੍ਹਿਆ ਸੀ", "f-sg": "ਬੰਨ੍ਹੀ ਸੀ", "m-pl": "ਬੰਨ੍ਹੇ ਸਨ", "f-pl": "ਬੰਨ੍ਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bannhiā sī", "f-sg": "bannhī sī", "m-pl": "bannhe san", "f-pl": "bannhīāṁ san" }
+    - word: "pa-10334"
+      forms: { "m-sg": "ਪੁੱਟਿਆ ਸੀ", "f-sg": "ਪੁੱਟੀ ਸੀ", "m-pl": "ਪੁੱਟੇ ਸਨ", "f-pl": "ਪੁੱਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "puṭṭiā sī", "f-sg": "puṭṭī sī", "m-pl": "puṭṭe san", "f-pl": "puṭṭīāṁ san" }
+    - word: "pa-10335"
+      forms: { "m-sg": "ਪਾੜਿਆ ਸੀ", "f-sg": "ਪਾੜੀ ਸੀ", "m-pl": "ਪਾੜੇ ਸਨ", "f-pl": "ਪਾੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pāṛiā sī", "f-sg": "pāṛī sī", "m-pl": "pāṛe san", "f-pl": "pāṛīāṁ san" }
+    - word: "pa-10337"
+      forms: { "m-sg": "ਘਟਾਇਆ ਸੀ", "f-sg": "ਘਟਾਈ ਸੀ", "m-pl": "ਘਟਾਏ ਸਨ", "f-pl": "ਘਟਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "ghaṭāiā sī", "f-sg": "ghaṭāī sī", "m-pl": "ghaṭāe san", "f-pl": "ghaṭāīāṁ san" }
+    - word: "pa-10338"
+      forms: { "m-sg": "ਵਿਛੋੜਿਆ ਸੀ", "f-sg": "ਵਿਛੋੜੀ ਸੀ", "m-pl": "ਵਿਛੋੜੇ ਸਨ", "f-pl": "ਵਿਛੋੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vichoṛiā sī", "f-sg": "vichoṛī sī", "m-pl": "vichoṛe san", "f-pl": "vichoṛīāṁ san" }
+    - word: "pa-10339"
+      forms: { "m-sg": "ਤਾਣਿਆ ਸੀ", "f-sg": "ਤਾਣੀ ਸੀ", "m-pl": "ਤਾਣੇ ਸਨ", "f-pl": "ਤਾਣੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tāṇiā sī", "f-sg": "tāṇī sī", "m-pl": "tāṇe san", "f-pl": "tāṇīāṁ san" }
+    - word: "pa-10340"
+      forms: { "m-sg": "ਤਣਿਆ ਸੀ", "f-sg": "ਤਣੀ ਸੀ", "m-pl": "ਤਣੇ ਸਨ", "f-pl": "ਤਣੀਆਂ ਸਨ" }
+      readings: { "m-sg": "taṇiā sī", "f-sg": "taṇī sī", "m-pl": "taṇe san", "f-pl": "taṇīāṁ san" }
+    - word: "pa-10341"
+      forms: { "m-sg": "ਸੜਿਆ ਸੀ", "f-sg": "ਸੜੀ ਸੀ", "m-pl": "ਸੜੇ ਸਨ", "f-pl": "ਸੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "saṛiā sī", "f-sg": "saṛī sī", "m-pl": "saṛe san", "f-pl": "saṛīāṁ san" }
+    - word: "pa-10342"
+      forms: { "m-sg": "ਧੁਪਿਆ ਸੀ", "f-sg": "ਧੁਪੀ ਸੀ", "m-pl": "ਧੁਪੇ ਸਨ", "f-pl": "ਧੁਪੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dhupiā sī", "f-sg": "dhupī sī", "m-pl": "dhupe san", "f-pl": "dhupīāṁ san" }
+    - word: "pa-10343"
+      forms: { "m-sg": "ਪੂੰਝਿਆ ਸੀ", "f-sg": "ਪੂੰਝੀ ਸੀ", "m-pl": "ਪੂੰਝੇ ਸਨ", "f-pl": "ਪੂੰਝੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pūñjhiā sī", "f-sg": "pūñjhī sī", "m-pl": "pūñjhe san", "f-pl": "pūñjhīāṁ san" }
+    - word: "pa-10344"
+      forms: { "m-sg": "ਥੱਪਿਆ ਸੀ", "f-sg": "ਥੱਪੀ ਸੀ", "m-pl": "ਥੱਪੇ ਸਨ", "f-pl": "ਥੱਪੀਆਂ ਸਨ" }
+      readings: { "m-sg": "thappiā sī", "f-sg": "thappī sī", "m-pl": "thappe san", "f-pl": "thappīāṁ san" }
+    - word: "pa-10345"
+      forms: { "m-sg": "ਚੂੰਡਿਆ ਸੀ", "f-sg": "ਚੂੰਡੀ ਸੀ", "m-pl": "ਚੂੰਡੇ ਸਨ", "f-pl": "ਚੂੰਡੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cūṇḍiā sī", "f-sg": "cūṇḍī sī", "m-pl": "cūṇḍe san", "f-pl": "cūṇḍīāṁ san" }
+    - word: "pa-10346"
+      forms: { "m-sg": "ਸੀਤਾ ਸੀ", "f-sg": "ਸੀਤੀ ਸੀ", "m-pl": "ਸੀਤੇ ਸਨ", "f-pl": "ਸੀਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sītā sī", "f-sg": "sītī sī", "m-pl": "sīte san", "f-pl": "sītīāṁ san" }
+    - word: "pa-10347"
+      forms: { "m-sg": "ਤਲ਼ਿਆ ਸੀ", "f-sg": "ਤਲ਼ੀ ਸੀ", "m-pl": "ਤਲ਼ੇ ਸਨ", "f-pl": "ਤਲ਼ੀਆਂ ਸਨ" }
+      readings: { "m-sg": "taḷiā sī", "f-sg": "taḷī sī", "m-pl": "taḷe san", "f-pl": "taḷīāṁ san" }
+    - word: "pa-10348"
+      forms: { "m-sg": "ਨਿਤਾਰਿਆ ਸੀ", "f-sg": "ਨਿਤਾਰੀ ਸੀ", "m-pl": "ਨਿਤਾਰੇ ਸਨ", "f-pl": "ਨਿਤਾਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nitāriā sī", "f-sg": "nitārī sī", "m-pl": "nitāre san", "f-pl": "nitārīāṁ san" }
+    - word: "pa-10349"
+      forms: { "m-sg": "ਭਿੱਜਿਆ ਸੀ", "f-sg": "ਭਿੱਜੀ ਸੀ", "m-pl": "ਭਿੱਜੇ ਸਨ", "f-pl": "ਭਿੱਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhijjiā sī", "f-sg": "bhijjī sī", "m-pl": "bhijje san", "f-pl": "bhijjīāṁ san" }
+    - word: "pa-10350"
+      forms: { "m-sg": "ਡੁੱਲ੍ਹਿਆ ਸੀ", "f-sg": "ਡੁੱਲ੍ਹੀ ਸੀ", "m-pl": "ਡੁੱਲ੍ਹੇ ਸਨ", "f-pl": "ਡੁੱਲ੍ਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍullhiā sī", "f-sg": "ḍullhī sī", "m-pl": "ḍullhe san", "f-pl": "ḍullhīāṁ san" }
+    - word: "pa-10351"
+      forms: { "m-sg": "ਲਾਇਆ ਸੀ", "f-sg": "ਲਾਈ ਸੀ", "m-pl": "ਲਾਏ ਸਨ", "f-pl": "ਲਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "lāiā sī", "f-sg": "lāī sī", "m-pl": "lāe san", "f-pl": "lāīāṁ san" }
+    - word: "pa-10352"
+      forms: { "m-sg": "ਭੁਕਿਆ ਸੀ", "f-sg": "ਭੁਕੀ ਸੀ", "m-pl": "ਭੁਕੇ ਸਨ", "f-pl": "ਭੁਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhukiā sī", "f-sg": "bhukī sī", "m-pl": "bhuke san", "f-pl": "bhukīāṁ san" }
+    - word: "pa-10353"
+      forms: { "m-sg": "ਅਟਕਿਆ ਸੀ", "f-sg": "ਅਟਕੀ ਸੀ", "m-pl": "ਅਟਕੇ ਸਨ", "f-pl": "ਅਟਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "aṭakiā sī", "f-sg": "aṭakī sī", "m-pl": "aṭake san", "f-pl": "aṭakīāṁ san" }
+    - word: "pa-10354"
+      forms: { "m-sg": "ਪੁੱਜਿਆ ਸੀ", "f-sg": "ਪੁੱਜੀ ਸੀ", "m-pl": "ਪੁੱਜੇ ਸਨ", "f-pl": "ਪੁੱਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pujjiā sī", "f-sg": "pujjī sī", "m-pl": "pujje san", "f-pl": "pujjīāṁ san" }
+    - word: "pa-10355"
+      forms: { "m-sg": "ਸੁੱਕਿਆ ਸੀ", "f-sg": "ਸੁੱਕੀ ਸੀ", "m-pl": "ਸੁੱਕੇ ਸਨ", "f-pl": "ਸੁੱਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sukkiā sī", "f-sg": "sukkī sī", "m-pl": "sukke san", "f-pl": "sukkīāṁ san" }
+    - word: "pa-10356"
+      forms: { "m-sg": "ਜੋੜਿਆ ਸੀ", "f-sg": "ਜੋੜੀ ਸੀ", "m-pl": "ਜੋੜੇ ਸਨ", "f-pl": "ਜੋੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "joṛiā sī", "f-sg": "joṛī sī", "m-pl": "joṛe san", "f-pl": "joṛīāṁ san" }
+    - word: "pa-10357"
+      forms: { "m-sg": "ਭੇੜਿਆ ਸੀ", "f-sg": "ਭੇੜੀ ਸੀ", "m-pl": "ਭੇੜੇ ਸਨ", "f-pl": "ਭੇੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bheṛiā sī", "f-sg": "bheṛī sī", "m-pl": "bheṛe san", "f-pl": "bheṛīāṁ san" }
+    - word: "pa-10358"
+      forms: { "m-sg": "ਠਰਿਆ ਸੀ", "f-sg": "ਠਰੀ ਸੀ", "m-pl": "ਠਰੇ ਸਨ", "f-pl": "ਠਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭhariā sī", "f-sg": "ṭharī sī", "m-pl": "ṭhare san", "f-pl": "ṭharīāṁ san" }
+    - word: "pa-10359"
+      forms: { "m-sg": "ਕੱਜਿਆ ਸੀ", "f-sg": "ਕੱਜੀ ਸੀ", "m-pl": "ਕੱਜੇ ਸਨ", "f-pl": "ਕੱਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kajjiā sī", "f-sg": "kajjī sī", "m-pl": "kajje san", "f-pl": "kajjīāṁ san" }
+    - word: "pa-10360"
+      forms: { "m-sg": "ਵਿਹਾ ਸੀ", "f-sg": "ਵਹੀ ਸੀ", "m-pl": "ਵਹੇ ਸਨ", "f-pl": "ਵਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vihā sī", "f-sg": "vahī sī", "m-pl": "vahe san", "f-pl": "vahīāṁ san" }
+    - word: "pa-10361"
+      forms: { "m-sg": "ਥੰਮ੍ਹਿਆ ਸੀ", "f-sg": "ਥੰਮ੍ਹੀ ਸੀ", "m-pl": "ਥੰਮ੍ਹੇ ਸਨ", "f-pl": "ਥੰਮ੍ਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "thammhiā sī", "f-sg": "thammhī sī", "m-pl": "thammhe san", "f-pl": "thammhīāṁ san" }
+    - word: "pa-10362"
+      forms: { "m-sg": "ਉੱਤਰਿਆ ਸੀ", "f-sg": "ਉੱਤਰੀ ਸੀ", "m-pl": "ਉੱਤਰੇ ਸਨ", "f-pl": "ਉੱਤਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uttariā sī", "f-sg": "uttarī sī", "m-pl": "uttare san", "f-pl": "uttarīāṁ san" }
+    - word: "pa-10363"
+      forms: { "m-sg": "ਉਤਾਰਿਆ ਸੀ", "f-sg": "ਉਤਾਰੀ ਸੀ", "m-pl": "ਉਤਾਰੇ ਸਨ", "f-pl": "ਉਤਾਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "utāriā sī", "f-sg": "utārī sī", "m-pl": "utāre san", "f-pl": "utārīāṁ san" }
+    - word: "pa-10364"
+      forms: { "m-sg": "ਘੋਟਿਆ ਸੀ", "f-sg": "ਘੋਟੀ ਸੀ", "m-pl": "ਘੋਟੇ ਸਨ", "f-pl": "ਘੋਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghoṭiā sī", "f-sg": "ghoṭī sī", "m-pl": "ghoṭe san", "f-pl": "ghoṭīāṁ san" }
+    - word: "pa-10365"
+      forms: { "m-sg": "ਸਜਾਇਆ ਸੀ", "f-sg": "ਸਜਾਈ ਸੀ", "m-pl": "ਸਜਾਏ ਸਨ", "f-pl": "ਸਜਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "sajāiā sī", "f-sg": "sajāī sī", "m-pl": "sajāe san", "f-pl": "sajāīāṁ san" }
+    - word: "pa-10366"
+      forms: { "m-sg": "ਲੰਘਿਆ ਸੀ", "f-sg": "ਲੰਘੀ ਸੀ", "m-pl": "ਲੰਘੇ ਸਨ", "f-pl": "ਲੰਘੀਆਂ ਸਨ" }
+      readings: { "m-sg": "laṅghiā sī", "f-sg": "laṅghī sī", "m-pl": "laṅghe san", "f-pl": "laṅghīāṁ san" }
+    - word: "pa-10367"
+      forms: { "m-sg": "ਘੌਇਆ ਸੀ", "f-sg": "ਘੌਈ ਸੀ", "m-pl": "ਘੌਏ ਸਨ", "f-pl": "ਘੌਈਆਂ ਸਨ" }
+      readings: { "m-sg": "ghauiā sī", "f-sg": "ghauī sī", "m-pl": "ghaue san", "f-pl": "ghauīāṁ san" }
+    - word: "pa-10368"
+      forms: { "m-sg": "ਚੱਬਿਆ ਸੀ", "f-sg": "ਚੱਬੀ ਸੀ", "m-pl": "ਚੱਬੇ ਸਨ", "f-pl": "ਚੱਬੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cabbiā sī", "f-sg": "cabbī sī", "m-pl": "cabbe san", "f-pl": "cabbīāṁ san" }
+    - word: "pa-10369"
+      forms: { "m-sg": "ਚਬਾਇਆ ਸੀ", "f-sg": "ਚਬਾਈ ਸੀ", "m-pl": "ਚਬਾਏ ਸਨ", "f-pl": "ਚਬਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "cabāiā sī", "f-sg": "cabāī sī", "m-pl": "cabāe san", "f-pl": "cabāīāṁ san" }
+    - word: "pa-10370"
+      forms: { "m-sg": "ਲਿਹਾ ਸੀ", "f-sg": "ਲਹੀ ਸੀ", "m-pl": "ਲਹੇ ਸਨ", "f-pl": "ਲਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "lihā sī", "f-sg": "lahī sī", "m-pl": "lahe san", "f-pl": "lahīāṁ san" }
+    - word: "pa-10371"
+      forms: { "m-sg": "ਟੁੱਟਿਆ ਸੀ", "f-sg": "ਟੁੱਟੀ ਸੀ", "m-pl": "ਟੁੱਟੇ ਸਨ", "f-pl": "ਟੁੱਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭuṭṭiā sī", "f-sg": "ṭuṭṭī sī", "m-pl": "ṭuṭṭe san", "f-pl": "ṭuṭṭīāṁ san" }
+    - word: "pa-10372"
+      forms: { "m-sg": "ਸਾਂਭਿਆ ਸੀ", "f-sg": "ਸਾਂਭੀ ਸੀ", "m-pl": "ਸਾਂਭੇ ਸਨ", "f-pl": "ਸਾਂਭੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sāṁbhiā sī", "f-sg": "sāṁbhī sī", "m-pl": "sāṁbhe san", "f-pl": "sāṁbhīāṁ san" }
+    - word: "pa-10373"
+      forms: { "m-sg": "ਬੀਜਿਆ ਸੀ", "f-sg": "ਬੀਜੀ ਸੀ", "m-pl": "ਬੀਜੇ ਸਨ", "f-pl": "ਬੀਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bījiā sī", "f-sg": "bījī sī", "m-pl": "bīje san", "f-pl": "bījīāṁ san" }
+    - word: "pa-10007"
+      forms: { "m-sg": "ਸੇਕਿਆ ਸੀ", "f-sg": "ਸੇਕੀ ਸੀ", "m-pl": "ਸੇਕੇ ਸਨ", "f-pl": "ਸੇਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sekiā sī", "f-sg": "sekī sī", "m-pl": "seke san", "f-pl": "sekīāṁ san" }
+    - word: "pa-10008"
+      forms: { "m-sg": "ਦਰੜਿਆ ਸੀ", "f-sg": "ਦਰੜੀ ਸੀ", "m-pl": "ਦਰੜੇ ਸਨ", "f-pl": "ਦਰੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "darṛiā sī", "f-sg": "darṛī sī", "m-pl": "darṛe san", "f-pl": "darṛīāṁ san" }
+    - word: "pa-10009"
+      forms: { "m-sg": "ਰੁੱਸਿਆ ਸੀ", "f-sg": "ਰੁੱਸੀ ਸੀ", "m-pl": "ਰੁੱਸੇ ਸਨ", "f-pl": "ਰੁੱਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "russiā sī", "f-sg": "russī sī", "m-pl": "russe san", "f-pl": "russīāṁ san" }
+    - word: "pa-4405"
+      forms: { "m-sg": "ਫਿਰਿਆ ਸੀ", "f-sg": "ਫਿਰੀ ਸੀ", "m-pl": "ਫਿਰੇ ਸਨ", "f-pl": "ਫਿਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "phiriā sī", "f-sg": "phirī sī", "m-pl": "phire san", "f-pl": "phirīāṁ san" }
+    - word: "pa-9000"
+      forms: { "m-sg": "ਮੁੜਿਆ ਸੀ", "f-sg": "ਮੁੜੀ ਸੀ", "m-pl": "ਮੁੜੇ ਸਨ", "f-pl": "ਮੁੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "muṛiā sī", "f-sg": "muṛī sī", "m-pl": "muṛe san", "f-pl": "muṛīāṁ san" }
+    - word: "pa-9001"
+      forms: { "m-sg": "ਤੁਰਿਆ ਸੀ", "f-sg": "ਤੁਰੀ ਸੀ", "m-pl": "ਤੁਰੇ ਸਨ", "f-pl": "ਤੁਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "turiā sī", "f-sg": "turī sī", "m-pl": "ture san", "f-pl": "turīāṁ san" }
+    - word: "pa-10559"
+      forms: { "m-sg": "ਪਾਟਿਆ ਸੀ", "f-sg": "ਪਾਟੀ ਸੀ", "m-pl": "ਪਾਟੇ ਸਨ", "f-pl": "ਪਾਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pāṭiā sī", "f-sg": "pāṭī sī", "m-pl": "pāṭe san", "f-pl": "pāṭīāṁ san" }
+    - word: "pa-1174"
+      forms: { "m-sg": "ਖੇਡਿਆ ਸੀ", "f-sg": "ਖੇਡੀ ਸੀ", "m-pl": "ਖੇਡੇ ਸਨ", "f-pl": "ਖੇਡੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kheḍiā sī", "f-sg": "kheḍī sī", "m-pl": "kheḍe san", "f-pl": "kheḍīāṁ san" }
+    - word: "pa-1175"
+      forms: { "m-sg": "ਪਕਾਇਆ ਸੀ", "f-sg": "ਪਕਾਈ ਸੀ", "m-pl": "ਪਕਾਏ ਸਨ", "f-pl": "ਪਕਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "pakāiā sī", "f-sg": "pakāī sī", "m-pl": "pakāe san", "f-pl": "pakāīāṁ san" }
+    - word: "pa-1176"
+      forms: { "m-sg": "ਧੋਤਾ ਸੀ", "f-sg": "ਧੋਤੀ ਸੀ", "m-pl": "ਧੋਤੇ ਸਨ", "f-pl": "ਧੋਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dhotā sī", "f-sg": "dhotī sī", "m-pl": "dhote san", "f-pl": "dhotīāṁ san" }
+    - word: "pa-1177"
+      forms: { "m-sg": "ਪਹਿਨਿਆ ਸੀ", "f-sg": "ਪਹਿਨੀ ਸੀ", "m-pl": "ਪਹਿਨੇ ਸਨ", "f-pl": "ਪਹਿਨੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pahiniā sī", "f-sg": "pahinī sī", "m-pl": "pahine san", "f-pl": "pahinīāṁ san" }
+    - word: "pa-1178"
+      forms: { "m-sg": "ਖ਼ਰੀਦਿਆ ਸੀ", "f-sg": "ਖ਼ਰੀਦੀ ਸੀ", "m-pl": "ਖ਼ਰੀਦੇ ਸਨ", "f-pl": "ਖ਼ਰੀਦੀਆਂ ਸਨ" }
+      readings: { "m-sg": "k͟harīdiā sī", "f-sg": "k͟harīdī sī", "m-pl": "k͟harīde san", "f-pl": "k͟harīdīāṁ san" }
+    - word: "pa-1179"
+      forms: { "m-sg": "ਵੇਚਿਆ ਸੀ", "f-sg": "ਵੇਚੀ ਸੀ", "m-pl": "ਵੇਚੇ ਸਨ", "f-pl": "ਵੇਚੀਆਂ ਸਨ" }
+      readings: { "m-sg": "veciā sī", "f-sg": "vecī sī", "m-pl": "vece san", "f-pl": "vecīāṁ san" }
+    - word: "pa-1180"
+      forms: { "m-sg": "ਫੜਿਆ ਸੀ", "f-sg": "ਫੜੀ ਸੀ", "m-pl": "ਫੜੇ ਸਨ", "f-pl": "ਫੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "phaṛiā sī", "f-sg": "phaṛī sī", "m-pl": "phaṛe san", "f-pl": "phaṛīāṁ san" }
+    - word: "pa-1182"
+      forms: { "m-sg": "ਡਿੱਗਿਆ ਸੀ", "f-sg": "ਡਿੱਗੀ ਸੀ", "m-pl": "ਡਿੱਗੇ ਸਨ", "f-pl": "ਡਿੱਗੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍiggiā sī", "f-sg": "ḍiggī sī", "m-pl": "ḍigge san", "f-pl": "ḍiggīāṁ san" }
+    - word: "pa-1183"
+      forms: { "m-sg": "ਚੁੱਕਿਆ ਸੀ", "f-sg": "ਚੁੱਕੀ ਸੀ", "m-pl": "ਚੁੱਕੇ ਸਨ", "f-pl": "ਚੁੱਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cukkiā sī", "f-sg": "cukkī sī", "m-pl": "cukke san", "f-pl": "cukkīāṁ san" }
+    - word: "pa-1184"
+      forms: { "m-sg": "ਖਿੱਚਿਆ ਸੀ", "f-sg": "ਖਿੱਚੀ ਸੀ", "m-pl": "ਖਿੱਚੇ ਸਨ", "f-pl": "ਖਿੱਚੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khicciā sī", "f-sg": "khiccī sī", "m-pl": "khicce san", "f-pl": "khiccīāṁ san" }
+    - word: "pa-1185"
+      forms: { "m-sg": "ਧੱਕਿਆ ਸੀ", "f-sg": "ਧੱਕੀ ਸੀ", "m-pl": "ਧੱਕੇ ਸਨ", "f-pl": "ਧੱਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dhakkiā sī", "f-sg": "dhakkī sī", "m-pl": "dhakke san", "f-pl": "dhakkīāṁ san" }
+    - word: "pa-1186"
+      forms: { "m-sg": "ਕੱਟਿਆ ਸੀ", "f-sg": "ਕੱਟੀ ਸੀ", "m-pl": "ਕੱਟੇ ਸਨ", "f-pl": "ਕੱਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kaṭṭiā sī", "f-sg": "kaṭṭī sī", "m-pl": "kaṭṭe san", "f-pl": "kaṭṭīāṁ san" }
+    - word: "pa-1187"
+      forms: { "m-sg": "ਤੋੜਿਆ ਸੀ", "f-sg": "ਤੋੜੀ ਸੀ", "m-pl": "ਤੋੜੇ ਸਨ", "f-pl": "ਤੋੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "toṛiā sī", "f-sg": "toṛī sī", "m-pl": "toṛe san", "f-pl": "toṛīāṁ san" }
+    - word: "pa-1188"
+      forms: { "m-sg": "ਬਣਾਇਆ ਸੀ", "f-sg": "ਬਣਾਈ ਸੀ", "m-pl": "ਬਣਾਏ ਸਨ", "f-pl": "ਬਣਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "baṇāiā sī", "f-sg": "baṇāī sī", "m-pl": "baṇāe san", "f-pl": "baṇāīāṁ san" }
+    - word: "pa-1189"
+      forms: { "m-sg": "ਲੱਭਿਆ ਸੀ", "f-sg": "ਲੱਭੀ ਸੀ", "m-pl": "ਲੱਭੇ ਸਨ", "f-pl": "ਲੱਭੀਆਂ ਸਨ" }
+      readings: { "m-sg": "labbhiā sī", "f-sg": "labbhī sī", "m-pl": "labbhe san", "f-pl": "labbhīāṁ san" }
+    - word: "pa-1190"
+      forms: { "m-sg": "ਗੁਆਇਆ ਸੀ", "f-sg": "ਗੁਆਈ ਸੀ", "m-pl": "ਗੁਆਏ ਸਨ", "f-pl": "ਗੁਆਈਆਂ ਸਨ" }
+      readings: { "m-sg": "guāiā sī", "f-sg": "guāī sī", "m-pl": "guāe san", "f-pl": "guāīāṁ san" }
+    - word: "pa-1191"
+      forms: { "m-sg": "ਉਡੀਕਿਆ ਸੀ", "f-sg": "ਉਡੀਕੀ ਸੀ", "m-pl": "ਉਡੀਕੇ ਸਨ", "f-pl": "ਉਡੀਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uḍīkiā sī", "f-sg": "uḍīkī sī", "m-pl": "uḍīke san", "f-pl": "uḍīkīāṁ san" }
+    - word: "pa-1192"
+      forms: { "m-sg": "ਰੁਕਿਆ ਸੀ", "f-sg": "ਰੁਕੀ ਸੀ", "m-pl": "ਰੁਕੇ ਸਨ", "f-pl": "ਰੁਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "rukiā sī", "f-sg": "rukī sī", "m-pl": "ruke san", "f-pl": "rukīāṁ san" }
+    - word: "pa-1193"
+      forms: { "m-sg": "ਪਹੁੰਚਿਆ ਸੀ", "f-sg": "ਪਹੁੰਚੀ ਸੀ", "m-pl": "ਪਹੁੰਚੇ ਸਨ", "f-pl": "ਪਹੁੰਚੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pahuñciā sī", "f-sg": "pahuñcī sī", "m-pl": "pahuñce san", "f-pl": "pahuñcīāṁ san" }
+    - word: "pa-1194"
+      forms: { "m-sg": "ਵਰਤਿਆ ਸੀ", "f-sg": "ਵਰਤੀ ਸੀ", "m-pl": "ਵਰਤੇ ਸਨ", "f-pl": "ਵਰਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vartiā sī", "f-sg": "vartī sī", "m-pl": "varte san", "f-pl": "vartīāṁ san" }
+    - word: "pa-1195"
+      forms: { "m-sg": "ਬੁਲਾਇਆ ਸੀ", "f-sg": "ਬੁਲਾਈ ਸੀ", "m-pl": "ਬੁਲਾਏ ਸਨ", "f-pl": "ਬੁਲਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "bulāiā sī", "f-sg": "bulāī sī", "m-pl": "bulāe san", "f-pl": "bulāīāṁ san" }
+    - word: "pa-1196"
+      forms: { "m-sg": "ਜਿੱਤਿਆ ਸੀ", "f-sg": "ਜਿੱਤੀ ਸੀ", "m-pl": "ਜਿੱਤੇ ਸਨ", "f-pl": "ਜਿੱਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jittiā sī", "f-sg": "jittī sī", "m-pl": "jitte san", "f-pl": "jittīāṁ san" }
+    - word: "pa-1197"
+      forms: { "m-sg": "ਹਾਰਿਆ ਸੀ", "f-sg": "ਹਾਰੀ ਸੀ", "m-pl": "ਹਾਰੇ ਸਨ", "f-pl": "ਹਾਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hāriā sī", "f-sg": "hārī sī", "m-pl": "hāre san", "f-pl": "hārīāṁ san" }
+    - word: "pa-1198"
+      forms: { "m-sg": "ਮੰਗਿਆ ਸੀ", "f-sg": "ਮੰਗੀ ਸੀ", "m-pl": "ਮੰਗੇ ਸਨ", "f-pl": "ਮੰਗੀਆਂ ਸਨ" }
+      readings: { "m-sg": "maṅgiā sī", "f-sg": "maṅgī sī", "m-pl": "maṅge san", "f-pl": "maṅgīāṁ san" }
+    - word: "pa-1199"
+      forms: { "m-sg": "ਖੜ੍ਹਿਆ ਸੀ", "f-sg": "ਖੜ੍ਹੀ ਸੀ", "m-pl": "ਖੜ੍ਹੇ ਸਨ", "f-pl": "ਖੜ੍ਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khaṛhiā sī", "f-sg": "khaṛhī sī", "m-pl": "khaṛhe san", "f-pl": "khaṛhīāṁ san" }
+    - word: "pa-11241"
+      forms: { "m-sg": "ਨੱਠਿਆ ਸੀ", "f-sg": "ਨੱਠੀ ਸੀ", "m-pl": "ਨੱਠੇ ਸਨ", "f-pl": "ਨੱਠੀਆਂ ਸਨ" }
+      readings: { "m-sg": "naṭṭhiā sī", "f-sg": "naṭṭhī sī", "m-pl": "naṭṭhe san", "f-pl": "naṭṭhīāṁ san" }
+    - word: "pa-0054"
+      forms: { "m-sg": "ਭੱਜਿਆ ਸੀ", "f-sg": "ਭੱਜੀ ਸੀ", "m-pl": "ਭੱਜੇ ਸਨ", "f-pl": "ਭੱਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhajjiā sī", "f-sg": "bhajjī sī", "m-pl": "bhajje san", "f-pl": "bhajjīāṁ san" }
+    - word: "pa-0060"
+      forms: { "m-sg": "ਪੜ੍ਹਿਆ ਸੀ", "f-sg": "ਪੜ੍ਹੀ ਸੀ", "m-pl": "ਪੜ੍ਹੇ ਸਨ", "f-pl": "ਪੜ੍ਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "paṛhiā sī", "f-sg": "paṛhī sī", "m-pl": "paṛhe san", "f-pl": "paṛhīāṁ san" }
+    - word: "pa-10440"
+      forms: { "m-sg": "ਜਾਗਿਆ ਸੀ", "f-sg": "ਜਾਗੀ ਸੀ", "m-pl": "ਜਾਗੇ ਸਨ", "f-pl": "ਜਾਗੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jāgiā sī", "f-sg": "jāgī sī", "m-pl": "jāge san", "f-pl": "jāgīāṁ san" }
+    - word: "pa-10441"
+      forms: { "m-sg": "ਠਾਕਿਆ ਸੀ", "f-sg": "ਠਾਕੀ ਸੀ", "m-pl": "ਠਾਕੇ ਸਨ", "f-pl": "ਠਾਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭhākiā sī", "f-sg": "ṭhākī sī", "m-pl": "ṭhāke san", "f-pl": "ṭhākīāṁ san" }
+    - word: "pa-10442"
+      forms: { "m-sg": "ਤੱਕਿਆ ਸੀ", "f-sg": "ਤੱਕੀ ਸੀ", "m-pl": "ਤੱਕੇ ਸਨ", "f-pl": "ਤੱਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "takkiā sī", "f-sg": "takkī sī", "m-pl": "takke san", "f-pl": "takkīāṁ san" }
+    - word: "pa-10443"
+      forms: { "m-sg": "ਪੜ੍ਹਿਆ ਸੀ", "f-sg": "ਪੜ੍ਹੀ ਸੀ", "m-pl": "ਪੜ੍ਹੇ ਸਨ", "f-pl": "ਪੜ੍ਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "paṛhiā sī", "f-sg": "paṛhī sī", "m-pl": "paṛhe san", "f-pl": "paṛhīāṁ san" }
+    - word: "pa-10444"
+      forms: { "m-sg": "ਉਡਿਆ ਸੀ", "f-sg": "ਉਡੀ ਸੀ", "m-pl": "ਉਡੇ ਸਨ", "f-pl": "ਉਡੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uḍiā sī", "f-sg": "uḍī sī", "m-pl": "uḍe san", "f-pl": "uḍīāṁ san" }
+    - word: "pa-10445"
+      forms: { "m-sg": "ਸੁਣਾਇਆ ਸੀ", "f-sg": "ਸੁਣਾਈ ਸੀ", "m-pl": "ਸੁਣਾਏ ਸਨ", "f-pl": "ਸੁਣਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "suṇāiā sī", "f-sg": "suṇāī sī", "m-pl": "suṇāe san", "f-pl": "suṇāīāṁ san" }
+    - word: "pa-10446"
+      forms: { "m-sg": "ਲੋਚਿਆ ਸੀ", "f-sg": "ਲੋਚੀ ਸੀ", "m-pl": "ਲੋਚੇ ਸਨ", "f-pl": "ਲੋਚੀਆਂ ਸਨ" }
+      readings: { "m-sg": "lociā sī", "f-sg": "locī sī", "m-pl": "loce san", "f-pl": "locīāṁ san" }
+    - word: "pa-10447"
+      forms: { "m-sg": "ਪਾਇਆ ਸੀ", "f-sg": "ਪਾਈ ਸੀ", "m-pl": "ਪਾਏ ਸਨ", "f-pl": "ਪਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "pāiā sī", "f-sg": "pāī sī", "m-pl": "pāe san", "f-pl": "pāīāṁ san" }
+    - word: "pa-10448"
+      forms: { "m-sg": "ਕਟਿਆ ਸੀ", "f-sg": "ਕਟੀ ਸੀ", "m-pl": "ਕਟੇ ਸਨ", "f-pl": "ਕਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kaṭiā sī", "f-sg": "kaṭī sī", "m-pl": "kaṭe san", "f-pl": "kaṭīāṁ san" }
+    - word: "pa-10449"
+      forms: { "m-sg": "ਮੰਨਿਆ ਸੀ", "f-sg": "ਮੰਨੀ ਸੀ", "m-pl": "ਮੰਨੇ ਸਨ", "f-pl": "ਮੰਨੀਆਂ ਸਨ" }
+      readings: { "m-sg": "manniā sī", "f-sg": "mannī sī", "m-pl": "manne san", "f-pl": "mannīāṁ san" }
+    - word: "pa-10450"
+      forms: { "m-sg": "ਬਚਾਇਆ ਸੀ", "f-sg": "ਬਚਾਈ ਸੀ", "m-pl": "ਬਚਾਏ ਸਨ", "f-pl": "ਬਚਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "bacāiā sī", "f-sg": "bacāī sī", "m-pl": "bacāe san", "f-pl": "bacāīāṁ san" }
+    - word: "pa-10451"
+      forms: { "m-sg": "ਬੀਤਿਆ ਸੀ", "f-sg": "ਬੀਤੀ ਸੀ", "m-pl": "ਬੀਤੇ ਸਨ", "f-pl": "ਬੀਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bītiā sī", "f-sg": "bītī sī", "m-pl": "bīte san", "f-pl": "bītīāṁ san" }
+    - word: "pa-10452"
+      forms: { "m-sg": "ਛੱਡਿਆ ਸੀ", "f-sg": "ਛੱਡੀ ਸੀ", "m-pl": "ਛੱਡੇ ਸਨ", "f-pl": "ਛੱਡੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chaḍḍiā sī", "f-sg": "chaḍḍī sī", "m-pl": "chaḍḍe san", "f-pl": "chaḍḍīāṁ san" }
+    - word: "pa-10453"
+      forms: { "m-sg": "ਜਿਊਇਆ ਸੀ", "f-sg": "ਜਿਊਈ ਸੀ", "m-pl": "ਜਿਊਏ ਸਨ", "f-pl": "ਜਿਊਈਆਂ ਸਨ" }
+      readings: { "m-sg": "jiūiā sī", "f-sg": "jiūī sī", "m-pl": "jiūe san", "f-pl": "jiūīāṁ san" }
+    - word: "pa-10454"
+      forms: { "m-sg": "ਬਿਹਾ ਸੀ", "f-sg": "ਬਹੀ ਸੀ", "m-pl": "ਬਹੇ ਸਨ", "f-pl": "ਬਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bihā sī", "f-sg": "bahī sī", "m-pl": "bahe san", "f-pl": "bahīāṁ san" }
+    - word: "pa-10455"
+      forms: { "m-sg": "ਪੁਆਇਆ ਸੀ", "f-sg": "ਪੁਆਈ ਸੀ", "m-pl": "ਪੁਆਏ ਸਨ", "f-pl": "ਪੁਆਈਆਂ ਸਨ" }
+      readings: { "m-sg": "puāiā sī", "f-sg": "puāī sī", "m-pl": "puāe san", "f-pl": "puāīāṁ san" }
+    - word: "pa-10456"
+      forms: { "m-sg": "ਘੱਲਿਆ ਸੀ", "f-sg": "ਘੱਲੀ ਸੀ", "m-pl": "ਘੱਲੇ ਸਨ", "f-pl": "ਘੱਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghalliā sī", "f-sg": "ghallī sī", "m-pl": "ghalle san", "f-pl": "ghallīāṁ san" }
+    - word: "pa-10457"
+      forms: { "m-sg": "ਦੁਖਿਆ ਸੀ", "f-sg": "ਦੁਖੀ ਸੀ", "m-pl": "ਦੁਖੇ ਸਨ", "f-pl": "ਦੁਖੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dukhiā sī", "f-sg": "dukhī sī", "m-pl": "dukhe san", "f-pl": "dukhīāṁ san" }
+    - word: "pa-10458"
+      forms: { "m-sg": "ਵਧਿਆ ਸੀ", "f-sg": "ਵਧੀ ਸੀ", "m-pl": "ਵਧੇ ਸਨ", "f-pl": "ਵਧੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vadhiā sī", "f-sg": "vadhī sī", "m-pl": "vadhe san", "f-pl": "vadhīāṁ san" }
+    - word: "pa-10459"
+      forms: { "m-sg": "ਪਿਆ ਸੀ", "f-sg": "ਪਈ ਸੀ", "m-pl": "ਪਏ ਸਨ", "f-pl": "ਪਈਆਂ ਸਨ" }
+      readings: { "m-sg": "piā sī", "f-sg": "paī sī", "m-pl": "pae san", "f-pl": "paīāṁ san" }
+    - word: "pa-10460"
+      forms: { "m-sg": "ਛੂਹਿਆ ਸੀ", "f-sg": "ਛੂਹੀ ਸੀ", "m-pl": "ਛੂਹੇ ਸਨ", "f-pl": "ਛੂਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chūhiā sī", "f-sg": "chūhī sī", "m-pl": "chūhe san", "f-pl": "chūhīāṁ san" }
+    - word: "pa-10461"
+      forms: { "m-sg": "ਜਰਿਆ ਸੀ", "f-sg": "ਜਰੀ ਸੀ", "m-pl": "ਜਰੇ ਸਨ", "f-pl": "ਜਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jariā sī", "f-sg": "jarī sī", "m-pl": "jare san", "f-pl": "jarīāṁ san" }
+    - word: "pa-10462"
+      forms: { "m-sg": "ਪਰਤਿਆ ਸੀ", "f-sg": "ਪਰਤੀ ਸੀ", "m-pl": "ਪਰਤੇ ਸਨ", "f-pl": "ਪਰਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "partiā sī", "f-sg": "partī sī", "m-pl": "parte san", "f-pl": "partīāṁ san" }
+    - word: "pa-10463"
+      forms: { "m-sg": "ਸਿੰਜਿਆ ਸੀ", "f-sg": "ਸਿੰਜੀ ਸੀ", "m-pl": "ਸਿੰਜੇ ਸਨ", "f-pl": "ਸਿੰਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "siñjiā sī", "f-sg": "siñjī sī", "m-pl": "siñje san", "f-pl": "siñjīāṁ san" }
+    - word: "pa-10465"
+      forms: { "m-sg": "ਕਰਾਇਆ ਸੀ", "f-sg": "ਕਰਾਈ ਸੀ", "m-pl": "ਕਰਾਏ ਸਨ", "f-pl": "ਕਰਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "karāiā sī", "f-sg": "karāī sī", "m-pl": "karāe san", "f-pl": "karāīāṁ san" }
+    - word: "pa-10466"
+      forms: { "m-sg": "ਵੱਢਿਆ ਸੀ", "f-sg": "ਵੱਢੀ ਸੀ", "m-pl": "ਵੱਢੇ ਸਨ", "f-pl": "ਵੱਢੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vaḍḍhiā sī", "f-sg": "vaḍḍhī sī", "m-pl": "vaḍḍhe san", "f-pl": "vaḍḍhīāṁ san" }
+    - word: "pa-10467"
+      forms: { "m-sg": "ਚੂਸਿਆ ਸੀ", "f-sg": "ਚੂਸੀ ਸੀ", "m-pl": "ਚੂਸੇ ਸਨ", "f-pl": "ਚੂਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cūsiā sī", "f-sg": "cūsī sī", "m-pl": "cūse san", "f-pl": "cūsīāṁ san" }
+    - word: "pa-10468"
+      forms: { "m-sg": "ਥੁੱਕਿਆ ਸੀ", "f-sg": "ਥੁੱਕੀ ਸੀ", "m-pl": "ਥੁੱਕੇ ਸਨ", "f-pl": "ਥੁੱਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "thukkiā sī", "f-sg": "thukkī sī", "m-pl": "thukke san", "f-pl": "thukkīāṁ san" }
+    - word: "pa-10469"
+      forms: { "m-sg": "ਮੋਇਆ ਸੀ", "f-sg": "ਮੋਈ ਸੀ", "m-pl": "ਮੋਵੇ ਸਨ", "f-pl": "ਮੋਈਆਂ ਸਨ" }
+      readings: { "m-sg": "moiā sī", "f-sg": "moī sī", "m-pl": "move san", "f-pl": "moīāṁ san" }
+    - word: "pa-10470"
+      forms: { "m-sg": "ਮਾਰਿਆ ਸੀ", "f-sg": "ਮਾਰੀ ਸੀ", "m-pl": "ਮਾਰੇ ਸਨ", "f-pl": "ਮਾਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "māriā sī", "f-sg": "mārī sī", "m-pl": "māre san", "f-pl": "mārīāṁ san" }
+    - word: "pa-10471"
+      forms: { "m-sg": "ਲੜਿਆ ਸੀ", "f-sg": "ਲੜੀ ਸੀ", "m-pl": "ਲੜੇ ਸਨ", "f-pl": "ਲੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "laṛiā sī", "f-sg": "laṛī sī", "m-pl": "laṛe san", "f-pl": "laṛīāṁ san" }
+    - word: "pa-10472"
+      forms: { "m-sg": "ਸੁੰਘਿਆ ਸੀ", "f-sg": "ਸੁੰਘੀ ਸੀ", "m-pl": "ਸੁੰਘੇ ਸਨ", "f-pl": "ਸੁੰਘੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suṅghiā sī", "f-sg": "suṅghī sī", "m-pl": "suṅghe san", "f-pl": "suṅghīāṁ san" }
+    - word: "pa-10473"
+      forms: { "m-sg": "ਡਰਿਆ ਸੀ", "f-sg": "ਡਰੀ ਸੀ", "m-pl": "ਡਰੇ ਸਨ", "f-pl": "ਡਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍariā sī", "f-sg": "ḍarī sī", "m-pl": "ḍare san", "f-pl": "ḍarīāṁ san" }
+    - word: "pa-10474"
+      forms: { "m-sg": "ਫੂਕਿਆ ਸੀ", "f-sg": "ਫੂਕੀ ਸੀ", "m-pl": "ਫੂਕੇ ਸਨ", "f-pl": "ਫੂਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "phūkiā sī", "f-sg": "phūkī sī", "m-pl": "phūke san", "f-pl": "phūkīāṁ san" }
+    - word: "pa-10475"
+      forms: { "m-sg": "ਗਿਣਿਆ ਸੀ", "f-sg": "ਗਿਣੀ ਸੀ", "m-pl": "ਗਿਣੇ ਸਨ", "f-pl": "ਗਿਣੀਆਂ ਸਨ" }
+      readings: { "m-sg": "giṇiā sī", "f-sg": "giṇī sī", "m-pl": "giṇe san", "f-pl": "giṇīāṁ san" }
+    - word: "pa-10476"
+      forms: { "m-sg": "ਤਾਰਿਆ ਸੀ", "f-sg": "ਤਾਰੀ ਸੀ", "m-pl": "ਤਾਰੇ ਸਨ", "f-pl": "ਤਾਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tāriā sī", "f-sg": "tārī sī", "m-pl": "tāre san", "f-pl": "tārīāṁ san" }
+    - word: "pa-10477"
+      forms: { "m-sg": "ਵਗਿਆ ਸੀ", "f-sg": "ਵਗੀ ਸੀ", "m-pl": "ਵਗੇ ਸਨ", "f-pl": "ਵਗੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vagiā sī", "f-sg": "vagī sī", "m-pl": "vage san", "f-pl": "vagīāṁ san" }
+    - word: "pa-10485"
+      forms: { "m-sg": "ਸਾੜਿਆ ਸੀ", "f-sg": "ਸਾੜੀ ਸੀ", "m-pl": "ਸਾੜੇ ਸਨ", "f-pl": "ਸਾੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sāṛiā sī", "f-sg": "sāṛī sī", "m-pl": "sāṛe san", "f-pl": "sāṛīāṁ san" }
+    - word: "pa-10486"
+      forms: { "m-sg": "ਮਲ਼ਿਆ ਸੀ", "f-sg": "ਮਲ਼ੀ ਸੀ", "m-pl": "ਮਲ਼ੇ ਸਨ", "f-pl": "ਮਲ਼ੀਆਂ ਸਨ" }
+      readings: { "m-sg": "maḷiā sī", "f-sg": "maḷī sī", "m-pl": "maḷe san", "f-pl": "maḷīāṁ san" }
+    - word: "pa-10489"
+      forms: { "m-sg": "ਕੁੱਟਿਆ ਸੀ", "f-sg": "ਕੁੱਟੀ ਸੀ", "m-pl": "ਕੁੱਟੇ ਸਨ", "f-pl": "ਕੁੱਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kuṭṭiā sī", "f-sg": "kuṭṭī sī", "m-pl": "kuṭṭe san", "f-pl": "kuṭṭīāṁ san" }
+    - word: "pa-10490"
+      forms: { "m-sg": "ਚੱਟਿਆ ਸੀ", "f-sg": "ਚੱਟੀ ਸੀ", "m-pl": "ਚੱਟੇ ਸਨ", "f-pl": "ਚੱਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "caṭṭiā sī", "f-sg": "caṭṭī sī", "m-pl": "caṭṭe san", "f-pl": "caṭṭīāṁ san" }
+    - word: "pa-10491"
+      forms: { "m-sg": "ਖੱਸਿਆ ਸੀ", "f-sg": "ਖੱਸੀ ਸੀ", "m-pl": "ਖੱਸੇ ਸਨ", "f-pl": "ਖੱਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khassiā sī", "f-sg": "khassī sī", "m-pl": "khasse san", "f-pl": "khassīāṁ san" }
+    - word: "pa-10492"
+      forms: { "m-sg": "ਵੜਿਆ ਸੀ", "f-sg": "ਵੜੀ ਸੀ", "m-pl": "ਵੜੇ ਸਨ", "f-pl": "ਵੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vaṛiā sī", "f-sg": "vaṛī sī", "m-pl": "vaṛe san", "f-pl": "vaṛīāṁ san" }
+    - word: "pa-10493"
+      forms: { "m-sg": "ਦਿੱਸਿਆ ਸੀ", "f-sg": "ਦਿੱਸੀ ਸੀ", "m-pl": "ਦਿੱਸੇ ਸਨ", "f-pl": "ਦਿੱਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dissiā sī", "f-sg": "dissī sī", "m-pl": "disse san", "f-pl": "dissīāṁ san" }
+    - word: "pa-10494"
+      forms: { "m-sg": "ਲੱਗਿਆ ਸੀ", "f-sg": "ਲੱਗੀ ਸੀ", "m-pl": "ਲੱਗੇ ਸਨ", "f-pl": "ਲੱਗੀਆਂ ਸਨ" }
+      readings: { "m-sg": "laggiā sī", "f-sg": "laggī sī", "m-pl": "lagge san", "f-pl": "laggīāṁ san" }
+    - word: "pa-10495"
+      forms: { "m-sg": "ਖੁਲ੍ਹਿਆ ਸੀ", "f-sg": "ਖੁਲ੍ਹੀ ਸੀ", "m-pl": "ਖੁਲ੍ਹੇ ਸਨ", "f-pl": "ਖੁਲ੍ਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khulhiā sī", "f-sg": "khulhī sī", "m-pl": "khulhe san", "f-pl": "khulhīāṁ san" }
+    - word: "pa-10496"
+      forms: { "m-sg": "ਪੱਕਿਆ ਸੀ", "f-sg": "ਪੱਕੀ ਸੀ", "m-pl": "ਪੱਕੇ ਸਨ", "f-pl": "ਪੱਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pakkiā sī", "f-sg": "pakkī sī", "m-pl": "pakke san", "f-pl": "pakkīāṁ san" }
+    - word: "pa-10497"
+      forms: { "m-sg": "ਬਣਿਆ ਸੀ", "f-sg": "ਬਣੀ ਸੀ", "m-pl": "ਬਣੇ ਸਨ", "f-pl": "ਬਣੀਆਂ ਸਨ" }
+      readings: { "m-sg": "baṇiā sī", "f-sg": "baṇī sī", "m-pl": "baṇe san", "f-pl": "baṇīāṁ san" }
+    - word: "pa-10498"
+      forms: { "m-sg": "ਲੋੜਿਆ ਸੀ", "f-sg": "ਲੋੜੀ ਸੀ", "m-pl": "ਲੋੜੇ ਸਨ", "f-pl": "ਲੋੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "loṛiā sī", "f-sg": "loṛī sī", "m-pl": "loṛe san", "f-pl": "loṛīāṁ san" }
+    - word: "pa-10499"
+      forms: { "m-sg": "ਦਿੱਸਿਆ ਸੀ", "f-sg": "ਦਿੱਸੀ ਸੀ", "m-pl": "ਦਿੱਸੇ ਸਨ", "f-pl": "ਦਿੱਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dissiā sī", "f-sg": "dissī sī", "m-pl": "disse san", "f-pl": "dissīāṁ san" }
+    - word: "pa-11339"
+      forms: { "m-sg": "ਸੁਧਾਰਿਆ ਸੀ", "f-sg": "ਸੁਧਾਰੀ ਸੀ", "m-pl": "ਸੁਧਾਰੇ ਸਨ", "f-pl": "ਸੁਧਾਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sudhāriā sī", "f-sg": "sudhārī sī", "m-pl": "sudhāre san", "f-pl": "sudhārīāṁ san" }
+    - word: "pa-11340"
+      forms: { "m-sg": "ਸੁਧਰਿਆ ਸੀ", "f-sg": "ਸੁਧਰੀ ਸੀ", "m-pl": "ਸੁਧਰੇ ਸਨ", "f-pl": "ਸੁਧਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sudhriā sī", "f-sg": "sudhrī sī", "m-pl": "sudhre san", "f-pl": "sudhrīāṁ san" }
+    - word: "pa-11341"
+      forms: { "m-sg": "ਵੱਜਿਆ ਸੀ", "f-sg": "ਵੱਜੀ ਸੀ", "m-pl": "ਵੱਜੇ ਸਨ", "f-pl": "ਵੱਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vajjiā sī", "f-sg": "vajjī sī", "m-pl": "vajje san", "f-pl": "vajjīāṁ san" }
+    - word: "pa-11342"
+      forms: { "m-sg": "ਵਜਾਇਆ ਸੀ", "f-sg": "ਵਜਾਈ ਸੀ", "m-pl": "ਵਜਾਏ ਸਨ", "f-pl": "ਵਜਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "vajāiā sī", "f-sg": "vajāī sī", "m-pl": "vajāe san", "f-pl": "vajāīāṁ san" }
+    - word: "pa-11343"
+      forms: { "m-sg": "ਵਢਾਇਆ ਸੀ", "f-sg": "ਵਢਾਈ ਸੀ", "m-pl": "ਵਢਾਏ ਸਨ", "f-pl": "ਵਢਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "vaḍhāiā sī", "f-sg": "vaḍhāī sī", "m-pl": "vaḍhāe san", "f-pl": "vaḍhāīāṁ san" }
+    - word: "pa-11344"
+      forms: { "m-sg": "ਵਾੜਿਆ ਸੀ", "f-sg": "ਵਾੜੀ ਸੀ", "m-pl": "ਵਾੜੇ ਸਨ", "f-pl": "ਵਾੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vāṛiā sī", "f-sg": "vāṛī sī", "m-pl": "vāṛe san", "f-pl": "vāṛīāṁ san" }
+    - word: "pa-11346"
+      forms: { "m-sg": "ਛਕਾਇਆ ਸੀ", "f-sg": "ਛਕਾਈ ਸੀ", "m-pl": "ਛਕਾਏ ਸਨ", "f-pl": "ਛਕਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "chakāiā sī", "f-sg": "chakāī sī", "m-pl": "chakāe san", "f-pl": "chakāīāṁ san" }
+    - word: "pa-11347"
+      forms: { "m-sg": "ਛਕਿਆ ਸੀ", "f-sg": "ਛਕੀ ਸੀ", "m-pl": "ਛਕੇ ਸਨ", "f-pl": "ਛਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chakiā sī", "f-sg": "chakī sī", "m-pl": "chake san", "f-pl": "chakīāṁ san" }
+    - word: "pa-11348"
+      forms: { "m-sg": "ਪੱਛਿਆ ਸੀ", "f-sg": "ਪੱਛੀ ਸੀ", "m-pl": "ਪੱਛੇ ਸਨ", "f-pl": "ਪੱਛੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pacchiā sī", "f-sg": "pacchī sī", "m-pl": "pacche san", "f-pl": "pacchīāṁ san" }
+    - word: "pa-11349"
+      forms: { "m-sg": "ਝਾੜਿਆ ਸੀ", "f-sg": "ਝਾੜੀ ਸੀ", "m-pl": "ਝਾੜੇ ਸਨ", "f-pl": "ਝਾੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jhāṛiā sī", "f-sg": "jhāṛī sī", "m-pl": "jhāṛe san", "f-pl": "jhāṛīāṁ san" }
+    - word: "pa-11350"
+      forms: { "m-sg": "ਸੁਆਰਿਆ ਸੀ", "f-sg": "ਸੁਆਰੀ ਸੀ", "m-pl": "ਸੁਆਰੇ ਸਨ", "f-pl": "ਸੁਆਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suāriā sī", "f-sg": "suārī sī", "m-pl": "suāre san", "f-pl": "suārīāṁ san" }
+    - word: "pa-11351"
+      forms: { "m-sg": "ਸਿਕਿਆ ਸੀ", "f-sg": "ਸਿਕੀ ਸੀ", "m-pl": "ਸਿਕੇ ਸਨ", "f-pl": "ਸਿਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sikiā sī", "f-sg": "sikī sī", "m-pl": "sike san", "f-pl": "sikīāṁ san" }
+    - word: "pa-11352"
+      forms: { "m-sg": "ਮਾਂਜਿਆ ਸੀ", "f-sg": "ਮਾਂਜੀ ਸੀ", "m-pl": "ਮਾਂਜੇ ਸਨ", "f-pl": "ਮਾਂਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "māṁjiā sī", "f-sg": "māṁjī sī", "m-pl": "māṁje san", "f-pl": "māṁjīāṁ san" }
+    - word: "pa-11353"
+      forms: { "m-sg": "ਮਰਵਾਇਆ ਸੀ", "f-sg": "ਮਰਵਾਈ ਸੀ", "m-pl": "ਮਰਵਾਏ ਸਨ", "f-pl": "ਮਰਵਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "marvāiā sī", "f-sg": "marvāī sī", "m-pl": "marvāe san", "f-pl": "marvāīāṁ san" }
+    - word: "pa-11354"
+      forms: { "m-sg": "ਅੱਡਿਆ ਸੀ", "f-sg": "ਅੱਡੀ ਸੀ", "m-pl": "ਅੱਡੇ ਸਨ", "f-pl": "ਅੱਡੀਆਂ ਸਨ" }
+      readings: { "m-sg": "aḍḍiā sī", "f-sg": "aḍḍī sī", "m-pl": "aḍḍe san", "f-pl": "aḍḍīāṁ san" }
+    - word: "pa-11355"
+      forms: { "m-sg": "ਚਗਲ਼ਿਆ ਸੀ", "f-sg": "ਚਗਲ਼ੀ ਸੀ", "m-pl": "ਚਗਲ਼ੇ ਸਨ", "f-pl": "ਚਗਲ਼ੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cagḷiā sī", "f-sg": "cagḷī sī", "m-pl": "cagḷe san", "f-pl": "cagḷīāṁ san" }
+    - word: "pa-11356"
+      forms: { "m-sg": "ਮੰਡਿਆ ਸੀ", "f-sg": "ਮੰਡੀ ਸੀ", "m-pl": "ਮੰਡੇ ਸਨ", "f-pl": "ਮੰਡੀਆਂ ਸਨ" }
+      readings: { "m-sg": "maṇḍiā sī", "f-sg": "maṇḍī sī", "m-pl": "maṇḍe san", "f-pl": "maṇḍīāṁ san" }
+    - word: "pa-11357"
+      forms: { "m-sg": "ਖਿਡਾਇਆ ਸੀ", "f-sg": "ਖਿਡਾਈ ਸੀ", "m-pl": "ਖਿਡਾਏ ਸਨ", "f-pl": "ਖਿਡਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "khiḍāiā sī", "f-sg": "khiḍāī sī", "m-pl": "khiḍāe san", "f-pl": "khiḍāīāṁ san" }
+    - word: "pa-11358"
+      forms: { "m-sg": "ਘਲਵਾਇਆ ਸੀ", "f-sg": "ਘਲਵਾਈ ਸੀ", "m-pl": "ਘਲਵਾਏ ਸਨ", "f-pl": "ਘਲਵਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "ghalvāiā sī", "f-sg": "ghalvāī sī", "m-pl": "ghalvāe san", "f-pl": "ghalvāīāṁ san" }
+    - word: "pa-11359"
+      forms: { "m-sg": "ਖੋਤਿਆ ਸੀ", "f-sg": "ਖੋਤੀ ਸੀ", "m-pl": "ਖੋਤੇ ਸਨ", "f-pl": "ਖੋਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khotiā sī", "f-sg": "khotī sī", "m-pl": "khote san", "f-pl": "khotīāṁ san" }
+    - word: "pa-11360"
+      forms: { "m-sg": "ਢੋਇਆ ਸੀ", "f-sg": "ਢੋਈ ਸੀ", "m-pl": "ਢੋਵੇ ਸਨ", "f-pl": "ਢੋਈਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍhoiā sī", "f-sg": "ḍhoī sī", "m-pl": "ḍhove san", "f-pl": "ḍhoīāṁ san" }
+    - word: "pa-11361"
+      forms: { "m-sg": "ਹਿਲਾਇਆ ਸੀ", "f-sg": "ਹਿਲਾਈ ਸੀ", "m-pl": "ਹਿਲਾਏ ਸਨ", "f-pl": "ਹਿਲਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "hilāiā sī", "f-sg": "hilāī sī", "m-pl": "hilāe san", "f-pl": "hilāīāṁ san" }
+    - word: "pa-11362"
+      forms: { "m-sg": "ਹਿੱਲਿਆ ਸੀ", "f-sg": "ਹਿੱਲੀ ਸੀ", "m-pl": "ਹਿੱਲੇ ਸਨ", "f-pl": "ਹਿੱਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hilliā sī", "f-sg": "hillī sī", "m-pl": "hille san", "f-pl": "hillīāṁ san" }
+    - word: "pa-11363"
+      forms: { "m-sg": "ਹਿਲ਼ਿਆ ਸੀ", "f-sg": "ਹਿਲ਼ੀ ਸੀ", "m-pl": "ਹਿਲ਼ੇ ਸਨ", "f-pl": "ਹਿਲ਼ੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hiḷiā sī", "f-sg": "hiḷī sī", "m-pl": "hiḷe san", "f-pl": "hiḷīāṁ san" }
+    - word: "pa-11364"
+      forms: { "m-sg": "ਕੁੱਦਿਆ ਸੀ", "f-sg": "ਕੁੱਦੀ ਸੀ", "m-pl": "ਕੁੱਦੇ ਸਨ", "f-pl": "ਕੁੱਦੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kuddiā sī", "f-sg": "kuddī sī", "m-pl": "kudde san", "f-pl": "kuddīāṁ san" }
+    - word: "pa-11365"
+      forms: { "m-sg": "ਨਿਭਾਇਆ ਸੀ", "f-sg": "ਨਿਭਾਈ ਸੀ", "m-pl": "ਨਿਭਾਏ ਸਨ", "f-pl": "ਨਿਭਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "nibhāiā sī", "f-sg": "nibhāī sī", "m-pl": "nibhāe san", "f-pl": "nibhāīāṁ san" }
+    - word: "pa-11366"
+      forms: { "m-sg": "ਡੁੱਬਿਆ ਸੀ", "f-sg": "ਡੁੱਬੀ ਸੀ", "m-pl": "ਡੁੱਬੇ ਸਨ", "f-pl": "ਡੁੱਬੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍubbiā sī", "f-sg": "ḍubbī sī", "m-pl": "ḍubbe san", "f-pl": "ḍubbīāṁ san" }
+    - word: "pa-11367"
+      forms: { "m-sg": "ਸਹਾਰਿਆ ਸੀ", "f-sg": "ਸਹਾਰੀ ਸੀ", "m-pl": "ਸਹਾਰੇ ਸਨ", "f-pl": "ਸਹਾਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sahāriā sī", "f-sg": "sahārī sī", "m-pl": "sahāre san", "f-pl": "sahārīāṁ san" }
+    - word: "pa-11368"
+      forms: { "m-sg": "ਬੁਲਵਾਇਆ ਸੀ", "f-sg": "ਬੁਲਵਾਈ ਸੀ", "m-pl": "ਬੁਲਵਾਏ ਸਨ", "f-pl": "ਬੁਲਵਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "bulvāiā sī", "f-sg": "bulvāī sī", "m-pl": "bulvāe san", "f-pl": "bulvāīāṁ san" }
+    - word: "pa-11369"
+      forms: { "m-sg": "ਤਰਿਆ ਸੀ", "f-sg": "ਤਰੀ ਸੀ", "m-pl": "ਤਰੇ ਸਨ", "f-pl": "ਤਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tariā sī", "f-sg": "tarī sī", "m-pl": "tare san", "f-pl": "tarīāṁ san" }
+    - word: "pa-11370"
+      forms: { "m-sg": "ਵੱਸਿਆ ਸੀ", "f-sg": "ਵੱਸੀ ਸੀ", "m-pl": "ਵੱਸੇ ਸਨ", "f-pl": "ਵੱਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vassiā sī", "f-sg": "vassī sī", "m-pl": "vasse san", "f-pl": "vassīāṁ san" }
+    - word: "pa-11371"
+      forms: { "m-sg": "ਭਰਿਆ ਸੀ", "f-sg": "ਭਰੀ ਸੀ", "m-pl": "ਭਰੇ ਸਨ", "f-pl": "ਭਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhariā sī", "f-sg": "bharī sī", "m-pl": "bhare san", "f-pl": "bharīāṁ san" }
+    - word: "pa-11372"
+      forms: { "m-sg": "ਝੁੱਲਿਆ ਸੀ", "f-sg": "ਝੁੱਲੀ ਸੀ", "m-pl": "ਝੁੱਲੇ ਸਨ", "f-pl": "ਝੁੱਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jhulliā sī", "f-sg": "jhullī sī", "m-pl": "jhulle san", "f-pl": "jhullīāṁ san" }
+    - word: "pa-11373"
+      forms: { "m-sg": "ਦੱਬਿਆ ਸੀ", "f-sg": "ਦੱਬੀ ਸੀ", "m-pl": "ਦੱਬੇ ਸਨ", "f-pl": "ਦੱਬੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dabbiā sī", "f-sg": "dabbī sī", "m-pl": "dabbe san", "f-pl": "dabbīāṁ san" }
+    - word: "pa-11374"
+      forms: { "m-sg": "ਚੁੰਮਿਆ ਸੀ", "f-sg": "ਚੁੰਮੀ ਸੀ", "m-pl": "ਚੁੰਮੇ ਸਨ", "f-pl": "ਚੁੰਮੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cummiā sī", "f-sg": "cummī sī", "m-pl": "cumme san", "f-pl": "cummīāṁ san" }
+    - word: "pa-11375"
+      forms: { "m-sg": "ਸੋਖਿਆ ਸੀ", "f-sg": "ਸੋਖੀ ਸੀ", "m-pl": "ਸੋਖੇ ਸਨ", "f-pl": "ਸੋਖੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sokhiā sī", "f-sg": "sokhī sī", "m-pl": "sokhe san", "f-pl": "sokhīāṁ san" }
+    - word: "pa-11376"
+      forms: { "m-sg": "ਗੰਢਿਆ ਸੀ", "f-sg": "ਗੰਢੀ ਸੀ", "m-pl": "ਗੰਢੇ ਸਨ", "f-pl": "ਗੰਢੀਆਂ ਸਨ" }
+      readings: { "m-sg": "gaṇḍhiā sī", "f-sg": "gaṇḍhī sī", "m-pl": "gaṇḍhe san", "f-pl": "gaṇḍhīāṁ san" }
+    - word: "pa-11377"
+      forms: { "m-sg": "ਫ਼ਰਮਾਇਆ ਸੀ", "f-sg": "ਫ਼ਰਮਾਈ ਸੀ", "m-pl": "ਫ਼ਰਮਾਏ ਸਨ", "f-pl": "ਫ਼ਰਮਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "farmāiā sī", "f-sg": "farmāī sī", "m-pl": "farmāe san", "f-pl": "farmāīāṁ san" }
+    - word: "pa-11378"
+      forms: { "m-sg": "ਭਾਲ਼ਿਆ ਸੀ", "f-sg": "ਭਾਲ਼ੀ ਸੀ", "m-pl": "ਭਾਲ਼ੇ ਸਨ", "f-pl": "ਭਾਲ਼ੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhāḷiā sī", "f-sg": "bhāḷī sī", "m-pl": "bhāḷe san", "f-pl": "bhāḷīāṁ san" }
+    - word: "pa-11379"
+      forms: { "m-sg": "ਬਲ਼ਿਆ ਸੀ", "f-sg": "ਬਲ਼ੀ ਸੀ", "m-pl": "ਬਲ਼ੇ ਸਨ", "f-pl": "ਬਲ਼ੀਆਂ ਸਨ" }
+      readings: { "m-sg": "baḷiā sī", "f-sg": "baḷī sī", "m-pl": "baḷe san", "f-pl": "baḷīāṁ san" }
+    - word: "pa-11380"
+      forms: { "m-sg": "ਪੁਣਿਆ ਸੀ", "f-sg": "ਪੁਣੀ ਸੀ", "m-pl": "ਪੁਣੇ ਸਨ", "f-pl": "ਪੁਣੀਆਂ ਸਨ" }
+      readings: { "m-sg": "puṇiā sī", "f-sg": "puṇī sī", "m-pl": "puṇe san", "f-pl": "puṇīāṁ san" }
+    - word: "pa-11381"
+      forms: { "m-sg": "ਖੱਟਿਆ ਸੀ", "f-sg": "ਖੱਟੀ ਸੀ", "m-pl": "ਖੱਟੇ ਸਨ", "f-pl": "ਖੱਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khaṭṭiā sī", "f-sg": "khaṭṭī sī", "m-pl": "khaṭṭe san", "f-pl": "khaṭṭīāṁ san" }
+    - word: "pa-11382"
+      forms: { "m-sg": "ਪੱਘਰਿਆ ਸੀ", "f-sg": "ਪੱਘਰੀ ਸੀ", "m-pl": "ਪੱਘਰੇ ਸਨ", "f-pl": "ਪੱਘਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pagghariā sī", "f-sg": "paggharī sī", "m-pl": "pagghare san", "f-pl": "paggharīāṁ san" }
+    - word: "pa-11383"
+      forms: { "m-sg": "ਤਪਿਆ ਸੀ", "f-sg": "ਤਪੀ ਸੀ", "m-pl": "ਤਪੇ ਸਨ", "f-pl": "ਤਪੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tapiā sī", "f-sg": "tapī sī", "m-pl": "tape san", "f-pl": "tapīāṁ san" }
+    - word: "pa-11384"
+      forms: { "m-sg": "ਝੂਟਿਆ ਸੀ", "f-sg": "ਝੂਟੀ ਸੀ", "m-pl": "ਝੂਟੇ ਸਨ", "f-pl": "ਝੂਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jhūṭiā sī", "f-sg": "jhūṭī sī", "m-pl": "jhūṭe san", "f-pl": "jhūṭīāṁ san" }
+    - word: "pa-11385"
+      forms: { "m-sg": "ਸਿੱਕਿਆ ਸੀ", "f-sg": "ਸਿੱਕੀ ਸੀ", "m-pl": "ਸਿੱਕੇ ਸਨ", "f-pl": "ਸਿੱਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sikkiā sī", "f-sg": "sikkī sī", "m-pl": "sikke san", "f-pl": "sikkīāṁ san" }
+    - word: "pa-11386"
+      forms: { "m-sg": "ਉਬਾਕਿਆ ਸੀ", "f-sg": "ਉਬਾਕੀ ਸੀ", "m-pl": "ਉਬਾਕੇ ਸਨ", "f-pl": "ਉਬਾਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ubākiā sī", "f-sg": "ubākī sī", "m-pl": "ubāke san", "f-pl": "ubākīāṁ san" }
+    - word: "pa-11387"
+      forms: { "m-sg": "ਪਰਖਿਆ ਸੀ", "f-sg": "ਪਰਖੀ ਸੀ", "m-pl": "ਪਰਖੇ ਸਨ", "f-pl": "ਪਰਖੀਆਂ ਸਨ" }
+      readings: { "m-sg": "parkhiā sī", "f-sg": "parkhī sī", "m-pl": "parkhe san", "f-pl": "parkhīāṁ san" }
+    - word: "pa-11388"
+      forms: { "m-sg": "ਫੁਲਾਇਆ ਸੀ", "f-sg": "ਫੁਲਾਈ ਸੀ", "m-pl": "ਫੁਲਾਏ ਸਨ", "f-pl": "ਫੁਲਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "phulāiā sī", "f-sg": "phulāī sī", "m-pl": "phulāe san", "f-pl": "phulāīāṁ san" }
+    - word: "pa-11389"
+      forms: { "m-sg": "ਤਭਕਿਆ ਸੀ", "f-sg": "ਤਭਕੀ ਸੀ", "m-pl": "ਤਭਕੇ ਸਨ", "f-pl": "ਤਭਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tabhkiā sī", "f-sg": "tabhkī sī", "m-pl": "tabhke san", "f-pl": "tabhkīāṁ san" }
+    - word: "pa-11390"
+      forms: { "m-sg": "ਚੌਂਕਿਆ ਸੀ", "f-sg": "ਚੌਂਕੀ ਸੀ", "m-pl": "ਚੌਂਕੇ ਸਨ", "f-pl": "ਚੌਂਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cauṁkiā sī", "f-sg": "cauṁkī sī", "m-pl": "cauṁke san", "f-pl": "cauṁkīāṁ san" }
+    - word: "pa-11391"
+      forms: { "m-sg": "ਚਮਕਿਆ ਸੀ", "f-sg": "ਚਮਕੀ ਸੀ", "m-pl": "ਚਮਕੇ ਸਨ", "f-pl": "ਚਮਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "camkiā sī", "f-sg": "camkī sī", "m-pl": "camke san", "f-pl": "camkīāṁ san" }
+    - word: "pa-11392"
+      forms: { "m-sg": "ਥਰਕਿਆ ਸੀ", "f-sg": "ਥਰਕੀ ਸੀ", "m-pl": "ਥਰਕੇ ਸਨ", "f-pl": "ਥਰਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tharkiā sī", "f-sg": "tharkī sī", "m-pl": "tharke san", "f-pl": "tharkīāṁ san" }
+    - word: "pa-11393"
+      forms: { "m-sg": "ਉੱਗਲ਼ਿਆ ਸੀ", "f-sg": "ਉੱਗਲ਼ੀ ਸੀ", "m-pl": "ਉੱਗਲ਼ੇ ਸਨ", "f-pl": "ਉੱਗਲ਼ੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uggaḷiā sī", "f-sg": "uggaḷī sī", "m-pl": "uggaḷe san", "f-pl": "uggaḷīāṁ san" }
+    - word: "pa-11394"
+      forms: { "m-sg": "ਪਹਿਨਾਇਆ ਸੀ", "f-sg": "ਪਹਿਨਾਈ ਸੀ", "m-pl": "ਪਹਿਨਾਏ ਸਨ", "f-pl": "ਪਹਿਨਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "pahināiā sī", "f-sg": "pahināī sī", "m-pl": "pahināe san", "f-pl": "pahināīāṁ san" }
+    - word: "pa-11395"
+      forms: { "m-sg": "ਗੋਡਿਆ ਸੀ", "f-sg": "ਗੋਡੀ ਸੀ", "m-pl": "ਗੋਡੇ ਸਨ", "f-pl": "ਗੋਡੀਆਂ ਸਨ" }
+      readings: { "m-sg": "goḍiā sī", "f-sg": "goḍī sī", "m-pl": "goḍe san", "f-pl": "goḍīāṁ san" }
+    - word: "pa-11396"
+      forms: { "m-sg": "ਰੱਜਿਆ ਸੀ", "f-sg": "ਰੱਜੀ ਸੀ", "m-pl": "ਰੱਜੇ ਸਨ", "f-pl": "ਰੱਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "rajjiā sī", "f-sg": "rajjī sī", "m-pl": "rajje san", "f-pl": "rajjīāṁ san" }
+    - word: "pa-11397"
+      forms: { "m-sg": "ਸੁੰਗੜਿਆ ਸੀ", "f-sg": "ਸੁੰਗੜੀ ਸੀ", "m-pl": "ਸੁੰਗੜੇ ਸਨ", "f-pl": "ਸੁੰਗੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suṅgṛiā sī", "f-sg": "suṅgṛī sī", "m-pl": "suṅgṛe san", "f-pl": "suṅgṛīāṁ san" }
+    - word: "pa-11398"
+      forms: { "m-sg": "ਛੁਪਿਆ ਸੀ", "f-sg": "ਛੁਪੀ ਸੀ", "m-pl": "ਛੁਪੇ ਸਨ", "f-pl": "ਛੁਪੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chupiā sī", "f-sg": "chupī sī", "m-pl": "chupe san", "f-pl": "chupīāṁ san" }
+    - word: "pa-11399"
+      forms: { "m-sg": "ਲੁੱਟਿਆ ਸੀ", "f-sg": "ਲੁੱਟੀ ਸੀ", "m-pl": "ਲੁੱਟੇ ਸਨ", "f-pl": "ਲੁੱਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "luṭṭiā sī", "f-sg": "luṭṭī sī", "m-pl": "luṭṭe san", "f-pl": "luṭṭīāṁ san" }
+    - word: "pa-11400"
+      forms: { "m-sg": "ਲੁਟਾਇਆ ਸੀ", "f-sg": "ਲੁਟਾਈ ਸੀ", "m-pl": "ਲੁਟਾਏ ਸਨ", "f-pl": "ਲੁਟਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "luṭāiā sī", "f-sg": "luṭāī sī", "m-pl": "luṭāe san", "f-pl": "luṭāīāṁ san" }
+    - word: "pa-11401"
+      forms: { "m-sg": "ਪਛਾਣਿਆ ਸੀ", "f-sg": "ਪਛਾਣੀ ਸੀ", "m-pl": "ਪਛਾਣੇ ਸਨ", "f-pl": "ਪਛਾਣੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pachāṇiā sī", "f-sg": "pachāṇī sī", "m-pl": "pachāṇe san", "f-pl": "pachāṇīāṁ san" }
+    - word: "pa-11402"
+      forms: { "m-sg": "ਰਾਹਿਆ ਸੀ", "f-sg": "ਰਾਹੀ ਸੀ", "m-pl": "ਰਾਹੇ ਸਨ", "f-pl": "ਰਾਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "rāhiā sī", "f-sg": "rāhī sī", "m-pl": "rāhe san", "f-pl": "rāhīāṁ san" }
+    - word: "pa-11403"
+      forms: { "m-sg": "ਜੂਝਿਆ ਸੀ", "f-sg": "ਜੂਝੀ ਸੀ", "m-pl": "ਜੂਝੇ ਸਨ", "f-pl": "ਜੂਝੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jūjhiā sī", "f-sg": "jūjhī sī", "m-pl": "jūjhe san", "f-pl": "jūjhīāṁ san" }
+    - word: "pa-11404"
+      forms: { "m-sg": "ਨੱਥਿਆ ਸੀ", "f-sg": "ਨੱਥੀ ਸੀ", "m-pl": "ਨੱਥੇ ਸਨ", "f-pl": "ਨੱਥੀਆਂ ਸਨ" }
+      readings: { "m-sg": "natthiā sī", "f-sg": "natthī sī", "m-pl": "natthe san", "f-pl": "natthīāṁ san" }
+    - word: "pa-11405"
+      forms: { "m-sg": "ਉਮਡਿਆ ਸੀ", "f-sg": "ਉਮਡੀ ਸੀ", "m-pl": "ਉਮਡੇ ਸਨ", "f-pl": "ਉਮਡੀਆਂ ਸਨ" }
+      readings: { "m-sg": "umaḍiā sī", "f-sg": "umaḍī sī", "m-pl": "umaḍe san", "f-pl": "umaḍīāṁ san" }
+    - word: "pa-11406"
+      forms: { "m-sg": "ਛਾਪਿਆ ਸੀ", "f-sg": "ਛਾਪੀ ਸੀ", "m-pl": "ਛਾਪੇ ਸਨ", "f-pl": "ਛਾਪੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chāpiā sī", "f-sg": "chāpī sī", "m-pl": "chāpe san", "f-pl": "chāpīāṁ san" }
+    - word: "pa-11407"
+      forms: { "m-sg": "ਛਿਪਿਆ ਸੀ", "f-sg": "ਛਿਪੀ ਸੀ", "m-pl": "ਛਿਪੇ ਸਨ", "f-pl": "ਛਿਪੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chipiā sī", "f-sg": "chipī sī", "m-pl": "chipe san", "f-pl": "chipīāṁ san" }
+    - word: "pa-11408"
+      forms: { "m-sg": "ਠੱਗਿਆ ਸੀ", "f-sg": "ਠੱਗੀ ਸੀ", "m-pl": "ਠੱਗੇ ਸਨ", "f-pl": "ਠੱਗੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭhaggiā sī", "f-sg": "ṭhaggī sī", "m-pl": "ṭhagge san", "f-pl": "ṭhaggīāṁ san" }
+    - word: "pa-11496"
+      forms: { "m-sg": "ਛੁੱਟਿਆ ਸੀ", "f-sg": "ਛੁੱਟੀ ਸੀ", "m-pl": "ਛੁੱਟੇ ਸਨ", "f-pl": "ਛੁੱਟੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chuṭṭiā sī", "f-sg": "chuṭṭī sī", "m-pl": "chuṭṭe san", "f-pl": "chuṭṭīāṁ san" }
+    - word: "pa-11497"
+      forms: { "m-sg": "ਗਿਹਾ ਸੀ", "f-sg": "ਗਹੀ ਸੀ", "m-pl": "ਗਹੇ ਸਨ", "f-pl": "ਗਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "gihā sī", "f-sg": "gahī sī", "m-pl": "gahe san", "f-pl": "gahīāṁ san" }
+    - word: "pa-11498"
+      forms: { "m-sg": "ਸਾਧਿਆ ਸੀ", "f-sg": "ਸਾਧੀ ਸੀ", "m-pl": "ਸਾਧੇ ਸਨ", "f-pl": "ਸਾਧੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sādhiā sī", "f-sg": "sādhī sī", "m-pl": "sādhe san", "f-pl": "sādhīāṁ san" }
+    - word: "pa-11499"
+      forms: { "m-sg": "ਘਸਿਆ ਸੀ", "f-sg": "ਘਸੀ ਸੀ", "m-pl": "ਘਸੇ ਸਨ", "f-pl": "ਘਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghasiā sī", "f-sg": "ghasī sī", "m-pl": "ghase san", "f-pl": "ghasīāṁ san" }
+    - word: "pa-11500"
+      forms: { "m-sg": "ਕੱਪਿਆ ਸੀ", "f-sg": "ਕੱਪੀ ਸੀ", "m-pl": "ਕੱਪੇ ਸਨ", "f-pl": "ਕੱਪੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kappiā sī", "f-sg": "kappī sī", "m-pl": "kappe san", "f-pl": "kappīāṁ san" }
+    - word: "pa-11501"
+      forms: { "m-sg": "ਕਿਰਾਇਆ ਸੀ", "f-sg": "ਕਿਰਾਈ ਸੀ", "m-pl": "ਕਿਰਾਏ ਸਨ", "f-pl": "ਕਿਰਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "kirāiā sī", "f-sg": "kirāī sī", "m-pl": "kirāe san", "f-pl": "kirāīāṁ san" }
+    - word: "pa-11502"
+      forms: { "m-sg": "ਕਿਰਿਆ ਸੀ", "f-sg": "ਕਿਰੀ ਸੀ", "m-pl": "ਕਿਰੇ ਸਨ", "f-pl": "ਕਿਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kiriā sī", "f-sg": "kirī sī", "m-pl": "kire san", "f-pl": "kirīāṁ san" }
+    - word: "pa-11503"
+      forms: { "m-sg": "ਛਡਾਇਆ ਸੀ", "f-sg": "ਛਡਾਈ ਸੀ", "m-pl": "ਛਡਾਏ ਸਨ", "f-pl": "ਛਡਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "chaḍāiā sī", "f-sg": "chaḍāī sī", "m-pl": "chaḍāe san", "f-pl": "chaḍāīāṁ san" }
+    - word: "pa-11504"
+      forms: { "m-sg": "ਕਤਰਿਆ ਸੀ", "f-sg": "ਕਤਰੀ ਸੀ", "m-pl": "ਕਤਰੇ ਸਨ", "f-pl": "ਕਤਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "katriā sī", "f-sg": "katrī sī", "m-pl": "katre san", "f-pl": "katrīāṁ san" }
+    - word: "pa-11505"
+      forms: { "m-sg": "ਚੂਰਿਆ ਸੀ", "f-sg": "ਚੂਰੀ ਸੀ", "m-pl": "ਚੂਰੇ ਸਨ", "f-pl": "ਚੂਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cūriā sī", "f-sg": "cūrī sī", "m-pl": "cūre san", "f-pl": "cūrīāṁ san" }
+    - word: "pa-11506"
+      forms: { "m-sg": "ਜਤਾਇਆ ਸੀ", "f-sg": "ਜਤਾਈ ਸੀ", "m-pl": "ਜਤਾਏ ਸਨ", "f-pl": "ਜਤਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "jatāiā sī", "f-sg": "jatāī sī", "m-pl": "jatāe san", "f-pl": "jatāīāṁ san" }
+    - word: "pa-11507"
+      forms: { "m-sg": "ਨੱਸਿਆ ਸੀ", "f-sg": "ਨੱਸੀ ਸੀ", "m-pl": "ਨੱਸੇ ਸਨ", "f-pl": "ਨੱਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nassiā sī", "f-sg": "nassī sī", "m-pl": "nasse san", "f-pl": "nassīāṁ san" }
+    - word: "pa-11508"
+      forms: { "m-sg": "ਛਿੱਕਿਆ ਸੀ", "f-sg": "ਛਿੱਕੀ ਸੀ", "m-pl": "ਛਿੱਕੇ ਸਨ", "f-pl": "ਛਿੱਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chikkiā sī", "f-sg": "chikkī sī", "m-pl": "chikke san", "f-pl": "chikkīāṁ san" }
+    - word: "pa-11509"
+      forms: { "m-sg": "ਵਖਾਣਿਆ ਸੀ", "f-sg": "ਵਖਾਣੀ ਸੀ", "m-pl": "ਵਖਾਣੇ ਸਨ", "f-pl": "ਵਖਾਣੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vakhāṇiā sī", "f-sg": "vakhāṇī sī", "m-pl": "vakhāṇe san", "f-pl": "vakhāṇīāṁ san" }
+    - word: "pa-11511"
+      forms: { "m-sg": "ਜਮਾਇਆ ਸੀ", "f-sg": "ਜਮਾਈ ਸੀ", "m-pl": "ਜਮਾਏ ਸਨ", "f-pl": "ਜਮਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "jamāiā sī", "f-sg": "jamāī sī", "m-pl": "jamāe san", "f-pl": "jamāīāṁ san" }
+    - word: "pa-11512"
+      forms: { "m-sg": "ਸਿੱਜਿਆ ਸੀ", "f-sg": "ਸਿੱਜੀ ਸੀ", "m-pl": "ਸਿੱਜੇ ਸਨ", "f-pl": "ਸਿੱਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sijjiā sī", "f-sg": "sijjī sī", "m-pl": "sijje san", "f-pl": "sijjīāṁ san" }
+    - word: "pa-11513"
+      forms: { "m-sg": "ਧਾਇਆ ਸੀ", "f-sg": "ਧਾਈ ਸੀ", "m-pl": "ਧਾਏ ਸਨ", "f-pl": "ਧਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "dhāiā sī", "f-sg": "dhāī sī", "m-pl": "dhāe san", "f-pl": "dhāīāṁ san" }
+    - word: "pa-11514"
+      forms: { "m-sg": "ਪਾਲਿਆ ਸੀ", "f-sg": "ਪਾਲੀ ਸੀ", "m-pl": "ਪਾਲੇ ਸਨ", "f-pl": "ਪਾਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pāliā sī", "f-sg": "pālī sī", "m-pl": "pāle san", "f-pl": "pālīāṁ san" }
+    - word: "pa-11515"
+      forms: { "m-sg": "ਗਿੱਝਿਆ ਸੀ", "f-sg": "ਗਿੱਝੀ ਸੀ", "m-pl": "ਗਿੱਝੇ ਸਨ", "f-pl": "ਗਿੱਝੀਆਂ ਸਨ" }
+      readings: { "m-sg": "gijjhiā sī", "f-sg": "gijjhī sī", "m-pl": "gijjhe san", "f-pl": "gijjhīāṁ san" }
+    - word: "pa-11516"
+      forms: { "m-sg": "ਕਰਾਹਿਆ ਸੀ", "f-sg": "ਕਰਾਹੀ ਸੀ", "m-pl": "ਕਰਾਹੇ ਸਨ", "f-pl": "ਕਰਾਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "karāhiā sī", "f-sg": "karāhī sī", "m-pl": "karāhe san", "f-pl": "karāhīāṁ san" }
+    - word: "pa-11517"
+      forms: { "m-sg": "ਗੱਜਿਆ ਸੀ", "f-sg": "ਗੱਜੀ ਸੀ", "m-pl": "ਗੱਜੇ ਸਨ", "f-pl": "ਗੱਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "gajjiā sī", "f-sg": "gajjī sī", "m-pl": "gajje san", "f-pl": "gajjīāṁ san" }
+    - word: "pa-11518"
+      forms: { "m-sg": "ਗਰਜਿਆ ਸੀ", "f-sg": "ਗਰਜੀ ਸੀ", "m-pl": "ਗਰਜੇ ਸਨ", "f-pl": "ਗਰਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "garjiā sī", "f-sg": "garjī sī", "m-pl": "garje san", "f-pl": "garjīāṁ san" }
+    - word: "pa-11519"
+      forms: { "m-sg": "ਕੰਬਿਆ ਸੀ", "f-sg": "ਕੰਬੀ ਸੀ", "m-pl": "ਕੰਬੇ ਸਨ", "f-pl": "ਕੰਬੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kambiā sī", "f-sg": "kambī sī", "m-pl": "kambe san", "f-pl": "kambīāṁ san" }
+    - word: "pa-11520"
+      forms: { "m-sg": "ਤੱਛਿਆ ਸੀ", "f-sg": "ਤੱਛੀ ਸੀ", "m-pl": "ਤੱਛੇ ਸਨ", "f-pl": "ਤੱਛੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tacchiā sī", "f-sg": "tacchī sī", "m-pl": "tacche san", "f-pl": "tacchīāṁ san" }
+    - word: "pa-11521"
+      forms: { "m-sg": "ਸੱਦਿਆ ਸੀ", "f-sg": "ਸੱਦੀ ਸੀ", "m-pl": "ਸੱਦੇ ਸਨ", "f-pl": "ਸੱਦੀਆਂ ਸਨ" }
+      readings: { "m-sg": "saddiā sī", "f-sg": "saddī sī", "m-pl": "sadde san", "f-pl": "saddīāṁ san" }
+    - word: "pa-11522"
+      forms: { "m-sg": "ਸਦਾਇਆ ਸੀ", "f-sg": "ਸਦਾਈ ਸੀ", "m-pl": "ਸਦਾਏ ਸਨ", "f-pl": "ਸਦਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "sadāiā sī", "f-sg": "sadāī sī", "m-pl": "sadāe san", "f-pl": "sadāīāṁ san" }
+    - word: "pa-11523"
+      forms: { "m-sg": "ਧਿੱਕਾਰਿਆ ਸੀ", "f-sg": "ਧਿੱਕਾਰੀ ਸੀ", "m-pl": "ਧਿੱਕਾਰੇ ਸਨ", "f-pl": "ਧਿੱਕਾਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dhikkāriā sī", "f-sg": "dhikkārī sī", "m-pl": "dhikkāre san", "f-pl": "dhikkārīāṁ san" }
+    - word: "pa-11524"
+      forms: { "m-sg": "ਅਜ਼ਮਾਇਆ ਸੀ", "f-sg": "ਅਜ਼ਮਾਈ ਸੀ", "m-pl": "ਅਜ਼ਮਾਏ ਸਨ", "f-pl": "ਅਜ਼ਮਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "azamāiā sī", "f-sg": "azamāī sī", "m-pl": "azamāe san", "f-pl": "azamāīāṁ san" }
+    - word: "pa-11525"
+      forms: { "m-sg": "ਜਲਿਆ ਸੀ", "f-sg": "ਜਲੀ ਸੀ", "m-pl": "ਜਲੇ ਸਨ", "f-pl": "ਜਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jaliā sī", "f-sg": "jalī sī", "m-pl": "jale san", "f-pl": "jalīāṁ san" }
+    - word: "pa-11526"
+      forms: { "m-sg": "ਲਖਿਆ ਸੀ", "f-sg": "ਲਖੀ ਸੀ", "m-pl": "ਲਖੇ ਸਨ", "f-pl": "ਲਖੀਆਂ ਸਨ" }
+      readings: { "m-sg": "lakhiā sī", "f-sg": "lakhī sī", "m-pl": "lakhe san", "f-pl": "lakhīāṁ san" }
+    - word: "pa-11527"
+      forms: { "m-sg": "ਅੱਕਿਆ ਸੀ", "f-sg": "ਅੱਕੀ ਸੀ", "m-pl": "ਅੱਕੇ ਸਨ", "f-pl": "ਅੱਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "akkiā sī", "f-sg": "akkī sī", "m-pl": "akke san", "f-pl": "akkīāṁ san" }
+    - word: "pa-11528"
+      forms: { "m-sg": "ਨਿਭਿਆ ਸੀ", "f-sg": "ਨਿਭੀ ਸੀ", "m-pl": "ਨਿਭੇ ਸਨ", "f-pl": "ਨਿਭੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nibhiā sī", "f-sg": "nibhī sī", "m-pl": "nibhe san", "f-pl": "nibhīāṁ san" }
+    - word: "pa-11529"
+      forms: { "m-sg": "ਡੰਗਿਆ ਸੀ", "f-sg": "ਡੰਗੀ ਸੀ", "m-pl": "ਡੰਗੇ ਸਨ", "f-pl": "ਡੰਗੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍaṅgiā sī", "f-sg": "ḍaṅgī sī", "m-pl": "ḍaṅge san", "f-pl": "ḍaṅgīāṁ san" }
+    - word: "pa-11530"
+      forms: { "m-sg": "ਵੰਡਿਆ ਸੀ", "f-sg": "ਵੰਡੀ ਸੀ", "m-pl": "ਵੰਡੇ ਸਨ", "f-pl": "ਵੰਡੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vaṇḍiā sī", "f-sg": "vaṇḍī sī", "m-pl": "vaṇḍe san", "f-pl": "vaṇḍīāṁ san" }
+    - word: "pa-11531"
+      forms: { "m-sg": "ਵਿਹਾਜਿਆ ਸੀ", "f-sg": "ਵਿਹਾਜੀ ਸੀ", "m-pl": "ਵਿਹਾਜੇ ਸਨ", "f-pl": "ਵਿਹਾਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vihājiā sī", "f-sg": "vihājī sī", "m-pl": "vihāje san", "f-pl": "vihājīāṁ san" }
+    - word: "pa-11533"
+      forms: { "m-sg": "ਹਿਚਕਿਆ ਸੀ", "f-sg": "ਹਿਚਕੀ ਸੀ", "m-pl": "ਹਿਚਕੇ ਸਨ", "f-pl": "ਹਿਚਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hickiā sī", "f-sg": "hickī sī", "m-pl": "hicke san", "f-pl": "hickīāṁ san" }
+    - word: "pa-11534"
+      forms: { "m-sg": "ਘੁਸਿਆ ਸੀ", "f-sg": "ਘੁਸੀ ਸੀ", "m-pl": "ਘੁਸੇ ਸਨ", "f-pl": "ਘੁਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghusiā sī", "f-sg": "ghusī sī", "m-pl": "ghuse san", "f-pl": "ghusīāṁ san" }
+    - word: "pa-11536"
+      forms: { "m-sg": "ਸੋਧਿਆ ਸੀ", "f-sg": "ਸੋਧੀ ਸੀ", "m-pl": "ਸੋਧੇ ਸਨ", "f-pl": "ਸੋਧੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sodhiā sī", "f-sg": "sodhī sī", "m-pl": "sodhe san", "f-pl": "sodhīāṁ san" }
+    - word: "pa-11539"
+      forms: { "m-sg": "ਠਹਿਰਿਆ ਸੀ", "f-sg": "ਠਹਿਰੀ ਸੀ", "m-pl": "ਠਹਿਰੇ ਸਨ", "f-pl": "ਠਹਿਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭhahiriā sī", "f-sg": "ṭhahirī sī", "m-pl": "ṭhahire san", "f-pl": "ṭhahirīāṁ san" }
+    - word: "pa-11540"
+      forms: { "m-sg": "ਸਜਿਆ ਸੀ", "f-sg": "ਸਜੀ ਸੀ", "m-pl": "ਸਜੇ ਸਨ", "f-pl": "ਸਜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sajiā sī", "f-sg": "sajī sī", "m-pl": "saje san", "f-pl": "sajīāṁ san" }
+    - word: "pa-11542"
+      forms: { "m-sg": "ਚੰਭਲ਼ਿਆ ਸੀ", "f-sg": "ਚੰਭਲ਼ੀ ਸੀ", "m-pl": "ਚੰਭਲ਼ੇ ਸਨ", "f-pl": "ਚੰਭਲ਼ੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cambhḷiā sī", "f-sg": "cambhḷī sī", "m-pl": "cambhḷe san", "f-pl": "cambhḷīāṁ san" }
+    - word: "pa-11543"
+      forms: { "m-sg": "ਸਿਖਾਇਆ ਸੀ", "f-sg": "ਸਿਖਾਈ ਸੀ", "m-pl": "ਸਿਖਾਏ ਸਨ", "f-pl": "ਸਿਖਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "sikhāiā sī", "f-sg": "sikhāī sī", "m-pl": "sikhāe san", "f-pl": "sikhāīāṁ san" }
+    - word: "pa-11544"
+      forms: { "m-sg": "ਲੁੜ੍ਹਕਿਆ ਸੀ", "f-sg": "ਲੁੜ੍ਹਕੀ ਸੀ", "m-pl": "ਲੁੜ੍ਹਕੇ ਸਨ", "f-pl": "ਲੁੜ੍ਹਕੀਆਂ ਸਨ" }
+      readings: { "m-sg": "luṛhkiā sī", "f-sg": "luṛhkī sī", "m-pl": "luṛhke san", "f-pl": "luṛhkīāṁ san" }
+    - word: "pa-11545"
+      forms: { "m-sg": "ਪੁਕਾਰਿਆ ਸੀ", "f-sg": "ਪੁਕਾਰੀ ਸੀ", "m-pl": "ਪੁਕਾਰੇ ਸਨ", "f-pl": "ਪੁਕਾਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pukāriā sī", "f-sg": "pukārī sī", "m-pl": "pukāre san", "f-pl": "pukārīāṁ san" }
+    - word: "pa-11546"
+      forms: { "m-sg": "ਨਿੱਕਲਿਆ ਸੀ", "f-sg": "ਨਿੱਕਲੀ ਸੀ", "m-pl": "ਨਿੱਕਲੇ ਸਨ", "f-pl": "ਨਿੱਕਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nikkaliā sī", "f-sg": "nikkalī sī", "m-pl": "nikkale san", "f-pl": "nikkalīāṁ san" }
+    - word: "pa-11547"
+      forms: { "m-sg": "ਉਗਰਾਹਿਆ ਸੀ", "f-sg": "ਉਗਰਾਹੀ ਸੀ", "m-pl": "ਉਗਰਾਹੇ ਸਨ", "f-pl": "ਉਗਰਾਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ugarāhiā sī", "f-sg": "ugarāhī sī", "m-pl": "ugarāhe san", "f-pl": "ugarāhīāṁ san" }
+    - word: "pa-11548"
+      forms: { "m-sg": "ਉੱਗਰਿਆ ਸੀ", "f-sg": "ਉੱਗਰੀ ਸੀ", "m-pl": "ਉੱਗਰੇ ਸਨ", "f-pl": "ਉੱਗਰੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uggariā sī", "f-sg": "uggarī sī", "m-pl": "uggare san", "f-pl": "uggarīāṁ san" }
+    - word: "pa-11549"
+      forms: { "m-sg": "ਉਗਮਿਆ ਸੀ", "f-sg": "ਉਗਮੀ ਸੀ", "m-pl": "ਉਗਮੇ ਸਨ", "f-pl": "ਉਗਮੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ugamiā sī", "f-sg": "ugamī sī", "m-pl": "ugame san", "f-pl": "ugamīāṁ san" }
+    - word: "pa-11550"
+      forms: { "m-sg": "ਉੱਗਿਆ ਸੀ", "f-sg": "ਉੱਗੀ ਸੀ", "m-pl": "ਉੱਗੇ ਸਨ", "f-pl": "ਉੱਗੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uggiā sī", "f-sg": "uggī sī", "m-pl": "ugge san", "f-pl": "uggīāṁ san" }
+    - word: "pa-1015"
+      forms: { "m-sg": "ਕੀਤਾ ਸੀ", "f-sg": "ਕੀਤੀ ਸੀ", "m-pl": "ਕੀਤੇ ਸਨ", "f-pl": "ਕੀਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kītā sī", "f-sg": "kītī sī", "m-pl": "kīte san", "f-pl": "kītīāṁ san" }
+    - word: "pa-1016"
+      forms: { "m-sg": "ਹੋਇਆ ਸੀ", "f-sg": "ਹੋਈ ਸੀ", "m-pl": "ਹੋਵੇ ਸਨ", "f-pl": "ਹੋਈਆਂ ਸਨ" }
+      readings: { "m-sg": "hoiā sī", "f-sg": "hoī sī", "m-pl": "hove san", "f-pl": "hoīāṁ san" }
+    - word: "pa-1017"
+      forms: { "m-sg": "ਗਿਆ ਸੀ", "f-sg": "ਗਈ ਸੀ", "m-pl": "ਗਏ ਸਨ", "f-pl": "ਗਈਆਂ ਸਨ" }
+      readings: { "m-sg": "giā sī", "f-sg": "gaī sī", "m-pl": "gae san", "f-pl": "gaīāṁ san" }
+    - word: "pa-1018"
+      forms: { "m-sg": "ਆਇਆ ਸੀ", "f-sg": "ਆਈ ਸੀ", "m-pl": "ਆਏ ਸਨ", "f-pl": "ਆਈਆਂ ਸਨ" }
+      readings: { "m-sg": "āiā sī", "f-sg": "āī sī", "m-pl": "āe san", "f-pl": "āīāṁ san" }
+    - word: "pa-1019"
+      forms: { "m-sg": "ਖਾਦਾ ਸੀ", "f-sg": "ਖਾਦੀ ਸੀ", "m-pl": "ਖਾਦੇ ਸਨ", "f-pl": "ਖਾਦੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khādā sī", "f-sg": "khādī sī", "m-pl": "khāde san", "f-pl": "khādīāṁ san" }
+    - word: "pa-1020"
+      forms: { "m-sg": "ਪੀਤਾ ਸੀ", "f-sg": "ਪੀਤੀ ਸੀ", "m-pl": "ਪੀਤੇ ਸਨ", "f-pl": "ਪੀਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pītā sī", "f-sg": "pītī sī", "m-pl": "pīte san", "f-pl": "pītīāṁ san" }
+    - word: "pa-1021"
+      forms: { "m-sg": "ਦਿੱਤਾ ਸੀ", "f-sg": "ਦਿੱਤੀ ਸੀ", "m-pl": "ਦਿੱਤੇ ਸਨ", "f-pl": "ਦਿੱਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dittā sī", "f-sg": "dittī sī", "m-pl": "ditte san", "f-pl": "dittīāṁ san" }
+    - word: "pa-1022"
+      forms: { "m-sg": "ਲਿਆ ਸੀ", "f-sg": "ਲਈ ਸੀ", "m-pl": "ਲਏ ਸਨ", "f-pl": "ਲਈਆਂ ਸਨ" }
+      readings: { "m-sg": "liā sī", "f-sg": "laī sī", "m-pl": "lae san", "f-pl": "laīāṁ san" }
+    - word: "pa-1023"
+      forms: { "m-sg": "ਦੇਖਿਆ ਸੀ", "f-sg": "ਦੇਖੀ ਸੀ", "m-pl": "ਦੇਖੇ ਸਨ", "f-pl": "ਦੇਖੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dekhiā sī", "f-sg": "dekhī sī", "m-pl": "dekhe san", "f-pl": "dekhīāṁ san" }
+    - word: "pa-1024"
+      forms: { "m-sg": "ਸੁਣਿਆ ਸੀ", "f-sg": "ਸੁਣੀ ਸੀ", "m-pl": "ਸੁਣੇ ਸਨ", "f-pl": "ਸੁਣੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suṇiā sī", "f-sg": "suṇī sī", "m-pl": "suṇe san", "f-pl": "suṇīāṁ san" }
+    - word: "pa-1025"
+      forms: { "m-sg": "ਬੋਲਿਆ ਸੀ", "f-sg": "ਬੋਲੀ ਸੀ", "m-pl": "ਬੋਲੇ ਸਨ", "f-pl": "ਬੋਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "boliā sī", "f-sg": "bolī sī", "m-pl": "bole san", "f-pl": "bolīāṁ san" }
+    - word: "pa-1026"
+      forms: { "m-sg": "ਕਿਹਾ ਸੀ", "f-sg": "ਕਹੀ ਸੀ", "m-pl": "ਕਹੇ ਸਨ", "f-pl": "ਕਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kihā sī", "f-sg": "kahī sī", "m-pl": "kahe san", "f-pl": "kahīāṁ san" }
+    - word: "pa-1027"
+      forms: { "m-sg": "ਪੁੱਛਿਆ ਸੀ", "f-sg": "ਪੁੱਛੀ ਸੀ", "m-pl": "ਪੁੱਛੇ ਸਨ", "f-pl": "ਪੁੱਛੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pucchiā sī", "f-sg": "pucchī sī", "m-pl": "pucche san", "f-pl": "pucchīāṁ san" }
+    - word: "pa-1028"
+      forms: { "m-sg": "ਜਾਣਿਆ ਸੀ", "f-sg": "ਜਾਣੀ ਸੀ", "m-pl": "ਜਾਣੇ ਸਨ", "f-pl": "ਜਾਣੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jāṇiā sī", "f-sg": "jāṇī sī", "m-pl": "jāṇe san", "f-pl": "jāṇīāṁ san" }
+    - word: "pa-1029"
+      forms: { "m-sg": "ਸਮਝਿਆ ਸੀ", "f-sg": "ਸਮਝੀ ਸੀ", "m-pl": "ਸਮਝੇ ਸਨ", "f-pl": "ਸਮਝੀਆਂ ਸਨ" }
+      readings: { "m-sg": "samjhiā sī", "f-sg": "samjhī sī", "m-pl": "samjhe san", "f-pl": "samjhīāṁ san" }
+    - word: "pa-1030"
+      forms: { "m-sg": "ਚਾਹਿਆ ਸੀ", "f-sg": "ਚਾਹੀ ਸੀ", "m-pl": "ਚਾਹੇ ਸਨ", "f-pl": "ਚਾਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cāhiā sī", "f-sg": "cāhī sī", "m-pl": "cāhe san", "f-pl": "cāhīāṁ san" }
+    - word: "pa-1031"
+      forms: { "m-sg": "ਰਿਹਾ ਸੀ", "f-sg": "ਰਹੀ ਸੀ", "m-pl": "ਰਹੇ ਸਨ", "f-pl": "ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "rihā sī", "f-sg": "rahī sī", "m-pl": "rahe san", "f-pl": "rahīāṁ san" }
+    - word: "pa-1032"
+      forms: { "m-sg": "ਬੈਠਿਆ ਸੀ", "f-sg": "ਬੈਠੀ ਸੀ", "m-pl": "ਬੈਠੇ ਸਨ", "f-pl": "ਬੈਠੀਆਂ ਸਨ" }
+      readings: { "m-sg": "baiṭhiā sī", "f-sg": "baiṭhī sī", "m-pl": "baiṭhe san", "f-pl": "baiṭhīāṁ san" }
+    - word: "pa-1033"
+      forms: { "m-sg": "ਉੱਠਿਆ ਸੀ", "f-sg": "ਉੱਠੀ ਸੀ", "m-pl": "ਉੱਠੇ ਸਨ", "f-pl": "ਉੱਠੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uṭṭhiā sī", "f-sg": "uṭṭhī sī", "m-pl": "uṭṭhe san", "f-pl": "uṭṭhīāṁ san" }
+    - word: "pa-1034"
+      forms: { "m-sg": "ਸੁੱਤਾ ਸੀ", "f-sg": "ਸੁੱਤੀ ਸੀ", "m-pl": "ਸੁੱਤੇ ਸਨ", "f-pl": "ਸੁੱਤੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suttā sī", "f-sg": "suttī sī", "m-pl": "sutte san", "f-pl": "suttīāṁ san" }
+    - word: "pa-1035"
+      forms: { "m-sg": "ਚੱਲਿਆ ਸੀ", "f-sg": "ਚੱਲੀ ਸੀ", "m-pl": "ਚੱਲੇ ਸਨ", "f-pl": "ਚੱਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "calliā sī", "f-sg": "callī sī", "m-pl": "calle san", "f-pl": "callīāṁ san" }
+    - word: "pa-1036"
+      forms: { "m-sg": "ਲਿਖਿਆ ਸੀ", "f-sg": "ਲਿਖੀ ਸੀ", "m-pl": "ਲਿਖੇ ਸਨ", "f-pl": "ਲਿਖੀਆਂ ਸਨ" }
+      readings: { "m-sg": "likhiā sī", "f-sg": "likhī sī", "m-pl": "likhe san", "f-pl": "likhīāṁ san" }
+    - word: "pa-1037"
+      forms: { "m-sg": "ਸਿੱਖਿਆ ਸੀ", "f-sg": "ਸਿੱਖੀ ਸੀ", "m-pl": "ਸਿੱਖੇ ਸਨ", "f-pl": "ਸਿੱਖੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sikkhiā sī", "f-sg": "sikkhī sī", "m-pl": "sikkhe san", "f-pl": "sikkhīāṁ san" }
+    - word: "pa-1038"
+      forms: { "m-sg": "ਮਿਲਿਆ ਸੀ", "f-sg": "ਮਿਲੀ ਸੀ", "m-pl": "ਮਿਲੇ ਸਨ", "f-pl": "ਮਿਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "miliā sī", "f-sg": "milī sī", "m-pl": "mile san", "f-pl": "milīāṁ san" }
+    - word: "pa-1039"
+      forms: { "m-sg": "ਰੱਖਿਆ ਸੀ", "f-sg": "ਰੱਖੀ ਸੀ", "m-pl": "ਰੱਖੇ ਸਨ", "f-pl": "ਰੱਖੀਆਂ ਸਨ" }
+      readings: { "m-sg": "rakkhiā sī", "f-sg": "rakkhī sī", "m-pl": "rakkhe san", "f-pl": "rakkhīāṁ san" }
+    - word: "pa-1040"
+      forms: { "m-sg": "ਹੱਸਿਆ ਸੀ", "f-sg": "ਹੱਸੀ ਸੀ", "m-pl": "ਹੱਸੇ ਸਨ", "f-pl": "ਹੱਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hassiā sī", "f-sg": "hassī sī", "m-pl": "hasse san", "f-pl": "hassīāṁ san" }
+    - word: "pa-1041"
+      forms: { "m-sg": "ਰੋਇਆ ਸੀ", "f-sg": "ਰੋਈ ਸੀ", "m-pl": "ਰੋਵੇ ਸਨ", "f-pl": "ਰੋਈਆਂ ਸਨ" }
+      readings: { "m-sg": "roiā sī", "f-sg": "roī sī", "m-pl": "rove san", "f-pl": "roīāṁ san" }
+    - word: "pa-1042"
+      forms: { "m-sg": "ਗਾਇਆ ਸੀ", "f-sg": "ਗਾਈ ਸੀ", "m-pl": "ਗਾਏ ਸਨ", "f-pl": "ਗਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "gāiā sī", "f-sg": "gāī sī", "m-pl": "gāe san", "f-pl": "gāīāṁ san" }
+    - word: "pa-1043"
+      forms: { "m-sg": "ਨੱਚਿਆ ਸੀ", "f-sg": "ਨੱਚੀ ਸੀ", "m-pl": "ਨੱਚੇ ਸਨ", "f-pl": "ਨੱਚੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nacciā sī", "f-sg": "naccī sī", "m-pl": "nacce san", "f-pl": "naccīāṁ san" }
+    - word: "pa-1044"
+      forms: { "m-sg": "ਸੋਚਿਆ ਸੀ", "f-sg": "ਸੋਚੀ ਸੀ", "m-pl": "ਸੋਚੇ ਸਨ", "f-pl": "ਸੋਚੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sociā sī", "f-sg": "socī sī", "m-pl": "soce san", "f-pl": "socīāṁ san" }
+    - word: "pa-1045"
+      forms: { "m-sg": "ਭੁੱਲਿਆ ਸੀ", "f-sg": "ਭੁੱਲੀ ਸੀ", "m-pl": "ਭੁੱਲੇ ਸਨ", "f-pl": "ਭੁੱਲੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhulliā sī", "f-sg": "bhullī sī", "m-pl": "bhulle san", "f-pl": "bhullīāṁ san" }
+    - word: "pa-1046"
+      forms: { "m-sg": "ਦੱਸਿਆ ਸੀ", "f-sg": "ਦੱਸੀ ਸੀ", "m-pl": "ਦੱਸੇ ਸਨ", "f-pl": "ਦੱਸੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dassiā sī", "f-sg": "dassī sī", "m-pl": "dasse san", "f-pl": "dassīāṁ san" }
+    - word: "pa-1047"
+      forms: { "m-sg": "ਦੌੜਿਆ ਸੀ", "f-sg": "ਦੌੜੀ ਸੀ", "m-pl": "ਦੌੜੇ ਸਨ", "f-pl": "ਦੌੜੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dauṛiā sī", "f-sg": "dauṛī sī", "m-pl": "dauṛe san", "f-pl": "dauṛīāṁ san" }
+    - word: "pa-9020"
+      forms: { "m-sg": "ਕਮਾਇਆ ਸੀ", "f-sg": "ਕਮਾਈ ਸੀ", "m-pl": "ਕਮਾਏ ਸਨ", "f-pl": "ਕਮਾਈਆਂ ਸਨ" }
+      readings: { "m-sg": "kamāiā sī", "f-sg": "kamāī sī", "m-pl": "kamāe san", "f-pl": "kamāīāṁ san" }
+rules:
+  - id: "pa-rule-past-more"
+    slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+    words: [{ word: "ਸੀ", reading: "sī" }, { word: "ਸਨ", reading: "san" }]

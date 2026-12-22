@@ -1,0 +1,851 @@
+# Punjabi rules: past-continuous. Verb forms follow the en.wiktionary pa-conj tables of each verb; readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-past-continuous"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-10331", "pa-10333", "pa-10336", "pa-0010", "pa-1181", "pa-10464", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10484", "pa-10487", "pa-10488", "pa-11345", "pa-11510", "pa-11532", "pa-11535", "pa-11537", "pa-11538", "pa-11541"]
+  slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+  rows:
+    - word: "pa-10332"
+      forms: { "m-sg": "ਬੰਨ੍ਹ ਰਿਹਾ ਸੀ", "f-sg": "ਬੰਨ੍ਹ ਰਹੀ ਸੀ", "m-pl": "ਬੰਨ੍ਹ ਰਹੇ ਸਨ", "f-pl": "ਬੰਨ੍ਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bannh rihā sī", "f-sg": "bannh rahī sī", "m-pl": "bannh rahe san", "f-pl": "bannh rahīāṁ san" }
+    - word: "pa-10334"
+      forms: { "m-sg": "ਪੁੱਟ ਰਿਹਾ ਸੀ", "f-sg": "ਪੁੱਟ ਰਹੀ ਸੀ", "m-pl": "ਪੁੱਟ ਰਹੇ ਸਨ", "f-pl": "ਪੁੱਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "puṭṭ rihā sī", "f-sg": "puṭṭ rahī sī", "m-pl": "puṭṭ rahe san", "f-pl": "puṭṭ rahīāṁ san" }
+    - word: "pa-10335"
+      forms: { "m-sg": "ਪਾੜ ਰਿਹਾ ਸੀ", "f-sg": "ਪਾੜ ਰਹੀ ਸੀ", "m-pl": "ਪਾੜ ਰਹੇ ਸਨ", "f-pl": "ਪਾੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pāṛ rihā sī", "f-sg": "pāṛ rahī sī", "m-pl": "pāṛ rahe san", "f-pl": "pāṛ rahīāṁ san" }
+    - word: "pa-10337"
+      forms: { "m-sg": "ਘਟਾ ਰਿਹਾ ਸੀ", "f-sg": "ਘਟਾ ਰਹੀ ਸੀ", "m-pl": "ਘਟਾ ਰਹੇ ਸਨ", "f-pl": "ਘਟਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghaṭā rihā sī", "f-sg": "ghaṭā rahī sī", "m-pl": "ghaṭā rahe san", "f-pl": "ghaṭā rahīāṁ san" }
+    - word: "pa-10338"
+      forms: { "m-sg": "ਵਿਛੋੜ ਰਿਹਾ ਸੀ", "f-sg": "ਵਿਛੋੜ ਰਹੀ ਸੀ", "m-pl": "ਵਿਛੋੜ ਰਹੇ ਸਨ", "f-pl": "ਵਿਛੋੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vichoṛ rihā sī", "f-sg": "vichoṛ rahī sī", "m-pl": "vichoṛ rahe san", "f-pl": "vichoṛ rahīāṁ san" }
+    - word: "pa-10339"
+      forms: { "m-sg": "ਤਾਣ ਰਿਹਾ ਸੀ", "f-sg": "ਤਾਣ ਰਹੀ ਸੀ", "m-pl": "ਤਾਣ ਰਹੇ ਸਨ", "f-pl": "ਤਾਣ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tāṇ rihā sī", "f-sg": "tāṇ rahī sī", "m-pl": "tāṇ rahe san", "f-pl": "tāṇ rahīāṁ san" }
+    - word: "pa-10340"
+      forms: { "m-sg": "ਤਣ ਰਿਹਾ ਸੀ", "f-sg": "ਤਣ ਰਹੀ ਸੀ", "m-pl": "ਤਣ ਰਹੇ ਸਨ", "f-pl": "ਤਣ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "taṇ rihā sī", "f-sg": "taṇ rahī sī", "m-pl": "taṇ rahe san", "f-pl": "taṇ rahīāṁ san" }
+    - word: "pa-10341"
+      forms: { "m-sg": "ਸੜ ਰਿਹਾ ਸੀ", "f-sg": "ਸੜ ਰਹੀ ਸੀ", "m-pl": "ਸੜ ਰਹੇ ਸਨ", "f-pl": "ਸੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "saṛ rihā sī", "f-sg": "saṛ rahī sī", "m-pl": "saṛ rahe san", "f-pl": "saṛ rahīāṁ san" }
+    - word: "pa-10342"
+      forms: { "m-sg": "ਧੁਪ ਰਿਹਾ ਸੀ", "f-sg": "ਧੁਪ ਰਹੀ ਸੀ", "m-pl": "ਧੁਪ ਰਹੇ ਸਨ", "f-pl": "ਧੁਪ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dhup rihā sī", "f-sg": "dhup rahī sī", "m-pl": "dhup rahe san", "f-pl": "dhup rahīāṁ san" }
+    - word: "pa-10343"
+      forms: { "m-sg": "ਪੂੰਝ ਰਿਹਾ ਸੀ", "f-sg": "ਪੂੰਝ ਰਹੀ ਸੀ", "m-pl": "ਪੂੰਝ ਰਹੇ ਸਨ", "f-pl": "ਪੂੰਝ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pūñjh rihā sī", "f-sg": "pūñjh rahī sī", "m-pl": "pūñjh rahe san", "f-pl": "pūñjh rahīāṁ san" }
+    - word: "pa-10344"
+      forms: { "m-sg": "ਥੱਪ ਰਿਹਾ ਸੀ", "f-sg": "ਥੱਪ ਰਹੀ ਸੀ", "m-pl": "ਥੱਪ ਰਹੇ ਸਨ", "f-pl": "ਥੱਪ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "thapp rihā sī", "f-sg": "thapp rahī sī", "m-pl": "thapp rahe san", "f-pl": "thapp rahīāṁ san" }
+    - word: "pa-10345"
+      forms: { "m-sg": "ਚੂੰਡ ਰਿਹਾ ਸੀ", "f-sg": "ਚੂੰਡ ਰਹੀ ਸੀ", "m-pl": "ਚੂੰਡ ਰਹੇ ਸਨ", "f-pl": "ਚੂੰਡ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cūṇḍ rihā sī", "f-sg": "cūṇḍ rahī sī", "m-pl": "cūṇḍ rahe san", "f-pl": "cūṇḍ rahīāṁ san" }
+    - word: "pa-10346"
+      forms: { "m-sg": "ਸਿਊ ਰਿਹਾ ਸੀ", "f-sg": "ਸਿਊ ਰਹੀ ਸੀ", "m-pl": "ਸਿਊ ਰਹੇ ਸਨ", "f-pl": "ਸਿਊ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "siū rihā sī", "f-sg": "siū rahī sī", "m-pl": "siū rahe san", "f-pl": "siū rahīāṁ san" }
+    - word: "pa-10347"
+      forms: { "m-sg": "ਤਲ਼ ਰਿਹਾ ਸੀ", "f-sg": "ਤਲ਼ ਰਹੀ ਸੀ", "m-pl": "ਤਲ਼ ਰਹੇ ਸਨ", "f-pl": "ਤਲ਼ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "taḷ rihā sī", "f-sg": "taḷ rahī sī", "m-pl": "taḷ rahe san", "f-pl": "taḷ rahīāṁ san" }
+    - word: "pa-10348"
+      forms: { "m-sg": "ਨਿਤਾਰ ਰਿਹਾ ਸੀ", "f-sg": "ਨਿਤਾਰ ਰਹੀ ਸੀ", "m-pl": "ਨਿਤਾਰ ਰਹੇ ਸਨ", "f-pl": "ਨਿਤਾਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nitār rihā sī", "f-sg": "nitār rahī sī", "m-pl": "nitār rahe san", "f-pl": "nitār rahīāṁ san" }
+    - word: "pa-10349"
+      forms: { "m-sg": "ਭਿੱਜ ਰਿਹਾ ਸੀ", "f-sg": "ਭਿੱਜ ਰਹੀ ਸੀ", "m-pl": "ਭਿੱਜ ਰਹੇ ਸਨ", "f-pl": "ਭਿੱਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhijj rihā sī", "f-sg": "bhijj rahī sī", "m-pl": "bhijj rahe san", "f-pl": "bhijj rahīāṁ san" }
+    - word: "pa-10350"
+      forms: { "m-sg": "ਡੁੱਲ੍ਹ ਰਿਹਾ ਸੀ", "f-sg": "ਡੁੱਲ੍ਹ ਰਹੀ ਸੀ", "m-pl": "ਡੁੱਲ੍ਹ ਰਹੇ ਸਨ", "f-pl": "ਡੁੱਲ੍ਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍullh rihā sī", "f-sg": "ḍullh rahī sī", "m-pl": "ḍullh rahe san", "f-pl": "ḍullh rahīāṁ san" }
+    - word: "pa-10351"
+      forms: { "m-sg": "ਲਾ ਰਿਹਾ ਸੀ", "f-sg": "ਲਾ ਰਹੀ ਸੀ", "m-pl": "ਲਾ ਰਹੇ ਸਨ", "f-pl": "ਲਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "lā rihā sī", "f-sg": "lā rahī sī", "m-pl": "lā rahe san", "f-pl": "lā rahīāṁ san" }
+    - word: "pa-10352"
+      forms: { "m-sg": "ਭੁਕ ਰਿਹਾ ਸੀ", "f-sg": "ਭੁਕ ਰਹੀ ਸੀ", "m-pl": "ਭੁਕ ਰਹੇ ਸਨ", "f-pl": "ਭੁਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhuk rihā sī", "f-sg": "bhuk rahī sī", "m-pl": "bhuk rahe san", "f-pl": "bhuk rahīāṁ san" }
+    - word: "pa-10353"
+      forms: { "m-sg": "ਅਟਕ ਰਿਹਾ ਸੀ", "f-sg": "ਅਟਕ ਰਹੀ ਸੀ", "m-pl": "ਅਟਕ ਰਹੇ ਸਨ", "f-pl": "ਅਟਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "aṭak rihā sī", "f-sg": "aṭak rahī sī", "m-pl": "aṭak rahe san", "f-pl": "aṭak rahīāṁ san" }
+    - word: "pa-10354"
+      forms: { "m-sg": "ਪੁੱਜ ਰਿਹਾ ਸੀ", "f-sg": "ਪੁੱਜ ਰਹੀ ਸੀ", "m-pl": "ਪੁੱਜ ਰਹੇ ਸਨ", "f-pl": "ਪੁੱਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pujj rihā sī", "f-sg": "pujj rahī sī", "m-pl": "pujj rahe san", "f-pl": "pujj rahīāṁ san" }
+    - word: "pa-10355"
+      forms: { "m-sg": "ਸੁੱਕ ਰਿਹਾ ਸੀ", "f-sg": "ਸੁੱਕ ਰਹੀ ਸੀ", "m-pl": "ਸੁੱਕ ਰਹੇ ਸਨ", "f-pl": "ਸੁੱਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sukk rihā sī", "f-sg": "sukk rahī sī", "m-pl": "sukk rahe san", "f-pl": "sukk rahīāṁ san" }
+    - word: "pa-10356"
+      forms: { "m-sg": "ਜੋੜ ਰਿਹਾ ਸੀ", "f-sg": "ਜੋੜ ਰਹੀ ਸੀ", "m-pl": "ਜੋੜ ਰਹੇ ਸਨ", "f-pl": "ਜੋੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "joṛ rihā sī", "f-sg": "joṛ rahī sī", "m-pl": "joṛ rahe san", "f-pl": "joṛ rahīāṁ san" }
+    - word: "pa-10357"
+      forms: { "m-sg": "ਭੇੜ ਰਿਹਾ ਸੀ", "f-sg": "ਭੇੜ ਰਹੀ ਸੀ", "m-pl": "ਭੇੜ ਰਹੇ ਸਨ", "f-pl": "ਭੇੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bheṛ rihā sī", "f-sg": "bheṛ rahī sī", "m-pl": "bheṛ rahe san", "f-pl": "bheṛ rahīāṁ san" }
+    - word: "pa-10358"
+      forms: { "m-sg": "ਠਰ ਰਿਹਾ ਸੀ", "f-sg": "ਠਰ ਰਹੀ ਸੀ", "m-pl": "ਠਰ ਰਹੇ ਸਨ", "f-pl": "ਠਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭhar rihā sī", "f-sg": "ṭhar rahī sī", "m-pl": "ṭhar rahe san", "f-pl": "ṭhar rahīāṁ san" }
+    - word: "pa-10359"
+      forms: { "m-sg": "ਕੱਜ ਰਿਹਾ ਸੀ", "f-sg": "ਕੱਜ ਰਹੀ ਸੀ", "m-pl": "ਕੱਜ ਰਹੇ ਸਨ", "f-pl": "ਕੱਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kajj rihā sī", "f-sg": "kajj rahī sī", "m-pl": "kajj rahe san", "f-pl": "kajj rahīāṁ san" }
+    - word: "pa-10360"
+      forms: { "m-sg": "ਵਹਿ ਰਿਹਾ ਸੀ", "f-sg": "ਵਹਿ ਰਹੀ ਸੀ", "m-pl": "ਵਹਿ ਰਹੇ ਸਨ", "f-pl": "ਵਹਿ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vahi rihā sī", "f-sg": "vahi rahī sī", "m-pl": "vahi rahe san", "f-pl": "vahi rahīāṁ san" }
+    - word: "pa-10361"
+      forms: { "m-sg": "ਥੰਮ੍ਹ ਰਿਹਾ ਸੀ", "f-sg": "ਥੰਮ੍ਹ ਰਹੀ ਸੀ", "m-pl": "ਥੰਮ੍ਹ ਰਹੇ ਸਨ", "f-pl": "ਥੰਮ੍ਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "thammh rihā sī", "f-sg": "thammh rahī sī", "m-pl": "thammh rahe san", "f-pl": "thammh rahīāṁ san" }
+    - word: "pa-10362"
+      forms: { "m-sg": "ਉੱਤਰ ਰਿਹਾ ਸੀ", "f-sg": "ਉੱਤਰ ਰਹੀ ਸੀ", "m-pl": "ਉੱਤਰ ਰਹੇ ਸਨ", "f-pl": "ਉੱਤਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uttar rihā sī", "f-sg": "uttar rahī sī", "m-pl": "uttar rahe san", "f-pl": "uttar rahīāṁ san" }
+    - word: "pa-10363"
+      forms: { "m-sg": "ਉਤਾਰ ਰਿਹਾ ਸੀ", "f-sg": "ਉਤਾਰ ਰਹੀ ਸੀ", "m-pl": "ਉਤਾਰ ਰਹੇ ਸਨ", "f-pl": "ਉਤਾਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "utār rihā sī", "f-sg": "utār rahī sī", "m-pl": "utār rahe san", "f-pl": "utār rahīāṁ san" }
+    - word: "pa-10364"
+      forms: { "m-sg": "ਘੋਟ ਰਿਹਾ ਸੀ", "f-sg": "ਘੋਟ ਰਹੀ ਸੀ", "m-pl": "ਘੋਟ ਰਹੇ ਸਨ", "f-pl": "ਘੋਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghoṭ rihā sī", "f-sg": "ghoṭ rahī sī", "m-pl": "ghoṭ rahe san", "f-pl": "ghoṭ rahīāṁ san" }
+    - word: "pa-10365"
+      forms: { "m-sg": "ਸਜਾ ਰਿਹਾ ਸੀ", "f-sg": "ਸਜਾ ਰਹੀ ਸੀ", "m-pl": "ਸਜਾ ਰਹੇ ਸਨ", "f-pl": "ਸਜਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sajā rihā sī", "f-sg": "sajā rahī sī", "m-pl": "sajā rahe san", "f-pl": "sajā rahīāṁ san" }
+    - word: "pa-10366"
+      forms: { "m-sg": "ਲੰਘ ਰਿਹਾ ਸੀ", "f-sg": "ਲੰਘ ਰਹੀ ਸੀ", "m-pl": "ਲੰਘ ਰਹੇ ਸਨ", "f-pl": "ਲੰਘ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "laṅgh rihā sī", "f-sg": "laṅgh rahī sī", "m-pl": "laṅgh rahe san", "f-pl": "laṅgh rahīāṁ san" }
+    - word: "pa-10367"
+      forms: { "m-sg": "ਘੌ ਰਿਹਾ ਸੀ", "f-sg": "ਘੌ ਰਹੀ ਸੀ", "m-pl": "ਘੌ ਰਹੇ ਸਨ", "f-pl": "ਘੌ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghau rihā sī", "f-sg": "ghau rahī sī", "m-pl": "ghau rahe san", "f-pl": "ghau rahīāṁ san" }
+    - word: "pa-10368"
+      forms: { "m-sg": "ਚੱਬ ਰਿਹਾ ਸੀ", "f-sg": "ਚੱਬ ਰਹੀ ਸੀ", "m-pl": "ਚੱਬ ਰਹੇ ਸਨ", "f-pl": "ਚੱਬ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cabb rihā sī", "f-sg": "cabb rahī sī", "m-pl": "cabb rahe san", "f-pl": "cabb rahīāṁ san" }
+    - word: "pa-10369"
+      forms: { "m-sg": "ਚਬਾ ਰਿਹਾ ਸੀ", "f-sg": "ਚਬਾ ਰਹੀ ਸੀ", "m-pl": "ਚਬਾ ਰਹੇ ਸਨ", "f-pl": "ਚਬਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cabā rihā sī", "f-sg": "cabā rahī sī", "m-pl": "cabā rahe san", "f-pl": "cabā rahīāṁ san" }
+    - word: "pa-10370"
+      forms: { "m-sg": "ਲਹਿ ਰਿਹਾ ਸੀ", "f-sg": "ਲਹਿ ਰਹੀ ਸੀ", "m-pl": "ਲਹਿ ਰਹੇ ਸਨ", "f-pl": "ਲਹਿ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "lahi rihā sī", "f-sg": "lahi rahī sī", "m-pl": "lahi rahe san", "f-pl": "lahi rahīāṁ san" }
+    - word: "pa-10371"
+      forms: { "m-sg": "ਟੁੱਟ ਰਿਹਾ ਸੀ", "f-sg": "ਟੁੱਟ ਰਹੀ ਸੀ", "m-pl": "ਟੁੱਟ ਰਹੇ ਸਨ", "f-pl": "ਟੁੱਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭuṭṭ rihā sī", "f-sg": "ṭuṭṭ rahī sī", "m-pl": "ṭuṭṭ rahe san", "f-pl": "ṭuṭṭ rahīāṁ san" }
+    - word: "pa-10372"
+      forms: { "m-sg": "ਸਾਂਭ ਰਿਹਾ ਸੀ", "f-sg": "ਸਾਂਭ ਰਹੀ ਸੀ", "m-pl": "ਸਾਂਭ ਰਹੇ ਸਨ", "f-pl": "ਸਾਂਭ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sāṁbh rihā sī", "f-sg": "sāṁbh rahī sī", "m-pl": "sāṁbh rahe san", "f-pl": "sāṁbh rahīāṁ san" }
+    - word: "pa-10373"
+      forms: { "m-sg": "ਬੀਜ ਰਿਹਾ ਸੀ", "f-sg": "ਬੀਜ ਰਹੀ ਸੀ", "m-pl": "ਬੀਜ ਰਹੇ ਸਨ", "f-pl": "ਬੀਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bīj rihā sī", "f-sg": "bīj rahī sī", "m-pl": "bīj rahe san", "f-pl": "bīj rahīāṁ san" }
+    - word: "pa-10007"
+      forms: { "m-sg": "ਸੇਕ ਰਿਹਾ ਸੀ", "f-sg": "ਸੇਕ ਰਹੀ ਸੀ", "m-pl": "ਸੇਕ ਰਹੇ ਸਨ", "f-pl": "ਸੇਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sek rihā sī", "f-sg": "sek rahī sī", "m-pl": "sek rahe san", "f-pl": "sek rahīāṁ san" }
+    - word: "pa-10008"
+      forms: { "m-sg": "ਦਰੜ ਰਿਹਾ ਸੀ", "f-sg": "ਦਰੜ ਰਹੀ ਸੀ", "m-pl": "ਦਰੜ ਰਹੇ ਸਨ", "f-pl": "ਦਰੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "daraṛ rihā sī", "f-sg": "daraṛ rahī sī", "m-pl": "daraṛ rahe san", "f-pl": "daraṛ rahīāṁ san" }
+    - word: "pa-10009"
+      forms: { "m-sg": "ਰੁੱਸ ਰਿਹਾ ਸੀ", "f-sg": "ਰੁੱਸ ਰਹੀ ਸੀ", "m-pl": "ਰੁੱਸ ਰਹੇ ਸਨ", "f-pl": "ਰੁੱਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "russ rihā sī", "f-sg": "russ rahī sī", "m-pl": "russ rahe san", "f-pl": "russ rahīāṁ san" }
+    - word: "pa-4405"
+      forms: { "m-sg": "ਫਿਰ ਰਿਹਾ ਸੀ", "f-sg": "ਫਿਰ ਰਹੀ ਸੀ", "m-pl": "ਫਿਰ ਰਹੇ ਸਨ", "f-pl": "ਫਿਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "phir rihā sī", "f-sg": "phir rahī sī", "m-pl": "phir rahe san", "f-pl": "phir rahīāṁ san" }
+    - word: "pa-9000"
+      forms: { "m-sg": "ਮੁੜ ਰਿਹਾ ਸੀ", "f-sg": "ਮੁੜ ਰਹੀ ਸੀ", "m-pl": "ਮੁੜ ਰਹੇ ਸਨ", "f-pl": "ਮੁੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "muṛ rihā sī", "f-sg": "muṛ rahī sī", "m-pl": "muṛ rahe san", "f-pl": "muṛ rahīāṁ san" }
+    - word: "pa-9001"
+      forms: { "m-sg": "ਤੁਰ ਰਿਹਾ ਸੀ", "f-sg": "ਤੁਰ ਰਹੀ ਸੀ", "m-pl": "ਤੁਰ ਰਹੇ ਸਨ", "f-pl": "ਤੁਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tur rihā sī", "f-sg": "tur rahī sī", "m-pl": "tur rahe san", "f-pl": "tur rahīāṁ san" }
+    - word: "pa-10559"
+      forms: { "m-sg": "ਪਾਟ ਰਿਹਾ ਸੀ", "f-sg": "ਪਾਟ ਰਹੀ ਸੀ", "m-pl": "ਪਾਟ ਰਹੇ ਸਨ", "f-pl": "ਪਾਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pāṭ rihā sī", "f-sg": "pāṭ rahī sī", "m-pl": "pāṭ rahe san", "f-pl": "pāṭ rahīāṁ san" }
+    - word: "pa-1174"
+      forms: { "m-sg": "ਖੇਡ ਰਿਹਾ ਸੀ", "f-sg": "ਖੇਡ ਰਹੀ ਸੀ", "m-pl": "ਖੇਡ ਰਹੇ ਸਨ", "f-pl": "ਖੇਡ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kheḍ rihā sī", "f-sg": "kheḍ rahī sī", "m-pl": "kheḍ rahe san", "f-pl": "kheḍ rahīāṁ san" }
+    - word: "pa-1175"
+      forms: { "m-sg": "ਪਕਾ ਰਿਹਾ ਸੀ", "f-sg": "ਪਕਾ ਰਹੀ ਸੀ", "m-pl": "ਪਕਾ ਰਹੇ ਸਨ", "f-pl": "ਪਕਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pakā rihā sī", "f-sg": "pakā rahī sī", "m-pl": "pakā rahe san", "f-pl": "pakā rahīāṁ san" }
+    - word: "pa-1176"
+      forms: { "m-sg": "ਧੋ ਰਿਹਾ ਸੀ", "f-sg": "ਧੋ ਰਹੀ ਸੀ", "m-pl": "ਧੋ ਰਹੇ ਸਨ", "f-pl": "ਧੋ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dho rihā sī", "f-sg": "dho rahī sī", "m-pl": "dho rahe san", "f-pl": "dho rahīāṁ san" }
+    - word: "pa-1177"
+      forms: { "m-sg": "ਪਹਿਨ ਰਿਹਾ ਸੀ", "f-sg": "ਪਹਿਨ ਰਹੀ ਸੀ", "m-pl": "ਪਹਿਨ ਰਹੇ ਸਨ", "f-pl": "ਪਹਿਨ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pahin rihā sī", "f-sg": "pahin rahī sī", "m-pl": "pahin rahe san", "f-pl": "pahin rahīāṁ san" }
+    - word: "pa-1178"
+      forms: { "m-sg": "ਖ਼ਰੀਦ ਰਿਹਾ ਸੀ", "f-sg": "ਖ਼ਰੀਦ ਰਹੀ ਸੀ", "m-pl": "ਖ਼ਰੀਦ ਰਹੇ ਸਨ", "f-pl": "ਖ਼ਰੀਦ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "k͟harīd rihā sī", "f-sg": "k͟harīd rahī sī", "m-pl": "k͟harīd rahe san", "f-pl": "k͟harīd rahīāṁ san" }
+    - word: "pa-1179"
+      forms: { "m-sg": "ਵੇਚ ਰਿਹਾ ਸੀ", "f-sg": "ਵੇਚ ਰਹੀ ਸੀ", "m-pl": "ਵੇਚ ਰਹੇ ਸਨ", "f-pl": "ਵੇਚ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vec rihā sī", "f-sg": "vec rahī sī", "m-pl": "vec rahe san", "f-pl": "vec rahīāṁ san" }
+    - word: "pa-1180"
+      forms: { "m-sg": "ਫੜ ਰਿਹਾ ਸੀ", "f-sg": "ਫੜ ਰਹੀ ਸੀ", "m-pl": "ਫੜ ਰਹੇ ਸਨ", "f-pl": "ਫੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "phaṛ rihā sī", "f-sg": "phaṛ rahī sī", "m-pl": "phaṛ rahe san", "f-pl": "phaṛ rahīāṁ san" }
+    - word: "pa-1182"
+      forms: { "m-sg": "ਡਿੱਗ ਰਿਹਾ ਸੀ", "f-sg": "ਡਿੱਗ ਰਹੀ ਸੀ", "m-pl": "ਡਿੱਗ ਰਹੇ ਸਨ", "f-pl": "ਡਿੱਗ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍigg rihā sī", "f-sg": "ḍigg rahī sī", "m-pl": "ḍigg rahe san", "f-pl": "ḍigg rahīāṁ san" }
+    - word: "pa-1183"
+      forms: { "m-sg": "ਚੁੱਕ ਰਿਹਾ ਸੀ", "f-sg": "ਚੁੱਕ ਰਹੀ ਸੀ", "m-pl": "ਚੁੱਕ ਰਹੇ ਸਨ", "f-pl": "ਚੁੱਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cukk rihā sī", "f-sg": "cukk rahī sī", "m-pl": "cukk rahe san", "f-pl": "cukk rahīāṁ san" }
+    - word: "pa-1184"
+      forms: { "m-sg": "ਖਿੱਚ ਰਿਹਾ ਸੀ", "f-sg": "ਖਿੱਚ ਰਹੀ ਸੀ", "m-pl": "ਖਿੱਚ ਰਹੇ ਸਨ", "f-pl": "ਖਿੱਚ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khicc rihā sī", "f-sg": "khicc rahī sī", "m-pl": "khicc rahe san", "f-pl": "khicc rahīāṁ san" }
+    - word: "pa-1185"
+      forms: { "m-sg": "ਧੱਕ ਰਿਹਾ ਸੀ", "f-sg": "ਧੱਕ ਰਹੀ ਸੀ", "m-pl": "ਧੱਕ ਰਹੇ ਸਨ", "f-pl": "ਧੱਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dhakk rihā sī", "f-sg": "dhakk rahī sī", "m-pl": "dhakk rahe san", "f-pl": "dhakk rahīāṁ san" }
+    - word: "pa-1186"
+      forms: { "m-sg": "ਕੱਟ ਰਿਹਾ ਸੀ", "f-sg": "ਕੱਟ ਰਹੀ ਸੀ", "m-pl": "ਕੱਟ ਰਹੇ ਸਨ", "f-pl": "ਕੱਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kaṭṭ rihā sī", "f-sg": "kaṭṭ rahī sī", "m-pl": "kaṭṭ rahe san", "f-pl": "kaṭṭ rahīāṁ san" }
+    - word: "pa-1187"
+      forms: { "m-sg": "ਤੋੜ ਰਿਹਾ ਸੀ", "f-sg": "ਤੋੜ ਰਹੀ ਸੀ", "m-pl": "ਤੋੜ ਰਹੇ ਸਨ", "f-pl": "ਤੋੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "toṛ rihā sī", "f-sg": "toṛ rahī sī", "m-pl": "toṛ rahe san", "f-pl": "toṛ rahīāṁ san" }
+    - word: "pa-1188"
+      forms: { "m-sg": "ਬਣਾ ਰਿਹਾ ਸੀ", "f-sg": "ਬਣਾ ਰਹੀ ਸੀ", "m-pl": "ਬਣਾ ਰਹੇ ਸਨ", "f-pl": "ਬਣਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "baṇā rihā sī", "f-sg": "baṇā rahī sī", "m-pl": "baṇā rahe san", "f-pl": "baṇā rahīāṁ san" }
+    - word: "pa-1189"
+      forms: { "m-sg": "ਲੱਭ ਰਿਹਾ ਸੀ", "f-sg": "ਲੱਭ ਰਹੀ ਸੀ", "m-pl": "ਲੱਭ ਰਹੇ ਸਨ", "f-pl": "ਲੱਭ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "labbh rihā sī", "f-sg": "labbh rahī sī", "m-pl": "labbh rahe san", "f-pl": "labbh rahīāṁ san" }
+    - word: "pa-1190"
+      forms: { "m-sg": "ਗੁਆ ਰਿਹਾ ਸੀ", "f-sg": "ਗੁਆ ਰਹੀ ਸੀ", "m-pl": "ਗੁਆ ਰਹੇ ਸਨ", "f-pl": "ਗੁਆ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "guā rihā sī", "f-sg": "guā rahī sī", "m-pl": "guā rahe san", "f-pl": "guā rahīāṁ san" }
+    - word: "pa-1191"
+      forms: { "m-sg": "ਉਡੀਕ ਰਿਹਾ ਸੀ", "f-sg": "ਉਡੀਕ ਰਹੀ ਸੀ", "m-pl": "ਉਡੀਕ ਰਹੇ ਸਨ", "f-pl": "ਉਡੀਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uḍīk rihā sī", "f-sg": "uḍīk rahī sī", "m-pl": "uḍīk rahe san", "f-pl": "uḍīk rahīāṁ san" }
+    - word: "pa-1192"
+      forms: { "m-sg": "ਰੁਕ ਰਿਹਾ ਸੀ", "f-sg": "ਰੁਕ ਰਹੀ ਸੀ", "m-pl": "ਰੁਕ ਰਹੇ ਸਨ", "f-pl": "ਰੁਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ruk rihā sī", "f-sg": "ruk rahī sī", "m-pl": "ruk rahe san", "f-pl": "ruk rahīāṁ san" }
+    - word: "pa-1193"
+      forms: { "m-sg": "ਪਹੁੰਚ ਰਿਹਾ ਸੀ", "f-sg": "ਪਹੁੰਚ ਰਹੀ ਸੀ", "m-pl": "ਪਹੁੰਚ ਰਹੇ ਸਨ", "f-pl": "ਪਹੁੰਚ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pahuñc rihā sī", "f-sg": "pahuñc rahī sī", "m-pl": "pahuñc rahe san", "f-pl": "pahuñc rahīāṁ san" }
+    - word: "pa-1194"
+      forms: { "m-sg": "ਵਰਤ ਰਿਹਾ ਸੀ", "f-sg": "ਵਰਤ ਰਹੀ ਸੀ", "m-pl": "ਵਰਤ ਰਹੇ ਸਨ", "f-pl": "ਵਰਤ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "varat rihā sī", "f-sg": "varat rahī sī", "m-pl": "varat rahe san", "f-pl": "varat rahīāṁ san" }
+    - word: "pa-1195"
+      forms: { "m-sg": "ਬੁਲਾ ਰਿਹਾ ਸੀ", "f-sg": "ਬੁਲਾ ਰਹੀ ਸੀ", "m-pl": "ਬੁਲਾ ਰਹੇ ਸਨ", "f-pl": "ਬੁਲਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bulā rihā sī", "f-sg": "bulā rahī sī", "m-pl": "bulā rahe san", "f-pl": "bulā rahīāṁ san" }
+    - word: "pa-1196"
+      forms: { "m-sg": "ਜਿੱਤ ਰਿਹਾ ਸੀ", "f-sg": "ਜਿੱਤ ਰਹੀ ਸੀ", "m-pl": "ਜਿੱਤ ਰਹੇ ਸਨ", "f-pl": "ਜਿੱਤ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jitt rihā sī", "f-sg": "jitt rahī sī", "m-pl": "jitt rahe san", "f-pl": "jitt rahīāṁ san" }
+    - word: "pa-1197"
+      forms: { "m-sg": "ਹਾਰ ਰਿਹਾ ਸੀ", "f-sg": "ਹਾਰ ਰਹੀ ਸੀ", "m-pl": "ਹਾਰ ਰਹੇ ਸਨ", "f-pl": "ਹਾਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hār rihā sī", "f-sg": "hār rahī sī", "m-pl": "hār rahe san", "f-pl": "hār rahīāṁ san" }
+    - word: "pa-1198"
+      forms: { "m-sg": "ਮੰਗ ਰਿਹਾ ਸੀ", "f-sg": "ਮੰਗ ਰਹੀ ਸੀ", "m-pl": "ਮੰਗ ਰਹੇ ਸਨ", "f-pl": "ਮੰਗ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "maṅg rihā sī", "f-sg": "maṅg rahī sī", "m-pl": "maṅg rahe san", "f-pl": "maṅg rahīāṁ san" }
+    - word: "pa-1199"
+      forms: { "m-sg": "ਖੜ੍ਹ ਰਿਹਾ ਸੀ", "f-sg": "ਖੜ੍ਹ ਰਹੀ ਸੀ", "m-pl": "ਖੜ੍ਹ ਰਹੇ ਸਨ", "f-pl": "ਖੜ੍ਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khaṛh rihā sī", "f-sg": "khaṛh rahī sī", "m-pl": "khaṛh rahe san", "f-pl": "khaṛh rahīāṁ san" }
+    - word: "pa-11241"
+      forms: { "m-sg": "ਨੱਠ ਰਿਹਾ ਸੀ", "f-sg": "ਨੱਠ ਰਹੀ ਸੀ", "m-pl": "ਨੱਠ ਰਹੇ ਸਨ", "f-pl": "ਨੱਠ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "naṭṭh rihā sī", "f-sg": "naṭṭh rahī sī", "m-pl": "naṭṭh rahe san", "f-pl": "naṭṭh rahīāṁ san" }
+    - word: "pa-0054"
+      forms: { "m-sg": "ਭੱਜ ਰਿਹਾ ਸੀ", "f-sg": "ਭੱਜ ਰਹੀ ਸੀ", "m-pl": "ਭੱਜ ਰਹੇ ਸਨ", "f-pl": "ਭੱਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhajj rihā sī", "f-sg": "bhajj rahī sī", "m-pl": "bhajj rahe san", "f-pl": "bhajj rahīāṁ san" }
+    - word: "pa-0060"
+      forms: { "m-sg": "ਪੜ੍ਹ ਰਿਹਾ ਸੀ", "f-sg": "ਪੜ੍ਹ ਰਹੀ ਸੀ", "m-pl": "ਪੜ੍ਹ ਰਹੇ ਸਨ", "f-pl": "ਪੜ੍ਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "paṛh rihā sī", "f-sg": "paṛh rahī sī", "m-pl": "paṛh rahe san", "f-pl": "paṛh rahīāṁ san" }
+    - word: "pa-10440"
+      forms: { "m-sg": "ਜਾਗ ਰਿਹਾ ਸੀ", "f-sg": "ਜਾਗ ਰਹੀ ਸੀ", "m-pl": "ਜਾਗ ਰਹੇ ਸਨ", "f-pl": "ਜਾਗ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jāg rihā sī", "f-sg": "jāg rahī sī", "m-pl": "jāg rahe san", "f-pl": "jāg rahīāṁ san" }
+    - word: "pa-10441"
+      forms: { "m-sg": "ਠਾਕ ਰਿਹਾ ਸੀ", "f-sg": "ਠਾਕ ਰਹੀ ਸੀ", "m-pl": "ਠਾਕ ਰਹੇ ਸਨ", "f-pl": "ਠਾਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭhāk rihā sī", "f-sg": "ṭhāk rahī sī", "m-pl": "ṭhāk rahe san", "f-pl": "ṭhāk rahīāṁ san" }
+    - word: "pa-10442"
+      forms: { "m-sg": "ਤੱਕ ਰਿਹਾ ਸੀ", "f-sg": "ਤੱਕ ਰਹੀ ਸੀ", "m-pl": "ਤੱਕ ਰਹੇ ਸਨ", "f-pl": "ਤੱਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "takk rihā sī", "f-sg": "takk rahī sī", "m-pl": "takk rahe san", "f-pl": "takk rahīāṁ san" }
+    - word: "pa-10443"
+      forms: { "m-sg": "ਪੜ੍ਹ ਰਿਹਾ ਸੀ", "f-sg": "ਪੜ੍ਹ ਰਹੀ ਸੀ", "m-pl": "ਪੜ੍ਹ ਰਹੇ ਸਨ", "f-pl": "ਪੜ੍ਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "paṛh rihā sī", "f-sg": "paṛh rahī sī", "m-pl": "paṛh rahe san", "f-pl": "paṛh rahīāṁ san" }
+    - word: "pa-10444"
+      forms: { "m-sg": "ਉਡ ਰਿਹਾ ਸੀ", "f-sg": "ਉਡ ਰਹੀ ਸੀ", "m-pl": "ਉਡ ਰਹੇ ਸਨ", "f-pl": "ਉਡ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uḍ rihā sī", "f-sg": "uḍ rahī sī", "m-pl": "uḍ rahe san", "f-pl": "uḍ rahīāṁ san" }
+    - word: "pa-10445"
+      forms: { "m-sg": "ਸੁਣਾ ਰਿਹਾ ਸੀ", "f-sg": "ਸੁਣਾ ਰਹੀ ਸੀ", "m-pl": "ਸੁਣਾ ਰਹੇ ਸਨ", "f-pl": "ਸੁਣਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suṇā rihā sī", "f-sg": "suṇā rahī sī", "m-pl": "suṇā rahe san", "f-pl": "suṇā rahīāṁ san" }
+    - word: "pa-10446"
+      forms: { "m-sg": "ਲੋਚ ਰਿਹਾ ਸੀ", "f-sg": "ਲੋਚ ਰਹੀ ਸੀ", "m-pl": "ਲੋਚ ਰਹੇ ਸਨ", "f-pl": "ਲੋਚ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "loc rihā sī", "f-sg": "loc rahī sī", "m-pl": "loc rahe san", "f-pl": "loc rahīāṁ san" }
+    - word: "pa-10447"
+      forms: { "m-sg": "ਪਾ ਰਿਹਾ ਸੀ", "f-sg": "ਪਾ ਰਹੀ ਸੀ", "m-pl": "ਪਾ ਰਹੇ ਸਨ", "f-pl": "ਪਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pā rihā sī", "f-sg": "pā rahī sī", "m-pl": "pā rahe san", "f-pl": "pā rahīāṁ san" }
+    - word: "pa-10448"
+      forms: { "m-sg": "ਕਟ ਰਿਹਾ ਸੀ", "f-sg": "ਕਟ ਰਹੀ ਸੀ", "m-pl": "ਕਟ ਰਹੇ ਸਨ", "f-pl": "ਕਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kaṭ rihā sī", "f-sg": "kaṭ rahī sī", "m-pl": "kaṭ rahe san", "f-pl": "kaṭ rahīāṁ san" }
+    - word: "pa-10449"
+      forms: { "m-sg": "ਮੰਨ ਰਿਹਾ ਸੀ", "f-sg": "ਮੰਨ ਰਹੀ ਸੀ", "m-pl": "ਮੰਨ ਰਹੇ ਸਨ", "f-pl": "ਮੰਨ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "mann rihā sī", "f-sg": "mann rahī sī", "m-pl": "mann rahe san", "f-pl": "mann rahīāṁ san" }
+    - word: "pa-10450"
+      forms: { "m-sg": "ਬਚਾ ਰਿਹਾ ਸੀ", "f-sg": "ਬਚਾ ਰਹੀ ਸੀ", "m-pl": "ਬਚਾ ਰਹੇ ਸਨ", "f-pl": "ਬਚਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bacā rihā sī", "f-sg": "bacā rahī sī", "m-pl": "bacā rahe san", "f-pl": "bacā rahīāṁ san" }
+    - word: "pa-10451"
+      forms: { "m-sg": "ਬੀਤ ਰਿਹਾ ਸੀ", "f-sg": "ਬੀਤ ਰਹੀ ਸੀ", "m-pl": "ਬੀਤ ਰਹੇ ਸਨ", "f-pl": "ਬੀਤ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bīt rihā sī", "f-sg": "bīt rahī sī", "m-pl": "bīt rahe san", "f-pl": "bīt rahīāṁ san" }
+    - word: "pa-10452"
+      forms: { "m-sg": "ਛੱਡ ਰਿਹਾ ਸੀ", "f-sg": "ਛੱਡ ਰਹੀ ਸੀ", "m-pl": "ਛੱਡ ਰਹੇ ਸਨ", "f-pl": "ਛੱਡ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chaḍḍ rihā sī", "f-sg": "chaḍḍ rahī sī", "m-pl": "chaḍḍ rahe san", "f-pl": "chaḍḍ rahīāṁ san" }
+    - word: "pa-10453"
+      forms: { "m-sg": "ਜਿਊ ਰਿਹਾ ਸੀ", "f-sg": "ਜਿਊ ਰਹੀ ਸੀ", "m-pl": "ਜਿਊ ਰਹੇ ਸਨ", "f-pl": "ਜਿਊ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jiū rihā sī", "f-sg": "jiū rahī sī", "m-pl": "jiū rahe san", "f-pl": "jiū rahīāṁ san" }
+    - word: "pa-10454"
+      forms: { "m-sg": "ਬਹਿ ਰਿਹਾ ਸੀ", "f-sg": "ਬਹਿ ਰਹੀ ਸੀ", "m-pl": "ਬਹਿ ਰਹੇ ਸਨ", "f-pl": "ਬਹਿ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bahi rihā sī", "f-sg": "bahi rahī sī", "m-pl": "bahi rahe san", "f-pl": "bahi rahīāṁ san" }
+    - word: "pa-10455"
+      forms: { "m-sg": "ਪੁਆ ਰਿਹਾ ਸੀ", "f-sg": "ਪੁਆ ਰਹੀ ਸੀ", "m-pl": "ਪੁਆ ਰਹੇ ਸਨ", "f-pl": "ਪੁਆ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "puā rihā sī", "f-sg": "puā rahī sī", "m-pl": "puā rahe san", "f-pl": "puā rahīāṁ san" }
+    - word: "pa-10456"
+      forms: { "m-sg": "ਘੱਲ ਰਿਹਾ ਸੀ", "f-sg": "ਘੱਲ ਰਹੀ ਸੀ", "m-pl": "ਘੱਲ ਰਹੇ ਸਨ", "f-pl": "ਘੱਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghall rihā sī", "f-sg": "ghall rahī sī", "m-pl": "ghall rahe san", "f-pl": "ghall rahīāṁ san" }
+    - word: "pa-10457"
+      forms: { "m-sg": "ਦੁਖ ਰਿਹਾ ਸੀ", "f-sg": "ਦੁਖ ਰਹੀ ਸੀ", "m-pl": "ਦੁਖ ਰਹੇ ਸਨ", "f-pl": "ਦੁਖ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dukh rihā sī", "f-sg": "dukh rahī sī", "m-pl": "dukh rahe san", "f-pl": "dukh rahīāṁ san" }
+    - word: "pa-10458"
+      forms: { "m-sg": "ਵਧ ਰਿਹਾ ਸੀ", "f-sg": "ਵਧ ਰਹੀ ਸੀ", "m-pl": "ਵਧ ਰਹੇ ਸਨ", "f-pl": "ਵਧ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vadh rihā sī", "f-sg": "vadh rahī sī", "m-pl": "vadh rahe san", "f-pl": "vadh rahīāṁ san" }
+    - word: "pa-10459"
+      forms: { "m-sg": "ਪੈ ਰਿਹਾ ਸੀ", "f-sg": "ਪੈ ਰਹੀ ਸੀ", "m-pl": "ਪੈ ਰਹੇ ਸਨ", "f-pl": "ਪੈ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pai rihā sī", "f-sg": "pai rahī sī", "m-pl": "pai rahe san", "f-pl": "pai rahīāṁ san" }
+    - word: "pa-10460"
+      forms: { "m-sg": "ਛੂਹ ਰਿਹਾ ਸੀ", "f-sg": "ਛੂਹ ਰਹੀ ਸੀ", "m-pl": "ਛੂਹ ਰਹੇ ਸਨ", "f-pl": "ਛੂਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chūh rihā sī", "f-sg": "chūh rahī sī", "m-pl": "chūh rahe san", "f-pl": "chūh rahīāṁ san" }
+    - word: "pa-10461"
+      forms: { "m-sg": "ਜਰ ਰਿਹਾ ਸੀ", "f-sg": "ਜਰ ਰਹੀ ਸੀ", "m-pl": "ਜਰ ਰਹੇ ਸਨ", "f-pl": "ਜਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jar rihā sī", "f-sg": "jar rahī sī", "m-pl": "jar rahe san", "f-pl": "jar rahīāṁ san" }
+    - word: "pa-10462"
+      forms: { "m-sg": "ਪਰਤ ਰਿਹਾ ਸੀ", "f-sg": "ਪਰਤ ਰਹੀ ਸੀ", "m-pl": "ਪਰਤ ਰਹੇ ਸਨ", "f-pl": "ਪਰਤ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "parat rihā sī", "f-sg": "parat rahī sī", "m-pl": "parat rahe san", "f-pl": "parat rahīāṁ san" }
+    - word: "pa-10463"
+      forms: { "m-sg": "ਸਿੰਜ ਰਿਹਾ ਸੀ", "f-sg": "ਸਿੰਜ ਰਹੀ ਸੀ", "m-pl": "ਸਿੰਜ ਰਹੇ ਸਨ", "f-pl": "ਸਿੰਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "siñj rihā sī", "f-sg": "siñj rahī sī", "m-pl": "siñj rahe san", "f-pl": "siñj rahīāṁ san" }
+    - word: "pa-10465"
+      forms: { "m-sg": "ਕਰਾ ਰਿਹਾ ਸੀ", "f-sg": "ਕਰਾ ਰਹੀ ਸੀ", "m-pl": "ਕਰਾ ਰਹੇ ਸਨ", "f-pl": "ਕਰਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "karā rihā sī", "f-sg": "karā rahī sī", "m-pl": "karā rahe san", "f-pl": "karā rahīāṁ san" }
+    - word: "pa-10466"
+      forms: { "m-sg": "ਵੱਢ ਰਿਹਾ ਸੀ", "f-sg": "ਵੱਢ ਰਹੀ ਸੀ", "m-pl": "ਵੱਢ ਰਹੇ ਸਨ", "f-pl": "ਵੱਢ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vaḍḍh rihā sī", "f-sg": "vaḍḍh rahī sī", "m-pl": "vaḍḍh rahe san", "f-pl": "vaḍḍh rahīāṁ san" }
+    - word: "pa-10467"
+      forms: { "m-sg": "ਚੂਸ ਰਿਹਾ ਸੀ", "f-sg": "ਚੂਸ ਰਹੀ ਸੀ", "m-pl": "ਚੂਸ ਰਹੇ ਸਨ", "f-pl": "ਚੂਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cūs rihā sī", "f-sg": "cūs rahī sī", "m-pl": "cūs rahe san", "f-pl": "cūs rahīāṁ san" }
+    - word: "pa-10468"
+      forms: { "m-sg": "ਥੁੱਕ ਰਿਹਾ ਸੀ", "f-sg": "ਥੁੱਕ ਰਹੀ ਸੀ", "m-pl": "ਥੁੱਕ ਰਹੇ ਸਨ", "f-pl": "ਥੁੱਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "thukk rihā sī", "f-sg": "thukk rahī sī", "m-pl": "thukk rahe san", "f-pl": "thukk rahīāṁ san" }
+    - word: "pa-10469"
+      forms: { "m-sg": "ਮਰ ਰਿਹਾ ਸੀ", "f-sg": "ਮਰ ਰਹੀ ਸੀ", "m-pl": "ਮਰ ਰਹੇ ਸਨ", "f-pl": "ਮਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "mar rihā sī", "f-sg": "mar rahī sī", "m-pl": "mar rahe san", "f-pl": "mar rahīāṁ san" }
+    - word: "pa-10470"
+      forms: { "m-sg": "ਮਾਰ ਰਿਹਾ ਸੀ", "f-sg": "ਮਾਰ ਰਹੀ ਸੀ", "m-pl": "ਮਾਰ ਰਹੇ ਸਨ", "f-pl": "ਮਾਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "mār rihā sī", "f-sg": "mār rahī sī", "m-pl": "mār rahe san", "f-pl": "mār rahīāṁ san" }
+    - word: "pa-10471"
+      forms: { "m-sg": "ਲੜ ਰਿਹਾ ਸੀ", "f-sg": "ਲੜ ਰਹੀ ਸੀ", "m-pl": "ਲੜ ਰਹੇ ਸਨ", "f-pl": "ਲੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "laṛ rihā sī", "f-sg": "laṛ rahī sī", "m-pl": "laṛ rahe san", "f-pl": "laṛ rahīāṁ san" }
+    - word: "pa-10472"
+      forms: { "m-sg": "ਸੁੰਘ ਰਿਹਾ ਸੀ", "f-sg": "ਸੁੰਘ ਰਹੀ ਸੀ", "m-pl": "ਸੁੰਘ ਰਹੇ ਸਨ", "f-pl": "ਸੁੰਘ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suṅgh rihā sī", "f-sg": "suṅgh rahī sī", "m-pl": "suṅgh rahe san", "f-pl": "suṅgh rahīāṁ san" }
+    - word: "pa-10473"
+      forms: { "m-sg": "ਡਰ ਰਿਹਾ ਸੀ", "f-sg": "ਡਰ ਰਹੀ ਸੀ", "m-pl": "ਡਰ ਰਹੇ ਸਨ", "f-pl": "ਡਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍar rihā sī", "f-sg": "ḍar rahī sī", "m-pl": "ḍar rahe san", "f-pl": "ḍar rahīāṁ san" }
+    - word: "pa-10474"
+      forms: { "m-sg": "ਫੂਕ ਰਿਹਾ ਸੀ", "f-sg": "ਫੂਕ ਰਹੀ ਸੀ", "m-pl": "ਫੂਕ ਰਹੇ ਸਨ", "f-pl": "ਫੂਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "phūk rihā sī", "f-sg": "phūk rahī sī", "m-pl": "phūk rahe san", "f-pl": "phūk rahīāṁ san" }
+    - word: "pa-10475"
+      forms: { "m-sg": "ਗਿਣ ਰਿਹਾ ਸੀ", "f-sg": "ਗਿਣ ਰਹੀ ਸੀ", "m-pl": "ਗਿਣ ਰਹੇ ਸਨ", "f-pl": "ਗਿਣ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "giṇ rihā sī", "f-sg": "giṇ rahī sī", "m-pl": "giṇ rahe san", "f-pl": "giṇ rahīāṁ san" }
+    - word: "pa-10476"
+      forms: { "m-sg": "ਤਾਰ ਰਿਹਾ ਸੀ", "f-sg": "ਤਾਰ ਰਹੀ ਸੀ", "m-pl": "ਤਾਰ ਰਹੇ ਸਨ", "f-pl": "ਤਾਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tār rihā sī", "f-sg": "tār rahī sī", "m-pl": "tār rahe san", "f-pl": "tār rahīāṁ san" }
+    - word: "pa-10477"
+      forms: { "m-sg": "ਵਗ ਰਿਹਾ ਸੀ", "f-sg": "ਵਗ ਰਹੀ ਸੀ", "m-pl": "ਵਗ ਰਹੇ ਸਨ", "f-pl": "ਵਗ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vag rihā sī", "f-sg": "vag rahī sī", "m-pl": "vag rahe san", "f-pl": "vag rahīāṁ san" }
+    - word: "pa-10485"
+      forms: { "m-sg": "ਸਾੜ ਰਿਹਾ ਸੀ", "f-sg": "ਸਾੜ ਰਹੀ ਸੀ", "m-pl": "ਸਾੜ ਰਹੇ ਸਨ", "f-pl": "ਸਾੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sāṛ rihā sī", "f-sg": "sāṛ rahī sī", "m-pl": "sāṛ rahe san", "f-pl": "sāṛ rahīāṁ san" }
+    - word: "pa-10486"
+      forms: { "m-sg": "ਮਲ਼ ਰਿਹਾ ਸੀ", "f-sg": "ਮਲ਼ ਰਹੀ ਸੀ", "m-pl": "ਮਲ਼ ਰਹੇ ਸਨ", "f-pl": "ਮਲ਼ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "maḷ rihā sī", "f-sg": "maḷ rahī sī", "m-pl": "maḷ rahe san", "f-pl": "maḷ rahīāṁ san" }
+    - word: "pa-10489"
+      forms: { "m-sg": "ਕੁੱਟ ਰਿਹਾ ਸੀ", "f-sg": "ਕੁੱਟ ਰਹੀ ਸੀ", "m-pl": "ਕੁੱਟ ਰਹੇ ਸਨ", "f-pl": "ਕੁੱਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kuṭṭ rihā sī", "f-sg": "kuṭṭ rahī sī", "m-pl": "kuṭṭ rahe san", "f-pl": "kuṭṭ rahīāṁ san" }
+    - word: "pa-10490"
+      forms: { "m-sg": "ਚੱਟ ਰਿਹਾ ਸੀ", "f-sg": "ਚੱਟ ਰਹੀ ਸੀ", "m-pl": "ਚੱਟ ਰਹੇ ਸਨ", "f-pl": "ਚੱਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "caṭṭ rihā sī", "f-sg": "caṭṭ rahī sī", "m-pl": "caṭṭ rahe san", "f-pl": "caṭṭ rahīāṁ san" }
+    - word: "pa-10491"
+      forms: { "m-sg": "ਖੱਸ ਰਿਹਾ ਸੀ", "f-sg": "ਖੱਸ ਰਹੀ ਸੀ", "m-pl": "ਖੱਸ ਰਹੇ ਸਨ", "f-pl": "ਖੱਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khass rihā sī", "f-sg": "khass rahī sī", "m-pl": "khass rahe san", "f-pl": "khass rahīāṁ san" }
+    - word: "pa-10492"
+      forms: { "m-sg": "ਵੜ ਰਿਹਾ ਸੀ", "f-sg": "ਵੜ ਰਹੀ ਸੀ", "m-pl": "ਵੜ ਰਹੇ ਸਨ", "f-pl": "ਵੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vaṛ rihā sī", "f-sg": "vaṛ rahī sī", "m-pl": "vaṛ rahe san", "f-pl": "vaṛ rahīāṁ san" }
+    - word: "pa-10493"
+      forms: { "m-sg": "ਦਿੱਸ ਰਿਹਾ ਸੀ", "f-sg": "ਦਿੱਸ ਰਹੀ ਸੀ", "m-pl": "ਦਿੱਸ ਰਹੇ ਸਨ", "f-pl": "ਦਿੱਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "diss rihā sī", "f-sg": "diss rahī sī", "m-pl": "diss rahe san", "f-pl": "diss rahīāṁ san" }
+    - word: "pa-10494"
+      forms: { "m-sg": "ਲੱਗ ਰਿਹਾ ਸੀ", "f-sg": "ਲੱਗ ਰਹੀ ਸੀ", "m-pl": "ਲੱਗ ਰਹੇ ਸਨ", "f-pl": "ਲੱਗ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "lagg rihā sī", "f-sg": "lagg rahī sī", "m-pl": "lagg rahe san", "f-pl": "lagg rahīāṁ san" }
+    - word: "pa-10495"
+      forms: { "m-sg": "ਖੁਲ੍ਹ ਰਿਹਾ ਸੀ", "f-sg": "ਖੁਲ੍ਹ ਰਹੀ ਸੀ", "m-pl": "ਖੁਲ੍ਹ ਰਹੇ ਸਨ", "f-pl": "ਖੁਲ੍ਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khulh rihā sī", "f-sg": "khulh rahī sī", "m-pl": "khulh rahe san", "f-pl": "khulh rahīāṁ san" }
+    - word: "pa-10496"
+      forms: { "m-sg": "ਪੱਕ ਰਿਹਾ ਸੀ", "f-sg": "ਪੱਕ ਰਹੀ ਸੀ", "m-pl": "ਪੱਕ ਰਹੇ ਸਨ", "f-pl": "ਪੱਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pakk rihā sī", "f-sg": "pakk rahī sī", "m-pl": "pakk rahe san", "f-pl": "pakk rahīāṁ san" }
+    - word: "pa-10497"
+      forms: { "m-sg": "ਬਣ ਰਿਹਾ ਸੀ", "f-sg": "ਬਣ ਰਹੀ ਸੀ", "m-pl": "ਬਣ ਰਹੇ ਸਨ", "f-pl": "ਬਣ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "baṇ rihā sī", "f-sg": "baṇ rahī sī", "m-pl": "baṇ rahe san", "f-pl": "baṇ rahīāṁ san" }
+    - word: "pa-10498"
+      forms: { "m-sg": "ਲੋੜ ਰਿਹਾ ਸੀ", "f-sg": "ਲੋੜ ਰਹੀ ਸੀ", "m-pl": "ਲੋੜ ਰਹੇ ਸਨ", "f-pl": "ਲੋੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "loṛ rihā sī", "f-sg": "loṛ rahī sī", "m-pl": "loṛ rahe san", "f-pl": "loṛ rahīāṁ san" }
+    - word: "pa-10499"
+      forms: { "m-sg": "ਦਿੱਸ ਰਿਹਾ ਸੀ", "f-sg": "ਦਿੱਸ ਰਹੀ ਸੀ", "m-pl": "ਦਿੱਸ ਰਹੇ ਸਨ", "f-pl": "ਦਿੱਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "diss rihā sī", "f-sg": "diss rahī sī", "m-pl": "diss rahe san", "f-pl": "diss rahīāṁ san" }
+    - word: "pa-11339"
+      forms: { "m-sg": "ਸੁਧਾਰ ਰਿਹਾ ਸੀ", "f-sg": "ਸੁਧਾਰ ਰਹੀ ਸੀ", "m-pl": "ਸੁਧਾਰ ਰਹੇ ਸਨ", "f-pl": "ਸੁਧਾਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sudhār rihā sī", "f-sg": "sudhār rahī sī", "m-pl": "sudhār rahe san", "f-pl": "sudhār rahīāṁ san" }
+    - word: "pa-11340"
+      forms: { "m-sg": "ਸੁਧਰ ਰਿਹਾ ਸੀ", "f-sg": "ਸੁਧਰ ਰਹੀ ਸੀ", "m-pl": "ਸੁਧਰ ਰਹੇ ਸਨ", "f-pl": "ਸੁਧਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sudhar rihā sī", "f-sg": "sudhar rahī sī", "m-pl": "sudhar rahe san", "f-pl": "sudhar rahīāṁ san" }
+    - word: "pa-11341"
+      forms: { "m-sg": "ਵੱਜ ਰਿਹਾ ਸੀ", "f-sg": "ਵੱਜ ਰਹੀ ਸੀ", "m-pl": "ਵੱਜ ਰਹੇ ਸਨ", "f-pl": "ਵੱਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vajj rihā sī", "f-sg": "vajj rahī sī", "m-pl": "vajj rahe san", "f-pl": "vajj rahīāṁ san" }
+    - word: "pa-11342"
+      forms: { "m-sg": "ਵਜਾ ਰਿਹਾ ਸੀ", "f-sg": "ਵਜਾ ਰਹੀ ਸੀ", "m-pl": "ਵਜਾ ਰਹੇ ਸਨ", "f-pl": "ਵਜਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vajā rihā sī", "f-sg": "vajā rahī sī", "m-pl": "vajā rahe san", "f-pl": "vajā rahīāṁ san" }
+    - word: "pa-11343"
+      forms: { "m-sg": "ਵਢਾ ਰਿਹਾ ਸੀ", "f-sg": "ਵਢਾ ਰਹੀ ਸੀ", "m-pl": "ਵਢਾ ਰਹੇ ਸਨ", "f-pl": "ਵਢਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vaḍhā rihā sī", "f-sg": "vaḍhā rahī sī", "m-pl": "vaḍhā rahe san", "f-pl": "vaḍhā rahīāṁ san" }
+    - word: "pa-11344"
+      forms: { "m-sg": "ਵਾੜ ਰਿਹਾ ਸੀ", "f-sg": "ਵਾੜ ਰਹੀ ਸੀ", "m-pl": "ਵਾੜ ਰਹੇ ਸਨ", "f-pl": "ਵਾੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vāṛ rihā sī", "f-sg": "vāṛ rahī sī", "m-pl": "vāṛ rahe san", "f-pl": "vāṛ rahīāṁ san" }
+    - word: "pa-11346"
+      forms: { "m-sg": "ਛਕਾ ਰਿਹਾ ਸੀ", "f-sg": "ਛਕਾ ਰਹੀ ਸੀ", "m-pl": "ਛਕਾ ਰਹੇ ਸਨ", "f-pl": "ਛਕਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chakā rihā sī", "f-sg": "chakā rahī sī", "m-pl": "chakā rahe san", "f-pl": "chakā rahīāṁ san" }
+    - word: "pa-11347"
+      forms: { "m-sg": "ਛਕ ਰਿਹਾ ਸੀ", "f-sg": "ਛਕ ਰਹੀ ਸੀ", "m-pl": "ਛਕ ਰਹੇ ਸਨ", "f-pl": "ਛਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chak rihā sī", "f-sg": "chak rahī sī", "m-pl": "chak rahe san", "f-pl": "chak rahīāṁ san" }
+    - word: "pa-11348"
+      forms: { "m-sg": "ਪੱਛ ਰਿਹਾ ਸੀ", "f-sg": "ਪੱਛ ਰਹੀ ਸੀ", "m-pl": "ਪੱਛ ਰਹੇ ਸਨ", "f-pl": "ਪੱਛ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pacch rihā sī", "f-sg": "pacch rahī sī", "m-pl": "pacch rahe san", "f-pl": "pacch rahīāṁ san" }
+    - word: "pa-11349"
+      forms: { "m-sg": "ਝਾੜ ਰਿਹਾ ਸੀ", "f-sg": "ਝਾੜ ਰਹੀ ਸੀ", "m-pl": "ਝਾੜ ਰਹੇ ਸਨ", "f-pl": "ਝਾੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jhāṛ rihā sī", "f-sg": "jhāṛ rahī sī", "m-pl": "jhāṛ rahe san", "f-pl": "jhāṛ rahīāṁ san" }
+    - word: "pa-11350"
+      forms: { "m-sg": "ਸੁਆਰ ਰਿਹਾ ਸੀ", "f-sg": "ਸੁਆਰ ਰਹੀ ਸੀ", "m-pl": "ਸੁਆਰ ਰਹੇ ਸਨ", "f-pl": "ਸੁਆਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suār rihā sī", "f-sg": "suār rahī sī", "m-pl": "suār rahe san", "f-pl": "suār rahīāṁ san" }
+    - word: "pa-11351"
+      forms: { "m-sg": "ਸਿਕ ਰਿਹਾ ਸੀ", "f-sg": "ਸਿਕ ਰਹੀ ਸੀ", "m-pl": "ਸਿਕ ਰਹੇ ਸਨ", "f-pl": "ਸਿਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sik rihā sī", "f-sg": "sik rahī sī", "m-pl": "sik rahe san", "f-pl": "sik rahīāṁ san" }
+    - word: "pa-11352"
+      forms: { "m-sg": "ਮਾਂਜ ਰਿਹਾ ਸੀ", "f-sg": "ਮਾਂਜ ਰਹੀ ਸੀ", "m-pl": "ਮਾਂਜ ਰਹੇ ਸਨ", "f-pl": "ਮਾਂਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "māṁj rihā sī", "f-sg": "māṁj rahī sī", "m-pl": "māṁj rahe san", "f-pl": "māṁj rahīāṁ san" }
+    - word: "pa-11353"
+      forms: { "m-sg": "ਮਰਵਾ ਰਿਹਾ ਸੀ", "f-sg": "ਮਰਵਾ ਰਹੀ ਸੀ", "m-pl": "ਮਰਵਾ ਰਹੇ ਸਨ", "f-pl": "ਮਰਵਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "marvā rihā sī", "f-sg": "marvā rahī sī", "m-pl": "marvā rahe san", "f-pl": "marvā rahīāṁ san" }
+    - word: "pa-11354"
+      forms: { "m-sg": "ਅੱਡ ਰਿਹਾ ਸੀ", "f-sg": "ਅੱਡ ਰਹੀ ਸੀ", "m-pl": "ਅੱਡ ਰਹੇ ਸਨ", "f-pl": "ਅੱਡ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "aḍḍ rihā sī", "f-sg": "aḍḍ rahī sī", "m-pl": "aḍḍ rahe san", "f-pl": "aḍḍ rahīāṁ san" }
+    - word: "pa-11355"
+      forms: { "m-sg": "ਚਗਲ਼ ਰਿਹਾ ਸੀ", "f-sg": "ਚਗਲ਼ ਰਹੀ ਸੀ", "m-pl": "ਚਗਲ਼ ਰਹੇ ਸਨ", "f-pl": "ਚਗਲ਼ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cagaḷ rihā sī", "f-sg": "cagaḷ rahī sī", "m-pl": "cagaḷ rahe san", "f-pl": "cagaḷ rahīāṁ san" }
+    - word: "pa-11356"
+      forms: { "m-sg": "ਮੰਡ ਰਿਹਾ ਸੀ", "f-sg": "ਮੰਡ ਰਹੀ ਸੀ", "m-pl": "ਮੰਡ ਰਹੇ ਸਨ", "f-pl": "ਮੰਡ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "maṇḍ rihā sī", "f-sg": "maṇḍ rahī sī", "m-pl": "maṇḍ rahe san", "f-pl": "maṇḍ rahīāṁ san" }
+    - word: "pa-11357"
+      forms: { "m-sg": "ਖਿਡਾ ਰਿਹਾ ਸੀ", "f-sg": "ਖਿਡਾ ਰਹੀ ਸੀ", "m-pl": "ਖਿਡਾ ਰਹੇ ਸਨ", "f-pl": "ਖਿਡਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khiḍā rihā sī", "f-sg": "khiḍā rahī sī", "m-pl": "khiḍā rahe san", "f-pl": "khiḍā rahīāṁ san" }
+    - word: "pa-11358"
+      forms: { "m-sg": "ਘਲਵਾ ਰਿਹਾ ਸੀ", "f-sg": "ਘਲਵਾ ਰਹੀ ਸੀ", "m-pl": "ਘਲਵਾ ਰਹੇ ਸਨ", "f-pl": "ਘਲਵਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghalvā rihā sī", "f-sg": "ghalvā rahī sī", "m-pl": "ghalvā rahe san", "f-pl": "ghalvā rahīāṁ san" }
+    - word: "pa-11359"
+      forms: { "m-sg": "ਖੋਤ ਰਿਹਾ ਸੀ", "f-sg": "ਖੋਤ ਰਹੀ ਸੀ", "m-pl": "ਖੋਤ ਰਹੇ ਸਨ", "f-pl": "ਖੋਤ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khot rihā sī", "f-sg": "khot rahī sī", "m-pl": "khot rahe san", "f-pl": "khot rahīāṁ san" }
+    - word: "pa-11360"
+      forms: { "m-sg": "ਢੋ ਰਿਹਾ ਸੀ", "f-sg": "ਢੋ ਰਹੀ ਸੀ", "m-pl": "ਢੋ ਰਹੇ ਸਨ", "f-pl": "ਢੋ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍho rihā sī", "f-sg": "ḍho rahī sī", "m-pl": "ḍho rahe san", "f-pl": "ḍho rahīāṁ san" }
+    - word: "pa-11361"
+      forms: { "m-sg": "ਹਿਲਾ ਰਿਹਾ ਸੀ", "f-sg": "ਹਿਲਾ ਰਹੀ ਸੀ", "m-pl": "ਹਿਲਾ ਰਹੇ ਸਨ", "f-pl": "ਹਿਲਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hilā rihā sī", "f-sg": "hilā rahī sī", "m-pl": "hilā rahe san", "f-pl": "hilā rahīāṁ san" }
+    - word: "pa-11362"
+      forms: { "m-sg": "ਹਿੱਲ ਰਿਹਾ ਸੀ", "f-sg": "ਹਿੱਲ ਰਹੀ ਸੀ", "m-pl": "ਹਿੱਲ ਰਹੇ ਸਨ", "f-pl": "ਹਿੱਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hill rihā sī", "f-sg": "hill rahī sī", "m-pl": "hill rahe san", "f-pl": "hill rahīāṁ san" }
+    - word: "pa-11363"
+      forms: { "m-sg": "ਹਿਲ਼ ਰਿਹਾ ਸੀ", "f-sg": "ਹਿਲ਼ ਰਹੀ ਸੀ", "m-pl": "ਹਿਲ਼ ਰਹੇ ਸਨ", "f-pl": "ਹਿਲ਼ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hiḷ rihā sī", "f-sg": "hiḷ rahī sī", "m-pl": "hiḷ rahe san", "f-pl": "hiḷ rahīāṁ san" }
+    - word: "pa-11364"
+      forms: { "m-sg": "ਕੁੱਦ ਰਿਹਾ ਸੀ", "f-sg": "ਕੁੱਦ ਰਹੀ ਸੀ", "m-pl": "ਕੁੱਦ ਰਹੇ ਸਨ", "f-pl": "ਕੁੱਦ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kudd rihā sī", "f-sg": "kudd rahī sī", "m-pl": "kudd rahe san", "f-pl": "kudd rahīāṁ san" }
+    - word: "pa-11365"
+      forms: { "m-sg": "ਨਿਭਾ ਰਿਹਾ ਸੀ", "f-sg": "ਨਿਭਾ ਰਹੀ ਸੀ", "m-pl": "ਨਿਭਾ ਰਹੇ ਸਨ", "f-pl": "ਨਿਭਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nibhā rihā sī", "f-sg": "nibhā rahī sī", "m-pl": "nibhā rahe san", "f-pl": "nibhā rahīāṁ san" }
+    - word: "pa-11366"
+      forms: { "m-sg": "ਡੁੱਬ ਰਿਹਾ ਸੀ", "f-sg": "ਡੁੱਬ ਰਹੀ ਸੀ", "m-pl": "ਡੁੱਬ ਰਹੇ ਸਨ", "f-pl": "ਡੁੱਬ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍubb rihā sī", "f-sg": "ḍubb rahī sī", "m-pl": "ḍubb rahe san", "f-pl": "ḍubb rahīāṁ san" }
+    - word: "pa-11367"
+      forms: { "m-sg": "ਸਹਾਰ ਰਿਹਾ ਸੀ", "f-sg": "ਸਹਾਰ ਰਹੀ ਸੀ", "m-pl": "ਸਹਾਰ ਰਹੇ ਸਨ", "f-pl": "ਸਹਾਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sahār rihā sī", "f-sg": "sahār rahī sī", "m-pl": "sahār rahe san", "f-pl": "sahār rahīāṁ san" }
+    - word: "pa-11368"
+      forms: { "m-sg": "ਬੁਲਵਾ ਰਿਹਾ ਸੀ", "f-sg": "ਬੁਲਵਾ ਰਹੀ ਸੀ", "m-pl": "ਬੁਲਵਾ ਰਹੇ ਸਨ", "f-pl": "ਬੁਲਵਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bulvā rihā sī", "f-sg": "bulvā rahī sī", "m-pl": "bulvā rahe san", "f-pl": "bulvā rahīāṁ san" }
+    - word: "pa-11369"
+      forms: { "m-sg": "ਤਰ ਰਿਹਾ ਸੀ", "f-sg": "ਤਰ ਰਹੀ ਸੀ", "m-pl": "ਤਰ ਰਹੇ ਸਨ", "f-pl": "ਤਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tar rihā sī", "f-sg": "tar rahī sī", "m-pl": "tar rahe san", "f-pl": "tar rahīāṁ san" }
+    - word: "pa-11370"
+      forms: { "m-sg": "ਵੱਸ ਰਿਹਾ ਸੀ", "f-sg": "ਵੱਸ ਰਹੀ ਸੀ", "m-pl": "ਵੱਸ ਰਹੇ ਸਨ", "f-pl": "ਵੱਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vass rihā sī", "f-sg": "vass rahī sī", "m-pl": "vass rahe san", "f-pl": "vass rahīāṁ san" }
+    - word: "pa-11371"
+      forms: { "m-sg": "ਭਰ ਰਿਹਾ ਸੀ", "f-sg": "ਭਰ ਰਹੀ ਸੀ", "m-pl": "ਭਰ ਰਹੇ ਸਨ", "f-pl": "ਭਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhar rihā sī", "f-sg": "bhar rahī sī", "m-pl": "bhar rahe san", "f-pl": "bhar rahīāṁ san" }
+    - word: "pa-11372"
+      forms: { "m-sg": "ਝੁੱਲ ਰਿਹਾ ਸੀ", "f-sg": "ਝੁੱਲ ਰਹੀ ਸੀ", "m-pl": "ਝੁੱਲ ਰਹੇ ਸਨ", "f-pl": "ਝੁੱਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jhull rihā sī", "f-sg": "jhull rahī sī", "m-pl": "jhull rahe san", "f-pl": "jhull rahīāṁ san" }
+    - word: "pa-11373"
+      forms: { "m-sg": "ਦੱਬ ਰਿਹਾ ਸੀ", "f-sg": "ਦੱਬ ਰਹੀ ਸੀ", "m-pl": "ਦੱਬ ਰਹੇ ਸਨ", "f-pl": "ਦੱਬ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dabb rihā sī", "f-sg": "dabb rahī sī", "m-pl": "dabb rahe san", "f-pl": "dabb rahīāṁ san" }
+    - word: "pa-11374"
+      forms: { "m-sg": "ਚੁੰਮ ਰਿਹਾ ਸੀ", "f-sg": "ਚੁੰਮ ਰਹੀ ਸੀ", "m-pl": "ਚੁੰਮ ਰਹੇ ਸਨ", "f-pl": "ਚੁੰਮ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cumm rihā sī", "f-sg": "cumm rahī sī", "m-pl": "cumm rahe san", "f-pl": "cumm rahīāṁ san" }
+    - word: "pa-11375"
+      forms: { "m-sg": "ਸੋਖ ਰਿਹਾ ਸੀ", "f-sg": "ਸੋਖ ਰਹੀ ਸੀ", "m-pl": "ਸੋਖ ਰਹੇ ਸਨ", "f-pl": "ਸੋਖ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sokh rihā sī", "f-sg": "sokh rahī sī", "m-pl": "sokh rahe san", "f-pl": "sokh rahīāṁ san" }
+    - word: "pa-11376"
+      forms: { "m-sg": "ਗੰਢ ਰਿਹਾ ਸੀ", "f-sg": "ਗੰਢ ਰਹੀ ਸੀ", "m-pl": "ਗੰਢ ਰਹੇ ਸਨ", "f-pl": "ਗੰਢ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "gaṇḍh rihā sī", "f-sg": "gaṇḍh rahī sī", "m-pl": "gaṇḍh rahe san", "f-pl": "gaṇḍh rahīāṁ san" }
+    - word: "pa-11377"
+      forms: { "m-sg": "ਫ਼ਰਮਾ ਰਿਹਾ ਸੀ", "f-sg": "ਫ਼ਰਮਾ ਰਹੀ ਸੀ", "m-pl": "ਫ਼ਰਮਾ ਰਹੇ ਸਨ", "f-pl": "ਫ਼ਰਮਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "farmā rihā sī", "f-sg": "farmā rahī sī", "m-pl": "farmā rahe san", "f-pl": "farmā rahīāṁ san" }
+    - word: "pa-11378"
+      forms: { "m-sg": "ਭਾਲ਼ ਰਿਹਾ ਸੀ", "f-sg": "ਭਾਲ਼ ਰਹੀ ਸੀ", "m-pl": "ਭਾਲ਼ ਰਹੇ ਸਨ", "f-pl": "ਭਾਲ਼ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhāḷ rihā sī", "f-sg": "bhāḷ rahī sī", "m-pl": "bhāḷ rahe san", "f-pl": "bhāḷ rahīāṁ san" }
+    - word: "pa-11379"
+      forms: { "m-sg": "ਬਲ਼ ਰਿਹਾ ਸੀ", "f-sg": "ਬਲ਼ ਰਹੀ ਸੀ", "m-pl": "ਬਲ਼ ਰਹੇ ਸਨ", "f-pl": "ਬਲ਼ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "baḷ rihā sī", "f-sg": "baḷ rahī sī", "m-pl": "baḷ rahe san", "f-pl": "baḷ rahīāṁ san" }
+    - word: "pa-11380"
+      forms: { "m-sg": "ਪੁਣ ਰਿਹਾ ਸੀ", "f-sg": "ਪੁਣ ਰਹੀ ਸੀ", "m-pl": "ਪੁਣ ਰਹੇ ਸਨ", "f-pl": "ਪੁਣ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "puṇ rihā sī", "f-sg": "puṇ rahī sī", "m-pl": "puṇ rahe san", "f-pl": "puṇ rahīāṁ san" }
+    - word: "pa-11381"
+      forms: { "m-sg": "ਖੱਟ ਰਿਹਾ ਸੀ", "f-sg": "ਖੱਟ ਰਹੀ ਸੀ", "m-pl": "ਖੱਟ ਰਹੇ ਸਨ", "f-pl": "ਖੱਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khaṭṭ rihā sī", "f-sg": "khaṭṭ rahī sī", "m-pl": "khaṭṭ rahe san", "f-pl": "khaṭṭ rahīāṁ san" }
+    - word: "pa-11382"
+      forms: { "m-sg": "ਪੱਘਰ ਰਿਹਾ ਸੀ", "f-sg": "ਪੱਘਰ ਰਹੀ ਸੀ", "m-pl": "ਪੱਘਰ ਰਹੇ ਸਨ", "f-pl": "ਪੱਘਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pagghar rihā sī", "f-sg": "pagghar rahī sī", "m-pl": "pagghar rahe san", "f-pl": "pagghar rahīāṁ san" }
+    - word: "pa-11383"
+      forms: { "m-sg": "ਤਪ ਰਿਹਾ ਸੀ", "f-sg": "ਤਪ ਰਹੀ ਸੀ", "m-pl": "ਤਪ ਰਹੇ ਸਨ", "f-pl": "ਤਪ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tap rihā sī", "f-sg": "tap rahī sī", "m-pl": "tap rahe san", "f-pl": "tap rahīāṁ san" }
+    - word: "pa-11384"
+      forms: { "m-sg": "ਝੂਟ ਰਿਹਾ ਸੀ", "f-sg": "ਝੂਟ ਰਹੀ ਸੀ", "m-pl": "ਝੂਟ ਰਹੇ ਸਨ", "f-pl": "ਝੂਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jhūṭ rihā sī", "f-sg": "jhūṭ rahī sī", "m-pl": "jhūṭ rahe san", "f-pl": "jhūṭ rahīāṁ san" }
+    - word: "pa-11385"
+      forms: { "m-sg": "ਸਿੱਕ ਰਿਹਾ ਸੀ", "f-sg": "ਸਿੱਕ ਰਹੀ ਸੀ", "m-pl": "ਸਿੱਕ ਰਹੇ ਸਨ", "f-pl": "ਸਿੱਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sikk rihā sī", "f-sg": "sikk rahī sī", "m-pl": "sikk rahe san", "f-pl": "sikk rahīāṁ san" }
+    - word: "pa-11386"
+      forms: { "m-sg": "ਉਬਾਕ ਰਿਹਾ ਸੀ", "f-sg": "ਉਬਾਕ ਰਹੀ ਸੀ", "m-pl": "ਉਬਾਕ ਰਹੇ ਸਨ", "f-pl": "ਉਬਾਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ubāk rihā sī", "f-sg": "ubāk rahī sī", "m-pl": "ubāk rahe san", "f-pl": "ubāk rahīāṁ san" }
+    - word: "pa-11387"
+      forms: { "m-sg": "ਪਰਖ ਰਿਹਾ ਸੀ", "f-sg": "ਪਰਖ ਰਹੀ ਸੀ", "m-pl": "ਪਰਖ ਰਹੇ ਸਨ", "f-pl": "ਪਰਖ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "parakh rihā sī", "f-sg": "parakh rahī sī", "m-pl": "parakh rahe san", "f-pl": "parakh rahīāṁ san" }
+    - word: "pa-11388"
+      forms: { "m-sg": "ਫੁਲਾ ਰਿਹਾ ਸੀ", "f-sg": "ਫੁਲਾ ਰਹੀ ਸੀ", "m-pl": "ਫੁਲਾ ਰਹੇ ਸਨ", "f-pl": "ਫੁਲਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "phulā rihā sī", "f-sg": "phulā rahī sī", "m-pl": "phulā rahe san", "f-pl": "phulā rahīāṁ san" }
+    - word: "pa-11389"
+      forms: { "m-sg": "ਤਭਕ ਰਿਹਾ ਸੀ", "f-sg": "ਤਭਕ ਰਹੀ ਸੀ", "m-pl": "ਤਭਕ ਰਹੇ ਸਨ", "f-pl": "ਤਭਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tabhak rihā sī", "f-sg": "tabhak rahī sī", "m-pl": "tabhak rahe san", "f-pl": "tabhak rahīāṁ san" }
+    - word: "pa-11390"
+      forms: { "m-sg": "ਚੌਂਕ ਰਿਹਾ ਸੀ", "f-sg": "ਚੌਂਕ ਰਹੀ ਸੀ", "m-pl": "ਚੌਂਕ ਰਹੇ ਸਨ", "f-pl": "ਚੌਂਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cauṁk rihā sī", "f-sg": "cauṁk rahī sī", "m-pl": "cauṁk rahe san", "f-pl": "cauṁk rahīāṁ san" }
+    - word: "pa-11391"
+      forms: { "m-sg": "ਚਮਕ ਰਿਹਾ ਸੀ", "f-sg": "ਚਮਕ ਰਹੀ ਸੀ", "m-pl": "ਚਮਕ ਰਹੇ ਸਨ", "f-pl": "ਚਮਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "camak rihā sī", "f-sg": "camak rahī sī", "m-pl": "camak rahe san", "f-pl": "camak rahīāṁ san" }
+    - word: "pa-11392"
+      forms: { "m-sg": "ਥਰਕ ਰਿਹਾ ਸੀ", "f-sg": "ਥਰਕ ਰਹੀ ਸੀ", "m-pl": "ਥਰਕ ਰਹੇ ਸਨ", "f-pl": "ਥਰਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tharak rihā sī", "f-sg": "tharak rahī sī", "m-pl": "tharak rahe san", "f-pl": "tharak rahīāṁ san" }
+    - word: "pa-11393"
+      forms: { "m-sg": "ਉੱਗਲ਼ ਰਿਹਾ ਸੀ", "f-sg": "ਉੱਗਲ਼ ਰਹੀ ਸੀ", "m-pl": "ਉੱਗਲ਼ ਰਹੇ ਸਨ", "f-pl": "ਉੱਗਲ਼ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uggaḷ rihā sī", "f-sg": "uggaḷ rahī sī", "m-pl": "uggaḷ rahe san", "f-pl": "uggaḷ rahīāṁ san" }
+    - word: "pa-11394"
+      forms: { "m-sg": "ਪਹਿਨਾ ਰਿਹਾ ਸੀ", "f-sg": "ਪਹਿਨਾ ਰਹੀ ਸੀ", "m-pl": "ਪਹਿਨਾ ਰਹੇ ਸਨ", "f-pl": "ਪਹਿਨਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pahinā rihā sī", "f-sg": "pahinā rahī sī", "m-pl": "pahinā rahe san", "f-pl": "pahinā rahīāṁ san" }
+    - word: "pa-11395"
+      forms: { "m-sg": "ਗੋਡ ਰਿਹਾ ਸੀ", "f-sg": "ਗੋਡ ਰਹੀ ਸੀ", "m-pl": "ਗੋਡ ਰਹੇ ਸਨ", "f-pl": "ਗੋਡ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "goḍ rihā sī", "f-sg": "goḍ rahī sī", "m-pl": "goḍ rahe san", "f-pl": "goḍ rahīāṁ san" }
+    - word: "pa-11396"
+      forms: { "m-sg": "ਰੱਜ ਰਿਹਾ ਸੀ", "f-sg": "ਰੱਜ ਰਹੀ ਸੀ", "m-pl": "ਰੱਜ ਰਹੇ ਸਨ", "f-pl": "ਰੱਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "rajj rihā sī", "f-sg": "rajj rahī sī", "m-pl": "rajj rahe san", "f-pl": "rajj rahīāṁ san" }
+    - word: "pa-11397"
+      forms: { "m-sg": "ਸੁੰਗੜ ਰਿਹਾ ਸੀ", "f-sg": "ਸੁੰਗੜ ਰਹੀ ਸੀ", "m-pl": "ਸੁੰਗੜ ਰਹੇ ਸਨ", "f-pl": "ਸੁੰਗੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suṅgaṛ rihā sī", "f-sg": "suṅgaṛ rahī sī", "m-pl": "suṅgaṛ rahe san", "f-pl": "suṅgaṛ rahīāṁ san" }
+    - word: "pa-11398"
+      forms: { "m-sg": "ਛੁਪ ਰਿਹਾ ਸੀ", "f-sg": "ਛੁਪ ਰਹੀ ਸੀ", "m-pl": "ਛੁਪ ਰਹੇ ਸਨ", "f-pl": "ਛੁਪ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chup rihā sī", "f-sg": "chup rahī sī", "m-pl": "chup rahe san", "f-pl": "chup rahīāṁ san" }
+    - word: "pa-11399"
+      forms: { "m-sg": "ਲੁੱਟ ਰਿਹਾ ਸੀ", "f-sg": "ਲੁੱਟ ਰਹੀ ਸੀ", "m-pl": "ਲੁੱਟ ਰਹੇ ਸਨ", "f-pl": "ਲੁੱਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "luṭṭ rihā sī", "f-sg": "luṭṭ rahī sī", "m-pl": "luṭṭ rahe san", "f-pl": "luṭṭ rahīāṁ san" }
+    - word: "pa-11400"
+      forms: { "m-sg": "ਲੁਟਾ ਰਿਹਾ ਸੀ", "f-sg": "ਲੁਟਾ ਰਹੀ ਸੀ", "m-pl": "ਲੁਟਾ ਰਹੇ ਸਨ", "f-pl": "ਲੁਟਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "luṭā rihā sī", "f-sg": "luṭā rahī sī", "m-pl": "luṭā rahe san", "f-pl": "luṭā rahīāṁ san" }
+    - word: "pa-11401"
+      forms: { "m-sg": "ਪਛਾਣ ਰਿਹਾ ਸੀ", "f-sg": "ਪਛਾਣ ਰਹੀ ਸੀ", "m-pl": "ਪਛਾਣ ਰਹੇ ਸਨ", "f-pl": "ਪਛਾਣ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pachāṇ rihā sī", "f-sg": "pachāṇ rahī sī", "m-pl": "pachāṇ rahe san", "f-pl": "pachāṇ rahīāṁ san" }
+    - word: "pa-11402"
+      forms: { "m-sg": "ਰਾਹ ਰਿਹਾ ਸੀ", "f-sg": "ਰਾਹ ਰਹੀ ਸੀ", "m-pl": "ਰਾਹ ਰਹੇ ਸਨ", "f-pl": "ਰਾਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "rāh rihā sī", "f-sg": "rāh rahī sī", "m-pl": "rāh rahe san", "f-pl": "rāh rahīāṁ san" }
+    - word: "pa-11403"
+      forms: { "m-sg": "ਜੂਝ ਰਿਹਾ ਸੀ", "f-sg": "ਜੂਝ ਰਹੀ ਸੀ", "m-pl": "ਜੂਝ ਰਹੇ ਸਨ", "f-pl": "ਜੂਝ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jūjh rihā sī", "f-sg": "jūjh rahī sī", "m-pl": "jūjh rahe san", "f-pl": "jūjh rahīāṁ san" }
+    - word: "pa-11404"
+      forms: { "m-sg": "ਨੱਥ ਰਿਹਾ ਸੀ", "f-sg": "ਨੱਥ ਰਹੀ ਸੀ", "m-pl": "ਨੱਥ ਰਹੇ ਸਨ", "f-pl": "ਨੱਥ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "natth rihā sī", "f-sg": "natth rahī sī", "m-pl": "natth rahe san", "f-pl": "natth rahīāṁ san" }
+    - word: "pa-11405"
+      forms: { "m-sg": "ਉਮਡ ਰਿਹਾ ਸੀ", "f-sg": "ਉਮਡ ਰਹੀ ਸੀ", "m-pl": "ਉਮਡ ਰਹੇ ਸਨ", "f-pl": "ਉਮਡ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "umaḍ rihā sī", "f-sg": "umaḍ rahī sī", "m-pl": "umaḍ rahe san", "f-pl": "umaḍ rahīāṁ san" }
+    - word: "pa-11406"
+      forms: { "m-sg": "ਛਾਪ ਰਿਹਾ ਸੀ", "f-sg": "ਛਾਪ ਰਹੀ ਸੀ", "m-pl": "ਛਾਪ ਰਹੇ ਸਨ", "f-pl": "ਛਾਪ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chāp rihā sī", "f-sg": "chāp rahī sī", "m-pl": "chāp rahe san", "f-pl": "chāp rahīāṁ san" }
+    - word: "pa-11407"
+      forms: { "m-sg": "ਛਿਪ ਰਿਹਾ ਸੀ", "f-sg": "ਛਿਪ ਰਹੀ ਸੀ", "m-pl": "ਛਿਪ ਰਹੇ ਸਨ", "f-pl": "ਛਿਪ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chip rihā sī", "f-sg": "chip rahī sī", "m-pl": "chip rahe san", "f-pl": "chip rahīāṁ san" }
+    - word: "pa-11408"
+      forms: { "m-sg": "ਠੱਗ ਰਿਹਾ ਸੀ", "f-sg": "ਠੱਗ ਰਹੀ ਸੀ", "m-pl": "ਠੱਗ ਰਹੇ ਸਨ", "f-pl": "ਠੱਗ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭhagg rihā sī", "f-sg": "ṭhagg rahī sī", "m-pl": "ṭhagg rahe san", "f-pl": "ṭhagg rahīāṁ san" }
+    - word: "pa-11496"
+      forms: { "m-sg": "ਛੁੱਟ ਰਿਹਾ ਸੀ", "f-sg": "ਛੁੱਟ ਰਹੀ ਸੀ", "m-pl": "ਛੁੱਟ ਰਹੇ ਸਨ", "f-pl": "ਛੁੱਟ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chuṭṭ rihā sī", "f-sg": "chuṭṭ rahī sī", "m-pl": "chuṭṭ rahe san", "f-pl": "chuṭṭ rahīāṁ san" }
+    - word: "pa-11497"
+      forms: { "m-sg": "ਗਹਿ ਰਿਹਾ ਸੀ", "f-sg": "ਗਹਿ ਰਹੀ ਸੀ", "m-pl": "ਗਹਿ ਰਹੇ ਸਨ", "f-pl": "ਗਹਿ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "gahi rihā sī", "f-sg": "gahi rahī sī", "m-pl": "gahi rahe san", "f-pl": "gahi rahīāṁ san" }
+    - word: "pa-11498"
+      forms: { "m-sg": "ਸਾਧ ਰਿਹਾ ਸੀ", "f-sg": "ਸਾਧ ਰਹੀ ਸੀ", "m-pl": "ਸਾਧ ਰਹੇ ਸਨ", "f-pl": "ਸਾਧ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sādh rihā sī", "f-sg": "sādh rahī sī", "m-pl": "sādh rahe san", "f-pl": "sādh rahīāṁ san" }
+    - word: "pa-11499"
+      forms: { "m-sg": "ਘਸ ਰਿਹਾ ਸੀ", "f-sg": "ਘਸ ਰਹੀ ਸੀ", "m-pl": "ਘਸ ਰਹੇ ਸਨ", "f-pl": "ਘਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghas rihā sī", "f-sg": "ghas rahī sī", "m-pl": "ghas rahe san", "f-pl": "ghas rahīāṁ san" }
+    - word: "pa-11500"
+      forms: { "m-sg": "ਕੱਪ ਰਿਹਾ ਸੀ", "f-sg": "ਕੱਪ ਰਹੀ ਸੀ", "m-pl": "ਕੱਪ ਰਹੇ ਸਨ", "f-pl": "ਕੱਪ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kapp rihā sī", "f-sg": "kapp rahī sī", "m-pl": "kapp rahe san", "f-pl": "kapp rahīāṁ san" }
+    - word: "pa-11501"
+      forms: { "m-sg": "ਕਿਰਾ ਰਿਹਾ ਸੀ", "f-sg": "ਕਿਰਾ ਰਹੀ ਸੀ", "m-pl": "ਕਿਰਾ ਰਹੇ ਸਨ", "f-pl": "ਕਿਰਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kirā rihā sī", "f-sg": "kirā rahī sī", "m-pl": "kirā rahe san", "f-pl": "kirā rahīāṁ san" }
+    - word: "pa-11502"
+      forms: { "m-sg": "ਕਿਰ ਰਿਹਾ ਸੀ", "f-sg": "ਕਿਰ ਰਹੀ ਸੀ", "m-pl": "ਕਿਰ ਰਹੇ ਸਨ", "f-pl": "ਕਿਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kir rihā sī", "f-sg": "kir rahī sī", "m-pl": "kir rahe san", "f-pl": "kir rahīāṁ san" }
+    - word: "pa-11503"
+      forms: { "m-sg": "ਛਡਾ ਰਿਹਾ ਸੀ", "f-sg": "ਛਡਾ ਰਹੀ ਸੀ", "m-pl": "ਛਡਾ ਰਹੇ ਸਨ", "f-pl": "ਛਡਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chaḍā rihā sī", "f-sg": "chaḍā rahī sī", "m-pl": "chaḍā rahe san", "f-pl": "chaḍā rahīāṁ san" }
+    - word: "pa-11504"
+      forms: { "m-sg": "ਕਤਰ ਰਿਹਾ ਸੀ", "f-sg": "ਕਤਰ ਰਹੀ ਸੀ", "m-pl": "ਕਤਰ ਰਹੇ ਸਨ", "f-pl": "ਕਤਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "katar rihā sī", "f-sg": "katar rahī sī", "m-pl": "katar rahe san", "f-pl": "katar rahīāṁ san" }
+    - word: "pa-11505"
+      forms: { "m-sg": "ਚੂਰ ਰਿਹਾ ਸੀ", "f-sg": "ਚੂਰ ਰਹੀ ਸੀ", "m-pl": "ਚੂਰ ਰਹੇ ਸਨ", "f-pl": "ਚੂਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cūr rihā sī", "f-sg": "cūr rahī sī", "m-pl": "cūr rahe san", "f-pl": "cūr rahīāṁ san" }
+    - word: "pa-11506"
+      forms: { "m-sg": "ਜਤਾ ਰਿਹਾ ਸੀ", "f-sg": "ਜਤਾ ਰਹੀ ਸੀ", "m-pl": "ਜਤਾ ਰਹੇ ਸਨ", "f-pl": "ਜਤਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jatā rihā sī", "f-sg": "jatā rahī sī", "m-pl": "jatā rahe san", "f-pl": "jatā rahīāṁ san" }
+    - word: "pa-11507"
+      forms: { "m-sg": "ਨੱਸ ਰਿਹਾ ਸੀ", "f-sg": "ਨੱਸ ਰਹੀ ਸੀ", "m-pl": "ਨੱਸ ਰਹੇ ਸਨ", "f-pl": "ਨੱਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nass rihā sī", "f-sg": "nass rahī sī", "m-pl": "nass rahe san", "f-pl": "nass rahīāṁ san" }
+    - word: "pa-11508"
+      forms: { "m-sg": "ਛਿੱਕ ਰਿਹਾ ਸੀ", "f-sg": "ਛਿੱਕ ਰਹੀ ਸੀ", "m-pl": "ਛਿੱਕ ਰਹੇ ਸਨ", "f-pl": "ਛਿੱਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "chikk rihā sī", "f-sg": "chikk rahī sī", "m-pl": "chikk rahe san", "f-pl": "chikk rahīāṁ san" }
+    - word: "pa-11509"
+      forms: { "m-sg": "ਵਖਾਣ ਰਿਹਾ ਸੀ", "f-sg": "ਵਖਾਣ ਰਹੀ ਸੀ", "m-pl": "ਵਖਾਣ ਰਹੇ ਸਨ", "f-pl": "ਵਖਾਣ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vakhāṇ rihā sī", "f-sg": "vakhāṇ rahī sī", "m-pl": "vakhāṇ rahe san", "f-pl": "vakhāṇ rahīāṁ san" }
+    - word: "pa-11511"
+      forms: { "m-sg": "ਜਮਾ ਰਿਹਾ ਸੀ", "f-sg": "ਜਮਾ ਰਹੀ ਸੀ", "m-pl": "ਜਮਾ ਰਹੇ ਸਨ", "f-pl": "ਜਮਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jamā rihā sī", "f-sg": "jamā rahī sī", "m-pl": "jamā rahe san", "f-pl": "jamā rahīāṁ san" }
+    - word: "pa-11512"
+      forms: { "m-sg": "ਸਿੱਜ ਰਿਹਾ ਸੀ", "f-sg": "ਸਿੱਜ ਰਹੀ ਸੀ", "m-pl": "ਸਿੱਜ ਰਹੇ ਸਨ", "f-pl": "ਸਿੱਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sijj rihā sī", "f-sg": "sijj rahī sī", "m-pl": "sijj rahe san", "f-pl": "sijj rahīāṁ san" }
+    - word: "pa-11513"
+      forms: { "m-sg": "ਧਾ ਰਿਹਾ ਸੀ", "f-sg": "ਧਾ ਰਹੀ ਸੀ", "m-pl": "ਧਾ ਰਹੇ ਸਨ", "f-pl": "ਧਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dhā rihā sī", "f-sg": "dhā rahī sī", "m-pl": "dhā rahe san", "f-pl": "dhā rahīāṁ san" }
+    - word: "pa-11514"
+      forms: { "m-sg": "ਪਾਲ ਰਿਹਾ ਸੀ", "f-sg": "ਪਾਲ ਰਹੀ ਸੀ", "m-pl": "ਪਾਲ ਰਹੇ ਸਨ", "f-pl": "ਪਾਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pāl rihā sī", "f-sg": "pāl rahī sī", "m-pl": "pāl rahe san", "f-pl": "pāl rahīāṁ san" }
+    - word: "pa-11515"
+      forms: { "m-sg": "ਗਿੱਝ ਰਿਹਾ ਸੀ", "f-sg": "ਗਿੱਝ ਰਹੀ ਸੀ", "m-pl": "ਗਿੱਝ ਰਹੇ ਸਨ", "f-pl": "ਗਿੱਝ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "gijjh rihā sī", "f-sg": "gijjh rahī sī", "m-pl": "gijjh rahe san", "f-pl": "gijjh rahīāṁ san" }
+    - word: "pa-11516"
+      forms: { "m-sg": "ਕਰਾਹ ਰਿਹਾ ਸੀ", "f-sg": "ਕਰਾਹ ਰਹੀ ਸੀ", "m-pl": "ਕਰਾਹ ਰਹੇ ਸਨ", "f-pl": "ਕਰਾਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "karāh rihā sī", "f-sg": "karāh rahī sī", "m-pl": "karāh rahe san", "f-pl": "karāh rahīāṁ san" }
+    - word: "pa-11517"
+      forms: { "m-sg": "ਗੱਜ ਰਿਹਾ ਸੀ", "f-sg": "ਗੱਜ ਰਹੀ ਸੀ", "m-pl": "ਗੱਜ ਰਹੇ ਸਨ", "f-pl": "ਗੱਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "gajj rihā sī", "f-sg": "gajj rahī sī", "m-pl": "gajj rahe san", "f-pl": "gajj rahīāṁ san" }
+    - word: "pa-11518"
+      forms: { "m-sg": "ਗਰਜ ਰਿਹਾ ਸੀ", "f-sg": "ਗਰਜ ਰਹੀ ਸੀ", "m-pl": "ਗਰਜ ਰਹੇ ਸਨ", "f-pl": "ਗਰਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "garaj rihā sī", "f-sg": "garaj rahī sī", "m-pl": "garaj rahe san", "f-pl": "garaj rahīāṁ san" }
+    - word: "pa-11519"
+      forms: { "m-sg": "ਕੰਬ ਰਿਹਾ ਸੀ", "f-sg": "ਕੰਬ ਰਹੀ ਸੀ", "m-pl": "ਕੰਬ ਰਹੇ ਸਨ", "f-pl": "ਕੰਬ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kamb rihā sī", "f-sg": "kamb rahī sī", "m-pl": "kamb rahe san", "f-pl": "kamb rahīāṁ san" }
+    - word: "pa-11520"
+      forms: { "m-sg": "ਤੱਛ ਰਿਹਾ ਸੀ", "f-sg": "ਤੱਛ ਰਹੀ ਸੀ", "m-pl": "ਤੱਛ ਰਹੇ ਸਨ", "f-pl": "ਤੱਛ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "tacch rihā sī", "f-sg": "tacch rahī sī", "m-pl": "tacch rahe san", "f-pl": "tacch rahīāṁ san" }
+    - word: "pa-11521"
+      forms: { "m-sg": "ਸੱਦ ਰਿਹਾ ਸੀ", "f-sg": "ਸੱਦ ਰਹੀ ਸੀ", "m-pl": "ਸੱਦ ਰਹੇ ਸਨ", "f-pl": "ਸੱਦ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sadd rihā sī", "f-sg": "sadd rahī sī", "m-pl": "sadd rahe san", "f-pl": "sadd rahīāṁ san" }
+    - word: "pa-11522"
+      forms: { "m-sg": "ਸਦਾ ਰਿਹਾ ਸੀ", "f-sg": "ਸਦਾ ਰਹੀ ਸੀ", "m-pl": "ਸਦਾ ਰਹੇ ਸਨ", "f-pl": "ਸਦਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sadā rihā sī", "f-sg": "sadā rahī sī", "m-pl": "sadā rahe san", "f-pl": "sadā rahīāṁ san" }
+    - word: "pa-11523"
+      forms: { "m-sg": "ਧਿੱਕਾਰ ਰਿਹਾ ਸੀ", "f-sg": "ਧਿੱਕਾਰ ਰਹੀ ਸੀ", "m-pl": "ਧਿੱਕਾਰ ਰਹੇ ਸਨ", "f-pl": "ਧਿੱਕਾਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dhikkār rihā sī", "f-sg": "dhikkār rahī sī", "m-pl": "dhikkār rahe san", "f-pl": "dhikkār rahīāṁ san" }
+    - word: "pa-11524"
+      forms: { "m-sg": "ਅਜ਼ਮਾ ਰਿਹਾ ਸੀ", "f-sg": "ਅਜ਼ਮਾ ਰਹੀ ਸੀ", "m-pl": "ਅਜ਼ਮਾ ਰਹੇ ਸਨ", "f-pl": "ਅਜ਼ਮਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "azamā rihā sī", "f-sg": "azamā rahī sī", "m-pl": "azamā rahe san", "f-pl": "azamā rahīāṁ san" }
+    - word: "pa-11525"
+      forms: { "m-sg": "ਜਲ ਰਿਹਾ ਸੀ", "f-sg": "ਜਲ ਰਹੀ ਸੀ", "m-pl": "ਜਲ ਰਹੇ ਸਨ", "f-pl": "ਜਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jal rihā sī", "f-sg": "jal rahī sī", "m-pl": "jal rahe san", "f-pl": "jal rahīāṁ san" }
+    - word: "pa-11526"
+      forms: { "m-sg": "ਲਖ ਰਿਹਾ ਸੀ", "f-sg": "ਲਖ ਰਹੀ ਸੀ", "m-pl": "ਲਖ ਰਹੇ ਸਨ", "f-pl": "ਲਖ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "lakh rihā sī", "f-sg": "lakh rahī sī", "m-pl": "lakh rahe san", "f-pl": "lakh rahīāṁ san" }
+    - word: "pa-11527"
+      forms: { "m-sg": "ਅੱਕ ਰਿਹਾ ਸੀ", "f-sg": "ਅੱਕ ਰਹੀ ਸੀ", "m-pl": "ਅੱਕ ਰਹੇ ਸਨ", "f-pl": "ਅੱਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "akk rihā sī", "f-sg": "akk rahī sī", "m-pl": "akk rahe san", "f-pl": "akk rahīāṁ san" }
+    - word: "pa-11528"
+      forms: { "m-sg": "ਨਿਭ ਰਿਹਾ ਸੀ", "f-sg": "ਨਿਭ ਰਹੀ ਸੀ", "m-pl": "ਨਿਭ ਰਹੇ ਸਨ", "f-pl": "ਨਿਭ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nibh rihā sī", "f-sg": "nibh rahī sī", "m-pl": "nibh rahe san", "f-pl": "nibh rahīāṁ san" }
+    - word: "pa-11529"
+      forms: { "m-sg": "ਡੰਗ ਰਿਹਾ ਸੀ", "f-sg": "ਡੰਗ ਰਹੀ ਸੀ", "m-pl": "ਡੰਗ ਰਹੇ ਸਨ", "f-pl": "ਡੰਗ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ḍaṅg rihā sī", "f-sg": "ḍaṅg rahī sī", "m-pl": "ḍaṅg rahe san", "f-pl": "ḍaṅg rahīāṁ san" }
+    - word: "pa-11530"
+      forms: { "m-sg": "ਵੰਡ ਰਿਹਾ ਸੀ", "f-sg": "ਵੰਡ ਰਹੀ ਸੀ", "m-pl": "ਵੰਡ ਰਹੇ ਸਨ", "f-pl": "ਵੰਡ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vaṇḍ rihā sī", "f-sg": "vaṇḍ rahī sī", "m-pl": "vaṇḍ rahe san", "f-pl": "vaṇḍ rahīāṁ san" }
+    - word: "pa-11531"
+      forms: { "m-sg": "ਵਿਹਾਜ ਰਿਹਾ ਸੀ", "f-sg": "ਵਿਹਾਜ ਰਹੀ ਸੀ", "m-pl": "ਵਿਹਾਜ ਰਹੇ ਸਨ", "f-pl": "ਵਿਹਾਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "vihāj rihā sī", "f-sg": "vihāj rahī sī", "m-pl": "vihāj rahe san", "f-pl": "vihāj rahīāṁ san" }
+    - word: "pa-11533"
+      forms: { "m-sg": "ਹਿਚਕ ਰਿਹਾ ਸੀ", "f-sg": "ਹਿਚਕ ਰਹੀ ਸੀ", "m-pl": "ਹਿਚਕ ਰਹੇ ਸਨ", "f-pl": "ਹਿਚਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hicak rihā sī", "f-sg": "hicak rahī sī", "m-pl": "hicak rahe san", "f-pl": "hicak rahīāṁ san" }
+    - word: "pa-11534"
+      forms: { "m-sg": "ਘੁਸ ਰਿਹਾ ਸੀ", "f-sg": "ਘੁਸ ਰਹੀ ਸੀ", "m-pl": "ਘੁਸ ਰਹੇ ਸਨ", "f-pl": "ਘੁਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ghus rihā sī", "f-sg": "ghus rahī sī", "m-pl": "ghus rahe san", "f-pl": "ghus rahīāṁ san" }
+    - word: "pa-11536"
+      forms: { "m-sg": "ਸੋਧ ਰਿਹਾ ਸੀ", "f-sg": "ਸੋਧ ਰਹੀ ਸੀ", "m-pl": "ਸੋਧ ਰਹੇ ਸਨ", "f-pl": "ਸੋਧ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sodh rihā sī", "f-sg": "sodh rahī sī", "m-pl": "sodh rahe san", "f-pl": "sodh rahīāṁ san" }
+    - word: "pa-11539"
+      forms: { "m-sg": "ਠਹਿਰ ਰਿਹਾ ਸੀ", "f-sg": "ਠਹਿਰ ਰਹੀ ਸੀ", "m-pl": "ਠਹਿਰ ਰਹੇ ਸਨ", "f-pl": "ਠਹਿਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ṭhahir rihā sī", "f-sg": "ṭhahir rahī sī", "m-pl": "ṭhahir rahe san", "f-pl": "ṭhahir rahīāṁ san" }
+    - word: "pa-11540"
+      forms: { "m-sg": "ਸਜ ਰਿਹਾ ਸੀ", "f-sg": "ਸਜ ਰਹੀ ਸੀ", "m-pl": "ਸਜ ਰਹੇ ਸਨ", "f-pl": "ਸਜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "saj rihā sī", "f-sg": "saj rahī sī", "m-pl": "saj rahe san", "f-pl": "saj rahīāṁ san" }
+    - word: "pa-11542"
+      forms: { "m-sg": "ਚੰਭਲ਼ ਰਿਹਾ ਸੀ", "f-sg": "ਚੰਭਲ਼ ਰਹੀ ਸੀ", "m-pl": "ਚੰਭਲ਼ ਰਹੇ ਸਨ", "f-pl": "ਚੰਭਲ਼ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cambhaḷ rihā sī", "f-sg": "cambhaḷ rahī sī", "m-pl": "cambhaḷ rahe san", "f-pl": "cambhaḷ rahīāṁ san" }
+    - word: "pa-11543"
+      forms: { "m-sg": "ਸਿਖਾ ਰਿਹਾ ਸੀ", "f-sg": "ਸਿਖਾ ਰਹੀ ਸੀ", "m-pl": "ਸਿਖਾ ਰਹੇ ਸਨ", "f-pl": "ਸਿਖਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sikhā rihā sī", "f-sg": "sikhā rahī sī", "m-pl": "sikhā rahe san", "f-pl": "sikhā rahīāṁ san" }
+    - word: "pa-11544"
+      forms: { "m-sg": "ਲੁੜ੍ਹਕ ਰਿਹਾ ਸੀ", "f-sg": "ਲੁੜ੍ਹਕ ਰਹੀ ਸੀ", "m-pl": "ਲੁੜ੍ਹਕ ਰਹੇ ਸਨ", "f-pl": "ਲੁੜ੍ਹਕ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "luṛhak rihā sī", "f-sg": "luṛhak rahī sī", "m-pl": "luṛhak rahe san", "f-pl": "luṛhak rahīāṁ san" }
+    - word: "pa-11545"
+      forms: { "m-sg": "ਪੁਕਾਰ ਰਿਹਾ ਸੀ", "f-sg": "ਪੁਕਾਰ ਰਹੀ ਸੀ", "m-pl": "ਪੁਕਾਰ ਰਹੇ ਸਨ", "f-pl": "ਪੁਕਾਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pukār rihā sī", "f-sg": "pukār rahī sī", "m-pl": "pukār rahe san", "f-pl": "pukār rahīāṁ san" }
+    - word: "pa-11546"
+      forms: { "m-sg": "ਨਿੱਕਲ ਰਿਹਾ ਸੀ", "f-sg": "ਨਿੱਕਲ ਰਹੀ ਸੀ", "m-pl": "ਨਿੱਕਲ ਰਹੇ ਸਨ", "f-pl": "ਨਿੱਕਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nikkal rihā sī", "f-sg": "nikkal rahī sī", "m-pl": "nikkal rahe san", "f-pl": "nikkal rahīāṁ san" }
+    - word: "pa-11547"
+      forms: { "m-sg": "ਉਗਰਾਹ ਰਿਹਾ ਸੀ", "f-sg": "ਉਗਰਾਹ ਰਹੀ ਸੀ", "m-pl": "ਉਗਰਾਹ ਰਹੇ ਸਨ", "f-pl": "ਉਗਰਾਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ugarāh rihā sī", "f-sg": "ugarāh rahī sī", "m-pl": "ugarāh rahe san", "f-pl": "ugarāh rahīāṁ san" }
+    - word: "pa-11548"
+      forms: { "m-sg": "ਉੱਗਰ ਰਿਹਾ ਸੀ", "f-sg": "ਉੱਗਰ ਰਹੀ ਸੀ", "m-pl": "ਉੱਗਰ ਰਹੇ ਸਨ", "f-pl": "ਉੱਗਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uggar rihā sī", "f-sg": "uggar rahī sī", "m-pl": "uggar rahe san", "f-pl": "uggar rahīāṁ san" }
+    - word: "pa-11549"
+      forms: { "m-sg": "ਉਗਮ ਰਿਹਾ ਸੀ", "f-sg": "ਉਗਮ ਰਹੀ ਸੀ", "m-pl": "ਉਗਮ ਰਹੇ ਸਨ", "f-pl": "ਉਗਮ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ugam rihā sī", "f-sg": "ugam rahī sī", "m-pl": "ugam rahe san", "f-pl": "ugam rahīāṁ san" }
+    - word: "pa-11550"
+      forms: { "m-sg": "ਉੱਗ ਰਿਹਾ ਸੀ", "f-sg": "ਉੱਗ ਰਹੀ ਸੀ", "m-pl": "ਉੱਗ ਰਹੇ ਸਨ", "f-pl": "ਉੱਗ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ugg rihā sī", "f-sg": "ugg rahī sī", "m-pl": "ugg rahe san", "f-pl": "ugg rahīāṁ san" }
+    - word: "pa-1015"
+      forms: { "m-sg": "ਕਰ ਰਿਹਾ ਸੀ", "f-sg": "ਕਰ ਰਹੀ ਸੀ", "m-pl": "ਕਰ ਰਹੇ ਸਨ", "f-pl": "ਕਰ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kar rihā sī", "f-sg": "kar rahī sī", "m-pl": "kar rahe san", "f-pl": "kar rahīāṁ san" }
+    - word: "pa-1016"
+      forms: { "m-sg": "ਹੋ ਰਿਹਾ ਸੀ", "f-sg": "ਹੋ ਰਹੀ ਸੀ", "m-pl": "ਹੋ ਰਹੇ ਸਨ", "f-pl": "ਹੋ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ho rihā sī", "f-sg": "ho rahī sī", "m-pl": "ho rahe san", "f-pl": "ho rahīāṁ san" }
+    - word: "pa-1017"
+      forms: { "m-sg": "ਜਾ ਰਿਹਾ ਸੀ", "f-sg": "ਜਾ ਰਹੀ ਸੀ", "m-pl": "ਜਾ ਰਹੇ ਸਨ", "f-pl": "ਜਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jā rihā sī", "f-sg": "jā rahī sī", "m-pl": "jā rahe san", "f-pl": "jā rahīāṁ san" }
+    - word: "pa-1018"
+      forms: { "m-sg": "ਆ ਰਿਹਾ ਸੀ", "f-sg": "ਆ ਰਹੀ ਸੀ", "m-pl": "ਆ ਰਹੇ ਸਨ", "f-pl": "ਆ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ā rihā sī", "f-sg": "ā rahī sī", "m-pl": "ā rahe san", "f-pl": "ā rahīāṁ san" }
+    - word: "pa-1019"
+      forms: { "m-sg": "ਖਾ ਰਿਹਾ ਸੀ", "f-sg": "ਖਾ ਰਹੀ ਸੀ", "m-pl": "ਖਾ ਰਹੇ ਸਨ", "f-pl": "ਖਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "khā rihā sī", "f-sg": "khā rahī sī", "m-pl": "khā rahe san", "f-pl": "khā rahīāṁ san" }
+    - word: "pa-1020"
+      forms: { "m-sg": "ਪੀ ਰਿਹਾ ਸੀ", "f-sg": "ਪੀ ਰਹੀ ਸੀ", "m-pl": "ਪੀ ਰਹੇ ਸਨ", "f-pl": "ਪੀ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pī rihā sī", "f-sg": "pī rahī sī", "m-pl": "pī rahe san", "f-pl": "pī rahīāṁ san" }
+    - word: "pa-1021"
+      forms: { "m-sg": "ਦੇ ਰਿਹਾ ਸੀ", "f-sg": "ਦੇ ਰਹੀ ਸੀ", "m-pl": "ਦੇ ਰਹੇ ਸਨ", "f-pl": "ਦੇ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "de rihā sī", "f-sg": "de rahī sī", "m-pl": "de rahe san", "f-pl": "de rahīāṁ san" }
+    - word: "pa-1022"
+      forms: { "m-sg": "ਲੈ ਰਿਹਾ ਸੀ", "f-sg": "ਲੈ ਰਹੀ ਸੀ", "m-pl": "ਲੈ ਰਹੇ ਸਨ", "f-pl": "ਲੈ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "lai rihā sī", "f-sg": "lai rahī sī", "m-pl": "lai rahe san", "f-pl": "lai rahīāṁ san" }
+    - word: "pa-1023"
+      forms: { "m-sg": "ਦੇਖ ਰਿਹਾ ਸੀ", "f-sg": "ਦੇਖ ਰਹੀ ਸੀ", "m-pl": "ਦੇਖ ਰਹੇ ਸਨ", "f-pl": "ਦੇਖ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dekh rihā sī", "f-sg": "dekh rahī sī", "m-pl": "dekh rahe san", "f-pl": "dekh rahīāṁ san" }
+    - word: "pa-1024"
+      forms: { "m-sg": "ਸੁਣ ਰਿਹਾ ਸੀ", "f-sg": "ਸੁਣ ਰਹੀ ਸੀ", "m-pl": "ਸੁਣ ਰਹੇ ਸਨ", "f-pl": "ਸੁਣ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "suṇ rihā sī", "f-sg": "suṇ rahī sī", "m-pl": "suṇ rahe san", "f-pl": "suṇ rahīāṁ san" }
+    - word: "pa-1025"
+      forms: { "m-sg": "ਬੋਲ ਰਿਹਾ ਸੀ", "f-sg": "ਬੋਲ ਰਹੀ ਸੀ", "m-pl": "ਬੋਲ ਰਹੇ ਸਨ", "f-pl": "ਬੋਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bol rihā sī", "f-sg": "bol rahī sī", "m-pl": "bol rahe san", "f-pl": "bol rahīāṁ san" }
+    - word: "pa-1026"
+      forms: { "m-sg": "ਕਹਿ ਰਿਹਾ ਸੀ", "f-sg": "ਕਹਿ ਰਹੀ ਸੀ", "m-pl": "ਕਹਿ ਰਹੇ ਸਨ", "f-pl": "ਕਹਿ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kahi rihā sī", "f-sg": "kahi rahī sī", "m-pl": "kahi rahe san", "f-pl": "kahi rahīāṁ san" }
+    - word: "pa-1027"
+      forms: { "m-sg": "ਪੁੱਛ ਰਿਹਾ ਸੀ", "f-sg": "ਪੁੱਛ ਰਹੀ ਸੀ", "m-pl": "ਪੁੱਛ ਰਹੇ ਸਨ", "f-pl": "ਪੁੱਛ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "pucch rihā sī", "f-sg": "pucch rahī sī", "m-pl": "pucch rahe san", "f-pl": "pucch rahīāṁ san" }
+    - word: "pa-1028"
+      forms: { "m-sg": "ਜਾਣ ਰਿਹਾ ਸੀ", "f-sg": "ਜਾਣ ਰਹੀ ਸੀ", "m-pl": "ਜਾਣ ਰਹੇ ਸਨ", "f-pl": "ਜਾਣ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "jāṇ rihā sī", "f-sg": "jāṇ rahī sī", "m-pl": "jāṇ rahe san", "f-pl": "jāṇ rahīāṁ san" }
+    - word: "pa-1029"
+      forms: { "m-sg": "ਸਮਝ ਰਿਹਾ ਸੀ", "f-sg": "ਸਮਝ ਰਹੀ ਸੀ", "m-pl": "ਸਮਝ ਰਹੇ ਸਨ", "f-pl": "ਸਮਝ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "samajh rihā sī", "f-sg": "samajh rahī sī", "m-pl": "samajh rahe san", "f-pl": "samajh rahīāṁ san" }
+    - word: "pa-1030"
+      forms: { "m-sg": "ਚਾਹ ਰਿਹਾ ਸੀ", "f-sg": "ਚਾਹ ਰਹੀ ਸੀ", "m-pl": "ਚਾਹ ਰਹੇ ਸਨ", "f-pl": "ਚਾਹ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "cāh rihā sī", "f-sg": "cāh rahī sī", "m-pl": "cāh rahe san", "f-pl": "cāh rahīāṁ san" }
+    - word: "pa-1031"
+      forms: { "m-sg": "ਰਹਿ ਰਿਹਾ ਸੀ", "f-sg": "ਰਹਿ ਰਹੀ ਸੀ", "m-pl": "ਰਹਿ ਰਹੇ ਸਨ", "f-pl": "ਰਹਿ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "rahi rihā sī", "f-sg": "rahi rahī sī", "m-pl": "rahi rahe san", "f-pl": "rahi rahīāṁ san" }
+    - word: "pa-1032"
+      forms: { "m-sg": "ਬੈਠ ਰਿਹਾ ਸੀ", "f-sg": "ਬੈਠ ਰਹੀ ਸੀ", "m-pl": "ਬੈਠ ਰਹੇ ਸਨ", "f-pl": "ਬੈਠ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "baiṭh rihā sī", "f-sg": "baiṭh rahī sī", "m-pl": "baiṭh rahe san", "f-pl": "baiṭh rahīāṁ san" }
+    - word: "pa-1033"
+      forms: { "m-sg": "ਉੱਠ ਰਿਹਾ ਸੀ", "f-sg": "ਉੱਠ ਰਹੀ ਸੀ", "m-pl": "ਉੱਠ ਰਹੇ ਸਨ", "f-pl": "ਉੱਠ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "uṭṭh rihā sī", "f-sg": "uṭṭh rahī sī", "m-pl": "uṭṭh rahe san", "f-pl": "uṭṭh rahīāṁ san" }
+    - word: "pa-1034"
+      forms: { "m-sg": "ਸੌ ਰਿਹਾ ਸੀ", "f-sg": "ਸੌ ਰਹੀ ਸੀ", "m-pl": "ਸੌ ਰਹੇ ਸਨ", "f-pl": "ਸੌ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sau rihā sī", "f-sg": "sau rahī sī", "m-pl": "sau rahe san", "f-pl": "sau rahīāṁ san" }
+    - word: "pa-1035"
+      forms: { "m-sg": "ਚੱਲ ਰਿਹਾ ਸੀ", "f-sg": "ਚੱਲ ਰਹੀ ਸੀ", "m-pl": "ਚੱਲ ਰਹੇ ਸਨ", "f-pl": "ਚੱਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "call rihā sī", "f-sg": "call rahī sī", "m-pl": "call rahe san", "f-pl": "call rahīāṁ san" }
+    - word: "pa-1036"
+      forms: { "m-sg": "ਲਿਖ ਰਿਹਾ ਸੀ", "f-sg": "ਲਿਖ ਰਹੀ ਸੀ", "m-pl": "ਲਿਖ ਰਹੇ ਸਨ", "f-pl": "ਲਿਖ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "likh rihā sī", "f-sg": "likh rahī sī", "m-pl": "likh rahe san", "f-pl": "likh rahīāṁ san" }
+    - word: "pa-1037"
+      forms: { "m-sg": "ਸਿੱਖ ਰਿਹਾ ਸੀ", "f-sg": "ਸਿੱਖ ਰਹੀ ਸੀ", "m-pl": "ਸਿੱਖ ਰਹੇ ਸਨ", "f-pl": "ਸਿੱਖ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "sikkh rihā sī", "f-sg": "sikkh rahī sī", "m-pl": "sikkh rahe san", "f-pl": "sikkh rahīāṁ san" }
+    - word: "pa-1038"
+      forms: { "m-sg": "ਮਿਲ ਰਿਹਾ ਸੀ", "f-sg": "ਮਿਲ ਰਹੀ ਸੀ", "m-pl": "ਮਿਲ ਰਹੇ ਸਨ", "f-pl": "ਮਿਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "mil rihā sī", "f-sg": "mil rahī sī", "m-pl": "mil rahe san", "f-pl": "mil rahīāṁ san" }
+    - word: "pa-1039"
+      forms: { "m-sg": "ਰੱਖ ਰਿਹਾ ਸੀ", "f-sg": "ਰੱਖ ਰਹੀ ਸੀ", "m-pl": "ਰੱਖ ਰਹੇ ਸਨ", "f-pl": "ਰੱਖ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "rakkh rihā sī", "f-sg": "rakkh rahī sī", "m-pl": "rakkh rahe san", "f-pl": "rakkh rahīāṁ san" }
+    - word: "pa-1040"
+      forms: { "m-sg": "ਹੱਸ ਰਿਹਾ ਸੀ", "f-sg": "ਹੱਸ ਰਹੀ ਸੀ", "m-pl": "ਹੱਸ ਰਹੇ ਸਨ", "f-pl": "ਹੱਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "hass rihā sī", "f-sg": "hass rahī sī", "m-pl": "hass rahe san", "f-pl": "hass rahīāṁ san" }
+    - word: "pa-1041"
+      forms: { "m-sg": "ਰੋ ਰਿਹਾ ਸੀ", "f-sg": "ਰੋ ਰਹੀ ਸੀ", "m-pl": "ਰੋ ਰਹੇ ਸਨ", "f-pl": "ਰੋ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "ro rihā sī", "f-sg": "ro rahī sī", "m-pl": "ro rahe san", "f-pl": "ro rahīāṁ san" }
+    - word: "pa-1042"
+      forms: { "m-sg": "ਗਾ ਰਿਹਾ ਸੀ", "f-sg": "ਗਾ ਰਹੀ ਸੀ", "m-pl": "ਗਾ ਰਹੇ ਸਨ", "f-pl": "ਗਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "gā rihā sī", "f-sg": "gā rahī sī", "m-pl": "gā rahe san", "f-pl": "gā rahīāṁ san" }
+    - word: "pa-1043"
+      forms: { "m-sg": "ਨੱਚ ਰਿਹਾ ਸੀ", "f-sg": "ਨੱਚ ਰਹੀ ਸੀ", "m-pl": "ਨੱਚ ਰਹੇ ਸਨ", "f-pl": "ਨੱਚ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "nacc rihā sī", "f-sg": "nacc rahī sī", "m-pl": "nacc rahe san", "f-pl": "nacc rahīāṁ san" }
+    - word: "pa-1044"
+      forms: { "m-sg": "ਸੋਚ ਰਿਹਾ ਸੀ", "f-sg": "ਸੋਚ ਰਹੀ ਸੀ", "m-pl": "ਸੋਚ ਰਹੇ ਸਨ", "f-pl": "ਸੋਚ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "soc rihā sī", "f-sg": "soc rahī sī", "m-pl": "soc rahe san", "f-pl": "soc rahīāṁ san" }
+    - word: "pa-1045"
+      forms: { "m-sg": "ਭੁੱਲ ਰਿਹਾ ਸੀ", "f-sg": "ਭੁੱਲ ਰਹੀ ਸੀ", "m-pl": "ਭੁੱਲ ਰਹੇ ਸਨ", "f-pl": "ਭੁੱਲ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "bhull rihā sī", "f-sg": "bhull rahī sī", "m-pl": "bhull rahe san", "f-pl": "bhull rahīāṁ san" }
+    - word: "pa-1046"
+      forms: { "m-sg": "ਦੱਸ ਰਿਹਾ ਸੀ", "f-sg": "ਦੱਸ ਰਹੀ ਸੀ", "m-pl": "ਦੱਸ ਰਹੇ ਸਨ", "f-pl": "ਦੱਸ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dass rihā sī", "f-sg": "dass rahī sī", "m-pl": "dass rahe san", "f-pl": "dass rahīāṁ san" }
+    - word: "pa-1047"
+      forms: { "m-sg": "ਦੌੜ ਰਿਹਾ ਸੀ", "f-sg": "ਦੌੜ ਰਹੀ ਸੀ", "m-pl": "ਦੌੜ ਰਹੇ ਸਨ", "f-pl": "ਦੌੜ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "dauṛ rihā sī", "f-sg": "dauṛ rahī sī", "m-pl": "dauṛ rahe san", "f-pl": "dauṛ rahīāṁ san" }
+    - word: "pa-9020"
+      forms: { "m-sg": "ਕਮਾ ਰਿਹਾ ਸੀ", "f-sg": "ਕਮਾ ਰਹੀ ਸੀ", "m-pl": "ਕਮਾ ਰਹੇ ਸਨ", "f-pl": "ਕਮਾ ਰਹੀਆਂ ਸਨ" }
+      readings: { "m-sg": "kamā rihā sī", "f-sg": "kamā rahī sī", "m-pl": "kamā rahe san", "f-pl": "kamā rahīāṁ san" }
+rules:
+  - id: "pa-rule-past-continuous"
+    slots: ["m-sg", "f-sg", "m-pl", "f-pl"]
+    words: [{ word: "ਰਿਹਾ", reading: "rihā" }, { word: "ਰਹੀ", reading: "rahī" }, { word: "ਰਹੇ", reading: "rahe" }, { word: "ਰਹੀਆਂ", reading: "rahīāṁ" }, { word: "ਸੀ", reading: "sī" }, { word: "ਸਨ", reading: "san" }]

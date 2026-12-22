@@ -1,0 +1,851 @@
+# Punjabi rules: conjunctive. Verb forms follow the en.wiktionary pa-conj tables of each verb; readings come from tools/transcribe.py, never by hand.
+schema: 1
+id: "pa-grammar-conjunctive"
+part: "core"
+kind: "rules"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["grammar", "unreviewed"]
+table:
+  applies_to:
+    pos: ["verb"]
+    except: ["pa-10331", "pa-10333", "pa-10336", "pa-0010", "pa-1181", "pa-10464", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10484", "pa-10487", "pa-10488", "pa-11345", "pa-11510", "pa-11532", "pa-11535", "pa-11537", "pa-11538", "pa-11541"]
+  slots: ["stem", "ke"]
+  rows:
+    - word: "pa-10332"
+      forms: { stem: "ਬੰਨ੍ਹ", ke: "ਬੰਨ੍ਹ ਕੇ" }
+      readings: { stem: "bannh", ke: "bannh ke" }
+    - word: "pa-10334"
+      forms: { stem: "ਪੁੱਟ", ke: "ਪੁੱਟ ਕੇ" }
+      readings: { stem: "puṭṭ", ke: "puṭṭ ke" }
+    - word: "pa-10335"
+      forms: { stem: "ਪਾੜ", ke: "ਪਾੜ ਕੇ" }
+      readings: { stem: "pāṛ", ke: "pāṛ ke" }
+    - word: "pa-10337"
+      forms: { stem: "ਘਟਾ", ke: "ਘਟਾ ਕੇ" }
+      readings: { stem: "ghaṭā", ke: "ghaṭā ke" }
+    - word: "pa-10338"
+      forms: { stem: "ਵਿਛੋੜ", ke: "ਵਿਛੋੜ ਕੇ" }
+      readings: { stem: "vichoṛ", ke: "vichoṛ ke" }
+    - word: "pa-10339"
+      forms: { stem: "ਤਾਣ", ke: "ਤਾਣ ਕੇ" }
+      readings: { stem: "tāṇ", ke: "tāṇ ke" }
+    - word: "pa-10340"
+      forms: { stem: "ਤਣ", ke: "ਤਣ ਕੇ" }
+      readings: { stem: "taṇ", ke: "taṇ ke" }
+    - word: "pa-10341"
+      forms: { stem: "ਸੜ", ke: "ਸੜ ਕੇ" }
+      readings: { stem: "saṛ", ke: "saṛ ke" }
+    - word: "pa-10342"
+      forms: { stem: "ਧੁਪ", ke: "ਧੁਪ ਕੇ" }
+      readings: { stem: "dhup", ke: "dhup ke" }
+    - word: "pa-10343"
+      forms: { stem: "ਪੂੰਝ", ke: "ਪੂੰਝ ਕੇ" }
+      readings: { stem: "pūñjh", ke: "pūñjh ke" }
+    - word: "pa-10344"
+      forms: { stem: "ਥੱਪ", ke: "ਥੱਪ ਕੇ" }
+      readings: { stem: "thapp", ke: "thapp ke" }
+    - word: "pa-10345"
+      forms: { stem: "ਚੂੰਡ", ke: "ਚੂੰਡ ਕੇ" }
+      readings: { stem: "cūṇḍ", ke: "cūṇḍ ke" }
+    - word: "pa-10346"
+      forms: { stem: "ਸਿਊ", ke: "ਸਿਊ ਕੇ" }
+      readings: { stem: "siū", ke: "siū ke" }
+    - word: "pa-10347"
+      forms: { stem: "ਤਲ਼", ke: "ਤਲ਼ ਕੇ" }
+      readings: { stem: "taḷ", ke: "taḷ ke" }
+    - word: "pa-10348"
+      forms: { stem: "ਨਿਤਾਰ", ke: "ਨਿਤਾਰ ਕੇ" }
+      readings: { stem: "nitār", ke: "nitār ke" }
+    - word: "pa-10349"
+      forms: { stem: "ਭਿੱਜ", ke: "ਭਿੱਜ ਕੇ" }
+      readings: { stem: "bhijj", ke: "bhijj ke" }
+    - word: "pa-10350"
+      forms: { stem: "ਡੁੱਲ੍ਹ", ke: "ਡੁੱਲ੍ਹ ਕੇ" }
+      readings: { stem: "ḍullh", ke: "ḍullh ke" }
+    - word: "pa-10351"
+      forms: { stem: "ਲਾ", ke: "ਲਾ ਕੇ" }
+      readings: { stem: "lā", ke: "lā ke" }
+    - word: "pa-10352"
+      forms: { stem: "ਭੁਕ", ke: "ਭੁਕ ਕੇ" }
+      readings: { stem: "bhuk", ke: "bhuk ke" }
+    - word: "pa-10353"
+      forms: { stem: "ਅਟਕ", ke: "ਅਟਕ ਕੇ" }
+      readings: { stem: "aṭak", ke: "aṭak ke" }
+    - word: "pa-10354"
+      forms: { stem: "ਪੁੱਜ", ke: "ਪੁੱਜ ਕੇ" }
+      readings: { stem: "pujj", ke: "pujj ke" }
+    - word: "pa-10355"
+      forms: { stem: "ਸੁੱਕ", ke: "ਸੁੱਕ ਕੇ" }
+      readings: { stem: "sukk", ke: "sukk ke" }
+    - word: "pa-10356"
+      forms: { stem: "ਜੋੜ", ke: "ਜੋੜ ਕੇ" }
+      readings: { stem: "joṛ", ke: "joṛ ke" }
+    - word: "pa-10357"
+      forms: { stem: "ਭੇੜ", ke: "ਭੇੜ ਕੇ" }
+      readings: { stem: "bheṛ", ke: "bheṛ ke" }
+    - word: "pa-10358"
+      forms: { stem: "ਠਰ", ke: "ਠਰ ਕੇ" }
+      readings: { stem: "ṭhar", ke: "ṭhar ke" }
+    - word: "pa-10359"
+      forms: { stem: "ਕੱਜ", ke: "ਕੱਜ ਕੇ" }
+      readings: { stem: "kajj", ke: "kajj ke" }
+    - word: "pa-10360"
+      forms: { stem: "ਵਹਿ", ke: "ਵਹਿ ਕੇ" }
+      readings: { stem: "vahi", ke: "vahi ke" }
+    - word: "pa-10361"
+      forms: { stem: "ਥੰਮ੍ਹ", ke: "ਥੰਮ੍ਹ ਕੇ" }
+      readings: { stem: "thammh", ke: "thammh ke" }
+    - word: "pa-10362"
+      forms: { stem: "ਉੱਤਰ", ke: "ਉੱਤਰ ਕੇ" }
+      readings: { stem: "uttar", ke: "uttar ke" }
+    - word: "pa-10363"
+      forms: { stem: "ਉਤਾਰ", ke: "ਉਤਾਰ ਕੇ" }
+      readings: { stem: "utār", ke: "utār ke" }
+    - word: "pa-10364"
+      forms: { stem: "ਘੋਟ", ke: "ਘੋਟ ਕੇ" }
+      readings: { stem: "ghoṭ", ke: "ghoṭ ke" }
+    - word: "pa-10365"
+      forms: { stem: "ਸਜਾ", ke: "ਸਜਾ ਕੇ" }
+      readings: { stem: "sajā", ke: "sajā ke" }
+    - word: "pa-10366"
+      forms: { stem: "ਲੰਘ", ke: "ਲੰਘ ਕੇ" }
+      readings: { stem: "laṅgh", ke: "laṅgh ke" }
+    - word: "pa-10367"
+      forms: { stem: "ਘੌ", ke: "ਘੌ ਕੇ" }
+      readings: { stem: "ghau", ke: "ghau ke" }
+    - word: "pa-10368"
+      forms: { stem: "ਚੱਬ", ke: "ਚੱਬ ਕੇ" }
+      readings: { stem: "cabb", ke: "cabb ke" }
+    - word: "pa-10369"
+      forms: { stem: "ਚਬਾ", ke: "ਚਬਾ ਕੇ" }
+      readings: { stem: "cabā", ke: "cabā ke" }
+    - word: "pa-10370"
+      forms: { stem: "ਲਹਿ", ke: "ਲਹਿ ਕੇ" }
+      readings: { stem: "lahi", ke: "lahi ke" }
+    - word: "pa-10371"
+      forms: { stem: "ਟੁੱਟ", ke: "ਟੁੱਟ ਕੇ" }
+      readings: { stem: "ṭuṭṭ", ke: "ṭuṭṭ ke" }
+    - word: "pa-10372"
+      forms: { stem: "ਸਾਂਭ", ke: "ਸਾਂਭ ਕੇ" }
+      readings: { stem: "sāṁbh", ke: "sāṁbh ke" }
+    - word: "pa-10373"
+      forms: { stem: "ਬੀਜ", ke: "ਬੀਜ ਕੇ" }
+      readings: { stem: "bīj", ke: "bīj ke" }
+    - word: "pa-10007"
+      forms: { stem: "ਸੇਕ", ke: "ਸੇਕ ਕੇ" }
+      readings: { stem: "sek", ke: "sek ke" }
+    - word: "pa-10008"
+      forms: { stem: "ਦਰੜ", ke: "ਦਰੜ ਕੇ" }
+      readings: { stem: "daraṛ", ke: "daraṛ ke" }
+    - word: "pa-10009"
+      forms: { stem: "ਰੁੱਸ", ke: "ਰੁੱਸ ਕੇ" }
+      readings: { stem: "russ", ke: "russ ke" }
+    - word: "pa-4405"
+      forms: { stem: "ਫਿਰ", ke: "ਫਿਰ ਕੇ" }
+      readings: { stem: "phir", ke: "phir ke" }
+    - word: "pa-9000"
+      forms: { stem: "ਮੁੜ", ke: "ਮੁੜ ਕੇ" }
+      readings: { stem: "muṛ", ke: "muṛ ke" }
+    - word: "pa-9001"
+      forms: { stem: "ਤੁਰ", ke: "ਤੁਰ ਕੇ" }
+      readings: { stem: "tur", ke: "tur ke" }
+    - word: "pa-10559"
+      forms: { stem: "ਪਾਟ", ke: "ਪਾਟ ਕੇ" }
+      readings: { stem: "pāṭ", ke: "pāṭ ke" }
+    - word: "pa-1174"
+      forms: { stem: "ਖੇਡ", ke: "ਖੇਡ ਕੇ" }
+      readings: { stem: "kheḍ", ke: "kheḍ ke" }
+    - word: "pa-1175"
+      forms: { stem: "ਪਕਾ", ke: "ਪਕਾ ਕੇ" }
+      readings: { stem: "pakā", ke: "pakā ke" }
+    - word: "pa-1176"
+      forms: { stem: "ਧੋ", ke: "ਧੋ ਕੇ" }
+      readings: { stem: "dho", ke: "dho ke" }
+    - word: "pa-1177"
+      forms: { stem: "ਪਹਿਨ", ke: "ਪਹਿਨ ਕੇ" }
+      readings: { stem: "pahin", ke: "pahin ke" }
+    - word: "pa-1178"
+      forms: { stem: "ਖ਼ਰੀਦ", ke: "ਖ਼ਰੀਦ ਕੇ" }
+      readings: { stem: "k͟harīd", ke: "k͟harīd ke" }
+    - word: "pa-1179"
+      forms: { stem: "ਵੇਚ", ke: "ਵੇਚ ਕੇ" }
+      readings: { stem: "vec", ke: "vec ke" }
+    - word: "pa-1180"
+      forms: { stem: "ਫੜ", ke: "ਫੜ ਕੇ" }
+      readings: { stem: "phaṛ", ke: "phaṛ ke" }
+    - word: "pa-1182"
+      forms: { stem: "ਡਿੱਗ", ke: "ਡਿੱਗ ਕੇ" }
+      readings: { stem: "ḍigg", ke: "ḍigg ke" }
+    - word: "pa-1183"
+      forms: { stem: "ਚੁੱਕ", ke: "ਚੁੱਕ ਕੇ" }
+      readings: { stem: "cukk", ke: "cukk ke" }
+    - word: "pa-1184"
+      forms: { stem: "ਖਿੱਚ", ke: "ਖਿੱਚ ਕੇ" }
+      readings: { stem: "khicc", ke: "khicc ke" }
+    - word: "pa-1185"
+      forms: { stem: "ਧੱਕ", ke: "ਧੱਕ ਕੇ" }
+      readings: { stem: "dhakk", ke: "dhakk ke" }
+    - word: "pa-1186"
+      forms: { stem: "ਕੱਟ", ke: "ਕੱਟ ਕੇ" }
+      readings: { stem: "kaṭṭ", ke: "kaṭṭ ke" }
+    - word: "pa-1187"
+      forms: { stem: "ਤੋੜ", ke: "ਤੋੜ ਕੇ" }
+      readings: { stem: "toṛ", ke: "toṛ ke" }
+    - word: "pa-1188"
+      forms: { stem: "ਬਣਾ", ke: "ਬਣਾ ਕੇ" }
+      readings: { stem: "baṇā", ke: "baṇā ke" }
+    - word: "pa-1189"
+      forms: { stem: "ਲੱਭ", ke: "ਲੱਭ ਕੇ" }
+      readings: { stem: "labbh", ke: "labbh ke" }
+    - word: "pa-1190"
+      forms: { stem: "ਗੁਆ", ke: "ਗੁਆ ਕੇ" }
+      readings: { stem: "guā", ke: "guā ke" }
+    - word: "pa-1191"
+      forms: { stem: "ਉਡੀਕ", ke: "ਉਡੀਕ ਕੇ" }
+      readings: { stem: "uḍīk", ke: "uḍīk ke" }
+    - word: "pa-1192"
+      forms: { stem: "ਰੁਕ", ke: "ਰੁਕ ਕੇ" }
+      readings: { stem: "ruk", ke: "ruk ke" }
+    - word: "pa-1193"
+      forms: { stem: "ਪਹੁੰਚ", ke: "ਪਹੁੰਚ ਕੇ" }
+      readings: { stem: "pahuñc", ke: "pahuñc ke" }
+    - word: "pa-1194"
+      forms: { stem: "ਵਰਤ", ke: "ਵਰਤ ਕੇ" }
+      readings: { stem: "varat", ke: "varat ke" }
+    - word: "pa-1195"
+      forms: { stem: "ਬੁਲਾ", ke: "ਬੁਲਾ ਕੇ" }
+      readings: { stem: "bulā", ke: "bulā ke" }
+    - word: "pa-1196"
+      forms: { stem: "ਜਿੱਤ", ke: "ਜਿੱਤ ਕੇ" }
+      readings: { stem: "jitt", ke: "jitt ke" }
+    - word: "pa-1197"
+      forms: { stem: "ਹਾਰ", ke: "ਹਾਰ ਕੇ" }
+      readings: { stem: "hār", ke: "hār ke" }
+    - word: "pa-1198"
+      forms: { stem: "ਮੰਗ", ke: "ਮੰਗ ਕੇ" }
+      readings: { stem: "maṅg", ke: "maṅg ke" }
+    - word: "pa-1199"
+      forms: { stem: "ਖੜ੍ਹ", ke: "ਖੜ੍ਹ ਕੇ" }
+      readings: { stem: "khaṛh", ke: "khaṛh ke" }
+    - word: "pa-11241"
+      forms: { stem: "ਨੱਠ", ke: "ਨੱਠ ਕੇ" }
+      readings: { stem: "naṭṭh", ke: "naṭṭh ke" }
+    - word: "pa-0054"
+      forms: { stem: "ਭੱਜ", ke: "ਭੱਜ ਕੇ" }
+      readings: { stem: "bhajj", ke: "bhajj ke" }
+    - word: "pa-0060"
+      forms: { stem: "ਪੜ੍ਹ", ke: "ਪੜ੍ਹ ਕੇ" }
+      readings: { stem: "paṛh", ke: "paṛh ke" }
+    - word: "pa-10440"
+      forms: { stem: "ਜਾਗ", ke: "ਜਾਗ ਕੇ" }
+      readings: { stem: "jāg", ke: "jāg ke" }
+    - word: "pa-10441"
+      forms: { stem: "ਠਾਕ", ke: "ਠਾਕ ਕੇ" }
+      readings: { stem: "ṭhāk", ke: "ṭhāk ke" }
+    - word: "pa-10442"
+      forms: { stem: "ਤੱਕ", ke: "ਤੱਕ ਕੇ" }
+      readings: { stem: "takk", ke: "takk ke" }
+    - word: "pa-10443"
+      forms: { stem: "ਪੜ੍ਹ", ke: "ਪੜ੍ਹ ਕੇ" }
+      readings: { stem: "paṛh", ke: "paṛh ke" }
+    - word: "pa-10444"
+      forms: { stem: "ਉਡ", ke: "ਉਡ ਕੇ" }
+      readings: { stem: "uḍ", ke: "uḍ ke" }
+    - word: "pa-10445"
+      forms: { stem: "ਸੁਣਾ", ke: "ਸੁਣਾ ਕੇ" }
+      readings: { stem: "suṇā", ke: "suṇā ke" }
+    - word: "pa-10446"
+      forms: { stem: "ਲੋਚ", ke: "ਲੋਚ ਕੇ" }
+      readings: { stem: "loc", ke: "loc ke" }
+    - word: "pa-10447"
+      forms: { stem: "ਪਾ", ke: "ਪਾ ਕੇ" }
+      readings: { stem: "pā", ke: "pā ke" }
+    - word: "pa-10448"
+      forms: { stem: "ਕਟ", ke: "ਕਟ ਕੇ" }
+      readings: { stem: "kaṭ", ke: "kaṭ ke" }
+    - word: "pa-10449"
+      forms: { stem: "ਮੰਨ", ke: "ਮੰਨ ਕੇ" }
+      readings: { stem: "mann", ke: "mann ke" }
+    - word: "pa-10450"
+      forms: { stem: "ਬਚਾ", ke: "ਬਚਾ ਕੇ" }
+      readings: { stem: "bacā", ke: "bacā ke" }
+    - word: "pa-10451"
+      forms: { stem: "ਬੀਤ", ke: "ਬੀਤ ਕੇ" }
+      readings: { stem: "bīt", ke: "bīt ke" }
+    - word: "pa-10452"
+      forms: { stem: "ਛੱਡ", ke: "ਛੱਡ ਕੇ" }
+      readings: { stem: "chaḍḍ", ke: "chaḍḍ ke" }
+    - word: "pa-10453"
+      forms: { stem: "ਜਿਊ", ke: "ਜਿਊ ਕੇ" }
+      readings: { stem: "jiū", ke: "jiū ke" }
+    - word: "pa-10454"
+      forms: { stem: "ਬਹਿ", ke: "ਬਹਿ ਕੇ" }
+      readings: { stem: "bahi", ke: "bahi ke" }
+    - word: "pa-10455"
+      forms: { stem: "ਪੁਆ", ke: "ਪੁਆ ਕੇ" }
+      readings: { stem: "puā", ke: "puā ke" }
+    - word: "pa-10456"
+      forms: { stem: "ਘੱਲ", ke: "ਘੱਲ ਕੇ" }
+      readings: { stem: "ghall", ke: "ghall ke" }
+    - word: "pa-10457"
+      forms: { stem: "ਦੁਖ", ke: "ਦੁਖ ਕੇ" }
+      readings: { stem: "dukh", ke: "dukh ke" }
+    - word: "pa-10458"
+      forms: { stem: "ਵਧ", ke: "ਵਧ ਕੇ" }
+      readings: { stem: "vadh", ke: "vadh ke" }
+    - word: "pa-10459"
+      forms: { stem: "ਪੈ", ke: "ਪੈ ਕੇ" }
+      readings: { stem: "pai", ke: "pai ke" }
+    - word: "pa-10460"
+      forms: { stem: "ਛੂਹ", ke: "ਛੂਹ ਕੇ" }
+      readings: { stem: "chūh", ke: "chūh ke" }
+    - word: "pa-10461"
+      forms: { stem: "ਜਰ", ke: "ਜਰ ਕੇ" }
+      readings: { stem: "jar", ke: "jar ke" }
+    - word: "pa-10462"
+      forms: { stem: "ਪਰਤ", ke: "ਪਰਤ ਕੇ" }
+      readings: { stem: "parat", ke: "parat ke" }
+    - word: "pa-10463"
+      forms: { stem: "ਸਿੰਜ", ke: "ਸਿੰਜ ਕੇ" }
+      readings: { stem: "siñj", ke: "siñj ke" }
+    - word: "pa-10465"
+      forms: { stem: "ਕਰਾ", ke: "ਕਰਾ ਕੇ" }
+      readings: { stem: "karā", ke: "karā ke" }
+    - word: "pa-10466"
+      forms: { stem: "ਵੱਢ", ke: "ਵੱਢ ਕੇ" }
+      readings: { stem: "vaḍḍh", ke: "vaḍḍh ke" }
+    - word: "pa-10467"
+      forms: { stem: "ਚੂਸ", ke: "ਚੂਸ ਕੇ" }
+      readings: { stem: "cūs", ke: "cūs ke" }
+    - word: "pa-10468"
+      forms: { stem: "ਥੁੱਕ", ke: "ਥੁੱਕ ਕੇ" }
+      readings: { stem: "thukk", ke: "thukk ke" }
+    - word: "pa-10469"
+      forms: { stem: "ਮਰ", ke: "ਮਰ ਕੇ" }
+      readings: { stem: "mar", ke: "mar ke" }
+    - word: "pa-10470"
+      forms: { stem: "ਮਾਰ", ke: "ਮਾਰ ਕੇ" }
+      readings: { stem: "mār", ke: "mār ke" }
+    - word: "pa-10471"
+      forms: { stem: "ਲੜ", ke: "ਲੜ ਕੇ" }
+      readings: { stem: "laṛ", ke: "laṛ ke" }
+    - word: "pa-10472"
+      forms: { stem: "ਸੁੰਘ", ke: "ਸੁੰਘ ਕੇ" }
+      readings: { stem: "suṅgh", ke: "suṅgh ke" }
+    - word: "pa-10473"
+      forms: { stem: "ਡਰ", ke: "ਡਰ ਕੇ" }
+      readings: { stem: "ḍar", ke: "ḍar ke" }
+    - word: "pa-10474"
+      forms: { stem: "ਫੂਕ", ke: "ਫੂਕ ਕੇ" }
+      readings: { stem: "phūk", ke: "phūk ke" }
+    - word: "pa-10475"
+      forms: { stem: "ਗਿਣ", ke: "ਗਿਣ ਕੇ" }
+      readings: { stem: "giṇ", ke: "giṇ ke" }
+    - word: "pa-10476"
+      forms: { stem: "ਤਾਰ", ke: "ਤਾਰ ਕੇ" }
+      readings: { stem: "tār", ke: "tār ke" }
+    - word: "pa-10477"
+      forms: { stem: "ਵਗ", ke: "ਵਗ ਕੇ" }
+      readings: { stem: "vag", ke: "vag ke" }
+    - word: "pa-10485"
+      forms: { stem: "ਸਾੜ", ke: "ਸਾੜ ਕੇ" }
+      readings: { stem: "sāṛ", ke: "sāṛ ke" }
+    - word: "pa-10486"
+      forms: { stem: "ਮਲ਼", ke: "ਮਲ਼ ਕੇ" }
+      readings: { stem: "maḷ", ke: "maḷ ke" }
+    - word: "pa-10489"
+      forms: { stem: "ਕੁੱਟ", ke: "ਕੁੱਟ ਕੇ" }
+      readings: { stem: "kuṭṭ", ke: "kuṭṭ ke" }
+    - word: "pa-10490"
+      forms: { stem: "ਚੱਟ", ke: "ਚੱਟ ਕੇ" }
+      readings: { stem: "caṭṭ", ke: "caṭṭ ke" }
+    - word: "pa-10491"
+      forms: { stem: "ਖੱਸ", ke: "ਖੱਸ ਕੇ" }
+      readings: { stem: "khass", ke: "khass ke" }
+    - word: "pa-10492"
+      forms: { stem: "ਵੜ", ke: "ਵੜ ਕੇ" }
+      readings: { stem: "vaṛ", ke: "vaṛ ke" }
+    - word: "pa-10493"
+      forms: { stem: "ਦਿੱਸ", ke: "ਦਿੱਸ ਕੇ" }
+      readings: { stem: "diss", ke: "diss ke" }
+    - word: "pa-10494"
+      forms: { stem: "ਲੱਗ", ke: "ਲੱਗ ਕੇ" }
+      readings: { stem: "lagg", ke: "lagg ke" }
+    - word: "pa-10495"
+      forms: { stem: "ਖੁਲ੍ਹ", ke: "ਖੁਲ੍ਹ ਕੇ" }
+      readings: { stem: "khulh", ke: "khulh ke" }
+    - word: "pa-10496"
+      forms: { stem: "ਪੱਕ", ke: "ਪੱਕ ਕੇ" }
+      readings: { stem: "pakk", ke: "pakk ke" }
+    - word: "pa-10497"
+      forms: { stem: "ਬਣ", ke: "ਬਣ ਕੇ" }
+      readings: { stem: "baṇ", ke: "baṇ ke" }
+    - word: "pa-10498"
+      forms: { stem: "ਲੋੜ", ke: "ਲੋੜ ਕੇ" }
+      readings: { stem: "loṛ", ke: "loṛ ke" }
+    - word: "pa-10499"
+      forms: { stem: "ਦਿੱਸ", ke: "ਦਿੱਸ ਕੇ" }
+      readings: { stem: "diss", ke: "diss ke" }
+    - word: "pa-11339"
+      forms: { stem: "ਸੁਧਾਰ", ke: "ਸੁਧਾਰ ਕੇ" }
+      readings: { stem: "sudhār", ke: "sudhār ke" }
+    - word: "pa-11340"
+      forms: { stem: "ਸੁਧਰ", ke: "ਸੁਧਰ ਕੇ" }
+      readings: { stem: "sudhar", ke: "sudhar ke" }
+    - word: "pa-11341"
+      forms: { stem: "ਵੱਜ", ke: "ਵੱਜ ਕੇ" }
+      readings: { stem: "vajj", ke: "vajj ke" }
+    - word: "pa-11342"
+      forms: { stem: "ਵਜਾ", ke: "ਵਜਾ ਕੇ" }
+      readings: { stem: "vajā", ke: "vajā ke" }
+    - word: "pa-11343"
+      forms: { stem: "ਵਢਾ", ke: "ਵਢਾ ਕੇ" }
+      readings: { stem: "vaḍhā", ke: "vaḍhā ke" }
+    - word: "pa-11344"
+      forms: { stem: "ਵਾੜ", ke: "ਵਾੜ ਕੇ" }
+      readings: { stem: "vāṛ", ke: "vāṛ ke" }
+    - word: "pa-11346"
+      forms: { stem: "ਛਕਾ", ke: "ਛਕਾ ਕੇ" }
+      readings: { stem: "chakā", ke: "chakā ke" }
+    - word: "pa-11347"
+      forms: { stem: "ਛਕ", ke: "ਛਕ ਕੇ" }
+      readings: { stem: "chak", ke: "chak ke" }
+    - word: "pa-11348"
+      forms: { stem: "ਪੱਛ", ke: "ਪੱਛ ਕੇ" }
+      readings: { stem: "pacch", ke: "pacch ke" }
+    - word: "pa-11349"
+      forms: { stem: "ਝਾੜ", ke: "ਝਾੜ ਕੇ" }
+      readings: { stem: "jhāṛ", ke: "jhāṛ ke" }
+    - word: "pa-11350"
+      forms: { stem: "ਸੁਆਰ", ke: "ਸੁਆਰ ਕੇ" }
+      readings: { stem: "suār", ke: "suār ke" }
+    - word: "pa-11351"
+      forms: { stem: "ਸਿਕ", ke: "ਸਿਕ ਕੇ" }
+      readings: { stem: "sik", ke: "sik ke" }
+    - word: "pa-11352"
+      forms: { stem: "ਮਾਂਜ", ke: "ਮਾਂਜ ਕੇ" }
+      readings: { stem: "māṁj", ke: "māṁj ke" }
+    - word: "pa-11353"
+      forms: { stem: "ਮਰਵਾ", ke: "ਮਰਵਾ ਕੇ" }
+      readings: { stem: "marvā", ke: "marvā ke" }
+    - word: "pa-11354"
+      forms: { stem: "ਅੱਡ", ke: "ਅੱਡ ਕੇ" }
+      readings: { stem: "aḍḍ", ke: "aḍḍ ke" }
+    - word: "pa-11355"
+      forms: { stem: "ਚਗਲ਼", ke: "ਚਗਲ਼ ਕੇ" }
+      readings: { stem: "cagaḷ", ke: "cagaḷ ke" }
+    - word: "pa-11356"
+      forms: { stem: "ਮੰਡ", ke: "ਮੰਡ ਕੇ" }
+      readings: { stem: "maṇḍ", ke: "maṇḍ ke" }
+    - word: "pa-11357"
+      forms: { stem: "ਖਿਡਾ", ke: "ਖਿਡਾ ਕੇ" }
+      readings: { stem: "khiḍā", ke: "khiḍā ke" }
+    - word: "pa-11358"
+      forms: { stem: "ਘਲਵਾ", ke: "ਘਲਵਾ ਕੇ" }
+      readings: { stem: "ghalvā", ke: "ghalvā ke" }
+    - word: "pa-11359"
+      forms: { stem: "ਖੋਤ", ke: "ਖੋਤ ਕੇ" }
+      readings: { stem: "khot", ke: "khot ke" }
+    - word: "pa-11360"
+      forms: { stem: "ਢੋ", ke: "ਢੋ ਕੇ" }
+      readings: { stem: "ḍho", ke: "ḍho ke" }
+    - word: "pa-11361"
+      forms: { stem: "ਹਿਲਾ", ke: "ਹਿਲਾ ਕੇ" }
+      readings: { stem: "hilā", ke: "hilā ke" }
+    - word: "pa-11362"
+      forms: { stem: "ਹਿੱਲ", ke: "ਹਿੱਲ ਕੇ" }
+      readings: { stem: "hill", ke: "hill ke" }
+    - word: "pa-11363"
+      forms: { stem: "ਹਿਲ਼", ke: "ਹਿਲ਼ ਕੇ" }
+      readings: { stem: "hiḷ", ke: "hiḷ ke" }
+    - word: "pa-11364"
+      forms: { stem: "ਕੁੱਦ", ke: "ਕੁੱਦ ਕੇ" }
+      readings: { stem: "kudd", ke: "kudd ke" }
+    - word: "pa-11365"
+      forms: { stem: "ਨਿਭਾ", ke: "ਨਿਭਾ ਕੇ" }
+      readings: { stem: "nibhā", ke: "nibhā ke" }
+    - word: "pa-11366"
+      forms: { stem: "ਡੁੱਬ", ke: "ਡੁੱਬ ਕੇ" }
+      readings: { stem: "ḍubb", ke: "ḍubb ke" }
+    - word: "pa-11367"
+      forms: { stem: "ਸਹਾਰ", ke: "ਸਹਾਰ ਕੇ" }
+      readings: { stem: "sahār", ke: "sahār ke" }
+    - word: "pa-11368"
+      forms: { stem: "ਬੁਲਵਾ", ke: "ਬੁਲਵਾ ਕੇ" }
+      readings: { stem: "bulvā", ke: "bulvā ke" }
+    - word: "pa-11369"
+      forms: { stem: "ਤਰ", ke: "ਤਰ ਕੇ" }
+      readings: { stem: "tar", ke: "tar ke" }
+    - word: "pa-11370"
+      forms: { stem: "ਵੱਸ", ke: "ਵੱਸ ਕੇ" }
+      readings: { stem: "vass", ke: "vass ke" }
+    - word: "pa-11371"
+      forms: { stem: "ਭਰ", ke: "ਭਰ ਕੇ" }
+      readings: { stem: "bhar", ke: "bhar ke" }
+    - word: "pa-11372"
+      forms: { stem: "ਝੁੱਲ", ke: "ਝੁੱਲ ਕੇ" }
+      readings: { stem: "jhull", ke: "jhull ke" }
+    - word: "pa-11373"
+      forms: { stem: "ਦੱਬ", ke: "ਦੱਬ ਕੇ" }
+      readings: { stem: "dabb", ke: "dabb ke" }
+    - word: "pa-11374"
+      forms: { stem: "ਚੁੰਮ", ke: "ਚੁੰਮ ਕੇ" }
+      readings: { stem: "cumm", ke: "cumm ke" }
+    - word: "pa-11375"
+      forms: { stem: "ਸੋਖ", ke: "ਸੋਖ ਕੇ" }
+      readings: { stem: "sokh", ke: "sokh ke" }
+    - word: "pa-11376"
+      forms: { stem: "ਗੰਢ", ke: "ਗੰਢ ਕੇ" }
+      readings: { stem: "gaṇḍh", ke: "gaṇḍh ke" }
+    - word: "pa-11377"
+      forms: { stem: "ਫ਼ਰਮਾ", ke: "ਫ਼ਰਮਾ ਕੇ" }
+      readings: { stem: "farmā", ke: "farmā ke" }
+    - word: "pa-11378"
+      forms: { stem: "ਭਾਲ਼", ke: "ਭਾਲ਼ ਕੇ" }
+      readings: { stem: "bhāḷ", ke: "bhāḷ ke" }
+    - word: "pa-11379"
+      forms: { stem: "ਬਲ਼", ke: "ਬਲ਼ ਕੇ" }
+      readings: { stem: "baḷ", ke: "baḷ ke" }
+    - word: "pa-11380"
+      forms: { stem: "ਪੁਣ", ke: "ਪੁਣ ਕੇ" }
+      readings: { stem: "puṇ", ke: "puṇ ke" }
+    - word: "pa-11381"
+      forms: { stem: "ਖੱਟ", ke: "ਖੱਟ ਕੇ" }
+      readings: { stem: "khaṭṭ", ke: "khaṭṭ ke" }
+    - word: "pa-11382"
+      forms: { stem: "ਪੱਘਰ", ke: "ਪੱਘਰ ਕੇ" }
+      readings: { stem: "pagghar", ke: "pagghar ke" }
+    - word: "pa-11383"
+      forms: { stem: "ਤਪ", ke: "ਤਪ ਕੇ" }
+      readings: { stem: "tap", ke: "tap ke" }
+    - word: "pa-11384"
+      forms: { stem: "ਝੂਟ", ke: "ਝੂਟ ਕੇ" }
+      readings: { stem: "jhūṭ", ke: "jhūṭ ke" }
+    - word: "pa-11385"
+      forms: { stem: "ਸਿੱਕ", ke: "ਸਿੱਕ ਕੇ" }
+      readings: { stem: "sikk", ke: "sikk ke" }
+    - word: "pa-11386"
+      forms: { stem: "ਉਬਾਕ", ke: "ਉਬਾਕ ਕੇ" }
+      readings: { stem: "ubāk", ke: "ubāk ke" }
+    - word: "pa-11387"
+      forms: { stem: "ਪਰਖ", ke: "ਪਰਖ ਕੇ" }
+      readings: { stem: "parakh", ke: "parakh ke" }
+    - word: "pa-11388"
+      forms: { stem: "ਫੁਲਾ", ke: "ਫੁਲਾ ਕੇ" }
+      readings: { stem: "phulā", ke: "phulā ke" }
+    - word: "pa-11389"
+      forms: { stem: "ਤਭਕ", ke: "ਤਭਕ ਕੇ" }
+      readings: { stem: "tabhak", ke: "tabhak ke" }
+    - word: "pa-11390"
+      forms: { stem: "ਚੌਂਕ", ke: "ਚੌਂਕ ਕੇ" }
+      readings: { stem: "cauṁk", ke: "cauṁk ke" }
+    - word: "pa-11391"
+      forms: { stem: "ਚਮਕ", ke: "ਚਮਕ ਕੇ" }
+      readings: { stem: "camak", ke: "camak ke" }
+    - word: "pa-11392"
+      forms: { stem: "ਥਰਕ", ke: "ਥਰਕ ਕੇ" }
+      readings: { stem: "tharak", ke: "tharak ke" }
+    - word: "pa-11393"
+      forms: { stem: "ਉੱਗਲ਼", ke: "ਉੱਗਲ਼ ਕੇ" }
+      readings: { stem: "uggaḷ", ke: "uggaḷ ke" }
+    - word: "pa-11394"
+      forms: { stem: "ਪਹਿਨਾ", ke: "ਪਹਿਨਾ ਕੇ" }
+      readings: { stem: "pahinā", ke: "pahinā ke" }
+    - word: "pa-11395"
+      forms: { stem: "ਗੋਡ", ke: "ਗੋਡ ਕੇ" }
+      readings: { stem: "goḍ", ke: "goḍ ke" }
+    - word: "pa-11396"
+      forms: { stem: "ਰੱਜ", ke: "ਰੱਜ ਕੇ" }
+      readings: { stem: "rajj", ke: "rajj ke" }
+    - word: "pa-11397"
+      forms: { stem: "ਸੁੰਗੜ", ke: "ਸੁੰਗੜ ਕੇ" }
+      readings: { stem: "suṅgaṛ", ke: "suṅgaṛ ke" }
+    - word: "pa-11398"
+      forms: { stem: "ਛੁਪ", ke: "ਛੁਪ ਕੇ" }
+      readings: { stem: "chup", ke: "chup ke" }
+    - word: "pa-11399"
+      forms: { stem: "ਲੁੱਟ", ke: "ਲੁੱਟ ਕੇ" }
+      readings: { stem: "luṭṭ", ke: "luṭṭ ke" }
+    - word: "pa-11400"
+      forms: { stem: "ਲੁਟਾ", ke: "ਲੁਟਾ ਕੇ" }
+      readings: { stem: "luṭā", ke: "luṭā ke" }
+    - word: "pa-11401"
+      forms: { stem: "ਪਛਾਣ", ke: "ਪਛਾਣ ਕੇ" }
+      readings: { stem: "pachāṇ", ke: "pachāṇ ke" }
+    - word: "pa-11402"
+      forms: { stem: "ਰਾਹ", ke: "ਰਾਹ ਕੇ" }
+      readings: { stem: "rāh", ke: "rāh ke" }
+    - word: "pa-11403"
+      forms: { stem: "ਜੂਝ", ke: "ਜੂਝ ਕੇ" }
+      readings: { stem: "jūjh", ke: "jūjh ke" }
+    - word: "pa-11404"
+      forms: { stem: "ਨੱਥ", ke: "ਨੱਥ ਕੇ" }
+      readings: { stem: "natth", ke: "natth ke" }
+    - word: "pa-11405"
+      forms: { stem: "ਉਮਡ", ke: "ਉਮਡ ਕੇ" }
+      readings: { stem: "umaḍ", ke: "umaḍ ke" }
+    - word: "pa-11406"
+      forms: { stem: "ਛਾਪ", ke: "ਛਾਪ ਕੇ" }
+      readings: { stem: "chāp", ke: "chāp ke" }
+    - word: "pa-11407"
+      forms: { stem: "ਛਿਪ", ke: "ਛਿਪ ਕੇ" }
+      readings: { stem: "chip", ke: "chip ke" }
+    - word: "pa-11408"
+      forms: { stem: "ਠੱਗ", ke: "ਠੱਗ ਕੇ" }
+      readings: { stem: "ṭhagg", ke: "ṭhagg ke" }
+    - word: "pa-11496"
+      forms: { stem: "ਛੁੱਟ", ke: "ਛੁੱਟ ਕੇ" }
+      readings: { stem: "chuṭṭ", ke: "chuṭṭ ke" }
+    - word: "pa-11497"
+      forms: { stem: "ਗਹਿ", ke: "ਗਹਿ ਕੇ" }
+      readings: { stem: "gahi", ke: "gahi ke" }
+    - word: "pa-11498"
+      forms: { stem: "ਸਾਧ", ke: "ਸਾਧ ਕੇ" }
+      readings: { stem: "sādh", ke: "sādh ke" }
+    - word: "pa-11499"
+      forms: { stem: "ਘਸ", ke: "ਘਸ ਕੇ" }
+      readings: { stem: "ghas", ke: "ghas ke" }
+    - word: "pa-11500"
+      forms: { stem: "ਕੱਪ", ke: "ਕੱਪ ਕੇ" }
+      readings: { stem: "kapp", ke: "kapp ke" }
+    - word: "pa-11501"
+      forms: { stem: "ਕਿਰਾ", ke: "ਕਿਰਾ ਕੇ" }
+      readings: { stem: "kirā", ke: "kirā ke" }
+    - word: "pa-11502"
+      forms: { stem: "ਕਿਰ", ke: "ਕਿਰ ਕੇ" }
+      readings: { stem: "kir", ke: "kir ke" }
+    - word: "pa-11503"
+      forms: { stem: "ਛਡਾ", ke: "ਛਡਾ ਕੇ" }
+      readings: { stem: "chaḍā", ke: "chaḍā ke" }
+    - word: "pa-11504"
+      forms: { stem: "ਕਤਰ", ke: "ਕਤਰ ਕੇ" }
+      readings: { stem: "katar", ke: "katar ke" }
+    - word: "pa-11505"
+      forms: { stem: "ਚੂਰ", ke: "ਚੂਰ ਕੇ" }
+      readings: { stem: "cūr", ke: "cūr ke" }
+    - word: "pa-11506"
+      forms: { stem: "ਜਤਾ", ke: "ਜਤਾ ਕੇ" }
+      readings: { stem: "jatā", ke: "jatā ke" }
+    - word: "pa-11507"
+      forms: { stem: "ਨੱਸ", ke: "ਨੱਸ ਕੇ" }
+      readings: { stem: "nass", ke: "nass ke" }
+    - word: "pa-11508"
+      forms: { stem: "ਛਿੱਕ", ke: "ਛਿੱਕ ਕੇ" }
+      readings: { stem: "chikk", ke: "chikk ke" }
+    - word: "pa-11509"
+      forms: { stem: "ਵਖਾਣ", ke: "ਵਖਾਣ ਕੇ" }
+      readings: { stem: "vakhāṇ", ke: "vakhāṇ ke" }
+    - word: "pa-11511"
+      forms: { stem: "ਜਮਾ", ke: "ਜਮਾ ਕੇ" }
+      readings: { stem: "jamā", ke: "jamā ke" }
+    - word: "pa-11512"
+      forms: { stem: "ਸਿੱਜ", ke: "ਸਿੱਜ ਕੇ" }
+      readings: { stem: "sijj", ke: "sijj ke" }
+    - word: "pa-11513"
+      forms: { stem: "ਧਾ", ke: "ਧਾ ਕੇ" }
+      readings: { stem: "dhā", ke: "dhā ke" }
+    - word: "pa-11514"
+      forms: { stem: "ਪਾਲ", ke: "ਪਾਲ ਕੇ" }
+      readings: { stem: "pāl", ke: "pāl ke" }
+    - word: "pa-11515"
+      forms: { stem: "ਗਿੱਝ", ke: "ਗਿੱਝ ਕੇ" }
+      readings: { stem: "gijjh", ke: "gijjh ke" }
+    - word: "pa-11516"
+      forms: { stem: "ਕਰਾਹ", ke: "ਕਰਾਹ ਕੇ" }
+      readings: { stem: "karāh", ke: "karāh ke" }
+    - word: "pa-11517"
+      forms: { stem: "ਗੱਜ", ke: "ਗੱਜ ਕੇ" }
+      readings: { stem: "gajj", ke: "gajj ke" }
+    - word: "pa-11518"
+      forms: { stem: "ਗਰਜ", ke: "ਗਰਜ ਕੇ" }
+      readings: { stem: "garaj", ke: "garaj ke" }
+    - word: "pa-11519"
+      forms: { stem: "ਕੰਬ", ke: "ਕੰਬ ਕੇ" }
+      readings: { stem: "kamb", ke: "kamb ke" }
+    - word: "pa-11520"
+      forms: { stem: "ਤੱਛ", ke: "ਤੱਛ ਕੇ" }
+      readings: { stem: "tacch", ke: "tacch ke" }
+    - word: "pa-11521"
+      forms: { stem: "ਸੱਦ", ke: "ਸੱਦ ਕੇ" }
+      readings: { stem: "sadd", ke: "sadd ke" }
+    - word: "pa-11522"
+      forms: { stem: "ਸਦਾ", ke: "ਸਦਾ ਕੇ" }
+      readings: { stem: "sadā", ke: "sadā ke" }
+    - word: "pa-11523"
+      forms: { stem: "ਧਿੱਕਾਰ", ke: "ਧਿੱਕਾਰ ਕੇ" }
+      readings: { stem: "dhikkār", ke: "dhikkār ke" }
+    - word: "pa-11524"
+      forms: { stem: "ਅਜ਼ਮਾ", ke: "ਅਜ਼ਮਾ ਕੇ" }
+      readings: { stem: "azamā", ke: "azamā ke" }
+    - word: "pa-11525"
+      forms: { stem: "ਜਲ", ke: "ਜਲ ਕੇ" }
+      readings: { stem: "jal", ke: "jal ke" }
+    - word: "pa-11526"
+      forms: { stem: "ਲਖ", ke: "ਲਖ ਕੇ" }
+      readings: { stem: "lakh", ke: "lakh ke" }
+    - word: "pa-11527"
+      forms: { stem: "ਅੱਕ", ke: "ਅੱਕ ਕੇ" }
+      readings: { stem: "akk", ke: "akk ke" }
+    - word: "pa-11528"
+      forms: { stem: "ਨਿਭ", ke: "ਨਿਭ ਕੇ" }
+      readings: { stem: "nibh", ke: "nibh ke" }
+    - word: "pa-11529"
+      forms: { stem: "ਡੰਗ", ke: "ਡੰਗ ਕੇ" }
+      readings: { stem: "ḍaṅg", ke: "ḍaṅg ke" }
+    - word: "pa-11530"
+      forms: { stem: "ਵੰਡ", ke: "ਵੰਡ ਕੇ" }
+      readings: { stem: "vaṇḍ", ke: "vaṇḍ ke" }
+    - word: "pa-11531"
+      forms: { stem: "ਵਿਹਾਜ", ke: "ਵਿਹਾਜ ਕੇ" }
+      readings: { stem: "vihāj", ke: "vihāj ke" }
+    - word: "pa-11533"
+      forms: { stem: "ਹਿਚਕ", ke: "ਹਿਚਕ ਕੇ" }
+      readings: { stem: "hicak", ke: "hicak ke" }
+    - word: "pa-11534"
+      forms: { stem: "ਘੁਸ", ke: "ਘੁਸ ਕੇ" }
+      readings: { stem: "ghus", ke: "ghus ke" }
+    - word: "pa-11536"
+      forms: { stem: "ਸੋਧ", ke: "ਸੋਧ ਕੇ" }
+      readings: { stem: "sodh", ke: "sodh ke" }
+    - word: "pa-11539"
+      forms: { stem: "ਠਹਿਰ", ke: "ਠਹਿਰ ਕੇ" }
+      readings: { stem: "ṭhahir", ke: "ṭhahir ke" }
+    - word: "pa-11540"
+      forms: { stem: "ਸਜ", ke: "ਸਜ ਕੇ" }
+      readings: { stem: "saj", ke: "saj ke" }
+    - word: "pa-11542"
+      forms: { stem: "ਚੰਭਲ਼", ke: "ਚੰਭਲ਼ ਕੇ" }
+      readings: { stem: "cambhaḷ", ke: "cambhaḷ ke" }
+    - word: "pa-11543"
+      forms: { stem: "ਸਿਖਾ", ke: "ਸਿਖਾ ਕੇ" }
+      readings: { stem: "sikhā", ke: "sikhā ke" }
+    - word: "pa-11544"
+      forms: { stem: "ਲੁੜ੍ਹਕ", ke: "ਲੁੜ੍ਹਕ ਕੇ" }
+      readings: { stem: "luṛhak", ke: "luṛhak ke" }
+    - word: "pa-11545"
+      forms: { stem: "ਪੁਕਾਰ", ke: "ਪੁਕਾਰ ਕੇ" }
+      readings: { stem: "pukār", ke: "pukār ke" }
+    - word: "pa-11546"
+      forms: { stem: "ਨਿੱਕਲ", ke: "ਨਿੱਕਲ ਕੇ" }
+      readings: { stem: "nikkal", ke: "nikkal ke" }
+    - word: "pa-11547"
+      forms: { stem: "ਉਗਰਾਹ", ke: "ਉਗਰਾਹ ਕੇ" }
+      readings: { stem: "ugarāh", ke: "ugarāh ke" }
+    - word: "pa-11548"
+      forms: { stem: "ਉੱਗਰ", ke: "ਉੱਗਰ ਕੇ" }
+      readings: { stem: "uggar", ke: "uggar ke" }
+    - word: "pa-11549"
+      forms: { stem: "ਉਗਮ", ke: "ਉਗਮ ਕੇ" }
+      readings: { stem: "ugam", ke: "ugam ke" }
+    - word: "pa-11550"
+      forms: { stem: "ਉੱਗ", ke: "ਉੱਗ ਕੇ" }
+      readings: { stem: "ugg", ke: "ugg ke" }
+    - word: "pa-1015"
+      forms: { stem: "ਕਰ", ke: "ਕਰ ਕੇ" }
+      readings: { stem: "kar", ke: "kar ke" }
+    - word: "pa-1016"
+      forms: { stem: "ਹੋ", ke: "ਹੋ ਕੇ" }
+      readings: { stem: "ho", ke: "ho ke" }
+    - word: "pa-1017"
+      forms: { stem: "ਜਾ", ke: "ਜਾ ਕੇ" }
+      readings: { stem: "jā", ke: "jā ke" }
+    - word: "pa-1018"
+      forms: { stem: "ਆ", ke: "ਆ ਕੇ" }
+      readings: { stem: "ā", ke: "ā ke" }
+    - word: "pa-1019"
+      forms: { stem: "ਖਾ", ke: "ਖਾ ਕੇ" }
+      readings: { stem: "khā", ke: "khā ke" }
+    - word: "pa-1020"
+      forms: { stem: "ਪੀ", ke: "ਪੀ ਕੇ" }
+      readings: { stem: "pī", ke: "pī ke" }
+    - word: "pa-1021"
+      forms: { stem: "ਦੇ", ke: "ਦੇ ਕੇ" }
+      readings: { stem: "de", ke: "de ke" }
+    - word: "pa-1022"
+      forms: { stem: "ਲੈ", ke: "ਲੈ ਕੇ" }
+      readings: { stem: "lai", ke: "lai ke" }
+    - word: "pa-1023"
+      forms: { stem: "ਦੇਖ", ke: "ਦੇਖ ਕੇ" }
+      readings: { stem: "dekh", ke: "dekh ke" }
+    - word: "pa-1024"
+      forms: { stem: "ਸੁਣ", ke: "ਸੁਣ ਕੇ" }
+      readings: { stem: "suṇ", ke: "suṇ ke" }
+    - word: "pa-1025"
+      forms: { stem: "ਬੋਲ", ke: "ਬੋਲ ਕੇ" }
+      readings: { stem: "bol", ke: "bol ke" }
+    - word: "pa-1026"
+      forms: { stem: "ਕਹਿ", ke: "ਕਹਿ ਕੇ" }
+      readings: { stem: "kahi", ke: "kahi ke" }
+    - word: "pa-1027"
+      forms: { stem: "ਪੁੱਛ", ke: "ਪੁੱਛ ਕੇ" }
+      readings: { stem: "pucch", ke: "pucch ke" }
+    - word: "pa-1028"
+      forms: { stem: "ਜਾਣ", ke: "ਜਾਣ ਕੇ" }
+      readings: { stem: "jāṇ", ke: "jāṇ ke" }
+    - word: "pa-1029"
+      forms: { stem: "ਸਮਝ", ke: "ਸਮਝ ਕੇ" }
+      readings: { stem: "samajh", ke: "samajh ke" }
+    - word: "pa-1030"
+      forms: { stem: "ਚਾਹ", ke: "ਚਾਹ ਕੇ" }
+      readings: { stem: "cāh", ke: "cāh ke" }
+    - word: "pa-1031"
+      forms: { stem: "ਰਹਿ", ke: "ਰਹਿ ਕੇ" }
+      readings: { stem: "rahi", ke: "rahi ke" }
+    - word: "pa-1032"
+      forms: { stem: "ਬੈਠ", ke: "ਬੈਠ ਕੇ" }
+      readings: { stem: "baiṭh", ke: "baiṭh ke" }
+    - word: "pa-1033"
+      forms: { stem: "ਉੱਠ", ke: "ਉੱਠ ਕੇ" }
+      readings: { stem: "uṭṭh", ke: "uṭṭh ke" }
+    - word: "pa-1034"
+      forms: { stem: "ਸੌ", ke: "ਸੌ ਕੇ" }
+      readings: { stem: "sau", ke: "sau ke" }
+    - word: "pa-1035"
+      forms: { stem: "ਚੱਲ", ke: "ਚੱਲ ਕੇ" }
+      readings: { stem: "call", ke: "call ke" }
+    - word: "pa-1036"
+      forms: { stem: "ਲਿਖ", ke: "ਲਿਖ ਕੇ" }
+      readings: { stem: "likh", ke: "likh ke" }
+    - word: "pa-1037"
+      forms: { stem: "ਸਿੱਖ", ke: "ਸਿੱਖ ਕੇ" }
+      readings: { stem: "sikkh", ke: "sikkh ke" }
+    - word: "pa-1038"
+      forms: { stem: "ਮਿਲ", ke: "ਮਿਲ ਕੇ" }
+      readings: { stem: "mil", ke: "mil ke" }
+    - word: "pa-1039"
+      forms: { stem: "ਰੱਖ", ke: "ਰੱਖ ਕੇ" }
+      readings: { stem: "rakkh", ke: "rakkh ke" }
+    - word: "pa-1040"
+      forms: { stem: "ਹੱਸ", ke: "ਹੱਸ ਕੇ" }
+      readings: { stem: "hass", ke: "hass ke" }
+    - word: "pa-1041"
+      forms: { stem: "ਰੋ", ke: "ਰੋ ਕੇ" }
+      readings: { stem: "ro", ke: "ro ke" }
+    - word: "pa-1042"
+      forms: { stem: "ਗਾ", ke: "ਗਾ ਕੇ" }
+      readings: { stem: "gā", ke: "gā ke" }
+    - word: "pa-1043"
+      forms: { stem: "ਨੱਚ", ke: "ਨੱਚ ਕੇ" }
+      readings: { stem: "nacc", ke: "nacc ke" }
+    - word: "pa-1044"
+      forms: { stem: "ਸੋਚ", ke: "ਸੋਚ ਕੇ" }
+      readings: { stem: "soc", ke: "soc ke" }
+    - word: "pa-1045"
+      forms: { stem: "ਭੁੱਲ", ke: "ਭੁੱਲ ਕੇ" }
+      readings: { stem: "bhull", ke: "bhull ke" }
+    - word: "pa-1046"
+      forms: { stem: "ਦੱਸ", ke: "ਦੱਸ ਕੇ" }
+      readings: { stem: "dass", ke: "dass ke" }
+    - word: "pa-1047"
+      forms: { stem: "ਦੌੜ", ke: "ਦੌੜ ਕੇ" }
+      readings: { stem: "dauṛ", ke: "dauṛ ke" }
+    - word: "pa-9020"
+      forms: { stem: "ਕਮਾ", ke: "ਕਮਾ ਕੇ" }
+      readings: { stem: "kamā", ke: "kamā ke" }
+rules:
+  - id: "pa-rule-conjunctive"
+    slots: ["stem", "ke"]
+    words: [{ word: "ਕੇ", reading: "ke" }]

@@ -420,7 +420,9 @@ units:
       - { id: "a-normal-day", text: { "en": "Someone describes a normal day, and what they do not do" } }
     reading_passages:
       - { id: "day-planner", text: { "en": "A page of a day planner" } }
-  - planned: { id: "pa-grammar-negative", grammar: "negative" }
+  - decks: ["pa-grammar-negative", "pa-grammar-negative-sentences"]
+    words: 0
+    grammar: ["negative"]
     listening_passages:
       - { id: "negative-heard", text: { "en": "A short exchange that uses negative, after the daily life unit" } }
     reading_passages:
@@ -439,12 +441,16 @@ units:
       - { id: "last-week", text: { "en": "Saying where you went last week, day by day" } }
     reading_passages:
       - { id: "wall-calendar", text: { "en": "A wall calendar with holidays marked" } }
-  - planned: { id: "pa-grammar-past", grammar: "past" }
+  - decks: ["pa-grammar-past", "pa-grammar-past-sentences"]
+    words: 0
+    grammar: ["past"]
     listening_passages:
       - { id: "past-heard", text: { "en": "A short exchange that uses past, after the calendar unit" } }
     reading_passages:
       - { id: "past-read", text: { "en": "A short text that uses past, after the calendar unit" } }
-  - planned: { id: "pa-grammar-ordinals", grammar: "ordinals" }
+  - decks: ["pa-grammar-ordinals"]
+    words: 5
+    grammar: ["ordinals"]
     listening_passages:
       - { id: "which-floor", text: { "en": "Finding a flat: the first floor, the second, the third" } }
     reading_passages:
@@ -456,7 +462,9 @@ units:
     reading_passages:
       - { id: "festival-invitation", text: { "en": "An invitation to a Lohri gathering" } }
   # pa-grammar-perfect joins this unit.
-  - planned: { id: "pa-grammar-ne", grammar: ["ne", "perfect"], words: 0 }
+  - decks: ["pa-grammar-perfect", "pa-grammar-ne"]
+    words: 0
+    grammar: ["ne", "perfect"]
     listening_passages:
       - { id: "who-ate-what", text: { "en": "Saying who ate, bought and saw what: I, you, and he with ne" } }
     reading_passages:
@@ -468,7 +476,9 @@ units:
     reading_passages:
       - { id: "price-list", text: { "en": "A shop's price list and its offers" } }
   # pa-grammar-compound-verbs joins this unit.
-  - planned: { id: "pa-grammar-past-more", grammar: ["past-more", "compound-verbs"], words: 0 }
+  - decks: ["pa-grammar-past-more", "pa-grammar-compound-verbs"]
+    words: 0
+    grammar: ["past-more", "compound-verbs"]
     listening_passages:
       - { id: "it-got-done", text: { "en": "Saying things got done: eaten up, gone off, put down" } }
     reading_passages:
@@ -503,17 +513,23 @@ units:
       - { id: "asking-for-help", text: { "en": "Asking a passer-by for help" } }
     reading_passages:
       - { id: "help-desk-sign", text: { "en": "A help desk's sign" } }
-  - planned: { id: "pa-grammar-irregular", grammar: "irregular" }
+  - decks: ["pa-grammar-irregular"]
+    words: 0
+    grammar: ["irregular"]
     listening_passages:
       - { id: "irregular-heard", text: { "en": "A short exchange that uses irregular, after the help unit" } }
     reading_passages:
       - { id: "irregular-read", text: { "en": "A short text that uses irregular, after the help unit" } }
-  - planned: { id: "pa-grammar-pitfalls", grammar: "pitfalls" }
+  - decks: ["pa-grammar-pitfalls"]
+    words: 0
+    grammar: ["pitfalls"]
     listening_passages:
       - { id: "pitfalls-heard", text: { "en": "A short exchange that uses pitfalls, after the help unit" } }
     reading_passages:
       - { id: "pitfalls-read", text: { "en": "A short text that uses pitfalls, after the help unit" } }
-  - planned: { id: "pa-grammar-conjunct-verbs", grammar: "conjunct-verbs", words: 3 }
+  - decks: ["pa-grammar-conjunct-verbs"]
+    words: 3
+    grammar: ["conjunct-verbs"]
     listening_passages:
       - { id: "doing-and-becoming", text: { "en": "Saying what was cleaned, started and finished" } }
     reading_passages:
@@ -530,12 +546,16 @@ units:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they do at weekends" } }
     reading_passages:
       - { id: "club-poster", text: { "en": "A poster for a sports and music club" } }
-  - planned: { id: "pa-grammar-imperatives", grammar: "imperatives" }
+  - decks: ["pa-grammar-imperatives", "pa-grammar-imperatives-sentences"]
+    words: 0
+    grammar: ["imperatives"]
     listening_passages:
       - { id: "class-instructions", text: { "en": "A teacher gives short instructions in class" } }
     reading_passages:
       - { id: "signs-and-rules", text: { "en": "Signs saying what to do and what not to do" } }
-  - planned: { id: "pa-grammar-past-continuous", grammar: "past-continuous" }
+  - decks: ["pa-grammar-past-continuous"]
+    words: 0
+    grammar: ["past-continuous"]
     listening_passages:
       - { id: "what-was-happening", text: { "en": "Saying what you were doing when the lights went out" } }
     reading_passages:
@@ -577,7 +597,9 @@ units:
     reading_passages:
       - { id: "park-signs", text: { "en": "Signs in a park" } }
   # The conjunctive ਕੇ (ke): ਖਾ ਕੇ (khā ke, "having eaten").
-  - planned: { id: "pa-grammar-conjunctive", grammar: "conjunctive" }
+  - decks: ["pa-grammar-conjunctive"]
+    words: 0
+    grammar: ["conjunctive"]
     listening_passages:
       - { id: "what-i-did-today", text: { "en": "Telling a day as one chain of actions" } }
     reading_passages:
@@ -603,7 +625,9 @@ units:
     milestone: "A2"
   # B1: the themes and grammar of the CEFR's B1. pa-slang joins the first
   # unit.
-  - planned: { id: "pa-registers", grammar: "registers", words: 25 }
+  - decks: ["pa-grammar-registers"]
+    words: 30
+    grammar: ["registers"]
     listening_passages:
       - { id: "two-ways-to-say-it", text: { "en": "The same request said to a friend, an elder and an officer" } }
     reading_passages:
@@ -621,7 +645,9 @@ units:
     reading_passages:
       - { id: "letter-to-a-friend", text: { "en": "A letter to a friend about worries and hopes" } }
   # The relative-correlative: ਜਿਹੜਾ ... ਉਹ (jihṛā ... uh), "the one who".
-  - planned: { id: "pa-grammar-relative", grammar: "relative" }
+  - decks: ["pa-grammar-relative"]
+    words: 0
+    grammar: ["relative"]
     listening_passages:
       - { id: "the-man-who-came", text: { "en": "Describing people by what they did: the one who came, the one who left" } }
     reading_passages:
@@ -640,12 +666,16 @@ units:
       - { id: "readers-letters", text: { "en": "Two short letters to a newspaper" } }
   # ਸਕਣਾ (sakṇā, "can"), ਪੈਣਾ (paiṇā, "must"), and ਮੈਂ ਜਾਣਾ ਹੈ (maĩ
   # jāṇā hai, "I have to go").
-  - planned: { id: "pa-grammar-can-must", grammar: "can-must", words: 1 }
+  - decks: ["pa-grammar-can-must"]
+    words: 1
+    grammar: ["can-must"]
     listening_passages:
       - { id: "can-you-come", text: { "en": "Asking a friend if they can come, and saying you have to work" } }
     reading_passages:
       - { id: "rules-notice", text: { "en": "A notice of what visitors can and must do" } }
-  - planned: { id: "pa-grammar-subjunctive", grammar: "subjunctive" }
+  - decks: ["pa-grammar-subjunctive"]
+    words: 0
+    grammar: ["subjunctive"]
     listening_passages:
       - { id: "making-suggestions", text: { "en": "Friends make suggestions and wishes: let us go, may it go well" } }
     reading_passages:
@@ -673,7 +703,9 @@ units:
       - { id: "at-the-office", text: { "en": "Asking an officer which document is needed" } }
     reading_passages:
       - { id: "form-instructions", text: { "en": "Instructions on an application form" } }
-  - planned: { id: "pa-grammar-purpose", grammar: "purpose" }
+  - decks: ["pa-grammar-purpose"]
+    words: 0
+    grammar: ["purpose"]
     listening_passages:
       - { id: "why-are-you-going", text: { "en": "Saying what you are going somewhere to do" } }
     reading_passages:
@@ -690,7 +722,9 @@ units:
       - { id: "job-interview", text: { "en": "A short job interview" } }
     reading_passages:
       - { id: "job-advert", text: { "en": "A job advert" } }
-  - planned: { id: "pa-grammar-before-after", grammar: "before-after" }
+  - decks: ["pa-grammar-before-after"]
+    words: 0
+    grammar: ["before-after"]
     listening_passages:
       - { id: "order-of-events", text: { "en": "Saying what happens before and after what" } }
     reading_passages:
@@ -758,7 +792,9 @@ units:
       - { id: "neighbours-and-friends", text: { "en": "Talking about neighbours and old friends" } }
     reading_passages:
       - { id: "thank-you-note", text: { "en": "A thank-you note to a neighbour" } }
-  - planned: { id: "pa-grammar-indefinites", grammar: "indefinites" }
+  - decks: ["pa-grammar-indefinites"]
+    words: 0
+    grammar: ["indefinites"]
     listening_passages:
       - { id: "someone-somewhere", text: { "en": "Talking about someone, something and somewhere" } }
     reading_passages:
@@ -775,7 +811,9 @@ units:
       - { id: "calling-for-help", text: { "en": "Calling for help after an accident" } }
     reading_passages:
       - { id: "safety-notice", text: { "en": "A safety notice in a building" } }
-  - planned: { id: "pa-grammar-emphasis", grammar: "emphasis" }
+  - decks: ["pa-grammar-emphasis"]
+    words: 0
+    grammar: ["emphasis"]
     listening_passages:
       - { id: "only-this-one", text: { "en": "Insisting on one choice" } }
     reading_passages:
@@ -792,7 +830,9 @@ units:
       - { id: "a-long-story", text: { "en": "A story told in a sequence of events" } }
     reading_passages:
       - { id: "short-story", text: { "en": "A short story with a turn" } }
-  - planned: { id: "pa-grammar-passive", grammar: "passive" }
+  - decks: ["pa-grammar-passive"]
+    words: 0
+    grammar: ["passive"]
     listening_passages:
       - { id: "it-was-done", text: { "en": "Saying what was done, without saying by whom" } }
     reading_passages:
@@ -809,7 +849,9 @@ units:
       - { id: "at-the-bank", text: { "en": "Opening an account at a bank counter" } }
     reading_passages:
       - { id: "bill-and-receipt", text: { "en": "A bill and a receipt" } }
-  - planned: { id: "pa-grammar-reported-speech", grammar: "reported-speech" }
+  - decks: ["pa-grammar-reported-speech"]
+    words: 0
+    grammar: ["reported-speech"]
     listening_passages:
       - { id: "he-said-that", text: { "en": "Telling someone what a third person said" } }
     reading_passages:
@@ -821,7 +863,9 @@ units:
     reading_passages:
       - { id: "book-blurb", text: { "en": "The back-cover blurb of a novel" } }
   # The habitual past: ਜਾਂਦਾ ਸੀ (jāndā sī, "used to go").
-  - planned: { id: "pa-grammar-habitual-past", grammar: "habitual-past" }
+  - decks: ["pa-grammar-habitual-past"]
+    words: 0
+    grammar: ["habitual-past"]
     listening_passages:
       - { id: "when-i-was-small", text: { "en": "Telling what you used to do when you were small" } }
     reading_passages:
@@ -833,7 +877,9 @@ units:
     reading_passages:
       - { id: "newspaper-feature", text: { "en": "A newspaper feature with a short interview" } }
   # ਤੁਸੀਂ (tusī̃) and ਜੀ (jī), and the plural of respect.
-  - planned: { id: "pa-grammar-honorifics", grammar: "honorifics" }
+  - decks: ["pa-grammar-honorifics"]
+    words: 0
+    grammar: ["honorifics"]
     listening_passages:
       - { id: "addressing-an-elder", text: { "en": "Speaking to an elder, a stranger and a friend" } }
     reading_passages:
