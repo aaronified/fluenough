@@ -1,0 +1,33 @@
+schema: 1
+id: "nb-daily-life-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8127"
+    target: "Barn trenger mye søvn."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #348350 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/348350)" }
+    bases: [{ word: "trenger", ref: "nb-0200" }]
+  - id: "nb-8128"
+    target: "Hold opp med å hvile albuene dine på bordet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1035120 by Tokkyun, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1035120)" }
+    bases: [{ word: "Hold", ref: "nb-0237" }, { word: "å", base: "å" }, { word: "albuene", ref: "nb-0780" }, { word: "dine", ref: "nb-0054" }, { word: "bordet", ref: "nb-0852" }]
+  - id: "nb-8129"
+    target: "Jeg trenger litt søvn."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2916795 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2916795)" }
+    bases: [{ word: "trenger", ref: "nb-0200" }]
+  - id: "nb-8130"
+    target: "Hva med å hvile litt?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2918183 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2918183)" }
+    bases: [{ word: "å", base: "å" }]

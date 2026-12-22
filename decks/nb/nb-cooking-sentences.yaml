@@ -1,0 +1,45 @@
+schema: 1
+id: "nb-cooking-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8170"
+    target: "Han skreller eplet sitt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1724771 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1724771)" }
+    bases: [{ word: "skreller", ref: "nb-2323" }, { word: "eplet", ref: "nb-0656" }, { word: "sitt", ref: "nb-0058" }]
+  - id: "nb-8171"
+    target: "Kjøttet var mørt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8154874 by vikvaering, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8154874)" }
+    bases: [{ word: "Kjøttet", ref: "nb-0645" }, { word: "var", ref: "nb-0177" }, { word: "mørt", ref: "nb-2337" }]
+  - id: "nb-8172"
+    target: "Skorpa spiser jeg ikke."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11926176 by vikvaering, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11926176)" }
+    bases: [{ word: "Skorpa", ref: "nb-2297" }, { word: "spiser", ref: "nb-0206" }]
+  - id: "nb-8173"
+    target: "De spises rå."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12576341 by elithyia, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12576341)" }
+    bases: [{ word: "spises", ref: "nb-0206" }]
+  - id: "nb-8174"
+    target: "Frukt er deilig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #14047495 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14047495)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8175"
+    target: "Pizzaen er deilig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #14060644 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14060644)" }
+    bases: [{ word: "Pizzaen", ref: "nb-0691" }, { word: "er", ref: "nb-0177" }]

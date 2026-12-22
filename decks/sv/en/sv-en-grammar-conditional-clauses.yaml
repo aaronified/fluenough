@@ -1,0 +1,31 @@
+schema: 1
+id: "sv-en-grammar-conditional-clauses"
+kind: "layer"
+core: "sv-grammar-conditional-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Conditional clauses with om"
+description: "Sentences with an om (if) clause and a main clause. Real sentences from Tatoeba. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Conditional clauses with om"
+  slot_name: "part"
+  slots:
+    "om clause": "the om clause (if)"
+    "main clause": "the main clause (the result)"
+  entries:
+    "t2082223": "\"If I were rich, I would go abroad.\" (Tatoeba sentence 2082223 by herrsilen, translation 241919 by CK, CC BY 2.0 FR)."
+    "t2188861": "\"If it is raining tomorrow, we stay at home.\" (Tatoeba sentence 2188861 by freddy1, translation 2188846 by freddy1, CC BY 2.0 FR)."
+    "t3786041": "\"If you don't eat, you die.\" (Tatoeba sentence 3786041 by herrsilen, translation 1538 by CK, CC BY 2.0 FR)."
+    "t2288304": "\"If you want to talk, talk.\" (Tatoeba sentence 2288304 by Tximist, translation 2042940 by CK, CC BY 2.0 FR)."
+    "t2173057": "\"If there are difficulties give me a call!\" (Tatoeba sentence 2173057 by freddy1, translation 2173051 by freddy1, CC BY 2.0 FR)."
+    "t5315864": "\"If that happens again, call me.\" (Tatoeba sentence 5315864 by Hacxjo, translation 5695964 by shea, CC BY 2.0 FR)."
+    "t4840282": "\"If the address changes, please contact us.\" (Tatoeba sentence 4840282 by Nour, translation 1926401 by dexique, CC BY 2.0 FR)."
+    "t5384875": "\"If your stomach hurts, drink herbal tea.\" (Tatoeba sentence 5384875 by JanErikJ, translation 5131456 by honestlang, CC BY 2.0 FR)."
+    "t2807024": "\"If you want to, call me this afternoon.\" (Tatoeba sentence 2807024 by Alex1975, translation 1440821 by CK, CC BY 2.0 FR)."
+    "t6779982": "\"If you want to be happy, be happy.\" (Tatoeba sentence 6779982 by SilasNordgren, translation 633561 by aandrusiak, CC BY 2.0 FR)."
+    "t1433537": "\"If you love me, you must also love my dog.\" (Tatoeba sentence 1433537 by arahlen, translation 4889807 by warrenbisch, CC BY 2.0 FR)."
+    "t1030667": "\"If you want to be free, destroy your television set.\" (Tatoeba sentence 1030667 by Batko, translation 1030659 by Batko, CC BY 2.0 FR)."
+    "t2202143": "\"I'd help you if I could.\" (Tatoeba sentence 2202143 by herrsilen, translation 1890844 by CK, CC BY 2.0 FR)."
+    "t11905582": "\"I'd get arrested if I did that.\" (Tatoeba sentence 11905582 by herrsilen, translation 6664286 by CK, CC BY 2.0 FR)."
+  notes: "English Wikipedia, Swedish grammar (revision 1385083823), section Verbs: \"The only subjunctive form widely used in everyday speech is vore, the past subjunctive of vara (\"to be\"). It is used as one way of expressing the conditional (\"would be\", \"were\"), but is optional.\" Each sentence is a real Swedish sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org), cut into its parts (the punctuation next to a cut may be left out of a cell) and not otherwise changed; its English is Tatoeba's translation. Cells left empty are not drilled. Not yet checked by a Swedish speaker: please report any mistake."

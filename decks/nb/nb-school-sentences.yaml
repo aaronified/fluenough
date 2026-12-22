@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-school-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8184"
+    target: "Han liker musikk veldig godt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #348324 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/348324)" }
+    bases: [{ word: "liker", ref: "nb-0198" }, { word: "godt", ref: "nb-0352" }]
+  - id: "nb-8185"
+    target: "Slå det opp i ordboken."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #348357 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/348357)" }
+    bases: [{ word: "i", base: "i" }, { word: "ordboken", ref: "nb-2377" }]
+  - id: "nb-8186"
+    target: "Han er flink i matematikk."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #354625 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/354625)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "i", base: "i" }]
+  - id: "nb-8187"
+    target: "Vi er i samme klasse."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #815856 by heranje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/815856)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "i", base: "i" }]
+  - id: "nb-8188"
+    target: "Det er et godt spørsmål."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1041598 by mangodurian, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1041598)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "et", base: "en" }, { word: "godt", ref: "nb-0352" }]
+  - id: "nb-8189"
+    target: "Hvilken klasse går du i?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1680893 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1680893)" }
+    bases: [{ word: "går", ref: "nb-0180" }, { word: "i", base: "i" }]
+  - id: "nb-8190"
+    target: "Det er en lang historie."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1682807 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1682807)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "en", base: "en" }]
+  - id: "nb-8191"
+    target: "Forfatteren har en vakker stil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1866228 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1866228)" }
+    bases: [{ word: "Forfatteren", ref: "nb-0601" }, { word: "har", ref: "nb-0178" }, { word: "en", base: "en" }]

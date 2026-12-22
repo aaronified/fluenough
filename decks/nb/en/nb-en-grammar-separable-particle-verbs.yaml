@@ -1,0 +1,23 @@
+schema: 1
+id: "nb-en-grammar-separable-particle-verbs"
+kind: "layer"
+core: "nb-grammar-separable-particle-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Particle verbs"
+description: "Verbs that go with a particle (a small word after the verb) and change meaning with it, in the forms Wiktionary lists. Not yet checked by a Norwegian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Particle verbs"
+  slot_name: "form"
+  slots:
+    "infinitive": "infinitive"
+    "present": "present"
+    "past": "simple past"
+  entries:
+    "ta-med": "ta med: to take along, bring"
+    "finne-opp": "finne opp: to invent, devise"
+    "staa-paa": "stå på: to be placed"
+    "laste-opp": "laste opp: to upload"
+    "laste-ned": "laste ned: to download"
+  notes: " Forms: English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22. Not yet checked by a Norwegian speaker: please report any mistake."

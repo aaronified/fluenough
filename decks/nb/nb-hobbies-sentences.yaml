@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-hobbies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8192"
+    target: "Jeg er ikke din dukke."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #364314 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/364314)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8193"
+    target: "Jeg liker ikke dette kameraet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #367494 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/367494)" }
+    bases: [{ word: "liker", ref: "nb-0198" }, { word: "kameraet", ref: "nb-2430" }]
+  - id: "nb-8194"
+    target: "Hun liker å spille tennis."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #378776 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/378776)" }
+    bases: [{ word: "liker", ref: "nb-0198" }, { word: "å", base: "å" }]
+  - id: "nb-8195"
+    target: "Jeg liker å spille piano."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #380904 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/380904)" }
+    bases: [{ word: "liker", ref: "nb-0198" }, { word: "å", base: "å" }]
+  - id: "nb-8196"
+    target: "Hvem sin gitar er dette?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #508819 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/508819)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8197"
+    target: "Her går alle på ski."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #512523 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/512523)" }
+    bases: [{ word: "går", ref: "nb-0180" }]
+  - id: "nb-8198"
+    target: "Det der er en dukke."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #515006 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/515006)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "en", base: "en" }]
+  - id: "nb-8199"
+    target: "Du trenger å trene mer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1035149 by Tokkyun, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1035149)" }
+    bases: [{ word: "trenger", ref: "nb-0200" }, { word: "å", base: "å" }]

@@ -1,0 +1,34 @@
+schema: 1
+id: "sv-en-grammar-definite-suffix"
+kind: "layer"
+core: "sv-grammar-definite-suffix"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The definite ending"
+description: "The definite form (the car, the cars) is an ending on the noun. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The definite ending"
+  slot_name: "form"
+  slots:
+    "indefinite singular": "a ... (singular)"
+    "definite singular": "the ... (singular)"
+    "indefinite plural": "plural"
+    "definite plural": "the ... (plural)"
+  entries:
+    "flicka": "flicka (en-word): girl."
+    "pojke": "pojke (en-word): boy."
+    "bil": "bil (en-word): car."
+    "katt": "katt (en-word): cat."
+    "hus": "hus (ett-word): house."
+    "bord": "bord (ett-word): table."
+    "aepple": "äpple (ett-word): apple."
+    "dag": "dag (en-word): day."
+    "hund": "hund (en-word): dog, a hound."
+    "stol": "stol (en-word): chair."
+    "rum": "rum (ett-word): room."
+    "oega": "öga (ett-word): eye."
+    "bok": "bok (en-word): book."
+    "traed": "träd (ett-word): a tree."
+    "foenster": "fönster (ett-word): window."
+  notes: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Swedish grammar (revision 1385083823), section Articles and definite forms: \"The definite article in Swedish is mostly expressed by a suffix on the head noun, while the indefinite article is a separate word preceding the noun.\" \"The definite article in the singular is generally the suffixes -en or -n for common nouns (e.g. flaskan \"the bottle\"), and -et or -t for neuter nouns (e.g. brevet \"the letter\").\" Not yet checked by a Swedish speaker: please report any mistake."
