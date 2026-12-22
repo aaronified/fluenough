@@ -17,7 +17,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "morgon", ref: "sv-0400" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "morgon", ref: "sv-0400" }]
   - id: "sv-8497"
     target: "i går"
     pos: "phrase"
@@ -25,7 +25,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "går", base: "går" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "går", base: "går" }]
   - id: "sv-8498"
     target: "en gång"
     pos: "phrase"
@@ -33,7 +33,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "en", ref: "sv-0009" }, { word: "gång", base: "gång" }]
+    bases: [{ word: "en", ref: "sv-0009" }, { word: "gång", ref: "sv-1657" }]
   - id: "sv-8499"
     target: "inte ens"
     pos: "phrase"
@@ -65,7 +65,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "kväll", ref: "sv-0402" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "kväll", ref: "sv-0402" }]
   - id: "sv-8503"
     target: "hela tiden"
     pos: "phrase"
@@ -81,7 +81,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "för", ref: "sv-0435" }, { word: "sent", base: "sen" }]
+    bases: [{ word: "för", base: "för" }, { word: "sent", ref: "sv-1768" }]
   - id: "sv-8505"
     target: "i tid"
     pos: "phrase"
@@ -89,7 +89,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "tid", ref: "sv-0392" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "tid", ref: "sv-0392" }]
   - id: "sv-8506"
     target: "en del"
     pos: "phrase"
@@ -113,7 +113,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "till", ref: "sv-0420" }, { word: "slut", ref: "sv-0205" }]
+    bases: [{ word: "till", ref: "sv-0420" }, { word: "slut", ref: "sv-3104" }]
   - id: "sv-8509"
     target: "i morse"
     ipa: "ɪˈmɔrse"
@@ -122,7 +122,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "morse", base: "morse" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "morse", base: "morse" }]
   - id: "sv-8510"
     target: "till och med"
     pos: "phrase"
@@ -138,7 +138,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "där", ref: "sv-0253" }, { word: "borta", base: "borta" }]
+    bases: [{ word: "där", ref: "sv-0253" }, { word: "borta", ref: "sv-0293" }]
   - id: "sv-8512"
     target: "i stället"
     pos: "phrase"
@@ -146,7 +146,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "stället", base: "ställe" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "stället", base: "ställe" }]
   - id: "sv-8513"
     target: "helt enkelt"
     pos: "phrase"
@@ -162,7 +162,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "någon", ref: "sv-0065" }, { word: "gång", base: "gång" }]
+    bases: [{ word: "någon", ref: "sv-0065" }, { word: "gång", ref: "sv-1657" }]
   - id: "sv-8515"
     target: "i natt"
     pos: "phrase"
@@ -170,7 +170,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "natt", ref: "sv-0403" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "natt", ref: "sv-0403" }]
   - id: "sv-8516"
     target: "länge sedan"
     pos: "phrase"
@@ -186,7 +186,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "år", ref: "sv-0399" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "år", ref: "sv-0399" }]
   - id: "sv-8518"
     target: "varje gång"
     pos: "phrase"
@@ -194,7 +194,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "varje", ref: "sv-0300" }, { word: "gång", base: "gång" }]
+    bases: [{ word: "varje", ref: "sv-0300" }, { word: "gång", ref: "sv-1657" }]
   - id: "sv-8519"
     target: "en hel del"
     pos: "phrase"
@@ -226,7 +226,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "alla", base: "all" }, { word: "fall", base: "fall" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "alla", base: "all" }, { word: "fall", base: "fall" }]
   - id: "sv-8523"
     target: "så gott som"
     pos: "phrase"
@@ -258,7 +258,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "övermorgon", base: "övermorgon" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "övermorgon", base: "övermorgon" }]
   - id: "sv-8527"
     target: "på riktigt"
     pos: "phrase"
@@ -282,7 +282,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "fjol", base: "fjol" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "fjol", base: "fjol" }]
   - id: "sv-8530"
     target: "på sistone"
     ipa: "poːˈsɪsˌtɔnɛ"
@@ -331,7 +331,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "stort", ref: "sv-0324" }, { word: "sett", ref: "sv-0163" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "stort", ref: "sv-0324" }, { word: "sett", ref: "sv-0163" }]
   - id: "sv-8536"
     target: "hur som helst"
     pos: "phrase"
@@ -371,7 +371,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "om", ref: "sv-0425" }, { word: "och", ref: "sv-0005" }, { word: "igen", ref: "sv-0281" }]
+    bases: [{ word: "om", base: "om" }, { word: "och", ref: "sv-0005" }, { word: "igen", ref: "sv-0281" }]
   - id: "sv-8541"
     target: "nu för tiden"
     pos: "phrase"
@@ -403,7 +403,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "med", ref: "sv-0423" }, { word: "en", ref: "sv-0009" }, { word: "gång", base: "gång" }]
+    bases: [{ word: "med", ref: "sv-0423" }, { word: "en", ref: "sv-0009" }, { word: "gång", ref: "sv-1657" }]
   - id: "sv-8545"
     target: "i själva verket"
     pos: "phrase"
@@ -411,7 +411,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "själva", ref: "sv-0067" }, { word: "verket", base: "verk" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "själva", ref: "sv-0067" }, { word: "verket", base: "verk" }]
   - id: "sv-8546"
     target: "på väg"
     pos: "phrase"
@@ -427,7 +427,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "närheten", base: "närhet" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "närheten", base: "närhet" }]
   - id: "sv-8548"
     target: "på vägen"
     pos: "phrase"
@@ -459,7 +459,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "förväg", base: "förväg" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "förväg", base: "förväg" }]
   - id: "sv-8552"
     target: "i vägen"
     pos: "phrase"
@@ -467,7 +467,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "vägen", ref: "sv-0565" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "vägen", ref: "sv-0565" }]
   - id: "sv-8553"
     target: "i längden"
     pos: "phrase"
@@ -475,7 +475,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "längden", base: "längd" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "längden", base: "längd" }]
   - id: "sv-8554"
     target: "trots allt"
     pos: "phrase"
@@ -499,7 +499,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "genomsnitt", base: "genomsnitt" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "genomsnitt", base: "genomsnitt" }]
   - id: "sv-8557"
     target: "i praktiken"
     pos: "phrase"
@@ -507,7 +507,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "praktiken", base: "praktik" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "praktiken", base: "praktik" }]
   - id: "sv-8558"
     target: "i efterhand"
     pos: "phrase"
@@ -515,7 +515,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "efterhand", base: "efterhand" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "efterhand", base: "efterhand" }]
   - id: "sv-8559"
     target: "på sin höjd"
     pos: "phrase"
@@ -531,7 +531,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "för", ref: "sv-0435" }, { word: "en", ref: "sv-0009" }, { word: "gångs", base: "gång" }, { word: "skull", base: "skull" }]
+    bases: [{ word: "för", ref: "sv-0435" }, { word: "en", ref: "sv-0009" }, { word: "gångs", ref: "sv-1657" }, { word: "skull", base: "skull" }]
   - id: "sv-8561"
     target: "i ett"
     pos: "phrase"
@@ -539,4 +539,4 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "i", base: "i" }, { word: "ett", ref: "sv-0108" }]
+    bases: [{ word: "i", ref: "sv-3200" }, { word: "ett", ref: "sv-0108" }]
