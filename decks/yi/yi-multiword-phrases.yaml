@@ -36,7 +36,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "וויי", ref: "yi-1192" }, { word: "מיר", ref: "yi-0047" }]
+    bases: [{ word: "וויי", ref: "yi-1192" }]
   - id: "yi-9292"
     target: "וויי איז צו מיר"
     reading: "vey iz tsu mir"
@@ -45,7 +45,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "וויי", ref: "yi-1192" }, { word: "צו", ref: "yi-0208" }, { word: "מיר", ref: "yi-0047" }]
+    bases: [{ word: "וויי", ref: "yi-1192" }]
   - id: "yi-9293"
     target: "ווינד איז מיר"
     reading: "vind iz mir"
@@ -54,7 +54,6 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "מיר", ref: "yi-0047" }]
   - id: "yi-9294"
     target: "אַ בראָך איז מיר"
     reading: "a brokh iz mir"
@@ -63,7 +62,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "בראָך", ref: "yi-1218" }, { word: "מיר", ref: "yi-0047" }]
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }]
   - id: "yi-9295"
     target: "אַ קלאָג איז מיר"
     reading: "a klog iz mir"
@@ -72,7 +71,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "קלאָג", base: "קלאָג", reading: "klog" }, { word: "מיר", ref: "yi-0047" }]
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "קלאָג", base: "קלאָג", reading: "klog" }]
   - id: "yi-9296"
     target: "עליו השלום"
     reading: "olev hasholem"
@@ -89,7 +88,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "איך", ref: "yi-0003" }, { word: "האָב", ref: "yi-2939" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "קשיא", ref: "yi-3072" }]
+    bases: [{ word: "איך", ref: "yi-0003" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "קשיא", ref: "yi-3072" }]
   - id: "yi-9298"
     target: "איך האָב אַ פֿראַגע"
     reading: "ikh hob a frage"
@@ -98,7 +97,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "איך", ref: "yi-0003" }, { word: "האָב", ref: "yi-2939" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "פֿראַגע", ref: "yi-1323" }]
+    bases: [{ word: "איך", ref: "yi-0003" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "פֿראַגע", ref: "yi-1323" }]
   - id: "yi-9299"
     target: "זײַ געזונט"
     reading: "zay gezunt"
@@ -107,7 +106,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "זײַ", ref: "yi-0049" }, { word: "געזונט", ref: "yi-0260" }]
+    bases: [{ word: "געזונט", ref: "yi-0260" }]
   - id: "yi-9300"
     target: "שלום עליכם"
     reading: "sholem aleykhem"
@@ -134,7 +133,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "איך", ref: "yi-0003" }, { word: "האָב", ref: "yi-2939" }, { word: "דיך", ref: "yi-3224" }, { word: "ליב", ref: "yi-0292" }]
+    bases: [{ word: "איך", ref: "yi-0003" }, { word: "ליב", ref: "yi-0292" }]
   - id: "yi-9303"
     target: "גיי אין דר׳ערד"
     reading: "gey in dr'erd"
@@ -152,7 +151,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "איך", ref: "yi-0003" }, { word: "הייס", ref: "yi-0242" }]
+    bases: [{ word: "איך", ref: "yi-0003" }]
   - id: "yi-9305"
     target: "ברוך השם"
     reading: "borekh hashem"
@@ -216,15 +215,6 @@ cards:
     notes:
       - { id: "u1", kind: "usage" }
     bases: [{ word: "דאָ", ref: "yi-0176" }]
-  - id: "yi-9312"
-    target: "אַ רענדל אַראָפּ, אַ רענדל אַרויף"
-    reading: "a rendl arop"
-    pos: "phrase"
-    level: "B1"
-    modes: ["recognition", "production", "listening"]
-    notes:
-      - { id: "u1", kind: "usage" }
-    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "רענדל", base: "רענדל", reading: "rendl" }, { word: "אַראָפּ", ref: "yi-0203" }, { word: "אַרויף", ref: "yi-0202" }]
   - id: "yi-9313"
     target: "און אַזוי ווײַטער"
     reading: "un azoy vayter"
@@ -278,7 +268,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "און", ref: "yi-0005" }, { word: "דאָס", ref: "yi-0068" }, { word: "גלײַכן", ref: "yi-1585" }]
+    bases: [{ word: "און", ref: "yi-0005" }, { word: "דאָס", ref: "yi-0068" }]
   - id: "yi-9319"
     target: "אַ לונג און לעבער אויף דער נאָז"
     reading: "a lung un leber oyf der noz"
@@ -314,7 +304,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "גאָט", ref: "yi-3040" }, { word: "צו", ref: "yi-0208" }]
+    bases: [{ word: "גאָט", ref: "yi-3040" }]
   - id: "yi-9323"
     target: "אַ לעבן אויף דײַן קאָפּ"
     reading: "a lebn oyf dayn kop"
@@ -332,7 +322,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "רוח", ref: "yi-1155" }, { word: "אין", ref: "yi-0330" }, { word: "דײַן", ref: "yi-0062" }, { word: "אַרײַן", ref: "yi-0201" }]
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "אין", ref: "yi-0330" }, { word: "דײַן", ref: "yi-0062" }, { word: "אַרײַן", ref: "yi-0201" }]
   - id: "yi-9325"
     target: "אַ גוטן אָוונט"
     reading: "a gutn ovnt"
@@ -350,7 +340,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "דער", base: "דער", reading: "der" }, { word: "עולם", ref: "yi-1727" }, { word: "אַ", base: "אַ", reading: "a" }, { word: "גולם", ref: "yi-2318" }]
+    bases: [{ word: "דער", base: "דער", reading: "der" }, { word: "אַ", base: "אַ", reading: "a" }]
   - id: "yi-9327"
     target: "וואָס מאַכסטו"
     reading: "vos makhstu?"
@@ -368,7 +358,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "וואָס", ref: "yi-0032" }, { word: "מאַכט", ref: "yi-2334" }, { word: "איר", ref: "yi-0048" }]
+    bases: [{ word: "וואָס", ref: "yi-0032" }, { word: "איר", ref: "yi-0048" }]
   - id: "yi-9329"
     target: "ביז הונדערט און צוואַנציק"
     reading: "biz hundert un tsvantsik"
@@ -475,7 +465,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "רוח", ref: "yi-1155" }, { word: "אין", ref: "yi-0330" }, { word: "דײַן", ref: "yi-0062" }, { word: "אַרײַן", ref: "yi-0201" }]
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "אין", ref: "yi-0330" }, { word: "דײַן", ref: "yi-0062" }, { word: "אַרײַן", ref: "yi-0201" }]
   - id: "yi-9341"
     target: "ברוך שפּטרני"
     reading: "borekh shepotrane"
@@ -493,7 +483,6 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "נו", base: "נו", reading: "nu" }]
   - id: "yi-9343"
     target: "אַ פֿריילעכן פּסח"
     reading: "a freylekhn peysekh"
@@ -529,7 +518,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "אַ", base: "אַ", reading: "a" }, { word: "בראָך", ref: "yi-1218" }]
+    bases: [{ word: "אַ", base: "אַ", reading: "a" }]
   - id: "yi-9347"
     target: "יישר כּוח"
     reading: "yasher koyekh"
@@ -556,7 +545,6 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "זײַ", ref: "yi-0049" }, { word: "מיר", ref: "yi-0047" }]
   - id: "yi-9350"
     target: "עס טוט מיר לײַד"
     reading: "es tut mir layd"
@@ -565,7 +553,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "עס", ref: "yi-0046" }, { word: "טוט", ref: "yi-0145" }, { word: "מיר", ref: "yi-0047" }, { word: "לײַד", ref: "yi-2029" }]
+    bases: [{ word: "עס", ref: "yi-0046" }, { word: "טוט", ref: "yi-0145" }, { word: "לײַד", ref: "yi-2029" }]
   - id: "yi-9351"
     target: "אָן צאָל"
     reading: "on tsol"
@@ -673,7 +661,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "נאַס", ref: "yi-0265" }, { word: "ווי", ref: "yi-0037" }, { word: "די", base: "די", reading: "di" }, { word: "אין", ref: "yi-0330" }, { word: "ים", ref: "yi-0598" }, { word: "סוף", ref: "yi-3065" }]
+    bases: [{ word: "נאַס", ref: "yi-0265" }, { word: "די", base: "די", reading: "di" }, { word: "אין", ref: "yi-0330" }, { word: "ים", ref: "yi-0598" }]
   - id: "yi-9363"
     target: "שווער ווי קריעת־ים־סוף"
     reading: "shver vi kriyes-yam-suf"
@@ -682,7 +670,6 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "שווער", ref: "yi-0245" }, { word: "ווי", ref: "yi-0037" }]
   - id: "yi-9364"
     target: "נישט צו דערגרייכן"
     reading: "nisht tsu dergreykhn"
@@ -691,7 +678,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "נישט", base: "נישט", reading: "nisht" }, { word: "צו", ref: "yi-0208" }]
+    bases: [{ word: "נישט", base: "נישט", reading: "nisht" }]
   - id: "yi-9365"
     target: "כּל הקודם זכה"
     reading: "kol hakoydem zokhe"
@@ -708,7 +695,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "האָבן", ref: "yi-0140" }, { word: "צו", ref: "yi-0208" }, { word: "טאָן", ref: "yi-0145" }, { word: "מיט", ref: "yi-0342" }]
+    bases: [{ word: "האָבן", ref: "yi-0140" }, { word: "טאָן", ref: "yi-0145" }, { word: "מיט", ref: "yi-0342" }]
   - id: "yi-9367"
     target: "ס׳טוט מיר וויי דער קאָפּ"
     reading: "s'tut mir vey der kop"
@@ -717,7 +704,7 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "מיר", ref: "yi-0047" }, { word: "וויי", ref: "yi-1192" }, { word: "דער", base: "דער", reading: "der" }, { word: "קאָפּ", ref: "yi-0549" }]
+    bases: [{ word: "וויי", ref: "yi-1192" }, { word: "דער", base: "דער", reading: "der" }, { word: "קאָפּ", ref: "yi-0549" }]
   - id: "yi-9368"
     target: "אײַ אײַ אײַ"
     reading: "ay ay ay"
@@ -726,7 +713,6 @@ cards:
     modes: ["recognition", "production", "listening"]
     notes:
       - { id: "u1", kind: "usage" }
-    bases: [{ word: "אײַ", ref: "yi-0465" }]
   - id: "yi-9369"
     target: "טפֿו זאָל ער ווערן"
     reading: "tfu zol er vern"
