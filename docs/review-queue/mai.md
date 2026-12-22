@@ -50,6 +50,12 @@ Questions about a unit or the whole course:
 | course-wide | mai-sound-differences | unit: Only six new words fit the pairs (डोर ताग गौर बड़ बाढ़ि धार); the other four planned words are cards of other units | MAI-wave1b | 2026-12-04 |
 | course-wide | all units | unit: No set cards (pronouns, question words, numbers, days, conjunctions, postpositions) are written yet | MAI-wave1b | 2026-12-04 |
 | course-wide | mai-pronouns, mai-grammar-needs | note: The form of तोँ with verbs (छह or छेँ) is not confirmed, so examples with तोँ avoid a verb for it | MAI-wave1b | 2026-12-04 |
+| course-wide | word decks mai-0774 to mai-0848 | meaning: These words and English meanings come from Wiktionary (many from translation tables of English entries), with no example sentences; confirm each is the everyday Maithili word | MAI-words2 | 2026-12-22 |
+| course-wide | mai-situations | missing phrase: The sheets reuse phrasebook cards; no open source has Maithili phrases for taxi, shop, doctor, bank or emergency beyond them | MAI-words2 | 2026-12-22 |
+
+## Full text of shortened or merged concerns
+
+- mai-0761 word (2026-12-04): कए, कऽ or करि for the short form of करब is not settled; the verified facts choose कऽ रहल, but the engine has no reading for the avagraha ऽ, so the card teaches कए रहल
 
 Facets of single cards:
 
@@ -63,7 +69,7 @@ Facets of single cards:
 | mai-0727 | mai-grammar-nouns | word | Using लग for "I have" is composed from the grammar, not found in a source | MAI-wave1b | 2026-12-04 |
 | mai-0689 | mai-grammar-be | word | छल for the plain past and छलाह for a respected man are confirmed; the first-person past is not taught | MAI-wave1b | 2026-12-04 |
 | mai-0758 | mai-grammar-continuous | word | The short form in -इ before रहल comes from a grammar book and Wikipedia, not from speech | MAI-wave1b | 2026-12-04 |
-| mai-0761 | mai-grammar-continuous | word | कए, कऽ or करि for the short form of करब is not settled; the verified facts choose कऽ रहल, but the engine has no reading for the avagraha ऽ, so the card teaches कए रहल | MAI-wave1b | 2026-12-04 |
+| mai-0761 | mai-grammar-continuous | word | short form of करब (कए, कऽ, करि) unsettled; facts say कऽ रहल but engine can't read ऽ, so card has कए रहल | MAI-wave1b | 2026-12-04 |
 | mai-0655 | mai-grammar-classifiers | meaning | गोट and गोटे are both seen; confirm which counts people | MAI-wave1b | 2026-12-04 |
 | mai-0656 | mai-grammar-classifiers | meaning | Seen once after a number in Wikipedia; confirm the use | MAI-wave1b | 2026-12-04 |
 | mai-0600 | mai-script-letters | ipa | The engine reads श and ष as s; confirm for standard Maithili | MAI-wave1b | 2026-12-04 |
@@ -72,6 +78,13 @@ Facets of single cards:
 | mai-0074 | mai-family | word | छथि is used for my sister, who may be younger than the speaker; confirm अछि or छथि | MAI-wave1 | 2026-12-04 |
 | mai-0086 | mai-family | word | छथि is used for my wife; confirm अछि or छथि | MAI-wave1 | 2026-12-04 |
 | mai-0045 | mai-pronouns | word | अहाँकेँ is written joined here but अहाँ केँ apart in the grammar decks; confirm one spelling | MAI-wave1 | 2026-12-04 |
-| mai-1200 | mai-culture-1 to 4 | word | The 72 culture cards (mai-1200 to mai-1271) use Maithili Wikipedia article titles as the word; confirm each title is natural Maithili, not a Hindi or Nepali spelling | MAI-culture | 2026-12-22 |
+| mai-1200 | mai-culture-1 | word | Culture card words are Maithili Wikipedia titles; confirm they are natural Maithili, not Hindi or Nepali spellings | MAI-culture | 2026-12-22 |
 | mai-1211 | mai-culture-1 | meaning | बरसाति is linked to the English article Vata Purnima, whose first sentence does not mention Mithila; confirm the link | MAI-culture | 2026-12-22 |
 | mai-1257 | mai-culture-4 | word | The title is the sub-metropolitan city's name (जनकपुर उपमहानगरपालिका); confirm whether to teach जनकपुर alone | MAI-culture | 2026-12-22 |
+| mai-1268 | mai-culture-4 | meaning | The title means an ancient seat of learning, but the English sentence describes Sanskrit and Vedic learning in Mithila | MAI-culture | 2026-12-22 |
+| mai-0776 | mai-weather | word | The source lists it as a verb meaning drizzle or light rain; taught as a noun | MAI-words2 | 2026-12-22 |
+| mai-0777 | mai-weather | meaning | घूर and अलाव for bonfire, and whether घूड़ि and घुड़ारी are forms of घूर, are unconfirmed | MAI-words2 | 2026-12-22 |
+| mai-0819 | mai-relationships | meaning | How तोह differs from तोँ in respect and use is unconfirmed | MAI-words2 | 2026-12-22 |
+| mai-0820 | mai-relationships | meaning | The respect level of हिनि and हुनि is unconfirmed | MAI-words2 | 2026-12-22 |
+| mai-0832 | mai-history | meaning | Whether this word is in real use is unconfirmed | MAI-words2 | 2026-12-22 |
+| mai-0834 | mai-arts | meaning | Whether this borrowed word is in real use is unconfirmed | MAI-words2 | 2026-12-22 |

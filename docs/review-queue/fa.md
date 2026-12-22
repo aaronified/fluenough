@@ -2,11 +2,40 @@
 
 Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). Rows are removed when a reviewer settles the card.
 
+## Unit-level, course-wide and non-card rows (moved out of the facet table)
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| course-wide | all new units | [reading] Readings write every vowel; an acute marks a finite verb's first syllable or a host before a clitic (míkonam, xúbam); confirm | FA-100 | 2026-12-01 |
+| course-wide | all new units | [ipa] IPA comes from the fa engine (Tehran standard, last-syllable stress), not by hand; the older phrasebook cards still carry hand-written IPA | FA-100 | 2026-12-01 |
+| unit-level | fa-script-letters (fa-0300 to fa-0331) | [reading] A consonant letter reads as the consonant plus a (ba, ta); the letter's name is in the English layer; confirm the scheme | FA-100 | 2026-12-01 |
+| unit-level | sound-differences: fa-grammar-vowel-length | Short a against long â is taught as a difference of length; Tehran speech also differs in quality | FA-100 | 2026-12-01 |
+| course-wide | fa-grammar-ezafe-sentences (fa-4000 to fa-4014) | [example] Sentences are composed from fixed frames (X-e Y injâ ast); some are odd (the water of the house) | FA-100 | 2026-12-01 |
+| unit-level | fa-grammar-be-clitic | Clitics are unstressed, so the stress stays on the adjective (xúbam, bozórgam); confirm for each row | FA-100 | 2026-12-01 |
+| unit-level | fa-grammar-present | Forms are the written standard read as written (míravam); Tehran speech says míram; decide the course register | FA-100 | 2026-12-01 |
+| unit-level | fa-grammar-present-stems | The present stem of raftan is written ro and read rav before an ending; check it | FA-100 | 2026-12-01 |
+| course-wide | A2/B1 word units (fa-5000 to fa-6142) | [reading] Readings are Wiktionary's Iranian (Tehran) romanisation of each entry, with ā written â and ġ written q; not confirmed by a Persian speaker (the ezafe-free single-word entries only) | FA-200 | 2026-12-17 |
+| course-wide | A2/B1 word units (fa-5000 to fa-6142) | [meaning] Each meaning is the first sense Wiktionary gives for the headword; some are narrow or literary senses of a homograph and a reviewer should drop or reword any a learner would not meet | FA-200 | 2026-12-17 |
+| course-wide | grammar units (fa-grammar-simple-past to fa-grammar-reported-speech, sentences fa-8000 to fa-8105) | [reading] Verb stress marks follow Wiktionary's tables and English Wikipedia (past: syllable before the ending; subjunctive and imperative: first syllable; negative na- stressed); the imperative of رفتن is read bóro as Wikipedia gives it, where Wiktionary's table has bérav; confirm | FA-210 | 2026-12-17 |
+| course-wide | fa-grammar-compound-verbs and the compound verbs in the sentences | [reading] The light verb takes a grave accent (no stress) and the word before it the default last-syllable stress, as the engine and Wikipedia describe; confirm for the present and future forms | FA-210 | 2026-12-17 |
+| course-wide | grammar sentences (fa-8000 to fa-8105) | [reading] Sentence readings join Wiktionary's Iranian romanisation of each word; the ezafe is marked by hand after each noun that Wikipedia's rule joins to the next word; confirm the ezafe and the readings of names (tâm, mâri) | FA-210 | 2026-12-17 |
+| course-wide | fa-grammar-relative-clauses, fa-grammar-conditional-clauses, fa-grammar-reported-speech | Thin units: real Tatoeba sentences cut at که or after the if-clause, with the rules English Wikipedia states; no table of the real, possible and unreal conditional types was read | FA-210 | 2026-12-17 |
+| course-wide | fa-culture-1 to fa-culture-3 (fa-7000 to fa-7118) | [reading] Readings of the quatrains and couplets are written by hand in the course romanisation as Tehran readings of the written classical text (no finite-verb stress marks; geminates and ezafe set by hand); the engine only derives ipa from them; confirm | FA-300 | 2026-12-17 |
+| course-wide | fa-culture-1, fa-culture-2 (fa-7000 to fa-7025) | [source] Each Persian quatrain is matched to the FitzGerald stanza by reading Heron-Allen's literal rendering of the Persian ruba'i against the Foroughi and Ghani text line by line; a Persian reader should confirm each pairing | FA-300 | 2026-12-17 |
+| course-wide | fa-culture-1 to fa-culture-3, fa-proverbs-1 to fa-proverbs-3 | [meaning] Every word meaning is a Wiktionary gloss copied exactly from the kaikki dump (labels such as archaic or poetic included), picked by hand among the entry's senses; a card needing a word with no entry or no fitting sense was left out | FA-300 | 2026-12-17 |
+| course-wide | fa-proverbs-1 to fa-proverbs-3 (fa-7500 to fa-7518) | [reading] Readings follow the Tehran romanisation of each Wiktionary entry; the Shahnameh line (fa-7500) is read bovad as Wiktionary's classical form buwad, where the written بود is also read bud | FA-300 | 2026-12-17 |
+| unit-level | fa-culture-1 | [fa-7010, fa-7017, text] One semicolon is added after a sentence mark in each of these English lines because the validator rejects an English meaning with a sentence break and no semicolon; it is punctuation only, the words are as published | FA-300 | 2026-12-17 |
+| course-wide | recommendations | [meaning] Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
+| course-wide | recommendations | [meaning] Persepolis is listed in fr, not here: the original is French and the Persian edition is not a learner route | RECO-2 | 2026-12-17 |
+
+## Full text of shortened or merged concerns
+
+- fa-0411 example (2026-12-01): vaqt-e to xub ast? is meant as is your time good, said to a friend; check it is natural
+
+## Facet rows (add new rows to this table)
+
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
-| course-wide | all new units | reading | Readings write every vowel; an acute marks a finite verb's first syllable or a host before a clitic (míkonam, xúbam); confirm | FA-100 | 2026-12-01 |
-| course-wide | all new units | ipa | IPA comes from the fa engine (Tehran standard, last-syllable stress), not by hand; the older phrasebook cards still carry hand-written IPA | FA-100 | 2026-12-01 |
-| unit-level | fa-script-letters (fa-0300 to fa-0331) | reading | A consonant letter reads as the consonant plus a (ba, ta); the letter's name is in the English layer; confirm the scheme | FA-100 | 2026-12-01 |
 | fa-0320 | fa-script-letters | ipa | The engine has no symbol for a bare glottal stop, so the card reads a' and gets æʔ; ʔ alone would be better | FA-100 | 2026-12-01 |
 | fa-0389 | fa-script-vowel-marks | ipa | Hamza reads a' and gets æʔ for the same reason as the letter ʿeyn | FA-100 | 2026-12-01 |
 | fa-0391 | fa-script-vowel-marks | reading | The ey card uses the word xeyr to show the diphthong; check that a word on a mark card is acceptable | FA-100 | 2026-12-01 |
@@ -14,17 +43,12 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-0404 | sound-differences | example | yek sâniye, lotfan is composed from first-words frames; check it is natural | FA-100 | 2026-12-01 |
 | fa-0408 | sound-differences | ipa | Stress on the last syllable (zaʿif) is the engine's default; confirm | FA-100 | 2026-12-01 |
 | fa-0410 | sound-differences | meaning | xâb is glossed sleep, asleep, dream; check the learner sense | FA-100 | 2026-12-01 |
-| fa-0411 | sound-differences | example | vaqt-e to xub ast? is meant as is your time good, said to a friend; check it is natural | FA-100 | 2026-12-01 |
+| fa-0411 | sound-differences | example | vaqt-e to xub ast is meant as 'is your time good' to a friend; check it is natural | FA-100 | 2026-12-01 |
 | fa-0417 | sound-differences | note | The note says that calling a person xar is an insult; check the register | FA-100 | 2026-12-01 |
-| unit-level | sound-differences: fa-grammar-vowel-length | unit | Short a against long â is taught as a difference of length; Tehran speech also differs in quality | FA-100 | 2026-12-01 |
-| course-wide | fa-grammar-ezafe-sentences (fa-4000 to fa-4014) | example | Sentences are composed from fixed frames (X-e Y injâ ast); some are odd (the water of the house) | FA-100 | 2026-12-01 |
 | fa-4002 | fa-grammar-ezafe | note | xâne bozorg ast against xâne-ye bozorg shows the unwritten ezafe; check the contrast is stated right | FA-100 | 2026-12-01 |
 | fa-4056 | fa-grammar-plurals-definiteness | note | Singular noun after a number with a plural verb (do bačče hastand); check it is natural | FA-100 | 2026-12-01 |
 | fa-4059 | fa-grammar-plurals-definiteness | reading | The -i after a vowel is read -yi (bačče-yi); confirm the glide | FA-100 | 2026-12-01 |
 | fa-4062 | fa-grammar-plurals-definiteness | note | The râ sentences use present verbs taught later (míxoram); the object marker has its own later unit | FA-100 | 2026-12-01 |
-| unit-level | fa-grammar-be-clitic | unit | Clitics are unstressed, so the stress stays on the adjective (xúbam, bozórgam); confirm for each row | FA-100 | 2026-12-01 |
-| unit-level | fa-grammar-present | unit | Forms are the written standard read as written (míravam); Tehran speech says míram; decide the course register | FA-100 | 2026-12-01 |
-| unit-level | fa-grammar-present-stems | unit | The present stem of raftan is written ro and read rav before an ending; check it | FA-100 | 2026-12-01 |
 | fa-4158 | fa-grammar-present | note | kâr míkonam is called a compound verb; the unit for compound verbs comes later | FA-100 | 2026-12-01 |
 | fa-0101 | first-words | ipa | The engine reads bale as bæˈle (stress on the last syllable); the old hand-written IPA said beˈle | FA-130 | 2026-12-01 |
 | fa-0115 | first-words | ipa | bačče has a geminate: the engine gives bætʃˈtʃe where the old IPA had a single tʃ | FA-130 | 2026-12-01 |
@@ -99,16 +123,3 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-2297 | food | note | Note says gilâs came from Greek with k turned to g; confirm, and the link to gelâs glass | FA-140 | 2026-12-01 |
 | fa-2158 | work | note | Note says mohandes is also a polite title before a name, like doktor; check the register | FA-140 | 2026-12-01 |
 | fa-2002 | location | note | Note adds that the spelling also writes dowr, a turn; check this second reading is worth a learner's note | FA-140 | 2026-12-01 |
-| course-wide | A2/B1 word units (fa-5000 to fa-6142) | reading | Readings are Wiktionary's Iranian (Tehran) romanisation of each entry, with ā written â and ġ written q; not confirmed by a Persian speaker (the ezafe-free single-word entries only) | FA-200 | 2026-12-17 |
-| course-wide | A2/B1 word units (fa-5000 to fa-6142) | meaning | Each meaning is the first sense Wiktionary gives for the headword; some are narrow or literary senses of a homograph and a reviewer should drop or reword any a learner would not meet | FA-200 | 2026-12-17 |
-| course-wide | grammar units (fa-grammar-simple-past to fa-grammar-reported-speech, sentences fa-8000 to fa-8105) | reading | Verb stress marks follow Wiktionary's tables and English Wikipedia (past: syllable before the ending; subjunctive and imperative: first syllable; negative na- stressed); the imperative of رفتن is read bóro as Wikipedia gives it, where Wiktionary's table has bérav; confirm | FA-210 | 2026-12-17 |
-| course-wide | fa-grammar-compound-verbs and the compound verbs in the sentences | reading | The light verb takes a grave accent (no stress) and the word before it the default last-syllable stress, as the engine and Wikipedia describe; confirm for the present and future forms | FA-210 | 2026-12-17 |
-| course-wide | grammar sentences (fa-8000 to fa-8105) | reading | Sentence readings join Wiktionary's Iranian romanisation of each word; the ezafe is marked by hand after each noun that Wikipedia's rule joins to the next word; confirm the ezafe and the readings of names (tâm, mâri) | FA-210 | 2026-12-17 |
-| course-wide | fa-grammar-relative-clauses, fa-grammar-conditional-clauses, fa-grammar-reported-speech | unit | Thin units: real Tatoeba sentences cut at که or after the if-clause, with the rules English Wikipedia states; no table of the real, possible and unreal conditional types was read | FA-210 | 2026-12-17 |
-| course-wide | fa-culture-1 to fa-culture-3 (fa-7000 to fa-7118) | reading | Readings of the quatrains and couplets are written by hand in the course romanisation as Tehran readings of the written classical text (no finite-verb stress marks; geminates and ezafe set by hand); the engine only derives ipa from them; confirm | FA-300 | 2026-12-17 |
-| course-wide | fa-culture-1, fa-culture-2 (fa-7000 to fa-7025) | source | Each Persian quatrain is matched to the FitzGerald stanza by reading Heron-Allen's literal rendering of the Persian ruba'i against the Foroughi and Ghani text line by line; a Persian reader should confirm each pairing | FA-300 | 2026-12-17 |
-| course-wide | fa-culture-1 to fa-culture-3, fa-proverbs-1 to fa-proverbs-3 | meaning | Every word meaning is a Wiktionary gloss copied exactly from the kaikki dump (labels such as archaic or poetic included), picked by hand among the entry's senses; a card needing a word with no entry or no fitting sense was left out | FA-300 | 2026-12-17 |
-| course-wide | fa-proverbs-1 to fa-proverbs-3 (fa-7500 to fa-7518) | reading | Readings follow the Tehran romanisation of each Wiktionary entry; the Shahnameh line (fa-7500) is read bovad as Wiktionary's classical form buwad, where the written بود is also read bud | FA-300 | 2026-12-17 |
-| fa-7010, fa-7017 | fa-culture-1 | text | One semicolon is added after a sentence mark in each of these English lines because the validator rejects an English meaning with a sentence break and no semicolon; it is punctuation only, the words are as published | FA-300 | 2026-12-17 |
-| course-wide | recommendations | meaning | Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
-| course-wide | recommendations | meaning | Persepolis is listed in fr, not here: the original is French and the Persian edition is not a learner route | RECO-2 | 2026-12-17 |

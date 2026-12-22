@@ -2,6 +2,73 @@
 
 Facets a deck builder doubts, for a German reviewer. See [README](README.md). Rows are removed when a reviewer settles the card.
 
+## Unit-level, course-wide and non-card rows (moved out of the facet table)
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| unit-level | daily-life | [ipa] 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | clothes | [ipa] 2 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | weather | [ipa] 2 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | things | [ipa] 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | shopping | [ipa] 11 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | eating-out | [ipa] 8 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | cooking | [ipa] 10 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | school | [ipa] 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | hobbies | [ipa] 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | illness | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | chores | [ipa] 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | appearance | [ipa] 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | verbs-3 | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | phone | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | journey | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | nature | [ipa] 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | adjectives-2 | [ipa] 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | workplace | [ipa] 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | geography | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | health | [ipa] 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | feelings | [ipa] 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | news | [ipa] 9 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | opinions | [ipa] 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | travel | [ipa] 15 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | services | [ipa] 8 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | government | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | technology | [ipa] 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | careers | [ipa] 8 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | environment | [ipa] 15 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | cinema | [ipa] 19 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | arts | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | history | [ipa] 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | festivals | [ipa] 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | weddings | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | sports | [ipa] 12 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | relationships | [ipa] 9 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | housing | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | emergencies | [ipa] 2 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | law | [ipa] 9 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | verbs-4 | [ipa] 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | abstract-words | [ipa] 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | money | [ipa] 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | literature | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | verbs-5 | [ipa] 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| unit-level | varieties | [ipa] 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
+| course-wide | B1 words (de-5000 to de-6999) | [method] Words, glosses, genders, plurals and notes come only from the German entries of English Wiktionary; the chosen themes and the cut to a few words per unit are the builder's; no example sentences; none checked by a German speaker | DE-B1 words | 2026-12-13 |
+| unit-level | all de-grammar-* decks of units 41 to 110 | [method] Every form is a form of English Wiktionary's conjugation or declension table (kaikki.org dump, 2026-12-13) or is joined by a rule that Wikipedia states and the layer's notes quote; no sentence is composed. Check that no joined cell reads as wrong German | DE-GRAM | 2026-12-13 |
+| unit-level | de-grammar-two-way-prepositions, de-grammar-prepositions-genitive, de-grammar-reflexive-verbs, de-grammar-verb-final, de-grammar-weil-dass-wenn, de-grammar-indirect-questions, de-grammar-zu-infinitive, de-grammar-um-zu, de-grammar-passive-present, de-grammar-passive-past | [word] Cells joined from a table form and a fixed noun or verb (an die Wand, wegen des Problems, er kann kochen, dass er kochen kann, Wo wohnt er?, um zu kochen, ich werde gefragt): check that each phrase is natural, and replace the noun or verb where it is not | DE-GRAM | 2026-12-13 |
+| unit-level | de-grammar-perfect-sein | [word] fahren, aufstehen and passieren are shown with sein by the sense (intransitive fahren, aufstehen to get up, passieren to happen) as the Wiktionary entries state; their tables also list haben forms; stehen, liegen, sitzen and bekommen are left out because the tables list both auxiliaries | DE-GRAM | 2026-12-13 |
+| unit-level | de-grammar-imperative | [word] du forms with -e (gehe, komme) are accepted beside geh, komm as Wiktionary lists them; the wir form of sein is not drilled (no table form in the sources read) | DE-GRAM | 2026-12-13 |
+| unit-level | de-grammar-konjunktiv-ii, de-grammar-wuerde-form | [word] Konjunktiv II shown only for the 20 verbs whose Wiktionary form carries no rare or formal mark; where two du or ihr forms are listed (du kämest, du kämst) both are accepted; check which verbs a German speaker would drill with the würde form instead | DE-GRAM | 2026-12-13 |
+| unit-level | de-grammar-comparison | [word] the first form of Wiktionary's list is shown (am größten; not am größesten); krank, rot and schwarz also have a second comparative that is not drilled | DE-GRAM | 2026-12-13 |
+| unit-level | de-grammar-participle-irregular | [word] können, müssen, wollen, dürfen and sollen list gekonnt and können (and so on) as participles; both are accepted | DE-GRAM | 2026-12-13 |
+| unit-level | de-grammar-adjective-endings-definite, de-grammar-adjective-endings-indefinite, de-grammar-adjective-endings-zero | [word] the plural cells of the indefinite table use keine, keinen, keiner, as the Wiktionary table does; the genitive cells are included although the genitive unit follows | DE-GRAM | 2026-12-13 |
+| unit-level | de-grammar-genitive, de-grammar-n-declension | [word] where Wiktionary lists two genitives (des Tisches, des Tischs) both are accepted; Nachbar shows Nachbarn only | DE-GRAM | 2026-12-13 |
+| unit-level | all de-grammar-* decks of units 41 to 110 | [ipa] IPA is the repo engine's output (german_ipa, no Wiktionary hint); stress in separable verbs (aufstehen, ankommen) and in phrases with a separable prefix is the engine's guess; no phonetic field is written | DE-GRAM | 2026-12-13 |
+
+## Full text of shortened or merged concerns
+
+- de-2571 ipa (2026-11-28): card has ˈfɔlɡən; Wiktionary gives ˈfɔlɡəŋ / folgen [ˈfɔlɡn̩]: no assimilation of n after ɡ is written, check
+
+## Facet rows (add new rows to this table)
+
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
 | de-2711 | places | meaning | Post built as post office; the dump's first sense is mail | DE-100 | 2026-11-28 |
@@ -99,7 +166,7 @@ Facets a deck builder doubts, for a German reviewer. See [README](README.md). Ro
 | de-1954 | describing | ipa | card has ˈfʁɔɪndlɪç; Wiktionary gives ˈfʁɔɪntlɪç | DE-140 | 2026-11-28 |
 | de-1966 | describing | ipa | card has ˈoːʁaŋə; Wiktionary gives oˈʁãːʃ | DE-140 | 2026-11-28 |
 | de-2569 | directions | ipa | card has ˈkiːlɔmətɐ; Wiktionary gives kiloˈmeːtɐ | DE-140 | 2026-11-28 |
-| de-2571 | directions | ipa | card has ˈfɔlɡən; Wiktionary gives ˈfɔlɡəŋ | DE-140 | 2026-11-28 |
+| de-2571 | directions | ipa | card has ˈfɔlɡən; Wiktionary gives ˈfɔlɡəŋ; folgen [ˈfɔlɡn̩]: no assimilation of n after ɡ is written, check | DE-140 | 2026-11-28 |
 | de-2575 | directions | ipa | card has ˈʊmɡəbʊŋ; Wiktionary gives ʊmˈɡeːbʊŋ | DE-140 | 2026-11-28 |
 | de-2582 | directions | ipa | card has ˈhaʊptstʁasə; Wiktionary gives ˈhaʊptʃtʁaːsə | DE-140 | 2026-11-28 |
 | de-1726 | everyday-verbs | ipa | card has ˈfaːʁən; Wiktionary gives ˈfaːʁɛn | DE-140 | 2026-11-28 |
@@ -159,7 +226,6 @@ Facets a deck builder doubts, for a German reviewer. See [README](README.md). Ro
 | de-1741 | everyday-verbs | ipa | kochen [ˈkʰɔχn̩]: aspiration, χ after ɔ and syllabic n̩ together | DE-160 | 2026-11-28 |
 | de-2562 | directions | ipa | Ampel [ˈʔampl̩]: syllabic l̩ after an obstruent, schwa dropped | DE-160 | 2026-11-28 |
 | de-0003 | first-words | ipa | ich [ʔɪç]: glottal stop written before every word-initial vowel, unstressed ones too | DE-160 | 2026-11-28 |
-| de-2571 | directions | ipa | folgen [ˈfɔlɡn̩]: no assimilation of n after ɡ is written, check | DE-160 | 2026-11-28 |
 | de-1671 | about-me | ipa | card has ˈʃtaːtzaŋeːœʁɪçkaɪt, garbled at tz and eːœ; the word is ˈʃtaːtsaŋəhøːʁɪçkaɪt | DE-160 | 2026-11-28 |
 | de-5030 | daily-life | ipa | engine ˈtɛːɡlɪç differs from Wiktionary ˈtɛːklɪç or ˈteːklɪç | DE-B1 words | 2026-12-13 |
 | de-5046 | daily-life | ipa | engine shamˈpoː differs from Wiktionary ʃamˈpuː | DE-B1 words | 2026-12-13 |
@@ -427,63 +493,7 @@ Facets a deck builder doubts, for a German reviewer. See [README](README.md). Ro
 | de-6984 | varieties | ipa | engine ˈmʊndaːɐ̯t differs from Wiktionary ˈmʊntˌʔaːɐ̯t | DE-B1 words | 2026-12-13 |
 | de-6987 | varieties | ipa | engine ˈfeːlo differs from Wiktionary ˈveːlo | DE-B1 words | 2026-12-13 |
 | de-6989 | varieties | ipa | engine ˈʃlaːɡoːbɐs differs from Wiktionary ˈʃlaːkˌʔoːbɐs | DE-B1 words | 2026-12-13 |
-| unit-level | daily-life | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | clothes | ipa | 2 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | weather | ipa | 2 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | things | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | shopping | ipa | 11 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | eating-out | ipa | 8 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | cooking | ipa | 10 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | school | ipa | 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | hobbies | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | illness | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | chores | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | appearance | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | verbs-3 | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | phone | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | journey | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | nature | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | adjectives-2 | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | workplace | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | geography | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | health | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | feelings | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | news | ipa | 9 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | opinions | ipa | 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | travel | ipa | 15 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | services | ipa | 8 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | government | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | technology | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | careers | ipa | 8 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | environment | ipa | 15 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | cinema | ipa | 19 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | arts | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | history | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | festivals | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | weddings | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | sports | ipa | 12 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | relationships | ipa | 9 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | housing | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | emergencies | ipa | 2 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | law | ipa | 9 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | verbs-4 | ipa | 6 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | abstract-words | ipa | 3 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | money | ipa | 5 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | literature | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | verbs-5 | ipa | 7 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| unit-level | varieties | ipa | 4 cards have no Wiktionary pronunciation, so their IPA is the engine alone: check stress and vowel length | DE-B1 words | 2026-12-13 |
-| course-wide | B1 words (de-5000 to de-6999) | method | Words, glosses, genders, plurals and notes come only from the German entries of English Wiktionary; the chosen themes and the cut to a few words per unit are the builder's; no example sentences; none checked by a German speaker | DE-B1 words | 2026-12-13 |
 | de-6342 | cinema | ipa | Star (celebrity) engine gives ʃtaːɐ̯ (the reading of the other Star); Wiktionary gives staːr | DE-B1 words | 2026-12-13 |
-| unit-level | all de-grammar-* decks of units 41 to 110 | method | Every form is a form of English Wiktionary's conjugation or declension table (kaikki.org dump, 2026-12-13) or is joined by a rule that Wikipedia states and the layer's notes quote; no sentence is composed. Check that no joined cell reads as wrong German | DE-GRAM | 2026-12-13 |
-| unit-level | de-grammar-two-way-prepositions, de-grammar-prepositions-genitive, de-grammar-reflexive-verbs, de-grammar-verb-final, de-grammar-weil-dass-wenn, de-grammar-indirect-questions, de-grammar-zu-infinitive, de-grammar-um-zu, de-grammar-passive-present, de-grammar-passive-past | word | Cells joined from a table form and a fixed noun or verb (an die Wand, wegen des Problems, er kann kochen, dass er kochen kann, Wo wohnt er?, um zu kochen, ich werde gefragt): check that each phrase is natural, and replace the noun or verb where it is not | DE-GRAM | 2026-12-13 |
-| unit-level | de-grammar-perfect-sein | word | fahren, aufstehen and passieren are shown with sein by the sense (intransitive fahren, aufstehen to get up, passieren to happen) as the Wiktionary entries state; their tables also list haben forms; stehen, liegen, sitzen and bekommen are left out because the tables list both auxiliaries | DE-GRAM | 2026-12-13 |
-| unit-level | de-grammar-imperative | word | du forms with -e (gehe, komme) are accepted beside geh, komm as Wiktionary lists them; the wir form of sein is not drilled (no table form in the sources read) | DE-GRAM | 2026-12-13 |
-| unit-level | de-grammar-konjunktiv-ii, de-grammar-wuerde-form | word | Konjunktiv II shown only for the 20 verbs whose Wiktionary form carries no rare or formal mark; where two du or ihr forms are listed (du kämest, du kämst) both are accepted; check which verbs a German speaker would drill with the würde form instead | DE-GRAM | 2026-12-13 |
-| unit-level | de-grammar-comparison | word | the first form of Wiktionary's list is shown (am größten; not am größesten); krank, rot and schwarz also have a second comparative that is not drilled | DE-GRAM | 2026-12-13 |
-| unit-level | de-grammar-participle-irregular | word | können, müssen, wollen, dürfen and sollen list gekonnt and können (and so on) as participles; both are accepted | DE-GRAM | 2026-12-13 |
-| unit-level | de-grammar-adjective-endings-definite, de-grammar-adjective-endings-indefinite, de-grammar-adjective-endings-zero | word | the plural cells of the indefinite table use keine, keinen, keiner, as the Wiktionary table does; the genitive cells are included although the genitive unit follows | DE-GRAM | 2026-12-13 |
-| unit-level | de-grammar-genitive, de-grammar-n-declension | word | where Wiktionary lists two genitives (des Tisches, des Tischs) both are accepted; Nachbar shows Nachbarn only | DE-GRAM | 2026-12-13 |
-| unit-level | all de-grammar-* decks of units 41 to 110 | ipa | IPA is the repo engine's output (german_ipa, no Wiktionary hint); stress in separable verbs (aufstehen, ankommen) and in phrases with a separable prefix is the engine's guess; no phonetic field is written | DE-GRAM | 2026-12-13 |
 
 Course-wide and unit doubts (old table: read by the feed, never asked as a card question).
 

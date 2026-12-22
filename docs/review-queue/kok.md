@@ -582,6 +582,81 @@ Facets a deck builder doubts, for a Konkani reviewer. See [README](README.md). R
 | kok-0163 | kok-pronouns | gender: the dictionary gives neuter (n) for this pronoun; the path now lists n, but gender is set only on nouns, so none is set here; is it neuter? | Sonnet builder (kok wave 2) | 2026-12-06 |
 | kok-0194 | kok-family | gender: the dictionary gives no gender for this noun, so none is set although it is used with neuter forms (hēṁ, mhajēṁ); confirm it is neuter | Sonnet builder (kok wave 2) | 2026-12-06 |
 
+## Unit-level, course-wide and non-card rows (moved out of the facet table)
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| unit-level | kok-grammar-be-verb | [form] आसा with हांव is from the phrasebook (हांव बरो आसा), but the Wikipedia ending table gives -ां for I (आसां): which does a speaker say? | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-be-verb | [form] the cell for आमी, आसात, follows the plural ending -at of the Wikipedia table; no deck sentence shows it. Please confirm | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-be-verb | [missing] the form for तू (you, to a friend) and for तुमी is not given because no source was reached; please supply them, and the negative (ना) forms | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-postpositions | [missing] the ending for in (-ांत, as in घरांत) is in the Wikipedia table but not in the pack tables, so it is not a column; please supply forms with a source. The superessive -चेर and the ergative -न are not taught | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-postpositions | [form] the forms are the dictionary pack tables (Wiktionary) and carry its spellings, such as instrumental -नि and ablative -त्ल्यान; check each is the usual spelling | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-postpositions | [example] the frame "X-क + आसा" (X has) is derived from the ending -क; natural Konkani? The example of a dog having a book is a practice pattern | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-gender-agreement | [form] the pack spells the possessive with झ (म्हझो, म्हझि); the cells use the earlier units' म्हजो, म्हजी, म्हजें, म्हजे, and only म्हजो and म्हजें are in a source; confirm all four | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-gender-agreement | [form] the pack gives नवे as the feminine singular of नवें and अळदुवे for yellow, which conflicts with the Wikipedia ending -ी (नवी); the cell is null: please give the feminine, and the feminine and neuter plural | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-gender-agreement | [form] काळी (feminine) is the pack's form tagged only "singular", without a gender; confirm it is the feminine of काळें | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-present | [form] only the forms of येव्चे are in course decks; every other row is the stem + -तां, -ता, -तात from the Wikipedia ending table, made by the builder; the 1sg is also written करता (without ां) in the pack example हांव काम करता: which is right? | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-present | [form] the plural cell is also used for आमी (we) and तुमी; the first-words card आमी घरा वतां uses -तां for we: which is right? | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-present | [missing] खावप is taught with the stem खा-, but the stem of पिव्चे, घेव्चे, दिव्चे and the irregular verbs वच्चे and ज्यो is not given by any source; please supply them | Sonnet builder (kok wave 4) | 2026-12-06 |
+| unit-level | kok-grammar-imperatives | [missing] only कर / करात, चड and न्हीद are in a source; please supply the commands (one and more than one) for the other verbs, and the polite command | Sonnet builder (kok wave 4) | 2026-12-06 |
+| course-wide | kok-grammar-be-verb | [reading] the engine reads the final -प of the lemma आसप as -ap with an inherent vowel; the schwa is not marked by a hint here, check the readings of the lemmas | Sonnet builder (kok wave 4) | 2026-12-06 |
+| course-wide | all units | [ipa] the engine reads each word from its letters, so the open-mid and close-mid vowel pairs (e and ɛ, o and ɔ) follow the spelling's vowel sign; Wikipedia calls the alternation opaque because of vowel deletion, so please confirm which words are said open | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
+| course-wide | all units | [ipa] a medial inherent vowel between two syllables is dropped and a word-final one is not said (नाव nāv); Wikipedia does not say the final one is dropped, and the anusvara before a stop stays a nasal vowel, where Wiktionary's कुंकळी has a nasal consonant: confirm both | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
+| course-wide | all units | [ipa] the narrow form flaps ɖ to [ɽ] after a vowel (Wikipedia: except initially or after a consonant); confirm that this holds for every card with ड, and whether ढ (ɖʱ) flaps too | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
+| unit-level | kok-first-words | [reading] older cards keep stored readings in the earlier convention (e/o length, ẽ for ēṁ), not yet regenerated to the engine | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
+
+## Full text of shortened or merged concerns
+
+- kok-3000 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3001 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3002 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3003 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3004 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3005 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3006 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3007 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3008 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3100 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3101 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3102 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3103 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3104 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3105 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3106 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3107 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3200 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3201 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3202 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3203 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3204 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3205 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3206 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3207 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3300 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3301 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3302 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3303 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3304 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3305 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3306 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3307 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3308 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3309 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3400 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3401 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3402 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3403 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3404 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3405 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3406 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+- kok-3407 word (2026-12-06): derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right?
+
+## Where rows were first filed
+
+- Filed under `example`, which the card does not have: kok-3000 (now word), kok-3001 (now word), kok-3002 (now word), kok-3003 (now word), kok-3004 (now word), kok-3005 (now word), kok-3006 (now word), kok-3007 (now word), kok-3008 (now word), kok-3100 (now word), kok-3101 (now word), kok-3102 (now word), kok-3103 (now word), kok-3104 (now word), kok-3105 (now word), kok-3106 (now word), kok-3107 (now word), kok-3200 (now word), kok-3201 (now word), kok-3202 (now word), kok-3203 (now word), kok-3204 (now word), kok-3205 (now word), kok-3206 (now word), kok-3207 (now word), kok-3300 (now word), kok-3301 (now word), kok-3302 (now word), kok-3303 (now word), kok-3304 (now word), kok-3305 (now word), kok-3306 (now word), kok-3307 (now word), kok-3308 (now word), kok-3309 (now word), kok-3400 (now word), kok-3401 (now word), kok-3402 (now word), kok-3403 (now word), kok-3404 (now word), kok-3405 (now word), kok-3406 (now word), kok-3407 (now word)
+
+## Facet rows (add new rows to this table)
+
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
 | kok-2000 | groceries | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
@@ -1032,68 +1107,50 @@ Facets a deck builder doubts, for a Konkani reviewer. See [README](README.md). R
 | kok-2216 | animals | example | derived frame sentences, not from a corpus: confirm they are natural for this word and the frame suits it | Sonnet builder (kok wave 3) | 2026-12-06 |
 | kok-2216 | animals | word | the dictionary gives no gender for this noun, so none is set and no this-is frame is used | Sonnet builder (kok wave 3) | 2026-12-06 |
 | kok-2216 | animals | reading | the engine applies a rule to the inherent a; confirm it is said as the reading shows | Sonnet builder (kok wave 3) | 2026-12-06 |
-| kok-3000 | kok-grammar-be-verb | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3001 | kok-grammar-be-verb | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3002 | kok-grammar-be-verb | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3003 | kok-grammar-be-verb | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3004 | kok-grammar-be-verb | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3005 | kok-grammar-be-verb | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3006 | kok-grammar-be-verb | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3007 | kok-grammar-be-verb | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3008 | kok-grammar-be-verb | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3100 | kok-grammar-postpositions | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3101 | kok-grammar-postpositions | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3102 | kok-grammar-postpositions | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3103 | kok-grammar-postpositions | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3104 | kok-grammar-postpositions | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3105 | kok-grammar-postpositions | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3106 | kok-grammar-postpositions | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3107 | kok-grammar-postpositions | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3200 | kok-grammar-gender-agreement | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3201 | kok-grammar-gender-agreement | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3202 | kok-grammar-gender-agreement | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3203 | kok-grammar-gender-agreement | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3204 | kok-grammar-gender-agreement | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3205 | kok-grammar-gender-agreement | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3206 | kok-grammar-gender-agreement | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3207 | kok-grammar-gender-agreement | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3300 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3301 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3302 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3303 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3304 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3305 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3306 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3307 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3308 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3309 | kok-grammar-present | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3400 | kok-grammar-imperatives | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3401 | kok-grammar-imperatives | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3402 | kok-grammar-imperatives | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3403 | kok-grammar-imperatives | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3404 | kok-grammar-imperatives | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3405 | kok-grammar-imperatives | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3406 | kok-grammar-imperatives | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| kok-3407 | kok-grammar-imperatives | example: derived sentence from course words and the unit's forms, not from a corpus; is it natural Konkani and is the gloss right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-be-verb | form: आसा with हांव is from the phrasebook (हांव बरो आसा), but the Wikipedia ending table gives -ां for I (आसां): which does a speaker say? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-be-verb | form: the cell for आमी, आसात, follows the plural ending -at of the Wikipedia table; no deck sentence shows it. Please confirm | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-be-verb | missing: the form for तू (you, to a friend) and for तुमी is not given because no source was reached; please supply them, and the negative (ना) forms | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-postpositions | missing: the ending for in (-ांत, as in घरांत) is in the Wikipedia table but not in the pack tables, so it is not a column; please supply forms with a source. The superessive -चेर and the ergative -न are not taught | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-postpositions | form: the forms are the dictionary pack tables (Wiktionary) and carry its spellings, such as instrumental -नि and ablative -त्ल्यान; check each is the usual spelling | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-postpositions | example: the frame "X-क + आसा" (X has) is derived from the ending -क; natural Konkani? The example of a dog having a book is a practice pattern | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-gender-agreement | form: the pack spells the possessive with झ (म्हझो, म्हझि); the cells use the earlier units' म्हजो, म्हजी, म्हजें, म्हजे, and only म्हजो and म्हजें are in a source; confirm all four | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-gender-agreement | form: the pack gives नवे as the feminine singular of नवें and अळदुवे for yellow, which conflicts with the Wikipedia ending -ी (नवी); the cell is null: please give the feminine, and the feminine and neuter plural | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-gender-agreement | form: काळी (feminine) is the pack's form tagged only "singular", without a gender; confirm it is the feminine of काळें | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-present | form: only the forms of येव्चे are in course decks; every other row is the stem + -तां, -ता, -तात from the Wikipedia ending table, made by the builder; the 1sg is also written करता (without ां) in the pack example हांव काम करता: which is right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-present | form: the plural cell is also used for आमी (we) and तुमी; the first-words card आमी घरा वतां uses -तां for we: which is right? | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-present | missing: खावप is taught with the stem खा-, but the stem of पिव्चे, घेव्चे, दिव्चे and the irregular verbs वच्चे and ज्यो is not given by any source; please supply them | Sonnet builder (kok wave 4) | 2026-12-06 |
-| unit-level | kok-grammar-imperatives | missing: only कर / करात, चड and न्हीद are in a source; please supply the commands (one and more than one) for the other verbs, and the polite command | Sonnet builder (kok wave 4) | 2026-12-06 |
-| course-wide | kok-grammar-be-verb | reading: the engine reads the final -प of the lemma आसप as -ap with an inherent vowel; the schwa is not marked by a hint here, check the readings of the lemmas | Sonnet builder (kok wave 4) | 2026-12-06 |
-| course-wide | all units | ipa: the engine reads each word from its letters, so the open-mid and close-mid vowel pairs (e and ɛ, o and ɔ) follow the spelling's vowel sign; Wikipedia calls the alternation opaque because of vowel deletion, so please confirm which words are said open | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
-| course-wide | all units | ipa: a medial inherent vowel between two syllables is dropped and a word-final one is not said (नाव nāv); Wikipedia does not say the final one is dropped, and the anusvara before a stop stays a nasal vowel, where Wiktionary's कुंकळी has a nasal consonant: confirm both | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
-| course-wide | all units | ipa: the narrow form flaps ɖ to [ɽ] after a vowel (Wikipedia: except initially or after a consonant); confirm that this holds for every card with ड, and whether ढ (ɖʱ) flaps too | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
-| kok-0119 | kok-first-words | reading: stored reading avoi differs from the engine reading āvay of आवय; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
-| kok-0122 | kok-first-words | reading: stored reading bhayṇ differs from the engine reading bhayaṇ of भयण; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
-| kok-0132 | kok-first-words | reading: stored reading vhoḍ differs from the engine reading vhaḍ of व्हड; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
-| kok-0006 | kok-phrasebook | reading: stored reading kṛpayā differs from the engine reading krupayā of कृपया; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
-| unit-level | kok-first-words | reading: older cards keep stored readings in the earlier convention (e/o length, ẽ for ēṁ), not yet regenerated to the engine | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
+| kok-3000 | kok-grammar-be-verb | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3001 | kok-grammar-be-verb | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3002 | kok-grammar-be-verb | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3003 | kok-grammar-be-verb | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3004 | kok-grammar-be-verb | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3005 | kok-grammar-be-verb | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3006 | kok-grammar-be-verb | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3007 | kok-grammar-be-verb | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3008 | kok-grammar-be-verb | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3100 | kok-grammar-postpositions | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3101 | kok-grammar-postpositions | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3102 | kok-grammar-postpositions | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3103 | kok-grammar-postpositions | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3104 | kok-grammar-postpositions | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3105 | kok-grammar-postpositions | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3106 | kok-grammar-postpositions | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3107 | kok-grammar-postpositions | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3200 | kok-grammar-gender-agreement | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3201 | kok-grammar-gender-agreement | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3202 | kok-grammar-gender-agreement | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3203 | kok-grammar-gender-agreement | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3204 | kok-grammar-gender-agreement | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3205 | kok-grammar-gender-agreement | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3206 | kok-grammar-gender-agreement | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3207 | kok-grammar-gender-agreement | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3300 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3301 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3302 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3303 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3304 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3305 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3306 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3307 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3308 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3309 | kok-grammar-present | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3400 | kok-grammar-imperatives | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3401 | kok-grammar-imperatives | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3402 | kok-grammar-imperatives | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3403 | kok-grammar-imperatives | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3404 | kok-grammar-imperatives | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3405 | kok-grammar-imperatives | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3406 | kok-grammar-imperatives | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-3407 | kok-grammar-imperatives | word | derived sentence, not from a corpus: confirm it is natural Konkani and the gloss is right | Sonnet builder (kok wave 4) | 2026-12-06 |
+| kok-0119 | kok-first-words | reading | stored reading avoi differs from the engine reading āvay of आवय; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
+| kok-0122 | kok-first-words | reading | stored reading bhayṇ differs from the engine reading bhayaṇ of भयण; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
+| kok-0132 | kok-first-words | reading | stored reading vhoḍ differs from the engine reading vhaḍ of व्हड; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |
+| kok-0006 | kok-phrasebook | reading | stored reading kṛpayā differs from the engine reading krupayā of कृपया; confirm which is said | Sonnet builder (kok phonetics wave 1) | 2026-12-06 |

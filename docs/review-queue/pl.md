@@ -2,6 +2,14 @@
 
 Facets a deck builder doubts, for a Polish reviewer. See [README](README.md). Rows are removed when a reviewer settles the card.
 
+## Unit-level, course-wide and non-card rows (moved out of the facet table)
+
+| card id | unit | question for the reviewer | raised by | date |
+|---|---|---|---|---|
+| course-wide | recommendations | [meaning] decks/recommendations/pl.yaml holds the 13 works, each written only from its English Wikipedia page (tags unreviewed): Are the briefings and quiz answers right, and are the levels (A2 to C1) fair for a learner? | Sonnet deck coder | 2026-12-17 |
+
+## Facet rows (add new rows to this table)
+
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
 | pl-1303 | questions | example | Composed frame, not taken from a source; confirm it is natural. | Haiku builder | 2026-11-28 |
@@ -96,4 +104,3 @@ Facets a deck builder doubts, for a Polish reviewer. See [README](README.md). Ro
 | pl-4212 | grammar-sentences | meaning | Sentence composed from the table forms; confirm it is natural. | Haiku builder | 2026-11-28 |
 | pl-4300 | grammar-sentences | meaning | Sentence composed from the table forms; confirm it is natural. | Haiku builder | 2026-11-28 |
 | pl-4405 | grammar-sentences | meaning | Sentence composed from the table forms; confirm it is natural. | Haiku builder | 2026-11-28 |
-| course-wide | recommendations | meaning | decks/recommendations/pl.yaml holds the 13 works, each written only from its English Wikipedia page (tags unreviewed): Are the briefings and quiz answers right, and are the levels (A2 to C1) fair for a learner? | Sonnet deck coder | 2026-12-17 |
