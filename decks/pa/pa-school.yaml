@@ -163,16 +163,6 @@ cards:
     gender: "m"
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
-  - id: "pa-10253"
-    target: "ਸ਼ਬਦਕੋਸ਼ੀ"
-    reading: "śabdakośī"
-    ipa: "ʃəbd̪əkoːʃiː"
-    phonetic: "[ʃəbd̪əkoːʃiː]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "f"
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
   - id: "pa-10254"
     target: "ਨਿਰੁਕਤੀ"
     reading: "niruktī"
@@ -193,18 +183,6 @@ cards:
     gender: "m"
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
-  - id: "pa-10256"
-    target: "ਪੱਤਰ"
-    reading: "pattar"
-    ipa: "pət̪ːəɾ"
-    phonetic: "[pət̪ːəɾ]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "m"
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
-    examples:
-      - { target: "ਦਫ਼ਤਰੀ ਪੱਤਰ", reading: "daftarī pattar", ipa: "d̪əft̪əɾiː pət̪ːəɾ", source: "https://en.wiktionary.org/wiki/ਦਫ਼ਤਰੀ" }
   - id: "pa-10257"
     target: "ਪਤਰਿਕਾ"
     reading: "patrikā"
@@ -224,16 +202,7 @@ cards:
     pos: "noun"
     gender: "m"
     notes: [{ id: "n1", kind: "note" }]
-  - id: "pa-10259"
-    target: "ਬਾਣੀ"
-    reading: "bāṇī"
-    ipa: "baːɳiː"
-    phonetic: "[bäːɳiː]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "f"
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
+    bases: [{ word: "ਪੱਤਰ", base: "ਪੱਤਰ", reading: "pattar" }]
   - id: "pa-10260"
     target: "ਲਾਗਰਿਥਮ"
     target_scripts: { shahmukhi: "لاگرتھم" }
@@ -328,16 +297,6 @@ cards:
     gender: "m"
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
-  - id: "pa-10269"
-    target: "ਭੂਤ"
-    reading: "bhūt"
-    ipa: "puː˥˩t̪"
-    phonetic: "[puː˥˩t̪]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "m"
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
   - id: "pa-10270"
     target: "ਸਹਾਇਕ ਕਿਰਿਆ"
     reading: "sahāik kiriā"
@@ -347,17 +306,7 @@ cards:
     pos: "noun"
     gender: "f"
     notes: [{ id: "n1", kind: "note" }]
-    bases: [{ word: "ਕਿਰਿਆ", base: "ਕਿਰਿਆ", reading: "kiriā" }]
-  - id: "pa-10271"
-    target: "ਪ੍ਰਸ਼ਨ"
-    reading: "praśan"
-    ipa: "pɾəʃən"
-    phonetic: "[pɾəʃən]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "m"
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
+    bases: [{ word: "ਕਿਰਿਆ", ref: "pa-11502" }]
   - id: "pa-10272"
     target: "ਸਵਾਲ"
     target_scripts: { shahmukhi: "سوال" }
@@ -430,17 +379,6 @@ cards:
     gender: "m"
     notes: [{ id: "n1", kind: "note" }]
     bases: [{ word: "ਰੇਖਾ", base: "ਰੇਖਾ", reading: "rekhā" }]
-  - id: "pa-10279"
-    target: "ਆਇਤ"
-    target_scripts: { shahmukhi: "آیت" }
-    reading: "āit"
-    ipa: "aːɪt̪"
-    phonetic: "[äːɪt̪]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "f"
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
   - id: "pa-10280"
     target: "ਮੁਸਤਤੀਲ"
     target_scripts: { shahmukhi: "مستطیل" }
@@ -552,17 +490,6 @@ cards:
     reading: "giānī"
     ipa: "ɡɪaːniː"
     phonetic: "[ɡɪäːniː]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "m"
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
-  - id: "pa-10291"
-    target: "ਓਝਾ"
-    target_scripts: { shahmukhi: "اوجھا" }
-    reading: "ojhā"
-    ipa: "oː˥dʒaː"
-    phonetic: "[oː˥dʒäː]"
     phonetic_source: "rules"
     pos: "noun"
     gender: "m"

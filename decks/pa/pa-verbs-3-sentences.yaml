@@ -7,17 +7,8 @@ language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tt
 license: "CC-BY-SA-4.0"
 authors:
   - { name: "Fluenough contributors" }
-theme: "verbs-3"
 tags: ["beginner", "unreviewed"]
 cards:
-  - id: "pa-11575"
-    target: "ਇਹ ਤਲਵਾਰ ਲੋਹੇ ਤੋਂ ਬਣੀ ਹੋਈ ਹੈ।"
-    reading: "ih talvār lohe toṁ baṇī hoī hai."
-    ipa: "eː˥ t̪əlʋaːɾ loːɦeː t̪õː bəɳiː ɦoːiː ɦɛː"
-    phonetic: "[eː˥ t̪əlʋäːɾ loːɦeː t̪õː bəɳiː ɦoːiː ɦɛː]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases: [{ word: "ਤਲਵਾਰ", base: "ਤਲਵਾਰ", reading: "talvār" }, { word: "ਲੋਹੇ", ref: "pa-11033" }, { word: "ਬਣੀ", ref: "pa-10497" }, { word: "ਹੋਈ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }]
   - id: "pa-11576"
     target: "ਉਹ ਮੇਰੇ ਤੋਂ ਬਹੁਤ ਡਰਦਾ ਹੈ।"
     reading: "uh mere toṁ bahut ḍardā hai."
@@ -49,7 +40,7 @@ cards:
     phonetic: "[t̪ɛ̃ː keː˥ɽiːä̃ː kɪt̪äːbä̃ː pə˥ɽiːä̃ː ɦən]"
     phonetic_source: "rules"
     pos: "phrase"
-    bases: [{ word: "ਤੈਂ", ref: "pa-0077" }, { word: "ਕਿਹੜੀਆਂ", ref: "pa-0074" }, { word: "ਕਿਤਾਬਾਂ", ref: "pa-5300" }, { word: "ਪੜ੍ਹੀਆਂ", ref: "pa-10443" }, { word: "ਹਨ", ref: "pa-1016" }]
+    bases: [{ word: "ਤੈਂ", ref: "pa-0077" }, { word: "ਕਿਹੜੀਆਂ", ref: "pa-0074" }, { word: "ਕਿਤਾਬਾਂ", ref: "pa-5300" }, { word: "ਪੜ੍ਹੀਆਂ", ref: "pa-0060" }, { word: "ਹਨ", ref: "pa-1016" }]
   - id: "pa-11580"
     target: "ਰਵੀ ਕਿਤਾਬ ਪੜ੍ਹਦੀ।"
     reading: "ravī kitāb paṛhdī."
@@ -57,7 +48,7 @@ cards:
     phonetic: "[ɾəʋiː kɪt̪äːb pə˥ɽd̪iː]"
     phonetic_source: "rules"
     pos: "phrase"
-    bases: [{ word: "ਰਵੀ", base: "ਰਵਾ", reading: "ravā" }, { word: "ਪੜ੍ਹਦੀ", ref: "pa-10443" }]
+    bases: [{ word: "ਰਵੀ", base: "ਰਵਾ", reading: "ravā" }, { word: "ਪੜ੍ਹਦੀ", base: "ਪੜ੍ਹਣਾ", reading: "paṛhṇā" }]
   - id: "pa-11581"
     target: "ਮੈਨੂੰ ਤੇਹ ਲੱਗ ਰਹੀ ਹੈ।"
     reading: "mainūṁ teh lagg rahī hai."
@@ -65,7 +56,7 @@ cards:
     phonetic: "[mɛːnũː t̪eː˥ ləɡː ɾəɦiː ɦɛː]"
     phonetic_source: "rules"
     pos: "phrase"
-    bases: [{ word: "ਲੱਗ", ref: "pa-10494" }, { word: "ਰਹੀ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
+    bases: [{ word: "ਤੇਹ", base: "ਤੇਹ", reading: "teh" }, { word: "ਲੱਗ", ref: "pa-10494" }, { word: "ਰਹੀ", ref: "pa-1031" }, { word: "ਹੈ", ref: "pa-1016" }]
   - id: "pa-11582"
     target: "ਉਸ ਨੇ ਸਾਰੀ ਉਮਰ ਦੁੱਖ ਜਰ ਕੇ ਕੱਢੀ ਹੈ।"
     reading: "us ne sārī umar dukkh jar ke kaḍḍhī hai."
@@ -105,7 +96,7 @@ cards:
     phonetic: "[kəmː kəɾən t̪õː səʈː ləɡːiː]"
     phonetic_source: "rules"
     pos: "phrase"
-    bases: [{ word: "ਲੱਗੀ", ref: "pa-10494" }]
+    bases: [{ word: "ਕਰਨ", ref: "pa-1015" }, { word: "ਲੱਗੀ", ref: "pa-10494" }]
   - id: "pa-11587"
     target: "ਸਭ ਕੁਝ ਠੀਕ ਠਾਕ ਚੱਲਣ ਦਿਆ?"
     reading: "sabh kujh ṭhīk ṭhāk callaṇ diā?"
@@ -122,22 +113,6 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     bases: [{ word: "ਲੱਗ", ref: "pa-10494" }, { word: "ਗਿਆ", ref: "pa-1017" }]
-  - id: "pa-11589"
-    target: "ਨਿੱਕਲਦਿਆਂ ਸੱਟ ਲੱਗੀ ।"
-    reading: "nikkaldiāṁ saṭṭ laggī ."
-    ipa: "nɪkːəld̪ɪãː səʈː ləɡːiː"
-    phonetic: "[nɪkːəld̪ɪä̃ː səʈː ləɡːiː]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases: [{ word: "ਨਿੱਕਲਦਿਆਂ", ref: "pa-11546" }, { word: "ਲੱਗੀ", ref: "pa-10494" }]
-  - id: "pa-11590"
-    target: "ਕੀ ਮੰਨ ਦਾ ਪਰਚਾਵਾ ਦੁੱਖਾਂ ਦਾ ਹੱਲ ਹੈ?"
-    reading: "kī mann dā parcāvā dukkhāṁ dā hall hai?"
-    ipa: "kiː mənː d̪aː pəɾtʃaːʋaː d̪ʊkʰːãː d̪aː ɦəlː ɦɛː"
-    phonetic: "[kiː mənː d̪äː pəɾtʃäːʋäː d̪ʊkʰːä̃ː d̪äː ɦəlː ɦɛː]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases: [{ word: "ਮੰਨ", ref: "pa-10449" }, { word: "ਪਰਚਾਵਾ", base: "ਪਰਚਾਵਾ", reading: "parcāvā" }, { word: "ਦੁੱਖਾਂ", ref: "pa-10818" }, { word: "ਹੱਲ", base: "ਹੱਲ", reading: "hall" }, { word: "ਹੈ", ref: "pa-1016" }]
   - id: "pa-11591"
     target: "ਜਿਵੇਂ ਤੁਹਾਨੂੰ ਠੀਕ ਲੱਗੇ।"
     reading: "jiveṁ tuhānūṁ ṭhīk lagge."
@@ -146,14 +121,6 @@ cards:
     phonetic_source: "rules"
     pos: "phrase"
     bases: [{ word: "ਜਿਵੇਂ", base: "ਜਿਵੇਂ", reading: "jiveṁ" }, { word: "ਤੁਹਾਨੂੰ", ref: "pa-0004" }, { word: "ਲੱਗੇ", ref: "pa-10494" }]
-  - id: "pa-11592"
-    target: "ਦਵੰਦਵਾਦ ਜਰੀਏ ਲੋਕਾਂ ਦੀ ਸੇਵਾ"
-    reading: "davandvād jarīe lokāṁ dī sevā"
-    ipa: "d̪əʋənd̪ʋaːd̪ dʒəɾiːeː loːkãː d̪iː seːʋaː"
-    phonetic: "[d̪əʋən̪d̪ʋäːd̪ dʒəɾiːeː loːkä̃ː d̪iː seːʋäː]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases: [{ word: "ਦਵੰਦਵਾਦ", base: "ਦਵੰਦਵਾਦ", reading: "davandvād" }, { word: "ਜਰੀਏ", ref: "pa-10461" }, { word: "ਲੋਕਾਂ", base: "ਲੋਕ", reading: "lok" }, { word: "ਦੀ", base: "ਦੀ", reading: "dī" }]
   - id: "pa-11593"
     target: "ਘੋੜੇ ਦੀ ਹਿਣਕਾਰ ਦੂਰ ਤੱਕ ਸੁਣਾਈ ਦਿੱਤੀ।"
     reading: "ghoṛe dī hiṇkār dūr takk suṇāī dittī."
@@ -161,7 +128,7 @@ cards:
     phonetic: "[koː˥˩ɽeː d̪iː ɦɪɳkäːɾ d̪uːɾ t̪əkː sʊɳäːiː d̪ɪt̪ːiː]"
     phonetic_source: "rules"
     pos: "phrase"
-    bases: [{ word: "ਘੋੜੇ", ref: "pa-0045" }, { word: "ਦੀ", base: "ਦੀ", reading: "dī" }, { word: "ਹਿਣਕਾਰ", base: "ਹਿਣਕਾਰ", reading: "hiṇkār" }, { word: "ਸੁਣਾਈ", ref: "pa-10445" }, { word: "ਦਿੱਤੀ", ref: "pa-1021" }]
+    bases: [{ word: "ਘੋੜੇ", ref: "pa-0045" }, { word: "ਦੀ", base: "ਦੀ", reading: "dī" }, { word: "ਹਿਣਕਾਰ", base: "ਹਿਣਕਾਰ", reading: "hiṇkār" }, { word: "ਤੱਕ", ref: "pa-10442" }, { word: "ਸੁਣਾਈ", ref: "pa-10445" }, { word: "ਦਿੱਤੀ", ref: "pa-1021" }]
   - id: "pa-11594"
     target: "ਮਜਬੂਰੀ ਕਰਕੇ ਉਸ ਨੂੰ ਆਪਣਾ ਘਰ ਵੇਚਣਾ ਪਿਆ।"
     reading: "majbūrī karke us nūṁ āpaṇā ghar vecṇā piā."

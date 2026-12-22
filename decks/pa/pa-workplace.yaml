@@ -96,7 +96,7 @@ cards:
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
     examples:
-      - { target: "ਦਫ਼ਤਰੀ ਪੱਤਰ", reading: "daftarī pattar", ipa: "d̪əft̪əɾiː pət̪ːəɾ", source: "https://en.wiktionary.org/wiki/ਦਫ਼ਤਰੀ" }
+      - { target: "ਦਫ਼ਤਰੀ ਪੱਤਰ", reading: "daftarī pattar", ipa: "d̪əft̪əɾiː pət̪ːəɾ", bases: [{ word: "ਪੱਤਰ", base: "ਪੱਤਰ", reading: "pattar" }], source: "https://en.wiktionary.org/wiki/ਦਫ਼ਤਰੀ" }
       - { target: "ਦਫ਼ਤਰੀ ਮੁਲਾਜ਼ਮ", reading: "daftarī mulāzam", ipa: "d̪əft̪əɾiː mʊlaːzəm", source: "https://en.wiktionary.org/wiki/ਦਫ਼ਤਰੀ" }
   - id: "pa-10706"
     target: "ਆਗੂ"
@@ -192,15 +192,6 @@ cards:
     phonetic_source: "rules"
     pos: "noun"
     gender: "m"
-    notes: [{ id: "n1", kind: "note" }]
-    bases: "self"
-  - id: "pa-10715"
-    target: "ਉੱਤਰਦਾਇਕਤਾ"
-    reading: "uttardāikatā"
-    ipa: "ʊt̪ːəɾd̪aːɪkət̪aː"
-    phonetic: "[ʊt̪ːəɾd̪äːɪkət̪äː]"
-    phonetic_source: "rules"
-    pos: "adj"
     notes: [{ id: "n1", kind: "note" }]
     bases: "self"
   - id: "pa-10716"

@@ -7,7 +7,6 @@ language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tt
 license: "CC-BY-SA-4.0"
 authors:
   - { name: "Fluenough contributors" }
-theme: "appearance"
 tags: ["beginner", "unreviewed"]
 cards:
   - id: "pa-11572"
@@ -17,7 +16,7 @@ cards:
     phonetic: "[ʊs d̪äː koːiː pəkːäː ʈɪkäːɳäː nəɦĩː ɦɛː]"
     phonetic_source: "rules"
     pos: "phrase"
-    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਹੈ", ref: "pa-1016" }]
+    bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਪੱਕਾ", base: "ਪੱਕਾ", reading: "pakkā" }, { word: "ਹੈ", ref: "pa-1016" }]
   - id: "pa-11573"
     target: "ਉਹ ਪੱਕਾ ਫਲ ਖਾਣ ਵਿੱਚ ਚੰਗਾ ਸੀ।"
     reading: "uh pakkā phal khāṇ vicc caṅgā sī."
@@ -25,12 +24,4 @@ cards:
     phonetic: "[oː˥ pəkːäː pʰəl kʰäːɳ ʋɪtʃː tʃəŋɡäː siː]"
     phonetic_source: "rules"
     pos: "phrase"
-    bases: [{ word: "ਖਾਣ", base: "ਖਾਣ", reading: "khāṇ" }, { word: "ਸੀ", ref: "pa-1016" }]
-  - id: "pa-11574"
-    target: "ਜੇ ਕੱਲ੍ਹ ਨੂੰ ਵੀ ਸਹਿਤ ਖ਼ਰਾਬ ਰਹੀ, ਆਪਣੇ ਡਾਕਟਰ ਨੂੰ ਮਿਲ."
-    reading: "je kallh nūṁ vī sahit k͟harāb rahī, āpaṇe ḍākṭar nūṁ mil."
-    ipa: "dʒeː kə˥lː nũː ʋiː sɛː˥t̪ xəɾaːb ɾəɦiː aːpəɳeː ɖaːkʈəɾ nũː mɪl"
-    phonetic: "[dʒeː kə˥lː nũː ʋiː sɛː˥t̪ xəɾäːb ɾəɦiː äːpəɳeː ɖäːkʈəɾ nũː mɪl]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    bases: [{ word: "ਸਹਿਤ", base: "ਸਹਿਤ", reading: "sahit" }, { word: "ਰਹੀ", ref: "pa-1031" }, { word: "ਆਪਣੇ", ref: "pa-0083" }, { word: "ਮਿਲ", ref: "pa-1038" }]
+    bases: [{ word: "ਪੱਕਾ", base: "ਪੱਕਾ", reading: "pakkā" }, { word: "ਖਾਣ", ref: "pa-1019" }, { word: "ਸੀ", ref: "pa-1016" }]
