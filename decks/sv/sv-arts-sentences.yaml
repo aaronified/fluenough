@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-arts-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10305"
+    target: "Det måste finnas ett mönster."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2205911 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2205911)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "måste", ref: "sv-0170" }, { word: "finnas", ref: "sv-0187" }, { word: "ett", base: "en" }, { word: "mönster", ref: "sv-2616" }]
+  - id: "sv-10306"
+    target: "Forma degen till en boll."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #7783561 by SebSWE, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/7783561)" }
+    bases: [{ word: "Forma", ref: "sv-2631" }, { word: "degen", ref: "sv-1273" }, { word: "till", ref: "sv-0420" }, { word: "en", base: "en" }, { word: "boll", ref: "sv-0678" }]
+  - id: "sv-10307"
+    target: "Vilken färg vill du ha?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10689664 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10689664)" }
+    bases: [{ word: "Vilken", ref: "sv-0033" }, { word: "färg", ref: "sv-2610" }, { word: "vill", ref: "sv-0168" }, { word: "du", ref: "sv-0004" }, { word: "ha", ref: "sv-0159" }]
+  - id: "sv-10308"
+    target: "Den här filmen är ett mästerverk."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2717978 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2717978)" }
+    bases: [{ word: "Den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "filmen", ref: "sv-1396" }, { word: "är", ref: "sv-0158" }, { word: "ett", base: "en" }, { word: "mästerverk", ref: "sv-2635" }]
+  - id: "sv-10309"
+    target: "Hon översatte en dikt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2885747 by SilasNordgren, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2885747)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "översatte", ref: "sv-1346" }, { word: "en", base: "en" }, { word: "dikt", ref: "sv-2655" }]
+  - id: "sv-10310"
+    target: "Konst har inga gränser."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3095724 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3095724)" }
+    bases: [{ word: "Konst", ref: "sv-2605" }, { word: "har", ref: "sv-0159" }, { word: "inga", ref: "sv-0066" }, { word: "gränser", ref: "sv-1690" }]
+  - id: "sv-10311"
+    target: "Han komponerar vackra dikter."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3350194 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3350194)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "komponerar", ref: "sv-2653" }, { word: "vackra", ref: "sv-0370" }, { word: "dikter", ref: "sv-2655" }]
+  - id: "sv-10312"
+    target: "Tycker du om opera?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4328303 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4328303)" }
+    bases: [{ word: "Tycker", ref: "sv-0177" }, { word: "du", ref: "sv-0004" }, { word: "om", ref: "sv-0425" }, { word: "opera", ref: "sv-2643" }]
+  - id: "sv-10313"
+    target: "Simning är en form av träning."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4328569 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4328569)" }
+    bases: [{ word: "Simning", ref: "sv-1365" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "form", ref: "sv-2617" }, { word: "av", ref: "sv-0422" }, { word: "träning", ref: "sv-1384" }]
+  - id: "sv-10314"
+    target: "Jag är inte kreativ."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6484417 by JanErikJ, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6484417)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "kreativ", ref: "sv-2634" }]

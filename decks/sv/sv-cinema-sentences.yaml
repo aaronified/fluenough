@@ -1,0 +1,63 @@
+schema: 1
+id: "sv-cinema-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10295"
+    target: "Jag gillar att läsa deckare."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #493666 by adjusting, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/493666)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "gillar", ref: "sv-0183" }, { word: "att", ref: "sv-2103" }, { word: "läsa", ref: "sv-0193" }, { word: "deckare", ref: "sv-2560" }]
+  - id: "sv-10296"
+    target: "Du måste läsa mellan raderna."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1435198 by arahlen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1435198)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "måste", ref: "sv-0170" }, { word: "läsa", ref: "sv-0193" }, { word: "mellan", ref: "sv-0428" }, { word: "raderna", ref: "sv-2581" }]
+  - id: "sv-10297"
+    target: "Hade du roligt på föreställningen?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2001603 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2001603)" }
+    bases: [{ word: "Hade", ref: "sv-0159" }, { word: "du", ref: "sv-0004" }, { word: "roligt", ref: "sv-0373" }, { word: "på", ref: "sv-0418" }, { word: "föreställningen", ref: "sv-2583" }]
+  - id: "sv-10298"
+    target: "Vad spelar det för roll?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3721184 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3721184)" }
+    bases: [{ word: "Vad", ref: "sv-0031" }, { word: "spelar", ref: "sv-0212" }, { word: "det", ref: "sv-0044" }, { word: "för", ref: "sv-0435" }, { word: "roll", ref: "sv-2548" }]
+  - id: "sv-10299"
+    target: "Jag tror inte på magi."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3747805 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3747805)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "tror", ref: "sv-0178" }, { word: "inte", ref: "sv-0269" }, { word: "på", ref: "sv-0418" }, { word: "magi", ref: "sv-2602" }]
+  - id: "sv-10300"
+    target: "Jag ser ofta på dokumentärer."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4371656 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4371656)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "ser", ref: "sv-0163" }, { word: "ofta", ref: "sv-0262" }, { word: "på", ref: "sv-0418" }, { word: "dokumentärer", ref: "sv-2561" }]
+  - id: "sv-10301"
+    target: "Han står på scenen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #891071 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/891071)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "står", ref: "sv-0190" }, { word: "på", ref: "sv-0418" }, { word: "scenen", ref: "sv-2544" }]
+  - id: "sv-10303"
+    target: "Jag älskar den berättelsen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2025368 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2025368)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "älskar", ref: "sv-0182" }, { word: "den", ref: "sv-0043" }, { word: "berättelsen", ref: "sv-2553" }]
+  - id: "sv-10304"
+    target: "Vi måste agera nu."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2151220 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2151220)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "måste", ref: "sv-0170" }, { word: "agera", ref: "sv-2586" }, { word: "nu", ref: "sv-0256" }]

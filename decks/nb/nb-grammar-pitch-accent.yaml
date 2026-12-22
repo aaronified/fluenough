@@ -1,0 +1,27 @@
+# Norwegian (Bokmål) grammar table: Pitch accent: tone 1 and tone 2. English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22.
+schema: 1
+id: "nb-grammar-pitch-accent"
+part: "core"
+kind: "grammar"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22."
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "vannet and vanne"
+      key: "vannet-vanne"
+      forms:
+        "first": "vannet"
+        "second": "vanne"
+    - lemma: "brygget and brygge"
+      key: "brygget-brygge"
+      forms:
+        "first": "brygget"
+        "second": "brygge"
+    - lemma: "bønder and bønner"
+      key: "boender-boenner"
+      forms:
+        "first": "bønder"
+        "second": "bønner"

@@ -1,0 +1,36 @@
+# Norwegian (Bokmål) grammar table: Være, ha and bli. English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22.
+schema: 1
+id: "nb-grammar-be-and-have"
+part: "core"
+kind: "grammar"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22."
+pattern:
+  slots: ["infinitive", "present", "past", "participle"]
+  entries:
+    - lemma: "være"
+      key: "vaere"
+      ipa: "ˈʋæːrə"
+      forms:
+        "infinitive": "være"
+        "present": "er"
+        "past": "var"
+        "participle": "vært"
+    - lemma: "ha"
+      key: "ha"
+      ipa: "hɑː"
+      forms:
+        "infinitive": "ha"
+        "present": "har"
+        "past": "hadde"
+        "participle": "hatt"
+    - lemma: "bli"
+      key: "bli"
+      ipa: "bliː"
+      forms:
+        "infinitive": "bli"
+        "present": "blir"
+        "past": ["ble", "blei"]
+        "participle": "blitt"

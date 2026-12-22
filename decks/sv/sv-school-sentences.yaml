@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-school-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10079"
+    target: "Vi har för många lektioner."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #493627 by adjusting, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/493627)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "har", ref: "sv-0159" }, { word: "för", base: "för" }, { word: "många", ref: "sv-0303" }, { word: "lektioner", ref: "sv-1305" }]
+  - id: "sv-10080"
+    target: "Han tycker mycket om musik."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1138521 by arahlen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1138521)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "tycker", ref: "sv-0177" }, { word: "mycket", ref: "sv-0270" }, { word: "om", ref: "sv-0425" }, { word: "musik", ref: "sv-1332" }]
+  - id: "sv-10081"
+    target: "Jag är trött på läxor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1583144 by viorayli, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1583144)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "är", ref: "sv-0158" }, { word: "trött", ref: "sv-0338" }, { word: "på", ref: "sv-0418" }, { word: "läxor", ref: "sv-1307" }]
+  - id: "sv-10082"
+    target: "Översätt inte den här meningen!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1962134 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1962134)" }
+    bases: [{ word: "Översätt", ref: "sv-1346" }, { word: "inte", ref: "sv-0269" }, { word: "den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "meningen", ref: "sv-1347" }]
+  - id: "sv-10083"
+    target: "Kan jag räkna med dig?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1992145 by Siljan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1992145)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "jag", ref: "sv-0003" }, { word: "räkna", ref: "sv-1335" }, { word: "med", ref: "sv-0423" }, { word: "dig", ref: "sv-0051" }]
+  - id: "sv-10084"
+    target: "Jag tyckte om din historia."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2043763 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2043763)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "tyckte", ref: "sv-0177" }, { word: "om", ref: "sv-0425" }, { word: "din", ref: "sv-0058" }, { word: "historia", ref: "sv-1324" }]
+  - id: "sv-10085"
+    target: "Talar du tyska eller engelska?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3377709 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3377709)" }
+    bases: [{ word: "Talar", ref: "sv-0175" }, { word: "du", ref: "sv-0004" }, { word: "tyska", ref: "sv-1330" }, { word: "eller", ref: "sv-0006" }, { word: "engelska", ref: "sv-0151" }]
+  - id: "sv-10086"
+    target: "Den ligger på din bänk."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3713781 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3713781)" }
+    bases: [{ word: "Den", ref: "sv-0043" }, { word: "ligger", ref: "sv-0188" }, { word: "på", ref: "sv-0418" }, { word: "din", ref: "sv-0058" }, { word: "bänk", ref: "sv-1319" }]
+  - id: "sv-10087"
+    target: "Kan du räkna på franska?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3784597 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3784597)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "du", ref: "sv-0004" }, { word: "räkna", ref: "sv-1335" }, { word: "på", ref: "sv-0418" }, { word: "franska", ref: "sv-1329" }]
+  - id: "sv-10088"
+    target: "Jag behöver en bra ordbok."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4328508 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4328508)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "behöver", ref: "sv-0181" }, { word: "en", base: "en" }, { word: "bra", ref: "sv-0008" }, { word: "ordbok", ref: "sv-1352" }]

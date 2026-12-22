@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-festivals-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10029"
+    target: "Vem sjunger den här sången?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1578246 by Kalle63, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1578246)" }
+    bases: [{ word: "Vem", ref: "sv-0032" }, { word: "sjunger", ref: "sv-0211" }, { word: "den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "sången", ref: "sv-1104" }]
+  - id: "sv-10030"
+    target: "Tom kommer också till festen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2328316 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2328316)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "kommer", ref: "sv-0162" }, { word: "också", ref: "sv-0268" }, { word: "till", ref: "sv-0420" }, { word: "festen", ref: "sv-1093" }]
+  - id: "sv-10031"
+    target: "Det är inte en gåva."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3009043 by KajsaKavat, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3009043)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "en", base: "en" }, { word: "gåva", ref: "sv-1096" }]
+  - id: "sv-10032"
+    target: "Vad är det vi firar?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3094065 by faehrmann, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3094065)" }
+    bases: [{ word: "Vad", ref: "sv-0031" }, { word: "är", ref: "sv-0158" }, { word: "det", ref: "sv-0044" }, { word: "vi", ref: "sv-0045" }, { word: "firar", ref: "sv-1095" }]
+  - id: "sv-10033"
+    target: "Idag är det min födelsedag!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #8955827 by mr_vile, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8955827)" }
+    bases: [{ word: "Idag", ref: "sv-0416" }, { word: "är", ref: "sv-0158" }, { word: "det", ref: "sv-0044" }, { word: "min", ref: "sv-0057" }, { word: "födelsedag", ref: "sv-1107" }]
+  - id: "sv-10034"
+    target: "Har du köpt julklappar ännu?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11393036 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11393036)" }
+    bases: [{ word: "Har", ref: "sv-0159" }, { word: "du", ref: "sv-0004" }, { word: "köpt", ref: "sv-0191" }, { word: "julklappar", ref: "sv-1099" }, { word: "ännu", ref: "sv-0266" }]
+  - id: "sv-10035"
+    target: "Vem tycker inte om julen?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12228037 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12228037)" }
+    bases: [{ word: "Vem", ref: "sv-0032" }, { word: "tycker", ref: "sv-0177" }, { word: "inte", ref: "sv-0269" }, { word: "om", ref: "sv-0425" }, { word: "julen", ref: "sv-1086" }]
+  - id: "sv-10036"
+    target: "Jag är ingen häxa."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1970840 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1970840)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "är", ref: "sv-0158" }, { word: "ingen", ref: "sv-0066" }, { word: "häxa", ref: "sv-1102" }]
+  - id: "sv-10037"
+    target: "Vi ställer julgranen här."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2027068 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2027068)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "ställer", ref: "sv-0233" }, { word: "julgranen", ref: "sv-1097" }, { word: "här", ref: "sv-0252" }]
+  - id: "sv-10038"
+    target: "Jag målar ett påskägg."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4335622 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4335622)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "målar", ref: "sv-0232" }, { word: "ett", base: "en" }, { word: "påskägg", ref: "sv-1101" }]

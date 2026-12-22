@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-relationships-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10345"
+    target: "Jag kan inte prata tyska."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #372475 by ilayde, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/372475)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "kan", ref: "sv-0169" }, { word: "inte", ref: "sv-0269" }, { word: "prata", ref: "sv-2854" }, { word: "tyska", ref: "sv-1330" }]
+  - id: "sv-10346"
+    target: "Det är bara en ursäkt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #651220 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/651220)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "bara", ref: "sv-0276" }, { word: "en", base: "en" }, { word: "ursäkt", ref: "sv-2827" }]
+  - id: "sv-10347"
+    target: "Han har kanske många flickvänner."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #704643 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/704643)" }
+    bases: [{ word: "Han", ref: "sv-0041" }, { word: "har", ref: "sv-0159" }, { word: "kanske", ref: "sv-0277" }, { word: "många", ref: "sv-0303" }, { word: "flickvänner", ref: "sv-2810" }]
+  - id: "sv-10348"
+    target: "Jag presenterade mig på mötet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1125812 by HannesP, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1125812)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "presenterade", ref: "sv-2852" }, { word: "mig", ref: "sv-0050" }, { word: "på", ref: "sv-0418" }, { word: "mötet", ref: "sv-0458" }]
+  - id: "sv-10349"
+    target: "Kan jag lita på dig?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1992146 by Siljan, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1992146)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "jag", ref: "sv-0003" }, { word: "lita", ref: "sv-2813" }, { word: "på", ref: "sv-0418" }, { word: "dig", ref: "sv-0051" }]
+  - id: "sv-10350"
+    target: "Jag vill be om ursäkt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2051933 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2051933)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "vill", ref: "sv-0168" }, { word: "be", ref: "sv-2826" }, { word: "om", ref: "sv-0425" }, { word: "ursäkt", ref: "sv-2827" }]
+  - id: "sv-10351"
+    target: "Den här boken tillhör mig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2252805 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2252805)" }
+    bases: [{ word: "Den", ref: "sv-0043" }, { word: "här", ref: "sv-0252" }, { word: "boken", ref: "sv-0660" }, { word: "tillhör", ref: "sv-2836" }, { word: "mig", ref: "sv-0050" }]
+  - id: "sv-10352"
+    target: "Jag är inte din fiende."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2335830 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2335830)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "är", ref: "sv-0158" }, { word: "inte", ref: "sv-0269" }, { word: "din", ref: "sv-0058" }, { word: "fiende", ref: "sv-2808" }]
+  - id: "sv-10353"
+    target: "Det är en dålig vana."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3712306 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3712306)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "en", base: "en" }, { word: "dålig", ref: "sv-0332" }, { word: "vana", ref: "sv-2849" }]
+  - id: "sv-10354"
+    target: "Hon fortsätter att stödja projektet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4843090 by Nour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4843090)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "fortsätter", ref: "sv-1526" }, { word: "att", ref: "sv-2103" }, { word: "stödja", ref: "sv-2832" }, { word: "projektet", ref: "sv-1822" }]
